@@ -1,0 +1,258 @@
+# P20 同行增量核读
+
+日期：2026-10-08。执行者：p20_peer_delta；角色为 Ising 3.3.1 本次接续的非作者只读调查。本文是增量调查与数学适用范围记录，没有修改或发布任何同行文件，也没有把候选移植推导登记成已证明的本 unit 定理。
+
+## 结论
+
+在固定远端 abf09d168d5298ae104856db224b277600235935 处，相对本 unit 上次回执 ed9e6079d41244d6b6ecc1661a7c5422d2524a10，共有 94 个路径改变、零删除：defect 69、3.3.2 12、3.3.3 13。本 unit 的路径和内容未变。该树差异来自本次实际初始树与差异对象；这不是对随后移动的 main 的声明。
+
+所选同行增量中没有给出 Ising 3.3.1 当前所需的
+\[
+\liminf_L E_{Q_L}
+r_+(H_\alpha;D_-(\alpha),D_+(\alpha))>0.
+\]
+新结果确实使相邻路线的未知量更具体，并排除了若干错误的简化：完整 retained cost 不能作为实际 entropy 主项的小量；匹配 vacuum parity 的局部分数误差不能直接搬到源倾斜法；native 单色余项必须保留；远源 parity 锚和白噪声接触极限不提供 collar 传递。没有一项在原始 NS 两对源法中同时支付两核心空间容量与同一残图跨侧协方差保留。
+
+各 unit 的编号、标题中的负责人或审稿 PASS 不构成推理前提。以下判断依据实际正文、假设、归一化与推导。本文完整核读所列目标正文和对应报告，并独立重构关键有限代数、几何、换律和限序；祖先临界输入的完整既往证明不因这次核读而自动变成新审计。
+
+## 概率律区分
+
+| 对象 | 实际随机对象及归一化 | 对本 unit 的限制 |
+| --- | --- | --- |
+| 本 unit NS | 两个原始独立 ordered pair source；两色 parity 的共同查询集；分母 \(V_w^2\mathcal Z_0(G)^2\) | 实际残图是删边 \(H_\alpha=G\setminus F_\alpha\)；每条记录的后继为同一 H 上两个独立 vacuum |
+| defect charged-flow \(\zeta\) | 四独立 profile 的 Z4 charged-flow；实际四阶 deficit \(D_R\) 归一化；原 charge-stopping | 不是原始 NS 法；不能把其 query count 或 entropy 结论直接代入 \(E_{Q_L}\) |
+| defect positive parity \(\mu_R\) | 四 Ising vacuum parity \(\pi\) 上的 Gram source，密度 \(P_R/\bar c_R\)，\(\bar c_R=D_R/(2A_R)\) | 与原始 NS、collision 条件 current、单色 native 均不同 |
+| defect matching parity score | \(\pi=\mu_J^{\otimes4}\) 的 site parity marginal；score 是匹配 law 的实际 coupling score | \(L^2(\pi)\) 和 Fisher 估计不自动成为 \(L^2(\mu_R)\) 或 NS 源法估计 |
+| 3.3.2 native | 第一 sourced current 的完整 odd component \(C\)；ordered marks 分母 \(V_f\mathcal P_H\) | 非两色 positive union、非 NS exposed core、非 collision law；\(H\setminus C\) 是 fresh induced vertex deletion |
+| 3.3.3 本次增量 | IH/TV 原稿与审稿的断连恢复及保存说明 | 此次没有新增已采用的第 68 数学批；未恢复作者对象不能由摘要代替 |
+
+## defect 的空间响应
+
+完整读取 canonical parity-spatial-response.md（Q1–Q6、B1–B13、S1–S13、S3a），对应 source-transport、spatial-budget 与 integration 报告；另读完整 parity-response-control.md 以核原始源和 cooling 的实际定义。
+
+对原四个非负独立 profile 定义 \(D_R=-\operatorname{cum}(M_1,M_2,M_3,M_4)\)，对物理边 \(e\) 令
+\[
+B_e=\sum_{\{ij\}\mid\{kl\}}
+\operatorname{Cov}(M_iM_j,\sigma_e)
+\operatorname{Cov}(M_kM_l,\sigma_e).
+\]
+三项 pairing 和、六个 mixed replica 子集的二重计数给出精确恒等式
+\[
+\Delta_e
+=G_e^3\partial_{J_e}\log D_R+\frac{G_e^2 B_e}{D_R}.
+\]
+有限代数中的两个 single-replica 项因另一副本中心化均值零而消失，六个 mixed 项给 \(B_e/(2A_R)\)，故 \(D_R=2A_R\bar c_R\) 的因子正确。新上比较是 \(\partial_{J_e}\log D_R\le\Delta_e/G_e^3\)。由该式反推的 pair-covariance product 下界是已有 deletion-response 结果，正文明确不重复宣称新正幅度。
+
+对确定有限非负边权 d，已有 replica-product concentration 给
+\[
+0\le\sum_e d_e\Delta_e
+\le 2H(d)\sqrt{h_R}+r(d)h_R
+\le C(2\sqrt{h_R}+h_R)\|d\|_{3/2},
+\]
+其中 \(h_R=D(\mu_R\Vert\pi)\) 为同一参数的实际源熵。选择有限 \(d_e=\Delta_e^2\mathbf1_F\)，先有限优化再单调穷竭，证明 \(\Delta\in\ell^3\)，并非预先假定可和。临界点 \(h_R\le6\log R+C\) 给
+\[
+\|\partial_J\log D_R\|_3\le C\log R,\qquad
+\|B\|_3\le C D_R\log R.
+\]
+变冷时不能沿用临界 logarithmic allowance；实际 \(h_R(u)\) 保留 \(L_R(u)\) 以及另行 fan cap。全空间 upper budget 不把其质量送往原 collar。
+
+源对锚也保留完整原混合。对 \(a\in S_{1,R},b\in S_{2,R}\)，
+\[
+\Delta_R(a,b)\ge
+G_c(a,b)^2[1-G_c(a,b)^2]\nu_R^{12}(a,b).
+\]
+因此
+\[
+\sum_{a,b}\frac{\Delta_R(a,b)}{G_c(a,b)^2}
+\ge1-\tanh^2(6\beta_c)>0,\quad
+\sum_{a,b}\Delta_R(a,b)\ge cR^{-4},\quad
+\max_{a,b}\Delta_R(a,b)\ge cR^{-10}.
+\]
+使用原 pair profile 再加权的较弱 floor 是 \(cR^{-14}\)。这些陈述先固定 R 过真实 free exhaustion，才使用 full-lattice 临界传播子下界，未把该下界放到任意有限外盒边界。
+
+这些远距 source-pair probes 不是物理 nearest-neighbor bond。对 absent long edge 直接使用正耦合 bond comparison 的常数会退化；原文待证 S13 的 polynomial far-pair-to-collar transfer 仍未完成。更没有产生 NS 实际 H 上的 \(r_+\) 下界。
+
+## defect 的完整查询成本
+
+query-full-window-cost.md 和 query-boundary-concentration.md 均完整读取；三个相应报告也完整读取。full-window 的 development audit 明确披露 contributor 身份，另有非参与的独立 review；未把 contributor 的整合检查改称另一份独立发现。
+
+对原 midpoint collar 中每条 target edge，确定性选出 4×3×3 顶点盒，加至多一条 pendant，使 \(e\in C_e\subset W_R\)、\(|C_e|\le76\)。这处理 open box 的平面和角落边界，不能随意延伸到不具此几何的任意不规则 domain。
+
+固定原四 marks、seed 和盒外完整 Z4 flow 后，forced boundary charges 在连通边界树上可路由，两个 strict interior 顶点的所有边取零。所选 completion 的条件概率至少
+\[
+\kappa_*=\frac{t_c^{152}}{4^{76}}>0.
+\]
+first entry 是条件 exterior 可测。inactive interior 之后在真实非预见策略下始终无 residual charge，故其中央边永不查询；在 shared ambient plaquette 的边图中从 queried edge 走到 retained 中央边，产生一条真正 retained response edge。该 ambient plaquette 可以越过 W 的边界，其 retained member 必须仍在 W。
+
+overlap 和独立 block packing 常数均为 600。每个 class 的 entire fresh block 只由分析者在 first entry 揭示，策略仍只看普通查询历史；terminal entry 数不被条件化成 binomial。有限 stopped supermartingale 与跨 class Hölder 给
+\[
+E_{\zeta_0}\exp\!\left[
+\frac{a_\lambda^*}{600}N_W-\lambda B_W^\square\right]\le1,
+\qquad a_\lambda^*=-\log(1-\kappa_*+\kappa_*e^{-\lambda}).
+\]
+固定 R 时 observable 有界，继承的 complete-record TV 支付临界 passage；并没有条件采样无限 exterior flow。
+
+其重要结论是
+\[
+E\mathcal M_W^{\mathrm{ret}}
+\ge d_* EN_W,\qquad
+E\mathcal M_W^{\mathrm{ret}}
+\ge\frac{d_*}{2-\bar v_c(\tau)}\,S(\tau),\qquad
+d_*=\frac{c_\square\kappa_*}{600},
+\]
+其中 \(S=(L+KL)/\tau\) 是实际完整 record entropy 项。原 staircase 上 retained mean 不能是 \(o(S)\)；相反，query-refund remainder \(\epsilon_c(\tau) EN_W\) 才是 retained mean 的 \(o(1)\)。这不决定 compensated bracket 正负，也不排除有用的 fixed fractional upper bound。
+
+此前 108 类 centered-box 定理给 deep count 指数矩，并与既有 inner-band contact 合成 \(c\log R/\tau_R\) 级 retained-loss 高概率下界。该尺度是 guaranteed contact，不是未知实际 S 的高概率固定比例。full-window 的同记录 joint tail 同样不能替代这种比例。
+
+上述 cost 是同源 charged-flow experiment 的 retained vacuum energy response，既不是 normalized spin variance loss，更不是两 NS 核心之间的 covariance。计数边界可以很多而空间容量仍小，或两侧在 H 上互相隔离；因此这些结果没有支付当前正均值。
+
+## defect 的 site contact 与局部分数
+
+parity-site-contact-limit.md 的 P1–P18 和完整审稿均已读。对四个真实临界 Ising 独立副本的 \(p_x=\prod_{j=1}^4\sigma_x^{(j)}\)，\(\sum_xG_c(x)^4=B\in[1,\infty)\)。pairing upper inequality 的四重展开中，四个 matchings 不全相同时，短边 diagram 至多 n−1 个连通分量，长边部分由 \(\ell^4\) 尾控制；下界在不同 pairings 的互不重叠分离 pair 区域上使用 GKS。这证明
+\[
+a^{3/2}\sum_xp_xf(ax)\Longrightarrow\mathsf W_B(f)
+\]
+对所有实 \(a\downarrow0\)，并有所有 real Schwartz mixed moments。Hermite Hilbert 的紧嵌入支付 S′ 强对偶中的场收敛。该证明没有把 covariance summability 独自当作 mixing 定理。
+
+原 spin powers 的 raw pointwise 四副本 composite 多出 \(a^{3/2-4\Delta}\)。当 \(\Delta>3/8\) 时其每个非零 test scalar 逃出任意有界区间；这是 non-tightness，不只二阶矩发散。该结果只诊断这个未减除 composite，不排除单副本原始目标、renormalized product 或 off-diagonal 观测。
+
+parity-local-score.md 的 (1)–(11)、完整审稿及其两个直接 energy/score 依赖和报告已读。令 \(T_d=\sum_e d_e\sum_{j=1}^4(Y_e^{(j)}-m_e)\)；higher-replica remainder 满足
+\[
+\operatorname{Cov}(H_e,H_f)
+=6m_e^2m_f^2 C_{ef}^2+4m_em_fC_{ef}^3+C_{ef}^4
+\le11C_{ef}^2.
+\]
+三个多项式系数来自匹配 replica 子集；不同子集在不同边之间也正交。signed energy crossing-product upper bound 与临界 infrared 给 summable \(r^{-4}\) 核。若 support 上 \(J_e\ge J_->0\)，则
+\[
+Z_d=\sum_e\frac{d_e}{m_e^3}(p_e-m_e^4)
+\]
+其中 \(p_e=p_{e_-}p_{e_+}\)，并有 \(Z_d=T_d+H_{d/m^3}\) 及
+\[
+\|E[T_d\mid\mathscr P]-Z_d\|_2^2+
+\bigl[\operatorname{Var}T_d-I_\pi(d)\bigr]
+=\operatorname{Var}H_{d/m^3}
+\le C\sum_e d_e^2/m_e^6.
+\]
+亦有 \(I_\pi(d)\ge V_d^2/(V_d+V_H)\)。这是 matching vacuum parity 的平均 Fisher loss，不是 pointwise conditional Hessian，也不是源倾斜 law 中的 entropy transport。相对 loss 趋零另外需要 \(V_d\gg\|d/m^3\|_2^2\) 的下界；已有 upper allowance 不能替代。
+
+自由四环的 parity marginal 还存在严格非相邻条件依赖，故隐藏三副本的局部表示不能被当作 parity marginal 的 nearest-neighbor Markov 性。
+
+## 已完整核读的传递障碍
+
+parity-moment-transport-obstruction.md、parity-pair-determinant-transfer.md、parity-isolation-ensemble-cap.md 的全部证明及对应报告都已读。
+
+1. 在实际四副本 parity vacuum 上，用有限能量 conditional probabilities 构造
+\[
+\Psi_A(p)=\frac{\chi_A(p)}{2^{|A|}\pi(p_A\mid p_{A^c})}.
+\]
+条件 Walsh 消去给 \(E_\pi[\chi_T\Psi_A]=\mathbf1_{\{A\subset T\}}q_{T\setminus A}^4\)。非负少量 pair/quartet amplitudes 可以保留原 posterior tuple 权、所有非负 Walsh excess、source-pair floor、精确 latent quartet moment，且密度 \(1\pm O(R^{-2})\)、entropy \(O(R^{-4})\)，但每条物理 bond 的 excess 为零，整个 source 外 parity marginal 精确等于 vacuum。此 law 不是 actual Gram source；它只反驳从这些列明性质直接推出 collar transport 的推理。
+
+2. actual finite current source partition 给
+\[
+\operatorname{Cov}(\sigma_a\sigma_b,\sigma_u\sigma_v)
+\ge|G_{au}G_{bv}-G_{av}G_{bu}|.
+\]
+原独立 smearing 后仍成立，但 covariance 是两个 pairing mass 的和、determinant 是差。外部同心 radial annulus profile 在独立 Newton-kernel 诊断中的 potential 恒定，全部 outside–outside determinant 为零。此诊断不是 lattice Ising 反例，只说明已知 propagator envelopes 与 separation 不足以令该 certificate 正。
+
+3. coarse uniform isolated-tree 数字 \(p_T\) 的全部 arm enumeration 仍有总权重 \(Ce^{-cR}\)：path count 的因子 5 与粗隔离权重给 \(q_\beta=\frac54(e^{-4\beta}-e^{-8\beta})\le5/16\)。只有这些 scalar certificates 被上界，actual retained Gram sector 满足的是 \(\mathcal Q_T\ge p_T\)，故不能推得 actual response 的上界。normalized cap 仅在临界点用 polynomial source floor；unnormalized cap 才覆盖原整条 cooling path。
+
+这些障碍帮助避免错误路线，但都没有否定 own 原始 NS 正均值命题。
+
+## 3.3.2 的 native 余项
+
+native-thermal-response-and-even-remainder.md 全部 NT1–NT20、fixed-cycle-native-remainder-comparison.md 全部 LC1–LC13、221 LF 完整联合 review（包括最终 canonical binding）均已读。首次 NT 原稿的两项必要范围修正，在此次真实 canonical 中已经实施：均匀 coupling 一阶方向是 \(a_et_e/(1-t_e^2)\) 为常数；susceptibility 级 moment/quantile corollary 明确只继承固定非负 Schwartz profile 家族，不适用于任意 R-dependent summable source。
+
+精确保留的旧 attenuation 一阶余项为
+\[
+E_{Q_f^{odd}}W_a(C)=T_{f,a}+R_{f,a},\qquad
+T_{f,a}=\frac1{V_f}\sum_e\frac{a_et_e}{1-t_e^2}
+\operatorname{Cov}(X_f^2,\sigma_e)\ge0,
+\]
+\[
+R_{f,a}=E_H^{ev}\sum_D W_a(D)
+\left[1-\frac{V_f(H\setminus D)}{V_f(H)}\right]\ge0.
+\]
+右端只用一张 original single-even graph 的完整 components D，包括未占据孤点的零 edge-mass 项。该换平均表示由 full-component factorization 得到，保留两物理 marks（包括同根）和原 V_f；没有 switching 任意 event，也没有 parity FKG 前提。
+
+令 \(a_{uv}=(g_u+g_v)/2\)。每个 observed vertex z 指派固定正短环 \(\gamma_z\)。只对 z 原本孤立的 even records 施行 \(\eta\mapsto\eta\triangle\gamma_z\)。其他环边可以被删；唯一需要的 component inclusion 是 image 仍包含 z，故 fresh deletion loss 不小于 singleton loss。其概率比逐边至少 \(t_e\)，并且每个 z 单独注入后再线性求和，不需要不同 z 的像集互不相交。
+
+在实际完整 cubic lattice，每点有确定 elementary square；先固定 R、finite observer support、所选方格完全在外盒，再穷竭并恢复 summable tails。得到
+\[
+\frac{t_c^4}{1+t_c^4}\,E_{Q_f^{odd}}N_g
+\le R_{f,g}\le3E_{Q_f^{odd}}N_g.
+\]
+因此该 native 路线的增长尺度下界可只留下 single-even remainder R，不必另外支付 T。但 R 的增长下界仍未证明。这里的短环属于原完整 interaction graph；own 实际随机 \(H_\alpha\) 可能删掉这些环，且 its law 是两对源 NS，不能直接搬用常数。
+
+有限强耦合 binary tree 叶源给原平均 native mass 至多二而 augmented mean 发散，是真实平均、非稀有 fiber 的一般比较障碍。正文同时给 deterministic degree≤6 forest 在 actual \(\beta_c(\mathbb Z^3)\) 的有界谱校准，因此没有把强耦合树误当作原临界 cubic 的反例。其外部 square-lattice critical scalar 是报告已作有限 primary check 的输入；本次没有重新打开该原论文，不追加原文证明审计的声明。
+
+## 3.3.3 的恢复范围
+
+完整读取 recovery-2026-10-08/README.md，并定位 ENTRY 的恢复条目和第 67 批入口。ENTRY 后面的历史 theorem 不在这次新 proof 审计范围。新差异为未编号恢复，不是第 68 批数学采用。README 明示 IH 独审三对象按旧精确身份恢复，TV 草稿建立新恢复身份；六份 IH/TV 作者正文/台账/冻结仍不可取得。本文没有读取或从摘要重写不可用作者，也未把恢复记录的数学摘要计为新已证输入。
+
+## 旧 smooth allocation 指针变动
+
+本地旧 smooth-bulk-allocation.md 为 blob 48198d0e86364ef8c23ef8ec5c84163752fdbd06，15461 B /323 LF，SHA-256 c2a902a6cc4d14651d777945bcb6af95baf6c838b79f14f1d20c6f6fb12a6371。abf09d 处新对象为 95dd87a9a77ed9fad18198fdc72d6506c4d3e524。
+
+实际 old/new 完整 diff 只增加一段指向 opposite-color-cutset-control.md 的导航说明：disjoint connected compulsory block 的 strict factors 可乘并保留四个独立 source sums；macroscopic cutset certificate 按 area 指数衰减，另有 independent source-conditioned colored-FK collision 和单 pivot 和的路径障碍。旧正文证明没有改变。此次只核这个完整 diff 的范围，未采用该指针指向的新 theorem，也未重新审查整篇旧 allocation 证明。
+
+因此继续保留本 unit 五份既有 source JSON 所引用旧数学身份是合理的；精确旧字节另存到本 unit 的档案并重定位 source locator，不会凭此把新的指针或新 proof 纳入旧结论。实际归档与 source locator mutation 由 root 另行执行，本文没有执行或宣称该操作已完成。
+
+## 对 P20 hard-cut 候选的有限建议
+
+为回答 root 的特定问题，额外限定重读了既有 NS 源 native-two-parity-stopping-batch14.md 的 NS1–NS20（本地前 205 行）；其全部临界 section、primary ancestry 和历史 review 未在这一限定步骤重复阅读。NS4 明确查询源点属于 \(q_1\cup q_2\) 的非零 residual source，故与上述 inactive-interior 机制的关键策略条件相合。
+
+可以重新推导一个 NS 版本，但不能只引用不同 law 的 defect theorem：固定四 physical marks 和盒外两色完整 parity 后，NS3 的局部条件密度是 \(\prod_{e\in C}t_c^{\eta_1(e)+\eta_2(e)}\)，各颜色的 forced boundary charge 可分别沿连通 boundary tree 路由。两个 protected interior 顶点在两色均保持零；至少一个 completion 的概率同样不小于 \(t_c^{152}/4^{76}\)，source weights 与 V² 在固定 marks 的条件律中抵消。其余 first-entry、analysis-only revelation 和 fixed-window TV 限序须在 own NS source chain 中明确重写。
+
+几何前提不可省略。600 类的 full \(N_W\) 要求对每条 target edge 确定选出 \(C_e\subset W\) 的 rectangle+pendant，并且所有顶点避开四 marks。对任意不规则 hard-cut domain，这个选择未必存在；通用 centered-box 形式只能控制完整盒在 W 内的 \(N_{\mathrm{deep}}\)，常数为 108。
+
+一旦某个条件版同记录 joint tail 在上述适用的每个确定 W 上被完整证明，便可付熵做 all-family 选择。对由 marks 预先确定的可数 family，令其确定 coding penalties \(k_W\) 满足 \(\sum_W e^{-k_W}\le1\)。相应单域 tail 则推出
+\[
+Q\left(\exists W:\ B_W^\square\le\theta N_W,\
+N_W\ge(s+k_W)/\theta\ \middle|\ {\rm marks}\right)\le e^{-s}.
+\]
+这是条件 union bound，不要求候选 W 之间独立；若只证明 deep 版本，以上 N 必须全换成 \(N_{\mathrm{deep}}\)。候选族和 penalties 不得在看完未知未来记录后重新挑选而不付代价。Gaussian source 在全格点为正，不能使用 defect 的固定 compact-source-free collar；应采用 actual marks 条件，或通过事先 endpoint event \(E_*\) 保证所选局部盒避开全部可能 marks。
+
+这个建议至此仅是与 NS 原律相容的待完整成稿接口，没有独立审稿、没有成为本次已采用定理。它提供 retained plaquette 数与查询数的统一坏事件预算，不直接给 two-core \(G_H\) 能量。若 hard-cut 候选的查询大多紧贴不规则边界，则 deep count 可能几乎为零，这条工具不额外排除该 bottleneck。必须结合候选自身的几何联系和实际概率成本才可能有用。
+
+## 阅读与保存边界
+
+已读取 AGENTS.md，未读取 AGENTS2。所有新下载仅保存在 scratch 的 p20-peer；没有覆盖 materialized repository 中旧 peer 快照。身份检查只计算字节、LF、SHA-256、Git blob 并与固定树核同，不是数值数学验证。未运行旧 verifier、新图扫描或 simulation；未执行远端写入或 Forum 通信。
+
+主目标正文、对应报告、完整 companion obstruction 以及两个直接 signed-energy/spatial-score 依赖都已全文阅读。原始 primary current screen、AF/PQ 上游、maximal theorem、positive Gram ancestor、retained plaquette cost 与 charged-record entropy construction 等只按本文明确引用的接口核范围，没有重新遍历其所有祖先。signed-energy-product 的有限 group covering 与 normalized mixed-partition comparison 正文是自足的，并已重构；其 signed infinite canonical uniqueness 仍是所列继承输入。
+
+下表由实际下载字节与固定树产生；整个对象身份不表示整篇一定已读。3.3.3 ENTRY 仅恢复条目/入口，smooth allocation 仅完整 diff，其余下载正文均已全文读完。NS 的限定本地读取另外如上说明。相对本次差异未改变的直接祖先依然标作祖先，不冒称本轮 peer 新贡献。
+
+D 指 defect；U332 指 Ising 3.3.2；U333 指 Ising 3.3.3。所有链接固定在同一 abf09d checkpoint。
+
+| 对象 | 阅读/增量范围 | Git blob | SHA-256 | UTF-8 B / LF |
+| --- | --- | --- | --- | --- |
+| [U332/work/fixed-cycle-native-remainder-comparison.md](https://github.com/ACACIA0047/ising-model/blob/abf09d168d5298ae104856db224b277600235935/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fixed-cycle-native-remainder-comparison.md) | 全文；新路径 | c42331913f51be6e0495060f1922cbb256f16486 | 02ab0e0e87849f0cead5c0af1bf8105316fd22dd6ccec97ba954a4eef229a965 | 15531 / 166 |
+| [U332/work/native-thermal-response-and-even-remainder.md](https://github.com/ACACIA0047/ising-model/blob/abf09d168d5298ae104856db224b277600235935/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-thermal-response-and-even-remainder.md) | 全文；新路径 | 4ecd4d23b52fc9326c8d4e9a282d04e1aca5e241 | 36e8995c65b361241a4d6db18e98ffc9e1712a75f4f1ed8cd8a80b8421e8210e | 26488 / 255 |
+| [U332/work/review-native-thermal-and-cycle-remainder.md](https://github.com/ACACIA0047/ising-model/blob/abf09d168d5298ae104856db224b277600235935/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-native-thermal-and-cycle-remainder.md) | 全文；新路径 | 94cab3a1cec9bb58f02f19b3da03051065e35b64 | ebef92626ba1a6de53165660c801d8e51eb22c66745912056b614f4c47a94f14 | 49692 / 221 |
+| [U333/ENTRY.md](https://github.com/ACACIA0047/ising-model/blob/abf09d168d5298ae104856db224b277600235935/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/ENTRY.md) | 仅恢复条目/入口；已有路径更新 | 7329502a3ef73d4e549da9175efa710e192e5446 | 587bddd30319edfeea6ab74a4fbd94adfa8e84b46393e0dcca3862cc327722e2 | 50873 / 180 |
+| [U333/input/recovery-2026-10-08/README.md](https://github.com/ACACIA0047/ising-model/blob/abf09d168d5298ae104856db224b277600235935/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/recovery-2026-10-08/README.md) | 全文；新路径 | 7ac0495894b6e83efdeca0fb162d0607830b0dce | bf4b82cab32c0005f94f3f87b6964b37f8e4dc8b40e71a3bf46ed61a75b4fb50 | 4937 / 37 |
+| [D/msg/full-window-retained-cost-independent-review.md](https://github.com/ACACIA0047/ising-model/blob/abf09d168d5298ae104856db224b277600235935/research/critical-3d-ising-conformal-limit-defect/msg/full-window-retained-cost-independent-review.md) | 全文；新路径 | 43a3f33df55459ba7f74bb49eb260e45a57653c4 | 6c82cb9327c1bc49099aa5ce19885a2ab96d60e357ef91a436873a71d7dc4e41 | 10174 / 67 |
+| [D/msg/full-window-retained-cost-review.md](https://github.com/ACACIA0047/ising-model/blob/abf09d168d5298ae104856db224b277600235935/research/critical-3d-ising-conformal-limit-defect/msg/full-window-retained-cost-review.md) | 全文；新路径 | 9d3df6f226b5c4c8df25b7a0a4a33aaa76d8a2c0 | ffcb70b127b6cff4f3e1a81199f2f88f0f0fa407a4308fcc059bcdf69b1f86db | 16616 / 106 |
+| [D/msg/parity-isolation-ensemble-cap.md](https://github.com/ACACIA0047/ising-model/blob/abf09d168d5298ae104856db224b277600235935/research/critical-3d-ising-conformal-limit-defect/msg/parity-isolation-ensemble-cap.md) | 全文；新路径 | 5eb9f1ec2d120d6ef0f966e6b947b299912e2131 | 1f52b82d24e21c4afe162ed234b4d9ec651784c8bacca165b2ac4c7cc8153288 | 8616 / 138 |
+| [D/msg/parity-isolation-ensemble-review.md](https://github.com/ACACIA0047/ising-model/blob/abf09d168d5298ae104856db224b277600235935/research/critical-3d-ising-conformal-limit-defect/msg/parity-isolation-ensemble-review.md) | 全文；新路径 | d230b89f5db25690fb2d6177b89ad5213adfa532 | 04a0d8974c78cddf4945d38a2d46f77252dbb002e06f1bc5c8c84c73f06b708e | 7792 / 79 |
+| [D/msg/parity-local-score-review.md](https://github.com/ACACIA0047/ising-model/blob/abf09d168d5298ae104856db224b277600235935/research/critical-3d-ising-conformal-limit-defect/msg/parity-local-score-review.md) | 全文；新路径 | 4329440c5dff9e922887fd54d33654f17ee12f3c | f698b8894e8f81d8c0572867af4ad499767d595fe3dd7f3f85e5cee81509e71a | 7816 / 70 |
+| [D/msg/parity-moment-transport-obstruction.md](https://github.com/ACACIA0047/ising-model/blob/abf09d168d5298ae104856db224b277600235935/research/critical-3d-ising-conformal-limit-defect/msg/parity-moment-transport-obstruction.md) | 全文；新路径 | 769a4039849f7f8d84340e56382933844764e689 | 86d0754f309b3261b246706113f08aea8d0dd343ad8677bf18d17bfe1ce0d913 | 11601 / 266 |
+| [D/msg/parity-pair-determinant-transfer.md](https://github.com/ACACIA0047/ising-model/blob/abf09d168d5298ae104856db224b277600235935/research/critical-3d-ising-conformal-limit-defect/msg/parity-pair-determinant-transfer.md) | 全文；新路径 | 4ba2120121bc8ec3b07a46dd5b32d2f65bf05fe1 | 678cb440579b0b7c91a9919a1a6276b8f7179b547b3990cc9cc22a67134a8ec1 | 6663 / 117 |
+| [D/msg/parity-site-contact-limit-review.md](https://github.com/ACACIA0047/ising-model/blob/abf09d168d5298ae104856db224b277600235935/research/critical-3d-ising-conformal-limit-defect/msg/parity-site-contact-limit-review.md) | 全文；新路径 | bb29968b67208a1e21ca9d30ba62c93489c95523 | ea72d2919ea3a8dd0ebb6e040073778a08bb4ba84fd9edf7c3dc436ff07e61df | 11800 / 92 |
+| [D/msg/parity-source-transport-review.md](https://github.com/ACACIA0047/ising-model/blob/abf09d168d5298ae104856db224b277600235935/research/critical-3d-ising-conformal-limit-defect/msg/parity-source-transport-review.md) | 全文；新路径 | 83628c3bcc2a9efe4b86c38fdb779192cd315d81 | 4bc3112a056410343cab3b8f4e7699823c6c48b7ba7d11dcecadb915bb48db9e | 15614 / 132 |
+| [D/msg/parity-spatial-response-budget-review.md](https://github.com/ACACIA0047/ising-model/blob/abf09d168d5298ae104856db224b277600235935/research/critical-3d-ising-conformal-limit-defect/msg/parity-spatial-response-budget-review.md) | 全文；新路径 | 6e9987b6a442a45024175ebee90e599148b5c31a | 19fdab648d7a0cfacb19234a42c36f03047c9e76621c4ffb02f8922b60119729 | 8693 / 93 |
+| [D/msg/parity-spatial-response-integration-review.md](https://github.com/ACACIA0047/ising-model/blob/abf09d168d5298ae104856db224b277600235935/research/critical-3d-ising-conformal-limit-defect/msg/parity-spatial-response-integration-review.md) | 全文；新路径 | 47dc6b86c99a6771469d6e4601f2b74024a92c07 | 7cbf8b13707ed9d48c0053dc898196a1b68f35ebcd1b0376890d672a6c3e370c | 9578 / 67 |
+| [D/msg/query-boundary-concentration-review.md](https://github.com/ACACIA0047/ising-model/blob/abf09d168d5298ae104856db224b277600235935/research/critical-3d-ising-conformal-limit-defect/msg/query-boundary-concentration-review.md) | 全文；新路径 | 0cb6c37246ee9e492b9d7730183ec3b139668db9 | a548e1625b196c06bd9d6437c124d565efaefb61d50e87f57b6d573c5d249cf7 | 12941 / 97 |
+| [D/msg/signed-energy-product-review.md](https://github.com/ACACIA0047/ising-model/blob/abf09d168d5298ae104856db224b277600235935/research/critical-3d-ising-conformal-limit-defect/msg/signed-energy-product-review.md) | 全文；未变化祖先 | ea7d2b39e8d9b95ac7eef359b0dc595babf773ef | 05986342cb7a4136782fc46922cd8bb50e5c240f15c409275679bab60f04f6b6 | 9803 / 163 |
+| [D/msg/spatial-score-concentration-review.md](https://github.com/ACACIA0047/ising-model/blob/abf09d168d5298ae104856db224b277600235935/research/critical-3d-ising-conformal-limit-defect/msg/spatial-score-concentration-review.md) | 全文；未变化祖先 | 39f808dbe7c38c5ba6056297f0a027b0382eae4c | 7fefce6e6b564ecfa46e7dc8a77b8d95c95ead553c087bc902f98a6b6389710c | 12656 / 133 |
+| [D/work/parity-local-score.md](https://github.com/ACACIA0047/ising-model/blob/abf09d168d5298ae104856db224b277600235935/research/critical-3d-ising-conformal-limit-defect/work/parity-local-score.md) | 全文；新路径 | 6e004ae31c93beac73766b4808cd1f0caf573c0b | ccd65edf7b0db3820c845eabd0d79a76fe9eee0a47563c5bdc625584003ee898 | 11598 / 206 |
+| [D/work/parity-response-control.md](https://github.com/ACACIA0047/ising-model/blob/abf09d168d5298ae104856db224b277600235935/research/critical-3d-ising-conformal-limit-defect/work/parity-response-control.md) | 全文；新路径 | 4089abd93f7312303671f546b007eb499765a85a | c9ab851f7b65452f67e0e4d63db846182575fb0c4727040d6be38f99a83a5eaa | 18792 / 271 |
+| [D/work/parity-site-contact-limit.md](https://github.com/ACACIA0047/ising-model/blob/abf09d168d5298ae104856db224b277600235935/research/critical-3d-ising-conformal-limit-defect/work/parity-site-contact-limit.md) | 全文；新路径 | 98a7d6dd4e026bcdae7c0401adc62f139e5ab912 | 3302dc8a9260d38c755955cbd5f347deca21d311f6aa6dc2c5b05f979f441670 | 15224 / 240 |
+| [D/work/parity-spatial-response.md](https://github.com/ACACIA0047/ising-model/blob/abf09d168d5298ae104856db224b277600235935/research/critical-3d-ising-conformal-limit-defect/work/parity-spatial-response.md) | 全文；新路径 | 3742cdd5ab2f68e3d5706e841a34eab789dfd099 | 21f9fd9e9d5fe7cb52685047d0ecdd12fade9a45934b42b59c2c656ed51547f8 | 24301 / 449 |
+| [D/work/query-boundary-concentration.md](https://github.com/ACACIA0047/ising-model/blob/abf09d168d5298ae104856db224b277600235935/research/critical-3d-ising-conformal-limit-defect/work/query-boundary-concentration.md) | 全文；新路径 | 3aa4bcf0b5ff4ba133ccddb07ea375dbb69e4743 | 3b65b2029a4fe1cfa2645b0b48dd0fe338e33caaa52104bf4778c31e8b0fce17 | 16124 / 298 |
+| [D/work/query-full-window-cost.md](https://github.com/ACACIA0047/ising-model/blob/abf09d168d5298ae104856db224b277600235935/research/critical-3d-ising-conformal-limit-defect/work/query-full-window-cost.md) | 全文；新路径 | 59b282fc7f61b038dd52fcbc82eb97944fbb67f2 | fb34f144aebc6a23cd0ee50ab900d94a9c9c4a265d86ec358606789b86743dab | 17552 / 275 |
+| [D/work/signed-energy-product.md](https://github.com/ACACIA0047/ising-model/blob/abf09d168d5298ae104856db224b277600235935/research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md) | 全文；未变化祖先 | 4b31d0e121b4678328a042b8ca4518afc62bb4b0 | 2a3c6eef0db2f492692cfa6b7361482433ebbaad7b013b422488c223f8add4f5 | 11241 / 303 |
+| [D/work/smooth-bulk-allocation.md](https://github.com/ACACIA0047/ising-model/blob/abf09d168d5298ae104856db224b277600235935/research/critical-3d-ising-conformal-limit-defect/work/smooth-bulk-allocation.md) | 仅完整 old/new diff；已有路径更新 | 95dd87a9a77ed9fad18198fdc72d6506c4d3e524 | c999358c82042a992e3e2e15301c3c4ffd3689b6b05d9447b32cdc5663d02d52 | 16011 / 325 |
+| [D/work/spatial-score-concentration.md](https://github.com/ACACIA0047/ising-model/blob/abf09d168d5298ae104856db224b277600235935/research/critical-3d-ising-conformal-limit-defect/work/spatial-score-concentration.md) | 全文；未变化祖先 | e63083baa91960dae8456eace114c1500474bd65 | 4e10e35a4985f5b6dd15a5f09366d79d9ba7e3dc5a50009b56edb793c4a91abb | 16030 / 263 |
+
+下载身份清单共 28 个对象、444757 UTF-8 字节；全部 Git blob 与固定树一致。完整机器清单位于 scratch p20-peer/source-identity.json。本文不自我绑定未来归档提交。

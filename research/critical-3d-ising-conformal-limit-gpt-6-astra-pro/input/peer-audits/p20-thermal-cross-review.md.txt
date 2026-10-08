@@ -1,0 +1,88 @@
+# P20 confinement 稿的范围审阅与路径扩展自检
+
+2026-10-08 UTC。Ising 3.3.1。审阅／贡献者：`p20_residual_geometry`。
+
+**结论：最终 TG1–TG41 的全部公式、证明和限制通过本次核对，无待改的数学项。** 但本报告不是整稿非作者审阅：TG39–TG41 的小逆向步比例扩展由本代理提出，故该节只能记为作者自检。TG1–TG38 则按实际原始概率法与所有分支独立重构。整稿独立非作者审阅须由未参与这些推导的另一代理承担。
+
+最终绑定文件为 `p20-thermal-geometry.md`，SHA256 **`3e00e0f2b9026c7145d1946e0f095a1ae3b69f7c2a329bb10b1e4e215054b5a8`**，**39,909 bytes / 617 LF**。本报告完整读取冻结稿的正文、全部 TG1–TG41、限制与来源段落，并另核对最后一次仅措辞修订。它不声明任何未来 commit 或发布验证。
+
+## 1. 角色与实际输入
+
+主稿 TG1–TG29 由 `p20_thermal_geometry` 推导；TG30–TG38 的原始源抵消、全实尺度与一般 domain-family kernel 由根代理提出。本代理在收到候选公式后，从现有原始 NS 密度重新推导这些公式，没有向这两部分提供定理或证明步骤。本代理提供 TG39–TG41 的路径计数及严格标量缺口；主稿作者随后核对并补充端点／stretch 的简洁解释。
+
+本代理同时是 `p20-residual-geometry.md`（RG1–RG14）作者。本报告不对 RG 稿提供独立审阅，也不因本次 TG 核对而赋予 RG 的固定半径密度界任何容量下界或正原始均值结论；RG 的整稿非作者核对由另一代理负责。
+
+本次实际采用和读取的输入如下。
+
+| 文件 | 实际读取与采用范围 | SHA256 |
+|---|---|---|
+| `ns-parity-activity-tilt.md` | 全文 AT1–AT27；重构 finite parity 密度、ratio 方向和 finite-support passage | `8fb6a3bdf367bc8689e2da9639869ac67c3805e05854cf4bfe6655c72cb92960` |
+| peer 3.3.4 `native-two-parity-stopping-batch14.md` | 全文 NS1–NS23 与后续 scope／verification；本审阅采用 NS1–NS13、完整 §6 | `495a0d14addd90e8fd753ba8fb365230f3d58aa8a41bf61710e55561298c3911` |
+| `ns-active-boundary-padding-interface.md` | 全文 AB1–AB25 与 §9；实际采用 AB4–AB6 的原始 near-core 概率成本 | `6b56cdf259e2988d473d0bbc686895bbc18734183407439c5e9dff74f86bc06c` |
+| `ns-critical-transversal-obstruction.md` | NC1–NC25、NC32–NC33；本审阅采用 NC1–NC6a 的同一 Gaussian 窗口、regular constants 与事件质量 | `62a7614baff27f8d7ee8c04674a44c8f1245838891f9bf47053e011441442db2` |
+| `induced-path-likelihood-budget.md` | 全文，包括 IP11–IP16 的原始 Hamiltonian、IR 积分及有理数常数证明接口 | `af43b5735ddc17dd31dc24946c71ff91ca708e9f82f2e3c48b21c2e0e98847ac` |
+
+IP 的主 FSS 定理和 1,024 项精确证书在本次作为既有冻结输入；本代理未重新打开 FSS PDF 或重跑该程序。IP11–IP15 的展开、Gaussian tail、有限项与尾项如何推出 `beta_c<13/50` 已逐步复核；主稿并未使用模拟的临界温度。
+
+对 Duminil-Copin–Panis 的 [arXiv:2404.05700v2](https://arxiv.org/html/2404.05700v2)，本代理另行直接打开模型定义 (1.1)–(1.3)、Theorem 1.8 及完整短证明 (1.35)–(1.41)。确为最近邻零场自由外盒极限。该定理给三维临界 bubble 发散；由 `0<=G<=1` 得到本稿所需 susceptibility 发散。其 Theorem 1.2／1.3 的长证明及更早祖先未在本次重审。有限 FK 展开及 conditional-edge 比较在本报告独立重构；主作者所读的 Duminil-Copin–Smirnov PDF 不是本代理的新阅读。
+
+本代理先前探索的 `K_{2,3}` 非线性边界计算已被 peer 3.3.5 `boundary-markov-audit.md` 覆盖，因此未包装为新成果。原有 augmented occupation/capacity 法与 NS 法也未混同。
+
+## 2. TG1–TG8：正确的原始硬切事件
+
+对正原始质量的四个 marks，直接用 NS6 除以其端点边缘，得到 TG1 的分母 `G_t(a,b)G_t(c,d)`；原始 `w` 和 `V^2` 在这一条件法中精确消去。降低一组固定有限边的参数后，queried monomial 给 `exp(-u N_B)`，两个真空 parity partition 给 `rho_u^2`。重新总和真正原始 tuple 条件法，正好得到 TG2。
+
+`rho_u>=1` 的方向正确：对同一实际 `F`，`log[Z_q(G\F)/Z_q(G)]` 的逐边 log derivative 为残图与全图 odd occupation 的差，GKS 使其非正；降低耦合使比值增加。TG3 的统一端点界来自每条扰动边的 `(1+s)/(1+t)` 界，故在固定有限 `B` 下对所有 `u`、记录和外盒通用。
+
+因此 `u->infinity` 可由 dominated convergence 通过，给 TG4；零参数的 `0^0=1` 和 zero-source numerator 均有明确含义。无需定义一个零质量的降低后 tuple 条件法。原 NS 图允许零耦合边按同一固定顺序读出零，NS1／NS3 已包含该约定；此处也可始终用正参数再连续到端点。
+
+TG5 的事件相等是核心，已逐方向重构。无 queried odd boundary edge 时，每条从物理 mark 起始的 exposed positive path 留在对应域；两个域不交，所以两核心不同。反向使用 NS7 的完整结论：每个 exposed positive component 都含物理 mark，所以除这两个核心外不存在另一个可跨切边的 exposed 奇分量。重复 marks 的 isolated singleton 保留，不构成反例。
+
+未查询 remainder 可以跨域，这并不违反 TG5。`rho_B` 正是将该未读部分的权重保留下来的因子。硬切后域内两点函数为真正 free induced-domain correlation，故 TG6；`1<=rho_B<=c_B^-1` 给 TG7 的两个方向。单域 TG8 必须同时要求 partner 在补域，该要求在正文保留。仅有 `A_-⊂S` 而没有对 partner 的信息时，不能直接套 TG8。
+
+## 3. TG9–TG26：端点自适应、瓶颈与原始 near 成本
+
+TG10 的两个窗口二点和归一化、TG11 的 tuple-specific 和均正确。有限域可以依赖 marks，因为证明先在各个固定 tuple 上执行，然后乘回不变的原始四源权重。它不能依赖看到的 parity record。TG11 在一般情况下不因式分解成同一个全局改变模型的两个二点和，稿件明确保留这一点。
+
+TG13 对预先列出的有限域族使用普通 union bound，付出的成本正是 `M_L m_R^-2`。TG14 后的原措辞“still weaker explicit condition”被本代理指出为条件强弱说反：`2 log(m_R^-1)<=6 log L+O(1)`，故以 `6 log L` 替代给更显式的充分条件，而非更弱假设。最终绑定稿已改为 “A more explicit sufficient condition is ...”。独立全稿审阅另指出 TG13 后从条件概率上界到无条件补事件下界使用了放松，因此句首应为 “Consequently”，而非 “Equivalently”；作者已仅改这一词，本代理也直接核对了新稿该行。最终绑定身份反映这两处措辞修订，所有数学公式未变。
+
+TG15 的 FK 参数是 `1-exp(-2J)`，与 NS padding `t^2` 不混。独立 cluster signs 恢复有限自由零场 Ising。给定其余边时，一边 open conditional probability 为 `q` 或 `q/(2-q)`，均至多 `q`；对部分已读历史也成立。顺序 uniform coupling 因此给独立 Bernoulli 支配。每个互不共边 cutset 必须至少有一条 open 边，独立比较法中这几个必要事件独立，得到所写乘积上界。
+
+对 tube 的线性层函数，`ell(gamma_j)=j`。若 level-j 的管内顶点靠近 `gamma_i`，有 `|i-j|<=3r`；再分别用 sup 和 l1 距离得到 `4r`、`6r`。层上两个坐标决定第三个，故每个 cutset 至多 `3(8r+1)^2` 条边；各个层 cutset 互不共边。这给 TG19 的指数 `6 beta_c(8r+1)^2`。
+
+TG20 的 `9r` 确实使用原图距离：core 内任一 a 到 b 路径会经过每个整数层，给离 `gamma_j` 至多 `6r` 的核心点，再与管内点到某个 `gamma_j` 的 `3r` 相加。它不需要这些短连接在 actual residual graph 内存活。
+
+因此若 `A_-` 被管拘束但 `A_+` 进入同一管，原始 core distance 至多 `9r`。TG25 以 AB5 将所有这类不安全 family 成员统一吸入同一个 near 事件，所以 near 成本只付一次；条件在 `E_L` 上增加的分母是已经证明的 `p_0`，没有 collision 分母。TG23、TG26 的两个半径约束分别支付 restricted correlation 和 near probability，且在相应 `delta_L->0` 的同一 regular 子列可同时取 `r_L->infinity`。
+
+## 4. TG27–TG38：全部实尺度上的原始源抵消
+
+Coordinate-monotone path 是 ambient induced path，因为非相邻索引的 l1 距离等于索引差。树上的 vacuum parity 只有空集，a 到 b 的 sourced parity 唯一，所以其 free correlation 为 `t^n`。若 unjoined core 包含在这个完整 a 到 b 路径域中，它的连通性强制等于该域，partner 自动在外。TG28–TG29 的 `3^n` endpoint count 和同一 regular `m_R` 成本正确。
+
+TG31 比逐端点用 `1/G(a,b)` 更强。对每个固定路径先保留补域 partner correlation，再乘原始 tuple weight；两组全图 correlation 分母精确消去。补域的 `c,d` 加权和用 GKS 上界为原始 `V_w`，而非一个未经允许的新 source normalizer。随后每个 displacement 的 Gaussian／一般 source autocorrelation由 Cauchy–Schwarz 上界为 `||w||_2^2`。
+
+八个象限的 `8·3^n` 计数可能重复平面路径与零长度路径，这只是 upper count。由 IP15，`3t<39/50<1`，所以完整 path sum 可和。两个不交路径时用同一个双域硬切，原始两组 correlation 同时消去；舍去 domain-disjointness 限制后非负和成为乘积，得到 TG33。
+
+所有 cut 在无限原始法中一次固定一个，再对 tuples 和有限 paths 作 Tonelli。不存在一个跨整个增长域族一致的 `rho_B` 上界假设。`w in l2` 且 `0<V_w<infinity` 已足以定义 §7 的原始可数 pair mixture；这些概率界本身不需要 `w in l1` 或一个额外四矩极限。
+
+TG34 的 completing-square 式正确，两个 lattice Gaussian sums 的 `L^-3` 极限相同，沿全部实数 `L` 成立。对每个固定 displacement，autocorrelation ratio 趋一。先保留任意有限 displacement 集，再用临界 susceptibility 发散，可令 `V_L/||w_L||_2^2` 超过任意常数。该证明不需要 ratio 对 `L` 单调，不把 Fatou 当作允许任意交换无穷和的 equality，也不需要选 regular scales。
+
+TG36 的事件是 **`A_-=S` 属于域族**，而不是仅仅 `A_-⊂S`；这一点保证 partner 避开整个 `S`，让 TG8 可用。Schur 上界 TG37 对非负、未必对称的 kernel 使用实际 row 和 column sums，Cauchy–Schwarz 给 `sqrt(R_K C_K)||w||_2^2`。TG38 的两个不同 family 和同时事件也保留各自常数。对“所有 low-capacity domains”的 kernel 可和性没有证明，稿件未偷加该输入。
+
+## 5. TG39–TG41：作者自检范围
+
+本代理提供的具体扩展是：保留 ambient induced graph 为 path、并有某一坐标象限下逆向步总数 `k<=n/32` 的核心。计数时允许额外的重复顶点和 chord，只为扩大 walk upper bound；实际 domain 始终必须是 induced path，才能保留 restricted correlation `t^n`。
+
+固定 orthant 后，每步有三个正向／三个反向选择。生成参数 `1/8` 给
+`sum_{k<=n/32} binom(n,k)<=8^(n/32)(9/8)^n`，故 `lambda=(27t/8)8^(1/32)`。稿件的有理数缺口链
+`lambda^32<8(351/400)^32<8(9/10)^32<2048/6561<1/2`
+逐项正确。该族平移协变且反向不变，因此行列和都以 `8/(1-lambda)` 为界，TG38 立即给 TG41。
+
+主作者补充的 stretch 等价式也已自检：最少逆向步数为 `(n-|a-b|_1)/2`，故条件等价 `n<=16|a-b|_1/15`。NS 端点论证完整：在第一 unjoined core 的 ambient tree 上，第二色 parity 无边界所以为空；第一色只能是 a 到 b 的唯一子路径；exposed positive core 的全部顶点都在这条路径上，故物理端点正是两端。重复源只给单点。
+
+这里的自检不为该扩展提供独立非作者审阅标签。
+
+## 6. 限制与本次验证边界
+
+这些结果严格排除的是被某个已付熵的确定管族拘束，或属于一个已证可和的指定 induced-path family 的 **原始 exposed cores**。它们不能控制任意随机选择的管，也不能由“离开窄管”推出 full-critical positive capacity。更不能推出同一 actual `H_alpha` 的跨端口 covariance 保留。
+
+因此 AB13 的原始 active-pool mean、NC17 的联合 capacity／retention 下界，以及完整非高斯共形标度极限均未证明。全部 O1–O5 应继续开放。没有新增有限枚举，没有重跑旧 calibration，没有修改任何 peer，也没有执行或核验远端发布。本报告给的是最终字节绑定的、有贡献角色边界的证明核对。

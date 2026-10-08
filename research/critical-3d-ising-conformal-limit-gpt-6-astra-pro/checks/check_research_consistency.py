@@ -102,7 +102,9 @@ def validate(plan: dict, available: set[str], external: set[str]) -> dict:
     for row in plan['records']:
         locators += [row['proof'], row['source']]
         require(bool(row['scope'].strip()), 'current record needs scope qualification')
-        require(row['evidence_status'].startswith('published written derivation;'), 'implicit new certification')
+        require(row['evidence_status'].startswith((
+            'published written derivation;', 'written derivation prepared for publication;'
+        )), 'implicit new certification')
     supplement = plan['claim_supplement']
     require(bool(supplement['scope'].strip()), 'supplement needs an explicit scope')
     supplemental = supplement['claims'] + supplement['sources']

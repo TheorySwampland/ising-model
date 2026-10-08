@@ -1,0 +1,33 @@
+# P20 路线复盘：整合范围审阅
+
+2026-10-08 UTC；Ising 3.3.1；审查者 `p20_residual_geometry`。
+
+**结论：完整阅读最终复盘的 109 LF，指定范围通过；没有要求修改的整合越界。** 本代理是 RG1–RG14 作者及 TG39–TG41 贡献者。本稿仅核查整合表述的条件、事件和缺口，不作为这两篇数学正文的完整独立非作者审稿；后者另由 `p20_peer_delta` 负责。
+
+## 字节绑定与读取范围
+
+| 对象 | SHA256 | UTF-8 bytes / LF |
+| --- | --- | --- |
+| `work/continuation-frontier-p20-2026-10-08.md` | `460922679cf11575424515709bd7e3333457ea99957bced3caf2e95a75bfa5d7` | 11,165 / 109 |
+| scratch `p20-thermal-geometry.md` | `3e00e0f2b9026c7145d1946e0f095a1ae3b69f7c2a329bb10b1e4e215054b5a8` | 39,909 / 617 |
+| scratch `p20-residual-geometry.md` | `86f2d4b598495966f53b55d72d7ec5dda6f1efc34bfd24d5986d993b968b0866` | 10,195 / 184 |
+
+本次重读完整 `input/problem.md` 和 RG 稿，定点重读 TG 的硬切 passage 与 TG34–TG38；数学稿此前的全篇读取及贡献边界见 `p20-thermal-cross-review.md`。另查看 P17 复盘的原题／O1–O5 条目、ENTRY 的尺度与路线规则，以及 peer 增量审计的实际法表、查询成本、site parity、native 和恢复范围段落。后者只用于核对整合摘要，未新读全部 28 个同行对象或 primary 文献。§4 新增的“核心本身属于域族”补句已直接读到并纳入最终绑定。
+
+## 范围核查
+
+1. **原题与原法。** 原题保留 infinite free、零场、单位最近邻、固定幂固定振幅、全部实尺度及混合矩、完整 OS／Möbius 要求。Q 是原始两独立 ordered pair 的同步两色 NS 停止法；条件 tuple 分母中的两个原图相关乘回原源权后精确消去，没有 collision、deficit 或新源归一化。H 删除实际全部查询边。confinement 仅指 exposed physical cores，不指全部未读 parity 分量。
+
+2. **固定有限硬切。** 每次固定 B、端点、源尺度，先通过临界 exhaustion，再取 hard-cut endpoint。域由端点在查询前选定，不依赖已看到的 parity record。非负域族和端点求和用 Tonelli，未引入随域增长统一的 likelihood bound。
+
+3. **Schur 的精确事件。** `A_- in F_ab` 是核心恰等于一个族成员 S，且 unjoined；不是只有 `A_- subset S`。这才保证 partner 避开整个 S。族由包含相应端点的有限顶点域组成，可作可数非负求和；row/column bounds R_K、C_K 给 sqrt(R_K C_K)。两个不同族的同时事件付 kappa_minus*kappa_plus，未假定独立。§4 明确：若只知包含于较大域，则仍须保证 partner 在域外或另付近邻成本；没有将有限 Schur 常数赋予所有低容量集合。
+
+4. **全实尺度与 regular class。** 全实 L 排除限于 unjoined、ambient induced graph 本身为指定 path 的核心。有 chord 的域及较大核心仅包含所列路径均不被纳入。Gaussian 固定移位比与 susceptibility 发散足以给此排除，无需 small delta。正宽 tube 另保留共同 regular class、预定族熵及单核心的 delta*p^(-9r) 成本，没有混入全实尺度断言。
+
+5. **近远成本。** RG 的随机 masks 均由原 w_L 支配，Far 外整个 integrand 为零。p=t^2、q_near=Q(d<=2)、s_2>=delta^2 和 sqrt[2(delta-p^2*q_near)] 的非负分支均保留。粗下界舍去非负 near 项并用 RG11 的两分支估计，未被称为等价；原始 V_L 与 t^(8r) 未省略。删边预算与残图 covariance 之间没有换律。
+
+6. **容量与正均值。** RG12 的 K_r >= c_win E[1_Far theta_minus theta_plus] 限于共同 regular class；delta 趋零推出固定半径下该联合均值趋零，没有给它正下界。固定半径体积覆盖不是正临界容量的必要条件，也未被声明为典型核心性质。O(L^-8) 只上控 RG4 的特定下证书，不上控真正 r_+。路径族排除不推出 positive E_Q[1_Far r_+]；P18 的 capacity／actual-H retention 量也未被宣称与之等价。仅在 regular class 上获得正下界仍需另付原题固定幂全场和全部尺度的转移。
+
+7. **状态与证据。** O1–O5 全部 open；Delta<3/4 仅作目标存在时的继承必要限制。同行法与 NS 的源权、删除对象和 deficit 分母保持区分。导航、审计摘要和旧祖先未升格为新的完整 proof adoption。本代理未核验远端树、逐文件 blob、发布或归档；TG／RG 链接路径的最终同字节整合由发布核查负责。
+
+没有增加定理、修改复盘或 peer 文件、运行新数学测试或执行 Git 提交。本报告仅绑定上表字节。
