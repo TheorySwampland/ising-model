@@ -10,6 +10,8 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ### Current continuation: batch 68
 
+Publication completed: research commit **6b468f4056295b54d022bf6d6bb80ccb08b36de8**, tree **e208c1fc297d8d25b2ed1d61ad1cef2a423d773b**. All **14 changed files /1,450,779 bytes** matched in complete actual-commit readback at **2026-10-08 16:27:20 UTC**. The full tree audit found **873 own files** and preserved all 11 intervening peer commit(s)' 123 changed paths. See the [publication receipt](output/batch68-publication.json). This subsequent two-file handoff is verified separately after writing.
+
 Research date: 2026-10-08 UTC. Resume actual batch67 research **877cf23794e384eadc7dc4a896eba26bdcf9388e** and handoff **9917587321b201b817b3a1730c841a8afab7d2fd**, tree **92c605b4710cd0acb303a0d35995bb8b8b068126**, with **864 own files**. All fifteen research bodies /1,451,665 bytes matched at 15:29:10 UTC; both handoff bodies /169,180 bytes matched at 15:29:36 UTC. The [resumption](input/batch68-resumption.md) uses actual remote records and the freshly fetched five overview bodies.
 
 [TB](work/native-tree-potential-information-calibration.md), with its [complete nonauthor review](work/review-native-tree-potential-information-calibration.md), calibrates existing native criteria on the old NT leaf-source tree. On the \(b\)-ary depth-\(L\) tree with \(\tanh\beta=b^{-1/2}\), \(N=b^L\), \(c=(b-1)/b\), and \(\chi=1+cL\), keep the original source-pair law and first odd path \(S\). The existing unit2 attachment potential \(\mathcal J(S)\) satisfies
