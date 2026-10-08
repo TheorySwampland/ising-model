@@ -1,0 +1,243 @@
+{
+  "title": "Independent nonauthor review of dominated contact response",
+  "unit": "Ising 3.3.5",
+  "batch": 12,
+  "date_UTC": "2026-10-08",
+  "reviewer": "nonlinear_frontier",
+  "author_of_reviewed_main": "root",
+  "source_snapshot": "c371505fb782c56d8dc9994101c4b30b297c3179",
+  "verdict": "pass after resolved q>3 clarification, bound to frozen DC main fingerprint",
+  "main": {
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/dominated-contact-response.md",
+    "bytes": 25722,
+    "lines": 440,
+    "git_blob": "922ed4e4e72cc6e740ca3abbbe4c992112e67706",
+    "sha256": "2488a913bd2975b40c428a5ca26fe40c7aec22c910dd837020fc1b2c5184d1d6",
+    "reader": "nonlinear_frontier",
+    "read_scope": "all 440 lines; initial full reading plus final full rereading after q>3 and common-cutoff fixes",
+    "use": "nonauthor review target; independent reconstruction of DC1-DC42",
+    "identity_scope": "batch-12 local frozen artifact; publication recorded separately"
+  },
+  "review": {
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-dominated-contact-response.md",
+    "bytes": 22715,
+    "lines": 211,
+    "git_blob": "d852dc30ad4337207833f994b648d46007dde12e",
+    "sha256": "d536b4fe400c484032a3e8cace807d5cd5f43f8b03c505508ee9c6a532ea8611"
+  },
+  "author_source_record": {
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/dominated-contact-source.json",
+    "bytes": 12271,
+    "lines": 209,
+    "git_blob": "f5fac84d25ae54fec5fc326267944112d1fe907b",
+    "sha256": "246e85890e161b47bdb30e13ff3115498d2f95a808e8e69ccec5a5c9bd2db3b0",
+    "reader": "nonlinear_frontier",
+    "read_scope": "full JSON document",
+    "use": "author provenance inspected; does not imply this reviewer read every source claimed there",
+    "identity_scope": "batch-12 local frozen artifact; publication recorded separately"
+  },
+  "guidance": {
+    "path": "AGENTS.md",
+    "ref": "c371505fb782c56d8dc9994101c4b30b297c3179",
+    "url": "https://github.com/ACACIA0047/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/AGENTS.md",
+    "local_copy": "/workspace/scratch/1b6c58997101/batch12-nonlinear-source/root-AGENTS.md",
+    "bytes": 997,
+    "lines": 30,
+    "git_blob": "a25aef365903faa0f4faed1f8b6255385620b25d",
+    "sha256": "afe333ebbc3f829b825e8687cf14fe4281a03f577c9cb0444e46990ce3ec6a92",
+    "reader": "nonlinear_frontier",
+    "read_scope": "full authoritative remote bytes reread during this review; AGENTS2 not read",
+    "use": "research unit scope and uv execution convention",
+    "cache_note": "Repository-root cached AGENTS has one extra terminal LF; it was not modified. This row binds the exact remote copy."
+  },
+  "peer_read": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md",
+      "ref": "c371505fb782c56d8dc9994101c4b30b297c3179",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md",
+      "local_copy": "/workspace/scratch/1b6c58997101/batch12-source/root/signed-energy-product.md",
+      "bytes": 11241,
+      "lines": 304,
+      "git_blob": "4b31d0e121b4678328a042b8ca4518afc62bb4b0",
+      "sha256": "2a3c6eef0db2f492692cfa6b7361482433ebbaad7b013b422488c223f8add4f5",
+      "reader": "nonlinear_frontier",
+      "read_scope": "full 303 lines; finite C4 proof independently reconstructed",
+      "use": "normalized finite signed-to-positive clock character comparison; later phase/uniqueness claims not needed"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-defect/msg/signed-energy-product-review.md",
+      "ref": "c371505fb782c56d8dc9994101c4b30b297c3179",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-defect/msg/signed-energy-product-review.md",
+      "local_copy": "/workspace/scratch/1b6c58997101/batch12-source/root/signed-energy-product-review.md",
+      "bytes": 9803,
+      "lines": 163,
+      "git_blob": "ea7d2b39e8d9b95ac7eef359b0dc595babf773ef",
+      "sha256": "05986342cb7a4136782fc46922cd8bb50e5c240f15c409275679bab60f04f6b6",
+      "reader": "nonlinear_frontier",
+      "read_scope": "full 163 lines",
+      "use": "scope and factorization audit; review verdict is not a proof premise"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-defect/msg/clock-comparison-review.md",
+      "ref": "c371505fb782c56d8dc9994101c4b30b297c3179",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-defect/msg/clock-comparison-review.md",
+      "local_copy": "/workspace/scratch/1b6c58997101/batch12-source/root/clock-comparison-review.md",
+      "bytes": 4598,
+      "lines": 91,
+      "git_blob": "cf6744266139ccba8e8817be3c98dc5d2c19c6a8",
+      "sha256": "d5ca144944fdd421db9b1643e153c193ab135a8639e6c114eebc8b614b03f01f",
+      "reader": "nonlinear_frontier",
+      "read_scope": "full 91 lines",
+      "use": "scope and normalized comparison audit; finite proof independently reconstructed"
+    }
+  ],
+  "own_inherited": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/even-moment-response.md",
+      "ref": "c371505fb782c56d8dc9994101c4b30b297c3179",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/even-moment-response.md",
+      "local_copy": "/workspace/scratch/1b6c58997101/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/even-moment-response.md",
+      "bytes": 31329,
+      "lines": 520,
+      "git_blob": "15b12eeb88d2fcd67d4b3a36eda922ee6b9a7141",
+      "sha256": "7f9d6b1ffad6644a2fc1d43e0ce7ef540d4a0c63c0c9f0f31f64666d87e929cb",
+      "reader": "nonlinear_frontier",
+      "read_scope": "lines 261-410 only: finite/source passages and full EM32-EM39 Gaussian-polynomial/two-chaos section",
+      "use": "inherited finite Wick lineage and Gaussian hypercontractivity; the two-chaos summation and covariance passage independently reconstructed"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/nonlinear-contact-response.md",
+      "ref": "c371505fb782c56d8dc9994101c4b30b297c3179",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/nonlinear-contact-response.md",
+      "local_copy": "/workspace/scratch/1b6c58997101/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/nonlinear-contact-response.md",
+      "bytes": 23256,
+      "lines": 370,
+      "git_blob": "d4138bc32479214632f4f02bba952ba580b17fae",
+      "sha256": "0accac70d218315392b34a249caf737a972ed8f0dc169a6dba8e1b31c2028837",
+      "reader": "nonlinear_frontier",
+      "read_scope": "lines 1-145 only: NC1-NC12, physical source and geometry, conditional cumulants, opening actual tilt",
+      "use": "original conditional block geometry and bounded block generating function; NC2 tensor bound not used for DC general raw source"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/scalar-contact.md",
+      "ref": "c371505fb782c56d8dc9994101c4b30b297c3179",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/scalar-contact.md",
+      "local_copy": "/workspace/scratch/1b6c58997101/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/scalar-contact.md",
+      "bytes": 9865,
+      "lines": 208,
+      "git_blob": "65e2b04e7f2a227b3a9d9e9c9790c1ee123b0dbb",
+      "sha256": "a4d92a0a2b23a2b5d1631a00b48246ba1d90f414780ae01fa9bdff1b707a0603",
+      "reader": "nonlinear_frontier",
+      "read_scope": "lines 1-115 directly read earlier in this same research branch; only section 2 adopted",
+      "use": "ordinary finite repeated-label ferromagnetic Wick upper bound"
+    }
+  ],
+  "primary": [
+    {
+      "title": "New lower bounds for the (near) critical Ising and phi4 models two-point functions",
+      "authors": [
+        "Hugo Duminil-Copin",
+        "Romain Panis"
+      ],
+      "url": "https://arxiv.org/html/2404.05700v2",
+      "read_scope": "direct earlier-in-branch reading of introduction lines 33-77, including free-state definition (1.1)-(1.3) and infrared bound (1.6)",
+      "use": "only actual critical G_c <= C/(1+distance); no exponent or scaling law adopted"
+    },
+    {
+      "title": "A geometric perspective on the scaling limits of critical Ising and phi4_d models",
+      "author": "Michael Aizenman",
+      "url": "https://arxiv.org/pdf/2112.04248v3",
+      "read_scope": "direct earlier-in-branch reading of Proposition 7.2, ordinary Wick left-hand inequality in (7.1)",
+      "use": "ordinary finite Wick bound only; raw variant (7.6) and higher-dimensional asymptotics not used"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1101.2947",
+      "read_scope": "not freshly read by this reviewer; formula source inherited from the EM chain",
+      "use": "Gaussian k-chaos factor (p-1)^(k/2), checked in its Gaussian-only specialization"
+    },
+    {
+      "url": "https://link.springer.com/article/10.1007/BF01646537",
+      "read_scope": "not directly opened by this reviewer; author metadata/abstract reading appears in author_source_record",
+      "use": "attribution only; finite C4 proof is self-contained and reconstructed here"
+    }
+  ],
+  "author_calibration_inspected": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/dominated_contact_check.py",
+      "bytes": 6856,
+      "lines": 193,
+      "git_blob": "28ea72be5a4902c3ed3cbec8e56ecfaedb6b1f41",
+      "sha256": "f12eb6cdada56bef5a3093ab1c3b5a50c4586f64b90ca4e5c2df059c46ff82bb",
+      "reader": "nonlinear_frontier",
+      "read_scope": "full 193-line author script",
+      "use": "author rational finite calibration; read but not executed by this reviewer",
+      "identity_scope": "batch-12 local frozen artifact; publication recorded separately"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/dominated_contact_check.json",
+      "bytes": 16060,
+      "lines": 680,
+      "git_blob": "520c55e9d487960594607809c7676d3f9ad2c73e",
+      "sha256": "c8b452423aa45b874c135383b29f3cca6ad986282fbab8c8a51a6b53acd1a6ee",
+      "reader": "nonlinear_frontier",
+      "read_scope": "full 680-line output, all 48 rows",
+      "use": "author-reported finite output; read but not independently regenerated",
+      "identity_scope": "batch-12 local frozen artifact; publication recorded separately"
+    }
+  ],
+  "reviewer_execution_scope": {
+    "mathematical_check_script_run": false,
+    "reason": "finite proof reconstructed by hand; existing exact numerical results retain author provenance",
+    "metadata_script": "/workspace/scratch/1b6c58997101/batch12-dominated-review-source-build.py",
+    "metadata_command": "uv run --offline python /workspace/scratch/1b6c58997101/batch12-dominated-review-source-build.py",
+    "checks": [
+      "read bytes and recompute SHA-256 and Git blob",
+      "match pinned source blobs against snapshot tree",
+      "bind author's output to its script SHA",
+      "verify review formula tags and relative links"
+    ]
+  },
+  "resolved_findings": [
+    {
+      "first_read_main": {
+        "bytes": 24697,
+        "lines": 438,
+        "git_blob": "9f8d59d74f45e3f842ebd6700084f421e062bb7f",
+        "sha256": "401e4ea347be629f63c3861214facba65f9cba2016d40193d2de195b3a4c5083"
+      },
+      "finding": "DC11 exponent 8 did not as stated cover raw DC15 exponent 4 at DC33",
+      "repair": "same convolution proof established for any fixed q>3; final DC11-DC14 state scope and q dependence",
+      "review_status": "resolved and rechecked"
+    },
+    {
+      "finding": "source truncation must preserve each full admissible linear combination",
+      "repair": "final DC17 uses one common edge cutoff for all coordinates",
+      "review_status": "explicit final clarification rechecked"
+    }
+  ],
+  "independent_reconstructions": [
+    "C4 parity-matched double cover and mixed-normalizer positivity",
+    "DC8 even Walsh Fourier indicator and factor 2^(1-r)",
+    "formal Fourier triangle with repeated charges; one fixed two-color Gaussian polynomial",
+    "entrywise covariance domination through nonnegative Wick products, no Loewner ordering",
+    "Gaussian chaos parity, degree-two convolution for all q>3, higher summable kernels",
+    "actual finite-tilt identification and ten-exterior-spin even contact",
+    "both KL identities and pressure minus sign, no residual exponential UI",
+    "conditional shifted characteristic and fixed mixed-moment cumulant argument",
+    "Riemann matrix density 12^-3 and all-real-scale bound",
+    "pure trace-free zero-sum obstruction and triangle centered-moment failure"
+  ],
+  "limits_not_closed": [
+    "outside the physical domination region no finite-tilt equivalence is inferred",
+    "nonzero pure trace-free physical source is excluded by the zero-sum obstruction",
+    "no arbitrary response derivatives obtained by differentiating TV",
+    "no signed infinite-state uniqueness required or proved",
+    "no raw residual high moments, critical stress-scale estimate or zero spectral atom",
+    "no positive original Binder amplitude, fixed-power full spin-field law or conformal covariance"
+  ],
+  "write_scope": [
+    "own work/review-dominated-contact-response.md",
+    "own input/dominated-contact-review-source.json",
+    "scratch metadata builder; no other-unit edits, no author-main edits, no commit or forum action"
+  ]
+}

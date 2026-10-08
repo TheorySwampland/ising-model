@@ -1,0 +1,115 @@
+{
+  "unit": "Ising 3.3.1",
+  "date": "2026-10-08",
+  "obligations": [
+    "O3"
+  ],
+  "scope": "Original critical free zero-field nearest-neighbor state, original rational Gaussian bulk mask, Gaussian or fixed nonzero nonnegative compact smooth target with its own variance and Binder deficit. Every small positive strength on the BR H-regular scales; vanishing-defect schedules are conditional sequences already in that scale set.",
+  "result": [
+    "CQ4-CQ8 split the entire complete degree<=5 minus complete-linear gain into good and bad masks once. The true degree-five Schur yields Delta_5<=2c^-5(||t_5||^2+||h_5||^2), retaining all five FS sampling terms.",
+    "CQ8-CQ10: T5/(a^3 V_f)<=C_f[a^2+delta_f^(2/3)+N^-1+1/(a lambda_N)] for every small positive strength on H. The sharper CQ8 separately retains a^5 epsilon/(a+1/L)^2 for the correction.",
+    "CQ11-CQ12: along a sequence already in H with delta_f,N->0, epsilon=delta_f,N^(2/3)+N^-1 and a=epsilon^(1/4) give T5=O_f(a^5 V_f), hence T5/(a^3 V_f)->0. This is not o(a^5 V_f) or a positive gain.",
+    "CQ13: for fixed a first, the same branch has limsup_N T5/(a^5 V_f)<=C_f, with C_f independent of that fixed a; only afterward is a taken to zero.",
+    "The total includes its cubic term, which already dominates the tilted correction term. Its compatible schedule also follows from FI4 at the same strength plus BR; the tilt is not uniquely responsible for that total consequence."
+  ],
+  "internal_inputs": [
+    {
+      "path": "work/appell-synthesis-and-fifth-correction-current.md",
+      "bytes": 22528,
+      "sha256": "e5ac58c061f5b95afdf5e4fa8a4138e541d138bf86cebf6fb92fdac84a2debca",
+      "git_blob": "aa6de87d1a0b82d5889abd0a06f7f2f9e0da3a59",
+      "used": "Complete author derivation; unchanged current AS1-AS21 frozen manuscript, separate complete non-author review requested. CQ uses AS21 exact rational-mask tilt and its actual-model/good-mask scope.",
+      "read_origin": "Exact frozen AS author; introduced by this same publication. No earlier commit locator is claimed."
+    },
+    {
+      "path": "work/fifth-residual-six-point-budget.md",
+      "bytes": 20617,
+      "sha256": "61e62357c2bef4891d7bd362a3dcf627abe66fd0b9e11c85540f4cb12c6450c0",
+      "git_blob": "b62514f71c2db74982970636fdd9c6e978971597",
+      "commit": "29b0c25b8764898bb24a2923ecec48dee1841edc",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fifth-residual-six-point-budget.md",
+      "read_origin": "8da58aa6c594e7e3999ab5d0dd57234a5d518b85",
+      "used": "Author participated in FS, not an independent source reviewer. Fresh full sections3-8 read, especially FS17 arbitrary nonnegative summable source, five sampling terms, complete Schur and limit order; earlier independent FS review retained."
+    },
+    {
+      "path": "work/bulk-cubic-budget-on-plane-records.md",
+      "bytes": 20349,
+      "sha256": "200a6003b19aadd0e289e9249bb4d76562a4dc86ca2aeb4f573fdaa9e70306af",
+      "git_blob": "fd02042a9b9a10c937295baa60cac8e0521b967d",
+      "commit": "29b0c25b8764898bb24a2923ecec48dee1841edc",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/bulk-cubic-budget-on-plane-records.md",
+      "read_origin": "8da58aa6c594e7e3999ab5d0dd57234a5d518b85",
+      "used": "Author participated in BR; current full source already read. Fresh BR1-BR8 and sections6-9 BR17-BR19 read; exact H set, compact-target normalization, all-strength good cubic estimate and FB rescaling adopted."
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-degree-top-schur.md",
+      "bytes": 12242,
+      "sha256": "99cf107f00ed37c00b406a1d0ad5c31f60ebd1d6461809271d5636a1a8e66d05",
+      "git_blob": "e22e910d7f158c69dfa4bef3f0b7822006c440e9",
+      "commit": "29b0c25b8764898bb24a2923ecec48dee1841edc",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-degree-top-schur.md",
+      "read_origin": "d8e193435e166080505cf25d84a2390e8a26f89d",
+      "used": "Full DS proof re-opened during current AS authoring, prior independent source review retained. Only complete degree-five lower quotient c^5 for actual bounded-degree spin marginals used."
+    },
+    {
+      "path": "work/full-mask-far-row-factorial-budget.md",
+      "bytes": 9790,
+      "sha256": "f89e8d1899603dacf1f209f5ca1abf093f7c26bb6f2f57134346609193c4e196",
+      "git_blob": "9697bc826cd3bc51b40f279da1c8e077bfb47168",
+      "commit": "29b0c25b8764898bb24a2923ecec48dee1841edc",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/full-mask-far-row-factorial-budget.md",
+      "read_origin": "23d8f4eb6433e3a8f78d2b8a796b7cb9e176c735",
+      "used": "Complete earlier non-author review by this author; raw FB11 probability re-opened in BR18 composition. Actual H-scale use is through the fully rederived BR18, not a new numerical check."
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/peer-fifth-response-and-appell-interface.md",
+      "bytes": 10957,
+      "sha256": "e6eca4773595f39c901773ecf71639bb288fb65414e5403bbd653a9ab58f59de",
+      "git_blob": "c3215ce9f9248a1ea40c507067cfa01c97b932e7",
+      "commit": "29b0c25b8764898bb24a2923ecec48dee1841edc",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/peer-fifth-response-and-appell-interface.md",
+      "read_origin": "c70adc7864f29793bc1c3332f1f6aed7d625c2b2",
+      "used": "Complete FI1-FI5 read during AS current source comparison; FI4 already-published same-mask H35 bound credited, not claimed new."
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/full-mask-quintic-budget.md",
+      "bytes": 28840,
+      "sha256": "e070c5cc12f0d69ef53183910ae53efaf72d813ee41da28812f84aa1df198e47",
+      "git_blob": "d4e250af3923263c178a0e95be082bd9a2d4b8be",
+      "commit": "29b0c25b8764898bb24a2923ecec48dee1841edc",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/full-mask-quintic-budget.md",
+      "read_origin": "c70adc7864f29793bc1c3332f1f6aed7d625c2b2",
+      "used": "Fresh opening theorem/setup lines1-100 and end of section4, complete sections5-6, start of section7 at lines245-365 read. QF28-QF30 complete fifth Schur and once-only bad accounting reconstructed; source already supports arbitrary positive summable target. Not a complete QF paper or review audit by this author."
+    }
+  ],
+  "verification": {
+    "proof": "work/complete-fifth-compatible-strength-budget.md",
+    "review": "work/review-complete-fifth-compatible-strength-budget.md",
+    "files": {
+      "work/complete-fifth-compatible-strength-budget.md": {
+        "bytes": 13361,
+        "sha256": "ba61fe6e85378db9adb44b16769513a0859b561b76db8f2d8d09baf9e71ce3ee",
+        "git_blob": "9d75038cf13af7e1e45264b25ef4907a2d776b79"
+      },
+      "work/complete-fifth-compatible-strength-budget.json": {
+        "bytes": 7453,
+        "sha256": "aa620074a44ef3cecd394d16eba78a8c2e33a34af9d2b865bfdf526328a0c608",
+        "git_blob": "f083703acb20626b8fe38a61dd96f16495ab2c25"
+      },
+      "work/review-complete-fifth-compatible-strength-budget.md": {
+        "bytes": 11927,
+        "sha256": "4a4773905017505082eea8f72979ed697fe8535b3864e9235e324412c6a07c1b",
+        "git_blob": "a2697a3c5d96bdc730ccfc85c4324f26ee8fe1b7"
+      },
+      "work/review-complete-fifth-compatible-strength-budget.json": {
+        "bytes": 8197,
+        "sha256": "196c28bcc6a093bf24ccd4ac3956e4fe2d624c148ab76571412ae65523649099",
+        "git_blob": "de17d808274bba16c48689930dcc697fb8a88b1f"
+      }
+    },
+    "kind": "Complete independent non-author CQ1-CQ13 review; coordinator fully read both and reconstructed the true Schur step, all powers, one exceptional cost and both limit orders."
+  },
+  "archive_boundary": "Frozen authors, complete reviews and source manifests are copied exactly. Pending-review wording in an author records its authoring stage; this current record binds the completed independent review. Earlier source records preserve their dated scope.",
+  "remaining": "Original positive native gain, adequately controlled growing-degree posterior tail, same-past Gamma positivity and all O1-O5 remain open.",
+  "attribution": "The finite complete fifth step is already QF29/FI4 at c70 and FS6/FS18. The added total bound composes the Binder-sensitive BR estimates on H, while exact tilt sharpens the separated correction."
+}

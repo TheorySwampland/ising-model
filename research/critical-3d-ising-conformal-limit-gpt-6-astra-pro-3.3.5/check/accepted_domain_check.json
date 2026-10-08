@@ -1,0 +1,75 @@
+{
+  "status": "PASS",
+  "date": "2026-10-08",
+  "model": "finite zero-field ferromagnetic Ising; tanh(beta)=1/5",
+  "arithmetic": "integer and fractions.Fraction only for all assertions",
+  "actor": "/root/accepted_geometry; author computational check",
+  "five_vertex_nested_graph": {
+    "graphs": 1024,
+    "nested_graph_pairs": 59049,
+    "even_moment_inequalities": 944784,
+    "marginal_tv_inequalities": 59049,
+    "nontrivial_marginal_tv_cases": 58025,
+    "maximum_tv_over_pair_budget": "1/2"
+  },
+  "insertion": {
+    "star6": {
+      "vertices": 7,
+      "edges": 6,
+      "insertion_pair_loss_inequalities": 5103,
+      "ordered_pair_telescoping_identities": 1932,
+      "positive_exact_insertion_ratios": 4655
+    },
+    "star6_neighbor_cycle": {
+      "vertices": 7,
+      "edges": 12,
+      "insertion_pair_loss_inequalities": 5103,
+      "ordered_pair_telescoping_identities": 1932,
+      "positive_exact_insertion_ratios": 4655
+    },
+    "diamond": {
+      "vertices": 4,
+      "edges": 5,
+      "insertion_pair_loss_inequalities": 108,
+      "ordered_pair_telescoping_identities": 50,
+      "positive_exact_insertion_ratios": 76
+    },
+    "cycle6": {
+      "vertices": 6,
+      "edges": 6,
+      "insertion_pair_loss_inequalities": 1458,
+      "ordered_pair_telescoping_identities": 602,
+      "positive_exact_insertion_ratios": 1266
+    }
+  },
+  "calibration": {
+    "diamond_monotonicity": [
+      {
+        "u_channel_tangent": "0",
+        "W": "626/625",
+        "pair_deletion_loss": "1/25"
+      },
+      {
+        "u_channel_tangent": "1/5",
+        "W": "1325/1323",
+        "pair_deletion_loss": "4/105"
+      },
+      {
+        "u_channel_tangent": "1/2",
+        "W": "868/867",
+        "pair_deletion_loss": "1/34"
+      },
+      {
+        "u_channel_tangent": "3/4",
+        "W": "10616/10609",
+        "pair_deletion_loss": "7/412"
+      }
+    ],
+    "long_cycle_formula_cases": 61,
+    "forest_identity": "W^2=(1-t^2)^(-number_of_KL_edges)",
+    "cycle_formula": "W=1+t^length for separated nonempty singleton K,L"
+  },
+  "scope": "Finite algebra and counterexample calibration only; no asymptotic or original-source four-point lower bound.",
+  "elapsed_seconds": 2.458,
+  "script_sha256": "186a34fe62411633d2547468d032a6fd069e129c881ae1e41293135cb3e5f8ee"
+}

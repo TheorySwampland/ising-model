@@ -1,0 +1,281 @@
+{
+  "unit": "Ising 3.3.5",
+  "batch": 12,
+  "date_UTC": "2026-10-08",
+  "reviewer": "/root/accepted_geometry",
+  "author": "/root/nonlinear_frontier",
+  "status": "PASS within the declared original-native, positive-envelope and adopted fixed-scale NP scopes; no unresolved mathematical revision",
+  "snapshot_ref": "c371505fb782c56d8dc9994101c4b30b297c3179",
+  "snapshot_tree": "ec0e714d875241d8fac8bef13039330dafee4fa8",
+  "reviewed_main": {
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/nonlinear-prediction-response.md",
+    "bytes": 25274,
+    "lines": 572,
+    "git_blob": "ee37977f9e835bf372755a938c4a5870130ca8f0",
+    "sha256": "afe19999c84c546e7c738be60392e2385859168a55c74bb228a5516fe85a09f1"
+  },
+  "reviewed_author_source": {
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/nonlinear-prediction-source.json",
+    "bytes": 19003,
+    "lines": 294,
+    "git_blob": "57c7b5f404a0be235a79df9666629a8501365001",
+    "sha256": "572fe1069dcabda2fa9ff66a3a2cfb491e26e3214e68191ab2df2d2294a5e4ff"
+  },
+  "review_artifact": {
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-nonlinear-prediction-response.md",
+    "bytes": 25681,
+    "lines": 358,
+    "git_blob": "a21a8a9bcb895e567cf91a3bf7454d4fe040a8a3",
+    "sha256": "bd9955755d5995e1bb5861f35adb829eb7d4e1ff855ab42cab9aa1d9be9fbe25"
+  },
+  "complete_author_proof_read": {
+    "initial_frozen_main": {
+      "bytes": 24607,
+      "lines": 570,
+      "git_blob": "a3666966a972a047ec855f724381dccb54527115",
+      "sha256": "d6f0fcb257ce97028c72b20ef579e0406362ab366f34dd906c1588f35191ca0a"
+    },
+    "scope": "All NPR1-NPR30 and all source/limit/reproducibility paragraphs read. Every displayed claim reconstructed independently of author script.",
+    "final_clarification_reread": [
+      "Section 3 original odd-edge native component, two physical marks at a=b, isolated root allowed, empty parity/vacuum-source branch retained",
+      "Section 7 inverse witness uses C>0; C=0 target is constant and no division is performed"
+    ],
+    "author_source_read": "Entire initial author source; final added NA row, final fingerprints and clarification record reread. The author's own broader reading scopes do not become this reviewer's scopes.",
+    "final_tag_check": "All 30 NPR tags present exactly once."
+  },
+  "proof_reconstructions": [
+    "Finite mixed-field monotone heat-bath coupling under the same pins; pointwise Lipschitz jump comparison; exact binary-spin martingale increments and orthogonality",
+    "Nonnegative source envelope for signed finite probe vectors; finite predictable reveals allowed, spin-dependent peek masks excluded",
+    "NP conditional partition-ratio variance remainder is entrywise; nonnegative source smearing controls full posterior, not merely Schur predictor",
+    "Original native current independent of the separately sampled original spin law; repeat endpoint marks preserved; full C is only an independent seed",
+    "Actual deleted-domain inside densities s*a^2 and s*a*b stay distinct; Cauchy-Schwarz and Jensen give 2*delta-delta^2",
+    "Ordinary repeated-label Wick moment upper bound, cosh/mgf sum, unconditional sub-Gaussian tail",
+    "One-dimensional posterior W1 through uniform smoothing and CDF integration before expectation, no E/sup swap",
+    "Fixed-power clipping and exponential L2 tail with fixed k, no observer polynomial degree-tail implication",
+    "Compact countable probe family with one positive Gaussian envelope and finite uniform nets before scale limit",
+    "Positive-definite G*w, exact Gaussian convolution and real-N theta lower bound; singleton hit mass gives O(|T|/N) independent-pin budget",
+    "Actual nested native-boundary restriction projections, positive-C inversion and genuinely separated finite-graph Markov covariance",
+    "Independent analytic four-cycle signed-source variance 1296/42025 and six-vertex induced-tree score loss 256/24057",
+    "Finite pin atoms before free-volume passage, fixed-source native localization, original endpoint cutoff, then real source scale; no general conditional-expectation weak-continuity substitution"
+  ],
+  "sources": [
+    {
+      "id": "NP",
+      "repository": "ACACIA0047/ising-model",
+      "ref": "c371505fb782c56d8dc9994101c4b30b297c3179",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-prediction-hit-kernel.md",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-prediction-hit-kernel.md",
+      "local_copy": "/workspace/scratch/1b6c58997101/batch12-nonlinear-source/native-prediction-hit-kernel.md",
+      "bytes": 33729,
+      "lines": 532,
+      "git_blob": "fe778f350455c9d04d3357d7e81571d00ab7e121",
+      "sha256": "3992a70e7c5bd9f0bd165ef1d6d81c19a0b47c735bf3fab46c5000f36b77ca70",
+      "complete_bytes_verified_against_tree": true,
+      "reader": "/root/accepted_geometry",
+      "actual_read_scope": "Lines 1-273 and 458-532 (EOF), with focused rereads of native definitions, deterministic hitting/prediction and native/augmented ratios; lines 274-457 not audited.",
+      "adoption_scope": "Independently reconstruct finite NP1-NP15 used by NPR, including full posterior entrywise upper bound, original native/augmented comparison and singleton identity; inspect section 7 adopted finite-source/free-volume/full-source interface. No two-hub/gluing theorem adopted."
+    },
+    {
+      "id": "NP-review",
+      "repository": "ACACIA0047/ising-model",
+      "ref": "c371505fb782c56d8dc9994101c4b30b297c3179",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-native-prediction-hit-kernel.md",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-native-prediction-hit-kernel.md",
+      "local_copy": "/workspace/scratch/1b6c58997101/batch12-nonlinear-source/review-native-prediction-hit-kernel.md",
+      "bytes": 25106,
+      "lines": 278,
+      "git_blob": "0487dcd3619dda5047e12446958ced8483bcabc9",
+      "sha256": "7a2de9fb2c47840144cc3e680d700ee3ed0341625dbfd4d196e9053d4caf00ff",
+      "complete_bytes_verified_against_tree": true,
+      "reader": "/root/accepted_geometry",
+      "actual_read_scope": "Lines 1-142 and 205-278 (EOF), including canonical final binding; lines 143-204 not audited.",
+      "adoption_scope": "Check exact normalizers, retained marks, signed-field remainder and fixed-scale passage. Review status is not a proof premise."
+    },
+    {
+      "id": "CP",
+      "repository": "ACACIA0047/ising-model",
+      "ref": "c371505fb782c56d8dc9994101c4b30b297c3179",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/conditional-boundary-projection-continuity.md",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/conditional-boundary-projection-continuity.md",
+      "local_copy": "/workspace/scratch/1b6c58997101/batch12-nonlinear-source/conditional-boundary-projection-continuity.md",
+      "bytes": 17943,
+      "lines": 264,
+      "git_blob": "6502f046c222f34dda3718408c8605705b318bc5",
+      "sha256": "6dcc76c4f087674251768dcb9741a857ebd8a70391d3442b89b1113e4e63871b",
+      "complete_bytes_verified_against_tree": true,
+      "reader": "/root/accepted_geometry",
+      "actual_read_scope": "Entire 264-line source.",
+      "adoption_scope": "Reconstruct CP1-CP17, continuous-decoder qualification and fixed-dimension/fixed-noise limit order; no actual recovery-excess bound asserted."
+    },
+    {
+      "id": "CP-review",
+      "repository": "ACACIA0047/ising-model",
+      "ref": "c371505fb782c56d8dc9994101c4b30b297c3179",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-conditional-boundary-projection-continuity.md",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-conditional-boundary-projection-continuity.md",
+      "local_copy": "/workspace/scratch/1b6c58997101/batch12-nonlinear-source/review-conditional-boundary-projection-continuity.md",
+      "bytes": 11455,
+      "lines": 115,
+      "git_blob": "8194bd713f80324abc4cc8d76b283f2868547da2",
+      "sha256": "a3f40193b61af6b75b3a924712ac0b66c03dfa746b9f3508ca021548bbb060cc",
+      "complete_bytes_verified_against_tree": true,
+      "reader": "/root/accepted_geometry",
+      "actual_read_scope": "Entire 115-line review.",
+      "adoption_scope": "Cross-check conditional-projection and corrected bounded-continuous decoder boundaries, not a new audit of every earlier dependency."
+    },
+    {
+      "id": "BL",
+      "repository": "ACACIA0047/ising-model",
+      "ref": "c371505fb782c56d8dc9994101c4b30b297c3179",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/bounded-lipschitz-posterior-pruning.md",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/bounded-lipschitz-posterior-pruning.md",
+      "local_copy": "/workspace/scratch/1b6c58997101/batch12-nonlinear-source/bounded-lipschitz-posterior-pruning.md",
+      "bytes": 14411,
+      "lines": 207,
+      "git_blob": "62bc3cac670f491badd8eb0ee1c277a9f7852b0b",
+      "sha256": "2be60ad1f5bf5edbfd6737e88580278b368d453928e02a6bcf51adb588631305",
+      "complete_bytes_verified_against_tree": true,
+      "reader": "/root/accepted_geometry",
+      "actual_read_scope": "Entire 207-line source.",
+      "adoption_scope": "Ordered-coupling and actual reveal martingale method, finite uniform net before random supremum. NPR proof does not use DSS, CR or SO quantitative budgets, whose full source chain was not reread."
+    },
+    {
+      "id": "Wick-local",
+      "repository": "ACACIA0047/ising-model",
+      "ref": "c371505fb782c56d8dc9994101c4b30b297c3179",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/scalar-contact.md",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/scalar-contact.md",
+      "local_copy": "/workspace/scratch/1b6c58997101/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/scalar-contact.md",
+      "bytes": 9865,
+      "lines": 208,
+      "git_blob": "65e2b04e7f2a227b3a9d9e9c9790c1ee123b0dbb",
+      "sha256": "a4d92a0a2b23a2b5d1631a00b48246ba1d90f414780ae01fa9bdff1b707a0603",
+      "complete_bytes_verified_against_tree": true,
+      "reader": "/root/accepted_geometry",
+      "actual_read_scope": "Lines 1-115 of 208; only section 2 adopted.",
+      "adoption_scope": "Finite ordinary marked Wick upper bound, including coincident labels and nonnegative source smearing; no conditional power kernel or scaling-limit statement adopted."
+    },
+    {
+      "id": "NA-native-definition",
+      "repository": "ACACIA0047/ising-model",
+      "ref": "c371505fb782c56d8dc9994101c4b30b297c3179",
+      "path": "research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision.md",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision.md",
+      "local_copy": "/workspace/scratch/1b6c58997101/batch12-nonlinear-review-source/native-augmented-collision.md",
+      "bytes": 17077,
+      "lines": 368,
+      "git_blob": "2054dd3117b45bc616415c53e01df5fb7f92c416",
+      "sha256": "f85d153fc9622c73d73d17e35b404aa174f3ecf817cd85b04b685847df0818f6",
+      "complete_bytes_verified_against_tree": true,
+      "reader": "/root/accepted_geometry",
+      "actual_read_scope": "Targeted finite physical-law paragraphs: original ordered source pairs, retained repeated physical marks and original marked odd-component record. Complete bytes fetched through GitHub, but not a complete proof read.",
+      "adoption_scope": "Clarify diagonal source channel only. First-current crossing counts remain even and the odd-edge native graph is unchanged; no replacement by positive-support or augmented graph. Later conditional power/mass/boundary statements not audited or adopted."
+    }
+  ],
+  "primary_sources": [
+    {
+      "title": "A geometric perspective on the scaling limits of critical Ising and phi4_d models",
+      "author": "Michael Aizenman",
+      "version": "arXiv:2112.04248v3, 2022-10-03",
+      "url": "https://arxiv.org/pdf/2112.04248v3",
+      "reader": "/root/accepted_geometry",
+      "actual_read_scope": "Direct PDF open and find: title/version area; Proposition 7.2, (7.1) ordinary Wick left inequality. Parsed lines 1040-1051 targeted. Surrounding search context was returned but not adopted.",
+      "used": "Ordinary nonnegative-source Wick bound; finite repeated-label proof separately reconstructed.",
+      "not_adopted": "Printed raw-moment remainder (7.6), complete Gaussian limit criterion, higher-dimensional triviality.",
+      "tool_refs": [
+        "turn287view1",
+        "turn288view0",
+        "turn288view1"
+      ]
+    },
+    {
+      "title": "New lower bounds for the (near) critical Ising and phi4 models two-point functions",
+      "authors": [
+        "Hugo Duminil-Copin",
+        "Romain Panis"
+      ],
+      "version": "arXiv:2404.05700v2, 2025-01-10",
+      "url": "https://arxiv.org/html/2404.05700v2",
+      "reader": "/root/accepted_geometry",
+      "actual_read_scope": "Direct HTML open; introduction parsed lines 33-77 including free-box prescription (1.1)-(1.3) and actual infrared upper bound (1.6).",
+      "used": "At d=3, beta=beta_c, original free critical G(x) <= C/(1+|x|).",
+      "not_adopted": "Pure-power amplitude, regular variation, new lower-bound exponents or any actual native-record positive witness.",
+      "tool_refs": [
+        "turn287view0"
+      ]
+    }
+  ],
+  "calibration": {
+    "author_script": {
+      "path": "/workspace/scratch/1b6c58997101/batch12-nonlinear-check.py",
+      "bytes": 7199,
+      "lines": 171,
+      "git_blob": "dc2f2e3822b93732e21f043a617daf433728c8a7",
+      "sha256": "f0b8515a0e3abba7c821be6c44d7041f84a909a6d3a2f3ad45808d02d86fdb29"
+    },
+    "author_report": {
+      "path": "/workspace/scratch/1b6c58997101/batch12-nonlinear-check.json",
+      "bytes": 3458,
+      "lines": 198,
+      "git_blob": "82386159943850360a484f09d9efee6858b190b0",
+      "sha256": "91d3de4f1d2af1ad685489c0de08cd1b3861cd09dfaefa1a4d8635d1fd3ac802"
+    },
+    "inspection": "Entire 171-line script and 198-line JSON read; exact Fraction conditional-atom implementation and graph/field/target/observation counts checked.",
+    "author_claimed_execution": "uv run --offline python /workspace/scratch/1b6c58997101/batch12-nonlinear-check.py",
+    "independent_rerun": false,
+    "independent_analytic_checks": [
+      "Four-cycle: (25/41)*(16/41)*(1-16/25)^2 = 1296/42025",
+      "Six-vertex tree: (1/3)*(16/27)*(11/27)*(4/3-32/33)^2 = 256/24057",
+      "Exact optimal linear score coefficient (t+t^2)/(1+t^2+2*t^3), equal to 3/8 at t=1/3",
+      "Full positive-target posterior levels 0, +/-4/5, +/-10/7 identify the same finite partition as the linear leaf sum"
+    ],
+    "no_scale_limit_evidence": true,
+    "metadata_validation_only": "This build script checks JSON, UTF-8, delimiters, tags and exact file hashes; it is not a mathematical enumeration or a rerun of the author proof calibration."
+  },
+  "instruction_sources": [
+    {
+      "path": "AGENTS.md",
+      "ref": "c371505fb782c56d8dc9994101c4b30b297c3179",
+      "bytes": 997,
+      "lines": 30,
+      "git_blob": "a25aef365903faa0f4faed1f8b6255385620b25d",
+      "sha256": "afe333ebbc3f829b825e8687cf14fe4281a03f577c9cb0444e46990ce3ec6a92",
+      "read_scope": "Full exact remote guide read in this same agent's AD work; local guide reread in NPR continuation.",
+      "local_difference": "Local root guide has one extra terminal newline; it was not modified.",
+      "AGENTS2_read": false
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/ENTRY.md",
+      "ref": "c371505fb782c56d8dc9994101c4b30b297c3179",
+      "bytes": 4655,
+      "lines": 58,
+      "git_blob": "a8306ef1bd22bfb53c3f527d33689c1a1fe5aa53",
+      "sha256": "b40e7909c805639e17a2e0f9ffa95fda86f9eda1f4a1e99f20829ca25fca92ca",
+      "read_scope": "Entire file read by this same agent before AD work; preserved original problem and assigned write boundary for this NPR review."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/problem.md",
+      "ref": "c371505fb782c56d8dc9994101c4b30b297c3179",
+      "bytes": 2304,
+      "lines": 19,
+      "git_blob": "a7f72f81c2525372171d0ae3b6470d77a32bf8c6",
+      "sha256": "31ea07693014d989d8c1ad32ee69fce36a0a9407e9978ec1e393ff2d59848a4b",
+      "read_scope": "Entire file read by this same agent before AD work; preserved original problem and assigned write boundary for this NPR review."
+    }
+  ],
+  "not_claimed": [
+    "A new proof of the adopted full SV/HP/NA historical theorem chain",
+    "Identification of the independent native-spin experiment with an FK or coupled spin-current observation law",
+    "Any interchange of raw positive-support and odd-edge native records, including diagonal sources",
+    "A positive nonlinear native witness, Bayes risk gain, or actual boundary-recovery positive gap",
+    "Control of the separate independent full-mask posterior degree tail",
+    "NPR1 for arbitrary nested sigma-fields or signed target variance",
+    "Fixed-power all-real-mesh strong S-prime full law, uniqueness, non-Gaussian amplitude, or full conformal covariance"
+  ],
+  "write_scope": [
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-nonlinear-prediction-response.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/nonlinear-prediction-review-source.json",
+    "scratch only"
+  ],
+  "external_actions": "No other-unit modification, AGENTS2 read, Git commit or forum post."
+}

@@ -52,3 +52,21 @@ From this unit run uv run --offline python check/even-moment-finite-check.py, uv
 The first compares centered moments, independent-replica differences, and one fixed Gaussian polynomial at orders 2, 4, 6 for a signed degree-two/four function on a four-cycle, checking every allocation lattice condition. The second uses 115941 exact parity/occupancy states on a six-vertex seven-edge graph and checks activity, original source normalization, accepted conditional identities and rational supersolution constants. Both were run by their authors with uv run; root read their complete scripts/reports and copied them byte-exactly, without claiming a duplicate execution.
 
 The third is an explicitly author-side reverse audit, not the separate nonauthor proof review. It checks all 33867 simple labelled graphs with at most six vertices, 18248 labelled trees through seven vertices, independent actual-tree versus slot-polynomial coefficient counts, and 6231 long-cycle activity formulas. Its four explicit invalid simplifications are preserved in [accepted-graph-audit.md](../work/accepted-graph-audit.md). Root read the complete script and report without rerunning it. These exact finite tests do not prove the uniform graph theorem, a critical exponent or any original scaling limit.
+
+## Batch 12
+
+From this unit, run any requested finite calibration:
+
+- uv run --offline python check/dominated_contact_check.py
+- uv run --offline python check/nonlinear_prediction_check.py
+- uv run --offline python check/accepted_domain_check.py
+
+Each script uses only the standard library and writes its JSON beside itself. The nonlinear script's docstring preserves its original scratch invocation; the relative command above is the durable equivalent. Its bytes and original run output are unchanged.
+
+The dominated-contact script was run once by root as its author: 84 formal Fourier coefficient identities, all 16 signed four-cycle coupling patterns and three moment orders (48 centered/replica/clock/Gaussian chains), and an exact frustrated-triangle failure of centered positive-Ising variance domination. A single ten-monomial Gaussian polynomial is used at every order.
+
+The nonlinear-prediction script was run by nonlinear_frontier: 62,208 exact contraction inequalities over finite ferromagnetic graphs, including mixed fields, and two finite counterexamples. On the six-vertex induced NN tree the loss for the even Lipschitz target is exactly 256/24057 while the positive target's posterior mean is completely preserved by the optimal linear score. The identification of that score's sigma field is also proved analytically.
+
+The accepted-domain script was run by accepted_geometry: all 59,049 nested pairs of five-vertex graphs, 944,784 even-moment comparisons and 59,049 full-marginal TV bounds with sharp factor 1/2; local insertion and pair-loss checks on four graphs; forest, cycle and diamond calibrations. Elapsed time in its JSON describes the author's run and is not a deterministic mathematical datum.
+
+Root read both branch scripts and complete reports, then copied them byte-exactly into this directory. No duplicate root execution is claimed. Independent mathematical reviews are separate from all three author calibrations. No finite enumeration proves critical asymptotics, a positive original Binder gap or the original conformal limit.

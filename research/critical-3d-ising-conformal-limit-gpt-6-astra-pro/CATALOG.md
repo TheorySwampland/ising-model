@@ -1,18 +1,20 @@
 # Artifact catalogue
 
-Generated from the actual unit tree: 891 files. Inclusion indicates availability, not proof certification.
+Generated from the actual unit tree: 912 files. Inclusion indicates availability, not proof certification.
 
 [Research entry](ENTRY.md) | [Current status](output/status.md) | [Research registry](input/research-plan.json)
 
 Pending bundle members are described in the [recovery guide](input/recovery/README.md); they are not installed proof bodies.
 
-## Derivation and working note (204)
+## Derivation and working note (210)
 
 * [work/adaptive-overlap-defect-certificates.md](work/adaptive-overlap-defect-certificates.md)
 * [work/all-strength-gaussian-posterior.md](work/all-strength-gaussian-posterior.md)
 * [work/all-strength-original-target-cubic-budget.md](work/all-strength-original-target-cubic-budget.md)
 * [work/annealed-current-charge-trace.md](work/annealed-current-charge-trace.md)
 * [work/annealed-deletion-response-operator.md](work/annealed-deletion-response-operator.md)
+* [work/appell-synthesis-and-fifth-correction-current.json](work/appell-synthesis-and-fifth-correction-current.json)
+* [work/appell-synthesis-and-fifth-correction-current.md](work/appell-synthesis-and-fifth-correction-current.md)
 * [work/articulation-current-transfer.md](work/articulation-current-transfer.md)
 * [work/augmentation-relay-log-modulus.md](work/augmentation-relay-log-modulus.md)
 * [work/augmented-iic-infinite-overlap.md](work/augmented-iic-infinite-overlap.md)
@@ -32,10 +34,14 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/bubble-marginal-endpoint-gaussianity.md](work/bubble-marginal-endpoint-gaussianity.md)
 * [work/bulk-cubic-budget-on-plane-records.md](work/bulk-cubic-budget-on-plane-records.md)
 * [work/bulk-pin-posterior-chaos.md](work/bulk-pin-posterior-chaos.md)
+* [work/c70-appell-quintic-intake/intake.json](work/c70-appell-quintic-intake/intake.json)
+* [work/c70-appell-quintic-intake/intake.md](work/c70-appell-quintic-intake/intake.md)
 * [work/cjn-free-response-repair.md](work/cjn-free-response-repair.md)
 * [work/collective-loop-compensation.md](work/collective-loop-compensation.md)
 * [work/common-posterior-bochner.md](work/common-posterior-bochner.md)
 * [work/common-source-forest-comparison.md](work/common-source-forest-comparison.md)
+* [work/complete-fifth-compatible-strength-budget.json](work/complete-fifth-compatible-strength-budget.json)
+* [work/complete-fifth-compatible-strength-budget.md](work/complete-fifth-compatible-strength-budget.md)
 * [work/component-likelihood-low-moment-budget.md](work/component-likelihood-low-moment-budget.md)
 * [work/concurrent-deletion-frontier-review.md](work/concurrent-deletion-frontier-review.md)
 * [work/connected-support-separator-obstruction.md](work/connected-support-separator-obstruction.md)
@@ -355,7 +361,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [checks/check_wired_source_brackets.py](checks/check_wired_source_brackets.py)
 * [checks/restore_handoff_sources.py](checks/restore_handoff_sources.py)
 
-## Input and decision registry (66)
+## Input and decision registry (72)
 
 * [input/certificate/cube-star-margin-recipe.json](input/certificate/cube-star-margin-recipe.json)
 * [input/certificates/overlapping-square-separator.json](input/certificates/overlapping-square-separator.json)
@@ -372,6 +378,8 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/peer-audits/a351-source-survey-pins.json](input/peer-audits/a351-source-survey-pins.json)
 * [input/peer-audits/all-degree-schur-review-bindings.json](input/peer-audits/all-degree-schur-review-bindings.json)
 * [input/peer-audits/all-strength-original-target-cubic-review-bindings.json](input/peer-audits/all-strength-original-target-cubic-review-bindings.json)
+* [input/peer-audits/appell-development-provenance.json](input/peer-audits/appell-development-provenance.json)
+* [input/peer-audits/appell-development-snapshot.txt](input/peer-audits/appell-development-snapshot.txt)
 * [input/peer-audits/binder-cubic-995-source.txt](input/peer-audits/binder-cubic-995-source.txt)
 * [input/peer-audits/bulk-cubic-plane-records-author-manifest.json](input/peer-audits/bulk-cubic-plane-records-author-manifest.json)
 * [input/peer-audits/bulk-cubic-plane-records-review-bindings.json](input/peer-audits/bulk-cubic-plane-records-review-bindings.json)
@@ -417,6 +425,10 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/peer-audits/review-tenth-uniform-cubic-publication.md](input/peer-audits/review-tenth-uniform-cubic-publication.md)
 * [input/peer-audits/review-thirteenth-checker-fixture.json](input/peer-audits/review-thirteenth-checker-fixture.json)
 * [input/peer-audits/review-thirteenth-checker-fixture.md](input/peer-audits/review-thirteenth-checker-fixture.md)
+* [input/peer-audits/review-thirteenth-clock-raising-publication-final30-addendum.json](input/peer-audits/review-thirteenth-clock-raising-publication-final30-addendum.json)
+* [input/peer-audits/review-thirteenth-clock-raising-publication-final30-addendum.md](input/peer-audits/review-thirteenth-clock-raising-publication-final30-addendum.md)
+* [input/peer-audits/review-thirteenth-clock-raising-publication.json](input/peer-audits/review-thirteenth-clock-raising-publication.json)
+* [input/peer-audits/review-thirteenth-clock-raising-publication.md](input/peer-audits/review-thirteenth-clock-raising-publication.md)
 * [input/peer-audits/review-twelfth-joint-fifth-publication.json](input/peer-audits/review-twelfth-joint-fifth-publication.json)
 * [input/peer-audits/review-twelfth-joint-fifth-publication.md](input/peer-audits/review-twelfth-joint-fifth-publication.md)
 * [input/peer-audits/shifted-current-seed-94-source.txt](input/peer-audits/shifted-current-seed-94-source.txt)
@@ -447,12 +459,14 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/recovery/payload-17.b64](input/recovery/payload-17.b64)
 * [input/recovery/unavailable-rooted-contact.json](input/recovery/unavailable-rooted-contact.json)
 
-## Proof review (111)
+## Proof review (115)
 
 * [work/review-all-degree-schur-intake-and-budget.md](work/review-all-degree-schur-intake-and-budget.md)
 * [work/review-all-strength-original-target-cubic-budget.md](work/review-all-strength-original-target-cubic-budget.md)
 * [work/review-annealed-charge-trace.md](work/review-annealed-charge-trace.md)
 * [work/review-annealed-deletion-response.md](work/review-annealed-deletion-response.md)
+* [work/review-appell-synthesis-and-fifth-correction-current.json](work/review-appell-synthesis-and-fifth-correction-current.json)
+* [work/review-appell-synthesis-and-fifth-correction-current.md](work/review-appell-synthesis-and-fifth-correction-current.md)
 * [work/review-augmentation-relay-log-modulus.md](work/review-augmentation-relay-log-modulus.md)
 * [work/review-augmented-iic-infinite-overlap.md](work/review-augmented-iic-infinite-overlap.md)
 * [work/review-bag-tree-overlap.md](work/review-bag-tree-overlap.md)
@@ -465,6 +479,8 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/review-bulk-cubic-budget-on-plane-records.md](work/review-bulk-cubic-budget-on-plane-records.md)
 * [work/review-common-posterior-bochner.md](work/review-common-posterior-bochner.md)
 * [work/review-common-source-forest-comparison.md](work/review-common-source-forest-comparison.md)
+* [work/review-complete-fifth-compatible-strength-budget.json](work/review-complete-fifth-compatible-strength-budget.json)
+* [work/review-complete-fifth-compatible-strength-budget.md](work/review-complete-fifth-compatible-strength-budget.md)
 * [work/review-component-likelihood-low-moment-budget.md](work/review-component-likelihood-low-moment-budget.md)
 * [work/review-connected-support-separator-obstruction.md](work/review-connected-support-separator-obstruction.md)
 * [work/review-contact-count-entropy-reduction.md](work/review-contact-count-entropy-reduction.md)
@@ -601,12 +617,14 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/thermal-window-ledger.md](work/thermal-window-ledger.md)
 * [work/transitive-thermal-ledger.md](work/transitive-thermal-ledger.md)
 
-## Result and check report (166)
+## Result and check report (168)
 
 * [output/adaptive-overlap-defect-checks.json](output/adaptive-overlap-defect-checks.json)
 * [output/all-strength-gaussian-checks.json](output/all-strength-gaussian-checks.json)
 * [output/annealed-charge-trace-checks.json](output/annealed-charge-trace-checks.json)
 * [output/annealed-deletion-response-checks.json](output/annealed-deletion-response-checks.json)
+* [output/appell-and-complete-fifth-continuation-2026-10-08.json](output/appell-and-complete-fifth-continuation-2026-10-08.json)
+* [output/appell-and-complete-fifth-continuation-2026-10-08.md](output/appell-and-complete-fifth-continuation-2026-10-08.md)
 * [output/articulation-current-transfer-checks.json](output/articulation-current-transfer-checks.json)
 * [output/augmentation-relay-checks.json](output/augmentation-relay-checks.json)
 * [output/axial-cone-rotation-checks.json](output/axial-cone-rotation-checks.json)
@@ -770,13 +788,14 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [output/wire-transport-invariance-checks.json](output/wire-transport-invariance-checks.json)
 * [output/wired-source-bracket-checks.json](output/wired-source-bracket-checks.json)
 
-## Source record (151)
+## Source record (154)
 
 * [input/sources/adaptive-overlap-defect-certificates.json](input/sources/adaptive-overlap-defect-certificates.json)
 * [input/sources/all-strength-gaussian-posterior.json](input/sources/all-strength-gaussian-posterior.json)
 * [input/sources/all-strength-original-target-cubic-budget.json](input/sources/all-strength-original-target-cubic-budget.json)
 * [input/sources/annealed-charge-trace.json](input/sources/annealed-charge-trace.json)
 * [input/sources/annealed-deletion-response.json](input/sources/annealed-deletion-response.json)
+* [input/sources/appell-adjacent-layer-and-strength.json](input/sources/appell-adjacent-layer-and-strength.json)
 * [input/sources/articulation-current-transfer.json](input/sources/articulation-current-transfer.json)
 * [input/sources/augmentation-relay-log-modulus.json](input/sources/augmentation-relay-log-modulus.json)
 * [input/sources/augmented-iic-infinite-overlap.json](input/sources/augmented-iic-infinite-overlap.json)
@@ -793,6 +812,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/sources/collective-loop-compensation.json](input/sources/collective-loop-compensation.json)
 * [input/sources/common-posterior-bochner.json](input/sources/common-posterior-bochner.json)
 * [input/sources/common-source-forest-comparison.json](input/sources/common-source-forest-comparison.json)
+* [input/sources/complete-fifth-compatible-strength.json](input/sources/complete-fifth-compatible-strength.json)
 * [input/sources/component-likelihood-low-moment-budget.json](input/sources/component-likelihood-low-moment-budget.json)
 * [input/sources/connected-support-separator-obstruction.json](input/sources/connected-support-separator-obstruction.json)
 * [input/sources/contact-count-entropy-reduction.json](input/sources/contact-count-entropy-reduction.json)
@@ -809,6 +829,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/sources/cube-star-margin-and-block-tree.json](input/sources/cube-star-margin-and-block-tree.json)
 * [input/sources/cubic-nonlinear-excess.json](input/sources/cubic-nonlinear-excess.json)
 * [input/sources/cubic-spatial-threshold.json](input/sources/cubic-spatial-threshold.json)
+* [input/sources/current-appell-quintic-intake.json](input/sources/current-appell-quintic-intake.json)
 * [input/sources/current-colored-variance-capture.json](input/sources/current-colored-variance-capture.json)
 * [input/sources/current-localization-and-cubic-budget-intake.json](input/sources/current-localization-and-cubic-budget-intake.json)
 * [input/sources/current-main-physical-gap-audit.json](input/sources/current-main-physical-gap-audit.json)

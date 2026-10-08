@@ -1,0 +1,158 @@
+{
+  "unit": "Ising 3.3.1",
+  "date": "2026-10-08",
+  "obligations": [
+    "O3"
+  ],
+  "scope": "Finite full-support observed marginals of the original zero-field ferromagnetic pair model, with an original zero-field covariance row majorant q<1, including arbitrary finite original hidden pins. The raising refinement additionally requires bounded original degree/couplings. The critical strength comparison keeps the original rational Gaussian bulk mask and actual Gaussian or fixed nonnegative compact target, on separately specified UB or BR scales.",
+  "result": [
+    "AS1-AS7 reconstruct peer AP9 same-law Appell synthesis ||J_k||^2<=k!g^-k. The original DSS single-pin comparison separately verifies g>=1-q after arbitrary finite original hidden pins; actual Appell law changes with pins.",
+    "AS8-AS12 use exact adjacent-layer insertion to prove ||N_k||<=k k! c^(-(k-1))g^-k and a summed mixed-layer bound 1+n_r+n_(r+1). This saves one inverse DS factor relative to the coarse AP15 drop-frame route, not for every peer refinement or for the full drop frame.",
+    "AS13-AS15 reconstruct already published FI4: ||h_5||^2<=120(1-q)^-5 Delta_3 in one full good mask, with no mask-size factor. FS sixth and fourth-cumulant counterterms are retained.",
+    "AS18-AS21 use exact rational atoms and zero correction for |B|<5 to transfer C5(a)<=K5 exp((b-a)L)(a/b)^5 E_b[1_good Delta_3]. With b=a+1/L the actual UB/BR budgets retain distinct scales and original V_f.",
+    "Fixed positive strength permits the stated defect-vanishing limit. For a_N->0 the explicit displayed ratios must vanish; neither generic all-strength vanishing nor a full posterior tail is proved."
+  ],
+  "internal_inputs": [
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/covariance-row-pruning.md",
+      "bytes": 22312,
+      "sha256": "d7559e5395eacc54fd324898d7e75862651641f3d7f9b5a55e5adfccbf284a07",
+      "git_blob": "a72b5e51e9a30c9aa5f7f75e45c3d9eae2aad433",
+      "commit": "29b0c25b8764898bb24a2923ecec48dee1841edc",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/covariance-row-pruning.md",
+      "read_origin": "8d3a8337624aac39e876634ecfea377698860c4a",
+      "used": "CR1-CR13 and complete arbitrary-pin influence argument freshly reopened; earlier full intake retained. DSS theorem inherited from named primary audit, not newly whole-proof audited."
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/raising-reordering-reduction.md",
+      "bytes": 17188,
+      "sha256": "ba83bcf5c9b4d060979a1f1b644363108a559b7b4559cb4210c27ab7f1b85985",
+      "git_blob": "a1bc567d2985c6c7d1fcb83247b009c10d523c68",
+      "commit": "29b0c25b8764898bb24a2923ecec48dee1841edc",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/raising-reordering-reduction.md",
+      "read_origin": "8d3a8337624aac39e876634ecfea377698860c4a",
+      "used": "Fresh sections1-3 RY1-RY20 and beginning first-layer proof; full source read in prior intake. Only exact raw-flag/reordering identities and reciprocal-series scope used."
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-degree-top-schur.md",
+      "bytes": 12242,
+      "sha256": "99cf107f00ed37c00b406a1d0ad5c31f60ebd1d6461809271d5636a1a8e66d05",
+      "git_blob": "e22e910d7f158c69dfa4bef3f0b7822006c440e9",
+      "commit": "29b0c25b8764898bb24a2923ecec48dee1841edc",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-degree-top-schur.md",
+      "read_origin": "d8e193435e166080505cf25d84a2390e8a26f89d",
+      "used": "Complete DS proof previously independently reviewed; full finite proof reopened here, including all original pins, hidden spins, conditional blocks, DS3 and DS13. No unbounded original-field extension."
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/appell-schur-layer-budget.md",
+      "bytes": 17261,
+      "sha256": "fdfebf11e7d2537a81ab0ea1e705dbcf4ee765db4c387c1b2ce00f0a6ba7a8de",
+      "git_blob": "835733d2b4ad728ff5b63c7b51076bf10bcd3868",
+      "commit": "29b0c25b8764898bb24a2923ecec48dee1841edc",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/appell-schur-layer-budget.md",
+      "read_origin": "c70adc7864f29793bc1c3332f1f6aed7d625c2b2",
+      "used": "Complete exact current file read; relevant formulas reconstructed. Earlier frozen identities in its review are preserved as historical, not equated with banner-added current bytes."
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-appell-schur-layer-budget.md",
+      "bytes": 17724,
+      "sha256": "f6d3f77248c32b16b4c800a3e84b19d8c898b29b3effadb2f8d5eb8d97cbc358",
+      "git_blob": "837f330c5ad6af9c0860ff98ad3845ca6cd4974a",
+      "commit": "29b0c25b8764898bb24a2923ecec48dee1841edc",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-appell-schur-layer-budget.md",
+      "read_origin": "c70adc7864f29793bc1c3332f1f6aed7d625c2b2",
+      "used": "Complete exact current file read; relevant formulas reconstructed. Earlier frozen identities in its review are preserved as historical, not equated with banner-added current bytes."
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/peer-fifth-response-and-appell-interface.md",
+      "bytes": 10957,
+      "sha256": "e6eca4773595f39c901773ecf71639bb288fb65414e5403bbd653a9ab58f59de",
+      "git_blob": "c3215ce9f9248a1ea40c507067cfa01c97b932e7",
+      "commit": "29b0c25b8764898bb24a2923ecec48dee1841edc",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/peer-fifth-response-and-appell-interface.md",
+      "read_origin": "c70adc7864f29793bc1c3332f1f6aed7d625c2b2",
+      "used": "Complete exact current file read; relevant formulas reconstructed. Earlier frozen identities in its review are preserved as historical, not equated with banner-added current bytes."
+    },
+    {
+      "path": "work/fifth-residual-six-point-budget.md",
+      "bytes": 20617,
+      "sha256": "61e62357c2bef4891d7bd362a3dcf627abe66fd0b9e11c85540f4cb12c6450c0",
+      "git_blob": "b62514f71c2db74982970636fdd9c6e978971597",
+      "commit": "29b0c25b8764898bb24a2923ecec48dee1841edc",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fifth-residual-six-point-budget.md",
+      "read_origin": "8da58aa6c594e7e3999ab5d0dd57234a5d518b85",
+      "used": "Author participated in FS; source convention and FS1-FS8 freshly reopened and identified with AS1. Prior complete independent review retained. This is not a non-author re-review."
+    },
+    {
+      "path": "work/all-strength-original-target-cubic-budget.md",
+      "bytes": 13049,
+      "sha256": "526bec8f27432df98db39a2b66cd6152bcbe7bc10252ee598cfce38cb2a9e2e6",
+      "git_blob": "1f1121cf418ce6ef377819e167704ba225bd6c46",
+      "commit": "29b0c25b8764898bb24a2923ecec48dee1841edc",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/all-strength-original-target-cubic-budget.md",
+      "read_origin": "8da58aa6c594e7e3999ab5d0dd57234a5d518b85",
+      "used": "Complete author previously read; UB9-UB12, good-mask estimate, strength caps, records and limits freshly reread. Only UB11 good correction estimate used."
+    },
+    {
+      "path": "work/bulk-cubic-budget-on-plane-records.md",
+      "bytes": 20349,
+      "sha256": "200a6003b19aadd0e289e9249bb4d76562a4dc86ca2aeb4f573fdaa9e70306af",
+      "git_blob": "fd02042a9b9a10c937295baa60cac8e0521b967d",
+      "commit": "29b0c25b8764898bb24a2923ecec48dee1841edc",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/bulk-cubic-budget-on-plane-records.md",
+      "read_origin": "8da58aa6c594e7e3999ab5d0dd57234a5d518b85",
+      "used": "Author participated in BR; BR1-BR8 and exact BR5 scope freshly reread, earlier independent review retained. Only the established complete cubic bound used."
+    },
+    {
+      "path": "work/fifth-correction-joint-budget-exploration.md",
+      "bytes": 17022,
+      "sha256": "e45e60b7285b96cc9e9bba55af76e75de1e9ed0ea280d23aca0942fba3ea44c1",
+      "git_blob": "cf09a348523be5f8371c11b4b3c5d6b805b2256a",
+      "commit": "29b0c25b8764898bb24a2923ecec48dee1841edc",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fifth-correction-joint-budget-exploration.md",
+      "read_origin": "8da58aa6c594e7e3999ab5d0dd57234a5d518b85",
+      "used": "Complete CJ read during prior bounded intake; old M^2 bound and exact atom-tilt comparison are contextual predecessors, not mathematical premises."
+    }
+  ],
+  "verification": {
+    "proof": "work/appell-synthesis-and-fifth-correction-current.md",
+    "review": "work/review-appell-synthesis-and-fifth-correction-current.md",
+    "files": {
+      "input/peer-audits/appell-development-snapshot.txt": {
+        "bytes": 18378,
+        "sha256": "9937391b302850805c38c99b1befb5849f6519850f99225187e0d4dbf4c63d53",
+        "git_blob": "0ca035099270f8a11e775e646de5743396eed125"
+      },
+      "input/peer-audits/appell-development-provenance.json": {
+        "bytes": 729,
+        "sha256": "9505ed4a4d0a2c1d4cb564b9be76f9044bcaa9cfcdf29f0b914743e279bfcd02",
+        "git_blob": "2c7235edddab29de056eba417f28d784b23b1bd1"
+      },
+      "work/appell-synthesis-and-fifth-correction-current.md": {
+        "bytes": 22528,
+        "sha256": "e5ac58c061f5b95afdf5e4fa8a4138e541d138bf86cebf6fb92fdac84a2debca",
+        "git_blob": "aa6de87d1a0b82d5889abd0a06f7f2f9e0da3a59"
+      },
+      "work/appell-synthesis-and-fifth-correction-current.json": {
+        "bytes": 9725,
+        "sha256": "e6983ccd993044e36530c4af238f0b7995c922079c9323ac50c3c8196a56ad62",
+        "git_blob": "dfbcbe53312b74a2fa8e4af1d113a7c14af61f42"
+      },
+      "work/review-appell-synthesis-and-fifth-correction-current.md": {
+        "bytes": 13802,
+        "sha256": "5dcdb79bbf1d8eb6b5a2103ae055c2136e146e9849b60f8663592b72d13aefd6",
+        "git_blob": "6eafe1e1ce1f04d053397d08d8bfc9350cb0bac3"
+      },
+      "work/review-appell-synthesis-and-fifth-correction-current.json": {
+        "bytes": 11249,
+        "sha256": "7a5ef33ef67305c07111758d3253de3e46c7b47690e664b7906469311f5262e5",
+        "git_blob": "22f78172f1c8d2cc8f768714637b7e089eef6790"
+      }
+    },
+    "kind": "Complete independent non-author AS1-AS21 review; coordinator fully read current author/review, all three AP/AP-review/FI texts and reconstructed the adjacent metric, gap, exact odds and limits."
+  },
+  "archive_boundary": "Frozen authors, complete reviews and source manifests are copied exactly. Pending-review wording in an author records its authoring stage; this current record binds the completed independent review. Earlier source records preserve their dated scope.",
+  "remaining": "Original positive native gain, adequately controlled growing-degree posterior tail, same-past Gamma positivity and all O1-O5 remain open.",
+  "attribution": "Peer c70 AP9/AP15-18/FI4 already proves synthesis, factorial fixed-layer frames and H35. Only the explicit adjacent-metric refinement, hidden-pin verification and exact Binder strength composition are additional deductions here; no first-closure or exhaustive-priority claim.",
+  "primary_boundary": "DSS setup/Theorem1.1 directly reopened for applicability by author/reviewer/coordinator at their stated scopes; full historical DSS/DS/spatial proof audits are inherited. No new whole-primary certification."
+}

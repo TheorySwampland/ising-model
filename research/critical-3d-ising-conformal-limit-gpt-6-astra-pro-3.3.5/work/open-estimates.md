@@ -545,6 +545,61 @@ q_\infty\le\kappa-2\sum c_i m_i+\sum c_ic_jm_{i+j}.
 
 边界单边、P₃ 的根、K₄ 的诱导圈和度六根分别否定四种可能的简化，见明确标注为作者自查的 [accepted-graph-audit.md](accepted-graph-audit.md)。这些失败用于维护实际有限图量词，不是原定理或题面的反例。
 
+### 4.21 零谱质量的真实边界实现
+
+[spectral-coercivity-response.md](spectral-coercivity-response.md) 已证明
+\[
+v_R/R^3\to\tau_\infty,\qquad
+q_\infty=\inf_R[\kappa-v_R/(R+1)^3]
+=\lim_R R^{-3}\operatorname{Var}(E[A_R\mid\sigma_{B_R^c}]).
+\]
+同一密度等于原中心键块和 Q_R 的边界预测密度；半权跨边壳层的方差另有 CR²log R。固定块条件 Poincaré 只按先 N、后 T、最后 R 使用；固定内部局部 score 的最大性给反向夹逼。旧 SS60 的密度极限现已存在并识别，零值仍未证明。
+
+真实单大块创新有条件特征函数 Gaussian 极限、平方 UI 和对任意已有外部 law 的渐近独立。不能由固定 score 的全矩通过 L² 逼近推真实创新全矩；边界预测自身也未得 square UI。两次棋盘条件方差给 τ∞≥sech⁴(6β_c)，不同快速预算只能取最大值。
+
+当前准确剩余量是 SB49：
+\[
+\sum_{j=1}^{6R^2}E\operatorname{Cov}
+(A_R,\sigma_{z_j}\mid\sigma_{z_1},\ldots,\sigma_{z_{j-1}})^2=o(R^3).
+\]
+有限能量使它与真实 Doob 预算、p_R=o(R³) 等价到常数。例如 O(R²log R) 足够。DSS 配合原 G≤C/r 只给 O(R⁶)，比已有 O(R³) 还弱；奇偶消去不能越过混号 pins，固定局部常数不能用于增长支撑的 m_R。
+
+### 4.22 受支配实倾斜已经闭合的范围
+
+[dominated-contact-response.md](dominated-contact-response.md) 用 defect 的规范化 C4 比较及一般偶 Walsh 的准确 Fourier majorant，将 EM 的全 Lp 两尺度界推广到有限自由 signed 耦合 |κ_e|≤β_c 及其自由体积极限，系数衰减可为任意固定 q>3。常数不依 p、N、耦合与有限选点集合，不假定 signed FKG。
+
+当原物理 tilt 的全部边满足 |β_c+Σ_j t_j b_j(e)|≤β_c 时，实际倾斜 law 下的原条件 log action K_N(t) 方差为 O(N⁻²)。真实外部边际 P 与纯条件均值 tilt Q 的双向 KL 均为 O(N⁻²)、TV 为 O(N⁻¹)。原创新另有均值 v_{N,t}t、协方差 v_{N,t} 的条件 Gaussian 近似，所有固定条件混合矩误差 O(N⁻¹)。这由真实 tilted-law 输入支付；不是从参考全矩推出指数倾斜等价。
+
+压力差准确为 E_tK−D(P||Q)。改用零倾斜确定接触时，现有漂移界仅给 O(N⁻¹ᐟ²)，但不降低归一化边际的 TV 率。纯无迹物理源的绝对系数总和为零，而该临界支配条件迫使每项非正，故非零纯无迹 tilt 不在区域内。一般张量实倾斜、任意高阶零点响应仍未闭合；单侧实估计不能直接任意求导。
+
+### 4.23 原 native 完整非线性预测与恢复缺口
+
+[nonlinear-prediction-response.md](nonlinear-prediction-response.md) 在同一真实自旋 reveal history 保留实际正线性增量，证明
+\[
+\|P_U f(X)-P_T f(X)\|_2^2
+\le {\rm Lip}(f)^2\|P_U X-P_T X\|_2^2,\quad T\subset U,\quad X=\sum v_x\sigma_x,\ v\ge0.
+\]
+允许共同混号 pins、基于既见记录的适应性查询和独立几何选集。有符号 probe 必须保留正包络；任意线性 score 的 sigma 代数不享有此定理。
+
+3.3.2 的原 native 预测输入现给完整 Lipschitz 磁化 posterior 预算 θ_N=2δ_N−δ_N²，一维平均 W1≤C[θ_Nlog(e/θ_N)]¹ᐟ⁴，固定 k 的 posterior 幂矩方差≤C_kθ_Nlog(e/θ_N)^{k−1}。native 是原 first-current odd-edge 带根完整分量；重复 marks 和孤立根保留，spin 样本与其几何独立。
+
+一个实际一致正的非线性预测或决策收益足以给原 δ_N 正下界，其存在仍未证。实际 G 上界给独立选择的 o(N) 微观 spins 信息消失，且六顶点 NN 树的原最优线性 score 可完全恢复正 X 的均值，却损失 |X| posterior 256/24057。需要真正集体的 native witness 或严格的完整边界恢复差；单个均值恢复不能冒充 CP17 的非线性恢复。一般 Schwartz 源没有自动的固定 Gaussian 正包络。
+
+### 4.24 局部删域消息与准确背景换测度
+
+[accepted-domain-response.md](accepted-domain-response.md) 证明有限零场正耦合单调变化下的锐边缘界
+\[
+\|\mu_J^A-\mu_{J'}^A\|_{\rm TV}
+\le\tfrac12\sum_{\{a,b\}\subset A}[G_J(a,b)-G_{J'}(a,b)].
+\]
+逐点插入把 log W 精确分成直接 K–L 的 log cosh 和至多六邻点偶消息比。后者由真实部分域 E_i 中的 Δ_i^L=G_{E_i}−G_{E_i\setminus L} 控制；森林上精确只有直接边成本，长圈保留 t^ℓ 衰减。
+
+沿同一确定背景链，实际删边平方预算为 Σ_kΣ_pairings d_kC_ij d_kC_kl≤Q_initial−Q_final，四源相同给 Σ_k(d_kV)²≤(Q_initial−Q_final)/3。隔离被删顶点要保留 Σ_Lw² 和 2Σ_Lw⁴；平方和不提供无步数因子的总降幅。
+
+同域时 E_{Q_D^y}[G_D(a,b)−G_{D\setminus L}(a,b)] 恰为 −κ4(M_D,σ_y,σ_a,σ_b)/(2F_y^D)，a≠b。原接受第二分量却按最终 D=H\K 抽取。转换到部分 E_i 的 Q 律会多出 1_{L∩A_i=∅}W_{E_i}(A_i,L)²，其中 A_i=K∩E_i。这是 AD45 的准确换测度，不可删去。所缺为该额外权的递归可积估计及局部 probe 到原四源的共同预算。
+
+新的上界与低分支 O(N⁻¹) 剔除兼容，高分支接受平均仍未控制。条件互信息零而 W>1、域增加可使删域差增大或减小、相邻高分支立方体可有面积级逐记录成本，均已有有限反例。它们不决定原临界接受平均的尺度。
+
 ## 5. 与完整原题逐项对照
 
 | 原题要求 | 本单元已经提供 | 尚未提供 |
@@ -579,3 +634,5 @@ q_\infty\le\kappa-2\sum c_i m_i+\sum c_ic_jm_{i+j}.
 第十批新增：静态 HQ 加局部动态松弛不排除涨落慢原子；参考态任意多项式矩与更快 V 自平均不允许删除有限 tilt 的随机 Hessian；自然逆二阶 OS 截断没有普通 L² 极限；有界纤维矩和扩大支撑的范数增益分别缺少谱 UI 与原紧源响应。精确 TV=h 揭示完整簇近独立所缺的实际条件；正增强重叠仍可由接受历史相互作用完全支付，不能绕过原两电流响应缺口。
 
 第十一批新增：全 Lp 接触矩仍不能删除固定倾斜的随机 Hessian；只用现有残余 L²/确定预算不能普遍去掉四阶 log 误差；有限正谱矩、指数谱尾和任意有限 score 层次仍允许零原子。图边界不能假装完整 collar，诱导分支不能换成所选树分支，根不能套用非根收缩。高分支主要质量仍须真实接受权下的模型估计。
+
+第十二批新增：纯无迹物理形变不能进入临界逐边弱化锥；带符号中心矩不能直接被正 Ising 中心矩支配；固定块 Poincaré 不可与增长块极限交换；真实 spin 子记录的 Lipschitz 收缩不能替换为最优线性 score 的一般条件恢复；实际删域差没有通用的背景单调性，同域四阶平均转移到部分域必须保留额外 W²。上述失败及其准确模型范围随本批主稿和独审保存。
