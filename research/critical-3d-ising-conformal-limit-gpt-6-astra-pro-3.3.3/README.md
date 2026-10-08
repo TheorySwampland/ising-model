@@ -8,6 +8,18 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## TC 接续：三流正表示与任意图系数
+
+本次命名接续的[主证明](work/three-current-transport-and-universal-corners.md)和[独立非作者审稿](work/review-three-current-transport-and-universal-corners.md)给出有限图源运输 slack 的三个 current 正表示。对任意奇端口列表，
+\[
+\mathcal Z_0^3\,[D(u;P)-G_{uw}D(w;P)]
+\]
+的每个耦合 Taylor 系数非负，从而每个高温 parity Bernstein corner 非负。任意兼容弱多图的 \(2(A_W-C_W)\) 是一个有限非负三色计数；图大小、cycle rank 和低度消元不再是该符号结论的条件。
+
+一般物理运输不等式本身已由本 unit 的[旧定理](work/exact-singleton-product-transport.md)证明，本次不重复申领。新增内容是保留删域记录的三流正证书与全部系数结论。[精确代码](code/check_three_current_transport_corners.py)及[报告](output/three-current-transport-corners-checks.json)核验全部32个总边奇偶 sector、非零删域第三余项、独立 pendant 多项式及弱图计数；独立审稿者重放所得 JSON 与冻结报告逐字节相同。
+
+[本次接入](input/continuation-2026-10-08-main-intake.md)固定旧后台可观察性、远端 main 与各 unit 来源。发布前发现同 unit 实际并发第86批，因此本次以 TC 命名并完整保留 RHC，不预占其后续编号。本 unit 保持 Ising 3.3.3，其他 unit 未修改。归一化 current 运输仍有 \(G_{xy}^2\) 损失；正原概率／容量／Binder 幅度、固定纯幂全序列全部矩与完整 Möbius／OS 联合目标仍开放。[TC 接续报告](output/continuation-tc-2026-10-08.md)。
+
 ## 最新目标推进：响应高度与原始环障碍
 
 第86批采用 [RHC 主稿](work/source-response-height-and-cycle-obstruction.md)及其[完整独立非作者审稿](work/review-source-response-height-and-cycle-obstruction.md)。唯一新推导作者 current_six_degree_continuation；review_native_initial_cost 冻结后首次接收并独审，root 作采用核验。新增一次完整独审，原始联合问题仍开放。

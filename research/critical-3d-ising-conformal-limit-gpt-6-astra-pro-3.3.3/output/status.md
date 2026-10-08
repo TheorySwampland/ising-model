@@ -2,6 +2,18 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
+TC 接续更新：2026-10-08 UTC，三流运输与任意图 corners 完成完整独立非作者审稿及一次独立精确重放。三个原图 current 的正表示给未归一化源运输 slack 的全部耦合 Taylor 系数非负，进而给任意有限图的全部 parity Bernstein corners 非负；四端口任意兼容弱多图的 deficit 有有限三色正证书。一般物理 Harnack 是本 unit 10月6日已有定理。本次以 TC 命名，保留下方并发发布的第86批 RHC 及其后续研究编号。**原始联合问题尚未解决。** [只读远端与并发接入](../input/continuation-2026-10-08-main-intake.md)、[TC 接续报告](continuation-tc-2026-10-08.md)。
+
+## TC 接续：三流运输与任意图 corners
+
+采用[TC 主证明](../work/three-current-transport-and-universal-corners.md)及[完整独立非作者审稿](../work/review-three-current-transport-and-universal-corners.md)。root 与 foundation/source 代理共同推进新推导；独立审稿者未参与作者推导，并在冻结后完整读 proof／code／report、重放并比对字节。旧审稿及本次共同作者复核均不重复计入新的非作者审稿。并发重标记只改主稿首段批次名称，数学与代码结果未变，独审另核对该版本差异。
+
+restricted-domain switching 把 \(\mathcal Z_{uw}(G)\mathcal Z_0(H)-\mathcal Z_0(G)\mathcal Z_{uw}(H)\) 写成两个 current 在 \(H\) 内断连的正和。把两段 inside／outside current 正确拼接后，总计恰为三条原图 current。每个固定逐边总计数的权重均非负；有限 sign projection 与 \(\prod\cosh^3J_e\) 的偶性给全部高温 parity corners。有限 pendant clone 独立处理重复与碰根，loops／parallel 和零耦合同步覆盖。
+
+[精确 checker](../code/check_three_current_transport_corners.py)与[报告](three-current-transport-corners-checks.json)使用无整数 count 截断的三状态压缩；20,196个源筛选三元组按32个奇偶 sector分别与独立高温 numerator相等，三余项均非零，直接spin矩另行核验；四个弱图的 \(\Delta\) 为12、6、0、2。有限核检验只验证公式，没有代替任意图证明。
+
+本次关闭的是有限图一般 corner 符号缺口。归一化 \(p_{yb\mid cd}\ge G_{xy}^2p_{xb\mid cd}\) 的平方损失仍在，没有尺度正 witness 概率、正 Binder、固定纯幂全序列 law／全部 Schwartz 矩，或完整 SCT／OS 联合证明。RHC 的响应高度含另一个逆源配分函数预算，TC 符号不支付该预算。
+
 更新：2026-10-08 UTC，第86批 RHC 经完整独立非作者审稿采用。原时钟获得可预测高度矩界及固定高度到正原概率的接口；完整原混合的诱导环同时具有有界初始响应、完整分量指数尾和幅度均值逃逸。反例不满足原三维 Gaussian 临界分支；真实高度和非高斯见证仍缺。**原始联合问题尚未解决。** [来源](../input/response-height-cycle-source-audit.md)、[第85批重新核验](../input/publication-batch85.json)。
 
 ## 最新目标推进：响应高度与原始环障碍
