@@ -4,12 +4,24 @@
 
 The complete target in [input/problem.md](input/problem.md) remains open. This unit follows [ENTRY.md](ENTRY.md) and retains the full requirements: fixed pure-power normalization, convergence on the complete real mesh in tempered distributions and all Schwartz mixed moments, non-Gaussianity, full OS properties, off-diagonal regularity, and full Möbius covariance.
 
-**Current batch:** [Batch 002 — positive dynamic source law and transfer boundaries](output/batch-002.md).  
-**Prior batch:** [Batch 001 — quadratic sources and boundary information](output/batch-001.md).
+**Current batch:** [Batch 003 — response scales and Gaussian cluster cancellation](output/batch-003.md).  
+**Prior batches:** [Batch 002 — positive dynamic source law and transfer boundaries](output/batch-002.md); [Batch 001 — quadratic sources and boundary information](output/batch-001.md).
 
-Batch 002 starts from remote main 3af321246c5c24f3961748deda8c5d8b2675df69. Its principal surviving object is a positive nonlocal response weight in the **specified original infinite critical free state**. It exactly represents the standardized fourth deficit. The scale-uniform negative covariance needed to prove a non-Gaussian witness is still missing.
+Batch 003 starts from remote main `dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef`. In the **specified original infinite critical free state**, it localizes the fourth-deficit response beyond every subdiffusive time on a sequence of susceptibility record scales, without assuming a critical exponent. It also gives an actual finite Ising family in which a macroscopic ordinary FK cluster coexists with a Gaussian spin limit through exact variance compensation. The scale-uniform negative covariance needed for a non-Gaussian witness remains missing.
 
-## Batch 002 results
+## Batch 003 results
+
+| Result | Status and scope | Complete proof |
+| --- | --- | --- |
+| \(\mathbb Q_N(\mathcal T\le t)\le C\chi_{\lceil\sqrt{1+t}\rceil}/\chi_{\lfloor N\rfloor}\), and record scales \(N_k\) with \(\mathbb Q_{N_k}(\mathcal T\le t_k)\to0\) for every \(t_k=o(N_k^2)\) | Proved for the original all-real-scale Gaussian probe, with a subsequence conclusion at diffusive scale. The local-polynomial estimate is explicitly adopted from the checked equal-status unit-2 proof. No static exponent or infrared bound is assumed. | [Response scales](work/response-scales.md) |
+| \(\int_0^{t_k}|\operatorname{Cov}(R_{N_k,s},Y_{N_k}^2)|ds\to0\) on the same scales | Proved using the joint positive law and a uniform fourth moment of its endpoint, paid by the single-spin zero-bias chord. The unresolved fourth deficit is localized to the remaining late-time expectation, with an explicit error. | [Covariance localization](work/response-scales.md#5-early-times-contribute-vanishing-signed-covariance) |
+| Ordinary-FK \(ES_4\to3\), \(\operatorname{Var}S_2\to2\), but \(D\to0\); selected radius \(\chi_3\) and \(U\chi_3\sim N(0,1)\) | Proved for positive-source Curie–Weiss pair ferromagnets with \(J_n=(1-n^{-\alpha})/n\), \(1/3<\alpha<1/2\). Sharp obstruction to graph-uniform \(D\ge cES_4\), not a cubic-model counterexample. | [Cluster zero bias](work/cluster-stein.md), [Gaussian input](work/mean-field-cancellation.md) |
+| General mixed-spectrum response identity; all-time sign for at most two source sites on finite graphs or in the specified infinite critical state, and for finite maximum-degree-two graphs | Proved in the stated zero-field ferromagnetic settings. Complete monotonicity fails on a three-site cubic path, and monotone decay fails on a four-leaf cubic star. Two explicit cone candidates also fail. The general actual-orbit sign is still undecided here. | [Time response](work/time-response.md) |
+| Strict positive-source overlap with the simple finite gap mode; homogeneous critical cubic pendant graphs with exponentially small source mass at the global relaxation time | Proved. The qualitative monotone-eigenfunction principle is credited to Peres/Nacu and Salez. The attenuation formula retains the real degree-one endpoint boundary condition. | [Quantum and source spectrum](work/quantum-response.md) |
+
+These are exact source interfaces, scoped obstructions and a native subsequence constraint. None provides the missing non-Gaussian gap, fixed pure-power normalization or full conformal scaling limit.
+
+## Retained batch 002 results
 
 | Result | Status and scope | Complete proof |
 | --- | --- | --- |
@@ -42,7 +54,13 @@ A proof of
 \]
 would provide a persistent fourth deficit. This remains unproved. The variance normalization here is not the fixed \(c\,a^{3-\Delta}\) normalization required in the full problem.
 
-The task is to control the actual long-time, configuration-dependent gradients or their marked-state representation. Their positivity and the divergence of selected times do not give the missing sign gap. A local even-observable self-averaging theorem cannot be applied directly to this nonlocal response.
+Batch 003 makes the time range more precise. On its susceptibility record scales, for every \(t_k=o(N_k^2)\),
+\[
+3-EY_{N_k}^4
+=-3E_{\mathbb Q_{N_k}}\big[(Y_{N_k}^2-1)
+                  \mathbf1_{\{\mathcal T>t_k\}}\big]+o(1).
+\]
+The early-time **absolute** covariance integral tends to zero. The needed step is a strictly negative, scale-uniform late-time expectation for these actual configuration-dependent gradients, and eventually control on the full real mesh. Their positivity and long times alone do not give that gap. A local even-observable self-averaging theorem cannot be applied directly to this nonlocal response.
 
 The earlier quadratic-source formulation remains equivalent at the fourth-deficit level: prove a uniform bound on \(E e^{Y_N^2/2}\) for this original positive source. Batch 001 supplies sharp comparison inequalities, not the needed bound.
 
@@ -56,19 +74,32 @@ The earlier quadratic-source formulation remains equivalent at the fourth-defici
 
 ## Proof review and records
 
-Every batch-002 main proof has an independent review:
+Every batch-003 main proof has an independent review:
+
+- [Response-scales review](msg/response-scales-review.md), by modular_geometry.
+- [Mean-field input review](msg/mean-field-cancellation-review.md), by zero_spectrum.
+- [Cluster/Stein review](msg/cluster-stein-review.md), by root.
+- [Time-response review](msg/time-response-review.md), by root.
+- [Quantum-response review](msg/quantum-response-review.md), by information_flow.
+
+The [batch-003 synthesis review](msg/batch-003-review.md), by information_flow, separately checks the final report and source ledger against these approved manuscripts without repeating their proofs.
+
+The retained batch-002 reviews are:
 
 - [Semigroup review](msg/semigroup-stein-review.md), by information_flow.
 - [Configuration-potential review](msg/configuration-potential-review.md), by modular_geometry.
 - [Code-structure review](msg/code-structure-review.md), by root.
 - [Dual-surface review](msg/dual-surface-review.md), by zero_spectrum.
 
-Sources and identities are recorded in [source-002](input/source-002.json) and [manifest-002](output/manifest-002.json). Earlier records remain in [source-001](input/source-001.json), [manifest-001](output/manifest-001.json), and the batch-001 report. The batch-001 manifest records that historical version of this index.
+Current sources and identities are recorded in [source-003](input/source-003.json) and [manifest-003](output/manifest-003.json). Earlier records remain in [source-002](input/source-002.json), [manifest-002](output/manifest-002.json), [source-001](input/source-001.json), [manifest-001](output/manifest-001.json), and their batch reports. Earlier manifests record the corresponding historical versions of this index.
 
 The reproducible finite checks and saved outputs are paired below:
 
 | Check | Saved result |
 | --- | --- |
+| [Time covariance and cone certificates](check/time_response.py) | [JSON](check/time_response.json) |
+| [Ordinary-FK and cluster zero bias](check/cluster_stein.py) | [JSON](check/cluster_stein.json) |
+| [Gap mode and pendant attenuation](check/quantum_response.py) | [JSON](check/quantum_response.json) |
 | [Semigroup/Stein identities](check/semigroup_stein.py) | [JSON](check/semigroup_stein.json) |
 | [Marked potential and cube precision](check/configuration_potential.py) | [JSON](check/configuration_potential.json) |
 | [Code support and FK Hessian](check/code_structure.py) | [JSON](check/code_structure.json) |

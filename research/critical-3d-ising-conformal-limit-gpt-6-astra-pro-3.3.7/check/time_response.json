@@ -1,0 +1,228 @@
+{
+  "scope": "Exact finite Ising identities and scoped cone/Taylor counterexamples; no counterexample to the actual all-time sign conjecture.",
+  "exact_taylor": [
+    {
+      "name": "three-site induced cubic path",
+      "vertices": 3,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "tanh_beta": "1/2",
+      "critical_coupling_claim": false,
+      "raw_source_weights": [
+        1,
+        1,
+        1
+      ],
+      "raw_variance": "11/2",
+      "normalized_covariance_derivatives": [
+        "-81/605",
+        "27/605",
+        "-27/3025",
+        "-27/3025"
+      ],
+      "all_observable_functional_checks": 8
+    },
+    {
+      "name": "four-leaf induced cubic star",
+      "vertices": 5,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "tanh_beta": "1/2",
+      "critical_coupling_claim": false,
+      "raw_source_weights": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "raw_variance": "12",
+      "normalized_covariance_derivatives": [
+        "-1493/19680",
+        "-109/19680"
+      ],
+      "all_observable_functional_checks": 32
+    }
+  ],
+  "star_independent_binomial": {
+    "independent_binomial_rows": [
+      {
+        "K": -4,
+        "probability": "1/256",
+        "raw_R0": "327/41",
+        "raw_Rprime0": "-717/205",
+        "raw_source_square": 9
+      },
+      {
+        "K": -2,
+        "probability": "3/64",
+        "raw_R0": "34/5",
+        "raw_Rprime0": "-278/205",
+        "raw_source_square": 1
+      },
+      {
+        "K": 0,
+        "probability": "27/128",
+        "raw_R0": "5",
+        "raw_Rprime0": "-7/5",
+        "raw_source_square": 1
+      },
+      {
+        "K": 2,
+        "probability": "27/64",
+        "raw_R0": "16/5",
+        "raw_Rprime0": "-424/205",
+        "raw_source_square": 9
+      },
+      {
+        "K": 4,
+        "probability": "81/256",
+        "raw_R0": "83/41",
+        "raw_Rprime0": "-9/5",
+        "raw_source_square": 25
+      }
+    ],
+    "C0": "-1493/19680",
+    "Cprime0": "-109/19680"
+  },
+  "two_source": {
+    "graph": "four-leaf star",
+    "raw_source_weights": [
+      1,
+      2,
+      0,
+      0,
+      0
+    ],
+    "raw_variance": "7",
+    "raw_proportionality_coefficient": "-2",
+    "checks": [
+      {
+        "order": 0,
+        "raw_covariance_derivative": "-1392/205",
+        "raw_mean_response_derivative": "696/205"
+      },
+      {
+        "order": 1,
+        "raw_covariance_derivative": "1068/205",
+        "raw_mean_response_derivative": "-534/205"
+      },
+      {
+        "order": 2,
+        "raw_covariance_derivative": "-209274/42025",
+        "raw_mean_response_derivative": "104637/42025"
+      },
+      {
+        "order": 3,
+        "raw_covariance_derivative": "217914/42025",
+        "raw_mean_response_derivative": "-108957/42025"
+      }
+    ]
+  },
+  "cone_obstructions": [
+    {
+      "vertices": 3,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "tanh_beta": "1/10",
+      "raw_variance": "171/50",
+      "minimum_half_gradient": "0",
+      "raw_Lambda_F": "6280263/5050000",
+      "actual_semigroup_orbit_counterexample": false,
+      "F": "(sigma0+sigma1+sigma2+sigma0*sigma1*sigma2)/4"
+    },
+    {
+      "vertices": 4,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "tanh_beta": "1/10",
+      "raw_variance": "2321/500",
+      "minimum_half_gradient": "1",
+      "raw_Lambda_F": "-1579200183/126250000",
+      "actual_semigroup_orbit_counterexample": false,
+      "F": "4*sum(sigma)+sigma0*sigma1*sigma2-2*sigma0*sigma1*sigma3",
+      "updated_site": 3,
+      "raw_Lambda_E3_F": "14972661/63125000"
+    }
+  ],
+  "exploration": {
+    "checked_sources": 35376,
+    "no_witness_above": 1e-08,
+    "largest": {
+      "graph": "three_leaf_star",
+      "n": 4,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "couplings": [
+        0.05,
+        0.05,
+        0.05
+      ],
+      "source": [
+        0.022842532133356467,
+        18.486487789412767,
+        0.04012759359773335,
+        0.0780681881899545
+      ],
+      "time": 100.0,
+      "covariance": -5.4530222786599234e-45
+    }
+  },
+  "exploration_repetition": "Run with --search to reproduce; default preserves the completed search instead of repeating it."
+}

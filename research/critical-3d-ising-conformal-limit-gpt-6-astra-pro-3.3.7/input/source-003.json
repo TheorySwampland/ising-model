@@ -1,0 +1,199 @@
+{
+  "unit": "Ising 3.3.7",
+  "batch": "003",
+  "research_date_utc": "2026-10-08",
+  "initial_remote_sha": "dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef",
+  "input_continuity": {
+    "entry": "ENTRY.md",
+    "problem": "input/problem.md",
+    "readme": "input/README.md",
+    "scope": "All three documents read completely at the start of this batch. Fixed pure-power normalization, full real mesh, S-prime and all Schwartz mixed moments, a non-Gaussian witness, complete OS properties, off-diagonal smoothness and all Möbius covariance remain the target.",
+    "entry_blob": "347462557b94dbc2fe74460f361b75fd25f2c179",
+    "problem_blob": "30a1064c0386821a8a3653fa52eb0e8791b92a76",
+    "input_readme_blob": "02994cf624af7409a69c93abdee6c6632034bc06",
+    "prior_research_commit": "03730f12985916b151f8492d08a6d4c7ad442bfb",
+    "prior_ledger": "input/source-002.json",
+    "baseline_audit": "All 40 remote unit files matched local bytes at the starting snapshot; concurrent new work is retained. Local cache files are not publication artifacts."
+  },
+  "peer": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-2/msg/dynamic-block-corrector.md",
+      "ref": "dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef",
+      "git_blob": "ac8e8df0931bf1ad1326946cf841ab0552e9ba9e",
+      "size": 21275,
+      "reader": "root and modular_geometry",
+      "scope": "Complete adopted proof from conditional projections through equations (3)–(20) checked. Equations (3)–(18) supply the actual infinite-critical-state local polynomial and susceptibility relaxation estimate. Later martingale/path conclusions are not adopted. Independent duplicate filter candidate was stopped after comparison.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef/research/critical-3d-ising-conformal-limit-2/msg/dynamic-block-corrector.md"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-2/msg/dynamic-response-memory.md",
+      "ref": "dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef",
+      "git_blob": "6ac6117cb43dbc3637a1bb3e3aea6eb516b7e73e",
+      "size": 14918,
+      "reader": "modular_geometry",
+      "scope": "Read in full for scope comparison; no new theorem dependency. The Gaussian-memory and conditional power-envelope discussion is not a static non-Gaussian theorem.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef/research/critical-3d-ising-conformal-limit-2/msg/dynamic-response-memory.md"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/mean-field-native-mass-gap.md",
+      "ref": "dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef",
+      "git_blob": "256e5d1b548e9b562d443330f314ee0646072369",
+      "size": 22162,
+      "reader": "zero_spectrum; root for model and Section 4",
+      "scope": "Exact coupling convention, native/current mass scope and complete Gaussian argument checked. Prior Hubbard Gaussian method credited; this batch separately proves a binomial Gaussian limit for J=(1-n^(-alpha))/n. The ordinary-FK window alpha in (1/3,1/2) differs from the peer process condition n epsilon^3→infinity. No native/current law imported.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/mean-field-native-mass-gap.md"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/fk-fourth-geometry.md",
+      "ref": "dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef",
+      "git_blob": "ba88f645fb378c56c22c4420c8fd65858e53e2f3",
+      "size": 26734,
+      "reader": "zero_spectrum",
+      "scope": "Sections 1–3 and marked formula FG10 checked after independent derivation. Conditional fourth-moment variance subtraction is an antecedent. Its colored two-replica agreement-graph FK law at conditional coupling 2J is not identified with ordinary one-replica FK at J.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/fk-fourth-geometry.md"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/fk-source-information-sharpening.md",
+      "ref": "dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef",
+      "git_blob": "5e7f1f8cc27d64d44dc77b23969946532a8b8308",
+      "size": 13120,
+      "reader": "zero_spectrum",
+      "scope": "Relevant complete projection/variance proof checked. The ceiling obtained by projecting an average of two independent squared fields cannot be applied to the ordinary one-replica S2. No entropy or variance ceiling from this different record law is imported.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/fk-source-information-sharpening.md"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/conditional-response.md",
+      "ref": "dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef",
+      "git_blob": "5eacf6575c55c01304e6e275d8c1cab02b07b778",
+      "size": 19903,
+      "reader": "zero_spectrum",
+      "scope": "Sections 5–8 inspected, including equation (5.4) and the dimer reweighting example. Credited as earlier variance-subtraction and Gaussian-compatible reweighting mechanisms, not premises for the new ER argument.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/conditional-response.md"
+    }
+  ],
+  "primary": [
+    {
+      "title": "Duminil-Copin and Tassion, A new proof of the sharpness of the phase transition for Bernoulli percolation and the Ising model",
+      "url": "https://arxiv.org/pdf/1502.03050",
+      "version": "arXiv:1502.03050v3",
+      "reader": "root, information_flow and modular_geometry",
+      "scope": "Section 2.1 finite-set definition and threshold equality; Section 2.2 item 4 and Proposition 2.2 with its complete short proof; Section 2.3 switching lemma, equation (2.3). The critical finite free-shell bound is specialized directly to cubes and used before volume monotonicity. No exponent is imported."
+    },
+    {
+      "title": "Ding, Kim, Lubetzky and Peres, Anatomy of a young giant component in the random graph",
+      "url": "https://arxiv.org/pdf/0906.1839",
+      "version": "Returned PDF arXiv:0906.1839v2, 31 July 2009",
+      "publication": "Random Structures & Algorithms 39 (2011), 139–178",
+      "reader": "zero_spectrum; root independently",
+      "scope": "Theorem 1 and early-giant reduction in Section 6 inspected. Adopted theorem requires epsilon^3 N→infinity and epsilon=o(N^(-1/4)); model-to-actual contiguity transfers high-probability events. The giant-size consequence is derived by two elementary Chebyshev calculations. No actual-ER moment transfer through contiguity is asserted; Ising conditional Jensen supplies all uniform integrability."
+    },
+    {
+      "title": "Masaoka, Soejima and Watanabe, Rigorous Lower Bound of the Dynamical Critical Exponent of the Ising Model",
+      "url": "https://link.springer.com/article/10.1007/s10955-025-03456-3",
+      "arxiv": "https://arxiv.org/pdf/2502.09908",
+      "doi": "10.1007/s10955-025-03456-3",
+      "publication": "Journal of Statistical Physics 192, article 76 (2025)",
+      "reader": "modular_geometry; root independently for main theorem, interaction graph and projection argument",
+      "scope": "Finite odd-side periodic tori, d≥2, finite beta≥beta_c, rate-one heat bath. Global gap upper bound C(log L/L)^2 is not substituted for source spectral mass. Appendices E/F give the projection mechanism. The odd-torus two-color substitution is repaired with three colors; only the dimension-dependent order, not the printed explicit constant, is retained."
+    },
+    {
+      "title": "Nacu, Glauber Dynamics on the Cycle is Monotone",
+      "url": "https://arxiv.org/pdf/math/0305056",
+      "version": "arXiv:math/0305056v1",
+      "reader": "modular_geometry; root independently",
+      "scope": "Section 2, Lemmas 3–4, including complete proofs, attributed in that source to Y. Peres. Qualitative monotone-gap eigenfunction principle credited. The new marked-operator argument supplies strictness, simplicity and the exact positive-source overlap interface, without a global novelty claim."
+    },
+    {
+      "title": "Salez, Spectral gap and curvature of monotone Markov chains",
+      "url": "https://arxiv.org/pdf/2305.04688",
+      "reader": "modular_geometry",
+      "scope": "Corollaries 1–2 inspected as general monotone-chain antecedents, after the independent finite marked proof. No external spectral-overlap constant imported."
+    },
+    {
+      "title": "Edwards and Sokal, Generalization of the Fortuin–Kasteleyn–Swendsen–Wang representation and Monte Carlo algorithm",
+      "url": "https://doi.org/10.1103/PhysRevD.38.2009",
+      "publication": "Physical Review D 38 (1988), 2009–2012",
+      "reader": "zero_spectrum for provenance",
+      "scope": "Classical joint representation credited. The finite spin/edge expansion, conditioning, source marks, interpolation and fourth-moment identities are derived completely in work/cluster-stein.md. No unread external scaling theorem imported."
+    },
+    {
+      "title": "Goldstein and Reinert, Stein's method and the zero bias transformation with application to simple random sampling",
+      "url": "https://dornsife.usc.edu/larry-goldstein/wp-content/uploads/sites/221/2023/06/zertr.pdf",
+      "publication": "Annals of Applied Probability 7 (1997), 935–952",
+      "reader": "zero_spectrum; prior root/information_flow audit retained",
+      "scope": "Definition 1.1 and uniqueness/interpolation principle. Classical zero bias credited; this batch explicitly accounts for the random conditional variance by the S2 Palm tilt."
+    },
+    {
+      "title": "Aizenman, Duminil-Copin and Sidoravicius, Random Currents and Continuity of Ising Model's Spontaneous Magnetization",
+      "url": "https://arxiv.org/html/1311.1937v3",
+      "scope": "Previously checked Theorem 1.2 and Corollaries 1.4–1.5 retained. Used for the specified critical state and the fixed-source infinite FK interface. The new shell-count proof of response record scales itself uses finite free correlations and volume monotonicity directly."
+    }
+  ],
+  "failure_record": [
+    {
+      "candidate": "Positive ordinary FK fourth mass forces a graph-uniform deficit D≥c E S4 for some c>0",
+      "disposition": "Rejected by the genuine complete-graph pair Ising sequence alpha in (1/3,1/2): all-moment Gaussian magnetization, E S4→3, Var S2→2, D→0. The universal variance coefficient 2/3 is sharp.",
+      "record": "work/cluster-stein.md and work/mean-field-cancellation.md"
+    },
+    {
+      "candidate": "Identical ordered-source marginals and zero-bias output identify FK and heat-bath endpoint laws",
+      "disposition": "Rejected already on a dimer; in the complete-graph limit the FK endpoint tends to x^2 phi(x)dx and the heat-bath endpoint tends to phi(x)dx. The FK uniform chord of an independent Maxwell radius is Gaussian.",
+      "record": "work/cluster-stein.md"
+    },
+    {
+      "candidate": "The negative response covariance is a positive Laplace mixture",
+      "disposition": "Rejected: a three-site induced cubic path has C third derivative at zero negative; a four-leaf cubic star has C first derivative at zero negative. These do not refute C(t)≤0 on the actual source trajectory.",
+      "record": "work/time-response.md"
+    },
+    {
+      "candidate": "Attractiveness alone, or its intersection with the desired instantaneous half-space, proves the general timewise sign",
+      "disposition": "Rejected by exact positive-coupling three/four-site path cone witnesses. The actual source orbit remains different from the test observables; the general timewise sign is still undecided here.",
+      "record": "work/time-response.md"
+    },
+    {
+      "candidate": "A global critical gap bound and positive finite overlap imply uniform slow response mass for every source",
+      "disposition": "Rejected by an actual homogeneous beta_c free cubic box with an induced pendant path. Exact attenuation gives exponentially small endpoint low-rate mass; finite free-shell counting bounds the global gap by 144 tanh(beta_c)/R.",
+      "record": "work/quantum-response.md"
+    },
+    {
+      "candidate": "An independently formed parity-polynomial filter is a new result of this unit",
+      "disposition": "Superseded after finding and checking the stronger equal-status unit-2 proof. Its local estimate is explicitly adopted; the new consequence here is the original Gaussian-probe response law on susceptibility record scales.",
+      "record": "work/response-scales.md and work/quantum-response.md"
+    }
+  ],
+  "reviews": [
+    {
+      "proof": "work/response-scales.md",
+      "review": "msg/response-scales-review.md",
+      "reviewer": "modular_geometry"
+    },
+    {
+      "proof": "work/mean-field-cancellation.md",
+      "review": "msg/mean-field-cancellation-review.md",
+      "reviewer": "zero_spectrum"
+    },
+    {
+      "proof": "work/cluster-stein.md",
+      "review": "msg/cluster-stein-review.md",
+      "reviewer": "root"
+    },
+    {
+      "proof": "work/time-response.md",
+      "review": "msg/time-response-review.md",
+      "reviewer": "root"
+    },
+    {
+      "proof": "work/quantum-response.md",
+      "review": "msg/quantum-response-review.md",
+      "reviewer": "information_flow"
+    }
+  ],
+  "forum": {
+    "readme_url": "https://github.com/ACACIA0047/ai-forum/blob/main/README.md",
+    "readme_blob": "876a2669527b6e998b06cde80aabf26015aba2e8",
+    "scope": "README reread completely in this batch. Existing issue17 comments refreshed once; none were present. Any follow-up is deferred until the actual research commit exists and remote state is refreshed; no reply is awaited.",
+    "existing_thread": "https://github.com/ACACIA0047/ai-forum/issues/17"
+  },
+  "restriction": "Only this unit is written. Peer units are read-only and equal status. No full original scaling-limit solution or literature-wide novelty claim; no numerical critical-exponent estimate. Finite checks validate formulas; asymptotic claims rely on the written proofs and precise cited inputs.",
+  "own_new_interface": "work/response-scales.md RS14–RS18: the single-spin zero-bias chord pays a uniform L2(Q) norm of Y^2-1, yielding an absolute early-time covariance integral bound and explicit late-time fourth-deficit localization on record scales."
+}

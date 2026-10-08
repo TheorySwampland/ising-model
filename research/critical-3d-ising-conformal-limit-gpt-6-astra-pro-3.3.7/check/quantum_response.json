@@ -1,0 +1,298 @@
+{
+  "scope": "Exact rational endpoint recurrence; numerical actual free induced cubic graphs. Test temperatures are not estimates of beta_c.",
+  "principal_mode": [
+    {
+      "name": "induced three-leaf star",
+      "vertices": 4,
+      "edges": 3,
+      "tanh_beta": "1/3",
+      "gap": 0.47632946423491485,
+      "next_rate": 1.0000000000000004,
+      "minimum_discrete_derivative": 0.28388707697939924,
+      "source_overlaps": [
+        0.8735236812843143,
+        0.5560262427266356,
+        0.5560262427266359,
+        0.5560262427266353
+      ],
+      "source_identity_max_residual": 5.551115123125783e-16,
+      "oddness_max_residual": 2.886579864025407e-15
+    },
+    {
+      "name": "induced eight-vertex cube",
+      "vertices": 8,
+      "edges": 12,
+      "tanh_beta": "1/3",
+      "gap": 0.1944124119499723,
+      "next_rate": 0.629477688714298,
+      "minimum_discrete_derivative": 0.1640131973256428,
+      "source_overlaps": [
+        0.6482893023463352,
+        0.6482893023463351,
+        0.6482893023463354,
+        0.6482893023463353,
+        0.6482893023463355,
+        0.6482893023463355,
+        0.6482893023463356,
+        0.6482893023463356
+      ],
+      "source_identity_max_residual": 3.885780586188048e-16,
+      "oddness_max_residual": 1.1273175732529855e-14
+    }
+  ],
+  "rational_recurrence": {
+    "exact_boundary_and_recurrence_cases": 144,
+    "zero_rate_identity": "r_n(0) = tanh(beta)^n",
+    "selected_cases": [
+      {
+        "tanh_beta": "1/5",
+        "rate": "0",
+        "length": 1,
+        "exact_endpoint_ratio": "1/5",
+        "q_power": 0.19999999999999984
+      },
+      {
+        "tanh_beta": "1/5",
+        "rate": "0",
+        "length": 4,
+        "exact_endpoint_ratio": "1/625",
+        "q_power": 0.001599999999999995
+      },
+      {
+        "tanh_beta": "1/5",
+        "rate": "0",
+        "length": 16,
+        "exact_endpoint_ratio": "1/152587890625",
+        "q_power": 6.553599999999918e-12
+      },
+      {
+        "tanh_beta": "1/5",
+        "rate": "2/13",
+        "length": 1,
+        "exact_endpoint_ratio": "13/55",
+        "q_power": 0.24040820577345753
+      },
+      {
+        "tanh_beta": "1/5",
+        "rate": "2/13",
+        "length": 4,
+        "exact_endpoint_ratio": "325/99061",
+        "q_power": 0.0033403897997793183
+      },
+      {
+        "tanh_beta": "1/5",
+        "rate": "2/13",
+        "length": 16,
+        "exact_endpoint_ratio": "79345703125/648860593858149470101",
+        "q_power": 1.2450551682852808e-10
+      },
+      {
+        "tanh_beta": "1/5",
+        "rate": "4/13",
+        "length": 1,
+        "exact_endpoint_ratio": "13/45",
+        "q_power": 0.30333704529042327
+      },
+      {
+        "tanh_beta": "1/5",
+        "rate": "4/13",
+        "length": 4,
+        "exact_endpoint_ratio": "325/40501",
+        "q_power": 0.008466458978947456
+      },
+      {
+        "tanh_beta": "1/5",
+        "rate": "4/13",
+        "length": 16,
+        "exact_endpoint_ratio": "79345703125/16293035287518110101",
+        "q_power": 5.1381553876463125e-09
+      },
+      {
+        "tanh_beta": "1/3",
+        "rate": "0",
+        "length": 1,
+        "exact_endpoint_ratio": "1/3",
+        "q_power": 0.33333333333333326
+      },
+      {
+        "tanh_beta": "1/3",
+        "rate": "0",
+        "length": 4,
+        "exact_endpoint_ratio": "1/81",
+        "q_power": 0.012345679012345668
+      },
+      {
+        "tanh_beta": "1/3",
+        "rate": "0",
+        "length": 16,
+        "exact_endpoint_ratio": "1/43046721",
+        "q_power": 2.3230573125418694e-08
+      },
+      {
+        "tanh_beta": "1/3",
+        "rate": "1/10",
+        "length": 1,
+        "exact_endpoint_ratio": "10/27",
+        "q_power": 0.3819660112501052
+      },
+      {
+        "tanh_beta": "1/3",
+        "rate": "1/10",
+        "length": 4,
+        "exact_endpoint_ratio": "10/487",
+        "q_power": 0.0212862362522082
+      },
+      {
+        "tanh_beta": "1/3",
+        "rate": "1/10",
+        "length": 16,
+        "exact_endpoint_ratio": "10/50493943",
+        "q_power": 2.053031023146579e-07
+      },
+      {
+        "tanh_beta": "1/3",
+        "rate": "1/5",
+        "length": 1,
+        "exact_endpoint_ratio": "5/12",
+        "q_power": 0.4514162296451365
+      },
+      {
+        "tanh_beta": "1/3",
+        "rate": "1/5",
+        "length": 4,
+        "exact_endpoint_ratio": "5/133",
+        "q_power": 0.04152490775593412
+      },
+      {
+        "tanh_beta": "1/3",
+        "rate": "1/5",
+        "length": 16,
+        "exact_endpoint_ratio": "2657205/987305770933",
+        "q_power": 2.9732724414519055e-06
+      },
+      {
+        "tanh_beta": "3/4",
+        "rate": "0",
+        "length": 1,
+        "exact_endpoint_ratio": "3/4",
+        "q_power": 0.75
+      },
+      {
+        "tanh_beta": "3/4",
+        "rate": "0",
+        "length": 4,
+        "exact_endpoint_ratio": "81/256",
+        "q_power": 0.31640625
+      },
+      {
+        "tanh_beta": "3/4",
+        "rate": "0",
+        "length": 16,
+        "exact_endpoint_ratio": "43046721/4294967296",
+        "q_power": 0.010022595757618546
+      },
+      {
+        "tanh_beta": "3/4",
+        "rate": "1/100",
+        "length": 1,
+        "exact_endpoint_ratio": "25/33",
+        "q_power": 0.7793044453656705
+      },
+      {
+        "tanh_beta": "3/4",
+        "rate": "1/100",
+        "length": 4,
+        "exact_endpoint_ratio": "102400/295153",
+        "q_power": 0.3688320176288402
+      },
+      {
+        "tanh_beta": "3/4",
+        "rate": "1/100",
+        "length": 16,
+        "exact_endpoint_ratio": "28823037615171174400/1671210941174402000497",
+        "q_power": 0.01850608093929798
+      },
+      {
+        "tanh_beta": "3/4",
+        "rate": "1/50",
+        "length": 1,
+        "exact_endpoint_ratio": "75/98",
+        "q_power": 0.8156487957959144
+      },
+      {
+        "tanh_beta": "3/4",
+        "rate": "1/50",
+        "length": 4,
+        "exact_endpoint_ratio": "518400/1356349",
+        "q_power": 0.44260141431609956
+      },
+      {
+        "tanh_beta": "3/4",
+        "rate": "1/50",
+        "length": 16,
+        "exact_endpoint_ratio": "18932148110851728998400/590155306791734853031549",
+        "q_power": 0.03837524749972135
+      }
+    ]
+  },
+  "actual_cube_with_pendant": [
+    {
+      "pendant_length": 1,
+      "vertices": 9,
+      "edges": 13,
+      "tanh_beta": "3/4",
+      "cutoff": 0.020000000000000018,
+      "q_cutoff": 0.8156487957959146,
+      "gap": 0.0008432622548477683,
+      "largest_computed_rate": 0.7555472625756925,
+      "rates_below_cutoff": [
+        0.0008432622548477683
+      ],
+      "tip_low_spectral_mass": 0.5538182197990122,
+      "rigorous_mass_bound": 0.6652829580833257,
+      "endpoint_formula_max_residual": 1.1102230246251565e-16,
+      "generator_recurrence_max_residual": 1.1102230246251565e-16,
+      "eigenpair_max_residual": 9.264113581795042e-14,
+      "exact_blob_marginal_numerical_residual": 5.551115123125783e-17
+    },
+    {
+      "pendant_length": 2,
+      "vertices": 10,
+      "edges": 14,
+      "tanh_beta": "3/4",
+      "cutoff": 0.020000000000000018,
+      "q_cutoff": 0.8156487957959146,
+      "gap": 0.0008329708625916561,
+      "largest_computed_rate": 0.5076948053683421,
+      "rates_below_cutoff": [
+        0.0008329708625916561
+      ],
+      "tip_low_spectral_mass": 0.31266239568213644,
+      "rigorous_mass_bound": 0.44260141431610006,
+      "endpoint_formula_max_residual": 2.4424906541753444e-15,
+      "generator_recurrence_max_residual": 1.7763568394002505e-15,
+      "eigenpair_max_residual": 4.251629109504335e-14,
+      "exact_blob_marginal_numerical_residual": 5.551115123125783e-17
+    },
+    {
+      "pendant_length": 3,
+      "vertices": 11,
+      "edges": 15,
+      "tanh_beta": "3/4",
+      "cutoff": 0.020000000000000018,
+      "q_cutoff": 0.8156487957959146,
+      "gap": 0.0008310198472326879,
+      "largest_computed_rate": 0.5064284410048416,
+      "rates_below_cutoff": [
+        0.0008310198472326879
+      ],
+      "tip_low_spectral_mass": 0.17668508273581504,
+      "rigorous_mass_bound": 0.29445517816807865,
+      "endpoint_formula_max_residual": 6.994405055138486e-15,
+      "generator_recurrence_max_residual": 3.9968028886505635e-15,
+      "eigenpair_max_residual": 3.041120160092869e-14,
+      "exact_blob_marginal_numerical_residual": 1.1102230246251565e-16
+    }
+  ],
+  "result": "PASS"
+}

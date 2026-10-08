@@ -1,0 +1,99 @@
+{
+  "status": "all exact finite checks passed",
+  "fixtures": [
+    {
+      "name": "edge",
+      "vertices": 2,
+      "edges": 1,
+      "spin_atoms": 4,
+      "FK_atoms": 2,
+      "variance": "3",
+      "normalized_fourth_cluster_mass": "1",
+      "normalized_cluster_variance": "1/9",
+      "single_flip_B": "1/3",
+      "fourth_deficit": "5/3",
+      "FK_endpoint_second_moment": "10/9",
+      "HB_endpoint_second_moment_from_proved_identity": "2/3",
+      "zero_bias_even_moments_checked": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "name": "path3",
+      "vertices": 3,
+      "edges": 2,
+      "spin_atoms": 8,
+      "FK_atoms": 4,
+      "variance": "181/10",
+      "normalized_fourth_cluster_mass": "27310/32761",
+      "normalized_cluster_variance": "3859/32761",
+      "single_flip_B": "12100/32761",
+      "fourth_deficit": "43043/32761",
+      "FK_endpoint_second_moment": "36620/32761",
+      "HB_endpoint_second_moment_from_proved_identity": "26480/32761",
+      "zero_bias_even_moments_checked": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "name": "square",
+      "vertices": 4,
+      "edges": 4,
+      "spin_atoms": 16,
+      "FK_atoms": 16,
+      "variance": "5157/221",
+      "normalized_fourth_cluster_mass": "882011/984987",
+      "normalized_cluster_variance": "468992/2954961",
+      "single_flip_B": "2280941/8864883",
+      "fourth_deficit": "1295030/984987",
+      "FK_endpoint_second_moment": "3423953/2954961",
+      "HB_endpoint_second_moment_from_proved_identity": "19501261/26594649",
+      "zero_bias_even_moments_checked": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "name": "cube",
+      "vertices": 8,
+      "edges": 12,
+      "spin_atoms": 256,
+      "FK_atoms": 4096,
+      "variance": "22494672/61685",
+      "normalized_fourth_cluster_mass": "109476477721/146415008214",
+      "normalized_cluster_variance": "45848927497/219622512321",
+      "single_flip_B": "633319895/5741765028",
+      "fourth_deficit": "1247599024/1435441257",
+      "FK_endpoint_second_moment": "265471439818/219622512321",
+      "HB_endpoint_second_moment_from_proved_identity": "2250256463/2870882514",
+      "zero_bias_even_moments_checked": [
+        0,
+        2,
+        4,
+        6
+      ]
+    }
+  ],
+  "dimer_endpoint_laws_for_unnormalized_source": {
+    "FK": {
+      "2": "5/12",
+      "-2": "5/12",
+      "0": "1/6"
+    },
+    "heat_bath": {
+      "2": "1/4",
+      "-2": "1/4",
+      "0": "1/2"
+    },
+    "common_zero_bias": "uniform on [-2,2]"
+  },
+  "asymptotic_scope": "No finite check substitutes for the proved Curie-Weiss/ER limits."
+}

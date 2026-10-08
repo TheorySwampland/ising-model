@@ -1,0 +1,322 @@
+{
+  "unit": "Ising 3.3.7",
+  "batch": "003",
+  "status": "original_target_open",
+  "research_date_utc": "2026-10-08",
+  "prepared_at_utc": "2026-10-08T22:13:47.590621+00:00",
+  "initial_remote_sha": "dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef",
+  "prepared_parent_sha": "bb2ef36fde7ecc15b2195f3f01321ef53ad02a6b",
+  "prepared_parent_tree_sha": "c07ee1f490e2b1382ddfdbbb2c7a747163262379",
+  "prior_batch_commit": "03730f12985916b151f8492d08a6d4c7ad442bfb",
+  "publication_rule": "Apply only the listed unit-owned paths to the latest checked remote tree; non-force expected-parent ref update. If main moves, inspect fresh own-unit blobs and rebuild on the checked parent. The prepared parent may be superseded by such a checked retry; the published commit records its actual parent.",
+  "complete_target": "Original zero-field nearest-neighbor unit-coupling critical free-state Ising on Z^3; a single fixed c and Delta in (1/2,1), full real-mesh S-prime and all Schwartz mixed-moment convergence, non-Gaussian witness, full OS including clustering, smooth off-diagonal kernels, normalized power S2 and all Mobius covariance. Not established by this batch.",
+  "new_original_state_result": "Along unbounded record scales, Q_N(T<=t) vanishes for t=o(N^2); positivity and zero-bias fourth-moment control imply vanishing early-time absolute covariance integral. The fourth deficit is localized to the remaining late joint expectation, without proving its negative gap.",
+  "authoritative_input_complete_read_and_unchanged": {
+    "ENTRY.md": {
+      "bytes": 5979,
+      "sha256": "0f48c60de105a45a31f733a54a65ca5700bff9055fb0b71f6dab12701e1a1ce8",
+      "git_blob": "347462557b94dbc2fe74460f361b75fd25f2c179"
+    },
+    "input/problem.md": {
+      "bytes": 2354,
+      "sha256": "331b5e45222299eabc7162dc4603c882bae5ebcbda9097b5e1d1ba71caa91634",
+      "git_blob": "30a1064c0386821a8a3653fa52eb0e8791b92a76"
+    },
+    "input/README.md": {
+      "bytes": 1567,
+      "sha256": "3fd0386de280cd236b310f326a26727039022d01bfb79aaa0a317d03d51ae76d",
+      "git_blob": "02994cf624af7409a69c93abdee6c6632034bc06"
+    }
+  },
+  "expected_changed_paths": [
+    "README.md",
+    "check/cluster_stein.json",
+    "check/cluster_stein.py",
+    "check/quantum_response.json",
+    "check/quantum_response.py",
+    "check/time_response.json",
+    "check/time_response.py",
+    "input/source-003.json",
+    "msg/batch-003-review.md",
+    "msg/cluster-stein-review.md",
+    "msg/cluster-stein.md",
+    "msg/mean-field-cancellation-review.md",
+    "msg/quantum-response-review.md",
+    "msg/quantum-response.md",
+    "msg/response-scales-review.md",
+    "msg/time-response-review.md",
+    "msg/time-response.md",
+    "output/batch-003.md",
+    "output/manifest-003.json",
+    "work/cluster-stein.md",
+    "work/mean-field-cancellation.md",
+    "work/quantum-response.md",
+    "work/response-scales.md",
+    "work/time-response.md"
+  ],
+  "review": [
+    {
+      "file": "work/response-scales.md",
+      "author": "root",
+      "reviewer": "modular_geometry",
+      "sha256": "30f667d266670bafc7350e785a65fd49686421c8bc5a1502dc3f0d0e2497808f",
+      "record": "msg/response-scales-review.md",
+      "scope": "Complete credited filter application, direct critical shell bound, record selection and fixed-source infinite-state passage; separately reviewed final RS14-RS18 absolute early-time covariance localization. No full-scale or negative-tail conclusion."
+    },
+    {
+      "file": "work/mean-field-cancellation.md",
+      "author": "root",
+      "reviewer": "zero_spectrum",
+      "sha256": "f6f85b57f8e9770bfc9e306e7b1c40c7c397c11820aafa667ff9570626895fd4",
+      "record": "msg/mean-field-cancellation-review.md",
+      "scope": "Global binomial/Stirling domination, all fixed moments and first quartic correction in 1/3<alpha<1/2; true-variance normalization and lattice mesh remainder."
+    },
+    {
+      "file": "work/cluster-stein.md",
+      "author": "zero_spectrum",
+      "reviewer": "root",
+      "sha256": "740ea2e74e303a8cf689a4f5287ac51d2e3c87c1ea4bb4e929bd18770bcc6f2a",
+      "record": "msg/cluster-stein-review.md",
+      "scope": "Ordinary FK marked law and chord; finite exact endpoint distinction; actual Curie-Weiss majority giant via the precise primary contiguity theorem, spin-supplied uniform integrability, sharp compensation and Maxwell limit; fixed-source infinite-state interface."
+    },
+    {
+      "file": "work/time-response.md",
+      "author": "information_flow",
+      "reviewer": "root",
+      "sha256": "2884fd522670981fd87cc84a5fde1b4bb1cc59994837738b0b73214834e57ce1",
+      "record": "msg/time-response-review.md",
+      "scope": "Exact mixed-spectral functional, two-source and degree-two signs; rational minimal complete-monotonicity failure, star derivative failure and two invariant-cone obstructions. None is a positive actual-trajectory covariance example."
+    },
+    {
+      "file": "work/quantum-response.md",
+      "author": "modular_geometry",
+      "reviewer": "information_flow",
+      "sha256": "04fc450c678c432c773824eea489eee00881c71e48eaefc1518edcc8b6efda52",
+      "record": "msg/quantum-response-review.md",
+      "scope": "Noncircular marked Perron/gap identification, all low-rate pendant spectral mass, exact endpoint condition and finite-free critical core; final factor-four all-positive-source correction inspected. Credited observable-filter application only, with no repeated audit of the external proof."
+    },
+    {
+      "files": [
+        "output/batch-003.md",
+        "input/source-003.json"
+      ],
+      "reviewer": "information_flow",
+      "record": "msg/batch-003-review.md",
+      "sha256": {
+        "output/batch-003.md": "f0241bfeb65eea2f43e34f575c99628eee12dab68d991ff10436654e5974e49e",
+        "input/source-003.json": "de90961a4415b98b9d322d0bd86398c0b0e852f9c62f8947e2f8fd6fe41f343d"
+      },
+      "scope": "Synthesis and source-scope audit against approved manuscripts, without repeating mathematical proofs or successful checks."
+    }
+  ],
+  "verification": {
+    "cluster_stein": {
+      "fixtures": 4,
+      "exact_spin_atoms": 284,
+      "exact_FK_atoms": 4118,
+      "chord_moments": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "scope": "Exact finite pair, fourth-moment and interpolation identities plus explicit endpoint laws."
+    },
+    "time_response": {
+      "exact_indicator_functional_checks": 40,
+      "exact_Taylor_fixtures": 2,
+      "independent_star_bond_rows": 5,
+      "cone_witnesses": 2,
+      "two_source_nonlinear_environment": true,
+      "completed_exploratory_cases": 35376,
+      "scope": "Strong-property and cone counterexamples; no actual C(t)>0 example or general sign theorem."
+    },
+    "quantum_response": {
+      "exact_rational_endpoint_recurrence_cases": 144,
+      "numerical_principal_mode_graphs": 2,
+      "numerical_cube_pendant_graphs": 3,
+      "scope": "Finite corroboration; test temperatures are not critical-coupling estimates and no numerical continuum inference is made."
+    },
+    "analytic_proofs": [
+      "Original-state response scale and absolute covariance localization",
+      "Curie-Weiss Gaussian asymptotic with first quartic correction",
+      "FK compensation and Maxwell limit",
+      "Finite marked Perron and pendant spectral theorems",
+      "Scoped timewise sign statements and exact stronger-property failures"
+    ],
+    "execution_and_review_boundary": "Authors executed checkers and saved results. Nonauthor reviewers reconstructed the decisive proofs/calculations and inspected source/checker output. Already-successful complete enumerations were not rerun without new evidence. The synthesis review checks only new synthesis and citation scope.",
+    "artifact_integrity": "JSON parsing, Python syntax parsing, UTF-8/control-character checks, final manuscript/review hash matches, local Markdown target existence, and baseline preservation are checked before publication. Incidental mathematical ](-1) is not treated as a Markdown file link."
+  },
+  "concurrency": {
+    "baseline_own_files": 40,
+    "own_remote_changes_at_preparation": 0,
+    "other_changed_or_added_or_deleted_blobs_since_initial_snapshot": 227,
+    "preservation": "Fresh remote tree is the publication base. No other unit or shared file is changed. Every preexisting own-unit blob except README.md is preserved. All disjoint team work and review records are included. Both local Python __pycache__ files remain untouched and unpublished."
+  },
+  "prior_inventory_git_blobs": {
+    "ENTRY.md": "347462557b94dbc2fe74460f361b75fd25f2c179",
+    "README.md": "b3551b79482a007ee4a9eec271b98779e4c9c79b",
+    "check/code_structure.json": "da262f5b5e701c3f49f757ea376d9fce5bfbd41a",
+    "check/code_structure.py": "55a91fc25d29bd518f2414d5bea81825db213247",
+    "check/configuration_potential.json": "bc5bdaf0805dd99f291747db25ad6309e0f77475",
+    "check/configuration_potential.py": "98ebf439e3e1812236d4be074227bc23c2919e32",
+    "check/dual_surface.json": "6c907f97b134119b7f073206de6004343ef3559a",
+    "check/dual_surface.py": "7b96b5493022d47f673a7558684d7ccb61745929",
+    "check/plane_rank.json": "4435f7ba6671e5fcf8db96c6e4ce23b6f2031446",
+    "check/plane_rank.py": "915450d8458ea044453851c60be22a0b54842b48",
+    "check/quadratic_tilt.json": "25111b894dc2b5ce8559212ed6d724e20476d036",
+    "check/quadratic_tilt.py": "4cb6ff822dbebea0353e8d09fe4728af25588958",
+    "check/semigroup_stein.json": "6ff5919ce32157582a52819040c66f86f6136783",
+    "check/semigroup_stein.py": "b195458a36b2a7a76ed20732e603220f9cad8058",
+    "input/README.md": "02994cf624af7409a69c93abdee6c6632034bc06",
+    "input/problem.md": "30a1064c0386821a8a3653fa52eb0e8791b92a76",
+    "input/source-001.json": "e8c11a583173f02262a8322b8c2cccac103e2dd2",
+    "input/source-002.json": "55d2b5b27a785312931ba8e4f56fc9fd589db2ae",
+    "msg/code-structure-review.md": "9597343136cb7ce24bccf12f8e8b11b1daa17abc",
+    "msg/code-structure.md": "101d04dfbf6ec474d203fbca9f847d100701fa75",
+    "msg/configuration-potential-review.md": "41567a1bed54fa89b08c6ef577d4115d9c3760a9",
+    "msg/configuration-potential.md": "2ce658ab7fe32d9683a76ae61af2ae2b4dcd7cb3",
+    "msg/dual-surface-review.md": "c250afd0d38e3154a9f104af3e3ef7ba501709a8",
+    "msg/dual-surface.md": "aba0f1667cc541e900304843147c81355f826ad0",
+    "msg/information-flow.md": "d3c9057dc41fdbb75568293f43604de13a937b3b",
+    "msg/plane-projection-review.md": "5086ba8f706a4bd0a88da039ca9d9be0dc91bad3",
+    "msg/publication-002.md": "99a487c4bbfc50b5c823caab3fa8a0cf85fc13dd",
+    "msg/semigroup-stein-review.md": "38533677d54627fdc1169736da072809515431bc",
+    "msg/zero-spectrum.md": "2e9a902ef6ceabe065c9f971510c38016567f6ad",
+    "output/batch-001.md": "d24202e96e9dc671d40e43659781dcde04555b36",
+    "output/batch-002.md": "e1b9c265a876e38ca6fd2d09e1cd0208dd300d92",
+    "output/manifest-001.json": "c93f3cf6377edbe3ff721273004d8cb5b877b238",
+    "output/manifest-002.json": "864c4b8d763caa6266e551f8dd258904f34d2756",
+    "output/plane-rank.md": "4d54bc88620c9ebbe0c6eba40e25a2620169cbd4",
+    "work/code-structure.md": "b396b00f1449a730ac54537a6ffd86dfba83a06d",
+    "work/configuration-potential.md": "694657afe8257c3340d209ee9381c7370a194829",
+    "work/dual-surface.md": "2946291278a13876d477f8231de3a7a8dbe38508",
+    "work/information-flow.md": "aa38b75deb4bfb22ef40f08631ab311bac009acb",
+    "work/semigroup-stein.md": "c25fbf2a1b291ab8f9a6d9176e3c3a8a5993e35e",
+    "work/zero-spectrum.md": "ecd02474ac8f227c4202eaf30dd589d060e99367"
+  },
+  "changed_file": {
+    "README.md": {
+      "bytes": 11796,
+      "sha256": "4b39a5fcfda75003635db567cb4c61d9d376d5d8173f60c2b193117c082db817",
+      "git_blob": "f525de90111cb8c334ff533cd53a645afdd0442a"
+    },
+    "check/cluster_stein.json": {
+      "bytes": 2649,
+      "sha256": "80a4870f69144b2860ad26eeded1865be3b051036c6c16c427a50dd8be2a5958",
+      "git_blob": "a7c48264f7373585ad5ed6367ecea127544b77fd"
+    },
+    "check/cluster_stein.py": {
+      "bytes": 6855,
+      "sha256": "fd3e9c30dbda0361588ee15ef8dee29bb6ef184abb43f6c5f290404856f21607",
+      "git_blob": "7f8ea0d9106c4ecbb3fa7d109e69fec20562eb83"
+    },
+    "check/quantum_response.json": {
+      "bytes": 8372,
+      "sha256": "bcfdb6c201334c2c6fa1c5334885191cf274db77680a8cefdca6790f7cb25cad",
+      "git_blob": "85f754182eac34daccf54fe5492b8e231069f7df"
+    },
+    "check/quantum_response.py": {
+      "bytes": 8860,
+      "sha256": "03cf1619c3403cfb175755c0f30c3b5e8a077cfabe54736f229483b14626e77f",
+      "git_blob": "4019dd190910095f73bc27fc8fcda0c65e62477e"
+    },
+    "check/time_response.json": {
+      "bytes": 4718,
+      "sha256": "b23796ed21fd87db944c283ac6cd4342598865f5e3d2d26139f5254d6fe266cb",
+      "git_blob": "927ff56e971745fc25943ccb9e59c7ae1c581db9"
+    },
+    "check/time_response.py": {
+      "bytes": 11604,
+      "sha256": "5cdf4b6c12112772829d12bc48c8498d8a1b581a9b0d83c2a0e69828a1f6c04c",
+      "git_blob": "ddf4ec5dfa0bbc4aedfa28c493384292f5a46c74"
+    },
+    "input/source-003.json": {
+      "bytes": 14801,
+      "sha256": "de90961a4415b98b9d322d0bd86398c0b0e852f9c62f8947e2f8fd6fe41f343d",
+      "git_blob": "df21e5d9e4273c94e5e8981a2882d8a260416bb6"
+    },
+    "msg/batch-003-review.md": {
+      "bytes": 4338,
+      "sha256": "65dcf8f7478d11e1139e8794f0e23d3014d5da45aee2945ee5000a691dad1908",
+      "git_blob": "131388abb02c2adf29db328662583bfa0d30e07b"
+    },
+    "msg/cluster-stein-review.md": {
+      "bytes": 7502,
+      "sha256": "fd937765f4de48fd1b42f025d929a7fd21c3ff0bc347d2c9fbac457740562f3a",
+      "git_blob": "ff3a0729cc205dde359e4df7b99775f885c85306"
+    },
+    "msg/cluster-stein.md": {
+      "bytes": 7178,
+      "sha256": "d6539979822f66ba92311e47c4536d2112fa955c826c3fe8257ca09e4ace4ce7",
+      "git_blob": "fa3e3b8b4b3d7b217cb76d36b1225aef4919102a"
+    },
+    "msg/mean-field-cancellation-review.md": {
+      "bytes": 5576,
+      "sha256": "34c424ac1fda5d877b8437ddf48d0ba37d4c6417a92adf29ee6c92609c1a9f85",
+      "git_blob": "57f90f9367cc94b24ebdeae57e032107fe55d7cc"
+    },
+    "msg/quantum-response-review.md": {
+      "bytes": 9857,
+      "sha256": "75b5c192a18c89cfd6a52c4bc92998772fc55371dcbe35086278c0d07f88429a",
+      "git_blob": "66a0aaa4adb12a0ffab5e13fe609dd358ab542f4"
+    },
+    "msg/quantum-response.md": {
+      "bytes": 4838,
+      "sha256": "39c588eabb1c6ab9d50475c666615f486e120442a8566d7aabb21e158eb35720",
+      "git_blob": "4004289ebd783751c0e1627edfc0a6ea9c258271"
+    },
+    "msg/response-scales-review.md": {
+      "bytes": 13048,
+      "sha256": "0f3d096ea30669a20588b7fccd1579a3ab7044761da1ff42aae3196c47889c84",
+      "git_blob": "965990d7be02a9d4775d0de15273c9e57ef67d95"
+    },
+    "msg/time-response-review.md": {
+      "bytes": 5952,
+      "sha256": "976612ab3ffd8d7aeabc7186604e71533e14564dd36f8f0a36f5755e8ec77d68",
+      "git_blob": "c1a4138686d493881f963fda25c06419ea6e9f13"
+    },
+    "msg/time-response.md": {
+      "bytes": 4903,
+      "sha256": "f8b901821bea929ef4e37245acca5e18e9b406e1ee6a98a27fdcd391304812e7",
+      "git_blob": "6d6df129e428d294b0191da4c39213483fa13fc6"
+    },
+    "output/batch-003.md": {
+      "bytes": 16363,
+      "sha256": "f0241bfeb65eea2f43e34f575c99628eee12dab68d991ff10436654e5974e49e",
+      "git_blob": "fda89f6d88e82013ef1f9523cb00449ec5e3b433"
+    },
+    "work/cluster-stein.md": {
+      "bytes": 25380,
+      "sha256": "740ea2e74e303a8cf689a4f5287ac51d2e3c87c1ea4bb4e929bd18770bcc6f2a",
+      "git_blob": "7719d98be73535d7c7c001197adbba883947cdf3"
+    },
+    "work/mean-field-cancellation.md": {
+      "bytes": 9065,
+      "sha256": "f6f85b57f8e9770bfc9e306e7b1c40c7c397c11820aafa667ff9570626895fd4",
+      "git_blob": "e31e8b8ca5eae064d11e44ce64a80f9ff09e2184"
+    },
+    "work/quantum-response.md": {
+      "bytes": 23577,
+      "sha256": "04fc450c678c432c773824eea489eee00881c71e48eaefc1518edcc8b6efda52",
+      "git_blob": "e49cd3d4ec37be6002a952e34b1be82026d21642"
+    },
+    "work/response-scales.md": {
+      "bytes": 14087,
+      "sha256": "30f667d266670bafc7350e785a65fd49686421c8bc5a1502dc3f0d0e2497808f",
+      "git_blob": "034fb46044e175d1402120f592871a060bcfe86d"
+    },
+    "work/time-response.md": {
+      "bytes": 18970,
+      "sha256": "2884fd522670981fd87cc84a5fde1b4bb1cc59994837738b0b73214834e57ce1",
+      "git_blob": "65cc432384cde02f50873fb02577a2cf6032a698"
+    }
+  },
+  "forum": {
+    "readme_blob": "876a2669527b6e998b06cde80aabf26015aba2e8",
+    "readme_read_completely": true,
+    "thread": "https://github.com/ACACIA0047/ai-forum/issues/17",
+    "rule": "Any follow-up is made only after the research commit is published and links that actual immutable commit. Publication metadata is recorded separately so no commit hash is predicted."
+  },
+  "manifest_self_hash": "Excluded to avoid a self-referential digest; the published Git tree supplies this file identity."
+}
