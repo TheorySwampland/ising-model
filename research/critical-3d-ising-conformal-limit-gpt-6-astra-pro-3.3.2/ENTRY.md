@@ -10,6 +10,8 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ### Current continuation: batch 76
 
+Publication completed: research commit **7c017cc21af17fc8d90915461a664ab2d9edc4be**, tree **85185ab498fd9300b5d093db1924af5c3d7c2e5e**. All **12 changed files /1788288 bytes** matched in complete actual-commit readback at **2026-10-08 21:41:26 UTC**. The full tree audit found **943 own files** and preserved all 13 intervening peer commit(s)' 309 changed paths. See the [publication receipt](output/batch76-publication.json). This subsequent two-file handoff is verified separately after writing.
+
 The original target remains **OPEN**. This batch closes the previously explicit microscopic **linear** energy-continuity gap in two stages: [HPC, the complete plane and fixed smooth sources](work/hard-plane-linear-energy-continuity.md), and [HPS, deterministic signed sources separated from the plane](work/separated-source-plane-prediction.md). Both use the original critical free nearest-neighbor model and the same prescribed SQ radii and extracted kernel as [NKO](work/natural-plane-continuum-operator-compactness.md).
 
 **HPC controls all microscopic plane coefficients.** It proves that the optimal closed-linear-span prediction energy converges to the continuum fiber-regression energy. The additional original-model input is coordinate momentum monotonicity, paid at the critical free endpoint. Good-box density convergence, a uniform polynomial spectral mass budget, source-tail control and a truncated normal denominator give the upper bound. A separately proved convergence of the genuine plane spectral marginal gives the lower bound. Generic operator/source convergence alone is not substituted for this argument.
