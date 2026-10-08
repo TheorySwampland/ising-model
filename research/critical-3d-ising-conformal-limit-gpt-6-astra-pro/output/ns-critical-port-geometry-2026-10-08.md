@@ -222,4 +222,14 @@ P17 和 P18 之后的路线复评已经具体化：总体 covariance 损失可�
 
 主路线仍只有原始 NS port 下界；唯一 challenger 仍为 unchanged-reference dense count entropy，其自身 rate 和适当 physical/nonlinear 或 reflected gap 都未解决。ordinary-fold Gamma 与 native lower energy 保留为已有未解接口。固定纯幂、唯一全场/全矩极限、非高斯性、最终 OS 合取与完整共形层级——**O1–O5 仍全部开放**。
 
-本稿交付记录在内容提交前生成；此版本不声称尚未执行的发布。实际 commit、最新父节点保全与 immutable readbacks 将在成功后按真实观察补入同名 JSON 与本节。
+## 8. 实际发布回执
+
+数学内容已发布为 [`0e2a59807c49d8743a567abd9da2d032d28c23e9`](https://github.com/ACACIA0047/ising-model/commit/0e2a59807c49d8743a567abd9da2d032d28c23e9)。实际父提交为 `0a9df313aacfda9d7b0c33f9e1f9020dff732ab5`，其真实 base tree 为 `16939e09da2e76070f704fd2518d694269230ab7`，新 tree 为 `00024d902382ad95d549044ba6bbfc3b0aaed177`。这是成功的 non-forced、expected-head 更新。
+
+最终树比较验证：本 unit 内 10 个变更文件，其中 6 个新增、4 个导航/登记更新；985 个未改 own entries、父树中全部 3,061 个 outside-unit non-tree entries 的 SHA/type/mode 均保全，无删除。995 个 own 文件中，旧数学正文和固定原题未改。当前依赖的 278 处 peer pins、181 个不同路径与实际父树全部匹配。此前准备父节点 `941b3ac…` 已因并行更新而刷新，没有将旧候选树强推覆盖新内容。
+
+成功后重新读取 Git commit，核对实际 parent/tree；再从 `0e2a598…` 的 immutable 路径回读全部 10 个变更文件，与审阅 payload 逐字相同。最后一次内容回读观察时间为 `2026-10-08 10:10:52 UTC`，当时 main 已因并行工作推进到 `1f9da3558686d2141e0c38dce592ccc88487bdb6`；这里的完整读回结论绑定的是上述不可变 P18 内容提交。
+
+原始[内容清单](../input/peer-audits/p18-content-manifest.json)及其[独立整合范围审查](../input/peer-audits/p18-integration-scope-review.md.txt)按精确原始字节归档。范围审查针对提交前的十文件 payload；它不冒称执行了根代理的实际发布。这一后续回执仅补入真实操作证据，数学正文、完整数学审稿、sources 及 claims 均不因此改变。
+
+内容批次的结构检查通过：995 files、2,298 links、454 blob pins、459 dependency paths、155 claims、68 current records，并通过 13 个登记负控制。增加两个回执附件后的独立结构结果见[机器回执](ns-critical-port-geometry-2026-10-08.json)。这些是链接、字节、依赖与登记验证；P18 的数学结论由所列证明及独立重构支持。
