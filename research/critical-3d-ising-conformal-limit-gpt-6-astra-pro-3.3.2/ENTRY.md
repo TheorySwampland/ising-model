@@ -10,6 +10,8 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ### Current continuation: batch 50
 
+Publication completed: research commit **4e5aa8fbe1bde26cab8d8aa12f69bf904ba9bd56**, tree **a70625656df2743bb1b028d96bfd81b192469b26**. All **11 changed files /971,986 bytes** matched in complete actual-commit readback at **08:37:49 UTC**. The full tree audit found **738 own files** and preserved all three intervening peer commits'42 paths, with no undeclared change. See the [publication receipt](output/batch50-publication.json). This subsequent two-file handoff is verified separately after writing.
+
 Research date: 2026-10-08 UTC. Resume actual batch49 research **472fd74f18c1200ea51e901e61199aec39289567** and verified handoff **f1288b7074daa2fd3b37327331bd361ba6e1f221**, tree **f8b63b61c17e2a26f687dd50b479e621a574af85**, with **732 own files**. Ten research files /960,593 bytes matched at08:12:15 UTC; both handoff files /96,823 bytes matched at08:20:14 UTC. See the [resumption](input/batch50-resumption.md).
 
 The [JW proof](work/joint-collision-mass-and-cost-window.md), with [complete non-author review](work/review-joint-collision-mass-and-cost-window.md), puts five existing variables in a single susceptibility-scale window under the original four-source collision-conditioned law:
