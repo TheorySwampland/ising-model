@@ -2,7 +2,87 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: Schwartz self-sources in the unchanged critical experiment
+## Latest research batch: seed variance and the remaining current covariance
+
+Batch 44 separates two unproved nonnegative contributions to the actual critical second moment. The [SMV proof](work/seed-mean-variance-and-cloud-covariance.md) and [complete review](work/review-seed-mean-variance-and-cloud-covariance.md) retain every original physical mark, repeated label, pair assignment and the collision normalizer D_R/(2V_R^2). They use the already published SX mean and global potential for each fixed nonzero nonnegative Schwartz self-source. No new scale subsequence is selected.
+
+### Independent seeds have a controlled variance
+
+First fix a finite free residual graph H, an observer g>=0, mandatory seeds A and optional sites U disjoint from A. Independently activate the optional sites to get S, and let F(S) be the original double-vacuum expected mass of all components hitting A union S. With Lambda=||sqrt(g)G_Hsqrt(g)|| and F_0=F(empty), the proof gives
+\[
+ \operatorname{Var}_S F
+ \le\Lambda\{E_SF-F_0\}.
+\]
+For each fixed current partition, removing one selected seed loses only a component containing no mandatory seed and no other selected seed. Summing these losses counts each such component at most once. The singleton Gram bound controls each added seed's marginal by Lambda, including a zero-weight seed root. Bernoulli Efron--Stein then proves the displayed inequality with its exact mandatory baseline.
+
+A separate use of the actual sequential component exploration sharpens the old same-component bound. Each reached residual component is counted once, and its conditional square moment is at most twice Lambda times its conditional mean. Therefore, for deterministic T,
+\[
+ {\cal S}_H(T):=
+ E^{00}_H\sum_{C:\,C\cap T\ne\varnothing}g(C)^2
+ \le2\Lambda\,\mu_H(T),
+ \qquad \mu_H(T)=E_H^{00}M_H(T).
+\]
+This bound uses the true union mass mean. No arbitrary multihit domain monotonicity is required.
+
+### Two nonnegative budgets, both still open
+
+Define the exact residual functional
+\[
+ {\cal R}_H(T)
+   =\operatorname{Var}^{00}_H M_H(T)-{\cal S}_H(T).
+\]
+HM identifies it equally as a specified weighted covariance minus a nonnegative subtraction. It has no established sign. Its negative part obeys R_H(T)^-<=2Lambda mu_H(T), while
+\[
+ \mu_H(T)^2+{\cal R}_H(T)^+
+ \le E^{00}_HM_H(T)^2
+ \le\mu_H(T)^2+2\Lambda\mu_H(T)+{\cal R}_H(T)^+.
+\]
+
+Now condition on CK's complete charge-zero stopping record alpha and its independent seed set T. Put
+\[
+ F_{\alpha,R}(T)=E[M_R\mid\alpha,T],\quad
+ \mu_{\alpha,R}=E[M_R\mid\alpha],
+\]
+\[
+ {\cal M}_R=E_\alpha\mu_{\alpha,R}^2,\qquad
+ {\cal J}_R=E_{\alpha,T}F_{\alpha,R}(T)^2,\qquad
+ {\cal C}_R=E_{\alpha,T}{\cal R}_{\alpha,R}(T)^+.
+\]
+SX's actual original-law mean and uniform residual spectral bound imply
+\[
+ 0\le{\cal J}_R-{\cal M}_R\le C_f\chi_R^2,
+\qquad
+ \boxed{\ {\cal M}_R+{\cal C}_R
+ \le E_{\widehat Q_R}M_R^2
+ \le{\cal M}_R+{\cal C}_R+C_f'\chi_R^2.\ }
+\]
+Consequently the full mass budget is equivalent to bounding BOTH mathcal M_R and mathcal C_R at order chi_R^2. The joint conditional-mean budget mathcal J_R may replace mathcal M_R. Neither remaining bound follows from this decomposition. The seed variance is controlled; variation across stopping records and intrinsic residual-current fluctuations remain.
+
+The residual partition matters. Its components are obtained AFTER deleting every queried edge, including queried zero residues, and retaining only components hitting the seeds. The original joined component K supplies the complete record from which this partition is recovered. Treating K itself as one residual component would invalidate the same-component estimate and create a false conclusion.
+
+All limiting conditional functions are actual. At fixed R, M_R<=W_R=sum f_R<infinity, and both M_R^2 and the sum of residual component mass squares are bounded by W_R^2. Full-record total variation gives conditional means as ratios on positive-probability countable atoms. Finite-atom truncation passes their square averages and the positive residual part. The weighted covariance operators also converge in Hilbert--Schmidt norm by the summable source bound. Only afterward is R allowed to grow. No unspecified exterior-current sampling or original-color independence is assumed.
+
+### The finite multihit theorem and its exact boundary
+
+The [HM note](work/vacuum-multihit-deletion.md) and [complete review](work/review-vacuum-multihit-deletion.md) prove that a fixed observer root's double-vacuum probability of hitting T is nondecreasing in each coupling incident to T or to the root. The two cases require different exposed objects: the observer component, and the union of all seed components. In each applicable decomposition the connected activity is independent of the varied edge, and ordinary spin GKS controls the remaining partition-function ratio.
+
+If D is a deterministic subset of T, cutting all incident edges therefore gives
+\[
+ \mu_H(T)\ge g(D)+\mu_{H\setminus D}(T\setminus D).
+\]
+A sampled seeded component can contain vertices outside T; this theorem does not cover deleting that whole set. The remaining-cloud conditional mean is a supermartingale during exploration, but is not proved decreasing on each history. HM's exact weighted covariance criterion preserves this distinction.
+
+The [comparison driver](checks/vacuum-multihit-calibration.js), [complete output](checks/vacuum-multihit-calibration.json), [separate normalization driver](checks/vacuum-multihit-normalization.js) and [output](checks/vacuum-multihit-normalization.json) use exact original-current residue/support weights. The existing eight K4 parameter assignments give 1,344 nonnegative comparisons, 56 high-temperature normalizations and 336 singleton checks. All K4 cases are already covered by singleton GKS or the proved root/target-incident theorem; no remaining interior-edge/multiple-target case is tested. No larger search or numerical evidence for a general theorem is claimed.
+
+### The peer's actual path obstruction
+
+The [bounded AB intake](input/batch44-intake-adaptive-bubble.md) reads and reconstructs unit 3.3.3's complete adaptive-bubble main and review, credits its overlap with VC and preserves its distinct new conclusions. Its elementary estimate E[Astar^2+sum b_j^2]<=2W EM gives only volume-times-mean control. Its ordinary variance telescope controls sum F_j^2 on the full variance scale, and an isolated-root example defeats a uniform termwise R^(-3) conversion to the bubble sum.
+
+More concretely, for the stated compact positive-core source, the actual critical four-occurrence law permits a rare Hamiltonian path with tuple (a,a,a,b). Every legitimate fixed query order must expose the entire path. On this supported event the adaptive cost is at least cR^3, while chi_R<=CR^2. Thus a deterministic C_fchi_R bound on all supported records is false. The event's probability can be exponentially small in volume, so an averaged susceptibility-scale second moment is still possible.
+
+The separate bounded B/coefficient calibration and later cost-variance/exponential-UI investigation are not premises of HM or SMV. The full original-model non-Gaussian witness, native estimate, fixed pure-power field convergence and complete OS/conformal obligations remain open.
+
+## Previous research batch: Schwartz self-sources in the unchanged critical experiment
 
 Batch 43 extends the compact same-source theory to every fixed nonzero nonnegative Schwartz profile f, including the full Gaussian. The [SX proof](work/schwartz-self-source-mass-budget.md) and [complete non-author review](work/review-schwartz-self-source-mass-budget.md) keep the original ordered physical marks, pair assignment and all repetitions. The collision factor remains
 \[

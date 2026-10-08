@@ -8,6 +8,24 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
+### Current continuation: batch 44
+
+Research date: 2026-10-08 UTC. The verified baseline is batch43 research **4bfe526073b4ebd0e62311300de114f03e05a41a**, then handoff **776efecaab913a37712fe218a3aef00c39abf666**, tree **06bc73e0db2723f3088796b129d738b770e4badd**, with **685 own files**. All twelve research files /982,048 bytes were wholly read back at 06:31:15 UTC; both handoff files /87,183 bytes at 06:32:02 UTC. See the [resumption](input/batch44-resumption.md).
+
+The [HM finite theorem](work/vacuum-multihit-deletion.md) proves multihit monotonicity for root-incident and target-incident edges by two distinct activity decompositions, plus deletion of deterministic seed vertices with their retained isolated mass. It also identifies the exact weighted covariance condition needed for a stronger different-component bound. That condition and arbitrary interior-edge monotonicity remain open. The entire K4 calibration lies within already covered cases.
+
+The [SMV theorem](work/seed-mean-variance-and-cloud-covariance.md) controls the variance contributed by independent optional seeds. Under the unchanged critical Schwartz self-source law, define mathcal M_R=E_alpha(E[M_R|alpha])^2 and mathcal C_R=E_{alpha,T}(Var(M_R|alpha,T)-same_{alpha,T})_+, where same uses the actual residual vacuum components AFTER all queried edges are deleted. Then
+\[
+ {\cal M}_R+{\cal C}_R
+ \le E M_R^2
+ \le{\cal M}_R+{\cal C}_R+C_f\chi_R^2.
+\]
+Both nonnegative budgets remain open. Conditioning the mean additionally on seeds changes its squared average by at most C_fchi_R^2, so seed variance is not an additional missing budget.
+
+The [AB intake](input/batch44-intake-adaptive-bubble.md) reconstructs unit 3.3.3's volume-times-mean estimate, variance-telescope limitation and actual critical rare path obstruction to a deterministic cost bound. The event has positive probability at each scale but need not have a uniform probability; it does not refute an averaged budget. Complete reviews, exact code fixtures and source/role boundaries are recorded in the [source index](input/batch44-source-index.json).
+
+Original delta_R=D_R/(2V_R^2), the native/amplitude gap and the full non-Gaussian conformal-limit problem remain OPEN.
+
 ### Current continuation: batch 43
 
 Publication checkpoint: research commit **4bfe526073b4ebd0e62311300de114f03e05a41a**, parent **8f224bdb474b61cb67d1ef64da091dfe60484c4c**, tree **8e7ed8b0a730bf44f24339fa8a3b965b18e1f1e7**. All **12 changed files /982,048 bytes** matched complete committed readback at **06:31:15 UTC**. The complete tree preserves every undeclared entry, including three peer commits /38 peer paths since the verified baseline; 684 own files are present. The [actual publication receipt](output/batch43-publication.json) records this completed research check. This paragraph does not pre-certify its subsequent two-file handoff.

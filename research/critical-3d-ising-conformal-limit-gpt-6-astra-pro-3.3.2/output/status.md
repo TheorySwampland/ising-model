@@ -12,6 +12,23 @@ Updated: 2026-10-08. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0
 | Required OS properties of the final field | Open as a conjunction | The fixed-power final field is not constructed. Several inherited tangent-field packages retain their own hypotheses and review status. |
 | Smooth separated correlations and all allowed Möbius maps | Open | Covariance identification or scale invariance alone does not establish the higher conformal hierarchy. |
 
+## Forty-fourth batch: the two remaining nonnegative mass budgets
+
+For each fixed nonzero nonnegative Schwartz self-source, the [SMV theorem](../work/seed-mean-variance-and-cloud-covariance.md) now proves
+\[
+ {\cal M}_R+{\cal C}_R
+ \le E_{\widehat Q_R}M_R^2
+ \le{\cal M}_R+{\cal C}_R+C_f\chi_R^2,\qquad
+ 0\le{\cal J}_R-{\cal M}_R\le C_f'\chi_R^2.
+\]
+Here mathcal M is the squared mean conditioned on the original stopping record alpha, mathcal J conditions additionally on its independent seeds, and mathcal C is the mean positive part of Var(M|alpha,T) minus the SAME-RESIDUAL-COMPONENT square term. Both mathcal M and mathcal C budgets remain open; the theorem controls the separate variance caused by optional seeds. The actual original law, repeated marks, all-real scale range and delta_R are retained.
+
+The [HM finite theorem](../work/vacuum-multihit-deletion.md) proves only root/target-incident coupling monotonicity and deletion of deterministic seed vertices, with their isolated mass. Complete sampled-component deletion, arbitrary interior-edge monotonicity and the weighted covariance gate are unproved. Its exact K4 code calibrates covered cases.
+
+The [AB intake](../input/batch44-intake-adaptive-bubble.md) checks unit 3.3.3's new critical rare path: a supported event makes the adaptive cost at least cR^3, so no uniform deterministic Cchi_R bound holds. Its probability may be very small. The desired averaged second moment remains open, as do the native/amplitude and full field-limit obligations.
+
+The [source index](../input/batch44-source-index.json) records complete reviews, explicit author/reviewer roles, exact finite outputs, the actual residual partition and bounded reading depths. A further cost-variance bridge and separate B calibration are pending research beyond this batch, not hidden premises.
+
 ## Forty-third batch: all-real Schwartz self-source means and criteria
 
 The [SX theorem](../work/schwartz-self-source-mass-budget.md) proves, for every fixed nonzero nonnegative Schwartz self-source in the original critical state,

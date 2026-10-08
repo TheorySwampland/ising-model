@@ -1,5 +1,21 @@
 # Reproducible finite mathematical checks
 
+## Forty-fourth batch: residual covariance, seed variance and exact finite law
+
+The complete [HM review](../work/review-vacuum-multihit-deletion.md) independently reconstructs both activity decompositions, root/target-incident GKS derivatives, the stronger seed-deletion identity, full-component factorization and the exact weighted covariance criterion. It does not certify arbitrary multihit domain monotonicity or assign a sign to the remaining covariance.
+
+Both frozen HM function-body drivers and both complete JSON outputs were freshly read by the reviewer and root. The reviewer replayed each existing driver exactly once, unchanged, and matched its complete output. The five-state law distinguishes closed zero residue from positive zero residue and integrates all integer magnitudes exactly. The high-temperature verification checks 56 normalizers and 336 singleton identities. No current-count cutoff or approximate tolerance is used.
+
+The 1,344 K4 comparisons are calibration in already covered cases. For a singleton target, G^2 and GKS suffice. With at least two targets, the complement of the root and targets has at most one vertex on K4, so every edge is root or target incident. The reviewer contributed this scope diagnosis and is credited for it; it is not counted as a separate independent review of the reviewer's own observation. The first driver has 39 literal LF characters, 40 logical lines and no terminal LF. Its exact bytes remain unchanged; batch44 manifests use literal LF counts.
+
+The [SMV complete review](../work/review-seed-mean-variance-and-cloud-covariance.md) reconstructs all twenty assertions: exact Bernoulli Efron--Stein coefficient, mandatory-seed baseline, pointwise coverage self-bounding, Gram bound at zero-weight roots, deduplicated same-component estimate, signed and positive-part remainder, alpha conditional averaging, actual fixed-R quotient limits and the two unclosed nonnegative budgets.
+
+The critical check uses residual components AFTER deleting all queried edges. Original K is a record input, never the single component in the residual square statistic. Fixed-R M and its residual component squares are bounded by W_R and W_R^2; conditional functions and their squares pass through countable positive-probability cells. Optional probabilities are stable on a fixed alpha, the empty optional event has positive probability, and weighted matrices converge by summable Hilbert--Schmidt domination. No global square-UI assertion for the unbounded VC cost is needed in SMV.
+
+The [AB intake](../input/batch44-intake-adaptive-bubble.md) reconstructs the peer's actual conditional path probability, repeated tuple, complete query order argument and sampled-singleton versus remaining-graph covariance distinction. Its source/role scope and separate complete intake check are recorded in the source index. A rare pathwise obstruction does not refute an averaged budget.
+
+All canonical adaptations and source identities are explicit. HM retains fifteen displays/twelve tags; its map adds the reviewer's bounded K4 scope clarification. SMV retains twenty displays/twenty tags; its map clarifies that induced-graph language applies to vertex-deleted descendants, while the initial CK residual graph is edge-deleted. The latter is a scope clarification, not merely navigation. Complete text bindings, local Markdown paths, undeclared tree entries and committed full-file readbacks are checked separately from mathematical proof. All critical second-moment and original field obligations remain open.
+
 ## Forty-third batch: complete Schwartz-source extension and bounded intakes
 
 The [SX review](../work/review-schwartz-self-source-mass-budget.md) reconstructs all 23 numbered assertions, the complete raw/canonical and exact three-paragraph binding. Root authored SX; frontier_intake supplies the complete non-author reconstruction while disclosing its isolated two-lemma precheck and earlier WX/WQ/SO/scalar input roles. No numerical test is a proof input.

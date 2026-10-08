@@ -1,0 +1,369 @@
+{
+  "description": "Exact five-state full source-free residue/support enumeration; difference = full minus edge-deleted hitting probability.",
+  "edges": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      2,
+      3
+    ]
+  ],
+  "comparisons": 1344,
+  "negativeComparisons": 0,
+  "rows": [
+    {
+      "name": "uniform_half",
+      "parameters": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "partitions": 15,
+      "allowedFiveStateArrays": 274,
+      "minimum": {
+        "edge": [
+          0,
+          1
+        ],
+        "x": 2,
+        "T": 11,
+        "full": "13/16",
+        "deleted": "37/49",
+        "difference": "45/784"
+      }
+    },
+    {
+      "name": "uniform_tenth",
+      "parameters": [
+        [
+          1,
+          10
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          1,
+          10
+        ]
+      ],
+      "partitions": 15,
+      "allowedFiveStateArrays": 274,
+      "minimum": {
+        "edge": [
+          0,
+          1
+        ],
+        "x": 2,
+        "T": 8,
+        "full": "10201/688900",
+        "deleted": "1190281/82992100",
+        "difference": "66544578/142933144225"
+      }
+    },
+    {
+      "name": "uniform_ninetenths",
+      "parameters": [
+        [
+          9,
+          10
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          9,
+          10
+        ]
+      ],
+      "partitions": 15,
+      "allowedFiveStateArrays": 274,
+      "minimum": {
+        "edge": [
+          0,
+          1
+        ],
+        "x": 2,
+        "T": 11,
+        "full": "265532661/265690000",
+        "deleted": "2684421/2686321",
+        "difference": "82147940181/713728626490000"
+      }
+    },
+    {
+      "name": "strong_internal",
+      "parameters": [
+        [
+          9,
+          10
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "partitions": 15,
+      "allowedFiveStateArrays": 274,
+      "minimum": {
+        "edge": [
+          2,
+          3
+        ],
+        "x": 0,
+        "T": 14,
+        "full": "43405/44944",
+        "deleted": "13957/14641",
+        "difference": "8209197/658025104"
+      }
+    },
+    {
+      "name": "weak_internal",
+      "parameters": [
+        [
+          1,
+          100
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "partitions": 15,
+      "allowedFiveStateArrays": 274,
+      "minimum": {
+        "edge": [
+          0,
+          1
+        ],
+        "x": 2,
+        "T": 11,
+        "full": "1500061/1982464",
+        "deleted": "37/49",
+        "difference": "151821/97140736"
+      }
+    },
+    {
+      "name": "strong_targets",
+      "parameters": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          9,
+          10
+        ]
+      ],
+      "partitions": 15,
+      "allowedFiveStateArrays": 274,
+      "minimum": {
+        "edge": [
+          0,
+          1
+        ],
+        "x": 2,
+        "T": 8,
+        "full": "979877809/1195084900",
+        "deleted": "8465656081/10365276100",
+        "difference": "19763141775894/6193692475720445"
+      }
+    },
+    {
+      "name": "asymmetric_1",
+      "parameters": [
+        [
+          9,
+          10
+        ],
+        [
+          1,
+          100
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          100
+        ],
+        [
+          9,
+          10
+        ]
+      ],
+      "partitions": 15,
+      "allowedFiveStateArrays": 274,
+      "minimum": {
+        "edge": [
+          0,
+          2
+        ],
+        "x": 1,
+        "T": 13,
+        "full": "21537728002393/23838064115776",
+        "deleted": "5300986/5870929",
+        "difference": "81227778530177961/139951581921168675904"
+      }
+    },
+    {
+      "name": "asymmetric_2",
+      "parameters": [
+        [
+          1,
+          100
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          1,
+          100
+        ]
+      ],
+      "partitions": 15,
+      "allowedFiveStateArrays": 274,
+      "minimum": {
+        "edge": [
+          0,
+          1
+        ],
+        "x": 2,
+        "T": 11,
+        "full": "21537728002393/23838064115776",
+        "deleted": "5300986/5870929",
+        "difference": "81227778530177961/139951581921168675904"
+      }
+    }
+  ]
+}

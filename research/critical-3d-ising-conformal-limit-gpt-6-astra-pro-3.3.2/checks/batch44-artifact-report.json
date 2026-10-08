@@ -1,0 +1,367 @@
+{
+  "schema": "ising-3.3.2/batch44-artifact-report/v1",
+  "unit": "Ising 3.3.2",
+  "scope": "Prepublication complete identity, binding and local-navigation checks. Separate complete manuscripts and reviews contain the mathematical reconstruction. This does not certify its own future commit/readback.",
+  "baseline": "776efecaab913a37712fe218a3aef00c39abf666",
+  "initial_main": "776efecaab913a37712fe218a3aef00c39abf666",
+  "initial_tree": "06bc73e0db2723f3088796b129d738b770e4badd",
+  "own_baseline_leaves": 685,
+  "declared_research_files": 17,
+  "declared_new_files": 12,
+  "declared_modified_files": 5,
+  "expected_research_own_leaves": 697,
+  "line_count_basis": "Literal LF; unchanged first HM driver has 39 LF, 40 logical lines and no terminal LF.",
+  "files_excluding_this_report": [
+    {
+      "path": "ENTRY.md",
+      "kind": "modified",
+      "bytes": 72492,
+      "lines": 425,
+      "sha256": "69eec811d1e38bab698b14769f741b3395101fdb2817560e66cba5f79f282b37",
+      "git_blob_sha": "f4d4878db08f1eacd2a85f46670a435dde2da62e"
+    },
+    {
+      "path": "README.md",
+      "kind": "modified",
+      "bytes": 174671,
+      "lines": 1699,
+      "sha256": "5ac14aedd88e577a59fce66567261394c32297b195ac3ffda1fcaf77a6a8770b",
+      "git_blob_sha": "6e487460f926d02c53a29717c069f322c0a6ed75"
+    },
+    {
+      "path": "checks/README.md",
+      "kind": "modified",
+      "bytes": 70563,
+      "lines": 430,
+      "sha256": "ad5da283b763a5db8227980fabffc5d66dab6ee0bbeeda6882d6055b4173740e",
+      "git_blob_sha": "c1c880fe229606db0d9eff4ab765273974f16bfc"
+    },
+    {
+      "path": "output/status.md",
+      "kind": "modified",
+      "bytes": 250674,
+      "lines": 2936,
+      "sha256": "b4230d35776316413ff87c5b2c5bf8ebd927afd11188641c38fc1e35275e8f32",
+      "git_blob_sha": "eb71d452c04b108f7343c1cc8d9d92cd9010bbe9"
+    },
+    {
+      "path": "work/source-audit.md",
+      "kind": "modified",
+      "bytes": 175298,
+      "lines": 934,
+      "sha256": "539b7193b69c88936f9e5a2e963d82343f8372a25702e6250615cd1a7694f2bf",
+      "git_blob_sha": "ada9b1b645ac88adb4b1f4768f2f9c86b90c785a"
+    },
+    {
+      "path": "work/vacuum-multihit-deletion.md",
+      "kind": "new",
+      "bytes": 13510,
+      "lines": 159,
+      "sha256": "d0dc44c2c0cfc4928406f53b726c2054c8c031a828a317f2927e67315895567a",
+      "git_blob_sha": "683f139532c1516043f5971380bff6611a320553"
+    },
+    {
+      "path": "work/review-vacuum-multihit-deletion.md",
+      "kind": "new",
+      "bytes": 28297,
+      "lines": 186,
+      "sha256": "e8ecb413199779f05b9a369d2c9f67483e28bebc01ba9faab83223e482f74666",
+      "git_blob_sha": "85be7815435b0b79a3930f2ca4b44de5c4bc43dd"
+    },
+    {
+      "path": "work/seed-mean-variance-and-cloud-covariance.md",
+      "kind": "new",
+      "bytes": 26507,
+      "lines": 320,
+      "sha256": "af832b39fdc728d14af72ea154b7355084e924f6aa9278265feaf2077ccf50d3",
+      "git_blob_sha": "9d80a942209825a94d220fdd08b539d8ab62752d"
+    },
+    {
+      "path": "work/review-seed-mean-variance-and-cloud-covariance.md",
+      "kind": "new",
+      "bytes": 29832,
+      "lines": 148,
+      "sha256": "b58c9a2bf3d9d41d7f85af7597cf74a7b0a984b4c79cd6631f783ddffa5fef80",
+      "git_blob_sha": "6b3998f554ae6679033f3b202e07be4a2d737801"
+    },
+    {
+      "path": "checks/vacuum-multihit-calibration.js",
+      "kind": "new",
+      "bytes": 2822,
+      "lines": 39,
+      "sha256": "0f8294d3fd68bf4eb6fd7e1212fc88cc00d9b5f9dfc7ca9dc84e64501ebf754a",
+      "git_blob_sha": "0621099668c9696190eebab52e6f1c993d091ef1"
+    },
+    {
+      "path": "checks/vacuum-multihit-calibration.json",
+      "kind": "new",
+      "bytes": 5626,
+      "lines": 369,
+      "sha256": "252e18bd5bceeeee982bf41262a35088e05c268244781c52aaaf846c2e483818",
+      "git_blob_sha": "0fb81af49b0febe3c3d1a1e036431cf0a6e1fc7d"
+    },
+    {
+      "path": "checks/vacuum-multihit-normalization.js",
+      "kind": "new",
+      "bytes": 4051,
+      "lines": 60,
+      "sha256": "5313c36538c713f6c29dd807832b5d8ac8db754cd1f12d6ec6dcbb9f601da72e",
+      "git_blob_sha": "d614196a72847254b245540e38487de52139d00c"
+    },
+    {
+      "path": "checks/vacuum-multihit-normalization.json",
+      "kind": "new",
+      "bytes": 305,
+      "lines": 7,
+      "sha256": "e29306fdab5d17303a5b438022dd30113a634eacbce9b5352aac1659f5a8816a",
+      "git_blob_sha": "eb67573efbc0cc00150a884f2b3d70bf94badd98"
+    },
+    {
+      "path": "input/batch44-intake-adaptive-bubble.md",
+      "kind": "new",
+      "bytes": 10175,
+      "lines": 86,
+      "sha256": "af0004131e882a34d272c8ee3e570953588ba387dc074b3a86e48b2755e1ba49",
+      "git_blob_sha": "5418b6648d28a50571abdb172226f38b349872bb"
+    },
+    {
+      "path": "input/batch44-resumption.md",
+      "kind": "new",
+      "bytes": 4077,
+      "lines": 17,
+      "sha256": "8f104ba204b8330b4467425d75c484b4a1ca43a0ed513010dd9425878e14fabd",
+      "git_blob_sha": "aca45c3fb055e4655b6a2e0ae6445cb80bbd38b5"
+    },
+    {
+      "path": "input/batch44-source-index.json",
+      "kind": "new",
+      "bytes": 152120,
+      "lines": 653,
+      "sha256": "c6b56aac5f930458c6a532dece29e4168d55f9f760a188234b1b1a9064441dd2",
+      "git_blob_sha": "ffe8db462612192f6bcd666cc348d785d1c09601"
+    }
+  ],
+  "source_bindings": {
+    "hm": {
+      "raw": {
+        "bytes": 12559,
+        "lines": 159,
+        "sha256": "0543dcd6fe0ca4aee5e35abf93a7db16c7c93e0a7981281a43309cfb3a6b5423",
+        "git_blob_sha": "82d1d793d34429aad32baa3009171c6ab87b2f7f"
+      },
+      "canonical": {
+        "bytes": 13510,
+        "lines": 159,
+        "sha256": "d0dc44c2c0cfc4928406f53b726c2054c8c031a828a317f2927e67315895567a",
+        "git_blob_sha": "683f139532c1516043f5971380bff6611a320553"
+      },
+      "map": {
+        "bytes": 5487,
+        "lines": 59,
+        "sha256": "bea7c81aaebc9f2678cdf549a1955c50cad014fd4abe568a24ff77f263754beb",
+        "git_blob_sha": "25fce6f33c511420b7a898d750f6ca6ce73268a4"
+      },
+      "forward_inverse_full_match": true,
+      "unchanged_displays": 15,
+      "unchanged_tags": 12,
+      "scope": "Four explicit prose replacements including reviewer's K4 covered-case diagnosis."
+    },
+    "smv": {
+      "raw": {
+        "bytes": 25647,
+        "lines": 320,
+        "sha256": "67af421f2e11f8d52cbc4572097fec7d5abc32af02eef2b1b038d9a023cea094",
+        "git_blob_sha": "942b2747178672ae296bc70142f21ffdcd18d336"
+      },
+      "canonical": {
+        "bytes": 26507,
+        "lines": 320,
+        "sha256": "af832b39fdc728d14af72ea154b7355084e924f6aa9278265feaf2077ccf50d3",
+        "git_blob_sha": "9d80a942209825a94d220fdd08b539d8ab62752d"
+      },
+      "map": {
+        "bytes": 5056,
+        "lines": 63,
+        "sha256": "2d6671debf720fd134a8405cd7a7d5791897773df1d918e5cc19c58142753a28",
+        "git_blob_sha": "0aeee5310fde981ecacc513d6614943804fa9860"
+      },
+      "forward_inverse_full_match": true,
+      "unchanged_displays": 20,
+      "unchanged_tags": 20,
+      "scope": "Three paragraphs including necessary edge-versus-vertex wording clarification, not merely navigation."
+    }
+  },
+  "reviews": {
+    "hm": {
+      "bytes": 28297,
+      "lines": 186,
+      "sha256": "e8ecb413199779f05b9a369d2c9f67483e28bebc01ba9faab83223e482f74666",
+      "git_blob_sha": "85be7815435b0b79a3930f2ca4b44de5c4bc43dd",
+      "root_full_read": {
+        "actual_blob": "85be7815435b0b79a3930f2ca4b44de5c4bc43dd",
+        "full_ranges": [
+          [
+            1,
+            93
+          ],
+          [
+            94,
+            186
+          ]
+        ],
+        "bytes": 28297,
+        "lines": 186,
+        "completed_at": "2026-10-08 06:32:58 UTC",
+        "role": "Root selected the question and complete-component direction and reconstructed the reviewer's later K4 scope observation. This author-side reading is not another independent review.",
+        "scope": "All restricted activities, GKS derivatives, stronger seed-deletion identity, complete-exterior law, weighted covariance criterion, exact five-state law, frozen replay and K4 covered-case limitation, primary reading bounds and reversible canonical map reconstructed.",
+        "result": "No required mathematical correction."
+      }
+    },
+    "smv": {
+      "bytes": 29832,
+      "lines": 148,
+      "sha256": "b58c9a2bf3d9d41d7f85af7597cf74a7b0a984b4c79cd6631f783ddffa5fef80",
+      "git_blob_sha": "6b3998f554ae6679033f3b202e07be4a2d737801",
+      "form": "Single complete final, no invented prefix.",
+      "root_full_read": {
+        "actual_blob": "6b3998f554ae6679033f3b202e07be4a2d737801",
+        "full_ranges": [
+          [
+            1,
+            74
+          ],
+          [
+            75,
+            148
+          ]
+        ],
+        "bytes": 29832,
+        "lines": 148,
+        "completed_at": "2026-10-08 06:56:58 UTC",
+        "role": "Root coauthored SMV and supplied the edge-versus-vertex scope clarification. This full review read/reconstruction is author-side, not another independent review.",
+        "scope": "All product-seed ES constants/baseline, exact finite component/covariance identities, positive-part bounds, original CK disintegration and repetitions, actual residual partition, bounded conditional quotients, HS norm convergence and both still-open budgets checked.",
+        "result": "No additional mathematical correction required; canonical scope clarification explicitly accepted."
+      }
+    }
+  },
+  "finite_checks": {
+    "drivers_and_outputs": [
+      {
+        "path": "checks/vacuum-multihit-calibration.js",
+        "bytes": 2822,
+        "lines": 39,
+        "sha256": "0f8294d3fd68bf4eb6fd7e1212fc88cc00d9b5f9dfc7ca9dc84e64501ebf754a",
+        "git_blob_sha": "0621099668c9696190eebab52e6f1c993d091ef1",
+        "logical_lines": 40,
+        "terminal_lf": false,
+        "role": "Exact original double-vacuum residue/support function-body driver; unchanged fixed K4 fixtures."
+      },
+      {
+        "path": "checks/vacuum-multihit-calibration.json",
+        "bytes": 5626,
+        "lines": 369,
+        "sha256": "252e18bd5bceeeee982bf41262a35088e05c268244781c52aaaf846c2e483818",
+        "git_blob_sha": "0fb81af49b0febe3c3d1a1e036431cf0a6e1fc7d",
+        "terminal_lf": true,
+        "role": "Entire 1344-comparison output."
+      },
+      {
+        "path": "checks/vacuum-multihit-normalization.js",
+        "bytes": 4051,
+        "lines": 60,
+        "sha256": "5313c36538c713f6c29dd807832b5d8ac8db754cd1f12d6ec6dcbb9f601da72e",
+        "git_blob_sha": "d614196a72847254b245540e38487de52139d00c",
+        "terminal_lf": true,
+        "role": "Separate high-temperature normalizer and singleton verification driver."
+      },
+      {
+        "path": "checks/vacuum-multihit-normalization.json",
+        "bytes": 305,
+        "lines": 7,
+        "sha256": "e29306fdab5d17303a5b438022dd30113a634eacbce9b5352aac1659f5a8816a",
+        "git_blob_sha": "eb67573efbc0cc00150a884f2b3d70bf94badd98",
+        "terminal_lf": true,
+        "role": "56 normalizer and 336 singleton exact identities."
+      }
+    ],
+    "replay": "Independent reviewer executed each original frozen driver exactly once and matched its entire output. Root freshly read all four artifacts; no additional replay or parameter expansion.",
+    "scope": "K4 cases only within singleton or root/target-incident proven regimes. No general monotonicity evidence claimed."
+  },
+  "peer_intake": {
+    "intake": {
+      "bytes": 10175,
+      "lines": 86,
+      "sha256": "af0004131e882a34d272c8ee3e570953588ba387dc074b3a86e48b2755e1ba49",
+      "git_blob_sha": "5418b6648d28a50571abdb172226f38b349872bb"
+    },
+    "complete_bounded_check": {
+      "bytes": 7977,
+      "lines": 31,
+      "sha256": "43a69a6e297ed978063a200df77c947e026bc3d22f8d596e4eb04ccf7ceb90a8",
+      "git_blob_sha": "82b31976e623fbb316f166b219af2a6bc1eb0760"
+    },
+    "root_full_check_read": {
+      "actual_blob": "82b31976e623fbb316f166b219af2a6bc1eb0760",
+      "full_range": [
+        1,
+        31
+      ],
+      "completed_at": "2026-10-08 06:56:02 UTC",
+      "role": "Root authored the bounded intake and read its complete independent check; not another non-author review.",
+      "scope": "IAB1--5 normalization, query/frontier proof, sampled singleton versus covariance, fixed-R source limits and precise upstream reading bounds checked. No correction required."
+    },
+    "scope": "Compact critical rare event invalidates deterministic per-record cost bound, not an averaged budget. Exact full check embedded in index; no new separate paper path."
+  },
+  "local_markdown_links": {
+    "files": [
+      {
+        "path": "ENTRY.md",
+        "local_targets_checked": 166
+      },
+      {
+        "path": "README.md",
+        "local_targets_checked": 406
+      },
+      {
+        "path": "checks/README.md",
+        "local_targets_checked": 142
+      },
+      {
+        "path": "output/status.md",
+        "local_targets_checked": 351
+      },
+      {
+        "path": "work/source-audit.md",
+        "local_targets_checked": 266
+      },
+      {
+        "path": "work/vacuum-multihit-deletion.md",
+        "local_targets_checked": 3
+      },
+      {
+        "path": "work/review-vacuum-multihit-deletion.md",
+        "local_targets_checked": 0
+      },
+      {
+        "path": "work/seed-mean-variance-and-cloud-covariance.md",
+        "local_targets_checked": 2
+      },
+      {
+        "path": "work/review-seed-mean-variance-and-cloud-covariance.md",
+        "local_targets_checked": 0
+      },
+      {
+        "path": "input/batch44-intake-adaptive-bubble.md",
+        "local_targets_checked": 0
+      },
+      {
+        "path": "input/batch44-resumption.md",
+        "local_targets_checked": 0
+      }
+    ],
+    "bad": [],
+    "all_resolved": true,
+    "scope": "Inline Markdown local path targets outside code and TeX math; anchors not separately validated."
+  },
+  "original_target": "OPEN; both nonnegative moment budgets and the complete original non-Gaussian conformal-limit target remain open."
+}
