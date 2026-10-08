@@ -10,6 +10,8 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ### Current continuation: batch 61
 
+Publication completed: research commit **4adf61fde8dcc94bd7e7745b34297bf7d633931b**, tree **fe0a42f9d84a2d0e7991281ad22a6173f3aecfa8**. All **12 changed files /1,210,421 bytes** matched in complete actual-commit readback at **2026-10-08 11:52:21 UTC**. The full tree audit found **810 own files** and preserved all 8 intervening peer commit(s)' 41 changed paths. See the [publication receipt](output/batch61-publication.json). This subsequent two-file handoff is verified separately after writing.
+
 Research date: 2026-10-08 UTC. Resume actual batch60 research **d54f83ead008ad463246fe6610b0905291a4c153** and handoff **24d83b0cf1733542643f25404c0ed8aa1cc61afe**, tree **3b05b0873b4dbc0e935ca2275b06925750ff3fac**, with **803 own files**. All 11 research bodies /1,133,154 bytes matched at 11:20:51 UTC; both handoff bodies /141,680 bytes matched at 11:21:07 UTC. Fifteen intervening peer commits and their 82 changed paths were preserved. The [resumption](input/batch61-resumption.md) uses this actual remote state.
 
 The [JD drift calculation](work/posterior-covariance-deletion-drift.md) and its [complete nonauthor review](work/review-posterior-covariance-deletion-drift.md) compute the exact finite derivative of the genuine posterior-weighted covariance deletion budget. If \(B_C=S-T_C\), \(\Gamma_C=\operatorname{Tr}B_C^2\), then
