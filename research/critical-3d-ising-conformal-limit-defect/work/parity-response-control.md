@@ -4,6 +4,8 @@ Research date: 2026-10-08. A local Gram insertion removes singular response mass
 
 The same argument gives relative stability under sufficiently small initial cooling. The prescribed staircase remains fixed and lies outside that stability regime. The positive lower bounds still vanish with scale; no nonzero continuum fourth amplitude is established.
 
+The later [parity site contact theorem](parity-site-contact-limit.md) identifies a Gaussian white-noise limit for the vacuum parity site field, with all Schwartz moments, and proves non-tightness of its raw four-replica composite at the original field powers. It concerns a different observable and law from this note's source parity and thermal bond response; neither a Gaussian original spin limit nor source-law transport follows from that contact theorem.
+
 ## Original quantity
 
 Retain the four prescribed nonzero nonnegative smooth profiles with disjoint compact supports, the original collar \(\Omega\), and \(W_R\). With \(b_R>0\) fixed under every coupling change, put
