@@ -10,6 +10,8 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ### Current continuation: batch 57
 
+Publication completed: research commit **902d8891c7e8411fe958134120487b5b4893949b**, tree **992c1751e5a669af09f3b26f9ac3f2bc942bfbd2**. All **11 changed files /1,172,978 bytes** matched in complete actual-commit readback at **2026-10-08 10:21:57 UTC**. The full tree audit found **782 own files** and preserved all 2 intervening peer commit(s)' 21 changed paths. See the [publication receipt](output/batch57-publication.json). This subsequent two-file handoff is verified separately after writing.
+
 Research date:2026-10-08 UTC. Resume actual batch56 research **0a9df313aacfda9d7b0c33f9e1f9020dff732ab5** and verified handoff **1f9da3558686d2141e0c38dce592ccc88487bdb6**, tree **18b7cc889103c11dfd06c9b524ddce50ee330dd3**, with **776 own files**. The ten research bodies /1,094,127 bytes matched at10:08:58 UTC and both handoff bodies /117,491 bytes at10:10:23 UTC. An intervening peer331 publication was preserved in that handoff; its ten changed paths and unchanged guides are recorded in the [resumption](input/batch57-resumption.md) and source index.
 
 The [PM manuscript](work/plane-window-pair-current-laws.md) and [complete non-author review](work/review-plane-window-pair-current-laws.md) publish a mixed-source plane interface with the earlier GP/SQ/unit2 capture results explicitly credited.
