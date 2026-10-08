@@ -1,6 +1,6 @@
 # Review of the collision-component escape theorem
 
-Review date: 2026-10-08. Verdict: **PASS**. The complete final manuscript [collision-component-escape.md](../work/collision-component-escape.md) was read and checked independently. No mathematical repair is required. This review concerns manuscript SHA-256 `ab859ab430c42b4024d1df2d6037ff13a5ed89a5217aff4df9cb2178469fd5b5`, including the explicit physical-source convention when parity occurrences cancel and the positive-integer definition of the cube radius.
+Review date: 2026-10-08. Verdict: **PASS**. The complete manuscript [collision-component-escape.md](../work/collision-component-escape.md) was read and checked independently. No mathematical repair is required. This review concerns manuscript SHA-256 `ab859ab430c42b4024d1df2d6037ff13a5ed89a5217aff4df9cb2178469fd5b5`, including the explicit physical-source convention when parity occurrences cancel and the positive-integer definition of the cube radius. Later backlinks to the separately reviewed logarithmic refinement and thermal-contact theorem change only the scope discussion; the formulas audited here are unchanged.
 
 The proof is independent of any Ginibre inequality, coupling monotonicity of a fourth cumulant, or positive association assertion for current events. The conclusion is a polynomial-radius escape estimate and a canonical critical component-set law. It does not establish a scale-\(R\) escape estimate or a positive limiting fourth amplitude.
 
