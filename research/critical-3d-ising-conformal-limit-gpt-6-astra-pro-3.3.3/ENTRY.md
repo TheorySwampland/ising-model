@@ -14,6 +14,8 @@
 
 ### 补充背景
 
+2026-10-08 UTC，第57批[AQ实际探索分位](work/adaptive-bubble-quantiles-and-local-total-parity.md)与[完整非作者审稿](work/review-adaptive-bubble-quantiles-and-local-total-parity.md)已采用。原碰撞扩充律中，越界前停止给成本正分位；全空间平方核 bubble 为 O(√χ_R)，推出至少 c√χ_R 个不同残余分量。在同一正概率事件上，局部总奇边占据至少 cχ_R，且 cχ_R≤M_R,A_R≤Cχ_R，覆盖完整非负 Schwartz 自源及全部充分大实数 R。统一二阶预算、原无条件δ_R、单色native和完整hard恢复仍开放。[来源与角色](input/adaptive-bubble-quantile-source-audit.md)、[第56批回执](input/publication-batch56.json)及[此前论坛核验](input/forum-observation-batches54-56.json)已存。固定纯幂全场/全部矩与完整非高斯共形目标仍未解决。
+
 2026-10-08 UTC，第56批[LQ原current正分位](work/collision-mass-laplace-quantile.md)及[完整非作者审稿](work/review-collision-mass-laplace-quantile.md)已采用。保留演化势函数并用正删除半群，得到原碰撞条件律的指数Laplace下界；固定非负Schwartz自源在全部充分大实数R上，质量与正核心占据有χ_R正分位，且总奇边/总质量同处[cχ_R,Cχ_R]的事件概率为正。无需先解二阶矩预算；该预算、取消条件后的δ_R、单色native及完整hard恢复仍开放。[来源与角色](input/collision-mass-laplace-source-audit.md)、[第55批回执](input/publication-batch55.json)已存。固定纯幂全场/全部Schwartz矩和完整非高斯共形目标仍未解决。
 
 2026-10-08 UTC，第55批[CS完整Gaussian/erasure夹逼](work/finite-energy-channel-sandwich.md)及[完整非作者审稿](work/review-finite-energy-channel-sandwich.md)已采用。有限能量的真实条件方差下界保留随机半差，得到任意L²目标两侧完整能量比较；确定q_*→0时，两家相对于同一hard记录的R-first大强度尾相等，但共同尾零尚未证。同SQ完整strip/外部目标可用，不需要Binder消失；RP原retained强度条件保留。CS17有限谱包络未给无限strip统一谱预算。[来源/角色](input/finite-energy-channel-source-audit.md)与[第54批回执](input/publication-batch54.json)已存。实际native/完整hard恢复、正Binder幅度、固定纯幂全场/全部矩与完整非高斯共形目标仍开放。

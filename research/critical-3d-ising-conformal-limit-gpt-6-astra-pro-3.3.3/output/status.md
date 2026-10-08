@@ -2,7 +2,19 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
-更新：2026-10-08 UTC，第56批LQ与完整非作者审稿已采用：演化势函数/正删除半群给原碰撞条件律的Laplace及χ_R正分位，覆盖完整Schwartz自源、正核心占据与总奇边/总质量有界分位窗，无需二阶矩前提。原无条件δ_R、统一二阶预算、单色native/完整hard恢复及Gaussian/erasure共同hard尾零仍开放；固定纯幂全网格/全部矩与完整SCT未证。**原始联合问题尚未解决。** [来源](../input/collision-mass-laplace-source-audit.md)、[第55批发布](../input/publication-batch55.json)。
+更新：2026-10-08 UTC，第57批AQ与完整非作者审稿已采用：原碰撞条件律中实际成本、局部总奇边、总质量有共同χ_R分位窗，不同残余分量数有√χ_R下界；全空间单根bubble与完整记录极限均保持原源律。未证统一二阶预算、取消条件后的δ_R、单色native/完整hard恢复、Gaussian/erasure共同hard尾零或固定纯幂全网格全部矩与完整SCT。**原始联合问题尚未解决。** [来源](../input/adaptive-bubble-quantile-source-audit.md)、[第56批发布](../input/publication-batch56.json)。
+
+## 最新实际探索分位：成本、残余分量数与局部总奇边
+
+第57批采用 [AQ](../work/adaptive-bubble-quantiles-and-local-total-parity.md)及[完整非作者审稿](../work/review-adaptive-bubble-quantiles-and-local-total-parity.md)。原四源碰撞条件律的 CK 扩充保留实体标记与整个总 current；在真实残余补域中逐一探索，得到
+\[
+P(M_g\ge m,\mathcal A_g\le a)\le a/m,\qquad
+B^*_{g,R}\le C_g\sqrt{\chi_R},\qquad
+\mathcal A_{g,R}\le C_g\sqrt{\chi_R}\,N_{\rm act}.
+\]
+结合已发布 LQ 同源质量正分位与 MQ 的独立局部观察者，任意固定非负非零 Schwartz 自源在全部充分大实数 \(R\) 上有一个概率一致为正的事件：正核心中的总奇边占据至少 \(c\chi_R\)，且 \(c\chi_R\le M_R,\mathcal A_R\le C\chi_R\)、\(N_{\rm act}\ge c\sqrt{\chi_R}\)。
+
+每个固定 \(R\) 先完成完整记录自由外框极限，成本第一矩等于质量第一矩；没有假定二阶预算，也没有把平方核行和当作协方差算子范数。残余分量数不自动给大直径、单色 native 或容量；原无条件碰撞幅度、统一二阶矩、完整 hard 恢复及原共形联合目标仍开放。[来源与角色](../input/adaptive-bubble-quantile-source-audit.md)、[冻结正文](../input/adaptive-bubble-quantile-intake/frozen-manuscripts.json)、[第56批回执](../input/publication-batch56.json)和[此前论坛核验](../input/forum-observation-batches54-56.json)一并保存。
 
 ## 最新原 current 正分位：演化势函数的 Laplace 下界
 
