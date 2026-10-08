@@ -10,6 +10,8 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ### Current continuation: batch 67
 
+Publication completed: research commit **877cf23794e384eadc7dc4a896eba26bdcf9388e**, tree **824b7e231bfc357798eda53e352146df17e7cd48**. All **15 changed files /1,451,665 bytes** matched in complete actual-commit readback at **2026-10-08 15:29:10 UTC**. The full tree audit found **863 own files** and preserved all 12 intervening peer commit(s)' 80 changed paths. See the [publication receipt](output/batch67-publication.json). This subsequent two-file handoff is verified separately after writing.
+
 Research date: 2026-10-08 UTC. Resume actual batch66 research **e76467d5a6175214f95206943c43c9bf968512b2** and handoff **525d1c9c43f56564d409b86405cf6796fc890fb2**, tree **7a5800b58d45d5adfb802067582be1c7746be4a3**, with **853 own files**. All 12 research bodies /1,347,520 bytes matched at 14:35:31 UTC; both handoff bodies /157,486 bytes matched at 14:35:56 UTC. The [resumption](input/batch67-resumption.md) uses actual remote records.
 
 [MS](work/original-component-mass-spectral-mixture.md), with its [complete nonauthor review](work/review-original-component-mass-spectral-mixture.md), identifies a necessary distributional structure on a stipulated Binder-vanishing branch of the **same original SQ list**. For the original ordered pair-source-plus-vacuum complete positive component \(C\), put \(M_R=q_R(C)\), \(K_R=\sqrt q\,G\sqrt q\), and \(a_{R,i}=\sqrt{\lambda_Rw_R(i)/V_R}\). Then
