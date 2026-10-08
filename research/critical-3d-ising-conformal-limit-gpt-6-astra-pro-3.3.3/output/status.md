@@ -2,7 +2,20 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
-更新：2026-10-08 UTC，第58批CL/ST及各自完整非作者审稿已采用：原条件似然martingale与完整erasure预算明确保留χ²因子和负余项；有限梳形图排除单分量常数预算，四点严格正缺陷排除普遍预测次模性。较弱原current命中上界CL8?/9?、CL18指定子和符号与实际无限临界恢复仍开放。AQ/LQ条件正分位不取消δ_R；统一二阶预算、共同hard尾零、固定纯幂全网格全部矩与完整SCT未证。**原始联合问题尚未解决。** [来源](../input/conditional-likelihood-source-audit.md)、[第57批发布](../input/publication-batch57.json)。
+更新：2026-10-08 UTC，第59批SV与完整非作者审稿已采用：原同源扩充律的可选种子条件均值方差为O(χ_R^(3/2))，归一化L²差以O(χ_R^(-1/4))趋零；共同正分位另用LQ。原记录均值平方、正residual余项及完整二阶预算仍开放；单色native/完整hard恢复、无条件正δ_R、固定纯幂全网格全部矩及完整SCT未证。**原始联合问题尚未解决。** [来源](../input/optional-seed-variance-source-audit.md)、[第58批发布](../input/publication-batch58.json)。
+
+## 最新可选种子降阶：两个条件均值的归一化等价
+
+第59批[SV正文](../work/optional-seed-variance-collapse.md)及[完整非作者审稿](../work/review-optional-seed-variance-collapse.md)已采用。在原 Schwartz 同源碰撞律的精确扩充上，保留单根 bubble 的 coverage 方差界得到
+\[
+ E(F_R-\mu_R)^2\le C_f\chi_R^{3/2},
+ \qquad
+ \|(F_R-\mu_R)/\chi_R\|_2
+ \le C_f\chi_R^{-1/4}=O_f(R^{-1/3})\to0.
+\]
+\(F_R=E[M_R\mid\alpha,S]\)，\(\mu_R=E[M_R\mid\alpha]\)；完整查询记录包含零，初始余图删除查询边而保留顶点。先固定每个实数 \(R\) 完成外体积极限。共同正分位另由 LQ 加条件 Markov 得到。
+
+此改进只付清可选种子引起的较小方差项。\(E\mu_R^2\) 与正 residual 协方差余项的 \(\chi_R^2\) 预算仍开放；同分量平方项保留 \(\Lambda_R=O(\chi_R)\)，原无条件 \(\delta_R\) 未取消。原始非高斯共形联合目标仍未解决。[精确来源、角色与采用范围](../input/optional-seed-variance-source-audit.md)、[冻结全文](../input/optional-seed-variance-intake/frozen-manuscripts.json)及[第58批回执](../input/publication-batch58.json)同时保存。
 
 ## 最新硬观测界面：原条件似然与严格次模性反例
 

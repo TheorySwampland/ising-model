@@ -1,0 +1,3310 @@
+{
+  "records": {
+    "seed-variance-collapse/source-identities.json": {
+      "bytes": 13658,
+      "LF": 190,
+      "sha256": "500ebf81e101dcf17f3ea30c004461c53b68d1a30031c0b1127dca09427cc677",
+      "git_blob": "232c72c9dac00b1924f7668ede72a85e1799b210",
+      "record": {
+        "unit": "Ising 3.3.3",
+        "author": "root",
+        "status": "New SV author-v1 candidate; complete independent nonauthor review pending.",
+        "mathematical_contribution": "Replace SMV optional-seed operator bound by actual per-site bubble; combine AQ global bubble and original SX first mean to prove chi^(3/2) optional variance, normalized L2 equivalence, conditional mean quantiles and sharpened residual-budget decomposition.",
+        "manuscript": {
+          "path": "seed-variance-collapse/optional-seed-variance-collapse.md",
+          "bytes": 15124,
+          "LF": 229,
+          "sha256": "d8a545e13343e23526ee50b77a3f37fbe59146fe84e6269dd1df9f46488e5f80",
+          "git_blob": "5c897c3a0e94042ee852bf6c15babe5f174a96bb"
+        },
+        "sources": [
+          {
+            "label": "SMV",
+            "path": "root-peer332-batch44-45-intake/seed-mean-variance-and-cloud-covariance.md",
+            "bytes": 26507,
+            "LF": 320,
+            "sha256": "af832b39fdc728d14af72ea154b7355084e924f6aa9278265feaf2077ccf50d3",
+            "git_blob": "9d80a942209825a94d220fdd08b539d8ab62752d",
+            "root_read_scope": "Complete canonical body freshly read: 320 LF author; 148 LF review read in 1–80 and81–148. Exact source bodies obtained through GitHub plugin. No fresh raw/map collection or numerical replay.",
+            "mathematical_use": "Coverage, product-seed variance, true residual partition, bounded fixed-R conditional quotients and remaining positive-part budget.",
+            "repository": "ACACIA0047/ising-model",
+            "commit": "f84da68abc7e784f7b24aad4db26a18a21d08ab6",
+            "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/seed-mean-variance-and-cloud-covariance.md",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/f84da68abc7e784f7b24aad4db26a18a21d08ab6/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/seed-mean-variance-and-cloud-covariance.md"
+          },
+          {
+            "label": "SMVR",
+            "path": "root-peer332-batch44-45-intake/review-seed-mean-variance-and-cloud-covariance.md",
+            "bytes": 29832,
+            "LF": 148,
+            "sha256": "b58c9a2bf3d9d41d7f85af7597cf74a7b0a984b4c79cd6631f783ddffa5fef80",
+            "git_blob": "6b3998f554ae6679033f3b202e07be4a2d737801",
+            "root_read_scope": "Complete canonical body freshly read: 320 LF author; 148 LF review read in 1–80 and81–148. Exact source bodies obtained through GitHub plugin. No fresh raw/map collection or numerical replay.",
+            "mathematical_use": "Coverage, product-seed variance, true residual partition, bounded fixed-R conditional quotients and remaining positive-part budget.",
+            "repository": "ACACIA0047/ising-model",
+            "commit": "f84da68abc7e784f7b24aad4db26a18a21d08ab6",
+            "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-seed-mean-variance-and-cloud-covariance.md",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/f84da68abc7e784f7b24aad4db26a18a21d08ab6/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-seed-mean-variance-and-cloud-covariance.md"
+          },
+          {
+            "label": "AQ",
+            "path": "current-six-degree-continuation/continuation6/adaptive-bubble-quantiles-and-local-total-parity.md",
+            "bytes": 23668,
+            "LF": 233,
+            "sha256": "67012dbec18b58db497806be2b6b72c34778fe9adb03418c6695109207fe7b0e",
+            "git_blob": "d569d931c9eda694c9b552eca4836286d9e47d72",
+            "root_read_scope": "Complete frozen author233 LF, ledger341 LF andfreeze50 LF read by root in this continuation. Root has earlier AQ author contributions; not an independent AQ review.",
+            "mathematical_use": "AQ11–14 squared-kernel global-root bubble, exact CK/SX record law and role boundary."
+          },
+          {
+            "label": "AQ_sources",
+            "path": "current-six-degree-continuation/continuation6/adaptive-bubble-quantile-source-identities.json",
+            "bytes": 32833,
+            "LF": 341,
+            "sha256": "5c6256a47e092dd67e1b4346b27ee8f4776c2f10e02e43853f0229dcae4b653e",
+            "git_blob": "a266e5475751bc7969963eda16e42a439a722699",
+            "root_read_scope": "Complete341 LF read; all22 declared exact source bodies rehashed for this SV freeze.",
+            "mathematical_use": "Exact AQ source and role scope; status at its older freeze is retained."
+          },
+          {
+            "label": "AQ_freeze",
+            "path": "current-six-degree-continuation/continuation6/adaptive-bubble-quantile-author-v1-freeze.json",
+            "bytes": 1363,
+            "LF": 50,
+            "sha256": "ac4afa62446f1daba31a113e8bea6af5e23e7b0479d3a7cf17fd396107afe291",
+            "git_blob": "edde3b73e7a86f9b988c8a83ca6e2ebbd91cb55c",
+            "root_read_scope": "Complete50 LF read.",
+            "mathematical_use": "Unchanged earlier author freeze identity."
+          },
+          {
+            "label": "SX",
+            "path": "current-six-degree-continuation/continuation5/sources/schwartz-self-source-mass-budget.md",
+            "bytes": 23559,
+            "LF": 295,
+            "sha256": "f6e73ec51864c476da38e4ecebfd0e9b6f6e7d1153d4b43567c47463be198cff",
+            "git_blob": "037aa29e1b389c023648ee979052c218202579df",
+            "root_read_scope": "Complete295 LF freshly read in adjacent LQ continuation; retained actual proof reading, no second new complete reread for SV.",
+            "mathematical_use": "Global potential, integer source cover, original self-source mean and complete-record fixed-R passage.",
+            "repository": "ACACIA0047/ising-model",
+            "commit": "4bfe526073b4ebd0e62311300de114f03e05a41a",
+            "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/schwartz-self-source-mass-budget.md",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/4bfe526073b4ebd0e62311300de114f03e05a41a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/schwartz-self-source-mass-budget.md"
+          },
+          {
+            "label": "SXR",
+            "path": "current-six-degree-continuation/continuation5/sources/review-schwartz-self-source-mass-budget.md",
+            "bytes": 29917,
+            "LF": 250,
+            "sha256": "130e8969d2170e342987f23561b12f861d7eacdab696fad41f4014f1f8dec7f0",
+            "git_blob": "47d01ef2a14a033525ad54acef5d88420285987a",
+            "root_read_scope": "Complete250 LF freshly read in adjacent LQ continuation; retained scope and canonical binding, not a separate raw/map audit.",
+            "mathematical_use": "Scope cross-check of the exact SX proof.",
+            "repository": "ACACIA0047/ising-model",
+            "commit": "4bfe526073b4ebd0e62311300de114f03e05a41a",
+            "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-schwartz-self-source-mass-budget.md",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/4bfe526073b4ebd0e62311300de114f03e05a41a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-schwartz-self-source-mass-budget.md"
+          },
+          {
+            "label": "OC",
+            "path": "current-six-degree-continuation/continuation5/sources/critical-collision-occupation-budget.md",
+            "bytes": 12855,
+            "LF": 382,
+            "sha256": "7c41d07541d86e864e59c92872ba75f2538e3f90132b910a8f10ebecf20f87d9",
+            "git_blob": "c63824888ac55f4063728e43da1e10a592d3295f",
+            "root_read_scope": "Root freshly read only235–290, including complete OC13–OC14 bubble split; no root new full382 reading claimed.",
+            "mathematical_use": "Center bubble split SV8.",
+            "repository": "ACACIA0047/ising-model",
+            "commit": "33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a",
+            "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-collision-occupation-budget.md",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-collision-occupation-budget.md"
+          },
+          {
+            "label": "MS",
+            "path": "current-six-degree-continuation/continuation5/sources/ordinary-fold-mesoscopic-source-separation.md",
+            "bytes": 13754,
+            "LF": 314,
+            "sha256": "8dfb8091e30cbc05bdde1a392386517c14d1dee7418305b2feeb40c2d5ba1414",
+            "git_blob": "7561d5417e1bf8fe1140139ada40ab6290694c3d",
+            "root_read_scope": "Root freshly read1–140 in LQ continuation, including fixed-dilation cube-variance argument; no new full314 claim.",
+            "mathematical_use": "Fixed-dilation susceptibility comparison.",
+            "repository": "ACACIA0047/ising-model",
+            "commit": "33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a",
+            "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ordinary-fold-mesoscopic-source-separation.md",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ordinary-fold-mesoscopic-source-separation.md"
+          },
+          {
+            "label": "CK",
+            "path": "current-six-degree-continuation/continuation3/peer40/same-source-stopping-core-cloud.md",
+            "bytes": 35663,
+            "LF": 352,
+            "sha256": "538d3954b3cbd1b86ce9d07b15f8549acf1174bd10e3c66ae0fd10e8f0f71cd7",
+            "git_blob": "e9be3d9d07824de95d8215ad5f3bcfaa3e8f75c6",
+            "root_read_scope": "Actual kernel reconstructed through full AQ/SMV; exact canonical cache verified. No new root full CK reading or new raw/canonical map execution claimed.",
+            "mathematical_use": "Original physical-mark/total-current lift, complete charge-zero record and independent optional seeds.",
+            "repository": "ACACIA0047/ising-model",
+            "commit": "5281cc01a33f6b227efb4aa4b03ed82f7fa21659",
+            "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/same-source-stopping-core-cloud.md",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/5281cc01a33f6b227efb4aa4b03ed82f7fa21659/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/same-source-stopping-core-cloud.md"
+          },
+          {
+            "label": "LQ",
+            "path": "published-batch56/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/collision-mass-laplace-quantile.md",
+            "bytes": 19739,
+            "LF": 267,
+            "sha256": "c4d0c3a670f17bfffa4f6e2510fb8722faae00c046cfd7a0300cea42836eda17",
+            "git_blob": "90b84607033aa38d92a7aed10fe3130232645c5f",
+            "root_read_scope": "Root fully read original265/review357 and both adoption banners; exact reversible one-inline-math repair/body binding checked in batch56. Full publication tree/commit/main already verified.",
+            "mathematical_use": "Only SV17–18 conditional-mean positive quantile uses LQ. No M-square or unconditioned amplitude input.",
+            "repository": "ACACIA0047/ising-model",
+            "commit": "d186c1416c8d4e45e91b3ba1ee0595b9aba3c2bf",
+            "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/collision-mass-laplace-quantile.md",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/d186c1416c8d4e45e91b3ba1ee0595b9aba3c2bf/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/collision-mass-laplace-quantile.md"
+          },
+          {
+            "label": "LQR",
+            "path": "published-batch56/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-collision-mass-laplace-quantile.md",
+            "bytes": 36900,
+            "LF": 359,
+            "sha256": "43c2d3b22161a1675a043ecd0bab198b9192c3342672f6103ade6542a7bf1967",
+            "git_blob": "be7baf8942a0b6113d9387d9d46cff6cb630d3c7",
+            "root_read_scope": "Root fully read original265/review357 and both adoption banners; exact reversible one-inline-math repair/body binding checked in batch56. Full publication tree/commit/main already verified.",
+            "mathematical_use": "Only SV17–18 conditional-mean positive quantile uses LQ. No M-square or unconditioned amplitude input.",
+            "repository": "ACACIA0047/ising-model",
+            "commit": "d186c1416c8d4e45e91b3ba1ee0595b9aba3c2bf",
+            "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-collision-mass-laplace-quantile.md",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/d186c1416c8d4e45e91b3ba1ee0595b9aba3c2bf/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-collision-mass-laplace-quantile.md"
+          }
+        ],
+        "AQ_review_report": {
+          "path": "review-adaptive-bubble-quantiles/review-adaptive-bubble-quantiles-and-local-total-parity.md",
+          "bytes": 36161,
+          "LF": 303,
+          "sha256": "383a7b9c216c64eca5f424d175d20ad299e0da7f559310c6fce413ddcbc90d51",
+          "git_blob": "afa276ada7a4b6fc803f38858f8c4c5698ca92f3",
+          "actual_scope": "Reviewer completion report received; whole AQ review not yet freshly read by root at this SV freeze. Reported complete PASS frozen07:41:52. Not used as a substitute for the reproduced proof."
+        },
+        "primary_scope": "No new external primary-paper audit. Infrared/GKS, critical current screen, positive-cone and non-strict chi>=cR^(4/3) inputs keep the AQ/SX/LQ original source depths. All new finite algebra is reproduced.",
+        "not_inputs": [
+          "Finite HM/BA calibration outputs; their complete author bodies were read only as background.",
+          "Newest NS/QT, unpublished hard-pin likelihood/ST manuscripts, numerical sign screens."
+        ],
+        "unresolved": [
+          "Stopping-record mean-square budget and positive residual-cloud covariance budget.",
+          "Full original M²/adaptive A²/negative-sixth-degree budget, positive collision amplitude, native/hard recovery.",
+          "Fixed pure-power all-mesh/all-moment non-Gaussian full conformal limit."
+        ],
+        "verification": "All12 direct input identities and all22 AQ declared source bodies rehashed; main author full text read;21 ordered tags and display pairs. No numerical experiment needed."
+      }
+    },
+    "seed-variance-collapse/frozen.json": {
+      "bytes": 1187,
+      "LF": 48,
+      "sha256": "e6b5fe6f072bade63a5a0f4e871cc61f383fe41469533be58946b5c3d1425308",
+      "git_blob": "8acd81425677c345d9f45f07e804f4b53909ecc8",
+      "record": {
+        "unit": "Ising 3.3.3",
+        "version": "SV-author-v1",
+        "author": "root",
+        "frozen_at_utc": "2026-10-08T07:45:04.255135+00:00",
+        "status": "Frozen complete mathematical candidate; separate complete nonauthor review pending.",
+        "files": [
+          {
+            "path": "seed-variance-collapse/optional-seed-variance-collapse.md",
+            "bytes": 15124,
+            "LF": 229,
+            "sha256": "d8a545e13343e23526ee50b77a3f37fbe59146fe84e6269dd1df9f46488e5f80",
+            "git_blob": "5c897c3a0e94042ee852bf6c15babe5f174a96bb"
+          },
+          {
+            "path": "seed-variance-collapse/source-identities.json",
+            "bytes": 13658,
+            "LF": 190,
+            "sha256": "500ebf81e101dcf17f3ea30c004461c53b68d1a30031c0b1127dca09427cc677",
+            "git_blob": "232c72c9dac00b1924f7668ede72a85e1799b210"
+          }
+        ],
+        "source_count": 12,
+        "tags": [
+          "SV1",
+          "SV2",
+          "SV3",
+          "SV4",
+          "SV5",
+          "SV6",
+          "SV7",
+          "SV8",
+          "SV9",
+          "SV10",
+          "SV11",
+          "SV12",
+          "SV13",
+          "SV14",
+          "SV15",
+          "SV16",
+          "SV17",
+          "SV18",
+          "SV19",
+          "SV20",
+          "SV21"
+        ],
+        "preservation": "No previous freeze, peer or repository file modified. Any change requires a separate identified version."
+      }
+    },
+    "review-optional-seed-variance/source-identities.json": {
+      "bytes": 80990,
+      "LF": 1441,
+      "sha256": "5c808a7d8f53dfa520034c70f43325fd10fef0f257d38ea47fa5d49075dc1eff",
+      "git_blob": "7e0b183cf5f7d37b18e4276652ea4ca7da5f41dd",
+      "record": {
+        "unit": "Ising 3.3.3",
+        "reviewer": "review_native_initial_cost",
+        "created_at_utc": "2026-10-08T08:09:17.826903+00:00",
+        "status": "PASS for complete frozen SV1–SV21 and all stated degeneracy, conditional-law, source and ordered-limit qualifications; no mandatory mathematical change.",
+        "roles": {
+          "root": "Author of SV and contributor/coauthor of the adopted AQ and LQ inputs in unit 3.3.3. Author-side proof work is not an independent SV review.",
+          "peer_SMV_authors_and_reviewer": "Original unit 3.3.2 author, reviewer, precheck and upstream contributions remain as stated in the exact SMV/SMVR canonical files. They are not erased by reuse.",
+          "review_native_initial_cost": "Complete independent nonauthor SV reviewer; no participation in the SV derivation before its author freeze. Earlier complete independent AQ/LQ reviews are retained with exact identities, not counted as additional reviewers."
+        },
+        "review": {
+          "local_copy": "review-optional-seed-variance-collapse.md",
+          "bytes": 35330,
+          "LF": 358,
+          "sha256": "b4dad9ea666e94ac38b69ecb0ca8c9445f4400904d4a68b8611e640a27c6f2a4",
+          "git_blob": "a9932daf0f7dacd8d7cc91da0339d532800e8671",
+          "actual_readback_scope": "Every line of the full 358-LF written review read back in two consecutive ranges, with the three subsequent wording-only lines separately reread. All SV1–SV21 mathematics independently reconstructed."
+        },
+        "reviewed_author_objects": [
+          {
+            "local_copy": "author-v1/optional-seed-variance-collapse.md",
+            "original_local_path": "/workspace/scratch/321656ef29d0/seed-variance-collapse/optional-seed-variance-collapse.md",
+            "bytes": 15124,
+            "LF": 229,
+            "sha256": "d8a545e13343e23526ee50b77a3f37fbe59146fe84e6269dd1df9f46488e5f80",
+            "git_blob": "5c897c3a0e94042ee852bf6c15babe5f174a96bb",
+            "fresh_read_ranges_inclusive_current_SV": [
+              [
+                1,
+                229
+              ]
+            ],
+            "complete_file_freshly_read_current_SV": true,
+            "verification": "All four identities and original/copy full byte equality checked; author freeze script not run."
+          },
+          {
+            "local_copy": "author-v1/source-identities.json",
+            "original_local_path": "/workspace/scratch/321656ef29d0/seed-variance-collapse/source-identities.json",
+            "bytes": 13658,
+            "LF": 190,
+            "sha256": "500ebf81e101dcf17f3ea30c004461c53b68d1a30031c0b1127dca09427cc677",
+            "git_blob": "232c72c9dac00b1924f7668ede72a85e1799b210",
+            "fresh_read_ranges_inclusive_current_SV": [
+              [
+                1,
+                190
+              ]
+            ],
+            "complete_file_freshly_read_current_SV": true,
+            "verification": "All four identities and original/copy full byte equality checked; author freeze script not run."
+          },
+          {
+            "local_copy": "author-v1/frozen.json",
+            "original_local_path": "/workspace/scratch/321656ef29d0/seed-variance-collapse/frozen.json",
+            "bytes": 1187,
+            "LF": 48,
+            "sha256": "e6b5fe6f072bade63a5a0f4e871cc61f383fe41469533be58946b5c3d1425308",
+            "git_blob": "8acd81425677c345d9f45f07e804f4b53909ecc8",
+            "fresh_read_ranges_inclusive_current_SV": [
+              [
+                1,
+                48
+              ]
+            ],
+            "complete_file_freshly_read_current_SV": true,
+            "verification": "All four identities and original/copy full byte equality checked; author freeze script not run."
+          }
+        ],
+        "original_author_freeze_time": "2026-10-08T07:45:04.255135+00:00",
+        "source_identity_policy": "Actual bytes, LF, SHA-256 and Git blob-header SHA-1 are used. SV author's root_read_scope fields are not copied as this reviewer's history. Local identity checks, fresh remote fetches and retained exact proof readings are distinguished.",
+        "direct_author_source_count": 12,
+        "additional_exact_retained_source_count": 15,
+        "sources": [
+          {
+            "label": "SMV",
+            "direct_SV_author_input": true,
+            "local_copy": "sources/SMV.md",
+            "read_from_exact_local_path": "root-peer332-batch44-45-intake/seed-mean-variance-and-cloud-covariance.md",
+            "repository": "ACACIA0047/ising-model",
+            "commit": "f84da68abc7e784f7b24aad4db26a18a21d08ab6",
+            "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/seed-mean-variance-and-cloud-covariance.md",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/f84da68abc7e784f7b24aad4db26a18a21d08ab6/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/seed-mean-variance-and-cloud-covariance.md",
+            "bytes": 26507,
+            "LF": 320,
+            "sha256": "af832b39fdc728d14af72ea154b7355084e924f6aa9278265feaf2077ccf50d3",
+            "git_blob": "9d80a942209825a94d220fdd08b539d8ab62752d",
+            "mathematical_use": "Complete finite coverage/product variance, first-discovery same-component estimate, exact residual covariance and positive-part gate, fixed-R bounded conditional quotients.",
+            "fresh_read_ranges_inclusive_current_SV": [
+              [
+                1,
+                320
+              ]
+            ],
+            "complete_exact_file_freshly_read_current_SV": true,
+            "identity_binding_scope": "Original local input and reviewer copy rehashed and compared against the exact SV author ledger. Also freshly fetched through the GitHub plugin at the immutable commit; complete decoded content and provided Git blob independently checked.",
+            "actual_read_details": "Entire canonical 1–320 LF read.",
+            "scope_limit": "Canonical proof and complete review read; separate raw/reversible-map and numerical drivers not newly obtained or replayed."
+          },
+          {
+            "label": "SMVR",
+            "direct_SV_author_input": true,
+            "local_copy": "sources/SMVR.md",
+            "read_from_exact_local_path": "root-peer332-batch44-45-intake/review-seed-mean-variance-and-cloud-covariance.md",
+            "repository": "ACACIA0047/ising-model",
+            "commit": "f84da68abc7e784f7b24aad4db26a18a21d08ab6",
+            "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-seed-mean-variance-and-cloud-covariance.md",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/f84da68abc7e784f7b24aad4db26a18a21d08ab6/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-seed-mean-variance-and-cloud-covariance.md",
+            "bytes": 29832,
+            "LF": 148,
+            "sha256": "b58c9a2bf3d9d41d7f85af7597cf74a7b0a984b4c79cd6631f783ddffa5fef80",
+            "git_blob": "6b3998f554ae6679033f3b202e07be4a2d737801",
+            "mathematical_use": "Complete independent SMV proof/role review, including the canonical edge-hole versus vertex-descendant clarification. Its verdict does not replace reconstruction.",
+            "fresh_read_ranges_inclusive_current_SV": [
+              [
+                1,
+                148
+              ]
+            ],
+            "complete_exact_file_freshly_read_current_SV": true,
+            "identity_binding_scope": "Original local input and reviewer copy rehashed and compared against the exact SV author ledger. Also freshly fetched through the GitHub plugin at the immutable commit; complete decoded content and provided Git blob independently checked.",
+            "actual_read_details": "Entire canonical read in consecutive ranges 1–78 and 79–148.",
+            "scope_limit": "Canonical proof and complete review read; separate raw/reversible-map and numerical drivers not newly obtained or replayed."
+          },
+          {
+            "label": "AQ",
+            "direct_SV_author_input": true,
+            "local_copy": "sources/AQ.md",
+            "read_from_exact_local_path": "current-six-degree-continuation/continuation6/adaptive-bubble-quantiles-and-local-total-parity.md",
+            "bytes": 23668,
+            "LF": 233,
+            "sha256": "67012dbec18b58db497806be2b6b72c34778fe9adb03418c6695109207fe7b0e",
+            "git_blob": "d569d931c9eda694c9b552eca4836286d9e47d72",
+            "mathematical_use": "Whole-space scalar root bubble and the actual CK/SX fixed-R complete-record construction. The exact proof was independently reviewed in the immediately preceding AQ task.",
+            "fresh_read_ranges_inclusive_current_SV": [],
+            "complete_exact_file_freshly_read_current_SV": false,
+            "identity_binding_scope": "Original local input and reviewer copy rehashed and compared against the exact SV author ledger.",
+            "retained_completed_reading": {
+              "task": "Immediately preceding complete independent AQ review",
+              "record": "retained/AQR_sources.json",
+              "section": "reviewed_author_objects",
+              "ranges_inclusive": [
+                [
+                  1,
+                  233
+                ]
+              ],
+              "complete_exact_file_previously_read": true,
+              "exact_identity": {
+                "bytes": 23668,
+                "LF": 233,
+                "sha256": "67012dbec18b58db497806be2b6b72c34778fe9adb03418c6695109207fe7b0e",
+                "git_blob": "d569d931c9eda694c9b552eca4836286d9e47d72"
+              },
+              "scope": "Entire exact frozen AQ object was read in AQ; no fresh full SV reread is claimed."
+            }
+          },
+          {
+            "label": "AQ_sources",
+            "direct_SV_author_input": true,
+            "local_copy": "sources/AQ_sources.json",
+            "read_from_exact_local_path": "current-six-degree-continuation/continuation6/adaptive-bubble-quantile-source-identities.json",
+            "bytes": 32833,
+            "LF": 341,
+            "sha256": "5c6256a47e092dd67e1b4346b27ee8f4776c2f10e02e43853f0229dcae4b653e",
+            "git_blob": "a266e5475751bc7969963eda16e42a439a722699",
+            "mathematical_use": "Historical exact source/author scope of AQ; not edited to reflect its later adoption.",
+            "fresh_read_ranges_inclusive_current_SV": [],
+            "complete_exact_file_freshly_read_current_SV": false,
+            "identity_binding_scope": "Original local input and reviewer copy rehashed and compared against the exact SV author ledger.",
+            "retained_completed_reading": {
+              "task": "Immediately preceding complete independent AQ review",
+              "record": "retained/AQR_sources.json",
+              "section": "reviewed_author_objects",
+              "ranges_inclusive": [
+                [
+                  1,
+                  341
+                ]
+              ],
+              "complete_exact_file_previously_read": true,
+              "exact_identity": {
+                "bytes": 32833,
+                "LF": 341,
+                "sha256": "5c6256a47e092dd67e1b4346b27ee8f4776c2f10e02e43853f0229dcae4b653e",
+                "git_blob": "a266e5475751bc7969963eda16e42a439a722699"
+              },
+              "scope": "Entire exact frozen AQ object was read in AQ; no fresh full SV reread is claimed."
+            }
+          },
+          {
+            "label": "AQ_freeze",
+            "direct_SV_author_input": true,
+            "local_copy": "sources/AQ_freeze.json",
+            "read_from_exact_local_path": "current-six-degree-continuation/continuation6/adaptive-bubble-quantile-author-v1-freeze.json",
+            "bytes": 1363,
+            "LF": 50,
+            "sha256": "ac4afa62446f1daba31a113e8bea6af5e23e7b0479d3a7cf17fd396107afe291",
+            "git_blob": "edde3b73e7a86f9b988c8a83ca6e2ebbd91cb55c",
+            "mathematical_use": "Exact historical AQ author-v1 freeze; no fresh author reconstruction is inferred from a status field.",
+            "fresh_read_ranges_inclusive_current_SV": [],
+            "complete_exact_file_freshly_read_current_SV": false,
+            "identity_binding_scope": "Original local input and reviewer copy rehashed and compared against the exact SV author ledger.",
+            "retained_completed_reading": {
+              "task": "Immediately preceding complete independent AQ review",
+              "record": "retained/AQR_sources.json",
+              "section": "reviewed_author_objects",
+              "ranges_inclusive": [
+                [
+                  1,
+                  50
+                ]
+              ],
+              "complete_exact_file_previously_read": true,
+              "exact_identity": {
+                "bytes": 1363,
+                "LF": 50,
+                "sha256": "ac4afa62446f1daba31a113e8bea6af5e23e7b0479d3a7cf17fd396107afe291",
+                "git_blob": "edde3b73e7a86f9b988c8a83ca6e2ebbd91cb55c"
+              },
+              "scope": "Entire exact frozen AQ object was read in AQ; no fresh full SV reread is claimed."
+            }
+          },
+          {
+            "label": "SX",
+            "direct_SV_author_input": true,
+            "local_copy": "sources/SX.md",
+            "read_from_exact_local_path": "current-six-degree-continuation/continuation5/sources/schwartz-self-source-mass-budget.md",
+            "repository": "ACACIA0047/ising-model",
+            "commit": "4bfe526073b4ebd0e62311300de114f03e05a41a",
+            "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/schwartz-self-source-mass-budget.md",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/4bfe526073b4ebd0e62311300de114f03e05a41a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/schwartz-self-source-mass-budget.md",
+            "bytes": 23559,
+            "LF": 295,
+            "sha256": "f6e73ec51864c476da38e4ecebfd0e9b6f6e7d1153d4b43567c47463be198cff",
+            "git_blob": "037aa29e1b389c023648ee979052c218202579df",
+            "mathematical_use": "Original Schwartz self-source upper mass mean, full-space potential for the unchanged operator bound, and actual countable source/record TV.",
+            "fresh_read_ranges_inclusive_current_SV": [],
+            "complete_exact_file_freshly_read_current_SV": false,
+            "identity_binding_scope": "Original local input and reviewer copy rehashed and compared against the exact SV author ledger.",
+            "retained_completed_reading": {
+              "task": "Retained own AQ source-reading record, including its earlier LQ/AB reads",
+              "record": "retained/AQR_sources.json",
+              "source_label": "SX",
+              "exact_identity": {
+                "bytes": 23559,
+                "LF": 295,
+                "sha256": "f6e73ec51864c476da38e4ecebfd0e9b6f6e7d1153d4b43567c47463be198cff",
+                "git_blob": "037aa29e1b389c023648ee979052c218202579df"
+              },
+              "ranges_freshly_read_in_prior_AQ": [
+                [
+                  191,
+                  265
+                ]
+              ],
+              "complete_body_freshly_read_in_prior_AQ": false,
+              "earlier_retained_read": {
+                "task": "Immediately preceding complete independent LQ review",
+                "exact_record": "retained/LQ-review-source-identities.json",
+                "record_source_label": "SX",
+                "ranges_inclusive": [
+                  [
+                    1,
+                    295
+                  ]
+                ],
+                "complete_exact_body_previously_read": true,
+                "scope": "Full Schwartz self-source/core, global potential, full-kernel polynomial remainder and original-law total-odd error. Sections on predictable cost and negative part read but not premises of LQ24–27.",
+                "qualification": "This is a retained completed reading at the same exact identity, not a new full AQ reread."
+              },
+              "scope": "This is my exact previously completed reading, not the SV author's read history and not a new complete SV reread."
+            }
+          },
+          {
+            "label": "SXR",
+            "direct_SV_author_input": true,
+            "local_copy": "sources/SXR.md",
+            "read_from_exact_local_path": "current-six-degree-continuation/continuation5/sources/review-schwartz-self-source-mass-budget.md",
+            "repository": "ACACIA0047/ising-model",
+            "commit": "4bfe526073b4ebd0e62311300de114f03e05a41a",
+            "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-schwartz-self-source-mass-budget.md",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/4bfe526073b4ebd0e62311300de114f03e05a41a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-schwartz-self-source-mass-budget.md",
+            "bytes": 29917,
+            "LF": 250,
+            "sha256": "130e8969d2170e342987f23561b12f861d7eacdab696fad41f4014f1f8dec7f0",
+            "git_blob": "47d01ef2a14a033525ad54acef5d88420285987a",
+            "mathematical_use": "Complete earlier independent SX source/normalizer/limit-scope review, retained at its exact identity.",
+            "fresh_read_ranges_inclusive_current_SV": [],
+            "complete_exact_file_freshly_read_current_SV": false,
+            "identity_binding_scope": "Original local input and reviewer copy rehashed and compared against the exact SV author ledger.",
+            "retained_completed_reading": {
+              "task": "Retained own AQ source-reading record, including its earlier LQ/AB reads",
+              "record": "retained/AQR_sources.json",
+              "source_label": "SXR",
+              "exact_identity": {
+                "bytes": 29917,
+                "LF": 250,
+                "sha256": "130e8969d2170e342987f23561b12f861d7eacdab696fad41f4014f1f8dec7f0",
+                "git_blob": "47d01ef2a14a033525ad54acef5d88420285987a"
+              },
+              "ranges_freshly_read_in_prior_AQ": [],
+              "complete_body_freshly_read_in_prior_AQ": false,
+              "earlier_retained_read": {
+                "task": "Immediately preceding complete independent LQ review",
+                "exact_record": "retained/LQ-review-source-identities.json",
+                "record_source_label": "SXR",
+                "ranges_inclusive": [
+                  [
+                    1,
+                    250
+                  ]
+                ],
+                "complete_exact_body_previously_read": true,
+                "scope": "Complete SX review including its role, canonical binding and retained-primary limitations.",
+                "qualification": "This is a retained completed reading at the same exact identity, not a new full AQ reread."
+              },
+              "scope": "This is my exact previously completed reading, not the SV author's read history and not a new complete SV reread."
+            }
+          },
+          {
+            "label": "OC",
+            "direct_SV_author_input": true,
+            "local_copy": "sources/OC.md",
+            "read_from_exact_local_path": "current-six-degree-continuation/continuation5/sources/critical-collision-occupation-budget.md",
+            "repository": "ACACIA0047/ising-model",
+            "commit": "33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a",
+            "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-collision-occupation-budget.md",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-collision-occupation-budget.md",
+            "bytes": 12855,
+            "LF": 382,
+            "sha256": "7c41d07541d86e864e59c92872ba75f2538e3f90132b910a8f10ebecf20f87d9",
+            "git_blob": "c63824888ac55f4063728e43da1e10a592d3295f",
+            "mathematical_use": "Centered bubble split with the empty-outer-region case.",
+            "fresh_read_ranges_inclusive_current_SV": [],
+            "complete_exact_file_freshly_read_current_SV": false,
+            "identity_binding_scope": "Original local input and reviewer copy rehashed and compared against the exact SV author ledger.",
+            "retained_completed_reading": {
+              "task": "Retained own AQ source-reading record, including its earlier LQ/AB reads",
+              "record": "retained/AQR_sources.json",
+              "source_label": "OC",
+              "exact_identity": {
+                "bytes": 12855,
+                "LF": 382,
+                "sha256": "7c41d07541d86e864e59c92872ba75f2538e3f90132b910a8f10ebecf20f87d9",
+                "git_blob": "c63824888ac55f4063728e43da1e10a592d3295f"
+              },
+              "ranges_freshly_read_in_prior_AQ": [
+                [
+                  246,
+                  279
+                ]
+              ],
+              "complete_body_freshly_read_in_prior_AQ": false,
+              "earlier_retained_read": {
+                "task": "Immediately preceding complete independent LQ review",
+                "exact_record": "retained/LQ-review-source-identities.json",
+                "record_source_label": "OC",
+                "ranges_inclusive": [
+                  [
+                    1,
+                    382
+                  ]
+                ],
+                "complete_exact_body_previously_read": true,
+                "scope": "Earlier compact self-source/core and total-odd mechanism; complete body read for credit and scope comparison.",
+                "qualification": "This is a retained completed reading at the same exact identity, not a new full AQ reread."
+              },
+              "scope": "This is my exact previously completed reading, not the SV author's read history and not a new complete SV reread."
+            }
+          },
+          {
+            "label": "MS",
+            "direct_SV_author_input": true,
+            "local_copy": "sources/MS.md",
+            "read_from_exact_local_path": "current-six-degree-continuation/continuation5/sources/ordinary-fold-mesoscopic-source-separation.md",
+            "repository": "ACACIA0047/ising-model",
+            "commit": "33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a",
+            "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ordinary-fold-mesoscopic-source-separation.md",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ordinary-fold-mesoscopic-source-separation.md",
+            "bytes": 13754,
+            "LF": 314,
+            "sha256": "8dfb8091e30cbc05bdde1a392386517c14d1dee7418305b2feeb40c2d5ba1414",
+            "git_blob": "7561d5417e1bf8fe1140139ada40ab6290694c3d",
+            "mathematical_use": "Fixed-dilation susceptibility comparison used in the centered bubble estimate.",
+            "fresh_read_ranges_inclusive_current_SV": [],
+            "complete_exact_file_freshly_read_current_SV": false,
+            "identity_binding_scope": "Original local input and reviewer copy rehashed and compared against the exact SV author ledger.",
+            "retained_completed_reading": {
+              "task": "Retained own AQ source-reading record, including its earlier LQ/AB reads",
+              "record": "retained/AQR_sources.json",
+              "source_label": "MS",
+              "exact_identity": {
+                "bytes": 13754,
+                "LF": 314,
+                "sha256": "8dfb8091e30cbc05bdde1a392386517c14d1dee7418305b2feeb40c2d5ba1414",
+                "git_blob": "7561d5417e1bf8fe1140139ada40ab6290694c3d"
+              },
+              "ranges_freshly_read_in_prior_AQ": [],
+              "complete_body_freshly_read_in_prior_AQ": false,
+              "earlier_retained_read": {
+                "task": "Immediately preceding complete independent LQ review",
+                "exact_record": "retained/LQ-review-source-identities.json",
+                "record_source_label": "MS",
+                "ranges_inclusive": [
+                  [
+                    1,
+                    314
+                  ]
+                ],
+                "complete_exact_body_previously_read": true,
+                "scope": "Fixed-dilation and cube-variance geometry in the same original critical state; all 314 lines read.",
+                "qualification": "This is a retained completed reading at the same exact identity, not a new full AQ reread."
+              },
+              "scope": "This is my exact previously completed reading, not the SV author's read history and not a new complete SV reread."
+            }
+          },
+          {
+            "label": "CK",
+            "direct_SV_author_input": true,
+            "local_copy": "sources/CK.md",
+            "read_from_exact_local_path": "current-six-degree-continuation/continuation3/peer40/same-source-stopping-core-cloud.md",
+            "repository": "ACACIA0047/ising-model",
+            "commit": "5281cc01a33f6b227efb4aa4b03ed82f7fa21659",
+            "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/same-source-stopping-core-cloud.md",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/5281cc01a33f6b227efb4aa4b03ed82f7fa21659/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/same-source-stopping-core-cloud.md",
+            "bytes": 35663,
+            "LF": 352,
+            "sha256": "538d3954b3cbd1b86ce9d07b15f8549acf1174bd10e3c66ae0fd10e8f0f71cd7",
+            "git_blob": "e9be3d9d07824de95d8215ad5f3bcfaa3e8f75c6",
+            "mathematical_use": "Original physical marks and whole total-current marginal, all physical repeats, complete charge-zero cylinder, independent optional seeds before conditioning on K, true edge-deleted remainder.",
+            "fresh_read_ranges_inclusive_current_SV": [],
+            "complete_exact_file_freshly_read_current_SV": false,
+            "identity_binding_scope": "Original local input and reviewer copy rehashed and compared against the exact SV author ledger.",
+            "retained_completed_reading": {
+              "task": "Retained own AQ source-reading record, including its earlier LQ/AB reads",
+              "record": "retained/AQR_sources.json",
+              "source_label": "CK",
+              "exact_identity": {
+                "bytes": 35663,
+                "LF": 352,
+                "sha256": "538d3954b3cbd1b86ce9d07b15f8549acf1174bd10e3c66ae0fd10e8f0f71cd7",
+                "git_blob": "e9be3d9d07824de95d8215ad5f3bcfaa3e8f75c6"
+              },
+              "ranges_freshly_read_in_prior_AQ": [
+                [
+                  1,
+                  352
+                ]
+              ],
+              "complete_body_freshly_read_in_prior_AQ": true,
+              "earlier_retained_read": null,
+              "scope": "This is my exact previously completed reading, not the SV author's read history and not a new complete SV reread."
+            }
+          },
+          {
+            "label": "LQ",
+            "direct_SV_author_input": true,
+            "local_copy": "sources/LQ.md",
+            "read_from_exact_local_path": "published-batch56/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/collision-mass-laplace-quantile.md",
+            "repository": "ACACIA0047/ising-model",
+            "commit": "d186c1416c8d4e45e91b3ba1ee0595b9aba3c2bf",
+            "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/collision-mass-laplace-quantile.md",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/d186c1416c8d4e45e91b3ba1ee0595b9aba3c2bf/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/collision-mass-laplace-quantile.md",
+            "bytes": 19739,
+            "LF": 267,
+            "sha256": "c4d0c3a670f17bfffa4f6e2510fb8722faae00c046cfd7a0300cea42836eda17",
+            "git_blob": "90b84607033aa38d92a7aed10fe3130232645c5f",
+            "mathematical_use": "Only the conditional positive mass quantile feeding SV17–SV18. No full mass-square or unconditioned amplitude estimate is imported.",
+            "fresh_read_ranges_inclusive_current_SV": [],
+            "complete_exact_file_freshly_read_current_SV": false,
+            "identity_binding_scope": "Original local input and reviewer copy rehashed and compared against the exact SV author ledger.",
+            "retained_completed_reading": {
+              "task": "Immediately preceding AQ review and its retained LQ independent review",
+              "record": "retained/AQR_adoption_bindings.json",
+              "binding_label": "LQ_published",
+              "exact_identity": {
+                "bytes": 19739,
+                "LF": 267,
+                "sha256": "c4d0c3a670f17bfffa4f6e2510fb8722faae00c046cfd7a0300cea42836eda17",
+                "git_blob": "90b84607033aa38d92a7aed10fe3130232645c5f"
+              },
+              "actual_reading": {
+                "fresh_ranges_inclusive_current_AQ": [
+                  [
+                    1,
+                    267
+                  ]
+                ],
+                "complete_body_freshly_read_current_AQ": true
+              },
+              "scope": "LQ adopted author 267 LF fully read in AQ; adopted review banner read and entire inverse compared to the previously fully read 357-LF frozen review. No fresh full SV reread."
+            }
+          },
+          {
+            "label": "LQR",
+            "direct_SV_author_input": true,
+            "local_copy": "sources/LQR.md",
+            "read_from_exact_local_path": "published-batch56/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-collision-mass-laplace-quantile.md",
+            "repository": "ACACIA0047/ising-model",
+            "commit": "d186c1416c8d4e45e91b3ba1ee0595b9aba3c2bf",
+            "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-collision-mass-laplace-quantile.md",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/d186c1416c8d4e45e91b3ba1ee0595b9aba3c2bf/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-collision-mass-laplace-quantile.md",
+            "bytes": 36900,
+            "LF": 359,
+            "sha256": "43c2d3b22161a1675a043ecd0bab198b9192c3342672f6103ade6542a7bf1967",
+            "git_blob": "be7baf8942a0b6113d9387d9d46cff6cb630d3c7",
+            "mathematical_use": "Exact previously completed independent LQ proof and role qualification, bound to the adopted file by the earlier reversible banner comparison.",
+            "fresh_read_ranges_inclusive_current_SV": [],
+            "complete_exact_file_freshly_read_current_SV": false,
+            "identity_binding_scope": "Original local input and reviewer copy rehashed and compared against the exact SV author ledger.",
+            "retained_completed_reading": {
+              "task": "Immediately preceding AQ review and its retained LQ independent review",
+              "record": "retained/AQR_adoption_bindings.json",
+              "binding_label": "LQ_published_review",
+              "exact_identity": {
+                "bytes": 36900,
+                "LF": 359,
+                "sha256": "43c2d3b22161a1675a043ecd0bab198b9192c3342672f6103ade6542a7bf1967",
+                "git_blob": "be7baf8942a0b6113d9387d9d46cff6cb630d3c7"
+              },
+              "actual_reading": {
+                "fresh_ranges_inclusive_current_AQ": [
+                  [
+                    1,
+                    7
+                  ]
+                ],
+                "complete_body_freshly_read_current_AQ": false,
+                "retained_complete_read_of_exact_unbannered_review": {
+                  "local_copy": "retained/LQ-independent-review.md",
+                  "bytes": 36508,
+                  "LF": 357,
+                  "sha256": "fba9031bc70b22ab99313327b7752165c237e1c036d55a5c8bc95948358b1851",
+                  "git_blob": "6fac0d32c624fe02415d0d5ab15446680752a635"
+                },
+                "qualification": "The entire frozen 357-LF review was previously read; the newly inserted banner was read and the whole inverse comparison executed. No fresh full 359-LF reread is claimed."
+              },
+              "scope": "LQ adopted author 267 LF fully read in AQ; adopted review banner read and entire inverse compared to the previously fully read 357-LF frozen review. No fresh full SV reread."
+            }
+          },
+          {
+            "label": "AB",
+            "direct_SV_author_input": false,
+            "local_copy": "sources/AB.md",
+            "read_from_exact_prior_review_path": "/workspace/scratch/321656ef29d0/review-adaptive-bubble-quantiles/sources/AB.md",
+            "repository": "ACACIA0047/ising-model",
+            "commit": "8f224bdb474b61cb67d1ef64da091dfe60484c4c",
+            "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/adaptive-bubble-sum-and-pathwise-obstruction.md",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/8f224bdb474b61cb67d1ef64da091dfe60484c4c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/adaptive-bubble-sum-and-pathwise-obstruction.md",
+            "bytes": 17631,
+            "LF": 190,
+            "sha256": "1e57a72ad99881038973ee954a50da68e2a96ab222b8816bdd2a150bcf1730a0",
+            "git_blob": "5064a1698a4e3740263a8551af4636c53aad7275",
+            "mathematical_use": "Actual adaptive complete-component construction and first-mean identity in the already reviewed source chain; pathwise obstruction is not an averaged-budget counterexample.",
+            "fresh_read_ranges_inclusive_current_SV": [],
+            "complete_exact_file_freshly_read_current_SV": false,
+            "retained_completed_reading": {
+              "task": "Retained own AQ source-reading record, including its earlier LQ/AB reads",
+              "record": "retained/AQR_sources.json",
+              "source_label": "AB",
+              "exact_identity": {
+                "bytes": 17631,
+                "LF": 190,
+                "sha256": "1e57a72ad99881038973ee954a50da68e2a96ab222b8816bdd2a150bcf1730a0",
+                "git_blob": "5064a1698a4e3740263a8551af4636c53aad7275"
+              },
+              "ranges_freshly_read_in_prior_AQ": [
+                [
+                  1,
+                  190
+                ]
+              ],
+              "complete_body_freshly_read_in_prior_AQ": true,
+              "earlier_retained_read": {
+                "task": "Earlier complete independent AB review",
+                "exact_frozen_body": {
+                  "local_path": "current-six-degree-continuation/continuation3/adaptive-bubble-sum-and-pathwise-obstruction.md",
+                  "bytes": 17215,
+                  "LF": 188,
+                  "sha256": "313dbe54bce756c393d612756d6a5f72c7b942afb7d2599dfe1969821e99369c",
+                  "git_blob": "1b61196e3ce207f444103a46ed2bd1963af90eaa"
+                },
+                "ranges_inclusive_frozen_body": [
+                  [
+                    1,
+                    188
+                  ]
+                ],
+                "complete_frozen_body_previously_read": true,
+                "qualification": "Published canonical identity differs only by its after-title two-line adoption banner; full inverse comparison is separately recorded. AB is freshly reread in full; ABR's unchanged body is retained."
+              },
+              "scope": "This is my exact previously completed reading, not the SV author's read history and not a new complete SV reread."
+            },
+            "identity_binding_scope": "Exact retained own AQ source copy rechecked and copied byte-for-byte. No fresh remote retrieval claimed in SV."
+          },
+          {
+            "label": "ABR",
+            "direct_SV_author_input": false,
+            "local_copy": "sources/ABR.md",
+            "read_from_exact_prior_review_path": "/workspace/scratch/321656ef29d0/review-adaptive-bubble-quantiles/sources/ABR.md",
+            "repository": "ACACIA0047/ising-model",
+            "commit": "8f224bdb474b61cb67d1ef64da091dfe60484c4c",
+            "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-adaptive-bubble-sum-and-pathwise-obstruction.md",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/8f224bdb474b61cb67d1ef64da091dfe60484c4c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-adaptive-bubble-sum-and-pathwise-obstruction.md",
+            "bytes": 32930,
+            "LF": 259,
+            "sha256": "3fe18e20640b76dea97924ccb6c9b3e311935c9da854e5f784b669d8d0e0b555",
+            "git_blob": "2d43a968e3b31010a353da0f660b8d7b458863e6",
+            "mathematical_use": "Earlier complete independent AB review transported by its exact two-line adoption banner; no extra reviewer is created.",
+            "fresh_read_ranges_inclusive_current_SV": [],
+            "complete_exact_file_freshly_read_current_SV": false,
+            "retained_completed_reading": {
+              "task": "Retained own AQ source-reading record, including its earlier LQ/AB reads",
+              "record": "retained/AQR_sources.json",
+              "source_label": "ABR",
+              "exact_identity": {
+                "bytes": 32930,
+                "LF": 259,
+                "sha256": "3fe18e20640b76dea97924ccb6c9b3e311935c9da854e5f784b669d8d0e0b555",
+                "git_blob": "2d43a968e3b31010a353da0f660b8d7b458863e6"
+              },
+              "ranges_freshly_read_in_prior_AQ": [
+                [
+                  1,
+                  7
+                ]
+              ],
+              "complete_body_freshly_read_in_prior_AQ": false,
+              "earlier_retained_read": {
+                "task": "Earlier complete independent AB review",
+                "exact_frozen_body": {
+                  "local_path": "review-adaptive-bubble/review-adaptive-bubble-sum-and-pathwise-obstruction.md",
+                  "bytes": 32558,
+                  "LF": 257,
+                  "sha256": "898cbfcb8a67c2f806528adca09bdf433e95c324e37e839c550a4bd4cb82d683",
+                  "git_blob": "6ee0d50a50225927454d703a08298b81c55a2512"
+                },
+                "ranges_inclusive_frozen_body": [
+                  [
+                    1,
+                    257
+                  ]
+                ],
+                "complete_frozen_body_previously_read": true,
+                "qualification": "Published canonical identity differs only by its after-title two-line adoption banner; full inverse comparison is separately recorded. AB is freshly reread in full; ABR's unchanged body is retained."
+              },
+              "scope": "This is my exact previously completed reading, not the SV author's read history and not a new complete SV reread."
+            },
+            "identity_binding_scope": "Exact retained own AQ source copy rechecked and copied byte-for-byte. No fresh remote retrieval claimed in SV."
+          },
+          {
+            "label": "CKR",
+            "direct_SV_author_input": false,
+            "local_copy": "sources/CKR.md",
+            "read_from_exact_prior_review_path": "/workspace/scratch/321656ef29d0/review-adaptive-bubble-quantiles/sources/CKR.md",
+            "repository": "ACACIA0047/ising-model",
+            "commit": "5281cc01a33f6b227efb4aa4b03ed82f7fa21659",
+            "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-same-source-stopping-core-cloud.md",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/5281cc01a33f6b227efb4aa4b03ed82f7fa21659/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-same-source-stopping-core-cloud.md",
+            "bytes": 32920,
+            "LF": 158,
+            "sha256": "680093e198b81f743112eed36ba7309bcd37fb802c05082bbadb2e7b1e5420fb",
+            "git_blob": "4529aba59292d3c041e87e1a4a995e8bec8118d3",
+            "mathematical_use": "Previously fully read CK independent review; original-law kernel and all-coincident branch qualifications.",
+            "fresh_read_ranges_inclusive_current_SV": [],
+            "complete_exact_file_freshly_read_current_SV": false,
+            "retained_completed_reading": {
+              "task": "Retained own AQ source-reading record, including its earlier LQ/AB reads",
+              "record": "retained/AQR_sources.json",
+              "source_label": "CKR",
+              "exact_identity": {
+                "bytes": 32920,
+                "LF": 158,
+                "sha256": "680093e198b81f743112eed36ba7309bcd37fb802c05082bbadb2e7b1e5420fb",
+                "git_blob": "4529aba59292d3c041e87e1a4a995e8bec8118d3"
+              },
+              "ranges_freshly_read_in_prior_AQ": [
+                [
+                  1,
+                  158
+                ]
+              ],
+              "complete_body_freshly_read_in_prior_AQ": true,
+              "earlier_retained_read": null,
+              "scope": "This is my exact previously completed reading, not the SV author's read history and not a new complete SV reread."
+            },
+            "identity_binding_scope": "Exact retained own AQ source copy rechecked and copied byte-for-byte. No fresh remote retrieval claimed in SV."
+          },
+          {
+            "label": "DS",
+            "direct_SV_author_input": false,
+            "local_copy": "sources/DS.md",
+            "read_from_exact_prior_review_path": "/workspace/scratch/321656ef29d0/review-adaptive-bubble-quantiles/sources/DS.md",
+            "repository": "ACACIA0047/ising-model",
+            "commit": "dc2f081faeb40e8d6db2e76f7d93ebbe9a9bde34",
+            "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/deletion-semigroup-marked-laplace.md",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/dc2f081faeb40e8d6db2e76f7d93ebbe9a9bde34/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/deletion-semigroup-marked-laplace.md",
+            "bytes": 16882,
+            "LF": 224,
+            "sha256": "b6c5cf10a7515a1ff9e4123d78072e1807ff7f881ecddd81510896fd65acd9d9",
+            "git_blob": "03b4ffb22d40dee49adbe1887dd4b42f6bd1462d",
+            "mathematical_use": "Retained complete finite deletion/Laplace construction underlying the separately reviewed LQ positive quantile.",
+            "fresh_read_ranges_inclusive_current_SV": [],
+            "complete_exact_file_freshly_read_current_SV": false,
+            "retained_completed_reading": {
+              "task": "Retained own AQ source-reading record, including its earlier LQ/AB reads",
+              "record": "retained/AQR_sources.json",
+              "source_label": "DS",
+              "exact_identity": {
+                "bytes": 16882,
+                "LF": 224,
+                "sha256": "b6c5cf10a7515a1ff9e4123d78072e1807ff7f881ecddd81510896fd65acd9d9",
+                "git_blob": "03b4ffb22d40dee49adbe1887dd4b42f6bd1462d"
+              },
+              "ranges_freshly_read_in_prior_AQ": [],
+              "complete_body_freshly_read_in_prior_AQ": false,
+              "earlier_retained_read": {
+                "task": "Immediately preceding complete independent LQ review",
+                "exact_record": "retained/LQ-review-source-identities.json",
+                "record_source_label": "DS",
+                "ranges_inclusive": [
+                  [
+                    1,
+                    224
+                  ]
+                ],
+                "complete_exact_body_previously_read": true,
+                "scope": "DS finite complete-component deletion, commuting idempotent kernels, original marked mass factorization and weighted Laplace identity. Later spectral supplements not obtained.",
+                "qualification": "This is a retained completed reading at the same exact identity, not a new full AQ reread."
+              },
+              "scope": "This is my exact previously completed reading, not the SV author's read history and not a new complete SV reread."
+            },
+            "identity_binding_scope": "Exact retained own AQ source copy rechecked and copied byte-for-byte. No fresh remote retrieval claimed in SV."
+          },
+          {
+            "label": "DSR",
+            "direct_SV_author_input": false,
+            "local_copy": "sources/DSR.md",
+            "read_from_exact_prior_review_path": "/workspace/scratch/321656ef29d0/review-adaptive-bubble-quantiles/sources/DSR.md",
+            "repository": "ACACIA0047/ising-model",
+            "commit": "dc2f081faeb40e8d6db2e76f7d93ebbe9a9bde34",
+            "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-deletion-semigroup-marked-laplace.md",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/dc2f081faeb40e8d6db2e76f7d93ebbe9a9bde34/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-deletion-semigroup-marked-laplace.md",
+            "bytes": 22448,
+            "LF": 121,
+            "sha256": "71fae82ac2b0eda2cb5bf98b192e73c2262f50df4309acd46a888b3083272127",
+            "git_blob": "a4d1619520fedcfb0cf7a5f1462a714f42212575",
+            "mathematical_use": "Retained complete review of the original finite deletion/Laplace law; later spectral supplements are not adopted.",
+            "fresh_read_ranges_inclusive_current_SV": [],
+            "complete_exact_file_freshly_read_current_SV": false,
+            "retained_completed_reading": {
+              "task": "Retained own AQ source-reading record, including its earlier LQ/AB reads",
+              "record": "retained/AQR_sources.json",
+              "source_label": "DSR",
+              "exact_identity": {
+                "bytes": 22448,
+                "LF": 121,
+                "sha256": "71fae82ac2b0eda2cb5bf98b192e73c2262f50df4309acd46a888b3083272127",
+                "git_blob": "a4d1619520fedcfb0cf7a5f1462a714f42212575"
+              },
+              "ranges_freshly_read_in_prior_AQ": [],
+              "complete_body_freshly_read_in_prior_AQ": false,
+              "earlier_retained_read": {
+                "task": "Immediately preceding complete independent LQ review",
+                "exact_record": "retained/LQ-review-source-identities.json",
+                "record_source_label": "DSR",
+                "ranges_inclusive": [
+                  [
+                    1,
+                    121
+                  ]
+                ],
+                "complete_exact_body_previously_read": true,
+                "scope": "Complete written review of the finite DS construction and exact original law.",
+                "qualification": "This is a retained completed reading at the same exact identity, not a new full AQ reread."
+              },
+              "scope": "This is my exact previously completed reading, not the SV author's read history and not a new complete SV reread."
+            },
+            "identity_binding_scope": "Exact retained own AQ source copy rechecked and copied byte-for-byte. No fresh remote retrieval claimed in SV."
+          },
+          {
+            "label": "FE",
+            "direct_SV_author_input": false,
+            "local_copy": "sources/FE.md",
+            "read_from_exact_prior_review_path": "/workspace/scratch/321656ef29d0/review-adaptive-bubble-quantiles/sources/FE.md",
+            "repository": "ACACIA0047/ising-model",
+            "commit": "561dbe52d6dd327cafa08ad3bc5c60cc03de6fd6",
+            "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-source-current-exhaustion.md",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/561dbe52d6dd327cafa08ad3bc5c60cc03de6fd6/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-source-current-exhaustion.md",
+            "bytes": 17033,
+            "LF": 215,
+            "sha256": "58dd809a96a399b0f42c1581ae5a33bbbb29ddf428dbc32ada47bc0e35c550c3",
+            "git_blob": "ad7106aa37f4f4c93936551281544bfd02c55d45",
+            "mathematical_use": "Finite physical-source complete integer records, critical component screen and positive-event/full-record TV construction.",
+            "fresh_read_ranges_inclusive_current_SV": [],
+            "complete_exact_file_freshly_read_current_SV": false,
+            "retained_completed_reading": {
+              "task": "Retained own AQ source-reading record, including its earlier LQ/AB reads",
+              "record": "retained/AQR_sources.json",
+              "source_label": "FE",
+              "exact_identity": {
+                "bytes": 17033,
+                "LF": 215,
+                "sha256": "58dd809a96a399b0f42c1581ae5a33bbbb29ddf428dbc32ada47bc0e35c550c3",
+                "git_blob": "ad7106aa37f4f4c93936551281544bfd02c55d45"
+              },
+              "ranges_freshly_read_in_prior_AQ": [],
+              "complete_body_freshly_read_in_prior_AQ": false,
+              "earlier_retained_read": {
+                "task": "Immediately preceding complete independent LQ review",
+                "exact_record": "retained/LQ-review-source-identities.json",
+                "record_source_label": "FE",
+                "ranges_inclusive": [
+                  [
+                    1,
+                    215
+                  ]
+                ],
+                "complete_exact_body_previously_read": true,
+                "scope": "Fixed finite source pairs, all physical repeated marks, countable complete colored-integer-record TV and true induced remainders.",
+                "qualification": "This is a retained completed reading at the same exact identity, not a new full AQ reread."
+              },
+              "scope": "This is my exact previously completed reading, not the SV author's read history and not a new complete SV reread."
+            },
+            "identity_binding_scope": "Exact retained own AQ source copy rechecked and copied byte-for-byte. No fresh remote retrieval claimed in SV."
+          },
+          {
+            "label": "FER",
+            "direct_SV_author_input": false,
+            "local_copy": "sources/FER.md",
+            "read_from_exact_prior_review_path": "/workspace/scratch/321656ef29d0/review-adaptive-bubble-quantiles/sources/FER.md",
+            "repository": "ACACIA0047/ising-model",
+            "commit": "561dbe52d6dd327cafa08ad3bc5c60cc03de6fd6",
+            "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-fixed-source-current-exhaustion.md",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/561dbe52d6dd327cafa08ad3bc5c60cc03de6fd6/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-fixed-source-current-exhaustion.md",
+            "bytes": 16874,
+            "LF": 139,
+            "sha256": "c578f6ea7ba6eb49937ee5b1c35568532aa22ca370e9cfe1dd2ca9a7d45c4cd8",
+            "git_blob": "785fc45babbcec0e1648d93e2621050436a40b68",
+            "mathematical_use": "Complete FE review and historical external screen/source limits.",
+            "fresh_read_ranges_inclusive_current_SV": [],
+            "complete_exact_file_freshly_read_current_SV": false,
+            "retained_completed_reading": {
+              "task": "Retained own AQ source-reading record, including its earlier LQ/AB reads",
+              "record": "retained/AQR_sources.json",
+              "source_label": "FER",
+              "exact_identity": {
+                "bytes": 16874,
+                "LF": 139,
+                "sha256": "c578f6ea7ba6eb49937ee5b1c35568532aa22ca370e9cfe1dd2ca9a7d45c4cd8",
+                "git_blob": "785fc45babbcec0e1648d93e2621050436a40b68"
+              },
+              "ranges_freshly_read_in_prior_AQ": [],
+              "complete_body_freshly_read_in_prior_AQ": false,
+              "earlier_retained_read": {
+                "task": "Immediately preceding complete independent LQ review",
+                "exact_record": "retained/LQ-review-source-identities.json",
+                "record_source_label": "FER",
+                "ranges_inclusive": [
+                  [
+                    1,
+                    139
+                  ]
+                ],
+                "complete_exact_body_previously_read": true,
+                "scope": "Complete review of FE; critical external theorem scopes are retained rather than promoted to a fresh whole-primary audit.",
+                "qualification": "This is a retained completed reading at the same exact identity, not a new full AQ reread."
+              },
+              "scope": "This is my exact previously completed reading, not the SV author's read history and not a new complete SV reread."
+            },
+            "identity_binding_scope": "Exact retained own AQ source copy rechecked and copied byte-for-byte. No fresh remote retrieval claimed in SV."
+          },
+          {
+            "label": "FM",
+            "direct_SV_author_input": false,
+            "local_copy": "sources/FM.md",
+            "read_from_exact_prior_review_path": "/workspace/scratch/321656ef29d0/review-adaptive-bubble-quantiles/sources/FM.md",
+            "repository": "ACACIA0047/ising-model",
+            "commit": "4bfe526073b4ebd0e62311300de114f03e05a41a",
+            "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/4bfe526073b4ebd0e62311300de114f03e05a41a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md",
+            "bytes": 18060,
+            "LF": 307,
+            "sha256": "616be76c80f1fcdb409dd86d67d75ff69b19a467e8d2bd397c8f0fa03b26e93a",
+            "git_blob": "0737ca3d32e3fbb2078b86e61830b2560bdb92c7",
+            "mathematical_use": "Retained finite positive-cone/Hessian proof ancestry of the SX source/mean estimates; no new independent full-primary audit.",
+            "fresh_read_ranges_inclusive_current_SV": [],
+            "complete_exact_file_freshly_read_current_SV": false,
+            "retained_completed_reading": {
+              "task": "Retained own AQ source-reading record, including its earlier LQ/AB reads",
+              "record": "retained/AQR_sources.json",
+              "source_label": "FM",
+              "exact_identity": {
+                "bytes": 18060,
+                "LF": 307,
+                "sha256": "616be76c80f1fcdb409dd86d67d75ff69b19a467e8d2bd397c8f0fa03b26e93a",
+                "git_blob": "0737ca3d32e3fbb2078b86e61830b2560bdb92c7"
+              },
+              "ranges_freshly_read_in_prior_AQ": [],
+              "complete_body_freshly_read_in_prior_AQ": false,
+              "earlier_retained_read": {
+                "task": "Immediately preceding complete independent LQ review",
+                "exact_record": "retained/LQ-review-source-identities.json",
+                "record_source_label": "FM",
+                "ranges_inclusive": [
+                  [
+                    1,
+                    307
+                  ]
+                ],
+                "complete_exact_body_previously_read": true,
+                "scope": "Complete 1–307 body; finite DSS-to-Hessian and positive-cone fourth-root Minkowski deduction independently reconstructed. Other sections read, not all adopted."
+              },
+              "scope": "This is my exact previously completed reading, not the SV author's read history and not a new complete SV reread.",
+              "combined_actual_read_ranges_inclusive_same_identity": [
+                [
+                  1,
+                  307
+                ]
+              ],
+              "complete_body_read_across_these_recorded_reviews": true
+            },
+            "identity_binding_scope": "Exact retained own AQ source copy rechecked and copied byte-for-byte. No fresh remote retrieval claimed in SV."
+          },
+          {
+            "label": "HP",
+            "direct_SV_author_input": false,
+            "local_copy": "sources/HP.md",
+            "read_from_exact_prior_review_path": "/workspace/scratch/321656ef29d0/review-adaptive-bubble-quantiles/sources/HP.md",
+            "repository": "ACACIA0047/ising-model",
+            "commit": "96a3713d1d218cd7ff91208f6275fdaed3a4d859",
+            "repository_path": "research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/96a3713d1d218cd7ff91208f6275fdaed3a4d859/research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md",
+            "bytes": 23256,
+            "LF": 474,
+            "sha256": "d75ee9d401c23bdbf7189a3642e9bbc9fa2bf7f4db8860dbfbf0a10be8ab94cc",
+            "git_blob": "3c3876178ed92e47961d7ee0aaa6c2ab057ca9da",
+            "mathematical_use": "Required finite signed-ghost hit/prediction and two-observer estimate, plus complete-component clearing/singleton identities, at actual combined lines 1–365 only.",
+            "fresh_read_ranges_inclusive_current_SV": [],
+            "complete_exact_file_freshly_read_current_SV": false,
+            "retained_completed_reading": {
+              "task": "Retained own AQ source-reading record, including its earlier LQ/AB reads",
+              "record": "retained/AQR_sources.json",
+              "source_label": "HP",
+              "exact_identity": {
+                "bytes": 23256,
+                "LF": 474,
+                "sha256": "d75ee9d401c23bdbf7189a3642e9bbc9fa2bf7f4db8860dbfbf0a10be8ab94cc",
+                "git_blob": "3c3876178ed92e47961d7ee0aaa6c2ab057ca9da"
+              },
+              "ranges_freshly_read_in_prior_AQ": [
+                [
+                  76,
+                  239
+                ]
+              ],
+              "complete_body_freshly_read_in_prior_AQ": false,
+              "earlier_retained_read": {
+                "task": "Immediately preceding complete independent LQ review",
+                "exact_record": "retained/LQ-review-source-identities.json",
+                "record_source_label": "HP",
+                "ranges_inclusive": [
+                  [
+                    1,
+                    75
+                  ],
+                  [
+                    240,
+                    365
+                  ]
+                ],
+                "complete_exact_body_previously_read": false,
+                "scope": "Finite raw current setup and complete component clearing/singleton identities. Only lines 1–75 and 240–365 freshly read; no full HP claim."
+              },
+              "scope": "This is my exact previously completed reading, not the SV author's read history and not a new complete SV reread.",
+              "combined_actual_read_ranges_inclusive_same_identity": [
+                [
+                  1,
+                  365
+                ]
+              ],
+              "complete_body_read_across_these_recorded_reviews": false
+            },
+            "identity_binding_scope": "Exact retained own AQ source copy rechecked and copied byte-for-byte. No fresh remote retrieval claimed in SV."
+          },
+          {
+            "label": "MQ",
+            "direct_SV_author_input": false,
+            "local_copy": "sources/MQ.md",
+            "read_from_exact_prior_review_path": "/workspace/scratch/321656ef29d0/review-adaptive-bubble-quantiles/sources/MQ.md",
+            "repository": "ACACIA0047/ising-model",
+            "commit": "5bcc919e1ec963df695324c98217a31b0fcb93d6",
+            "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/mixed-schwartz-odd-moment-comparison.md",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/5bcc919e1ec963df695324c98217a31b0fcb93d6/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/mixed-schwartz-odd-moment-comparison.md",
+            "bytes": 23540,
+            "LF": 259,
+            "sha256": "d639a8e15dfa2e53b32eb2897c47356ae5d7819be010acf5fbf8aba3e34eebb1",
+            "git_blob": "8e5fd69b9242b64db58ab03184c484844b20202c",
+            "mathematical_use": "Retained original mixed-observer/source and full-record construction in the SX/LQ ancestry; no new mixed-source theorem asserted in SV.",
+            "fresh_read_ranges_inclusive_current_SV": [],
+            "complete_exact_file_freshly_read_current_SV": false,
+            "retained_completed_reading": {
+              "task": "Retained own AQ source-reading record, including its earlier LQ/AB reads",
+              "record": "retained/AQR_sources.json",
+              "source_label": "MQ",
+              "exact_identity": {
+                "bytes": 23540,
+                "LF": 259,
+                "sha256": "d639a8e15dfa2e53b32eb2897c47356ae5d7819be010acf5fbf8aba3e34eebb1",
+                "git_blob": "8e5fd69b9242b64db58ab03184c484844b20202c"
+              },
+              "ranges_freshly_read_in_prior_AQ": [],
+              "complete_body_freshly_read_in_prior_AQ": false,
+              "earlier_retained_read": {
+                "task": "Immediately preceding complete independent LQ review",
+                "exact_record": "retained/LQ-review-source-identities.json",
+                "record_source_label": "MQ",
+                "ranges_inclusive": [
+                  [
+                    1,
+                    259
+                  ]
+                ],
+                "complete_exact_body_previously_read": true,
+                "scope": "Complete 1–259 body, read in ranges 1–150 and 151–259. Original source allocation, full observer kernel, finite exploration and countable fixed-R marked law reconstructed. Mixed-source joining floor read but not a new LQ premise.",
+                "qualification": "This is a retained completed reading at the same exact identity, not a new full AQ reread."
+              },
+              "scope": "This is my exact previously completed reading, not the SV author's read history and not a new complete SV reread."
+            },
+            "identity_binding_scope": "Exact retained own AQ source copy rechecked and copied byte-for-byte. No fresh remote retrieval claimed in SV."
+          },
+          {
+            "label": "MQR",
+            "direct_SV_author_input": false,
+            "local_copy": "sources/MQR.md",
+            "read_from_exact_prior_review_path": "/workspace/scratch/321656ef29d0/review-adaptive-bubble-quantiles/sources/MQR.md",
+            "repository": "ACACIA0047/ising-model",
+            "commit": "5bcc919e1ec963df695324c98217a31b0fcb93d6",
+            "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-mixed-schwartz-odd-moment-comparison.md",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/5bcc919e1ec963df695324c98217a31b0fcb93d6/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-mixed-schwartz-odd-moment-comparison.md",
+            "bytes": 26847,
+            "LF": 199,
+            "sha256": "4dfb94092ec6d745e85381b4c0edb9e209cf88887132208b4b36d9fe03bf6759",
+            "git_blob": "6b2131cb508e7c1f4186f01b728aaafc4f71ab8f",
+            "mathematical_use": "Previously fully read independent mixed-observer review, retaining its source and canonical-role qualifications.",
+            "fresh_read_ranges_inclusive_current_SV": [],
+            "complete_exact_file_freshly_read_current_SV": false,
+            "retained_completed_reading": {
+              "task": "Retained own AQ source-reading record, including its earlier LQ/AB reads",
+              "record": "retained/AQR_sources.json",
+              "source_label": "MQR",
+              "exact_identity": {
+                "bytes": 26847,
+                "LF": 199,
+                "sha256": "4dfb94092ec6d745e85381b4c0edb9e209cf88887132208b4b36d9fe03bf6759",
+                "git_blob": "6b2131cb508e7c1f4186f01b728aaafc4f71ab8f"
+              },
+              "ranges_freshly_read_in_prior_AQ": [
+                [
+                  1,
+                  199
+                ]
+              ],
+              "complete_body_freshly_read_in_prior_AQ": true,
+              "earlier_retained_read": null,
+              "scope": "This is my exact previously completed reading, not the SV author's read history and not a new complete SV reread."
+            },
+            "identity_binding_scope": "Exact retained own AQ source copy rechecked and copied byte-for-byte. No fresh remote retrieval claimed in SV."
+          },
+          {
+            "label": "SG",
+            "direct_SV_author_input": false,
+            "local_copy": "sources/SG.md",
+            "read_from_exact_prior_review_path": "/workspace/scratch/321656ef29d0/review-adaptive-bubble-quantiles/sources/SG.md",
+            "repository": "ACACIA0047/ising-model",
+            "commit": "5bcc919e1ec963df695324c98217a31b0fcb93d6",
+            "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-susceptibility-growth-adoption.md",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/5bcc919e1ec963df695324c98217a31b0fcb93d6/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-susceptibility-growth-adoption.md",
+            "bytes": 8468,
+            "LF": 164,
+            "sha256": "1bbadb9814e272441096295fc158815b0e71328d513f84c28a67d9243356c67a",
+            "git_blob": "22771a99697143861cf82558d14db4f56ecc305f",
+            "mathematical_use": "The non-strict chi_R >= c R^(4/3) input, used for the all-real-R vanishing rate; no new complete ancestral-primary reading.",
+            "fresh_read_ranges_inclusive_current_SV": [],
+            "complete_exact_file_freshly_read_current_SV": false,
+            "retained_completed_reading": {
+              "task": "Retained own AQ source-reading record, including its earlier LQ/AB reads",
+              "record": "retained/AQR_sources.json",
+              "source_label": "SG",
+              "exact_identity": {
+                "bytes": 8468,
+                "LF": 164,
+                "sha256": "1bbadb9814e272441096295fc158815b0e71328d513f84c28a67d9243356c67a",
+                "git_blob": "22771a99697143861cf82558d14db4f56ecc305f"
+              },
+              "ranges_freshly_read_in_prior_AQ": [],
+              "complete_body_freshly_read_in_prior_AQ": false,
+              "earlier_retained_read": {
+                "task": "Immediately preceding complete independent LQ review",
+                "exact_record": "retained/LQ-review-source-identities.json",
+                "record_source_label": "SG",
+                "ranges_inclusive": [
+                  [
+                    1,
+                    164
+                  ]
+                ],
+                "complete_exact_body_previously_read": true,
+                "scope": "Complete 1–164 adoption report read and its non-strict susceptibility algebra reconstructed. Only chi_R >= c R^(4/3) is used. This is not a fresh full reading of the two older original-unit notes or all external primary proofs cited by SG.",
+                "qualification": "This is a retained completed reading at the same exact identity, not a new full AQ reread."
+              },
+              "scope": "This is my exact previously completed reading, not the SV author's read history and not a new complete SV reread."
+            },
+            "identity_binding_scope": "Exact retained own AQ source copy rechecked and copied byte-for-byte. No fresh remote retrieval claimed in SV."
+          },
+          {
+            "label": "VC",
+            "direct_SV_author_input": false,
+            "local_copy": "sources/VC.md",
+            "read_from_exact_prior_review_path": "/workspace/scratch/321656ef29d0/review-adaptive-bubble-quantiles/sources/VC.md",
+            "repository": "ACACIA0047/ising-model",
+            "commit": "8126ab8ba2bc6bdfc4ea094c29a7c3038ff025cb",
+            "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/predictable-vacuum-seed-cost.md",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/8126ab8ba2bc6bdfc4ea094c29a7c3038ff025cb/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/predictable-vacuum-seed-cost.md",
+            "bytes": 21238,
+            "LF": 240,
+            "sha256": "b25e9d59f8174442aa67a749ce837d54cc6cef7ea163aa6e17e8aea8a58e75cd",
+            "git_blob": "efe7657d54822b4c6b62abf35a541e13fc6df355",
+            "mathematical_use": "Fresh true remainder after first discovery, single-component quadratic estimate, entrywise spectral comparison and actual seed exploration.",
+            "fresh_read_ranges_inclusive_current_SV": [],
+            "complete_exact_file_freshly_read_current_SV": false,
+            "retained_completed_reading": {
+              "task": "Retained own AQ source-reading record, including its earlier LQ/AB reads",
+              "record": "retained/AQR_sources.json",
+              "source_label": "VC",
+              "exact_identity": {
+                "bytes": 21238,
+                "LF": 240,
+                "sha256": "b25e9d59f8174442aa67a749ce837d54cc6cef7ea163aa6e17e8aea8a58e75cd",
+                "git_blob": "efe7657d54822b4c6b62abf35a541e13fc6df355"
+              },
+              "ranges_freshly_read_in_prior_AQ": [
+                [
+                  1,
+                  240
+                ]
+              ],
+              "complete_body_freshly_read_in_prior_AQ": true,
+              "earlier_retained_read": null,
+              "scope": "This is my exact previously completed reading, not the SV author's read history and not a new complete SV reread."
+            },
+            "identity_binding_scope": "Exact retained own AQ source copy rechecked and copied byte-for-byte. No fresh remote retrieval claimed in SV."
+          },
+          {
+            "label": "VCR",
+            "direct_SV_author_input": false,
+            "local_copy": "sources/VCR.md",
+            "read_from_exact_prior_review_path": "/workspace/scratch/321656ef29d0/review-adaptive-bubble-quantiles/sources/VCR.md",
+            "repository": "ACACIA0047/ising-model",
+            "commit": "8126ab8ba2bc6bdfc4ea094c29a7c3038ff025cb",
+            "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-predictable-vacuum-seed-cost.md",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/8126ab8ba2bc6bdfc4ea094c29a7c3038ff025cb/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-predictable-vacuum-seed-cost.md",
+            "bytes": 25851,
+            "LF": 179,
+            "sha256": "18cf91e387dd14f593c781b3dfa81ff9dd4894e7f1f0774243a25f4146540f6e",
+            "git_blob": "90c7bac61e4d8ffa186d6ceb02553ac05f23c8f3",
+            "mathematical_use": "Previously fully read independent VC review, retained rather than used as a substitute for the SV same-component reconstruction.",
+            "fresh_read_ranges_inclusive_current_SV": [],
+            "complete_exact_file_freshly_read_current_SV": false,
+            "retained_completed_reading": {
+              "task": "Retained own AQ source-reading record, including its earlier LQ/AB reads",
+              "record": "retained/AQR_sources.json",
+              "source_label": "VCR",
+              "exact_identity": {
+                "bytes": 25851,
+                "LF": 179,
+                "sha256": "18cf91e387dd14f593c781b3dfa81ff9dd4894e7f1f0774243a25f4146540f6e",
+                "git_blob": "90c7bac61e4d8ffa186d6ceb02553ac05f23c8f3"
+              },
+              "ranges_freshly_read_in_prior_AQ": [
+                [
+                  1,
+                  179
+                ]
+              ],
+              "complete_body_freshly_read_in_prior_AQ": true,
+              "earlier_retained_read": null,
+              "scope": "This is my exact previously completed reading, not the SV author's read history and not a new complete SV reread."
+            },
+            "identity_binding_scope": "Exact retained own AQ source copy rechecked and copied byte-for-byte. No fresh remote retrieval claimed in SV."
+          },
+          {
+            "label": "WX",
+            "direct_SV_author_input": false,
+            "local_copy": "sources/WX.md",
+            "read_from_exact_prior_review_path": "/workspace/scratch/321656ef29d0/review-adaptive-bubble-quantiles/sources/WX.md",
+            "repository": "ACACIA0047/ising-model",
+            "commit": "994eb50d57209c2b8093683e36805397c82ae1a6",
+            "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/self-source-weighted-odd-exploration.md",
+            "url": "https://github.com/ACACIA0047/ising-model/blob/994eb50d57209c2b8093683e36805397c82ae1a6/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/self-source-weighted-odd-exploration.md",
+            "bytes": 27236,
+            "LF": 323,
+            "sha256": "cbf77fe9b5b1392e13342a50b785a726e5b3918e23a41dbe5aa2d7d2982f46b2",
+            "git_blob": "b3b0120663fcc0d70052790356d7f9bb1b4e3ac7",
+            "mathematical_use": "Retained full source/exploration proof ancestry; critical before-joining bounds keep their earlier external-input depth.",
+            "fresh_read_ranges_inclusive_current_SV": [],
+            "complete_exact_file_freshly_read_current_SV": false,
+            "retained_completed_reading": {
+              "task": "Retained own AQ source-reading record, including its earlier LQ/AB reads",
+              "record": "retained/AQR_sources.json",
+              "source_label": "WX",
+              "exact_identity": {
+                "bytes": 27236,
+                "LF": 323,
+                "sha256": "cbf77fe9b5b1392e13342a50b785a726e5b3918e23a41dbe5aa2d7d2982f46b2",
+                "git_blob": "b3b0120663fcc0d70052790356d7f9bb1b4e3ac7"
+              },
+              "ranges_freshly_read_in_prior_AQ": [],
+              "complete_body_freshly_read_in_prior_AQ": false,
+              "earlier_retained_read": {
+                "task": "Immediately preceding complete independent LQ review",
+                "exact_record": "retained/LQ-review-source-identities.json",
+                "record_source_label": "WX",
+                "ranges_inclusive": [
+                  [
+                    1,
+                    323
+                  ]
+                ],
+                "complete_exact_body_previously_read": true,
+                "scope": "Complete 1–323 body freshly read here, including original/auxiliary coloring count, before-E4 even-edge bound, complete nonbacktracking resolvent and single-root supermartingale. Earlier AB fresh scope was only 1–95 and 210–323; that older scope is not inflated."
+              },
+              "scope": "This is my exact previously completed reading, not the SV author's read history and not a new complete SV reread.",
+              "combined_actual_read_ranges_inclusive_same_identity": [
+                [
+                  1,
+                  323
+                ]
+              ],
+              "complete_body_read_across_these_recorded_reviews": true
+            },
+            "identity_binding_scope": "Exact retained own AQ source copy rechecked and copied byte-for-byte. No fresh remote retrieval claimed in SV."
+          }
+        ],
+        "retained_prior_review_artifacts": [
+          {
+            "local_copy": "retained/AQR.md",
+            "bytes": 36161,
+            "LF": 303,
+            "sha256": "383a7b9c216c64eca5f424d175d20ad299e0da7f559310c6fce413ddcbc90d51",
+            "git_blob": "afa276ada7a4b6fc803f38858f8c4c5698ca92f3",
+            "original_frozen_reviewer_artifact": "/workspace/scratch/321656ef29d0/review-adaptive-bubble-quantiles/review-adaptive-bubble-quantiles-and-local-total-parity.md",
+            "verification": "Exact copied prior frozen artifact; all byte identities recomputed.",
+            "reading_scope": "Retains my completed AQ/LQ proof and source-reading history. It is not a new full reading of all prior manuscripts or a new independent reviewer."
+          },
+          {
+            "local_copy": "retained/AQR_sources.json",
+            "bytes": 54671,
+            "LF": 927,
+            "sha256": "babfde7a2b8f2502148b73aaf1615ce3d907c1d6269e3ff9aabc3575b5538602",
+            "git_blob": "bf1177fa947010e7d3e7316835db9027b864f71e",
+            "original_frozen_reviewer_artifact": "/workspace/scratch/321656ef29d0/review-adaptive-bubble-quantiles/source-identities.json",
+            "verification": "Exact copied prior frozen artifact; all byte identities recomputed.",
+            "reading_scope": "Retains my completed AQ/LQ proof and source-reading history. It is not a new full reading of all prior manuscripts or a new independent reviewer."
+          },
+          {
+            "local_copy": "retained/AQR_freeze.json",
+            "bytes": 13031,
+            "LF": 356,
+            "sha256": "9e23d707605c5eaa4e5c5dcdf5ab6a7aed0c221cd8afd0b25c00736e8e8b687c",
+            "git_blob": "a88be3bc0d4424d506e453aca99ff2346fc4eb24",
+            "original_frozen_reviewer_artifact": "/workspace/scratch/321656ef29d0/review-adaptive-bubble-quantiles/frozen.json",
+            "verification": "Exact copied prior frozen artifact; all byte identities recomputed.",
+            "reading_scope": "Retains my completed AQ/LQ proof and source-reading history. It is not a new full reading of all prior manuscripts or a new independent reviewer."
+          },
+          {
+            "local_copy": "retained/AQR_adoption_bindings.json",
+            "bytes": 8611,
+            "LF": 155,
+            "sha256": "2d62ddac8903a2835d841c2f3e09998fd27564e754b5b321b272976958988c75",
+            "git_blob": "71af2cad2d5242d69cbfb620c3480df711f18c8e",
+            "original_frozen_reviewer_artifact": "/workspace/scratch/321656ef29d0/review-adaptive-bubble-quantiles/adoption-bindings.json",
+            "verification": "Exact copied prior frozen artifact; all byte identities recomputed.",
+            "reading_scope": "Retains my completed AQ/LQ proof and source-reading history. It is not a new full reading of all prior manuscripts or a new independent reviewer."
+          },
+          {
+            "local_copy": "retained/LQ_primary_scope.json",
+            "bytes": 3644,
+            "LF": 71,
+            "sha256": "828e581de3ab39a04cc6330b4580e5438726a07f1617d4ee380cc17fb6ffb25b",
+            "git_blob": "17730102aa6d48c57d17f2a3c1774ad7ebd2b6e9",
+            "original_frozen_reviewer_artifact": "/workspace/scratch/321656ef29d0/review-adaptive-bubble-quantiles/retained/LQ-primary-reading-scope.json",
+            "verification": "Exact copied prior frozen artifact; all byte identities recomputed.",
+            "reading_scope": "Retains my completed AQ/LQ proof and source-reading history. It is not a new full reading of all prior manuscripts or a new independent reviewer."
+          },
+          {
+            "local_copy": "retained/LQ_review.md",
+            "bytes": 36508,
+            "LF": 357,
+            "sha256": "fba9031bc70b22ab99313327b7752165c237e1c036d55a5c8bc95948358b1851",
+            "git_blob": "6fac0d32c624fe02415d0d5ab15446680752a635",
+            "original_frozen_reviewer_artifact": "/workspace/scratch/321656ef29d0/review-adaptive-bubble-quantiles/retained/LQ-independent-review.md",
+            "verification": "Exact copied prior frozen artifact; all byte identities recomputed.",
+            "reading_scope": "Retains my completed AQ/LQ proof and source-reading history. It is not a new full reading of all prior manuscripts or a new independent reviewer."
+          },
+          {
+            "local_copy": "retained/LQ_review_sources.json",
+            "bytes": 43417,
+            "LF": 692,
+            "sha256": "2e9431dc4139ba3cb2ac00d260facb1071522f5c43b4928c0fadcea36755eda9",
+            "git_blob": "5bc89dbfcfe55f771a67f30b061f9f5b771e4e2d",
+            "original_frozen_reviewer_artifact": "/workspace/scratch/321656ef29d0/review-adaptive-bubble-quantiles/retained/LQ-review-source-identities.json",
+            "verification": "Exact copied prior frozen artifact; all byte identities recomputed.",
+            "reading_scope": "Retains my completed AQ/LQ proof and source-reading history. It is not a new full reading of all prior manuscripts or a new independent reviewer."
+          },
+          {
+            "local_copy": "retained/LQ_review_freeze.json",
+            "bytes": 9561,
+            "LF": 268,
+            "sha256": "8d532b9de844e4aae8ee747990c2b3a28cfb8e18ff0b0b41b520a7559df92625",
+            "git_blob": "955478c9c6692aa47993ccabb92b4b4bc59539e7",
+            "original_frozen_reviewer_artifact": "/workspace/scratch/321656ef29d0/review-adaptive-bubble-quantiles/retained/LQ-review-frozen.json",
+            "verification": "Exact copied prior frozen artifact; all byte identities recomputed.",
+            "reading_scope": "Retains my completed AQ/LQ proof and source-reading history. It is not a new full reading of all prior manuscripts or a new independent reviewer."
+          }
+        ],
+        "current_connector_captures": [
+          {
+            "local_copy": "smv-connector-capture.json",
+            "bytes": 58756,
+            "LF": 30,
+            "sha256": "1ba6ac902d8c73fdcbf79845408172ec925ba3af5ebcd18ef3d5f89a35ffb9d8",
+            "git_blob": "6d2e657508ac6956bf602d0dbafdde60f8094b1f",
+            "capture_semantics": "Exact decoded GitHub connector responses; not raw HTTP bytes.",
+            "retrieved_at_utc": "2026-10-08 07:54:46 UTC",
+            "documents": [
+              {
+                "label": "SMV",
+                "local_copy": "sources/SMV.md",
+                "commit": "f84da68abc7e784f7b24aad4db26a18a21d08ab6",
+                "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/seed-mean-variance-and-cloud-covariance.md",
+                "url": "https://github.com/ACACIA0047/ising-model/blob/f84da68abc7e784f7b24aad4db26a18a21d08ab6/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/seed-mean-variance-and-cloud-covariance.md",
+                "bytes": 26507,
+                "LF": 320,
+                "sha256": "af832b39fdc728d14af72ea154b7355084e924f6aa9278265feaf2077ccf50d3",
+                "git_blob": "9d80a942209825a94d220fdd08b539d8ab62752d",
+                "complete_decoded_body_and_provided_git_blob_check": "PASS"
+              },
+              {
+                "label": "SMVR",
+                "local_copy": "sources/SMVR.md",
+                "commit": "f84da68abc7e784f7b24aad4db26a18a21d08ab6",
+                "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-seed-mean-variance-and-cloud-covariance.md",
+                "url": "https://github.com/ACACIA0047/ising-model/blob/f84da68abc7e784f7b24aad4db26a18a21d08ab6/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-seed-mean-variance-and-cloud-covariance.md",
+                "bytes": 29832,
+                "LF": 148,
+                "sha256": "b58c9a2bf3d9d41d7f85af7597cf74a7b0a984b4c79cd6631f783ddffa5fef80",
+                "git_blob": "6b3998f554ae6679033f3b202e07be4a2d737801",
+                "complete_decoded_body_and_provided_git_blob_check": "PASS"
+              }
+            ],
+            "scope": "Read-only fresh individual file fetches. No tree/commit/ref write or whole-tree/main-ref audit."
+          },
+          {
+            "local_copy": "aq-adoption-connector-capture.json",
+            "bytes": 64498,
+            "LF": 30,
+            "sha256": "bbdb65176c0c2471dde86d310418c4fd56d3be1bd3da1a33c9430f480051587c",
+            "git_blob": "6526682df06ee66caa6b34af74d4fb8b0ae9f452",
+            "capture_semantics": "Exact decoded GitHub connector responses; not raw HTTP bytes.",
+            "retrieved_at_utc": "2026-10-08 08:01:38 UTC",
+            "documents": [
+              {
+                "label": "AQ",
+                "local_copy": "adoption/AQ.md",
+                "commit": "93994021add6ea450d79efb8bfeec0472d722618",
+                "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/adaptive-bubble-quantiles-and-local-total-parity.md",
+                "url": "https://github.com/ACACIA0047/ising-model/blob/93994021add6ea450d79efb8bfeec0472d722618/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/adaptive-bubble-quantiles-and-local-total-parity.md",
+                "bytes": 24063,
+                "LF": 235,
+                "sha256": "2a831961e21d78a60d7145313b41c90cf14284ca371c5574cd68d7391c67c603",
+                "git_blob": "60132ef4354a7453d6f62e27ce63f871c7e51ea9",
+                "complete_decoded_body_and_provided_git_blob_check": "PASS"
+              },
+              {
+                "label": "AQR",
+                "local_copy": "adoption/AQR.md",
+                "commit": "93994021add6ea450d79efb8bfeec0472d722618",
+                "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-adaptive-bubble-quantiles-and-local-total-parity.md",
+                "url": "https://github.com/ACACIA0047/ising-model/blob/93994021add6ea450d79efb8bfeec0472d722618/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-adaptive-bubble-quantiles-and-local-total-parity.md",
+                "bytes": 36567,
+                "LF": 305,
+                "sha256": "178db9d10ed97fa9c8c994110e7e3347324fcc55036ebf4955e95cfab6ab17bc",
+                "git_blob": "1ac60eb18bd32caa2583a4f3a5144579eda5fe7a",
+                "complete_decoded_body_and_provided_git_blob_check": "PASS"
+              }
+            ],
+            "scope": "Read-only fresh individual file fetches. No tree/commit/ref write or whole-tree/main-ref audit."
+          }
+        ],
+        "later_AQ_adoption_binding": {
+          "local_copy": "adoption-bindings.json",
+          "bytes": 3769,
+          "LF": 82,
+          "sha256": "8a34dcf7129d38bb7c922cace568683cb4bdc04e2051d86422bc2bfab8f88e02",
+          "git_blob": "a24a46bd470c0f71f0c4244a199538128bc3cacb"
+        },
+        "reading_scope_record": {
+          "local_copy": "source-reading-scope.json",
+          "bytes": 34840,
+          "LF": 858,
+          "sha256": "9878db20c3e3cf6c0e980f5a9cee9b8882f6e436c4dbe8784bafded10cf15f45",
+          "git_blob": "4958e970558bf10cfe5c6df5193dd2fa932bcda3"
+        },
+        "primary_scope": {
+          "retained_record": {
+            "local_copy": "retained/LQ_primary_scope.json",
+            "bytes": 3644,
+            "LF": 71,
+            "sha256": "828e581de3ab39a04cc6330b4580e5438726a07f1617d4ee380cc17fb6ffb25b",
+            "git_blob": "17730102aa6d48c57d17f2a3c1774ad7ebd2b6e9"
+          },
+          "new_external_primary_search_in_SV": false,
+          "DSS": "Retained prior actual finite proof reading: rendered lines 35–81 and 115–267 of the specified v3 HTML, including Theorem 1.1/Lemma 2.1 and first Corollary 1.3 proof. Not the whole paper.",
+          "DLQ": "Retained prior actual source-addition reading: official-author PDF rendered lines 1090–1266, including the required lemma statement and complete proof. Not the complete 53-page paper.",
+          "raw_primary_byte_identities": null,
+          "limitation": "The scope-record hash does not certify raw HTML/PDF bytes, which were not obtained. Critical screen/local current convergence, infrared/GKS and susceptibility inputs retain the documented historical theorem depth.",
+          "HP": "Combined actual exact-source reading is 1–365 of 474 LF from LQ/AQ; no new full HP audit.",
+          "maps_and_drivers": "SMVR's reported raw/canonical map was read as a report but not independently obtained/replayed here. HM/BA calibration and drivers are not SV inputs. No new numerical test."
+        },
+        "scope_boundary": [
+          "Only optional-seed fluctuation of an already residual-current-averaged conditional mean is proved O(chi^(3/2)).",
+          "The initial conditional graph has edge holes; later first-discovery complements remove vertices relative to that graph.",
+          "All fixed-R source, complete-record, conditional quotient and bounded-square limits precede R tending to infinity.",
+          "The original physical tuple and complete total-current marginal are retained; auxiliary variables do not identify original individual-current colors.",
+          "The LQ positive window and vanishing seed difference use different stated inputs; no open mass-square budget is assumed.",
+          "Alpha-only mean-square and positive residual-covariance budgets, full adaptive/negative-part budgets, collision amplitude and native/hard recovery remain open.",
+          "Later peer batch46 and NS/QT are not used; the original non-Gaussian conformal scaling-limit problem is not solved."
+        ],
+        "preservation": "Only this new review-optional-seed-variance directory was written. All SV author objects, previous freezes, peer files and repository content remain unchanged. No publication, Forum action or author freeze-script execution."
+      }
+    },
+    "review-optional-seed-variance/frozen.json": {
+      "bytes": 14129,
+      "LF": 399,
+      "sha256": "314b6b050ba701c3f21d9abde8892f2a52651d55fa112c0070eeadc3f86f25da",
+      "git_blob": "67492ad95ca014eb812f38d055f6e1c8082c39d9",
+      "record": {
+        "unit": "Ising 3.3.3",
+        "reviewer": "review_native_initial_cost",
+        "version": "Complete-independent-SV-review-v1",
+        "frozen_at_utc": "2026-10-08T08:09:17.852552+00:00",
+        "status": "PASS for complete frozen SV1–SV21 and all stated degeneracy, conditional-law, source and ordered-limit qualifications; no mandatory mathematical change.",
+        "artifact_count": 48,
+        "artifacts": [
+          {
+            "path": "adoption/AQ.md",
+            "bytes": 24063,
+            "LF": 235,
+            "sha256": "2a831961e21d78a60d7145313b41c90cf14284ca371c5574cd68d7391c67c603",
+            "git_blob": "60132ef4354a7453d6f62e27ce63f871c7e51ea9"
+          },
+          {
+            "path": "adoption/AQR.md",
+            "bytes": 36567,
+            "LF": 305,
+            "sha256": "178db9d10ed97fa9c8c994110e7e3347324fcc55036ebf4955e95cfab6ab17bc",
+            "git_blob": "1ac60eb18bd32caa2583a4f3a5144579eda5fe7a"
+          },
+          {
+            "path": "adoption-bindings.json",
+            "bytes": 3769,
+            "LF": 82,
+            "sha256": "8a34dcf7129d38bb7c922cace568683cb4bdc04e2051d86422bc2bfab8f88e02",
+            "git_blob": "a24a46bd470c0f71f0c4244a199538128bc3cacb"
+          },
+          {
+            "path": "aq-adoption-binding-check.json",
+            "bytes": 1740,
+            "LF": 42,
+            "sha256": "51d3a0420414f93cc7bd06e531f135aa4de1ac01886efa6b74c5f1b63cbc2803",
+            "git_blob": "eec6a001865b16c685a61ce28c2a16846bf6e099"
+          },
+          {
+            "path": "aq-adoption-connector-capture.json",
+            "bytes": 64498,
+            "LF": 30,
+            "sha256": "bbdb65176c0c2471dde86d310418c4fd56d3be1bd3da1a33c9430f480051587c",
+            "git_blob": "6526682df06ee66caa6b34af74d4fb8b0ae9f452"
+          },
+          {
+            "path": "author-v1/frozen.json",
+            "bytes": 1187,
+            "LF": 48,
+            "sha256": "e6b5fe6f072bade63a5a0f4e871cc61f383fe41469533be58946b5c3d1425308",
+            "git_blob": "8acd81425677c345d9f45f07e804f4b53909ecc8"
+          },
+          {
+            "path": "author-v1/optional-seed-variance-collapse.md",
+            "bytes": 15124,
+            "LF": 229,
+            "sha256": "d8a545e13343e23526ee50b77a3f37fbe59146fe84e6269dd1df9f46488e5f80",
+            "git_blob": "5c897c3a0e94042ee852bf6c15babe5f174a96bb"
+          },
+          {
+            "path": "author-v1/source-identities.json",
+            "bytes": 13658,
+            "LF": 190,
+            "sha256": "500ebf81e101dcf17f3ea30c004461c53b68d1a30031c0b1127dca09427cc677",
+            "git_blob": "232c72c9dac00b1924f7668ede72a85e1799b210"
+          },
+          {
+            "path": "build_review_ledger.py",
+            "bytes": 23671,
+            "LF": 351,
+            "sha256": "45f38e1bfb4b6ff2a83248dd92f334e9125c5ee319bf9ec00750abbfe8d3d6e9",
+            "git_blob": "ac08a605ba513aecb4f59da16ddb75dfcec039b6"
+          },
+          {
+            "path": "retained/AQR.md",
+            "bytes": 36161,
+            "LF": 303,
+            "sha256": "383a7b9c216c64eca5f424d175d20ad299e0da7f559310c6fce413ddcbc90d51",
+            "git_blob": "afa276ada7a4b6fc803f38858f8c4c5698ca92f3"
+          },
+          {
+            "path": "retained/AQR_adoption_bindings.json",
+            "bytes": 8611,
+            "LF": 155,
+            "sha256": "2d62ddac8903a2835d841c2f3e09998fd27564e754b5b321b272976958988c75",
+            "git_blob": "71af2cad2d5242d69cbfb620c3480df711f18c8e"
+          },
+          {
+            "path": "retained/AQR_freeze.json",
+            "bytes": 13031,
+            "LF": 356,
+            "sha256": "9e23d707605c5eaa4e5c5dcdf5ab6a7aed0c221cd8afd0b25c00736e8e8b687c",
+            "git_blob": "a88be3bc0d4424d506e453aca99ff2346fc4eb24"
+          },
+          {
+            "path": "retained/AQR_sources.json",
+            "bytes": 54671,
+            "LF": 927,
+            "sha256": "babfde7a2b8f2502148b73aaf1615ce3d907c1d6269e3ff9aabc3575b5538602",
+            "git_blob": "bf1177fa947010e7d3e7316835db9027b864f71e"
+          },
+          {
+            "path": "retained/LQ_primary_scope.json",
+            "bytes": 3644,
+            "LF": 71,
+            "sha256": "828e581de3ab39a04cc6330b4580e5438726a07f1617d4ee380cc17fb6ffb25b",
+            "git_blob": "17730102aa6d48c57d17f2a3c1774ad7ebd2b6e9"
+          },
+          {
+            "path": "retained/LQ_review.md",
+            "bytes": 36508,
+            "LF": 357,
+            "sha256": "fba9031bc70b22ab99313327b7752165c237e1c036d55a5c8bc95948358b1851",
+            "git_blob": "6fac0d32c624fe02415d0d5ab15446680752a635"
+          },
+          {
+            "path": "retained/LQ_review_freeze.json",
+            "bytes": 9561,
+            "LF": 268,
+            "sha256": "8d532b9de844e4aae8ee747990c2b3a28cfb8e18ff0b0b41b520a7559df92625",
+            "git_blob": "955478c9c6692aa47993ccabb92b4b4bc59539e7"
+          },
+          {
+            "path": "retained/LQ_review_sources.json",
+            "bytes": 43417,
+            "LF": 692,
+            "sha256": "2e9431dc4139ba3cb2ac00d260facb1071522f5c43b4928c0fadcea36755eda9",
+            "git_blob": "5bc89dbfcfe55f771a67f30b061f9f5b771e4e2d"
+          },
+          {
+            "path": "review-optional-seed-variance-collapse.md",
+            "bytes": 35330,
+            "LF": 358,
+            "sha256": "b4dad9ea666e94ac38b69ecb0ca8c9445f4400904d4a68b8611e640a27c6f2a4",
+            "git_blob": "a9932daf0f7dacd8d7cc91da0339d532800e8671"
+          },
+          {
+            "path": "smv-connector-capture.json",
+            "bytes": 58756,
+            "LF": 30,
+            "sha256": "1ba6ac902d8c73fdcbf79845408172ec925ba3af5ebcd18ef3d5f89a35ffb9d8",
+            "git_blob": "6d2e657508ac6956bf602d0dbafdde60f8094b1f"
+          },
+          {
+            "path": "source-identities.json",
+            "bytes": 80990,
+            "LF": 1441,
+            "sha256": "5c808a7d8f53dfa520034c70f43325fd10fef0f257d38ea47fa5d49075dc1eff",
+            "git_blob": "7e0b183cf5f7d37b18e4276652ea4ca7da5f41dd"
+          },
+          {
+            "path": "source-reading-scope.json",
+            "bytes": 34840,
+            "LF": 858,
+            "sha256": "9878db20c3e3cf6c0e980f5a9cee9b8882f6e436c4dbe8784bafded10cf15f45",
+            "git_blob": "4958e970558bf10cfe5c6df5193dd2fa932bcda3"
+          },
+          {
+            "path": "sources/AB.md",
+            "bytes": 17631,
+            "LF": 190,
+            "sha256": "1e57a72ad99881038973ee954a50da68e2a96ab222b8816bdd2a150bcf1730a0",
+            "git_blob": "5064a1698a4e3740263a8551af4636c53aad7275"
+          },
+          {
+            "path": "sources/ABR.md",
+            "bytes": 32930,
+            "LF": 259,
+            "sha256": "3fe18e20640b76dea97924ccb6c9b3e311935c9da854e5f784b669d8d0e0b555",
+            "git_blob": "2d43a968e3b31010a353da0f660b8d7b458863e6"
+          },
+          {
+            "path": "sources/AQ.md",
+            "bytes": 23668,
+            "LF": 233,
+            "sha256": "67012dbec18b58db497806be2b6b72c34778fe9adb03418c6695109207fe7b0e",
+            "git_blob": "d569d931c9eda694c9b552eca4836286d9e47d72"
+          },
+          {
+            "path": "sources/AQ_freeze.json",
+            "bytes": 1363,
+            "LF": 50,
+            "sha256": "ac4afa62446f1daba31a113e8bea6af5e23e7b0479d3a7cf17fd396107afe291",
+            "git_blob": "edde3b73e7a86f9b988c8a83ca6e2ebbd91cb55c"
+          },
+          {
+            "path": "sources/AQ_sources.json",
+            "bytes": 32833,
+            "LF": 341,
+            "sha256": "5c6256a47e092dd67e1b4346b27ee8f4776c2f10e02e43853f0229dcae4b653e",
+            "git_blob": "a266e5475751bc7969963eda16e42a439a722699"
+          },
+          {
+            "path": "sources/CK.md",
+            "bytes": 35663,
+            "LF": 352,
+            "sha256": "538d3954b3cbd1b86ce9d07b15f8549acf1174bd10e3c66ae0fd10e8f0f71cd7",
+            "git_blob": "e9be3d9d07824de95d8215ad5f3bcfaa3e8f75c6"
+          },
+          {
+            "path": "sources/CKR.md",
+            "bytes": 32920,
+            "LF": 158,
+            "sha256": "680093e198b81f743112eed36ba7309bcd37fb802c05082bbadb2e7b1e5420fb",
+            "git_blob": "4529aba59292d3c041e87e1a4a995e8bec8118d3"
+          },
+          {
+            "path": "sources/DS.md",
+            "bytes": 16882,
+            "LF": 224,
+            "sha256": "b6c5cf10a7515a1ff9e4123d78072e1807ff7f881ecddd81510896fd65acd9d9",
+            "git_blob": "03b4ffb22d40dee49adbe1887dd4b42f6bd1462d"
+          },
+          {
+            "path": "sources/DSR.md",
+            "bytes": 22448,
+            "LF": 121,
+            "sha256": "71fae82ac2b0eda2cb5bf98b192e73c2262f50df4309acd46a888b3083272127",
+            "git_blob": "a4d1619520fedcfb0cf7a5f1462a714f42212575"
+          },
+          {
+            "path": "sources/FE.md",
+            "bytes": 17033,
+            "LF": 215,
+            "sha256": "58dd809a96a399b0f42c1581ae5a33bbbb29ddf428dbc32ada47bc0e35c550c3",
+            "git_blob": "ad7106aa37f4f4c93936551281544bfd02c55d45"
+          },
+          {
+            "path": "sources/FER.md",
+            "bytes": 16874,
+            "LF": 139,
+            "sha256": "c578f6ea7ba6eb49937ee5b1c35568532aa22ca370e9cfe1dd2ca9a7d45c4cd8",
+            "git_blob": "785fc45babbcec0e1648d93e2621050436a40b68"
+          },
+          {
+            "path": "sources/FM.md",
+            "bytes": 18060,
+            "LF": 307,
+            "sha256": "616be76c80f1fcdb409dd86d67d75ff69b19a467e8d2bd397c8f0fa03b26e93a",
+            "git_blob": "0737ca3d32e3fbb2078b86e61830b2560bdb92c7"
+          },
+          {
+            "path": "sources/HP.md",
+            "bytes": 23256,
+            "LF": 474,
+            "sha256": "d75ee9d401c23bdbf7189a3642e9bbc9fa2bf7f4db8860dbfbf0a10be8ab94cc",
+            "git_blob": "3c3876178ed92e47961d7ee0aaa6c2ab057ca9da"
+          },
+          {
+            "path": "sources/LQ.md",
+            "bytes": 19739,
+            "LF": 267,
+            "sha256": "c4d0c3a670f17bfffa4f6e2510fb8722faae00c046cfd7a0300cea42836eda17",
+            "git_blob": "90b84607033aa38d92a7aed10fe3130232645c5f"
+          },
+          {
+            "path": "sources/LQR.md",
+            "bytes": 36900,
+            "LF": 359,
+            "sha256": "43c2d3b22161a1675a043ecd0bab198b9192c3342672f6103ade6542a7bf1967",
+            "git_blob": "be7baf8942a0b6113d9387d9d46cff6cb630d3c7"
+          },
+          {
+            "path": "sources/MQ.md",
+            "bytes": 23540,
+            "LF": 259,
+            "sha256": "d639a8e15dfa2e53b32eb2897c47356ae5d7819be010acf5fbf8aba3e34eebb1",
+            "git_blob": "8e5fd69b9242b64db58ab03184c484844b20202c"
+          },
+          {
+            "path": "sources/MQR.md",
+            "bytes": 26847,
+            "LF": 199,
+            "sha256": "4dfb94092ec6d745e85381b4c0edb9e209cf88887132208b4b36d9fe03bf6759",
+            "git_blob": "6b2131cb508e7c1f4186f01b728aaafc4f71ab8f"
+          },
+          {
+            "path": "sources/MS.md",
+            "bytes": 13754,
+            "LF": 314,
+            "sha256": "8dfb8091e30cbc05bdde1a392386517c14d1dee7418305b2feeb40c2d5ba1414",
+            "git_blob": "7561d5417e1bf8fe1140139ada40ab6290694c3d"
+          },
+          {
+            "path": "sources/OC.md",
+            "bytes": 12855,
+            "LF": 382,
+            "sha256": "7c41d07541d86e864e59c92872ba75f2538e3f90132b910a8f10ebecf20f87d9",
+            "git_blob": "c63824888ac55f4063728e43da1e10a592d3295f"
+          },
+          {
+            "path": "sources/SG.md",
+            "bytes": 8468,
+            "LF": 164,
+            "sha256": "1bbadb9814e272441096295fc158815b0e71328d513f84c28a67d9243356c67a",
+            "git_blob": "22771a99697143861cf82558d14db4f56ecc305f"
+          },
+          {
+            "path": "sources/SMV.md",
+            "bytes": 26507,
+            "LF": 320,
+            "sha256": "af832b39fdc728d14af72ea154b7355084e924f6aa9278265feaf2077ccf50d3",
+            "git_blob": "9d80a942209825a94d220fdd08b539d8ab62752d"
+          },
+          {
+            "path": "sources/SMVR.md",
+            "bytes": 29832,
+            "LF": 148,
+            "sha256": "b58c9a2bf3d9d41d7f85af7597cf74a7b0a984b4c79cd6631f783ddffa5fef80",
+            "git_blob": "6b3998f554ae6679033f3b202e07be4a2d737801"
+          },
+          {
+            "path": "sources/SX.md",
+            "bytes": 23559,
+            "LF": 295,
+            "sha256": "f6e73ec51864c476da38e4ecebfd0e9b6f6e7d1153d4b43567c47463be198cff",
+            "git_blob": "037aa29e1b389c023648ee979052c218202579df"
+          },
+          {
+            "path": "sources/SXR.md",
+            "bytes": 29917,
+            "LF": 250,
+            "sha256": "130e8969d2170e342987f23561b12f861d7eacdab696fad41f4014f1f8dec7f0",
+            "git_blob": "47d01ef2a14a033525ad54acef5d88420285987a"
+          },
+          {
+            "path": "sources/VC.md",
+            "bytes": 21238,
+            "LF": 240,
+            "sha256": "b25e9d59f8174442aa67a749ce837d54cc6cef7ea163aa6e17e8aea8a58e75cd",
+            "git_blob": "efe7657d54822b4c6b62abf35a541e13fc6df355"
+          },
+          {
+            "path": "sources/VCR.md",
+            "bytes": 25851,
+            "LF": 179,
+            "sha256": "18cf91e387dd14f593c781b3dfa81ff9dd4894e7f1f0774243a25f4146540f6e",
+            "git_blob": "90c7bac61e4d8ffa186d6ceb02553ac05f23c8f3"
+          },
+          {
+            "path": "sources/WX.md",
+            "bytes": 27236,
+            "LF": 323,
+            "sha256": "cbf77fe9b5b1392e13342a50b785a726e5b3918e23a41dbe5aa2d7d2982f46b2",
+            "git_blob": "b3b0120663fcc0d70052790356d7f9bb1b4e3ac7"
+          }
+        ],
+        "self_reference_policy": "Every regular file in this review directory except this top-level manifest is listed, including the copied author-v1/frozen.json. This manifest's own identity is reported separately.",
+        "reviewed_author_objects": [
+          {
+            "local_copy": "author-v1/optional-seed-variance-collapse.md",
+            "original_local_path": "/workspace/scratch/321656ef29d0/seed-variance-collapse/optional-seed-variance-collapse.md",
+            "bytes": 15124,
+            "LF": 229,
+            "sha256": "d8a545e13343e23526ee50b77a3f37fbe59146fe84e6269dd1df9f46488e5f80",
+            "git_blob": "5c897c3a0e94042ee852bf6c15babe5f174a96bb",
+            "fresh_read_ranges_inclusive_current_SV": [
+              [
+                1,
+                229
+              ]
+            ],
+            "complete_file_freshly_read_current_SV": true,
+            "verification": "All four identities and original/copy full byte equality checked; author freeze script not run."
+          },
+          {
+            "local_copy": "author-v1/source-identities.json",
+            "original_local_path": "/workspace/scratch/321656ef29d0/seed-variance-collapse/source-identities.json",
+            "bytes": 13658,
+            "LF": 190,
+            "sha256": "500ebf81e101dcf17f3ea30c004461c53b68d1a30031c0b1127dca09427cc677",
+            "git_blob": "232c72c9dac00b1924f7668ede72a85e1799b210",
+            "fresh_read_ranges_inclusive_current_SV": [
+              [
+                1,
+                190
+              ]
+            ],
+            "complete_file_freshly_read_current_SV": true,
+            "verification": "All four identities and original/copy full byte equality checked; author freeze script not run."
+          },
+          {
+            "local_copy": "author-v1/frozen.json",
+            "original_local_path": "/workspace/scratch/321656ef29d0/seed-variance-collapse/frozen.json",
+            "bytes": 1187,
+            "LF": 48,
+            "sha256": "e6b5fe6f072bade63a5a0f4e871cc61f383fe41469533be58946b5c3d1425308",
+            "git_blob": "8acd81425677c345d9f45f07e804f4b53909ecc8",
+            "fresh_read_ranges_inclusive_current_SV": [
+              [
+                1,
+                48
+              ]
+            ],
+            "complete_file_freshly_read_current_SV": true,
+            "verification": "All four identities and original/copy full byte equality checked; author freeze script not run."
+          }
+        ],
+        "mathematical_boundary": "Only optional-seed conditional-mean variance collapses at the chi-squared scale. The two remaining second-moment budgets and the original problem remain open.",
+        "mutability": "Frozen independent review. Any change requires a separately identified new version; no silent replacement."
+      }
+    },
+    "review-optional-seed-variance/adoption-bindings.json": {
+      "bytes": 3769,
+      "LF": 82,
+      "sha256": "8a34dcf7129d38bb7c922cace568683cb4bdc04e2051d86422bc2bfab8f88e02",
+      "git_blob": "a24a46bd470c0f71f0c4244a199538128bc3cacb",
+      "record": {
+        "created_at_utc": "2026-10-08T08:09:17.826903+00:00",
+        "bindings": [
+          {
+            "label": "AQ",
+            "adopted": {
+              "local_copy": "adoption/AQ.md",
+              "bytes": 24063,
+              "LF": 235,
+              "sha256": "2a831961e21d78a60d7145313b41c90cf14284ca371c5574cd68d7391c67c603",
+              "git_blob": "60132ef4354a7453d6f62e27ce63f871c7e51ea9"
+            },
+            "previously_fully_read_frozen": {
+              "local_copy": "sources/AQ.md",
+              "bytes": 23668,
+              "LF": 233,
+              "sha256": "67012dbec18b58db497806be2b6b72c34778fe9adb03418c6695109207fe7b0e",
+              "git_blob": "d569d931c9eda694c9b552eca4836286d9e47d72"
+            },
+            "commit": "93994021add6ea450d79efb8bfeec0472d722618",
+            "only_line_operations_zero_based": [
+              [
+                "insert",
+                1,
+                1,
+                1,
+                3
+              ]
+            ],
+            "inserted_after_title_exact_utf8": "\n第57批经[完整非作者审稿](review-adaptive-bubble-quantiles-and-local-total-parity.md)采用，数学正文保持。下文 LQ 待审/待采用措辞属于原冻结阶段；其精确版本已在第56批发布，并经本次独审另行绑定。root 的前置证明与局部观察者方向属于作者贡献。[来源与当前范围](../input/adaptive-bubble-quantile-source-audit.md)。\n",
+            "forward_and_inverse_full_byte_check": "PASS",
+            "fresh_read_ranges_inclusive_current_SV": [
+              [
+                1,
+                7
+              ]
+            ],
+            "complete_adopted_body_freshly_read_current_SV": false,
+            "scope": "New adoption banners read; unchanged full frozen bodies were completely read in the preceding AQ task and are bound here by a complete reversible byte comparison."
+          },
+          {
+            "label": "AQR",
+            "adopted": {
+              "local_copy": "adoption/AQR.md",
+              "bytes": 36567,
+              "LF": 305,
+              "sha256": "178db9d10ed97fa9c8c994110e7e3347324fcc55036ebf4955e95cfab6ab17bc",
+              "git_blob": "1ac60eb18bd32caa2583a4f3a5144579eda5fe7a"
+            },
+            "previously_fully_read_frozen": {
+              "local_copy": "retained/AQR.md",
+              "bytes": 36161,
+              "LF": 303,
+              "sha256": "383a7b9c216c64eca5f424d175d20ad299e0da7f559310c6fce413ddcbc90d51",
+              "git_blob": "afa276ada7a4b6fc803f38858f8c4c5698ca92f3"
+            },
+            "commit": "93994021add6ea450d79efb8bfeec0472d722618",
+            "only_line_operations_zero_based": [
+              [
+                "insert",
+                1,
+                1,
+                1,
+                3
+              ]
+            ],
+            "inserted_after_title_exact_utf8": "\nAdopted in Ising 3.3.3, batch 57. Root read the complete 233-LF author, this complete 303-LF independent review and all author/reviewer ledgers, freezes and adoption bindings. Root remains an author contributor, not an independent reviewer. Historical no-adoption statements below describe the frozen review stage. [Exact frozen objects](../input/adaptive-bubble-quantile-intake/frozen-manuscripts.json).\n",
+            "forward_and_inverse_full_byte_check": "PASS",
+            "fresh_read_ranges_inclusive_current_SV": [
+              [
+                1,
+                7
+              ]
+            ],
+            "complete_adopted_body_freshly_read_current_SV": false,
+            "scope": "New adoption banners read; unchanged full frozen bodies were completely read in the preceding AQ task and are bound here by a complete reversible byte comparison."
+          }
+        ],
+        "remote_verification": "Both adopted objects independently fetched through the GitHub plugin; exact decoded strings and returned Git blobs checked.",
+        "historical_preservation": "SV author v1, its source ledger and original AQ/LQ pending-at-freeze histories remain unchanged. The later AQ adoption is bound only here.",
+        "publication_scope": "No fresh verification of the publisher's whole tree, parent chain or main ref is claimed."
+      }
+    },
+    "root-optional-seed-adoption/verified-inputs.json": {
+      "bytes": 23176,
+      "LF": 578,
+      "sha256": "6f08cdd32ab9b253d9fa7c86b2a99783a4d73d7c8b9cc4c636a47552bd593cae",
+      "git_blob": "cad0a6b04e2a02fef56957b9c2bc26679d6a300b",
+      "record": {
+        "unit": "Ising 3.3.3",
+        "batch": 59,
+        "direct_author_sources": 12,
+        "AQ_declared_sources": 22,
+        "review_artifacts": 48,
+        "historical_AQ_adoption_inversions": 2,
+        "objects": [
+          {
+            "path": "root-peer332-batch44-45-intake/seed-mean-variance-and-cloud-covariance.md",
+            "bytes": 26507,
+            "LF": 320,
+            "sha256": "af832b39fdc728d14af72ea154b7355084e924f6aa9278265feaf2077ccf50d3",
+            "git_blob": "9d80a942209825a94d220fdd08b539d8ab62752d"
+          },
+          {
+            "path": "root-peer332-batch44-45-intake/review-seed-mean-variance-and-cloud-covariance.md",
+            "bytes": 29832,
+            "LF": 148,
+            "sha256": "b58c9a2bf3d9d41d7f85af7597cf74a7b0a984b4c79cd6631f783ddffa5fef80",
+            "git_blob": "6b3998f554ae6679033f3b202e07be4a2d737801"
+          },
+          {
+            "path": "current-six-degree-continuation/continuation6/adaptive-bubble-quantiles-and-local-total-parity.md",
+            "bytes": 23668,
+            "LF": 233,
+            "sha256": "67012dbec18b58db497806be2b6b72c34778fe9adb03418c6695109207fe7b0e",
+            "git_blob": "d569d931c9eda694c9b552eca4836286d9e47d72"
+          },
+          {
+            "path": "current-six-degree-continuation/continuation6/adaptive-bubble-quantile-source-identities.json",
+            "bytes": 32833,
+            "LF": 341,
+            "sha256": "5c6256a47e092dd67e1b4346b27ee8f4776c2f10e02e43853f0229dcae4b653e",
+            "git_blob": "a266e5475751bc7969963eda16e42a439a722699"
+          },
+          {
+            "path": "current-six-degree-continuation/continuation6/adaptive-bubble-quantile-author-v1-freeze.json",
+            "bytes": 1363,
+            "LF": 50,
+            "sha256": "ac4afa62446f1daba31a113e8bea6af5e23e7b0479d3a7cf17fd396107afe291",
+            "git_blob": "edde3b73e7a86f9b988c8a83ca6e2ebbd91cb55c"
+          },
+          {
+            "path": "current-six-degree-continuation/continuation5/sources/schwartz-self-source-mass-budget.md",
+            "bytes": 23559,
+            "LF": 295,
+            "sha256": "f6e73ec51864c476da38e4ecebfd0e9b6f6e7d1153d4b43567c47463be198cff",
+            "git_blob": "037aa29e1b389c023648ee979052c218202579df"
+          },
+          {
+            "path": "current-six-degree-continuation/continuation5/sources/review-schwartz-self-source-mass-budget.md",
+            "bytes": 29917,
+            "LF": 250,
+            "sha256": "130e8969d2170e342987f23561b12f861d7eacdab696fad41f4014f1f8dec7f0",
+            "git_blob": "47d01ef2a14a033525ad54acef5d88420285987a"
+          },
+          {
+            "path": "current-six-degree-continuation/continuation5/sources/critical-collision-occupation-budget.md",
+            "bytes": 12855,
+            "LF": 382,
+            "sha256": "7c41d07541d86e864e59c92872ba75f2538e3f90132b910a8f10ebecf20f87d9",
+            "git_blob": "c63824888ac55f4063728e43da1e10a592d3295f"
+          },
+          {
+            "path": "current-six-degree-continuation/continuation5/sources/ordinary-fold-mesoscopic-source-separation.md",
+            "bytes": 13754,
+            "LF": 314,
+            "sha256": "8dfb8091e30cbc05bdde1a392386517c14d1dee7418305b2feeb40c2d5ba1414",
+            "git_blob": "7561d5417e1bf8fe1140139ada40ab6290694c3d"
+          },
+          {
+            "path": "current-six-degree-continuation/continuation3/peer40/same-source-stopping-core-cloud.md",
+            "bytes": 35663,
+            "LF": 352,
+            "sha256": "538d3954b3cbd1b86ce9d07b15f8549acf1174bd10e3c66ae0fd10e8f0f71cd7",
+            "git_blob": "e9be3d9d07824de95d8215ad5f3bcfaa3e8f75c6"
+          },
+          {
+            "path": "published-batch56/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/collision-mass-laplace-quantile.md",
+            "bytes": 19739,
+            "LF": 267,
+            "sha256": "c4d0c3a670f17bfffa4f6e2510fb8722faae00c046cfd7a0300cea42836eda17",
+            "git_blob": "90b84607033aa38d92a7aed10fe3130232645c5f"
+          },
+          {
+            "path": "published-batch56/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-collision-mass-laplace-quantile.md",
+            "bytes": 36900,
+            "LF": 359,
+            "sha256": "43c2d3b22161a1675a043ecd0bab198b9192c3342672f6103ade6542a7bf1967",
+            "git_blob": "be7baf8942a0b6113d9387d9d46cff6cb630d3c7"
+          },
+          {
+            "path": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-source-current-exhaustion.md",
+            "bytes": 17033,
+            "LF": 215,
+            "sha256": "58dd809a96a399b0f42c1581ae5a33bbbb29ddf428dbc32ada47bc0e35c550c3",
+            "git_blob": "ad7106aa37f4f4c93936551281544bfd02c55d45"
+          },
+          {
+            "path": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-fixed-source-current-exhaustion.md",
+            "bytes": 16874,
+            "LF": 139,
+            "sha256": "c578f6ea7ba6eb49937ee5b1c35568532aa22ca370e9cfe1dd2ca9a7d45c4cd8",
+            "git_blob": "785fc45babbcec0e1648d93e2621050436a40b68"
+          },
+          {
+            "path": "current-six-degree-continuation/continuation5/sources/review-critical-collision-occupation-budget.md",
+            "bytes": 16132,
+            "LF": 204,
+            "sha256": "d73bda32fa154b0fcf36a93a675d871e59374cf3ee79a04e2092059266d1813f",
+            "git_blob": "ca12d43445d50f0feb436b27764ddfc3c6705807"
+          },
+          {
+            "path": "current-six-degree-continuation/continuation5/sources/review-critical-collision-occupation-stress-check.md",
+            "bytes": 8999,
+            "LF": 84,
+            "sha256": "e3f8c544ce4aec6a8938c752ea53acbc8fb230ae5f6318ce0dda0210f313fa5e",
+            "git_blob": "4b8c3574b9d051b8ff9269c58898837c5eea40f5"
+          },
+          {
+            "path": "current-six-degree-continuation/peer38/deletion-semigroup-marked-laplace.md",
+            "bytes": 16882,
+            "LF": 224,
+            "sha256": "b6c5cf10a7515a1ff9e4123d78072e1807ff7f881ecddd81510896fd65acd9d9",
+            "git_blob": "03b4ffb22d40dee49adbe1887dd4b42f6bd1462d"
+          },
+          {
+            "path": "current-six-degree-continuation/peer38/review-deletion-semigroup-marked-laplace.md",
+            "bytes": 22448,
+            "LF": 121,
+            "sha256": "71fae82ac2b0eda2cb5bf98b192e73c2262f50df4309acd46a888b3083272127",
+            "git_blob": "a4d1619520fedcfb0cf7a5f1462a714f42212575"
+          },
+          {
+            "path": "current-six-degree-continuation/continuation3/peer40/review-same-source-stopping-core-cloud.md",
+            "bytes": 32920,
+            "LF": 158,
+            "sha256": "680093e198b81f743112eed36ba7309bcd37fb802c05082bbadb2e7b1e5420fb",
+            "git_blob": "4529aba59292d3c041e87e1a4a995e8bec8118d3"
+          },
+          {
+            "path": "current-six-degree-continuation/continuation4/peer42/predictable-vacuum-seed-cost.md",
+            "bytes": 21238,
+            "LF": 240,
+            "sha256": "b25e9d59f8174442aa67a749ce837d54cc6cef7ea163aa6e17e8aea8a58e75cd",
+            "git_blob": "efe7657d54822b4c6b62abf35a541e13fc6df355"
+          },
+          {
+            "path": "current-six-degree-continuation/continuation4/peer42/review-predictable-vacuum-seed-cost.md",
+            "bytes": 25851,
+            "LF": 179,
+            "sha256": "18cf91e387dd14f593c781b3dfa81ff9dd4894e7f1f0774243a25f4146540f6e",
+            "git_blob": "90c7bac61e4d8ffa186d6ceb02553ac05f23c8f3"
+          },
+          {
+            "path": "current-six-degree-continuation/continuation6/sources/mixed-schwartz-odd-moment-comparison.md",
+            "bytes": 23540,
+            "LF": 259,
+            "sha256": "d639a8e15dfa2e53b32eb2897c47356ae5d7819be010acf5fbf8aba3e34eebb1",
+            "git_blob": "8e5fd69b9242b64db58ab03184c484844b20202c"
+          },
+          {
+            "path": "current-six-degree-continuation/continuation6/sources/review-mixed-schwartz-odd-moment-comparison.md",
+            "bytes": 26847,
+            "LF": 199,
+            "sha256": "4dfb94092ec6d745e85381b4c0edb9e209cf88887132208b4b36d9fe03bf6759",
+            "git_blob": "6b2131cb508e7c1f4186f01b728aaafc4f71ab8f"
+          },
+          {
+            "path": "current-six-degree-continuation/continuation6/sources/review-susceptibility-growth-adoption.md",
+            "bytes": 8468,
+            "LF": 164,
+            "sha256": "1bbadb9814e272441096295fc158815b0e71328d513f84c28a67d9243356c67a",
+            "git_blob": "22771a99697143861cf82558d14db4f56ecc305f"
+          },
+          {
+            "path": "published-batch54/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/adaptive-bubble-sum-and-pathwise-obstruction.md",
+            "bytes": 17631,
+            "LF": 190,
+            "sha256": "1e57a72ad99881038973ee954a50da68e2a96ab222b8816bdd2a150bcf1730a0",
+            "git_blob": "5064a1698a4e3740263a8551af4636c53aad7275"
+          },
+          {
+            "path": "published-batch54/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-adaptive-bubble-sum-and-pathwise-obstruction.md",
+            "bytes": 32930,
+            "LF": 259,
+            "sha256": "3fe18e20640b76dea97924ccb6c9b3e311935c9da854e5f784b669d8d0e0b555",
+            "git_blob": "2d43a968e3b31010a353da0f660b8d7b458863e6"
+          },
+          {
+            "path": "current-six-degree-continuation/continuation5/collision-mass-laplace-quantile.md",
+            "bytes": 19436,
+            "LF": 265,
+            "sha256": "417185f613857948ac1eca79f996b46e1dcb7389cf2d1cedced8a27a1311b07d",
+            "git_blob": "f93514bfb68d7d2dcdd05fa5422447de93945098"
+          },
+          {
+            "path": "current-six-degree-continuation/continuation5/collision-mass-laplace-source-identities.json",
+            "bytes": 28808,
+            "LF": 350,
+            "sha256": "80fbfa26fa7b6f013d38d2c4798b5d720253e6ee7522a383df1e4af946c59e42",
+            "git_blob": "2a8d67bbbe0ae78f72e231e10d7f8cb21c2297b1"
+          },
+          {
+            "path": "current-six-degree-continuation/continuation5/collision-mass-laplace-author-v1-freeze.json",
+            "bytes": 979,
+            "LF": 24,
+            "sha256": "5775ea3f95f24c5fb44c12e96b88bdad359cead32cdaec3e4dd0f6a96209eeb6",
+            "git_blob": "8e636bab8ac7d4fca8e801614da7ee02c10fd7d7"
+          },
+          {
+            "path": "review-optional-seed-variance/adoption/AQ.md",
+            "bytes": 24063,
+            "LF": 235,
+            "sha256": "2a831961e21d78a60d7145313b41c90cf14284ca371c5574cd68d7391c67c603",
+            "git_blob": "60132ef4354a7453d6f62e27ce63f871c7e51ea9"
+          },
+          {
+            "path": "review-optional-seed-variance/adoption/AQR.md",
+            "bytes": 36567,
+            "LF": 305,
+            "sha256": "178db9d10ed97fa9c8c994110e7e3347324fcc55036ebf4955e95cfab6ab17bc",
+            "git_blob": "1ac60eb18bd32caa2583a4f3a5144579eda5fe7a"
+          },
+          {
+            "path": "review-optional-seed-variance/adoption-bindings.json",
+            "bytes": 3769,
+            "LF": 82,
+            "sha256": "8a34dcf7129d38bb7c922cace568683cb4bdc04e2051d86422bc2bfab8f88e02",
+            "git_blob": "a24a46bd470c0f71f0c4244a199538128bc3cacb"
+          },
+          {
+            "path": "review-optional-seed-variance/aq-adoption-binding-check.json",
+            "bytes": 1740,
+            "LF": 42,
+            "sha256": "51d3a0420414f93cc7bd06e531f135aa4de1ac01886efa6b74c5f1b63cbc2803",
+            "git_blob": "eec6a001865b16c685a61ce28c2a16846bf6e099"
+          },
+          {
+            "path": "review-optional-seed-variance/aq-adoption-connector-capture.json",
+            "bytes": 64498,
+            "LF": 30,
+            "sha256": "bbdb65176c0c2471dde86d310418c4fd56d3be1bd3da1a33c9430f480051587c",
+            "git_blob": "6526682df06ee66caa6b34af74d4fb8b0ae9f452"
+          },
+          {
+            "path": "review-optional-seed-variance/author-v1/frozen.json",
+            "bytes": 1187,
+            "LF": 48,
+            "sha256": "e6b5fe6f072bade63a5a0f4e871cc61f383fe41469533be58946b5c3d1425308",
+            "git_blob": "8acd81425677c345d9f45f07e804f4b53909ecc8"
+          },
+          {
+            "path": "review-optional-seed-variance/author-v1/optional-seed-variance-collapse.md",
+            "bytes": 15124,
+            "LF": 229,
+            "sha256": "d8a545e13343e23526ee50b77a3f37fbe59146fe84e6269dd1df9f46488e5f80",
+            "git_blob": "5c897c3a0e94042ee852bf6c15babe5f174a96bb"
+          },
+          {
+            "path": "review-optional-seed-variance/author-v1/source-identities.json",
+            "bytes": 13658,
+            "LF": 190,
+            "sha256": "500ebf81e101dcf17f3ea30c004461c53b68d1a30031c0b1127dca09427cc677",
+            "git_blob": "232c72c9dac00b1924f7668ede72a85e1799b210"
+          },
+          {
+            "path": "review-optional-seed-variance/build_review_ledger.py",
+            "bytes": 23671,
+            "LF": 351,
+            "sha256": "45f38e1bfb4b6ff2a83248dd92f334e9125c5ee319bf9ec00750abbfe8d3d6e9",
+            "git_blob": "ac08a605ba513aecb4f59da16ddb75dfcec039b6"
+          },
+          {
+            "path": "review-optional-seed-variance/retained/AQR.md",
+            "bytes": 36161,
+            "LF": 303,
+            "sha256": "383a7b9c216c64eca5f424d175d20ad299e0da7f559310c6fce413ddcbc90d51",
+            "git_blob": "afa276ada7a4b6fc803f38858f8c4c5698ca92f3"
+          },
+          {
+            "path": "review-optional-seed-variance/retained/AQR_adoption_bindings.json",
+            "bytes": 8611,
+            "LF": 155,
+            "sha256": "2d62ddac8903a2835d841c2f3e09998fd27564e754b5b321b272976958988c75",
+            "git_blob": "71af2cad2d5242d69cbfb620c3480df711f18c8e"
+          },
+          {
+            "path": "review-optional-seed-variance/retained/AQR_freeze.json",
+            "bytes": 13031,
+            "LF": 356,
+            "sha256": "9e23d707605c5eaa4e5c5dcdf5ab6a7aed0c221cd8afd0b25c00736e8e8b687c",
+            "git_blob": "a88be3bc0d4424d506e453aca99ff2346fc4eb24"
+          },
+          {
+            "path": "review-optional-seed-variance/retained/AQR_sources.json",
+            "bytes": 54671,
+            "LF": 927,
+            "sha256": "babfde7a2b8f2502148b73aaf1615ce3d907c1d6269e3ff9aabc3575b5538602",
+            "git_blob": "bf1177fa947010e7d3e7316835db9027b864f71e"
+          },
+          {
+            "path": "review-optional-seed-variance/retained/LQ_primary_scope.json",
+            "bytes": 3644,
+            "LF": 71,
+            "sha256": "828e581de3ab39a04cc6330b4580e5438726a07f1617d4ee380cc17fb6ffb25b",
+            "git_blob": "17730102aa6d48c57d17f2a3c1774ad7ebd2b6e9"
+          },
+          {
+            "path": "review-optional-seed-variance/retained/LQ_review.md",
+            "bytes": 36508,
+            "LF": 357,
+            "sha256": "fba9031bc70b22ab99313327b7752165c237e1c036d55a5c8bc95948358b1851",
+            "git_blob": "6fac0d32c624fe02415d0d5ab15446680752a635"
+          },
+          {
+            "path": "review-optional-seed-variance/retained/LQ_review_freeze.json",
+            "bytes": 9561,
+            "LF": 268,
+            "sha256": "8d532b9de844e4aae8ee747990c2b3a28cfb8e18ff0b0b41b520a7559df92625",
+            "git_blob": "955478c9c6692aa47993ccabb92b4b4bc59539e7"
+          },
+          {
+            "path": "review-optional-seed-variance/retained/LQ_review_sources.json",
+            "bytes": 43417,
+            "LF": 692,
+            "sha256": "2e9431dc4139ba3cb2ac00d260facb1071522f5c43b4928c0fadcea36755eda9",
+            "git_blob": "5bc89dbfcfe55f771a67f30b061f9f5b771e4e2d"
+          },
+          {
+            "path": "review-optional-seed-variance/review-optional-seed-variance-collapse.md",
+            "bytes": 35330,
+            "LF": 358,
+            "sha256": "b4dad9ea666e94ac38b69ecb0ca8c9445f4400904d4a68b8611e640a27c6f2a4",
+            "git_blob": "a9932daf0f7dacd8d7cc91da0339d532800e8671"
+          },
+          {
+            "path": "review-optional-seed-variance/smv-connector-capture.json",
+            "bytes": 58756,
+            "LF": 30,
+            "sha256": "1ba6ac902d8c73fdcbf79845408172ec925ba3af5ebcd18ef3d5f89a35ffb9d8",
+            "git_blob": "6d2e657508ac6956bf602d0dbafdde60f8094b1f"
+          },
+          {
+            "path": "review-optional-seed-variance/source-identities.json",
+            "bytes": 80990,
+            "LF": 1441,
+            "sha256": "5c808a7d8f53dfa520034c70f43325fd10fef0f257d38ea47fa5d49075dc1eff",
+            "git_blob": "7e0b183cf5f7d37b18e4276652ea4ca7da5f41dd"
+          },
+          {
+            "path": "review-optional-seed-variance/source-reading-scope.json",
+            "bytes": 34840,
+            "LF": 858,
+            "sha256": "9878db20c3e3cf6c0e980f5a9cee9b8882f6e436c4dbe8784bafded10cf15f45",
+            "git_blob": "4958e970558bf10cfe5c6df5193dd2fa932bcda3"
+          },
+          {
+            "path": "review-optional-seed-variance/sources/AB.md",
+            "bytes": 17631,
+            "LF": 190,
+            "sha256": "1e57a72ad99881038973ee954a50da68e2a96ab222b8816bdd2a150bcf1730a0",
+            "git_blob": "5064a1698a4e3740263a8551af4636c53aad7275"
+          },
+          {
+            "path": "review-optional-seed-variance/sources/ABR.md",
+            "bytes": 32930,
+            "LF": 259,
+            "sha256": "3fe18e20640b76dea97924ccb6c9b3e311935c9da854e5f784b669d8d0e0b555",
+            "git_blob": "2d43a968e3b31010a353da0f660b8d7b458863e6"
+          },
+          {
+            "path": "review-optional-seed-variance/sources/AQ.md",
+            "bytes": 23668,
+            "LF": 233,
+            "sha256": "67012dbec18b58db497806be2b6b72c34778fe9adb03418c6695109207fe7b0e",
+            "git_blob": "d569d931c9eda694c9b552eca4836286d9e47d72"
+          },
+          {
+            "path": "review-optional-seed-variance/sources/AQ_freeze.json",
+            "bytes": 1363,
+            "LF": 50,
+            "sha256": "ac4afa62446f1daba31a113e8bea6af5e23e7b0479d3a7cf17fd396107afe291",
+            "git_blob": "edde3b73e7a86f9b988c8a83ca6e2ebbd91cb55c"
+          },
+          {
+            "path": "review-optional-seed-variance/sources/AQ_sources.json",
+            "bytes": 32833,
+            "LF": 341,
+            "sha256": "5c6256a47e092dd67e1b4346b27ee8f4776c2f10e02e43853f0229dcae4b653e",
+            "git_blob": "a266e5475751bc7969963eda16e42a439a722699"
+          },
+          {
+            "path": "review-optional-seed-variance/sources/CK.md",
+            "bytes": 35663,
+            "LF": 352,
+            "sha256": "538d3954b3cbd1b86ce9d07b15f8549acf1174bd10e3c66ae0fd10e8f0f71cd7",
+            "git_blob": "e9be3d9d07824de95d8215ad5f3bcfaa3e8f75c6"
+          },
+          {
+            "path": "review-optional-seed-variance/sources/CKR.md",
+            "bytes": 32920,
+            "LF": 158,
+            "sha256": "680093e198b81f743112eed36ba7309bcd37fb802c05082bbadb2e7b1e5420fb",
+            "git_blob": "4529aba59292d3c041e87e1a4a995e8bec8118d3"
+          },
+          {
+            "path": "review-optional-seed-variance/sources/DS.md",
+            "bytes": 16882,
+            "LF": 224,
+            "sha256": "b6c5cf10a7515a1ff9e4123d78072e1807ff7f881ecddd81510896fd65acd9d9",
+            "git_blob": "03b4ffb22d40dee49adbe1887dd4b42f6bd1462d"
+          },
+          {
+            "path": "review-optional-seed-variance/sources/DSR.md",
+            "bytes": 22448,
+            "LF": 121,
+            "sha256": "71fae82ac2b0eda2cb5bf98b192e73c2262f50df4309acd46a888b3083272127",
+            "git_blob": "a4d1619520fedcfb0cf7a5f1462a714f42212575"
+          },
+          {
+            "path": "review-optional-seed-variance/sources/FE.md",
+            "bytes": 17033,
+            "LF": 215,
+            "sha256": "58dd809a96a399b0f42c1581ae5a33bbbb29ddf428dbc32ada47bc0e35c550c3",
+            "git_blob": "ad7106aa37f4f4c93936551281544bfd02c55d45"
+          },
+          {
+            "path": "review-optional-seed-variance/sources/FER.md",
+            "bytes": 16874,
+            "LF": 139,
+            "sha256": "c578f6ea7ba6eb49937ee5b1c35568532aa22ca370e9cfe1dd2ca9a7d45c4cd8",
+            "git_blob": "785fc45babbcec0e1648d93e2621050436a40b68"
+          },
+          {
+            "path": "review-optional-seed-variance/sources/FM.md",
+            "bytes": 18060,
+            "LF": 307,
+            "sha256": "616be76c80f1fcdb409dd86d67d75ff69b19a467e8d2bd397c8f0fa03b26e93a",
+            "git_blob": "0737ca3d32e3fbb2078b86e61830b2560bdb92c7"
+          },
+          {
+            "path": "review-optional-seed-variance/sources/HP.md",
+            "bytes": 23256,
+            "LF": 474,
+            "sha256": "d75ee9d401c23bdbf7189a3642e9bbc9fa2bf7f4db8860dbfbf0a10be8ab94cc",
+            "git_blob": "3c3876178ed92e47961d7ee0aaa6c2ab057ca9da"
+          },
+          {
+            "path": "review-optional-seed-variance/sources/LQ.md",
+            "bytes": 19739,
+            "LF": 267,
+            "sha256": "c4d0c3a670f17bfffa4f6e2510fb8722faae00c046cfd7a0300cea42836eda17",
+            "git_blob": "90b84607033aa38d92a7aed10fe3130232645c5f"
+          },
+          {
+            "path": "review-optional-seed-variance/sources/LQR.md",
+            "bytes": 36900,
+            "LF": 359,
+            "sha256": "43c2d3b22161a1675a043ecd0bab198b9192c3342672f6103ade6542a7bf1967",
+            "git_blob": "be7baf8942a0b6113d9387d9d46cff6cb630d3c7"
+          },
+          {
+            "path": "review-optional-seed-variance/sources/MQ.md",
+            "bytes": 23540,
+            "LF": 259,
+            "sha256": "d639a8e15dfa2e53b32eb2897c47356ae5d7819be010acf5fbf8aba3e34eebb1",
+            "git_blob": "8e5fd69b9242b64db58ab03184c484844b20202c"
+          },
+          {
+            "path": "review-optional-seed-variance/sources/MQR.md",
+            "bytes": 26847,
+            "LF": 199,
+            "sha256": "4dfb94092ec6d745e85381b4c0edb9e209cf88887132208b4b36d9fe03bf6759",
+            "git_blob": "6b2131cb508e7c1f4186f01b728aaafc4f71ab8f"
+          },
+          {
+            "path": "review-optional-seed-variance/sources/MS.md",
+            "bytes": 13754,
+            "LF": 314,
+            "sha256": "8dfb8091e30cbc05bdde1a392386517c14d1dee7418305b2feeb40c2d5ba1414",
+            "git_blob": "7561d5417e1bf8fe1140139ada40ab6290694c3d"
+          },
+          {
+            "path": "review-optional-seed-variance/sources/OC.md",
+            "bytes": 12855,
+            "LF": 382,
+            "sha256": "7c41d07541d86e864e59c92872ba75f2538e3f90132b910a8f10ebecf20f87d9",
+            "git_blob": "c63824888ac55f4063728e43da1e10a592d3295f"
+          },
+          {
+            "path": "review-optional-seed-variance/sources/SG.md",
+            "bytes": 8468,
+            "LF": 164,
+            "sha256": "1bbadb9814e272441096295fc158815b0e71328d513f84c28a67d9243356c67a",
+            "git_blob": "22771a99697143861cf82558d14db4f56ecc305f"
+          },
+          {
+            "path": "review-optional-seed-variance/sources/SMV.md",
+            "bytes": 26507,
+            "LF": 320,
+            "sha256": "af832b39fdc728d14af72ea154b7355084e924f6aa9278265feaf2077ccf50d3",
+            "git_blob": "9d80a942209825a94d220fdd08b539d8ab62752d"
+          },
+          {
+            "path": "review-optional-seed-variance/sources/SMVR.md",
+            "bytes": 29832,
+            "LF": 148,
+            "sha256": "b58c9a2bf3d9d41d7f85af7597cf74a7b0a984b4c79cd6631f783ddffa5fef80",
+            "git_blob": "6b3998f554ae6679033f3b202e07be4a2d737801"
+          },
+          {
+            "path": "review-optional-seed-variance/sources/SX.md",
+            "bytes": 23559,
+            "LF": 295,
+            "sha256": "f6e73ec51864c476da38e4ecebfd0e9b6f6e7d1153d4b43567c47463be198cff",
+            "git_blob": "037aa29e1b389c023648ee979052c218202579df"
+          },
+          {
+            "path": "review-optional-seed-variance/sources/SXR.md",
+            "bytes": 29917,
+            "LF": 250,
+            "sha256": "130e8969d2170e342987f23561b12f861d7eacdab696fad41f4014f1f8dec7f0",
+            "git_blob": "47d01ef2a14a033525ad54acef5d88420285987a"
+          },
+          {
+            "path": "review-optional-seed-variance/sources/VC.md",
+            "bytes": 21238,
+            "LF": 240,
+            "sha256": "b25e9d59f8174442aa67a749ce837d54cc6cef7ea163aa6e17e8aea8a58e75cd",
+            "git_blob": "efe7657d54822b4c6b62abf35a541e13fc6df355"
+          },
+          {
+            "path": "review-optional-seed-variance/sources/VCR.md",
+            "bytes": 25851,
+            "LF": 179,
+            "sha256": "18cf91e387dd14f593c781b3dfa81ff9dd4894e7f1f0774243a25f4146540f6e",
+            "git_blob": "90c7bac61e4d8ffa186d6ceb02553ac05f23c8f3"
+          },
+          {
+            "path": "review-optional-seed-variance/sources/WX.md",
+            "bytes": 27236,
+            "LF": 323,
+            "sha256": "cbf77fe9b5b1392e13342a50b785a726e5b3918e23a41dbe5aa2d7d2982f46b2",
+            "git_blob": "b3b0120663fcc0d70052790356d7f9bb1b4e3ac7"
+          },
+          {
+            "path": "seed-variance-collapse/optional-seed-variance-collapse.md",
+            "bytes": 15124,
+            "LF": 229,
+            "sha256": "d8a545e13343e23526ee50b77a3f37fbe59146fe84e6269dd1df9f46488e5f80",
+            "git_blob": "5c897c3a0e94042ee852bf6c15babe5f174a96bb"
+          },
+          {
+            "path": "seed-variance-collapse/source-identities.json",
+            "bytes": 13658,
+            "LF": 190,
+            "sha256": "500ebf81e101dcf17f3ea30c004461c53b68d1a30031c0b1127dca09427cc677",
+            "git_blob": "232c72c9dac00b1924f7668ede72a85e1799b210"
+          },
+          {
+            "path": "seed-variance-collapse/frozen.json",
+            "bytes": 1187,
+            "LF": 48,
+            "sha256": "e6b5fe6f072bade63a5a0f4e871cc61f383fe41469533be58946b5c3d1425308",
+            "git_blob": "8acd81425677c345d9f45f07e804f4b53909ecc8"
+          },
+          {
+            "path": "review-optional-seed-variance/frozen.json",
+            "bytes": 14129,
+            "LF": 399,
+            "sha256": "314b6b050ba701c3f21d9abde8892f2a52651d55fa112c0070eeadc3f86f25da",
+            "git_blob": "67492ad95ca014eb812f38d055f6e1c8082c39d9"
+          }
+        ],
+        "scope": "Exact identities, original/copy equality and both full AQ adoption inversions checked. Hashes do not imply fresh full source reading; no numerical run or frozen-object mutation."
+      }
+    },
+    "root-optional-seed-adoption/root-roles.json": {
+      "bytes": 918,
+      "LF": 18,
+      "sha256": "7a5c19825ca6afc1bc5dadd18e1c96d1c36101b1424b564e791e4fe8fb931126",
+      "git_blob": "a2e8f3399817929c23a198fe6763e8cde4c83921",
+      "record": {
+        "unit": "Ising 3.3.3",
+        "batch": 59,
+        "root": "SV mathematical author and earlier AQ/LQ contributor; complete author-side adoption readback, not independent SV reviewer.",
+        "independent_reviewer": "review_native_initial_cost; no SV prefreeze mathematical contribution, complete frozen-author review.",
+        "root_complete_reading": {
+          "author_LF": 229,
+          "author_ledger_LF": 190,
+          "author_freeze_LF": 48,
+          "independent_review_LF": 358,
+          "review_ledger_LF": 1441,
+          "review_freeze_LF": 399,
+          "later_AQ_bindings_LF": 82
+        },
+        "other_roles": "Peer SMV author/reviewer/upstream attributions retained at their exact canonical identities. Root and reviewer source-reading histories remain distinct.",
+        "scope": "Hashes of every listed artifact do not imply complete fresh reads of every transitive source or helper script. No numerical test. No new whole-primary audit.",
+        "math_change_count": 0
+      }
+    }
+  },
+  "actual_reverified_sources": {
+    "seed-variance-collapse/optional-seed-variance-collapse.md": {
+      "bytes": 15124,
+      "LF": 229,
+      "sha256": "d8a545e13343e23526ee50b77a3f37fbe59146fe84e6269dd1df9f46488e5f80",
+      "git_blob": "5c897c3a0e94042ee852bf6c15babe5f174a96bb"
+    },
+    "root-peer332-batch44-45-intake/seed-mean-variance-and-cloud-covariance.md": {
+      "bytes": 26507,
+      "LF": 320,
+      "sha256": "af832b39fdc728d14af72ea154b7355084e924f6aa9278265feaf2077ccf50d3",
+      "git_blob": "9d80a942209825a94d220fdd08b539d8ab62752d"
+    },
+    "root-peer332-batch44-45-intake/review-seed-mean-variance-and-cloud-covariance.md": {
+      "bytes": 29832,
+      "LF": 148,
+      "sha256": "b58c9a2bf3d9d41d7f85af7597cf74a7b0a984b4c79cd6631f783ddffa5fef80",
+      "git_blob": "6b3998f554ae6679033f3b202e07be4a2d737801"
+    },
+    "current-six-degree-continuation/continuation6/adaptive-bubble-quantiles-and-local-total-parity.md": {
+      "bytes": 23668,
+      "LF": 233,
+      "sha256": "67012dbec18b58db497806be2b6b72c34778fe9adb03418c6695109207fe7b0e",
+      "git_blob": "d569d931c9eda694c9b552eca4836286d9e47d72"
+    },
+    "current-six-degree-continuation/continuation6/adaptive-bubble-quantile-source-identities.json": {
+      "bytes": 32833,
+      "LF": 341,
+      "sha256": "5c6256a47e092dd67e1b4346b27ee8f4776c2f10e02e43853f0229dcae4b653e",
+      "git_blob": "a266e5475751bc7969963eda16e42a439a722699"
+    },
+    "current-six-degree-continuation/continuation6/adaptive-bubble-quantile-author-v1-freeze.json": {
+      "bytes": 1363,
+      "LF": 50,
+      "sha256": "ac4afa62446f1daba31a113e8bea6af5e23e7b0479d3a7cf17fd396107afe291",
+      "git_blob": "edde3b73e7a86f9b988c8a83ca6e2ebbd91cb55c"
+    },
+    "current-six-degree-continuation/continuation5/sources/schwartz-self-source-mass-budget.md": {
+      "bytes": 23559,
+      "LF": 295,
+      "sha256": "f6e73ec51864c476da38e4ecebfd0e9b6f6e7d1153d4b43567c47463be198cff",
+      "git_blob": "037aa29e1b389c023648ee979052c218202579df"
+    },
+    "current-six-degree-continuation/continuation5/sources/review-schwartz-self-source-mass-budget.md": {
+      "bytes": 29917,
+      "LF": 250,
+      "sha256": "130e8969d2170e342987f23561b12f861d7eacdab696fad41f4014f1f8dec7f0",
+      "git_blob": "47d01ef2a14a033525ad54acef5d88420285987a"
+    },
+    "current-six-degree-continuation/continuation5/sources/critical-collision-occupation-budget.md": {
+      "bytes": 12855,
+      "LF": 382,
+      "sha256": "7c41d07541d86e864e59c92872ba75f2538e3f90132b910a8f10ebecf20f87d9",
+      "git_blob": "c63824888ac55f4063728e43da1e10a592d3295f"
+    },
+    "current-six-degree-continuation/continuation5/sources/ordinary-fold-mesoscopic-source-separation.md": {
+      "bytes": 13754,
+      "LF": 314,
+      "sha256": "8dfb8091e30cbc05bdde1a392386517c14d1dee7418305b2feeb40c2d5ba1414",
+      "git_blob": "7561d5417e1bf8fe1140139ada40ab6290694c3d"
+    },
+    "current-six-degree-continuation/continuation3/peer40/same-source-stopping-core-cloud.md": {
+      "bytes": 35663,
+      "LF": 352,
+      "sha256": "538d3954b3cbd1b86ce9d07b15f8549acf1174bd10e3c66ae0fd10e8f0f71cd7",
+      "git_blob": "e9be3d9d07824de95d8215ad5f3bcfaa3e8f75c6"
+    },
+    "published-batch56/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/collision-mass-laplace-quantile.md": {
+      "bytes": 19739,
+      "LF": 267,
+      "sha256": "c4d0c3a670f17bfffa4f6e2510fb8722faae00c046cfd7a0300cea42836eda17",
+      "git_blob": "90b84607033aa38d92a7aed10fe3130232645c5f"
+    },
+    "published-batch56/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-collision-mass-laplace-quantile.md": {
+      "bytes": 36900,
+      "LF": 359,
+      "sha256": "43c2d3b22161a1675a043ecd0bab198b9192c3342672f6103ade6542a7bf1967",
+      "git_blob": "be7baf8942a0b6113d9387d9d46cff6cb630d3c7"
+    },
+    "review-adaptive-bubble-quantiles/review-adaptive-bubble-quantiles-and-local-total-parity.md": {
+      "bytes": 36161,
+      "LF": 303,
+      "sha256": "383a7b9c216c64eca5f424d175d20ad299e0da7f559310c6fce413ddcbc90d51",
+      "git_blob": "afa276ada7a4b6fc803f38858f8c4c5698ca92f3"
+    },
+    "seed-variance-collapse/source-identities.json": {
+      "bytes": 13658,
+      "LF": 190,
+      "sha256": "500ebf81e101dcf17f3ea30c004461c53b68d1a30031c0b1127dca09427cc677",
+      "git_blob": "232c72c9dac00b1924f7668ede72a85e1799b210"
+    },
+    "current-six-degree-continuation/continuation3/adaptive-bubble-sum-and-pathwise-obstruction.md": {
+      "bytes": 17215,
+      "LF": 188,
+      "sha256": "313dbe54bce756c393d612756d6a5f72c7b942afb7d2599dfe1969821e99369c",
+      "git_blob": "1b61196e3ce207f444103a46ed2bd1963af90eaa"
+    },
+    "review-adaptive-bubble/review-adaptive-bubble-sum-and-pathwise-obstruction.md": {
+      "bytes": 32558,
+      "LF": 257,
+      "sha256": "898cbfcb8a67c2f806528adca09bdf433e95c324e37e839c550a4bd4cb82d683",
+      "git_blob": "6ee0d50a50225927454d703a08298b81c55a2512"
+    },
+    "review-optional-seed-variance/adoption/AQ.md": {
+      "bytes": 24063,
+      "LF": 235,
+      "sha256": "2a831961e21d78a60d7145313b41c90cf14284ca371c5574cd68d7391c67c603",
+      "git_blob": "60132ef4354a7453d6f62e27ce63f871c7e51ea9"
+    },
+    "review-optional-seed-variance/adoption/AQR.md": {
+      "bytes": 36567,
+      "LF": 305,
+      "sha256": "178db9d10ed97fa9c8c994110e7e3347324fcc55036ebf4955e95cfab6ab17bc",
+      "git_blob": "1ac60eb18bd32caa2583a4f3a5144579eda5fe7a"
+    },
+    "review-optional-seed-variance/adoption-bindings.json": {
+      "bytes": 3769,
+      "LF": 82,
+      "sha256": "8a34dcf7129d38bb7c922cace568683cb4bdc04e2051d86422bc2bfab8f88e02",
+      "git_blob": "a24a46bd470c0f71f0c4244a199538128bc3cacb"
+    },
+    "review-optional-seed-variance/aq-adoption-binding-check.json": {
+      "bytes": 1740,
+      "LF": 42,
+      "sha256": "51d3a0420414f93cc7bd06e531f135aa4de1ac01886efa6b74c5f1b63cbc2803",
+      "git_blob": "eec6a001865b16c685a61ce28c2a16846bf6e099"
+    },
+    "review-optional-seed-variance/aq-adoption-connector-capture.json": {
+      "bytes": 64498,
+      "LF": 30,
+      "sha256": "bbdb65176c0c2471dde86d310418c4fd56d3be1bd3da1a33c9430f480051587c",
+      "git_blob": "6526682df06ee66caa6b34af74d4fb8b0ae9f452"
+    },
+    "review-optional-seed-variance/author-v1/frozen.json": {
+      "bytes": 1187,
+      "LF": 48,
+      "sha256": "e6b5fe6f072bade63a5a0f4e871cc61f383fe41469533be58946b5c3d1425308",
+      "git_blob": "8acd81425677c345d9f45f07e804f4b53909ecc8"
+    },
+    "review-optional-seed-variance/author-v1/optional-seed-variance-collapse.md": {
+      "bytes": 15124,
+      "LF": 229,
+      "sha256": "d8a545e13343e23526ee50b77a3f37fbe59146fe84e6269dd1df9f46488e5f80",
+      "git_blob": "5c897c3a0e94042ee852bf6c15babe5f174a96bb"
+    },
+    "review-optional-seed-variance/author-v1/source-identities.json": {
+      "bytes": 13658,
+      "LF": 190,
+      "sha256": "500ebf81e101dcf17f3ea30c004461c53b68d1a30031c0b1127dca09427cc677",
+      "git_blob": "232c72c9dac00b1924f7668ede72a85e1799b210"
+    },
+    "review-optional-seed-variance/build_review_ledger.py": {
+      "bytes": 23671,
+      "LF": 351,
+      "sha256": "45f38e1bfb4b6ff2a83248dd92f334e9125c5ee319bf9ec00750abbfe8d3d6e9",
+      "git_blob": "ac08a605ba513aecb4f59da16ddb75dfcec039b6"
+    },
+    "review-optional-seed-variance/retained/AQR.md": {
+      "bytes": 36161,
+      "LF": 303,
+      "sha256": "383a7b9c216c64eca5f424d175d20ad299e0da7f559310c6fce413ddcbc90d51",
+      "git_blob": "afa276ada7a4b6fc803f38858f8c4c5698ca92f3"
+    },
+    "review-optional-seed-variance/retained/AQR_adoption_bindings.json": {
+      "bytes": 8611,
+      "LF": 155,
+      "sha256": "2d62ddac8903a2835d841c2f3e09998fd27564e754b5b321b272976958988c75",
+      "git_blob": "71af2cad2d5242d69cbfb620c3480df711f18c8e"
+    },
+    "review-optional-seed-variance/retained/AQR_freeze.json": {
+      "bytes": 13031,
+      "LF": 356,
+      "sha256": "9e23d707605c5eaa4e5c5dcdf5ab6a7aed0c221cd8afd0b25c00736e8e8b687c",
+      "git_blob": "a88be3bc0d4424d506e453aca99ff2346fc4eb24"
+    },
+    "review-optional-seed-variance/retained/AQR_sources.json": {
+      "bytes": 54671,
+      "LF": 927,
+      "sha256": "babfde7a2b8f2502148b73aaf1615ce3d907c1d6269e3ff9aabc3575b5538602",
+      "git_blob": "bf1177fa947010e7d3e7316835db9027b864f71e"
+    },
+    "review-optional-seed-variance/retained/LQ_primary_scope.json": {
+      "bytes": 3644,
+      "LF": 71,
+      "sha256": "828e581de3ab39a04cc6330b4580e5438726a07f1617d4ee380cc17fb6ffb25b",
+      "git_blob": "17730102aa6d48c57d17f2a3c1774ad7ebd2b6e9"
+    },
+    "review-optional-seed-variance/retained/LQ_review.md": {
+      "bytes": 36508,
+      "LF": 357,
+      "sha256": "fba9031bc70b22ab99313327b7752165c237e1c036d55a5c8bc95948358b1851",
+      "git_blob": "6fac0d32c624fe02415d0d5ab15446680752a635"
+    },
+    "review-optional-seed-variance/retained/LQ_review_freeze.json": {
+      "bytes": 9561,
+      "LF": 268,
+      "sha256": "8d532b9de844e4aae8ee747990c2b3a28cfb8e18ff0b0b41b520a7559df92625",
+      "git_blob": "955478c9c6692aa47993ccabb92b4b4bc59539e7"
+    },
+    "review-optional-seed-variance/retained/LQ_review_sources.json": {
+      "bytes": 43417,
+      "LF": 692,
+      "sha256": "2e9431dc4139ba3cb2ac00d260facb1071522f5c43b4928c0fadcea36755eda9",
+      "git_blob": "5bc89dbfcfe55f771a67f30b061f9f5b771e4e2d"
+    },
+    "review-optional-seed-variance/review-optional-seed-variance-collapse.md": {
+      "bytes": 35330,
+      "LF": 358,
+      "sha256": "b4dad9ea666e94ac38b69ecb0ca8c9445f4400904d4a68b8611e640a27c6f2a4",
+      "git_blob": "a9932daf0f7dacd8d7cc91da0339d532800e8671"
+    },
+    "review-optional-seed-variance/smv-connector-capture.json": {
+      "bytes": 58756,
+      "LF": 30,
+      "sha256": "1ba6ac902d8c73fdcbf79845408172ec925ba3af5ebcd18ef3d5f89a35ffb9d8",
+      "git_blob": "6d2e657508ac6956bf602d0dbafdde60f8094b1f"
+    },
+    "review-optional-seed-variance/source-identities.json": {
+      "bytes": 80990,
+      "LF": 1441,
+      "sha256": "5c808a7d8f53dfa520034c70f43325fd10fef0f257d38ea47fa5d49075dc1eff",
+      "git_blob": "7e0b183cf5f7d37b18e4276652ea4ca7da5f41dd"
+    },
+    "review-optional-seed-variance/source-reading-scope.json": {
+      "bytes": 34840,
+      "LF": 858,
+      "sha256": "9878db20c3e3cf6c0e980f5a9cee9b8882f6e436c4dbe8784bafded10cf15f45",
+      "git_blob": "4958e970558bf10cfe5c6df5193dd2fa932bcda3"
+    },
+    "review-optional-seed-variance/sources/AB.md": {
+      "bytes": 17631,
+      "LF": 190,
+      "sha256": "1e57a72ad99881038973ee954a50da68e2a96ab222b8816bdd2a150bcf1730a0",
+      "git_blob": "5064a1698a4e3740263a8551af4636c53aad7275"
+    },
+    "review-optional-seed-variance/sources/ABR.md": {
+      "bytes": 32930,
+      "LF": 259,
+      "sha256": "3fe18e20640b76dea97924ccb6c9b3e311935c9da854e5f784b669d8d0e0b555",
+      "git_blob": "2d43a968e3b31010a353da0f660b8d7b458863e6"
+    },
+    "review-optional-seed-variance/sources/AQ.md": {
+      "bytes": 23668,
+      "LF": 233,
+      "sha256": "67012dbec18b58db497806be2b6b72c34778fe9adb03418c6695109207fe7b0e",
+      "git_blob": "d569d931c9eda694c9b552eca4836286d9e47d72"
+    },
+    "review-optional-seed-variance/sources/AQ_freeze.json": {
+      "bytes": 1363,
+      "LF": 50,
+      "sha256": "ac4afa62446f1daba31a113e8bea6af5e23e7b0479d3a7cf17fd396107afe291",
+      "git_blob": "edde3b73e7a86f9b988c8a83ca6e2ebbd91cb55c"
+    },
+    "review-optional-seed-variance/sources/AQ_sources.json": {
+      "bytes": 32833,
+      "LF": 341,
+      "sha256": "5c6256a47e092dd67e1b4346b27ee8f4776c2f10e02e43853f0229dcae4b653e",
+      "git_blob": "a266e5475751bc7969963eda16e42a439a722699"
+    },
+    "review-optional-seed-variance/sources/CK.md": {
+      "bytes": 35663,
+      "LF": 352,
+      "sha256": "538d3954b3cbd1b86ce9d07b15f8549acf1174bd10e3c66ae0fd10e8f0f71cd7",
+      "git_blob": "e9be3d9d07824de95d8215ad5f3bcfaa3e8f75c6"
+    },
+    "review-optional-seed-variance/sources/CKR.md": {
+      "bytes": 32920,
+      "LF": 158,
+      "sha256": "680093e198b81f743112eed36ba7309bcd37fb802c05082bbadb2e7b1e5420fb",
+      "git_blob": "4529aba59292d3c041e87e1a4a995e8bec8118d3"
+    },
+    "review-optional-seed-variance/sources/DS.md": {
+      "bytes": 16882,
+      "LF": 224,
+      "sha256": "b6c5cf10a7515a1ff9e4123d78072e1807ff7f881ecddd81510896fd65acd9d9",
+      "git_blob": "03b4ffb22d40dee49adbe1887dd4b42f6bd1462d"
+    },
+    "review-optional-seed-variance/sources/DSR.md": {
+      "bytes": 22448,
+      "LF": 121,
+      "sha256": "71fae82ac2b0eda2cb5bf98b192e73c2262f50df4309acd46a888b3083272127",
+      "git_blob": "a4d1619520fedcfb0cf7a5f1462a714f42212575"
+    },
+    "review-optional-seed-variance/sources/FE.md": {
+      "bytes": 17033,
+      "LF": 215,
+      "sha256": "58dd809a96a399b0f42c1581ae5a33bbbb29ddf428dbc32ada47bc0e35c550c3",
+      "git_blob": "ad7106aa37f4f4c93936551281544bfd02c55d45"
+    },
+    "review-optional-seed-variance/sources/FER.md": {
+      "bytes": 16874,
+      "LF": 139,
+      "sha256": "c578f6ea7ba6eb49937ee5b1c35568532aa22ca370e9cfe1dd2ca9a7d45c4cd8",
+      "git_blob": "785fc45babbcec0e1648d93e2621050436a40b68"
+    },
+    "review-optional-seed-variance/sources/FM.md": {
+      "bytes": 18060,
+      "LF": 307,
+      "sha256": "616be76c80f1fcdb409dd86d67d75ff69b19a467e8d2bd397c8f0fa03b26e93a",
+      "git_blob": "0737ca3d32e3fbb2078b86e61830b2560bdb92c7"
+    },
+    "review-optional-seed-variance/sources/HP.md": {
+      "bytes": 23256,
+      "LF": 474,
+      "sha256": "d75ee9d401c23bdbf7189a3642e9bbc9fa2bf7f4db8860dbfbf0a10be8ab94cc",
+      "git_blob": "3c3876178ed92e47961d7ee0aaa6c2ab057ca9da"
+    },
+    "review-optional-seed-variance/sources/LQ.md": {
+      "bytes": 19739,
+      "LF": 267,
+      "sha256": "c4d0c3a670f17bfffa4f6e2510fb8722faae00c046cfd7a0300cea42836eda17",
+      "git_blob": "90b84607033aa38d92a7aed10fe3130232645c5f"
+    },
+    "review-optional-seed-variance/sources/LQR.md": {
+      "bytes": 36900,
+      "LF": 359,
+      "sha256": "43c2d3b22161a1675a043ecd0bab198b9192c3342672f6103ade6542a7bf1967",
+      "git_blob": "be7baf8942a0b6113d9387d9d46cff6cb630d3c7"
+    },
+    "review-optional-seed-variance/sources/MQ.md": {
+      "bytes": 23540,
+      "LF": 259,
+      "sha256": "d639a8e15dfa2e53b32eb2897c47356ae5d7819be010acf5fbf8aba3e34eebb1",
+      "git_blob": "8e5fd69b9242b64db58ab03184c484844b20202c"
+    },
+    "review-optional-seed-variance/sources/MQR.md": {
+      "bytes": 26847,
+      "LF": 199,
+      "sha256": "4dfb94092ec6d745e85381b4c0edb9e209cf88887132208b4b36d9fe03bf6759",
+      "git_blob": "6b2131cb508e7c1f4186f01b728aaafc4f71ab8f"
+    },
+    "review-optional-seed-variance/sources/MS.md": {
+      "bytes": 13754,
+      "LF": 314,
+      "sha256": "8dfb8091e30cbc05bdde1a392386517c14d1dee7418305b2feeb40c2d5ba1414",
+      "git_blob": "7561d5417e1bf8fe1140139ada40ab6290694c3d"
+    },
+    "review-optional-seed-variance/sources/OC.md": {
+      "bytes": 12855,
+      "LF": 382,
+      "sha256": "7c41d07541d86e864e59c92872ba75f2538e3f90132b910a8f10ebecf20f87d9",
+      "git_blob": "c63824888ac55f4063728e43da1e10a592d3295f"
+    },
+    "review-optional-seed-variance/sources/SG.md": {
+      "bytes": 8468,
+      "LF": 164,
+      "sha256": "1bbadb9814e272441096295fc158815b0e71328d513f84c28a67d9243356c67a",
+      "git_blob": "22771a99697143861cf82558d14db4f56ecc305f"
+    },
+    "review-optional-seed-variance/sources/SMV.md": {
+      "bytes": 26507,
+      "LF": 320,
+      "sha256": "af832b39fdc728d14af72ea154b7355084e924f6aa9278265feaf2077ccf50d3",
+      "git_blob": "9d80a942209825a94d220fdd08b539d8ab62752d"
+    },
+    "review-optional-seed-variance/sources/SMVR.md": {
+      "bytes": 29832,
+      "LF": 148,
+      "sha256": "b58c9a2bf3d9d41d7f85af7597cf74a7b0a984b4c79cd6631f783ddffa5fef80",
+      "git_blob": "6b3998f554ae6679033f3b202e07be4a2d737801"
+    },
+    "review-optional-seed-variance/sources/SX.md": {
+      "bytes": 23559,
+      "LF": 295,
+      "sha256": "f6e73ec51864c476da38e4ecebfd0e9b6f6e7d1153d4b43567c47463be198cff",
+      "git_blob": "037aa29e1b389c023648ee979052c218202579df"
+    },
+    "review-optional-seed-variance/sources/SXR.md": {
+      "bytes": 29917,
+      "LF": 250,
+      "sha256": "130e8969d2170e342987f23561b12f861d7eacdab696fad41f4014f1f8dec7f0",
+      "git_blob": "47d01ef2a14a033525ad54acef5d88420285987a"
+    },
+    "review-optional-seed-variance/sources/VC.md": {
+      "bytes": 21238,
+      "LF": 240,
+      "sha256": "b25e9d59f8174442aa67a749ce837d54cc6cef7ea163aa6e17e8aea8a58e75cd",
+      "git_blob": "efe7657d54822b4c6b62abf35a541e13fc6df355"
+    },
+    "review-optional-seed-variance/sources/VCR.md": {
+      "bytes": 25851,
+      "LF": 179,
+      "sha256": "18cf91e387dd14f593c781b3dfa81ff9dd4894e7f1f0774243a25f4146540f6e",
+      "git_blob": "90c7bac61e4d8ffa186d6ceb02553ac05f23c8f3"
+    },
+    "review-optional-seed-variance/sources/WX.md": {
+      "bytes": 27236,
+      "LF": 323,
+      "sha256": "cbf77fe9b5b1392e13342a50b785a726e5b3918e23a41dbe5aa2d7d2982f46b2",
+      "git_blob": "b3b0120663fcc0d70052790356d7f9bb1b4e3ac7"
+    },
+    "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-source-current-exhaustion.md": {
+      "bytes": 17033,
+      "LF": 215,
+      "sha256": "58dd809a96a399b0f42c1581ae5a33bbbb29ddf428dbc32ada47bc0e35c550c3",
+      "git_blob": "ad7106aa37f4f4c93936551281544bfd02c55d45"
+    },
+    "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-fixed-source-current-exhaustion.md": {
+      "bytes": 16874,
+      "LF": 139,
+      "sha256": "c578f6ea7ba6eb49937ee5b1c35568532aa22ca370e9cfe1dd2ca9a7d45c4cd8",
+      "git_blob": "785fc45babbcec0e1648d93e2621050436a40b68"
+    },
+    "current-six-degree-continuation/continuation5/sources/review-critical-collision-occupation-budget.md": {
+      "bytes": 16132,
+      "LF": 204,
+      "sha256": "d73bda32fa154b0fcf36a93a675d871e59374cf3ee79a04e2092059266d1813f",
+      "git_blob": "ca12d43445d50f0feb436b27764ddfc3c6705807"
+    },
+    "current-six-degree-continuation/continuation5/sources/review-critical-collision-occupation-stress-check.md": {
+      "bytes": 8999,
+      "LF": 84,
+      "sha256": "e3f8c544ce4aec6a8938c752ea53acbc8fb230ae5f6318ce0dda0210f313fa5e",
+      "git_blob": "4b8c3574b9d051b8ff9269c58898837c5eea40f5"
+    },
+    "current-six-degree-continuation/peer38/deletion-semigroup-marked-laplace.md": {
+      "bytes": 16882,
+      "LF": 224,
+      "sha256": "b6c5cf10a7515a1ff9e4123d78072e1807ff7f881ecddd81510896fd65acd9d9",
+      "git_blob": "03b4ffb22d40dee49adbe1887dd4b42f6bd1462d"
+    },
+    "current-six-degree-continuation/peer38/review-deletion-semigroup-marked-laplace.md": {
+      "bytes": 22448,
+      "LF": 121,
+      "sha256": "71fae82ac2b0eda2cb5bf98b192e73c2262f50df4309acd46a888b3083272127",
+      "git_blob": "a4d1619520fedcfb0cf7a5f1462a714f42212575"
+    },
+    "current-six-degree-continuation/continuation3/peer40/review-same-source-stopping-core-cloud.md": {
+      "bytes": 32920,
+      "LF": 158,
+      "sha256": "680093e198b81f743112eed36ba7309bcd37fb802c05082bbadb2e7b1e5420fb",
+      "git_blob": "4529aba59292d3c041e87e1a4a995e8bec8118d3"
+    },
+    "current-six-degree-continuation/continuation4/peer42/predictable-vacuum-seed-cost.md": {
+      "bytes": 21238,
+      "LF": 240,
+      "sha256": "b25e9d59f8174442aa67a749ce837d54cc6cef7ea163aa6e17e8aea8a58e75cd",
+      "git_blob": "efe7657d54822b4c6b62abf35a541e13fc6df355"
+    },
+    "current-six-degree-continuation/continuation4/peer42/review-predictable-vacuum-seed-cost.md": {
+      "bytes": 25851,
+      "LF": 179,
+      "sha256": "18cf91e387dd14f593c781b3dfa81ff9dd4894e7f1f0774243a25f4146540f6e",
+      "git_blob": "90c7bac61e4d8ffa186d6ceb02553ac05f23c8f3"
+    },
+    "current-six-degree-continuation/continuation6/sources/mixed-schwartz-odd-moment-comparison.md": {
+      "bytes": 23540,
+      "LF": 259,
+      "sha256": "d639a8e15dfa2e53b32eb2897c47356ae5d7819be010acf5fbf8aba3e34eebb1",
+      "git_blob": "8e5fd69b9242b64db58ab03184c484844b20202c"
+    },
+    "current-six-degree-continuation/continuation6/sources/review-mixed-schwartz-odd-moment-comparison.md": {
+      "bytes": 26847,
+      "LF": 199,
+      "sha256": "4dfb94092ec6d745e85381b4c0edb9e209cf88887132208b4b36d9fe03bf6759",
+      "git_blob": "6b2131cb508e7c1f4186f01b728aaafc4f71ab8f"
+    },
+    "current-six-degree-continuation/continuation6/sources/review-susceptibility-growth-adoption.md": {
+      "bytes": 8468,
+      "LF": 164,
+      "sha256": "1bbadb9814e272441096295fc158815b0e71328d513f84c28a67d9243356c67a",
+      "git_blob": "22771a99697143861cf82558d14db4f56ecc305f"
+    },
+    "published-batch54/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/adaptive-bubble-sum-and-pathwise-obstruction.md": {
+      "bytes": 17631,
+      "LF": 190,
+      "sha256": "1e57a72ad99881038973ee954a50da68e2a96ab222b8816bdd2a150bcf1730a0",
+      "git_blob": "5064a1698a4e3740263a8551af4636c53aad7275"
+    },
+    "published-batch54/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-adaptive-bubble-sum-and-pathwise-obstruction.md": {
+      "bytes": 32930,
+      "LF": 259,
+      "sha256": "3fe18e20640b76dea97924ccb6c9b3e311935c9da854e5f784b669d8d0e0b555",
+      "git_blob": "2d43a968e3b31010a353da0f660b8d7b458863e6"
+    },
+    "current-six-degree-continuation/continuation5/collision-mass-laplace-quantile.md": {
+      "bytes": 19436,
+      "LF": 265,
+      "sha256": "417185f613857948ac1eca79f996b46e1dcb7389cf2d1cedced8a27a1311b07d",
+      "git_blob": "f93514bfb68d7d2dcdd05fa5422447de93945098"
+    },
+    "current-six-degree-continuation/continuation5/collision-mass-laplace-source-identities.json": {
+      "bytes": 28808,
+      "LF": 350,
+      "sha256": "80fbfa26fa7b6f013d38d2c4798b5d720253e6ee7522a383df1e4af946c59e42",
+      "git_blob": "2a8d67bbbe0ae78f72e231e10d7f8cb21c2297b1"
+    },
+    "current-six-degree-continuation/continuation5/collision-mass-laplace-author-v1-freeze.json": {
+      "bytes": 979,
+      "LF": 24,
+      "sha256": "5775ea3f95f24c5fb44c12e96b88bdad359cead32cdaec3e4dd0f6a96209eeb6",
+      "git_blob": "8e636bab8ac7d4fca8e801614da7ee02c10fd7d7"
+    },
+    "seed-variance-collapse/frozen.json": {
+      "bytes": 1187,
+      "LF": 48,
+      "sha256": "e6b5fe6f072bade63a5a0f4e871cc61f383fe41469533be58946b5c3d1425308",
+      "git_blob": "8acd81425677c345d9f45f07e804f4b53909ecc8"
+    },
+    "review-optional-seed-variance/frozen.json": {
+      "bytes": 14129,
+      "LF": 399,
+      "sha256": "314b6b050ba701c3f21d9abde8892f2a52651d55fa112c0070eeadc3f86f25da",
+      "git_blob": "67492ad95ca014eb812f38d055f6e1c8082c39d9"
+    }
+  },
+  "unresolved_declared_paths": [],
+  "root_readback": "Complete author229/ledger190/freeze48 and complete independent review358/ledger1441/freeze399/AQbindings82. Root mathematical author, not independent reviewer. Twelve direct and22AQ sources plus48review artifacts rehashed; both AQ later adoption inversions checked. Exact root and reviewer fresh/retained/partial source histories kept distinct; no numerical or new all-primary audit."
+}

@@ -14,6 +14,8 @@
 
 ### 补充背景
 
+2026-10-08 UTC，第59批[SV可选种子方差降阶](work/optional-seed-variance-collapse.md)及[完整非作者审稿](work/review-optional-seed-variance-collapse.md)已采用。原同一Schwartz四自源扩充律中 E(F_R−μ_R)²≤Cχ_R^(3/2)，故归一化条件均值的L²差趋零；共同正窗口另由LQ与条件Markov取得。停止记录均值平方和正residual协方差的χ_R²预算仍未证，算子范数保持O(χ_R)，原无条件δ_R未取消。[来源与角色](input/optional-seed-variance-source-audit.md)、[AQ精确后来绑定](input/optional-seed-variance-intake/adoption-bindings.json)及[第58批回执](input/publication-batch58.json)已存。固定纯幂全网格全部矩与非高斯完整共形原始问题未解决。
+
 2026-10-08 UTC，第58批[CL条件current似然](work/conditional-current-likelihood-and-erasure-budget.md)及[完整独审](work/review-conditional-current-likelihood-and-erasure-budget.md)、[ST四点非次模反例](work/star-prediction-nonsubmodularity.md)及[完整独审](work/review-star-prediction-nonsubmodularity.md)已采用。原pair-source+vacuum下精确hard/erasure分解保留miss概率、删图相对原输出的χ²因子和负的似然增量平方；梳形图排除单分量常数inflation估计。四点原零场模型有严格次模缺陷141151/19203800，但实际gain361/12040<原hit7/16，较弱原current比较仍开放。[有理证书](checks/conditional-likelihood-star/README.md)、[来源角色](input/conditional-likelihood-source-audit.md)和[第57批回执](input/publication-batch57.json)已存。完整临界态恢复、正Binder幅度与固定纯幂全网格全部矩及非高斯共形目标未解决。
 
 2026-10-08 UTC，第57批[AQ实际探索分位](work/adaptive-bubble-quantiles-and-local-total-parity.md)与[完整非作者审稿](work/review-adaptive-bubble-quantiles-and-local-total-parity.md)已采用。原碰撞扩充律中，越界前停止给成本正分位；全空间平方核 bubble 为 O(√χ_R)，推出至少 c√χ_R 个不同残余分量。在同一正概率事件上，局部总奇边占据至少 cχ_R，且 cχ_R≤M_R,A_R≤Cχ_R，覆盖完整非负 Schwartz 自源及全部充分大实数 R。统一二阶预算、原无条件δ_R、单色native和完整hard恢复仍开放。[来源与角色](input/adaptive-bubble-quantile-source-audit.md)、[第56批回执](input/publication-batch56.json)及[此前论坛核验](input/forum-observation-batches54-56.json)已存。固定纯幂全场/全部矩与完整非高斯共形目标仍未解决。

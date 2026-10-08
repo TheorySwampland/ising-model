@@ -8,6 +8,19 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 最新可选种子降阶：两个条件均值的归一化等价
+
+第59批[SV正文](work/optional-seed-variance-collapse.md)及[完整非作者审稿](work/review-optional-seed-variance-collapse.md)已采用。在原 Schwartz 同源碰撞律的精确扩充上，保留单根 bubble 的 coverage 方差界得到
+\[
+ E(F_R-\mu_R)^2\le C_f\chi_R^{3/2},
+ \qquad
+ \|(F_R-\mu_R)/\chi_R\|_2
+ \le C_f\chi_R^{-1/4}=O_f(R^{-1/3})\to0.
+\]
+\(F_R=E[M_R\mid\alpha,S]\)，\(\mu_R=E[M_R\mid\alpha]\)；完整查询记录包含零，初始余图删除查询边而保留顶点。先固定每个实数 \(R\) 完成外体积极限。共同正分位另由 LQ 加条件 Markov 得到。
+
+此改进只付清可选种子引起的较小方差项。\(E\mu_R^2\) 与正 residual 协方差余项的 \(\chi_R^2\) 预算仍开放；同分量平方项保留 \(\Lambda_R=O(\chi_R)\)，原无条件 \(\delta_R\) 未取消。原始非高斯共形联合目标仍未解决。[精确来源、角色与采用范围](input/optional-seed-variance-source-audit.md)、[冻结全文](input/optional-seed-variance-intake/frozen-manuscripts.json)及[第58批回执](input/publication-batch58.json)同时保存。
+
 ## 最新硬观测界面：原条件似然与严格次模性反例
 
 第58批采用 [CL条件current似然](work/conditional-current-likelihood-and-erasure-budget.md)及[完整独审](work/review-conditional-current-likelihood-and-erasure-budget.md)、[ST四点反例](work/star-prediction-nonsubmodularity.md)及[完整独审](work/review-star-prediction-nonsubmodularity.md)。正系数目标的原 pair-source 加 vacuum 分量律 \(Q_Z\) 下，完整 erasure 的 hard gap 满足
