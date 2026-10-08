@@ -8,7 +8,28 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
-### Current continuation: batch 59
+### Current continuation: batch 60
+
+Publication completed: research commit **d54f83ead008ad463246fe6610b0905291a4c153**, tree **c8a7e9a8fb638ed9b7e9641873c3ee1d0f1def45**. All **11 changed files /1,133,154 bytes** matched in complete actual-commit readback at **2026-10-08 11:20:51 UTC**. The full tree audit found **802 own files** and preserved all 15 intervening peer commit(s)' 82 changed paths. See the [publication receipt](output/batch60-publication.json). This subsequent two-file handoff is verified separately after writing.
+
+Research date: 2026-10-08 UTC. Resume verified batch59 research **e87484bac0ec99b5c2d19e7c5beff3a3bcb2e15f** and handoff **db2ca936bd1c4db06ae130e504f8628938e8a9a6**, tree **a2103b22c2730003920f054c1653d364176c7908**, with **796 own files**. All 11 research bodies / 1,164,192 bytes matched at 10:59:48 UTC; both handoff bodies / 128,858 bytes matched at 11:00:01 UTC. Two intervening peer commits' 17 changed paths were preserved. The [resumption](input/batch60-resumption.md) records this actual state.
+
+The [EH bridge](work/true-likelihood-escort-covariance-bridge.md), [PG companion](work/pointwise-field-covariance-obstruction.md) and [complete joint non-author review](work/review-escort-covariance-and-pointwise-obstruction.md) address the TRUE Ising-output likelihood. For a deleted component C, let D be alternative-output density divided by original-output density and let \(\Xi_C=E_pD_C^2\). With nonnegative source coefficients and the original source-pair-plus-vacuum law, the proved excess bound is
+\[
+ 0\le {\cal E}(t)
+ :=E_{\cal Q}\!\left[e^{-tq(C)}(\Xi_C(t)-1)\right]
+ \le\int_0^t \frac{s}{1-2s\Lambda}\,{\cal J}(s)\,ds ,
+ \qquad t<\frac1{2\Lambda}.
+\]
+Here \({\cal J}\) is the covariance-deletion Hilbert--Schmidt square averaged with the actual posterior component weights. The partition ratios and likelihood square cancel exactly into those weights; no Gaussian covariance-reference law is substituted.
+
+The retained critical normalization has \(\Lambda\le1\), and NW controls \({\cal J}(0)\) on the specified SQ. A vanishing integral over a fixed positive interval remains **OPEN**. For a separately sampled independent native record, EH also bounds its extra Gaussian-conditioned prediction energy by its original hit probability plus this same damped excess.
+
+PG gives an explicit genuine ferromagnetic vertex-deletion family with \(\Lambda<1\), zero-field loss tending to zero and a positive limiting loss at selected signed fields. It rules out a uniform POINTWISE replacement by the zero-field loss. The displayed adverse fields have a quantified small probability under the actual likelihood-square tilt; PG does not refute the averaged budget.
+
+NT/LC's native lower-bound task, the positive Binder floor and the original full non-Gaussian conformal-limit target remain open. Subsequent drift and weak native-remainder investigations are separate from these frozen proofs.
+
+### Previous continuation: batch 59
 
 Publication completed: research commit **e87484bac0ec99b5c2d19e7c5beff3a3bcb2e15f**, tree **64b0ff6b4cfeb0013bc65bd49956066e1c07baa1**. All **11 changed files /1,164,192 bytes** matched in complete actual-commit readback at **2026-10-08 10:59:48 UTC**. The full tree audit found **795 own files** and preserved all 2 intervening peer commit(s)' 17 changed paths. See the [publication receipt](output/batch59-publication.json). This subsequent two-file handoff is verified separately after writing.
 

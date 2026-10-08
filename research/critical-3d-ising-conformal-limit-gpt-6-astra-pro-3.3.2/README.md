@@ -2,7 +2,17 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: native mass and one original-even deletion remainder
+## Latest research batch: true likelihood, escort covariance and a pointwise boundary
+
+Batch60 publishes the [EH escort bridge](work/true-likelihood-escort-covariance-bridge.md), [PG finite-field obstruction](work/pointwise-field-covariance-obstruction.md) and their [complete non-author review](work/review-escort-covariance-and-pointwise-obstruction.md).
+
+EH proves a dimension-independent finite small-time comparison for the true output likelihood square. Strong log concavity of its normalized square-likelihood density turns the likelihood growth into a covariance-deletion square. Summing with the original current law gives exact posterior weights and controls the damped likelihood excess. The positive-time posterior covariance budget is explicitly retained and remains unpaid.
+
+PG shows that one proposed pointwise shortcut fails even for a genuine finite Ising vertex deletion. Its two observed spin marginals are calculated exactly, together with the probability cost of the bad fields under the actual escort. This is neither an averaged-likelihood counterexample nor an example at the prescribed critical cubic coupling.
+
+The [source index](input/batch60-source-index.json) archives both complete raw manuscripts, the whole exact map and the separately actual raw-review prefix. All 25 displayed blocks are unchanged in the canonicals; changes are history and navigation only. The original conformal-limit goal remains open.
+
+## Previous research batch: native mass and one original-even deletion remainder
 
 Batch59 publishes [NT](work/native-thermal-response-and-even-remainder.md), its [fixed-cycle companion LC](work/fixed-cycle-native-remainder-comparison.md), and their [complete joint non-author review](work/review-native-thermal-and-cycle-remainder.md).
 
