@@ -284,6 +284,8 @@ The estimate allows the Perron overlap to vanish as \(R\to\infty\). It proves ne
 
 Equation (4) bounds the order-\(1/2\) Rényi divergence by \(O(\log|W|)\). It does not upper-bound relative entropy, and does not assert that the two slice laws become close in total variation. The new conclusion is a polynomial finite-strip lower bound for a full spin affinity, obtained without passing through allocation coarse graining.
 
+The later [cylinder kink theorem](../work/cylinder-kink-response.md) extends local affinity to arbitrary signed transverse backgrounds and unequal plateau pressures in one free cylinder. A full signed transfer gap then gives controlled sharp segment products, periodic excess pressure, and a sparse-kink interaction remainder. Its shorter dwell scale uses Perron boundary vectors and the polynomial adjacent overlaps; its conclusions still retain finite free transverse width.
+
 ## Review interface
 
 The complete note and the companion cylinder estimate passed the [independent actual-file review](cylinder-perron-affinity-review.md), including the separator iteration and retained \(K/L\) prefactor, the \(28/9\) tail sum, the endpoint coefficient, the weighted logarithmic identity, the exact physical-slice bridge, and the scalar susceptibility bound. The compatible finite-strip transfer construction is used as an already reviewed dependency. The review preserves the finite-free-strip scope and found no correction.
