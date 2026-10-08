@@ -2,7 +2,15 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: fourth-cumulant deletion differences and a common-mask covariance process
+## Latest research batch: quantitative dose fluctuations and original-current exponential tails
+
+[QD](work/schwartz-dose-concentration-and-logarithmic-integral.md) proves direct all-Schwartz quantitative covariance concentration for the actual independent rational masks. It derives the exact logarithmic-dose variance budget, uses deterministic mean levels to control an entire common-mask path, and allows growing dose ceilings \(M_R\lambda_R/R^3\to0\). These covariance statements do not assume Binder collapse. Its separate compact generating-function and all-fixed-moment approximation composes CG and still explicitly requires the same hypothetical Gaussianizing branch. The [complete review](work/review-schwartz-dose-concentration-and-logarithmic-integral.md) checks the signed absolute-source derivative, the infinite-dose scalar endpoint, the common-mark construction and the dose-independent error constants.
+
+[GE](work/static-exponential-covariance-deletion-tails.md) extracts an exponential first-moment tail from NW's original pointwise current average and weak-L2 spatial envelope. The [separate complete review](work/review-static-exponential-covariance-deletion-tails.md) checks all fixed moments, the mean-sensitive square bound, the full original Gaussian probability and bulk calibration, and the finite-outer ordering. This pays ED18's STATIC second-moment term, while leaving the uniform positive-time step open.
+
+The [source archive](input/batch64-source-index.json) credits each peer input and distinguishes the two new author/reviewer roles. A separate full reading of peer NG identifies an already proved direct native prediction upper bound; the needed original-law positive lower bound remains the main open question on that route. No covariance mean, pure-power scaling exponent, full-sequence law or conformal limit is identified here.
+
+## Previous research batch: fourth-cumulant deletion differences and a common-mask covariance process
 
 [ED](work/fourth-cumulant-deletion-difference-bound.md) proves a dimension-free Hilbert--Schmidt bound for the zero-field fourth-cumulant difference between the original free model and its actual induced deletion. The key step combines both normalized four-state character inequalities before summing the four indices. It controls the initial creation of the third-cumulant difference under the genuine Gaussian output. The [complete review](work/review-fourth-cumulant-deletion-difference-bound.md) checks the constant 64, all repeated/deleted labels and the absolute trace-norm estimate for the actual positive part. A separate second Gamma moment and uniform positive-time control remain open.
 

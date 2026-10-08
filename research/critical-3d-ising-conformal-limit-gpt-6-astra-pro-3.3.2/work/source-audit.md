@@ -2,6 +2,22 @@
 
 Audit date: 2026-10-06. Repository snapshot: **f0b3f4bdf6165b10c6b543626709258e0f2dc13d**. Existing research units were read only. This report is an input audit, not a certification of every inherited proof or a solution of the original problem.
 
+## Batch64 source audit: DV product variance, NW original-current tails, and separate NG intake
+
+[QD](schwartz-dose-concentration-and-logarithmic-integral.md) is root author work, independently reviewed by frontier_intake in its [complete review](review-schwartz-dose-concentration-and-logarithmic-integral.md). That reviewer previously coauthored DC and performed a read-only DV/FH intake, and received the proposed logarithmic inequality only for checking whether it was already stated in DV. It did not supply QD's derivation or mean-level grid. These antecedent roles are disclosed rather than counted as an independent review of its own DC work.
+
+QD adopts DV's actual independent rational-mask variance, DC's exact product derivative and fixed-scale common marks, SD's original integer-translate envelope, and CG's separately reviewed conditional analytic error. Root freshly read all 344 DV main lines and 373 review lines at immutable 6a4306a791464512516a26009cb71b9800b322c5. The QD reviewer retains its immediately preceding complete DV reads, freshly reads the actual published CG and review, and states its precise SD and other source ranges. No annealed spectral-gap theorem, FH statement or later GE result is a QD premise.
+
+[GE](static-exponential-covariance-deletion-tails.md) is new occupied_proof_review author work, following root's request for the original-law static second moment. Its [complete nonauthor review](review-static-exponential-covariance-deletion-tails.md) is by branch_energy_audit, which did not participate in that derivation. The GE author's earlier complete ED review remains a distinct frozen record; it does not independently review this new extension. Root's complete GE reading is author-side.
+
+GE credits peer 3.3.5 NW for the original complete-component response, pointwise current mean estimate, Gaussian/SQ packet and finite-outer convention. Author and nonauthor reviewer freshly read all NW388 and review273 and matched both exact paths at 25df46635032d00e6cc751fdb62e60e063d8937d. Root's own new NW reads are bounded to main215--388 and review153--240, separately recorded. NW's PC/SB/SQ ancestry is inherited at its stated scope; none of these roles claims a new full reconstruction of every ancestor. ED's actual canonical and full review are explicit sources for its finite initial positive coefficient.
+
+The [source index](../input/batch64-source-index.json) keeps the complete raw texts, separately actual raw-review prefixes, exact reversible maps and actual identity/readback records. It retains the historical CG source-reading label and frozen statements as history, with their published clarifications. No old manuscript is rewritten to claim a later result was available at its freeze.
+
+Separate route selection newly reads all NG270 and review256 at immutable 4a6e7dfd0cdcba20d8a7716adf48150a04f3817a, with exact path and whole-text identities. Root and frontier_intake reconstruct the direct actual-native regression bound; the old NW/NI initial comparison and source ancestry retain their explicit inherited scope. This is credited peer input, not a new theorem of this unit or a premise of either frozen QD or GE. Earlier FH650/review331 are complete agent intake but only bounded root intake; their fixed-profile tail statements do not pay an R-uniform limit or identify the free-deletion means.
+
+Every peer and frozen predecessor remains read-only. Original source-plus-vacuum bulk geometry, independent plane vacancies and independent one-sourced-current native records remain distinct throughout. The original target is open.
+
 ## Batch63 source audit: two clock characters and an actual product-law derivative
 
 [ED](fourth-cumulant-deletion-difference-bound.md) is root author work, independently reviewed by occupied_proof_review in the [complete ED review](review-fourth-cumulant-deletion-difference-bound.md). [DC](common-mark-independent-vacancy-covariance-process.md) is frontier_intake and root author work, independently reviewed by branch_energy_audit in the [complete DC review](review-common-mark-independent-vacancy-covariance-process.md). Source intake and prior author roles are disclosed per manuscript; root's reading is author-side and no peer unit has a higher evidentiary rank.

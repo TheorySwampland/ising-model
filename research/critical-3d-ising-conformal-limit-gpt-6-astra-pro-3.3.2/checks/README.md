@@ -1,5 +1,13 @@
 # Reproducible finite mathematical checks
 
+## Batch64: quantitative dose and static tail verification
+
+The [QD nonauthor review](../work/review-schwartz-dose-concentration-and-logarithmic-integral.md) reconstructs QD1--QD17. It verifies the coefficient-one product variance inequality, the exact identity p(1-p)=alpha p-prime, domination by the ABSOLUTE-source mean response for signed covariances, singular integral endpoints, the fixed-R countable passage, and the direct original Schwartz budgets. It checks the deterministic first-hitting mean-level grid, constants independent of the dose ceiling, the all-moment branch assumption and actual mixed-spin generating function. The reviewer's earlier DC authorship and source-intake role remain disclosed; they are not a new independent review of DC.
+
+The [GE nonauthor review](../work/review-static-exponential-covariance-deletion-tails.md) reconstructs GE1--GE20. The critical check is the deterministic logarithmic low-kernel bound combined with the original pointwise first-moment estimate on the high-kernel part. It verifies the event-weighted exponential tail, the absence of an extra factor two in the square-moment identity, m=0, noninteger p, small exponential moments, diagonal lattice atoms, the full probability normalization and uniform observer/outer-box constants. The ED application evaluates each finite initial coefficient before the suprema and outer limsups.
+
+Complete frozen author texts and separately actual complete raw-review prefixes are archived. Canonical additions are limited to explicit history and review navigation; all 37 complete displays are unchanged. Final reviews preserve their raw prefixes byte for byte. No numerical experiment or arbitrary-covariance fixture supplies either proof. The [artifact report](batch64-artifact-report.json) records preservation and review separately from later actual publication and body readback.
+
 ## Batch63: fourth-tensor and common-dose process proofs
 
 The [ED nonauthor review](../work/review-fourth-cumulant-deletion-difference-bound.md) independently reconstructs ED1--ED19. It verifies the normalized two-character clock comparison, zero-embedded deleted slots before any repeated-charge cancellation, the three-pair minimum, all twelve contractions into Tr(B^2 S^2), and the constant 64 without matrix commutation. It then checks the original-output initial K-square coefficient, the full signed quadratic expansion, its actual positive part, and the 16-plus-64 estimate with the extra E Gamma^2 retained.

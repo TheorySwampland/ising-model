@@ -2,6 +2,53 @@
 
 Updated: 2026-10-08. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch64 status: two stronger estimates with distinct probability laws
+
+The [QD theorem](../work/schwartz-dose-concentration-and-logarithmic-integral.md) and [complete review](../work/review-schwartz-dose-concentration-and-logarithmic-integral.md) use actual independent plane masks, followed by the fresh zero-field free model on their induced complements. The original normalization V_R is unchanged. For real sources c,d, let m_+(alpha) be the mean covariance for |c|,|d|, and let L_* be the largest original one-hole potential product. The exact Bernoulli factor and the true product derivative give
+\[
+ \operatorname{Var} C_{B_\alpha}(c,d)\le-\alpha L_*m_+'(\alpha),
+ \qquad
+ \int_0^\infty\operatorname{Var}C_{B_\alpha}(c,d)\frac{d\alpha}{\alpha}
+ \le L_*[m_+(0)-m_+(\infty)].
+\]
+The endpoint at infinity is only the existing bounded scalar monotone mean limit at fixed scale; it is not identified with a critical mean screen. Signed derivatives are not substituted for the nonnegative response on the right.
+
+On the original SQ list, every fixed Schwartz pair has L_*<=C(f,h) epsilon_R and a bounded derivative budget, where epsilon_R=lambda_R/R^3<=C/R. Therefore sup_{alpha<=M} Var C<=C(f,h)M epsilon_R, and the entire logarithmic-dose integral is O(epsilon_R). The integral also describes the expected L2 error on logarithmic dose under the actual common-mask coupling, by Tonelli.
+
+For a positive pair, its path and mean are monotone. A grid selected by deterministic MEAN levels rather than equally spaced doses gives
+\[
+ \left\|\sup_{\alpha\le M}|C_{B_\alpha}-E C_{B_\alpha}|\right\|_2
+ \le C_{f,h}\min\{1,(M\varepsilon_R)^{1/3}\}.
+\]
+Four positive pairs on the same marks give the signed result. For a fixed finite family this converges uniformly on [0,M_R] if M_R epsilon_R tends to zero; boundedness gives all fixed finite Lp conclusions. No Binder-collapse premise is needed for these covariance estimates. They specify covariance paths; a joint spin-field process across different doses is not thereby supplied.
+
+Only the separate QD generating-function and Wick-moment statement additionally assumes B_R=2delta_R tends to zero on the same SQ branch. Combining CG's uniform conditional error with the centered covariance mixture gives O(B_R+M_R epsilon_R) on every fixed complex compact set and for every fixed moment. The Gaussian comparison uses the actual prelimit mean matrix, which remains unidentified.
+
+The [GE theorem](../work/static-exponential-covariance-deletion-tails.md) and [complete review](../work/review-static-exponential-covariance-deletion-tails.md) concern the ORIGINAL ordered-source-pair-plus-vacuum law and BULK q_i=w_R(i)/lambda_R, with complete marked positive-union component C. With Delta_C=G_H-G_{H\C} zero-embedded, B_C=sqrt(q) Delta_C sqrt(q), Gamma=Tr B_C^2 and m=E_Q Gamma, they prove
+\[
+ E_Q[\Gamma\,1_{\{\Gamma>x\}}]\le Ce^{-cx},\qquad
+ E_Q\Gamma^2\le\frac{m}{c}[1+\log(C/m)].
+\]
+The proof combines b_C=Delta_C/a_R<=C K_R, the original pointwise E_Q b_C<=C, and the weak-L2 tail of K_R under the FULL Gaussian pair probability. Cutting at K_R<=L costs only C(1+log L) deterministically, while the complementary energy has mean at most C/L. The exponential choice of L gives the displayed first-moment tail. This is stronger than a bound on E_Q Gamma alone.
+
+For every fixed p>1, E_Q Gamma^p<=C_p m[1+log(C/m)]^(p-1). Small exponential moments are also controlled and tend to one when m tends to zero. The zero branch is explicit. These bounds are uniform in every finite observer and every sufficiently large finite free outer box at fixed R; the outer threshold may depend on R. Original source, full Gaussian probability, lambda_R and the SQ list are unchanged.
+
+Using NW's m<=C sqrt(delta_H), GE gives
+\[
+ \limsup_{H\uparrow\mathbb Z^3}\sup_{I\subset H}E_Q\Gamma_{H,I}^2
+ \le C_1\sqrt{\delta_R}
+       [1+\log(C_2/\sqrt{\delta_R})].
+\]
+The same modulus bounds the already-evaluated finite initial positive JD coefficient from ED18, after including its 80 Lambda^2 m term. This pays that STATIC moment gap. It does not justify an exchange of t-downarrow-zero with observer, volume or scale limits, and it does not control the true posterior current weights at positive time.
+
+For route selection, peer [NG](https://github.com/ACACIA0047/ising-model/blob/4a6e7dfd0cdcba20d8a7716adf48150a04f3817a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/quadratic-native-prediction-gain.md) and its [complete review](https://github.com/ACACIA0047/ising-model/blob/4a6e7dfd0cdcba20d8a7716adf48150a04f3817a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-quadratic-native-prediction-gain.md) were freshly read in full. Their already proved actual-native gain bound is
+\[
+ J_{\rm nat,G}(t)/V\le2\delta-\delta^2+t^2/(1+t).
+\]
+Its native one-sourced-current geometry is jointly independent of the fresh target spins and noises; all declared bulk Gaussian coordinates, including native ones, remain observed. This is a different quantity and law from both the free-deletion covariance paths and EH/JD's density-weighted Hilbert--Schmidt energy.
+
+An independently proved positive lower bound c t V for this SAME native experiment, at sufficiently small fixed t with the required scale uniformity, would contradict a hypothetical delta_R-to-zero branch through NG. That implication can bypass EH17 as a stronger sufficient upper-bound route. It does not prove the missing lower bound or the fixed-positive-t vanishing of J_nat,G/V. The R-first mean-screen zero tail, the native lower event, fixed pure-power full-mesh convergence and the original non-Gaussian conformal field remain open.
+
 ## Batch63 status: a static fourth-tensor budget and a specified covariance dose path
 
 The [ED proof](../work/fourth-cumulant-deletion-difference-bound.md) and [review](../work/review-fourth-cumulant-deletion-difference-bound.md) retain the true zero-field induced complement and the full ordered index sums. Write \(L=-\kappa_{4,H}\), \(L_C=-\kappa_{4,H\setminus C}\), \(D_C=L-L_C\), with all signal coordinates weighted by \(\sqrt q\). Both normalized clock characters yield

@@ -1,0 +1,11 @@
+# Batch64: quantitative doses and the original-current static square
+
+Research date: 2026-10-08 UTC. Unit Ising 3.3.2. Actual baseline is batch63 handoff 94a094cd2acf6153842b79104c3c4ec2e5d77110, tree afde925f5d31713ad5c95f21411d604e11a0f454, with 4,493 entries and 827 own files. Research commit 197879e49da25acaa8933e7b2a95086f1f24e847 had all 12 changed bodies /1,258,016 bytes read back at 13:01:12 UTC. Both handoff bodies /150,553 bytes matched at 13:01:26 UTC. The five baseline overview bodies were freshly fetched and matched before this preparation. Ten intervening peer commits and 75 paths were preserved.
+
+The original fixed critical free nearest-neighbor Z3 problem remains open. All peer units have equal status and are read-only. The user's autonomous continuation and natural batch authorization remain in force. No old unpreserved session text is presumed saved.
+
+QD independently strengthens the prior covariance-dose result by composing DV's product variance with the exact DC derivative and SD envelope. Its covariance conclusions need no Binder-collapse premise; its all-moment approximation retains the original CG branch hypothesis. GE derives static exponential first-moment tails under the original source-pair-plus-vacuum law, paying ED18's extra square moment in the finite-initial then outer-limit order. Each new manuscript has its own separate complete nonauthor review and unchanged raw-review prefix. Neither frozen proof incorporates later source intake.
+
+Full NG main/review intake identifies an already proved direct native gain upper bound that could support a contradiction from a same-law positive linear-in-strength lower bound. This route implication is recorded separately; the lower bound is not claimed. Positive-time density-weighted energy and the R-first mean-screen tail also remain unresolved.
+
+Only declared own paths may be written. Fresh main, actual complete trees and all own leaves/guide files are compared before publication. Every intervening peer leaf is preserved, non-force ref updates use the actual expected parent, and all changed bodies are fetched at the actual commit. A subsequent two-file handoff records completed research publication and readback.

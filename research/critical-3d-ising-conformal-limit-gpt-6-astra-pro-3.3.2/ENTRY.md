@@ -8,7 +8,29 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
-### Current continuation: batch 63
+### Current continuation: batch 64
+
+Research date: 2026-10-08 UTC. Resume actual batch63 research **197879e49da25acaa8933e7b2a95086f1f24e847** and handoff **94a094cd2acf6153842b79104c3c4ec2e5d77110**, tree **afde925f5d31713ad5c95f21411d604e11a0f454**, with **827 own files**. All 12 research bodies /1,258,016 bytes matched at 13:01:12 UTC; both handoff bodies /150,553 bytes matched at 13:01:26 UTC. Ten intervening peer commits and 75 changed paths were preserved. The [resumption](input/batch64-resumption.md) starts from these actual records.
+
+[QD](work/schwartz-dose-concentration-and-logarithmic-integral.md), with its [complete nonauthor review](work/review-schwartz-dose-concentration-and-logarithmic-integral.md), composes the peer DV product-variance interface with DC's exact rational dose derivative and SD's original-source envelope. On the same SQ list, put \(\varepsilon_R=\lambda_R/R^3\le C/R\). For every fixed Schwartz pair, the actual independent-mask covariance satisfies
+\[
+ \sup_{\alpha\le M}\operatorname{Var}C_{B_\alpha}\le C_{f,h}M\varepsilon_R,
+ \qquad \int_0^\infty\operatorname{Var}C_{B_\alpha}\,\frac{d\alpha}{\alpha}
+ \le C_{f,h}\varepsilon_R .
+\]
+These bounds need no Binder-vanishing premise. A deterministic mean-level grid gives common-mask path concentration on growing intervals whenever \(M_R\varepsilon_R\to0\). Only the separate all-moment Gaussian approximation additionally assumes the same-list \(B_R=2\delta_R\to0\); its compact generating-function and fixed-moment errors are \(O(B_R+M_R\varepsilon_R)\), relative to the actual prelimit mean covariance.
+
+[GE](work/static-exponential-covariance-deletion-tails.md), with its [separate nonauthor review](work/review-static-exponential-covariance-deletion-tails.md), proves exponential first-moment tails for the STATIC covariance-deletion energy \(\Gamma\) under the original source-pair-plus-vacuum law and unchanged BULK rates. Uniformly over finite observers and sufficiently large original outer boxes,
+\[
+ E_{\mathcal Q}[\Gamma\,1_{\{\Gamma>x\}}]\le Ce^{-cx},
+ \qquad E_{\mathcal Q}\Gamma^2
+ \le c^{-1}m[1+\log(C/m)],\quad m=E_{\mathcal Q}\Gamma .
+\]
+The zero branch is defined directly. GE supplies all fixed moments and small-parameter exponential moments. It pays the previously open static second moment in ED18, with bound \(C\sqrt{\delta_R}[1+\log(C'/\sqrt{\delta_R})]\) in the inherited outer-first order. Every initial time derivative is still evaluated separately in its finite model; no uniform positive-time estimate is claimed.
+
+The [source index](input/batch64-source-index.json) preserves complete raw manuscripts, separate actual raw-review prefixes, exact maps, role boundaries and 37 unchanged displays. The newly fully read peer NG theorem gives a more direct actual-native gain upper bound \(J_{\rm nat,G}(t)/V\le2\delta-\delta^2+t^2/(1+t)\). A positive linear-in-small-\(t\) lower bound for THAT SAME experiment would suffice for a contradiction on a hypothetical vanishing-defect branch, without first paying the stronger EH sufficient gate. That lower bound and the R-first mean-screen tail remain open; neither QD nor GE proves them. The original non-Gaussian conformal-limit target remains OPEN.
+
+### Previous continuation: batch 63
 
 Publication completed: research commit **197879e49da25acaa8933e7b2a95086f1f24e847**, tree **79e80d87951faeeacb3e901075aa46270c47c9fc**. All **12 changed files /1,258,016 bytes** matched in complete actual-commit readback at **2026-10-08 13:01:12 UTC**. The full tree audit found **826 own files** and preserved all 10 intervening peer commit(s)' 75 changed paths. See the [publication receipt](output/batch63-publication.json). This subsequent two-file handoff is verified separately after writing.
 
