@@ -2,7 +2,32 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
-更新：2026-10-08 UTC，第73批GR经完整独立非作者审稿采用：原SQ假设δ_R→0并取同分支协方差子列，对固定有限宏观源的真实微观整平面条件律，已证平均W₂²高斯形状收敛、条件均值全部固定阶矩及协方差每个有限Lʳ收敛。零方差／奇异情形、全部重复标签和固定R实际条件乘积均保留。相邻微观响应、forced vacancy、极限迹恢复、native正下界及原固定纯幂共形目标未由此付出。**原始联合问题尚未解决。** [来源](../input/hard-plane-gaussian-rigidity-source-audit.md)、[第72批核验](../input/publication-batch72.json)。
+更新：2026-10-08 UTC，第74批TI经完整独立非作者审稿采用：原自然平面q与实际重新退火forced律下，TI8–TI9下界比较及固定尺度完整mask已证明，TI10定位微观平方余项。TI7只控制固定归一化光滑源的弱行列式证书，TI2保持共同J_->0和radius；热parity与原native的实验差异明确。尚无真实响应对mean的尺度下界、native正增益或完整共形极限。**原始联合问题尚未解决。** [来源](../input/thermal-parity-source-audit.md)、[第73批核验](../input/publication-batch73.json)。
+
+## 最新响应推进：真实退火格点与热 parity 接口
+
+第74批采用 [TI1–TI10](../work/thermal-parity-intake-and-ordinary-site-gap.md)和[完整独立非作者审稿](../work/review-thermal-parity-intake-and-ordinary-site-gap.md)。保持原自然平面 \(q_i=w_R(i)/\lambda_R^{\rm pl,G}\)、各自重新退火的 forced 两态及原 off-plane 正源。在固定 \(R,A\) 满足 \(Aq^*\le1\) 的实际法则下，
+\[
+\Delta_i=\varrho_i\operatorname{Cov}_{\mu_i^-}(Z\theta Z,\cosh H_i)
+\ge\varrho_i\sinh^2\beta_c(a_i^2-b_i^2),
+\]
+\[
+-\mathcal A_R'(\alpha)
+\ge \frac{\sinh^2\beta_c\,\operatorname{sech}^2(6\beta_c)}4
+ \sum_iq_i(a_i^2-b_i^2).
+\]
+有限 twin／GKS 展开、重复物理标签和固定尺度完整 mask 的通过已付；自身导数产生第二个 \(\varrho_i\)，不能省略。
+
+TI7 复用 PS12 的零 activity 较弱行列式证书：仅对 \(c_x=f(x/R)/\sqrt{V_R}\)、固定非负光滑紧支撑半空间 \(f\) 及原源包络，右端的和为 \(O_f(R^{-1})\)。该上界不控制真实完整响应。TI10 的
+\[
+\operatorname{Cov}_{\mu_i^-}(Z\theta Z,\sigma_a\sigma_b)
+=E[c^2+2zmc]+\operatorname{Cov}(z^2,m^2)
+\]
+定位还需控制的微观项；\(c\ge0\) 不赋予另两项非负性。
+
+peer 热 parity、signed endpoint 和完整 queried-zero stopping 成果按原 law、归一化和限序接入；实际 retained loss 的正 entropy 比例予以保留。TI2 的信息重构率明确保留共同物理 coupling 下界 \(J_->0\) 和有限 kernel 半径。没有把这些不同实验直接等同于 VT 或 native。后来的 CP16、三端口 variance、charged／compensation 和 pinned-GHS 去重，另存[有限范围 native intake](../input/thermal-parity-intake/native-parity-and-charged-response-intake.md)，其中没有新的正下界定理。
+
+[来源审计](../input/thermal-parity-source-audit.md)、[冻结原文与采用映射](../input/thermal-parity-intake/frozen-manuscripts.json)、[精确来源及各自阅读范围](../input/thermal-parity-intake/source-identities.json)、[第73批核验](../input/publication-batch73.json)。需支付的仍是真实 forced-law response 对 mean 的足够下界，或原 native 同实验的正增益；正 Binder、迹恢复、固定纯幂全序列非高斯共形目标仍开放。
 
 ## 最新条件律推进：真实整平面的高斯刚性
 

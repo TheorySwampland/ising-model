@@ -8,6 +8,31 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 最新响应推进：真实退火格点与热 parity 接口
+
+第74批采用 [TI1–TI10](work/thermal-parity-intake-and-ordinary-site-gap.md)和[完整独立非作者审稿](work/review-thermal-parity-intake-and-ordinary-site-gap.md)。保持原自然平面 \(q_i=w_R(i)/\lambda_R^{\rm pl,G}\)、各自重新退火的 forced 两态及原 off-plane 正源。在固定 \(R,A\) 满足 \(Aq^*\le1\) 的实际法则下，
+\[
+\Delta_i=\varrho_i\operatorname{Cov}_{\mu_i^-}(Z\theta Z,\cosh H_i)
+\ge\varrho_i\sinh^2\beta_c(a_i^2-b_i^2),
+\]
+\[
+-\mathcal A_R'(\alpha)
+\ge \frac{\sinh^2\beta_c\,\operatorname{sech}^2(6\beta_c)}4
+ \sum_iq_i(a_i^2-b_i^2).
+\]
+有限 twin／GKS 展开、重复物理标签和固定尺度完整 mask 的通过已付；自身导数产生第二个 \(\varrho_i\)，不能省略。
+
+TI7 复用 PS12 的零 activity 较弱行列式证书：仅对 \(c_x=f(x/R)/\sqrt{V_R}\)、固定非负光滑紧支撑半空间 \(f\) 及原源包络，右端的和为 \(O_f(R^{-1})\)。该上界不控制真实完整响应。TI10 的
+\[
+\operatorname{Cov}_{\mu_i^-}(Z\theta Z,\sigma_a\sigma_b)
+=E[c^2+2zmc]+\operatorname{Cov}(z^2,m^2)
+\]
+定位还需控制的微观项；\(c\ge0\) 不赋予另两项非负性。
+
+peer 热 parity、signed endpoint 和完整 queried-zero stopping 成果按原 law、归一化和限序接入；实际 retained loss 的正 entropy 比例予以保留。TI2 的信息重构率明确保留共同物理 coupling 下界 \(J_->0\) 和有限 kernel 半径。没有把这些不同实验直接等同于 VT 或 native。后来的 CP16、三端口 variance、charged／compensation 和 pinned-GHS 去重，另存[有限范围 native intake](input/thermal-parity-intake/native-parity-and-charged-response-intake.md)，其中没有新的正下界定理。
+
+[来源审计](input/thermal-parity-source-audit.md)、[冻结原文与采用映射](input/thermal-parity-intake/frozen-manuscripts.json)、[精确来源及各自阅读范围](input/thermal-parity-intake/source-identities.json)、[第73批核验](input/publication-batch73.json)。需支付的仍是真实 forced-law response 对 mean 的足够下界，或原 native 同实验的正增益；正 Binder、迹恢复、固定纯幂全序列非高斯共形目标仍开放。
+
 ## 最新条件律推进：真实整平面的高斯刚性
 
 第73批采用 [GR1–GR26](work/hard-plane-conditional-gaussian-rigidity.md)及[完整独立非作者审稿](work/review-hard-plane-conditional-gaussian-rigidity.md)。在原 SQ 上**假设**原 Gaussian 源的 \(\delta_R\to0\)，再于该分支内取协方差收敛子列。固定有限组半空间光滑源，始终以原 \(\sqrt{V_R}\) 归一化；令
