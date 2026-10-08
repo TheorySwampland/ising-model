@@ -2,6 +2,18 @@
 
 Audit date: 2026-10-06. Repository snapshot: **f0b3f4bdf6165b10c6b543626709258e0f2dc13d**. Existing research units were read only. This report is an input audit, not a certification of every inherited proof or a solution of the original problem.
 
+## Batch60 source audit: normalized escort and genuine finite deletion
+
+[EH](true-likelihood-escort-covariance-bridge.md) and [PG](pointwise-field-covariance-obstruction.md) are separately frozen frontier_intake manuscripts with root's disclosed direction and subsequent author-side checks. branch_energy_audit supplied the [complete non-author review](review-escort-covariance-and-pointwise-obstruction.md), preserving its earlier AF/NT/LC author roles. Unit labels do not confer proof priority.
+
+EH adopts the original NW likelihood and same-SQ zero-field response interfaces. Its ledger identifies the four exact 3.3.5 paths at 25df46635032d00e6cc751fdb62e60e063d8937d: NW main388/review273 and MT main548/review471. The author retains its preceding full NW reads and freshly reads both MT texts in full; the reviewer freshly reads all four and rederives the adopted formulas. MT's local weak spin perturbation does not supply EH's global output-escort covariance budget.
+
+The two primary inputs are Ding--Song--Sun arXiv:2107.09243v3 and the Brascamp--Lieb variance statement in Carlen--Cordero-Erausquin--Lieb arXiv:1106.0709v2. Author/reviewer and root read scopes are recorded separately. Root opened DSS setup/Theorem1.1/Corollary1.3 and its derivation, and CCL setup/variance statement/Theorem1.1 through parsed line154; it did not newly read CCL's entire proof or DSS's induction. The reviewer independently supplies the scalar-curvature semigroup argument needed by EH. No complete primary-history audit is asserted.
+
+PG derives its finite triangle, exact two-spin trace, covariance matrices and real escort-tail bound in full. EH is its notation/context source, not an additional hidden theorem; PG does not claim another read of EH's complete antecedents. The sequence varies a finite graph coupling and is explicitly outside the fixed critical cubic model.
+
+The [source index](../input/batch60-source-index.json) retains both complete raw texts, the whole actual raw-review prefix, complete canonical map, actual readback identities and final binding. Root read both new proofs and the complete review, with its contributor role retained. CA/P18, later JD drift and the weak single-even lower-bound work are separate. No new Forum message or numerical experiment is part of this batch.
+
 ## Batch59 source audit: native attenuation, complete component exchange and fixed cycles
 
 [NT](native-thermal-response-and-even-remainder.md) and [LC](fixed-cycle-native-remainder-comparison.md) are two separately frozen branch_energy_audit manuscripts with root's disclosed author-side direction, coupling/degree and cycle/limit checks. occupied_proof_review supplied their [complete joint non-author review](review-native-thermal-and-cycle-remainder.md), retaining its earlier PQ authorship and AF review role. Its new review is not a second independent review of its own PQ input.

@@ -1,5 +1,15 @@
 # Reproducible finite mathematical checks
 
+## Batch60: complete true-likelihood and pointwise-obstruction review
+
+The [joint non-author review](../work/review-escort-covariance-and-pointwise-obstruction.md) reconstructs EH1--EH17 and PG1--PG8, including the real likelihood direction, deleted-coordinate zero signals, normalized escort, covariance operator bound without a Loewner comparison, exact current-weight cancellation and independent-native condition.
+
+The separate unchanged raw objects are EH 44c174bd8929cfd1cbf79052ae1723455d7835fb (21365 B / 235 LF) and PG 7845865144eeec7ad7ca88785cc0a075f1591f29 (10357 B / 129 LF). Their combined raw-review prefix is separately actual 34874a27afc81fd724409466b6fec166ffabc6db (32222 B / 241 LF). Both raw verdicts are PASS with the stated finite/conditional boundaries.
+
+The actual canonicals are EH fcadb26f846610e5e80834f49844d4d065aa0119 (22226 B / 235 LF) and PG 19c8ca734e6e91e2f09c073911298c6a51a9c3f3 (11309 B / 129 LF). Actual joint map d7d28d98ac86be181bdcae28b5cccf08b367d084 (14371 B / 186 LF) records complete unique forward/inverse equality. Only EH raw lines 3/235 and PG 3/127/129 receive history/navigation additions; all 25 display blocks and other mathematical statements remain unchanged.
+
+PG's exact four-state weights, covariance matrices, nonzero limiting square, prior/output likelihood interval and two-dimensional Gaussian tail are verified analytically. No simulation, enumeration or new numerical test supplies either proof. The source index distinguishes the limited primary theorem readings from a new full-paper audit and records final canonical binding separately from publication.
+
 ## Batch59: two original-law manuscripts and the necessary scope repairs
 
 The [joint review](../work/review-native-thermal-and-cycle-remainder.md) independently reconstructs all NT1--NT20 and LC1--LC13 calculations and unnumbered claims. The two raw author objects stay separate: NT84d3c943d6a3b0394206d571a302dfd7c60f0487 (25278B/255LF) and LCc29721337ec0d0d6f5b8feaf12478991f039b67e (14447B/166LF). Its raw41638B/186LF prefix is separately actual5a01a573417e8405f05a934107c9d9c2353b97de.

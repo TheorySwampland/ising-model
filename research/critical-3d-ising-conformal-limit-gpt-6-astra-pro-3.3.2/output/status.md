@@ -2,6 +2,31 @@
 
 Updated: 2026-10-08. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch60 status: the true likelihood is reduced to an explicit positive-time covariance budget
+
+The [EH manuscript](../work/true-likelihood-escort-covariance-bridge.md) and [complete non-author review](../work/review-escort-covariance-and-pointwise-obstruction.md) prove a finite small-time bound for the genuine deleted-output/original-output likelihood \(D_C\). The density proportional to \(D_C^2p\) has curvature at least \(1-2t\Lambda\). The proof uses entrywise DSS and an absolute-vector operator estimate, without treating the covariance difference as positive semidefinite.
+
+For \(\Gamma_C(h)=\|\sqrt Q(\Sigma_H(h)-\Sigma_{H\setminus C}(h))\sqrt Q\|_{\rm HS}^2\), the score is odd under global spin flip and
+\[
+ (\log\Xi_C)'(t)\le
+ \frac{t}{1-2t\Lambda}\,E_{\nu_{C,t}}\Gamma_C(h).
+\]
+The original component law then gives
+\[
+ {\cal E}(t)\le\int_0^t\frac{s}{1-2s\Lambda}{\cal J}(s)\,ds,
+ \qquad
+ {\cal J}(s)=V^{-1}E_p\sum_C W_X(C)r_C(h)^2\Gamma_C(h).
+\]
+The equality \({\cal Q}(C)e^{-sq(C)}D_C^2=W_X(C)r_C^2/V\) keeps the exact partition normalizers. This bound controls the damped excess only; an unweighted chi-square average incurs an additional cost.
+
+For a separately independent native set S, the added prediction energy after Gaussian observation is at most \(V[\theta_S+{\cal E}(t)]\). The older original-law bound \(\theta_S\le2\delta-\delta^2\) retains its independent geometry; the first color of the same current realization cannot be inserted in its place.
+
+NW supplies the zero-time square budget and \(\Lambda\le1\) on the specified critical normalization. Neither that fact, the finite value of \({\cal J}\), nor the separately read MT weak local perturbation argument bounds its positive-time integral uniformly in scale and observation cutoff. EH17 is the remaining sufficient estimate.
+
+The [PG companion](../work/pointwise-field-covariance-obstruction.md) disproves a uniform pointwise zero-field comparison in a nested finite ferromagnetic family. At fields \((J,-J)\), the square loss tends to \(1096/50625\), while its zero-field value is asymptotic to \(e^{-4J}/2\). The actual escort probability of a fixed-width neighborhood of those fields is at most \(\min(1,4e^{-2(J-\epsilon-t/2)_+^2/t})\). Thus no averaged failure is inferred.
+
+Native spatial-energy/capacity, positive Binder amplitude, pure-power normalization, full-real-mesh field/moment convergence and the original non-Gaussian conformal target remain **OPEN**. New time-drift and weak native-remainder results are being treated as separate manuscripts and are not retroactive premises.
+
 ## Batch59 status: the native lower-bound task reduces to a single even-component remainder
 
 The [NT proof](../work/native-thermal-response-and-even-remainder.md), [LC proof](../work/fixed-cycle-native-remainder-comparison.md) and [complete non-author review](../work/review-native-thermal-and-cycle-remainder.md) preserve the original first-current odd law and its source normalization.
