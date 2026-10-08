@@ -2,7 +2,63 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: the exact finite deletion semigroup
+## Latest research batch: symmetric odd-mass comparison at every fixed moment
+
+Batch 39 proves a quantitative comparison in the **original critical self-source collision law**, detailed in the [WQ manuscript](work/self-source-odd-moment-reduction.md) and [separate reconstruction review](work/review-self-source-odd-moment-reduction.md). Fix a nonzero nonnegative f in C_c^infinity(R^3), retain f_R(x)=f(x/R), the four ordered physical marks including repeats, and the two original sourced currents. Their joining probability is still
+\[
+ \delta_R=\frac{D_R}{2V_R^2},\qquad
+ D_R=-\kappa_4\!\left(\sum_x f_R(x)\sigma_x\right).
+\]
+Write M_R=sum_{x in K}f_R(x), and O_R for the same weighted sum restricted to vertices of K incident to odd edges of n_1+n_2. This total-odd set is different from a native odd component of just one current.
+
+The proof extends WX's deterministic exploration kernel to the smooth weight f_R. For p'=19/100 and rho=5p'=19/20,
+\[
+ b_f(v)=f_R(v)+\sum_{\ell\ge1}(p')^{\ell-1}
+               \sum_{P:\,|P|=\ell} f_R(v+P),\qquad
+ \sum_v b_f(v)=121\sum_v f_R(v).
+\]
+The inner sum runs over all 6*5^{ell-1} nonbacktracking paths. Pair each path displacement u with -u. The first Taylor terms cancel; a global Hessian envelope, including outside the source support, proves
+\[
+ |b_f(v)-121f_R(v)|\le C_f R^{-2}h_R(v),
+ \qquad h_R(v)=e^{-\|v-Rz_0\|_1/R}.
+\]
+This is the full six-direction kernel. Finite-volume current exploration does not truncate its deterministic definition, so a box boundary does not destroy the symmetry.
+
+The actual-law exploration exponential controls
+\[
+ Z_R=M_R-\sum_{v\in\mathcal B_K}b_f(v),\qquad
+ E_{\widehat Q_R}e^{\lambda_f Z_R}
+ \le e^{24/4000}\frac{2M_{4,R}}{D_R},
+ \quad \lambda_f=\frac1{4000\|f\|_\infty}.
+\]
+The exact auxiliary joining cost is polynomial in R and therefore contributes only O(log R) to each fixed positive-part moment. Summing the deterministic kernel error gives C_f R. The retained chi_R>=cR^{4/3} bound then yields, for each **fixed finite** p>=1,
+\[
+ \|(M_R-121O_R)_+\|_p\le C_{f,p}(R+1+\log R)=o(\chi_R),
+ \qquad
+ \|O_R\|_p\le\|M_R\|_p\le121\|O_R\|_p+o(\chi_R).
+\]
+Thus uniform bounds for E M_R^p/chi_R^p and E O_R^p/chi_R^p are equivalent. First moments are already bounded; higher-moment budgets remain open. No uniform assertion as p grows or at p=infinity is made.
+
+A separate positive-source fourth-root comparison and the original hub-clearing identity give E_Qhat M_{h_R}<=C_f chi_R. Combining that first moment with the deterministic ceiling M_h<=C R^3 strengthens the quadratic error to
+\[
+ E_{\widehat Q_R}(M_R-121O_R)_+^2
+ \le C_f[\chi_R/R+(1+\log R)^2]=o(\chi_R^2).
+\]
+This sharper rate uses the observer comparison; the all-fixed-p criterion does not need it. It follows that the three uniform boundedness criteria
+\[
+ \sup_R b_R^{\rm SB}<\infty,\qquad
+ \sup_R E_{\widehat Q_R}M_R^2/\chi_R^2<\infty,\qquad
+ \sup_R E_{\widehat Q_R}O_R^2/\chi_R^2<\infty
+\]
+are equivalent, with b_R^SB the unchanged finite-box limsup of the normalized negative part of the weighted vacuum squared-loss remainder. None of these three bounds is proved here.
+
+For every fixed s>0 the same argument gives
+\[
+ \widehat Q_R(M_R>121O_R+C_fR+C_{f,s}\log R)\le R^{-s}.
+\]
+A lower quantile still requires separate lower-tail information on M_R. Unconditioning retains delta_R, and total-odd mass does not establish native energy or capacity. The complete original conformal-limit target remains open. The [source index](input/batch39-source-index.json) separates the substantive author revision from later canonical prose edits, and preserves exact sources and review roles.
+
+## Batch 38: the exact finite deletion semigroup
 
 Batch 38 supplies an exact process behind the averaged-loss identities. The [DS manuscript](work/deletion-semigroup-marked-laplace.md) and [complete reconstruction review](work/review-deletion-semigroup-marked-laplace.md) treat a finite loopless free zero-field ferromagnetic graph, inherited induced-domain couplings, and fixed nonnegative vertex rates g.
 

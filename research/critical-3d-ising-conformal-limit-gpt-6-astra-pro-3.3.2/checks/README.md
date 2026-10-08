@@ -1,5 +1,17 @@
 # Reproducible finite mathematical checks
 
+## Thirty-ninth batch: full-kernel symmetry and actual-law moment comparison
+
+The [WQ reconstruction review](../work/review-self-source-odd-moment-reduction.md) checks the complete revised proof and distinguishes its 20 tagged equations and 21 displays from the valid weaker first draft. Root and frontier_intake are contributors to the new mathematics. occupied_proof_review reconstructs it as a non-author; its prior source-review/authorship roles, separate DS hint and fixed-finite-p scope advice are disclosed.
+
+The mathematical checks include the complete ordered-mark law and its distinct original/auxiliary normalizers; the partial-revelation exploration bound before joining; fixed-R bounded passage of the full category record; the reflection involution of the full six-direction nonbacktracking kernel; the exact central second-difference formula; the global Hessian envelope at and outside source zeros; and the deterministic l1 error C_f R. They also include the exponential-tail integration for every fixed real p>=1 and the retained non-strict susceptibility growth.
+
+For the sharper L2 rate, the proof reconstructs positive-cone fourth-defect convexity and its fourth-root triangle inequality, the derivative mixed-source bound, an explicit integer-translation cover of the nonsmooth summable exponential observer, the global source potential bound at arbitrary hubs and the same-law observer mean. It uses a deterministic bound times a first moment, not an assumed observer second-moment estimate.
+
+The exact 17 replacements from the initial raw to the revised raw restore both full texts in either direction. They make substantive mathematical changes. A distinct three-paragraph revised-to-canonical map changes only roles, navigation and preservation/publication history; all 21 displays and 20 tags are byte-identical under this latter map. Hashes establish identity, not proof correctness.
+
+The [source index](../input/batch39-source-index.json) records complete proof readings and bounded source/primary scopes. The [artifact report](batch39-artifact-report.json) records reversible overview changes and navigation. No new numerical experiment, current truncation or optional graph enumeration is a premise. Publication is checked only after it occurs.
+
 ## Thirty-eighth batch: exact finite kernels and marked-law transforms
 
 The [complete DS reconstruction review](../work/review-deletion-semigroup-marked-laplace.md) checks all 25 displays and DS1--DS17, including complete-history conditioning, the exact jump rates, the locality requirement on the marked event, all normalization cancellations and repeated/absent physical marks. It separately reconstructs the product obstruction and the non-order-preserving-generator limitation.

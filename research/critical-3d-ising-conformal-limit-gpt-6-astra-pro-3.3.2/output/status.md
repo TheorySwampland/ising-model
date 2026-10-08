@@ -1,6 +1,6 @@
 # Current status
 
-Updated: 2026-10-07. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
+Updated: 2026-10-08. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
 ## Original obligations
 
@@ -11,6 +11,23 @@ Updated: 2026-10-07. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0
 | Non-Gaussian law | Open | No actual-model scale-uniform non-Gaussian witness has been supplied. |
 | Required OS properties of the final field | Open as a conjunction | The fixed-power final field is not constructed. Several inherited tangent-field packages retain their own hypotheses and review status. |
 | Smooth separated correlations and all allowed Möbius maps | Open | Covariance identification or scale invariance alone does not establish the higher conformal hierarchy. |
+
+## Thirty-ninth batch: total-odd and full-mass moment criteria
+
+For the original critical collision-conditioned law with fixed nonzero nonnegative smooth compactly supported f, the [WQ theorem](../work/self-source-odd-moment-reduction.md) proves
+\[
+ E_{\widehat Q_R}(M_R-121O_R)_+^2
+ \le C_f[\chi_R/R+(1+\log R)^2],
+ \qquad
+ \|M_R\|_p\le121\|O_R\|_p+C_{f,p}(R+1+\log R)
+\]
+for each fixed finite p>=1 and all sufficiently large real R, with O_R<=M_R. Since chi_R>=cR^{4/3}, both comparison errors are negligible at their stated susceptibility scales.
+
+The full six-direction path kernel is invariant under reflection, so its first Taylor term cancels. The all-fixed-p comparison then follows from a deterministic summed Hessian error and the original exploration exponential; the sharper quadratic rate additionally uses the proved same-law exponential-observer first moment.
+
+For each fixed p, full-mass and total-odd moment boundedness are equivalent. At p=2 the old SB finite-box negative-part criterion is equivalent as well. These are exact remaining targets, not newly established upper bounds. The p=1 budgets were already bounded by WX; p>1 remains open. A structural polynomial-probability comparison supplies no positive lower quantile without an additional input.
+
+The [review](../work/review-self-source-odd-moment-reduction.md) and [source index](../input/batch39-source-index.json) distinguish the substantively revised proof from the initial weaker estimate and preserve actual reading scope. The original unconditioned joining factor delta_R, native energy/capacity, positive non-Gaussian witness, pure-power full convergence and Möbius hierarchy remain unresolved.
 
 ## Thirty-eighth batch: a finite process and the unchanged moment gate
 

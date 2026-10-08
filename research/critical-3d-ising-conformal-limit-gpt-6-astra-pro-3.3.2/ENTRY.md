@@ -8,6 +8,25 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
+### Current continuation: batch 39
+
+Research date: 2026-10-08 UTC. The actual saved baseline is batch38 research **dc2f081faeb40e8d6db2e76f7d93ebbe9a9bde34** and handoff **27de8ece670f4357768bb7adb7c8ec5f64326607**, tree **576971fce8dcd62126cba6b05a314902a53bda09**, with **650 own files**. The [resumption](input/batch39-resumption.md) records the complete actual readbacks and recovery from the saved remote objects.
+
+The [WQ proof](work/self-source-odd-moment-reduction.md) and [separate reconstruction review](work/review-self-source-odd-moment-reduction.md) use the unchanged original critical self-source four-mark collision law. For fixed nonzero nonnegative smooth compactly supported f, let M_R be the full f_R mass and O_R the f_R mass at vertices incident to odd total-current edges. Reflection symmetry of the full nonbacktracking kernel gives a global error C_f h_R/R^2. Consequently,
+\[
+ E_{\widehat Q_R}(M_R-121O_R)_+^2
+ \le C_f[\chi_R/R+(1+\log R)^2]=o(\chi_R^2),
+\]
+and, for every fixed finite p>=1,
+\[
+ \|O_R\|_p\le\|M_R\|_p
+ \le121\|O_R\|_p+C_{f,p}(R+1+\log R)
+ =121\|O_R\|_p+o(\chi_R).
+\]
+All fixed-p susceptibility-scale moment criteria are equivalent on the same actual law. The p=1 budgets are already bounded by WX; for p>1 their boundedness is not established. At p=2 this adds the total-odd criterion to the exact existing SB negative-part criterion.
+
+The [source index](input/batch39-source-index.json) preserves the initial weaker WQ raw, the substantively revised raw, root's refinement and their exact 17-change map. Only the revised-to-canonical map is prose-only. Neither this comparison nor a future conditional moment bound removes delta_R=D_R/(2V_R^2), supplies native capacity, or solves the original non-Gaussian conformal-limit problem.
+
 ### Published continuation: batch 38
 
 Research commit **dc2f081faeb40e8d6db2e76f7d93ebbe9a9bde34**, parent **ee23e61089e68b4c16357afed83ebfe19d0f3e92**, tree **2f90864ba6fe0b7262cd0e45b9c9e5ec8dbb5c3c** is actually on main. All **10 changed files / 763,351 bytes** matched complete commit readback at **2026-10-08 04:25:09 UTC**; the research tree contains **649 own files**. Every undeclared path was preserved. The [publication receipt](output/batch38-publication.json) records this completed research check; its own handoff publication is checked separately after writing.

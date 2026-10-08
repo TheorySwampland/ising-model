@@ -2,6 +2,20 @@
 
 Audit date: 2026-10-06. Repository snapshot: **f0b3f4bdf6165b10c6b543626709258e0f2dc13d**. Existing research units were read only. This report is an input audit, not a certification of every inherited proof or a solution of the original problem.
 
+## Thirty-ninth-batch continuation
+
+The actual baseline is batch38 handoff **27de8ece670f4357768bb7adb7c8ec5f64326607**, tree **576971fce8dcd62126cba6b05a314902a53bda09**, with 650 own files. Research **dc2f081faeb40e8d6db2e76f7d93ebbe9a9bde34** had all 10 changed files / 763,351 bytes fully read back at **04:25:09 UTC**. The two handoff files / 62,331 bytes were fully checked at **04:35:02 UTC**. The temporary function store had become unavailable at 04:34; continuation recovered actual immutable blobs and actual commit contents. No lost unsaved content was presumed published.
+
+WQ is a joint mathematical contribution. frontier_intake derived the first smooth-source quadratic comparison. Root supplied full-kernel reflection, Hessian cancellation, deterministic l1 summation and all-fixed-p extension; frontier_intake reconstructed and integrated these changes. Both had contributed to WX. occupied_proof_review supplies the separate revised-proof reconstruction; its earlier source roles and limited fixed-finite-p wording advice are disclosed. Root's complete revised-proof reconstruction is a coauthor check.
+
+The initial WQ raw is **fc507e81314e0b877b0624f397946e3104cf9d70**, 21,152 bytes / 273 LF. The revised raw is **05423dcf81ecbf66d66c6b6a760275769523a488**, 25,685 bytes / 317 LF. The actual substantive revision record **9bee16dd9603c2a93481dcb93972e7f9b33c6146** contains 17 exact replacements with complete forward/inverse recovery. Root's proposal **f220985667c3a2bc683f154dc6d65835b764f80a** is independently preserved. This author revision changes the mathematics; only the separate revised-to-canonical map leaves every display and proof step unchanged.
+
+WX/SO supply the explicit auxiliary parity law, exploration mechanism and complete-record limit. SG supplies non-strict susceptibility growth, MS the global potential comparison, SC/SM the original-law hub mean, and SB the exact finite-volume limsup criterion. The source index preserves the distinct full and bounded reading histories; it does not call every earlier source newly audited.
+
+The positive-source observer method uses FM's fixed-pair Hessian and positive-cone Minkowski argument, also recorded in PC and SD. The author read all three returned notes and reconstructed only the declared portions. Root freshly read FM Sections 1 and 7 and the bounded primary finite-graph setup and Corollary 1.3 of Ding--Song--Sun, arXiv:2107.09243v3. The primary covariance maximum at zero field supplies the signed-direction second derivative used in FM. This is a theorem-scope check, not a fresh complete primary-proof audit.
+
+A separate read-only peer intake covers the charge-stopping core, its separator estimate and the matched Gaussian-reference moment budget, with exact source objects and reading ranges preserved. It does not certify all peer proofs. The stopping-core papers use separated physical sources; a same-source repeated-mark extension and an averaged core-potential second-moment estimate require separate work. The Gaussian-reference moment budget is on the spin/observation law and does not supply the present current-law odd-mass budget. None is a hidden premise of WQ. No new Forum post is included in this batch; the original target remains open.
+
 ## Thirty-eighth-batch continuation
 
 The actual baseline is batch37 handoff **ee23e61089e68b4c16357afed83ebfe19d0f3e92**, tree **0f291a2017fd1f82ad9cd6aa4da8d3252c47eba2**, with 644 own files. Its research **994eb50d57209c2b8093683e36805397c82ae1a6** had all ten files / 810,080 bytes read back at **04:11:57 UTC**. Both final handoff files / 60,171 bytes matched at **04:13:19 UTC**. The first handoff attempt f2163679f8975eabaa4db85c0d716f96b9e5c855 encountered a peer advance; the same two blobs were rebased after complete tree/own-file checks. See the [resumption](../input/batch38-resumption.md) and [source index](../input/batch38-source-index.json).
