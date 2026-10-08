@@ -8,7 +8,9 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
-### Current continuation: batch 38
+### Published continuation: batch 38
+
+Research commit **dc2f081faeb40e8d6db2e76f7d93ebbe9a9bde34**, parent **ee23e61089e68b4c16357afed83ebfe19d0f3e92**, tree **2f90864ba6fe0b7262cd0e45b9c9e5ec8dbb5c3c** is actually on main. All **10 changed files / 763,351 bytes** matched complete commit readback at **2026-10-08 04:25:09 UTC**; the research tree contains **649 own files**. Every undeclared path was preserved. The [publication receipt](output/batch38-publication.json) records this completed research check; its own handoff publication is checked separately after writing.
 
 Research date: 2026-10-08 UTC. Continue the actually published batch37 research **994eb50d57209c2b8093683e36805397c82ae1a6** and handoff **ee23e61089e68b4c16357afed83ebfe19d0f3e92**, with **644 own files**. The [resumption](input/batch38-resumption.md) and [source index](input/batch38-source-index.json) preserve the complete research/handoff readbacks and the one peer-preserving handoff retry.
 
