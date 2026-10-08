@@ -10,6 +10,8 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ### Current continuation: batch 49
 
+Publication completed: research commit **472fd74f18c1200ea51e901e61199aec39289567**, tree **4b884762874c62a115904d4c975912eaa01b67a3**. All **10 changed files /960,593 bytes** matched in complete actual-commit readback at **08:12:15 UTC**. The full tree audit found **731 own files** and preserved all ten intervening peer commits'60 paths, with no undeclared change. See the [publication receipt](output/batch49-publication.json). This subsequent two-file handoff is verified separately after writing.
+
 Research date: 2026-10-08 UTC. The actual baseline is batch48 research **4748908bcd2bf69f29c6a4c36d2f0b50e75d9115**, then verified handoff **e699deff0d38f084967f6e34cf74c397a7052f0a**, tree **17e56cf2d5a7a5f9c8dd199d889cabdf25c4eed6**, with **726 own files**. Ten research files /924,329 bytes matched at08:02:16 UTC; both handoff files /93,429 bytes matched at08:04:55 UTC. See the [resumption](input/batch49-resumption.md).
 
 The [TP proof](work/infinitesimal-erasure-three-pin-energy.md), with [complete non-author review](work/review-infinitesimal-erasure-three-pin-energy.md), extracts the exact infinitesimal coefficient of the original rational-erasure experiment above its complete mask-linear predictor. It is the weighted sum K_3 of the full nonlinear gains for unordered triples of distinct observed spins. For every positive strength,
