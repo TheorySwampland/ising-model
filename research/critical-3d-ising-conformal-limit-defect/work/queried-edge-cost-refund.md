@@ -181,7 +181,7 @@ For sufficiently small \(\tau>0\), (5a) gives the explicit version
 
 All statements use the complete stopping record and its vacuum remainder. Charged prefixes require their additional residual response. The exact baseline split, cost floor, and refund hold for the original critical law at each fixed \(R,W,\tau\); their passage uses bounded local quantities. No infinite exterior-current law is needed.
 
-The remaining source-scale problem is to control \(\mathbb E\mathfrak R_W(F)\) and the product \(\sqrt{\tau_R}\,\mathbb E N\). The small coefficient alone does not control a growing query count. Positivity of (9)–(10) and a nonzero continuum fourth deficit remain open. The original source profiles, thermal window, and staircase stay fixed.
+The later [full-window retained-cost theorem](query-full-window-cost.md) proves \(\mathbb E\mathcal M_{W_R}^{\mathrm{ret}}\ge cS(\tau_R)\) and \(\sqrt{\tau_R}\,\mathbb EN=o(\mathbb E\mathcal M_{W_R}^{\mathrm{ret}})\), also with the larger observer on the right. Thus the query correction is negligible relative to either retained mean, while the retained cost cannot be \(o(S)\). A useful fixed-fraction upper bound relative to \(S\), positivity of (9)–(10), and a nonzero continuum fourth deficit remain open. The original source profiles, thermal window, and staircase stay fixed.
 
 The subsequent [local vacuum entropy bound](local-vacuum-entropy.md) proves \(B(f)\le C\sum_e f_e^{3/2}\) for nonnegative finite-support tangent cooling, using a local maximal-function comparison. It improves the budget for nonuniform amplitudes; uniform cooling still gives \(B(\tau\mathbf1_W)/\tau\le C\sqrt\tau\,|W|\).
 

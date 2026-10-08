@@ -4,6 +4,8 @@ Research date: 2026-10-08. Under the original four-profile critical law, the ret
 
 The subsequent [query-boundary concentration theorem](query-boundary-concentration.md) strengthens the mean comparison to an exponential moment linking the retained boundary and deep query count. In the same original law, window, and staircase, the retained loss is at least \(c\log R/\tau_R\) with probability \(1-O(R^{-2})\). This remains a bound at the guaranteed contact scale, with no fixed-fraction comparison to the actual positive entropy term or conclusion about the refunded bracket.
 
+The later [full-window retained-cost theorem](query-full-window-cost.md) removes the boundary-strip error and proves \(\mathbb E\mathcal M_{W_R}^{\mathrm{ret}}\ge cS(\tau_R)\) for the actual entropy term. It also makes the query-refund remainder negligible relative to either retained mean. The earlier proofs remain valid; a useful fractional upper bound and the compensated bracket's sign remain open.
+
 ## Original record and thermal geometry
 
 Keep the four original fixed nonzero nonnegative smooth profiles, their product endpoint weights and common normalization, and the prescribed homogeneous critical free state. Let \(\zeta_0\) be the complete charge-stopping record law and \(F\) its queried edge set, with revealed residues \(\eta_e\), including queried zeros. The [complete stopping rule](charge-stopping-core.md#fixed-law-and-stopping-rule) exposes an active connected graph containing all four sampled physical marks; all its edges belong to \(F\).

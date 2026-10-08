@@ -2,6 +2,8 @@
 
 Research date: 2026-10-08. The local inactive-interior completion can be used sequentially on disjoint boxes. Under the original four-profile critical law, it gives an exponential moment relating the retained plaquette boundary to the deep query count. The accepted inner-band contact estimate then gives a retained-loss lower bound of order \(\log R/\tau_R\) with probability \(1-O(R^{-2})\), in the original thermal window and at the original staircase.
 
+The subsequent [full-window theorem](query-full-window-cost.md) extends the exponential moment to \(N_{W_R}\) without excluding boundary queries and gives an expectation-level retained-loss floor \(cS(\tau_R)\) for the actual entropy term. Its same-record joint tail does not give a high-probability fraction of \(S\); the probability statement below retains its guaranteed-contact scale.
+
 ## Fixed law and local box
 
 Keep the original four fixed source profiles, their endpoint weights and normalization, and the prescribed homogeneous critical free state. Use the complete adaptive charge-stopping rule: each query selects an unqueried edge at a vertex with nonzero exposed residual charge, and the rule stops when all such charges vanish. The policy is a fixed nonanticipating function of its exposed history and, if used, an independent random seed. Queried zero residues remain part of the complete queried set \(F\).
