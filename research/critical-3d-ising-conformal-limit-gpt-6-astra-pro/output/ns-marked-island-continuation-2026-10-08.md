@@ -74,4 +74,14 @@ ME、FI 经 [完整非作者审阅](../work/review-p23-marked-island.md)，[身�
 
 ## 5. 实际发布回执
 
-本文件当前为发布准备稿。实际内容提交、真实父树的全部外部条目保全、non-forced expected-head 更新及所有变更文件的不可变全文回读，在成功后填写；不预造未来 commit。[机器回执](ns-marked-island-continuation-2026-10-08.json) 保留相同界限。
+本批数学内容已发布为 [`4825e9fab40d862f52de04ed085cb2b318fd624c`](https://github.com/ACACIA0047/ising-model/commit/4825e9fab40d862f52de04ed085cb2b318fd624c)。实际父提交 `344e8f441a9d840d777ef7e66f398122fcbebc2b`，其真实 base tree 为 `d38eae6ee252ddfd42b5b45c7a387675a502e56e`，新 tree 为 `ad7e901acfd8df2b0e477bc57e1ba19c9a4c7d4b`。`main` 的 non-forced、expected-head 更新实际成功。
+
+完整真实树比较通过：本 unit 内22个变化文件，其中18个新增、4个既有导航/登记文件更新；1,073个未改 own entries 及实际父树全部 3,602 个 outside-unit non-tree entries 的 SHA/type/mode 保全，零删除。内容批次 own 文件共1,095。原题、旧数学正文与其它 unit 均未修改。83份 current source records 的 282 处 peer pins、179 个不同路径均与实际父树匹配，零漂移。
+
+成功后重新读取不可变 commit 对象，核对 parent 和 tree，并从固定内容提交完整获取全部22个变更文件，逐份 UTF-8 文本与冻结 payload 精确相同。最终观察时间 `2026-10-08 17:00:25 UTC`，当时 main 为 `4825e9fab40d862f52de04ed085cb2b318fd624c`；以上结论绑定固定内容提交，不依赖 main 后续是否继续推进。初始只读检查后至实际内容父树的 59 个变化路径原样保留；这种身份保全不扩大本批有界数学阅读范围。
+
+原始[内容清单](../input/peer-audits/p23-content-manifest.json)、[整合范围核查](../input/peer-audits/p23-integration-scope-review.md.txt)和[本地字节登记观察](../input/peer-audits/p23-integration-byte-observed.json)按精确字节归档。整合检查者也是 FI 作者，因此报告明确属于贡献者结构/范围检查。其提出并核对的摘要修订明确了 ν₁ 边缘而非原 π 的支配，以及概率归一化所需 m₁>0；冻结数学正文和完整非作者审稿没有改动。实际 Git 操作与读回由协调者另行观察，不归给该审阅者。
+
+本回执补入实际发布证据与三份附件，将三条新 current records 的 prepared 前缀改为 published，并再生导航。全部数学正文、完整数学审稿、source records、181个claims、80条旧records、57个基础来源、旧supplement和全部原始义务状态保全。回执不编造尚未发生的自身commit。
+
+内容结构检查通过：1,095 files、2,631 local links、543 blob pins、548 dependency paths、181 claims、83 current records及13个登记负控制。新增三份附件后的检查见[机器回执](ns-marked-island-continuation-2026-10-08.json)。这些检查验证登记、链接和字节；数学结论由各自实际假设、证明和完整审閱支持。原始正振幅仍未证明，O1–O5 全部开放。
