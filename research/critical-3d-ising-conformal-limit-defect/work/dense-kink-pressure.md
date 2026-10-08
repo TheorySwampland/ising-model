@@ -158,6 +158,8 @@ The excess cost per longitudinal row is at least \(cr/T\), or \(c/2\) times the 
 
 The canonical proof first passes each finite insertion to full space and then takes its packet pressure limit. At fixed period, the common packet endpoint estimate also gives \(p_T=\lim_Wp_{T,W}\). The term \(M p_W\) in (10) retains every plateau factor. The two constant words have no interface cost and relative pressures \(0\) and \(Tp\); both vanish in the canonical straight unit-shift geometry.
 
+The [dilute normalization theorem](dilute-kink-normalization.md) complements this lower bound with a logarithmic upper cost for a two-block period. It extracts the canonical isolated-excursion self-cost monotonically as the other gap grows, gives a quadratic dilution rate, and controls growing periodic and finite words after their specified isolated self-costs are removed.
+
 ## Bare zigzag obstruction
 
 In that actual straight geometry, let \(I_N=\{1,3,\ldots,2N-1\}\). There are \(N\) unit bulges separated by one unchanged row, with complete sign-field closure at each bulge. Equation (9) gives

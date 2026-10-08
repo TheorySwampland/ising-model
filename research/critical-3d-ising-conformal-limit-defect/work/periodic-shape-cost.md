@@ -212,6 +212,8 @@ If the packet increment is multiplied by \(t\in[0,1]\), the comparison kernel is
 
 This is a finite-block estimate. Regularity of \(p(t)\) is treated separately in [softened-pressure-regularity.md](softened-pressure-regularity.md); no such regularity is needed in the proof above.
 
+The [dilute kink normalization](dilute-kink-normalization.md) uses this packet error together with an exact two-block transfer comparison. It gives a sine-product dilution bound, a logarithmic periodic upper cost, and canonical pressure and finite-insertion limits after the actual isolated-excursion self-costs are subtracted.
+
 ## Actual straight-line displacement
 
 Use the geometry and normalization of [line-shift.md](line-shift.md):
