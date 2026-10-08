@@ -2,7 +2,7 @@
 
 Date: 2026-10-08. Starting repository revision: `220b5e1`. The unit's `ENTRY.md`, `input/README.md`, and complete `input/problem.md` have been read. The full bulk proposition remains the target; starting the unit is not a substitute for solving that proposition.
 
-This record preserves successive research decisions. Statements of what remained open at an earlier stage are superseded by the later continuation sections and the current [status](../output/status.md). The latest results transport the higher-replica remainder under the actual positive source law, identify a global compensated-kernel budget, and control finite thermal information loss through complete parity. The original-window retained mean now has a positive fraction of the actual entropy term, while the full exact isolated-tree ensemble remains exponentially suppressed relative to the response. Reflected sparse physical profiles admit fixed-strength mutual plane likelihood and susceptibility transport. The leading thermal cancellation, a useful upper retained-cost fraction, the homogeneous defect endpoint, and the complete bulk proposition remain unresolved.
+This record preserves successive research decisions. Statements of what remained open at an earlier stage are superseded by the later continuation sections and the current [status](../output/status.md). The latest results give polynomial integrated capture by a full-kernel charged-leg certificate, thermally cap the net deletion compensation, and extend fixed-strength plane transport to substantially denser reflected profiles. The actual-source remainder has tree and cycle positivity but a negative noncubic calibration; explicit subexponential transcript families have vanishing deficit capture. A useful remaining cap-to-entropy bound, critical-endpoint response transfer, the original cubic remainder sign, the homogeneous defect endpoint, and the complete bulk proposition remain unresolved.
 
 ## First question
 
@@ -1182,12 +1182,73 @@ The matching-law susceptibility theorem and either actual density's second momen
 
 The susceptibility remains defined in its own baseline, the profiles may stay fixed as \(N\) grows, and the conclusion holds in both directions. This is an \(r\)-th moment rate, so the norm has exponent \(-1/(2r)\). Geometric \(q>e^{4\beta_c}\) already suffices for all these transported fixed moments. Dense or nonsymmetric profiles and the homogeneous fixed-strength endpoint remain outside the result. The [nonparticipating source and canonical audit](symmetric-sparse-plane-renyi-review.md), [second technical review](symmetric-sparse-plane-renyi-second-review.md), and research-lead reconstruction passed. The batch is committed at `c9ebd8c`.
 
+## Full-kernel charged-leg continuation
+
+The [charged-leg theorem](../work/parity-charged-leg-response.md) supplies a certificate outside the isolated-tree obstruction. In the complete averaged Gram form, three auxiliary charge shifts cancel their signed overlaps into the derivative of the ordinary star product. All incident features, the vacuum parity normalizer, and the four original independent source weights remain. The direct-sum Cauchy--Schwarz bound gives a normalized certificate \(0\le z_R\le\delta_R\).
+
+Both denominator masses can be compared to the same averaged star mass. The unchanged staircase suppresses one ordinary leg while the other two retain their critical upper bounds. This yields
+
+\[
+\int_0^{\tau_R}z_R(u)\,du\ge cR^{-6},
+\qquad
+\frac{\int_0^{\tau_R}z_R(u)\,du}
+{\int_0^{\tau_R}\delta_R(u;W_R)\,du}\ge cR^{-7}.
+\]
+
+These statements concern capture by the new certificate; the total logarithmic loss already has a larger lower bound. Its separate critical-endpoint inequality still contains the ordinary-leg response sum. No polynomial endpoint collar floor or pointwise fraction along cooling is proved. The [nonparticipating proof review](parity-charged-leg-certificate-review.md) and [disclosed-contributor transfer audit](parity-charged-leg-integration-review.md) passed. The batch is committed at 4b310b1.
+
+## Polynomial sparse transport continuation
+
+The [new physical-plane theorem](../work/polynomial-sparse-plane-transport.md) uses whole-profile reflected affinity and the tail budget
+
+\[
+q_n=2K_{\rm IR}^2\sum_{i,j>n}
+\frac{|\delta_i\delta_j|}{(a_i+a_j)^2}.
+\]
+
+Finite \(q_0\) constructs both actual square-root density limits, identifies the canonical laws, and gives mutual absolute continuity and probability transport of the matching finite-source susceptibility. Summable \(q_n\) bounds both relative entropies. Polynomial heights \(D\lceil j^s\rceil\) give entropy \(O(D^{-2})\) for \(s>3/2\) and every prescribed susceptibility moment of order \(r\ge1\) for \(s>r+1\). The latter follows from squared Hellinger event tails and the optimized matching-law stretched-exponential tail.
+
+Near-linear heights \(D\lceil j(1+\log j)^\gamma\rceil\), \(\gamma>1/2\), already give equivalence and probability transport. The single subexponential profile \(D[j+\lceil e^{(\log(j+1))^2}\rceil]\) supports both entropies and all fixed susceptibility and positive-part log-likelihood moments. Neither example receives a likelihood power-moment assertion from this proof; the earlier stronger Rényi theorem retains its own spacing condition. The homogeneous row endpoint remains outside the finite quadratic budget. The [nonparticipating proof and canonical review](polynomial-sparse-plane-transport-review.md) and [development-participating technical review](polynomial-sparse-plane-transport-second-review.md) passed. The batch is committed at cea3ad1.
+
+## Certified transcript continuation
+
+The [admissible record theorem](../work/admissible-transcript-budget.md) retains the actual joint-color law and exact source-connection normalizer. Every complete successful cylinder contains a queried open source path, so allocation finite energy and the conditional FK bound give an exponential atom cap. Marking all four original endpoints retains the weighted enumeration budget \(\mathcal N_\pi\), rather than a cardinality under a substituted endpoint law.
+
+At source separation at least \(\rho R\), the selected signed contribution is at most \(C\mathcal N_\pi R^4e^{-\rho kR}\). The original star lower bound cancels the pair normalizers in its ratio to the actual deficit and gives \(C\mathcal N_\pi R^6e^{-\rho kR}\). Thus subexponential weighted families capture a vanishing fraction of the actual deficit. This does not restrict implicit aggregation over exponentially many histories, assume positivity of each summand, or construct an infinite-volume transcript law. The fixed-scale large-box tail is taken before the mesh limit; independent policy seeds are conditioned on first. The [independent complete proof and transfer review](admissible-transcript-mass-review.md) passed. The batch is committed at e14b4c4.
+
+## Actual-source sign continuation
+
+The [combined sign theorem](../work/parity-source-remainder-sign.md) retains the positive projected source lift. On every finite tree, exact edge-vector conditioning and the four independent weighted source sums give
+
+\[
+\mathbb E_{\widehat\mu}H_B
+\ge(x_B-m_B)^2(x_B^2+2m_Bx_B+3m_B^2)\ge0
+\]
+
+for every even character. On a general graph, a fused source instead identifies the bond remainder with \(m_e^3/(4m_f)\) times the conditional covariance discarded by the full parity observation. That positive semidefinite covariance matrix can have negative off-diagonal entries. A strongly coupled complete-graph calibration gives an exact negative value; an exact pendant construction preserves the entire physical core lift while separating all four source marks and leaving the probe disjoint.
+
+The companion four-cycle calculation remains positive throughout its coupling interval, even where its source Walsh coefficient changes sign. The negative example is noncubic and outside critical domination; neither calibration decides the original critical cubic sign. The [nonparticipating structural review](parity-source-remainder-sign-review.md) and [separate nonparticipating cycle review](parity-cycle-remainder-sign-review.md) passed, with development contributions distinguished.
+
+## Compensated retained-cost continuation
+
+The [new compensation theorem](../work/retained-cost-compensation.md) retains the cooled deleted mean in the original entropy identity. Cavity monotonicity makes its contribution helpful in the one-sided difference, without a uniform thermal modulus for perforated graphs. With the original record law and \(\epsilon_e=\tau^{-1}\int_0^\tau[v_c-\nu_e(u)]\,du\),
+
+\[
+\delta_0\ge
+\left[S(\tau)-\mathbb E\sum_{e\in W_R}
+\min\{\ell_e(F),\epsilon_e\}\right]_+.
+\]
+
+The sharper integrated minimum and explicit clipped prediction and distance observers are retained. Their full-vacuum fallback is exactly \(B_0^{W_R}(\tau)/\tau\). Each queried edge has the exact thermal cost \(\epsilon_e\). The original plaquette witnesses then save a fixed positive fraction of actual \(S\) from the old correction; the actual cap also discounts the baseline retained mean by a fixed fraction for small \(\tau\). Retained bridges admit an exact additional refund, with the original policy and entropy unchanged.
+
+The old raw retained-loss lower floor remains true but does not obstruct this net compensated improvement. The remaining aggregate cap's useful upper fraction of \(S\), and the bracket's sign, are still missing. The [genuinely nonparticipating proof and canonical review](retained-cost-compensation-review.md) passed all formulas and both narrow old-result pointers. The batch is committed at 149c875.
+
 ## Next research input
 
-For the bulk, the retained deletion correction now has a positive mean fraction of the actual entropy term, while its query-refund remainder is negligible relative to the retained mean. A useful next estimate must give an upper fraction below one or sharpen the compensated comparison. The parity route has a global \(\ell^3\) response budget and an actual-source \(\ell^2\) budget for the compensated kernel error. Its leading energy shift and pair-covariance term still need a quantitative comparison; distant source excess alone supplies no collar transfer. Exact isolated trees remain exponentially suppressed even with their full normalizer. Richer incident-feature ensembles and connection estimates that respect the actual conditional law remain open. No profile, critical law, or prescribed staircase has been replaced.
+For the bulk, the compensated deletion identity now has a thermally clipped correction with a strict improvement over the raw retained mean. Its next missing input is a useful upper fraction of the actual entropy term for the remaining aggregate cap or observer. The full-kernel charged-leg certificate has polynomial integrated capture; reaching the critical endpoint requires a lower estimate for its ordinary-leg response sum. Explicit subexponential transcript enumeration cannot supply a fixed fraction, while implicit aggregation and connection estimates respecting the actual conditional law remain available. No profile, critical law, or prescribed staircase has been replaced.
 
-The higher-replica moment theorem now supplies the previously missing source-law remainder estimate. Finite thermal entropy loss and one-kernel recovery follow in a separate weak diffuse experiment, whose complete discrete observation is not the continuum parity white noise. Neither result supplies a nonzero original spin fourth amplitude or reaches the original cooling staircase.
+The parity route retains its global \(\ell^3\) response budget and actual-source \(\ell^2\) compensated-kernel budget. The leading energy shift and pair-covariance term still need quantitative comparison. Tree and cycle positivity do not settle the original critical source's remainder sign, and the negative noncubic example only excludes a graph-uniform sign mechanism. Finite thermal entropy loss and one-kernel recovery remain separate weak diffuse results. None supplies the required original spin fourth amplitude.
 
-For the defect, longitudinal localization controls the half-diagonal truncation and complete conditional covariance difference. Identifying the native inverse-square tail still requires the retained growing junction covariance. Extreme hole fugacity recovers the interval normalization without determining the large-length corner cost. Fixed-strength susceptibility transport now holds for sufficiently sparse reflected physical profiles, while the homogeneous endpoint still needs further spatial control. The native second inverse-gap endpoint, logarithmic homogeneous endpoint entropy and ribbon tension, shape Ward identification, fourth pressure differentiability, and a renormalized dense continuum theory remain open.
+For the defect, fixed-strength susceptibility transport now reaches near-linear reflected profiles in probability and polynomial profiles in each fixed moment under their respective hypotheses. A single subexponential profile supports every fixed order; the homogeneous endpoint still needs further spatial control. Longitudinal localization retains a growing junction covariance before the native inverse-square tail can be identified. Extreme hole fugacity recovers interval normalization without deciding its large-length cost. The native second inverse-gap endpoint, logarithmic homogeneous endpoint entropy and ribbon tension, shape Ward identification, fourth pressure differentiability, and a renormalized dense continuum theory remain open.
 
-The [parity remainder and recovery integration review](parity-remainder-recovery-integration-review.md) checks this continuation's navigation and scope. Earlier integration reviews retain their historical batch scope. Promotion and navigation did not rerun old calculations or completed proofs. Full-mesh bulk convergence, every Schwartz moment, the existential pure-power normalization, non-Gaussianity, and full Möbius covariance remain the unchanged completion requirements. The complete research goal remains active.
+The [charged response, compensation, and transport integration review](charged-compensation-transport-integration-review.md) checks this continuation's navigation and scope. Earlier integration reviews retain their historical batch scope. Promotion and navigation did not rerun old calculations or completed proofs. Full-mesh bulk convergence, every Schwartz moment, the existential pure-power normalization, non-Gaussianity, and full Möbius covariance remain the unchanged completion requirements. The complete research goal remains active.

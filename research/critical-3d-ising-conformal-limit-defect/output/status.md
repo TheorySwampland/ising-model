@@ -917,6 +917,28 @@ N^{-1/2}[1+\log(2N)]^{3/2}.
 
 This is the absolute \(r\)-th moment; its norm rate has exponent \(-1/(2r)\). The two backgrounds can remain fixed with full-strength increments as \(N\) grows, and the reverse direction uses the susceptibility defined in the reverse baseline. Only the density's second moment is needed, so geometric \(q>e^{4\beta_c}\) already suffices for every fixed transported susceptibility moment. The uniform row, dense mask, nonsymmetric profiles, and fixed-strength homogeneous endpoint remain outside this theorem.
 
+The [polynomial sparse transport theorem](../work/polynomial-sparse-plane-transport.md) obtains weaker likelihood integrability at substantially denser spacing. For the same reflected physical changes, set
+
+\[
+q_n=2K_{\rm IR}^2\sum_{i,j>n}
+\frac{|\delta_i\delta_j|}{(a_i+a_j)^2}.
+\]
+
+Finite \(q_0\) gives mutual absolute continuity of the actual complete-plane laws, with squared Hellinger tail at most \(q_n\) in both finite-prefix constructions. A finite-box reflected affinity identity controls a whole block of changes; square-root densities are Cauchy in each actual baseline, and canonical local stability identifies their limits. Finite-prefix density bounds give the event modulus
+\(Q(A)\le2e^{8\beta_cn}P(A)+2q_n\), with its reverse version. If \(\sum_nq_n<\infty\), both relative entropies are at most
+\((9+4\log4)q_0+32\beta_c\sum_nq_n\).
+
+For \(a_j=D\lceil j^s\rceil\), \(s>1\), the tail is \(q_n\le C_sD^{-2}(n+1)^{2-2s}\). Thus both entropies are \(O(D^{-2})\) for \(s>3/2\). Combining the event modulus with the matching-law susceptibility tail gives, for each fixed \(r\ge1\) and \(s>r+1\),
+
+\[
+\mathbb E_{\rm opposite}|U_N/V_N-1|^r
+\le C_{\beta_c,K_{\rm IR},s,r}\left[\varepsilon_N^{1/4}
++D^{-2}\{\log(1/\varepsilon_N)\}^{2r+2-2s}\right]\longrightarrow0,
+\qquad \varepsilon_N=\frac{[1+\log(2N)]^3}{N}.
+\]
+
+Both directions keep the susceptibility defined in its own baseline and the profiles fixed as \(N\) grows. Heights \(D\lceil j(1+\log j)^\gamma\rceil\), \(\gamma>1/2\), already give equivalence and transport in probability. The single subexponential profile \(D[j+\lceil e^{(\log(j+1))^2}\rceil]\) supports both entropies, every fixed positive-part log-likelihood moment, and every fixed susceptibility moment. No likelihood power moment above one follows from this proof. The near-linear example has no entropy or unbounded-moment claim; the homogeneous endpoint remains outside the finite-budget condition.
+
 ### Homogeneous finite observation
 
 The [pinned-pattern theorem](../work/pinned-pattern-line-transfer.md) directly observes the homogeneous softened-line family \(\mu_\theta\), \(0\le\theta\le1\), on any \(k\) physical spins in one fixed plane perpendicular to the line. Their transverse position and diameter are unrestricted. If \(P_\theta^D=\mu_\theta|_D\), then
@@ -1777,6 +1799,38 @@ The exact complete-record likelihood retains the same ratio after marginalizing 
 Both conclusions also hold with the larger observer in place of the retained mean. The whole refunded correction equals its retained mean times \(1+O(\sqrt{\tau_R})\). The same stopped-reveal proof gives
 \(\mathbb E\exp[a_\lambda^*N_{W_R}/600-\lambda B_{W_R}^\square]\le1\), where \(a_\lambda^*=-\log(1-\kappa_*+\kappa_*e^{-\lambda})\), for \(\lambda>0\). This joint record bound uses the full query count, but does not turn the expectation-level actual-\(S\) fraction into a probability assertion. A retained-cost upper fraction below one and the sign of the compensated bracket remain open.
 
+The [retained-cost compensation theorem](../work/retained-cost-compensation.md) now uses the actual cooled loss instead of discarding it. For the original record law, let
+\(\ell_e(F)=v_c-\nu_e^F(0)\) and
+\(\epsilon_e=\tau^{-1}\int_0^\tau[v_c-\nu_e(u)]\,du\le\epsilon_c(\tau)\).
+Cavity monotonicity gives the one-sided bound
+
+\[
+\ell_e(F)-\ell_e(u,F)
+\le\min\{\ell_e(F),v_c-\nu_e(u)\}.
+\]
+
+It bounds a signed difference; the baseline loss itself need not be small. The exact stopping identity consequently yields
+
+\[
+\boxed{\delta_0\ge
+\left[S(\tau)-\mathbb E_{\zeta_0}
+\sum_{e\in W_R}\min\{\ell_e(F),\epsilon_e\}\right]_+.}
+\]
+
+The sharper integrated minimum is also available. The sum of the edge-dependent thermal moduli is exactly the old full-vacuum fallback \(B_0^{W_R}(\tau)/\tau\). Clipping the baseline prediction and distance screens gives explicit observers \(\mathfrak A_{\boldsymbol\epsilon}\). Queried edges pay exactly \(\epsilon_e\), and each retained plaquette boundary saves at least \((c_\square-\epsilon_c)_+\) from its old edgewise observer. With \(k=\kappa_*/600\), the saving from the former correction is at least
+
+\[
+\mathbb E\mathfrak R_{W_R}+\epsilon_c\mathbb EN
+-\mathbb E\mathfrak A_{\boldsymbol\epsilon}
+\ge\frac{k(c_\square-\epsilon_c)_+}{2-\bar v_c(\tau)}S(\tau).
+\]
+
+For sufficiently small \(\tau\), the actual cap also satisfies
+\(\mathbb E\sum_e\min\{\ell_e(F),\epsilon_e\}\le(1-\gamma)\mathbb E\mathcal M_{W_R}^{\rm ret}\),
+where \(\gamma=kc_\square/[2(2-v_c)]>0\). This discount concerns the actual cap, not the possibly larger explicit observer. Retained bridges in \(\mathbb Z^3\setminus F\) have zero deleted vacuum degree at every cooling parameter and admit an additional exact refund without changing the policy or entropy.
+
+Thus the raw retained-cost lower fraction does not obstruct improving the net cooled compensation. A useful upper fraction of \(S\) for the remaining cap or observer, and the resulting bracket's sign, are still unproved.
+
 ### Cut orbit and parity response
 
 The [combined response theorem](../work/charged-cut-parity-response.md) preserves all four original smooth legs and the original thermal collar. Quotienting by a binary rotation inside one complete collar cut gives an exact derivative decomposition. The actual averaged within-orbit derivative, after normalization by the fourth deficit, is exponentially small:
@@ -1847,6 +1901,25 @@ Two further limits concern particular certificates. The [uniform-isolation cap](
 \]
 
 throughout the original cooling path. A complement-symmetric quadratic-form bound permits extra boundary features of label two; the label-one component still recovers each tree, so the enlarged sectors are disjoint. Exact sector parity odds and a boundary-size estimate supply an exponential gain without enumerating trees. A bounded local deletion tilt retains the same vertex set before positive countable exhaustion. The exact isolated source-fan sum likewise is at most \(Ce^{-cR}\bar c_R(u)\). These caps leave richer incident-feature ensembles and the actual response open. The [determinant lower bound](../msg/parity-pair-determinant-transfer.md) separately retains the difference of two current pairing masses. A Newton-kernel shell calculation makes one determinant factor vanish in each of the three pairing products, illustrating why propagator envelopes alone do not quantify that certificate; it is not an Ising counterexample.
+
+The [charged-leg response theorem](../work/parity-charged-leg-response.md) retains every incident feature of the full Gram kernel. Three auxiliary charge shifts cancel signed mixed overlaps into the derivative of the ordinary star product \(p_{\boldsymbol x}=G_{1,2}G_{1,3}G_{1,4}\). With all four original tuple weights and nonnegative edge weights \(b\), the exact direct-sum inequality is
+
+\[
+(D_b\mathfrak s_R)^2
+\le3(D_b\bar c_R)(D_b\mathfrak a_R),
+\]
+
+where \(\mathfrak s_R\) is the averaged star product, \(\bar c_R=D_R/(2A_R)\), and \(\mathfrak a_R\) is the sum of the three shifted character means. Along the original tangent cooling path this gives an explicit \(0\le z_R(u)\le\delta_R(u;W_R)\). Comparing both denominator masses to the same star mass, then using the unchanged staircase barrier, proves
+
+\[
+\int_0^{\tau_R}z_R(u)\,du\ge cR^{-6},
+\qquad
+cR^{-7}\le
+\frac{\int_0^{\tau_R}z_R(u)\,du}
+{\int_0^{\tau_R}\delta_R(u;W_R)\,du}\le1.
+\]
+
+This polynomial integrated capture lies outside the isolated-sector cap. It is a lower bound for the explicit certificate, not an improvement of the already larger total thermal loss. The critical endpoint inequality still contains an unevaluated ordinary-leg response sum; no pointwise fraction along cooling or polynomial critical-endpoint collar floor follows.
 
 ### Parity site field and thermal score
 
@@ -1931,6 +2004,25 @@ The original physical interval \([\beta_c/2,\beta_c]\) supplies the global lower
 
 At criticality \(|\varepsilon_R(0)|\le CR^{3/2}(1+\log R)^2\). This improves the upper allowance for \(\mathcal K_R(0)\) and the absolute error of its compensated form, without a sign or an improved absolute bound for the uncompensated kernel. A quantitative comparison of the two leading terms is still missing; the full response bound stays \(O(R^2\log R)\).
 
+The [actual-source sign theorem](../work/parity-source-remainder-sign.md) separately determines what can be inferred about the remainder's sign. On a finite free ferromagnetic tree, every even character \(Y_B\), with vacuum mean \(m_B\) and actual lifted source mean \(x_B\), obeys
+
+\[
+\mathbb E_{\widehat\mu}H_B
+\ge(x_B-m_B)^2(x_B^2+2m_Bx_B+3m_B^2)\ge0.
+\]
+
+The proof conditions independent edge vectors on their full parities and restores all four independently weighted source sums by their exact posterior mixture. For a general graph and the calibration source \((a,a,a,b)\), the remainder at a probe edge is
+
+\[
+q_e=\frac{m_e^3}{4m_f}\,
+\mathbb E_{\mathbb V}\operatorname{Cov}_{\mathbb V}(T_e,T_f\mid p),
+\qquad f=\{a,b\}.
+\]
+
+The conditional-covariance matrix is positive semidefinite, but its off-diagonal entries need not be positive. On a strongly coupled four-vertex complete graph, the opposite-edge value is exactly negative. Free pendant insertion preserves the entire core source lift and converts that example to four distinct source marks and a disjoint probe. This graph is noncubic and outside the critically dominated range.
+
+The companion four-cycle calculation has four distinct sources and positive actual-source remainder throughout its positive coupling interval, even where a source Walsh coefficient is negative. It excludes that coefficient-sign shortcut while preserving the positive cycle result. Neither finite calibration determines the original critical cubic remainder's sign or improves its already proved norm bound.
+
 ### Finite thermal information loss
 
 The [thermal information theorem](../work/parity-thermal-information-transfer.md) concerns actual ferromagnetic laws along \(J_u=J_0+ud\), with finite \(d\), \(0\le J_u\le\beta_c\), and a common positive coupling floor on its support. Write \(\mathbb V_u=\mu_u^{\otimes4}\), \(\pi_u\) for complete discrete site parity, and \(U_u=\operatorname{Var}_{\mathbb V_u}(\sum_ed_e\sum_jY_e^{(j)}\mid p)\). The new remainder moments imply \(\|U_u\|_{L^p(\pi_u)}\le Cp^4\|d\|_2^2\). The spatial determinant bound transports this conditional variance between different observed laws.
@@ -1973,6 +2065,10 @@ The same note gives exact path obstructions. For four ordered point sources sepa
 The [source-conditioned example](../msg/source-conditioned-color-obstruction.md) also prevents automatic reuse of allocation FKG after conditioning on the original plus connection. On an induced square with opposite sources \(a,b\), the two remaining allocation bits have covariance \(-[4(1+\cosh^2(2\beta))^2]^{-1}\) under that source tilt. Adding two leaves makes the conditional covariance of actual opposite-color pair connections strictly positive. Separate pendant branches retain four independent positive source groups and a nonzero joint connection event. These are induced cubic graphs at unchanged uniform coupling, including \(\beta_c\); permitted complete exploration histories have a different conditional law.
 
 The [squared-overlap example](../msg/overlap-capacity-fourpoint-obstruction.md) concerns \(K_B(u,v)=G(u,v)^2\), with \(v_u=\langle M_1\sigma_u\rangle\langle M_2\sigma_u\rangle\) and \(w_u=\langle M_3\sigma_u\rangle\langle M_4\sigma_u\rangle\). The coefficient-one proposal \(-\kappa(M_1,M_2,M_3,M_4)\ge2v^{\mathsf T}K_B^{-1}w\) fails for two pivots on an induced fourteen-vertex cubic graph at every positive uniform coupling. Its exact excess is the nonlinear even correction already retained by the full allocation formula. Four independent weighted pendant rays preserve the failure and original pair normalization. Neither this result nor source-conditioned association failure refutes the full critical lattice target, a smaller capacity coefficient, or an argument retaining the complete conditional correction.
+
+The [admissible transcript theorem](../work/admissible-transcript-budget.md) limits explicit complete-record certificates with their exact source normalization. A legal successful cylinder must contain a queried open source path. Allocation finite energy and the conditional FK edge bound give atom mass at most \(a_\beta r_\beta^{d_1(x,y)}\), where \(a_\beta=1-(1+e^{12\beta})^{-1}\) and \(r_\beta=a_\beta(1-e^{-4\beta})<1\). Source conditioning divides this by the actual source-connection probability; it is not replaced by an independent-color probability.
+
+For four independent source marks, let \(\mathcal N_\pi=\sum_{\boldsymbol x}\pi_{\boldsymbol x}\#\mathcal H_{\boldsymbol x}\) be the prior-weighted number of retained complete records. At original source separation at least \(\rho R\), the absolute selected signed contribution is at most \(C\mathcal N_\pi R^4e^{-\rho kR}\), \(k=-\log r_{\beta_c}\). Dividing by the actual positive normalized deficit and using the star lower bound improves this to a relative bound \(C\mathcal N_\pi R^6e^{-\rho kR}\). Thus a subexponential weighted family captures a vanishing fraction even when the actual deficit vanishes. Each fixed-\(R\) estimate holds on a sufficiently large free-box tail, controlling selected-contribution limsups before the mesh limit. Independent seeds are conditioned on first. No infinite transcript law, positivity of individual contributions, or obstruction to implicit exponential aggregation is asserted.
 
 ## Excluded shortcut
 
@@ -2143,6 +2239,11 @@ The finite deformation formula in the bridge note does recover a true lattice \(
 | Exact isolated tree and source-fan sector cap | [Full source and transfer review](../msg/parity-exact-tree-sector-review.md), including the separate research-lead audit, exact same-vertex-set normalization, and the distinction from richer ensembles |
 | Mutual sparse-profile plane likelihood and fixed-strength transport | [Nonparticipating source and canonical review](../msg/symmetric-sparse-plane-renyi-review.md) and [second technical review](../msg/symmetric-sparse-plane-renyi-second-review.md), retaining the reverse actual background, inverse-density measure, and homogeneous-endpoint exclusion |
 | Source-conditioned color and squared-overlap capacity obstruction | [Color review](../msg/source-conditioned-color-obstruction-review.md) and [capacity review](../msg/overlap-capacity-fourpoint-obstruction-review.md), including the scoped canonical pointers, uniform-coupling cubic realizations, and four independent source groups |
+| Full-kernel charged-leg response and polynomial integrated capture | [Independent complete proof review](../msg/parity-charged-leg-certificate-review.md) and [canonical correspondence audit](../msg/parity-charged-leg-integration-review.md), retaining all original weights and the open critical endpoint |
+| Polynomial sparse-plane equivalence, entropy, and susceptibility transport | [Nonparticipating proof and canonical audit](../msg/polynomial-sparse-plane-transport-review.md) and [development-participating technical review](../msg/polynomial-sparse-plane-transport-second-review.md), with both actual directions and distinct spacing thresholds |
+| Source-normalized complete transcript budget | [Independent proof and transfer review](../msg/admissible-transcript-mass-review.md), preserving the weighted record count, signed contribution, fixed-scale box tail, and unrestricted implicit aggregation |
+| Actual-source tree positivity, cycle positivity, and negative graph calibration | [Independent structural review](../msg/parity-source-remainder-sign-review.md) and [separate independent cycle review](../msg/parity-cycle-remainder-sign-review.md), including exact full-lift source separation and the original-model scope restriction |
+| Capped retained-cost compensation and bridge refund | [Nonparticipating proof review](../msg/retained-cost-compensation-review.md), including the signed difference, observer saving against actual entropy, actual-cap discount, and open remaining bracket |
 
 The [exact enumeration](../script/exact_check.py) and its [result](../work/exact-check.json) check 32,768 full moment-comparison chains and 128 FK partition identities across all 32 gauge classes of the cube at four rational values of \(\tanh K\). They also check the frustrated-square formulas. Arithmetic is exact; displayed decimal temperatures are not asserted to equal \(\beta_c\). The closed-loop certificate separately verifies its integer polynomial identities and rational sign bounds. These computations verify finite algebra, not the continuum or thermodynamic theorem. Already passed checks were not rerun without a new concern.
 
@@ -2150,13 +2251,13 @@ A separate [product-comparison investigation](../msg/covariance-product-check.md
 
 ## Next estimate
 
-The leading bulk question remains a lower bound for the four fixed smooth legs that stays positive at critical normalization. The retained deletion loss exceeds \(c\log R/\tau_R\) with probability \(1-O(R^{-2})\) in the original law. The full-window theorem further gives a positive expectation-level fraction of the actual entropy term and makes the query-refund remainder negligible relative to the retained mean. Progress through the refunded identity now requires a useful upper fraction below one, or a sharper compensated comparison; a negligible-retained-cost argument is excluded.
+The leading bulk question remains a lower bound for the four fixed smooth legs that stays positive at critical normalization. The raw retained deletion loss exceeds \(c\log R/\tau_R\) with probability \(1-O(R^{-2})\) and has a positive expectation-level fraction of the actual entropy term. The new compensated identity clips baseline losses by the thermal modulus, gives an explicit saving measured against that same entropy, and discounts the actual cap relative to the retained mean. The remaining task is a useful upper fraction of actual entropy for the clipped aggregate or another sharper signed compensation. The old raw-loss floor does not exclude such an improvement; the compensated bracket's sign remains unknown.
 
 The positive parity representation has full source support, an exact decomposition of every bond excess, and a global \(\ell^3\) bound for the complete thermal response. The resulting covariance-product norm gives a collective lower certificate, but that norm has no adequate lower estimate. A polynomial excess at the original distant source pairs still requires a transfer to the collar using more of the actual source formula. The actual-vacuum comparison law shows that the listed moment and entropy consequences, even with every exterior parity marginal retained, do not supply that transfer. The actual-source cut example excludes only a graph-uniform argument without the cubic geometry.
 
-The exact isolated tree ensemble now has an exponential cap even with the full exterior normalizer retained, throughout the original cooling path. A richer incident-feature ensemble or a different connection argument is required to pass that particular obstruction. Connected compulsory blocks still have an exponentially weak macroscopic certificate. Source-connection conditioning can destroy the allocation inequalities, and inverse squared-overlap covariance alone can overestimate the four-point deficit on uniform-coupling induced cubic graphs. These method restrictions do not refute the full critical model or its complete nonlinear conditional formula. Initial-cooling stability still requires \(u_RR^2\log R\to0\), while the prescribed \(\tau_R\ge c/R\) remains outside that regime; cooled entropy retains its \(O(R)\) fan cap.
+The exact isolated tree ensemble retains its exponential cap, but the full-kernel charged-leg certificate now captures a polynomial amount and fraction of the integrated response on the original staircase. Its critical spatial inequality leaves an ordinary-leg response sum to lower-bound; the integrated result alone gives no critical-endpoint collar floor. Connected compulsory blocks still have an exponentially weak certificate. Subexponential weighted families of explicit certified transcripts capture a vanishing fraction of the actual deficit, leaving implicit aggregation over many histories and the full nonlinear conditional formula available. Source-connection conditioning and inverse squared-overlap replacement retain their separate finite-graph obstructions. Initial-cooling stability still requires \(u_RR^2\log R\to0\), while the prescribed \(\tau_R\ge c/R\) remains outside that regime; cooled entropy retains its \(O(R)\) fan cap.
 
-The higher-replica remainder now has every moment and actual positive-source transport of order \(R^{3/2}\log^2R\) on the critical window. Its exact compensation identifies the mean kernel with a negative pair-covariance term up to that smaller error. The missing comparison is between the full source energy shift and that pair-covariance term; controlling the remainder alone gives no improved full-response order. The separate finite-perturbation information theorem reconstructs full four-copy laws from complete discrete parity in a weak diffuse regime, without reaching the source-conditioned problem or original staircase. The vacuum parity site's Gaussian contact limit still does not determine the original spin-field limit.
+The higher-replica remainder has every moment and actual positive-source transport of order \(R^{3/2}\log^2R\) on the critical window. Its exact compensation identifies the mean kernel with a negative pair-covariance term up to that smaller error. Tree positivity and the positive four-cycle calibration do not extend to all graphs: an off-diagonal conditional covariance is negative in the strongly coupled noncubic example even after separating all four marks. The original critical cubic sign remains open. The quantitative comparison between the leading full-source energy shift and pair-covariance term is still missing. Finite-perturbation recovery from complete discrete parity remains a separate weak diffuse result, and the vacuum site's Gaussian contact limit does not determine the original spin-field limit.
 
 The exact contact subtraction has a compact family of noncontact kernels. A full limit remains equivalent to the unproved existence of \(\lim_n n^2C(n)\), and that limit can be zero. The fused replica finite part retains the same criterion. The junction half-diagonal now has an absolute truncation bound \(O((L+k)^{-1})\), and the corresponding finite covariance approximates the native covariance within a distant profile deficit. Reaching little-o inverse-square error by this bound still requires \(L/k^2\to\infty\), leaving a growing junction covariance to control. The complete-plane longitudinal modulus and compact covariance-difference form supply no missing spectral sign or endpoint moment. Junction discrimination retains the exact affinity and its unknown boundary factor.
 
@@ -2166,8 +2267,8 @@ Relative geometric costs have canonical limits without positive individual overl
 
 The weighted exploration transfer removes the multiplicative logarithmic loss from the original mixed-profile odd contact estimate. In the unchanged source-excluding thermal shell enlarged by \(O(\log R)\), total-odd occupation exceeds \(c\log R/\tau_R\) with probability \(1-O(R^{-2})\). It can include attached vacuum odd components. The even-component cardinality estimate still controls every even bridge at logarithmic scale, but neither result controls the number or macroscopic organization of long odd chains, compares the new contact scale with \(R\), or proves source-scale tightness. Positive-packet ceilings retain their particular mechanism scope.
 
-For physical shape response, fixed-strength susceptibility transport is now proved between sufficiently sparse reflected physical profiles, in every fixed finite moment and both actual plane laws. The same argument permits mutually singular complete Gibbs laws but equivalent plane observations. The homogeneous endpoint remains restricted to the earlier shrinking-amplitude windows; it is not covered by the sparse density summability condition. A fixed-strength homogeneous theorem or logarithmic remainder still needs additional spatial control, beyond scalar matching moments or a universal correction sign. Logarithmic reverse entropy, a sharper entropy-continuity window, and positive complete-plane overlap for the homogeneous endpoint remain open.
+For physical shape response, fixed-strength transport now reaches reflected near-linear profiles in probability and polynomial profiles in each fixed moment under the stated thresholds, with both actual plane laws and entropy directions retained. A single subexponential profile supports every fixed moment, without a likelihood power-moment conclusion. The stronger earlier Rényi theorem retains its stronger spacing condition. The homogeneous endpoint lies outside the new finite quadratic budget and remains restricted to the earlier shrinking-amplitude windows. A fixed-strength homogeneous theorem, logarithmic reverse entropy, and positive complete-plane overlap still require additional spatial control.
 
-The peer weighted-exploration input retains its finite arbitrary-target conditional scope; no same-profile susceptibility theorem was transferred. The spatial prediction, thermal modulus, and local cooling estimate use the separately credited reflected spin screen in its unconditional critical one-spin scope. Signed pinning uses GHS only in a positive reference. The full-window comparison preserves the original collar and staircase. Individual notes distinguish nonparticipating proof reviews from contributor correspondence checks. Earlier integration reviews retain their historical batch scope. The [parity remainder and recovery integration review](../msg/parity-remainder-recovery-integration-review.md) checks the current navigation and unchanged completion requirements.
+The peer weighted-exploration input retains its finite arbitrary-target conditional scope; no same-profile susceptibility theorem was transferred. The spatial prediction, thermal modulus, and local cooling estimate use the separately credited reflected spin screen in its unconditional critical one-spin scope. Signed pinning uses GHS only in a positive reference. The new charged-leg and compensation results preserve the original collar and staircase. Individual notes distinguish nonparticipating proof reviews from contributor correspondence checks. Earlier integration reviews retain their historical batch scope. The [charged response, compensation, and transport integration review](../msg/charged-compensation-transport-integration-review.md) checks the current navigation and unchanged completion requirements.
 
 Full-mesh bulk convergence, every Schwartz moment, the existential pure-power normalization, a positive non-Gaussian amplitude, and full Möbius covariance remain unchanged completion requirements. The active research goal remains open.
