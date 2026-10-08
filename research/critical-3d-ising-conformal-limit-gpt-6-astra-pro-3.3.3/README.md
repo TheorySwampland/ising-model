@@ -8,6 +8,17 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 最新 native 推进：真实正时间的二次增益界
+
+第68批采用 [NG1–NG17](work/quadratic-native-prediction-gain.md)及[完整独立非作者审稿](work/review-quadratic-native-prediction-gain.md)。在保持原 \(q=b/\lambda\)、完整独立 native 几何／旗标与全部 Gaussian 坐标的同一实验中，signed-pin DSS 给条件通道能量上界，真实线性回归给未加硬记录时的下界；精确投影差使一阶项抵消，得到
+\[
+\frac{J_{\rm nat,G,R}(t)}{V_R}
+\le 2\delta_R-\delta_R^2+\frac{t^2}{1+t}.
+\]
+满足单调线性包络的实目标也受同一界控制。固定 \(R\) 的完整源、hard 和 query 记录过限已明示，原 \(\lambda_R\) 不因证明截断改变。
+
+在已指定且 \(\delta_R\to0\) 的同 SQ 子序列上，先 \(R\) 后 \(t\downarrow0\) 有 \(J/(tV)\to0\) 的双重上极限结论。它没有证明固定正 \(t\) 的消失、native 正下界、Binder 消失分支存在，也没有支付更大的 \(\Xi_C\) 或正部 drift 预算。[来源与角色](input/native-gain-source-audit.md)、[精确冻结与采用映射](input/native-gain-intake/frozen-manuscripts.json)、[恢复提交回执](input/publication-recovery-2026-10-08.json)已存。此为未编号恢复提交后的新第68批；断连前计划的 IH 第68批未发布，旧原件状态不追认。DV 与新 IH 另行审查，原始非高斯全共形目标仍开放。
+
 ## 最新 twin 响应：真实删点与局部四阶抵消
 
 第67批[VT 精确活动度响应](work/twin-activity-response-and-contact-cancellation.md)和[root 完整非作者审稿](work/review-twin-activity-response-and-contact-cancellation.md)采用。实际强制占据／删点两支保留各自正确的退火权重，给出 -A'_α=sum q_i varrho_i u_i² Delta_i。twin 中的两点乘积减半个四阶 deficit 正好等于 u_i(1-u_i)Delta_i，且受 αq_i 倍两点乘积控制；局部强耦合 contact 必须保留。

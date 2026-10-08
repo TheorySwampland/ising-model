@@ -14,7 +14,9 @@
 
 ### 补充背景
 
-2026-10-08 UTC，补充[未编号接续与精确恢复记录](input/recovery-2026-10-08/README.md)。本地环境断连使原计划第68批的最终准备未完成；最后已完整发布的研究批次仍为第67批。IH 独审正文/台账/冻结已恢复且与旧 Git 身份完全一致；TV 完整独审草稿建立了新的恢复身份，但原 reviewer 最终冻结未完成。六份 IH/TV 原作者正文/台账/冻结暂无法从远端取回，保留历史身份与实际差异，不假定已持久保存。后续新研究继续通过精确内存稿与 GitHub 接续，原非高斯全共形目标仍开放；任何不可恢复原件须明确重建为新版本并审查。[状态与身份](input/recovery-2026-10-08/recovery.json)、[第67批核验核心](input/publication-batch67-core.json)。
+2026-10-08 UTC，第68批[NG 真实 native 正时间增益](work/quadratic-native-prediction-gain.md)及[完整独立非作者审稿](work/review-quadratic-native-prediction-gain.md)采用。保持原 independent one-sourced marked odd-component law、全部 flags 与原 Gaussian 坐标，实际投影差、signed-pin DSS 和真实回归给 J_nat,G(t)/V≤2δ−δ²+t²/(1+t)；单调线性包络实目标同步控制。固定 R 完整记录先过限，同 SQ 若 δ→0 则先 R 后 t↓0 的 J/(tV) 双重上极限为0。native 正下界、固定t消失、Xi/正部drift、原正Binder及完整共形目标均未证。[来源](input/native-gain-source-audit.md)、[冻结全文](input/native-gain-intake/frozen-manuscripts.json)与[未编号恢复提交核验](input/publication-recovery-2026-10-08.json)已存。这是恢复检查点后的新第68批；旧拟议 IH 第68批未发布，不追认失存原件，DV/IH新版本另行审查。
+
+2026-10-08 UTC，补充[未编号接续与精确恢复记录](input/recovery-2026-10-08/README.md)。本地环境断连使原计划第68批的最终准备未完成；该恢复记录冻结时，最后已完整发布的研究批次仍为第67批。IH 独审正文/台账/冻结已恢复且与旧 Git 身份完全一致；TV 完整独审草稿建立了新的恢复身份，但原 reviewer 最终冻结未完成。六份 IH/TV 原作者正文/台账/冻结暂无法从远端取回，保留历史身份与实际差异，不假定已持久保存。后续新研究继续通过精确内存稿与 GitHub 接续，原非高斯全共形目标仍开放；任何不可恢复原件须明确重建为新版本并审查。[状态与身份](input/recovery-2026-10-08/recovery.json)、[第67批核验核心](input/publication-batch67-core.json)。
 
 2026-10-08 UTC，第67批[VT twin 精确响应与 contact 抵消](work/twin-activity-response-and-contact-cancellation.md)及[root 完整非作者审稿](work/review-twin-activity-response-and-contact-cancellation.md)采用。实际强制占据／删去分支给 -A'_α=sum q_i varrho_i u_i²Delta_i；两点乘积与局部四阶 deficit 的精确抵消支付固定 R 完整平面的 C1 过限，以及原 SQ 固定剂量区间的一致导数上界。有限 cubic 路径族校准小源 Binder 不足以丢弃局部 contact；非原临界反例。VT16? 真实下界、DSS slack、R-first 平均 screen 衰减仍未证。[来源](input/twin-activity-source-audit.md)、[冻结档案](input/twin-activity-intake/frozen-manuscripts.json)及[第66批回执](input/publication-batch66.json)已存。IH/TV 新稿审查另行推进；原正 Binder、native/hard 恢复与完整共形目标开放。
 
