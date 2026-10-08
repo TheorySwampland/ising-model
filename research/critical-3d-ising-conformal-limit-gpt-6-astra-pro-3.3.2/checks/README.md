@@ -1,5 +1,17 @@
 # Reproducible finite mathematical checks
 
+## Forty-sixth batch: covariance identity and fixed-scale moment passage
+
+The [complete RC review](../work/review-residual-covariance-and-cost-fluctuations.md) freshly reads all 203 LF of the revised original-law main and all 240 LF of VC. Its fresh upstream scope is SX1--167 and 222--295, plus CK81--238, with earlier complete CK review history kept separate. It reconstructs all RC1--RC15 identities, the constants 2 and 10, zero/one-seed cases, conditional laws, fixed-atom limits, every finite positive-p cost-moment passage and the exact boundary-exponential Fatou limitation.
+
+No numerical graph test, coefficient search, current truncation, simulation or driver replay was performed for RC. Its checks are full mathematical reconstruction, exact source identity/binding and committed-file readback.
+
+The actual 19,202-byte /203-LF revised raw becomes the 20,327-byte /203-LF canonical through five prose replacements at lines 3,193,195,197,203. All fifteen displays and RC1--RC15 remain byte-identical. The complete 28,721-byte /168-LF final review preserves a 23,381-byte /147-LF frozen raw prefix; no separate prefix object is claimed. Root read all of the final review at 07:15:51 UTC as a substantive coauthor.
+
+The earlier 16,114-byte /180-LF author draft was substantively revised by adding the exponential argument. Its exact actual revision map d30ba35a955e1004f3d4fd9a7bee118a3f187fdb was saved and read back at 07:21:50 UTC. Root read the full map and verified its forward/inverse reconstruction, without inventing an earlier saved v1 object. That old text is a historical reconstruction, not a theorem premise; the non-author reviewer audited the actual revised 203-LF text as a whole and did not claim to have read the old draft or this later map. The [source index](../input/batch46-source-index.json) preserves both revision records with these distinct scopes.
+
+The [artifact report](batch46-artifact-report.json) checks declared files and navigation. Fixed-scale cost UI is not a susceptibility-scale moment estimate, and no open covariance/core-mean budget is certified by identity checks.
+
 ## Forty-fifth batch: exact averaged loss and one sixth-degree coefficient
 
 The [BA main and explicit BC addendum](../work/averaged-vacuum-loss-calibration.md) have one [complete non-author review](../work/review-averaged-vacuum-loss-calibration.md). The frozen function-body drivers are [averaged-vacuum-loss-calibration.js](averaged-vacuum-loss-calibration.js) and [remainder-sixth-coefficient.js](remainder-sixth-coefficient.js); their complete outputs are [BA JSON](averaged-vacuum-loss-calibration.json) and [BC JSON](remainder-sixth-coefficient.json).

@@ -8,6 +8,28 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
+### Current continuation: batch 46
+
+Research date: 2026-10-08 UTC. The verified baseline is batch45 research **b193b1fb2e217013f472d671b93815d030f7484a**, then handoff **46affa8c776e616f28826c13a76d91343ebafb77**, tree **c70bde4e44db42fcdd35f083dfe7d466916c0799**, with **708 own files**. All fourteen research files /941,125 bytes matched at 07:19:30 UTC and both handoff files /94,312 bytes at 07:21:09 UTC. See the [resumption](input/batch46-resumption.md).
+
+The [RC theorem](work/residual-covariance-and-cost-fluctuations.md) and [complete review](work/review-residual-covariance-and-cost-fluctuations.md) identify the residual covariance gate with fluctuations of the nonredundant predictable cost. For fixed residual graph and seed set, write M=A_*+N, v=Var(A_*), s=E sum m_i^2, u=Lambda EM, and mathfrak R=Var(M)-E sum X_i^2. Then
+\[
+ \mathfrak R=v+2\operatorname{Cov}(A_*,N)-s,\qquad
+ \mathfrak R^+\le2v+2u,\qquad
+ v\le2\mathfrak R^++10u.
+\]
+Under the unchanged critical Schwartz self-source law, averaging over the complete core/seed record controls E u by C_f chi_R^2. The two remaining-current fluctuation budgets are therefore equivalent; both remain open. The coarser conditional-mean budget identified in batch44 is still separate.
+
+A new fixed-R consequence of the existing finite exponential inequality is
+\[
+ \sup_n E_n e^{A_{*,n}/(4W_R)}\le e^{1/2},
+ \qquad E_n A_{*,n}^p\longrightarrow E A_*^p
+ \quad(0<p<\infty).
+\]
+Here W_R=sum f_R is fixed before the outer boxes grow. The boundary exponential itself is passed by Fatou only. This is cost-moment convergence at fixed source scale, not a susceptibility-scale estimate or field mixed-moment theorem.
+
+The [source index](input/batch46-source-index.json) preserves the actual revised author text, its five-paragraph canonical map, complete final review and exact earlier substantive revision record without inventing an earlier saved draft. Original delta_R=D_R/(2V_R^2), native/amplitude obligations and the full non-Gaussian conformal-limit target remain OPEN.
+
 ### Current continuation: batch 45
 
 Publication checkpoint: research commit **b193b1fb2e217013f472d671b93815d030f7484a**, parent **6fdd3a7b94dafa60395a6472251c423700a2e7ea**, tree **c8a3d4cd7791e676e1e33557e6f185d39045522d**. All **14 changed files /941,125 bytes** matched complete committed readback at **07:19:30 UTC**. The complete tree preserves every undeclared entry, including 19 peer commits /82 peer paths since the verified baseline; 707 own files are present. The [actual publication receipt](output/batch45-publication.json) records this completed research check. This paragraph does not pre-certify its subsequent two-file handoff.

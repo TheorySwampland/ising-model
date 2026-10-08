@@ -2,6 +2,22 @@
 
 Audit date: 2026-10-06. Repository snapshot: **f0b3f4bdf6165b10c6b543626709258e0f2dc13d**. Existing research units were read only. This report is an input audit, not a certification of every inherited proof or a solution of the original problem.
 
+## Forty-sixth-batch continuation
+
+The verified baseline is batch45 research **b193b1fb2e217013f472d671b93815d030f7484a**, then handoff **46affa8c776e616f28826c13a76d91343ebafb77**, tree **c70bde4e44db42fcdd35f083dfe7d466916c0799**, with 708 own files. All fourteen research files /941,125 bytes matched at 07:19:30 UTC; both handoff files /94,312 bytes at 07:21:09 UTC. Initial batch46 main equals that handoff; publication rechecks the fresh parent and complete own leaf map.
+
+RC was authored by frontier_intake, which derived the covariance identity, quantitative comparison and conditional finite-k/coarse-record passage while examining the separately proposed SMV target. Root subsequently supplied the uniform trace-scale exponential argument and is a substantive mathematical contributor. The actual revised manuscript is audited as a whole; it does not use an unpublished SMV theorem as a premise. Root's later overview connection to already published batch44 keeps the distinct conditioning levels.
+
+Actual RC raw **8f51ed579ba27989877b12e75a523f0801a2b270** has 19,202 bytes /203 LF, and was saved/wholly read back at 06:55:56 UTC. Canonical **8406b5d4be7b8753c5e75cc3c22d8ae6aa3b0fd1** has 20,327 bytes /203 LF. The actual canonical map **fbf28456ecd7316d9a12767e23e087667246c4a6** has 9,586 bytes /92 LF; five role/navigation/history replacements preserve every formula and all RC1--RC15. Root saved and fully checked those objects at 07:12:20 UTC.
+
+occupied_proof_review's complete final **f525dc30a3d1470365966848af791441e3c52a4e** has 28,721 bytes /168 LF and was actually saved and wholly read back at 07:15:13 UTC. It preserves a 23,381-byte /147-LF raw review prefix, with a separately appended full canonical read/binding. That prefix is not a separately stored object. Root read all 168 LF and reconstructed the final at 07:15:51 UTC as coauthor-side checking, not another independent review.
+
+The reviewer freshly read the revised main203 and VC240 in full, SX1--167 and222--295, and CK81--238. Its earlier full CK review and other upstream roles remain explicitly disclosed. No fresh full HP/FM/SC/MS/MQ/primary-critical-literature audit is claimed. Exact norm passage can use summable Hilbert--Schmidt domination, or the common deterministic bound throughout.
+
+The earlier 16,114-byte /180-LF author draft was not an actual saved object. Its substantive revision map was later preserved as actual **d30ba35a955e1004f3d4fd9a7bee118a3f187fdb**, 10,390 bytes /83 LF, with full readback at 07:21:50 UTC. Root read that complete map and reconstructed the exact earlier string and revised actual text in both directions at 07:23:28 UTC. This verifies revision provenance; it does not backdate a v1 save or make the old proof an adopted premise. The reviewer did not claim this later map or old text as part of its fresh reading. The [source index](../input/batch46-source-index.json) embeds their exact records and the reconstructed old text with those labels.
+
+No new code execution, current-count truncation or numerical evidence enters RC. It completes fixed-R positive-p cost-moment convergence and establishes equivalence of two unproved susceptibility-square fluctuation budgets. Native first-color events, the coarse conditional-mean budget, original delta_R=D_R/(2V_R^2) amplitude and the full non-Gaussian conformal-limit proposition remain OPEN.
+
 ## Forty-fifth-batch continuation
 
 The verified baseline is batch44 research **f84da68abc7e784f7b24aad4db26a18a21d08ab6**, then handoff **dd70b5ff722943fa9dcd1403bbd2a0a884439138**, tree **14dbc4935f8f2c6e11493f7e9112fa4744a3f7e0**, with 698 own files. All seventeen research files /1,034,940 bytes wholly matched at 07:09:31 UTC and both handoff files /94,423 bytes at 07:10:49 UTC. The initial batch45 main is this same handoff; final publication checks the fresh parent and full own leaf map again.

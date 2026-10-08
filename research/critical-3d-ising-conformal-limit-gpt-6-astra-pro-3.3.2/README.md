@@ -2,7 +2,78 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: exact averaged-remainder calibration
+## Latest research batch: residual covariance and predictable-cost fluctuations
+
+Batch 46 gives a quantitative interpretation of the second unknown in batch44's mass-square decomposition. The [RC proof](work/residual-covariance-and-cost-fluctuations.md) and [complete non-author review](work/review-residual-covariance-and-cost-fluctuations.md) retain the original double-vacuum law on each actual residual graph. They also prove every fixed finite positive cost-moment passage at each fixed source scale.
+
+### An exact finite identity
+
+Fix a finite free graph H, nonnegative observer g and deterministic ordered geometric seed set T. Discover every seeded positive-union component once, skipping seeds already covered. Let X_i be the newly discovered mass and m_i its conditional mean in the true induced complement. With M=sum X_i and A_*=sum m_i, put
+\[
+ N=M-A_*,\quad
+ S=E\sum_i X_i^2,\quad
+ s=E\sum_i m_i^2,\quad
+ v=\operatorname{Var}(A_*),\quad
+ u=\Lambda EM,\quad
+ \mathfrak R=\operatorname{Var}(M)-S,
+\]
+where Lambda is the weighted spin-covariance norm on H. Orthogonality of the centered increments and the retained one-component estimate give
+\[
+ EN=0,\qquad EN^2=S-s\le2u-s,\qquad 0\le s\le u.
+\]
+The predictable sum A_* is a terminal random quantity and need not be independent or uncorrelated with N. Expanding the variance therefore yields
+\[
+ \boxed{\mathfrak R=v+2\operatorname{Cov}(A_*,N)-s.}
+\]
+Cauchy--Schwarz gives the sharper interval
+\[
+ v-s-2\sqrt{v(2u-s)}
+ \le\mathfrak R
+ \le v-s+2\sqrt{v(2u-s)},
+\]
+and the convenient scale comparisons
+\[
+ \boxed{\mathfrak R^+\le2v+2u,\qquad
+        v\le2\mathfrak R^++10u.}
+\]
+For a single deterministic seed, A_* is deterministic and mathfrak R=-(EM)^2, so the positive-part formulation is essential. The proof assigns no sign to the general remainder or covariance.
+
+### The exact conditioning level
+
+In the original same-source CK experiment, condition on its complete charge-zero stopping record alpha and the entire realized seed set T. The initial residual graph deletes all queried edges, including queried zeros, while retaining vertices. Its fresh residual vacuum support has the component partition used above. It can have many components even though the original E4 collision component was joined before those edges were removed.
+
+Thus v is Var(A_*|alpha,T), the fluctuation over the remaining currents. It is distinct from optional-seed variance and from fluctuations of E[M|alpha] across stopping records. The source, pair assignment, repetitions and original joining normalization delta_R=D_R/(2V_R^2) are unchanged; the restrictions of the original individual sourced colors are not claimed to be vacuum colors.
+
+The published SX bounds give Lambda_alpha<=C_f chi_R and E M<=C_f'chi_R at all sufficiently large real R for each fixed nonzero nonnegative Schwartz self-source. Averaging the two inequalities consequently proves
+\[
+ \sup_R\frac{E_{\alpha,T}\mathfrak R_{\alpha,T}^+}{\chi_R^2}<\infty
+ \quad\Longleftrightarrow\quad
+ \sup_R\frac{E_{\alpha,T}\operatorname{Var}(A_*\mid\alpha,T)}
+                  {\chi_R^2}<\infty .
+\]
+Both sides remain unproved. Together with the already published SMV decomposition, this leaves the coarser conditional-mean square and the remaining-current predictable-cost variance as two precise missing budgets.
+
+### A completed fixed-scale moment passage
+
+Fix R before increasing the free outer boxes, and set W_R=sum_z f(z/R). The existing finite exponential inequality permits the same deterministic trace bound W_R for every residual graph and seed atom:
+\[
+ E_n\exp\{A_{*,n}/(4W_R)-M_n/(2W_R)\}\le1.
+\]
+Since 0<=M_n<=W_R,
+\[
+ \sup_n E_n e^{A_{*,n}/(4W_R)}\le e^{1/2}.
+\]
+For every fixed finite real p>0, the tail factor sup_{x>K}x^p exp(-x/(4W_R)) tends to zero. Hence the pth cost powers are uniformly integrable over the outer boxes. Full-record convergence with the summable bubble-tail bound then proves
+\[
+ E_n A_{*,n}^p\longrightarrow E A_*^p<\infty .
+\]
+Fixed positive core/seed atoms also allow bounded conditional moment passage, because their finite seed number k gives A_*<=kW_R. This validates the conditional identities and their averaged actual-law forms.
+
+The limiting bound E exp(A_*/(4W_R))<=e^{1/2} uses Fatou; expectation convergence or uniform integrability of that exact boundary exponential is not asserted. Using the smaller scale L_R=C_f chi_R instead leaves the factor exp(W_R/(2L_R)), which need not be uniform in R. None of these fixed-R passages proves the unknown susceptibility-square budget or the original field's full scaling limit.
+
+The [source index](input/batch46-source-index.json) records frontier_intake's covariance/conditional-variance contribution, root's later exponential argument, the complete separate review and the two distinct revision histories. No numerical search or new driver execution belongs to this batch. The original fixed-power non-Gaussian conformal target remains open.
+
+## Previous research batch: exact averaged-remainder calibration
 
 Batch 45 records a finite original-law calculation whose purpose is to distinguish the signed averaged remainder from a pointwise variance-loss surrogate. The [BA proof and exact fixtures](work/averaged-vacuum-loss-calibration.md) and [complete independent review](work/review-averaged-vacuum-loss-calibration.md) retain two independent sourceless currents and resample the true induced complement after each removed component.
 

@@ -12,6 +12,16 @@ Updated: 2026-10-08. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0
 | Required OS properties of the final field | Open as a conjunction | The fixed-power final field is not constructed. Several inherited tangent-field packages retain their own hypotheses and review status. |
 | Smooth separated correlations and all allowed Möbius maps | Open | Covariance identification or scale invariance alone does not establish the higher conformal hierarchy. |
 
+## Forty-sixth batch: a conditional fluctuation gate and actual cost moments
+
+The [RC theorem](../work/residual-covariance-and-cost-fluctuations.md) proves mathfrak R=Var(A_*)+2Cov(A_*,M-A_*)-E sum m_i^2 on each fixed residual double-vacuum graph and deterministic seed set. Its comparisons mathfrak R^+<=2Var(A_*)+2Lambda EM and Var(A_*)<=2mathfrak R^++10Lambda EM identify the averaged positive remainder budget with the remaining-current conditional variance budget.
+
+The critical statement keeps the actual joint alpha,T law and uses the published Schwartz-source mean/spectral estimates at all sufficiently large real R. It does not control the additional square of E[M|alpha] across coarse stopping records. Both required budgets remain OPEN.
+
+The separate new fixed-R result gives sup_n E exp(A_{*,n}/(4W_R))<=e^{1/2} and E_n A_{*,n}^p -> E A_*^p for every fixed finite p>0. Thus the outer-volume passage of these auxiliary cost moments is complete. The boundary exponential itself is only bounded by Fatou, and no estimate uniform at the scale chi_R follows.
+
+The [complete review](../work/review-residual-covariance-and-cost-fluctuations.md) reconstructs the revised main, actual conditional moment passage and precise canonical binding. Original delta_R, native/amplitude gaps, pure-power normalization and full non-Gaussian conformal covariance remain unresolved.
+
 ## Forty-fifth batch: exact finite B calibration, with no sign upgrade
 
 The [BA theorem/calibration](../work/averaged-vacuum-loss-calibration.md) reconstructs original double-vacuum connected activities and the exact nested fresh-complement evaluation of Gamma, Psi and B. In its six prescribed graph/coupling choices (K5 and cube8 at t=1/5,1/2,4/5), the twelve main nonnegative-source B values are positive. The four-source controls match the retained TS/FS results.
