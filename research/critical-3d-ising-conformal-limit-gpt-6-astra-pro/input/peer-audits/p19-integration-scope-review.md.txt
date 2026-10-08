@@ -1,0 +1,140 @@
+# P19 independent integration and scope review
+
+2026-10-08 UTC. Reviewer: `p19_finalize_review`. Unit: Ising 3.3.1, `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/`.
+
+**Verdict: the frozen prepared P19 package passes this bounded integration review.** Its five new claims and two new current records accurately retain the reviewed AT/AB probability laws, fixed-scale qualifications, and unresolved lower-bound requirements. No mathematical or integration blocker was identified within the scope below.
+
+This is a review of a concrete local package, not a receipt for a remote commit or branch update. The review neither changes either mathematical manuscript nor replaces their separately completed primary nonauthor reports. All original O1–O5 obligations remain open.
+
+## 1. Exact package and baseline
+
+The review binds scratch `p19-content-manifest.json`, with 5,777 bytes / 145 LF, SHA-256 `29ea50910474629def9a7fe5cc8019aa82fa5ff7585065f749824cdc86466400`, Git blob `7e9719337360ab91ee1565181468f064c23b2ee3`.
+
+Its content baseline is the actual P18 receipt commit `b14d7f42a3faf8eab3e3cffa47551754719e287e`, represented by `p18-B-own-blobs.json`. The independent comparison used the recorded baseline blobs and recomputed current byte counts, SHA-256s, Git blobs, and executable modes. The complete 15-entry changed-path list was reproduced exactly.
+
+| Package component | Count | Verified result |
+|---|---:|---|
+| Current indexed own files | 1,008 | Equal to manifest count |
+| Preserved baseline own files | 993 | Byte-identical to P18 receipt baseline |
+| New own files | 11 | Two authors, two primary reviews, one supplementary review, checker/result, two source records, two handoff files |
+| Changed existing own files | 4 | `CATALOG.md`, `ENTRY.md`, `input/research-plan.json`, `output/status.md` |
+| Deleted baseline own files | 0 | No baseline own path is missing |
+
+All 15 changed paths lie inside the authorized existing unit. P17/P18 mathematical manuscripts, independent reviews, source records, and historical handoffs are among the preserved baseline files; none is republished here with modified mathematical bytes.
+
+The staged directory is a partial materialization, not a Git clone. I checked all 820 materialized outside-prefix snapshot blobs against the fixed source tree, including their modes; all matched. Another 2,076 snapshot blobs were not materialized, and the separately excluded instruction file was not read. Absence from this staging area is not a repository deletion. I do not infer complete remote outside-prefix preservation from the manifest's empty `outside_prefix_changes` field.
+
+## 2. Frozen mathematical and diagnostic assets
+
+These identities were recomputed from the actual files, then matched against the manifest, the new source records, and the handoff evidence entries. Relative paths below are inside the own unit.
+
+| Asset | Bytes / LF | SHA-256 | Git blob |
+|---|---:|---|---|
+| `work/ns-parity-activity-tilt.md` | 20,701 / 393 | `8fb6a3bdf367bc8689e2da9639869ac67c3805e05854cf4bfe6655c72cb92960` | `10c06baeafbf45a5e59bcd3a766b210070c539ee` |
+| `work/review-ns-parity-activity-tilt.md` | 18,763 / 177 | `d8301ff1536e7294944c856e4b90d18f3627248e000311e14676ca0362319804` | `3c21f677cf95b6409f5e590d2d138748659abc7f` |
+| `work/ns-active-boundary-padding-interface.md` | 23,498 / 329 | `6b56cdf259e2988d473d0bbc686895bbc18734183407439c5e9dff74f86bc06c` | `8bae8ab5597e92c8f744fd895df9dbc31930e053` |
+| `work/review-ns-active-boundary-padding-interface.md` | 18,413 / 234 | `675a5aaffcd448f6a6bc21e1a6945effbb040b880df85a1c89fe2bb36751843a` | `db9a1edbd72fa8a4c8e820b80d3f2fb8da19fed3` |
+| `checks/check_ns_parity_activity_tilt.py` | 9,294 / 204 | `85216dc87676f209f1d895a694a3df9876da425f5ab6f274264ae780ec4acf95` | `9c3d1269ab4c8e0e90cb9c2fb352ecd1d34fffa8` |
+| `checks/ns-parity-activity-tilt-exact.json` | 4,718 / 195 | `a6bd5b0b62f0182bc489b0fe97910a2b251b0466bdf848d1220043b7a7f877ab` | `a0c782d73213861c1f9bb7201e4c58ac44a16aab` |
+| `input/peer-audits/p19-activity-cross-review.md.txt` | 11,810 / 147 | `af2a4a4a8decda36d3921e9ef58e8004b2fc97e4f0cb7cca846bdee74dcc831a` | `d1c413c55e28349d70c1f61d21bba005c8279b37` |
+
+The copied main AT report is exactly the completed `survey_early_unit` report, not a promise that a pending review will later be completed. The AB review binds the final corrected author payload, not its earlier threshold-passage draft. The supplementary AT report remains separately identified.
+
+## 3. Actual reviewer reading and independence
+
+I am neither an AT/AB manuscript author nor the author of the P19 registry, source records, handoff, or finite parity checker. I made no edits to the materialized repository. My only writes were scratch integration-check artifacts and this report.
+
+Fresh reading for this review comprises the complete AT manuscript, all 204 checker lines, all 195 captured result lines, both complete primary review reports, both new source JSONs, both new handoff files, the entire manifest, all five added claim objects, both added record objects, and the changed entry/status passages.
+
+I also freshly read and reconstructed the adopted NS source through NS1–NS13 and its complete section 6 / NS21–NS23. The relevant source is `critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/native-two-parity-stopping-batch14.md`: 29,286 bytes / 266 LF, SHA-256 `495a0d14addd90e8fd753ba8fb365230f3d58aa8a41bf61710e55561298c3911`, blob `752eb35dc455cb9465d91a05a6bc9d17e31bbd73`.
+
+That NS blob was matched directly to `base-tree.json` at `82493f8bc3a68db1e1cbff2ad6d7195f9ac1cb04`. Its finite original-source cancellation, synchronized stopping cylinder, queried-padding law, and stated fixed-source passage were read. Critical current localization remains the expressly inherited established input; I did not reopen its whole primary-paper ancestry.
+
+For AB manuscript-to-package comparison I read author lines 90–205 and 255–329, including active-pool definitions, AB11–AB14, legal-record likelihood/counting, and the corrected section 9. My full reading of the AB independent report is additional evidence, not a claim that I independently completed a fresh whole-AB proof audit. GP/P18, critical-rooted-exhaustion, SH intake, and native-intake bytes were source-pin checks here unless included in the explicit fresh scope above.
+
+The supplementary AT cross-review was hash-bound, not freshly read in full by me. Its author's or root's earlier reading is not attributed to this reviewer. The primary report records `survey_332_333` as AT author and `survey_early_unit` as AT nonauthor reviewer; AB records `survey_334_335` as author and `survey_332_333` as its reviewer, including that reviewer's separate P18 contribution. These are disclosed manuscript-specific roles, not a claim of independent re-review of every ancestor by every participant.
+
+## 4. Preservation of the prior registry and route
+
+I first matched the scratch pre-P19 research-plan and entry copies to their P18 receipt baseline blobs. The comparison therefore does not rely on an unbound earlier-looking text.
+
+All 155 existing claim objects and all 57 existing source objects are exactly unchanged. All 68 existing current-record objects are unchanged and retain their relative order; the two new records are inserted ahead of that preserved sequence. All prior warning objects and the complete supplemental claim/source structure are unchanged.
+
+The resulting registry has 160 claims, 70 current records, and 57 sources. Two new source-record JSON documents do not imply two new entries in the separate 57-object foundational source registry. The original coverage text remains a prefix, followed by a P19 addition.
+
+The five obligation IDs, goals, and statuses are unchanged and all are `open`. O1, O2, O4, and O5 are wholly unchanged; O3's prior gap text is preserved as a prefix and receives a P19 explanation of the still-missing geometry and probability estimates. The original problem remains 2,069 bytes / 19 LF, SHA-256 `a9ead482a2ef0c25ef98f852dd90d1cfd8eb54ab8d0c89c5160ae47b522c8139`, blob `4a6a2f6738b61b798c5d465cd6825d38d4a90976`.
+
+The active route, single challenger, and parked-route texts are unchanged. The updated next task is the original parity-law active-pool mean on the actual residual graph. P18's joint capacity/retention mean remains another sufficient interface; the package does not identify it with the new statistic. The unchanged-reference dense count-entropy route remains the sole challenger.
+
+The entry diff changes the current-navigation introduction and adds the P19 section while retaining the P18/P17 mathematical descriptions. The status additions reproduce the qualified new records and updated next task. Catalog additions index the new evidence. These are operational updates rather than revisions of frozen earlier proofs.
+
+## 5. The five new claims match the reviewed results
+
+All five new objects have status `rechecked`, target O3, identify their own proof and independent report, and retain explicit limiting conditions. Their statement scope was compared with the mathematical payload and reports.
+
+| New claim ID | Verified integration scope |
+|---|---|
+| `ORIGINAL_NS_ACTIVE_POOL_PADDING_REDUCTION` | Original near-core cost and, only at distance at least three, the two-sided positive-block correlation comparison on actual H; no positive original mean |
+| `ORIGINAL_NS_CORE_CAPACITY_AND_LEGAL_RECORD_COST` | Full-G one-neighborhood capacity necessity; exact likelihood between already legal same-source records; conditional counting with unconstructed insertion family and multiplicities |
+| `ORIGINAL_NS_LOCAL_PARITY_SOFTENING_IDENTITY` | Same-record parity likelihood with the original C12 C34 normalizer, genuine parity occupation, and bounded deterministic finite-support critical passage |
+| `ORIGINAL_NS_LOCAL_PARITY_ACTIVITY_SCORE` | Exact local score with the Gibbs conversion t/(1-t²), source response and nonnegative full-minus-residual parity depletion |
+| `ORIGINAL_NS_LOCAL_CORE_ACTIVITY_LOW_TAIL` | Original endpoint-conditioned activity tail and internal-window union-count tail; no quantitative growing-scale thermal estimate or two-core capacity consequence |
+
+The new dependencies preserve the original NS/current inputs and earlier qualified capacity/critical-record statements. They do not promote the old flagged CJN monotonicity route or introduce an unproved positive amplitude as an accepted source. The two new current records have the same AB/AT scopes and the same frozen reports as their claim objects.
+
+## 6. AT probability law, score, and critical scope
+
+The essential normalization was independently reconstructed from the fresh manuscript and NS density. With fixed source coefficients and the same complete stopping record alpha, the NS cylinder has weight proportional to the queried parity monomial times [Z_q(H_alpha)/Z_q(G)]², with source denominator V_q². Comparing s and t therefore gives
+
+\[
+Q_t(\alpha)\Lambda_{s,t}(\alpha)\rho_{s,t}(\alpha)^2
+=(V_s/V_t)^2 Q_s(\alpha).
+\]
+
+Multiplying by the deterministic source-position event and summing cancels V_s² through Q_s(E*)=C12(s)C34(s)/V_s². Thus the conditional normalizer is exactly C12(s)C34(s)/[C12(t)C34(t)], as recorded in the claims and handoff. Original event mass must be positive; no collision or fourth-deficit denominator is introduced. The normalized conditional RN formula additionally needs positive softened event mass, whereas the unnormalized finite identity permits zero endpoints by continuity.
+
+Genuine vacuum parity occupation is q_e h/(1+q_e h), with h the two-point correlation after deleting e. GKS on deterministic subgraphs gives pi_H<=pi_G, hence lowering couplings gives rho>=1. The finite-support bound is 1<=rho<=product_B(1+t_e)/(1+s_e); this is uniform over records, not over growing B or scale. The package preserves this distinction and does not substitute a bond spin correlation for parity occupation.
+
+For deterministic a and s_e=t_e exp(-u a_e), Lambda=exp(-uN_a), with double-odd edges counted twice. The low tail follows by positivity and the elementary exponential indicator bound. For internal cubic-window edges, N_U<=6|A_union intersect U| gives the stated union-count consequence. No statement allocates that union activity between the two physical cores or converts counts into a positive-cone spatial energy estimate.
+
+The exact score has source term D_a log(C12 C34), plus twice the mean vacuum parity depletion. Since J_e=atanh(t_e), the Gibbs conversion is t_e/(1-t_e²). The unconditional source term is 2D_a log V_t. These coefficients and directions are preserved throughout the new records and handoff.
+
+The infinite statement fixes L, a deterministic finite changed-edge set B, finite nonnegative coefficients, and finite u before exhaustion. Local positive bounded spin densities define the perturbed states and finite partition quotients. Existing complete-record TV passage and the fixed-support record bound pass the expectations; finite score equalities pass directly, without differentiation of an unproved infinite-record expectation. Complete Gaussian source tails are then removed at fixed L.
+
+For a complete padded record, the Bernoulli likelihood on queried double-zero edges remains separate from Lambda rho². Its conditional mean is one only before introducing padding-dependent factors. The handoff/source records correctly permit its removal for parity-measurable statistics and prohibit its silent removal for port capacity, prediction, or retention. No homogeneous infinite-edge tilt or uniform growing-scale convergence rate is accepted.
+
+## 7. AB thinning, capacity, and the corrected counting passage
+
+The package preserves the exact distinction between the possible active pools D(alpha), determined by the parity record, and actual padded ports T(alpha,xi). At core distance at least three, their one-neighborhoods are disjoint and padding cannot join the cores. Independent anchor selectors, with artificial thinning only of already available trial coefficients, give p² R_alpha<=E_xi r_+(H;T-,T+)<=R_alpha.
+
+This is a comparison for the full nonnegative block-correlation optimization. It is not the same two-sided theorem for arbitrary nonlinear observations. Combining its lower direction with the existing h>=r_+/2 and the near-core cost produces delta>=p² Q(near)+(p²/2)E[far R_alpha]. Neither the source record, claims, nor handoff says that the original R_alpha mean is already positive.
+
+The capacity statement uses the original full covariance G: Cap_G(N1(S))<=t^-2 Cap_G(S). Anchors can be deleted in H, so the integration correctly avoids importing their original one-edge correlation lower bound into G_H. Retention of already existing capacity under Bernoulli thinning does not establish the original probability that both exposed cores possess the required capacity, or that their covariance survives on the same record.
+
+AB22–AB24 compare records already verified legal and having the same four physical source marks. Source coefficients cancel only under that condition. A local parity edit does not automatically control the later query set; appending queries after NS termination is not a legal construction. The inserted-record relation, output multiplicity, preimage bound, and scale-uniform probability cost remain missing.
+
+The final author section 9, full AB review, new claim, source JSON, warning, and both handoff forms all preserve the corrected AB25 argument. Convergence R_n->R does not imply convergence of 1_{R_n>=epsilon} at a threshold atom. Instead, once a relation with the stated properties is supplied on the limiting countable legal-record space, nonnegative double sums are justified directly by Tonelli. Fixed-pair likelihood bounds pass separately. This conditional counting statement is not a constructed positive-probability surgery theorem.
+
+## 8. Source pins, diagnostics, and structural evidence
+
+All ten internal-input occurrences across the two new source records were matched to actual bytes and to the correct commit-tree entries. There are six distinct locators: NS, GP, P18, critical-rooted-exhaustion, SH intake, and native intake. The latter two remain attribution/comparison locators rather than additional positive-probability premises.
+
+NS and the earlier own comparison/localization locators use the fixed inspected snapshot `82493f8bc3a68db1e1cbff2ad6d7195f9ac1cb04`. GP is correctly pinned to its actual P17 content commit `ab7734f4ab627093577c92636c35452c23b169ed`; P18 is pinned to its actual content commit `0e2a59807c49d8743a567abd9da2d032d28c23e9`. Their final payloads are not assigned to an earlier snapshot where they did not yet exist.
+
+The source records bind SHA-256 `53cdf6e1e7cf38c8741c6e2c2fc4af596ac82f8b2d861363d2c54279033c581d` for AB and `1105cbfc0532d9420d5c36aa30b7c77cc77e131723f279e375df972faf4eb0a4` for AT. The handoff MD/JSON hashes are respectively `5bfc00c278ebe79ff7cc1a5b5ba8f77819c8ca5cde4093186d21c5daccbf60e4` and `9a55488080a527cab87f9abbd490919c71ef2df90b02814256b9123cb616ba8e`. Seven verification-file references and nine handoff-evidence references all match their targets.
+
+I read the finite checker and its captured output but did not rerun it after the task became an integration audit. The complete AT review records the actual independent three-fixture rerun. Its 1,056 complete parity/source combinations aggregate to 1,008 actual stopping atoms; complete parity fields and actual NS replay define the measured record law, while independent binary-spin sums define normalizers and thermal response. These are finite diagnostics, not critical or capacity evidence. Padding is marginalized, so AT18–AT19 and AB's theorems are not directly enumerated by that program.
+
+The two captured structural outputs `p19-consistency.json` and `p19-consistency-final.json` are byte-identical: 1,591 bytes / 54 LF, SHA-256 `935db7561639a9fa5516647abbda63580633686bb50d4b36932caad4eaab725d`. Their parsed content also exactly equals the handoff's embedded consistency result. They report 160 claims, 70 records, 57 sources, 464 blob pins, 469 dependency paths, 2,338 local links, and the required negative controls passing. I inspected these captures; I did not personally rerun that whole gate or treat it as mathematical proof certification.
+
+I did execute `uv run --offline python p19_integration_check.py`, a scratch-only identity/metadata audit with no model enumeration. The script is 7,126 bytes / 126 LF, SHA-256 `5e4c41f4a59460e6c4c39f9eae622c5095f6a44e94ee386a3a9b81db436a0e8e`. Its passing captured result is 11,227 bytes / 269 LF, SHA-256 `e04bffdc355369239e6b16fd147c583e3e5b521038f96b15d74899f7cb269a8b`, blob `43475d07ca3bd9c6a829e0a53c6beca93ee83150`. That check pays only the finite identity and preservation assertions described here.
+
+## 9. Publication boundary and final disposition
+
+The handoff explicitly says prepared, with null content commit, parent commit, and tree SHA and an empty immutable-readback list. Its MD likewise states that no P19 ref movement has yet been claimed. The legacy record prefix `published written derivation;` is required by the existing structural checker as an evidence category; it is not used here as evidence of a P19 branch update. The explicit publication object controls this review's publication interpretation.
+
+The package requires a fresh true parent tree and preservation of outside-prefix SHA/type/mode entries at any eventual publication. This review has not performed that remote operation or observed its success. Adding this report, changing the package, or later inserting a real receipt creates a later artifact state and must not be described as the original 15-path manifest reviewed above.
+
+The remaining mathematical task is quantitative original-law geometry and actual residual covariance: a positive active-pool mean, or another sufficient original-port lower estimate with its joint probability paid. AT's thermal ratio and AB's legal-record cost are available tools, with no proved growing-scale estimate that closes that task. A result only on the established regular class would still need the appropriate full-scale or full-moment transfer. Fixed pure-power normalization, uniqueness/full-field convergence, non-Gaussianity, the final OS conjunction, and the complete Möbius hierarchy remain separately open.
+
+**Final disposition: accept this exact prepared package for integration at its stated scope.** This verdict carries no new original lower-amplitude theorem, no whole-ancestry re-certification, and no future-publication attestation.

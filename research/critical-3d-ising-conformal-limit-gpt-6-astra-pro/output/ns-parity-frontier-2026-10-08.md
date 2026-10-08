@@ -192,4 +192,14 @@ AB 主体由 `survey_334_335` 推导，`survey_332_333` 完整独立重构；AT 
 
 唯一 challenger 仍是 unchanged-reference dense count entropy；ordinary-fold Gamma 与 native 接口保留原有未解状态。同一 regular class 的正结果仍需单独处理所要求的全尺度或全矩极限。**固定纯幂、唯一全场及全部混合矩、非高斯性、最终 OS 合取、完整 Möbius 共形层级：O1–O5 仍全部开放。**
 
-本稿为提交前准备版本。此时不声称 P19 已移动 main；实际内容提交、父树保全与不可变读回将在成功后的回执中记录。
+## 8. 实际发布回执
+
+数学内容已发布为 [`f1a30cb41a4dda9945b047010087b3696d4f88e7`](https://github.com/ACACIA0047/ising-model/commit/f1a30cb41a4dda9945b047010087b3696d4f88e7)。实际父提交为 `532f6e92a9197a357f37c54af9f87d57356d16a7`，父提交的真实 base tree 为 `6c6a82b34be7ba7f1b3f61c1205c71dceb15936d`，新 tree 为 `69f5050beb3c0c8136585f83eee59dc305afa21a`。`main` 的 non-forced、expected-head 更新实际成功。
+
+逐项树比较验证：本 unit 内 15 个变更文件，其中 11 个新增、4 个导航/登记更新；993 个未改 own entries 与父树中全部 3,095 个 outside-unit non-tree entries 的 SHA/type/mode 均保全，无删除。本批完成后 own 文件为 1,008。原题、P17/P18 数学正文和全部既有证明文件没有改写。70 份 current source records 中引用的 280 处 peer pins、181 个不同路径，均与本次实际父树匹配。
+
+成功后重新读取 Git commit，核对实际 parent/tree；从该不可变内容提交逐字回读全部 15 个变更文件，每份均与已审阅 payload 相同。最后一次内容读回观察时间为 `2026-10-08 10:55:48 UTC`，当时 main 为 `f1a30cb41a4dda9945b047010087b3696d4f88e7`。这些读回结论绑定上述固定内容提交，不依赖后续 main 是否再推进。
+
+原始[内容清单](../input/peer-audits/p19-content-manifest.json)及[独立整合范围审查](../input/peer-audits/p19-integration-scope-review.md.txt)按精确原始字节归档。独立审查绑定提交前的十五文件 payload、来源树和实际已物化的外部 snapshot bytes；完整实际远端父树的保全及 ref/readback 行为由根代理另行观察，未归给该审查者。这个后续回执补入操作证据，不改数学正文、数学审稿、sources 或 claims。
+
+内容批次结构检查实际通过：1,008 files、2,338 local links、464 blob pins、469 dependency paths、160 claims、70 current records，以及 13 个登记负控制。增加两个回执附件后的独立结构结果见[机器回执](ns-parity-frontier-2026-10-08.json)。这些检查处理链接、字节、依赖及登记；AB 与 AT 的数学结论仍按所列假设、证明及独立重构判断。原始 O1–O5 全部开放。
