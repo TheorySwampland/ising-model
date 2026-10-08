@@ -10,6 +10,8 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ### Current continuation: batch 48
 
+Publication completed: research commit **4748908bcd2bf69f29c6a4c36d2f0b50e75d9115**, tree **12ce1d44bf03123cdcf94728879bf3c0a666fcb7**. All **10 changed files /924,329 bytes** were read back in full at **08:02:16 UTC**, with matching byte, literal-LF, SHA-256 and Git identities. The complete tree audit found **725 own files** and preserved the intervening peer commit's12 paths and every undeclared entry. See the [publication receipt](output/batch48-publication.json). The later two-file handoff is checked after its own write.
+
 Research date: 2026-10-08 UTC. Resume from batch47 research **5d9df708b7c00ec420297941b2053067803d212a** and verified handoff **def3e59209a2b214d30e7fe92f1e980481352aa0**, tree **76d7514ad6f796d7ae131b8d7dc3f5fb36b5ab3f**, with **720 own files**. All ten research files /968,132 bytes matched at 07:53:10 UTC and both handoff files /91,606 bytes at 07:54:45 UTC. See the [resumption](input/batch48-resumption.md).
 
 The [CF theorem](work/vacuum-cloud-variance-on-cactus-graphs.md), with [complete non-author review](work/review-vacuum-cloud-variance-on-cactus-graphs.md), proves a centered cloud-variance bound for every finite simple cactus, arbitrary deterministic seeds and nonnegative observer g under the original double-vacuum law:
