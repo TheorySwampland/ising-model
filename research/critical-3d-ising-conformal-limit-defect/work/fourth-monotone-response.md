@@ -84,6 +84,8 @@ In particular some \(t_R\in(0,s_R)\) satisfies
 
 The theorem provides no explicit power law for \(s_R\) and does not place the response in (9) at the critical endpoint \(s=0\). It is a relative response theorem, not a positive continuum fourth-amplitude theorem.
 
+The subsequent [charged-cut response estimate](stopping-residual-charge-bonus.md#endpoint-in-the-unchanged-thermal-collar) supplies the weaker unconditional endpoint bound \(\mathcal R_R(0)/Q_R(0)\ge cR e^{-CR^2}\) in this same source-excluding window. It keeps the four original profiles and uses complete separating cuts within the existing collar. This exponentially small lower bound does not move the large mean-value response in (9) to the endpoint.
+
 ## Fixed source-excluding geometry
 
 Because the compact supports are disjoint, choose a finite union \(P\) of closed axis-parallel physical cubes such that \(K_1\subset\operatorname{int}P\) and \(P\cap(K_2\cup K_3\cup K_4)=\varnothing\). A sufficiently fine finite cubical cover of a small neighborhood of \(K_1\) has these properties, even if the supports have many components or one support surrounds another. The boundary \(\partial P\) lies in a finite union of bounded rectangular faces.
