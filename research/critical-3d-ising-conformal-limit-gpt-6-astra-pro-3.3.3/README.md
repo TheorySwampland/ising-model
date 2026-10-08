@@ -8,6 +8,30 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 最新固定奇次结果与正根标量估计
+
+[FO](work/fixed-odd-degree-binder-budget.md)与[完整非作者审查](work/review-fixed-odd-degree-binder-budget.md)对每个固定 \(m\ge2\)，在原 SQ 同一序列、同源 Gaussian 和原 rational 完整 mask 上证明
+
+\[
+\frac{E_B(\|P_{2m-1,B}X_R\|^2-\|P_{1,B}X_R\|^2)}
+{\alpha^3V_R}
+\le C_m\{\delta_R^{1/(m+1)}+R^{-1}\},
+\qquad0<\alpha\le\alpha_0.
+\]
+
+匹配族只要求没有共同边；分数图的严格簇余量、正源绝对累积量插值、全部 Bernoulli contact 与同 law 的所有低次 Schur 修正均已证明。常数依赖次数，指数随次数趋零，因此完整高次尾仍缺。SB／BQR 的三次／五次更强界保持有效。
+
+[正根 Herglotz 定理](work/positive-root-herglotz-budget.md)及[完整非作者审查](work/review-positive-root-herglotz-budget.md)另外对有限零场铁磁 Ising 的任意非负 \(X,H\)，以 \(c=EXH\)、\(d=-\kappa_4(X,H,H,H)\) 给出
+
+\[
+0\le(2m-1)cEH^{2m-2}-E[XH^{2m-1}]
+\le\binom{2m-1}{3}d\,EH^{2m-4}.
+\]
+
+右侧实际 spectator 矩的加强由审稿 RHR9 推出并经主协调独立重算；作者的 Gaussian spectator 版本随即成立。所有非根出现使用同一个非负 H，这不是逐标签张量界。多变量 Lee–Yang、半平面正性与正极点谱允许先消去一个零点因子，再逐项比较系数；正可和源及 free volume 的有限阶极限已处理。
+
+FO 作者370行已按原 SHA256 精确恢复；原 checker 未假定恢复，[新重建检查](checks/fixed-odd-combinatorics.py)及[精确报告](checks/fixed-odd-combinatorics.json)另行保存。[协调核查](work/review-fixed-odd-and-positive-root-chain.md)、[来源与恢复](input/fixed-odd-source-audit.md)、[逐字冻结档案](input/fixed-odd/frozen-manuscripts.json)和[第43批发布回读](input/publication-batch43.json)明确全部证明、参与和未证范围。全后验尾、CP17、实际正幅度、固定纯幂全场 F 与完整 SCT 仍开放。
+
 ## 最新完整通道结果：后验能量比较与 Gaussian 似然矩
 
 [EG](work/complete-posterior-energy-comparison.md)和[完整审查](work/review-complete-posterior-energy-comparison.md)对原同一铁磁 spin prior、非负线性目标、全部 erasure flags／revealed spins 及全部 sitewise Gaussian 坐标证明
