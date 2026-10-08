@@ -2,7 +2,7 @@
 
 Research date: 2026-10-08. This note proves order-two Rényi bounds from an actual mixed-source physical slab law toward either uniform-source endpoint. The cost is \(O(h+(t-s)^2\log N)\), uniformly in transverse width and for the canonical complete slab. The same comparison gives outgoing relative-entropy bounds for any admissible central amplitude, including a literal one-sided unit-strength row shift.
 
-The bound between the two uniform endpoint laws in both relative-entropy directions remains unresolved. An exact conditional-susceptibility identity below identifies the missing term; the new outgoing bounds do not assume a triangle inequality for relative entropy.
+The corresponding logarithmic bound between the two uniform endpoint laws in both relative-entropy directions remains unresolved. An exact conditional-susceptibility identity below identifies the missing term; the outgoing bounds here do not assume a triangle inequality for relative entropy. The later [boundary-score theorem](slab-boundary-score-entropy.md) controls the actual log likelihood in both directions and gives a different, subextensive \(o(N)\) bound whenever \(h=o(N)\), including fixed unit amplitude. It also treats the reverse endpoint-to-mixed directions, without removing the conditional-susceptibility term in the identity below.
 
 ## Physical source and theorem
 

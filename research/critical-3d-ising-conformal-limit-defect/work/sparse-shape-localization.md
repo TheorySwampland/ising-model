@@ -2,6 +2,8 @@
 
 Research date: 2026-10-08. The normalized finite-source interpolation in [unit-shift-localization.md](unit-shift-localization.md) also controls infinitely many unit-strength changes at sufficiently sparse longitudinal positions. A separate Cauchy estimate proves absolute continuity on the complete physical slab. No infinite product insertion or infinite-boundary Markov identity is assumed.
 
+The later [boundary-score theorem](slab-boundary-score-entropy.md) uses a different weighted absolute-summability condition to prove bounded mutual slab densities, both entropy directions, and uniform convergence of the observed log densities for arbitrary signed admissible backgrounds. Neither sufficient condition is asserted to imply the other.
+
 ## Statement
 
 Use the canonical straight critical twist state \(\mu_0\), its rung energies \(\alpha_{q_j}\), and an integer slab half-width \(h\ge0\). Let
