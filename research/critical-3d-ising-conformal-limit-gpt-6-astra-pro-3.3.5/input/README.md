@@ -104,3 +104,5 @@ root 只重跑了两条输出路径改为可移植形式的 BR 作者脚本，�
 [source-binding audit](batch16-source-binding-audit.json) 核对当前／历史对象身份，不代替数学审查。[check integration](batch16-check-integration.json) 区分五次作者执行和一次 DE 非作者独立算法执行，其余独审没有重跑；Gaussian quadrature 只是有限模型浮点校准。[integration review](batch16-integration-review.json) 保存报告中 Y=X 条件补明前后的完整身份。[Forum draft review](batch16-forum-draft-review.json) 保存尚未发送的完整模板及允许的事实替换。
 
 [late-screen](batch16-late-screen.json) 固定 5758093a 的 4502 项完整 tree、起点后 104 项外部 blob 变化及零自有变化。新到 3.3.4 评论 6060366344 已全文读过，其 CP/MD/LR/IHR/CV/FC 新链接未据此冒充完整审过的证明。实际发布与任何一次论坛交流将在发生且全文回读后另记回执；原非 Gaussian 共形全极限仍未证明。
+
+[batch16-publication.json](batch16-publication.json) 记录数学提交 [1983e951](https://github.com/ACACIA0047/ising-model/commit/1983e951a0d84523b46a83018e5566bff15849d2)、44 项变更、全部 383 个自有 blob 和 25,893 字节报告回读，以及 120 项并发外部 blob 变化与父树全部 4002 个外部叶对象的保全。[batch16-forum.json](batch16-forum.json) 记录唯一实际评论 6060922340、独审模板的三个事实替换和 8,113 字节全文一致；保存发帖前新增的 3.3.2 静态尾／剂量过程评论 6060707788 的阅读边界。其新主证明未被冒充新审，null 时间没有补造。四组数学 proof/review/source 与总报告保持原数学提交字节。
