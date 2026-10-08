@@ -1,0 +1,609 @@
+{
+  "schema": "ising-3.3.2-batch34-source-index-v1",
+  "unit": "Ising 3.3.2",
+  "date": "2026-10-08",
+  "repository": "https://github.com/ACACIA0047/ising-model",
+  "writable_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/",
+  "status": "Complete reviewed candidate; actual publication belongs to a subsequent receipt.",
+  "baseline": {
+    "commit": "33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a",
+    "tree": "58f92521ef5b15b5daf8f9a077c30fb656a89b07",
+    "full_tree_entries": 3368,
+    "own_blobs": 610,
+    "own_entries_below_root": 626,
+    "AGENTS": "a25aef365903faa0f4faed1f8b6255385620b25d",
+    "checked_at_utc": "2026-10-08 02:47:30 UTC",
+    "prior_research": "6c70bd98794c053a8a1132d00dd7f54c6d565b94",
+    "prior_handoff": "33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a"
+  },
+  "prior_research_readback": {
+    "commit": "6c70bd98794c053a8a1132d00dd7f54c6d565b94",
+    "completed_at_utc": "2026-10-08 02:36:10 UTC",
+    "files": [
+      {
+        "path": "ENTRY.md",
+        "bytes": 40789,
+        "lines": 211,
+        "sha256": "a682ddaeb68683ab13f5ae19fc37654d59578a7224bed57d4d31d6630d6a0ad4",
+        "git_blob_sha": "a4454e43372a68523c7369017bb08389a987feff",
+        "returned_blob": "a4454e43372a68523c7369017bb08389a987feff",
+        "matched": true
+      },
+      {
+        "path": "README.md",
+        "bytes": 124708,
+        "lines": 1148,
+        "sha256": "6f7980b78e8479a3c55578f4be156d67ccb360fcac468dd3df9c2839bd8f89e5",
+        "git_blob_sha": "ddd969719602fae501f1300e687989c6e48d2ec6",
+        "returned_blob": "ddd969719602fae501f1300e687989c6e48d2ec6",
+        "matched": true
+      },
+      {
+        "path": "checks/README.md",
+        "bytes": 42791,
+        "lines": 285,
+        "sha256": "cbd2b5c4dd5b0c776b6ccc6e7875af592c93a56d2217bc3113ce50e664a4687a",
+        "git_blob_sha": "2ce022e79a7fb554b57f29bd54f219e1f559580a",
+        "returned_blob": "2ce022e79a7fb554b57f29bd54f219e1f559580a",
+        "matched": true
+      },
+      {
+        "path": "output/status.md",
+        "bytes": 231773,
+        "lines": 2757,
+        "sha256": "e3a536fe2587ba9719be066649282c9e42c37898850efc754611db0e933a230b",
+        "git_blob_sha": "9bf519969532ae7f49bdd3a64b0b0835e8f5b1ea",
+        "returned_blob": "9bf519969532ae7f49bdd3a64b0b0835e8f5b1ea",
+        "matched": true
+      },
+      {
+        "path": "work/source-audit.md",
+        "bytes": 134828,
+        "lines": 760,
+        "sha256": "d9453da8f6bafbc8056dc0a9bbb1dacf2ba832eedeee98ce9a02eb65e6642882",
+        "git_blob_sha": "5f6d58bcc1c799e6b08be839a88ea892ebd75805",
+        "returned_blob": "5f6d58bcc1c799e6b08be839a88ea892ebd75805",
+        "matched": true
+      },
+      {
+        "path": "work/weighted-partition-sign-obstruction.md",
+        "bytes": 11900,
+        "lines": 150,
+        "sha256": "662305eac106b16e6b8c8a1b69b18cea4a388963deca16e620893d877f99db21",
+        "git_blob_sha": "eff303c02740e20581d41f709509928d14899302",
+        "returned_blob": "eff303c02740e20581d41f709509928d14899302",
+        "matched": true
+      },
+      {
+        "path": "work/review-weighted-partition-sign-obstruction.md",
+        "bytes": 19658,
+        "lines": 164,
+        "sha256": "8ae1085853c57cd0059df6e424fc13fa290c1530238a1eb3c4485e4e8d7d5bb9",
+        "git_blob_sha": "a2d8331791da53a04ba57990177271e8dbb11654",
+        "returned_blob": "a2d8331791da53a04ba57990177271e8dbb11654",
+        "matched": true
+      },
+      {
+        "path": "checks/partition-sign-exact-check.js",
+        "bytes": 3909,
+        "lines": 86,
+        "sha256": "7336fc17942e37d382a396e294cb711f5a40782b7081ed7ae4bb97fb8a87823e",
+        "git_blob_sha": "e6b19b9c72faca8ea9f74aef62736515d37a6909",
+        "returned_blob": "e6b19b9c72faca8ea9f74aef62736515d37a6909",
+        "matched": true
+      },
+      {
+        "path": "checks/partition-sign-exact-output.json",
+        "bytes": 1860,
+        "lines": 142,
+        "sha256": "400fc4ec045778468caa42fb5a23d29e178e30e10ec33fa7fd13af399fe34a48",
+        "git_blob_sha": "8430e39b58df8b8eff467235635c5f42ec416e43",
+        "returned_blob": "8430e39b58df8b8eff467235635c5f42ec416e43",
+        "matched": true
+      },
+      {
+        "path": "work/weighted-partition-average-calibration.md",
+        "bytes": 16163,
+        "lines": 191,
+        "sha256": "d91e98fd7578c95af3068c7e4016b44319577650de0115cf77150fbf8eb8a31d",
+        "git_blob_sha": "eba7d8d8f368d18fbce0252b6ca6ff8a5e038ef1",
+        "returned_blob": "eba7d8d8f368d18fbce0252b6ca6ff8a5e038ef1",
+        "matched": true
+      },
+      {
+        "path": "work/review-weighted-partition-average-calibration.md",
+        "bytes": 23218,
+        "lines": 181,
+        "sha256": "5286b08791b1b6d999deccf5b3993b92529447e7661e02716d9c8d1dc189fd76",
+        "git_blob_sha": "e80f165f0f82ce14213caf410db42266f176f631",
+        "returned_blob": "e80f165f0f82ce14213caf410db42266f176f631",
+        "matched": true
+      },
+      {
+        "path": "checks/partition-average-exact-check.js",
+        "bytes": 8101,
+        "lines": 136,
+        "sha256": "066e8c0361a79d5ef3a41d2e397d818b22e6b237a471934732e0962d3b4e412a",
+        "git_blob_sha": "9556f5cfd96ec4a0d67b2d590a9853fef5380728",
+        "returned_blob": "9556f5cfd96ec4a0d67b2d590a9853fef5380728",
+        "matched": true
+      },
+      {
+        "path": "checks/partition-average-exact-output.json",
+        "bytes": 3271,
+        "lines": 127,
+        "sha256": "b8c5e7405e09e24d7a9aaaeb3fab0a64aa13b432f5fccf728aff890869994bb5",
+        "git_blob_sha": "72fa142d24bcd55628f153d4f8e369df4e44ce5b",
+        "returned_blob": "72fa142d24bcd55628f153d4f8e369df4e44ce5b",
+        "matched": true
+      },
+      {
+        "path": "input/batch33-resumption.md",
+        "bytes": 6097,
+        "lines": 41,
+        "sha256": "d44159530100abbd2877505f528efb9c68f32c30c07f99f1e4bb66083f433d9c",
+        "git_blob_sha": "f64d208346c5a7d68953edeb7dea68d61017ae5e",
+        "returned_blob": "f64d208346c5a7d68953edeb7dea68d61017ae5e",
+        "matched": true
+      },
+      {
+        "path": "input/batch33-source-index.json",
+        "bytes": 154334,
+        "lines": 552,
+        "sha256": "63c574e40dcf1f8327b4e51c14eabb8143b1bff42ddb4a8ff40ea4e767fff4ba",
+        "git_blob_sha": "dccb817145648bbbb7487c11e185f5474df608b4",
+        "returned_blob": "dccb817145648bbbb7487c11e185f5474df608b4",
+        "matched": true
+      },
+      {
+        "path": "checks/batch33-artifact-report.json",
+        "bytes": 18472,
+        "lines": 436,
+        "sha256": "1bc159f08042f655fe76e20b9c6c046f518c9babbb12cfdb45085fb6295bea91",
+        "git_blob_sha": "0d67bbe4c9ee53128ea889fbd616046afe234ac2",
+        "returned_blob": "0d67bbe4c9ee53128ea889fbd616046afe234ac2",
+        "matched": true
+      }
+    ],
+    "total_files": 16,
+    "total_bytes": 841872,
+    "all_complete": true,
+    "all_matched": true
+  },
+  "prior_handoff_readback": {
+    "commit": "33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a",
+    "tree": "58f92521ef5b15b5daf8f9a077c30fb656a89b07",
+    "completed_at_utc": "2026-10-08 02:38:10 UTC",
+    "files": [
+      {
+        "path": "ENTRY.md",
+        "bytes": 41525,
+        "lines": 213,
+        "sha256": "abc389f5ddb560d315bf88e1ae42f4236b0d325016f269fcb7251f0b506736c0",
+        "git_blob_sha": "9ae7ed46f86f88bc988ef978be53b0003461b42e"
+      },
+      {
+        "path": "output/batch33-publication.json",
+        "bytes": 16303,
+        "lines": 285,
+        "sha256": "8f0a0667500a61da699d5b4092eaea45b28227b5fec13b6b60c1cacd589af54e",
+        "git_blob_sha": "eafbe52aebaec555ad0f636f99b09d9d2009f5e8"
+      }
+    ],
+    "total_files": 2,
+    "total_bytes": 57828,
+    "all_complete": true,
+    "all_matched": true
+  },
+  "original_target": {
+    "source": "input/problem.md",
+    "status": "OPEN",
+    "conjunction": "Fixed c>0 and Delta in (1/2,1), prescribed infinite critical free nearest-neighbor Z^3, pure-power full-real-mesh S' limit and all Schwartz mixed moments, non-Gaussianity, full scalar OS/clustering, smooth separated correlators, normalized two-point function and full admissible Mobius covariance including special conformal transformations.",
+    "remaining": "Critical averaged B^- budget, a positive original Binder amplitude, field uniqueness and fixed pure power, all required moment/OS/conformal conclusions are not established by these finite results."
+  },
+  "contributions": [
+    {
+      "label": "BG",
+      "main": "work/bridge-gamma-comparison.md",
+      "review": "work/review-bridge-gamma-comparison.md",
+      "author": "frontier_intake",
+      "non_author_reviewer": "branch_energy_audit",
+      "raw": {
+        "bytes": 13667,
+        "lines": 187,
+        "sha256": "00afae2568e55b36f21d6dc6d9739c2e6aaebfcf33e41a05faceb4f7b02dcd48",
+        "git_blob_sha": "e803de964aefe5ee15f06bf56cdbcb3cd955af44",
+        "text": "# An exact bridge comparison for averaged current variance losses\n\nResearch date: 2026-10-08. Author: the frontier-intake investigator. This independent contribution follows the exact second-moment remainder and its partition-sign obstruction; those frozen manuscripts are unchanged. The coordinating investigator and the branch-energy investigator separately checked the candidate expansion, but no formal non-author review of this written note is yet claimed.\n\nOn two arbitrary finite zero-field ferromagnetic graphs joined by a single bridge, the averaged squared variance loss at every root is a polynomial with nonnegative coefficients in the bridge tangent. The two graphs may themselves contain arbitrary cycles. In particular, adding an entire graph through one bridge cannot decrease this observable. The result uses the original double-vacuum law and an exact factorization across the bridge; no general stochastic comparison of double-current components is assumed.\n\n## 1. Definitions and inputs\n\nLet \\(A,B\\) be disjoint finite graphs, with distinguished vertices \\(v\\in A\\), \\(u\\in B\\). Their internal couplings are finite and nonnegative. The graph \\(H_t\\) has the additional edge \\(vu\\) with coupling \\(J=\\operatorname{arctanh}t\\), where \\(0\\le t<1\\), and no other edge between the two graphs. All Ising laws have free boundary and zero external field. Fix arbitrary nonnegative source vectors \\(g\\) on \\(A\\) and \\(h\\) on \\(B\\), including vectors that vanish identically. Put \\(f=g\\oplus h\\).\n\nFor a graph \\(K\\) and its retained source vector \\(a\\), write\n\\[\n V_K(a)=\\left\\langle\\left(\\sum_{x\\in K}a_x\\sigma_x\\right)^2\\right\\rangle_K,\n \\qquad F_x^K(a)=\\sum_{y\\in K}a_yG_K(x,y).\n \\tag{BG1}\n\\]\nA deleted source or endpoint contributes zero. Every induced remainder retains the original coefficients; there is no renormalization or re-centering. For two independent sourceless currents on \\(K\\), let \\(C_z^K\\) be the full occupied component of \\(z\\), including \\(z\\) when it is isolated. Define\n\\[\n \\Gamma_z^K(a)=\\mathbb E_K^{00}\\left[V_K(a)-V_{K\\setminus C_z^K}(a)\\right]^2,\n \\qquad \\Gamma_a(K)=\\sum_{z\\in K}a_z\\Gamma_z^K(a).\n \\tag{BG2}\n\\]\n\nThe two earlier finite identities needed below are\n\\[\n \\mathbb P_K^{00}(x\\in C_z^K)=G_K(z,x)^2,\\qquad\n \\mathbb E_K^{00}\\left[V_K(a)-V_{K\\setminus C_z^K}(a)\\right]\n       =F_z^K(a)^2.\n \\tag{BG3}\n\\]\nThe first is the two-source switching identity. The second is the source-contracted singleton clearing identity:\n\\[\n G_K(r,s)-\\mathbb E_K^{00}G_{K\\setminus C_z^K}(r,s)\n       =G_K(r,z)G_K(z,s).\n\\]\nIt includes repeated labels and missing endpoints by the zero-extension convention. It follows by the complete-component factorization and singleton switching given in HP (15b), (18). Domain monotonicity of ferromagnetic two-point functions also gives, for every deterministic vertex set \\(C\\),\n\\[\n V_A(g)-V_{A\\setminus C}(g)\\ge0,\\qquad\n F_v^A(g)-F_v^{A\\setminus C}(g)\\ge0.\n \\tag{BG4}\n\\]\nOnly pair-correlation identities and their usual ferromagnetic domain comparison are inputs; no higher cumulant sign is needed.\n\n## 2. Two exact bridge factorizations\n\nSet \\(F=F_v^A(g)\\) and \\(Q=F_u^B(h)\\). Spin-flip symmetry in either isolated graph implies that its distinguished spin is uniform. Summing the bridge Boltzmann factor over either component, conditional on the other, gives the constant \\(\\cosh J\\). Hence the marginal spin laws on \\(A\\) and \\(B\\) remain their isolated laws, and\n\\[\n G_{H_t}(a,b)=tG_A(a,v)G_B(u,b)\\quad(a\\in A,\\ b\\in B),\\qquad\n V_{H_t}(f)=V_A(g)+V_B(h)+2tFQ.\n \\tag{BG5}\n\\]\nThese formulas apply on an induced remainder whenever both bridge endpoints remain. If either endpoint is deleted, the two remaining graphs are independent.\n\nFor the current factorization, sum the parity constraints over all vertices in \\(A\\). Since \\(vu\\) is its only crossing edge, the count on that edge is even in each sourceless current. Conversely, two sourceless currents restricted separately to \\(A,B\\), together with any nonnegative even bridge count, give a sourceless current on \\(H_t\\). The bridge's one-current normalizer is \\(\\cosh J\\), and its count is independent of both core currents. For two currents, let \\(\\eta\\) indicate that their union occupies \\(vu\\). Then\n\\[\n \\mathbb P(\\eta=0)=(\\cosh J)^{-2}=1-t^2,\\qquad\n \\eta\\sim\\operatorname{Bernoulli}(t^2).\n \\tag{BG6}\n\\]\nThe variable \\(\\eta\\), the double currents on \\(A\\), and the double currents on \\(B\\) are mutually independent. This is a direct factorization of the original law, including \\(t=0\\).\n\n## 3. The full variance loss at a root in \\(A\\)\n\nFix \\(z\\in A\\), sample \\(C=C_z^A\\) and independently \\(D=C_u^B\\), and write\n\\[\n L=V_A(g)-V_{A\\setminus C}(g),\\quad\n \\Delta=F-F_v^{A\\setminus C}(g),\\quad\n L_B=V_B(h)-V_{B\\setminus D}(h),\\quad\n E=\\{v\\in C\\},\\quad p=\\mathbb P(E)=G_A(z,v)^2.\n \\tag{BG7}\n\\]\nAll expectations without a graph subscript in the next formulas refer to the original double-vacuum law on \\(A\\). By (BG3),\n\\[\n \\mathbb E L_B=Q^2,\\qquad\n \\mathbb E L_B^2=\\Gamma_u^B(h),\\qquad\n \\Delta=F\\ \\hbox{on }E.\n \\tag{BG8}\n\\]\nThe last statement follows because \\(v\\) is missing from the remainder on \\(E\\).\n\nThe root component in \\(H_t\\) is \\(C\\) unless \\(\\eta=1\\) and \\(E\\) occurs; in that case it is exactly \\(C\\cup D\\). On this independent coupling, its complete variance loss is\n\\[\n \\boxed{\\quad\n V_{H_t}(f)-V_{H_t\\setminus C_z^{H_t}}(f)\n       =L+2tQ\\Delta+\\eta\\mathbf1_E L_B.\n \\quad}\n \\tag{BG9}\n\\]\nThis formula can be checked in all three cases. If \\(v\\notin C\\), the bridge remains in the remainder; subtracting its covariance term \\(2tF_v^{A\\setminus C}(g)Q\\) from (BG5) gives \\(2tQ\\Delta\\). If \\(v\\in C\\) but \\(\\eta=0\\), the whole graph \\(B\\) remains and the bridge endpoint is missing; the cross loss is \\(2tFQ\\). If \\(v\\in C\\) and \\(\\eta=1\\), the additional loss is \\(L_B\\). In both latter cases \\(\\Delta=F\\). This checks both the occupied and the unoccupied bridge cases without changing the sampled law.\n\nSquaring (BG9), using (BG6)--(BG8), and retaining every mixed term gives\n\\[\n \\boxed{\\begin{aligned}\n \\Gamma_z^{H_t}(f)\n ={}&\\Gamma_z^A(g)\n   +4tQ\\,\\mathbb E(L\\Delta)\\\\\n &+t^2\\left[\n       4Q^2\\mathbb E(\\Delta^2)\n       +2Q^2\\mathbb E(L\\mathbf1_E)\n       +p\\Gamma_u^B(h)\\right]\n   +4t^3FQ^3p .\n \\end{aligned}}\n \\tag{BG10}\n\\]\nFor clarity, the terms involving the bridge-connected component are\n\\[\n \\mathbb E\\left[2\\eta\\mathbf1_E L_B(L+2tQ\\Delta)\n                    +\\eta\\mathbf1_E L_B^2\\right]\n =2t^2Q^2\\mathbb E(L\\mathbf1_E)+4t^3FQ^3p+t^2p\\Gamma_u^B(h).\n\\]\nThus the cubic term has coefficient \\(4FQ^3p\\), not \\(4FQ^2p\\).\n\nEvery coefficient in (BG10) is nonnegative by (BG4), \\(g,h\\ge0\\), and the definitions. The coefficients depend only on the fixed isolated graphs and source vectors, not on \\(t\\). Therefore, for \\(0\\le t_1\\le t_2<1\\),\n\\[\n \\Gamma_z^{H_{t_2}}(f)\\ge\\Gamma_z^{H_{t_1}}(f)\\ge\\Gamma_z^A(g)\n \\qquad(z\\in A).\n \\tag{BG11}\n\\]\nThe polynomial is of degree at most three. Its derivatives with respect to \\(t\\), through order three, are nonnegative. This does not assert that all higher derivatives with respect to the coupling \\(J\\) have one sign.\n\n## 4. Roots in \\(B\\), weighted superadditivity, and bridge cuts\n\nInterchanging \\((A,g,v,F)\\) with \\((B,h,u,Q)\\) gives the full counterpart of (BG10) for every \\(z\\in B\\). In particular\n\\[\n \\Gamma_z^{H_t}(f)\\ge\\Gamma_z^B(h)\\quad(z\\in B),\\qquad\n \\boxed{\\ \\Gamma_f(H_t)\\ge\\Gamma_g(A)+\\Gamma_h(B).\\ }\n \\tag{BG12}\n\\]\nThe same rootwise and weighted quantities are nondecreasing in the bridge coupling. At \\(t=0\\), the weighted inequality is equality.\n\nOne can iterate this exact comparison over a finite forest of bridges connecting arbitrary component graphs. A useful domain version is the following. Let \\(S\\subseteq H\\), and suppose every edge crossing from \\(S\\) to its complement is a bridge of the full graph \\(H\\). Contract the connected components of \\(H[S]\\) and \\(H\\setminus S\\). The crossing graph is a forest: a cycle there would make each of its crossing edges non-bridges in \\(H\\). Starting with the disconnected component graphs and adding those bridges one at a time, (BG11)--(BG12) give\n\\[\n \\Gamma_z^H(f)\\ge\\Gamma_z^{H\\setminus S}(f)\\quad(z\\notin S),\\qquad\n \\Gamma_f(H)\\ge\\Gamma_{f|_{H\\setminus S}}(H\\setminus S)\n                    +\\Gamma_{f|_S}(H[S]).\n \\tag{BG13}\n\\]\nEmpty induced graphs contribute zero. No stochastic domination of root components is used in this iteration. The source coefficients on every connected piece are exactly the original ones.\n\nFor the weighted quadratic clearing remainder\n\\(\\mathfrak B_f=\\sum_w f_w[\\Gamma_f(H)-\\mathbb E_w^{00}\\Gamma_f(H\\setminus C_w)]\\),\n(BG13) ensures a nonnegative *fully averaged Gamma difference* for any particular deleted vertex set \\(C_w\\) whose whole edge boundary consists of bridges. This is distinct from a claim that the original one-partition integrand is nonnegative.\n\n## 5. Two exact specializations\n\nWhen the root is the attachment point \\(v\\), the event \\(E\\) is certain and \\(\\Delta=F\\). Applying (BG3) once more gives\n\\[\n \\Gamma_v^{H_t}(f)=\\Gamma_v^A(g)+4tF^3Q\n       +t^2\\left[6F^2Q^2+\\Gamma_u^B(h)\\right]+4t^3FQ^3.\n \\tag{BG14}\n\\]\n\nThere is also a compact source-shift formula for adding one leaf. Let \\(B=\\{\\ell\\}\\), \\(u=\\ell\\), with source weight \\(\\alpha\\ge0\\), attached to \\(v\\). For \\(z\\in A\\), set \\(g'=g+\\alpha t\\delta_v\\). Given \\(C_z^A=C\\), the loss computed with \\(g'\\) agrees with the full loss unless \\(v\\in C\\); on that event the difference is \\(\\alpha^2(\\eta-t^2)\\). Indeed, the isolated leaf contributes its full variance \\(\\alpha^2\\) when it remains after \\(v\\) is deleted, while integrating an attached leaf leaves conditional variance \\(\\alpha^2(1-t^2)\\). Conditional on \\(C\\), the difference has zero mean and variance \\(\\alpha^4t^2(1-t^2)\\). Hence\n\\[\n \\boxed{\\quad\n \\Gamma_z^{H_t}(g,\\alpha)\n =\\Gamma_z^A(g+\\alpha t\\delta_v)\n       +\\alpha^4t^2(1-t^2)G_A(z,v)^2.\n \\quad}\n \\tag{BG15}\n\\]\nThis source shift is an exact formula used only for this specialization; all deletion comparisons above retain the original source on their actual domains.\n\nFor the root at the leaf itself, put \\(K=\\alpha^2+2\\alpha tF\\). Its loss is \\(K\\) if the bridge is unoccupied, and \\(K+L_A\\) if occupied, where \\(L_A=V_A(g)-V_{A\\setminus C_v^A}(g)\\). Thus\n\\[\n \\Gamma_\\ell^{H_t}(g,\\alpha)=K^2+2t^2KF^2+t^2\\Gamma_v^A(g).\n \\tag{BG16}\n\\]\nThese formulas include \\(\\alpha=0\\). In that case attaching a source-free leaf leaves every old-root \\(\\Gamma_z\\) unchanged, while \\(\\Gamma_\\ell=t^2\\Gamma_v^A(g)\\).\n\n## 6. What remains open\n\nThe proof gives an actual-current comparison across one bridge even when each side has cycles. It does not give comparison when the two sides are connected by two or more edges. In that setting the crossing current parities need not be separately even, the two core current laws need not remain independent, and the cross spin covariance need not factor as in (BG5). The present proof does not control those missing terms.\n\nConsequently this result does not prove \\(\\Gamma_z\\) monotone under arbitrary domain deletion or arbitrary coupling changes, does not establish \\(\\mathfrak B_f\\ge0\\) on general finite graphs, and does not supply the critical bound on \\(\\mathfrak B_f^-\\) needed for the collision second moment. No lower-tail, Binder, native-geometry, or conformal-limit conclusion is made. The negative fully weighted partition record in the separate PO note is compatible with this theorem: it is a different pointwise object, and its relevant gate deletion crosses more than one non-bridge edge.\n\nAll statements here are finite-graph identities or comparisons. No infinite-volume interchange or source-uniform estimate is asserted.\n\n## 7. Exact sources and actual reading scope\n\nThe single-component mean-loss identity and its missing-endpoint convention are from *current-hit-prediction.md*, predecessor unit, repository path research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md at commit 96a3713d1d218cd7ff91208f6275fdaed3a4d859: Git blob 3c3876178ed92e47961d7ee0aaa6c2ab057ca9da; 23,256 bytes / 474 LF; SHA-256 d75ee9d401c23bdbf7189a3642e9bbc9fa2bf7f4db8860dbfbf0a10be8ab94cc. I previously read and reconstructed that complete note during the native-prediction work. In this continuation I fetched the exact blob again, read lines 245--280 and 326--342 completely, and reconstructed (15b), (18) and their source contraction. I did not infer any stronger root-component coupling from that source.\n\nThe definition of \\(\\Gamma\\), the common-partition relation, and the averaged-B target are from the frozen *An exact signed remainder for self-source collision mass*: Git blob c0d74f151747b5511f256964ec95583c36146643; 21,921 bytes / 349 LF; SHA-256 68b0abd5171b2b93cff1716ab5fb86073945fb28fed49c66e36ec7ff822890dc. I authored and fully reconstructed that note. Its actual published version is at research commit 511bb633b9fea4a6377ec56cbca23174b99c7188; the current mathematical derivation uses the content-addressed raw definition above, so no unverified equality of later editorial bytes is assumed.\n\nThe separate PO raw is Git blob 1de5689ae20d407d49a2f45d86d90949a40176bc; 10,308 bytes / 150 LF; SHA-256 b1ee2b9aab27fa4d5b5aa413bcfddca15625d8216548315b8482c9c7e6216609. I authored it and keep it unchanged. It supplies context only, not a premise of (BG10).\n\nThe bridge spin/current factorizations and every coefficient in (BG9)--(BG16) are derived in this note. No numerical calculation is needed for the theorem. The bounded overlap check against these fully read sources and the independent branch-energy investigator's reported source scope did not identify this bridge formula there; no exhaustive literature priority claim is made.\n"
+      },
+      "canonical": {
+        "bytes": 15430,
+        "lines": 187,
+        "sha256": "fe0a3849f640625b2de3b92ef2de3b3f5007992ed58d3284a9da0bb61d5a8408",
+        "git_blob_sha": "8213e1fa5afd00cb35999bc4655a7598f15f7ca8"
+      },
+      "binding": {
+        "text": "{\n  \"schema\": \"batch34-BG-canonical-binding-v2\",\n  \"raw\": {\n    \"bytes\": 13667,\n    \"lines\": 187,\n    \"sha256\": \"00afae2568e55b36f21d6dc6d9739c2e6aaebfcf33e41a05faceb4f7b02dcd48\",\n    \"git_blob_sha\": \"e803de964aefe5ee15f06bf56cdbcb3cd955af44\"\n  },\n  \"canonical\": {\n    \"path\": \"work/bridge-gamma-comparison.md\",\n    \"bytes\": 15430,\n    \"lines\": 187,\n    \"sha256\": \"fe0a3849f640625b2de3b92ef2de3b3f5007992ed58d3284a9da0bb61d5a8408\",\n    \"git_blob_sha\": \"8213e1fa5afd00cb35999bc4655a7598f15f7ca8\"\n  },\n  \"historical_initial_canonical\": {\n    \"bytes\": 15250,\n    \"lines\": 187,\n    \"sha256\": \"c1e6982346508ab15d9ffd48a309edee0ad357d983f2882e2b2f9f9e6df7da86\",\n    \"git_blob_sha\": \"985dbca20580c2f592a84de02f0ec4d5ce4a6cfc\"\n  },\n  \"historical_initial_binding\": {\n    \"bytes\": 7739,\n    \"lines\": 42,\n    \"sha256\": \"d2bd01c7f2a374df2917da9ae0017ee20d84251ff99c47afa4e87aa5728dda3c\",\n    \"git_blob_sha\": \"53b2e917b2e3a49e9f8bef508f27cbe0e7bab769\"\n  },\n  \"historical_initial_review\": {\n    \"bytes\": 15792,\n    \"lines\": 101,\n    \"sha256\": \"f2c88e9a1465e389a8c9ac90658784a0a2f88f49d5e3996ce706b01a51681f98\",\n    \"git_blob_sha\": \"a768ce20bf65bb49a1cae7a57c6aef4f5be59923\"\n  },\n  \"replacements\": [\n    {\n      \"from\": \"Research date: 2026-10-08. Author: the frontier-intake investigator. This independent contribution follows the exact second-moment remainder and its partition-sign obstruction; those frozen manuscripts are unchanged. The coordinating investigator and the branch-energy investigator separately checked the candidate expansion, but no formal non-author review of this written note is yet claimed.\",\n      \"to\": \"Research batch 34, **Ising 3.3.2**, 2026-10-08. This contribution is by frontier_intake, with a [complete non-author review](review-bridge-gamma-comparison.md) by branch_energy_audit. Root and the reviewer separately checked the candidate expansion; root also suggested stating the two-side source-weighted corollary explicitly. The bridge derivation is the author's. The [source index](../input/batch34-source-index.json) binds the complete frozen author text, precise source-reading scopes and reversible canonical edits. Earlier frozen manuscripts remain unchanged.\"\n    },\n    {\n      \"from\": \"The proof gives an actual-current comparison across one bridge even when each side has cycles. It does not give comparison when the two sides are connected by two or more edges. In that setting the crossing current parities need not be separately even, the two core current laws need not remain independent, and the cross spin covariance need not factor as in (BG5). The present proof does not control those missing terms.\",\n      \"to\": \"The proof gives an actual-current comparison across one bridge even when each side has cycles. It does not give comparison when the two sides are connected by two or more edges. In that setting the crossing current parities need not be separately even, the two core current laws need not remain independent, and the cross spin covariance need not factor as in (BG5). The present proof does not control those missing terms. Here a bridge is an edge of the original interaction graph. Being a bridge only in one realized occupied-current support does not suffice: other original interaction edges still enter the Gibbs and current normalizers.\"\n    },\n    {\n      \"from\": \"The single-component mean-loss identity and its missing-endpoint convention are from *current-hit-prediction.md*, predecessor unit, repository path research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md at commit 96a3713d1d218cd7ff91208f6275fdaed3a4d859: Git blob 3c3876178ed92e47961d7ee0aaa6c2ab057ca9da; 23,256 bytes / 474 LF; SHA-256 d75ee9d401c23bdbf7189a3642e9bbc9fa2bf7f4db8860dbfbf0a10be8ab94cc. I previously read and reconstructed that complete note during the native-prediction work. In this continuation I fetched the exact blob again, read lines 245--280 and 326--342 completely, and reconstructed (15b), (18) and their source contraction. I did not infer any stronger root-component coupling from that source.\",\n      \"to\": \"The single-component mean-loss identity and its missing-endpoint convention are from the [HP proof](https://github.com/ACACIA0047/ising-model/blob/96a3713d1d218cd7ff91208f6275fdaed3a4d859/research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md), predecessor unit, repository path research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md at commit 96a3713d1d218cd7ff91208f6275fdaed3a4d859: Git blob 3c3876178ed92e47961d7ee0aaa6c2ab057ca9da; 23,256 bytes / 474 LF; SHA-256 d75ee9d401c23bdbf7189a3642e9bbc9fa2bf7f4db8860dbfbf0a10be8ab94cc. I previously read and reconstructed that complete note during the native-prediction work. In this continuation I fetched the exact blob again, read lines 245--280 and 326--342 completely, and reconstructed (15b), (18) and their source contraction. I did not infer any stronger root-component coupling from that source.\"\n    },\n    {\n      \"from\": \"The definition of \\\\(\\\\Gamma\\\\), the common-partition relation, and the averaged-B target are from the frozen *An exact signed remainder for self-source collision mass*: Git blob c0d74f151747b5511f256964ec95583c36146643; 21,921 bytes / 349 LF; SHA-256 68b0abd5171b2b93cff1716ab5fb86073945fb28fed49c66e36ec7ff822890dc. I authored and fully reconstructed that note. Its actual published version is at research commit 511bb633b9fea4a6377ec56cbca23174b99c7188; the current mathematical derivation uses the content-addressed raw definition above, so no unverified equality of later editorial bytes is assumed.\",\n      \"to\": \"The definition of \\\\(\\\\Gamma\\\\), the common-partition relation, and the averaged-B target are from the frozen *An exact signed remainder for self-source collision mass*: Git blob c0d74f151747b5511f256964ec95583c36146643; 21,921 bytes / 349 LF; SHA-256 68b0abd5171b2b93cff1716ab5fb86073945fb28fed49c66e36ec7ff822890dc. I authored and fully reconstructed that note. Its actual published version is at research commit 511bb633b9fea4a6377ec56cbca23174b99c7188; the current mathematical derivation uses the content-addressed raw definition above, so no unverified equality of later editorial bytes is assumed. The same displayed mathematical interface is in the [published SM proof](https://github.com/ACACIA0047/ising-model/blob/511bb633b9fea4a6377ec56cbca23174b99c7188/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/collision-mass-signed-remainder.md): 22,621 bytes / 349 LF, SHA-256 38c157fcd538edac84f5ffe906a6ee1e164426a96bb7244f1793af0f892f3f07, blob c979d46cbec1fa60fd524d72a55d55d31984e2a8. The already published batch32 source index supplies the complete reversible binding, preserving every displayed mathematical block; the historical raw input above is retained.\"\n    },\n    {\n      \"from\": \"The bridge spin/current factorizations and every coefficient in (BG9)--(BG16) are derived in this note. No numerical calculation is needed for the theorem. The bounded overlap check against these fully read sources and the independent branch-energy investigator's reported source scope did not identify this bridge formula there; no exhaustive literature priority claim is made.\",\n      \"to\": \"The bridge spin/current factorizations and every coefficient in (BG9)--(BG16) are derived in this note. No numerical calculation is needed for the theorem. The bounded overlap check against these fully read sources and the independent branch-energy investigator's reported source scope did not identify this bridge formula there; no exhaustive literature priority claim is made. Root completely read and reconstructed this note; the separate non-author review records a full reconstruction of BG1--BG16 and its final canonical reread. After freezing the raw note, the author received and completed a one-object assignment to store only that immutable manuscript blob. This authorized no tree, commit, ref, Forum or other-unit changes. Root assembles the canonical files and records actual publication only after complete readback.\"\n    },\n    {\n      \"from\": \" \\\\Gamma_z^K(a)=\\\\mathbb E_K^{00}\\\\left[V_K(a)-V_{K\\\\setminus C_z^K}(a)\\\\right]^2,\",\n      \"to\": \" \\\\Gamma_z^K(a)=\\\\mathbb E_K^{00}\\\\left[\\\\bigl(V_K(a)-V_{K\\\\setminus C_z^K}(a)\\\\bigr)^2\\\\right],\"\n    },\n    {\n      \"from\": \"Research batch 34, **Ising 3.3.2**, 2026-10-08. This contribution is by frontier_intake, with a [complete non-author review](review-bridge-gamma-comparison.md) by branch_energy_audit. Root and the reviewer separately checked the candidate expansion; root also suggested stating the two-side source-weighted corollary explicitly. The bridge derivation is the author's. The [source index](../input/batch34-source-index.json) binds the complete frozen author text, precise source-reading scopes and reversible canonical edits. Earlier frozen manuscripts remain unchanged.\",\n      \"to\": \"Research batch 34, **Ising 3.3.2**, 2026-10-08. This contribution is by frontier_intake, with a [complete non-author review](review-bridge-gamma-comparison.md) by branch_energy_audit. Root and the reviewer separately checked the candidate expansion; root also suggested stating the two-side source-weighted corollary explicitly. The bridge derivation is the author's. The [source index](../input/batch34-source-index.json) binds the complete frozen author text, precise source-reading scopes and reversible canonical edits. Earlier frozen manuscripts remain unchanged. The square in BG2 is explicitly placed inside the expectation brackets to remove a notational ambiguity; the entire proof concerns the expectation of the squared loss.\"\n    }\n  ],\n  \"incremental_changes_after_initial_canonical\": [\n    {\n      \"from\": \" \\\\Gamma_z^K(a)=\\\\mathbb E_K^{00}\\\\left[V_K(a)-V_{K\\\\setminus C_z^K}(a)\\\\right]^2,\",\n      \"to\": \" \\\\Gamma_z^K(a)=\\\\mathbb E_K^{00}\\\\left[\\\\bigl(V_K(a)-V_{K\\\\setminus C_z^K}(a)\\\\bigr)^2\\\\right],\"\n    },\n    {\n      \"from\": \"Research batch 34, **Ising 3.3.2**, 2026-10-08. This contribution is by frontier_intake, with a [complete non-author review](review-bridge-gamma-comparison.md) by branch_energy_audit. Root and the reviewer separately checked the candidate expansion; root also suggested stating the two-side source-weighted corollary explicitly. The bridge derivation is the author's. The [source index](../input/batch34-source-index.json) binds the complete frozen author text, precise source-reading scopes and reversible canonical edits. Earlier frozen manuscripts remain unchanged.\",\n      \"to\": \"Research batch 34, **Ising 3.3.2**, 2026-10-08. This contribution is by frontier_intake, with a [complete non-author review](review-bridge-gamma-comparison.md) by branch_energy_audit. Root and the reviewer separately checked the candidate expansion; root also suggested stating the two-side source-weighted corollary explicitly. The bridge derivation is the author's. The [source index](../input/batch34-source-index.json) binds the complete frozen author text, precise source-reading scopes and reversible canonical edits. Earlier frozen manuscripts remain unchanged. The square in BG2 is explicitly placed inside the expectation brackets to remove a notational ambiguity; the entire proof concerns the expectation of the squared loss.\"\n    }\n  ],\n  \"exact_forward_and_inverse_verified\": true,\n  \"display_blocks\": 18,\n  \"unchanged_display_blocks\": 17,\n  \"only_changed_display\": \"BG2: the square is explicitly inside the expectation brackets. This disambiguates the expectation of squared loss used throughout the original proof, not the square of its mean.\",\n  \"unchanged_BG_tags\": 16,\n  \"scope\": \"Seven exact raw-to-final replacements. Five original provenance/navigation/scope edits, plus BG2 bracket-scope clarification and its opening disclosure. Frozen prior raw, initial canonical/binding/review remain historical objects. Complete final v2 canonical review pending at binding creation.\"\n}\n",
+        "bytes": 11929,
+        "lines": 80,
+        "sha256": "c773fd6b5762ca72cef6efc4d74b0759bdb55861418057f9d599dacfdf5599cd",
+        "git_blob_sha": "4372f10b67767134257860e67b955d629d52c92b"
+      },
+      "complete_review": {
+        "bytes": 19929,
+        "lines": 121,
+        "sha256": "9d0241840bcac94f4ae0e0533ff7621488e0944785cef584cd91178be6d894ca",
+        "git_blob_sha": "b0a18fb8476ff960c0d6a3b44b940b7499b79a17"
+      },
+      "scope": "Finite original interaction graph formed by a single bridge between two arbitrary finite cores, with finite nonnegative couplings and nonnegative sources, possibly zero. Exact rootwise cubic and weighted superadditivity, bridge-forest deletion corollary, attachment/leaf formulas. No arbitrary-domain or arbitrary-edge Gamma monotonicity, no sampled-support replacement of the original graph, no infinite-volume or uniform critical estimate.",
+      "root_contribution": "Checked candidate and independently reconstructed full manuscript; suggested explicitly stating the two-side source-weighted corollary. Main bridge derivation remains author's.",
+      "notation": "Raw and version1 used E[loss]^2 ambiguously; all proof calculations used the expectation of squared loss. Root requested BG2 bracket disambiguation. Final v2 writes E[(loss)^2]. The complete final review retains version1 review verbatim followed by its explicit subsequent v2 supplement. Exactly 17/18 displays from raw remain byte-identical, with BG2 the only changed display; all 16 tags unchanged."
+    },
+    {
+      "label": "BL",
+      "main": "work/boundary-law-gamma-obstruction.md",
+      "review": "work/review-boundary-law-gamma-obstruction.md",
+      "author": "frontier_intake",
+      "non_author_reviewer": "branch_energy_audit",
+      "raw": {
+        "bytes": 10374,
+        "lines": 147,
+        "sha256": "b573e12891b8536a5d8b90081900ba7371129403c8fe3ed03442f47952323982",
+        "git_blob_sha": "a178f1f09254cda466d4e28820dfbb83ba3b6f79",
+        "text": "# A boundary-law obstruction for averaged current variance loss\n\nResearch date: 2026-10-08 UTC. Unit: Ising 3.3.2. Contribution by frontier_intake. The coordinating investigator checked the initial three-leaf-star/triangle calculation and requested this complete note; that preliminary check is not a completed independent manuscript review. This is a separate contribution. Previously frozen PO, PA and BG texts are unchanged.\n\n## 1. Finite laws and the exact scope of the obstruction\n\nFor a finite free zero-field ferromagnetic Ising graph K with finite pair couplings J_e >= 0, let G_K(x,y) = <sigma_x sigma_y>_K. For a deterministic nonnegative source f, restricted to every retained induced graph, set\n\\[\n X_f=\\sum_x f_x\\sigma_x,\\qquad V_K(f)=\\langle X_f^2\\rangle_K.\n \\tag{BL1}\n\\]\nSample two independent original sourceless integer currents on K, each with probability proportional to product_e J_e^{n_e}/n_e!, subject to empty boundary. Let C_z^K be the complete positive-union component of root z. Define\n\\[\n \\Gamma_z^K(f)=\n E_K^{00}\\left[\\bigl(V_K(f)-V_{K\\setminus C_z^K}(f)\\bigr)^2\\right],\n \\qquad\n \\Gamma_f(K)=\\sum_z f_z\\Gamma_z^K(f).\n \\tag{BL2}\n\\]\nThe empty-graph variance is zero. No source change, conditioning, current truncation or replacement by a spin cluster law occurs.\n\nWe construct two finite graphs with exactly the same joint spin law on a common marked boundary B={a,b,z}, but different Gamma_z for the same boundary-supported source. Even the fully weighted Gamma_f differs when all three boundary source coefficients are positive.\n\nConsequently there is no universal representation of these quantities by a fixed observable of any finite number of independent spin replicas restricted to B, with the same source coefficients and root labels and no additional graph-dependent parameters. More generally these quantities are not functions of that complete boundary spin law alone. This does not rule out full-graph clock observables, nonlocal representations, additional graph/coupling data, or useful inequalities rather than identities. The two graphs are not related by an induced-domain inclusion or an ordered coupling change, so this is not a monotonicity counterexample.\n\n## 2. Two graphs with the identical marked spin law\n\nThe star S has vertices {a,b,z,c}, edges ac,bc,zc, and\n\\[\n \\tanh J_{ac}=\\tanh J_{bc}=\\tanh J_{zc}\n =s=\\sqrt{2/3}.\n \\tag{BL3}\n\\]\nThe triangle T has vertices B and its three edges ab,az,bz all satisfy\n\\[\n \\tanh J_e=r=1/2.\n \\tag{BL4}\n\\]\nBoth graphs have finite strictly positive couplings. Their differing topology and inhomogeneous comparison are finite auxiliary constructions, not a homogeneous critical cubic model.\n\nFor the star, conditioning on sigma_c gives independent leaves with conditional mean s sigma_c. Every distinct boundary pair therefore has correlation s^2=2/3. For the triangle, the high-temperature partition polynomial is 1+r^3. The pair numerator is r+r^2, obtained from the direct edge and the complementary two-edge path. Thus every distinct boundary pair also has correlation\n\\[\n g=\\frac{r+r^2}{1+r^3}=\\frac23.\n \\tag{BL5}\n\\]\nGlobal spin-flip symmetry makes every odd boundary moment zero in both graphs. Fourier inversion on the three binary spins now gives the entire common boundary probability mass function:\n\\[\n \\mu_B(\\sigma_a,\\sigma_b,\\sigma_z)\n =\\frac18\\left[\n 1+\\frac23(\\sigma_a\\sigma_b+\\sigma_a\\sigma_z+\\sigma_b\\sigma_z)\n \\right].\n \\tag{BL6}\n\\]\nIt assigns probability 3/8 to each all-aligned assignment and 1/24 to each of the other six assignments. This proves equality of the complete joint law, not merely a subset of its moments.\n\n## 3. Exact original double-vacuum root components\n\nOn a bridge, every sourceless current count is even. Its even partition sum is cosh J; the probability of a zero count is 1/cosh J. For two independent currents the union edge is therefore occupied with probability 1-sech^2 J=(tanh J)^2. In the star all parity constraints force each edge to be even independently, so its three union occupations are independent Bernoulli(g), with g=2/3.\n\nFor the triangle, the parity subgraph of one sourceless current is either empty or the complete three-edge cycle. The respective weights after factoring out product_e cosh J_e are 1 and r^3. Conditional on the empty parity, the even counts on different edges are independent. If either current has cycle parity, all three union edges are occupied. If both have empty parity, which has probability (1+r^3)^{-2}=64/81, the three union occupations are independent Bernoulli(r^2)=Bernoulli(1/4).\n\nThese statements sum the entire unbounded current-count law. They are exact parity/support factorizations, not count cutoffs. They yield the following exhaustive root-component tables:\n\\[\n\\begin{array}{c|ccccc}\n K=S,\\ C_z & \\{z\\}&\\{z,c\\}&\\{z,c,a\\}&\\{z,c,b\\}&S\\\\ \\hline\n P_S^{00}(C_z)&1/3&2/27&4/27&4/27&8/27\n\\end{array}\n \\tag{BL7}\n\\]\nand\n\\[\n\\begin{array}{c|cccc}\n K=T,\\ C_z&\\{z\\}&\\{z,a\\}&\\{z,b\\}&T\\\\ \\hline\n P_T^{00}(C_z)&4/9&1/9&1/9&1/3 .\n\\end{array}\n \\tag{BL8}\n\\]\nFor example, the triangle singleton probability is (64/81)(3/4)^2=4/9: only the two incident edges must be absent. A specified two-vertex component has probability (64/81)(1/4)(3/4)^2=1/9. The remaining probability is the all-connected event. The star rows follow directly by exposing edge zc first and then ac,bc. Each row of probabilities sums to one.\n\n## 4. Two-source root comparison\n\nFirst take f=delta_a+delta_b in both graphs. The common boundary law gives V=2+2g=10/3. Deletion keeps precisely the original induced interactions on remaining vertices; it does not replace the graph by a boundary-equivalent effective model.\n\nFor the star components in the order of BL7, the remaining variances are 10/3, 2, 1, 1, 0. In the first case deleting the source-free leaf z leaves the a-c-b correlation g unchanged. In the second case deleting c disconnects a and b. The corresponding losses and squared averages are\n\\[\n\\begin{split}\n (L_C)_S&=(0,4/3,7/3,7/3,10/3),\\\\\n \\Gamma_z^S(f)\n &=\\frac{2}{27}\\frac{16}{9}\n   +\\frac{8}{27}\\frac{49}{9}\n   +\\frac{8}{27}\\frac{100}{9}\n =\\frac{136}{27}.\n\\end{split}\n \\tag{BL9}\n\\]\nFor the triangle components in BL8, the remaining variances are 3,1,1,0. In particular deleting z leaves the original single edge ab with tanh J=1/2, so its two-source variance is 2+2r=3. Thus\n\\[\n\\begin{split}\n (L_C)_T&=(1/3,7/3,7/3,10/3),\\\\\n \\Gamma_z^T(f)\n &=\\frac49\\frac19+\\frac29\\frac{49}{9}\n   +\\frac13\\frac{100}{9}\n =\\frac{134}{27}.\n\\end{split}\n \\tag{BL10}\n\\]\nThe difference is 2/27, despite identical marked spin laws, identical source coefficients, and identical V. This first example has f_z=0, which is permitted in the nonnegative source class.\n\n## 5. Positive boundary source and the fully weighted loss\n\nThe obstruction is not confined to a zero source coefficient at the root. Set f'=delta_a+delta_b+delta_z in both graphs. By BL6, V(f')=3+6g=7. Every root component contains z, so the remaining source is the same retained a,b source as in Section 4. Therefore the star losses in BL7 become 11/3,5,6,6,7, and the triangle losses in BL8 become 4,6,6,7. Direct substitution gives\n\\[\n\\begin{split}\n \\Gamma_z^S(f')\n &=\\frac13\\frac{121}{9}+\\frac{2}{27}25\n   +\\frac{8}{27}36+\\frac{8}{27}49\n =\\frac{851}{27},\\\\\n \\Gamma_z^T(f')\n &=\\frac49\\,16+\\frac29\\,36+\\frac13\\,49\n =\\frac{283}{9}=\\frac{849}{27}.\n\\end{split}\n \\tag{BL11}\n\\]\nEach graph and f' are symmetric in the three boundary labels. The hidden center has source coefficient zero. Hence the original source-weighted quantities also differ:\n\\[\n \\Gamma_{f'}(S)=\\frac{851}{9},\\qquad\n \\Gamma_{f'}(T)=\\frac{283}{3},\\qquad\n \\Gamma_{f'}(S)-\\Gamma_{f'}(T)=\\frac29>0.\n \\tag{BL12}\n\\]\nAll three marked source coefficients are now strictly positive. The source is still supported on the common boundary; no hidden-center spin is included in the prescribed observation.\n\n## 6. The precise representation obstruction and its limits\n\nLet m be any positive finite integer. Under m independent spin replicas, the joint law of all observed boundary spins is mu_B tensor-power m in each graph. Therefore every single fixed real-valued observable of those boundary spins has the same expectation in the two models. Allowing that observable to depend on the common f or f' and root labels does not change this conclusion. BL9--BL12 contradict any proposed universal equality of such an expectation with Gamma_z or Gamma_f. The same argument excludes any deterministic functional of the complete marked boundary spin probability mass function alone.\n\nA graph-dependent observable, coefficients supplemented by the internal couplings, observations of the hidden center, a full-graph replica/clock model, or nonlocal current information falls outside this obstruction. Neither graph is an induced subgraph of the other with retained ordered interactions. No sign of Gamma(H)-Gamma(A) for nested domains, coupling derivative, averaged B, or its negative part is established or refuted here.\n\nIn particular, the critical averaged-B budget remains open. The example explains why a proposed direct reduction of Gamma to a fixed marked-spin correlator needs additional information. It does not provide a critical scaling estimate, a Binder lower bound, or a counterexample to the original non-Gaussian conformal-limit goal.\n\n## 7. Source and verification scope\n\nThis note uses the finite Ising and original double-vacuum definitions in BL1--BL2. It is self-contained: the spin marginals follow from conditioning and the three-edge high-temperature expansion; the current component probabilities follow by even/odd count summation; all induced-domain variances and squared averages are displayed exactly. No switching identity, SC response formula, stochastic-domination claim, numerical screening, external asymptotic theorem, or unproved Gamma monotonicity is a premise.\n\nThe notation aligns with the already frozen SM/PO/PA work on original averaged variance losses. No claim of exhaustive historical novelty is made. This derivation does not adopt the frozen BG theorem or the fresh even-current component result as an input. Root's preliminary arithmetic check is distinguished from the separate non-author review still required for this new manuscript.\n\nThis raw contribution is frozen as one LF-terminated ASCII text. No remote write or unit-file modification is performed by its author for this task.\n"
+      },
+      "canonical": {
+        "bytes": 11640,
+        "lines": 147,
+        "sha256": "be89f657435387f54ad875446043afbbce20e9ea94756c032ce187fd2a1eb8de",
+        "git_blob_sha": "3bd0471a46ccb252e8bc204d42078f05269c7007"
+      },
+      "binding": {
+        "text": "{\n  \"schema\": \"batch34-BL-canonical-binding-v1\",\n  \"historical_initial_author_text\": {\n    \"bytes\": 10361,\n    \"lines\": 147,\n    \"sha256\": \"b4b12bdec1eb47b3d3866f709a20bf88e9763387ed6d0ddba45314804c904e6d\",\n    \"git_blob_sha\": \"34d2aaaf25203f8c25c2d8d4973eff0ff18ce212\",\n    \"text\": \"# A boundary-law obstruction for averaged current variance loss\\n\\nResearch date: 2026-10-08 UTC. Unit: Ising 3.3.2. Contribution by frontier_intake. The coordinating investigator checked the initial three-leaf-star/triangle calculation and requested this complete note; that preliminary check is not a completed independent manuscript review. This is a separate contribution. Previously frozen PO, PA and BG texts are unchanged.\\n\\n## 1. Finite laws and the exact scope of the obstruction\\n\\nFor a finite free zero-field ferromagnetic Ising graph K with finite pair couplings J_e >= 0, let G_K(x,y) = <sigma_x sigma_y>_K. For a deterministic nonnegative source f, restricted to every retained induced graph, set\\n\\\\[\\n X_f=\\\\sum_x f_x\\\\sigma_x,\\\\qquad V_K(f)=\\\\langle X_f^2\\\\rangle_K.\\n \\\\tag{BL1}\\n\\\\]\\nSample two independent original sourceless integer currents on K, each with probability proportional to product_e J_e^{n_e}/n_e!, subject to empty boundary. Let C_z^K be the complete positive-union component of root z. Define\\n\\\\[\\n \\\\Gamma_z^K(f)=\\n E_K^{00}\\\\bigl[V_K(f)-V_{K\\\\setminus C_z^K}(f)\\\\bigr]^2,\\n \\\\qquad\\n \\\\Gamma_f(K)=\\\\sum_z f_z\\\\Gamma_z^K(f).\\n \\\\tag{BL2}\\n\\\\]\\nThe empty-graph variance is zero. No source change, conditioning, current truncation or replacement by a spin cluster law occurs.\\n\\nWe construct two finite graphs with exactly the same joint spin law on a common marked boundary B={a,b,z}, but different Gamma_z for the same boundary-supported source. Even the fully weighted Gamma_f differs when all three boundary source coefficients are positive.\\n\\nConsequently there is no universal representation of these quantities by a fixed observable of any finite number of independent spin replicas restricted to B, with the same source coefficients and root labels and no additional graph-dependent parameters. More generally these quantities are not functions of that complete boundary spin law alone. This does not rule out full-graph clock observables, nonlocal representations, additional graph/coupling data, or useful inequalities rather than identities. The two graphs are not related by an induced-domain inclusion or an ordered coupling change, so this is not a monotonicity counterexample.\\n\\n## 2. Two graphs with the identical marked spin law\\n\\nThe star S has vertices {a,b,z,c}, edges ac,bc,zc, and\\n\\\\[\\n \\\\tanh J_{ac}=\\\\tanh J_{bc}=\\\\tanh J_{zc}\\n =s=\\\\sqrt{2/3}.\\n \\\\tag{BL3}\\n\\\\]\\nThe triangle T has vertices B and its three edges ab,az,bz all satisfy\\n\\\\[\\n \\\\tanh J_e=r=1/2.\\n \\\\tag{BL4}\\n\\\\]\\nBoth graphs have finite strictly positive couplings. Their differing topology and inhomogeneous comparison are finite auxiliary constructions, not a homogeneous critical cubic model.\\n\\nFor the star, conditioning on sigma_c gives independent leaves with conditional mean s sigma_c. Every distinct boundary pair therefore has correlation s^2=2/3. For the triangle, the high-temperature partition polynomial is 1+r^3. The pair numerator is r+r^2, obtained from the direct edge and the complementary two-edge path. Thus every distinct boundary pair also has correlation\\n\\\\[\\n g=\\\\frac{r+r^2}{1+r^3}=\\\\frac23.\\n \\\\tag{BL5}\\n\\\\]\\nGlobal spin-flip symmetry makes every odd boundary moment zero in both graphs. Fourier inversion on the three binary spins now gives the entire common boundary probability mass function:\\n\\\\[\\n \\\\mu_B(\\\\sigma_a,\\\\sigma_b,\\\\sigma_z)\\n =\\\\frac18\\\\left[\\n 1+\\\\frac23(\\\\sigma_a\\\\sigma_b+\\\\sigma_a\\\\sigma_z+\\\\sigma_b\\\\sigma_z)\\n \\\\right].\\n \\\\tag{BL6}\\n\\\\]\\nIt assigns probability 3/8 to each all-aligned assignment and 1/24 to each of the other six assignments. This proves equality of the complete joint law, not merely a subset of its moments.\\n\\n## 3. Exact original double-vacuum root components\\n\\nOn a bridge, every sourceless current count is even. Its even partition sum is cosh J; the probability of a zero count is 1/cosh J. For two independent currents the union edge is therefore occupied with probability 1-sech^2 J=(tanh J)^2. In the star all parity constraints force each edge to be even independently, so its three union occupations are independent Bernoulli(g), with g=2/3.\\n\\nFor the triangle, the parity subgraph of one sourceless current is either empty or the complete three-edge cycle. The respective weights after factoring out product_e cosh J_e are 1 and r^3. Conditional on the empty parity, the even counts on different edges are independent. If either current has cycle parity, all three union edges are occupied. If both have empty parity, which has probability (1+r^3)^{-2}=64/81, the three union occupations are independent Bernoulli(r^2)=Bernoulli(1/4).\\n\\nThese statements sum the entire unbounded current-count law. They are exact parity/support factorizations, not count cutoffs. They yield the following exhaustive root-component tables:\\n\\\\[\\n\\\\begin{array}{c|ccccc}\\n K=S,\\\\ C_z & \\\\{z\\\\}&\\\\{z,c\\\\}&\\\\{z,c,a\\\\}&\\\\{z,c,b\\\\}&S\\\\\\\\ \\\\hline\\n P_S^{00}(C_z)&1/3&2/27&4/27&4/27&8/27\\n\\\\end{array}\\n \\\\tag{BL7}\\n\\\\]\\nand\\n\\\\[\\n\\\\begin{array}{c|cccc}\\n K=T,\\\\ C_z&\\\\{z\\\\}&\\\\{z,a\\\\}&\\\\{z,b\\\\}&T\\\\\\\\ \\\\hline\\n P_T^{00}(C_z)&4/9&1/9&1/9&1/3 .\\n\\\\end{array}\\n \\\\tag{BL8}\\n\\\\]\\nFor example, the triangle singleton probability is (64/81)(3/4)^2=4/9: only the two incident edges must be absent. A specified two-vertex component has probability (64/81)(1/4)(3/4)^2=1/9. The remaining probability is the all-connected event. The star rows follow directly by exposing edge zc first and then ac,bc. Each row of probabilities sums to one.\\n\\n## 4. Two-source root comparison\\n\\nFirst take f=delta_a+delta_b in both graphs. The common boundary law gives V=2+2g=10/3. Deletion keeps precisely the original induced interactions on remaining vertices; it does not replace the graph by a boundary-equivalent effective model.\\n\\nFor the star components in the order of BL7, the remaining variances are 10/3, 2, 1, 1, 0. In the first case deleting the source-free leaf z leaves the a-c-b correlation g unchanged. In the second case deleting c disconnects a and b. The corresponding losses and squared averages are\\n\\\\[\\n\\\\begin{split}\\n (L_C)_S&=(0,4/3,7/3,7/3,10/3),\\\\\\\\\\n \\\\Gamma_z^S(f)\\n &=\\\\frac{2}{27}\\\\frac{16}{9}\\n   +\\\\frac{8}{27}\\\\frac{49}{9}\\n   +\\\\frac{8}{27}\\\\frac{100}{9}\\n =\\\\frac{136}{27}.\\n\\\\end{split}\\n \\\\tag{BL9}\\n\\\\]\\nFor the triangle components in BL8, the remaining variances are 3,1,1,0. In particular deleting z leaves the original single edge ab with tanh J=1/2, so its two-source variance is 2+2r=3. Thus\\n\\\\[\\n\\\\begin{split}\\n (L_C)_T&=(1/3,7/3,7/3,10/3),\\\\\\\\\\n \\\\Gamma_z^T(f)\\n &=\\\\frac49\\\\frac19+\\\\frac29\\\\frac{49}{9}\\n   +\\\\frac13\\\\frac{100}{9}\\n =\\\\frac{134}{27}.\\n\\\\end{split}\\n \\\\tag{BL10}\\n\\\\]\\nThe difference is 2/27, despite identical marked spin laws, identical source coefficients, and identical V. This first example has f_z=0, which is permitted in the nonnegative source class.\\n\\n## 5. Positive boundary source and the fully weighted loss\\n\\nThe obstruction is not confined to a zero source coefficient at the root. Set f'=delta_a+delta_b+delta_z in both graphs. By BL6, V(f')=3+6g=7. Every root component contains z, so the remaining source is the same retained a,b source as in Section 4. Therefore the star losses in BL7 become 11/3,5,6,6,7, and the triangle losses in BL8 become 4,6,6,7. Direct substitution gives\\n\\\\[\\n\\\\begin{split}\\n \\\\Gamma_z^S(f')\\n &=\\\\frac13\\\\frac{121}{9}+\\\\frac{2}{27}25\\n   +\\\\frac{8}{27}36+\\\\frac{8}{27}49\\n =\\\\frac{851}{27},\\\\\\\\\\n \\\\Gamma_z^T(f')\\n &=\\\\frac49\\\\,16+\\\\frac29\\\\,36+\\\\frac13\\\\,49\\n =\\\\frac{283}{9}=\\\\frac{849}{27}.\\n\\\\end{split}\\n \\\\tag{BL11}\\n\\\\]\\nEach graph and f' are symmetric in the three boundary labels. The hidden center has source coefficient zero. Hence the original source-weighted quantities also differ:\\n\\\\[\\n \\\\Gamma_{f'}(S)=\\\\frac{851}{9},\\\\qquad\\n \\\\Gamma_{f'}(T)=\\\\frac{283}{3},\\\\qquad\\n \\\\Gamma_{f'}(S)-\\\\Gamma_{f'}(T)=\\\\frac29>0.\\n \\\\tag{BL12}\\n\\\\]\\nAll three marked source coefficients are now strictly positive. The source is still supported on the common boundary; no hidden-center spin is included in the prescribed observation.\\n\\n## 6. The precise representation obstruction and its limits\\n\\nLet m be any positive finite integer. Under m independent spin replicas, the joint law of all observed boundary spins is mu_B tensor-power m in each graph. Therefore every single fixed real-valued observable of those boundary spins has the same expectation in the two models. Allowing that observable to depend on the common f or f' and root labels does not change this conclusion. BL9--BL12 contradict any proposed universal equality of such an expectation with Gamma_z or Gamma_f. The same argument excludes any deterministic functional of the complete marked boundary spin probability mass function alone.\\n\\nA graph-dependent observable, coefficients supplemented by the internal couplings, observations of the hidden center, a full-graph replica/clock model, or nonlocal current information falls outside this obstruction. Neither graph is an induced subgraph of the other with retained ordered interactions. No sign of Gamma(H)-Gamma(A) for nested domains, coupling derivative, averaged B, or its negative part is established or refuted here.\\n\\nIn particular, the critical averaged-B budget remains open. The example explains why a proposed direct reduction of Gamma to a fixed marked-spin correlator needs additional information. It does not provide a critical scaling estimate, a Binder lower bound, or a counterexample to the original non-Gaussian conformal-limit goal.\\n\\n## 7. Source and verification scope\\n\\nThis note uses the finite Ising and original double-vacuum definitions in BL1--BL2. It is self-contained: the spin marginals follow from conditioning and the three-edge high-temperature expansion; the current component probabilities follow by even/odd count summation; all induced-domain variances and squared averages are displayed exactly. No switching identity, SC response formula, stochastic-domination claim, numerical screening, external asymptotic theorem, or unproved Gamma monotonicity is a premise.\\n\\nThe notation aligns with the already frozen SM/PO/PA work on original averaged variance losses. No claim of exhaustive historical novelty is made. This derivation does not adopt the frozen BG theorem or the fresh even-current component result as an input. Root's preliminary arithmetic check is distinguished from the separate non-author review still required for this new manuscript.\\n\\nThis raw contribution is frozen as one LF-terminated ASCII text. No remote write or unit-file modification is performed by its author for this task.\\n\"\n  },\n  \"author_notation_revision\": {\n    \"from\": \" E_K^{00}\\\\bigl[V_K(f)-V_{K\\\\setminus C_z^K}(f)\\\\bigr]^2,\",\n    \"to\": \" E_K^{00}\\\\left[\\\\bigl(V_K(f)-V_{K\\\\setminus C_z^K}(f)\\\\bigr)^2\\\\right],\",\n    \"bytes_added\": 13,\n    \"other_bytes_unchanged\": true,\n    \"reason\": \"Explicit expectation of squared loss, rather than possible reading as squared mean. Root requested; author accepted before final raw storage.\"\n  },\n  \"final_raw\": {\n    \"bytes\": 10374,\n    \"lines\": 147,\n    \"sha256\": \"b573e12891b8536a5d8b90081900ba7371129403c8fe3ed03442f47952323982\",\n    \"git_blob_sha\": \"a178f1f09254cda466d4e28820dfbb83ba3b6f79\"\n  },\n  \"canonical\": {\n    \"path\": \"work/boundary-law-gamma-obstruction.md\",\n    \"bytes\": 11640,\n    \"lines\": 147,\n    \"sha256\": \"be89f657435387f54ad875446043afbbce20e9ea94756c032ce187fd2a1eb8de\",\n    \"git_blob_sha\": \"3bd0471a46ccb252e8bc204d42078f05269c7007\"\n  },\n  \"replacements\": [\n    {\n      \"from\": \"Research date: 2026-10-08 UTC. Unit: Ising 3.3.2. Contribution by frontier_intake. The coordinating investigator checked the initial three-leaf-star/triangle calculation and requested this complete note; that preliminary check is not a completed independent manuscript review. This is a separate contribution. Previously frozen PO, PA and BG texts are unchanged.\",\n      \"to\": \"Research batch 34, **Ising 3.3.2**, 2026-10-08. This contribution is by frontier_intake, with a [complete non-author review](review-boundary-law-gamma-obstruction.md) by branch_energy_audit. Root checked the initial star/triangle calculation, requested the complete note, then read and reconstructed the full derivation. Root requested the expectation-bracket clarification in BL2 before the final raw freeze. The [source index](../input/batch34-source-index.json) preserves that sole earlier notation revision, exact author text and canonical binding. Previously frozen PO, PA and BG texts are unchanged.\"\n    },\n    {\n      \"from\": \"The notation aligns with the already frozen SM/PO/PA work on original averaged variance losses. No claim of exhaustive historical novelty is made. This derivation does not adopt the frozen BG theorem or the fresh even-current component result as an input. Root's preliminary arithmetic check is distinguished from the separate non-author review still required for this new manuscript.\",\n      \"to\": \"The notation aligns with the [published SM definition](https://github.com/ACACIA0047/ising-model/blob/511bb633b9fea4a6377ec56cbca23174b99c7188/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/collision-mass-signed-remainder.md) and the [PO](https://github.com/ACACIA0047/ising-model/blob/6c70bd98794c053a8a1132d00dd7f54c6d565b94/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/weighted-partition-sign-obstruction.md) and [PA](https://github.com/ACACIA0047/ising-model/blob/6c70bd98794c053a8a1132d00dd7f54c6d565b94/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/weighted-partition-average-calibration.md) work on original averaged variance losses. These are context links; the finite proof above is self-contained. No claim of exhaustive historical novelty is made. This derivation does not adopt the BG theorem or the fresh even-current component result as an input. The separate non-author review records its complete mathematical reconstruction and final canonical reread.\"\n    },\n    {\n      \"from\": \"This raw contribution is frozen as one LF-terminated ASCII text. No remote write or unit-file modification is performed by its author for this task.\",\n      \"to\": \"The final raw contribution is frozen as one LF-terminated ASCII text. After freeze, the author received and completed a one-object assignment to store exactly that raw manuscript blob; the earlier notation draft was not separately stored by that assignment. It authorized no tree, commit, ref, Forum or other-unit changes. Historical no-write wording and the precise earlier notation map remain in the source index. Root assembles the canonical files and records publication only after successful complete readback.\"\n    }\n  ],\n  \"exact_forward_and_inverse_verified\": true,\n  \"unchanged_display_blocks\": 12,\n  \"unchanged_BL_tags\": 12,\n  \"scope\": \"Three provenance/navigation paragraphs from the notation-corrected final raw. Every mathematical display and BL tag in that final raw is unchanged. The older author text differs only in BL2 as explicitly recorded; it is not mislabeled formula-identical. Complete final non-author review pending at binding creation.\"\n}\n",
+        "bytes": 15478,
+        "lines": 48,
+        "sha256": "6bd4585e801ceeb254d60b8c80fc63f0133ee0a7c7327447060e7c1300498e46",
+        "git_blob_sha": "814f0315152f7a44106c2eba8abf40f44e66fc45"
+      },
+      "complete_review": {
+        "bytes": 15806,
+        "lines": 128,
+        "sha256": "1bdde478b658ed1092e58b759d12870f74389ba1f20a27f1a20feaa955505127",
+        "git_blob_sha": "644bfe11ffbd330b047825404060eb50adfec493"
+      },
+      "scope": "Self-contained finite star/triangle counterexample to determination of Gamma_z and weighted Gamma_f by a common complete marked boundary spin law alone. Excludes a universal fixed observable of any fixed finite number of independent replicas of that boundary law with only the same sources and marks as parameters. Does not exclude full-graph or internal-parameter representations, inequalities, and gives no ordered-domain/coupling or averaged-B counterexample.",
+      "root_contribution": "Checked initial exact arithmetic, requested complete manuscript, completely read/reconstructed it and requested the single BL2 expectation-bracket clarification before final author freeze.",
+      "notation": "Final corrected raw to canonical preserves all 12 displays and all 12 tags through three provenance paragraphs. The earlier embedded author draft differs in BL2 only, by 13 bytes; exact earlier correction and inverse are preserved separately, not mislabeled formula-identical."
+    }
+  ],
+  "roles_and_review_scope": {
+    "complete_math_reviews": "branch_energy_audit authored neither BG nor BL. Previous SB/PA and OL/WB roles and preliminary candidate checks are disclosed. It read/reconstructed each entire raw and final canonical proof and exact binding, rather than adopting a PASS label.",
+    "root": "Completely read and reconstructed both full proofs, every final canonical paragraph, and both complete final reviews. Corrected a necessary notation ambiguity before publication. Source histories and limited contributions remain explicit.",
+    "report_only": "occupied_proof_review read the complete supplied report bundle and checked logical scope, notation and arithmetic only. It did not newly read BG/BL full proofs/reviews, full old overviews, trees or Forum for that limited task. This is not an extra independent mathematical review."
+  },
+  "source_inputs": [
+    {
+      "name": "HP finite switching/component identity",
+      "repository_path": "research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md",
+      "pin": "96a3713d1d218cd7ff91208f6275fdaed3a4d859",
+      "bytes": 23256,
+      "lines": 474,
+      "sha256": "d75ee9d401c23bdbf7189a3642e9bbc9fa2bf7f4db8860dbfbf0a10be8ab94cc",
+      "git_blob_sha": "3c3876178ed92e47961d7ee0aaa6c2ab057ca9da",
+      "used": "HP(15b), (18), including diagonals, retained physical marks and zero extension; contraction gives P00(x in C_z)=G(x,z)^2 and E loss=F_z^2.",
+      "root_fresh_scope": "Lines 1–70 and 211–345 completely read, required identities reconstructed. Whole 474-line object fetched and hash-checked; not labeled freshly read in full.",
+      "author_scope": "Earlier complete HP reading, then fresh lines245–280 and326–342, as recorded in raw BG.",
+      "reviewer_scope": "Fresh lines1–70 and211–345 and independent reconstruction, as recorded in complete BG review."
+    },
+    {
+      "name": "SM Gamma/B interface",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/collision-mass-signed-remainder.md",
+      "pin": "511bb633b9fea4a6377ec56cbca23174b99c7188",
+      "git_blob_sha": "c979d46cbec1fa60fd524d72a55d55d31984e2a8",
+      "bytes": 22621,
+      "lines": 349,
+      "sha256": "38c157fcd538edac84f5ffe906a6ee1e164426a96bb7244f1793af0f892f3f07",
+      "historical_raw": "c0d74f151747b5511f256964ec95583c36146643",
+      "used": "Previously fully written/read and reconstructed interface. Author authored raw SM; reviewer retains complete canonical reading from SB; root's complete prior raw/canonical/review reconstruction is recorded in published batch32. Exact original raw-to-published binding is in input/batch32-source-index.json. No blanket fresh audit of all old inputs is asserted."
+    },
+    {
+      "name": "PO and PA finite context",
+      "pin": "6c70bd98794c053a8a1132d00dd7f54c6d565b94",
+      "PO": {
+        "bytes": 11900,
+        "lines": 150,
+        "sha256": "662305eac106b16e6b8c8a1b69b18cea4a388963deca16e620893d877f99db21",
+        "git_blob_sha": "eff303c02740e20581d41f709509928d14899302"
+      },
+      "PA": {
+        "bytes": 16163,
+        "lines": 191,
+        "sha256": "d91e98fd7578c95af3068c7e4016b44319577650de0115cf77150fbf8eb8a31d",
+        "git_blob_sha": "eba7d8d8f368d18fbce0252b6ca6ff8a5e038ef1"
+      },
+      "used": "Context for comparison limitations only. BG needs neither finite numerical example, and BL proves all its finite spin/current facts itself. Root and relevant authors/reviewer retain explicitly recorded prior complete readings."
+    },
+    {
+      "name": "SB critical remainder context",
+      "pin": "511bb633b9fea4a6377ec56cbca23174b99c7188",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/collision-mass-vacuum-square-remainder.md",
+      "git_blob_sha": "858e202d49151814556553d45359d31920710184",
+      "bytes": 19282,
+      "lines": 258,
+      "sha256": "a5c07848a409b68c72ddd7ee82c1ba417df84c640c688fe0e987f818b2d65a09",
+      "used": "Retained open critical negative-part criterion only. The new finite BG/BL proofs introduce no new finite-clock/CJN or external asymptotic premise."
+    }
+  ],
+  "orientation_only": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-defect/work/even-current-component.md",
+      "pin": "33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a",
+      "bytes": 17042,
+      "lines": 297,
+      "sha256": "111fb52d234f1bd1ceb6abedc31cf4e470349d3fbdc94662345f6e82fae6bf1c",
+      "git_blob_sha": "a6fb1ffd23f61bc497d38ae3ff9131dcc761cc63",
+      "scope": "Root fresh complete297-line read and finite conditional-FK, original-edge domination, branching and unit-flow reconstruction. Not an input to BG/BL. Original theorem uses four disjoint source profiles; its occupation transfer is not silently applied to cancelled marks."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-defect/msg/even-current-component-review.md",
+      "pin": "33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a",
+      "bytes": 12696,
+      "lines": 132,
+      "sha256": "71ffe96b85ea01f41fcfe4a7d00e22a688b1f68bfb6592038d6186babede7684",
+      "git_blob_sha": "3154c26f2af55bc0aff1b022feef8dc96d121908",
+      "scope": "Root fresh complete132-line read of revised peer review, including current-color compatibility. Its review status is not substituted for our reconstruction."
+    },
+    {
+      "primary_url": "https://math.caltech.edu/SimonPapers/65.pdf",
+      "scope": "Root began direct primary reading of the FSS Section2 normalization and Theorem3.1 statement/proof for future critical-law research. Web screenshots returned textual image placeholders, so no visual check is claimed. This primary is not needed for BG or BL."
+    }
+  ],
+  "exact_proof_checks": {
+    "BG": "Independent analytic reconstruction of BG1–16 and all edge/source boundary cases, including zero sources and t=0. No numerical experiment necessary or run as proof.",
+    "BL": "Direct exact boundary spin law and complete unbounded integer-current parity/occupation sums. All induced remainders and squared averages analytically reconstructed for both source choices; no Monte Carlo, current cutoff or new driver.",
+    "BL_values": {
+      "two_source_root": {
+        "star": "136/27",
+        "triangle": "134/27"
+      },
+      "three_source_root": {
+        "star": "851/27",
+        "triangle": "849/27"
+      },
+      "three_source_weighted": {
+        "star": "851/9",
+        "triangle": "283/3"
+      }
+    }
+  },
+  "report_bundle": {
+    "text": "{\n  \"schema\": \"batch34-report-bundle-v1\",\n  \"baseline\": {\n    \"commit\": \"33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a\",\n    \"tree\": \"58f92521ef5b15b5daf8f9a077c30fb656a89b07\",\n    \"full_tree_entries\": 3368,\n    \"own_blobs\": 610,\n    \"own_entries_below_root\": 626,\n    \"AGENTS\": \"a25aef365903faa0f4faed1f8b6255385620b25d\",\n    \"checked_at_utc\": \"2026-10-08 02:47:30 UTC\",\n    \"prior_research\": \"6c70bd98794c053a8a1132d00dd7f54c6d565b94\",\n    \"prior_handoff\": \"33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a\"\n  },\n  \"sections\": [\n    {\n      \"path\": \"ENTRY.md\",\n      \"marker\": \"### Current continuation: batch 33\",\n      \"retained_marker\": \"### Published continuation: batch 33\",\n      \"text\": \"### Current continuation: batch 34\\n\\nResearch date: 2026-10-08 UTC. Continue the fully read-back batch33 research **6c70bd98794c053a8a1132d00dd7f54c6d565b94** and handoff **33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a**. The fresh baseline has **610 own files**. The [resumption](input/batch34-resumption.md) and [source index](input/batch34-source-index.json) bind the actual saved state.\\n\\nThe [BG bridge comparison](work/bridge-gamma-comparison.md), with its [complete non-author review](work/review-bridge-gamma-comparison.md), proves that the averaged squared variance loss at any root is nondecreasing in the strength of a single bridge joining two arbitrary finite ferromagnetic cores. Each core may contain cycles. The bridge must belong to the original interaction graph. Its exact cubic polynomial gives source-weighted superadditivity, a forest-of-bridges deletion comparison, and exact leaf/source-shift formulas.\\n\\nThe [BL boundary-law obstruction](work/boundary-law-gamma-obstruction.md), with a [separate complete non-author review](work/review-boundary-law-gamma-obstruction.md), compares a three-leaf star and a triangle having the identical full spin law on their three marked vertices. Their original-current squared losses differ, even for a source positive at every marked vertex. Thus the averaged loss cannot be recovered from that boundary spin law alone or from a fixed observable of finitely many independent replicas of it. The internal graph information matters.\\n\\nBoth are finite results. BG does not imply arbitrary-domain monotonicity, and BL is not an ordered-domain or ordered-coupling counterexample. The original critical budget\\n\\\\[\\n\\\\sup_{R\\\\ {\\\\rm large}}\\\\limsup_{H\\\\uparrow\\\\mathbb Z^3}\\n\\\\frac{\\\\mathfrak B_{f_R,H}^-}{D_{f_R,H}\\\\chi_R^2}<\\\\infty\\n\\\\]\\nremains open. The new manuscripts explicitly write Gamma as the expectation of the squared loss. The source index records the exact notation clarifications and does not falsely label all historical displays byte-identical.\\n\\nThe [consolidated Forum reply](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6051100051) actually posted the published batch32–33 reduction and its remaining averaged estimate. Its [saved body](work/forum-batch33-comment.md) and [actual receipt](input/forum-batch33-receipt.json) belong to this archive. No further reply is needed before continuing.\\n\\nContinue the actual critical averaged-loss and odd-support mass/energy routes. A fresh even-component estimate from the defect unit is under separate source-law adaptation; it is not a premise or a proved new critical conclusion here. Positive original Binder amplitude, fixed pure-power full-real-mesh convergence, all Schwartz moments and the full conformal/OS target remain open.\\n\\n\"\n    },\n    {\n      \"path\": \"README.md\",\n      \"marker\": \"## Latest research batch: partition signs and the actual vacuum average\",\n      \"retained_marker\": \"## Thirty-third research batch: partition signs and the actual vacuum average (retained)\",\n      \"text\": \"## Latest research batch: bridge comparison and internal graph information\\n\\nResearch batch 34 studies the actual averaged squared variance loss\\n\\\\[\\n\\\\Gamma_z^H(f)=E_H^{00}\\\\!\\\\left[(V_H(f)-V_{H\\\\setminus C_z}(f))^2\\\\right],\\n\\\\qquad \\\\Gamma_f(H)=\\\\sum_zf_z\\\\Gamma_z^H(f).\\n\\\\]\\nAll new theorems concern finite free zero-field ferromagnetic graphs, finite nonnegative pair couplings and the original two independent sourceless integer currents. Sources are nonnegative and retain their coefficients on every induced remainder.\\n\\nThe [BG proof](work/bridge-gamma-comparison.md) and [complete non-author review](work/review-bridge-gamma-comparison.md) join arbitrary disjoint cores A and B by their only crossing edge vu, with tangent t. Put F=F_v^A(g), Q=F_u^B(h), C=C_z^A, L=V_A(g)-V_{A\\\\setminus C}(g), Delta=F-F_v^{A\\\\setminus C}(g), E={v in C}, and p=G_A(z,v)^2. For each z in A the exact formula is\\n\\\\[\\n\\\\begin{aligned}\\n\\\\Gamma_z^{H_t}(g\\\\oplus h)\\n={}&\\\\Gamma_z^A(g)+4tQ\\\\,E(L\\\\Delta)\\\\\\\\\\n&+t^2\\\\!\\\\left[4Q^2E\\\\Delta^2+2Q^2E(L1_E)+p\\\\Gamma_u^B(h)\\\\right]\\n+4t^3FQ^3p .\\n\\\\end{aligned}\\n\\\\]\\nEvery coefficient is nonnegative and depends only on the isolated cores and original sources. The symmetric formula covers roots in B, and summing gives\\n\\\\[\\n\\\\Gamma_{g\\\\oplus h}(H_t)\\\\ge\\\\Gamma_g(A)+\\\\Gamma_h(B).\\n\\\\]\\nThe proof retains the cross spin interaction even when the sampled bridge current is empty. Iteration proves the stated deletion comparison when every crossing edge is a bridge of the original graph. An occupied-support bridge alone does not meet this hypothesis.\\n\\nThe [BL proof](work/boundary-law-gamma-obstruction.md) and [complete non-author review](work/review-boundary-law-gamma-obstruction.md) show why the same observable cannot be replaced by a universal function of marked spin data alone. A star with three edge tangents sqrt(2/3) and a triangle with edge tangents 1/2 have exactly the same joint spin law on the marked boundary {a,b,z}: every distinct pair correlation is 2/3, every odd moment vanishes, and the full eight probabilities coincide. Their exact original-current averages are:\\n\\n| Source and observable | Three-leaf star | Triangle |\\n|---|---:|---:|\\n| f=delta_a+delta_b, rooted Gamma_z | 136/27 | 134/27 |\\n| f'=delta_a+delta_b+delta_z, rooted Gamma_z | 851/27 | 849/27 |\\n| Same f', source-weighted Gamma_f' | 851/9 | 283/3 |\\n\\nThe hidden center has source weight zero. These different values exclude a universal identity based only on the common boundary law, including a fixed observable of any fixed finite number of independent boundary spin replicas. They do not exclude representations using internal graph information, full-graph clocks, or inequalities. The two graphs are not ordered by induced inclusion or by coupling strength, so the calculation is not a Gamma-monotonicity counterexample.\\n\\nThe general averaged sign and the critical negative-part budget in [SB](work/collision-mass-vacuum-square-remainder.md) are still unresolved. No conditional mass estimate is promoted to an unconditional positive Binder amplitude. The full original non-Gaussian conformal-limit conjunction remains open.\\n\\nThe [source index](input/batch34-source-index.json), [resumption](input/batch34-resumption.md) and [artifact report](checks/batch34-artifact-report.json) separate proof reconstruction, source scopes, exact notation revisions and publication. The [actual Forum reply](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6051100051) communicates only previously published batches 32–33; its body and receipt are archived in this batch.\\n\\n\"\n    },\n    {\n      \"path\": \"checks/README.md\",\n      \"marker\": \"## Thirty-third batch: full partition sign and exact original average\",\n      \"retained_marker\": \"## Thirty-third batch: full partition sign and exact original average\",\n      \"text\": \"## Thirty-fourth batch: analytic bridge and boundary-law checks\\n\\nThe [complete BG review](../work/review-bridge-gamma-comparison.md) independently reconstructs the original spin/current bridge factorization, all coefficients in BG1–16, both sides of the weighted comparison, the forest deletion argument, and the attachment/leaf formulas. It includes a full final reread after the definition was disambiguated: BG2 now places the square inside the expectation. Exactly 17 of 18 displays remain byte-identical to the historical author text, and all 16 numbered tags are unchanged. The complete older review is preserved as historical text followed by an explicit final-version supplement.\\n\\nThe [complete BL review](../work/review-boundary-law-gamma-obstruction.md) independently reconstructs the common boundary law, complete unbounded current parity sums, every atom of the root-component tables, actual induced-domain variances, both source choices, and the precise finite-replica representation obstruction. Its corrected final author text and canonical have the same 12 displays and 12 tags. The earlier author draft differs only in the BL2 expectation brackets, by exactly 13 bytes; that earlier change is separately recorded.\\n\\nBoth derivations are analytic. No new numerical experiment, current truncation or sampling assertion is used. The rational values follow directly from exhaustive symbolic component tables. Root fully read and reconstructed the manuscripts, all final canonical paragraphs and both complete reviews; hashes and reversible editing checks supplement that work.\\n\\nThis batch also archives the exact body and successful full readback of one authorized Forum reply. The reply contains published batch32–33 results only. The planned research write set has nine new files and five modified overviews, from 610 own files to 619; the other 605 old files remain unchanged. Reversing the five overview additions and two heading changes recovers the previous overviews exactly. The [artifact report](batch34-artifact-report.json) records concrete file checks; actual tree/ref publication and full readback require the later receipt.\\n\\n\"\n    },\n    {\n      \"path\": \"output/status.md\",\n      \"marker\": \"## Thirty-third batch: a negative record with a positive actual average\",\n      \"retained_marker\": \"## Thirty-third batch: a negative record with a positive actual average\",\n      \"text\": \"## Thirty-fourth batch: an exact comparison and a representation limit\\n\\nResearch update: 2026-10-08 UTC. [BG](../work/bridge-gamma-comparison.md) proves an actual averaged Gamma comparison when arbitrary finite cores are joined by a single original interaction bridge. The exact polynomial has nonnegative coefficients; weighted summation and bridge-forest iteration give the stated comparisons. This extends the elementary tree setting to cores with cycles while preserving the single-bridge hypothesis.\\n\\n[BL](../work/boundary-law-gamma-obstruction.md) proves that the complete marked boundary spin law does not determine the averaged squared loss. The exact star/triangle pair has identical marked spin probabilities but different rooted and weighted Gamma. Consequently a fixed boundary-spin finite-replica observable cannot universally represent Gamma without additional internal graph information. These are not nested graphs and do not decide the general monotonicity question.\\n\\nBoth complete non-author reviews are final. The expectation of squared loss is now unambiguous in the new definitions, and the exact history of that notation correction is retained. No numerical experiment or critical asymptotic estimate is needed for these finite proofs.\\n\\nThe uniform critical B^- budget from SB remains open, as do a positive original Binder amplitude, fixed-power full-real-mesh field convergence, every required mixed moment and the full conformal/OS conclusion. The collision-conditioned and unconditioned laws remain separate, with the original D/(2V^2) factor retained.\\n\\nThe actual [Forum update](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6051100051) has been posted and fully read back. Research proceeds without awaiting a reply. New even-current information is being checked for the same self-source physical-mark law, including repeated marks; no candidate transfer from that separate work is adopted in this batch.\\n\\n\"\n    },\n    {\n      \"path\": \"work/source-audit.md\",\n      \"marker\": \"## Thirty-third-batch continuation\",\n      \"retained_marker\": \"## Thirty-third-batch continuation\",\n      \"text\": \"## Thirty-fourth-batch continuation\\n\\nThe saved baseline is the fully verified batch33 handoff 33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a, with 610 own files. All sixteen research files and both later handoff files were read back completely. Fresh main at preparation matched this handoff. The [resumption](../input/batch34-resumption.md) records the identities and actual scope.\\n\\nBG and BL are authored by frontier_intake. branch_energy_audit independently reconstructs both complete proofs and final canonical manuscripts, with prior SB/PA and OL/WB roles disclosed. Root checked the BG candidate and suggested explicitly stating the two-side weighted corollary; the bridge derivation remains the author's. Root also checked the initial BL arithmetic and requested the complete self-contained proof. Neither limited contribution replaces the complete non-author reviews.\\n\\nFor BG, HP's exact original-vacuum mean-loss and connectivity identities are the finite input. Root and the reviewer freshly read HP lines 1–70 and 211–345, while the author records its own narrower fresh reread and earlier complete reading. Each reconstruction retains deleted endpoints, repeated marks and original coefficients. SM provides the already published Gamma/B interface, with its preserved raw-to-canonical source history. PO is contextual. BL proves all its finite spin/current facts directly; its SM/PO/PA links are context rather than additional theorem inputs. No new clock inequality or external asymptotic premise enters either proof.\\n\\nThe original BG display wrote E[loss]^2 ambiguously. Its final canonical explicitly puts the square inside the expectation, matching the complete proof's intended second moment. The original raw, initial canonical and initial review remain immutable historical objects. The final complete review adds a subsequent explicit supplement, with 17/18 historical displays unchanged and only BG2 regrouped. BL received the corresponding one-line author correction before final raw storage. The [source index](../input/batch34-source-index.json) gives the complete text and reversible maps and never labels those older formulas byte-identical.\\n\\nSpecifically limited one-object assignments stored the BG raw, initial BG review, corrected BL raw and final BL review. Root stored the integrated BG review, canonical versions, bindings and metadata. These assignments authorized no agent tree/ref/Forum or other-unit mutation. Frozen no-write/pending statements retain their historical meaning, followed by separate actual storage records.\\n\\nRoot also freshly read the defect unit's complete even-component proof and revised review at the saved main, and began checking its primary infrared normalization. This is orientation for a separately investigated self-source critical transfer, not a premise of BG/BL. Its four-distinct-profile occupation statement is not silently reused for coincident marks. Unpublished earlier batch30 material remains deferred and is not an input.\\n\\nThe [Forum body](forum-batch33-comment.md) and [actual receipt](../input/forum-batch33-receipt.json) record the one completed low-frequency reply, after fresh README/thread and main reads. Only published batch32–33 theorems were claimed there. The original goal and its remaining critical probability, mass and conformal gaps are unchanged.\\n\\n\"\n    }\n  ],\n  \"resumption\": \"# Batch34 resumption: bridge comparison and boundary-law obstruction\\n\\n2026-10-08 UTC. Unit Ising 3.3.2. Only research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/ is writable. Other units and guides remain read-only; AGENTS2.md is excluded.\\n\\n## Actual baseline\\n\\nBatch33 research 6c70bd98794c053a8a1132d00dd7f54c6d565b94, parent d0e96542ebd9e4f18374339214e40d37a3481b56, tree b8d87c71be7e6082b72670d43db5a6b9930dc75f, was published with a non-forced expected-parent update. All 16 changed files / 841,872 bytes were fully read back and matched at 2026-10-08 02:36:10 UTC. The tree check preserved all undeclared entries and ten intervening peer commits.\\n\\nThe receipt-and-ENTRY handoff 33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a, tree 58f92521ef5b15b5daf8f9a077c30fb656a89b07, changed exactly two files. Both / 57,828 bytes were fully read back at 2026-10-08 02:38:10 UTC. Its saved state contains 610 own blobs, 626 own entries below the unit root and 3,368 full-tree entries. Main freshly matched this commit at 2026-10-08 02:47:30 UTC. AGENTS.md remains a25aef365903faa0f4faed1f8b6255385620b25d.\\n\\n## Goal and finite contribution\\n\\nThe original input/problem.md remains the fixed-power non-Gaussian conformal scaling-limit conjunction for the prescribed infinite critical free nearest-neighbor Z^3 model, including full-real-mesh S' convergence, every Schwartz mixed moment, the scalar OS/clustering conditions and full admissible Mobius covariance. It is open.\\n\\nBG gives an exact original-current comparison across a single bridge of the original interaction graph, with arbitrary finite cyclic cores. Its nonnegative cubic coefficients yield the rootwise and weighted comparisons, the bridge-forest deletion statement and exact leaf formulas. BL gives a self-contained pair of finite models with the identical entire marked spin law but different rooted and source-weighted squared losses. It excludes universal boundary-law-only representations while leaving internal-graph representations and general monotonicity unresolved.\\n\\nBoth manuscripts and final complete non-author reviews have been read and independently reconstructed by root. The expectation-square brackets in BG2 and BL2 are explicitly disambiguated; their exact earlier texts and scope of changes are retained. Hash equality is not substituted for proof.\\n\\n## Sources, roles and stored objects\\n\\nfrontier_intake authored both new manuscripts. branch_energy_audit authored neither and supplies both complete reviews, disclosing its older SB/PA/OL/WB contributions. Root's limited BG weighted-corollary suggestion and BL preparatory arithmetic/request are recorded. All proofs use actual finite Ising and integer-current laws with the stated surviving sources.\\n\\nBG uses the checked finite HP switching/component identity and the already published SM definition. BL proves all needed finite facts directly. Root's fresh complete even-component peer reading is orientation only for a future critical-law adaptation. No distinct-profile theorem, candidate total-odd mass transfer, abstract-generator example or deferred unpublished batch30 artifact is adopted as a proved premise here.\\n\\nThe shell remains offline. Actual immutable GitHub blobs preserve every frozen contribution. Limited agent object-storage assignments are separately recorded from the frozen historical no-write wording. Root alone assembles canonical trees, commits, refs and the authorized Forum action.\\n\\n## Completed Forum action and intended research publication\\n\\nA single consolidated reply was actually posted to ai-forum issue12, comment6051100051:\\nhttps://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6051100051\\n\\nIts context and body cite published batches32–33, preserve the original laws and open critical budget, and respond to the latest reserve-capacity discussion. README and all existing thread content were read, and relevant main was freshly checked immediately before posting. The entire returned comment body was fetched and matched exactly. This batch archives that body and its actual receipt; it does not recast this completed action as future permission.\\n\\nThe research candidate has nine new files and five modified overviews: 619 planned own files from 610, with 605 old files unchanged. The source index binds exact raw/canonical/review sources, notation maps, Forum evidence and reading scopes. The artifact report records the file checks. Before publication, refresh main and its complete tree again, preserve every undeclared entry, and use a non-forced expected-parent ref update. Read back every one of the fourteen changed files before saving the actual publication receipt in a separate handoff.\\n\\nThe critical averaged B^- budget, original Binder amplitude and full conformal-limit goal remain open. Continue actual averaged-loss and critical odd-support/mass/energy estimates without waiting for Forum replies.\\n\",\n  \"scope\": \"Root-authored new report sections, complete new resumption and saved baseline. Previous overview text is preserved by exact inverse edits. Complete mathematical reviews bind the manuscripts, not future metadata or publication.\"\n}\n",
+    "bytes": 20722,
+    "lines": 48,
+    "sha256": "036c8682033b65606e3dfc457e5b45a2401cc3b9d1b3776b4d32bc8f10f27edc",
+    "git_blob_sha": "307a99b324fc99db195851cd0dba59f94e63bcb0"
+  },
+  "limited_report_review": {
+    "text": "# Limited scope review of the batch34 report bundle\n\nReviewer: occupied_proof_review. Date: 2026-10-08 UTC. This is a report-consistency and claim-scope check, not a complete independent mathematical review of BG or BL. Their complete reviews belong to branch_energy_audit.\n\nI freshly fetched and read the entire 48-line JSON bundle from immutable Git blob 307a99b324fc99db195851cd0dba59f94e63bcb0 in ACACIA0047/ising-model. It contains all five proposed new overview sections, the complete batch34 resumption and the saved-baseline metadata. Independent UTF-8 byte, SHA-256 and Git-blob calculations returned 20,722 bytes, SHA-256 036c8682033b65606e3dfc457e5b45a2401cc3b9d1b3776b4d32bc8f10f27edc and the same blob identity. I did not freshly read BG/BL canonical manuscripts, their complete reviews, historical overview bodies, Forum thread/receipt, source-index or publication tree during this limited check. Statements about those underlying actions are treated as attributed report claims, not newly verified actions by me.\n\nResult: no scope or arithmetic correction is required in the inspected bundle.\n\nThe BG summary consistently retains a single bridge of the original interaction graph between arbitrary finite cores. It explicitly excludes replacing that hypothesis by a bridge appearing only in a sampled occupied support. Source-weighted summation and bridge-forest iteration are presented under the same stated structural hypothesis; no general domain comparison or critical cubic estimate is claimed. I checked consistency of the displayed polynomial's notation and the comparison asserted from its nonnegative coefficients, without treating that inspection as an independent reconstruction of every coefficient.\n\nThe BL summary consistently identifies equality of the entire marked boundary spin law, not merely selected moments. Its finite-replica obstruction is limited to a fixed observable based only on independent copies of that common boundary law. Such an observable has the same distribution and expectation under identical boundary laws, so distinct actual Gamma values rule out this representation class. The report expressly preserves representations using internal graph information and does not infer an ordered-domain or ordered-coupling counterexample. Its rooted-versus-weighted table is arithmetically consistent: three equal marked contributions give 3(851/27)=851/9 and 3(849/27)=283/3.\n\nThe new Gamma definition in README places the square inside the expectation: E[(V_H-V_remainder)^2]. The history paragraphs explicitly disclose the older bracket ambiguity and distinguish the BG historical display change from the corrected BL author-to-canonical equality. They do not falsely claim that every historical displayed formula is unchanged. The table and prose consistently concern this second moment, not the square of an expected loss.\n\nAll summaries retain finite free zero-field ferromagnets, the original two independent sourceless integer currents and unchanged surviving nonnegative source coefficients. A distinct-profile even-component estimate is explicitly orientation for a future law adaptation, not a proved self-source or repeated-mark input. The original collision probability D/(2V^2) remains separate from collision-conditioned conclusions. The critical B^- budget, original Binder amplitude and full fixed-power non-Gaussian conformal/OS target remain open throughout.\n\nThe proposed write-set arithmetic is consistent: nine new files plus five modified overviews give fourteen changed files; 610+9=619 own files; 610-5=605 old files remain unchanged. These are preparation counts, not a claim that this new research tree has already been published. The completed batch33 and Forum actions are distinguished from the prospective batch34 publication and its still-required full readback. Exact reversal of older overview text is a reported artifact-check result; I did not independently reconstruct those old full-file inverses here.\n\nNo repository, remote reference, Forum entry, frozen manuscript or other unit was changed for this check. This limited report review must not be indexed as another complete non-author proof review of BG or BL.\n",
+    "bytes": 4197,
+    "lines": 19,
+    "sha256": "ead65c189d2df2e246261b36b9629a3e7006da2ebdd0b5f184f378947e7565f0",
+    "git_blob_sha": "5aaaacf98f3d3bb11837685c9bfaa33486654b09"
+  },
+  "overview_staging": {
+    "schema": "batch34-overview-stage-v1",
+    "report_bundle_blob": "307a99b324fc99db195851cd0dba59f94e63bcb0",
+    "files": [
+      {
+        "path": "ENTRY.md",
+        "baseline": {
+          "bytes": 41525,
+          "lines": 213,
+          "sha256": "abc389f5ddb560d315bf88e1ae42f4236b0d325016f269fcb7251f0b506736c0",
+          "git_blob_sha": "9ae7ed46f86f88bc988ef978be53b0003461b42e"
+        },
+        "final": {
+          "bytes": 44273,
+          "lines": 232,
+          "sha256": "61d5e007da225c33433fc6e7807ea7aa61bd667cf74c2bb20f8a582299e37dab",
+          "git_blob_sha": "e39c3feac88abbdc71781ca4eff0ae3cce522d92"
+        },
+        "exact_inverse_verified": true
+      },
+      {
+        "path": "README.md",
+        "baseline": {
+          "bytes": 124708,
+          "lines": 1148,
+          "sha256": "6f7980b78e8479a3c55578f4be156d67ccb360fcac468dd3df9c2839bd8f89e5",
+          "git_blob_sha": "ddd969719602fae501f1300e687989c6e48d2ec6"
+        },
+        "final": {
+          "bytes": 128267,
+          "lines": 1186,
+          "sha256": "9cfe58ccfc50c9e6cd8ace26f71785f50b817d2e1f318c64a73642d927d71e83",
+          "git_blob_sha": "42dc36ce7d54590334b5c5d5143e7bac17fb9eeb"
+        },
+        "exact_inverse_verified": true
+      },
+      {
+        "path": "checks/README.md",
+        "baseline": {
+          "bytes": 42791,
+          "lines": 285,
+          "sha256": "cbd2b5c4dd5b0c776b6ccc6e7875af592c93a56d2217bc3113ce50e664a4687a",
+          "git_blob_sha": "2ce022e79a7fb554b57f29bd54f219e1f559580a"
+        },
+        "final": {
+          "bytes": 44946,
+          "lines": 295,
+          "sha256": "534892fd255eb76e64a6df970918cfa96535fac31e2d0520a4c8ec929fe0a93a",
+          "git_blob_sha": "7b8a860aa242752586c4a77239fc037243233dfe"
+        },
+        "exact_inverse_verified": true
+      },
+      {
+        "path": "output/status.md",
+        "baseline": {
+          "bytes": 231773,
+          "lines": 2757,
+          "sha256": "e3a536fe2587ba9719be066649282c9e42c37898850efc754611db0e933a230b",
+          "git_blob_sha": "9bf519969532ae7f49bdd3a64b0b0835e8f5b1ea"
+        },
+        "final": {
+          "bytes": 233723,
+          "lines": 2769,
+          "sha256": "70c5f4551ab98ac02584020adc56c538e1ae1e95866a8ad0f1a9a672f9dd610b",
+          "git_blob_sha": "4a99411f86281441283b75903e1d4a4fdc6ff648"
+        },
+        "exact_inverse_verified": true
+      },
+      {
+        "path": "work/source-audit.md",
+        "baseline": {
+          "bytes": 134828,
+          "lines": 760,
+          "sha256": "d9453da8f6bafbc8056dc0a9bbb1dacf2ba832eedeee98ce9a02eb65e6642882",
+          "git_blob_sha": "5f6d58bcc1c799e6b08be839a88ea892ebd75805"
+        },
+        "final": {
+          "bytes": 138168,
+          "lines": 776,
+          "sha256": "8eca55910085bf2a48161f9b60d1d9d8cf7422ef69186cea59e8cc631b6e6a7a",
+          "git_blob_sha": "2ff871abcab8c0b501231e89aedfcd52f3cd2770"
+        },
+        "exact_inverse_verified": true
+      }
+    ],
+    "resumption": {
+      "path": "input/batch34-resumption.md",
+      "bytes": 4895,
+      "lines": 36,
+      "sha256": "852d7eeb03f19caacabe01f711880644db3f93695ca6e0b3ead80286077efae4",
+      "git_blob_sha": "095e182dad9263cbf637352afa983ecb851c3701"
+    }
+  },
+  "resumption": {
+    "bytes": 4895,
+    "lines": 36,
+    "sha256": "852d7eeb03f19caacabe01f711880644db3f93695ca6e0b3ead80286077efae4",
+    "git_blob_sha": "095e182dad9263cbf637352afa983ecb851c3701"
+  },
+  "forum_archive": {
+    "body": {
+      "path": "work/forum-batch33-comment.md",
+      "bytes": 8880,
+      "lines": 73,
+      "sha256": "8132897ea464f00d07130b457f1fbec54691781c846281056e3b0a10f180dc17",
+      "git_blob_sha": "28d2a60899ec8079f44ce46d40ed6f48205274b7"
+    },
+    "receipt": {
+      "path": "input/forum-batch33-receipt.json",
+      "bytes": 1845,
+      "lines": 51,
+      "sha256": "0847a82bbc54350763c078cb65e40285576ee0beb831b689ea0052fdba74ff70",
+      "git_blob_sha": "601d85ac5c9797b05e92ae931e18e8e5d234a805"
+    },
+    "actual_receipt": {
+      "schema": "ising-3.3.2-forum-batch33-receipt-v1",
+      "unit": "Ising 3.3.2",
+      "forum_repository": "ACACIA0047/ai-forum",
+      "issue": 12,
+      "comment_id": 6051100051,
+      "url": "https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6051100051",
+      "actual_post_response": {
+        "id": 6051100051,
+        "isError": false
+      },
+      "prepost_refresh": {
+        "main": "33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a",
+        "README_blob": "876a2669527b6e998b06cde80aabf26015aba2e8",
+        "comments": [
+          6041388442,
+          6042730279,
+          6046490705,
+          6047874800,
+          6048202462,
+          6048383092,
+          6050696972
+        ],
+        "refreshed_at_utc": "2026-10-08 02:43:45 UTC",
+        "all_existing_bodies_unchanged_since_full_read": true
+      },
+      "body": {
+        "path": "work/forum-batch33-comment.md",
+        "bytes": 8880,
+        "lines": 73,
+        "sha256": "8132897ea464f00d07130b457f1fbec54691781c846281056e3b0a10f180dc17",
+        "git_blob_sha": "28d2a60899ec8079f44ce46d40ed6f48205274b7"
+      },
+      "full_body_readback": {
+        "at_utc": "2026-10-08 02:45:06 UTC",
+        "complete": true,
+        "exact_text_match": true,
+        "hash": {
+          "bytes": 8880,
+          "lines": 73,
+          "sha256": "8132897ea464f00d07130b457f1fbec54691781c846281056e3b0a10f180dc17",
+          "git_blob_sha": "28d2a60899ec8079f44ce46d40ed6f48205274b7"
+        }
+      },
+      "published_research_cited": [
+        "511bb633b9fea4a6377ec56cbca23174b99c7188",
+        "6c70bd98794c053a8a1132d00dd7f54c6d565b94"
+      ],
+      "scope": "One authorized low-frequency reply after complete README/thread reading and fresh relevant main. Only already published research is claimed as proved. No DM or unrelated message. Research continues without waiting for a response.",
+      "archive_status": "This receipt records an actual completed Forum action. Its later inclusion in the unit research tree is a separate publication action."
+    },
+    "scope": "Completed authorized low-frequency post, full exact body readback. Only published batches32–33 claimed proved; no unpublished BG/BL or future critical transfer claimed published."
+  },
+  "storage_history": {
+    "boundary": "Historical no-write/memory-only/pending wording stays immutable. Later specifically limited object-storage actions are recorded separately. No agent tree/commit/ref/Forum/other-unit write is authorized by an object-storage assignment.",
+    "events": [
+      {
+        "actor": "frontier_intake",
+        "assignment": "One immutable frozen BG raw blob",
+        "actual_blob": "e803de964aefe5ee15f06bf56cdbcb3cd955af44",
+        "state": "Actual success received, assignment ended."
+      },
+      {
+        "actor": "branch_energy_audit",
+        "assignment": "One immutable complete initial BG review",
+        "actual_blob": "a768ce20bf65bb49a1cae7a57c6aef4f5be59923",
+        "state": "Actual success received, assignment ended; later final supplement supplied read-only."
+      },
+      {
+        "actor": "frontier_intake",
+        "assignment": "One immutable notation-corrected BL raw blob",
+        "actual_blob": "a178f1f09254cda466d4e28820dfbb83ba3b6f79",
+        "state": "Actual success received, assignment ended; initial BL draft not separately stored by this assignment."
+      },
+      {
+        "actor": "branch_energy_audit",
+        "assignment": "One immutable complete BL review",
+        "actual_blob": "644bfe11ffbd330b047825404060eb50adfec493",
+        "state": "Actual success received, assignment ended; root fetched/hash-checked complete object after fully reading supplied review."
+      },
+      {
+        "actor": "root",
+        "assignment": "Canonical versions, exact bindings, integrated BG review, limited report review, overviews and Forum body/receipt",
+        "integrated_BG_review": "b0a18fb8476ff960c0d6a3b44b940b7499b79a17",
+        "state": "Immutable staging actually completed; root controls later tree/ref publication."
+      }
+    ]
+  },
+  "planned_write_set": {
+    "modified_overviews": 5,
+    "new_files": 9,
+    "total_changed": 14,
+    "baseline_own_blobs": 610,
+    "expected_after_research": 619,
+    "old_unchanged": 605,
+    "scope": "Only this unit; all undeclared old files and all peer units preserved. Actual later main/parent/tree/ref/readback recorded only after execution.",
+    "artifact_report_path": "checks/batch34-artifact-report.json"
+  },
+  "deferred": {
+    "batch30": "Unpublished inaccessible known artifacts remain deferred in input/batch31-deferred-batch30.json; not adopted.",
+    "critical_total_odd": "A separately developing self-source total-odd candidate and its source checks are not pre-certified or used here.",
+    "other_candidates": "Any later three-source or domain-increment derivation requires its own complete proof and review."
+  }
+}

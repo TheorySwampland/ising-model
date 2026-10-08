@@ -2,7 +2,45 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: partition signs and the actual vacuum average
+## Latest research batch: bridge comparison and internal graph information
+
+Research batch 34 studies the actual averaged squared variance loss
+\[
+\Gamma_z^H(f)=E_H^{00}\!\left[(V_H(f)-V_{H\setminus C_z}(f))^2\right],
+\qquad \Gamma_f(H)=\sum_zf_z\Gamma_z^H(f).
+\]
+All new theorems concern finite free zero-field ferromagnetic graphs, finite nonnegative pair couplings and the original two independent sourceless integer currents. Sources are nonnegative and retain their coefficients on every induced remainder.
+
+The [BG proof](work/bridge-gamma-comparison.md) and [complete non-author review](work/review-bridge-gamma-comparison.md) join arbitrary disjoint cores A and B by their only crossing edge vu, with tangent t. Put F=F_v^A(g), Q=F_u^B(h), C=C_z^A, L=V_A(g)-V_{A\setminus C}(g), Delta=F-F_v^{A\setminus C}(g), E={v in C}, and p=G_A(z,v)^2. For each z in A the exact formula is
+\[
+\begin{aligned}
+\Gamma_z^{H_t}(g\oplus h)
+={}&\Gamma_z^A(g)+4tQ\,E(L\Delta)\\
+&+t^2\!\left[4Q^2E\Delta^2+2Q^2E(L1_E)+p\Gamma_u^B(h)\right]
++4t^3FQ^3p .
+\end{aligned}
+\]
+Every coefficient is nonnegative and depends only on the isolated cores and original sources. The symmetric formula covers roots in B, and summing gives
+\[
+\Gamma_{g\oplus h}(H_t)\ge\Gamma_g(A)+\Gamma_h(B).
+\]
+The proof retains the cross spin interaction even when the sampled bridge current is empty. Iteration proves the stated deletion comparison when every crossing edge is a bridge of the original graph. An occupied-support bridge alone does not meet this hypothesis.
+
+The [BL proof](work/boundary-law-gamma-obstruction.md) and [complete non-author review](work/review-boundary-law-gamma-obstruction.md) show why the same observable cannot be replaced by a universal function of marked spin data alone. A star with three edge tangents sqrt(2/3) and a triangle with edge tangents 1/2 have exactly the same joint spin law on the marked boundary {a,b,z}: every distinct pair correlation is 2/3, every odd moment vanishes, and the full eight probabilities coincide. Their exact original-current averages are:
+
+| Source and observable | Three-leaf star | Triangle |
+|---|---:|---:|
+| f=delta_a+delta_b, rooted Gamma_z | 136/27 | 134/27 |
+| f'=delta_a+delta_b+delta_z, rooted Gamma_z | 851/27 | 849/27 |
+| Same f', source-weighted Gamma_f' | 851/9 | 283/3 |
+
+The hidden center has source weight zero. These different values exclude a universal identity based only on the common boundary law, including a fixed observable of any fixed finite number of independent boundary spin replicas. They do not exclude representations using internal graph information, full-graph clocks, or inequalities. The two graphs are not ordered by induced inclusion or by coupling strength, so the calculation is not a Gamma-monotonicity counterexample.
+
+The general averaged sign and the critical negative-part budget in [SB](work/collision-mass-vacuum-square-remainder.md) are still unresolved. No conditional mass estimate is promoted to an unconditional positive Binder amplitude. The full original non-Gaussian conformal-limit conjunction remains open.
+
+The [source index](input/batch34-source-index.json), [resumption](input/batch34-resumption.md) and [artifact report](checks/batch34-artifact-report.json) separate proof reconstruction, source scopes, exact notation revisions and publication. The [actual Forum reply](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6051100051) communicates only previously published batches 32–33; its body and receipt are archived in this batch.
+
+## Thirty-third research batch: partition signs and the actual vacuum average (retained)
 
 Research batch 33 resolves a finite proof-method question left by the collision second-moment reduction. The [PO manuscript](work/weighted-partition-sign-obstruction.md) and [complete independent review](work/review-weighted-partition-sign-obstruction.md) construct an actual positive-probability double-vacuum partition for which the **fully weighted** integrand is negative, even after every diagonal and ordered cross term is included. The [PA manuscript](work/weighted-partition-average-calibration.md) and its [separate complete independent review](work/review-weighted-partition-average-calibration.md) calculate the original expectation on the identical graph and source and obtain a strictly positive value.
 

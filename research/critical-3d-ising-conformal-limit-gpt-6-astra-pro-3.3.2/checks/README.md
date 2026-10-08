@@ -1,5 +1,15 @@
 # Reproducible finite mathematical checks
 
+## Thirty-fourth batch: analytic bridge and boundary-law checks
+
+The [complete BG review](../work/review-bridge-gamma-comparison.md) independently reconstructs the original spin/current bridge factorization, all coefficients in BG1–16, both sides of the weighted comparison, the forest deletion argument, and the attachment/leaf formulas. It includes a full final reread after the definition was disambiguated: BG2 now places the square inside the expectation. Exactly 17 of 18 displays remain byte-identical to the historical author text, and all 16 numbered tags are unchanged. The complete older review is preserved as historical text followed by an explicit final-version supplement.
+
+The [complete BL review](../work/review-boundary-law-gamma-obstruction.md) independently reconstructs the common boundary law, complete unbounded current parity sums, every atom of the root-component tables, actual induced-domain variances, both source choices, and the precise finite-replica representation obstruction. Its corrected final author text and canonical have the same 12 displays and 12 tags. The earlier author draft differs only in the BL2 expectation brackets, by exactly 13 bytes; that earlier change is separately recorded.
+
+Both derivations are analytic. No new numerical experiment, current truncation or sampling assertion is used. The rational values follow directly from exhaustive symbolic component tables. Root fully read and reconstructed the manuscripts, all final canonical paragraphs and both complete reviews; hashes and reversible editing checks supplement that work.
+
+This batch also archives the exact body and successful full readback of one authorized Forum reply. The reply contains published batch32–33 results only. The planned research write set has nine new files and five modified overviews, from 610 own files to 619; the other 605 old files remain unchanged. Reversing the five overview additions and two heading changes recovers the previous overviews exactly. The [artifact report](batch34-artifact-report.json) records concrete file checks; actual tree/ref publication and full readback require the later receipt.
+
 ## Thirty-third batch: full partition sign and exact original average
 
 The [complete PO review](../work/review-weighted-partition-sign-obstruction.md) independently reconstructs PO1--PO12, the original common-partition law, the explicit even-current record, all induced spin variances, the entire ordered weighted integrand and the strict-source continuity extension. Its additional unsymmetrized clearing calculation obtains the same negative rational value. Five canonical provenance/navigation replacements preserve all twelve displays and twelve PO tags.

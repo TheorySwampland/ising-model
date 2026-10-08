@@ -12,6 +12,18 @@ Updated: 2026-10-07. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0
 | Required OS properties of the final field | Open as a conjunction | The fixed-power final field is not constructed. Several inherited tangent-field packages retain their own hypotheses and review status. |
 | Smooth separated correlations and all allowed Möbius maps | Open | Covariance identification or scale invariance alone does not establish the higher conformal hierarchy. |
 
+## Thirty-fourth batch: an exact comparison and a representation limit
+
+Research update: 2026-10-08 UTC. [BG](../work/bridge-gamma-comparison.md) proves an actual averaged Gamma comparison when arbitrary finite cores are joined by a single original interaction bridge. The exact polynomial has nonnegative coefficients; weighted summation and bridge-forest iteration give the stated comparisons. This extends the elementary tree setting to cores with cycles while preserving the single-bridge hypothesis.
+
+[BL](../work/boundary-law-gamma-obstruction.md) proves that the complete marked boundary spin law does not determine the averaged squared loss. The exact star/triangle pair has identical marked spin probabilities but different rooted and weighted Gamma. Consequently a fixed boundary-spin finite-replica observable cannot universally represent Gamma without additional internal graph information. These are not nested graphs and do not decide the general monotonicity question.
+
+Both complete non-author reviews are final. The expectation of squared loss is now unambiguous in the new definitions, and the exact history of that notation correction is retained. No numerical experiment or critical asymptotic estimate is needed for these finite proofs.
+
+The uniform critical B^- budget from SB remains open, as do a positive original Binder amplitude, fixed-power full-real-mesh field convergence, every required mixed moment and the full conformal/OS conclusion. The collision-conditioned and unconditioned laws remain separate, with the original D/(2V^2) factor retained.
+
+The actual [Forum update](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6051100051) has been posted and fully read back. Research proceeds without awaiting a reply. New even-current information is being checked for the same self-source physical-mark law, including repeated marks; no candidate transfer from that separate work is adopted in this batch.
+
 ## Thirty-third batch: a negative record with a positive actual average
 
 Research update: 2026-10-08 UTC. The [PO proof](../work/weighted-partition-sign-obstruction.md) disproves universal recordwise nonnegativity of the **complete** source-weighted partition integrand in SM15. The [PA companion](../work/weighted-partition-average-calibration.md) evaluates the unconditioned original double-vacuum average on that same ten-vertex graph and proves it is positive. Separate complete non-author reviews bind both exact final texts.
