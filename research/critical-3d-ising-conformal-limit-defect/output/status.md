@@ -321,6 +321,27 @@ D_\alpha(\mu_{k_N}\Vert\mu_{k_N+d_N})\to\tfrac12\alpha v
 
 for every finite \(\alpha>0\), including one. Every real likelihood power is integrable for each fixed admissible square-summable change. If \(v>0\), \(b_N\to\infty\), and \(b_Na(d_N)\to0\), the score divided by \(b_N\) has moderate deviations with speed \(b_N^2\) and rate \(x^2/(2v)\). These are complete-state energy-insertion statements; they do not identify the bulk spin law or a projected physical overlap.
 
+### Spatial coupling information
+
+The [spatial information theorem](../work/bulk-coupling-information.md) treats arbitrary nearest-neighbor coupling fields with both endpoints in \([-\beta_c,\beta_c]\). For their difference \(d\), put
+
+\[
+\mathcal S(d)=\sum_e d_e^2,\qquad
+\mathcal Q(d)=\mathcal S(d)+2K^2\sum_{e\ne f}
+\frac{|d_ed_f|}{(1+\operatorname{dist}_\infty(e,f))^2},
+\]
+
+where the second sum is ordered and distance means minimum endpoint distance. Each directed complete-law relative entropy is at most \(\mathcal Q(d)/2\), and affinity is at least \(e^{-\mathcal Q(d)/8}\). Finite-budget truncations converge in total variation to the canonical law, giving mutual absolute continuity when \(\mathcal Q(d)<\infty\). Conditioning disjoint endpoint pairs in 81 induced matchings gives a universal lower square-sum cost, and \(\mathcal S(d)=\infty\) gives mutual singularity. The region \(\mathcal S(d)<\infty=\mathcal Q(d)\) remains unclassified.
+
+For nonnegative physical decreases \(r_e\le\beta_c\) from the homogeneous critical ferromagnet, the localized energy comparison improves the Jeffreys divergence to
+
+\[
+J(\mu_c,\mu_{\beta_c-r})
+\le\min\{\mathcal Q(r),C\sum_e r_e^{3/2}\}.
+\]
+
+This passes to infinite \(\ell^{3/2}\) decreases through finite observed marginals and gives equivalence of the complete laws. For a diameter-\(R\), volume-\(O(R^3)\) window cooled uniformly by \(s\), the upper budget is \(C\min\{s^2R^4,s^{3/2}R^3\}\). These bounds do not identify a thermal exponent or the cancellation in the original fourth-deficit response.
+
 ### Straight-line vector
 
 The [vector probe](../work/vector-response.md) is the difference of opposite elementary bulge insertions, divided by their common mean. Compensating gauge transformations implement the transverse square symmetries exactly, removing the scalar component. Its two-point matrix is \(\delta_{ij}C(n)\), and its relation to a signed sum of four genuine shape ratios is exact. A corresponding sum of logarithms would be a different observable.
@@ -804,6 +825,29 @@ For a finite segment, write \(p=2h+1\), \(n=N-h\), and \(M_n=\sum_{j=0}^{n-1}m_c
 
 Sparse full-strength flips can have \(\Omega_h\) arbitrarily small while their squared coupling differences have infinite sum. Their complete Gibbs laws are then singular, while their complete slab laws have bounded mutual densities and both entropies arbitrarily small. The weighted condition is distinct from the earlier reflected quadratic-form criterion; no implication between those two sufficient conditions is claimed.
 
+### Complete-observation susceptibility
+
+The [plane fluctuation theorem](../work/plane-susceptibility-fluctuation.md) controls the actual conditional susceptibility of the physical source \(B_N=2\beta_c\sum_{i=-N}^NX_i\). Write \(P_u\) for its amplitude-\(u\) complete-plane marginal, \(U_{N,u}=\operatorname{Var}_{\mu_{N,u}}(B_N\mid\mathscr P)\), and \(\mathcal V_{N,u}=\operatorname{Var}_{\mu_{N,u}}B_N\). Uniformly in admissible \(u\),
+
+\[
+\|U_{N,u}-\mathcal V_{N,u}\|_{L^2(P_u)}
+\le C\sqrt N[1+\log(2N)]^{3/2},\qquad \mathcal V_{N,u}\ge cN.
+\]
+
+The estimate has no observation-cardinality factor and also holds for any finite subset of the plane. A small real cross-half covariance, a complex zero-free estimate, and polynomial approximation control the cross-half fourth cumulant by \(CN\log^3(2N)\). Finite-box conditional independence and an observation martingale then give the actual infinite-plane result; no infinite-halfspace factorization is assumed.
+
+The [slab extension](../work/slab-susceptibility-fluctuation.md) gives the same order for fixed half-thickness \(h\), and \(N^{1/2+o(1)}\) when \(h=o(\log N)\). Its explicit thickness cost includes \(e^{4\beta_ch}\). Let \(Q_{s,t}\) be the actual mixed source with exterior amplitudes \(s,t\) and central amplitude \((s+t)/2\). The known outgoing order-two Rényi bound transfers the normalized susceptibility of either endpoint \(u\in\{s,t\}\) to this same mixed observation law. For fixed \(\gamma\ge0\), \(\varepsilon>0\), and integers \(0\le h<N\),
+
+\[
+h\le\gamma\log N,\qquad
+8\beta_c^2K^2|t-s|^2+24\beta_c\gamma\le1-\varepsilon
+\quad\Longrightarrow\quad
+\left|\frac{Q_{s,t}(U_{N,h,u})}{\mathcal V_{N,u}}-1\right|
+\le C N^{-\varepsilon/2}[1+\log(2N)]^{3/2}.
+\]
+
+This removes the leading extensive term under the actual mixed law in the stated regime. The proved absolute-error bound does not reach logarithmic control, and the endpoint entropy identity instead contains \(P_t(U_{N,h,s})\). No new uniform-endpoint entropy window follows. A separate [finite-energy half-source construction](../msg/finite-energy-half-source-obstruction.md) has global flip symmetry, bounded linear half-sources, observed one-spin conditionals in \([1/4,3/4]\), bounded projected Fisher information and outgoing \(D_2\), but divergent reverse entropy along vanishing amplitudes. It excludes an implication from those abstract inputs alone; it is not a nearest-neighbor cubic-Ising counterexample.
+
 ### Homogeneous finite observation
 
 The [pinned-pattern theorem](../work/pinned-pattern-line-transfer.md) directly observes the homogeneous softened-line family \(\mu_\theta\), \(0\le\theta\le1\), on any \(k\) physical spins in one fixed plane perpendicular to the line. Their transverse position and diameter are unrestricted. If \(P_\theta^D=\mu_\theta|_D\), then
@@ -847,6 +891,15 @@ D_\alpha(P_t\Vert P_s),\ D_\alpha(P_s\Vert P_t)
 \]
 
 For the actual infinite ray \(a_j=(\lceil Rj^2\rceil,0,0)\), \(R\ge2\), the sum is at most \(C/R^2\). The complete observed laws are mutually absolutely continuous, with all finite likelihood and inverse-likelihood moments, even at unit source strength. For \(a_j=(\lceil Rj^p\rceil,0,0)\), \(p>2\), the stronger sum \(\sum_j\Gamma_j=O_p(R^{-1})\) bounds the logarithmic density uniformly. Lower positive Rényi orders follow by monotonicity. This is sparse observation of a homogeneous source change, distinct from sparse source changes or a dense plane. The complete homogeneous Gibbs laws remain singular when the amplitudes differ.
+
+The [dense-block theorem](../work/dense-block-observation-transfer.md) extends fixed-strength information control to every physical spin in
+
+\[
+\mathcal O_R=\bigcup_{j\ge1}
+\bigl[(\lceil Rj^8\rceil,0,0)+\{-j,\ldots,j\}^3\bigr],\qquad R\ge8.
+\]
+
+For its homogeneous observed laws, both directed Rényi divergences satisfy \(D_\alpha(P_t^R\Vert P_s^R)\le C\alpha|t-s|^2/R^2\), including the reversed direction, for every \(\alpha>1\); both relative entropies have the corresponding bound. The laws are mutually absolutely continuous. At each finite collection, a common DLR interior kernel reduces information exactly to the block boundaries, and a reverse reveal order makes their squared score budgets summable. The cubes grow and are fully observed, but their infinite collection is spatially sparse. No dense-plane conclusion is inferred.
 
 ### Canonical junction
 
@@ -995,6 +1048,35 @@ The [dilute normalization theorem](../work/dilute-kink-normalization.md) compare
 where \(b_*\) is the total absolute transverse coupling change. Positive transfer congruences make \(C\) nondecreasing in both lengths, and the dilution bound extracts each specified-length self-cost. At fixed \(n\), gap and width may exhaust without a relation; growing \(n\) additionally needs control of its finite-width self-cost. The common extended limit of the two self-cost sequences may still be infinite.
 
 For \(r\) excursions in a closed period, subtracting their actual isolated self-costs leaves an explicit interaction budget at most \(2\zeta(2)b_*^2K_{\rm IR}^2r(n_*/g_*)^2\), with maximum run length \(n_*\) and minimum gap \(g_*\). An actual \(N\)-period insertion divided by those isolated insertion factors has logarithm bounded by \(N\) times this budget. Thus \(R\) runs of lengths in \([R,2R]\), gaps in \([R^2,2R^2]\), and \(N=\lfloor\sqrt R\rfloor\) give a canonical renormalized finite ratio tending to one. This controls a specified-length excursion subtraction, without establishing a finite individual-corner counterterm or a dense continuum theory.
+
+The [depth-plane theorem](../work/junction-plane-response.md) folds the actual sharp junction into allocation coordinates \(\alpha_{r,x,z}\), with anchor \(X_1\), and proves
+
+\[
+R_r(x,z)=\operatorname{Cov}_J(X_1,\alpha_{r,x,z})\ge0,\qquad
+\sum_{x,z}R_r(x,z)=\frac{2G_c(0,2r+1,0)}{\sinh(2\beta_c)}.
+\]
+
+The entire transverse–longitudinal plane is summed at a fixed junction. The transverse tail is at most \(8m_c(M)/\sinh(2\beta_c)\), uniformly in depth, with no power law assumed for \(m_c\). Ordered allocation transport by \(h\) rows has exact weighted cost \(|h|\sum_rw_rG_c(0,2r+1,0)\). The theorem gives no longitudinal-tail rate or connected geometry of the disagreement set.
+
+The [two-source theorem](../work/junction-two-source-response.md) independently changes the two half-lines, leaving the anchor coupling fixed. The logarithmic ratio \(Q_N\) of their source normalizations under \(X_1=+1\) and \(-1\) converges to
+
+\[
+Q_\infty(t,u)=-(t+u)+
+\log\frac{\sinh((\delta+\pi)/2)}{\sinh((\delta-\pi)/2)},\qquad
+\delta=2\beta_c+t-u,\quad
+\pi=P(\beta_c+t)-P(-\beta_c+u),
+\]
+
+for \((t,u)\in[-2\beta_c,0]\times[0,2\beta_c]\), with its nonsingular extension at \(\delta=0\). Here \(P\) is the homogeneous raw-coupling pressure. The value error is \(O(N^{-1})\), and convergence is in \(C^2\) at rate \(O(N^{-1/5}[1+\log N]^{4/5})\). The Hessian equals the absolutely summed actual conditional-covariance difference over the corresponding whole quadrants. These integrated identities leave the fixed-lag half-diagonal and native tail unresolved.
+
+The [dense-mask theorem](../work/dense-mask-normalization.md) concerns annealed averages of actual full-strength masks on \(n\) rows. Let \(A_n\) be the uniform average over all masks and \(A_{n,m}\) the average restricted to \(2|I|-n=m\). With \(t_c=\tanh\beta_c\), \(\chi_{\rm mid}\) the stationary zero-seam susceptibility, and \(v=1-t_c^2+t_c^2\chi_{\rm mid}\ge1+2t_c^4>1\),
+
+\[
+\frac{A_{n,m}}{A_n}
+=v^{-1/2}\exp\!\left[\frac{m^2}{2n}(1-v^{-1})\right]+o(1)
+\]
+
+uniformly on matching-parity \(|m|\le C\sqrt n\). The exact spin marginal is a zero-seam block between two minus plateaus; its mean is \(O(\log n)\), with no exact centering asserted. A span-two local limit and conditional mask independence give the displayed normalization and a positive kink density under the partition-weighted mask law even after central occupancy conditioning. The all-mask average has \(\log A_n=-\rho n+O(\log n)\), \(\rho>0\); its boundary factor and the extreme-occupancy isolated interval cost remain unresolved.
 
 ### Smooth bulk response
 
@@ -1508,6 +1590,38 @@ The [joint-cut and prefix obstruction](../work/cut-prefix-obstruction.md) limits
 
 Separately, a uniform-critical induced cubic family fixes all four sources and the response window while a source-bearing path length grows. Under one explicit legal joining policy, its residual bonus has a positive limiting mean, its signed-prefix mean cancels that bonus asymptotically, and the true response tends to zero. The core has no detachable neutral articulation. This excludes a generic bonus-versus-prefix fraction for that policy, without excluding optimized policies or a model-specific full-lattice estimate.
 
+### Local cooling and retained cost
+
+The [local vacuum theorem](../work/local-vacuum-entropy.md) allows arbitrary finite-support nonnegative tangent decreases \(t_e=t_ce^{-f_e}\). Its centered critical vacuum normalization satisfies
+
+\[
+0\le B(f)=v_c\sum_e f_e+\log\Phi(f)\le C\sum_e f_e^{3/2}.
+\]
+
+Here \(\Phi\) is defined by an actual finite-support physical spin tilt and its exact cosh factors; no infinite vacuum-flow law is assumed. A radius-\(L\) comparison gives boundary error \(C/L\) plus the local inverse-square energy potential. Optimizing the radius and using a discrete maximal inequality proves the nonuniform bound, independent of support geometry. It improves the spatial vacuum budget but does not close the original source-scale entropy certificate.
+
+The [retained plaquette theorem](../work/retained-plaquette-cost-floor.md) supplies a complementary lower cost. If \(B_W^\square(F)\) counts distinct retained edges in \(W\) sharing an elementary plaquette with some queried edge, including witnesses outside \(W\), then
+
+\[
+\mathfrak R_W(F)\ge\mathcal M_W^{\rm ret}(F)
+\ge c_\square B_W^\square(F),\qquad
+c_\square=2a_c\beta_c^3e^{-40\beta_c}>0.
+\]
+
+The estimate passes to the original complete stopping record and its expectation. It follows from one explicit switching event, followed by restoring other deleted bonds before comparison. It supplies neither an upper cost nor a relation between this boundary and the query count; the boundary can vanish when all response edges are queried.
+
+### Cut orbit and parity response
+
+The [combined response theorem](../work/charged-cut-parity-response.md) preserves all four original smooth legs and the original thermal collar. Quotienting by a binary rotation inside one complete collar cut gives an exact derivative decomposition. The actual averaged within-orbit derivative, after normalization by the fourth deficit, is exponentially small:
+
+\[
+|\delta_R(0;B)-\mathcal T_{R,B}|\le CR^6e^{-cR^2},
+\]
+
+where \(\mathcal T_{R,B}\) is the retained normalized covariance of the conditional source mean and the orbit score. Summing the \(O(R)\) original disjoint cuts gives error \(CR^7e^{-cR^2}\). This identifies the main term but provides no positive lower bound for it. A four-phase quotient separately has positive-probability original-source records with positive conditional mode and negative derivative; this is a pointwise diagnostic, not a typical-event or averaged-response bound.
+
+A second conditioning uses the common parity of four independent Ising replicas. Nonnegative normalized Gram kernels represent the original smeared source and its bond response under one vacuum parity law. The positive auxiliary source law has critical relative entropy at most \(6\log R+C\), and finite-window cooling has mutual likelihood bound \(e^{\pm D_c|W||u-v|}\). The cooled source entropy bound retains the additional loss \(L_R(u)\); no cooled \(O(\log R)\) bound is proved. Its exact thermal derivative contains both a lifted energy difference and a conditional-kernel response. The latter is not discarded or assigned a sign. A finite four-mark path also has disjoint source and response parity supports, so a source-law density alone cannot recover every response. The auxiliary law is not identified with the charged residue or collision law.
+
 ## Excluded shortcut
 
 * **Importing GKS into a twist.** An exact free \(2\times3\times3\) box with a closed interior elementary twist loop has negative covariance between two disjoint positive bond energies at the exact three-dimensional critical coupling. The [integer-polynomial certificate](../script/closed_loop_certificate.py) proves this on a rational interval containing that coupling, without a numerical estimate of \(\beta_c\).
@@ -1645,6 +1759,17 @@ The finite deformation formula in the bridge note does recover a true lattice \(
 | Joint-cut certificate ceiling and source-bearing prefix cancellation | [Full two-source and canonical review](../msg/cut-prefix-obstruction-review.md), including the original collar, all sixteen residue cases, and method-only scope |
 | Compulsory vacuum cost and quantitative queried-edge refund | [Refund and canonical review](../msg/queried-edge-cost-refund-review.md) and [thermal modulus review](../msg/thermal-vacuum-modulus-review.md), with development provenance and source-scale limitation retained |
 | Original-law stopping loss and occupation-only obstruction | [Complete source and canonical review](../msg/stopping-loss-occupation-review.md), including the bounded critical record passage and the finite enlarged-core warning |
+| Exact junction depth-plane mass and allocation transport | [Complete source and canonical review](../msg/junction-plane-response-review.md), including the depth-uniform transverse tail and unchanged longitudinal limitation |
+| Nonlinear two-source junction response and whole-quadrant sum | [Complete source and canonical review](../msg/junction-two-source-response-review.md), plus research-lead reconstruction of the anchor correction, admissible rectangle, and quantitative derivative passage |
+| Nonuniform local cooling and critical vacuum entropy | [Complete source and canonical review](../msg/local-vacuum-entropy-review.md), including the local screen, maximal inequality, and finite-support vacuum normalization |
+| Retained plaquette cost under the original stopping record | [Switching, critical-record, and canonical review](../msg/retained-plaquette-cost-floor-review.md), including distinct-edge counting and the source-scale limitation |
+| Spatial complete-law information and finite-energy separation | [Full information and canonical review](../msg/bulk-coupling-information-review.md), including the induced matchings, infinite-law passages, and homogeneous-only nonlinear bound |
+| Annealed dense-mask normalization and central occupancy | [Complete source review](../msg/dense-mask-normalization-review.md) and [canonical review](../msg/dense-mask-normalization-canonical-review.md), with the exact denominator, parity, boundary factor, and isolated interval limitation retained |
+| Infinite separated dense-block observation | [Full source and canonical review](../msg/dense-block-observation-transfer-review.md), including the common DLR kernel, reverse finite reveal order, and both information directions |
+| Complete-plane conditional susceptibility fluctuation | [Complete source and canonical review](../msg/plane-susceptibility-fluctuation-review.md), including the analytic derivative estimate, actual observation passage, and mixed-law direction |
+| Complete-slab fluctuation and logarithmic thickness | [Complete source, canonical, and addendum review](../msg/slab-susceptibility-fluctuation-review.md), including the thickness cost and normalized mixed-law error |
+| Abstract half-source information obstruction | [Independent complete review](../msg/finite-energy-half-source-obstruction-review.md), retaining its scope outside the nearest-neighbor cubic model |
+| Actual cut-orbit covariance and positive parity source law | [Complete source and canonical review](../msg/charged-cut-parity-review.md), including original-source normalization, singular response support, cooled entropy loss, and the retained kernel derivative |
 
 The [exact enumeration](../script/exact_check.py) and its [result](../work/exact-check.json) check 32,768 full moment-comparison chains and 128 FK partition identities across all 32 gauge classes of the cube at four rational values of \(\tanh K\). They also check the frustrated-square formulas. Arithmetic is exact; displayed decimal temperatures are not asserted to equal \(\beta_c\). The closed-loop certificate separately verifies its integer polynomial identities and rational sign bounds. These computations verify finite algebra, not the continuum or thermodynamic theorem. Already passed checks were not rerun without a new concern.
 
@@ -1652,18 +1777,18 @@ A separate [product-comparison investigation](../msg/covariance-product-check.md
 
 ## Next estimate
 
-The leading bulk question remains a lower bound for the four fixed smooth legs that stays positive at critical normalization. The full deletion cost has a compulsory positive fraction of the entropy signal, so the useful target is now its retained-edge remainder together with \(\sqrt{\tau_R}\mathbb EN\). The actual deletion mean has inverse-square remote control, but occupation alone closes neither entropy bracket. Complete cuts retain the unconditional endpoint floor \(cR e^{-CR^2}\); every positive edge-packed batching of the specified joint-degree interpolation certificates still has exponential loss. Progress requires additional normalized-response information, a sharper original-law retained cost, or a different collective identity. The fixed-source prefix example also keeps the signed cancellation explicit. None of these obstructions bounds the actual full-lattice response or optimized policies.
+The leading bulk question remains a lower bound for the four fixed smooth legs that stays positive at critical normalization. The useful deletion target is its retained-edge remainder together with \(\sqrt{\tau_R}\mathbb EN\); the new plaquette floor identifies a local part of that retained cost. The nonuniform vacuum bound \(C\sum f_e^{3/2}\) and its physical-spin entropy consequence still leave source–vacuum cancellation at the prescribed staircase unresolved. The actual normalized collar-cut response is now a between-orbit covariance up to exponentially small error. A useful next estimate must lower-bound that covariance or control the singular response mass and conditional-kernel remainder in the positive parity representation. Its critical \(O(\log R)\) source entropy does not extend to the cooled endpoint without a new loss upper bound. The earlier joint-cut certificate ceiling and signed-prefix obstruction retain their method-only scope.
 
-The exact contact subtraction has a compact family of noncontact kernels. A full limit remains equivalent to the unproved existence of \(\lim_n n^2C(n)\), and that limit can be zero. The fused replica finite part retains the same criterion. The junction hierarchy now writes the native energy correction as an absolutely summable conditional-covariance difference. Its reflection only exchanges the outer tails, and its finite-width weighted moment controls an overlap derivative. The cube and weakened-cylinder obstructions exclude generic sign and positive-moment arguments, without settling this particular critical correction or the vector's second inverse-gap moment. The new midpoint local limit identifies junction discrimination, while retaining the exact affinity and its unknown boundary factor.
+The exact contact subtraction has a compact family of noncontact kernels. A full limit remains equivalent to the unproved existence of \(\lim_n n^2C(n)\), and that limit can be zero. The fused replica finite part retains the same criterion. The junction hierarchy writes the native energy correction as an absolutely summable conditional-covariance difference. The depth-plane sum and two-source pressure formula now determine complete plane and quadrant responses, but neither controls its fixed-lag half-diagonal. The cube and weakened-cylinder obstructions exclude generic sign and positive-moment arguments, without settling this critical tail or the vector's second inverse-gap moment. Junction discrimination retains the exact affinity and its unknown boundary factor.
 
 Signed row response gives \(C^{3,\gamma}\) pressure regularity for every \(0<\gamma<1/3\). The joint contact field now also has a functional moderate-deviation principle and actual stronger-source information exponents. For nonoverlapping profiles, the nonlinear divided interaction is identified in \(C^2\) with its baseline Hessian when \(\varepsilon_a\log(e/a)=o(\sqrt a)\). The wider bounded-interaction regime, including contact strength, has not received that identification. None of these facts proves the actual noncontact tail limit or a nonzero separated amplitude. The stronger pointwise signed triangle, fourth pressure differentiability, analyticity, and extensive three-dimensional summation remain open.
 
-Relative geometric costs have canonical limits without positive individual overlaps. The dilute theorem now extracts the specified-length excursion self-cost monotonically and controls the canonical interaction remainder for growing separated excursions, including actual finite insertion ratios. The common large-length self-cost may still diverge. Thus a finite individual-corner normalization, a renormalized dense-kink continuum theory, more general sparse-product limits, and a generic one-logarithm ribbon tension remain open. The dense contraction and bare zigzag obstruction retain their scope; plateau pressures and actual sign-field closure remain explicit.
+Relative geometric costs have canonical limits without positive individual overlaps. The dilute theorem extracts the specified-length excursion self-cost monotonically and controls growing separated excursions, including actual finite insertion ratios. The new dense-mask normalization instead averages actual finite geometries; its central-occupancy factor retains the exact all-mask denominator and its possible \(O(\log n)\) boundary correction. The extreme-occupancy isolated interval cost is still uncontrolled. Thus a finite individual-corner normalization, a renormalized dense-kink continuum theory, more general sparse-product limits, and a generic one-logarithm ribbon tension remain open.
 
 The weighted exploration transfer removes the multiplicative logarithmic loss from the original mixed-profile odd contact estimate. In the unchanged source-excluding thermal shell enlarged by \(O(\log R)\), total-odd occupation exceeds \(c\log R/\tau_R\) with probability \(1-O(R^{-2})\). It can include attached vacuum odd components. The even-component cardinality estimate still controls every even bridge at logarithmic scale, but neither result controls the number or macroscopic organization of long odd chains, compares the new contact scale with \(R\), or proves source-scale tightness. Positive-packet ceilings retain their particular mechanism scope.
 
-For physical shape response, homogeneous finite-plane observations have logarithmic Fisher information, and their conditional-susceptibility contrast is now controlled uniformly in row-source length with polynomial cardinality cost. Infinite quadratic-ray observations have mutually absolutely continuous laws and finite information at fixed strength; this does not imply positive dense-plane overlap. Complete-slab Fisher information and unrestricted logarithmic affinity retain scale \(h+\log N\), with subextensive reverse entropy when \(h=o(N)\). The logarithmic reverse bound, sharper finite-segment entropy window, and a sufficiently small transported conditional susceptibility for the complete slab remain unproved.
+For physical shape response, the new complete-plane and slab susceptibility estimates have no observation-cardinality cost. They cancel the leading extensive susceptibility under the actual mixed law at fixed small amplitude, even for sufficiently small logarithmic thickness. The proved remainder bound does not reach the desired logarithmic scale, and uniform-endpoint transport is still missing. The logarithmic reverse entropy and sharper endpoint entropy window remain open. Infinite growing dense cubes also have finite two-sided information at fixed strength, but their collection is spatially sparse and gives no positive dense-plane overlap. The abstract finite-energy example explains why the listed information inputs alone do not repair the reverse direction.
 
-The peer weighted-exploration input retains its finite arbitrary-target conditional scope; no same-profile susceptibility theorem was transferred. The spatial prediction and thermal modulus use the separately credited reflected spin screen in its unconditional critical one-spin scope. Signed pinning uses GHS only in a positive reference. Individual notes identify these inputs and their independent audits. Earlier integration reviews retain their historical batch scope. The [refund and junction integration review](../msg/refund-junction-integration-review.md) checks this continuation's navigation and unchanged completion requirements.
+The peer weighted-exploration input retains its finite arbitrary-target conditional scope; no same-profile susceptibility theorem was transferred. The spatial prediction, thermal modulus, and local cooling estimate use the separately credited reflected spin screen in its unconditional critical one-spin scope. Signed pinning uses GHS only in a positive reference. Individual notes identify these inputs and their independent audits. Earlier integration reviews retain their historical batch scope. The [spatial response integration review](../msg/spatial-response-integration-review.md) checks this continuation's navigation and unchanged completion requirements.
 
 Full-mesh bulk convergence, every Schwartz moment, the existential pure-power normalization, a positive non-Gaussian amplitude, and full Möbius covariance remain unchanged completion requirements. The active research goal remains open.
