@@ -1,0 +1,37 @@
+{
+  "original": {
+    "source_path": "review-two-hub-clearing/check-reviewer-transcription-and-endpoints.py",
+    "bytes": 4098,
+    "LF": 93,
+    "sha256": "b2a5464451a9920db62ac77f055460a0c10f2740aac9db754280489afb110473",
+    "git_blob": "a2841c495a6f29f73fdddd1b24fd7d055a28f71f",
+    "utf8_text": "from pathlib import Path\nfrom fractions import Fraction as Q\nfrom itertools import permutations\nfrom math import prod\nimport importlib.util,json,re,hashlib\n\nbase=Path(__file__).resolve().parent\nexecution=base/\"executed\"\nauthor=base/\"author-copies\"\nspec=importlib.util.spec_from_file_location(\"review_exact_graph\",execution/\"check_theta_clearing.py\")\nmodule=importlib.util.module_from_spec(spec)\nspec.loader.exec_module(module)\ncertificate=json.loads((author/\"theta-all-partition-certificates.json\").read_text())\nrows={tuple(row[\"partition\"]):row for row in certificate[\"coefficients\"]}\nassert len(rows)==11\nassert set(rows)==set(module.partitions(6))\n\nsource=(author/\"uniform-two-hub-clearing-positivity.md\").read_text()\nfactor_rows={}\ninteger_rows={}\nfor line in source.splitlines():\n    if not re.match(r\"^\\| \\\\\\([1-6]+\\\\\\) \\|\",line):\n        continue\n    cells=[s.strip() for s in line.split(\"|\")[1:-1]]\n    alpha=tuple(int(d) for d in re.search(r\"[1-6]+\",cells[0]).group())\n    if len(cells)==4:\n        factor_rows[alpha]=cells\n    elif len(cells)==5:\n        integer_rows[alpha]=cells\nassert set(factor_rows)==set(rows)==set(integer_rows)\nden_factors=[\"c\",\"(c+1)\",\"(1+x)\",\"(c+x)\"]\nfor alpha,row in rows.items():\n    cells=factor_rows[alpha]\n    pf=row[\"positive_factorization\"]\n    assert Q(cells[1])==Q(pf[\"constant\"]),(alpha,\"constant\")\n    powers=[int(k) for k in re.findall(r\"\\d+\",cells[2])]\n    assert powers==pf[\"factor_powers\"],(alpha,\"powers\")\n    den=\"\".join(f+((\"^\"+str(k)) if k!=1 else \"\") for f,k in zip(den_factors,row[\"denominator_powers\"]) if k) or \"1\"\n    actual=cells[3].replace(r\"\\(\",\"\").replace(r\"\\)\",\"\").replace(\" \",\"\")\n    assert actual==den,(alpha,\"denominator\",actual,den)\n    shifted={}\n    for j,cell in enumerate(integer_rows[alpha][1:]):\n        if cell==\"—\":continue\n        coefficients=[int(v) for v in re.search(r\"\\[([^]]*)\\]\",cell).group(1).split(\",\")]\n        assert all(v>=0 for v in coefficients)\n        for ell,v in enumerate(coefficients):\n            if v:shifted[ell,j]=Q(v)\n    expected={(i,j):Q(v) for i,j,v in pf[\"shifted_remainder\"]}\n    assert shifted==expected,(alpha,\"table\")\nassert (execution/\"theta-clearing-check-output.json\").read_bytes()==(author/\"theta-clearing-check-output.json\").read_bytes()\n\ndef table_value(f,c,x):\n    answer=Q(0)\n    m=len(f)\n    for alpha,row in rows.items():\n        if len(alpha)>m:continue\n        coefficient=module.evaluate(row,c,x)\n        for exponents in set(permutations(alpha+(0,)*(m-len(alpha)))):\n            answer+=coefficient*prod(value**exponent for value,exponent in zip(f,exponents))\n    return answer\n\nchecks=[]\nfor m,t,f in [\n    (0,Q(1,2),[]),\n    (1,Q(1,2),[Q(3)]),\n    (1,Q(0),[Q(2)]),\n    (4,Q(0),[Q(1),Q(2),Q(0),Q(3)]),\n    (2,Q(1,3),[Q(1),Q(3)]),\n    (4,Q(2,5),[Q(1),Q(2),Q(0),Q(3)]),\n]:\n    graph=module.ExactGraph(m+2,[(h,j,t) for h in (0,1) for j in range(2,m+2)])\n    actual=graph.B([Q(0),Q(0)]+f)\n    c=(1+t*t)/(1-t*t)\n    expected=table_value(f,c,c**m)\n    assert actual==expected,(m,t,f,actual,expected)\n    diagonal=sum((v**6 for v in f),Q(0))\n    assert actual>=diagonal\n    if m<=1 or t==0:assert actual==diagonal\n    checks.append({\"m\":m,\"tangent\":str(t),\"leaf_source\":[str(v) for v in f],\"B\":str(actual),\"sum_sixth\":str(diagonal),\"actual_law_equals_certificate\":True})\n\nresult={\n    \"status\":\"PASS\",\n    \"author_checker_rerun\":\"All symbolic identities, 44 original-graph coefficients and 50 high-support activity comparisons completed.\",\n    \"author_check_output_exact_bytes_equal\":True,\n    \"manuscript_factor_rows_compared\":11,\n    \"manuscript_integer_rows_compared\":11,\n    \"all_displayed_shifted_coefficients_nonnegative\":True,\n    \"edge_and_inactive_source_checks\":checks,\n    \"source_scope\":\"Independent manuscript table parsing and endpoint/proper-support checks; exact graph evaluator from the fully read author checker, not misrepresented as separately authored.\",\n    \"theorem_scope\":\"Finite uniform K2m with zero hub source/query weights only.\",\n}\n(base/\"reviewer-check-output.json\").write_text(json.dumps(result,indent=2)+\"\\n\")\nprint(json.dumps(result,indent=2))\n"
+  },
+  "adopted": {
+    "target": "checks/two-hub-clearing/check-reviewer-transcription-and-endpoints.py",
+    "bytes": 4124,
+    "LF": 93,
+    "sha256": "a945be4e6a674f697a6d8eb6c8221243e7d61269218043b40114fd06d1d1e5ba",
+    "git_blob": "5eb349c8b0f958ea017194928ed083d50e6203e1"
+  },
+  "navigation_replacements": [
+    {
+      "before": "execution=base/\"executed\"",
+      "after": "execution=base"
+    },
+    {
+      "before": "author=base/\"author-copies\"",
+      "after": "author=base"
+    },
+    {
+      "before": "source=(author/\"uniform-two-hub-clearing-positivity.md\").read_text()",
+      "after": "source=(base.parent.parent/\"work\"/\"uniform-two-hub-clearing-positivity.md\").read_text()"
+    },
+    {
+      "before": "(author/\"theta-clearing-check-output.json\").read_bytes()",
+      "after": "(base.parent.parent/\"input\"/\"two-hub-clearing\"/\"reference-check-output.json\").read_bytes()"
+    }
+  ],
+  "mathematical_algorithm_changes": 0,
+  "scope": "Only four filesystem navigation destinations change. Root read the full original driver; the original exact 607-LF output is separately preserved for a genuine byte comparison. Recheck the relocated parser/endpoints before publication."
+}

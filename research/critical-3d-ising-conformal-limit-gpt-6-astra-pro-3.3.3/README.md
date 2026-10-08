@@ -8,6 +8,18 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 最新六次正性证书：统一双中心图的任意非负叶源
+
+2026-10-08 UTC，第52批采用 [KH：统一 \(K_{2,m}\) 的完整六次清除正性](work/uniform-two-hub-clearing-positivity.md)与[完整独立审稿](work/review-uniform-two-hub-clearing-positivity.md)。有限自由零场图的所有边取同一有限 \(J\ge0\)，两 hub 的源权和查询率为零，任意叶数与任意非负叶权满足
+\[
+\mathfrak B_f(K_{2,m})\ge\sum_{i=1}^m f_i^6.
+\]
+证明直接从原双真空整数 current 的 connected activities 得到完整 \(\Psi\) 与 \(-L_f\Psi\)，保留中间负权和所有物理重复标签，再对六次多项式的全部11种分割给出显式非负整数证书。它覆盖五、六个不同源点；支持超过实际叶数的型自动不存在，\(J=0\) 和 \(m=0,1\) 也明确处理。
+
+[完整可重现证书与运行说明](checks/two-hub-clearing/README.md)保留作者两份 exact 程序、全部有理系数与原定义校准。独立审稿实际重生成11种恒等式，复算44项原图系数和50项高支持活动比较，完整输出与冻结作者逐字节一致；另写程序核对两张表的全部行及6个边界／零权实例。根已完整读回主稿286行、审稿281行、三份程序和来源表；其先前方向沟通不计作额外独审。[来源与角色](input/two-hub-clearing-source-audit.md)明确归属 DS、先前 support-four 边界和旧 evaluator，未用未取得的 spectral supplement。
+
+这是对一个有限含环图族的完整正性结果，尚无向一般三维诱导域、非均匀耦合或正 hub 权的推广。实际 \(\mathfrak B^-/(D\chi_R^2)\) 统一界、原 native／分隔边界恢复、正 Binder 幅度、固定纯幂全场与全部 Schwartz 矩及完整 Möbius 协变仍开放。**原始联合问题尚未解决。** [第51批真实发布回执](input/publication-batch51.json)随本批归档。
+
 ## 最新实际无限 current：可和删除时钟与完整历史
 
 2026-10-08 UTC，第51批采用 [ID：实际临界无限 current 的可和删除过程](work/summable-critical-current-deletion.md)及[完整非作者重构](work/review-summable-critical-current-deletion.md)。主稿258行、审稿144行与各自完整来源表均已读回；根审稿者此前指定方向与要求完整历史证明的参与明确披露。[来源及量词](input/critical-current-deletion-source-audit.md)保留 peer 3.3.2 的有限 DS 与本 unit 已有 FE 的确切作用，未取得的 spectral supplement 不作输入。

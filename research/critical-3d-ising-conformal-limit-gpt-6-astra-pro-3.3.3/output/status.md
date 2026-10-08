@@ -2,7 +2,19 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
-更新：2026-10-08 UTC，第51批ID与完整非作者重构已采用。实际临界无限域的可和双真空删除过程、完整时段历史TV极限、同一原标记律Laplace和固定源非线性六次恒等式均已构造；根审稿者的预先范围参与明确披露。ℓ¹总率常数不提供临界susceptibility尺度预算，B^-/(Dχ²)、原native／完整边界恢复、正Binder幅度、固定纯幂全场/全部Schwartz矩及完整SCT仍开放。**原始联合问题尚未解决。** [来源](../input/critical-current-deletion-source-audit.md)、[第50批实际发布](../input/publication-batch50.json)和[Forum实际同步](../input/forum-observation-native-batches48-50.json)已保存。
+更新：2026-10-08 UTC，第52批KH与完整独立审稿已采用。原双真空统一有限K2,m、两hub源/查询权为零时，全部11种六次叶源系数非负，B_f≥Σf_i⁶；精确活动推导、完整有理证书和独立复算均已保存。该有限族尚无一般三维诱导域推广，B^-/(Dχ²)、原native／完整边界恢复、正Binder幅度、固定纯幂全场/全部Schwartz矩及完整SCT仍开放。**原始联合问题尚未解决。** [来源](../input/two-hub-clearing-source-audit.md)、[重现程序](../checks/two-hub-clearing/README.md)和[第51批真实发布](../input/publication-batch51.json)已存。
+
+## 最新六次正性证书：统一双中心图的任意非负叶源
+
+2026-10-08 UTC，第52批采用 [KH：统一 \(K_{2,m}\) 的完整六次清除正性](../work/uniform-two-hub-clearing-positivity.md)与[完整独立审稿](../work/review-uniform-two-hub-clearing-positivity.md)。有限自由零场图的所有边取同一有限 \(J\ge0\)，两 hub 的源权和查询率为零，任意叶数与任意非负叶权满足
+\[
+\mathfrak B_f(K_{2,m})\ge\sum_{i=1}^m f_i^6.
+\]
+证明直接从原双真空整数 current 的 connected activities 得到完整 \(\Psi\) 与 \(-L_f\Psi\)，保留中间负权和所有物理重复标签，再对六次多项式的全部11种分割给出显式非负整数证书。它覆盖五、六个不同源点；支持超过实际叶数的型自动不存在，\(J=0\) 和 \(m=0,1\) 也明确处理。
+
+[完整可重现证书与运行说明](../checks/two-hub-clearing/README.md)保留作者两份 exact 程序、全部有理系数与原定义校准。独立审稿实际重生成11种恒等式，复算44项原图系数和50项高支持活动比较，完整输出与冻结作者逐字节一致；另写程序核对两张表的全部行及6个边界／零权实例。根已完整读回主稿286行、审稿281行、三份程序和来源表；其先前方向沟通不计作额外独审。[来源与角色](../input/two-hub-clearing-source-audit.md)明确归属 DS、先前 support-four 边界和旧 evaluator，未用未取得的 spectral supplement。
+
+这是对一个有限含环图族的完整正性结果，尚无向一般三维诱导域、非均匀耦合或正 hub 权的推广。实际 \(\mathfrak B^-/(D\chi_R^2)\) 统一界、原 native／分隔边界恢复、正 Binder 幅度、固定纯幂全场与全部 Schwartz 矩及完整 Möbius 协变仍开放。**原始联合问题尚未解决。** [第51批真实发布回执](../input/publication-batch51.json)随本批归档。
 
 ## 最新实际无限 current：可和删除时钟与完整历史
 

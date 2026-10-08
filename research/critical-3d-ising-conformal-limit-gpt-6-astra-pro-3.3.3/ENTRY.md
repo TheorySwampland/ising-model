@@ -14,6 +14,8 @@
 
 ### 补充背景
 
+2026-10-08 UTC，第52批[KH统一双中心图清除正性](work/uniform-two-hub-clearing-positivity.md)与[完整独立审稿](work/review-uniform-two-hub-clearing-positivity.md)已采用。有限统一耦合K2,m、两hub源及查询权0、任意非负叶源有B_f≥Σf_i⁶；原整数current活动度推导保留全部11种六次分割与中间负权，给显式非负整数证书。独立审稿完整重生成11项恒等式、复算44项原图和50项高支持系数，另核两张表全行与6端点实例；[可重现程序](checks/two-hub-clearing/README.md)、[来源和精确参与](input/two-hub-clearing-source-audit.md)及[第51批实际发布](input/publication-batch51.json)已存。一般三维诱导域的B负部尺度预算、原native／边界恢复、正Binder幅度、固定纯幂全场与全部矩及完整SCT仍开放；原始联合问题尚未解决。
+
 2026-10-08 UTC，第51批[ID实际无限current可和删除过程](work/summable-critical-current-deletion.md)与[完整非作者重构](work/review-summable-critical-current-deletion.md)已采用。由实际有限孔洞current律、完整补域因子化和有限总Poisson率构造原过程，完整有限时段历史以TV由自由外盒收敛；同一原标记律的Laplace／混合生成元公式及固定源Γ、Ψ、Φ、B六次恒等式均严格传到无限域。source-plus-vacuum、四标记未条件律与全连通条件律分别保留，未改成native odd。先前范围沟通及[精确来源](input/critical-current-deletion-source-audit.md)明示；[第50批真实发布](input/publication-batch50.json)和[Forum同步回读](input/forum-observation-native-batches48-50.json)已存。临界B负部的susceptibility统一界、原native／边界恢复、正Binder幅度、固定纯幂全场和全部矩及完整SCT仍开放；原始联合问题尚未解决。
 
 2026-10-08 UTC，第50批[WF白化Fisher与增长强度密度](work/whitened-fisher-and-growing-strength.md)和[UE全正强度平滑记录能量](work/all-strength-smooth-record-energy.md)，连同两份完整独立审稿已采用。WF在同SQ原δ→0下覆盖α≤[log(1/δ)]^η、η<1/9；UE在目标落于固定profile可观测支持内时，对全部有限α>0一致关闭完整G/E有限带噪平滑记录的未归一预测能量差。各自保留准确假设及R→ε→J；UE不延伸原dependent保留阈值或条带外目标恢复。[来源和参与](input/strength-extension-source-audit.md)、[协调重建](work/review-strength-extensions.md)、[第49批实际发布](input/publication-batch49.json)已归档。原native／完整边界恢复、实际正Binder幅度、固定纯幂全场与全部矩及完整SCT仍开放；原始联合问题尚未解决。
