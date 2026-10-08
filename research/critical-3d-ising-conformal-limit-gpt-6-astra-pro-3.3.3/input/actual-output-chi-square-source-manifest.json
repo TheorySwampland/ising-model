@@ -1,0 +1,593 @@
+{
+  "unit": "Ising 3.3.3",
+  "batch": 76,
+  "baseline": "a90af0420fb0806ecde26ca486c8c398ee2bb63a",
+  "type": "Actual original-current two-way output chi-square and exact damped excess",
+  "status": "Adopt DX1–22 after one complete independent nonauthor review; subsequent publication receipt records actual commit",
+  "authors": [
+    "root",
+    "retained_profile_continuation"
+  ],
+  "independent_reviewer": "current_six_degree_continuation",
+  "complete_independent_nonauthor_reviews": 1,
+  "author_freeze": "2026-10-08 13:51:16 UTC",
+  "author_complete_readback": "2026-10-08 13:51:40 UTC",
+  "review_freeze": "2026-10-08 14:12:59 UTC",
+  "review_complete_readback": "2026-10-08 14:13:35 UTC",
+  "new_frozen_math": [
+    {
+      "raw": {
+        "key": "root_DX_main",
+        "name": "actual-original-current-output-chi-square.md",
+        "bytes": 31102,
+        "LF": 336,
+        "sha256": "d873421a5dd0dd6ac76d16a59c124bcbe13a70737cdd758e2f2711a81c3c9894",
+        "blob": "62797872b85daa4113080781afb36f990ba83d39"
+      },
+      "canonical": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/actual-original-current-output-chi-square.md",
+        "bytes": 31610,
+        "LF": 338,
+        "sha256": "28b6945081e3a911daf6c058d85fa7b56171e1094c11e2492d0b911f52c1e5a6"
+      },
+      "operation": "Only insert an adoption paragraph at LF3 and blank LF4; removing those two lines exactly recovers the frozen entire raw body. No mathematical or navigation edits.",
+      "banner": "Adopted in Ising 3.3.3, batch 76, with the [complete independent nonauthor review](review-actual-original-current-output-chi-square.md). The frozen 336-LF manuscript is unchanged. Both actual chi-square directions and the damped likelihood excess are uniformly o(t^2) only on the stated same-SQ defect-zero branch and at sufficiently small original bulk strength. The native initial hitting term remains. [Exact sources, roles and postfreeze peer scopes](../input/actual-output-chi-square-source-audit.md)."
+    },
+    {
+      "raw": {
+        "key": "root_DXR_main",
+        "name": "review-actual-original-current-output-chi-square.md",
+        "bytes": 35898,
+        "LF": 405,
+        "sha256": "edf1132a01e3ecf935333476c463d91a06912eb38355f6be5b723f4b770ac93e",
+        "blob": "5ea295e3c9a61596a7ad8987ecab447110e03930"
+      },
+      "canonical": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-actual-original-current-output-chi-square.md",
+        "bytes": 36392,
+        "LF": 407,
+        "sha256": "5e6562d893b9edba8563b6f8ff2e821d276367a9e556f322a59ea0bd87501195"
+      },
+      "operation": "Only insert an adoption paragraph at LF3 and blank LF4; removing those two lines exactly recovers the frozen entire raw body. No mathematical or navigation edits.",
+      "banner": "Adopted in Ising 3.3.3, batch 76, as the one complete independent nonauthor review of [DX1–DX22](actual-original-current-output-chi-square.md). The frozen 405-LF report is unchanged. Root and retained_profile_continuation are authors; the reviewer's earlier DO/SHF reviews and ID/IHR/CT authorship are separately retained. [Exact frozen texts and adoption](../input/actual-output-chi-square-intake/frozen-manuscripts.json); [source scope](../input/actual-output-chi-square-source-audit.md)."
+    }
+  ],
+  "accepted": [
+    "Both directions of actual chi-square, original pair-source-plus-vacuum Q and complete countable output, uniformly after division by t^2 for common sufficiently small original bulk t",
+    "Same-SQ delta_R->0 assumption gives epsilon_R=C_beta(delta_R^(1/4)+e_R)->0; no existence or exclusion of that branch proved",
+    "Exact EH damped likelihood excess from true full output and source/record limits",
+    "Independent native geometry upper bound 2delta-delta^2+t^2epsilon with retained initial term"
+  ],
+  "proof_interfaces": [
+    "DO genuine-domain matched L2 and inverse order four",
+    "Complete degree-four Mehler/HC L4 tail",
+    "Noncommuting Gaussian reference segment and sixth/eighth moments with difference-only trace cost",
+    "Original-law GE exponential tail retaining its vanishing small mean",
+    "ID actual finite-hole states and countable marked-record TV",
+    "True finite-observer majorant, two joint L2 likelihood martingales and exact weighted-square passage",
+    "EH/NW/NG original independent native geometry and hard/query projection limits"
+  ],
+  "root_read_scope": {
+    "author": {
+      "at_utc": "2026-10-08 13:57:07 UTC",
+      "role": "Root coauthor, no independent review vote",
+      "main": "All336 LF freshly read in1–121,122–247,248–336 with allDX1–22 and source/role/limit sections",
+      "ledger": "All770 LF fields read; one truncated ID-source entry reread completely here; all17 direct+7context+3lateintake identities and scopes read",
+      "protocol": "All61 LF read including exact embedded helper as text only; never executed",
+      "freeze": "All341 LF read in this call",
+      "sources": "GE241/GER174 and HC40 freshly full-read, DO489/DOR275 prior full-root reads plus exact published bindings retained. Other detailed source scopes are separate; no recursive whole-ancestor audit is asserted.",
+      "review_status": "current_six_degree_continuation reviewing exact frozen336 author afterfreeze"
+    },
+    "independent_review": {
+      "root_role": "Mathematical coauthor of DX; full postfreeze adoption reading, not an independent vote.",
+      "root_complete_main_LF": [
+        1,
+        405
+      ],
+      "root_all_ledger_fields_LF": [
+        1,
+        471
+      ],
+      "root_complete_embedded_intake_LF": [
+        1,
+        91
+      ],
+      "root_all_protocol_fields_LF": [
+        1,
+        147
+      ],
+      "root_all_freeze_fields_LF": [
+        1,
+        305
+      ],
+      "completed_utc": "2026-10-08 14:15:45 UTC",
+      "all_four_identity_retrieval_exact": true,
+      "reviewer_helper_read_but_not_executed": true,
+      "mathematical_program_runs": 0
+    },
+    "GE": {
+      "main": "Full241LF freshly read by root in1–131,132–241; proof GE7–15 reconstructed",
+      "review": "All174LF freshly read,1–90 and91–174 including canonical binding supplement and archival-prefix limits",
+      "root_role": "DX coauthor source verification, not another independent GE review",
+      "identity": [
+        {
+          "label": "GE",
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/static-exponential-covariance-deletion-tails.md",
+          "blob": "b46d023fd437fdfb7aa6296ef3307d62131252c1",
+          "ref": "e877865c274d51c123ef5ff2a9bb1dfca9c6c24b",
+          "key": "root_peer_after74_GE",
+          "bytes": 21545,
+          "LF": 241,
+          "sha256": "2fe9e24b93d681657cb3edd9ac7948951f224e97cd9e1817dfefb68430089f95"
+        },
+        {
+          "label": "GER",
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-static-exponential-covariance-deletion-tails.md",
+          "blob": "d2fef7cee9b4be6624a485d0e4cd175a651ff733",
+          "ref": "e877865c274d51c123ef5ff2a9bb1dfca9c6c24b",
+          "key": "root_peer_after74_GER",
+          "bytes": 29384,
+          "LF": 174,
+          "sha256": "3fe8b852d28490c8b028721f14ba993dd52b880bea34c4b822335ebb2b976c5d"
+        }
+      ],
+      "reading_began_at_utc": "2026-10-08 13:48 UTC",
+      "completed_at_utc": "2026-10-08 13:52:16 UTC",
+      "canonical_scope": "Full canonical GE241/GER174 exact read; original raw author46c0 and reviewece724 not independently recovered/reconstructed here. Supplemental primary predecessor claims retained as reviewer scope, not root ancestry audit."
+    },
+    "EDDC": {
+      "at_utc": "2026-10-08 14:05:46 UTC",
+      "main": "All86 LF freshly read, including initial source identity and final historical GE-unread state; earlier truncated combination reread fully here",
+      "ledger": "All105 LF fields read",
+      "freeze": "All82 LF fields read",
+      "role": "Bounded source intake, not new theorem or independent review vote",
+      "peer_source_semantics": "Retained agent's four-source full839LF reading not transferred to root; raw source identity verification separate",
+      "historical_boundary": "Original intake froze before GE read; later GE241/GER174 now newly full-read by root, recorded separately without rewriting ED/DC intake."
+    },
+    "GNDE": {
+      "at_utc": "2026-10-08 13:57:07 UTC",
+      "main": "All120LF read in prior output",
+      "ledger": "All143LF fields read",
+      "freeze": "All72LF fields read",
+      "source_body_scope": "NI's four-original1441LF fresh direct reading remains NI scope; root has not freshly read those four here.",
+      "role": "Bounded source intake, no new theorem or independent review vote"
+    },
+    "PNTO": {
+      "root_full_intake_main_LF": [
+        1,
+        108
+      ],
+      "root_all_ledger_fields_LF": [
+        1,
+        180
+      ],
+      "root_all_freeze_fields_LF": [
+        1,
+        77
+      ],
+      "completed_utc": "2026-10-08 14:14:45 UTC",
+      "scope": "Exact intake main and metadata complete. Root has not freshly fully read PN/PNR/TO/TOR canonical bodies; their own author-side and nonauthor-side fresh reads are provenance."
+    },
+    "postfreeze_current_receipt": {
+      "key": "root_PNTO_current_receipt",
+      "name": "postfreeze-peer65-intake-receipt.json",
+      "bytes": 5196,
+      "LF": 91,
+      "sha256": "dc4adb9f17e53bf7761ebf88cbd2ddcf66ba02757dc8f80c084e4e5b76a04512",
+      "blob": "c4075e70e690ef55bfe7dd4ddf78fff0733b214c",
+      "retrieval": "Exact embedded UTF-8 string in the immutable complete reviewer source ledger; computed identity, no independent remote-blob readback claimed.",
+      "complete_embedded_91_LF_read": true,
+      "separate_blob_full_readback_claim": false
+    },
+    "root_role": "Mathematical coauthor and adoption reader, not an independent review vote.",
+    "complete_independent_nonauthor_reviews": 1,
+    "accepted_utc": "2026-10-08 14:17:32 UTC"
+  },
+  "root_cross_binding": {
+    "reviewer_final25_input_bindings": [
+      {
+        "type": "author",
+        "label": "main",
+        "blob": "62797872b85daa4113080781afb36f990ba83d39",
+        "exact": true
+      },
+      {
+        "type": "author",
+        "label": "ledger",
+        "blob": "fe7a9a8ee488b836237a3cb60aeeb755bc761cc4",
+        "exact": true
+      },
+      {
+        "type": "author",
+        "label": "protocol",
+        "blob": "2286f4e8fd337963d86c5f3ad993ac0715caf284",
+        "exact": true
+      },
+      {
+        "type": "author",
+        "label": "freeze",
+        "blob": "3482c0fdf80e40419babe17710eef0f0904523dc",
+        "exact": true
+      },
+      {
+        "type": "source",
+        "label": "DO72",
+        "blob": "e34cc6701e6e18b55219bf075871a0b50cd7ff16",
+        "exact": true
+      },
+      {
+        "type": "source",
+        "label": "DOR72",
+        "blob": "3d46bcf427e6bd168b8c1707a2580d40ac551551",
+        "exact": true
+      },
+      {
+        "type": "source",
+        "label": "DO-frozen-raw",
+        "blob": "350c05e2e7992b55309039eebf542ad85f05e141",
+        "exact": true
+      },
+      {
+        "type": "source",
+        "label": "DOR-frozen-raw",
+        "blob": "1a747268b1b55c4fd9721744a401142d80696947",
+        "exact": true
+      },
+      {
+        "type": "source",
+        "label": "HC",
+        "blob": "43a66640335142f6c5402a60740084592d9228d1",
+        "exact": true
+      },
+      {
+        "type": "source",
+        "label": "GE",
+        "blob": "b46d023fd437fdfb7aa6296ef3307d62131252c1",
+        "exact": true
+      },
+      {
+        "type": "source",
+        "label": "GER",
+        "blob": "d2fef7cee9b4be6624a485d0e4cd175a651ff733",
+        "exact": true
+      },
+      {
+        "type": "source",
+        "label": "ID",
+        "blob": "51b5f5bd5bd6abdff94a53ffdcde40e1b77c54e3",
+        "exact": true
+      },
+      {
+        "type": "source",
+        "label": "IDR",
+        "blob": "154320098c54344ce949308baef3799e9e567b7e",
+        "exact": true
+      },
+      {
+        "type": "source",
+        "label": "EH",
+        "blob": "fcadb26f846610e5e80834f49844d4d065aa0119",
+        "exact": true
+      },
+      {
+        "type": "source",
+        "label": "EHR",
+        "blob": "c6df040f3a58d7294509687a75ea98750ce2f2e0",
+        "exact": true
+      },
+      {
+        "type": "source",
+        "label": "NW",
+        "blob": "97a40fe3eafd90e7bdf95ca4692b9f19eacfc132",
+        "exact": true
+      },
+      {
+        "type": "source",
+        "label": "NWR",
+        "blob": "ae47ff5ea0ce2ed752f1e1f478031f26c3db62ed",
+        "exact": true
+      },
+      {
+        "type": "source",
+        "label": "NG68",
+        "blob": "3af7682bb5743fd28d1fd328e00a091e6fff5d43",
+        "exact": true
+      },
+      {
+        "type": "source",
+        "label": "NGR68",
+        "blob": "97b0af8d0bb43ff90320b838bc0671d1e9a7eec2",
+        "exact": true
+      },
+      {
+        "type": "source",
+        "label": "QT",
+        "blob": "edeec517af62002f83b4e71ca8fd41cb6abe7e49",
+        "exact": true
+      },
+      {
+        "type": "source",
+        "label": "QTR",
+        "blob": "32c17b3fdb83243626c72199f1e124f67a4e4678",
+        "exact": true
+      },
+      {
+        "type": "postfreeze-overlap",
+        "label": "NE",
+        "blob": "73d129b809a0f8437717aa18c54b08869a47a7c8",
+        "exact": true
+      },
+      {
+        "type": "postfreeze-overlap",
+        "label": "NER",
+        "blob": "a0903adada3b192b63840979c8a463c6f100e6c1",
+        "exact": true
+      },
+      {
+        "type": "postfreeze-overlap",
+        "label": "TC",
+        "blob": "74b5214e97726a03648b9afa47e15d59f4473662",
+        "exact": true
+      },
+      {
+        "type": "postfreeze-overlap",
+        "label": "TCR",
+        "blob": "2931ac3a5bc8ffc5c77cf2c7686ae4b13d779da7",
+        "exact": true
+      }
+    ],
+    "root_author27_source_bindings": [
+      {
+        "label": "DO72",
+        "blob": "e34cc6701e6e18b55219bf075871a0b50cd7ff16",
+        "key": "root_DX_source_0",
+        "exact": true
+      },
+      {
+        "label": "DOR72",
+        "blob": "3d46bcf427e6bd168b8c1707a2580d40ac551551",
+        "key": "root_DX_source_1",
+        "exact": true
+      },
+      {
+        "label": "DO-frozen-raw",
+        "blob": "350c05e2e7992b55309039eebf542ad85f05e141",
+        "key": "root_DX_source_2",
+        "exact": true
+      },
+      {
+        "label": "DOR-frozen-raw",
+        "blob": "1a747268b1b55c4fd9721744a401142d80696947",
+        "key": "root_DX_source_3",
+        "exact": true
+      },
+      {
+        "label": "HC",
+        "blob": "43a66640335142f6c5402a60740084592d9228d1",
+        "key": "root_DX_source_4",
+        "exact": true
+      },
+      {
+        "label": "GE",
+        "blob": "b46d023fd437fdfb7aa6296ef3307d62131252c1",
+        "key": "root_DX_source_5",
+        "exact": true
+      },
+      {
+        "label": "GER",
+        "blob": "d2fef7cee9b4be6624a485d0e4cd175a651ff733",
+        "key": "root_DX_source_6",
+        "exact": true
+      },
+      {
+        "label": "ID",
+        "blob": "51b5f5bd5bd6abdff94a53ffdcde40e1b77c54e3",
+        "key": "root_DX_source_7",
+        "exact": true
+      },
+      {
+        "label": "IDR",
+        "blob": "154320098c54344ce949308baef3799e9e567b7e",
+        "key": "root_DX_source_8",
+        "exact": true
+      },
+      {
+        "label": "EH",
+        "blob": "fcadb26f846610e5e80834f49844d4d065aa0119",
+        "key": "root_DX_source_9",
+        "exact": true
+      },
+      {
+        "label": "EHR",
+        "blob": "c6df040f3a58d7294509687a75ea98750ce2f2e0",
+        "key": "root_DX_source_10",
+        "exact": true
+      },
+      {
+        "label": "NW",
+        "blob": "97a40fe3eafd90e7bdf95ca4692b9f19eacfc132",
+        "key": "root_DX_source_11",
+        "exact": true
+      },
+      {
+        "label": "NWR",
+        "blob": "ae47ff5ea0ce2ed752f1e1f478031f26c3db62ed",
+        "key": "root_DX_source_12",
+        "exact": true
+      },
+      {
+        "label": "NG68",
+        "blob": "3af7682bb5743fd28d1fd328e00a091e6fff5d43",
+        "key": "root_DX_source_13",
+        "exact": true
+      },
+      {
+        "label": "NGR68",
+        "blob": "97b0af8d0bb43ff90320b838bc0671d1e9a7eec2",
+        "key": "root_DX_source_14",
+        "exact": true
+      },
+      {
+        "label": "QT",
+        "blob": "edeec517af62002f83b4e71ca8fd41cb6abe7e49",
+        "key": "root_DX_source_15",
+        "exact": true
+      },
+      {
+        "label": "QTR",
+        "blob": "32c17b3fdb83243626c72199f1e124f67a4e4678",
+        "key": "root_DX_source_16",
+        "exact": true
+      },
+      {
+        "label": "ED",
+        "blob": "7c643681a59e23402ec7e63d1f915867ab496899",
+        "key": "root_DX_source_17",
+        "exact": true
+      },
+      {
+        "label": "EDR",
+        "blob": "22497f824dd75fe07b9cfc9b7da4756f619332be",
+        "key": "root_DX_source_18",
+        "exact": true
+      },
+      {
+        "label": "DC",
+        "blob": "8bc69787bcfdbeb7120153bf508a049ca1c1fbda",
+        "key": "root_DX_source_19",
+        "exact": true
+      },
+      {
+        "label": "DCR",
+        "blob": "cc922ddb95a2414db6d7052789fac51ed84a44a0",
+        "key": "root_DX_source_20",
+        "exact": true
+      },
+      {
+        "label": "QD",
+        "blob": "4c8378ac3dff2dea66f00f492d129ed5a911956e",
+        "key": "root_DX_source_21",
+        "exact": true
+      },
+      {
+        "label": "QDR",
+        "blob": "7b937ea5b8200d5adbf7402aa323f95d25b157e8",
+        "key": "root_DX_source_22",
+        "exact": true
+      },
+      {
+        "label": "SHF-author-v1",
+        "blob": "dadd060e01836d17562e7033f2c3703b092e2c98",
+        "key": "root_DX_source_23",
+        "exact": true
+      },
+      {
+        "label": "NI-335-intake",
+        "blob": "b9713c04c1c21807dc3295a71cf6e1e4f8d73d97",
+        "key": "root_DX_source_24",
+        "exact": true
+      },
+      {
+        "label": "NI-335-ledger",
+        "blob": "296fccda2410b8e2031256d48f491500c1ea6a2f",
+        "key": "root_DX_source_25",
+        "exact": true
+      },
+      {
+        "label": "NI-335-freeze",
+        "blob": "0c91e44045de6b32343759a0b7bbd01cabf63d1e",
+        "key": "root_DX_source_26",
+        "exact": true
+      }
+    ],
+    "postfreeze_peer4_actual_refs": [
+      {
+        "label": "PN",
+        "ref": "a90af0420fb0806ecde26ca486c8c398ee2bb63a",
+        "blob": "73d129b809a0f8437717aa18c54b08869a47a7c8",
+        "exact": true
+      },
+      {
+        "label": "PNR",
+        "ref": "a90af0420fb0806ecde26ca486c8c398ee2bb63a",
+        "blob": "a0903adada3b192b63840979c8a463c6f100e6c1",
+        "exact": true
+      },
+      {
+        "label": "TO",
+        "ref": "a90af0420fb0806ecde26ca486c8c398ee2bb63a",
+        "blob": "74b5214e97726a03648b9afa47e15d59f4473662",
+        "exact": true
+      },
+      {
+        "label": "TOR",
+        "ref": "a90af0420fb0806ecde26ca486c8c398ee2bb63a",
+        "blob": "2931ac3a5bc8ffc5c77cf2c7686ae4b13d779da7",
+        "exact": true
+      }
+    ],
+    "reviewer_embedded_receipt_exact": {
+      "bytes": 5196,
+      "LF": 91,
+      "sha256": "dc4adb9f17e53bf7761ebf88cbd2ddcf66ba02757dc8f80c084e4e5b76a04512"
+    }
+  },
+  "root_exact_string_counts": {
+    "author_objects": 4,
+    "review_objects": 4,
+    "author_direct_sources": 17,
+    "author_context_sources": 7,
+    "author_late_GNDE_intake": 3,
+    "postfreeze_PNTO_sources": 4,
+    "separate_EDDC_intake": 3,
+    "separate_PNTO_author_intake": 3,
+    "postfreeze_current_embedded_receipt": 1,
+    "total_exact_strings": 46,
+    "total_remote_full_objects": 45,
+    "archive_frozen_main_bodies": 2,
+    "archive_metadata_or_intake_records": 16
+  },
+  "postfreeze_peer_scope": {
+    "PNTO": "Two separate complete698LF readings after DX author freeze; bounded overlap/context not premise or extra review vote",
+    "EDDC": "Earlier exact86LF intake and105/82metadata preserved, laterGE fullreading separate",
+    "GNDE": "Exact120LF intake143/72metadata preserved; no root fresh full four-source GN/DE claim",
+    "embedded_receipt": "Computed exact91LF content identity, embedded in immutable reviewer ledger; never separately created by reviewer, no independent remote existence/readback claimed"
+  },
+  "mathematical_body_changes": 0,
+  "canonical_banner_insertions": 2,
+  "canonical_navigation_changes": 0,
+  "previous_publication_receipt": "input/publication-batch75.json",
+  "primary_scope": "No new external primary-paper theorem/retrieval. Full self-contained HC40 and actual stated source proofs/scopes retained.",
+  "new_document_identities": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/actual-original-current-output-chi-square.md",
+      "bytes": 31610,
+      "LF": 338,
+      "sha256": "28b6945081e3a911daf6c058d85fa7b56171e1094c11e2492d0b911f52c1e5a6"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-actual-original-current-output-chi-square.md",
+      "bytes": 36392,
+      "LF": 407,
+      "sha256": "5e6562d893b9edba8563b6f8ff2e821d276367a9e556f322a59ea0bd87501195"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-output-chi-square-intake/surrounding-source-intake.md",
+      "bytes": 10051,
+      "LF": 85,
+      "sha256": "d50db52f329e5e759f44fd2f7a291215a89bb3f653e56a49a75e9b64d36921a1"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-output-chi-square-source-audit.md",
+      "bytes": 11431,
+      "LF": 108,
+      "sha256": "f7f2b8df454f89286efca4d7e80cd81c644a4e78fb65defc02bdb7a9be444caf"
+    }
+  ],
+  "expected_publication_files": 11,
+  "outside_unit_targets": 0,
+  "removed_targets": 0,
+  "numerical_mathematical_runs": 0,
+  "forum_messages_in_this_batch": 0,
+  "original_goal": "Open: positive native/Binder floor, natural-plane response/recovery, fixed pure-power all-real-mesh full Schwartz mixed-moment non-Gaussian OS and full conformal scaling limit."
+}

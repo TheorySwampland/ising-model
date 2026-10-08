@@ -8,6 +8,40 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 最新似然推进：原始随机流下的实际双向二阶矩
+
+第76批采用 [DX1–DX22](work/actual-original-current-output-chi-square.md)及[完整独立非作者审稿](work/review-actual-original-current-output-chi-square.md)。保持原 critical free 模型、原 SQ、全 Gaussian 源及 \(q_i=w_i/\lambda_R,V_R,\delta_R\)。在原顺序物理端点加独立 vacuum current 的完整 marked component 法则 \(\mathcal Q_R\) 下，比较原模型实际 Gaussian 输出与真正 free complement 的输出；被删点信号为零，仍有独立噪声。对包含完整 \(C\) 和全部可数输出的真实联合律，
+\[
+ \sup_{0<t\le t_*}t^{-2}
+ \max\{\chi^2(\mathsf P_1\Vert\mathsf P_0),
+              \chi^2(\mathsf P_0\Vert\mathsf P_1)\}
+ \le\varepsilon_R=C_\beta(\delta_R^{1/4}+e_R).
+\]
+\(t_*>0\) 在尺度前固定；**只有在已定同 SQ 的原 \(\delta_R\to0\) 分支上**，DO 的 \(e_R\) 及 \(\varepsilon_R\) 才趋零。这个分支仍是待排除假设，没有被构造或证明不存在。
+
+新增关键是完整 matched 密度的 \(L^4\) 与逆四阶矩，结合3.3.2 GE的原始法则指数尾，支付真实分母中的有限差别代价
+\[
+ C_\beta\{t^2\Gamma e^{C_Gt^2\Gamma}
+       +t^4e_R(1+e^{C_Gt^2\Gamma})\}.
+\]
+不同域的协方差不需交换，删除差也不假定半正定。固定 \(R\) 的完整分量 TV、共同有限窗积分支配、正反两个实际 \(L^2\) likelihood martingale 和 source/query 投影完成后，再取尺度极限。
+
+原 EH 的 damped excess 由精确等式得到
+\[
+ 0\le\mathcal E_R(t)
+ =\operatorname{MMSE}_{G,R}(X_w)/V_R
+    -E_{\mathcal Q_R}e^{-tq(C)}
+ \le t^2\varepsilon_R.
+\]
+另行独立抽样的原 one-current odd native record 因而满足
+\[
+ J_{\mathrm{nat},G,R}(t)/V_R
+ \le2\delta_R-\delta_R^2+t^2\varepsilon_R.
+\]
+原初始 hitting 项仍在；不能把整个 native 上界除以 \(t^2\) 后忽略它。此处直接支付实际似然误差，没有证明 EH 的充分 field-covariance 积分或正 native 下界。
+
+[来源及角色](input/actual-output-chi-square-source-audit.md)、[冻结原文](input/actual-output-chi-square-intake/frozen-manuscripts.json)、[周边成果与后冻结PN/TO比较](input/actual-output-chi-square-intake/surrounding-source-intake.md)、[第75批实发核验](input/publication-batch75.json)。同一原 bulk 小强度范围不含自然 plane 的阶 \(R\) 倍率。原 native 正事件／增益、mean screen、固定纯幂全网格非高斯共形联合目标仍开放。
+
 ## 最新预测推进：小强度统一与任意子记录
 
 第75批采用 [SHF1–SHF25](work/strength-homogeneous-fisher-and-subset-prediction.md)与[完整独立非作者审稿](work/review-strength-homogeneous-fisher-and-subset-prediction.md)。始终保留原 bulk \(q_i=w_i/\lambda_R\)、原 \(V_R,\delta_R\)，固定 \(0<\beta\le\alpha_0\le1/64\)。在任意 genuine 零场 free 域 \(H\)、任意可数记录 \(I\)、确定倍率 \(0\le d_i\le t\le\beta/4\) 下，真实记录为 \(Y_i=\sqrt{d_iq_i}\zeta_i^H+N_i\)。对 \(\sum b_i^2/q_i<\infty\) 的目标，
