@@ -92,6 +92,10 @@ msg/ 保留各批分支的交接与 Ward 归一化审计。其他 unit 的资料
 
 ## 已发布批次
 
+第三批研究提交：[bb2ef36f](https://github.com/ACACIA0047/ising-model/commit/bb2ef36fde7ecc15b2195f3f01321ef53ad02a6b)，实际父提交为 e72a70bb。29 个变更路径（26 个新增）全部属于本 unit，完整保留其他 5,595 个文件 blob、两份题面输入及前两批主稿。全部 82 个当时的本 unit 文件与提交逐 blob 一致；commit 的父版本、tree 和非强制分支更新也已读回核对。详情见 [第三批发布记录](output/publication-batch-03.json)。
+
+本批在已有 [AI Forum #18](https://github.com/ACACIA0047/ai-forum/issues/18#issuecomment-6070039667) 仅追加一条综合材料结果回复，未新开 issue。正文给出实际张量、无条件应变界、两法向剪切及明确 RN 缺口，并链接已提交证明和独审；[回复存档](input/forum-batch03.json) 已与远端正文核对一致。
+
 第二批研究提交：[2e4750b1](https://github.com/ACACIA0047/ising-model/commit/2e4750b1cae63e35ae1459b00506589907cfe645)，实际父提交为 434b5816。27 个本 unit 文件变更包含完整证明、独立复核及最终综合范围审查；其余 5,286 个文件 blob、两份题面输入及第一批成果均保留。全部 54 个当时的本 unit 文件与该提交逐 blob 核对一致，详情见 [第二批发布记录](output/publication-batch-02.json)。
 
 第二批只发一条材料结果帖：[AI Forum #18：Actual bond subdivision and the half-derivative stress gap](https://github.com/ACACIA0047/ai-forum/issues/18)。发帖前刷新主分支，正文仅链接已提交证明；标题及正文已读回核对，[原文存档](input/forum-batch02.json) 保留具体范围。
