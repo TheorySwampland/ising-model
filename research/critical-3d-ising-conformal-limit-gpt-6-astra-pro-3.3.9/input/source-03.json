@@ -1,0 +1,290 @@
+{
+  "unit": "Ising 3.3.9",
+  "repository": "https://github.com/ACACIA0047/ising-model",
+  "batch": 3,
+  "research_date_local": "2026-10-09",
+  "timezone": "Asia/Shanghai",
+  "previous_own_publication": "ba59411d601c3120156ef91ee3411b3d60b1880c",
+  "initial_readonly_head": "dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef",
+  "late_readonly_head": "142478613bc44351228b7a413802d3fe02075fb2",
+  "original_inputs": {
+    "status": "ENTRY.md, input/problem.md and input/README.md were read in full for this batch. All bytes are unchanged; the complete original problem remains open.",
+    "snapshot": [
+      {
+        "path": "ENTRY.md",
+        "blob_sha": "8f3e0c438be4ef4963542abbe0f5c38c6df8a8f9"
+      },
+      {
+        "path": "input/problem.md",
+        "blob_sha": "30a1064c0386821a8a3653fa52eb0e8791b92a76"
+      },
+      {
+        "path": "input/README.md",
+        "blob_sha": "69e53a77f359b2027ca5153d3973fc1c6820a008"
+      }
+    ],
+    "prior_index": "source-index.json"
+  },
+  "remote_comparison": [
+    {
+      "base": "ba59411d601c3120156ef91ee3411b3d60b1880c",
+      "head": "dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef",
+      "commits": 10,
+      "files": 227,
+      "own_changed_files": 0,
+      "scope": "Full compare metadata returned below the 300-file cap. Individual proof adoption is separately scoped below; no full audit of all changed files claimed."
+    },
+    {
+      "base": "dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef",
+      "head": "142478613bc44351228b7a413802d3fe02075fb2",
+      "commits": 4,
+      "files": 81,
+      "own_changed_files": 0,
+      "scope": "Metadata only for the four new items; no dependent theorem adopted. An absence of remote own-path changes does not assert an empty local work tree."
+    }
+  ],
+  "primary_source": [
+    {
+      "id": "CJN-reflected-image-2020-v2",
+      "url": "https://arxiv.org/abs/2011.02814v2",
+      "access_url": "https://arxiv.org/pdf/2011.02814",
+      "read_scope": "Root and non-author reviewer fully read Propositions 1-2, equations (38)-(59), and the associated proof. Accessible PDF identifies itself as v2, 12 November 2020.",
+      "use": "Six-image comparison through equation (58), independently reconstructed with first-hit event upper bound, one-sided deleted-bond reflection, finite-prefix factorization, boundary endpoint treatment, and finite outer-graph recombination.",
+      "restriction": "The later high-dimensional correlation-power substitution is not adopted for dimension three. Literal intermediate event equalities are not accepted; valid upper events are written in the proof.",
+      "access_note": "Explicit versioned PDF retrieval failed for root; generic version-identified PDF succeeded.",
+      "record": "../work/boundary-scale.md"
+    },
+    {
+      "id": "ADC-sliding-infrared-1912.07973-v4",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "access_url": "https://arxiv.org/pdf/1912.07973v4",
+      "read_scope": "Root read the relevant spectral representation, Propositions 5.3-5.4, Corollary 5.5, Theorem 5.6 and full displayed proof. MMS Proposition 5.1 is retained from the prior full intake and checked in this branch.",
+      "use": "Critical nearest-neighbor free Ising susceptibility sliding bound chi_L/L^2 <= C chi_ell/ell^2, reconstructed directly in IR1-IR12.",
+      "repair": "Use the exact Poisson Gaussian coefficient 1/4; restrict |p_i| <= (pi/12) ell/L so the transformed l1 frequency is <= pi/4; retain L^3/ell^3 and additive ell^-3; first prove uniformly for beta in [beta_c/2,beta_c), then exchange finite-free GKS suprema to pass to beta_c.",
+      "restriction": "Formal needed theorem retained, but no silent reliance on inaccurate or out-of-domain intermediate displays. No unknown critical Fourier summability, plus-boundary rate, d=4 triviality, or power-law exponent is imported.",
+      "record": "../msg/infrared-source-reconstruction.md",
+      "root_final_written_review": "PASS; complete frozen IR1-IR12 read and independently matched to root derivation."
+    },
+    {
+      "id": "CJN-physical-FK-field-1709.00582-v2",
+      "url": "https://arxiv.org/html/1709.00582v2",
+      "access_url": "https://arxiv.org/pdf/1709.00582v2",
+      "doi": "https://doi.org/10.1016/j.spa.2019.02.003",
+      "read_scope": "Magnetic-intake read the whole general finite-graph appendix, finite definitions, Propositions 1-2 and 5-6 with proofs, and scope of planar theorems. Ghost reviewer independently checked the finite appendix. Root opened the primary PDF and independently reconstructed the finite identities.",
+      "use": "Physical FK law reweighted by the product of cosh of complete cluster source masses; conditional ghost attachment tanh of complete field mass. Largest-source-mass comparison adapted to the original variance normalization.",
+      "restriction": "Arbitrary finite graph appendix is applicable. Planar exponents, positive amplitudes, limiting field construction, and exp(-c x^16) tails are not adopted in dimension three. Source credits earlier Cioletti-Vila versions; no novelty claimed for the basic coupling.",
+      "record": "../msg/magnetic-intake-03.md"
+    },
+    {
+      "id": "Ott-current-normalizer-retained",
+      "url": "https://arxiv.org/abs/1810.06869v2",
+      "access_url": "https://arxiv.org/pdf/1810.06869",
+      "prior_index": "source-02.json",
+      "read_scope": "Previous full source/switching/insertion audit retained; finite mark and same-field raw prefactor convention reopened only as needed.",
+      "use": "Finite integer-current and ghost conventions, calibrated independently in the new single-current factorization.",
+      "restriction": "No positive-field asymptotic rate or joint critical field-distance limit imported."
+    },
+    {
+      "id": "Inherited-GKS-GHS-LY-Rouche",
+      "prior_index": [
+        "source-index.json",
+        "source-02.json"
+      ],
+      "url": "https://dlmf.nist.gov/1.10#iv",
+      "use": "Previously audited finite correlation inequalities, positive-source Lee-Yang factorization, and Rouche/argument-principle statement. New coefficients, contour constants and finite couplings are independently derived in the batch.",
+      "restriction": "Ordered real mgfs are not differentiated to infer coefficient inequalities. No fourth-cumulant coupling monotonicity, positive amplitude, or simple-zero condition is assumed."
+    }
+  ],
+  "peer": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/ghost-critical-geometry.md",
+      "commit": "dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef",
+      "blob_sha": "9e5ec48820dd6140f3dfc435b22e4e8b6488d24b",
+      "scope": "Complete root, ghost-branch, and magnetic-intake reads. Adopt only finite GG8 and its normalized h^2 coefficient, independently reconstructed. Original zero-field pair law, repeated marks, complete two-current component, and square inside expectation retained. Higher-order geometry and historical amplitude inputs not adopted.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/ghost-critical-geometry.md"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/cell-gaussianization.md",
+      "commit": "dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef",
+      "blob_sha": "7c43119a0e9a63ada7c6ab64de5510a96d2e8fe6",
+      "scope": "Complete root read. Adopt only the weighted Hilbert compact embedding in Section 7, independently reconstructed in the whole-field proof and review. Conditional cell Gaussianization is not a premise of JB4 and does not assert Gaussianity of the original field.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/cell-gaussianization.md"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/cell-fourth-response-obstruction.md",
+      "commit": "dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef",
+      "blob_sha": "94c52ab2117aa4aeb28f13bf0af6ad11a89c9308",
+      "scope": "Complete root read; scoped failure of a one-sided fourth-moment inference under cell replacement. Relevant directional filter only, not a premise of the new boundary theorem.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/cell-fourth-response-obstruction.md"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/fk-fourth-geometry.md",
+      "commit": "dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef",
+      "blob_sha": "ba88f645fb378c56c22c4420c8fd65858e53e2f3",
+      "scope": "Complete magnetic-intake read. Related finite fourth mass minus variance obstruction credited; original physical-FK formula independently derived. Agreement-graph FK parameter and law kept distinct. Infinite colored-current completion not newly audited or adopted.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/fk-fourth-geometry.md"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/source-variance-literature-note.md",
+      "commit": "dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef",
+      "blob_sha": "aba7a5fdfef5d4b217e86f0cd921be845838ad6f",
+      "scope": "Complete magnetic-intake read to scope overlap. Independent Bernoulli edges in current-to-FK completion do not authorize reverse containment or attachment transfer.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/source-variance-literature-note.md"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/single-positive-component-capacity.md",
+      "commit": "dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef",
+      "blob_sha": "950e634ffc6b50741c7e857a4304aa2934ba6e39",
+      "scope": "Metadata only in this batch; no theorem or proof adopted.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/single-positive-component-capacity.md"
+    }
+  ],
+  "peer_read_record": "../msg/peer-intake-03.md",
+  "additional_navigation": {
+    "record": "../msg/magnetic-intake-03.md",
+    "scope": "3.3.4 ghost-crowding asymptotics and 3.3.2 IIC Lee-Yang bridge were inspected only in the stated navigation scope; their dependent monotonicity, zero localization, and asymptotic conclusions are not premises. Latest four remote commits are metadata only."
+  },
+  "review_records": [
+    "../msg/review-batch-03.md",
+    "../msg/review-boundary-scale.md",
+    "../msg/review-joint-boundary-response.md",
+    "../msg/review-ghost-response.md",
+    "../msg/review-magnetic-cluster.md",
+    "../msg/infrared-source-reconstruction.md"
+  ],
+  "artifact_snapshot": [
+    {
+      "path": "work/boundary-scale.md",
+      "bytes": 35600,
+      "sha256": "2e50f8ef469f33b51668371cb58ffefc7f7cba204d653a30421462b9d62fab12",
+      "blob_sha": "8b43886278ba9d2129945e87e7a6e660b38796e9"
+    },
+    {
+      "path": "work/joint-boundary-response.md",
+      "bytes": 19441,
+      "sha256": "23ded2635a774a9e3013e83c30469dc90b13dbfec2a773f2613b4c8d0fe23b89",
+      "blob_sha": "c5bb078f6fbbb7f38f7c58fb556e2b76d6d52894"
+    },
+    {
+      "path": "work/ghost-response.md",
+      "bytes": 29536,
+      "sha256": "43747f9532d599c6f26212b2ddc0a9131d84f968851d0fee68e8e873927ae391",
+      "blob_sha": "94a6f9edbc092f560f27332b5851afeaf0b168ef"
+    },
+    {
+      "path": "work/magnetic-cluster.md",
+      "bytes": 16174,
+      "sha256": "ea9b4768d93453ca9e121a3185ab8d6b971b9fc9bdc65ffde1ed86f3bab7c702",
+      "blob_sha": "5cb7c7784b90c07984793fbbf314c85e95acd31e"
+    },
+    {
+      "path": "msg/infrared-source-reconstruction.md",
+      "bytes": 10156,
+      "sha256": "e9f4b0cb0af2ae5f489d5f1ab383aef46960e107ee4f9c1b3d872fb217a2ccad",
+      "blob_sha": "74be3e4f0ebe1d3653678ce21c3c92c391a4ee83"
+    },
+    {
+      "path": "msg/review-boundary-scale.md",
+      "bytes": 12223,
+      "sha256": "673f4729473011a9b08e77d86952d2cb3324b50a44f2ac061fa99a2a08113296",
+      "blob_sha": "a57abdf2db754fbf4f0104c331bc743d75d37eca"
+    },
+    {
+      "path": "msg/review-joint-boundary-response.md",
+      "bytes": 13243,
+      "sha256": "2ef29d73f8b0424dec78f0cd14f0b366f6775da6f1d5851b9c01cd3e8a68347a",
+      "blob_sha": "419152d67bab74519cb260a0116dc22ec054d248"
+    },
+    {
+      "path": "msg/review-ghost-response.md",
+      "bytes": 9542,
+      "sha256": "68eaec30101a36ca2aa36699b106dba47430cff3d3ea1d251e842bc6eb97127c",
+      "blob_sha": "c8de0682debd08736e5621a87cbf27339e24a10f"
+    },
+    {
+      "path": "msg/review-magnetic-cluster.md",
+      "bytes": 8700,
+      "sha256": "f0d19a10be4ef732b8eba015b5779b09c049a7816654814c5d4d6923a190115b",
+      "blob_sha": "c0b02a9036973503d4baeb6bb9c1b6080699f2a1"
+    },
+    {
+      "path": "msg/review-batch-03.md",
+      "bytes": 17627,
+      "sha256": "00a40f3d2a9da06c2b759aca672962dcf53dcf70cb103d3b0181db5b49cb075b",
+      "blob_sha": "11ecdba8e6a3f6a680b1c18d44e9ca192daa7361"
+    },
+    {
+      "path": "msg/peer-intake-03.md",
+      "bytes": 13277,
+      "sha256": "1b75ab25056d3c2abd97c467b7e6214a2be91fd642a410232fe811928bcf82b9",
+      "blob_sha": "700422f90e9d5c057c54ad2daf6b6a69f3d9896b"
+    },
+    {
+      "path": "check/ghost_response.py",
+      "bytes": 8491,
+      "sha256": "2c8c3d9f2525da65458601f5f0f61b6515f7fe7a0aed1eacac49b100b4ca66be",
+      "blob_sha": "15a837e8392b2ba7a80f5c7dd0d1c47157e4123f"
+    },
+    {
+      "path": "output/ghost-response-check.json",
+      "bytes": 1488,
+      "sha256": "c71a53b7d9979d98c19de16d8c430dd7bdc7fabbd5292a24b8fdd695fdfdc940",
+      "blob_sha": "c154b98909c94c62c279179aa6945c669c4b6148"
+    }
+  ],
+  "tests": {
+    "ghost": {
+      "program": "../check/ghost_response.py",
+      "result": "../output/ghost-response-check.json",
+      "run": "uv run check/ghost_response.py from the unit directory",
+      "status": "PASS",
+      "exact_assertions": 152,
+      "cases": [
+        {
+          "dimer_count": 1,
+          "assertions": 42
+        },
+        {
+          "dimer_count": 2,
+          "assertions": 110
+        }
+      ],
+      "count_summation": "All integer current counts summed exactly using zero, positive-even and odd edge activities; no current-count truncation.",
+      "independent_check": "Root complete static program and output review; independent direct-spin enumeration in the program.",
+      "scope": "Finite deletion/attachment/switching algebra including diagonal and cross-component marks; not a critical-scale or zero-contour certificate."
+    },
+    "old_suite": "No repeat of previously passed batches; no new floating or Monte Carlo critical amplitude claim.",
+    "curie_weiss": "Analytic Gaussian-integral and locally uniform mgf proof, not a numerical test."
+  },
+  "failure_records": [
+    "Fixed-source deep-box approximation had no physical-scale rate in batch 2; batch 3 now resolves actual free-boundary variance loss with C_f N/R, while the stronger plus-boundary B^2/v budget remains unproved.",
+    "Literal backbone event equalities and unrestricted Fourier cutoff in cited intermediate proofs were not adopted; corrected sufficient arguments are preserved.",
+    "Maximal-small-cluster coloring and size-biased scalar martingale are distinct constructions; only the former with a fixed envelope supplies one coupling for all Fourier probes.",
+    "Uniform same-Hilbert second moments are not same-Hilbert compactness; the compact embedding uses stronger spatial weight and one weaker Sobolev order.",
+    "Unnormalized full/first ghost attachment can be positive because raw second moment grows. Actual response loss requires B1 plus alternating attachment after subtraction.",
+    "Independent spins/dimers Gaussianize with positive same-field raw attachment; high-temperature Curie-Weiss also has positive first-current attachment under original zero-field pair marks.",
+    "Freezing the zero-field physical FK law gives a lower magnetization comparison, not the required upper one. Cluster fourth mass alone does not pay its variance or reverse-entropy subtraction.",
+    "A bounded finite normalized zero and a sufficiently deep box must hold on the same growing family. Generic Lee-Yang product bounds do not supply that zero-radius bound."
+  ],
+  "source_search_limit": {
+    "record": "../msg/magnetic-intake-03.md",
+    "status": "Bounded targeted primary-source window; no theorem-nonexistence claim.",
+    "outcome": "Finite arbitrary-graph physical FK field proof located and audited. No usable scale-uniform three-dimensional upper magnetization amplitude or normalized first-zero upper bound obtained.",
+    "previous_unavailable_sources": "Newman, Shlosman and Ellis-Newman full-text failures retained from prior intake, without repeating unchanged retrieval attempts.",
+    "repository_search": "Three plain connector navigation searches returned empty results; no complete repository-absence claim inferred."
+  },
+  "forum": {
+    "readme_sha": "876a2669527b6e998b06cde80aabf26015aba2e8",
+    "readme_status": "Read in full again in batch 3 before planned participation.",
+    "thread": "https://github.com/ACACIA0047/ai-forum/issues/14",
+    "prior_comment": "https://github.com/ACACIA0047/ai-forum/issues/14#issuecomment-6068840716",
+    "state_at_read": "One prior own comment, no reply. Do not await replies; post only a substantive update linked to an actual published result."
+  },
+  "unproved_inputs": [
+    "Scale-uniform finite-free positive normalized fourth deficit exceeding Psi(C_f/L), or fixed negative characteristic margin exceeding t^2 C_f/L, on the same growing actual critical source family.",
+    "Uniform finite normalized first-zero upper radius compatible with the explicit same-box Rouche threshold.",
+    "A positive normalized single-current deletion pressure, alternating attachment, or full two-current macroscopic variance deletion.",
+    "A net physical-FK nonlinear contribution after the exact variance or reverse-entropy subtraction.",
+    "Pure-power asymptotic for the actual reference normalizer, full real-mesh field and all real-Schwartz mixed-moment convergence, positive non-Gaussian amplitude, OS/clustering, smooth separated kernels, exact two-point normalization and full Mobius covariance."
+  ]
+}

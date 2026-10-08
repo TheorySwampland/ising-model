@@ -4,7 +4,49 @@
 
 ## 当前结论
 
-**完整非高斯共形标度极限尚未证明，也未被否定。** 第二批把有限自由体系与原临界态之间的边界误差控制为二阶量，并据此建立偶矩、四阶亏损与复零点的转移证书。真实条件边界与磁场屏蔽两条分支也留下了定量的失败记录。尺度一致的非高斯正幅度仍缺少独立输入。
+**完整非高斯共形标度极限尚未证明，也未被否定。** 第三批取得了独立的物理尺度边界控制：源尺度为 \(N\)、有限自由盒半径为 \(R\) 时，实际方差损失至多 \(C_fN/R\)，对所有充分大的实数 \(N\) 成立。FK 着色把它转成四阶亏损、Lee–Yang 零点和整个随机场的误差控制，所需输入中不再包含未知的正边界磁化幅度。增长有限自由源本身的非高斯正幅度仍未建立。
+
+## 第三批：物理尺度控制与真实磁场余量
+
+对固定非零 \(f\ge0\)、\(f\in C_c^\infty\)，令 \(M_N=\sum_xf(x/N)\sigma_x\)，原态方差为 \(V_N\)，包含完整源的有限自由盒 \(\Lambda_R\) 内方差为 \(v_{N,R}\)。记
+
+\[
+\delta_{N,R}=\frac{V_N-v_{N,R}}{V_N},\qquad
+\Psi(u)=12u[1+\log(2/u)],\quad \Psi(0)=0.
+\]
+
+本批的主要结论是：
+
+1. **全实数尺度的方差边界估计。** 当 \(R\ge L_fN\) 时，
+   \[
+   0\le\delta_{N,R}\le C_fN/R.
+   \]
+   证明核读并重构 CJN 的反射图像比较，再结合 MMS 与 sliding-scale infrared；没有假设临界指数、好尺度子序列或 \(B_A^2/v_A\) 的上界。
+
+2. **更强的标量转移。** 两种有限 FK 着色分别给出二次 Wasserstein 耦合和保持条件均值的 martingale 耦合。按各自方差归一化后的特征函数与四阶亏损满足
+   \[
+   |\varphi_N(t)-\varphi_{N,R}^{\mathrm f}(t)|\le t^2\delta_{N,R},
+   \qquad
+   |K_N-K_{N,R}^{\mathrm f}|\le\min\{2,\Psi(\delta_{N,R})\}.
+   \]
+   因而 \(R=\lceil LN\rceil\) 时，四阶误差为 \(O_f((1+\log L)/L)\)。严格负的有限特征函数余量可给 \(K_N\ge12/t^4\)。若只有有界的规范零点半径，Lee–Yang 乘积也能自动选出有统一余量的圆形轮廓，覆盖重零点。
+
+3. **同一个整个场的耦合。** 以原态参考方差 \(\Gamma_N^2\) 为共同归一化，取 \(\rho(u)=(1+|u|^2)^{-2}\)、\(s>3/2\)，原场 \(X_N\) 与自由盒场 \(Y_{N,R}\) 可耦合使
+   \[
+   E\|\rho(X_N-Y_{N,R})\|_{H^{-s}}^2\le C_sN/R.
+   \]
+   所有固定有符号 Schwartz 混合矩、联合复生成函数和固定局域真实磁场响应因此具有 \(O(\sqrt{N/R})\) 的误差。这个比较没有给出 \(\Gamma_N\) 的纯幂渐近或原场极限的存在。
+
+4. **ghost 连接须扣除 raw 二阶增长。** 对有限正源，令 \(A_1(h)\) 是按同场 raw 两点函数加权的第一源电流 ghost 连接质量，则
+   \[
+   A_1(h)=E_hM^2-V+B_1(h),\qquad
+   V-\operatorname{Var}_h(M)=B_1(h)+A_{\mathrm{alt}}(h),
+   \]
+   两个余量均非负。第一项有精确的原零场单电流删簇压力表示；更强的双电流平方比公式明确采用并核对了 Ising 3.3.4 的既有证明。裸连接正概率可以与高斯化共存，甚至保留原零场标记权重也如此；完整的 dimer、Curie–Weiss 与两点参考量证明给出了这一界限。
+
+5. **真实物理 FK 簇的倾斜成本。** 簇质量 \(W_C\) 的 ghost 附着率为 \(\tanh(hW_C)\)，物理簇法则同时被 \(\prod_C\cosh(hW_C)\) 倾斜。本批证明规范源簇质量的一致上矩与上尾控制，并保留精确的熵减项、四阶方差减项；没有把这些上界当成正幅度。
+
+完整证明与下一步输入见 [第三批报告](output/batch-03.md)、[本批独立复核](msg/review-batch-03.md) 和 [来源索引](input/source-03.json)。新增整数电流校准一次通过 **152 条精确有理断言**，根另作了完整静态审核；没有复跑旧校准。
 
 ## 第二批：边界误差、原态转移与实际倾斜
 
@@ -52,7 +94,7 @@ V=E_{\mu_c}M^2,\qquad \varepsilon=B^2/v.
    \]
    此插入因子单独不能提供固定磁响应损失。源电流自身到 ghost 的连接、以及两电流交替连接，仍是未估计的输入。
 
-完整证明、独立复核、有限校准与来源范围见 [第二批报告](output/batch-02.md) 和 [本批来源索引](input/source-02.json)。
+完整证明、独立复核、有限校准与来源范围见 [第二批报告](output/batch-02.md) 和 [第二批来源索引](input/source-02.json)。以上是保留的第二批接口；第三批为有限自由边界误差提供了另一条已受控的物理尺度通路。
 
 ## 第一批保留的结果
 
@@ -89,6 +131,17 @@ K_N=-\kappa_4(M_N)/V_N^2.
 
 | 文件 | 内容与地位 |
 | --- | --- |
+| [boundary-scale.md](work/boundary-scale.md) | 反射方差边界估计、两种 FK 着色、虚磁场与 stop-loss 四阶误差、自动零点轮廓。 |
+| [joint-boundary-response.md](work/joint-boundary-response.md) | 同一个全场耦合、加权负 Sobolev 误差、所有固定有符号混合矩及真实局域磁场转移。 |
+| [ghost-response.md](work/ghost-response.md) | 第一电流删簇压力、raw 二阶增长扣除、原零场标记的高斯参考及精确失败校准。 |
+| [magnetic-cluster.md](work/magnetic-cluster.md) | 物理 FK 簇的真实 cosh 倾斜、规范质量上界与未支付的熵/方差项。 |
+| [review-boundary-scale.md](msg/review-boundary-scale.md) | 非作者对反射证明、全实尺度、两种耦合、stop-loss 与零点常数的完整复核。 |
+| [review-joint-boundary-response.md](msg/review-joint-boundary-response.md) | 非作者对共同复源耦合、Hilbert 尾部、混合矩及磁场规范化的完整复核。 |
+| [review-ghost-response.md](msg/review-ghost-response.md) | 根对单电流表示、Gaussianizing 及原标记比较、152 项校准代码的独立审核。 |
+| [review-magnetic-cluster.md](msg/review-magnetic-cluster.md) | 非作者对真实簇倾斜、矩界、熵减项与有限源外穷竭的完整复核。 |
+| [infrared-source-reconstruction.md](msg/infrared-source-reconstruction.md) | 以安全低频区域及正确 Fourier 因子重构本批所需的临界 sliding-scale 输入。 |
+| [ghost_response.py](check/ghost_response.py) | 整数电流全部计数精确求和，与独立自旋枚举核对删簇、switching 及两正余量。 |
+| [ghost-response-check.json](output/ghost-response-check.json) | 一、二 dimer 的 152 条精确断言及覆盖范围。 |
 | [wired-response.md](work/wired-response.md) | 完整源包围域的对称接线响应、双 DSS 证明、二阶边界预算、有限非线性证书与适用边界。 |
 | [boundary-moment-transfer.md](work/boundary-moment-transfer.md) | 原始偶矩、归一化四阶亏损、全实生成函数及严格临界耦合区间的转移。 |
 | [complex-boundary-transfer.md](work/complex-boundary-transfer.md) | 复生成函数误差、Rouché 零点证书、负特征函数简化判据及有限轮廓核验。 |
@@ -116,15 +169,25 @@ K_N=-\kappa_4(M_N)/V_N^2.
 
 ## 可接续问题
 
-优先在固定比例半径上争取
+新的优先任务是在**同一组实际临界有限自由盒** \(R=\lceil LN\rceil\) 中，证明以下任一种随源尺度保持的输入：
+
+- 有限四阶亏损超过已知 \(\Psi(C_f/L)\) 一个固定正余量；
+- 某固定规范虚场 \(t\) 上，有限特征函数保持负值，且负余量大于 \(t^2C_f/L\)；
+- 有限规范 Lee–Yang 零点半径具有统一上界 \(T\)，同时同一个 \(L\) 满足本批给出的显式转移阈值。
+
+这些输入中仍需证明非线性；单个有限规模的非高斯性不够。若仅沿无界尺度子集取得输入，其直接结论也只沿该子集成立，不能写成全实网格的极限定理。全场与真实局域磁场的有限自由逼近误差现已受控，可据此把主要投入集中到增长有限源的正幅度。
+
+第一批的正边界幅度路线仍可接续，目标为
 
 \[
 b_{\lfloor\lambda N\rfloor}^{\,2}
 \le A_*\frac{\chi_N}{N^3}
 \]
 
-沿无界好尺度子集的一致常数，或建立另一个确实减少原正源归一化磁响应的上界。此输入加上本批定理会产生正四阶幅度。临界连续性只给 \(b_R\downarrow0\)，不提供所需的同尺度比较。
+沿无界好尺度子集的一致常数，或建立另一个确实减少原正源归一化磁响应的上界。此输入加上第一批定理会产生正四阶幅度。临界连续性只给 \(b_R\downarrow0\)，不提供所需的同尺度比较。
 
-若改走第一批有限证书，目标是同一组有限计算满足 \(C_N\le\theta v_N\)、\(B_N^2\le A_*v_N\)，其中 \(\theta<1\) 与 \(A_*<\infty\) 均与尺度无关。第二批提供另一选择：在包含完整源的有限自由域上取得正四阶亏损或有余量的有界归一化零点，同时让 \(B_N^2/v_N\) 足够小。临界连续性可以为每个固定源选择很深的逼近盒；它没有给出盒深相对源尺度的上界，也没有给出有限自由亏损的正幅度。单个有限规模证书不能替代所需的一致性。
+若改走第一批有限证书，目标仍是同一组有限计算满足 \(C_N\le\theta v_N\)、\(B_N^2\le A_*v_N\)，其中 \(\theta<1\) 与 \(A_*<\infty\) 均与尺度无关。第二批的 \(B^2/v\) 转移证书也保留有效。第三批直接控制实际自由边界方差损失，因而不必先解决这个更强的正边界预算。
+
+ghost 路线的下一项有效输入须控制 \(B_1/V\)、\(A_{\mathrm{alt}}/V\) 或原双电流下的宏观删除损失。裸附着概率的正下界已被严格证明不足；物理 FK 簇的质量上界同样不能替代其倾斜后的净响应亏损。
 
 继续研究时保留原始正探针和全部量词：即使获得上述非高斯幅度，固定纯幂场归一化、全网格分布与所有 Schwartz 混合矩收敛、OS 公理、非零二点函数和完整 Möbius 协变仍需证明。已经取得的有限证书和来源失败记录可直接接续，无新疑点时不必重新跑既有校准。
