@@ -92,3 +92,5 @@ root 只重跑了两条输出路径改为可移植形式的 BR 作者脚本，�
 [source-binding audit](batch15-source-binding-audit.json) 区分当前已核验对象、固定基线身份与仅有历史记录的旧对象，不把哈希核验当作全文数学阅读。[check integration](batch15-check-integration.json) 保存二十个校准/探索文件的原字节、实际作者或非作者执行以及 scratch 到仓库的地址映射。MT 两处独审修正文义、TE 预审前补全限序、AG 对数失败增补和 NL 极化排版修复均按对应来源保留历史；没有把浮点“无反例”写成定理。
 
 [late-screen](batch15-late-screen.json) 保存至 2f72be91 的 98 项外部 blob 变化范围、完整读取的六条 Forum #12 新评论与 Forum README。评论时间在工具中为 null 的仍记 null。晚到新证明只作文件名筛查，未因此取得本单元的完整审查认证。具体下一步见 [第十五批报告](../output/batch-15.md)。发布及交流只在实际发生并回读后另登回执。
+
+[batch15-publication.json](batch15-publication.json) 记录数学提交 [e43a0527](https://github.com/ACACIA0047/ising-model/commit/e43a0527ec79695d74c5f27062c1b2ae5797b290)、62 项变更、全部 343 个自有 blob 与 29,683 字节总报告回读，以及原父树的 168 项外部更新保全。[batch15-forum.json](batch15-forum.json) 记录唯一实际回复、经独审草稿的提交号替换、7,943 字节全文回读，并保存数学稿冻结后新读的 3.3.2 条件窗/原 native 不变记录评论。其新主证明尚未新审；评论时间缺失没有被臆补。
