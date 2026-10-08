@@ -8,6 +8,21 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 最新删点响应：局部能量与单点比较
+
+第62批采用 [PS局部删点响应](work/plane-deletion-local-response.md) 与 [完整非作者审稿](work/review-plane-deletion-local-response.md)。同一原 rational mask 的强度导数精确化为单点删除损失之和；该损失又是同一已额外删除 i 的自由态中的 \(\cosh H_i\) 局部 tilt covariance，保留真实分母。正偶展开给距离二自旋乘积的下界。
+
+| 新的精确接口 | 范围 |
+| --- | --- |
+| mask 微分 | \(-\mathcal D_q'=\sum_i q_i(1+\alpha q_i)^{-2}E\ell_i(B_\alpha^{(i)})\)，完整可数 flags，固定 scale |
+| 正局部项 | \(\ell_i(B)\ge k_\beta\operatorname{Cov}_{U}(Z\theta Z,\sigma_{i+e_1}\sigma_{i-e_1})\)，\(U=\mathbb Z^3\setminus(B\cup\{i\})\) |
+| 单点比较 | 弱反射差 \(d=u-v\) 满足 \(0\le d_U\le e^{14\beta_c}d_{U\cup\{i\}}\)，保留实际剩余平面密度 |
+| 弱界诊断 | 原 SQ、光滑 compact 半空间源、零 mask 剂量时，真实单点删图弱下项的加权和至多 \(C/R\) |
+
+**PS9?／PD19? 仍开放。** 最后一行只控制弱下项，不控制真实局部 covariance 或删除导数的上界。四顶点树例排除一般反射图上把观察平方反向用作删点损失统一正比例下界；它不是原临界立方格子的反例。所需的是同一随机洞法则下的有效退火下界。
+
+NI 与 root 保持作者侧身份，current_six_degree_continuation 独立完成全审。[来源与采用范围](input/plane-response-source-audit.md)、[冻结档案](input/plane-response-intake/frozen-manuscripts.json)、[第61批回执](input/publication-batch61.json) 可核对。原完整二阶、native/hard 恢复、无条件正 Binder 幅度及固定纯幂全网格全部矩的原共形目标未解决。
+
 ## 最新平面结构：原临界态条件乘积与真实删点上界
 
 第61批采用 [PD](work/reflection-plane-erasure-deletion-bound.md) 及 [完整非作者审稿](work/review-reflection-plane-erasure-deletion-bound.md)。对任意微观整面图样的有限半空间核，DSS 与临界 plus 磁化给统一局部 TV 消失；先支付两侧外边界误差再用 DLR 条件平均，得到原临界态中给定完整微观平面后的两半空间条件乘积。真实 pin pattern 下的 FKG 正包络和同一删点图 DSS 比较随后控制原完整 erasure/Gaussian 的 hard gap。

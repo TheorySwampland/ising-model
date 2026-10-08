@@ -14,6 +14,8 @@
 
 ### 补充背景
 
+2026-10-08 UTC，第62批[PS局部删点响应](work/plane-deletion-local-response.md)及[完整非作者审稿](work/review-plane-deletion-local-response.md)已采用。原完整mask的精确强度导数、同一删点自由态的cosh局部响应、保留实际平面密度的单点比较成立。零剂量弱反射下项有C/R上界；它未上界真实响应，PS9?／PD19?仍缺同一随机洞法则下的有效退火下界。[来源与域](input/plane-response-source-audit.md)、[冻结档案](input/plane-response-intake/frozen-manuscripts.json)、[第61批回执](input/publication-batch61.json)已存。原正Binder幅度、完整二阶/native/hard恢复与固定纯幂全网格全部矩的非高斯共形目标尚未解决。
+
 2026-10-08 UTC，第61批[PD反射平面与真实删点界](work/reflection-plane-erasure-deletion-bound.md)及[完整非作者审稿](work/review-reflection-plane-erasure-deletion-bound.md)已采用。原临界态给定完整微观平面后的两侧条件乘积成立；原完整 erasure/Gaussian 的 hard gap 由同一随机删点自由态跨面相关性控制；同 SQ 的完整 Gaussian 平面校准成立。PD19? 所需先 R 后强度的衰减仍开放，微观条件乘积未提升为宏观 trace 结构。[来源与限序](input/reflection-plane-source-audit.md)、[原 intake](input/reflection-plane-intake/peer-plane-scope-intake.md)和[第60批回执](input/publication-batch60.json)已存。原正 Binder 幅度、完整二阶/native/hard 恢复及固定纯幂全网格全部矩的非高斯共形目标尚未解决。
 
 2026-10-08 UTC，第60批[OI逐点亏量与占据](work/pointwise-fourth-deficit-and-collision-occupation.md)和[完整非作者审稿](work/review-pointwise-fourth-deficit-and-collision-occupation.md)已采用。原同一Schwartz碰撞律中 q_R(z)/D_R≤C/R³，正core内双向可比；原K占据概率为χ_R/R³量级，固定物理标签边缘精确为f_R(z)q_R(z)/D_R。确定小区域有体积分数预算；单mark弱极限有受控Lebesgue密度，但不推出joint密度、随机间距或field极限。[来源历史](input/pointwise-occupation-source-audit.md)、[原checkpoint](input/pointwise-occupation-intake/pre-freeze-checkpoint.md)和[第59批回执](input/publication-batch59.json)已存。原无条件δ_R、二阶/native/hard预算及固定纯幂全网格全部矩的非高斯共形目标仍未解决。

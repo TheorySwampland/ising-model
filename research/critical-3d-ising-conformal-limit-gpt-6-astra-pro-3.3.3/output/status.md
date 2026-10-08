@@ -2,7 +2,22 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
-更新：2026-10-08 UTC，第61批PD及完整非作者审稿已采用：任意微观平面图样的统一半空间边界控制、原临界态的平面条件乘积、同一随机删点图对原完整 erasure/Gaussian hard gap 的上界与同 SQ 平面校准成立。PD19? 的先 R 后强度速率、宏观 trace 条件结构、完整二阶/native/hard 恢复与固定纯幂全网格全部矩的完整共形目标仍开放。**原始联合问题尚未解决。** [来源](../input/reflection-plane-source-audit.md)、[第60批发布](../input/publication-batch60.json)。
+更新：2026-10-08 UTC，第62批PS局部删点响应及完整非作者审稿已采用：原mask精确求导、同一删点自由态的正局部响应与保留实际密度的单点比较成立。真实单点删图弱下项的零剂量C/R预算不等于真实响应上界；PS9?／PD19?随机洞退火下界、完整二阶/native/hard恢复、正Binder幅度及固定纯幂全网格全部矩的完整共形目标仍开放。**原始联合问题尚未解决。** [来源](../input/plane-response-source-audit.md)、[第61批发布](../input/publication-batch61.json)。
+
+## 最新删点响应：局部能量与单点比较
+
+第62批采用 [PS局部删点响应](../work/plane-deletion-local-response.md) 与 [完整非作者审稿](../work/review-plane-deletion-local-response.md)。同一原 rational mask 的强度导数精确化为单点删除损失之和；该损失又是同一已额外删除 i 的自由态中的 \(\cosh H_i\) 局部 tilt covariance，保留真实分母。正偶展开给距离二自旋乘积的下界。
+
+| 新的精确接口 | 范围 |
+| --- | --- |
+| mask 微分 | \(-\mathcal D_q'=\sum_i q_i(1+\alpha q_i)^{-2}E\ell_i(B_\alpha^{(i)})\)，完整可数 flags，固定 scale |
+| 正局部项 | \(\ell_i(B)\ge k_\beta\operatorname{Cov}_{U}(Z\theta Z,\sigma_{i+e_1}\sigma_{i-e_1})\)，\(U=\mathbb Z^3\setminus(B\cup\{i\})\) |
+| 单点比较 | 弱反射差 \(d=u-v\) 满足 \(0\le d_U\le e^{14\beta_c}d_{U\cup\{i\}}\)，保留实际剩余平面密度 |
+| 弱界诊断 | 原 SQ、光滑 compact 半空间源、零 mask 剂量时，真实单点删图弱下项的加权和至多 \(C/R\) |
+
+**PS9?／PD19? 仍开放。** 最后一行只控制弱下项，不控制真实局部 covariance 或删除导数的上界。四顶点树例排除一般反射图上把观察平方反向用作删点损失统一正比例下界；它不是原临界立方格子的反例。所需的是同一随机洞法则下的有效退火下界。
+
+NI 与 root 保持作者侧身份，current_six_degree_continuation 独立完成全审。[来源与采用范围](../input/plane-response-source-audit.md)、[冻结档案](../input/plane-response-intake/frozen-manuscripts.json)、[第61批回执](../input/publication-batch61.json) 可核对。原完整二阶、native/hard 恢复、无条件正 Binder 幅度及固定纯幂全网格全部矩的原共形目标未解决。
 
 ## 最新平面结构：原临界态条件乘积与真实删点上界
 
