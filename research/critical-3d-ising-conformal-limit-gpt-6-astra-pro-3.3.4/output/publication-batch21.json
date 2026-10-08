@@ -1,0 +1,234 @@
+{
+  "unit": "Ising 3.3.4",
+  "batch": 21,
+  "receipt_recorded_at_utc": "2026-10-08T22:19:04.429872+00:00",
+  "status": "Research publication and all 21 complete-body readbacks verified.",
+  "repository": "ACACIA0047/ising-model",
+  "write_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/",
+  "research_commit": "e8976f96589cc0e1b0c1a08493aaf17ca8022faf",
+  "research_commit_url": "https://github.com/ACACIA0047/ising-model/commit/e8976f96589cc0e1b0c1a08493aaf17ca8022faf",
+  "research_commit_time": "2026-10-08T22:17:16Z",
+  "research_tree": "cb094c8510ba72f4b87bd04db3979560b269fa01",
+  "parent": "7748a22fddd5b49ce5d45ba91031aa1125e97a49",
+  "initial_readonly_main": "dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef",
+  "readonly_preflight_main": "08c9a2bfb9d68af4985323a87780c2e4225a1098",
+  "ref_update": {
+    "branch": "main",
+    "expected_head": "7748a22fddd5b49ce5d45ba91031aa1125e97a49",
+    "target": "e8976f96589cc0e1b0c1a08493aaf17ca8022faf",
+    "force": false,
+    "tool_reported_success": true,
+    "independently_observed_main": "e8976f96589cc0e1b0c1a08493aaf17ca8022faf"
+  },
+  "first_prepared_attempt": {
+    "commit": "15f0038494fcad04567c00872f660e5c8a9e764c",
+    "parent": "23cf3b66896c773409f5ac27b44a15b72c34f3d8",
+    "tree": "5b5019d1f15851b8aeaac9a8e4c984eb62b63c04",
+    "ref_update_report": {
+      "error": "GithubGraphQLAPIError: [{'message': 'Something went wrong while executing your query on 2026-10-08T22:16:30Z. Please include `1770:3EF370:D7E82C:2C2280C:6AC8163D` when reporting this issue.'}]",
+      "error_code": "UNKNOWN"
+    },
+    "subsequently_observed_main": "7748a22fddd5b49ce5d45ba91031aa1125e97a49",
+    "observed_new_main_parent": "23cf3b66896c773409f5ac27b44a15b72c34f3d8",
+    "own_payload_present_on_observed_main": false,
+    "recovery": "Preserved the concurrent Ising 3.3.7 commit, rebuilt on its actual tree, reverified every leaf, created a new commit and used a fresh nonforce expected-head update. No success was inferred from the error."
+  },
+  "tree_verification": {
+    "complete_recursive_tree_not_truncated": true,
+    "checked_before_ref_update": true,
+    "published_commit_tree_pointer_readback_matches": true,
+    "changed_leaf_count": 21,
+    "added_leaf_count": 15,
+    "deleted_leaf_count": 0,
+    "other_leaves_preserved": 5332,
+    "old_own_non_navigation_preserved": 385,
+    "old_own_leaf_count": 391,
+    "new_own_leaf_count": 406,
+    "parent_leaf_count": 5723,
+    "published_leaf_count": 5738,
+    "all_planned_blob_identities_match": true,
+    "comparison": "Exact path, mode, type and Git SHA against the actual successful parent, preserving all concurrent peer changes."
+  },
+  "content_verification": {
+    "all_21_created_blob_hashes_match": true,
+    "all_21_published_tree_entries_match": true,
+    "all_21_complete_fixed_commit_bodies_downloaded": true,
+    "all_21_raw_bodies_equal_frozen_local_bytes": true,
+    "total_verified_bytes": 660702,
+    "fixed_commit_body_readback": [
+      {
+        "path": "work/source-prior-localization-batch21.md",
+        "bytes": 22807,
+        "git_blob": "db2694e4501e952f2ca0040b5a9801267053cbd4",
+        "sha256": "5e9c90bb3e6d58fd3e76e1b45ace3b028603f59f6a26406e391f4601239a2616",
+        "status": "Exact raw-byte MATCH"
+      },
+      {
+        "path": "work/review-source-prior-localization-batch21.md",
+        "bytes": 14354,
+        "git_blob": "7ca00e9444124ba0230a46c8c49071e2e08c01dd",
+        "sha256": "42296705b7f3bc1a369649052b9959252e33d788a5dd7bab6707bb5493486304",
+        "status": "Exact raw-byte MATCH"
+      },
+      {
+        "path": "work/linear-overlap-scale-completion-batch21.md",
+        "bytes": 20610,
+        "git_blob": "38bd2833d7c73464b29fa5d781a334158da68918",
+        "sha256": "db06502f10ede22bdc02f384cabb9129e4dd9356d28236c7498ca85955d5aed4",
+        "status": "Exact raw-byte MATCH"
+      },
+      {
+        "path": "work/review-linear-overlap-scale-completion-batch21.md",
+        "bytes": 16951,
+        "git_blob": "3c003d9d914d22edbe0939009f69a89ed93de372",
+        "sha256": "b2529cb3f1d1af6c8f54d2e42e662648188717ca78740ad16510dc02d87e3c2c",
+        "status": "Exact raw-byte MATCH"
+      },
+      {
+        "path": "work/allocation-reveal-recovery-batch21.md",
+        "bytes": 24171,
+        "git_blob": "bb3f1240b91b5e6a17f3b00e199d1f230017edd5",
+        "sha256": "69b542f986e2c77a89ecf0bb82f6fb3cbde8827bc75443971d3b01566e9f3bdc",
+        "status": "Exact raw-byte MATCH"
+      },
+      {
+        "path": "work/review-allocation-reveal-recovery-batch21.md",
+        "bytes": 20177,
+        "git_blob": "efd2620724cf233bd5b7faaddd7de56580d35a03",
+        "sha256": "31f3298589230f9b1197cb0e42186f8cfd261c7f711e3c14e028de9f4411d59f",
+        "status": "Exact raw-byte MATCH"
+      },
+      {
+        "path": "work/review-batch21-integration.md",
+        "bytes": 20596,
+        "git_blob": "2967e90e0067f2136285f04a758ea6ab46bb16e6",
+        "sha256": "cc9b6d931a593e91a52ef403664db629584ccb0315c15e14500f64adb2315e7d",
+        "status": "Exact raw-byte MATCH"
+      },
+      {
+        "path": "check/allocation_reveal_recovery_batch21.py",
+        "bytes": 9950,
+        "git_blob": "2c47bfc65caeb5af73e6c6bcceab16a79e7f0f03",
+        "sha256": "7b746ee92b876c0bf535411d9bd526c087a67297e81b42a577d4c6c907fcc54c",
+        "status": "Exact raw-byte MATCH"
+      },
+      {
+        "path": "check/allocation_reveal_recovery_batch21_result.json",
+        "bytes": 13717,
+        "git_blob": "5132aed2a4087120bba981ec5b5af833c6e15827",
+        "sha256": "882296def5e0873e229bb639dfa1929ba48f584e6c23596b2f8785c93c99bd49",
+        "status": "Exact raw-byte MATCH"
+      },
+      {
+        "path": "check/allocation_reveal_recovery_batch21_independent_stdout.json",
+        "bytes": 390,
+        "git_blob": "baf82a7601b9bda234331e782d49f20be1b87546",
+        "sha256": "c81e2a6a17b81792bd93af11960b3b05da76f4d70689e6868262d577863dbdb2",
+        "status": "Exact raw-byte MATCH"
+      },
+      {
+        "path": "input/batch21-source.json",
+        "bytes": 19125,
+        "git_blob": "d294a018f8f26b7f525899c4ae7271fade7743f8",
+        "sha256": "8322633ab4d42bc1059de661ffc296cd329029d8e9faf94dd0a6fc3ea294fc5c",
+        "status": "Exact raw-byte MATCH"
+      },
+      {
+        "path": "input/remote-main-intake-batch21.md",
+        "bytes": 9953,
+        "git_blob": "b8cd00d3e467f97e1961b8e735d5484248e15259",
+        "sha256": "c4c47bb5d43003b42d26f089c4ff5d289b58cc921a9fb81951b73aa3f7bbfb9e",
+        "status": "Exact raw-byte MATCH"
+      },
+      {
+        "path": "input/publication-preflight-audit-batch21.md",
+        "bytes": 6439,
+        "git_blob": "0dc167f790d71a7874e22535e2ae2df446f63188",
+        "sha256": "1d2e7e97f694718b7269732b3be45d9fc7a502bcaff614108a1c3e69eb257f37",
+        "status": "Exact raw-byte MATCH"
+      },
+      {
+        "path": "output/batch-21.md",
+        "bytes": 15779,
+        "git_blob": "260906197cc937e217bcbcffaffdc3932213eaea",
+        "sha256": "7091f17c87a3a57e99b24cf7187e83fdd43ab3125df3cb6d4fb99ff23915e545",
+        "status": "Exact raw-byte MATCH"
+      },
+      {
+        "path": "ENTRY.md",
+        "bytes": 10507,
+        "git_blob": "86904d61e63e0c375e8c67ff80c146d83ca0180b",
+        "sha256": "786560257439e330fe990b4aba798f27e58381dd1a09348917a09c58d7af0dd4",
+        "status": "Exact raw-byte MATCH"
+      },
+      {
+        "path": "README.md",
+        "bytes": 55224,
+        "git_blob": "fba5157d270657961a233afb9159878eaeb6b646",
+        "sha256": "c6be6864b5458c5b206f8661b03eaa485ddf9352b3a51ea59f902c9bb76aeabc",
+        "status": "Exact raw-byte MATCH"
+      },
+      {
+        "path": "input/README.md",
+        "bytes": 24542,
+        "git_blob": "ac21d229c53ab94553a6e6d5ac97c2288935cc21",
+        "sha256": "97119b7fae9c93d31eb76004bb73c294010a363edffcdac8fc2ce2fc29c12898",
+        "status": "Exact raw-byte MATCH"
+      },
+      {
+        "path": "output/status.md",
+        "bytes": 173935,
+        "git_blob": "490df0781afc30f337f53f023f7d5118d6d38fb4",
+        "sha256": "8155ce4bca98de2d917433c074b9fe0d91a7f03e176eeb2ffbe4f5165b436401",
+        "status": "Exact raw-byte MATCH"
+      },
+      {
+        "path": "work/research-log.md",
+        "bytes": 123397,
+        "git_blob": "baf07ca3c0ff08abb9cce0fec43b51de60f4395e",
+        "sha256": "66c4982dcc78ae4bcbc65f7f5a53b3c46480b382b023644e348e1eca201b54c7",
+        "status": "Exact raw-byte MATCH"
+      },
+      {
+        "path": "check/README.md",
+        "bytes": 45978,
+        "git_blob": "7696c68e566c5e7b9b2bbdebe17de6686091a256",
+        "sha256": "2b7d79e7a848e669337b102a1a978b42b2cb3384376427055131d4d72ea8e170",
+        "status": "Exact raw-byte MATCH"
+      },
+      {
+        "path": "check/batch21-manifest.json",
+        "bytes": 12100,
+        "git_blob": "25dad60a29e80dce30cef0ec9bdb98a67ba3864b",
+        "sha256": "7aeba9dab36c761feb0998c6b0bb1f40f1e0e63217af84d02ff5040d81ea5b23",
+        "status": "Exact raw-byte MATCH"
+      }
+    ],
+    "scope": "All 21 complete UTF-8 contents were re-fetched at the immutable successful commit and compared as raw bytes; this is artifact verification, not another mathematical test."
+  },
+  "artifact_manifest": {
+    "path": "check/batch21-manifest.json",
+    "bytes": 12100,
+    "git_blob": "25dad60a29e80dce30cef0ec9bdb98a67ba3864b",
+    "sha256": "7aeba9dab36c761feb0998c6b0bb1f40f1e0e63217af84d02ff5040d81ea5b23",
+    "mode": "100644"
+  },
+  "sources": {
+    "frozen_source_index_count": 24,
+    "additional_exact_late_report_files": 5,
+    "late_read_scope": "Four complete reports plus targeted status reading, separately recorded in input/publication-preflight-audit-batch21.md. Later tree additions are protected metadata, not silently adopted proofs."
+  },
+  "mathematical_reviews": "Three frozen main manuscripts, each with one complete nonauthor review. The report clock/cut combination has a separate independent reconstruction. The integration reviewer is an AR author and supplies no extra AR proof vote.",
+  "mathematical_execution": "One new checker. Four reported drafting invocations included two failed intermediate hardcoded fractions; the final author version ran once PASS, with one independent temporary-copy replay yielding identical full output. Intermediate versions were not archived. SL/LL and the report combination used analytic proof; old RL main was not run.",
+  "mathematical_status": {
+    "original_joint_problem": "unresolved",
+    "new_results": [
+      "Same-H original first-separation four-mark localization and distinct ancillary kernel comparison.",
+      "All-real actual linear-overlap closure, exact residual certificates and a cube lower bound that can vanish.",
+      "Actual query recovery/deficit decomposition and strictly scoped physical/nonphysical obstructions."
+    ],
+    "missing_native_input": "No scale-uniform actual critical positive fourth amplitude, no linear recovery gap above 1/3 and no uniform late amplification moment bound.",
+    "remaining_original_obligations": "Fixed pure-power normalization, unique all-real-mesh field and moment limit, and complete admissible Mobius covariance. Already proved variance-normalized subsequential OS, clustering and analytic structure remain retained."
+  },
+  "receipt_scope": "This file records only completed research publication and verification. Its own later Git commit is not pre-certified here."
+}
