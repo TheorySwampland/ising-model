@@ -4,6 +4,8 @@ Research date: 2026-10-08. This note converts the existing common-mixture coupli
 
 The comparison uses Hamming transport, not a triangle inequality for relative entropy. It does not transfer the polynomial finite-cylinder unit-shift affinity bound to arbitrary growing restrictions of the canonical slice.
 
+The later [quadratic cylinder transfer](quadratic-cylinder-transfer.md) preserves the linear boundary error while making the amplitude term quadratic. At amplitude separation at most \(1/n\), it permits every geometric radius cap \(n^\gamma\), \(\gamma<1\), and the concrete cap \(n/\log(en)\), with the same \(m_c(n)^{-1/4}\) cutoff. The actual observation radius remains limited by that magnetization modulus.
+
 ## Local agreement and Hamming transport
 
 Let two zero-field nearest-neighbor Gibbs laws on the cubic lattice have couplings of magnitude at most \(\beta=\beta_c\), and suppose their specifications agree on a finite region \(U\), including every interaction that touches \(U\). One law may be a free-cylinder law, extended by independent spins outside the cylinder and zero couplings there. Let \(D\subset U\) be a finite observed spin set, with \(k=|D|\), and let \(P_D,Q_D\) be the two marginal laws.
