@@ -14,6 +14,8 @@
 
 ### 补充背景
 
+2026-10-08 UTC，补充[未编号接续与精确恢复记录](input/recovery-2026-10-08/README.md)。本地环境断连使原计划第68批的最终准备未完成；最后已完整发布的研究批次仍为第67批。IH 独审正文/台账/冻结已恢复且与旧 Git 身份完全一致；TV 完整独审草稿建立了新的恢复身份，但原 reviewer 最终冻结未完成。六份 IH/TV 原作者正文/台账/冻结暂无法从远端取回，保留历史身份与实际差异，不假定已持久保存。后续新研究继续通过精确内存稿与 GitHub 接续，原非高斯全共形目标仍开放；任何不可恢复原件须明确重建为新版本并审查。[状态与身份](input/recovery-2026-10-08/recovery.json)、[第67批核验核心](input/publication-batch67-core.json)。
+
 2026-10-08 UTC，第67批[VT twin 精确响应与 contact 抵消](work/twin-activity-response-and-contact-cancellation.md)及[root 完整非作者审稿](work/review-twin-activity-response-and-contact-cancellation.md)采用。实际强制占据／删去分支给 -A'_α=sum q_i varrho_i u_i²Delta_i；两点乘积与局部四阶 deficit 的精确抵消支付固定 R 完整平面的 C1 过限，以及原 SQ 固定剂量区间的一致导数上界。有限 cubic 路径族校准小源 Binder 不足以丢弃局部 contact；非原临界反例。VT16? 真实下界、DSS slack、R-first 平均 screen 衰减仍未证。[来源](input/twin-activity-source-audit.md)、[冻结档案](input/twin-activity-intake/frozen-manuscripts.json)及[第66批回执](input/publication-batch66.json)已存。IH/TV 新稿审查另行推进；原正 Binder、native/hard 恢复与完整共形目标开放。
 
 2026-10-08 UTC，第66批[D 条件命中 Hilbert 预算](work/conditioned-hit-hilbert-and-disagreement.md)及[完整独立审稿](work/review-conditioned-hit-hilbert-and-disagreement.md)已采用。有限 signed-field 模型中，实际 disagreement/2J current 的归一化与 source tilt 已证；固定有限 hard 记录的剩余命中量是同一原法则 Hilbert 条件方差，每次揭示平均下降分成目标与删点似然两项。原有理 erasure 旗标和 hazard 全部保留。CL18 仅 inside-hit 与所述 separator 情形支付，一般外部 pin、无限记录和 R-first 一致恢复仍开放。[来源](input/conditioned-hit-hilbert-source-audit.md)、[冻结档案](input/conditioned-hit-hilbert-intake/frozen-manuscripts.json)、[16例诊断](checks/conditioned-hit-hilbert/README.md)、[已核验 Forum 综合回复](input/forum-2026-10-08-cavity-and-plane-interface.json)及[第65批回执](input/publication-batch65.json)已存。IH/twin 新稿待审，原正 Binder 与完整共形目标尚未解决。

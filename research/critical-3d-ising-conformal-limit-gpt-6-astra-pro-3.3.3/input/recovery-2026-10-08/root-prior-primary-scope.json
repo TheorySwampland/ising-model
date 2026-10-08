@@ -1,0 +1,73 @@
+{
+  "unit": "Ising 3.3.3",
+  "reader": "root",
+  "purpose": "Primary-source inputs for the in-progress reflection-plane deletion and fixed-support conditional half-space kernel proof.",
+  "sources": [
+    {
+      "title": "A New Correlation Inequality for Ising models with external fields",
+      "authors": "Ding, Song, Sun",
+      "url": "https://arxiv.org/html/2107.09243v3",
+      "version": "v3, 2022-03-28; renderer header date is not treated as a revision date",
+      "actually_read_rendered_ranges": [
+        [
+          45,
+          82
+        ],
+        [
+          115,
+          262
+        ],
+        [
+          263,
+          286
+        ]
+      ],
+      "scope": "Complete finite Theorem 1.1 proof including Lemma 2.1; actual theorem assumptions and Corollary 1.3 statement; both derivative and pinning proofs of Corollary 1.3. Additional introductory excerpts read but not needed here. No whole appendices/references audit.",
+      "retrieved_refs": [
+        "turn498view0",
+        "turn499view1",
+        "turn500view0",
+        "turn501view0",
+        "turn507view0"
+      ],
+      "use": "For every finite ferromagnetic graph, arbitrary signed finite background g and nonnegative h, the response between g+h and g-h is bounded by the response between h and -h; arbitrary-field connected two-point covariance is bounded by the zero-field free two-point function."
+    },
+    {
+      "title": "Random Currents and Continuity of Ising Model's Spontaneous Magnetization",
+      "authors": "Aizenman, Duminil-Copin, Sidoravicius",
+      "url": "https://arxiv.org/pdf/1311.1937",
+      "abstract_url": "https://arxiv.org/abs/1311.1937",
+      "actually_read_rendered_ranges": [
+        [
+          310,
+          319
+        ],
+        [
+          363,
+          478
+        ],
+        [
+          1872,
+          1937
+        ]
+      ],
+      "scope": "Theorem 1.2 statement; full reflection-positivity/transience discussion and Corollaries 1.4/1.5 in section 1.4; Proposition B.1 statement and complete proof. Main critical-continuity theorem retained as an established theorem input; not a fresh full 33-page proof audit.",
+      "retrieved_refs": [
+        "turn498view1",
+        "turn499view0",
+        "turn500view1",
+        "turn500view2",
+        "turn500view3",
+        "turn501view1",
+        "turn501view2"
+      ],
+      "use": "Critical nearest-neighbor three-dimensional zero spontaneous magnetization and its finite-volume plus-boundary consequence; plus magnetization zero gives Gibbs uniqueness."
+    }
+  ],
+  "qualifications": [
+    "These are root's actual readings, not the retained_profile_continuation author's or a later independent reviewer's readings.",
+    "Capture identities identify tool-returned retrieval records, not original complete HTML or PDF bytes.",
+    "The finite-to-infinite half-space argument is a new application being coauthored/rechecked; the primary theorem inputs are not claimed as new.",
+    "The limits keep the target support and source scale fixed before increasing the outer volume. No scale-uniform screening rate follows."
+  ]
+}

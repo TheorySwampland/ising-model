@@ -1,0 +1,330 @@
+# Independent review of the original-current three-visit and third-mass theorem
+
+**Verdict: PASS, with no mandatory mathematical revision to the frozen author v1.** This is a complete independent review of TV1–TV26, including the antecedent identities actually used, the actual-output likelihood derivatives, every repeated-label case, the source calibration, and the fixed-scale free-volume passage. The result supplies a third mass moment under the original sourced-plus-vacuum current law. It does not supply a positive-strength likelihood-square budget, a change-of-law estimate for a collision-conditioned component, or the scale-first boundary-recovery limit.
+
+Reviewer: retained_profile_continuation, unit Ising 3.3.3. New TV author: review_native_initial_cost. Root assigned the work but supplied no pre-freeze TV proof step. The reviewed author manuscript is 19,981 bytes / 364 LF, SHA256 afd972944536312a757da5bcba99a424883347deb005383907d45b69e109ad1a, Git blob 223ca2587f36c281fa998c31260581acdce45178, frozen at 2026-10-08T10:21:36.564469+00:00. This review does not alter that manuscript or any earlier frozen object.
+
+## R1. Objects, reading, independence, and adopted prerequisites
+
+The exact author manuscript, source ledger, and freeze receipt are retained in [author-v1](author-v1/original-current-three-visit-and-third-mass.md). The author ledger is 19,971 bytes / 287 LF, SHA256 02b32c5f98089c539a8b8035e42dd88923f215cba84e68a605f429e7ac59e7f7, and the author receipt is 10,697 bytes / 244 LF, SHA256 0741980f04ec1fc29d1ffabcd1705f3a6d28d9c966e89a762854b0470ac128a8. All three were read completely after the author freeze. All 19 receipt-bound author artifacts and all 10 recorded source objects were independently hashed against the receipt before the new derivation was read.
+
+Before that freeze, the reviewer read only the four existing peer335 NW/NL manuscripts and complete independent reviews required for preparation. They were read in full: NW main 388 LF, NW review 273 LF, NL main 180 LF, and NL review 154 LF. Their exact copied texts and preparation receipt remain frozen in [preparation](preparation/source-identities.json). The reviewer subsequently fetched each complete file independently through the GitHub plugin at immutable commit e43a0527ec79695d74c5f27062c1b2ae5797b290 and verified decoded bytes and returned Git blob against those copies. The four full plugin responses and verification report are retained in [remote-prerequisite-readback](remote-prerequisite-readback/verification.json). The author-fetched complete tree is hash-checked provenance; this reviewer does not claim to have independently fetched or read every entry of that tree.
+
+The sources used mathematically are:
+
+| Label | Exact source | Relevant scope |
+|---|---|---|
+| NW | [native-witness-response.md](preparation/sources/native-witness-response.md), blob 97a40fe3eafd90e7bdf95ca4692b9f19eacfc132 | Original ordered source law, signed-field component formula, actual-output likelihood, filtering, one/two visits, and prescribed Gaussian source |
+| NW review | [native-witness-review.md](preparation/sources/native-witness-review.md), blob ae47ff5ea0ce2ed752f1e1f478031f26c3db62ed | Complete existing nonauthor review, including limitations of actual-output versus covariance-reference quantities |
+| NL | [three-pin-native-link.md](preparation/sources/three-pin-native-link.md), blob 5c07fe8004b99dbb89351b958242180832f8e191 | Unnormalized source polarization and fixed-endpoint deletion-response mean |
+| NL review | [three-pin-native-link-review.md](preparation/sources/three-pin-native-link-review.md), blob 83410686eb9013ef539b2f9a3c72ab76f115c434 | Complete final-source review, including zero-endpoint and square-of-mean qualifications |
+| D | [D-author.md](sources/D-author.md), blob 296ad23817ed55ff8744e568ee5472182b99e29e | Antecedent positive same-field replica/component identity, physical roots and normalizers |
+| D review | [D-independent-review.md](sources/D-independent-review.md), blob f35da679d8b6fea5ef89d0db0fed0e56ca4bd6b9 | Existing complete nonauthor review of D, read here in full |
+
+The D main and its complete independent review, 274 and 262 LF respectively, were read completely again after the TV freeze. This reviewer authored D and some earlier Ising 3.3.3 channel/boundary work; reading D here is not an independent review of D. The reviewer did not participate in the TV extension before its freeze, see a draft of its new proof, or provide a TV proof step. The TV author previously independently reviewed D, which likewise does not count as independent review of TV. Neither the ongoing IH review nor an unpublished extension is used as a premise of TV.
+
+The cached complete Forum README, the single complete comment 6057244550, and the author's intake scope/credit note were also read. This is background to the question answered, not an independent proof source. It is not a claim to have read the entire Forum thread or freshly fetched that comment. No Forum message was posted. No NW/NL checker, author code, numerical scan, or new mathematical test was executed. The verification below is an analytic reconstruction.
+
+## R2. Finite original law and the same-field identity (TV1–TV6)
+
+Work on an arbitrary finite ferromagnetic Ising graph in zero external field, allowing zero couplings and disconnected graphs. Put \(X=\sum_x b_x\sigma_x\), \(b_x\ge0\), \(V=EX^2>0\), \(G_{ij}=E\sigma_i\sigma_j\), and \(F_i=EX\sigma_i=(Gb)_i\). The ordered endpoint pair has weight \(b_xb_yG_{xy}/V\); the sourced current and the independent vacuum current then have precisely their original normalized laws. For \(x=y\), the physical root is retained even when both currents vanish there. There is no restriction to a different current, a first-current cluster, or an occupation cutoff.
+
+For a complete source component \(C\), write \(a_C=Z_{\Lambda\setminus C}(0)/Z_\Lambda(0)\), \(w_C=W_X(C)a_C^2\), and \(\mathcal Q_X(C)=w_C/V\). The nonnegative coefficient \(W_X(C)\) is independent of the external field. The identity used is
+\[
+ \operatorname{Var}_h X=\sum_C W_X(C)r_C(h)^2,\qquad
+ r_C(h)=\frac{Z_{\Lambda\setminus C}(h)}{Z_\Lambda(h)}.
+ \tag{R1}
+\]
+The sum is a finite sum over vertex subsets, although the currents defining its coefficients retain all nonnegative integer occupations.
+
+NW3 and D's replica proof establish exactly this formula. In D, conditioning on a disagreement set gives the \(2J\) partition factors and the common signed field on its complement; summing the colored connected currents supplies \(2^{1-|C|}\) on the connected source component. Retaining a repeated physical root makes the singleton term agree with the variance of a single spin. Those factors are already built into \(W_X(C)\); no new probability normalization is introduced by TV. At zero field, (R1) gives \(\sum_Cw_C=V\).
+
+Let \(\widetilde G^C\) be the free zero-field covariance on the deleted graph, extended by zero whenever either coordinate lies in \(C\). Then \(B_C=G-\widetilde G^C\) obeys, entrywise,
+\[
+ 0\le B_C(i,j)\le G_{ij},\qquad B_C(i,i)=I_i(C).
+ \tag{R2}
+\]
+The first inequality is free-domain ferromagnetic comparison; the last uses \(G_{ii}=1\) and a surviving spin's variance one. This is an entrywise statement. Neither the argument below nor TV assumes \(B_C\) is positive semidefinite.
+
+For nonnegative rates \(q_i\), let \(Q=\operatorname{diag}(q)\), and use
+\[
+ s_C=\sum_iq_iI_i(C),\quad
+ \Gamma_C=\sum_{ij}q_iq_jB_C(i,j)^2,\quad
+ T_C=\sum_{ijk}q_iq_jq_kB_C(i,j)B_C(j,k)G_{ki},\quad
+ \mathfrak C_3=F^{\mathsf T}QGQGQF.
+ \tag{R3}
+\]
+All four are nonnegative. Zero rates and zero source coordinates cause no division.
+
+## R3. Unnormalized polarization and the fourth cumulant (TV7–TV8)
+
+The needed NL identity follows by polarizing the unnormalized NW18 equality in the nonnegative source. Specifically, multiply the original \(\mathcal Q_X\) formula by \(V\) first and then compare the coefficient of an added source at \(k\). This avoids differentiating a normalized law while pretending its denominator is fixed. If \(M_{X,k}(C)=\sum_xb_xW_{xk}(C)\), the result is
+\[
+ U_X(i,j,k):=-\kappa_4(X,\sigma_i,\sigma_j,\sigma_k)
+  =2\sum_C M_{X,k}(C)a_C^2B_C(i,j).
+ \tag{R4}
+\]
+The corresponding total mass is \(\sum_C M_{X,k}(C)a_C^2=F_k\). Thus
+\[
+ 0\le U_X(i,j,k)
+ \le 2\min\{F_iG_{jk},F_jG_{ik},F_kG_{ij}\}.
+ \tag{R5}
+\]
+Symmetry of the cumulant allows all three choices of fixed endpoint.
+
+When \(F_k=0\), (R4) is still a valid unnormalized zero identity, and its nonnegative sum is zero. No fixed-endpoint probability is then formed. If \(b_k=0\) but \(F_k>0\), its direct fixed-endpoint law exists, but it is not conditioning the original \(\mathcal Q_X\) on a zero-probability second-endpoint event. TV uses only (R4)–(R5), so neither exceptional case is mishandled. Repeated indices are admissible in the cumulant and in the source polarization. In particular,
+\[
+ U_X(a,a,a)=2F_a,\qquad
+ U_X(a,a,b)=2F_aG_{ab}.
+ \tag{R6}
+\]
+The NL source about squared deletion response is a square of an original mean, not an automatic second moment; TV does not use the latter substitution.
+
+## R4. Actual output likelihood and its filtering identity (TV9–TV11)
+
+Use the actual Ising-mixture observations \(Y_i=\sqrt{tq_i}\sigma_i+Z_i\), equivalently the continuous observation filtration with field \(h_i(t)\). Under the original output law,
+\[
+ dh_i=q_im_i\,dt+\sqrt{q_i}\,dW_i,\qquad m_i=E(\sigma_i\mid Y).
+\]
+For the deleted comparison output, the signal is zero on \(C\) and is the free deleted-domain Ising signal elsewhere. Its means \(\widetilde m_i^C\) are zero on \(C\). Set \(d_i^C=\widetilde m_i^C-m_i\). The density of this deleted output relative to the actual output is
+\[
+ D_C(t)=e^{ts_C/2}\frac{r_C(h(t))}{a_C},\qquad
+ \Xi_C(t)=E_{\mathrm{actual}}D_C(t)^2.
+ \tag{R7}
+\]
+The factor \(e^{ts_C/2}\) is essential: it comes from the removed signal energy on \(C\). Direct partition ratios or NW's density calculation give \(ED_C=1\).
+
+Differentiating the ratio in the actual filtering dynamics cancels its finite-variation part after the exponential correction:
+\[
+ dD_C=D_C\sum_i\sqrt{q_i}d_i^C\,dW_i,\qquad
+ \Xi_C'(t)=E\!\left[D_C(t)^2\sum_iq_i(d_i^C)^2\right].
+ \tag{R8}
+\]
+This expectation is under the actual output throughout. It is not a covariance-reference Gaussian divergence. Bounded spins give \(|d_i^C|\le2\), and hence \(ED_C^2\le \exp(4t\sum_iq_i)\) in this finite model. This justifies the finite stochastic calculation but is not a scale-uniform estimate for the original full source.
+
+The same-field identity also gives the actual residual
+\[
+ M(t):=E\operatorname{Var}(X\mid Y)
+     =\sum_Cw_C e^{-ts_C}\Xi_C(t).
+ \tag{R9}
+\]
+The factor \(\Xi_C(t)\) must remain present at positive \(t\).
+
+## R5. Zero extension, initial expansions, and differentiability
+
+At zero field, odd spin cumulants vanish. Suppress the component subscript on \(B\) and put \(H_{ijkl}=\widetilde\kappa_4(i,j,k,l)-\kappa_4(i,j,k,l)\), with deleted variables identically zero in the first cumulant. Taylor expansion yields
+\[
+ d_i(h)=-\sum_jB_{ij}h_j+\frac16\sum_{jkl}H_{ijkl}h_jh_kh_l+O(|h|^5),\qquad
+ \frac{r_C(h)^2}{a_C^2}=1-h^{\mathsf T}Bh+O(|h|^4).
+ \tag{R10}
+\]
+The zero-field Hessian of \(\log r_C\) is \(-B\), which explains the coefficient of the quadratic term after squaring.
+
+For all indices, including every coincidence,
+\[
+ H_{ijkk}
+ =2(G_{ik}G_{jk}-\widetilde G_{ik}\widetilde G_{jk})
+ =2(G_{ik}B_{jk}+B_{ik}G_{jk}-B_{ik}B_{jk}).
+ \tag{R11}
+\]
+For a surviving \(k\), the identity \(\sigma_k^2=1\) cancels the first two terms of the fourth cumulant and leaves \(-2G_{ik}G_{jk}\). For a deleted \(k\), the deleted cumulant and its products both vanish because that variable is deterministic zero. A deleted \(i\) or \(j\) is handled in the same way. Setting a deleted variance to one would invalidate (R11); TV correctly does not do so.
+
+At a fixed time the actual field has the exact representation \(h=tQ\sigma+\sqrt t\,Q^{1/2}Z\). Therefore
+\[
+ E h_jh_k=tq_j\mathbf1_{\{j=k\}}+t^2q_jq_kG_{jk},
+\]
+and its fourth moments at order \(t^2\) are the three Wick contractions for the diagonal covariance \(Q\). Terms with more total powers are controlled at the required order in a fixed finite model. One justification beyond formal series is that fixed-order derivatives of the log partition functions are bounded cumulants of bounded variables. The partition ratio itself and its fixed-order derivatives are bounded for this finite graph: summing over spins in \(C\) and Jensen's inequality give a uniform positive lower bound on the conditional partition sum. Gaussian moments of \(tQ\sigma+\sqrt t Q^{1/2}Z\), or the finite Gaussian heat operator followed by a finite spin average, then give the required right derivatives and remainders at \(t=0\). No uniformity of these Taylor remainder constants as \(R\) or volume grows is claimed.
+
+## R6. Four Wick terms and the third derivative of the actual likelihood (TV12–TV15)
+
+Write \(S_3=\operatorname{Tr}(QBQBQB)\). Its sign is not needed. Substituting (R10) in (R8) and retaining the coefficient of \(t^2\) gives the following four contributions to \(\Xi_C'\):
+
+| Contribution | Terms through order \(t^2\) |
+|---|---|
+| Quadratic \(h^{\mathsf T}BQB h\), using the actual second moment of \(h\) | \(t\Gamma_C+t^2T_C\) |
+| Its product with \(-h^{\mathsf T}Bh\) from \(r_C^2/a_C^2\) | \(-t^2(s_C\Gamma_C+2S_3)\) |
+| Its product with \(ts_C\) from \(e^{ts_C}\) | \(+t^2s_C\Gamma_C\) |
+| Cross term of the linear and cubic parts of \(d_i\) | \(-t^2(4T_C-2S_3)\) |
+
+For the second row, the Gaussian quadratic-product formula gives
+\[
+ E[(Z^{\mathsf T}Q^{1/2}BQBQ^{1/2}Z)
+   (Z^{\mathsf T}Q^{1/2}BQ^{1/2}Z)]
+ =\Gamma_Cs_C+2S_3.
+\]
+This identity is valid for symmetric matrices without a positive-semidefinite assumption on \(B\). In the first row, the \(t^2\) part contracts \(\sum_iq_iB_{ij}B_{ik}\) with \(q_jq_kG_{jk}\), which equals \(T_C\) by relabeling.
+
+For the last row, the cross coefficient before Wick contraction is
+\[
+ -\frac13\sum_{i,a,j,k,l}q_iB_{ia}H_{ijkl}E[h_ah_jh_kh_l].
+\]
+The three pairings give equal terms because \(H\) is symmetric, including on the diagonals, and cancel the \(1/3\). The resulting expression is
+\[
+ -t^2\sum_{ijk}q_iq_jq_kB_{ij}H_{ijkk}
+ =-t^2(4T_C-2S_3)
+\]
+by (R11). The two mixed \(G,B,B\) sums are each \(T_C\); the \(B,B,B\) sum is \(S_3\).
+
+Both auxiliary terms cancel: \(s_C\Gamma_C\) cancels between rows two and three, and \(S_3\) cancels between rows two and four. Consequently,
+\[
+ \Xi_C'(t)=t\Gamma_C-3t^2T_C+O(t^3),\quad
+ \Xi_C(0)=1,\quad \Xi_C'(0)=0,\quad
+ \Xi_C''(0)=\Gamma_C,\quad \Xi_C'''(0)=-6T_C.
+ \tag{R12}
+\]
+This reconstructs the new third derivative under the actual Ising output, not just a formal covariance-matching model. The negative initial third derivative is consistent with \(\Xi_C'(t)\ge0\); it is a statement at the origin and supplies no sign for higher derivatives along arbitrary signed-field trajectories.
+
+## R7. Third derivative of the actual residual and the negative square (TV16–TV17)
+
+Let \(c_i=\operatorname{Cov}(X,\sigma_i\mid Y)\), \(g_{ij}=\operatorname{Cov}(\sigma_i,\sigma_j\mid Y)\), and \(k_{ij}=\kappa_3(X,\sigma_i,\sigma_j\mid Y)\). The finite filtering equations imply
+\[
+ \begin{split}
+ M'&=-\sum_iq_iE c_i^2,\\
+ dc_i&=\sum_j\sqrt{q_j}k_{ij}\,dW_j-\sum_jq_jc_jg_{ij}\,dt,\\
+ dg_{ij}&=\sum_k\sqrt{q_k}\kappa_3(\sigma_i,\sigma_j,\sigma_k\mid Y)\,dW_k
+           -\sum_kq_kg_{ik}g_{jk}\,dt.
+ \end{split}
+ \tag{R13}
+\]
+The diffusion coefficient of \(k_{ij}\) in coordinate \(k\) is \(\sqrt{q_k}\kappa_4(X,\sigma_i,\sigma_j,\sigma_k\mid Y)\). Itô's product rule therefore gives
+\[
+ M''=2\sum_{ij}q_iq_jE[c_ic_jg_{ij}]
+       -\sum_{ij}q_iq_jE k_{ij}^2.
+ \tag{R14}
+\]
+At \(t=0\), \(c_i=F_i\), \(g_{ij}=G_{ij}\), and all third cumulants vanish. The derivative of the first expectation has three drift contributions, one from each factor; after contracting with \(q_iq_j\), each is \(-\mathfrak C_3\). The quadratic-variation contributions to that product vanish at zero because their diffusion coefficients contain a third cumulant. Its total contribution to \(M'''\) is thus \(-6\mathfrak C_3\).
+
+The second term of (R14) contributes the negative of a diffusion square:
+\[
+ \left.\frac d{dt}E k_{ij}^2\right|_{0}
+    =\sum_kq_k\kappa_4(X,\sigma_i,\sigma_j,\sigma_k)^2.
+\]
+The drift of \(k_{ij}\) is multiplied by \(k_{ij}(0)=0\) and is immaterial here. Hence
+\[
+ M'''(0)=-6\mathfrak C_3
+      -\sum_{ijk}q_iq_jq_k U_X(i,j,k)^2.
+ \tag{R15}
+\]
+The minus sign in front of the squared fourth cumulant is essential and has been independently checked. Replacing it by a plus would give a different and incorrect visit identity.
+
+## R8. Exact cubic identity and symmetric coefficient extraction (TV18–TV19)
+
+Differentiate the finite sum (R9) three times at zero and use (R12). For one component the third derivative of \(e^{-ts_C}\Xi_C(t)\) is \(-s_C^3-3s_C\Gamma_C-6T_C\). Equating this with (R15) proves
+\[
+ E_{\mathcal Q_X}[s_C^3+3s_C\Gamma_C+6T_C]
+ =\frac{6\mathfrak C_3+\sum_{ijk}q_iq_jq_kU_X(i,j,k)^2}{V}.
+ \tag{R16}
+\]
+Every summand on the left is nonnegative by entrywise ferromagnetic comparison. Termwise differentiation is valid because the component subsets are finite in number in the present model.
+
+Let \(p_{ijk}=\mathcal Q_X(i,j,k\in C)\), and
+\[
+ \mathcal A_{ijk}
+ =F_iF_jG_{ik}G_{jk}+F_iF_kG_{ij}G_{jk}+F_jF_kG_{ij}G_{ik}.
+\]
+Symmetrizing each ordered cubic contraction in (R16) yields
+\[
+ \begin{split}
+ p_{ijk}
+ &+E[I_iB_{jk}^2+I_jB_{ik}^2+I_kB_{ij}^2]\\
+ &+2E[G_{ij}B_{ik}B_{jk}+G_{ik}B_{ij}B_{jk}
+                         +G_{jk}B_{ij}B_{ik}]
+ =\frac{2\mathcal A_{ijk}+U_X(i,j,k)^2}{V}.
+ \end{split}
+ \tag{R17}
+\]
+The expectations refer to the same complete component \(C\). In particular, \(3s_C\Gamma_C\) supplies the three indicator terms, \(6T_C\) supplies twice the three mixed products, and \(6\mathfrak C_3\) supplies \(2\mathcal A\). An identity of cubic polynomials on the nonnegative orthant determines all coefficients. For three distinct indices the monomial multiplicity is six, for two equal indices it is three, and for three equal indices it is one; both displayed tensors are symmetric, so (R17) handles all of them.
+
+## R9. Independent repeated-label calibrations
+
+Two direct reductions give additional checks without any numerical run. If \(i=j=k=a\), then \(B_{aa}=I_a\), \(G_{aa}=1\), and (R6) applies. The left side of (R17) is \(10p_a\), and its right side is \(10F_a^2/V\). This recovers the original first-visit identity \(p_a=F_a^2/V\).
+
+For the partially repeated case \((i,j,k)=(a,a,b)\), put \(g=G_{ab}\). Whenever \(a\in C\), zero extension gives \(B_{ab}=g\). The entire left side of (R17) reduces to
+\[
+ 2\{p_{ab}+E B_{ab}^2\}+6p_ag^2.
+\]
+Its right side reduces, using \(U_X(a,a,b)=2F_ag\), to
+\[
+ \frac{4F_aF_bg+6F_a^2g^2}{V}.
+\]
+After the first-visit cancellation, this is precisely NW21:
+\[
+ p_{ab}+E B_{ab}^2=\frac{2F_aG_{ab}F_b}{V}.
+ \tag{R18}
+\]
+Thus the partially repeated coefficient is compatible with the full existing two-visit equality, not only with an upper bound. This check also detects the otherwise easy-to-miss multiplicity in the mixed deletion terms.
+
+For a single independent spin with source \(X=b\sigma\), the retained singleton has \(s=q,\Gamma=q^2,T=q^3,F^2=V\), and \(U^2=4V\). Equation (R16) reads \(10q^3=10q^3\). Independently, the scalar actual residual is \(Vk(tq)\), with
+\[
+ k(u)=e^{-u/2}E\operatorname{sech}(\sqrt u Z)
+ =1-u+u^2-\frac53u^3+O(u^4).
+\]
+Then \(\Xi=e^u k(u)=1+\frac12u^2-u^3+O(u^4)\), reproducing both \(\Xi'''(0)=-6q^3\) and \(M'''(0)=-10Vq^3\). These are analytic power-series checks, with no sampled outputs or truncated currents.
+
+## R10. Pointwise chain bound and source-weighted third mass (TV20–TV24)
+
+Set \(a=F_iG_{jk}\), \(b=F_jG_{ik}\), and \(c=F_kG_{ij}\), so \(\mathcal A=ab+ac+bc\). From (R5), \(U^2\le4\min(a,b,c)^2\le(4/3)\mathcal A\). Dropping only the nonnegative left remainders in (R17) therefore gives
+\[
+ p_{ijk}\le\frac{10}{3V}\mathcal A_{ijk}.
+ \tag{R19}
+\]
+The value \(10/3\) is explicit and need not be optimal. It is an original-\(\mathcal Q_X\) statement.
+
+Alternatively, \(U_X(i,j,k)^2\le4F_iF_kG_{ij}G_{jk}\) follows from the same minimum bound. Its rate contraction is at most \(4\mathfrak C_3\). Applying it to (R16) proves
+\[
+ E_{\mathcal Q_X}s_C^3\le10\mathfrak C_3/V.
+ \tag{R20}
+\]
+No nonnegative response term has been put on the wrong side or discarded before its sign is known.
+
+For \(q_i=b_i/\lambda\), \(\lambda>0\), and \(\rho=F^*/\lambda\), \(F^*=\max_iF_i\), entrywise positivity gives
+\[
+ QF\le\rho b,\qquad GQF\le\rho F,\qquad
+ GQGQF\le\rho^2F,\qquad F^{\mathsf T}QF\le\rho b^{\mathsf T}F=\rho V.
+\]
+Multiplying in the correct order gives \(\mathfrak C_3\le\rho^3V\). Inserting it into (R20) yields
+\[
+ E_{\mathcal Q_X}\left(\sum_{i\in C}\frac{b_i}{\lambda}\right)^3
+       \le10(F^*/\lambda)^3.
+ \tag{R21}
+\]
+The variance cancels exactly at the finite-model level. The corresponding original first and second moment bounds \(\rho\) and \(2\rho^2\) use the same source, current law, and normalizer.
+
+For \(A>0\), \(s^3\ge A^3\mathbf1_{\{s>A\}}\) and \(s^3\ge A s^2\mathbf1_{\{s>A\}}\). This gives TV23 with constants \(10\rho^3/A^3\) and \(10\rho^3/A\). For the geometric soft-hit remainder, the exact scalar identity
+\[
+ 1-e^{-x}-x+\frac{x^2}{2}
+   =\frac12\int_0^x(x-u)^2e^{-u}\,du
+\]
+lies between zero and \(x^3/6\) for every \(x\ge0\). Taking \(x=ts_C\) and using (R21) proves TV24, with upper bound \(5t^3\rho^3/3\) for every \(t\ge0\). This global scalar inequality is a statement about the geometric component Laplace function. It does not give the same remainder for the actual residual (R9).
+
+## R11. Prescribed Gaussian normalization and genuine outer boxes (TV25–TV26)
+
+At each fixed real scale \(R>0\), TV adopts NW's complete Gaussian source
+\[
+ w_{R,i}=e^{-|i|^2/(2R^2)},\qquad
+ \lambda_R=(G*w_R)_0,\qquad q_{R,i}=w_{R,i}/\lambda_R
+\]
+and the inherited original-profile inequality \(F_{R,i}=(G*w_R)_i\le\lambda_R\). This is the precise profile input. TV does not need to infer a power law, a new limiting kernel, or an additional \(\delta_R\to0\) assertion from it. Statements uniform in scales retain the qualification that this stated profile inequality is available at those original scales.
+
+In a genuine finite free box \(\Lambda_L\), use source \(w_R\) restricted to that box, its actual variance \(V_{R,L}\), and its actual ordered sourced-plus-vacuum law \(\mathcal Q_{R,L}\). Free-domain comparison gives \(F_{R,L,i}\le F_{R,i}\le\lambda_R\). The rates are the restriction of \(q_R\), with the same infinite-state deterministic denominator \(\lambda_R\); they are not recalibrated by a finite-box susceptibility. Thus \(\rho_L\le1\) in (R21), in every nonempty box, and
+\[
+ E_{\mathcal Q_{R,L}}\left(\sum_{i\in C}q_{R,i}\right)^3\le10,\qquad
+ \sup_L E_{\mathcal Q_{R,L}}[s_C^2\mathbf1_{\{s_C>A\}}]\le10/A.
+ \tag{R22}
+\]
+No comparison such as \(V_{R,L}\ge V_R/2\), with an \(R\)-dependent threshold, is used.
+
+At fixed \(R\), summability of \(w_R\), the boundedness \(0\le G_L\le1\), and actual finite-spin convergence give \(F_{R,L,i}\to F_{R,i}\) for fixed labels, \(G_L(i,j)\to G(i,j)\), and \(V_{R,L}\to V_R>0\). In the double sum for the last convergence, the dominating summable weight is \(w_{R,x}w_{R,y}\). TV20 is already a finite inequality, so taking its outer \(\limsup_{L\to\infty}\) gives TV26 for fixed \(i,j,k\). It does not require convergence of complete-component membership events.
+
+The unconditional assertions of this manuscript are these finite-box bounds and their stated outer-limit forms. If an independently established infinite original current law is subsequently used, a passage of the moment bound needs that law's actual fixed-source localization and endpoint-mixture convergence. Only with that identification can one pass finite weighted observation sums by Fatou and then increase their support by monotone convergence. The square-mass tail in (R22) supplies the stated uniform integrability at order two; it does not by itself construct the nonlocal component or prove equality of all third moments under a limit.
+
+Neither an infinite-component law nor an exchange of the geometric scale with the outer-volume limit has been silently built into the proof. In particular, a uniform bound on a third mass under this original law does not prove a scale-first \(\alpha\)-tail for the actual hard/Gaussian boundary projection.
+
+## R12. Final assessment, limits, and execution record
+
+Every formula TV1–TV26 has been reconstructed. The new derivative \(-6T_C\) uses the actual output and the correct zero extension, the residual derivative has the necessary negative fourth-cumulant square, and their combination yields an exact identity with nonnegative deletion terms. Symmetrization was checked both abstractly and on all-equal and partially repeated labels. The constants \(10/3\), \(10\), and \(5/3\), the prescribed source \(q=b/\lambda\), and the fixed-\(R\) free-box passage all follow as stated. No mandatory mathematical correction to author v1 was found.
+
+The proof does not claim control of \(E[D_C(t)^2\sum_iq_i(d_i^C)^2]\) at positive \(t\) uniformly in scale, a uniform actual-mixture Taylor remainder, native coercivity, or a collision-conditioned change of law. Such a law cannot inherit (R21) merely because it uses related currents. A plane normalization different from \(q=b/\lambda\) likewise requires its own calibration. These limits match the author's concluding scope and preserve the original boundary-recovery gap.
+
+No mathematical checker or author script was run; all displayed calibrations were derived analytically. The only executed helper is the reviewer's metadata/integrity routine, which copies or hashes exact source bytes and records receipts. No repository file, peer file, frozen author object, or pre-existing reviewer/preparation freeze was modified. The accompanying source ledger and final freeze record the complete read scopes, independent remote file readback, identities, final unchanged checks, and reviewer authorship disclosures.
+

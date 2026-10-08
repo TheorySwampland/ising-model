@@ -1,0 +1,48 @@
+{
+  "kind": "Recovery of a complete pre-outage review draft from exact visible original tool text; not a retroactive reviewer freeze",
+  "unit": "Ising 3.3.3",
+  "reviewer": "retained_profile_continuation",
+  "recovered_utc": "2026-10-08T10:55:24.481Z",
+  "original_relative_path": "review-original-current-three-visit/review-original-current-three-visit-and-third-mass.md",
+  "recovered_review": {
+    "bytes": 26200,
+    "LF": 330,
+    "sha256": "16ae2e9033130663ce629815cd5515ebe050ebf3a4775a054fbf5db4b3e1f03c",
+    "git_blob": "bcbc172e9d69275641c520a14625fdd701b7b35e"
+  },
+  "recovery_method": "The complete original String.raw write text and two complete later readback outputs remained visible in the reviewer's current context. That exact text was transcribed, retaining the Add File trailing blank line. The recovered UTF-8 bytes and LF count match the independently recorded pre-outage values 26200 and 330. GitHub blob readback is exactly equal to the entire in-memory text.",
+  "identity_status": "SHA256 and Git blob above were first established during this recovery. No SHA256 or Git blob for the review had been recorded before the outage, so no historical hash match is asserted.",
+  "independent_metadata_check": "Pure JavaScript SHA1/SHA256 implementation calibrated on empty string, abc and the complete previously verified 21437-byte NW original including non-ASCII text; computed Git blob matches GitHub create_blob; full fetch_blob content equals the complete source string.",
+  "previous_mathematical_status": "Complete independent nonauthor review of TV1-TV26, PASS with no mandatory correction. No pre-freeze proof reading or contribution to TV; antecedent D authorship disclosed.",
+  "author_target": {
+    "main": {
+      "bytes": 19981,
+      "LF": 364,
+      "sha256": "afd972944536312a757da5bcba99a424883347deb005383907d45b69e109ad1a",
+      "git_blob": "223ca2587f36c281fa998c31260581acdce45178"
+    },
+    "ledger": {
+      "bytes": 19971,
+      "LF": 287,
+      "sha256": "02b32c5f98089c539a8b8035e42dd88923f215cba84e68a605f429e7ac59e7f7",
+      "git_blob": "9d118caf149a0f14ebf32986af527007b53cd59e"
+    },
+    "freeze": {
+      "bytes": 10697,
+      "LF": 244,
+      "sha256": "0741980f04ec1fc29d1ffabcd1705f3a6d28d9c966e89a762854b0470ac128a8",
+      "git_blob": "e3ff6a118b0b0e8a63ed7672615e9ed44d3efaa4"
+    },
+    "status": "Historical frozen identities retained. Author full texts not recovered by this reviewer; direct remote blob fetches returned 404."
+  },
+  "incomplete_prior_work": [
+    "The reviewer's source-identities.json and frozen.json were not completed/confirmed before the execution environment disconnected.",
+    "The review body was drafted before those prospective accompanying metadata files. Its final sentence about the accompanying ledger/freeze must be read with this explicit recovery status; it is not evidence that they were subsequently completed.",
+    "The interrupted build-review-metadata.py write may or may not have landed; no assertion of its existence is made.",
+    "Original author 19 artifact / 10 source checks were completed before the outage, but the final reviewer freeze recheck was not completed."
+  ],
+  "IH_status": "IH author414/ledger210/freeze120 exact full original text is no longer visible in current context or known functions stores; no reconstruction from its summary attempted.",
+  "no_ref_mutation": true,
+  "no_repository_path_update": true,
+  "mathematical_checker_runs": 0
+}
