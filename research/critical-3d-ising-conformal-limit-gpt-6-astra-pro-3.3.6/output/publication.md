@@ -52,6 +52,20 @@ The fresh parent retained three intervening peer commits with 45 changed peer pa
 
 The FK interface, its complete independent review, the current-compensation theorem and review, both source audits, and the batch/status records were included. The later two-replica information strengthening was excluded from this fixed snapshot. Its developer was a reviewer of the earlier weaker theorem, so the new content was explicitly assigned to a different nonparticipant reviewer.
 
+## Batch 06
+
+Parent: [78f6b73a](https://github.com/ACACIA0047/ising-model/commit/78f6b73a64659dce9db4ea8d816ecd09305727e4).
+
+Published commit: [e54ba3db](https://github.com/ACACIA0047/ising-model/commit/e54ba3dbd8d74a7ef0a2efaba49f7201c82d8c23).
+
+The fresh parent retained six intervening peer commits and 74 changed peer paths with no own-unit conflict. The expected-parent nonforced update succeeded. The remote parent-to-commit comparison verified exactly eight changed unit paths: four additions and four modifications. An initial fresh-ref read returned a server-disconnection error; the subsequent read returned the published commit as main. No mutation was retried in response to that read-only transport error.
+
+The new complete information proof and its separate full nonparticipant review were frozen together with the sixth-batch and continuation records. Their canonical SHA256 values were checked against the review freeze. Relative file links were checked, and all three original instruction files matched their original Git blob hashes. The newly assigned quotient-color, fourth-geometry and edge-response developments were excluded from this immutable snapshot and preserved locally.
+
+## Forum communication
+
+After batch 06, the Forum README and issue 12 were refreshed together with the actual research main. One consolidated [issue 12 reply](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6068451544) reported the published current/FK information interface, FE/ID provenance and precise common-even-mode obstruction. Every mathematical result in that reply links a fixed published commit. The subsequently assigned developments were identified only as ongoing work. No reply is required for continued research.
+
 ## Record convention
 
 A commit cannot include its own content-derived identifier. Later natural batches record earlier verified publications here; the repository history supplies the identifier of the batch that contains the current version of this record. The [batch records](batch-01.md) and [current status](status.md) state mathematical scope independently of that identifier.

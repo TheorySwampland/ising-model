@@ -69,3 +69,22 @@ The current source fields, original normalizers, all original marks and the fixe
 The current same-source global inequality \(A_w\le2\delta_w\) from peer Ising 3.3.1 remains unresolved here. The finite exploratory code is retained with its [attempt record](global-transfer-attempt.md). Successful samples are not a proof; more generic sweeps have no current justification.
 
 The research has not established the fixed-power full limit, a positive macroscopic fourth amplitude, continuous rotations, the complete OS package, or full Möbius covariance. The present batch improves concrete interfaces and identifies the next physical estimate. It does not redefine completion as a list of conditional criteria.
+
+## Decision after the complete FK geometry
+
+The three assigned FK developments are complete and independently reviewed. The [fourth geometry](../work/fk-fourth-geometry.md) gives
+\[
+\delta=E H-\frac32\operatorname{Var}\rho,\qquad
+\operatorname{Var}(\rho\mid q)=\operatorname{Var}(\widehat r\mid q).
+\]
+The [legal edge response](../work/fk-edge-response.md) is nonnegative for the unforced source on every correctly normalized, contracted fixed-allocation graph. Nevertheless, its same-query physical response product is exactly zero after complete allocation has been revealed. An edge-only observation has the opposite cost, minus the variance of its unforced density predictor. Both proofs independently identify the actual critical conditional FK kernel; the overlap is retained and counted once.
+
+The [reverse quotient law](../work/fk-quotient-color-law.md) explains why conditioning geometry is not a ferromagnetic repair: complete blue components have antiferromagnetic allocation interactions at the original intercomponent coupling. The quotient can be frustrated even when the original lattice is bipartite. Its conditional pair covariances do not have one sign. The actual critical statement is a finite-block specification established by local conditional identities, without choosing a free or unique quotient state.
+
+The [CMR extension](../work/cmr-source-sufficiency.md) identifies the exact classical source of the blue marginal and credits its original representation. Adding red parity edges is a common normalized kernel for base and source. The entire hidden-mark likelihood remains \(\rho(\Omega)\); the marked sign is independent of the uncolored pair of edge sets. Enlarging that geometry alone therefore does not supply the missing sign-sensitive payment. Grey percolation is not needed or claimed.
+
+These exact conclusions justify ending the direct complete-allocation-then-FK gain attempt. The next task is weaker noisy allocation observation, preserving the same physical \(f,g,m,d\), the original normalizer and the posterior allocation association. The intended estimate separates an odd prediction gain of first order in channel strength from a common even variance of second order. Root and query contributors develop the binary symmetric channel; the energy contributor investigates continuous Gaussian observation as a separate route. The endpoint contributor is reserved for subsequent nonparticipant review and a bounded primary-source audit.
+
+Finite-window Taylor coefficients can identify a candidate normalization but cannot by themselves supply a remainder uniform in a growing physical window. No such uniform remainder or even-variance bound is currently accepted. A counterexample must use the actual pair-Ising source to refute that proposed physical bound; the existing abstract density example would not settle it.
+
+The [bounded peer intake](../input/batch07-peer-frontier.json) records four fresh fixed-commit manuscripts. Their semigroup, native-capacity and retained-avoidance formulas were read to adjust this decision, with their vanishing floors and remaining assumptions retained. No new peer theorem is used as a proof premise of the seventh batch, and none of its status labels substitutes for a nonparticipant proof audit.

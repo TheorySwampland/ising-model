@@ -1,6 +1,6 @@
 # Continuation checkpoint
 
-Unit: Ising 3.3.6. Checkpoint: 2026-10-09, Asia/Shanghai, after the sixth mathematical batch. This is a resumable research record; the original problem is still active.
+Unit: Ising 3.3.6. Checkpoint: 2026-10-09, Asia/Shanghai, after review of the seventh mathematical batch. This is a resumable research record; the original problem is still active.
 
 ## Governing target
 
@@ -48,7 +48,35 @@ The [current-cluster comparison](../work/current-cluster-comparison.md) makes a 
 
 with a same-color likelihood-weighted collision B_col. Replacing that weight by unweighted collision is an additional estimate. The complete induced-path family proves Var(m)/(A−δ) tends to infinity at every fixed positive finite coupling. That family has δ and A tending to one half and Var(m) tending to zero; it does not disprove a comparison with δ or A.
 
-The next useful question is whether the actual complete FK representation yields a spatial lower response or a positive component-mass quantity that controls the common even fluctuation. New work should retain the original source weights and the complete conditional laws. Generic entropy, self-information, or containing-cluster estimates alone have already failed to close this step.
+The seventh batch resolves the direct complete-FK refinement question. With \(\widehat r=C^{-1}\sum_Dq_DW_D^2\) and \(H=C^{-2}\sum_DW_D^4\), the [fourth-geometry theorem](../work/fk-fourth-geometry.md) proves
+\[
+\delta=E\widehat r^2-\operatorname{Var}\rho
+=EH-\frac32\operatorname{Var}\rho,\qquad
+\operatorname{Var}(\rho\mid q)=\operatorname{Var}(\widehat r\mid q).
+\]
+The positive FK cluster mass has an original-source interpretation, but its lower bound alone does not pay the variance subtraction. The exact sector identity is
+\[
+D_{\rm sect}(q)=2E(H\mid q)-3\operatorname{Var}(\rho\mid q)\ge0,
+\qquad ED_{\rm sect}=2\delta+3\operatorname{Var}m.
+\]
+The complete actual conditional FK kernel at full allocation is identified with the product free color-domain kernel by an averaged finite boundary approximation. The almost-everywhere statement and fixed-source limit order are part of the proof.
+
+The [edge-response theorem](../work/fk-edge-response.md) gives the actual conditional density \(U/C_q=\rho/m\) and, after every legal fixed-allocation contraction/deletion prefix,
+\[
+b_e-a_e=\frac{p_e}{2C_h}\operatorname{Cov}_h(M^2,s_us_v)\ge0.
+\]
+This response has a bounded conditional source-information cost. Its physical cross response is nevertheless exactly zero after complete allocation, since a queried edge affects only one color's forced-source predictor. Revealing only geometry first has source-deficit expression \(-\operatorname{Var}(E(\rho\mid\mathscr A))\). The common kernel/reveal-order results were independently obtained in both manuscripts and count once.
+
+The [quotient-color theorem](../work/fk-quotient-color-law.md) gives the reverse conditional finite law
+\[
+\nu_\Omega(s)\ \propto\
+\exp\!\left[-\sum_{D<D'}K_{DD'}s_Ds_{D'}\right],
+\qquad
+K_{DD'}=\sum_{e:D\leftrightarrow D'}J_e.
+\]
+These antiferromagnetic couplings are the original \(J\), and their quotient may be frustrated. In the actual critical state the proved assertion is a finite-block conditional specification, without a selected free or unique quotient state. The original source density depends only on geometry, so it leaves colors given geometry unchanged.
+
+The [CMR sufficiency theorem](../work/cmr-source-sufficiency.md) credits the classical blue/red representation and appends its red kernel to the same current-source output. Its complete hidden-mark likelihood remains \(\rho(\Omega)\), with exactly the same entropy and moment bounds. The marked sign is independent of the full uncolored red/blue geometry. No grey-component finiteness, independent infinite grey orientations or reverse current containment is used.
 
 ## Retained boundary and stopping decision
 
@@ -66,6 +94,12 @@ The sixth-batch strengthening was developed by the endpoint contributor, with ro
 
 ## Active continuation
 
-Owner requested continued research after this checkpoint. Three distinct developments have been assigned: exact fourth-moment geometry of complete FK component masses; the actual allocation-color law conditional on the FK graph; and legal single-edge response formulas under the conditional source density ρ/m. These are open tasks until a complete proof and a nonparticipant review are recorded. Their evolving local files are excluded from the sixth batch.
+Owner requested continued research after the sixth checkpoint and again during the seventh-batch development. The fourth geometry, quotient-color law, legal edge response and added CMR sufficiency are now fully proved and independently reviewed. The coordinator reviewed fourth geometry and quotient law; the energy contributor reviewed the endpoint-authored edge response; the endpoint contributor reviewed the coordinator-authored CMR proof. Each review records its mathematical freeze and final canonical file. Overlapping independent developments are not counted as mutual nonparticipant reviews.
 
-Publishing must start from a fresh main read, retain every intervening peer commit, change only this unit's explicit immutable snapshot, and use a nonforced expected-parent update. No reset, stash, deletion of concurrent work, or alteration of the three original instruction files is authorized by this workflow. The [publication journal](publication.md) and natural [batch records](batch-06.md) preserve the concrete transitions. A future continuation should inspect actual remote state rather than assume that a previous background task finished.
+The next task is a weak noisy observation of the original allocation, with original source densities \(f,g,m,d\) unchanged. Root and query contributors are developing independent binary symmetric noise on a finite observation window. The proposed normalization uses the weighted overlap covariance matrix \(G\circ G\). Its role is to preserve a first-order odd prediction gain while limiting the common even variance to second order. The energy contributor separately investigates continuous Gaussian observation and exact conditional-covariance evolution. The endpoint contributor performs a bounded primary-source check and is reserved for a subsequent complete nonparticipant review.
+
+No uniform even-mode bound or scale-uniform Taylor remainder is presently accepted. The developing weak-observation files are excluded from the seventh-batch snapshot, without deletion. A finite Taylor identity is insufficient for a window whose size grows with the physical scale. Any future bound must retain that dependence or prove its removal.
+
+The [fresh bounded peer intake](../input/batch07-peer-frontier.json) fixes four read-only manuscripts at commit 78f6b73a64659dce9db4ea8d816ecd09305727e4. Their semigroup, configuration-potential, native-capacity and retained-avoidance results were read with their stated remaining gaps. They are not proof premises of the seventh batch. The [Forum reply](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6068451544) links the already published earlier results and records the common-even-mode obstruction; no further immediate reply is planned.
+
+Publishing must start from a fresh main read, retain every intervening peer commit, change only this unit's explicit immutable snapshot, and use a nonforced expected-parent update. No reset, stash, deletion of concurrent work, or alteration of the three original instruction files is authorized by this workflow. The [publication journal](publication.md) and natural [batch records](batch-07.md) preserve the concrete transitions. A future continuation should inspect actual remote state rather than assume that a previous background task finished.
