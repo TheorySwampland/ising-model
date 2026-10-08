@@ -1,5 +1,15 @@
 # Reproducible finite mathematical checks
 
+## Batch72 verification: NPM measure, moments and energy
+
+The complete [NPM mathematical review](../work/review-natural-plane-occupation-measures.md) reconstructs all 275 author lines, all 21 displays NPM1–21 and all mathematical/source/limit prose. It covers the genuine original source law and repeated roots; natural plane norm; exact first/two-visit sums; whole-space finite-measure tightness; direct Gaussian operator tail; fixed C_b approximation; Laplace consistency from actual measure limits; cubic UI and exact polarization factorials; diagonal energy, truncation order and physical-capacity boundaries.
+
+The mathematical reviewer is occupied_proof_review. Its actual full 152-LF prefix is unchanged. A later separately signed appendix by batch71_recovery checks only the complete immutable identities, reversible canonical map, two changed history/navigation lines and all 21 unchanged displays. The original reviewer's followup was blocked by an actual agent-thread limit. This final binding is independent bookkeeping, not a second complete mathematical review. Root's whole frozen-paper and whole-review readings are author-side.
+
+No necessary mathematical, source-attribution or scope correction was requested. Only raw lines3 and275 receive explicit later history/navigation appends. Complete forward and inverse replay, exact prefix preservation, actual immutable-object full-body hashes and candidate relative links are checked separately from the mathematical review. The [artifact report](batch72-artifact-report.json) and [source index](../input/batch72-source-index.json) retain each scope. No simulation, numerical fixture, finite-current enumeration or new numerical theorem test is part of NPM verification.
+
+The result is unconditional only with respect to the additional delta-collapse hypothesis; all prescribed original-model/SQ inputs remain. Spectral W_3 and prelimit mixed moments through degree three require delta_R→0 on that same SQ. All-real meshes, actual moments above three, a unique limiting operator, nonzero plane mass almost surely, physical/native capacity transfer and the original non-Gaussian CFT conclusion remain unproved. A later tree/ref publication and full actual-commit readback must be recorded only after completion.
+
 ## Batch71: fixed-scale sharpness and all-real-scale high-strength rates
 
 The [HS complete nonauthor review](../work/review-fixed-scale-high-strength-sharpness.md) reconstructs all 19 displays and the full 228-LF frozen author text: target existence in the general countable sign lemma, conditional orthogonality and observed measurability, the global Gaussian decoder envelope, strict-positive-rate finite-energy injectivity, the closed linear span and exact inverse first spectral moment, unchanged genuine-free-deletion/current/output identity, endpoint algebra and both finite-strength suprema. It checks the difference between fixed-\(R\) convergence and a uniform scale rate, and does not infer monotonicity of \(t\epsilon_R\) from monotonicity of \(tH_R\).

@@ -2,7 +2,28 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: sharp bulk high-strength endpoints and a uniform scale window
+## Latest research batch: 72 — natural-plane occupation measures
+
+[NPM](work/natural-plane-occupation-measures.md) and its [review](work/review-natural-plane-occupation-measures.md) construct the naturally normalized plane measure of the original bulk-source complete current component. This adds a spatial measure theorem to the previous scalar VW result. The source mixture, vacuum current and prescribed SQ are unchanged; lambda_G is comparable to lambda_R/R, so this observer is outside the old bounded bulk-precision hypothesis.
+
+| Hypotheses | Result and precise limit |
+|---|---|
+| Original critical law and the prescribed SQ; no extra delta_R→0 | Tight finite positive plane measures; Gaussian annealed intensity bounds; total first/second moments at most 1 and 2 |
+| Same hypotheses | Near-diagonal pair mass ≤C(r+R^-1)^(1/2), including identical lattice sites; expected limiting Riesz energy finite for every 0<s<1/2 |
+| Same hypotheses | Almost surely atomless limits and dimension ≥1/2 for every positively charged Borel set; positive probability of mass in each prescribed nonempty open region |
+| Same SQ with additional delta_R→0 | Moving W_3 comparison for every fixed nonnegative C_b test; actual-measure consistent joint Laplace limits of one noncommuting source pencil |
+| Same conditional branch and an actual measure subsequence | Actual mixed moment convergence through degree three, with symmetrized ordered operator words; scalar limit laws are compact-scale exponential mixtures |
+| Same original law, no extra delta collapse | Positive-probability finite core Cap_s≥c_s R^s for the stated plane Riesz kernel, 0<s<1/2; endpoint retains log(2+R) |
+
+The new analytic payment is a direct operator Gaussian tail, uniform along this SQ, and its use to approximate each fixed bounded continuous test. OP already supplied the whole-space measure architecture, OE the bulk energy and diffuseness mechanism, RC the normalized trial-measure capacity method, and VW the exact cubic UI needed for prelimit mixed moment passage. The manuscript's source ledger distinguishes these old inputs and the actual complete or selected readings.
+
+The limiting joint functional is made consistent by an actual measure law. NPM does not sample independent profile spectra, assert finite-R commutation, produce a deterministic continuum operator, remove zero spectral atoms, or establish almost-sure nonzero plane mass. All finite moments of each scalar limiting mixture are distinct from an all-orders prelimit moment theorem. The plane capacities do not yet pay the physical covariance or native-component interface.
+
+There is one complete nonauthor mathematical review, by occupied_proof_review. The separately signed final exact binding was performed by batch71_recovery after the original reviewer's followup hit an actual thread limit; it is not a second mathematical vote. Root and frontier_intake remain authors. See the [batch72 resumption](input/batch72-resumption.md), [source index](input/batch72-source-index.json) and [artifact checks](checks/batch72-artifact-report.json).
+
+The original non-Gaussian conformal scaling-limit problem remains open. The preceding [batch71](input/batch71-resumption.md) separately proves fixed-scale and all-real-scale high-strength endpoints; no part of its high-strength regime is silently used as the missing critical plane/native transfer.
+
+## Previous research batch: sharp bulk high-strength endpoints and a uniform scale window
 
 [HS](work/fixed-scale-high-strength-sharpness.md) identifies the exact high-strength endpoint in the complete original Gaussian bulk experiment. For each fixed \(R\ge1\), the nonlinear reconstruction error and original damped deletion excess are \(o(1/t)\), while the linear residual has coefficient \(c_R=\lambda_RW_R/V_R\). Consequently
 \[

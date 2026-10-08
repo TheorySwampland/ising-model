@@ -8,7 +8,40 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
-### Current continuation: batch 71
+### Current continuation: batch 72
+
+Research date: 2026-10-08 UTC. Resume from the actually published batch71 research **ad52bd5bc2fa570b3179a14ac0f88933f8fa784c** and handoff **c9944366f9ac6b5638989af62821d8ec0cfbe0e9**, tree **7b9622c8e09acc91c1b108979f7b1c85a72e06af**, with **904 own files**. The [batch71 receipt](output/batch71-publication.json) records all 14 research bodies /1,531,187 B matching at 18:49:31 UTC. Its two-file handoff matched at 18:49:49. This is the preparation baseline; publication must refresh actual main and preserve every undeclared peer leaf.
+
+The new [NPM manuscript](work/natural-plane-occupation-measures.md), with its [complete review and separately signed final binding](work/review-natural-plane-occupation-measures.md), advances from scalar natural-plane mass to an actual random measure on the whole plane. Its original law remains the Gaussian bulk ordered-source mixture, one sourced current and one independent vacuum current, with their complete marked component C. Its scales remain the previously specified SQ. No observer profile changes that source law. Write a_R(i)=exp(-|i_parallel|²/(2R²)), lambda_G=||sqrt(a_R)G_P sqrt(a_R)|| comparable to lambda_R/R, and
+\[
+ \mu_R=\sum_{i\in C\cap P}\frac{a_R(i)}{\lambda_{G,R}}\,
+               \delta_{i_\parallel/R}.
+\]
+The plane-to-bulk precision ratio is of order R, so the earlier bounded-height bulk observer theorem alone does not apply.
+
+**Without additionally assuming delta_R tends to zero**, NPM proves tightness in the weak space of finite positive plane measures, annealed Gaussian upper/lower intensity bounds, E mu_R(1)≤1 and E mu_R(1)²≤2. It retains all diagonal atoms and obtains
+\[
+ {\mathbb E}(\mu_R\otimes\mu_R)\{|x-y|_\infty\le r\}
+ \le C(r+R^{-1})^{1/2},\qquad 0\le r\le1.
+\]
+For every fixed 0<s<1/2 the regularized energies are uniformly bounded, and every actual measure limit has E I_s(mu)<infinity. Such a limit is almost surely atomless and every positively charged Borel set has Hausdorff dimension at least 1/2. Each fixed nonempty open region receives positive mass with positive probability. This does not assert that the random measure is nonzero almost surely or has full support.
+
+**On an additional hypothetical delta_R→0 branch of that same SQ**, NPM uses the published VW cubic endpoint and a direct Gaussian operator cutoff to reach every fixed nonnegative bounded continuous test g. Its mass is asymptotically W_3-close to the source-spectral exponential mixture for A_R(g). Along any actual measure subsequence,
+\[
+ {\mathbb E}e^{-\mu(g)}
+   =\lim_R\langle v_R,(I+A_R(g))^{-1}v_R\rangle.
+\]
+Finite nonnegative linear combinations of fixed tests give a consistent joint Laplace description because an actual measure limit already exists. No simultaneous spectrum of the noncommuting finite-R operators is assumed. Actual mixed moments pass through degree three; their comparison is the sum over all ordered operator words indexed by permutations. Each scalar limit has all finite moments, which does not pay prelimit moment convergence above three.
+
+The same spatial estimates give, for every fixed s<1/2, a positive original-law probability of Cap_s(C∩B_R^P)≥c_s R^s for the explicitly defined regularized lattice Riesz kernel. At s=1/2 the budget retains a logarithm. This is not the physical Ising prediction capacity and the native-to-complete subset relation does not transfer a lower bound to the native component.
+
+Old ingredients remain credited: [OP Section8](work/bounded-precision-occupation-spectral-mixtures.md) gives the bulk measure/noncommuting architecture; peer333 OE the bulk energy/diffuseness method; peer335 RC the finite trial-measure capacity argument; [VW](work/natural-plane-cubic-wasserstein-completion.md) the scalar plane W_3 and cubic UI. The new direct uniform operator tail handles the growing plane precision and the passage to fixed C_b tests. All 21 original displays and all original proof/source prose survive the two explicit history/navigation appends.
+
+Root and frontier_intake are authors. occupied_proof_review supplied the one complete nonauthor mathematical review. After its followup was blocked by an agent-thread limit, batch71_recovery independently checked only the exact final canonical binding and signed its own appendix, preserving the entire actual raw-review prefix. It is not a second mathematical review. The [resumption](input/batch72-resumption.md), [source index](input/batch72-source-index.json) and [artifact report](checks/batch72-artifact-report.json) record the exact identities, source-reading scopes and later preservation acts.
+
+**The original target is OPEN.** Fixed pure-power normalization, a full all-real-mesh law with all Schwartz mixed moments, a positive original-model non-Gaussian/Binder floor, uniqueness and full conformal covariance have not been obtained. The next research must pay the original-law boundary/native interface or another original-model gate. The auxiliary inverse-matrix exploration and ongoing averaged boundary correction audit are not premises of NPM and are not claimed as solved results here.
+
+### Previous continuation: batch 71
 
 Publication completed: research commit **ad52bd5bc2fa570b3179a14ac0f88933f8fa784c**, tree **4152fdb15b7885d27f29c3c63025b870502126a0**. All **14 changed files /1531187 bytes** matched in complete actual-commit readback at **2026-10-08 18:49:31 UTC**. The full tree audit found **903 own files** and preserved all 7 intervening peer commit(s)' 21 changed paths. See the [publication receipt](output/batch71-publication.json). This subsequent two-file handoff is verified separately after writing.
 
