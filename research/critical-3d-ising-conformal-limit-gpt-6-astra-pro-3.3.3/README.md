@@ -8,6 +8,21 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 最新 SQ 五次结果：完整增益受 Binder 缺陷控制
+
+[BQR](work/square-root-scale-binder-quintic.md)与[新的完整非作者审查](work/review-square-root-scale-binder-quintic.md)在原 SQ 半径 \(R=\lfloor n/16\rfloor\)、原 Gaussian 目标和原 rational 独立完整 mask 上证明
+\[
+\frac{E_B(\|P_{5,B}X_R\|^2-\|P_{1,B}X_R\|^2)}
+{\alpha^3V_R}
+\le C\{\delta_R^{2/3}+\alpha^2\delta_R^{2/3}(1+\log(1/\delta_R))+R^{-1}\},
+\qquad0<\alpha\le\alpha_0.
+\]
+共同尺度阈值独立于正强度；完整优化系数允许依赖整个 mask。正源 Lee–Yang 六阶 Gaussian deficit 给绝对六累积量的一阶 Binder 质量，SQ 四边路径插值保留端点对数，六环和所有回归contact经原概率权重计数。AP 同 law 上界控制全部三次消去，DS 用真正第五 Schur；坏 mask 整体仅付一次方差成本。
+
+这一完整五次上界没有提供正增益、正 Binder 幅度、所有实尺度或任意预定子序列的交集。此前 QF 的全实尺度、一般非负目标结论继续保留其不同范围。peer BR 先公开的 cubic \(2/3\) 结果明确归属；SQ 蕴含其抽象尺度包络，但不识别不同 record 列表，也不推出 compact-target 五次扩展。
+
+[来源与恢复说明](input/sq-quintic-source-audit.md)、[精确 manifest](input/sq-quintic-source-manifest.json)、[30文件恢复核验](input/sq-quintic/recovery-record.json)及[第41批实际发布回读](input/publication-batch41.json)已保存。原公开批次40、41按固定远端精确恢复；旧未公开 BQ 未假定保存，本批是新身份重建和新完整审查。完整后验次数尾、CP17、正幅度、固定纯幂全场 F 与完整 SCT 仍开放。
+
 ## 最新完整五次结果：同一 mask 的三次消去项已受控
 
 [QF](work/full-mask-quintic-budget.md)和[完整非作者复核](work/review-full-mask-quintic-budget.md)在原始临界 Ising state、原 rational 独立 Gaussian-profile bulk mask 中，对任何确定非负可和 spin-linear target 证明

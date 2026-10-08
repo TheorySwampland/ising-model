@@ -2,7 +2,22 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
-更新：2026-10-08 UTC，AP／QF／FI／DI及完整复核通过。原完整mask下，任意非负可和原自旋源的≤5相对≤1增益≤CV[α³(1+ε_N)+α²N/λ]；在N/λ≤α≤α₀为O(α³V)。Appell逐mask闭合peer FS20完整三次消去项；共享直接预算明确归属先公开的FS独立结果。全次数加权响应界已证但不能闭合posterior尾，SQ/Binder五次与collision几何候选另审。实际正幅度、CP17、固定纯幂全场F与完整SCT仍缺。**原始联合问题尚未解决。** [完整题面](../input/problem.md)与[本批来源](../input/quintic-chain-source-audit.md)明确范围。
+更新：2026-10-08 UTC，BQR完整新重建与新的非作者审查通过。原同源Gaussian、原rational完整mask在同一SQ上的完整≤5相对≤1增益／(α³V)≤C[δ^(2/3)+α²δ^(2/3)(1+log(1/δ))+R⁻¹]，共同尾部覆盖全部正α≤α₀。公开批次40、41的30文件按固定远端精确恢复，旧未发布BQ以实际新稿和新审查接续。完整后验能量通道比较另审；实际正幅度、全部次数尾、CP17、固定纯幂全场F和完整SCT仍缺。**原始联合问题尚未解决。** [本批来源与恢复](../input/sq-quintic-source-audit.md)保留准确边界。
+
+## 最新 SQ 五次结果：完整增益受 Binder 缺陷控制
+
+[BQR](../work/square-root-scale-binder-quintic.md)与[新的完整非作者审查](../work/review-square-root-scale-binder-quintic.md)在原 SQ 半径 \(R=\lfloor n/16\rfloor\)、原 Gaussian 目标和原 rational 独立完整 mask 上证明
+\[
+\frac{E_B(\|P_{5,B}X_R\|^2-\|P_{1,B}X_R\|^2)}
+{\alpha^3V_R}
+\le C\{\delta_R^{2/3}+\alpha^2\delta_R^{2/3}(1+\log(1/\delta_R))+R^{-1}\},
+\qquad0<\alpha\le\alpha_0.
+\]
+共同尺度阈值独立于正强度；完整优化系数允许依赖整个 mask。正源 Lee–Yang 六阶 Gaussian deficit 给绝对六累积量的一阶 Binder 质量，SQ 四边路径插值保留端点对数，六环和所有回归contact经原概率权重计数。AP 同 law 上界控制全部三次消去，DS 用真正第五 Schur；坏 mask 整体仅付一次方差成本。
+
+这一完整五次上界没有提供正增益、正 Binder 幅度、所有实尺度或任意预定子序列的交集。此前 QF 的全实尺度、一般非负目标结论继续保留其不同范围。peer BR 先公开的 cubic \(2/3\) 结果明确归属；SQ 蕴含其抽象尺度包络，但不识别不同 record 列表，也不推出 compact-target 五次扩展。
+
+[来源与恢复说明](../input/sq-quintic-source-audit.md)、[精确 manifest](../input/sq-quintic-source-manifest.json)、[30文件恢复核验](../input/sq-quintic/recovery-record.json)及[第41批实际发布回读](../input/publication-batch41.json)已保存。原公开批次40、41按固定远端精确恢复；旧未公开 BQ 未假定保存，本批是新身份重建和新完整审查。完整后验次数尾、CP17、正幅度、固定纯幂全场 F 与完整 SCT 仍开放。
 
 ## 最新完整五次结果：同一 mask 的三次消去项已受控
 
