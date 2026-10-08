@@ -1,0 +1,104 @@
+{
+  "created_at_utc": "2026-10-08T21:31:15.317463+00:00",
+  "reviewer": "/root/transport_review",
+  "decision": "PASS; no mandatory correction",
+  "review_object": "SF v1, complete SF1-SF21 and all boundary/limit prose.",
+  "roles": {
+    "foundation_audit": "Author-side subdivision/FK and Curie-Weiss comparison.",
+    "root": "Author-side exact subdivision probability and Hubbard expansion.",
+    "transport_review": "Complete nonauthor reviewer; no pre-freeze contribution."
+  },
+  "complete_fresh_reads": [
+    "subdivision-fk-even-mode-counterexample.md: 257 LF",
+    "subdivision-fk-even-mode-counterexample.sources.json: 40 LF",
+    "subdivision-fk-even-mode-counterexample.freeze.json: 39 LF",
+    "check_subdivision_fk.py: 179 LF",
+    "subdivision-fk-exact-checks.json: 29 LF",
+    "FI canonical main: 236 LF",
+    "FI complete existing review: 201 LF"
+  ],
+  "analytic_checks": [
+    "Original base spin-product law versus source-biased output law; SF4 fourth-moment identity.",
+    "Exact effective core law under private-path subdivision and unchanged original V/D4/delta.",
+    "SF8 conditional parity probabilities including r=+1, r=-1, unequal products and L=1.",
+    "Entire fine allocation conditional law; broken-path zero-field factors and strong-coupling finite-core variance convergence.",
+    "Fixed-beta integrated Hubbard expansion, normalizer division and exact cumulant transfer constants.",
+    "True allocation balance, finite FK conditional edge probabilities and independent-edge lower coupling.",
+    "Truncated random-graph exploration/Fatou and independently reconstructed Poisson progeny moments.",
+    "Both color classes counted with original normalization; SF19/SF20 ratio and beta then N then L selection.",
+    "Unrestricted finite-model scope and absence of any actual fixed-coupling cubic/full-Gaussian or NS conclusion."
+  ],
+  "identity_checks": {
+    "frozen_author_objects": 4,
+    "ledger_sources": 2,
+    "preserved_objects_including_author_freeze": 7,
+    "all_original_copy_matches_at_final_freeze": true,
+    "record": "identity-verification.json",
+    "not_mathematical_tests": true
+  },
+  "execution": {
+    "reviewer": "/root/transport_review",
+    "independent_replay_count": 1,
+    "command": "uv run python subdivision-fk-review/replay/check_subdivision_fk.py",
+    "exit_code": 0,
+    "status": "PASS",
+    "frozen_author_report_byte_equal": true,
+    "bytes": 1076,
+    "lf": 29,
+    "cr": 0,
+    "sha256": "2abcad315d4032f03a0a705bc822f795ddbde8ed90b7ea30b35a69da358726cf",
+    "git_blob": "935cc43576f2f79381b2efca40817a356435ae68",
+    "additional_mathematical_programs": 0,
+    "scope": "One unchanged exact triangle fixture replay, not an asymptotic or critical-model numerical test. The frozen JSON author_side_only field remains unchanged; this separate record identifies the independent replay."
+  },
+  "source_read_scope": [
+    {
+      "source_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/fk-source-information-sharpening-review.md",
+      "original_local_path": "/workspace/scratch/028fc82c1e64/averaged-transport-application/allocation-fk-counterexample/sources/fk-source-information-sharpening-review.md",
+      "preserved_path": "/workspace/scratch/028fc82c1e64/subdivision-fk-review/author-packet/sources/fk-source-information-sharpening-review.md",
+      "commit": "e54ba3dbd8d74a7ef0a2efaba49f7201c82d8c23",
+      "identity": {
+        "bytes": 14019,
+        "lf": 201,
+        "cr": 0,
+        "sha256": "d044b938824b186ad78376b0eb38347cd82e3aa15f1faf7034be35b22fea7c3c",
+        "git_blob": "cdef0deb5c5877a330ae596b488b8bec46900a46"
+      },
+      "reviewer_current_read": "Complete body freshly displayed and read.",
+      "reviewer_raw_LF_range": [
+        1,
+        201
+      ],
+      "adopted_scope": "Finite original spin/coin construction and conditional component signs; no newly certified infinite-current completion or primary ancestry."
+    },
+    {
+      "source_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/fk-source-information-sharpening.md",
+      "original_local_path": "/workspace/scratch/028fc82c1e64/averaged-transport-application/allocation-fk-counterexample/sources/fk-source-information-sharpening.md",
+      "preserved_path": "/workspace/scratch/028fc82c1e64/subdivision-fk-review/author-packet/sources/fk-source-information-sharpening.md",
+      "commit": "e54ba3dbd8d74a7ef0a2efaba49f7201c82d8c23",
+      "identity": {
+        "bytes": 13120,
+        "lf": 236,
+        "cr": 0,
+        "sha256": "1f4d525ac80ac392a80e4d21e242d5db32076ad2cb3620afc8353f355166453f",
+        "git_blob": "5e7f1f8cc27d64d44dc77b23969946532a8b8308"
+      },
+      "reviewer_current_read": "Complete body freshly displayed and read.",
+      "reviewer_raw_LF_range": [
+        1,
+        236
+      ],
+      "adopted_scope": "Finite original spin/coin construction and conditional component signs; no newly certified infinite-current completion or primary ancestry."
+    }
+  ],
+  "scope_limits": [
+    "Author reports one original checker execution; reviewer independently executed the same unchanged code once.",
+    "No additional mathematical program, parameter scan, symbolic checker, current truncation or ancestor-checker run.",
+    "Prior FA task read selected CCC path/scope ranges, not the whole CCC general coloring-kernel proof; no fresh full CCC review.",
+    "Author-listed query-even-mode/tree-threshold/query-bridge/global-transfer-attempt bodies were not freshly read for SF; they are contextual author deduplication.",
+    "The FI review's canonical status delta was read, not independently reconstructed from historical raw objects.",
+    "No new remote fetch, entire external-paper reading or literature-wide priority claim.",
+    "One SF independent review vote only. No original critical conformal-limit completion."
+  ],
+  "mutations": "Only independent scratch review directory written; author, peer/unit and remote objects unchanged."
+}

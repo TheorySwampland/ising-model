@@ -1,0 +1,149 @@
+{
+  "schema": "MP-postfreeze-peer336-batch08-source-map-v1",
+  "repository": "ACACIA0047/ising-model",
+  "commit": "ef6a2f7b264e1d87250f3a842d6bcb09d12ab6f2",
+  "tree": "c5a9d28cc85d2e5e73d93ee92d566a27a13fc8a5",
+  "parent": "dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef",
+  "commit_time": "2026-10-08T21:34:16Z",
+  "commit_message": "research(ising-3.3.6): prove weak allocation observation and directional bounds\n\nKeep the original critical source and exact posterior normalizers. Prove BSC and Gaussian odd projection bounds, finite-strength response and filtering identities, source-adapted overlap normalization, and averaged covariance budgets. Add uniform all-order directional Laplace bounds with the original square-root source factor, and connect the full Gaussian spatial source to the actual two-point and bubble ratio without assuming an exponent.\n\nRetain an independently replayed exact K64 certificate against a pathwise covariance ceiling, plus two physical block calibrations showing why isolated inverse-density and unweighted numerator bounds lose exact posterior cancellation. All six manuscripts have complete nonparticipant reviews with mathematical freezes and canonical hashes. The uniform averaged even estimate, nonvanishing spatial ratio, and full original conformal-limit problem remain open.\n\nFreeze 24 own-unit files only. Preserve eight intervening peer commits and 179 peer paths on the current parent, every original instruction file, and concurrent later connected-observation and scalar-channel work outside this snapshot.",
+  "source_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/",
+  "sources": [
+    {
+      "path": "work/weak-observation-gaussian-source.md",
+      "sha": "fe3991afd1fad7ddba8c4eff7e912d1d83a79382",
+      "display_url": "https://github.com/ACACIA0047/ising-model/blob/ef6a2f7b264e1d87250f3a842d6bcb09d12ab6f2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/weak-observation-gaussian-source.md",
+      "file": "sources/weak-observation-gaussian-source.md",
+      "read_scope": "Complete text read at fixed commit, including all displayed formulas, scope and review metadata; no checker execution.",
+      "identity": {
+        "bytes": 11962,
+        "raw_LF": 210,
+        "raw_CR": 0,
+        "sha256": "0fbd8b4b89148c296f70a4780185a1bfe14edff27be1926a6e76e501030b7939",
+        "git_blob": "fe3991afd1fad7ddba8c4eff7e912d1d83a79382"
+      },
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/weak-observation-gaussian-source.md"
+    },
+    {
+      "path": "msg/weak-observation-gaussian-source-review.md",
+      "sha": "5d5f26b4888198b33ea606084bac9029806ce942",
+      "display_url": "https://github.com/ACACIA0047/ising-model/blob/ef6a2f7b264e1d87250f3a842d6bcb09d12ab6f2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/weak-observation-gaussian-source-review.md",
+      "file": "sources/weak-observation-gaussian-source-review.md",
+      "read_scope": "Complete text read at fixed commit, including all displayed formulas, scope and review metadata; no checker execution.",
+      "identity": {
+        "bytes": 9978,
+        "raw_LF": 104,
+        "raw_CR": 0,
+        "sha256": "9f716f2aa443b06befd520da0cdf11da5aa355d69c7453b791b64223445186e8",
+        "git_blob": "5d5f26b4888198b33ea606084bac9029806ce942"
+      },
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/weak-observation-gaussian-source-review.md"
+    },
+    {
+      "path": "work/weak-allocation-observation.md",
+      "sha": "d612b8f7706d4a0365ea88ad3d1fe751c9f8795e",
+      "display_url": "https://github.com/ACACIA0047/ising-model/blob/ef6a2f7b264e1d87250f3a842d6bcb09d12ab6f2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/weak-allocation-observation.md",
+      "file": "sources/weak-allocation-observation.md",
+      "read_scope": "Complete text read at fixed commit, including all displayed formulas, scope and review metadata; no checker execution.",
+      "identity": {
+        "bytes": 17074,
+        "raw_LF": 377,
+        "raw_CR": 0,
+        "sha256": "d27a602da016070fe8414283a95c9c40f8457511d0161a824dff1a059927cd9e",
+        "git_blob": "d612b8f7706d4a0365ea88ad3d1fe751c9f8795e"
+      },
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/weak-allocation-observation.md"
+    },
+    {
+      "path": "msg/weak-allocation-observation-review.md",
+      "sha": "82d67b5e29382cda7956c2b7498d544e5025fed7",
+      "display_url": "https://github.com/ACACIA0047/ising-model/blob/ef6a2f7b264e1d87250f3a842d6bcb09d12ab6f2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/weak-allocation-observation-review.md",
+      "file": "sources/weak-allocation-observation-review.md",
+      "read_scope": "Complete text read at fixed commit, including all displayed formulas, scope and review metadata; no checker execution.",
+      "identity": {
+        "bytes": 13388,
+        "raw_LF": 196,
+        "raw_CR": 0,
+        "sha256": "7ba5730906090e896103795d4384367cbbefa75182090ec63f57b2b67b2eb68e",
+        "git_blob": "82d67b5e29382cda7956c2b7498d544e5025fed7"
+      },
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/weak-allocation-observation-review.md"
+    },
+    {
+      "path": "work/gaussian-allocation-observation.md",
+      "sha": "ca43a99572cccb10993d765abb466e1a0a82b6a1",
+      "display_url": "https://github.com/ACACIA0047/ising-model/blob/ef6a2f7b264e1d87250f3a842d6bcb09d12ab6f2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/gaussian-allocation-observation.md",
+      "file": "sources/gaussian-allocation-observation.md",
+      "read_scope": "Complete text read at fixed commit, including all displayed formulas, scope and review metadata; no checker execution.",
+      "identity": {
+        "bytes": 24503,
+        "raw_LF": 406,
+        "raw_CR": 0,
+        "sha256": "11e330c27ac42e7e7aebde514a6883d0f0c1ac93cf928083429f2c649dec239c",
+        "git_blob": "ca43a99572cccb10993d765abb466e1a0a82b6a1"
+      },
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/gaussian-allocation-observation.md"
+    },
+    {
+      "path": "msg/gaussian-allocation-observation-review.md",
+      "sha": "0b30e0004b2645be19edc6869be912d91d5082a0",
+      "display_url": "https://github.com/ACACIA0047/ising-model/blob/ef6a2f7b264e1d87250f3a842d6bcb09d12ab6f2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/gaussian-allocation-observation-review.md",
+      "file": "sources/gaussian-allocation-observation-review.md",
+      "read_scope": "Complete text read at fixed commit, including all displayed formulas, scope and review metadata; no checker execution.",
+      "identity": {
+        "bytes": 18363,
+        "raw_LF": 224,
+        "raw_CR": 0,
+        "sha256": "11faa4c902e7f66397eed9651b0cfca7650bb689497993241faa4b9416dbbaa8",
+        "git_blob": "0b30e0004b2645be19edc6869be912d91d5082a0"
+      },
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/gaussian-allocation-observation-review.md"
+    },
+    {
+      "path": "work/allocation-directional-laplace.md",
+      "sha": "cf9f9bd99ef60932fd6b06c664d91444eefe5314",
+      "display_url": "https://github.com/ACACIA0047/ising-model/blob/ef6a2f7b264e1d87250f3a842d6bcb09d12ab6f2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/allocation-directional-laplace.md",
+      "file": "sources/allocation-directional-laplace.md",
+      "read_scope": "Complete text read at fixed commit, including all displayed formulas, scope and review metadata; no checker execution.",
+      "identity": {
+        "bytes": 15735,
+        "raw_LF": 260,
+        "raw_CR": 0,
+        "sha256": "8e8690fa3dfc5496ce5eb97654b798e385b3c59b439d2e2f49170484f985ef36",
+        "git_blob": "cf9f9bd99ef60932fd6b06c664d91444eefe5314"
+      },
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/allocation-directional-laplace.md"
+    },
+    {
+      "path": "msg/allocation-directional-laplace-review.md",
+      "sha": "5a2f8c83c893ecc4b27e4798f6192a680409cd9a",
+      "display_url": "https://github.com/ACACIA0047/ising-model/blob/ef6a2f7b264e1d87250f3a842d6bcb09d12ab6f2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/allocation-directional-laplace-review.md",
+      "file": "sources/allocation-directional-laplace-review.md",
+      "read_scope": "Complete text read at fixed commit, including all displayed formulas, scope and review metadata; no checker execution.",
+      "identity": {
+        "bytes": 15662,
+        "raw_LF": 160,
+        "raw_CR": 0,
+        "sha256": "39792bc9b3b96169fd72a58be966c8920224d5ccfc31e8c79f005bc775f80074",
+        "git_blob": "5a2f8c83c893ecc4b27e4798f6192a680409cd9a"
+      },
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/allocation-directional-laplace-review.md"
+    }
+  ],
+  "scope": "8 complete source objects, 4 main manuscripts and 4 reviews; not all 24 changed leaves or all 6 main manuscripts.",
+  "mathematical_numeric_programs_run": 0,
+  "checker_replays": 0,
+  "identity_checks_only": true,
+  "roles": {
+    "foundation_audit": "author-side MP postfreeze deduplication; not independent review",
+    "root": "MP coauthor; directed fixed-commit intake"
+  },
+  "mp_v1_all_frozen_objects_verified_unchanged": true,
+  "mp_v1_identity": {
+    "bytes": 15082,
+    "raw_LF": 213,
+    "raw_CR": 0,
+    "sha256": "53b8e113dea0912fc477dbdad1bd272395612b434fbd7f92a9e23f7093155af9",
+    "git_blob": "2c1177ec0931441bb0ab7d53ddb1523e8f074505"
+  },
+  "main_conclusion": "No explicit MP5/MP20 in read sources. Adopt existing odd-projection/partial-defect corollary Var(m_I)>=(A_ad-delta)_+; same-H gives (c/D-delta)_+, stronger than MP in delta=o(1/D), not a uniform domination. No novelty-priority claim."
+}

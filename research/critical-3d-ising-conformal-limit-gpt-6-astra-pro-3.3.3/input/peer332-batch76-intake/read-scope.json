@@ -1,0 +1,93 @@
+{
+  "schema": "peer332-batch76-semantic-read-scope-v1",
+  "role": "Read-only source intake; not an additional independent review",
+  "sources": [
+    {
+      "file": "sources/hard-plane-linear-energy-continuity.md",
+      "complete": true,
+      "consecutive_ranges": [
+        [
+          1,
+          180
+        ],
+        [
+          181,
+          422
+        ]
+      ],
+      "LF": 422,
+      "coverage": "All HPC1–40, all unnumbered proofs, definitions, source ledger, historical/canonical metadata."
+    },
+    {
+      "file": "sources/separated-source-plane-prediction.md",
+      "complete": true,
+      "consecutive_ranges": [
+        [
+          1,
+          180
+        ],
+        [
+          181,
+          344
+        ]
+      ],
+      "LF": 344,
+      "coverage": "All HPS1–29, all proofs/assumptions/source and current conditional-scope statements."
+    },
+    {
+      "file": "sources/review-hard-plane-linear-energy-continuity.md",
+      "complete": true,
+      "consecutive_ranges": [
+        [
+          1,
+          110
+        ],
+        [
+          111,
+          220
+        ],
+        [
+          221,
+          310
+        ]
+      ],
+      "LF": 310,
+      "coverage": "Complete independent raw-review prefix and same-reviewer canonical binding; single existing review only."
+    },
+    {
+      "file": "sources/review-separated-source-plane-prediction.md",
+      "complete": true,
+      "consecutive_ranges": [
+        [
+          1,
+          100
+        ],
+        [
+          101,
+          200
+        ],
+        [
+          201,
+          297
+        ]
+      ],
+      "LF": 297,
+      "coverage": "Complete independent raw-review prefix and same-reviewer canonical binding; single existing review only."
+    }
+  ],
+  "counts": {
+    "complete_main_texts": 2,
+    "complete_existing_reviews": 2,
+    "semantic_LF": 1373,
+    "source_blob_identity_matches": 4,
+    "new_independent_review_votes": 0,
+    "mathematical_tests": 0,
+    "repository_mutations": 0
+  },
+  "not_freshly_read": [
+    "No fresh full reading of the primary ADC v4 Fourier theorem, DSS theorem or ADS continuity proof in this intake; their stated application and scopes checked in complete source/review texts.",
+    "No fresh full ancestors NKO/PFI/ICM/CP/IHR/P337 information-flow or plane-rank fetch; existing PMF/PFI relation retained from prior intake and exact source ledgers, not counted as new body reading.",
+    "No canonical-map replay or old author-raw re-fetch; current canonical bytes are verified against fixed Git tree."
+  ],
+  "boundary": "The main proofs and reviews have all been read, not just their headings. Source dependence is adopted at exact claimed scopes without claiming a new whole-ancestry proof audit."
+}

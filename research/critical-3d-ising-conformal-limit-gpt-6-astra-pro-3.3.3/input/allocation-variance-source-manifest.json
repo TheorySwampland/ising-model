@@ -1,0 +1,847 @@
+{
+  "unit": "Ising 3.3.3",
+  "batch": "VAR",
+  "prepared_utc": "2026-10-08T21:59:05.270084+00:00",
+  "publication_status": "Prepared; actual immutable commit and full readbacks are recorded only after successful operations.",
+  "original_problem_status": "Open: fixed pure-power normalization, all-real-mesh unique limit, all mixed Schwartz moments, non-Gaussian scalar OS and full Mobius covariance are not jointly established.",
+  "baseline": {
+    "commit": "142478613bc44351228b7a413802d3fe02075fb2",
+    "tree": "eb4a1d2a24aef3909fc72424baa51819c4246373",
+    "entries": 5797,
+    "truncated": false,
+    "preserved_concurrent_own91": "d9e22797bd21cd536d18bb0bf04b99bca742ecf4",
+    "previous_root_batch_PRW": "a2171abde2305a0f65d106904142e156947aa788"
+  },
+  "adopted_manuscripts": [
+    {
+      "id": "SF",
+      "proof": "work/subdivision-fk-even-mode-counterexample.md",
+      "review": "work/review-subdivision-fk-even-mode-counterexample.md",
+      "version": "unchanged frozen author v1",
+      "authors": [
+        "root",
+        "foundation_audit"
+      ],
+      "nonauthor_reviewer": "transport_review",
+      "decision": "PASS, zero mandatory mathematical corrections",
+      "complete_independent_review_acts": 1,
+      "scope": "actual finite ferromagnets with variable graph/coupling/nonnegative source; no universal Var(m) <= K delta",
+      "not_established": [
+        "fixed critical cubic Gaussian-source counterexample",
+        "weak-channel counterexample",
+        "positive limit variance at fixed beta"
+      ]
+    },
+    {
+      "id": "MP",
+      "proof": "work/macroscopic-even-allocation-probe.md",
+      "review": "work/review-macroscopic-even-allocation-probe.md",
+      "version": "unchanged frozen author v1",
+      "authors": [
+        "root",
+        "foundation_audit"
+      ],
+      "nonauthor_reviewer": "new_unit_intake",
+      "decision": "PASS, zero mandatory mathematical corrections",
+      "complete_independent_review_acts": 1,
+      "scope": "finite weighted quadratic probe and actual full Gaussian on the same real IM-H family, lower bound (c-C delta)_+^2/(C D^2)",
+      "prior_stronger_range": "Existing WS/WA/QB gives Var(m_I) >= (A_ad-delta)_+ >= (c/D-delta)_+; keep both, no new-priority claim for inherited projection or bubble formulas.",
+      "not_established": [
+        "uniform Var(m) <= K delta",
+        "uniform weak-noise even upper bound",
+        "bounded D",
+        "positive Binder limit",
+        "averaged native capacity or retained-avoidance fee"
+      ]
+    }
+  ],
+  "review_counts": {
+    "complete_acts": 2,
+    "distinct_nonauthor_reviewers": 2,
+    "root_or_author_side_additional_votes": 0,
+    "source_intakes_additional_votes": 0
+  },
+  "exact_packets": {
+    "SF_author_including_freeze": 7,
+    "SF_review_including_freeze": 8,
+    "MP_author_including_freeze": 13,
+    "MP_review_including_freeze": 4,
+    "MP_postfreeze_peer336_including_freeze": 12,
+    "peer332_HPC_HPS_intake_including_freeze": 9,
+    "canonical_proofs_and_reviews": 4,
+    "prior_actual_receipt": 1,
+    "historical_pending_fields_unchanged": true
+  },
+  "reading_scope": {
+    "root": "Complete two main proofs and two full reviews, author ledgers/freezes, MP postfreeze memo, WS/WA, execution evidence. Peer332 intake memo/read-scope/identity/freeze read in full, not a fresh full reading of its four source bodies.",
+    "SF_reviewer": "Complete SF1-21 and FI main/review, finite construction and in-text fixed-beta asymptotic proofs; exact historical ancestor reading scopes retained.",
+    "MP_reviewer": "Complete MP1-20; six complete source mains, QB 347 selected LF, three prior reviews 103 selected LF, postfreeze memo 99 LF; total stated semantic scope 2416 LF. GA/DL/CCC not claimed as freshly complete reviews.",
+    "peer336_postfreeze_reader": "Four complete mains and four complete existing reviews at ef6a2f7..., zero extra votes; two other block calibrations excluded from this frozen intake scope.",
+    "peer332_reader": "new_unit_intake read two complete mains and two complete existing reviews, 1373 LF, four fixed-tree source identities. No new full ancestry or old canonical-map replay.",
+    "source_copy_boundary": "Whole-byte preservation is distinct from semantic reading; raw source relative links retain original repository context."
+  },
+  "executions": {
+    "SF_author_math_program_runs": 1,
+    "SF_nonauthor_replays_of_same_author_program": 1,
+    "SF_independent_implementations": 0,
+    "SF_new_asymptotic_or_critical_simulations": 0,
+    "SF_fixture": "one exact subdivided triangle, 64 spin states / 4096 replica pairs / 224 joint records / 28 FI records",
+    "MP_math_program_runs": 0,
+    "MP_checker_replays": 0,
+    "MP_distinct_identity_objects": 22,
+    "root_additional_math_runs": 0,
+    "peer_intake_math_runs": 0,
+    "identity_and_publication_checks_are_math_tests": false
+  },
+  "peer332_frontier_update": {
+    "path": "input/peer332-batch76-intake/read-only-intake.md",
+    "fixed_commit": "142478613bc44351228b7a413802d3fe02075fb2",
+    "completed": "HPC full microscopic-plane optimal linear energy continuity and original SQ qualitative two-sided Gaussian residual floor; HPS separated compact deterministic bounded-TV measures/points and finite Gram extension.",
+    "additional_dependency": "HPS nonlinear predictor beyond linear-span energy uses peer337 actual infinite-plane conditional-product theorem; Riesz strictness is additionally conditional.",
+    "still_open": "full nonlinear conditional expectation continuity / continuum trace sufficiency CP6/CP14, actual occupation growing-strength errors, averaged current fees and fixed positive Binder amplitude",
+    "new_review_votes": 0
+  },
+  "previous_actual_receipt": {
+    "path": "input/continuation-prw-publication-readback.json",
+    "batch": "PRW",
+    "commit": "a2171abde2305a0f65d106904142e156947aa788",
+    "complete_immutable_readbacks": 44
+  },
+  "concurrency_policy": "Inspect fresh main and complete tree, preserve every old leaf and all other units, use expected_sha with force=false; never assume the prior backend is stopped.",
+  "navigation_insertions": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/ENTRY.md",
+      "baseline_ref": "142478613bc44351228b7a413802d3fe02075fb2",
+      "baseline_blob": "9666fbf9bee0c4a730f7691c7c282d19bfc00e8c",
+      "insertion_character_offset": 344,
+      "insertion": "VAR 接续批采用[有限图偶模反例 SF](work/subdivision-fk-even-mode-counterexample.md)及[原临界宏观探针 MP](work/macroscopic-even-allocation-probe.md)，两稿各有一项完整非作者审查。SF 排除跨图、耦合、度数和源的统一 \\(\\operatorname{Var}(m)\\le K\\delta\\)，不外推为固定临界 cubic 或弱噪声反例。MP 在原完整 Gaussian、同一个实 H 族上给 \\((c-C\\delta_R)_+^2/(CD_R^2)\\) 的 hard 偶模下界；同时采用 peer336 已有更强部分区间 \\((A_{\\rm ad}-\\delta_R)_+\\ge(c/D_R-\\delta_R)_+\\)。[报告](output/continuation-allocation-variance-2026-10-08.md)、[来源审计](input/allocation-variance-source-audit.md)和[原始包](input/allocation-variance/README.md)保留限序、归属与真实执行。[peer332 第76批全文接入](input/peer332-batch76-intake/read-only-intake.md)更新完整微观平面线性能量已支付的前沿；完整非线性条件期望连续性仍开放。[PRW 实际44件回读](input/continuation-prw-publication-readback.json)归档。原平均容量／费用、固定正非高斯幅度及完整共形联合目标仍未解决。\n\n",
+      "inverse_exactly_recovers_baseline": true,
+      "prepared_blob": "2120abcc42f35aa631ba501fc09502681f6d4299"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/README.md",
+      "baseline_ref": "142478613bc44351228b7a413802d3fe02075fb2",
+      "baseline_blob": "3c04cf0d58200ee5f7180c5d2817619bc46251b4",
+      "insertion_character_offset": 855,
+      "insertion": "## VAR 接续：完整 allocation 的偶模比较与宏观探针\n\n[SF 主稿](work/subdivision-fk-even-mode-counterexample.md)与[完整非作者审稿](work/review-subdivision-fk-even-mode-counterexample.md)采用原无改动 v1。有限 core 细分保持原 source moments，并使完整 allocation 偶模识别既有 FI 随机量；固定 subcritical Curie–Weiss core 的解析下界排除所有有限 ferromagnets 共用一个 \\(\\operatorname{Var}(m)\\le K\\delta\\) 常数。该构造改变度数、耦合及源，不是固定临界 cubic Gaussian-source 或弱噪声反例。\n\n[MP 主稿](work/macroscopic-even-allocation-probe.md)与[完整非作者审稿](work/review-macroscopic-even-allocation-probe.md)在原临界自由态、完整 Gaussian 源及同一个实 IM-H 族上证明分离宏盒的 \\(\\operatorname{Var}(m_{A_R\\cup B_R})\\ge(c-C\\delta_R)_+^2/(CD_R^2)\\)，其中 \\(D_R=1+\\log_+(R^4/\\lambda_R^2)\\)。全源非负 cumulant 费用、重复 labels、四矩和固定 R passage 均保留。peer336 既有 WS/WA/QB 的 \\(\\operatorname{Var}(m_{I_R})\\ge(A_{\\rm ad}-\\delta_R)_+\\ge(c/D_R-\\delta_R)_+\\) 在 \\(\\delta_R=o(D_R^{-1})\\) 时更强，按[后冻结来源比较](input/allocation-variance/mp/postfreeze-peer336-batch08/postfreeze-intake.md)并列采用；MP 不宣称唯一或统一最强下界。\n\n两稿共两项完整独审、两位非作者；root 与 foundation_audit 为作者侧。SF 只有一个有理数 fixture 的一次作者执行及一次非作者重放同一代码，MP 零数学程序。完整角色、来源与身份见[采用审计](input/allocation-variance-source-audit.md)、[数据包](input/allocation-variance/README.md)和[报告](output/continuation-allocation-variance-2026-10-08.md)；不从复制来源或身份核验增加审查票。\n\n[peer332 HPC/HPS 全文接入](input/peer332-batch76-intake/read-only-intake.md)更新既有前沿：完整微观 plane 的最优线性能量极限及原 SQ 的 Gaussian 两侧正残差楼板已由 HPC 支付；HPS 给 separated bounded-TV deterministic sources 的线性扩展，并另依 peer337 实际无限 plane product 识别 conditional predictor 超出线性包的二阶能量。完整非线性条件期望的连续性与 CP6/CP14 仍开放；Riesz 严格正 gap 仍有额外假设。[PRW 实际44件全文回读](input/continuation-prw-publication-readback.json)归档。原平均正电流容量、retained-avoidance 费用、固定正非高斯幅度与完整共形联合命题继续开放。\n\n",
+      "inverse_exactly_recovers_baseline": true,
+      "prepared_blob": "d0b9c2e4dcd4aa1fa39dd4cc8e98b48068c60fff"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md",
+      "baseline_ref": "142478613bc44351228b7a413802d3fe02075fb2",
+      "baseline_blob": "009d89583731d31a0308fda61c0d6f15c0f22cb7",
+      "insertion_character_offset": 294,
+      "insertion": "## VAR 接续：完整 allocation 的偶模比较与宏观探针\n\n[SF 主稿](../work/subdivision-fk-even-mode-counterexample.md)与[完整非作者审稿](../work/review-subdivision-fk-even-mode-counterexample.md)采用原无改动 v1。有限 core 细分保持原 source moments，并使完整 allocation 偶模识别既有 FI 随机量；固定 subcritical Curie–Weiss core 的解析下界排除所有有限 ferromagnets 共用一个 \\(\\operatorname{Var}(m)\\le K\\delta\\) 常数。该构造改变度数、耦合及源，不是固定临界 cubic Gaussian-source 或弱噪声反例。\n\n[MP 主稿](../work/macroscopic-even-allocation-probe.md)与[完整非作者审稿](../work/review-macroscopic-even-allocation-probe.md)在原临界自由态、完整 Gaussian 源及同一个实 IM-H 族上证明分离宏盒的 \\(\\operatorname{Var}(m_{A_R\\cup B_R})\\ge(c-C\\delta_R)_+^2/(CD_R^2)\\)，其中 \\(D_R=1+\\log_+(R^4/\\lambda_R^2)\\)。全源非负 cumulant 费用、重复 labels、四矩和固定 R passage 均保留。peer336 既有 WS/WA/QB 的 \\(\\operatorname{Var}(m_{I_R})\\ge(A_{\\rm ad}-\\delta_R)_+\\ge(c/D_R-\\delta_R)_+\\) 在 \\(\\delta_R=o(D_R^{-1})\\) 时更强，按[后冻结来源比较](../input/allocation-variance/mp/postfreeze-peer336-batch08/postfreeze-intake.md)并列采用；MP 不宣称唯一或统一最强下界。\n\n两稿共两项完整独审、两位非作者；root 与 foundation_audit 为作者侧。SF 只有一个有理数 fixture 的一次作者执行及一次非作者重放同一代码，MP 零数学程序。完整角色、来源与身份见[采用审计](../input/allocation-variance-source-audit.md)、[数据包](../input/allocation-variance/README.md)和[报告](../output/continuation-allocation-variance-2026-10-08.md)；不从复制来源或身份核验增加审查票。\n\n[peer332 HPC/HPS 全文接入](../input/peer332-batch76-intake/read-only-intake.md)更新既有前沿：完整微观 plane 的最优线性能量极限及原 SQ 的 Gaussian 两侧正残差楼板已由 HPC 支付；HPS 给 separated bounded-TV deterministic sources 的线性扩展，并另依 peer337 实际无限 plane product 识别 conditional predictor 超出线性包的二阶能量。完整非线性条件期望的连续性与 CP6/CP14 仍开放；Riesz 严格正 gap 仍有额外假设。[PRW 实际44件全文回读](../input/continuation-prw-publication-readback.json)归档。原平均正电流容量、retained-avoidance 费用、固定正非高斯幅度与完整共形联合命题继续开放。\n\n",
+      "inverse_exactly_recovers_baseline": true,
+      "prepared_blob": "7835c96e8c18e805529c48c36df0d7e5d4e85f33"
+    }
+  ],
+  "files_excluding_this_self_referential_manifest": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/allocation-variance/sf/author/subdivision-fk-even-mode-counterexample.md",
+      "source": "/workspace/scratch/028fc82c1e64/subdivision-fk-review/author-packet/subdivision-fk-even-mode-counterexample.md",
+      "role": "unchanged frozen SF author object, preserved from independently checked archive",
+      "baseline_blob": null,
+      "bytes": 18935,
+      "LF": 257,
+      "CR": 0,
+      "sha256": "eed077f3b57f5179ca4168fd83c587ed360db366698df9d4e64e1ee205f43f6b",
+      "git_blob": "1dd4bd7c9ec30095da6f857bcedc54064ed7a26a"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/allocation-variance/sf/author/subdivision-fk-even-mode-counterexample.sources.json",
+      "source": "/workspace/scratch/028fc82c1e64/subdivision-fk-review/author-packet/subdivision-fk-even-mode-counterexample.sources.json",
+      "role": "unchanged frozen SF author object, preserved from independently checked archive",
+      "baseline_blob": null,
+      "bytes": 3001,
+      "LF": 40,
+      "CR": 0,
+      "sha256": "022375ca02e1617af567b8c0fdc8773017c00e8889c95e8408e2560d452eb30d",
+      "git_blob": "bcbaa4def628b654b22fe53a07f6dab2f5704577"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/allocation-variance/sf/author/check_subdivision_fk.py",
+      "source": "/workspace/scratch/028fc82c1e64/subdivision-fk-review/author-packet/check_subdivision_fk.py",
+      "role": "unchanged frozen SF author object, preserved from independently checked archive",
+      "baseline_blob": null,
+      "bytes": 7072,
+      "LF": 179,
+      "CR": 0,
+      "sha256": "f4fa7dde9a2c94e7695a9984a6da7f022d32f4ed81c5b23903b8fe03844bb824",
+      "git_blob": "dedddc572a4d6fbf4f1c4fbad5f66b85880d7c0f"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/allocation-variance/sf/author/subdivision-fk-exact-checks.json",
+      "source": "/workspace/scratch/028fc82c1e64/subdivision-fk-review/author-packet/subdivision-fk-exact-checks.json",
+      "role": "unchanged frozen SF author object, preserved from independently checked archive",
+      "baseline_blob": null,
+      "bytes": 1076,
+      "LF": 29,
+      "CR": 0,
+      "sha256": "2abcad315d4032f03a0a705bc822f795ddbde8ed90b7ea30b35a69da358726cf",
+      "git_blob": "935cc43576f2f79381b2efca40817a356435ae68"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/allocation-variance/sf/author/subdivision-fk-even-mode-counterexample.freeze.json",
+      "source": "/workspace/scratch/028fc82c1e64/subdivision-fk-review/author-packet/subdivision-fk-even-mode-counterexample.freeze.json",
+      "role": "unchanged SF author freeze; historical pending fields retained",
+      "baseline_blob": null,
+      "bytes": 1648,
+      "LF": 39,
+      "CR": 0,
+      "sha256": "6a48d3296a86aab4f67bf532c0955c09894449dec257574885cb1518b7b9122a",
+      "git_blob": "093be9572a6f6b3a5587d9adcba6f61153ddda81"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/allocation-variance/sf/author/sources/fk-source-information-sharpening-review.md",
+      "source": "/workspace/scratch/028fc82c1e64/subdivision-fk-review/author-packet/sources/fk-source-information-sharpening-review.md",
+      "role": "exact FI main or review source copied under this unit; original repository provenance retained",
+      "baseline_blob": null,
+      "bytes": 14019,
+      "LF": 201,
+      "CR": 0,
+      "sha256": "d044b938824b186ad78376b0eb38347cd82e3aa15f1faf7034be35b22fea7c3c",
+      "git_blob": "cdef0deb5c5877a330ae596b488b8bec46900a46"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/allocation-variance/sf/author/sources/fk-source-information-sharpening.md",
+      "source": "/workspace/scratch/028fc82c1e64/subdivision-fk-review/author-packet/sources/fk-source-information-sharpening.md",
+      "role": "exact FI main or review source copied under this unit; original repository provenance retained",
+      "baseline_blob": null,
+      "bytes": 13120,
+      "LF": 236,
+      "CR": 0,
+      "sha256": "1f4d525ac80ac392a80e4d21e242d5db32076ad2cb3620afc8353f355166453f",
+      "git_blob": "5e7f1f8cc27d64d44dc77b23969946532a8b8308"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/allocation-variance/sf/review/review-subdivision-fk-even-mode-counterexample.md",
+      "source": "/workspace/scratch/028fc82c1e64/subdivision-fk-review/review-subdivision-fk-even-mode-counterexample.md",
+      "role": "unchanged complete nonauthor SF review, evidence, single replay or historical identity script",
+      "baseline_blob": null,
+      "bytes": 25483,
+      "LF": 268,
+      "CR": 0,
+      "sha256": "0778940132f234e43e1d573d5c443d8867df78afb24c3e893f482ad51617014e",
+      "git_blob": "06d7e062cfb6d544105f38871b00838f8bbbc47c"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/allocation-variance/sf/review/subdivision-fk-review-evidence.json",
+      "source": "/workspace/scratch/028fc82c1e64/subdivision-fk-review/subdivision-fk-review-evidence.json",
+      "role": "unchanged complete nonauthor SF review, evidence, single replay or historical identity script",
+      "baseline_blob": null,
+      "bytes": 6010,
+      "LF": 104,
+      "CR": 0,
+      "sha256": "73cda4c27e67f61f1d318f88ada6cf9665d12a0db1107c74415b95a43841a8db",
+      "git_blob": "1028d69263efcb8aad3e86e47671f72576d1c151"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/allocation-variance/sf/review/identity-verification.json",
+      "source": "/workspace/scratch/028fc82c1e64/subdivision-fk-review/identity-verification.json",
+      "role": "unchanged complete nonauthor SF review, evidence, single replay or historical identity script",
+      "baseline_blob": null,
+      "bytes": 3745,
+      "LF": 72,
+      "CR": 0,
+      "sha256": "7192291b4c18479f7891226f625581c63a1390a6457732201e75dedccb248c48",
+      "git_blob": "55ee2fae2015b0e4bded36a221e46ca61a6f9902"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/allocation-variance/sf/review/replay-result.json",
+      "source": "/workspace/scratch/028fc82c1e64/subdivision-fk-review/replay-result.json",
+      "role": "unchanged complete nonauthor SF review, evidence, single replay or historical identity script",
+      "baseline_blob": null,
+      "bytes": 684,
+      "LF": 15,
+      "CR": 0,
+      "sha256": "c6c80d30e0b09c0562350cb4d4c029d588ec076cb2b7cf76f91be20c2f652e13",
+      "git_blob": "8158bff8aadd4aa171715d7f0e1122552263df68"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/allocation-variance/sf/review/replay/check_subdivision_fk.py",
+      "source": "/workspace/scratch/028fc82c1e64/subdivision-fk-review/replay/check_subdivision_fk.py",
+      "role": "unchanged complete nonauthor SF review, evidence, single replay or historical identity script",
+      "baseline_blob": null,
+      "bytes": 7072,
+      "LF": 179,
+      "CR": 0,
+      "sha256": "f4fa7dde9a2c94e7695a9984a6da7f022d32f4ed81c5b23903b8fe03844bb824",
+      "git_blob": "dedddc572a4d6fbf4f1c4fbad5f66b85880d7c0f"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/allocation-variance/sf/review/replay/subdivision-fk-exact-checks.json",
+      "source": "/workspace/scratch/028fc82c1e64/subdivision-fk-review/replay/subdivision-fk-exact-checks.json",
+      "role": "unchanged complete nonauthor SF review, evidence, single replay or historical identity script",
+      "baseline_blob": null,
+      "bytes": 1076,
+      "LF": 29,
+      "CR": 0,
+      "sha256": "2abcad315d4032f03a0a705bc822f795ddbde8ed90b7ea30b35a69da358726cf",
+      "git_blob": "935cc43576f2f79381b2efca40817a356435ae68"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/allocation-variance/sf/review/freeze_sf_review.py",
+      "source": "/workspace/scratch/028fc82c1e64/subdivision-fk-review/freeze_sf_review.py",
+      "role": "unchanged complete nonauthor SF review, evidence, single replay or historical identity script",
+      "baseline_blob": null,
+      "bytes": 6845,
+      "LF": 118,
+      "CR": 0,
+      "sha256": "322adb4a93bf43af6651c57a0e0e6dd92a5840d1957d7d30aa448950b6063e10",
+      "git_blob": "ba40885ef658e9f3b27d4e9701f3a43c15646d3c"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/allocation-variance/sf/review/review-subdivision-fk-even-mode-counterexample.freeze.json",
+      "source": "/workspace/scratch/028fc82c1e64/subdivision-fk-review/review-subdivision-fk-even-mode-counterexample.freeze.json",
+      "role": "unchanged complete SF nonauthor review freeze",
+      "baseline_blob": null,
+      "bytes": 2244,
+      "LF": 67,
+      "CR": 0,
+      "sha256": "7df7e68b6ab720901a33921951cacb3da778f04fe5666ae2c79bd44f0d31ea43",
+      "git_blob": "ff720b4b22b66beca7476a36035e304296f934da"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/subdivision-fk-even-mode-counterexample.md",
+      "source": "/workspace/scratch/028fc82c1e64/subdivision-fk-review/author-packet/subdivision-fk-even-mode-counterexample.md",
+      "role": "canonical SF proof equals the exact independently reviewed frozen v1",
+      "baseline_blob": null,
+      "bytes": 18935,
+      "LF": 257,
+      "CR": 0,
+      "sha256": "eed077f3b57f5179ca4168fd83c587ed360db366698df9d4e64e1ee205f43f6b",
+      "git_blob": "1dd4bd7c9ec30095da6f857bcedc54064ed7a26a"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-subdivision-fk-even-mode-counterexample.md",
+      "source": "/workspace/scratch/028fc82c1e64/subdivision-fk-review/review-subdivision-fk-even-mode-counterexample.md",
+      "role": "canonical SF review equals the unchanged complete frozen nonauthor review",
+      "baseline_blob": null,
+      "bytes": 25483,
+      "LF": 268,
+      "CR": 0,
+      "sha256": "0778940132f234e43e1d573d5c443d8867df78afb24c3e893f482ad51617014e",
+      "git_blob": "06d7e062cfb6d544105f38871b00838f8bbbc47c"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/allocation-variance/mp/author/macroscopic-even-allocation-probe.md",
+      "source": "/workspace/scratch/028fc82c1e64/averaged-transport-application/macroscopic-allocation-probe/macroscopic-even-allocation-probe.md",
+      "role": "unchanged frozen MP author proof, source scope ledger or exact source body",
+      "baseline_blob": null,
+      "bytes": 15082,
+      "LF": 213,
+      "CR": 0,
+      "sha256": "53b8e113dea0912fc477dbdad1bd272395612b434fbd7f92a9e23f7093155af9",
+      "git_blob": "2c1177ec0931441bb0ab7d53ddb1523e8f074505"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/allocation-variance/mp/author/macroscopic-even-allocation-probe.sources.json",
+      "source": "/workspace/scratch/028fc82c1e64/averaged-transport-application/macroscopic-allocation-probe/macroscopic-even-allocation-probe.sources.json",
+      "role": "unchanged frozen MP author proof, source scope ledger or exact source body",
+      "baseline_blob": null,
+      "bytes": 8445,
+      "LF": 169,
+      "CR": 0,
+      "sha256": "c1c44b2bb2b1df27aa83dca2149434081a1d66da138dd3f1497ad2d19bd80023",
+      "git_blob": "211a021be4e33d2fea712c3b2459f1f1578aa503"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/allocation-variance/mp/author/sources/current-cluster-comparison-review.md",
+      "source": "/workspace/scratch/028fc82c1e64/averaged-transport-application/macroscopic-allocation-probe/sources/current-cluster-comparison-review.md",
+      "role": "unchanged frozen MP author proof, source scope ledger or exact source body",
+      "baseline_blob": null,
+      "bytes": 16440,
+      "LF": 261,
+      "CR": 0,
+      "sha256": "0fa00ba00a342ee05c3b363b434bd2eae4c58e0e7b80cf9d2b64ed324a04f10e",
+      "git_blob": "928a8d38ba81d23c782a38f80042386e8fa2d10d"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/allocation-variance/mp/author/sources/current-cluster-comparison.md",
+      "source": "/workspace/scratch/028fc82c1e64/averaged-transport-application/macroscopic-allocation-probe/sources/current-cluster-comparison.md",
+      "role": "unchanged frozen MP author proof, source scope ledger or exact source body",
+      "baseline_blob": null,
+      "bytes": 22192,
+      "LF": 552,
+      "CR": 0,
+      "sha256": "2fbeeb89339dfcb9766c31511dee72bd7beb35c43d0dbf87a659a59e36ba7b85",
+      "git_blob": "2aacf2854237eb8ffd88b0677d99776a76f84f69"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/allocation-variance/mp/author/sources/current-color-source.md",
+      "source": "/workspace/scratch/028fc82c1e64/averaged-transport-application/macroscopic-allocation-probe/sources/current-color-source.md",
+      "role": "unchanged frozen MP author proof, source scope ledger or exact source body",
+      "baseline_blob": null,
+      "bytes": 16496,
+      "LF": 289,
+      "CR": 0,
+      "sha256": "24da9c6e407f2de5de428c34322a5eda527beb3ccbc50b7560e47d560530b5fa",
+      "git_blob": "bc3c46be0a0f7b78f70dd3666a05a0bdec0edad8"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/allocation-variance/mp/author/sources/fk-source-information-sharpening-review.md",
+      "source": "/workspace/scratch/028fc82c1e64/averaged-transport-application/macroscopic-allocation-probe/sources/fk-source-information-sharpening-review.md",
+      "role": "unchanged frozen MP author proof, source scope ledger or exact source body",
+      "baseline_blob": null,
+      "bytes": 14019,
+      "LF": 201,
+      "CR": 0,
+      "sha256": "d044b938824b186ad78376b0eb38347cd82e3aa15f1faf7034be35b22fea7c3c",
+      "git_blob": "cdef0deb5c5877a330ae596b488b8bec46900a46"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/allocation-variance/mp/author/sources/fk-source-information-sharpening.md",
+      "source": "/workspace/scratch/028fc82c1e64/averaged-transport-application/macroscopic-allocation-probe/sources/fk-source-information-sharpening.md",
+      "role": "unchanged frozen MP author proof, source scope ledger or exact source body",
+      "baseline_blob": null,
+      "bytes": 13120,
+      "LF": 236,
+      "CR": 0,
+      "sha256": "1f4d525ac80ac392a80e4d21e242d5db32076ad2cb3620afc8353f355166453f",
+      "git_blob": "5e7f1f8cc27d64d44dc77b23969946532a8b8308"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/allocation-variance/mp/author/sources/initial-gaussian-source-response.md",
+      "source": "/workspace/scratch/028fc82c1e64/averaged-transport-application/macroscopic-allocation-probe/sources/initial-gaussian-source-response.md",
+      "role": "unchanged frozen MP author proof, source scope ledger or exact source body",
+      "baseline_blob": null,
+      "bytes": 20775,
+      "LF": 303,
+      "CR": 0,
+      "sha256": "64d693ccc44777172d3e1449c64e7a8e40a3f5ad7730210f38c0495f3666316c",
+      "git_blob": "dcce50b03e3d44554820b73cd6cbe53f2b8e82dd"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/allocation-variance/mp/author/sources/mixed-envelope-capacity-bounds.md",
+      "source": "/workspace/scratch/028fc82c1e64/averaged-transport-application/macroscopic-allocation-probe/sources/mixed-envelope-capacity-bounds.md",
+      "role": "unchanged frozen MP author proof, source scope ledger or exact source body",
+      "baseline_blob": null,
+      "bytes": 14273,
+      "LF": 239,
+      "CR": 0,
+      "sha256": "eda20dfa5792e0ac75a8f9ed84056b2dcac4315dbac68c97f21ec7d481390c73",
+      "git_blob": "fae51cf77c23b866f732ae2cbf0a3a7ba0048a0b"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/allocation-variance/mp/author/sources/peer336-README.md",
+      "source": "/workspace/scratch/028fc82c1e64/averaged-transport-application/macroscopic-allocation-probe/sources/peer336-README.md",
+      "role": "unchanged frozen MP author proof, source scope ledger or exact source body",
+      "baseline_blob": null,
+      "bytes": 5917,
+      "LF": 26,
+      "CR": 0,
+      "sha256": "84e82559d72a1469f833adc9ce433488056f1fcfb6d960f71e07d4c2957b41af",
+      "git_blob": "fb1ab553c58b944ce01bfcb270465ff0c552c55e"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/allocation-variance/mp/author/sources/query-bridge-review.md",
+      "source": "/workspace/scratch/028fc82c1e64/averaged-transport-application/macroscopic-allocation-probe/sources/query-bridge-review.md",
+      "role": "unchanged frozen MP author proof, source scope ledger or exact source body",
+      "baseline_blob": null,
+      "bytes": 12509,
+      "LF": 129,
+      "CR": 0,
+      "sha256": "ff6e740f0e55fec159e6952788b403c64527aed47cf908656fa28a9f3a9f03f2",
+      "git_blob": "4b58093aaeaaa0c65595b6faa0eab02ea66794fb"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/allocation-variance/mp/author/sources/query-bridge.md",
+      "source": "/workspace/scratch/028fc82c1e64/averaged-transport-application/macroscopic-allocation-probe/sources/query-bridge.md",
+      "role": "unchanged frozen MP author proof, source scope ledger or exact source body",
+      "baseline_blob": null,
+      "bytes": 27755,
+      "LF": 574,
+      "CR": 0,
+      "sha256": "a9f3af045f852f2c87d4365bc8604020bc201e51a20cce74cce7cc3c7be43bca",
+      "git_blob": "a80f73033dfcb39047a21e33364d5980e2d33ef0"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/allocation-variance/mp/author/macroscopic-even-allocation-probe.freeze.json",
+      "source": "/workspace/scratch/028fc82c1e64/averaged-transport-application/macroscopic-allocation-probe/macroscopic-even-allocation-probe.freeze.json",
+      "role": "unchanged MP author freeze with historical review-pending status",
+      "baseline_blob": null,
+      "bytes": 3352,
+      "LF": 95,
+      "CR": 0,
+      "sha256": "ac945db61528c1215b4c5b11a17a2911eb5b3c82c802ff8c31dc55583f93118d",
+      "git_blob": "72be88d749f1a8d3f58615bce9119cecc735ae54"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/allocation-variance/mp/review/read-scope.json",
+      "source": "/workspace/scratch/028fc82c1e64/macroscopic-allocation-probe-review/read-scope.json",
+      "role": "unchanged complete nonauthor MP review or exact identity/semantic scope evidence",
+      "baseline_blob": null,
+      "bytes": 4848,
+      "LF": 172,
+      "CR": 0,
+      "sha256": "694a02d1b848594e42e2bafb9b0bc4734b597a0398f6fdc749e70dc25aed28d0",
+      "git_blob": "f19667f5f99415974cfbc2dfb6dc4ed071f25a88"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/allocation-variance/mp/review/review-macroscopic-even-allocation-probe.md",
+      "source": "/workspace/scratch/028fc82c1e64/macroscopic-allocation-probe-review/review-macroscopic-even-allocation-probe.md",
+      "role": "unchanged complete nonauthor MP review or exact identity/semantic scope evidence",
+      "baseline_blob": null,
+      "bytes": 15695,
+      "LF": 183,
+      "CR": 0,
+      "sha256": "bb37aee9c50b3342e68f1d4fe20166961900d63132f5610c9363d7093a09cc8d",
+      "git_blob": "6379938730c2ecd82c74cd0bdcfbd0e58eab4c9e"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/allocation-variance/mp/review/source-identity-evidence.json",
+      "source": "/workspace/scratch/028fc82c1e64/macroscopic-allocation-probe-review/source-identity-evidence.json",
+      "role": "unchanged complete nonauthor MP review or exact identity/semantic scope evidence",
+      "baseline_blob": null,
+      "bytes": 11069,
+      "LF": 302,
+      "CR": 0,
+      "sha256": "5b5c78b3cbd8418afb1600ea45291702a3a23765ebd5cd2c6e9075c973be0aab",
+      "git_blob": "83e9b186ec50dd36c609dd1f4b889850c049b735"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/allocation-variance/mp/review/freeze.json",
+      "source": "/workspace/scratch/028fc82c1e64/macroscopic-allocation-probe-review/freeze.json",
+      "role": "unchanged complete MP independent reviewer freeze",
+      "baseline_blob": null,
+      "bytes": 1408,
+      "LF": 38,
+      "CR": 0,
+      "sha256": "007ea98da09082247085b0b3bf19998a8837b7802d033f82ad1fd4d8cd6c1136",
+      "git_blob": "452295bedb143947b65d252e5dacb38006e12a76"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/macroscopic-even-allocation-probe.md",
+      "source": "/workspace/scratch/028fc82c1e64/averaged-transport-application/macroscopic-allocation-probe/macroscopic-even-allocation-probe.md",
+      "role": "canonical MP proof equals the exact independently reviewed frozen v1",
+      "baseline_blob": null,
+      "bytes": 15082,
+      "LF": 213,
+      "CR": 0,
+      "sha256": "53b8e113dea0912fc477dbdad1bd272395612b434fbd7f92a9e23f7093155af9",
+      "git_blob": "2c1177ec0931441bb0ab7d53ddb1523e8f074505"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-macroscopic-even-allocation-probe.md",
+      "source": "/workspace/scratch/028fc82c1e64/macroscopic-allocation-probe-review/review-macroscopic-even-allocation-probe.md",
+      "role": "canonical MP review equals the unchanged complete frozen nonauthor review",
+      "baseline_blob": null,
+      "bytes": 15695,
+      "LF": 183,
+      "CR": 0,
+      "sha256": "bb37aee9c50b3342e68f1d4fe20166961900d63132f5610c9363d7093a09cc8d",
+      "git_blob": "6379938730c2ecd82c74cd0bdcfbd0e58eab4c9e"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/allocation-variance/mp/postfreeze-peer336-batch08/postfreeze-intake.md",
+      "source": "/workspace/scratch/028fc82c1e64/averaged-transport-application/macroscopic-allocation-probe/postfreeze-intake/peer336-batch08/postfreeze-intake.md",
+      "role": "unchanged bounded peer336 source intake after author freeze; existing stronger partial range credited",
+      "baseline_blob": null,
+      "bytes": 9791,
+      "LF": 99,
+      "CR": 0,
+      "sha256": "5bf40998935b00cd6d1f13a01555d5db93d082b5c8eb8a3fef45002e3bb9fe0d",
+      "git_blob": "93a07f8efadb06de65c573ea39ee9688a115e1e4"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/allocation-variance/mp/postfreeze-peer336-batch08/source-map.json",
+      "source": "/workspace/scratch/028fc82c1e64/averaged-transport-application/macroscopic-allocation-probe/postfreeze-intake/peer336-batch08/source-map.json",
+      "role": "unchanged bounded peer336 source intake after author freeze; existing stronger partial range credited",
+      "baseline_blob": null,
+      "bytes": 6082,
+      "LF": 68,
+      "CR": 0,
+      "sha256": "592887bfe18dbde10d7fdac2d4ceb0ad52a1ff95eda330cae25e056c0e5301b1",
+      "git_blob": "4673c2dcd42a9b5fecc8f8b105511a71aca53f43"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/allocation-variance/mp/postfreeze-peer336-batch08/source-manifest.json",
+      "source": "/workspace/scratch/028fc82c1e64/averaged-transport-application/macroscopic-allocation-probe/postfreeze-intake/peer336-batch08/source-manifest.json",
+      "role": "unchanged bounded peer336 source intake after author freeze; existing stronger partial range credited",
+      "baseline_blob": null,
+      "bytes": 10057,
+      "LF": 149,
+      "CR": 0,
+      "sha256": "aa611e587e161f974aefcdbcda58d84d8fb1871a5e79971b3e501575cacd6925",
+      "git_blob": "ca71f37f5aa94645df8efdf57a67a202375dad2d"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/allocation-variance/mp/postfreeze-peer336-batch08/sources/weak-observation-gaussian-source.md",
+      "source": "/workspace/scratch/028fc82c1e64/averaged-transport-application/macroscopic-allocation-probe/postfreeze-intake/peer336-batch08/sources/weak-observation-gaussian-source.md",
+      "role": "unchanged bounded peer336 source intake after author freeze; existing stronger partial range credited",
+      "baseline_blob": null,
+      "bytes": 11962,
+      "LF": 210,
+      "CR": 0,
+      "sha256": "0fbd8b4b89148c296f70a4780185a1bfe14edff27be1926a6e76e501030b7939",
+      "git_blob": "fe3991afd1fad7ddba8c4eff7e912d1d83a79382"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/allocation-variance/mp/postfreeze-peer336-batch08/sources/weak-observation-gaussian-source-review.md",
+      "source": "/workspace/scratch/028fc82c1e64/averaged-transport-application/macroscopic-allocation-probe/postfreeze-intake/peer336-batch08/sources/weak-observation-gaussian-source-review.md",
+      "role": "unchanged bounded peer336 source intake after author freeze; existing stronger partial range credited",
+      "baseline_blob": null,
+      "bytes": 9978,
+      "LF": 104,
+      "CR": 0,
+      "sha256": "9f716f2aa443b06befd520da0cdf11da5aa355d69c7453b791b64223445186e8",
+      "git_blob": "5d5f26b4888198b33ea606084bac9029806ce942"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/allocation-variance/mp/postfreeze-peer336-batch08/sources/weak-allocation-observation.md",
+      "source": "/workspace/scratch/028fc82c1e64/averaged-transport-application/macroscopic-allocation-probe/postfreeze-intake/peer336-batch08/sources/weak-allocation-observation.md",
+      "role": "unchanged bounded peer336 source intake after author freeze; existing stronger partial range credited",
+      "baseline_blob": null,
+      "bytes": 17074,
+      "LF": 377,
+      "CR": 0,
+      "sha256": "d27a602da016070fe8414283a95c9c40f8457511d0161a824dff1a059927cd9e",
+      "git_blob": "d612b8f7706d4a0365ea88ad3d1fe751c9f8795e"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/allocation-variance/mp/postfreeze-peer336-batch08/sources/weak-allocation-observation-review.md",
+      "source": "/workspace/scratch/028fc82c1e64/averaged-transport-application/macroscopic-allocation-probe/postfreeze-intake/peer336-batch08/sources/weak-allocation-observation-review.md",
+      "role": "unchanged bounded peer336 source intake after author freeze; existing stronger partial range credited",
+      "baseline_blob": null,
+      "bytes": 13388,
+      "LF": 196,
+      "CR": 0,
+      "sha256": "7ba5730906090e896103795d4384367cbbefa75182090ec63f57b2b67b2eb68e",
+      "git_blob": "82d67b5e29382cda7956c2b7498d544e5025fed7"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/allocation-variance/mp/postfreeze-peer336-batch08/sources/gaussian-allocation-observation.md",
+      "source": "/workspace/scratch/028fc82c1e64/averaged-transport-application/macroscopic-allocation-probe/postfreeze-intake/peer336-batch08/sources/gaussian-allocation-observation.md",
+      "role": "unchanged bounded peer336 source intake after author freeze; existing stronger partial range credited",
+      "baseline_blob": null,
+      "bytes": 24503,
+      "LF": 406,
+      "CR": 0,
+      "sha256": "11e330c27ac42e7e7aebde514a6883d0f0c1ac93cf928083429f2c649dec239c",
+      "git_blob": "ca43a99572cccb10993d765abb466e1a0a82b6a1"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/allocation-variance/mp/postfreeze-peer336-batch08/sources/gaussian-allocation-observation-review.md",
+      "source": "/workspace/scratch/028fc82c1e64/averaged-transport-application/macroscopic-allocation-probe/postfreeze-intake/peer336-batch08/sources/gaussian-allocation-observation-review.md",
+      "role": "unchanged bounded peer336 source intake after author freeze; existing stronger partial range credited",
+      "baseline_blob": null,
+      "bytes": 18363,
+      "LF": 224,
+      "CR": 0,
+      "sha256": "11faa4c902e7f66397eed9651b0cfca7650bb689497993241faa4b9416dbbaa8",
+      "git_blob": "0b30e0004b2645be19edc6869be912d91d5082a0"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/allocation-variance/mp/postfreeze-peer336-batch08/sources/allocation-directional-laplace.md",
+      "source": "/workspace/scratch/028fc82c1e64/averaged-transport-application/macroscopic-allocation-probe/postfreeze-intake/peer336-batch08/sources/allocation-directional-laplace.md",
+      "role": "unchanged bounded peer336 source intake after author freeze; existing stronger partial range credited",
+      "baseline_blob": null,
+      "bytes": 15735,
+      "LF": 260,
+      "CR": 0,
+      "sha256": "8e8690fa3dfc5496ce5eb97654b798e385b3c59b439d2e2f49170484f985ef36",
+      "git_blob": "cf9f9bd99ef60932fd6b06c664d91444eefe5314"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/allocation-variance/mp/postfreeze-peer336-batch08/sources/allocation-directional-laplace-review.md",
+      "source": "/workspace/scratch/028fc82c1e64/averaged-transport-application/macroscopic-allocation-probe/postfreeze-intake/peer336-batch08/sources/allocation-directional-laplace-review.md",
+      "role": "unchanged bounded peer336 source intake after author freeze; existing stronger partial range credited",
+      "baseline_blob": null,
+      "bytes": 15662,
+      "LF": 160,
+      "CR": 0,
+      "sha256": "39792bc9b3b96169fd72a58be966c8920224d5ccfc31e8c79f005bc775f80074",
+      "git_blob": "5a2f8c83c893ecc4b27e4798f6192a680409cd9a"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/allocation-variance/mp/postfreeze-peer336-batch08/freeze.json",
+      "source": "/workspace/scratch/028fc82c1e64/averaged-transport-application/macroscopic-allocation-probe/postfreeze-intake/peer336-batch08/freeze.json",
+      "role": "unchanged author-side source-intake freeze, zero additional mathematical review votes",
+      "baseline_blob": null,
+      "bytes": 3084,
+      "LF": 84,
+      "CR": 0,
+      "sha256": "ce8a097f7a1af050cd85616d006b911c6f46177310588f7c0ef17004a22e3486",
+      "git_blob": "2c3ddbbcfa128727b1e3b2a236e9b688baa142c1"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/continuation-prw-publication-readback.json",
+      "source": "/workspace/scratch/028fc82c1e64/endpoint-publication-receipt.json",
+      "role": "actual completed PRW commit, full-tree preservation and 44 complete immutable file readbacks",
+      "baseline_blob": null,
+      "bytes": 46388,
+      "LF": 817,
+      "CR": 0,
+      "sha256": "9aaa00f33687ef4445f555e18133e0170b3213c341d5e5027450acbd4bd91330",
+      "git_blob": "8f5bd3cdc92bf533591f2c48bd3236ad57f532b1"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer332-batch76-intake/identity-verification.json",
+      "source": "/workspace/scratch/028fc82c1e64/peer332-batch76-intake/identity-verification.json",
+      "role": "unchanged full peer332 HPC/HPS source intake, zero new review votes; exact semantic scope retained",
+      "baseline_blob": null,
+      "bytes": 2637,
+      "LF": 64,
+      "CR": 0,
+      "sha256": "87c56e7a4783d5a8b6ab83950400c735c7127f01be9698d592c4c60f0fa03c08",
+      "git_blob": "cfada1dbb24c261cfc288ea942a93d6d52e1094a"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer332-batch76-intake/read-only-intake.md",
+      "source": "/workspace/scratch/028fc82c1e64/peer332-batch76-intake/read-only-intake.md",
+      "role": "unchanged full peer332 HPC/HPS source intake, zero new review votes; exact semantic scope retained",
+      "baseline_blob": null,
+      "bytes": 13915,
+      "LF": 150,
+      "CR": 0,
+      "sha256": "cc3cec04ccbec1936e41b2c7e5e042f002638aa264053ffd75d251a149f88d93",
+      "git_blob": "3262f681111d87f2a44804a510c67a6309a133ca"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer332-batch76-intake/read-scope.json",
+      "source": "/workspace/scratch/028fc82c1e64/peer332-batch76-intake/read-scope.json",
+      "role": "unchanged full peer332 HPC/HPS source intake, zero new review votes; exact semantic scope retained",
+      "baseline_blob": null,
+      "bytes": 2742,
+      "LF": 93,
+      "CR": 0,
+      "sha256": "3e3f4dc31fb6fa3293de3a99815cfc848cafff5b5346f0060fac40f66732e99d",
+      "git_blob": "88e10f10811f4f9314a92224a2de4c9f9dc92f15"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer332-batch76-intake/source-index.json",
+      "source": "/workspace/scratch/028fc82c1e64/peer332-batch76-intake/source-index.json",
+      "role": "unchanged full peer332 HPC/HPS source intake, zero new review votes; exact semantic scope retained",
+      "baseline_blob": null,
+      "bytes": 5061,
+      "LF": 93,
+      "CR": 0,
+      "sha256": "897be0158b77d1344d2088af4cf9d2ec9493de2f47c9140996561963bcdcdda1",
+      "git_blob": "91efa17f478fbb90885fdc96bd65f70d25d84cc9"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer332-batch76-intake/sources/hard-plane-linear-energy-continuity.md",
+      "source": "/workspace/scratch/028fc82c1e64/peer332-batch76-intake/sources/hard-plane-linear-energy-continuity.md",
+      "role": "unchanged full peer332 HPC/HPS source intake, zero new review votes; exact semantic scope retained",
+      "baseline_blob": null,
+      "bytes": 36450,
+      "LF": 422,
+      "CR": 0,
+      "sha256": "6eb03722af88035904498589c12d5531b2e60d327a94f86e53cdce808256909f",
+      "git_blob": "f6ec9c0fb5080a81b72d8dde6bb0659762dfc0c7"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer332-batch76-intake/sources/review-hard-plane-linear-energy-continuity.md",
+      "source": "/workspace/scratch/028fc82c1e64/peer332-batch76-intake/sources/review-hard-plane-linear-energy-continuity.md",
+      "role": "unchanged full peer332 HPC/HPS source intake, zero new review votes; exact semantic scope retained",
+      "baseline_blob": null,
+      "bytes": 53810,
+      "LF": 310,
+      "CR": 0,
+      "sha256": "82ea9a619b8ce5280d0cb3464a0330d3fd76e412bd47e4d55685e7733c11834c",
+      "git_blob": "21c930589066e7d0ef31a375a7fdb91230aa5d1b"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer332-batch76-intake/sources/review-separated-source-plane-prediction.md",
+      "source": "/workspace/scratch/028fc82c1e64/peer332-batch76-intake/sources/review-separated-source-plane-prediction.md",
+      "role": "unchanged full peer332 HPC/HPS source intake, zero new review votes; exact semantic scope retained",
+      "baseline_blob": null,
+      "bytes": 48292,
+      "LF": 297,
+      "CR": 0,
+      "sha256": "7b5ea911cce07b1c03907a9809c52677090762396c0ae3e82543a1f30b66cce3",
+      "git_blob": "3fe9ffef6722c62a79f484defb4e7b3469373cc3"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer332-batch76-intake/sources/separated-source-plane-prediction.md",
+      "source": "/workspace/scratch/028fc82c1e64/peer332-batch76-intake/sources/separated-source-plane-prediction.md",
+      "role": "unchanged full peer332 HPC/HPS source intake, zero new review votes; exact semantic scope retained",
+      "baseline_blob": null,
+      "bytes": 31160,
+      "LF": 344,
+      "CR": 0,
+      "sha256": "86d4808ff7517d6dcef0089131a506bc42511391cb4e96cc3db33593ac73511d",
+      "git_blob": "917f61f2b34a02ca243158861df9099711f1d400"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer332-batch76-intake/freeze.json",
+      "source": "/workspace/scratch/028fc82c1e64/peer332-batch76-intake/freeze.json",
+      "role": "unchanged peer332 two-main/two-review intake freeze",
+      "baseline_blob": null,
+      "bytes": 2591,
+      "LF": 78,
+      "CR": 0,
+      "sha256": "1c702f234161d96d5c6d502349266a9326951358ad38ff6195bed70a3426d8c2",
+      "git_blob": "a42310c2c6bf498ce5754f2fb772982535eed0de"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/allocation-variance/README.md",
+      "source": "/workspace/scratch/028fc82c1e64/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/allocation-variance/README.md",
+      "role": "root author-side adoption, bounded source scope or packet navigation; zero additional independent review votes",
+      "baseline_blob": null,
+      "bytes": 4341,
+      "LF": 21,
+      "CR": 0,
+      "sha256": "0d962f889c8bd3538bdf5fac8ac1ab50060e57d3d2b97f9c7da57cfd4e57e097",
+      "git_blob": "ca2740c66cac0c40b5af024948cca34dcf6e5a73"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/allocation-variance-source-audit.md",
+      "source": "/workspace/scratch/028fc82c1e64/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/allocation-variance-source-audit.md",
+      "role": "root author-side adoption, bounded source scope or packet navigation; zero additional independent review votes",
+      "baseline_blob": null,
+      "bytes": 9874,
+      "LF": 63,
+      "CR": 0,
+      "sha256": "e5643025185c736828a812c39a8db5290d8f91ac4895afcae82e6724d8b97c9a",
+      "git_blob": "3a44d65911a65116e21ebab9fcf292bd71520dee"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-allocation-variance-2026-10-08.md",
+      "source": "/workspace/scratch/028fc82c1e64/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-allocation-variance-2026-10-08.md",
+      "role": "root author-side adoption, bounded source scope or packet navigation; zero additional independent review votes",
+      "baseline_blob": null,
+      "bytes": 10674,
+      "LF": 151,
+      "CR": 0,
+      "sha256": "acdae25a6c46a1987958ae12b30bb39abf060223e02e189adce33f7ff6b1baa1",
+      "git_blob": "fa7875e14b5c5bae2d7f8ad8b09e790b26ed2fd8"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/ENTRY.md",
+      "source": "exact immutable navigation 142478613bc44351228b7a413802d3fe02075fb2 plus one reversible insertion",
+      "role": "current navigation with one content-preserving insertion",
+      "baseline_blob": "9666fbf9bee0c4a730f7691c7c282d19bfc00e8c",
+      "bytes": 81809,
+      "LF": 242,
+      "CR": 0,
+      "sha256": "b609644f0d905469f1f5cdd953635c61a043dd09e9db241e20f940e5f202faff",
+      "git_blob": "2120abcc42f35aa631ba501fc09502681f6d4299"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/README.md",
+      "source": "exact immutable navigation 142478613bc44351228b7a413802d3fe02075fb2 plus one reversible insertion",
+      "role": "current navigation with one content-preserving insertion",
+      "baseline_blob": "3c04cf0d58200ee5f7180c5d2817619bc46251b4",
+      "bytes": 276043,
+      "LF": 2706,
+      "CR": 0,
+      "sha256": "e86e7c9182ec5802884bdeeac6987402380cbde16c4532d315bf2a0fa9980656",
+      "git_blob": "d0b9c2e4dcd4aa1fa39dd4cc8e98b48068c60fff"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md",
+      "source": "exact immutable navigation 142478613bc44351228b7a413802d3fe02075fb2 plus one reversible insertion",
+      "role": "current navigation with one content-preserving insertion",
+      "baseline_blob": "009d89583731d31a0308fda61c0d6f15c0f22cb7",
+      "bytes": 411502,
+      "LF": 5362,
+      "CR": 0,
+      "sha256": "fbe5b69fd6f148342c04474360666762ea898ebf0ab92d85e4da3ee66e6379ef",
+      "git_blob": "7835c96e8c18e805529c48c36df0d7e5d4e85f33"
+    }
+  ],
+  "manifest_identity": "Bound outside this JSON by final publication inventory and actual immutable readback."
+}

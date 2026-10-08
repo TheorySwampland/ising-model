@@ -2,6 +2,16 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
+## VAR 接续：完整 allocation 的偶模比较与宏观探针
+
+[SF 主稿](../work/subdivision-fk-even-mode-counterexample.md)与[完整非作者审稿](../work/review-subdivision-fk-even-mode-counterexample.md)采用原无改动 v1。有限 core 细分保持原 source moments，并使完整 allocation 偶模识别既有 FI 随机量；固定 subcritical Curie–Weiss core 的解析下界排除所有有限 ferromagnets 共用一个 \(\operatorname{Var}(m)\le K\delta\) 常数。该构造改变度数、耦合及源，不是固定临界 cubic Gaussian-source 或弱噪声反例。
+
+[MP 主稿](../work/macroscopic-even-allocation-probe.md)与[完整非作者审稿](../work/review-macroscopic-even-allocation-probe.md)在原临界自由态、完整 Gaussian 源及同一个实 IM-H 族上证明分离宏盒的 \(\operatorname{Var}(m_{A_R\cup B_R})\ge(c-C\delta_R)_+^2/(CD_R^2)\)，其中 \(D_R=1+\log_+(R^4/\lambda_R^2)\)。全源非负 cumulant 费用、重复 labels、四矩和固定 R passage 均保留。peer336 既有 WS/WA/QB 的 \(\operatorname{Var}(m_{I_R})\ge(A_{\rm ad}-\delta_R)_+\ge(c/D_R-\delta_R)_+\) 在 \(\delta_R=o(D_R^{-1})\) 时更强，按[后冻结来源比较](../input/allocation-variance/mp/postfreeze-peer336-batch08/postfreeze-intake.md)并列采用；MP 不宣称唯一或统一最强下界。
+
+两稿共两项完整独审、两位非作者；root 与 foundation_audit 为作者侧。SF 只有一个有理数 fixture 的一次作者执行及一次非作者重放同一代码，MP 零数学程序。完整角色、来源与身份见[采用审计](../input/allocation-variance-source-audit.md)、[数据包](../input/allocation-variance/README.md)和[报告](../output/continuation-allocation-variance-2026-10-08.md)；不从复制来源或身份核验增加审查票。
+
+[peer332 HPC/HPS 全文接入](../input/peer332-batch76-intake/read-only-intake.md)更新既有前沿：完整微观 plane 的最优线性能量极限及原 SQ 的 Gaussian 两侧正残差楼板已由 HPC 支付；HPS 给 separated bounded-TV deterministic sources 的线性扩展，并另依 peer337 实际无限 plane product 识别 conditional predictor 超出线性包的二阶能量。完整非线性条件期望的连续性与 CP6/CP14 仍开放；Riesz 严格正 gap 仍有额外假设。[PRW 实际44件全文回读](../input/continuation-prw-publication-readback.json)归档。原平均正电流容量、retained-avoidance 费用、固定正非高斯幅度与完整共形联合命题继续开放。
+
 ## PRW 接续：原源换权的弱二阶端点
 
 [PRW 主稿](../work/source-pair-endpoint-reweighting-on-h-scales.md)及[完整非作者审稿](../work/review-source-pair-endpoint-reweighting-on-h-scales.md)采用无改动原 v1。root与new_unit_intake是后继作者，transport_review提供唯一一项新完整独审；早先 PR v1 的独审身份按原冻结时间保留。[报告](../output/continuation-endpoint-2026-10-08.md)、[采用审计](../input/endpoint-reweighting-source-audit.md)和[数据包](../input/endpoint-reweighting/README.md)给出证明、来源及零数学程序执行的真实范围。
