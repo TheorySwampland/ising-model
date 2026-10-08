@@ -1,5 +1,17 @@
 # Reproducible finite mathematical checks
 
+## Batch61: two complete nonauthor reviews and exact canonical binding
+
+The [JD review](../work/review-posterior-covariance-deletion-drift.md) reconstructs all JD1--JD14: zero-embedded deleted observations, finite Bayes identities, likelihood drift, the covariance difference, the coefficient of the Itô cross term, cyclic trace reduction without commutation, initial contraction, repeated pins and the precise conditional EH interface.
+
+The [NR review](../work/review-native-path-lower-bound-for-even-remainder.md) reconstructs NR1--NR11, the adopted LC injection and the older intrinsic separation argument. It verifies the three positive-core factors, susceptibility inequality directions, a direct radial-sum estimate, ordered/repeated endpoints, all sufficiently large real scales and the distinct roles of a native quantile and an even mean. It explicitly lifts complete total-current record convergence through AF's common affine first-color kernel before applying total variation to native events.
+
+Both raw verdicts are PASS with no required mathematical or scope repair. JD raw f2ba4f6cdc6e80bafd2445076839bff9b352229c has 16104 B /208 LF; NR raw 6287644389f8c097f04253806dfb72b855eaa002 has 18169 B /166 LF. Their separately actual raw-review prefixes are edfa7d80171d4801e374ea849853dbfad13ed123 (28763 B /136 LF) and e20e89f03d100adc4b597edd64ccc2077df1bdfc (28803 B /128 LF).
+
+Canonical JD 713f393b2ff17612fb34fd4ea2d9e3160d1e7edf changes only raw3/208; canonical NR 223c7cb0615c36d3bb1d5ed2920d436bee7b59d0 changes only raw3/166. Actual maps 74b1fd753c4065a1dbf178c462e0784a1018b080 and 89c09d81b6c039589c9d95e421e9acf5117c594f record unique full forward/inverse equality and all 25 unchanged display blocks. The complete review prefixes are preserved byte for byte before their separately checked final binding appendices.
+
+No numerical search or simulation supplies either proof. The [artifact report](batch61-artifact-report.json) and [source index](../input/batch61-source-index.json) record verification and distinct actual source scopes; neither pre-certifies a future ref update.
+
 ## Batch60: complete true-likelihood and pointwise-obstruction review
 
 The [joint non-author review](../work/review-escort-covariance-and-pointwise-obstruction.md) reconstructs EH1--EH17 and PG1--PG8, including the real likelihood direction, deleted-coordinate zero signals, normalized escort, covariance operator bound without a Loewner comparison, exact current-weight cancellation and independent-native condition.

@@ -1,0 +1,136 @@
+{
+  "schema": "ising-3.3.2/batch61-artifact-report/v1",
+  "prepared_utc": "2026-10-08 11:49:09 UTC",
+  "files_excluding_this_report": [
+    {
+      "path": "ENTRY.md",
+      "kind": "modified",
+      "bytes": 123522,
+      "lines": 823,
+      "sha256": "decb27a1cd22001c5bdb1727669da51460793cc585fbab14bb27eb062de08d41",
+      "git_blob_sha": "2bb4ac40c16828879e1619a999f4d8c00e417108"
+    },
+    {
+      "path": "README.md",
+      "kind": "modified",
+      "bytes": 227066,
+      "lines": 2201,
+      "sha256": "473ef53f9d1d501624602da5f0062951de73b0c89ea8e558f660ff7757fe999e",
+      "git_blob_sha": "2538f73e45b1fa0fd332e86eb418db8b9bf10159"
+    },
+    {
+      "path": "checks/README.md",
+      "kind": "modified",
+      "bytes": 103202,
+      "lines": 614,
+      "sha256": "63e167eea2056f74b7ec072a43a7f95a2f0df881a6abab7cfbcf637c3e72e712",
+      "git_blob_sha": "1949b2f5835aa882d452aacd22779d7f6d8c414a"
+    },
+    {
+      "path": "output/status.md",
+      "kind": "modified",
+      "bytes": 286221,
+      "lines": 3259,
+      "sha256": "f7d6829ba4f47ce71a0c76362ad23603126d6b5177aaee41d59249d4d8cd5a1e",
+      "git_blob_sha": "90736df3e05f8bb5e45d25341520a0a799f4738c"
+    },
+    {
+      "path": "work/source-audit.md",
+      "kind": "modified",
+      "bytes": 228500,
+      "lines": 1180,
+      "sha256": "978fe70b94b4ce4800267dec211716816db022351267d46a5642e511b5665f06",
+      "git_blob_sha": "ae288567b7f86958fc833aae64c8fb3f80e6b83e"
+    },
+    {
+      "path": "work/posterior-covariance-deletion-drift.md",
+      "kind": "new",
+      "bytes": 17094,
+      "lines": 208,
+      "sha256": "0d75eff3ab8cfd7a4b22b3aa377781064a1c87750662423e5a603456501cde32",
+      "git_blob_sha": "713f393b2ff17612fb34fd4ea2d9e3160d1e7edf"
+    },
+    {
+      "path": "work/review-posterior-covariance-deletion-drift.md",
+      "kind": "new",
+      "bytes": 35016,
+      "lines": 162,
+      "sha256": "4b2d959f04cbe03018f2de91ff395f4b0a8dc0ff53a5f53d2d6a876deb780225",
+      "git_blob_sha": "46fb5be2abe88dadfcbf2aca38768db80de68831"
+    },
+    {
+      "path": "work/native-path-lower-bound-for-even-remainder.md",
+      "kind": "new",
+      "bytes": 19215,
+      "lines": 166,
+      "sha256": "5a6b6c0ba604f4a0e19102f00604ce27ab1baac26877d091345226c5eed8b2e4",
+      "git_blob_sha": "223c7cb0615c36d3bb1d5ed2920d436bee7b59d0"
+    },
+    {
+      "path": "work/review-native-path-lower-bound-for-even-remainder.md",
+      "kind": "new",
+      "bytes": 34230,
+      "lines": 153,
+      "sha256": "b21ae000084ea37e9b309977c9e11a0a7d50e0c5d2cbd4fd48021d65049e2b2a",
+      "git_blob_sha": "0167359e35a43b7cb19f7785a50fe6b1e58e0cad"
+    },
+    {
+      "path": "input/batch61-resumption.md",
+      "kind": "new",
+      "bytes": 1879,
+      "lines": 11,
+      "sha256": "16a020171e21209ee065ad6e6d2a88b5d6a3376c5e208d0bbd9f47703bf3dc68",
+      "git_blob_sha": "0c579cdc25dfe20e7d720ee9b98ad121d17dae2f"
+    },
+    {
+      "path": "input/batch61-source-index.json",
+      "kind": "new",
+      "bytes": 129836,
+      "lines": 528,
+      "sha256": "034304bcc6cb2dc8f7ccdf71642613e0618bc8dcd59a9c3a72473c5ee1f33102",
+      "git_blob_sha": "b68b026c8d796a84ffa97b60c94153147197adc6"
+    }
+  ],
+  "verification": {
+    "JD": {
+      "full_forward_equal": true,
+      "full_inverse_equal": true,
+      "display_blocks": 14,
+      "all_math_blocks_equal": true,
+      "changed_raw_lines": [
+        3,
+        208
+      ]
+    },
+    "NR": {
+      "full_forward_equal": true,
+      "full_inverse_equal": true,
+      "display_blocks": 11,
+      "all_math_blocks_equal": true,
+      "changed_raw_lines": [
+        3,
+        166
+      ]
+    },
+    "both_raw_reviews_separately_actual": true,
+    "both_final_review_prefixes_preserved": true,
+    "required_mathematical_or_scope_corrections": 0,
+    "history_navigation_changes_only": true,
+    "all_25_display_blocks_preserved": true,
+    "independent_final_bindings": {
+      "JD": {
+        "verdict": "PASS",
+        "reviewer": "occupied_proof_review",
+        "actual_final_review": "46fb5be2abe88dadfcbf2aca38768db80de68831"
+      },
+      "NR": {
+        "verdict": "PASS",
+        "reviewer": "frontier_intake",
+        "actual_final_review": "0167359e35a43b7cb19f7785a50fe6b1e58e0cad"
+      }
+    },
+    "no_new_numerical_execution": true,
+    "original_target": "OPEN"
+  },
+  "source_scope": "Complete actual raw texts and complete raw-review prefixes are archived without abbreviation. Fresh/retained/partial source reads and root author-side roles are kept separate. Exact canonical binding and all mathematical displays were checked independently. No simulation or new broad ancestor audit is claimed."
+}

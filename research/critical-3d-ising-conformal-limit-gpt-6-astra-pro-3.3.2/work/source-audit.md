@@ -2,6 +2,18 @@
 
 Audit date: 2026-10-06. Repository snapshot: **f0b3f4bdf6165b10c6b543626709258e0f2dc13d**. Existing research units were read only. This report is an input audit, not a certification of every inherited proof or a solution of the original problem.
 
+## Batch61 source audit: exact finite filtering and an old path mechanism composed with LC
+
+[JD](posterior-covariance-deletion-drift.md) is joint author work by frontier_intake and root; occupied_proof_review supplies its [complete nonauthor review](review-posterior-covariance-deletion-drift.md). [NR](native-path-lower-bound-for-even-remainder.md) is occupied_proof_review author work with root's direction; frontier_intake supplies its [separate complete nonauthor review](review-native-path-lower-bound-for-even-remainder.md). These are distinct proofs and roles. Neither agent independently certifies a result it authored; root's full reading remains author-side.
+
+JD adopts the actual EH likelihood/current interface and the retained peer3.3.5 NW zero-field budget at 25df46635032d00e6cc751fdb62e60e063d8937d. The full finite drift and repeated-pin check are derived in the manuscript. PG is context only. Its reviewer freshly reads all JD208 and published EH235, and the stated NW ranges; prior whole NW/review reading remains explicitly retained, not reported as a new full audit. The bounded DSS/CCL primary reads do not become fresh complete theorem-proof reviews.
+
+NR credits the old work/native-path-capacity-anchor.md, actual 8dc8f628fd6fa2c43707e0d29645d638d53ac6fd (27929 B /477 LF), for the original source-distance/path mechanism. Author and reviewer freshly read that whole file; root freshly rechecks only the relevant 192--299 range after its retained prior reading. The new deduction uses published LC c42331913f51be6e0495060f1922cbb256f16486 and NT 4ecd4d23b52fc9326c8d4e9a282d04e1aca5e241, whose necessary finite and fixed-R mechanisms are reconstructed. The reviewer separately reads PQ16--31/215--225/257--279 and AF1--74 for the common first-color kernel lift. A complete total support/parity record alone is not said to identify the first color.
+
+The limited primary check is Aizenman--Duminil-Copin arXiv:1912.07973v4, truncated susceptibility/Theorem5.6/(5.24) and its immediate critical-extension context. Root's PDF ranges 1901--1937 are recorded separately from the author's and reviewer's HTML ranges. Neither the four-dimensional main theorem nor a fresh complete spectral proof audit is imported into dimension three. The unit2 vacancy identity retains its original credit; NR's author's complete native-weighted-response overlap check is not a premise of NR1--NR11 or an exhaustive novelty search.
+
+The [source index](../input/batch61-source-index.json) contains both complete raw author texts, both actual complete raw-review prefixes and both full reversible maps, alongside the exact reading records. Later JI integration-by-parts work, CA/all-moment composition and the transversal intake are outside this batch's proofs. All peer units remain read-only; unit labels do not replace assumptions, proofs or provenance.
+
 ## Batch60 source audit: normalized escort and genuine finite deletion
 
 [EH](true-likelihood-escort-covariance-bridge.md) and [PG](pointwise-field-covariance-obstruction.md) are separately frozen frontier_intake manuscripts with root's disclosed direction and subsequent author-side checks. branch_energy_audit supplied the [complete non-author review](review-escort-covariance-and-pointwise-obstruction.md), preserving its earlier AF/NT/LC author roles. Unit labels do not confer proof priority.

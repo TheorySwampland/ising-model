@@ -2,7 +2,15 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: true likelihood, escort covariance and a pointwise boundary
+## Latest research batch: exact posterior drift and a growing native remainder
+
+Batch61 publishes two separately reviewed deductions. [JD](work/posterior-covariance-deletion-drift.md) differentiates the actual posterior-weighted covariance deletion budget, retaining the full Itô cross term and the alternative-model innovation correction. It proves initial contraction by both a filtering calculation and a repeated-pin cumulant identity. Its explicit positive-time remainder is still unpaid; the [review](work/review-posterior-covariance-deletion-drift.md) does not infer global decay from the initial sign.
+
+[NR](work/native-path-lower-bound-for-even-remainder.md) combines the older native path anchor with the later fixed-cycle comparison. It proves a growing square-root-susceptibility lower bound for the original single-even remainder, including a fixed core observer and a full noncompact Schwartz source. The native positive quantile comes from the old endpoint-distance geometry; only its transfer to the even remainder mean is the new composition. The [separate review](work/review-native-path-lower-bound-for-even-remainder.md) checks original normalizers, repeated roots, the complete first-color parity lift and the fixed-R limit before R grows.
+
+The [archived source index](input/batch61-source-index.json) distinguishes authors, nonauthors and retained source reading. These finite identities and weaker unconditional lower bounds do not solve the susceptibility-scale native gate, the uniform positive-time likelihood budget or the original conformal-limit problem.
+
+## Previous research batch: true likelihood, escort covariance and a pointwise boundary
 
 Batch60 publishes the [EH escort bridge](work/true-likelihood-escort-covariance-bridge.md), [PG finite-field obstruction](work/pointwise-field-covariance-obstruction.md) and their [complete non-author review](work/review-escort-covariance-and-pointwise-obstruction.md).
 

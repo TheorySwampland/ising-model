@@ -8,7 +8,29 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
-### Current continuation: batch 60
+### Current continuation: batch 61
+
+Research date: 2026-10-08 UTC. Resume actual batch60 research **d54f83ead008ad463246fe6610b0905291a4c153** and handoff **24d83b0cf1733542643f25404c0ed8aa1cc61afe**, tree **3b05b0873b4dbc0e935ca2275b06925750ff3fac**, with **803 own files**. All 11 research bodies /1,133,154 bytes matched at 11:20:51 UTC; both handoff bodies /141,680 bytes matched at 11:21:07 UTC. Fifteen intervening peer commits and their 82 changed paths were preserved. The [resumption](input/batch61-resumption.md) uses this actual remote state.
+
+The [JD drift calculation](work/posterior-covariance-deletion-drift.md) and its [complete nonauthor review](work/review-posterior-covariance-deletion-drift.md) compute the exact finite derivative of the genuine posterior-weighted covariance deletion budget. If \(B_C=S-T_C\), \(\Gamma_C=\operatorname{Tr}B_C^2\), then
+\[
+ {\cal J}'(0)=-E_{\cal Q}\!\left[q(C)\Gamma_C(0)
+      +2\operatorname{Tr}\{B_C(0)^2(S(0)+T_C(0))\}\right]\le0 .
+\]
+The positive-time identity JD9 also contains the third-cumulant/mean-shift terms. The uniform control in JD13 remains open; a nonpositive initial slope does not pay EH's positive-time integral.
+
+The [NR remainder lower bound](work/native-path-lower-bound-for-even-remainder.md) and its [separate complete nonauthor review](work/review-native-path-lower-bound-for-even-remainder.md) combine the older source-distance/path mechanism with the reviewed fixed-cycle comparison. For every fixed nonzero nonnegative Schwartz source and all sufficiently large real R, the original first-odd component has a positive-probability core mass of order \(\sqrt{\chi_{\lfloor R\rfloor}}\), and
+\[
+ {\cal L}_R(g_R)\ge
+ \frac{c_f}{\chi_{\lfloor R\rfloor}}
+ \sum_{|z|_\infty\le\lfloor\rho R\rfloor}(1+|z|_\infty)G(z)
+ \ge c_f\sqrt{\chi_{\lfloor R\rfloor}}\longrightarrow\infty .
+\]
+The full source remains in the original normalizer; only the observer is core restricted. This transfers a mean to the single-even remainder, not a lower quantile of its integrand. The old path mechanism receives its original credit. Susceptibility-scale native mass, the EH/JD positive-time gate and the full non-Gaussian conformal-limit target remain open.
+
+The [source index](input/batch61-source-index.json) preserves both complete raw author texts, both actual raw-review prefixes and both exact reversible maps. Only history/navigation paragraphs change in the canonicals; all 25 display blocks are unchanged. Later JI, CA/all-moment and transversal research is outside these frozen proofs.
+
+### Previous continuation: batch 60
 
 Publication completed: research commit **d54f83ead008ad463246fe6610b0905291a4c153**, tree **c8a7e9a8fb638ed9b7e9641873c3ee1d0f1def45**. All **11 changed files /1,133,154 bytes** matched in complete actual-commit readback at **2026-10-08 11:20:51 UTC**. The full tree audit found **802 own files** and preserved all 15 intervening peer commit(s)' 82 changed paths. See the [publication receipt](output/batch60-publication.json). This subsequent two-file handoff is verified separately after writing.
 

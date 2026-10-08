@@ -2,6 +2,30 @@
 
 Updated: 2026-10-08. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch61 status: a finite drift identity and an unconditional weaker native remainder bound
+
+The [JD manuscript](../work/posterior-covariance-deletion-drift.md) keeps the genuine original output law and original source-pair-plus-vacuum current weights. With \(\xi=\sqrt Q\,\sigma\), \(S=\operatorname{Cov}_H\xi\), \(T_C=\operatorname{Cov}_{H\setminus C}\xi\), \(u_C=E_{H\setminus C}\xi-E_H\xi\), \(B_C=S-T_C\), and \(\rho_C=W_X(C)(Z_{H\setminus C}(h)/Z_H(h))^2\), it proves
+\[
+ {\cal J}'(t)=V^{-1}E_p\sum_C\rho_C\!
+ \left[\|K_H-K_C\|_{\rm HS}^2
+ +2\langle B_C,(2K_H-K_C)\mathbin{\cdot}u_C\rangle
+ +(\|u_C\|^2-q(C))\Gamma_C
+ -2\operatorname{Tr}\{B_C^2(S+T_C)\}\right].
+\]
+Here \(K_H,K_C\) are the weighted third-cumulant tensors. At zero field the mean shifts and third cumulants vanish, so only nonpositive terms survive. At positive time the signed/positive terms need the explicit uniform estimate JD13. The matrix \(B_C\) is not assumed positive semidefinite and its factors are not assumed to commute. The [complete review](../work/review-posterior-covariance-deletion-drift.md) independently reconstructs both the dynamic and static initial checks.
+
+The [NR manuscript](../work/native-path-lower-bound-for-even-remainder.md) and [review](../work/review-native-path-lower-bound-for-even-remainder.md) use the full original source \(f_R\), a core observer \(g_R\), and the original first-current odd component. The older endpoint law puts a fixed positive fraction of its mass beyond an intrinsic radius comparable to \(\sqrt{\chi_{\lfloor R\rfloor}}\). Every corresponding native path visits at least one vertex per shell inside the source's positive core. Combining this existing geometry with LC yields
+\[
+ {\cal L}_R(g_R)\ge c_f\sqrt{\chi_{\lfloor R\rfloor}},
+ \qquad
+ {\cal L}_R(f_R)\ge{\cal L}_R(g_R).
+\]
+The sharper radial-sum version is proved directly from the intrinsic annulus. The two lower estimates for native means alone are not used to compare their right-hand sides.
+
+The new remainder growth is unconditional within the retained original critical-state framework, but its ratio to \(\chi_{\lfloor R\rfloor}\) can vanish. It gives no even-integrand lower quantile and no native energy floor. Complete first-color records are obtained through the unchanged AF kernel and fixed-R total variation, with outer volume exhausted before R grows.
+
+Outstanding original goals are unchanged: fixed pure-power normalization, a full all-real-mesh non-Gaussian field limit, all Schwartz mixed moments, the required reflection positivity/clustering and the full separated-point Möbius/SCT covariance. JD's positive-time bound and susceptibility-scale native control remain genuine research gates.
+
 ## Batch60 status: the true likelihood is reduced to an explicit positive-time covariance budget
 
 The [EH manuscript](../work/true-likelihood-escort-covariance-bridge.md) and [complete non-author review](../work/review-escort-covariance-and-pointwise-obstruction.md) prove a finite small-time bound for the genuine deleted-output/original-output likelihood \(D_C\). The density proportional to \(D_C^2p\) has curvature at least \(1-2t\Lambda\). The proof uses entrywise DSS and an absolute-vector operator estimate, without treating the covariance difference as positive semidefinite.
