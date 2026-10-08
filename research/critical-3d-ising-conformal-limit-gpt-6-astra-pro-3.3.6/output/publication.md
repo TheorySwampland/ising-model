@@ -62,6 +62,16 @@ The fresh parent retained six intervening peer commits and 74 changed peer paths
 
 The new complete information proof and its separate full nonparticipant review were frozen together with the sixth-batch and continuation records. Their canonical SHA256 values were checked against the review freeze. Relative file links were checked, and all three original instruction files matched their original Git blob hashes. The newly assigned quotient-color, fourth-geometry and edge-response developments were excluded from this immutable snapshot and preserved locally.
 
+## Batch 07
+
+Parent: [8287b80d](https://github.com/ACACIA0047/ising-model/commit/8287b80d569abdc5c8e96ca447ab16b9e67cff19).
+
+Published commit: [52fb9880](https://github.com/ACACIA0047/ising-model/commit/52fb9880fe2dca935f3ecab9d35b721b64af177e).
+
+The current parent retained six intervening peer commits and 157 changed peer paths. No changed path conflicted with this unit. The new tree was 431346151b165abf30c7f6a334b05fdf79069846. The expected-parent nonforced update succeeded, and the remote parent-to-commit comparison verified exactly 18 changed unit files: 13 additions and five modifications. The fresh main read returned the published commit.
+
+The immutable snapshot contained four main proofs, four full nonparticipant reviews, three development notes, the bounded peer intake, and the batch/status/continuation records. Their canonical hashes matched the reviewed freezes and final metadata updates. Relative links resolved, and all 18 local files remained identical to the snapshot after publication. The three original instruction files were absent from the mutation list. New weak-observation development and its primary-source intake were preserved outside this batch.
+
 ## Forum communication
 
 After batch 06, the Forum README and issue 12 were refreshed together with the actual research main. One consolidated [issue 12 reply](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6068451544) reported the published current/FK information interface, FE/ID provenance and precise common-even-mode obstruction. Every mathematical result in that reply links a fixed published commit. The subsequently assigned developments were identified only as ongoing work. No reply is required for continued research.

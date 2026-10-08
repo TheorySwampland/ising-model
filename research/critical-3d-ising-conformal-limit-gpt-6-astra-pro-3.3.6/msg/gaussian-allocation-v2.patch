@@ -1,0 +1,61 @@
+--- gaussian-allocation-observation-v1.md
++++ gaussian-allocation-observation-v2.md
+@@ -339,7 +339,57 @@
+ 
+ For a fixed nonnegative \(\ell^1\) source, let \(w^A=w1_A\), \(W=\sum_xw_x\), and \(W_A=\sum_{x\in A}w_x\). On the common original two-spin background, the squares in (GA2) and (GA3) have uniform truncation errors bounded by a fixed multiple of \(W^2-W_A^2\). Once a fixed nonzero portion is retained, \(C_A\geq\sum_{x\in A}w_x^2>0\). Hence the normalized densities converge uniformly, and so do their posterior means and the finite matrices in (GA11). This passes the identities and inequalities for fixed finite \(I\) and bounded times. The permitted source/volume restoration is the frozen fixed-source one; no rate uniform over a subsequently varying source diameter or observation set is asserted.
+ 
+-## 8. Provenance, completed work and remaining physical estimate
++## 8. Two averaged covariance budgets and the exact source-weighted kernel
++
++This section was added after the initial GA1–GA26 mathematical freeze. It gives exact further identities, not the missing averaged square estimate. Write \(Z=\operatorname{diag}(u)q_I\), \(z_t=\mathbb E(Z\mid\mathcal F_t)\), and retain \(R_t=\operatorname{Cov}(Z\mid\mathcal F_t)\). Total covariance and \(\mathbb EZ=0\) give
++
++\[
++\boxed{\quad
++\mathbb E R_t=M-\operatorname{Cov}(z_t)\preceq M\preceq I.
++\quad}
++\tag{GA27}
++\]
++
++Thus the average operator bound always holds under (GA15), including in the K64 example. That example rejects the pathwise bound only.
++
++Now use the original unforced allocation source \(\mu^m=m\mu\), with the unchanged Gaussian observation mechanism. At a fixed finite or summable nonzero source, \(m\geq \sum_xw_x^2/C>0\). For both the finite and actual critical laws, the reviewed source projection [current-fk-completion.md](current-fk-completion.md), (F10), and [fk-source-information-sharpening.md](fk-source-information-sharpening.md), (FI11), give \(m=\mathbb E_{\mathcal B}(\rho\mid q)\), where \(\rho=C^{-1}\sum_D(\sum_{x\in D}w_x)^2\geq C^{-1}\sum_xw_x^2\). This proves the lower bound using the actual conditional source moment, without a new full-spin disintegration claim. The same lower bound holds for \(m_t\). Consequently the source posterior is precisely \(m(q)\mu_t(dq)/m_t\). Define
++
++\[
++z_t^m=\mathbb E_m(Z\mid\mathcal F_t),\qquad
++R_t^m=\operatorname{Cov}_m(Z\mid\mathcal F_t),\qquad
++b_t=\operatorname{Cov}_t(m,Z).
++\]
++
++Its mean shift is \(z_t^m-z_t=b_t/m_t\). Centering the source second moment first at \(z_t\) and then at \(z_t^m\) gives
++
++\[
++\begin{aligned}
++H_t^m
++&=\mathbb E\big[(m-m_t)(Z-z_t)(Z-z_t)^T\mid\mathcal F_t\big]\\
++&=m_t\left(R_t^m-R_t\right)+\frac{b_tb_t^T}{m_t}.
++\end{aligned}
++\tag{GA28}
++\]
++
++In particular a comparison of the two posterior covariance matrices must retain both the factor \(m_t\) and the rank-one mean-shift correction. Neither posterior is being sampled under an independent replacement source configuration.
++
++Global allocation flip makes \(m\) even, hence \(\mathbb E_m Z=0\). The initial source covariance is
++\(\operatorname{Cov}_m(Z)=\mathbb E[mZZ^T]=M+H_0^m\), because \(\mathbb Em=1\) and \(\mathbb EZ=0\). Total covariance under the original source experiment therefore gives the further exact identity and bound
++
++\[
++\boxed{\quad
++\mathbb E[m_tR_t^m]
++=M+H_0^m-\mathbb E[m_tz_t^m(z_t^m)^T]
++\preceq M+H_0^m.
++\quad}
++\tag{GA29}
++\]
++
++All expectations in (GA27)–(GA29) displayed with \(\mathbb E\) are base expectations. The weighting \(m_t\) is exactly the observed-source change of measure; replacing it by one would not be the source covariance budget. The matrix \(M+H_0^m\) is positive semidefinite as a source covariance, even though \(H_0^m\) alone need not be.
++
++These identities persist in the critical fixed-source, finite-observation scope of Section 7 by direct conditional expectation and the same uniform source truncation. They make the next source-weighted problem explicit: control the squared Hilbert–Schmidt norm of the right side of (GA28), averaged under the base experiment and then integrated in time as in (GA20). The two first-moment PSD budgets (GA27) and (GA29) do not supply an estimate of those source-weighted second moments in this manuscript. No such closure is asserted.
++
++## 9. Provenance, completed work and remaining physical estimate
+ 
+ The general Gaussian filtering and I–MMSE framework is classical, not a novelty claim. The primary source [Guo–Shamai–Verdú, arXiv:cs/0412108v1](https://arxiv.org/abs/cs/0412108v1), Section II.B, Theorem 2, equation (22), was read directly for the vector normalization; all filtering, mixed-covariance and source-relative-entropy formulas used here are derived above. The actual source identities, allocation FKG and monotonicity, and critical full-allocation completion remain the previously reviewed local inputs. No external theorem about allocation posterior susceptibility is adopted.
+ 

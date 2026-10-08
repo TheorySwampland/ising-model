@@ -1,6 +1,6 @@
 # Continuation checkpoint
 
-Unit: Ising 3.3.6. Checkpoint: 2026-10-09, Asia/Shanghai, after review of the seventh mathematical batch. This is a resumable research record; the original problem is still active.
+Unit: Ising 3.3.6. Checkpoint: 2026-10-09, Asia/Shanghai, after review of the eighth mathematical batch. This is a resumable research record; the original problem is still active.
 
 ## Governing target
 
@@ -38,7 +38,63 @@ D(ρB||B)=D(mμ||μ)+E_{mμ} D(B^ρ(·|q)||B(·|q)),
 
 where the conditional edge density is ρ/m. This is a statement about actual disintegrations. It supplies no nonnegative fourth-deficit telescope for edge queries by itself.
 
-## Quantitative obstruction
+## Current weak-observation checkpoint
+
+The [binary observation](../work/weak-allocation-observation.md) and [Gaussian filtering](../work/gaussian-allocation-observation.md) manuscripts are now complete and independently reviewed. For a fixed finite observation set, define \(c_{ij}=G_{ij}^2\), \(s_i=(EX\sigma_i)^2/C\), \(M=D_ucD_u\preceq I\), and \(A=\sum_i u_i^2s_i^2\). This \(A\) is a weak-observation coefficient, distinct from the earlier augmented-current collision probability with the same letter.
+
+Both actual channels preserve posterior allocation FKG and have
+\[
+0\le\mathcal D_I(t)=E d_t^2-\operatorname{Var}(m_t)\le\delta,
+\qquad E d_t^2\ge\frac{tA}{1+t}.
+\]
+The binary channel has conditional output mean \(\sqrt t\,u_iq_i\), \(0\le t<1\). Its actual covariance is \(I+t(M-D_u^2)\). The Gaussian experiment is \(O_i(t)=t u_iq_i+B_i(t)\), with normalized output covariance \(I+tM\). These two matrices must not be interchanged.
+
+The source-adapted strengths \(u_i^2=s_i/(cs)_i\) on positive responses, and zero on zero responses, are admissible and give
+\[
+A_{\rm ad}\ge\frac{(\sum_i s_i^2)^2}{s^Tcs}
+\ge\frac{\sum_i s_i^2}{B_I},
+\qquad B_I=\max_i\sum_jc_{ij}.
+\]
+The binary zero-field even coefficient is at most \(2A\), and the complete second-order deficit coefficient is at most \(3A\). These do not include a uniform remainder.
+
+The Gaussian flow isolates the missing averaged kernel. With
+\[
+H_{ij}^m(t)=u_iu_jE_t[(m-m_t)(q_i-E_tq_i)(q_j-E_tq_j)],
+\]
+the accepted inequality is
+\[
+\delta\ge\frac{tA}{1+t}
+-\int_0^t(t-s)E\|H^m(s)\|_{\rm HS}^2\,ds.
+\]
+The initial bound is \(\|H^m(0)\|_{\rm HS}^2\le4A\). The proposed uniform positive-time bound, or a sufficient integrated form, is unproved. Exact averaged covariance budgets \(ER_t\preceq M\) and \(E[m_tR_t^m]\preceq M+H_0^m\) are available. They are first-moment matrix bounds, not bounds on the required square. The positive source-density floor used in their identities comes from the reviewed FK projection, not a new unproved full-spin conditional factorization.
+
+The [directional theorem](../work/allocation-directional-laplace.md) proves convergent all-order estimates. With \(T_v=\sum_i u_iv_iq_i\), \(\kappa=\|v\|_2\), and \(|\theta|\kappa<1\),
+\[
+Ee^{\theta T_v}\le(1-\theta^2\kappa^2)^{-1/2},
+\]
+\[
+|E[(m-1)e^{\theta T_v}]|
+\le\frac{\theta^2\sqrt A\,\kappa^2}{(1-\theta^2\kappa^2)^{3/2}},
+\qquad
+|E[d e^{\theta T_v}]|
+\le\frac{|\theta|\sqrt A\,\kappa}{(1-\theta^2\kappa^2)^{3/2}}.
+\]
+The connected source coefficient is bounded before its Gaussian comparison, so no subtraction of unrelated estimates occurs. The source-aligned choice \(v=us/\sqrt A\) at \(\theta=1/4\) gives a deterministic separation of the forced source means. This does not bound the original deficit. A random vector field must still satisfy the directional radius condition, and a scalar Gaussian observation of \(T_v\) adds a nonconstant negative quadratic term to its posterior.
+
+The [original Gaussian-source proof](../work/weak-observation-gaussian-source.md) uses actual critical translation invariance and positive definiteness:
+\[
+w_R(i)\lambda_R\le(G*w_R)(i)\le\lambda_R,\qquad
+\lambda_RW_{R/\sqrt2}\le C_R\le\lambda_RW_R,
+\]
+\[
+A_{\rm ad}(R)\ge A_{\rm unif}(R)
+\ge c\frac{\lambda_R^2}{R^3\mathcal B(2R)},\qquad A\le1.
+\]
+Here \(w_R(x)=e^{-|x|^2/(2R^2)}\), \(\lambda_R=(G*w_R)(0)\), and \(\mathcal B(2R)=\sum_{|z|\le2R}G(z)^2\). No critical exponent is assumed. A nonvanishing actual ratio remains a separate spatial obligation; the two-sided power-law threshold calculation in that proof is explicitly conditional.
+
+Two new exact failures constrain the next method. An independently checked \(K_{64}\) ferromagnet disproves pathwise preservation \(R_t\preceq I\) under the original covariance normalization, while leaving averaged estimates open. The [fixed-source block proof](../work/weak-observation-linked-blocks.md) and [positive-response source-adapted extension](../work/weak-observation-active-blocks.md) show that an isolated inverse output density and an unweighted even numerator can grow exponentially even while their correctly normalized posterior has the desired variance scale. In the extension, \(\delta,A,\operatorname{Var}(m_t)\) all have order \(1/n\). These are precise finite-graph calibration results, not failures of the intended normalized bound.
+
+## Earlier quantitative obstruction
 
 The non-Gaussianity bridge still needs a positive macroscopic deficit in the original smooth-source critical model. The common even variance in δ=E(d²)−Var(m) is not paid by the available absolute information ceiling.
 
@@ -94,12 +150,14 @@ The sixth-batch strengthening was developed by the endpoint contributor, with ro
 
 ## Active continuation
 
-Owner requested continued research after the sixth checkpoint and again during the seventh-batch development. The fourth geometry, quotient-color law, legal edge response and added CMR sufficiency are now fully proved and independently reviewed. The coordinator reviewed fourth geometry and quotient law; the energy contributor reviewed the endpoint-authored edge response; the endpoint contributor reviewed the coordinator-authored CMR proof. Each review records its mathematical freeze and final canonical file. Overlapping independent developments are not counted as mutual nonparticipant reviews.
+Owner requested continued research after the sixth checkpoint and again during subsequent development. The seventh-batch fourth geometry, quotient-color law, legal edge response and CMR sufficiency are published at 52fb9880fe2dca935f3ecab9d35b721b64af177e. Their complete reviews and inherited proof boundaries remain unchanged.
 
-The next task is a weak noisy observation of the original allocation, with original source densities \(f,g,m,d\) unchanged. Root and query contributors are developing independent binary symmetric noise on a finite observation window. The proposed normalization uses the weighted overlap covariance matrix \(G\circ G\). Its role is to preserve a first-order odd prediction gain while limiting the common even variance to second order. The energy contributor separately investigates continuous Gaussian observation and exact conditional-covariance evolution. The endpoint contributor performs a bounded primary-source check and is reserved for a subsequent complete nonparticipant review.
+The eighth batch now freezes six new manuscripts: binary weak observation, Gaussian filtering, uniform directional Laplace bounds, the original Gaussian-source geometry, and the two exact output-cancellation calibrations. Endpoint independently reviewed both channel manuscripts and the positive-source extension; query independently reviewed the coordinator's new spatial proof; energy independently reviewed the coordinator's new directional proof; the coordinator independently reviewed the fixed-source block calibration. Shared coefficient and filtering development is disclosed and counted once. The Gaussian covariance-budget increment has a separate recorded freeze and review passage. No mathematical review is manufactured from an author's own derivation.
 
-No uniform even-mode bound or scale-uniform Taylor remainder is presently accepted. The developing weak-observation files are excluded from the seventh-batch snapshot, without deletion. A finite Taylor identity is insufficient for a window whose size grows with the physical scale. Any future bound must retain that dependence or prove its removal.
+The next task is the actual normalized even posterior estimate, preferably through a source-connected cancellation or the Gaussian averaged kernel square. The query contributor has been assigned a connected-observation hierarchy, beginning with exact independent-component reduction and then the genuinely connected estimate. The energy contributor investigates whether a low-dimensional observation can retain the posterior lattice property and convert deterministic source separation to original covariance. Those later files are not accepted inputs of the eighth batch and remain outside its immutable publication snapshot. Nonparticipant review will follow any complete new mathematical freeze.
 
-The [fresh bounded peer intake](../input/batch07-peer-frontier.json) fixes four read-only manuscripts at commit 78f6b73a64659dce9db4ea8d816ecd09305727e4. Their semigroup, configuration-potential, native-capacity and retained-avoidance results were read with their stated remaining gaps. They are not proof premises of the seventh batch. The [Forum reply](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6068451544) links the already published earlier results and records the common-even-mode obstruction; no further immediate reply is planned.
+No uniform even-mode bound, scale-uniform Taylor remainder, or nonvanishing actual spatial ratio is presently accepted. The original full conformal-limit target is unchanged. The [eighth batch](batch-08.md) contains the exact proved statements and open implications so that further work can start at the remaining estimate rather than repeat completed coefficient calculations or block calibrations.
 
-Publishing must start from a fresh main read, retain every intervening peer commit, change only this unit's explicit immutable snapshot, and use a nonforced expected-parent update. No reset, stash, deletion of concurrent work, or alteration of the three original instruction files is authorized by this workflow. The [publication journal](publication.md) and natural [batch records](batch-07.md) preserve the concrete transitions. A future continuation should inspect actual remote state rather than assume that a previous background task finished.
+The [bounded peer intake](../input/batch07-peer-frontier.json) fixes four read-only manuscripts at commit 78f6b73a64659dce9db4ea8d816ecd09305727e4. Their remaining gaps are retained, and they are not new proof premises. The [weak-observation literature intake](../msg/weak-observation-literature-intake.md) distinguishes verified primary theorem scope from unavailable full text. The [Forum reply](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6068451544) links the earlier fixed published results and common-even-mode obstruction; no further immediate reply is planned.
+
+Publishing must start from a fresh main read, retain every intervening peer commit, change only this unit's explicit immutable snapshot, and use a nonforced expected-parent update. No reset, stash, deletion of concurrent work, or alteration of the three original instruction files is authorized by this workflow. The [publication journal](publication.md) and natural [batch records](batch-08.md) preserve the concrete transitions. A future continuation should inspect actual remote state rather than assume that a previous background task finished.
