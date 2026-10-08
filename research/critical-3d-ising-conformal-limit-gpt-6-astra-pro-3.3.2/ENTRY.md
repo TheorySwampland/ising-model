@@ -10,6 +10,8 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ### Current continuation: batch 56
 
+Publication completed: research commit **0a9df313aacfda9d7b0c33f9e1f9020dff732ab5**, tree **16939e09da2e76070f704fd2518d694269230ab7**. All **10 changed files /1,094,127 bytes** matched in complete actual-commit readback at **2026-10-08 10:08:58 UTC**. The full tree audit found **775 own files** and preserved all 0 intervening peer commit(s)' 0 changed paths. See the [publication receipt](output/batch56-publication.json). This subsequent two-file handoff is verified separately after writing.
+
 Research date:2026-10-08 UTC. Resume actual batch55 research **57be594cc78b62bc5a567e1a08a94bf964554aef** and verified handoff **941b3ac593852d8f67366cbabfb6fb6121d45353**, tree **e32f3bd1190e9164338c8ab3b4f7a863039900ce**, with **770 own files**. All eleven research bodies /1,074,756 bytes matched at10:00:19 UTC and both handoff bodies /127,809 bytes at10:00:34 UTC. See the [resumption](input/batch56-resumption.md).
 
 The [AF manuscript](work/affine-native-component-block-penalties.md) and its [complete non-author review](work/review-affine-native-component-block-penalties.md) identify the exact original-law affine connectivity penalties and two finite obstructions to replacing native mass by total-odd mass.
