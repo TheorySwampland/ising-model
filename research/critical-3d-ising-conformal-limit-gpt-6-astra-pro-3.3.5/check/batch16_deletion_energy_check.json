@@ -1,0 +1,94 @@
+{
+  "status": "PASS",
+  "author": "deletion_energy",
+  "execution_count": 1,
+  "method": "Exact five-category current support sums, independent spin sums, and exact Gaussian-polynomial integration; all rational.",
+  "counts": {
+    "current_support_records": 7181,
+    "admissible_records": 763,
+    "source_pairs": 94,
+    "zero_response_pairs": 2,
+    "two_visit_fixed_endpoint_entries": 856,
+    "symmetric_three_visit_entries": 1335,
+    "mixed_third_identities": 188,
+    "mixed_fourth_chain_bounds": 188,
+    "original_mass_moment_bounds": 282,
+    "gaussian_posterior_cubic_coefficients": 8,
+    "gaussian_deleted_likelihood_cubic_coefficients": 34
+  },
+  "fixtures": [
+    {
+      "name": "single",
+      "vertices": 1,
+      "edges": 0,
+      "support_records": 1,
+      "admissible_records": 1,
+      "largest_default_third_moment": "1"
+    },
+    {
+      "name": "edge",
+      "vertices": 2,
+      "edges": 1,
+      "support_records": 5,
+      "admissible_records": 3,
+      "largest_default_third_moment": "1773/1715"
+    },
+    {
+      "name": "path3",
+      "vertices": 3,
+      "edges": 2,
+      "support_records": 25,
+      "admissible_records": 9,
+      "largest_default_third_moment": "13657725/12117361"
+    },
+    {
+      "name": "triangle",
+      "vertices": 3,
+      "edges": 3,
+      "support_records": 125,
+      "admissible_records": 35,
+      "largest_default_third_moment": "453651456/395939365"
+    },
+    {
+      "name": "square",
+      "vertices": 4,
+      "edges": 4,
+      "support_records": 625,
+      "admissible_records": 87,
+      "largest_default_third_moment": "731398057/659882727"
+    },
+    {
+      "name": "star3",
+      "vertices": 4,
+      "edges": 3,
+      "support_records": 125,
+      "admissible_records": 26,
+      "largest_default_third_moment": "63585/58564"
+    },
+    {
+      "name": "square_diagonal",
+      "vertices": 4,
+      "edges": 5,
+      "support_records": 3125,
+      "admissible_records": 389,
+      "largest_default_third_moment": "72149496020741/62545404975424"
+    },
+    {
+      "name": "cycle5",
+      "vertices": 5,
+      "edges": 5,
+      "support_records": 3125,
+      "admissible_records": 205,
+      "largest_default_third_moment": "5612626165/4740715161"
+    },
+    {
+      "name": "disconnected",
+      "vertices": 4,
+      "edges": 2,
+      "support_records": 25,
+      "admissible_records": 8,
+      "largest_default_third_moment": "54925/54043"
+    }
+  ],
+  "scope": "Finite original sourced-plus-vacuum laws; physical repeated roots retained; no pure six-chain inequality or critical lower amplitude asserted."
+}

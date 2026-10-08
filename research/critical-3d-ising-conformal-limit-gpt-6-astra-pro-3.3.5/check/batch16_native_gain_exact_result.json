@@ -1,0 +1,773 @@
+{
+  "status": "PASS",
+  "scope": "Exact finite zero-field ferromagnets, genuine one-sourced-current marked odd-component law, actual likelihood jets at zero; not a critical simulation or positive-time numerical proof.",
+  "arithmetic": "fractions.Fraction, finite spin atoms and complete parity subsets (all even current counts integrated analytically)",
+  "counts": {
+    "graphs": 10,
+    "sources_calibrations": 20,
+    "hard_sets": 294,
+    "pin_atoms": 2164,
+    "jet_generator_equalities": 2184,
+    "entrywise_covariance_checks": 58560,
+    "native_parity_records": 239,
+    "singleton_tensor_checks": 2416
+  },
+  "fixtures": [
+    {
+      "graph": "single",
+      "n": 1,
+      "edges_odds": [],
+      "source": [
+        1
+      ],
+      "lambda": "1",
+      "rho": "1",
+      "V": "1",
+      "A0": "1",
+      "delta": "1",
+      "native_sets": 1,
+      "repeated_endpoint_mass": "1",
+      "native_J0": "1",
+      "native_J1": "-1",
+      "native_J2": "2",
+      "native_conditional_third_energy": "0",
+      "native_I0": "1",
+      "native_cubic_loss": "1"
+    },
+    {
+      "graph": "single",
+      "n": 1,
+      "edges_odds": [],
+      "source": [
+        1
+      ],
+      "lambda": "2",
+      "rho": "1/2",
+      "V": "1",
+      "A0": "1/2",
+      "delta": "1",
+      "native_sets": 1,
+      "repeated_endpoint_mass": "1",
+      "native_J0": "1",
+      "native_J1": "-1/2",
+      "native_J2": "1/2",
+      "native_conditional_third_energy": "0",
+      "native_I0": "1/2",
+      "native_cubic_loss": "1/4"
+    },
+    {
+      "graph": "edge",
+      "n": 2,
+      "edges_odds": [
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "source": [
+        1,
+        2
+      ],
+      "lambda": "5/2",
+      "rho": "1",
+      "V": "7",
+      "A0": "33/5",
+      "delta": "43/49",
+      "native_sets": 3,
+      "repeated_endpoint_mass": "5/7",
+      "native_J0": "43/7",
+      "native_J1": "-87/14",
+      "native_J2": "4323/350",
+      "native_conditional_third_energy": "9/35",
+      "native_I0": "204/35",
+      "native_cubic_loss": "4233/700"
+    },
+    {
+      "graph": "edge",
+      "n": 2,
+      "edges_odds": [
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "source": [
+        1,
+        2
+      ],
+      "lambda": "5",
+      "rho": "1/2",
+      "V": "7",
+      "A0": "33/10",
+      "delta": "43/49",
+      "native_sets": 3,
+      "repeated_endpoint_mass": "5/7",
+      "native_J0": "43/7",
+      "native_J1": "-87/28",
+      "native_J2": "4323/1400",
+      "native_conditional_third_energy": "9/140",
+      "native_I0": "102/35",
+      "native_cubic_loss": "4233/2800"
+    },
+    {
+      "graph": "edge_zero_source",
+      "n": 2,
+      "edges_odds": [
+        [
+          0,
+          1,
+          5
+        ]
+      ],
+      "source": [
+        1,
+        0
+      ],
+      "lambda": "1",
+      "rho": "1",
+      "V": "1",
+      "A0": "1",
+      "delta": "1",
+      "native_sets": 1,
+      "repeated_endpoint_mass": "1",
+      "native_J0": "1",
+      "native_J1": "-1",
+      "native_J2": "2",
+      "native_conditional_third_energy": "0",
+      "native_I0": "1",
+      "native_cubic_loss": "1"
+    },
+    {
+      "graph": "edge_zero_source",
+      "n": 2,
+      "edges_odds": [
+        [
+          0,
+          1,
+          5
+        ]
+      ],
+      "source": [
+        1,
+        0
+      ],
+      "lambda": "2",
+      "rho": "1/2",
+      "V": "1",
+      "A0": "1/2",
+      "delta": "1",
+      "native_sets": 1,
+      "repeated_endpoint_mass": "1",
+      "native_J0": "1",
+      "native_J1": "-1/2",
+      "native_J2": "1/2",
+      "native_conditional_third_energy": "0",
+      "native_I0": "1/2",
+      "native_cubic_loss": "1/4"
+    },
+    {
+      "graph": "chain3",
+      "n": 3,
+      "edges_odds": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          1,
+          2,
+          7
+        ]
+      ],
+      "source": [
+        1,
+        2,
+        1
+      ],
+      "lambda": "13/4",
+      "rho": "1",
+      "V": "47/4",
+      "A0": "1121/104",
+      "delta": "3859/4418",
+      "native_sets": 6,
+      "repeated_endpoint_mass": "24/47",
+      "native_J0": "3859/376",
+      "native_J1": "-798743/78208",
+      "native_J2": "160175279/8133632",
+      "native_conditional_third_energy": "1629477/4066816",
+      "native_I0": "92749/9776",
+      "native_cubic_loss": "156916325/16267264"
+    },
+    {
+      "graph": "chain3",
+      "n": 3,
+      "edges_odds": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          1,
+          2,
+          7
+        ]
+      ],
+      "source": [
+        1,
+        2,
+        1
+      ],
+      "lambda": "13/2",
+      "rho": "1/2",
+      "V": "47/4",
+      "A0": "1121/208",
+      "delta": "3859/4418",
+      "native_sets": 6,
+      "repeated_endpoint_mass": "24/47",
+      "native_J0": "3859/376",
+      "native_J1": "-798743/156416",
+      "native_J2": "160175279/32534528",
+      "native_conditional_third_energy": "1629477/16267264",
+      "native_I0": "92749/19552",
+      "native_cubic_loss": "156916325/65069056"
+    },
+    {
+      "graph": "triangle3",
+      "n": 3,
+      "edges_odds": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          0,
+          2,
+          5
+        ]
+      ],
+      "source": [
+        1,
+        1,
+        2
+      ],
+      "lambda": "67/20",
+      "rho": "1",
+      "V": "127/10",
+      "A0": "4049/335",
+      "delta": "28907/32258",
+      "native_sets": 7,
+      "repeated_endpoint_mass": "60/127",
+      "native_J0": "22497679/1955800",
+      "native_J1": "-72898565180981/6215422875200",
+      "native_J2": "89852584729891682639/3888241305847360000",
+      "native_conditional_third_energy": "82558988832522390651/246903322921307360000",
+      "native_I0": "179646014/16379825",
+      "native_cubic_loss": "11246160283031198913851/987613291685229440000"
+    },
+    {
+      "graph": "triangle3",
+      "n": 3,
+      "edges_odds": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          0,
+          2,
+          5
+        ]
+      ],
+      "source": [
+        1,
+        1,
+        2
+      ],
+      "lambda": "67/10",
+      "rho": "1/2",
+      "V": "127/10",
+      "A0": "4049/670",
+      "delta": "28907/32258",
+      "native_sets": 7,
+      "repeated_endpoint_mass": "60/127",
+      "native_J0": "22497679/1955800",
+      "native_J1": "-72898565180981/12430845750400",
+      "native_J2": "89852584729891682639/15552965223389440000",
+      "native_conditional_third_energy": "82558988832522390651/987613291685229440000",
+      "native_I0": "89823007/16379825",
+      "native_cubic_loss": "11246160283031198913851/3950453166740917760000"
+    },
+    {
+      "graph": "square4",
+      "n": 4,
+      "edges_odds": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          2,
+          3,
+          3
+        ],
+        [
+          3,
+          0,
+          3
+        ]
+      ],
+      "source": [
+        1,
+        2,
+        1,
+        2
+      ],
+      "lambda": "70/17",
+      "rho": "1",
+      "V": "410/17",
+      "A0": "165/7",
+      "delta": "67697/84050",
+      "native_sets": 13,
+      "repeated_endpoint_mass": "17/41",
+      "native_J0": "8160046/414715",
+      "native_J1": "-6559712088579/302275395625",
+      "native_J2": "6027201406772233613/132192587391703125",
+      "native_conditional_third_energy": "152914932787566592/132192587391703125",
+      "native_I0": "55839423/2903005",
+      "native_cubic_loss": "5874286473984667021/264385174783406250"
+    },
+    {
+      "graph": "square4",
+      "n": 4,
+      "edges_odds": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          2,
+          3,
+          3
+        ],
+        [
+          3,
+          0,
+          3
+        ]
+      ],
+      "source": [
+        1,
+        2,
+        1,
+        2
+      ],
+      "lambda": "140/17",
+      "rho": "1/2",
+      "V": "410/17",
+      "A0": "165/14",
+      "delta": "67697/84050",
+      "native_sets": 13,
+      "repeated_endpoint_mass": "17/41",
+      "native_J0": "8160046/414715",
+      "native_J1": "-6559712088579/604550791250",
+      "native_J2": "6027201406772233613/528770349566812500",
+      "native_conditional_third_energy": "38228733196891648/132192587391703125",
+      "native_I0": "55839423/5806010",
+      "native_cubic_loss": "5874286473984667021/1057540699133625000"
+    },
+    {
+      "graph": "star4",
+      "n": 4,
+      "edges_odds": [
+        [
+          0,
+          1,
+          19
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          3,
+          3
+        ]
+      ],
+      "source": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "lambda": "12/5",
+      "rho": "1",
+      "V": "67/10",
+      "A0": "3017/480",
+      "delta": "7667/8978",
+      "native_sets": 6,
+      "repeated_endpoint_mass": "30/67",
+      "native_J0": "7667/1340",
+      "native_J1": "-7547651/1286400",
+      "native_J2": "7201927211/617472000",
+      "native_conditional_third_energy": "8822593/34304000",
+      "native_I0": "347107/64320",
+      "native_cubic_loss": "7043120537/1234944000"
+    },
+    {
+      "graph": "star4",
+      "n": 4,
+      "edges_odds": [
+        [
+          0,
+          1,
+          19
+        ],
+        [
+          0,
+          2,
+          3
+        ],
+        [
+          0,
+          3,
+          3
+        ]
+      ],
+      "source": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "lambda": "24/5",
+      "rho": "1/2",
+      "V": "67/10",
+      "A0": "3017/960",
+      "delta": "7667/8978",
+      "native_sets": 6,
+      "repeated_endpoint_mass": "30/67",
+      "native_J0": "7667/1340",
+      "native_J1": "-7547651/2572800",
+      "native_J2": "7201927211/2469888000",
+      "native_conditional_third_energy": "8822593/137216000",
+      "native_I0": "347107/128640",
+      "native_cubic_loss": "7043120537/4939776000"
+    },
+    {
+      "graph": "chain5",
+      "n": 5,
+      "edges_odds": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          2,
+          3,
+          2
+        ],
+        [
+          3,
+          4,
+          7
+        ]
+      ],
+      "source": [
+        1,
+        0,
+        2,
+        1,
+        1
+      ],
+      "lambda": "35/12",
+      "rho": "1",
+      "V": "113/9",
+      "A0": "10469/945",
+      "delta": "8385/12769",
+      "native_sets": 10,
+      "repeated_endpoint_mass": "63/113",
+      "native_J0": "2795/339",
+      "native_J1": "-32633617/3844260",
+      "native_J2": "20523686611/1210941900",
+      "native_conditional_third_energy": "1025821723/1816412850",
+      "native_I0": "37637/5085",
+      "native_cubic_loss": "526720499/64297800"
+    },
+    {
+      "graph": "chain5",
+      "n": 5,
+      "edges_odds": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          2,
+          3,
+          2
+        ],
+        [
+          3,
+          4,
+          7
+        ]
+      ],
+      "source": [
+        1,
+        0,
+        2,
+        1,
+        1
+      ],
+      "lambda": "35/6",
+      "rho": "1/2",
+      "V": "113/9",
+      "A0": "10469/1890",
+      "delta": "8385/12769",
+      "native_sets": 10,
+      "repeated_endpoint_mass": "63/113",
+      "native_J0": "2795/339",
+      "native_J1": "-32633617/7688520",
+      "native_J2": "20523686611/4843767600",
+      "native_conditional_third_energy": "1025821723/7265651400",
+      "native_I0": "37637/10170",
+      "native_cubic_loss": "526720499/257191200"
+    },
+    {
+      "graph": "two_components",
+      "n": 4,
+      "edges_odds": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          2,
+          3,
+          5
+        ]
+      ],
+      "source": [
+        1,
+        2,
+        1,
+        0
+      ],
+      "lambda": "5/2",
+      "rho": "1",
+      "V": "8",
+      "A0": "7",
+      "delta": "11/16",
+      "native_sets": 4,
+      "repeated_endpoint_mass": "3/4",
+      "native_J0": "11/2",
+      "native_J1": "-439/80",
+      "native_J2": "4339/400",
+      "native_conditional_third_energy": "9/40",
+      "native_I0": "103/20",
+      "native_cubic_loss": "4249/800"
+    },
+    {
+      "graph": "two_components",
+      "n": 4,
+      "edges_odds": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          2,
+          3,
+          5
+        ]
+      ],
+      "source": [
+        1,
+        2,
+        1,
+        0
+      ],
+      "lambda": "5",
+      "rho": "1/2",
+      "V": "8",
+      "A0": "7/2",
+      "delta": "11/16",
+      "native_sets": 4,
+      "repeated_endpoint_mass": "3/4",
+      "native_J0": "11/2",
+      "native_J1": "-439/160",
+      "native_J2": "4339/1600",
+      "native_conditional_third_energy": "9/160",
+      "native_I0": "103/40",
+      "native_cubic_loss": "4249/3200"
+    },
+    {
+      "graph": "ladder6",
+      "n": 6,
+      "edges_odds": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          3,
+          4,
+          3
+        ],
+        [
+          4,
+          5,
+          3
+        ],
+        [
+          0,
+          3,
+          3
+        ],
+        [
+          1,
+          4,
+          3
+        ],
+        [
+          2,
+          5,
+          3
+        ]
+      ],
+      "source": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "lambda": "567/146",
+      "rho": "1",
+      "V": "1575/73",
+      "A0": "1463/73",
+      "delta": "428879/551250",
+      "native_sets": 38,
+      "repeated_endpoint_mass": "146/525",
+      "native_J0": "4628910392969/270717196750",
+      "native_J1": "-57132256319336287021160574529/3125785334405442011503200000",
+      "native_J2": "19168209543875956451229894703299010754260202371/523323763965393689646959047591518524160000000",
+      "native_conditional_third_energy": "720027094590667010329152195371511894062167171/784985645948090534470438571387277786240000000",
+      "native_I0": "38766929693887/2436454770750",
+      "native_cubic_loss": "56064574442446535333031379719154008474656272771/3139942583792362137881754285549111144960000000"
+    },
+    {
+      "graph": "ladder6",
+      "n": 6,
+      "edges_odds": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          3,
+          4,
+          3
+        ],
+        [
+          4,
+          5,
+          3
+        ],
+        [
+          0,
+          3,
+          3
+        ],
+        [
+          1,
+          4,
+          3
+        ],
+        [
+          2,
+          5,
+          3
+        ]
+      ],
+      "source": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "lambda": "567/73",
+      "rho": "1/2",
+      "V": "1575/73",
+      "A0": "1463/146",
+      "delta": "428879/551250",
+      "native_sets": 38,
+      "repeated_endpoint_mass": "146/525",
+      "native_J0": "4628910392969/270717196750",
+      "native_J1": "-57132256319336287021160574529/6251570668810884023006400000",
+      "native_J2": "19168209543875956451229894703299010754260202371/2093295055861574758587836190366074096640000000",
+      "native_conditional_third_energy": "720027094590667010329152195371511894062167171/3139942583792362137881754285549111144960000000",
+      "native_I0": "38766929693887/4872909541500",
+      "native_cubic_loss": "56064574442446535333031379719154008474656272771/12559770335169448551527017142196444579840000000"
+    }
+  ]
+}

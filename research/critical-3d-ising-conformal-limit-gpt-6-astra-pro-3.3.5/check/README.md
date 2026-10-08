@@ -188,3 +188,20 @@ original runtime already supplied it. No dependency version or interval certific
 TE's eighteen weighted identities include nine degenerate single-site-source cases. None of these finite
 results is a positive critical amplitude. The NL polarization connection is checked by a direct analytic
 one-edge calculation in its proof and nonauthor review, with no new program execution.
+
+## Batch 16
+
+[The integration record](../input/batch16-check-integration.json) binds six original programs and six captured JSON outputs, with **five author executions and one nonauthor execution**. All actual Python executions used `uv run --offline python`. No integration replay or new independent execution is inferred from reading or hashing a file.
+
+| Group | Program | Captured result and scope |
+| --- | --- | --- |
+| DE author | [batch16_deletion_energy_check.py](batch16_deletion_energy_check.py) | [JSON](batch16_deletion_energy_check.json): rational original two-current support compression, repeated-root identities and independent spin-polynomial filtering coefficients; 9 graphs, 7181 support states, 1335 pointwise three-visit checks |
+| DE nonauthor | [batch16_deletion_energy_review_check.py](batch16_deletion_energy_review_check.py) | [JSON](batch16_deletion_energy_review_check.json): separately written root-component partition recurrence and raw-moment filtering generator; 62 induced domains, 222 mass identities, 450 symmetric three-visit checks; no imported author implementation |
+| PE author | [batch16_posterior_cubic_check.py](batch16_posterior_cubic_check.py) | [JSON](batch16_posterior_cubic_check.json): 8 finite graphs / 342 spin configurations, exact coefficient and relative-source checks; GH 28/40 comparison on three small models, largest observed difference about 6.89e-18 |
+| GN author exact | [batch16_native_gain_exact.py](batch16_native_gain_exact.py) | [JSON](batch16_native_gain_exact_result.json): exact native parity and conditional posterior jets, 10 graphs, 294 tested hard sets, 239 native parity records; not all hard sets of the six-vertex ladder |
+| GN author quadrature | [batch16_native_gain_quadrature.py](batch16_native_gain_quadrature.py) | [JSON](batch16_native_gain_quadrature_result.json): 88 finite records, imports the GN exact helper; GH 15/25 largest observed discrepancy 0.007069094936312137, not interval-certified |
+| MX author | [batch16_metric_predictor_check.py](batch16_metric_predictor_check.py) | [JSON](batch16_metric_predictor_check.json): original 4×2×2 free cuboid (65536 spin configurations), true odd conditional kernels, exact Walsh checks and explicitly floating tilt/Fisher checks |
+
+DE's reviewer checked the Xi cubic coefficient analytically; its independent program does not claim a second numerical verification of that coefficient. PE, GN and MX nonauthor reviews added zero program executions. Root read relevant programs/results to their documented scopes without rerunning them. GN's quadrature helper dependency means its two programs are not two independent derivations.
+
+The files preserve the original output locations and actual captured bytes. For a future replay, use a temporary copy with an explicit temporary output destination so the frozen outputs remain available. Exact checks establish finite algebra under their displayed couplings and weights; floating Gauss–Hermite comparisons are diagnostic. They do not certify the infinite critical coupling, a positive J3 or Binder amplitude, scale-uniform Taylor remainders, or the requested conformal scaling law.

@@ -1,0 +1,142 @@
+{
+  "batch": 16,
+  "date_utc": "2026-10-08",
+  "reviewer": "root",
+  "author": "metric_predictor",
+  "verdict": "PASS with explicitly retained scopes and open problems",
+  "review_role": "Nonauthor analytic proof audit; no contribution to MX derivation or checker; no reviewer numerical execution.",
+  "original_target_status": "OPEN",
+  "reviewed_main": {
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/metric-predictor-response.md",
+    "bytes": 26088,
+    "lf_lines": 605,
+    "git_blob": "84ebed7ba02a307205b3fb12d39a91d4fc56560d",
+    "sha256": "00d8ad10a1f7c422136fa26da46aae38304bc4b5c9e7e805e8c5c6af24138660",
+    "actual_read_scope": "Full 605 LF in three bounded reads; independent reconstruction of MX1-43 before reading the author checker."
+  },
+  "reviewed_author_source": {
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/metric-predictor-source.json",
+    "bytes": 11916,
+    "lf_lines": 225,
+    "git_blob": "dc7cbc35ef90adc992b147f92e9835a2dfc67d50",
+    "sha256": "440f5eb600de8616b01cbb240759fa8c71c99b9ddd1d446a92b34c4b7f63126a",
+    "actual_read_scope": "Full 225 LF; scopes, primary citation, author run count and source bindings checked."
+  },
+  "review_document": {
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/metric-predictor-review.md",
+    "bytes": 13431,
+    "lf_lines": 235,
+    "git_blob": "73996a531b484c8d65377e688201b8c74da21c42",
+    "sha256": "4985a14a7c63c786e16e9cd73383208e7cdcfba7e38c58eee1e8555c4286fd32",
+    "actual_read_scope": "This is the complete newly authored independent review."
+  },
+  "new_author_calibration_objects_read": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/batch16_metric_predictor_check.py",
+      "bytes": 15712,
+      "lf_lines": 326,
+      "git_blob": "ee2c0ebbe39b14612caa4eb8df28c3fe88cde3e1",
+      "sha256": "1d4e6f151a7a9f39a2d04d2dede7442db82047121364ed33e3cf3a5c34162fd1",
+      "actual_read_scope": "Full 326 LF read only, after analytic reconstruction. Not imported or executed."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/batch16_metric_predictor_check.json",
+      "bytes": 3370,
+      "lf_lines": 110,
+      "git_blob": "cd88f403dd27f3e4a348816ceb7a17b52657b037",
+      "sha256": "a30b5f7d5c45f10764e6b2a9a905230f16b04c0f5bb5519088c4b43fab7b6307",
+      "actual_read_scope": "Full 110 LF read only; declared counts checked against code. Not a second execution."
+    }
+  ],
+  "inherited_objects": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/metric-pressure-response.md",
+      "bytes": 22892,
+      "lf_lines": 548,
+      "git_blob": "fcfc1420c0bf9fe2a6a4f53d795db6b4a767b267",
+      "sha256": "77e46b5e481e3b5e92136136ba123e7a8d55abbbdffcc22913b6df784f96c960",
+      "actual_read_scope": "Full 548 LF; reconstruct MT1-42, especially actual finite-volume signed multibody DLR estimates and mixed conditional law.",
+      "fixed_ref": "7404060d9785cf63ea89bda20f6b87b621e46131",
+      "fixed_tree": "d06d87cc0e6ef25fa82b10ec5494388c10f259ff",
+      "matches_fixed_tree": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/metric-pressure-review.md",
+      "bytes": 21163,
+      "lf_lines": 471,
+      "git_blob": "ceb581d1119c175906162f827d62531040e4c81b",
+      "sha256": "5e37007b8f8b59a73768071e26ee785be9a5f00e2a7de04062e3a6014e99e27c",
+      "actual_read_scope": "Full 471 LF; adoption scope and the prior two mandatory repairs verified.",
+      "fixed_ref": "7404060d9785cf63ea89bda20f6b87b621e46131",
+      "fixed_tree": "d06d87cc0e6ef25fa82b10ec5494388c10f259ff",
+      "matches_fixed_tree": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/residual-recovery-response.md",
+      "bytes": 27318,
+      "lf_lines": 633,
+      "git_blob": "b71f0f2b95d3678b6ac8c1d8764880227809c6b0",
+      "sha256": "05814747e11e9e0b43e24cdbbbea586c0760768bf7e3ba37a0a3aa25ea310b98",
+      "actual_read_scope": "Only LF 469-594 re-read in this review; complete RR42-51 adopted; no full RR ancestor audit claimed.",
+      "fixed_ref": "7404060d9785cf63ea89bda20f6b87b621e46131",
+      "fixed_tree": "d06d87cc0e6ef25fa82b10ec5494388c10f259ff",
+      "matches_fixed_tree": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/slow-spectrum-response.md",
+      "bytes": 32691,
+      "lf_lines": 810,
+      "git_blob": "4d52eee2ad9e8e595c8a98e7dc64acbcfe6a2854",
+      "sha256": "ce9c6728219e0cfef7ab75e48a7beab877cd48cc4ec919636ece6d4230fc190e",
+      "actual_read_scope": "Only LF 1-180 re-read; full SS2 statement adopted conditionally in MX38; HQ/DR/EL ancestors not freshly audited.",
+      "fixed_ref": "7404060d9785cf63ea89bda20f6b87b621e46131",
+      "fixed_tree": "d06d87cc0e6ef25fa82b10ec5494388c10f259ff",
+      "matches_fixed_tree": true
+    }
+  ],
+  "primary_source": {
+    "authors": "C. M. Fortuin, P. W. Kasteleyn, J. Ginibre",
+    "title": "Correlation Inequalities on Some Partially Ordered Sets",
+    "journal": "Communications in Mathematical Physics 22 (1971), 89-103",
+    "doi": "10.1007/BF01651330",
+    "url": "https://math.bme.hu/~balint/oktatas/perkolacio/percolation_papers/fortuin_kasteleyn_ginibre.pdf",
+    "root_web_ref": "turn354view0",
+    "actual_read_scope": "Root independently opened the paper. Parsed PDF LF 0-375 displayed and read, including Proposition 1 full proof LF 75-224 and criterion (3.9) LF 329-351. No full PDF byte or visual audit.",
+    "adoption": "Finite Boolean log-supermodularity implies association; all actual infinite-state and perturbation arguments independently reconstructed in MX review."
+  },
+  "inherited_published_input": "ADCS critical plus magnetization zero and Gibbs uniqueness adopted through full MT plus prior independent review; no fresh proof or paper-level audit of the random-current core.",
+  "baseline": {
+    "ref": "7404060d9785cf63ea89bda20f6b87b621e46131",
+    "tree": "d06d87cc0e6ef25fa82b10ec5494388c10f259ff",
+    "truncated": false
+  },
+  "instructions": {
+    "remote_AGENTS_git_blob": "a25aef365903faa0f4faed1f8b6255385620b25d",
+    "remote_bytes": 997,
+    "local_copy_has_one_extra_terminal_LF": true,
+    "root_file_modified": false,
+    "AGENTS2_read": false
+  },
+  "mandatory_repairs": [],
+  "research_executions": {
+    "author_executions_inherited": 1,
+    "reviewer_programs_written": 0,
+    "reviewer_executions": 0,
+    "scope": "Proof review and metadata hashing are not counted as numerical research executions."
+  },
+  "audit_findings": [
+    "Actual finite-N derivative and mean-only DLR error allow T_N=o(N^(3/2)), with uniform relative error, not absolute growing-window convergence.",
+    "Pure and mixed actual odd marginals have correct full-star curvature; finite-source/free-volume/source-tail passage is required for FKG.",
+    "Correct six-log-cosh multibody field, mod-seven conditional independence and density 1/14 are retained.",
+    "Six unique axial pair coefficients yield 8 alpha_beta^2 |u|^2; original 18-site finite energy gives strictly positive chi_2 with 4/7 constant.",
+    "Sequential two-layer pressure does not assert simultaneous independent kernels.",
+    "Variance liminf is unconditional on SS2; the exact final variance subtraction alone uses SS2.",
+    "Fisher inequality is relative to possibly diverging predictor variance and is not a Renyi maximal-correlation theorem."
+  ],
+  "open_boundaries": [
+    "Two-sign pressure bound for the remaining true multibody predictor.",
+    "Controlled depth and total cost of further actual decimation.",
+    "Slow spectrum zero atom, non-Gaussian magnetization amplitude, renormalized stress, Ward and full conformal scaling target."
+  ],
+  "writes_scope": "Only these two new review files under the assigned unit; no old author, navigation, peer, root instruction or Forum changes."
+}

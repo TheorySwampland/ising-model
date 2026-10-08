@@ -1,0 +1,52 @@
+{
+  "status": "PASS",
+  "reviewer": "native_gain",
+  "execution_count": 1,
+  "method": "Exact spin-partition connected-component recurrence and raw-moment Gaussian-filter generator; no current support enumeration or density/Hermite jets.",
+  "counts": {
+    "induced_domains": 62,
+    "ordered_endpoint_normalizers": 55,
+    "mixed_original_laws": 37,
+    "zero_response_laws": 3,
+    "mixed_mass_identities": 222,
+    "fixed_root_two_visit_entries": 375,
+    "symmetric_three_visit_entries": 450,
+    "chain_bounds": 74,
+    "profile_moment_bounds": 111,
+    "filtering_coefficients": 108
+  },
+  "fixtures": [
+    {
+      "name": "isolated_root",
+      "vertices": 1,
+      "edges": 0,
+      "largest_profile_third_moment": "1"
+    },
+    {
+      "name": "asymmetric_edge",
+      "vertices": 2,
+      "edges": 1,
+      "largest_profile_third_moment": "527485/452709"
+    },
+    {
+      "name": "heterogeneous_triangle",
+      "vertices": 3,
+      "edges": 3,
+      "largest_profile_third_moment": "84409445510104/62043625503625"
+    },
+    {
+      "name": "complete_four",
+      "vertices": 4,
+      "edges": 6,
+      "largest_profile_third_moment": "300931377873956007553/202136203303145552619"
+    },
+    {
+      "name": "two_edges_and_isolated",
+      "vertices": 5,
+      "edges": 2,
+      "largest_profile_third_moment": "344399587/257222547"
+    }
+  ],
+  "independence": "New implementation. No author/old program import, execution, or result regeneration.",
+  "scope": "Finite original sourced-plus-vacuum law, including repeated/isolated physical roots and zero response. No critical-scale or positive-amplitude experiment."
+}

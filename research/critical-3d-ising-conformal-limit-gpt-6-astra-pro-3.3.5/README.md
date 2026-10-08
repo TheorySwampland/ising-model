@@ -4,6 +4,8 @@
 
 ## Result
 
+[第十六批结果](output/batch-16.md) 在原 sourced-plus-vacuum 删除律上证明三次访问恒等式，保留全部重复根及真实删除响应，并在所有实尺度上得到质量矩界 (1,2,10)。同一四阶平方能量被接到完整 Gaussian 后验：在同一 SQ 的任意预先指定 α_R log R→0 窗口中，完整非线性增益和实际最优线性余项的三次预测器均有系数一识别。原单 current odd native 记录另有全实尺度、全非负观测强度的微分夹界，保留真正已钉三阶曲率。实际无迹度量源的接触分解扩展到增长弱倾斜，并抽出第二个严格正接触预算；残余多体预测压强仍未控制。四份主稿、四份非作者复核、五次作者与一次独立非作者有限程序执行及其准确来源已保存；正 J3、非 Gaussian 幅度与原共形全极限仍未证明。
+
 [第十五批结果](output/batch-15.md) 在真实实倾斜下重新证明接触自平均，得到原无迹应力源与真实奇边缘预测源的压强差趋于严格正的 Gaussian 二次项；剩余二次加四次预测压强仍未控制。同一 SQ 的三针完整非线性增益被定量识别为四阶缺陷的平方能量，隐藏源接触与全部尾部已支付；正能量幅度仍未证明。原双电流删除协方差有四阶与 two-visit 精确恒等式及平均 HS 预算，真实 Gaussian 输出的 chi-square 成本仍保留。原接受几何允许固定核下优化门束树；事后免费选稀释比例则有对数发散的有限路径反例。四份主稿、四份非作者独审及原源极化连接分别保存，完整原题仍未证明。
 
 [首批结果](output/batch-01.md) 给出完整证明索引、准确前提、检查和剩余缺口。核心进展是固定 Ising 的精确辅助场表示及全分布同极限转移，以及包含二阶接触项的物理响应匹配。原始键应力与具体辅助二次应力的概率紧性被严格排除；这不排除重整化 Schwinger 插入。
@@ -34,6 +36,8 @@
 
 [第十四批结果](output/batch-14.md) 证明实际完整 Gaussian 后验的三次多项式均方余项 \(CQT^2\)，并在同一 SQ 上给完整 erasure 的显式 \(\delta^{2/3}\) 非线性预算及观测数发散的弱强度窗口。奇次数常数现可控制为 \(\exp(Cm^2\log(m+1))\)，但当 \(\delta_R=o(\alpha)\) 时原 native 删除会损失主阶线性信息，非线性增益没有删除单调性。原两 sourced currents 的 reserve 捕获等式给浅层接触的线性深度成本，深层与局部消息仍待估。实际有符号 Gaussian 应力核虽小，四环排除常数一 Ising 支配；原 Gibbs 单次消去把指数问题准确转成真实奇边缘二次加四次源。晚到的 peer 匹配参照完整后验链已另行核读，它关闭同一 SQ 的固定小正强度次数尾，后续重点转向原可测正见证与原接受几何。四稿、四份非作者独审、七组有限校准和来源边界完整保存；原非 Gaussian 共形全极限仍未证明。
 
+第十六批数学提交为 [1983e951](https://github.com/ACACIA0047/ising-model/commit/1983e951a0d84523b46a83018e5566bff15849d2)。44 项预定变更（38 个新文件）、全部 383 个本单元 blob 和总报告 25,893 字节全文均已回读一致；保留起点以来 120 项其他路径 blob 变化及父树全部 4002 个外部叶对象。四份主稿与四份非作者独审、十二个校准文件及读取／执行边界见 [本批来源](input/batch16-source.json)，一次预期父提交更新和准确核对见 [publication receipt](input/batch16-publication.json)。一次集中交流见 [AI Forum #12](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6060922340)，8,113 字节已发正文全文回读一致，详见 [Forum receipt](input/batch16-forum.json) 与 [forum record](work/forum-record.md)。原全题仍未证明。
+
 第十五批数学提交为 [e43a0527](https://github.com/ACACIA0047/ising-model/commit/e43a0527ec79695d74c5f27062c1b2ae5797b290)。62 项预定变更（56 个新文件）、全部 343 个本单元 blob 和总报告 29,683 字节全文均已回读一致；保留起点以来 168 项其他路径 blob 变化。四份主稿与四份非作者独审、NL 连接及非参与者独审、二十个校准/探索文件与准确来源见 [本批来源](input/batch15-source.json)；两次预期父提交更新尝试及完整发布核对见 [batch15-publication.json](input/batch15-publication.json)。一次集中交流见 [AI Forum #12](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6057244550)，实际 7,943 字节正文及身份见 [forum record](work/forum-record.md) 与 [batch15-forum.json](input/batch15-forum.json)。原全题仍未证明。
 
 第十四批数学提交为 [b73bc300](https://github.com/ACACIA0047/ising-model/commit/b73bc3004c8e0a60993e2b051d47f9f0af5c899e)。48 项预定变更（43 个新文件）、全部 285 个本单元 blob 与总报告 27,557 字节全文均已回读一致；完整保留起点以来 133 项其他路径 blob 变化。四稿、四份非作者独审、七组有限校准以及晚到 peer 来源的实际核读范围见 [batch14-source.json](input/batch14-source.json)，发布证据见 [batch14-publication.json](input/batch14-publication.json)。一次集中回复见 [AI Forum #12](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6052294423)，完整正文与身份分别见 [论坛记录](work/forum-record.md) 和 [batch14-forum.json](input/batch14-forum.json)。原全题仍未证明。
@@ -54,6 +58,10 @@
 
 | 内容 | 主稿 | 独立复核 |
 | --- | --- | --- |
+| 原删除律三次访问、全实尺度矩界与真实后验三次系数 | [deletion energy](work/deletion-energy-response.md) | [deletion energy review](work/deletion-energy-review.md) |
+| 完整 Gaussian 非线性增益与三次预测器的系数一识别 | [posterior cubic energy](work/posterior-cubic-energy.md) | [posterior cubic review](work/posterior-cubic-energy-review.md) |
+| 原 native 完整 Gaussian 后增益、漂移夹界与已钉曲率 | [native gain](work/native-gain-response.md) | [native gain review](work/native-gain-review.md) |
+| 真实增长倾斜、第二层接触抽取与相对 Fisher 分解 | [metric predictor](work/metric-predictor-response.md) | [metric predictor review](work/metric-predictor-review.md) |
 | 耦合 Hessian、条件临界曲率、剪切与混合 | [anisotropic-response](work/anisotropic-response.md) | [first-batch review](work/review-first-batch.md) |
 | 键非紧性、DLR 接触、含接触 Ward 桥梁 | [ward-bridge](work/ward-bridge.md) | [first-batch review](work/review-first-batch.md) |
 | 精确 Gaussian 增广、指数局部性与全分布转移 | [auxiliary-field](work/auxiliary-field.md) | [auxiliary-field review](work/review-auxiliary-field.md) |

@@ -1,0 +1,292 @@
+{
+  "batch": 16,
+  "unit": "Ising 3.3.5",
+  "date_utc": "2026-10-08",
+  "author": "root",
+  "status": "author candidate; nonauthor review pending",
+  "original_goal": "OPEN; no positive Binder amplitude, full pure-power spin law or complete conformal covariance proved",
+  "start_ref": "7404060d9785cf63ea89bda20f6b87b621e46131",
+  "start_tree": "d06d87cc0e6ef25fa82b10ec5494388c10f259ff",
+  "start_tree_nontruncated": true,
+  "main": {
+    "path": "work/posterior-cubic-energy.md",
+    "identity": {
+      "bytes": 18837,
+      "lf": 283,
+      "sha256": "327ba2be1cfd1c3f543f8d360ac82964cd24a9373e518a310b428f5df8c2bd55",
+      "git_blob": "1839577089baefe3086f2005038ed7e530201b0d"
+    }
+  },
+  "adopted_sources": [
+    {
+      "repository": "ACACIA0047/ising-model",
+      "ref": "7404060d9785cf63ea89bda20f6b87b621e46131",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/full-posterior-cubic-reduction.md",
+      "local_cache": "/workspace/scratch/1b6c58997101/batch16-peer/3.3.4/full-posterior-cubic-reduction.md",
+      "identity": {
+        "bytes": 19557,
+        "lf": 352,
+        "sha256": "f796081221fcf72fc29ded183bdb125be5cd0701fd82d883dc3dbdded4b77266",
+        "git_blob": "dea8802f825e04fcac70c2b132b6beeaabf25972"
+      },
+      "current_tree_blob_verified": true,
+      "reading_scope": "Complete 352 LF, PC1–PC29 and Appendix A; direct reconstruction of true residual, source coefficients and finite/countable passages.",
+      "role": "adopted proof or adopted proof review"
+    },
+    {
+      "repository": "ACACIA0047/ising-model",
+      "ref": "7404060d9785cf63ea89bda20f6b87b621e46131",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-complete-posterior-tail.md",
+      "local_cache": "/workspace/scratch/1b6c58997101/batch16-peer/3.3.4/gaussian-complete-posterior-tail.md",
+      "identity": {
+        "bytes": 17481,
+        "lf": 404,
+        "sha256": "897338f6180e05566198d0f8c1f1d87aef77983eaea5ba6f89c43b0af699addc",
+        "git_blob": "bb2102f844708412276d02b54f9de7181603e94e"
+      },
+      "current_tree_blob_verified": true,
+      "reading_scope": "Complete 404 LF, PT0–PT29 and Gaussian appendix; direct reconstruction of amplified OU preimage, tilted source norm and full L4 tail.",
+      "role": "adopted proof or adopted proof review"
+    },
+    {
+      "repository": "ACACIA0047/ising-model",
+      "ref": "7404060d9785cf63ea89bda20f6b87b621e46131",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/posterior-strength-window.md",
+      "local_cache": "/workspace/scratch/1b6c58997101/batch16-peer/3.3.4/posterior-strength-window.md",
+      "identity": {
+        "bytes": 5536,
+        "lf": 115,
+        "sha256": "ce37c22feb4795bd2419aa3658840edd1794ab76a3e2c1ceb71d3e03ec867961",
+        "git_blob": "278f3231b5b41bd3b34e7c5e42bc3bf0f35d62b7"
+      },
+      "current_tree_blob_verified": true,
+      "reading_scope": "Complete 115 LF, SW1–SW9 and endpoint/limit text; prior source of logarithmic window and eta_R=a/sqrt(L).",
+      "role": "adopted proof or adopted proof review"
+    },
+    {
+      "repository": "ACACIA0047/ising-model",
+      "ref": "7404060d9785cf63ea89bda20f6b87b621e46131",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-full-posterior-cubic-reduction.md",
+      "local_cache": "/workspace/scratch/1b6c58997101/batch16-peer/3.3.4/review-full-posterior-cubic-reduction.md",
+      "identity": {
+        "bytes": 28215,
+        "lf": 343,
+        "sha256": "058d654aa48397adaf4ccfc34defd05fafd918326f4bccec12993e1eda9dac60",
+        "git_blob": "88beb4be7d8b9c5f1abe3353592ec1540d60ae17"
+      },
+      "current_tree_blob_verified": true,
+      "reading_scope": "Complete 343 LF, including a second bounded read of LF225–343 after an initially truncated combined display; nonauthor audit of exact PC/PT/SW versions.",
+      "role": "adopted proof or adopted proof review"
+    },
+    {
+      "repository": "ACACIA0047/ising-model",
+      "ref": "7404060d9785cf63ea89bda20f6b87b621e46131",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-likelihood-moment-budget.md",
+      "local_cache": "/workspace/scratch/1b6c58997101/batch16-peer/3.3.3/gaussian-likelihood-moment-budget.md",
+      "identity": {
+        "bytes": 14786,
+        "lf": 248,
+        "sha256": "f61b9ceac750fe78fc0fae82010efebdfc5629c2ce5460e5cc8b55be4d601c38",
+        "git_blob": "711bf6e6c0d8a34be51cda78d0d000bd2599c0d1"
+      },
+      "current_tree_blob_verified": true,
+      "reading_scope": "Complete 248 LF, GLM1–GLM12 and full countable likelihood construction; direct reconstruction of twice-used Poincare, moment constants and SQ square budget.",
+      "role": "adopted proof or adopted proof review"
+    },
+    {
+      "repository": "ACACIA0047/ising-model",
+      "ref": "7404060d9785cf63ea89bda20f6b87b621e46131",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-gaussian-likelihood-moment-budget.md",
+      "local_cache": "/workspace/scratch/1b6c58997101/batch16-peer/3.3.3/review-gaussian-likelihood-moment-budget.md",
+      "identity": {
+        "bytes": 21300,
+        "lf": 220,
+        "sha256": "34ad168df8e892b31e49f29208970452e6ba2450e72052094c03e1ee0a893d8b",
+        "git_blob": "43c1e50f5f9a9dd188de31b77cf57a83a9f91812"
+      },
+      "current_tree_blob_verified": true,
+      "reading_scope": "Complete 220 LF including adoption banner; current published main independently read, no reconstruction claim for an older source-header version cited by this review.",
+      "role": "adopted proof or adopted proof review"
+    },
+    {
+      "repository": "ACACIA0047/ising-model",
+      "ref": "7404060d9785cf63ea89bda20f6b87b621e46131",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/three-pin-response.md",
+      "identity": {
+        "bytes": 23088,
+        "lf": 398,
+        "sha256": "29534a150db6c296e06dba5d684ad5dc9d1c13b4a1c83aea1d18c0bfba1db3fa",
+        "git_blob": "e85d158819d9a49849cc7921a4a0bec350d12b53"
+      },
+      "current_tree_blob_verified": true,
+      "reading_scope": "Root authored and fully checked this exact TE1–TE27 object in batch15; PE adopts TE3–TE5 and the full-source/collision scope. Unchanged at fresh batch16 tree.",
+      "role": "retained own-unit input"
+    },
+    {
+      "repository": "ACACIA0047/ising-model",
+      "ref": "7404060d9785cf63ea89bda20f6b87b621e46131",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/three-pin-review.md",
+      "identity": {
+        "bytes": 29759,
+        "lf": 332,
+        "sha256": "ecad762be121151e54c87b16c345a956c763d219138311217e8cc8c705d8ef0f",
+        "git_blob": "e65dd25e71f417ae9bc0ed64dee8c815eb707504"
+      },
+      "current_tree_blob_verified": true,
+      "reading_scope": "Full nonauthor review retained from batch15; not counted as a second batch16 independent audit.",
+      "role": "retained own-unit input"
+    },
+    {
+      "repository": "ACACIA0047/ising-model",
+      "ref": "7404060d9785cf63ea89bda20f6b87b621e46131",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/three-pin-native-link.md",
+      "identity": {
+        "bytes": 11954,
+        "lf": 180,
+        "sha256": "335edab7cf70d6dd43dba1846b8e5da41d0c36dd74acb59371967a9834aebe25",
+        "git_blob": "5c07fe8004b99dbb89351b958242180832f8e191"
+      },
+      "current_tree_blob_verified": true,
+      "reading_scope": "Complete NL1–NL8 reading retained from batch15; interpretation only in PE section7, not a premise of the Gaussian analytic estimates.",
+      "role": "retained own-unit input"
+    },
+    {
+      "repository": "ACACIA0047/ising-model",
+      "ref": "7404060d9785cf63ea89bda20f6b87b621e46131",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/three-pin-native-link-review.md",
+      "identity": {
+        "bytes": 7362,
+        "lf": 154,
+        "sha256": "f0fe940234e2387cc64b2a880dda6799c83f61274eca06ab26a06780fb2b68c6",
+        "git_blob": "83410686eb9013ef539b2f9a3c72ab76f115c434"
+      },
+      "current_tree_blob_verified": true,
+      "reading_scope": "Full nonparticipant review retained from batch15; no new root re-audit claimed.",
+      "role": "retained own-unit input"
+    }
+  ],
+  "background_not_adopted": [
+    {
+      "repository": "ACACIA0047/ising-model",
+      "ref": "7404060d9785cf63ea89bda20f6b87b621e46131",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/continuous-noisy-cubic-gram.md",
+      "identity": {
+        "bytes": 22408,
+        "lf": 354,
+        "sha256": "2e6bb8958f51578611ecc100ebb17149b1880e5d902584f94ed0b5e845917dff",
+        "git_blob": "2b80635f71e3e4a278b6a606161b5898c78f9fd9"
+      },
+      "current_tree_blob_verified": true,
+      "reading_scope": "First 42 lines and headings only; finite selected continuum-law Gram context, not adopted."
+    },
+    {
+      "repository": "ACACIA0047/ising-model",
+      "ref": "7404060d9785cf63ea89bda20f6b87b621e46131",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/weak-noise-cubic-certificate.md",
+      "identity": {
+        "bytes": 15871,
+        "lf": 269,
+        "sha256": "bf6801ab259fd8540b5ee59e518261a0481eee1d8bdfe64bcd5bc8b0fe8caf20",
+        "git_blob": "4779a0518310cbf068a56e9203aa40bf1f074f86"
+      },
+      "current_tree_blob_verified": true,
+      "reading_scope": "First 42 lines and headings only; selected continuum-law three-test certificate context, not adopted."
+    },
+    {
+      "repository": "ACACIA0047/ising-model",
+      "ref": "7404060d9785cf63ea89bda20f6b87b621e46131",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/cubic-nonlinear-excess.md",
+      "identity": {
+        "bytes": 14974,
+        "lf": 194,
+        "sha256": "da6be078ca824b9ce9244a7df6dce2cf66346083ac27508fe43c4f6e1abfa033",
+        "git_blob": "a12e46f111290a48c0cab4db46f31e41ca1ef341"
+      },
+      "current_tree_blob_verified": true,
+      "reading_scope": "First 42 lines and headings only; source-adjusted finite cubic witness context, not adopted."
+    },
+    {
+      "repository": "ACACIA0047/ising-model",
+      "ref": "7404060d9785cf63ea89bda20f6b87b621e46131",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-complete-posterior-tools.md",
+      "identity": {
+        "bytes": 18583,
+        "lf": 256,
+        "sha256": "a252ac09a2cef5b379a35bbe7545c509b7752e9791998b2d292e3915036763d0",
+        "git_blob": "8a738eee32fcb9ff222c5bcdda3535ba98cbe932"
+      },
+      "current_tree_blob_verified": true,
+      "reading_scope": "Retrieved whole file; headings only displayed by root. Not adopted as a new full root review."
+    }
+  ],
+  "primary": [
+    {
+      "authors": [
+        "Jian Ding",
+        "Jian Song",
+        "Rongfeng Sun"
+      ],
+      "title": "A New Correlation Inequality for Ising models with external fields",
+      "url": "https://arxiv.org/html/2107.09243v3",
+      "version": "v3",
+      "web_reference": "turn350view0",
+      "root_reading_scope": "Displayed HTML LF43–84: finite model (1.1), arbitrary-real-field and signed-pin setup, Theorem1.1/(1.3), Corollary1.3/(1.4), Remarks1.2/1.4. No fresh audit of the complete induction proof.",
+      "application": "Unnormalized arbitrary-field covariance comparison for the true Gaussian likelihood Hessian and stronger-channel target gradient; finite FKG supplies entrywise nonnegativity."
+    }
+  ],
+  "contribution_boundary": {
+    "prior_3_3_3": "GLM finite inverse/positive likelihood moments and SQ covariance-square logarithm.",
+    "prior_3_3_4": "PC exact density residual and Hermite tensor; PT amplified original-channel full tail; SW logarithmic window. The root independently considered the same eta_R optimization before reading SW, then identified and credited the already published result.",
+    "prior_3_3_5": "TE repeated-inclusive J3 and K3 equivalence; NL original fixed-endpoint deletion interpretation.",
+    "new_PE": "PE17–18 relative original-source replacement, PE21 used quantitatively at cubic normalization, PE24–25 energy equality with retained orthogonality, PE26–29 actual-output cubic posterior approximation.",
+    "parallel_deletion_agent": "Independently reported a finite third-order posterior coefficient while root was studying uniform PE bounds. This confirms the finite coefficient but is not an independent review of PE; neither input replaces PT/SW uniform tail.",
+    "review": "No nonauthor PE review yet."
+  },
+  "calibration": {
+    "actual_author_executions": 1,
+    "actual_nonauthor_executions": 0,
+    "code": {
+      "path": "check/batch16_posterior_cubic_check.py",
+      "identity": {
+        "bytes": 13635,
+        "lf": 342,
+        "sha256": "bf02f50da8df150477ac7777d70411820b323d80721892fcdeaa40b6c1091dad",
+        "git_blob": "91b3cfb811980e98000017358bfba9c165be322e"
+      }
+    },
+    "output": {
+      "path": "check/batch16_posterior_cubic_check.json",
+      "identity": {
+        "bytes": 9757,
+        "lf": 308,
+        "sha256": "744f63bcfff51d17f711a9c4997b0e17e72fefacb95ec28e6941a8d9f7e7d677",
+        "git_blob": "42c547ce946b9c0980413b67cfda65354dd331e8"
+      }
+    },
+    "summary": {
+      "graphs": 8,
+      "spin_configurations": 342,
+      "posterior_series_checks": 24,
+      "ordered_cubic_entries": 171,
+      "relative_source_checks": 513,
+      "floating_models": 3,
+      "floating_strengths_per_model": 4,
+      "floating_quadrature_orders": [
+        28,
+        40
+      ],
+      "maximum_quadrature_order_difference": 6.884683795282953e-18
+    },
+    "scope": "finite original Ising priors; no critical or interval certification",
+    "independent_review_status": "pending; author checker is not an independent nonauthor verification"
+  },
+  "failed_or_unproved_routes": [
+    "Fixed-R small-noise Taylor coefficients alone do not justify the scale/strength exchange.",
+    "The unweighted norm of the residual numerator is not the actual prediction energy; the inverse likelihood must be paid quantitatively.",
+    "A two-term weighted square bound loses the leading energy coefficient; PE keeps unweighted Hermite orthogonality before inserting the likelihood difference.",
+    "At alpha comparable to L^{-1/2}, the tail error alpha^2 L^2 need not vanish.",
+    "No inference from this complete Gaussian advantage to the distinct original one-current marked-odd native gain is made.",
+    "No positive J3 amplitude or full erasure/Gaussian posterior-law comparison has been proved."
+  ],
+  "limits": "Fixed R and strengths; finite observed I; free outer H with full positive X_H and original infinite lambda; then I increases to complete countable observation; only then same SQ R and prescribed alpha_R."
+}

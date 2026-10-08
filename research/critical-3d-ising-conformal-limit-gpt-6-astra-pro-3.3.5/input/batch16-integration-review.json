@@ -1,0 +1,670 @@
+{
+  "type": "limited_batch_integration_review",
+  "batch": 16,
+  "unit": "Ising 3.3.5",
+  "date_utc": "2026-10-08",
+  "reviewer": "metric_predictor",
+  "report_author": "root",
+  "status": "PASS revised report in the finite integration scope below; one local specialization clarification resolved; no unresolved required repair.",
+  "original_goal_status": "OPEN",
+  "scope_boundary": "This is a consistency, law, quantifier, attribution, execution-count and provenance audit of the integrated report. It is not another independent proof of DE/GN, is not a nonauthor MX proof review by its author, does not repeat the earlier PE audit, and does not newly certify the full ancestor or primary-paper chain.",
+  "report": {
+    "path": "output/batch-16.md",
+    "identity": {
+      "bytes": 25893,
+      "literal_lf": 370,
+      "git_blob": "ebf77ab40d3ee7c2d10d93e53acbd25e43240a0b",
+      "sha256": "05054febf5be2022a33c4adf3a5562da648065f7151d874994d827fc5bcb3477",
+      "trailing_lf": true,
+      "cr_count": 0
+    },
+    "actual_read_scope": "Initial complete 370-LF report read in full. Final sole insertion read directly at LF82; full-byte inverse reconstruction verifies that all remaining final bytes equal the completely read initial report. No second full display is claimed.",
+    "literal_lf_ranges_initial": [
+      [
+        1,
+        370
+      ]
+    ],
+    "literal_lf_ranges_final_change": [
+      [
+        78,
+        85
+      ]
+    ],
+    "initial_identity": {
+      "bytes": 25869,
+      "literal_lf": 370,
+      "git_blob": "49fd9226bf6aedce4a6ab73bf868a35889fd1bc7",
+      "sha256": "6c304e94262fb814288d5eaeb7ad1f9dad3e61ae1a0dcb325c91102ba5452e01",
+      "trailing_lf": true,
+      "cr_count": 0
+    },
+    "exact_single_insertion_reverse_verified": true
+  },
+  "forum_template_cross_read": {
+    "path": "/workspace/scratch/1b6c58997101/batch16-forum-draft.md",
+    "identity": {
+      "bytes": 7945,
+      "literal_lf": 96,
+      "git_blob": "07ff40e1d009ffd1e2eaa19ca38996dce34fa083",
+      "sha256": "3213af62a48d68c70e75585378de213878392d69004ac18bb4a882f43d81760b",
+      "trailing_lf": true,
+      "cr_count": 0
+    },
+    "actual_read_scope": "Complete LF1–96; separately bound in batch16-forum-draft-review.json.",
+    "published": false
+  },
+  "mathematical_start_checkpoint": {
+    "ref": "7404060d9785cf63ea89bda20f6b87b621e46131",
+    "tree": "d06d87cc0e6ef25fa82b10ec5494388c10f259ff",
+    "meaning": "Original mathematical input checkpoint recorded by the four branches; new working-tree proofs and integration files are not alleged to exist in this starting commit."
+  },
+  "new_proof_and_review_readings": [
+    {
+      "path": "work/deletion-energy-response.md",
+      "identity": {
+        "bytes": 28592,
+        "literal_lf": 371,
+        "git_blob": "17865c6a8961b1b8f948e45893af0626473bb3e1",
+        "sha256": "099df2dbaad112645f2d77241e62549d94b2bcb86e8cd36581e4dff6c72c6070",
+        "trailing_lf": true,
+        "cr_count": 0
+      },
+      "actual_read_scope": "LF1–118 and LF169–371: objects and mixed-source law, DE5–DE11 statement/interface, pointwise specialization, moments, every-real-scale/finite-hole and actual infinite-record limits, DE24–27 interface, calibration counts and limits. The omitted finite posterior coefficient derivation LF119–168 was not freshly audited in this integration pass.",
+      "version_kind": "Frozen local batch-16 working-tree object; not asserted to exist at the starting ref.",
+      "literal_lf_ranges": [
+        [
+          1,
+          118
+        ],
+        [
+          169,
+          371
+        ]
+      ],
+      "role": "deletion_energy author; limited integration reading"
+    },
+    {
+      "path": "work/deletion-energy-review.md",
+      "identity": {
+        "bytes": 19987,
+        "literal_lf": 284,
+        "git_blob": "c122309bbd558bd0f0f116463b769df2bbc09e92",
+        "sha256": "80252dd018700ba7337de03ae442516fe8f04165716896d259a6dd4651eea6d3",
+        "trailing_lf": true,
+        "cr_count": 0
+      },
+      "actual_read_scope": "LF1–66 and LF101–280: reviewer/author roles, law and likelihood scope, mixed identities and Y=X specialization, all-scale and ID limits, TE/posterior interface, independent run counts and ancestry boundary. The filtering derivation LF67–100 and final LF281–284 were not read in this limited pass.",
+      "version_kind": "Frozen local batch-16 working-tree object; not asserted to exist at the starting ref.",
+      "literal_lf_ranges": [
+        [
+          1,
+          66
+        ],
+        [
+          101,
+          280
+        ]
+      ],
+      "role": "native_gain nonauthor proof review; limited integration reading"
+    },
+    {
+      "path": "work/native-gain-response.md",
+      "identity": {
+        "bytes": 26158,
+        "literal_lf": 449,
+        "git_blob": "ac90a252703381f36e13c6a0771c3b250991ff28",
+        "sha256": "7499a003e10961f2f18343be9ca5312b48413a0ef4d3a38bef7f91f2d52617f5",
+        "trailing_lf": true,
+        "cr_count": 0
+      },
+      "actual_read_scope": "Complete LF1–449, displayed in bounded overlapping ranges 1–178,178–237,238–449. Read to compare integrated statements, actual laws, quantifiers, attribution, repairs and execution counts; this is not a new independent full proof audit.",
+      "version_kind": "Frozen local batch-16 working-tree object; not asserted to exist at the starting ref.",
+      "literal_lf_ranges": [
+        [
+          1,
+          449
+        ]
+      ],
+      "role": "native_gain author; integration scope only"
+    },
+    {
+      "path": "work/native-gain-review.md",
+      "identity": {
+        "bytes": 24896,
+        "literal_lf": 337,
+        "git_blob": "40c71724a670f5da0b8db139a7b8a5b6e1eb2e0c",
+        "sha256": "91fd80c778dc64fde95ef350423240ff70c2e4b7297fac2ec0e0ec88950fd198",
+        "trailing_lf": true,
+        "cr_count": 0
+      },
+      "actual_read_scope": "LF1–332, displayed in bounded reads covering these lines. Includes verdict, roles, complete mathematical scope, actual law, scale/time limits, corrected GN27, calibration accounting and final restrictions. Trailing reference-only LF333–337 not read in this pass.",
+      "version_kind": "Frozen local batch-16 working-tree object; not asserted to exist at the starting ref.",
+      "literal_lf_ranges": [
+        [
+          1,
+          332
+        ]
+      ],
+      "role": "deletion_energy nonauthor proof review; integration scope only"
+    }
+  ],
+  "selected_new_source_readings": [
+    {
+      "path": "input/deletion-energy-source.json",
+      "identity": {
+        "bytes": 18301,
+        "literal_lf": 399,
+        "git_blob": "c39078d5f93f333dee056a02cdcc30a35c548b77",
+        "sha256": "fb52ec0e3f6d5909c34d93a32f95697ee1d136a72c14ef5983ace47c2f728064",
+        "trailing_lf": true,
+        "cr_count": 0
+      },
+      "actual_read_scope": "Top-level keys and the complete selected structured fields below were displayed and read. The whole file was parsed and hashed; this is not a claim of full mathematical reading of all source entries.",
+      "json_fields_read": [
+        "/author",
+        "/manuscript",
+        "/author_validation",
+        "/contribution_and_contact"
+      ],
+      "selected_role_and_run_fields": {
+        "author": "deletion_energy"
+      }
+    },
+    {
+      "path": "input/deletion-energy-review-source.json",
+      "identity": {
+        "bytes": 17335,
+        "literal_lf": 279,
+        "git_blob": "f2f605d97d9c884741efb395a94d46baf32ec5a9",
+        "sha256": "52de7216cab3fbf54eddce6fcfb4c552da6e527ecdd522ad363d1ca214edd4e6",
+        "trailing_lf": true,
+        "cr_count": 0
+      },
+      "actual_read_scope": "Top-level keys and the complete selected structured fields below were displayed and read. The whole file was parsed and hashed; this is not a claim of full mathematical reading of all source entries.",
+      "json_fields_read": [
+        "/reviewer",
+        "/reviewed_author",
+        "/status",
+        "/review",
+        "/frozen_subject",
+        "/independent_validation",
+        "/role_and_contact",
+        "/author_immutability_after_review"
+      ],
+      "selected_role_and_run_fields": {
+        "reviewer": "native_gain",
+        "reviewed_author": "deletion_energy",
+        "status": "PASS for complete DE1-DE27 under the stated original source-plus-vacuum law, nonnegative source, fixed-scale limits and same-SQ scope. No mandatory mathematical correction.",
+        "author_immutability_after_review": true
+      }
+    },
+    {
+      "path": "input/native-gain-source.json",
+      "identity": {
+        "bytes": 22854,
+        "literal_lf": 418,
+        "git_blob": "3ac148cf361d90caa391895c2fba378e7ea0668a",
+        "sha256": "bfa1fc54b66f4cc6ed184b448a618b4ed92fc47517c749a208291136875fffdd",
+        "trailing_lf": true,
+        "cr_count": 0
+      },
+      "actual_read_scope": "Top-level keys and the complete selected structured fields below were displayed and read. The whole file was parsed and hashed; this is not a claim of full mathematical reading of all source entries.",
+      "json_fields_read": [
+        "/author",
+        "/main",
+        "/computation",
+        "/roles_and_nonduplication",
+        "/review_requested_typographical_revision"
+      ],
+      "selected_role_and_run_fields": {
+        "author": "native_gain"
+      }
+    },
+    {
+      "path": "input/native-gain-review-source.json",
+      "identity": {
+        "bytes": 21734,
+        "literal_lf": 433,
+        "git_blob": "6d3f5572446794ec0f5c8b3cd3a82820c93ebc33",
+        "sha256": "fde6964ed27e388d83fd7d822bcb0b1c1a67ff0ebd4ae7af35391ad2635dee15",
+        "trailing_lf": true,
+        "cr_count": 0
+      },
+      "actual_read_scope": "Top-level keys and the complete selected structured fields below were displayed and read. The whole file was parsed and hashed; this is not a claim of full mathematical reading of all source entries.",
+      "json_fields_read": [
+        "/reviewer",
+        "/decision",
+        "/review",
+        "/reviewed_subject",
+        "/author_calibration_audit",
+        "/execution_accounting",
+        "/roles"
+      ],
+      "selected_role_and_run_fields": {
+        "reviewer": "deletion_energy",
+        "decision": "PASS revised GN1-GN30 within finite-model, original fixed-real-scale full-source and fixed-source Taylor scopes. Two pure GN27 spacing corrections resolved; no mathematical correction required. Original target OPEN.",
+        "execution_accounting": {
+          "new_GN_reviewer_mathematical_programs": 0,
+          "new_GN_reviewer_mathematical_executions": 0,
+          "GN_author_mathematical_executions_reported_and_scoped": 2,
+          "GN_author_exact_executions": 1,
+          "GN_author_quadrature_executions": 1,
+          "GN_program_reruns_by_reviewer": 0,
+          "reviewer_operations": "Read-only text inspection, JSON parsing, hash/size/LF identity checks, exact two-typo reversal, source-manifest generation and formatting metadata checks. These are not mathematical experiment executions.",
+          "DE_author_execution_separation": "The same agent executed DE own exact author checker once earlier in this batch. That is credited to DE only, not GN independent calibration.",
+          "floating_evidence_limit": "15/25 Gauss-Hermite comparison is empirical stability; no rigorous interval error or critical inference."
+        }
+      }
+    }
+  ],
+  "retained_prior_readings_and_roles": [
+    {
+      "path": "work/posterior-cubic-energy.md",
+      "identity": {
+        "bytes": 18837,
+        "literal_lf": 283,
+        "git_blob": "1839577089baefe3086f2005038ed7e530201b0d",
+        "sha256": "327ba2be1cfd1c3f543f8d360ac82964cd24a9373e518a310b428f5df8c2bd55",
+        "trailing_lf": true,
+        "cr_count": 0
+      },
+      "actual_read_scope": "Complete LF1–283 read and independently audited in the earlier PE review phase of this batch; retained unchanged for integration, not recounted as another full proof audit.",
+      "version_kind": "Frozen local batch-16 working-tree object; not asserted to exist at the starting ref.",
+      "literal_lf_ranges": [
+        [
+          1,
+          283
+        ]
+      ],
+      "role": "root author; metric_predictor earlier nonauthor review"
+    },
+    {
+      "path": "work/posterior-cubic-energy-review.md",
+      "identity": {
+        "bytes": 21604,
+        "literal_lf": 264,
+        "git_blob": "5e69029cbc45b7341a44db0c937aa895d6038957",
+        "sha256": "db9ac30265cdb98d4da70223878d58715f5d3df80b5e1290463350226744ec6d",
+        "trailing_lf": true,
+        "cr_count": 0
+      },
+      "actual_read_scope": "This reviewer authored the earlier independent PE audit, subsequently read and accepted in full by root. Its declared scope and exact byte binding are retained here.",
+      "version_kind": "Frozen local batch-16 working-tree object; not asserted to exist at the starting ref.",
+      "role": "metric_predictor nonauthor PE review; no second review claimed"
+    },
+    {
+      "path": "input/posterior-cubic-energy-review-source.json",
+      "identity": {
+        "bytes": 19977,
+        "literal_lf": 423,
+        "git_blob": "ef0bee039ccd8ef34c4def1c40ba59fa7dd4057d",
+        "sha256": "fdb799ab7d7b595b664710c1db6476b4a4bb1808e1a804553d611bfb2c6271aa",
+        "trailing_lf": true,
+        "cr_count": 0
+      },
+      "actual_read_scope": "Earlier full PE audit source written by this reviewer. Reused for exact scopes, primary-source boundary and zero PE reviewer checker executions.",
+      "version_kind": "Frozen local batch-16 working-tree object; not asserted to exist at the starting ref.",
+      "role": "retained proof-audit source"
+    },
+    {
+      "path": "work/metric-predictor-response.md",
+      "identity": {
+        "bytes": 26088,
+        "literal_lf": 605,
+        "git_blob": "84ebed7ba02a307205b3fb12d39a91d4fc56560d",
+        "sha256": "00d8ad10a1f7c422136fa26da46aae38304bc4b5c9e7e805e8c5c6af24138660",
+        "trailing_lf": true,
+        "cr_count": 0
+      },
+      "actual_read_scope": "This reviewer authored the complete MX manuscript. Its formulas were compared with report section 5; this integration pass is not a nonauthor review of MX.",
+      "version_kind": "Frozen local batch-16 working-tree object; not asserted to exist at the starting ref.",
+      "role": "metric_predictor author"
+    },
+    {
+      "path": "work/metric-predictor-review.md",
+      "identity": {
+        "bytes": 13431,
+        "literal_lf": 235,
+        "git_blob": "73996a531b484c8d65377e688201b8c74da21c42",
+        "sha256": "4985a14a7c63c786e16e9cd73383208e7cdcfba7e38c58eee1e8555c4286fd32",
+        "trailing_lf": true,
+        "cr_count": 0
+      },
+      "actual_read_scope": "Complete LF1–235 read earlier in this batch as MX author readback after root froze the nonauthor PASS. Retained unchanged for integration.",
+      "version_kind": "Frozen local batch-16 working-tree object; not asserted to exist at the starting ref.",
+      "literal_lf_ranges": [
+        [
+          1,
+          235
+        ]
+      ],
+      "role": "root nonauthor MX reviewer; current reader is MX author"
+    },
+    {
+      "path": "input/metric-predictor-review-source.json",
+      "identity": {
+        "bytes": 8047,
+        "literal_lf": 142,
+        "git_blob": "ded1917a02068e0f6ce7538db61c43b4e6457984",
+        "sha256": "6cd0c06c1ef9d04fa69a0ce1b81f6e9f2806eb92b65be44abb6def9b1bf03dd1",
+        "trailing_lf": true,
+        "cr_count": 0
+      },
+      "actual_read_scope": "Complete LF1–142 read in the same earlier author-side readback; retained unchanged. No additional independent review or execution is inferred.",
+      "version_kind": "Frozen local batch-16 working-tree object; not asserted to exist at the starting ref.",
+      "literal_lf_ranges": [
+        [
+          1,
+          142
+        ]
+      ],
+      "role": "retained root nonauthor review source"
+    }
+  ],
+  "resolved_findings": [
+    {
+      "id": "B16-I1",
+      "location": "output/batch-16.md LF82, section 2.2",
+      "severity": "Required local specialization/notation clarification; no change to a main theorem.",
+      "initial_problem": "The surrounding section defines general mixed Q_XY, while the repeated-label example used F_i^2/V without saying it specializes to Y=X. DE17 and its nonauthor review explicitly make that specialization.",
+      "reviewer_recommendation": "Prefix the example with the Y=X specialization, or use the general F_i^X F_i^Y/V_XY form.",
+      "author_action": "Root inserted exactly the text recorded below; reviewer did not edit the report.",
+      "inserted_text": "在 \\(Y=X\\) 的情形，",
+      "before_line": "重复标签没有被略去。三个标签完全相同时，点态公式两边分别为 \\(10\\mathcal Q(i\\in C)\\) 和 \\((6+4)F_i^2/V\\)。这也明确解释为何不能直接丢掉右侧四阶平方项。更锐的“纯六链”三次访问界本批既未证明，也未反驳。",
+      "after_line": "重复标签没有被略去。在 \\(Y=X\\) 的情形，三个标签完全相同时，点态公式两边分别为 \\(10\\mathcal Q(i\\in C)\\) 和 \\((6+4)F_i^2/V\\)。这也明确解释为何不能直接丢掉右侧四阶平方项。更锐的“纯六链”三次访问界本批既未证明，也未反驳。",
+      "status": "RESOLVED",
+      "verification": "Independent full-byte reversal of this unique insertion reproduces initial bytes, literal LF count, Git blob and SHA-256; changed line read directly."
+    }
+  ],
+  "unresolved_required_repairs": [],
+  "scope_checks": [
+    {
+      "topic": "Original current laws",
+      "decision": "PASS",
+      "detail": "DE uses the actual ordered mixed-endpoint source-plus-vacuum complete marked union component. GN uses an independent original one-current marked odd hard record. Appending a vacuum transfers unconditioned mass upper bounds through S subset C only; no law equality or collision-conditioned moment bound is inferred."
+    },
+    {
+      "topic": "Repeated roots and zero response",
+      "decision": "PASS after B16-I1 clarification",
+      "detail": "Repeated physical roots remain marked, including isolated roots; zero response is not divided by. The report repeated-label F_i^2/V example now explicitly assumes Y=X."
+    },
+    {
+      "topic": "Deleted observation experiment",
+      "decision": "PASS",
+      "detail": "DE deleted coordinates carry zero signal/pure Gaussian noise, while undeleted coordinates use the original deleted-domain Ising. Xi_C is the actual output likelihood square. Its fixed-model cubic remainder is not used as a scale-uniform Taylor estimate."
+    },
+    {
+      "topic": "Every real scale versus SQ",
+      "decision": "PASS",
+      "detail": "DE moments (1,2,10), J3<=2/3 and DE26 are every-real-R statements under the prescribed original lambda; complete-record passage first fixes R and holes. GN scalar bounds apply at every real R and t>=0. PE coefficient-one asymptotic and K3 comparison retain the same SQ and alpha_R(1+log R)->0. MX relative pressure uses all real N and T_N=o(N^(3/2)); growth-window absolute errors and growing CLTs are not claimed."
+    },
+    {
+      "topic": "Four different prediction quantities",
+      "decision": "PASS",
+      "detail": "PE is complete Gaussian posterior minus complete linear prediction. GN is extra hard-native information after the full Gaussian record, with pinned Gaussian coordinates retained. GN hard-conditioned third tensor, TE unconditioned fourth square J3, and MX even bond contact variances are not identified."
+    },
+    {
+      "topic": "Positive amplitude and original target",
+      "decision": "PASS",
+      "detail": "Positive original deletion excess, positive Binder amplitude, native initial information floor, M1 two-sign pressure, pure-power full-mesh spin law and full conformal covariance remain explicitly open. DE third-mass positivity and MX chi_1/chi_2>0 are not used as magnetic non-Gaussian amplitudes."
+    },
+    {
+      "topic": "PE contribution attribution",
+      "decision": "PASS",
+      "detail": "GLM likelihood moments/SQ square budget credited to 3.3.3; PC exact residual, PT whole Hermite tail and SW logarithmic choice credited to 3.3.4. New PE scope is relative original-source replacement, quantitative likelihood-weight removal with retained orthogonality, coefficient-one energy and actual-output cubic error. No renewed priority claim for the logarithmic window."
+    },
+    {
+      "topic": "GN comparison with NG",
+      "decision": "PASS",
+      "detail": "The new scalar cost u-1+exp(-u) improves the last NG scalar bound, without claiming domination of NG matrix resolvent. Positive-time monotonicity, a uniform critical Taylor bound and conversion of conditional third tensor to TE J3 are not asserted."
+    },
+    {
+      "topic": "MX residual and Fisher scope",
+      "decision": "PASS",
+      "detail": "Correct induced multibody fields and fixed-color law are retained. Strict chi_2 positivity adds contact variance; SS2 alone supports the exact remaining static variance formula. Fisher comparison is relative to possibly diverging predictor variance and does not give absolute o(1) covariance."
+    },
+    {
+      "topic": "Authorship, nonauthor review and runs",
+      "decision": "PASS",
+      "detail": "DE deletion_energy/native_gain; PE root/metric_predictor; GN native_gain/deletion_energy; MX metric_predictor/root. Five author program executions plus one DE nonauthor execution are correctly separated. PE/GN/MX nonauthor reviews add no program execution. GN two-spacing correction is separately recorded and its exact reversal was checked here."
+    }
+  ],
+  "GN_typographical_revision_check": {
+    "final_identity": {
+      "bytes": 26158,
+      "literal_lf": 449,
+      "git_blob": "ac90a252703381f36e13c6a0771c3b250991ff28",
+      "sha256": "7499a003e10961f2f18343be9ca5312b48413a0ef4d3a38bef7f91f2d52617f5",
+      "trailing_lf": true,
+      "cr_count": 0
+    },
+    "reconstructed_initial_identity": {
+      "bytes": 26156,
+      "literal_lf": 449,
+      "git_blob": "8b4d9ded243e45a1544d379a802425720552fa79",
+      "sha256": "69147eb323f01b5d7bc433cf6ff2565d9205b59d5e6cfce0f5460bf3188bd6d4",
+      "trailing_lf": true,
+      "cr_count": 0
+    },
+    "exact_two_backslash_insertions_reverse_verified": true,
+    "meaning": "Provenance-only confirmation of the stated GN27 spacing repair, not review of an unseen earlier proof version or an additional research execution."
+  },
+  "execution_accounting": {
+    "rows": [
+      {
+        "line": "DE",
+        "role": "author",
+        "actor": "deletion_energy",
+        "actual_executions_as_recorded": 1,
+        "code": {
+          "path": "check/batch16_deletion_energy_check.py",
+          "identity": {
+            "bytes": 12817,
+            "literal_lf": 307,
+            "git_blob": "2a6226f4e68905636e8d18a83c5c4c7d1038e148",
+            "sha256": "0693d27bcc948856a2eae9c727bafe4148966f73265b693b75fc7fd0d3de832d",
+            "trailing_lf": true,
+            "cr_count": 0
+          }
+        },
+        "result": {
+          "path": "check/batch16_deletion_energy_check.json",
+          "identity": {
+            "bytes": 2594,
+            "literal_lf": 94,
+            "git_blob": "46d27f9cf653474dc3da7684bb1e1cda735816f7",
+            "sha256": "0c3c2ffaa9c0d3cb9f622cb0ee6c8803eb2a55f796a7a4889b134affae636560",
+            "trailing_lf": true,
+            "cr_count": 0
+          }
+        },
+        "count_evidence": "input/deletion-energy-source.json#/author_validation",
+        "integration_read_scope": "Whole-byte identity verified only during this integration phase; run count and coverage checked against author and nonauthor source/review statements. No program imported, executed or regenerated here. Earlier full PE/MX code/result reading is recorded in the separate PE audit and MX author work."
+      },
+      {
+        "line": "PE",
+        "role": "author",
+        "actor": "root",
+        "actual_executions_as_recorded": 1,
+        "code": {
+          "path": "check/batch16_posterior_cubic_check.py",
+          "identity": {
+            "bytes": 13635,
+            "literal_lf": 342,
+            "git_blob": "91b3cfb811980e98000017358bfba9c165be322e",
+            "sha256": "bf02f50da8df150477ac7777d70411820b323d80721892fcdeaa40b6c1091dad",
+            "trailing_lf": true,
+            "cr_count": 0
+          }
+        },
+        "result": {
+          "path": "check/batch16_posterior_cubic_check.json",
+          "identity": {
+            "bytes": 9757,
+            "literal_lf": 308,
+            "git_blob": "42c547ce946b9c0980413b67cfda65354dd331e8",
+            "sha256": "744f63bcfff51d17f711a9c4997b0e17e72fefacb95ec28e6941a8d9f7e7d677",
+            "trailing_lf": true,
+            "cr_count": 0
+          }
+        },
+        "count_evidence": "input/posterior-cubic-energy-source.json#/calibration",
+        "integration_read_scope": "Whole-byte identity verified only during this integration phase; run count and coverage checked against author and nonauthor source/review statements. No program imported, executed or regenerated here. Earlier full PE/MX code/result reading is recorded in the separate PE audit and MX author work."
+      },
+      {
+        "line": "GN exact",
+        "role": "author",
+        "actor": "native_gain",
+        "actual_executions_as_recorded": 1,
+        "code": {
+          "path": "check/batch16_native_gain_exact.py",
+          "identity": {
+            "bytes": 10504,
+            "literal_lf": 220,
+            "git_blob": "232ea11ddece37aaa1c2735692ddaf0f481ca925",
+            "sha256": "1b30b5a8f3148866bc512de9c0e0bfdad0783af8e3535c55dc5dfbd1e6a02da8",
+            "trailing_lf": true,
+            "cr_count": 0
+          }
+        },
+        "result": {
+          "path": "check/batch16_native_gain_exact_result.json",
+          "identity": {
+            "bytes": 15838,
+            "literal_lf": 773,
+            "git_blob": "07482e7b381034bc1974303d0a70fdd9fb4d9cdd",
+            "sha256": "0aa4eb6a2ed7ee0b3f4a4a5e742c7e2ba35b9607a190101191aabbb7eefbdf2f",
+            "trailing_lf": true,
+            "cr_count": 0
+          }
+        },
+        "count_evidence": "input/native-gain-source.json#/computation/checks/0",
+        "integration_read_scope": "Whole-byte identity verified only during this integration phase; run count and coverage checked against author and nonauthor source/review statements. No program imported, executed or regenerated here. Earlier full PE/MX code/result reading is recorded in the separate PE audit and MX author work."
+      },
+      {
+        "line": "GN quadrature",
+        "role": "author",
+        "actor": "native_gain",
+        "actual_executions_as_recorded": 1,
+        "code": {
+          "path": "check/batch16_native_gain_quadrature.py",
+          "identity": {
+            "bytes": 5158,
+            "literal_lf": 97,
+            "git_blob": "99ee8c8fb6b4401b49c825d6dde060bd33870863",
+            "sha256": "54d4500b997d11ac3cdd24bcac49f597a0600546cb2de2634269bf87ffb95a61",
+            "trailing_lf": true,
+            "cr_count": 0
+          }
+        },
+        "result": {
+          "path": "check/batch16_native_gain_quadrature_result.json",
+          "identity": {
+            "bytes": 47349,
+            "literal_lf": 1516,
+            "git_blob": "ac2bbf2f9dde9406256ab3531f2c1851ee7dcb19",
+            "sha256": "54892b7dbcc169a73584d0236c0be3abbd7abd9e4f925a56e1bc0d8413dd460e",
+            "trailing_lf": true,
+            "cr_count": 0
+          }
+        },
+        "count_evidence": "input/native-gain-source.json#/computation/checks/1",
+        "integration_read_scope": "Whole-byte identity verified only during this integration phase; run count and coverage checked against author and nonauthor source/review statements. No program imported, executed or regenerated here. Earlier full PE/MX code/result reading is recorded in the separate PE audit and MX author work."
+      },
+      {
+        "line": "MX",
+        "role": "author",
+        "actor": "metric_predictor",
+        "actual_executions_as_recorded": 1,
+        "code": {
+          "path": "check/batch16_metric_predictor_check.py",
+          "identity": {
+            "bytes": 15712,
+            "literal_lf": 326,
+            "git_blob": "ee2c0ebbe39b14612caa4eb8df28c3fe88cde3e1",
+            "sha256": "1d4e6f151a7a9f39a2d04d2dede7442db82047121364ed33e3cf3a5c34162fd1",
+            "trailing_lf": true,
+            "cr_count": 0
+          }
+        },
+        "result": {
+          "path": "check/batch16_metric_predictor_check.json",
+          "identity": {
+            "bytes": 3370,
+            "literal_lf": 110,
+            "git_blob": "cd88f403dd27f3e4a348816ceb7a17b52657b037",
+            "sha256": "a30b5f7d5c45f10764e6b2a9a905230f16b04c0f5bb5519088c4b43fab7b6307",
+            "trailing_lf": true,
+            "cr_count": 0
+          }
+        },
+        "count_evidence": "input/metric-predictor-source.json",
+        "integration_read_scope": "Whole-byte identity verified only during this integration phase; run count and coverage checked against author and nonauthor source/review statements. No program imported, executed or regenerated here. Earlier full PE/MX code/result reading is recorded in the separate PE audit and MX author work."
+      },
+      {
+        "line": "DE independent",
+        "role": "nonauthor",
+        "actor": "native_gain",
+        "actual_executions_as_recorded": 1,
+        "code": {
+          "path": "check/batch16_deletion_energy_review_check.py",
+          "identity": {
+            "bytes": 10812,
+            "literal_lf": 235,
+            "git_blob": "e71f557c2de966108f005d61506ce9ea5efecae6",
+            "sha256": "482d4f174f6d56e65db4a8dde8d451731769a6a493872660c2a338408633f4df",
+            "trailing_lf": true,
+            "cr_count": 0
+          }
+        },
+        "result": {
+          "path": "check/batch16_deletion_energy_review_check.json",
+          "identity": {
+            "bytes": 1636,
+            "literal_lf": 52,
+            "git_blob": "f47e75b44889e1d5dbb96b239e5e2303df9a5259",
+            "sha256": "8f65a78cc32243abe31d2bef6b82525290705aa05bd60fc3cef56f380325dd91",
+            "trailing_lf": true,
+            "cr_count": 0
+          }
+        },
+        "count_evidence": "input/deletion-energy-review-source.json#/independent_validation",
+        "integration_read_scope": "Whole-byte identity verified only during this integration phase; run count and coverage checked against author and nonauthor source/review statements. No program imported, executed or regenerated here. Earlier full PE/MX code/result reading is recorded in the separate PE audit and MX author work."
+      }
+    ],
+    "author_total": 5,
+    "nonauthor_total": 1,
+    "DE_nonauthor_total": 1,
+    "PE_nonauthor_total": 0,
+    "GN_nonauthor_total": 0,
+    "MX_nonauthor_total": 0,
+    "new_integration_mathematical_programs": 0,
+    "new_integration_research_executions": 0,
+    "new_integration_symbolic_or_numeric_tests": 0,
+    "provenance_operations": "Read-only text display, structured JSON extraction, exact hashing and reversible text-identity checks; these are not mathematical experiment executions.",
+    "limits": "Author and existing nonauthor counts are checked against their records, not independently reproduced by running code. Floating quadrature comparisons remain empirical and are not interval error certificates or critical simulations."
+  },
+  "publication_boundary": {
+    "report_is_working_tree_artifact": true,
+    "commit_or_forum_publication_performed_by_reviewer": false,
+    "remote_current_main_freshness_audited_here": false,
+    "readme_or_thread_reread_for_posting_performed_by_reviewer_here": false,
+    "release_metadata_and_link_receipts": "Outside this limited mathematics integration review; report publication wording leaves final identities to separate actual receipts."
+  },
+  "late_peer_notice": {
+    "reported_by": "root",
+    "content": "Root reported a later main refresh and Forum comment 6060366344 about 3.3.4 CP/MD/LR; it was not adopted as a mathematical premise and no proof intake for it is claimed here.",
+    "independently_read_by_this_reviewer": false,
+    "effect_on_review": "No change to the frozen report or Forum mathematical premises; no priority claim requiring those unread proofs."
+  },
+  "write_scope": {
+    "new_files_only": [
+      "input/batch16-integration-review.json",
+      "input/batch16-forum-draft-review.json"
+    ],
+    "reviewer_edited_report_or_draft": false,
+    "reviewer_edited_main_proofs_or_older_files": false,
+    "reviewer_posted_or_committed": false
+  }
+}

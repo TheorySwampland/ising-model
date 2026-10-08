@@ -1,0 +1,279 @@
+{
+  "unit": "Ising 3.3.5",
+  "batch": 16,
+  "date_UTC": "2026-10-08",
+  "reviewer": "native_gain",
+  "reviewed_author": "deletion_energy",
+  "source_snapshot": "7404060d9785cf63ea89bda20f6b87b621e46131",
+  "source_tree": "d06d87cc0e6ef25fa82b10ec5494388c10f259ff",
+  "tree_entries": 4422,
+  "tree_truncated": false,
+  "status": "PASS for complete DE1-DE27 under the stated original source-plus-vacuum law, nonnegative source, fixed-scale limits and same-SQ scope. No mandatory mathematical correction.",
+  "review": {
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/deletion-energy-review.md",
+    "bytes": 19987,
+    "LF": 284,
+    "sha256": "80252dd018700ba7337de03ae442516fe8f04165716896d259a6dd4651eea6d3",
+    "git_blob": "c122309bbd558bd0f0f116463b769df2bbc09e92",
+    "read_scope": "Complete reviewer manuscript RDE1-RDE16."
+  },
+  "frozen_subject": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/deletion-energy-response.md",
+      "bytes": 28592,
+      "LF": 371,
+      "sha256": "099df2dbaad112645f2d77241e62549d94b2bcb86e8cd36581e4dff6c72c6070",
+      "git_blob": "17865c6a8961b1b8f948e45893af0626473bb3e1",
+      "read_scope": "Complete 1-371 LF; every DE1-DE27 formula and proof."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/deletion-energy-source.json",
+      "bytes": 18301,
+      "LF": 399,
+      "sha256": "fb52ec0e3f6d5909c34d93a32f95697ee1d136a72c14ef5983ace47c2f728064",
+      "git_blob": "c39078d5f93f333dee056a02cdcc30a35c548b77",
+      "read_scope": "Complete 1-399 LF."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/batch16_deletion_energy_check.py",
+      "bytes": 12817,
+      "LF": 307,
+      "sha256": "0693d27bcc948856a2eae9c727bafe4148966f73265b693b75fc7fd0d3de832d",
+      "git_blob": "2a6226f4e68905636e8d18a83c5c4c7d1038e148",
+      "read_scope": "Complete 1-307 LF; read only, no execution or import."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/batch16_deletion_energy_check.json",
+      "bytes": 2594,
+      "LF": 94,
+      "sha256": "0c3c2ffaa9c0d3cb9f622cb0ee6c8803eb2a55f796a7a4889b134affae636560",
+      "git_blob": "46d27f9cf653474dc3da7684bb1e1cda735816f7",
+      "read_scope": "Complete 1-94 LF; author result, not regenerated."
+    }
+  ],
+  "immutable_inputs": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-witness-response.md",
+      "bytes": 21437,
+      "LF": 388,
+      "sha256": "70db3638d6a06e1d295a67361f0f2c91f6188d0be76ea154b1253d7961681ee3",
+      "git_blob": "97a40fe3eafd90e7bdf95ca4692b9f19eacfc132",
+      "read_scope": "Complete 1-388 LF.",
+      "adopted_scope": "Original component identity NW1-NW8, mean/two-visit identities NW18-NW21, original SQ deletion covariance budget NW22-NW28 and its outer-first qualifications.",
+      "access": "Local retained object, independently hashed and matched to immutable start tree.",
+      "ref": "7404060d9785cf63ea89bda20f6b87b621e46131",
+      "tree_match": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-witness-review.md",
+      "bytes": 13614,
+      "LF": 273,
+      "sha256": "a710f792e4d997e56893ede0f670362042dc50cf35a128d68046ca42c1010b47",
+      "git_blob": "ae47ff5ea0ce2ed752f1e1f478031f26c3db62ed",
+      "read_scope": "Complete 1-273 LF.",
+      "adopted_scope": "Complete review read to inspect derivation and stated upstream scope; PASS label not a proof premise; no historical program execution.",
+      "access": "Local retained object, independently hashed and matched to immutable start tree.",
+      "ref": "7404060d9785cf63ea89bda20f6b87b621e46131",
+      "tree_match": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/three-pin-native-link.md",
+      "bytes": 11954,
+      "LF": 180,
+      "sha256": "335edab7cf70d6dd43dba1846b8e5da41d0c36dd74acb59371967a9834aebe25",
+      "git_blob": "5c07fe8004b99dbb89351b958242180832f8e191",
+      "read_scope": "Complete 1-180 LF.",
+      "adopted_scope": "NL1-NL8: original mixed/fixed-root source law, zero response, repeated roots, mixed fourth deletion mean and finite-to-infinite mean boundary.",
+      "access": "Local retained object, independently hashed and matched to immutable start tree.",
+      "ref": "7404060d9785cf63ea89bda20f6b87b621e46131",
+      "tree_match": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/three-pin-native-link-review.md",
+      "bytes": 7362,
+      "LF": 154,
+      "sha256": "f0fe940234e2387cc64b2a880dda6799c83f61274eca06ab26a06780fb2b68c6",
+      "git_blob": "83410686eb9013ef539b2f9a3c72ab76f115c434",
+      "read_scope": "Complete 1-154 LF.",
+      "adopted_scope": "Full review read; source normalization and square-of-mean distinctions independently reconstructed.",
+      "access": "Local retained object, independently hashed and matched to immutable start tree.",
+      "ref": "7404060d9785cf63ea89bda20f6b87b621e46131",
+      "tree_match": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/three-pin-response.md",
+      "bytes": 23088,
+      "LF": 398,
+      "sha256": "29534a150db6c296e06dba5d684ad5dc9d1c13b4a1c83aea1d18c0bfba1db3fa",
+      "git_blob": "e85d158819d9a49849cc7921a4a0bec350d12b53",
+      "read_scope": "Complete 1-398 LF.",
+      "adopted_scope": "TE1-TE6 and TE17-TE22 original full Gaussian source, all-ordered J3 normalization, same SQ and inherited weak-L4 argument. Other sections read for boundaries, not used to add conditional continuum or regression premises to DE.",
+      "access": "Local retained object, independently hashed and matched to immutable start tree.",
+      "ref": "7404060d9785cf63ea89bda20f6b87b621e46131",
+      "tree_match": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/three-pin-review.md",
+      "bytes": 29759,
+      "LF": 332,
+      "sha256": "ecad762be121151e54c87b16c345a956c763d219138311217e8cc8c705d8ef0f",
+      "git_blob": "e65dd25e71f417ae9bc0ed64dee8c815eb707504",
+      "read_scope": "Complete 1-332 LF.",
+      "adopted_scope": "Full review read; adopted-source scope and SQ qualifications checked, no old exact or floating checker execution.",
+      "access": "Local retained object, independently hashed and matched to immutable start tree.",
+      "ref": "7404060d9785cf63ea89bda20f6b87b621e46131",
+      "tree_match": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/summable-critical-current-deletion.md",
+      "cache_path": "/workspace/scratch/1b6c58997101/batch16-deletion-summable-critical-current-deletion.md",
+      "bytes": 25646,
+      "LF": 260,
+      "sha256": "596390e313dfd385e400fd9347f2f2d52f005b02e6d2b34d7a4739b959383ede",
+      "git_blob": "51b5f5bd5bd6abdff94a53ffdcde40e1b77c54e3",
+      "read_scope": "Complete 1-260 LF. First combined output truncated near final part; the missing 185-260 LF was then separately read.",
+      "adopted_scope": "Adopt ID2-ID5 finite-hole actual current law and compatible fixed-source full-record TV; the complete marked measure convergence after ID10; ID13 pair-plus-vacuum and fixed-root interpretation. No ID14-ID17 sixth-remainder estimate is a DE premise.",
+      "access": "Reused shared exact scratch cache fetched earlier in this batch by deletion_energy; reviewer read complete and independently recomputed bytes/blob, matched fixed tree. No claim of a new reviewer network fetch.",
+      "ref": "7404060d9785cf63ea89bda20f6b87b621e46131",
+      "tree_match": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-summable-critical-current-deletion.md",
+      "cache_path": "/workspace/scratch/1b6c58997101/batch16-deletion-review-summable-critical-current-deletion.md",
+      "bytes": 18843,
+      "LF": 146,
+      "sha256": "b5eba7b8fe5e8dad591a5fac7e0521d398b1eb6f1060d44e23c3156ced5c8acb",
+      "git_blob": "154320098c54344ce949308baef3799e9e567b7e",
+      "read_scope": "Complete 1-146 LF, separately reread after combined-output truncation.",
+      "adopted_scope": "Full review read; reconstructed the positive finite-edge conditioning, countable-record dominated limit, summable marked mixtures and stated retained FE boundary.",
+      "access": "Reused shared exact scratch cache fetched earlier in this batch by deletion_energy; reviewer read complete and independently recomputed bytes/blob, matched fixed tree. No claim of a new reviewer network fetch.",
+      "ref": "7404060d9785cf63ea89bda20f6b87b621e46131",
+      "tree_match": true
+    }
+  ],
+  "reconstruction": [
+    "Original endpoint mass and connected-component partition; physical coincident/isolated roots and zero response. No PSD assumption on B_C or W(C).",
+    "Actual pure-noise-inside deletion alternative and chi-square direction. Hermite quadratic/cubic contractions establish Xi=1+t^2 Gamma/2-t^3 T+O_fixed(t^4).",
+    "Alternative posterior proof through innovations covariance generator, giving P_G first three derivatives Phi1,-2Phi2,6Phi3+U3; independently checked author Hermite contractions as well.",
+    "Actual NW likelihood identity produces original third mass; polarization is performed before division by the varying source variance.",
+    "Fully symmetrized pointwise third law includes repeated features. All-identical labels give 10 Q_X(i in C)=10 F_i^2/V.",
+    "Mixed cumulant minimum via original NL fixed-root deletion, six cross terms each contract to Phi3, so U3<=4Phi3 and Em^3<=10Phi3/V.",
+    "Positive profile GDq F^X<=L F^X gives (L,2L^2,10L^3) for every nonnegative second source; original all-real Gaussian calibration gives L=1 on every finite induced graph.",
+    "Actual complete-record current limit from finite holes at fixed R, summable marked tuples, fixed-record covariance limits and fixed-Q domination; complete source then scale.",
+    "All-strength scalar soft-hit Taylor bound, exact TE factor 6, retained negative deletion terms in actual complete Gaussian advantage DE26; SQ-only defect estimates remain SQ-only."
+  ],
+  "independent_validation": {
+    "program": {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/batch16_deletion_energy_review_check.py",
+      "bytes": 10812,
+      "LF": 235,
+      "sha256": "482d4f174f6d56e65db4a8dde8d451731769a6a493872660c2a338408633f4df",
+      "git_blob": "e71f557c2de966108f005d61506ce9ea5efecae6",
+      "read_scope": "Complete new reviewer implementation; not a replay."
+    },
+    "result": {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/batch16_deletion_energy_review_check.json",
+      "bytes": 1636,
+      "LF": 52,
+      "sha256": "8f65a78cc32243abe31d2bef6b82525290705aa05bd60fc3cef56f380325dd91",
+      "git_blob": "f47e75b44889e1d5dbb96b239e5e2303df9a5259",
+      "read_scope": "Complete new actual execution output."
+    },
+    "command": "uv run --offline python research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/batch16_deletion_energy_review_check.py",
+    "working_directory": "/workspace/scratch/1b6c58997101/ising-model",
+    "executions_by_reviewer": 1,
+    "exit_code": 0,
+    "status": "PASS",
+    "counts": {
+      "induced_domains": 62,
+      "ordered_endpoint_normalizers": 55,
+      "mixed_original_laws": 37,
+      "zero_response_laws": 3,
+      "mixed_mass_identities": 222,
+      "fixed_root_two_visit_entries": 375,
+      "symmetric_three_visit_entries": 450,
+      "chain_bounds": 74,
+      "profile_moment_bounds": 111,
+      "filtering_coefficients": 108
+    },
+    "fixtures": [
+      {
+        "name": "isolated_root",
+        "vertices": 1,
+        "edges": 0,
+        "largest_profile_third_moment": "1"
+      },
+      {
+        "name": "asymmetric_edge",
+        "vertices": 2,
+        "edges": 1,
+        "largest_profile_third_moment": "527485/452709"
+      },
+      {
+        "name": "heterogeneous_triangle",
+        "vertices": 3,
+        "edges": 3,
+        "largest_profile_third_moment": "84409445510104/62043625503625"
+      },
+      {
+        "name": "complete_four",
+        "vertices": 4,
+        "edges": 6,
+        "largest_profile_third_moment": "300931377873956007553/202136203303145552619"
+      },
+      {
+        "name": "two_edges_and_isolated",
+        "vertices": 5,
+        "edges": 2,
+        "largest_profile_third_moment": "344399587/257222547"
+      }
+    ],
+    "algorithm": "Connected-component weights from exact spin partitions on all induced subdomains, not the DE author five-edge-category current support sum. Posterior coefficients from polynomial innovations generator on raw spin moments, not author Gaussian/Hermite density jets.",
+    "method_provenance": "The root-component partition recurrence is a known identity and is mentioned as the historical NW author method in the fully read NW manuscript; this is a new implementation, not a claim to invent the method.",
+    "mathematical_arithmetic": "Fraction throughout. No floating research execution.",
+    "imports_old_or_author_code": false,
+    "author_program_executions_by_reviewer": 0,
+    "old_program_executions_by_reviewer": 0,
+    "own_GN_program_replays_for_DE_review": 0,
+    "limits": "Finite calibration only. Xi_C third coefficient is analytically checked, not independently numerically rerun; no critical simulation, positive amplitude or pure-six-chain conclusion."
+  },
+  "role_and_contact": {
+    "pre_freeze_contact": "DE author sent a progress message containing a candidate third-mass identity before freeze. Reviewer did not supply DE proofs or alter its manuscript. This is nonauthor reconstruction, not a claim of fully blind review.",
+    "parallel_GN": "Reviewer completed/froze its distinct original one-sourced-current native gain manuscript before reading DE. DE was not adopted as a GN premise. Root assigned the cross-review after DE freeze.",
+    "DE_to_GN": "During this review DE author independently reviewed GN and requested only two GN27 display commas be replaced by LaTeX spacing. That GN-only change is recorded in native-gain-source.json and did not modify DE.",
+    "new_implementation_exposure": "DE author code was fully read before the new implementation. The new implementation uses different partition and Gaussian-filter algorithms; no blindness claim."
+  },
+  "primary_and_inherited_scope": {
+    "fresh_external_theorem_added_to_DE_review": false,
+    "component_source": "NW/NL original finite current, domain-comparison and signed-field identities were completely read and their adopted mechanisms reconstructed. Their older CL/current primary-source chain is retained with its existing audit scope, not relabeled as newly read in full.",
+    "spatial_source": "Same SQ spatial/weak-L4 inputs are adopted through the fully read NW/TE proof and review chain; no new all-real promotion or re-audit of every SB/SQ/Hardy/infrared ancestor.",
+    "current_existence_source": "ID complete proof/review were read and its finite-hole and summable marked passage reconstructed; FE full-record existence/two-current finiteness is an explicitly retained input. Historical reflection/current-continuity primary proofs were not freshly re-audited.",
+    "DSS_read_for_separate_GN": "A direct original DSS statement read was already made for GN; it is not a newly added DE theorem or a claim of full paper proof review here.",
+    "forum": "No new Forum reading or message used as a mathematical DE premise; no Forum post by reviewer."
+  },
+  "failure_and_open_boundaries": [
+    "No mathematical counterexample or mandatory correction found. The combined ID read exceeded output budget; missing main segment and complete review were separately read before any full-reading claim.",
+    "Original pure-six-chain third-mass upper bound is neither proved nor refuted; one cannot drop the positive squared-fourth term on the identity right-hand side.",
+    "Uniform third occupation moment only controls scalar soft hit; no actual likelihood exponential tail or uniform Xi/P_G Taylor remainder follows.",
+    "All-real (1,2,10) and J3<=2/3 do not extend the NW/TE SQ defect-small estimates to all scales.",
+    "No positive Binder/native/J3 floor, full Gaussian/native gain identification, full-mesh pure-power field limit or conformal covariance."
+  ],
+  "author_immutability_after_review": true,
+  "authorization_scope": {
+    "other_units_read_only": true,
+    "no_navigation_changes": true,
+    "no_commit_or_branch_update": true,
+    "no_forum_post": true,
+    "AGENTS2_not_read": true,
+    "DE_review_writes_only_new_review_check_files_and_scratch": true,
+    "no_DE_author_file_changes": true,
+    "separate_authorized_GN_revision": "Two display commas in own GN27 fixed only at root and GN reviewer request, recorded in native-gain-source.json."
+  },
+  "preflight": {
+    "tags": "RDE1-RDE16, each exactly once",
+    "inline_delimiter_pairs": 133,
+    "display_delimiter_pairs": 27,
+    "control_bytes": "PASS",
+    "all_immutable_inputs_match_tree": true
+  }
+}

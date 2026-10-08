@@ -1,0 +1,1516 @@
+{
+  "status": "PASS within empirical quadrature stability",
+  "scope": "Actual Gaussian output density of finite ferromagnetic Ising law; 15/25 Gauss-Hermite comparison is not a rigorous numerical error certificate or critical-scale proof.",
+  "implementation_relationship": "Imports the author's exact finite-law helper; not an independent implementation.",
+  "counts": {
+    "graphs": 3,
+    "strengths_per_graph": 4,
+    "record_strength_checks": 88
+  },
+  "max_order_change": 0.007069094936312137,
+  "min_margins": {
+    "exponential_lower": -2.022520579897234e-16,
+    "integrated_upper": 0.03386192625171648,
+    "quadratic_A0_upper": 0.033000000000000015,
+    "differential_lower": -3.0165472356972913e-16,
+    "differential_upper": 0.605218055734434
+  },
+  "rows": [
+    {
+      "graph": "edge",
+      "record": "set_0",
+      "t": 0.1,
+      "J0": 0.0,
+      "J": -1.4952129739192342e-17,
+      "Jprime": -7.778785889260216e-17,
+      "g": 0.6052180557344339,
+      "order15_to25_max_change": 6.514788708500419e-13,
+      "margins": {
+        "exponential_lower": -1.4952129739192342e-17,
+        "integrated_upper": 0.03386192625171648,
+        "quadratic_A0_upper": 0.033000000000000015,
+        "differential_lower": -1.0769211837098684e-16,
+        "differential_upper": 0.605218055734434
+      }
+    },
+    {
+      "graph": "edge",
+      "record": "set_1",
+      "t": 0.1,
+      "J0": 4.0,
+      "J": 3.570426866711076,
+      "Jprime": -3.8601277276982264,
+      "g": 0.6052180557344339,
+      "order15_to25_max_change": 7.122613610022199e-11,
+      "margins": {
+        "exponential_lower": 0.29550385439914884,
+        "integrated_upper": 0.46343505954064,
+        "quadratic_A0_upper": 0.46257313328892424,
+        "differential_lower": 3.280726005723926,
+        "differential_upper": 4.46534578343266
+      }
+    },
+    {
+      "graph": "edge",
+      "record": "set_2",
+      "t": 0.1,
+      "J0": 6.25,
+      "J": 5.667029507886744,
+      "Jprime": -5.3479559746093335,
+      "g": 0.6052180557344339,
+      "order15_to25_max_change": 5.6838977968709514e-11,
+      "margins": {
+        "exponential_lower": 0.5499623011493568,
+        "integrated_upper": 0.6168324183649725,
+        "quadratic_A0_upper": 0.6159704921132567,
+        "differential_lower": 5.986103041164154,
+        "differential_upper": 5.953174030343767
+      }
+    },
+    {
+      "graph": "edge",
+      "record": "set_3",
+      "t": 0.1,
+      "J0": 7.0,
+      "J": 6.394781944265566,
+      "Jprime": -5.567675705749144,
+      "g": 0.6052180557344339,
+      "order15_to25_max_change": 5.6836313433450414e-11,
+      "margins": {
+        "exponential_lower": 0.6636666727196934,
+        "integrated_upper": 0.6390799819861499,
+        "quadratic_A0_upper": 0.6382180557344341,
+        "differential_lower": 7.2218881827819885,
+        "differential_upper": 6.172893761483578
+      }
+    },
+    {
+      "graph": "edge",
+      "record": "original_native",
+      "t": 0.1,
+      "J0": 6.142857142857142,
+      "J": 5.575444112398454,
+      "Jprime": -5.198186148233407,
+      "g": 0.6052180557344339,
+      "order15_to25_max_change": 5.88933346534759e-11,
+      "margins": {
+        "exponential_lower": 0.5460980577765664,
+        "integrated_upper": 0.6012749567104043,
+        "quadratic_A0_upper": 0.6004130304586885,
+        "differential_lower": 5.952702076563502,
+        "differential_upper": 5.80340420396784
+      }
+    },
+    {
+      "graph": "edge",
+      "record": "set_0",
+      "t": 0.5,
+      "J0": 0.0,
+      "J": -1.1230356098084134e-16,
+      "Jprime": 8.584213054016432e-17,
+      "g": 2.3304085004644914,
+      "order15_to25_max_change": 2.176213325100207e-07,
+      "margins": {
+        "exponential_lower": -1.1230356098084134e-16,
+        "integrated_upper": 0.7457146179884341,
+        "quadratic_A0_upper": 0.8250000000000001,
+        "differential_lower": -1.3876499142151838e-16,
+        "differential_upper": 2.3304085004644914
+      }
+    },
+    {
+      "graph": "edge",
+      "record": "set_1",
+      "t": 0.5,
+      "J0": 4.0,
+      "J": 2.4430726529285027,
+      "Jprime": -2.082188535421963,
+      "g": 2.3304085004644914,
+      "order15_to25_max_change": 7.112425316702087e-06,
+      "margins": {
+        "exponential_lower": 0.9715548882427334,
+        "integrated_upper": 2.3026419650599315,
+        "quadratic_A0_upper": 2.3819273470714974,
+        "differential_lower": 2.8039567704350423,
+        "differential_upper": 4.412597035886455
+      }
+    },
+    {
+      "graph": "edge",
+      "record": "set_2",
+      "t": 0.5,
+      "J0": 6.25,
+      "J": 4.024487937547066,
+      "Jprime": -3.183336949859489,
+      "g": 2.3304085004644914,
+      "order15_to25_max_change": 7.0477328910634185e-06,
+      "margins": {
+        "exponential_lower": 1.7252414302255517,
+        "integrated_upper": 2.971226680441368,
+        "quadratic_A0_upper": 3.050512062452934,
+        "differential_lower": 4.865638925234643,
+        "differential_upper": 5.513745450323981
+      }
+    },
+    {
+      "graph": "edge",
+      "record": "set_3",
+      "t": 0.5,
+      "J0": 7.0,
+      "J": 4.669591499535509,
+      "Jprime": -3.376384972182959,
+      "g": 2.3304085004644914,
+      "order15_to25_max_change": 7.075369478304339e-06,
+      "margins": {
+        "exponential_lower": 2.0944354113354122,
+        "integrated_upper": 3.0761231184529256,
+        "quadratic_A0_upper": 3.1554085004644916,
+        "differential_lower": 5.962798026888058,
+        "differential_upper": 5.70679347264745
+      }
+    },
+    {
+      "graph": "edge",
+      "record": "original_native",
+      "t": 0.5,
+      "J0": 6.142857142857142,
+      "J": 3.982886771741112,
+      "Jprime": -3.0811866113179764,
+      "g": 2.3304085004644914,
+      "order15_to25_max_change": 5.032749315070362e-06,
+      "margins": {
+        "exponential_lower": 1.7230559188308234,
+        "integrated_upper": 2.9056849891044645,
+        "quadratic_A0_upper": 2.9849703711160305,
+        "differential_lower": 4.884586932164248,
+        "differential_upper": 5.411595111782468
+      }
+    },
+    {
+      "graph": "edge",
+      "record": "set_0",
+      "t": 1.0,
+      "J0": 0.0,
+      "J": -2.022520579897234e-16,
+      "Jprime": 1.0284939240971765e-16,
+      "g": 3.6662061075627346,
+      "order15_to25_max_change": 2.8867934740439694e-06,
+      "margins": {
+        "exponential_lower": -2.022520579897234e-16,
+        "integrated_upper": 2.5751560882000963,
+        "quadratic_A0_upper": 3.3,
+        "differential_lower": -3.0165472356972913e-16,
+        "differential_upper": 3.6662061075627346
+      }
+    },
+    {
+      "graph": "edge",
+      "record": "set_1",
+      "t": 1.0,
+      "J0": 4.0,
+      "J": 1.6553233659997177,
+      "Jprime": -1.187704973736437,
+      "g": 3.6662061075627346,
+      "order15_to25_max_change": 0.0006767137917393917,
+      "margins": {
+        "exponential_lower": 1.113982233053267,
+        "integrated_upper": 4.919832722200378,
+        "quadratic_A0_upper": 5.644676634000282,
+        "differential_lower": 2.1229417582629986,
+        "differential_upper": 4.853911081299172
+      }
+    },
+    {
+      "graph": "edge",
+      "record": "set_2",
+      "t": 1.0,
+      "J0": 6.25,
+      "J": 2.7771641807855145,
+      "Jprime": -1.9499811456254332,
+      "g": 3.6662061075627346,
+      "order15_to25_max_change": 4.662819559930753e-05,
+      "margins": {
+        "exponential_lower": 1.931318660556685,
+        "integrated_upper": 6.047991907414581,
+        "quadratic_A0_upper": 6.772835819214486,
+        "differential_lower": 3.604347215945596,
+        "differential_upper": 5.616187253188167
+      }
+    },
+    {
+      "graph": "edge",
+      "record": "set_3",
+      "t": 1.0,
+      "J0": 7.0,
+      "J": 3.333793892437266,
+      "Jprime": -2.1117557002205576,
+      "g": 3.6662061075627346,
+      "order15_to25_max_change": 4.840166994846129e-05,
+      "margins": {
+        "exponential_lower": 2.386446909780977,
+        "integrated_upper": 6.2413621957628305,
+        "quadratic_A0_upper": 6.966206107562735,
+        "differential_lower": 4.555832084653974,
+        "differential_upper": 5.777961807783292
+      }
+    },
+    {
+      "graph": "edge",
+      "record": "original_native",
+      "t": 1.0,
+      "J0": 6.142857142857142,
+      "J": 2.775938267716615,
+      "Jprime": -1.8873058509541836,
+      "g": 3.6662061075627346,
+      "order15_to25_max_change": 0.0001371471305759986,
+      "margins": {
+        "exponential_lower": 1.9445929564059943,
+        "integrated_upper": 5.942074963340623,
+        "quadratic_A0_upper": 6.666918875140528,
+        "differential_lower": 3.6645706844790467,
+        "differential_upper": 5.553511958516918
+      }
+    },
+    {
+      "graph": "edge",
+      "record": "set_0",
+      "t": 2.0,
+      "J0": 0.0,
+      "J": 1.832108008009185e-16,
+      "Jprime": 2.0444255709568493e-18,
+      "g": 5.133409805018974,
+      "order15_to25_max_change": 2.1382331613750694e-05,
+      "margins": {
+        "exponential_lower": 1.832108008009185e-16,
+        "integrated_upper": 7.94734698265629,
+        "quadratic_A0_upper": 13.2,
+        "differential_lower": 3.6846602717279383e-16,
+        "differential_upper": 5.133409805018974
+      }
+    },
+    {
+      "graph": "edge",
+      "record": "set_1",
+      "t": 2.0,
+      "J0": 4.0,
+      "J": 0.8779731982786274,
+      "Jprime": -0.4960949000856749,
+      "g": 5.133409805018974,
+      "order15_to25_max_change": 0.007069094936312137,
+      "margins": {
+        "exponential_lower": 0.8047106427236907,
+        "integrated_upper": 11.069373784377662,
+        "quadratic_A0_upper": 16.32202680172137,
+        "differential_lower": 1.25985149647158,
+        "differential_upper": 5.629504705104648
+      }
+    },
+    {
+      "graph": "edge",
+      "record": "set_2",
+      "t": 2.0,
+      "J0": 6.25,
+      "J": 1.4469725633716406,
+      "Jprime": -0.8861867831382466,
+      "g": 5.133409805018974,
+      "order15_to25_max_change": 0.00018150922094095634,
+      "margins": {
+        "exponential_lower": 1.332499820317052,
+        "integrated_upper": 12.75037441928465,
+        "quadratic_A0_upper": 18.003027436628358,
+        "differential_lower": 2.0077583436050346,
+        "differential_upper": 6.019596588157221
+      }
+    },
+    {
+      "graph": "edge",
+      "record": "set_3",
+      "t": 2.0,
+      "J0": 7.0,
+      "J": 1.8665901949810277,
+      "Jprime": -1.0016931239487614,
+      "g": 5.133409805018974,
+      "order15_to25_max_change": 0.00026004823616432304,
+      "margins": {
+        "exponential_lower": 1.7383807227598884,
+        "integrated_upper": 13.080756787675263,
+        "quadratic_A0_upper": 18.33340980501897,
+        "differential_lower": 2.731487266013294,
+        "differential_upper": 6.135102928967735
+      }
+    },
+    {
+      "graph": "edge",
+      "record": "original_native",
+      "t": 2.0,
+      "J0": 6.142857142857142,
+      "J": 1.4855776916753207,
+      "Jprime": -0.8634611829337406,
+      "g": 5.133409805018974,
+      "order15_to25_max_change": 0.000831851654316984,
+      "margins": {
+        "exponential_lower": 1.3730673385016678,
+        "integrated_upper": 12.604626433838112,
+        "quadratic_A0_upper": 17.85727945118182,
+        "differential_lower": 2.107694200416901,
+        "differential_upper": 5.996870987952715
+      }
+    },
+    {
+      "graph": "chain3",
+      "record": "set_0",
+      "t": 0.1,
+      "J0": 0.0,
+      "J": -3.4730507743419734e-17,
+      "Jprime": 2.859346729969347e-16,
+      "g": 0.9904653264338511,
+      "order15_to25_max_change": 1.2101430968414206e-14,
+      "margins": {
+        "exponential_lower": -3.4730507743419734e-17,
+        "integrated_upper": 0.056839661922524105,
+        "quadratic_A0_upper": 0.053894230769230805,
+        "differential_lower": 2.1647365751009523e-16,
+        "differential_upper": 0.9904653264338508
+      }
+    },
+    {
+      "graph": "chain3",
+      "record": "set_1",
+      "t": 0.1,
+      "J0": 5.640625,
+      "J": 5.021496496735827,
+      "Jprime": -5.539413789246418,
+      "g": 0.9904653264338511,
+      "order15_to25_max_change": 9.849898674474389e-13,
+      "margins": {
+        "exponential_lower": 0.40334334265533567,
+        "integrated_upper": 0.6759681651866973,
+        "quadratic_A0_upper": 0.6730227340334043,
+        "differential_lower": 4.503579204225235,
+        "differential_upper": 6.529879115680269
+      }
+    },
+    {
+      "graph": "chain3",
+      "record": "set_2",
+      "t": 0.1,
+      "J0": 10.5625,
+      "J": 9.595202143180295,
+      "Jprime": -8.897427413144081,
+      "g": 0.9904653264338511,
+      "order15_to25_max_change": 9.681144774731365e-13,
+      "margins": {
+        "exponential_lower": 0.9473585637941113,
+        "integrated_upper": 1.0241375187422292,
+        "quadratic_A0_upper": 1.0211920875889362,
+        "differential_lower": 10.292976873216508,
+        "differential_upper": 9.887892739577932
+      }
+    },
+    {
+      "graph": "chain3",
+      "record": "set_3",
+      "t": 0.1,
+      "J0": 11.3125,
+      "J": 10.32804053687938,
+      "Jprime": -9.067468918985332,
+      "g": 0.9904653264338511,
+      "order15_to25_max_change": 9.681144774731365e-13,
+      "margins": {
+        "exponential_lower": 1.0661488926847102,
+        "integrated_upper": 1.0412991250431443,
+        "quadratic_A0_upper": 1.0383536938898512,
+        "differential_lower": 11.588612154773427,
+        "differential_upper": 10.057934245419183
+      }
+    },
+    {
+      "graph": "chain3",
+      "record": "set_4",
+      "t": 0.1,
+      "J0": 8.265625,
+      "J": 7.4022094472630275,
+      "Jprime": -7.847066479118976,
+      "g": 0.9904653264338511,
+      "order15_to25_max_change": 1.007194327939942e-12,
+      "margins": {
+        "exponential_lower": 0.6348880663528345,
+        "integrated_upper": 0.9202552146594964,
+        "quadratic_A0_upper": 0.9173097835062034,
+        "differential_lower": 6.957352415407079,
+        "differential_upper": 8.837531805552828
+      }
+    },
+    {
+      "graph": "chain3",
+      "record": "set_6",
+      "t": 0.1,
+      "J0": 11.0,
+      "J": 10.02669627986706,
+      "Jprime": -8.958569451410492,
+      "g": 0.9904653264338511,
+      "order15_to25_max_change": 9.681144774731365e-13,
+      "margins": {
+        "exponential_lower": 1.0206579960092608,
+        "integrated_upper": 1.0301433820554635,
+        "quadratic_A0_upper": 1.0271979509021705,
+        "differential_lower": 11.094823108323629,
+        "differential_upper": 9.949034777844343
+      }
+    },
+    {
+      "graph": "chain3",
+      "record": "set_7",
+      "t": 0.1,
+      "J0": 11.75,
+      "J": 10.759534673566147,
+      "Jprime": -9.128610957251741,
+      "g": 0.9904653264338511,
+      "order15_to25_max_change": 9.663381206337363e-13,
+      "margins": {
+        "exponential_lower": 1.1394483248998615,
+        "integrated_upper": 1.0473049883563768,
+        "quadratic_A0_upper": 1.0443595572030837,
+        "differential_lower": 12.390458389880553,
+        "differential_upper": 10.119076283685592
+      }
+    },
+    {
+      "graph": "chain3",
+      "record": "original_native",
+      "t": 0.1,
+      "J0": 10.263297872340425,
+      "J": 9.328539185979114,
+      "Jprime": -8.581556964347461,
+      "g": 0.9904653264338511,
+      "order15_to25_max_change": 9.71667191151937e-13,
+      "margins": {
+        "exponential_lower": 0.9256615898941885,
+        "integrated_upper": 0.9915983482838353,
+        "quadratic_A0_upper": 0.9886529171305423,
+        "differential_lower": 10.075521407610767,
+        "differential_upper": 9.572022290781312
+      }
+    },
+    {
+      "graph": "chain3",
+      "record": "set_0",
+      "t": 0.5,
+      "J0": 0.0,
+      "J": -1.4345039962627956e-16,
+      "Jprime": -1.0634441775245272e-17,
+      "g": 3.8296926256108987,
+      "order15_to25_max_change": 1.5174137502071972e-09,
+      "margins": {
+        "exponential_lower": -1.4345039962627956e-16,
+        "integrated_upper": 1.251735251623443,
+        "quadratic_A0_upper": 1.3473557692307694,
+        "differential_lower": -2.975352410278044e-16,
+        "differential_upper": 3.8296926256108987
+      }
+    },
+    {
+      "graph": "chain3",
+      "record": "set_1",
+      "t": 0.5,
+      "J0": 5.640625,
+      "J": 3.4192060214706483,
+      "Jprime": -2.934010414375062,
+      "g": 3.8296926256108987,
+      "order15_to25_max_change": 9.702436987168994e-08,
+      "margins": {
+        "exponential_lower": 1.3441360486129814,
+        "integrated_upper": 3.4731542301527947,
+        "quadratic_A0_upper": 3.568774747760121,
+        "differential_lower": 3.9044016285662346,
+        "differential_upper": 6.763703039985961
+      }
+    },
+    {
+      "graph": "chain3",
+      "record": "set_2",
+      "t": 0.5,
+      "J0": 10.5625,
+      "J": 6.846583144382978,
+      "Jprime": -5.352765817795088,
+      "g": 3.8296926256108987,
+      "order15_to25_max_change": 4.467584258094348e-08,
+      "margins": {
+        "exponential_lower": 2.9608565470096186,
+        "integrated_upper": 4.967652107240464,
+        "quadratic_A0_upper": 5.063272624847792,
+        "differential_lower": 8.340400470970868,
+        "differential_upper": 9.182458443405988
+      }
+    },
+    {
+      "graph": "chain3",
+      "record": "set_3",
+      "t": 0.5,
+      "J0": 11.3125,
+      "J": 7.514414635553146,
+      "Jprime": -5.507321633872013,
+      "g": 3.8296926256108987,
+      "order15_to25_max_change": 4.638692896463681e-08,
+      "margins": {
+        "exponential_lower": 3.352778457301204,
+        "integrated_upper": 5.0498206160702965,
+        "quadratic_A0_upper": 5.1454411336776245,
+        "differential_lower": 9.52150763723428,
+        "differential_upper": 9.337014259482912
+      }
+    },
+    {
+      "graph": "chain3",
+      "record": "set_4",
+      "t": 0.5,
+      "J0": 8.265625,
+      "J": 5.062948615825436,
+      "Jprime": -4.389701033639897,
+      "g": 3.8296926256108987,
+      "order15_to25_max_change": 5.019695876740116e-07,
+      "margins": {
+        "exponential_lower": 2.0221951098927335,
+        "integrated_upper": 4.454411635798006,
+        "quadratic_A0_upper": 4.550032153405334,
+        "differential_lower": 5.736196198010976,
+        "differential_upper": 8.219393659250795
+      }
+    },
+    {
+      "graph": "chain3",
+      "record": "set_6",
+      "t": 0.5,
+      "J0": 11.0,
+      "J": 7.252475883218934,
+      "Jprime": -5.418612234936504,
+      "g": 3.8296926256108987,
+      "order15_to25_max_change": 4.522310614873959e-08,
+      "margins": {
+        "exponential_lower": 3.2058020303330688,
+        "integrated_upper": 4.999259368404508,
+        "quadratic_A0_upper": 5.094879886011836,
+        "differential_lower": 9.086339531501364,
+        "differential_upper": 9.248304860547403
+      }
+    },
+    {
+      "graph": "chain3",
+      "record": "set_7",
+      "t": 0.5,
+      "J0": 11.75,
+      "J": 7.920307374389102,
+      "Jprime": -5.573168051013429,
+      "g": 3.8296926256108987,
+      "order15_to25_max_change": 4.693418986789766e-08,
+      "margins": {
+        "exponential_lower": 3.597723940624655,
+        "integrated_upper": 5.08142787723434,
+        "quadratic_A0_upper": 5.177048394841668,
+        "differential_lower": 10.267446697764775,
+        "differential_upper": 9.402860676624329
+      }
+    },
+    {
+      "graph": "chain3",
+      "record": "original_native",
+      "t": 0.5,
+      "J0": 10.263297872340425,
+      "J": 6.688934014160248,
+      "Jprime": -5.122138785532674,
+      "g": 3.8296926256108987,
+      "order15_to25_max_change": 8.862477862692231e-08,
+      "margins": {
+        "exponential_lower": 2.913277728307599,
+        "integrated_upper": 4.82609910980362,
+        "quadratic_A0_upper": 4.921719627410946,
+        "differential_lower": 8.255729242787822,
+        "differential_upper": 8.951831411143573
+      }
+    },
+    {
+      "graph": "chain3",
+      "record": "set_0",
+      "t": 1.0,
+      "J0": 0.0,
+      "J": 3.356604877852324e-17,
+      "Jprime": 3.959544659485617e-17,
+      "g": 6.037859675558047,
+      "order15_to25_max_change": 7.516853806066592e-08,
+      "margins": {
+        "exponential_lower": 3.356604877852324e-17,
+        "integrated_upper": 4.322583433764447,
+        "quadratic_A0_upper": 5.389423076923077,
+        "differential_lower": 1.0672754415190265e-16,
+        "differential_upper": 6.037859675558047
+      }
+    },
+    {
+      "graph": "chain3",
+      "record": "set_1",
+      "t": 1.0,
+      "J0": 5.640625,
+      "J": 2.3147944242760916,
+      "Jprime": -1.6572181350384787,
+      "g": 6.037859675558047,
+      "order15_to25_max_change": 5.805022585736452e-06,
+      "margins": {
+        "exponential_lower": 1.5514188422695732,
+        "integrated_upper": 7.648414009488355,
+        "quadratic_A0_upper": 8.715253652646986,
+        "differential_lower": 2.9723707135137047,
+        "differential_upper": 7.695077810596525
+      }
+    },
+    {
+      "graph": "chain3",
+      "record": "set_2",
+      "t": 1.0,
+      "J0": 10.5625,
+      "J": 4.743770990251214,
+      "Jprime": -3.294527194733341,
+      "g": 6.037859675558047,
+      "order15_to25_max_change": 1.5521004663732185e-06,
+      "margins": {
+        "exponential_lower": 3.314292061064492,
+        "integrated_upper": 10.141312443513232,
+        "quadratic_A0_upper": 11.208152086671863,
+        "differential_lower": 6.193014785769087,
+        "differential_upper": 9.332386870291387
+      }
+    },
+    {
+      "graph": "chain3",
+      "record": "set_3",
+      "t": 1.0,
+      "J0": 11.3125,
+      "J": 5.339293810470606,
+      "Jprime": -3.429535107425078,
+      "g": 6.037859675558047,
+      "order15_to25_max_change": 1.1005149214149412e-06,
+      "margins": {
+        "exponential_lower": 3.8083134188564247,
+        "integrated_upper": 10.29578962329384,
+        "quadratic_A0_upper": 11.36262926645247,
+        "differential_lower": 7.2490525135161334,
+        "differential_upper": 9.467394782983124
+      }
+    },
+    {
+      "graph": "chain3",
+      "record": "set_4",
+      "t": 1.0,
+      "J0": 8.265625,
+      "J": 3.3890717579526752,
+      "Jprime": -2.541591676536095,
+      "g": 6.037859675558047,
+      "order15_to25_max_change": 2.0223438820909934e-05,
+      "margins": {
+        "exponential_lower": 2.270441057450048,
+        "integrated_upper": 9.199136675811772,
+        "quadratic_A0_upper": 10.265976318970402,
+        "differential_lower": 4.236551839369255,
+        "differential_upper": 8.579451352094143
+      }
+    },
+    {
+      "graph": "chain3",
+      "record": "set_6",
+      "t": 1.0,
+      "J0": 11.0,
+      "J": 5.116617504222565,
+      "Jprime": -3.3600950318618046,
+      "g": 6.037859675558047,
+      "order15_to25_max_change": 1.7211544149908775e-06,
+      "margins": {
+        "exponential_lower": 3.627929388619825,
+        "integrated_upper": 10.205965929541883,
+        "quadratic_A0_upper": 11.272805572700513,
+        "differential_lower": 6.8731399765833245,
+        "differential_upper": 9.397954707419851
+      }
+    },
+    {
+      "graph": "chain3",
+      "record": "set_7",
+      "t": 1.0,
+      "J0": 11.75,
+      "J": 5.7121403244419575,
+      "Jprime": -3.4951029445535435,
+      "g": 6.037859675558047,
+      "order15_to25_max_change": 1.2695688726971355e-06,
+      "margins": {
+        "exponential_lower": 4.121950746411758,
+        "integrated_upper": 10.360443109322489,
+        "quadratic_A0_upper": 11.42728275248112,
+        "differential_lower": 7.929177704330371,
+        "differential_upper": 9.53296262011159
+      }
+    },
+    {
+      "graph": "chain3",
+      "record": "original_native",
+      "t": 1.0,
+      "J0": 10.263297872340425,
+      "J": 4.68012727831268,
+      "Jprime": -3.143625626328397,
+      "g": 6.037859675558047,
+      "order15_to25_max_change": 3.4513645115197278e-06,
+      "margins": {
+        "exponential_lower": 3.2911409538177643,
+        "integrated_upper": 9.905754027792193,
+        "quadratic_A0_upper": 10.972593670950822,
+        "differential_lower": 6.216628930296963,
+        "differential_upper": 9.181485301886443
+      }
+    },
+    {
+      "graph": "chain3",
+      "record": "set_0",
+      "t": 2.0,
+      "J0": 0.0,
+      "J": -1.2134047626312202e-18,
+      "Jprime": -1.9291132035854194e-17,
+      "g": 8.468875310871706,
+      "order15_to25_max_change": 3.67777055387819e-06,
+      "margins": {
+        "exponential_lower": -1.2134047626312202e-18,
+        "integrated_upper": 13.3401895780302,
+        "quadratic_A0_upper": 21.557692307692307,
+        "differential_lower": -2.1717941561116633e-17,
+        "differential_upper": 8.468875310871706
+      }
+    },
+    {
+      "graph": "chain3",
+      "record": "set_1",
+      "t": 2.0,
+      "J0": 5.640625,
+      "J": 1.2348355182204056,
+      "Jprime": -0.6859582644273069,
+      "g": 8.468875310871706,
+      "order15_to25_max_change": 0.00031009137264048636,
+      "margins": {
+        "exponential_lower": 1.1315238676136394,
+        "integrated_upper": 17.74597905980979,
+        "quadratic_A0_upper": 25.9634817894719,
+        "differential_lower": 1.7837127720135042,
+        "differential_upper": 9.154833575299012
+      }
+    },
+    {
+      "graph": "chain3",
+      "record": "set_2",
+      "t": 2.0,
+      "J0": 10.5625,
+      "J": 2.493168755221538,
+      "Jprime": -1.50169292892978,
+      "g": 8.468875310871706,
+      "order15_to25_max_change": 3.461267817517211e-05,
+      "margins": {
+        "exponential_lower": 2.299709819459283,
+        "integrated_upper": 21.40952082280866,
+        "quadratic_A0_upper": 29.627023552470767,
+        "differential_lower": 3.484644581513296,
+        "differential_upper": 9.970568239801485
+      }
+    },
+    {
+      "graph": "chain3",
+      "record": "set_3",
+      "t": 2.0,
+      "J0": 11.3125,
+      "J": 2.9703278252392,
+      "Jprime": -1.6051152629526295,
+      "g": 8.468875310871706,
+      "order15_to25_max_change": 4.275802586528599e-05,
+      "margins": {
+        "exponential_lower": 2.7631321603103944,
+        "integrated_upper": 21.682361752791,
+        "quadratic_A0_upper": 29.899864482453108,
+        "differential_lower": 4.33554038752577,
+        "differential_upper": 10.073990573824336
+      }
+    },
+    {
+      "graph": "chain3",
+      "record": "set_4",
+      "t": 2.0,
+      "J0": 8.265625,
+      "J": 1.7180268118478077,
+      "Jprime": -1.0674147260114173,
+      "g": 8.468875310871706,
+      "order15_to25_max_change": 0.000125150292159093,
+      "margins": {
+        "exponential_lower": 1.5666366091581143,
+        "integrated_upper": 19.88778776618239,
+        "quadratic_A0_upper": 28.1052904958445,
+        "differential_lower": 2.368638897684198,
+        "differential_upper": 9.536290036883123
+      }
+    },
+    {
+      "graph": "chain3",
+      "record": "set_6",
+      "t": 2.0,
+      "J0": 11.0,
+      "J": 2.803965619110641,
+      "Jprime": -1.5594670713329661,
+      "g": 8.468875310871706,
+      "order15_to25_max_change": 3.4518751531154024e-05,
+      "margins": {
+        "exponential_lower": 2.602493591334565,
+        "integrated_upper": 21.536223958919557,
+        "quadratic_A0_upper": 29.753726688581665,
+        "differential_lower": 4.048464166888316,
+        "differential_upper": 10.028342382204672
+      }
+    },
+    {
+      "graph": "chain3",
+      "record": "set_7",
+      "t": 2.0,
+      "J0": 11.75,
+      "J": 3.281124689128302,
+      "Jprime": -1.662889405355816,
+      "g": 8.468875310871706,
+      "order15_to25_max_change": 4.266409922148995e-05,
+      "margins": {
+        "exponential_lower": 3.0659159321856757,
+        "integrated_upper": 21.809064888901897,
+        "quadratic_A0_upper": 30.026567618564005,
+        "differential_lower": 4.899359972900788,
+        "differential_upper": 10.131764716227522
+      }
+    },
+    {
+      "graph": "chain3",
+      "record": "original_native",
+      "t": 2.0,
+      "J0": 10.263297872340425,
+      "J": 2.530973053243482,
+      "Jprime": -1.437952638304584,
+      "g": 8.468875310871706,
+      "order15_to25_max_change": 4.633720629110272e-05,
+      "margins": {
+        "exponential_lower": 2.342994195606181,
+        "integrated_upper": 21.072514397127144,
+        "quadratic_A0_upper": 29.290017126789248,
+        "differential_lower": 3.62399346818238,
+        "differential_upper": 9.90682794917629
+      }
+    },
+    {
+      "graph": "triangle3",
+      "record": "set_0",
+      "t": 0.1,
+      "J0": 0.0,
+      "J": -3.9237816889179783e-17,
+      "Jprime": -4.542927619785189e-17,
+      "g": 1.1075792233314898,
+      "order15_to25_max_change": 6.661338147750939e-15,
+      "margins": {
+        "exponential_lower": -3.9237816889179783e-17,
+        "integrated_upper": 0.06143520905668563,
+        "quadratic_A0_upper": 0.06043283582089556,
+        "differential_lower": -1.2390490997621146e-16,
+        "differential_upper": 1.1075792233314898
+      }
+    },
+    {
+      "graph": "triangle3",
+      "record": "set_1",
+      "t": 0.1,
+      "J0": 9.9225,
+      "J": 8.894620586086715,
+      "Jprime": -9.365770171091016,
+      "g": 1.1075792233314898,
+      "order15_to25_max_change": 6.252776074688882e-13,
+      "margins": {
+        "exponential_lower": 0.7707646886704413,
+        "integrated_upper": 1.0893146229699706,
+        "quadratic_A0_upper": 1.0883122497341802,
+        "differential_lower": 8.423471001082413,
+        "differential_upper": 10.473349394422506
+      }
+    },
+    {
+      "graph": "triangle3",
+      "record": "set_2",
+      "t": 0.1,
+      "J0": 8.1225,
+      "J": 7.225970815124405,
+      "Jprime": -8.080589218822114,
+      "g": 1.1075792233314898,
+      "order15_to25_max_change": 7.513989430663059e-13,
+      "margins": {
+        "exponential_lower": 0.5758302732484966,
+        "integrated_upper": 0.9579643939322819,
+        "quadratic_A0_upper": 0.9569620206964915,
+        "differential_lower": 6.371352411426695,
+        "differential_upper": 9.188168442153604
+      }
+    },
+    {
+      "graph": "triangle3",
+      "record": "set_3",
+      "t": 0.1,
+      "J0": 11.037662337662335,
+      "J": 9.979904167262076,
+      "Jprime": -9.67998689585987,
+      "g": 1.1075792233314898,
+      "order15_to25_max_change": 3.9968028886505635e-13,
+      "margins": {
+        "exponential_lower": 0.9430305693273144,
+        "integrated_upper": 1.119193379456945,
+        "quadratic_A0_upper": 1.1181910062211546,
+        "differential_lower": 10.279821438664282,
+        "differential_upper": 10.787566119191359
+      }
+    },
+    {
+      "graph": "triangle3",
+      "record": "set_4",
+      "t": 0.1,
+      "J0": 11.2225,
+      "J": 10.148414790370241,
+      "Jprime": -9.844311201289964,
+      "g": 1.1075792233314898,
+      "order15_to25_max_change": 5.417888360170764e-13,
+      "margins": {
+        "exponential_lower": 0.9602089139525898,
+        "integrated_upper": 1.1355204186864452,
+        "quadratic_A0_upper": 1.1345180454506547,
+        "differential_lower": 10.452518379450519,
+        "differential_upper": 10.951890424621453
+      }
+    },
+    {
+      "graph": "triangle3",
+      "record": "set_5",
+      "t": 0.1,
+      "J0": 12.151428571428571,
+      "J": 11.053557808531604,
+      "Jprime": -10.08452793511325,
+      "g": 1.1075792233314898,
+      "order15_to25_max_change": 5.417888360170764e-13,
+      "margins": {
+        "exponential_lower": 1.1048095432725855,
+        "integrated_upper": 1.1593059719536534,
+        "quadratic_A0_upper": 1.158303598717863,
+        "differential_lower": 12.022587681949958,
+        "differential_upper": 11.19210715844474
+      }
+    },
+    {
+      "graph": "triangle3",
+      "record": "set_6",
+      "t": 0.1,
+      "J0": 12.325000000000001,
+      "J": 11.223906766846918,
+      "Jprime": -10.117433476618002,
+      "g": 1.1075792233314898,
+      "order15_to25_max_change": 5.400124791776761e-13,
+      "margins": {
+        "exponential_lower": 1.1330502351607912,
+        "integrated_upper": 1.1625284422097693,
+        "quadratic_A0_upper": 1.1615260689739788,
+        "differential_lower": 12.330380057075834,
+        "differential_upper": 11.225012699949492
+      }
+    },
+    {
+      "graph": "triangle3",
+      "record": "set_7",
+      "t": 0.1,
+      "J0": 12.7,
+      "J": 11.59242077666851,
+      "Jprime": -10.18159590424177,
+      "g": 1.1075792233314898,
+      "order15_to25_max_change": 5.417888360170764e-13,
+      "margins": {
+        "exponential_lower": 1.1945402125781417,
+        "integrated_upper": 1.1690144323881757,
+        "quadratic_A0_upper": 1.1680120591523853,
+        "differential_lower": 13.00324564909525,
+        "differential_upper": 11.289175127573259
+      }
+    },
+    {
+      "graph": "triangle3",
+      "record": "original_native",
+      "t": 0.1,
+      "J0": 11.503057061049187,
+      "J": 10.431554668686829,
+      "Jprime": -9.819329742514167,
+      "g": 1.1075792233314898,
+      "order15_to25_max_change": 5.524469770534779e-13,
+      "margins": {
+        "exponential_lower": 1.0136480983950307,
+        "integrated_upper": 1.1329376014190444,
+        "quadratic_A0_upper": 1.131935228183254,
+        "differential_lower": 11.04377959485949,
+        "differential_upper": 10.926908965845657
+      }
+    },
+    {
+      "graph": "triangle3",
+      "record": "set_0",
+      "t": 0.5,
+      "J0": 0.0,
+      "J": 7.99809867467725e-17,
+      "Jprime": -1.1799287107205817e-16,
+      "g": 4.25293132234769,
+      "order15_to25_max_change": 7.746221442062051e-10,
+      "margins": {
+        "exponential_lower": 7.99809867467725e-17,
+        "integrated_upper": 1.3529393783504444,
+        "quadratic_A0_upper": 1.5108208955223879,
+        "differential_lower": 4.196910242148683e-17,
+        "differential_upper": 4.25293132234769
+      }
+    },
+    {
+      "graph": "triangle3",
+      "record": "set_1",
+      "t": 0.5,
+      "J0": 9.9225,
+      "J": 6.083223022432059,
+      "Jprime": -5.30812077351375,
+      "g": 4.25293132234769,
+      "order15_to25_max_change": 7.938673620699888e-07,
+      "margins": {
+        "exponential_lower": 2.4329392674084227,
+        "integrated_upper": 5.192216355918386,
+        "quadratic_A0_upper": 5.350097873090328,
+        "differential_lower": 6.858325271350369,
+        "differential_upper": 9.56105209586144
+      }
+    },
+    {
+      "graph": "triangle3",
+      "record": "set_2",
+      "t": 0.5,
+      "J0": 8.1225,
+      "J": 4.861775973833623,
+      "Jprime": -4.359921125261666,
+      "g": 4.25293132234769,
+      "order15_to25_max_change": 1.633038415604915e-07,
+      "margins": {
+        "exponential_lower": 1.8736752129185827,
+        "integrated_upper": 4.613663404516821,
+        "quadratic_A0_upper": 4.771544921688765,
+        "differential_lower": 5.363630822405581,
+        "differential_upper": 8.612852447609356
+      }
+    },
+    {
+      "graph": "triangle3",
+      "record": "set_3",
+      "t": 0.5,
+      "J0": 11.037662337662335,
+      "J": 7.0342292431369176,
+      "Jprime": -5.644556107274427,
+      "g": 4.25293132234769,
+      "order15_to25_max_change": 5.679867021157747e-07,
+      "margins": {
+        "exponential_lower": 2.973700190518622,
+        "integrated_upper": 5.356372472875861,
+        "quadratic_A0_upper": 5.514253990047805,
+        "differential_lower": 8.423902378999408,
+        "differential_upper": 9.897487429622117
+      }
+    },
+    {
+      "graph": "triangle3",
+      "record": "set_4",
+      "t": 0.5,
+      "J0": 11.2225,
+      "J": 7.137766129294797,
+      "Jprime": -5.8012104740648445,
+      "g": 4.25293132234769,
+      "order15_to25_max_change": 1.601275378959599e-08,
+      "margins": {
+        "exponential_lower": 3.0092391007482853,
+        "integrated_upper": 5.437673249055648,
+        "quadratic_A0_upper": 5.595554766227591,
+        "differential_lower": 8.47432178452475,
+        "differential_upper": 10.054141796412534
+      }
+    },
+    {
+      "graph": "triangle3",
+      "record": "set_5",
+      "t": 0.5,
+      "J0": 12.151428571428571,
+      "J": 7.946634425843152,
+      "Jprime": -6.037312370942179,
+      "g": 4.25293132234769,
+      "order15_to25_max_change": 1.636675595051429e-08,
+      "margins": {
+        "exponential_lower": 3.4763736735513113,
+        "integrated_upper": 5.557733523935864,
+        "quadratic_A0_upper": 5.715615041107807,
+        "differential_lower": 9.855956480744126,
+        "differential_upper": 10.29024369328987
+      }
+    },
+    {
+      "graph": "triangle3",
+      "record": "set_6",
+      "t": 0.5,
+      "J0": 12.325000000000001,
+      "J": 8.103291234233538,
+      "Jprime": -6.07200019004186,
+      "g": 4.25293132234769,
+      "order15_to25_max_change": 1.5887889226462448e-08,
+      "margins": {
+        "exponential_lower": 3.5691771217955104,
+        "integrated_upper": 5.574648144116907,
+        "quadratic_A0_upper": 5.732529661288851,
+        "differential_lower": 10.134582278425217,
+        "differential_upper": 10.32493151238955
+      }
+    },
+    {
+      "graph": "triangle3",
+      "record": "set_7",
+      "t": 0.5,
+      "J0": 12.7,
+      "J": 8.447068677652311,
+      "Jprime": -6.13177441833576,
+      "g": 4.25293132234769,
+      "order15_to25_max_change": 1.6494063892480426e-08,
+      "margins": {
+        "exponential_lower": 3.7749997747749937,
+        "integrated_upper": 5.605870700698134,
+        "quadratic_A0_upper": 5.763752217870076,
+        "differential_lower": 10.762362936968863,
+        "differential_upper": 10.38470574068345
+      }
+    },
+    {
+      "graph": "triangle3",
+      "record": "original_native",
+      "t": 0.5,
+      "J0": 11.503057061049187,
+      "J": 7.427159675705031,
+      "Jprime": -5.7961113544669205,
+      "g": 4.25293132234769,
+      "order15_to25_max_change": 8.335105938783727e-09,
+      "margins": {
+        "exponential_lower": 3.1954214723230425,
+        "integrated_upper": 5.428836763694601,
+        "quadratic_A0_upper": 5.586718280866544,
+        "differential_lower": 9.058207996943143,
+        "differential_upper": 10.049042676814611
+      }
+    },
+    {
+      "graph": "triangle3",
+      "record": "set_0",
+      "t": 1.0,
+      "J0": 0.0,
+      "J": 3.0251208411449713e-18,
+      "Jprime": 8.06305034365882e-18,
+      "g": 6.667546686683996,
+      "order15_to25_max_change": 7.118475942036184e-08,
+      "margins": {
+        "exponential_lower": 3.0251208411449713e-18,
+        "integrated_upper": 4.672068902877317,
+        "quadratic_A0_upper": 6.043283582089551,
+        "differential_lower": 1.4113292025948764e-17,
+        "differential_upper": 6.667546686683996
+      }
+    },
+    {
+      "graph": "triangle3",
+      "record": "set_1",
+      "t": 1.0,
+      "J0": 9.9225,
+      "J": 4.053889952129447,
+      "Jprime": -3.085817032366768,
+      "g": 6.667546686683996,
+      "order15_to25_max_change": 3.632556211830007e-06,
+      "margins": {
+        "exponential_lower": 2.7110256042141576,
+        "integrated_upper": 10.54067895074787,
+        "quadratic_A0_upper": 11.911893629960103,
+        "differential_lower": 5.021962871892127,
+        "differential_upper": 9.753363719050764
+      }
+    },
+    {
+      "graph": "triangle3",
+      "record": "set_2",
+      "t": 1.0,
+      "J0": 8.1225,
+      "J": 3.2200118938717948,
+      "Jprime": -2.459309441435984,
+      "g": 6.667546686683996,
+      "order15_to25_max_change": 2.3582341662109485e-05,
+      "margins": {
+        "exponential_lower": 2.1207510557824083,
+        "integrated_upper": 9.574557009005524,
+        "quadratic_A0_upper": 10.945771688217757,
+        "differential_lower": 3.9807143463076056,
+        "differential_upper": 9.126856128119979
+      }
+    },
+    {
+      "graph": "triangle3",
+      "record": "set_3",
+      "t": 1.0,
+      "J0": 11.037662337662335,
+      "J": 4.848593195525991,
+      "Jprime": -3.3705292053001186,
+      "g": 6.667546686683996,
+      "order15_to25_max_change": 8.797559348350248e-05,
+      "margins": {
+        "exponential_lower": 3.3548080367883664,
+        "integrated_upper": 10.86113804501366,
+        "quadratic_A0_upper": 12.232352724225896,
+        "differential_lower": 6.326657185751864,
+        "differential_upper": 10.038075891984114
+      }
+    },
+    {
+      "graph": "triangle3",
+      "record": "set_4",
+      "t": 1.0,
+      "J0": 11.2225,
+      "J": 4.880376720297774,
+      "Jprime": -3.4996479794103132,
+      "g": 6.667546686683996,
+      "order15_to25_max_change": 2.970774950483701e-07,
+      "margins": {
+        "exponential_lower": 3.361576504174888,
+        "integrated_upper": 11.014192182579542,
+        "quadratic_A0_upper": 12.385406861791775,
+        "differential_lower": 6.2611054611852355,
+        "differential_upper": 10.167194666094309
+      }
+    },
+    {
+      "graph": "triangle3",
+      "record": "set_5",
+      "t": 1.0,
+      "J0": 12.151428571428571,
+      "J": 5.577688979093704,
+      "Jprime": -3.7081351660307145,
+      "g": 6.667546686683996,
+      "order15_to25_max_change": 7.118475942036184e-08,
+      "margins": {
+        "exponential_lower": 3.9331719516499506,
+        "integrated_upper": 11.245808495212184,
+        "quadratic_A0_upper": 12.617023174424418,
+        "differential_lower": 7.447242792156693,
+        "differential_upper": 10.37568185271471
+      }
+    },
+    {
+      "graph": "triangle3",
+      "record": "set_6",
+      "t": 1.0,
+      "J0": 12.325000000000001,
+      "J": 5.7174440767787775,
+      "Jprime": -3.7406280777316305,
+      "g": 6.667546686683996,
+      "order15_to25_max_change": 1.4351293220471462e-07,
+      "margins": {
+        "exponential_lower": 4.049436710887526,
+        "integrated_upper": 11.279624826098539,
+        "quadratic_A0_upper": 12.650839505310776,
+        "differential_lower": 7.694260075825925,
+        "differential_upper": 10.408174764415627
+      }
+    },
+    {
+      "graph": "triangle3",
+      "record": "set_7",
+      "t": 1.0,
+      "J0": 12.7,
+      "J": 6.032453313316005,
+      "Jprime": -3.79600399006701,
+      "g": 6.667546686683996,
+      "order15_to25_max_change": 2.489201849087408e-07,
+      "margins": {
+        "exponential_lower": 4.313695216211024,
+        "integrated_upper": 11.339615589561312,
+        "quadratic_A0_upper": 12.710830268773545,
+        "differential_lower": 8.268902636565,
+        "differential_upper": 10.463550676751005
+      }
+    },
+    {
+      "graph": "triangle3",
+      "record": "original_native",
+      "t": 1.0,
+      "J0": 11.503057061049187,
+      "J": 5.166760429109507,
+      "Jprime": -3.514953708740867,
+      "g": 6.667546686683996,
+      "order15_to25_max_change": 4.661777602610329e-06,
+      "margins": {
+        "exponential_lower": 3.6099909436654976,
+        "integrated_upper": 11.008365534816997,
+        "quadratic_A0_upper": 12.37958021402923,
+        "differential_lower": 6.818567149478147,
+        "differential_upper": 10.182500395424864
+      }
+    },
+    {
+      "graph": "triangle3",
+      "record": "set_0",
+      "t": 2.0,
+      "J0": 0.0,
+      "J": 1.4148746647926316e-16,
+      "Jprime": -2.94359755994643e-17,
+      "g": 9.28268124615528,
+      "order15_to25_max_change": 6.357430605063996e-06,
+      "margins": {
+        "exponential_lower": 1.4148746647926316e-16,
+        "integrated_upper": 14.418758097104982,
+        "quadratic_A0_upper": 24.173134328358206,
+        "differential_lower": 2.5353895735906203e-16,
+        "differential_upper": 9.28268124615528
+      }
+    },
+    {
+      "graph": "triangle3",
+      "record": "set_1",
+      "t": 2.0,
+      "J0": 9.9225,
+      "J": 2.028812432412797,
+      "Jprime": -1.2878739073408179,
+      "g": 9.28268124615528,
+      "order15_to25_max_change": 0.001115636908179951,
+      "margins": {
+        "exponential_lower": 1.847075505539332,
+        "integrated_upper": 22.312445664692188,
+        "quadratic_A0_upper": 32.0668218959454,
+        "differential_lower": 2.769750957484776,
+        "differential_upper": 10.570555153496098
+      }
+    },
+    {
+      "graph": "triangle3",
+      "record": "set_2",
+      "t": 2.0,
+      "J0": 8.1225,
+      "J": 1.6303414457275476,
+      "Jprime": -0.9955266159781704,
+      "g": 9.28268124615528,
+      "order15_to25_max_change": 0.0006261790980335302,
+      "margins": {
+        "exponential_lower": 1.4815726688538042,
+        "integrated_upper": 20.910916651377434,
+        "quadratic_A0_upper": 30.665292882630656,
+        "differential_lower": 2.265156275476925,
+        "differential_upper": 10.27820786213345
+      }
+    },
+    {
+      "graph": "triangle3",
+      "record": "set_3",
+      "t": 2.0,
+      "J0": 11.037662337662335,
+      "J": 2.5930095892562424,
+      "Jprime": -1.4708845622702433,
+      "g": 9.28268124615528,
+      "order15_to25_max_change": 0.0003156644931270325,
+      "margins": {
+        "exponential_lower": 2.3908477517038373,
+        "integrated_upper": 22.863410845511076,
+        "quadratic_A0_upper": 32.6177870767643,
+        "differential_lower": 3.715134616242241,
+        "differential_upper": 10.753565808425522
+      }
+    },
+    {
+      "graph": "triangle3",
+      "record": "set_4",
+      "t": 2.0,
+      "J0": 11.2225,
+      "J": 2.5238456471596287,
+      "Jprime": -1.5461483648092098,
+      "g": 9.28268124615528,
+      "order15_to25_max_change": 2.2401899200774622e-05,
+      "margins": {
+        "exponential_lower": 2.3182983897308094,
+        "integrated_upper": 23.117412449945352,
+        "quadratic_A0_upper": 32.87178868119858,
+        "differential_lower": 3.5015429295100473,
+        "differential_upper": 10.828829610964489
+      }
+    },
+    {
+      "graph": "triangle3",
+      "record": "set_5",
+      "t": 2.0,
+      "J0": 12.151428571428571,
+      "J": 3.042782941399208,
+      "Jprime": -1.696432916445124,
+      "g": 9.28268124615528,
+      "order15_to25_max_change": 2.1232076636401587e-05,
+      "margins": {
+        "exponential_lower": 2.820221763702675,
+        "integrated_upper": 23.527403727134345,
+        "quadratic_A0_upper": 33.28177995838757,
+        "differential_lower": 4.389132966353292,
+        "differential_upper": 10.979114162600403
+      }
+    },
+    {
+      "graph": "triangle3",
+      "record": "set_6",
+      "t": 2.0,
+      "J0": 12.325000000000001,
+      "J": 3.1535298802354763,
+      "Jprime": -1.721942106462933,
+      "g": 9.28268124615528,
+      "order15_to25_max_change": 1.2005482359800368e-05,
+      "margins": {
+        "exponential_lower": 2.9277896309318274,
+        "integrated_upper": 23.590228216869505,
+        "quadratic_A0_upper": 33.34460444812273,
+        "differential_lower": 4.58511765400802,
+        "differential_upper": 11.004623352618212
+      }
+    },
+    {
+      "graph": "triangle3",
+      "record": "set_7",
+      "t": 2.0,
+      "J0": 12.7,
+      "J": 3.417318753844727,
+      "Jprime": -1.7690792904173547,
+      "g": 9.28268124615528,
+      "order15_to25_max_change": 1.49560010538341e-05,
+      "margins": {
+        "exponential_lower": 3.184710139957803,
+        "integrated_upper": 23.701439343260255,
+        "quadratic_A0_upper": 33.45581557451348,
+        "differential_lower": 5.065558217272099,
+        "differential_upper": 11.051760536572633
+      }
+    },
+    {
+      "graph": "triangle3",
+      "record": "original_native",
+      "t": 2.0,
+      "J0": 11.503057061049187,
+      "J": 2.784897549357283,
+      "Jprime": -1.577652144152431,
+      "g": 9.28268124615528,
+      "order15_to25_max_change": 0.00016059997261708148,
+      "margins": {
+        "exponential_lower": 2.5742117101106023,
+        "integrated_upper": 23.136917608796885,
+        "quadratic_A0_upper": 32.89129384005011,
+        "differential_lower": 3.9921429545621354,
+        "differential_upper": 10.86033339030771
+      }
+    }
+  ]
+}
