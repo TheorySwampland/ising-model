@@ -1,5 +1,17 @@
 # Reproducible finite mathematical checks
 
+## Forty-fifth batch: exact averaged loss and one sixth-degree coefficient
+
+The [BA main and explicit BC addendum](../work/averaged-vacuum-loss-calibration.md) have one [complete non-author review](../work/review-averaged-vacuum-loss-calibration.md). The frozen function-body drivers are [averaged-vacuum-loss-calibration.js](averaged-vacuum-loss-calibration.js) and [remainder-sixth-coefficient.js](remainder-sixth-coefficient.js); their complete outputs are [BA JSON](averaged-vacuum-loss-calibration.json) and [BC JSON](remainder-sixth-coefficient.json).
+
+The first driver uses exact rational high-temperature polynomials, an independently summed spin polynomial, and the connected-activity recursion for original double-vacuum components. It computes Gamma as an expectation of the squared variance loss and B with fresh complementary current laws. The six graph/coupling choices have twelve full-source profiles and six four-source controls; all induced subsets are those required by the recurrence, not extra ambient fixtures.
+
+The complete reviewer freshly read both entire drivers and both entire outputs, replayed each unchanged driver exactly once at 06:21:20 UTC, and matched every output byte. Exact accounting: 2,592 domain/profile evaluations; 864 normalizer, 5,616 spin-pair, 3,312 root normalization and 5,616 root G-squared identities; 1,962 nonzero at-most-four-source controls. The fixed main B values are positive. The separate BC sum has 64 labelled terms merged into 48 source vectors, giving 466939335920/27348692907, twice the ordinary coefficient. No numerical tolerance, current-count cutoff, new graph, new coupling or optional extra replay is used.
+
+Root completely read both drivers and the main proof, independently reconstructed the coefficient argument as a substantive contributor, and read the complete final review. Root's fresh output reading was the complete main's value/count summary plus BC coefficient/term-accounting metadata, not a separate full line-by-line read of both JSON outputs. The actual publication check subsequently compares every full file as bytes; that identity check is distinct from mathematical reading and execution.
+
+The raw BA main has thirteen displayed blocks and BA1--BA10. Its canonical has fifteen blocks after the separately authored/reviewed Section 7 adds BC1--BC2. The map is five prose replacements PLUS a new 3,551-byte /34-LF mathematical suffix. The exact 22,082-byte /162-LF raw review remains a prefix of the 28,632-byte /185-LF final review; no separately stored prefix object is claimed. The [batch report](batch45-artifact-report.json) and [source index](../input/batch45-source-index.json) preserve these distinctions. No general or critical sign theorem is certified by these finite checks.
+
 ## Forty-fourth batch: residual covariance, seed variance and exact finite law
 
 The complete [HM review](../work/review-vacuum-multihit-deletion.md) independently reconstructs both activity decompositions, root/target-incident GKS derivatives, the stronger seed-deletion identity, full-component factorization and the exact weighted covariance criterion. It does not certify arbitrary multihit domain monotonicity or assign a sign to the remaining covariance.

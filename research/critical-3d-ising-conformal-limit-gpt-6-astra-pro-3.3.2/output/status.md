@@ -12,6 +12,16 @@ Updated: 2026-10-08. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0
 | Required OS properties of the final field | Open as a conjunction | The fixed-power final field is not constructed. Several inherited tangent-field packages retain their own hypotheses and review status. |
 | Smooth separated correlations and all allowed Möbius maps | Open | Covariance identification or scale invariance alone does not establish the higher conformal hierarchy. |
 
+## Forty-fifth batch: exact finite B calibration, with no sign upgrade
+
+The [BA theorem/calibration](../work/averaged-vacuum-loss-calibration.md) reconstructs original double-vacuum connected activities and the exact nested fresh-complement evaluation of Gamma, Psi and B. In its six prescribed graph/coupling choices (K5 and cube8 at t=1/5,1/2,4/5), the twelve main nonnegative-source B values are positive. The four-source controls match the retained TS/FS results.
+
+A separately added and independently reviewed Section 7 proves that the single K5, t=1/5 coefficient [f_0^2 f_1 f_2 f_3 f_4]B is exactly 233469667960/27348692907>0. It follows from a sixfold finite difference, with the repeated slot supplying the factor 2!, not an approximate derivative. The sixty-four labelled terms merge into forty-eight source vectors.
+
+The complete [review](../work/review-averaged-vacuum-loss-calibration.md) includes all formulas, both unchanged drivers, full outputs, exact once-only replays and the genuine later mathematical addendum. No enlarged fixture family is run here.
+
+General B>=0, arbitrary-domain Gamma/Psi monotonicity, the actual critical negative-part budget and the two batch44 nonnegative mass budgets remain OPEN. Fixed finite evidence supplies no uniform Binder amplitude, native-component lower bound, pure-power exponent or conformal covariance.
+
 ## Forty-fourth batch: the two remaining nonnegative mass budgets
 
 For each fixed nonzero nonnegative Schwartz self-source, the [SMV theorem](../work/seed-mean-variance-and-cloud-covariance.md) now proves

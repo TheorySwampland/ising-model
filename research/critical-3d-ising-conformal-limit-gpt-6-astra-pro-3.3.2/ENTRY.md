@@ -8,6 +8,23 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
+### Current continuation: batch 45
+
+Research date: 2026-10-08 UTC. The verified baseline is batch44 research **f84da68abc7e784f7b24aad4db26a18a21d08ab6**, then handoff **dd70b5ff722943fa9dcd1403bbd2a0a884439138**, tree **14dbc4935f8f2c6e11493f7e9112fa4744a3f7e0**, with **698 own files**. All seventeen research files /1,034,940 bytes wholly matched at 07:09:31 UTC; both handoff files /94,423 bytes at 07:10:49 UTC. See the [resumption](input/batch45-resumption.md).
+
+The [BA exact calibration](work/averaged-vacuum-loss-calibration.md) and [complete review](work/review-averaged-vacuum-loss-calibration.md) derive the original double-vacuum connected-component recursion and the exact fresh-complement formula for the signed averaged remainder B. They include the prescribed K5 and cube8 models at t=1/5,1/2,4/5, two full-source profiles and a four-source control. All twelve main values are positive; the scope is these exact finite fixtures.
+
+A separately declared new Section 7 extracts one ordinary degree-six coefficient on the already fixed K5, t=1/5 model:
+\[
+ [f_0^2f_1f_2f_3f_4]\,B(f)
+ =\frac{233469667960}{27348692907}>0.
+\]
+The six labelled differences merge into 48 source vectors; their sum is twice this coefficient. This later mathematical addendum is separately credited and independently reviewed, not hidden in a prose-only map.
+
+The two unchanged [drivers and outputs](checks/README.md) were each fully read and replayed exactly once by the non-author reviewer. Full author text, exact map/addendum, frozen review prefix and reading/execution boundaries are preserved in the [source index](input/batch45-source-index.json). No enlarged search or current-count cutoff is used.
+
+General B positivity, its actual critical negative-part budget, both batch44 mass budgets and the original non-Gaussian conformal-limit proposition remain OPEN.
+
 ### Current continuation: batch 44
 
 Publication checkpoint: research commit **f84da68abc7e784f7b24aad4db26a18a21d08ab6**, parent **eaa3c56789a6cb7eecd20e3f1717a5533b6c578c**, tree **aff5b164d80846b952bc3879df960916a94b4d8c**. All **17 changed files /1,034,940 bytes** matched complete committed readback at **07:09:31 UTC**, including literal LF counts. The complete tree preserves every undeclared entry, including three peer commits /47 peer paths since the verified baseline; 697 own files are present. The [actual publication receipt](output/batch44-publication.json) records this completed research check. This paragraph does not pre-certify its subsequent two-file handoff.

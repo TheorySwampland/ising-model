@@ -1,0 +1,1018 @@
+{
+  "description": "Exact original double-vacuum connected-activity recursion; Gamma is expected squared variance loss, B uses fresh free induced-domain currents and restricted coefficients. No count cutoff or Monte Carlo.",
+  "scope": {
+    "graphs": [
+      "K5",
+      "cube8"
+    ],
+    "homogeneousTangents": [
+      "1/5",
+      "1/2",
+      "4/5"
+    ],
+    "mainWeights": [
+      "all ones",
+      "f_i=i+1 in displayed vertex labels"
+    ],
+    "control": "f_i=i+1 for i=0,1,2,3 and zero elsewhere",
+    "domains": "all induced subsets, needed by the exact recurrence; no extra graphs or couplings"
+  },
+  "cases": [
+    {
+      "graph": "K5",
+      "vertices": 5,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "t": "1/5",
+      "lawChecks": {
+        "inducedDomains": 32,
+        "HTSpinNormalizerIdentities": 32,
+        "HTSpinPairIdentities": 80,
+        "rootComponentNormalizations": 80,
+        "rootPairSquaredIdentities": 80,
+        "negativeActivities": 0
+      },
+      "profiles": [
+        {
+          "label": "uniform_positive",
+          "weights": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "support": 5,
+          "V": "25345/2089",
+          "Psi": "1805208505805/9116230969",
+          "B": "49979615020039/63813616783",
+          "diagonalS": "1805208505805/9116230969",
+          "B_over_S": "49979615020039/12636459540635",
+          "fullGamma": [
+            "361041701161/9116230969",
+            "361041701161/9116230969",
+            "361041701161/9116230969",
+            "361041701161/9116230969",
+            "361041701161/9116230969"
+          ],
+          "allInducedDomains": 32,
+          "knownAtMostFourSourceBoundsChecked": 30,
+          "knownBoundViolations": 0,
+          "negativeInducedB": 0,
+          "minimumInducedB_over_S": {
+            "mask": 1,
+            "ratio": "1/1"
+          },
+          "negativeCertificates": []
+        },
+        {
+          "label": "increasing_positive",
+          "weights": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "support": 5,
+          "V": "241545/2089",
+          "Psi": "569225918094615/9116230969",
+          "B": "423874469145630311/574322551047",
+          "diagonalS": "2290626715597055/9116230969",
+          "B_over_S": "423874469145630311/144309483082614465",
+          "fullGamma": [
+            "19109627889017/9116230969",
+            "23577373603577/9116230969",
+            "30139833009017/9116230969",
+            "39190280911097/9116230969",
+            "51156184065401/9116230969"
+          ],
+          "allInducedDomains": 32,
+          "knownAtMostFourSourceBoundsChecked": 30,
+          "knownBoundViolations": 0,
+          "negativeInducedB": 0,
+          "minimumInducedB_over_S": {
+            "mask": 1,
+            "ratio": "1/1"
+          },
+          "negativeCertificates": []
+        },
+        {
+          "label": "four_source_control",
+          "weights": [
+            1,
+            2,
+            3,
+            4,
+            0
+          ],
+          "support": 4,
+          "V": "114820/2089",
+          "Psi": "97141416537760/9116230969",
+          "B": "49008712379874496/574322551047",
+          "diagonalS": "323360572224480/9116230969",
+          "B_over_S": "1531522261871078/636616126566945",
+          "fullGamma": [
+            "4439549803792/9116230969",
+            "6188375367952/9116230969",
+            "9044314347792/9116230969",
+            "13298043238672/9116230969",
+            "3541353109776/9116230969"
+          ],
+          "allInducedDomains": 32,
+          "knownAtMostFourSourceBoundsChecked": 30,
+          "knownBoundViolations": 0,
+          "negativeInducedB": 0,
+          "minimumInducedB_over_S": {
+            "mask": 1,
+            "ratio": "1/1"
+          },
+          "negativeCertificates": []
+        }
+      ]
+    },
+    {
+      "graph": "K5",
+      "vertices": 5,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "t": "1/2",
+      "lawChecks": {
+        "inducedDomains": 32,
+        "HTSpinNormalizerIdentities": 32,
+        "HTSpinPairIdentities": 80,
+        "rootComponentNormalizations": 80,
+        "rootPairSquaredIdentities": 80,
+        "negativeActivities": 0
+      },
+      "profiles": [
+        {
+          "label": "uniform_positive",
+          "weights": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "support": 5,
+          "V": "1165/49",
+          "Psi": "307528985/117649",
+          "B": "1514377765/117649",
+          "diagonalS": "307528985/117649",
+          "B_over_S": "302875553/61505797",
+          "fullGamma": [
+            "61505797/117649",
+            "61505797/117649",
+            "61505797/117649",
+            "61505797/117649",
+            "61505797/117649"
+          ],
+          "allInducedDomains": 32,
+          "knownAtMostFourSourceBoundsChecked": 30,
+          "knownBoundViolations": 0,
+          "negativeInducedB": 0,
+          "minimumInducedB_over_S": {
+            "mask": 1,
+            "ratio": "1/1"
+          },
+          "negativeCertificates": []
+        },
+        {
+          "label": "increasing_positive",
+          "weights": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "support": 5,
+          "V": "10515/49",
+          "Psi": "75421144395/117649",
+          "B": "3347681628325/352947",
+          "diagonalS": "277665899285/117649",
+          "B_over_S": "669536325665/166599539571",
+          "fullGamma": [
+            "100314335/2401",
+            "4947464750/117649",
+            "4989238655/117649",
+            "5039498150/117649",
+            "5097020783/117649"
+          ],
+          "allInducedDomains": 32,
+          "knownAtMostFourSourceBoundsChecked": 30,
+          "knownBoundViolations": 0,
+          "negativeInducedB": 0,
+          "minimumInducedB_over_S": {
+            "mask": 1,
+            "ratio": "1/1"
+          },
+          "negativeCertificates": []
+        },
+        {
+          "label": "four_source_control",
+          "weights": [
+            1,
+            2,
+            3,
+            4,
+            0
+          ],
+          "support": 4,
+          "V": "670/7",
+          "Psi": "1434520840/16807",
+          "B": "42556539250/50421",
+          "diagonalS": "4325831430/16807",
+          "B_over_S": "4255653925/1297749429",
+          "fullGamma": [
+            "139437595/16807",
+            "141063250/16807",
+            "2923035/343",
+            "145817650/16807",
+            "138468594/16807"
+          ],
+          "allInducedDomains": 32,
+          "knownAtMostFourSourceBoundsChecked": 30,
+          "knownBoundViolations": 0,
+          "negativeInducedB": 0,
+          "minimumInducedB_over_S": {
+            "mask": 1,
+            "ratio": "1/1"
+          },
+          "negativeCertificates": []
+        }
+      ]
+    },
+    {
+      "graph": "K5",
+      "vertices": 5,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "t": "4/5",
+      "lawChecks": {
+        "inducedDomains": 32,
+        "HTSpinNormalizerIdentities": 32,
+        "HTSpinPairIdentities": 80,
+        "rootComponentNormalizations": 80,
+        "rootPairSquaredIdentities": 80,
+        "negativeActivities": 0
+      },
+      "profiles": [
+        {
+          "label": "uniform_positive",
+          "weights": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "support": 5,
+          "V": "830605/33241",
+          "Psi": "114579320383294445/36730111016521",
+          "B": "44104135499787920009/2828218548272117",
+          "diagonalS": "114579320383294445/36730111016521",
+          "B_over_S": "44104135499787920009/8822607669513672265",
+          "fullGamma": [
+            "22915864076658889/36730111016521",
+            "22915864076658889/36730111016521",
+            "22915864076658889/36730111016521",
+            "22915864076658889/36730111016521",
+            "22915864076658889/36730111016521"
+          ],
+          "allInducedDomains": 32,
+          "knownAtMostFourSourceBoundsChecked": 30,
+          "knownBoundViolations": 0,
+          "negativeInducedB": 0,
+          "minimumInducedB_over_S": {
+            "mask": 1,
+            "ratio": "1/1"
+          },
+          "negativeCertificates": []
+        },
+        {
+          "label": "increasing_positive",
+          "weights": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "support": 5,
+          "V": "7475655/33241",
+          "Psi": "2141925547911906645/2825393155117",
+          "B": "7420480003186358197489/652665818832027",
+          "diagonalS": "7854012430576311815/2825393155117",
+          "B_over_S": "7420480003186358197489/1814276871463128029265",
+          "fullGamma": [
+            "1855978387398824393/36730111016521",
+            "142774410294814016/2825393155117",
+            "1856200388655407993/36730111016521",
+            "1856369783064659888/36730111016521",
+            "1856567753913186809/36730111016521"
+          ],
+          "allInducedDomains": 32,
+          "knownAtMostFourSourceBoundsChecked": 30,
+          "knownBoundViolations": 0,
+          "negativeInducedB": 0,
+          "minimumInducedB_over_S": {
+            "mask": 1,
+            "ratio": "1/1"
+          },
+          "negativeCertificates": []
+        },
+        {
+          "label": "four_source_control",
+          "weights": [
+            1,
+            2,
+            3,
+            4,
+            0
+          ],
+          "support": 4,
+          "V": "3322630/33241",
+          "Psi": "3667193494374098740/36730111016521",
+          "B": "2823363240492772570434/2828218548272117",
+          "diagonalS": "11002114360122064170/36730111016521",
+          "B_over_S": "470560540082128761739/141193800954899823515",
+          "fullGamma": [
+            "366625041000405193/36730111016521",
+            "366661116151269808/36730111016521",
+            "366713343256011993/36730111016521",
+            "366776547825779488/36730111016521",
+            "366610297947761184/36730111016521"
+          ],
+          "allInducedDomains": 32,
+          "knownAtMostFourSourceBoundsChecked": 30,
+          "knownBoundViolations": 0,
+          "negativeInducedB": 0,
+          "minimumInducedB_over_S": {
+            "mask": 1,
+            "ratio": "1/1"
+          },
+          "negativeCertificates": []
+        }
+      ]
+    },
+    {
+      "graph": "cube8",
+      "vertices": 8,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "t": "1/5",
+      "lawChecks": {
+        "inducedDomains": 256,
+        "HTSpinNormalizerIdentities": 256,
+        "HTSpinPairIdentities": 1792,
+        "rootComponentNormalizations": 1024,
+        "rootPairSquaredIdentities": 1792,
+        "negativeActivities": 0
+      },
+      "profiles": [
+        {
+          "label": "uniform_positive",
+          "weights": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "support": 8,
+          "V": "972864/61685",
+          "Psi": "96825367485944506368/733480764356640625",
+          "B": "8568175630604338047035602478592/16982252356565350382861328125",
+          "diagonalS": "96825367485944506368/733480764356640625",
+          "B_over_S": "619804371426818435115422633/162166816127118028485975500",
+          "fullGamma": [
+            "12103170935743063296/733480764356640625",
+            "12103170935743063296/733480764356640625",
+            "12103170935743063296/733480764356640625",
+            "12103170935743063296/733480764356640625",
+            "12103170935743063296/733480764356640625",
+            "12103170935743063296/733480764356640625",
+            "12103170935743063296/733480764356640625",
+            "12103170935743063296/733480764356640625"
+          ],
+          "allInducedDomains": 256,
+          "knownAtMostFourSourceBoundsChecked": 162,
+          "knownBoundViolations": 0,
+          "negativeInducedB": 0,
+          "minimumInducedB_over_S": {
+            "mask": 1,
+            "ratio": "1/1"
+          },
+          "negativeCertificates": []
+        },
+        {
+          "label": "increasing_positive",
+          "weights": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "support": 8,
+          "V": "22494672/61685",
+          "Psi": "371158375170365340931584/733480764356640625",
+          "B": "158086482317668757381071011418591488/16982252356565350382861328125",
+          "diagonalS": "2520867418708368717255168/733480764356640625",
+          "B_over_S": "7623769401893747944688995535233/2814696559968237718515805298250",
+          "fullGamma": [
+            "1044499444499732842368/733480764356640625",
+            "343769613781560619392/146696152871328125",
+            "2768017841881703754624/733480764356640625",
+            "4353190526677341273984/733480764356640625",
+            "6490198324817076518784/733480764356640625",
+            "9615363404743286368128/733480764356640625",
+            "13793322561703377462144/733480764356640625",
+            "19282866746403347812224/733480764356640625"
+          ],
+          "allInducedDomains": 256,
+          "knownAtMostFourSourceBoundsChecked": 162,
+          "knownBoundViolations": 0,
+          "negativeInducedB": 0,
+          "minimumInducedB_over_S": {
+            "mask": 1,
+            "ratio": "1/1"
+          },
+          "negativeCertificates": []
+        },
+        {
+          "label": "four_source_control",
+          "weights": [
+            1,
+            2,
+            3,
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          "support": 4,
+          "V": "40500/949",
+          "Psi": "3747107237710349088/868024573203125",
+          "B": "289346162012387282479308743232/10450616834809446389453125",
+          "diagonalS": "13401813846769040736/868024573203125",
+          "B_over_S": "334891391218040836202903638/186749627278105277739882945",
+          "fullGamma": [
+            "242741825094187152/4340122866015625",
+            "50672193076330704/333855605078125",
+            "1523298668370006672/4340122866015625",
+            "3151355334590734992/4340122866015625",
+            "434656383303838032/56421597258203125",
+            "771210192624677712/56421597258203125",
+            "1313772401098254672/56421597258203125",
+            "2233373723836694352/56421597258203125"
+          ],
+          "allInducedDomains": 256,
+          "knownAtMostFourSourceBoundsChecked": 240,
+          "knownBoundViolations": 0,
+          "negativeInducedB": 0,
+          "minimumInducedB_over_S": {
+            "mask": 1,
+            "ratio": "1/1"
+          },
+          "negativeCertificates": []
+        }
+      ]
+    },
+    {
+      "graph": "cube8",
+      "vertices": 8,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "t": "1/2",
+      "lawChecks": {
+        "inducedDomains": 256,
+        "HTSpinNormalizerIdentities": 256,
+        "HTSpinPairIdentities": 1792,
+        "rootComponentNormalizations": 1024,
+        "rootPairSquaredIdentities": 1792,
+        "negativeActivities": 0
+      },
+      "profiles": [
+        {
+          "label": "uniform_positive",
+          "weights": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "support": 8,
+          "V": "1188/25",
+          "Psi": "23768268723/2125000",
+          "B": "14739117042922137/179324500000",
+          "diagonalS": "23768268723/2125000",
+          "B_over_S": "545893223811931/74287283740612",
+          "fullGamma": [
+            "23768268723/17000000",
+            "23768268723/17000000",
+            "23768268723/17000000",
+            "23768268723/17000000",
+            "23768268723/17000000",
+            "23768268723/17000000",
+            "23768268723/17000000",
+            "23768268723/17000000"
+          ],
+          "allInducedDomains": 256,
+          "knownAtMostFourSourceBoundsChecked": 162,
+          "knownBoundViolations": 0,
+          "negativeInducedB": 0,
+          "minimumInducedB_over_S": {
+            "mask": 1,
+            "ratio": "1/1"
+          },
+          "negativeCertificates": []
+        },
+        {
+          "label": "increasing_positive",
+          "weights": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "support": 8,
+          "V": "83268/85",
+          "Psi": "540880744521339/24565000",
+          "B": "52467242860223574903/71729800000",
+          "diagonalS": "31419424955917197/245650000",
+          "B_over_S": "647743739015105863/113265087495405204",
+          "fullGamma": [
+            "509495631447969/982600000",
+            "262666744904367/491300000",
+            "542757141459801/982600000",
+            "449602763643/786080",
+            "582170113350081/982600000",
+            "302508354972807/491300000",
+            "629643215851929/982600000",
+            "328145536862883/491300000"
+          ],
+          "allInducedDomains": 256,
+          "knownAtMostFourSourceBoundsChecked": 162,
+          "knownBoundViolations": 0,
+          "negativeInducedB": 0,
+          "minimumInducedB_over_S": {
+            "mask": 1,
+            "ratio": "1/1"
+          },
+          "negativeCertificates": []
+        },
+        {
+          "label": "four_source_control",
+          "weights": [
+            1,
+            2,
+            3,
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          "support": 4,
+          "V": "81/1",
+          "Psi": "3140315649/68000",
+          "B": "156984189894099/358649000",
+          "diagonalS": "82886471613/578000",
+          "B_over_S": "11628458510674/3809707824879",
+          "fullGamma": [
+            "10781373051/2890000",
+            "47480155479/11560000",
+            "13199009211/2890000",
+            "3490878627/680000",
+            "36225228483/11560000",
+            "18735835977/5780000",
+            "38829768579/11560000",
+            "20197603449/5780000"
+          ],
+          "allInducedDomains": 256,
+          "knownAtMostFourSourceBoundsChecked": 240,
+          "knownBoundViolations": 0,
+          "negativeInducedB": 0,
+          "minimumInducedB_over_S": {
+            "mask": 1,
+            "ratio": "1/1"
+          },
+          "negativeCertificates": []
+        }
+      ]
+    },
+    {
+      "graph": "cube8",
+      "vertices": 8,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "t": "4/5",
+      "lawChecks": {
+        "inducedDomains": 256,
+        "HTSpinNormalizerIdentities": 256,
+        "HTSpinPairIdentities": 1792,
+        "rootComponentNormalizations": 1024,
+        "rootPairSquaredIdentities": 1792,
+        "negativeActivities": 0
+      },
+      "profiles": [
+        {
+          "label": "uniform_positive",
+          "weights": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "support": 8,
+          "V": "1137245832/17894245",
+          "Psi": "572831137962969725384800961544/17905652811577302362890625",
+          "B": "20432827201202013963760593593886228610450728/80094447610760309108628199130908203125",
+          "diagonalS": "572831137962969725384800961544/17905652811577302362890625",
+          "B_over_S": "3503571193621744506817660081256212038829/439360847431276176111263342544659504125",
+          "fullGamma": [
+            "71603892245371215673100120193/17905652811577302362890625",
+            "71603892245371215673100120193/17905652811577302362890625",
+            "71603892245371215673100120193/17905652811577302362890625",
+            "71603892245371215673100120193/17905652811577302362890625",
+            "71603892245371215673100120193/17905652811577302362890625",
+            "71603892245371215673100120193/17905652811577302362890625",
+            "71603892245371215673100120193/17905652811577302362890625",
+            "71603892245371215673100120193/17905652811577302362890625"
+          ],
+          "allInducedDomains": 256,
+          "knownAtMostFourSourceBoundsChecked": 162,
+          "knownBoundViolations": 0,
+          "negativeInducedB": 0,
+          "minimumInducedB_over_S": {
+            "mask": 1,
+            "ratio": "1/1"
+          },
+          "negativeCertificates": []
+        },
+        {
+          "label": "increasing_positive",
+          "weights": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "support": 8,
+          "V": "23036607036/17894245",
+          "Psi": "1057969051347023067429696143907792/17905652811577302362890625",
+          "B": "169883142983943050551337101772635276497809979972/80094447610760309108628199130908203125",
+          "diagonalS": "146276301695319239365163662100244/436723239306763472265625",
+          "B_over_S": "19419655119335053789590432301398637002493139/3066629471436595122090380078711090113765875",
+          "fullGamma": [
+            "29325052509157653060692816451009/17905652811577302362890625",
+            "5867022424841634825336030946848/3581130562315460472578125",
+            "29346786849722195974240889241777/17905652811577302362890625",
+            "29360113694797895425975498046352/17905652811577302362890625",
+            "29374444870925567002107053171697/17905652811577302362890625",
+            "29390730702292721477961915740064/17905652811577302362890625",
+            "29408323551356947903496762765697/17905652811577302362890625",
+            "29427260729151012160779282302352/17905652811577302362890625"
+          ],
+          "allInducedDomains": 256,
+          "knownAtMostFourSourceBoundsChecked": 162,
+          "knownBoundViolations": 0,
+          "negativeInducedB": 0,
+          "minimumInducedB_over_S": {
+            "mask": 1,
+            "ratio": "1/1"
+          },
+          "negativeCertificates": []
+        },
+        {
+          "label": "four_source_control",
+          "weights": [
+            1,
+            2,
+            3,
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          "support": 4,
+          "V": "8682390/87289",
+          "Psi": "208976427095185396305646596/2130357264911041328125",
+          "B": "15307907596213996037031059660396759109882/15628184899660548118756721781640625",
+          "diagonalS": "15301411298187989789636802/51959933290513203125",
+          "B_over_S": "10499250751861451328553538861726172229/3156559071086232609232412418525626805",
+          "fullGamma": [
+            "104095458750271230480689649/10651786324555206640625",
+            "104261248144866525501534624/10651786324555206640625",
+            "104469285648296741929726689/10651786324555206640625",
+            "104714080872758118563823504/10651786324555206640625",
+            "4259550055993033663319497488/436723239306763472265625",
+            "4260983713775062956721329408/436723239306763472265625",
+            "4262533150397391699581061648/436723239306763472265625",
+            "4264279424532194065379693568/436723239306763472265625"
+          ],
+          "allInducedDomains": 256,
+          "knownAtMostFourSourceBoundsChecked": 240,
+          "knownBoundViolations": 0,
+          "negativeInducedB": 0,
+          "minimumInducedB_over_S": {
+            "mask": 1,
+            "ratio": "1/1"
+          },
+          "negativeCertificates": []
+        }
+      ]
+    }
+  ]
+}

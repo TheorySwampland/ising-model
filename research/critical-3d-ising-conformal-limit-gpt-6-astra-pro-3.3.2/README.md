@@ -2,7 +2,61 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: seed variance and the remaining current covariance
+## Latest research batch: exact averaged-remainder calibration
+
+Batch 45 records a finite original-law calculation whose purpose is to distinguish the signed averaged remainder from a pointwise variance-loss surrogate. The [BA proof and exact fixtures](work/averaged-vacuum-loss-calibration.md) and [complete independent review](work/review-averaged-vacuum-loss-calibration.md) retain two independent sourceless currents and resample the true induced complement after each removed component.
+
+### The quantity being computed
+
+For a finite induced domain H and a nonnegative restricted source f, put V_f(H)=sum f_a f_b G_H(a,b), and let C_z be the full positive-union component of z under the original double-vacuum law. The definitions are
+\[
+ \Gamma_z(H)=E_H^{00}
+       [V_f(H)-V_f(H\setminus C_z)]^2,\qquad
+ \Psi_f(H)=\sum_z f_z\Gamma_z(H),
+\]
+\[
+ B_f(H)=\sum_w f_w\{\Psi_f(H)
+             -E_H^{00}\Psi_f(H\setminus C_w)\}.
+\]
+The square is inside the first expectation. The inner Psi uses fresh currents in its actual complement, with f restricted there. These distinctions matter for the signed remainder in the existing collision-mass identity.
+
+Let Xi(H)=Z_0(H)^2, and c(U) be the connected double-current activity on U, including c({z})=1. Rooting at any z gives the exact recursion
+\[
+ \Xi(H)=\sum_{U\subseteq H:\,z\in U}c(U)\Xi(H\setminus U),
+ \qquad p_H(U)=\frac{c(U)\Xi(H\setminus U)}{\Xi(H)}.
+\]
+For z in U, p_H(U) is P(C_z=U). Summing p_H(U) over all U without a fixed root counts components, not a probability distribution. Contracting by their source masses gives
+\[
+ \Psi_f(H)=\sum_U f(U)p_H(U)
+             [V_f(H)-V_f(H\setminus U)]^2,
+\]
+\[
+ B_f(H)=f(H)\Psi_f(H)
+             -\sum_U f(U)p_H(U)\Psi_f(H\setminus U).
+\]
+All integer current magnitudes are integrated exactly through high-temperature polynomials. A separate spin expansion checks their normalizations and pair correlations. No Monte Carlo, current-count truncation or tolerance substitutes for these identities.
+
+### Fixed finite evidence and its precise extent
+
+The saved [BA driver](checks/averaged-vacuum-loss-calibration.js) evaluates K5 and the eight-vertex cube, with homogeneous tanh(J) equal to 1/5, 1/2 or 4/5. At each of the six graph/coupling choices it uses the all-ones source, f_i=i+1, and the already known four-source control (1,2,3,4,0,...). All twelve main averaged B values are positive. The [full output](checks/averaged-vacuum-loss-calibration.json) retains every induced-domain and normalization check.
+
+The six choices together include 2,592 induced-domain/profile evaluations, 864 high-temperature/spin normalizer comparisons, 5,616 pair comparisons, 3,312 root-component normalizations and 5,616 root G-squared comparisons. The 1,962 nonzero at-most-four-source controls agree with the previously proved TS/FS bounds. These are calibration counts, not independent evidence of a critical asymptotic estimate.
+
+### One later, explicitly separate coefficient
+
+Root proposed a single repeated-slot test on K5 at t=1/5; branch_energy_audit implemented it. The [BC driver](checks/remainder-sixth-coefficient.js) and [full output](checks/remainder-sixth-coefficient.json) evaluate exactly
+\[
+ \Delta_0^2\Delta_1\Delta_2\Delta_3\Delta_4 B(0)
+ =\frac{466939335920}{27348692907}
+ =2!\,[f_0^2f_1f_2f_3f_4]B(f).
+\]
+Because B is homogeneous of degree six, surviving exponents must be exactly (2,1,1,1,1). The sixty-four labelled binary choices merge into forty-eight distinct nonnegative source vectors, including the zero vector. The ordinary coefficient is consequently 233469667960/27348692907, which is positive.
+
+This exposition is a genuine new mathematical Section 7 added after the raw BA freeze. The actual reversible binding explicitly includes that suffix and preserves all earlier displays. The complete review independently reconstructs it as well as the exact output. Each unchanged driver was replayed once; the binding review did not rerun or enlarge either family.
+
+One positive coefficient proves no general coefficientwise theorem, and a hypothetical negative coefficient alone would not establish a negative value on the nonnegative source cone. General averaged-B positivity, arbitrary-domain Gamma monotonicity, the critical B-negative-part budget, the batch44 conditional-mean and covariance budgets, a positive Binder amplitude and the original conformal-limit target remain open. See the [source index](input/batch45-source-index.json) for complete authorship and reading scopes.
+
+## Previous research batch: seed variance and the remaining current covariance
 
 Batch 44 separates two unproved nonnegative contributions to the actual critical second moment. The [SMV proof](work/seed-mean-variance-and-cloud-covariance.md) and [complete review](work/review-seed-mean-variance-and-cloud-covariance.md) retain every original physical mark, repeated label, pair assignment and the collision normalizer D_R/(2V_R^2). They use the already published SX mean and global potential for each fixed nonzero nonnegative Schwartz self-source. No new scale subsequence is selected.
 

@@ -2,6 +2,22 @@
 
 Audit date: 2026-10-06. Repository snapshot: **f0b3f4bdf6165b10c6b543626709258e0f2dc13d**. Existing research units were read only. This report is an input audit, not a certification of every inherited proof or a solution of the original problem.
 
+## Forty-fifth-batch continuation
+
+The verified baseline is batch44 research **f84da68abc7e784f7b24aad4db26a18a21d08ab6**, then handoff **dd70b5ff722943fa9dcd1403bbd2a0a884439138**, tree **14dbc4935f8f2c6e11493f7e9112fa4744a3f7e0**, with 698 own files. All seventeen research files /1,034,940 bytes wholly matched at 07:09:31 UTC and both handoff files /94,423 bytes at 07:10:49 UTC. The initial batch45 main is this same handoff; final publication checks the fresh parent and full own leaf map again.
+
+BA was authored by branch_energy_audit on root's original-law recurrence/calibration direction, with that writer's older SB/PA authorship disclosed. Root later proposed the single repeated-slot coefficient test; branch_energy_audit implemented its separate driver/output, and root wrote the new Section 7 exposition. occupied_proof_review independently reconstructed the complete BA/BC mathematics and both saved drivers/outputs, disclosing its older TS/FS authorship. Those retained source controls are not presented as newly independent results.
+
+The actual BA raw **944eace1dca7f4d15274dbaafe7ef9b1dfd89269** has 11,981 bytes /193 LF. Canonical **ac64871f68be7175003e99e70d4bba62be89429d** has 16,344 bytes /227 LF. Actual binding **e5c7faa06a7a46290a1c7786e8842319f0ee33e7** makes five exact prose replacements and appends a NEW 3,551-byte /34-LF mathematical section. The first thirteen displays and BA1--BA10 are unchanged; the additional two displays are BC1--BC2. The suffix is embedded in the actual binding, with no separately stored suffix object asserted.
+
+The complete final review **06a26eab8b53fe4dd6cec7b395b190d57a4024ec** has 28,632 bytes /185 LF. It preserves its exact 22,082-byte /162-LF frozen raw prefix, which was not separately stored, and appends a full canonical binding with independent reconstruction of the new coefficient section. The reviewer actually saved and wholly read back the final at 06:42:31 UTC. Root read its entire actual 185 LF at 06:44:54 UTC as a substantive coauthor, not as another independent reviewer.
+
+Both BA/BC drivers and outputs were frozen and saved by specifically scoped authorization at 06:13:09 UTC. The complete reviewer freshly read all four and replayed each unchanged driver exactly once at 06:21:20 UTC, matching complete outputs. Root freshly read the whole raw main and both drivers and reconstructed all core identities; its output reading was limited to the main value/count summary and BC coefficient/term metadata. This scope is not silently upgraded by later byte-level committed readback.
+
+The review's fresh source scope includes SB89--179 and all FS106 LF; its older TS authorship is retained without claiming a fresh full TS main read. No fresh upstream primary-paper audit, new current cutoff, Monte Carlo, enlarged graph/coupling family or second driver replay is claimed. Complete source identities, author text, reversible map, mathematical suffix and review prefix are in the [source index](../input/batch45-source-index.json).
+
+The recurrence preserves all isolated vertices and source restrictions. The negative B term uses fresh induced-domain Psi, and Gamma keeps the square inside expectation. Positivity of the twelve fixed main values and one ordinary coefficient proves no general sign theorem or susceptibility-scale bound. Original delta_R=D_R/(2V_R^2), both batch44 mass budgets and the full non-Gaussian conformal-limit problem remain OPEN.
+
 ## Forty-fourth-batch continuation
 
 The verified baseline is batch43 research **4bfe526073b4ebd0e62311300de114f03e05a41a**, then handoff **776efecaab913a37712fe218a3aef00c39abf666**, tree **06bc73e0db2723f3088796b129d738b770e4badd**, with 685 own leaf files. The twelve research files /982,048 bytes wholly matched at 06:31:15 UTC; the two handoff files /87,183 bytes at 06:32:02 UTC. The initial batch44 main is that same handoff, with no new peer or own drift. The final parent and full own leaf map are freshly checked again at publication.
