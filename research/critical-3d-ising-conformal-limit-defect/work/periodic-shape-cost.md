@@ -379,4 +379,6 @@ The constants depend on the fixed ribbon cell and width. Equation (28) does not 
 
 ## Review
 
+The subsequent [growing-ribbon theorem](growing-ribbon-response.md) controls a width change without substituting a growing width into the fixed-width remainder above. It proves \(|\Delta_M^2F_{N,M}|\le C\min\{N/(M+1),N^2/(M+1)^2\}\), \(|\Delta_MF_{N,M}|=O(\sqrt N\log N)\) at bounded aspect ratio, and \(|\Delta\tau_M|=O(\log M/\sqrt M)\to0\). The absolute loop bound and \(O(\log^2M)\) tension upper bound remain unchanged.
+
 The research lead read the complete note and independently reconstructed the explicit kernel constant, gapped interval integral, exact \(Q_N\) error, pressure limit, direct endpoint argument, orbit normal form, endpoint correction, and the generic \(3M\)-plaquette curtain. A separate pressure investigator checked the approximate-additivity limit, the bounded-source remainder needed in (16), and the gapped integral. The review record is [oblique-interaction-response.md](../msg/oblique-interaction-response.md). The analytic input is the already independently audited general signed energy comparison.
