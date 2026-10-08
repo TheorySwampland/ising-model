@@ -232,4 +232,6 @@ These are information and Gibbs-measure statements for the prescribed lattice mo
 
 ## Review
 
+The subsequent [line-continuity theorem](line-response-continuity.md) gives a logarithmic Lipschitz modulus for this Fisher covariance operator, constructs the centered infinite exponential density for square-summable increments, and proves Gaussian likelihood limits for increments with vanishing sup norm and bounded square norm. These are full-configuration response statements; they do not identify a bulk Gaussian field or a projected slab overlap.
+
 The [independent review](../msg/line-coupling-equivalence-review.md) passed the full proof, including the two entropy constants, affinity disintegration, infinite square-summable passage, reverse absolute continuity, Fisher lower bound, and both total-variation equivalences. A separate conditional-measure audit reached the same conclusion. The final example was clarified to distinguish full-strength straight-background flips from flips of arbitrarily weak couplings. No numerical test or re-audit of the established energy comparison was needed.

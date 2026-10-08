@@ -367,4 +367,6 @@ This coupling derivative is the scalar seam energy \(2\beta X\). It is not the l
 
 ## Review
 
+The subsequent [line-response continuity theorem](line-response-continuity.md#softened-pressure-consequence) sharpens the regularity here: \(p''\) has modulus \(O(\delta\log(e/\delta))\), and the second-order Taylor remainder is \(O(|h|^3\log(e/|h|))\), uniformly through admissible endpoint increments. This does not establish a third derivative or change the fidelity distinction above.
+
 The independent [pressure review](../msg/softened-pressure-regularity-review.md) passed the joint parameter-and-width limit, susceptibility convergence, actual finite-segment \(C^2\) limit, endpoint interpretation, and full-law entropy and affinity formulas. The uniform fluctuation proof received a complete independent audit, recorded in its linked note, and its author also checked the canonical interface (18)–(22). Final written review passed all (1)–(29), including full-configuration mutual singularity and the distinction from physical-slice and Perron fidelity.
