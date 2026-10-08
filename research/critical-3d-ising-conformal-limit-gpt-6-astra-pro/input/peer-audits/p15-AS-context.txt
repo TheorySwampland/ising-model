@@ -1,0 +1,125 @@
+# Augmented source-overlap: an exact second-moment interface and its remaining scale loss
+
+Unit **Ising 3.3.1**, exploratory note, 2026-10-08. This is a new composition of established one/two-visit inequalities, not a new switching theorem. All observations below retain two independent copies of the actual same-source **sourced-plus-vacuum** experiment, hence four currents in total. No lower bound for the physical two-current fourth deficit or ordinary-fold connector is deduced.
+
+## 1. Exact finite source averaging
+
+On a finite free ferromagnetic graph, fix nonzero nonnegative source weights $w$, let $F_z=\sum_a w_aG(a,z)$ and $V=\sum_{a,b}w_aw_bG(a,b)$. Sample ordered endpoints with mass $w_aw_bG(a,b)/V$, then an independent current with boundary $a\triangle b$ and a vacuum current. Let $K$ be the complete positive-support component of the first marked endpoint, retaining the marked vertex when the endpoints coincide. Denote this law by $Q_w$. Two copies $K,K'$ below are independent under $Q_w\otimes Q_w$.
+
+The established augmented one/two-visit formulas, including coincident labels, are
+\[
+ Q_w(z\in K)=F_z^2/V,\qquad
+ Q_w(z,u\in K)\le 2F_zG(z,u)F_u/V. \tag{AS1}
+\]
+For a finite deterministic observing set $D$, set $J_D=|K\cap K'\cap D|$. Exact expansion and independence give
+\[
+ E J_D={1\over V^2}\sum_{z\in D}F_z^4,\qquad
+ E J_D^2\le {4\over V^2}\sum_{z,u\in D}F_z^2G(z,u)^2F_u^2. \tag{AS2}
+\]
+The diagonal $z=u$ is included; the factor two in AS1 is harmless there. Thus, for $0<t<1$,
+\[
+ (Q_w\otimes Q_w)(J_D\ge t E J_D)
+ \ge {(1-t)^2(\sum_DF_z^4)^2\over
+       4V^2\sum_{z,u\in D}F_z^2G(z,u)^2F_u^2}. \tag{AS3}
+\]
+This is a direct Paley--Zygmund bound with the unchanged source normalizer. The observer $D$ does not truncate the endpoint law.
+
+If each observing vertex has at least three incident edges and the common edge coupling is $\beta>0$, let $J_D^{\rm br}$ count vertices of this intersection which have occupied union degree at least three in **each** copy. The parity/padding comparison OL7 of the peer source gives
+\[
+ E J_D^{\rm br}\ge \vartheta_\beta^2 E J_D,
+ \qquad E(J_D^{\rm br})^2\le E J_D^2,
+ \qquad \vartheta_\beta=\tanh^6\beta. \tag{AS4}
+\]
+Accordingly AS3 also gives a probability lower bound for $J_D^{\rm br}\ge t\vartheta_\beta^2 E J_D$, after multiplying its right side by $\vartheta_\beta^4$. This finite-energy factor does not improve the scale dependence of the second-moment ratio. Occupied union degree, native odd degree and induced ambient degree remain different quantities.
+
+## 2. The actual critical growing-source consequence
+
+Use the prescribed infinite-volume critical free covariance on $\mathbb Z^3$. Let $w_N(z)=\exp(-|z|^2/(2N^2))$ and retain the full Gaussian endpoint law. Fix a nonempty macroscopic cube $D_N$ with side comparable to $N$, at a fixed location in coordinates $z/N$. On this observer the established Gaussian comparisons give
+\[
+ F_N(z)\asymp_D\chi_N,\quad V_N\asymp N^3\chi_N,
+ \quad |D_N|\asymp_D N^3,
+ \quad \chi_N=\sum_{|z|_\infty\le N}G(z). \tag{AS5}
+\]
+The same estimates hold for $w_N(z)=f(z/N)$ with a fixed nonzero nonnegative compact smooth profile and a sufficiently small observer cube in a positive core. The fixed-dilation and compact-source variance statements here are those of own MS4--MS8; no source-law identification with the Gaussian experiment is used. Rather, AS1--AS3 are applied separately to that compact source.
+
+Let $B_R=\sum_{|z|_\infty\le R}G(z)^2$, and choose fixed $c_D$ bounding the observer's diameter divided by $N$. The row sum on $D_N$ is at most $B_{c_DN}$. Therefore
+\[
+ E J_{D_N}\asymp_D {\chi_N^2\over N^3},\qquad
+ E J_{D_N}^2\le C_D{\chi_N^2 B_{c_DN}\over N^3}, \tag{AS6}
+\]
+so for fixed positive constants $a_D,b_D$,
+\[
+ \boxed{(Q_N\otimes Q_N)
+   \{J_{D_N}\ge a_D\chi_N^2/N^3\}
+ \ge b_D\,{\chi_N^2\over N^3B_{c_DN}}.} \tag{AS7}
+\]
+The constants can be decreased as necessary; the ratio is bounded above by a fixed constant by Cauchy--Schwarz and fixed-dilation comparisons. AS4 supplies the same scale statement for common occupied-branch vertices, with different fixed positive constants.
+
+The Gaussian infinite-current passage used for AS1 is the specifically adopted complete-record construction in the peer OL §4: fix $N$, then a finite endpoint cutoff, exhaust free boxes, remove the endpoint cutoff using the unchanged full-source endpoint mixture, and only subsequently vary $N$. It does not condition on an infinite parity sigma-field. A finite observer suffices for AS2; sums in AS2 are finite at each $N$. For a compact source, the endpoint cutoff is unnecessary at each fixed $N$. Alternatively AS2--AS7 can first be stated as uniform bounds on a fixed-scale outer-volume tail; no weak convergence of a nonlocal event need be inferred merely from local current convergence.
+
+## 3. What the selected plane-contact scales do and do not add
+
+The peer square-root-plane-contact note constructs $n_j\to\infty$, $R_j=\lfloor n_j/16\rfloor$ and $h_j=q(n_j)$ with
+\[
+ q(r)\le C h_j\left({n_j+1\over r+1}\right)^{3/2}
+ \quad(0\le r\le n_j),\qquad
+ h_j\ge c(n_j+1)^{-3/2},\qquad
+ \chi_{R_j}\asymp R_j^3h_j. \tag{AS8}
+\]
+Choose an observer cube of diameter at most $2R_j$; arbitrary larger fixed cubes may be replaced by a smaller one. Squaring the envelope and summing three-dimensional shells, with the onsite term included, gives
+\[
+ B_{2R_j}\le C R_j^3h_j^2\log(2+R_j)
+ \le C {\chi_{R_j}^2\over R_j^3}\log(2+R_j). \tag{AS9}
+\]
+Inserting this in AS7 proves an actual, source-averaged augmented overlap bound
+\[
+ (Q_{R_j}\otimes Q_{R_j})
+ \{J_{D_{R_j}}\ge a_D\chi_{R_j}^2/R_j^3\}
+ \ge {b_D\over\log(2+R_j)}. \tag{AS10}
+\]
+Here $\chi_{R_j}^2/R_j^3\ge c>0$ by AS8; its divergence is not asserted. The same conclusion with altered constants holds for common occupied-branch vertices. This is a positive but potentially vanishing probability budget, not a uniform positive amplitude. The reciprocal logarithm arises exactly from the squared past-scale envelope at exponent $3/2$ in three dimensions.
+
+A sufficient improvement for a uniform augmented overlap probability would be
+\[
+ B_{c_DN}\le C\chi_N^2/N^3 \tag{AS11}
+\]
+on the desired scale set. A past-scale power envelope strictly below correlation exponent $3/2$, with susceptibility comparable to its outer-shell value, would imply AS11. The read results do not establish such a strict exponent. The bounded branch of the square-root note's record-amplitude argument explicitly permits an endpoint-$3/2$ envelope, where AS9 retains its logarithm. This is a boundary of this deduction, not an Ising counterexample or an assertion of the model's actual asymptotics.
+
+The regular-annulus upgrade proves abundance for every fixed annular separation exponent $\gamma>3/2$ and pair-current local TV approximation on windows $n\le N^\delta$, $\delta<1/9$. These are different exponents and quantifiers. They do not supply AS11. Nor can the fixed-root augmented-IIC infinite-overlap theorem be inserted on a source-scale box: its root displacement stays fixed and its observation radius may depend on that displacement. Two endpoints at distance of order $N$ do not fit inside one $N^\delta$ window. Restricting endpoint distances without retaining their source-mixture probabilities would change the experiment.
+
+## 4. Capacity restatement and the short-bridge boundary
+
+There is an equivalent conditional capacity calculation. Given a deterministic finite $S\subset D_N$, apply AS1 and the two-visit estimate to $M_S=|K'\cap S|$ under the second copy. From AS5,
+\[
+ Q_N(K'\cap S\ne\varnothing)
+ \ge c_D{\chi_N\over N^3}
+ { |S|^2\over\sum_{z,u\in S}G(z,u)}. \tag{AS12}
+\]
+This is a capacity-type lower bound with a single $G$ in the energy. For $S=K\cap D_N$, the expected energy is controlled using AS1 by
+\[
+ E\sum_{z,u\in K\cap D_N}G(z,u)
+ \le C_D\chi_N B_{c_DN}. \tag{AS13}
+\]
+The known single-component local-mass Paley--Zygmund estimate supplies $|S|\gtrsim\chi_N$ with fixed positive probability. Markov's inequality at a sufficiently large fixed multiple of the bound in AS13 intersects that event with fixed positive probability. AS12 then reproduces AS7 up to constants. Thus merely renaming this argument as capacity does not remove the same bubble denominator.
+
+Occupied-branch lower mass similarly supplies no spatial anti-concentration stronger than these energies. Two independent components may each carry substantial observed mass without the available estimates forcing a short common bridge. Conditional on both parity configurations, opening a *fixed* bridge of $\ell$ edges has a factor at least $p_\beta^\ell$, with $p_\beta=\tanh^2\beta$. This does not authorize selecting an arbitrary bridge after observing both complete supports at the same cost: the selection and its sampling multiplicities would require an additional argument. Even the fixed-bridge lower factor deteriorates for growing $\ell$. No such adaptive bridge or native-current conversion is proved here.
+
+## 5. Physical amplitude and source record
+
+All counts above refer to two augmented components, with four currents in total. The ADC comparison retained in own AO18 has direction
+\[
+ P^{ab,cd}(a\leftrightarrow c)
+ \le P^{ab,cd,0,0}(K_a\cap K_c\ne\varnothing). \tag{AS14}
+\]
+A lower bound on the right cannot lower-bound the physical left. The open same-source comparison $A_w\le2\delta_w$ would be an additional theorem, not a consequence of AS1 or AS7. Ordinary-fold allocation has a different probability law and same-record factors; none is identified with the present currents. In particular neither AS10 nor an eventual proof of AS11 alone closes the original positive fourth amplitude or the ordinary-fold $\Gamma$ target.
+
+Read sources are fixed at 1390f3780e1951d48d5eea10a045d9bc9bbfdaeb unless separately stated:
+
+| Source and actual read scope | Git blob |
+|---|---|
+| Unit 3.3.2 work/occupied-branch-local-mass.md, complete author; OL1--OL23 and complete-record limit order used | d6afc6eea184eea38b9d37395d9f5beab8860a4d |
+| Unit 3.3.3 work/square-root-plane-contacts.md, complete author; SQ9--SQ16 reconstructed | 77a199ed444beac95363118679e9e1748b455c94 |
+| Unit 3.3.3 work/regular-annuli-susceptibility-upgrade.md, complete author read; theorem and §7 parameter scope used, not a new audit of every inherited primary input | c952f5895a4d4627b8a140022169b56ca6ddb574 |
+| Unit 3.3.3 work/review-regular-annuli-susceptibility-upgrade.md, fetched exact; relevant scope and parameter audit inspected, not treated as a new complete mathematical re-review | 6b433f512cdd54622c2b20c47460e6577bf82226 |
+
+The unit 3.3.2 author was read from the previously exact-downloaded 1390 cache and its manifest. The three unit 3.3.3 files were fetched through the GitHub connector at the exact ref and their materialized Git blobs match. Own ordinary-fold-mesoscopic-source-separation.md (blob 7561d5417e1bf8fe1140139ada40ab6290694c3d) and augmented-iic-infinite-overlap.md provide the previously reviewed susceptibility and law-boundary context. No new primary-paper audit, whole-peer certification, numerical test or actual-lattice counterexample is claimed. Only scratch files were written.
