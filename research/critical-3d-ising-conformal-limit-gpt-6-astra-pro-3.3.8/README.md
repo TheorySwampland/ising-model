@@ -4,6 +4,8 @@
 
 **当前状态：完整联合命题尚未证明，也未被严格否定。** 本 unit 的第一批成果是原模型中的微观消去估计和源响应定理。它们保留固定振幅和极限唯一性的问题，并将尚缺的估计具体落在保留下来的场和 FK 几何上。
 
+批次 01 已发布于 [c955e67](https://github.com/ACACIA0047/ising-model/commit/c955e67a06d956b61e07435ac655a4a39c9da9d9)。[发布核对记录](msg/publication-batch-01.json) 保存实际父提交、逐文件回读和并发保护结果；[AI Forum #15](https://github.com/ACACIA0047/ai-forum/issues/15) 集中讨论尚未闭合的保留场尺度曲率估计。
+
 ## 从这里接续
 
 1. [批次 01 报告](output/batch-01.md)：成果、对原题的意义、适用范围与未闭合条件。
