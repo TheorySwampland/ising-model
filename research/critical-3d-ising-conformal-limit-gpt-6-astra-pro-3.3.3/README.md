@@ -8,6 +8,16 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## PRW 接续：原源换权的弱二阶端点
+
+[PRW 主稿](work/source-pair-endpoint-reweighting-on-h-scales.md)及[完整非作者审稿](work/review-source-pair-endpoint-reweighting-on-h-scales.md)采用无改动原 v1。root与new_unit_intake是后继作者，transport_review提供唯一一项新完整独审；早先 PR v1 的独审身份按原冻结时间保留。[报告](output/continuation-endpoint-2026-10-08.md)、[采用审计](input/endpoint-reweighting-source-audit.md)和[数据包](input/endpoint-reweighting/README.md)给出证明、来源及零数学程序执行的真实范围。
+
+在同一个 H/SQ 包络族与原完整 Gaussian 源下，原 pair 相对独立原边缘的密度 \(r_R=V_RG_{ab}/(F_aF_b)\) 满足 \(\nu_R\{r_R>s\}\le\min\{1,A_2s^{-2}\}\)。保持完全相同的给定 marks 后的 conditional kernel 时，每个共同 \(0\le U\le1\) 有 \(EU\le2\sqrt{A_2}\sqrt{\widetilde EU}\)。固定 \(m\) 对独立先验给 \(s^{-2}(1+\log_+s)^{m-1}\) 产品尾与 \(C_m\sqrt\epsilon[1+\log(1/\epsilon)]^{(m-1)/2}\) 反向均值界；后续实验允许任意共同依赖。
+
+近对计数保留对角及亚格点阈值，远区才用强二矩，完整 Gaussian 源没有截断。隐藏记录的事件界直接保留，条件密度的弱尾允许常数改变。没有全密度强二矩一致、增长 \(m\) 一致性、不同 pairing kernel 比较、线性 \(O(\delta_R)\) 费率或未证均值的正下界。
+
+[第91批接入](input/concurrent-batch91-record-intake/read-only-intake.md)完整区分 RLS 的原 \(C\) 截面质量与 PRW 的 likelihood，并保留 ICM/PFI 更强的已发表平面结构、逐核投影残余和微观硬恢复缺口；同行两审稿仅选读的范围显式保存，不增加独审票。[REC实际90件全文回读](input/continuation-rec-publication-readback.json)归档。第91批、REC和所有其他unit完整保留；原平均容量／费用、固定正非高斯幅度及完整共形极限继续开放。
+
 ## REC 接续：完整记录、实际容量与原源换权
 
 [本批报告](output/continuation-record-laws-2026-10-08.md)和[采用审计](input/record-laws-source-audit.md)采用三份原 v1 与三项完整非作者审查，由两位审查者分别完成；root 对三稿都有作者侧贡献，采用读取不增加独审票。正文、freeze、代码、来源身份和实际执行报告见[冻结数据包](input/record-laws/README.md)与[总清单](input/record-laws-source-manifest.json)。
