@@ -225,6 +225,8 @@ Combining this with (3), (18), and \(L_R\le C\log R\) gives the improved odd-occ
 \]
 The parameter \(\kappa_R\) and all four probes are unchanged. Since \(L_R/R\to0\), the enlarged shell remains in a fixed compact physical region separated from the source supports. No growth rate for \(1/\kappa_R\) is inferred.
 
+The later [weighted occupation transfer](mixed-profile-odd-occupation.md) removes this multiplicative logarithmic loss for a chosen deterministic target family. With the same four profiles and thermal staircase, it proves total-odd occupation \(>\log R/(726\tau_R)\) in a logarithmically enlarged shell with probability \(1-O(R^{-2})\), where \(\tau_R/\kappa_R\) tends to a positive constant. This uses a credited finite exploration exponential bound and an additive joining cost; it does not replace the simultaneous all-window geometric event in (18) or control long odd chains.
+
 ## Exact unit-flow calculation
 
 Give each nearest-neighbor lattice edge unit conductance. Choose an orthant sign vector uniformly from \(\{\pm1\}^3\). Within that orthant, run a monotone walk from the origin: at absolute coordinate counts \((a,b,c)\), with \(n=a+b+c\), increment coordinate \(i\) with probability \((n_i+1)/(n+3)\). Its distribution on the nonnegative compositions of \(n\) is uniform:
