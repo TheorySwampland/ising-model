@@ -8,6 +8,37 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 最新目标推进：自然平面三阶响应与 W3
+
+第85批采用 [NPC 自然平面三阶响应](work/natural-plane-cubic-response-and-w3.md)及其[完整独立非作者审稿](work/review-natural-plane-cubic-response-and-w3.md)。root 是主稿唯一新作者，review_native_initial_cost 在冻结后完成独审。原稿、审稿和全部来源元数据原串保留；本次新增一次独审，旧结果和同行接入不重复计票。
+
+### 同一原律上的定量三阶预算
+
+保持原 SQ、原完整 Gaussian 源 \(w_R\)、原源方差 \(V_R\)、原自然平面速率 \(q=\zeta_R/\lambda_{\zeta,R}\)，以及原有序源对加真空的完整正分量律 \(\mathcal Q_R\)。对任意确定数组 \(0\le r_i\le L<\infty\)，三阶响应满足
+\[
+ J_3(r)=\frac1{6V_R}\sum_{i,j,k}q_iq_jq_k r_ir_jr_k
+ [-\kappa_4(X_w,\sigma_i,\sigma_j,\sigma_k)]^2
+ \le C_\zeta L^3\delta_R^{2/65}.
+\]
+一个 bulk 槽与三个 plane 槽先给 \(1/13\) 次幂预算；三对核最小值的 weak \(L^{8/3}\) 尾再支付平方响应。所有重复物理标签保留。原 PH／VPR 的四槽 \(1/17\) 与 DE 三阶恒等式分别归属。
+
+原实际输出的线性残差减 current 生存 Laplace 量，在固定小自然强度上一致不超过 \(C_{\zeta,L}t^2\delta_R^{1/68}\)。证明直接控制 signed resolvent 与真实删域平方损失，不由阻尼 likelihood 比较推断任意数组的观测降级。
+
+### 正恒等式补足三阶端点
+
+只在假设同 SQ 的原 \(\delta_R\to0\) 分支上，有
+\[
+ \sup_{0\le r\le L}W_3(\mathcal L_{\mathcal Q_R}(M_r),\mathcal L(\Lambda_r E_0))
+ \to0,\qquad
+ \sup_{0\le r\le L}E(M_r\Gamma_r)\to0,\qquad
+ \sup_{0\le r\le L}E\tau_r\to0 .
+\]
+\(\Lambda_r\) 服从对应原源谱，范围 \([0,L]\)，允许零原子；\(E_0\) 是与该谱变量独立的单位指数变量，不宣称不同数组间的共同耦合。小区间 Laplace 弱极限与精确正三阶恒等式共同给矩相合，随后得到三阶一致可积；一致三阶上界本身不足以完成这一步。这里没有 \(E\Gamma^2\) 假设或 \(W_3\) 速率。
+
+[来源审计](input/natural-plane-cubic-source-audit.md)区分 21 个不可变来源路径与实际阅读范围，保存三个冻结公式简写的精确映射。同行 [FNP／WIC](input/forest-native-and-wick-intake.md)及 [MF 平均场](input/peer335-mean-field-native-mass-intake.md)后冻结接入说明：非退化 native 质量、正确 \(W_3\) 参考与大量可恢复 spins 仍可能对应消失宏观信息。MF17 与本批端点方法的重合明确归属，不能回溯当作冻结前输入，也不能将完整图反例换成固定临界三维模型。
+
+下一步仍需原模型的多重附着、容量转移或实际 late-clock 幅度控制。亏损分支的存在／排除、正 native 下界和完整非高斯共形联合目标未解决。[第84批实际回执](input/publication-batch84.json)。
+
 ## 最新目标推进：自然平面原 native 过程与消失时钟定位
 
 第84批采用两项有独立非作者审稿的后继结果：[MNP 自然平面原 native 过程](work/mixed-native-natural-plane-process.md)及其[独审](work/review-mixed-native-natural-plane-process.md)，以及 [XC 原始消失时钟定位](work/localized-source-extinction-clock.md)及其[独审](work/review-localized-source-extinction-clock.md)。MNP 的作者为 current_six_degree_continuation 与 root，独审为 retained_profile_continuation；XC 的作者为 retained_profile_continuation 与 root，独审为 current_six_degree_continuation。两次审稿均在各自主稿明确冻结后开始；作者侧核对与既有祖先审稿不另计票。
