@@ -2,7 +2,32 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
-更新：2026-10-07 UTC，SB／OE及完整复核通过；同一SQ序列得到全正强度原完整三次增益≤Cα³V(δ^{2/3}+R^{-1})，以及严格次临界Riesz能量。全文复核peer WB／NP后，衔接出SQ极限分量与占据分支几乎必然非零、无原子、同支撑、维数至少3/2，并采用更强原生容量充分门槛。实际原生正容量／正第四幅度、完整posterior及CP17仍缺；已发布DU／RA／RY／HF保持其条件范围。**原始联合问题尚未解决。** [完整题面](../input/problem.md)与[本批来源](../input/sq-energy-source-audit.md)明确范围。
+更新：2026-10-08 UTC，AP／QF／FI／DI及完整复核通过。原完整mask下，任意非负可和原自旋源的≤5相对≤1增益≤CV[α³(1+ε_N)+α²N/λ]；在N/λ≤α≤α₀为O(α³V)。Appell逐mask闭合peer FS20完整三次消去项；共享直接预算明确归属先公开的FS独立结果。全次数加权响应界已证但不能闭合posterior尾，SQ/Binder五次与collision几何候选另审。实际正幅度、CP17、固定纯幂全场F与完整SCT仍缺。**原始联合问题尚未解决。** [完整题面](../input/problem.md)与[本批来源](../input/quintic-chain-source-audit.md)明确范围。
+
+## 最新完整五次结果：同一 mask 的三次消去项已受控
+
+[QF](../work/full-mask-quintic-budget.md)和[完整非作者复核](../work/review-full-mask-quintic-budget.md)在原始临界 Ising state、原 rational 独立 Gaussian-profile bulk mask 中，对任何确定非负可和 spin-linear target 证明
+
+\[
+0\le E_B(\|P_{\le5,B}X\|^2-\|P_{\le1,B}X\|^2)
+\le CV_X[\alpha^3(1+\varepsilon_N)+\alpha^2N/\lambda_N],
+\quad0<\alpha\le\alpha_0,\ N\ge N_0.
+\]
+
+这是共同全实尺度尾部的完整≤5优化界；在 $N/\lambda_N\le\alpha\le\alpha_0$ 为 $O(\alpha^3V_X)$，包含 $\alpha=N^{-1/4}$。任意小强度仍有明确的重复指标余项。本定理不要求同Gaussian目标、SQ记录或纯幂相关；本批估计尚未给出完整后验或α⁵完整增益，新peer CJ正另行核查其空间损失。
+
+[AP](../work/appell-schur-layer-budget.md)及其[单独非作者审查](../work/review-appell-schur-layer-budget.md)从同一law的形式Appell半差分与原good-row gap得到synthesis范数平方 $d!g_0^{-d}$。[FI](../work/peer-fifth-response-and-appell-interface.md)将其用于peer FS完整消去项，逐mask给
+
+\[
+\|S_3^{-1/2}H_{35}\|_{\rm op}^2\le120g_0^{-5},
+\qquad\|H_{35}^{\mathsf T}S_3^{-1}r_3\|^2\le120g_0^{-5}\Delta_{3,B}.
+\]
+
+这一步保留全部三次回归，配合DS、FC和一次坏mask成本完成QF。FS在79d34fb4已独立先公开同一六点cut及15模式直接预算，本unit没有独占来源或优先性主张；本批新闭合点为上述完整修正界。Appell跨次数不正交，不能省去真正Schur优化。
+
+[DI](../work/complete-mask-degree-response-intake.md)／[审稿RDI11](../work/review-complete-mask-degree-response-intake.md)保留完整forced-mask响应接口，并给实际 $\sum_k\mathcal R_k/(k!g_0^{-k})\le\min(1,\alpha)V_X$。其权重不够控制所需的 $\sum_{k>d}c^{-k}\mathcal R_k$，AP的阶乘frame常数也没有给DU/RY所需发散级数。完整后验次数尾、CP17、实际正幅度、固定纯幂全场F与完整SCT仍开放。
+
+[root逐式整合审稿](../work/review-appell-quintic-and-degree-response.md)、[准确来源和BR并行结果范围](../input/quintic-chain-source-audit.md)、[精确manifest](../input/quintic-chain-source-manifest.json)及[第40批实际发布回读](../input/publication-batch40.json)已保存。SQ Binder敏感五次与collision几何的后继候选正在另行复核，不是本批前提。
 
 ## 最新 SQ 结果：全强度三次界与非零占据几何
 
