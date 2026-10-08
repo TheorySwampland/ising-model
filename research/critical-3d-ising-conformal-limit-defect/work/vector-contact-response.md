@@ -2,7 +2,7 @@
 
 ## Result and role
 
-The [spatial-folding theorem](replica-localization.md) makes the original straight-twist vector covariance summable. This supplies an exact local quadratic subtraction and a uniform bound on the remaining macroscopic source response. It also identifies the leading covariance at a weaker, contact normalization. Neither statement constructs a continuum displacement field or proves a central limit theorem.
+The [spatial-folding theorem](replica-localization.md) makes the original straight-twist vector covariance summable. This supplies an exact local quadratic subtraction and a uniform bound on the remaining macroscopic source response. It also identifies the leading covariance at a weaker, contact normalization. Neither statement by itself constructs a continuum displacement field or proves a central limit theorem. The later [joint vector contact theorem](vector-joint-contact.md) supplies the independent two-component Gaussian law, its full source functional, and actual Schwartz-source shifts; the displacement obstruction below remains unchanged.
 
 Fix one component of the lattice vector in [vector-response.md](vector-response.md). Its mean is zero and its stationary covariance satisfies
 

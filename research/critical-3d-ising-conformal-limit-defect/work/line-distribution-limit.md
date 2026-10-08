@@ -1,6 +1,6 @@
 # Scalar contact field as a tempered distribution
 
-Research date: 2026-10-08. This note upgrades the already proved [one-component Schwartz CLT](line-average-limit.md) to convergence in a distribution-space topology, using the [folded moment bound](line-moment-bound.md). It also proves joint tightness and joint moment bounds for the two vector components. It does not identify their joint limiting law. No infinite-slice Markov assumption or conditional Kipnis–Varadhan argument is used.
+Research date: 2026-10-08. This note upgrades the already proved [one-component Schwartz CLT](line-average-limit.md) to convergence in a distribution-space topology, using the [folded moment bound](line-moment-bound.md). It also proves joint tightness and joint moment bounds for the two vector components. The scalar argument here did not identify their joint limiting law; the subsequent [joint contact theorem](vector-joint-contact.md) now proves the independent Gaussian pair through the finite energy-bundle theorem. Neither argument uses an infinite-slice Markov assumption or a conditional Kipnis–Varadhan theorem.
 
 ## Statement
 
@@ -31,7 +31,7 @@ Then the full family converges in law, without extracting a subsequence, to real
 
 The proof gives convergence in a specific separable Hilbert space continuously embedded in \(\mathcal S'\), specified below. For every finite family of real Schwartz functions, all mixed moments converge to the Gaussian Wick moments already identified in the scalar moment note.
 
-The pair \((\mathsf Z_a^{\,x},\mathsf Z_a^{\,y})\) is tight in the corresponding product Hilbert space and has uniform moments of every finite order. Every subsequential pair limit has the above scalar white-noise marginals and zero cross covariance. Independence and joint Gaussianity of the two components remain unproved here.
+The pair \((\mathsf Z_a^{\,x},\mathsf Z_a^{\,y})\) is tight in the corresponding product Hilbert space and has uniform moments of every finite order. Every subsequential pair limit has the above scalar white-noise marginals and zero cross covariance. These facts alone do not imply independence or joint Gaussianity; the later [joint contact theorem](vector-joint-contact.md) supplies that additional identification.
 
 ## Hilbert scale
 
@@ -154,6 +154,8 @@ and (8) evaluates this sum. For the two-component Hilbert norm, one more applica
 Consequently all finite products of Schwartz evaluations, even products mixing the two components, are uniformly integrable by Hölder. Once a joint law limit is identified, this bound would pass all its mixed moments automatically. For the scalar law (2), the identification is already available, so all mixed Schwartz moments converge to the white-noise Wick formula. The same argument also gives convergence of finite moments of the scalar \(\mathcal H_{-3}\) norm.
 
 ## Joint-law boundary
+
+This section records the limitation of the scalar proof above. The [finite-bundle argument](vector-joint-contact.md) has now closed the joint-law question by proving the Gaussian limit for every mixed linear combination; the Markov premise discussed below remains a separate unresolved question.
 
 The exact transverse symmetry gives
 

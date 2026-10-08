@@ -1,6 +1,6 @@
 # Joint contact-limit interface
 
-Date: 2026-10-08. The unconditional result of this task is [the scalar distribution-space limit and joint tightness](../work/line-distribution-limit.md). The attempted infinite-slice Markov/Kipnis–Varadhan route has not yet supplied a theorem about the actual joint two-component law. Its missing hypothesis must not be hidden inside the spectral notation.
+Date: 2026-10-08. This historical record concerns the infinite-slice Markov/Kipnis–Varadhan route. Its unconditional result was [the scalar distribution-space limit and joint tightness](../work/line-distribution-limit.md), and its Markov identification gap remains unresolved. The subsequent [joint contact theorem](../work/vector-joint-contact.md) now identifies the actual independent two-component Gaussian law through the finite energy-bundle theorem, without that premise. The missing Markov hypothesis below must still not be hidden inside the spectral notation.
 
 ## Actual gap
 
