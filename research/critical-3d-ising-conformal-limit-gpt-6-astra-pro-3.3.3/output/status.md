@@ -2,6 +2,14 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
+## 第93批：增长观测与原 allocation 信息
+
+[本批报告](continuation-total-dose-and-quotient-2026-10-08.md)与[采用审计](../input/total-dose-and-quotient-source-audit.md)记录 NDT、PAI、QPI、MPC 四项新结果和同一非作者审查者对四稿的各自完整审查，均零必修。NDT 的真实增长实验保留原Gaussian源、同SQ缺陷趋零条件、全部复制位置与全变差预算，总强度实际增长。PAI 支付物理记录到原allocation的条件源插入，QPI支付固定次数的真实奇／偶投影信息界；连续商记录仅限明确的局部后验多项式空间，不给完整后验上界。
+
+MPC 支付固定有限、宏观有界且分离的多个微观平面完整线性最优值，不支付完整非线性条件记录。同行[真实平面形式、共同占据law和质量刚性](../input/peer332-plane-form-occupation-rigidity-intake/plane-form-occupation-and-mass-rigidity-intake.md)已在各自实际核范围建立：相容性不再是全局未付输入，原电流识别仍有缺陷趋零条件，单质量Coulomb/Yukawa候选仍未排除。固定正Binder/native、正时间偶源后验预算、固定纯幂全实mesh唯一非高斯场及完整OS/Möbius目标仍开放。
+
+[第92批实际回执](../input/publication-batch92.json)已按真实提交与22件完整正文核验；[本批精确清单](../input/total-dose-and-quotient-manifest.json)保存原稿、角色及采用逆变换。后续实际发布状态另记真实回执，不回写原冻结历史或并行作者正文。
+
 ## 第92批：有限平面族与真实边界信息
 
 [本批报告](continuation-plane-families-2026-10-08.md)与[采用审计](../input/plane-families-source-audit.md)保存FUV、RFG、UPF、FPG四主稿及四项完整非作者审查。FUV在同SQ缺陷消失分支控制固定有限平面的真实联合输出和占据law；UPF/FPG对实际协方差族给连续平面线性残差的共同双边界，有限族允许重合。RFG保留完整Gaussian源，构造一个明确Riesz平面占据law及扩充边界比可见trace多出的严格信息量；它是连续比较，无实际Ising实现主张。

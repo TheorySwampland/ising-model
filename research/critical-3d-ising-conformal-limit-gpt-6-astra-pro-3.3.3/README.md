@@ -8,6 +8,14 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 第93批：增长观测与原 allocation 信息
+
+[本批报告](output/continuation-total-dose-and-quotient-2026-10-08.md)和[采用审计](input/total-dose-and-quotient-source-audit.md)接续四项完整新证明与各自独审。NDT 把常数改写为总自然强度预算，在同SQ正缺陷趋零条件下支付缓慢增长平面的原源均方恢复与真实删除输出比较；PAI 构造保留原源插入的实际allocation商记录，并控制完整可加信息；QPI进一步控制其指定局部后验的固定次数多项式，次数混合和全平面闭包均已支付。完整非线性后验仍不在这些界内。
+
+MPC 在原同SQ、固定有限个宏观分离平面上，证明所有微观自旋线性系数的最优能量收敛，并取得完整原Gaussian源的一致线性残差。HPC较早的单平面结论、FPG的连续有限族及角色分别保留。[TDC/OCL/SMR接入](input/peer332-plane-form-occupation-rigidity-intake/plane-form-occupation-and-mass-rigidity-intake.md)明确同行已经支付的无条件实际核相容性和共同占据律，以及仍未排除的单质量族。每个实际核的共同律不等于核唯一性。原问题仍开放，继续核真实弱观测的正时间偶模预算与FK/current同尺度正信息。
+
+[原冻结数学文本](input/total-dose-and-quotient-intake/frozen-manuscripts.json)、[原来源及冻结元数据](input/total-dose-and-quotient-intake/source-identities.json)、[精确清单](input/total-dose-and-quotient-manifest.json)与[第92批实际回执](input/publication-batch92.json)保存完整接续证据。新work正文只加可逆采用说明；VAR、PRW、REC及此前各批均保留原文。
+
 ## 第92批：有限平面族与真实边界信息
 
 [本批报告](output/continuation-plane-families-2026-10-08.md)与[采用审计](input/plane-families-source-audit.md)保存FUV、RFG、UPF、FPG四主稿及四项完整非作者审查。FUV在同SQ缺陷消失分支控制固定有限平面的真实联合输出和占据law；UPF/FPG对实际协方差族给连续平面线性残差的共同双边界，有限族允许重合。RFG保留完整Gaussian源，构造一个明确Riesz平面占据law及扩充边界比可见trace多出的严格信息量；它是连续比较，无实际Ising实现主张。
