@@ -1,0 +1,84 @@
+{
+  "unit": "Ising 3.3.4",
+  "batch": 18,
+  "baseline": "3adb982ecb10570ee97f56512b92574e885ef91e",
+  "author": "Lacia / GPT-6 Astra Pro",
+  "nonauthor_review_performed": false,
+  "source": [
+    {
+      "path": "AGENTS.md",
+      "blob": "a25aef365903faa0f4faed1f8b6255385620b25d",
+      "scope": "complete"
+    },
+    {
+      "path": "ENTRY.md",
+      "blob": "456b834cf258c054f8774e2acd6c3b3dd416d001",
+      "scope": "complete"
+    },
+    {
+      "path": "input/problem.md",
+      "blob": "05f5558eacac9fbf8c89bb1f9a1a89151d61dd6c",
+      "scope": "complete"
+    },
+    {
+      "path": "work/even-source-flow-corners-batch16.md",
+      "blob": "1568d70553e045b15f1fdcd54c519542d0d99d2d",
+      "scope": "lines 1-165 only; FC1-FC16"
+    },
+    {
+      "path": "work/even-source-low-rank-reduction-batch17.md",
+      "blob": "bceee19c04ec80931be3ba27ba1e095cf7cb46d1",
+      "scope": "proof through LK18; initial long fetch plus ranges 150-199 and 190-380; separate review not fetched"
+    },
+    {
+      "path": "work/review-batch-17.md",
+      "scope": "targeted long fetch, truncated; unseen tail not adopted"
+    },
+    {
+      "url": "https://arxiv.org/abs/1912.07973",
+      "scope": "search result and Annals abstract page, not full paper; contextual only"
+    }
+  ],
+  "execution": {
+    "cpp": "two exact methods on every case, with negative preflight",
+    "python": "full unbounded-integer recomputation, coverage and uniqueness check",
+    "physical": "32 rational tangent arrays, all 7776 five-occurrence tuples for each"
+  },
+  "frozen_file": {
+    "check/check_even_source_physical_batch18.py": {
+      "bytes": 1999,
+      "sha256": "ffeb77f23cfe06de115560f351e7f2bcd0eea2879cc25d1c75163643d30f4460",
+      "git_blob": "63d74db37b9ec1af60eccc1e1b2bb430002edccd"
+    },
+    "check/even_source_physical_batch18_result.json": {
+      "bytes": 274,
+      "sha256": "1e771ece71a171b5823d60e138a181feab606ff9747581c74e830059eb1345a5",
+      "git_blob": "54e0e8d33d47dd1f73ca16198324cb4d1ff266e6"
+    },
+    "check/even_source_six_core_batch18.cpp": {
+      "bytes": 3072,
+      "sha256": "a1411a729f2e9ca49ea146a1e90b6caa8756f4d97d363576613d4965702ca33f",
+      "git_blob": "99deedd2a5fdd69f4302d4409e9b2dad23227ecd"
+    },
+    "check/even_source_six_core_batch18_result.json": {
+      "bytes": 1489,
+      "sha256": "ef0fea17cc59d2dfec855e6749533c3aa0fd78cc78a401be34e627ee5804235c",
+      "git_blob": "04debef1d2363e22b86aa85309e5f6997fc9f668"
+    },
+    "check/verify_even_source_six_core_batch18.py": {
+      "bytes": 3760,
+      "sha256": "1483052990e45f782a3cff96d18b749692077c63bf855bec926fa304d8fa7416",
+      "git_blob": "dbc502e24b23f3076a1b83c4d7c7d2d18fc000d4"
+    },
+    "output/batch-18.md": {
+      "bytes": 2370,
+      "sha256": "07877b762b160a5a0913faf449faf219f484b42e6067f54cdb7d32f8cc94dcb1",
+      "git_blob": "de78e7f8f70ba5e765b1edc5d10afd3119157f9b"
+    },
+    "work/even-source-six-core-batch18.md": {
+      "bytes": 16592,
+      "sha256": "7da1e764d339e51f0cc9cab3ff6738c8e8de97fb1d035dfb68134869a0a3b73c",
+      "git_blob": "7a425908f5f398ee7a691d8102ae9400ac422122"
+    }
+  }
+}
