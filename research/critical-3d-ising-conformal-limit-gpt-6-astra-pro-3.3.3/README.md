@@ -8,6 +8,66 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 最新目标推进：自然平面删除 resolvent 与原始输出
+
+第83批接入 [VPR1–VPR37](work/natural-plane-deletion-resolvent-and-actual-output.md)及[完整独立非作者审稿](work/review-natural-plane-deletion-resolvent-and-actual-output.md)。本批沿用 Ising 3.3.4 的 NP 自然平面预算、Ising 3.3.2 的 DS 删除半群、本 unit 的 ID／FP、Ising 3.3.5 的 NW／质量谱机制和 defect unit 的 CLK 四阶比较。新增证明由 current_six_degree_continuation 与 root 共同完成；root 的全稿复核属于作者侧重构，独立审稿另计。各 unit 的地位和既有署名不变。
+
+### 实际 law 与新增小强度估计
+
+固定原临界模型、同一既有 SQ 整数尺度、Gaussian 源 \(w_R\)、原 \(V_R,\lambda_R\)。在固定平面 \(P\) 上取非负非零光滑紧支撑 profile 或指定 Gaussian profile，保持
+\[
+ q_i^{\mathrm{pl}}=\zeta_R(i)/\lambda_{\zeta,R}\quad(i\in P),\qquad
+ q_i^{\mathrm{pl}}=0\quad(i\notin P).
+\]
+删除后不重新标定速率。原 \(\mathcal Q_R\) 始终是有序 \(w_R\) 物理源对加独立真空 current 的完整正支撑分量律。另一个双真空删除半群仅通过既有标记恒等式与它联系；二者的抽样定义保持分明。
+
+设 \(M_R(C)=\sum_{i\in C}q_i^{\mathrm{pl}}\)，\(L_R(t)=E_{\mathcal Q_R}e^{-tM_R}\)，\(H_R(t)\) 为原完整 Gaussian 输出中归一化目标的最优线性残差，\(A_R(t)\) 为真实条件残差。令 \(P_{R,C,t}\) 在真正的 \(G\setminus C\) 上采样 Ising、被删除的观测坐标保留纯 Gaussian 噪声，\(P_{R,0,t}\) 为原完整输出。VPR 证明
+\[
+\begin{aligned}
+0\le H_R(t)-L_R(t)
+ &=\underbrace{H_R(t)-A_R(t)}_{\Delta_R(t)\ge0}\\
+ &\quad+
+ E_{\mathcal Q_R}\!\left[
+ e^{-tM_R(C)}
+ \chi^2(P_{R,C,t}\Vert P_{R,0,t})
+ \right]
+ \le C_\zeta t^2\delta_R^{1/68}
+ \qquad(0\le t\le t_\zeta).
+\end{aligned}
+\]
+这里分母是同一原输出律；阻尼与 original-current 权重都在期望内。正文没有把带有符号场的 posterior 重置成零场模型。
+
+证明的新接口是**未除局部方差的真正删除域预算**。取 \(a_R=w_R+B R\zeta_R1_P\)，四个正源槽分别作层平均并用有限 CLK 四阶比较，得到 \(D_{a,H}\le C V_R^2\delta_R^{1/17}\)。再将 NP 的 plane kernel 截断与 NW 两访问恒等式用于同一原尺度，得到
+\[
+ V_{a,H}\,E_{\mathcal Q_{a,H}}\Gamma_{\mathrm{pl},H}
+       \le C V_R\delta_R^{1/68}
+\]
+对所有真正的诱导删除域成立。\(V_{a,H}=0\) 时使用零测度；没有要求随机余域的方差有统一正下界。精确平方损失恒等式把此预算接到有符号 resolvent 源，二次最小化与 Duhamel 公式保留正确的负余项，从而得到上述小强度结果。
+
+### 同 SQ 亏损趋零分支上的固定紧区间结论
+
+仅在假设 \(\delta_R\to0\) 的同一 SQ 分支上，对于每个固定 \(T<\infty\)，
+\[
+ \sup_{0\le t\le T}(H_R(t)-L_R(t))\longrightarrow0.
+\]
+固定 \(R\) 的 growing multiplier 表示允许 \(D_R=O(R)\)，但自然谱算子 \(B_R\) 仍有范数一。其谱测度允许零原子；用一条标量 Laplace 射线的唯一性将小区间恒等式延伸到每个固定紧区间，无需先假定谱测度收敛。
+
+在相同量词下，真正的 joint-output law
+\(\mathcal Q_R(dC)P_{R,C,t}(dY)\) 与
+\(\mathcal Q_R(dC)P_{R,0,t}(dY)\)
+的总变差趋零。证明先用 \(M_R\le K\) 去掉阻尼，再用精确二阶矩界控制质量尾；取极限顺序为固定 \(T,K\)，然后尺度趋无穷，最后 \(K\to\infty\)。NP 的原 \(\Gamma\) 均值与精确二阶矩同时给出
+\(W_2(\operatorname{Law}_{\mathcal Q_R}M_R,\operatorname{Law}(\Lambda_R E_0))\to0\)，其中 \(\Lambda_R\in[0,1]\) 取对应谱分布，\(E_0\sim\mathrm{Exp}(1)\) 独立。这是一条原 plane occupation 射线的结果。
+
+同期只读接入 [Ising 3.3.2 的有界精度 \(W_3\) 与空间 occupation](input/peer332-bounded-precision-cubic-intake.md)。已完整读 OP 主稿313 LF、独审186 LF及132 LF上下文；其固定精度上限、已有 MS 三阶一致可积性与自然 plane 高度排除都保留。此次读取发生在 VPR 冻结之后，未回填为 VPR 前提，也未增加同行独审票。
+
+### 当前边界与紧接方向
+
+这些上界没有证明亏损趋零分支存在或不可能，也没有给出硬平面恢复、自然强度全半轴一致性、零谱原子的排除、未阻尼平均 \(\chi^2\)、相对熵、plane 质量三阶矩或原 native 正下界。独立自旋诱导平面域中的四阶 Hermite 项只检验统一删域方法所需支付的项，不能当作典型原 \(\mathcal Q_R\) 删除的反例。
+
+后续将把同一实际自然 plane 输出接到原单色源分量 \(S_w\) 的有限时间条件过程，并继续研究原源消失响应到事件概率／容量的桥接。它们在本批仍是后继研究，未加入 VPR 的前提或结论。原未条件 \(\varepsilon_T\) 合计与正停时容量也仍缺。
+
+[精确来源、读取范围与编号勘误](input/natural-plane-resolvent-source-audit.md)；[原稿与审稿冻结文本](input/natural-plane-resolvent-intake/frozen-manuscripts.json)；[完整元数据](input/natural-plane-resolvent-intake/source-identities.json)；[机器清单](input/natural-plane-resolvent-source-manifest.json)；[第82批发布核验](input/publication-batch82.json)。原始完整非高斯共形联合命题仍未解决。
+
 ## 最新目标推进：总 current 条件障碍与原概率权重
 
 第82批采用 [SC1–SC5](work/square-chain-fixed-total-obstruction.md)／[独审](work/review-square-chain-fixed-total-obstruction.md)、[MC1–MC7](work/cubic-rail-marked-total-modulus-obstruction.md)／[独审](work/review-cubic-rail-marked-total-modulus-obstruction.md)，以及 [AMT1–AMT6](work/source-averaging-and-original-delta-payment.md)／[独审](work/review-source-averaging-and-original-delta-payment.md)。三个结果均由完整原整数 current 计数证明，各新增一份独立非作者审稿，不增加祖先或同行接入的审稿票。
