@@ -1,0 +1,161 @@
+# Peer audit C
+
+Snapshot: `af963525edfaa99e6a50b92c84ebebe627a43117` of `ACACIA0047/ising-model`.
+Read-only audit of Ising 3.3.7, 3.3.8, 3.3.9, 3.3.10. No repository file was changed. Root AGENTS.md was read; AGENTS2.md was not read.
+
+## Main finding
+
+None of these four units supplies a fixed positive large-scale fourth amplitude, a fixed pure-power normalizer, uniqueness of the full physical scaling limit, or a completed conformal Ward bridge. They do supply genuine native-model estimates: sparse-grid conditional concentration and short-FK-cluster elimination (.8), real magnetic response comparison and abundant real scales with a controlled fixed-ratio local slope (.9), and an exact information identity (.7). The .7 quadratic-source theorem is a sharp quantitative reformulation of the fourth deficit, not an independent amplitude input.
+
+At this snapshot .10 contains only ENTRY.md and input/. There is no README.md, work/, or output/ in its top-level remote contents. No unpublished or later work is inferred.
+
+## Shared original target
+
+All four input/problem.md files have identical Git blob `30a1064c0386821a8a3653fa52eb0e8791b92a76`.
+The target is the actual zero-field unit-coupling nearest-neighbor critical infinite free-box Ising state on Z^3; existence of fixed Delta in (1/2,1) and c>0 with c a^(3-Delta) sum sigma_x f(ax) converging through every real mesh, without extraction, in S'; every real Schwartz mixed moment; non-Gaussianity; all scalar OS requirements; off-diagonal smoothness and S2=|x-y|^(-2Delta); every finite-domain Möbius transform, including special conformal transformations. All four ENTRY.md and input/README.md files were fully read.
+
+## Ising 3.3.7
+
+Remote prefix: `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/`.
+
+### Quadratic-source theorem
+
+Fully read `work/zero-spectrum.md`, blob `ecd02474ac8f227c4202eaf30dd589d060e99367`.
+For an actual symmetric variance-one Lee–Yang probability law with canonical product
+M(t)=exp(g t^2/2) product_j(1+p_j t^2/2), g+sum p_j=1, and D=3-E X^4=3 sum p_j^2,
+the proof establishes
+c_- D^(-1/4) <= E exp(X^2/2) <= c_+ D^(-1/4),
+where c_-=Gamma(1/4)24^(1/4)/(2 sqrt(2 pi)) and c_+=(3/2)3^(1/4).
+Both constants sharp over the specified actual-law class; only lower sharpness is exhibited with finite Ising graphs. D=0 means standard Gaussian and infinite endpoint tilt.
+
+The short proof uses monotonicity of (u-log(1+u))/u^2 and a Gaussian integral. It works for every fixed original nonnegative compact/Schwartz probe after finite-source thermodynamic passage and deterministic source truncation. It gives a uniform positive deficit iff the endpoint quadratic exponential moment is uniformly bounded. That bound is unproved for the actual 3D source family. Finite-source crossover is also proved.
+
+Contribution: refined sharp upper envelope/constant over Camia–Jiang–Newman (2022), which already provides the order and lower constant. Failure: the quadratic tilt adds a rank-one long-range Curie–Weiss coupling. Non-Gaussianity of the tilted auxiliary model cannot be transferred back; independent spins show the failure explicitly.
+
+### Plane and information theorem
+
+Fully read `output/plane-rank.md`, blob `4d54bc88620c9ebbe0c6eba40e25a2620169cbd4`, and `work/information-flow.md`, blob `aa38b75deb4bfb22ef40f08631ab311bac009acb`.
+
+For assumed Riesz covariance |x-y|^(-2Delta), 1/2<Delta<1, the continuum trace's positive optimal linear decoder is
+p_R(z)=(1-Delta)/pi * R^(2-2Delta)/(R^2+|z|^2)^(2-Delta).
+Its energy is (1-Delta)R^(-2Delta), leaving reflected residual [2^(-2Delta)-(1-Delta)]R^(-2Delta)>0.
+The point notation is justified by bulk mollification. Continuous normal-rate mixing implies a strict finite-rank Gaussian boundary-state obstruction. An infinite Gaussian boundary state is explicitly constructed and does realize the propagation.
+
+Actual Ising interface: whole-plane conditional product, inherited from .3.3.3 and rederived using DSS arbitrary signed fields plus critical continuity, yields E(E[sigma_0|F_R])^2=G(2Re1). Fisher information equals this value; Shannon information satisfies
+0 <= I - G(2Re1)/2 <= epsilon_R^2 G(2Re1)/(12(1-epsilon_R^2)),
+epsilon_R=<sigma_0>^+_(cube radius R-1)->0.
+
+Missing: uniform information capture in declared macroscopic boundary observations. A trial continuum decoder gives only a lower bound on microscopic linear prediction energy, hence an upper bound on the nonlinear residual; the sign cannot be reversed into non-Gaussianity. The information identity supplies no new decay exponent or amplitude.
+
+## Ising 3.3.8
+
+Remote prefix: `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/`.
+
+### Sparse-grid native estimate
+
+Fully read `work/amplitude-mechanism.md`, blob `0641ddbb052f865b888ba03927bf1573dc36a0a0`.
+Let Sigma_r be coordinate planes with one coordinate in rZ, F_r their full spin record, P_r=E[.|F_r]. Finite-range DLR makes cell interiors conditionally independent. DSS arbitrary-field covariance gives for any signed ell1 source w:
+E(exp(t(M(w)-P_r M(w)))|F_r) <= exp(t^2 A_r(w)/2),
+A_r(w)<=chi_r sum_x w_x^2.
+
+For smooth-reference Gamma_L^2=Var M_L(psi) comparable to L^3 chi_floor L and e=chi_r/chi_floor L:
+- scalar Lp error O(sqrt(e)) for every signed Schwartz probe;
+- every fixed mixed-moment error O(e), by one-residual cancellation;
+- weighted H^(-s) whole-field mean-square error O(e), s>3/2;
+- exact nested projection budget without a factor equal to number of layers;
+- Gamma'_L/Gamma_L=sqrt(1-d_L), 0<=d_L<=Ce, so the change of physical log-ratio is exactly u_(bL)-u_L with u_L->0.
+
+Using inherited actual chi_n>=c n^(4/3), chi_n<=C n^2, r<=L^(2/3-delta) gives e=O(L^(-2delta)) for every large real L. The stricter inherited chi_n/n^(4/3)->infinity permits r<=C L^(2/3) with o(1) but no rate.
+
+Scope: genuine control of discarded microscopic interiors. The retained marginal is a nonlinear boundary law, not another nearest-neighbor Ising model. The equivalence of pure-power amplitude before/after projection does not prove either amplitude. No physical L-to-2L contraction is obtained.
+
+### FK native estimate
+
+Fully read `work/block-mechanism.md`, blob `3eeeb80cd3f9976475420511e74f457bc04d7798`.
+At integer scales N and 2N, fixed finite probe list, same Edwards–Sokal configuration:
+Z_N=sum_C epsilon_C v_(C,N).
+Keep J largest vector clusters and replace remaining colors by a Gaussian with full random covariance T_(N,J). For C_b^4 observable H, error <= M4(H) E Q_N^2/(6(J+1)); every fixed mixed moment has O(J^(-1)) error. The actual cross-scale covariance block is retained.
+
+Deleting complete clusters with diameter <=r has squared L2 error O(chi_r/chi_N). Exponential integrability of Q_N improves fixed polynomial errors to O(eta[1+log(1/eta)]^(k-1)). With N_j=2^j, r_j=floor(2^(2j/3)/(1+j)^p), p>1/2, and J_j=ceil((1+j)^(1+epsilon)), observable and fixed-moment errors are summable. Same-sample L2 norm summability needs p>1.
+
+Missing: law of retained cluster vectors, random covariance tail, and Gamma_(2N)/Gamma_N as N changes. Summable approximation error does not mean the approximation is Cauchy. Rooted local IIC uniqueness does not identify this macroscopic mass law.
+
+Exact failures: selected largest-cluster tail need not retain Ising kappa4<=0 (two-spin example gives kappa4=1/16>0); unique marginal limit need not be Cauchy in the original nested-sample coupling (independent spins give persistent mean-square difference).
+
+### Retained curvature
+
+Fully read `work/retained-scale-curvature.md`, blob `bab269c5f52f72b9d95ba7b04d0d0f6a11fff5bd`.
+For A=-u.grad, F_i=P_r M_L(A^i psi), D=Var F0:
+C_(L,r)=[Var F1+Cov(F0,F2)]/D -2[Cov(F0,F1)/D]^2.
+The original k(t)=d_t log Gamma_(exp t) satisfies
+|k'(log L)-C_(L,r(L))|<=C L^(-2delta)
+for a dyadic-valued internal r(L)<=L^(2/3-delta), pointwise at every large real L.
+
+Conditional continuation: integral_(L0)^infinity (1+log L)|C_(L,r(L))|dL/L<infinity gives Gamma_L/L^kappa -> gamma_psi in (0,infinity). Polynomial decay of C is sufficient and yields rates. This integral/decay is unproved. Bounds on each covariance separately only give order one. The condition is stronger than ratio convergence and still would not prove exponent range, field uniqueness, or conformal covariance.
+
+### Sixth response
+
+Fully read `work/uniqueness-mechanism.md`, blob `973a988c798eb9390104755457d54eef96bdff42`.
+For any signed Z and positive H supported on <=3 sites, kappa6(Z,Z,H,H,H,H)>=0, using repeated-spin algebra and the fourth bilinear PSD theorem from DSS. Z may use any number of sites and overlap H. Two-source imaginary-field covariance comparison holds in the stated positive phase region before the first positive ray zero.
+
+Macroscopic support remains unproved. Fully polarized sixth PSD is actually false in the specified critical model:
+kappa6(sigma_a-sigma_b,sigma_a-sigma_b,sigma_a,sigma_a,sigma_b,sigma_b)
+=8g(1-g)(3g-1)<0 for 0<g=G(a-b)<1/3.
+This forbids coefficientwise polarization but does not refute the partly diagonal positive-source candidate.
+
+## Ising 3.3.9
+
+Remote prefix: `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/`.
+
+Fully read `work/real-response.md` (blob `11da5317724ca6acf22f66e39651bbfabae14733`),
+`work/finite-response-certificate.md` (`25df66318b1d17c7136b63f7eabeb71d50bece4a`),
+`work/magnetic-scale.md` (`2840ecb199fa9f0b4e8c5d84b4e55bf4c5f85095`),
+and `work/source-audit.md` (`a4e5655a4c0ba985fad8a7ea797c3e611f5e24f3`).
+
+### Actual response and finite certificate
+
+For finite positive w in original infinite state, M=sum w sigma, V=EM², W=sum w, D=-kappa4(M), K=D/V²:
+m_w(h)<=W b_R+h C_R(w),
+where b_R is center plus-box magnetization and C_R contracts finite free-box center covariance rows.
+The comparison conditions an enclosing free box, replaces the actual boundary by plus using FKG, then uses GHS to bound covariance by zero-field free-box covariance. Fix source/R before exhausting the actual outer free volume.
+
+Lee–Yang and Jensen give m_w(h)>=Vh/(1+D h²/(6V)).
+For r=C_R/V<1, K>=6H(r)² V/(W²b_R²)>= (8/9)(1-r)³ V/(W²b_R²), H(r)=max_s[s/(1+s²)-rs].
+For C_R<=V/2, K>=V/(8W²b_R²).
+
+A completely finite lower variance v<=V plus finite positive-boundary response upper U(h) gives
+K >= [6/(hU(h))-6/(v h²)]_+.
+If U(h)<=B+Ch and C<=v/2, h=3B/v gives K>=2v/(15B²).
+These directions were reconstructed from the proof; no cumulant coupling monotonicity is invoked. Uniform certificate family still missing.
+
+### Actual fixed-fraction scale result
+
+For fixed nonzero f>=0 in C_c^infinity and all sufficiently large real N, V_N asymp_f N³chi_N. For every eta<2/3, exists fixed lambda>0 and a real-scale set E of lower logarithmic density >=eta such that
+C_floor(lambda N)(N)<=V_N/2,
+K_N>=c_f chi_N/[N³ b_floor(lambda N)²]
+on all sufficiently large N in E.
+
+Inputs are chi_N>=cN^(4/3) and chi_L/L²<=C chi_l/l², inherited native theorems. The regular-scale gain count uses a geometric lattice q^j, then lambda=q^(-2) fills whole real intervals. This proof is valid and does not require field convergence. It does not give bounded gaps or eventual all-scale slope control.
+
+Most directly useful missing input for .3.3.1 is
+b_floor(lambda N)² <= A_* chi_N/N³
+on an unbounded subset of these good scales with fixed A_*.
+Then the displayed native response result produces positive K_N on that subset. If the target full field and moment limit were independently established and had nonzero variance on f, a positive subsequence is enough to make that full limit non-Gaussian. Without that field input, it yields only scalar variance-normalized non-Gaussian subsequences.
+
+Earlier all-scale adaptive R_N~sqrt(chi_N) gives K_N N³/chi_N ->infinity using b_R->0. But the same-radius amplitude goal is badly matched to expected powers: assuming chi_N~N^(3-2Delta), b_R~R^(-Delta), Delta>1/2, N³b_R_N²/chi_N~N^(Delta(2Delta-1)) diverges. This is a diagnostic conditional calculation, not a contradiction of the actual target. Fixed lambda N avoids that exponent mismatch.
+
+### Pressure and source gap
+
+Independent DLR boundary-energy plus FKG-tiling proof yields log E exp(h S_B)<=|B|P(h) in the actual infinite free state; for 0<=w<=A1_B, log E exp(t M/sqrt V)<=|B|P(At/sqrt V).
+A fixed t>0 for which RHS<=t²/2-epsilon gives K>=24epsilon/t⁴.
+A subquadratic pure-power/regular-variation pressure envelope must also have matched volume/variance amplitude. These are unproved 3D inputs.
+
+The source audit reports that arXiv:2510.23423v2 explicitly leaves a polynomial upper bound for d=3 wired-box/infinite one-arm open; its d=3 theorem is a conditional lower bound. This is a source lead read through the peer file, not an independent primary-paper check in this audit. Newman 1979 full text, Shlosman, Ellis–Newman retrieval remained incomplete; no unseen theorem is imported.
+
+## Reading and verification boundary
+
+This audit fully read the four ENTRY/input pairs, all existing README files and batch reports, and every proof file listed above. It did not rerun finite checks or certify full external primary proofs; it reconstructed the key algebra, comparison directions, scale quantifiers, and missing-input interfaces. No new contradiction or invalid step was found in these inspected interfaces. Primary literature references should be reopened by the parent before they are newly adopted as direct source evidence.
+
+Canonical immutable URL pattern:
+https://github.com/ACACIA0047/ising-model/blob/af963525edfaa99e6a50b92c84ebebe627a43117/<path>
+

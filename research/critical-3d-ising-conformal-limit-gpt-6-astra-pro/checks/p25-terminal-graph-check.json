@@ -1,0 +1,4294 @@
+{
+  "all_checks": "PASS",
+  "cubic": {
+    "Ca_straddles_finite_cut": true,
+    "Cb_is_outside_finite_child": true,
+    "W_int_symbolic": "J^14 / (2!)^6",
+    "box_edge_count": 1891,
+    "box_vertex_count": 720,
+    "complete_component_sizes": [
+      5,
+      5
+    ],
+    "coupling_scope": "any J>0; analytic application sets J=beta_c exactly",
+    "edges_touching_C": 52,
+    "finite_child": [
+      [
+        1,
+        0,
+        0
+      ]
+    ],
+    "first_killed_query": 6,
+    "fixture": "finite cubic box, counted decorations, no coupling substitution",
+    "limitation": "one finite fixture; no probability simulation, no critical or averaged-clock test",
+    "marks": {
+      "a": [
+        0,
+        0,
+        0
+      ],
+      "b": [
+        10,
+        0,
+        0
+      ],
+      "x": [
+        1,
+        0,
+        0
+      ],
+      "y": [
+        11,
+        0,
+        0
+      ]
+    },
+    "nominal_source_sector": [
+      "a xor b",
+      "empty"
+    ],
+    "positive_cylinder_bound_symbolic": "W_int * exp(-2*J*M)",
+    "positive_edges_count_one": 2,
+    "positive_edges_count_two": 6,
+    "query": [
+      {
+        "actual_changed_feasible_after_answer": true,
+        "edge": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ]
+        ],
+        "origin": [
+          0,
+          0,
+          0
+        ],
+        "original_feasible_after_answer": true,
+        "parity": [
+          1,
+          0
+        ],
+        "query_number": 1,
+        "remaining_component_sizes": [
+          720
+        ]
+      },
+      {
+        "actual_changed_feasible_after_answer": true,
+        "edge": [
+          [
+            1,
+            -1,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ]
+        ],
+        "origin": [
+          1,
+          0,
+          0
+        ],
+        "original_feasible_after_answer": true,
+        "parity": [
+          0,
+          0
+        ],
+        "query_number": 2,
+        "remaining_component_sizes": [
+          720
+        ]
+      },
+      {
+        "actual_changed_feasible_after_answer": true,
+        "edge": [
+          [
+            1,
+            0,
+            -1
+          ],
+          [
+            1,
+            0,
+            0
+          ]
+        ],
+        "origin": [
+          1,
+          0,
+          0
+        ],
+        "original_feasible_after_answer": true,
+        "parity": [
+          0,
+          0
+        ],
+        "query_number": 3,
+        "remaining_component_sizes": [
+          720
+        ]
+      },
+      {
+        "actual_changed_feasible_after_answer": true,
+        "edge": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "origin": [
+          1,
+          0,
+          0
+        ],
+        "original_feasible_after_answer": true,
+        "parity": [
+          0,
+          0
+        ],
+        "query_number": 4,
+        "remaining_component_sizes": [
+          720
+        ]
+      },
+      {
+        "actual_changed_feasible_after_answer": true,
+        "edge": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "origin": [
+          1,
+          0,
+          0
+        ],
+        "original_feasible_after_answer": true,
+        "parity": [
+          0,
+          0
+        ],
+        "query_number": 5,
+        "remaining_component_sizes": [
+          720
+        ]
+      },
+      {
+        "actual_changed_feasible_after_answer": true,
+        "edge": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0
+          ]
+        ],
+        "origin": [
+          1,
+          0,
+          0
+        ],
+        "original_feasible_after_answer": false,
+        "parity": [
+          0,
+          0
+        ],
+        "query_number": 6,
+        "remaining_component_sizes": [
+          1,
+          719
+        ]
+      }
+    ],
+    "source_sector": [
+      "a xor b xor x xor y",
+      "empty"
+    ],
+    "support_and_BFS_check": "PASS",
+    "total_integer_degree": 14
+  },
+  "path": [
+    {
+      "KL_Q_terminal_to_P_terminal_float": 2.2786901069264696,
+      "N": 4,
+      "V_exact": "4297/625",
+      "binary_event_KL_lower_float": 1.414418371022336,
+      "bridge_identities_checked": 40,
+      "chi_square_exact": "4172963666/122760125",
+      "chi_square_float": 33.99282679127282,
+      "connected_fourth_defect_exact": "12612002/390625",
+      "delta_exact": "6306001/18464209",
+      "delta_float": 0.3415256510582175,
+      "displayed_BI17_lower_float": -0.7029568755312682,
+      "exact_probability_and_identity_check": "PASS",
+      "m4_exact": "68449/625",
+      "max_record_A_exact": "1212500/4297",
+      "ordered_four_tuples_checked": 625,
+      "ordered_pairs_checked": 25,
+      "ordinary_loss_l_exact": "458584/18464209",
+      "ordinary_loss_l_float": 0.024836373981685325,
+      "rare_pair_P_exact": "72/4297",
+      "rare_pair_P_float": 0.016755876192692577,
+      "rare_pair_Q_exact": "438/991",
+      "rare_pair_Q_float": 0.4419778002018164,
+      "rare_terminal_P_exact": "172/4297",
+      "rare_terminal_P_float": 0.040027926460321155,
+      "rare_terminal_Q_exact": "649/991",
+      "rare_terminal_Q_float": 0.6548940464177598,
+      "response_mass_m_exact": "24775000/18464209",
+      "response_mass_m_float": 1.3417850718652502,
+      "t_exact": "1/5",
+      "terminal_graph_atoms": 11,
+      "terminal_pushforward": [
+        {
+          "P_exact": "3125/4297",
+          "Q_exact": "0",
+          "dQ_dP_exact": "0",
+          "deleted_edge_count": 0,
+          "deleted_edge_mask_hex": "0x0",
+          "ordered_pair_count": 5
+        },
+        {
+          "P_exact": "250/4297",
+          "Q_exact": "78/991",
+          "dQ_dP_exact": "167583/123875",
+          "deleted_edge_count": 1,
+          "deleted_edge_mask_hex": "0x1",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "250/4297",
+          "Q_exact": "93/991",
+          "dQ_dP_exact": "399621/247750",
+          "deleted_edge_count": 1,
+          "deleted_edge_mask_hex": "0x2",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "50/4297",
+          "Q_exact": "211/1982",
+          "dQ_dP_exact": "906667/99100",
+          "deleted_edge_count": 2,
+          "deleted_edge_mask_hex": "0x3",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "250/4297",
+          "Q_exact": "93/991",
+          "dQ_dP_exact": "399621/247750",
+          "deleted_edge_count": 1,
+          "deleted_edge_mask_hex": "0x4",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "50/4297",
+          "Q_exact": "120/991",
+          "dQ_dP_exact": "51564/4955",
+          "deleted_edge_count": 2,
+          "deleted_edge_mask_hex": "0x6",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "10/4297",
+          "Q_exact": "221/1982",
+          "dQ_dP_exact": "949637/19820",
+          "deleted_edge_count": 3,
+          "deleted_edge_mask_hex": "0x7",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "250/4297",
+          "Q_exact": "78/991",
+          "dQ_dP_exact": "167583/123875",
+          "deleted_edge_count": 1,
+          "deleted_edge_mask_hex": "0x8",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "50/4297",
+          "Q_exact": "211/1982",
+          "dQ_dP_exact": "906667/99100",
+          "deleted_edge_count": 2,
+          "deleted_edge_mask_hex": "0xc",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "10/4297",
+          "Q_exact": "221/1982",
+          "dQ_dP_exact": "949637/19820",
+          "deleted_edge_count": 3,
+          "deleted_edge_mask_hex": "0xe",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "2/4297",
+          "Q_exact": "97/991",
+          "dQ_dP_exact": "416809/1982",
+          "deleted_edge_count": 4,
+          "deleted_edge_mask_hex": "0xf",
+          "ordered_pair_count": 2
+        }
+      ],
+      "third_likelihood_moment_exact": "296378736242947237/60827641937500",
+      "uniform_source_c0_exact": "1/9",
+      "uniform_source_c_exact": "1/36",
+      "vertices": 5,
+      "weight": "w_i = 1"
+    },
+    {
+      "KL_Q_terminal_to_P_terminal_float": 3.8202053560651126,
+      "N": 8,
+      "V_exact": "5029297/390625",
+      "binary_event_KL_lower_float": 2.1659899369441007,
+      "bridge_identities_checked": 240,
+      "chi_square_exact": "1313516087976294466847/532886371065312500",
+      "chi_square_float": 2464.908391915516,
+      "connected_fourth_defect_exact": "10187634552002/152587890625",
+      "delta_exact": "299636310353/1487872253777",
+      "delta_float": 0.20138577730202706,
+      "displayed_BI17_lower_float": -0.6930657867344684,
+      "exact_probability_and_identity_check": "PASS",
+      "m4_exact": "168176257/390625",
+      "max_record_A_exact": "476828125000/5029297",
+      "ordered_four_tuples_checked": 6561,
+      "ordered_pairs_checked": 81,
+      "ordinary_loss_l_exact": "407696673584/25293828314209",
+      "ordinary_loss_l_float": 0.01611842495803505,
+      "rare_pair_P_exact": "1922/5029297",
+      "rare_pair_P_float": 0.0003821607672006644,
+      "rare_pair_Q_exact": "342523/1305847",
+      "rare_pair_Q_float": 0.26229948837804123,
+      "rare_terminal_P_exact": "7422/5029297",
+      "rare_terminal_P_float": 0.0014757529730298291,
+      "rare_terminal_Q_exact": "1145523/2611694",
+      "rare_terminal_Q_float": 0.438613022812014,
+      "response_mass_m_exact": "40807718750000/25293828314209",
+      "response_mass_m_float": 1.613346870353981,
+      "t_exact": "1/5",
+      "terminal_graph_atoms": 37,
+      "terminal_pushforward": [
+        {
+          "P_exact": "3515625/5029297",
+          "Q_exact": "0",
+          "dQ_dP_exact": "0",
+          "deleted_edge_count": 0,
+          "deleted_edge_mask_hex": "0x0",
+          "ordered_pair_count": 9
+        },
+        {
+          "P_exact": "156250/5029297",
+          "Q_exact": "24414/1305847",
+          "dQ_dP_exact": "61392628479/102019296875",
+          "deleted_edge_count": 1,
+          "deleted_edge_mask_hex": "0x1",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "156250/5029297",
+          "Q_exact": "58593/2611694",
+          "dQ_dP_exact": "294681599121/408077187500",
+          "deleted_edge_count": 1,
+          "deleted_edge_mask_hex": "0x2",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "31250/5029297",
+          "Q_exact": "132811/5223388",
+          "dQ_dP_exact": "667945963867/163230875000",
+          "deleted_edge_count": 2,
+          "deleted_edge_mask_hex": "0x3",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "156250/5029297",
+          "Q_exact": "60543/2611694",
+          "dQ_dP_exact": "304488728271/408077187500",
+          "deleted_edge_count": 1,
+          "deleted_edge_mask_hex": "0x4",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "31250/5029297",
+          "Q_exact": "38865/1305847",
+          "dQ_dP_exact": "39092725581/8161543750",
+          "deleted_edge_count": 2,
+          "deleted_edge_mask_hex": "0x6",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "6250/5029297",
+          "Q_exact": "142961/5223388",
+          "dQ_dP_exact": "718993328417/32646175000",
+          "deleted_edge_count": 3,
+          "deleted_edge_mask_hex": "0x7",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "156250/5029297",
+          "Q_exact": "30459/1305847",
+          "dQ_dP_exact": "153187357323/204038593750",
+          "deleted_edge_count": 1,
+          "deleted_edge_mask_hex": "0x8",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "31250/5029297",
+          "Q_exact": "159955/5223388",
+          "dQ_dP_exact": "160892240327/32646175000",
+          "deleted_edge_count": 2,
+          "deleted_edge_mask_hex": "0xc",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "6250/5029297",
+          "Q_exact": "166205/5223388",
+          "dQ_dP_exact": "167178861577/6529235000",
+          "deleted_edge_count": 3,
+          "deleted_edge_mask_hex": "0xe",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "1250/5029297",
+          "Q_exact": "72793/2611694",
+          "dQ_dP_exact": "366097616521/3264617500",
+          "deleted_edge_count": 4,
+          "deleted_edge_mask_hex": "0xf",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "156250/5029297",
+          "Q_exact": "30459/1305847",
+          "dQ_dP_exact": "153187357323/204038593750",
+          "deleted_edge_count": 1,
+          "deleted_edge_mask_hex": "0x10",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "31250/5029297",
+          "Q_exact": "40170/1305847",
+          "dQ_dP_exact": "20202686049/4080771875",
+          "deleted_edge_count": 2,
+          "deleted_edge_mask_hex": "0x18",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "6250/5029297",
+          "Q_exact": "170675/5223388",
+          "dQ_dP_exact": "34335010619/1305847000",
+          "deleted_edge_count": 3,
+          "deleted_edge_mask_hex": "0x1c",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "1250/5029297",
+          "Q_exact": "168805/5223388",
+          "dQ_dP_exact": "169794096017/1305847000",
+          "deleted_edge_count": 4,
+          "deleted_edge_mask_hex": "0x1e",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "250/5029297",
+          "Q_exact": "73043/2611694",
+          "dQ_dP_exact": "367354940771/652923500",
+          "deleted_edge_count": 5,
+          "deleted_edge_mask_hex": "0x1f",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "156250/5029297",
+          "Q_exact": "60543/2611694",
+          "dQ_dP_exact": "304488728271/408077187500",
+          "deleted_edge_count": 1,
+          "deleted_edge_mask_hex": "0x20",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "31250/5029297",
+          "Q_exact": "159955/5223388",
+          "dQ_dP_exact": "160892240327/32646175000",
+          "deleted_edge_count": 2,
+          "deleted_edge_mask_hex": "0x30",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "6250/5029297",
+          "Q_exact": "170675/5223388",
+          "dQ_dP_exact": "34335010619/1305847000",
+          "deleted_edge_count": 3,
+          "deleted_edge_mask_hex": "0x38",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "1250/5029297",
+          "Q_exact": "86275/2611694",
+          "dQ_dP_exact": "17356103947/130584700",
+          "deleted_edge_count": 4,
+          "deleted_edge_mask_hex": "0x3c",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "250/5029297",
+          "Q_exact": "42145/1305847",
+          "dQ_dP_exact": "42391944413/65292350",
+          "deleted_edge_count": 5,
+          "deleted_edge_mask_hex": "0x3e",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "50/5029297",
+          "Q_exact": "145461/5223388",
+          "dQ_dP_exact": "731566570917/261169400",
+          "deleted_edge_count": 6,
+          "deleted_edge_mask_hex": "0x3f",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "156250/5029297",
+          "Q_exact": "58593/2611694",
+          "dQ_dP_exact": "294681599121/408077187500",
+          "deleted_edge_count": 1,
+          "deleted_edge_mask_hex": "0x40",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "31250/5029297",
+          "Q_exact": "38865/1305847",
+          "dQ_dP_exact": "39092725581/8161543750",
+          "deleted_edge_count": 2,
+          "deleted_edge_mask_hex": "0x60",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "6250/5029297",
+          "Q_exact": "166205/5223388",
+          "dQ_dP_exact": "167178861577/6529235000",
+          "deleted_edge_count": 3,
+          "deleted_edge_mask_hex": "0x70",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "1250/5029297",
+          "Q_exact": "168805/5223388",
+          "dQ_dP_exact": "169794096017/1305847000",
+          "deleted_edge_count": 4,
+          "deleted_edge_mask_hex": "0x78",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "250/5029297",
+          "Q_exact": "42145/1305847",
+          "dQ_dP_exact": "42391944413/65292350",
+          "deleted_edge_count": 5,
+          "deleted_edge_mask_hex": "0x7c",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "50/5029297",
+          "Q_exact": "82105/2611694",
+          "dQ_dP_exact": "82586086037/26116940",
+          "deleted_edge_count": 6,
+          "deleted_edge_mask_hex": "0x7e",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "10/5029297",
+          "Q_exact": "141591/5223388",
+          "dQ_dP_exact": "712103191527/52233880",
+          "deleted_edge_count": 7,
+          "deleted_edge_mask_hex": "0x7f",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "156250/5029297",
+          "Q_exact": "24414/1305847",
+          "dQ_dP_exact": "61392628479/102019296875",
+          "deleted_edge_count": 1,
+          "deleted_edge_mask_hex": "0x80",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "31250/5029297",
+          "Q_exact": "132811/5223388",
+          "dQ_dP_exact": "667945963867/163230875000",
+          "deleted_edge_count": 2,
+          "deleted_edge_mask_hex": "0xc0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "6250/5029297",
+          "Q_exact": "142961/5223388",
+          "dQ_dP_exact": "718993328417/32646175000",
+          "deleted_edge_count": 3,
+          "deleted_edge_mask_hex": "0xe0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "1250/5029297",
+          "Q_exact": "72793/2611694",
+          "dQ_dP_exact": "366097616521/3264617500",
+          "deleted_edge_count": 4,
+          "deleted_edge_mask_hex": "0xf0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "250/5029297",
+          "Q_exact": "73043/2611694",
+          "dQ_dP_exact": "367354940771/652923500",
+          "deleted_edge_count": 5,
+          "deleted_edge_mask_hex": "0xf8",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "50/5029297",
+          "Q_exact": "145461/5223388",
+          "dQ_dP_exact": "731566570917/261169400",
+          "deleted_edge_count": 6,
+          "deleted_edge_mask_hex": "0xfc",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "10/5029297",
+          "Q_exact": "141591/5223388",
+          "dQ_dP_exact": "712103191527/52233880",
+          "deleted_edge_count": 7,
+          "deleted_edge_mask_hex": "0xfe",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "2/5029297",
+          "Q_exact": "30517/1305847",
+          "dQ_dP_exact": "153479056549/2611694",
+          "deleted_edge_count": 8,
+          "deleted_edge_mask_hex": "0xff",
+          "ordered_pair_count": 2
+        }
+      ],
+      "third_likelihood_moment_exact": "9957484251689615751450952147238261741/108729385780707051904296875000",
+      "uniform_source_c0_exact": "1/9",
+      "uniform_source_c_exact": "1/36",
+      "vertices": 9,
+      "weight": "w_i = 1"
+    },
+    {
+      "KL_Q_terminal_to_P_terminal_float": 7.466395929395879,
+      "N": 16,
+      "V_exact": "3795623779297/152587890625",
+      "binary_event_KL_lower_float": 3.681814067020711,
+      "bridge_identities_checked": 1632,
+      "chi_square_exact": "4224487644368886891533870349000404657399131/38902779930981402957611083984375000",
+      "chi_square_float": 108590893.80922592,
+      "connected_fourth_defect_exact": "3161039785488121509552002/23283064365386962890625",
+      "delta_exact": "1580519892744060754776001/14406759873964841365814209",
+      "delta_float": 0.1097068255854181,
+      "displayed_BI17_lower_float": -0.6712551416498936,
+      "exact_probability_and_identity_check": "PASS",
+      "m4_exact": "262532234191873/152587890625",
+      "max_record_A_exact": "72759576135253906250000/3795623779297",
+      "ordered_four_tuples_checked": 83521,
+      "ordered_pairs_checked": 289,
+      "ordinary_loss_l_exact": "132058630698087215423584/14406759873964841365814209",
+      "ordinary_loss_l_float": 0.009166435191075602,
+      "rare_pair_P_exact": "1219922/3795623779297",
+      "rare_pair_P_float": 3.2140224398792914e-07,
+      "rare_pair_Q_exact": "197073145198/1056134700775",
+      "rare_pair_Q_float": 0.18659849454182897,
+      "rare_terminal_P_exact": "8544922/3795623779297",
+      "rare_terminal_P_float": 2.2512563143396243e-06,
+      "rare_terminal_Q_exact": "710633731613/2112269401550",
+      "rare_terminal_Q_float": 0.3364313903764034,
+      "response_mass_m_exact": "3683505513305664062500000/2058108553423548766544887",
+      "response_mass_m_float": 1.7897527840202394,
+      "t_exact": "1/5",
+      "terminal_graph_atoms": 137,
+      "terminal_pushforward": [
+        {
+          "P_exact": "2593994140625/3795623779297",
+          "Q_exact": "0",
+          "dQ_dP_exact": "0",
+          "deleted_edge_count": 0,
+          "deleted_edge_mask_hex": "0x0",
+          "ordered_pair_count": 17
+        },
+        {
+          "P_exact": "61035156250/3795623779297",
+          "Q_exact": "4768371582/1056134700775",
+          "dQ_dP_exact": "1292781754654518195561/4604381891632080078125",
+          "deleted_edge_count": 1,
+          "deleted_edge_mask_hex": "0x1",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "61035156250/3795623779297",
+          "Q_exact": "2080743963/384048982100",
+          "dQ_dP_exact": "1128245894941639590573/3348641375732421875000",
+          "deleted_edge_count": 1,
+          "deleted_edge_mask_hex": "0x2",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "12207031250/3795623779297",
+          "Q_exact": "51879882811/8449077606200",
+          "dQ_dP_exact": "28130930980653326851981/14734022053222656250000",
+          "deleted_edge_count": 2,
+          "deleted_edge_mask_hex": "0x3",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "61035156250/3795623779297",
+          "Q_exact": "23651123043/4224538803100",
+          "dQ_dP_exact": "12824395004155717577253/36835055133056640625000",
+          "deleted_edge_count": 1,
+          "deleted_edge_mask_hex": "0x4",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "12207031250/3795623779297",
+          "Q_exact": "3036499023/422453880310",
+          "dQ_dP_exact": "1646486842501558303833/736701102661132812500",
+          "deleted_edge_count": 2,
+          "deleted_edge_mask_hex": "0x6",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "2441406250/3795623779297",
+          "Q_exact": "55847167961/8449077606200",
+          "dQ_dP_exact": "30282119817023593357631/2946804410644531250000",
+          "deleted_edge_count": 3,
+          "deleted_edge_mask_hex": "0x7",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "61035156250/3795623779297",
+          "Q_exact": "11901855459/2112269401550",
+          "dQ_dP_exact": "6453566513990887233189/18417527566528320312500",
+          "deleted_edge_count": 1,
+          "deleted_edge_mask_hex": "0x8",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "12207031250/3795623779297",
+          "Q_exact": "12499999991/1689815521240",
+          "dQ_dP_exact": "6777899601007412283761/2946804410644531250000",
+          "deleted_edge_count": 2,
+          "deleted_edge_mask_hex": "0xc",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "2441406250/3795623779297",
+          "Q_exact": "12988281241/1689815521240",
+          "dQ_dP_exact": "7042661304362392752511/589360882128906250000",
+          "deleted_edge_count": 3,
+          "deleted_edge_mask_hex": "0xe",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "488281250/3795623779297",
+          "Q_exact": "2585671163/384048982100",
+          "dQ_dP_exact": "1402033564532189901773/26789131005859375000",
+          "deleted_edge_count": 4,
+          "deleted_edge_mask_hex": "0xf",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "61035156250/3795623779297",
+          "Q_exact": "154767717/27432070150",
+          "dQ_dP_exact": "587440026912708554949/1674320687866210937500",
+          "deleted_edge_count": 1,
+          "deleted_edge_mask_hex": "0x10",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "12207031250/3795623779297",
+          "Q_exact": "1571350092/211226940155",
+          "dQ_dP_exact": "426018126771123474666/184175275665283203125",
+          "deleted_edge_count": 2,
+          "deleted_edge_mask_hex": "0x18",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "2441406250/3795623779297",
+          "Q_exact": "2670410147/337963104248",
+          "dQ_dP_exact": "1447981750632742475237/117872176425781250000",
+          "deleted_edge_count": 3,
+          "deleted_edge_mask_hex": "0x1c",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "488281250/3795623779297",
+          "Q_exact": "13205566361/1689815521240",
+          "dQ_dP_exact": "7160480242699450204031/117872176425781250000",
+          "deleted_edge_count": 4,
+          "deleted_edge_mask_hex": "0x1e",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "97656250/3795623779297",
+          "Q_exact": "28570556543/4224538803100",
+          "dQ_dP_exact": "15491869114622898755753/58936088212890625000",
+          "deleted_edge_count": 5,
+          "deleted_edge_mask_hex": "0x1f",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "61035156250/3795623779297",
+          "Q_exact": "3405761649/603505543300",
+          "dQ_dP_exact": "12926989901562162780753/36835055133056640625000",
+          "deleted_edge_count": 1,
+          "deleted_edge_mask_hex": "0x20",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "12207031250/3795623779297",
+          "Q_exact": "12584960711/1689815521240",
+          "dQ_dP_exact": "6823968019455725742881/2946804410644531250000",
+          "deleted_edge_count": 2,
+          "deleted_edge_mask_hex": "0x30",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "2441406250/3795623779297",
+          "Q_exact": "2684960891/337963104248",
+          "dQ_dP_exact": "1455871629194580067661/117872176425781250000",
+          "deleted_edge_count": 3,
+          "deleted_edge_mask_hex": "0x38",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "488281250/3795623779297",
+          "Q_exact": "123375353/15361959284",
+          "dQ_dP_exact": "66898060517994495263/1071565240234375000",
+          "deleted_edge_count": 4,
+          "deleted_edge_mask_hex": "0x3c",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "97656250/3795623779297",
+          "Q_exact": "3314697209/422453880310",
+          "dQ_dP_exact": "1797334792521399697439/5893608821289062500",
+          "deleted_edge_count": 5,
+          "deleted_edge_mask_hex": "0x3e",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "19531250/3795623779297",
+          "Q_exact": "57202147461/8449077606200",
+          "dQ_dP_exact": "31016833018546444702131/23574435285156250000",
+          "deleted_edge_count": 6,
+          "deleted_edge_mask_hex": "0x3f",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "61035156250/3795623779297",
+          "Q_exact": "2167413663/384048982100",
+          "dQ_dP_exact": "1175240976979430619273/3348641375732421875000",
+          "deleted_edge_count": 1,
+          "deleted_edge_mask_hex": "0x40",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "12207031250/3795623779297",
+          "Q_exact": "3146947959/422453880310",
+          "dQ_dP_exact": "1706375786484365800689/736701102661132812500",
+          "deleted_edge_count": 2,
+          "deleted_edge_mask_hex": "0x60",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "2441406250/3795623779297",
+          "Q_exact": "2687870861/337963104248",
+          "dQ_dP_exact": "1457449507955871623531/117872176425781250000",
+          "deleted_edge_count": 3,
+          "deleted_edge_mask_hex": "0x70",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "488281250/3795623779297",
+          "Q_exact": "2728886485/337963104248",
+          "dQ_dP_exact": "295937898099091602887/4714887057031250000",
+          "deleted_edge_count": 4,
+          "deleted_edge_mask_hex": "0x78",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "97656250/3795623779297",
+          "Q_exact": "61931369/7680979642",
+          "dQ_dP_exact": "33581168122973866799/107156524023437500",
+          "deleted_edge_count": 5,
+          "deleted_edge_mask_hex": "0x7c",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "19531250/3795623779297",
+          "Q_exact": "6635692793/844907760620",
+          "dQ_dP_exact": "3598084765317217929503/2357443528515625000",
+          "deleted_edge_count": 6,
+          "deleted_edge_mask_hex": "0x7e",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "3906250/3795623779297",
+          "Q_exact": "8173757673/1207011086600",
+          "dQ_dP_exact": "31024508989850112295881/4714887057031250000",
+          "deleted_edge_count": 7,
+          "deleted_edge_mask_hex": "0x7f",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "61035156250/3795623779297",
+          "Q_exact": "5960446167/1056134700775",
+          "dQ_dP_exact": "3231944458097836800657/9208763783264160156250",
+          "deleted_edge_count": 1,
+          "deleted_edge_mask_hex": "0x80",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "12207031250/3795623779297",
+          "Q_exact": "12588353711/1689815521240",
+          "dQ_dP_exact": "6825807812524747845881/2946804410644531250000",
+          "deleted_edge_count": 2,
+          "deleted_edge_mask_hex": "0xc0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "2441406250/3795623779297",
+          "Q_exact": "2688451961/337963104248",
+          "dQ_dP_exact": "1457764598952750121631/117872176425781250000",
+          "deleted_edge_count": 3,
+          "deleted_edge_mask_hex": "0xe0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "488281250/3795623779297",
+          "Q_exact": "1365905665/168981552124",
+          "dQ_dP_exact": "148127543495728057643/2357443528515625000",
+          "deleted_edge_count": 4,
+          "deleted_edge_mask_hex": "0xf0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "97656250/3795623779297",
+          "Q_exact": "1369811915/168981552124",
+          "dQ_dP_exact": "148551162221096026393/471488705703125000",
+          "deleted_edge_count": 5,
+          "deleted_edge_mask_hex": "0xf8",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "19531250/3795623779297",
+          "Q_exact": "389644923/48280443464",
+          "dQ_dP_exact": "1478945535221148559131/942977411406250000",
+          "deleted_edge_count": 6,
+          "deleted_edge_mask_hex": "0xfc",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "3906250/3795623779297",
+          "Q_exact": "13274291211/1689815521240",
+          "dQ_dP_exact": "7197745053397824408381/942977411406250000",
+          "deleted_edge_count": 7,
+          "deleted_edge_mask_hex": "0xfe",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "781250/3795623779297",
+          "Q_exact": "14304876709/2112269401550",
+          "dQ_dP_exact": "7756561456656030241939/235744352851562500",
+          "deleted_edge_count": 8,
+          "deleted_edge_mask_hex": "0xff",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "61035156250/3795623779297",
+          "Q_exact": "5960446167/1056134700775",
+          "dQ_dP_exact": "3231944458097836800657/9208763783264160156250",
+          "deleted_edge_count": 1,
+          "deleted_edge_mask_hex": "0x100",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "12207031250/3795623779297",
+          "Q_exact": "1573555542/211226940155",
+          "dQ_dP_exact": "426616059518555658141/184175275665283203125",
+          "deleted_edge_count": 2,
+          "deleted_edge_mask_hex": "0x180",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "2441406250/3795623779297",
+          "Q_exact": "2688563711/337963104248",
+          "dQ_dP_exact": "1457825193375226755881/117872176425781250000",
+          "deleted_edge_count": 3,
+          "deleted_edge_mask_hex": "0x1c0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "488281250/3795623779297",
+          "Q_exact": "248399255/30723918568",
+          "dQ_dP_exact": "26938003401075977821/428626096093750000",
+          "deleted_edge_count": 4,
+          "deleted_edge_mask_hex": "0x1e0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "97656250/3795623779297",
+          "Q_exact": "124661275/15361959284",
+          "dQ_dP_exact": "2703813141414186421/8572521921875000",
+          "deleted_edge_count": 5,
+          "deleted_edge_mask_hex": "0x1f0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "19531250/3795623779297",
+          "Q_exact": "1371078715/168981552124",
+          "dQ_dP_exact": "148688542112627838953/94297741140625000",
+          "deleted_edge_count": 6,
+          "deleted_edge_mask_hex": "0x1f8",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "3906250/3795623779297",
+          "Q_exact": "2728094961/337963104248",
+          "dQ_dP_exact": "1479260300878845974631/188595482281250000",
+          "deleted_edge_count": 7,
+          "deleted_edge_mask_hex": "0x1fc",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "781250/3795623779297",
+          "Q_exact": "1206811701/153619592840",
+          "dQ_dP_exact": "654371884207065879171/17145043843750000",
+          "deleted_edge_count": 8,
+          "deleted_edge_mask_hex": "0x1fe",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "156250/3795623779297",
+          "Q_exact": "2043576137/301752771650",
+          "dQ_dP_exact": "7756646180401103835689/47148870570312500",
+          "deleted_edge_count": 9,
+          "deleted_edge_mask_hex": "0x1ff",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "61035156250/3795623779297",
+          "Q_exact": "2167413663/384048982100",
+          "dQ_dP_exact": "1175240976979430619273/3348641375732421875000",
+          "deleted_edge_count": 1,
+          "deleted_edge_mask_hex": "0x200",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "12207031250/3795623779297",
+          "Q_exact": "12588353711/1689815521240",
+          "dQ_dP_exact": "6825807812524747845881/2946804410644531250000",
+          "deleted_edge_count": 2,
+          "deleted_edge_mask_hex": "0x300",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "2441406250/3795623779297",
+          "Q_exact": "2688563711/337963104248",
+          "dQ_dP_exact": "1457825193375226755881/117872176425781250000",
+          "deleted_edge_count": 3,
+          "deleted_edge_mask_hex": "0x380",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "488281250/3795623779297",
+          "Q_exact": "1366242715/168981552124",
+          "dQ_dP_exact": "148164095352722687753/2357443528515625000",
+          "deleted_edge_count": 4,
+          "deleted_edge_mask_hex": "0x3c0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "97656250/3795623779297",
+          "Q_exact": "342888800/42245388031",
+          "dQ_dP_exact": "3718505379813180496/11787217642578125",
+          "deleted_edge_count": 5,
+          "deleted_edge_mask_hex": "0x3e0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "19531250/3795623779297",
+          "Q_exact": "2745063525/337963104248",
+          "dQ_dP_exact": "59538447949547684811/37719096456250000",
+          "deleted_edge_count": 6,
+          "deleted_edge_mask_hex": "0x3f0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "3906250/3795623779297",
+          "Q_exact": "391817115/48280443464",
+          "dQ_dP_exact": "297438071765909453631/37719096456250000",
+          "deleted_edge_count": 7,
+          "deleted_edge_mask_hex": "0x3f8",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "781250/3795623779297",
+          "Q_exact": "31002322/3840489821",
+          "dQ_dP_exact": "8405225042615894831/214313048046875",
+          "deleted_edge_count": 8,
+          "deleted_edge_mask_hex": "0x3fc",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "156250/3795623779297",
+          "Q_exact": "86201059/10972828060",
+          "dQ_dP_exact": "327186789340983675523/1714504384375000",
+          "deleted_edge_count": 9,
+          "deleted_edge_mask_hex": "0x3fe",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "31250/3795623779297",
+          "Q_exact": "8174257673/1207011086600",
+          "dQ_dP_exact": "31026406801739760795881/37719096456250000",
+          "deleted_edge_count": 10,
+          "deleted_edge_mask_hex": "0x3ff",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "61035156250/3795623779297",
+          "Q_exact": "3405761649/603505543300",
+          "dQ_dP_exact": "12926989901562162780753/36835055133056640625000",
+          "deleted_edge_count": 1,
+          "deleted_edge_mask_hex": "0x400",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "12207031250/3795623779297",
+          "Q_exact": "3146947959/422453880310",
+          "dQ_dP_exact": "1706375786484365800689/736701102661132812500",
+          "deleted_edge_count": 2,
+          "deleted_edge_mask_hex": "0x600",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "2441406250/3795623779297",
+          "Q_exact": "2688451961/337963104248",
+          "dQ_dP_exact": "1457764598952750121631/117872176425781250000",
+          "deleted_edge_count": 3,
+          "deleted_edge_mask_hex": "0x700",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "488281250/3795623779297",
+          "Q_exact": "248399255/30723918568",
+          "dQ_dP_exact": "26938003401075977821/428626096093750000",
+          "deleted_edge_count": 4,
+          "deleted_edge_mask_hex": "0x780",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "97656250/3795623779297",
+          "Q_exact": "342888800/42245388031",
+          "dQ_dP_exact": "3718505379813180496/11787217642578125",
+          "deleted_edge_count": 5,
+          "deleted_edge_mask_hex": "0x7c0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "19531250/3795623779297",
+          "Q_exact": "1372766125/168981552124",
+          "dQ_dP_exact": "5954861425672454759/3771909645625000",
+          "deleted_edge_count": 6,
+          "deleted_edge_mask_hex": "0x7e0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "3906250/3795623779297",
+          "Q_exact": "2745532275/337963104248",
+          "dQ_dP_exact": "59548614798956516061/7543819291250000",
+          "deleted_edge_count": 7,
+          "deleted_edge_mask_hex": "0x7f0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "781250/3795623779297",
+          "Q_exact": "391819365/48280443464",
+          "dQ_dP_exact": "297439779796610137281/7543819291250000",
+          "deleted_edge_count": 8,
+          "deleted_edge_mask_hex": "0x7f8",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "156250/3795623779297",
+          "Q_exact": "1364058793/168981552124",
+          "dQ_dP_exact": "739636284438566315503/3771909645625000",
+          "deleted_edge_count": 9,
+          "deleted_edge_mask_hex": "0x7fc",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "31250/3795623779297",
+          "Q_exact": "237043381/30175277165",
+          "dQ_dP_exact": "899727493648558683157/942977411406250",
+          "deleted_edge_count": 10,
+          "deleted_edge_mask_hex": "0x7fe",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "6250/3795623779297",
+          "Q_exact": "8173913923/1207011086600",
+          "dQ_dP_exact": "31025102056065627452131/7543819291250000",
+          "deleted_edge_count": 11,
+          "deleted_edge_mask_hex": "0x7ff",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "61035156250/3795623779297",
+          "Q_exact": "154767717/27432070150",
+          "dQ_dP_exact": "587440026912708554949/1674320687866210937500",
+          "deleted_edge_count": 1,
+          "deleted_edge_mask_hex": "0x800",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "12207031250/3795623779297",
+          "Q_exact": "12584960711/1689815521240",
+          "dQ_dP_exact": "6823968019455725742881/2946804410644531250000",
+          "deleted_edge_count": 2,
+          "deleted_edge_mask_hex": "0xc00",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "2441406250/3795623779297",
+          "Q_exact": "2687870861/337963104248",
+          "dQ_dP_exact": "1457449507955871623531/117872176425781250000",
+          "deleted_edge_count": 3,
+          "deleted_edge_mask_hex": "0xe00",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "488281250/3795623779297",
+          "Q_exact": "1365905665/168981552124",
+          "dQ_dP_exact": "148127543495728057643/2357443528515625000",
+          "deleted_edge_count": 4,
+          "deleted_edge_mask_hex": "0xf00",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "97656250/3795623779297",
+          "Q_exact": "124661275/15361959284",
+          "dQ_dP_exact": "2703813141414186421/8572521921875000",
+          "deleted_edge_count": 5,
+          "deleted_edge_mask_hex": "0xf80",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "19531250/3795623779297",
+          "Q_exact": "2745063525/337963104248",
+          "dQ_dP_exact": "59538447949547684811/37719096456250000",
+          "deleted_edge_count": 6,
+          "deleted_edge_mask_hex": "0xfc0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "3906250/3795623779297",
+          "Q_exact": "2745532275/337963104248",
+          "dQ_dP_exact": "59548614798956516061/7543819291250000",
+          "deleted_edge_count": 7,
+          "deleted_edge_mask_hex": "0xfe0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "781250/3795623779297",
+          "Q_exact": "686269825/84490776062",
+          "dQ_dP_exact": "14884697524479947503/377190964562500",
+          "deleted_edge_count": 8,
+          "deleted_edge_mask_hex": "0xff0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "156250/3795623779297",
+          "Q_exact": "342772510/42245388031",
+          "dQ_dP_exact": "18586221283504553221/94297741140625",
+          "deleted_edge_count": 9,
+          "deleted_edge_mask_hex": "0xff8",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "31250/3795623779297",
+          "Q_exact": "389648873/48280443464",
+          "dQ_dP_exact": "1478960527935076782281/1508763858250000",
+          "deleted_edge_count": 10,
+          "deleted_edge_mask_hex": "0xffc",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "6250/3795623779297",
+          "Q_exact": "13271604461/1689815521240",
+          "dQ_dP_exact": "7196288211656534949131/1508763858250000",
+          "deleted_edge_count": 11,
+          "deleted_edge_mask_hex": "0xffe",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "1250/3795623779297",
+          "Q_exact": "28602599043/4224538803100",
+          "dQ_dP_exact": "15509243582472630773253/754381929125000",
+          "deleted_edge_count": 12,
+          "deleted_edge_mask_hex": "0xfff",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "61035156250/3795623779297",
+          "Q_exact": "11901855459/2112269401550",
+          "dQ_dP_exact": "6453566513990887233189/18417527566528320312500",
+          "deleted_edge_count": 1,
+          "deleted_edge_mask_hex": "0x1000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "12207031250/3795623779297",
+          "Q_exact": "1571350092/211226940155",
+          "dQ_dP_exact": "426018126771123474666/184175275665283203125",
+          "deleted_edge_count": 2,
+          "deleted_edge_mask_hex": "0x1800",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "2441406250/3795623779297",
+          "Q_exact": "2684960891/337963104248",
+          "dQ_dP_exact": "1455871629194580067661/117872176425781250000",
+          "deleted_edge_count": 3,
+          "deleted_edge_mask_hex": "0x1c00",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "488281250/3795623779297",
+          "Q_exact": "2728886485/337963104248",
+          "dQ_dP_exact": "295937898099091602887/4714887057031250000",
+          "deleted_edge_count": 4,
+          "deleted_edge_mask_hex": "0x1e00",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "97656250/3795623779297",
+          "Q_exact": "1369811915/168981552124",
+          "dQ_dP_exact": "148551162221096026393/471488705703125000",
+          "deleted_edge_count": 5,
+          "deleted_edge_mask_hex": "0x1f00",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "19531250/3795623779297",
+          "Q_exact": "1371078715/168981552124",
+          "dQ_dP_exact": "148688542112627838953/94297741140625000",
+          "deleted_edge_count": 6,
+          "deleted_edge_mask_hex": "0x1f80",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "3906250/3795623779297",
+          "Q_exact": "391817115/48280443464",
+          "dQ_dP_exact": "297438071765909453631/37719096456250000",
+          "deleted_edge_count": 7,
+          "deleted_edge_mask_hex": "0x1fc0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "781250/3795623779297",
+          "Q_exact": "391819365/48280443464",
+          "dQ_dP_exact": "297439779796610137281/7543819291250000",
+          "deleted_edge_count": 8,
+          "deleted_edge_mask_hex": "0x1fe0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "156250/3795623779297",
+          "Q_exact": "342772510/42245388031",
+          "dQ_dP_exact": "18586221283504553221/94297741140625",
+          "deleted_edge_count": 9,
+          "deleted_edge_mask_hex": "0x1ff0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "31250/3795623779297",
+          "Q_exact": "97830745/12070110866",
+          "dQ_dP_exact": "74265740413668217253/75438192912500",
+          "deleted_edge_count": 10,
+          "deleted_edge_mask_hex": "0x1ff8",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "6250/3795623779297",
+          "Q_exact": "2724633391/337963104248",
+          "dQ_dP_exact": "1477383326963745815161/301752771650000",
+          "deleted_edge_count": 11,
+          "deleted_edge_mask_hex": "0x1ffc",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "1250/3795623779297",
+          "Q_exact": "1205222351/153619592840",
+          "dQ_dP_exact": "653510087827976495321/27432070150000",
+          "deleted_edge_count": 12,
+          "deleted_edge_mask_hex": "0x1ffe",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "250/3795623779297",
+          "Q_exact": "28572082293/4224538803100",
+          "dQ_dP_exact": "15492696425048793384003/150876385825000",
+          "deleted_edge_count": 13,
+          "deleted_edge_mask_hex": "0x1fff",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "61035156250/3795623779297",
+          "Q_exact": "23651123043/4224538803100",
+          "dQ_dP_exact": "12824395004155717577253/36835055133056640625000",
+          "deleted_edge_count": 1,
+          "deleted_edge_mask_hex": "0x2000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "12207031250/3795623779297",
+          "Q_exact": "12499999991/1689815521240",
+          "dQ_dP_exact": "6777899601007412283761/2946804410644531250000",
+          "deleted_edge_count": 2,
+          "deleted_edge_mask_hex": "0x3000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "2441406250/3795623779297",
+          "Q_exact": "2670410147/337963104248",
+          "dQ_dP_exact": "1447981750632742475237/117872176425781250000",
+          "deleted_edge_count": 3,
+          "deleted_edge_mask_hex": "0x3800",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "488281250/3795623779297",
+          "Q_exact": "123375353/15361959284",
+          "dQ_dP_exact": "66898060517994495263/1071565240234375000",
+          "deleted_edge_count": 4,
+          "deleted_edge_mask_hex": "0x3c00",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "97656250/3795623779297",
+          "Q_exact": "61931369/7680979642",
+          "dQ_dP_exact": "33581168122973866799/107156524023437500",
+          "deleted_edge_count": 5,
+          "deleted_edge_mask_hex": "0x3e00",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "19531250/3795623779297",
+          "Q_exact": "389644923/48280443464",
+          "dQ_dP_exact": "1478945535221148559131/942977411406250000",
+          "deleted_edge_count": 6,
+          "deleted_edge_mask_hex": "0x3f00",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "3906250/3795623779297",
+          "Q_exact": "2728094961/337963104248",
+          "dQ_dP_exact": "1479260300878845974631/188595482281250000",
+          "deleted_edge_count": 7,
+          "deleted_edge_mask_hex": "0x3f80",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "781250/3795623779297",
+          "Q_exact": "31002322/3840489821",
+          "dQ_dP_exact": "8405225042615894831/214313048046875",
+          "deleted_edge_count": 8,
+          "deleted_edge_mask_hex": "0x3fc0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "156250/3795623779297",
+          "Q_exact": "1364058793/168981552124",
+          "dQ_dP_exact": "739636284438566315503/3771909645625000",
+          "deleted_edge_count": 9,
+          "deleted_edge_mask_hex": "0x3fe0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "31250/3795623779297",
+          "Q_exact": "389648873/48280443464",
+          "dQ_dP_exact": "1478960527935076782281/1508763858250000",
+          "deleted_edge_count": 10,
+          "deleted_edge_mask_hex": "0x3ff0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "6250/3795623779297",
+          "Q_exact": "2724633391/337963104248",
+          "dQ_dP_exact": "1477383326963745815161/301752771650000",
+          "deleted_edge_count": 11,
+          "deleted_edge_mask_hex": "0x3ff8",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "1250/3795623779297",
+          "Q_exact": "1355041461/168981552124",
+          "dQ_dP_exact": "734746798757849776131/30175277165000",
+          "deleted_edge_count": 12,
+          "deleted_edge_mask_hex": "0x3ffc",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "250/3795623779297",
+          "Q_exact": "235475811/30175277165",
+          "dQ_dP_exact": "893777587680846084867/7543819291250",
+          "deleted_edge_count": 13,
+          "deleted_edge_mask_hex": "0x3ffe",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "50/3795623779297",
+          "Q_exact": "56838989161/8449077606200",
+          "dQ_dP_exact": "30819916978670862742831/60350554330000",
+          "deleted_edge_count": 14,
+          "deleted_edge_mask_hex": "0x3fff",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "61035156250/3795623779297",
+          "Q_exact": "2080743963/384048982100",
+          "dQ_dP_exact": "1128245894941639590573/3348641375732421875000",
+          "deleted_edge_count": 1,
+          "deleted_edge_mask_hex": "0x4000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "12207031250/3795623779297",
+          "Q_exact": "3036499023/422453880310",
+          "dQ_dP_exact": "1646486842501558303833/736701102661132812500",
+          "deleted_edge_count": 2,
+          "deleted_edge_mask_hex": "0x6000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "2441406250/3795623779297",
+          "Q_exact": "12988281241/1689815521240",
+          "dQ_dP_exact": "7042661304362392752511/589360882128906250000",
+          "deleted_edge_count": 3,
+          "deleted_edge_mask_hex": "0x7000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "488281250/3795623779297",
+          "Q_exact": "13205566361/1689815521240",
+          "dQ_dP_exact": "7160480242699450204031/117872176425781250000",
+          "deleted_edge_count": 4,
+          "deleted_edge_mask_hex": "0x7800",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "97656250/3795623779297",
+          "Q_exact": "3314697209/422453880310",
+          "dQ_dP_exact": "1797334792521399697439/5893608821289062500",
+          "deleted_edge_count": 5,
+          "deleted_edge_mask_hex": "0x7c00",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "19531250/3795623779297",
+          "Q_exact": "6635692793/844907760620",
+          "dQ_dP_exact": "3598084765317217929503/2357443528515625000",
+          "deleted_edge_count": 6,
+          "deleted_edge_mask_hex": "0x7e00",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "3906250/3795623779297",
+          "Q_exact": "13274291211/1689815521240",
+          "dQ_dP_exact": "7197745053397824408381/942977411406250000",
+          "deleted_edge_count": 7,
+          "deleted_edge_mask_hex": "0x7f00",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "781250/3795623779297",
+          "Q_exact": "1206811701/153619592840",
+          "dQ_dP_exact": "654371884207065879171/17145043843750000",
+          "deleted_edge_count": 8,
+          "deleted_edge_mask_hex": "0x7f80",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "156250/3795623779297",
+          "Q_exact": "86201059/10972828060",
+          "dQ_dP_exact": "327186789340983675523/1714504384375000",
+          "deleted_edge_count": 9,
+          "deleted_edge_mask_hex": "0x7fc0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "31250/3795623779297",
+          "Q_exact": "237043381/30175277165",
+          "dQ_dP_exact": "899727493648558683157/942977411406250",
+          "deleted_edge_count": 10,
+          "deleted_edge_mask_hex": "0x7fe0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "6250/3795623779297",
+          "Q_exact": "13271604461/1689815521240",
+          "dQ_dP_exact": "7196288211656534949131/1508763858250000",
+          "deleted_edge_count": 11,
+          "deleted_edge_mask_hex": "0x7ff0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "1250/3795623779297",
+          "Q_exact": "1205222351/153619592840",
+          "dQ_dP_exact": "653510087827976495321/27432070150000",
+          "deleted_edge_count": 12,
+          "deleted_edge_mask_hex": "0x7ff8",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "250/3795623779297",
+          "Q_exact": "235475811/30175277165",
+          "dQ_dP_exact": "893777587680846084867/7543819291250",
+          "deleted_edge_count": 13,
+          "deleted_edge_mask_hex": "0x7ffc",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "50/3795623779297",
+          "Q_exact": "6416320791/844907760620",
+          "dQ_dP_exact": "3479134252845333780561/6035055433000",
+          "deleted_edge_count": 14,
+          "deleted_edge_mask_hex": "0x7ffe",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "10/3795623779297",
+          "Q_exact": "55313110331/8449077606200",
+          "dQ_dP_exact": "29992536697031736373901/12070110866000",
+          "deleted_edge_count": 15,
+          "deleted_edge_mask_hex": "0x7fff",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "61035156250/3795623779297",
+          "Q_exact": "4768371582/1056134700775",
+          "dQ_dP_exact": "1292781754654518195561/4604381891632080078125",
+          "deleted_edge_count": 1,
+          "deleted_edge_mask_hex": "0x8000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "12207031250/3795623779297",
+          "Q_exact": "51879882811/8449077606200",
+          "dQ_dP_exact": "28130930980653326851981/14734022053222656250000",
+          "deleted_edge_count": 2,
+          "deleted_edge_mask_hex": "0xc000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "2441406250/3795623779297",
+          "Q_exact": "55847167961/8449077606200",
+          "dQ_dP_exact": "30282119817023593357631/2946804410644531250000",
+          "deleted_edge_count": 3,
+          "deleted_edge_mask_hex": "0xe000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "488281250/3795623779297",
+          "Q_exact": "2585671163/384048982100",
+          "dQ_dP_exact": "1402033564532189901773/26789131005859375000",
+          "deleted_edge_count": 4,
+          "deleted_edge_mask_hex": "0xf000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "97656250/3795623779297",
+          "Q_exact": "28570556543/4224538803100",
+          "dQ_dP_exact": "15491869114622898755753/58936088212890625000",
+          "deleted_edge_count": 5,
+          "deleted_edge_mask_hex": "0xf800",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "19531250/3795623779297",
+          "Q_exact": "57202147461/8449077606200",
+          "dQ_dP_exact": "31016833018546444702131/23574435285156250000",
+          "deleted_edge_count": 6,
+          "deleted_edge_mask_hex": "0xfc00",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "3906250/3795623779297",
+          "Q_exact": "8173757673/1207011086600",
+          "dQ_dP_exact": "31024508989850112295881/4714887057031250000",
+          "deleted_edge_count": 7,
+          "deleted_edge_mask_hex": "0xfe00",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "781250/3795623779297",
+          "Q_exact": "14304876709/2112269401550",
+          "dQ_dP_exact": "7756561456656030241939/235744352851562500",
+          "deleted_edge_count": 8,
+          "deleted_edge_mask_hex": "0xff00",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "156250/3795623779297",
+          "Q_exact": "2043576137/301752771650",
+          "dQ_dP_exact": "7756646180401103835689/47148870570312500",
+          "deleted_edge_count": 9,
+          "deleted_edge_mask_hex": "0xff80",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "31250/3795623779297",
+          "Q_exact": "8174257673/1207011086600",
+          "dQ_dP_exact": "31026406801739760795881/37719096456250000",
+          "deleted_edge_count": 10,
+          "deleted_edge_mask_hex": "0xffc0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "6250/3795623779297",
+          "Q_exact": "8173913923/1207011086600",
+          "dQ_dP_exact": "31025102056065627452131/7543819291250000",
+          "deleted_edge_count": 11,
+          "deleted_edge_mask_hex": "0xffe0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "1250/3795623779297",
+          "Q_exact": "28602599043/4224538803100",
+          "dQ_dP_exact": "15509243582472630773253/754381929125000",
+          "deleted_edge_count": 12,
+          "deleted_edge_mask_hex": "0xfff0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "250/3795623779297",
+          "Q_exact": "28572082293/4224538803100",
+          "dQ_dP_exact": "15492696425048793384003/150876385825000",
+          "deleted_edge_count": 13,
+          "deleted_edge_mask_hex": "0xfff8",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "50/3795623779297",
+          "Q_exact": "56838989161/8449077606200",
+          "dQ_dP_exact": "30819916978670862742831/60350554330000",
+          "deleted_edge_count": 14,
+          "deleted_edge_mask_hex": "0xfffc",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "10/3795623779297",
+          "Q_exact": "55313110331/8449077606200",
+          "dQ_dP_exact": "29992536697031736373901/12070110866000",
+          "deleted_edge_count": 15,
+          "deleted_edge_mask_hex": "0xfffe",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "2/3795623779297",
+          "Q_exact": "541860407/96012245525",
+          "dQ_dP_exact": "293814035124107227697/27432070150",
+          "deleted_edge_count": 16,
+          "deleted_edge_mask_hex": "0xffff",
+          "ordered_pair_count": 2
+        }
+      ],
+      "third_likelihood_moment_exact": "526395643739299091458765872681794493131668748568222822462001632012568533929/716493021793434695255410892031621187925338745117187500000",
+      "uniform_source_c0_exact": "1/9",
+      "uniform_source_c_exact": "1/36",
+      "vertices": 17,
+      "weight": "w_i = 1"
+    },
+    {
+      "KL_Q_terminal_to_P_terminal_float": 11.368520585953672,
+      "N": 24,
+      "V_exact": "2197921276092529297/59604644775390625",
+      "binary_event_KL_lower_float": 5.256718032613949,
+      "bridge_identities_checked": 5200,
+      "chi_square_exact": "226813372618863809761067950912724064678339350325792167269667627369/18728065565764935818856071935958576250076293945312500",
+      "chi_square_float": 12110880956839.482,
+      "connected_fourth_defect_exact": "727473636885633826580829918384552002/3552713678800500929355621337890625",
+      "delta_exact": "363736818442816913290414959192276001/4830857935900212397067807614803314209",
+      "delta_float": 0.07529445561620224,
+      "displayed_BI17_lower_float": -0.6485034415985153,
+      "exact_probability_and_identity_check": "PASS",
+      "m4_exact": "230940058827400207489/59604644775390625",
+      "max_record_A_exact": "11102230246251561641693115234375000/2197921276092529297",
+      "ordered_four_tuples_checked": 390625,
+      "ordered_pairs_checked": 625,
+      "ordinary_loss_l_exact": "30808688933348094373010098934173584/4830857935900212397067807614803314209",
+      "ordinary_loss_l_float": 0.0063774777362826775,
+      "rare_pair_P_exact": "762919922/2197921276092529297",
+      "rare_pair_P_float": 3.4710975788738037e-10,
+      "rare_pair_Q_exact": "103101370370409673/626702482501665751",
+      "rare_pair_Q_float": 0.16451406089672804,
+      "rare_terminal_P_exact": "7781982422/2197921276092529297",
+      "rare_terminal_P_float": 3.5406101695483974e-09,
+      "rare_terminal_Q_exact": "383246998215707143/1253404965003331502",
+      "rare_terminal_Q_float": 0.3057647040792506,
+      "response_mass_m_exact": "8965050923848139061927795410156250000/4830857935900212397067807614803314209",
+      "response_mass_m_float": 1.8557885665038782,
+      "t_exact": "1/5",
+      "terminal_graph_atoms": 301,
+      "terminal_pushforward": [
+        {
+          "P_exact": "1490116119384765625/2197921276092529297",
+          "Q_exact": "0",
+          "dQ_dP_exact": "0",
+          "deleted_edge_count": 0,
+          "deleted_edge_mask_hex": "0x0",
+          "ordered_pair_count": 25
+        },
+        {
+          "P_exact": "23841857910156250/2197921276092529297",
+          "Q_exact": "1241763432820638/626702482501665751",
+          "dQ_dP_exact": "1364649134435088224786644180615743/7470875769873449218273162841796875",
+          "deleted_edge_count": 1,
+          "deleted_edge_mask_hex": "0x1",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "23841857910156250/2197921276092529297",
+          "Q_exact": "2980232238769531/1253404965003331502",
+          "dQ_dP_exact": "6550315845288423039391636848449707/29883503079493796873092651367187500",
+          "deleted_edge_count": 1,
+          "deleted_edge_mask_hex": "0x2",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "4768371582031250/2197921276092529297",
+          "Q_exact": "20265579223632811/7520429790019989012",
+          "dQ_dP_exact": "44542147747961277107447385787963867/35860203695392556247711181640625000",
+          "deleted_edge_count": 2,
+          "deleted_edge_mask_hex": "0x3",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "23841857910156250/2197921276092529297",
+          "Q_exact": "3079573313395181/1253404965003331502",
+          "dQ_dP_exact": "6768659706798034869519372781117757/29883503079493796873092651367187500",
+          "deleted_edge_count": 1,
+          "deleted_edge_mask_hex": "0x4",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "4768371582031250/2197921276092529297",
+          "Q_exact": "1976887385050455/626702482501665751",
+          "dQ_dP_exact": "869008568808263875593493382136027/597670061589875937461853027343750",
+          "deleted_edge_count": 2,
+          "deleted_edge_mask_hex": "0x6",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "953674316406250/2197921276092529297",
+          "Q_exact": "21815299987792961/7520429790019989012",
+          "dQ_dP_exact": "47948311987511243636652827262878417/7172040739078511249542236328125000",
+          "deleted_edge_count": 3,
+          "deleted_edge_mask_hex": "0x7",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "23841857910156250/2197921276092529297",
+          "Q_exact": "1549720764160153/626702482501665751",
+          "dQ_dP_exact": "3406164239549973122969269752502441/14941751539746898436546325683593750",
+          "deleted_edge_count": 1,
+          "deleted_edge_mask_hex": "0x8",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "4768371582031250/2197921276092529297",
+          "Q_exact": "24414062499999955/7520429790019989012",
+          "dQ_dP_exact": "10732037480920533426716327667236327/7172040739078511249542236328125000",
+          "deleted_edge_count": 2,
+          "deleted_edge_mask_hex": "0xc",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "953674316406250/2197921276092529297",
+          "Q_exact": "25367736816406205/7520429790019989012",
+          "dQ_dP_exact": "11151257695018992536404132843017577/1434408147815702249908447265625000",
+          "deleted_edge_count": 3,
+          "deleted_edge_mask_hex": "0xe",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "190734863281250/2197921276092529297",
+          "Q_exact": "11110305786132793/3760214895009994506",
+          "dQ_dP_exact": "24419577471235200279849767684936521/717204073907851124954223632812500",
+          "deleted_edge_count": 4,
+          "deleted_edge_mask_hex": "0xf",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "23841857910156250/2197921276092529297",
+          "Q_exact": "1551707585652653/626702482501665751",
+          "dQ_dP_exact": "3410531116780136786595235268274941/14941751539746898436546325683593750",
+          "deleted_edge_count": 1,
+          "deleted_edge_mask_hex": "0x10",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "4768371582031250/2197921276092529297",
+          "Q_exact": "2046028772989890/626702482501665751",
+          "dQ_dP_exact": "449701017165197096790616710980733/298835030794937968730926513671875",
+          "deleted_edge_count": 2,
+          "deleted_edge_mask_hex": "0x18",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "953674316406250/2197921276092529297",
+          "Q_exact": "26078224182128675/7520429790019989012",
+          "dQ_dP_exact": "2292715350904452540110802650451659/286881629563140449981689453125000",
+          "deleted_edge_count": 3,
+          "deleted_edge_mask_hex": "0x1c",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "190734863281250/2197921276092529297",
+          "Q_exact": "25792121887206805/7520429790019989012",
+          "dQ_dP_exact": "11337810690292727165568947792053217/286881629563140449981689453125000",
+          "deleted_edge_count": 4,
+          "deleted_edge_mask_hex": "0x1e",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "38146972656250/2197921276092529297",
+          "Q_exact": "11160373687744043/3760214895009994506",
+          "dQ_dP_exact": "24529622777435874083543121814727771/143440814781570224990844726562500",
+          "deleted_edge_count": 5,
+          "deleted_edge_mask_hex": "0x1f",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "23841857910156250/2197921276092529297",
+          "Q_exact": "3104209899902181/1253404965003331502",
+          "dQ_dP_exact": "6822808984452064298481345176696757/29883503079493796873092651367187500",
+          "deleted_edge_count": 1,
+          "deleted_edge_mask_hex": "0x20",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "4768371582031250/2197921276092529297",
+          "Q_exact": "24580001831053555/7520429790019989012",
+          "dQ_dP_exact": "10804981798173187263924455642700167/7172040739078511249542236328125000",
+          "deleted_edge_count": 2,
+          "deleted_edge_mask_hex": "0x30",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "953674316406250/2197921276092529297",
+          "Q_exact": "26220321655272275/7520429790019989012",
+          "dQ_dP_exact": "2305208113284504749011964797973627/286881629563140449981689453125000",
+          "deleted_edge_count": 3,
+          "deleted_edge_mask_hex": "0x38",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "190734863281250/2197921276092529297",
+          "Q_exact": "13253211975097075/3760214895009994506",
+          "dQ_dP_exact": "1165180663065206147796616554260251/28688162956314044998168945312500",
+          "deleted_edge_count": 4,
+          "deleted_edge_mask_hex": "0x3c",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "38146972656250/2197921276092529297",
+          "Q_exact": "6474018096923545/1880107447504997253",
+          "dQ_dP_exact": "2845876423407265208823406696319573/14344081478157022499084472656250",
+          "deleted_edge_count": 5,
+          "deleted_edge_mask_hex": "0x3e",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "7629394531250/2197921276092529297",
+          "Q_exact": "7448196411132487/2506809930006663004",
+          "dQ_dP_exact": "16370549360544112809933423995971639/19125441970876029998779296875000",
+          "deleted_edge_count": 6,
+          "deleted_edge_mask_hex": "0x3f",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "23841857910156250/2197921276092529297",
+          "Q_exact": "3104368845620931/1253404965003331502",
+          "dQ_dP_exact": "6823158334629048742741962273915507/29883503079493796873092651367187500",
+          "deleted_edge_count": 1,
+          "deleted_edge_mask_hex": "0x40",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "4768371582031250/2197921276092529297",
+          "Q_exact": "2048794428507015/626702482501665751",
+          "dQ_dP_exact": "900617772951080538383682171503691/597670061589875937461853027343750",
+          "deleted_edge_count": 2,
+          "deleted_edge_mask_hex": "0x60",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "953674316406250/2197921276092529297",
+          "Q_exact": "26248741149896525/7520429790019989012",
+          "dQ_dP_exact": "2307706665760122202468031883239717/286881629563140449981689453125000",
+          "deleted_edge_count": 3,
+          "deleted_edge_mask_hex": "0x70",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "190734863281250/2197921276092529297",
+          "Q_exact": "26649284362787125/7520429790019989012",
+          "dQ_dP_exact": "468584232748878113952106285095209/11475265182525617999267578125000",
+          "deleted_edge_count": 4,
+          "deleted_edge_mask_hex": "0x78",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "38146972656250/2197921276092529297",
+          "Q_exact": "6652784347532725/1880107447504997253",
+          "dQ_dP_exact": "584891850507901273701076269149773/2868816295631404499816894531250",
+          "deleted_edge_count": 5,
+          "deleted_edge_mask_hex": "0x7c",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "7629394531250/2197921276092529297",
+          "Q_exact": "12960338592526465/3760214895009994506",
+          "dQ_dP_exact": "5697160787575404607083556652069021/5737632591262808999633789062500",
+          "deleted_edge_count": 6,
+          "deleted_edge_mask_hex": "0x7e",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "1525878906250/2197921276092529297",
+          "Q_exact": "7450040181476237/2506809930006663004",
+          "dQ_dP_exact": "16374601822610869371332160631815389/3825088394175205999755859375000",
+          "deleted_edge_count": 7,
+          "deleted_edge_mask_hex": "0x7f",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "23841857910156250/2197921276092529297",
+          "Q_exact": "1552200317380778/626702482501665751",
+          "dQ_dP_exact": "1705807051164394281901574134826533/7470875769873449218273162841796875",
+          "deleted_edge_count": 1,
+          "deleted_edge_mask_hex": "0x80",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "4768371582031250/2197921276092529297",
+          "Q_exact": "24586639404268555/7520429790019989012",
+          "dQ_dP_exact": "10807899570851361342389129638671167/7172040739078511249542236328125000",
+          "deleted_edge_count": 2,
+          "deleted_edge_mask_hex": "0xc0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "953674316406250/2197921276092529297",
+          "Q_exact": "26254425048799025/7520429790019989012",
+          "dQ_dP_exact": "2308206376253280751538418579101417/286881629563140449981689453125000",
+          "deleted_edge_count": 3,
+          "deleted_edge_mask_hex": "0xe0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "190734863281250/2197921276092529297",
+          "Q_exact": "13338928222641625/3760214895009994506",
+          "dQ_dP_exact": "234543313126521073295103912353501/5737632591262808999633789062500",
+          "deleted_edge_count": 4,
+          "deleted_edge_mask_hex": "0xf0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "38146972656250/2197921276092529297",
+          "Q_exact": "13377075195297875/3760214895009994506",
+          "dQ_dP_exact": "235214065469078607870604400634751/1147526518252561799926757812500",
+          "deleted_edge_count": 5,
+          "deleted_edge_mask_hex": "0xf8",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "7629394531250/2197921276092529297",
+          "Q_exact": "8878631591787175/2506809930006663004",
+          "dQ_dP_exact": "780581331127052493437814331054639/765017678835041199951171875000",
+          "deleted_edge_count": 6,
+          "deleted_edge_mask_hex": "0xfc",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "1525878906250/2197921276092529297",
+          "Q_exact": "8642120361318685/2506809930006663004",
+          "dQ_dP_exact": "3798940042538958899892852783202889/765017678835041199951171875000",
+          "deleted_edge_count": 7,
+          "deleted_edge_mask_hex": "0xfe",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "305175781250/2197921276092529297",
+          "Q_exact": "5587844848626709/1880107447504997253",
+          "dQ_dP_exact": "12281643080300682448549184799193573/573763259126280899963378906250",
+          "deleted_edge_count": 8,
+          "deleted_edge_mask_hex": "0xff",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "23841857910156250/2197921276092529297",
+          "Q_exact": "1552203496287028/626702482501665751",
+          "dQ_dP_exact": "1705810544657235071160054405529658/7470875769873449218273162841796875",
+          "deleted_edge_count": 1,
+          "deleted_edge_mask_hex": "0x100",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "4768371582031250/2197921276092529297",
+          "Q_exact": "2048905054716390/626702482501665751",
+          "dQ_dP_exact": "450333201245468147124629410107783/298835030794937968730926513671875",
+          "deleted_edge_count": 2,
+          "deleted_edge_mask_hex": "0x180",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "953674316406250/2197921276092529297",
+          "Q_exact": "26255561828467775/7520429790019989012",
+          "dQ_dP_exact": "2308306318342087753248362312316167/286881629563140449981689453125000",
+          "deleted_edge_count": 3,
+          "deleted_edge_mask_hex": "0x1c0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "190734863281250/2197921276092529297",
+          "Q_exact": "26683570861670125/7520429790019989012",
+          "dQ_dP_exact": "469187104951899461474876167297217/11475265182525617999267578125000",
+          "deleted_edge_count": 4,
+          "deleted_edge_mask_hex": "0x1e0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "38146972656250/2197921276092529297",
+          "Q_exact": "13391376495288125/3760214895009994506",
+          "dQ_dP_exact": "47093106104254685344990134429917/229505303650512359985351562500",
+          "deleted_edge_count": 5,
+          "deleted_edge_mask_hex": "0x1f0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "7629394531250/2197921276092529297",
+          "Q_exact": "13389469146655375/3760214895009994506",
+          "dQ_dP_exact": "235431992904146648956813694000171/229505303650512359985351562500",
+          "deleted_edge_count": 6,
+          "deleted_edge_mask_hex": "0x1f8",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "1525878906250/2197921276092529297",
+          "Q_exact": "8880536397249675/2506809930006663004",
+          "dQ_dP_exact": "780748795625166334256229006449139/153003535767008239990234375000",
+          "deleted_edge_count": 7,
+          "deleted_edge_mask_hex": "0x1fc",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "305175781250/2197921276092529297",
+          "Q_exact": "8642550150506185/2506809930006663004",
+          "dQ_dP_exact": "3799128971098847054161128298440389/153003535767008239990234375000",
+          "deleted_edge_count": 8,
+          "deleted_edge_mask_hex": "0x1fe",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "61035156250/2197921276092529297",
+          "Q_exact": "5587915420501709/1880107447504997253",
+          "dQ_dP_exact": "12281798191726238691015166521068573/114752651825256179992675781250",
+          "deleted_edge_count": 9,
+          "deleted_edge_mask_hex": "0x1ff",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "23841857910156250/2197921276092529297",
+          "Q_exact": "3104408264058431/1253404965003331502",
+          "dQ_dP_exact": "6823244973251500316352272987353007/29883503079493796873092651367187500",
+          "deleted_edge_count": 1,
+          "deleted_edge_mask_hex": "0x200",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "4768371582031250/2197921276092529297",
+          "Q_exact": "24586904906518555/7520429790019989012",
+          "dQ_dP_exact": "10808016281460186429936438522321167/7172040739078511249542236328125000",
+          "deleted_edge_count": 2,
+          "deleted_edge_mask_hex": "0x300",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "953674316406250/2197921276092529297",
+          "Q_exact": "26255789183842775/7520429790019989012",
+          "dQ_dP_exact": "2308326306710725613069683029171167/286881629563140449981689453125000",
+          "deleted_edge_count": 3,
+          "deleted_edge_mask_hex": "0x380",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "190734863281250/2197921276092529297",
+          "Q_exact": "13342356872192875/3760214895009994506",
+          "dQ_dP_exact": "234603600340896733118525004577271/5737632591262808999633789062500",
+          "deleted_edge_count": 4,
+          "deleted_edge_mask_hex": "0x3c0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "38146972656250/2197921276092529297",
+          "Q_exact": "6697118377502500/1880107447504997253",
+          "dQ_dP_exact": "11775791176338419318868869552594/57376325912628089996337890625",
+          "deleted_edge_count": 5,
+          "deleted_edge_mask_hex": "0x3e0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "7629394531250/2197921276092529297",
+          "Q_exact": "8935848998779375/2506809930006663004",
+          "dQ_dP_exact": "31424468214987702669500335082959/30600707153401647998046875000",
+          "deleted_edge_count": 6,
+          "deleted_edge_mask_hex": "0x3f0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "1525878906250/2197921276092529297",
+          "Q_exact": "8928219604248375/2506809930006663004",
+          "dQ_dP_exact": "156988190606431402274953762817139/30600707153401647998046875000",
+          "deleted_edge_count": 7,
+          "deleted_edge_mask_hex": "0x3f8",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "305175781250/2197921276092529297",
+          "Q_exact": "6660726165589600/1880107447504997253",
+          "dQ_dP_exact": "292795035071511864678822225570224/11475265182525617999267578125",
+          "deleted_edge_count": 8,
+          "deleted_edge_mask_hex": "0x3fc",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "61035156250/2197921276092529297",
+          "Q_exact": "12963969421032715/3760214895009994506",
+          "dQ_dP_exact": "5698756842620150633480398826590271/45901060730102471997070312500",
+          "deleted_edge_count": 9,
+          "deleted_edge_mask_hex": "0x3fe",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "12207031250/2197921276092529297",
+          "Q_exact": "22351724242553711/7520429790019989012",
+          "dQ_dP_exact": "49127330270061975310556588363571167/91802121460204943994140625000",
+          "deleted_edge_count": 10,
+          "deleted_edge_mask_hex": "0x3ff",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "23841857910156250/2197921276092529297",
+          "Q_exact": "3104408517964681/1253404965003331502",
+          "dQ_dP_exact": "6823245531317449324221039803759257/29883503079493796873092651367187500",
+          "deleted_edge_count": 1,
+          "deleted_edge_mask_hex": "0x400",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "4768371582031250/2197921276092529297",
+          "Q_exact": "2048909479482015/626702482501665751",
+          "dQ_dP_exact": "900668347548238076320849354418691/597670061589875937461853027343750",
+          "deleted_edge_count": 2,
+          "deleted_edge_mask_hex": "0x600",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "953674316406250/2197921276092529297",
+          "Q_exact": "26255834652124025/7520429790019989012",
+          "dQ_dP_exact": "2308330304138835482430607023602417/286881629563140449981689453125000",
+          "deleted_edge_count": 3,
+          "deleted_edge_mask_hex": "0x700",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "190734863281250/2197921276092529297",
+          "Q_exact": "26684942318120125/7520429790019989012",
+          "dQ_dP_exact": "469211219778384976115685644222417/11475265182525617999267578125000",
+          "deleted_edge_count": 4,
+          "deleted_edge_mask_hex": "0x780",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "38146972656250/2197921276092529297",
+          "Q_exact": "6697404402771250/1880107447504997253",
+          "dQ_dP_exact": "11776294105157367885782502891449/57376325912628089996337890625",
+          "deleted_edge_count": 5,
+          "deleted_edge_mask_hex": "0x7c0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "7629394531250/2197921276092529297",
+          "Q_exact": "13406634367065625/3760214895009994506",
+          "dQ_dP_exact": "9429352613173387945234599114917/9180212146020494399414062500",
+          "deleted_edge_count": 6,
+          "deleted_edge_mask_hex": "0x7e0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "1525878906250/2197921276092529297",
+          "Q_exact": "8937756244710625/2506809930006663004",
+          "dQ_dP_exact": "31431175377245359124540694559489/6120141430680329599609375000",
+          "deleted_edge_count": 7,
+          "deleted_edge_mask_hex": "0x7f0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "305175781250/2197921276092529297",
+          "Q_exact": "8928651833904625/2506809930006663004",
+          "dQ_dP_exact": "156995790660492442557203645730389/6120141430680329599609375000",
+          "deleted_edge_count": 8,
+          "deleted_edge_mask_hex": "0x7f8",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "61035156250/2197921276092529297",
+          "Q_exact": "13321597135632325/3760214895009994506",
+          "dQ_dP_exact": "1171192871037583313948958907309021/9180212146020494399414062500",
+          "deleted_edge_count": 9,
+          "deleted_edge_mask_hex": "0x7fc",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "12207031250/2197921276092529297",
+          "Q_exact": "6482000655242920/1880107447504997253",
+          "dQ_dP_exact": "1424692715180412978014908675182724/2295053036505123599853515625",
+          "deleted_edge_count": 10,
+          "deleted_edge_mask_hex": "0x7fe",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "2441406250/2197921276092529297",
+          "Q_exact": "22351737973022461/7520429790019989012",
+          "dQ_dP_exact": "49127360448551371659152209281539917/18360424292040988798828125000",
+          "deleted_edge_count": 11,
+          "deleted_edge_mask_hex": "0x7ff",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "23841857910156250/2197921276092529297",
+          "Q_exact": "1552204283396403/626702482501665751",
+          "dQ_dP_exact": "3411622819318912066713285941918691/14941751539746898436546325683593750",
+          "deleted_edge_count": 1,
+          "deleted_edge_mask_hex": "0x800",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "4768371582031250/2197921276092529297",
+          "Q_exact": "24586915509643555/7520429790019989012",
+          "dQ_dP_exact": "10808020942426992543656378972946167/7172040739078511249542236328125000",
+          "deleted_edge_count": 2,
+          "deleted_edge_mask_hex": "0xc00",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "953674316406250/2197921276092529297",
+          "Q_exact": "26255843731811525/7520429790019989012",
+          "dQ_dP_exact": "2308331102396368943286091077789917/286881629563140449981689453125000",
+          "deleted_edge_count": 3,
+          "deleted_edge_mask_hex": "0xe00",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "190734863281250/2197921276092529297",
+          "Q_exact": "13342494009411625/3760214895009994506",
+          "dQ_dP_exact": "234606011675383411361208552359021/5737632591262808999633789062500",
+          "deleted_edge_count": 4,
+          "deleted_edge_mask_hex": "0xf00",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "38146972656250/2197921276092529297",
+          "Q_exact": "13394923208620625/3760214895009994506",
+          "dQ_dP_exact": "47105578738964609804448241233521/229505303650512359985351562500",
+          "deleted_edge_count": 5,
+          "deleted_edge_mask_hex": "0xf80",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "7629394531250/2197921276092529297",
+          "Q_exact": "8938137689209375/2506809930006663004",
+          "dQ_dP_exact": "6286503358642496168970959345459/6120141430680329599609375000",
+          "deleted_edge_count": 6,
+          "deleted_edge_mask_hex": "0xfc0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "1525878906250/2197921276092529297",
+          "Q_exact": "8939663568115625/2506809930006663004",
+          "dQ_dP_exact": "6287576562390588224291760126709/1224028286136065919921875000",
+          "deleted_edge_count": 7,
+          "deleted_edge_mask_hex": "0xfe0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "305175781250/2197921276092529297",
+          "Q_exact": "6703641413880625/1880107447504997253",
+          "dQ_dP_exact": "23574521745381169022470336437073/918021214602049439941406250",
+          "deleted_edge_count": 8,
+          "deleted_edge_mask_hex": "0xff0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "61035156250/2197921276092529297",
+          "Q_exact": "6696561335760500/1880107447504997253",
+          "dQ_dP_exact": "58874058546106442812453200101474/459010607301024719970703125",
+          "deleted_edge_count": 9,
+          "deleted_edge_mask_hex": "0xff8",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "12207031250/2197921276092529297",
+          "Q_exact": "26643258282592775/7520429790019989012",
+          "dQ_dP_exact": "2342391369749566503002345472321167/3672084858408197759765625000",
+          "deleted_edge_count": 10,
+          "deleted_edge_mask_hex": "0xffc",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "2441406250/2197921276092529297",
+          "Q_exact": "25928016583862305/7520429790019989012",
+          "dQ_dP_exact": "11397547859310179912202060125289917/3672084858408197759765625000",
+          "deleted_edge_count": 11,
+          "deleted_edge_mask_hex": "0xffe",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "488281250/2197921276092529297",
+          "Q_exact": "3725290158589681/1253404965003331502",
+          "dQ_dP_exact": "8187894499182372503448277694384257/612014143068032959960937500",
+          "deleted_edge_count": 12,
+          "deleted_edge_mask_hex": "0xfff",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "23841857910156250/2197921276092529297",
+          "Q_exact": "1552204283396403/626702482501665751",
+          "dQ_dP_exact": "3411622819318912066713285941918691/14941751539746898436546325683593750",
+          "deleted_edge_count": 1,
+          "deleted_edge_mask_hex": "0x1000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "4768371582031250/2197921276092529297",
+          "Q_exact": "2048909649403890/626702482501665751",
+          "dQ_dP_exact": "450334211121609471763949841076533/298835030794937968730926513671875",
+          "deleted_edge_count": 2,
+          "deleted_edge_mask_hex": "0x1800",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "953674316406250/2197921276092529297",
+          "Q_exact": "26255845477905275/7520429790019989012",
+          "dQ_dP_exact": "2308331255907433070373684165133667/286881629563140449981689453125000",
+          "deleted_edge_count": 3,
+          "deleted_edge_mask_hex": "0x1c00",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "190734863281250/2197921276092529297",
+          "Q_exact": "26684997088745125/7520429790019989012",
+          "dQ_dP_exact": "469212182830560915198785064227417/11475265182525617999267578125000",
+          "deleted_edge_count": 4,
+          "deleted_edge_mask_hex": "0x1e00",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "38146972656250/2197921276092529297",
+          "Q_exact": "13394946054089375/3760214895009994506",
+          "dQ_dP_exact": "47105659079031534495648502150271/229505303650512359985351562500",
+          "deleted_edge_count": 5,
+          "deleted_edge_mask_hex": "0x1f00",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "7629394531250/2197921276092529297",
+          "Q_exact": "13407320932009375/3760214895009994506",
+          "dQ_dP_exact": "9429835498196519911825507925171/9180212146020494399414062500",
+          "deleted_edge_count": 6,
+          "deleted_edge_mask_hex": "0x1f80",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "1525878906250/2197921276092529297",
+          "Q_exact": "8940045009359375/2506809930006663004",
+          "dQ_dP_exact": "1257568968658931553435320408903/244805657227213183984375000",
+          "deleted_edge_count": 7,
+          "deleted_edge_mask_hex": "0x1fc0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "305175781250/2197921276092529297",
+          "Q_exact": "8940095871990625/2506809930006663004",
+          "dQ_dP_exact": "6287880616753660142779326246989/244805657227213183984375000",
+          "deleted_edge_count": 8,
+          "deleted_edge_mask_hex": "0x1fe0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "61035156250/2197921276092529297",
+          "Q_exact": "6703713871771250/1880107447504997253",
+          "dQ_dP_exact": "11787388278082124889567313525849/91802121460204943994140625",
+          "deleted_edge_count": 9,
+          "deleted_edge_mask_hex": "0x1ff0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "12207031250/2197921276092529297",
+          "Q_exact": "6696577336151125/1880107447504997253",
+          "dQ_dP_exact": "117748398433004729456445570256073/183604242920409887988281250",
+          "deleted_edge_count": 10,
+          "deleted_edge_mask_hex": "0x1ff8",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "2441406250/2197921276092529297",
+          "Q_exact": "26643272235717775/7520429790019989012",
+          "dQ_dP_exact": "2342392596464378722145259360446167/734416971681639551953125000",
+          "deleted_edge_count": 11,
+          "deleted_edge_mask_hex": "0x1ffc",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "488281250/2197921276092529297",
+          "Q_exact": "25928019552612305/7520429790019989012",
+          "dQ_dP_exact": "11397549164325937592141330219039917/734416971681639551953125000",
+          "deleted_edge_count": 12,
+          "deleted_edge_mask_hex": "0x1ffe",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "97656250/2197921276092529297",
+          "Q_exact": "3725290256245931/1253404965003331502",
+          "dQ_dP_exact": "8187894713823122121859341854540507/122402828613606591992187500",
+          "deleted_edge_count": 13,
+          "deleted_edge_mask_hex": "0x1fff",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "23841857910156250/2197921276092529297",
+          "Q_exact": "3104408517964681/1253404965003331502",
+          "dQ_dP_exact": "6823245531317449324221039803759257/29883503079493796873092651367187500",
+          "deleted_edge_count": 1,
+          "deleted_edge_mask_hex": "0x2000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "4768371582031250/2197921276092529297",
+          "Q_exact": "24586915509643555/7520429790019989012",
+          "dQ_dP_exact": "10808020942426992543656378972946167/7172040739078511249542236328125000",
+          "deleted_edge_count": 2,
+          "deleted_edge_mask_hex": "0x3000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "953674316406250/2197921276092529297",
+          "Q_exact": "26255845477905275/7520429790019989012",
+          "dQ_dP_exact": "2308331255907433070373684165133667/286881629563140449981689453125000",
+          "deleted_edge_count": 3,
+          "deleted_edge_mask_hex": "0x3800",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "190734863281250/2197921276092529297",
+          "Q_exact": "13342499275817875/3760214895009994506",
+          "dQ_dP_exact": "234606104276554174734583496590271/5737632591262808999633789062500",
+          "deleted_edge_count": 4,
+          "deleted_edge_mask_hex": "0x3c00",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "38146972656250/2197921276092529297",
+          "Q_exact": "6697475223724375/1880107447504997253",
+          "dQ_dP_exact": "23552837264522202314285814624823/114752651825256179992675781250",
+          "deleted_edge_count": 5,
+          "deleted_edge_mask_hex": "0x3e00",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "7629394531250/2197921276092529297",
+          "Q_exact": "8938229090584375/2506809930006663004",
+          "dQ_dP_exact": "6286567644411064684748550892139/6120141430680329599609375000",
+          "deleted_edge_count": 6,
+          "deleted_edge_mask_hex": "0x3f00",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "1525878906250/2197921276092529297",
+          "Q_exact": "8940121180421875/2506809930006663004",
+          "dQ_dP_exact": "1257579683410860598158831760459/244805657227213183984375000",
+          "deleted_edge_count": 7,
+          "deleted_edge_mask_hex": "0x3f80",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "305175781250/2197921276092529297",
+          "Q_exact": "6705357914125000/1880107447504997253",
+          "dQ_dP_exact": "471611162344664335277675923844/18360424292040988798828125",
+          "deleted_edge_count": 8,
+          "deleted_edge_mask_hex": "0x3fc0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "61035156250/2197921276092529297",
+          "Q_exact": "13410288582165625/3760214895009994506",
+          "dQ_dP_exact": "9431922749850414693891971846021/73441697168163955195312500",
+          "deleted_edge_count": 9,
+          "deleted_edge_mask_hex": "0x3fe0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "12207031250/2197921276092529297",
+          "Q_exact": "26814919205444375/7520429790019989012",
+          "dQ_dP_exact": "94299330301357395952342506546167/146883394336327910390625000",
+          "deleted_edge_count": 10,
+          "deleted_edge_mask_hex": "0x3ff0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "2441406250/2197921276092529297",
+          "Q_exact": "26786323014526375/7520429790019989012",
+          "dQ_dP_exact": "470993834095315970507228370133667/146883394336327910390625000",
+          "deleted_edge_count": 11,
+          "deleted_edge_mask_hex": "0x3ff8",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "488281250/2197921276092529297",
+          "Q_exact": "4440545820210775/1253404965003331502",
+          "dQ_dP_exact": "390398805428200550399571656103007/24480565722721318398437500",
+          "deleted_edge_count": 12,
+          "deleted_edge_mask_hex": "0x3ffc",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "97656250/2197921276092529297",
+          "Q_exact": "2160668321278890/626702482501665751",
+          "dQ_dP_exact": "474897887391800098148174583264033/6120141430680329599609375",
+          "deleted_edge_count": 13,
+          "deleted_edge_mask_hex": "0x3ffe",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "19531250/2197921276092529297",
+          "Q_exact": "22351741371459961/7520429790019989012",
+          "dQ_dP_exact": "49127367918049458379857242054977417/146883394336327910390625000",
+          "deleted_edge_count": 14,
+          "deleted_edge_mask_hex": "0x3fff",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "23841857910156250/2197921276092529297",
+          "Q_exact": "3104408264058431/1253404965003331502",
+          "dQ_dP_exact": "6823244973251500316352272987353007/29883503079493796873092651367187500",
+          "deleted_edge_count": 1,
+          "deleted_edge_mask_hex": "0x4000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "4768371582031250/2197921276092529297",
+          "Q_exact": "2048909479482015/626702482501665751",
+          "dQ_dP_exact": "900668347548238076320849354418691/597670061589875937461853027343750",
+          "deleted_edge_count": 2,
+          "deleted_edge_mask_hex": "0x6000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "953674316406250/2197921276092529297",
+          "Q_exact": "26255843731811525/7520429790019989012",
+          "dQ_dP_exact": "2308331102396368943286091077789917/286881629563140449981689453125000",
+          "deleted_edge_count": 3,
+          "deleted_edge_mask_hex": "0x7000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "190734863281250/2197921276092529297",
+          "Q_exact": "26684997088745125/7520429790019989012",
+          "dQ_dP_exact": "469212182830560915198785064227417/11475265182525617999267578125000",
+          "deleted_edge_count": 4,
+          "deleted_edge_mask_hex": "0x7800",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "38146972656250/2197921276092529297",
+          "Q_exact": "6697475223724375/1880107447504997253",
+          "dQ_dP_exact": "23552837264522202314285814624823/114752651825256179992675781250",
+          "deleted_edge_count": 5,
+          "deleted_edge_mask_hex": "0x7c00",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "7629394531250/2197921276092529297",
+          "Q_exact": "13407347297790625/3760214895009994506",
+          "dQ_dP_exact": "9429854042168222368299813179021/9180212146020494399414062500",
+          "deleted_edge_count": 6,
+          "deleted_edge_mask_hex": "0x7e00",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "1525878906250/2197921276092529297",
+          "Q_exact": "8940135828703125/2506809930006663004",
+          "dQ_dP_exact": "1257581743940077722144122404989/244805657227213183984375000",
+          "deleted_edge_count": 7,
+          "deleted_edge_mask_hex": "0x7f00",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "305175781250/2197921276092529297",
+          "Q_exact": "8940552902265625/2506809930006663004",
+          "dQ_dP_exact": "251528082482181489481925734253/9792226289088527359375000",
+          "deleted_edge_count": 8,
+          "deleted_edge_mask_hex": "0x7f80",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "61035156250/2197921276092529297",
+          "Q_exact": "13410859870984375/3760214895009994506",
+          "dQ_dP_exact": "1886464911432452499973772474671/14688339433632791039062500",
+          "deleted_edge_count": 9,
+          "deleted_edge_mask_hex": "0x7fc0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "12207031250/2197921276092529297",
+          "Q_exact": "6705159854950000/1880107447504997253",
+          "dQ_dP_exact": "2357986160767376423016183275224/3672084858408197759765625",
+          "deleted_edge_count": 10,
+          "deleted_edge_mask_hex": "0x7fe0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "2441406250/2197921276092529297",
+          "Q_exact": "26814931412475625/7520429790019989012",
+          "dQ_dP_exact": "94299373229507319634555338577417/29376678867265582078125000",
+          "deleted_edge_count": 11,
+          "deleted_edge_mask_hex": "0x7ff0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "488281250/2197921276092529297",
+          "Q_exact": "26786324237182625/7520429790019989012",
+          "dQ_dP_exact": "470993855593733452287280556414917/29376678867265582078125000",
+          "deleted_edge_count": 12,
+          "deleted_edge_mask_hex": "0x7ff8",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "97656250/2197921276092529297",
+          "Q_exact": "2220272813425700/626702482501665751",
+          "dQ_dP_exact": "97599697107163295155353843654658/1224028286136065919921875",
+          "deleted_edge_count": 13,
+          "deleted_edge_mask_hex": "0x7ffc",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "19531250/2197921276092529297",
+          "Q_exact": "4321336371073405/1253404965003331502",
+          "dQ_dP_exact": "1899591430226943604756146660009257/4896113144544263679687500",
+          "deleted_edge_count": 14,
+          "deleted_edge_mask_hex": "0x7ffe",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "3906250/2197921276092529297",
+          "Q_exact": "22351739875366211/7520429790019989012",
+          "dQ_dP_exact": "49127364629753174225799739121383667/29376678867265582078125000",
+          "deleted_edge_count": 15,
+          "deleted_edge_mask_hex": "0x7fff",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "23841857910156250/2197921276092529297",
+          "Q_exact": "1552203496287028/626702482501665751",
+          "dQ_dP_exact": "1705810544657235071160054405529658/7470875769873449218273162841796875",
+          "deleted_edge_count": 1,
+          "deleted_edge_mask_hex": "0x8000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "4768371582031250/2197921276092529297",
+          "Q_exact": "24586904906518555/7520429790019989012",
+          "dQ_dP_exact": "10808016281460186429936438522321167/7172040739078511249542236328125000",
+          "deleted_edge_count": 2,
+          "deleted_edge_mask_hex": "0xc000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "953674316406250/2197921276092529297",
+          "Q_exact": "26255834652124025/7520429790019989012",
+          "dQ_dP_exact": "2308330304138835482430607023602417/286881629563140449981689453125000",
+          "deleted_edge_count": 3,
+          "deleted_edge_mask_hex": "0xe000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "190734863281250/2197921276092529297",
+          "Q_exact": "13342494009411625/3760214895009994506",
+          "dQ_dP_exact": "234606011675383411361208552359021/5737632591262808999633789062500",
+          "deleted_edge_count": 4,
+          "deleted_edge_mask_hex": "0xf000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "38146972656250/2197921276092529297",
+          "Q_exact": "13394946054089375/3760214895009994506",
+          "dQ_dP_exact": "47105659079031534495648502150271/229505303650512359985351562500",
+          "deleted_edge_count": 5,
+          "deleted_edge_mask_hex": "0xf800",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "7629394531250/2197921276092529297",
+          "Q_exact": "8938229090584375/2506809930006663004",
+          "dQ_dP_exact": "6286567644411064684748550892139/6120141430680329599609375000",
+          "deleted_edge_count": 6,
+          "deleted_edge_mask_hex": "0xfc00",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "1525878906250/2197921276092529297",
+          "Q_exact": "8940135828703125/2506809930006663004",
+          "dQ_dP_exact": "1257581743940077722144122404989/244805657227213183984375000",
+          "deleted_edge_count": 7,
+          "deleted_edge_mask_hex": "0xfe00",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "305175781250/2197921276092529297",
+          "Q_exact": "6705423831953125/1880107447504997253",
+          "dQ_dP_exact": "188646319429986178885698160553/7344169716816395519531250",
+          "deleted_edge_count": 8,
+          "deleted_edge_mask_hex": "0xff00",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "61035156250/2197921276092529297",
+          "Q_exact": "6705484867109375/1880107447504997253",
+          "dQ_dP_exact": "188648036555983126174211441803/1468833943363279103906250",
+          "deleted_edge_count": 9,
+          "deleted_edge_mask_hex": "0xff80",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "12207031250/2197921276092529297",
+          "Q_exact": "26821774673609375/7520429790019989012",
+          "dQ_dP_exact": "3772937549931891262745854714967/5875335773453116415625000",
+          "deleted_edge_count": 10,
+          "deleted_edge_mask_hex": "0xffc0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "2441406250/2197921276092529297",
+          "Q_exact": "26820644303003125/7520429790019989012",
+          "dQ_dP_exact": "18863892720665745438218058926417/5875335773453116415625000",
+          "deleted_edge_count": 11,
+          "deleted_edge_mask_hex": "0xffe0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "488281250/2197921276092529297",
+          "Q_exact": "4469154218550625/1253404965003331502",
+          "dQ_dP_exact": "15716558628945760429799317904257/979222628908852735937500",
+          "deleted_edge_count": 12,
+          "deleted_edge_mask_hex": "0xfff0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "97656250/2197921276092529297",
+          "Q_exact": "4464385958866375/1253404965003331502",
+          "dQ_dP_exact": "78498951069449223582440612765507/979222628908852735937500",
+          "deleted_edge_count": 13,
+          "deleted_edge_mask_hex": "0xfff8",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "19531250/2197921276092529297",
+          "Q_exact": "26643264808374025/7520429790019989012",
+          "dQ_dP_exact": "2342391943475704603030383529852417/5875335773453116415625000",
+          "deleted_edge_count": 14,
+          "deleted_edge_mask_hex": "0xfffc",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "3906250/2197921276092529297",
+          "Q_exact": "25928009406518555/7520429790019989012",
+          "dQ_dP_exact": "11397544704262873121254145822321167/5875335773453116415625000",
+          "deleted_edge_count": 15,
+          "deleted_edge_mask_hex": "0xfffe",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "781250/2197921276092529297",
+          "Q_exact": "5587933063079834/1880107447504997253",
+          "dQ_dP_exact": "6140918484362032376579008847448349/734416971681639551953125",
+          "deleted_edge_count": 16,
+          "deleted_edge_mask_hex": "0xffff",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "23841857910156250/2197921276092529297",
+          "Q_exact": "1552200317380778/626702482501665751",
+          "dQ_dP_exact": "1705807051164394281901574134826533/7470875769873449218273162841796875",
+          "deleted_edge_count": 1,
+          "deleted_edge_mask_hex": "0x10000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "4768371582031250/2197921276092529297",
+          "Q_exact": "2048905054716390/626702482501665751",
+          "dQ_dP_exact": "450333201245468147124629410107783/298835030794937968730926513671875",
+          "deleted_edge_count": 2,
+          "deleted_edge_mask_hex": "0x18000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "953674316406250/2197921276092529297",
+          "Q_exact": "26255789183842775/7520429790019989012",
+          "dQ_dP_exact": "2308326306710725613069683029171167/286881629563140449981689453125000",
+          "deleted_edge_count": 3,
+          "deleted_edge_mask_hex": "0x1c000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "190734863281250/2197921276092529297",
+          "Q_exact": "26684942318120125/7520429790019989012",
+          "dQ_dP_exact": "469211219778384976115685644222417/11475265182525617999267578125000",
+          "deleted_edge_count": 4,
+          "deleted_edge_mask_hex": "0x1e000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "38146972656250/2197921276092529297",
+          "Q_exact": "13394923208620625/3760214895009994506",
+          "dQ_dP_exact": "47105578738964609804448241233521/229505303650512359985351562500",
+          "deleted_edge_count": 5,
+          "deleted_edge_mask_hex": "0x1f000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "7629394531250/2197921276092529297",
+          "Q_exact": "13407320932009375/3760214895009994506",
+          "dQ_dP_exact": "9429835498196519911825507925171/9180212146020494399414062500",
+          "deleted_edge_count": 6,
+          "deleted_edge_mask_hex": "0x1f800",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "1525878906250/2197921276092529297",
+          "Q_exact": "8940121180421875/2506809930006663004",
+          "dQ_dP_exact": "1257579683410860598158831760459/244805657227213183984375000",
+          "deleted_edge_count": 7,
+          "deleted_edge_mask_hex": "0x1fc00",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "305175781250/2197921276092529297",
+          "Q_exact": "8940552902265625/2506809930006663004",
+          "dQ_dP_exact": "251528082482181489481925734253/9792226289088527359375000",
+          "deleted_edge_count": 8,
+          "deleted_edge_mask_hex": "0x1fe00",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "61035156250/2197921276092529297",
+          "Q_exact": "6705484867109375/1880107447504997253",
+          "dQ_dP_exact": "188648036555983126174211441803/1468833943363279103906250",
+          "deleted_edge_count": 9,
+          "deleted_edge_mask_hex": "0x1ff00",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "12207031250/2197921276092529297",
+          "Q_exact": "6705489444765625/1880107447504997253",
+          "dQ_dP_exact": "188648165340982377539873070221/293766788672655820781250",
+          "deleted_edge_count": 10,
+          "deleted_edge_mask_hex": "0x1ff80",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "2441406250/2197921276092529297",
+          "Q_exact": "26821742935796875/7520429790019989012",
+          "dQ_dP_exact": "3772933085470236838078496062627/1175067154690623283125000",
+          "deleted_edge_count": 11,
+          "deleted_edge_mask_hex": "0x1ffc0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "488281250/2197921276092529297",
+          "Q_exact": "26820601580815625/7520429790019989012",
+          "dQ_dP_exact": "18863862672664187849640786709717/1175067154690623283125000",
+          "deleted_edge_count": 12,
+          "deleted_edge_mask_hex": "0x1ffe0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "97656250/2197921276092529297",
+          "Q_exact": "4469146701050625/1253404965003331502",
+          "dQ_dP_exact": "15716532192348651588856933588257/195844525781770547187500",
+          "deleted_edge_count": 13,
+          "deleted_edge_mask_hex": "0x1fff0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "19531250/2197921276092529297",
+          "Q_exact": "4464378363241375/1253404965003331502",
+          "dQ_dP_exact": "78498817512762881819897880560507/195844525781770547187500",
+          "deleted_edge_count": 14,
+          "deleted_edge_mask_hex": "0x1fff8",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "3906250/2197921276092529297",
+          "Q_exact": "26643219367436525/7520429790019989012",
+          "dQ_dP_exact": "2342387948451571129395663454014917/1175067154690623283125000",
+          "deleted_edge_count": 15,
+          "deleted_edge_mask_hex": "0x1fffc",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "781250/2197921276092529297",
+          "Q_exact": "25927965162456055/7520429790019989012",
+          "dQ_dP_exact": "11397525255269611217729745912508667/1175067154690623283125000",
+          "deleted_edge_count": 16,
+          "deleted_edge_mask_hex": "0x1fffe",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "156250/2197921276092529297",
+          "Q_exact": "5587923526673584/1880107447504997253",
+          "dQ_dP_exact": "6140908004226935208193025737995224/146883394336327910390625",
+          "deleted_edge_count": 17,
+          "deleted_edge_mask_hex": "0x1ffff",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "23841857910156250/2197921276092529297",
+          "Q_exact": "3104368845620931/1253404965003331502",
+          "dQ_dP_exact": "6823158334629048742741962273915507/29883503079493796873092651367187500",
+          "deleted_edge_count": 1,
+          "deleted_edge_mask_hex": "0x20000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "4768371582031250/2197921276092529297",
+          "Q_exact": "24586639404268555/7520429790019989012",
+          "dQ_dP_exact": "10807899570851361342389129638671167/7172040739078511249542236328125000",
+          "deleted_edge_count": 2,
+          "deleted_edge_mask_hex": "0x30000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "953674316406250/2197921276092529297",
+          "Q_exact": "26255561828467775/7520429790019989012",
+          "dQ_dP_exact": "2308306318342087753248362312316167/286881629563140449981689453125000",
+          "deleted_edge_count": 3,
+          "deleted_edge_mask_hex": "0x38000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "190734863281250/2197921276092529297",
+          "Q_exact": "13342356872192875/3760214895009994506",
+          "dQ_dP_exact": "234603600340896733118525004577271/5737632591262808999633789062500",
+          "deleted_edge_count": 4,
+          "deleted_edge_mask_hex": "0x3c000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "38146972656250/2197921276092529297",
+          "Q_exact": "6697404402771250/1880107447504997253",
+          "dQ_dP_exact": "11776294105157367885782502891449/57376325912628089996337890625",
+          "deleted_edge_count": 5,
+          "deleted_edge_mask_hex": "0x3e000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "7629394531250/2197921276092529297",
+          "Q_exact": "8938137689209375/2506809930006663004",
+          "dQ_dP_exact": "6286503358642496168970959345459/6120141430680329599609375000",
+          "deleted_edge_count": 6,
+          "deleted_edge_mask_hex": "0x3f000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "1525878906250/2197921276092529297",
+          "Q_exact": "8940045009359375/2506809930006663004",
+          "dQ_dP_exact": "1257568968658931553435320408903/244805657227213183984375000",
+          "deleted_edge_count": 7,
+          "deleted_edge_mask_hex": "0x3f800",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "305175781250/2197921276092529297",
+          "Q_exact": "6705357914125000/1880107447504997253",
+          "dQ_dP_exact": "471611162344664335277675923844/18360424292040988798828125",
+          "deleted_edge_count": 8,
+          "deleted_edge_mask_hex": "0x3fc00",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "61035156250/2197921276092529297",
+          "Q_exact": "13410859870984375/3760214895009994506",
+          "dQ_dP_exact": "1886464911432452499973772474671/14688339433632791039062500",
+          "deleted_edge_count": 9,
+          "deleted_edge_mask_hex": "0x3fe00",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "12207031250/2197921276092529297",
+          "Q_exact": "26821774673609375/7520429790019989012",
+          "dQ_dP_exact": "3772937549931891262745854714967/5875335773453116415625000",
+          "deleted_edge_count": 10,
+          "deleted_edge_mask_hex": "0x3ff00",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "2441406250/2197921276092529297",
+          "Q_exact": "26821742935796875/7520429790019989012",
+          "dQ_dP_exact": "3772933085470236838078496062627/1175067154690623283125000",
+          "deleted_edge_count": 11,
+          "deleted_edge_mask_hex": "0x3ff80",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "488281250/2197921276092529297",
+          "Q_exact": "4470252851359375/1253404965003331502",
+          "dQ_dP_exact": "628816886497028172051905821639/39168905156354109437500",
+          "deleted_edge_count": 12,
+          "deleted_edge_mask_hex": "0x3ffc0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "97656250/2197921276092529297",
+          "Q_exact": "2235031114196875/626702482501665751",
+          "dQ_dP_exact": "1571975180359072983354324340271/19584452578177054718750",
+          "deleted_edge_count": 13,
+          "deleted_edge_mask_hex": "0x3ffe0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "19531250/2197921276092529297",
+          "Q_exact": "26814651527100625/7520429790019989012",
+          "dQ_dP_exact": "94298388963874392216800155647217/235013430938124656625000",
+          "deleted_edge_count": 14,
+          "deleted_edge_mask_hex": "0x3fff0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "3906250/2197921276092529297",
+          "Q_exact": "26786041633057625/7520429790019989012",
+          "dQ_dP_exact": "470988886460781060185992432013917/235013430938124656625000",
+          "deleted_edge_count": 15,
+          "deleted_edge_mask_hex": "0x3fff8",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "781250/2197921276092529297",
+          "Q_exact": "6660748004480225/1880107447504997253",
+          "dQ_dP_exact": "585591990149517767164632322786073/58753357734531164156250",
+          "deleted_edge_count": 16,
+          "deleted_edge_mask_hex": "0x3fffc",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "156250/2197921276092529297",
+          "Q_exact": "12963871955688965/3760214895009994506",
+          "dQ_dP_exact": "5698713998389608674075451016421521/117506715469062328312500",
+          "deleted_edge_count": 17,
+          "deleted_edge_mask_hex": "0x3fffe",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "31250/2197921276092529297",
+          "Q_exact": "7450501124038737/2506809930006663004",
+          "dQ_dP_exact": "16375614938076044731773426135377889/78337810312708218875000",
+          "deleted_edge_count": 18,
+          "deleted_edge_mask_hex": "0x3ffff",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "23841857910156250/2197921276092529297",
+          "Q_exact": "3104209899902181/1253404965003331502",
+          "dQ_dP_exact": "6822808984452064298481345176696757/29883503079493796873092651367187500",
+          "deleted_edge_count": 1,
+          "deleted_edge_mask_hex": "0x40000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "4768371582031250/2197921276092529297",
+          "Q_exact": "2048794428507015/626702482501665751",
+          "dQ_dP_exact": "900617772951080538383682171503691/597670061589875937461853027343750",
+          "deleted_edge_count": 2,
+          "deleted_edge_mask_hex": "0x60000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "953674316406250/2197921276092529297",
+          "Q_exact": "26254425048799025/7520429790019989012",
+          "dQ_dP_exact": "2308206376253280751538418579101417/286881629563140449981689453125000",
+          "deleted_edge_count": 3,
+          "deleted_edge_mask_hex": "0x70000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "190734863281250/2197921276092529297",
+          "Q_exact": "26683570861670125/7520429790019989012",
+          "dQ_dP_exact": "469187104951899461474876167297217/11475265182525617999267578125000",
+          "deleted_edge_count": 4,
+          "deleted_edge_mask_hex": "0x78000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "38146972656250/2197921276092529297",
+          "Q_exact": "6697118377502500/1880107447504997253",
+          "dQ_dP_exact": "11775791176338419318868869552594/57376325912628089996337890625",
+          "deleted_edge_count": 5,
+          "deleted_edge_mask_hex": "0x7c000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "7629394531250/2197921276092529297",
+          "Q_exact": "13406634367065625/3760214895009994506",
+          "dQ_dP_exact": "9429352613173387945234599114917/9180212146020494399414062500",
+          "deleted_edge_count": 6,
+          "deleted_edge_mask_hex": "0x7e000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "1525878906250/2197921276092529297",
+          "Q_exact": "8939663568115625/2506809930006663004",
+          "dQ_dP_exact": "6287576562390588224291760126709/1224028286136065919921875000",
+          "deleted_edge_count": 7,
+          "deleted_edge_mask_hex": "0x7f000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "305175781250/2197921276092529297",
+          "Q_exact": "8940095871990625/2506809930006663004",
+          "dQ_dP_exact": "6287880616753660142779326246989/244805657227213183984375000",
+          "deleted_edge_count": 8,
+          "deleted_edge_mask_hex": "0x7f800",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "61035156250/2197921276092529297",
+          "Q_exact": "13410288582165625/3760214895009994506",
+          "dQ_dP_exact": "9431922749850414693891971846021/73441697168163955195312500",
+          "deleted_edge_count": 9,
+          "deleted_edge_mask_hex": "0x7fc00",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "12207031250/2197921276092529297",
+          "Q_exact": "6705159854950000/1880107447504997253",
+          "dQ_dP_exact": "2357986160767376423016183275224/3672084858408197759765625",
+          "deleted_edge_count": 10,
+          "deleted_edge_mask_hex": "0x7fe00",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "2441406250/2197921276092529297",
+          "Q_exact": "26820644303003125/7520429790019989012",
+          "dQ_dP_exact": "18863892720665745438218058926417/5875335773453116415625000",
+          "deleted_edge_count": 11,
+          "deleted_edge_mask_hex": "0x7ff00",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "488281250/2197921276092529297",
+          "Q_exact": "26820601580815625/7520429790019989012",
+          "dQ_dP_exact": "18863862672664187849640786709717/1175067154690623283125000",
+          "deleted_edge_count": 12,
+          "deleted_edge_mask_hex": "0x7ff80",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "97656250/2197921276092529297",
+          "Q_exact": "2235031114196875/626702482501665751",
+          "dQ_dP_exact": "1571975180359072983354324340271/19584452578177054718750",
+          "deleted_edge_count": 13,
+          "deleted_edge_mask_hex": "0x7ffc0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "19531250/2197921276092529297",
+          "Q_exact": "4469871527303125/1253404965003331502",
+          "dQ_dP_exact": "3143816234003119170844535827889/7833781031270821887500",
+          "deleted_edge_count": 14,
+          "deleted_edge_mask_hex": "0x7ffe0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "3906250/2197921276092529297",
+          "Q_exact": "26813507453369375/7520429790019989012",
+          "dQ_dP_exact": "94294365629481859510539245680127/47002686187624931325000",
+          "deleted_edge_count": 15,
+          "deleted_edge_mask_hex": "0x7fff0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "781250/2197921276092529297",
+          "Q_exact": "26784898756201375/7520429790019989012",
+          "dQ_dP_exact": "470968790833914615240655900953467/47002686187624931325000",
+          "deleted_edge_count": 16,
+          "deleted_edge_mask_hex": "0x7fff8",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "156250/2197921276092529297",
+          "Q_exact": "13320927619751075/3760214895009994506",
+          "dQ_dP_exact": "1171134009309580065376606011389771/23501343093812465662500",
+          "deleted_edge_count": 17,
+          "deleted_edge_mask_hex": "0x7fffc",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "31250/2197921276092529297",
+          "Q_exact": "6481659412364795/1880107447504997253",
+          "dQ_dP_exact": "2849235425364396758539593517779823/11750671546906232831250",
+          "deleted_edge_count": 18,
+          "deleted_edge_mask_hex": "0x7fffe",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "6250/2197921276092529297",
+          "Q_exact": "7450183232619987/2506809930006663004",
+          "dQ_dP_exact": "16374916237763286867178926865259139/15667562062541643775000",
+          "deleted_edge_count": 19,
+          "deleted_edge_mask_hex": "0x7ffff",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "23841857910156250/2197921276092529297",
+          "Q_exact": "1551707585652653/626702482501665751",
+          "dQ_dP_exact": "3410531116780136786595235268274941/14941751539746898436546325683593750",
+          "deleted_edge_count": 1,
+          "deleted_edge_mask_hex": "0x80000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "4768371582031250/2197921276092529297",
+          "Q_exact": "24580001831053555/7520429790019989012",
+          "dQ_dP_exact": "10804981798173187263924455642700167/7172040739078511249542236328125000",
+          "deleted_edge_count": 2,
+          "deleted_edge_mask_hex": "0xc0000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "953674316406250/2197921276092529297",
+          "Q_exact": "26248741149896525/7520429790019989012",
+          "dQ_dP_exact": "2307706665760122202468031883239717/286881629563140449981689453125000",
+          "deleted_edge_count": 3,
+          "deleted_edge_mask_hex": "0xe0000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "190734863281250/2197921276092529297",
+          "Q_exact": "13338928222641625/3760214895009994506",
+          "dQ_dP_exact": "234543313126521073295103912353501/5737632591262808999633789062500",
+          "deleted_edge_count": 4,
+          "deleted_edge_mask_hex": "0xf0000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "38146972656250/2197921276092529297",
+          "Q_exact": "13391376495288125/3760214895009994506",
+          "dQ_dP_exact": "47093106104254685344990134429917/229505303650512359985351562500",
+          "deleted_edge_count": 5,
+          "deleted_edge_mask_hex": "0xf8000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "7629394531250/2197921276092529297",
+          "Q_exact": "8935848998779375/2506809930006663004",
+          "dQ_dP_exact": "31424468214987702669500335082959/30600707153401647998046875000",
+          "deleted_edge_count": 6,
+          "deleted_edge_mask_hex": "0xfc000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "1525878906250/2197921276092529297",
+          "Q_exact": "8937756244710625/2506809930006663004",
+          "dQ_dP_exact": "31431175377245359124540694559489/6120141430680329599609375000",
+          "deleted_edge_count": 7,
+          "deleted_edge_mask_hex": "0xfe000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "305175781250/2197921276092529297",
+          "Q_exact": "6703641413880625/1880107447504997253",
+          "dQ_dP_exact": "23574521745381169022470336437073/918021214602049439941406250",
+          "deleted_edge_count": 8,
+          "deleted_edge_mask_hex": "0xff000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "61035156250/2197921276092529297",
+          "Q_exact": "6703713871771250/1880107447504997253",
+          "dQ_dP_exact": "11787388278082124889567313525849/91802121460204943994140625",
+          "deleted_edge_count": 9,
+          "deleted_edge_mask_hex": "0xff800",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "12207031250/2197921276092529297",
+          "Q_exact": "26814919205444375/7520429790019989012",
+          "dQ_dP_exact": "94299330301357395952342506546167/146883394336327910390625000",
+          "deleted_edge_count": 10,
+          "deleted_edge_mask_hex": "0xffc00",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "2441406250/2197921276092529297",
+          "Q_exact": "26814931412475625/7520429790019989012",
+          "dQ_dP_exact": "94299373229507319634555338577417/29376678867265582078125000",
+          "deleted_edge_count": 11,
+          "deleted_edge_mask_hex": "0xffe00",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "488281250/2197921276092529297",
+          "Q_exact": "4469154218550625/1253404965003331502",
+          "dQ_dP_exact": "15716558628945760429799317904257/979222628908852735937500",
+          "deleted_edge_count": 12,
+          "deleted_edge_mask_hex": "0xfff00",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "97656250/2197921276092529297",
+          "Q_exact": "4469146701050625/1253404965003331502",
+          "dQ_dP_exact": "15716532192348651588856933588257/195844525781770547187500",
+          "deleted_edge_count": 13,
+          "deleted_edge_mask_hex": "0xfff80",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "19531250/2197921276092529297",
+          "Q_exact": "26814651527100625/7520429790019989012",
+          "dQ_dP_exact": "94298388963874392216800155647217/235013430938124656625000",
+          "deleted_edge_count": 14,
+          "deleted_edge_mask_hex": "0xfffc0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "3906250/2197921276092529297",
+          "Q_exact": "26813507453369375/7520429790019989012",
+          "dQ_dP_exact": "94294365629481859510539245680127/47002686187624931325000",
+          "deleted_edge_count": 15,
+          "deleted_edge_mask_hex": "0xfffe0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "781250/2197921276092529297",
+          "Q_exact": "6701946734948750/1880107447504997253",
+          "dQ_dP_exact": "11784281055986173451617002534823/1175067154690623283125",
+          "deleted_edge_count": 16,
+          "deleted_edge_mask_hex": "0xffff0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "156250/2197921276092529297",
+          "Q_exact": "6694796085266125/1880107447504997253",
+          "dQ_dP_exact": "117717078039259128279228212833313/2350134309381246566250",
+          "deleted_edge_count": 17,
+          "deleted_edge_mask_hex": "0xffff8",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "31250/2197921276092529297",
+          "Q_exact": "8878723780288425/2506809930006663004",
+          "dQ_dP_exact": "780589436049784831747102816899489/3133512412508328755000",
+          "deleted_edge_count": 18,
+          "deleted_edge_mask_hex": "0xffffc",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "6250/2197921276092529297",
+          "Q_exact": "8640368779494935/2506809930006663004",
+          "dQ_dP_exact": "3798170074747511483944894870122139/3133512412508328755000",
+          "deleted_edge_count": 19,
+          "deleted_edge_mask_hex": "0xffffe",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "1250/2197921276092529297",
+          "Q_exact": "11172890663145293/3760214895009994506",
+          "dQ_dP_exact": "24557134103982608282472565770149021/4700268618762493132500",
+          "deleted_edge_count": 20,
+          "deleted_edge_mask_hex": "0xfffff",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "23841857910156250/2197921276092529297",
+          "Q_exact": "1549720764160153/626702482501665751",
+          "dQ_dP_exact": "3406164239549973122969269752502441/14941751539746898436546325683593750",
+          "deleted_edge_count": 1,
+          "deleted_edge_mask_hex": "0x100000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "4768371582031250/2197921276092529297",
+          "Q_exact": "2046028772989890/626702482501665751",
+          "dQ_dP_exact": "449701017165197096790616710980733/298835030794937968730926513671875",
+          "deleted_edge_count": 2,
+          "deleted_edge_mask_hex": "0x180000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "953674316406250/2197921276092529297",
+          "Q_exact": "26220321655272275/7520429790019989012",
+          "dQ_dP_exact": "2305208113284504749011964797973627/286881629563140449981689453125000",
+          "deleted_edge_count": 3,
+          "deleted_edge_mask_hex": "0x1c0000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "190734863281250/2197921276092529297",
+          "Q_exact": "26649284362787125/7520429790019989012",
+          "dQ_dP_exact": "468584232748878113952106285095209/11475265182525617999267578125000",
+          "deleted_edge_count": 4,
+          "deleted_edge_mask_hex": "0x1e0000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "38146972656250/2197921276092529297",
+          "Q_exact": "13377075195297875/3760214895009994506",
+          "dQ_dP_exact": "235214065469078607870604400634751/1147526518252561799926757812500",
+          "deleted_edge_count": 5,
+          "deleted_edge_mask_hex": "0x1f0000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "7629394531250/2197921276092529297",
+          "Q_exact": "13389469146655375/3760214895009994506",
+          "dQ_dP_exact": "235431992904146648956813694000171/229505303650512359985351562500",
+          "deleted_edge_count": 6,
+          "deleted_edge_mask_hex": "0x1f8000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "1525878906250/2197921276092529297",
+          "Q_exact": "8928219604248375/2506809930006663004",
+          "dQ_dP_exact": "156988190606431402274953762817139/30600707153401647998046875000",
+          "deleted_edge_count": 7,
+          "deleted_edge_mask_hex": "0x1fc000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "305175781250/2197921276092529297",
+          "Q_exact": "8928651833904625/2506809930006663004",
+          "dQ_dP_exact": "156995790660492442557203645730389/6120141430680329599609375000",
+          "deleted_edge_count": 8,
+          "deleted_edge_mask_hex": "0x1fe000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "61035156250/2197921276092529297",
+          "Q_exact": "6696561335760500/1880107447504997253",
+          "dQ_dP_exact": "58874058546106442812453200101474/459010607301024719970703125",
+          "deleted_edge_count": 9,
+          "deleted_edge_mask_hex": "0x1ff000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "12207031250/2197921276092529297",
+          "Q_exact": "6696577336151125/1880107447504997253",
+          "dQ_dP_exact": "117748398433004729456445570256073/183604242920409887988281250",
+          "deleted_edge_count": 10,
+          "deleted_edge_mask_hex": "0x1ff800",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "2441406250/2197921276092529297",
+          "Q_exact": "26786323014526375/7520429790019989012",
+          "dQ_dP_exact": "470993834095315970507228370133667/146883394336327910390625000",
+          "deleted_edge_count": 11,
+          "deleted_edge_mask_hex": "0x1ffc00",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "488281250/2197921276092529297",
+          "Q_exact": "26786324237182625/7520429790019989012",
+          "dQ_dP_exact": "470993855593733452287280556414917/29376678867265582078125000",
+          "deleted_edge_count": 12,
+          "deleted_edge_mask_hex": "0x1ffe00",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "97656250/2197921276092529297",
+          "Q_exact": "4464385958866375/1253404965003331502",
+          "dQ_dP_exact": "78498951069449223582440612765507/979222628908852735937500",
+          "deleted_edge_count": 13,
+          "deleted_edge_mask_hex": "0x1fff00",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "19531250/2197921276092529297",
+          "Q_exact": "4464378363241375/1253404965003331502",
+          "dQ_dP_exact": "78498817512762881819897880560507/195844525781770547187500",
+          "deleted_edge_count": 14,
+          "deleted_edge_mask_hex": "0x1fff80",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "3906250/2197921276092529297",
+          "Q_exact": "26786041633057625/7520429790019989012",
+          "dQ_dP_exact": "470988886460781060185992432013917/235013430938124656625000",
+          "deleted_edge_count": 15,
+          "deleted_edge_mask_hex": "0x1fffc0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "781250/2197921276092529297",
+          "Q_exact": "26784898756201375/7520429790019989012",
+          "dQ_dP_exact": "470968790833914615240655900953467/47002686187624931325000",
+          "deleted_edge_count": 16,
+          "deleted_edge_mask_hex": "0x1fffe0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "156250/2197921276092529297",
+          "Q_exact": "6694796085266125/1880107447504997253",
+          "dQ_dP_exact": "117717078039259128279228212833313/2350134309381246566250",
+          "deleted_edge_count": 17,
+          "deleted_edge_mask_hex": "0x1ffff0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "31250/2197921276092529297",
+          "Q_exact": "6687653064708500/1880107447504997253",
+          "dQ_dP_exact": "58795739832192882898813492059698/235013430938124656625",
+          "deleted_edge_count": 18,
+          "deleted_edge_mask_hex": "0x1ffff8",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "6250/2197921276092529297",
+          "Q_exact": "8869250615432425/2506809930006663004",
+          "dQ_dP_exact": "779756585226227454885483185450209/626702482501665751000",
+          "deleted_edge_count": 19,
+          "deleted_edge_mask_hex": "0x1ffffc",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "1250/2197921276092529297",
+          "Q_exact": "8631149927773935/2506809930006663004",
+          "dQ_dP_exact": "3794117612679765857971916596094739/626702482501665751000",
+          "deleted_edge_count": 20,
+          "deleted_edge_mask_hex": "0x1ffffe",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "250/2197921276092529297",
+          "Q_exact": "11160969734191543/3760214895009994506",
+          "dQ_dP_exact": "24530932840604373702311888337135271/940053723752498626500",
+          "deleted_edge_count": 21,
+          "deleted_edge_mask_hex": "0x1fffff",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "23841857910156250/2197921276092529297",
+          "Q_exact": "3079573313395181/1253404965003331502",
+          "dQ_dP_exact": "6768659706798034869519372781117757/29883503079493796873092651367187500",
+          "deleted_edge_count": 1,
+          "deleted_edge_mask_hex": "0x200000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "4768371582031250/2197921276092529297",
+          "Q_exact": "24414062499999955/7520429790019989012",
+          "dQ_dP_exact": "10732037480920533426716327667236327/7172040739078511249542236328125000",
+          "deleted_edge_count": 2,
+          "deleted_edge_mask_hex": "0x300000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "953674316406250/2197921276092529297",
+          "Q_exact": "26078224182128675/7520429790019989012",
+          "dQ_dP_exact": "2292715350904452540110802650451659/286881629563140449981689453125000",
+          "deleted_edge_count": 3,
+          "deleted_edge_mask_hex": "0x380000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "190734863281250/2197921276092529297",
+          "Q_exact": "13253211975097075/3760214895009994506",
+          "dQ_dP_exact": "1165180663065206147796616554260251/28688162956314044998168945312500",
+          "deleted_edge_count": 4,
+          "deleted_edge_mask_hex": "0x3c0000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "38146972656250/2197921276092529297",
+          "Q_exact": "6652784347532725/1880107447504997253",
+          "dQ_dP_exact": "584891850507901273701076269149773/2868816295631404499816894531250",
+          "deleted_edge_count": 5,
+          "deleted_edge_mask_hex": "0x3e0000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "7629394531250/2197921276092529297",
+          "Q_exact": "8878631591787175/2506809930006663004",
+          "dQ_dP_exact": "780581331127052493437814331054639/765017678835041199951171875000",
+          "deleted_edge_count": 6,
+          "deleted_edge_mask_hex": "0x3f0000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "1525878906250/2197921276092529297",
+          "Q_exact": "8880536397249675/2506809930006663004",
+          "dQ_dP_exact": "780748795625166334256229006449139/153003535767008239990234375000",
+          "deleted_edge_count": 7,
+          "deleted_edge_mask_hex": "0x3f8000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "305175781250/2197921276092529297",
+          "Q_exact": "6660726165589600/1880107447504997253",
+          "dQ_dP_exact": "292795035071511864678822225570224/11475265182525617999267578125",
+          "deleted_edge_count": 8,
+          "deleted_edge_mask_hex": "0x3fc000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "61035156250/2197921276092529297",
+          "Q_exact": "13321597135632325/3760214895009994506",
+          "dQ_dP_exact": "1171192871037583313948958907309021/9180212146020494399414062500",
+          "deleted_edge_count": 9,
+          "deleted_edge_mask_hex": "0x3fe000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "12207031250/2197921276092529297",
+          "Q_exact": "26643258282592775/7520429790019989012",
+          "dQ_dP_exact": "2342391369749566503002345472321167/3672084858408197759765625000",
+          "deleted_edge_count": 10,
+          "deleted_edge_mask_hex": "0x3ff000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "2441406250/2197921276092529297",
+          "Q_exact": "26643272235717775/7520429790019989012",
+          "dQ_dP_exact": "2342392596464378722145259360446167/734416971681639551953125000",
+          "deleted_edge_count": 11,
+          "deleted_edge_mask_hex": "0x3ff800",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "488281250/2197921276092529297",
+          "Q_exact": "4440545820210775/1253404965003331502",
+          "dQ_dP_exact": "390398805428200550399571656103007/24480565722721318398437500",
+          "deleted_edge_count": 12,
+          "deleted_edge_mask_hex": "0x3ffc00",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "97656250/2197921276092529297",
+          "Q_exact": "2220272813425700/626702482501665751",
+          "dQ_dP_exact": "97599697107163295155353843654658/1224028286136065919921875",
+          "deleted_edge_count": 13,
+          "deleted_edge_mask_hex": "0x3ffe00",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "19531250/2197921276092529297",
+          "Q_exact": "26643264808374025/7520429790019989012",
+          "dQ_dP_exact": "2342391943475704603030383529852417/5875335773453116415625000",
+          "deleted_edge_count": 14,
+          "deleted_edge_mask_hex": "0x3fff00",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "3906250/2197921276092529297",
+          "Q_exact": "26643219367436525/7520429790019989012",
+          "dQ_dP_exact": "2342387948451571129395663454014917/1175067154690623283125000",
+          "deleted_edge_count": 15,
+          "deleted_edge_mask_hex": "0x3fff80",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "781250/2197921276092529297",
+          "Q_exact": "6660748004480225/1880107447504997253",
+          "dQ_dP_exact": "585591990149517767164632322786073/58753357734531164156250",
+          "deleted_edge_count": 16,
+          "deleted_edge_mask_hex": "0x3fffc0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "156250/2197921276092529297",
+          "Q_exact": "13320927619751075/3760214895009994506",
+          "dQ_dP_exact": "1171134009309580065376606011389771/23501343093812465662500",
+          "deleted_edge_count": 17,
+          "deleted_edge_mask_hex": "0x3fffe0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "31250/2197921276092529297",
+          "Q_exact": "8878723780288425/2506809930006663004",
+          "dQ_dP_exact": "780589436049784831747102816899489/3133512412508328755000",
+          "deleted_edge_count": 18,
+          "deleted_edge_mask_hex": "0x3ffff0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "6250/2197921276092529297",
+          "Q_exact": "8869250615432425/2506809930006663004",
+          "dQ_dP_exact": "779756585226227454885483185450209/626702482501665751000",
+          "deleted_edge_count": 19,
+          "deleted_edge_mask_hex": "0x3ffff8",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "1250/2197921276092529297",
+          "Q_exact": "13232827186582775/3760214895009994506",
+          "dQ_dP_exact": "1163388496649837084180715680122367/188010744750499725300",
+          "deleted_edge_count": 20,
+          "deleted_edge_mask_hex": "0x3ffffc",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "250/2197921276092529297",
+          "Q_exact": "6438791751861395/1880107447504997253",
+          "dQ_dP_exact": "2830391476749049909573830664157863/94005372375249862650",
+          "deleted_edge_count": 21,
+          "deleted_edge_mask_hex": "0x3ffffe",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "50/2197921276092529297",
+          "Q_exact": "22202730178832861/7520429790019989012",
+          "dQ_dP_exact": "48799853047398433054778724908828717/376021489500999450600",
+          "deleted_edge_count": 22,
+          "deleted_edge_mask_hex": "0x3fffff",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "23841857910156250/2197921276092529297",
+          "Q_exact": "2980232238769531/1253404965003331502",
+          "dQ_dP_exact": "6550315845288423039391636848449707/29883503079493796873092651367187500",
+          "deleted_edge_count": 1,
+          "deleted_edge_mask_hex": "0x400000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "4768371582031250/2197921276092529297",
+          "Q_exact": "1976887385050455/626702482501665751",
+          "dQ_dP_exact": "869008568808263875593493382136027/597670061589875937461853027343750",
+          "deleted_edge_count": 2,
+          "deleted_edge_mask_hex": "0x600000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "953674316406250/2197921276092529297",
+          "Q_exact": "25367736816406205/7520429790019989012",
+          "dQ_dP_exact": "11151257695018992536404132843017577/1434408147815702249908447265625000",
+          "deleted_edge_count": 3,
+          "deleted_edge_mask_hex": "0x700000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "190734863281250/2197921276092529297",
+          "Q_exact": "25792121887206805/7520429790019989012",
+          "dQ_dP_exact": "11337810690292727165568947792053217/286881629563140449981689453125000",
+          "deleted_edge_count": 4,
+          "deleted_edge_mask_hex": "0x780000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "38146972656250/2197921276092529297",
+          "Q_exact": "6474018096923545/1880107447504997253",
+          "dQ_dP_exact": "2845876423407265208823406696319573/14344081478157022499084472656250",
+          "deleted_edge_count": 5,
+          "deleted_edge_mask_hex": "0x7c0000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "7629394531250/2197921276092529297",
+          "Q_exact": "12960338592526465/3760214895009994506",
+          "dQ_dP_exact": "5697160787575404607083556652069021/5737632591262808999633789062500",
+          "deleted_edge_count": 6,
+          "deleted_edge_mask_hex": "0x7e0000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "1525878906250/2197921276092529297",
+          "Q_exact": "8642120361318685/2506809930006663004",
+          "dQ_dP_exact": "3798940042538958899892852783202889/765017678835041199951171875000",
+          "deleted_edge_count": 7,
+          "deleted_edge_mask_hex": "0x7f0000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "305175781250/2197921276092529297",
+          "Q_exact": "8642550150506185/2506809930006663004",
+          "dQ_dP_exact": "3799128971098847054161128298440389/153003535767008239990234375000",
+          "deleted_edge_count": 8,
+          "deleted_edge_mask_hex": "0x7f8000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "61035156250/2197921276092529297",
+          "Q_exact": "12963969421032715/3760214895009994506",
+          "dQ_dP_exact": "5698756842620150633480398826590271/45901060730102471997070312500",
+          "deleted_edge_count": 9,
+          "deleted_edge_mask_hex": "0x7fc000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "12207031250/2197921276092529297",
+          "Q_exact": "6482000655242920/1880107447504997253",
+          "dQ_dP_exact": "1424692715180412978014908675182724/2295053036505123599853515625",
+          "deleted_edge_count": 10,
+          "deleted_edge_mask_hex": "0x7fe000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "2441406250/2197921276092529297",
+          "Q_exact": "25928016583862305/7520429790019989012",
+          "dQ_dP_exact": "11397547859310179912202060125289917/3672084858408197759765625000",
+          "deleted_edge_count": 11,
+          "deleted_edge_mask_hex": "0x7ff000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "488281250/2197921276092529297",
+          "Q_exact": "25928019552612305/7520429790019989012",
+          "dQ_dP_exact": "11397549164325937592141330219039917/734416971681639551953125000",
+          "deleted_edge_count": 12,
+          "deleted_edge_mask_hex": "0x7ff800",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "97656250/2197921276092529297",
+          "Q_exact": "2160668321278890/626702482501665751",
+          "dQ_dP_exact": "474897887391800098148174583264033/6120141430680329599609375",
+          "deleted_edge_count": 13,
+          "deleted_edge_mask_hex": "0x7ffc00",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "19531250/2197921276092529297",
+          "Q_exact": "4321336371073405/1253404965003331502",
+          "dQ_dP_exact": "1899591430226943604756146660009257/4896113144544263679687500",
+          "deleted_edge_count": 14,
+          "deleted_edge_mask_hex": "0x7ffe00",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "3906250/2197921276092529297",
+          "Q_exact": "25928009406518555/7520429790019989012",
+          "dQ_dP_exact": "11397544704262873121254145822321167/5875335773453116415625000",
+          "deleted_edge_count": 15,
+          "deleted_edge_mask_hex": "0x7fff00",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "781250/2197921276092529297",
+          "Q_exact": "25927965162456055/7520429790019989012",
+          "dQ_dP_exact": "11397525255269611217729745912508667/1175067154690623283125000",
+          "deleted_edge_count": 16,
+          "deleted_edge_mask_hex": "0x7fff80",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "156250/2197921276092529297",
+          "Q_exact": "12963871955688965/3760214895009994506",
+          "dQ_dP_exact": "5698713998389608674075451016421521/117506715469062328312500",
+          "deleted_edge_count": 17,
+          "deleted_edge_mask_hex": "0x7fffc0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "31250/2197921276092529297",
+          "Q_exact": "6481659412364795/1880107447504997253",
+          "dQ_dP_exact": "2849235425364396758539593517779823/11750671546906232831250",
+          "deleted_edge_count": 18,
+          "deleted_edge_mask_hex": "0x7fffe0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "6250/2197921276092529297",
+          "Q_exact": "8640368779494935/2506809930006663004",
+          "dQ_dP_exact": "3798170074747511483944894870122139/3133512412508328755000",
+          "deleted_edge_count": 19,
+          "deleted_edge_mask_hex": "0x7ffff0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "1250/2197921276092529297",
+          "Q_exact": "8631149927773935/2506809930006663004",
+          "dQ_dP_exact": "3794117612679765857971916596094739/626702482501665751000",
+          "deleted_edge_count": 20,
+          "deleted_edge_mask_hex": "0x7ffff8",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "250/2197921276092529297",
+          "Q_exact": "6438791751861395/1880107447504997253",
+          "dQ_dP_exact": "2830391476749049909573830664157863/94005372375249862650",
+          "deleted_edge_count": 21,
+          "deleted_edge_mask_hex": "0x7ffffc",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "50/2197921276092529297",
+          "Q_exact": "12531876564025805/3760214895009994506",
+          "dQ_dP_exact": "5508815625887531750217452645301817/37602148950099945060",
+          "deleted_edge_count": 22,
+          "deleted_edge_mask_hex": "0x7ffffe",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "10/2197921276092529297",
+          "Q_exact": "21606683731079071/7520429790019989012",
+          "dQ_dP_exact": "47489789878341003845352679491043087/75204297900199890120",
+          "deleted_edge_count": 23,
+          "deleted_edge_mask_hex": "0x7fffff",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "23841857910156250/2197921276092529297",
+          "Q_exact": "1241763432820638/626702482501665751",
+          "dQ_dP_exact": "1364649134435088224786644180615743/7470875769873449218273162841796875",
+          "deleted_edge_count": 1,
+          "deleted_edge_mask_hex": "0x800000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "4768371582031250/2197921276092529297",
+          "Q_exact": "20265579223632811/7520429790019989012",
+          "dQ_dP_exact": "44542147747961277107447385787963867/35860203695392556247711181640625000",
+          "deleted_edge_count": 2,
+          "deleted_edge_mask_hex": "0xc00000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "953674316406250/2197921276092529297",
+          "Q_exact": "21815299987792961/7520429790019989012",
+          "dQ_dP_exact": "47948311987511243636652827262878417/7172040739078511249542236328125000",
+          "deleted_edge_count": 3,
+          "deleted_edge_mask_hex": "0xe00000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "190734863281250/2197921276092529297",
+          "Q_exact": "11110305786132793/3760214895009994506",
+          "dQ_dP_exact": "24419577471235200279849767684936521/717204073907851124954223632812500",
+          "deleted_edge_count": 4,
+          "deleted_edge_mask_hex": "0xf00000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "38146972656250/2197921276092529297",
+          "Q_exact": "11160373687744043/3760214895009994506",
+          "dQ_dP_exact": "24529622777435874083543121814727771/143440814781570224990844726562500",
+          "deleted_edge_count": 5,
+          "deleted_edge_mask_hex": "0xf80000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "7629394531250/2197921276092529297",
+          "Q_exact": "7448196411132487/2506809930006663004",
+          "dQ_dP_exact": "16370549360544112809933423995971639/19125441970876029998779296875000",
+          "deleted_edge_count": 6,
+          "deleted_edge_mask_hex": "0xfc0000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "1525878906250/2197921276092529297",
+          "Q_exact": "7450040181476237/2506809930006663004",
+          "dQ_dP_exact": "16374601822610869371332160631815389/3825088394175205999755859375000",
+          "deleted_edge_count": 7,
+          "deleted_edge_mask_hex": "0xfe0000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "305175781250/2197921276092529297",
+          "Q_exact": "5587844848626709/1880107447504997253",
+          "dQ_dP_exact": "12281643080300682448549184799193573/573763259126280899963378906250",
+          "deleted_edge_count": 8,
+          "deleted_edge_mask_hex": "0xff0000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "61035156250/2197921276092529297",
+          "Q_exact": "5587915420501709/1880107447504997253",
+          "dQ_dP_exact": "12281798191726238691015166521068573/114752651825256179992675781250",
+          "deleted_edge_count": 9,
+          "deleted_edge_mask_hex": "0xff8000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "12207031250/2197921276092529297",
+          "Q_exact": "22351724242553711/7520429790019989012",
+          "dQ_dP_exact": "49127330270061975310556588363571167/91802121460204943994140625000",
+          "deleted_edge_count": 10,
+          "deleted_edge_mask_hex": "0xffc000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "2441406250/2197921276092529297",
+          "Q_exact": "22351737973022461/7520429790019989012",
+          "dQ_dP_exact": "49127360448551371659152209281539917/18360424292040988798828125000",
+          "deleted_edge_count": 11,
+          "deleted_edge_mask_hex": "0xffe000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "488281250/2197921276092529297",
+          "Q_exact": "3725290158589681/1253404965003331502",
+          "dQ_dP_exact": "8187894499182372503448277694384257/612014143068032959960937500",
+          "deleted_edge_count": 12,
+          "deleted_edge_mask_hex": "0xfff000",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "97656250/2197921276092529297",
+          "Q_exact": "3725290256245931/1253404965003331502",
+          "dQ_dP_exact": "8187894713823122121859341854540507/122402828613606591992187500",
+          "deleted_edge_count": 13,
+          "deleted_edge_mask_hex": "0xfff800",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "19531250/2197921276092529297",
+          "Q_exact": "22351741371459961/7520429790019989012",
+          "dQ_dP_exact": "49127367918049458379857242054977417/146883394336327910390625000",
+          "deleted_edge_count": 14,
+          "deleted_edge_mask_hex": "0xfffc00",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "3906250/2197921276092529297",
+          "Q_exact": "22351739875366211/7520429790019989012",
+          "dQ_dP_exact": "49127364629753174225799739121383667/29376678867265582078125000",
+          "deleted_edge_count": 15,
+          "deleted_edge_mask_hex": "0xfffe00",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "781250/2197921276092529297",
+          "Q_exact": "5587933063079834/1880107447504997253",
+          "dQ_dP_exact": "6140918484362032376579008847448349/734416971681639551953125",
+          "deleted_edge_count": 16,
+          "deleted_edge_mask_hex": "0xffff00",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "156250/2197921276092529297",
+          "Q_exact": "5587923526673584/1880107447504997253",
+          "dQ_dP_exact": "6140908004226935208193025737995224/146883394336327910390625",
+          "deleted_edge_count": 17,
+          "deleted_edge_mask_hex": "0xffff80",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "31250/2197921276092529297",
+          "Q_exact": "7450501124038737/2506809930006663004",
+          "dQ_dP_exact": "16375614938076044731773426135377889/78337810312708218875000",
+          "deleted_edge_count": 18,
+          "deleted_edge_mask_hex": "0xffffc0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "6250/2197921276092529297",
+          "Q_exact": "7450183232619987/2506809930006663004",
+          "dQ_dP_exact": "16374916237763286867178926865259139/15667562062541643775000",
+          "deleted_edge_count": 19,
+          "deleted_edge_mask_hex": "0xffffe0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "1250/2197921276092529297",
+          "Q_exact": "11172890663145293/3760214895009994506",
+          "dQ_dP_exact": "24557134103982608282472565770149021/4700268618762493132500",
+          "deleted_edge_count": 20,
+          "deleted_edge_mask_hex": "0xfffff0",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "250/2197921276092529297",
+          "Q_exact": "11160969734191543/3760214895009994506",
+          "dQ_dP_exact": "24530932840604373702311888337135271/940053723752498626500",
+          "deleted_edge_count": 21,
+          "deleted_edge_mask_hex": "0xfffff8",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "50/2197921276092529297",
+          "Q_exact": "22202730178832861/7520429790019989012",
+          "dQ_dP_exact": "48799853047398433054778724908828717/376021489500999450600",
+          "deleted_edge_count": 22,
+          "deleted_edge_mask_hex": "0xfffffc",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "10/2197921276092529297",
+          "Q_exact": "21606683731079071/7520429790019989012",
+          "dQ_dP_exact": "47489789878341003845352679491043087/75204297900199890120",
+          "deleted_edge_count": 23,
+          "deleted_edge_mask_hex": "0xfffffe",
+          "ordered_pair_count": 2
+        },
+        {
+          "P_exact": "2/2197921276092529297",
+          "Q_exact": "1552204291025797/626702482501665751",
+          "dQ_dP_exact": "3411622836087719463005972405274709/1253404965003331502",
+          "deleted_edge_count": 24,
+          "deleted_edge_mask_hex": "0xffffff",
+          "ordered_pair_count": 2
+        }
+      ],
+      "third_likelihood_moment_exact": "17480504999584174441171804663499692614441422405475028436056206831927872475318246690979346760312876062257995857883427/839490307511247295122707540993858533413773715324940955042620771564543247222900390625000",
+      "uniform_source_c0_exact": "1/9",
+      "uniform_source_c_exact": "1/36",
+      "vertices": 25,
+      "weight": "w_i = 1"
+    }
+  ],
+  "path_calibration": {
+    "arithmetic": "Fraction for every probability, moment, bridge identity and pushforward; float only for logs",
+    "coupling": "exact t=tanh J=1/5, no beta_c approximation",
+    "current_magnitudes": "integrated out exactly; tree vacuum parity is zero",
+    "query_order": "natural vertex order; right incident edge before left",
+    "source": "uniform w_i=1; deliberately different from BI1's Gaussian-shaped source",
+    "validity": "within the explicit e^-1/2 <= w_i <= 1 generalization"
+  },
+  "purpose": "single targeted author finite diagnostic, not an independent review or critical proof",
+  "script_sha256": "81db7477c90986673a01ec8c6a9bfa0e31d510162021124bb48a2866aeb2047f"
+}

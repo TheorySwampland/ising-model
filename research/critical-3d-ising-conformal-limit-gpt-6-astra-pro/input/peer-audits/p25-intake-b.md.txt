@@ -1,0 +1,79 @@
+# Peer audit B
+
+Fixed remote main: `af963525edfaa99e6a50b92c84ebebe627a43117`.
+Repository: ACACIA0047/ising-model. Scope: units 3.3.3, 3.3.4, 3.3.5, 3.3.6.
+Read-only. Root AGENTS.md read; AGENTS2.md not read. No remote writes, no peer modification, no test reruns.
+Immutable file prefix: https://github.com/ACACIA0047/ising-model/blob/af963525edfaa99e6a50b92c84ebebe627a43117/research/
+
+## Result
+
+None of these four units proves the original non-Gaussian conformal full limit or a fixed positive Binder amplitude. They retain the same actual critical nearest-neighbor free state, fixed pure-power normalization, full-real-mesh random-distribution and every-Schwartz-moment limit, OS and complete Möbius requirements. In particular, conditional consequences of a hypothetical vanishing-deficit sequence neither establish that sequence nor exclude it.
+
+## Unit 3.3.3
+
+The latest SC continuation is finite-volume. In work/shared-current-avoidance-affinity.md (blob f5c8ac9e0049df5933a22a5f29b71f324e213ddf), complete rooted-component avoidance laws for original physical two currents, a three-current law sharing the sourced color, and two independent sourced-plus-vacuum components satisfy nu_3=sqrt(nu_2 nu_4) on ordered disjoint set pairs. With physical collision delta, shared collision rho, independent augmented collision A, epsilon_C=rho-delta, and D_C the unnormalized squared Hellinger distance,
+A=delta+2 epsilon_C-D_C and D_C>=epsilon_C^2/(1-delta).
+The original physical avoidance law has bounded coordinate h=1-1/r in [0,1), and
+epsilon_C=(1-delta)E h; D_C=(1-delta)E h^2; A-delta=(1-delta)E(2h-h^2).
+These are identities on a common SET-LABEL space. h is not the conditional extra-hit probability given the original colored current record. The factor-two target A<=2 delta remains exactly 2 epsilon_C-D_C<=delta, unpaid. Its infinity/critical common three-current law is not yet claimed in this manuscript.
+
+Most useful immediate interface: work/single-current-positive-component-prediction.md (PT, blob 5586b35a10d8bdb0cb18f779bf27400ae2d91c76). Keep the original ordered pair mixture and one original sourced integer current. S is its odd rooted component, T its complete positive rooted component, C the component after adding a vacuum. Then S subset T subset C. For another nonnegative source v and independent C', PT5 proves
+E_w P_v(T)/V_v <= P(T intersects C') <= 2 delta_wv-delta_wv^2.
+The proof genuinely exposes the complete first-current T, leaving a vacuum on its free complement D. Its two avoidance probabilities are respectively s E a^2 and s E a, with s=V_v^D/V_v<=1; Cauchy–Schwarz and averaging yield the bound. No SQ premise. Fixed-source complete-record TV, then full summable source at fixed real R, pay the exact critical passage. PT17 gives
+E Cap_v(C\T) >= E Cap_v(C)-(2delta_wv-delta_wv^2),
+a lower budget for the vacuum attachment, not an upper comparison. A complete-C capacity lower bound cannot be pushed back to T.
+
+P24-adjacent interface: work/source-response-height-and-cycle-obstruction.md (RHC) and work/sq-core-calibration-of-the-extinction-clock.md (CIC). For predictable clock B<=A under the ORIGINAL NS law, z_k is actual residual-source height, and RHC7 gives E B^p <= p E sum b_k z_k^(p-1), 1<p<=2. On z_k<=H, E B_H^2<=4H. If positive clock mass survives one fixed height threshold, there is a quantitatively positive ordinary-record amplitude-truncated event. This is still unproved. RHC gives an induced-cycle example at fixed coupling with bounded initial z, uniformly exponential complete component tails, yet A->0 in probability while liminf EA>0. It uses two adjacent source vertices, positive limiting deficit and changing thin domains, so it does not refute the actual critical Gaussian-source hypothesis.
+
+CIC retains the existing SQ list; lambda_R asymp R^3 g(n_R), original separated core-pair density asymp R^-6, and four prescribed separated boxes carry positive expected clock mass when delta_R is small. Initial z_0 is bounded on every core source pair; a positive fraction of source pairs has positive conditional mean. The still-open condition is CIC19: positive clock mass at the DISTINGUISHED LATER query with z_k<=H. Ordinary Doob probability and initial-source frequency do not pay this.
+
+work/three-current-transport-and-universal-corners.md gives a positive three-current representation for the unnormalized transport slack and closes arbitrary finite-graph parity-corner positivity. Its TC28 retains the normalized transport loss G_xy^2. This supersedes the need to enlarge .3.3.4's finite six-core screen for that sign question. It gives no positive original amplitude.
+
+## Unit 3.3.4
+
+ENTRY's newest batch18 has finite six-vertex / total cycle rank<=4 / specified three-neighbor elimination Harnack, work/even-source-six-core-batch18.md (blob 7a425908f5f398ee7a691d8102ae9400ac422122). It explicitly has author exact checks but NO new nonauthor review. 53,248 compatible core rows and 248,832 spin checks are not an independent review or critical estimate. .3.3.3 TC now handles the general corner sign.
+
+Most useful source law is work/shared-root-source-splitting-batch17.md (SR, blob 4ea05ef25c6de8851f465e191bbe4da0d314fa91). Conditioning the original sourced+vacuum component C to visit k gives exactly the total component of two original independent sourced currents sharing k; total counts are preserved by switching, the color allocation changes. In the same-source case, including i=k,
+F_i F_k G_ik/V <= P(i,k in C) <= [2 F_i F_k G_ik-max(F_i^2,F_k^2)G_ik^2]/V.
+For the original full Gaussian q=w/lambda, augmented and shared-root laws have positive mass windows at ALL real scales, and the shared-root moments obey E M<=2, E M^2<=10. These are not native-S mass lower bounds.
+The real native intersection certificate SR26 is
+E C_cp >= P(S_1 intersects S_2) >= (sum u_i p_i^2)^2/(sum u_i u_j K_ij^2),
+where p_i=P(i in ORIGINAL native S) and K_ij is the augmented upper bound above. The numerator cannot use augmented occupancy.
+A connected fixed-coupling path has positive normalized native mass and bounded moments while delta_N and E C_cp are Theta(1/N). Thus mass alone misses spatial meeting.
+
+## Unit 3.3.5
+
+Latest batch20 UP gives explicit finite native-record uncertainty and exact recovery profile; PG globalizes only targets SUPPORTED on the observed positive-rate plane, on MNP's original same SQ and delta->0 premise. They add no positive native witness. Batch19 NE separates large late microscopic entropy from vanishing source-direction covariance integral; raw information counts cannot fill the source gap.
+
+The strongest directly useful positive floor here is fully read work/mixed-envelope-capacity-bounds.md (IB, blob fae51cf77c23b866f732ae2cbf0a3a7ba0048a0b). It preserves the RC/PC existing SQ and full Gaussian source. With a_R=lambda_R/R^(3/2), c<=a_R<=C sqrt R, pointwise min of G(r)<=C/r and G(r)<=C a_R/r^(3/2) yields
+delta_R >= c lambda_R/[R^2(1+log(1+lambda_R/R^(3/2)))].
+The native capacity reaches that threshold with fixed positive probability. This preserves cR^-1/2 but can still vanish even when lambda_R is comparable to R^2 (then 1/log R).
+The COMPLETE component has positive-probability capacity threshold
+c/[1+log_+(R^4/lambda_R^2)].
+With the standard occupation trial measure, its actual mean energy is between half and one times the bubble. Coefficient improvements to the two-visit bound cannot eliminate a true divergent bubble; a record-adapted better measure is not excluded.
+
+Fully read work/source-extinction-pairing-separation.md (ES, blob 4a1be4ba84f75a622f75e97221bc2bc19768674a) sharpens P22: under the ORIGINAL four-source changed experiment Q4, c=3-2delta and l=E original terminal loss<=delta,
+K = alternative-pairing event B disjoint-union (K intersect all-four-connected),
+Q4(B)=(2-2delta)/c, Q4(K intersect all-four-connected)=l/c.
+Hence TV(Q4(.|K),Q4(.|B))=l/(2-2delta+l) and Q4(all-four-connected|K) equals the same quantity. Killing mass ->2/3 on a hypothetical delta->0 sequence, but actual collision proportion ->0. Under the explicitly extinction-weighted original marked-query law, the first/second-color loss ratio escapes every fixed threshold. None of this is ordinary original-record probability or an NPG lower bound.
+
+## Unit 3.3.6
+
+This is a newly active continuation of Defect Ultra, with actual results (not just initialized input).
+
+Fully read work/query-bridge.md (blob a80f73033dfcb39047a21e33364d5980e2d33ef0) integrates the ORIGINAL four independent source marks before observing allocation. For X=sum w sigma, C=EX², independent Y, P=(X+Y)/2,Q=(X-Y)/2, and allocation eta,
+f=2E(P²|eta)/C, g=2E(Q²|eta)/C.
+E f=E g=1; delta=1-Efg; D(f mu||mu)<=log(3-delta); E f^k<=(2k-1)!!.
+The original allocation scan has exact nonnegative query decomposition delta=E sum p_t(1-p_t)u_td_t. The full critical factorization is proved via a finite FK boundary coupling and existing averaged colored-cluster nonpercolation, fixed finite source before scale. It is not an illicit interchange of infinite conditional independence.
+Writing m=(f+g)/2, d=(f-g)/2 gives delta=E d²-Var m. Later pins introduce the even term. One observed vertex gives delta>=F_v^4/C²; two vertices give an explicit minus-even-variance correction. Many empty-history one-point certificates cannot simply be summed.
+
+work/current-color-source.md (blob bc3c46be0a0f7b78f70dd3666a05a0bdec0edad8) reconstructs the credited HJK finite source coupling by integer-current incidence counting. Fair coloring of EVERY full positive component of the original sourced+vacuum union has density m mu; fixing marked component sign yields f mu or g mu. E m^k<=k!, D(m mu||mu)<=log(2-delta). If S is the fair marked-component sign and r=E(S|coloring), delta=E_mu[m²r²]-Var_mu m and D(f mu||mu)=D(m mu||mu)+I(S;coloring). Positive sign information alone does not pay the common even fluctuation. The even two-site coefficient is enhanced full-union connectivity over the two-vacuum law; it is NOT .3.3.3 SC's A-delta.
+The critical coloring OUTPUT passage is explicit; a stronger arbitrary-infinite-current componentwise coloring construction is not silently assumed.
+
+work/endpoint-bridge.md improves an actual source-excluding collar's original averaged support-bridge floor from R^-8 to R^-6 (more precisely cR^4 h_R^5), hence the LOGARITHMIC fourth-amplitude cooling response from R^-27 to R^-23. These are not absolute Binder lower bounds; multiplying the amplitude by an R-dependent constant preserves logarithmic derivatives.
+Its global-response direction remains the comparison Var f<=K delta or a spatially useful restricted counterpart. Actual chain/tree calibrations require K at least (32 sqrt(2)-33)/3≈4.08494 if such a comparison holds on all finite free ferromagnets. No universal upper K or divergence is proved.
+
+## Reading boundary
+
+Retrieved ENTRY and README of all four units at the fixed commit. Root AGENTS read. All mathematical bodies of PT, SC, IB, ES, CIC and query-bridge were read directly; SR sections 1–9 and the start of its check ledger were read; RHC mathematical section through the cycle/localization limitation was read; CC through the critical-output section was read; TC result, positive three-current representation, coefficient proof and final scope were read; .3.3.4 S6 statement, finite-corner setup and certificate scope were read. .3.3.5 UP/PG/NE/MF are navigation-level summaries here, not fresh full-proof adoption. Reviews were retrieved for PT, SC, IB and query-bridge, but are not claimed as new full reviews by this audit. No external primary ancestry was freshly audited. No verification counts are inflated.
+
