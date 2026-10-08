@@ -1,0 +1,145 @@
+{
+  "status": "Complete nonauthor review of FSR, with bounded source reading",
+  "reviewer": "new_unit_intake",
+  "candidate_sha256": "8c98a59bd9a782a79d4dfa7beb1356699191d7647e46a0467a42966c5fdc1daf",
+  "reviewer_independence": "No unfrozen candidate read or FSR proof contribution; published LB/AB read while awaiting author freeze; author-side transport check remains author-side",
+  "full_bodies_this_task": [
+    {
+      "path": "/workspace/scratch/028fc82c1e64/averaged-transport-application/forest-sparse-revelation/forest-edge-source-sparse-revelation.md",
+      "LF_range": [
+        1,
+        242
+      ],
+      "semantic_LF": 242,
+      "scope": "complete semantic body read",
+      "timing": "after freeze"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/averaged-transport-application/forest-sparse-revelation/sources/weak-observation-linked-blocks.md",
+      "LF_range": [
+        1,
+        135
+      ],
+      "semantic_LF": 135,
+      "scope": "complete semantic body read",
+      "timing": "published source read before candidate freeze"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/averaged-transport-application/forest-sparse-revelation/sources/weak-observation-active-blocks.md",
+      "LF_range": [
+        1,
+        181
+      ],
+      "semantic_LF": 181,
+      "scope": "complete semantic body read",
+      "timing": "published source read before candidate freeze"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/averaged-transport-application/forest-sparse-revelation/sources/weak-observation-linked-blocks-review.md",
+      "LF_range": [
+        1,
+        84
+      ],
+      "semantic_LF": 84,
+      "scope": "complete semantic body read",
+      "timing": "initial 1–28 read before freeze; remaining body and complete reread after freeze"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/averaged-transport-application/forest-sparse-revelation/sources/weak-observation-active-blocks-review.md",
+      "LF_range": [
+        1,
+        113
+      ],
+      "semantic_LF": 113,
+      "scope": "complete semantic body read",
+      "timing": "initial 1–28 read before freeze; remaining body and complete reread after freeze"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/averaged-transport-application/forest-sparse-revelation/sources/coordinate-erasure-comparison.md",
+      "LF_range": [
+        1,
+        202
+      ],
+      "semantic_LF": 202,
+      "scope": "complete semantic body read",
+      "timing": "after freeze"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/averaged-transport-application/forest-sparse-revelation/sources/attribution-to-prior-channel-mechanisms.md",
+      "LF_range": [
+        1,
+        59
+      ],
+      "semantic_LF": 59,
+      "scope": "complete semantic body read",
+      "timing": "after freeze"
+    }
+  ],
+  "partial_bodies_this_task": [
+    {
+      "packet_path": "sources/complete-posterior-energy-comparison.md",
+      "LF_range": [
+        76,
+        195
+      ],
+      "semantic_LF": 120,
+      "scope": "Actual EG §§3–6 through EG10a, including scalar binary regression, filtering, and common-background replacement; not a complete main/review read"
+    },
+    {
+      "packet_path": "sources/lipschitz-target-complete-channel-comparison.md",
+      "LF_range": [
+        75,
+        127
+      ],
+      "semantic_LF": 53,
+      "scope": "Actual LG §§3–4: general-target regression, filtering, and replacement; not a complete main/review read"
+    }
+  ],
+  "retained_prior_complete_reading": [
+    {
+      "path": "/workspace/scratch/028fc82c1e64/averaged-transport-application/forest-sparse-revelation/sources/weak-observation-gaussian-source.md",
+      "LF_range": [
+        1,
+        210
+      ],
+      "semantic_LF": 210,
+      "scope": "Complete body read in preceding MP nonauthor review; retained context, not a fresh full reread in FSR"
+    },
+    {
+      "path": "/workspace/scratch/028fc82c1e64/averaged-transport-application/forest-sparse-revelation/sources/weak-allocation-observation.md",
+      "LF_range": [
+        1,
+        377
+      ],
+      "semantic_LF": 377,
+      "scope": "Complete body read in preceding MP nonauthor review; retained context, not a fresh full reread in FSR"
+    }
+  ],
+  "counts": {
+    "complete_bodies_this_task": 7,
+    "complete_semantic_LF_this_task": 1016,
+    "partial_semantic_LF_this_task": 173,
+    "distinct_semantic_LF_this_task": 1189,
+    "retained_prior_complete_LF": 587,
+    "combined_current_and_retained_semantic_LF": 1776,
+    "mathematical_program_runs": 0,
+    "finite_graph_scans": 0,
+    "checker_replays": 0,
+    "required_corrections": 0,
+    "new_independent_FSR_review_acts": 1,
+    "new_independent_ER_or_peer_review_acts": 0
+  },
+  "metadata_read_not_semantic_proof_credit": [
+    "/workspace/scratch/028fc82c1e64/averaged-transport-application/forest-sparse-revelation/sources-and-scope.json",
+    "/workspace/scratch/028fc82c1e64/averaged-transport-application/forest-sparse-revelation/freeze.json",
+    "/workspace/scratch/028fc82c1e64/weak-observation-erasure-notes/postfreeze-attribution/source-identities-and-scope.json"
+  ],
+  "not_read_or_not_freshly_adopted": [
+    "No complete GA or DL main or review read in this review; identity verified only",
+    "WS and WA review bodies were not completed in this review; prior partial reads are not counted here",
+    "No complete EG or LG main or review read here; only exactly specified main-body intervals",
+    "No fresh DSS, GLM, SO/PS, PI/NPR, current/capacity ancestry or full repository sweep",
+    "Author ledger claims of full reading are not transferred to reviewer"
+  ],
+  "proof_dependency_note": "FSR is finite and self-contained; all necessary channel algebra is independently reconstructed. ER source-context reading is not a complete ER independent review."
+}

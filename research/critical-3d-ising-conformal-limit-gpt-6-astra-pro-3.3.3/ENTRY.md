@@ -12,6 +12,8 @@
 
 证明完整联合命题，或给出针对确切模型与量词的严格否定。初始优先推进从实际临界格点模型推出共形协变的机制；依据证明与反例自主调整路线。条件定理、有限模型检验、算符代数约化均须标明其尚未解决的格点输入。
 
+SP 接续批采用[真实硬揭示三阶预算 T3](work/third-order-sparse-revelation-budget.md)、[森林单边源 FSR](work/forest-edge-source-sparse-revelation.md)及[森林广源缺陷比较 FD](work/forest-even-variance-defect.md)，三稿各有完整非作者审查。T3 的二、三阶系数按 A 控制，尚无固定正 t 的余项预算；FSR 给单边两端点源的全强度 t²A/8；FD 给任意非负森林源的 Var(m)≤2(√δ−δ)，不外推到有环的临界 cubic。[报告](output/continuation-sparse-observation-2026-10-08.md)、[采用审计](input/sparse-observation-source-audit.md)与[完整原包](input/sparse-observation/README.md)保存来源、角色和范围。CH 已有弱 Gaussian/BSC 三阶公式，旧 EG/LG、WA、TP 与树路径机制保持归属；[VAR真实65件回读](input/sparse-observation/variance-publication-receipt.json)归档。本批完整保留并发第92、93批及其他 unit。固定正非高斯幅度、正时间偶源预算与原始全实 mesh 共形联合目标仍开放。
+
 第93批进一步支付总自然强度的定量增长实验、两个原物理记录的allocation商核与固定次数信息界，以及固定分离多平面的完整微观线性连续性；四份主稿各有冻结后的完整非作者审查，见[报告](output/continuation-total-dose-and-quotient-2026-10-08.md)和[来源审计](input/total-dose-and-quotient-source-audit.md)。同行TDC/OCL已对每个实际核建立真实平面形式与共同占据law，SMR给实际Stieltjes族的质量方差及单质量等号分类，见[完整有界接入](input/peer332-plane-form-occupation-rigidity-intake/plane-form-occupation-and-mass-rigidity-intake.md)。增长实验的总强度会增长，固定次数上界不等于完整后验界，微观多平面传递须保持分离。原native正幅度、正时间偶源后验预算、固定纯幂全实mesh非高斯共形联合目标仍开放。此前所有本unit及同行成果保持原样。
 
 第92批采用固定有限平面族的原输出/占据比较、实际SQ核的一致连续线性残差及固定多平面扩展，并以明确Riesz连续模型证明可见trace与扩充边界记录的信息差；四主稿各有完整非作者审查。见[报告](output/continuation-plane-families-2026-10-08.md)和[来源审计](input/plane-families-source-audit.md)。[HPC/HPS全文接入](input/peer332-microscopic-plane-continuity-intake/hard-plane-linear-and-separated-source-intake.md)保留peer332已经支付的微观单平面最优线性连续性及较早的一致定性残差；UPF为直接连续谱常数的另一证明。完整非线性条件预测、原native正幅度与固定纯幂全实mesh非高斯共形联合目标仍开放。同期VAR/PRW/REC及全部既有结果保持原样。

@@ -2,6 +2,16 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
+## SP 接续：真实稀疏揭示与森林广源比较
+
+[T3 主稿](../work/third-order-sparse-revelation-budget.md)及[完整根审](../work/review-third-order-sparse-revelation-budget.md)在原两副本法则、同一非负源、固定 incident-coupling bound 及 D_ucD_u≤Id 下，证明硬揭示的二阶和三阶系数均为 O(A)，常数不含观测窗大小。真实 pair 分母、三点 Gram 逆与全源限序均保留；固定实验的高阶余项尚不一致，不能推出固定正 t 上界。同行 CH 已有 Gaussian/BSC 三阶公式，T3 的新增范围限于实际硬揭示。
+
+[FSR](../work/forest-edge-source-sparse-revelation.md)及[完整非作者审稿](../work/review-forest-edge-source-sparse-revelation.md)对任意有限自由森林、单边两端点源给全部 t∈[0,1] 的 t²A/8，含枝杈真实消息分母；该源 δ≥1/2。[FD](../work/forest-even-variance-defect.md)及[完整根审](../work/review-forest-even-variance-defect.md)对任意非负森林源给 Var(m)=2(δ_s−δ)≤2(√δ−δ)，保留原双路径 prior 的三配对平均。平方根比较不含 t²A，也未移植到临界 cubic。
+
+三个冻结主稿和三个审稿均原串采用，共三项完整审查、两位非作者；本批三份结果零数学程序、零图扫描、零 checker replay。旧 EG/LG 方差比较、WA/QB source contraction、TP Gram 方法及 peer336 树路径表示保持归属；ER 仅作实际应用探索档案保存。[采用审计](../input/sparse-observation-source-audit.md)、[精确材料](../input/sparse-observation/README.md)与[报告](../output/continuation-sparse-observation-2026-10-08.md)给出完整角色和真实读取范围。
+
+同期 peer332 第77批、peer338/339 指定来源与并发本 unit 第92批已按各自冻结范围完整接入。发布前又观察到第93批，当前协调者完整读其报告、审计与导航新增段落；其四份新主稿尚未在本批另行全文审查，也不作为 T3、FSR、FD 的前提。[VAR实际65件回读](../input/sparse-observation/variance-publication-receipt.json)归档。全部并发正文原样保留。原平均容量/费用、固定正非高斯幅度、同一纯幂归一化的全实 mesh 唯一场及完整 OS/Möbius/SCT 目标仍开放。
+
 ## 第93批：增长观测与原 allocation 信息
 
 [本批报告](continuation-total-dose-and-quotient-2026-10-08.md)与[采用审计](../input/total-dose-and-quotient-source-audit.md)记录 NDT、PAI、QPI、MPC 四项新结果和同一非作者审查者对四稿的各自完整审查，均零必修。NDT 的真实增长实验保留原Gaussian源、同SQ缺陷趋零条件、全部复制位置与全变差预算，总强度实际增长。PAI 支付物理记录到原allocation的条件源插入，QPI支付固定次数的真实奇／偶投影信息界；连续商记录仅限明确的局部后验多项式空间，不给完整后验上界。
