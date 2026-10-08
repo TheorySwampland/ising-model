@@ -1,0 +1,245 @@
+{
+  "batch": 43,
+  "unit": "Ising 3.3.3",
+  "date_utc": "2026-10-08",
+  "preparation_head": "31eb71b570de40bba5075e7e5a4a7da15c9e0397",
+  "preparation_tree": "5f6c58c6fcc0be4d2d9170f06799ec7dee909928",
+  "scope": "Complete posterior-energy comparison on the same original prior and full records; full Gaussian likelihood positive/inverse moments; sharper original-SQ covariance-square and channel-error budget. Original joint problem remains open.",
+  "frozen_objects": {
+    "EG_v1": {
+      "bytes": 20677,
+      "lf_lines": 319,
+      "sha256": "7ee1f7f236a3a804a35c1cb9048b217ed36b3d74b1b236cbda4d7099b71e2b51",
+      "blob": "553e4cdc094bff925817b6f071ddae1a8124c37f",
+      "source_path": "audit-native/erasure-gaussian-bridge/complete-posterior-energy-comparison.md"
+    },
+    "EG_v2": {
+      "bytes": 20786,
+      "lf_lines": 319,
+      "sha256": "1d22b75c55877ad362b685a0b5090034544b37e5b51717bb17c8c076c1b54684",
+      "blob": "bba4b05892bca2be959414906e1fe30b585e3c4d",
+      "source_path": "audit-native/erasure-gaussian-bridge/complete-posterior-energy-comparison-v2.md"
+    },
+    "EG_v3": {
+      "bytes": 20843,
+      "lf_lines": 319,
+      "sha256": "971634dbe952dd2986eeff62ae3bc920eefbca124041c817623243e385f8f11a",
+      "blob": "4c3fd1324ea4520d5c8db7f81c025a2a9916fa5c",
+      "source_path": "audit-native/erasure-gaussian-bridge/complete-posterior-energy-comparison-v3.md"
+    },
+    "EG_review": {
+      "bytes": 18250,
+      "lf_lines": 127,
+      "sha256": "3ef585c0a171bbee37efb9713ebebf0f138e304b10e6f0377f566db0558b9ea7",
+      "blob": "487afe89b6b553d2f38fad8d0ff50d7abe05219c",
+      "source_path": "audit-mixing/erasure-gaussian-review/review-complete-posterior-energy-comparison.md"
+    },
+    "GLM_author": {
+      "bytes": 14571,
+      "lf_lines": 248,
+      "sha256": "f071c65caaba93b3626eecf13ae0d6bfb60823586a9c4cbee9c7521cc8bd5669",
+      "blob": "e09df6102e369de65a8eddb3faa6c77c3be049fb",
+      "source_path": "root-gaussian-likelihood/gaussian-likelihood-moment-budget.md"
+    },
+    "GLM_review": {
+      "bytes": 20955,
+      "lf_lines": 218,
+      "sha256": "81c1d75b11e19de969195ff0ef72e2ae339da251b792f750bce24e27f9678ccb",
+      "blob": "f91a0ad7ae059e216b719983bfac05300e0ae229",
+      "source_path": "audit-old/gaussian-likelihood-review/review-gaussian-likelihood-moment-budget.md"
+    },
+    "coordinating_audit": {
+      "bytes": 13355,
+      "lf_lines": 162,
+      "sha256": "3219a365724fef281dd432e259b5169875ffb4ff1f4c1028047a1ee9fe53cc54",
+      "blob": "aed6f835cf87296a350608460f16217524a0b19e",
+      "source_path": "root-gaussian-likelihood/review-gaussian-channel-likelihood-chain.md"
+    }
+  },
+  "frozen_archive": "gaussian-channel/frozen-manuscripts.json",
+  "review_roles": {
+    "EG_author": "native/reflection",
+    "EG_original_nonauthor_review": "current/mixing",
+    "EG10a_participation": "current/mixing suggested the sharper negative bound; native and root independently reconstructed it; old-unit/audit subsequently independently reconstructed all of EG v3 without participation in EG10a",
+    "GLM_author": "coordinator/root",
+    "GLM_full_nonauthor_review": "old-unit/audit, all248 author LF and218 review LF",
+    "coordinating_audit": "root; not an independent review of root contributions"
+  },
+  "root_complete_reads": [
+    "EG319 v1 and v3 plus both complete intervening diffs",
+    "EG127 final review and whole5-source manifest",
+    "GLM248 saved author, GLM218 full nonauthor review and whole7-object source list",
+    "new coordinating audit, source audit and full index insertion; final adoption diff"
+  ],
+  "root_fresh_partial_scope": {
+    "AL": "Exact fixed source directly reread lines1–190, including AL1–5; previous full main/review scope retained, no new full upstream susceptibility-proof audit.",
+    "DSS": "Original setup, Theorem1.1/(1.3), Corollary1.3 and needed normalized pin calculation; no fresh complete-paper proof audit.",
+    "SQ_SB_GHSC": "Prior actual complete/partial source and primary-proof boundaries retained as stated in audit/reviews; original square-kernel shell calculation independently recomputed."
+  },
+  "source_identities": [
+    {
+      "id": "CR",
+      "repository": "ACACIA0047/ising-model",
+      "commit": "039ece100963c83ee62a17f93c3b258c1e325609",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/covariance-row-pruning.md",
+      "git_blob": "a72b5e51e9a30c9aa5f7f75e45c3d9eae2aad433",
+      "cached_file": "sources/covariance-row-pruning.md",
+      "reading_scope": "Prior complete independent read; normalized half-jump and rank-one interfaces freshly reconstructed in EG4/11, fetched bytes reverified; no new full DSS-proof audit.",
+      "bytes": 22312,
+      "lf_lines": 418,
+      "sha256": "d7559e5395eacc54fd324898d7e75862651641f3d7f9b5a55e5adfccbf284a07",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/039ece100963c83ee62a17f93c3b258c1e325609/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/covariance-row-pruning.md"
+    },
+    {
+      "id": "SO",
+      "repository": "ACACIA0047/ising-model",
+      "commit": "7836e7516166b4fda2a4a293a7bea261830cfa1e",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/sparse-observation-equivalence.md",
+      "git_blob": "ce911f807040958e116d17113ce1d529c4325006",
+      "cached_file": "sources/sparse-observation-equivalence.md",
+      "reading_scope": "Previously full read of SO and its review. EG11a reconstructs its common linear benchmark; this retrieval only rebinds exact bytes, not a new claim of full rereading.",
+      "bytes": 21394,
+      "lf_lines": 356,
+      "sha256": "90b602c79259ad5b985f33e1be90400c46b7d74a91bd696524541df6eb8654e9",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/7836e7516166b4fda2a4a293a7bea261830cfa1e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/sparse-observation-equivalence.md"
+    },
+    {
+      "id": "SQ",
+      "repository": "ACACIA0047/ising-model",
+      "commit": "995e3259167d8cbda3e8b6b28ae0d73178d0737a",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-plane-contacts.md",
+      "git_blob": "77a199ed444beac95363118679e9e1748b455c94",
+      "cached_file": "sources/square-root-plane-contacts.md",
+      "reading_scope": "Previously full main/review audit; EG13 imports SQ5–14 original sequence and lambda lower bound. Exact bytes freshly refetched.",
+      "bytes": 12087,
+      "lf_lines": 245,
+      "sha256": "9f6670858ea3e5181897a00895592d17d6bf17068bdbf47c244c61ecf7d1dcc5",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/995e3259167d8cbda3e8b6b28ae0d73178d0737a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-plane-contacts.md"
+    },
+    {
+      "id": "GHSC",
+      "repository": "ACACIA0047/ising-model",
+      "commit": "995e3259167d8cbda3e8b6b28ae0d73178d0737a",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-heat-scale-bridge.md",
+      "git_blob": "e6ef035f99f0058436c54cf3563d6a8c9a8a991e",
+      "cached_file": "sources/gaussian-heat-scale-bridge.md",
+      "reading_scope": "Prior direct reading through lines 1–105 for GHSC2; Gaussian convolution maximum and covariance normalization imported with that scope. Exact bytes freshly refetched.",
+      "bytes": 26872,
+      "lf_lines": 586,
+      "sha256": "43ce0e3c934d14aa073be18d93015d6cd11280c65548609bf817adfc9910f0da",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/995e3259167d8cbda3e8b6b28ae0d73178d0737a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-heat-scale-bridge.md"
+    },
+    {
+      "id": "AL",
+      "repository": "ACACIA0047/ising-model",
+      "commit": "76bb137fbaa4b37527ad948e6eb10d8d02e0b08a",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/all-scale-linear-observation.md",
+      "git_blob": "102fe470303792220415117903743aed5a73e852",
+      "cached_file": "sources/all-scale-linear-observation.md",
+      "reading_scope": "Prior full main/review audit; exact main freshly refetched and lines 1–190 reread, including AL1–5 and its identity of infinite-state susceptibility and plane calibration. No fresh full upstream susceptibility audit claimed.",
+      "bytes": 23495,
+      "lf_lines": 420,
+      "sha256": "c96716a225b432a6bc9f723eda5935b8eb155468a57f88dbfbe34fc53c170817",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/76bb137fbaa4b37527ad948e6eb10d8d02e0b08a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/all-scale-linear-observation.md"
+    },
+    {
+      "id": "SB",
+      "repository": "ACACIA0047/ising-model",
+      "commit": "8811b98e0a1c7f423462d6dcc67bdeb66314c847",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-scale-binder-cubic.md",
+      "bytes": 24761,
+      "lf_lines": 380,
+      "sha256": "e23bb590476602c9f656b9aeaf8c5a309a06536a4839b2d01203e6120028b826",
+      "blob": "b8d267416c47a9aa9f248b79839e96772333d1fd",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/8811b98e0a1c7f423462d6dcc67bdeb66314c847/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-scale-binder-cubic.md",
+      "reading_scope": "Prior full SB380/review audit; GLM nonauthor freshly read SB1–12; root rederived square-kernel shell count and all contacts used here. No higher cumulant theorem is a GLM premise."
+    }
+  ],
+  "primary": [
+    {
+      "name": "Ding–Song–Sun",
+      "url": "https://arxiv.org/html/2107.09243v3",
+      "scope": "Directly reopened Section 1 setup (1.1), Theorem 1.1/(1.3); derived arbitrary-field single-pin normalized half-jump in EG4. Earlier CR original-proof review retained, not recast as fresh complete-paper reading.",
+      "tool_ref": "turn298view0"
+    }
+  ],
+  "nonpremises": [
+    "Withdrawn alternative DSS proof",
+    "Gaussian spin prior",
+    "Posterior-law or finite-test sufficiency comparison",
+    "Unproved labelled root-defect/Hermite candidate",
+    "New peer commit/tree-only refresh"
+  ],
+  "peer_refresh": {
+    "from": "86ff8d0bd715e1985fde91b003d56257eb9bc960",
+    "head": "31eb71b570de40bba5075e7e5a4a7da15c9e0397",
+    "concurrent_commits": 10,
+    "peer_changed_leaf_paths": 104,
+    "own_changed_leaf_paths": 0,
+    "source_scope": "Complete commit/tree inventory only, not adoption of new peer mathematics"
+  },
+  "adoption_changes": {
+    "EG_v3": {
+      "type": "navigation_banner_only",
+      "text": "Adopted in Ising 3.3.3, batch 43, with the [complete review](review-complete-posterior-energy-comparison.md) and [coordinating audit](review-gaussian-channel-likelihood-chain.md). The [GLM companion](gaussian-likelihood-moment-budget.md) strengthens the original SQ error and supplies likelihood moments. The exact v1/v2/v3 and reviews are preserved in the [frozen archive](../input/gaussian-channel/frozen-manuscripts.json); the EG proof below is unchanged."
+    },
+    "EG_review": {
+      "type": "navigation_banner_only",
+      "text": "Adopted in Ising 3.3.3, batch 43. Root read this complete final review and the full author v3; the old-unit/audit [GLM review](review-gaussian-likelihood-moment-budget.md) additionally reconstructs all EG steps, including EG10a, without participation in that sharpening. [Exact reviewed sources](../input/gaussian-channel/frozen-manuscripts.json) retain the version history and role boundary. Original review below is unchanged."
+    },
+    "GLM_author": {
+      "type": "one_opening_status_sentence_only",
+      "old": "New candidate, awaiting full independent non-author review.",
+      "new": "The [full independent non-author review](review-gaussian-likelihood-moment-budget.md) passed; root read the complete saved review and its source manifest. The [frozen archive](../input/gaussian-channel/frozen-manuscripts.json) preserves the exact reviewed author and review."
+    },
+    "GLM_review": {
+      "type": "navigation_banner_only",
+      "text": "Adopted in Ising 3.3.3, batch 43. Root read all 218 LF of this review and its complete seven-object source list. [Frozen original texts](../input/gaussian-channel/frozen-manuscripts.json) and the [source audit](../input/gaussian-channel-source-audit.md) preserve the full reading and attribution boundaries. Original review below is unchanged."
+    }
+  },
+  "mathematical_body_changes": 0,
+  "new_document_identities": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/complete-posterior-energy-comparison.md",
+      "bytes": 21303,
+      "lf_lines": 321,
+      "sha256": "ee00c3530866211d24d21f0fe1d6e171da652ffd55a2de3757cb57a841fcedea",
+      "blob": "473ae7988c6debac984b1eced2f4721bf2a90513"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-complete-posterior-energy-comparison.md",
+      "bytes": 18680,
+      "lf_lines": 129,
+      "sha256": "9d4f6d889c416083aff1f3169a7420225fbfe02271c3ac75410772a9b200249f",
+      "blob": "5bf56a798746171adac1d3b9ded7f132b20a055a"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-likelihood-moment-budget.md",
+      "bytes": 14786,
+      "lf_lines": 248,
+      "sha256": "f61b9ceac750fe78fc0fae82010efebdfc5629c2ce5460e5cc8b55be4d601c38",
+      "blob": "711bf6e6c0d8a34be51cda78d0d000bd2599c0d1"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-gaussian-likelihood-moment-budget.md",
+      "bytes": 21300,
+      "lf_lines": 220,
+      "sha256": "34ad168df8e892b31e49f29208970452e6ba2450e72052094c03e1ee0a893d8b",
+      "blob": "43c1e50f5f9a9dd188de31b77cf57a83a9f91812"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-gaussian-channel-likelihood-chain.md",
+      "bytes": 13355,
+      "lf_lines": 162,
+      "sha256": "3219a365724fef281dd432e259b5169875ffb4ff1f4c1028047a1ee9fe53cc54",
+      "blob": "aed6f835cf87296a350608460f16217524a0b19e"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/gaussian-channel-source-audit.md",
+      "bytes": 8290,
+      "lf_lines": 57,
+      "sha256": "ca6c23e74cb7deb56e6c929375bb3b745d7dfd802175f7183486f57c0a46699f",
+      "blob": "8006f175b00731c0972f48a4ca55b72e53adab53"
+    }
+  ]
+}
