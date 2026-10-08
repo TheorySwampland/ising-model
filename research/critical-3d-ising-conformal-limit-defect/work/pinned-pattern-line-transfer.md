@@ -4,6 +4,8 @@ Research date: 2026-10-08. This note proves logarithmic Fisher and affinity boun
 
 The pinning estimate uses the established normalized signed energy product comparison on a finite graph with an auxiliary ghost spin. Positive-field covariance bounds are applied only to its ferromagnetic reference. The source does not estimate an inverse transfer boundary weight or replace a transported conditional susceptibility by its matching-law expectation.
 
+The later [sparse observation theorem](sparse-observation-line-transfer.md) proves equivalence and finite-order Rényi bounds on infinite quadratic observation rays under a homogeneous line change. The [conditional susceptibility contrast](pinned-susceptibility-contrast.md) proves \(C^2\) finite-pattern laws and controls transported conditional variances uniformly in source length, with \(M_k=O(k^{18/5})\). That polynomial observation-size cost leaves the logarithmic entropy targets for dense plane observations and complete slabs unresolved.
+
 ## Statement
 
 Let \(\mu_\theta\), \(0\le\theta\le1\), be the canonical straight-twist state with homogeneous softened row coupling \(-\beta+2\beta\theta\), where \(\beta=\beta_c\). Use a common fixed gauge and coordinates in which the changed row consists of bonds
