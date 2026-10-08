@@ -12,6 +12,21 @@ Updated: 2026-10-08. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0
 | Required OS properties of the final field | Open as a conjunction | The fixed-power final field is not constructed. Several inherited tangent-field packages retain their own hypotheses and review status. |
 | Smooth separated correlations and all allowed Möbius maps | Open | Covariance identification or scale invariance alone does not establish the higher conformal hierarchy. |
 
+## Fortieth batch: an exact same-source core kernel and an open cost average
+
+The [CK theorem](../work/same-source-stopping-core-cloud.md) extends the charge-stopping construction to the original repeated-mark same-source collision law. For every complete record alpha it gives a fresh-vacuum total-current representation on the edge-deleted graph with independent optional seeds, and proves for every nonnegative observer g
+\[
+ E[M_g(K)^2\mid\alpha]\le
+       \overline S_g(\alpha)^2+3\Lambda_g(\alpha)\overline S_g(\alpha).
+\]
+At criticality, fixed-R category-record convergence transfers this inequality atomwise, and Lambda_fR<=C_f chi_R uniformly in alpha. Therefore E_alpha Sbar_fR^2<=C_f chi_R^2 would be sufficient for the missing conditional second moment.
+
+That averaged upper bound is **not proved**. The conditional union mass is bounded above by the seed potential, not conversely; many seeds can hit the same residual component. This is a sufficient target, whereas WQ's actual full-mass/total-odd comparison and SB's negative-part budget remain equivalent criteria in their stated same-source law.
+
+The [new query-response intake](../work/intake-stopping-query-response.md) does not remove this obstruction. A finite cooling derivative has the form E(partial_u Sbar^2)-Cov(Sbar^2,S_N); the first term has the favorable sign at a fixed record, while the change in record weights leaves a covariance of unknown sign. The bounded fixed-window Fisher estimate would require another higher cost moment.
+
+The [complete review](../work/review-same-source-stopping-core-cloud.md) and [source index](../input/batch40-source-index.json) preserve precise law and source boundaries. A hypothetical conditional quantile would still carry delta_R on returning to the original unconditioned law. All original field-normalization, non-Gaussianity and conformal obligations in the table remain open.
+
 ## Thirty-ninth batch: total-odd and full-mass moment criteria
 
 For the original critical collision-conditioned law with fixed nonzero nonnegative smooth compactly supported f, the [WQ theorem](../work/self-source-odd-moment-reduction.md) proves

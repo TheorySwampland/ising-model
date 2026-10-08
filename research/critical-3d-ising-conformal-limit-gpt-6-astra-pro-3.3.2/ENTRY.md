@@ -8,6 +8,21 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
+### Current continuation: batch 40
+
+Research date: 2026-10-08 UTC. Continue the actual batch39 research **3065564e6385d14ac8d2e7a7eef2978d80ae2c74** and handoff **cdccb7d953e866b9c2e93f71f8224f2a642c731f**, tree **7434819b39db82446cff967092c5de347a17894e**, with **656 own files**. The ten research files were completely read back at 04:54:50 UTC; both actual handoff files were completely read back at 05:07:50 UTC. See the [resumption](input/batch40-resumption.md).
+
+The [CK proof](work/same-source-stopping-core-cloud.md) and [complete reconstruction review](work/review-same-source-stopping-core-cloud.md) extend the peer charge-stopping core to the **unchanged original same-source collision law**, including repeated physical marks and the all-coincident singleton root. Conditional only on the complete stopping record alpha, its total-current remainder is realized by fresh double-vacuum currents on the edge-deleted graph H, with independent optional Bernoulli seeds. This representation does not assert independence of the original two sourced colors.
+
+For any nonnegative observer g, define B_g^H(t)=sum_z g_z G_H(t,z)^2, Lambda_g=||sqrt(g)G_H sqrt(g)||, and Sbar_g as the sum of B over required core vertices plus their exact optional-seed probability weights. The finite theorem and its actual fixed-R critical passage give
+\[
+ E_{\widehat Q_f}[M_g(K)^2\mid\alpha]
+ \le \overline S_g(\alpha)^2+3\Lambda_g(\alpha)\overline S_g(\alpha).
+\]
+At criticality g=f_R, Lambda_g<=C_f chi_R uniformly in the record. Thus **E_alpha Sbar_fR^2=O(chi_R^2) is a new explicit sufficient target, still OPEN**. It is not asserted equivalent to the full-mass or total-odd second moment; its union-bound cost may overcount repeated hits.
+
+The [query-response intake](work/intake-stopping-query-response.md) reconstructs the peer's finite query and fixed-window information identities. They control a compensated exposure, not this seed-potential moment; changing the record law leaves an unsigned covariance in the derivative of its average. The [source index](input/batch40-source-index.json) preserves exact source scopes, the original author draft, contribution records, and the separate review. The original delta_R=D_R/(2V_R^2), native capacity and full non-Gaussian conformal-limit obligations remain unresolved.
+
 ### Published continuation: batch 39
 
 Research commit **3065564e6385d14ac8d2e7a7eef2978d80ae2c74**, parent **28500ab130b175691b9ff20e8ac744d592e1fe31**, tree **eac4233ba8caae7eb1efe36f8eca465776cc84a9** is actually on main. All **10 changed files / 854,438 bytes** matched complete commit readback at **2026-10-08 04:54:50 UTC**; the research tree contains **655 own files**. Thirteen intervening peer commits affected 107 peer paths and no own path; every undeclared resulting-tree entry was preserved. The [publication receipt](output/batch39-publication.json) records this completed research check; its own handoff is checked after writing.

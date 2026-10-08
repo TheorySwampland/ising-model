@@ -2,7 +2,41 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: symmetric odd-mass comparison at every fixed moment
+## Latest research batch: same-source stopping cores and vacuum-cloud moments
+
+Batch 40 supplies an exact conditional representation and a new sufficient second-moment target in the [CK manuscript](work/same-source-stopping-core-cloud.md). Its [complete review](work/review-same-source-stopping-core-cloud.md) reconstructs every finite and fixed-R step. The original four ordered source occurrences, including repetitions, and the two-current joining probability delta_f=D_f/(2V_f^2) stay fixed.
+
+The construction lifts the **total** multiplicity to a Z4 residue field. A coefficientwise labelled-copy proof extends the peer's distinct-mark construction to these same-source marks. The deterministic exploration stops only when the remaining charge vanishes at every vertex. In particular, four coincident occurrences require no query but retain their singleton physical root. The complete record includes queried zero residues; that information is essential to its exact cylinder law.
+
+For a completed record alpha, delete its queried edges, retaining all vertices. The exposed active core is a required seed set A. Each outside queried neighbor u is included independently with its exact probability pi_u. These seed decisions are independent of two fresh vacuum currents on the fixed remaining graph H. The original joined component K has the same conditional law as the union of their components meeting these seeds. This is a total-current representation conditional on alpha; it does not identify the restrictions of the original two sourced colors as individually independent vacuums.
+
+For a separate nonnegative observer g set
+\[
+ B_g^H(t)=\sum_z g_zG_H(t,z)^2,\quad
+ \Lambda_g(H)=\|\sqrt g\,G_H\sqrt g\|,\quad
+ \overline S_g=\sum_{a\in A}B_g^H(a)+
+                       \sum_{u\notin A}\pi_u B_g^H(u).
+\]
+The scalar estimate, proved for any deterministic finite free ferromagnetic graph, is
+\[
+ E[M_g(K)^2\mid\alpha]\le
+       \overline S_g^2+3\Lambda_g\overline S_g.
+\]
+Its proof splits same-component and different-component observer pairs. The first uses the retained original-vacuum three-point hitting bound. The second reveals an entire component and uses its exact remaining vacuum law and ordinary spin-correlation monotonicity. A Gram-matrix argument gives B_g^H(t)<=Lambda_g even when g_t=0. The optional Bernoulli variance supplies the last additional Lambda_g Sbar_g term.
+
+At fixed R, the original complete-category record converges in total variation. The residue kernel depends only on its zero/positive-even/odd categories, so it extends that same record limit without postulating an infinite exterior orientation field. Conditional bounded observer moments pass on each positive-probability stopping atom. For the compact critical source observer f_R, weighted Schur gives Lambda_fR<=C_f chi_R uniformly over deleted sets.
+
+Consequently the remaining **sufficient**, presently unproved target is
+\[
+ E_{\alpha,R}\overline S_{f_R}(\alpha)^2=O(\chi_R^2).
+\]
+It would yield a conditional second moment, then a positive lower quantile for WX's total-odd mass. The unconditioned event would still carry delta_R. The new potential can overcount overlapping residual components; the existing actual first-moment bound for their union cannot be reversed to control it.
+
+A [separate read-only intake](work/intake-stopping-query-response.md) examines the newly published stopping-query response and entropy formulas. Their bounded fixed-window information budget applies to compensated exposure. The derivative of the averaged seed cost retains a covariance with no established sign, so this input does not close the displayed target. The intake's final no-write sentence records its author freeze; its later exact preservation and publication are recorded separately.
+
+The [source index](input/batch40-source-index.json), [resumption](input/batch40-resumption.md), and [checks](checks/README.md) distinguish author contributions, the complete non-author review, retained source depth and actual publication. No native odd-component capacity, positive Binder amplitude, fixed-power full field limit or conformal hierarchy is proved.
+
+## Previous research batch: symmetric odd-mass comparison at every fixed moment
 
 Batch 39 proves a quantitative comparison in the **original critical self-source collision law**, detailed in the [WQ manuscript](work/self-source-odd-moment-reduction.md) and [separate reconstruction review](work/review-self-source-odd-moment-reduction.md). Fix a nonzero nonnegative f in C_c^infinity(R^3), retain f_R(x)=f(x/R), the four ordered physical marks including repeats, and the two original sourced currents. Their joining probability is still
 \[

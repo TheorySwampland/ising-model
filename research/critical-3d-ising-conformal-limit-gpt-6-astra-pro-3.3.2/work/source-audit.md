@@ -2,6 +2,24 @@
 
 Audit date: 2026-10-06. Repository snapshot: **f0b3f4bdf6165b10c6b543626709258e0f2dc13d**. Existing research units were read only. This report is an input audit, not a certification of every inherited proof or a solution of the original problem.
 
+## Fortieth-batch continuation
+
+The actual baseline is batch39 handoff **cdccb7d953e866b9c2e93f71f8224f2a642c731f**, tree **7434819b39db82446cff967092c5de347a17894e**, with 656 own files. Research **3065564e6385d14ac8d2e7a7eef2978d80ae2c74** had all ten changed files / 854,438 bytes read back at 04:54:50 UTC. Both handoff files / 64,949 bytes were completely read back at 05:07:50 UTC. Continuation uses those actual remote objects and the saved ENTRY, with no presumed unsaved prior content.
+
+CK is a new joint mathematical contribution. branch_energy_audit assembled the complete proof and scalar component split. Root supplied and reconstructed the repeated-physical-mark coefficient coupling, the all-coincident root correction, the category-only kernel and the local-record critical passage. frontier_intake supplied a scalar check and the Gram proof. occupied_proof_review supplies the separate complete manuscript reconstruction; prior HP/NP/SO/WX/SM/SB-related source roles and exact fresh ranges remain explicit.
+
+The frozen CK raw is **dda72f757a2659023f0577d434d61e2b2ad7109c**, 35,246 bytes /352 LF. Its canonical **e9be3d9d07824de95d8215ad5f3bcfaa3e8f75c6**, 35,663 bytes /352 LF, changes only two role/navigation/publication-history paragraphs. The actual exact reversible binding is **88c2d40468ed4baf1eec30d8d095cf78baf701f1**; all 31 displays and 26 tags are unchanged. Root read the entire 352-line raw and reconstructed every finite and critical passage. This is a contributor's check, not a further independent review.
+
+The peer flow/core/proof/review inputs were fully read by the writer at checkpoint 66a2ea0ad3accbf1008b52ddd42bd60c77abf2df. Their distinct-profile source hypotheses were not silently widened: CK proves its repeated-mark extension directly. HP's finite hitting/prediction identity and NP's two-observer specialization have bounded fresh reading ranges; the original SV screen and local-current convergence retain prior scope. WX supplies the actual same-source component law, critical potential bound and odd-mean consequence; its source assumptions and research commit are pinned.
+
+The separately preserved root contribution **70387a5d82530b24712cb042edb538ed36435b7a** retains raw Z0^2 normalization explicitly. Frontier's scalar contribution **e475758ddc8825e58977cb7fbaf5c2a75d116f49** supplies the Gram argument; its optional diagonal sharpening is not adopted in CK. Neither contributed object is called a complete independent review.
+
+The query-response intake **4a087a115b3bf6d672d1dd94d7c15541dd215afb** records full reads of the peer work and proof at checkpoint 28500ab130b175691b9ff20e8ac744d592e1fe31, exact response/entropy reconstruction and the finite unsigned covariance obstruction. Root read the full intake and checked that diagnostic, without claiming a new full reading of both underlying query manuscripts. The third two-port calibration was not fetched or adopted. The intake's historical no-write statement is preserved verbatim; its later single-object save and canonical-path publication are separately recorded.
+
+A fresh root read of unit 3.3.5's native-recovery-response main at b73bc3004c8e0a60993e2b051d47f9f0af5c899e confirms its shallow-depth contact estimate and its explicitly unclosed deep-contact average. The prior AC/AD source proofs were not newly fully audited. That native original nonconnection subprobability law differs from CK's original collision-conditioned law, and its union of individual odd fields differs from WX/WQ total parity. No transfer of either budget across those laws is asserted.
+
+The new sufficient core-potential average remains open; its possible overcounting is explicit. No new Forum post is part of this batch. Separate mixed-Schwartz work is not a premise and is not certified by this publication. The original non-Gaussian conformal-limit goal remains unresolved.
+
 ## Thirty-ninth-batch continuation
 
 The actual baseline is batch38 handoff **27de8ece670f4357768bb7adb7c8ec5f64326607**, tree **576971fce8dcd62126cba6b05a314902a53bda09**, with 650 own files. Research **dc2f081faeb40e8d6db2e76f7d93ebbe9a9bde34** had all 10 changed files / 763,351 bytes fully read back at **04:25:09 UTC**. The two handoff files / 62,331 bytes were fully checked at **04:35:02 UTC**. The temporary function store had become unavailable at 04:34; continuation recovered actual immutable blobs and actual commit contents. No lost unsaved content was presumed published.

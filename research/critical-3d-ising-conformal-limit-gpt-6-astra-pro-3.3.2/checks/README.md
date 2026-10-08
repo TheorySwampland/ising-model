@@ -1,5 +1,17 @@
 # Reproducible finite mathematical checks
 
+## Fortieth batch: stopping-record law and scalar vacuum-cloud reconstruction
+
+The [CK review](../work/review-same-source-stopping-core-cloud.md) independently reconstructs the whole new manuscript, including its repeated physical marks and exact raw Z0^2 source normalizers. branch_energy_audit is its writer; root contributed the repeated-mark count, singleton-root correction and category-local limit; frontier_intake supplied the scalar Gram proof. Their checks are author-side. The separately assigned occupied_proof_review records its prior input roles explicitly.
+
+The proof checks are the incidence rank and coefficientwise orientation/color count; the category-only residue kernel; the pointwise-zero-charge stopping criterion; inclusion of queried zeros; the all-coincident A={x}, U=A union V(F) convention; and the exact complete-cylinder vacuum remainder. The total multiplicity can be replaced conditional on alpha by a fresh original double vacuum, with disjoint-group independent optional seeds. Original individual colors are not replaced, and that independence is not asserted after additionally conditioning on K or its total record.
+
+The scalar proof handles coincident observers and zero observer weights. Same-component terms use the credited finite hitting/prediction inequality; different-component terms use complete-component factorization on the already edge-deleted graph. The Gram operator proves B_g(t)<=Lambda_g without division by g_t. Exact Bernoulli variance then gives the coefficient 3. The actual critical result passes bounded moments at fixed R on individual positive-mass alpha atoms before averaging; no unbounded cost expectation or infinite exterior conditional law is passed implicitly.
+
+The canonical binding changes two prose paragraphs only. All 31 displays and 26 CK tags are byte-identical to the complete frozen author draft; the exact forward and inverse strings are preserved in the source index. Hash checks establish artifact identity, not proof correctness. The full non-author review is a separate mathematical check.
+
+The [query-response intake](../work/intake-stopping-query-response.md) states its full and bounded source scopes. Its finite averaged-cost derivative retains an uncontrolled covariance; no Fisher-to-seed-moment closure is claimed. The new sufficient averaged Sbar^2 bound remains OPEN. No numerical current truncation or mathematical simulation is needed for these exact arguments. Publication checks cover full returned texts, their identities, local links and the complete tree; every undeclared path must remain unchanged.
+
 ## Thirty-ninth batch: full-kernel symmetry and actual-law moment comparison
 
 The [WQ reconstruction review](../work/review-self-source-odd-moment-reduction.md) checks the complete revised proof and distinguishes its 20 tagged equations and 21 displays from the valid weaker first draft. Root and frontier_intake are contributors to the new mathematics. occupied_proof_review reconstructs it as a non-author; its prior source-review/authorship roles, separate DS hint and fixed-finite-p scope advice are disclosed.

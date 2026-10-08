@@ -1,0 +1,228 @@
+{
+  "schema": "ising-3.3.2/batch40-artifact-report/v1",
+  "unit": "Ising 3.3.2",
+  "result": "PASS for recorded manuscript reconstruction and pre-publication artifact checks; publication is separately verified after writing",
+  "checked_at": "2026-10-08 05:20:23 UTC",
+  "own_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/",
+  "baseline": {
+    "commit": "cdccb7d953e866b9c2e93f71f8224f2a642c731f",
+    "tree": "7434819b39db82446cff967092c5de347a17894e",
+    "own_files": 656
+  },
+  "readonly_parent_snapshot": {
+    "commit": "eaa097c55dd58a7e816dc00b03f20746e1cd0bad",
+    "tree": "46ca1edafb7d44ef5b601bd2180fd35a11dd3053",
+    "entries": 3661,
+    "own_files": 656,
+    "full_own_leaf_map_unchanged": true,
+    "peer_commits": 2,
+    "peer_changed_paths": 34
+  },
+  "mathematical_review": {
+    "canonical_blob": "e9be3d9d07824de95d8215ad5f3bcfaa3e8f75c6",
+    "review_blob": "4529aba59292d3c041e87e1a4a995e8bec8118d3",
+    "complete_non_author": "occupied_proof_review; full raw and full canonical reconstruction; no necessary mathematical correction",
+    "root_full_raw": {
+      "actual_blob": "dda72f757a2659023f0577d434d61e2b2ad7109c",
+      "whole_text_read": "1-180 and 181-352",
+      "completed_at": "2026-10-08 05:10:10 UTC",
+      "role": "mathematical contributor and full reconstruction; not independent review",
+      "reconstructed": [
+        "labelled orientation versus source-color count and raw Z0^2 normalizers including every repetition",
+        "category-only conditional residue kernel and cancellation of count-dependent factors",
+        "pointwise charge stopping, singleton root, every queried edge touching final A, U=A union V(F)",
+        "conditional-on-alpha-only exact vacuum total-multiplicity replacement and independent optional seeds",
+        "same/different component scalar estimates; Gram bound with g_t=0; Bernoulli variance",
+        "fixed-R category-record TV, atomwise bounded-mass limit, weighted Schur bound",
+        "averaged sbar^2 sufficient budget OPEN; original delta retained"
+      ],
+      "result": "No mathematical correction identified; complete non-author review separately pending"
+    },
+    "root_full_review": {
+      "actual_blob": "4529aba59292d3c041e87e1a4a995e8bec8118d3",
+      "bytes": 32920,
+      "lines": 158,
+      "read_ranges": [
+        [
+          1,
+          80
+        ],
+        [
+          81,
+          158
+        ]
+      ],
+      "completed_at": "2026-10-08 05:18:43 UTC",
+      "scope": "Complete actual final review read, reconstructed and checked against the author raw, canonical binding and declared source/role boundaries. Root is a CK mathematical contributor, so this is not a further independent review.",
+      "raw_prefix": {
+        "bytes": 29324,
+        "lines": 139,
+        "sha256": "a2e77a1afb972036e9ea0f6ff8e53117ed6e2b1c1be975d409c2fc7b3b731270",
+        "computed_git_blob": "6279f8108e7d88ab299b7dab0555196c725a399f",
+        "separately_saved": false
+      },
+      "result": "PASS within recorded scope; no required mathematics correction"
+    },
+    "open": "CK25 sufficient seed-potential moment; CK26 hypothetical; original target remains OPEN",
+    "not_proved": [
+      "second-moment budget itself",
+      "positive original joining/Binder amplitude",
+      "native capacity",
+      "full field scaling/conformal obligations"
+    ]
+  },
+  "exact_binding": {
+    "raw_blob": "dda72f757a2659023f0577d434d61e2b2ad7109c",
+    "binding_blob": "88c2d40468ed4baf1eec30d8d095cf78baf701f1",
+    "replacements": 2,
+    "full_forward_match": true,
+    "full_inverse_match": true,
+    "unchanged_displays": 31,
+    "unchanged_tags": 26,
+    "scope": "Two prose paragraphs only; this is not an independent proof test."
+  },
+  "contributor_and_intake_preservation": {
+    "embedded_full_text_records_verified": 6,
+    "query_intake_blob": "4a087a115b3bf6d672d1dd94d7c15541dd215afb",
+    "query_intake_raw_unchanged": true,
+    "raw_review_prefix_verified": {
+      "bytes": 29324,
+      "lines": 139,
+      "sha256": "a2e77a1afb972036e9ea0f6ff8e53117ed6e2b1c1be975d409c2fc7b3b731270",
+      "separately_stored_blob": false
+    }
+  },
+  "files_excluding_this_report": [
+    {
+      "path": "ENTRY.md",
+      "kind": "modified",
+      "bytes": 60788,
+      "lines": 349,
+      "sha256": "ae6d2b856873c66045fd01ce446b1d4aad9c35298471390bdba30057e2b21a28",
+      "git_blob_sha": "eaf72dff01f087c979bfdd4dfc0687717c7830ab"
+    },
+    {
+      "path": "README.md",
+      "kind": "modified",
+      "bytes": 151655,
+      "lines": 1449,
+      "sha256": "4ba100be1056f116add0cb8c5d402129cd8df12311a5bcd11e91f7c39f443116",
+      "git_blob_sha": "3d95f130f604137c46345af0dec43bf21b1445d8"
+    },
+    {
+      "path": "checks/README.md",
+      "kind": "modified",
+      "bytes": 58059,
+      "lines": 370,
+      "sha256": "91861f06a232585ccaaa7f06e3c232daff719766f5323e7a250edfa472acea56",
+      "git_blob_sha": "2d1a0cd387bcda0a0aa077943c0e89468a698c6e"
+    },
+    {
+      "path": "output/status.md",
+      "kind": "modified",
+      "bytes": 243209,
+      "lines": 2876,
+      "sha256": "31e95320a4ad35f25585ba41b9011509ffedfd54b81138c1de199c223d9e114d",
+      "git_blob_sha": "32aaa35560e6ab8b678cb721873079adf0d7c658"
+    },
+    {
+      "path": "work/source-audit.md",
+      "kind": "modified",
+      "bytes": 158387,
+      "lines": 868,
+      "sha256": "65411c3ead9c9eb72e649e3ec06f5baab6ca8192a980473c4176cc99a91f3fb9",
+      "git_blob_sha": "4a5f6ce6574c67852e7fa6841ffe466d897a2fb4"
+    },
+    {
+      "path": "work/same-source-stopping-core-cloud.md",
+      "kind": "new",
+      "bytes": 35663,
+      "lines": 352,
+      "sha256": "538d3954b3cbd1b86ce9d07b15f8549acf1174bd10e3c66ae0fd10e8f0f71cd7",
+      "git_blob_sha": "e9be3d9d07824de95d8215ad5f3bcfaa3e8f75c6"
+    },
+    {
+      "path": "work/review-same-source-stopping-core-cloud.md",
+      "kind": "new",
+      "bytes": 32920,
+      "lines": 158,
+      "sha256": "680093e198b81f743112eed36ba7309bcd37fb802c05082bbadb2e7b1e5420fb",
+      "git_blob_sha": "4529aba59292d3c041e87e1a4a995e8bec8118d3"
+    },
+    {
+      "path": "work/intake-stopping-query-response.md",
+      "kind": "new",
+      "bytes": 14582,
+      "lines": 165,
+      "sha256": "18bb1c5a399a1dc0e6d3fc6bb29c10d6f9cf89883fdd7f08fed57303bf5f8feb",
+      "git_blob_sha": "4a087a115b3bf6d672d1dd94d7c15541dd215afb"
+    },
+    {
+      "path": "input/batch40-resumption.md",
+      "kind": "new",
+      "bytes": 2661,
+      "lines": 13,
+      "sha256": "d78e97adb881290c301053f2058988c22d45f1544c7fcdade9bd06b76d52c8f0",
+      "git_blob_sha": "98f247c8ce244020019bc54a29fa1fdf45f8cfe2"
+    },
+    {
+      "path": "input/batch40-source-index.json",
+      "kind": "new",
+      "bytes": 133931,
+      "lines": 695,
+      "sha256": "3c3212f4e6cf22c4b11c00596cd6dd55ccc6565d46ed47e4464b31fa441de30f",
+      "git_blob_sha": "00d6d820f5c30cd277574412da8d9a6d8e02573b"
+    }
+  ],
+  "local_markdown_links": {
+    "files": [
+      {
+        "path": "ENTRY.md",
+        "local_targets_checked": 141
+      },
+      {
+        "path": "README.md",
+        "local_targets_checked": 383
+      },
+      {
+        "path": "checks/README.md",
+        "local_targets_checked": 133
+      },
+      {
+        "path": "output/status.md",
+        "local_targets_checked": 334
+      },
+      {
+        "path": "work/source-audit.md",
+        "local_targets_checked": 265
+      },
+      {
+        "path": "work/same-source-stopping-core-cloud.md",
+        "local_targets_checked": 3
+      },
+      {
+        "path": "work/review-same-source-stopping-core-cloud.md",
+        "local_targets_checked": 0
+      },
+      {
+        "path": "work/intake-stopping-query-response.md",
+        "local_targets_checked": 0
+      },
+      {
+        "path": "input/batch40-resumption.md",
+        "local_targets_checked": 0
+      }
+    ],
+    "bad": [],
+    "all_resolved": true,
+    "scope": "Inline Markdown local path targets outside code and TeX math; anchors not separately validated."
+  },
+  "expected_changed_file_count": 11,
+  "new_files": 6,
+  "modified_files": 5,
+  "deletions": 0,
+  "expected_research_own_files": 662,
+  "expected_handoff_own_files": 663,
+  "execution_scope": "No numerical current simulation/truncation or optional test rerun; exact analytic reconstruction, text identity and full publication-tree checks only.",
+  "publication_gate": "Refresh main, compare entire 656-own-file map, write only declared own paths, verify entire recursive resulting tree without truncation, create with exact parent, expected-parent nonforce ref update, then full committed text readback for all11files. Receipt and ENTRY handoff are separate and not precertified here."
+}
