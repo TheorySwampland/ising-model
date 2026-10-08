@@ -2,7 +2,36 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: the collision second-moment remainder
+## Latest research batch: partition signs and the actual vacuum average
+
+Research batch 33 resolves a finite proof-method question left by the collision second-moment reduction. The [PO manuscript](work/weighted-partition-sign-obstruction.md) and [complete independent review](work/review-weighted-partition-sign-obstruction.md) construct an actual positive-probability double-vacuum partition for which the **fully weighted** integrand is negative, even after every diagonal and ordered cross term is included. The [PA manuscript](work/weighted-partition-average-calibration.md) and its [separate complete independent review](work/review-weighted-partition-average-calibration.md) calculate the original expectation on the identical graph and source and obtain a strictly positive value.
+
+For a complete vacuum partition \(\Pi\), let \(m_S=\sum_{x\in S}f_x\), \(L_S=V_H-V_{H\setminus S}\) and \(J_{ST}=L_S+L_T-L_{S\cup T}\). The unchanged exact interface is
+\[
+\mathfrak B_f=E_H^{00}I_f(\Pi),\qquad
+I_f(\Pi)=\sum_Sm_S^2L_S^2+
+ \sum_{S\ne T}^{\rm ordered}m_Sm_TJ_{ST}L_{S\cup T}.
+\]
+PO proves \(I_f(\Pi_0)<0\) for an explicit ten-vertex finite graph and positive-probability integer-current record. PA sums every partition under the original law and proves \(\mathfrak B_f>0\) for that same example. Its 832 distinct partitions include 17 negative ones. The graph contains triangles and unequal couplings, so neither statement is a critical-cubic example or a general sign claim.
+
+The PA connected-activity formula uses \(\mathcal Z(A)=Z_0(A)^2\) and the intrinsic connected activity \(c(S)\). For nonempty \(S\subseteq A\) and each fixed root \(z\in A\),
+\[
+p_A(S)=c(S)\frac{\mathcal Z(A\setminus S)}{\mathcal Z(A)},\qquad
+\sum_{\substack{S\subseteq A\\z\in S}}p_A(S)=1,\qquad
+\sum_{\varnothing\ne S\subseteq A}m_Sp_A(S)=W_A .
+\]
+The unanchored list \(p_A(S)\) is not normalized as a probability on all subsets. Retaining that distinction gives the correct weighted loss. Independent full parity/support averaging agrees with the recursion exactly. A separate direct spin sum checks every one of the 1,024 induced domains. See the two [PO](checks/partition-sign-exact-check.js) and [PA](checks/partition-average-exact-check.js) drivers and their [PO](checks/partition-sign-exact-output.json) and [PA](checks/partition-average-exact-output.json) complete rational outputs.
+
+For a finite free zero-field ferromagnetic graph with finite nonnegative pair couplings and nonzero nonnegative \(f\), put \(X_f=\sum_xf_x\sigma_x\), \(D_f=-\kappa_4(X_f)>0\) and \(F_{*,f}=\max_z\langle X_f\sigma_z\rangle\). The law \(\widehat Q_f\) uses the original four ordered physical source marks and two original sourced currents, conditioned on all marks lying in one complete positive-union component; \(M_f\) is that component's source mass. The previously proved [SB bound](work/collision-mass-vacuum-square-remainder.md)
+\[
+\frac{6\mathfrak B_f^-}{D_f}\le E_{\widehat Q_f}M_f^2
+ \le20F_{*,f}^2+\frac{6\mathfrak B_f^-}{D_f}
+\]
+still leaves the uniform critical negative-part budget open. The finite calculation identifies compensation that a successful averaged proof may use; it does not supply its scale-uniform estimate. The original non-Gaussian conformal-limit conjunction remains open.
+
+The [source index](input/batch33-source-index.json), [resumption](input/batch33-resumption.md) and [artifact report](checks/batch33-artifact-report.json) separate complete proofs, exact code checks, source-reading scopes and subsequent publication. This candidate adds eleven files and modifies five overviews from 598 saved own files; all other old files remain unchanged.
+
+## Thirty-second research batch: the collision second-moment remainder (retained)
 
 Research batch 32 combines two complete proofs under the original self-source collision law. Fix a nonzero nonnegative source f on a finite free zero-field graph with finite nonnegative pair couplings. Choose four ordered physical marks with density \(f_af_bf_cf_dG_{ab}G_{cd}/V_f^2\), draw two original sourced currents and condition on all four marks lying in one complete positive-union component. Repeated marks remain included. The component source mass is \(M_f\); its source profile is unchanged throughout.
 

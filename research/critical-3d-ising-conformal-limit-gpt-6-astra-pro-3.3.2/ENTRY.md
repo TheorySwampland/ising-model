@@ -8,7 +8,24 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
-### Current continuation: batch 32
+### Current continuation: batch 33
+
+Research date: 2026-10-08 UTC. Continue the verified batch32 research **511bb633b9fea4a6377ec56cbca23174b99c7188** and handoff **0ea0e3a5fd5c6450da3d39ea6fa9759bd8804334**. At refreshed main **cfa79229adbe4694dd6ad585a8032e8625435b33**, all **598** own files and their full tree-entry metadata match that handoff; seven intervening peer commits are preserved. The [resumption](input/batch33-resumption.md) and [source index](input/batch33-source-index.json) bind the actual saved baseline.
+
+The [PO proof](work/weighted-partition-sign-obstruction.md), with its [complete non-author review](work/review-weighted-partition-sign-obstruction.md), gives a strictly negative **entire** source-weighted common-partition integrand on an explicit positive-probability record. Its ten-vertex graph has finite positive inhomogeneous couplings and triangles; it is not the homogeneous critical cubic model. The [PA companion](work/weighted-partition-average-calibration.md), with a [separate complete non-author review](work/review-weighted-partition-average-calibration.md), computes the actual double-vacuum average on precisely that graph and source and proves that this average is strictly positive. The two statements are compatible.
+
+PA derives the exact connected-activity recursion and retains the original root-component probabilities and source-mass density. Two full current-averaging routes agree: connected activities and the original two parity graphs with exact even support. They sum 4,352 parity/support cases into 832 distinct vertex partitions, 17 with negative full integrand. All 1,024 induced-domain variances and partition squares are independently checked by 59,049 spin configurations. This is a finite exact calibration, not a general averaged-sign theorem.
+
+The open critical gate from SB is unchanged:
+\[
+\sup_{R\ {\rm large}}\limsup_{H\uparrow\mathbb Z^3}
+ \frac{(\mathfrak B_{f_R,H})^-}{D_{f_R,H}\chi_R^2}<\infty .
+\]
+Keep the fixed nonnegative smooth compact positive-core profile and fix its scale before free outer exhaustion. This budget is equivalent to the actual collision-conditioned source-mass second moment of order \(\chi_R^2\). PO rules out proving it by universal recordwise nonnegativity, while PA exhibits the required compensation on one finite example. Neither establishes that critical budget.
+
+Continue on the actual averaged loss or native energy/capacity. The unconditioned return still retains \(D_R/(2V_R^2)\). Positive original Binder amplitude, fixed pure power, full-real-mesh field/moment convergence and the complete conformal/OS target remain open. Future manuscripts and any Forum action are not pre-certified by this candidate.
+
+### Published continuation: batch 32
 
 Publication verified: research **511bb633b9fea4a6377ec56cbca23174b99c7188**, tree **1d1c4dc0afff785ee847aa6ac4edab83a68d26ae**, parent **5dad00dfc00331f8a7f1d244f885dbec265f32d2**. All **14 changed files / 881,992 UTF-8 bytes** were completely read back at **2026-10-08 01:58:16 UTC** and matched their recorded lengths, SHA-256 and Git blobs. The complete tree comparison preserved every undeclared entry, including ten intervening peer commits / 89 peer paths since the assembly baseline; no other unit changed through this publication. The research tree contains **597** own files. See the [actual batch32 publication receipt](output/batch32-publication.json). This later handoff adds only that receipt and this paragraph; its own commit is not pre-certified here.
 

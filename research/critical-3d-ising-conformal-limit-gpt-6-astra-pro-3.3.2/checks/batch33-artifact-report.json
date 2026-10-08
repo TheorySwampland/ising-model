@@ -1,0 +1,436 @@
+{
+  "schema": "ising-3.3.2-batch33-artifact-report-v1",
+  "status": "Pre-publication artifact checks; no future commit/ref/readback certified.",
+  "unit": "Ising 3.3.2",
+  "baseline": "cfa79229adbe4694dd6ad585a8032e8625435b33",
+  "source_index": {
+    "bytes": 154334,
+    "lines": 552,
+    "sha256": "63c574e40dcf1f8327b4e51c14eabb8143b1bff42ddb4a8ff40ea4e767fff4ba",
+    "git_blob_sha": "dccb817145648bbbb7487c11e185f5474df608b4"
+  },
+  "files_excluding_this_report": [
+    {
+      "path": "ENTRY.md",
+      "kind": "modified",
+      "bytes": 40789,
+      "lines": 211,
+      "sha256": "a682ddaeb68683ab13f5ae19fc37654d59578a7224bed57d4d31d6630d6a0ad4",
+      "git_blob_sha": "a4454e43372a68523c7369017bb08389a987feff"
+    },
+    {
+      "path": "README.md",
+      "kind": "modified",
+      "bytes": 124708,
+      "lines": 1148,
+      "sha256": "6f7980b78e8479a3c55578f4be156d67ccb360fcac468dd3df9c2839bd8f89e5",
+      "git_blob_sha": "ddd969719602fae501f1300e687989c6e48d2ec6"
+    },
+    {
+      "path": "checks/README.md",
+      "kind": "modified",
+      "bytes": 42791,
+      "lines": 285,
+      "sha256": "cbd2b5c4dd5b0c776b6ccc6e7875af592c93a56d2217bc3113ce50e664a4687a",
+      "git_blob_sha": "2ce022e79a7fb554b57f29bd54f219e1f559580a"
+    },
+    {
+      "path": "output/status.md",
+      "kind": "modified",
+      "bytes": 231773,
+      "lines": 2757,
+      "sha256": "e3a536fe2587ba9719be066649282c9e42c37898850efc754611db0e933a230b",
+      "git_blob_sha": "9bf519969532ae7f49bdd3a64b0b0835e8f5b1ea"
+    },
+    {
+      "path": "work/source-audit.md",
+      "kind": "modified",
+      "bytes": 134828,
+      "lines": 760,
+      "sha256": "d9453da8f6bafbc8056dc0a9bbb1dacf2ba832eedeee98ce9a02eb65e6642882",
+      "git_blob_sha": "5f6d58bcc1c799e6b08be839a88ea892ebd75805"
+    },
+    {
+      "path": "work/weighted-partition-sign-obstruction.md",
+      "kind": "new",
+      "bytes": 11900,
+      "lines": 150,
+      "sha256": "662305eac106b16e6b8c8a1b69b18cea4a388963deca16e620893d877f99db21",
+      "git_blob_sha": "eff303c02740e20581d41f709509928d14899302"
+    },
+    {
+      "path": "work/review-weighted-partition-sign-obstruction.md",
+      "kind": "new",
+      "bytes": 19658,
+      "lines": 164,
+      "sha256": "8ae1085853c57cd0059df6e424fc13fa290c1530238a1eb3c4485e4e8d7d5bb9",
+      "git_blob_sha": "a2d8331791da53a04ba57990177271e8dbb11654"
+    },
+    {
+      "path": "checks/partition-sign-exact-check.js",
+      "kind": "new",
+      "bytes": 3909,
+      "lines": 86,
+      "sha256": "7336fc17942e37d382a396e294cb711f5a40782b7081ed7ae4bb97fb8a87823e",
+      "git_blob_sha": "e6b19b9c72faca8ea9f74aef62736515d37a6909"
+    },
+    {
+      "path": "checks/partition-sign-exact-output.json",
+      "kind": "new",
+      "bytes": 1860,
+      "lines": 142,
+      "sha256": "400fc4ec045778468caa42fb5a23d29e178e30e10ec33fa7fd13af399fe34a48",
+      "git_blob_sha": "8430e39b58df8b8eff467235635c5f42ec416e43"
+    },
+    {
+      "path": "work/weighted-partition-average-calibration.md",
+      "kind": "new",
+      "bytes": 16163,
+      "lines": 191,
+      "sha256": "d91e98fd7578c95af3068c7e4016b44319577650de0115cf77150fbf8eb8a31d",
+      "git_blob_sha": "eba7d8d8f368d18fbce0252b6ca6ff8a5e038ef1"
+    },
+    {
+      "path": "work/review-weighted-partition-average-calibration.md",
+      "kind": "new",
+      "bytes": 23218,
+      "lines": 181,
+      "sha256": "5286b08791b1b6d999deccf5b3993b92529447e7661e02716d9c8d1dc189fd76",
+      "git_blob_sha": "e80f165f0f82ce14213caf410db42266f176f631"
+    },
+    {
+      "path": "checks/partition-average-exact-check.js",
+      "kind": "new",
+      "bytes": 8101,
+      "lines": 136,
+      "sha256": "066e8c0361a79d5ef3a41d2e397d818b22e6b237a471934732e0962d3b4e412a",
+      "git_blob_sha": "9556f5cfd96ec4a0d67b2d590a9853fef5380728"
+    },
+    {
+      "path": "checks/partition-average-exact-output.json",
+      "kind": "new",
+      "bytes": 3271,
+      "lines": 127,
+      "sha256": "b8c5e7405e09e24d7a9aaaeb3fab0a64aa13b432f5fccf728aff890869994bb5",
+      "git_blob_sha": "72fa142d24bcd55628f153d4f8e369df4e44ce5b"
+    },
+    {
+      "path": "input/batch33-resumption.md",
+      "kind": "new",
+      "bytes": 6097,
+      "lines": 41,
+      "sha256": "d44159530100abbd2877505f528efb9c68f32c30c07f99f1e4bb66083f433d9c",
+      "git_blob_sha": "f64d208346c5a7d68953edeb7dea68d61017ae5e"
+    },
+    {
+      "path": "input/batch33-source-index.json",
+      "kind": "new",
+      "bytes": 154334,
+      "lines": 552,
+      "sha256": "63c574e40dcf1f8327b4e51c14eabb8143b1bff42ddb4a8ff40ea4e767fff4ba",
+      "git_blob_sha": "dccb817145648bbbb7487c11e185f5474df608b4"
+    }
+  ],
+  "planned_counts": {
+    "old": 598,
+    "modified": 5,
+    "new": 11,
+    "changed": 16,
+    "old_unchanged": 593,
+    "after_research": 609
+  },
+  "canonical_checks": {
+    "PO": {
+      "binding": {
+        "bytes": 5661,
+        "lines": 43,
+        "sha256": "837de5bd94a887971fd94e75157b5b6b5aeb95acc1ce5644b55830e3295124fd",
+        "git_blob_sha": "355bc6f2f2f05c1b51ccca766c837e04cf299f62"
+      },
+      "exact_inverse": true,
+      "displays_unchanged": 12,
+      "numbered_tags_unchanged": 12
+    },
+    "PA": {
+      "binding": {
+        "bytes": 3345,
+        "lines": 30,
+        "sha256": "f8b80a42fcd06c6c406ea66ba1cf5ad376ef3ae2a74b6aea5f7644488741e837",
+        "git_blob_sha": "60747015c5572aace2a5e80f847bad704db17386"
+      },
+      "exact_inverse": true,
+      "displays_unchanged": 20,
+      "numbered_tags_unchanged": 15
+    },
+    "overviews": {
+      "five_exact_reconstructions_verified": true,
+      "old_headings_changed": 2,
+      "retained_old_content": "All earlier overview bytes recover exactly by inverse additions and heading changes."
+    }
+  },
+  "complete_non_author_reviews": [
+    {
+      "path": "work/review-weighted-partition-sign-obstruction.md",
+      "bytes": 19658,
+      "lines": 164,
+      "sha256": "8ae1085853c57cd0059df6e424fc13fa290c1530238a1eb3c4485e4e8d7d5bb9",
+      "git_blob_sha": "a2d8331791da53a04ba57990177271e8dbb11654"
+    },
+    {
+      "path": "work/review-weighted-partition-average-calibration.md",
+      "bytes": 23218,
+      "lines": 181,
+      "sha256": "5286b08791b1b6d999deccf5b3993b92529447e7661e02716d9c8d1dc189fd76",
+      "git_blob_sha": "e80f165f0f82ce14213caf410db42266f176f631"
+    }
+  ],
+  "report_scope_review": {
+    "bytes": 5595,
+    "lines": 39,
+    "sha256": "35744d323df570b9ac3122af437177700fc5531de8fafd857250ee7b50f36468",
+    "git_blob_sha": "ac82d84f6930ac28fff6d5c5b6aad36249131921",
+    "scope": "PO author consistency check only; not independent PO mathematics, code replay or full-tree readback."
+  },
+  "exact_replays": {
+    "PO": {
+      "matched": true,
+      "domains": 8,
+      "spinConfigurations": 1445,
+      "output": {
+        "bytes": 1860,
+        "lines": 142,
+        "sha256": "400fc4ec045778468caa42fb5a23d29e178e30e10ec33fa7fd13af399fe34a48",
+        "git_blob_sha": "8430e39b58df8b8eff467235635c5f42ec416e43"
+      },
+      "checked_at_utc": "2026-10-08 02:01:26 UTC"
+    },
+    "PA": {
+      "completed_at_utc": "2026-10-08 02:14:59 UTC",
+      "complete_same_code_replay": true,
+      "output": {
+        "bytes": 3271,
+        "lines": 127,
+        "sha256": "b8c5e7405e09e24d7a9aaaeb3fab0a64aa13b432f5fccf728aff890869994bb5",
+        "git_blob_sha": "72fa142d24bcd55628f153d4f8e369df4e44ce5b"
+      },
+      "domains": 1024,
+      "spinCases": 59049,
+      "rootChecks": 5120,
+      "weightedChecks": 1023,
+      "paritySupportCases": 4352,
+      "partitions": 832,
+      "negativePartitions": 17,
+      "normalization": "1"
+    },
+    "method": "Root executed each complete frozen author driver in V8; only terminal printing was replaced by return. Entire exact output matched. Independent proofs and the separate review are documented elsewhere."
+  },
+  "relative_links": {
+    "checked": 39,
+    "missing": 0,
+    "scope": "All new Markdown manuscripts/reviews/resumption and five new overview sections, including reference definitions. Existing historical text not relinted.",
+    "entries": [
+      {
+        "from": "ENTRY.md",
+        "target": "input/batch33-resumption.md",
+        "resolved": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch33-resumption.md"
+      },
+      {
+        "from": "ENTRY.md",
+        "target": "input/batch33-source-index.json",
+        "resolved": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch33-source-index.json"
+      },
+      {
+        "from": "ENTRY.md",
+        "target": "work/weighted-partition-sign-obstruction.md",
+        "resolved": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/weighted-partition-sign-obstruction.md"
+      },
+      {
+        "from": "ENTRY.md",
+        "target": "work/review-weighted-partition-sign-obstruction.md",
+        "resolved": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-weighted-partition-sign-obstruction.md"
+      },
+      {
+        "from": "ENTRY.md",
+        "target": "work/weighted-partition-average-calibration.md",
+        "resolved": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/weighted-partition-average-calibration.md"
+      },
+      {
+        "from": "ENTRY.md",
+        "target": "work/review-weighted-partition-average-calibration.md",
+        "resolved": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-weighted-partition-average-calibration.md"
+      },
+      {
+        "from": "README.md",
+        "target": "work/weighted-partition-sign-obstruction.md",
+        "resolved": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/weighted-partition-sign-obstruction.md"
+      },
+      {
+        "from": "README.md",
+        "target": "work/review-weighted-partition-sign-obstruction.md",
+        "resolved": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-weighted-partition-sign-obstruction.md"
+      },
+      {
+        "from": "README.md",
+        "target": "work/weighted-partition-average-calibration.md",
+        "resolved": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/weighted-partition-average-calibration.md"
+      },
+      {
+        "from": "README.md",
+        "target": "work/review-weighted-partition-average-calibration.md",
+        "resolved": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-weighted-partition-average-calibration.md"
+      },
+      {
+        "from": "README.md",
+        "target": "checks/partition-sign-exact-check.js",
+        "resolved": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/checks/partition-sign-exact-check.js"
+      },
+      {
+        "from": "README.md",
+        "target": "checks/partition-average-exact-check.js",
+        "resolved": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/checks/partition-average-exact-check.js"
+      },
+      {
+        "from": "README.md",
+        "target": "checks/partition-sign-exact-output.json",
+        "resolved": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/checks/partition-sign-exact-output.json"
+      },
+      {
+        "from": "README.md",
+        "target": "checks/partition-average-exact-output.json",
+        "resolved": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/checks/partition-average-exact-output.json"
+      },
+      {
+        "from": "README.md",
+        "target": "work/collision-mass-vacuum-square-remainder.md",
+        "resolved": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/collision-mass-vacuum-square-remainder.md"
+      },
+      {
+        "from": "README.md",
+        "target": "input/batch33-source-index.json",
+        "resolved": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch33-source-index.json"
+      },
+      {
+        "from": "README.md",
+        "target": "input/batch33-resumption.md",
+        "resolved": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch33-resumption.md"
+      },
+      {
+        "from": "README.md",
+        "target": "checks/batch33-artifact-report.json",
+        "resolved": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/checks/batch33-artifact-report.json"
+      },
+      {
+        "from": "checks/README.md",
+        "target": "../work/review-weighted-partition-sign-obstruction.md",
+        "resolved": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-weighted-partition-sign-obstruction.md"
+      },
+      {
+        "from": "checks/README.md",
+        "target": "../work/review-weighted-partition-average-calibration.md",
+        "resolved": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-weighted-partition-average-calibration.md"
+      },
+      {
+        "from": "checks/README.md",
+        "target": "../input/batch33-source-index.json",
+        "resolved": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch33-source-index.json"
+      },
+      {
+        "from": "checks/README.md",
+        "target": "batch33-artifact-report.json",
+        "resolved": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/checks/batch33-artifact-report.json"
+      },
+      {
+        "from": "output/status.md",
+        "target": "../work/weighted-partition-sign-obstruction.md",
+        "resolved": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/weighted-partition-sign-obstruction.md"
+      },
+      {
+        "from": "output/status.md",
+        "target": "../work/weighted-partition-average-calibration.md",
+        "resolved": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/weighted-partition-average-calibration.md"
+      },
+      {
+        "from": "output/status.md",
+        "target": "../input/batch33-resumption.md",
+        "resolved": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch33-resumption.md"
+      },
+      {
+        "from": "output/status.md",
+        "target": "../input/batch33-source-index.json",
+        "resolved": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch33-source-index.json"
+      },
+      {
+        "from": "work/source-audit.md",
+        "target": "../input/batch33-resumption.md",
+        "resolved": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch33-resumption.md"
+      },
+      {
+        "from": "work/source-audit.md",
+        "target": "weighted-partition-sign-obstruction.md",
+        "resolved": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/weighted-partition-sign-obstruction.md"
+      },
+      {
+        "from": "work/source-audit.md",
+        "target": "weighted-partition-average-calibration.md",
+        "resolved": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/weighted-partition-average-calibration.md"
+      },
+      {
+        "from": "work/source-audit.md",
+        "target": "../input/batch33-source-index.json",
+        "resolved": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch33-source-index.json"
+      },
+      {
+        "from": "work/weighted-partition-sign-obstruction.md",
+        "target": "review-weighted-partition-sign-obstruction.md",
+        "resolved": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-weighted-partition-sign-obstruction.md"
+      },
+      {
+        "from": "work/weighted-partition-sign-obstruction.md",
+        "target": "../input/batch33-source-index.json",
+        "resolved": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch33-source-index.json"
+      },
+      {
+        "from": "work/weighted-partition-sign-obstruction.md",
+        "target": "../checks/partition-sign-exact-check.js",
+        "resolved": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/checks/partition-sign-exact-check.js"
+      },
+      {
+        "from": "work/weighted-partition-sign-obstruction.md",
+        "target": "../checks/partition-sign-exact-output.json",
+        "resolved": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/checks/partition-sign-exact-output.json"
+      },
+      {
+        "from": "work/weighted-partition-average-calibration.md",
+        "target": "review-weighted-partition-average-calibration.md",
+        "resolved": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-weighted-partition-average-calibration.md"
+      },
+      {
+        "from": "work/weighted-partition-average-calibration.md",
+        "target": "../input/batch33-source-index.json",
+        "resolved": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch33-source-index.json"
+      },
+      {
+        "from": "work/weighted-partition-average-calibration.md",
+        "target": "../checks/partition-average-exact-check.js",
+        "resolved": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/checks/partition-average-exact-check.js"
+      },
+      {
+        "from": "work/weighted-partition-average-calibration.md",
+        "target": "../checks/partition-average-exact-output.json",
+        "resolved": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/checks/partition-average-exact-output.json"
+      },
+      {
+        "from": "work/weighted-partition-average-calibration.md",
+        "target": "weighted-partition-sign-obstruction.md",
+        "resolved": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/weighted-partition-sign-obstruction.md"
+      }
+    ]
+  },
+  "deferred_publication": {
+    "refresh": "Fetch latest main, commit, complete nontruncated tree; verify all own metadata still equals baseline and preserve peer changes.",
+    "tree": "Only these 16 own file paths; every undeclared nonancestor entry identical, no deletions.",
+    "ref": "Non-force expected-parent update, after tree and commit verification.",
+    "readback": "Fetch all 16 full changed files at actual research commit and verify bytes/LF/SHA256/Git blob before saving output/batch33-publication.json in separate handoff."
+  },
+  "limitations": "Hashes, link checks and exact finite calculations do not establish any general critical estimate. General B sign, conditional critical second-moment budget and the full original conformal-limit target remain open."
+}

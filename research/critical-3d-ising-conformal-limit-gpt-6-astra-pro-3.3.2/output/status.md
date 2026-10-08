@@ -12,6 +12,26 @@ Updated: 2026-10-07. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0
 | Required OS properties of the final field | Open as a conjunction | The fixed-power final field is not constructed. Several inherited tangent-field packages retain their own hypotheses and review status. |
 | Smooth separated correlations and all allowed Möbius maps | Open | Covariance identification or scale invariance alone does not establish the higher conformal hierarchy. |
 
+## Thirty-third batch: a negative record with a positive actual average
+
+Research update: 2026-10-08 UTC. The [PO proof](../work/weighted-partition-sign-obstruction.md) disproves universal recordwise nonnegativity of the **complete** source-weighted partition integrand in SM15. The [PA companion](../work/weighted-partition-average-calibration.md) evaluates the unconditioned original double-vacuum average on that same ten-vertex graph and proves it is positive. Separate complete non-author reviews bind both exact final texts.
+
+This distinguishes three levels. A mixed pair term can be negative, as the earlier SM example showed. PO proves that even the whole weighted integrand can be negative on an actual positive-probability record. PA includes all 832 partition atoms and proves the mean is positive for that instance. None decides the general averaged sign or the homogeneous critical-cubic budget.
+
+The new connected-activity recursion is exact on arbitrary finite free graphs. For the one calibration it agrees with independent parity/support averaging, while direct spin summation checks all induced-domain variances and partition squares. The positive full-to-proper comparison for the weighted Gamma is checked for exactly this graph, source and couplings; it is not extrapolated to all nested domains or individual roots.
+
+The original critical second-moment gate remains
+\[
+b_R=\limsup_{H\uparrow\mathbb Z^3}
+\frac{(\mathfrak B_{f_R,H})^-}{D_{f_R,H}\chi_R^2},
+\qquad \sup_{R\ {\rm large}}b_R<\infty .
+\]
+The actual law, nonnegative compact source, fixed-scale outer limit and original collision denominator are unchanged. The SB inequalities make this equivalent to the conditional mass second moment; it remains unproved. Subsequent positive conditional quantiles would still retain \(D_R/(2V_R^2)\) when transferred to the original unconditioned law.
+
+The native capacity/energy route also remains open. Newly inspected peer reserve certificates specify a useful original-law lower interface and explicitly rare conditional obstructions, without an absolute critical gain. They are scope comparisons, not premises of the finite PO/PA calculations. Positive Binder amplitude, fixed-power normalization, full-mesh uniqueness, all required mixed moments and complete conformal/OS covariance have not been established.
+
+See the [resumption](../input/batch33-resumption.md) and [source index](../input/batch33-source-index.json) for the exact saved baseline, source provenance and the separation from unadopted future manuscripts.
+
 ## Thirty-second batch: one remaining vacuum variance-loss budget
 
 Research update: 2026-10-08 UTC. The [SM decomposition](../work/collision-mass-signed-remainder.md) and the [SB clock reduction](../work/collision-mass-vacuum-square-remainder.md), each with a separate complete non-author review, establish the finite original-law comparison

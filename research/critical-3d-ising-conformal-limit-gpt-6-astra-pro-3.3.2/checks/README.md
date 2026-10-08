@@ -1,5 +1,17 @@
 # Reproducible finite mathematical checks
 
+## Thirty-third batch: full partition sign and exact original average
+
+The [complete PO review](../work/review-weighted-partition-sign-obstruction.md) independently reconstructs PO1--PO12, the original common-partition law, the explicit even-current record, all induced spin variances, the entire ordered weighted integrand and the strict-source continuity extension. Its additional unsymmetrized clearing calculation obtains the same negative rational value. Five canonical provenance/navigation replacements preserve all twelve displays and twelve PO tags.
+
+The [complete PA review](../work/review-weighted-partition-average-calibration.md) reconstructs PA1--PA15, connected-activity factorization, original root normalization, the source-mass density, both exact averaging algorithms and the finite-domain comparison scope. Two canonical provenance paragraphs preserve all twenty displays and fifteen PA tags. The reviewer authored neither new derivation; previous CPB/NC authorship and previous SM/SB review are disclosed.
+
+The unchanged PO driver has 86 lines and its complete output 142 lines: two variance routes over eight domains and 1,445 configurations. The unchanged PA driver has 136 lines and its complete output 127 lines: all 1,024 domains and 59,049 configurations, 5,120 rooted probability sums, 1,023 weighted-density sums, and 4,352 parity/support cases merged into 832 full partitions. The 17 negative partitions retain their exact original probabilities. Connected recursion and direct parity/support averaging give the same positive B and weighted Gamma. Exactly two masks minimize the full-to-proper weighted Gamma difference: 1015 and 1019. This is not a comparison of every Gamma_z or every pair of nested domains.
+
+Root and the non-author reviewer read the complete code and replayed the same frozen drivers using exact BigInt arithmetic. Only the terminal print was replaced by a returned value. There is no current-count truncation, floating tolerance, sampling estimate or new critical asymptotic conclusion. The [source index](../input/batch33-source-index.json) and [artifact report](batch33-artifact-report.json) retain exact identities and distinguish these replays from the independent derivations.
+
+The write set is eleven new files and five modified overviews, leaving 593 older files unchanged. Exact reversal of the five additions and two heading changes recovers every old overview byte. The planned own-file count is 609. A later actual receipt must record the expected-parent publication and complete readback; this pre-publication record makes no Forum or full-problem completion claim.
+
 ## Thirty-second batch: exact collision moments and the clock reduction
 
 The [complete SM review](../work/review-collision-mass-signed-remainder.md) reconstructs all SM1–SM25, including ordered and repeated physical marks, the original collision normalization, full-component SC clearing, the same-source contraction retaining \(D_f\), the constant twenty, common-vacuum partition symmetry, the forest proof and the scope of the cyclic counterexample. The complete raw and canonical manuscripts each have 349 lines. Six provenance/link/conditional-law wording replacements preserve all 32 displayed blocks and 25 SM tags.
