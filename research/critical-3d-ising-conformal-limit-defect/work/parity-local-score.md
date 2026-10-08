@@ -95,6 +95,8 @@ Each summand has zero mean. Two summands with different replica sets are orthogo
 \]
 The last bound uses \(|m_e|,|C_{ef}|\le1\). In particular the remainder has nonnegative two-point covariances even for signed backgrounds. It is also orthogonal to every centered observable of one replica alone, since every term in (5) contains at least one other centered replica factor.
 
+The [actual-source sign analysis](parity-source-remainder-sign.md) proves a nonnegative remainder mean with an explicit nonlinear lower bound for every even character on trees, and gives a strictly positive four-cycle calibration. Its conditional-covariance and pendant construction also gives a negative mean with four distinct source marks on a strongly coupled noncubic graph. These finite results leave the original cubic critical source sign open.
+
 Let \(\operatorname{dist}_\infty(e,f)\) mean minimum endpoint distance and \(K=K_{\rm IR}\ge1\). In every canonical zero-field background \(|J_e|\le\beta_c\), the accepted [signed energy product bound](signed-energy-product.md) and critical infrared bound imply
 \[
 |C_{ef}|\le\frac{8K^2}{(1+\operatorname{dist}_\infty(e,f))^2}.
