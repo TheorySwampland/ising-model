@@ -1,5 +1,21 @@
 # Reproducible finite mathematical checks
 
+## Forty-third batch: complete Schwartz-source extension and bounded intakes
+
+The [SX review](../work/review-schwartz-self-source-mass-budget.md) reconstructs all 23 numbered assertions, the complete raw/canonical and exact three-paragraph binding. Root authored SX; frontier_intake supplies the complete non-author reconstruction while disclosing its isolated two-lemma precheck and earlier WX/WQ/SO/scalar input roles. No numerical test is a proof input.
+
+The finite/analytic checks include all physical repetitions and exact delta_R, the diagonal fourth-deficit floor, a truly disjoint integer cube tiling, positive-cone Minkowski with l1 tails, the directional derivative's factor four, the translated-spin Cauchy--Schwarz convolution and fixed-dilation rounding. The lower mean keeps the original Schwartz-source law and uses the five powers of the positive-core bound. It does not transfer a compact experiment by changing source weights.
+
+The full-path Hessian check retains every nonbacktracking path and its reflected partner. A polynomial shift factor remains summable against the geometric path weights. The observer-envelope mean and deterministic R^3 mass bound then give the claimed fixed-real-p rate; p=2 has error C[chi_R/R+(1+log R)^2]. There is no p-uniform or L-infinity claim.
+
+For the noncompact predictable cost, the complete category record determines the residual components and skips. Each infinite bubble tail is bounded by sum_{outside J}f_R, uniformly in the finite remaining graph. Finite-record convergence, first-moment UI from 6W_R^2 and nonnegative square/exponential Fatou are separated. SB's two finite inequalities pass at fixed R with no sign assumption on B and no assumed convergence of B. The optional actual-B identification is a separately checked peer interface.
+
+The [3.3.3 intake](../input/batch43-intake-summable-current-deletion.md) freshly reads the entire new main/review and own DS, with FE/primary localization retained rather than newly certified. Root additionally read the whole peer main and whole intake, reconstructing positive finite-hole conditioning, actual exterior factorization, full-history summable-rate coupling and both random-descendant limits. The finite-edge-hole adaptation is explicitly a separate inference.
+
+The [3.3.4 intake](../input/batch43-intake-gaussian-strength-native.md) specifies every actual full and bounded source read. Its author fully reconstructed the new US strength cancellation and PC combinations, but did not freshly certify FO/MG/MP and native comparison ancestry. Root read the complete intake and checked its displayed combinations, without claiming full new reads of all underlying peer files. Its historical VC-candidate status is kept distinct from the later reviewed VC/SX results.
+
+The exact previously posted Forum body and successful full readback are archived in the source index. Publication verifies all complete changed texts, all local Markdown paths and every undeclared tree entry. The four equivalent second-moment budgets and all original field obligations remain open.
+
 ## Forty-second batch: actual residue overcount and a component compensator
 
 The two complete reviews reconstruct distinct new results. [CO](../work/review-stopping-core-overcount.md) checks the entire finite complete-graph argument and original conditioned averaging. [VC](../work/review-predictable-vacuum-seed-cost.md) checks the entire finite compensator and critical record construction. Root contributed query/mean feedback to CO and the critical UI/Fatou argument to VC; root's full reconstructions are author-side checks. The named reviewers' older work and preliminary input roles are disclosed.

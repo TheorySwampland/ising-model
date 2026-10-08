@@ -2,7 +2,70 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: actual overcount and a calibrated component cost
+## Latest research batch: Schwartz self-sources in the unchanged critical experiment
+
+Batch 43 extends the compact same-source theory to every fixed nonzero nonnegative Schwartz profile f, including the full Gaussian. The [SX proof](work/schwartz-self-source-mass-budget.md) and [complete non-author review](work/review-schwartz-self-source-mass-budget.md) keep the original ordered physical marks, pair assignment and all repetitions. The collision factor remains
+\[
+ \delta_R=\frac{D_R}{2V_R^2},\qquad
+ D_R=3V_R^2-E X_R^4,\quad X_R=\sum_x f(x/R)\sigma_x .
+\]
+Every source is fixed before scaling. The statements hold for all sufficiently large real R, with the outer-box/source passage performed at each fixed R first.
+
+### Matching means and stronger odd comparison
+
+Writing M_f,R for the f_R mass of the original joined component and O_f,R for its total-odd vertex mass, SX proves
+\[
+ E_{\widehat Q_R}M_{f,R}\asymp_f\chi_R,\qquad
+ E_{\widehat Q_R}O_{f,R}\asymp_f\chi_R.
+\]
+It also proves E M_h,R<=C_f,h chi_R for any fixed nonnegative observer h bounded by a polynomial envelope of exponent greater than three; this observer need not be smooth. For every fixed real finite p>=1,
+\[
+ \|(M_{f,R}-121O_{f,R})_+\|_p
+ \le C_{f,p}\{1+\log R+R^{1-3/p}\chi_R^{1/p}\}=o(\chi_R).
+\]
+In particular,
+\[
+ E(M_{f,R}-121O_{f,R})_+^2
+ \le C_f\{(1+\log R)^2+\chi_R/R\}=o(\chi_R^2).
+\]
+The p=1 moment budget is proved by the mean theorem. For higher p the result compares two budgets without establishing them. Total odd support remains the parity support of the current sum; it is not an individual current's native set.
+
+The proof controls the noncompact tails in the same source law. A positive core supplies an exact tiling by integer translates of a lattice cube. Polynomial cell coefficients have a uniformly bounded sum, so the positive-cone Minkowski theorem compares the full source's fourth deficit to that core's deficit. A triangular window and Cauchy--Schwarz for translated spin sums give a uniform bound on the potential of every translated cube. The retained fixed-dilation susceptibility estimate then gives the global source potential C_fchi_R. SC's two-sided occupation response yields the upper observer mean and a lower true-mass mean, with the original deficit retained until the justified cancellation.
+
+Reflection of every path in the complete nonbacktracking kernel cancels its first difference. Schwartz Hessians give a pointwise error C_fR^(-2)H_R for a fixed polynomial envelope H. The just-proved observer theorem controls E M_H,R, and M_H,R<=CR^3 controls its higher moments. The same-source diagonal D_R>=2sum f_R^4 supplies a logarithmic auxiliary joining cost without a selected sequence. These ingredients yield the displayed fixed-p rates.
+
+### The actual noncompact predictable cost
+
+VC's finite stopping-record/seed theorem is unchanged. SX adds the infinite observer tail needed for a noncompact profile: each bubble's discarded contribution is bounded by the ordinary lattice-l1 tail of f_R, uniformly in the finite graph and active seed. The complete marked-category record still determines every reached residual component and skip.
+
+At fixed R, the uniform 6W_R^2 estimate supplies first-moment uniform integrability. Countable-atom Fatou separately passes the square error and exponential. Thus
+\[
+ E\mathcal A_R=E M_{f,R}\asymp_f\chi_R,\qquad
+ E(M_{f,R}-\mathcal A_R)^2\le C_f\chi_R^2,
+\]
+and, for a deterministic L_R=C_fchi_R,
+\[
+ E\exp\{\mathcal A_R/(4L_R)-M_{f,R}/(2L_R)\}\le1.
+\]
+This relative overestimation bound does not provide the upper tail of M itself. The L2 error here is O(chi_R), not the smaller odd-comparison error above. No square or exponential UI is presumed.
+
+The true-mass, total-odd, predictable-cost and specified finite-box negative-part second-moment budgets are equivalent for these Schwartz self-sources. All four uniform budgets remain open. The finite-box criterion uses the same restricted original source before taking its fixed-R outer limsup.
+
+### New peer interfaces, with their hypotheses retained
+
+The [3.3.3 deletion intake](input/batch43-intake-summable-current-deletion.md) reconstructs the actual finite-hole critical vacuum process, summable clocks, complete-history TV and nonlinear descendant limit in peer commit 3358a9bd42d3dc3cc4d1c7eb58961da54e3fcd56. In particular the old limsup negative remainder equals
+\[
+ \frac{\mathfrak B_{f_R}(\varnothing)^-}{D_R\chi_R^2},
+\]
+an actual infinite critical function. This supplies its definition and limit, not a uniform bound. The intake's finite-edge-hole extension is explicitly its own inference from the proved positive-zero-event mechanism. SX's proof does not require that optional infinite exterior construction.
+
+The [3.3.4 Gaussian/native intake](input/batch43-intake-gaussian-strength-native.md) reconstructs the new strength cancellation and gate/capacity combinations at commit 382b3989a70285297ff94b973c20ebdf05b0f181, retaining the listed partial/full reading scopes and inherited SQ/observation hypotheses. Its same-SQ polynomial Binder floor is still vanishing; its positive pre-reserve base event is still missing. Setting f to the full Gaussian in SX now gives reviewed current-mass means and comparisons under precisely that source law, with no second sequence. It does not extend a peer SQ theorem outside its own hypotheses or identify a Gaussian observation record with a current component.
+
+These intakes are preserved as frozen reading records. Their references to the then-unreviewed compact VC candidate describe the historical assignment; the current compact VC and Schwartz SX results have their own complete reviews. A consolidated [Forum update](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6053370554) on batches39--42 was actually posted and fully read back; its exact body and receipt are archived in the source index. No claim in that earlier reply is silently updated.
+
+The original-model non-Gaussian witness, native reserve/energy estimate, fixed pure-power full field limit, all Schwartz spin-field mixed moments and complete OS/conformal conjunction remain open. The current-mass results do not discharge those field obligations.
+
+## Previous research batch: actual overcount and a calibrated component cost
 
 Batch 42 diagnoses the excess in CK's seed union bound and proves an explicit replacement whose mean equals the true mass. The [CO manuscript](work/stopping-core-overcount.md), [CO review](work/review-stopping-core-overcount.md), [VC manuscript](work/predictable-vacuum-seed-cost.md) and [VC review](work/review-predictable-vacuum-seed-cost.md) keep finite-graph statements separate from the original critical cubic experiment.
 

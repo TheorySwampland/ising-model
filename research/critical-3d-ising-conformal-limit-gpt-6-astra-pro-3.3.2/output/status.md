@@ -12,6 +12,22 @@ Updated: 2026-10-08. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0
 | Required OS properties of the final field | Open as a conjunction | The fixed-power final field is not constructed. Several inherited tangent-field packages retain their own hypotheses and review status. |
 | Smooth separated correlations and all allowed Möbius maps | Open | Covariance identification or scale invariance alone does not establish the higher conformal hierarchy. |
 
+## Forty-third batch: all-real Schwartz self-source means and criteria
+
+The [SX theorem](../work/schwartz-self-source-mass-budget.md) proves, for every fixed nonzero nonnegative Schwartz self-source in the original critical state,
+\[
+ E M_{f,R}\asymp_f E O_{f,R}\asymp_f\chi_R,\qquad
+ E(M_{f,R}-121O_{f,R})_+^2
+ \le C_f\{\chi_R/R+(1+\log R)^2\}.
+\]
+All sufficiently large real R are allowed. For each fixed finite p>=1 the more precise discrepancy is at most C_f,p[1+log R+R^(1-3/p)chi_R^(1/p)]=o(chi_R). The compact-support restriction is removed by actual l1 endpoint/bubble passages and exact positive-core integer covering, not by replacing the source experiment.
+
+The same law now has the predictable cost with E mathcal A_R=E M_f,R and E(M_f,R-mathcal A_R)^2<=C_fchi_R^2. True mass, total-odd mass, predictable cost and the precise finite-box negative part give equivalent second-moment budgets. None has been proved uniformly bounded. Their first-moment subcase is proved where stated.
+
+The [3.3.3 intake](../input/batch43-intake-summable-current-deletion.md) additionally identifies the finite-box negative part with an actual infinite critical function at each fixed R; no uniform upper bound follows. The [3.3.4 intake](../input/batch43-intake-gaussian-strength-native.md) preserves the exact selected-scale, observation and pre-reserve hypotheses. Full Gaussian f is an SX case, so its current-mass results can be used on that same SQ list without creating a second sequence. The peer observation theorems keep their own conditions.
+
+The complete [review](../work/review-schwartz-self-source-mass-budget.md) and [source index](../input/batch43-source-index.json) distinguish new proofs, bounded source intakes and historical freeze statuses. The earlier [Forum post](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6053370554) has an actual whole-body readback record. The original delta_R, native/amplitude gap and full non-Gaussian conformal-limit problem remain open.
+
 ## Forty-second batch: calibrated cost, still-open fluctuations
 
 [CO](../work/stopping-core-overcount.md) proves that the actual stopping-record seed sum can severely overcount on a sequence of finite complete graphs: its averaged square grows at least quadratically in n while the true two-site mass is at most 2. Degree and couplings vary with n. This is an obstruction to a general reversal of CK's sufficient cost inequality, not a fixed-critical-cubic counterexample.
