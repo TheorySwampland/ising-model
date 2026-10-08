@@ -1,0 +1,229 @@
+{
+  "title": "Finite-block innovation, boundary prediction density and zero spectral mass",
+  "batch": 12,
+  "date": "2026-10-08",
+  "date_timezone": "Asia/Shanghai",
+  "author": "spectral_coercivity",
+  "status": "author proof completed; nonauthor review pending",
+  "repository": "ACACIA0047/ising-model",
+  "working_directory": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5",
+  "published_baseline_math_commit": "9f1e0d6e589672784b3b542b1a9d0c7409400442",
+  "parent_reported_current_main": "c371505fb782c56d8dc9994101c4b30b297c3179",
+  "local_source_resolution": "Coordinator reported all 181 own-unit files byte-exact against published baseline. The author computed all below Git blob and SHA256 values from the shared local files, adopting published own interfaces at the fixed math commit. No peer file was modified.",
+  "main": {
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/spectral-coercivity-response.md",
+    "bytes": 30266,
+    "lines": 701,
+    "git_blob": "bb9a969f7225d8d63fb2bc47241bcf7f7071764a",
+    "sha256": "4cecc8d3e264b182a7a56a3f5070c679c863966a27d02c540c8954f8499ca3b0",
+    "tag_range": "SB1-SB50"
+  },
+  "source": [
+    {
+      "path": "AGENTS.md",
+      "identity": "local guidance cache; not a repository blob at the cited math commit",
+      "local_path": "/workspace/scratch/1b6c58997101/ising-model/AGENTS.md",
+      "read_scope": "full",
+      "use": "repository constraint; no AGENTS2 read",
+      "difference_from_authority": "The local cache has one extra terminal LF. It is not bound to a remote ref or URL.",
+      "bytes": 998,
+      "lines": 31,
+      "git_blob": "7420ad91d0284bae8b03d6ade14b414c04de92a6",
+      "sha256": "800d88d9bd8e3b3763e1a6ab16c66efe6aec7b87a923f0382622a5b39a8b0f43"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/ENTRY.md",
+      "ref": "9f1e0d6e589672784b3b542b1a9d0c7409400442",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/9f1e0d6e589672784b3b542b1a9d0c7409400442/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/ENTRY.md",
+      "read_scope": "full",
+      "use": "task, permission and proof standard",
+      "bytes": 4655,
+      "lines": 58,
+      "git_blob": "a8306ef1bd22bfb53c3f527d33689c1a1fe5aa53",
+      "sha256": "b40e7909c805639e17a2e0f9ffa95fda86f9eda1f4a1e99f20829ca25fca92ca"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/problem.md",
+      "ref": "9f1e0d6e589672784b3b542b1a9d0c7409400442",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/9f1e0d6e589672784b3b542b1a9d0c7409400442/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/problem.md",
+      "read_scope": "full",
+      "use": "complete original target",
+      "bytes": 2304,
+      "lines": 19,
+      "git_blob": "a7f72f81c2525372171d0ae3b6470d77a32bf8c6",
+      "sha256": "31ea07693014d989d8c1ad32ee69fce36a0a9407e9978ec1e393ff2d59848a4b"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/contact-law-response.md",
+      "ref": "9f1e0d6e589672784b3b542b1a9d0c7409400442",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/9f1e0d6e589672784b3b542b1a9d0c7409400442/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/contact-law-response.md",
+      "read_scope": "full, DR1-DR47",
+      "use": "actual heat-bath, domain/propagation, kappa_T and b(T), fixed-block comparison mechanism",
+      "bytes": 28037,
+      "lines": 590,
+      "git_blob": "ff79a636fa5fb57c1a63c753815257caec1d3ca5",
+      "sha256": "462c3463c3aea44de2dacd07d2a89ff30e3bc3588553a3f71e2c9dae2943e214"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-contact-law-response.md",
+      "ref": "9f1e0d6e589672784b3b542b1a9d0c7409400442",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/9f1e0d6e589672784b3b542b1a9d0c7409400442/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-contact-law-response.md",
+      "read_scope": "full",
+      "use": "all DR quantifiers, especially zero momentum versus large time",
+      "bytes": 10913,
+      "lines": 120,
+      "git_blob": "010ad9d7556d3c646b37a40ba8a3ff0b4c47ffce",
+      "sha256": "1e07e6444f7df4cba02c830157d6a7df26bbabc46bb43409ac70ea38387fba87"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/slow-spectrum-response.md",
+      "ref": "9f1e0d6e589672784b3b542b1a9d0c7409400442",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/9f1e0d6e589672784b3b542b1a9d0c7409400442/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/slow-spectrum-response.md",
+      "read_scope": "full, SS1-SS60",
+      "use": "fixed local scores, maximality, exact Gram and unresolved boundary prediction",
+      "bytes": 32691,
+      "lines": 810,
+      "git_blob": "4d52eee2ad9e8e595c8a98e7dc64acbcfe6a2854",
+      "sha256": "ce9c6728219e0cfef7ab75e48a7beab877cd48cc4ec919636ece6d4230fc190e"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-slow-spectrum-response.md",
+      "ref": "9f1e0d6e589672784b3b542b1a9d0c7409400442",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/9f1e0d6e589672784b3b542b1a9d0c7409400442/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-slow-spectrum-response.md",
+      "read_scope": "full",
+      "use": "generator domains, local-score maximality, residual moment boundary",
+      "bytes": 19769,
+      "lines": 298,
+      "git_blob": "8a05d9d5621dad49d00c45d1e93a0d5bba36a808",
+      "sha256": "0f7cdcb65de608788d0422105ce7e6ed6ebb426cd829b3a3058d1fb057657dc5"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/even-local-mixing.md",
+      "ref": "9f1e0d6e589672784b3b542b1a9d0c7409400442",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/9f1e0d6e589672784b3b542b1a9d0c7409400442/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/even-local-mixing.md",
+      "read_scope": "full, EL1-EL10",
+      "use": "fixed even-cylinder covariance and unnormalized box counting",
+      "bytes": 7673,
+      "lines": 120,
+      "git_blob": "5ee7447e324562e6ad079860b3a785d79717f777",
+      "sha256": "5f9185799629c49705815708f6149a7ac299ef8241a13e711cede773577c7ca5"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-even-local-mixing.md",
+      "ref": "9f1e0d6e589672784b3b542b1a9d0c7409400442",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/9f1e0d6e589672784b3b542b1a9d0c7409400442/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-even-local-mixing.md",
+      "read_scope": "full",
+      "use": "finite-current scope and fixed-support quantifier",
+      "bytes": 7695,
+      "lines": 160,
+      "git_blob": "1bd118ad95a651d3a552a23cbc2637c2ce32a408",
+      "sha256": "3a6471361262f110c3b79745c2ad39392ebd2c40c732dc7d80f60d34ccb5382c"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/symmetric-contact.md",
+      "ref": "9f1e0d6e589672784b3b542b1a9d0c7409400442",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/9f1e0d6e589672784b3b542b1a9d0c7409400442/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/symmetric-contact.md",
+      "read_scope": "lines 1-72 and 575-614; keyword hits separately not counted as full read",
+      "use": "SC1-SC4 approved HQ interface; full SC36 finite checkerboard variance mechanism",
+      "bytes": 28736,
+      "lines": 688,
+      "git_blob": "a9b34f065952dd8a0e3788cee346935586a7cc1f",
+      "sha256": "bd63ec6bf2a4e750f82b02e17394f0e9ec1d338fdf9e5e4ee12a61c65b9b32b0"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-symmetric-contact.md",
+      "ref": "9f1e0d6e589672784b3b542b1a9d0c7409400442",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/9f1e0d6e589672784b3b542b1a9d0c7409400442/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-symmetric-contact.md",
+      "read_scope": "lines 1-95",
+      "use": "approved HQ scope and prior audit; not a new full audit of the entire SC chain",
+      "bytes": 9678,
+      "lines": 152,
+      "git_blob": "72b6acb8e66ba64ea7a8df18c43340e5f2a8f777",
+      "sha256": "ce00c819480f00d3f0c80181fd895d3903e790ee8d724016c66fd68ab88c4596"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/boundary-response.md",
+      "ref": "9f1e0d6e589672784b3b542b1a9d0c7409400442",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/9f1e0d6e589672784b3b542b1a9d0c7409400442/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/boundary-response.md",
+      "read_scope": "lines 1-235; adopted only sections 1-2",
+      "use": "actual pinned comparison graph and Doob reveal formula; later material not used",
+      "bytes": 26596,
+      "lines": 561,
+      "git_blob": "622088025b787697c1551857dc269369bb8f55ed",
+      "sha256": "02c7dc4ea487aa5025f82e915fa2b188d760c69446500766e0d4be1f8eb73d17"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-boundary-response.md",
+      "ref": "9f1e0d6e589672784b3b542b1a9d0c7409400442",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/9f1e0d6e589672784b3b542b1a9d0c7409400442/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-boundary-response.md",
+      "read_scope": "lines 1-165; adopted only sections 1-2",
+      "use": "DSS infinite pin eligibility and finite reveal constants",
+      "bytes": 16594,
+      "lines": 314,
+      "git_blob": "d8d0fffc64cc293c36f372e427b90bdd67f9f716",
+      "sha256": "09ee13e64e240e4b37458573da709da57415dc2e117ccff9b18cbd18256a1c50"
+    },
+    {
+      "path": "AGENTS.md",
+      "identity": "authoritative remote guidance",
+      "ref": "c371505fb782c56d8dc9994101c4b30b297c3179",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/AGENTS.md",
+      "read_scope": "complete file fetched and read directly by the author through GitHub after coordinator identified the cache newline mismatch",
+      "use": "repository rules, including no AGENTS2 for research and uv run convention",
+      "bytes": 997,
+      "lines": 30,
+      "git_blob": "a25aef365903faa0f4faed1f8b6255385620b25d",
+      "sha256": "afe333ebbc3f829b825e8687cf14fe4281a03f577c9cb0444e46990ce3ec6a92"
+    }
+  ],
+  "primary": [
+    {
+      "authors": [
+        "Jian Ding",
+        "Jian Song",
+        "Rongfeng Sun"
+      ],
+      "title": "A New Correlation Inequality for Ising models with external fields",
+      "version": "arXiv:2107.09243v3",
+      "url": "https://arxiv.org/html/2107.09243v3",
+      "read_scope": "finite-model definition, Theorem 1.1 full parameter condition; complete section 2 including Lemma 2.1; Corollary 1.3 proof read but not required for SB48. Web lines 48-286 collectively displayed in three opens.",
+      "tool_refs": [
+        "turn271view0",
+        "turn272view0",
+        "turn273view0"
+      ],
+      "use": "Only SB48 failed-route comparison: single infinite pin perturbation after removing already pinned vertices. The new finite-block exhaustion and conditional CLT do not depend on DSS.",
+      "excluded": "No critical strong spatial mixing, field-amplitude monotonicity, CFT premise, or hypothetical stress gap adopted."
+    }
+  ],
+  "new_result": [
+    "SB23 fixed-R actual conditional variance gives v_R/(R+1)^3 <= tau_infinity, hence a finite-parameter q_infinity upper bound.",
+    "SB26 checkerboard finite-energy lower bound tau_infinity >= sech(6 beta_c)^4, with only internal edges counted under arbitrary boundary.",
+    "SB32-SB35 block conditional innovation exhausts tau_infinity and the actual conditional boundary predictor variance density exists and equals q_infinity.",
+    "SB41-SB44 single growing block has L1 conditional Gaussian characteristic function, square UI and independence from arbitrary exterior-variable limits.",
+    "SB45-SB49 preserves exact reveal budget and shows why ordinary full two-point replacement does not yield a subvolume predictor estimate."
+  ],
+  "validation": {
+    "tag_sequence": "SB1-SB50 unique and consecutive",
+    "display_delimiters": "balanced",
+    "inline_delimiters": "balanced",
+    "mathematical_computation": "No numerical test used as proof. beta=0 final-section coefficient calibration derived analytically; finite-block formulas proved symbolically in text.",
+    "nonauthor_review": "pending"
+  },
+  "not_proved": [
+    "q_infinity=0 or boundary prediction o(R^3)",
+    "strict numerical improvement over every prior local certificate",
+    "full law or square UI of the boundary residual",
+    "higher moments of the actual block innovation or raw Q transferred from fixed score moments",
+    "uniform critical finite-volume or infinite-volume heat-bath spectral gap",
+    "same-source finite real-tilt equivalence or improved stress OS norm",
+    "original nonzero fixed-power full-mesh non-Gaussian conformal spin-field limit"
+  ],
+  "failure": [
+    "The shell E_R is not pointwise tracefree: only single-bond r^-2 plus six-face counting proves Var E_R=O(R^2 log R), followed by L2 projection contraction.",
+    "The conditional Poincare constant grows with fixed R; limits in SB23 are N then T with R fixed, and only then R is varied.",
+    "Growing boundary predictor m_R is even but has growing support; fixed-even-cylinder constants do not become uniform.",
+    "The actual Doob cross covariance after pins loses zero-field odd/even cancellation; DSS plus full G gives O(R^6) instead of the needed o(R^3), already dominated by the static O(R^3) budget.",
+    "Ordinary fixed-observable tail triviality or dynamic relaxation cannot exchange with volume-normalized observables that grow with R."
+  ]
+}

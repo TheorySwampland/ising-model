@@ -1,0 +1,198 @@
+{
+  "status": "pass",
+  "arithmetic": "fractions.Fraction only",
+  "scope": "finite contraction and exact finite obstructions only; no actual critical amplitude lower bound",
+  "contraction": {
+    "graphs": 64,
+    "vertices_per_graph": 4,
+    "field_patterns": [
+      [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "1/5",
+        "-1/4",
+        "1/7",
+        "-1/6"
+      ]
+    ],
+    "positive_weight_vectors": [
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        2,
+        0,
+        3
+      ]
+    ],
+    "one_lipschitz_targets": [
+      "abs",
+      "clip[-3,2]",
+      "clip[0,1](x+1)"
+    ],
+    "nested_observation_pairs_per_case": 81,
+    "inequalities": 62208,
+    "strict": 45968,
+    "equal": 16240
+  },
+  "signed_source_failure": {
+    "graph": "four-cycle, common tanh(J)=1/3",
+    "target": "sigma_0 - sigma_2",
+    "observed": [
+      1,
+      3
+    ],
+    "nonlinear_target": "abs(target)",
+    "linear_posterior_variance": "0",
+    "nonlinear_posterior_variance": "1296/42025"
+  },
+  "scalar_score_failure": {
+    "graph": "connected six-vertex induced nearest-neighbor subtree of Z^3",
+    "common_tanh_J": "1/3",
+    "vertices": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        -1,
+        0
+      ],
+      [
+        1,
+        0,
+        -1
+      ]
+    ],
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        5
+      ]
+    ],
+    "positive_target": "sigma_0 + sigma_1",
+    "observed": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "coarsening": "exact full-record linear posterior mean",
+    "linear_loss": "0",
+    "nonlinear_loss_for_abs": "256/24057",
+    "zero_score_mass": "1/3",
+    "zero_score_fiber": [
+      {
+        "pins": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "probability": "11/162",
+        "linear_posterior": "0",
+        "nonlinear_posterior": "32/33"
+      },
+      {
+        "pins": [
+          -1,
+          1,
+          -1,
+          1
+        ],
+        "probability": "4/81",
+        "linear_posterior": "0",
+        "nonlinear_posterior": "4/3"
+      },
+      {
+        "pins": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "probability": "4/81",
+        "linear_posterior": "0",
+        "nonlinear_posterior": "4/3"
+      },
+      {
+        "pins": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "probability": "4/81",
+        "linear_posterior": "0",
+        "nonlinear_posterior": "4/3"
+      },
+      {
+        "pins": [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        "probability": "4/81",
+        "linear_posterior": "0",
+        "nonlinear_posterior": "4/3"
+      },
+      {
+        "pins": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "probability": "11/162",
+        "linear_posterior": "0",
+        "nonlinear_posterior": "32/33"
+      }
+    ],
+    "boundary_linear_energy": "632/945",
+    "boundary_nonlinear_energy": "200/6237",
+    "score_nonlinear_energy": "328/15309"
+  },
+  "script_sha256": "f0b8515a0e3abba7c821be6c44d7041f84a909a6d3a2f3ad45808d02d86fdb29"
+}

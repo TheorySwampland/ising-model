@@ -1,0 +1,171 @@
+{
+  "title": "Late signed-raising scope screen before batch-12 publication",
+  "date_UTC": "2026-10-08",
+  "reviewer": "nonlinear_frontier",
+  "requester": "root",
+  "repository": "ACACIA0047/ising-model",
+  "source_snapshot": "29b0c25b8764898bb24a2923ecec48dee1841edc",
+  "scope": "limited comparison of two new peer notes against frozen NPR/DC proof boundaries",
+  "status": "complete; no correction to frozen NPR/DC is required",
+  "screen": {
+    "path": "/workspace/scratch/1b6c58997101/batch12-late-raising-screen.md",
+    "bytes": 11490,
+    "lines": 162,
+    "lf_count": 162,
+    "git_blob": "172a508d1bfea1ca5921bcce051558e2aabca982",
+    "sha256": "9bbe09f07eabb77386f20352d5c1cad4c365af600308cd5ca3068eb9349c3dde"
+  },
+  "sources_read": [
+    {
+      "id": "author",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/signed-raising-bound-and-polynomial-tilt-obstruction.md",
+      "ref": "29b0c25b8764898bb24a2923ecec48dee1841edc",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/signed-raising-bound-and-polynomial-tilt-obstruction.md",
+      "local_copy": "/workspace/scratch/1b6c58997101/batch12-late-raising-author.md",
+      "acquisition": "GitHub plugin fetch_file at exact ref",
+      "reader": "nonlinear_frontier",
+      "reading_scope": "full body, SR1-SR19, all scope/provenance paragraphs; narrow purpose is object/coupling/limit-boundary screen, not adoption of every old dependency",
+      "bytes": 13608,
+      "lines": 345,
+      "lf_count": 345,
+      "git_blob": "c2a2dcf82d1a8f1eaec92fb1e22a44562fa063b2",
+      "sha256": "3ba6c05c751f1c7feed2f5e8c61d03f97b7632aac5110788df8382341f2d7626",
+      "fixed_ref_fetch_blob_matched_recomputed_bytes": true
+    },
+    {
+      "id": "review",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-signed-raising-bound-and-polynomial-tilt-obstruction.md",
+      "ref": "29b0c25b8764898bb24a2923ecec48dee1841edc",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-signed-raising-bound-and-polynomial-tilt-obstruction.md",
+      "local_copy": "/workspace/scratch/1b6c58997101/batch12-late-raising-review.md",
+      "acquisition": "GitHub plugin fetch_file at exact ref",
+      "reader": "nonlinear_frontier",
+      "reading_scope": "full body, all seven sections; review label not treated as a mathematical premise",
+      "bytes": 14678,
+      "lines": 176,
+      "lf_count": 176,
+      "git_blob": "29e2e7ba16a028ea53690dd642ec3a7508506819",
+      "sha256": "f4d67b8b521b0b12b7ca5bfc3145a66a4c437af928c095055974547ea15bb397",
+      "fixed_ref_fetch_blob_matched_recomputed_bytes": true
+    }
+  ],
+  "source_identity_method": "exact-ref plugin response SHA matched locally recomputed Git blob; no fresh full recursive tree or entire old dependency chain fetched for this limited screen",
+  "core_findings": [
+    "SR6 controls the actual signed observed marginal L2 raising commutator on E1; it is not merely a comparison-law observable",
+    "Its assumptions still include finite zero-field pair model, |kappa_e|<=J_e, and an observed reference covariance row q<1",
+    "Its explicit critical free-volume application uses J=beta_c on a fixed observed set; this remains inside the same critical domination region as DC",
+    "A larger J can formally dominate strengthening edges, but requires new reference control; SR supplies no uniform spatial covariance bound for the original pure-trace-free finite tilt",
+    "Even a fixed observed-block row bound yields only first-layer raising control and does not yield the DC degree<=10 local-contact all-space variance estimate",
+    "Reciprocal transfer requires the fully observed finite pair model and controls E_(n-1); it does not realize the reciprocal of a general critical observation marginal",
+    "The n=4 E3 corollary has no distinct five-site feature and does not remove or prove necessity of the CJ M^2 cost",
+    "Polynomial-square examples precisely show loss of the original dominating comparison graph or of the pair-interaction class",
+    "DC applies its comparison to the actual physical pair law and only then uses exact likelihood ratios for effective Q; the new examples do not contradict it",
+    "NPR conditional-spin reveal contraction uses monotone coupling under common pins and does not require the zero-field fourth sign after pinning",
+    "Original positive Binder amplitude, full-mask degree tail, unrestricted tensor finite tilt, and conformal target remain open"
+  ],
+  "independent_finite_reconstruction": [
+    "Actual E1 quadratic identity SR9/LS2 and the c_q=(3+q)/(1-q) algebra, conditional on the explicitly inherited paired PSD input",
+    "Pure trace-free zero-total edge perturbation plus critical pointwise domination implies identically zero physical perturbation",
+    "SR14 p^2 normalization, positive new pair coupling and exact lowering cancellation",
+    "SR15 four-body log density, zero off-diagonal two-point functions and positive bond-product covariance",
+    "Difference between the finite reciprocal-pair law and the reciprocal of an observed marginal"
+  ],
+  "conditional_continuation_interface": {
+    "label": "LS4, independent conditional deduction from the already reviewed DC proof",
+    "premise": "A positive reference J_N,t dominates the actual physical couplings and required intermediate path, with uniform free-volume all-space covariance bound C/(1+distance)",
+    "consequence": "The DC same-Gaussian-polynomial and two-chaos argument would again give contact concentration under the actual tilted law and then exterior entropy comparison",
+    "not_proved_here": true,
+    "not_provided_by_SR": true,
+    "important_difference": "A finite observed-row q<1 bound does not supply the all-space covariance premise"
+  },
+  "old_dependency_boundary": {
+    "same_bytes_already_read_during_DC_review": [
+      {
+        "path": "research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md",
+        "git_blob": "4b31d0e121b4678328a042b8ca4518afc62bb4b0",
+        "scope": "full earlier-in-batch reading and normalized finite C4 reconstruction; not a fresh old-chain reading"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-defect/msg/signed-energy-product-review.md",
+        "git_blob": "ea7d2b39e8d9b95ac7eef359b0dc595babf773ef",
+        "scope": "full earlier-in-batch reading"
+      }
+    ],
+    "not_newly_opened_for_this_screen": [
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/raising-reordering-reduction.md",
+        "ref_reported_by_SR_review": "8d3a8337624aac39e876634ecfea377698860c4a",
+        "git_blob_reported_by_SR_review": "a1bc567d2985c6c7d1fcb83247b009c10d523c68",
+        "role": "raw flag and reciprocal theorem; finite use checked as written, entire source chain not adopted"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/paired-defect-contraction.md",
+        "ref_reported_by_SR_review": "8d3a8337624aac39e876634ecfea377698860c4a",
+        "git_blob_reported_by_SR_review": "78faee3e63f61f4980f6e46d02acffaf2da3bc57",
+        "role": "credited PSD contraction treated as an explicit inherited premise; old arbitrary-field DSS chain not freshly audited"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/schur-field-hessian.md",
+        "ref_reported_by_SR_review": "8d3a8337624aac39e876634ecfea377698860c4a",
+        "git_blob_reported_by_SR_review": "fb612c357fadf012b524e7431c26ff51a820d71b",
+        "role": "Hessian/minimizer response; only new SR/REV formulas and examples screened"
+      },
+      {
+        "identifier": "FS",
+        "git_blob_reported_by_SR_review": "b62514f71c2db74982970636fdd9c6e978971597",
+        "role": "original complete regression grammar not newly adopted"
+      },
+      {
+        "identifier": "CJ",
+        "git_blob_reported_by_SR_review": "cf09a348523be5f8371c11b4b3c5d6b805b2256a",
+        "role": "M^2 fifth-correction estimate transcribed in SR, not independently re-certified by this screen"
+      },
+      {
+        "identifier": "SR adjacent manifest",
+        "sha256_reported_by_SR_review": "0c65120a82c55381eddcce94053c5122a9051b947b1edf7441cab4f3e23db04c",
+        "role": "not opened; review mention does not count as direct reading"
+      }
+    ],
+    "new_primary_source_browsing": false
+  },
+  "frozen_own_artifacts_untouched": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/dominated-contact-response.md",
+      "bytes": 25722,
+      "lines": 440,
+      "lf_count": 440,
+      "git_blob": "922ed4e4e72cc6e740ca3abbbe4c992112e67706",
+      "sha256": "2488a913bd2975b40c428a5ca26fe40c7aec22c910dd837020fc1b2c5184d1d6",
+      "role": "previously frozen own artifact, referenced but not modified by this screen"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-dominated-contact-response.md",
+      "bytes": 22715,
+      "lines": 211,
+      "lf_count": 211,
+      "git_blob": "d852dc30ad4337207833f994b648d46007dde12e",
+      "sha256": "d536b4fe400c484032a3e8cace807d5cd5f43f8b03c505508ee9c6a532ea8611",
+      "role": "previously frozen own artifact, referenced but not modified by this screen"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/nonlinear-prediction-response.md",
+      "bytes": 25274,
+      "lines": 572,
+      "lf_count": 572,
+      "git_blob": "ee37977f9e835bf372755a938c4a5870130ca8f0",
+      "sha256": "afe19999c84c546e7c738be60392e2385859168a55c74bb228a5516fe85a09f1",
+      "role": "previously frozen own artifact, referenced but not modified by this screen"
+    }
+  ],
+  "verification": {
+    "new_numerical_enumeration_run": false,
+    "metadata_command": "uv run --offline python /workspace/scratch/1b6c58997101/batch12-late-raising-build.py",
+    "metadata_checks": [
+      "recomputed source bytes and hashes",
+      "fixed-ref fetch SHA equality",
+      "four unique LS tags and balanced display delimiters",
+      "frozen NPR/DC fingerprints unchanged"
+    ]
+  },
+  "write_scope": "only scratch screen, JSON, source byte copies and metadata builder; no unit changes, forum posting or commits"
+}

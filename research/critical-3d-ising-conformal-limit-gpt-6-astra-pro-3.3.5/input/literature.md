@@ -356,3 +356,27 @@
 - L19 的 Duminil-Copin–Panis v2 (1.1)–(1.7) 再次直接读取，实际三维 Simon 下界给 χ_L≥cL；没有假定 η 存在。它将原 Gaussian 源 ||w_N||²/V_N 转为 O(N⁻¹)。
 
 第十一批核验日期：2026-10-08（Asia/Shanghai）。上述 primary 与 peer 的准确阅读角色分列于各来源和独审，不把读取文献标题或摘要作为批准全链。原模型非 Gaussian 共形全极限仍未证明。
+
+## L42：有限 C4 正性与 signed 偶局部比较
+
+Jean Ginibre, *General formulation of Griffiths' inequalities*, Communications in Mathematical Physics 16 (1970), 310–328, DOI [10.1007/BF01646537](https://link.springer.com/article/10.1007/BF01646537)。
+
+root 直接打开出版页的书目信息与摘要，未取得原文全文，不声称核对某个不可访问的具体例子。本批实际数学输入是 defect unit 在固定 c371505 的 signed-energy-product.md 及两份完整审查；其 Z8 匹配奇偶双覆盖、平方和正性与混合配分归一化在 DC 和 AD 的作者及非作者审查中重新构造。一般偶 Walsh 的 Fourier majorant、同一个 Gaussian 多项式及实际 tilted-law 应用由本单元 DC 完整证明。无历史首创声称。
+
+正参考的空间输入仍是 L19 中 Duminil-Copin–Panis v2 的临界自由态 G≤C/r。Gaussian hypercontractivity 按 EM 已核的 (p−1)^{k/2} 特例使用；signed Ising 测度上没有假定 hypercontractivity。
+
+## L43：有限 FK 边缘差及当前用到的原文范围
+
+Robert G. Edwards and Alan D. Sokal, *Generalization of the Fortuin–Kasteleyn–Swendsen–Wang representation and Monte Carlo algorithm*, Physical Review D 38 (1988), 2009–2012，DOI [10.1103/PhysRevD.38.2009](https://doi.org/10.1103/PhysRevD.38.2009)。
+
+AD 的作者和独审按各自来源表记录了 APS 出版页、原文取得范围及未成功的截图；不得将这些合并为已读整篇原文。非作者独审还直接阅读 Grimmett [The Random-Cluster Model](https://arxiv.org/pdf/math/0205237) 的有限联合 law、§2.3 Theorem 2.1 及证明、§3.3 Theorem 3.4。AD8–AD11 和独审 RAD1–RAD2 自含重建 p=1−e⁻²ᴶ、单边热浴单调耦合及分区着色 TV，所得锐常数 1/2 用两点图独立校准。
+
+本次只用于确定有限自旋边缘比较。它没有将原接受 current 分量换成 FK 分量，也没有借用未读的无限体积结论。
+
+## L44：混号 pins、真实预测与接续限制
+
+Ding–Song–Sun [arXiv:2107.09243v3](https://arxiv.org/html/2107.09243v3) 的完整有限图 Theorem 1.1 在 SB 作者与 root 独审中再次直接核对；作者另读 §2 证明，root 本次只直接核对完整定理及其参数资格。它在本批用来检验一条失败的边界预算，不采用其 β<β_c 的强混合结论。
+
+NPR 的自旋揭示收缩通过有限单调热浴耦合直接证明，不需要 DSS 的粗上预算。3.3.2 的 native-prediction-hit-kernel.md、conditional-boundary-projection-continuity.md 及独审、3.3.3 的 bounded-lipschitz-posterior-pruning.md 按固定 c371505 完整阅读并按实际用途重建；原 NA 的对角 physical marks 另作定向定义复核。具体读取角色和历史 HP/NA/SV 链未重新全文认证的边界保留在 NPR 来源记录中。
+
+核验日期：2026-10-08。本批所有一级文献、同行方法、作者校准和非作者复核分别记载，未将文献范围之外的原非 Gaussian 共形目标标为已解。

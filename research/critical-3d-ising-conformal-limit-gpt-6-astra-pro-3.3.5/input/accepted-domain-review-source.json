@@ -1,0 +1,322 @@
+{
+  "title": "Independent audit of actual accepted-domain response",
+  "batch": 12,
+  "date": "2026-10-08",
+  "timezone": "Asia/Shanghai",
+  "reviewer": "/root/spectral_coercivity",
+  "author": "/root/accepted_geometry",
+  "author_external": true,
+  "verdict": "PASS within stated finite and conditional scopes; no unresolved mathematical correction",
+  "write_scope": [
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-accepted-domain-response.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/accepted-domain-review-source.json",
+    "scratch review metadata helper only"
+  ],
+  "fixed_source_ref": "c371505fb782c56d8dc9994101c4b30b297c3179",
+  "reviewed_main": {
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/accepted-domain-response.md",
+    "bytes": 25915,
+    "lines": 629,
+    "git_blob": "f66f5253fe3a6f853c8687a4d484deca40645d82",
+    "sha256": "be16311e2e619d8bf0cc42ed3e56a02e3bfece024b410a1123aa2a89419c573f",
+    "read_scope": "Entire final 629-line text: old AD1-AD43 reconstructed and final AD28 plus-sign fix reread; appended AD44-AD45 independently reconstructed.",
+    "formula_scope": "AD1-AD45; AD44-AD45 physically appear in section 5.1 before AD37-AD43."
+  },
+  "author_source_snapshot": {
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/accepted-domain-source.json",
+    "bytes": 19284,
+    "lines": 326,
+    "git_blob": "aca1a04f0dd4e5cf601b428d59526d48c439a53a",
+    "sha256": "1e472ba5cf378e7fa5ca79c5b40072ae032c7c1f4b2462329fb1a60a86b0721d",
+    "read_scope": "Entire JSON; input pin and author-computation identities inspected."
+  },
+  "review": {
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-accepted-domain-response.md",
+    "bytes": 24541,
+    "lines": 339,
+    "git_blob": "cbedbd0a08c5216ddc3b0a273826e78aca85120a",
+    "sha256": "96dda609009fa4beaabf20b16ed1720711d4b579d1d64cb68f428241a6c08f1c",
+    "formula_scope": "RAD1-RAD18"
+  },
+  "sources": [
+    {
+      "path": "AGENTS.md",
+      "identity": "local guidance materialization only",
+      "local_path": "/workspace/scratch/1b6c58997101/ising-model/AGENTS.md",
+      "bytes": 998,
+      "lines": 31,
+      "git_blob": "7420ad91d0284bae8b03d6ade14b414c04de92a6",
+      "sha256": "800d88d9bd8e3b3763e1a6ab16c66efe6aec7b87a923f0382622a5b39a8b0f43",
+      "reader": "/root/spectral_coercivity",
+      "read_scope": "Entire file read at branch start",
+      "ref": null,
+      "url": null,
+      "identity_limit": "One extra terminal LF relative to the authoritative remote file; this blob is not bound to the remote ref. Root AGENTS was not edited; AGENTS2 not read."
+    },
+    {
+      "repository": "ACACIA0047/ising-model",
+      "ref": "c371505fb782c56d8dc9994101c4b30b297c3179",
+      "path": "AGENTS.md",
+      "identity": "authoritative remote guidance",
+      "bytes": 997,
+      "lines": 30,
+      "git_blob": "a25aef365903faa0f4faed1f8b6255385620b25d",
+      "sha256": "afe333ebbc3f829b825e8687cf14fe4281a03f577c9cb0444e46990ce3ec6a92",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/AGENTS.md",
+      "reader": "/root/spectral_coercivity",
+      "read_scope": "Entire file fetched and read directly through GitHub by this reviewer after the cache newline mismatch was identified.",
+      "adoption_scope": "Repository research rules, no AGENTS2 read, uv run execution convention."
+    },
+    {
+      "repository": "ACACIA0047/ising-model",
+      "ref": "c371505fb782c56d8dc9994101c4b30b297c3179",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/ENTRY.md",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/ENTRY.md",
+      "local_path": "/workspace/scratch/1b6c58997101/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/ENTRY.md",
+      "bytes": 4655,
+      "lines": 58,
+      "git_blob": "a8306ef1bd22bfb53c3f527d33689c1a1fe5aa53",
+      "sha256": "b40e7909c805639e17a2e0f9ffa95fda86f9eda1f4a1e99f20829ca25fca92ca",
+      "reader": "/root/spectral_coercivity",
+      "read_scope": "Entire file, 1 through EOF",
+      "adoption_scope": "Task scope, unit architecture and write constraints; full file read at start of this branch.",
+      "identity_check": "Independently computed cache byte fingerprints match the author's fixed-ref source mapping; this is an actual cache read, not a new GitHub retrieval."
+    },
+    {
+      "repository": "ACACIA0047/ising-model",
+      "ref": "c371505fb782c56d8dc9994101c4b30b297c3179",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/problem.md",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/problem.md",
+      "local_path": "/workspace/scratch/1b6c58997101/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/problem.md",
+      "bytes": 2304,
+      "lines": 19,
+      "git_blob": "a7f72f81c2525372171d0ae3b6470d77a32bf8c6",
+      "sha256": "31ea07693014d989d8c1ad32ee69fce36a0a9407e9978ec1e393ff2d59848a4b",
+      "reader": "/root/spectral_coercivity",
+      "read_scope": "Entire file, 1 through EOF",
+      "adoption_scope": "Complete original target and all quantifiers; full file read at start of this branch.",
+      "identity_check": "Independently computed cache byte fingerprints match the author's fixed-ref source mapping; this is an actual cache read, not a new GitHub retrieval."
+    },
+    {
+      "repository": "ACACIA0047/ising-model",
+      "ref": "c371505fb782c56d8dc9994101c4b30b297c3179",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/positive-response-transfer.md",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/positive-response-transfer.md",
+      "local_path": "/workspace/scratch/1b6c58997101/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/positive-response-transfer.md",
+      "bytes": 25069,
+      "lines": 365,
+      "git_blob": "bcdc72a3b4762271836c7ef14b58d8e946608803",
+      "sha256": "6e87fc6112dfed0f2e6a1e524043e268ff6bab18c94ba2b76c6c815fb8259185",
+      "reader": "/root/spectral_coercivity",
+      "read_scope": "Entire file, 1 through EOF",
+      "adoption_scope": "Reconstructed PR3-PR11 complete-component normalizers and actual accepted law; PR27-PR31 source/heat/exhaustion interface reused within its reviewed scope.",
+      "identity_check": "Independently computed cache byte fingerprints match the author's fixed-ref source mapping; this is an actual cache read, not a new GitHub retrieval."
+    },
+    {
+      "repository": "ACACIA0047/ising-model",
+      "ref": "c371505fb782c56d8dc9994101c4b30b297c3179",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-positive-response-transfer.md",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-positive-response-transfer.md",
+      "local_path": "/workspace/scratch/1b6c58997101/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-positive-response-transfer.md",
+      "bytes": 15005,
+      "lines": 170,
+      "git_blob": "3be44c15c0f1943236e6e3c92f16b37048408d38",
+      "sha256": "774d97caab14660e5ff31d0fc76e835b45ce099e143ea6a4d3afd2a793cf4456",
+      "reader": "/root/spectral_coercivity",
+      "read_scope": "Entire file, 1 through EOF",
+      "adoption_scope": "Full review read; no renewed certification of IIC, plane or general history source chains.",
+      "identity_check": "Independently computed cache byte fingerprints match the author's fixed-ref source mapping; this is an actual cache read, not a new GitHub retrieval."
+    },
+    {
+      "repository": "ACACIA0047/ising-model",
+      "ref": "c371505fb782c56d8dc9994101c4b30b297c3179",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/accepted-interaction-response.md",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/accepted-interaction-response.md",
+      "local_path": "/workspace/scratch/1b6c58997101/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/accepted-interaction-response.md",
+      "bytes": 21556,
+      "lines": 482,
+      "git_blob": "a47a6371f109c67a4e20d37ed7e4e600166f5905",
+      "sha256": "284f5abd20c4bb65c0e72d0d5fbd64f5869bfdc54059aa4cfdcc4f7a05ca6f38",
+      "reader": "/root/spectral_coercivity",
+      "read_scope": "Entire file, 1 through EOF",
+      "adoption_scope": "Reconstructed AD uses of AI3, AI6, AI29, AI31 and AI35; finite-degree generating recursion and Gaussian denominator checked. Critical inputs remain explicit previously reviewed dependencies.",
+      "identity_check": "Independently computed cache byte fingerprints match the author's fixed-ref source mapping; this is an actual cache read, not a new GitHub retrieval."
+    },
+    {
+      "repository": "ACACIA0047/ising-model",
+      "ref": "c371505fb782c56d8dc9994101c4b30b297c3179",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-accepted-interaction-response.md",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-accepted-interaction-response.md",
+      "local_path": "/workspace/scratch/1b6c58997101/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-accepted-interaction-response.md",
+      "bytes": 12048,
+      "lines": 155,
+      "git_blob": "07c3b1db3a17ae0b41cc74f41bfddc93097b900d",
+      "sha256": "0f1b359d0723e458f020dc713d15c510965b5b90d83614bf3d692d0696b08fde",
+      "reader": "/root/spectral_coercivity",
+      "read_scope": "Entire file, 1 through EOF",
+      "adoption_scope": "Full review read for prior finite low-branch, original-source and exhaustion scope. No rerun of earlier return-walk certificate or full new FSS audit.",
+      "identity_check": "Independently computed cache byte fingerprints match the author's fixed-ref source mapping; this is an actual cache read, not a new GitHub retrieval."
+    },
+    {
+      "repository": "ACACIA0047/ising-model",
+      "ref": "c371505fb782c56d8dc9994101c4b30b297c3179",
+      "path": "research/critical-3d-ising-conformal-limit-defect/work/clock-response-comparison.md",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-defect/work/clock-response-comparison.md",
+      "local_path": "/workspace/scratch/1b6c58997101/batch12-source/accepted-domain/clock-response-comparison.md",
+      "bytes": 15962,
+      "lines": 435,
+      "git_blob": "9723822cca408fca9eafbe7fdb6c74b694b507fd",
+      "sha256": "3197fd13671ffe47b3a1406908d58d31d6adac6970fc000e10fa246eba732381",
+      "reader": "/root/spectral_coercivity",
+      "read_scope": "Entire file, 1 through EOF",
+      "adoption_scope": "Full (1)-(27) read; independently reconstructed finite binary tilt (12), gamma (13), exact deletion (15). No adoption of growing insertion/window or infinite conditioned-current claims.",
+      "identity_check": "Independently computed cache byte fingerprints match the author's fixed-ref source mapping; this is an actual cache read, not a new GitHub retrieval."
+    },
+    {
+      "repository": "ACACIA0047/ising-model",
+      "ref": "c371505fb782c56d8dc9994101c4b30b297c3179",
+      "path": "research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md",
+      "local_path": "/workspace/scratch/1b6c58997101/batch12-source/accepted-domain/signed-energy-product.md",
+      "bytes": 11241,
+      "lines": 304,
+      "git_blob": "4b31d0e121b4678328a042b8ca4518afc62bb4b0",
+      "sha256": "2a3c6eef0db2f492692cfa6b7361482433ebbaad7b013b422488c223f8add4f5",
+      "reader": "/root/spectral_coercivity",
+      "read_scope": "Entire file, 1 through EOF",
+      "adoption_scope": "Full (1)-(19) read; independently reconstructed finite matched-parity covering, mixed normalization, replica all-plus identity and signed Ursell comparison. Infinite signed uniqueness chain not adopted.",
+      "identity_check": "Independently computed cache byte fingerprints match the author's fixed-ref source mapping; this is an actual cache read, not a new GitHub retrieval."
+    },
+    {
+      "repository": "ACACIA0047/ising-model",
+      "ref": "c371505fb782c56d8dc9994101c4b30b297c3179",
+      "path": "research/critical-3d-ising-conformal-limit-defect/msg/clock-response-comparison-review.md",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-defect/msg/clock-response-comparison-review.md",
+      "local_path": "/workspace/scratch/1b6c58997101/batch12-source/accepted-domain/clock-response-comparison-review.md",
+      "bytes": 8384,
+      "lines": 104,
+      "git_blob": "ff4fcf34f7a6925d86f5c126ec67d54d2f4c41a0",
+      "sha256": "a541d61b3f52e7260e7022d1d1a350dfeb0c53323d650048a2fd4ef3a6d3ff7f",
+      "reader": "/root/spectral_coercivity",
+      "read_scope": "Entire file, 1 through EOF",
+      "adoption_scope": "Entire 104-line direct review read; relevant local deletion calculation independently redone; higher-response source notes not granted new AD certification.",
+      "identity_check": "Independently computed cache byte fingerprints match the author's fixed-ref source mapping; this is an actual cache read, not a new GitHub retrieval."
+    },
+    {
+      "repository": "ACACIA0047/ising-model",
+      "ref": "c371505fb782c56d8dc9994101c4b30b297c3179",
+      "path": "research/critical-3d-ising-conformal-limit-defect/msg/signed-energy-product-review.md",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-defect/msg/signed-energy-product-review.md",
+      "local_path": "/workspace/scratch/1b6c58997101/batch12-source/accepted-domain/signed-energy-product-review.md",
+      "bytes": 9803,
+      "lines": 163,
+      "git_blob": "ea7d2b39e8d9b95ac7eef359b0dc595babf773ef",
+      "sha256": "05986342cb7a4136782fc46922cd8bb50e5c240f15c409275679bab60f04f6b6",
+      "reader": "/root/spectral_coercivity",
+      "read_scope": "Entire file, 1 through EOF",
+      "adoption_scope": "Entire 163-line review read; covering count, positivity, normalized comparison and repeated-label scope independently checked.",
+      "identity_check": "Independently computed cache byte fingerprints match the author's fixed-ref source mapping; this is an actual cache read, not a new GitHub retrieval."
+    }
+  ],
+  "primary_source_reads": [
+    {
+      "authors": [
+        "Geoffrey Grimmett"
+      ],
+      "title": "The Random-Cluster Model",
+      "url": "https://arxiv.org/pdf/math/0205237",
+      "provider_identity": "Header math/0205237v2; parsed pages carry a later copyright footer. No claim that the whole 46-page source was read.",
+      "actual_scope": "Finite Ising/Potts/FK definitions; complete section 2.3 joint probability, conditional independent cluster-colour rule, Theorem 2.1 and its full proof (web lines 247-425, preceded by initial finite definitions); section 3.3 full Theorem 3.4 and explanation (lines 623-665). Nearby returned material not adopted.",
+      "tool_refs": [
+        "turn282view0",
+        "turn284view0",
+        "turn284view1",
+        "turn285view0",
+        "turn285view1"
+      ],
+      "use": "Cross-check finite conventions only. The Ising p=1-exp(-2J), q=2 colour representation, p or p/(2-p) conditional probability and monotone heat-bath coupling are independently derived in review.",
+      "not_adopted": "Infinite-volume, critical, dimensional and uniqueness assertions."
+    },
+    {
+      "authors": [
+        "Robert G. Edwards",
+        "Alan D. Sokal"
+      ],
+      "title": "Generalization of the Fortuin-Kasteleyn-Swendsen-Wang representation and Monte Carlo algorithm",
+      "journal": "Physical Review D 38, 2009 (1988)",
+      "doi": "10.1103/PhysRevD.38.2009",
+      "url": "https://journals.aps.org/prd/abstract/10.1103/PhysRevD.38.2009",
+      "actual_scope": "Publisher bibliographic metadata and abstract at web lines 71-88; no original-paper PDF read by this reviewer.",
+      "tool_refs": [
+        "turn282view1",
+        "turn285view2",
+        "turn286view0"
+      ],
+      "use": "Original joint-representation attribution; no unread technical lemma invoked."
+    }
+  ],
+  "author_computation_inspection": {
+    "script": {
+      "path": "/workspace/scratch/1b6c58997101/accepted_domain_check.py",
+      "bytes": 9436,
+      "lines": 243,
+      "git_blob": "124a076fc73e8e54ee5ef84466e34ef16749297f",
+      "sha256": "186a34fe62411633d2547468d032a6fd069e129c881ae1e41293135cb3e5f8ee",
+      "read_scope": "Entire 243-line script"
+    },
+    "report": {
+      "path": "/workspace/scratch/1b6c58997101/accepted_domain_check.json",
+      "bytes": 2295,
+      "lines": 75,
+      "git_blob": "ed13732549f53c35ecd34c2f8ff0984376f679fe",
+      "sha256": "a4a45b20308a80c774bfba8d6483c8d3ab990680e37dff35daa131720539da58",
+      "read_scope": "Entire 75-line JSON report"
+    },
+    "execution_actor": "/root/accepted_geometry; author computational check",
+    "reviewer_reran": false,
+    "reviewer_actions": "Read source and report, checked high-temperature normalization, Walsh-Hadamard TV factor, exact count identities and what cycle formula calculations actually test.",
+    "not_evidence_for": "No new independent computational run; no asymptotic or critical scaling certification."
+  },
+  "independent_mathematical_checks": [
+    "Ordered finite FK partitions: exact conditional TV=1-2^(-m), at most half newly connected pair count; singleton/empty support and repeated-spin parity handled.",
+    "Local insertion polynomial, isolated missing-neighbour convention, once-only KL log-cosh term, pair coefficient and finite order minimization.",
+    "Signed clock matched-parity domain has 32 states and a two-to-one covering; mixed Z_J Z_kappa retained; all-plus replica identity has -U/2 even with repeated labels.",
+    "Binary-tilt raw moment is affine in r; negative fourth cumulant is quadratic; deleting versus flipping yields coefficient (1-gamma)/gamma on actual deletion responses.",
+    "Analytic one-edge repeated-source equality confirms the coefficient-one four-source budget.",
+    "Vertex deletion retains isolated w^2 and 2w^4 terms; original complete-component occupancy yields source diagonal sum nu^2.",
+    "Same-domain mixed fourth-cumulant identity from complete physical nonconnection decomposition and original partner mixture.",
+    "Arbitrary deterministic tail deletion changes the component law by the exact extra W^2, including zero-potential and deleted-root channels.",
+    "Forest, arbitrary-length cycle and diamond calibrations; both signs of domain variation for an actual pair-loss difference; actual high-branch cubic records have positive finite probability."
+  ],
+  "corrections": [
+    {
+      "target": "AD28",
+      "issue": "Missing plus sign between gamma(Q-Q_flip) and the actual paired-square term.",
+      "discovered_by": "/root/spectral_coercivity",
+      "fixed_by": "/root/accepted_geometry",
+      "status": "Fixed and final equation reread; reviewed fingerprint above includes the correction.",
+      "effect": "Restores the already intended exact sum identity; no change to the derivation."
+    }
+  ],
+  "retained_dependencies": [
+    "Prior PR actual accepted-law and original Gaussian heat/exhaustion interface, explicitly limited to the reviewed finite/conditional scope.",
+    "Prior AI uniform finite-graph low-branch theorem and its reviewed critical-coupling/Simon inputs for O(N^-1), without a new execution of its earlier arithmetic certificate.",
+    "Standard finite indexed random-current switching, with complete-component weights independently reassembled."
+  ],
+  "unproved": [
+    "The high-branch accepted-domain cost in AD36 is a small quantity at the original heat scale.",
+    "Uniform control of the extra W^2 factors in AD45 under the actual final-domain law.",
+    "A common-background, common-source summation bridge from local pair losses to AD29.",
+    "Conversion of a paired-square deletion budget to a step-count-free first-deletion budget.",
+    "Positive liminf of the original same-source normalized fourth deficit.",
+    "Nonzero fixed-power full law for all real lattice spacings and full admissible Mobius covariance.",
+    "Vanishing residual zero spectral mass."
+  ],
+  "validation": {
+    "formula_tags": "RAD1-RAD18 consecutive and unique",
+    "math_delimiters": "Balanced display and inline delimiters",
+    "relative_links": "All resolve after writing this source JSON",
+    "hash_verification": "All used fixed-ref cache rows matched exact independently computed byte fingerprints",
+    "test_scope": "Metadata/structure validation and independent analytic proofs; no repeated optional numerical suite."
+  }
+}
