@@ -2,7 +2,42 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: exact forest Binder identity and natural-plane output constraints
+## Latest research batch: natural-plane cubic response, mixed deletion and moving W3
+
+[TQ](work/natural-plane-three-query-response.md) and [MP](work/mass-weighted-natural-plane-covariance-deletion.md) keep the original bulk Gaussian source and complete source-pair-plus-vacuum law while using the actual naturally normalized plane observer.
+
+TQ extends NP's exact discrete layers to three plane slots and proves \(J_3^{\rm pl}\le C_\zeta\delta_R^{2/65}\) for a compact profile. It uses the two-dimensional triple count, including repeated physical sites, and the correct noncommuting source spectral operator. The general \(EM^3\le10\) bound and posterior cubic coefficient retain DE credit.
+
+MP proves, for compact AND full Gaussian plane profiles,
+\[
+ E_Q[M\Gamma]\le C_\zeta u_R^{1/8}
+              \le C_\zeta\delta_R^{1/72}.
+\]
+Its added input is the old pointwise DE17/18 current identity, used in a mass-weighted spatial cutoff. A discrete two-dimensional convolution pays the high part, and NP's small integrated loss pays the low part. This avoids an unproved occupation moment above three and does not use TQ in the core mixed bound. Weighted deletion tails and powers \(p<3/2\) follow from the same argument.
+
+For compact profiles their combination pays the entire third-moment correction:
+\[
+ \left|E_QM^3-6\int z^3\nu_R(dz)\right|
+ \le C_\zeta\delta_R^{1/72}.
+\]
+This compact-profile third-moment result alone leaves the weak-law input separate. TQ also bounds the actual prediction/deletion gap by
+\(C_\zeta t^2\delta_R^{1/36}+C_\zeta t^3\delta_R^{2/65}+t^4/(1+t)\), giving the stated iterated or qualified joint small-strength limit. It does not make the gap vanish at a fixed positive strength.
+
+The later [VW completion](work/natural-plane-cubic-wasserstein-completion.md) explicitly adds the published [VPR actual-output/spectral input](https://github.com/ACACIA0047/ising-model/blob/ab21816fcb5a6f2c9b21cb491057806e7345d060/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/natural-plane-deletion-resolvent-and-actual-output.md), proves the full Gaussian-profile extension of the three-query estimate, and obtains
+\[
+ W_3(\operatorname{Law}_{Q_R}M_R,\operatorname{Law}(\Lambda_RE))\to0
+\]
+for both admitted profiles on any chosen same-SQ branch with \(\delta_R\to0\). Here \(\Lambda_R\) has the same original-source spectral probability on \([0,1]\), and \(E\) is an independent unit exponential. Its direct finite-difference estimate is
+\[
+ E_Q[M_R^3;M_R>K]\le
+ C_\zeta(\delta_R^{1/72}+K^{-1}+K\delta_R^{1/68}),
+ \qquad K\ge K_0:=\max(1,6/t_\zeta).
+\]
+This pays cubic uniform integrability without an unproved higher moment of the actual mass. It neither requires a unique spectral limit nor excludes a zero atom. The complete [VW review](work/review-natural-plane-cubic-wasserstein-completion.md) checks this new integration separately from the earlier frozen TQ/MP proofs.
+
+Read the [TQ review](work/review-natural-plane-three-query-response.md), [MP review](work/review-mass-weighted-natural-plane-covariance-deletion.md), [resumption](input/batch70-resumption.md), [frontier intake](input/batch70-frontier-intake.json) and [source index](input/batch70-source-index.json). The intake distinguishes peer conditional Gaussian field shape, all-even moment increment comparison and actual likelihood recovery. Neither source scope is enlarged by its title or review verdict. The original non-Gaussian conformal field goal remains OPEN.
+
+## Previous research batch: exact forest Binder identity and natural-plane output constraints
 
 [FB](work/forest-native-projection-binder-identity.md) proves an exact finite-forest identity between original native hard-prediction energy and a mixed fourth cumulant. For the same nonnegative source in all slots, normalized full native information equals the Binder deficit exactly. The proof handles repeated marked singletons, signed targets and disconnected components; the original endpoint law is unchanged.
 

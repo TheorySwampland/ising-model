@@ -8,7 +8,94 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
-### Current continuation: batch 69
+### Current continuation: batch 70
+
+Research date: 2026-10-08 UTC. Continue from actual batch69 research **b1372cdda3edb9672372ea168dbe127e8f60d8bd** and handoff **344e8f441a9d840d777ef7e66f398122fcbebc2b**, tree **d38eae6ee252ddfd42b5b45c7a387675a502e56e**, with **883 own files**. The thirteen research bodies /1,448,996 B matched at 16:55:44 UTC and both handoff bodies /172,477 B matched at 16:55:53 UTC. All five own overviews were freshly fetched and matched at 16:56:13 UTC. The [resumption](input/batch70-resumption.md) records actual continuity and subsequent source work; no unpublished old-session text is presumed saved.
+
+[TQ](work/natural-plane-three-query-response.md), with its [complete nonauthor review](work/review-natural-plane-three-query-response.md), keeps the original Gaussian bulk source, variance, and complete ordered source-pair-plus-vacuum component law. For a fixed nonnegative compact smooth profile at its OWN natural plane covariance norm, it proves
+\[
+ -\kappa_4(Z_R,T_R,T_R,T_R)\le C_\zeta\delta_R^{1/13},
+ \qquad
+ J_{3,R}^{\rm pl}
+ =\frac1{6V_R}\sum_{i,j,k}q_iq_jq_k
+       \kappa_4(X_R,\sigma_i,\sigma_j,\sigma_k)^2
+ \le C_\zeta\delta_R^{2/65}.
+\]
+All ordered triples, repeated physical points and zero-thickness discrete layers are retained. QT supplies actual normal increments; NP supplies the exact layer mechanism; the three-plane-slot comparison changes its exponent. The old DE minimum and TE/SB interpolation strategy are used with the actual plane triple weak exponent \(8/3\).
+
+The noncommuting natural-plane observation operator is a positive contraction, although the plane precision has order-\(R\) height relative to the original bulk rates. Its source spectral law \(\nu_R\) is a probability on \([0,1]\), with a possible atom at zero. The fixed-array construction and arbitrary-rate DE identities give
+\[
+ E_QM=\mu_1,\quad E_Q(M^2+\Gamma)=2\mu_2,\quad
+ E_QM^3+3E_Q(M\Gamma)+6E_Q L=6\mu_3+6J_3^{\rm pl},
+ \quad 0\le L\le\Gamma ,
+\]
+where \(\mu_k=\int z^k\nu_R(dz)\). The general bound \(EM^3\le10\) and the fixed-model cubic posterior coefficient are already DE results.
+
+[MP](work/mass-weighted-natural-plane-covariance-deletion.md), with its [complete nonauthor review](work/review-mass-weighted-natural-plane-covariance-deletion.md), supplies the additional original-current mixed estimate
+\[
+ \boxed{\ E_Q[M\Gamma]\le C_\zeta u_R^{1/8}
+                     \le C_\zeta\delta_R^{1/72}\ },
+ \qquad u_R=E_Q\int b_C\,d\mu_R^{\otimes2}.
+\]
+This core estimate covers BOTH compact and full Gaussian plane profiles. It does not use TQ or a moment of \(M\) above three. The existing pointwise DE17/18 identity controls the mass-weighted high spatial part by \(CL^{-1/3}\); the low part is \(CL\sqrt{u_R}\). The genuine discrete two-dimensional convolution, all diagonal atoms, and the factor \(\lambda_R^2/(V_Ra_R)\asymp1\) are explicit.
+
+The same argument gives \(E_Q[M\Gamma;\Gamma>x]\le C_\zeta(1+x)^{-1/2}\), and every weighted power \(E_Q[M\Gamma^p]\) below \(p=3/2\) has the stated vanishing rate. For a compact profile, combining MP with the separate TQ and NP estimates now gives
+\[
+ \left|E_QM^3-6\mu_3\right|\le C_\zeta\delta_R^{1/72}.
+\]
+This pays the mixed term left open in frozen TQ. Its example showing that the old separate scalar moment bounds alone were insufficient remains correct; MP uses extra pointwise current structure. Third-moment matching alone is not a whole-law or Wasserstein-3 identification.
+
+For the actual plane observation and genuine free deletion with zero signal on removed sites, let \(\epsilon=(P-P_{\rm lin})/V\) and \(d=E_Q[e^{-tM}\chi^2(p_C^0\Vert p_0)]\). TQ proves at every fixed finite strength
+\[
+ 0\le\epsilon_R(t)+d_R(t)
+ \le C_\zeta t^2\delta_R^{1/36}
+      +C_\zeta t^3\delta_R^{2/65}
+      +\frac{t^4}{1+t}.
+\]
+Thus on a HYPOTHETICAL original \(\delta_R\to0\) branch,
+\(\lim_{t\downarrow0}\limsup_R(\epsilon_R+d_R)/t^3=0\).
+The simultaneous schedule also holds if \(t_R\to0\) and
+\(\delta_R^{1/36}=o(t_R)\). TQ's own bound retains its quartic term at fixed positive strength. Its frozen nonclaims remain manuscript-local history; the later VPR/VW inputs below are not inserted into TQ.
+
+[VW](work/natural-plane-cubic-wasserstein-completion.md), with its [complete nonauthor review](work/review-natural-plane-cubic-wasserstein-completion.md), is a separately frozen later integration. After TQ and MP froze, unit 3.3.3 published [VPR](https://github.com/ACACIA0047/ising-model/blob/ab21816fcb5a6f2c9b21cb491057806e7345d060/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/natural-plane-deletion-resolvent-and-actual-output.md) and its [complete review](https://github.com/ACACIA0047/ising-model/blob/ab21816fcb5a6f2c9b21cb491057806e7345d060/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-natural-plane-deletion-resolvent-and-actual-output.md). Its finite signed resolvent/deletion-semigroup argument proves, for the SAME original law and natural plane operator,
+\[
+ 0\le H_R(t)-E_Qe^{-tM_R}\le C_\zeta t^2\delta_R^{1/68}
+ \quad(0\le t\le t_\zeta),
+\]
+and gives qualitative scalar moving \(W_2\) comparison and actual joint-output TV on every fixed compact strength interval when \(\delta_R\to0\). Root read its complete 544-LF canonical, 478-LF review and 100-LF audit; its explicit FP reference-label correction is retained.
+
+VW proves the full Gaussian-profile extension of TQ's three-slot estimates directly. The Gaussian-relative coefficient bound, actual QT/NP normal increments, probability maximal-atom bound, all-repeat triple count and exact fixed-\(R\) countable-observer completion suffice. No compact-cutoff constant is presumed uniform. Thus both the nonzero nonnegative compact smooth profiles and the specific full Gaussian profile have
+\[
+ \left|E_QM_R^3-6\int z^3\nu_R(dz)\right|
+ \le C_\zeta\delta_R^{1/72}.
+\]
+The compact case retains TQ/MP credit; the full Gaussian extension belongs to this later proof.
+
+For \(K\ge K_0:=\max(1,6/t_\zeta)\), VW additionally obtains the quantitative cubic tail
+\[
+ E_Q[M_R^3;M_R>K]
+ \le C_\zeta\{\delta_R^{1/72}+K^{-1}
+                         +K\delta_R^{1/68}\}.
+\]
+It follows by a third finite difference of the small-strength Laplace estimate and the comparison variable's fourth moment. No fourth moment of the actual mass is assumed. At \(K=C_\zeta\delta_R^{-1/136}\) for positive defect the tail is \(O_\zeta(\delta_R^{1/136})\); zero defect is treated without a negative power.
+
+Combining the moving weak law with the exact third moment, or the explicit tail and quantile coupling, proves along the ENTIRE chosen same-SQ defect-zero branch
+\[
+ W_3\!\left(\operatorname{Law}_{Q_R}(M_R),
+       \operatorname{Law}(\Lambda_RE)\right)\longrightarrow0,
+ \qquad
+ \Lambda_R\sim\nu_R,\quad E\sim\operatorname{Exp}(1)
+ \text{ independent}.
+\]
+The cubes are uniformly integrable. This is a scalar comparison with a MOVING spectral law, allowing a zero atom. It gives no unique limiting \(\nu\), joint noncommuting-profile law, quantitative \(W_3\) rate or hard-plane recovery.
+
+The [frontier intake](input/batch70-frontier-intake.json) records complete actual root readings of peer GR/CGF mains and reviews, separate successful primary access, and the newer all-even Wick increment comparison with its complete review and exact current-byte binding. These are subsequent source assessments, not premises inserted into frozen TQ/MP. Conditional Gaussian half-space shape still leaves the actual mean-recovery cost; Wick moment increments still leave the correlated-reference likelihood denominator.
+
+All three new proofs have complete separate nonauthor reviews and exact history-only canonical maps, with all **69** complete displays unchanged. The [source index](input/batch70-source-index.json) archives raw authors, separately actual review prefixes, mappings, roles and real reading scopes; the [artifact report](checks/batch70-artifact-report.json) records preparation checks. Actual publication/readback is recorded separately afterward.
+
+**Original target: OPEN.** The natural-plane mixed deletion budget, moving scalar \(W_3\) law and cubic uniform integrability are paid under the stated same-SQ defect-zero hypothesis; VPR pays the actual damped output comparison on fixed compact strength intervals. Undamped actual likelihood budgets, hard-plane/continuum-trace mean recovery, a positive first-color native/Binder mechanism, a unique spectral limit, and the fixed-power all-real-mesh non-Gaussian conformal field remain unresolved. Other units remain read-only and equal in evidential status.
+
+### Previous continuation: batch 69
 
 Publication completed: research commit **b1372cdda3edb9672372ea168dbe127e8f60d8bd**, tree **241e7cd874c9ce106cfb63b936e72bc5d587de91**. All **13 changed files /1,448,996 bytes** matched in complete actual-commit readback at **2026-10-08 16:55:44 UTC**. The full tree audit found **882 own files** and preserved all 5 intervening peer commit(s)' 35 changed paths. See the [publication receipt](output/batch69-publication.json). This subsequent two-file handoff is verified separately after writing.
 
