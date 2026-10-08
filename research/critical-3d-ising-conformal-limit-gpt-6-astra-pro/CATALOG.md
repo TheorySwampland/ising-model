@@ -1,12 +1,12 @@
 # Artifact catalogue
 
-Generated from the actual unit tree: 989 files. Inclusion indicates availability, not proof certification.
+Generated from the actual unit tree: 995 files. Inclusion indicates availability, not proof certification.
 
 [Research entry](ENTRY.md) | [Current status](output/status.md) | [Research registry](input/research-plan.json)
 
 Pending bundle members are described in the [recovery guide](input/recovery/README.md); they are not installed proof bodies.
 
-## Derivation and working note (231)
+## Derivation and working note (232)
 
 * [work/adaptive-overlap-defect-certificates.md](work/adaptive-overlap-defect-certificates.md)
 * [work/all-strength-gaussian-posterior.md](work/all-strength-gaussian-posterior.md)
@@ -153,6 +153,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/native-saturation-heterogeneity.md](work/native-saturation-heterogeneity.md)
 * [work/noise-percolation-sharpness.md](work/noise-percolation-sharpness.md)
 * [work/nonuniform-thermal-bootstrap.md](work/nonuniform-thermal-bootstrap.md)
+* [work/ns-critical-transversal-obstruction.md](work/ns-critical-transversal-obstruction.md)
 * [work/ns-residual-covariance-budget.md](work/ns-residual-covariance-budget.md)
 * [work/optimal-cut-allocation.md](work/optimal-cut-allocation.md)
 * [work/optimal-gaussian-completion.md](work/optimal-gaussian-completion.md)
@@ -386,7 +387,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [checks/ns-residual-covariance-budget-exact.json](checks/ns-residual-covariance-budget-exact.json)
 * [checks/restore_handoff_sources.py](checks/restore_handoff_sources.py)
 
-## Input and decision registry (101)
+## Input and decision registry (102)
 
 * [input/certificate/cube-star-margin-recipe.json](input/certificate/cube-star-margin-recipe.json)
 * [input/certificates/overlapping-square-separator.json](input/certificates/overlapping-square-separator.json)
@@ -456,6 +457,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/peer-audits/p17-full-block-hit-review.md.txt](input/peer-audits/p17-full-block-hit-review.md.txt)
 * [input/peer-audits/p17-lower-comparison-review.md.txt](input/peer-audits/p17-lower-comparison-review.md.txt)
 * [input/peer-audits/p17-publication-scope-review.md.txt](input/peer-audits/p17-publication-scope-review.md.txt)
+* [input/peer-audits/p18-cross-review.md.txt](input/peer-audits/p18-cross-review.md.txt)
 * [input/peer-audits/replica-localization-047b-source.txt](input/peer-audits/replica-localization-047b-source.txt)
 * [input/peer-audits/review-eighth-occupation-publication.json](input/peer-audits/review-eighth-occupation-publication.json)
 * [input/peer-audits/review-eighth-occupation-publication.md](input/peer-audits/review-eighth-occupation-publication.md)
@@ -513,7 +515,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/recovery/payload-17.b64](input/recovery/payload-17.b64)
 * [input/recovery/unavailable-rooted-contact.json](input/recovery/unavailable-rooted-contact.json)
 
-## Proof review (122)
+## Proof review (123)
 
 * [work/review-all-degree-schur-intake-and-budget.md](work/review-all-degree-schur-intake-and-budget.md)
 * [work/review-all-strength-original-target-cubic-budget.md](work/review-all-strength-original-target-cubic-budget.md)
@@ -587,6 +589,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/review-native-parity-saturation.md](work/review-native-parity-saturation.md)
 * [work/review-native-path-capacity-defect.md](work/review-native-path-capacity-defect.md)
 * [work/review-nonuniform-thermal-bootstrap.md](work/review-nonuniform-thermal-bootstrap.md)
+* [work/review-ns-critical-transversal-obstruction.md](work/review-ns-critical-transversal-obstruction.md)
 * [work/review-ns-residual-covariance-budget.md](work/review-ns-residual-covariance-budget.md)
 * [work/review-ordinary-fold-all-pair-transport.md](work/review-ordinary-fold-all-pair-transport.md)
 * [work/review-ordinary-fold-conditional-resampling.md](work/review-ordinary-fold-conditional-resampling.md)
@@ -678,7 +681,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/thermal-window-ledger.md](work/thermal-window-ledger.md)
 * [work/transitive-thermal-ledger.md](work/transitive-thermal-ledger.md)
 
-## Result and check report (174)
+## Result and check report (176)
 
 * [output/adaptive-overlap-defect-checks.json](output/adaptive-overlap-defect-checks.json)
 * [output/all-strength-gaussian-checks.json](output/all-strength-gaussian-checks.json)
@@ -780,6 +783,8 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [output/native-saturation-heterogeneity-checks.json](output/native-saturation-heterogeneity-checks.json)
 * [output/noise-percolation-obstruction-checks.json](output/noise-percolation-obstruction-checks.json)
 * [output/nonuniform-thermal-bootstrap-checks.json](output/nonuniform-thermal-bootstrap-checks.json)
+* [output/ns-critical-port-geometry-2026-10-08.json](output/ns-critical-port-geometry-2026-10-08.json)
+* [output/ns-critical-port-geometry-2026-10-08.md](output/ns-critical-port-geometry-2026-10-08.md)
 * [output/occupation-and-prediction-budgets-2026-10-08.json](output/occupation-and-prediction-budgets-2026-10-08.json)
 * [output/occupation-and-prediction-budgets-2026-10-08.md](output/occupation-and-prediction-budgets-2026-10-08.md)
 * [output/ordinary-fold-continuation-2026-10-08.json](output/ordinary-fold-continuation-2026-10-08.json)
@@ -855,7 +860,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [output/wire-transport-invariance-checks.json](output/wire-transport-invariance-checks.json)
 * [output/wired-source-bracket-checks.json](output/wired-source-bracket-checks.json)
 
-## Source record (164)
+## Source record (165)
 
 * [input/sources/adaptive-overlap-defect-certificates.json](input/sources/adaptive-overlap-defect-certificates.json)
 * [input/sources/all-strength-gaussian-posterior.json](input/sources/all-strength-gaussian-posterior.json)
@@ -956,6 +961,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/sources/native-prediction-and-occupied-domination.json](input/sources/native-prediction-and-occupied-domination.json)
 * [input/sources/native-saturation-heterogeneity.json](input/sources/native-saturation-heterogeneity.json)
 * [input/sources/nonuniform-thermal-bootstrap.json](input/sources/nonuniform-thermal-bootstrap.json)
+* [input/sources/ns-critical-port-geometry.json](input/sources/ns-critical-port-geometry.json)
 * [input/sources/ns-residual-covariance-budget.json](input/sources/ns-residual-covariance-budget.json)
 * [input/sources/ordinary-fold-all-pair-transport.json](input/sources/ordinary-fold-all-pair-transport.json)
 * [input/sources/ordinary-fold-conditional-resampling.json](input/sources/ordinary-fold-conditional-resampling.json)

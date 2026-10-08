@@ -1,0 +1,140 @@
+{
+  "unit": "Ising 3.3.1",
+  "batch": "P18",
+  "date": "2026-10-08",
+  "repository": "ACACIA0047/ising-model",
+  "allowed_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/",
+  "original_problem_sha256": "a9ead482a2ef0c25ef98f852dd90d1cfd8eb54ab8d0c89c5160ae47b522c8139",
+  "inspected_peer_source_commit": "82493f8bc3a68db1e1cbff2ad6d7195f9ac1cb04",
+  "published_p17_content": "ab7734f4ab627093577c92636c35452c23b169ed",
+  "published_p17_receipt": "25df46635032d00e6cc751fdb62e60e063d8937d",
+  "evidence": [
+    {
+      "path": "work/ns-critical-transversal-obstruction.md",
+      "bytes": 27787,
+      "LF": 507,
+      "sha256": "62a7614baff27f8d7ee8c04674a44c8f1245838891f9bf47053e011441442db2",
+      "git_blob": "09cd00efecb5db6e897916405dae649ed963923b"
+    },
+    {
+      "path": "work/review-ns-critical-transversal-obstruction.md",
+      "bytes": 28395,
+      "LF": 269,
+      "sha256": "a184dcac83be7cbf855ecb627ad3e8489e65b2cd8f73a2ad366e5126f88d90b2",
+      "git_blob": "4efe1ceb026b8a12924a521b92e3e21c7be6e821"
+    },
+    {
+      "path": "input/peer-audits/p18-cross-review.md.txt",
+      "bytes": 23748,
+      "LF": 253,
+      "sha256": "631ef8abd7b551d75ae1591f2b47c2fc8778ac259404f44d3c443944efd3ce44",
+      "git_blob": "65afcaeda67391a581ed17b241ab1469f0af6d0f"
+    },
+    {
+      "path": "input/sources/ns-critical-port-geometry.json",
+      "bytes": 11667,
+      "LF": 144,
+      "sha256": "a1996341554c0274611106d244bd2954b54b608fa46ee112f465c095b5dc9b27",
+      "git_blob": "aa2ae61acabc7bfe44c6e7b4317931e5d234a9c9"
+    }
+  ],
+  "roles": {
+    "survey_332_333": "Authored the original NC1-31 derivation; independently reconstructed the additional NC32-33 contribution after rereading the adopted HP proof.",
+    "survey_334_335": "Independently reconstructed the NC1-31 core, suggested NC6a and required the NC17 scale qualification, and contributed NC32-33. The cross-review explicitly labels the latter an author self-check.",
+    "survey_early_unit": "Complete independent nonauthor review of all final NC1-33, including NC6a, with no requested mathematical correction; exact frozen author bytes bound in the report.",
+    "root": "Read the whole frozen manuscript and both whole/segmented review records, independently reconstructed the new statements, and prepared the own-unit-only integration."
+  },
+  "proven_results": [
+    "Same-regular-class original Gaussian macro-endpoint mass >=p0 and nonjoined mass >=p0-delta.",
+    "Actual queried-path transversal certificate; its scalar one-path guarantee tends to zero; the RC entrywise envelope pays relative loss only with C L^4 delta.",
+    "Original-law same-record joint positive-capacity and actual-deletion lower certificate B_L, whose positivity is not proved.",
+    "One legal fixed-order critical cubic NS cylinder with exact strictly positive original mass and complete port statistics equal to the residual terminal squared correlation <=C/L^2; its mass is exponentially small.",
+    "Actual critical positive capacity of a straight segment is comparable to L/(1+sum g), without a power premise.",
+    "Full conditional prediction between the two specified undeleted parallel critical straight segments tends to zero for all integer scales, optimized over all nonnegative linear target blocks in both directions."
+  ],
+  "limits": [
+    "A small lower-certificate coefficient is not an upper bound on optimized random-port prediction.",
+    "The rare cylinder does not control its complementary expectation or refute a positive original NS average.",
+    "The undeleted straight-port theorem does not extend automatically to arbitrary random ports or residual-graph variances and gives no reversed vacuum-hit upper bound.",
+    "A positive B_L on the selected regular class would only yield that same-class amplitude; full-real-scale transfer remains separate.",
+    "No fixed pure power, full field law or mixed-moment limit, non-Gaussian limiting witness, complete final OS conjunction, or Möbius hierarchy is established."
+  ],
+  "obligations": {
+    "O1": "open",
+    "O2": "open",
+    "O3": "open",
+    "O4": "open",
+    "O5": "open"
+  },
+  "active_next_estimate": "Prove positive original-law joint port capacity and actual residual retention B_L, or an alternative direct original NS port lower bound. Do not substitute overall covariance retention or bare long-path geometry.",
+  "challenger": "Unchanged-reference dense count entropy; still missing its own quantitative lower estimate and physical/nonlinear or reflected bridge.",
+  "verification": {
+    "new_finite_enumeration": false,
+    "mathematical_review": "Complete independently reconstructed analytic proof, with explicit source depths and contributor roles.",
+    "consistency": {
+      "current_source": {
+        "blob_pins_checked": 454,
+        "dependency_paths_checked": 459,
+        "records_read": 68
+      },
+      "indexed_files": 995,
+      "local_markdown_links_checked": 2298,
+      "materialized_markdown_files_checked": 417,
+      "mode": "full_checkout",
+      "negative_controls": [
+        "direct promotion through CJN7",
+        "transitive promotion through raw monotonicity",
+        "dependency cycle",
+        "unknown dependency",
+        "missing proof path",
+        "duplicate identifier",
+        "empty active route",
+        "empty challenger",
+        "missing current proof",
+        "unqualified current record",
+        "unknown supplemental dependency",
+        "duplicate supplemental identifier",
+        "supplemental dependency cycle"
+      ],
+      "passed": true,
+      "registry": {
+        "claims": 155,
+        "claims_requiring_flagged_source": [
+          "DENSE_COUNT_ENTROPY_CONDITIONAL_RECOVERY",
+          "ENTROPY_CONDITIONAL_REFLECTED_RECOVERY",
+          "ORDINARY_FOLD_POSITIVITY_CONDITIONAL_AMPLITUDE"
+        ],
+        "current_records": 68,
+        "declared_dependency_edges": 370,
+        "declared_path_references": 565,
+        "obligations": 5,
+        "sources": 57,
+        "supplemental_claims": 44,
+        "supplemental_sources": 3,
+        "unresolved_supplemental_dependencies": [
+          "COLORED_REPRESENTATION",
+          "CRITICAL_BUBBLE",
+          "GHS_POSITIVE_FIELD",
+          "GKS_FINITE",
+          "MMS"
+        ]
+      },
+      "scope": "Declared metadata, materialized links, source pins and exact recovery bytes only. No analytic-proof certification or completeness of declared dependencies is claimed.",
+      "verified_recovery": {
+        "groups": 10,
+        "members": 46
+      }
+    },
+    "consistency_scope": "Structural, link, immutable input, registry and negative-control checks only; no automated mathematical certification.",
+    "p17_tests": "The already published P17 finite checks retain their own fixed finite scopes; they are not new tests of P18 critical asymptotic geometry."
+  },
+  "publication": {
+    "state": "prepared; no P18 ref update yet claimed",
+    "content_commit": null,
+    "parent_commit": null,
+    "tree_sha": null,
+    "immutable_readbacks": [],
+    "scope": "Only the allowed unit prefix will be changed. The actual latest parent and all outside-prefix non-tree SHA/type/mode entries must be verified before the nonforced expected-head update.",
+    "receipt_rule": "Record actual content publication only after successful update and immutable readbacks. A follow-up receipt cannot claim its own future enclosing SHA."
+  }
+}
