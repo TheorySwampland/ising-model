@@ -8,7 +8,22 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
-### Current continuation: batch 62
+### Current continuation: batch 63
+
+Research date: 2026-10-08 UTC. Resume actual batch62 research **456e79d7e1481c766cd131cf5f619b15e44b152f** and handoff **c59f67ce98a0957a00096e26ed4029b4907c80fa**, tree **98aa4f0bbfa46e753609dbd778ab8ab8f3ef3c78**, with **819 own files**. All 12 research bodies /1,267,742 bytes matched at 12:29:26 UTC; both handoff bodies /142,395 bytes matched at 12:29:40 UTC. Three intervening peer commits and 40 paths were preserved. The [resumption](input/batch63-resumption.md) uses this actual state.
+
+The [ED fourth-difference bound](work/fourth-cumulant-deletion-difference-bound.md) and [complete nonauthor review](work/review-fourth-cumulant-deletion-difference-bound.md) prove a finite dimension-free estimate. If \(S,T_C\) are the original and zero-embedded deleted weighted covariance matrices, \(B_C=S-T_C\), \(\Gamma_C=\operatorname{Tr}B_C^2\), and \(D_C\) is the difference of their negative fourth-cumulant tensors, then
+\[
+ \|D_C\|_{\rm HS}^2\le64\operatorname{Tr}(B_C^2S^2)
+                     \le64\|S\|_{\rm op}^2\Gamma_C .
+\]
+The proof needs both of the attributed normalized clock-character comparisons. It includes all repeated and deleted labels and does not assume \(B_C\) is positive semidefinite. The actual initial third-tensor production is bounded by this static budget. The full positive JD remainder has initial coefficient at most \(80\Lambda^2{\cal J}(0)+E_{\cal Q}\Gamma_C(0)^2\); the extra moment and a uniform positive-time interval remain unpaid.
+
+The [DC dose process](work/common-mark-independent-vacancy-covariance-process.md) and [separate nonauthor review](work/review-common-mark-independent-vacancy-covariance-process.md) derive the actual rational-mask Russo derivative, a direct all-Schwartz mean Lipschitz budget and common-mark uniform covariance concentration on each fixed bounded dose interval. The frozen proof retains CA's hypothesized same-SQ small-defect branch. It specifies covariance paths under shared mask marks, with a fresh free deletion kernel at every mask; no joint spin process is thereby defined.
+
+The [source index](input/batch63-source-index.json) archives both complete raw texts, separate actual raw-review prefixes and reversible maps. All 39 displays are unchanged. New DV-based quantitative dose improvements and later Gamma-moment exploration remain separate from these frozen proofs. Mean-screen identification, native positive capture, the EH/JD positive-time gate and the original non-Gaussian conformal-limit goal remain open.
+
+### Previous continuation: batch 62
 
 Publication completed: research commit **456e79d7e1481c766cd131cf5f619b15e44b152f**, tree **8a561ca33413eae5edf9f1956114fa9b5766078d**. All **12 changed files /1,267,742 bytes** matched in complete actual-commit readback at **2026-10-08 12:29:26 UTC**. The full tree audit found **818 own files** and preserved all 3 intervening peer commit(s)' 40 changed paths. See the [publication receipt](output/batch62-publication.json). This subsequent two-file handoff is verified separately after writing.
 

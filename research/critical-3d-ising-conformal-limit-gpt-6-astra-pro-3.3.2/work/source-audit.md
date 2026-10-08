@@ -2,6 +2,18 @@
 
 Audit date: 2026-10-06. Repository snapshot: **f0b3f4bdf6165b10c6b543626709258e0f2dc13d**. Existing research units were read only. This report is an input audit, not a certification of every inherited proof or a solution of the original problem.
 
+## Batch63 source audit: two clock characters and an actual product-law derivative
+
+[ED](fourth-cumulant-deletion-difference-bound.md) is root author work, independently reviewed by occupied_proof_review in the [complete ED review](review-fourth-cumulant-deletion-difference-bound.md). [DC](common-mark-independent-vacancy-covariance-process.md) is frontier_intake and root author work, independently reviewed by branch_energy_audit in the [complete DC review](review-common-mark-independent-vacancy-covariance-process.md). Source intake and prior author roles are disclosed per manuscript; root's reading is author-side and no peer unit has a higher evidentiary rank.
+
+ED credits the defect unit's complete signed-energy-product.md and its review for the finite normalized character comparison. Both author and reviewer completely read the 303- and 163-LF sources and their fixed path identities. The author additionally read the 439-LF clock-response synthesis for bounded overlap/context; the reviewer did not recertify that context or claim it as a new premise. The old local higher-response constants at positive inserted couplings are not substituted for a zero-field observation estimate. JD/EH and the precise NW zero-field scale budget retain their actual prior scopes.
+
+DC adopts CA's actual independent rational plane law, global original potentials and declared same-SQ variance statement. Its author freshly read CA350 and review322 and the necessary SD1--151. Its nonauthor reviewer retains the immediately preceding complete CA/review reading from CG and separately rechecks the relevant global potential and Schwartz ranges. CG's new all-order and distribution-space assertions are orientation only, not DC premises.
+
+The [source index](../input/batch63-source-index.json) archives the complete raw author manuscripts, both separately actual full raw-review prefixes and both exact reversible maps. ED's actual map retains a historical author-reading field ending 'not an input of CG'; its final review explicitly clarifies that this is the earlier source-reading label and that signed uniqueness is not an ED premise either. No old record is silently rewritten.
+
+The newly read DV variance theorem, FH plane-Hilbert intake and QD quantitative/log-dose manuscript remain later work. Their potentially useful stronger conclusions are not retroactively inserted into ED or DC. Every peer file and every frozen predecessor remains unchanged, and the original target remains open.
+
 ## Batch62 source audit: two separate compositions with retained source credit
 
 [JI](true-output-radial-and-divergence-identities.md) is branch_energy_audit author work after root's question direction; occupied_proof_review provides its [complete nonauthor review](review-true-output-radial-and-divergence-identities.md). [CG](independent-vacancy-schwartz-gaussianization.md) is root author work; branch_energy_audit provides its [separate complete nonauthor review](review-independent-vacancy-schwartz-gaussianization.md). Roles are specific to each manuscript. No investigator independently certifies a proof it authored, and no unit's label confers priority over another unit's proof.

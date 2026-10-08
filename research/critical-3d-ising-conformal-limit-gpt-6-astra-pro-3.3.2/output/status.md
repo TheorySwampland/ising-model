@@ -2,6 +2,38 @@
 
 Updated: 2026-10-08. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch63 status: a static fourth-tensor budget and a specified covariance dose path
+
+The [ED proof](../work/fourth-cumulant-deletion-difference-bound.md) and [review](../work/review-fourth-cumulant-deletion-difference-bound.md) retain the true zero-field induced complement and the full ordered index sums. Write \(L=-\kappa_{4,H}\), \(L_C=-\kappa_{4,H\setminus C}\), \(D_C=L-L_C\), with all signal coordinates weighted by \(\sqrt q\). Both normalized clock characters yield
+\[
+ 0\le (D_C)_{ijkl}\le2\min(a+b,a+c,b+c),
+\]
+where \(a=S_{ij}S_{kl}-(T_C)_{ij}(T_C)_{kl}\) and b,c are the other pairings. The elementary bound \(\min(a+b,a+c,b+c)^2\le4(ab+ac+bc)/3\) and the four-index contractions give
+\[
+ E_{\cal Q}\|D_C\|_{\rm HS}^2
+ \le64\Lambda^2 E_{\cal Q}\Gamma_C(0).
+\]
+This static inequality passes through exactly the inherited EH/NW iterated limsups. It does not differentiate an infinite-volume expression or prove a nonzero time interval.
+
+In each fixed finite original output experiment, the weighted third-cumulant difference starts at zero, and its derivative in the output coordinate at zero is \(-D_C\). Thus its source-weighted squared-norm production coefficient equals \(E_{\cal Q}\|D_C\|_{\rm HS}^2\). For the complete positive remainder \({\cal A}_+(t)\) identified in JD, ED proves
+\[
+ \lim_{t\downarrow0}\frac{{\cal A}_+(t)}t
+ \le80\Lambda^2{\cal J}(0)+E_{\cal Q}\Gamma_C(0)^2 .
+\]
+The cross quadratic form need not be nonnegative pointwise; the proof uses its absolute Gaussian expectation and a trace-norm bound. The extra second moment and higher-time uniformity are not suppressed.
+
+The [DC proof](../work/common-mark-independent-vacancy-covariance-process.md) and [review](../work/review-common-mark-independent-vacancy-covariance-process.md) use shared independent uniforms to specify \(B_\alpha=\{i:U_i\le\alpha q_i/(1+\alpha q_i)\}\). With all normalizations fixed, the actual mean covariance satisfies
+\[
+ m'(\alpha;c,d)=\sum_i\frac{q_i}{(1+\alpha q_i)^2}
+ E\!\left[C_{B_\alpha^{-i}\cup\{i\}}(c,d)
+                -C_{B_\alpha^{-i}}(c,d)\right].
+\]
+A fresh-domain one-hole estimate pays its absolute derivative by original full-graph potentials. The old integer-translate envelope makes that bound uniform for every fixed Schwartz pair on the original SQ list. Positive-pair covariance paths are monotone; a finite deterministic grid converts the retained separate-dose variance bound into uniform path concentration. Signed pairs use four positive pairs, and a fixed Schwartz cutoff is removed after the scale limit.
+
+For a fixed finite family, the actual means are bounded Lipschitz positive semidefinite matrix curves and admit uniformly convergent subsequences. Their limits are not identified. The common marks define the masks and their covariance functions, not a cross-dose joint law of the fresh spins. DC's frozen concentration theorem still explicitly assumes CA's hypothetical same-list vanishing-defect branch; later removal of that premise requires a separately reviewed composition.
+
+The original mean-screen zero tail, susceptibility-scale native event, EH/JD positive-time estimate, fixed pure-power normalization and full non-Gaussian conformal field remain open. These static and process results retain their exact scopes.
+
 ## Batch62 status: exact output reformulations and conditional all-moment field control
 
 The [JI manuscript](../work/true-output-radial-and-divergence-identities.md) and [review](../work/review-true-output-radial-and-divergence-identities.md) retain the true original output density, original source-pair-plus-vacuum law and the full weights \(\rho_C=W_X(C)(Z_{H\setminus C}(h)/Z_H(h))^2\). With \(\xi=\sqrt Q\,\sigma\), \(Y_t=t\xi+\sqrt t\,Z\), \(d\) the number of positive-rate coordinates and \(q_{\rm tot}=\sum q_i\), the exact centered radial score is

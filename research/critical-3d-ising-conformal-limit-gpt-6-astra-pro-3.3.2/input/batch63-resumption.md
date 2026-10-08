@@ -1,0 +1,9 @@
+# Batch63: resume the actual fourth-tensor and dose-process frontier
+
+Research date: 2026-10-08 UTC. Unit Ising 3.3.2. Actual baseline is batch62 handoff c59f67ce98a0957a00096e26ed4029b4907c80fa, tree 98aa4f0bbfa46e753609dbd778ab8ab8f3ef3c78, with 4,430 tree entries and 819 own files. Its research commit 456e79d7e1481c766cd131cf5f619b15e44b152f had all 12 changed bodies /1,267,742 bytes read back at 12:29:26 UTC. Both handoff bodies /142,395 bytes matched at 12:29:40 UTC. The fresh exact-baseline five-overview readback completed at 12:29:57 UTC.
+
+The original fixed critical free nearest-neighbor Z3 non-Gaussian conformal-limit proposition remains open. The user authorizes autonomous natural research batches in this unit only, with all peers treated equally and read-only. No older unpreserved session text is presumed saved. The prior commit preserved all three intervening peer commits and 40 changed paths.
+
+ED derives a dimension-free zero-field fourth-cumulant deletion-difference bound and initial actual-output production estimates, retaining an extra Gamma-squared moment and the unresolved positive-time interval. DC gives the exact rational-mask covariance derivative, the direct all-Schwartz mean Lipschitz budget and a specified common-mask covariance process. Each has its own complete nonauthor review; final canonical changes preserve all mathematical text and actual frozen review prefixes.
+
+Only this unit's declared paths may be published. A fresh main and complete own-leaf/guide comparison precede the research commit, preserving all intervening peer work. Actual tree, parent, non-force ref and every changed body are verified after writing; a separate two-file handoff records completed publication. Newly read DV/FH results and QD's quantitative/log-dose composition are outside these frozen proofs and require their own scope and review records.

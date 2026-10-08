@@ -1,5 +1,15 @@
 # Reproducible finite mathematical checks
 
+## Batch63: fourth-tensor and common-dose process proofs
+
+The [ED nonauthor review](../work/review-fourth-cumulant-deletion-difference-bound.md) independently reconstructs ED1--ED19. It verifies the normalized two-character clock comparison, zero-embedded deleted slots before any repeated-charge cancellation, the three-pair minimum, all twelve contractions into Tr(B^2 S^2), and the constant 64 without matrix commutation. It then checks the original-output initial K-square coefficient, the full signed quadratic expansion, its actual positive part, and the 16-plus-64 estimate with the extra E Gamma^2 retained.
+
+The [DC nonauthor review](../work/review-common-mark-independent-vacancy-covariance-process.md) reconstructs DC1--DC20. It distinguishes the exact Bernoulli derivative from an arrival hazard, proves uniform convergence of countable derivative series at fixed scale, checks the global original potential needed by translated Schwartz envelopes, and derives the monotone-grid and signed/cutoff consequences for covariance paths only.
+
+Both complete raw verdicts are PASS with no required mathematical or scope repair. Canonical ED changes only raw3/234; canonical DC adds only explicit history/navigation paragraphs. All 39 displayed formulas and all mathematical assumptions and limit orders are preserved. Both actual raw-review prefixes are retained byte for byte before the complete final binding appendices. ED's appendix clarifies one historical CG source-reading label in the unchanged map; that label is neither a new ED premise nor a mathematical correction.
+
+No numerical search, simulation or arbitrary-matrix test supplies the proofs. The [artifact report](batch63-artifact-report.json) and [source index](../input/batch63-source-index.json) distinguish exact preservation, mathematical review and later actual publication/readback.
+
 ## Batch62: complete JI and CG nonauthor reviews
 
 The [JI review](../work/review-true-output-radial-and-divergence-identities.md) checks all JI1--JI16, the fixed-output density derivative, escort curvature, Hessian symmetry, both integrations by parts, exact original-source score balance and the unsigned covariance remaining under component-dependent energy. It keeps zero intrinsic weights, deleted signal coordinates and the empty observation set explicit. It does not treat a curvature lower bound as the missing upper estimate.

@@ -2,7 +2,15 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: actual output identities and all Schwartz Gaussianizing moments
+## Latest research batch: fourth-cumulant deletion differences and a common-mask covariance process
+
+[ED](work/fourth-cumulant-deletion-difference-bound.md) proves a dimension-free Hilbert--Schmidt bound for the zero-field fourth-cumulant difference between the original free model and its actual induced deletion. The key step combines both normalized four-state character inequalities before summing the four indices. It controls the initial creation of the third-cumulant difference under the genuine Gaussian output. The [complete review](work/review-fourth-cumulant-deletion-difference-bound.md) checks the constant 64, all repeated/deleted labels and the absolute trace-norm estimate for the actual positive part. A separate second Gamma moment and uniform positive-time control remain open.
+
+[DC](work/common-mark-independent-vacancy-covariance-process.md) specifies one monotone coupling of the original rational masks over dose, proves the exact product derivative and pays the mean Lipschitz bound for every fixed Schwartz pair. It upgrades the retained CA separate-dose concentration to uniform concentration of the covariance path on bounded intervals of that hypothesized branch. The [separate review](work/review-common-mark-independent-vacancy-covariance-process.md) checks countable masks, derivative convergence, signed-source reduction and the order of limits.
+
+The full [source archive](input/batch63-source-index.json) distinguishes author roles, exact raw objects and actual independent reviews. The new results leave the original covariance means and non-Gaussian conformal-limit problem unresolved. Later stronger variance inputs are handled in separate new work.
+
+## Previous research batch: actual output identities and all Schwartz Gaussianizing moments
 
 Batch62 publishes two separately reviewed results. [JI](work/true-output-radial-and-divergence-identities.md) derives exact radial and weighted-divergence identities for the genuine EH/JD output experiment. It also identifies the source-summed mean-score cancellation and the component-dependent covariance term left after inserting the deletion energy. The [review](work/review-true-output-radial-and-divergence-identities.md) checks all finite integration-by-parts boundary terms and the actual source normalization. Positive-time control remains open.
 
