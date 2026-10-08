@@ -4,6 +4,8 @@ Research date: 2026-10-08. This note retains the physical spin orientations that
 
 The finite-amplitude comparison of the two entire straight-line ground states remains unproved. The conditional-color calculation below identifies the extra orientation entropy and gives uniform local bounds for it, while an exact cube shows why that term cannot simply be omitted.
 
+The later [physical-color transport theorem](homogeneous-physical-color-transport.md) retains all physical orientations and bounds the sum of both relative entropies for the homogeneous unit shift by \(O_{\beta,K,R}(\log(L+1))\) on a slice strip of fixed depth range \(0\le r\le R\) and transverse half-width \(L\). The same bound is uniform in finite segment length and amplitude \(0\le\theta\le1\). Uniform entropy bounds for the infinite strip and complete physical plane remain open.
+
 ## Endpoint energy estimate
 
 Use the folded straight twist and the notation of [boundary-step-response.md](boundary-step-response.md):

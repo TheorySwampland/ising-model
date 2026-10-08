@@ -4,6 +4,8 @@ Research date: 2026-10-08. This note obtains an exact profile-transport identity
 
 These are actual critical-model estimates. They do not prove the physical vector's second inverse-gap moment. The distinction is precise: the response is integrated over the softened boundary step, and the coupling estimate concerns the folded allocation variable, not the ratio of physical ground-state amplitudes.
 
+The later [physical-color transport theorem](homogeneous-physical-color-transport.md) uses a majority-root coupling to lift ordered allocations to physical spins. For the homogeneous unit shift, it bounds the sum of both physical-spin relative entropies by \(O_{\beta,K,R}(\log(L+1))\) on a fixed-depth slice strip with transverse half-width \(L\), uniformly also in finite segment length and amplitude \(0\le\theta\le1\). The displayed depth dependence remains; uniform entropy bounds for the infinite strip and complete physical plane remain open.
+
 ## Folded specification
 
 Use the half-space graph
