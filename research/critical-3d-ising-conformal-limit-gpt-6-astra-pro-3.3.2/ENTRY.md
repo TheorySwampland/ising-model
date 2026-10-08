@@ -10,6 +10,8 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ### Current continuation: batch 66
 
+Publication completed: research commit **e76467d5a6175214f95206943c43c9bf968512b2**, tree **f7d5316fdc91956765fcf6bdb0590138ecdd5ef9**. All **12 changed files /1,347,520 bytes** matched in complete actual-commit readback at **2026-10-08 14:35:31 UTC**. The full tree audit found **852 own files** and preserved all 8 intervening peer commit(s)' 46 changed paths. See the [publication receipt](output/batch66-publication.json). This subsequent two-file handoff is verified separately after writing.
+
 Research date: 2026-10-08 UTC. Resume actual batch65 research **ebe4a0425b21ac8a2e304eb44310bc9c5cdeb846** and handoff **2ef69dde1fe7a2c71a3c17b3650cab91b422fd8c**, tree **44015693e1982c5dc07cef0348c0c167141060a5**, with **845 own files**. All 14 research bodies /1,288,577 bytes matched at 13:49:26 UTC; both handoff bodies /160,038 bytes matched at 13:49:36 UTC. The [resumption](input/batch66-resumption.md) uses these actual records.
 
 [GX](work/gaussian-reference-gluing-actual-deletion-likelihoods.md), with its [complete nonauthor review](work/review-gaussian-reference-gluing-actual-deletion-likelihoods.md), combines peer DO's uniform matched-density theorem for genuine free domains with GE's original-current exponential tail. For two actual outputs, their own Gaussian references are intermediate measures; their physical likelihood ratio retains the actual denominator. The finite comparison is
