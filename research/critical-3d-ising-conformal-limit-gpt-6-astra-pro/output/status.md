@@ -109,18 +109,43 @@ Current obligations, source qualifications, claim dependencies and route decisio
 * Historical P16 inventory proposals, original read dates and frozen pending-review labels remain visible. Current source records resolve actual adopted paths and separately completed reviews; no new own archive is assigned an invented prior commit.
 * More recent charged-skeleton, native nonlinear/accepted-domain, Gaussian-channel and vacuum-square publications are separate follow-up readings, not hidden premises of this completed bounded batch.
 * P26: AN28? averaged native-to-actual-NS transport and IP27? uniform conditional-prefix information upper bound are unproved. IP is a lower information cost on exactly IP-H; SG/RG refute only their specified absolute-rung majorant, not the actual posterior or critical cubic model. All five original obligations remain open.
+* P27: IH/UF derive information on the original pre-separation prefix and pay only the normal-completion remainder. They do not upper-bound the successful predictable cost. AD uses actual deleted-graph alternate paths and keeps the source ratio. CB pays coarse original-count entropy only; its fine-count/overflow conditional KL and the original entropy premise remain unproved. The current conditional-recovery flag is the unproved entropy premise, not a newly asserted CJN defect. All O1-O5 remain open.
 
 ## Current route
 
 **Active:** Original NS single-stop actual-active-pool positive capture in the prescribed critical Gaussian sourced-plus-vacuum experiment
 
-**Next:** Target one actual-model later-prefix or residual-energy estimate under the unchanged full Gaussian original NS law. On the same IP-H small-deficit family, selected initial four-mark densities are controlled but the mean conditional pre-separation prefix KL is at least log(1/delta)-C, including fixed macroscopic sectors; a uniform conditional KL upper bound would suffice for an H-scale floor and is unproved. Alternatively prove a genuinely averaged transport from original native trial support/covariance to actual D_beta,H_beta, with the probability/source weights paid. The pointwise native bridge is now disproved; its nearest-neighbor cylinder is exponentially rare and already has O(R^-3) source response, so it does not settle the macroscopic averaged question. AN native capacity may vanish. Retain P25 finite-terminal error C min(1,sqrt(lambda_R)/R); only if lambda_R/R^2->0 on the same sequence may positive capture reduce to the infinite component. After P25/P26 auxiliary progress, further initial-moment bounds, finite derivative counts or fixed-topology examples are not the next primary task. Any positive H-scale result still needs the original all-real/full-field/full-moment and conformal obligations.
+**Next:** Pay the actual successful-prefix cost C_R(B)=E_P 1_B sum_(k<T) (r_k/Gxy)dBer(phat_k||p_k) under the unchanged original Gaussian NS law, preferably on a fixed positive-response-mass macroscopic initial sector. IH proves mass-one stopped likelihood and C_R(B)<=m eta_B I_R(B)<=C_R(B)+Gamma(B)log2; UF pays the retained normal-completion remainder by actual l<=delta. On the same exact IP-H hypothetical small-deficit family the cost must grow at least m eta_B log(1/delta)-C. AD gives a concrete actual-H influence/detour upper functional with articulation cancellations; a sublogarithmic upper estimate would contradict that branch, but is unproved. Do not replace the four evolving source normalizers or late r/G weight by an ordinary query count, vacuum reset or initial moment. A correctly averaged actual D_beta,H_beta energy transport remains another estimate within the same NS route. P25 finite-terminal error and P26 possibly vanishing native capacity retain their stated conditions. A selected-scale witness would still need all-real normalization, full field/moment and conformal transfers.
 
-**Challenger:** Original-plane high-branch-density count entropy at the unchanged growing horizon: H_dense=sum mu_dense(k) log_+(mu_dense(k)/q_k)=o(log(1/delta_R)) for each fixed L. Keep the original unconditioned q reference and outer-volume-before-R-before-L order. C/LB prove the reduction; FC shows that a graph-uniform product of projected mixed-source means cannot close the remaining comparison. Even the entropy premise gives only clearing/reflected linear recovery and still needs an independent appropriate physical/nonlinear or reflected gap.
+**Challenger:** Original-plane high-branch-density count entropy at the unchanged growing horizon, keeping fixed L, original unconditioned q, unrenormalized mu_dense and outer-volume-before-R-before-L order. P27 CB pays original-q coarse-bin entropy by one-quarter loglog(1/delta)+C_L for N~log(1/delta)^(1/4) bins plus overflow. The original H_dense=o(log(1/delta)) target is now equivalent to the unproved weighted within-bin conditional KL rate; this includes every integer count and the full overflow-bin entropy. No allocation or accepted-history reference replaces q. Even the original entropy premise gives only its qualified clearing/reflected linear recovery and still needs the appropriate independent physical/nonlinear or reflected positive gap.
 
 **Parked:** The ordinary-fold Gamma interface and its separated/all-pair/resampling refinements are preserved as available background, not a second active route. CR19 common-past loss and the complete critical-box transport remainder remain open; delta>=4 b_beta Gamma is one-sided. The global same-source A_w<=2delta_w and accepted-history entropy candidate also remain open. Generic coefficient-one group/root inverse conjectures and optional topology enumeration are not the active task. Native, augmented, collision, NS and allocation laws stay distinct. All O1/O2/O4/O5 retain their separate obligations.
 
 ## Current proof map
+
+### Original NS predictable prefix information
+
+Original single sourced-plus-vacuum NS law and the independent original target pair; fixed finite connected ferromagnets and every fixed real critical full-Gaussian scale. Proper pre-separation likelihood, exact nonnegative Bernoulli entropy chain and additive equivalence use no H envelope. Necessary logarithmic growth and a sufficient sublog criterion use exactly IP-H and retain positive-mass initial sectors.
+
+[Proof](../work/ns-predictable-prefix-information.md) | [Source record](../input/sources/ns-predictable-prefix-information.json). written derivation prepared for publication; complete independent nonauthor review of exact frozen bytes. No mathematical program or original O1-O5 closure.
+
+### Original NS normal-completion information budget
+
+Same original marked pre-separation prefix law as IH, with 0<delta<=1/2. Normal completion has joint density z=1_Ec G_Htau(x,y)/Gxy<=1, mass1-l, and a conditional-history remainder paid by actual ordinary deletion loss l<=delta. No success-cost upper bound or reverse-KL estimate.
+
+[Proof](../work/ns-normal-completion-information-budget.md) | [Source record](../input/sources/ns-normal-completion-information-budget.json). written derivation prepared for publication; complete independent nonauthor review of exact frozen bytes. No mathematical program or original O1-O5 closure.
+
+### Actual NS articulation and detour information bounds
+
+Actual feasible residual source and actual query-deleted H. Finite homogeneous positive-coupling graphs and fixed-prefix critical Z3 passage. Nonseparating bridges and articulation-separated off-route queries have zero local cost; actual alternate-path length controls the displayed Bernoulli information. The integrated upper functional retains the late r/Gxy weight and can be infinite.
+
+[Proof](../work/ns-articulation-detour-information.md) | [Source record](../input/sources/ns-articulation-detour-information.json). written derivation prepared for publication; complete independent nonauthor review of exact frozen bytes. No mathematical program or original O1-O5 closure.
+
+### Original plane-count coarse entropy payment
+
+Original critical opposite bulk profiles w=u+v, original unconditioned plane count q, and the unrenormalized high-branch positive-contact submeasure. Fixed L on precisely the HE selected vanishing-deficit branch; outer volume before R before L. Coarse-bin entropy is paid by a quantitative original-q probability lower bound; all within-bin and overflow conditional count entropy remains unpaid.
+
+[Proof](../work/plane-count-coarse-entropy.md) | [Source record](../input/sources/plane-count-coarse-entropy.json). written derivation prepared for publication; complete independent nonauthor review of exact frozen bytes. No mathematical program or original O1-O5 closure.
 
 ### Original NS conditional prefix information
 

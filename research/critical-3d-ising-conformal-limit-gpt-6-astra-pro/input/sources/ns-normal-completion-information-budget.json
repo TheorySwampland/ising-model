@@ -1,0 +1,85 @@
+{
+  "unit": "Ising 3.3.1",
+  "batch": "P27",
+  "date_utc": "2026-10-08",
+  "obligations": [
+    "O3"
+  ],
+  "scope": "Same original marked pre-separation prefix law as IH, with 0<delta<=1/2. Normal completion has joint density z=1_Ec G_Htau(x,y)/Gxy<=1, mass1-l, and a conditional-history remainder paid by actual ordinary deletion loss l<=delta. No success-cost upper bound or reverse-KL estimate.",
+  "results": [
+    "UF3-7: the failed joint submeasure is dominated by original P_O and has mass1-l; normalized TV<=l and KL<=log(1/(1-l)).",
+    "UF8-12: the retained failed conditional-history remainder R_R(B)<=R_R<=(1-l)log(1/(1-l))<=l<=delta. The exact mixture retains this term."
+  ],
+  "roles": "Root authors AD, co-contributes to IH, integrates the batch and reads all four complete mathematical manuscripts. p26_native authors IH and UF; p26_allocation authors CB. p26_review independently reconstructs all four complete proofs without authoring their theorem steps. Its preliminary scope warnings and editorial qualifications are not separate review votes. Frozen author-stage scratch/pending language records writing history; the bound complete review and these source records govern adoption.",
+  "author_scratch_name": "p27-native-failure-budget.md",
+  "internal_inputs": [
+    {
+      "path": "work/ns-predictable-prefix-information.md",
+      "bytes": 26198,
+      "LF": 420,
+      "sha256": "dfc1b428c981d08ccbaad729e89b4584d65df1e51383f74f860dca982fe11a19",
+      "git_blob": "20a46f1520944cf769ff1b7f05be05c2660df841",
+      "publication_context": "Same P27 batch; exact blob bound before publication, no invented older commit.",
+      "reading_scope": "Actual author/reviewer scope is itemized in the complete P27 review and the manuscript provenance. An inherited primary audit is not claimed as a fresh whole-paper reading."
+    },
+    {
+      "path": "work/ns-conditional-prefix-information.md",
+      "bytes": 19400,
+      "LF": 490,
+      "sha256": "c95d057fcb94b351d8d6137bc276bf5fb9b77c7d856ed52b22afcb0b89d740fb",
+      "git_blob": "4bfd30235d994c7bf39717ea43abd9be8f0f9048",
+      "commit": "3af9258c2ed93a138785e390683f4e04a6a35bc3",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/3af9258c2ed93a138785e390683f4e04a6a35bc3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-conditional-prefix-information.md",
+      "reading_scope": "Actual author/reviewer scope is itemized in the complete P27 review and the manuscript provenance. An inherited primary audit is not claimed as a fresh whole-paper reading."
+    },
+    {
+      "path": "work/ns-two-color-source-extinction.md",
+      "bytes": 25476,
+      "LF": 475,
+      "sha256": "00037fab80f2b801e7df54305e346d9c0df03be53f3786bdf8050684da154c1a",
+      "git_blob": "856a4607086825f041d1aa055ded9d78caf8a3f5",
+      "commit": "3af9258c2ed93a138785e390683f4e04a6a35bc3",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/3af9258c2ed93a138785e390683f4e04a6a35bc3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-two-color-source-extinction.md",
+      "reading_scope": "Actual author/reviewer scope is itemized in the complete P27 review and the manuscript provenance. An inherited primary audit is not claimed as a fresh whole-paper reading."
+    },
+    {
+      "path": "work/killed-source-critical-passage.md",
+      "bytes": 17637,
+      "LF": 146,
+      "sha256": "02442e4616a29df4418a4bb0e3f8c465c247ae44a659abf51932d4240da0e6eb",
+      "git_blob": "4a6364627a0be2342d4c55373f211c8c0470926e",
+      "commit": "3af9258c2ed93a138785e390683f4e04a6a35bc3",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/3af9258c2ed93a138785e390683f4e04a6a35bc3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md",
+      "reading_scope": "Actual author/reviewer scope is itemized in the complete P27 review and the manuscript provenance. An inherited primary audit is not claimed as a fresh whole-paper reading."
+    }
+  ],
+  "primary_sources": [],
+  "primary_scope": "No new external primary theorem or whole-paper audit. Critical/current and clearing inputs retain the explicitly inherited source qualifications; the new elementary steps are proved completely.",
+  "verification": {
+    "proof": "work/ns-normal-completion-information-budget.md",
+    "whole_nonauthor_review": "work/review-p27-predictable-information.md",
+    "review_record": "input/peer-audits/p27-proof-review.json",
+    "files": {
+      "work/ns-normal-completion-information-budget.md": {
+        "bytes": 8590,
+        "LF": 170,
+        "sha256": "131f3332e704805d75756d68506d65b93d680df3a1a62e47d3fb6db22ec82ce5",
+        "git_blob": "f55dd2cb2b9f5d8e692660f39f8c609b99ac1bce"
+      },
+      "work/review-p27-predictable-information.md": {
+        "bytes": 39843,
+        "LF": 210,
+        "sha256": "6ba6ea70a4f8c3bb7bb55450dc3ce0338c6e7d2deadc826c0d28dc1964e7e038",
+        "git_blob": "0c8cd1da57bdc00aa4d9b0f4354eede16c89c045"
+      },
+      "input/peer-audits/p27-proof-review.json": {
+        "bytes": 10236,
+        "LF": 193,
+        "sha256": "3fa27a0f7449d8d08d6a0042340256f434a1664a7b4a405c4fc7f302d9d44cb7",
+        "git_blob": "e53f89f18b789b91f20bb53d37b3f4716d59f0aa"
+      }
+    },
+    "mathematical_program": "None. Analytic full-proof review; identity and metadata checks are separate."
+  },
+  "remaining": "No original positive amplitude, no complete non-Gaussian conformal field limit, and no O1-O5 closure."
+}

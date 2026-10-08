@@ -1,0 +1,97 @@
+{
+  "unit": "Ising 3.3.1",
+  "batch": "P27",
+  "date_utc": "2026-10-08",
+  "obligations": [
+    "O3"
+  ],
+  "scope": "Original critical opposite bulk profiles w=u+v, original unconditioned plane count q, and the unrenormalized high-branch positive-contact submeasure. Fixed L on precisely the HE selected vanishing-deficit branch; outer volume before R before L. Coarse-bin entropy is paid by a quantitative original-q probability lower bound; all within-bin and overflow conditional count entropy remains unpaid.",
+  "results": [
+    "CB3-10: the inherited plane-source backward-resolvent bound, together with a positive amount of bounded spectral mass, gives a uniform compact density lower bound for its comparison law.",
+    "CB11-16: Bernstein approximation with all coefficient costs paid transfers this to original q bins; N_R is of order log(1/delta_R)^(1/4) and overflow has a positive lower mass.",
+    "CB17-21: H_coarse<=(1/4)loglog(1/delta_R)+C_L; H_dense and the original-q weighted within-bin KL differ by at most this paid term plus1/e. Sublogarithmic fine-count control is still open."
+  ],
+  "roles": "Root authors AD, co-contributes to IH, integrates the batch and reads all four complete mathematical manuscripts. p26_native authors IH and UF; p26_allocation authors CB. p26_review independently reconstructs all four complete proofs without authoring their theorem steps. Its preliminary scope warnings and editorial qualifications are not separate review votes. Frozen author-stage scratch/pending language records writing history; the bound complete review and these source records govern adoption.",
+  "author_scratch_name": "p27-challenger-compact-count-bins.md",
+  "internal_inputs": [
+    {
+      "path": "work/horizon-entropy-clearing-criterion.md",
+      "bytes": 22490,
+      "LF": 496,
+      "sha256": "64257b47f744204d96c1f057ea8bc0cbebb5589f135a998bf77fcd3e6fcabe8a",
+      "git_blob": "fdd4af53822352f0f48a36c21ba772cb2671ea10",
+      "commit": "3af9258c2ed93a138785e390683f4e04a6a35bc3",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/3af9258c2ed93a138785e390683f4e04a6a35bc3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/horizon-entropy-clearing-criterion.md",
+      "reading_scope": "Actual author/reviewer scope is itemized in the complete P27 review and the manuscript provenance. An inherited primary audit is not claimed as a fresh whole-paper reading."
+    },
+    {
+      "path": "work/review-horizon-entropy-clearing-criterion.md",
+      "bytes": 13297,
+      "LF": 239,
+      "sha256": "69820a64cd12bb7a4bd7f63e41f14db98f60e0529dcc87f89e861c5ce6d1dc07",
+      "git_blob": "6f1877d37a2a7672d452ce4cf033cd403da5bd8c",
+      "commit": "3af9258c2ed93a138785e390683f4e04a6a35bc3",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/3af9258c2ed93a138785e390683f4e04a6a35bc3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-horizon-entropy-clearing-criterion.md",
+      "reading_scope": "Actual author/reviewer scope is itemized in the complete P27 review and the manuscript provenance. An inherited primary audit is not claimed as a fresh whole-paper reading."
+    },
+    {
+      "path": "work/contact-count-entropy-reduction.md",
+      "bytes": 12555,
+      "LF": 292,
+      "sha256": "fda163cd35608b1210c6dc3707f2fad60a85316867756c636e55455fcbb4f500",
+      "git_blob": "8379eadfc3330b215ed8f063ff2614a8b74eef64",
+      "commit": "3af9258c2ed93a138785e390683f4e04a6a35bc3",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/3af9258c2ed93a138785e390683f4e04a6a35bc3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/contact-count-entropy-reduction.md",
+      "reading_scope": "Actual author/reviewer scope is itemized in the complete P27 review and the manuscript provenance. An inherited primary audit is not claimed as a fresh whole-paper reading."
+    },
+    {
+      "path": "work/low-branching-support-budget.md",
+      "bytes": 21351,
+      "LF": 531,
+      "sha256": "0400ba6c94e097961e3ebb8eee61d737e16b59c94549b90291429cff7f7683bc",
+      "git_blob": "8450dac03f86b39b0cc15fcb72c76109187a8665",
+      "commit": "3af9258c2ed93a138785e390683f4e04a6a35bc3",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/3af9258c2ed93a138785e390683f4e04a6a35bc3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/low-branching-support-budget.md",
+      "reading_scope": "Actual author/reviewer scope is itemized in the complete P27 review and the manuscript provenance. An inherited primary audit is not claimed as a fresh whole-paper reading."
+    },
+    {
+      "path": "work/vacuum-clearing-resolvent.md",
+      "bytes": 17648,
+      "LF": 378,
+      "sha256": "0840b77eb7ae316ed9f4a6c63f34000d725df047adafdd79a66016501e28871b",
+      "git_blob": "e02e8a7c014afab2e583b50e19cfcc91d3acfbdc",
+      "commit": "3af9258c2ed93a138785e390683f4e04a6a35bc3",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/3af9258c2ed93a138785e390683f4e04a6a35bc3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/vacuum-clearing-resolvent.md",
+      "reading_scope": "Actual author/reviewer scope is itemized in the complete P27 review and the manuscript provenance. An inherited primary audit is not claimed as a fresh whole-paper reading."
+    }
+  ],
+  "primary_sources": [],
+  "primary_scope": "No new external primary theorem or whole-paper audit. Critical/current and clearing inputs retain the explicitly inherited source qualifications; the new elementary steps are proved completely.",
+  "verification": {
+    "proof": "work/plane-count-coarse-entropy.md",
+    "whole_nonauthor_review": "work/review-p27-predictable-information.md",
+    "review_record": "input/peer-audits/p27-proof-review.json",
+    "files": {
+      "work/plane-count-coarse-entropy.md": {
+        "bytes": 14517,
+        "LF": 347,
+        "sha256": "c81f482c22314b4728070f47b05f03593a5fdf427b6a12c8249fb15e935740de",
+        "git_blob": "5df5d635a87cad91d9dbedce4cf4addc964fd15b"
+      },
+      "work/review-p27-predictable-information.md": {
+        "bytes": 39843,
+        "LF": 210,
+        "sha256": "6ba6ea70a4f8c3bb7bb55450dc3ce0338c6e7d2deadc826c0d28dc1964e7e038",
+        "git_blob": "0c8cd1da57bdc00aa4d9b0f4354eede16c89c045"
+      },
+      "input/peer-audits/p27-proof-review.json": {
+        "bytes": 10236,
+        "LF": 193,
+        "sha256": "3fa27a0f7449d8d08d6a0042340256f434a1664a7b4a405c4fc7f302d9d44cb7",
+        "git_blob": "e53f89f18b789b91f20bb53d37b3f4716d59f0aa"
+      }
+    },
+    "mathematical_program": "None. Analytic full-proof review; identity and metadata checks are separate."
+  },
+  "remaining": "No original positive amplitude, no complete non-Gaussian conformal field limit, and no O1-O5 closure."
+}

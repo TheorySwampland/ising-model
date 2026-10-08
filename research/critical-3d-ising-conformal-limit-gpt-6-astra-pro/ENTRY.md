@@ -2,11 +2,23 @@
 
 This existing unit studies the unchanged [full critical 3D Ising conformal-limit problem](input/problem.md). Its identity is **Ising 3.3.1** and its directory remains `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro`. Every other unit is equal-status evidence and read-only from this task. **All original O1–O5 remain open.**
 
-Start with the [current research plan](input/research-plan.json), [P26 handoff](output/ns-prefix-capacity-continuation-2026-10-08.md) and [P26 frontier](work/continuation-frontier-p26-2026-10-08.md). The [generated status](output/status.md) contains the complete current proof map; the [catalogue](CATALOG.md) indexes all retained files. Historical proofs, corrections and publication receipts remain available there and in Git history.
+Start with the [current research plan](input/research-plan.json), [P27 handoff](output/ns-predictable-information-continuation-2026-10-08.md) and [P26 frontier](work/continuation-frontier-p26-2026-10-08.md). The [generated status](output/status.md) contains the complete current proof map; the [catalogue](CATALOG.md) indexes all retained files. Historical proofs, corrections and publication receipts remain available there and in Git history.
 
 ## The original proposition
 
 The model is the infinite-volume free zero-field nearest-neighbor Ising state at beta_c on Z^3, with unit coupling. It requires one fixed exponent 1/2 < Delta_sigma < 1 and one fixed positive amplitude, convergence along every real mesh to a real tempered field with all Schwartz mixed moments, non-Gaussianity, the full scalar OS/clustering conjunction, and a smooth separated correlation hierarchy with normalized two-point function and every permitted Möbius map, including special conformal transformations. Variance normalization, a selected sequence, an auxiliary finite graph or a conditional field theorem does not close that conjunction.
+
+## P27: actual predictable information and a paid count resolution
+
+The [complete independent review](work/review-p27-predictable-information.md) binds four frozen analytic manuscripts. All original obligations remain open.
+
+| Result | Established scope | Remaining original estimate |
+|---|---|---|
+| [IH](work/ns-predictable-prefix-information.md) and [UF](work/ns-normal-completion-information-budget.md) | Proper original pre-separation likelihood, exact predictable Bernoulli entropy chain and \(C_R\le m_R I_R\le C_R+(3-2\delta_R)\log2\). The normal-completion joint law has TV at most the actual loss \(l_R\), and its conditional-history remainder is at most \(l_R\le\delta_R\). | An upper budget for the successful-prefix cost. Only the necessary logarithmic comparison invokes the same explicit IP-H family. |
+| [AD](work/ns-articulation-detour-information.md) | Articulation and nonseparating-bridge cancellations; exact source-normalizer influence and actual alternate-path Bernoulli bounds. | The integrated actual-H influence/detour cost with its late source weight. |
+| [CB](work/plane-count-coarse-entropy.md) | Original unconditioned plane-count bin probabilities at \(N_R\asymp_L\log(1/\delta_R)^{1/4}\) resolution pay coarse entropy by one-quarter loglog plus a fixed-L constant. | The original-q weighted within-bin conditional entropy, including overflow. The original dense entropy rate is equivalent to this unpaid rate. |
+
+The source families remain separate: IH/UF/AD use the original full-Gaussian NS experiment, while CB uses the fixed-L original HE bulk/plane sources and its selected branch. Neither source normalization nor a scale family is substituted.
 
 ## P26: reviewed results and their exact limits
 
@@ -24,11 +36,11 @@ P25's [initial full-Gaussian response moments](work/initial-gaussian-source-resp
 
 ## One active route and one distinct challenger
 
-The active route is the **original NS actual stopped capture/source-response payment**. The unchanged source, actual query-deleted graph H_beta and actual active pool D_beta give delta >= E ell + tanh(beta_c)^2 E q. A large source-response mean does not itself give a positive ordinary captured mean. The next substantial estimate must pay the original late selected-prefix likelihood or transfer an actual random trial into D_beta with its own H_beta covariance. IP27?'s uniform conditional-information upper bound and AN28?'s averaged transport are both unproved sufficient targets.
+The active route is the **original NS actual stopped capture/source-response payment**. The unchanged source, actual query-deleted graph H_beta and actual active pool D_beta give delta >= E ell + tanh(beta_c)^2 E q. A large source-response mean does not itself give a positive ordinary captured mean. The next substantial estimate must upper-bound IH/AD actual predictable source information, preferably on a fixed positive-mass macroscopic initial sector, or transfer an actual random trial into D_beta with its own H_beta covariance. UF pays the normal-completion remainder by the original loss, but no successful-prefix upper budget follows. IP27?'s uniform conditional-information upper bound and AN28?'s averaged transport are both unproved sufficient targets.
 
 P25 and P26 were auxiliary progress. Their [reassessment](work/continuation-frontier-p26-2026-10-08.md) keeps the named obstruction explicit. Further initial-moment bounds, initial derivative counts or fixed-topology examples do not replace that payment. A selected H-scale positive witness would still require the original all-real/full-field/moment and conformal steps.
 
-The one challenger is the original-plane dense-count entropy rate
+The one challenger remains the original-plane dense-count entropy rate
 
 \[
 \sum_k\mu_{\mathrm{dense},R,L}(k)
@@ -36,7 +48,7 @@ The one challenger is the original-plane dense-count entropy rate
  =o(\log(1/\delta_R)).
 \]
 
-Keep each L fixed, the original unconditioned plane-count reference q, and the order outer volume, then R, then L. The numerator stays a submeasure. Even this premise supplies only its qualified clearing/reflected linear consequence; the physical/nonlinear or reflected positive gap remains separate. Allocation bits and physical observation rates named q in peer files are different objects. Other inherited routes stay parked as specified by the plan.
+Keep each L fixed, the original unconditioned plane-count reference q, and the order outer volume, then R, then L. The numerator stays a submeasure. Even this premise supplies only its qualified clearing/reflected linear consequence; the physical/nonlinear or reflected positive gap remains separate. P27 CB now pays its coarse-bin entropy at an explicit growing resolution; the equivalent original-q within-bin conditional KL, including overflow, remains open. Allocation bits and physical observation rates named q in peer files are different objects. Other inherited routes stay parked as specified by the plan.
 
 ## Remote continuity and bounded all-unit intake
 
