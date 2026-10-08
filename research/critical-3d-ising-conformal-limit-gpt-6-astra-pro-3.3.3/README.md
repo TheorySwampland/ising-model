@@ -8,6 +8,28 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 最新空间倍率推进：真实输出与占据质量的一致比较
+
+第79批采用 [FP1–FP30](work/bounded-profile-output-and-occupation-resolvents.md)及[完整独立非作者审稿](work/review-bounded-profile-output-and-occupation-resolvents.md)。保留原 Gaussian \(w\)、bulk \(q=w/\lambda\)、\(V\)、完整端点加 vacuum 法则 \(\mathcal Q_R\) 和原同 SQ 的 \(\delta_R\to0\) 假设。每个固定 \(M<\infty\) 下，确定数组 \(0\le D_R\le MI\) 可以含零坐标、任意子集并随尺度变化，但不得依赖已经抽样的几何、spin 或 output。
+
+对真实 \(M_D(C)=\sum_{i\in C}q_id_i\)，
+\[
+ H_R(D)-L_R(D)=\Delta_R(D)+\mathcal E_R(D)\ge0,\qquad
+ H_R(D)=\langle v,(I+K^{1/2}DK^{1/2})^{-1}v\rangle/V,
+\]
+其中 \(K=\sqrt qG\sqrt q\)、\(v=K^{1/2}\sqrt{\lambda w}\)，\(L_R=E_{\mathcal Q_R}e^{-M_D}\)。已证
+\[
+ \sup_{0\le D\le MI}(\Delta_R+\mathcal E_R)\to0,\qquad
+ \sup_{0\le D\le MI}W_2(\operatorname{Law}M_D,\rho_{R,D})\to0.
+\]
+\(\rho_{R,D}\) 是相应移动标量谱与独立均值一指数变量的混合；不假定一个共同的有限尺度多变量指数表示。准确二次访问式保留 \(\Gamma_F\) 正余项，支付平方一致可积；任意坏 profile 序列的紧性论证保证整个指定 SQ 分支上的一致性。小范数齐次界、有限 profile 的真实联合 Laplace 逼近与独立 native 上界另有完整证明。
+
+FP 自身的非交换 matched-reference、完整 chaos 与实际分母证明保持冻结原样。后来 UT 中发现的直接降噪证明属于后继，未倒填为 FP 前提。自然 plane 的倍率高度为 \(\Theta(R)\)，超出每个固定 \(M\)；一般含零 profile 也没有 AS complete-bulk 的统一大强度尾。正 native／热响应下界与原始共形联合目标仍未解决。
+
+[P21完整停止接入](input/p21-stopping-intake.md)保留 \(\delta\ge pE q_\beta\) 在实际 \(H_\beta\) 中的充分标准；[短容量检查](input/self-stop-potential-capacity-gap.md)把坏势函数集合的粗损失写成 \(O(\delta_R\lambda_R)\)，没有用 \(\delta_R\to0\) 消去它。两者是本 unit 的精确接续输入记录，不增加独审票，也不作为 FP 隐含前提。
+
+[来源、角色和量词](input/finite-profile-output-source-audit.md)、[冻结正文](input/finite-profile-output-intake/frozen-manuscripts.json)、[来源档案](input/finite-profile-output-intake/source-identities.json)、[第78批核验](input/publication-batch78.json)。
+
 ## 最新全强度推进：完整 bulk 增益与移动谱质量律
 
 第78批采用 [AS1–AS31](work/all-strength-native-gain-and-mass-resolvent.md)及[完整独立非作者审稿](work/review-all-strength-native-gain-and-mass-resolvent.md)。全部渐近结论仍以原同 SQ 的 Binder 缺陷 \(\delta_R\to0\) 为前提，保持原 bulk \(q=w/\lambda\)、方差 \(V\)、顺序端点加 vacuum 的完整 \(\mathcal Q_R\) 和物理重合标签。对实际 current mass \(M_R=q(C)\)，原谱 \(K=\sqrt q\,G\sqrt q\) 的 source-weighted 概率 \(\nu_R\) 给出

@@ -2,7 +2,29 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
-更新：2026-10-08 UTC，第78批AS经完整独立非作者审稿采用：原同SQ缺陷趋零条件下，实际current mass在BL/W₂中逼近移动谱指数混合，完整bulk的sup_t(Δ+E)、两项齐次上确界与sup_t native增益/V均趋零；强度可随尺度变化。实际全记录似然、二次访问正余项和平方一致可积已支付。没有正native/thermal下界或自然plane转移。**原始联合问题尚未解决。** [来源](../input/all-strength-native-source-audit.md)、[第77批核验](../input/publication-batch77.json)。
+更新：2026-10-08 UTC，第79批FP经完整独立非作者审稿采用：原同SQ缺陷趋零条件下，所有确定0≤D_R≤MI（M先固定）上一致的真实posterior/damped excess与移动标量质量谱W₂逼近成立；保留非交换、物理重复标签、平方一致可积及native初始项。自然plane的Θ(R)高度未覆盖。同步保存P21原停止接入与实际势函数容量误差，正capture仍缺。**原始联合问题尚未解决。** [来源](../input/finite-profile-output-source-audit.md)、[第78批核验](../input/publication-batch78.json)。
+
+## 最新空间倍率推进：真实输出与占据质量的一致比较
+
+第79批采用 [FP1–FP30](../work/bounded-profile-output-and-occupation-resolvents.md)及[完整独立非作者审稿](../work/review-bounded-profile-output-and-occupation-resolvents.md)。保留原 Gaussian \(w\)、bulk \(q=w/\lambda\)、\(V\)、完整端点加 vacuum 法则 \(\mathcal Q_R\) 和原同 SQ 的 \(\delta_R\to0\) 假设。每个固定 \(M<\infty\) 下，确定数组 \(0\le D_R\le MI\) 可以含零坐标、任意子集并随尺度变化，但不得依赖已经抽样的几何、spin 或 output。
+
+对真实 \(M_D(C)=\sum_{i\in C}q_id_i\)，
+\[
+ H_R(D)-L_R(D)=\Delta_R(D)+\mathcal E_R(D)\ge0,\qquad
+ H_R(D)=\langle v,(I+K^{1/2}DK^{1/2})^{-1}v\rangle/V,
+\]
+其中 \(K=\sqrt qG\sqrt q\)、\(v=K^{1/2}\sqrt{\lambda w}\)，\(L_R=E_{\mathcal Q_R}e^{-M_D}\)。已证
+\[
+ \sup_{0\le D\le MI}(\Delta_R+\mathcal E_R)\to0,\qquad
+ \sup_{0\le D\le MI}W_2(\operatorname{Law}M_D,\rho_{R,D})\to0.
+\]
+\(\rho_{R,D}\) 是相应移动标量谱与独立均值一指数变量的混合；不假定一个共同的有限尺度多变量指数表示。准确二次访问式保留 \(\Gamma_F\) 正余项，支付平方一致可积；任意坏 profile 序列的紧性论证保证整个指定 SQ 分支上的一致性。小范数齐次界、有限 profile 的真实联合 Laplace 逼近与独立 native 上界另有完整证明。
+
+FP 自身的非交换 matched-reference、完整 chaos 与实际分母证明保持冻结原样。后来 UT 中发现的直接降噪证明属于后继，未倒填为 FP 前提。自然 plane 的倍率高度为 \(\Theta(R)\)，超出每个固定 \(M\)；一般含零 profile 也没有 AS complete-bulk 的统一大强度尾。正 native／热响应下界与原始共形联合目标仍未解决。
+
+[P21完整停止接入](../input/p21-stopping-intake.md)保留 \(\delta\ge pE q_\beta\) 在实际 \(H_\beta\) 中的充分标准；[短容量检查](../input/self-stop-potential-capacity-gap.md)把坏势函数集合的粗损失写成 \(O(\delta_R\lambda_R)\)，没有用 \(\delta_R\to0\) 消去它。两者是本 unit 的精确接续输入记录，不增加独审票，也不作为 FP 隐含前提。
+
+[来源、角色和量词](../input/finite-profile-output-source-audit.md)、[冻结正文](../input/finite-profile-output-intake/frozen-manuscripts.json)、[来源档案](../input/finite-profile-output-intake/source-identities.json)、[第78批核验](../input/publication-batch78.json)。
 
 ## 最新全强度推进：完整 bulk 增益与移动谱质量律
 
