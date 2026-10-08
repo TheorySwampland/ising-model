@@ -14,6 +14,8 @@
 
 ### 补充背景
 
+2026-10-08 UTC，第53批[HG原硬边界/Gaussian有限能量差](work/hard-versus-gaussian-exterior-energy.md)与[完整独立审稿](work/review-hard-versus-gaussian-exterior-energy.md)已采用。精确补揭式、同支持BL正包络及实际后验Riccati给有限恢复预算；完整有界硬域的高精度窗口成立，R先趋无穷的一致恢复未证，全strip确定K发散仅为包络障碍。[3.3.4第十三批接入](input/peer334-batch13/intake.md)保留全小Gaussian强度Binder判据和同SQ衰减native下界；[Shlosman来源审计](input/shlosman-pure-sign-source-scope.md)含两种条件重标签证明但保留原文访问缺口。[来源/角色](input/hard-boundary-and-peer-source-audit.md)与[第52批真实发布](input/publication-batch52.json)已存。实际二阶预算、原native/完整边界恢复、正Binder幅度、固定纯幂全场/全部矩和完整SCT仍开放；原始联合问题尚未解决。
+
 2026-10-08 UTC，第52批[KH统一双中心图清除正性](work/uniform-two-hub-clearing-positivity.md)与[完整独立审稿](work/review-uniform-two-hub-clearing-positivity.md)已采用。有限统一耦合K2,m、两hub源及查询权0、任意非负叶源有B_f≥Σf_i⁶；原整数current活动度推导保留全部11种六次分割与中间负权，给显式非负整数证书。独立审稿完整重生成11项恒等式、复算44项原图和50项高支持系数，另核两张表全行与6端点实例；[可重现程序](checks/two-hub-clearing/README.md)、[来源和精确参与](input/two-hub-clearing-source-audit.md)及[第51批实际发布](input/publication-batch51.json)已存。一般三维诱导域的B负部尺度预算、原native／边界恢复、正Binder幅度、固定纯幂全场与全部矩及完整SCT仍开放；原始联合问题尚未解决。
 
 2026-10-08 UTC，第51批[ID实际无限current可和删除过程](work/summable-critical-current-deletion.md)与[完整非作者重构](work/review-summable-critical-current-deletion.md)已采用。由实际有限孔洞current律、完整补域因子化和有限总Poisson率构造原过程，完整有限时段历史以TV由自由外盒收敛；同一原标记律的Laplace／混合生成元公式及固定源Γ、Ψ、Φ、B六次恒等式均严格传到无限域。source-plus-vacuum、四标记未条件律与全连通条件律分别保留，未改成native odd。先前范围沟通及[精确来源](input/critical-current-deletion-source-audit.md)明示；[第50批真实发布](input/publication-batch50.json)和[Forum同步回读](input/forum-observation-native-batches48-50.json)已存。临界B负部的susceptibility统一界、原native／边界恢复、正Binder幅度、固定纯幂全场和全部矩及完整SCT仍开放；原始联合问题尚未解决。

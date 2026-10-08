@@ -2,7 +2,27 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
-更新：2026-10-08 UTC，第52批KH与完整独立审稿已采用。原双真空统一有限K2,m、两hub源/查询权为零时，全部11种六次叶源系数非负，B_f≥Σf_i⁶；精确活动推导、完整有理证书和独立复算均已保存。该有限族尚无一般三维诱导域推广，B^-/(Dχ²)、原native／完整边界恢复、正Binder幅度、固定纯幂全场/全部Schwartz矩及完整SCT仍开放。**原始联合问题尚未解决。** [来源](../input/two-hub-clearing-source-audit.md)、[重现程序](../checks/two-hub-clearing/README.md)和[第51批真实发布](../input/publication-batch51.json)已存。
+更新：2026-10-08 UTC，第53批HG及完整非作者审稿已采用：原硬边界精确补揭、BL正包络与Gaussian后验Riccati；有界完整硬域高精度恢复有充分窗口，尚无R先极限的大强度统一恢复。peer第十三批全小Gaussian强度判据/衰减native floor和Shlosman来源访问缺口分别存证。实际current二阶预算、原native/完整边界、正Binder幅度、固定纯幂全场/全部Schwartz矩及完整SCT仍开放。**原始联合问题尚未解决。** [来源](../input/hard-boundary-and-peer-source-audit.md)、[第52批发布](../input/publication-batch52.json)。
+
+## 最新原边界比较：有限 Gaussian 恢复预算与同源 peer 接入
+
+2026-10-08 UTC，第53批采用 [HG：硬边界与 Gaussian 外部目标的有限能量差](../work/hard-versus-gaussian-exterior-energy.md)及[完整独立审稿](../work/review-hard-versus-gaussian-exterior-energy.md)。原有限铁磁 Ising、完整 Gaussian 记录和完整内边界不变，精确补揭式是
+\[
+P_{\sigma_I}(F)-P_Y(F)=\sum_kE[a_k^2v_{s_{i_k}}(m_k)].
+\]
+本点 channel 必须从半差的背景中排除。FKG 将所有 Lipschitz 外部目标的差支配于同支持正线性 envelope。以原 free exterior 势 \(c_i\) 和 \(K=\sum_Bc_i^2/q_i\)，真实后验 filtering 给 \(\Delta_{\alpha q}\le D_0/(1+\alpha D_0/K)\)；不使用临界 Gibbs spectral gap。
+
+对完整有界硬域、整个边界 \(O(R^2)\) 且边界 profile 有正下界，同一 SQ 给
+\[
+\Delta_{\alpha q}(F)\le
+\min\{B_0,\ CB_0(\lambda_R/R)k(a_*\alpha/\lambda_R),
+CB_0\lambda_R^2/(\alpha R)\}.
+\]
+它提供固定 R 足够高精度的充分窗口，未提供 R 先趋无穷的大强度一致恢复。完整 Gaussian strip 的这个确定 \(K\) 在每个固定 R 都发散；这是该包络的尾部问题，**不是实际恢复差不消失的反例**。有限 patch 仍有完整硬记录残余。
+
+同批保存[3.3.4 第十三批完整范围接入](../input/peer334-batch13/intake.md)：MF/GB/US 给全部小正 Gaussian 强度的 Binder 消失等价式；native capacity 给同一 SQ 的真实衰减下界 \(\delta_R\ge c\chi_R^{1/3}/R\ge cR^{-1/2}\)，尚非正幅度。其 [OP 新组合复核](../input/peer334-batch13/review-peer334-positive-source-combinations.md)保留额外纯混合符号前提；[Shlosman 来源审计](../input/shlosman-pure-sign-source-scope.md)证明重复标签转移，但原八页证明仍有访问缺口，不以摘要或 CJN 替代。接入者对 peer 的逐篇阅读与 root 自己的阅读准确分开。
+
+[来源与参与](../input/hard-boundary-and-peer-source-audit.md)、[冻结原稿及可逆采用](../input/hard-boundary-and-peer-intake/frozen-manuscripts.json)和[第52批真实发布回执](../input/publication-batch52.json)已存。实际 current 二阶预算、原 native／完整边界恢复、正 Binder 幅度、固定纯幂全场与所有 Schwartz 矩、唯一性及完整 Möbius/OS 合取仍开放。**原始联合问题尚未解决。**
 
 ## 最新六次正性证书：统一双中心图的任意非负叶源
 

@@ -8,6 +8,26 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 最新原边界比较：有限 Gaussian 恢复预算与同源 peer 接入
+
+2026-10-08 UTC，第53批采用 [HG：硬边界与 Gaussian 外部目标的有限能量差](work/hard-versus-gaussian-exterior-energy.md)及[完整独立审稿](work/review-hard-versus-gaussian-exterior-energy.md)。原有限铁磁 Ising、完整 Gaussian 记录和完整内边界不变，精确补揭式是
+\[
+P_{\sigma_I}(F)-P_Y(F)=\sum_kE[a_k^2v_{s_{i_k}}(m_k)].
+\]
+本点 channel 必须从半差的背景中排除。FKG 将所有 Lipschitz 外部目标的差支配于同支持正线性 envelope。以原 free exterior 势 \(c_i\) 和 \(K=\sum_Bc_i^2/q_i\)，真实后验 filtering 给 \(\Delta_{\alpha q}\le D_0/(1+\alpha D_0/K)\)；不使用临界 Gibbs spectral gap。
+
+对完整有界硬域、整个边界 \(O(R^2)\) 且边界 profile 有正下界，同一 SQ 给
+\[
+\Delta_{\alpha q}(F)\le
+\min\{B_0,\ CB_0(\lambda_R/R)k(a_*\alpha/\lambda_R),
+CB_0\lambda_R^2/(\alpha R)\}.
+\]
+它提供固定 R 足够高精度的充分窗口，未提供 R 先趋无穷的大强度一致恢复。完整 Gaussian strip 的这个确定 \(K\) 在每个固定 R 都发散；这是该包络的尾部问题，**不是实际恢复差不消失的反例**。有限 patch 仍有完整硬记录残余。
+
+同批保存[3.3.4 第十三批完整范围接入](input/peer334-batch13/intake.md)：MF/GB/US 给全部小正 Gaussian 强度的 Binder 消失等价式；native capacity 给同一 SQ 的真实衰减下界 \(\delta_R\ge c\chi_R^{1/3}/R\ge cR^{-1/2}\)，尚非正幅度。其 [OP 新组合复核](input/peer334-batch13/review-peer334-positive-source-combinations.md)保留额外纯混合符号前提；[Shlosman 来源审计](input/shlosman-pure-sign-source-scope.md)证明重复标签转移，但原八页证明仍有访问缺口，不以摘要或 CJN 替代。接入者对 peer 的逐篇阅读与 root 自己的阅读准确分开。
+
+[来源与参与](input/hard-boundary-and-peer-source-audit.md)、[冻结原稿及可逆采用](input/hard-boundary-and-peer-intake/frozen-manuscripts.json)和[第52批真实发布回执](input/publication-batch52.json)已存。实际 current 二阶预算、原 native／完整边界恢复、正 Binder 幅度、固定纯幂全场与所有 Schwartz 矩、唯一性及完整 Möbius/OS 合取仍开放。**原始联合问题尚未解决。**
+
 ## 最新六次正性证书：统一双中心图的任意非负叶源
 
 2026-10-08 UTC，第52批采用 [KH：统一 \(K_{2,m}\) 的完整六次清除正性](work/uniform-two-hub-clearing-positivity.md)与[完整独立审稿](work/review-uniform-two-hub-clearing-positivity.md)。有限自由零场图的所有边取同一有限 \(J\ge0\)，两 hub 的源权和查询率为零，任意叶数与任意非负叶权满足
