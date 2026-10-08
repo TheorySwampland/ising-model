@@ -2,6 +2,8 @@
 
 Research date: 2026-10-08. The general signed energy comparison gives an exact square-summability criterion for changing couplings on one row of disjoint transverse bonds. The criterion concerns the law of the complete spin configuration. A physical slab can retain absolute continuity even when this complete-configuration law becomes singular, as the [infinite sparse-profile theorem](sparse-shape-localization.md) already shows.
 
+The later [sparse physical observation theorem](sparse-observation-line-transfer.md) gives a separate distinction: although two different homogeneous line amplitudes have singular complete-configuration laws, their restrictions to an infinite quadratic transverse ray are mutually absolutely continuous, with both finite-order Rényi divergences bounded by \(O_\alpha(|t-s|^2/R^2)\). The source change remains homogeneous; the sparse set is the physical observation, and no dense-plane or complete-slab equivalence is asserted.
+
 ## Statement
 
 Let \(\kappa^0,\kappa^1\) be deterministic nearest-neighbor coupling fields on \(\mathbb Z^3\), with \(|\kappa_e^r|\le\beta_c\), zero external field, and canonical Gibbs laws \(\mu_r\), \(r=0,1\). Suppose the two fields agree except on the disjoint bonds
