@@ -10,6 +10,8 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ### Current continuation: batch 44
 
+Publication checkpoint: research commit **f84da68abc7e784f7b24aad4db26a18a21d08ab6**, parent **eaa3c56789a6cb7eecd20e3f1717a5533b6c578c**, tree **aff5b164d80846b952bc3879df960916a94b4d8c**. All **17 changed files /1,034,940 bytes** matched complete committed readback at **07:09:31 UTC**, including literal LF counts. The complete tree preserves every undeclared entry, including three peer commits /47 peer paths since the verified baseline; 697 own files are present. The [actual publication receipt](output/batch44-publication.json) records this completed research check. This paragraph does not pre-certify its subsequent two-file handoff.
+
 Research date: 2026-10-08 UTC. The verified baseline is batch43 research **4bfe526073b4ebd0e62311300de114f03e05a41a**, then handoff **776efecaab913a37712fe218a3aef00c39abf666**, tree **06bc73e0db2723f3088796b129d738b770e4badd**, with **685 own files**. All twelve research files /982,048 bytes were wholly read back at 06:31:15 UTC; both handoff files /87,183 bytes at 06:32:02 UTC. See the [resumption](input/batch44-resumption.md).
 
 The [HM finite theorem](work/vacuum-multihit-deletion.md) proves multihit monotonicity for root-incident and target-incident edges by two distinct activity decompositions, plus deletion of deterministic seed vertices with their retained isolated mass. It also identifies the exact weighted covariance condition needed for a stronger different-component bound. That condition and arbitrary interior-edge monotonicity remain open. The entire K4 calibration lies within already covered cases.
