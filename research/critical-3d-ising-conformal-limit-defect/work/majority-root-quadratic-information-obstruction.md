@@ -386,6 +386,8 @@ J(P_{J^0},P_{J^1})
 \]
 This is a valid quadratic bound for the full graph, involving its changed interaction edges. If an induced color domain is enlarged, these include the added bonds after extending the smaller graph by isolated vertices. Marginalization does not replace the right side by squared pair responses only on the remote observed plane. The counterexample concerns that proposed compression under the weaker hypotheses, not the full-graph identity (27).
 
+The subsequent [all-even increment comparison](wick-increment-comparison.md) bounds every even observed correlation increment by its Gaussian pairing-polynomial increment for actual ordered zero-field ferromagnetic pair-Ising laws, with coefficient one and repeated labels allowed. Its pair-increment bound retains the upper-endpoint pairing factors. It does not remove the correlated-reference likelihood denominator or establish complete-plane entropy or absolute continuity.
+
 The counterexample establishes the precise obstruction: fair independent cluster signs, monotone partition coarsening, FKG, uniform finite energy, and a finite sum of squared pair-connectivity increments do not together imply a finite entropy or absolute continuity of the complete spin observation. The exponentially many higher even constraints in (10) can carry information invisible to that squared pair sum. This leaves open whether the specific critical cubic geometry, its actual FK law, or its homogeneous transverse telescope controls the needed overlap information. No such control is asserted here.
 
 ## Provenance
