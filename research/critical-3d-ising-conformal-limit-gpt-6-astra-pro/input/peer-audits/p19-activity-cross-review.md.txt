@@ -1,0 +1,147 @@
+# P19 supplementary cross-review: original parity activity tilt
+
+2026-10-08 UTC. Reviewer: `survey_334_335`. Scratch only. This reviewer is the author of the separate active-boundary/padding manuscript and made no contribution to the activity-tilt derivation beyond checking formulas received from its author. The current report does not replace `survey_early_unit`'s separately assigned complete non-author review.
+
+## 1. Exact payload and scope
+
+The following complete author payload, AT1–AT27 and §§1–10, was read from its raw bytes. Its SHA-256 was calculated during that read and agrees with the author's subsequent freeze notification.
+
+| Bound item | Exact value |
+| --- | --- |
+| Author file | `/workspace/scratch/a42a54005e51/ns-parity-activity-tilt.md` |
+| SHA-256 | `8fb6a3bdf367bc8689e2da9639869ac67c3805e05854cf4bfe6655c72cb92960` |
+| Bytes | `20701` |
+| LF count | `393` |
+
+All finite formulas and the fixed-scale finite-edge-support passage were independently reconstructed. The adopted NS stopping and padding proofs had already been read in full in the earlier research survey; NS1–NS13 were reread for this batch. The complete NS fixed-source passage was read previously and is treated here as the explicitly inherited current-localization input, not as a newly proved theorem.
+
+This review does not independently certify every historical read-range declaration in the author's §10 or establish historical priority. The current-contact intake appears as attribution and a distinction between probability laws; no theorem from that intake is needed for the new finite derivations after NS6 is supplied.
+
+## 2. Same-record density and source normalization
+
+The same deterministic vertex and incident-edge orders are used at all positive parameter vectors. A complete parity completion follows the same history because the next query and stop decision use only marks and already exposed values. Thus the set of combinatorially legal histories does not depend on positive coupling values.
+
+For the same `alpha`, the actual graph `H_alpha=G\F_alpha` is identical in the two density evaluations. Cancelling the NS6 parity density gives
+
+\[
+ Q_t(\alpha)\Lambda_{s,t}(\alpha)\rho_{s,t}(\alpha)^2
+ =\frac{V_s^2}{V_t^2}Q_s(\alpha).
+\]
+
+The original source coefficients are held fixed. The two endpoint pairs remain ordered, so the endpoint event has mass exactly
+
+\[
+ Q_q(E_*)=C_{12}(q)C_{34}(q)/V_q^2.
+\]
+
+Multiplying the density identity by `1_E*`, summing, and dividing by the original positive event mass yields AT13's `C12(s) C34(s)/(C12(t) C34(t))`. The factors `V_s` cancel completely; the denominator is not a switched fourth moment or a deficit. Repeated physical marks remain in the full law even when their parity charges vanish.
+
+Zero lowered parameters cause no problem in the finite theorem. The even parity polynomial is at least one and `V_q>=sum_x w_x^2>0`. Hence the positive-parameter identities extend continuously with `0^0=1`. If the lowered endpoint event has zero mass, AT13's right-hand side is zero; the manuscript correctly does not use AT14 to condition on that zero-mass law.
+
+## 3. Correct ratio direction and uniform local bounds
+
+For a present edge `e=uv`, separating the even polynomial by the edge's occupation proves
+
+\[
+ \pi_q^D(e)=\frac{q_e G_{q,D\setminus e}(u,v)}
+ {1+q_e G_{q,D\setminus e}(u,v)}.
+\]
+
+The fractional function is increasing in its covariance argument. The residual graph with that edge removed is a subgraph of the similarly edge-deleted full graph, so GKS gives `pi_q^D(e)<=pi_q^G(e)`. On absent edges the left side is defined as zero. Consequently
+
+\[
+ q_e\partial_{q_e}\log[Z_q(G\setminus F)/Z_q(G)]\le0.
+\]
+
+Lowering any subset of parameters therefore makes that ratio larger, and `rho>=1` is the correct direction. The proof compares deterministic spin correlations and parity partition derivatives; it invokes no FKG assertion for current supports or monotonicity of the fourth deficit.
+
+For the finite changed-edge set `B`, change one parameter at a time. With all other parameters frozen, the edge-excluded covariance `h` is fixed and lies in `[0,1]`. Thus
+
+\[
+ (1+s_e)/(1+t_e)\le(1+s_eh)/(1+t_eh)\le1.
+\]
+
+The same lower factor is valid if the edge is absent from a subgraph, since the actual ratio is then one. Multiplying yields the author's `c_B<=Z_s(D)/Z_t(D)<=1`, uniformly in every residual graph and every record. Taking the quotient of the residual and full ratios gives `rho<=c_B^{-1}`. Combined with the separate monotonicity result, AT12 is correct.
+
+The constant is uniform over outer boxes and records at fixed `B,s,t`; its possible dependence on the scale-dependent finite set `B` is explicitly retained. No infinite product over changed edges is used.
+
+## 4. Low-activity tail and the additional padding likelihood
+
+With deterministic `a>=0` and `s_e=t_e exp(-u a_e)`, the exposed factor is exactly `Lambda=exp(-u N_a)`, including two units for a doubly odd queried edge. Since `rho^2>=1`, AT13 gives
+
+\[
+ E_t[e^{-uN_a}\mid E_*]\le\mathcal R_{E_*}(s,t).
+\]
+
+On `N_a<=q`, the integrand is at least `exp(-u q)`, giving AT17 in its stated direction. The weights `a` are fixed before the record; this is not an adaptive tilt selected from favorable activity locations.
+
+For a queried double-even edge, the exact Bernoulli likelihood from parameter `t_e^2` to `s_e^2` is
+
+\[
+ (s_e^2/t_e^2)^{\xi_e}
+ [(1-s_e^2)/(1-t_e^2)]^{1-\xi_e}.
+\]
+
+Its conditional mean under the original padding law is one. Their independent product proves AT18–AT19. Marginalizing is justified for the parity-record functions in AT13–AT17. For a function of the padded ports, one cannot discard this factor: it need not be pointwise at least one, and its expectation after weighting by that function need not remain one. The manuscript explicitly keeps this distinction and does not claim that the activity tilt already compares NC17's port capacity or cross-retention statistic.
+
+## 5. Finite score identities and every derivative factor
+
+The graph has only finitely many parity stopping records, so differentiating AT13 at `u=0` is a finite operation. The derivative of the left side is
+
+\[
+ E_t\left[-N_a+2\sum_ea_e(\pi_t^G(e)-\pi_t^{H_\alpha}(e))
+ \mid E_*\right].
+\]
+
+The derivative of the source ratio is `-D_a log(C12 C34)`. Rearrangement gives AT20, with the positive sign before the depletion term. When the endpoint event is unrestricted, the right source ratio is `(V_s/V_t)^2`, giving the factor two in AT22.
+
+The conversion from the parity parameter to the physical coupling is
+
+\[
+ t_e\partial_{t_e}
+ =\frac{t_e}{1-t_e^2}\partial_{J_e},
+ \qquad J_e=\operatorname{atanh}(t_e).
+\]
+
+This is exactly the factor in AT21. Expanding `M_{w_i}M_{w_j}` as a nonnegative linear combination of spin products and applying GKS to each product gives its nonnegative covariance with `sigma_x sigma_y`; repeated spin indices contribute the appropriate constant products, including zero covariance for a constant term. Neither sign depends on a false deterministic monotonicity theorem for the deficit.
+
+## 6. Fixed-L infinite passage is sufficient as written
+
+The limiting statement fixes `L`, the source windows, a finite changed-edge set `B`, finite coefficients `a_e`, and finite `u`. Then every changed coupling stays positive. The passage uses only the original critical current record law; it does not require an unproved global current law comparison at a uniformly lowered infinite-lattice coupling.
+
+For each fixed finite query set `F`, deleting its edges from the selected critical free spin state is a bounded strictly positive finite local change of density. Lowering the remaining edges in `B\F` is another such change. Thus both actual residual spin laws exist as free outer limits. The cosh-factored parity quotient is
+
+\[
+ \frac{Z_s(H)}{Z_t(H)}
+ =\prod_{e\in B\setminus F}\frac{\cosh J_e}{\cosh J_e(s)}
+ \left\langle e^{-\sum_{e\in B\setminus F}(J_e-J_e(s))\sigma_e}
+ \right\rangle_{t,H}.
+\]
+
+The hyperbolic factors have the correct direction. The expression defines a finite perturbation quotient and does not require a finite total infinite-volume partition function.
+
+Under the adopted fixed-source complete-record total-variation passage, every fixed-record quotient converges by these local spin formulas. AT25 bounds `Lambda rho^2` uniformly by `c_B^{-2}`. Finite-record truncation and total variation therefore pass its expectation. Similarly `N_a<=2 sum_B a_e` and the depletion score is bounded by `sum_B a_e`. AT20 and AT22 can be passed directly from finite equalities; no derivative of an unproved infinite-record expectation is taken.
+
+The limiting spin derivatives on the right are themselves well-defined: finite-edge coupling perturbations have bounded local exponential densities, differentiable in a neighborhood of the original parameters. The Gibbs derivative for a bounded observable follows from this finite-dimensional density. The full Gaussian `M_w` is bounded by `||w||_1` at fixed `L`, and its source cutoff tail is deterministic, so these derivative formulas pass from finite cutoffs as well.
+
+For unconditional expressions the original source-law total-variation bound and `l1` tail control restore the complete Gaussian. For `E_*`, the four source windows are finite at fixed scale. Once a cutoff contains them, the conditional source-tuple law has denominator `C12 C34` and no remaining dependence on outside source coefficients. The sourced current law given the tuple also has no such dependence. This really is the full Gaussian original law conditioned on `E_*`, and its original mass still uses the full `V_t^2` when conditioning is undone.
+
+No cross-scale uniformity in `B`, the number of records or the localization constants follows. The author states this restriction and excludes an infinite homogeneous changed-edge set. This is the required distinction for the present proof.
+
+## 7. From activity to a local core count, with its limits
+
+For internal window edges, every queried edge with positive exposed parity has both endpoints in `A_alpha cap U`. A cubic vertex has at most six such incident edges. The two counts combine as
+
+\[
+ N_U\le2|O_\alpha\cap E(U)|\le6|A_\alpha\cap U|.
+\]
+
+Thus `|A_alpha cap U|<=q` implies `N_U<=6q`, giving AT27 from the already proved lower tail. The use of internal edges, rather than all edges touching the window, is essential to the stated factor six and is clearly specified.
+
+The count is for the full exposed union. It need not split into useful contributions from both physical ports. It supplies neither pairwise spatial separation nor a small positive-weight covariance energy. The parity partition tilt also does not identify the covariance-retention loss in the actual residual graph. These limitations are explicit in §9, and the manuscript does not promote this count bound into a positive NC17 joint mean.
+
+## 8. Verdict and role boundary
+
+For the exactly bound payload, the finite algebra AT1–AT27 and the fixed-L finite-edge-support passage pass this supplementary review. No mathematical blocker was found in those arguments. The report is based on written reconstruction, not numerical enumeration. The author has not proved that the deterministic thermal ratio is sufficiently small at the needed growing scales, that activity gives port capacity, or that the original NS prediction average is positive.
+
+This review's author is separately responsible for the active-boundary/padding manuscript. That result was not used to prove any activity-tilt formula here. Agent `survey_early_unit` performs the separate complete non-author review requested by the root; its completion or result is not assumed in this document. A changed author payload requires a bound addendum or renewed review before this report is used for publication.

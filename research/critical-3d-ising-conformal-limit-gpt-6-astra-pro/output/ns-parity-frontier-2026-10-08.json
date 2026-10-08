@@ -1,0 +1,190 @@
+{
+  "unit": "Ising 3.3.1",
+  "batch": "P19",
+  "date": "2026-10-08",
+  "repository": "ACACIA0047/ising-model",
+  "allowed_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/",
+  "original_problem_sha256": "a9ead482a2ef0c25ef98f852dd90d1cfd8eb54ab8d0c89c5160ae47b522c8139",
+  "inspected_peer_source_commit": "82493f8bc3a68db1e1cbff2ad6d7195f9ac1cb04",
+  "previous_content_commit": "0e2a59807c49d8743a567abd9da2d032d28c23e9",
+  "previous_receipt_commit": "b14d7f42a3faf8eab3e3cffa47551754719e287e",
+  "evidence": [
+    {
+      "path": "work/ns-active-boundary-padding-interface.md",
+      "bytes": 23498,
+      "LF": 329,
+      "sha256": "6b56cdf259e2988d473d0bbc686895bbc18734183407439c5e9dff74f86bc06c",
+      "git_blob": "8bae8ab5597e92c8f744fd895df9dbc31930e053"
+    },
+    {
+      "path": "work/review-ns-active-boundary-padding-interface.md",
+      "bytes": 18413,
+      "LF": 234,
+      "sha256": "675a5aaffcd448f6a6bc21e1a6945effbb040b880df85a1c89fe2bb36751843a",
+      "git_blob": "db9a1edbd72fa8a4c8e820b80d3f2fb8da19fed3"
+    },
+    {
+      "path": "work/ns-parity-activity-tilt.md",
+      "bytes": 20701,
+      "LF": 393,
+      "sha256": "8fb6a3bdf367bc8689e2da9639869ac67c3805e05854cf4bfe6655c72cb92960",
+      "git_blob": "10c06baeafbf45a5e59bcd3a766b210070c539ee"
+    },
+    {
+      "path": "work/review-ns-parity-activity-tilt.md",
+      "bytes": 18763,
+      "LF": 177,
+      "sha256": "d8301ff1536e7294944c856e4b90d18f3627248e000311e14676ca0362319804",
+      "git_blob": "3c21f677cf95b6409f5e590d2d138748659abc7f"
+    },
+    {
+      "path": "input/peer-audits/p19-activity-cross-review.md.txt",
+      "bytes": 11810,
+      "LF": 147,
+      "sha256": "af2a4a4a8decda36d3921e9ef58e8004b2fc97e4f0cb7cca846bdee74dcc831a",
+      "git_blob": "d1c413c55e28349d70c1f61d21bba005c8279b37"
+    },
+    {
+      "path": "checks/check_ns_parity_activity_tilt.py",
+      "bytes": 9294,
+      "LF": 204,
+      "sha256": "85216dc87676f209f1d895a694a3df9876da425f5ab6f274264ae780ec4acf95",
+      "git_blob": "9c3d1269ab4c8e0e90cb9c2fb352ecd1d34fffa8"
+    },
+    {
+      "path": "checks/ns-parity-activity-tilt-exact.json",
+      "bytes": 4718,
+      "LF": 195,
+      "sha256": "a6bd5b0b62f0182bc489b0fe97910a2b251b0466bdf848d1220043b7a7f877ab",
+      "git_blob": "a0c782d73213861c1f9bb7201e4c58ac44a16aab"
+    },
+    {
+      "path": "input/sources/ns-active-boundary-padding.json",
+      "bytes": 8252,
+      "LF": 106,
+      "sha256": "53cdf6e1e7cf38c8741c6e2c2fc4af596ac82f8b2d861363d2c54279033c581d",
+      "git_blob": "9f211c7ed8d6dff83fa4ced84ba548b1a994857a"
+    },
+    {
+      "path": "input/sources/ns-parity-activity-tilt.json",
+      "bytes": 9449,
+      "LF": 133,
+      "sha256": "1105cbfc0532d9420d5c36aa30b7c77cc77e131723f279e375df972faf4eb0a4",
+      "git_blob": "1b470623a983a59b3481adfae8539b6f765df168"
+    }
+  ],
+  "roles": {
+    "ab_author": "survey_334_335",
+    "ab_complete_independent_review": "survey_332_333",
+    "at_author": "survey_332_333",
+    "at_complete_nonauthor_review": "survey_early_unit",
+    "at_supplementary_cross_review": "survey_334_335",
+    "root": "Independently read and reconstructed both complete final mathematical manuscripts and all three review files; authored and ran the finite parity/spin calibration; integrated only this existing unit."
+  },
+  "results": [
+    "Original near-core probability costs delta/p^r. At distance >=3, p^2 R_alpha <= E_padding r_+(actual H; actual ports) <= R_alpha, with record-determined complete active pools.",
+    "Original delta >= p^2 Q(near) +(p^2/2)E[far R_alpha]. The original active-pool mean remains unproved positive.",
+    "Full original-kernel one-neighborhood capacity is at most t^-2 times core capacity; padding cannot create missing spatial thickness. Exact same-source legal-record likelihood and edge-change costs do not construct an insertion family.",
+    "Original endpoint-conditioned same-record local parity tilt has E[Lambda rho^2|E_*]=C12(s)C34(s)/(C12(t)C34(t)); rho>=1 with a uniform bound at fixed finite changed-edge support.",
+    "Exact local parity activity scores retain the t/(1-t^2) Gibbs derivative and full-minus-residual parity depletion. Low-activity and internal-window union-count tails retain the actual deterministic thermal ratio.",
+    "The infinite application fixes L, deterministic finite perturbation support and finite u; bounded local spin densities and record bounds pay its passage. Queried padding likelihood is included before marginalization."
+  ],
+  "correction": {
+    "ab_v1": "A claim of threshold-event convergence from bounded R_n convergence was not accepted.",
+    "ab_final": "The conditional surgery lemma is proved directly by Tonelli on the limiting countable legal-record space. Fixed-pair likelihood bounds pass separately. No indicator convergence at atoms is assumed."
+  },
+  "limits": [
+    "The two-sided thinning comparison is for r_+, not an analogous theorem for arbitrary nonlinear observation.",
+    "The activity theorem conditions only on original source positions and does not use a collision-deficit normalizer.",
+    "Union activity is not a distribution between both physical cores and is not a spatial positive-capacity estimate.",
+    "The parity partition ratio is not the actual covariance-retention ratio; port-dependent statistics require their padding likelihood.",
+    "No quantitative growing-scale thermal-ratio estimate, legal macroscopic insertion relation, controlled preimage bound or positive active-pool mean is supplied.",
+    "No original O1-O5 obligation is completed; same-regular-class positivity would still need the appropriate full-scale or full-moment transfer."
+  ],
+  "obligations": {
+    "O1": "open",
+    "O2": "open",
+    "O3": "open",
+    "O4": "open",
+    "O5": "open"
+  },
+  "active_next": "Prove a positive original parity-law active-pool mean E_Q R_alpha in the actual residual graph. P18 B_L remains another sufficient joint-capacity/retention interface. The exact local thermal ratio and qualified legal-record likelihood supply tools but no positive mean.",
+  "challenger": "Unchanged-reference dense count entropy, with its existing rate and physical/nonlinear or reflected gap still open.",
+  "verification": {
+    "analytic": "AB and AT both have complete separately bound independent proof reconstructions, with contribution and inherited-source boundaries visible.",
+    "finite_calibration": {
+      "fixtures": 3,
+      "complete_parity_source_combinations": 1056,
+      "aggregated_stopping_records": 1008,
+      "exact": true,
+      "root_executed": true,
+      "independent_reviewer_reran": true,
+      "method": "Direct full-parity enumeration and actual NS replay, with independent binary-spin normalizers and thermal responses.",
+      "scope": "Finite parity-tilt/score calibration only. Padding is marginalized; AB results, AT padding RN and all critical/capacity conclusions are supported analytically, not by this finite computation."
+    },
+    "consistency": {
+      "current_source": {
+        "blob_pins_checked": 464,
+        "dependency_paths_checked": 469,
+        "records_read": 70
+      },
+      "indexed_files": 1008,
+      "local_markdown_links_checked": 2338,
+      "materialized_markdown_files_checked": 422,
+      "mode": "full_checkout",
+      "negative_controls": [
+        "direct promotion through CJN7",
+        "transitive promotion through raw monotonicity",
+        "dependency cycle",
+        "unknown dependency",
+        "missing proof path",
+        "duplicate identifier",
+        "empty active route",
+        "empty challenger",
+        "missing current proof",
+        "unqualified current record",
+        "unknown supplemental dependency",
+        "duplicate supplemental identifier",
+        "supplemental dependency cycle"
+      ],
+      "passed": true,
+      "registry": {
+        "claims": 160,
+        "claims_requiring_flagged_source": [
+          "DENSE_COUNT_ENTROPY_CONDITIONAL_RECOVERY",
+          "ENTROPY_CONDITIONAL_REFLECTED_RECOVERY",
+          "ORDINARY_FOLD_POSITIVITY_CONDITIONAL_AMPLITUDE"
+        ],
+        "current_records": 70,
+        "declared_dependency_edges": 387,
+        "declared_path_references": 579,
+        "obligations": 5,
+        "sources": 57,
+        "supplemental_claims": 44,
+        "supplemental_sources": 3,
+        "unresolved_supplemental_dependencies": [
+          "COLORED_REPRESENTATION",
+          "CRITICAL_BUBBLE",
+          "GHS_POSITIVE_FIELD",
+          "GKS_FINITE",
+          "MMS"
+        ]
+      },
+      "scope": "Declared metadata, materialized links, source pins and exact recovery bytes only. No analytic-proof certification or completeness of declared dependencies is claimed.",
+      "verified_recovery": {
+        "groups": 10,
+        "members": 46
+      }
+    },
+    "structural_scope": "Metadata, local links, immutable pins, registry and required negative controls only; no automated analytic certification."
+  },
+  "publication": {
+    "state": "prepared; no P19 ref update yet claimed",
+    "content_commit": null,
+    "parent_commit": null,
+    "tree_sha": null,
+    "immutable_readbacks": [],
+    "scope": "Only the allowed unit prefix is changed; publication requires a fresh true parent tree and preservation of every outside-prefix non-tree SHA/type/mode entry.",
+    "receipt_rule": "Insert actual content commit and immutable readbacks only after a successful nonforced expected-head update. No future or self-enclosing receipt commit is invented."
+  }
+}
