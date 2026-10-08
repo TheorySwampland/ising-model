@@ -1,0 +1,122 @@
+{
+  "unit": "Ising 3.3.7",
+  "batch": "001",
+  "status": "original_target_open",
+  "initial_remote_sha": "c9944366f9ac6b5638989af62821d8ec0cfbe0e9",
+  "prepared_parent_sha": "ec07a6891cf5df29513a72388be60b37542496bc",
+  "publication_rule": "Add only unit-owned new files to latest remote tree; expected-parent non-force ref update; verify actual commit parent and changed paths. prepared_parent_sha records the examined parent and may be superseded by a checked retry.",
+  "authoritative_input_unchanged": [
+    "ENTRY.md",
+    "input/problem.md",
+    "input/README.md"
+  ],
+  "review": [
+    {
+      "file": "work/zero-spectrum.md",
+      "reviewer": "information_flow",
+      "sha256": "03d4642c4527d4425f7043c8b98b28e26f67868a94b210ef2ae743a656cb6c8f",
+      "record": "msg/information-flow.md",
+      "scope": "complete final proof, sharpness, crossover and primary-source constant comparison"
+    },
+    {
+      "file": "output/plane-rank.md",
+      "reviewer": "modular_geometry",
+      "record": "msg/plane-projection-review.md",
+      "scope": "complete synthesis read; real-target and Gaussian-random-measure precision repairs proposed and incorporated; positive Poisson kernel and explicit-decoder variational direction checked; root performed final integration"
+    },
+    {
+      "file": "work/information-flow.md",
+      "reviewer": "root",
+      "scope": "complete proof checked; inherited half-space source matched; new Shannon relative error follows from uniform plus-boundary bound and binary entropy series"
+    }
+  ],
+  "verification": {
+    "plane_projection_cases": 15,
+    "plane_rank_cases": 12,
+    "finite_ising_graphs": 4,
+    "quadratic_strength_cases": 16,
+    "scope": "finite exact moment arithmetic and numerical integrals only; no critical exponent or scaling estimate inferred"
+  },
+  "file": {
+    "ENTRY.md": {
+      "bytes": 5979,
+      "sha256": "0f48c60de105a45a31f733a54a65ca5700bff9055fb0b71f6dab12701e1a1ce8",
+      "git_blob": "347462557b94dbc2fe74460f361b75fd25f2c179"
+    },
+    "README.md": {
+      "bytes": 4004,
+      "sha256": "fe6d1d18e1975928aa1e1cb8248d77ac5ba973eac95a3c93f6372a918dca78f9",
+      "git_blob": "b8644ef1b2f2cc47b8a84fe52a4f6ace1d0bbc25"
+    },
+    "check/plane_rank.json": {
+      "bytes": 7202,
+      "sha256": "025ccfa631081aa91cb93143f3ee9cec221c42d34f88066ae851bbab0e520dae",
+      "git_blob": "4435f7ba6671e5fcf8db96c6e4ce23b6f2031446"
+    },
+    "check/plane_rank.py": {
+      "bytes": 3531,
+      "sha256": "ed8a2fba3132230802b85d88c417c652919c58a43445f8c83d077a965c5ef34f",
+      "git_blob": "915450d8458ea044453851c60be22a0b54842b48"
+    },
+    "check/quadratic_tilt.json": {
+      "bytes": 3741,
+      "sha256": "0aed33000c441a72528459b9afe6c954294872fc095c63fa2ed8ea2aa03c65bf",
+      "git_blob": "25111b894dc2b5ce8559212ed6d724e20476d036"
+    },
+    "check/quadratic_tilt.py": {
+      "bytes": 2939,
+      "sha256": "de6afa0934be95072e914d14578e3de5f3752e8c31849b5511b273ac003bac2b",
+      "git_blob": "4cb6ff822dbebea0353e8d09fe4728af25588958"
+    },
+    "input/README.md": {
+      "bytes": 1567,
+      "sha256": "3fd0386de280cd236b310f326a26727039022d01bfb79aaa0a317d03d51ae76d",
+      "git_blob": "02994cf624af7409a69c93abdee6c6632034bc06"
+    },
+    "input/problem.md": {
+      "bytes": 2354,
+      "sha256": "331b5e45222299eabc7162dc4603c882bae5ebcbda9097b5e1d1ba71caa91634",
+      "git_blob": "30a1064c0386821a8a3653fa52eb0e8791b92a76"
+    },
+    "input/source-001.json": {
+      "bytes": 8226,
+      "sha256": "acefbf3bb38be3dff608ee15efd2b28880284beb2e8741eb2a4b4c293db727a2",
+      "git_blob": "e8c11a583173f02262a8322b8c2cccac103e2dd2"
+    },
+    "msg/information-flow.md": {
+      "bytes": 7071,
+      "sha256": "afac79dec34e59f45e7ede7256861174cfd58ecaa048c1aaf1c8445f8bd7fc29",
+      "git_blob": "d3c9057dc41fdbb75568293f43604de13a937b3b"
+    },
+    "msg/plane-projection-review.md": {
+      "bytes": 21097,
+      "sha256": "5cbc0a9fea6b15d1a48f83ac9b51a23ef99c885eb83dde71ef524679a75ab097",
+      "git_blob": "5086ba8f706a4bd0a88da039ca9d9be0dc91bad3"
+    },
+    "msg/zero-spectrum.md": {
+      "bytes": 3453,
+      "sha256": "ce2b302e936423bd0700f76a27a886ac489a489ce6ae808fea31bd7d822d586e",
+      "git_blob": "2e9a902ef6ceabe065c9f971510c38016567f6ad"
+    },
+    "output/batch-001.md": {
+      "bytes": 8903,
+      "sha256": "023ecb6d23c683899439d00c16a3590f2c0dac82897c4481d8b2ec3bb90bceae",
+      "git_blob": "d24202e96e9dc671d40e43659781dcde04555b36"
+    },
+    "output/plane-rank.md": {
+      "bytes": 20427,
+      "sha256": "48bf05200fb51311067e759b4953869d9a6ee22776731c4eb2e6cb0ad345ec44",
+      "git_blob": "4d54bc88620c9ebbe0c6eba40e25a2620169cbd4"
+    },
+    "work/information-flow.md": {
+      "bytes": 12473,
+      "sha256": "6297624f8f8a45a6cef0ebcf642ee2eb132f8da2e3ed48fae54f75de584361ae",
+      "git_blob": "aa38b75deb4bfb22ef40f08631ab311bac009acb"
+    },
+    "work/zero-spectrum.md": {
+      "bytes": 21399,
+      "sha256": "03d4642c4527d4425f7043c8b98b28e26f67868a94b210ef2ae743a656cb6c8f",
+      "git_blob": "ecd02474ac8f227c4202eaf30dd589d060e99367"
+    }
+  }
+}

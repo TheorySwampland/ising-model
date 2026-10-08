@@ -1,0 +1,149 @@
+{
+  "scope": "exact finite-graph moments; floating exponential integration; no scaling claim",
+  "sharp_constant": {
+    "lower": 1.600714782452612,
+    "upper": 1.9741110194287386
+  },
+  "case": [
+    {
+      "name": "single_spin",
+      "vertices": 1,
+      "edges": 0,
+      "variance_exact": "1",
+      "deficit_exact": "2",
+      "deficit": 2.0,
+      "endpoint_scaled": 1.9606710657729196,
+      "case": [
+        {
+          "strength": 0.0,
+          "lower": 0.9999999999999996,
+          "actual": 1.0,
+          "upper": 1.0
+        },
+        {
+          "strength": 0.3,
+          "lower": 1.150565604907511,
+          "actual": 1.161834242728283,
+          "upper": 1.1620483737217464
+        },
+        {
+          "strength": 0.8,
+          "lower": 1.315386052732047,
+          "actual": 1.4918246976412703,
+          "upper": 1.4970375705877972
+        },
+        {
+          "strength": 1.0,
+          "lower": 1.3460353224080295,
+          "actual": 1.6487212707001282,
+          "upper": 1.6600228795504823
+        }
+      ]
+    },
+    {
+      "name": "independent_weighted",
+      "vertices": 6,
+      "edges": 0,
+      "variance_exact": "155/18",
+      "deficit_exact": "14993/24025",
+      "deficit": 0.6240582726326743,
+      "endpoint_scaled": 1.8401646201808717,
+      "case": [
+        {
+          "strength": 0.0,
+          "lower": 0.9999999999999996,
+          "actual": 1.0,
+          "upper": 1.0
+        },
+        {
+          "strength": 0.3,
+          "lower": 1.1793498990067333,
+          "actual": 1.1816580565376242,
+          "upper": 1.182525252539557
+        },
+        {
+          "strength": 0.8,
+          "lower": 1.6053540222368217,
+          "actual": 1.7135035175350808,
+          "upper": 1.7602495006431929
+        },
+        {
+          "strength": 1.0,
+          "lower": 1.8009749386515757,
+          "actual": 2.0703815572073383,
+          "upper": 2.2210855494566064
+        }
+      ]
+    },
+    {
+      "name": "path",
+      "vertices": 5,
+      "edges": 4,
+      "variance_exact": "35/3",
+      "deficit_exact": "222/175",
+      "deficit": 1.2685714285714285,
+      "endpoint_scaled": 1.922326489347443,
+      "case": [
+        {
+          "strength": 0.0,
+          "lower": 0.9999999999999996,
+          "actual": 1.0,
+          "upper": 1.0
+        },
+        {
+          "strength": 0.3,
+          "lower": 1.1650064652710885,
+          "actual": 1.1715705696348913,
+          "upper": 1.1721685638942583
+        },
+        {
+          "strength": 0.8,
+          "lower": 1.4289562145311938,
+          "actual": 1.5842591471675502,
+          "upper": 1.603890042333045
+        },
+        {
+          "strength": 1.0,
+          "lower": 1.508291293727157,
+          "actual": 1.8113334988643885,
+          "upper": 1.860128047854369
+        }
+      ]
+    },
+    {
+      "name": "weighted_cube",
+      "vertices": 8,
+      "edges": 12,
+      "variance_exact": "17239127/1205600",
+      "deficit_exact": "514459424814537/297187499722129",
+      "deficit": 1.7310937549377337,
+      "endpoint_scaled": 1.951444697080379,
+      "case": [
+        {
+          "strength": 0.0,
+          "lower": 0.9999999999999996,
+          "actual": 1.0,
+          "upper": 1.0
+        },
+        {
+          "strength": 0.3,
+          "lower": 1.1556805730741078,
+          "actual": 1.165287517671511,
+          "upper": 1.1656129852545636
+        },
+        {
+          "strength": 0.8,
+          "lower": 1.351233279403126,
+          "actual": 1.522545307959269,
+          "upper": 1.5312769657909953
+        },
+        {
+          "strength": 1.0,
+          "lower": 1.3955127483273517,
+          "actual": 1.701281191555497,
+          "upper": 1.7210418273299528
+        }
+      ]
+    }
+  ]
+}
