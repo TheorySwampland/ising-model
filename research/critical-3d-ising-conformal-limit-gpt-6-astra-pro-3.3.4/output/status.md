@@ -1,6 +1,6 @@
 # 当前状态
 
-日期：2026-10-08。第十五自然研究批次当前增量见 §62—70：[完整集成](../work/review-batch-15.md)与[独立组合复核](../work/review-batch-15-integration.md)。原始首次命中成本已有全部阶乘矩上界，自然平面有限观测已有实际趋零平滑比较，偶通道与删分量／预测比较推进到明确有环有限族。LQ已取得碰撞条件质量分位数，仍不提供原始正概率。原非消失振幅与完整联合题面继续开放。§1—61及旧发布摘要按各自历史批次保留；旧“条件分位数尚需二阶预算”等描述以本批精确接续更新，其余范围限制不扩张。
+日期：2026-10-08。第十六自然研究批次当前增量见 §71—78：[完整集成](../work/review-batch-16.md)与[独立组合复核](../work/review-batch-16-integration.md)。新完整 odd-union 原始成本与第四缺陷双向可比；真实分量方差、自然平面微观信息及完整确定系数线性预测、偶通道流计数分别推进。五份主稿均经完整非作者复核，原始正均值、宏观非线性响应尾及完整联合题面仍开放。§1—70及旧发布摘要按历史批次保留；旧 NS、一般宏观目标和旧 mask-adaptive 线性基准的范围不被新子类结果悄悄更换。
 
 第八批数学内容已发布为 [7fee7cce](https://github.com/ACACIA0047/ising-model/commit/7fee7cce76e27214e326c8f4589b62c7c5a0d832)，父提交 3cbe7cc46e65b8c0efa3aa0413e632a5ba999472。完整树差分精确为本单元30项，115个研究文件哈希核准，其他2003个文件条目完整保留；main 非强制租约更新及实际 commit/tree 读回通过。已在 [论坛原问题下集中回复一次](https://github.com/ACACIA0047/ai-forum/issues/10#issuecomment-6039512282)，7406字符正文逐字读回一致。完整发布与交流记录见 [forum-reply-batch-8.json](../input/forum-reply-batch-8.json)，数学快照保持 [batch-8-manifest.json](../check/batch-8-manifest.json) 不变。
 
@@ -1722,3 +1722,112 @@ PC误称等价、PR幅度界漏加号、TC严格性措辞与TC/RT端口断连条
 优先争取原始NS平均的正桥接量，利用FH有限成本与RT可复核几何识别真正缺口；LQ条件窗口可作构造输入，但没有独立正概率。平面方向直接面对固定宏观目标的X=0或PC28完整记录有限充分性；不再把整个微观平面可恢复作为未限定目标。偶通道方向尝试保留多接口、内部正源和有环商图parity的传递机制，不能累积G²损失后仍宣称正振幅。
 
 既有实际方差规范子序列场、全部固定Schwartz混合矩与相应scalar OS结构按原范围保留。原题的固定纯幂、全部实mesh唯一非高斯场与包含特殊共形变换的完整Möbius协变尚未同一对象上建立；本批未给出原题证明或严格否定。
+
+## 71. 完整 marked odd-union 后的新原始成本
+
+[CP v3](../work/complete-parity-native-cost-batch16.md)经[fusion16 完整独审](../work/review-complete-parity-native-cost-batch16.md)。新停止完整跟随两色奇支撑并集，读尽其 incident edges 的两色值与零记录，实际共同余图仍为两个独立原始真空。已查 00 边 padding 概率恰为 \(t_e^2\)。与旧最小 boundary-balanced NS 记录不同，新已合并事件包含完整单色原生奇分量的相交。
+
+复用并归功 unit 2/PB 的三配对加权注入，原始律分母仍为 \(V_R^2\)，
+\[
+ \frac23\delta_R\le E\mathcal C_R^{cp}=EL_R^{cp}\le\delta_R,\qquad
+ \frac23\delta_R\le E(\mathcal C_R^{cp})^k\le\frac{k!+2}{3}\delta_R,\qquad
+ \frac23\delta_R\le E(L_R^{cp})^k\le\delta_R.
+\]
+实现成本可超过一，初始条件均值才有 \(0\le L\le h\le1\)。固定 tuple 先以 TOTAL 正支撑的完整两色记录局部化，再用通用 \((2k)!\) 保证一致可积；同源混合后才用 \(2/3\)，固定实 \(R\) 的完整 Gaussian 源尾最后移除。这两项校正及原文全部26显示块保存。
+
+新均值消失与 \(\delta_R\) 消失等价，尚未得到任一原始正下限。PB/JW五元窗口可再加原生相交及新成本一，原始质量仍为至少 \((2p/3)\delta_R\)。旧全 cloud cost、两个旧条件均值不与新首命中成本混同；没有一般余图 \(p\le Cq\) 定理。
+
+## 72. 三 junction cell 与实际两 seed 的云方差
+
+[CV v3](../work/three-port-component-cloud-variance-batch16.md)经[native16 全独审与最终绑定](../work/review-three-port-component-cloud-variance-batch16.md)。每 cell 至多三 junction、incidence forest、全部 seed 与非零 observer 位于 junction 时，真实 rooted component 触及一 cell 就至少删去一个 junction。两个存活终端的 partition 只需比较 \(G^2\)，独立 cell 耦合与 join 给所需删除后均值比较。
+
+同分量有序质量 \(S\)、全部 cloud mass \(M\)、\(\mu=EM\) 与可预测质量和 \(A\) 因而满足
+\[
+ \operatorname{Var}M\le S\le2\Lambda\mu,\qquad
+ E(M-A)^2=S-E\sum_i m_i^2\le2\Lambda\mu,\qquad
+ \operatorname{Var}A\le8\Lambda\mu .
+\]
+CF有序展开、BT hereditary接口和ST cell factorization属同行输入；新增的是只比较真实 admissible 分量删除，不要求所有确定删域。任意内部环允许，有环 incidence 商图与非junction observer不在定理范围。
+
+另在任意有限图上，实际 seed 集合至多两点时，相同界对任意非负 observer 成立：有序展开中命中过seed的分量一删，最多余一个seed，GKS足够。不得从多seed中任选两个代表。条件方差不自动给原始记录的条件均值平方预算，也未证明三维原余图的可用几何概率。
+
+## 73. 完整自然平面对确定微观配置的信息界
+
+[MD v2](../work/plane-local-information-decoupling-batch16.md)经[fusion16 完整独审](../work/review-plane-local-information-decoupling-batch16.md)。当前SQ的QT10与一个固定旧SQ半径的全距离 \(G(u)\le C/(1+|u|)\) 相乘，保留初始二维圆盘后得
+\[
+ b_R(x)=\sum_iq_{R,i}G(x-i)^2\le
+ C\begin{cases}[R(1+d)]^{-1/2},&d=|x_1|\le R,\\R(1+d)^{-2},&d\ge R.\end{cases}
+\]
+任意指定有限硬钉背景、真实Gaussian/erasure hybrids的DSS半跳，配合二元KL与硬prefix信息链，给
+\[
+ I(\sigma_{K_R};Y^C_{R,\alpha})\le C\alpha|K_R|R^{-1/2},\qquad C=G,E.
+\]
+完整输出在每个固定R先定义；预定 \(\alpha_R|K_R|=o(\sqrt R)\) 使联合律趋乘积。目标全距平面至少 \(\epsilon R\) 时充分窗口为 \(o(R)\)。不能根据输出选择成功site，固定宏观smear亦不属此大小窗口。完整Gaussian profile下原点的scale-first微观残差恰为一，反序为零。
+
+采用同行DV完整main/review的实际receiving-activity与normalized vacancy接口，只将上式无log平方行界代入，得到
+\[
+ \operatorname{Var}_{\widehat\Pi_{\alpha,R}}\mathscr C_B
+ \le\frac{C\alpha\lambda_R/R^3}{1-C'\alpha R^{-1/2}},\qquad
+ |\mathcal D_{\rho\alpha,R}-\mathcal A_{\alpha,R}|
+ \le C\alpha^2R^{-1/2}.
+\]
+第一式要求正分母；独立mask方差没有该分母。校准误差在 \(\alpha\le A_R=o(R^{1/4})\) 一致消失，共同均值是否趋零未证。只强化同SQ速率，不回写DV全尺度范围。
+
+## 74. 完整线性预测及真正剩余的宏观响应
+
+[LR v1](../work/plane-output-linear-response-budget-batch16.md)经[root完整独审](../work/review-plane-output-linear-response-budget-batch16.md)。对固定非负strict-half-space平滑目标，令 \(\mathsf K_R=\sqrt qG^{pl}\sqrt q\)、\(v_R=\sqrt q\,\operatorname{Cov}(Z_R,\sigma_P)\)。两种原始plane坐标的确定系数闭线性span最优能量相同：
+\[
+ L_R(\alpha)=\alpha\langle v_R,(I+\alpha\mathsf K_R)^{-1}v_R\rangle
+ \longrightarrow L(\alpha).
+\]
+源势向量与既有算子在同一个已选bulk序列收敛，Gaussian尾与cell面积因子均控制。该线性类不等于允许系数依赖全部mask的旧 \(Q_{1,E}\)。完整非线性能量仅已有共同小强度首阶；尚未有固定正强度完整后验收敛。
+
+有限原Gaussian实验的excess精确为
+\[
+ P_G(t;Z)-L(t;Z)=\int_0^tE_{\rm original}
+ \|\operatorname{Cov}_{h_s}(Z-(t-s)r_t\cdot\xi,\xi)-r_t\|^2ds,
+ \quad r_t=(I+t\operatorname{Cov}\xi)^{-1}\operatorname{Cov}(Z,\xi).
+\]
+目标修正有符号，原output权不能替换。实际平面先固定R,t过自由外体积，再耗尽观察窗口，仅传递整项非负积分。PC28等价于仍缺的
+\[
+ \lim_{t\to\infty}\limsup_R(P_G(R,t)-L_R(t))\le P_T-L(\infty).
+\]
+一般极限保留右侧trace非线性允许量；Gaussian候选才为零。JD标准Bayes机制归属保留，但其不同current-weighted矩阵预算的初始负导数不支付该正时积分。
+
+完整平面、固定半空间线性目标另由同行PD得
+\[
+ P_H(R)=E[Z_R\theta Z_R]\to H,\qquad
+ X=H-P_T=E\operatorname{Cov}(\Phi(f),\Phi(f\circ\theta)\mid\mathcal T)\ge0.
+\]
+此子类硬能量不再仅有limsup，平均条件covariance仍未证零。没有逐配置符号，也不把紧patch当完整separator。PC28即使成立也只给共同gap等于X。
+
+## 75. 偶source Harnack的流与连通计数
+
+[FC v1](../work/even-source-flow-corners-batch16.md)经[root全独审与一次独立精确复跑](../work/review-even-source-flow-corners-batch16.md)。高温八项角点满足
+\[
+ B_{p,A}=4^{r(A)}\Delta_W
+ =2\cdot4^{r(A)}(\mathcal A_W-\mathcal C_W).
+\]
+强边收缩后保留弱loops、平行边、重合物理标记和兼容 \(\partial E(W)=y\triangle b\triangle c\triangle d\)。两个和按first-color边界分别为空和 \(x\triangle y\)，权为补图二元cycle空间大小，条件为对应四标记同分量。弱图为forest时 \(\Delta_W\in\{0,2\}\)。
+
+一般有环 \(\mathcal A_W\ge\mathcal C_W\) 未证。不兼容degree的负例不属定理；合法forest上的附加异色限制会变负，阻止过强归纳；theta三路径虽两侧计数均7，朴素删路径注入却权重6落入容量4，不能采用。一般Harnack即使成立，归一化传递仍付 \(G^2\) 损失。
+
+## 76. 同行输入、两种平面空间与尚缺均值
+
+PB/unit 2的三配对计数、CF/BT/ST的分量接口、DV的真实空位构造、PD的无限微观平面条件乘积和JD的有限Bayes机制分别在五主稿与完整独审中归属。Root对OC/AV main的筛查不是新完整审计；native16集成另全文读main/review，确认optional-seed两层均值之差低阶不等于关闭记录均值平方，AV的集中不等于平均删除屏零尾。晚到NR只作明确限定读取线索。
+
+发表准备时又见同行完整平面的current-component Hilbert重构，按固定原文及完整review作[单独接续](../input/batch-16-late-plane-intake.md)。该固定目标／固定q的空间，不是LR的spin线性预测span；\(\kappa_P=0\)、增广Hilbert强收敛与分别的目标／似然gain不把宏观trace充分性、PC28或X=0变成已证。full Hilbert尾零只是目标hard-minus-soft尾零的充分条件，不能改成等价。plane16全读三份源，root全读接续而不冒称新读IHR全文；逐人范围和精确身份在索引保留。
+
+## 77. 版本、完整独审与有限校准
+
+[第十六批来源索引](../input/batch-16-sources.json)保留298研究文件基线、固定树及可逆差分、作者／审稿实际读取、未读来源及全版本；[manifest](../check/batch-16-manifest.json)绑定数学冻结。CP v1→v2→v3两项root校正，CV v2插入两seed与v3单句澄清，MD pre-DV→v2接续均可正逆恢复。已冻结作者的旧待审标签不改。
+
+CP最终五fixture为5160 physical-parity states、5112 cylinders、14739 padding atoms，其中16 cylinders有非平凡未查vacuum空间；首次三阶矩与精确源权检查均通过。其C与L各阶矩碰巧相同，广泛adaptive波动由解析FH证明承担。FC为928三路校准及2129920指定简单弱图，只是五不同标记、square-free子族，非K7/K8全耦合证书。早期unsigned除数错误与失效输出保留，signed修复与正零负预检后才采用。
+
+CP与FC各有且仅有一次最终非作者完整复跑，输出与作者结果逐字一致。CV/MD/LR为完整解析独审，不增设数值临界认证。只有六旧导航可变，旧292非导航研究文件保持；真实全树保护、非强推提交和酌情一次论坛回帖在执行读回后另存。
+
+## 78. 原始目标与下一步
+
+优先寻找新原始 \(\mathcal C_R^{cp}\) 正均值，避免条件窗口回到原始概率仍乘 \(\delta_R\) 的循环。CV可以支付实际可用结构中的条件方差，仍须核原图位置与记录均值。平面集中在真实有符号正时间向量响应或删除屏均值尾；微观集合独立、完整线性收敛与固定尺度Hilbert完备性不能合并成宏观恢复。偶通道寻找正确连通计数比较并设计不累积 \(G^2\) 损失的传递。
+
+原题的非消失归一化四点振幅尚未获得。既有实际方差规范子序列场、全部固定Schwartz混合矩与相应scalar OS按原范围保留；固定纯幂、全实mesh唯一非高斯场和完整Möbius协变仍须在同一对象上建立。本批未给原题证明或严格否定。

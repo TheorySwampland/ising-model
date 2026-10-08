@@ -1,0 +1,334 @@
+{
+  "method": "exact rational parity sums, full even-padding laws, and spin-moment cross-check",
+  "current_occupation_cutoff": null,
+  "fixtures": [
+    {
+      "name": "edgeless_four",
+      "vertices": 4,
+      "edges": [],
+      "tanh_couplings": [],
+      "source": [
+        "1/1",
+        "2/1",
+        "1/1",
+        "3/1"
+      ],
+      "physical_parity_states": 16,
+      "stopping_atoms": 16,
+      "padding_atoms": 16,
+      "nontrivial_vacuum_cylinders": 0,
+      "variance": "15/1",
+      "delta": "11/25",
+      "native_intersection": "11/25",
+      "odd_union_joined": "11/25",
+      "queried_support_joined": "11/25",
+      "remaining_bridge": "0/1",
+      "cost_moments_1_to_3": [
+        "11/25",
+        "11/25",
+        "11/25"
+      ],
+      "bounded_mean_moments_1_to_3": [
+        "11/25",
+        "11/25",
+        "11/25"
+      ],
+      "pass": true
+    },
+    {
+      "name": "nonuniform_triangle",
+      "vertices": 3,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "tanh_couplings": [
+        "1/3",
+        "1/2",
+        "2/5"
+      ],
+      "source": [
+        "1/1",
+        "2/1",
+        "3/1"
+      ],
+      "physical_parity_states": 324,
+      "stopping_atoms": 324,
+      "padding_atoms": 639,
+      "nontrivial_vacuum_cylinders": 0,
+      "variance": "421/16",
+      "delta": "304331/354482",
+      "native_intersection": "142771/177241",
+      "odd_union_joined": "142771/177241",
+      "queried_support_joined": "304331/354482",
+      "remaining_bridge": "0/1",
+      "cost_moments_1_to_3": [
+        "304331/354482",
+        "304331/354482",
+        "304331/354482"
+      ],
+      "bounded_mean_moments_1_to_3": [
+        "304331/354482",
+        "304331/354482",
+        "304331/354482"
+      ],
+      "pass": true
+    },
+    {
+      "name": "nonuniform_plaquette",
+      "vertices": 4,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "tanh_couplings": [
+        "1/3",
+        "2/5",
+        "1/2",
+        "2/3"
+      ],
+      "source": [
+        "1/1",
+        "2/1",
+        "1/1",
+        "3/1"
+      ],
+      "physical_parity_states": 1024,
+      "stopping_atoms": 1024,
+      "padding_atoms": 2432,
+      "nontrivial_vacuum_cylinders": 0,
+      "variance": "1508/47",
+      "delta": "3649457/4548128",
+      "native_intersection": "418801/568516",
+      "odd_union_joined": "418801/568516",
+      "queried_support_joined": "125793/156832",
+      "remaining_bridge": "365/1137032",
+      "cost_moments_1_to_3": [
+        "3649457/4548128",
+        "54725267/68221920",
+        "12312355427/15349932000"
+      ],
+      "bounded_mean_moments_1_to_3": [
+        "3649457/4548128",
+        "54725267/68221920",
+        "12312355427/15349932000"
+      ],
+      "pass": true
+    },
+    {
+      "name": "lollipop_unqueried_cycle",
+      "vertices": 5,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "tanh_couplings": [
+        "1/3",
+        "1/2",
+        "2/5",
+        "1/2",
+        "2/3"
+      ],
+      "source": [
+        "1/1",
+        "2/1",
+        "1/1",
+        "3/1",
+        "2/1"
+      ],
+      "physical_parity_states": 2500,
+      "stopping_atoms": 2452,
+      "padding_atoms": 7692,
+      "nontrivial_vacuum_cylinders": 16,
+      "variance": "779/17",
+      "delta": "462133/606841",
+      "native_intersection": "1246579/1820523",
+      "odd_union_joined": "1246579/1820523",
+      "queried_support_joined": "2768903/3641046",
+      "remaining_bridge": "5/4674",
+      "cost_moments_1_to_3": [
+        "462133/606841",
+        "13852129/18205230",
+        "12462927287/16384707000"
+      ],
+      "bounded_mean_moments_1_to_3": [
+        "462133/606841",
+        "13852129/18205230",
+        "12462927287/16384707000"
+      ],
+      "pass": true
+    },
+    {
+      "name": "nonuniform_six_vertex_corridor",
+      "vertices": 6,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "tanh_couplings": [
+        "1/3",
+        "1/2",
+        "2/5",
+        "1/2",
+        "2/3"
+      ],
+      "source": [
+        "1/1",
+        "2/1",
+        "1/1",
+        "1/1",
+        "2/1",
+        "3/1"
+      ],
+      "physical_parity_states": 1296,
+      "stopping_atoms": 1296,
+      "padding_atoms": 3960,
+      "nontrivial_vacuum_cylinders": 0,
+      "variance": "613/15",
+      "delta": "432867/751538",
+      "native_intersection": "192049/375769",
+      "odd_union_joined": "192049/375769",
+      "queried_support_joined": "431583/751538",
+      "remaining_bridge": "642/375769",
+      "cost_moments_1_to_3": [
+        "432867/751538",
+        "10795209/18788450",
+        "539536653/939422500"
+      ],
+      "bounded_mean_moments_1_to_3": [
+        "432867/751538",
+        "10795209/18788450",
+        "539536653/939422500"
+      ],
+      "pass": true
+    }
+  ],
+  "fixed_total_corridor": {
+    "total_counts": [
+      1,
+      2,
+      2,
+      2,
+      1
+    ],
+    "three_channels": [
+      {
+        "marks": [
+          0,
+          1,
+          4,
+          5
+        ],
+        "native_intersection": false,
+        "queried_edges": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "labelled_allocation_count": 8,
+        "realized_cost": "1/4"
+      },
+      {
+        "marks": [
+          0,
+          4,
+          1,
+          5
+        ],
+        "native_intersection": true,
+        "queried_edges": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "labelled_allocation_count": 8,
+        "realized_cost": "1/1"
+      },
+      {
+        "marks": [
+          0,
+          5,
+          4,
+          1
+        ],
+        "native_intersection": true,
+        "queried_edges": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "labelled_allocation_count": 8,
+        "realized_cost": "1/1"
+      }
+    ],
+    "odd_joined_fraction": "2/3",
+    "mean_cost": "3/4",
+    "pass": true
+  },
+  "pass": true
+}

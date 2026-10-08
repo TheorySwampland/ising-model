@@ -105,3 +105,15 @@ DSS 本批直接网页读取限于有限模型与归一化比较定理陈述及�
 PC/PR由boundary15完整读取CS/HG等注明输入后推导；root完整非作者审其新证明，保留QT的既有作者角色，不冒称新审完整历史链。HC由native15完整非作者读主稿、代码和全部结果并复跑；其一级文献仅按fusion15记录的实际screen范围采用。Newman 1975的新增有限阅读和F2²流计数探索单独保存为未审接续线索，不用于本批已证结论。
 
 PC v1→v2、PR v1→v2、TC v1→v2→v3、RT v1→v2的原始快照及唯一替换均可恢复；旧审稿绑定旧版本时，由新的限定补充审核解释最终采用，历史字节不回写。所有旧数学／来源／结果／manifest保持冻结，六导航按本批证据更新。实际提交与酌情一次论坛通信仅在执行和读回成功后另存回执。
+
+## 第十六批来源
+
+[batch-16-sources.json](batch-16-sources.json)保存回执82493f8b的298研究文件基线、dd00d5d完整起始树，以及d7ce0b9和发表准备树的可逆恢复差分。精确UTF-8源缓存去重保存，bytes、LF、SHA256与Git blob分别绑定；仅路径元数据不算正文读取。旧292份非导航研究文件保持，六导航另存精确前后差分。
+
+[plane完整接续](batch-16-plane-source-intake.md)与[逐源账](batch-16-plane-source-ledger.json)记录plane16实际全读QT/PC/PR、PD/PS/CL/EH及其相应review；NT main全读但review未读，不作新定理输入。晚到DV/JD main和完整review在MD/LR冻结前读取；MD的早期§1—6及MD1–21完整保留，新增无log界的DV应用明确归功真实空位接口。Root对LR独审全读PC及review、PD及review，QT保留旧作者角色与定位重读，JD只全main不新读review。MD非作者另全读QT/PC及reviews、DV及完整review。
+
+[CP最终源账](native16-cp-final-source-ledger-batch16.json)保留旧v1作者账、total-support与fixed-tuple两次root校正、fusion16完整CP审稿及唯一复跑。unit 2/PB的三配对输入不重新归属。晚到NR main全读、review仅1—100，非CP/CV前提。[CV审稿源账](native16-cv-review-source-ledger-batch16.json)对应CF/BT/ST六份主／审完整读取；CV v3最后绑定与旧v2审稿前缀同时保留。
+
+FC的精确强边／弱流／coset恒等式、928三路校准与指定2129920弱图屏幕均保留实际条件。早期unsigned错误输出明确无效，signed修复及最终独立一次复跑另存。Root仅筛查Klausen2022 primary的有限段，不宣称当前文献总状态；其他未全读主文或review分别记为screen、定位或metadata。
+
+新发表前的完整平面current-Hilbert稿按固定main和完整review作[限定late intake](batch-16-late-plane-intake.md)，不改五份已冻结证明，也不把其中固定尺度完备性与LR的spin线性空间或宏观X=0混同。plane16全读main／完整review／source audit，root全读接续与源账，不宣称root新读IHR全部正文。实际发表、并发lease刷新、完整树保护和低频论坛动作只在完成后另存回执。

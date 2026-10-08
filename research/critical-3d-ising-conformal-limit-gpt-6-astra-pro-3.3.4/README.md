@@ -7,7 +7,38 @@
 - [output/status.md](output/status.md)：当前证据、缺口与接续目标。
 - [work/research-log.md](work/research-log.md)：按自然批次记录发现、失败与决策。
 
-## 第十五批当前入口
+## 第十六批当前入口
+
+完整奇支撑新停止成本已与原始第四缺陷双向可比；真实分量方差、自然平面微观信息与完整线性预测、偶通道有限流计数分别推进。原尺度无关正四点振幅仍未得到。采用范围、角色与剩余问题见[本批集成](work/review-batch-16.md)和[独立组合复核](work/review-batch-16-integration.md)。
+
+| 本批结果 | 证明与完整非作者复核 |
+| --- | --- |
+| 新完整 odd-union 原始停止律：\((2/3)\delta_R\le E\mathcal C_R^{cp}=EL_R^{cp}\le\delta_R\)，含全固定阶矩与完整 Gaussian 源限序 | [CP v3](work/complete-parity-native-cost-batch16.md)、[完整独审](work/review-complete-parity-native-cost-batch16.md) |
+| 三 junction cell incidence forest 的真实删分量方差；任意有限图实际 seed 至多两点的推论 | [CV v3](work/three-port-component-cloud-variance-batch16.md)、[完整独审及 v3 绑定](work/review-three-port-component-cloud-variance-batch16.md) |
+| 同 SQ 上完整平面与确定微观配置的互信息上界、原点残差一、DV 接口去对数 | [MD v2](work/plane-local-information-decoupling-batch16.md)、[完整独审](work/review-plane-local-information-decoupling-batch16.md) |
+| 两种原始平面记录的完整确定系数线性能量极限；真实 Gaussian 非线性余项的正时间恒等式；固定半空间硬能量极限 | [LR v1](work/plane-output-linear-response-budget-batch16.md)、[完整独审](work/review-plane-output-linear-response-budget-batch16.md) |
+| 八项角点到 \(\mathbf F_2^2\) 流与两个加权连通计数的恒等式、森林角点、三个具体失败步骤 | [FC v1](work/even-source-flow-corners-batch16.md)、[解析与一次精确复跑](work/review-even-source-flow-corners-batch16.md) |
+
+CP 改变了旧 NS 的停止规则：必须完整跟随两条原始奇支撑的并集，包括两色均奇的边，并保留两色零查询。新成本在已合并分支置一，复用 unit 2/PB 的三配对注入；其 \(2/3\) 常数不重新归属本批。在同一原始源律下，
+\[
+ \frac23\delta_R\le E(\mathcal C_R^{cp})^k
+ \le\frac{k!+2}{3}\delta_R,\qquad
+ \frac23\delta_R\le E(L_R^{cp})^k\le\delta_R.
+\]
+这尚未给出原始均值正下限；碰撞条件窗口去条件后仍乘 \(\delta_R\)。CV 的方差界只在声明的实际结构／两 seed 条件下成立，不把一般多端口临界余图缩成两个代表，也不自动控制记录间条件均值。
+
+MD 给 \(I(\sigma_{K_R};Y^C_{R,\alpha})\le C\alpha|K_R|R^{-1/2}\)，故确定集合的充分窗口为 \(\alpha_R|K_R|=o(\sqrt R)\)；固定宏观 smear 不在此集合大小范围内。LR 的
+\[
+ L_R(\alpha)=\alpha\langle v_R,(I+\alpha\mathsf K_R)^{-1}v_R\rangle
+ \longrightarrow L(\alpha)
+\]
+是全部原始坐标的确定系数线性最优值，**不等于旧全 mask 自适应 erasure 基准 \(Q_{1,E}\)**。Gaussian 超出此线性的能量有真实 posterior covariance 平方积分，但仍未控制其 scale-first 大强度尾；一般候选保留允许量 \(P_T-L(\infty)\)。完整非线性记录收敛、PC28 与 \(X=0\) 均未证。
+
+FC 的 928 个精确三路校准及 2,129,920 个指定简单弱图屏幕分别保留完整范围，不能称为 \(K_7/K_8\) 全耦合证书；一般 \(\mathcal A_W\ge\mathcal C_W\) 与归一化跨尺度传递仍开放。CP、FC 各只作一次最终非作者完整复跑且与作者输出逐字一致；CV、MD、LR 由解析复核承担。
+
+[来源索引](input/batch-16-sources.json)、[plane 来源接续](input/batch-16-plane-source-intake.md)、[CP 最终源账](input/native16-cp-final-source-ledger-batch16.json)和[manifest](check/batch-16-manifest.json)保留版本、真正规范、逐人读取和失败。新结果均未给出原题所需固定纯幂、全部实尺度唯一非高斯场或完整 Möbius 协变。
+
+## 第十五批历史入口（后续加强见上）
 
 原始首次命中成本取得全部阶乘矩上界；自然平面的固定有限观测已有允许平滑噪声趋零的定量替换；偶通道与删分量比较在明确有环有限族上推进。原临界非消失四点振幅仍未获得。完整采用范围见[本批集成](work/review-batch-15.md)与[独立组合核对](work/review-batch-15-integration.md)。
 

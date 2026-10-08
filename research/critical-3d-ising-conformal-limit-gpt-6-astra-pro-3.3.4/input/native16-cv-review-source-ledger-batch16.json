@@ -1,0 +1,322 @@
+{
+  "research_batch": 16,
+  "research_date_utc": "2026-10-08",
+  "reviewer": "/root/native16",
+  "author": "/root",
+  "non_author_role": "No CV proposal, derivation or precheck before author freeze. Optional line-102 clarification was suggested only during independent review; root applied it. Separate CP authorship is not a CV formation contribution.",
+  "verdict": "PASS CV1--CV13 for exact final author v3, finite original-law scope only.",
+  "clock_observed_after_version_binding_utc": "2026-10-08 12:11:41 UTC",
+  "publication_status": "Local new files only. Git identities for new objects are computed, not claims of actual remote storage, commit, ref or Forum publication.",
+  "author_versions": {
+    "v1": {
+      "snapshot": "root16-CV-author-v1.md",
+      "bytes": 20571,
+      "lf": 198,
+      "sha256": "6142e19150ba87ff288babec305bf3da12fa5d108a7fbde22a957e684f762fa2",
+      "git_blob": "846d362e264356d9a66c6a1d851412d7fb01b23f"
+    },
+    "v2": {
+      "snapshot": "root16-CV-author-v2.md",
+      "bytes": 21893,
+      "lf": 210,
+      "sha256": "84bef2234bd6ea48fba1f57fd58f6f18e49b44b8eab4d0ae1b6e31251587e44a",
+      "git_blob": "427b62b3894099a30fc44c9a6f1653ff18d68b95"
+    },
+    "v3": {
+      "snapshot": "root16-CV-author-v3.md",
+      "bytes": 21931,
+      "lf": 210,
+      "sha256": "867a0c20763485e8798526b5438f32e38a514f72abe8750767e3ec47d8503908",
+      "git_blob": "b46907b3e2baa16abb9cfb7f235995104081256d"
+    }
+  },
+  "author_read_scope": {
+    "v2": "Full 1--210, including source and failure sections; final consecutive reread 1--120 and 121--210.",
+    "v1": "Whole-snapshot exact comparison and inverse reconstruction; no separate full proof read. All v1 text is unchanged within the completely read v2.",
+    "v3": "Complete 21-LF change record and actual surrounding author lines 80--110. Entire unchanged text is the already completely read v2; whole-string unique forward/inverse comparison verifies that only line 102 changes."
+  },
+  "author_v1_v2_binding": {
+    "map_cache": "root16-author-revision.json",
+    "bytes": 3180,
+    "lf": 20,
+    "sha256": "4eafc0ade856e5d4a8d4aa344bc9bc17fb68b020cf3e48ceb38bca9561f8540a",
+    "git_blob": "4f8442616eccaee3a0d015727a9a50a7b211b126",
+    "complete_map": {
+      "path": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/three-port-component-cloud-variance-batch16.md",
+      "version": "v2",
+      "author": "root",
+      "status": "author freeze, pending complete independent review",
+      "v1": {
+        "bytes": 20571,
+        "lf": 198,
+        "sha256": "6142e19150ba87ff288babec305bf3da12fa5d108a7fbde22a957e684f762fa2",
+        "git_blob": "846d362e264356d9a66c6a1d851412d7fb01b23f"
+      },
+      "v2": {
+        "bytes": 21893,
+        "lf": 210,
+        "sha256": "84bef2234bd6ea48fba1f57fd58f6f18e49b44b8eab4d0ae1b6e31251587e44a",
+        "git_blob": "427b62b3894099a30fc44c9a6f1653ff18d68b95"
+      },
+      "reason": "Add explicit arbitrary-graph at-most-two-seed corollary CV13. All previous text is unchanged.",
+      "unified_diff": "--- v1\n+++ v2\n@@ -169,6 +169,18 @@\n This proves CV3. The sharper intermediate bound (sqrt(S)+sqrt(S-E sum_i m_i^2))^2 is also valid. On a forest the exact three-point connection equals the product in CV10 without the coefficient two, yielding the already established constants one and four. Empty seeds, zero observer, or mu=0 have the appropriate zero identities. On an edgeless graph with seeded positive observer mass, M=A is deterministic and both variances vanish, but S need not vanish.\n \n ## 7. Actual residual kernels and the boundary of the gain\n+\n+There is also an unrestricted-graph two-seed corollary of the same ordered-component identity. On ANY finite original free zero-field ferromagnetic graph, allow arbitrary nonnegative observer weights on all vertices, but assume |T|<=2. On the event C_z meets T, at most one target t survives. If none survives its remaining mean is zero. Otherwise singleton switching and GKS give\n+\n+\\[\n+ \\mu_{H\\setminus C_z}(\\{t\\})\n+ =\\sum_{w\\notin C_z}g_wG_{H\\setminus C_z}(t,w)^2\n+ \\le\\sum_wg_wG_H(t,w)^2\n+ =\\mu_H(\\{t\\})\\le\\mu_H(T).\n+ \\tag{CV13}\n+\\]\n+\n+Thus CV8--CV12 prove Var M<=2 Lambda mu and Var A<=8 Lambda mu on every such graph, without any cell or junction restriction. This statement needs the comparison only on the event I_z=1; it asserts nothing about arbitrary deleted components avoiding T. It includes T empty, one target and all repeated observer labels. If used conditionally in a critical source experiment, the ACTUAL geometric seed set must have at most two elements before its vacuum continuation. Replacing a larger set by two chosen representatives can discard cloud mass and gives no such comparison for the original larger cloud. This corollary does not make the many-seed CK budget vanish. Its deduction is recorded here as an author-side supplement to the new three-port theorem, without an external-priority claim.\n \n One may apply CV3 conditionally whenever a separately proved experiment leaves two ORIGINAL vacuum currents on an actual finite graph having the specified architecture, with every surviving seed and nonzero observer at its junctions. Edge deletions can be included from the start by restricting each original cell. Subsequent actual components then satisfy the argument above. All random stopping records and source weights must remain when such conditional inequalities are averaged.\n \n"
+    },
+    "independent_verification": {
+      "whole_unified_diff_exact": true,
+      "only_change": "Insert 1322 bytes /12 LF after v1 line 172.",
+      "forward_and_inverse_whole_strings": true,
+      "all_12_previous_displayed_blocks_unchanged": true,
+      "sole_new_display": "CV13"
+    }
+  },
+  "author_v2_v3_binding": {
+    "map_cache": "root16-author-v3-change.json",
+    "bytes": 1165,
+    "lf": 21,
+    "sha256": "c0325d9ae725eecdc8bc48b816d3774184148740acd95c3b5524867186485ab4",
+    "git_blob": "05cee4741bdc837a4cf5d4135ff291df49e1e8d5",
+    "complete_map": {
+      "path": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/three-port-component-cloud-variance-batch16.md",
+      "requested_by": "native16 complete nonauthor review",
+      "reason": "Clarify may remove just one terminal; no assertion that an actual component meets at most one. Proof always used at least one removed terminal.",
+      "v2": {
+        "bytes": 21893,
+        "lf": 210,
+        "sha256": "84bef2234bd6ea48fba1f57fd58f6f18e49b44b8eab4d0ae1b6e31251587e44a",
+        "git_blob": "427b62b3894099a30fc44c9a6f1653ff18d68b95"
+      },
+      "v3": {
+        "bytes": 21931,
+        "lf": 210,
+        "sha256": "867a0c20763485e8798526b5438f32e38a514f72abe8750767e3ec47d8503908",
+        "git_blob": "b46907b3e2baa16abb9cfb7f235995104081256d"
+      },
+      "exact_from": "The uniform theorem CV3 uses at most three originally because a single newly removed component can encounter only one terminal of a cell.",
+      "exact_to": "The uniform theorem CV3 uses at most three originally because a newly removed component may remove just one terminal of a cell; there must then still be at most two survivors.",
+      "forward_inverse_verified": true,
+      "all_13_displays_unchanged": true
+    },
+    "independent_verification": {
+      "unique_from_and_to": true,
+      "forward_and_inverse_whole_strings": true,
+      "only_changed_line": 102,
+      "all_13_displayed_blocks_unchanged": true,
+      "current_author_file_equals_v3": true
+    }
+  },
+  "review_artifact": {
+    "unit_relative_path": "work/review-three-port-component-cloud-variance-batch16.md",
+    "bytes": 29813,
+    "lf": 176,
+    "sha256": "e144c1a8e65a77cdcccc780ce83aa6ef8401d14db7e51933a182a28efc4500f4",
+    "git_blob": "5e5a9a1fcfb19c4ab9960892b2967cbfe2c90a57",
+    "frozen_snapshot": "native16-cv-review-final.md",
+    "v2_review_prefix": {
+      "bytes": 27107,
+      "lf": 162,
+      "sha256": "c5bed019358f92ee5d74e8e1cafe64e1289625da26ab08453c4f3590e410e49d",
+      "git_blob": "2f71d500baba3c9deef956ca262ceada369ef041",
+      "snapshot": "native16-cv-review-v2-prefix.md",
+      "preserved_as_exact_prefix_of_final_review": true
+    }
+  },
+  "sources_completely_read_and_reconstructed": [
+    {
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/vacuum-cloud-variance-on-cactus-graphs.md",
+      "cache": "root16-source-vacuum-cloud-variance-on-cactus-graphs.md",
+      "bytes": 20205,
+      "lf": 194,
+      "sha256": "c89d92fa8f70bd60023b20f082a82a98bfd7aa7b19e5c6491ea606b3560d351c",
+      "git_blob": "4420fa71dc1320f2a055146d6facc5179abcfe73",
+      "commit": "dd00d5dfbfb0e0529e90ae11a09eb07062a8cdaa",
+      "tree": "eac6d49022d2d148ba8cfea6e1bade0cf8bce6c2",
+      "full_tree_blob_and_size_match": true,
+      "read_coverage_lines_inclusive": [
+        [
+          1,
+          194
+        ]
+      ],
+      "actual_execution_read_scope": "Complete main; all proof/source paragraphs read before the final review continuation.",
+      "role": "Ordered observer-pair expansion, true complement and retained scalar/Gram/martingale interface. Its cactus coupling is not used as a comparison for arbitrary three-port cells.",
+      "reader_role": "native16 non-author reviewer of CV; no prefreeze CV formation participation"
+    },
+    {
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-vacuum-cloud-variance-on-cactus-graphs.md",
+      "cache": "root16-source-review-vacuum-cloud-variance-on-cactus-graphs.md",
+      "bytes": 29716,
+      "lf": 170,
+      "sha256": "5f4926546a71032655de96ececd680c88692b8d23f8b278b1c7f3a50396f0b1e",
+      "git_blob": "1d7ece34ae17f5a1f6f8d344b50c24cba822b9b7",
+      "commit": "dd00d5dfbfb0e0529e90ae11a09eb07062a8cdaa",
+      "tree": "eac6d49022d2d148ba8cfea6e1bade0cf8bce6c2",
+      "full_tree_blob_and_size_match": true,
+      "read_coverage_lines_inclusive": [
+        [
+          1,
+          170
+        ]
+      ],
+      "actual_execution_read_scope": "1--90 and 91--170, including complete final canonical-binding appendix.",
+      "role": "Complete independent source reconstruction and scope record, not another independent CV vote.",
+      "reader_role": "native16 non-author reviewer of CV; no prefreeze CV formation participation"
+    },
+    {
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/articulation-vacuum-cloud-comparison.md",
+      "cache": "root16-source-articulation-vacuum-cloud-comparison.md",
+      "bytes": 26054,
+      "lf": 215,
+      "sha256": "77b162fd9ab67973ce872ac5d1430bf69f69f426330425e8d4fd66f6f988b7e5",
+      "git_blob": "7cd9821aef31265b326e36217820f5832faf5ba8",
+      "commit": "dd00d5dfbfb0e0529e90ae11a09eb07062a8cdaa",
+      "tree": "eac6d49022d2d148ba8cfea6e1bade0cf8bce6c2",
+      "full_tree_blob_and_size_match": true,
+      "read_coverage_lines_inclusive": [
+        [
+          1,
+          215
+        ]
+      ],
+      "actual_execution_read_scope": "Complete 1--215 main, including all mathematical/source/boundary sections.",
+      "role": "Stronger hereditary-domain comparison as a sufficient variance interface; fixed-cell product law and deleted-domain qualifications.",
+      "reader_role": "native16 non-author reviewer of CV; no prefreeze CV formation participation"
+    },
+    {
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-articulation-vacuum-cloud-comparison.md",
+      "cache": "root16-source-review-articulation-vacuum-cloud-comparison.md",
+      "bytes": 33020,
+      "lf": 171,
+      "sha256": "130f00cdf17c6fc135939c0c33e33c8db98acc29f36db632ac01dcadf57a0cc9",
+      "git_blob": "3b77def6081aa013e265a94d0fe64358d7cecf40",
+      "commit": "dd00d5dfbfb0e0529e90ae11a09eb07062a8cdaa",
+      "tree": "eac6d49022d2d148ba8cfea6e1bade0cf8bce6c2",
+      "full_tree_blob_and_size_match": true,
+      "read_coverage_lines_inclusive": [
+        [
+          1,
+          171
+        ]
+      ],
+      "actual_execution_read_scope": "1--90 and 91--171, including complete final canonical-binding and metadata-correction history.",
+      "role": "Complete proof review as a source. Historical maps and numerical drivers were not independently executed here.",
+      "reader_role": "native16 non-author reviewer of CV; no prefreeze CV formation participation"
+    },
+    {
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/soft-two-port-prediction-cell-trees.md",
+      "cache": "root16-source-soft-two-port-prediction-cell-trees.md",
+      "bytes": 28621,
+      "lf": 235,
+      "sha256": "a379d8aa4a36b39255a9888eb88f302c292124e6dacee7ac69a8eb0853ce627d",
+      "git_blob": "c7da28e9ea40c8ed6a71159061b5991c31205242",
+      "commit": "dd00d5dfbfb0e0529e90ae11a09eb07062a8cdaa",
+      "tree": "eac6d49022d2d148ba8cfea6e1bade0cf8bce6c2",
+      "full_tree_blob_and_size_match": true,
+      "read_coverage_lines_inclusive": [
+        [
+          1,
+          235
+        ]
+      ],
+      "actual_execution_read_scope": "Complete main. Initial output lost a middle segment; lines 95--180 were explicitly recovered. Coverage is all 1--235.",
+      "role": "Exact architecture and original-vacuum factorization. ST soft certificate is not a CV4--CV9 premise. ST's same-variable deletion moments provide an additional scalar CV10 check by Jensen.",
+      "reader_role": "native16 non-author reviewer of CV; no prefreeze CV formation participation"
+    },
+    {
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-soft-two-port-prediction-cell-trees.md",
+      "cache": "root16-source-review-soft-two-port-prediction-cell-trees.md",
+      "bytes": 35834,
+      "lf": 199,
+      "sha256": "cccc8499b9b383451e3cd9882da0e6d15b4c51f18df916a5e28ddc06596b14b5",
+      "git_blob": "81642314eb879b4777163f2a60dd40cb3482ee29",
+      "commit": "dd00d5dfbfb0e0529e90ae11a09eb07062a8cdaa",
+      "tree": "eac6d49022d2d148ba8cfea6e1bade0cf8bce6c2",
+      "full_tree_blob_and_size_match": true,
+      "read_coverage_lines_inclusive": [
+        [
+          1,
+          199
+        ]
+      ],
+      "actual_execution_read_scope": "1--100 and 101--199, including complete final canonical-binding appendix.",
+      "role": "Complete source reconstruction of terminal restrictions, full-span scope, exact current factorization and same-variable deletion moments.",
+      "reader_role": "native16 non-author reviewer of CV; no prefreeze CV formation participation"
+    }
+  ],
+  "additional_cache_identities_without_body_read": [
+    {
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fixed-cycle-native-remainder-comparison.md",
+      "cache": "root16-source-fixed-cycle-native-remainder-comparison.md",
+      "bytes": 15531,
+      "lf": 166,
+      "sha256": "02ab0e0e87849f0cead5c0af1bf8105316fd22dd6ccec97ba954a4eef229a965",
+      "git_blob": "c42331913f51be6e0495060f1922cbb256f16486",
+      "content_read": false,
+      "CV_premise": false,
+      "scope": "Only read as bytes by the source-list identity check. No mathematical body was displayed or adopted by this reviewer for CV."
+    },
+    {
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-spatial-collision-occupation-and-mean-collapse.md",
+      "cache": "root16-source-review-spatial-collision-occupation-and-mean-collapse.md",
+      "bytes": 41592,
+      "lf": 212,
+      "sha256": "f1b71c1c80b0261bc28f3602c840b6588473019a2897365f49a0723cd0209048",
+      "git_blob": "1011676ee2a2534a6dbcdc0b40b4e0c8b4084977",
+      "content_read": false,
+      "CV_premise": false,
+      "scope": "Only read as bytes by the source-list identity check. No mathematical body was displayed or adopted by this reviewer for CV."
+    },
+    {
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/spatial-collision-occupation-and-mean-collapse.md",
+      "cache": "root16-source-spatial-collision-occupation-and-mean-collapse.md",
+      "bytes": 24072,
+      "lf": 193,
+      "sha256": "bef60fbae94c2cba47a9ac47aa5a07780f7be38dff9b15b7246170beae5ffa6d",
+      "git_blob": "cbbf0c0813361691976d3af43d9387f3dbaae21b",
+      "content_read": false,
+      "CV_premise": false,
+      "scope": "Only read as bytes by the source-list identity check. No mathematical body was displayed or adopted by this reviewer for CV."
+    },
+    {
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/annealed-vacancy-comparison-and-variance-collapse.md",
+      "cache": "root16-source-annealed-vacancy-comparison-and-variance-collapse.md",
+      "bytes": 19794,
+      "lf": 286,
+      "sha256": "f38f4a6c39368b651704878afd965ef2f4d91bf9cb9c10456f6c48b39946303e",
+      "git_blob": "0819f991611865a3a6d9f8f2086784db15abb018",
+      "content_read": false,
+      "CV_premise": false,
+      "scope": "Only read as bytes by the source-list identity check. No mathematical body was displayed or adopted by this reviewer for CV."
+    },
+    {
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-annealed-vacancy-comparison-and-variance-collapse.md",
+      "cache": "root16-source-review-annealed-vacancy-comparison-and-variance-collapse.md",
+      "bytes": 17092,
+      "lf": 150,
+      "sha256": "81bb11c0fa3c32e9474cb1bfe7675891248769fb2f52e42f01998bd51b7acf54",
+      "git_blob": "7c95952a960ff6eeb1d7338eb2edd0f0f5e8a496",
+      "content_read": false,
+      "CV_premise": false,
+      "scope": "Only read as bytes by the source-list identity check. No mathematical body was displayed or adopted by this reviewer for CV."
+    }
+  ],
+  "mathematical_checks": [
+    "Exact original integer-vacuum product bijection on fixed cells, including zero/empty/disconnected cases and true surviving subforest.",
+    "At-most-two surviving terminal Bernoulli coupling; extension to original full partitions and independent product-law join.",
+    "Every actual component containing a designated junction satisfies admissibility; observer and seed restrictions retained.",
+    "Ordered observer-pair true-complement identity and pointwise numerical remaining-mean comparison imply Var M <= S.",
+    "Retained general three-visit bound independently checked from ST same-variable deletion moments by Jensen; no fresh complete HP audit.",
+    "Entrywise GKS plus absolute Rayleigh comparison, first-discovery count, centered martingale orthogonality and L2 triangle give constants 2 and 8.",
+    "Forest constants 1 and 4, repeated labels, empty/zero-mean and edgeless positive-mass cases.",
+    "CV13 on arbitrary graphs uses only the I_z=1 part of the expansion, where at most one seed survives."
+  ],
+  "not_freshly_audited": [
+    "Complete CK, VC, HM or HP bodies and external switching/GKS primary papers.",
+    "Historical raw maps described inside the peer reviews, as separately fetched/executed objects.",
+    "Old numerical drivers or current-count enumerations.",
+    "ST postfreeze virtual-star discussion.",
+    "Late NR native-path source as any CP/CV premise.",
+    "Any unrestricted cubic favorable-geometry, conditional-mean-square, critical-amplitude or conformal-limit claim."
+  ],
+  "new_computation_scope": "uv-run exact text, hash, fixed-tree, current/snapshot and forward/inverse version comparisons only. No new mathematical simulation or enumeration.",
+  "changed_files_scope": "New review and this new ledger only in the assigned unit, plus scratch verification/snapshot files. No author/old/navigation/other-unit/remote mutation by this reviewer."
+}

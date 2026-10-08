@@ -257,3 +257,14 @@ PC不再将独立的迹能量下界称为等价；PR8恢复噪声幅度界所漏
 额外64个五环corner表示核对与1024个六点square-free系数探索保存在来源组件中，明确没有非作者独审，亦非K6全耦合证明。它们不作为HC一般定理或临界振幅证据。
 
 [batch-15-manifest.json](batch-15-manifest.json)绑定新数学快照、273份旧基线与仅六导航的允许变化；校验UTF-8、控制字符、JSON/Python语法、相对链接和版本身份，实际Git完整leaf模式／类型／blob／size保护在发布时另核。自身不作自哈希；实际动作回执另存。
+
+## 第十六批：精确停止柱事件、流计数与解析接口
+
+- [CP checker](complete_parity_native_cost_batch16.py)与[结果](complete_parity_native_cost_batch16_result.json)：5个fixture，5160 physical-parity states、5112 cylinders、14739 padding atoms；16个lollipop cylinders具有未查询的非平凡vacuum parity空间。原高温自旋第四缺陷、完整柱事件权、实际t² padding、真实余图Gram逆与前3阶矩精确核对，没有整数current次数截断。
+- [FC Python driver](even_source_flow_corners_batch16.py)、[signed C++ screen](even_source_flow_corners_batch16.cpp)与[结果](even_source_flow_corners_batch16_result.json)：928三路恒等式校准，七点32768与八点2097152个指定简单弱图。仅五不同标记的square-free弱图族，不称K7/K8全耦合证书；包含已知正／零／负预检。
+
+CP、FC各由完整非作者独审执行一次最终全量复跑，输出逐字一致；root与最终集成只读取保存输出时不再计一次运行。CP所列C与L矩相同，不夸大对非平凡adaptive波动的数值覆盖。FC早期unsigned除数可能掩盖负值，该无效输出及signed修复前后、完整histogram与最终压缩保留在源索引；采用依据是修复后的重跑。
+
+[CV完整独审](../work/review-three-port-component-cloud-variance-batch16.md)、[MD完整独审](../work/review-plane-local-information-decoupling-batch16.md)和[LR完整独审](../work/review-plane-output-linear-response-budget-batch16.md)分别解析重构真实分量删除、任意硬钉信息链及真实输出时间积分。没有以有限数值测试认证临界渐近。
+
+CP三版、CV三版及完整v2审稿前缀、MD接入DV前后均保留正逆可恢复的精确文本。旧检查器不重跑；新增Python只用uv run。字节、UTF-8、JSON/Python语法、相对路径、数学显示分隔和全树leaf检查是发表验证，不计作数学数值证据。[batch-16-manifest.json](batch-16-manifest.json)绑定本次数学冻结，实际发表与交流事件另存，不回写旧manifest。

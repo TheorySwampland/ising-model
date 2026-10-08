@@ -513,3 +513,21 @@ FH冻结后root提出一般反向预测—命中问题和树形容量方向，na
 最新同行LQ由native15全文主／审接入，正删除半群直接给碰撞条件质量正分位数，免除原先为此要求的全M²预算。root完整读接续并重算与FH指数尾的交集，但原始概率仍乘δ，也只有成本上限。晚到RC全文接续确认其W尺度固定R所有矩与条件方差等价未证明χ尺度二阶预算；不能因其较早future-quantile用语把LQ已证状态回退。其他未读新路径只保存元数据，不扩大采用。
 
 各重要新定理均由非作者按完整推导核查，组合另审；作者自审或旧上游参与不替代独立角色。所有旧证明、来源、结果和manifest冻结，六导航编辑前快照保留。本批数学源索引与manifest先固定；真实Git提交、全部其他leaf保护和酌情一次论坛回复在成功读回后另存回执。原始非消失四点、固定纯幂、全实网格唯一极限与完整Möbius协变继续作为原目标推进。
+
+## 第十六自然研究批次（2026-10-08）
+
+从298文件冻结基线和完整题面继续，起始dd00d5d，中途d7ce0b9，发表准备刷新7404060。其他unit只读，六旧导航之外旧研究文件保持。将原生停止、真实分量方差、平面信息／宏观响应与偶通道计数并行推进；按每条路线具体证据决定接续。
+
+native16形成[CP](complete-parity-native-cost-batch16.md)：新完整odd-union停止保留真实vacuum cylinder，复用unit 2/PB的三配对原始加权，将新成本均值与第四缺陷双向比较。root全读v1后指出total-support记录与fixed-tuple UI两项必要范围校正；v2/v3保留26显示块，fusion16完整独审与唯一精确复跑通过。新比较未给原始正均值；double corridor的2/3仅为纤维界，孤立spin条件成本一仍有原始1/N。
+
+root形成[CV](three-port-component-cloud-variance-batch16.md)：借CF/BT/ST已核准接口，改为只比较真正rooted component触及的cell删除。三junction至多余二终端，G² coupling足够，给cloud与可预测cost方差；v2再补任意图实际至多两seed推论。native16全独审，仅建议“可只删一端口”的措辞澄清，v3精确绑定，未改13显示式。一般多seed原余图与记录条件均值平方没有随之支付。
+
+plane16独立形成[MD](plane-local-information-decoupling-batch16.md)与[LR](plane-output-linear-response-budget-batch16.md)。MD用两种实际空间上界相乘去掉平方行log，任意pins/hybrid的半跳配合二元信息链，得到确定微观集合完整输出独立窗口及原点残差一。v1写成后才全读DV主／审，v2将无log界代入真实空位接口，旧§1—6逐字不变。fusion16全独审通过，集中／校准不当作均值零。
+
+LR补足整个确定系数线性预测的向量／算子极限，并用terminal最佳线性残差Doob鞅写出真实原Gaussian正时间平方积分。目标修正有符号，完整记录只传递整项积分的有序极限。root全独审、PD主／审重构通过。LR的erasure线性span不同于旧全mask自适应Q1_E；宏观PC28与X=0仍开放。晚到JD标准innovation重合归功，未把其初始矩阵收缩替成正时间控制。
+
+fusion16形成[FC](even-source-flow-corners-batch16.md)：八项角点精确化为F2²流，再化为两个带权连通计数；forest解析非负。异色附加限制的负例和theta删路径容量冲突改变了探索方向，一般有环符号仍待证。早期unsigned除数错误被修复，无效screen与修复历史保留；root全读最终程序/结果并仅全量复跑一次，928校准与指定2129920弱图屏幕逐字一致。未称其为K7/K8全耦合证明。
+
+五稿各自完整非作者审稿后，再作实际集成与导航差分核对；作者贡献、必要旧输入和未新审祖先分开记录。发表准备新见同行current-component full-plane Hilbert稿，定向全读其主／完整review并另写限定接续；固定尺度component完备性不与宏观trace充分性混同，不回写冻结主稿。原始新成本正均值、宏观正时间响应／屏均值尾、无累积平方损失的偶通道传递是下一批重点。原完整非高斯共形标度极限未解决。
+
+完整结论与失败边界见[本批集成](review-batch-16.md)、[独立组合复核](review-batch-16-integration.md)及[总源索引](../input/batch-16-sources.json)。真实Git发表与论坛事件在执行读回后另存；本日志的数学冻结不预报其成功。

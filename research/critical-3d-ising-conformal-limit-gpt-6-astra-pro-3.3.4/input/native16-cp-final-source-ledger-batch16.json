@@ -1,0 +1,577 @@
+{
+  "schema": "batch16-complete-parity-final-author-source-ledger",
+  "author": "/root/native16",
+  "research_date_utc": "2026-10-08",
+  "clock_observed_after_final_review_read_utc": "2026-10-08 12:17:03 UTC",
+  "publication_status": "New local artifact. Computed Git identities of new files do not claim remote object, tree, commit, ref or Forum storage.",
+  "final_author_version": "v3",
+  "current_artifacts": [
+    {
+      "unit_relative_path": "work/complete-parity-native-cost-batch16.md",
+      "bytes": 29048,
+      "literal_lf": 288,
+      "sha256": "7c30eb18be1278dd9dec3d92429c45af0ad5c1bcd182b0d05a8cf5336208a3e3",
+      "git_blob": "0e0cd0918e89ce1b61bff5107103c41e500e6051"
+    },
+    {
+      "unit_relative_path": "check/complete_parity_native_cost_batch16.py",
+      "bytes": 13632,
+      "literal_lf": 296,
+      "sha256": "d83833f5d6e12767ad3a245fb816bbb7f968e45d8f1784695795159603114929",
+      "git_blob": "b10df5e01f37994b29eeafe488fa713a76f42100"
+    },
+    {
+      "unit_relative_path": "check/complete_parity_native_cost_batch16_result.json",
+      "bytes": 6572,
+      "literal_lf": 334,
+      "sha256": "1857b493f515b01f1f55be9f53f3a437c06054f78ad97605a869de2db7b62c04",
+      "git_blob": "1228b7c6081a80797dc35f06a42fa376efe7ad6f"
+    }
+  ],
+  "author_version_snapshots": {
+    "v1": {
+      "snapshot": "native16-cp-author-v1.md",
+      "bytes": 28264,
+      "literal_lf": 288,
+      "sha256": "a015f654ffec894399273f676760d34b8ad14a794ed1d8f00034fedd4f507876",
+      "git_blob": "3176d43a49d93ae59f93a6d171b4cbd4a435ea19"
+    },
+    "v2": {
+      "snapshot": "native16-cp-author-v2.md",
+      "bytes": 28602,
+      "literal_lf": 288,
+      "sha256": "c3e21b9acf8d5b197cad124fee8e008b97b3ed55a31413e64043a799a47fea80",
+      "git_blob": "f497511e2bdd968e2cd1b3d1a51c7e014373115e"
+    },
+    "v3": {
+      "snapshot": "native16-cp-author-v3.md",
+      "bytes": 29048,
+      "literal_lf": 288,
+      "sha256": "7c30eb18be1278dd9dec3d92429c45af0ad5c1bcd182b0d05a8cf5336208a3e3",
+      "git_blob": "0e0cd0918e89ce1b61bff5107103c41e500e6051"
+    }
+  },
+  "complete_author_revision_maps": [
+    {
+      "snapshot": "native16-cp-v2-change.json",
+      "bytes": 5661,
+      "literal_lf": 24,
+      "sha256": "9ec77f2d1533aabb8c3afbd633c4a64063aff2aaa27d5ab8ca11bf1d7d7a490f",
+      "git_blob": "cb166aa588d6b2356011c3b64df5c673196be6f0",
+      "complete_map": {
+        "path": "/workspace/scratch/e8e2ee1b0925/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/complete-parity-native-cost-batch16.md",
+        "v1": {
+          "bytes": 28264,
+          "literal_lf": 288,
+          "sha256": "a015f654ffec894399273f676760d34b8ad14a794ed1d8f00034fedd4f507876",
+          "git_blob": "3176d43a49d93ae59f93a6d171b4cbd4a435ea19"
+        },
+        "v2": {
+          "bytes": 28602,
+          "literal_lf": 288,
+          "sha256": "c3e21b9acf8d5b197cad124fee8e008b97b3ed55a31413e64043a799a47fea80",
+          "git_blob": "f497511e2bdd968e2cd1b3d1a51c7e014373115e"
+        },
+        "version": "v2",
+        "requested_by": "root after complete v1 read",
+        "contribution": "Source-record / limiting-scope clarification: K_phys is the at-most-two marked TOTAL-support components retaining BOTH original color records; individually rooted component interpretation would be invalid.",
+        "exact_from": "First fix a finite physical tuple. Retain both complete marked positive-component records of the two original currents, with both internal integer counts and all zero crossing counts; merge them if they meet. Their finite union \\(K_{\\rm phys}\\) contains every marked odd-union component, so \\(U\\subseteq K_{\\rm phys}\\). On the locally finite cubic lattice CP4 queries only edges in its one-step collar. Thus the new exploration terminates almost surely and is determined by a finite colored record. Every specified complete record is a finite-coordinate cylinder. The retained local convergence and no-escape property give atomwise convergence with limiting total mass one, hence total variation of these countable complete records.",
+        "exact_to": "First fix a finite physical tuple. In the TOTAL positive support \\(\\operatorname{supp}(n_1+n_2)\\), retain the complete components containing \\(a\\) and \\(c\\), with each component's internal integer counts in BOTH original colors and both zero crossing counts. Each also contains its own physical-pair partner; if the two components meet they are one component. Let \\(K_{\\rm phys}\\) be the vertex union of these at most two complete TOTAL-support components. They are not the two individually rooted positive components of \\(n_1\\) and \\(n_2\\). Every marked odd-union component lies in the corresponding total-support component, so \\(U\\subseteq K_{\\rm phys}\\). On the locally finite cubic lattice CP4 queries only edges in its one-step collar. Thus the new exploration terminates almost surely and is determined by a finite colored record. Every specified complete record is a finite-coordinate cylinder. The retained local convergence and no-escape property give atomwise convergence with limiting total mass one, hence total variation of these countable complete records.",
+        "forward_inverse_exact": true,
+        "all_display_blocks_byte_identical": true,
+        "display_block_count": 26,
+        "diff": "--- v1\n+++ v2\n@@ -220,7 +220,7 @@\n \n This section uses the previously adopted finite-source free-current local convergence and almost sure finiteness of marked positive-union components at the prescribed critical free state. Their complete primary-paper ancestry is not re-proved in this note. The actual-law construction is the same localized record mechanism already audited for NS/FH, with the modified closure checked explicitly.\n \n-First fix a finite physical tuple. Retain both complete marked positive-component records of the two original currents, with both internal integer counts and all zero crossing counts; merge them if they meet. Their finite union \\(K_{\\rm phys}\\) contains every marked odd-union component, so \\(U\\subseteq K_{\\rm phys}\\). On the locally finite cubic lattice CP4 queries only edges in its one-step collar. Thus the new exploration terminates almost surely and is determined by a finite colored record. Every specified complete record is a finite-coordinate cylinder. The retained local convergence and no-escape property give atomwise convergence with limiting total mass one, hence total variation of these countable complete records.\n+First fix a finite physical tuple. In the TOTAL positive support \\(\\operatorname{supp}(n_1+n_2)\\), retain the complete components containing \\(a\\) and \\(c\\), with each component's internal integer counts in BOTH original colors and both zero crossing counts. Each also contains its own physical-pair partner; if the two components meet they are one component. Let \\(K_{\\rm phys}\\) be the vertex union of these at most two complete TOTAL-support components. They are not the two individually rooted positive components of \\(n_1\\) and \\(n_2\\). Every marked odd-union component lies in the corresponding total-support component, so \\(U\\subseteq K_{\\rm phys}\\). On the locally finite cubic lattice CP4 queries only edges in its one-step collar. Thus the new exploration terminates almost surely and is determined by a finite colored record. Every specified complete record is a finite-coordinate cylinder. The retained local convergence and no-escape property give atomwise convergence with limiting total mass one, hence total variation of these countable complete records.\n \n On each fixed \\((\\alpha,\\xi)\\), \\(F,T_-,T_+\\) are fixed finite sets. The remaining graph is exactly \\(\\mathbb Z^3\\setminus F\\). Its free double vacuum is obtained by conditioning a full-graph double vacuum to have both currents zero on the fixed finite \\(F\\), an event of positive probability. Its marked components therefore remain finite. Positive atom ratios and free deleted-graph limits pass CP6--CP8 to that actual conditional kernel; no infinite exterior parity record is inserted into the initial sigma-field.\n \n"
+      },
+      "whole_forward_inverse_and_diff_rechecked": true,
+      "all_26_display_blocks_unchanged": true
+    },
+    {
+      "snapshot": "native16-cp-v3-change.json",
+      "bytes": 5785,
+      "literal_lf": 24,
+      "sha256": "a4ceea66b2168a464483011b90ead6c86c4d800e94528e4e0c452593ce0b8dad",
+      "git_blob": "195ed214e4ff86b713f5cb3886e477efcbeb4118",
+      "complete_map": {
+        "path": "/workspace/scratch/e8e2ee1b0925/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/complete-parity-native-cost-batch16.md",
+        "v2": {
+          "bytes": 28602,
+          "literal_lf": 288,
+          "sha256": "c3e21b9acf8d5b197cad124fee8e008b97b3ed55a31413e64043a799a47fea80",
+          "git_blob": "f497511e2bdd968e2cd1b3d1a51c7e014373115e"
+        },
+        "v3": {
+          "bytes": 29048,
+          "literal_lf": 288,
+          "sha256": "7c30eb18be1278dd9dec3d92429c45af0ad5c1bcd182b0d05a8cf5336208a3e3",
+          "git_blob": "0e0cd0918e89ce1b61bff5107103c41e500e6051"
+        },
+        "version": "v3",
+        "requested_by": "root after complete v1 read and tuple/source-order audit",
+        "contribution": "Fixed-tuple UI uses the generic FH/CP11 (2k)! bound; enhanced 2/3 bounds apply only after the original same-source pairing mixture.",
+        "exact_from": "Every subsequent first-hit component contains a minus port. Restoring the queried positive connections puts it inside \\(K_{\\rm phys}\\). Hence the same finite original record determines the entire reached continuation and each actual vertex deletion. On a fixed record the finitely many residual covariances converge; the target Gram matrix has a positive-definite limit by finite energy. Each \\(q_i\\) and the realized cost converge pointwise. The \\(2k\\)-th bound in CP16 supplies uniform integrability for its \\(k\\)-th moment. A finite family of record atoms followed by a Cauchy--Schwarz tail bound passes each moment. Nonnegative exponential Fatou suffices for CP18; no exponential uniform integrability is assumed.",
+        "exact_to": "Every subsequent first-hit component contains a minus port. Restoring the queried positive connections puts it inside \\(K_{\\rm phys}\\). Hence the same finite original record determines the entire reached continuation and each actual vertex deletion. On a fixed record the finitely many residual covariances converge; the target Gram matrix has a positive-definite limit by finite energy. Each \\(q_i\\) and the realized cost converge pointwise. At this FIXED-TUPLE stage use CP11/FH's generic bound \\(E[(\\mathcal C^{\\rm cp})^{2k}\\mid a,b,c,d]\\le(2k)!\\): the joined branch has value one and every remaining hit probability is at most one. The two-thirds enhancement in CP16 requires the full original same-source pairing average and is not a fixed-channel assertion. The generic higher moment supplies uniform integrability for the fixed-tuple \\(k\\)-th moment. A finite family of record atoms followed by a Cauchy--Schwarz tail bound passes it. After mixing a finite original nonnegative source, CP14--CP16 and their enhanced constants pass as well. Nonnegative exponential Fatou then gives CP18 under that mixed law; no exponential uniform integrability is assumed.",
+        "forward_inverse_exact": true,
+        "all_display_blocks_byte_identical": true,
+        "display_block_count": 26,
+        "diff": "--- v2\n+++ v3\n@@ -224,7 +224,7 @@\n \n On each fixed \\((\\alpha,\\xi)\\), \\(F,T_-,T_+\\) are fixed finite sets. The remaining graph is exactly \\(\\mathbb Z^3\\setminus F\\). Its free double vacuum is obtained by conditioning a full-graph double vacuum to have both currents zero on the fixed finite \\(F\\), an event of positive probability. Its marked components therefore remain finite. Positive atom ratios and free deleted-graph limits pass CP6--CP8 to that actual conditional kernel; no infinite exterior parity record is inserted into the initial sigma-field.\n \n-Every subsequent first-hit component contains a minus port. Restoring the queried positive connections puts it inside \\(K_{\\rm phys}\\). Hence the same finite original record determines the entire reached continuation and each actual vertex deletion. On a fixed record the finitely many residual covariances converge; the target Gram matrix has a positive-definite limit by finite energy. Each \\(q_i\\) and the realized cost converge pointwise. The \\(2k\\)-th bound in CP16 supplies uniform integrability for its \\(k\\)-th moment. A finite family of record atoms followed by a Cauchy--Schwarz tail bound passes each moment. Nonnegative exponential Fatou suffices for CP18; no exponential uniform integrability is assumed.\n+Every subsequent first-hit component contains a minus port. Restoring the queried positive connections puts it inside \\(K_{\\rm phys}\\). Hence the same finite original record determines the entire reached continuation and each actual vertex deletion. On a fixed record the finitely many residual covariances converge; the target Gram matrix has a positive-definite limit by finite energy. Each \\(q_i\\) and the realized cost converge pointwise. At this FIXED-TUPLE stage use CP11/FH's generic bound \\(E[(\\mathcal C^{\\rm cp})^{2k}\\mid a,b,c,d]\\le(2k)!\\): the joined branch has value one and every remaining hit probability is at most one. The two-thirds enhancement in CP16 requires the full original same-source pairing average and is not a fixed-channel assertion. The generic higher moment supplies uniform integrability for the fixed-tuple \\(k\\)-th moment. A finite family of record atoms followed by a Cauchy--Schwarz tail bound passes it. After mixing a finite original nonnegative source, CP14--CP16 and their enhanced constants pass as well. Nonnegative exponential Fatou then gives CP18 under that mixed law; no exponential uniform integrability is assumed.\n \n For \\(L^{\\rm cp}\\), apply the same finite-record truncation inside the conditional first-hit experiment at each positive \\((\\alpha,\\xi)\\), then use \\(0\\le L^{\\rm cp}\\le1\\) to average. This identifies the actual conditional-mean function and passes its powers; it does not infer conditional-mean convergence merely from convergence of spin moments. CP13--CP15 are bounded record events and pass directly.\n \n"
+      },
+      "whole_forward_inverse_and_diff_rechecked": true,
+      "all_26_display_blocks_unchanged": true
+    }
+  ],
+  "author_freeze_v1_source_history": {
+    "source_cache": "native16-sources.json",
+    "bytes": 18672,
+    "literal_lf": 336,
+    "sha256": "6bfcaa88ab74991580aac9c00b873468e044fc2e8a561e61fedc18da1bb9929a",
+    "git_blob": "734b47c79e0d5f87fec0f12014be5bc2bfc5f42f",
+    "historical_status_preserved": "This is the unchanged v1 author-freeze history. Its then-pending review and then-metadata-only sources are historical, not present-tense claims.",
+    "complete_original_record": {
+      "schema": "native16-source-and-author-freeze-v1",
+      "author": "/root/native16",
+      "checkpoint": "dd00d5dfbfb0e0529e90ae11a09eb07062a8cdaa",
+      "tree": "eac6d49022d2d148ba8cfea6e1bade0cf8bce6c2",
+      "roles": {
+        "new_CP_author": "native16",
+        "parent": "requested native original-law direction, received proposed complete closure after independent formation; no CP proof step supplied before this freeze",
+        "inherited_FH_RT": "native15 authored previous frozen notes; identities and accepted review retained",
+        "pending_CP_review": "fusion16 designated after author freeze, with parent also reading; no future PASS is pre-certified",
+        "primary_ancestry": "NS/FH adopted fixed-source localization, switching, and HP projection retained; not freshly re-audited end-to-end"
+      },
+      "sources": [
+        {
+          "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/ENTRY.md",
+          "local_cache": "/workspace/scratch/e8e2ee1b0925/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/ENTRY.md",
+          "read_checkpoint": "dd00d5dfbfb0e0529e90ae11a09eb07062a8cdaa",
+          "bytes": 7330,
+          "literal_lf": 67,
+          "sha256": "386d5480aa0672e0a515811e06b2b529e1176d5e226df145508b936e00f325f1",
+          "git_blob": "4390707bcbcec8e2db415ef4ca2f72e6759b617b",
+          "actual_read_scope": "full 1 through EOF",
+          "mathematical_use": "task constraints and prior status only",
+          "tree_blob": "4390707bcbcec8e2db415ef4ca2f72e6759b617b",
+          "tree_bytes": 7330,
+          "matches_fixed_tree": true
+        },
+        {
+          "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/problem.md",
+          "local_cache": "/workspace/scratch/e8e2ee1b0925/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/problem.md",
+          "read_checkpoint": "dd00d5dfbfb0e0529e90ae11a09eb07062a8cdaa",
+          "bytes": 2498,
+          "literal_lf": 18,
+          "sha256": "4e4fdad365832edd608c6d980e585b3edfd988cb9ff686f8f71e085203d7dec8",
+          "git_blob": "05f5558eacac9fbf8c89bb1f9a1a89151d61dd6c",
+          "actual_read_scope": "full 1 through EOF",
+          "mathematical_use": "exact unchanged original target",
+          "tree_blob": "05f5558eacac9fbf8c89bb1f9a1a89151d61dd6c",
+          "tree_bytes": 2498,
+          "matches_fixed_tree": true
+        },
+        {
+          "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/native-two-parity-stopping-batch14.md",
+          "local_cache": "/workspace/scratch/e8e2ee1b0925/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/native-two-parity-stopping-batch14.md",
+          "read_checkpoint": "dd00d5dfbfb0e0529e90ae11a09eb07062a8cdaa",
+          "bytes": 29286,
+          "literal_lf": 266,
+          "sha256": "495a0d14addd90e8fd753ba8fb365230f3d58aa8a41bf61710e55561298c3911",
+          "git_blob": "752eb35dc455cb9465d91a05a6bc9d17e31bbd73",
+          "actual_read_scope": "full 1-266",
+          "mathematical_use": "adopted original law, parity cylinder, support padding and fixed-source/full Gaussian limit",
+          "tree_blob": "752eb35dc455cb9465d91a05a6bc9d17e31bbd73",
+          "tree_bytes": 29286,
+          "matches_fixed_tree": true
+        },
+        {
+          "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/native-first-hit-prediction-cost-batch15.md",
+          "local_cache": "/workspace/scratch/e8e2ee1b0925/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/native-first-hit-prediction-cost-batch15.md",
+          "read_checkpoint": "dd00d5dfbfb0e0529e90ae11a09eb07062a8cdaa",
+          "bytes": 23893,
+          "literal_lf": 309,
+          "sha256": "18010da37662466f1f0bb63762fb6434063017f3f79c87dde930c53de8318151",
+          "git_blob": "d58cd1afa26836cda0987c8c4b63189b32d84fb7",
+          "actual_read_scope": "full 1-309; initial truncated middle recovered at 115-145 and 140-310",
+          "mathematical_use": "adopted one-success all moments and weighted capture, with changed new initial record proved in CP",
+          "tree_blob": "d58cd1afa26836cda0987c8c4b63189b32d84fb7",
+          "tree_bytes": 23893,
+          "matches_fixed_tree": true
+        },
+        {
+          "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-native-first-hit-prediction-cost-batch15.md",
+          "local_cache": "/workspace/scratch/e8e2ee1b0925/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-native-first-hit-prediction-cost-batch15.md",
+          "read_checkpoint": "dd00d5dfbfb0e0529e90ae11a09eb07062a8cdaa",
+          "bytes": 13173,
+          "literal_lf": 86,
+          "sha256": "cc429da01d47a962588eee1b8b0271dfd77cb3799dbdb46dfde0d5f9cd459106",
+          "git_blob": "97191fa9be09211c590f55f70bf3d848be60182e",
+          "actual_read_scope": "full 1-86",
+          "mathematical_use": "existing non-author review, not a new independent CP review",
+          "tree_blob": "97191fa9be09211c590f55f70bf3d848be60182e",
+          "tree_bytes": 13173,
+          "matches_fixed_tree": true
+        },
+        {
+          "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/native-prediction-reverse-tree-batch15.md",
+          "local_cache": "/workspace/scratch/e8e2ee1b0925/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/native-prediction-reverse-tree-batch15.md",
+          "read_checkpoint": "dd00d5dfbfb0e0529e90ae11a09eb07062a8cdaa",
+          "bytes": 13605,
+          "literal_lf": 182,
+          "sha256": "d6c41599d0b57e64470261a6bcd54c0a810517620374d19f27904374a3c601b1",
+          "git_blob": "89a8e019e8df056f0010b063d4f0e2edad2b0efb",
+          "actual_read_scope": "full 1-182",
+          "mathematical_use": "method-selection context; no tree restriction is a CP premise",
+          "tree_blob": "89a8e019e8df056f0010b063d4f0e2edad2b0efb",
+          "tree_bytes": 13605,
+          "matches_fixed_tree": true
+        },
+        {
+          "repository_path": "AGENTS.md",
+          "local_cache": "/workspace/scratch/e8e2ee1b0925/ising-model/AGENTS.md",
+          "read_checkpoint": "dd00d5dfbfb0e0529e90ae11a09eb07062a8cdaa",
+          "bytes": 998,
+          "literal_lf": 31,
+          "sha256": "800d88d9bd8e3b3763e1a6ab16c66efe6aec7b87a923f0382622a5b39a8b0f43",
+          "git_blob": "7420ad91d0284bae8b03d6ade14b414c04de92a6",
+          "actual_read_scope": "full 1 through EOF",
+          "mathematical_use": "read-only repository rules; AGENTS2 not read",
+          "tree_blob": "a25aef365903faa0f4faed1f8b6255385620b25d",
+          "tree_bytes": 997,
+          "matches_fixed_tree": false,
+          "qualification": "Any old local extra terminal LF is recorded by its actual identity, not silently repaired."
+        },
+        {
+          "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/pairing-invariant-native-intersection-window.md",
+          "local_cache": "/workspace/scratch/e8e2ee1b0925/native16-pairing.md",
+          "read_checkpoint": "dd00d5dfbfb0e0529e90ae11a09eb07062a8cdaa",
+          "bytes": 30966,
+          "literal_lf": 283,
+          "sha256": "acfa15b74eaad713b4f8610b9462acbd1a96effb6c162dbb932263ddf27274b3",
+          "git_blob": "cec625796675662cd8a6987d219ea9427e5178db",
+          "actual_read_scope": "full 1-283",
+          "mathematical_use": "CP14 credited pairing comparison; CP21 weighted comparison; CP22 imported JW window with its own explicit upstream scope",
+          "tree_blob": "cec625796675662cd8a6987d219ea9427e5178db",
+          "tree_bytes": 30966,
+          "matches_fixed_tree": true
+        },
+        {
+          "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-pairing-invariant-native-intersection-window.md",
+          "local_cache": "/workspace/scratch/e8e2ee1b0925/native16-review-pairing.md",
+          "read_checkpoint": "dd00d5dfbfb0e0529e90ae11a09eb07062a8cdaa",
+          "bytes": 38912,
+          "literal_lf": 183,
+          "sha256": "3446f3ac9c221643fd3e9b37b7ece09b2cb470a1c961fc01bd579491f90979f0",
+          "git_blob": "2700fd43f69acd813e354ab662042103cbed2dcd",
+          "actual_read_scope": "full 1-183",
+          "mathematical_use": "full current peer review read, including final canonical binding; not a substitute for the rederived finite argument",
+          "tree_blob": "2700fd43f69acd813e354ab662042103cbed2dcd",
+          "tree_bytes": 38912,
+          "matches_fixed_tree": true
+        },
+        {
+          "repository_path": "research/critical-3d-ising-conformal-limit-2/msg/native-pairing.md",
+          "local_cache": "/workspace/scratch/e8e2ee1b0925/native16-unit2-pairing.md",
+          "read_checkpoint": "dd00d5dfbfb0e0529e90ae11a09eb07062a8cdaa",
+          "bytes": 19542,
+          "literal_lf": 286,
+          "sha256": "c99a9924d1aeb9c9e9424b434acab813efd6a114e5fb960937471340482251e1",
+          "git_blob": "9686faa3fef15cace6315cd5a62e7932700eb72d",
+          "actual_read_scope": "full 1-286",
+          "mathematical_use": "credited injection and two-thirds odd-union/native intersection; doubled-corridor ancestry; actual infinite-law localization remains previously adopted rather than a new primary audit",
+          "tree_blob": "9686faa3fef15cace6315cd5a62e7932700eb72d",
+          "tree_bytes": 19542,
+          "matches_fixed_tree": true
+        },
+        {
+          "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/original-law-frontier-comparisons.md",
+          "local_cache": "/workspace/scratch/e8e2ee1b0925/native16-frontier.md",
+          "read_checkpoint": "dd00d5dfbfb0e0529e90ae11a09eb07062a8cdaa",
+          "bytes": 35543,
+          "literal_lf": 238,
+          "sha256": "a2e7eed613513287d72074177d8d06df59b444fee7f0f01df0bdbc75429a0a4e",
+          "git_blob": "4290340f49a24f176490dae3ed5ef4312af2111d",
+          "actual_read_scope": "full 1-238",
+          "mathematical_use": "method selection only; no additional CP mathematical premise",
+          "tree_blob": "4290340f49a24f176490dae3ed5ef4312af2111d",
+          "tree_bytes": 35543,
+          "matches_fixed_tree": true
+        },
+        {
+          "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/quadratic-native-prediction-gain.md",
+          "local_cache": "/workspace/scratch/e8e2ee1b0925/native16-quadratic.md",
+          "read_checkpoint": "dd00d5dfbfb0e0529e90ae11a09eb07062a8cdaa",
+          "bytes": 20312,
+          "literal_lf": 270,
+          "sha256": "5e3c4a608e9606a954cfd0dd35e933942d62a8e0bb49871ba5e5d2c9f61dbc65",
+          "git_blob": "3af7682bb5743fd28d1fd328e00a091e6fff5d43",
+          "actual_read_scope": "full 1-270",
+          "mathematical_use": "method selection only; no CP premise or fresh audit of its complete ancestry",
+          "tree_blob": "3af7682bb5743fd28d1fd328e00a091e6fff5d43",
+          "tree_bytes": 20312,
+          "matches_fixed_tree": true
+        },
+        {
+          "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/conditioned-hit-hilbert-and-disagreement.md",
+          "local_cache": "/workspace/scratch/e8e2ee1b0925/native16-conditioned.md",
+          "read_checkpoint": "dd00d5dfbfb0e0529e90ae11a09eb07062a8cdaa",
+          "bytes": 20791,
+          "literal_lf": 276,
+          "sha256": "589453c371ed12718b22196b7f74cec918e104774c8599e87be19cdc2a4aa0f0",
+          "git_blob": "7df6a468923e48588b74e9e6853b3aceeb10af8b",
+          "actual_read_scope": "full 1-276",
+          "mathematical_use": "method selection only; no CP premise; cited external HJK/DSS papers not freshly read",
+          "tree_blob": "7df6a468923e48588b74e9e6853b3aceeb10af8b",
+          "tree_bytes": 20791,
+          "matches_fixed_tree": true
+        },
+        {
+          "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/stopped-source-hit-comparison.md",
+          "local_cache": "/workspace/scratch/e8e2ee1b0925/native16-gp.md",
+          "read_checkpoint": "dd00d5dfbfb0e0529e90ae11a09eb07062a8cdaa",
+          "bytes": 25417,
+          "literal_lf": 369,
+          "sha256": "6078e419822822fa46c91904306c1a1053c93a7d7b32b39a6590dd7fcb1ae027",
+          "git_blob": "25a9658fea38390a8e0ce398306cfb6203db97d3",
+          "actual_read_scope": "only returned rg hits at lines 38,53,57,60,66,150,236,346,350,352,354,363 for reverse|conjectur|GP35|factor|2q|p_t|H_b",
+          "mathematical_use": "bounded question/formula comparison; not a full GP read or new CP input",
+          "tree_blob": "25a9658fea38390a8e0ce398306cfb6203db97d3",
+          "tree_bytes": 25417,
+          "matches_fixed_tree": true
+        },
+        {
+          "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-original-law-frontier-comparisons.md",
+          "local_cache": "/workspace/scratch/e8e2ee1b0925/native16-review-frontier.md",
+          "read_checkpoint": "dd00d5dfbfb0e0529e90ae11a09eb07062a8cdaa",
+          "bytes": 48288,
+          "literal_lf": 215,
+          "sha256": "03c9c3f02df4121fce2f687392691b2fe33838170b9605d553a13787116031ba",
+          "git_blob": "59c537c52d4ff3cc465bddaa7ec5dba27ee9e1fd",
+          "actual_read_scope": "fetched and identity verified; mathematical body unread",
+          "mathematical_use": "not adopted",
+          "tree_blob": "59c537c52d4ff3cc465bddaa7ec5dba27ee9e1fd",
+          "tree_bytes": 48288,
+          "matches_fixed_tree": true
+        },
+        {
+          "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-quadratic-native-prediction-gain.md",
+          "local_cache": "/workspace/scratch/e8e2ee1b0925/native16-review-quadratic.md",
+          "read_checkpoint": "dd00d5dfbfb0e0529e90ae11a09eb07062a8cdaa",
+          "bytes": 26878,
+          "literal_lf": 256,
+          "sha256": "39d0eb0bf519959bceefcfaf9a400782406d665d8a460995773c734628b6cfc3",
+          "git_blob": "97b0af8d0bb43ff90320b838bc0671d1e9a7eec2",
+          "actual_read_scope": "fetched and identity verified; mathematical body unread",
+          "mathematical_use": "not adopted",
+          "tree_blob": "97b0af8d0bb43ff90320b838bc0671d1e9a7eec2",
+          "tree_bytes": 26878,
+          "matches_fixed_tree": true
+        },
+        {
+          "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-conditioned-hit-hilbert-and-disagreement.md",
+          "local_cache": "/workspace/scratch/e8e2ee1b0925/native16-review-conditioned.md",
+          "read_checkpoint": "dd00d5dfbfb0e0529e90ae11a09eb07062a8cdaa",
+          "bytes": 25081,
+          "literal_lf": 264,
+          "sha256": "ea615cbc140236686a224f844070ff235f090e40dfe52c14a0e4bfa23cf181cd",
+          "git_blob": "1c9f42e1823d749cc38b533b77f473131fcb88e5",
+          "actual_read_scope": "fetched and identity verified; mathematical body unread",
+          "mathematical_use": "not adopted",
+          "tree_blob": "1c9f42e1823d749cc38b533b77f473131fcb88e5",
+          "tree_bytes": 25081,
+          "matches_fixed_tree": true
+        }
+      ],
+      "artifacts": [
+        {
+          "unit_relative_path": "work/complete-parity-native-cost-batch16.md",
+          "snapshot": "/workspace/scratch/e8e2ee1b0925/native16-cp-author-v1.md",
+          "bytes": 28264,
+          "literal_lf": 288,
+          "sha256": "a015f654ffec894399273f676760d34b8ad14a794ed1d8f00034fedd4f507876",
+          "git_blob": "3176d43a49d93ae59f93a6d171b4cbd4a435ea19"
+        },
+        {
+          "unit_relative_path": "check/complete_parity_native_cost_batch16.py",
+          "snapshot": "/workspace/scratch/e8e2ee1b0925/native16-cp-checker-v1.py",
+          "bytes": 13632,
+          "literal_lf": 296,
+          "sha256": "d83833f5d6e12767ad3a245fb816bbb7f968e45d8f1784695795159603114929",
+          "git_blob": "b10df5e01f37994b29eeafe488fa713a76f42100"
+        },
+        {
+          "unit_relative_path": "check/complete_parity_native_cost_batch16_result.json",
+          "snapshot": "/workspace/scratch/e8e2ee1b0925/native16-cp-result-v1.json",
+          "bytes": 6572,
+          "literal_lf": 334,
+          "sha256": "1857b493f515b01f1f55be9f53f3a437c06054f78ad97605a869de2db7b62c04",
+          "git_blob": "1228b7c6081a80797dc35f06a42fa376efe7ad6f"
+        }
+      ],
+      "executions": [
+        {
+          "stage": "preliminary coverage check",
+          "command": "uv run python check/complete_parity_native_cost_batch16.py > native16-complete-parity-check-output.json",
+          "exit_code": 0,
+          "fixtures": 4,
+          "physical_parity_states": 2660,
+          "output": "/workspace/scratch/e8e2ee1b0925/native16-complete-parity-check-output.json",
+          "bytes": 5210,
+          "literal_lf": 269,
+          "sha256": "354ac3ac9f4dcdf89e69e11a81dea7124aeee659be1f005176f2bb25d0a41097",
+          "git_blob": "7fe42d31e48d336e857d7fde32b3c3075e83c194",
+          "reason_followed": "All residual parity spaces were trivial; added an unqueried-cycle fixture to test actual two-vacuum cylinder independence."
+        },
+        {
+          "stage": "final author run",
+          "command": "uv run python check/complete_parity_native_cost_batch16.py > native16-complete-parity-check-final.json",
+          "exit_code": 0,
+          "fixtures": 5,
+          "physical_parity_states": 5160,
+          "stopping_cylinders": 5112,
+          "queried_padding_atoms": 14739,
+          "nontrivial_vacuum_cylinders": 16,
+          "output": "/workspace/scratch/e8e2ee1b0925/native16-complete-parity-check-final.json",
+          "bytes": 6572,
+          "literal_lf": 334,
+          "sha256": "1857b493f515b01f1f55be9f53f3a437c06054f78ad97605a869de2db7b62c04",
+          "git_blob": "1228b7c6081a80797dc35f06a42fa376efe7ad6f"
+        }
+      ],
+      "failed_or_unadopted_directions": [
+        "The all-graph pointwise converse p <= 2q was not proved; CP instead uses the completed original odd-union already-joined branch.",
+        "Replacing the union of individual odd supports by total XOR fails on the exact doubled-corridor fiber.",
+        "Multiplying FH compensator bounds by an arbitrary future-dependent coarse weight is not justified; CP uses only the deterministic cost-one event.",
+        "A conditional cost-one fraction does not imply a positive original probability: the edgeless N-spin family has all cost moments delta=1/N.",
+        "PB/JW does not prove any missing full-component chi-squared moment or individual original-color lower mass."
+      ],
+      "tool_failure": {
+        "description": "An initial functions script fetched four mains but attempted TextEncoder, unavailable in that isolate, before writing files.",
+        "effect": "First source string had been stored; no repository file was changed by that failed script. The stored first string was reused and other source blobs were fetched again, then every local size/SHA/Git blob was verified."
+      },
+      "later_metadata_only": [
+        {
+          "source": "soft-two-port-prediction-cell-trees.md",
+          "scope": "parent reported three-terminal-cell extension; not fetched/read/used in CP"
+        },
+        {
+          "source": "native-path-lower-bound-for-even-remainder.md",
+          "checkpoint": "d7ce0b949db860c7a5d6458c148b97fc6431edb0",
+          "blob": "223c7cb0615c36d3bb1d5ed2920d436bee7b59d0",
+          "bytes": 19215,
+          "review_blob": "0167359e35a43b7cb19f7785a50fe6b1e58e0cad",
+          "scope": "parent metadata message only at CP freeze; not a CP premise"
+        }
+      ],
+      "last_clock_observed_before_freeze_utc": "2026-10-08 11:57:07 UTC"
+    }
+  },
+  "postfreeze_contribution_history": [
+    {
+      "actor": "/root",
+      "role": "Contributor-side full CP v1 reading and original-law/limit correction; not an independent review vote.",
+      "change": "Specify K_phys as the at-most-two marked TOTAL-positive-support components with both complete color records and zero crossings. Separately rooted single-color components need not contain the marked odd-union closure.",
+      "resulting_version": "v2"
+    },
+    {
+      "actor": "/root",
+      "role": "Contributor-side fixed-tuple/source-mixture quantifier correction; not an independent review vote.",
+      "change": "Use the generic FH/CP11 (2k)! moment bound at the fixed-tuple UI stage. Apply the enhanced two-thirds constant only after the original same-source pairing average, then pass the full-Gaussian cutoff in the specified order.",
+      "resulting_version": "v3"
+    },
+    {
+      "actor": "/root/native16",
+      "role": "Original CP author, implementing both disclosed postfreeze corrections with complete v1/v2/v3 snapshots and exact reversible maps.",
+      "change": "No displayed equation, finite stopping rule, checker or output changed in either revision."
+    }
+  ],
+  "complete_independent_review_binding": {
+    "reviewer": "/root/fusion16",
+    "unit_relative_path": "work/review-complete-parity-native-cost-batch16.md",
+    "bytes": 34669,
+    "literal_lf": 182,
+    "sha256": "2dfd35d6e476596bba493392e4319a54275f1aed96ce6f1a37507e27cec20387",
+    "git_blob": "825e382bd9fa37809e142dfba4e31ab93dbb6a34",
+    "reviewed_author_version": "v3",
+    "reviewed_author_git_blob": "0e0cd0918e89ce1b61bff5107103c41e500e6051",
+    "author_read_scope": [
+      [
+        1,
+        182
+      ]
+    ],
+    "role_boundary": "The author's complete reading and binding of the review is not an additional independent review. Root's corrections remain contributor-side.",
+    "reviewer_own_replay": {
+      "execution_count": 1,
+      "attribution": "fusion16 reports its unique final-checker replay in the completely read review. Native16 did not execute the checker again.",
+      "clock_observed_by_reviewer_before_run_utc": "2026-10-08 12:09:36 UTC",
+      "exit_code": 0,
+      "output_cache": "fusion16-cp-rerun.json",
+      "bytes": 6572,
+      "literal_lf": 334,
+      "sha256": "1857b493f515b01f1f55be9f53f3a437c06054f78ad97605a869de2db7b62c04",
+      "git_blob": "1228b7c6081a80797dc35f06a42fa376efe7ad6f",
+      "native16_verified_exact_equality_to_frozen_author_result": true
+    },
+    "reviewer_source_ledger_identity": {
+      "cache": "fusion16-cp-review-sources.json",
+      "bytes": 14515,
+      "literal_lf": 349,
+      "sha256": "afcbee83a3423b46f9b38e7bdddd0ac34cc055fdfb18e1813ea4a839524b20ad",
+      "git_blob": "d174d3961b6c5e7944bef783bb10325bc870f977",
+      "native16_scope": "Identity only; source roles and full review proof were read in the 182-LF review itself. No claim of a separate whole ledger read by the author."
+    },
+    "reviewer_validation_limit_accepted": "The five reported fixtures have equal C and L moments; they are not a broad numerical test of nontrivial adaptive-cost fluctuations. The general adaptive bound is analytic through the independently reconstructed FH argument."
+  },
+  "late_intake_outside_CP_CV_premises": {
+    "sources": [
+      {
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-path-lower-bound-for-even-remainder.md",
+        "cache": "native16-late-native-path.md",
+        "bytes": 19215,
+        "literal_lf": 166,
+        "sha256": "5a6b6c0ba604f4a0e19102f00604ce27ab1baac26877d091345226c5eed8b2e4",
+        "git_blob": "223c7cb0615c36d3bb1d5ed2920d436bee7b59d0",
+        "checkpoint": "d7ce0b949db860c7a5d6458c148b97fc6431edb0",
+        "actual_read_ranges_lines_inclusive": [
+          [
+            1,
+            166
+          ]
+        ],
+        "fully_read": true,
+        "CP_or_CV_premise": false,
+        "scope": "Post-CP-author-freeze intake for future direction only. Review lines 101--153 were not read by native16. No new whole LC/path-anchor/AF/NT ancestral audit."
+      },
+      {
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-native-path-lower-bound-for-even-remainder.md",
+        "cache": "native16-late-native-path-review.md",
+        "bytes": 34230,
+        "literal_lf": 153,
+        "sha256": "b21ae000084ea37e9b309977c9e11a0a7d50e0c5d2cbd4fd48021d65049e2b2a",
+        "git_blob": "0167359e35a43b7cb19f7785a50fe6b1e58e0cad",
+        "checkpoint": "d7ce0b949db860c7a5d6458c148b97fc6431edb0",
+        "actual_read_ranges_lines_inclusive": [
+          [
+            1,
+            100
+          ]
+        ],
+        "fully_read": false,
+        "CP_or_CV_premise": false,
+        "scope": "Post-CP-author-freeze intake for future direction only. Review lines 101--153 were not read by native16. No new whole LC/path-anchor/AF/NT ancestral audit."
+      }
+    ],
+    "mathematical_signal_only": "The source combines an original one-current native first-component path lower bound with the fixed-cycle single-even-remainder mean comparison to obtain a sqrt(chi) lower mean. It supplies no critical exponent or Binder floor, and no lower-tail event for the different even-remainder integrand law.",
+    "not_promoted": [
+      "No complete NR review adoption; its final 53 lines remain unread here.",
+      "No native sqrt(chi) result was needed for CP's full odd-union stopping record or for CV's variance theorem.",
+      "No individual original-color chi-scale mass event, second-moment budget or critical amplitude is inferred."
+    ]
+  },
+  "later_CV_review_scope": {
+    "role": "native16 non-author of root's CV; complete independent review of CV was a separate task after CP author freeze.",
+    "unit_relative_review_path": "work/review-three-port-component-cloud-variance-batch16.md",
+    "unit_relative_source_ledger": "input/native16-cv-review-source-ledger-batch16.json",
+    "relation_to_v1_history": "ST was only metadata known at CP v1 freeze. It and CF/BT were later completely read for CV review; this does not make ST's soft theorem a retrospective CP premise."
+  },
+  "verification_scope": "This final assembly only checks preserved source/version bytes, exact forward/inverse maps and artifact equality. It performs no mathematical enumeration or new CP checker execution.",
+  "original_target_status": "Open. CP proves a new original-law cost comparable to the possibly vanishing normalized fourth deficit, not a positive deficit floor or a non-Gaussian full conformal scaling limit."
+}

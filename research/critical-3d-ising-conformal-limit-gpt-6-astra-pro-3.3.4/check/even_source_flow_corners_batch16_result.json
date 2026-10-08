@@ -1,0 +1,381 @@
+{
+  "schema": "even-source-flow-corners-batch16-v1",
+  "corner_calibrations": [
+    {
+      "vertices": 5,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "labels": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "corners": 64,
+      "weak_loop_corners": 5,
+      "strong_cycle_corners": 2,
+      "merged_mark_corners": 62,
+      "ordered_values_sha256": "b44cdc511ae002b4af7c271e1d57aea386c35f180e8491f7f7f8da42bfda0b08"
+    },
+    {
+      "vertices": 5,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "labels": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "corners": 256,
+      "weak_loop_corners": 87,
+      "strong_cycle_corners": 60,
+      "merged_mark_corners": 252,
+      "ordered_values_sha256": "3c72b3580666dfe726eb3a562d351f8c019b9bb0ce2fef2735bc4fb92328c2e0"
+    },
+    {
+      "vertices": 4,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "labels": [
+        0,
+        1,
+        2,
+        2,
+        3
+      ],
+      "corners": 512,
+      "weak_loop_corners": 274,
+      "strong_cycle_corners": 208,
+      "merged_mark_corners": 504,
+      "ordered_values_sha256": "45bdcd5f81ef48223c020d057de455b325e91b4c026ff095c5a731231bbc207b"
+    },
+    {
+      "vertices": 4,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "labels": [
+        0,
+        1,
+        0,
+        2,
+        3
+      ],
+      "corners": 32,
+      "weak_loop_corners": 4,
+      "strong_cycle_corners": 2,
+      "merged_mark_corners": 30,
+      "ordered_values_sha256": "3a281d13d16377b8b09f8bb0d34bb77e5e3186b20f7054b2be9ca563ca299e8a"
+    },
+    {
+      "vertices": 4,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "labels": [
+        0,
+        1,
+        1,
+        2,
+        3
+      ],
+      "corners": 32,
+      "weak_loop_corners": 4,
+      "strong_cycle_corners": 2,
+      "merged_mark_corners": 30,
+      "ordered_values_sha256": "639476f42c530ef15deb73aeec2347bf4b180168d80c98727d858dd53d01a8bd"
+    },
+    {
+      "vertices": 4,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "labels": [
+        0,
+        0,
+        1,
+        2,
+        3
+      ],
+      "corners": 32,
+      "weak_loop_corners": 4,
+      "strong_cycle_corners": 2,
+      "merged_mark_corners": 30,
+      "ordered_values_sha256": "54f65952ad8d24e1cc555b1ccd5de84cdb2052aa402e567295838ee33194b565"
+    }
+  ],
+  "corner_calibration_total": 928,
+  "obstructions": {
+    "wrong_boundary": {
+      "edges": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "boundary": 29,
+      "signed_counts": [
+        0,
+        0,
+        0,
+        0,
+        -1,
+        -1,
+        0,
+        0
+      ]
+    },
+    "restricted": {
+      "edges": [
+        [
+          0,
+          5
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "unequal_edge_pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "signed_counts": [
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0
+      ],
+      "unrestricted_signed_counts": [
+        1,
+        0,
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        1
+      ]
+    },
+    "theta": {
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "signed_counts": [
+        7,
+        7,
+        7,
+        -7,
+        -7,
+        -7,
+        -7,
+        7
+      ],
+      "positive_weight": 7,
+      "negative_weight": 7,
+      "single_path_preimage_weight": 6,
+      "empty_first_color_weight": 4
+    }
+  },
+  "square_free_screens": [
+    {
+      "vertices": 7,
+      "complete_edges": 21,
+      "graphs": 32768,
+      "Fourier_groups": 344,
+      "positive": 30972,
+      "zero": 1796,
+      "negative": 0,
+      "min": 0,
+      "max": 28836,
+      "distinct_values": 268,
+      "histogram_sha256": "36fc01e88c1b92838fdcc2852476edde84b68ed5aa4c03bb1e0d12053b7d64f1"
+    },
+    {
+      "vertices": 8,
+      "complete_edges": 28,
+      "graphs": 2097152,
+      "Fourier_groups": 1360,
+      "positive": 2047760,
+      "zero": 49392,
+      "negative": 0,
+      "min": 0,
+      "max": 5227902,
+      "distinct_values": 3363,
+      "histogram_sha256": "6b2a1233e502143e0ce74d07421097ece2450d6c8e2db861799d2bf6d708faad"
+    }
+  ]
+}
