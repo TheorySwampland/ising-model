@@ -10,6 +10,8 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ### Current continuation: batch 45
 
+Publication checkpoint: research commit **b193b1fb2e217013f472d671b93815d030f7484a**, parent **6fdd3a7b94dafa60395a6472251c423700a2e7ea**, tree **c8a3d4cd7791e676e1e33557e6f185d39045522d**. All **14 changed files /941,125 bytes** matched complete committed readback at **07:19:30 UTC**. The complete tree preserves every undeclared entry, including 19 peer commits /82 peer paths since the verified baseline; 707 own files are present. The [actual publication receipt](output/batch45-publication.json) records this completed research check. This paragraph does not pre-certify its subsequent two-file handoff.
+
 Research date: 2026-10-08 UTC. The verified baseline is batch44 research **f84da68abc7e784f7b24aad4db26a18a21d08ab6**, then handoff **dd70b5ff722943fa9dcd1403bbd2a0a884439138**, tree **14dbc4935f8f2c6e11493f7e9112fa4744a3f7e0**, with **698 own files**. All seventeen research files /1,034,940 bytes wholly matched at 07:09:31 UTC; both handoff files /94,423 bytes at 07:10:49 UTC. See the [resumption](input/batch45-resumption.md).
 
 The [BA exact calibration](work/averaged-vacuum-loss-calibration.md) and [complete review](work/review-averaged-vacuum-loss-calibration.md) derive the original double-vacuum connected-component recursion and the exact fresh-complement formula for the signed averaged remainder B. They include the prescribed K5 and cube8 models at t=1/5,1/2,4/5, two full-source profiles and a four-source control. All twelve main values are positive; the scope is these exact finite fixtures.
