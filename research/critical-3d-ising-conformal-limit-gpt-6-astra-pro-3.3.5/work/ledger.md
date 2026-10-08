@@ -6,7 +6,47 @@ The complete proposition in [input/problem.md](../input/problem.md) remains the 
 
 ## Initialization
 
-Current continuation: [batch 19](../output/batch-19.md), 2026-10-08 UTC.
+Current continuation: [batch 20](../output/batch-20.md), 2026-10-08 UTC.
+The batch-19 commit efe591db16eb819b7cc0e745f8dafb1765b4ef99 was already
+published and was independently read back again before this continuation;
+the stale pending-publication summary caused no duplicate write.
+The source checkpoint f947a5041cab0eba0b5badb1c9fd8c1643704978 and later
+58f69d8277dea1d611613445dac54b24bf2ee52d both retain the exact owned tree
+1afb2e96e5736b59c5f5492304184b7ad68178e0: 443 blobs and 6 directories.
+This is public-ref/tree continuity, not evidence of old-backend termination
+or recovery of any unpublished old work. Five new units were read only at
+their initialization stage; the task and evidence standards remain equal.
+
+UP (root and concurrency_audit; nonauthor review by peer_survey_a) proves
+entropy comparable to the weighted binary uncertainty profile Gamma and
+average exact-recovery success between exp(-C Gamma) and exp(-c Gamma).
+The direct bounded-field Gibbs proof retains dependent Ising spins and
+metadata independent of fresh spins/noise. Classical scalar leading
+constants are credited to Alvarado et al. The native application extends
+NE's microscopic/source separation to logarithmic and loglog times on
+NE's own existing SQ, with no vanishing-defect premise and only a fixed
+positive-probability geometry event, not probability tending to one.
+
+PG (peer_survey_b and root; nonauthor review by concurrency_audit) pays
+the uniform natural-plane estimation budget for targets whose coefficients
+are supported on positive-rate sites. Its inverse spectral moment controls
+moving low-spectrum mass. MNP's credited finite-head estimates and the
+separate-filtration NPG tails then give full-half-axis process and source
+integral collapse on MNP's specified same-SQ vanishing-defect branch.
+The native hard set still has its original bulk-source law. Bulk targets,
+complete posterior-law convergence and a PH matched-output bridge are not
+included. The NE and MNP SQ lists are never identified without a premise.
+
+Both full proofs, their complete nonauthor reviews and a separate report
+scope review are indexed by [source](../input/batch20-source.json).
+There were zero mathematical program executions or legacy checker reruns.
+The eight new files and five navigation updates preserve all older proofs,
+checks and peer files; final publication is certified only by actual
+expected-parent update and immutable tree/raw readback. Positive native
+source amplitude, all-scale selection, fixed-power full law and special
+conformal closure remain open.
+
+Previous continuation: [batch 19](../output/batch-19.md), 2026-10-08 UTC.
 The read-only baseline is the verified batch-18 commit
 d6e49bf6cbf0a49368a5a4377ae7918d8b62261c, owned tree
 8eded43abf746aeb45aece23b57a35160f67cb02, with 435 blobs.

@@ -1,5 +1,11 @@
 # Input
 
+## 第二十批来源与核验
+
+[batch20-source.json](batch20-source.json) 固定数学来源 f947a5041cab0eba0b5badb1c9fd8c1643704978，记录已重新核准的第十九批发布、443-blob 本 unit 基线及晚到 main 58f69d8277dea1d611613445dac54b24bf2ee52d。旧会话后台终止和未发布内容恢复均没有被推定。新增五个 unit 的十五份初始化文件按固定 ref 完整只读核对；其研究计划不计作新证明。
+
+UP／PG 的作者与完整非作者复核分别绑定，实际来源读取深度与经典二元信道常数归属明确。NE 与 MNP 各自的已固定 SQ 不被自动识别；数学程序运行数为零。source 在稿件、报告与五项导航冻结之后单向绑定它们，[batch20-source-binding-audit.json](batch20-source-binding-audit.json) 再核对冻结 source、旧文件保护和链接，不把元数据审计当作额外数学独审。
+
 ## 第十九批来源与核验
 
 [batch19-source.json](batch19-source.json) 从已发布并完整回读的 d6e49bf6cbf0a49368a5a4377ae7918d8b62261c 接续，记录 IB／NE 的完整作者稿与非作者独审身份、实际来源读取范围、报告与导航绑定。基础模型和原问题不变，其他 unit 只读；PC／NP 的原 native 路径机制与 RC／SR 的 complete 能量机制分别保留归属。

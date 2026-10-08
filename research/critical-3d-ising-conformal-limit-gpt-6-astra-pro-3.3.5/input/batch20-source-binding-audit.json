@@ -1,0 +1,187 @@
+{
+  "schema": "ising-3.3.5/source-binding-audit/v1",
+  "unit": "Ising 3.3.5",
+  "batch": 20,
+  "auditor": "peer_survey_b",
+  "completed_utc": "2026-10-08T18:55:41Z",
+  "verdict": "PASS",
+  "audit_kind": "Independent byte, object-binding and declared-scope audit of the frozen source manifest. Not a new mathematical nonauthor review.",
+  "auditor_relation": "The auditor coauthored PG with root. PG's complete nonauthor mathematical review is by concurrency_audit; UP's and the batch report's reviews are by peer_survey_a. This audit does not substitute for or multiply those reviews.",
+  "bound_source": {
+    "path": "input/batch20-source.json",
+    "bytes": 63588,
+    "literal_lf": 1088,
+    "sha256": "6192e42712eeea3c956e3023d8222aabe0e39e1c777ff6a95d1c7ff705c0eb29",
+    "git_blob": "c983639719058a9f17b74ff663caf6262133a1d4"
+  },
+  "source_read_scope": "Complete frozen source JSON, all 1088 literal LF, read in consecutive displayed ranges. Claims of semantic source reading, earlier executions and author/reviewer roles were checked against the available intake and review records; byte matching itself is not semantic proof review.",
+  "baseline": {
+    "source_checkpoint": "f947a5041cab0eba0b5badb1c9fd8c1643704978",
+    "owned_tree": "1afb2e96e5736b59c5f5492304184b7ad68178e0",
+    "immutable_tree_url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/1afb2e96e5736b59c5f5492304184b7ad68178e0?recursive=1",
+    "independently_fetched_for_this_audit": true,
+    "truncated": false,
+    "entries": 449,
+    "blobs": 443,
+    "directories": 6,
+    "matches_local_baseline_manifest": true,
+    "scope": "The complete immutable owned tree was fetched read-only through the GitHub connector and its path/type/mode/blob/size rows compared with batch20-baseline.json. This is not a claim that every old proof was freshly semantically read."
+  },
+  "binding_checks": {
+    "bound_artifacts": 11,
+    "bound_old_inputs": 11,
+    "bound_peer_objects": 24,
+    "scratch_evidence_bindings": 4,
+    "bound_proof_review_pairs": 2,
+    "bound_report_review_pairs": 1,
+    "identity_fields_compared": [
+      "bytes",
+      "literal_lf",
+      "sha256",
+      "git_blob"
+    ],
+    "owned_artifact_type_and_mode_verified": true,
+    "owned_immutable_inputs_match_remote_baseline_blobs": true,
+    "proof_and_report_metadata_equal_integrity_artifacts": true,
+    "review_files_contain_final_bound_main_hash_and_PASS": true,
+    "peer_identity_scope": "Seven f947 peer objects and two 58f69 late peer objects were independently hashed from their exact scratch raw caches. Fifteen new-unit texts were independently hashed from A's exact decoded UTF-8 raw-cache objects. All 24 source-listed peer identities match. PNP and new-unit content hashing is not claimed as this auditor's full semantic reading.",
+    "source_bound_scratch_records_match_actual_bytes": true,
+    "final_report_identity_is_current": {
+      "path": "output/batch-20.md",
+      "bytes": 14799,
+      "literal_lf": 160,
+      "sha256": "a62bc62fcb99632793458313aaf637b3842ab471647d39d020c4adf1c66e398f",
+      "git_blob": "262bd3b5de6ff7da0e0107664f83514b1f0a608a",
+      "mode": "100644",
+      "type": "blob"
+    },
+    "all_eleven_artifact_paths": [
+      "ENTRY.md",
+      "README.md",
+      "input/README.md",
+      "output/batch-20.md",
+      "work/ledger.md",
+      "work/native-record-uncertainty-profile.md",
+      "work/open-estimates.md",
+      "work/plane-supported-native-globalization.md",
+      "work/review-batch-20.md",
+      "work/review-native-record-uncertainty-profile.md",
+      "work/review-plane-supported-native-globalization.md"
+    ]
+  },
+  "owned_change_scope": {
+    "old_blobs": 443,
+    "old_blobs_preserved": 438,
+    "changed_existing_blobs": 5,
+    "added_blobs": 8,
+    "changed_paths": 13,
+    "final_blobs": 451,
+    "final_directories": 6,
+    "final_recursive_entries": 457,
+    "deleted_old_blobs": 0,
+    "changed_old_proofs_or_reviews": 0,
+    "changed_check_files": 0,
+    "changed_existing_paths": [
+      "ENTRY.md",
+      "README.md",
+      "input/README.md",
+      "work/ledger.md",
+      "work/open-estimates.md"
+    ],
+    "added_paths": [
+      "input/batch20-source-binding-audit.json",
+      "input/batch20-source.json",
+      "output/batch-20.md",
+      "work/native-record-uncertainty-profile.md",
+      "work/plane-supported-native-globalization.md",
+      "work/review-batch-20.md",
+      "work/review-native-record-uncertainty-profile.md",
+      "work/review-plane-supported-native-globalization.md"
+    ],
+    "directory_paths": [
+      "check",
+      "input",
+      "input/batch15-retained",
+      "input/upstream",
+      "output",
+      "work"
+    ],
+    "no_symlinks_or_unexpected_filesystem_types": true,
+    "method": "Every owned local file was hashed and compared with the immutable baseline. Before this audit file was created there were exactly 450 blobs; after adding only this audit, final path/count/mode/content and frozen-source checks were rerun. No final owned-tree or commit identity is embedded here, avoiding a self-referential hash."
+  },
+  "relative_links": {
+    "owned_relative_link_occurrences_checked": 529,
+    "links_to_this_new_audit": 3,
+    "missing_owned_targets_after_audit_creation": 0,
+    "external_or_peer_link_occurrences_not_claimed_content_verified": 50,
+    "scope": "Inline Markdown file-target resolution in the eleven content-bearing artifacts. URL destinations, fragments and historical proof semantics are outside this mechanical link check."
+  },
+  "scope_consistency": {
+    "UP": "UP permits zero query rates in its generic profile; its original-native application retains NE's own fixed SQ and a positive-probability geometry event. No Binder-vanishing premise or new native geometry theorem is claimed.",
+    "PG": "PG retains MNP's own fixed SQ plus delta-vanishing premise, targets wholly supported where q>0, the finite spectral-measure normalization and the fixed-finite-time-then-scale-then-tail limit order. No identification with NE/RC SQ, bulk target extension or complete posterior-law result is adopted.",
+    "candidate_history": "The frozen earlier intake's unreviewed candidate wording is explicitly historical in the source. Its proposed posterior-law extension and Laplace-derivative corollary were not adopted as new manuscripts.",
+    "reading_and_review": "MNP root partial reading, C full reading, B retained full reading plus identified fresh rereads remain separate. PNP root raw identity retrieval is not upgraded to full semantic reading. ER author check remains same-author, not nonauthor review.",
+    "new_units": "The thirteen-unit count is assigned to the 58f69 late checkpoint. A's fifteen new-unit full readings remain attributed to A; initialization directions are not treated as proved results.",
+    "mathematical_execution_counts": "Author mathematical programs, nonauthor mathematical programs, old checker reruns and simulations are all zero for this batch. Hashing, JSON, links and tree comparisons are integrity checks. ER's reported executions belong to its peer author.",
+    "original_goal_solved": false,
+    "publication_already_certified": false,
+    "old_backend_termination_proven": false,
+    "unpublished_old_work_assumed_recovered": false
+  },
+  "post_source_freeze_read_only_screen": {
+    "metadata": {
+      "path": "batch20-postfreeze-peer-screen.json",
+      "bytes": 9070,
+      "literal_lf": 108,
+      "sha256": "f7b6d687a3490c273de003b9877417673b1197e962af19bda7cfe613ee9910ac",
+      "git_blob": "b55513e742bdd637ccccb7eb5695f5188a245e31"
+    },
+    "reader": "concurrency_audit",
+    "checkpoint": "c9944366f9ac6b5638989af62821d8ec0cfbe0e9",
+    "chronology": "This screen was completed after the bound source manifest was frozen. It is appended only here; source63588B is unchanged and the screen is not retroactively represented as part of its original intake.",
+    "documents": [
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fixed-scale-high-strength-sharpness.md",
+        "bytes": 21572,
+        "LF": 228,
+        "sha256": "a7e3deef9f2ea20519243af7561ea5d8eea81e7bde13f6603a4c813aa1697489",
+        "git_blob": "25543be43fbbd29d8a17bf9744efb66c078028c9",
+        "reading_scope": "Complete canonical main, all lines; initial combined tool display was truncated, and omitted HS closing source paragraphs and QH opening definitions/statements were separately displayed and read. No content is claimed read solely from fetching or hashing.",
+        "review_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-fixed-scale-high-strength-sharpness.md",
+        "review_read": false,
+        "review_scope": "Separate review not fetched/read for this no-new-premise scope screen. Canonical-main report of completed review is not re-certified here."
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/uniform-high-strength-original-bulk-endpoint.md",
+        "bytes": 25090,
+        "LF": 258,
+        "sha256": "2d5a235b60721d9fd1f4387b0a2ba74fc0416e16ce115e35322fa6eb3e280e49",
+        "git_blob": "f09fdd467ed6c6d47f227d68d70141f049fb203f",
+        "reading_scope": "Complete canonical main, all lines; initial combined tool display was truncated, and omitted HS closing source paragraphs and QH opening definitions/statements were separately displayed and read. No content is claimed read solely from fetching or hashing.",
+        "review_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-uniform-high-strength-original-bulk-endpoint.md",
+        "review_read": false,
+        "review_scope": "Separate review not fetched/read for this no-new-premise scope screen. Canonical-main report of completed review is not re-certified here."
+      }
+    ],
+    "auditor_scope": "This auditor fully read and independently byte-verified the 108-LF screen JSON. The two mathematical mains were fully read by concurrency_audit as recorded there; their separate reviews were not read. Their raw-main identities are retained as that reader's verified evidence, not relabelled as a second main reading by this auditor.",
+    "new_mathematical_review": false,
+    "adopted_as_new_premise": false,
+    "UP_boundary": "No duplicate theorem found: HS/QH do not state conditional pattern entropy comparable to sum g(T q_i), the two-sided optimal exact-pattern success exponent, or the native positive-probability logarithmic-time failure event. Their debiased sign estimator targets squared error of a linear bulk sum; UP plain sign decoding bounds simultaneous exact-pattern recovery. UP source-direction tail is a valid non-optimal bound.",
+    "PG_boundary": "No duplicate of MNP-based plane-supported native half-axis collapse found. HS/QH concern bulk nonlinear-vs-linear prediction and augmented deletion likelihood. HS finite-energy injectivity could be adapted to strengthen the fixed-R plane spectral inverse bound to equality, but this is not needed for PG uniform inverse-moment bound or process conclusion.",
+    "mandatory_changes": {
+      "UP": false,
+      "PG": false,
+      "report": false
+    },
+    "reason": "The positive high-strength coefficient concerns a different comparison and remains compatible with vanishing absolute gaps and native-gain upper bounds. No positive native source lower bound, positive Binder amplitude, bad-scale/SQ transfer, or conformal full-limit obligation is closed.",
+    "future_improvement_not_adopted": "QH may later improve the existing non-optimal bulk C/T source-tail bound to C rho(T/lambda)/T. The current valid upper bound is not asserted optimal, so the late screen does not require changing frozen UP, PG or the report."
+  },
+  "publication_boundary": {
+    "remote_mutations_performed_by_auditor": 0,
+    "other_unit_files_modified_by_auditor": 0,
+    "new_owned_file_written_by_this_audit": "input/batch20-source-binding-audit.json",
+    "source_or_prior_artifacts_modified": false,
+    "remaining_operations": "Root must still perform a fresh exact owned-tree concurrency gate, preserve all current outside-owned objects, publish with the authorized expected parent, and verify the resulting immutable commit and exact raw files. This local audit does not claim publication success or terminate an old backend.",
+    "self_hash_policy": "The source excludes source and audit self hashes; this audit binds the source one-way. The later publication manifest binds both final objects. This audit contains no hash of itself."
+  }
+}

@@ -1022,6 +1022,39 @@ A_R=S∩B_{b₀R}（固定b₀>1）的 E|A_R|≥cR，再用真实Gibbs有限能�
 PH的自然平面matched-output必要条件亦不能未经桥接改作
 bulk δ_R→0 已迫使 λ_R/R^(3/2)→∞；本批不采用那条推断。
 
+### 4.52 原 native 加权不确定性已付，恢复困难仍不产生 source 正幅度
+
+[UP](native-record-uncertainty-profile.md) 对独立元数据给出的有限记录 A，
+在原 Gibbs law 和全部实际 Gaussian 观测下证明
+H(σ_A|G_T,U=u)≈Γ_u(T)，其中 Γ_u(T)=Σ_A exp(−Tq_i/2)/sqrt(1+Tq_i)；
+平均最优完整恢复概率在 exp(−CΓ_u) 与 exp(−cΓ_u) 之间。
+有界局部场、熵链、棋盘 genie 和实际符号 decoder 支付全部有限时间，
+包括零速率。依赖新抽自旋或观测选择的记录不在该定理内。
+
+沿 NE 自己的既有 SQ，原 native A_R 的正概率线性大小事件让
+T_R=λ_R[2 log R−(1+ε)log log R] 时的微观熵仍发散，
+而该时间之后两个磁化方向尾仍为 O(1/T_R)。恢复失败仅在该元数据
+事件上趋于一，无条件结论为至少 η−o(1)。经典标量首项常数保留来源，
+没有新增 native 维数或空间占据估计，也没有付清 sharp recovery threshold。
+原 source 正下界仍需方向和时间上的实际联系，不能用 Γ 的发散代换。
+
+### 4.53 平面支撑目标已经可全轴，未观测 bulk 与 matched-output 桥仍缺
+
+[PG](plane-supported-native-globalization.md) 保留 3.3.3 MNP 原 native law、
+自然平面 operator-norm 标定和 MNP 自己的同 SQ。对确定有限组 probes 的
+标量 Lipschitz 函数，若系数振荡包络不超过 L Rζ_R，目标只用 q_i>0 的
+坐标，实际线性风险预算 R²λ_ζW_ζ/(V_R T)≤K_ζ/T 得到统一尾界。
+FKG 的 ±F 方差包络与各自 filtration 的 Itô/Doob 尾分别使用，故 MNP
+已发表的固定 T 小缺陷 finite-head 可按先 R 后 T 闭合整个时间半轴。
+没有新增完整 posterior-law 定理，亦未引入增长时间的定量 defect 率。
+
+该 supported target 的有限谱测度满足 ∫s^(−1)dν_R≤K_ζ，
+从而 ν_R([0,ε])≤K_ζε，排除了移动尺度零原子。其总质量为目标方差，
+不是默认一。bulk／辅助目标含未观测的非零系数，不能套此估计器或逆矩。
+完整 hard S 的平面外自旋也未必恢复；UP 的 q=0 不确定性与此相容。
+原输出至自身 matched Gaussian 的 PH 桥、原 native 正 source 见证、
+SQ 之外的坏尺度选择和完整原题量词仍待证明。
+
 ## 5. 与完整原题逐项对照
 
 | 原题要求 | 本单元已经提供 | 尚未提供 |

@@ -4,6 +4,14 @@
 
 ## Result
 
+[第二十批结果](output/batch-20.md) 给原相关 Ising 有限记录的加权熵和平均最优完整恢复概率双侧界，并沿 NE 既有 SQ 把微观信息／磁化方向尾分离推进到对数时间窗口。另对系数支撑在实际观测平面的标量 Lipschitz 目标，支付统一估计风险与低谱控制，将 3.3.3 MNP 的有限头连接到全时间半轴；后者保留 MNP 自己的同 SQ、缺陷趋零前提。两篇分别完整独审，经典高信噪比常数准确归属；没有新的正 Binder 幅度或完整原题解答。
+
+| 第二十批入口 | 内容 |
+| --- | --- |
+| [记录不确定性](work/native-record-uncertainty-profile.md) / [独审](work/review-native-record-uncertainty-profile.md) | 全有限时间的加权熵与 MAP 恢复界，原 native 对数／loglog 时间分离 |
+| [平面目标全过程](work/plane-supported-native-globalization.md) / [独审](work/review-plane-supported-native-globalization.md) | 原自然平面实际估计器、统一逆谱矩，以及受支持目标的全半轴 native 比较 |
+| [来源](input/batch20-source.json) / [资料审计](input/batch20-source-binding-audit.json) | 第十九批已发布状态重核、当前十三 unit 的增量只读边界、两主稿和报告冻结身份 |
+
 [第十九批结果](output/batch-19.md) 在原模型、原 Gaussian 源和同一 SQ 上改善实际容量预算：原 native 的 Binder floor 为 δ_R≥cλ_R/[R²(1+log(1+λ_R/R^(3/2)))]；原 complete 簇有固定正概率的实际源容量 c/[1+log₊(R⁴/λ_R²)]。证明把已有红外/SQ 包络逐点取较小值后求和，保留 NP／PC 与 RC／SR 的机制归属。同时，在原临界 native 过滤实验中证明 λ_R 时间以后的微观信息尾至少 cR，而同一时间磁化方向积分与过程误差均至多 C/λ_R。后一个结论不需要缺陷趋零，仍不否定早期正宏观见证。原始非 Gaussian 共形全极限仍未证明。
 
 | 第十九批入口 | 内容 |

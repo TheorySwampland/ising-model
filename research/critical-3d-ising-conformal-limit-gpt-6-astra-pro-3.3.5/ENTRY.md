@@ -56,7 +56,17 @@
 
 如实报告当前证据支持的最强结果及其关键依据。问题尚未解决时，交代可靠进展、核心障碍和最值得继续的方向；对仍有希望的路线，说明已有证据和尚待验证的环节。
 
-## 当前接续记录：第十九批，2026-10-08
+## 当前接续记录：第二十批，2026-10-08
+
+[第二十批报告](output/batch-20.md) 接续已重新核准的第十九批发布 efe591db16eb819b7cc0e745f8dafb1765b4ef99；初始来源固定 f947a5041cab0eba0b5badb1c9fd8c1643704978，晚到 main 58f69d8277dea1d611613445dac54b24bf2ee52d 的 443-blob 本 unit 树仍完全一致。新五 unit 的初始化和 peer 更新均只读核对；不假定旧会话后台终止或未发布内容已经恢复。
+
+[UP](work/native-record-uncertainty-profile.md) 证明有限独立元数据记录的条件熵与 Γ=Σ exp(−Tq_i/2)/sqrt(1+Tq_i) 双侧可比，平均最优完整恢复概率位于 exp(−CΓ) 与 exp(−cΓ) 之间。沿 NE 自己已固定的 SQ，原 native 的微观信息／源方向尾分离延伸到 λ_R[2 log R−(1+ε)log log R] 的下侧窗口，不需要 δ_R→0。二元 Gaussian 信道的首项常数按原文献归属，没有冒充新发现。
+
+[PG](work/plane-supported-native-globalization.md) 给支撑在正速率平面上的目标支付统一 MMSE 与逆谱矩预算，结合 3.3.3 MNP 已发表的有限头，在 MNP 自己规定的同 SQ、δ_R→0 分支上得到全半轴 native posterior 差与无权 source 积分趋零。它保留原 bulk-source 的 hard native S；不把未观测 bulk 目标放入该结论，也不证明完整 posterior-law 收敛。
+
+两篇各有完整非作者审查：[UP review](work/review-native-record-uncertainty-profile.md)、[PG review](work/review-plane-supported-native-globalization.md)。[来源与执行边界](input/batch20-source.json) 记录解析推导、零数学程序运行、明确的直接读取范围和安全发布核验。原模型正 source 见证、固定正 Binder 幅度、固定纯幂全实 mesh law 与完整特殊共形协变仍未证明。
+
+## 第十九批接续记录，2026-10-08
 
 本批从已发布并完整回读的 d6e49bf6cbf0a49368a5a4377ae7918d8b62261c 继续；unit 仍为 Ising 3.3.5。只读 refresh 确认当前 435-file owned tree 未变后推进。旧会话后台的终止与未发布内容恢复仍不作假定；其他 unit 的并发树在提交时按最新 parent 原样保留。
 
