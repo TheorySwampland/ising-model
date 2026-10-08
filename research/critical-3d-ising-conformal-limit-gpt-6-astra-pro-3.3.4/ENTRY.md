@@ -40,17 +40,17 @@
 
 ## 成果记录
 
-第十六批当前接续入口见[状态 §71—78](output/status.md)、[完整集成](work/review-batch-16.md)和[独立组合核对](work/review-batch-16-integration.md)。五份新主稿均有完整非作者审稿。新的 complete marked odd-union 停止保留真实共同真空余图，其原始预测成本满足 \((2/3)\delta_R\le E\mathcal C_R^{cp}=EL_R^{cp}\le\delta_R\)，并有强化全固定阶矩；三配对 \(2/3\) 注入明确归功 unit 2/PB。它是新停止规则的比较，尚未证明原始正均值，不赋给旧 NS 成本。
+第十七批当前接续入口见[状态 §79—86](output/status.md)、[完整集成](work/review-batch-17.md)和[组合与导航核对](work/review-batch-17-integration.md)。四份新主稿均有完整非作者审稿；前十六批按原范围保留，原始非消失四点振幅仍未得到。
 
-真实 junction 分量删除在至多三 junction cell 的 incidence forest 上有均值比较，从而 \(\operatorname{Var}M\le2\Lambda\mu\)、\(\operatorname{Var}A\le8\Lambda\mu\)；所有 seed 与非零 observer 必须在 junction。任意有限图的实际 seed 集至多两点亦有同一方差界。它们不控制一般临界余图，也不自动支付停止记录条件均值平方。
+SR 证明：原 source-plus-vacuum 分量条件于访问指定点的完整律，精确等于两条共享该点的原始 sourced currents 的 complete positive-union 律。由此得新两点访问上下界、共享根第一／第二矩 \((2,10)\) 与无孔 Gaussian 源的正质量窗口。原生交点二阶矩证书的分子仍保留 native 占据概率。固定耦合的连通长链有正归一化 native 质量及有界前三矩，但 \(E\mathcal C_N^{cp}=\delta_N=\Theta(N^{-1})\)；质量本身不能替代空间相遇下界。
 
-自然平面上，新的平方响应行界为 \(O(R^{-1/2})\)，完整 Gaussian／erasure 输出与预定微观配置在 \(\alpha_R|K_R|=o(\sqrt R)\) 窗口中互信息趋零；原点 scale-first 微观损失精确为一。完整确定系数线性预测在同一已选 bulk 序列收敛，但完整非线性预测尚未证明收敛。实际 Gaussian 超出线性的能量等于带有符号修正目标的真实 covariance 向量平方时间积分；大强度尾仍是缺口。LR 的确定系数线性空间不替换旧 erasure 的全 mask 自适应 \(Q_{1,E}\)。
+NP 在原 SQ 与自然平面规范下得到 \(E_{\mathcal Q_R}\Gamma_R^{pl}\le C\delta_R^{1/36}\)，以及所有严格低于 \(3/2\) 阶的矩和 \(O((1+x)^{-1/2})\) 首矩尾。真正二维 pair 计数改变了 bulk cutoff 的指数。两方向 Gaussian-reference KL 至多 \(C\alpha^2\delta_R^{1/36}\)，但实际自然平面输出的匹配密度与分母预算尚未支付。同行 DX 已支付小 bounded-bulk 强度的实际双向 chi-square／EH excess；自然平面高度 \(\asymp\alpha R\) 不属该范围。
 
-对固定半空间线性目标及完整平面，采用同行 PD 后硬能量已有真实极限，\(X\) 成为极限两侧场给定迹的平均条件 covariance，仍未证为零。MD 代入同行 DV 的真实 vacancy 接口去除同 SQ 对数损失，校准均值差在 \(\alpha=o(R^{1/4})\) 一致消失；共同均值是否趋零依旧未知。较晚平面分量 Hilbert 完备性另作有界接续，不能与宏观迹充分性混同。
+CGF 在已经给定的同一 \(\delta_R\to0\) 分支内，将同行 GR 有限源刚性推进为相容半空间分布场的条件 \(W_2\) 高斯形状和 trace-norm 协方差收敛。结论统一通过任意合法 plane-only kernel，但参考保留实际 \(\mathcal L(M_R\mid Y_R)*\gamma_S\)。尚未证明实际条件均值 \(M_R\) 的迹恢复或大强度恢复尾，也未断言上述分支存在。
 
-偶通道八项角点已有 \(B_{p,A}=2\cdot4^{r(A)}(\mathcal A_W-\mathcal C_W)\) 的精确流／连通计数恒等式，弱图为森林时解析非负。一般有环符号仍未证；指定简单弱图的有限大屏不当作全耦合证书。失败的异色限制和删路径容量注入，以及早期 unsigned 除法修复均保存。
+LK 从 FC 兼容角点恒等式出发，证明桥、串联、平行边约化及 \(n_{core}\le r+2\)，以完整 3,328 项五标记证书得到所有有限 cycle-rank \(\le3\) 图、任意有限非负耦合的完整偶 source Harnack；另给任意 rank 的 weak-cactus 角点公式。一般剩余核心至少六顶点且 rank 至少四；跨尺度归一化仍付 \(G_{xy}^2\)，没有把临界立方格外环境替成小核心。
 
-本批优先争取原始新成本正平均、宏观完整输出的正时间响应界与不会积累 \(G^2\) 损失的偶通道传递。来源、逐人实际阅读、修订快照、独审与有限验证见[第十六批索引](input/batch-16-sources.json)。第十五批与更早全部证明按原范围保留；固定纯幂、全实 mesh 唯一非高斯场和完整 Möbius 协变仍开放。
+下一步优先研究原生空间相遇／reserve capacity、实际半空间条件均值的可恢复性或自然平面真实 likelihood，以及偶通道剩余核心和平方损失补偿。四稿、四完整独审、逐人读取、失败类别与两次唯一独立精确复跑见[第十七批来源](input/batch-17-sources.json)和[接续说明](input/batch-17-resumption-and-peer-intake.md)。固定纯幂、全部实 mesh 唯一非高斯场与完整 Möbius 协变仍开放。
 
 使重要结论可追溯至相应来源、完整推导或计算。长期或大规模研究应维护与任务规模相称的持久记录，使中断后的研究能够继续，后续任务能够接手。
 

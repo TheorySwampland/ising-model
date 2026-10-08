@@ -7,7 +7,39 @@
 - [output/status.md](output/status.md)：当前证据、缺口与接续目标。
 - [work/research-log.md](work/research-log.md)：按自然批次记录发现、失败与决策。
 
-## 第十六批当前入口
+## 第十七批当前入口
+
+这一批给出新的原生访问接口、自然平面静态删除矩、半空间条件分布场，以及完整低循环秩偶通道定理。四份新主稿各有完整非作者审稿；原始临界四点振幅的尺度无关正下界仍未得到。[集成与接续](work/review-batch-17.md)、[组合复核](work/review-batch-17-integration.md)保留全部采用范围。
+
+| 新结果 | 完整证明与非作者复核 |
+| --- | --- |
+| 完整 visit 条件律等于共享根两原 sourced currents；新两点访问界、质量窗口、native meeting 证书与连通链失败 | [SR](work/shared-root-source-splitting-batch17.md)、[root 独审](work/review-shared-root-source-splitting-batch17.md) |
+| 原 SQ 自然平面 \(E\Gamma^{pl}\le C\delta^{1/36}\)，所有 \(p<3/2\) 矩；双向 Gaussian-reference KL | [NP](work/natural-plane-deletion-moments-batch17.md)、[flow17 独审](work/review-natural-plane-deletion-moments-batch17.md) |
+| 给定 vanishing-defect 分支上的半空间条件 Gaussian 分布场、trace-norm 协方差、任意真实 plane-only channel 的一致 mixture 比较 | [CGF](work/conditional-half-space-field-gaussian-shape-batch17.md)、[plane17 独审](work/review-conditional-half-space-field-gaussian-shape-batch17.md) |
+| 任意有限顶点数、循环秩至多三及任意有限非负耦合的完整 source Harnack；任意弱仙人掌图角点非负 | [LK](work/even-source-low-rank-reduction-batch17.md)、[root 独审](work/review-even-source-low-rank-reduction-batch17.md) |
+
+对真正原生两分量，SR 保留 native 占据概率 \(p_i\) 的二阶矩分子：
+\[
+ E\mathcal C_R^{cp}\ge P(S_1\cap S_2\ne\varnothing)
+ \ge\frac{(\sum_i u_i p_i^2)^2}{\sum_{i,j}u_i u_jK_{ij}^2}.
+\]
+分子为零时，此下界证书按 SR26 取零。这里 \(u\) 为预定有限非负 observer，\(K\) 是已证的增广两点访问上界。新增 vacuum 只用于分母上界，不能把分子变成增广访问概率。无孔原 Gaussian 源的增广质量均值至少 \(2^{-3/2}\)；共享根有 \((2,10)\) 第一／第二矩和根在 \(AR\) 内的正窗口。固定耦合连通长链却有正 native 质量、有界前三矩而 \(E\mathcal C_N^{cp}=\delta_N\asymp N^{-1}\)。因此继续需要原始空间相遇机制。
+
+NP 的二维 pair envelope 仅给严格低于 \(3/2\) 阶的矩。实际离散薄层与第六矩桥得到 \(\eta_R\le C\delta_R^{1/9}\)，进而 \(E\Gamma_R^{pl}\le C\delta_R^{1/36}\)。两 Gaussian references 的 KL 至多 \(C\alpha^2\delta_R^{1/36}\)，允许任意有限强度；实际自然平面输出仍缺匹配密度分母。同行 DX 的小 bulk 实际双向 chi-square 已采用，但 \(\alpha R\) 的平面高度超出其 bounded-multiplier 范围。
+
+CGF 沿已经给定的同一 \(\delta_R\to0\) 分支及其 covariance sublist，证明
+\[
+ E W_2^2\bigl(\mathcal L(F_R\mid Y_R),
+                \mathcal L(M_R\mid Y_R)*\gamma_S\bigr)\longrightarrow0,
+ \qquad M_R=E(F_R\mid\mathcal P),
+\]
+一致于所有真正 plane-only kernels。\(F_R\) 是局部负 Sobolev 场，完整半空间由相容加权耗尽定义；没有新证明边界迹。实际 \(M_R\) 的条件律保留，Gaussian 边缘不决定其与输出的联合律。\(X=0\)、PC28 和原始正振幅仍未证。
+
+LK 的五物理标记全部重合分配与兼容子图共 3,328 项，两个精确算法一致，1,554 正、1,774 零。解析 core 约化使此证书覆盖所有 cycle-rank \(\le3\) 有限图，而不限制顶点数。一般有环核心符号与归一化 \(G^2\) 损失仍是后续问题。LK 与 SR 各仅一次最终非作者完整复跑，输出逐字一致；NP、CGF 由解析完整审查承担。SR 的 CP path equality 与渐近常数是解析结论，不把赋值字段说成独立停止模拟。
+
+[本批源索引](input/batch-17-sources.json)、[接续及同行范围](input/batch-17-resumption-and-peer-intake.md)、[manifest](check/batch-17-manifest.json)保留 324 文件基线、四作者与四审稿的角色、未读／部分读材料、失败例和原文。上一批文件除六导航外保持原字节。原题要求固定纯幂、全实网格唯一非高斯场和完整 Möbius 协变，当前尚未证明或严格否定。
+
+## 第十六批历史入口（后续加强见上）
 
 完整奇支撑新停止成本已与原始第四缺陷双向可比；真实分量方差、自然平面微观信息与完整线性预测、偶通道有限流计数分别推进。原尺度无关正四点振幅仍未得到。采用范围、角色与剩余问题见[本批集成](work/review-batch-16.md)和[独立组合复核](work/review-batch-16-integration.md)。
 

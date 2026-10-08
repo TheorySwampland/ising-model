@@ -1,0 +1,618 @@
+{
+  "status": "PASS",
+  "arithmetic": "Fraction and integer, no current-count cutoff",
+  "checks": {
+    "support_classes_enumerated": 6406,
+    "aggregated_admissible_records": 658,
+    "positive_mixtures": 16,
+    "complete_component_switching_equalities": 818,
+    "deterministic_hit_set_triples": 868,
+    "two_visit_sandwiches_including_diagonal": 188,
+    "second_mass_chain_lower_bounds": 6,
+    "same_root_uniform_first_second_budgets": 18,
+    "inherited_DE_fixed_root_moment_calibrations": 54,
+    "zero_visit_roots": 2,
+    "zero_response_mixtures": 1
+  },
+  "fixtures": [
+    {
+      "name": "isolated",
+      "vertices": 1,
+      "edges": 0,
+      "support_classes_enumerated": 1,
+      "aggregated_admissible_records": 1,
+      "counts": {
+        "positive_mixtures": 2,
+        "complete_component_switching_equalities": 2,
+        "deterministic_hit_set_triples": 4,
+        "two_visit_sandwiches_including_diagonal": 2,
+        "second_mass_chain_lower_bounds": 1,
+        "same_root_uniform_first_second_budgets": 1,
+        "inherited_DE_fixed_root_moment_calibrations": 3
+      },
+      "same_source_root_moments": [
+        {
+          "root": 0,
+          "one_first": "1",
+          "shared_first": "1",
+          "shared_second": "1"
+        }
+      ]
+    },
+    {
+      "name": "unequal_edge",
+      "vertices": 2,
+      "edges": 1,
+      "support_classes_enumerated": 5,
+      "aggregated_admissible_records": 5,
+      "counts": {
+        "positive_mixtures": 3,
+        "complete_component_switching_equalities": 18,
+        "deterministic_hit_set_triples": 24,
+        "two_visit_sandwiches_including_diagonal": 12,
+        "second_mass_chain_lower_bounds": 1,
+        "same_root_uniform_first_second_budgets": 2,
+        "inherited_DE_fixed_root_moment_calibrations": 6
+      },
+      "same_source_root_moments": [
+        {
+          "root": 0,
+          "one_first": "29/35",
+          "shared_first": "177/175",
+          "shared_second": "207/175"
+        },
+        {
+          "root": 1,
+          "one_first": "47/49",
+          "shared_first": "345/343",
+          "shared_second": "2529/2401"
+        }
+      ]
+    },
+    {
+      "name": "triangle",
+      "vertices": 3,
+      "edges": 3,
+      "support_classes_enumerated": 125,
+      "aggregated_admissible_records": 29,
+      "counts": {
+        "positive_mixtures": 3,
+        "complete_component_switching_equalities": 63,
+        "deterministic_hit_set_triples": 72,
+        "two_visit_sandwiches_including_diagonal": 27,
+        "second_mass_chain_lower_bounds": 1,
+        "same_root_uniform_first_second_budgets": 3,
+        "inherited_DE_fixed_root_moment_calibrations": 9
+      },
+      "same_source_root_moments": [
+        {
+          "root": 0,
+          "one_first": "2697/2905",
+          "shared_first": "106992/101675",
+          "shared_second": "9931776/8439025"
+        },
+        {
+          "root": 1,
+          "one_first": "6642/6889",
+          "shared_first": "576480/571787",
+          "shared_second": "49910784/47458321"
+        },
+        {
+          "root": 2,
+          "one_first": "3846/4067",
+          "shared_first": "216288/199283",
+          "shared_second": "20050944/16540489"
+        }
+      ]
+    },
+    {
+      "name": "square_diagonal",
+      "vertices": 4,
+      "edges": 5,
+      "support_classes_enumerated": 3125,
+      "aggregated_admissible_records": 152,
+      "counts": {
+        "positive_mixtures": 3,
+        "complete_component_switching_equalities": 180,
+        "deterministic_hit_set_triples": 192,
+        "two_visit_sandwiches_including_diagonal": 48,
+        "second_mass_chain_lower_bounds": 1,
+        "same_root_uniform_first_second_budgets": 4,
+        "inherited_DE_fixed_root_moment_calibrations": 12
+      },
+      "same_source_root_moments": [
+        {
+          "root": 0,
+          "one_first": "221893/240543",
+          "shared_first": "878180831/766369998",
+          "shared_second": "338187669077/231443739396"
+        },
+        {
+          "root": 1,
+          "one_first": "223505/244167",
+          "shared_first": "868380479/789636078",
+          "shared_second": "332292505813/238470095556"
+        },
+        {
+          "root": 2,
+          "one_first": "226051/243261",
+          "shared_first": "903794519/783786942",
+          "shared_second": "38567770309/26300406276"
+        },
+        {
+          "root": 3,
+          "one_first": "263137/273612",
+          "shared_first": "269503909/247892472",
+          "shared_second": "147717551347/112295289816"
+        }
+      ]
+    },
+    {
+      "name": "lollipop",
+      "vertices": 5,
+      "edges": 5,
+      "support_classes_enumerated": 3125,
+      "aggregated_admissible_records": 446,
+      "counts": {
+        "positive_mixtures": 3,
+        "complete_component_switching_equalities": 465,
+        "deterministic_hit_set_triples": 480,
+        "two_visit_sandwiches_including_diagonal": 75,
+        "second_mass_chain_lower_bounds": 1,
+        "same_root_uniform_first_second_budgets": 5,
+        "inherited_DE_fixed_root_moment_calibrations": 15
+      },
+      "same_source_root_moments": [
+        {
+          "root": 0,
+          "one_first": "100922/153069",
+          "shared_first": "15469000/16990659",
+          "shared_second": "8852593616/7810039587"
+        },
+        {
+          "root": 1,
+          "one_first": "139906/177891",
+          "shared_first": "25444924/22947939",
+          "shared_second": "15258804128/10548402627"
+        },
+        {
+          "root": 2,
+          "one_first": "227398/268905",
+          "shared_first": "4096588/4033575",
+          "shared_second": "30120138656/24103299675"
+        },
+        {
+          "root": 3,
+          "one_first": "465998/533673",
+          "shared_first": "235325836/206531451",
+          "shared_second": "140300879792/94935623643"
+        },
+        {
+          "root": 4,
+          "one_first": "1833966/1901641",
+          "shared_first": "2776958796/2622362939",
+          "shared_second": "4499347768848/3616238492881"
+        }
+      ]
+    },
+    {
+      "name": "disconnected_with_zero_root",
+      "vertices": 4,
+      "edges": 2,
+      "support_classes_enumerated": 25,
+      "aggregated_admissible_records": 25,
+      "counts": {
+        "positive_mixtures": 2,
+        "complete_component_switching_equalities": 90,
+        "deterministic_hit_set_triples": 96,
+        "two_visit_sandwiches_including_diagonal": 24,
+        "zero_visit_roots": 2,
+        "second_mass_chain_lower_bounds": 1,
+        "same_root_uniform_first_second_budgets": 3,
+        "inherited_DE_fixed_root_moment_calibrations": 9,
+        "zero_response_mixtures": 1
+      },
+      "same_source_root_moments": [
+        {
+          "root": 0,
+          "one_first": "9/10",
+          "shared_first": "21/20",
+          "shared_second": "6/5"
+        },
+        {
+          "root": 1,
+          "one_first": "24/25",
+          "shared_first": "126/125",
+          "shared_second": "132/125"
+        },
+        {
+          "root": 2,
+          "one_first": "24/25",
+          "shared_first": "126/125",
+          "shared_second": "132/125"
+        }
+      ]
+    }
+  ],
+  "connected_path_exact_cases": [
+    {
+      "N": 1,
+      "t": "1/3",
+      "chi_infinite_chain": "2",
+      "native_mass_moments": [
+        "1/2",
+        "1/4",
+        "1/8"
+      ],
+      "delta": "1",
+      "native_intersection": "1",
+      "N_delta": 1.0,
+      "N_native_intersection": 1.0,
+      "cp_mean_exactly_equals_original_delta": true,
+      "limit_N_delta": "11/4",
+      "limit_N_native_intersection": "5/2",
+      "limit_native_first_mass": "7/8"
+    },
+    {
+      "N": 2,
+      "t": "1/3",
+      "chi_infinite_chain": "2",
+      "native_mass_moments": [
+        "5/8",
+        "7/16",
+        "11/32"
+      ],
+      "delta": "3/4",
+      "native_intersection": "23/32",
+      "N_delta": 1.5,
+      "N_native_intersection": 1.4375,
+      "cp_mean_exactly_equals_original_delta": true,
+      "limit_N_delta": "11/4",
+      "limit_N_native_intersection": "5/2",
+      "limit_native_first_mass": "7/8"
+    },
+    {
+      "N": 4,
+      "t": "1/3",
+      "chi_infinite_chain": "2",
+      "native_mass_moments": [
+        "65/88",
+        "29/44",
+        "31/44"
+      ],
+      "delta": "507/968",
+      "native_intersection": "3775/7744",
+      "N_delta": 2.0950413223140494,
+      "N_native_intersection": 1.949896694214876,
+      "cp_mean_exactly_equals_original_delta": true,
+      "limit_N_delta": "11/4",
+      "limit_N_native_intersection": "5/2",
+      "limit_native_first_mass": "7/8"
+    },
+    {
+      "N": 8,
+      "t": "1/3",
+      "chi_infinite_chain": "2",
+      "native_mass_moments": [
+        "6425/7928",
+        "6599/7928",
+        "17095/15856"
+      ],
+      "delta": "4868907/15713296",
+      "native_intersection": "35735375/125706368",
+      "N_delta": 2.478872414800816,
+      "N_native_intersection": 2.274212552223289,
+      "cp_mean_exactly_equals_original_delta": true,
+      "limit_N_delta": "11/4",
+      "limit_N_native_intersection": "5/2",
+      "limit_native_first_mass": "7/8"
+    },
+    {
+      "N": 16,
+      "t": "1/3",
+      "chi_infinite_chain": "2",
+      "native_mass_moments": [
+        "46185545/54705208",
+        "50333281/54705208",
+        "141135061/109410416"
+      ],
+      "delta": "246305320880907/1496329891161632",
+      "native_intersection": "1798330434014575/11970639129293056",
+      "N_delta": 2.6337007349596693,
+      "N_native_intersection": 2.403655029063803,
+      "cp_mean_exactly_equals_original_delta": true,
+      "limit_N_delta": "11/4",
+      "limit_N_native_intersection": "5/2",
+      "limit_native_first_mass": "7/8"
+    },
+    {
+      "N": 64,
+      "t": "1/3",
+      "chi_infinite_chain": "2",
+      "native_mass_moments": [
+        0.8675889328063241,
+        0.9807312252964426,
+        1.4375
+      ],
+      "delta": 0.042564326891530876,
+      "native_intersection": 0.03872892874439532,
+      "N_delta": 2.724116921057976,
+      "N_native_intersection": 2.4786514396413004,
+      "cp_mean_exactly_equals_original_delta": true,
+      "limit_N_delta": "11/4",
+      "limit_N_native_intersection": "5/2",
+      "limit_native_first_mass": "7/8"
+    },
+    {
+      "N": 128,
+      "t": "1/3",
+      "chi_infinite_chain": "2",
+      "native_mass_moments": [
+        0.8713163064833006,
+        0.9904223968565815,
+        1.4610756385068762
+      ],
+      "delta": 0.021385203855164986,
+      "native_intersection": 0.019449515788498576,
+      "N_delta": 2.737306093461118,
+      "N_native_intersection": 2.4895380209278177,
+      "cp_mean_exactly_equals_original_delta": true,
+      "limit_N_delta": "11/4",
+      "limit_N_native_intersection": "5/2",
+      "limit_native_first_mass": "7/8"
+    },
+    {
+      "N": 1,
+      "t": "1/2",
+      "chi_infinite_chain": "3",
+      "native_mass_moments": [
+        "1/3",
+        "1/9",
+        "1/27"
+      ],
+      "delta": "1",
+      "native_intersection": "1",
+      "N_delta": 1.0,
+      "N_native_intersection": 1.0,
+      "cp_mean_exactly_equals_original_delta": true,
+      "limit_N_delta": "13/3",
+      "limit_N_native_intersection": "11/3",
+      "limit_native_first_mass": "7/9"
+    },
+    {
+      "N": 2,
+      "t": "1/2",
+      "chi_infinite_chain": "3",
+      "native_mass_moments": [
+        "4/9",
+        "2/9",
+        "10/81"
+      ],
+      "delta": "5/6",
+      "native_intersection": "7/9",
+      "N_delta": 1.6666666666666667,
+      "N_native_intersection": 1.5555555555555556,
+      "cp_mean_exactly_equals_original_delta": true,
+      "limit_N_delta": "13/3",
+      "limit_N_native_intersection": "11/3",
+      "limit_native_first_mass": "7/9"
+    },
+    {
+      "N": 4,
+      "t": "1/2",
+      "chi_infinite_chain": "3",
+      "native_mass_moments": [
+        "56/99",
+        "116/297",
+        "284/891"
+      ],
+      "delta": "481/726",
+      "native_intersection": "641/1089",
+      "N_delta": 2.650137741046832,
+      "N_native_intersection": 2.3544536271809,
+      "cp_mean_exactly_equals_original_delta": true,
+      "limit_N_delta": "13/3",
+      "limit_N_native_intersection": "11/3",
+      "limit_native_first_mass": "7/9"
+    },
+    {
+      "N": 8,
+      "t": "1/2",
+      "chi_infinite_chain": "3",
+      "native_mass_moments": [
+        "2572/3843",
+        "36/61",
+        "3268/4941"
+      ],
+      "delta": "487937/1093974",
+      "native_intersection": "631297/1640961",
+      "N_delta": 3.568179865335008,
+      "N_native_intersection": 3.077694107294445,
+      "cp_mean_exactly_equals_original_delta": true,
+      "limit_N_delta": "13/3",
+      "limit_N_native_intersection": "11/3",
+      "limit_native_first_mass": "7/9"
+    },
+    {
+      "N": 16,
+      "t": "1/2",
+      "chi_infinite_chain": "3",
+      "native_mass_moments": [
+        "1572884/2162691",
+        "4718996/6488073",
+        "18882620/19464219"
+      ],
+      "delta": "87334453249/346461656406",
+      "native_intersection": "111673212929/519692484609",
+      "N_delta": 4.033206059450683,
+      "N_native_intersection": 3.4381320873021854,
+      "cp_mean_exactly_equals_original_delta": true,
+      "limit_N_delta": "13/3",
+      "limit_N_native_intersection": "11/3",
+      "limit_native_first_mass": "7/9"
+    },
+    {
+      "N": 64,
+      "t": "1/2",
+      "chi_infinite_chain": "3",
+      "native_mass_moments": [
+        0.7659574468085106,
+        0.8226950354609929,
+        1.2009456264775413
+      ],
+      "delta": 0.06677229515617927,
+      "native_intersection": 0.05658669081032141,
+      "N_delta": 4.2734268899954735,
+      "N_native_intersection": 3.62154821186057,
+      "cp_mean_exactly_equals_original_delta": true,
+      "limit_N_delta": "13/3",
+      "limit_N_native_intersection": "11/3",
+      "limit_native_first_mass": "7/9"
+    },
+    {
+      "N": 128,
+      "t": "1/2",
+      "chi_infinite_chain": "3",
+      "native_mass_moments": [
+        0.7719298245614035,
+        0.8374269005847953,
+        1.2366471734892788
+      ],
+      "delta": 0.033628808864265926,
+      "native_intersection": 0.02847645429362881,
+      "N_delta": 4.3044875346260385,
+      "N_native_intersection": 3.6449861495844877,
+      "cp_mean_exactly_equals_original_delta": true,
+      "limit_N_delta": "13/3",
+      "limit_N_native_intersection": "11/3",
+      "limit_native_first_mass": "7/9"
+    },
+    {
+      "N": 1,
+      "t": "2/3",
+      "chi_infinite_chain": "5",
+      "native_mass_moments": [
+        "1/5",
+        "1/25",
+        "1/125"
+      ],
+      "delta": "1",
+      "native_intersection": "1",
+      "N_delta": 1.0,
+      "N_native_intersection": 1.0,
+      "cp_mean_exactly_equals_original_delta": true,
+      "limit_N_delta": "37/5",
+      "limit_N_native_intersection": "29/5",
+      "limit_native_first_mass": "17/25"
+    },
+    {
+      "N": 2,
+      "t": "2/3",
+      "chi_infinite_chain": "5",
+      "native_mass_moments": [
+        "7/25",
+        "11/125",
+        "19/625"
+      ],
+      "delta": "9/10",
+      "native_intersection": "41/50",
+      "N_delta": 1.8,
+      "N_native_intersection": 1.64,
+      "cp_mean_exactly_equals_original_delta": true,
+      "limit_N_delta": "37/5",
+      "limit_N_native_intersection": "29/5",
+      "limit_native_first_mass": "17/25"
+    },
+    {
+      "N": 4,
+      "t": "2/3",
+      "chi_infinite_chain": "5",
+      "native_mass_moments": [
+        "19/50",
+        "307/1750",
+        "823/8750"
+      ],
+      "delta": "3099/3920",
+      "native_intersection": "13201/19600",
+      "N_delta": 3.1622448979591837,
+      "N_native_intersection": 2.694081632653061,
+      "cp_mean_exactly_equals_original_delta": true,
+      "limit_N_delta": "37/5",
+      "limit_N_native_intersection": "29/5",
+      "limit_native_first_mass": "17/25"
+    },
+    {
+      "N": 8,
+      "t": "2/3",
+      "chi_infinite_chain": "5",
+      "native_mass_moments": [
+        "38576/77825",
+        "127606/389125",
+        "527546/1945625"
+      ],
+      "delta": "29910702/48453845",
+      "native_intersection": "243165821/484538450",
+      "N_delta": 4.938423689595738,
+      "N_native_intersection": 4.014803299923876,
+      "cp_mean_exactly_equals_original_delta": true,
+      "limit_N_delta": "37/5",
+      "limit_N_native_intersection": "29/5",
+      "limit_native_first_mass": "17/25"
+    },
+    {
+      "N": 16,
+      "t": "2/3",
+      "chi_infinite_chain": "5",
+      "native_mass_moments": [
+        "718887142/1219984775",
+        "614894828/1219984775",
+        "17742769888/30499619375"
+      ],
+      "delta": "9482100997200153/23813805619708810",
+      "native_intersection": "18832955422403011/59534514049272025",
+      "N_delta": 6.370826166047188,
+      "N_native_intersection": 5.061388197593472,
+      "cp_mean_exactly_equals_original_delta": true,
+      "limit_N_delta": "37/5",
+      "limit_N_native_intersection": "29/5",
+      "limit_native_first_mass": "17/25"
+    },
+    {
+      "N": 64,
+      "t": "2/3",
+      "chi_infinite_chain": "5",
+      "native_mass_moments": [
+        0.659740259743052,
+        0.664935064976051,
+        0.9521038966823636
+      ],
+      "delta": 0.11291954798579222,
+      "native_intersection": 0.08871647832782842,
+      "N_delta": 7.226851071090702,
+      "N_native_intersection": 5.677854612981019,
+      "cp_mean_exactly_equals_original_delta": true,
+      "limit_N_delta": "37/5",
+      "limit_N_native_intersection": "29/5",
+      "limit_native_first_mass": "17/25"
+    },
+    {
+      "N": 128,
+      "t": "2/3",
+      "chi_infinite_chain": "5",
+      "native_mass_moments": [
+        0.6700636942675159,
+        0.6889171974522293,
+        1.0091210191082802
+      ],
+      "delta": 0.05718284717432756,
+      "native_intersection": 0.0448699744411538,
+      "N_delta": 7.319404438313928,
+      "N_native_intersection": 5.7433567284676865,
+      "cp_mean_exactly_equals_original_delta": true,
+      "limit_N_delta": "37/5",
+      "limit_N_native_intersection": "29/5",
+      "limit_native_first_mass": "17/25"
+    }
+  ],
+  "execution_scope": "One author execution; asymptotic formulas proved analytically, finite rational cases calibrated here. Floating renderings of large fractions are presentation only; all assertions exact."
+}

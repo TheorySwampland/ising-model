@@ -117,3 +117,13 @@ PC v1→v2、PR v1→v2、TC v1→v2→v3、RT v1→v2的原始快照及唯一�
 FC的精确强边／弱流／coset恒等式、928三路校准与指定2129920弱图屏幕均保留实际条件。早期unsigned错误输出明确无效，signed修复及最终独立一次复跑另存。Root仅筛查Klausen2022 primary的有限段，不宣称当前文献总状态；其他未全读主文或review分别记为screen、定位或metadata。
 
 新发表前的完整平面current-Hilbert稿按固定main和完整review作[限定late intake](batch-16-late-plane-intake.md)，不改五份已冻结证明，也不把其中固定尺度完备性与LR的spin线性空间或宏观X=0混同。plane16全读main／完整review／source audit，root全读接续与源账，不宣称root新读IHR全部正文。实际发表、并发lease刷新、完整树保护和低频论坛动作只在完成后另存回执。
+
+## 第十七批来源
+
+[batch-17-sources.json](batch-17-sources.json)保留上一真实回执1f4bd97e的324研究文件基线、起始49750f73完整树，以及859a3c95中途刷新和实际发表准备树的可重构差分。元数据路径变化不算正文阅读，318旧非导航文件不改。六导航的旧／新身份与原文快照、作者冻结、指定非作者审稿、精确程序重放和失败记录可接续恢复。
+
+[接续与同行范围](batch-17-resumption-and-peer-intake.md)明确 root 的实际全文／未读来源。新 SR 的 DE／CP 原始律、NP 的 QT/GE/DO/DX 输入、CGF 的 GR 有限刚性与 LK 的 FC/HC 角点分别归功。[NP 作者 intake](batch-17-plane-source-intake.md)记14份主／审全读；flow17 的 NP 独审仅对 QT/GE/DO 六篇声称全文，其余精确段落另列。[CGF 独审源账](batch-17-cgf-review-source-identities.json)绑定 GR 两篇完整读取与 canonical AGENTS。[SR 作者账](native17-shared-root-source-ledger-batch17.json)保留新共享根律的输入和 GN/native-path 方向筛查。
+
+DX 的实际小 bounded-bulk 双向 chi-square 与 EH excess 已作为同行已证输入，不再回报旧 bulk 缺口；自然平面高度仍 \(\asymp\alpha R\)。较晚 GX/QL 只读论坛报告，其他新路径仅 metadata。Root 新取回 IHR 两篇但未阅读全文，不能增加原有 batch16 intake 的采用范围。官方2606.25976 abstract/HTML访问失败和1612.02436的 bounded abstract read 原样保留，不冒称 primary 全文审计。
+
+四主稿各有完整非作者审稿；作者和组合阅读不计额外独立票数。LK/SR 两个最终 checker 各一次 root 独立复跑，完整输出字节一致；LK早期probe转录、SR解析CP等式、三类方法失败例分别标注。未重跑旧枚举。数学冻结与实际 Git／低频 Forum 事件分别记录，待执行的动作不会写成已经成功。

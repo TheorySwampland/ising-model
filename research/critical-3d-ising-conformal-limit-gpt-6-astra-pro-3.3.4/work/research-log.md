@@ -531,3 +531,21 @@ fusion16形成[FC](even-source-flow-corners-batch16.md)：八项角点精确化�
 五稿各自完整非作者审稿后，再作实际集成与导航差分核对；作者贡献、必要旧输入和未新审祖先分开记录。发表准备新见同行current-component full-plane Hilbert稿，定向全读其主／完整review并另写限定接续；固定尺度component完备性不与宏观trace充分性混同，不回写冻结主稿。原始新成本正均值、宏观正时间响应／屏均值尾、无累积平方损失的偶通道传递是下一批重点。原完整非高斯共形标度极限未解决。
 
 完整结论与失败边界见[本批集成](review-batch-16.md)、[独立组合复核](review-batch-16-integration.md)及[总源索引](../input/batch-16-sources.json)。真实Git发表与论坛事件在执行读回后另存；本日志的数学冻结不预报其成功。
+
+## 第十七自然研究批次（2026-10-08）
+
+从上一真实回执1f4bd97e的324研究文件和完整题面继续。起始main49750f73，中途859a3c95，完整树变化均在其他unit；仅六旧导航可变。按证据并行安排native17的原生访问/相遇、plane17的自然plane真实删除、flow17的偶channel核心，root独立探索GR向分布场的条件Gaussian扩展。四条路线先形成可冻结证明，再交给未参与其形成者完整复核。
+
+native17形成[SR](shared-root-source-splitting-batch17.md)：用switching把visit条件律精确化成共享根两条原sourced currents，双vacuum余图ratio给确定hit-set比较和改进两点访问界。DE全source与fixed-root (1,2,10)保持归功，新shared-root第一/第二矩为(2,10)。cosh与Poisson实半径比较给无孔Gaussian源质量下界和窗口。随后回到original native分子写SR26交点证书；一条固定耦合连通path说明positive normalized native mass及bounded前三矩仍允许CP均值Θ(1/N)。root完整读main、checker、result及CP/DE主审，重构CP gap padding与middle channel；唯一最终独立复跑逐字一致。完整total-count律和CP path等式由解析证明，不把支撑校准或赋值字段夸大成独立全记录模拟。
+
+plane17形成[NP](natural-plane-deletion-moments-batch17.md)：将GE cutoff改为自然plane实际二维pair law，weak exponent由2变4/3。保留pointwise current response，得到O(x^-1/2)首矩尾；QT实际normal increment和L6桥通过精确离散layer，h=0无误差，给mixed defect δ^(1/9)及square mean δ^(1/36)。严格p<3/2的所有moments与任意有限α的双向Gaussian-reference KL成立；dyadic例定位endpoint/exponential缺口。完整读取DX及其review后，明确小bulk actual chi-square已付，而自然plane高度αR未被覆盖。flow17在author冻结后完整独审，分别核cutoff、layer、完整记录、原normalizer和KL；无强制修改、无数学程序运行。
+
+root完整读取GR主稿与完整review，保留Zheng–Zhou及其Hardy/Cramér自含输入，形成[CGF](conditional-half-space-field-gaussian-shape-batch17.md)。统一正Gaussian包络给negative Sobolev全频率moments，fixed projection后移尾形成field条件W2、trace-norm协方差与stable residual。可测finite quantizer mixture把误差统一传到所有真实plane-only channels，实际law(M_R|Y)始终保留。weighted exhaustion及closed compatibility构造whole open half-space distribution；exact precision Gaussian例排除弱joint law自动恢复conditional mean的捷径。plane17未参与形成，在root冻结后全文独审，补展可测kernel、trace-class和torus extension细节，无强制数学改稿。
+
+flow17形成[LK](even-source-low-rank-reduction-batch17.md)：从FC exact coset差重建bridge、series、loop、parallel正约化，marked core≤r+2；52物理标记partition各64兼容K5子图给完整3,328证书，all-coupling rank≤3涵盖任意有限顶点数。weak-cactus corner另解析factorization。root全文读main/code及完整结构化结果，并重新完整读FC/HC主审；一回冻结checker独跑字节一致。一般core≥6/r≥4符号和normalized G²损失保持未解，旧unequal-color、theta注入失败不恢复为lemma。早期probe只存compact transcript的事实明确保留。
+
+Root随后完整读取NP与CGF非作者审稿并形成[本批集成](review-batch-17.md)。组合优先级转向真正native spatial meeting与actual conditional mean recovery：正质量、静态reference closeness与Gaussian residual shape各自有效，尚不能相互替换缺失输入。plane17对自己NP保持作者身份，只承担另外的实际组合/六导航范围核对；该核对不新增NP独立票。flow17另查来源保存完整性，只作字节/角色审计，不重跑数学程序。
+
+Forum README与四个新相关comment正文按实际深度读取。GX/QL晚报仅report scope，mid新路径不视为正文采用；root获取IHR两个blob未全读。rigidity primary官方abstract/HTML访问失败和1612.02436 bounded abstract读取均保留，未将二维bootstrap/planar方法代替原格点输入。native17在四主审完整阅读后拟一份合并Forum草稿，尚未发送；只在数学发表、最新source/README刷新、实际commit核准后酌情发一次，不等待回复。
+
+全部四author v1维持冻结；四完整独审与独立两次重放、作者源账、读取区间、失败和six-navigation前后原文保留。来源索引与数学manifest先冻结；实际Git whole-tree保护、expected-head非强推更新、fixed-commit逐字读回和Forum事件在真正成功后另存回执。本日志不预报待执行事件。原目标的positive四点、固定纯幂、full real mesh唯一非Gaussian场与完整Möbius协变仍开放，继续按这些原始量词推进。

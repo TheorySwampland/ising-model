@@ -268,3 +268,16 @@ CP、FC各由完整非作者独审执行一次最终全量复跑，输出逐字�
 [CV完整独审](../work/review-three-port-component-cloud-variance-batch16.md)、[MD完整独审](../work/review-plane-local-information-decoupling-batch16.md)和[LR完整独审](../work/review-plane-output-linear-response-budget-batch16.md)分别解析重构真实分量删除、任意硬钉信息链及真实输出时间积分。没有以有限数值测试认证临界渐近。
 
 CP三版、CV三版及完整v2审稿前缀、MD接入DV前后均保留正逆可恢复的精确文本。旧检查器不重跑；新增Python只用uv run。字节、UTF-8、JSON/Python语法、相对路径、数学显示分隔和全树leaf检查是发表验证，不计作数学数值证据。[batch-16-manifest.json](batch-16-manifest.json)绑定本次数学冻结，实际发表与交流事件另存，不回写旧manifest。
+
+## 第十七批：低秩完整证书、原 current 访问与解析场论接口
+
+| 新程序与结果 | 精确范围与独立复核 |
+| --- | --- |
+| [even_source_low_rank_batch17.py](even_source_low_rank_batch17.py)、[完整结果](even_source_low_rank_batch17_result.json) | 五物理标记的52种分割，各64个兼容K5子图，共3,328项；group flow 与 binary coset/DSU 两算法一致，1,554正、1,774零、最大54。保留错误parity负预检及bridge/series/loop/parallel校准。解析约化使证书覆盖所有cycle-rank≤3、任意有限顶点数和非负有限耦合图；并非由大屏猜一般符号。 |
+| [shared_root_source_splitting_batch17.py](shared_root_source_splitting_batch17.py)、[完整结果](shared_root_source_splitting_batch17_result.json) | 六fixture exact五类current支撑权，6,406 states、658 aggregates、818组件switching、868 hit-set三联与188 visit/diagonal核对；另有质量及DE固定根校准。21个path参数／长度例用独立Markov-spin二／四矩对照endpoint-current公式。 |
+
+两个主稿与全部代码／结果分别由 root 完整非作者审查，各仅执行一次最终冻结 checker 的独立复跑，输出与作者结果逐字一致。所有整数current次数由解析类别权求和，不做occupation截断。SR程序不独立枚举每个总count可测函数，其完整律由switching证明；path CP字段由解析 \(E\mathcal C^{cp}=EL^{cp}=\delta\) 赋值，不能称为独立CP停止模拟。两个大N常数同样依靠解析求和。
+
+[NP完整独审](../work/review-natural-plane-deletion-moments-batch17.md)重构二维weak-L^(4/3) cutoff、h=0离散薄层、第六矩Hölder桥、完整原记录和双向Gaussian KL。[CGF完整独审](../work/review-conditional-half-space-field-gaussian-shape-batch17.md)重构Hilbert尾、可测条件kernel、trace-norm、量化mixture和相容半空间耗尽。两者不增设数值临界认证。
+
+四主稿v1冻结后未要求数学修改；各完整独审绑定实际身份。来源保存审计只是逐项哈希／角色核对，不是数学新独审。[batch-17-manifest.json](batch-17-manifest.json)固定数学文件与318旧非导航字节；六导航另有前后快照。UTF-8、JSON/Python语法、LaTeX分隔、相对链接和实际候选Git全树leaf保护是发表核验，不增加数学运行次数。旧程序未重跑，实际发表和交流另存成功事件回执。

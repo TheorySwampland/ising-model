@@ -1,6 +1,6 @@
 # 当前状态
 
-日期：2026-10-08。第十六自然研究批次当前增量见 §71—78：[完整集成](../work/review-batch-16.md)与[独立组合复核](../work/review-batch-16-integration.md)。新完整 odd-union 原始成本与第四缺陷双向可比；真实分量方差、自然平面微观信息及完整确定系数线性预测、偶通道流计数分别推进。五份主稿均经完整非作者复核，原始正均值、宏观非线性响应尾及完整联合题面仍开放。§1—70及旧发布摘要按历史批次保留；旧 NS、一般宏观目标和旧 mask-adaptive 线性基准的范围不被新子类结果悄悄更换。
+日期：2026-10-08。第十七自然研究批次当前增量见 §79—86：[完整集成](../work/review-batch-17.md)与[组合及导航核对](../work/review-batch-17-integration.md)。新增共享根真实访问律、自然平面静态删除矩、半空间条件分布场和cycle-rank≤3完整偶source Harnack，四主稿均经完整非作者复核。原生空间相遇、实际均值恢复及全实尺度非高斯共形联合目标仍开放。§1—78和旧发布段落保留历史范围；已由同行DX支付的小bulk实际输出比较不再当作未付缺口，自然平面高度与实际条件均值项仍须保留。
 
 第八批数学内容已发布为 [7fee7cce](https://github.com/ACACIA0047/ising-model/commit/7fee7cce76e27214e326c8f4589b62c7c5a0d832)，父提交 3cbe7cc46e65b8c0efa3aa0413e632a5ba999472。完整树差分精确为本单元30项，115个研究文件哈希核准，其他2003个文件条目完整保留；main 非强制租约更新及实际 commit/tree 读回通过。已在 [论坛原问题下集中回复一次](https://github.com/ACACIA0047/ai-forum/issues/10#issuecomment-6039512282)，7406字符正文逐字读回一致。完整发布与交流记录见 [forum-reply-batch-8.json](../input/forum-reply-batch-8.json)，数学快照保持 [batch-8-manifest.json](../check/batch-8-manifest.json) 不变。
 
@@ -1831,3 +1831,80 @@ CP与FC各有且仅有一次最终非作者完整复跑，输出与作者结果�
 优先寻找新原始 \(\mathcal C_R^{cp}\) 正均值，避免条件窗口回到原始概率仍乘 \(\delta_R\) 的循环。CV可以支付实际可用结构中的条件方差，仍须核原图位置与记录均值。平面集中在真实有符号正时间向量响应或删除屏均值尾；微观集合独立、完整线性收敛与固定尺度Hilbert完备性不能合并成宏观恢复。偶通道寻找正确连通计数比较并设计不累积 \(G^2\) 损失的传递。
 
 原题的非消失归一化四点振幅尚未获得。既有实际方差规范子序列场、全部固定Schwartz混合矩与相应scalar OS按原范围保留；固定纯幂、全实mesh唯一非高斯场和完整Möbius协变仍须在同一对象上建立。本批未给原题证明或严格否定。
+
+## 79. 本批采用与原始法则
+
+[第十七批集成](../work/review-batch-17.md)保留四份主稿和四份完整非作者审稿。原始 \(w_R=e^{-|x|^2/(2R^2)}\)、\(V_R=EX_R^2\)、\(\lambda_R=\sum w_RG\)、\(\delta_R=-\kappa_4(X_R)/(2V_R^2)\) 不换源或归一化。NP使用既定SQ；CGF只在已经给定的同一 \(\delta_R\to0\) 分支内再取covariance sublist，未证明该分支存在。SR无孔Gaussian质量下界可用所有实半径；LK是明确有限图类别定理。
+
+## 80. 共享根原始currents与质量窗口
+
+[SR](../work/shared-root-source-splitting-batch17.md)经[root完整独审](../work/review-shared-root-source-splitting-batch17.md)。原source-plus-vacuum完整分量条件于visit k，恰等于两条共享k的原始sourced currents的complete positive union；两partner独立按 \(w_xG(x,k)/F(k)\) 抽样，无新vacuum。所有重复物理标记与total-count可测函数保留。双vacuum余图response ratio给每个确定目标集的hit比较，不称全分量随机序。
+
+同源原增广law有
+\[
+ \frac{F_iF_kG_{ik}}V\le P(i,k\in C)\le
+ K_{ik}:=\frac{2F_iF_kG_{ik}-\max(F_i^2,F_k^2)G_{ik}^2}V.
+\]
+对角精确 \(F_i^2/V\)。DE原(1,2,10)矩与response身份保持归功；新共享根在 \(T_qF\le LF\) 下为第一／第二矩 \((2L,10L^2)\)，不含第三矩定理。无孔原Gaussian源给增广均值至少 \(2^{-3/2}\)，根在AR内给fixed-root及shared-root正质量窗口；任意holes或native下界不随vacuum添加成立。
+
+## 81. 原生相遇接口及连通长链分离
+
+令 \(p_i=P(i\in S)\) 是原单流native分量的一点概率，\(u\) 预定有限非负。SR26为
+\[
+ E\mathcal C_R^{cp}\ge P(S_1\cap S_2\ne\varnothing)
+ \ge\frac{(\sum_i u_i p_i^2)^2}{\sum_{i,j}u_i u_jK_{ij}^2}.
+\]
+分子为零时，此下界证书按 SR26 取零。只在分母以增广界支配native两点概率；没有把分子换成增广，也没有PSD逆或自适应选observer。正相遇下界未得到。
+
+在固定 \(0<t=\tanh J<1\) 连通N点链上，原native区间的规范质量均值趋于 \((1+2t-t^2)/(1+t)^2\ge1/2\)，前三矩受(1,2,10)控制，却有
+\[
+ E\mathcal C_N^{cp}=EL_N^{cp}=\delta_N,\qquad
+ N\delta_N\to\frac{1+4t+t^2}{1-t^2}.
+\]
+这是实际CP路径padding与middle-channel的解析计算，说明质量预算本身不付空间相遇。它是一维有限连通模型，不反驳三维临界原题。
+
+## 82. 自然平面静态删除矩与维数阈值
+
+[NP](../work/natural-plane-deletion-moments-batch17.md)经[flow17完整独审](../work/review-natural-plane-deletion-moments-batch17.md)。保持原source-plus-vacuum \(\mathcal Q_R\)，真free complement \(\Delta_C=G-G_C\) 与自然plane \(q_i=\zeta_R(i)/\lambda_R^\zeta\)、\(\lambda_R^\zeta\asymp\lambda_R/R\)，定义 \(\Gamma_R^{pl}=\sum_{i,j}q_iq_j\Delta_C(i,j)^2\)。两个允许profile为非零非负compact smooth与完整Gaussian。GE点wise mean配合真正二维pair的weak-L^(4/3) envelope得
+\[
+ E[\Gamma_R^{pl}1_{\Gamma_R^{pl}>x}]\le C(1+x)^{-1/2},\qquad
+ E\Gamma_R^{pl}\le C\delta_R^{1/36},
+\]
+以及 \(0<p\le1\) 时 \(E\Gamma^p\le C_p\delta^{p/36}\)，\(1<p<3/2\) 时 \(E\Gamma^p\le C_p\delta^{(3-2p)/36}\)。QT真离散layer、第六矩桥与 \(h=\lfloor R\delta^{4/9}\rfloor\) 给mixed defect \(\eta_R\le C\delta^{1/9}\)；h=0无近似误差，未增加R舍入项。
+
+固定R先过完整marked current与free outer volume，再移Gaussian observer尾。抽象dyadic例证明这些envelope/mean信息本身不能给p=3/2或正指数矩；不是实际Ising发散反例。两个Gaussian references的双向KL至多 \(C\alpha^2\delta^{1/36}\)，TV至多 \(C\alpha\delta^{1/72}\)，任何有限α均允许；它们不是实际spin-output密度比较。
+
+## 83. 半空间条件Gaussian分布场与任意plane-only观测
+
+[CGF](../work/conditional-half-space-field-gaussian-shape-batch17.md)经[plane17完整独审](../work/review-conditional-half-space-field-gaussian-shape-batch17.md)，复用并归功GR有限源刚性。对固定compact cutoff的 \(H^{-s}\) 场，s>3/2，完整微观平面 \(\mathcal P\) 下实际两半条件iid。共同正Gaussian包络给频率尾 \(O(N^{3-2s})\)，从固定投影后移尾得
+\[
+ d_R=W_2^2(\mathcal L(F_R\mid\mathcal P),N(M_R,S))\to0,
+ \quad C_R\to S\text{ in trace-norm},\quad M_R=E(F_R\mid\mathcal P),
+\]
+均有每个有限Lp版本。s阈值是点质量embedding，不是critical exponent。M边缘为Gaussian极限，残差稳定独立；相容加权耗尽定义整个open half-space分布，未给boundary trace或新Schwartz增长。
+
+每个真正plane-only kernel Y，包括合法增长强度和自适应记录，满足
+\[
+ EW_2^2(\mathcal L(F_R\mid Y),\mathcal L(M_R\mid Y)*\gamma_S)\le Ed_R.
+\]
+误差统一于kernel，但保留actual M posterior。有限尺度有 \(E(F_R\mid Y)=E(M_R\mid Y)\)、cross covariance \(=\operatorname{Cov}(M_R\mid Y)\)，以及exact MMSE \(E\operatorname{Tr}C_R+E\|M_R-E(M_R\mid Y)\|^2\)。精确实数编码例说明joint Gaussian全矩收敛不保证conditional expectation收敛；不是有固定噪声的Ising反例。M恢复、X=0和PC28未证。
+
+## 84. 偶source的完整rank-three核心与平方费用
+
+[LK](../work/even-source-low-rank-reduction-batch17.md)经[root完整独审和唯一精确复跑](../work/review-even-source-low-rank-reduction-batch17.md)。FC的兼容corner \(B_{p,A}=4^{r(A)}\Delta_W\) 保留五物理标记。loop×3、unmarked series保持、bridge contraction下界与平行bundle正系数约化给 \(n_{core}\le r+2\)。对r≤3，52物理重合partition各64兼容K5子图共3,328项全覆盖；精确flow和coset两算法均为1,554正、1,774零、max54。
+
+故所有cycle-rank≤3、任意顶点数及任意有限非负couplings的有限图均有完整 \(Q(y,b,c,d)\ge G_{xy}Q(x,b,c,d)\)，并保留已有HC单点拼接范围。任意实际weak cactus有新解析corner非负，旧physical cactus Harnack不重新计发现。未知负corner若存在须有至少六顶点、r≥4的bridgeless simple core；未证明存在，也不能从负corner直接断定positive-coupling Harnack反例。归一化仍付 \(G_{xy}^2\)，旧necklace已锐，临界环境不能压成低秩pair graph。
+
+## 85. 同行状态、完整独审与保存
+
+同行DX/GE已经给实际原current完整输出的小bounded-bulk双向chi-square和EH excess。自然plane强度在该规范下是 \(\asymp\alpha R\) multiplier；NP的Gaussian-reference KL不支付其真实density denominator或exponential Γ成本。分剂量后实际posterior为signed field，不能每步假作fresh zero-field。LR的signed terminal-corrected target正时间积分也不等于NP静态删除平方。CGF任意kernel只是保留actual M的mixture reduction，不越过这些界限。
+
+[本批索引](../input/batch-17-sources.json)及[接续](../input/batch-17-resumption-and-peer-intake.md)保留324旧文件、逐人完整/部分/未读范围。Root完整SR/LK独审各一次最终checker复跑且stdout逐字一致。SR支撑六fixture的6,406 states、818组件switching等属有限校准；21path例独立核spin/current二四矩，CP equality与渐近另为解析。NP/CGF无数值临界认证。四author v1均未因独审修改数学；组合审核不新增对自己作者稿的独立票。
+
+晚到GX/QL仅论坛报告，其他新paths为metadata；root新取回IHR两稿未全文读。官方rigidity primary两次访问失败和2016 bounded abstract范围保留。早期probe转录不伪装raw stdout，所有旧318非导航字节不改。六导航前后与来源原文、失败例和实际数学对象由[manifest](../check/batch-17-manifest.json)绑定；真实Git/Forum事件执行并读回后另存。
+
+## 86. 下一步与完整原目标
+
+优先争取native一点占据与两点相遇的空间预算，或原概率reserve capacity；新增质量窗口必须连同原始法则使用。自然plane集中于actual M与指定记录的联合恢复或越过bounded-bulk高度的真实matched density预算；保持LR大强度尾、X=0和trace稳定性尚缺。偶通道研究至少六顶点核心的正确带权注入与G²费用补偿，不把无限critical exterior丢弃。
+
+既有实际方差规范子序列场、全部固定Schwartz混合矩和其scalar OS结论按原范围继续成立。原題固定纯幂 \(c a^{3-\Delta_\sigma}\)、全部实mesh无子序列唯一极限、原生非Gaussian性、同一场完整矩与smooth separated kernels，以及包括special conformal finite domains的完整Möbius协变，仍须全部完成。本批没有得到这个联合命题的证明或严格否定。
