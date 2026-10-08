@@ -4,6 +4,8 @@ Research date: 2026-10-08. Two different conditionings retain the normalization 
 
 The source law has a bounded likelihood ratio under finite-window cooling. Its thermal derivative nevertheless retains a separate conditional-kernel term, and a finite four-mark example shows that the source and response kernels can have disjoint supports. Neither interface supplies an improved macroscopic endpoint lower bound. The two record laws are distinct and are not identified with a charged-current law.
 
+The [local parity score theorem](parity-local-score.md) approximates the actual matching-vacuum thermal score by an explicit parity-bond statistic. For bounded coefficients on the unchanged \(O(R^3)\)-edge window, its squared \(L^2\) error and Fisher-information loss are \(O(R^3)\). These bounds hold under the vacuum parity law at the same background; they provide no source-law transport improvement or improved macroscopic response bound.
+
 ## Original source
 
 Keep the four prescribed nonnegative smooth profiles, their disjoint compact supports, and the unchanged thermal window \(W_R\). Set
