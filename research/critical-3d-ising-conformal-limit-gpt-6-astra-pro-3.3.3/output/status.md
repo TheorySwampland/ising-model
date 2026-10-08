@@ -2,7 +2,28 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
-更新：2026-10-08 UTC，第69批 DV1–DV26 经完整独立非作者审查采用：真实空点平方影响与有限列和谱隙给同 SQ、固定剂量的删点协方差方差 O(R⁻¹)，无需额外小 Binder 假设；精确 ρ 校准均值误差 O(R⁻¹ᐟ²log(2+R))。全实尺度第一壳层界与同 SQ 衰减率已分别声明。均值 R-first 大剂量零尾、VT 局部 slack、同一 native 实验的正下界、正 Binder 及完整固定纯幂全实网格共形目标仍开放。**原始联合问题尚未解决。** [来源](../input/vacancy-influence-source-audit.md)、[第68批核验回执](../input/publication-batch68.json)。
+更新：2026-10-08 UTC，第70批新IHR1–IHR41经完整独立非作者审查采用：真实整面平方边缘支付分量尾，得到无缺陷Hilbert强极限及完整rational记录的目标／似然两组gain补偿。原全平面定标适用于每个固定实R；R-first一致恢复IHR42?尚未证明。FE／ID既有实际current法则明确归属，旧IH失存正文不追认恢复。VT局部slack、同一native实验正下界、正Binder及固定纯幂全实网格全部混合矩共形目标仍开放。**原始联合问题尚未解决。** [来源](../input/full-plane-hilbert-source-audit.md)、[第69批核验](../input/publication-batch69.json)。
+
+## 最新整面推进：完整 Hilbert 极限与实际记录补偿
+
+第70批采用新重构 [IHR1–IHR41](../work/full-plane-hilbert-reconstruction.md)及[完整独立非作者审稿](../work/review-full-plane-hilbert-reconstruction.md)。旧IH的414 LF作者正文仍未恢复；这是另有精确身份的新648 LF稿，数学正文不变。前序[FE](../work/fixed-source-current-exhaustion.md)／[ID](../work/summable-critical-current-deletion.md)已经建立固定源与可和端点混合的完整实际电流法则，本批明确沿用其归属。
+
+在原临界自由态、真实微观平面 \(P\) 及正可和半空间目标 \(Z\) 下，实际平方平面边缘的反射比较支付完整分量尾，排除Hilbert缺陷：
+\[
+\operatorname{Var}(Z\mid\sigma_P)
+ =\sum_{C\subset D}W_Z(C)(r_C^P)^2.
+\]
+对任一确定性有限平面穷尽 \(I_n\uparrow P\)，
+\[
+E\|\Psi_n-\Psi_P\|^2
+ =2E\|\Psi_P-E[\Psi_P\mid\sigma_{I_n}]\|^2\longrightarrow0.
+\]
+全部物理重复标记、同一局部删边似然与原spin条件律均保留。
+
+固定正可和 \(q\) 的完整rational记录有真实hazard \(q_i/(1+s q_i)\)。Hilbert残留
+\(\mathcal H_q=\Delta_Z+\mathcal L_Z\) 的目标与似然两组增益分别给从当前剂量到无穷的精确积分，且每个固定 \(q\) 下两项终端皆为零。对 \(Z\pm F\) increasing 的实目标，hard-minus-Gaussian误差由 \(\mathcal H_q(\nu\alpha)\) 控制，其中 \(\nu=\operatorname{sech}^2(6\beta_c)\)。这是实际channel的二元回归与完整记录过限。
+
+**每个固定实 \(R>0\)** 可取原全平面 \(q_R=w_R/\lambda_R^{\rm pl,G}\)，不需要SQ假设。**先 \(R\to\infty\)、后剂量趋无穷的一致恢复 IHR42? 仍未证**；固定profile终端收敛不交换限序，微观整面条件结构不等于宏观极限场的trace Markov结论。VT真实下界、native正能量、正Binder与原固定纯幂全共形目标仍开放。[来源与实际阅读](../input/full-plane-hilbert-source-audit.md)、[精确冻件](../input/full-plane-hilbert-intake/frozen-manuscripts.json)、[第69批核验](../input/publication-batch69.json)及[此前NG／DV Forum回复记录](../input/forum-2026-10-08-native-gain-and-vacancy.json)随本批保存。
 
 ## 最新空点推进：平方影响、定量校准与协方差集中
 

@@ -8,6 +8,27 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 最新整面推进：完整 Hilbert 极限与实际记录补偿
+
+第70批采用新重构 [IHR1–IHR41](work/full-plane-hilbert-reconstruction.md)及[完整独立非作者审稿](work/review-full-plane-hilbert-reconstruction.md)。旧IH的414 LF作者正文仍未恢复；这是另有精确身份的新648 LF稿，数学正文不变。前序[FE](work/fixed-source-current-exhaustion.md)／[ID](work/summable-critical-current-deletion.md)已经建立固定源与可和端点混合的完整实际电流法则，本批明确沿用其归属。
+
+在原临界自由态、真实微观平面 \(P\) 及正可和半空间目标 \(Z\) 下，实际平方平面边缘的反射比较支付完整分量尾，排除Hilbert缺陷：
+\[
+\operatorname{Var}(Z\mid\sigma_P)
+ =\sum_{C\subset D}W_Z(C)(r_C^P)^2.
+\]
+对任一确定性有限平面穷尽 \(I_n\uparrow P\)，
+\[
+E\|\Psi_n-\Psi_P\|^2
+ =2E\|\Psi_P-E[\Psi_P\mid\sigma_{I_n}]\|^2\longrightarrow0.
+\]
+全部物理重复标记、同一局部删边似然与原spin条件律均保留。
+
+固定正可和 \(q\) 的完整rational记录有真实hazard \(q_i/(1+s q_i)\)。Hilbert残留
+\(\mathcal H_q=\Delta_Z+\mathcal L_Z\) 的目标与似然两组增益分别给从当前剂量到无穷的精确积分，且每个固定 \(q\) 下两项终端皆为零。对 \(Z\pm F\) increasing 的实目标，hard-minus-Gaussian误差由 \(\mathcal H_q(\nu\alpha)\) 控制，其中 \(\nu=\operatorname{sech}^2(6\beta_c)\)。这是实际channel的二元回归与完整记录过限。
+
+**每个固定实 \(R>0\)** 可取原全平面 \(q_R=w_R/\lambda_R^{\rm pl,G}\)，不需要SQ假设。**先 \(R\to\infty\)、后剂量趋无穷的一致恢复 IHR42? 仍未证**；固定profile终端收敛不交换限序，微观整面条件结构不等于宏观极限场的trace Markov结论。VT真实下界、native正能量、正Binder与原固定纯幂全共形目标仍开放。[来源与实际阅读](input/full-plane-hilbert-source-audit.md)、[精确冻件](input/full-plane-hilbert-intake/frozen-manuscripts.json)、[第69批核验](input/publication-batch69.json)及[此前NG／DV Forum回复记录](input/forum-2026-10-08-native-gain-and-vacancy.json)随本批保存。
+
 ## 最新空点推进：平方影响、定量校准与协方差集中
 
 第69批采用 [DV1–DV26](work/vacancy-influence-and-covariance-concentration.md)及[完整独立非作者审稿](work/review-vacancy-influence-and-covariance-concentration.md)。实际 cavity 的单洞影响满足
