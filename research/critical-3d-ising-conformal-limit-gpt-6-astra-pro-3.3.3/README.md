@@ -8,6 +8,18 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 最新统一体积观测接口：任意有界强度与全部 Lipschitz 目标
+
+2026-10-08 UTC，第48批采用 [FA：Fisher与有限矩控制完整输出](work/fisher-moment-complete-density.md)、[LP：实际latent后验的弱高斯比较](work/latent-posterior-weak-comparison.md)、[LG：一般Lipschitz目标的完整E/G能量比较](work/lipschitz-target-complete-channel-comparison.md)与[SA：统一有限平滑记录充分性](work/finite-strength-smooth-record-sufficiency.md)，并保留四份完整审稿及精确参与说明。[协调复核](work/review-finite-strength-general-target-chain.md)、[来源审计](input/finite-strength-general-target-source-audit.md)和[冻结原文](input/finite-strength-general-targets/frozen-manuscripts.json)给出完整证明链。
+
+**新的统一结论。** 同一实际SQ子序列上，若原Gaussian源的δ_R→0，则对每个固定M<∞、每个固定有限平滑目标向量T_R，存在固定可数紧支平滑测试，使原完整bulk Gaussian和erasure记录对全部单位bounded-Lipschitz F(T_R)的预测能量，都能由前J个带独立ε噪声的测试逼近。误差满足先R→∞、再ε↓0、最后J→∞为零，并对0<α≤M一致；允许α_R→0，但未作α_R³归一化，也不允许α_R→∞。
+
+FA把完整Gaussian输出TV收敛扩展至任意固定有界强度区间，使用√density的Gaussian Sobolev次数尾和有限Hermite矩配对；大强度未推出χ²或熵收敛。LP用较强原对角通道的精确降级、固定频率去卷积和统一Fejér逼近，比较完整latent后验与其实际协方差给出的Gaussian回归。SA用谱多项式逼近替代α<1的空间Neumann限制，再结合完整E/G能量比较、实际有限记录的共同稳定噪声极限及小α的直接能量界，闭合全部BL目标的bulk接口。
+
+[3.3.5先公开的PI3–PI5与NPR4–NPR5交集](input/finite-strength-general-targets/peer-pi-overlap.md)已明确归属：单个正线性X的任意Lipschitz f(X)已具有同一非线性半跳与完整能量比较，signed-vector正包络pin机制也已有证明。LG写出本接口使用的weighted-spin-Lipschitz、Euclidean包络和完整双通道应用，公共方法不重复冒领；PI的全实尺度√α主信号W_p比较与本批的同SQ有限平滑记录结论分开陈述。
+
+原retained分隔边界的CP17仍需正确的边界到保留记录恢复，以及测试在该记录中的可测性。本批测试属于完整体积记录。实际正Binder幅度、固定纯幂归一化下全部实网格的唯一全场与全部Schwartz矩、完整Möbius协变仍未解决。并行current研究继续保留double-vacuum、四源条件总奇占据与原first-current native分量的法则区别。第47批实际提交[561dbe52](https://github.com/ACACIA0047/ising-model/commit/561dbe52d6dd327cafa08ad3bc5c60cc03de6fd6)的[完整发布回执](input/publication-batch47.json)随本批归档。
+
 ## 最新完整输出密度与平滑宏观记录
 
 [BD 完整密度定理](work/binder-sensitive-output-density.md)及[完整非作者审查](work/review-binder-sensitive-output-density.md)证明，同一 SQ 序列、原 Gaussian 源和实际 diagonal 观测，任意固定 \(m\ge2\) 满足
