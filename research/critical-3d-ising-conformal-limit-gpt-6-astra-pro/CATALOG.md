@@ -1,6 +1,6 @@
 # Artifact catalogue
 
-Generated from the actual unit tree: 1074 files. Inclusion indicates availability, not proof certification.
+Generated from the actual unit tree: 1077 files. Inclusion indicates availability, not proof certification.
 
 [Research entry](ENTRY.md) | [Current status](output/status.md) | [Research registry](input/research-plan.json)
 
@@ -406,7 +406,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [checks/restore_handoff_sources.py](checks/restore_handoff_sources.py)
 * [checks/single-stop-prediction-budget-exact.json](checks/single-stop-prediction-budget-exact.json)
 
-## Input and decision registry (136)
+## Input and decision registry (139)
 
 * [input/certificate/cube-star-margin-recipe.json](input/certificate/cube-star-margin-recipe.json)
 * [input/certificates/overlapping-square-separator.json](input/certificates/overlapping-square-separator.json)
@@ -504,8 +504,11 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/peer-audits/p21-peer-source-identity.json](input/peer-audits/p21-peer-source-identity.json)
 * [input/peer-audits/p21-retention-read-identities.json](input/peer-audits/p21-retention-read-identities.json)
 * [input/peer-audits/p21-source-relocation-observed.json](input/peer-audits/p21-source-relocation-observed.json)
+* [input/peer-audits/p22-content-manifest.json](input/peer-audits/p22-content-manifest.json)
 * [input/peer-audits/p22-energy-source-observed.json](input/peer-audits/p22-energy-source-observed.json)
 * [input/peer-audits/p22-frontier-scope-review.md.txt](input/peer-audits/p22-frontier-scope-review.md.txt)
+* [input/peer-audits/p22-integration-byte-observed.json](input/peer-audits/p22-integration-byte-observed.json)
+* [input/peer-audits/p22-integration-scope-review.md.txt](input/peer-audits/p22-integration-scope-review.md.txt)
 * [input/peer-audits/p22-math-review-identities.json](input/peer-audits/p22-math-review-identities.json)
 * [input/peer-audits/p22-peer-delta-review.md.txt](input/peer-audits/p22-peer-delta-review.md.txt)
 * [input/peer-audits/p22-peer-source-identity.json](input/peer-audits/p22-peer-source-identity.json)

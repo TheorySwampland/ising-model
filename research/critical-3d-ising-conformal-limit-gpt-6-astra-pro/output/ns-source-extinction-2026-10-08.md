@@ -54,4 +54,14 @@ SE、KS 和操作备忘由未参与推导的审阅者作 [完整非作者审阅]
 
 ## 5. 实际发布回执
 
-这是内容提交前的准备版本；没有声称 main 已移动。成功提交后将记录实际内容 commit、真实父树的完整保全、non-forced expected-head 更新及所有变更文件的不可变全文回读。[机器回执](ns-source-extinction-2026-10-08.json) 同步保留这些观察；不预先编造自身提交身份。
+本批数学内容已发布为 [`3c03d032e72079533c8195732ca8dea93467ac63`](https://github.com/ACACIA0047/ising-model/commit/3c03d032e72079533c8195732ca8dea93467ac63)。实际父提交 `7c0eec72085760dc2ec7053dbd46256e0428b052`，其真实 base tree 为 `782ad22a724fbe5a1578efc710da4759b80cd5d2`，新 tree 为 `c735587541c0d790eef02504540b8d829b1c76fa`。`main` 的 non-forced、expected-head 更新实际成功。
+
+完整树逐项比较通过：本 unit 内 23 个变更文件，其中 19 个新增、4 个既有文件更新；1,051 个未改 own entries 和实际父树全部 3,515 个 outside-unit non-tree entries 的 SHA/type/mode 保全，零删除。内容批次 own 文件总数 1,074。原题和旧数学正文均保持原字节。80 份 current source records 的 282 处 peer pins、179 个不同路径与本次实际父树匹配，零漂移。
+
+成功后重新读取不可变 Git commit，核对 parent/tree，并从该内容 commit 完整读取全部 23 个变更文件，每份 UTF-8 文本均与冻结 payload 精确相同。最后观察时间为 `2026-10-08 16:06:26 UTC`，当时 main 为 `3c03d032e72079533c8195732ca8dea93467ac63`。结论绑定固定内容提交，不依赖 main 后续是否推进。初始 42a93351 之后至实际父树的 83 个同行变动路径全部原样保留；这种树身份核查不扩张本批已声明的有界数学阅读范围。
+
+原始[内容清单](../input/peer-audits/p22-content-manifest.json)、[整合范围核查](../input/peer-audits/p22-integration-scope-review.md.txt)和根的[本地逐字节与登记观察](../input/peer-audits/p22-integration-byte-observed.json)按精确字节归档。整合核查者也是 SE 作者并参与本批数学讨论，因此这份报告明确属于贡献者结构／范围检查。最终 SE、KS 和 EP 的完整非作者审阅由另一位未参与推导的审阅者提供，二者不混同。实际远端树保全、ref 更新及全部读回由根另行完成。
+
+本后续回执补入实际发布证据与三份附件，将三条新 current records 的 prepared 前缀改为 published，并再生导航。全部数学正文、数学审稿、source records、175 个 claims、77 条旧 current records 和 O1–O5 状态保全。回执不编造尚未发生的自身 commit 身份。
+
+内容结构检查通过：1,074 files、2,557 local links、523 blob pins、528 dependency paths、175 claims、80 current records 和 13 个登记负控制。增加三份回执附件后的结构检查记录在[机器回执](ns-source-extinction-2026-10-08.json)。这些结果验证登记、链接和字节；SE/KS 的数学结论按各自假设、证明与全文审阅判断。尺度一致的正单次捕获均值仍未证明，原始 O1–O5 全部开放。

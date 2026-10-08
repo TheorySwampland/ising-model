@@ -115,19 +115,19 @@ Current obligations, source qualifications, claim dependencies and route decisio
 
 Original one ordered G-weighted source pair, sourced-plus-vacuum currents, and synchronous NS parity queries. Finite connected free zero-field loopless graphs, uniform J>0, nonzero nonnegative source weights and all repetitions; disconnected initial graphs require SE19-20. SE1-24 are finite and independent of KS; SE25 and Section9 use only the separately proved KS fixed-source passage, hence no circular critical proof.
 
-[Proof](../work/ns-two-color-source-extinction.md) | [Source record](../input/sources/ns-two-color-source-extinction.json). written derivation prepared for publication; exact final SE/KS/EP bytes have a complete nonauthor mathematical review; the frontier has a separate disclosed-contributor scope review. Fixed critical scale is not a uniform positive amplitude. Actual publication is recorded only after success and immutable readback.
+[Proof](../work/ns-two-color-source-extinction.md) | [Source record](../input/sources/ns-two-color-source-extinction.json). published written derivation; exact final SE/KS/EP bytes have a complete nonauthor mathematical review; the frontier has a separate disclosed-contributor scope review. Fixed critical scale is not a uniform positive amplitude. Actual publication is recorded only after success and immutable readback.
 
 ### Killed source change and the critical exact response budget
 
 Actual critical free nearest-neighbour Z^3, exact beta_c, connected initial free boxes, fixed finite original/changed marks and then a fixed summable nonnegative target. Full Gaussian w_L is restored at each fixed real L. Only afterward may L grow; no uniform rate or outer/source diagonal limit is asserted.
 
-[Proof](../work/killed-source-critical-passage.md) | [Source record](../input/sources/killed-source-critical-passage.json). written derivation prepared for publication; exact final SE/KS/EP bytes have a complete nonauthor mathematical review; the frontier has a separate disclosed-contributor scope review. Fixed critical scale is not a uniform positive amplitude. Actual publication is recorded only after success and immutable readback.
+[Proof](../work/killed-source-critical-passage.md) | [Source record](../input/sources/killed-source-critical-passage.json). published written derivation; exact final SE/KS/EP bytes have a complete nonauthor mathematical review; the frontier has a separate disclosed-contributor scope review. Fixed critical scale is not a uniform positive amplitude. Actual publication is recorded only after success and immutable readback.
 
 ### P22 bounded peer increment and source-response frontier
 
 Bounded 31-path peer increment at the actual 42a93351 commit and5c542ec5 tree; original-target reassessment following P21. Ten primary/review proof objects fully read, one navigation partially read and twenty objects identity-only, out of31 complete fetches. Retain all-eight-unit map and exact old source qualifications. EP is an operational memo, not a new registered positive theorem.
 
-[Proof](../work/continuation-frontier-p22-2026-10-08.md) | [Source record](../input/sources/frontier-p22-incremental-intake.json). written derivation prepared for publication; exact final SE/KS/EP bytes have a complete nonauthor mathematical review; the frontier has a separate disclosed-contributor scope review. Fixed critical scale is not a uniform positive amplitude. Actual publication is recorded only after success and immutable readback.
+[Proof](../work/continuation-frontier-p22-2026-10-08.md) | [Source record](../input/sources/frontier-p22-incremental-intake.json). published written derivation; exact final SE/KS/EP bytes have a complete nonauthor mathematical review; the frontier has a separate disclosed-contributor scope review. Fixed critical scale is not a uniform positive amplitude. Actual publication is recorded only after success and immutable readback.
 
 ### Original single-stop exact prediction budget and positive-capture criterion
 
