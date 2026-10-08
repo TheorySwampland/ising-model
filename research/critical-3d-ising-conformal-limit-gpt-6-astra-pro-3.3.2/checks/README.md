@@ -1,5 +1,17 @@
 # Reproducible finite mathematical checks
 
+## Batch74 verification: the actual plane operator and original source
+
+The [NKO review](../work/review-natural-plane-continuum-operator-compactness.md), by capacity_boundary_research, is the sole complete nonauthor review of the actual373-LF raw and all27 complete displays. All derivation/source contributors remain authors: batch71_recovery, root and markov_fractional_sources. Root's complete proof/review readings are author-side.
+
+The review checks the original free critical state and exact SQ scales; the positive quadratic transverse spectrum and both diagonal-reflection brackets; every cell-isometry factor; the plane1/2-power diagonal Schur estimate and Gaussian tails; cutoff Hilbert–Schmidt and full operator-norm convergence; the positive normalization; the exact bulk-to-plane source map; strong sampled multiplication and compact sandwiches; the actual conditional measure law; spectral range/zero-atom and variational domains; and the oscillatory strong-versus-norm comparison. A reviewer-only inverse-energy diagnostic is expressly an abstract analytical example.
+
+No simulation, enumeration, numerical spectral experiment or mathematical program was run for this batch. Identity, reversible-map, link and tree computations certify artifacts, not an infinite-volume theorem. The separately actual raw review is49,119 B /250 LF. Its final57,018-B /300-LF body retains that complete prefix and appends the same reviewer's actual binding.
+
+Required mathematical corrections:0. Required source-text corrections:0. Canonical differs only by history/navigation appended to raw3 and373; all373 original lines' existing contents and all27 complete display blocks are preserved. Complete forward and inverse maps were independently executed against actual raw/canonical objects. [Artifact report](batch74-artifact-report.json) | [Source index](../input/batch74-source-index.json).
+
+The peer intake has its own exact39,555-B /469-LF body and later actual readback. The child's complete13-source reading remains attributed to that child; root read the complete intake and only the separately stated underlying source ranges. The Forum README and new comment are retained as communication context. No new Forum post or unperformed mathematical checker is asserted.
+
 ## Batch73 verification: exact projection and CM structure
 
 The [PB review](../work/review-prediction-boundary-collective-loop-cost.md) is a full independent review by markov_fractional_sources of all290 raw LF, PB1–16 and every unnumbered proof:33 complete display blocks. It separately reads the actual bundle, exact checker, output and author ledger, plus18 direct source bodies /4912 LF. It reconstructs the two original laws, complete integer-current recurrence, genuine spin projection, CW size/field windows, retained Gaussian prefactor, strict quartic cumulant, uniform integer Stirling count and the capacity/RHC boundaries. New primary readings are explicitly selected ranges.

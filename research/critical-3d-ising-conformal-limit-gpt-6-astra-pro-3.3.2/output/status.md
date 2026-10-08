@@ -2,6 +2,18 @@
 
 Updated: 2026-10-08. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch74 — norm compactness of the original natural-plane covariance
+
+Original target status: **OPEN**. [NKO](../work/natural-plane-continuum-operator-compactness.md) closes the actual plane operator/source interface left by NPM. It begins from the original full Gaussian source on the same prescribed SQ radii, uses the actual additive critical two-point gradient, and extracts one full-space off-origin kernel. The plane kernel is its genuine continuous trace away from coincidence. The dimension2 diagonal budget, Gaussian tails and fixed-cutoff Hilbert–Schmidt limit pay operator-norm convergence; the source vector converges strongly with its exact normalization.
+
+For each fixed continuous bounded nonnegative multiplication profile, compact sandwiches give the bounded resolvent/source limit. No profile-dependent subsequence or simultaneous diagonalization is used. Adding the same-sequence delta_R→0 hypothesis identifies the actual complete-component occupation measure along the selected kernel sequence. Its zero atom uses scale first and strength second. A closed inverse form and variational pairing are proved on the support subspace, without applying K inverse to h. The full [independent review](../work/review-natural-plane-continuum-operator-compactness.md) requires no correction.
+
+The exact [peer intake](../input/batch74-peer-frontier-intake.json) preserves new PT/CIC, PG/UP, QB and P337 plane/zero-spectrum results with their model/target/limit restrictions. In particular, the first current's complete positive component now has an upper prediction budget, but the independent vacuum enlargement remains unpaid; initial core response control is not later clock-weighted control; supported-plane source recovery does not pay bulk recovery; and the hidden-mark common even mode remains a separate subtraction. The intake is not a root full-source audit or a new independent review.
+
+Separately frozen PFI and ICM manuscripts are under nonauthor review. The former investigates actual covariance faithfulness and the continuum bulk projection residual. The latter proves an abstract measurable-factor implication from an actual source occupation Laplace law without assuming faithfulness. Their pending status is retained; NKO's frozen result does not borrow them. Actual microscopic optimal plane prediction still needs a model-specific estimate, since norm covariance/source convergence alone permits loss of inverse energy at small eigenvalues.
+
+No positive original Binder floor, fixed pure exponent/normalizer, unique full all-real-mesh S' law, complete Schwartz moment limit, or full conformal/OS conjunction is supplied. The next work should address the unpaid physical witness or full-field normalization/uniqueness, keeping conditional operator structure distinct from the original endpoint. [Resumption](../input/batch74-resumption.md) | [Sources](../input/batch74-source-index.json).
+
 ## Batch73 — collective prediction cost and the finite Markov criterion
 
 Original target status: **OPEN**. [PB](../work/prediction-boundary-collective-loop-cost.md) and [CMG](../work/positive-potential-resolvents-and-markov-boundary.md), with their full independent reviews, develop two interfaces while retaining their graph, source and operator hypotheses. This batch begins from actual batch72 handoff60be50e24f1e89a5ff4b94bcda71bd9b5473e02c; guarded publication refreshes the concurrent parent.

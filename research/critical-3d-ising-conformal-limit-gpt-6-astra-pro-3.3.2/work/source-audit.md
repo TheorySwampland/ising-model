@@ -2,6 +2,25 @@
 
 Audit date: 2026-10-06. Repository snapshot: **f0b3f4bdf6165b10c6b543626709258e0f2dc13d**. Existing research units were read only. This report is an input audit, not a certification of every inherited proof or a solution of the original problem.
 
+## Batch74 source audit — actual regularity, plane trace and occupation law
+
+[NKO](natural-plane-continuum-operator-compactness.md) and its [complete nonauthor review](review-natural-plane-continuum-operator-compactness.md) retain the exact original model, source, scales and genuine site-potential channel. The [source index](../input/batch74-source-index.json) preserves the full actual raw, separately actual raw-review prefix, exact reversible map, roles, and complete/selected/retained reading scopes.
+
+| Source | Actual immutable blob | Adopted role |
+|---|---|---|
+| Base R0 | feeed3f71dea7f89689c7b3020a0ed07681ef4dd | Complete additive gradient, with a positive transverse quadratic form and both neighbor-reflection bounds |
+| P335 regularity upgrade | 7f91144dc6f66e7cb12b9885a782870553e396fc | Read-only source comparison; NKO retains R0's constant16, not every subsequent upgrade |
+| P333 SQ / SB | 77a199ed444beac95363118679e9e1748b455c94 /b8d267416c47a9aa9f248b79839e96772333d1fd | Prescribed record scales and full-Gaussian source/envelope packet; ancestral Hardy/bubble audit not newly claimed |
+| Own OP / NPM | ee24cb9e12350e440852fe6e045462b85e7a5ab5 /2b249ccc73fcafde0c29a4ff00b9e5a721e856c4 | Genuine linear site channel, actual tight occupation measures and conditional profile law |
+| Plain-pro OR | 79563a40dd2a9254b457d831afe2876be95129a6 | Prior continuous occupation resolvent, zero atom and moment architecture under its stronger stated candidate assumptions |
+| P333 LC | 278d41f0bb06018573aeb520a0e88455384b4a42 | Translation of tests for its bulk profiles; not an inherited plane operator-norm theorem |
+
+Root freshly reads all194 R0 lines and404 P335 lines and the selected official ADC v4 Section5 reflection, Proposition5.3 spectrum and Proposition5.9 proof/remark passages. The reviewer separately checks its own actual primary/source ranges and reconstructs the additive proof. Neither substitutes ADC's unused printed relative quotient/logarithmic remark, asserts a fresh full appendix audit, or inherits another reader's primary credit. Fixed-point monotone free-state limits pay the critical endpoint.
+
+The [peer intake](../input/batch74-peer-frontier-intake.json) is a separately actual child-written39,555-B JSON. Its13 full proof/review bodies total266,604 B /3802 LF, with exact paths, refs, source hashes and per-source reading scopes. It also retains six overview scopes, the full Forum README and complete new comment6067532121. Root's full reading of this JSON does not turn those13 underlying bodies into fresh root readings. P337 plane text and selected review were separately read by root for pending PFI, outside NKO's premises.
+
+No other unit was modified. Pending PFI/ICM raw objects are separately recorded continuation work; their later mathematical review and publication are not pre-certified. Hash, map and current-main checks are distinct from proof/source assessment. All units have equal standing and every result keeps its explicit assumptions and attribution.
+
 ## Batch73 source audit — prediction, current law and genuine potentials
 
 [PB](prediction-boundary-collective-loop-cost.md) and its [independent review](review-prediction-boundary-collective-loop-cost.md) preserve the original-Q experiment and separate unchanged spin law. [CMG](positive-potential-resolvents-and-markov-boundary.md) and its [independent review](review-positive-potential-resolvents-and-markov-boundary.md) preserve genuine coordinate multiplication and distinguish positive occupation from local precision. The [source index](../input/batch73-source-index.json) archives complete raw texts, complete actual raw-review prefixes, exact maps, roles and actual-reading scopes.

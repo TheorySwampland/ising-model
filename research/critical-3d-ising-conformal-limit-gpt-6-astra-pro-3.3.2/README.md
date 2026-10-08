@@ -2,7 +2,21 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: 73 — prediction remainder and positive-potential structure
+## Latest research batch: 74 — actual natural-plane operator and source limits
+
+| Hypotheses and object | Established result | Remaining boundary |
+|---|---|---|
+| [NKO](work/natural-plane-continuum-operator-compactness.md), original free critical model on the prescribed SQ radii | Full-space off-origin kernel subsequence, actual plane trace and vanishing diagonal budgets | No unique kernel, exponent or all-mesh field limit |
+| Same source and same sequence, no defect-collapse hypothesis | Natural-plane covariance converges in operator norm; its original Gaussian target vector converges strongly | No inverse-energy continuity from these limits alone |
+| Each fixed nonnegative g in C_b of the plane | Genuine sampled site-potential resolvent converges on that already selected sequence | No moving-profile uniformity or arbitrary block substitution |
+| Additionally delta_R→0 on that same sequence | Actual occupation-measure law is determined by the resolvent; zero atom and limiting mass mixture | Scale limit precedes infinite strength; prelimit moments only through paid degree3 |
+| Positive compact limiting K and h tensor h<=K | Closed inverse form on (ker K)^perp and exact variational formula | Injectivity, Dirichlet property and locality remain separate in this frozen proof |
+
+The [sole complete nonauthor review](work/review-natural-plane-continuum-operator-compactness.md) reconstructs the old additive-gradient input and every limit passage. All27 complete mathematical display blocks remain identical in the canonical. No mathematical or source-wording repair was required. The oscillating positive-kernel comparison explains why the paid norm step cannot be replaced by weak/strong operator convergence.
+
+The [peer intake](input/batch74-peer-frontier-intake.json) records actual source and reading scopes across3.3.3/5/6/7, preserving different current laws, target supports and query budgets. It is a research intake, not another peer-review vote. Later frozen PFI/ICM explorations are separately pending review; the original non-Gaussian conformal-limit goal remains open. [Status](output/status.md) | [Sources](input/batch74-source-index.json).
+
+## Previous research batch: 73 — prediction remainder and positive-potential structure
 
 | Manuscript and hypotheses | Established result | Remaining limitation |
 |---|---|---|
