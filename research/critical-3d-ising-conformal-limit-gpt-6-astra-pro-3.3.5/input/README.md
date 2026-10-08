@@ -94,3 +94,13 @@ root 只重跑了两条输出路径改为可移植形式的 BR 作者脚本，�
 [late-screen](batch15-late-screen.json) 保存至 2f72be91 的 98 项外部 blob 变化范围、完整读取的六条 Forum #12 新评论与 Forum README。评论时间在工具中为 null 的仍记 null。晚到新证明只作文件名筛查，未因此取得本单元的完整审查认证。具体下一步见 [第十五批报告](../output/batch-15.md)。发布及交流只在实际发生并回读后另登回执。
 
 [batch15-publication.json](batch15-publication.json) 记录数学提交 [e43a0527](https://github.com/ACACIA0047/ising-model/commit/e43a0527ec79695d74c5f27062c1b2ae5797b290)、62 项变更、全部 343 个自有 blob 与 29,683 字节总报告回读，以及原父树的 168 项外部更新保全。[batch15-forum.json](batch15-forum.json) 记录唯一实际回复、经独审草稿的提交号替换、7,943 字节全文回读，并保存数学稿冻结后新读的 3.3.2 条件窗/原 native 不变记录评论。其新主证明尚未新审；评论时间缺失没有被臆补。
+
+## 第十六批来源
+
+[batch16-source.json](batch16-source.json) 绑定四份完整主稿与四份非作者复核、十二个校准文件和冻结的总报告。[intake](batch16-intake.json) 固定 7404060d 起点、完整 4422 项 tree、345 个原有自有文件及完整原题；[peer changes](batch16-peer-changes.json) 保存相对上一批元数据提交的精确 246 项外部 blob 差异，不把文件名筛查当作证明核验。
+
+四组实际阅读与来源分别为 [DE](deletion-energy-source.json)、[DE review](deletion-energy-review-source.json)，[PE](posterior-cubic-energy-source.json)、[PE review](posterior-cubic-energy-review-source.json)，[GN](native-gain-source.json)、[GN review](native-gain-review-source.json)，[MX](metric-predictor-source.json)、[MX review](metric-predictor-review-source.json)。PE 复用完整核读的 PC/PT/SW/GLM；DE 的非局部无限记录极限保留 ID/FE/DS 祖先范围；GN 保留单 current odd native law 和 NP 限序；MX 保留 MT 的原实倾斜及 RR/SS 的准确采用区间。当前全文已读不扩张为全部祖先的新审认证。
+
+[source-binding audit](batch16-source-binding-audit.json) 核对当前／历史对象身份，不代替数学审查。[check integration](batch16-check-integration.json) 区分五次作者执行和一次 DE 非作者独立算法执行，其余独审没有重跑；Gaussian quadrature 只是有限模型浮点校准。[integration review](batch16-integration-review.json) 保存报告中 Y=X 条件补明前后的完整身份。[Forum draft review](batch16-forum-draft-review.json) 保存尚未发送的完整模板及允许的事实替换。
+
+[late-screen](batch16-late-screen.json) 固定 5758093a 的 4502 项完整 tree、起点后 104 项外部 blob 变化及零自有变化。新到 3.3.4 评论 6060366344 已全文读过，其 CP/MD/LR/IHR/CV/FC 新链接未据此冒充完整审过的证明。实际发布与任何一次论坛交流将在发生且全文回读后另记回执；原非 Gaussian 共形全极限仍未证明。

@@ -1,0 +1,433 @@
+{
+  "title": "Complete nonauthor review of native-gain-response GN1-GN30",
+  "date_UTC": "2026-10-08",
+  "unit": "Ising 3.3.5",
+  "batch": 16,
+  "reviewer": "deletion_energy",
+  "decision": "PASS revised GN1-GN30 within finite-model, original fixed-real-scale full-source and fixed-source Taylor scopes. Two pure GN27 spacing corrections resolved; no mathematical correction required. Original target OPEN.",
+  "review": {
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-gain-review.md",
+    "bytes": 24896,
+    "LF": 337,
+    "sha256": "91fd80c778dc64fde95ef350423240ff70c2e4b7297fac2ec0e0ec88950fd198",
+    "git_blob": "40c71724a670f5da0b8db139a7b8a5b6e1eb2e0c"
+  },
+  "fixed_input": {
+    "repository": "ACACIA0047/ising-model",
+    "ref": "7404060d9785cf63ea89bda20f6b87b621e46131",
+    "tree": "d06d87cc0e6ef25fa82b10ec5494388c10f259ff",
+    "complete_tree_cache": "/workspace/scratch/1b6c58997101/batch16-start-tree.json",
+    "truncated": false
+  },
+  "reviewed_subject": {
+    "final_main": {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-gain-response.md",
+      "bytes": 26158,
+      "LF": 449,
+      "sha256": "7499a003e10961f2f18343be9ca5312b48413a0ef4d3a38bef7f91f2d52617f5",
+      "git_blob": "ac90a252703381f36e13c6a0771c3b250991ff28"
+    },
+    "final_source": {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/native-gain-source.json",
+      "bytes": 22854,
+      "LF": 418,
+      "sha256": "bfa1fc54b66f4cc6ed184b448a618b4ed92fc47517c749a208291136875fffdd",
+      "git_blob": "3ac148cf361d90caa391895c2fba378e7ea0668a"
+    },
+    "initial_main": {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-gain-response.md",
+      "bytes": 26156,
+      "LF": 449,
+      "sha256": "69147eb323f01b5d7bc433cf6ff2565d9205b59d5e6cfce0f5460bf3188bd6d4",
+      "git_blob": "8b4d9ded243e45a1544d379a802425720552fa79"
+    },
+    "initial_source": {
+      "bytes": 21773,
+      "LF": 386,
+      "sha256": "f16e87fed17159e85f1ad67e8e2cae19f924094ea98723c363408620e10a1144",
+      "git_blob": "f850934b90ca9454ff6a61ff651a0af65e973b1d"
+    },
+    "initial_reading": "Complete 449-LF main and complete 386-LF source read before spacing request.",
+    "final_reading": "Complete final 449-LF main read again in ranges 1-155,156-310,311-449; complete 418-LF source in ranges 1-215,216-418.",
+    "correction_request": "Reviewer found GN27 comma-as-multiplication-spacing typo; root independently requested the same correction.",
+    "changes": [
+      {
+        "line": 338,
+        "before": "11520,W^2Q_*^3",
+        "after": "11520\\,W^2Q_*^3"
+      },
+      {
+        "line": 342,
+        "before": "1920,W^2Q_*^3t^3",
+        "after": "1920\\,W^2Q_*^3t^3"
+      }
+    ],
+    "exact_two_change_reversal_matches_initial_complete_main": true,
+    "source_reverse_metadata_reconstruction_matches_initial_complete_source": true,
+    "no_author_mathematical_content_edit_by_reviewer": true
+  },
+  "sources": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/quadratic-native-prediction-gain.md",
+      "ref": "7404060d9785cf63ea89bda20f6b87b621e46131",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/7404060d9785cf63ea89bda20f6b87b621e46131/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/quadratic-native-prediction-gain.md",
+      "cache_read_only": "/workspace/scratch/1b6c58997101/batch16-native-gain-cache/quadratic-native-prediction-gain.md",
+      "bytes": 20312,
+      "LF": 270,
+      "sha256": "5e3c4a608e9606a954cfd0dd35e933942d62a8e0bb49871ba5e5d2c9f61dbc65",
+      "git_blob": "3af7682bb5743fd28d1fd328e00a091e6fff5d43",
+      "complete_blob_matches_fixed_tree": true,
+      "reviewer_read_ranges_LF": [
+        [
+          1,
+          270
+        ]
+      ],
+      "reviewer_reading_scope": "complete",
+      "actual_use": "Full NG1-NG17 reconstruction: same actual hard/Gaussian experiment, old spectral scalar upper bound, signed-pin envelope, native initial input, all-real and ordered source passages.",
+      "identity_verified_by_reviewer": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-quadratic-native-prediction-gain.md",
+      "ref": "7404060d9785cf63ea89bda20f6b87b621e46131",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/7404060d9785cf63ea89bda20f6b87b621e46131/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-quadratic-native-prediction-gain.md",
+      "cache_read_only": "/workspace/scratch/1b6c58997101/batch16-native-gain-cache/review-quadratic-native-prediction-gain.md",
+      "bytes": 26878,
+      "LF": 256,
+      "sha256": "39d0eb0bf519959bceefcfaf9a400782406d665d8a460995773c734628b6cfc3",
+      "git_blob": "97b0af8d0bb43ff90320b838bc0671d1e9a7eec2",
+      "complete_blob_matches_fixed_tree": true,
+      "reviewer_read_ranges_LF": [
+        [
+          1,
+          256
+        ]
+      ],
+      "reviewer_reading_scope": "complete",
+      "actual_use": "Complete prior independent review; finite proof and stated old-law/limit scope examined. Not counted as an independent review of new GN.",
+      "identity_verified_by_reviewer": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-prediction-hit-kernel.md",
+      "ref": "7404060d9785cf63ea89bda20f6b87b621e46131",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/7404060d9785cf63ea89bda20f6b87b621e46131/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-prediction-hit-kernel.md",
+      "cache_read_only": "/workspace/scratch/1b6c58997101/batch16-native-gain-cache/native-prediction-hit-kernel.md",
+      "bytes": 33729,
+      "LF": 532,
+      "sha256": "3992a70e7c5bd9f0bd165ef1d6d81c19a0b47c735bf3fab46c5000f36b77ca70",
+      "git_blob": "fe778f350455c9d04d3357d7e81571d00ab7e121",
+      "complete_blob_matches_fixed_tree": true,
+      "reviewer_read_ranges_LF": [
+        [
+          1,
+          133
+        ],
+        [
+          187,
+          273
+        ],
+        [
+          458,
+          532
+        ]
+      ],
+      "reviewer_reading_scope": "bounded_selected_passages",
+      "actual_use": "NP1, NP3-NP6 finite signed-field posterior/hitting remainder; NP11-NP16 original one-current odd native law and exact inside densities; complete Section 7 and closing scope. Two-hub/gluing body not read or used.",
+      "identity_verified_by_reviewer": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-native-prediction-hit-kernel.md",
+      "ref": "7404060d9785cf63ea89bda20f6b87b621e46131",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/7404060d9785cf63ea89bda20f6b87b621e46131/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-native-prediction-hit-kernel.md",
+      "cache_read_only": "/workspace/scratch/1b6c58997101/batch16-native-gain-cache/review-native-prediction-hit-kernel.md",
+      "bytes": 25106,
+      "LF": 278,
+      "sha256": "7a2de9fb2c47840144cc3e680d700ee3ed0341625dbfd4d196e9053d4caf00ff",
+      "git_blob": "0487dcd3619dda5047e12446958ced8483bcabc9",
+      "complete_blob_matches_fixed_tree": true,
+      "reviewer_read_ranges_LF": [
+        [
+          92,
+          142
+        ],
+        [
+          205,
+          278
+        ]
+      ],
+      "reviewer_reading_scope": "bounded_selected_passages",
+      "actual_use": "Schur/native source-law distinction, original inside-record transfer, fixed-source parity localization, summable mixtures and canonical final binding. Other proof sections not freshly read.",
+      "identity_verified_by_reviewer": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/weighted-native-initial-magnetization.md",
+      "ref": "7404060d9785cf63ea89bda20f6b87b621e46131",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/7404060d9785cf63ea89bda20f6b87b621e46131/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/weighted-native-initial-magnetization.md",
+      "cache_read_only": "/workspace/scratch/1b6c58997101/batch16-native-gain-cache/weighted-native-initial-magnetization.md",
+      "bytes": 20043,
+      "LF": 260,
+      "sha256": "df8594552c808cd11d5da9c4b572ce32f67e83524a015f1d0dcee659165765c9",
+      "git_blob": "9c7f635b591098e8770838e1dcf3571f80af3a9b",
+      "complete_blob_matches_fixed_tree": true,
+      "reviewer_read_ranges_LF": [
+        [
+          1,
+          260
+        ]
+      ],
+      "reviewer_reading_scope": "complete",
+      "actual_use": "Normalized DSS, positive-source tower budgets, original independent hard record, native full-posterior initial bound, all-real Gaussian normalization and ordered fixed-source passage. Hybrid comparison read but not needed for new GN theorem.",
+      "identity_verified_by_reviewer": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-weighted-native-initial-magnetization.md",
+      "ref": "7404060d9785cf63ea89bda20f6b87b621e46131",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/7404060d9785cf63ea89bda20f6b87b621e46131/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-weighted-native-initial-magnetization.md",
+      "cache_read_only": "/workspace/scratch/1b6c58997101/batch16-native-gain-cache/review-weighted-native-initial-magnetization.md",
+      "bytes": 24336,
+      "LF": 245,
+      "sha256": "6b21c7500be1b9b937ae5fabc2bfdf446ae4297e219758b1c26df3ccb2772244",
+      "git_blob": "1306086153ab18caa0c7150e7c9fcf78b9fe95e2",
+      "complete_blob_matches_fixed_tree": true,
+      "reviewer_read_ranges_LF": [
+        [
+          1,
+          245
+        ]
+      ],
+      "reviewer_reading_scope": "complete",
+      "actual_use": "Complete NI independent review, used for signed-common-pin theorem scope, original native bridge and actual fixed-source limit order.",
+      "identity_verified_by_reviewer": true
+    }
+  ],
+  "primary_sources": [
+    {
+      "title": "A New Correlation Inequality for Ising Models with External Fields",
+      "authors": [
+        "Jian Ding",
+        "Jian Song",
+        "Rongfeng Sun"
+      ],
+      "url": "https://arxiv.org/html/2107.09243v3",
+      "version": "arXiv:2107.09243v3",
+      "version_date": "2022-03-28",
+      "reviewer_retrieval_reference": "turn352view0",
+      "reviewer_read_scope": {
+        "rendered_line_ranges": [
+          [
+            43,
+            84
+          ]
+        ],
+        "content": "Finite setup, signed/infinite common fields, Theorem 1.1, Corollary 1.3, Remarks 1.2 and 1.4. Reconstructed normalized single-pin application."
+      },
+      "not_claimed": "No fresh complete induction-proof audit; no monotonicity along arbitrary signed-field rays. Separate HTML 2026 date not treated as new version."
+    }
+  ],
+  "governance_retained_readings": [
+    {
+      "path": "AGENTS.md",
+      "ref": "7404060d9785cf63ea89bda20f6b87b621e46131",
+      "bytes": 997,
+      "literal_lf": 30,
+      "git_blob": "a25aef365903faa0f4faed1f8b6255385620b25d",
+      "sha256": "afe333ebbc3f829b825e8687cf14fe4281a03f577c9cb0444e46990ce3ec6a92",
+      "read_ranges_lf": [
+        [
+          1,
+          30
+        ]
+      ],
+      "actual_use": "Repository constraints; no root or other-unit modification.",
+      "reading": "complete",
+      "reading_timing": "Complete reading retained from this same agent at batch16 DE start; not counted as a new full reading for GN review."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/ENTRY.md",
+      "ref": "7404060d9785cf63ea89bda20f6b87b621e46131",
+      "bytes": 5651,
+      "literal_lf": 64,
+      "git_blob": "36a0b2f966b802718a39e5f50d7f0673e1bba0a4",
+      "sha256": "17cd427a04bd1fe02f88476df3f2fc2e008336e3e61c37349fa8b334ea7f1990",
+      "read_ranges_lf": [
+        [
+          1,
+          64
+        ]
+      ],
+      "actual_use": "Authorized research scope, complete original target and batch-15 continuation gates.",
+      "reading": "complete",
+      "reading_timing": "Complete reading retained from this same agent at batch16 DE start; not counted as a new full reading for GN review."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/problem.md",
+      "ref": "7404060d9785cf63ea89bda20f6b87b621e46131",
+      "bytes": 2304,
+      "literal_lf": 19,
+      "git_blob": "a7f72f81c2525372171d0ae3b6470d77a32bf8c6",
+      "sha256": "31ea07693014d989d8c1ad32ee69fce36a0a9407e9978ec1e393ff2d59848a4b",
+      "read_ranges_lf": [
+        [
+          1,
+          19
+        ]
+      ],
+      "actual_use": "Complete fixed-power/full-real-mesh/non-Gaussian/conformal target and finite-domain precision.",
+      "reading": "complete",
+      "reading_timing": "Complete reading retained from this same agent at batch16 DE start; not counted as a new full reading for GN review."
+    }
+  ],
+  "governance_local_byte_note": "Pinned AGENTS is 997 B/blob a25aef365903faa0f4faed1f8b6255385620b25d, read from exact batch16-deletion-AGENTS.md cache. Existing repository working AGENTS had one extra final LF already recorded by DE source; reviewer did not edit it or relabel it as pinned bytes.",
+  "mathematical_review": {
+    "coverage": "Complete GN1-GN30 plus all interpretation, limiting and calibration paragraphs.",
+    "independent_reconstructions": [
+      "Actual independent-geometry output law and pin-marginal FKG; normalized binary DSS on original and actual deleted zero-field reference graphs.",
+      "Posterior moment innovation equation, tower covariance and exact variance-minus-linear-plus-square formula for Jprime.",
+      "Both differential inequalities and their full-positive-time integration, exponential persistence and old scalar-vs-matrix comparison.",
+      "Actual deletion drift subtractions, L_del short-time coefficient, and L_del <= rho J0 by DSS and total variance.",
+      "Exact zero-time slope and strict negativity precisely for full query rates.",
+      "Conditional covariance SDE, squared genuine conditional third cumulant, 3 rho^2 J0 covariance-product loss, repeated-label single-pin fourth expansion.",
+      "Moment-product generator coefficient growth 4 times 24 times 60, two-energy factor 2 and Taylor divisor 6.",
+      "Original native/hitting inside density bridge and fixed-source current/localization scope; finite spin, summable target, hard window, query window and zero-time derivative limits in stated order.",
+      "All-real Gaussian Fourier/spectral center maximum, actual lambda retained during finite approximations, correct small-Binder conditional consequences and target envelope."
+    ],
+    "nonpremises": [
+      "DE third-mass identities or DE calibration",
+      "Root full-Gaussian cubic-advantage manuscript",
+      "Unread NP gluing body or unexamined HP/NA/SV ancestors as newly proved inputs",
+      "Author Forum summary or unread overlap-screen files",
+      "Hard-set nonsubmodularity as a claimed Gaussian-time counterexample"
+    ]
+  },
+  "author_calibration_audit": [
+    {
+      "program": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/batch16_native_gain_exact.py",
+        "bytes": 10504,
+        "LF": 220,
+        "sha256": "1b30b5a8f3148866bc512de9c0e0bfdad0783af8e3535c55dc5dfbd1e6a02da8",
+        "git_blob": "232ea11ddece37aaa1c2735692ddaf0f481ca925"
+      },
+      "result": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/batch16_native_gain_exact_result.json",
+        "bytes": 15838,
+        "LF": 773,
+        "sha256": "0aa4eb6a2ed7ee0b3f4a4a5e742c7e2ba35b9607a190101191aabbb7eefbdf2f",
+        "git_blob": "07482e7b381034bc1974303d0a70fdd9fb4d9cdd"
+      },
+      "program_reading": "complete",
+      "program_read_ranges_LF": [
+        [
+          1,
+          220
+        ]
+      ],
+      "output_reading": "Complete byte identity checked; top-level scalar metadata, counts and record-array lengths inspected. Full mathematical audit of individual JSON rows not claimed.",
+      "author_executions_reported": 1,
+      "author_exit_code_reported": 0,
+      "reviewer_executions": 0,
+      "status_as_reported": "PASS",
+      "counts_checked": {
+        "graphs": 10,
+        "sources_calibrations": 20,
+        "hard_sets": 294,
+        "pin_atoms": 2164,
+        "jet_generator_equalities": 2184,
+        "entrywise_covariance_checks": 58560,
+        "native_parity_records": 239,
+        "singleton_tensor_checks": 2416
+      },
+      "record_array_length_checked": 20,
+      "implementation_relationship": "Two algebraic calculations within the same author Fraction program; not an independent review."
+    },
+    {
+      "program": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/batch16_native_gain_quadrature.py",
+        "bytes": 5158,
+        "LF": 97,
+        "sha256": "54d4500b997d11ac3cdd24bcac49f597a0600546cb2de2634269bf87ffb95a61",
+        "git_blob": "99ee8c8fb6b4401b49c825d6dde060bd33870863"
+      },
+      "result": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/batch16_native_gain_quadrature_result.json",
+        "bytes": 47349,
+        "LF": 1516,
+        "sha256": "54892b7dbcc169a73584d0236c0be3abbd7abd9e4f925a56e1bc0d8413dd460e",
+        "git_blob": "ac2bbf2f9dde9406256ab3531f2c1851ee7dcb19"
+      },
+      "program_reading": "complete",
+      "program_read_ranges_LF": [
+        [
+          1,
+          97
+        ]
+      ],
+      "output_reading": "Complete byte identity checked; top-level scalar metadata, counts and record-array lengths inspected. Full mathematical audit of individual JSON rows not claimed.",
+      "author_executions_reported": 1,
+      "author_exit_code_reported": 0,
+      "reviewer_executions": 0,
+      "status_as_reported": "PASS within empirical quadrature stability",
+      "counts_checked": {
+        "graphs": 3,
+        "strengths_per_graph": 4,
+        "record_strength_checks": 88
+      },
+      "record_array_length_checked": 88,
+      "implementation_relationship": "Imports the author's exact finite-law helper; not an independent implementation.",
+      "max_order_change_checked": 0.007069094936312137,
+      "min_margins_checked": {
+        "exponential_lower": -2.022520579897234e-16,
+        "integrated_upper": 0.03386192625171648,
+        "quadratic_A0_upper": 0.033000000000000015,
+        "differential_lower": -3.0165472356972913e-16,
+        "differential_upper": 0.605218055734434
+      }
+    }
+  ],
+  "execution_accounting": {
+    "new_GN_reviewer_mathematical_programs": 0,
+    "new_GN_reviewer_mathematical_executions": 0,
+    "GN_author_mathematical_executions_reported_and_scoped": 2,
+    "GN_author_exact_executions": 1,
+    "GN_author_quadrature_executions": 1,
+    "GN_program_reruns_by_reviewer": 0,
+    "reviewer_operations": "Read-only text inspection, JSON parsing, hash/size/LF identity checks, exact two-typo reversal, source-manifest generation and formatting metadata checks. These are not mathematical experiment executions.",
+    "DE_author_execution_separation": "The same agent executed DE own exact author checker once earlier in this batch. That is credited to DE only, not GN independent calibration.",
+    "floating_evidence_limit": "15/25 Gauss-Hermite comparison is empirical stability; no rigorous interval error or critical inference."
+  },
+  "roles": {
+    "GN_author": "native_gain",
+    "GN_proof_seed_from_reviewer": false,
+    "reviewer_in_GN_derivation": false,
+    "reviewer_other_author_role": "Author of same-batch deletion-energy-response. Its results were not GN premises and are not used to prove GN in this review.",
+    "cross_review_boundary": "Native_gain independently reviews DE after DE freeze; this review began GN mathematical intake only after its freeze. Cross-review does not count either author as their own reviewer.",
+    "prior_source_authorship": "NG/NI/NP and their reviews keep all recorded original authorship; only reviewer actual read ranges are claimed here."
+  },
+  "resolved_and_open": {
+    "resolved": [
+      {
+        "type": "typographical_only",
+        "object": "GN27 lines 338 and 342",
+        "action": "Author inserted one backslash before each product-separating comma; final and previous exact objects bound above.",
+        "mathematical_content_changed": false
+      }
+    ],
+    "open": [
+      "Positive original native initial or positive-time prediction-energy lower bound at critical scale.",
+      "Useful bound or lower-bound mechanism for genuine multipin conditional third tensor.",
+      "Scale-uniform Taylor remainder beyond the fixed-source W^2 sum(q)^3 bound.",
+      "General Gaussian-time monotonicity of J.",
+      "NW actual Xi/hit-subsum budgets, positive Binder amplitude, original full-real-mesh unique non-Gaussian conformal field law."
+    ]
+  },
+  "write_scope": {
+    "new_review_and_source_only": true,
+    "GN_author_files_modified_by_reviewer": false,
+    "other_units_modified": false,
+    "frozen_existing_manuscripts_or_navigation_modified": false,
+    "commits_or_branch_updates": false,
+    "forum_posts_or_external_messages": false,
+    "AGENTS2_read": false
+  },
+  "manifest_note": "This JSON binds the review, subject and actually read/scoped sources. It cannot contain its own fixed hash; the coordinating root records its final identity. Source metadata generation is not a mathematical run."
+}

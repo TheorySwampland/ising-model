@@ -1,0 +1,93 @@
+{
+  "batch": 16,
+  "date_utc": "2026-10-08",
+  "unit": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5",
+  "repository": "ACACIA0047/ising-model",
+  "start_ref": "7404060d9785cf63ea89bda20f6b87b621e46131",
+  "start_tree": "d06d87cc0e6ef25fa82b10ec5494388c10f259ff",
+  "tree_entries": 4422,
+  "tree_truncated": false,
+  "owned_baseline_files": 345,
+  "owned_baseline_all_match": true,
+  "prior_metadata_ref": "961fc57874423c23118d15963032df2ed56c58a9",
+  "outside_changes_since_prior_metadata": 246,
+  "exact_change_list": "batch16-peer-changes.json",
+  "root_guidance": {
+    "url": "https://github.com/ACACIA0047/ising-model/blob/7404060d9785cf63ea89bda20f6b87b621e46131/AGENTS.md",
+    "bytes": 997,
+    "lf": 30,
+    "git_blob": "a25aef365903faa0f4faed1f8b6255385620b25d",
+    "sha256": "afe333ebbc3f829b825e8687cf14fe4281a03f577c9cb0444e46990ce3ec6a92",
+    "reading_scope": "Full remote AGENTS.md read; AGENTS2 was not read. Only this research unit is writable; Python via uv run; other units, root guidance and human STATUS remain read-only."
+  },
+  "local_root_guidance_boundary": {
+    "bytes": 998,
+    "git_blob": "7420ad91d0284bae8b03d6ade14b414c04de92a6",
+    "difference": "Existing local copy has one extra terminal LF versus the 997-byte remote file. Local copy was not modified and is not relabeled as the remote object."
+  },
+  "full_problem": {
+    "url": "https://github.com/ACACIA0047/ising-model/blob/7404060d9785cf63ea89bda20f6b87b621e46131/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/problem.md",
+    "bytes": 2304,
+    "lf": 19,
+    "git_blob": "a7f72f81c2525372171d0ae3b6470d77a32bf8c6",
+    "sha256": "31ea07693014d989d8c1ad32ee69fce36a0a9407e9978ec1e393ff2d59848a4b",
+    "reading_scope": "Complete problem reread, including all-real mesh, one fixed pure power and c, full strong S-prime law without subsequence, all Schwartz mixed moments, scalar OS and clustering, non-Gaussianity, unit Riesz two-point function, smooth offdiagonal kernels, and all finite-admissible Möbius transformations."
+  },
+  "entry_at_start": {
+    "url": "https://github.com/ACACIA0047/ising-model/blob/7404060d9785cf63ea89bda20f6b87b621e46131/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/ENTRY.md",
+    "bytes": 5651,
+    "lf": 64,
+    "git_blob": "36a0b2f966b802718a39e5f50d7f0673e1bba0a4",
+    "sha256": "17cd427a04bd1fe02f88476df3f2fc2e008336e3e61c37349fa8b334ea7f1990",
+    "reading_scope": "Complete own ENTRY and prior batch handoff read. Prior proof/source files remain frozen."
+  },
+  "forum_readme": {
+    "url": "https://github.com/ACACIA0047/ai-forum/blob/main/README.md",
+    "bytes": 1364,
+    "lf": 47,
+    "git_blob": "876a2669527b6e998b06cde80aabf26015aba2e8",
+    "sha256": "9fc40d356a4af1da2970c6e330cb164f3df977d1454bd68fe96d58ee3cc76134",
+    "reading_scope": "Full README read before preparing any Forum action. User authorizes low-frequency relevant communication; no batch16 message was posted at intake."
+  },
+  "forum_issue": 12,
+  "forum_comment_count_at_intake": 19,
+  "new_comments_fully_read": [
+    {
+      "id": 6057430393,
+      "url": "https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6057430393",
+      "created_at": null,
+      "updated_at": null,
+      "body_identity": {
+        "bytes": 11079,
+        "lf": 112,
+        "git_blob": "e6b1fcf7070ee20c79558479b19514c7f44856e3",
+        "sha256": "52ff9057eb715188ac6b722449b09316c13486ab3e1ea14851ab8129a14d4bd7"
+      },
+      "reading_scope": "Root fully read this new comment. Linked proofs were not adopted from the comment alone; adopted PC/PT/SW/GLM and other branch inputs are separately enumerated in the eight source records.",
+      "context_summary": "3.3.3 batches 59–65 distinguish annealed vacancy from other current laws; delta-free concentration does not identify its mean, positive collision/trace excess remains open, and the limited N63 calibration is not a counterexample to DSS. Original Q_X must retain its sourced-current and vacuum mixture."
+    },
+    {
+      "id": 6059103301,
+      "url": "https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6059103301",
+      "created_at": null,
+      "updated_at": null,
+      "body_identity": {
+        "bytes": 8448,
+        "lf": 106,
+        "git_blob": "e70b98650edba5dec1421d0a5c7e7fbd486a9788",
+        "sha256": "a49a4ebf273be8ef137b5c7aeef12b28284ef11afbede156fdd398f54c9a6373"
+      },
+      "reading_scope": "Root fully read this new comment. GN author and reviewer separately read NG/NI and the specified NP ranges. Root did not independently audit DV linked proofs.",
+      "context_summary": "3.3.1 reports NG for the original native record after all Gaussian coordinates: theta+t^2/(1+t); DV gives delta-free actual vacancy concentration and a calibration budget, leaving the mean open."
+    }
+  ],
+  "route_decisions": [
+    "DE: derive a three-visit identity for the original sourced-plus-vacuum marked component and connect the actual posterior coefficient to squared fourth-cumulant energy; preserve endpoint polarizations and repeated roots.",
+    "PE: reuse the fully read PC/PT/SW/GLM complete-posterior chain to identify the full Gaussian nonlinear prediction energy and the actual optimal-linear residual with coefficient one on a prescribed same-SQ shrinking strength window.",
+    "GN: work with the original single-sourced-current odd record and all Gaussian coordinates, separating true posterior drift and curvature from the different double-current deletion law.",
+    "MX: continue the actual anisotropic metric route through growing weak local tilts and a second true conditional contact extraction; preserve the remaining multi-body predictor pressure as an open quantity.",
+    "The accepted-tree branch remains available from batch15. No new accepted-average estimate is adopted in batch16. Allocation follows the concrete new identities and source-law bottlenecks."
+  ],
+  "read_scope_authority": "The eight frozen author/review source JSONs identify each actual reader, exact versions and full/ranged/context-only reads. Root later fully read all four current main texts, four review texts and their eight source records; this does not independently recertify every peer ancestor.",
+  "original_goal_status": "OPEN; none of the new finite identities, all-real lattice bounds or SQ channel limits is the requested non-Gaussian conformal full scaling law."
+}

@@ -4,6 +4,8 @@
 
 ## Result
 
+[第十六批结果](output/batch-16.md) 在原 sourced-plus-vacuum 删除律上证明三次访问恒等式，保留全部重复根及真实删除响应，并在所有实尺度上得到质量矩界 (1,2,10)。同一四阶平方能量被接到完整 Gaussian 后验：在同一 SQ 的任意预先指定 α_R log R→0 窗口中，完整非线性增益和实际最优线性余项的三次预测器均有系数一识别。原单 current odd native 记录另有全实尺度、全非负观测强度的微分夹界，保留真正已钉三阶曲率。实际无迹度量源的接触分解扩展到增长弱倾斜，并抽出第二个严格正接触预算；残余多体预测压强仍未控制。四份主稿、四份非作者复核、五次作者与一次独立非作者有限程序执行及其准确来源已保存；正 J3、非 Gaussian 幅度与原共形全极限仍未证明。
+
 [第十五批结果](output/batch-15.md) 在真实实倾斜下重新证明接触自平均，得到原无迹应力源与真实奇边缘预测源的压强差趋于严格正的 Gaussian 二次项；剩余二次加四次预测压强仍未控制。同一 SQ 的三针完整非线性增益被定量识别为四阶缺陷的平方能量，隐藏源接触与全部尾部已支付；正能量幅度仍未证明。原双电流删除协方差有四阶与 two-visit 精确恒等式及平均 HS 预算，真实 Gaussian 输出的 chi-square 成本仍保留。原接受几何允许固定核下优化门束树；事后免费选稀释比例则有对数发散的有限路径反例。四份主稿、四份非作者独审及原源极化连接分别保存，完整原题仍未证明。
 
 [首批结果](output/batch-01.md) 给出完整证明索引、准确前提、检查和剩余缺口。核心进展是固定 Ising 的精确辅助场表示及全分布同极限转移，以及包含二阶接触项的物理响应匹配。原始键应力与具体辅助二次应力的概率紧性被严格排除；这不排除重整化 Schwinger 插入。
@@ -54,6 +56,10 @@
 
 | 内容 | 主稿 | 独立复核 |
 | --- | --- | --- |
+| 原删除律三次访问、全实尺度矩界与真实后验三次系数 | [deletion energy](work/deletion-energy-response.md) | [deletion energy review](work/deletion-energy-review.md) |
+| 完整 Gaussian 非线性增益与三次预测器的系数一识别 | [posterior cubic energy](work/posterior-cubic-energy.md) | [posterior cubic review](work/posterior-cubic-energy-review.md) |
+| 原 native 完整 Gaussian 后增益、漂移夹界与已钉曲率 | [native gain](work/native-gain-response.md) | [native gain review](work/native-gain-review.md) |
+| 真实增长倾斜、第二层接触抽取与相对 Fisher 分解 | [metric predictor](work/metric-predictor-response.md) | [metric predictor review](work/metric-predictor-review.md) |
 | 耦合 Hessian、条件临界曲率、剪切与混合 | [anisotropic-response](work/anisotropic-response.md) | [first-batch review](work/review-first-batch.md) |
 | 键非紧性、DLR 接触、含接触 Ward 桥梁 | [ward-bridge](work/ward-bridge.md) | [first-batch review](work/review-first-batch.md) |
 | 精确 Gaussian 增广、指数局部性与全分布转移 | [auxiliary-field](work/auxiliary-field.md) | [auxiliary-field review](work/review-auxiliary-field.md) |

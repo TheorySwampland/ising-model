@@ -1,0 +1,225 @@
+{
+  "batch": 16,
+  "author": "metric_predictor",
+  "date": "2026-10-08",
+  "status": "review_ready_author_draft; independent audit in a separate object; not a final freeze",
+  "original_target_status": "OPEN",
+  "author_main": {
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/metric-predictor-response.md",
+    "bytes": 26088,
+    "lf_lines": 605,
+    "git_blob": "84ebed7ba02a307205b3fb12d39a91d4fc56560d",
+    "sha256": "00d8ad10a1f7c422136fa26da46aae38304bc4b5c9e7e805e8c5c6af24138660"
+  },
+  "fixed_repository_baseline": {
+    "ref": "7404060d9785cf63ea89bda20f6b87b621e46131",
+    "tree": "d06d87cc0e6ef25fa82b10ec5494388c10f259ff",
+    "truncated": false,
+    "tree_file": "/workspace/scratch/1b6c58997101/batch16-start-tree.json",
+    "scope": "Parent-fetched full tree; all listed research source bytes independently match. Root AGENTS independently fetched through GitHub at the same fixed ref."
+  },
+  "root_instructions": {
+    "remote": {
+      "path": "AGENTS.md",
+      "bytes": 997,
+      "lf_lines": 30,
+      "git_blob": "a25aef365903faa0f4faed1f8b6255385620b25d",
+      "sha256": "afe333ebbc3f829b825e8687cf14fe4281a03f577c9cb0444e46990ce3ec6a92"
+    },
+    "local_read_copy": {
+      "path": "AGENTS.md",
+      "bytes": 998,
+      "lf_lines": 31,
+      "git_blob": "7420ad91d0284bae8b03d6ade14b414c04de92a6",
+      "sha256": "800d88d9bd8e3b3763e1a6ab16c66efe6aec7b87a923f0382622a5b39a8b0f43"
+    },
+    "actual_reads": "Local file read first; a metadata assertion then detected one extra terminal LF in that local copy. Remote fixed-ref AGENTS was fetched and read in full, then byte-compared. Rules are identical; root file untouched.",
+    "difference": "local = exact remote + one LF",
+    "AGENTS2": "not read"
+  },
+  "read_objects": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/ENTRY.md",
+      "bytes": 5651,
+      "lf_lines": 64,
+      "git_blob": "36a0b2f966b802718a39e5f50d7f0673e1bba0a4",
+      "sha256": "17cd427a04bd1fe02f88476df3f2fc2e008336e3e61c37349fa8b334ea7f1990",
+      "fixed_ref": "7404060d9785cf63ea89bda20f6b87b621e46131",
+      "fixed_tree": "d06d87cc0e6ef25fa82b10ec5494388c10f259ff",
+      "local_matches_fixed_tree": true,
+      "read_scope": "full; target, permissions, latest batch15 continuation"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/problem.md",
+      "bytes": 2304,
+      "lf_lines": 19,
+      "git_blob": "a7f72f81c2525372171d0ae3b6470d77a32bf8c6",
+      "sha256": "31ea07693014d989d8c1ad32ee69fce36a0a9407e9978ec1e393ff2d59848a4b",
+      "fixed_ref": "7404060d9785cf63ea89bda20f6b87b621e46131",
+      "fixed_tree": "d06d87cc0e6ef25fa82b10ec5494388c10f259ff",
+      "local_matches_fixed_tree": true,
+      "read_scope": "full; complete original quantifiers"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/metric-pressure-response.md",
+      "bytes": 22892,
+      "lf_lines": 548,
+      "git_blob": "fcfc1420c0bf9fe2a6a4f53d795db6b4a767b267",
+      "sha256": "77e46b5e481e3b5e92136136ba123e7a8d55abbbdffcc22913b6df784f96c960",
+      "fixed_ref": "7404060d9785cf63ea89bda20f6b87b621e46131",
+      "fixed_tree": "d06d87cc0e6ef25fa82b10ec5494388c10f259ff",
+      "local_matches_fixed_tree": true,
+      "read_scope": "full 1-548 across bounded reads; reconstruct MT1-42, use MT8-18 and exact MT24"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/metric-pressure-review.md",
+      "bytes": 21163,
+      "lf_lines": 471,
+      "git_blob": "ceb581d1119c175906162f827d62531040e4c81b",
+      "sha256": "5e37007b8f8b59a73768071e26ee785be9a5f00e2a7de04062e3a6014e99e27c",
+      "fixed_ref": "7404060d9785cf63ea89bda20f6b87b621e46131",
+      "fixed_tree": "d06d87cc0e6ef25fa82b10ec5494388c10f259ff",
+      "local_matches_fixed_tree": true,
+      "read_scope": "full 1-471 across bounded reads; use actual mixed-law scope and reviewed local stability"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/residual-recovery-response.md",
+      "bytes": 27318,
+      "lf_lines": 633,
+      "git_blob": "b71f0f2b95d3678b6ac8c1d8764880227809c6b0",
+      "sha256": "05814747e11e9e0b43e24cdbbbea586c0760768bf7e3ba37a0a3aa25ea310b98",
+      "fixed_ref": "7404060d9785cf63ea89bda20f6b87b621e46131",
+      "fixed_tree": "d06d87cc0e6ef25fa82b10ec5494388c10f259ff",
+      "local_matches_fixed_tree": true,
+      "read_scope": "1-250 and 469-594 read directly; use RR12-13 and complete RR42-51; Gaussian reference/source chain not newly audited"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/slow-spectrum-response.md",
+      "bytes": 32691,
+      "lf_lines": 810,
+      "git_blob": "4d52eee2ad9e8e595c8a98e7dc64acbcfe6a2854",
+      "sha256": "ce9c6728219e0cfef7ab75e48a7beab877cd48cc4ec919636ece6d4230fc190e",
+      "fixed_ref": "7404060d9785cf63ea89bda20f6b87b621e46131",
+      "fixed_tree": "d06d87cc0e6ef25fa82b10ec5494388c10f259ff",
+      "local_matches_fixed_tree": true,
+      "read_scope": "1-180 read directly; only SS2 conditionally adopted in MX38; HQ/DR/EL chain not freshly audited"
+    }
+  ],
+  "primary_reading": [
+    {
+      "authors": "C. M. Fortuin, P. W. Kasteleyn, J. Ginibre",
+      "title": "Correlation Inequalities on Some Partially Ordered Sets",
+      "journal": "Communications in Mathematical Physics 22 (1971), 89-103",
+      "doi": "10.1007/BF01651330",
+      "url": "https://math.bme.hu/~balint/oktatas/perkolacio/percolation_papers/fortuin_kasteleyn_ginibre.pdf",
+      "tool_refs": [
+        "turn348search12",
+        "turn349view0"
+      ],
+      "actual_scope": "Parsed PDF lines 0-374 displayed and read: Proposition 1 statement 75-81, complete proof through 224, Boolean elementary-square criterion (3.9) 329-374. No visual-page or complete-paper audit claimed.",
+      "use": "Only finite log-supermodularity => FKG and elementary-square equivalence adopted; MX proves local curvature and original-state limit passage.",
+      "pdf_byte_hash": "not downloaded; no full-byte identity claimed"
+    }
+  ],
+  "inherited_public_input": {
+    "ADCS": "Critical nearest-neighbour plus magnetization zero and uniqueness adopted through fully read MT and its review; ADCS not reopened by this branch.",
+    "SS2": "Only conditional MX38 uses the inherited ordinary second-moment limit. New pressure, FKG, second contact and liminf statements do not use it."
+  },
+  "new_claims": [
+    {
+      "tags": "MX7-MX12",
+      "claim": "Finite-N actual derivative gives a mean-only local error and uniform relative contact pressure for every T_N=o(N^(3/2)).",
+      "boundary": "Background pressure, absolute growing error and growing CLT/Fisher not controlled."
+    },
+    {
+      "tags": "MX13-MX20",
+      "claim": "Actual odd predictor tilt remains locally attractive when local coupling tends to zero; exact nonlinear conditional field.",
+      "boundary": "No pair Hamiltonian, increasing source, GHS or DSS asserted."
+    },
+    {
+      "tags": "MX21-MX32",
+      "claim": "Actual seven-colour conditional decimation, density 1/14, explicit strictly positive chi_2 and same growing pressure bound.",
+      "boundary": "All multibody terms retained; no bounded cumulative depth cost."
+    },
+    {
+      "tags": "MX33-MX38",
+      "claim": "Sequential two-layer real pressure and unconditional variance liminf; conditional SS2 implies strict separation from first contact.",
+      "boundary": "No non-Gaussian Binder floor or zero final residual variance."
+    },
+    {
+      "tags": "MX39-MX43",
+      "claim": "Exact relative conditional Fisher quadratic inequality when predictor variance may diverge.",
+      "boundary": "Not absolute variance difference, full Renyi maximal correlation, or transfer of unbounded squares by TV."
+    }
+  ],
+  "calibration": {
+    "program": {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/batch16_metric_predictor_check.py",
+      "bytes": 15712,
+      "lf_lines": 326,
+      "git_blob": "ee2c0ebbe39b14612caa4eb8df28c3fe88cde3e1",
+      "sha256": "1d4e6f151a7a9f39a2d04d2dede7442db82047121364ed33e3cf3a5c34162fd1"
+    },
+    "output": {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/batch16_metric_predictor_check.json",
+      "bytes": 3370,
+      "lf_lines": 110,
+      "git_blob": "cd88f403dd27f3e4a348816ceb7a17b52657b037",
+      "sha256": "a30b5f7d5c45f10764e6b2a9a905230f16b04c0f5bb5519088c4b43fab7b6307"
+    },
+    "command": "uv run --offline python research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/batch16_metric_predictor_check.py",
+    "working_directory": "/workspace/scratch/1b6c58997101/ising-model",
+    "author_executions": 1,
+    "nonauthor_executions": 0,
+    "status": "PASS",
+    "counts": {
+      "actual_multibody_field": 768,
+      "exact_axial_linear_coefficient": 12,
+      "exact_colour_star_check": 8,
+      "exact_complete_source_Walsh_coefficients": 524288,
+      "exact_conditional_variance": 640,
+      "exact_innovation_reconstruction": 1536,
+      "exact_nontrivial_conditional_independence": 128,
+      "exact_original_marginal": 256,
+      "exact_pressure_derivative_formula": 6,
+      "exact_true_multibody_source_half_difference": 768,
+      "exact_uniform_polynomial_L2_floor": 2,
+      "exact_variance_tower": 6,
+      "fisher_Cauchy_bound": 18,
+      "fisher_cross_conditional_identity": 18,
+      "fkg_elementary_squares": 8960,
+      "mixed_conditional_mean": 384,
+      "mixed_conditional_mgf": 768,
+      "mixed_conditional_variance": 384,
+      "moving_derivative_Taylor_bound": 384,
+      "moving_variance_tower": 6,
+      "noninteracting_square": 2560,
+      "relative_fisher_quadratic_bound": 54
+    },
+    "largest_floating_absolute_error": 5.684341886080802e-14,
+    "floating_tolerance": 5e-11,
+    "dependencies": "Python standard library and NumPy 2.3.5; dependency availability check is not counted as a research execution.",
+    "fixture_scope": [
+      "Integer and Fraction stages are exact finite identities.",
+      "Logarithm, exponential, hyperbolic-function and real-tilt stages are floating calibrations, not certified interval arithmetic.",
+      "No numerical value of beta_c, chi_1, chi_2, kappa, q_infinity or a critical pressure is computed.",
+      "This program does not prove the infinite Gibbs or all-real-mesh results; those have analytic proofs in MX.",
+      "No earlier checker or checker output was imported or replayed."
+    ],
+    "actual_scope": "Free 4x2x2 NN graph: all 65536 configurations, 256 odd records, source locally zero-sum using true boundary degrees and centered by finite-graph mean. Complete six-star polynomial: all 2^18 exterior records for two independent traceless u basis vectors. Uniform weights used only for Walsh extraction."
+  },
+  "revision_history": [
+    {
+      "stage": "first author draft before source binding",
+      "change": "Clarified T_N*rho_N<beta before mixed-odd FKG lower bound; all log-cosh elementary coefficients must remain positive. No released predecessor."
+    }
+  ],
+  "failure_and_scope_records": [
+    "Nonconstant even signed sources cannot be coordinatewise increasing; FKG gives no automatic predictor pressure bound.",
+    "Reusing the original NN tanh field after decimation would change the actual marginal model.",
+    "Growing relative contact pressure neither controls the background nor justifies uniform second differentiation.",
+    "Relative Fisher normalization retains the unknown prediction variance scale."
+  ],
+  "independent_review_status": "Parent notified; no independent PASS claimed in this author index.",
+  "writes_scope": "Only new files in own unit; no frozen prior/navigation/other-unit edits, commits or Forum actions."
+}

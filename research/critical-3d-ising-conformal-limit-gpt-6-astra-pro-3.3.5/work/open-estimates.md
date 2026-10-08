@@ -848,6 +848,52 @@ hard-minus-Gaussian 的避免集负平方项不能省略。
 预先固定的离散先验可支付选择代价。并行门可使真实捕获大而细路径容量小，
 故容量不能未经证明充当捕获的同阶必要量；实际临界原平均中的宏观质量仍待估。
 
+### 4.37 原删除律的三次能量恒等式与正幅度门槛
+
+[DE](deletion-energy-response.md) 和 [非作者复核](deletion-energy-review.md) 将 §4.35 的三次访问候选推进为原 Q_XY 上的精确恒等式：
+\[
+ E[m^3+3m\Gamma+6T]=(6\Phi_3+\mathcal U_3)/V_{XY},
+ \quad \mathcal U_3=\sum_{ijk}q_iq_jq_k U_X(i,j,k)U_Y(i,j,k).
+\]
+全部有序重复标签、原端点权和物理标记根均保留。U_X 的树上界给 0≤𝒰3≤4Φ3；正剖面控制继而给所有实尺度、有限删孔及保留固定端点的前三阶质量矩界 (1,2,10)。实际无限非局部标记律按固定 R 的 ID 限序接入，没有把 finite-hole 收敛当作自动的连通分量连续性。
+
+同一式把原删除质量与 Γ、T 的联合响应接到 J3，另给全实尺度 J3≤2/3；严格正下界仍需原模型机制。纯六链上界在本批既未证明，也未反驳。真实 Gaussian 的三次有限系数已识别；对 Xi 的 Taylor 余项没有新增尺度统一控制。
+
+### 4.38 完整 Gaussian 增益的三次主项已识别，能量仍可能趋零
+
+[PE](posterior-cubic-energy.md) 和 [独审](posterior-cubic-energy-review.md) 复用 PC/PT/SW/GLM，在同一 SQ、L=1+log R、α≤c/√L 时给
+\[
+ \left|\frac{A_G}{\alpha^3V}-J_3\right|
+ +\frac{E|m-\ell_{\rm lin}-C|^2}{\alpha^3V}
+ \le C_0[\alpha\sqrt L\,J_3+\alpha^2L^2].
+\]
+常数可合并；两个单独估计及 Hermite C 的精确定义见 PE8–9。任意预先指定 α_R L→0 因而保留系数一，并接到 TE 的同 SQ K3。这里是全部 Gaussian 坐标和实际输出均方，先保留 chaos 正交再改变似然权。
+
+下一门槛是 J3 的严格正幅度或一个可测正见证。该定理没有固定正 α、所有实 R 或完整 native/erasure 非线性增益的等式；不能通过重选有利子列制造正能量。
+
+### 4.39 真实 native 增益的漂移预算与已钉曲率
+
+[GN](native-gain-response.md) 和 [独审](native-gain-review.md) 在原单 current odd 记录、全部 Gaussian 坐标下给
+\[
+ -2\rho J(t)\le J'(t)\le D(t)-I(t)\le\rho g(t),
+ \qquad
+ e^{-2t}j_R\le J_R(t)/V_R\le j_R+t-1+e^{-t}
+\]
+后式采用原 Gaussian 剖面的 ρ≤1，对全部实 R 和 t≥0 成立。初值上界仍为 j_R≤2δ_R−δ_R²；没有从上界推出正 j_R。零时曲率分解保留 hard 条件三阶 cumulant 的平方，单针也带附加的两点乘积项，不能直接替换成 TE/PE 的 unpinned J3。
+
+实际原生 gain 的全局单调性、正初值及尺度统一第三导数／Taylor 余项仍未证明；固定 R 的粗余项随原源总质量增长。新上界改善旧 NG 最后一个标量式，不宣称压过旧的全部矩阵式。
+
+### 4.40 两层真实度量接触后仍须控制剩余压强
+
+[MX](metric-predictor-response.md) 和 [root 独审](metric-predictor-review.md) 把 MT 的真实接触识别扩展到任何 T_N=o(N^(3/2)) 的增长弱倾斜窗口，并在真实奇边缘再消去一个七色类，得到显式 χ2>0：
+\[
+ \log\mu e^{sF_N}=\log\mu e^{sM_{1,N}}
+       +\tfrac12s^2(\chi_1+\chi_2)+o(1)
+\]
+对固定实 s。增长参数版是除以二次参数后的相对误差趋零，不能写成增长窗口中的绝对 o(1)。两层精确方差塔还给无条件 liminf Var(F_N)≥χ1+χ2；SS2 只用于识别残余方差密度，不用来先证明它消失。
+
+原奇边缘的局部真实 FKG 核已检查，但源是非平凡偶函数，不能据此推出源的单调性或压强上界。残余 M1 的两个符号实压强／其慢谱预算仍待估。Fisher 交叉界是相对于残余方差的解耦，不是未证明的绝对小协方差，也不是全 Rényi 解耦。
+
 ## 5. 与完整原题逐项对照
 
 | 原题要求 | 本单元已经提供 | 尚未提供 |
@@ -890,3 +936,5 @@ hard-minus-Gaussian 的避免集负平方项不能省略。
 第十四批新增失败边界：相对各自线性基准的非线性增益没有坐标删除单调性；小偶装饰不逐点控制抽稀距离；实际 signed Gaussian 小核不推出常数一 Ising 压强支配；原奇子格边缘有多体相互作用，不能重复近邻 pair 的独立消去。晚到 matched-reference 固定强度完整尾已核读，后续需原可测正见证而非重复同类上界。
 
 第十五批新增：事后免费选择稀释核在合法有限路径条件类中有无界对数损失；固定核下的树优化不受这个反例排除。被删 Gaussian 坐标的纯噪声不能换成公平 spin 信号，hard/Gaussian 的负平方不能省略，Gaussian 协方差 KL 不控制真实输出 χ²。完整两针背景与其乘积的条件方差不同，三针简写必须保留前者。真实弱多体 DLR 稳定不蕴含全局源压强有界；有限单 star 的 Walsh 范数也不能直接迭代到真实多体边缘。主稿、独审及冻结前报告修正分别保留准确范围。
+
+第十六批继续保留以下边界：原 Q_XY 不能换成 double-vacuum root law，原 single-current odd native 也不是 Q_X；删除协方差差逐项非负不等于矩阵半正定；三次访问的正四阶能量不能从六链中无代价丢掉；finite-R 的似然 Taylor 不能未经一致性扩大到临界尺度；同一 SQ 的任意弱强度计划仍不是全实尺度定理；真实已钉三阶曲率不能换成 unpinned 四阶平方；局部 FKG、增长参数相对误差和两层正接触均不提供剩余多体压强上界。对应证明、未闭合尝试和有限校准见 DE/PE/GN/MX 及其独审。这些限制不构成原题反证。

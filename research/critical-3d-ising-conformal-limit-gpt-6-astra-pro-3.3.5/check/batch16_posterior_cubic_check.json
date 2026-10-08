@@ -1,0 +1,308 @@
+{
+  "status": "PASS",
+  "scope": "finite original Ising priors; no critical or interval certification",
+  "author_execution": 1,
+  "exact_fixtures": [
+    {
+      "name": "one_spin",
+      "spins": 1,
+      "observed": [
+        0
+      ],
+      "spin_configurations": 2,
+      "Lambda": 64,
+      "posterior_coeff_alpha_1": "1/64",
+      "posterior_coeff_alpha_2": "-1/4096",
+      "posterior_coeff_alpha_3": "5/786432",
+      "cubic_square_coefficient": "1/393216",
+      "V": "1",
+      "J_finite": "1/393216",
+      "ordered_cubic_entries": 1,
+      "relative_source_checks": 3,
+      "exact_status": "PASS"
+    },
+    {
+      "name": "edge",
+      "spins": 2,
+      "observed": [
+        0,
+        1
+      ],
+      "spin_configurations": 4,
+      "Lambda": 64,
+      "posterior_coeff_alpha_1": "725/576",
+      "posterior_coeff_alpha_2": "-8987/110592",
+      "posterior_coeff_alpha_3": "60865/7077888",
+      "cubic_square_coefficient": "35495/10616832",
+      "V": "59/3",
+      "J_finite": "35495/208797696",
+      "ordered_cubic_entries": 8,
+      "relative_source_checks": 24,
+      "exact_status": "PASS"
+    },
+    {
+      "name": "path3",
+      "spins": 3,
+      "observed": [
+        0,
+        1,
+        2
+      ],
+      "spin_configurations": 8,
+      "Lambda": 64,
+      "posterior_coeff_alpha_1": "1975/1152",
+      "posterior_coeff_alpha_2": "-17501/147456",
+      "posterior_coeff_alpha_3": "749947/56623104",
+      "cubic_square_coefficient": "425879/84934656",
+      "V": "25",
+      "J_finite": "425879/2123366400",
+      "ordered_cubic_entries": 27,
+      "relative_source_checks": 81,
+      "exact_status": "PASS"
+    },
+    {
+      "name": "triangle3",
+      "spins": 3,
+      "observed": [
+        0,
+        1,
+        2
+      ],
+      "spin_configurations": 8,
+      "Lambda": 64,
+      "posterior_coeff_alpha_1": "14475/7688",
+      "posterior_coeff_alpha_2": "-1028061/7626496",
+      "posterior_coeff_alpha_3": "116902641/7565484032",
+      "cubic_square_coefficient": "21905979/3782742016",
+      "V": "820/31",
+      "J_finite": "21905979/100059627520",
+      "ordered_cubic_entries": 27,
+      "relative_source_checks": 81,
+      "exact_status": "PASS"
+    },
+    {
+      "name": "square_hidden",
+      "spins": 4,
+      "observed": [
+        0,
+        1,
+        2
+      ],
+      "spin_configurations": 16,
+      "Lambda": 64,
+      "posterior_coeff_alpha_1": "463155/170528",
+      "posterior_coeff_alpha_2": "-150227071/796706816",
+      "posterior_coeff_alpha_3": "77721910841/3722214244352",
+      "cubic_square_coefficient": "14243949361/1861107122176",
+      "V": "3974/73",
+      "J_finite": "14243949361/101315612377088",
+      "ordered_cubic_entries": 27,
+      "relative_source_checks": 81,
+      "exact_status": "PASS"
+    },
+    {
+      "name": "star_hidden",
+      "spins": 4,
+      "observed": [
+        1,
+        2,
+        3
+      ],
+      "spin_configurations": 16,
+      "Lambda": 64,
+      "posterior_coeff_alpha_1": "86549/20736",
+      "posterior_coeff_alpha_2": "-3900253/11943936",
+      "posterior_coeff_alpha_3": "43830637/1146617856",
+      "cubic_square_coefficient": "10878947/859963392",
+      "V": "487/9",
+      "J_finite": "10878947/46533574656",
+      "ordered_cubic_entries": 27,
+      "relative_source_checks": 81,
+      "exact_status": "PASS"
+    },
+    {
+      "name": "diamond_tail",
+      "spins": 5,
+      "observed": [
+        0,
+        2,
+        4
+      ],
+      "spin_configurations": 32,
+      "Lambda": 64,
+      "posterior_coeff_alpha_1": "529389/682112",
+      "posterior_coeff_alpha_2": "-108096083/6373654528",
+      "posterior_coeff_alpha_3": "31902058061/59555427909632",
+      "cubic_square_coefficient": "4862007199/29777713954816",
+      "V": "5024/73",
+      "J_finite": "4862007199/2049359382315008",
+      "ordered_cubic_entries": 27,
+      "relative_source_checks": 81,
+      "exact_status": "PASS"
+    },
+    {
+      "name": "cube_three_observed",
+      "spins": 8,
+      "observed": [
+        0,
+        3,
+        7
+      ],
+      "spin_configurations": 256,
+      "Lambda": 64,
+      "posterior_coeff_alpha_1": "1929008/151875",
+      "posterior_coeff_alpha_2": "-1405053899/1230187500",
+      "posterior_coeff_alpha_3": "8168403982639/53144100000000",
+      "cubic_square_coefficient": "1336194986227/26572050000000",
+      "V": "124544/675",
+      "J_finite": "1336194986227/4902799104000000",
+      "ordered_cubic_entries": 27,
+      "relative_source_checks": 81,
+      "exact_status": "PASS"
+    }
+  ],
+  "summary": {
+    "graphs": 8,
+    "spin_configurations": 342,
+    "posterior_series_checks": 24,
+    "ordered_cubic_entries": 171,
+    "relative_source_checks": 513,
+    "floating_models": 3,
+    "floating_strengths_per_model": 4,
+    "floating_quadrature_orders": [
+      28,
+      40
+    ],
+    "maximum_quadrature_order_difference": 6.884683795282953e-18
+  },
+  "floating": [
+    {
+      "name": "one_spin",
+      "orders_compared": [
+        28,
+        40
+      ],
+      "rows_order40": [
+        {
+          "alpha": 0.5,
+          "advantage_over_alpha3_V": 2.4469680036055207e-06,
+          "J_finite_exact_as_float": 2.5431315104166665e-06,
+          "signed_energy_error": -9.616350681114585e-08,
+          "posterior_cubic_L2_error_over_alpha3_V": 3.1025662281203048e-09,
+          "output_mass_error": 0.0
+        },
+        {
+          "alpha": 0.25,
+          "advantage_over_alpha3_V": 2.4942692220440257e-06,
+          "J_finite_exact_as_float": 2.5431315104166665e-06,
+          "signed_energy_error": -4.886228837264078e-08,
+          "posterior_cubic_L2_error_over_alpha3_V": 7.891736356551729e-10,
+          "output_mass_error": 2.220446049250313e-16
+        },
+        {
+          "alpha": 0.125,
+          "advantage_over_alpha3_V": 2.518500088233238e-06,
+          "J_finite_exact_as_float": 2.5431315104166665e-06,
+          "signed_energy_error": -2.4631422183428372e-08,
+          "posterior_cubic_L2_error_over_alpha3_V": 1.9903681389863008e-10,
+          "output_mass_error": 0.0
+        },
+        {
+          "alpha": 0.0625,
+          "advantage_over_alpha3_V": 2.5307650641266034e-06,
+          "J_finite_exact_as_float": 2.5431315104166665e-06,
+          "signed_energy_error": -1.2366446290063173e-08,
+          "posterior_cubic_L2_error_over_alpha3_V": 4.9980504115013995e-11,
+          "output_mass_error": 2.220446049250313e-16
+        }
+      ]
+    },
+    {
+      "name": "path3",
+      "orders_compared": [
+        28,
+        40
+      ],
+      "rows_order40": [
+        {
+          "alpha": 0.5,
+          "advantage_over_alpha3_V": 0.00017016092726066467,
+          "J_finite_exact_as_float": 0.00020056783417124807,
+          "signed_energy_error": -3.040690691058341e-05,
+          "posterior_cubic_L2_error_over_alpha3_V": 4.304410978565461e-06,
+          "output_mass_error": -1.1102230246251565e-16
+        },
+        {
+          "alpha": 0.25,
+          "advantage_over_alpha3_V": 0.00018434410452402604,
+          "J_finite_exact_as_float": 0.00020056783417124807,
+          "signed_energy_error": -1.6223729647222033e-05,
+          "posterior_cubic_L2_error_over_alpha3_V": 1.1514293656485448e-06,
+          "output_mass_error": -1.1102230246251565e-16
+        },
+        {
+          "alpha": 0.125,
+          "advantage_over_alpha3_V": 0.00019217301707495196,
+          "J_finite_exact_as_float": 0.00020056783417124807,
+          "signed_energy_error": -8.394817096296116e-06,
+          "posterior_cubic_L2_error_over_alpha3_V": 2.984632388369143e-07,
+          "output_mass_error": 2.220446049250313e-16
+        },
+        {
+          "alpha": 0.0625,
+          "advantage_over_alpha3_V": 0.00019629569118013093,
+          "J_finite_exact_as_float": 0.00020056783417124807,
+          "signed_energy_error": -4.2721429911171454e-06,
+          "posterior_cubic_L2_error_over_alpha3_V": 7.602843810341602e-08,
+          "output_mass_error": 2.220446049250313e-16
+        }
+      ]
+    },
+    {
+      "name": "star_hidden",
+      "orders_compared": [
+        28,
+        40
+      ],
+      "rows_order40": [
+        {
+          "alpha": 0.5,
+          "advantage_over_alpha3_V": 0.00019624848532746864,
+          "J_finite_exact_as_float": 0.00023378704688867648,
+          "signed_energy_error": -3.7538561561207846e-05,
+          "posterior_cubic_L2_error_over_alpha3_V": 5.570885149828184e-06,
+          "output_mass_error": 2.220446049250313e-16
+        },
+        {
+          "alpha": 0.25,
+          "advantage_over_alpha3_V": 0.0002137083629018452,
+          "J_finite_exact_as_float": 0.00023378704688867648,
+          "signed_energy_error": -2.007868398683129e-05,
+          "posterior_cubic_L2_error_over_alpha3_V": 1.490182289680252e-06,
+          "output_mass_error": 2.220446049250313e-16
+        },
+        {
+          "alpha": 0.125,
+          "advantage_over_alpha3_V": 0.00022338393863004992,
+          "J_finite_exact_as_float": 0.00023378704688867648,
+          "signed_energy_error": -1.0403108258626566e-05,
+          "posterior_cubic_L2_error_over_alpha3_V": 3.862837782554308e-07,
+          "output_mass_error": -1.1102230246251565e-16
+        },
+        {
+          "alpha": 0.0625,
+          "advantage_over_alpha3_V": 0.00022848932973998712,
+          "J_finite_exact_as_float": 0.00023378704688867648,
+          "signed_energy_error": -5.297717148689365e-06,
+          "posterior_cubic_L2_error_over_alpha3_V": 9.84017633053315e-08,
+          "output_mass_error": 2.220446049250313e-16
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Finite Lambda=64 is not the critical Gaussian lambda_R.",
+    "Quadrature differences are floating checks, not certified integration bounds.",
+    "Asymptotic SQ and countable-record estimates are proved analytically in PE."
+  ]
+}
