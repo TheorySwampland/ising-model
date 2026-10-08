@@ -1,0 +1,295 @@
+{
+  "unit": "Ising 3.3.1",
+  "batch": "P26",
+  "reviewer": "/root/p26_review",
+  "completed_utc": "2026-10-08T23:09:12Z",
+  "verdict": "PASS — bounded exact assembly snapshot only",
+  "required_corrections": [],
+  "independence": "Reviewer did not author or contribute new mathematical steps to the five proofs or root assembly; earlier five-proof review remains unchanged.",
+  "reviewed_files": [
+    {
+      "bytes": 10441,
+      "literal_lf": 70,
+      "sha256": "02f26f05d487d25c0d6edf72dc4af877ed86ff443d9c7bb711366a2a260ffb29",
+      "git_blob": "489fc6da27d72cea04b40ca5ce5be2fef1922d8c",
+      "path": "ENTRY.md",
+      "read_scope": "Complete file"
+    },
+    {
+      "bytes": 3261,
+      "literal_lf": 43,
+      "sha256": "9b511ea0539a260a247d62ebb19e91c1b777fe7f01340e51a18222345ca10de8",
+      "git_blob": "843ceff9876d2106b31dba12e8b3c35616f0312e",
+      "path": "README.md",
+      "read_scope": "Complete file"
+    },
+    {
+      "bytes": 27885,
+      "literal_lf": 265,
+      "sha256": "5b7958ec78490169eeea309a66fd388e0e589c830fa66fa4163d20b30b5e1563",
+      "git_blob": "22465ede8047b3fd197dc1f230a31cf1036f298b",
+      "path": "work/continuation-frontier-p26-2026-10-08.md",
+      "read_scope": "Complete file"
+    },
+    {
+      "bytes": 10657,
+      "literal_lf": 135,
+      "sha256": "97244de38b434593e7d10a56483fcafb9e01623e28a753638f9e8b27c7a63112",
+      "git_blob": "e033941ad0543db24f41eed97814a340614db2e9",
+      "path": "output/ns-prefix-capacity-continuation-2026-10-08.md",
+      "read_scope": "Complete file"
+    },
+    {
+      "bytes": 339683,
+      "literal_lf": 5324,
+      "sha256": "dd2677280e3636d310da41d6e93234b9f23b399494559b2aa3afc9bc668806c7",
+      "git_blob": "aa74d72210cb763712c3ec1d510d67c98351065e",
+      "path": "input/research-plan.json",
+      "read_scope": "Complete nine new claims, four new sources, six new records, current_route, coverage and five obligation entries; other historical fields not fully reread."
+    },
+    {
+      "bytes": 8446,
+      "literal_lf": 114,
+      "sha256": "dba29ff73cfb6d6c84ecfe964f996944b832aa57b7183e3ec271220302ba9037",
+      "git_blob": "426d66dc1f1ecfbacc81942944b9a2859851bd34",
+      "path": "input/sources/ns-conditional-prefix-information.json",
+      "read_scope": "Complete file"
+    },
+    {
+      "bytes": 9524,
+      "literal_lf": 125,
+      "sha256": "918b55b1014840c31678d340ff2d75abdc7a67cdf24ddc0e70620453e01dd6cc",
+      "git_blob": "d4a17c494f5ef2c6790482a94d28a14ca435cb07",
+      "path": "input/sources/all-real-native-capacity-and-ns-stop.json",
+      "read_scope": "Complete file"
+    },
+    {
+      "bytes": 14156,
+      "literal_lf": 248,
+      "sha256": "82e9cb2a89a20331450983b82e2b7192347a9ffc86fcd71b557c6990e403932d",
+      "git_blob": "5765a22545c0df5148bd614c481cf9c8d6b9fe8a",
+      "path": "input/sources/frontier-p26-readonly-intake.json",
+      "read_scope": "Complete file"
+    },
+    {
+      "bytes": 3406,
+      "literal_lf": 49,
+      "sha256": "e5bcdb50cb8178668b107a32a374e1078165211345e650829c7c91ef079cb76d",
+      "git_blob": "7d0072ea8fc8e034cf6d1426770305c9355453e3",
+      "path": "input/sources/gaussianizing-rung-majorant-obstruction.json",
+      "read_scope": "Complete file"
+    },
+    {
+      "bytes": 4020,
+      "literal_lf": 58,
+      "sha256": "96a0779a63e452238ac813ba0bdb68907307c46583ac37bb30a07bc87a24c4c8",
+      "git_blob": "494acc40c174bdf7504ddf3fa73fd2399be319b9",
+      "path": "input/sources/absolute-rung-clock-majorant.json",
+      "read_scope": "Complete file"
+    },
+    {
+      "bytes": 7976,
+      "literal_lf": 106,
+      "sha256": "2c2894000a1983c4366406f6593bed7d796b6d030e813a66f6297e2d66038202",
+      "git_blob": "f917968e08e60e6be5dc6a392f11771c2e647d27",
+      "path": "input/sources/initial-allocation-source-tensor.json",
+      "read_scope": "Complete file"
+    }
+  ],
+  "plan_baseline_comparison": {
+    "baseline_commit": "3a3508a4335e81173eb42b3517cce6b2e4fddad2",
+    "baseline_plan_git_blob": "0c7299c0700d70c3780a5a3210dddc4d082a6c0d",
+    "original_plan_content_read_scope": "Current-route strings, claim/source IDs and record proof-path counts only; no new whole old-plan proof audit.",
+    "route_exact_string_equal": {
+      "active": true,
+      "challenger": true,
+      "parked": true,
+      "next": false
+    },
+    "new_claim_ids": [
+      "ALL_REAL_ORIGINAL_ODD_COMPONENT_CAPACITY_QUANTILE",
+      "CRITICAL_NS_NATIVE_POINTWISE_CAPTURE_BRIDGE_FAILURE",
+      "ORIGINAL_RESPONSE_FOUR_MARK_PRIOR_LP",
+      "ORIGINAL_NS_CONDITIONAL_PREFIX_INFORMATION",
+      "ORIGINAL_NS_MACRO_SECTOR_PREFIX_SEPARATION",
+      "INITIAL_ALLOCATION_COMPLETE_FOURTH_SOURCE_TENSOR",
+      "INITIAL_ALLOCATION_FOURTH_POSTERIOR_DERIVATIVE",
+      "ABSOLUTE_RUNG_MAJORANT_TIME_OBSTRUCTION",
+      "CONNECTED_SMALL_DEFICIT_RUNG_MAJORANT_OBSTRUCTION"
+    ],
+    "removed_claim_ids": [],
+    "new_source_ids": [
+      "PEER_NATIVE_ALL_REAL_BUBBLE_INPUTS",
+      "PEER_H_SOURCE_RESPONSE_MARK_LOCALIZATION",
+      "PEER_INITIAL_ALLOCATION_TENSOR_IDENTITIES",
+      "FINITE_SYLVESTER_SIXTH_SIGN"
+    ],
+    "removed_source_ids": [],
+    "new_record_proofs": [
+      "work/ns-conditional-prefix-information.md",
+      "work/all-real-native-capacity-and-ns-stop.md",
+      "work/initial-allocation-source-tensor.md",
+      "work/absolute-rung-clock-majorant.md",
+      "work/gaussianizing-rung-majorant-obstruction.md",
+      "work/continuation-frontier-p26-2026-10-08.md"
+    ],
+    "removed_record_proofs": []
+  },
+  "prepared_snapshot": {
+    "manifest_identity": {
+      "bytes": 8304,
+      "literal_lf": 224,
+      "sha256": "f62a01c714cb4c3536282047fed7db9ba284699ba4a7678c8166fc3c38e7d4cb",
+      "git_blob": "a6e5a08fbae2c9ebcf97a56cae928b5bafb78df9"
+    },
+    "paths": 37,
+    "new_paths": 32,
+    "existing_paths": 5,
+    "all_paths_in_own_unit": true,
+    "all_37_actual_blobs_match": true,
+    "read_boundary": "Prepared object identities only, not final remote tree or concurrency verification."
+  },
+  "source_identity_checks": {
+    "occurrences_checked": 49,
+    "mismatches": [],
+    "meaning": "Byte/LF/SHA256/Git blob identity only; no mathematical test."
+  },
+  "ten_peer_raw_archives": [
+    {
+      "path": "input/peer-audits/p26-peer-ck.md.txt",
+      "same_bytes": true,
+      "sha256": "2a3c6eef0db2f492692cfa6b7361482433ebbaad7b013b422488c223f8add4f5",
+      "git_blob": "4b31d0e121b4678328a042b8ca4518afc62bb4b0"
+    },
+    {
+      "path": "input/peer-audits/p26-peer-td.md.txt",
+      "same_bytes": true,
+      "sha256": "ffa08da999f7ac7efa0dbc572bfb8f99f0e8731968cd338e4b5ccf221f658dc5",
+      "git_blob": "b6ec61138ded51f671da8538cf6f76382b84dc97"
+    },
+    {
+      "path": "input/peer-audits/p26-peer-ch.md.txt",
+      "same_bytes": true,
+      "sha256": "371ca7e76cfa575fad2216940cf4a22104cd8380dac88215b396524ffcbcdb38",
+      "git_blob": "2092664a4f92bd0e8a9a8c99f626ee2b6b4ebce8"
+    },
+    {
+      "path": "input/peer-audits/p26-peer-si.md.txt",
+      "same_bytes": true,
+      "sha256": "cc513f95c1aa277bbff661b18afa5faf133e95337eb120a6fe42234b33cd861f",
+      "git_blob": "becb8266abde40fff2979ad84a434fcd7245574d"
+    },
+    {
+      "path": "input/peer-audits/p26-peer-smc.md.txt",
+      "same_bytes": true,
+      "sha256": "2161dbbbcf04a53a565ff8436ecd37df0d5dd6b11e3b1c132d70b44ddb1e71a1",
+      "git_blob": "a2945c8e5a903866bf181d972cb46f701180bded"
+    },
+    {
+      "path": "input/peer-audits/p26-peer-spc.md.txt",
+      "same_bytes": true,
+      "sha256": "ff6048c3f9b8a675bbc1d02ac1132d7275890c8bcfe02e0288554c952b44bcc1",
+      "git_blob": "950e634ffc6b50741c7e857a4304aa2934ba6e39"
+    },
+    {
+      "path": "input/peer-audits/p26-peer-ct.md.txt",
+      "same_bytes": true,
+      "sha256": "af683cb597eceaf8fd0f9831100f8cd7b74166b2605d811bdd69bd948ba1336c",
+      "git_blob": "2b6493be12992cd915ec327625fee959b443fab1"
+    },
+    {
+      "path": "input/peer-audits/p26-peer-pt.md.txt",
+      "same_bytes": true,
+      "sha256": "be5bb8983baa2acb4712899459051ad18fad4468134a089de82aede881531edf",
+      "git_blob": "5586b35a10d8bdb0cb18f779bf27400ae2d91c76"
+    },
+    {
+      "path": "input/peer-audits/p26-peer-pr.md.txt",
+      "same_bytes": true,
+      "sha256": "dd15826880b758d6d8239fcc6367b16e1829e8d6b7734324048b3125aee99b56",
+      "git_blob": "b3467f8c0cd1e6358ab90ff813c07cbc6deb561c"
+    },
+    {
+      "path": "input/peer-audits/p26-peer-sl.md.txt",
+      "same_bytes": true,
+      "sha256": "5e9c90bb3e6d58fd3e76e1b45ace3b028603f59f6a26406e391f4601239a2616",
+      "git_blob": "db2694e4501e952f2ca0040b5a9801267053cbd4"
+    }
+  ],
+  "five_proofs_and_frozen_mathematical_review": [
+    {
+      "path": "work/all-real-native-capacity-and-ns-stop.md",
+      "same_bytes": true,
+      "sha256": "fa4523e0982ae870d942f80a861e8edfee250ac0cffd5f33aea9e0355daa93a8",
+      "git_blob": "5c01810c9d1592c487be6af663743bb80646b3a1"
+    },
+    {
+      "path": "work/ns-conditional-prefix-information.md",
+      "same_bytes": true,
+      "sha256": "c95d057fcb94b351d8d6137bc276bf5fb9b77c7d856ed52b22afcb0b89d740fb",
+      "git_blob": "4bfd30235d994c7bf39717ea43abd9be8f0f9048"
+    },
+    {
+      "path": "work/initial-allocation-source-tensor.md",
+      "same_bytes": true,
+      "sha256": "d671372a08f6c6de46a86ecef0a3c9c0bcf5d93c12dba838b2956a60f71481b0",
+      "git_blob": "e6617f037356d89b16bc8fe6c332a31706cdd041"
+    },
+    {
+      "path": "work/absolute-rung-clock-majorant.md",
+      "same_bytes": true,
+      "sha256": "4bf5fa508b07c56137f02fb242a9db54e2ea4f1ce01df98f5b37ac009ac4ce9b",
+      "git_blob": "9388849c27b03c491e7fb77546481e4ef7a82d4f"
+    },
+    {
+      "path": "work/gaussianizing-rung-majorant-obstruction.md",
+      "same_bytes": true,
+      "sha256": "52d95fde4ad5dc63da0c9e44d7d6b05a6a05a296a53833866a6143a7618373c4",
+      "git_blob": "2b254bd582e49406cb69fd22edf70e6941eb95fe"
+    },
+    {
+      "path": "work/review-p26-source-capacity-information.md",
+      "same_bytes": true,
+      "sha256": "c5f7ccee6f86c6844bc603ed09a732eaf1296876cb8b31981692f76dbc0027bc",
+      "git_blob": "f911984d31a3b5fb84ea8b353ae3f05d742b2e80"
+    }
+  ],
+  "scope_findings": [
+    "Original fixed-power all-real full-field target and all O1–O5 remain open.",
+    "IP is a same-H necessary conditional-prefix information lower bound, with fixed positive-mass sectors and equalized-mark TV; IP27? upper bound remains unproved.",
+    "AN all-real native-S threshold may vanish; actual critical circuit disproves only the pointwise bridge and is exponentially rare with already bounded near-neighbor source response.",
+    "QL bounds initial tensors and derivatives, without a uniform positive-time remainder or positive actual spatial signal.",
+    "SG/RG refute only the stated absolute-rung majorant estimate on varying-coupling finite paths, not the actual posterior or fixed critical cubic model.",
+    "Active, challenger and parked route strings are exactly unchanged from the immutable old plan. The sole challenger retains original unconditioned plane-count q and outer-volume-before-R-before-L order.",
+    "Thirteen-unit inventory is explicitly bounded. Navigation-only, complete selected proof and inherited primary-source scopes are separated.",
+    "Root primary-reading scope is attributed and bounded, not upgraded to this reviewer reading a primary PDF or whole paper.",
+    "Five proof freezes and the full mathematical review are unmodified, and all ten adopted peer archives match the previously reviewed complete bytes."
+  ],
+  "operational_validation": {
+    "reviewer_reran_checker": false,
+    "reviewer_ran_mathematical_program": false,
+    "root_reported_only": {
+      "consistency_write": "PASS after evidence_status formatting repair",
+      "files": 1189,
+      "pins": 644,
+      "paths": 649,
+      "negative_controls": 13
+    },
+    "reviewed_report_state": "Validation and publication blocks explicitly pending; later actual result footer not reviewed."
+  },
+  "excluded_from_verdict": [
+    "Unselected historical research-plan bodies and a whole-repository proof audit",
+    "Fresh proof adoption of navigation-only or later peer manuscripts",
+    "Four root-reported post-snapshot intake-provenance additions and updated receipt JSON",
+    "Later validation or publication footer changes",
+    "Final remote parent/lease, content commit, non-forced update, readbacks and receipt",
+    "Any proof of a positive original amplitude or closure of O1–O5"
+  ],
+  "writes": "Scratch snapshots, identity records and this separate bounded review only; no repository or remote mutation.",
+  "companion_markdown_identity": {
+    "bytes": 12189,
+    "literal_lf": 73,
+    "sha256": "b81fd91846c88a3164c06488042583fb9a98d75c20cd9f42d03ae29378e62d36",
+    "git_blob": "7b4e1a12a29ec2edc8495036e5b521ca9d062ba1"
+  }
+}

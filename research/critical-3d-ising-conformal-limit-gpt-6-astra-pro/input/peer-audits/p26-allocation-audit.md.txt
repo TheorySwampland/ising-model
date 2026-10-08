@@ -1,0 +1,336 @@
+# P26 bounded allocation audit and the initial fourth source tensor
+
+Ising 3.3.1; bounded contributor task by `p26_allocation`. All repository and
+peer material was read-only. This report and its source cache are scratch files.
+Peer 3.3.6 is read at `3a3508a4335e81173eb42b3517cce6b2e4fddad2`; the already
+adopted defect clock proof is read at its own frozen source
+`96a3713d1d218cd7ff91208f6275fdaed3a4d859`.
+
+## Finding
+
+No defect was found in the own unit's repaired fourth-order coupling comparison.
+The new 3.3.6 caution concerns the same CJN auxiliary-lemma failure already
+recorded in the own Oct 4 reassessment. It does not address the independently
+proved four-state clock comparison which now supports `RAW_MONOTONICITY`.
+The requested peer thermal derivative M4 is, in fact, an immediate instance of
+that existing clock theorem. Its finite normalized-current comparison MA10 and
+the weaker positive rank-one sum MA11 follow as consequences.
+
+Combining that already adopted theorem with the new peer tensor algebra and its
+separate sixth-sign input gives the following **cross-unit composition**:
+
+\[
+ \|L\|_{\rm HS}^2\le2304 A,
+ \qquad V_m''''(0)\le2496 A.                         \tag{AT1}
+\]
+
+The constants and conditional algebra originate in 3.3.6 TD18–TD19, not in this
+report. The new useful step is supplying its isolated M4 input by the independent
+clock proof. This is an initial-time, finite-window theorem uniform in graph,
+source and window under the stated covariance normalization. It also applies at
+each fixed critical summable source and finite window. It does not provide a
+uniform positive-time Taylor remainder, positive source coefficient, or original
+fourth amplitude. No peer file is to be relabelled or edited.
+
+## Exact input and reading scope
+
+Every source in the following table was fetched at the indicated immutable
+revision and its full displayed mathematical proof read. Local cache bytes were
+independently hashed and match the returned Git blobs. Paths below are relative
+to the named unit's root.
+
+| Unit / path | Git blob | Used proof |
+|---|---|---|
+| defect `work/signed-energy-product.md` | `4b31d0e121b4678328a042b8ca4518afc62bb4b0` | Complete text; (2)–(16) independently reconstructed; later current and signed-state corollaries not needed |
+| defect `msg/signed-energy-product-review.md` | `ea7d2b39e8d9b95ac7eef359b0dc595babf773ef` | Complete review read; its label is not the proof |
+| defect `msg/clock-comparison-review.md` | `cf6744266139ccba8e8817be3c98dc5d2c19c6a8` | Complete review read; normalization and covering independently reconstructed |
+| 3.3.6 `work/source-cumulant-thermal-decomposition.md` | `b6ec61138ded51f671da8538cf6f76382b84dc97` | Complete TD1–TD20 and fixed-critical passage |
+| 3.3.6 `work/fourth-ursell-derivative-attempt.md` | `24e0489e885a14856d69f0f2dc5839e1ecd1703b` | Complete MA1–MA11, including normalization and repeated labels |
+| 3.3.6 `work/source-cumulant-repeated-indices.md` | `143e1beeae1e1694131c982a31696cbaabc4e0e1` | Complete RN1–RN5 |
+| 3.3.6 `work/connected-observation-hierarchy.md` | `2092664a4f92bd0e8a9a8c99f626ee2b6b4ebce8` | Complete CH1–CH18; CH8–CH14 independently differentiated |
+| 3.3.6 `msg/shlosman-ursell-sign-intake.md` | `becb8266abde40fff2979ad84a434fcd7245574d` | Complete SI1–SI14; finite sixth-sign algebra SI2–SI13 independently reconstructed |
+
+The peer README and input/README were read in full. The own files
+`ursell-monotonicity-domain-control.md`, `finite-bond-resummation.md`, and
+`review-finite-bond-resummation.md` were read in full. The actual live source and
+claim records for CJN43, CJN7, SIGNS, CLOCK_FOURTH_COMPARISON and
+RAW_MONOTONICITY were inspected. In the newer scope repair and its review the
+decisive FC1–FC6 proof was reconstructed; downstream FC7–FC10 boundaries were
+read without a new complete audit of every historical thermal manuscript.
+
+The original Ginibre, Shlosman and Sylvester papers were not freshly fetched in
+this bounded task. The clock argument is supplied completely in the cached
+source; the finite sixth-sign argument is also reconstructed completely in SI.
+The latter retains Sylvester 1975 credit and the peer primary-reading boundary.
+No new claim of reading an unavailable primary proof is made. The general
+Shlosman theorem and general CJN monotonicity are unnecessary for AT1.
+
+## Why the old source warning does not invalidate the repaired theorem
+
+The own historical monotonicity note's initial warning remains accurate for its
+original CJN-based proof. Its equations (2)–(7) formerly required the unverified
+general monotonicity input. The newer registry explicitly replaces that premise
+by `CLOCK_FOURTH_COMPARISON` and the dated FC proof. A source warning in a frozen
+historical manuscript must be read together with that actual replacement proof.
+
+The decisive proof does not use current stochastic monotonicity. For a finite
+vertex set, two independent uniform four-state clocks are obtained from
+
+\[
+ \theta=\frac\pi4(a+b),\quad\phi=\frac\pi4(a-b),
+ \quad a,b\in(\mathbb Z/8)^V,\quad a\equiv b\pmod2.
+\]
+
+There are 32 allowed pairs per site and exactly two preimages per clock pair.
+For a product of m cosine-character sums or differences, with r differences,
+the uniform integral is exactly
+
+\[
+ \frac{2^m(-1)^r}{32^{|V|}}
+ \sum_{p\in\{0,1\}^{V}}
+ \left[\sum_{a\equiv p\ (2)}
+   \prod_{j:+}\cos(\pi q_j\cdot a/4)
+   \prod_{j:-}\sin(\pi q_j\cdot a/4)\right]^2.        \tag{AT2}
+\]
+
+For odd r each inner sum vanishes by inversion a to −a; for even r the
+expression is nonnegative. This includes arbitrary integer charges and repeated
+factors. At m=0 it gives one. Thus the even-order torsion of the clock group has
+been accounted for exactly.
+
+If J is a nonnegative coupling vector and J≥|K|, the two-clock exponent is
+
+\[
+ \sum_e(J_e+K_e)(g_e(\theta)+g_e(\phi))
+       +(J_e-K_e)(g_e(\theta)-g_e(\phi)),
+ \quad g_e(\theta)=\cos(\theta_i-\theta_j).
+\]
+
+Its scalar coefficients are nonnegative. Expansion, AT2 and absolute finite
+convergence prove
+
+\[
+ |\langle\cos(q\cdot\theta)\rangle_K|
+ \le\langle\cos(q\cdot\theta)\rangle_J.              \tag{AT3}
+\]
+
+The multiplier before division is the mixed positive partition product
+\(\mathcal Z_J\mathcal Z_K\), exactly as required. No partition ratio is
+dropped. Under the bijection
+\(z_i=e^{-i\pi/4}(\sigma_i+i\tau_i)/\sqrt2\), the clock is two independent
+Ising replicas and
+
+\[
+ \langle\cos(\theta_i+\theta_j+\theta_k+\theta_l)\rangle_K
+ =-\tfrac12U_{4,K}(i,j,k,l).                        \tag{AT4}
+\]
+
+The identity is an algebraic identity with formal positions, including every
+coincidence. AT3 therefore proves
+\(|U_{4,K}|\le-U_{4,J}\). When 0≤K≤J this gives entrywise raw fourth
+monotonicity. Finite partition functions are analytic, so it also proves every
+nonnegative pair-coupling directional derivative of −U4 is nonnegative.
+
+This independently pays FC1, hence the raw deletion comparison with the deleted
+independent-spin contribution and the one-edge parabola square budget FC2–FC5.
+It never asserts monotonicity of \(-U_4/(2V^2)\). The source warning about
+normalized Binder is retained. There is no gap in the normalization step to
+which MA8–MA10 could apply.
+
+## Supplying the precise peer M4 input
+
+In the peer experiment, fix a finite free zero-field ferromagnet and a nonzero
+nonnegative source \(X=\sum_xw_x\sigma_x\). Let
+
+\[
+ C=EX^2,quad F_i=E(X\sigma_i),\quad s_i=F_i^2/C,
+ \quad q_i=\sigma_i\tau_i,
+ \quad m=E(X^2/C\mid q),\quad Z_i=u_iq_i.
+\]
+
+All u_i are nonnegative. On a finite observation window I assume
+
+\[
+ M_{ij}=u_i u_jG_{ij}^2,qquad 0\preceq M\preceq I,
+ \qquad A=\sum_{i\in I}u_i^2s_i^2.                  \tag{AT5}
+\]
+
+Under \(d\mu_\lambda\propto e^{\lambda X^2}d\mu\), the coupling of every
+distinct pair xy increases by \(2\lambda w_xw_y\). Absent edges are simply
+included with zero baseline coupling. The diagonal source square is a constant.
+Applying AT3–AT4 at every λ≥0 proves
+
+\[
+ \boxed{D_XU_4(i,j,k,l)\le0.}                       \tag{AT6}
+\]
+
+C and w remain fixed. This is exactly peer M4 (TD13), not a statement about an
+overlap cumulant or a variance-dependent smearing. The repeated-label proof in
+MA3–MA4 is valid but no longer needed to restrict the conclusion.
+
+For distinct marks let N and the integer-current vacuum partition Z0 be as in
+MA5–MA7. Differentiating \(-U_4=2N/Z_0^2\), AT6 applied to a single bond gives
+
+\[
+ \partial_{J_e}N\ge2G_eN.
+\]
+
+For J_eN>0 this is precisely the conditional occupancy inequality MA10. At a
+zero edge or N=0, use the derivative form and do not divide. Thus the exact
+normalization obstacle isolated by the peer is paid by a separate representation;
+the peer's discarded unnormalized-numerator argument is not being revived.
+
+## Tensor composition with all formal positions retained
+
+Set \(e_{ab}=\operatorname{Cov}(X^2,\sigma_a\sigma_b)/C\).
+Ordinary GKS and Lebowitz imply
+
+\[
+ 0\le e_{ab}\le2\sqrt{s_as_b},
+ \qquad H_{ab}=E[(m-1)Z_aZ_b]=u_au_bG_{ab}e_{ab}.
+\]
+
+In particular, with x_i=u_is_i,
+\(\|H\|^2\le4x^TMx\le4A\).
+For J=(i,j,k,l), every sum below is over the six unordered pairs of formal
+positions ab and their complementary positions cd. Exact cumulant subtraction
+gives the peer TD7–TD8 decomposition
+
+\[
+ \begin{split}
+ L_J&=P_J+R_J,\\
+ P_J&=u_J\sum_{ab}e_{ab}G_{cd}(G_J-G_{ab}G_{cd}),\\
+ R_J&=u_JG_JD_XU_4(J)/C.
+ \end{split}                                      \tag{AT7}
+\]
+
+This follows by differentiating the three paired products in U4; there are six
+terms because either factor of each product can be differentiated. It is not
+subtraction of separate upper bounds.
+
+For an ordered chain define
+
+\[
+ T_{ijkl}=u_i u_j u_k u_l\sqrt{s_i s_l}G_{ij}G_{jk}G_{kl},
+ \qquad S_J=\sum_{\pi\in S_4}T_{J_\pi}.
+\]
+
+All 24 permutations are retained even for repeated physical sites. Then
+
+\[
+ \|T\|^2=x^TM^3x\le A,
+ \qquad\|S\|\le24\sqrt A,
+ \qquad0\le P_J\le S_J.                            \tag{AT8}
+\]
+
+The last bound follows by applying GKS/Lebowitz to each split covariance,
+then counting six choices of endpoint pair and two orders of the internal pair.
+The coefficient two from e_ab becomes the two orientations of each chain.
+
+The separately reconstructed finite sixth sign is
+\(U_6(X,X,\sigma_J)\ge0\). For completeness, SI proves it by three independent
+Ising replicas and the odd modes
+\(t_x^\alpha=\sum_{r=0}^2e^{i\pi\alpha r/3}\sigma_x^{(r)}\),
+α=1,3,5. Rotation of the replicas makes every product of fewer than six t^1
+factors have zero expectation, while their sixth cumulant is 3U6. The replicated
+interaction is \(\frac13\sum_{\alpha=1,3,5}t_x^\alpha t_y^{6-\alpha}\).
+Each local trace vanishes unless its charge is zero modulo six. In a surviving
+monomial its sign is \((-1)^{\#t^3}\); this follows directly from
+\((t^1)^6\ge0\), \((t^1)^3t^3\le0\), and conjugation. Every interaction edge
+creates either zero or two t^3 factors. All Taylor coefficients of Z³U6 are
+therefore nonnegative. The finite trace is entire and Z>0. Repeated source and
+observation positions are retained, and nonnegative smearing preserves the sign.
+This is the complete relevant Sylvester mechanism supplied in SI, independent
+of CJN coupling monotonicity.
+
+Exact cumulant differentiation and the usual four-point switching bound give
+
+\[
+ D_XU_4(J)=U_6(X,X,\sigma_J)
+          +2\sum_{a\in J}F_aU_4(X,\sigma_{J\setminus a}),
+\]
+\[
+ 0\le-U_4(X,\sigma_a,\sigma_b,\sigma_c)
+ \le2\min(F_aG_{bc},F_bG_{ac},F_cG_{ab}).             \tag{AT9}
+\]
+
+Thus \(-R_J\le2S_J\): apply the four-spin Wick bound to G_J, and for each
+Wick pairing replace the minimum by the average over the two endpoints in the
+opposite pair. Three pairings, four first endpoints and two opposite endpoints
+give each oriented four-position chain once, with coefficient two.
+AT6 gives R≤0, while P≥0; consequently
+
+\[
+ |L_J|=|P_J-(-R_J)|\le\max(P_J,-R_J)\le2S_J,
+ \qquad\boxed{\|L\|^2\le2304 A.}                   \tag{AT10}
+\]
+
+The repeated-index RN1–RN4 calculation is consistent with this proof and is not
+added again. Its bound \(S_{\rm rep}\le384A\) is a subpart of the full squared
+norm. The all-position proof pays the distinct-index contribution as well.
+
+## Initial Gaussian response and limits
+
+For the actual Gaussian channel \(dO_i=Z_i\,dt+dB_i\), let
+\(V_m(t)=\operatorname{Var}(E[m\mid O_{[0,t]}])\).
+CH8–CH14 follow from differentiating the finite exponential family. In particular
+their exact fourth derivative is
+
+\[
+ V_m''''(0)=\|L\|^2+24\operatorname{tr}(M^2H^2)
+      +12\operatorname{tr}(MHMH)-6Q[H,H],            \tag{AT11}
+\]
+
+where Q is the original allocation fourth cumulant. The identity
+\(Q[H,H]=\operatorname{Var}(Z^THZ)-2\operatorname{tr}(MHMH)\)
+and M≤I give
+\(V_m''''(0)\le\|L\|^2+48\|H\|^2\).
+Using AT10 and \(\|H\|^2\le4A\) proves the second part of AT1.
+The retained lower orders are
+
+\[
+ V_m(0)=V_m'(0)=0,quad V_m''(0)=\|H\|^2\le4A,
+ \quad V_m'''(0)=-6\operatorname{tr}(MH^2)\in[-24A,0].
+                                                               \tag{AT12}
+\]
+
+At a fixed finite window and fixed finite source, these are finite moment
+identities. They pass through free critical exhaustion. For an admissible fixed
+u chosen using the limiting G, entrywise 0≤G_box≤G implies the needed norm bound
+for the nonnegative symmetric M_box, by absolute values in the Rayleigh quotient;
+no Loewner monotonicity assertion is required. A_box converges to A. At fixed
+nonnegative summable w, truncations of X converge uniformly, preserving C>0 and
+all displayed finite moments. This proves the same fixed-source critical claim.
+
+No H/SQ hypothesis is used for AT1. A Gaussian source at any fixed real scale is
+summable and qualifies; the coefficient bound is uniform as stated. The Taylor
+remainder still depends on the entire experiment. Bounding four derivatives at
+zero does not bound the positive-time source hierarchy or permit interchanging
+the small observation time with the growing-source/window limit.
+
+## P25 and the active research boundary
+
+P25's initial source-moment proof uses GKS/Lebowitz, the fixed H upper envelope,
+the axial mass-one spectrum and Gaussian tail integration. The declared source
+chain is CURRENT, ADC_BASIC_LATTICE, SQ_H_COMMON_SCALE_GEOMETRY and
+NATIVE_MEAN_ORDINARY_BUBBLE_BRIDGE. It neither imports CJN7 nor upgrades M4 to
+arbitrary posterior laws. Its uniform initial moments and F0-event transfer
+therefore retain their existing scope.
+
+The finite-terminal localization proof uses the original QH tail, discrete
+isoperimetry and actual component/prediction decomposition. The terminal-law
+information obstruction uses the original source-extinction and fixed path
+identities. No new failure in either is implied by the peer M4 caution. The
+different late-source and terminal-record measures still must not be confused.
+
+The useful bounded adoption is AT1, with full prior credit to the defect clock
+theorem and 3.3.6's thermal/hierarchy/Sylvester algebra. A later finite-strength
+claim would still need a uniform remainder or an averaged positive-time bound,
+for example the actual posterior source-Hessian budget. AT1 supplies one more
+controlled initial coefficient; it does not supply that bound, a uniformly
+positive spatial A, or a positive original non-Gaussian amplitude.
+
+No finite graph scan, code test, primary-proof claim by citation alone, or
+cross-unit mutation was used in this bounded audit. General CJN7 remains a
+separate proof gap; the false constrained lemma remains false; normalized Binder
+monotonicity is neither used nor claimed. O1–O5 remain open.

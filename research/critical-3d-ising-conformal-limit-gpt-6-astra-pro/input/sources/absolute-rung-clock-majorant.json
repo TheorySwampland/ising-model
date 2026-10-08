@@ -1,0 +1,58 @@
+{
+  "unit": "Ising 3.3.1",
+  "batch": "P26",
+  "date_utc": "2026-10-08",
+  "obligations": [
+    "O3"
+  ],
+  "scope": "Actual Gaussian observation law on a finite free path family with n-dependent J_n=2log n, full source w=1 and admissible u_i=n^-1/2. Only the stated off-diagonal absolute-rung signed-clock majorant is tested; not the fixed critical cubic model.",
+  "results": [
+    "SG1–3 keep the posterior doubled graph and its signed random rungs, subtract constant diagonal source terms, and state the valid comparison B_i using the entire positive doubled graph.",
+    "SG4–12: A_n->1 and sup_t V_m(t)=O(n^-3), while E sum B_i^2/A_n->4 and its integral/A_n->4t for every fixed positive t. The majorant cannot satisfy a uniform KtA estimate; the actual desired posterior bound is not refuted."
+  ],
+  "attribution": "The signed clock comparison is valid. The new family isolates loss caused by absolute values of Gaussian rungs, not a failure of the actual physical posterior or Ising positivity theorem.",
+  "roles": "Root authors IP and coauthors the AN stopping/capacity/cylinder-probability part, and integrates the batch. p26_native authors AN and contributes bounded native/late intake; p26_allocation authors QL, SG and RG and its source audit. p26_review independently reads the five complete frozen mathematical manuscripts without developing them and contributes a separate bounded .2/.4 intake. An author-stage pending/scratch statement inside a frozen proof records its writing history; the exact review and this adoption record govern current status.",
+  "internal_inputs": [
+    {
+      "path": "input/peer-audits/p26-peer-ck.md.txt",
+      "bytes": 11241,
+      "LF": 303,
+      "sha256": "2a3c6eef0db2f492692cfa6b7361482433ebbaad7b013b422488c223f8add4f5",
+      "git_blob": "4b31d0e121b4678328a042b8ca4518afc62bb4b0",
+      "original_peer_url": "https://github.com/ACACIA0047/ising-model/blob/96a3713d1d218cd7ff91208f6275fdaed3a4d859/research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md",
+      "reading_scope": "Complete finite proof (2)-(16) independently reconstructed; later distinct-scope corollaries read but not needed. Complete independent proof reading by p26_review; root scope recorded in frontier."
+    },
+    {
+      "path": "work/initial-allocation-source-tensor.md",
+      "bytes": 11321,
+      "LF": 290,
+      "sha256": "d671372a08f6c6de46a86ecef0a3c9c0bcf5d93c12dba838b2956a60f71481b0",
+      "git_blob": "e6617f037356d89b16bc8fe6c332a31706cdd041",
+      "reading_scope": "Complete companion initial-law definitions and independently reviewed finite scope.",
+      "publication_boundary": "Exact new own bytes; actual remote commit is recorded only in the verified receipt."
+    }
+  ],
+  "primary_sources": [],
+  "remaining": "No original fixed positive capture/amplitude, full-field conformal limit or O1–O5 closure.",
+  "verification": {
+    "proof": "work/absolute-rung-clock-majorant.md",
+    "whole_nonauthor_review": "work/review-p26-source-capacity-information.md",
+    "files": {
+      "work/absolute-rung-clock-majorant.md": {
+        "bytes": 8463,
+        "LF": 223,
+        "sha256": "4bf5fa508b07c56137f02fb242a9db54e2ea4f1ce01df98f5b37ac009ac4ce9b",
+        "git_blob": "9388849c27b03c491e7fb77546481e4ef7a82d4f"
+      },
+      "work/review-p26-source-capacity-information.md": {
+        "bytes": 43389,
+        "LF": 250,
+        "sha256": "c5f7ccee6f86c6844bc603ed09a732eaf1296876cb8b31981692f76dbc0027bc",
+        "git_blob": "f911984d31a3b5fb84ea8b353ae3f05d742b2e80"
+      }
+    },
+    "mathematical_program": "None. Analytic arguments; provenance/registry/readback operations are not mathematical tests.",
+    "boundary": "Five exact author freezes independently reviewed in full. This source record is assembly by root; the reviewer did not author the mathematics."
+  },
+  "publication_boundary": "Only this existing unit changes; non-forced expected-head update and immutable readbacks are recorded in the actual receipt."
+}

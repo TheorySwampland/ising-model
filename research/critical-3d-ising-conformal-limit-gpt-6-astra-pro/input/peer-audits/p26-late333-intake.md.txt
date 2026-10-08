@@ -1,0 +1,205 @@
+# P26 late read-only intake: physical planes and allocation quotient
+
+Unit Ising 3.3.1. Prepared by p26_native for the coordinating root. This is a bounded continuation of the earlier P26 intake, with no repository or remote mutation.
+
+The evidence ref for every newly read object in this note is **cc0e236eb3384b932223e6f150f04412ed4da9d5**. Root's separate read-only refresh identified its tree as b0c1a34c2b3a8b6902bb58635cb55ddb87ab38c2, with commit time 2026-10-08 22:45:32 UTC, and reported that relative to the earlier P26 ref 3a3508a4335e81173eb42b3517cce6b2e4fddad2 only unit 3.3.3 had nineteen changed blobs. Root also reported our own subtree still at 45b2c1bab078761374a16a11c8c3271db1061c53. Those whole-tree observations belong to root; this branch fetched the five specified objects at the immutable new ref and verified their exact bytes.
+
+## 1. Direct reading and exact scope
+
+All five objects below were read in full, including source-scope, historical status, attribution and limitations. The local raw copies are byte-identical to their fetched Git blobs.
+
+| Object | Git blob | Literal LF / bytes |
+|---|---|---:|
+| QPI, work/fixed-degree-physical-allocation-information.md | dccb561ef5622979588bc2f255a1ef64f879f926 | 235 / 17,165 |
+| PAI, work/physical-plane-allocation-coarsening.md | 72bbf7de08cab724b94e54a0f10aad18d11edd46 | 206 / 17,383 |
+| MPC, work/separated-microscopic-plane-linear-continuity.md | 43771b00d4bb391f230d74d50c63dec2a7bfa9d2 | 240 / 20,305 |
+| NDT, work/total-natural-dose-and-growing-plane-comparison.md | 89d61ce649a1d8150d3b75b3757197eedf5806ed | 366 / 27,875 |
+| Navigation, output/continuation-total-dose-and-quotient-2026-10-08.md | d5bc85e3629226f2680a1f589dc9c365b46b2e0d | 123 / 12,165 |
+
+Every path is under research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/. The full ledger, local raw paths and SHA256 values are in p26-late333-ledger.json.
+
+This branch did not read the other fourteen changed objects, fetch the four associated reviews, or reread the primary ancestors cited by these manuscripts. In particular the new navigation's summaries of peer 3.3.2 TDC/OCL/SMR are report-only evidence here; they are not freshly checked premises. PAI's author reports a complete peer 3.3.6 intake, but that is not this reader's source-reading record.
+
+The adoption headers and the preserved older “pending” text are consistent with a historical freeze followed by later adoption. Their review descriptions are reported metadata, not a new independent review or additional review vote by this unit. This intake reports the four complete new arguments with their stated inherited interfaces; it does not newly adopt an unread ancestor as an independently established premise of Ising 3.3.1. No mathematical certificate was executed. File hashes establish object identity only.
+
+## 2. NDT: a quantitative growing physical experiment
+
+[NDT] retains the original critical free state, full Gaussian source and normalization
+\[
+w_R(x)=e^{-|x|^2/(2R^2)},\quad
+V_R=EX_R^2,\quad
+\lambda_R=\sum_xw_R(x)G(x),\quad
+\delta_R=-\kappa_4(X_R)/(2V_R^2).
+\]
+Its scale-uniform results use the existing SQ with \(V_R\asymp R^3\lambda_R\), \(cR^{3/2}\le\lambda_R\le CR^2\), and the original natural Gaussian plane calibration \(\Lambda_R\asymp\lambda_R/R\). This is not a new all-real plane-calibration theorem.
+
+The geometry remains the original marked pair-source-plus-vacuum law \(\mathcal Q_R\), with mark probability \(w_aw_bG(a,b)/V_R\), and its **complete positive-union component \(C\)**. The Gaussian physical observation is of a separate single spin field in either the original domain or the genuine free complement of \(C\); deleted sites carry pure noise.
+
+For an arbitrary finite-support probability mixture \(\pi\) of heights \(|s|\le KR\), set
+\[
+q_\pi(s,u)=\pi_s\zeta_R(u)/\Lambda_R,\qquad
+m_\pi(C)=\sum_{x\in C}q_\pi(x).
+\]
+Here \(q_\pi\) is a channel rate, not an allocation bit or the plane-count reference law in our challenger. The source, component and normalization are unchanged when \(\pi\) changes. A copied family with strengths \(\alpha_j\) is equivalent, including likelihood comparison, to total strength \(S=\sum_j\alpha_j\) and the normalized mixture obtained by aggregating repeated heights. The equivalence rotates actual independent Gaussian noises at a repeated site; it does not replace the common physical spin.
+
+The exact identity is
+\[
+H_\pi(t)-L_\pi(t)
+=(H_\pi(t)-A_\pi(t))
+ +E_{\mathcal Q_R}\!\left[e^{-tm_\pi(C)}
+     \chi^2(P_{C,t}^\pi\Vert P_{0,t}^\pi)\right]\ge0,
+\]
+where \(H\) is the best complete linear residual, \(A\) the actual posterior MSE, and \(L\) the original component occupation Laplace transform. Its full-output passage is performed at fixed radius and fixed finite total rate.
+
+The new uniform estimate is
+\[
+0\le H_\pi(t)-L_\pi(t)
+ \le Ct^2\min\{1,e^{2(K+1)^2}\delta_R\}^{1/68},
+ \qquad 0\le t\le t_0.
+\]
+Its constants do not grow with the number of mixture atoms or observation copies. The proof tracks the normalized mixture through the row estimate, translated-layer smoothing, fourth-defect domination, weak-\(4/3\) square-loss cutoff, and signed residual/positive-semigroup identity. The \(K\)-cost is explicit. These steps use the named QT, NP, CLK, VPR, ID and PC interfaces; their underlying manuscripts were not newly reread in this late intake.
+
+NDT then proves its own quantitative continuation lemma for two probability Laplace transforms:
+\[
+\sup_{0\le t\le S}|F_1(t)-F_2(t)|
+ \le C_{t_0}\sqrt{(1+S)/N}+C7^N\epsilon
+\]
+from an \(\epsilon\) bound on \([0,t_0]\). It uses a nonnegative trigonometric approximation kernel, paying both the angular approximation error and the monomial coefficient norm. The endpoint split is explicit. An original-\(\mathcal Q_R\) second-moment bound on \(m_\pi\) then removes the survival weight by a mass cutoff **for total variation**, yielding NDT22. It does not remove that weight in undamped chi-square or relative entropy.
+
+On the hypothesized same-SQ branch \(0<\delta_R\to0\), let
+\[
+J_R=\log\log(e^e/\delta_R),\qquad
+M_R=\lfloor\sqrt{J_R}\rfloor,\qquad K_R=\sqrt{J_R}.
+\]
+At fixed per-copy strength \(\alpha>0\), take \(M_R\) iid heights with the unchanged Gaussian probabilities \(p_R(s)\), retaining the ordered metadata and independent noises. NDT obtains simultaneously:
+
+- The existing RLS estimator's actual original-source normalized MSE is at most \(C_\alpha J_R^{-1/2}\), hence tends to zero.
+- The actual original-current average of complete original-versus-genuine-deleted output TV tends to zero, with the explicit NDT25 bound and the paid location-tail failure probability.
+- The averaged nonlinear-minus-linear excess tends to zero.
+
+The first item is inherited RLS recovery, used in the same experiment; small output TV is not used to transfer an unbounded squared risk. The new contribution is the explicit growing schedule and output comparison uniform in its finite number of copies. Total natural dose \(\alpha M_R\) diverges. No fixed-dose reconstruction or hard-plane recovery has been obtained.
+
+## 3. PAI and QPI: what survives the physical-to-allocation map
+
+[PAI] supplies an exact source-compatible quotient rather than identifying two different experiments by notation. Start from two independent original spin fields \(\sigma,\tau\), the same physical location list, and independent copied Gaussian noises. At each copied coordinate let
+\[
+Z_\ell=(|Y_\ell|,|Y'_\ell|,
+              \operatorname{sgn}Y_\ell\operatorname{sgn}Y'_\ell).
+\]
+The local simultaneous-flip invariance makes the full conditional law a product kernel depending only on the original allocation \(q_x=\sigma_x\tau_x\), including repeated physical sites. Consequently, for the original forced source densities
+\[
+d(q)=E(XX'/V_R\mid q),\qquad m(q)=E(X^2/V_R\mid q),
+\]
+the source-insertion identities are genuinely valid:
+\[
+E(XX'/V_R\mid Z)=E(d\mid Z),\qquad
+E(X^2/V_R\mid Z)=E(m\mid Z).
+\]
+A conditional disintegration of the raw paired physical output given \(q\) would not suffice: the additional source-conditional Markov property is needed.
+
+The exact local statistic and cost are
+\[
+T_\ell=E(q_{x_\ell}\mid Z_\ell)
+=\tanh(\sqrt{r_\ell}Y_\ell)\tanh(\sqrt{r_\ell}Y'_\ell),
+\qquad e_\ell=ET_\ell^2\le r_\ell^2.
+\]
+PAI identifies the **whole additive space of all square-integrable single-coordinate functions**, including arbitrary nonlinear processing within each coordinate. Its best odd-source projection reduces exactly to the span of the \(T_\ell\), with covariance
+\[
+\Sigma=D_{\sqrt e}(G^2)D_{\sqrt e}
+                  +\operatorname{diag}(1-e_\ell).
+\]
+If \(e_\ell\le1/2\), its energy is at most \(2\sum e_\ell(F_R(x_\ell)^2/V_R)^2\); the even-source additive projection vanishes exactly. At natural strengths this yields
+\[
+J_{\rm add}\le C R^{-2}\sum_j\alpha_j^2,
+\]
+uniformly over every height list, repeats, and complete plane coordinates.
+
+[QPI] extends the conclusion to a specified fixed-degree space. Normalize \(U_\ell=T_\ell/\sqrt{e_\ell}\) and take products \(U_S\) in distinct **copy indices** of degree at most \(k\). For the sign-only BSC quotient this is the degree-\(k\) Walsh space. For the continuous magnitude quotient it is not the full space of arbitrary functions of \(k\) coordinates. Define
+\[
+A_e=\sum_\ell e_\ell(F_R(x_\ell)^2/V_R)^2,\qquad
+B_e=\sum_{\ell,j}e_\ell e_jG(x_\ell,x_j)^4.
+\]
+Repeated sites and diagonal terms are included. Conditional independent centered noises, highest-degree norm control, all-label Wick bounds and recursive degree removal pay the possible cancellation between degrees. For fixed \(p\),
+\[
+\begin{aligned}
+\|\operatorname{Proj}_{\mathcal P_{2p+1}}d\|_2^2
+ &\le C_pA_e(1+B_e)^{p(p+2)/2},\\
+\|\operatorname{Proj}_{\mathcal P_{2p}}(m-1)\|_2^2
+ &\le C_pA_e(1+B_e)^{(p(p+1)-1)/2}\quad(p\ge1).
+\end{aligned}
+\]
+On the existing SQ, writing \(S_2=\sum_j\alpha_j^2\), this becomes
+\[
+\|\operatorname{Proj}_{\mathcal P_{2p+1}}d\|_2^2
+ \le C_pR^{-2}(1+S_2)^{(p+1)^2},\qquad
+\|\operatorname{Proj}_{\mathcal P_{2p}}(m-1)\|_2^2
+ \le C_pR^{-2}(1+S_2)^{p(p+1)}.
+\]
+The elementary diagonal lower bound \(\delta_R\ge cR^{-9}\) shows that NDT's prescribed \(M_R\) is \(O(\sqrt{\log\log(3+R)})\). Thus every fixed-degree quantity displayed here vanishes in the quotient of that same physical experiment. Finite-observer completion is done first at fixed \(R\); deterministic metadata bounds are uniform and allow independent random location metadata.
+
+This is meaningful information loss despite physical reconstruction. It does not upper-bound the full posterior source information, a growing-degree class, the hard allocation, or the native component. Constants depending on degree remain unpaid when degree grows. QPI is also not our QL initial-time derivative theorem: its observation kernel, degree parameter and statements differ. No comparison of the two kernels is implicit.
+
+PAI's TV transport is valid: tensorizing two independent physical records costs at most twice their TV, and taking the quotient contracts TV. But the alternative allocation prior then belongs to the genuine deleted domain; its source functions need not equal the original \(f,g=m\pm d\). This contraction does not supply a positive original odd-source floor.
+
+## 4. MPC: complete linear microscopic planes, with separation
+
+[MPC] extends the earlier single-plane microscopic result to a **fixed finite** number of parallel microscopic planes whose scaled heights converge to bounded, pairwise separated limits. It retains every microscopic coefficient through the closed real linear span of all spins on those planes. The observable is linear prediction, not conditional expectation on the full plane sigma-field.
+
+Along an actual NKO kernel subsequence of the existing SQ, with full spectral density \(F(q,p)\), define \(e_j(q)=e^{-iqs_j}\) and
+\[
+A_{jk}(p)=\int\overline e_j e_kF\,dq,\qquad
+b_j(p)=\int\overline e_j\widehat\varphi F\,dq,\qquad
+J_{\mathbf s,\varphi}=\int b^*A^\dagger b\,dp .
+\]
+For each fixed real Schwartz source,
+\[
+\frac{\|\Pi_{\mathbf h,R}X_{R,\varphi}\|_2^2}{R^3\lambda_R}
+ \longrightarrow J_{\mathbf s,\varphi};
+\]
+variance and residual converge in the same normalization. Division by that particular source's variance is only asserted when the limiting variance is positive.
+
+The new passage uses the actual full plane marginal to control unweighted normal-frequency tails, the moving phases in the joint matrix marginal, and exact all-coefficient fiber identification. For the upper limit it truncates the source and initially retains the full observation matrix. On a bounded band, positive-mass separated exponential Gram matrices have a uniform inverse; small-mass fibers are bounded by their own source energy. No unrestricted continuity of pseudoinverses is assumed.
+
+HPC owns the critical Fourier/marginal/tail inputs. UPF/FPG own the continuum residual statements. Conditional on these named inherited inputs, MPC supplies the new microscopic finite-plane passage. Its stated consequence for the original Gaussian is an eventual uniform two-sided **linear** residual bound for fixed \(M,A,d\). It does not cover growing \(M\), coalescing scaled heights, random source classes, changing orientations, or nonlinear prediction. In particular it cannot simply be inserted at NDT's growing number of iid heights.
+
+## 5. Exact boundary with our active NS route
+
+The new material does not require us to pretend that every probability law is unrelated. NDT's ordinary pair-source mark mixture can coincide with the underlying initial ordinary mixture of our NS exploration when the same source and scale are used. The missing operations occur after that common layer:
+
+1. **Complete component versus actual stopped energy.** NDT deletes the complete \(C\) to compare independent physical outputs. Our capture uses the actually queried edge set \(F_\beta\), the actual residual graph \(H_\beta\), and nonnegative trials supported on the actual active pool \(D_\beta\). NDT proves neither a transfer of a \(C\)-supported trial to \(D_\beta\) nor its covariance comparison in \(H_\beta\). The complete component alone does not determine the NS prefix, and replacing that prefix by full component exploration would change the object.
+
+2. **Ordinary current weight versus later selected response.** NDT's small TV is averaged under the original ordinary \(\mathcal Q_R\). The unresolved NS mass is selected by the actual first-color late killing response. Multiplying the TV error by that unbounded later response requires a weighted error estimate, a valid density-integrability bound, or a direct source-specific identity. P25's initial density bounds do not perform this multiplication at a later prefix. NDT supplies no such bound.
+
+3. **Output indistinguishability versus a positive source signal.** PAI proves the needed allocation-source Markov quotient, but PAI/QPI show that its available additive and fixed-degree signal has vanishing budget at NDT's strengths. They leave the full nonlinear remainder open. A physical estimator that recovers each original spin source does not descend automatically through the quotient to an estimator of the original forced allocation densities.
+
+4. **TV versus the conditional-history entropy cost.** NDT22 controls actual output TV through a survival cutoff. It explicitly does not control undamped likelihood-square or relative entropy. It therefore cannot contradict or pay an original source-selected-prefix KL lower bound of order \(\log(1/\delta_R)\). Small TV alone has no such entropy implication, and Gaussian coarsening gives no reverse data-processing inequality for the current prefix.
+
+AN's all-real original-\(S\) capacity quantile remains valid in its own frozen scope; its lower amplitude may vanish. AN's rare nearest-neighbor large-\(S\), bounded-stop construction still rules out the proposed pointwise complete-record capacity bridge, while its source-mass estimate excludes that example from explaining a macroscopic late-response obstruction. None of the four new manuscripts changes either conclusion.
+
+The active next estimate remains an original-weight late-prefix response/retained-energy estimate on the actual \(D_\beta,H_\beta\), or an independently justified positive original fourth amplitude. The newly constructed physical quotient is a valid interface to study if such a proposal uses it, but it has no currently proved positive signal of the required type.
+
+## 6. Exact boundary with the unchanged plane challenger
+
+Our independent challenger remains, for each **fixed** enlarged patch \(L\), on the same stated collapse branch,
+\[
+H_{\rm dense}(R,L)
+=\sum_k\mu_{\rm dense,R,L}(k)
+ \log_+\!\frac{\mu_{\rm dense,R,L}(k)}{q_{R,L}(k)}
+=o(\log(1/\delta_R)).
+\]
+The denominator is the original **unconditioned plane count law**; the numerator is the original bulk high-branch-density submeasure, without renormalization. The limiting order remains outer volume, then \(R\), then \(L\).
+
+NDT's \(q_\pi\) is a physical observation rate and PAI/QPI's \(q\) is a two-replica allocation. Neither is this count law \(q_{R,L}\). NDT's averaged geometry/output TV neither changes that reference nor estimates the displayed count-density entropy. Its growing location window and number of observation copies also do not authorize setting \(L=L(R)\) in this challenger.
+
+MPC's finite separated hard-plane linear statement strengthens the available microscopic linear background in its precise class. It does not control the original high-branch-density numerator, its entropy against the unchanged count law, or the additional physical/nonlinear or reflected positive gap needed after a clearing argument. Thus these four papers do not change the challenger or settle its missing rate.
+
+## 7. Bounded route decision
+
+The late .3.3.3 changes add two useful facts to the frontier: a rigorously budgeted growing physical reconstruction/deletion experiment, and an exact allocation-compatible coarsening whose additive and fixed-degree source information can be computed and is small at that budget. MPC separately gives the fixed separated microscopic linear-plane passage. These improve the map of valid experiments and prevent an unjustified transport of physical recovery into native information.
+
+They do not solve O1–O5, give a positive Binder/native floor, or remove the original NS late-response obstruction. Keep the active NS route and unchanged original-plane entropy challenger as specified in the earlier frontier draft. No extra active route, whole-unit audit, new independent review, or adoption of an unread primary premise is asserted by this intake.
+
+[QPI]: https://github.com/ACACIA0047/ising-model/blob/cc0e236eb3384b932223e6f150f04412ed4da9d5/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-degree-physical-allocation-information.md
+[PAI]: https://github.com/ACACIA0047/ising-model/blob/cc0e236eb3384b932223e6f150f04412ed4da9d5/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/physical-plane-allocation-coarsening.md
+[MPC]: https://github.com/ACACIA0047/ising-model/blob/cc0e236eb3384b932223e6f150f04412ed4da9d5/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/separated-microscopic-plane-linear-continuity.md
+[NDT]: https://github.com/ACACIA0047/ising-model/blob/cc0e236eb3384b932223e6f150f04412ed4da9d5/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/total-natural-dose-and-growing-plane-comparison.md

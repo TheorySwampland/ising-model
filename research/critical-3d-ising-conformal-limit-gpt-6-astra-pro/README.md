@@ -4,15 +4,27 @@ The [fixed problem](input/problem.md) remains unresolved. This unit studies the 
 
 Start with [ENTRY](ENTRY.md), then [current status](output/status.md). Open the [catalogue](CATALOG.md) when a proof or source is needed.
 
-## Equal-status Pro units
+## Equal-status existing units
 
-| Unit | Directory | Initial emphasis |
-|---|---|---|
-| Ising 3.3.1 | `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/` | Continue native-current geometry and non-Gaussianity. |
-| Ising 3.3.2 | `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/` | Fixed pure-power normalization and the full-sequence limit. |
-| Ising 3.3.3 | `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/` | Conformal covariance. |
+The current remote inventory contains thirteen units. Each retains its own scope and evidence; initial emphases are not ranks or permanent restrictions. The [P26 frontier](work/continuation-frontier-p26-2026-10-08.md) records the original target, current results, reading depth and remaining gap for every row.
 
-All three retain the complete original proposition, equal standing and identical reference standards. Their emphases are initial research directions, not authority ranks or permanent restrictions. From this task every other unit is read-only. Referenced results require examination of their hypotheses, full proofs and primary sources, with an actual commit pin; no unit's review label is automatically an independent verification here.
+| Unit | Directory suffix under `research/` |
+|---|---|
+| Legacy main | `critical-3d-ising-conformal-limit` |
+| Legacy second | `critical-3d-ising-conformal-limit-2` |
+| Defect | `critical-3d-ising-conformal-limit-defect` |
+| Ising 3.3.1 — this unit | `critical-3d-ising-conformal-limit-gpt-6-astra-pro` |
+| Ising 3.3.2 | `critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2` |
+| Ising 3.3.3 | `critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3` |
+| Ising 3.3.4 | `critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4` |
+| Ising 3.3.5 | `critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5` |
+| Ising 3.3.6 | `critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6` |
+| Ising 3.3.7 | `critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7` |
+| Ising 3.3.8 | `critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8` |
+| Ising 3.3.9 | `critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9` |
+| Ising 3.3.10 | `critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10` |
+
+From this task every other unit is read-only. Referenced results require examination of their hypotheses, proofs and primary-source scope with an actual commit pin; a unit's adoption or historical review label is not new independent verification here. Inventory or navigation reading alone is not a complete proof audit.
 
 ## Document responsibility
 
