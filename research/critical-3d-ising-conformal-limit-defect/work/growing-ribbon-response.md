@@ -322,4 +322,6 @@ In particular, the general absolute \(O(\ell\log^2\ell)\) loop bound is unchange
 
 ## Review
 
+The subsequent [rational-line pressure theorem](../msg/ribbon-mixed-response.md) identifies an isolated-line pressure behind the width force. It proves logarithmic finite-segment translation cost for every rational periodic line and convergence of microscopic word changes to a transverse-direction-independent line counterterm. Its exact adjacent-row/column response retains overlapping-mask contact and the missing corner cell. These are additional physical pressure and gauge inputs; the companion scalar example shows why the present Hessian bounds alone cannot improve the absolute tension to \(O(\log M)\).
+
 The full proof and constants passed an [independent written review](../msg/growing-ribbon-response-review.md), including the physical four-corner identity, every-width constant, pressure limit, discrete Taylor estimate, and bounded-aspect-ratio consequence. The [handoff](../msg/growing-ribbon-response.md) records the result and its scope. The analytic input is the separately audited signed energy product theorem; no new rotation, positivity, or regularity assumption is introduced here.
