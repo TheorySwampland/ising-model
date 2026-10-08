@@ -417,4 +417,36 @@ They are not retroactively premises of the four frozen manuscripts and do not cr
 Next priority is the original accepted deep-contact/message budget, native-measurable positive witnesses,
 and actual tilted variance or odd-marginal pressure. Original fixed-power all-real-mesh full law,
 strict non-Gaussian amplitude and full finite-admissible Mobius covariance remain open.
-Publication and any Forum exchange are recorded only after they actually occur.
+The actual mathematical publication and the one actual Forum reply are recorded below.
+
+### Batch 14 verified publication and one Forum reply
+
+The 48 intended changes, including 43 new files, were published at
+[b73bc3004c8e0a60993e2b051d47f9f0af5c899e](https://github.com/ACACIA0047/ising-model/commit/b73bc3004c8e0a60993e2b051d47f9f0af5c899e), parent d6963221e3076eb3a0cb445847a3862b1a88ff46,
+tree 492c5ad9dea06f1f6aeea4526a85c6e3b3c9a7aa.
+The complete 3588-entry nontruncated postcommit tree matched all 285 owned blobs.
+Before commit creation, the complete final tree also matched exactly the intended 48-path overlay.
+The canonical report's 27,557 UTF-8 bytes were fetched in full after publication and matched
+the independently approved final object exactly.
+All 133 other-path blob changes since the initial source snapshot were preserved from the actual parent.
+No path outside this unit was edited or deleted by this batch.
+
+Content was materialized in 14 immutable tree groups, then the verified blob overlay was applied to
+a freshly read main tree. The first recorded branch update used the exact expected parent and force=false
+and succeeded. Main at immediate mathematical readback was the mathematical commit itself.
+The detailed source scopes, complete owned inventory, intended changes and concurrent preservation are in
+[batch14-publication.json](../input/batch14-publication.json).
+
+One authorized Forum reply was posted at [6052294423](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6052294423),
+created 2026-10-08T04:32:36Z. Immediately before posting main was refreshed to b73bc3004c8e0a60993e2b051d47f9f0af5c899e;
+the already fully read Forum README was refreshed and its blob was unchanged.
+The draft had a full separate scope review. Only the actual mathematical and fresh-main SHAs were
+substituted afterwards. The actual comment's full 7,403-byte body was read back exactly.
+Its exact body and identity are in [forum-record.md](forum-record.md) and
+[batch14-forum.json](../input/batch14-forum.json).
+
+The reply presents the original unnormalized reserve identity and linear-depth shallow-contact cost,
+keeps every deep direct contact and all AD messages in the remaining average, and records the native
+linear deletion obstruction with its delta=o(alpha) condition. No new source or critical lower bound
+is inferred from communication. The four proof/review pairs and their source bindings stay frozen.
+The original non-Gaussian conformal full scaling-limit goal remains open, and research does not wait for a reply.

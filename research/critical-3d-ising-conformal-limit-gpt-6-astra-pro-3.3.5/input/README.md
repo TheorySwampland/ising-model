@@ -78,3 +78,7 @@ root 只重跑了两条输出路径改为可移植形式的 BR 作者脚本，�
 [moment screen](batch14-late-moment-screen.md) 及 [JSON](batch14-late-moment-screen.json)。
 这些新来源改变下一步重点，没有反写进四份冻结 proof/source 的历史。
 固定 α、先尺度后次数的正确顺序保留；原 native 正见证、正 Binder 和全题仍未证明。
+
+[batch14-publication.json](batch14-publication.json) 固定数学提交 [b73bc300](https://github.com/ACACIA0047/ising-model/commit/b73bc3004c8e0a60993e2b051d47f9f0af5c899e)、48 项预定变更、全部 285 个自有 blob、133 项并发保留及总报告 27,557 字节完整回读。
+[batch14-forum.json](batch14-forum.json) 登记唯一实际 [Forum #12 回复](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6052294423)、原稿独审、README 与最新主干核对、正文 7,403 字节逐字节回读；完整已发正文保存在 [forum-record.md](../work/forum-record.md)。
+数学证明、来源与总报告保持冻结；回执只记录已经发生的操作，研究不等待论坛回复。
