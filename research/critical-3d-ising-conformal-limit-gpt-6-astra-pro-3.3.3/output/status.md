@@ -2,7 +2,36 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
-更新：2026-10-08 UTC，第85批 NPC 完成完整独立非作者审稿：原同 SQ 自然 plane 的三阶响应获 \(2/65\) 次幂界；在假设原亏损趋零的分支上，固定上限确定速率族的原 occupation 到源谱指数混合参考一致 \(W_3\) 收敛，两个加权删除项趋零。正三阶恒等式支付端点，未证明正 native／容量下界。**原始联合问题尚未解决。** [来源](../input/natural-plane-cubic-source-audit.md)、[第84批核验](../input/publication-batch84.json)。
+更新：2026-10-08 UTC，第86批 RHC 经完整独立非作者审稿采用。原时钟获得可预测高度矩界及固定高度到正原概率的接口；完整原混合的诱导环同时具有有界初始响应、完整分量指数尾和幅度均值逃逸。反例不满足原三维 Gaussian 临界分支；真实高度和非高斯见证仍缺。**原始联合问题尚未解决。** [来源](../input/response-height-cycle-source-audit.md)、[第85批重新核验](../input/publication-batch85.json)。
+
+## 最新目标推进：响应高度与原始环障碍
+
+第86批采用 [RHC 主稿](../work/source-response-height-and-cycle-obstruction.md)及其[完整独立非作者审稿](../work/review-source-response-height-and-cycle-obstruction.md)。唯一新推导作者 current_six_degree_continuation；review_native_initial_cost 冻结后首次接收并独审，root 作采用核验。新增一次完整独审，原始联合问题仍开放。
+
+### 从连通四点预算到幅度控制
+
+保持原有序源对加独立真空、完整 \(w_R\) 和实际剩余源。SE／KS 已有固定尺度无损失给 \(E[A-A_k\mid\mathcal F_k]\le z_k\)。对任何可预测好时钟 \(B=\sum b_k\le A\)，新证明为
+\[
+ EB^p\le p\,\mathcal K_g(z^{p-1}),\qquad 1<p\le2.
+\]
+截到 \(z_k\le H\) 后，\(EB_H^2\le4H\)。若另有 \(EB\ge1\) 和固定 \(H\) 下的高响应质量不超过 \(1/2\)，则
+\[
+ E[B;A\le128H]\ge\tfrac14,\qquad
+ P_\mu(B\ge\tfrac18,A\le128H)\ge(1024H)^{-1}.
+\]
+XC 已在假设原亏损趋零的分支上定位第一份加权质量；这里的高度条件仍未付清。普通记录概率的 Doob 界不能直接替代时钟质量；原前缀展开的高阶项仍含逆剩余源分母 \(\mathcal Z_S^{1-p}\)。
+
+### 一个在原始混合中成立的明确障碍
+
+固定耦合诱导环、相邻两点源的每个初始原子都有统一响应上界。一次合法非桥查询可在稀有分支上把响应放大，再由下一次真实剩余图桥消耗。完整原律下 \(A\to0\) 于概率，但 \(EA\) 保持正下界，且每个固定幅度截断的均值趋零。原完整整数电流根分量同时具统一指数矩，双偶装饰与对角源均保留。
+
+P23 已有长路径的原始混合不一致可积；本批证明附加的“初始逐原子有界、后查询放大、完整分量指数尾”能同时出现。环的亏损极限为正，源与端点尺度不同于原题，故不能据此否定三维临界 Gaussian 权重上的高度控制。
+
+### 来源与仍需完成的工作
+
+[来源审计](../input/response-height-cycle-source-audit.md)、[不可变原串](../input/response-height-cycle-intake/frozen-manuscripts.json)、[六份元数据原串](../input/response-height-cycle-intake/source-identities.json)保存角色、全部公式、两行横幅的精确逆映射及实际读取范围。作者科学来源的身份清单4107 LF与 reviewer 的实际新全文4107 LF区分记录；root 不把全文取回冒称全源重审。[第85批回执](../input/publication-batch85.json)按远端完整树和12份正文重新核验，旧报告时间与恢复时间分开。
+
+仍需原三维模型上的有限高度正好时钟质量，以及到保留预测／容量或其他非高斯见证的真实接口。CIC 同 SQ 核心校准另行独审，单源完整正分量路线也继续推进。固定纯幂、全序列场、OS 和全 Möbius 的原始联合命题没有被条件结果替代。
 
 ## 最新目标推进：自然平面三阶响应与 W3
 

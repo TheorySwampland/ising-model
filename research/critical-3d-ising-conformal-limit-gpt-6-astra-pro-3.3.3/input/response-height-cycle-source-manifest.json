@@ -1,0 +1,985 @@
+{
+  "schema": "ising-3.3.3-source-manifest-v1",
+  "unit": "Ising 3.3.3",
+  "batch": 86,
+  "assembled_at_utc": "2026-10-08 18:50:00 UTC",
+  "purpose": "Adopt frozen RHC and its one complete independent nonauthor review; retain precise conditional height and original-goal boundaries.",
+  "previous_own_commit": "634db43ed9f5ba097a4f4aa13fd35ee3c087f753",
+  "author_frozen_utc": "2026-10-08 17:53:59 UTC",
+  "author_reported_fullreadback_utc": "2026-10-08 17:54:09 UTC",
+  "review_frozen_utc": "2026-10-08 18:17:27 UTC",
+  "review_reported_all_eight_fullreadback_utc": "2026-10-08 18:17:46 UTC",
+  "recovery_raw_readback_at_utc": "2026-10-08 18:44:10 UTC",
+  "role": {
+    "author": "current_six_degree_continuation",
+    "root": "Research question/scope and adoption checks; no additional RHC proof step",
+    "independent_reviewer": "review_native_initial_cost",
+    "prefreeze_reviewer_contribution": false,
+    "new_independent_review_count": 1,
+    "earlier_review_votes_recounted": 0
+  },
+  "raw_objects": [
+    {
+      "key": "rhc_main",
+      "git_blob": "17187ce4ebd98dd2f38217d7ebe571b1dffecb20",
+      "bytes": 24362,
+      "LF": 325,
+      "sha256": "93a2cf066b29938f24ab1a2f6dcbbe93b555da9188079cc727bc066d787b1b92",
+      "actual_full_remote_recovery_match": true
+    },
+    {
+      "key": "rhc_ledger",
+      "git_blob": "750bff9931471cecb23661d4bc96472cbcc77a89",
+      "bytes": 28930,
+      "LF": 514,
+      "sha256": "70259cdc7c232062a1b083424c3f13d30de58146ba27433a9c37fde7f9c1d564",
+      "actual_full_remote_recovery_match": true
+    },
+    {
+      "key": "rhc_protocol",
+      "git_blob": "d5e24ea0cf5a1be28c56943edbe28c0856d9a05f",
+      "bytes": 6976,
+      "LF": 89,
+      "sha256": "90f0a4409e2669854f73d55e489cb1306992c450dd77370dc48c14d97415818b",
+      "actual_full_remote_recovery_match": true
+    },
+    {
+      "key": "rhc_freeze",
+      "git_blob": "4818f7cd267b6d8781bdad5d93c632e4e636668b",
+      "bytes": 8164,
+      "LF": 182,
+      "sha256": "efb30f3fb3d9b4e607acea581104f6d3880349220e8931049dddbccb8e19191b",
+      "actual_full_remote_recovery_match": true
+    },
+    {
+      "key": "rhcr_main",
+      "git_blob": "7ab70a3533bc8d5d1eb4689169c55e2480b7ec9b",
+      "bytes": 31773,
+      "LF": 336,
+      "sha256": "696a7a1ddfb5bf2e31b7507b198cd36c57c6374146ba832214580bb911c873e9",
+      "actual_full_remote_recovery_match": true
+    },
+    {
+      "key": "rhcr_ledger",
+      "git_blob": "a79a861dc495c3065221ec37f9e20766b5110e11",
+      "bytes": 42406,
+      "LF": 850,
+      "sha256": "9758f19c91a68136989543f7b99c746e381d9e9694b56e798609b229beb7f58e",
+      "actual_full_remote_recovery_match": true
+    },
+    {
+      "key": "rhcr_protocol",
+      "git_blob": "37a878cb65a11e602fb27dd781debe373ad51a6d",
+      "bytes": 9426,
+      "LF": 154,
+      "sha256": "2904d33e48b7ae981d1e4db15c3688deddef9b42fa3aa98c044fc31f8cc547f9",
+      "actual_full_remote_recovery_match": true
+    },
+    {
+      "key": "rhcr_freeze",
+      "git_blob": "7bc106cc666d24bc90a2b0bd047fcf79f144800e",
+      "bytes": 23611,
+      "LF": 610,
+      "sha256": "0de5d3fc07d578ce9a528a1ac73e13fd405a0813322c25525e12fadfe88e3d17",
+      "actual_full_remote_recovery_match": true
+    }
+  ],
+  "canonical_maps": [
+    {
+      "raw_logical_path": "response-height-cycle/source-response-height-and-cycle-obstruction.md",
+      "raw_identity": {
+        "bytes": 24362,
+        "LF": 325,
+        "sha256": "93a2cf066b29938f24ab1a2f6dcbbe93b555da9188079cc727bc066d787b1b92",
+        "git_blob": "17187ce4ebd98dd2f38217d7ebe571b1dffecb20"
+      },
+      "published_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-response-height-and-cycle-obstruction.md",
+      "published_identity": {
+        "bytes": 24743,
+        "LF": 327,
+        "sha256": "85c5eb239c1a1d11aecd01e0a8d70e36659e0e2856800cb7a1d03524ebee8f07"
+      },
+      "transformation": "Insert only published LF3–4 after title blank line; delete exactly those two LF-terminated lines to recover immutable raw text.",
+      "inserted_lines": "> Adopted in Ising 3.3.3 batch 86 after the complete independent nonauthor [review](review-source-response-height-and-cycle-obstruction.md). The frozen author body, including its historical pending-review statement, is unchanged; removing published LF3–4 recovers the exact 325-LF original. [Provenance and open critical height](../input/response-height-cycle-source-audit.md).\n\n",
+      "body_rewritten": false
+    },
+    {
+      "raw_logical_path": "review-response-height-cycle/review-source-response-height-and-cycle-obstruction.md",
+      "raw_identity": {
+        "bytes": 31773,
+        "LF": 336,
+        "sha256": "696a7a1ddfb5bf2e31b7507b198cd36c57c6374146ba832214580bb911c873e9",
+        "git_blob": "7ab70a3533bc8d5d1eb4689169c55e2480b7ec9b"
+      },
+      "published_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-source-response-height-and-cycle-obstruction.md",
+      "published_identity": {
+        "bytes": 32164,
+        "LF": 338,
+        "sha256": "285c756aa6fa4eb18aefe2bec80350dfe27bbbeaa2fd7b2443bd458e7e4f639f"
+      },
+      "transformation": "Insert only published LF3–4 after title blank line; delete exactly those two LF-terminated lines to recover immutable raw text.",
+      "inserted_lines": "> Adopted in Ising 3.3.3 batch 86. This is the exact frozen 336-LF independent review with this two-line banner added; removing published LF3–4 recovers its original bytes. The original critical height and non-Gaussian conformal-limit goals remain open. [Author manuscript](source-response-height-and-cycle-obstruction.md) · [Provenance](../input/response-height-cycle-source-audit.md).\n\n",
+      "body_rewritten": false
+    }
+  ],
+  "metadata": {
+    "objects": 6,
+    "author_LF": 785,
+    "review_LF": 1614,
+    "total_LF": 2399,
+    "archive": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/response-height-cycle-intake/source-identities.json",
+    "exact_original_strings": true
+  },
+  "science_sources": [
+    {
+      "author_code": "SP",
+      "reviewer_code": "SP",
+      "repository": "ACACIA0047/ising-model",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/single-stop-prediction-budget.md",
+      "ref": "270a51cc4d694e9473bfcdac0670a0fbf13ffb99",
+      "logical_path": null,
+      "bytes": 19713,
+      "LF": 278,
+      "sha256": "b9022b9495f303ae29723f05b786a289a2e71f83c9c8601c136f0eef0bc9c0d9",
+      "git_blob": "53f06f1a5b5438ac2f6aaa1c2048e9e0642ecbb5",
+      "author_semantic_read": {
+        "prior_complete": "Complete object read in the preceding XC independent audit.",
+        "this_continuation": "LF 1–111 rechecked, covering SP1–SP8 and the original NS definition."
+      },
+      "author_use": "Original ordered-pair-plus-vacuum NS law, physical repetitions, preassigned query order, complete current component and padding, and SP8 deletion mean bound.",
+      "reviewer_actual_read": {
+        "ranges": [
+          [
+            1,
+            278
+          ]
+        ],
+        "kind": "fresh_complete",
+        "complete_utc": "2026-10-08 18:04:48 UTC"
+      },
+      "reviewer_use": "Original ordered pair plus vacuum, synchronous parity stop, complete integer/padding reconstruction, source-retaining deletion and E ell <= delta.",
+      "reviewer_scope_boundary": "HP and the older complete-component identity are inherited; SP's code/output descriptions were read only as prose, with no separate retrieval.",
+      "root_current_recovery_scope": "fresh complete identity retrieval only; not a new complete source proof read",
+      "root_identity_match": true
+    },
+    {
+      "author_code": "SE",
+      "reviewer_code": "SE",
+      "repository": "ACACIA0047/ising-model",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-two-color-source-extinction.md",
+      "ref": "270a51cc4d694e9473bfcdac0670a0fbf13ffb99",
+      "logical_path": null,
+      "bytes": 25476,
+      "LF": 475,
+      "sha256": "00037fab80f2b801e7df54305e346d9c0df03be53f3786bdf8050684da154c1a",
+      "git_blob": "856a4607086825f041d1aa055ded9d78caf8a3f5",
+      "author_semantic_read": {
+        "prior_complete": "Complete object read in the preceding XC independent audit.",
+        "this_continuation": "Definitions LF 11–44 and full one-step recurrence LF 55–109 rechecked; targeted response/bridge/limit excerpts and bounded keyword search were also inspected."
+      },
+      "author_use": "Finite source-response ratio and partition recurrence including infeasible shifted numerators; actual remaining-graph bridge loss, two original means, and earlier path obstruction.",
+      "reviewer_actual_read": {
+        "ranges": [
+          [
+            1,
+            240
+          ],
+          [
+            241,
+            475
+          ]
+        ],
+        "kind": "fresh_complete",
+        "complete_utc": "2026-10-08 18:04:53 UTC"
+      },
+      "reviewer_use": "Feasible sources, exact response ratio, both edge recurrences and forbidden shifted numerators; original two-color budgets, actual bridges, disconnected correction and path distinction.",
+      "reviewer_scope_boundary": "No source-inserted ratio is reclassified as a variance under a positive spin measure; no peer checker was fetched.",
+      "root_current_recovery_scope": "fresh complete identity retrieval only; not a new complete source proof read",
+      "root_identity_match": true
+    },
+    {
+      "author_code": "KS",
+      "reviewer_code": "KS",
+      "repository": "ACACIA0047/ising-model",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md",
+      "ref": "270a51cc4d694e9473bfcdac0670a0fbf13ffb99",
+      "logical_path": null,
+      "bytes": 17637,
+      "LF": 146,
+      "sha256": "02442e4616a29df4418a4bb0e3f8c465c247ae44a659abf51932d4240da0e6eb",
+      "git_blob": "4a6364627a0be2342d4c55373f211c8c0470926e",
+      "author_semantic_read": {
+        "prior_complete": "Complete object read in the preceding XC independent audit.",
+        "this_continuation": "Complete LF 1–146 reread."
+      },
+      "author_use": "Actual fixed-R critical source/outer/source-tail order, finite killed lifetime, no-loss equality. Used to deduce query-index UI of the compensated martingale at each fixed law, never R-uniform UI.",
+      "reviewer_actual_read": {
+        "ranges": [
+          [
+            1,
+            146
+          ]
+        ],
+        "kind": "fresh_complete",
+        "complete_utc": "2026-10-08 18:04:58 UTC"
+      },
+      "reviewer_use": "Entire KS1–KS11 and proofs: actual fixed-even-source parity tilt, killed lifetime, source-averaged response-tail cancellation, positive finite-deletion correlations and fixed-real-R outer/source order.",
+      "reviewer_scope_boundary": "ADS current nonpercolation/critical continuity and the older critical-rooted note remain adopted inputs. Neither external ADS nor that separate note was newly fetched in this review; no full-primary audit is claimed.",
+      "root_current_recovery_scope": "fresh complete identity retrieval only; not a new complete source proof read",
+      "root_identity_match": true
+    },
+    {
+      "author_code": "P22R",
+      "reviewer_code": "P22R",
+      "repository": "ACACIA0047/ising-model",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p22-source-extinction.md",
+      "ref": "270a51cc4d694e9473bfcdac0670a0fbf13ffb99",
+      "logical_path": null,
+      "bytes": 19953,
+      "LF": 188,
+      "sha256": "3469d6ada996e035f8d9f26a7b22cd2776caab9f5f2a985d54b0bad0248a1aa2",
+      "git_blob": "23795c8355781932c98aec06ca78db2b1530dc34",
+      "author_semantic_read": {
+        "prior_complete": "Complete object read in the preceding XC independent audit.",
+        "this_continuation": "Existing complete prior reading retained; no new full reread or extra review vote."
+      },
+      "author_use": "Existing complete nonauthor review of the preceding SE/KS objects. No extra independent-review vote is assigned.",
+      "reviewer_actual_read": {
+        "ranges": [
+          [
+            1,
+            188
+          ]
+        ],
+        "kind": "fresh_complete",
+        "complete_utc": "2026-10-08 18:05:09 UTC"
+      },
+      "reviewer_use": "Complete SE/KS review and inherited input limits; EP and finite diagnostics read as scope/context.",
+      "reviewer_scope_boundary": "EP, diagnostic code/results, sidecar and papers listed inside this review were not separately retrieved or executed.",
+      "root_current_recovery_scope": "fresh complete identity retrieval only; not a new complete source proof read",
+      "root_identity_match": true
+    },
+    {
+      "author_code": "XC",
+      "reviewer_code": "XC",
+      "repository": "ACACIA0047/ising-model",
+      "path": null,
+      "ref": null,
+      "logical_path": "source-extinction-clock/localized-source-extinction-clock.md",
+      "bytes": 24721,
+      "LF": 306,
+      "sha256": "ad6c839745278b49628e4f82a6c7f95182f7855ba0fbe789aca343d9972fee6d",
+      "git_blob": "b969cab94f66755a9c9ccb0e8ac2c3528c541c82",
+      "author_semantic_read": {
+        "prior_complete": "Entire frozen object read and reconstructed in the earlier completed XC review.",
+        "this_continuation": "Definitions XC2–5 and good-clock XC24–26 plus the explicit open boundary reread."
+      },
+      "author_use": "Exact predictable marked clock, its good-clock restrictions and lower mass under the stated delta-to-zero branch. Raw frozen author object is bound, not a silently edited canonical file.",
+      "reviewer_actual_read": {
+        "ranges": [
+          [
+            1,
+            163
+          ],
+          [
+            164,
+            306
+          ]
+        ],
+        "kind": "fresh_complete",
+        "complete_utc": "2026-10-08 18:05:20 UTC"
+      },
+      "reviewer_use": "Full XC1–XC26, especially original predictable d_k^{xy}, finite clock, full labeled switching, first-kill test class, good-clock restrictions and EB>=1 on the stated delta-zero branch.",
+      "reviewer_scope_boundary": "CT component containment is credited as XC's adopted input; no new CT/CTR or external source reread is claimed. The RHC height tail is not paid by XC.",
+      "root_current_recovery_scope": "fresh complete identity retrieval only; not a new complete source proof read",
+      "root_identity_match": true
+    },
+    {
+      "author_code": "XCR",
+      "reviewer_code": "XCR",
+      "repository": "ACACIA0047/ising-model",
+      "path": null,
+      "ref": null,
+      "logical_path": "review-source-extinction-clock/review-localized-source-extinction-clock.md",
+      "bytes": 32345,
+      "LF": 314,
+      "sha256": "bcd3745551cefb7809b3c9f6c79df5292517ee08ba9bc96ffefeb1bd2a8fcd18",
+      "git_blob": "83f2e3df8c7838e13d4dbac3175d8181fd136066",
+      "author_semantic_read": {
+        "prior_complete": "Entire frozen object read and reconstructed in the earlier completed XC review.",
+        "this_continuation": "Prior full reading retained; this is the present author's old review and is not an independent review of RHC."
+      },
+      "author_use": "Historical completed XC independent review by this present author. Not a source of independent validation for the new RHC proof.",
+      "reviewer_actual_read": {
+        "ranges": [
+          [
+            1,
+            162
+          ],
+          [
+            163,
+            314
+          ]
+        ],
+        "kind": "fresh_complete",
+        "complete_utc": "2026-10-08 18:05:34 UTC"
+      },
+      "reviewer_use": "Full previous XC nonauthor audit, exact conditional versus original laws, source normalizers and limits.",
+      "reviewer_scope_boundary": "This historical review is not independent validation of RHC. Its 9-source audit is not inherited as my own new 9-source read.",
+      "root_current_recovery_scope": "fresh complete identity retrieval only; not a new complete source proof read",
+      "root_identity_match": true
+    },
+    {
+      "author_code": "ML",
+      "reviewer_code": "ML",
+      "repository": "ACACIA0047/ising-model",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-marked-extinction-localization.md",
+      "ref": "ab21816fcb5a6f2c9b21cb491057806e7345d060",
+      "logical_path": null,
+      "bytes": 24179,
+      "LF": 356,
+      "sha256": "d030bd204397f08a4d59e4a08c5986859a78fa5f49aaff20aa220757783ba53a",
+      "git_blob": "f11045beddaf1d943b3d9d513d5c3c92d28e0863",
+      "author_semantic_read": {
+        "this_continuation": "Complete LF 1–356 read in the P23 bounded intake after the XC review freeze.",
+        "ancestry": "No peer checker/output or underlying primary source newly read or executed; references within this object are not separate readings."
+      },
+      "author_use": "ME32–33 existing full original path non-UI, four-mark domination and early-query scope, distinguished from new post-query cycle amplification.",
+      "reviewer_actual_read": {
+        "ranges": [
+          [
+            1,
+            180
+          ],
+          [
+            181,
+            356
+          ]
+        ],
+        "kind": "fresh_complete",
+        "complete_utc": "2026-10-08 18:06:00 UTC"
+      },
+      "reviewer_use": "Full ME1–ME33, original four-mark marginal, early-killing geometry, existing complete-mixture path non-UI ME32–ME33 and its distinction from RHC's bounded initial height.",
+      "reviewer_scope_boundary": "The optional susceptibility interpolation and its paper ancestry are not newly imported to RHC. The peer checker and author ledger were not fetched.",
+      "root_current_recovery_scope": "fresh complete identity retrieval only; not a new complete source proof read",
+      "root_identity_match": true
+    },
+    {
+      "author_code": "FI",
+      "reviewer_code": "FI",
+      "repository": "ACACIA0047/ising-model",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-finite-island-retention.md",
+      "ref": "ab21816fcb5a6f2c9b21cb491057806e7345d060",
+      "logical_path": null,
+      "bytes": 25953,
+      "LF": 362,
+      "sha256": "306a72e0baffe2a0fe02e124b6cc068dfcd4b7b7a2c02c06e9dfaa480c77c700",
+      "git_blob": "2406133b44fbef0950bb0e012fe58d123b6ed9b8",
+      "author_semantic_read": {
+        "this_continuation": "Complete LF 1–362 read in the P23 bounded intake after the XC review freeze.",
+        "ancestry": "No peer checker/output or underlying primary source newly read or executed; references within this object are not separate readings."
+      },
+      "author_use": "Ordinary fixed-marginal finite-island budgets and exact initial singleton-family scope, retained as a comparison, not promoted to clock-height control.",
+      "reviewer_actual_read": {
+        "ranges": [
+          [
+            1,
+            184
+          ],
+          [
+            185,
+            362
+          ]
+        ],
+        "kind": "fresh_complete",
+        "complete_utc": "2026-10-08 18:06:09 UTC"
+      },
+      "reviewer_use": "Full FI1–FI24: ordinary fixed-marginal terminal-island payment, actual retained paths, singleton critical ratio, exact payment for only the specified initial-prefix family.",
+      "reviewer_scope_boundary": "Neither ordinary random-set mass nor this prefix family's mean is the full height-weighted extinction budget. No new RG/IR/DCT primary audit.",
+      "root_current_recovery_scope": "fresh complete identity retrieval only; not a new complete source proof read",
+      "root_identity_match": true
+    },
+    {
+      "author_code": "P23R",
+      "reviewer_code": "P23R",
+      "repository": "ACACIA0047/ising-model",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p23-marked-island.md",
+      "ref": "ab21816fcb5a6f2c9b21cb491057806e7345d060",
+      "logical_path": null,
+      "bytes": 34747,
+      "LF": 257,
+      "sha256": "63518c71050d490eda156e6be5195afbcb1512ecb7ffdc5971ed015ffd9da675",
+      "git_blob": "e7fb7e01ec6e2609a7018e42b88c36af1bd2b7c0",
+      "author_semantic_read": {
+        "this_continuation": "Complete LF 1–257 read in the P23 bounded intake after the XC review freeze.",
+        "ancestry": "No peer checker/output or underlying primary source newly read or executed; references within this object are not separate readings."
+      },
+      "author_use": "Complete actual peer review and its final FI binding, including its limited primary/checker provenance. It is not another review vote.",
+      "reviewer_actual_read": {
+        "ranges": [
+          [
+            1,
+            129
+          ],
+          [
+            130,
+            257
+          ]
+        ],
+        "kind": "fresh_complete",
+        "complete_utc": "2026-10-08 18:06:19 UTC"
+      },
+      "reviewer_use": "Full review including final FI identity and accepted scope corrections in §11; verifies the exact final published FI compared here.",
+      "reviewer_scope_boundary": "Descriptions of full checker/output and primary reads do not constitute my own retrieval of those objects.",
+      "root_current_recovery_scope": "fresh complete identity retrieval only; not a new complete source proof read",
+      "root_identity_match": true
+    },
+    {
+      "author_code": "P23F",
+      "reviewer_code": "P23F",
+      "repository": "ACACIA0047/ising-model",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/continuation-frontier-p23-2026-10-08.md",
+      "ref": "ab21816fcb5a6f2c9b21cb491057806e7345d060",
+      "logical_path": null,
+      "bytes": 15738,
+      "LF": 148,
+      "sha256": "098b56748253867344a8341e9b43d9554c3661684db3953d652ce92b815a13f2",
+      "git_blob": "f46bec9fc67a2d675c888f5e89a2c5dd82b330c2",
+      "author_semantic_read": {
+        "this_continuation": "Complete LF 1–148 read in the P23 bounded intake after the XC review freeze.",
+        "ancestry": "No peer checker/output or underlying primary source newly read or executed; references within this object are not separate readings."
+      },
+      "author_use": "Full statement of the unresolved original objective and the P23 late-response frontier; context only.",
+      "reviewer_actual_read": {
+        "ranges": [
+          [
+            1,
+            148
+          ]
+        ],
+        "kind": "fresh_complete",
+        "complete_utc": "2026-10-08 18:06:23 UTC"
+      },
+      "reviewer_use": "Complete 148-LF frontier, O1–O5 still open and explicit late-response/ordinary-mass distinction.",
+      "reviewer_scope_boundary": "No full repository/tree audit, inherited claims audit or priority claim is taken from this navigation record.",
+      "root_current_recovery_scope": "fresh complete identity retrieval only; not a new complete source proof read",
+      "root_identity_match": true
+    },
+    {
+      "author_code": "SH",
+      "reviewer_code": "SH",
+      "repository": "ACACIA0047/ising-model",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/source-extinction-sq-horizon.md",
+      "ref": "2f7d2bc576685074d4002ebfeace05434dacd59c",
+      "logical_path": null,
+      "bytes": 7890,
+      "LF": 190,
+      "sha256": "744e28f9d211bec222ee56ec4d2cf1dbb1a5d580a4f526ac21f29cc64b1b42e2",
+      "git_blob": "d8f6cd6fddcdf01bb5c5e33ff2ecb196f3147a2a",
+      "author_semantic_read": {
+        "this_continuation": "Complete LF 1–190 read before RHC freeze, after the cycle/height draft had been formed.",
+        "use": "Bounded source comparison in section 7; not a new theorem premise supplying a height bound, nor an additional independent-review vote.",
+        "ancestry": "No underlying checker/output, RC source, or primary paper newly fetched or run for this comparison."
+      },
+      "author_use": "Existing same-SQ sublinear horizon refinement; section 7 comparison only. Its RC antecedent is not independently re-imported as a new RHC input.",
+      "reviewer_actual_read": {
+        "ranges": [
+          [
+            1,
+            190
+          ]
+        ],
+        "kind": "fresh_complete",
+        "complete_utc": "2026-10-08 18:06:34 UTC"
+      },
+      "reviewer_use": "Full SH1–SH7: same-SQ shell sum, sublinear selected-query horizon, loss-weighted linear-scale quantile, no unweighted probability conclusion.",
+      "reviewer_scope_boundary": "RC's stated local SQ envelope is an adopted input of SH, not a new RHC premise or a separately fetched source.",
+      "root_current_recovery_scope": "fresh complete identity retrieval only; not a new complete source proof read",
+      "root_identity_match": true
+    },
+    {
+      "author_code": "SHR",
+      "reviewer_code": "SHR",
+      "repository": "ACACIA0047/ising-model",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-source-extinction-sq-horizon.md",
+      "ref": "2f7d2bc576685074d4002ebfeace05434dacd59c",
+      "logical_path": null,
+      "bytes": 13078,
+      "LF": 111,
+      "sha256": "20973d299c9503f02e2d9a888dc50e4e982c6fa05889921e7111eb06fddd7b0d",
+      "git_blob": "d5cc1fa4c6cafd18691cf1c91b0fc32392b33c0e",
+      "author_semantic_read": {
+        "this_continuation": "Complete LF 1–111 read before RHC freeze, after the cycle/height draft had been formed.",
+        "use": "Bounded source comparison in section 7; not a new theorem premise supplying a height bound, nor an additional independent-review vote.",
+        "ancestry": "No underlying checker/output, RC source, or primary paper newly fetched or run for this comparison."
+      },
+      "author_use": "Complete existing review of SH and its actual ancestor reading ranges; no reviewer count added.",
+      "reviewer_actual_read": {
+        "ranges": [
+          [
+            1,
+            111
+          ]
+        ],
+        "kind": "fresh_complete",
+        "complete_utc": "2026-10-08 18:06:34 UTC"
+      },
+      "reviewer_use": "Full SH review: actual law, selected-query normalization, same SQ and successive limits, distinction from unweighted record probability.",
+      "reviewer_scope_boundary": "Its selected RC/ES/P23 scopes are its own; no checker or external ancestor was newly read through this review.",
+      "root_current_recovery_scope": "fresh complete identity retrieval only; not a new complete source proof read",
+      "root_identity_match": true
+    },
+    {
+      "author_code": "PS",
+      "reviewer_code": "PS",
+      "repository": "ACACIA0047/ising-model",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/source-extinction-pairing-separation.md",
+      "ref": "2f7d2bc576685074d4002ebfeace05434dacd59c",
+      "logical_path": null,
+      "bytes": 15443,
+      "LF": 304,
+      "sha256": "747423b7d7a5b0bb23a84773360f56cbf6713eab0f66fecd58ee05bbc25e0cb8",
+      "git_blob": "4a1be4ba84f75a622f75e97221bc2bc19768674a",
+      "author_semantic_read": {
+        "this_continuation": "Complete LF 1–304 read before RHC freeze, after the cycle/height draft had been formed.",
+        "use": "Bounded source comparison in section 7; not a new theorem premise supplying a height bound, nor an additional independent-review vote.",
+        "ancestry": "No underlying checker/output, RC source, or primary paper newly fetched or run for this comparison."
+      },
+      "author_use": "ES8–13 exact same-colored-law pairing-sector dissection, TV and L1/L2 amplification escape; credited and distinguished from absolute source-response height.",
+      "reviewer_actual_read": {
+        "ranges": [
+          [
+            1,
+            162
+          ],
+          [
+            163,
+            304
+          ]
+        ],
+        "kind": "fresh_complete",
+        "complete_utc": "2026-10-08 18:06:41 UTC"
+      },
+      "reviewer_use": "Full ES1–ES13: original versus changed source law, total-record switching, same-colored killing sector identity, exact TV and loss-weighted ratio escape.",
+      "reviewer_scope_boundary": "No source switch is applied to a colored killing event; L1/L2 ratio is not RHC z_k or A. SR and diagnostics are not separately fetched.",
+      "root_current_recovery_scope": "fresh complete identity retrieval only; not a new complete source proof read",
+      "root_identity_match": true
+    },
+    {
+      "author_code": "PSR",
+      "reviewer_code": "PSR",
+      "repository": "ACACIA0047/ising-model",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-source-extinction-pairing-separation.md",
+      "ref": "2f7d2bc576685074d4002ebfeace05434dacd59c",
+      "logical_path": null,
+      "bytes": 14830,
+      "LF": 276,
+      "sha256": "2091c62eb8e3f12a4d78df14fb04aa330ad54aeb7a23f37ff691b6b2759dbb93",
+      "git_blob": "f3edd54aff8e86269e75e93bced2f06ad5a65f1f",
+      "author_semantic_read": {
+        "this_continuation": "Complete LF 1–276 read before RHC freeze, after the cycle/height draft had been formed.",
+        "use": "Bounded source comparison in section 7; not a new theorem premise supplying a height bound, nor an additional independent-review vote.",
+        "ancestry": "No underlying checker/output, RC source, or primary paper newly fetched or run for this comparison."
+      },
+      "author_use": "Complete existing ES review including later P23 overlap correction; no extra vote or checker execution.",
+      "reviewer_actual_read": {
+        "ranges": [
+          [
+            1,
+            276
+          ]
+        ],
+        "kind": "fresh_complete",
+        "complete_utc": "2026-10-08 18:06:44 UTC"
+      },
+      "reviewer_use": "Complete review, including later P23 credit/overlap section LF235–276.",
+      "reviewer_scope_boundary": "Its full checker/output and primary-ancestry descriptions are not my new reads or execution. Not an extra RHC proof premise.",
+      "root_current_recovery_scope": "fresh complete identity retrieval only; not a new complete source proof read",
+      "root_identity_match": true
+    },
+    {
+      "author_code": "TI",
+      "reviewer_code": "TI",
+      "repository": "ACACIA0047/ising-model",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/trajectory-information-source-gap.md",
+      "ref": "2f7d2bc576685074d4002ebfeace05434dacd59c",
+      "logical_path": null,
+      "bytes": 16850,
+      "LF": 256,
+      "sha256": "1aad7c6c22bd7e43002181ee8cf00ea44dd5d0e00bd77b54af6e8db2ad0b3875",
+      "git_blob": "69ead5d5c282a4921c32fe321ce575aa2533852d",
+      "author_semantic_read": {
+        "this_continuation": "Complete LF 1–256 read before RHC freeze, after the cycle/height draft had been formed.",
+        "use": "Bounded source comparison in section 7; not a new theorem premise supplying a height bound, nor an additional independent-review vote.",
+        "ancestry": "No underlying checker/output, RC source, or primary paper newly fetched or run for this comparison."
+      },
+      "author_use": "Existing original hard-native trajectory entropy/source-direction distinction and exact edgeless benchmark; different experiment, comparison only.",
+      "reviewer_actual_read": {
+        "ranges": [
+          [
+            1,
+            256
+          ]
+        ],
+        "kind": "fresh_complete",
+        "complete_utc": "2026-10-08 18:06:49 UTC"
+      },
+      "reviewer_use": "Full TI1–TI19: original independent hard native and fresh-spin Gaussian trajectory, entropy trace, source Fisher/covariance distinction and exact edgeless benchmark.",
+      "reviewer_scope_boundary": "Its trajectory is not the NS current history; no positive native floor transfers. FNC/NPG sources and finite code/output were not separately fetched.",
+      "root_current_recovery_scope": "fresh complete identity retrieval only; not a new complete source proof read",
+      "root_identity_match": true
+    },
+    {
+      "author_code": "TIR",
+      "reviewer_code": "TIR",
+      "repository": "ACACIA0047/ising-model",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-trajectory-information-source-gap.md",
+      "ref": "2f7d2bc576685074d4002ebfeace05434dacd59c",
+      "logical_path": null,
+      "bytes": 12961,
+      "LF": 140,
+      "sha256": "01ba552cbd18ae48a266b32338bf763cb103257f42214449ab49d2f71ff1d025",
+      "git_blob": "4bd838b3efdbf514abe27375653fd4dc762ccbcf",
+      "author_semantic_read": {
+        "this_continuation": "Complete LF 1–140 read before RHC freeze, after the cycle/height draft had been formed.",
+        "use": "Bounded source comparison in section 7; not a new theorem premise supplying a height bound, nor an additional independent-review vote.",
+        "ancestry": "No underlying checker/output, RC source, or primary paper newly fetched or run for this comparison."
+      },
+      "author_use": "Complete existing TI review with actual source/checker limits; no inherited source-source transfer assumed.",
+      "reviewer_actual_read": {
+        "ranges": [
+          [
+            1,
+            140
+          ]
+        ],
+        "kind": "fresh_complete",
+        "complete_utc": "2026-10-08 18:06:55 UTC"
+      },
+      "reviewer_use": "Full TI review including finite/infinite entropy completion, drift term, actual native benchmark and validation limits.",
+      "reviewer_scope_boundary": "Its checker/input reading remains its own historical scope, not additional reviewer reading here.",
+      "root_current_recovery_scope": "fresh complete identity retrieval only; not a new complete source proof read",
+      "root_identity_match": true
+    }
+  ],
+  "scientific_reading_totals": {
+    "identity_sources": 16,
+    "identity_LF": 4107,
+    "identity_bytes": 321514,
+    "author_actual_scope": {
+      "identity_verified_objects": 16,
+      "sum_of_bound_source_LF": 4107,
+      "warning": "4107 LF is an identity inventory, not a claim of a new complete semantic rereading of all ancestors in this continuation.",
+      "historical_XC_fullread_objects": [
+        "SP 278",
+        "SE 475",
+        "KS 146",
+        "P22R 188",
+        "XC 306",
+        "XCR 314"
+      ],
+      "current_P23_fullread": {
+        "objects": 4,
+        "LF": 1123,
+        "scope": "ME 356 + FI 362 + full review 257 + frontier 148; all full reads after XC review freeze."
+      },
+      "current_335_batch18_fullread": {
+        "objects": 6,
+        "LF": 1277,
+        "scope": "SH 190 + SHR 111 + ES 304 + ESR 276 + TI 256 + TIR 140, all before RHC freeze."
+      },
+      "current_old_source_rereads": "KS entire 146 LF; SP LF1–111; SE definitions and full recurrence, plus targeted response/bridge/limit excerpts; XC definitions and XC24–26/open scope. Other old full reads remain their prior actual reading.",
+      "primary_papers": "Zero new primary-paper retrieval or full audit in this continuation. Adopted KS/ME/SH ancestry retains the precisely stated source scopes.",
+      "checkers": "No mathematical checker, numerical enumeration/search, finite spin/current program, peer author helper, or peer test output was fetched or executed. Descriptions inside fully read reviews are not separate code/output readings."
+    },
+    "independent_reviewer_actual_scope": {
+      "author_objects": 4,
+      "author_bytes": 68432,
+      "author_LF": 1110,
+      "source_objects": 16,
+      "source_bytes": 321514,
+      "source_LF": 4107,
+      "fresh_complete_sources": 16,
+      "fresh_partial_sources": 0,
+      "identity_only_listed_sources": 0,
+      "source_groups": {
+        "SP_SE_KS_P22R_XC_XCR_LF": 1707,
+        "P23_four_LF": 1123,
+        "peer335_six_LF": 1277
+      },
+      "warning": "Here 4107 LF is both the identity inventory and the actual fresh complete semantic reading. In the AUTHOR ledger it is only an identity inventory; those different historical claims must not be conflated."
+    },
+    "root": {
+      "prior_author_main_and_metadata": "Full 325 LF + 785 LF before reset; historical scope, exact prior timestamps unavailable.",
+      "renewed_author_main": {
+        "at": "2026-10-08 18:46:29 UTC",
+        "LF": 325,
+        "complete": true,
+        "ranges": [
+          [
+            1,
+            163
+          ],
+          [
+            164,
+            325
+          ]
+        ],
+        "reconstructed": "RHC1–RHC22 and RHC19b, all unnumbered scope, following prior full read before reset; new independent reviewer remains NI alone"
+      },
+      "new_review_main": {
+        "complete_LF": 336,
+        "at": "2026-10-08 18:44:26 UTC",
+        "claims": "RHC1–RHC22, RHC19b, unnumbered proofs and scope; full 336 LF read postfreeze; main semantic reconstruction, not fresh root full 16-source proof reading"
+      },
+      "new_review_metadata": {
+        "ledger_LF": 850,
+        "protocol_LF": 154,
+        "freeze_LF": 610,
+        "total": 1614,
+        "complete": true,
+        "at": "2026-10-08 18:45:10 UTC",
+        "helper": "reviewer helper read statically and not executed"
+      },
+      "source_identity_rebinding": {
+        "at": "2026-10-08 18:44:44 UTC",
+        "count": 16,
+        "LF": 4107,
+        "bytes": 321514
+      },
+      "all_16_sources_new_semantic_fullread": false
+    }
+  },
+  "concurrent_navigation": {
+    "immutable_ref": "58f69d8277dea1d611613445dac54b24bf2ee52d",
+    "relative_to_own85": {
+      "commits": 9,
+      "changed_paths": 37,
+      "own_changed_paths": 0
+    },
+    "new_entries": [
+      {
+        "unit": "Ising 3.3.6",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/ENTRY.md",
+        "ref": "58f69d8277dea1d611613445dac54b24bf2ee52d",
+        "bytes": 6119,
+        "LF": 67,
+        "sha256": "c455d4fa5a967af4a35c30647055fffba6d5b01034b787bbab0b251ed811380c",
+        "git_blob": "65f2d2b305d4a224114d4f7c773b742b21bfe6e0",
+        "reading": "complete ENTRY only, no proof adoption",
+        "range": [
+          1,
+          67
+        ]
+      },
+      {
+        "unit": "Ising 3.3.7",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/ENTRY.md",
+        "ref": "58f69d8277dea1d611613445dac54b24bf2ee52d",
+        "bytes": 5979,
+        "LF": 67,
+        "sha256": "0f48c60de105a45a31f733a54a65ca5700bff9055fb0b71f6dab12701e1a1ce8",
+        "git_blob": "347462557b94dbc2fe74460f361b75fd25f2c179",
+        "reading": "complete ENTRY only, no proof adoption",
+        "range": [
+          1,
+          67
+        ]
+      },
+      {
+        "unit": "Ising 3.3.8",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/ENTRY.md",
+        "ref": "58f69d8277dea1d611613445dac54b24bf2ee52d",
+        "bytes": 5816,
+        "LF": 67,
+        "sha256": "471b2d52640ec38dbb82e64e6c6eefd8a5f4031ec5de36b70b9b58c6d0868b0e",
+        "git_blob": "c411bc3b5a7f939a50d693eaf7897f673f6dc794",
+        "reading": "complete ENTRY only, no proof adoption",
+        "range": [
+          1,
+          67
+        ]
+      },
+      {
+        "unit": "Ising 3.3.9",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/ENTRY.md",
+        "ref": "58f69d8277dea1d611613445dac54b24bf2ee52d",
+        "bytes": 5905,
+        "LF": 67,
+        "sha256": "3aa0e08aa216d7a380e05b1222dd7e20c742b3cf318e83fcb1edb48d8e5f8ab5",
+        "git_blob": "8f3e0c438be4ef4963542abbe0f5c38c6df8a8f9",
+        "reading": "complete ENTRY only, no proof adoption",
+        "range": [
+          1,
+          67
+        ]
+      },
+      {
+        "unit": "Ising 3.3.10",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/ENTRY.md",
+        "ref": "58f69d8277dea1d611613445dac54b24bf2ee52d",
+        "bytes": 5889,
+        "LF": 67,
+        "sha256": "8c3c6f949cb04fadd971346d42a46a22e67bc3d9588387ecd684856464ae4698",
+        "git_blob": "7a8b7b249a7e897d84b64d965d703ac78646c30c",
+        "reading": "complete ENTRY only, no proof adoption",
+        "range": [
+          1,
+          67
+        ]
+      }
+    ],
+    "new_entry_full_LF": 335,
+    "commit_metadata_only": [
+      {
+        "sha": "a0d97bd918fe09fe32cf5016664efa4b10765729",
+        "meaning": "3.3.2 batch70 title/path scope only; no theorem premise adopted by this batch"
+      },
+      {
+        "sha": "544dd1b0ef02e31d46094f32e09abb2e2819636d",
+        "meaning": "3.3.4 batch19 title/path scope only; no theorem premise adopted by this batch"
+      }
+    ]
+  },
+  "root_identity_protocol": {
+    "scope": "UTF-8 byte length, LF and SHA256 computed independently; Git blob matched to immutable requested object or returned path SHA. Root did not independently calculate Git SHA1 in this recovery.",
+    "root_own_sha256_source": "function sha256Text(s){\n  const b=[];for(const ch of s){let c=ch.codePointAt(0);if(c>=0xd800&&c<=0xdfff)c=0xfffd;if(c<128)b.push(c);else if(c<2048)b.push(192|(c>>>6),128|(c&63));else if(c<65536)b.push(224|(c>>>12),128|((c>>>6)&63),128|(c&63));else b.push(240|(c>>>18),128|((c>>>12)&63),128|((c>>>6)&63),128|(c&63));}\n  const length=b.length;const bitHi=Math.floor(length/0x20000000);const bitLo=(length*8)>>>0;b.push(128);while(b.length%64!==56)b.push(0);for(let k=3;k>=0;k--)b.push((bitHi>>>(8*k))&255);for(let k=3;k>=0;k--)b.push((bitLo>>>(8*k))&255);\n  const K=[0x428a2f98,0x71374491,0xb5c0fbcf,0xe9b5dba5,0x3956c25b,0x59f111f1,0x923f82a4,0xab1c5ed5,0xd807aa98,0x12835b01,0x243185be,0x550c7dc3,0x72be5d74,0x80deb1fe,0x9bdc06a7,0xc19bf174,0xe49b69c1,0xefbe4786,0x0fc19dc6,0x240ca1cc,0x2de92c6f,0x4a7484aa,0x5cb0a9dc,0x76f988da,0x983e5152,0xa831c66d,0xb00327c8,0xbf597fc7,0xc6e00bf3,0xd5a79147,0x06ca6351,0x14292967,0x27b70a85,0x2e1b2138,0x4d2c6dfc,0x53380d13,0x650a7354,0x766a0abb,0x81c2c92e,0x92722c85,0xa2bfe8a1,0xa81a664b,0xc24b8b70,0xc76c51a3,0xd192e819,0xd6990624,0xf40e3585,0x106aa070,0x19a4c116,0x1e376c08,0x2748774c,0x34b0bcb5,0x391c0cb3,0x4ed8aa4a,0x5b9cca4f,0x682e6ff3,0x748f82ee,0x78a5636f,0x84c87814,0x8cc70208,0x90befffa,0xa4506ceb,0xbef9a3f7,0xc67178f2];\n  const H=[0x6a09e667,0xbb67ae85,0x3c6ef372,0xa54ff53a,0x510e527f,0x9b05688c,0x1f83d9ab,0x5be0cd19],rr=(x,n)=>(x>>>n)|(x<<(32-n)),w=new Array(64);\n  for(let o=0;o<b.length;o+=64){for(let i=0;i<16;i++)w[i]=((b[o+4*i]<<24)|(b[o+4*i+1]<<16)|(b[o+4*i+2]<<8)|b[o+4*i+3])>>>0;for(let i=16;i<64;i++){const x=w[i-15],y=w[i-2];w[i]=(w[i-16]+(rr(x,7)^rr(x,18)^(x>>>3))+w[i-7]+(rr(y,17)^rr(y,19)^(y>>>10)))>>>0;}let [a,c,d,e,f,g,h,j]=H;for(let i=0;i<64;i++){const t1=(j+(rr(f,6)^rr(f,11)^rr(f,25))+((f&g)^(~f&h))+K[i]+w[i])>>>0,t2=((rr(a,2)^rr(a,13)^rr(a,22))+((a&c)^(a&d)^(c&d)))>>>0;j=h;h=g;g=f;f=(e+t1)>>>0;e=d;d=c;c=a;a=(t1+t2)>>>0;}const v=[a,c,d,e,f,g,h,j];for(let i=0;i<8;i++)H[i]=(H[i]+v[i])>>>0;}\n  return H.map(x=>x.toString(16).padStart(8,\"0\")).join(\"\");\n}",
+    "calibration": {
+      "at": "2026-10-08 18:43:30 UTC",
+      "tests": [
+        {
+          "input": "",
+          "expected": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "actual": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "input": "abc",
+          "expected": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+          "actual": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad"
+        },
+        {
+          "input": "abcdbcdecdefdefgefghfghighijhijkijkljklmklmnlmnomnopnopq",
+          "expected": "248d6a61d20638b8e5c026930c3e6039a33ce45964ff2167f6ecedd419db06c1",
+          "actual": "248d6a61d20638b8e5c026930c3e6039a33ce45964ff2167f6ecedd419db06c1"
+        }
+      ],
+      "source_sha256": "f1326694c971ba601d8a3ac106b59cfe618e0572d7cd088a03754488c91b756f",
+      "created_after_volatile_reset": true,
+      "crosscheck_unicode": {
+        "input": "中\n𝄞",
+        "expected_bytes": [
+          228,
+          184,
+          173,
+          10,
+          240,
+          157,
+          132,
+          158
+        ],
+        "bytes": 8,
+        "LF": 1,
+        "expected_sha256": "a8c4e53250d22932ee72a592987a39c67023b4b88e68e36b72c37d0b47e79f67",
+        "source": "independently frozen reviewer protocol; root's newly written helper crosscheck only"
+      }
+    },
+    "author_helper_static_identity": {
+      "bytes": 2990,
+      "LF": 10,
+      "sha256": "27f96554982956357a68dac09fe4d5bd92313acfbe0e04863218ce52818efb28"
+    },
+    "review_helper_static_identity": {
+      "bytes": 2950,
+      "LF": 8,
+      "sha256": "54ce1d6b69b091d032f05f9817c7adf6562b5665ae3b40cb45a63da3ec6e9c0a"
+    },
+    "contributor_helpers_executed": 0,
+    "mathematical_checkers_executed": 0,
+    "numerical_simulations": 0
+  },
+  "recovery": {
+    "observed": "Volatile stores returned undefined. Cause unknown. Published85 and all RHC/CIC and RHC-review frozen objects genuinely existed remotely.",
+    "baseline_receipt": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/publication-batch85.json",
+    "unpublished_late_work": "No complete late theorem or manuscript had been frozen; not counted as saved.",
+    "new_file_strings_stored_before_remote_creation": true
+  },
+  "scope": {
+    "proved": "RHC1–RHC22 plus RHC19b and full unnumbered proofs; finite-height conditional original-probability interface and exact full-original-law cycle obstruction.",
+    "unpaid": [
+      "Finite-height positive good-clock mass for the actual critical full Gaussian experiment",
+      "A retained prediction/capacity or other original non-Gaussian witness from a positive clock event",
+      "Fixed pure power and constant, full mesh field and mixed moments, non-Gaussianity, full OS and Möbius joint goal"
+    ],
+    "cycle_not_original_counterexample": true,
+    "no_new_external_primary_paper_adopted": true,
+    "original_goal_open": true
+  },
+  "prepared_payloads_except_this_manifest": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-response-height-and-cycle-obstruction.md",
+      "bytes": 24743,
+      "LF": 327,
+      "sha256": "85c5eb239c1a1d11aecd01e0a8d70e36659e0e2856800cb7a1d03524ebee8f07"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-source-response-height-and-cycle-obstruction.md",
+      "bytes": 32164,
+      "LF": 338,
+      "sha256": "285c756aa6fa4eb18aefe2bec80350dfe27bbbeaa2fd7b2443bd458e7e4f639f"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/response-height-cycle-intake/frozen-manuscripts.json",
+      "bytes": 61672,
+      "LF": 63,
+      "sha256": "eeb5dc9a1e5c675b456fa6c9e45f598d04916aa214506b13818367b4a5540e65"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/response-height-cycle-intake/source-identities.json",
+      "bytes": 137473,
+      "LF": 258,
+      "sha256": "f50f2343f36ffc8839f0fea97db644c70638945c1e38333146bc1924df5c2765"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/publication-batch85.json",
+      "bytes": 5429,
+      "LF": 120,
+      "sha256": "38327702593993310853f383c878df6443f7560bbbce46e8fcc230c86eab6cbb"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/response-height-cycle-source-audit.md",
+      "bytes": 9081,
+      "LF": 98,
+      "sha256": "dd4ad7a7526a67d3972d01056b2810ac6f61a6685205b0bf30e7f9d4a4500f87"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/ENTRY.md",
+      "bytes": 69164,
+      "LF": 218,
+      "sha256": "381d5a54d9998f9332e8689a7abfdc594de474c6bad939786eab394cf4d577d6"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/README.md",
+      "bytes": 249802,
+      "LF": 2550,
+      "sha256": "021257c7c994a99cd227ece2e5d22d522b31047173f59c67dac7d3087bb71a1c"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md",
+      "bytes": 381869,
+      "LF": 5194,
+      "sha256": "5f3ddcbea3a7fe8aeae94c86271fb5410c28f3a678f8ee2e5019b70023ba6854"
+    }
+  ],
+  "publication_protocol": {
+    "planned_changed_files": 10,
+    "only_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/",
+    "removed": 0,
+    "outside": 0,
+    "fresh_actual_main_parent_required": true,
+    "nonforce_expected_sha_update": true,
+    "complete_parent_proposed_published_tree_verification": true,
+    "complete_published_UTF8_readback": true,
+    "not_yet_published": true,
+    "self_identity": "This manifest does not contain its own digest or future commit. Actual receipt belongs in the following batch."
+  }
+}

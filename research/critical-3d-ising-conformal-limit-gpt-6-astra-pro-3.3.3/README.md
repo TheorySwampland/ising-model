@@ -8,6 +8,35 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 最新目标推进：响应高度与原始环障碍
+
+第86批采用 [RHC 主稿](work/source-response-height-and-cycle-obstruction.md)及其[完整独立非作者审稿](work/review-source-response-height-and-cycle-obstruction.md)。唯一新推导作者 current_six_degree_continuation；review_native_initial_cost 冻结后首次接收并独审，root 作采用核验。新增一次完整独审，原始联合问题仍开放。
+
+### 从连通四点预算到幅度控制
+
+保持原有序源对加独立真空、完整 \(w_R\) 和实际剩余源。SE／KS 已有固定尺度无损失给 \(E[A-A_k\mid\mathcal F_k]\le z_k\)。对任何可预测好时钟 \(B=\sum b_k\le A\)，新证明为
+\[
+ EB^p\le p\,\mathcal K_g(z^{p-1}),\qquad 1<p\le2.
+\]
+截到 \(z_k\le H\) 后，\(EB_H^2\le4H\)。若另有 \(EB\ge1\) 和固定 \(H\) 下的高响应质量不超过 \(1/2\)，则
+\[
+ E[B;A\le128H]\ge\tfrac14,\qquad
+ P_\mu(B\ge\tfrac18,A\le128H)\ge(1024H)^{-1}.
+\]
+XC 已在假设原亏损趋零的分支上定位第一份加权质量；这里的高度条件仍未付清。普通记录概率的 Doob 界不能直接替代时钟质量；原前缀展开的高阶项仍含逆剩余源分母 \(\mathcal Z_S^{1-p}\)。
+
+### 一个在原始混合中成立的明确障碍
+
+固定耦合诱导环、相邻两点源的每个初始原子都有统一响应上界。一次合法非桥查询可在稀有分支上把响应放大，再由下一次真实剩余图桥消耗。完整原律下 \(A\to0\) 于概率，但 \(EA\) 保持正下界，且每个固定幅度截断的均值趋零。原完整整数电流根分量同时具统一指数矩，双偶装饰与对角源均保留。
+
+P23 已有长路径的原始混合不一致可积；本批证明附加的“初始逐原子有界、后查询放大、完整分量指数尾”能同时出现。环的亏损极限为正，源与端点尺度不同于原题，故不能据此否定三维临界 Gaussian 权重上的高度控制。
+
+### 来源与仍需完成的工作
+
+[来源审计](input/response-height-cycle-source-audit.md)、[不可变原串](input/response-height-cycle-intake/frozen-manuscripts.json)、[六份元数据原串](input/response-height-cycle-intake/source-identities.json)保存角色、全部公式、两行横幅的精确逆映射及实际读取范围。作者科学来源的身份清单4107 LF与 reviewer 的实际新全文4107 LF区分记录；root 不把全文取回冒称全源重审。[第85批回执](input/publication-batch85.json)按远端完整树和12份正文重新核验，旧报告时间与恢复时间分开。
+
+仍需原三维模型上的有限高度正好时钟质量，以及到保留预测／容量或其他非高斯见证的真实接口。CIC 同 SQ 核心校准另行独审，单源完整正分量路线也继续推进。固定纯幂、全序列场、OS 和全 Möbius 的原始联合命题没有被条件结果替代。
+
 ## 最新目标推进：自然平面三阶响应与 W3
 
 第85批采用 [NPC 自然平面三阶响应](work/natural-plane-cubic-response-and-w3.md)及其[完整独立非作者审稿](work/review-natural-plane-cubic-response-and-w3.md)。root 是主稿唯一新作者，review_native_initial_cost 在冻结后完成独审。原稿、审稿和全部来源元数据原串保留；本次新增一次独审，旧结果和同行接入不重复计票。
