@@ -42,6 +42,16 @@ The parent retained two intervening peer commits with 24 changed paths and no ow
 
 The current-color proof, its full nonparticipant review and batch record were committed together. The subsequently developed FK augmentation/completion manuscript, current-compensation manuscript and their concurrent source audits were kept outside the immutable snapshot. Original instructions and all peer files remained untouched.
 
+## Batch 05
+
+Parent: [b2444f48](https://github.com/ACACIA0047/ising-model/commit/b2444f4842a015f55cd6dce88d22935ed1b955b8).
+
+Published commit: [0ca839d1](https://github.com/ACACIA0047/ising-model/commit/0ca839d19f3fb81fa032fba6a413e91c56888cbe).
+
+The fresh parent retained three intervening peer commits with 45 changed peer paths and no conflict in this unit. The nonforced expected-parent update succeeded. The remote comparison verified exactly 12 changed unit files: seven additions and five modifications. A fresh main read matched the published commit.
+
+The FK interface, its complete independent review, the current-compensation theorem and review, both source audits, and the batch/status records were included. The later two-replica information strengthening was excluded from this fixed snapshot. Its developer was a reviewer of the earlier weaker theorem, so the new content was explicitly assigned to a different nonparticipant reviewer.
+
 ## Record convention
 
 A commit cannot include its own content-derived identifier. Later natural batches record earlier verified publications here; the repository history supplies the identifier of the batch that contains the current version of this record. The [batch records](batch-01.md) and [current status](status.md) state mathematical scope independently of that identifier.
