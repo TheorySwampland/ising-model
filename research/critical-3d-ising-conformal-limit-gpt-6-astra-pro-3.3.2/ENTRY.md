@@ -10,6 +10,8 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ### Current continuation: batch 62
 
+Publication completed: research commit **456e79d7e1481c766cd131cf5f619b15e44b152f**, tree **8a561ca33413eae5edf9f1956114fa9b5766078d**. All **12 changed files /1,267,742 bytes** matched in complete actual-commit readback at **2026-10-08 12:29:26 UTC**. The full tree audit found **818 own files** and preserved all 3 intervening peer commit(s)' 40 changed paths. See the [publication receipt](output/batch62-publication.json). This subsequent two-file handoff is verified separately after writing.
+
 Research date: 2026-10-08 UTC. Resume actual batch61 research **4adf61fde8dcc94bd7e7745b34297bf7d633931b** and handoff **d7ce0b949db860c7a5d6458c148b97fc6431edb0**, tree **1062834541385ebb7c738796d3343805fbea5c05**, with **811 own files**. The 12 research bodies /1,210,421 bytes matched at 11:52:21 UTC; both handoff bodies /138,894 bytes matched at 11:52:48 UTC. Eight intervening peer commits and 41 changed paths were preserved. The [resumption](input/batch62-resumption.md) uses this actual remote state.
 
 The [JI identities](work/true-output-radial-and-divergence-identities.md) and [complete nonauthor review](work/review-true-output-radial-and-divergence-identities.md) express the genuine finite posterior-weighted budget through its actual output radius:
