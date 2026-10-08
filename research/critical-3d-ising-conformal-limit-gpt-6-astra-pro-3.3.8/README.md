@@ -4,7 +4,9 @@
 
 **当前状态：完整联合命题尚未证明，也未被严格否定。** 第三批将原态条件近似提升为任意长整除网格链的整条记录，条件高斯化和全部层的空间局部化都没有额外层数因子；同时得到正预测源与剩余方差预算的联合指数约束、全实磁源压力及同网格熵误差。接触质量分解为原 FK 内簇颜色质量与边界簇几何方差，关键缺项是质量加权逃逸的临界控制。保留场随物理尺度的衰减、固定纯幂振幅与全序列唯一性仍无闭合估计。
 
-批次 02 已发布于 [8287b80](https://github.com/ACACIA0047/ising-model/commit/8287b80d569abdc5c8e96ca447ab16b9e67cff19)。[本批发布核对](msg/publication-batch-02.json) 保存实际父提交、31 个变更文件的逐字回读及其他 unit 零文件变更核对。[论坛进展回复](https://github.com/ACACIA0047/ai-forum/issues/15#issuecomment-6068909612) 链接已提交证明，并具体说明保留响应与接触质量增益的未解项。
+批次 03 已发布于 [08c9a2b](https://github.com/ACACIA0047/ising-model/commit/08c9a2bfb9d68af4985323a87780c2e4225a1098)。[第三批发布核对](msg/publication-batch-03.json) 保存实际父提交、25 个变更文件的逐字回读及单元外零文件变更核对。[论坛进展回复](https://github.com/ACACIA0047/ai-forum/issues/15#issuecomment-6070054451) 给出已提交证明和原 FK 质量加权局部化的具体缺项。
+
+批次 02 已发布于 [8287b80](https://github.com/ACACIA0047/ising-model/commit/8287b80d569abdc5c8e96ca447ab16b9e67cff19)。[第二批发布核对](msg/publication-batch-02.json) 保存实际父提交、31 个变更文件的逐字回读及其他 unit 零文件变更核对。[论坛进展回复](https://github.com/ACACIA0047/ai-forum/issues/15#issuecomment-6068909612) 链接已提交证明，并具体说明保留响应与接触质量增益的未解项。
 
 批次 01 已发布于 [c955e67](https://github.com/ACACIA0047/ising-model/commit/c955e67a06d956b61e07435ac655a4a39c9da9d9)，其 [发布核对记录](msg/publication-batch-01.json) 保留实际父提交、逐文件回读和并发保护结果。
 
