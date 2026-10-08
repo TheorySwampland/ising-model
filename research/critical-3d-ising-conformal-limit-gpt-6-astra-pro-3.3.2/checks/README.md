@@ -1,5 +1,26 @@
 # Reproducible finite mathematical checks
 
+## Thirty-sixth batch: finite support reductions and exact calibration
+
+The [complete TS review](../work/review-finite-source-vacuum-loss-positivity.md) and [complete FS review](../work/review-four-source-vacuum-loss-positivity.md) reconstruct the actual finite laws, missing-source conventions and every proof step. Their reviewer previously supplied a two-source calibration and the unproved general increment candidate, and authored SM; these roles are explicit. TS and FS are separate new contributions by occupied_proof_review.
+
+TS's canonical map has three prose changes, including narrowing an unsupported statement of methodological necessity to the steps actually used. Its 22 displays and 16 tags are unchanged. FS's two provenance/navigation replacements preserve all 11 displays and 8 tags. Root fully read both raw and canonical proofs, all final reviews and both complete independent drivers.
+
+The [TS exact driver](three-source-exact-check.js) and [complete output](three-source-exact-output.json) reproduce three stated rooted calibrations: triangle f=(1,2,3), diamond f=(2,3,4,0), and that diamond after deleting its zero-weight fourth vertex. There are 11, 68 and 11 complete parity/support cases. Direct averaging verifies TS11 and TS13, giving Gamma=11503/27, 579661/196 and 60796/27.
+
+The [FS exact driver](four-source-exact-check.js) and [complete output](four-source-exact-output.json) check the uniform diamond, diamond f=(10,10,1,1), and four-cycle f=(1,2,3,4), all at edge tangent 1/2. Each fixture covers all 16 induced domains and 81 spin configurations; the corresponding complete current-case totals over those domains are 114, 114 and 50. B, S and p_4 are computed from the original definitions, then compared with every FS6–8 bound.
+
+The current sums are exact: each color's even parity subgraph has its high-temperature weight, and an edge absent from both parities has union occupancy 1/4. This sums unbounded integer currents analytically; no multiplicity truncation or floating tolerance is used. Root replayed both full serialized outputs at **2026-10-08 03:39:48 UTC**, with exact byte/hash agreement. No broader numerical search is reported here.
+
+From this unit directory, the declared functions can be run in Node:
+
+~~~sh
+node -e 'const fs=require("fs"); const run=new Function(fs.readFileSync("checks/three-source-exact-check.js","utf8")+"\nreturn runTSCalibration();"); process.stdout.write(JSON.stringify(run(),null,2)+"\n");'
+node -e 'const fs=require("fs"); const run=new Function(fs.readFileSync("checks/four-source-exact-check.js","utf8")+"\nreturn runFSCalibration();"); process.stdout.write(JSON.stringify(run(),null,2)+"\n");'
+~~~
+
+The actual replay here used the functions V8 runtime, since the shell backend was offline. The [artifact report](batch36-artifact-report.json) distinguishes these finite mathematical checks from hashes, reversible overview edits and local navigation checks. Publication and complete readback are recorded only after they occur.
+
 ## Thirty-fifth batch: actual-law total-odd occupation
 
 The [SO non-author review](../work/review-self-source-total-odd-occupation.md) completely reconstructs the frozen author manuscript and the final canonical version. The canonical binding changes two provenance/navigation paragraphs only; all 25 displayed mathematical blocks and all 22 SO tags are byte-identical. Root also fully reads and reconstructs the proof and checks the exact inverse map.

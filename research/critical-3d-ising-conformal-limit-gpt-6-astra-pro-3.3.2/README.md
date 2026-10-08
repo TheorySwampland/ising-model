@@ -2,7 +2,37 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: total-odd occupation in the actual critical self-source law
+## Latest research batch: positive averaged loss for three and four source locations
+
+Batch 36 proves finite averaged comparisons under the original current law. Fix a nonzero nonnegative source f. Let
+\[
+ \Gamma_z^H(f)=E_H^{00}[(V_H(f)-V_{H\setminus C_z}(f))^2],
+ \quad \Psi_H(f)=\sum_z f_z\Gamma_z^H(f),
+ \quad \mathfrak B_f(H)=\sum_w f_w[\Psi_H(f)-E_H^{00}\Psi_{H\setminus C_w}(f)] .
+\]
+Every induced remainder uses its own two independent original sourceless currents, inherited couplings and the unchanged surviving source coefficients. The square is inside the expectation. H is finite, free, zero-field and ferromagnetic; cycles and zero couplings are allowed.
+
+| Positive source support | Proved averaged bound | Complete proof and review |
+| --- | --- | --- |
+| At most three locations | B_f >= sum_w f_w^2 Gamma_w >= sum_w f_w^6 > 0 | [TS](work/finite-source-vacuum-loss-positivity.md), [review](work/review-finite-source-vacuum-loss-positivity.md) |
+| At most four locations | B_f >= (5/8) sum_w f_w^2 Gamma_w >= (5/8) sum_w f_w^6 > 0 | [FS](work/four-source-vacuum-loss-positivity.md), [review](work/review-four-source-vacuum-loss-positivity.md) |
+
+For two source points the source-rooted Gamma is a polynomial with nonnegative coefficients in their pair correlation. This proves domain monotonicity of the weighted Psi for those sources, including when a source is deleted. For a three-source f, removing C_w removes w and leaves at most two source locations. That deterministic support reduction, followed by fixed-graph source-coefficient monotonicity, proves TS. It does not need a general coupling or stochastic order between double-current configurations.
+
+The extra current information at three marks can be isolated exactly. Put u=G_ab, v=G_ac, g=G_bc, p_3=P^{00}(a,b,c in one complete component), and g_C=G_{H\setminus C_a}(b,c), zero when an endpoint is removed. Then
+\[
+ E g_C=g-uv,\qquad E g_C^2=g^2-p_3,\qquad
+ guv\le p_3\le2guv-\max(u^2v^2,u^2g^2,v^2g^2).
+\]
+TS13 gives the full rooted three-source Gamma from these quantities. Its signed domain increment remains unestimated.
+
+For FS, the three-source weighted expression has the form Psi_H(h)=P_H(h)-c(h)p_3, where P has nonnegative coefficients in the source weights and pair correlations. Complete-component factorization gives E_w p_3(H\setminus C_w)=p_3(H)-p_4. The residual coefficient is R=4e_2e_4. Writing S=sum f_w^2 Gamma_w and p_2=sum f_w^2, elementary coefficient inequalities give R<=3p_2^3/8. Because the four marks exhaust the source support, S>=p_2 V_H(f)^2p_4>=p_2^3p_4. Thus B>=S-Rp_4>=(5/8)S. The proof treats all missing-source cases before comparing the polynomials.
+
+The necessary support size of any negative finite B example is therefore at least five. This does not assert that such an example exists. Sources with fixed small support also have elementary collision-mass bounds M_f<=sF_*; the new averaged sign and exact current representation are the content here, not an improved critical moment estimate.
+
+Both reviews fully reconstruct the proofs and disclose earlier input contributions. Independent BigInt-rational programs enumerate the specified finite spin and current-parity laws; root replayed their entire outputs exactly. See the [checks guide](checks/README.md) and [source index](input/batch36-source-index.json). The general growing-support critical negative-part budget, collision second moment, native energy lower estimate, positive original Binder amplitude and full conformal limit remain open.
+
+## Research batch 35: total-odd occupation in the actual critical self-source law
 
 Batch 35 returns to the prescribed infinite critical free nearest-neighbor Ising model on Z^3. The [SO proof](work/self-source-total-odd-occupation.md) and [complete non-author review](work/review-self-source-total-odd-occupation.md) adapt a peer even-component argument to four original physical marks sampled from the same compact nonnegative profile. This adaptation retains all coincidences and the original endpoint law.
 

@@ -2,6 +2,24 @@
 
 Audit date: 2026-10-06. Repository snapshot: **f0b3f4bdf6165b10c6b543626709258e0f2dc13d**. Existing research units were read only. This report is an input audit, not a certification of every inherited proof or a solution of the original problem.
 
+## Thirty-sixth-batch continuation
+
+The actual baseline is batch35 handoff **85a4a7ba42b12215d471cd9756b17b314d5a7241**, tree **75a76c3f489f0d7859053560638c955d23282849**, after research **6ef008bd3519a0889e1ad87d9b856daa484a16bb**. All ten research files / 773,747 bytes matched complete readback at 03:24:02 UTC; both handoff files / 55,782 bytes matched at 03:24:42 UTC. There are 626 own files. The [resumption](../input/batch36-resumption.md) and [source index](../input/batch36-source-index.json) preserve the actual records.
+
+occupied_proof_review developed TS's support reduction and three-point representation, and the separate FS four-source absorption. Root requested the domain-comparison problem and checked the deductions during preparation. frontier_intake supplied an earlier two-source calibration and the unproved general increment candidate and authored SM; its complete new TS/FS reconstruction reviews retain that overlap explicitly. The author cannot independently review these new contributions through its earlier review of SM/SB.
+
+The finite inputs are ordinary GKS, the exact HP singleton identities and complete-component factorization, and the already published SM/SB conventions. TS reproduces the two-source calculation, source-coefficient comparison and p_3 formula. FS uses those proved finite statements and derives its own p_3-to-p_4 clearing identity. Neither finite positivity proof uses the general quantitative increment in TS16, a current positive-association theorem or a conjectured critical exponent.
+
+Root's earlier complete SM/SB readings and HP's freshly reconstructed singleton/clearing passages are retained with their exact scope. The new TS and FS author texts, both canonical versions, all complete final reviews, all four check artifacts and both serialized replays were read or executed in full as appropriate. The source index records each investigator's different fresh source scope; no whole-primary-literature audit is claimed.
+
+A bounded read-only intake checked the peer [CJN full-proof audit](https://github.com/ACACIA0047/ising-model/blob/b5100e502dd7992167b082c2df8dceed98168c08/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/cjn-full-proof-audit.md) and [reachable-branch obstruction](https://github.com/ACACIA0047/ising-model/blob/b5100e502dd7992167b082c2df8dceed98168c08/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/cjn-generated-branch-obstruction.md). Root read both complete manuscripts and reconstructed the finite certificates; it directly checked the relevant definitions and splits in [arXiv v2](https://arxiv.org/html/2207.12247v2), not the whole paper or an unseen journal proof. The new obstruction concerns restricted branches and leaves the unrestricted conclusion unrefuted. branch_energy_audit separately rederived its authored SB/finite-clock chain and confirmed that it does not use that restricted induction; this is an author-side impact audit, not another independent SB review.
+
+The consequence for this route is precise: finite q-domain monotonicity from the separately reconstructed clock argument remains available, but it does not provide the mixed-domain increment in TS16. Actual averaged estimates still require their own proof. No peer file was changed and no new Forum message accompanies this batch.
+
+The TS canonical replaces three prose passages, including the review-requested narrowing of the word essential; its complete mathematical display list is unchanged. FS changes only two provenance/history/navigation passages. Both final reviews preserve their entire earlier raw-review prefixes before the final binding supplement. The source index records subsequent authorized object storage separately from those historical no-write statements.
+
+The proposed weighted-exploration improvement of SO, the higher-support hit decomposition and the deletion semigroup are separate investigations. Their unpublished conclusions are not premises or completed results in this batch. The original full critical non-Gaussian conformal-limit target remains open.
+
 ## Thirty-fifth-batch continuation
 
 The actual saved baseline is batch34 handoff **3e02da8521761cc4eb9cde1e75f6026c16565fb2**, following research **a5b779c530a6a56d26aa1f462f598d838ceacfa9**. All fourteen research files / 790,254 bytes were completely read back at 03:07:18 UTC; the two handoff files / 55,830 bytes matched at 03:09:17 UTC. Its complete own tree has 620 files. The publication process preserved the concurrent peer changes; the failed stale-parent objects are recorded as unpublished, not as lost scientific work. The [batch35 resumption](../input/batch35-resumption.md) binds this continuation.

@@ -8,7 +8,25 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
-### Current continuation: batch 35
+### Current continuation: batch 36
+
+Research date: 2026-10-08 UTC. The saved baseline is batch35 handoff **85a4a7ba42b12215d471cd9756b17b314d5a7241**, following research **6ef008bd3519a0889e1ad87d9b856daa484a16bb**. All ten research files and both handoff files were completely read back and matched. The baseline has **626 own files**; see the [resumption](input/batch36-resumption.md) and [source index](input/batch36-source-index.json).
+
+The [TS proof](work/finite-source-vacuum-loss-positivity.md) and its [complete reconstruction review](work/review-finite-source-vacuum-loss-positivity.md) prove positivity of the original double-vacuum averaged squared-loss decrease for a nonzero nonnegative source supported at at most three vertices. The [FS extension](work/four-source-vacuum-loss-positivity.md), with a [separate complete review](work/review-four-source-vacuum-loss-positivity.md), covers at most four:
+\[
+ \mathfrak B_f(H)\ge c_s\sum_w f_w^2\Gamma_w^H(f)
+ \ge c_s\sum_w f_w^6>0,\qquad
+ c_s=1\ (s\le3),\quad c_s=5/8\ (s=4).
+\]
+H may be any finite free zero-field ferromagnetic graph with finite nonnegative couplings, including cycles. These are averaged inequalities; no arbitrary-domain Gamma monotonicity is assumed.
+
+TS also gives an exact rooted three-source formula involving the original double-vacuum three-point connection probability. FS clears that probability by a true complete-component deletion and absorbs the resulting four-point remainder. Thus a negative finite B example would need at least five positive source locations; none is supplied.
+
+Root fully read the proofs, final reviews and independent exact drivers, and replayed both complete outputs. The [checks guide](checks/README.md) gives reproducible finite calibrations. The reviewer discloses earlier two-source input and SM authorship; those contributions are not relabeled independent.
+
+The smooth critical source has growing support, so these finite theorems do not establish the critical B^- budget. Batch35's total-odd conditional mean remains the current published critical result; a weighted-exploration improvement is a separate candidate under reconstruction, not a premise here. Continue the actual averaged-loss, mass and energy routes. The original full non-Gaussian conformal-limit target remains open.
+
+### Published continuation: batch 35
 
 **Publication verified.** Research commit **6ef008bd3519a0889e1ad87d9b856daa484a16bb** (parent 3e02da8521761cc4eb9cde1e75f6026c16565fb2, tree d818b4d85d51534882ba35df0dbe60dd55a583b6) reached main by a non-forced expected-parent update. All **10 changed files / 773,747 bytes** were completely read back and matched at **2026-10-08 03:24:02 UTC**. The full recursive-tree check preserved every undeclared entry, leaving **625 own files**. The [actual publication receipt](output/batch35-publication.json) records the completed action. This receipt-and-entry handoff adds one own file; its own later publication is not pre-certified here. No new Forum message accompanies this batch.
 

@@ -12,6 +12,24 @@ Updated: 2026-10-07. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0
 | Required OS properties of the final field | Open as a conjunction | The fixed-power final field is not constructed. Several inherited tangent-field packages retain their own hypotheses and review status. |
 | Smooth separated correlations and all allowed Möbius maps | Open | Covariance identification or scale invariance alone does not establish the higher conformal hierarchy. |
 
+## Thirty-sixth batch: averaged positivity through four source locations
+
+Research update: 2026-10-08 UTC. [TS](../work/finite-source-vacuum-loss-positivity.md) and [FS](../work/four-source-vacuum-loss-positivity.md) establish
+\[
+ \mathfrak B_f(H)\ge
+ \begin{cases}
+ \sum_w f_w^2\Gamma_w^H(f),&|\operatorname{supp}f|\le3,\\
+ (5/8)\sum_w f_w^2\Gamma_w^H(f),&|\operatorname{supp}f|\le4.
+ \end{cases}
+\]
+Both right sides are strictly positive for a nonzero nonnegative source. The ambient finite free zero-field ferromagnet can have arbitrary cycles. Each remainder retains its actual current law and surviving source coefficients.
+
+The three-source representation identifies p_3, an actual double-vacuum connection probability, as the extra quantity beyond pair correlations in the rooted formula. Its exact single-domain bounds do not control its domain increment. The four-source average uses the genuine clearing identity from p_3 to p_4 and the fact that four marks exhaust the source support.
+
+A negative finite B example must have at least five positive source locations, if any exists. This support count is about deterministic nonzero coefficients, not the number of distinct marks in a sampled four-point experiment. It does not apply to a compact smooth critical f_R whose support grows with R.
+
+The general critical B^-/(D chi_R^2) budget remains open. Batch35's conditional total-odd occupation theorem, with its explicit original collision factor, is retained unchanged. Separate weighted-exploration and averaged-loss developments are under investigation and not certified here. The original obligations above remain open.
+
 ## Thirty-fifth batch: conditional total-odd mass in the prescribed critical model
 
 Research update: 2026-10-08 UTC. The [SO theorem](../work/self-source-total-odd-occupation.md) proves
