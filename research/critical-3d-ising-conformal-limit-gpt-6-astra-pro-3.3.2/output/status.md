@@ -2,6 +2,20 @@
 
 Updated: 2026-10-08. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch58 status: exact law comparisons, with the critical lower bounds still open
+
+The [frontier report](../work/original-law-frontier-comparisons.md) and [complete review](../work/review-original-law-frontier-comparisons.md) distinguish five usable interfaces.
+
+| Interface | Proved source-bound conclusion | Remaining requirement |
+| --- | --- | --- |
+| AV annealed vacancies | Partition-tilted masks compare to independent masks; their normalized covariance variance is \(O(\delta)\). | A scale-first, large-strength mean screen; no variance transfer to a different mask law. |
+| RC331 and GP | Original NS residual bulk loss is at most \(2\delta-s_2\); \(\delta\ge \tfrac12 E_{\rm NS}\eta_{\rm pred}\). | Positive prediction captured by the actual random residual ports. |
+| NW | Exact deleted-output likelihood and squared zero-field response identities; same-SQ zero-field response budget. | A bound on the true positive-time likelihood drift, not its Gaussian covariance surrogate. |
+| PM with NW | Mixed product-loss and squared deletion-response expectations agree after using the same \(C_{fh}\) normalization. | Uniform control of the retained likelihood/deletion response. |
+| AF with NW | For the same augmented sample, \(E[N_gB]=E[E(N_g\mid a,b,K)B]\). | A critical lower bound on actual low-penalty native reach; independent native samples remain distinct. |
+
+Finite-dimensional source identities do not supply those missing critical estimates. The report keeps the specified same-SQ and fixed-R limit order and its actual bounded reading scope. It does not adopt later P18 transversal, native thermal or escort-likelihood research. The full fixed-lattice pure-power, non-Gaussian conformal scaling-limit problem remains **OPEN**.
+
 ## Batch57 status: a precise plane likelihood interface, with the screen still open
 
 The [PM manuscript](../work/plane-window-pair-current-laws.md) and [complete non-author review](../work/review-plane-window-pair-current-laws.md) explicitly preserve prior ownership of the full-Gaussian plane mean/quantile and the inherited two-hit upper inequality.

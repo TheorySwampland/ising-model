@@ -1,5 +1,13 @@
 # Reproducible finite mathematical checks
 
+## Batch58: mixed deletion identities and separate source-law checks
+
+The [comparison](../work/original-law-frontier-comparisons.md) has a [complete non-author reconstruction and binding review](../work/review-original-law-frontier-comparisons.md). Root verified the five unique forward/inverse prose replacements at raw lines1,3,13,179,238, all22 unchanged mathematical display blocks and the unchanged actual184-LF review prefix. The final215-LF review resolves the initial-versus-later PM/AF reading chronology.
+
+The actual raw is3a7ec2ce38dccc4c485679a4872fad5778b1d4e8 (33662B/238LF); canonical4290340f49a24f176490dae3ed5ef4312af2111d (35543B/238LF); map54d719219f3ee49550c97d61a24784badf25189a (11532B/124LF); final review59c537c52d4ff3cc465bddaa7ec5dba27ee9e1fd (48288B/215LF). Its40847B/184LF prefix is separately actuald41089d4c86be248b0c9c773f2b2fa97b657163c.
+
+Mathematical checks retain the annealed-mask change of law, the unconditioned NS normalization, repeated marks in positive polarization, the exact direction of the likelihood ratio and the different native-sample couplings. No numerical check or whole external-source audit is newly claimed. Object preservation, later full tree publication and subsequent handoff readbacks remain separate completed-after-write records.
+
 ## Batch57: mixed second-moment remainder and corrected provenance
 
 The [PM proof](../work/plane-window-pair-current-laws.md) and [complete non-author review](../work/review-plane-window-pair-current-laws.md) retain all16 display blocks/PM1--PM16. Eight precise prose/history replacements at raw lines3,5,60,108,166,230,251,253 give complete forward/inverse equality. Earlier-result qualifications appear in the opening, PM5, full-Gaussian/window discussion and expanded source section.

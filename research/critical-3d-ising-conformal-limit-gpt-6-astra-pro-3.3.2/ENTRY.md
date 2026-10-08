@@ -8,7 +8,17 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
-### Current continuation: batch 57
+### Current continuation: batch 58
+
+Research date:2026-10-08 UTC. Resume verified batch57 research **902d8891c7e8411fe958134120487b5b4893949b** and handoff **d2983a83421c8a5ca041d36c9e787facaf935eb7**, tree **d504ee16233c8b769f1fa4365182a0b2fa582a32**, with **783 own files**. All eleven research bodies/1,172,978 bytes matched at10:21:57 UTC; both handoff bodies/125,476 bytes matched at10:22:19 UTC. See the [resumption](input/batch58-resumption.md).
+
+The [frontier comparison](work/original-law-frontier-comparisons.md) and [complete non-author review](work/review-original-law-frontier-comparisons.md) integrate the exact AV, RC331, GP, NW and NL source laws. AV controls variance under a partition-tilted deletion mask. RC bounds the original unconditioned NS covariance loss by \(2\delta-s_2\), with no division by \(\delta\). GP reduces a Binder lower bound to prediction captured by the actual random residual ports. NW controls a zero-field deletion response and writes the genuine Gaussian-output likelihood drift, whose positive-time bound remains missing.
+
+The new mixed-source comparison identifies PM's nonnegative product-loss remainder with the corresponding NW squared vertex-deletion response, as two correctly normalized expectations. AF's native conditional mean can be paired with that same original augmented sample by a tower identity. This does not identify its first color with NW's separate independent native sample.
+
+The complete actual source ranges and chronology are retained, including partial GP/RC reads and limited PM/AF comparison reads. The raw review's one historical reading-scope correction has been resolved without changing any of the22 displayed mathematical blocks. Later native thermal and escort-likelihood manuscripts are separate work and are not premises here. Actual-port capture, real likelihood control, high-strength deletion screening and the original non-Gaussian conformal-limit target remain **OPEN**.
+
+### Previous continuation: batch 57
 
 Publication completed: research commit **902d8891c7e8411fe958134120487b5b4893949b**, tree **992c1751e5a669af09f3b26f9ac3f2bc942bfbd2**. All **11 changed files /1,172,978 bytes** matched in complete actual-commit readback at **2026-10-08 10:21:57 UTC**. The full tree audit found **782 own files** and preserved all 2 intervening peer commit(s)' 21 changed paths. See the [publication receipt](output/batch57-publication.json). This subsequent two-file handoff is verified separately after writing.
 

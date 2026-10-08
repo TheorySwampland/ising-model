@@ -2,7 +2,15 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: mixed source plane windows and the exact cross likelihood
+## Latest research batch: exact comparisons between the current frontier laws
+
+Batch58 publishes [original-law frontier comparisons](work/original-law-frontier-comparisons.md) and its [complete non-author review](work/review-original-law-frontier-comparisons.md). It reconstructs the finite AV annealed-mask variance identity, RC331's original NS residual-covariance budget, GP's actual-port prediction criterion, and NW/NL's deletion-response and likelihood formulas under their stated hypotheses.
+
+Two precise combinations are recorded: the mixed PM second-moment loss equals the NW squared deletion response in expectation; AF's native conditional mean obeys a tower identity against the same augmented component's response. These preserve the source normalizers, genuine deleted graphs and distinction between a native first color and an independent native sample.
+
+The comparison supplies no lower bound for actual random-port capture or native energy, and no positive-time likelihood or large-strength screen estimate. The [source index](input/batch58-source-index.json) archives the frozen report, exact canonical map, separately saved review prefix and detailed full/partial reading scopes. See [status](output/status.md) for the remaining mathematical gaps.
+
+## Previous research batch: mixed source plane windows and the exact cross likelihood
 
 Batch57 publishes [PM](work/plane-window-pair-current-laws.md) and its [complete non-author review](work/review-plane-window-pair-current-laws.md). The full Gaussian plane capture is explicitly identified as prior GP/SQ/unit2 work; PM's source normalization, mixed loss and finite reflected likelihood combinations retain their precise scope.
 

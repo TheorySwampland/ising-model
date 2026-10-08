@@ -2,6 +2,16 @@
 
 Audit date: 2026-10-06. Repository snapshot: **f0b3f4bdf6165b10c6b543626709258e0f2dc13d**. Existing research units were read only. This report is an input audit, not a certification of every inherited proof or a solution of the original problem.
 
+## Batch58 source audit: current-law comparisons and bounded reading depth
+
+The [frontier report](original-law-frontier-comparisons.md) was authored by frontier_intake; occupied_proof_review supplied the [complete non-author review](review-original-law-frontier-comparisons.md). The latter's PM author and AF reviewer roles, and root's substantive AF/PM direction, remain disclosed. They are not additional independent certifications of those earlier manuscripts.
+
+Two exact intake checkpoints are retained:540de4fb2558ecc9e31bb53c843087e7de01a8b0 for AV/RC/GP, and25df46635032d00e6cc751fdb62e60e063d8937d for NW/NL and the335 overview. The author fully read AV286/review150, GP review169, NW388/review273 and NL180/review154; GP main omitted284--335 and RC main omitted207--241, with the exact RC review gaps stated in the report. PM was freshly read only at raw7--60 and AF only1--32/74--105/209--244. The overview's MT/TE/AG pointers remain orientation-only for this intake.
+
+The reviewer independently read all five main manuscripts and the complete NS266, with only its expressly listed TE ranges; it did not newly read all peer reviews or external ancestors. Root fully read the actual report,184-LF review prefix and31-LF final appendix, not all upstream files. The [source index](../input/batch58-source-index.json) preserves the full raw, full canonical map, separately actual review prefix, exact source table, reading histories and prior actual publication receipts.
+
+The required correction confines the raw's no-PM/AF-fetch sentence to its initial stage and preserves the subsequent actual partial reads. Five title/provenance changes leave all22 displays and the remaining mathematical text unchanged. AF/PM's later published identities are explicitly root-attributed history; no later native thermal or escort bridge is inserted into this earlier report. All unproved critical lower bounds and the original target remain open.
+
 ## Batch57 source audit: earlier Gaussian capture and the actual mixed likelihood law
 
 The [PM manuscript](plane-window-pair-current-laws.md) has a [complete non-author review](review-plane-window-pair-current-laws.md). Occupied_proof_review and root are author/direction contributors; branch_energy_audit reconstructed PM independently, with its prior DS and PQ roles disclosed. Its earlier-input participation is not another independent vote on those inputs.
