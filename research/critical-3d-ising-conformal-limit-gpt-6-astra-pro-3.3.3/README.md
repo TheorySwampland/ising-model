@@ -8,6 +8,26 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 最新预测推进：小强度统一与任意子记录
+
+第75批采用 [SHF1–SHF25](work/strength-homogeneous-fisher-and-subset-prediction.md)与[完整独立非作者审稿](work/review-strength-homogeneous-fisher-and-subset-prediction.md)。始终保留原 bulk \(q_i=w_i/\lambda_R\)、原 \(V_R,\delta_R\)，固定 \(0<\beta\le\alpha_0\le1/64\)。在任意 genuine 零场 free 域 \(H\)、任意可数记录 \(I\)、确定倍率 \(0\le d_i\le t\le\beta/4\) 下，真实记录为 \(Y_i=\sqrt{d_iq_i}\zeta_i^H+N_i\)。对 \(\sum b_i^2/q_i<\infty\) 的目标，
+\[
+ 0\le P_{H,I,\boldsymbol d}(X_b)-P^{\rm lin}_{H,I,\boldsymbol d}(X_b)
+ \le C_\beta t^3e_R\sum_i b_i^2/q_i .
+\]
+目标可以 signed，也可以位于记录之外。\(e_R\) 在已定 SQ 上有界；**在原 \(\delta_R\to0\) 分支上**才趋零。原包络 \(|b_i|\le B w_i/\sqrt{V_R}\) 给统一右端 \(C_\beta B^2t^3e_R\)，包括固定小强度及任意更小强度序列。
+
+同一有限证明先得 matched 白化和物理 Fisher \(\le C_\beta t^4e_R\)。完整 Hermite 导数尾的 \(L^4\) 估计与
+\[
+ a=\beta^{-1/2}(I+\beta K)^{1/2}(I+SK)^{-1}u,\qquad
+ \|(I+SK)^{-1}\|\le1+t
+\]
+保留三次预测强度而不除以最小倍率。记录外目标另经 \(I\cup J\) 的小正辅助通道消去；固定尺度 genuine 外盒、两个真实 \(L^2\) 投影及带权目标逼近完成后才取尺度极限。没有假设完整 Fisher 的窗口单调性。
+
+[冻结后的3.3.5 PE比较](input/strength-homogeneous-intake/posterior-cubic-postfreeze-intake.md)保留其独立内容：原正 Gaussian 源在 logarithmic 缩小强度下有系数一的 \(J_3\) 能量识别和实际输出 cubic 逼近，无需先假设 \(\delta_R\to0\)。SHF 有固定小强度、一般目标／域／倍率的统一上界，却不识别该主项。两者均未给正振幅。
+
+[来源审计](input/strength-homogeneous-source-audit.md)、[冻结原文](input/strength-homogeneous-intake/frozen-manuscripts.json)、[精确身份及实际阅读范围](input/strength-homogeneous-intake/source-identities.json)、[第74批核验](input/publication-batch74.json)。原自然 plane 倍率高度为阶 \(R\)，不在此 bounded bulk-profile 定理内；hard/native 条件先验、mean screen、正增益与固定纯幂全网格非高斯共形目标继续开放。
+
 ## 最新响应推进：真实退火格点与热 parity 接口
 
 第74批采用 [TI1–TI10](work/thermal-parity-intake-and-ordinary-site-gap.md)和[完整独立非作者审稿](work/review-thermal-parity-intake-and-ordinary-site-gap.md)。保持原自然平面 \(q_i=w_R(i)/\lambda_R^{\rm pl,G}\)、各自重新退火的 forced 两态及原 off-plane 正源。在固定 \(R,A\) 满足 \(Aq^*\le1\) 的实际法则下，

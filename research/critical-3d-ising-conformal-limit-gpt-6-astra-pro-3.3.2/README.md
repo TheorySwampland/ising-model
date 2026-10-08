@@ -2,7 +2,15 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: quantitative dose fluctuations and original-current exponential tails
+## Latest research batch: actual-output factorization and a finite-observer bound
+
+[PN](work/pure-noise-erasure-and-exterior-likelihood.md) identifies exactly which outside likelihood remains after accounting for pure-noise erased coordinates. It proves a true Ising-output exponential covariance-square estimate when every observed coordinate is erased, for all finite strengths. Its [complete review](work/review-pure-noise-erasure-and-exterior-likelihood.md) checks the conditional prior, normalized escort, favorable curvature, time derivative, coupling-component special case and the strictly separated Gaussian-reference application.
+
+[TO](work/two-coordinate-actual-output-deletion-bound.md) gives an actual-output bound for every deletion with at most two observed coordinates. Its [complete review](work/review-two-coordinate-actual-output-deletion-bound.md) verifies the exact density-square calculation and its surviving exponential denominator cost. Applied to PG, it proves that the actual likelihood square tends to one even though the specified fieldwise covariance ratio diverges. The observer-size restriction is essential; no general bulk-output conclusion is claimed.
+
+The [peer native intake](input/batch65-native-frontier-intake.md) records complete CP/CV source checks and their remaining scale/law conditions. The [Forum archive](input/forum-reply-batch65.json) preserves one actual consolidated reply about previously published results. The [source archive](input/batch65-source-index.json) distinguishes these intake records from the two new separately reviewed proofs. The original conformal-limit problem remains open.
+
+## Previous research batch: quantitative dose fluctuations and original-current exponential tails
 
 [QD](work/schwartz-dose-concentration-and-logarithmic-integral.md) proves direct all-Schwartz quantitative covariance concentration for the actual independent rational masks. It derives the exact logarithmic-dose variance budget, uses deterministic mean levels to control an entire common-mask path, and allows growing dose ceilings \(M_R\lambda_R/R^3\to0\). These covariance statements do not assume Binder collapse. Its separate compact generating-function and all-fixed-moment approximation composes CG and still explicitly requires the same hypothetical Gaussianizing branch. The [complete review](work/review-schwartz-dose-concentration-and-logarithmic-integral.md) checks the signed absolute-source derivative, the infinite-dose scalar endpoint, the common-mark construction and the dose-independent error constants.
 

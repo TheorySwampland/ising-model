@@ -14,6 +14,8 @@
 
 ### 补充背景
 
+第75批采用[小强度统一 Fisher 与任意子记录预测](work/strength-homogeneous-fisher-and-subset-prediction.md)及[完整独立非作者审稿](work/review-strength-homogeneous-fisher-and-subset-prediction.md)：原 bulk \(q\)、固定小 \(\beta\)、任意 genuine 零场 free 域、确定 \(0\le d_i\le t\le\beta/4\) 和任意子记录下，真实 nonlinear-minus-linear 能量 \(\le C_\beta t^3e_R\sum b_i^2/q_i\)，目标可 signed 且在记录外；有限 matched Fisher \(\le C_\beta t^4e_R\)。\(e_R\to0\) 仍以原同 SQ 的 \(\delta_R\to0\) 为前提。后冻结[PE比较](input/strength-homogeneous-intake/posterior-cubic-postfreeze-intake.md)保留3.3.5缩小强度下的精确三次主项和实际 cubic，与此统一上界区分；[来源及角色](input/strength-homogeneous-source-audit.md)、[第74批实发回执](input/publication-batch74.json)。自然 plane 高倍率、原 native 正增益和原始共形联合目标仍开放。
+
 2026-10-08 UTC，第74批[TI热parity与普通格点响应](work/thermal-parity-intake-and-ordinary-site-gap.md)及[完整独立非作者审稿](work/review-thermal-parity-intake-and-ordinary-site-gap.md)采用。原退火forced-minus律下TI8–TI9响应比较、两次cavity因子及固定R完整mask限序已付；TI10保留真正微观条件平方余项。TI7仅指f(x/R)/√V_R的固定光滑正源及C_f/R较弱证书，TI2保留共同J_->0与kernel半径。热、vacuum parity、query stopping与native各自真实实验不混同；native／charged后续去重另记，尚无尺度mean-screen或native正下界，原目标仍开放。[来源](input/thermal-parity-source-audit.md)、[原文](input/thermal-parity-intake/frozen-manuscripts.json)、[第73批核验](input/publication-batch73.json)。
 
 2026-10-08 UTC，第73批[GR真实整平面条件高斯刚性](work/hard-plane-conditional-gaussian-rigidity.md)及[完整独立非作者审稿](work/review-hard-plane-conditional-gaussian-rigidity.md)采用。原SQ假设δ_R→0、再取协方差子列，对固定有限光滑半空间源向量，真实微观整平面条件律在平均W₂²下趋近具有实际随机均值、确定协方差的Gaussian；均值全部固定阶矩及条件协方差每个有限Lʳ过限已付。新论文定理归属和冻结后正式原文读取另记，旧访问历史不改。未取得相邻微观spin响应、forced vacancy律、迹充分性、native下界或对假设分支的矛盾，原问题仍开放。[来源](input/hard-plane-gaussian-rigidity-source-audit.md)、[冻结原文](input/hard-plane-gaussian-rigidity-intake/frozen-manuscripts.json)、[第72批核验](input/publication-batch72.json)。

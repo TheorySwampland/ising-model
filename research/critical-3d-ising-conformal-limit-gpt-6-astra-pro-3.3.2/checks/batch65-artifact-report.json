@@ -1,0 +1,160 @@
+{
+  "schema": "ising-3.3.2/batch65-artifact-report/v1",
+  "prepared_utc": "2026-10-08 13:48:54 UTC",
+  "files_excluding_this_report": [
+    {
+      "path": "ENTRY.md",
+      "kind": "modified",
+      "bytes": 136847,
+      "lines": 908,
+      "sha256": "2bca90b21d2556aba169dace48872271e9f003ec7fbfba9f210c3f6c77c4f293",
+      "git_blob_sha": "4b61e6807572e3a923e0d3e009d8281bdde03d12"
+    },
+    {
+      "path": "README.md",
+      "kind": "modified",
+      "bytes": 234030,
+      "lines": 2233,
+      "sha256": "b4d29cc8970128bff1cbe0cb8638c99c8eea01915c74fdade920941b6408fb54",
+      "git_blob_sha": "2590e0c119d9777d7a580d359bbfbdc631c25e89"
+    },
+    {
+      "path": "checks/README.md",
+      "kind": "modified",
+      "bytes": 110586,
+      "lines": 650,
+      "sha256": "5cd712789e9585f67fa364459cd31fc9c58954afa30f19dc40a2cd0351e8cfb8",
+      "git_blob_sha": "49802b60498d4b4ae476a8ac59c14ea6dd5201d4"
+    },
+    {
+      "path": "output/status.md",
+      "kind": "modified",
+      "bytes": 302999,
+      "lines": 3406,
+      "sha256": "111193134e0578adf859af45f76cbd19605c045b607fb4797e048d34d8e5b440",
+      "git_blob_sha": "1af27aaa45fca39147bb7da8d03e316c5094b5b5"
+    },
+    {
+      "path": "work/source-audit.md",
+      "kind": "modified",
+      "bytes": 240088,
+      "lines": 1234,
+      "sha256": "9cccdb83c69acedba72563a4116b77c0837a13fd85e7e166bd2546b6556ddc4e",
+      "git_blob_sha": "880a9bd442edd893ab290aa24fa5981878ccc908"
+    },
+    {
+      "path": "work/pure-noise-erasure-and-exterior-likelihood.md",
+      "kind": "new",
+      "bytes": 16610,
+      "lines": 163,
+      "sha256": "c09f9bcdf051566ab93702510da83e54db57711f598f560f1f4101b8ed6f643a",
+      "git_blob_sha": "73d129b809a0f8437717aa18c54b08869a47a7c8"
+    },
+    {
+      "path": "work/review-pure-noise-erasure-and-exterior-likelihood.md",
+      "kind": "new",
+      "bytes": 26263,
+      "lines": 153,
+      "sha256": "d7c13ccf58f300dc0a0579d1bbabeb1c008058e84dbe5cb281050327db9c590a",
+      "git_blob_sha": "a0903adada3b192b63840979c8a463c6f100e6c1"
+    },
+    {
+      "path": "work/two-coordinate-actual-output-deletion-bound.md",
+      "kind": "new",
+      "bytes": 15956,
+      "lines": 187,
+      "sha256": "48a075f745e97268b1e6f1cfb8677a47e1454c39419e821a25645257670b0b7e",
+      "git_blob_sha": "74b5214e97726a03648b9afa47e15d59f4473662"
+    },
+    {
+      "path": "work/review-two-coordinate-actual-output-deletion-bound.md",
+      "kind": "new",
+      "bytes": 27401,
+      "lines": 195,
+      "sha256": "b8256f01a166b1bde8cf8b4de89ab22881d709c372f638e1cdc3d83c6cf9535e",
+      "git_blob_sha": "2931ac3a5bc8ffc5c77cf2c7686ae4b13d779da7"
+    },
+    {
+      "path": "input/batch65-resumption.md",
+      "kind": "new",
+      "bytes": 2569,
+      "lines": 11,
+      "sha256": "a30748eb5b9fa8a46a3e880148c5481b2908c34b025502d79610d548ad243603",
+      "git_blob_sha": "4933fab383b51d8a041a46305d3892be156958e3"
+    },
+    {
+      "path": "input/batch65-native-frontier-intake.md",
+      "kind": "new",
+      "bytes": 12684,
+      "lines": 97,
+      "sha256": "16601dfc3cb3fa0e3d0d0247396ad035339eb155973a5ae900cd0b9f1ea5ad6f",
+      "git_blob_sha": "6cedf847741f90fa5fe893519c4cb64b0e909b55"
+    },
+    {
+      "path": "input/forum-reply-batch65.json",
+      "kind": "new",
+      "bytes": 14699,
+      "lines": 62,
+      "sha256": "9b066cd78ad93e888b49197fb92a4015b3e3297993cd769a365c367f13d7b928",
+      "git_blob_sha": "54d010389b1a546c9d6d7084e55c8ca04200b3b5"
+    },
+    {
+      "path": "input/batch65-source-index.json",
+      "kind": "new",
+      "bytes": 142121,
+      "lines": 1001,
+      "sha256": "ade617fb6f2b2042642b4d9aa59768ce5983ce96411cdd03c986cd6efbb55e0c",
+      "git_blob_sha": "bd7d17ff40ed3d92b2742c639c89096392ec338d"
+    }
+  ],
+  "verification": {
+    "required_mathematical_or_scope_corrections": 0,
+    "history_navigation_changes_only": true,
+    "both_raw_reviews_separately_actual": true,
+    "both_final_review_prefixes_preserved": true,
+    "independent_final_bindings": {
+      "PN": {
+        "verdict": "PASS",
+        "reviewer": "branch_energy_audit",
+        "actual_final_review": "a0903adada3b192b63840979c8a463c6f100e6c1"
+      },
+      "TO": {
+        "verdict": "PASS",
+        "reviewer": "frontier_intake",
+        "actual_final_review": "2931ac3a5bc8ffc5c77cf2c7686ae4b13d779da7"
+      }
+    },
+    "no_new_numerical_execution": true,
+    "intended_navigation_math_notation_exclusions": [
+      {
+        "path": "work/review-pure-noise-erasure-and-exterior-likelihood.md",
+        "line": 54,
+        "text": "Xi_C=int [p_{A,O,t}^2/p_{H,O,t}](y) J_C(t,y)dy",
+        "reason": "The unmarked square bracket followed by (y) is the evaluation of a density quotient at the integration variable, not intended navigation to a file named y. Preserve the actual immutable review prefix verbatim; exclude only this exact complete formula line from the intended-navigation scan."
+      }
+    ],
+    "original_target": "OPEN",
+    "PN": {
+      "full_forward_equal": true,
+      "full_inverse_equal": true,
+      "display_blocks": 12,
+      "all_math_blocks_equal": true,
+      "changed_raw_lines": [
+        3,
+        163
+      ]
+    },
+    "TO": {
+      "full_forward_equal": true,
+      "full_inverse_equal": true,
+      "display_blocks": 14,
+      "all_math_blocks_equal": true,
+      "changed_raw_lines": [
+        3,
+        187
+      ]
+    },
+    "all_display_blocks_preserved": 26
+  },
+  "source_scope": "Complete actual author and raw-review-prefix strings and exact reversible maps are archived. Full final reviews have separate canonical paths. Fresh/retained/partial reads and manuscript-specific author roles are distinguished. No simulation or future publication is pre-certified."
+}
