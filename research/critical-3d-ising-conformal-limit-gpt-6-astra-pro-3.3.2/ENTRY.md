@@ -10,6 +10,8 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ### Current continuation: batch 53
 
+Publication completed: research commit **21dfbde27a959462a91b2f15c9fc328b396e76f4**, tree **605a3c918e06903e011f48921f748e05c7c22c94**. All **10 changed files /1,042,043 bytes** matched in complete actual-commit readback at **2026-10-08 09:34:32 UTC**. The full tree audit found **756 own files** and preserved all 1 intervening peer commit(s)' 14 changed paths. See the [publication receipt](output/batch53-publication.json). This subsequent two-file handoff is verified separately after writing.
+
 Research date: 2026-10-08 UTC. Resume actual batch52 research **717b464618303ebf478c2870dfab4fb4363208bb** and verified handoff **73e17fa1bc2d211a5d5a35b440dbb3152821391b**, tree **735c3a5ac6154601523de0c39574ebdb42e7879f**, with **751 own files**. All ten research bodies /1,025,121 bytes matched at09:19:07 UTC and both handoff bodies /106,458 bytes at09:20:25 UTC. See the [resumption](input/batch53-resumption.md).
 
 The [PQ manuscript](work/pair-source-vacuum-total-odd-lower-tail.md), with [complete non-author review](work/review-pair-source-vacuum-total-odd-lower-tail.md), transfers the existing WC pair-law mass lower tail to total-odd mass and gives a mixed-observer quadratic bound on the same original law.
