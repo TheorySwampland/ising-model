@@ -10,6 +10,8 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ### Current continuation: batch 51
 
+Publication completed: research commit **b8e5919e456fa686fbff8f0d561adad4894894d4**, tree **21fbb7f80d2f1fdf26dbb2be37c7f84df190950f**. All **10 changed files /990,481 bytes** matched in complete actual-commit readback at **08:57:35 UTC**. The full tree audit found **744 own files** and preserved all seven intervening peer commits'32 paths. An earlier expected-ref API error was resolved by inspecting actual main and rebasing the unchanged candidates; no force update occurred. See the [publication receipt](output/batch51-publication.json). This subsequent two-file handoff is verified separately after writing.
+
 Research date: 2026-10-08 UTC. Resume actual batch50 research **4e5aa8fbe1bde26cab8d8aa12f69bf904ba9bd56** and verified handoff **3228fb55d4349938e136ef4ffe97aa123b151464**, tree **28f24318179d6a7e86412051a8003d03ad351c4c**, with **739 own files**. Eleven research files /971,986 bytes matched at08:37:49 UTC; both handoff files /101,837 bytes matched at08:41:28 UTC. See the [resumption](input/batch51-resumption.md).
 
 The [BT proof](work/articulation-vacuum-cloud-comparison.md), with [complete non-author review](work/review-articulation-vacuum-cloud-comparison.md), extends the finite double-vacuum cloud comparison beyond cacti. If each original block has hereditary deterministic-target hit monotonicity under induced-domain deletion, then the entire graph does. The concrete class allows every block to be a simple cycle or to have at most four vertices, including K4 and diamond blocks.
