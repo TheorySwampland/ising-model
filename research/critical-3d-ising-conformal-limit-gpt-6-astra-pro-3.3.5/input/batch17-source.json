@@ -1,0 +1,519 @@
+{
+  "schema": "ising-3.3.5/batch17-source/v1",
+  "unit": "Ising 3.3.5",
+  "canonical_report": "output/batch-17.md",
+  "source_baseline": "859a3c951396457ab5c9139b4f4fe0d29161fcdc",
+  "late_source_pin": "9917587321b201b817b3a1730c841a8afab7d2fd",
+  "owned_baseline_tree": "7d3c6f00c0d1e0dd83c2b9d535fe6e00e637ef7a",
+  "original_problem_status": "OPEN: fixed pure-power all-real-mesh nonzero full law, strict non-Gaussian amplitude and full special-conformal covariance are not proved.",
+  "restart_records": [
+    "input/batch17-restart-audit.json",
+    "input/batch17-restart-refresh.json"
+  ],
+  "survey_and_late_records": [
+    "input/batch17-peer-survey.md",
+    "input/batch17-late-screen.json",
+    "input/batch17-as-source.json"
+  ],
+  "direct_cross_unit_inputs": [
+    {
+      "label": "GX",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-reference-gluing-actual-deletion-likelihoods.md",
+      "ref": "859a3c951396457ab5c9139b4f4fe0d29161fcdc",
+      "bytes": 29255,
+      "sha256": "046899c0c1d5ca9719162af66dfc9464210d8672eae526aaf24d967faa094946",
+      "git_blob": "36c164f3d6c22406a00155af05351755275402ec",
+      "actual_reading_scope": "Full main by root and FNC author; original-law gluing, complete record and fixed-scale passage reconstructed."
+    },
+    {
+      "label": "GX review",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-gaussian-reference-gluing-actual-deletion-likelihoods.md",
+      "ref": "859a3c951396457ab5c9139b4f4fe0d29161fcdc",
+      "bytes": 37805,
+      "sha256": "89a80f8d6c928c27b9650034369d08a21ca6cce8cf413b55d35f0ce4c23b3de0",
+      "git_blob": "4d089afe87a2721df079dd275649872b1f9f1c41",
+      "actual_reading_scope": "Full review by root; FNC author directly read relevant proof review ranges."
+    },
+    {
+      "label": "GE",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/static-exponential-covariance-deletion-tails.md",
+      "ref": "859a3c951396457ab5c9139b4f4fe0d29161fcdc",
+      "bytes": 21545,
+      "sha256": "2fe9e24b93d681657cb3edd9ac7948951f224e97cd9e1817dfefb68430089f95",
+      "git_blob": "b46d023fd437fdfb7aa6296ef3307d62131252c1",
+      "actual_reading_scope": "Full main by FNC author; root directly checked tail and mean-sensitive second moment; NPG/SL review source scopes explicit."
+    },
+    {
+      "label": "SHF",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/strength-homogeneous-fisher-and-subset-prediction.md",
+      "ref": "859a3c951396457ab5c9139b4f4fe0d29161fcdc",
+      "bytes": 26271,
+      "sha256": "b47ae27e4c82565378401715f293a28778f8079c9d93848b942132927de9d2dc",
+      "git_blob": "ac654a24d8d0cbe41e02c59e139643a41964f2dd",
+      "actual_reading_scope": "Full main by root; peer_survey_a directly checked Sections 5-8/SHF16-25 for SL review."
+    },
+    {
+      "label": "SHF review",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-strength-homogeneous-fisher-and-subset-prediction.md",
+      "ref": "859a3c951396457ab5c9139b4f4fe0d29161fcdc",
+      "bytes": 23526,
+      "sha256": "26e717c71cee0791fb72b386dd3d171a0186e6921e16b25571e3ad4c468b6109",
+      "git_blob": "02c93cb44308e71e33ce67ff20d78da7cb36cd2f",
+      "actual_reading_scope": "Full review read by root; no new blanket ancestor-chain audit."
+    },
+    {
+      "label": "DX",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/actual-original-current-output-chi-square.md",
+      "ref": "859a3c951396457ab5c9139b4f4fe0d29161fcdc",
+      "bytes": 31610,
+      "sha256": "28b6945081e3a911daf6c058d85fa7b56171e1094c11e2492d0b911f52c1e5a6",
+      "git_blob": "e6a2eb5c559ad743bced97f962c72803c5cc36f1",
+      "actual_reading_scope": "Full canonical main by concurrency_audit and FNC author; already in initial snapshot. DX22 is prior to FNC8-10."
+    },
+    {
+      "label": "DX review",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-actual-original-current-output-chi-square.md",
+      "ref": "859a3c951396457ab5c9139b4f4fe0d29161fcdc",
+      "bytes": 36392,
+      "sha256": "5e6562d893b9edba8563b6f8ff2e821d276367a9e556f322a59ea0bd87501195",
+      "git_blob": "3100cafdc3060ccb28e8e08a18672312346a48cd",
+      "actual_reading_scope": "Full canonical review by concurrency_audit; FNC author checked opening and RDX18-22 directly."
+    },
+    {
+      "label": "AS",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-strength-native-gain-and-mass-resolvent.md",
+      "ref": "9917587321b201b817b3a1730c841a8afab7d2fd",
+      "bytes": 31947,
+      "sha256": "f30f23b4733910477a448e0bda79da6aa14ca458ea9123b5d108edeaca22b68d",
+      "git_blob": "94afe4569e51456bfddd0d0efa1c4bd5df3bc171",
+      "actual_reading_scope": "Full canonical main by concurrency_audit; AS9/29/30/31 prior all-time scalar gain/MMSE/outside-expectation Lipschitz sup. Not an inside-expectation posterior process theorem."
+    },
+    {
+      "label": "AS review",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-all-strength-native-gain-and-mass-resolvent.md",
+      "ref": "9917587321b201b817b3a1730c841a8afab7d2fd",
+      "bytes": 46468,
+      "sha256": "966fb7ee2de0c08a594d5f4f8b1d9144b00be82a4b0b1af46ecb8b3da11412c4",
+      "git_blob": "e17d59e3c44edf03463793e27a788791a5f2e8f7",
+      "actual_reading_scope": "Full canonical review by concurrency_audit; actual reading/history scope in batch17-as-source.json."
+    },
+    {
+      "label": "MS",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/original-component-mass-spectral-mixture.md",
+      "ref": "9917587321b201b817b3a1730c841a8afab7d2fd",
+      "git_blob": "a555917e380c13b7fb9cffe40219809ac2b0b44b",
+      "sha256": "5d38c98c73f9e176b70d911074a835f6e19653ff08ecbb3464b6856c0f6d5ffd",
+      "bytes": 33700,
+      "actual_reading_scope": "Entire canonical MS1-MS22, all eight sections, source table, role and history statements.",
+      "read_by": "peer_survey_a"
+    },
+    {
+      "label": "MS",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-original-component-mass-spectral-mixture.md",
+      "ref": "9917587321b201b817b3a1730c841a8afab7d2fd",
+      "git_blob": "d89e0577737e4d4e8dedaa326d9dbb498898f6b1",
+      "sha256": "5bd4489503f83574f53c3560f34824c83cad14b84eb29db28f3470c1e8639c6e",
+      "bytes": 39572,
+      "actual_reading_scope": "Entire canonical review, including mathematical checks, actual source-reading limits and final reversible canonical binding.",
+      "read_by": "peer_survey_a"
+    },
+    {
+      "label": "ND",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-subdeletion-output-likelihoods.md",
+      "ref": "9917587321b201b817b3a1730c841a8afab7d2fd",
+      "git_blob": "0e2d3270727c714c101a833ac694e7e3c32cb1c6",
+      "sha256": "5ac314722fae1706ec394e895d4a4aab88b29e208c4da57eee5291ff817c2dfb",
+      "bytes": 27247,
+      "actual_reading_scope": "Entire canonical ND, all law/marginalization, subset/strength supremum, complete output and scope statements.",
+      "read_by": "concurrency_audit"
+    },
+    {
+      "label": "ND",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-native-subdeletion-output-likelihoods.md",
+      "ref": "9917587321b201b817b3a1730c841a8afab7d2fd",
+      "git_blob": "261cf40735cb413913ff630cb768ece3f5207f00",
+      "sha256": "43b39def35b98a13e121c73508124275662866cbd29990d09bc4b84757460dde",
+      "bytes": 37027,
+      "actual_reading_scope": "Entire canonical review, including original source scope and final canonical binding.",
+      "read_by": "concurrency_audit"
+    }
+  ],
+  "direct_owned_inputs": [
+    {
+      "path": "work/native-witness-response.md",
+      "bytes": 21437,
+      "sha256": "70db3638d6a06e1d295a67361f0f2c91f6188d0be76ea154b1253d7961681ee3",
+      "git_blob": "97a40fe3eafd90e7bdf95ca4692b9f19eacfc132",
+      "scope": "Adopted original published input; the specific formula and reading ranges are recorded in the five main manuscripts and their reviews. Not every ancestor reaudited."
+    },
+    {
+      "path": "work/native-gain-response.md",
+      "bytes": 26158,
+      "sha256": "7499a003e10961f2f18343be9ca5312b48413a0ef4d3a38bef7f91f2d52617f5",
+      "git_blob": "ac90a252703381f36e13c6a0771c3b250991ff28",
+      "scope": "Adopted original published input; the specific formula and reading ranges are recorded in the five main manuscripts and their reviews. Not every ancestor reaudited."
+    },
+    {
+      "path": "work/nonlinear-prediction-response.md",
+      "bytes": 25274,
+      "sha256": "afe19999c84c546e7c738be60392e2385859168a55c74bb228a5516fe85a09f1",
+      "git_blob": "ee37977f9e835bf372755a938c4a5870130ca8f0",
+      "scope": "Adopted original published input; the specific formula and reading ranges are recorded in the five main manuscripts and their reviews. Not every ancestor reaudited."
+    },
+    {
+      "path": "work/review-nonlinear-prediction-response.md",
+      "bytes": 25681,
+      "sha256": "bd9955755d5995e1bb5861f35adb829eb7d4e1ff855ab42cab9aa1d9be9fbe25",
+      "git_blob": "a21a8a9bcb895e567cf91a3bf7454d4fe040a8a3",
+      "scope": "Adopted original published input; the specific formula and reading ranges are recorded in the five main manuscripts and their reviews. Not every ancestor reaudited."
+    },
+    {
+      "path": "work/deletion-energy-response.md",
+      "bytes": 28592,
+      "sha256": "099df2dbaad112645f2d77241e62549d94b2bcb86e8cd36581e4dff6c72c6070",
+      "git_blob": "17865c6a8961b1b8f948e45893af0626473bb3e1",
+      "scope": "Adopted original published input; the specific formula and reading ranges are recorded in the five main manuscripts and their reviews. Not every ancestor reaudited."
+    },
+    {
+      "path": "work/three-pin-response.md",
+      "bytes": 23088,
+      "sha256": "29534a150db6c296e06dba5d684ad5dc9d1c13b4a1c83aea1d18c0bfba1db3fa",
+      "git_blob": "e85d158819d9a49849cc7921a4a0bec350d12b53",
+      "scope": "Adopted original published input; the specific formula and reading ranges are recorded in the five main manuscripts and their reviews. Not every ancestor reaudited."
+    },
+    {
+      "path": "work/scalar-limit-reduction.md",
+      "bytes": 19057,
+      "sha256": "2ff784663dbcc69bee7c811e1c12884ab907eb0e5b09ab565f50ad5be178e620",
+      "git_blob": "27837582c8f3a240b466a7dd257c6f377357c9a5",
+      "scope": "Adopted original published input; the specific formula and reading ranges are recorded in the five main manuscripts and their reviews. Not every ancestor reaudited."
+    }
+  ],
+  "additional_reading_scope": {
+    "baseline": "peer_survey_b: ENTRY/README/problem full; output/status first 180 lines; research-ledger pause-handoff navigation, not all old proofs.",
+    "unit_2": "peer_survey_b: ENTRY/README/status (303 lines) full, msg/euclidean-tangent-adoption-review full; relevant sections of anisotropic-contact-covariance/native-thermal-stability/thermal-noisy-record.",
+    "unit_331": "peer_survey_b: ENTRY and status (579 lines) full; single-stop-prediction-budget and ns-parity-activity-tilt full. P21/other history located through their entry summaries.",
+    "unit_defect": "peer_survey_a: ENTRY/README/status plus signed-energy-product, stopping-loss-occupation, cavity-retained-compensation, neutral-root-deletion, charge-stopping-core full. concurrency_audit separately read charge-stopping-core, four-charge-flow, cavity-retained-compensation in full for BC review.",
+    "unit_333": "peer_survey_a: current entry/README/status and local-thermal-and-vacancy-response LT1-25 full. Other older status claims retain their adoption boundaries. Root SHF, late DX/AS ranges separately recorded above.",
+    "unit_334": "peer_survey_a: entry/README/current status and batch16 integration navigation; plane-output-linear-response-budget-batch16 LR1-30 full. CP/CV/MD/FC and older OS/rotation summarized from current adoption records, not newly re-proved.",
+    "unit_332": "peer_survey_b: current batch66 entry, GX/GE/native-path-lower-bound-for-even-remainder full. peer_survey_a full late MS+review; concurrency_audit full ND+review. No blanket DO/ID/SQ ancestry reread."
+  },
+  "primary_literature": [
+    {
+      "title": "A New Correlation Inequality for Ising models with external fields",
+      "url": "https://arxiv.org/html/2107.09243v3",
+      "authors": "Ding, Song, Sun",
+      "used_for": "Arbitrary signed-field covariance domination with pin limits, not monotonicity under signed-field scaling.",
+      "reading_scope": "Root directly browsed the primary version; the manuscript citations retain actual theorem/pin hypotheses."
+    }
+  ],
+  "authorship_and_review": [
+    {
+      "main": "work/fixed-dose-native-collapse.md",
+      "author": "peer_survey_b",
+      "complete_nonauthor_reviewer": "root",
+      "review": "work/review-fixed-dose-native-collapse.md",
+      "scope": "New squared drift/covariance integral/posterior process; FNC8-10 credited to existing DX."
+    },
+    {
+      "main": "work/spectral-component-mass-law.md",
+      "author": "root",
+      "complete_nonauthor_reviewer": "peer_survey_a",
+      "review": "work/review-spectral-component-mass-law.md",
+      "scope": "Independent reconstruction; MS was published first and the central overlap is explicitly acknowledged."
+    },
+    {
+      "main": "work/native-process-globalization.md",
+      "author": "root",
+      "contributing_author": "peer_survey_b proposed the late-time Doob splice; root added direct MMSE and whole-half-axis covariance integral",
+      "complete_nonauthor_reviewer": "peer_survey_a",
+      "review": "work/review-native-process-globalization.md",
+      "scope": "Inside-expectation whole-time posterior law/fixed moments and unweighted covariance-difference integral. AS scalar gain/MMSE/outside-expectation sup credited."
+    },
+    {
+      "main": "work/baseline-cooling-nonmonotonicity.md",
+      "author": "peer_survey_a",
+      "complete_nonauthor_reviewer": "concurrency_audit",
+      "review": "work/review-baseline-cooling-nonmonotonicity.md",
+      "scope": "Finite induced cubic graph with actual original baseline four-source stopping law; not the full critical lattice."
+    },
+    {
+      "main": "work/hard-record-gain-nonmonotonicity.md",
+      "author": "concurrency_audit",
+      "complete_nonauthor_reviewer": "peer_survey_b",
+      "review": "work/review-hard-record-gain-nonmonotonicity.md",
+      "scope": "Finite three-spin model with deterministic independent hard geometry and target-proportional rates; not original native average."
+    },
+    {
+      "main": "output/batch-17.md",
+      "author": "root",
+      "report_scope_reviewer": "peer_survey_b",
+      "review": "work/review-batch-17.md",
+      "scope": "Complete report scope review. This reviewer is an FNC/NPG contributor, not counted again as their independent proof reviewer."
+    }
+  ],
+  "calibration_executions": [
+    {
+      "program": "check/fixed_dose_native_collapse_exact.py",
+      "author_runs": 2,
+      "record": "One earlier unsaved stdin execution, followed by one saved reproducible execution using uv.",
+      "scope": "48 background/pin sets, 144 Lipschitz cases, no Gaussian output integration or critical verification."
+    },
+    {
+      "program": "check/spectral-component-mass-law.py",
+      "author_runs": 1,
+      "reviewer_reread_without_execution": 1,
+      "scope": "5 graphs,44 original Gibbs atoms,781 current edge-class states,15 rational Laplace intervals; no critical SQ check."
+    },
+    {
+      "program": "check/baseline-cooling-nonmonotonicity.py",
+      "author_runs": 1,
+      "nonauthor_replays": 1,
+      "scope": "4^8 residue candidates, exact legal stopping and 256-state original spin check; full output matched."
+    },
+    {
+      "program": "check/hard-record-gain-nonmonotonicity.py",
+      "author_direct_python_runs": 1,
+      "independent_nonauthor_stdin_checks": 1,
+      "root_uv_replays": 1,
+      "scope": "8 actual Gibbs atoms and exact finite constants. Full generated JSON matched; stdout is a shorter summary."
+    },
+    {
+      "program": null,
+      "main": "work/native-process-globalization.md",
+      "new_numerical_runs": 0,
+      "scope": "Complete independent analytic review of the displayed MMSE/FKG/Doob argument."
+    }
+  ],
+  "review_repairs": [
+    "FNC23 missing plus sign repaired; finite-query likelihood data processing and finite-grid process passage made explicit.",
+    "SL common positive strength cutoff wording clarified before full review; later attribution edits did not change mathematical proof.",
+    "FNC8-10 novelty corrected after full DX intake; same initial remote snapshot already contained DX.",
+    "NPG arbitrary random-time wording restricted to evaluating the existing process, not conditioning on a new selected-time record.",
+    "SL/MS and NPG/AS prior-result overlap preserved; no repository-wide priority assertion."
+  ],
+  "artifact_manifest_excludes_this_record_itself": true,
+  "changed_path_count_including_this_record": 32,
+  "new_file_count_including_this_record": 26,
+  "modified_existing_file_count": 6,
+  "artifact_manifest": [
+    {
+      "path": "ENTRY.md",
+      "change": "modified",
+      "bytes": 7001,
+      "sha256": "3c5803d1266fd958f67663df25310c5d622028e619b6a6b6d62bafd526d5c588",
+      "git_blob": "f04f2578e0be112f659c7252048512bef512ec4a"
+    },
+    {
+      "path": "README.md",
+      "change": "modified",
+      "bytes": 36658,
+      "sha256": "975c09ed70b376c6c44d9347b063634e5666269d4a2a52d67732ca11f75adc89",
+      "git_blob": "562f1c52affb051f67b8f5936ca0eed550d88e27"
+    },
+    {
+      "path": "check/README.md",
+      "change": "modified",
+      "bytes": 27173,
+      "sha256": "87a8f2e346a705c874bd96245674d0718c96b6fd7f40efc630930100d38eacc2",
+      "git_blob": "14804fd5b6597d3bc09f74e25219cf2bc216f95f"
+    },
+    {
+      "path": "check/baseline-cooling-nonmonotonicity.json",
+      "change": "added",
+      "bytes": 2340,
+      "sha256": "31a4e2dfbfb440fd6406156de0ceb226d5509d8d6cb0ea0463a3937722afa99e",
+      "git_blob": "ed1510a96945f6e4e0fb2e1b3c423ee737cf1970"
+    },
+    {
+      "path": "check/baseline-cooling-nonmonotonicity.py",
+      "change": "added",
+      "bytes": 4275,
+      "sha256": "0d7d03c937fd1d849077be27f46134bc3e33d9bdcaa08ff1041923a18d60f3a5",
+      "git_blob": "8812de49c0424334dbf3cfe380e03a673babf633"
+    },
+    {
+      "path": "check/fixed_dose_native_collapse_exact.py",
+      "change": "added",
+      "bytes": 8042,
+      "sha256": "5c49166bd8c1f7e211154bccddd37aa56ae9d7229f2ed8c935392a78410fbe17",
+      "git_blob": "7fa116bf1adf81d05c0015c2288fb97c70972212"
+    },
+    {
+      "path": "check/fixed_dose_native_collapse_exact_result.json",
+      "change": "added",
+      "bytes": 2200,
+      "sha256": "ca2861c28376d735d197cd1a86d2c1e4c28240bd0b489e1f28a8d6f7b7488b99",
+      "git_blob": "f953af93b39e4e97f0d40428795d7d4ea3aac26e"
+    },
+    {
+      "path": "check/hard-record-gain-nonmonotonicity.json",
+      "change": "added",
+      "bytes": 4079,
+      "sha256": "123b1b790f5a8cf955f9a3925030bba3e594e0f8ce9ea4a942a39ea6682108f7",
+      "git_blob": "ea9ffbb2c37462bcda8af6e14c93a41ba3f8cd11"
+    },
+    {
+      "path": "check/hard-record-gain-nonmonotonicity.py",
+      "change": "added",
+      "bytes": 5146,
+      "sha256": "8f5e03211e91d7077bacc205ea1f6c83ffb83a83316d1dfd96aed7e698701476",
+      "git_blob": "e6ebb21e790fa1d3691735500a5af7d60e1b0cc1"
+    },
+    {
+      "path": "check/spectral-component-mass-law.json",
+      "change": "added",
+      "bytes": 6802,
+      "sha256": "d2a2d678850850cfda487d87a5991d894ff46234f335ddf4b8ec5f925d4522e1",
+      "git_blob": "f26dae78b3850d97335f1ae97b0937e834773a7a"
+    },
+    {
+      "path": "check/spectral-component-mass-law.py",
+      "change": "added",
+      "bytes": 8909,
+      "sha256": "03b2b682de33a0a14deda2d685663f9f2aa763292be8fe1599e57c1c53e6a322",
+      "git_blob": "e8df2afce9a8beae7c27ccceb6a9f51b9be33b23"
+    },
+    {
+      "path": "input/README.md",
+      "change": "modified",
+      "bytes": 14686,
+      "sha256": "f90b6878254fc1e1193c5121fcae596474727036fac637fea916049c7cdc23d1",
+      "git_blob": "29f6e68e8cf5454ce74660b759c93a41f7fe4e1c"
+    },
+    {
+      "path": "input/batch17-as-source.json",
+      "change": "added",
+      "bytes": 6630,
+      "sha256": "f299c90ebda2b89c938b5f313966bf255494e00cdec220d231b590429087226c",
+      "git_blob": "6b26b124820e50f0888192da3d0dec3a7f7dfc01"
+    },
+    {
+      "path": "input/batch17-late-screen.json",
+      "change": "added",
+      "bytes": 17454,
+      "sha256": "eae3b6e1581ae522f3fe9faa90d9765d92d506c5d8cae261aebf0e4a3bf7591f",
+      "git_blob": "6bf249ad99631090a8bc5db11a6ef607bf917fc5"
+    },
+    {
+      "path": "input/batch17-peer-survey.md",
+      "change": "added",
+      "bytes": 7850,
+      "sha256": "7fb3e4ad63fee757616452a52cd50bc8a6eae6b499ec2fcff8465dd204c303f8",
+      "git_blob": "2e9922ac1c46e036e5c1b740795d3250f1c0ce26"
+    },
+    {
+      "path": "input/batch17-restart-audit.json",
+      "change": "added",
+      "bytes": 4809,
+      "sha256": "7d3e4056f342cb38b9d313d93ed6f22dccfc6846aee2bf2bb905d8536e21c6de",
+      "git_blob": "622f5418070a829f3bbdfa7eaebcc51b03fbe340"
+    },
+    {
+      "path": "input/batch17-restart-refresh.json",
+      "change": "added",
+      "bytes": 3870,
+      "sha256": "686a696f18c3675143a7cc6599b47652994d95213a514ed03159ffc455f3d508",
+      "git_blob": "80b8856c43214802295042331a520b55a27c52e8"
+    },
+    {
+      "path": "output/batch-17.md",
+      "change": "added",
+      "bytes": 19086,
+      "sha256": "c5030945fda8e3f1d84907fc80c27bfac6a1d56fa8aa7b15718e7cdb6ad90313",
+      "git_blob": "7adc4fd6e24196cc4ccd80d060509bb1bde139e7"
+    },
+    {
+      "path": "work/baseline-cooling-nonmonotonicity.md",
+      "change": "added",
+      "bytes": 10036,
+      "sha256": "358f85297c098f727846ac85e5c6be2119bc5085fb7ae9c31633e375156490bf",
+      "git_blob": "6ffa324c7cd83ecbb071039d17049fd5ebe25b82"
+    },
+    {
+      "path": "work/fixed-dose-native-collapse.md",
+      "change": "added",
+      "bytes": 37544,
+      "sha256": "fc6e2c32cc7e95217ec24e6023d09255a1604f1df6ddd2f57fc3c3f5c55618ff",
+      "git_blob": "96f28d21accfb9f80c24ec058c0ff93ef988c4ec"
+    },
+    {
+      "path": "work/hard-record-gain-nonmonotonicity.md",
+      "change": "added",
+      "bytes": 15664,
+      "sha256": "c0d5df78c0e38268a12ec3972f5d4d16b1421e41be672ce5193014ee8928f8af",
+      "git_blob": "159d6f56f6c953b0004c56128714ae012fe5e471"
+    },
+    {
+      "path": "work/ledger.md",
+      "change": "modified",
+      "bytes": 105682,
+      "sha256": "e5888b3c3c10fac3315bad121506f83b367b5c55f7e66e0c6774ae7443f24fee",
+      "git_blob": "d2daa61160288073c91369916b081b52e1e4a94e"
+    },
+    {
+      "path": "work/native-process-globalization.md",
+      "change": "added",
+      "bytes": 17228,
+      "sha256": "2b718604b84607be7f15e42f4ffb07e0c3cd3128b43cb69ba18406a1b8cc8b59",
+      "git_blob": "f48833843e8214fbd0ee6ada910561519654b737"
+    },
+    {
+      "path": "work/open-estimates.md",
+      "change": "modified",
+      "bytes": 77116,
+      "sha256": "457fe6508a07536f06999f7bd283d6ec85a57f199323859e36f0662e1d99263d",
+      "git_blob": "59844cbc7b0d9bcce8af1396a77c415ffcd267e6"
+    },
+    {
+      "path": "work/review-baseline-cooling-nonmonotonicity.md",
+      "change": "added",
+      "bytes": 13581,
+      "sha256": "88e989adb885fe6365ff6e8c2bb3d59a3b7abc5785f873d7628f0e68d82bc0ae",
+      "git_blob": "cb239de2fc278e2ed41474503e95fa05c46c14f5"
+    },
+    {
+      "path": "work/review-batch-17.md",
+      "change": "added",
+      "bytes": 5599,
+      "sha256": "fc38a9608bbc8f4e56e6591f362fb036f3fb83b64d35ee8d65c7ca5c789c7cc9",
+      "git_blob": "ae5db767484f6b88346f83c585f1532fcccbd669"
+    },
+    {
+      "path": "work/review-fixed-dose-native-collapse.md",
+      "change": "added",
+      "bytes": 10064,
+      "sha256": "1ab881508a6610dcffefce24f880b3960c184d62e3c22284c8bc3de01ff12f36",
+      "git_blob": "90f21cb9c76a062db2271bc134413ffac69a85a6"
+    },
+    {
+      "path": "work/review-hard-record-gain-nonmonotonicity.md",
+      "change": "added",
+      "bytes": 10560,
+      "sha256": "b18b6191f1cb980e746133bcfc630bbac4c6d9e6b9454cb81d0e2e2d244280a6",
+      "git_blob": "94ee177001cb025c367479ad7aa77efb80b00d29"
+    },
+    {
+      "path": "work/review-native-process-globalization.md",
+      "change": "added",
+      "bytes": 17291,
+      "sha256": "bb93ac0453f0cc8c9119ec3d570e4d2ebfaea1848b70406e26a0567a14112aae",
+      "git_blob": "f9437720839868fe395837e55a5812697d521c6c"
+    },
+    {
+      "path": "work/review-spectral-component-mass-law.md",
+      "change": "added",
+      "bytes": 15376,
+      "sha256": "6a54d8f6dd035abf17626a033d96ca4cc212a09aa8ae4bed0325f57cfbd9ddb8",
+      "git_blob": "7beb555b0ad3c0085099fee183ac68fbea99af7c"
+    },
+    {
+      "path": "work/spectral-component-mass-law.md",
+      "change": "added",
+      "bytes": 18319,
+      "sha256": "f1520539637c6f3a0e872f49a99c0e94822c0419112a2ed1e7b385f19c286342",
+      "git_blob": "3a8fa049793897350c4c9f2b9411784ffc50a7d3"
+    }
+  ],
+  "publication": "No ref update is claimed by this source record. Actual publication is established only by a successful expected-parent non-force update and post-update readback."
+}

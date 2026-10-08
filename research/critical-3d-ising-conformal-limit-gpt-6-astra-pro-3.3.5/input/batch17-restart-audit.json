@@ -1,0 +1,103 @@
+{
+  "schema": "ising-3.3.5/restart-audit/v1",
+  "unit": "Ising 3.3.5",
+  "old_chat_id": "6ac5f2af-2108-83ea-b33f-58982f276baf",
+  "purpose": "Read-only restart and collision-avoidance baseline; not recovery of unpersisted work.",
+  "remote_baseline": {
+    "observed_at_utc": "2026-10-08T15:02:36Z",
+    "main_sha": "859a3c951396457ab5c9139b4f4fe0d29161fcdc",
+    "main_commit_date": "2026-10-08T14:54:23Z",
+    "root_tree_sha": "16957294147867f1cd8dc0adc263f5738fe34d76",
+    "research_tree_sha": "82507579fe12c7c79ae9031ab9b0cc3b52f520ff",
+    "owned_tree_sha": "7d3c6f00c0d1e0dd83c2b9d535fe6e00e637ef7a",
+    "owned_tree_truncated": false,
+    "owned_blob_count": 385,
+    "all_eight_unit_trees": [
+      {
+        "path": "critical-3d-ising-conformal-limit-2",
+        "sha": "191b4b85a299b0fadb0181a1ca0e2f42c9cc1d70"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-defect",
+        "sha": "7e8644897ba4de1b0e115716bf98bf806ff01f0b"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2",
+        "sha": "be964a6300d76f373f215a0845ca8ac9a22c11d1"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3",
+        "sha": "a547fd4ca6289c6de8eba6b529046c21fdf84465"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4",
+        "sha": "1ff405972dddb6b72709c83bb89902a6024385ad"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5",
+        "sha": "7d3c6f00c0d1e0dd83c2b9d535fe6e00e637ef7a"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro",
+        "sha": "e491f5904258d66f55da68f912ff1ad89ed29e98"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit",
+        "sha": "bc5e56f23a2038a2aa6cc7f804ce2fb5a5c00b04"
+      }
+    ],
+    "latest_owned_mathematical_commit": "1983e951a0d84523b46a83018e5566bff15849d2",
+    "latest_owned_metadata_commit": "f93465ecf39d2ed5e3d463e269f907ab161a1e03"
+  },
+  "visible_local_findings": {
+    "verified_old_unit": "/workspace/scratch/1b6c58997101/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5",
+    "old_owned_blobs_matched": 385,
+    "byte_and_git_blob_mismatch": 0,
+    "missing_owned_paths": 0,
+    "extra_owned_paths": 0,
+    "old_unit_latest_mtime_utc": "2026-10-08T13:30:28.333364Z",
+    "whole_old_scratch_file_count": 1231,
+    "latest_visible_old_file": "/workspace/scratch/1b6c58997101/batch16-final-readback.json",
+    "latest_visible_old_mtime_utc": "2026-10-08T13:32:23.171874Z",
+    "latest_readback_bytes": 2599,
+    "latest_readback_sha256": "1f2651b4802bcf5ce84363c35f44a104bf8befc5761af5a53ecc68b82998a593",
+    "other_visible_copies": [
+      {
+        "root": "/workspace/scratch/a42a54005e51",
+        "owned_files": 287,
+        "assessment": "older incomplete copy"
+      },
+      {
+        "root": "/workspace/scratch/d998ab81ec4d",
+        "owned_files": 6,
+        "assessment": "older partial copy"
+      }
+    ],
+    "pending_batch17_or_later_filename_evidence_found": false,
+    "visible_old_writer_lock_lease_or_heartbeat_evidence_found": false,
+    "process_scope": "Only currently visible executor processes were observed; this cannot exclude an unobservable old cloud backend.",
+    "later_recheck": "batch17-restart-refresh.json"
+  },
+  "isolation": {
+    "working_copy": "/workspace/scratch/98b049140eaa/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5",
+    "materialization": "Copied only the 385 remote-matching owned blobs; verified before editing.",
+    "old_directory_mutated": false,
+    "other_units_mutated": false,
+    "unpublished_memory_assumed_recovered": false,
+    "old_backend_proven_stopped": false
+  },
+  "write_safety_protocol": [
+    "Immediately before publication reread current main and its complete owned tree.",
+    "Require the owned baseline tree to remain 7d3c6f00c0d1e0dd83c2b9d535fe6e00e637ef7a; any same-unit change triggers a fresh audit, never overwrite.",
+    "Build the exact owned-only overlay on the newly read current root tree, preserving all concurrent peer/root changes.",
+    "Verify all sibling subtree identities and the full candidate owned manifest.",
+    "Update main with expected_sha equal to that parent and force=false.",
+    "If the expected parent is rejected, reread before retrying; no force update.",
+    "Read back the actual commit and complete owned tree after success."
+  ],
+  "limits": [
+    "Negative repository/process/mtime evidence does not prove the old backend terminated.",
+    "Only visible persisted files were verified; unpersisted drafts or thought were not reconstructed.",
+    "This document records authorization scope and prepublication evidence, not a future successful write."
+  ]
+}

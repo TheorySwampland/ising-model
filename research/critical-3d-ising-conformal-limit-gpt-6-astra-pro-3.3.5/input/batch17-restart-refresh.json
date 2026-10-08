@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "unit": "Ising 3.3.5",
+  "purpose": "Read-only restart refresh after batch 17 mathematical review; evidence snapshot, not a publication result or a backend-termination certificate.",
+  "observation_window_utc": {
+    "start": "2026-10-08T15:31:13Z",
+    "end": "2026-10-08T15:34:04Z"
+  },
+  "repository": "ACACIA0047/ising-model",
+  "remote_snapshot": {
+    "main_sha": "9917587321b201b817b3a1730c841a8afab7d2fd",
+    "main_commit_date_utc": "2026-10-08T15:29:32Z",
+    "main_commit_subject": "Ising 3.3.2 batch67: record verified publication and continuation",
+    "root_tree_sha": "92c605b4710cd0acb303a0d35995bb8b8b068126",
+    "research_tree_sha": "262cc71626f188785c2c1b9ee943f2fe32e86ac8",
+    "owned_unit_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5",
+    "owned_recursive_tree_sha": "7d3c6f00c0d1e0dd83c2b9d535fe6e00e637ef7a",
+    "owned_recursive_tree_truncated": false,
+    "owned_blob_count": 385,
+    "owned_tree_count_excluding_root": 6,
+    "initial_remote_main_sha": "859a3c951396457ab5c9139b4f4fe0d29161fcdc",
+    "initial_owned_tree_sha": "7d3c6f00c0d1e0dd83c2b9d535fe6e00e637ef7a",
+    "owned_tree_unchanged_from_initial_main": true,
+    "latest_owned_unit_commit": {
+      "sha": "f93465ecf39d2ed5e3d463e269f907ab161a1e03",
+      "date_utc": "2026-10-08T13:31:40Z",
+      "subject": "research(3.3.5): record verified batch 16 publication and Forum handoff"
+    },
+    "currently_visible_branches": [
+      {
+        "name": "main",
+        "sha": "9917587321b201b817b3a1730c841a8afab7d2fd",
+        "protected": false
+      }
+    ],
+    "open_pull_request_count": 0,
+    "actions_total_count": 0,
+    "actions_returned_count": 0,
+    "collection_read_scope": {
+      "branches": "GET branches?per_page=100; one result",
+      "pull_requests": "GET pulls?state=open&per_page=100; empty",
+      "actions": "GET actions/runs?per_page=30; total_count=0"
+    }
+  },
+  "old_local_snapshot": {
+    "observed_utc": "2026-10-08T15:31:13.613781+00:00",
+    "old_root": "/workspace/scratch/1b6c58997101",
+    "file_count": 1231,
+    "latest_path": "/workspace/scratch/1b6c58997101/batch16-final-readback.json",
+    "latest_mtime_utc": "2026-10-08T13:32:23.171874+00:00",
+    "readback_bytes": 2599,
+    "readback_sha256": "1f2651b4802bcf5ce84363c35f44a104bf8befc5761af5a53ecc68b82998a593",
+    "readback_git_blob": "2025107b84a2251e13fd32fe976b3dec69f08d2f",
+    "old_unit_file_count": 385,
+    "old_unit_latest_path": "work/forum-record.md",
+    "old_unit_latest_mtime_utc": "2026-10-08T13:30:28.333364+00:00"
+  },
+  "comparison_with_initial_local_audit": {
+    "file_count_unchanged": true,
+    "latest_path_unchanged": true,
+    "latest_mtime_unchanged": true,
+    "readback_sha256_unchanged": true,
+    "old_unit_file_count_unchanged": true,
+    "old_unit_latest_mtime_unchanged": true
+  },
+  "limits": [
+    "Remote branch, pull-request and Actions observations cover only the objects visible through the current repository connection at the observation time.",
+    "No observed change in the old local materialized directory does not prove that an old cloud backend or another unobservable execution has stopped.",
+    "Unpublished or unpersisted old-session work is not presumed recovered.",
+    "main advanced in peer units while the owned unit tree remained identical; this does not prevent later concurrent writes.",
+    "The publishing root agent must reread main and the complete owned unit tree immediately before any mutation and use an expected-parent, non-force CAS; a same-unit change requires re-audit."
+  ],
+  "mutations_during_this_audit": {
+    "remote": false,
+    "old_local_directories": false,
+    "new_local_artifact": "input/batch17-restart-refresh.json only"
+  },
+  "publication_status": "Not attempted by this audit. No future commit or compare-and-swap success is asserted."
+}

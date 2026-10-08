@@ -4,6 +4,16 @@
 
 ## Result
 
+[第十七批结果](output/batch-17.md) 完成原 native 的全时间后验过程与无权 covariance 差积分定理：在同一 SQ 的原四阶缺陷趋零分支上，额外 hard 记录对 Gaussian 背景的完整 posterior law、每个固定矩和允许 Gaussian envelope 的联合探针，在整个时间半轴趋于无额外信息。证明保留实际两 filtration 漂移，并用原 MMSE/Doob 尾把有限时间过程升级到半轴；正 native 见证仍未找到。两个精确有限反例分别排除固定旧停止律的冷却收缩与一般 hard 增益全时间非增。DX、AS 的先有能量接口与 MS 先发表的质量谱律已明确归属；本轮 SL 是同期独立重构。五篇主稿及各自完整非作者复核、四个有理校准程序和只读重启证据一并保存，原始非 Gaussian 共形全标度极限仍未证明。
+
+| 本批入口 | 内容 |
+| --- | --- |
+| [全时间过程](work/native-process-globalization.md) / [独审](work/review-native-process-globalization.md) | 期望内时间 supremum、固定矩与完整 posterior law、无权 covariance 差全积分 |
+| [有限时间过程](work/fixed-dose-native-collapse.md) / [独审](work/review-fixed-dose-native-collapse.md) | 真实两 filtration 漂移、FKG 平均平方比较、固定尺度过程 passage |
+| [谱质量重构](work/spectral-component-mass-law.md) / [独审](work/review-spectral-component-mass-law.md) | MS 先发表下的同期独立 W3 推导与原几何形状条件 |
+| [旧律冷却反例](work/baseline-cooling-nonmonotonicity.md) / [独审](work/review-baseline-cooling-nonmonotonicity.md) | 合法四源停止下的全正时间有限 cubic 反例 |
+| [hard 增益反例](work/hard-record-gain-nonmonotonicity.md) / [独审](work/review-hard-record-gain-nonmonotonicity.md) | 三点铁磁、原比例率与明确有限时间的实际增益回升 |
+
 [第十六批结果](output/batch-16.md) 在原 sourced-plus-vacuum 删除律上证明三次访问恒等式，保留全部重复根及真实删除响应，并在所有实尺度上得到质量矩界 (1,2,10)。同一四阶平方能量被接到完整 Gaussian 后验：在同一 SQ 的任意预先指定 α_R log R→0 窗口中，完整非线性增益和实际最优线性余项的三次预测器均有系数一识别。原单 current odd native 记录另有全实尺度、全非负观测强度的微分夹界，保留真正已钉三阶曲率。实际无迹度量源的接触分解扩展到增长弱倾斜，并抽出第二个严格正接触预算；残余多体预测压强仍未控制。四份主稿、四份非作者复核、五次作者与一次独立非作者有限程序执行及其准确来源已保存；正 J3、非 Gaussian 幅度与原共形全极限仍未证明。
 
 [第十五批结果](output/batch-15.md) 在真实实倾斜下重新证明接触自平均，得到原无迹应力源与真实奇边缘预测源的压强差趋于严格正的 Gaussian 二次项；剩余二次加四次预测压强仍未控制。同一 SQ 的三针完整非线性增益被定量识别为四阶缺陷的平方能量，隐藏源接触与全部尾部已支付；正能量幅度仍未证明。原双电流删除协方差有四阶与 two-visit 精确恒等式及平均 HS 预算，真实 Gaussian 输出的 chi-square 成本仍保留。原接受几何允许固定核下优化门束树；事后免费选稀释比例则有对数发散的有限路径反例。四份主稿、四份非作者独审及原源极化连接分别保存，完整原题仍未证明。
@@ -149,6 +159,8 @@
 
 ## Continuation
 
-第十五批接续重点：研究三点平方能量的原删除解释与正幅度；支付真实 Gaussian 输出的似然平方权或指定命中子和的累计正漂移；在固定稀释核下估计原接受平均的优化树成本及全部 AD 消息；控制 MT 已准确剥离条件接触后的真实奇边缘二次加四次预测压强。详见 [本批接续问题](output/batch-15.md) 与 [open estimates §§4.33–4.36](work/open-estimates.md)。既有 matched-reference 固定小强度完整尾保持有效，但不提供正 Binder；三次分量访问的候选界未获 exact source-law 核准，不作为输入。原全实尺度固定幂 law、正 Binder 和特殊共形协变继续是目标。
+第十七批后，优先证明同一原 native 实验的正全过程 posterior 区别或正无权 covariance 差积分；NPG 已关闭全时间上界，继续重复同类上界不会产生正幅度。原 complete sourced-plus-vacuum 质量也必须满足谱指数混合的尾部和区间形状条件，固定幅度的真实违约可排除同 SQ 的缺陷消失分支。另保留正确旧停止律下的接受平均/消息路线；本批两个有限反例排除了通用单调性替代。
 
-持续记录见 [work/ledger.md](work/ledger.md)，精确待证估计与完整目标对照见 [work/open-estimates.md](work/open-estimates.md)。后续在真实各向异性 N/F、真实源簇的平均删域作用、边界非线性预测、正磁化四阶缺陷及固定纯幂全尺度识别之间按估计调整投入。已有 law 极限的全部 Schwartz 矩、离对角实解析、原格点点核识别、连续旋转、全平面 RP 及 Gaussian 配对接触均已接通；全族固定幂紧性还供给无标量接触、聚类和平面迹。微观融合已有连通管预算和真实键源差分，但应力尺度所需的更强有符号抵消及非零混合响应仍缺失。第九批已完成二次动量接触余项的独立重建及同步全文对照，后续优先考察保留准确源实现的接触减除、比现有 Dirichlet 预算更强的分离谱消失，以及同一个源的非零 packet 响应。原始键场的独立 Gaussian 接触噪声与正间隙 OS 作用分别处理；正源路线保留有符号尺度抵消及 scalar fusion 的严格缺口。固定纯幂非零全 law、严格非 Gaussian 幅度和特殊共形协变仍未建立。原题的模型、归一化、全序列与全部有限 admissible Möbius 量词保持不变。
+现有 fixed-dose 能量接口归 DX，全强度标量 gain 与 MMSE 归 AS，核心 W3 质量谱律由 MS 先发表；本 unit 的全过程连接与反例见 [最新报告](output/batch-17.md)，原 source-law、共同 SQ、归一化与非作者复核边界见 [来源表](input/batch17-source.json)。旧会话后台是否终止仍未获证明，未落盘内容不假定已恢复；新的接续以已提交文件为准。
+
+持续记录见 [ledger](work/ledger.md)，准确待证估计见 [open estimates](work/open-estimates.md)。原题尚需共同证明非零固定纯幂全实格距 law、严格非 Gaussian 幅度和全部合法高阶 Möbius 协变；已有子列、标量 OS 条件桥、接触抽取及后验上界均不替代这些量词。

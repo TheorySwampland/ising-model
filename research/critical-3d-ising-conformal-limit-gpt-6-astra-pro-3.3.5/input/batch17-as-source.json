@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "task": "Late read-only AS overlap screen requested during NPG independent review",
+  "reader": "concurrency_audit",
+  "freeze_utc": "2026-10-08 15:54:10 UTC",
+  "pinned_main": "9917587321b201b817b3a1730c841a8afab7d2fd",
+  "reading_window_utc": {
+    "start": "2026-10-08T15:51:02Z",
+    "full_texts_complete": "2026-10-08T15:51:47Z"
+  },
+  "scope": "Both canonical main and canonical complete independent review read in full, including adoption paragraphs, all numbered and unnumbered mathematics, source-reading ledgers, role boundaries and references. This is a bounded overlap and interface screen, not a fresh universal audit of every adopted ancestor or of the NPG manuscript.",
+  "objects": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-strength-native-gain-and-mass-resolvent.md",
+      "cache": "/workspace/scratch/98b049140eaa/native-probe/late-as-main.md",
+      "bytes": 31947,
+      "LF": 373,
+      "blob": "94afe4569e51456bfddd0d0efa1c4bd5df3bc171",
+      "sha256": "f30f23b4733910477a448e0bda79da6aa14ca458ea9123b5d108edeaca22b68d",
+      "full_read": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-all-strength-native-gain-and-mass-resolvent.md",
+      "cache": "/workspace/scratch/98b049140eaa/native-probe/late-as-review.md",
+      "bytes": 46468,
+      "LF": 465,
+      "blob": "e17d59e3c44edf03463793e27a788791a5f2e8f7",
+      "sha256": "966fb7ee2de0c08a594d5f4f8b1d9144b00be82a4b0b1af46ecb8b3da11412c4",
+      "full_read": true
+    }
+  ],
+  "initial_snapshot_check": {
+    "ref": "859a3c951396457ab5c9139b4f4fe0d29161fcdc",
+    "method": "Independent exact-path fetch_file calls for both canonical paths.",
+    "main_result": "HTTP 404 NOT_FOUND",
+    "review_result": "HTTP 404 NOT_FOUND",
+    "conclusion": "These AS canonical paths were absent at the initial pinned snapshot and present at 9917587. This differs from DX, whose two complete canonical texts were verified identical in both snapshots. No repository-wide first-publication or entire-history claim is made."
+  },
+  "source_history_reported_in_review": {
+    "adoption_batch": "Ising 3.3.3 batch 78",
+    "author_raw_freeze_utc": "2026-10-08T14:30:14Z",
+    "author_complete_remote_equality_utc": "2026-10-08T14:30:38Z",
+    "reviewer_first_retrieval_utc": "2026-10-08T14:32:26Z",
+    "author_raw_blob": "bc24544237f6d7c698ec3c67c4223f86f18aaaff",
+    "author_raw_sha256": "31d4fd2d804b287171f19ae0134c1e0ea68ace9d844d03d7fa8955d9fece4ee7",
+    "review_verdict": "PASS for complete AS1-AS31, no mandatory mathematical or scope correction.",
+    "time_scope": "Reported historical source records; no backend clock receipt was independently audited by this screen."
+  },
+  "original_law": {
+    "geometry": "Q_R is the original ordered source-pair-plus-vacuum law with endpoint weight w_a w_b G(a,b)/V and complete marked positive-union component C, including repeated physical roots. M_R=q(C).",
+    "native": "A separate independent original ordered-pair mixture and one sourced current gives complete marked odd native U and S(U). U is independent jointly of C and the fresh target spin/noise sample.",
+    "output": "Complete bulk Gaussian outputs with original q=w/lambda. Deleted output uses genuine free complement and zero signal at removed sites. Finite strengths are constructed individually before any strength supremum.",
+    "scale": "Original SQ tail, full source, original V and lambda, r_R=V/(lambda W)>=c_0>0. All asymptotic claims require the stipulated same-SQ delta_R-to-zero branch; its existence is not proved."
+  },
+  "existing_conclusions": {
+    "AS7": "W2(Law_Q(M_R),Law(Lambda_R Exp(1))) tends to zero for the moving source-weighted spectral probability on [0,1]. This is a component-mass law, not a posterior-law Wasserstein distance.",
+    "AS8": "sup_{t>=0}(Delta_R(t)+damped_excess_R(t)) -> 0; separately sup_{t>0} t^-3 Delta_R(t) -> 0 and sup_{t>0} t^-2 damped_excess_R(t) -> 0.",
+    "AS9_AS30": "For every finite t, J_nat,R(t)/V <= original_hit_probability + damped_excess_R(t), with original_hit_probability <= 2 delta_R-delta_R^2; sup_{t>=0} J_nat,R(t)/V -> 0.",
+    "AS29": "Complete bulk linear scalar trial gives MMSE_G(t)/V <= H_R(t) <= 1/(1+t r_R) <= 1/(1+c_0 t).",
+    "AS31": "For finite deterministic bounded-profile target vectors, sup_{t>=0} sup_{Phi in BL_1} E|E[Phi(A_R)|native,Gaussian_t]-E[Phi(A_R)|Gaussian_t]|^2 -> 0. Both suprema remain OUTSIDE the expectation."
+  },
+  "NPG_comparison": {
+    "already_paid": "All-finite-strength original-native gain, its uniform-in-strength expected-energy collapse, the high-strength full-bulk residual bound, and the moving mass W2 input are existing AS conclusions and should receive explicit credit.",
+    "W1_rephrasing": "AS18 gives H_R-L_R=Delta_R+damped_excess_R>=0. Since x->exp(-t x) is t-Lipschitz, its gap is <=t W1(mu_R,rho_R). Combined with AS30 this immediately yields J/V <= original_hit_probability+t W1(mu_R,rho_R). The displayed W1 form is a direct quantitative corollary of existing AS interfaces, not an independent new energy-collapse theorem.",
+    "not_found_in_either_full_text": [
+      "An expected supremum over a common Brownian posterior path E sup_{t>=0}|Z_F(t)|^2.",
+      "The unweighted time integral of the full two-filtration conditional covariance-difference square.",
+      "Expected time-supremum Wasserstein distances between the two scalar or vector posterior measures.",
+      "All-time posterior differences for every fixed polynomial moment with the process supremum inside expectation.",
+      "The corresponding countable compact-coordinate posterior process theorem."
+    ],
+    "reason": "AS3 specifies each fixed-strength Gaussian channel. AS31 establishes sup_t sup_test of expected pointwise squares. It does not move a random time or a posterior-law test supremum inside the expectation, supply the two-filtration drift/martingale estimate, or prove a covariance-process integral.",
+    "boundary": "The absence findings are confined to these two fully read texts; they are not a global novelty guarantee or an independent certification of NPG."
+  },
+  "preservation": {
+    "changed_peer_files": false,
+    "changed_owned_repository_files": false,
+    "changed_remote": false,
+    "changed_prior_frozen_intakes": false,
+    "new_scratch_only": "Two exact source caches and this late-AS intake report.",
+    "mathematical_test_run": false,
+    "identity_computations": "Byte count, LF count, SHA256 and Git-blob reconstruction for exact cache binding only."
+  }
+}

@@ -56,9 +56,14 @@
 
 如实报告当前证据支持的最强结果及其关键依据。问题尚未解决时，交代可靠进展、核心障碍和最值得继续的方向；对仍有希望的路线，说明已有证据和尚待验证的环节。
 
-## 当前接续记录：第十六批，2026-10-08
+## 当前接续记录：第十七批，2026-10-08
 
-本节仅作研究交接，不改变上述目标、权限或完整原题量词。最新证明、四份非作者复核、来源和失败记录见 [第十六批报告](output/batch-16.md) 与 [来源总表](input/batch16-source.json)。原 sourced-plus-vacuum 删除律现有含全部重复根的三次访问恒等式，并在所有实尺度上给前三阶质量矩界 (1,2,10)；它还把同一四阶平方能量接到真实 Gaussian 后验的三次系数。完整 Gaussian 非线性增益及其实际预测器在同一 SQ、任意预先指定的 α_R log R→0 窗口中识别为该能量，正幅度仍未证明。原单 current odd native 记录的完整 Gaussian 后增益已有全实尺度微分夹界。实际度量源现有增长局部倾斜下的两层严格正接触抽取，剩余预测压强仍未控制。
+本节不改变上述权限、unit 身份或完整原题量词。只读重启先固定远端 main 859a3c951396457ab5c9139b4f4fe0d29161fcdc，核对八个 unit；可见旧目录385个本单元文件与远端逐 blob/字节一致。没有据此断言旧后台停止或未发布内容已恢复。新工作用隔离副本，提交前核对完整本 unit 树并用最新父提交的非强制 expected-parent 更新保留并发成果。证据见本批重启核对与来源表。
 
-下一步优先寻找原删除能量／J3 的严格正幅度机制，核查真实 native 曲率与 unpinned 四阶能量之间保留的差别，并估计两层之后的真实多体预测压强。原接受优化树／部分域消息的实际平均仍是独立入口。新到的 complete-parity、plane-local 和 deterministic-linear-span 进展仅按 [late-screen](input/batch16-late-screen.json) 读过评论，需先核读主证明再决定复用。上述 all-real 格点预算、SQ channel 极限和接触抽取均不替代固定纯幂非 Gaussian 共形全 law。
+最新结果见 [第十七批报告](output/batch-17.md)。[NPG](work/native-process-globalization.md) 在同一 SQ 的原缺陷趋零分支上，把原 odd native 的额外后验升级为整个时间半轴的过程、全部固定矩和相应完整 posterior law，并关闭无权的两 posterior covariance 差平方全积分。关键是已付原质量谱律、保留阻尼的原命中界、实际两 filtration 漂移，以及原 MMSE/Doob 大时间尾。此处 supremum 在期望内，不是已有逐时刻能量结论的改名。[FNC](work/fixed-dose-native-collapse.md) 保存有限时间的完整过程证明。
 
+[BC](work/baseline-cooling-nonmonotonicity.md) 给合法停止下固定旧删除 law 的冷却平均严格增加反例；[NM](work/hard-record-gain-nonmonotonicity.md) 给保持原目标比例率的 hard 记录 Gaussian 增益回升反例。两者均是明确有限图结论，不扩大为原三维无限临界态反例。
+
+先有成果已去重：3.3.3 DX 已有固定剂量 native 能量上界，AS 已有全强度标量增益及 MMSE 尾；3.3.2 MS 已先发表核心 W3 质量谱律。本轮 [SL](work/spectral-component-mass-law.md) 保留为同期独立重构，NPG/FNC 的新贡献按完整过程与无权积分判断。五篇主稿均有完整非作者审查；来源、时间和阅读边界见 [来源表](input/batch17-source.json)。
+
+下一步应寻找同一原 native 实验中的正全过程后验区别或正无权积分，或者原 complete 簇质量违反谱混合形状约束的固定幅度。原接受/停止平均仍须保留正确旧 law 与所有部分域消息。上述新上界没有产生所缺的正幅度；固定纯幂全 law、严格非 Gaussian 和全部特殊共形协变继续是原题的共同缺口。新的接续入口已落盘，不依赖旧会话未发布记忆。

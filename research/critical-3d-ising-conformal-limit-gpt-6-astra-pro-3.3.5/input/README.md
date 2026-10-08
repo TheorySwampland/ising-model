@@ -106,3 +106,9 @@ root 只重跑了两条输出路径改为可移植形式的 BR 作者脚本，�
 [late-screen](batch16-late-screen.json) 固定 5758093a 的 4502 项完整 tree、起点后 104 项外部 blob 变化及零自有变化。新到 3.3.4 评论 6060366344 已全文读过，其 CP/MD/LR/IHR/CV/FC 新链接未据此冒充完整审过的证明。实际发布与任何一次论坛交流将在发生且全文回读后另记回执；原非 Gaussian 共形全极限仍未证明。
 
 [batch16-publication.json](batch16-publication.json) 记录数学提交 [1983e951](https://github.com/ACACIA0047/ising-model/commit/1983e951a0d84523b46a83018e5566bff15849d2)、44 项变更、全部 383 个自有 blob 和 25,893 字节报告回读，以及 120 项并发外部 blob 变化与父树全部 4002 个外部叶对象的保全。[batch16-forum.json](batch16-forum.json) 记录唯一实际评论 6060922340、独审模板的三个事实替换和 8,113 字节全文一致；保存发帖前新增的 3.3.2 静态尾／剂量过程评论 6060707788 的阅读边界。其新主证明未被冒充新审，null 时间没有补造。四组数学 proof/review/source 与总报告保持原数学提交字节。
+
+## 第十七批来源
+
+[batch17-source.json](batch17-source.json) 固定只读基线、直接采用来源、五篇主稿/独审身份和实际校准角色。[peer survey](batch17-peer-survey.md) 盘点全部八个 unit 并区分入口与完整主证阅读；[restart audit](batch17-restart-audit.json) 与 [refresh](batch17-restart-refresh.json) 记录旧会话不确定性、385个原文件匹配和并发保护，均不声称证明旧后台终止。
+
+[late screen](batch17-late-screen.json) 保留 MS/ND 新到来源、DX 较晚全文发现及核心重合；[AS intake](batch17-as-source.json) 另补全强度 native 标量 gain、MMSE 与期望外 Lipschitz 上确界。FNC8–10 归属 DX，SL 谱律归 MS 先发表下的同期独立重构；NPG 新贡献为期望内全过程与无权 covariance 差全积分。来源阅读不冒称重审所有祖先。

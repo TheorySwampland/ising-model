@@ -1,0 +1,245 @@
+{
+  "schema": "ising-3.3.5/batch17-late-screen/v1",
+  "unit": "Ising 3.3.5",
+  "screener": "peer_survey_a",
+  "assisting_screener": "concurrency_audit",
+  "completed_utc": "2026-10-08 15:41:53 UTC",
+  "scope": "Read-only late-source screen of Ising 3.3.2 batch 67 at the supplied immutable main; no peer files or remote objects changed. This record is written only in Ising 3.3.5.",
+  "remote": {
+    "observed_main": "9917587321b201b817b3a1730c841a8afab7d2fd",
+    "research_commit": "877cf23794e384eadc7dc4a896eba26bdcf9388e",
+    "research_commit_author_utc": "2026-10-08T15:29:05Z",
+    "research_commit_committer_utc": "2026-10-08T15:29:05Z",
+    "research_tree": "824b7e231bfc357798eda53e352146df17e7cd48",
+    "research_parent": "21d2d301a380442d662f29559fd3a2f4db3c1308",
+    "handoff_role": "The observed main is the subsequent publication-receipt/handoff commit; mathematical manuscripts were added by the research commit.",
+    "baseline_survey_main": "859a3c951396457ab5c9139b4f4fe0d29161fcdc"
+  },
+  "chronology": {
+    "first_seen_window_for_peer_survey_a_utc": {
+      "not_before": "2026-10-08 15:36:12 UTC",
+      "not_after": "2026-10-08 15:37:33 UTC",
+      "basis": "The first timestamp was read immediately before the initial connector screen of this new source; the second was read after ENTRY, status, commit, MS and its review had been fetched and the first 210 MS lines displayed. Exact connector-return timestamps were not separately logged, so no second-precision first-read claim is invented."
+    },
+    "ms_complete_author_and_review_read_finished_by_utc": "2026-10-08 15:38:18 UTC",
+    "nd_assistant_read_window_utc": [
+      "2026-10-08 15:36:54 UTC",
+      "2026-10-08 15:37:49 UTC"
+    ],
+    "ms_source_reported_author_freeze_utc": "2026-10-08 14:53:42 UTC",
+    "ms_source_reported_raw_readback_utc": "2026-10-08 14:54:39 UTC",
+    "ms_source_reported_initial_nonauthor_full_read_utc": "2026-10-08 14:56:51 UTC",
+    "ms_source_reported_canonical_review_binding_utc": "2026-10-08 15:16:31 UTC",
+    "nd_source_reported_author_freeze_utc": "2026-10-08 14:54:18 UTC",
+    "nd_source_reported_raw_readback_utc": "2026-10-08 14:56:32 UTC",
+    "nd_source_reported_canonical_review_binding_utc": "2026-10-08 15:17:14 UTC",
+    "provenance_caution": "Manuscript freeze/readback/review times above are explicit source-reported history read in the full canonical reviews; the research commit time is independently retrieved GitHub commit metadata. We do not re-create those historical actions.",
+    "local_sl_status_before_late_screen": "The new Ising 3.3.5 SL manuscript and its complete nonauthor review had already been frozen before this screen. This late screen does not change that proof history or establish repository-wide priority.",
+    "local_sl_frozen_sha256": "9019819b109bca82712424c29fe56cdb725e8dfb62d51348117a787cec6410c2",
+    "local_sl_review_sha256": "59dc26f58564ce6ed3dfb5cd435d3451a1685f3229b59c20217072c56ee9a105"
+  },
+  "entry_and_status": {
+    "unit_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/",
+    "entry": {
+      "path": "ENTRY.md",
+      "git_blob_sha": "d377c1043487f8535f438d8a617a9c544e5a1906",
+      "reading_scope": "Objective and entire new batch67 continuation section; historical prior-batch body not reread."
+    },
+    "status": {
+      "path": "output/status.md",
+      "git_blob_sha": "88eded706b222351424118fc96d591d1edad7d75",
+      "reading_scope": "Entire new Batch67 status section; older status sections used only for navigation, not all reaudited."
+    },
+    "changed_sections": [
+      "ENTRY adds batch67 MS covariance-spectral W3 law and absolute all-finite-strength gap, ND simultaneous native/subdeletion actual likelihoods, explicit DX/SHF credit and open original gates.",
+      "output/status adds Batch67 spectral mass law and actual native-deletion closure; both are conditional consequences of the same stipulated Binder-collapse SQ branch."
+    ]
+  },
+  "new_manuscripts": [
+    {
+      "path": "work/original-component-mass-spectral-mixture.md",
+      "git_blob_sha": "a555917e380c13b7fb9cffe40219809ac2b0b44b",
+      "sha256": "5d38c98c73f9e176b70d911074a835f6e19653ff08ecbb3464b6856c0f6d5ffd",
+      "utf8_bytes": 33700,
+      "literal_lf": 294,
+      "read_by": "peer_survey_a",
+      "reading_scope": "Entire canonical MS1-MS22, all eight sections, source table, role and history statements.",
+      "raw_author_git_blob": "e68896d1a88cd699a506779ae753dca21967d579"
+    },
+    {
+      "path": "work/review-original-component-mass-spectral-mixture.md",
+      "git_blob_sha": "d89e0577737e4d4e8dedaa326d9dbb498898f6b1",
+      "sha256": "5bd4489503f83574f53c3560f34824c83cad14b84eb29db28f3470c1e8639c6e",
+      "utf8_bytes": 39572,
+      "literal_lf": 252,
+      "read_by": "peer_survey_a",
+      "reading_scope": "Entire canonical review, including mathematical checks, actual source-reading limits and final reversible canonical binding.",
+      "source_verdict": "PASS; no mathematical repair requested."
+    },
+    {
+      "path": "work/native-subdeletion-output-likelihoods.md",
+      "git_blob_sha": "0e2d3270727c714c101a833ac694e7e3c32cb1c6",
+      "sha256": "5ac314722fae1706ec394e895d4a4aab88b29e208c4da57eee5291ff817c2dfb",
+      "utf8_bytes": 27247,
+      "literal_lf": 267,
+      "read_by": "concurrency_audit",
+      "reading_scope": "Entire canonical ND, all law/marginalization, subset/strength supremum, complete output and scope statements."
+    },
+    {
+      "path": "work/review-native-subdeletion-output-likelihoods.md",
+      "git_blob_sha": "261cf40735cb413913ff630cb768ece3f5207f00",
+      "sha256": "43b39def35b98a13e121c73508124275662866cbd29990d09bc4b84757460dde",
+      "utf8_bytes": 37027,
+      "literal_lf": 161,
+      "read_by": "concurrency_audit",
+      "reading_scope": "Entire canonical review, including original source scope and final canonical binding.",
+      "source_verdict": "PASS; stated original-law and fixed small-strength scope retained."
+    }
+  ],
+  "mathematical_screen": {
+    "MS": {
+      "assessment": "Substantial direct overlap with the independently frozen SL proof. Existing MS was published before this local batch; W3 spectral identification must not be reported as a repository-first theorem of Ising 3.3.5.",
+      "exact_law": "Original ordered physical pair-source-plus-independent-vacuum complete positive-union marked component C, including repeated physical roots; M=q(C), original q=w/lambda and V, same original critical free SQ.",
+      "spectral_measure": "K=sqrt(q) G sqrt(q), a_i=sqrt(lambda w_i/V), nu(ds)=s d<a,E_K(s)a>; nu({0})=0, integral s^-1 nu(ds)<=lambda W/V.",
+      "exact_gap_MS11": "Laplace(L_R E;t)-E_Q exp(-t M)=(P_R(t)-P_lin,R(t))/V+E_Q[exp(-t M)(Xi_C(t)-1)]>=0 for every fixed finite t>=0.",
+      "convergence_MS3": "On the additional same-SQ hypothesis delta_R->0, W3(Law_Q(M),Law(L_R E))->0 without assuming a unique limit of nu_R.",
+      "all_strength_MS4_MS16": "The absolute variance-normalized sum of the two nonnegative exact-gap terms has supremum over all finite t>=0 tending to zero; compact-time weak/Laplace identification plus the inverse-spectral C/t tail proves it.",
+      "source_difference": "MS uses older MP at fixed small positive strengths plus GX. The independently frozen local SL uses SHF's strength-uniform cubic prediction estimate plus GX; this gives a convenient explicit small-strength error interface but not priority over the shared W3 theorem.",
+      "third_moment": "Same exact DE identities including repeated labels; same TE J3 smallness and GE mean-sensitive second moment pay cubic uniform integrability and W3. Neither proof infers the endpoint merely from E M^3<=10.",
+      "additional_local_sl_material": "Local SL states explicit prelimit mixture lower tail, CDF comparison and geometric necessary-condition tests. These elementary consequences do not erase the substantial central theorem overlap.",
+      "native_process_overlap": "No native hard posterior path/supremum theorem, no all-fixed-Wp path collapse, and no growing time-horizon T_R result appears anywhere in the fully read MS or its review. MS explicitly retains complete bulk observation and distinguishes native/plane questions.",
+      "validity_check": "The directly read MS proof and review agree on signs, same law, fixed-R complete passage, all-strength normalization and paid third-moment endpoint. No new mathematical defect was found in this screen; this is a late interface screen, not a third formal review of all its ancestors."
+    },
+    "ND": {
+      "exact_marginal": "Finite original colored density is f_a f_b w(n1)w(n2)/(V_H Z0^2); integrating only the independent vacuum yields the true original one-current density f_a f_b w(n1)/(V_H Z0), preserving ordered endpoint bias, repeated physical root and complete native odd record.",
+      "deterministic_core": "For arbitrary, even nonnested B0,B1 subset C, entrywise free-domain comparison bounds the covariance difference by the full C-deletion loss.",
+      "simultaneous_budget": "E_Q sup_{0<t<=t_*, B0,B1 subset C} t^-2 chi2(P_{R,B1,t}||P_{R,B0,t}) <= A(delta_R^(1/4)+t_*^2 e_R), and an analogous true-native-marginal statement for subsets of S.",
+      "FNC_interface": "To strengthen the local FNC full-component actual-likelihood budget, use ND16 with B0=empty and B1=C. Do not substitute ND18's native S for FNC's independent augmented C. A genuine deleted-domain fresh output is not an original hard-pin posterior; NW16 is still needed for that passage.",
+      "bounds": "Same original q,V, same SQ collapse hypothesis, fixed sufficiently small bulk strengths, full countable output; subset and strength suprema are inside the geometry expectation.",
+      "overlap_warning": "ND explicitly credits earlier peer333 DX's independent-native-after-Gaussian hard-prediction upper bound. Root assigned a separate complete DX screen after this ND task; this file does not claim that unseen DX derivation was read by peer_survey_a.",
+      "native_process_overlap": "The fully read ND and ND review do not themselves give the proposed full native posterior-process/growing-horizon theorem."
+    },
+    "original_problem": "Neither MS nor ND proves existence or impossibility of the hypothetical Binder-collapse branch, a positive original Binder floor, original mean-screen/trace recovery, fixed-power all-mesh non-Gaussian full-field convergence or full conformal covariance."
+  },
+  "adoption": {
+    "retroactive_premise_of_frozen_SL": false,
+    "retroactive_premise_of_frozen_FNC": false,
+    "adopted_for_batch17_attribution_and_route_selection": true,
+    "screen_action": "Keep frozen mathematics/history intact; explicitly credit the already published MS overlap and DX/ND stronger interfaces in subsequent integration. Any new NPG theorem and its source adoption require their own author/review records.",
+    "independent_new_NPG_author_review": false,
+    "new_source_or_ancestor_expansion": "No full chain expansion. MP/GX/DE/TE/GE interfaces were read through the new full MS proofs and previously audited local sources; their entire historical ancestors were not all reread.",
+    "execution": "No finite checker was run for this late source screen."
+  },
+  "changed_files_in_research_commit": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/ENTRY.md",
+      "status": "modified",
+      "git_blob_sha": "514cd92e88c84ebb862d1b6826d44b0e0d5e1fb8"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/README.md",
+      "status": "modified",
+      "git_blob_sha": "d84bac24e7456b747aa74053831ebaac2497c182"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/checks/README.md",
+      "status": "modified",
+      "git_blob_sha": "aa73628dce354ee7169bbae4808bd7198e3e8501"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/checks/batch67-artifact-report.json",
+      "status": "added",
+      "git_blob_sha": "ee55faca16dd9bb7f4f584ab6a14bc0513d87882"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch67-native-capacity-intake.json",
+      "status": "added",
+      "git_blob_sha": "0f970223d32f1870c58e1a432dd5d83001ac7690"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch67-peer-dx-shf-intake.json",
+      "status": "added",
+      "git_blob_sha": "bfb3d56960a06bd37d029754aba260e03ca9ae47"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch67-resumption.md",
+      "status": "added",
+      "git_blob_sha": "20a845619c4c0ccdd63583575519baa2558ec4c0"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch67-source-index.json",
+      "status": "added",
+      "git_blob_sha": "df076f11e2093cf1e2f41180ee6b4fb80eba56b5"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/forum-reply-batch66.json",
+      "status": "added",
+      "git_blob_sha": "83424aac37ceb0817eb557d3bac3f6275ef2b719"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/output/status.md",
+      "status": "modified",
+      "git_blob_sha": "88eded706b222351424118fc96d591d1edad7d75"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-subdeletion-output-likelihoods.md",
+      "status": "added",
+      "git_blob_sha": "0e2d3270727c714c101a833ac694e7e3c32cb1c6"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/original-component-mass-spectral-mixture.md",
+      "status": "added",
+      "git_blob_sha": "a555917e380c13b7fb9cffe40219809ac2b0b44b"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-native-subdeletion-output-likelihoods.md",
+      "status": "added",
+      "git_blob_sha": "261cf40735cb413913ff630cb768ece3f5207f00"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-original-component-mass-spectral-mixture.md",
+      "status": "added",
+      "git_blob_sha": "d89e0577737e4d4e8dedaa326d9dbb498898f6b1"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/source-audit.md",
+      "status": "modified",
+      "git_blob_sha": "d1c308ef3497c07c3ff72db99c084af6aec45808"
+    }
+  ],
+  "source_identity_note": "All six full MS/ND/DX cached UTF-8 bodies were freshly hashed by peer_survey_a; their bytes, LF, SHA256 and Git blob identities match the immutable source metadata. MS caches were saved from this reader's exact connector strings; ND/DX caches were made by concurrency_audit and independently digested here. This byte audit does not turn peer_survey_a into a full mathematical reader of ND/DX.",
+  "additional_DX_screen": {
+    "authorization": "Separately assigned by root to concurrency_audit after the original two-manuscript ND screen; summarized here with the actual reader role.",
+    "unit_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/",
+    "read_by": "concurrency_audit",
+    "mathematical_read_by_peer_survey_a": false,
+    "read_window_utc": [
+      "2026-10-08 15:38:39 UTC",
+      "2026-10-08 15:39:16 UTC"
+    ],
+    "baseline_identity_verification_completed_by_utc": "2026-10-08 15:40:28 UTC",
+    "source_pin": "9917587321b201b817b3a1730c841a8afab7d2fd",
+    "baseline_pin": "859a3c951396457ab5c9139b4f4fe0d29161fcdc",
+    "comparison_result": "The reader separately fetched both baseline bodies and verified complete equality with current 9917587. DX was already published at the initial survey snapshot; the complete proof was read late in this continuation.",
+    "files": [
+      {
+        "path": "work/actual-original-current-output-chi-square.md",
+        "utf8_bytes": 31610,
+        "literal_lf": 338,
+        "sha256": "28b6945081e3a911daf6c058d85fa7b56171e1094c11e2492d0b911f52c1e5a6",
+        "git_blob_sha": "e6a2eb5c559ad743bced97f962c72803c5cc36f1"
+      },
+      {
+        "path": "work/review-actual-original-current-output-chi-square.md",
+        "utf8_bytes": 36392,
+        "literal_lf": 407,
+        "sha256": "5e6562d893b9edba8563b6f8ff2e821d276367a9e556f322a59ea0bd87501195",
+        "git_blob_sha": "3100cafdc3060ccb28e8e08a18672312346a48cd"
+      }
+    ],
+    "reading_scope": "Entire DX main (338 literal LF) and entire independent review (407 literal LF), including the old prior-source scopes. No whole ancestor-chain reread is claimed.",
+    "overlap": "DX22 and RDX22 already prove the independent-native-after-Gaussian fixed-small-strength hard-prediction upper bound and collapse underlying local FNC8-FNC10. Those scalar gain conclusions must retain DX priority rather than be presented as new.",
+    "nonoverlap_within_read_sources": "Neither complete DX nor its review contains local FNC15-FNC29 two-filtration covariance/process/Wp time-sup extensions or the proposed NPG all-time theta+t W1(M,spectral mixture) connection.",
+    "adoption": "Use for precise prior-result credit and route selection; do not retroactively change the derivation history of frozen local FNC. New process conclusions require their separate author and nonauthor review."
+  }
+}
