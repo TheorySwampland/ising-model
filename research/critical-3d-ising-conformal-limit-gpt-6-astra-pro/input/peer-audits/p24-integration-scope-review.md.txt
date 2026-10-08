@@ -1,0 +1,44 @@
+# P24 实际本地整合：贡献者结构与范围复核
+
+2026-10-08 UTC。Unit：Ising 3.3.1。复核者：`p24_history`，HR 正文作者，也是早先 frontier 范围复核的贡献者。本报告不是非作者数学审稿，不增加对 HR、FB、QH 或 P24-I 的独立审稿票。这里只检查实际本地整合后的版本对象、声明范围与证据绑定；不声称已经 Git 发布或完成远端不可变全文回读。
+
+**结论：当前本地内容整合通过。** 绑定 `p24-content-manifest.json` 的 14,239 B / 352 LF、SHA256 `8b772a86d4c013df09f5fd93802f083fc38656063e2f2253d8b3f16058ff8cf0`、Git blob `86c6e0d5f82c5755c93091590de5788a1a069b81`。在本次结构与范围检查内，没有剩余必须修正项。Git 发布及其父树外部条目保全须由另行实际发布回执证明。
+
+## 实际读取与操作边界
+
+本次完整语义阅读了四份实际 `input/sources/` 新记录、实际 P24 handoff、冻结输入清单、既有 consistency 结果、root 的 integration-byte-observed，以及实际 publication-overlap 报告和 new-unit orientation 账本。七条新增 claims 和四条新增 current records 经解析输出后逐项完整阅读。四来源首次聚合显示截断了 FB/QH 中部，随后单独完整显示这两份，修复阅读范围。最初 manifest 已全文显示；ENTRY 单词修正后的最终 manifest 另外完整解析并逐项重新计算实际内容身份。
+
+本次只部分阅读 ENTRY 的 LF 1–85、HR/FB review 的 LF 1–42、QH review 的 LF 1–44，以核实新导航、审稿结论、作者角色及所绑定稿件；没有冒称再次全文审读两份数学审稿。HR/FB/QH/frontier 的先前完整阅读和作者身份保持既有账本；本次对它们只核实际冻结复制。CT/XC、58f 的 ER/IB、五个新 unit 的原始对象没有因此被算成本复核者新鲜全文阅读；这里只按完整读到的已有来源报告核对归属范围。
+
+运行了一个独立的字节／JSON 对象比较，首次在文件计数断言停止，原因是原始 `Path.rglob` 包含三个原有 `checks/__pycache__/*.pyc`，而版本清单不包含缓存。首次已经完成 28 份冻结复制比较。只读定位后按版本内容范围排除这三个缓存，第二次通过全部比较。两次均未导入或运行任何数学 checker，也没有重跑 consistency。对应事实、逐文件 B/LF/SHA256/blob、局部阅读范围及完整新增对象保存在 `p24-integration-scope-observed.json`。没有修改仓库正文、元数据、其他 unit 或 Git 状态；仅写本 scratch 报告与观察账本。
+
+## 结构与绑定
+
+| 检查对象 | 实际结论 |
+| --- | --- |
+| 28 份冻结复制 | scratch、own 目标与冻结身份三方逐字节一致；HR v2、FB v2、QH、原 frontier 和两份 review 均未重写 |
+| own 版本内容 | 1,132 个文件；相对提供的 P23 旧真树，实际变化集合恰等于 manifest 的 38 条路径，含 34 新文件、4 旧导航／登记文件，零删除；全部声明路径均在授权 own 前缀 |
+| 原登记对象 | 前 181 claims、后 83 records、全部 57 foundational sources、完整 supplement 与原 `active/challenger/parked` 对象相等 |
+| 新登记对象 | 总计 188 claims、87 records；恰为 ES/CT 两条同行采纳，加 replay、weighted clock、mean accessibility、terminal spectral budget、query horizon 五条 own 接口／推论；新增四 records |
+| 四份来源记录 | HR→HR 主稿及 HR/FB review；FB→FB 主稿及 HR/FB review；QH→QH 主稿及其单独 review；FR→初始冻结 frontier、P24-I 主审及已披露贡献者 scope review。四记录中每一 `verification.files` 和 `internal_inputs` 身份都匹配实际 own 对象 |
+| 原始义务 | O1–O5 五项仍全部 `open`；当前正原律捕获主线及原参考不变的 entropy challenger 保留，没有因为时限或上预算改写成非高斯性证明 |
+
+四个 source records 的数学正文、审稿和操作性检查被分开描述。HR/FB 与 QH 的两份主审出自同一未参与推导的 `p24_peer`，handoff 没有计成两个独立人。有限诊断仍只有 root 新诊断的一次成功数学执行；本文字节比较不改变该次数。先前 consistency 的通过只作为已存在的结构检查输出读取，没有被宣传成分析证明认证。
+
+## 法则与量词
+
+实际 handoff、四来源及七条 claims 保留了以下关键分界：
+
+- 原普通未加权律 `mu_L` 上的完整停止查询数 `tau/Theta_L` 具有 `C s^(-1/2)` 上尾，以及每个 `0<q<1/2` 的一致分数矩；适用于全部充分大的实尺度，不需要 `delta_L→0` 或 SQ。这里没有一阶矩结论。
+- 原损失响应加权的所选查询 `j=k+1` 具有 `(l_L+C s^(-1/2))/m_L` 上尾，条件 `m_L>0` 和源归一化均保留；在所述 `delta_L→0` 序列上得到紧性。它不控制响应重新加权后完成记录的 `tau`。非碰撞 changed-current 子测度的分数矩另行陈述，碰撞部分仅以质量 `l_L` 支付事件概率。
+- HR5 只使用 parity 揭示前可预测的所选前缀统计；HR 的 accepted decorated packing 保留接受权，未被说成两个独立分量。合法单对 replays、nominal killed history 与原 completed record 的实际 `H/D/q` 没有互换。晚期 XC9/11 的已发表重叠有明确归属。
+- FB 使用原普通律、真实终端 `H_beta/D_beta` 及记录抽取后的固定原测试边缘；平均可达性是上预算，不是实际生成记录的物理源坐标概率或正捕获。孤立点由直接观测／padding 单列，无限分量取 `b=1`，没有赋予有限谱范数。谱／切割预算适用于所述互不相交终端整分量族，未累计全部嵌套节点。首次分离消去重数后，源插入归一化放大仍然未付。
+- P24-I 保持同一 SQ、同一原响应加权所选查询律及其 `m`，没有混入 FB 的普通终端质量。后来的 QH 时限未倒灌进初始冻结 frontier、HR 正文或旧主审。
+
+## 来源层次与唯一导航修订
+
+实际 handoff 将三个固定来源快照分开：初始 `d6e49bf6cbf0a49368a5a4377ae7918d8b62261c` 的 49 对象；late `2f7d2bc576685074d4002ebfeace05434dacd59c` 的 24 变化路径；publication refresh `58f69d8277dea1d611613445dac54b24bf2ee52d` 的 62 同行变化路径。全文、局部、身份核验与方向材料不混称。58f 四对象的有界 ER/IB 报告给出了真实同行新增结果及适用范围，没有把它们暗中加为冻结 QH/FB 的依赖。
+
+3.3.6–3.3.10 的十份 ENTRY／完整题面被 root 记录为方向核对，未计成数学成果；各 unit 的地位平等。复核发现 ENTRY 原当前句仍写 `All eight existing units`，会与新增五个 unit 产生当下歧义。root 仅把这句话改为 `All units have equal evidentiary standing`；P17 历史八-unit intake 没有改变。修正后 ENTRY 实际 47,123 B / 169 LF、SHA256 `4d2509f94c9aa207d19e5df5e87cbfa74ae2de1a82d986cd5446373f654c9329`、blob `875310badc345498ec752723fe42ea4451c51a30`，已纳入本报告绑定的最终 manifest。
+
+本报告只认可上述实际本地整合范围。原始固定纯幂、唯一全尺度场与全矩、非高斯振幅、最终完整 OS、完整 Möbius／SCT 相关层级均未由本批完成。

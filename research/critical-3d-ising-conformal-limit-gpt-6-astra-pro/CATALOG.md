@@ -1,6 +1,6 @@
 # Artifact catalogue
 
-Generated from the actual unit tree: 1132 files. Inclusion indicates availability, not proof certification.
+Generated from the actual unit tree: 1135 files. Inclusion indicates availability, not proof certification.
 
 [Research entry](ENTRY.md) | [Current status](output/status.md) | [Research registry](input/research-plan.json)
 
@@ -417,7 +417,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [checks/restore_handoff_sources.py](checks/restore_handoff_sources.py)
 * [checks/single-stop-prediction-budget-exact.json](checks/single-stop-prediction-budget-exact.json)
 
-## Input and decision registry (169)
+## Input and decision registry (172)
 
 * [input/certificate/cube-star-margin-recipe.json](input/certificate/cube-star-margin-recipe.json)
 * [input/certificates/overlapping-square-separator.json](input/certificates/overlapping-square-separator.json)
@@ -535,10 +535,13 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/peer-audits/p23-peer-source-identity.json](input/peer-audits/p23-peer-source-identity.json)
 * [input/peer-audits/p23-root-reading.json](input/peer-audits/p23-root-reading.json)
 * [input/peer-audits/p23-tail-reading.json](input/peer-audits/p23-tail-reading.json)
+* [input/peer-audits/p24-content-manifest.json](input/peer-audits/p24-content-manifest.json)
 * [input/peer-audits/p24-cut-reading.json](input/peer-audits/p24-cut-reading.json)
 * [input/peer-audits/p24-frontier-scope-reading.json](input/peer-audits/p24-frontier-scope-reading.json)
 * [input/peer-audits/p24-frontier-scope-review.md.txt](input/peer-audits/p24-frontier-scope-review.md.txt)
 * [input/peer-audits/p24-history-reading.json](input/peer-audits/p24-history-reading.json)
+* [input/peer-audits/p24-integration-byte-observed.json](input/peer-audits/p24-integration-byte-observed.json)
+* [input/peer-audits/p24-integration-scope-review.md.txt](input/peer-audits/p24-integration-scope-review.md.txt)
 * [input/peer-audits/p24-late-intake-reading.json](input/peer-audits/p24-late-intake-reading.json)
 * [input/peer-audits/p24-late-intake.md.txt](input/peer-audits/p24-late-intake.md.txt)
 * [input/peer-audits/p24-math-dependency-reading.json](input/peer-audits/p24-math-dependency-reading.json)

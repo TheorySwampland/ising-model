@@ -127,4 +127,14 @@ HR、FB 与 P24-I 经[完整非作者审阅](../work/review-p24-clock-fragment.m
 
 ## 发布
 
-本文件当前为待发布整合稿。实际内容提交、父树外部条目保全、non-forced expected-head 更新及全部变更文件的不可变全文回读，将在成功后写入本节和[机器回执](ns-clock-fragment-continuation-2026-10-08.json)。不编造未来 commit，也不以准备好的文件冒称已经发布。
+数学内容已发布为 [`fbfd8407420b319049dca8f346adb6244d1c6339`](https://github.com/ACACIA0047/ising-model/commit/fbfd8407420b319049dca8f346adb6244d1c6339)，实际父提交 `60be50e24f1e89a5ff4b94bcda71bd9b5473e02c`，父 true tree `d72561cbb8650eea56ee9a62592c9d35cf8ff943`，新 tree `32a5db89ba7aff65cc780f9dee402ee1b57c8ecd`。`main` 的 non-forced、expected-head 更新实际成功。
+
+完整真树比较通过：本 unit 内 38 个变化文件，其中 34 个新增、4 个既有导航／登记文件更新；1,094 个未改 own entries 与父树全部 3,730 个 outside-unit non-tree entries 的 SHA/type/mode 保全，零删除。内容批次共 1,132 个 own 文件。87 份 current records 内的 282 处 peer pins、179 个不同路径与实际父树匹配，零漂移。
+
+发布后从固定内容提交完整重新获取全部 38 个变更文件，逐份 UTF-8 文本与冻结 payload 精确相同；不可变 commit 的 parent 和 tree 也另行核对。观察时间 `2026-10-08 19:04:22 UTC`，当时 main 为 `fbfd8407420b319049dca8f346adb6244d1c6339`。这些结论绑定固定提交，不依赖 main 后续是否推进。相对开工只读快照，实际父树的 106 个变化路径原样保留；该身份检查不扩大有界数学阅读范围。
+
+[内容清单](../input/peer-audits/p24-content-manifest.json)、[最终整合范围核对](../input/peer-audits/p24-integration-scope-review.md.txt)及[本地字节观察](../input/peer-audits/p24-integration-byte-observed.json)按精确字节归档。整合检查者也是 HR 作者，因此明确属于贡献者检查；完整非作者数学审稿仍是 p24_peer 的两份独立正文审阅。整合中将 ENTRY 的当前“八个 unit”措辞改为不限定数量的平等地位说明，保留旧 P17 的历史八 unit 阅读范围。三份既有 Python 缓存不属于版本内容，操作性计数修复没有执行数学脚本。
+
+本回执加入实际发布证据与三份附件，将四条新 current records 的 prepared 前缀改为 published，并再生导航；全部数学正文、完整数学审稿、四份 source records、188 个 claims、83 条旧 records、57 个基础来源、旧 supplement 及原始义务状态保全。不编造尚未发生的自身 commit。
+
+内容结构检查通过：1,132 files、2,739 local links、577 blob pins、582 dependency paths、188 claims、87 current records 及 13 个登记负控制。新增附件后的检查另记入[机器回执](ns-clock-fragment-continuation-2026-10-08.json)。这些检查只验证登记、链接、字节和保存范围；临界数学结论按各自假设、证明与审阅判断。原始正振幅与完整共形极限仍未证明，O1–O5 全部开放。

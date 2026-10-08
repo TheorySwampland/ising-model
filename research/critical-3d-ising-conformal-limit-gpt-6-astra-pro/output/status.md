@@ -125,25 +125,25 @@ Current obligations, source qualifications, claim dependencies and route decisio
 
 Finite connected free zero-field uniform finite J>0 graph, nonzero nonnegative source, all ordered repetitions. Actual infinite critical Z3 after fixed-mark construction, full summable Gaussian at each real L, then growing L. Clock scores are predictable before the selected parity reveal.
 
-[Proof](../work/ns-extinction-component-clock.md) | [Source record](../input/sources/ns-extinction-component-clock.json). written derivation prepared for publication; frozen HR/FB/P24-I have whole nonauthor review and QH has a separate whole review by the same nonauthor reader. Frontier/late scope checks disclose contributor roles. Finite diagnostic and identity gates are separate; all original obligations remain open.
+[Proof](../work/ns-extinction-component-clock.md) | [Source record](../input/sources/ns-extinction-component-clock.json). published written derivation; frozen HR/FB/P24-I have whole nonauthor review and QH has a separate whole review by the same nonauthor reader. Frontier/late scope checks disclose contributor roles. Finite diagnostic and identity gates are separate; all original obligations remain open.
 
 ### Actual mean accessibility and all-terminal-fragment budget
 
 Finite connected uniform positive free graph with no initial isolated vertices, and actual critical Z3 with full Gaussian. Actual final H components, actual finite D, fixed original test marginal rho_G. Infinite component has finite-anchor trial and b=1, no assigned finite covariance operator norm.
 
-[Proof](../work/ns-terminal-fragment-budget.md) | [Source record](../input/sources/ns-terminal-fragment-budget.json). written derivation prepared for publication; frozen HR/FB/P24-I have whole nonauthor review and QH has a separate whole review by the same nonauthor reader. Frontier/late scope checks disclose contributor roles. Finite diagnostic and identity gates are separate; all original obligations remain open.
+[Proof](../work/ns-terminal-fragment-budget.md) | [Source record](../input/sources/ns-terminal-fragment-budget.json). published written derivation; frozen HR/FB/P24-I have whole nonauthor review and QH has a separate whole review by the same nonauthor reader. Frontier/late scope checks disclose contributor roles. Finite diagnostic and identity gates are separate; all original obligations remain open.
 
 ### All-real raw query horizons under the two explicitly distinct laws
 
 Actual infinite critical nearest-neighbour free Z3, full Gaussian at every sufficiently large real L, no SQ or deficit condition for source-potential and ordinary unweighted lifetime. Selected-bridge statements require m>0; conditional tightness uses delta_L->0 on its stated sequence.
 
-[Proof](../work/ns-extinction-query-horizon.md) | [Source record](../input/sources/ns-extinction-query-horizon.json). written derivation prepared for publication; frozen HR/FB/P24-I have whole nonauthor review and QH has a separate whole review by the same nonauthor reader. Frontier/late scope checks disclose contributor roles. Finite diagnostic and identity gates are separate; all original obligations remain open.
+[Proof](../work/ns-extinction-query-horizon.md) | [Source record](../input/sources/ns-extinction-query-horizon.json). published written derivation; frozen HR/FB/P24-I have whole nonauthor review and QH has a separate whole review by the same nonauthor reader. Frontier/late scope checks disclose contributor roles. Finite diagnostic and identity gates are separate; all original obligations remain open.
 
 ### P24 bounded initial and late source intake with the remaining capture interface
 
 Frozen initial 49-object intake plus separately bound 24-path publication-refresh review at 2f7d. Initial seven full proof/review pairs, two navigation, one pointer delta, 32 identity-only; later body reading and older CT dependency read have separate exact ledgers. Frontier P24-I has nonauthor mathematical review; late QH has separate whole review.
 
-[Proof](../work/continuation-frontier-p24-2026-10-08.md) | [Source record](../input/sources/frontier-p24-incremental-intake.json). written derivation prepared for publication; frozen HR/FB/P24-I have whole nonauthor review and QH has a separate whole review by the same nonauthor reader. Frontier/late scope checks disclose contributor roles. Finite diagnostic and identity gates are separate; all original obligations remain open.
+[Proof](../work/continuation-frontier-p24-2026-10-08.md) | [Source record](../input/sources/frontier-p24-incremental-intake.json). published written derivation; frozen HR/FB/P24-I have whole nonauthor review and QH has a separate whole review by the same nonauthor reader. Frontier/late scope checks disclose contributor roles. Finite diagnostic and identity gates are separate; all original obligations remain open.
 
 ### Marked original extinction and the critical early-query horizon
 
