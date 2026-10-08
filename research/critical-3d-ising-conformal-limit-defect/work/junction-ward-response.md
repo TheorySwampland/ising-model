@@ -364,6 +364,8 @@ The third-response contribution in (26) has no sign supplied by (23), because on
 
 Through (4), a little-o inverse-square bound for \(C_X\) would be equivalent to the corresponding native-vector bound. Equation (26) makes a new actual junction response available for that question, while preserving the missing estimate. It gives no equality between the stationary vector spectrum and the dressed second difference of the shifted-segment partition ratio.
 
+The [conditional junction continuation](junction-conditional-response.md) absorbs the quadratic correction into a difference of actual conditional covariances and relates the weighted finite-cylinder junction moment to an overlap derivative. A cube with critical face couplings and a weakened Ising cylinder obstruct general covariance-ordering and positive-moment shortcuts. Neither obstruction determines the critical half-diagonal term.
+
 ## Scope and review
 
 The new statements are the exact local identity (6), the profile and susceptibility formulas (9)–(18), the full-column transport identities (18a)–(18b), the finite connected hierarchy (20), the diagonal third-response factorization (23)–(25), and the convergent stationary-energy formula (26). The physical junction, zero-pressure relocation density, canonical uniqueness, allocation association, signed covariance comparison, and absolute third-row summability are established inputs. No old numerical calculation or transfer proof is rerun.

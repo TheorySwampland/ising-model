@@ -302,6 +302,8 @@ This does not leave the first vector susceptibility as the research frontier: th
 
 The later [junction response theorem](junction-ward-response.md#a-convergent-native-energy-bridge) expresses the stationary energy covariance through a physical junction covariance and absolutely convergent third-response and covariance-product sums. Its half-diagonal third-response term has no proved little-o inverse-square bound. This gives an actual junction formula without transferring the dressed endpoint kernel's second inverse-gap bound to the vector.
 
+The [conditional continuation](junction-conditional-response.md) combines the third-response and covariance-product corrections into a conditional-covariance difference and identifies a weighted junction moment with a finite-width overlap derivative. Its exact weakened-cylinder counterexample rules out a general positive-moment representation for junction covariance; it does not settle the native critical vector endpoint.
+
 ## Review
 
 The six-state construction, binary insertion identity, two dominant blocks, rank-one eigenvalue splitting, normalization \(q_0\), and susceptibility coefficient were independently checked by a delegated reviewer and its independent audit. The reviewer also approved the complete written note, including the actual endpoint identities, weighted sum and asymptotic, positive-measure square-group decomposition, and distinction between the two transfer factorizations. Its requested clarification of the centered energy measure and the toy model's positive top overlap was incorporated. No new external source claim is needed for these direct finite-dimensional and finite-lattice calculations.
