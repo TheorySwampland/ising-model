@@ -1,0 +1,697 @@
+{
+  "schema_version": 1,
+  "unit": "Ising 3.3.5",
+  "batch": 19,
+  "created_utc": "2026-10-08T17:56:02.863956+00:00",
+  "original_goal_solved": false,
+  "original_problem": "input/problem.md",
+  "repository": "ACACIA0047/ising-model",
+  "source_checkpoint": "d6e49bf6cbf0a49368a5a4377ae7918d8b62261c",
+  "baseline": {
+    "main": "d6e49bf6cbf0a49368a5a4377ae7918d8b62261c",
+    "root_tree": "fe765b58993635746035740807f8045729a0649e",
+    "research_tree": "8362545012ae39dbd9aec4c15f77d76f05a1be26",
+    "owned_tree": "8eded43abf746aeb45aece23b57a35160f67cb02",
+    "owned_blobs": 435,
+    "owned_directories": 6,
+    "preceding_batch_publication_full_readback": true
+  },
+  "concurrency": {
+    "read_only_refresh": {
+      "observer": "peer_survey_b",
+      "utc": "2026-10-08T17:36:02Z",
+      "main": "d6e49bf6cbf0a49368a5a4377ae7918d8b62261c",
+      "full_recursive_root_entries": 4918,
+      "truncated": false,
+      "owned_tree": "8eded43abf746aeb45aece23b57a35160f67cb02",
+      "new_peer_paths_since_source_checkpoint": 0,
+      "scope": "Public ref/tree only; no backend termination inference."
+    },
+    "old_backend_termination_proven": false,
+    "unpublished_old_work_recovered_or_assumed": false,
+    "old_directory_modified": false,
+    "other_units_modified": false,
+    "publication_strategy": "Fresh exact owned-tree gate, overlay only this unit on the latest root, verify all peer/root identities, expected-parent update with force=false, full immutable-tree and report/source/audit raw readback.",
+    "publication_already_claimed_by_this_source": false
+  },
+  "proofs": [
+    {
+      "key": "IB",
+      "authors": [
+        "root",
+        "peer_survey_b"
+      ],
+      "author_roles": {
+        "root": "Native path min-majorant, Binder refinement, complete written integration and fixed-R scope.",
+        "peer_survey_b": "Complete-component min-majorant bubble and SR12-to-RC same-trial-measure energy sandwich."
+      },
+      "main": {
+        "path": "work/mixed-envelope-capacity-bounds.md",
+        "bytes": 14273,
+        "literal_lf": 239,
+        "sha256": "eda20dfa5792e0ac75a8f9ed84056b2dcac4315dbac68c97f21ec7d481390c73",
+        "git_blob": "fae51cf77c23b866f732ae2cbf0a3a7ba0048a0b",
+        "mode": "100644",
+        "type": "blob"
+      },
+      "reviewer": "peer_survey_a",
+      "review": {
+        "path": "work/review-mixed-envelope-capacity-bounds.md",
+        "bytes": 16135,
+        "literal_lf": 140,
+        "sha256": "07dc79f866a67902b29d4e53e1b0601b2f7a78a450d07e76cf817ea9e3b8359d",
+        "git_blob": "31de650a54d22a1bbcdac7987c1af8452b27905d",
+        "mode": "100644",
+        "type": "blob"
+      },
+      "verdict": "PASS",
+      "review_nonblind": true,
+      "reviewer_prior_relation": "Reviewer authored the already published RC input, not this batch's IB derivations.",
+      "scope": "Original critical Z3, original Gaussian source, existing same SQ. Improved floors may vanish; no C-to-S lower transfer or positive limiting delta."
+    },
+    {
+      "key": "NE",
+      "authors": [
+        "concurrency_audit"
+      ],
+      "author_roles": {
+        "concurrency_audit": "Actual critical late conditional entropy, microscopic/source tail separation and hard-subrecord globalization."
+      },
+      "development_comments": "Root requested accurate old-path attribution, an explicit Riesz corollary and an actual subrecord supremum proof. These comments are disclosed in the main.",
+      "main": {
+        "path": "work/native-late-entropy-source-separation.md",
+        "bytes": 22431,
+        "literal_lf": 449,
+        "sha256": "c5d3187c9ccc389ed6d44b02d894931c7bf576a1986b23da9500dce71ebecd3c",
+        "git_blob": "abd0191be522147fce6f2a3a04bdc6153f17d2f0",
+        "mode": "100644",
+        "type": "blob"
+      },
+      "reviewer": "peer_survey_b",
+      "review": {
+        "path": "work/review-native-late-entropy-source-separation.md",
+        "bytes": 11056,
+        "literal_lf": 95,
+        "sha256": "de7ff9f2b4558c4cd8a74fd1346020d6a87af0a42e7bf4b139e30b5d9d58ecbc",
+        "git_blob": "6fa568e628b8a00cc8d88b1c6a70c94038803da9",
+        "mode": "100644",
+        "type": "blob"
+      },
+      "verdict": "PASS",
+      "review_nonblind": true,
+      "scope": "A_R=S intersect B_(b0 R), fixed b0>1. Late time lambda_R entropy/trace lower bound and source tail upper bounds require no delta-vanishing premise. Full-axis subrecord collapse retains NPG's same-SQ delta-vanishing inputs."
+    }
+  ],
+  "report": {
+    "author": "root",
+    "main": {
+      "path": "output/batch-19.md",
+      "bytes": 11319,
+      "literal_lf": 177,
+      "sha256": "f4ac7e372d05dcf035f420bcf9c70571423c19e47a0677f887c02abf449e8e70",
+      "git_blob": "290d2c87c2f6f8de65fcdc28782fc532cb39d70b",
+      "mode": "100644",
+      "type": "blob"
+    },
+    "reviewer": "concurrency_audit",
+    "review": {
+      "path": "work/review-batch-19.md",
+      "bytes": 13487,
+      "literal_lf": 101,
+      "sha256": "f5f269c68f7e6bae7f55c9ba709202243cc01e7e6fdca8c121c846a4af4563ce",
+      "git_blob": "a4549c6d5303bdc44dedce98062c8e157a0b7287",
+      "mode": "100644",
+      "type": "blob"
+    },
+    "verdict": "PASS",
+    "review_scope": "Complete nonauthor report scope review, not an independent review of the reviewer's own NE proof; that proof has B's separate review.",
+    "notation": "Report includes independent U in G_t. NE writes U separately. Original spin conditional means/covariances are equal under the two conventions."
+  },
+  "mathematical_executions": {
+    "author_program_runs": 0,
+    "nonauthor_program_runs": 0,
+    "legacy_checker_reruns": 0,
+    "simulations": 0,
+    "verification_kind": "Analytic proof reconstruction. File hashes, JSON decoding, link resolution and Git object comparison are integrity checks, not mathematical executions."
+  },
+  "sources": {
+    "owned_immutable_inputs": [
+      {
+        "path": "input/problem.md",
+        "bytes": 2304,
+        "literal_lf": 19,
+        "sha256": "31ea07693014d989d8c1ad32ee69fce36a0a9407e9978ec1e393ff2d59848a4b",
+        "git_blob": "a7f72f81c2525372171d0ae3b6470d77a32bf8c6",
+        "mode": "100644",
+        "type": "blob",
+        "baseline_verified": true
+      },
+      {
+        "path": "work/scalar-limit-reduction.md",
+        "bytes": 19057,
+        "literal_lf": 356,
+        "sha256": "2ff784663dbcc69bee7c811e1c12884ab907eb0e5b09ab565f50ad5be178e620",
+        "git_blob": "27837582c8f3a240b466a7dd257c6f377357c9a5",
+        "mode": "100644",
+        "type": "blob",
+        "baseline_verified": true
+      },
+      {
+        "path": "work/original-component-riesz-capacity.md",
+        "bytes": 16021,
+        "literal_lf": 251,
+        "sha256": "14d38bba92010b8840d4bf2ddeedd5c7ce51a0b39abd4e94099b25118a88772f",
+        "git_blob": "f69e616b5f9132d285a33df8bd3cc67958c647dd",
+        "mode": "100644",
+        "type": "blob",
+        "baseline_verified": true
+      },
+      {
+        "path": "work/review-original-component-riesz-capacity.md",
+        "bytes": 9339,
+        "literal_lf": 168,
+        "sha256": "0b97be727e8a83e3a28889f3173bde16d9cc65cae7e169c25ba78d55b08ee090",
+        "git_blob": "0e5e9bbbb8181a5274ac16a090f65953da14a21d",
+        "mode": "100644",
+        "type": "blob",
+        "baseline_verified": true
+      },
+      {
+        "path": "work/trajectory-information-source-gap.md",
+        "bytes": 16850,
+        "literal_lf": 256,
+        "sha256": "1aad7c6c22bd7e43002181ee8cf00ea44dd5d0e00bd77b54af6e8db2ad0b3875",
+        "git_blob": "69ead5d5c282a4921c32fe321ce575aa2533852d",
+        "mode": "100644",
+        "type": "blob",
+        "baseline_verified": true
+      },
+      {
+        "path": "work/review-trajectory-information-source-gap.md",
+        "bytes": 12961,
+        "literal_lf": 140,
+        "sha256": "01ba552cbd18ae48a266b32338bf763cb103257f42214449ab49d2f71ff1d025",
+        "git_blob": "4bd838b3efdbf514abe27375653fd4dc762ccbcf",
+        "mode": "100644",
+        "type": "blob",
+        "baseline_verified": true
+      },
+      {
+        "path": "work/native-process-globalization.md",
+        "bytes": 17228,
+        "literal_lf": 332,
+        "sha256": "2b718604b84607be7f15e42f4ffb07e0c3cd3128b43cb69ba18406a1b8cc8b59",
+        "git_blob": "f48833843e8214fbd0ee6ada910561519654b737",
+        "mode": "100644",
+        "type": "blob",
+        "baseline_verified": true
+      },
+      {
+        "path": "work/review-native-process-globalization.md",
+        "bytes": 17291,
+        "literal_lf": 327,
+        "sha256": "bb93ac0453f0cc8c9119ec3d570e4d2ebfaea1848b70406e26a0567a14112aae",
+        "git_blob": "f9437720839868fe395837e55a5812697d521c6c",
+        "mode": "100644",
+        "type": "blob",
+        "baseline_verified": true
+      },
+      {
+        "path": "work/fixed-dose-native-collapse.md",
+        "bytes": 37544,
+        "literal_lf": 442,
+        "sha256": "fc6e2c32cc7e95217ec24e6023d09255a1604f1df6ddd2f57fc3c3f5c55618ff",
+        "git_blob": "96f28d21accfb9f80c24ec058c0ff93ef988c4ec",
+        "mode": "100644",
+        "type": "blob",
+        "baseline_verified": true
+      },
+      {
+        "path": "work/review-fixed-dose-native-collapse.md",
+        "bytes": 10064,
+        "literal_lf": 122,
+        "sha256": "1ab881508a6610dcffefce24f880b3960c184d62e3c22284c8bc3de01ff12f36",
+        "git_blob": "90f21cb9c76a062db2271bc134413ffac69a85a6",
+        "mode": "100644",
+        "type": "blob",
+        "baseline_verified": true
+      },
+      {
+        "path": "work/native-gain-response.md",
+        "bytes": 26158,
+        "literal_lf": 449,
+        "sha256": "7499a003e10961f2f18343be9ca5312b48413a0ef4d3a38bef7f91f2d52617f5",
+        "git_blob": "ac90a252703381f36e13c6a0771c3b250991ff28",
+        "mode": "100644",
+        "type": "blob",
+        "baseline_verified": true
+      },
+      {
+        "path": "work/native-gain-review.md",
+        "bytes": 24896,
+        "literal_lf": 337,
+        "sha256": "91fd80c778dc64fde95ef350423240ff70c2e4b7297fac2ec0e0ec88950fd198",
+        "git_blob": "40c71724a670f5da0b8db139a7b8a5b6e1eb2e0c",
+        "mode": "100644",
+        "type": "blob",
+        "baseline_verified": true
+      }
+    ],
+    "peer_inputs_and_scope_screen": [
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/native-capacity-progress.md",
+        "bytes": 29024,
+        "literal_lf": 472,
+        "sha256": "306072772d18f76b849ea638c6fec377a5c3643139054d2ddc7d38d9afdb86bd",
+        "git_blob": "84a716901fed75343f73772d5a6297ea49f769b0",
+        "mode": "100644",
+        "type": "blob",
+        "key": "PC",
+        "url": "https://raw.githubusercontent.com/ACACIA0047/ising-model/d6e49bf6cbf0a49368a5a4377ae7918d8b62261c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/native-capacity-progress.md",
+        "commit": "d6e49bf6cbf0a49368a5a4377ae7918d8b62261c",
+        "read_scope": "Root: complete main read. NE author: sections 6-9. IB reviewer: sections 6-8. See each complete review for its own exact scope.",
+        "role": "credited_repository_input"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-native-capacity-progress.md",
+        "bytes": 14552,
+        "literal_lf": 143,
+        "sha256": "89f3160cd0c20e106265946006c61698b69e0dbb6ae409a3df5881d98a983b91",
+        "git_blob": "604dddbf90598adc924a10432563b40395985c37",
+        "mode": "100644",
+        "type": "blob",
+        "key": "PC_review",
+        "url": "https://raw.githubusercontent.com/ACACIA0047/ising-model/d6e49bf6cbf0a49368a5a4377ae7918d8b62261c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-native-capacity-progress.md",
+        "commit": "d6e49bf6cbf0a49368a5a4377ae7918d8b62261c",
+        "read_scope": "Root: complete review read. IB reviewer: sections 4-6. Its earlier primary-source and checker executions are historical, not new batch19 executions.",
+        "role": "credited_repository_input"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-path-capacity-anchor.md",
+        "bytes": 27929,
+        "literal_lf": 477,
+        "sha256": "98bc30e068c2dd2ea0a84f1e748df07b7adebf1a7d8360ee392cdc0278b9a6a3",
+        "git_blob": "8dc8f628fd6fa2c43707e0d29645d638d53ac6fd",
+        "mode": "100644",
+        "type": "blob",
+        "key": "NP",
+        "url": "https://raw.githubusercontent.com/ACACIA0047/ising-model/d6e49bf6cbf0a49368a5a4377ae7918d8b62261c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-path-capacity-anchor.md",
+        "commit": "d6e49bf6cbf0a49368a5a4377ae7918d8b62261c",
+        "read_scope": "Root: opening and sections 1-3; opening of section 4 only. NE author: LF1-80, sections 3-4 LF154-274, provenance LF451-477. IB reviewer: opening and sections 1-3. Unread later rate/geometry claims are not new premises.",
+        "role": "credited_repository_input"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/plane-heavy-source-and-hermite-obstruction.md",
+        "bytes": 29481,
+        "literal_lf": 301,
+        "sha256": "526eaf769b7a346910dee57761d62a3225cd4bac799d3fdd280aa24626d82be8",
+        "git_blob": "89f4a6b2e87f5dba506a8d675fbd7e40c6a9ecc4",
+        "mode": "100644",
+        "type": "blob",
+        "key": "PH",
+        "url": "https://raw.githubusercontent.com/ACACIA0047/ising-model/d6e49bf6cbf0a49368a5a4377ae7918d8b62261c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/plane-heavy-source-and-hermite-obstruction.md",
+        "commit": "d6e49bf6cbf0a49368a5a4377ae7918d8b62261c",
+        "read_scope": "Scope screen only, not a proof premise. Root: opening through initial section 3 and section 6 PH17-20 with the following limitations/section 7. B: PH19-20 and its explicit limitation. Its necessary natural-plane matched-output condition is not converted into a bulk delta-vanishing consequence.",
+        "role": "scope_only_not_premise"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/shared-root-source-splitting-batch17.md",
+        "bytes": 29883,
+        "literal_lf": 420,
+        "sha256": "db9a07e1f6e3d3ab315bde2100a121cdaacab01d67bc2aca8e9fd01481ab246d",
+        "git_blob": "4ea05ef25c6de8851f465e191bbe4da0d314fa91",
+        "mode": "100644",
+        "type": "blob",
+        "key": "SR",
+        "url": "https://raw.githubusercontent.com/ACACIA0047/ising-model/d6e49bf6cbf0a49368a5a4377ae7918d8b62261c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/shared-root-source-splitting-batch17.md",
+        "commit": "d6e49bf6cbf0a49368a5a4377ae7918d8b62261c",
+        "read_scope": "Root: complete main was read in batch18; in batch19 sections 1-4 directly reread. B: section 4 SR11-13. IB reviewer: sections 1-4 and section 7. Adopted two-visit sandwich remains attributed to SR.",
+        "role": "credited_repository_input"
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-shared-root-source-splitting-batch17.md",
+        "bytes": 28449,
+        "literal_lf": 197,
+        "sha256": "19130948c71ee1cfdd59687f7fd46aece77cd2662de75f754a8b63369c89c81b",
+        "git_blob": "110e760180c68a8ea3babbb2f7f0b031873f6563",
+        "mode": "100644",
+        "type": "blob",
+        "key": "SR_review",
+        "url": "https://raw.githubusercontent.com/ACACIA0047/ising-model/d6e49bf6cbf0a49368a5a4377ae7918d8b62261c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-shared-root-source-splitting-batch17.md",
+        "commit": "d6e49bf6cbf0a49368a5a4377ae7918d8b62261c",
+        "read_scope": "Root: complete review read. IB reviewer: sections 2-6 and section 8. Earlier reviewer program execution is not a batch19 execution.",
+        "role": "credited_repository_input"
+      }
+    ],
+    "additional_ne_scope_screen": {
+      "unit": "critical-3d-ising-conformal-limit-defect",
+      "path": "work/source-query-spatial-spread.md",
+      "commit": "d6e49bf6cbf0a49368a5a4377ae7918d8b62261c",
+      "git_blob": "29be6b3de64398311b55b386538ef03624d7f546",
+      "reader": "concurrency_audit",
+      "scope": "Complete 243-LF main for law/novelty comparison only; its review and primary ancestry were not read in this task.",
+      "adopted_as_premise": false
+    },
+    "reading_policy": "Each main/review records its own direct reading depth. Full raw caching does not mean full semantic reading. Previous primary and review executions are never relabelled as current work.",
+    "primary_literature_screen": "A bounded arXiv search returned older scaling/conformal papers. No new result or current open-problem status was adopted from absence in search results."
+  },
+  "closed_exploration": {
+    "topic": "C-to-S capacity transfer",
+    "investigator": "peer_survey_a",
+    "result": "No original-average transfer obtained. Conditional low even-decoration probability does not control the diameters and attachment counts of other odd components.",
+    "new_counterexample_manuscript": false,
+    "scope": "No impossibility theorem for the actual averaged critical model; existing failure records were sufficient."
+  },
+  "remaining_gaps": [
+    "Strict positive original native/source witness or limiting Binder amplitude",
+    "Complete-to-native positive capacity transfer, or a different correct-law witness",
+    "Same-SQ selection preserving arbitrary bad-scale defects",
+    "Fixed pure-power normalization and nonzero unique all-real-mesh field law",
+    "Full special-conformal/Ward closure with collision and infinity budgets"
+  ],
+  "integrity": {
+    "allowed_existing_changes": [
+      "ENTRY.md",
+      "README.md",
+      "input/README.md",
+      "work/ledger.md",
+      "work/open-estimates.md"
+    ],
+    "declared_new_files": [
+      "work/mixed-envelope-capacity-bounds.md",
+      "work/native-late-entropy-source-separation.md",
+      "work/review-mixed-envelope-capacity-bounds.md",
+      "work/review-native-late-entropy-source-separation.md",
+      "output/batch-19.md",
+      "work/review-batch-19.md",
+      "input/batch19-source.json",
+      "input/batch19-source-binding-audit.json"
+    ],
+    "artifacts": [
+      {
+        "path": "ENTRY.md",
+        "bytes": 9500,
+        "literal_lf": 81,
+        "sha256": "c5dd0a74d857548bb733e40044f09d4cc4ea62f715f79cd2d0cd06236516c543",
+        "git_blob": "9a70eeb48e20ebaf407201ba17b3dd87eb2dbb2f",
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "README.md",
+        "bytes": 40263,
+        "literal_lf": 186,
+        "sha256": "d72c0c98e0fc3a7b635e984e10780ab8f91a499467a9a586a5e8a7b639ca0d76",
+        "git_blob": "1a787a5f8fffe32acce44f33430dd16608852a95",
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "input/README.md",
+        "bytes": 17284,
+        "literal_lf": 146,
+        "sha256": "da9cc3d9d424ddb66619e53cb64ce4673cc8d7c79bae52ea2ccbcaeb14bddb5b",
+        "git_blob": "f15604093ff7dfe2669b78e0e736111aa7bde22a",
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "output/batch-19.md",
+        "bytes": 11319,
+        "literal_lf": 177,
+        "sha256": "f4ac7e372d05dcf035f420bcf9c70571423c19e47a0677f887c02abf449e8e70",
+        "git_blob": "290d2c87c2f6f8de65fcdc28782fc532cb39d70b",
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "work/ledger.md",
+        "bytes": 110552,
+        "literal_lf": 645,
+        "sha256": "efe22a74cf939a4ce0205dd2680770eb747226a5ca3d5d0081e806a01f63a883",
+        "git_blob": "9d7f28472055d19b804977db210acc454c1c7e81",
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "work/mixed-envelope-capacity-bounds.md",
+        "bytes": 14273,
+        "literal_lf": 239,
+        "sha256": "eda20dfa5792e0ac75a8f9ed84056b2dcac4315dbac68c97f21ec7d481390c73",
+        "git_blob": "fae51cf77c23b866f732ae2cbf0a3a7ba0048a0b",
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "work/native-late-entropy-source-separation.md",
+        "bytes": 22431,
+        "literal_lf": 449,
+        "sha256": "c5d3187c9ccc389ed6d44b02d894931c7bf576a1986b23da9500dce71ebecd3c",
+        "git_blob": "abd0191be522147fce6f2a3a04bdc6153f17d2f0",
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "work/open-estimates.md",
+        "bytes": 82952,
+        "literal_lf": 1068,
+        "sha256": "5a6a01f928649eafe585ab337097545c61e2cfbbe8cd22b4eb5dc4156de4e695",
+        "git_blob": "573bef0da31ea9983c67c80808d345431d8e500e",
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "work/review-batch-19.md",
+        "bytes": 13487,
+        "literal_lf": 101,
+        "sha256": "f5f269c68f7e6bae7f55c9ba709202243cc01e7e6fdca8c121c846a4af4563ce",
+        "git_blob": "a4549c6d5303bdc44dedce98062c8e157a0b7287",
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "work/review-mixed-envelope-capacity-bounds.md",
+        "bytes": 16135,
+        "literal_lf": 140,
+        "sha256": "07dc79f866a67902b29d4e53e1b0601b2f7a78a450d07e76cf817ea9e3b8359d",
+        "git_blob": "31de650a54d22a1bbcdac7987c1af8452b27905d",
+        "mode": "100644",
+        "type": "blob"
+      },
+      {
+        "path": "work/review-native-late-entropy-source-separation.md",
+        "bytes": 11056,
+        "literal_lf": 95,
+        "sha256": "de7ff9f2b4558c4cd8a74fd1346020d6a87af0a42e7bf4b139e30b5d9d58ecbc",
+        "git_blob": "6fa568e628b8a00cc8d88b1c6a70c94038803da9",
+        "mode": "100644",
+        "type": "blob"
+      }
+    ],
+    "expected_final_blob_count": 443,
+    "expected_final_directory_count": 6,
+    "expected_changed_paths": 13,
+    "expected_preserved_old_blobs": 430,
+    "expected_deletions": 0,
+    "self_hash_exclusions": [
+      "input/batch19-source.json",
+      "input/batch19-source-binding-audit.json"
+    ],
+    "explanation": "The separate integrity audit binds this source's frozen identity; neither object includes its own hash."
+  },
+  "postfreeze_late_scope_screen": {
+    "read_gate_utc": "2026-10-08T17:45:55Z",
+    "head": "2f7d2bc576685074d4002ebfeace05434dacd59c",
+    "root_tree": "043fe8a0371225a3a3bd4c501158becc726994f5",
+    "research_tree": "c16d2ace7b6faa490a2f1fb3a45ff3bfcfc1551e",
+    "owned_tree": "8eded43abf746aeb45aece23b57a35160f67cb02",
+    "owned_unchanged": true,
+    "source_checkpoint": "d6e49bf6cbf0a49368a5a4377ae7918d8b62261c",
+    "ahead_by": 2,
+    "commits": [
+      {
+        "sha": "6dac5891cba42671a1aafedbe3554fd3e10e3924",
+        "subject": "Ising 3.3.4 batch18: certify six-vertex source Harnack and rank-four extension",
+        "date": "2026-10-08T17:37:58Z"
+      },
+      {
+        "sha": "2f7d2bc576685074d4002ebfeace05434dacd59c",
+        "subject": "Ising 3.3.3 batch84: native plane process and localized clock",
+        "date": "2026-10-08T17:45:36Z"
+      }
+    ],
+    "paths": [
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/ENTRY.md",
+        "status": "modified",
+        "git_blob": "e4e7a13f6742e6fd719a712b7511e65bbef3c849"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/README.md",
+        "status": "modified",
+        "git_blob": "42103f77e0bf5cbe4efa1074866f2fbf884efb4a"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/forum-natural-plane-output-batch83.json",
+        "status": "added",
+        "git_blob": "91923e78655efcaa4421d2339a699e42432c90d4"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/native-plane-and-extinction-intake/frozen-manuscripts.json",
+        "status": "added",
+        "git_blob": "0332b1aaacc942d722dde49f2bf3114e511f8b73"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/native-plane-and-extinction-intake/source-identities.json",
+        "status": "added",
+        "git_blob": "19777ded4d9106fc4c0421a67b22c2749906ce1f"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/native-plane-and-extinction-source-audit.md",
+        "status": "added",
+        "git_blob": "173d280906a8965f1f33c5a1810d604495aac95b"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/native-plane-and-extinction-source-manifest.json",
+        "status": "added",
+        "git_blob": "cecba1cbcaa536c29facbdc95958c5af28aebc55"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/p23-marked-island-postfreeze-intake.md",
+        "status": "added",
+        "git_blob": "9f3825b2e6f8d1d93a8d4eea6533477c6eeb6320"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer332-plane-heavy-source-intake.md",
+        "status": "added",
+        "git_blob": "2ae283e1996150c603ab11894e5b2a5c88b730af"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/publication-batch83.json",
+        "status": "added",
+        "git_blob": "7864aeae8df702c258a6bd41d30aa0f2e16b80a9"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md",
+        "status": "modified",
+        "git_blob": "8e58761fa816432216ad97991dd26f3d76e73133"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/localized-source-extinction-clock.md",
+        "status": "added",
+        "git_blob": "0a9aab05b2cf9df2afea8df3e56ef6b8ac41bb39"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/mixed-native-natural-plane-process.md",
+        "status": "added",
+        "git_blob": "a2261ae21e0cb1f0cca4e7bab0bb2384f983aad7"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-localized-source-extinction-clock.md",
+        "status": "added",
+        "git_blob": "618aa821f5dfecbaa516fb14a83902fe0cf3a775"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-mixed-native-natural-plane-process.md",
+        "status": "added",
+        "git_blob": "8c9f570c381ba061435a8b26dfad8fe63934d85e"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/ENTRY.md",
+        "status": "modified",
+        "git_blob": "1b4163e82bb6860ccc1bb7adf70a4e61d0a29262"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/check/check_even_source_physical_batch18.py",
+        "status": "added",
+        "git_blob": "63d74db37b9ec1af60eccc1e1b2bb430002edccd"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/check/even_source_physical_batch18_result.json",
+        "status": "added",
+        "git_blob": "54e0e8d33d47dd1f73ca16198324cb4d1ff266e6"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/check/even_source_six_core_batch18.cpp",
+        "status": "added",
+        "git_blob": "99deedd2a5fdd69f4302d4409e9b2dad23227ecd"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/check/even_source_six_core_batch18_result.json",
+        "status": "added",
+        "git_blob": "04debef1d2363e22b86aa85309e5f6997fc9f668"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/check/verify_even_source_six_core_batch18.py",
+        "status": "added",
+        "git_blob": "dbc502e24b23f3076a1b83c4d7c7d2d18fc000d4"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/batch-18-source.json",
+        "status": "added",
+        "git_blob": "a208f16c4701d9e4e077e37c9c4df7ee8ee11ac1"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/output/batch-18.md",
+        "status": "added",
+        "git_blob": "de78e7f8f70ba5e765b1edc5d10afd3119157f9b"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/even-source-six-core-batch18.md",
+        "status": "added",
+        "git_blob": "7a425908f5f398ee7a691d8102ae9400ac422122"
+      }
+    ],
+    "sources": [
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/even-source-six-core-batch18.md",
+        "bytes": 16592,
+        "literal_lf": 179,
+        "sha256": "7da1e764d339e51f0cc9cab3ff6738c8e8de97fb1d035dfb68134869a0a3b73c",
+        "git_blob": "7a425908f5f398ee7a691d8102ae9400ac422122",
+        "mode": "100644",
+        "type": "blob",
+        "url": "https://raw.githubusercontent.com/ACACIA0047/ising-model/2f7d2bc576685074d4002ebfeace05434dacd59c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/even-source-six-core-batch18.md",
+        "role": "full main read for scope only; no computation run or adoption as premise",
+        "reader": "root",
+        "finding": "Finite all-coupling six-vertex/rank<=4/qualified low-degree elimination source-Harnack extension. New continuation declares no new nonauthor review. Neither IB's same-SQ capacity refinements nor NE's original Gaussian late entropy/source-tail theorem is supplied by this finite result."
+      }
+    ]
+  },
+  "postfreeze_late_333": {
+    "research_unit": "Ising 3.3.5",
+    "batch": 19,
+    "reader": "peer_survey_b",
+    "purpose": "Late read-only overlap/scope screening; not new theorem adoption or a full proof review",
+    "mathematical_source_checkpoint": "d6e49bf6cbf0a49368a5a4377ae7918d8b62261c",
+    "late_ref": "2f7d2bc576685074d4002ebfeace05434dacd59c",
+    "reading_completed_utc": "2026-10-08 17:47:19 UTC",
+    "files": [
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/mixed-native-natural-plane-process.md",
+        "title": "Mixed-source native processes at natural plane strengths",
+        "git_blob": "a2261ae21e0cb1f0cca4e7bab0bb2384f983aad7",
+        "bytes": 33835,
+        "lf": 423,
+        "sha256": "440e75f50741373ba3e12fab499b7f79e4f030ea85a61c37de63649a98323d48",
+        "cache_path": "/workspace/scratch/98b049140eaa/batch19-late333-mnp.md",
+        "reading": "Complete main LF 1–423, including source and scope sections. Separate review and new VPR ancestry not read.",
+        "key_scope": "Original Gaussian-source odd-native S_w, but natural-plane rates q=ζ_R/λ_ζ (zero off plane) and auxiliary target a=w+B Rζ_R. MNP7 small-strength damped genuine-deleted/original-output excess ≤C t²δ^(1/68); MNP8 extends to every fixed finite T. MNP14–15 apply credited FNC general-rate process/covariance inequalities after original-current mixed-source NA bound. Section 8 explicitly does not prove half-axis convergence or bulk recovery.",
+        "overlap_conclusion": "No IB double-envelope native floor or complete-component bubble improvement. No NE bulk q=w/λ late time T=λ entropy bound/source-tail separation. Its actual-deleted versus actual-original output pair is not PH's actual-original versus its own covariance-matched Gaussian pair; no δ→0⇒λ/R^(3/2)→∞ bridge. Record as adjacent late process extension only."
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/localized-source-extinction-clock.md",
+        "title": "Spatial localization and four-mark law of the original extinction clock",
+        "git_blob": "0a9aab05b2cf9df2afea8df3e56ef6b8ac41bb39",
+        "bytes": 25120,
+        "lf": 308,
+        "sha256": "7c578cdc0c9738a8bed166206bc14f431ea4c61f28207f65ba2261516920193e",
+        "cache_path": "/workspace/scratch/98b049140eaa/batch19-late333-xc.md",
+        "reading": "Complete main LF 1–308, including late-adoption header and provenance. Separate review not read.",
+        "key_scope": "Original NS first-color source-extinction weighted measure K, mass 2−2δ+Eℓ. XC20 gives K(query origin outside Q_MR)≤6C_CT/M+δ. XC16 four-mark marginal total-absolute error ≤3δ from the two cross-Wick pairings; header credits subsequently read stronger P23 marginal separately. XC25–26 give variance-scale weighted unmatched-bridge mass with separated pairs and macroscopic localization, not positive original unweighted event probability or stopped capacity.",
+        "overlap_conclusion": "Shares older P22/KS four-mark killed-clock framework with batch18 ES/SH, but does not overlap batch19 IB estimate or NE Brownian λ-time entropy/source-tail theorem. Does not identify query index with Gaussian time, and contains no PH growth bridge."
+      }
+    ],
+    "action": "No changes required to frozen IB, NE or batch19 report. No peer edits, remote mutations, mathematical programs, or further mathematical source search. Raw caches exactly reproduce fetched Git blobs; byte/hash verification only."
+  }
+}

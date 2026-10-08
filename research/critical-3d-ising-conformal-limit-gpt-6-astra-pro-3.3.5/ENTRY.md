@@ -56,7 +56,17 @@
 
 如实报告当前证据支持的最强结果及其关键依据。问题尚未解决时，交代可靠进展、核心障碍和最值得继续的方向；对仍有希望的路线，说明已有证据和尚待验证的环节。
 
-## 当前接续记录：第十八批，2026-10-08
+## 当前接续记录：第十九批，2026-10-08
+
+本批从已发布并完整回读的 d6e49bf6cbf0a49368a5a4377ae7918d8b62261c 继续；unit 仍为 Ising 3.3.5。只读 refresh 确认当前 435-file owned tree 未变后推进。旧会话后台的终止与未发布内容恢复仍不作假定；其他 unit 的并发树在提交时按最新 parent 原样保留。
+
+[第十九批报告](output/batch-19.md) 的 [IB](work/mixed-envelope-capacity-bounds.md) 在同一既有 SQ 上，把红外与 SQ 包络逐点取较小值。原 native 路径/Binder 下界改善为 δ_R≥cλ_R/[R²(1+log(1+λ_R/R^(3/2)))]；原 complete 分量的实际源核容量下界改善为 c/[1+log₊(R⁴/λ_R²)]，仍有固定正概率。路径机制归属 3.3.2 NP／3.3.4 PC，complete 试测度沿用第十八批 RC；未把两个记录混同。
+
+[NE](work/native-late-entropy-source-separation.md) 直接在原临界三维模型中证明：原 native 簇的有限窗口自旋在 Gaussian 时间 λ_R 之后仍有至少 cR 的微观信息尾，而磁化方向的同一时间尾积分与后验过程均至多 C/λ_R。该晚尾结论不需 δ_R→0，也不从 SH 的损失加权查询次数推断 Gaussian 时间。独审入口：[IB 复核](work/review-mixed-envelope-capacity-bounds.md)、[NE 复核](work/review-native-late-entropy-source-separation.md)；全部来源与实际执行边界见 [本批 source](input/batch19-source.json)。
+
+本批只有解析推导与资料核验，没有新增数学程序。改进后的下界仍可能趋零；固定正 Binder 幅度、原 C→S 正容量传递、固定纯幂全实 mesh law 和全部特殊共形协变仍未证明。
+
+## 第十八批接续记录，2026-10-08
 
 本节不改变上述权限、unit 身份或完整原题量词。本轮只读固定 main 48a729d15f7fff5f7a7746963349c7dfac334e9e，核对八个 unit；本单元仍为上一批已发布的完整 411 blob 基线，隔离副本逐项一致后才新增工作。旧目录 385 个本单元文件及其最新时间保持，但这不能证明旧后台终止，也不恢复未发布内容。提交前继续核对完整本 unit 树，在最新父树上只覆盖本 unit，并用非强制 expected-parent 更新。证据见 [重启核对](input/batch18-restart-audit.json)。
 

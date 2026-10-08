@@ -1,0 +1,418 @@
+{
+  "schema": "ising-3.3.5/source-binding-audit/v1",
+  "unit": "Ising 3.3.5",
+  "batch": 19,
+  "reviewer": "peer_survey_a",
+  "date_utc": "2026-10-08",
+  "audit_window": "2026-10-08 17:53–17:57 UTC; structural checks retained, followed by the authorized two-file identity update.",
+  "verdict": "PASS; no blocking identity, link, JSON or owned-scope issue.",
+  "task_boundary": "Independent data-integrity and source-scope audit only. One new audit file authorized; no other repository file edited, no peer mutation, no mathematical program or old checker executed. This does not replace root's final remote owned-tree/expected-parent publication gate.",
+  "source_checkpoint": "d6e49bf6cbf0a49368a5a4377ae7918d8b62261c",
+  "source_manifest": {
+    "path": "input/batch19-source.json",
+    "bytes": 33224,
+    "literal_lf": 697,
+    "sha256": "32854edcd26dfc840a8cfcc1fe4cecc9f1c11595c8303fe935d129f4c532ec2d",
+    "git_blob": "ddc25c4fe59c232e1fe7470874df0e9c0059c096",
+    "mode": "100644",
+    "type": "blob"
+  },
+  "baseline": {
+    "path": "/workspace/scratch/98b049140eaa/batch19-baseline.json",
+    "bytes": 152816,
+    "literal_lf": 3775,
+    "sha256": "d4ddb33ea294da77b67be885554f7a975591bd923c40f56e1a16a701d046e1c4",
+    "git_blob": "af587ed9a0f6edbeb3f4d19974d3fc4f5d333883",
+    "mode": "100644",
+    "type": "blob",
+    "owned_tree": "8eded43abf746aeb45aece23b57a35160f67cb02",
+    "tree_truncated": false,
+    "blob_count": 435,
+    "directory_count": 6,
+    "scope": "Saved exact baseline read and compared locally; this audit does not claim another independent current remote fetch."
+  },
+  "artifact_checks": {
+    "expected": 11,
+    "actual": 11,
+    "unique_paths": 11,
+    "fields": [
+      "bytes",
+      "literal_lf",
+      "sha256",
+      "git_blob",
+      "mode",
+      "type"
+    ],
+    "method": "Read actual raw bytes; literal LF count; SHA256; SHA1 of Git blob header plus raw bytes; regular-file lstat and Git executable mode. All values exactly match frozen source.integrity.artifacts.",
+    "results": [
+      {
+        "path": "ENTRY.md",
+        "bytes": 9500,
+        "literal_lf": 81,
+        "sha256": "c5dd0a74d857548bb733e40044f09d4cc4ea62f715f79cd2d0cd06236516c543",
+        "git_blob": "9a70eeb48e20ebaf407201ba17b3dd87eb2dbb2f",
+        "mode": "100644",
+        "type": "blob",
+        "status": "PASS"
+      },
+      {
+        "path": "README.md",
+        "bytes": 40263,
+        "literal_lf": 186,
+        "sha256": "d72c0c98e0fc3a7b635e984e10780ab8f91a499467a9a586a5e8a7b639ca0d76",
+        "git_blob": "1a787a5f8fffe32acce44f33430dd16608852a95",
+        "mode": "100644",
+        "type": "blob",
+        "status": "PASS"
+      },
+      {
+        "path": "input/README.md",
+        "bytes": 17284,
+        "literal_lf": 146,
+        "sha256": "da9cc3d9d424ddb66619e53cb64ce4673cc8d7c79bae52ea2ccbcaeb14bddb5b",
+        "git_blob": "f15604093ff7dfe2669b78e0e736111aa7bde22a",
+        "mode": "100644",
+        "type": "blob",
+        "status": "PASS"
+      },
+      {
+        "path": "output/batch-19.md",
+        "bytes": 11319,
+        "literal_lf": 177,
+        "sha256": "f4ac7e372d05dcf035f420bcf9c70571423c19e47a0677f887c02abf449e8e70",
+        "git_blob": "290d2c87c2f6f8de65fcdc28782fc532cb39d70b",
+        "mode": "100644",
+        "type": "blob",
+        "status": "PASS"
+      },
+      {
+        "path": "work/ledger.md",
+        "bytes": 110552,
+        "literal_lf": 645,
+        "sha256": "efe22a74cf939a4ce0205dd2680770eb747226a5ca3d5d0081e806a01f63a883",
+        "git_blob": "9d7f28472055d19b804977db210acc454c1c7e81",
+        "mode": "100644",
+        "type": "blob",
+        "status": "PASS"
+      },
+      {
+        "path": "work/mixed-envelope-capacity-bounds.md",
+        "bytes": 14273,
+        "literal_lf": 239,
+        "sha256": "eda20dfa5792e0ac75a8f9ed84056b2dcac4315dbac68c97f21ec7d481390c73",
+        "git_blob": "fae51cf77c23b866f732ae2cbf0a3a7ba0048a0b",
+        "mode": "100644",
+        "type": "blob",
+        "status": "PASS"
+      },
+      {
+        "path": "work/native-late-entropy-source-separation.md",
+        "bytes": 22431,
+        "literal_lf": 449,
+        "sha256": "c5d3187c9ccc389ed6d44b02d894931c7bf576a1986b23da9500dce71ebecd3c",
+        "git_blob": "abd0191be522147fce6f2a3a04bdc6153f17d2f0",
+        "mode": "100644",
+        "type": "blob",
+        "status": "PASS"
+      },
+      {
+        "path": "work/open-estimates.md",
+        "bytes": 82952,
+        "literal_lf": 1068,
+        "sha256": "5a6a01f928649eafe585ab337097545c61e2cfbbe8cd22b4eb5dc4156de4e695",
+        "git_blob": "573bef0da31ea9983c67c80808d345431d8e500e",
+        "mode": "100644",
+        "type": "blob",
+        "status": "PASS"
+      },
+      {
+        "path": "work/review-batch-19.md",
+        "bytes": 13487,
+        "literal_lf": 101,
+        "sha256": "f5f269c68f7e6bae7f55c9ba709202243cc01e7e6fdca8c121c846a4af4563ce",
+        "git_blob": "a4549c6d5303bdc44dedce98062c8e157a0b7287",
+        "mode": "100644",
+        "type": "blob",
+        "status": "PASS"
+      },
+      {
+        "path": "work/review-mixed-envelope-capacity-bounds.md",
+        "bytes": 16135,
+        "literal_lf": 140,
+        "sha256": "07dc79f866a67902b29d4e53e1b0601b2f7a78a450d07e76cf817ea9e3b8359d",
+        "git_blob": "31de650a54d22a1bbcdac7987c1af8452b27905d",
+        "mode": "100644",
+        "type": "blob",
+        "status": "PASS"
+      },
+      {
+        "path": "work/review-native-late-entropy-source-separation.md",
+        "bytes": 11056,
+        "literal_lf": 95,
+        "sha256": "de7ff9f2b4558c4cd8a74fd1346020d6a87af0a42e7bf4b139e30b5d9d58ecbc",
+        "git_blob": "6fa568e628b8a00cc8d88b1c6a70c94038803da9",
+        "mode": "100644",
+        "type": "blob",
+        "status": "PASS"
+      }
+    ]
+  },
+  "nested_owned_binding_checks": {
+    "count": 29,
+    "status": "PASS",
+    "method": "Recursively inspected source JSON objects with an existing owned relative path and identity fields, including proof main/review, report main/review, 12 unchanged owned inputs and integrity artifacts. All declared identity fields matched actual bytes; old owned input identities also belong to the 430 preserved baseline files.",
+    "historical_and_external_boundary": "Historical references or peer paths without local owned path are not silently treated as current owned bindings. No self-hash requested or inserted."
+  },
+  "submission_scope": {
+    "before_audit_blobs": 442,
+    "after_audit_blobs": 443,
+    "directories": 6,
+    "total_owned_recursive_entries_after_audit": 449,
+    "old_baseline_blobs": 435,
+    "preserved_old_blob_mode_type_count": 430,
+    "old_modifications": 5,
+    "additions_including_audit": 8,
+    "changed_paths_count": 13,
+    "deletions": [],
+    "unauthorized_existing_changes": [],
+    "unexpected_new_paths": [],
+    "directory_paths_and_types": "Exactly the same six directories; no additions or deletions. Changed directory tree object hashes are expected consequences of changed children.",
+    "changed_paths": [
+      {
+        "path": "ENTRY.md",
+        "change": "modified",
+        "mode": "100644"
+      },
+      {
+        "path": "README.md",
+        "change": "modified",
+        "mode": "100644"
+      },
+      {
+        "path": "input/README.md",
+        "change": "modified",
+        "mode": "100644"
+      },
+      {
+        "path": "work/ledger.md",
+        "change": "modified",
+        "mode": "100644"
+      },
+      {
+        "path": "work/open-estimates.md",
+        "change": "modified",
+        "mode": "100644"
+      },
+      {
+        "path": "input/batch19-source.json",
+        "change": "added",
+        "mode": "100644"
+      },
+      {
+        "path": "output/batch-19.md",
+        "change": "added",
+        "mode": "100644"
+      },
+      {
+        "path": "work/mixed-envelope-capacity-bounds.md",
+        "change": "added",
+        "mode": "100644"
+      },
+      {
+        "path": "work/native-late-entropy-source-separation.md",
+        "change": "added",
+        "mode": "100644"
+      },
+      {
+        "path": "work/review-batch-19.md",
+        "change": "added",
+        "mode": "100644"
+      },
+      {
+        "path": "work/review-mixed-envelope-capacity-bounds.md",
+        "change": "added",
+        "mode": "100644"
+      },
+      {
+        "path": "work/review-native-late-entropy-source-separation.md",
+        "change": "added",
+        "mode": "100644"
+      },
+      {
+        "path": "input/batch19-source-binding-audit.json",
+        "change": "added",
+        "identity": "Self-excluded; audit byte identity is delivered separately to root.",
+        "mode": "100644"
+      }
+    ]
+  },
+  "markdown_relative_links": {
+    "status": "PASS",
+    "documents_checked": 11,
+    "relative_link_instances": 505,
+    "existing_local_instances": 503,
+    "planned_audit_self_destinations": 2,
+    "remote_path_exceptions": 0,
+    "fragments": 0,
+    "unresolved_other_destinations": [],
+    "method": "Inspected all new and modified Markdown. Removed fenced and inline code; parsed inline destinations with balanced parentheses and angle destinations plus reference definitions; skipped URL schemes, percent-decoded and resolved relative paths. No URLs fetched merely for link checking.",
+    "planned_destinations": [
+      {
+        "from": "README.md",
+        "destination": "input/batch19-source-binding-audit.json"
+      },
+      {
+        "from": "input/README.md",
+        "destination": "batch19-source-binding-audit.json"
+      }
+    ],
+    "final_write_resolution": "Both planned destinations refer to this single audit path. Its successful creation resolves them without editing their Markdown sources."
+  },
+  "json_parse_checks": {
+    "status": "PASS",
+    "new_repository_json_files": [
+      "input/batch19-source.json",
+      "input/batch19-source-binding-audit.json"
+    ],
+    "count": 2,
+    "scratch_json_read_and_decoded": [
+      "batch19-baseline.json",
+      "batch19-peer-intake.json",
+      "batch19-late-intake.json",
+      "batch19-late333-intake.json"
+    ],
+    "method": "Decoded existing JSON using Python json. Constructed and round-tripped the audit object before writing; final bytes parsed immediately after write. No mathematical computation implied."
+  },
+  "raw_source_identity_checks": {
+    "primary_checkpoint": "d6e49bf6cbf0a49368a5a4377ae7918d8b62261c",
+    "late_checkpoint": "2f7d2bc576685074d4002ebfeace05434dacd59c",
+    "fields_checked": [
+      "bytes",
+      "literal_lf or lf",
+      "sha256",
+      "git_blob",
+      "exact cached URL when present"
+    ],
+    "primary_cached_raws": [
+      {
+        "key": "PC",
+        "bytes": 29024,
+        "git_blob": "84a716901fed75343f73772d5a6297ea49f769b0",
+        "status": "PASS"
+      },
+      {
+        "key": "PC_review",
+        "bytes": 14552,
+        "git_blob": "604dddbf90598adc924a10432563b40395985c37",
+        "status": "PASS"
+      },
+      {
+        "key": "NP",
+        "bytes": 27929,
+        "git_blob": "8dc8f628fd6fa2c43707e0d29645d638d53ac6fd",
+        "status": "PASS"
+      },
+      {
+        "key": "PH",
+        "bytes": 29481,
+        "git_blob": "89f4a6b2e87f5dba506a8d675fbd7e40c6a9ecc4",
+        "status": "PASS"
+      },
+      {
+        "key": "SR",
+        "bytes": 29883,
+        "git_blob": "4ea05ef25c6de8851f465e191bbe4da0d314fa91",
+        "status": "PASS"
+      },
+      {
+        "key": "SR_review",
+        "bytes": 28449,
+        "git_blob": "110e760180c68a8ea3babbb2f7f0b031873f6563",
+        "status": "PASS"
+      }
+    ],
+    "late_cached_raws": [
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/even-source-six-core-batch18.md",
+        "git_blob": "7a425908f5f398ee7a691d8102ae9400ac422122",
+        "bytes": 16592,
+        "status": "PASS"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/mixed-native-natural-plane-process.md",
+        "git_blob": "a2261ae21e0cb1f0cca4e7bab0bb2384f983aad7",
+        "bytes": 33835,
+        "status": "PASS"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/localized-source-extinction-clock.md",
+        "git_blob": "0a9aab05b2cf9df2afea8df3e56ef6b8ac41bb39",
+        "bytes": 25120,
+        "status": "PASS"
+      }
+    ],
+    "late333_intake_equality": "source.postfreeze_late_333 exactly matches the independently saved batch19-late333-intake.json; both named raw Markdown caches reproduce their declared byte identities.",
+    "late334_source": "Raw body in batch19-late-intake.json matches source.postfreeze_late_scope_screen.sources[0] on all byte identity fields and exact URL.",
+    "boundary": "These are local raw-cache identity comparisons, not new semantic proof reads or new remote ref/tree observations. Peer file modes are declared remote source metadata and not inferred from cache file executable bits."
+  },
+  "proof_and_report_binding": {
+    "IB": {
+      "main": "work/mixed-envelope-capacity-bounds.md",
+      "review": "work/review-mixed-envelope-capacity-bounds.md",
+      "authors": [
+        "root",
+        "peer_survey_b"
+      ],
+      "reviewer": "peer_survey_a",
+      "verdict": "PASS",
+      "role_boundary": "Nonauthor but nonblind. Reviewer authored the previously published RC input; no authorship of the IB derivations."
+    },
+    "NE": {
+      "main": "work/native-late-entropy-source-separation.md",
+      "review": "work/review-native-late-entropy-source-separation.md",
+      "author": "concurrency_audit",
+      "reviewer": "peer_survey_b",
+      "verdict": "PASS",
+      "role_boundary": "Nonauthor but nonblind. Reviewer previously participated in FNC/NPG; not represented as a new independent audit of that whole ancestry."
+    },
+    "report": {
+      "main": "output/batch-19.md",
+      "review": "work/review-batch-19.md",
+      "author": "root",
+      "reviewer": "concurrency_audit",
+      "verdict": "PASS",
+      "role_boundary": "Report reviewer authored NE; report review is not relabeled an independent review of NE. NE has B's separate mathematical review."
+    },
+    "identity_lookup": "All six current main/review identities are recorded exactly in artifact_checks.results and nested source bindings. Source/report pair points to the current batch19 report hash f4ac7e372d05dcf035f420bcf9c70571423c19e47a0677f887c02abf449e8e70.",
+    "structural_audit_boundary": "This integrity audit is not an additional independent mathematical vote on either proof or on the report."
+  },
+  "reading_scope_checks": {
+    "status": "PASS; declared boundaries remain explicit.",
+    "direct_read_for_this_integrity_audit": "Entire batch19-source.json; entire NE review and entire report review for binding/roles/scope; NE lines 375–449 for its declared ancestry and limits; report opening through line 85 to verify the formula-reference correction. IB main and review were already fully read/written in this agent's immediately preceding nonauthor IB review. This does not claim a new complete semantic reading of NE.",
+    "IB_peer_direct_scope": "Matches this agent's completed IB review: PC §§6–8; PC_review §§4–6; NP opening and §§1–3; SR §§1–4 plus §7; SR_review §§2–6 plus §8. Raw cache identity verification does not enlarge those ranges. PH was not a mathematical premise.",
+    "NE_author_scope_consistency": "NE source table matches manifest: PC §§6–9; NP opening LF1–80, §§3–4 LF154–274 and provenance LF451–477; RC/TI/NPG/FNC at declared inherited/reread depths. Defect source-query-spatial-spread is recorded as author full-main scope-only comparison, not a theorem premise.",
+    "delegated_read_claims": "Root and other reviewers' full or partial source reads are attributed to those named readers. This audit checks recorded consistency, not a claim that this auditor personally repeated all their reading.",
+    "late_scope": "The saved late333 intake records B's full main-only MNP/XC screening, with separate reviews/ancestry unread; root's late334 full-main screen is scope-only and does not adopt its finite theorem. Both retain d6e49 as the mathematical checkpoint.",
+    "additional_defect_identity_boundary": "The source-query-spatial-spread blob is attributed to the NE author's recorded read; its raw body was not among this task's supplied raw caches and was not independently reread/fetched in this integrity audit. It is a scope-only nonpremise, not one of the 11 artifact bindings.",
+    "historical_execution_boundary": "Earlier source/checker executions are not counted as batch19 author/reviewer runs. The current source states zero mathematical author/reviewer/legacy/simulation runs, consistent with the frozen proof/review execution statements."
+  },
+  "execution": {
+    "new_mathematical_program_runs": 0,
+    "old_checker_reruns": 0,
+    "simulations": 0,
+    "source_search_expansions": 0,
+    "allowed_write_only": "input/batch19-source-binding-audit.json",
+    "frozen_other_files_modified_by_auditor": false,
+    "final_freeze": "After this audit file is created and its own parse/hash reported, this auditor makes no further file writes. Root performs the final candidate-tree and remote publication gate."
+  },
+  "self_binding_policy": "This audit intentionally contains no hash of itself. Its actual final bytes/LF/SHA256/Git blob are sent separately to root for the final candidate-tree gate. The complete old/current tree and full link-instance dump are not duplicated here.",
+  "prepublication_correction": {
+    "path": "work/review-batch-19.md",
+    "location": "Section 2, first paragraph",
+    "original_reference": "B19.2 是 IB9",
+    "corrected_reference": "B19.2 是 IB14",
+    "status": "Corrected by the report reviewer before publication; no outstanding reference-label issue.",
+    "incremental_verification": "Auditor checked exactly one occurrence and reversed this replacement to recover the previous review SHA256 aded242cbf62cfd3d07ce5692488393b5ad595719616532b2095d8f1805d7183. New review and rebuilt source match the final identities above; all 29 nested owned bindings match the saved current-file snapshot with just these two identity updates.",
+    "scope": "No formula or proof changed. Earlier full submission-range/link/JSON/raw-source checks retained; no mathematical or full-tree audit rerun."
+  }
+}

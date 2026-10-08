@@ -1,5 +1,11 @@
 # Input
 
+## 第十九批来源与核验
+
+[batch19-source.json](batch19-source.json) 从已发布并完整回读的 d6e49bf6cbf0a49368a5a4377ae7918d8b62261c 接续，记录 IB／NE 的完整作者稿与非作者独审身份、实际来源读取范围、报告与导航绑定。基础模型和原问题不变，其他 unit 只读；PC／NP 的原 native 路径机制与 RC／SR 的 complete 能量机制分别保留归属。
+
+[batch19-source-binding-audit.json](batch19-source-binding-audit.json) 是该 source 的独立文件范围、身份及链接核验。新结论为解析证明，本批数学程序执行数为零；hash、JSON 与 Git tree 核验不计作数学实验。只读 ref/tree 状态不能证明旧后台终止或恢复旧会话的未发布内容。
+
 ## Authority
 
 `problem.md` 保留完整指定命题、Precision A 与 Scope。`upstream/problem.md` 是仓库题档的逐字快照，含背景、文献状态与范围说明。题面与 Owner 的本轮指令定义目标；背景判断与其他 unit 的推导均需独立判断。
