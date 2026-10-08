@@ -10,6 +10,8 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ### Current continuation: batch 63
 
+Publication completed: research commit **197879e49da25acaa8933e7b2a95086f1f24e847**, tree **79e80d87951faeeacb3e901075aa46270c47c9fc**. All **12 changed files /1,258,016 bytes** matched in complete actual-commit readback at **2026-10-08 13:01:12 UTC**. The full tree audit found **826 own files** and preserved all 10 intervening peer commit(s)' 75 changed paths. See the [publication receipt](output/batch63-publication.json). This subsequent two-file handoff is verified separately after writing.
+
 Research date: 2026-10-08 UTC. Resume actual batch62 research **456e79d7e1481c766cd131cf5f619b15e44b152f** and handoff **c59f67ce98a0957a00096e26ed4029b4907c80fa**, tree **98aa4f0bbfa46e753609dbd778ab8ab8f3ef3c78**, with **819 own files**. All 12 research bodies /1,267,742 bytes matched at 12:29:26 UTC; both handoff bodies /142,395 bytes matched at 12:29:40 UTC. Three intervening peer commits and 40 paths were preserved. The [resumption](input/batch63-resumption.md) uses this actual state.
 
 The [ED fourth-difference bound](work/fourth-cumulant-deletion-difference-bound.md) and [complete nonauthor review](work/review-fourth-cumulant-deletion-difference-bound.md) prove a finite dimension-free estimate. If \(S,T_C\) are the original and zero-embedded deleted weighted covariance matrices, \(B_C=S-T_C\), \(\Gamma_C=\operatorname{Tr}B_C^2\), and \(D_C\) is the difference of their negative fourth-cumulant tensors, then
