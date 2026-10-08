@@ -2,6 +2,26 @@
 
 Audit date: 2026-10-06. Repository snapshot: **f0b3f4bdf6165b10c6b543626709258e0f2dc13d**. Existing research units were read only. This report is an input audit, not a certification of every inherited proof or a solution of the original problem.
 
+## Batch 78 — exact source scope for COT, MPO and VSE
+
+See the [complete source index](../input/batch78-source-index.json) and [resumption](../input/batch78-resumption.md). The baseline is actual handoff d74f1f87391f6866883efc0ce256d6f0271aca89; five complete overviews were checked at22:11:32 and the original problem was freshly reread. No unpreserved old-session content was assumed saved.
+
+**COT** adopts the actual NKO/PFI/HPC/SMR spectral and source results, the actual VPR dominated-source interface, all-label fourth comparison and original RLS random-layer theorem at their stated scopes. Its new comparison, continuation, cross-source polarization, positive variance for all admitted positive sources and same-law joint thin/rich event are independently reviewed. Source laws, rate normalization, fixed-strength limits and the single-mass exception are explicit. The complete review preserves each actual whole or selected repository/primary reading scope.
+
+**MPO** adopts the actual TDC bulk process and plane trace. Root freshly checked Li selected223–374, Fitzsimmons–Pitman215–338 and403–550, and CFY3862–3946. The reviewer independently checked the same primary selections and actual canonical TDC1–168/OCL1–111. These are selected-source checks, not full-paper/book audits. Root supplies the new sampled-path, multi-plane PCAF, full-trace and layer-estimator proof. Earlier TDC/OCL authorship of the MPO reviewer is disclosed.
+
+MPO's raw line268 overextended the scope credited to OCL. The complete review required one exact replacement limiting that attribution to the original centered plane with its prescribed Gaussian weight and assigning the other affine-plane marginals to MPO. The immutable raw is unchanged; the canonical and map incorporate the complete reviewer-specified sentence. All36 displays and every other mathematical statement are preserved. This remains source-scope1 after implementation.
+
+**VSE** adopts HPC's critical density through its actual reconstructed passage, the base two-point regularity MMS comparison, exact double-vacuum singleton switching, natural-plane SQ calibration, and RLS's rate definitions. Its true infinite-current passage retains the established completion chain. Its new translated Gaussian plane/bulk estimates and original conditional multiple-seed bounds are complete analytical arguments. SPC9 is separately credited as a stronger full-component completion interface under a different first-component record; its later capacity optimization is not falsely described as freshly audited.
+
+VSE authors are hpc_author_sanity and root; capacity_boundary_research is its sole complete independent reviewer. COT authors are batch71_recovery and hpc_author_sanity with root interface contribution; its independent reviewer is capacity_boundary_research. MPO is solely root-authored and independently reviewed by batch71_recovery. The child's older SMR review remains historical and distinct. Root full reads are author-side checks, not additional independent reviews.
+
+The VSE final-review append separately clarifies that ID is unit3.3.3's manuscript, while retaining the raw review's adopted-source wording as history; this review-ledger clarification does not change VSE's author mathematics/source0/0 verdict. The source index keeps complete actual raw author and raw review bodies, exact reversible maps, full final-review prefix checks, raw-save/readback histories and precise role boundaries. All85 displays are preserved. Artifact digest/link/guard programs supply preservation evidence only; no numerical mathematical experiment was performed.
+
+The [Forum intake](../input/batch78-forum-update.json) retains the freshly read README, two new complete comments, fresh prepost thread/main checks and the unique verified own post. Its links were to published76–77; COT was explicitly still unpublished at that posting time. Peer comments alone are not adopted as complete manuscript proofs. No peer files were changed or replies awaited.
+
+The actual pending VSA author raw and its preservation record are retained for the next natural batch, separately from this batch's three adopted proofs. Its later review and proposed count estimate do not become COT/MPO/VSE premises. Original conformal-limit status remains OPEN.
+
 ## Batch 77 source audit — actual spectral, trace and native-law scopes
 
 The [TDC](unconditional-plane-dirichlet-compatibility.md), [OCL](natural-plane-common-occupation-law.md) and [SMR](spectral-mass-plane-prediction-rigidity.md) proofs use the actual NKO/PFI covariance objects, with HPC/HPS paying the stated microscopic linear-energy interface. Full radiality is imported from the base arbitrary-tangent theorem only after PFI verifies its actual hypotheses; cubic invariance by itself is not treated as rotational invariance. TDC's normal-fiber compactification proves the positive global Stieltjes representation and retains the possible zero mass.

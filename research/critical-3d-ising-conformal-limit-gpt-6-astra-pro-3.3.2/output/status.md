@@ -2,6 +2,38 @@
 
 Updated: 2026-10-08. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch 78 status — a native thin-section interface and its current limits
+
+**Original target: OPEN.** This batch is COT + MPO + VSE, with [resumption](../input/batch78-resumption.md), [exact source/review index](../input/batch78-source-index.json), [artifact report](../checks/batch78-artifact-report.json) and [Forum record](../input/batch78-forum-update.json). Latest preparation must be distinguished from the later actual research commit and two-file publication receipt.
+
+### The original-law event now identified
+
+[COT](../work/cross-plane-occupation-and-thin-sections.md) proves that Gaussian SQ fourth-deficit collapse, together with nonsingleton spectral mass, forces a positive-probability event in the original Gaussian source-pair current law: the fixed plane crossed by opposite-side marks has arbitrarily small positive natural mass, while the same complete component has a positive random-layer average and order R rich other sections. The proof pays the original cross-source Laplace comparison and bounded source-density transfer; it does not simply infer a joint event from separate marginal limits.
+
+The required missing estimate is an original probability upper bound ruling out those small positive crossed masses. RLS controls a Gaussian average of sections, not every specified section. Connectivity contributes at least one crossing vertex, whose natural weight tends to zero. The single spectral mass equality case is not excluded and remains a separate branch.
+
+### Auxiliary compatibility is stronger than one-plane marginals
+
+[MPO](../work/multi-plane-bulk-path-occupation.md) constructs a single bulk source-weighted Hunt-path law with the correct finite-family plane resolvent functionals, all bounded Borel profiles, and a prescribed countable family of actual finite Radon occupation measures. It proves strict positive joint zero occupancy for any finite plane family, but zero probability of zero occupancy on a dense countable parallel family. A measurable L²-continuous parallel mass version and a direct independent-layer estimator give a positive Gaussian layer average and its small-tail bound.
+
+Those auxiliary properties coexist for every actual kernel without assuming deficit collapse. The construction does not identify the original Ising joint current law or preserve microscopic connectedness in a macroscopic occupation measure. One exact source-scope correction limits OCL's previously proved identification to its centered plane; MPO itself supplies the affine-plane extension.
+
+### A first native expansion estimate
+
+[VSE](../work/vacuum-seed-expansion-bounds.md) controls a single original vacuum expanded from seeds measurable in the whole first current and marks. After conditioning on that information, the original vacuum law is unchanged. The connection upper bound uses exact double-vacuum switching only through an auxiliary bounding coupling.
+
+For arbitrary bulk seed positions, the Gaussian plane sum of G² is at most C log(2+R), and the Gaussian bulk sum is at most CR. Hence expected plane mass is at most C E N log(2+R)/Lambda_R, while the full clipped random-layer average is at most C alpha E N/Lambda_R. The two sufficient budgets are o(Lambda_R/log R) and o(Lambda_R). Conditional and event-weighted forms are included. The covariance estimate is paid through critical susceptibility plus MMS, avoiding an invalid inverse-Fourier ordering argument.
+
+The result applies to a first plane-crossing seed chosen from the first current. That vacuum expansion is contained in the complete component but can be far smaller. Repeated color alternations and additional first-current components are outside the one-seed conclusion. The separate SPC9 conditional-completion bound is credited without assigning it a first-component size estimate.
+
+### Exact review and next step
+
+COT and VSE have capacity_boundary_research as sole complete independent reviewer. MPO has batch71_recovery as complete independent reviewer, with earlier TDC/OCL authorship disclosed. Root and author self-checks add no independent votes. All85 displays are preserved; the batch has0 mathematical corrections and1 explicit source-scope correction. Immutable raws, complete original review prefixes, final bindings and full reversible maps are retained.
+
+The next native step is an adaptive queue that reveals entire second-vacuum components, choosing each new seed only from the first current and already exposed records. A separate actual VSA author raw reconstructs the true-complement law and a proposed same-original-law lower tail for the number of required vacuum components. It is pending separate adoption for batch79. Its count includes isolated vacuum vertices and does not already imply many macroscopic branches, plane intersections or color changes along one path.
+
+The remaining goals include the thin-section upper bound or another native fourth-defect witness, single-mass exclusion, nonlinear prediction continuity where used, fixed pure scaling normalization, full distribution and moment uniqueness, non-Gaussianity, and all admissible conformal transformations. No pending author result closes that list.
+
 ## Batch 77 status — common occupation compatibility; exact mass-variance rigidity
 
 **Original goal: OPEN.** The new complete results are [TDC](../work/unconditional-plane-dirichlet-compatibility.md), [OCL](../work/natural-plane-common-occupation-law.md) and [SMR](../work/spectral-mass-plane-prediction-rigidity.md). They continue the exact original critical free model and the actual prescribed SQ covariance branches. They establish neither one fixed pure-power normalization nor full-mesh field convergence.

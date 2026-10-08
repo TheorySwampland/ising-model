@@ -1,5 +1,23 @@
 # Reproducible finite mathematical checks
 
+## Batch 78 — complete proof reviews and exact preservation
+
+The [artifact report](batch78-artifact-report.json) concerns whole-content identities, reversible maps and links. The independent mathematical evidence is the complete [COT review](../work/review-cross-plane-occupation-and-thin-sections.md), [MPO review](../work/review-multi-plane-bulk-path-occupation.md), and [VSE review](../work/review-vacuum-seed-expansion-bounds.md), preserved with their actual raw prefixes in the [source index](../input/batch78-source-index.json).
+
+| Manuscript | Full raw scope | Complete nonauthor reviewer | Required corrections |
+|---|---:|---|---|
+| COT | 457 LF;32 complete displays | capacity_boundary_research | Mathematical0; source0. |
+| MPO | 392 LF;36 complete displays | batch71_recovery | Mathematical0; source-scope1, exact OCL-centered-plane qualification. |
+| VSE | 233 LF;17 complete displays | capacity_boundary_research | Mathematical0; source0. |
+
+COT's review covers source domination, zero sources, all-label budgets, fixed-strength continuation, ordered cross-source polarization, positive spectral variance, relative-open Portmanteau, one-way density transfer, original RLS joint event and the explicitly nonprobabilistic connector example. MPO's covers true terminal-weight insertion, PCAFs and exceptional sets, complete energy trace, Fourier faithfulness, repeated labels, finite-union residual, L²/measurable versions, Bochner recovery and the exact random-plane trial. VSE's covers original independence after first-current conditioning, genuine pointwise IR through MMS, both translated Gaussian convolutions, fixed-current passage and separate SPC9 credit.
+
+The same complete reviewers bind the actual canonical bodies, full maps and unchanged actual review prefixes. All85 display blocks are byte-identical. MPO raw line268 is the sole source replacement and remains separately counted; its history/navigation appends are separate operations. No mathematical normalization or law has changed. VSE's final review also explicitly clarifies one review-ledger ownership phrase: the ID dependency belongs to unit3.3.3. This is separate from author-source correction counts and leaves its original review prefix unchanged.
+
+Root's full readings and map checks are author-side verification, not added independent votes. Selected primary passages and full repository-source readings remain separately identified. No mathematical simulation, current enumeration or numerical proof program was run. The pending next-batch VSA raw, if read for preservation, is not included as an adopted fourth proof or an extra review in these totals.
+
+The final publication routine freshly guards every own and instruction-named leaf, preserves all undeclared peer leaves, and performs one nonforce expected-parent update followed by complete changed-body readback. Its completed receipt belongs in the later handoff; preparation booleans are not a publication claim. The [original target](../input/problem.md) remains OPEN.
+
 ## Batch 77 — complete form, occupation and rigidity audits
 
 The [artifact report](batch77-artifact-report.json) and [source index](../input/batch77-source-index.json) distinguish analytical reviews from object identity checks. The exact TDC/OCL/SMR author manuscripts have **276/347/293 literal LF**, respectively, and **24/28/21 complete display blocks**. Each entire manuscript, its unnumbered proof and its source/scope ledger has one complete nonauthor mathematical review. The same reviewer then binds the exact canonical and reversible map while retaining the separately actual complete raw-review prefix.

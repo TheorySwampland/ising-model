@@ -2,7 +2,27 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: 77 — plane occupation compatibility and spectral prediction rigidity
+## Latest research batch: 78 — thin sections, common multi-plane occupation and vacuum seed bounds
+
+This continuation connects a precise native obstruction with an auxiliary compatibility theorem and a new original-current estimate. See the [complete resumption](input/batch78-resumption.md), [source index](input/batch78-source-index.json), [artifact report](checks/batch78-artifact-report.json) and [Forum update](input/batch78-forum-update.json). The original problem remains open.
+
+| Result | What is proved | Additional hypothesis and remaining boundary |
+|---|---|---|
+| [COT](work/cross-plane-occupation-and-thin-sections.md) / [review](work/review-cross-plane-occupation-and-thin-sections.md) | The cross-source occupation law has a spectral-variance zero atom; the original component consequently has a positive-probability thin crossed section together with many other rich sections. | Requires the same Gaussian SQ's deficit collapse and a nonsingleton spectral mass measure. The original small-positive-section upper bound and the single-mass branch remain unproved. |
+| [MPO](work/multi-plane-bulk-path-occupation.md) / [review](work/review-multi-plane-bulk-path-occupation.md) | One source-weighted bulk path produces all finite-family plane occupations, positive finite-family zero atoms, a measurable parallel mass field, dense recovery and random-layer anti-concentration. | Auxiliary theorem for every actual kernel, without deficit collapse. No identification of the original joint current limit or preservation of nearest-neighbor path geometry. |
+| [VSE](work/vacuum-seed-expansion-bounds.md) / [review](work/review-vacuum-seed-expansion-bounds.md) | Original independent-vacuum expansions from N first-current-measurable seeds have plane expectation at most C N log R/Lambda_R and whole clipped layer expectation at most C alpha N/Lambda_R. | Seeds cannot inspect the vacuum being expanded. These are upper bounds for a specified subcomponent, not the missing lower mass of the complete two-color component. |
+
+COT pays the dominated-source and zero-source conventions before polarizing f, its reflection and f+g at the same natural rate. Small-strength spectral-measure identification extends to every fixed positive strength. Its source density transfer is one-directional and retains the original conditional current kernel. Taking scale and hard observation in opposite orders is not justified.
+
+MPO pays the actual PCAF and complete trace domains. Ordered terminal-weight insertions are performed at the true lifetime; the selected time is not a stopping time. Repeated plane labels refer to the same occupation. Every fixed finite plane family may be zero even while the Gaussian layer average is positive. Thus adding these compatible auxiliary facts cannot alone exclude the Gaussian candidate. The one required source-scope correction assigns only the original centered-plane marginal to OCL and assigns the additional affine-plane construction to MPO.
+
+VSE first derives an actual pointwise covariance bound from positive Fourier averaging plus MMS. Its single-vacuum connection event is bounded using an additional vacuum solely as an auxiliary coupling. Plane and bulk Gaussian convolutions are uniform over arbitrarily distant seeds. The latter removes the logarithmic loss after division by the normal layer-prior normalization. The existing stronger SPC9 completion interface is credited with its distinct conditioning; no native first-component size bound is invented.
+
+All three manuscripts have complete nonauthor reviews and exact final bindings; all85 mathematical displays survive canonicalization. COT and VSE require no mathematical or source correction; MPO requires one explicit source-scope correction and no mathematical correction. Complete frozen author/review bodies, both-direction maps and actual later readbacks are preserved.
+
+Separate next-batch author work studies adaptive complete vacuum reveals and the intrinsic number of such components in the original full marked component. Its actual pending raw is retained in the source index without being adopted as a fourth theorem here. The final target still requires a pure exponent and fixed normalization, full real-mesh convergence and moments, non-Gaussianity, OS/clustering, and full Möbius covariance.
+
+## Previous research batch: 77 — plane occupation compatibility and spectral prediction rigidity
 
 The [TDC theorem](work/unconditional-plane-dirichlet-compatibility.md) proves that every actual NKO/PFI SQ covariance kernel supplies the full source-transformed plane Dirichlet form, independently of any fourth-defect-collapse assumption. The original-kernel radial Stieltjes representation, true plane trace, closed-generator inverse and positive-source excessivity are paid explicitly. This answers the compatibility question left by [ICM](work/occupation-laplace-dirichlet-factor.md); it does not assume its joint-Laplace premise.
 
