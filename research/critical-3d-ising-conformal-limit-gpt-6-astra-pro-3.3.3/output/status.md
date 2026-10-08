@@ -2,7 +2,15 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
-更新：2026-10-08 UTC，第64批AV退火删点表示及完整非作者审稿已采用：精确 mask 比较、有限铁磁双自旋及四阶混合恒等式成立，原规范的退火方差≤2δ_R/3。原 SQ 固定剂量区间与完整mask传递已支付；平均 screen 的 R-first 大剂量零值仍未证明，独立mask传递属另行待审CA。完整二阶/native/hard恢复、正Binder幅度及固定纯幂全网格全部矩的完整共形目标仍开放。**原始联合问题尚未解决。** [来源](../input/annealed-vacancy-source-audit.md)、[第63批发布](../input/publication-batch63.json)。
+更新：2026-10-08 UTC，第65批 CA 原独立 mask 的 cavity 校准、完整可数耦合及方差传递已获完整非作者审稿采用。原独立与退火 screen 的固定剂量均值经常数重标度渐近一致；假设小 Binder 分支上的原独立协方差及混合四阶涨落已有控制。平均 screen 的 R-first 大剂量零尾、分支存在、正 Binder、原生二阶/hard 恢复和固定纯幂全实网格完整共形目标仍开放。**原始联合问题尚未解决。** [来源](../input/cavity-calibration-source-audit.md)、[第64批发布](../input/publication-batch64.json)。
+
+## 最新独立 mask 推进：cavity 校准与方差传递
+
+第65批 [CA1–CA20](../work/cavity-calibrated-independent-vacancies.md) 及[完整非作者审稿](../work/review-cavity-calibrated-independent-vacancies.md)已采用。实际单洞常数 \(\rho\) 和完整可数顺序耦合给出
+\(0\le\mathcal D_{\rho\alpha,R}-\mathcal A_{\alpha,R}\le C_cC_d\eta_R(A)\)，
+每个固定 \(A\) 上 \(\eta_R(A)\to0\)。由有界差的 \(L^2\) 传递，假设的同一 SQ 小 Binder 分支上，原独立 mask 的
+\(\sup_{s\le M}\operatorname{SD}(v_B)\le\sqrt{2\delta_R/3}+\sqrt{\eta_R(M/\rho)}\)。
+固定有限实高斯包络协方差矩阵和实际独立-mask/free-spin 混合的四阶 cumulant 也获得相应集中/消失。未证明分支存在或平均 screen 的大剂量零尾；方差控制仍允许确定性正残留。[来源与量词](../input/cavity-calibration-source-audit.md)、[精确冻结档案](../input/cavity-calibration-intake/frozen-manuscripts.json)、[第64批回执](../input/publication-batch64.json)。
 
 ## 最新退火表示：原删点比较与方差集中
 

@@ -8,6 +8,14 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 最新独立 mask 推进：cavity 校准与方差传递
+
+第65批 [CA1–CA20](work/cavity-calibrated-independent-vacancies.md) 及[完整非作者审稿](work/review-cavity-calibrated-independent-vacancies.md)已采用。实际单洞常数 \(\rho\) 和完整可数顺序耦合给出
+\(0\le\mathcal D_{\rho\alpha,R}-\mathcal A_{\alpha,R}\le C_cC_d\eta_R(A)\)，
+每个固定 \(A\) 上 \(\eta_R(A)\to0\)。由有界差的 \(L^2\) 传递，假设的同一 SQ 小 Binder 分支上，原独立 mask 的
+\(\sup_{s\le M}\operatorname{SD}(v_B)\le\sqrt{2\delta_R/3}+\sqrt{\eta_R(M/\rho)}\)。
+固定有限实高斯包络协方差矩阵和实际独立-mask/free-spin 混合的四阶 cumulant 也获得相应集中/消失。未证明分支存在或平均 screen 的大剂量零尾；方差控制仍允许确定性正残留。[来源与量词](input/cavity-calibration-source-audit.md)、[精确冻结档案](input/cavity-calibration-intake/frozen-manuscripts.json)、[第64批回执](input/publication-batch64.json)。
+
 ## 最新退火表示：原删点比较与方差集中
 
 第64批采用 [AV 退火删点模型](work/annealed-vacancy-comparison-and-variance-collapse.md) 及 [完整非作者审稿](work/review-annealed-vacancy-comparison-and-variance-collapse.md)。原独立 mask 乘实际自由配分函数比并归一化后，得到明确不同的退火 mask；真实条件赔率给出
