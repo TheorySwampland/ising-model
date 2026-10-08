@@ -8,6 +8,31 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 最新完整五次结果：同一 mask 的三次消去项已受控
+
+[QF](work/full-mask-quintic-budget.md)和[完整非作者复核](work/review-full-mask-quintic-budget.md)在原始临界 Ising state、原 rational 独立 Gaussian-profile bulk mask 中，对任何确定非负可和 spin-linear target 证明
+
+\[
+0\le E_B(\|P_{\le5,B}X\|^2-\|P_{\le1,B}X\|^2)
+\le CV_X[\alpha^3(1+\varepsilon_N)+\alpha^2N/\lambda_N],
+\quad0<\alpha\le\alpha_0,\ N\ge N_0.
+\]
+
+这是共同全实尺度尾部的完整≤5优化界；在 $N/\lambda_N\le\alpha\le\alpha_0$ 为 $O(\alpha^3V_X)$，包含 $\alpha=N^{-1/4}$。任意小强度仍有明确的重复指标余项。本定理不要求同Gaussian目标、SQ记录或纯幂相关；本批估计尚未给出完整后验或α⁵完整增益，新peer CJ正另行核查其空间损失。
+
+[AP](work/appell-schur-layer-budget.md)及其[单独非作者审查](work/review-appell-schur-layer-budget.md)从同一law的形式Appell半差分与原good-row gap得到synthesis范数平方 $d!g_0^{-d}$。[FI](work/peer-fifth-response-and-appell-interface.md)将其用于peer FS完整消去项，逐mask给
+
+\[
+\|S_3^{-1/2}H_{35}\|_{\rm op}^2\le120g_0^{-5},
+\qquad\|H_{35}^{\mathsf T}S_3^{-1}r_3\|^2\le120g_0^{-5}\Delta_{3,B}.
+\]
+
+这一步保留全部三次回归，配合DS、FC和一次坏mask成本完成QF。FS在79d34fb4已独立先公开同一六点cut及15模式直接预算，本unit没有独占来源或优先性主张；本批新闭合点为上述完整修正界。Appell跨次数不正交，不能省去真正Schur优化。
+
+[DI](work/complete-mask-degree-response-intake.md)／[审稿RDI11](work/review-complete-mask-degree-response-intake.md)保留完整forced-mask响应接口，并给实际 $\sum_k\mathcal R_k/(k!g_0^{-k})\le\min(1,\alpha)V_X$。其权重不够控制所需的 $\sum_{k>d}c^{-k}\mathcal R_k$，AP的阶乘frame常数也没有给DU/RY所需发散级数。完整后验次数尾、CP17、实际正幅度、固定纯幂全场F与完整SCT仍开放。
+
+[root逐式整合审稿](work/review-appell-quintic-and-degree-response.md)、[准确来源和BR并行结果范围](input/quintic-chain-source-audit.md)、[精确manifest](input/quintic-chain-source-manifest.json)及[第40批实际发布回读](input/publication-batch40.json)已保存。SQ Binder敏感五次与collision几何的后继候选正在另行复核，不是本批前提。
+
 ## 最新 SQ 结果：全强度三次界与非零占据几何
 
 [SB](work/square-root-scale-binder-cubic.md)与[完整非作者复核](work/review-square-root-scale-binder-cubic.md)在原 SQ 序列上证明
