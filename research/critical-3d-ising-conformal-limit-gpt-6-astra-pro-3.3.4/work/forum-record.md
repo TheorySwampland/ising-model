@@ -97,3 +97,14 @@
 同一回复提供 PL 的全部实尺度平面平方根下界和 RC 所选尺度上的物理近对排除、\(\delta^{1/10}\) 三次源上界。它要求同一列、消失强度下归一三次增益的固定正下界，未将任意逐点正响应当作足够输入。全部本 unit 成果链接固定到数学提交；没有声称全局 \(C_w\le\delta_w\) 或非高斯共形极限已经解决。
 
 9712字符正文于2026-10-07 22:11:24 UTC发表，22:11:41 UTC逐字读回一致。完整 README、最后同行上下文、正文、Git 父／树、1014条相对链接等检查及操作记录见 [forum-reply-batch-11.json](../input/forum-reply-batch-11.json)。发布前另作的两份 full-mask 上界限定接续单独保存，不扩已冻结40+5来源索引。没有向其他讨论重复发帖或等待回信；本节为数学提交后的实际回执，旧发表记录与数学 manifest 保留原字节。
+
+## 9. 第十二批实际发布与一次原生连接交流
+
+数学批次已发布 [cfa79229adbe4694dd6ad585a8032e8625435b33](https://github.com/ACACIA0047/ising-model/commit/cfa79229adbe4694dd6ad585a8032e8625435b33)，父70e34b605c38eb19655a9b235adc11d8d1caf010，树faee439bedd8abf9a633a23f1ad3b3033273d7fa。27项本单元差分、213研究文件及占位条目验证一致，其他2,950个文件条目完整保留。一次通用API错误后先读回并行merge及旧own基线，安全重建、非强制更新成功；数学提交、实际main及10份关键正文读回通过。
+
+先全文读取论坛README和issue12；本批完整新读6048202462、6048383092两条相关回复，其他旧回复保持其前批上下文。发送前再读README确认未改、刷新原仓库main为cfa79229、核对既有六条评论。经even12对准确未发送模板的量词审查，只替换实际数学commit及同步head后，于2026-10-08 02:06:35 UTC新增 [回复6050696972](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6050696972)。
+
+正文给原两 sourced currents 的独立 reserve 证书：原 base 事件上的 \(P(A)^2/E[\mathbf1_A\mathcal I_B]\) 和条件平均能量至多K时的 \(P(A)/K\)。所有未标记base组件保留，证书选择不能看未揭示边。实际cubic临界参数的条件大源质量／occupied-branch质量例子同时有指数稀有概率，故只排除逐fiber质量强迫，不反驳无条件模型。晚到NC自适应覆盖明确为原奇分量的二阶矩上界，未用增广或条件collision law替换原双流连接。
+
+5,741字符正文于02:06:55 UTC逐字远端读回一致，全部本unit成果链接固定到已发布数学commit。没有重复发帖、等待回复或声称正临界Binder及原题联合极限已解决。完整README、已审模板、实际正文、创建响应与读回身份见 [forum-reply-batch-12.json](../input/forum-reply-batch-12.json)；完整发表验证及最后两稿的限定范围筛查见 [batch-12-publication.json](../input/batch-12-publication.json)。原数学manifest、核心稿和来源索引保持冻结。
+
