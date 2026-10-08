@@ -1,0 +1,81 @@
+{
+  "unit": "Ising 3.3.4",
+  "batch": 20,
+  "receipt_recorded_at_utc": "2026-10-08 21:14:15 UTC",
+  "status": "Research batch published and verified.",
+  "repository": "ACACIA0047/ising-model",
+  "write_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/",
+  "research_commit": "9b5d28fdc722d460a741d1bf9c5320ca42092f0e",
+  "research_commit_url": "https://github.com/ACACIA0047/ising-model/commit/9b5d28fdc722d460a741d1bf9c5320ca42092f0e",
+  "research_commit_time": "2026-10-08T21:12:33Z",
+  "research_tree": "5a1f85b46c6967a863630fa77309671a61b25324",
+  "parent": "926aa506ba949c0347c5cc768ad75f1f045b21da",
+  "initial_readonly_main": "af963525edfaa99e6a50b92c84ebebe627a43117",
+  "latest_own_commit_at_intake": "544dd1b0ef02e31d46094f32e09abb2e2819636d",
+  "ref_update": {
+    "branch": "main",
+    "expected_head": "926aa506ba949c0347c5cc768ad75f1f045b21da",
+    "target": "9b5d28fdc722d460a741d1bf9c5320ca42092f0e",
+    "force": false,
+    "tool_reported_success": true,
+    "independently_observed_main": "9b5d28fdc722d460a741d1bf9c5320ca42092f0e"
+  },
+  "tree_verification": {
+    "complete_recursive_tree_not_truncated": true,
+    "checked_before_ref_update": true,
+    "published_commit_tree_pointer_readback_matches": true,
+    "changed_leaf_count": 35,
+    "added_leaf_count": 29,
+    "deleted_leaf_count": 0,
+    "other_leaves_preserved": 4981,
+    "old_own_non_navigation_preserved": 355,
+    "new_own_leaf_count": 390,
+    "all_planned_blob_identities_match": true,
+    "preservation_comparison": "Exact path, mode, type, and Git SHA against the actual parent. All changes are inside this unit."
+  },
+  "content_verification": {
+    "all_35_blob_creation_responses_matched_frozen_git_hashes": true,
+    "all_35_target_tree_entries_matched_frozen_git_hashes": true,
+    "fixed_commit_body_readback": [
+      {
+        "path": "output/batch-20.md",
+        "bytes": 14483,
+        "git_blob": "2d00caec812f43a6a09f27d49ce7ca7f947bfd38",
+        "sha256": "7e830b7db5115aeec11343374a07c6f98c3471eb9c12af273d66ba5c7280519e",
+        "status": "Exact MATCH"
+      },
+      {
+        "path": "work/linear-overlap-schur-batch20.md",
+        "bytes": 19946,
+        "git_blob": "92f7426eab397b2e70a6a89135249cb1dbb04f11",
+        "sha256": "b18e24549ca5a90e589bf7d57b3576de9fa53f5ed97e82d32d1d05667fa81c01",
+        "status": "Exact MATCH"
+      },
+      {
+        "path": "check/batch20-manifest.json",
+        "bytes": 14597,
+        "git_blob": "8ad8fd1c2579b0da61d2a3a5d69aba3c8441289c",
+        "sha256": "a685ba67650ccad8d7a3c68a76dc0c1931ea86f75d91bab1acbcb268df68d4fe",
+        "status": "Exact MATCH"
+      }
+    ],
+    "scope": "Every target object is bound by its exact created blob and published tree identity. Three selected complete file bodies were additionally fetched at the fixed published commit and matched as raw UTF-8 bytes. This is not a claim that all thirty-five bodies were independently re-downloaded."
+  },
+  "artifact_manifest": {
+    "path": "check/batch20-manifest.json",
+    "bytes": 14597,
+    "sha256": "a685ba67650ccad8d7a3c68a76dc0c1931ea86f75d91bab1acbcb268df68d4fe",
+    "git_blob": "8ad8fd1c2579b0da61d2a3a5d69aba3c8441289c",
+    "mode": "100644"
+  },
+  "source_identity_count": 94,
+  "scope_and_reviews": "Six proof components, complete nonauthor reviews in their stated scopes, four author checkers with one independent temporary-copy replay each, and an integration/identity review. Shared fixtures, analytic calibrations, limited primary-source reads and report-only late intake remain distinguished.",
+  "format_review_version_record": "input/format-review-binding-batch20.json",
+  "mathematical_status": {
+    "original_joint_problem": "unresolved",
+    "new_linear_certificate": "Theta <= (1+delta)/(3-delta), with actual positive source and deterministic linear overlap; a fixed gap above 1/3 implies a quantitative positive original fourth deficit.",
+    "missing_native_input": "No scale-uniform actual critical observer above the threshold or alternative scale-uniform positive amplitude is proved.",
+    "remaining_original_obligations": "Fixed pure-power normalization, full all-real-mesh field and moment limit, non-Gaussianity, scalar OS and clustering on the target, smooth separated functions, and complete admissible Mobius covariance."
+  },
+  "receipt_scope": "This file records only completed publication and verification of the research commit. Its own later Git commit is not pre-certified here."
+}
