@@ -1,0 +1,202 @@
+{
+  "status": "PASS exact rational finite certificate",
+  "scope": "Three-spin zero-field pair ferromagnet; deterministic hard leaf; proportional Gaussian query rates. No native-component or critical-scale inference.",
+  "original_atom_count": 8,
+  "integer_partition": 160,
+  "original_atoms": [
+    {
+      "T": -1,
+      "A": -1,
+      "B": -1,
+      "weight": 57
+    },
+    {
+      "T": -1,
+      "A": -1,
+      "B": 1,
+      "weight": 19
+    },
+    {
+      "T": -1,
+      "A": 1,
+      "B": -1,
+      "weight": 3
+    },
+    {
+      "T": -1,
+      "A": 1,
+      "B": 1,
+      "weight": 1
+    },
+    {
+      "T": 1,
+      "A": -1,
+      "B": -1,
+      "weight": 1
+    },
+    {
+      "T": 1,
+      "A": -1,
+      "B": 1,
+      "weight": 3
+    },
+    {
+      "T": 1,
+      "A": 1,
+      "B": -1,
+      "weight": 19
+    },
+    {
+      "T": 1,
+      "A": 1,
+      "B": 1,
+      "weight": 57
+    }
+  ],
+  "biased_records": [
+    {
+      "A": -1,
+      "mass": 80,
+      "mean_T": {
+        "numerator": -9,
+        "denominator": 10
+      },
+      "atoms": [
+        {
+          "B": -1,
+          "probability": {
+            "numerator": 29,
+            "denominator": 40
+          },
+          "mean_T": {
+            "numerator": -28,
+            "denominator": 29
+          },
+          "variance_T": {
+            "numerator": 57,
+            "denominator": 841
+          }
+        },
+        {
+          "B": 1,
+          "probability": {
+            "numerator": 11,
+            "denominator": 40
+          },
+          "mean_T": {
+            "numerator": -8,
+            "denominator": 11
+          },
+          "variance_T": {
+            "numerator": 57,
+            "denominator": 121
+          }
+        }
+      ],
+      "direct_filtering_slope": {
+        "numerator": 9172375001,
+        "denominator": 324617590000
+      }
+    },
+    {
+      "A": 1,
+      "mass": 80,
+      "mean_T": {
+        "numerator": 9,
+        "denominator": 10
+      },
+      "atoms": [
+        {
+          "B": -1,
+          "probability": {
+            "numerator": 11,
+            "denominator": 40
+          },
+          "mean_T": {
+            "numerator": 8,
+            "denominator": 11
+          },
+          "variance_T": {
+            "numerator": 57,
+            "denominator": 121
+          }
+        },
+        {
+          "B": 1,
+          "probability": {
+            "numerator": 29,
+            "denominator": 40
+          },
+          "mean_T": {
+            "numerator": 28,
+            "denominator": 29
+          },
+          "variance_T": {
+            "numerator": 57,
+            "denominator": 841
+          }
+        }
+      ],
+      "direct_filtering_slope": {
+        "numerator": 9172375001,
+        "denominator": 324617590000
+      }
+    }
+  ],
+  "exact_initial_limiting_slope": {
+    "numerator": 9172375001,
+    "denominator": 324617590000
+  },
+  "analytic_second_derivative_envelope": {
+    "numerator": 410,
+    "denominator": 9
+  },
+  "derivative_floor": {
+    "numerator": 117,
+    "denominator": 5000
+  },
+  "limiting_gain_margin": {
+    "numerator": 1,
+    "denominator": 1000000
+  },
+  "M": 10000000,
+  "lambda": {
+    "numerator": 100000009,
+    "denominator": 10
+  },
+  "query_rates": [
+    {
+      "numerator": 10,
+      "denominator": 100000009
+    },
+    {
+      "numerator": 100000000,
+      "denominator": 100000009
+    },
+    {
+      "numerator": 0,
+      "denominator": 1
+    }
+  ],
+  "rho": 1,
+  "physical_times": [
+    {
+      "numerator": 100000009,
+      "denominator": 200000
+    },
+    {
+      "numerator": 100000009,
+      "denominator": 100000
+    }
+  ],
+  "finite_error_upper_using_e_gt_2": {
+    "numerator": 100000020000001,
+    "denominator": 452312848583266388373324160190187140051835877600158453279131187530910662656
+  },
+  "certified_positive_margin": {
+    "numerator": 3533694129556768659166595001485837031654967793751237914680712090085223927,
+    "denominator": 3533694129556768659166595001485837031654967793751237916243212402585239552000000
+  },
+  "gaussian_quadrature_used": false,
+  "critical_model_asserted": false
+}

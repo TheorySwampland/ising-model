@@ -205,3 +205,27 @@ one-edge calculation in its proof and nonauthor review, with no new program exec
 DE's reviewer checked the Xi cubic coefficient analytically; its independent program does not claim a second numerical verification of that coefficient. PE, GN and MX nonauthor reviews added zero program executions. Root read relevant programs/results to their documented scopes without rerunning them. GN's quadrature helper dependency means its two programs are not two independent derivations.
 
 The files preserve the original output locations and actual captured bytes. For a future replay, use a temporary copy with an explicit temporary output destination so the frozen outputs remain available. Exact checks establish finite algebra under their displayed couplings and weights; floating Gauss–Hermite comparisons are diagnostic. They do not certify the infinite critical coupling, a positive J3 or Binder amplitude, scale-uniform Taylor remainders, or the requested conformal scaling law.
+
+## Batch 17
+
+Four saved standard-library Fraction programs check finite algebra and explicit constants. Run from this unit directory:
+
+~~~bash
+uv run --offline python check/fixed_dose_native_collapse_exact.py --output check/fixed_dose_native_collapse_exact_result.json
+uv run --offline python check/spectral-component-mass-law.py > check/spectral-component-mass-law.json
+uv run --offline python check/baseline-cooling-nonmonotonicity.py > check/baseline-cooling-nonmonotonicity.json
+uv run --offline python check/hard-record-gain-nonmonotonicity.py
+~~~
+
+The hard-gain program writes its full sibling JSON itself and prints only a short stdout summary. Do not redirect that summary over the full JSON.
+
+| Check | Actual scope | Actual execution record |
+| --- | --- | --- |
+| [FNC](fixed_dose_native_collapse_exact.py) / [result](fixed_dose_native_collapse_exact_result.json) | 48 field/pin-set cases, 243 pin patterns, 768 entrywise pin covariances, 144 Lipschitz cases on a four-cycle | Author earlier stdin execution had no saved script; one saved reproducible rerun was then actually performed. Both passed. No reviewer rerun. |
+| [SL](spectral-component-mass-law.py) / [result](spectral-component-mass-law.json) | Five finite graphs, 44 original Gibbs atoms, 781 pair-current edge-class states, three exact moment identities per graph and 15 rational Laplace intervals | One author execution; full nonauthor script reading, no duplicate execution. |
+| [BC](baseline-cooling-nonmonotonicity.py) / [result](baseline-cooling-nonmonotonicity.json) | Induced cubic geometry, all 4^8 residue candidates, full stopping algorithm, original 256-spin-state and deleted-graph derivatives | One author execution and one complete nonauthor replay; stdout JSON matched. |
+| [NM](hard-record-gain-nonmonotonicity.py) / [result](hard-record-gain-nonmonotonicity.json) | Eight original Gibbs atoms, rational generator slope, derivative envelope, explicit finite times and integer tail certificate | One direct-Python author run; one separate nonauthor stdin calculation; one root uv replay. The replay-written complete JSON matched the author capture byte-for-byte. |
+
+The NM integration initially compared its summary stdout to the complete JSON and therefore reported a mismatch; comparison of the correct full output file passed, and the summary fields agree. No mathematical check failed and no second uv replay was needed.
+
+NPG is checked by complete nonauthor analytic review of the two-filtration/conditional-FKG/MMSE/Doob proof; no redundant finite simulation was added. No calibration here tests critical SQ, a positive Binder floor, an infinite-volume limit or conformal covariance. All author and reviewer roles remain distinct in [the source record](../input/batch17-source.json).

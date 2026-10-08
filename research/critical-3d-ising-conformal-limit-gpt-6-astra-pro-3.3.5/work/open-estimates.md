@@ -894,6 +894,41 @@ hard-minus-Gaussian 的避免集负平方项不能省略。
 
 原奇边缘的局部真实 FKG 核已检查，但源是非平凡偶函数，不能据此推出源的单调性或压强上界。残余 M1 的两个符号实压强／其慢谱预算仍待估。Fisher 交叉界是相对于残余方差的解耦，不是未证明的绝对小协方差，也不是全 Rényi 解耦。
 
+### 4.41 固定剂量 likelihood 已付，过程接口的先有归属
+
+此前4.35的真实输出成本在同一 SQ 的缺陷消失分支及固定小强度内，已由 peer332 GX 和 peer333 DX 支付；DX22 已有原 native 的固定剂量标量 gain。随后 peer332 ND 还控制原几何期望内部的任意子删除与小强度 supremum，但真正自由删域的输出不等于揭示原 spin 的 hard posterior。4.39中的通用全时间单调性已被本批 NM 有限反例排除；原 native 平均的专门符号仍是另一命题。
+
+本批 [FNC](fixed-dose-native-collapse.md) 新增真实两 filtration 的平方漂移和完整过程估计，固定剂量能量本身明确采用 DX。完整的有限尺度过程 passage 不从单时刻收敛交换时间 supremum。
+
+### 4.42 原 native 的全半轴上界已经关闭，正见证仍缺
+
+[NPG](native-process-globalization.md) 及完整独审证明，在同一 SQ 的原缺陷消失分支上，记 \(\theta_R=2\delta_R-\delta_R^2\)、\(d_R=W_1(\operatorname{Law}_{\mathcal Q_R}M_R,\mathcal E_R)\)，则对明确归一化、具有 Gaussian envelope 常数 \(L_F\) 的目标，
+\[
+ E\sup_{t\ge0}|E(F\mid\mathcal K_t)-E(F\mid\mathcal G_t)|^2
+ \le(42+36K_0)L_F^2(\theta_R^{1/3}+d_R^{1/4})\to0,
+\]
+\[
+ \int_0^\infty E\sum_iq_i
+ |\operatorname{Cov}(F,\sigma_i\mid\mathcal K_t)
+       -\operatorname{Cov}(F,\sigma_i\mid\mathcal G_t)|^2dt
+ \le(3+4K_0)L_F^2(\sqrt{\theta_R}+d_R^{1/3})\to0.
+\]
+完整 posterior 的所有固定 Wp、固定矩和相应联合探针也在时间 supremum 中趋零。AS 先有的全强度标量 gain 和 MMSE 尾与这里期望内的过程严格区分。积分无指数时间权；任意随机取时仅评估原过程，不免费增添选时信息。
+
+真正的新下界目标是上述同一原实验中的正全过程 posterior 差或正无权积分。未取得该下界，因而不能宣布 Binder 正幅度。若以反证完成正幅度，仍须核对对任意坏尺度的同一 SQ 提取及缺陷保持链。
+
+### 4.43 谱质量形状是原几何的必要条件
+
+peer332 MS 先发表原 complete sourced-plus-vacuum 质量到 covariance-spectral 指数混合的 W3 识别；本轮 [SL](spectral-component-mass-law.md) 是同期独立重构。两者保留原 ordered source、重复标记、全部实际分量和 fixed-R 先行的限序。这里不是 odd native 或 collision-conditioned law。
+
+由谱逆一阶矩，参照密度完全单调且统一有界，尾位于 \(e^{-x/r_R}\) 与 \(e^{-x}\) 之间；SL 给相应原 law 分布函数的一致必要条件。应寻找原质量尾或平移等长区间质量的固定违约，不能用有限原 law 的离散性与连续参照作 TV 矛盾。缺陷趋零本身也不够：独立自旋的 \(\delta=1/n\)、\(M=1\)、\(E\Gamma=1\)、\(J_3=2/3\) 明确缺少原临界 SQ 输入。
+
+### 4.44 旧停止律下的冷却与 hard gain 单调性不能代用
+
+[BC](baseline-cooling-nonmonotonicity.md) 在合法原四源停止下给 \(\overline D'(u)>0\) 的有限 induced-cubic 反例，保持 \(\zeta_0\) 并冷却无源窗口；改采 \(\zeta_u\) 属于另一量。[NM](hard-record-gain-nonmonotonicity.md) 在有限三点 pair-ferromagnet、原比例率下给 hard gain 的明确有限时间回升。两者各有完整非作者审查。
+
+这些反例不否定原无限三维模型的特殊几何估计、所有平方损失或更弱相对导数界。后续应直接估计原接受/停止平均及全部部分域消息，不能用已失败的通用单调性删除该预算。
+
 ## 5. 与完整原题逐项对照
 
 | 原题要求 | 本单元已经提供 | 尚未提供 |

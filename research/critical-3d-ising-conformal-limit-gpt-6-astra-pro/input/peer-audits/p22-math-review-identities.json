@@ -1,0 +1,315 @@
+{
+  "schema": "ising-3.3.1-p22-nonauthor-math-review-v1",
+  "unit": "Ising 3.3.1",
+  "date": "2026-10-08",
+  "reviewer": "p21_peer_intake",
+  "role": "Independent nonauthor whole-manuscript reviewer for SE/KS/EP; no prior participation in their derivations.",
+  "verdict": {
+    "SE": "pass at stated finite scope; critical use requires KS",
+    "KS": "pass at exact critical fixed summable source/full fixed-real Gaussian scope",
+    "EP": "pass as bounded research memo with explicit centered window hypotheses; no new macro positive claim",
+    "original_O1_O5": "open",
+    "scale_uniform_original_NS_capture_floor": "not proved"
+  },
+  "review_target": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p22-source-extinction.md",
+  "identity_target": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/p22-math-review-identities.json",
+  "repository_baseline": {
+    "repository": "ACACIA0047/ising-model",
+    "commit": "42a93351bbfe71597aa3662f395f7f532351c130",
+    "true_tree": "5c542ec533c4739a7d53ad71019c7d9d6dca8876",
+    "tree_entries": 4683,
+    "truncated": false,
+    "peer_files_not_modified": true
+  },
+  "reviewed_artifacts": [
+    {
+      "scratch_path": "/workspace/scratch/a42a54005e51/p22-retention-two-color-extinction.md",
+      "bytes": 25476,
+      "LF": 475,
+      "sha256": "00037fab80f2b801e7df54305e346d9c0df03be53f3786bdf8050684da154c1a",
+      "git_blob_sha1": "856a4607086825f041d1aa055ded9d78caf8a3f5",
+      "label": "SE",
+      "repository_target": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-two-color-source-extinction.md",
+      "publication_commit": null,
+      "publication_status": "unpublished scratch final at time of review; eventual exact-byte copy expected",
+      "read_scope": "full_semantic",
+      "read_lines": [
+        1,
+        475
+      ],
+      "scope_notes": "Finite SE1-SE24 and all prose; SE25 and critical section read with KS. Final 475 LF reread after two opening wording changes."
+    },
+    {
+      "scratch_path": "/workspace/scratch/a42a54005e51/p22-killed-source-passage.md",
+      "bytes": 17637,
+      "LF": 146,
+      "sha256": "02442e4616a29df4418a4bb0e3f8c465c247ae44a659abf51932d4240da0e6eb",
+      "git_blob_sha1": "4a6364627a0be2342d4c55373f211c8c0470926e",
+      "label": "KS",
+      "repository_target": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md",
+      "publication_commit": null,
+      "publication_status": "unpublished scratch final at time of review; eventual exact-byte copy expected",
+      "read_scope": "full_semantic",
+      "read_lines": [
+        1,
+        146
+      ],
+      "scope_notes": "KS1-KS11, all critical passage/feasibility/bridge/source/provenance prose. Final 146 LF reread after companion link change."
+    },
+    {
+      "scratch_path": "/workspace/scratch/a42a54005e51/p22-energy-retained-potential.md",
+      "bytes": 14425,
+      "LF": 234,
+      "sha256": "66e37e5456f62c424f54c405dd4b0dbd01e67db3b01063268c5e1942a5c585dd",
+      "git_blob_sha1": "3f613283827d2ca6fde54197caef8c2266edbd60",
+      "label": "EP",
+      "repository_target": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/retained-boundary-trial-memo.md",
+      "publication_commit": null,
+      "publication_status": "unpublished scratch final at time of review; eventual exact-byte copy expected",
+      "read_scope": "full_semantic",
+      "read_lines": [
+        1,
+        234
+      ],
+      "scope_notes": "EP1-EP12 and all failed-route, finite-island, passage and provenance prose. Final 234 LF reread after explicit finite couplings/centered O(L) window/conditional envelope link. Bounded research memo."
+    },
+    {
+      "scratch_path": "/workspace/scratch/a42a54005e51/p22-check-source-extinction.py",
+      "bytes": 9816,
+      "LF": 238,
+      "sha256": "dc137e403f1bd310e7dc5b02344739b59a45a307fddfdba840a1d552d7b1d048",
+      "git_blob_sha1": "d70d7dd1d3d7e3339f89680507305edcc03b8b4d",
+      "label": "diagnostic_code",
+      "repository_target": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/checks/check_ns_source_extinction.py",
+      "publication_commit": null,
+      "publication_status": "unpublished scratch final at time of review; eventual exact-byte copy expected",
+      "read_scope": "full_code_read_not_executed",
+      "read_lines": [
+        1,
+        238
+      ],
+      "scope_notes": "Full 238 LF read. Root executed; reviewer did not rerun."
+    },
+    {
+      "scratch_path": "/workspace/scratch/a42a54005e51/p22-source-extinction-result.json",
+      "bytes": 4070,
+      "LF": 181,
+      "sha256": "65711e783ef804073f8ec870a45df799a8adb924cc5b9b8685098d57b5d38af7",
+      "git_blob_sha1": "7957f6882a7f0833eb505adf9487454603154c39",
+      "label": "diagnostic_result",
+      "repository_target": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/checks/ns-source-extinction-exact.json",
+      "publication_commit": null,
+      "publication_status": "unpublished scratch final at time of review; eventual exact-byte copy expected",
+      "read_scope": "full_result_read",
+      "read_lines": [
+        1,
+        181
+      ],
+      "scope_notes": "Full 181 LF read, exact finite evidence only."
+    },
+    {
+      "scratch_path": "/workspace/scratch/a42a54005e51/p22-energy-source-observed.json",
+      "bytes": 4615,
+      "LF": 86,
+      "sha256": "bc6ccc684590d40b0b5de0200f59ae4ff0945f93a95ddc688f53792cd4bb27e8",
+      "git_blob_sha1": "a08a235aeedb8a9edae419ab1d3445c96889577e",
+      "label": "EP_author_source_metadata",
+      "repository_target": null,
+      "publication_commit": null,
+      "publication_status": "unpublished scratch final at time of review; eventual exact-byte copy expected",
+      "read_scope": "full_metadata_read",
+      "read_lines": [
+        1,
+        86
+      ],
+      "scope_notes": "Final 86 LF read. Author reading record is not attributed as reviewer fresh reading."
+    }
+  ],
+  "fresh_dependency_reads": [
+    {
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-rooted-exhaustion.md",
+      "scratch_path": "/workspace/scratch/a42a54005e51/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-rooted-exhaustion.md",
+      "actual_commit": "42a93351bbfe71597aa3662f395f7f532351c130",
+      "repository_commit": "42a93351bbfe71597aa3662f395f7f532351c130",
+      "tree": "5c542ec533c4739a7d53ad71019c7d9d6dca8876",
+      "bytes": 19603,
+      "LF": 188,
+      "sha256": "cb155da3998c6a3e50f5e17fbcbfa2f643a273e580240ce64a0e8b829ecbb8fe",
+      "git_blob_sha1": "80f1efb1dfe6736699dc7748a88baeee593bdf58",
+      "read_scope": "full_semantic_fresh_dependency_read",
+      "tree_membership_verified": true,
+      "read_lines": [
+        1,
+        188
+      ],
+      "source_retrieval_scope": "Existing actual local bytes independently matched against immutable P22 complete tree; not a new fetch claim."
+    },
+    {
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/single-stop-prediction-budget.md",
+      "scratch_path": "/workspace/scratch/a42a54005e51/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/single-stop-prediction-budget.md",
+      "actual_commit": "42a93351bbfe71597aa3662f395f7f532351c130",
+      "repository_commit": "42a93351bbfe71597aa3662f395f7f532351c130",
+      "tree": "5c542ec533c4739a7d53ad71019c7d9d6dca8876",
+      "bytes": 19713,
+      "LF": 278,
+      "sha256": "b9022b9495f303ae29723f05b786a289a2e71f83c9c8601c136f0eef0bc9c0d9",
+      "git_blob_sha1": "53f06f1a5b5438ac2f6aaa1c2048e9e0642ecbb5",
+      "read_scope": "full_semantic_fresh_dependency_read",
+      "tree_membership_verified": true,
+      "read_lines": [
+        1,
+        278
+      ],
+      "source_retrieval_scope": "Existing actual local bytes independently matched against immutable P22 complete tree; not a new fetch claim."
+    },
+    {
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/native-two-parity-stopping-batch14.md",
+      "scratch_path": "/workspace/scratch/a42a54005e51/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/native-two-parity-stopping-batch14.md",
+      "actual_commit": "42a93351bbfe71597aa3662f395f7f532351c130",
+      "tree": "5c542ec533c4739a7d53ad71019c7d9d6dca8876",
+      "bytes": 29286,
+      "LF": 266,
+      "sha256": "495a0d14addd90e8fd753ba8fb365230f3d58aa8a41bf61710e55561298c3911",
+      "git_blob_sha1": "752eb35dc455cb9465d91a05a6bc9d17e31bbd73",
+      "read_scope": "full_semantic_fresh_dependency_read",
+      "read_lines": [
+        1,
+        266
+      ],
+      "tree_membership_verified": true,
+      "source_retrieval_scope": "Existing actual local bytes independently matched against immutable P22 complete tree; not a new fetch claim."
+    },
+    {
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-residual-covariance-budget.md",
+      "scratch_path": "/workspace/scratch/a42a54005e51/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-residual-covariance-budget.md",
+      "actual_commit": "42a93351bbfe71597aa3662f395f7f532351c130",
+      "tree": "5c542ec533c4739a7d53ad71019c7d9d6dca8876",
+      "bytes": 26758,
+      "LF": 396,
+      "sha256": "883b9768a4c08c960cd77edca5dceb545d0fbdef7d672ce531c62928366b386f",
+      "git_blob_sha1": "adfb1e4d70d243e92cd681927f6a383081fc2add",
+      "read_scope": "partial_semantic_dependency_read",
+      "read_lines": [
+        1,
+        230
+      ],
+      "tree_membership_verified": true,
+      "source_retrieval_scope": "Existing actual local bytes independently matched against immutable P22 complete tree; not a new fetch claim."
+    },
+    {
+      "scratch_path": "/workspace/scratch/a42a54005e51/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-cluster-capacity-and-deletion.md",
+      "bytes": 13901,
+      "LF": 174,
+      "sha256": "bdddbfc26cd7119ba0af15bcd3914119cdf732cb3e3dd82fe8c4ba098acb4715",
+      "git_blob_sha1": "352e82e9320a7703b3acf8b8b0e52db1357a9dcc",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-cluster-capacity-and-deletion.md",
+      "actual_commit": "42a93351bbfe71597aa3662f395f7f532351c130",
+      "tree": "5c542ec533c4739a7d53ad71019c7d9d6dca8876",
+      "tree_membership_verified": true,
+      "read_scope": "full_semantic_fresh_dependency_read",
+      "read_lines": [
+        1,
+        174
+      ],
+      "scope_notes": "Full fresh read of finite equation (3), analytic premises, subsequent proof/scope and evidence. Primary ancestry not newly reaudited."
+    },
+    {
+      "scratch_path": "/workspace/scratch/a42a54005e51/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-source-domain-confinement.md",
+      "bytes": 39909,
+      "LF": 617,
+      "sha256": "3e00e0f2b9026c7145d1946e0f095a1ae3b69f7c2a329bb10b1e4e215054b5a8",
+      "git_blob_sha1": "8e11821da312ec769b81120adc03cb5ca331626a",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-source-domain-confinement.md",
+      "actual_commit": "42a93351bbfe71597aa3662f395f7f532351c130",
+      "tree": "5c542ec533c4739a7d53ad71019c7d9d6dca8876",
+      "tree_membership_verified": true,
+      "read_scope": "navigation_search_only",
+      "read_lines": [],
+      "scope_notes": "Only file/heading/NS4 locator search in this review; energy author full/partial reading not inherited as reviewer fresh reading."
+    },
+    {
+      "scratch_path": "/workspace/scratch/a42a54005e51/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-critical-transversal-obstruction.md",
+      "bytes": 27787,
+      "LF": 507,
+      "sha256": "62a7614baff27f8d7ee8c04674a44c8f1245838891f9bf47053e011441442db2",
+      "git_blob_sha1": "09cd00efecb5db6e897916405dae649ed963923b",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-critical-transversal-obstruction.md",
+      "actual_commit": "42a93351bbfe71597aa3662f395f7f532351c130",
+      "tree": "5c542ec533c4739a7d53ad71019c7d9d6dca8876",
+      "tree_membership_verified": true,
+      "read_scope": "navigation_search_only",
+      "read_lines": [],
+      "scope_notes": "Only heading/NS4 locator search. No new semantic whole review."
+    }
+  ],
+  "fresh_primary_reading": [
+    {
+      "url": "https://arxiv.org/pdf/1311.1937v3",
+      "authors": "Aizenman; Duminil-Copin; Sidoravicius",
+      "title": "Random Currents and Continuity of Ising Model's Spontaneous Magnetization",
+      "version": "v3, 2014-06-29",
+      "read_scope": "Bounded primary check, not full paper or all ancestry",
+      "explicit_reading": [
+        "Corollaries 1.4-1.5 statements (tool PDF LF425-459)",
+        "Theorem 2.3 convergence statement (LF826-848 returned excerpt)",
+        "P_beta free-times-plus definition (LF1045-1055)",
+        "Theorem 3.1 statement and complete displayed proof segment (LF1257-1359) with returned adjoining context."
+      ],
+      "not_newly_full_read": [
+        "Full paper",
+        "Complete infinite-cluster uniqueness proof",
+        "All Gibbs uniqueness/infrared ancestor proofs",
+        "Proposition B.1 full proof"
+      ],
+      "full_original_object_downloaded": false,
+      "sha256": null,
+      "notes": "No invented full-paper byte identity. Root and author reading statements are separate."
+    }
+  ],
+  "inherited_interfaces_not_newly_full_audited": [
+    "SP complete-component mixed deletion ancestry",
+    "HP hitting/prediction/clearing primary ancestry",
+    "ADS uniqueness/IR and other named ancestors outside bounded segments above",
+    "Aizenman-Duminil-Copin finite two-visit primary ancestry",
+    "DSS signed-block moment ancestry (not needed as new premise for SE/KS/EP)"
+  ],
+  "review_changes": [
+    {
+      "artifact": "SE",
+      "kind": "wording",
+      "detail": "Small deficit expressed as model quantity, not random branch; total stop query loss distinguished from first edge."
+    },
+    {
+      "artifact": "EP",
+      "kind": "hypothesis clarification",
+      "detail": "Finite present couplings; centered fixed O(L) window explicitly pays diameter and lower source coefficient; strict-envelope sentence linked to conditional antecedents."
+    }
+  ],
+  "diagnostic_scope": {
+    "executed_by_reviewer": false,
+    "executed_by": "root",
+    "fixtures": 3,
+    "parity_trajectories": 408,
+    "distinct_stopped_records": 306,
+    "positive_extinct_branches": 132,
+    "count_caveat": "The 132 branches are cached distinct one-colour transitions counted by the program, not critical events or independent samples.",
+    "not_checked": [
+      "Full integer-current multiplicities and SP padding",
+      "Critical-limit theorem",
+      "All-size long-path asymptotic theorem"
+    ]
+  },
+  "new_full_semantic_manuscripts": 3,
+  "fresh_full_semantic_repository_dependencies": 4,
+  "fresh_partial_semantic_repository_dependencies": 1,
+  "navigation_only_repository_dependencies": 2,
+  "report": {
+    "scratch_path": "/workspace/scratch/a42a54005e51/p22-peer-source-extinction-review.md",
+    "bytes": 19953,
+    "LF": 188,
+    "sha256": "3469d6ada996e035f8d9f26a7b22cd2776caab9f5f2a985d54b0bad0248a1aa2",
+    "git_blob_sha1": "23795c8355781932c98aec06ca78db2b1530dc34"
+  },
+  "self_identity_policy": "Final delivery gives this JSON identity externally; no cyclic self-hash.",
+  "write_scope": "Only scratch p22-peer-*; reviewer did not edit units, authors manuscripts, old checkers or proof snapshots."
+}
