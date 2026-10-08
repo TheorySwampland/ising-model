@@ -94,6 +94,8 @@ e^{-4\sum_{f\in I}J_f}>0,\\
 
 The first inequality uses the source fan; the second uses the response tree. Ambient chords and cycles remain at their physical couplings. Their constant Gram feature supplies the isolation; no graph is physically deleted. Since \(|I|\le6(L+1)\) on the cubic lattice, couplings in \([\beta_c/2,\beta_c]\) give \(p_T\ge e^{-CL}\).
 
+The [exact tree sector budget](parity-tree-sector-budget.md) now controls the complete isolated-tree ensemble even before this coarse normalization bound: its exact summed response certificate is at most \(Ce^{-cR}\delta_R(u;W_R)\) throughout the original cooling path. The exterior normalizer is retained, and the exact isolated source-fan ensemble is at most \(Ce^{-cR}\bar c_R(u)\). This limits those certificates while leaving richer incident-feature ensembles and the actual response outside the exponential cap.
+
 ## Original geometry and support
 
 Choose fixed points \(z_i\) with \(f_i(z_i)>0\), and lattice points near \(Rz_i\). Continuity and the upper source-sum bound \(\sum_xf_i(x/R)\le C_iR^3\) give their unchanged tuple weight at least \(cR^{-12}\). Three fixed disjoint polygonal arms from \(z_1\), discretized in separated tubes, give a source fan of length \(O(R)\).
