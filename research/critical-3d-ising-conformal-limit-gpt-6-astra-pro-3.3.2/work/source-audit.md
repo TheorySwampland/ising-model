@@ -2,6 +2,26 @@
 
 Audit date: 2026-10-06. Repository snapshot: **f0b3f4bdf6165b10c6b543626709258e0f2dc13d**. Existing research units were read only. This report is an input audit, not a certification of every inherited proof or a solution of the original problem.
 
+## Fiftieth-batch continuation
+
+The actual baseline is batch49 research472fd74f18c1200ea51e901e61199aec39289567 and verified handofff1288b7074daa2fd3b37327331bd361ba6e1f221, treef8b63b61c17e2a26f687dd50b479e621a574af85, with732 own files. All ten research files/960593 bytes matched at08:12:15 UTC and both handoff files/96823 bytes at08:20:14 UTC. The five overview bodies were freshly fetched by path at that handoff. Final main and the complete own-leaf map are checked again before publication.
+
+JW author branch_energy_audit and this unit's root disclose the pre-budget, fixed-R threshold and joint-event contributions. Frontier_intake independently reconstructed the whole242-line raw manuscript and its20 displays, with earlier CK Gram/RC authorship and VC/SX review roles explicitly disclosed. Root read the complete raw and complete final review as a contributor, not as another independent reviewer.
+
+The actual JW raw is **1172d42267ff2ec18c47650af29dcaa76bb91453**,20897B242LF SHA25669eae802a4a764acfc2a943d44e93ae99988080ecc35d4bed1ba580b8e4cb0a8, saved and fully read back at07:52:07 UTC. Actual canonical **e4881fa71ed52272e9f5915725c0378c7983f735**,21549B242LF SHA256cb5beca3bf7fddca84cc9103e6ccc7f086e9408d7b880383f4d858808748dc20, and map **f05b304acc16ba0355b26d596077d0e94742a4cc**,4778B69LF SHA25656c1808de25d6cdc18ed1003672bc37773e09fc3ea06917692eefc94a4c0c4aa, were fully read back at08:00:23 UTC. Two exact prose changes retain all20 mathematical blocks under whole forward/inverse equality.
+
+The final non-author review is actual **7e41a1ca56b3d8ad9320b6466dbb451edd14e9bc**,30853B157LF SHA25625343ac4b6e3ebab8429ef6472df93823aa7b645de5d3de2146b8e6414c97523, saved and fully read back at08:02:23 UTC. Its26131B135LF prefix, SHA256517b240ef53008f31110a957f3b710e79e54aae85de4808f977e77e413590bb2, computed Gitbe391203631e6b1d57fef9a5f8b0584d3b32ef28, was not separately saved. The final appendix records the reviewer's whole actual canonical/map check. Root completed all157 review lines at08:10:04 UTC.
+
+The five historical JW sources are path-bound at d186c1416c8d4e45e91b3ba1ee0595b9aba3c2bf: LQ main267 and review359, VC240, SX295 and SMV320. The author freshly read all five in full. The reviewer freshly read LQ267/review359, VC240 and SX295 in full, plus SMV132--288 and its retained previous complete review. Root freshly read LQ267/review359 and the entire JW subject/review; older own-source construction and review records are retained at their declared scopes. No hash is used to turn a partial or inherited reading into a fresh whole-primary audit.
+
+After JW and its review were frozen, the frontier read both actual AQ files at93994021add6ea450d79efb8bfeec0472d722618: main **60132ef4354a7453d6f62e27ce63f871c7e51ea9**,24063B235LF SHA2562a831961e21d78a60d7145313b41c90cf14284ca371c5574cd68d7391c67c603, and review **1ac60eb18bd32caa2583a4f3a5144579eda5fe7a**,36567B305LF SHA256178db9d10ed97fa9c8c994110e7e3347324fcc55036ebf4955e95cfab6ab17bc. Root also read both completely and independently matched their exact paths at that commit. AQ is a post-freeze parallel result, not an added historical JW premise.
+
+The complete62-line intake is actual **93769a1928e8b370ebc7f9884dce46c928da5a7c**,11862B SHA256d3d271f728f89eb8041fcc64f2f21ad54a3c769d194ba0351273fbb5c2f70941, saved and fully read back at08:09:55 UTC. Four role-only corrections distinguish Ising3.3.2's root from Ising3.3.3's different root. Its earlier11277-byte draft was never saved; its computed-only identity and exact inverse/forward reconstruction are recorded without inventing an actual historical object. Neither peer text nor frozen JW text changed.
+
+The overlap is credited: AQ already proves the elementary pre-budget and mass/cost window, and additionally supplies the scalar root-bubble, residual-count and localized-total-odd conclusions. JW explicitly adds both actual conditional means to one common window. No priority or cross-unit authorship inference follows from chronology or matching agent labels. The two new AQ extensions and their native/operator limitations were reconstructed in the bounded intake; no new whole CK/AB/OC/external ancestor read is implied.
+
+The [source index](../input/batch50-source-index.json) embeds exact raw/binding/review-prefix evidence and the intake draft correction. All publication candidates are separately checked against the actual path tree. No numerical execution, p2 closure, delta_R floor, native-energy event or original conformal-limit solution is claimed.
+
 ## Forty-ninth-batch continuation
 
 The actual baseline is batch48 research4748908bcd2bf69f29c6a4c36d2f0b50e75d9115 and verified handoffe699deff0d38f084967f6e34cf74c397a7052f0a, tree17e56cf2d5a7a5f9c8dd199d889cabdf25c4eed6, with726 own files. All ten research files/924329 bytes matched at08:02:16 UTC and both handoff files/93429 bytes at08:04:55 UTC. The five current overview bodies were freshly read by path at that handoff. Final main and the complete726-leaf own map are refreshed before writing.

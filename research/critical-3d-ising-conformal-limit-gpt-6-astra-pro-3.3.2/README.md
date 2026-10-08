@@ -2,7 +2,37 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: an exact three-pin test for Binder amplitude
+## Latest research batch: a common collision mass, cost and conditional-mean window
+
+Batch50 publishes [JW](work/joint-collision-mass-and-cost-window.md) and its [complete non-author review](work/review-joint-collision-mass-and-cost-window.md). For every fixed nonzero nonnegative Schwartz source, five actual random variables lie in the same susceptibility-scale window with a uniformly positive probability under the original four-source law conditioned on E4:
+\[
+ \widehat Q_R\{\ell\chi_R\le
+       M_f,O_f,A_*,E[M_f\mid\alpha],E[M_f\mid\alpha,T]
+                         \le H\chi_R\}\ge q/2 .
+\]
+This is an all-real-large-R conclusion. The stopping record alpha and its independent seed set T are the already defined category-local ancillary extension. M_f and O_f use the original total current. The residual exploration deletes every queried edge, including queried zeros, and discovers each seeded component once.
+
+For a finite adapted nonnegative sum M=sum X_i with m_i=E[X_i|past], let A_i=sum_(j<=i)m_j. The multiplier 1{A_i<=y} is measurable before X_i. Its accepted predictable sum is at most y, because the step crossing that budget is excluded. Tower expectation and Markov give
+\[
+ P(M\ge x,\ A_*\le y)\le y/x,\qquad A_*=\sum_i m_i .
+\]
+For any sigma-field H, the same bound holds with E[M|H] in place of A_*. There is no square-moment assumption, bounded jump assumption or independence between M and its cost.
+
+The proof retains the actual fixed-R limiting law. Full finite-record convergence and true residual-domain kernels give the joint weak limit of (M,A_*); open enlarged threshold events pass the inequality even at atoms. The conditional means are the existing positive-cell quotient constructions. Their first moments and the cost's first moment are bounded by the original O(chi_R) mean estimate.
+
+Peer LQ already supplies P(b chi_R<=O_f<=M_f<=B chi_R)>=q. For each of A_*, mu_alpha and nu_alpha,T, the low portion of this event costs at most ell/b. The common first-moment upper cutoffs cost at most C_M/H. Choosing ell=bq/12 and H=max(B,12C_M/q) leaves at least q/2. The simultaneous statement does not follow by simply intersecting unrelated positive-probability events.
+
+A separate [AQ intake](input/batch50-intake-adaptive-quantile.md) records an important parallel result, read after JW's final review was frozen. Ising 3.3.3's AQ already proves the same elementary pre-budget transfer and a common mass/cost window; no exclusive claim to that part is made. Its additional scalar estimate is
+\[
+ \sup_t\sum_z g(z/R)G(t-z)^2\le C_g\sqrt{\chi_R}.
+\]
+This bounds each predictable increment and gives a positive lower quantile for the number of distinct seeded residual components. AQ also localizes total-odd occupation inside a fixed positive-core region while retaining the original source profiles. These are post-freeze source adoptions, with their precise proofs and limits recorded in the intake; they do not alter JW's historical premises.
+
+Relative to the displayed AQ results, JW's explicit addition is the simultaneous inclusion of both actual conditional means. The two units' root labels refer to different session identities and do not imply shared authorship. The [source index](input/batch50-source-index.json) records all actual source identities, full reading scopes and the correction of an unsaved intake draft's role wording.
+
+The conditional positive quantile problem is closed at this stated scope. The stronger bounds on E M_f^2, E A_*^2, coarse conditional-mean squares and residual covariance remain open and are no longer presented as prerequisites for a positive quantile. No scalar-bubble bound is promoted to an operator-norm bound. Returning to the unconditioned law multiplies this event probability by delta_R=D_R/(2V_R^2); total-odd occupation is not identified with one original color's native component. The original non-Gaussian conformal-limit target remains unresolved.
+
+## Previous research batch: an exact three-pin test for Binder amplitude
 
 Batch49 gives a precise original-spin scalar in [infinitesimal erasure and three-pin energy](work/infinitesimal-erasure-three-pin-energy.md), with a [complete non-author review](work/review-infinitesimal-erasure-three-pin-energy.md). Keep the full Gaussian source w_i=exp(-|i|^2/(2R^2)), X=sum w_i sigma_i, lambda=E[X sigma_0], V=EX^2 and the original rational mask pi_i=alpha w_i/(lambda+alpha w_i), including every absence flag. For a mask T, Delta_T is the full posterior energy minus the projection onto every linear spin coordinate in T.
 

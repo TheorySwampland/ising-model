@@ -8,7 +8,25 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
-### Current continuation: batch 49
+### Current continuation: batch 50
+
+Research date: 2026-10-08 UTC. Resume actual batch49 research **472fd74f18c1200ea51e901e61199aec39289567** and verified handoff **f1288b7074daa2fd3b37327331bd361ba6e1f221**, tree **f8b63b61c17e2a26f687dd50b479e621a574af85**, with **732 own files**. Ten research files /960,593 bytes matched at08:12:15 UTC; both handoff files /96,823 bytes matched at08:20:14 UTC. See the [resumption](input/batch50-resumption.md).
+
+The [JW proof](work/joint-collision-mass-and-cost-window.md), with [complete non-author review](work/review-joint-collision-mass-and-cost-window.md), puts five existing variables in a single susceptibility-scale window under the original four-source collision-conditioned law:
+\[
+ \widehat Q_R\!\left(
+   \ell\chi_R\le M_f,O_f,A_*,\mu_\alpha,\nu_{\alpha,T}
+                   \le H\chi_R\right)\ge q/2>0 .
+\]
+Here M_f is total-component mass, O_f is its total-odd mass, A_* is the deduplicated predictable vacuum-seed cost, and the last two variables are the actual conditional means E[M_f|alpha] and E[M_f|alpha,T]. Constants depend on the fixed nonzero nonnegative Schwartz source, and the statement holds for all sufficiently large real R. LQ supplies the original M/O lower window.
+
+The elementary new transfer excludes the increment whose predictable mean would cross a fixed budget. It proves P(M>=x,A_*<=y)<=y/x; conditional Markov gives the same bound for either actual conditional mean. These lower-failure bounds and first-moment upper cutoffs place all five variables on one event. The fixed-R passage explicitly handles threshold atoms and true residual-domain kernels.
+
+The [post-freeze AQ comparison](input/batch50-intake-adaptive-quantile.md) credits Ising 3.3.3's parallel pre-budget and mass/cost window, plus its additional scalar root-bubble, residual-component count and local total-odd results. JW's explicit further statement is the two-mean joint window. Each unit's root is a different session identity; matching labels do not merge authors. AQ is not inserted into JW's earlier frozen proof or review.
+
+The stronger second-moment budgets remain **OPEN**, but they are not needed for these positive conditional quantiles. Returning to the original unconditioned pair-pair law retains the factor delta_R=D_R/(2V_R^2). A positive delta_R floor, native current mass/energy, fixed-power full field limit and conformal covariance remain **OPEN**.
+
+### Previous continuation: batch 49
 
 Publication completed: research commit **472fd74f18c1200ea51e901e61199aec39289567**, tree **4b884762874c62a115904d4c975912eaa01b67a3**. All **10 changed files /960,593 bytes** matched in complete actual-commit readback at **08:12:15 UTC**. The full tree audit found **731 own files** and preserved all ten intervening peer commits'60 paths, with no undeclared change. See the [publication receipt](output/batch49-publication.json). This subsequent two-file handoff is verified separately after writing.
 
