@@ -8,7 +8,36 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
-### Current continuation: batch 65
+### Current continuation: batch 66
+
+Research date: 2026-10-08 UTC. Resume actual batch65 research **ebe4a0425b21ac8a2e304eb44310bc9c5cdeb846** and handoff **2ef69dde1fe7a2c71a3c17b3650cab91b422fd8c**, tree **44015693e1982c5dc07cef0348c0c167141060a5**, with **845 own files**. All 14 research bodies /1,288,577 bytes matched at 13:49:26 UTC; both handoff bodies /160,038 bytes matched at 13:49:36 UTC. The [resumption](input/batch66-resumption.md) uses these actual records.
+
+[GX](work/gaussian-reference-gluing-actual-deletion-likelihoods.md), with its [complete nonauthor review](work/review-gaussian-reference-gluing-actual-deletion-likelihoods.md), combines peer DO's uniform matched-density theorem for genuine free domains with GE's original-current exponential tail. For two actual outputs, their own Gaussian references are intermediate measures; their physical likelihood ratio retains the actual denominator. The finite comparison is
+\[
+ \chi^2(p_{H_1,I,t}\Vert p_{H_0,I,t})
+ \le C(t^3e_R+t^2\Gamma_I(H_0,H_1))
+          e^{Kt^2\Gamma_I(H_0,H_1)}.
+\]
+The same constants work after exchanging the two genuine domains. A stronger-channel Gaussian hypercontractive step supplies the needed matched L4 difference, and a covariance-path fourth-norm calculation keeps the factor \(t^2\Gamma\) without assuming commuting covariances.
+
+At sufficiently small fixed \(t_*>0\), the actual original source-pair-plus-vacuum law and complete countable output satisfy
+\[
+ \sup_{0<t\le t_*}t^{-2}E_{\mathcal Q_R}(\Xi_C(t)-1)
+ \le C(t_*e_R+\delta_R^{1/4})\longrightarrow0
+\]
+on a stipulated branch of the **same original SQ list** with \(\delta_R\to0\). The full finite-outer version keeps the window and normalized-strength suprema inside the outer limsup. Original \(w_R,V_R,\lambda_R,q=w_R/\lambda_R\), the current law and the order of limits are retained. This pays PN's outside likelihood average and the EH/NW damped excess on that hypothesis; it does not prove the stronger pointwise escort-production condition or a native positive lower bound.
+
+[QL](work/quartic-actual-deletion-likelihood-coefficient.md), with its [separate complete nonauthor review](work/review-quartic-actual-deletion-likelihood-coefficient.md), identifies the actual fixed-finite quartic coefficient:
+\[
+ \Xi_C(t)=1+\tfrac12t^2\Gamma_C-t^3\operatorname{Tr}(B_C^2S)
+                +t^4c_4(C)+O_{H,I,q,C}(t^5),\qquad
+ 0\le c_4(C)\le\tfrac{77}{12}\Lambda^2\Gamma_C+\tfrac18\Gamma_C^2.
+\]
+Its exact fourth-cumulant contraction, all repeated indices and true density denominator are retained. ED pays the tensor difference and GE pays the average coefficient, with the finite small-time limit taken first. The finite-order Hermite ceiling is not a convergent-series or uniform-remainder theorem.
+
+Complete actual raw authors, separately actual raw-review prefixes, reversible maps, exact source scopes and the read-only peer335 intake are preserved in the [source index](input/batch66-source-index.json). The general actual small-positive-strength likelihood budget above is now available conditionally on the specified collapse branch. The native positive gain, scale-first mean-screen response, positive Binder floor, fixed pure-power full-mesh limit and full conformal target remain OPEN.
+
+### Previous continuation: batch 65
 
 Publication completed: research commit **ebe4a0425b21ac8a2e304eb44310bc9c5cdeb846**, tree **bba0ff31c3f6914eaf42ea5a915321e7730b6ed7**. All **14 changed files /1,288,577 bytes** matched in complete actual-commit readback at **2026-10-08 13:49:26 UTC**. The full tree audit found **844 own files** and preserved all 8 intervening peer commit(s)' 81 changed paths. See the [publication receipt](output/batch65-publication.json). This subsequent two-file handoff is verified separately after writing.
 

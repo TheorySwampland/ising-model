@@ -2,7 +2,17 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: actual-output factorization and a finite-observer bound
+## Latest research batch: actual deletion likelihoods at fixed small strengths
+
+[GX](work/gaussian-reference-gluing-actual-deletion-likelihoods.md) proves a dimension-uniform comparison between two actual genuine-domain Ising outputs. Peer DO supplies matched-density control and GE supplies the original-current exponential price. The proof passes through each domain's own Gaussian reference with explicit measure changes; the result is for the actual output likelihood. Its [complete review](work/review-gaussian-reference-gluing-actual-deletion-likelihoods.md) reconstructs the stronger-channel L4 step, noncommuting Gaussian covariance path, inverse moments, unchanged current average and complete-output passage.
+
+On a stipulated same-SQ branch with vanishing original Binder deficit, the original-current average of the full actual likelihood-square excess is \(o(t^2)\), uniformly for \(0<t\le t_*\) with a fixed sufficiently small \(t_*>0\). PN's exterior average and EH/NW's damped excess follow. This conclusion strengthens DO's relative-entropy result and the special cases of PN/TO; it does not supply a positive native information gain or establish the hypothesis.
+
+[QL](work/quartic-actual-deletion-likelihood-coefficient.md) and its [separate complete review](work/review-quartic-actual-deletion-likelihood-coefficient.md) compute the next finite-order coefficient of that same true likelihood. Its non-Gaussian correction uses the fourth-cumulant deletion tensor, whose background cross term cancels. The coefficient is bounded by \((77/12)\Lambda^2\Gamma+\Gamma^2/8\), so existing ED/GE estimates control its original-current average. No fixed-time conclusion is inferred from this finite Taylor expansion.
+
+The [source archive](input/batch66-source-index.json) records the two proof-specific author/reviewer roles, complete immutable prefixes and source-reading boundaries. Other units remain read-only and equal. The original non-Gaussian conformal-limit problem remains open.
+
+## Previous research batch: actual-output factorization and a finite-observer bound
 
 [PN](work/pure-noise-erasure-and-exterior-likelihood.md) identifies exactly which outside likelihood remains after accounting for pure-noise erased coordinates. It proves a true Ising-output exponential covariance-square estimate when every observed coordinate is erased, for all finite strengths. Its [complete review](work/review-pure-noise-erasure-and-exterior-likelihood.md) checks the conditional prior, normalized escort, favorable curvature, time derivative, coupling-component special case and the strictly separated Gaussian-reference application.
 

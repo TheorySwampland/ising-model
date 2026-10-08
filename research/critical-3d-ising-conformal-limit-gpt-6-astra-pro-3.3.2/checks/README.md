@@ -1,5 +1,13 @@
 # Reproducible finite mathematical checks
 
+## Batch66: full likelihood gluing and a finite quartic coefficient
+
+The [GX nonauthor review](../work/review-gaussian-reference-gluing-actual-deletion-likelihoods.md) reconstructs GX1--GX21. The checks include the self-contained Gaussian entropy and L2-to-L4 argument; the exact same-prior degradation from strength 4t to t; Gaussian fourth/sixth moments and the centered covariance-path score; both actual-density measure changes; allowed inverse-moment exponents; zero strength and empty windows; and the original-current exponential average. Complete-record and genuine-domain passages retain the fixed-R outer limit before the SQ limit. The native lower bound and pointwise escort-production condition are not certified by the likelihood estimate.
+
+The [QL nonauthor review](../work/review-quartic-actual-deletion-likelihood-coefficient.md) reconstructs QL1--QL15. It verifies the actual inverse-denominator expansion, Hermite normalization with repeated indices, cancellation of the background fourth-tensor cross term, noncommuting Gaussian trace calculation, nonnegative contractions without B positive semidefinite, and the constant 77/12. Real-parameter dominated differentiation proves only fixed-finite finite-order remainders. The original-current coefficient average is evaluated before the outer limsup; no complex zero-free radius or uniform bulk Taylor majorant is used.
+
+The two reviews are separate from each other and from their reviewers' antecedent source roles. Complete actual raw manuscripts, separately actual raw-review prefixes and full reversible history/navigation maps are archived. All 36 author display blocks and all substantive mathematical text remain unchanged under canonical binding. The [artifact report](batch66-artifact-report.json) distinguishes these content checks from later commit/ref publication and actual changed-body readback. No new numerical execution or peer-checker execution is claimed.
+
 ## Batch65: exact output laws and two separate complete reviews
 
 The [PN nonauthor review](../work/review-pure-noise-erasure-and-exterior-likelihood.md) reconstructs PN1--PN12. It verifies fixed-norm Jensen with the possibly nonzero conditional mean, the true outside marginal and normalized escort, and the direction of the damped comparison. For all-erased observations it checks Hessian I+tS, zero-field oddness, Brascamp--Lieb and arbitrary-field DSS, and independently recalculates the actual likelihood derivative by density integration by parts. The all-time theorem, coupling-graph restriction, noncommuting Gaussian determinant and both GE averaging restrictions retain their full hypotheses.

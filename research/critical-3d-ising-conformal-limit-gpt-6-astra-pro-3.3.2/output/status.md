@@ -2,6 +2,87 @@
 
 Updated: 2026-10-08. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch66 status: the actual small-strength likelihood budget is paid on the stated collapse branch
+
+The original setting is the fixed critical free nearest-neighbor model on Z3. The Gaussian source, variance, convolution normalizer and observation rates remain
+\[
+ w_i=e^{-|i|^2/(2R^2)},\qquad
+ V_R=E X_w^2,\qquad
+ \lambda_R=(G*w_R)(0),\qquad q_i=w_i/\lambda_R,\qquad
+ -\kappa_4(X_w)=2V_R^2\delta_R.
+\]
+A same-SQ branch with \(\delta_R\to0\) is a hypothesis to be tested, not an established fact or an independently selected sequence. No source or rate is renormalized after a hole.
+
+### GX: actual output densities, original current average and complete records
+
+For a genuine free domain H, the observed signal is \(\sqrt{tq_i}\sigma_i\) on H and zero off H. Thus a deleted observed coordinate carries pure noise. Let \(p_{H,I,t}\) denote this actual finite-window output and \(Q_{H,I,t}=N(0,I+tS_{H,I})\) its own matched Gaussian, with \(S_{H,I}=(\sqrt{q_iq_j}G_H(i,j))\). The separate Schur bounds give \(0\preceq S_{H,I}\preceq I\), without comparing two domains in Loewner order.
+
+Peer DO gives a common bounded \(e_R\to0\) on the stated branch and uniform \(\chi^2(p_H\Vert Q_H)\le t^3e_R\), together with specified inverse density moments. [GX](../work/gaussian-reference-gluing-actual-deletion-likelihoods.md) uses the same-prior 4t-to-t Gaussian channel and a self-contained hypercontractive argument to obtain
+\[
+ \|dp_{H,t}/dQ_{H,t}-1\|_{L^4(Q_{H,t})}^2
+ \le64t^3e_R.
+\]
+For the ratio L of two Gaussian references, a covariance path gives
+\[
+ E_{Q_0}L^6\le e^{C t^2\Gamma},\qquad
+ \|L-1\|_{L^4(Q_0)}^2\le C t^2\Gamma e^{K t^2\Gamma}.
+\]
+These formulas use one whitened symmetric covariance difference and allow noncommuting original covariance matrices. Splitting the actual density difference and paying the denominator's inverse moments then gives the finite theorem
+\[
+ \chi^2(p_{H_1,I,t}\Vert p_{H_0,I,t})
+ \le C(t^3e_R+t^2\Gamma_I(H_0,H_1))e^{Kt^2\Gamma_I(H_0,H_1)}.
+\]
+Every matched norm is integrated against its correct reference. The [full review](../work/review-gaussian-reference-gluing-actual-deletion-likelihoods.md) verifies both explicit changes of measure in the numerator term and the reverse-domain direction.
+
+For a finite original box, \(\mathcal Q_{R,\Lambda}\) selects the ordered source marks with \(w_aw_bG_\Lambda(a,b)/V_{R,\Lambda}\), then one original sourced current and one independent original vacuum current. C is their complete positive-union component with its physical marked root. This is the unchanged original law, including repeated-root singletons. The fresh spin/output experiment is independent of that record. GE supplies
+\[
+ E[\Gamma e^{\theta\Gamma}]
+ \le C_\theta(E\Gamma)^{\,1-\theta/c},\qquad 0<\theta<c.
+\]
+Choose a fixed small \(t_*\) so that the Gaussian price \(Kt_*^2\le c/2\). The resulting average is
+\[
+ E_{\mathcal Q_{R,\Lambda}}\chi^2(p_{\Lambda\setminus C,I,t}\Vert p_{\Lambda,I,t})
+ \le Ct^2(t e_R+\sqrt{m_{R,\Lambda}}),\qquad m_{R,\Lambda}=E\Gamma.
+\]
+At fixed R, DO's complete-record total variation and finite-component covariance convergence pass the mean and exponential bounds to the actual infinite law. Their fixed-R deterministic dominator need not be uniform in R for this step. Monotone finite-window likelihood-square norms then pass to the complete actual output.
+
+Writing \(\Xi_C=E_{p_R}(dp^0_{R,C}/dp_R)^2\), GX therefore proves
+\[
+ \sup_{0<t\le t_*}t^{-2}E_{\mathcal Q_R}(\Xi_C(t)-1)
+ \le C(t_*e_R+\sqrt{m_R})
+ \le C(t_*e_R+\delta_R^{1/4})\to0.
+\]
+The exchanged likelihood direction is also controlled. The finite-outer formulation keeps both the observation-window and normalized-strength suprema inside the outer limsup; R varies last. The joint experiments which retain the original current record have this same chi-square average and no extra normalization.
+
+Data processing gives PN's outside-output excess. Since \(0\le e^{-tq(C)}\le1\), the same result pays EH/NW's actual damped excess. These implications apply under the exact branch and strength range above. They do not prove a pointwise-in-time bound on the field-dependent escort production, an arbitrary-strength theorem, or a positive native gain. Old frozen descriptions of the unpaid general likelihood are historical states; GX supplies this new conditional answer without rewriting them.
+
+### QL: what the fourth finite-time coefficient contains
+
+For a fixed finite H,I,q,C, put \(S=E\xi\xi^\top\), \(T=E\xi'\xi'^\top\), \(B=S-T\), \(\Gamma=\operatorname{Tr}B^2\), \(\Lambda=\|S\|_{\rm op}\), \(L=-\kappa_4(\xi)\), and \(D=L-L'\). The alternative spin is zero on a deleted coordinate and follows the true induced free graph on the survivors. [QL](../work/quartic-actual-deletion-likelihood-coefficient.md) and its [review](../work/review-quartic-actual-deletion-likelihood-coefficient.md) prove
+\[
+ \Xi_C(t)=1+\tfrac12t^2\Gamma-t^3\operatorname{Tr}(B^2S)+t^4c_4(C)
+               +O_{H,I,q,C}(t^5),
+\]
+\[
+ c_4(C)=\frac{\|D\|_{\rm HS}^2}{24}
+   +\frac14\sum_{i,j,k,l}(L+D)_{ijkl}B_{ij}B_{kl}
+   +\operatorname{Tr}(B^2S^2)+\frac12\operatorname{Tr}(BSBS)
+   +\frac14\operatorname{Tr}B^4+\frac18\Gamma^2.
+\]
+All sums are ordered and retain coincident indices. In the Hermite calculation the \(D:\operatorname{Sym}(S\otimes B)\) background cross term cancels exactly. The auxiliary Gaussian determinant evaluates only the remaining common Wick polynomial; the actual density denominator has not been replaced.
+
+ED's finite fourth-tensor deletion estimate and entrywise positivity give
+\[
+ 0\le c_4(C)\le\frac{77}{12}\Lambda^2\Gamma+\frac18\Gamma^2.
+\]
+GE then controls the original-current average at already evaluated finite coefficients. The same-SQ outer-limsup bound is of order \(\sqrt{\delta_R}[1+\log(C/\sqrt{\delta_R})]\). The time coefficient is taken first, the outer limsup second, and the same-SQ scale limit last. QL supplies no uniform finite-time remainder and is not the source of GX's positive-time theorem.
+
+More generally, a fixed finite \(t^n\) coefficient involves raw moments only up to order \(2\lfloor n/2\rfloor\), by Hermite orthogonality of a factor whose degree exceeds the total of all remaining factors. In particular sixth moments can first enter at order six. This finite-order fact gives no convergent series or high-order tensor budget.
+
+### Remaining original target
+
+The paid likelihood upper budget is compatible with a small native gain on the hypothetical collapse branch. The same-law positive native lower bound, actual scale-first mean-screen response and trace sufficiency remain unresolved. Neither an independent geometry law nor a collision-conditioned or total-union component may replace the native first-color component to manufacture such a lower bound. A positive Binder floor, a fixed pure-power all-real-mesh limit with all Schwartz moments, uniqueness, non-Gaussianity and complete conformal covariance are still not proved.
+
 ## Batch65 status: the outside likelihood is isolated and two special cases are paid
 
 Let H be the actual finite free zero-field ferromagnet, A=H minus C its genuine induced graph, and I the Gaussian observation set. The alternative retains the A spin signal outside C and has independent pure Gaussian noise on observed C. Its second likelihood moment is Xi_C=int (p_A^0)^2/p_H. No deleted coordinate is replaced by a fair-spin signal.

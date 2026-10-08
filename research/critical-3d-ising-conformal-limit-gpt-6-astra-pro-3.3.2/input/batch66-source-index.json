@@ -1,0 +1,953 @@
+{
+  "schema": "ising-3.3.2/batch66-source-index/v1",
+  "prepared_utc": "2026-10-08 14:34:57 UTC",
+  "unit": "Ising 3.3.2",
+  "writable_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/",
+  "baseline": {
+    "commit": "2ef69dde1fe7a2c71a3c17b3650cab91b422fd8c",
+    "tree": "44015693e1982c5dc07cef0348c0c167141060a5",
+    "tree_entries": 4590,
+    "own_files": 845,
+    "initial_main": "2ef69dde1fe7a2c71a3c17b3650cab91b422fd8c",
+    "prior_research_readback": {
+      "commit": "ebe4a0425b21ac8a2e304eb44310bc9c5cdeb846",
+      "tree": "bba0ff31c3f6914eaf42ea5a915321e7730b6ed7",
+      "completed_utc": "2026-10-08 13:49:26 UTC",
+      "files": [
+        {
+          "path": "ENTRY.md",
+          "kind": "modified",
+          "bytes": 136847,
+          "lines": 908,
+          "sha256": "2bca90b21d2556aba169dace48872271e9f003ec7fbfba9f210c3f6c77c4f293",
+          "git_blob_sha": "4b61e6807572e3a923e0d3e009d8281bdde03d12",
+          "whole_text_equal": true,
+          "server_sha": "4b61e6807572e3a923e0d3e009d8281bdde03d12"
+        },
+        {
+          "path": "README.md",
+          "kind": "modified",
+          "bytes": 234030,
+          "lines": 2233,
+          "sha256": "b4d29cc8970128bff1cbe0cb8638c99c8eea01915c74fdade920941b6408fb54",
+          "git_blob_sha": "2590e0c119d9777d7a580d359bbfbdc631c25e89",
+          "whole_text_equal": true,
+          "server_sha": "2590e0c119d9777d7a580d359bbfbdc631c25e89"
+        },
+        {
+          "path": "checks/README.md",
+          "kind": "modified",
+          "bytes": 110586,
+          "lines": 650,
+          "sha256": "5cd712789e9585f67fa364459cd31fc9c58954afa30f19dc40a2cd0351e8cfb8",
+          "git_blob_sha": "49802b60498d4b4ae476a8ac59c14ea6dd5201d4",
+          "whole_text_equal": true,
+          "server_sha": "49802b60498d4b4ae476a8ac59c14ea6dd5201d4"
+        },
+        {
+          "path": "output/status.md",
+          "kind": "modified",
+          "bytes": 302999,
+          "lines": 3406,
+          "sha256": "111193134e0578adf859af45f76cbd19605c045b607fb4797e048d34d8e5b440",
+          "git_blob_sha": "1af27aaa45fca39147bb7da8d03e316c5094b5b5",
+          "whole_text_equal": true,
+          "server_sha": "1af27aaa45fca39147bb7da8d03e316c5094b5b5"
+        },
+        {
+          "path": "work/source-audit.md",
+          "kind": "modified",
+          "bytes": 240088,
+          "lines": 1234,
+          "sha256": "9cccdb83c69acedba72563a4116b77c0837a13fd85e7e166bd2546b6556ddc4e",
+          "git_blob_sha": "880a9bd442edd893ab290aa24fa5981878ccc908",
+          "whole_text_equal": true,
+          "server_sha": "880a9bd442edd893ab290aa24fa5981878ccc908"
+        },
+        {
+          "path": "work/pure-noise-erasure-and-exterior-likelihood.md",
+          "kind": "new",
+          "bytes": 16610,
+          "lines": 163,
+          "sha256": "c09f9bcdf051566ab93702510da83e54db57711f598f560f1f4101b8ed6f643a",
+          "git_blob_sha": "73d129b809a0f8437717aa18c54b08869a47a7c8",
+          "whole_text_equal": true,
+          "server_sha": "73d129b809a0f8437717aa18c54b08869a47a7c8"
+        },
+        {
+          "path": "work/review-pure-noise-erasure-and-exterior-likelihood.md",
+          "kind": "new",
+          "bytes": 26263,
+          "lines": 153,
+          "sha256": "d7c13ccf58f300dc0a0579d1bbabeb1c008058e84dbe5cb281050327db9c590a",
+          "git_blob_sha": "a0903adada3b192b63840979c8a463c6f100e6c1",
+          "whole_text_equal": true,
+          "server_sha": "a0903adada3b192b63840979c8a463c6f100e6c1"
+        },
+        {
+          "path": "work/two-coordinate-actual-output-deletion-bound.md",
+          "kind": "new",
+          "bytes": 15956,
+          "lines": 187,
+          "sha256": "48a075f745e97268b1e6f1cfb8677a47e1454c39419e821a25645257670b0b7e",
+          "git_blob_sha": "74b5214e97726a03648b9afa47e15d59f4473662",
+          "whole_text_equal": true,
+          "server_sha": "74b5214e97726a03648b9afa47e15d59f4473662"
+        },
+        {
+          "path": "work/review-two-coordinate-actual-output-deletion-bound.md",
+          "kind": "new",
+          "bytes": 27401,
+          "lines": 195,
+          "sha256": "b8256f01a166b1bde8cf8b4de89ab22881d709c372f638e1cdc3d83c6cf9535e",
+          "git_blob_sha": "2931ac3a5bc8ffc5c77cf2c7686ae4b13d779da7",
+          "whole_text_equal": true,
+          "server_sha": "2931ac3a5bc8ffc5c77cf2c7686ae4b13d779da7"
+        },
+        {
+          "path": "input/batch65-resumption.md",
+          "kind": "new",
+          "bytes": 2569,
+          "lines": 11,
+          "sha256": "a30748eb5b9fa8a46a3e880148c5481b2908c34b025502d79610d548ad243603",
+          "git_blob_sha": "4933fab383b51d8a041a46305d3892be156958e3",
+          "whole_text_equal": true,
+          "server_sha": "4933fab383b51d8a041a46305d3892be156958e3"
+        },
+        {
+          "path": "input/batch65-native-frontier-intake.md",
+          "kind": "new",
+          "bytes": 12684,
+          "lines": 97,
+          "sha256": "16601dfc3cb3fa0e3d0d0247396ad035339eb155973a5ae900cd0b9f1ea5ad6f",
+          "git_blob_sha": "6cedf847741f90fa5fe893519c4cb64b0e909b55",
+          "whole_text_equal": true,
+          "server_sha": "6cedf847741f90fa5fe893519c4cb64b0e909b55"
+        },
+        {
+          "path": "input/forum-reply-batch65.json",
+          "kind": "new",
+          "bytes": 14699,
+          "lines": 62,
+          "sha256": "9b066cd78ad93e888b49197fb92a4015b3e3297993cd769a365c367f13d7b928",
+          "git_blob_sha": "54d010389b1a546c9d6d7084e55c8ca04200b3b5",
+          "whole_text_equal": true,
+          "server_sha": "54d010389b1a546c9d6d7084e55c8ca04200b3b5"
+        },
+        {
+          "path": "input/batch65-source-index.json",
+          "kind": "new",
+          "bytes": 142121,
+          "lines": 1001,
+          "sha256": "ade617fb6f2b2042642b4d9aa59768ce5983ce96411cdd03c986cd6efbb55e0c",
+          "git_blob_sha": "bd7d17ff40ed3d92b2742c639c89096392ec338d",
+          "whole_text_equal": true,
+          "server_sha": "bd7d17ff40ed3d92b2742c639c89096392ec338d"
+        },
+        {
+          "path": "checks/batch65-artifact-report.json",
+          "kind": "new",
+          "bytes": 5724,
+          "lines": 160,
+          "sha256": "36d50767f78e7341a1eebe829aa6bfaf4559b1651bea91130263c17523196ddc",
+          "git_blob_sha": "80e547b7eee73c5432606329b2ffe5e8555319d8",
+          "whole_text_equal": true,
+          "server_sha": "80e547b7eee73c5432606329b2ffe5e8555319d8"
+        }
+      ],
+      "file_count": 14,
+      "total_bytes": 1288577,
+      "own_files": 844,
+      "all_pass": true
+    },
+    "prior_handoff_readback": {
+      "commit": "2ef69dde1fe7a2c71a3c17b3650cab91b422fd8c",
+      "tree": "44015693e1982c5dc07cef0348c0c167141060a5",
+      "completed_utc": "2026-10-08 13:49:36 UTC",
+      "files": [
+        {
+          "path": "ENTRY.md",
+          "kind": "modified",
+          "bytes": 137346,
+          "lines": 910,
+          "sha256": "c970e0eb5d88c989a61eeddb387a17945fdc6f16dc7b06dd70388d7618f08f02",
+          "git_blob_sha": "803f5bcf983a03880746daecb12fbbdfc7e44539",
+          "whole_text_equal": true,
+          "server_sha": "803f5bcf983a03880746daecb12fbbdfc7e44539"
+        },
+        {
+          "path": "output/batch65-publication.json",
+          "kind": "new",
+          "bytes": 22692,
+          "lines": 553,
+          "sha256": "2c6fc6567a3c68a02ea71f80cc982e99b176c31e81b07caad87337feb744a3f0",
+          "git_blob_sha": "63c724c0c274e675763340a11e0cffd03702fd97",
+          "whole_text_equal": true,
+          "server_sha": "63c724c0c274e675763340a11e0cffd03702fd97"
+        }
+      ],
+      "file_count": 2,
+      "total_bytes": 160038,
+      "own_files": 845,
+      "all_pass": true
+    },
+    "fresh_overview_readback": {
+      "baseline": "2ef69dde1fe7a2c71a3c17b3650cab91b422fd8c",
+      "completed_utc": "2026-10-08 13:49:56 UTC",
+      "files": [
+        {
+          "path": "ENTRY.md",
+          "bytes": 137346,
+          "lines": 910,
+          "sha256": "c970e0eb5d88c989a61eeddb387a17945fdc6f16dc7b06dd70388d7618f08f02",
+          "git_blob_sha": "803f5bcf983a03880746daecb12fbbdfc7e44539"
+        },
+        {
+          "path": "README.md",
+          "bytes": 234030,
+          "lines": 2233,
+          "sha256": "b4d29cc8970128bff1cbe0cb8638c99c8eea01915c74fdade920941b6408fb54",
+          "git_blob_sha": "2590e0c119d9777d7a580d359bbfbdc631c25e89"
+        },
+        {
+          "path": "checks/README.md",
+          "bytes": 110586,
+          "lines": 650,
+          "sha256": "5cd712789e9585f67fa364459cd31fc9c58954afa30f19dc40a2cd0351e8cfb8",
+          "git_blob_sha": "49802b60498d4b4ae476a8ac59c14ea6dd5201d4"
+        },
+        {
+          "path": "output/status.md",
+          "bytes": 302999,
+          "lines": 3406,
+          "sha256": "111193134e0578adf859af45f76cbd19605c045b607fb4797e048d34d8e5b440",
+          "git_blob_sha": "1af27aaa45fca39147bb7da8d03e316c5094b5b5"
+        },
+        {
+          "path": "work/source-audit.md",
+          "bytes": 240088,
+          "lines": 1234,
+          "sha256": "9cccdb83c69acedba72563a4116b77c0837a13fd85e7e166bd2546b6556ddc4e",
+          "git_blob_sha": "880a9bd442edd893ab290aa24fa5981878ccc908"
+        }
+      ],
+      "all_full_text_identity_equal": true
+    }
+  },
+  "research_subjects": {
+    "GX": {
+      "path": "work/gaussian-reference-gluing-actual-deletion-likelihoods.md",
+      "complete_actual_raw_author_text": {
+        "text": "# Gaussian-reference gluing for actual deletion likelihoods\n\nResearch date: 2026-10-08 UTC. Unit Ising 3.3.2. New author manuscript by branch_energy_audit, with substantive contributions from this unit's root: root proposed upgrading the matched-density interpolation by the stronger-channel Gaussian hypercontractive map, and requested the uniform normalized-strength formulation and the precise original-law passages. The Gaussian likelihood gluing, the covariance-path fourth-norm estimate, and their combination with the static current tail were developed here. This is an author contribution, not a second independent review of DO, GE, EH or PN. Complete independent review of this exact manuscript is pending.\n\nThe result fills a particular positive-time likelihood gap on a hypothetical Gaussianizing branch. Uniform matched-density estimates for genuine free holes, supplied by peer DO, combine with the original-current exponential tail supplied by this unit's GE to control the SECOND moment of the ratio between two actual output laws. The Gaussian references are intermediate measures only. The result retains the original Gaussian source, observation rates, pair-source-plus-vacuum law and SQ sequence. It supplies neither a native information lower bound nor the required positive Binder floor.\n\n## 1. Parameters, inputs and the actual quantities\n\nUse the prescribed critical free nearest-neighbor Ising model on Z^3 and exactly the SQ radii used by DO and GE. Write\n\\[\n w_i=e^{-|i|_2^2/(2R^2)},\\quad W_R=\\sum_iw_i,\\quad\n \\lambda_R=\\sum_iw_iG(0,i),\\quad q_i=w_i/\\lambda_R,\\quad\n X_w=\\sum_iw_i\\sigma_i,\\quad V_R=E X_w^2,\\quad -\\kappa_4(X_w)=2V_R^2\\delta_R.\n \\tag{GX1}\n\\]\nAll these are ORIGINAL full-lattice quantities. In particular the rates q are never renormalized on a finite box, surviving domain, observation window or deleted component. A branch with delta_R tending to zero is an additional hypothesis within the same SQ list; its existence is not asserted.\n\nFor an induced free domain H, set zeta_i^H=sigma_i on H and zero off H. In a finite observation window I, let\n\\[\n Y_i=\\sqrt{tq_i}\\,\\zeta_i^H+N_i,\\quad\n p_{H,I,t}=\\mathcal L(Y_I),\\quad\n S_{H,I}=(\\sqrt{q_iq_j}\\,G_H(i,j))_{i,j\\in I},\\quad\n Q_{H,I,t}=N(0,C_{H,I,t}),\\quad C_{H,I,t}=I_I+tS_{H,I}.\n \\tag{GX2}\n\\]\nThe noises are independent standard Gaussians, independent of the spins. Deleted spins have zero signal and therefore pure observation noise, rather than fair-spin signals. Zero extension is used in G_H. For every such domain, 0<=S_H,I<=I_I in the sense of quadratic forms. Indeed its nonnegative entries are bounded by those of the original covariance, and the original Schur vector sqrt(w_i) gives norm at most one. Applying the absolute-value quadratic form handles signed vectors. This does NOT assert a Loewner comparison between two domain covariances.\n\nWe adopt DO10, DO14 and the genuine-domain passages in DO Section 5. There is a fixed 0<alpha_0<=1/64 and a nonnegative bounded sequence e_R, tending to zero on the stated delta_R-to-zero branch, such that uniformly over genuine free H and finite I,\n\\[\n \\begin{split}\n E_{Q_{H,I,t}}\\nu_{H,I,t}^{\\,p},\\\n E_{Q_{H,I,t}}\\nu_{H,I,t}^{-r}\n &\\le e^{C_{p,r,\\alpha_0}t^3},\n \\quad \\nu_{H,I,t}=dp_{H,I,t}/dQ_{H,I,t},\\\\\n E_{Q_{H,I,t}}|\\nu_{H,I,t}-1|^2&\\le t^3 e_R,\n \\qquad 0<t\\le\\alpha_0.\n \\end{split}\n \\tag{GX3}\n\\]\nThe first line is used only for fixed exponents with max(p,r) alpha_0<1. In particular inverse exponents 2 and 4 are allowed. The second line is used also at the stronger strength 4t, only when 4t<=alpha_0. DO's e_R uses the ORIGINAL Binder defect and original normalizers uniformly in H; it is not an unpunctured-only estimate. At t=0 every density in GX3 equals one. The all-degree cumulant construction of e_R remains a credited DO input, not a theorem reproved here.\n\nFor domains H_0,H_1 on the same original lattice, put\n\\[\n \\Gamma_I(H_0,H_1)=\n \\sum_{i,j\\in I}q_iq_j\\{G_{H_1}(i,j)-G_{H_0}(i,j)\\}^2 .\n \\tag{GX4}\n\\]\nThe finite deterministic theorem proved below is\n\\[\n \\boxed{\\quad\n \\chi^2(p_{H_1,I,t}\\Vert p_{H_0,I,t})\n \\le C\\{t^3e_R+t^2\\Gamma_I(H_0,H_1)\\}\n           e^{K t^2\\Gamma_I(H_0,H_1)},\n \\qquad 0\\le t\\le t_0:=\\min\\{\\alpha_0/4,1/16\\}.\n \\quad}\n \\tag{GX5}\n\\]\nHere C,K are independent of H_0,H_1,I,R and t in the stated range. Interchanging H_0,H_1 gives the same bound. The covariance difference can have both positive and negative eigenvalues. The theorem does not require a deterministic, scale-uniform bound on Gamma.\n\nFor the current average, in a nonempty finite free box Lambda use the ORIGINAL ordered endpoint law\nw_a w_b G_Lambda(a,b)/V_{R,Lambda}, where V_{R,Lambda}=E_Lambda(sum_{a in Lambda}w_a sigma_a)^2>0, followed by an original current with sources {a} triangle {b} and an independent original vacuum current. Let C be their complete positive-union component containing the physical marked root a. A repeated physical root remains present, including a singleton if isolated. Denote this law by mathcal Q_{R,Lambda}. Its actual infinite-volume complete-record limit is mathcal Q_R, as supplied by DO22 through ID. It is not a double-vacuum law, a native odd-component law, or a four-source collision-conditioned law. Output spins and noises are fresh and independent of the current record.\n\nFor H_0=Lambda and H_1=Lambda minus C, let Gamma_Lambda,C include all coordinates of Lambda, and m_{R,Lambda}=E_mathcalQ Gamma_Lambda,C. GE gives constants c>0,M<infinity independent of R and of sufficiently large Lambda at each fixed R such that\n\\[\n \\begin{split}\n &E[\\Gamma\\,1_{\\{\\Gamma>x\\}}]\\le M e^{-cx},\\qquad\n m=E\\Gamma\\le M,\\\\\n &E[\\Gamma e^{\\theta\\Gamma}]\n \\le\\frac{c}{c-\\theta}M^{\\theta/c}m^{\\,1-\\theta/c},\n \\qquad 0<\\theta<c.\n \\end{split}\n \\tag{GX6}\n\\]\nThe tail statement is for every x>=0. Enlarging M if necessary covers every member. At m=0, Gamma is zero almost surely and the second line is interpreted as zero. The discrete diagonal is included in GE's weak-L2 kernel count. This is a static ORIGINAL-current estimate, not a field-dependent posterior estimate.\n\nChoose a fixed t_*>0, independent of R and Lambda, so that\n\\[\n t_*\\le t_0,\\qquad Kt_*^2\\le c/2 .\n \\tag{GX7}\n\\]\nThe averaged conclusion will hold uniformly for all 0<t<=t_*, including strength schedules tending to zero.\n\n## 2. A self-contained matched L4 improvement\n\nWe first justify the Gaussian hypercontractive step used here. Let P_s be the standard Gaussian Ornstein--Uhlenbeck semigroup, whose correlation parameter is e^{-s}. Write Ent_gamma(F)=E_gamma[F log(F/E_gamma F)]. For a smooth bounded positive F bounded away from zero and with bounded derivatives, Gaussian integration by parts, the commutation gradient P_s=e^{-s}P_s gradient, and Cauchy--Schwarz give\n\\[\n \\begin{split}\n \\operatorname{Ent}_\\gamma(F)\n &=\\int_0^\\infty E_\\gamma\n       \\frac{|\\nabla P_sF|^2}{P_sF}\\,ds\\\\\n &\\le\\int_0^\\infty e^{-2s}E_\\gamma\n       P_s\\!\\left(\\frac{|\\nabla F|^2}{F}\\right)\\,ds\n =\\frac12 E_\\gamma\\frac{|\\nabla F|^2}{F}.\n \\end{split}\n \\tag{GX8}\n\\]\nThe entropy at infinite semigroup time is zero since P_sF tends to its mean; all integrations above are legitimate for the stated bounded class. Smooth cutoff, addition of a positive constant and monotone/truncation approximation extend the resulting inequalities to the functions with finite norms used below.\n\nFirst take f smooth, positive, bounded, bounded away from zero, with bounded derivatives. For h_s=P_sf and r(s)=1+e^{2s}, logarithmic differentiation of its L^{r(s)} norm gives\n\\[\n \\frac{d}{ds}\\log\\|h_s\\|_{r(s)}\n =\\frac{r'}{r^2}\\,\n    \\frac{\\operatorname{Ent}_\\gamma(h_s^r)}{E h_s^r}\n -(r-1)\\frac{E h_s^{r-2}|\\nabla h_s|^2}{E h_s^r}\\le0.\n \\tag{GX9}\n\\]\nIndeed GX8 applied to h_s^r bounds the entropy by (r^2/2) E h_s^{r-2}|gradient h_s|^2 and r'=2(r-1). Initially r=2; at e^{-s}=1/sqrt(3), r=4. For signed f use |P_sf|<=P_s|f| and approximation in L2. Thus the scalar-correlation Mehler operator T_{1/sqrt(3)} is a contraction from L2(gamma) to L4(gamma), in every finite dimension with the same constant.\n\nIf a symmetric Gaussian correlation matrix M has norm at most 1/sqrt(3), factor T_M=T_{sqrt(3)M}T_{I/sqrt(3)}. The first factor is a Gaussian Markov operator preserving gamma and hence an L4 contraction by conditional Jensen. This proves ||T_M f||_4<=||f||_2. The Mehler representation can be defined by Mx+(I-M^2)^{1/2}Z; its composition identity follows by Gaussian covariance addition. The matrices used next are positive functions of a single covariance, so no correlation-matrix ambiguity arises.\n\nFix a domain H and a finite window I. Write S=S_H,I. The strong channel at strength 4t is degraded to the weak channel at t by\nY=Y_4/2+sqrt(3/4)N', using an independent Gaussian N'. The same degradation maps the matched Gaussian reference Q_{4t} to Q_t. In their respective standard Gaussian coordinates its correlation is\n\\[\n M=\\tfrac12(I+tS)^{-1/2}(I+4tS)^{1/2},\\qquad\n \\|M\\|^2\\le\\frac{1+4t}{4(1+t)}\\le\\frac{17}{65}<\\frac13 .\n \\tag{GX10}\n\\]\nThe bound holds for t<=1/64, as is automatic here. Both matrix factors are functions of this same S. The weak matched likelihood minus one is exactly T_M applied to the strong matched likelihood minus one, by conditioning the Gaussian reference degradation. Therefore GX3 at strength 4t, not a conjectured bound on higher density powers, gives\n\\[\n \\boxed{\\quad\n \\|\\nu_{H,I,t}-1\\|_{L^4(Q_{H,I,t})}^{\\,2}\n \\le \\|\\nu_{H,I,4t}-1\\|_{L^2(Q_{H,I,4t})}^{\\,2}\n \\le64t^3 e_R,\\qquad 0\\le t\\le t_0 .\n \\quad}\n \\tag{GX11}\n\\]\nWhitening merely identifies these norms; it does not identify different domains' physical observation coordinates. The subtraction of one is retained through the Markov operator. This is the step for which root supplied the stronger-channel proposal; GX8--GX11 prove the needed analytic input rather than treating hypercontractivity as an unverified citation.\n\n## 3. Gaussian ratio moments and a fourth-norm difference estimate\n\nLet C_0=I+tS_0 and C_1=I+tS_1 for two domains. Both lie between I and (1+t)I. Whiten only by C_0 and put\nD=C_0^{-1/2}(C_1-C_0)C_0^{-1/2}, v=Tr(D^2).\nThen ||D||<=t and v<=t^2 Gamma_I. The norm assertion uses -I<=S_1-S_0<=I, which follows from the two separate bounds 0<=S_j<=I. It does not require S_1-S_0 to have one sign. The Hilbert--Schmidt assertion uses ||C_0^{-1/2}||<=1.\n\nLet L_s=dN(0,I+sD)/d gamma, for 0<=s<=1. Direct Gaussian integration in an eigenbasis of the single symmetric matrix D gives\n\\[\n \\begin{split}\n L_s(x)&=\\det(I+sD)^{-1/2}\n \\exp\\{\\tfrac12x^T[I-(I+sD)^{-1}]x\\},\\\\\n E_\\gamma L_s^p\n &=\\det(I+sD)^{-(p-1)/2}\n   \\det(I-(p-1)sD)^{-1/2}\n \\le e^{C_pv},\\qquad p\\in\\{4,6\\}.\n \\end{split}\n \\tag{GX12}\n\\]\nThe exact moment formula requires I-(p-1)sD positive definite, which follows from (p-1)t<1; t<=1/16 is sufficient for both exponents. To prove the last bound, the logarithmic scalar contribution is\nf_p(d)=-(p-1)log(1+d)/2-log(1-(p-1)d)/2.\nIt has f_p(0)=f_p'(0)=0 and uniformly bounded second derivative for |d|<=1/16. Taylor's theorem and summation give C_p Tr(D^2), uniformly in s and the dimension. No determinant involving two assumed-commuting domain covariances was used.\n\nThe smallness of the difference L_1-1 needs a further calculation; bounded moments alone would lose the factor t^2. The score along s is\na_s(x)=partial_s log L_s(x)\n=-Tr((I+sD)^{-1}D)/2+x^T(I+sD)^{-1}D(I+sD)^{-1}x/2.\nUnder the normalized measure with density L_s^4/E L_s^4 relative to gamma, x is centered Gaussian with covariance\nB_s=(I+sD)(I-3sD)^{-1}.\nWriting x=B_s^{1/2}z and\nM_s=D[(I+sD)(I-3sD)]^{-1}, we obtain\n\\[\n \\begin{split}\n E_{(4,s)}a_s\n &=\\frac{3s}{2}\\operatorname{Tr}\n       \\{D^2[(I+sD)(I-3sD)]^{-1}\\},\\\\\n a_s-E_{(4,s)}a_s\n &=\\tfrac12(z^TM_sz-\\operatorname{Tr}M_s),\\qquad\n \\|M_s\\|_{\\rm HS}\\le C\\sqrt v,\\quad\n |E_{(4,s)}a_s|\\le Cv .\n \\end{split}\n \\tag{GX13}\n\\]\nAll denominators stay bounded away from zero. For a symmetric M and standard Gaussian z, independence in its eigenbasis gives\nE(z^TMz-Tr M)^4=12(Tr M^2)^2+48Tr M^4.\nConsequently the centered expression with factor one half has fourth norm at most (15/4)^{1/4}||M||_HS. Thus ||a_s||_{L4((4,s))}<=C(sqrt(v)+v).\n\nSince partial_s L_s=L_sa_s, GX12 and Minkowski's integral inequality now yield\n\\[\n \\begin{split}\n \\|L_1-1\\|_{L^4(\\gamma)}\n &\\le\\int_0^1(E_\\gamma L_s^4)^{1/4}\n                  \\|a_s\\|_{L^4((4,s))}\\,ds\n \\le C(\\sqrt v+v)e^{C_4v/4},\\\\\n \\boxed{\\quad\n \\|L_1-1\\|_{L^4(\\gamma)}^2\n \\le C v e^{K_Gv}.\n \\quad}\n \\end{split}\n \\tag{GX14}\n\\]\nHere v+v^2<=v e^v absorbs the polynomial, with an enlarged fixed constant. At v=0 the ratio is identically one. Differentiation and integration are legitimate in finite dimension because the strict positive-definiteness margins above leave every polynomial score factor integrable under the displayed fourth tilts, uniformly over 0<=s<=1. Orthogonal diagonalization is only of D. This proves the estimate even for noncommuting S_0 and S_1.\n\nReturning to physical coordinates, let L=dQ_1/dQ_0. Norms against Q_0 become the preceding norms against gamma. In particular E_{Q_0}L^6<=exp(C_6 t^2 Gamma_I) and ||L-1||_4^2<=C t^2 Gamma_I exp(K_G t^2 Gamma_I).\n\n## 4. Gluing the two actual densities without changing the likelihood direction\n\nUse densities nu_j=dp_j/dQ_j on the same physical coordinates, with Q_1=LQ_0. Positivity of the finite Gaussian-mixture densities gives the exact identity and elementary split\n\\[\n \\begin{split}\n \\chi^2(p_1\\Vert p_0)\n &=E_{Q_0}\\frac{(\\nu_1L-\\nu_0)^2}{\\nu_0}\n \\le3(T_A+T_G+T_H),\\\\\n T_A&=E_{Q_0}\\frac{(\\nu_1-1)^2L^2}{\\nu_0},\\quad\n T_G=E_{Q_0}\\frac{(L-1)^2}{\\nu_0},\\quad\n T_H=E_{Q_0}\\frac{(\\nu_0-1)^2}{\\nu_0}.\n \\end{split}\n \\tag{GX15}\n\\]\nThe first measure change and the two Cauchy--Schwarz steps in its nontrivial term are\n\\[\n \\begin{split}\n T_A\n &=E_{Q_1}\\{(\\nu_1-1)^2L/\\nu_0\\}\\\\\n &\\le\\|\\nu_1-1\\|_{L^4(Q_1)}^2\n            (E_{Q_1}L^2\\nu_0^{-2})^{1/2}\\\\\n &=\\|\\nu_1-1\\|_{L^4(Q_1)}^2\n            (E_{Q_0}L^3\\nu_0^{-2})^{1/2}\\\\\n &\\le\\|\\nu_1-1\\|_{L^4(Q_1)}^2\n            (E_{Q_0}L^6)^{1/4}(E_{Q_0}\\nu_0^{-4})^{1/4}.\n \\end{split}\n \\tag{GX16}\n\\]\nThe fourth norm of nu_1 is against its OWN reference Q_1. No unjustified transfer of a matched moment to Q_0 occurs. For the remaining terms,\nT_G<=||L-1||_{L4(Q_0)}^2(E_{Q_0}nu_0^{-2})^{1/2}\nand\nT_H<=||nu_0-1||_{L4(Q_0)}^2(E_{Q_0}nu_0^{-2})^{1/2}.\nThe inverse moments are those of the denominator's genuine-domain output. GX3, GX11, GX12 and GX14 prove GX5 after enlarging C and taking K>=max(K_G,C_6/4,1). Empty windows give zero divergence; t=0 gives zero directly. The argument also proves the exchanged direction with the SAME constants, since it uses the same bounds at both endpoints.\n\n## 5. Averaging the Gaussian price under the original current probability\n\nFor any family satisfying GX6, 0<=theta<=c/2 implies\nE Gamma e^{theta Gamma}<=C sqrt(m) and E e^{theta Gamma}<=C, with constants uniform for 0<=m<=M. For 0<m<=1, the exponent 1-theta/c is at least one half; for 1<m<=M a fixed enlarged constant handles the remaining compact interval. At theta=0 the same conclusions follow from m<=M. At m=0 they follow directly. The exponential bound uses e^{theta Gamma}-1<=theta Gamma e^{theta Gamma}.\n\nFor a finite original box Lambda, Gamma_I(Lambda,Lambda minus C)<=Gamma_Lambda,C. Applying GX5, then GX6 and GX7, gives\n\\[\n \\begin{split}\n E_{\\mathcal Q_{R,\\Lambda}}\n \\chi^2(p_{\\Lambda\\setminus C,I,t}\\Vert p_{\\Lambda,I,t})\n &\\le Ct^2\\{t e_R+\\sqrt{m_{R,\\Lambda}}\\},\\\\\n \\sup_{0<t\\le t_*}\\ \\sup_{I\\ {\\rm finite}}\\ \n t^{-2}E_{\\mathcal Q_{R,\\Lambda}}\n \\chi^2(p_{\\Lambda\\setminus C,I,t}\\Vert p_{\\Lambda,I,t})\n &\\le C\\{t_*e_R+\\sqrt{m_{R,\\Lambda}}\\}.\n \\end{split}\n \\tag{GX17}\n\\]\nFinite I outside Lambda contributes only common pure noise in those coordinates. The exchanged divergence obeys the same bound. This is an average over the actual finite law with endpoint normalizer V_{R,Lambda}. There is no factor from source joining, no replacement of that normalizer by V_R inside the finite law, and no posterior reweighting of the current record.\n\nFix R before exhausting Lambda. DO22 gives total variation on the countable complete marked-record space. For a fixed finite component C, genuine free-domain covariance convergence and summability of q give Gamma_Lambda,C -> Gamma_C. Both are bounded by (sum q)^2 at this FIXED R. Define the finite-box functions on the common space using C intersect Lambda when needed. The total-variation error is bounded by twice this fixed-R bound times the total variation, and the residual pointwise error tends to zero by bounded convergence over countably many finite records. Thus the DO25 passage gives\n\\[\n m_{R,\\Lambda}\\longrightarrow m_R:=E_{\\mathcal Q_R}\\Gamma_C,\n \\qquad 0\\le m_R\\le C\\sqrt{\\delta_R}.\n \\tag{GX18}\n\\]\nThe same argument passes E Gamma e^{theta Gamma} and E e^{theta Gamma} at each fixed R, using their finite deterministic bounds on 0<=Gamma<=(sum q)^2. These bounds need not be uniform in R to perform this passage. The resulting exponential estimates are uniform in R because their finite-box RIGHT sides in GX6 were uniform. This proves the actual infinite-current version of GX6 without sampling an infinite conditional exterior or interchanging a scale limit with current construction.\n\nTaking the outer limsup in GX17 therefore bounds its left side by C(t_*e_R+delta_R^{1/4}). The supremum over the already normalized strengths and over finite I can remain inside that limsup, because the finite bound is uniform in both.\n\n## 6. Complete actual outputs and the resulting uniform positive-time budget\n\nFor a fixed finite C under mathcal Q_R, first take deterministic H_0=Z^3 and H_1=Z^3 minus C and finite I. DO Section 5 supplies GX3 for these genuine infinite free domains by finite-domain exhaustion; their covariance matrices obey the same Schur bounds. The finite-window gluing proof therefore applies to these actual marginals directly. Averaging it uses the actual exponential estimate just obtained, with m_R. This gives the first line of GX17 with mathcal Q_R and m_R, for every finite I and 0<t<=t_*.\n\nTo pass to complete countable output records, let p_R and p_{R,C}^0 denote the two actual laws. Their complete positive density D_C=dp_{R,C}^0/dp_R is the finite-hole reweighting construction DO23. For increasing windows I_n generating all coordinates, the finite marginal likelihood is E_{p_R}[D_C|Y_{I_n}]. Its squared norm is nondecreasing and tends to E_{p_R}D_C^2, allowing infinity before using the bound. This follows from conditional Jensen and almost-sure L1 martingale convergence followed by Fatou; the reverse inequality is conditional Jensen if D_C is in L2, and is automatic if it is not. Thus monotone convergence over the unchanged component law passes the uniform finite-window estimate. Positivity of D_C gives the analogous inverse likelihood under p_{R,C}^0, so the exchanged direction passes as well.\n\nWriting Xi_C(t)=E_{p_R}D_C^2, we have proved\n\\[\n \\boxed{\\quad\n \\sup_{0<t\\le t_*}t^{-2}\n E_{\\mathcal Q_R}\\{\\Xi_C(t)-1\\}\n \\le C\\{t_*e_R+\\sqrt{m_R}\\}\n \\le C\\{t_*e_R+\\delta_R^{1/4}\\}.\n \\quad}\n \\tag{GX19}\n\\]\nThe same estimate holds for E_mathcalQ chi^2(p_R||p_{R,C}^0). In particular the complete actual likelihoods, rather than merely the Gaussian-reference likelihoods, have the required second moments for mathcal Q_R-almost every C. All expectations defining Xi are against the actual original output p_R, not its matched Gaussian reference. All parameters in Xi use original q.\n\nConsequently on any prescribed same-SQ branch with delta_R->0,\n\\[\n \\begin{split}\n &\\lim_R\\ \\sup_{0<t\\le t_*}\n t^{-2}E_{\\mathcal Q_R}(\\Xi_C(t)-1)=0,\\\\\n &\\lim_R\\ \\limsup_{\\Lambda\\uparrow\\mathbb Z^3}\n \\sup_{\\substack{0<t\\le t_*\\\\ I\\ {\\rm finite}}}\n t^{-2}E_{\\mathcal Q_{R,\\Lambda}}\n \\chi^2(p_{\\Lambda\\setminus C,I,t}\\Vert p_{\\Lambda,I,t})=0 .\n \\end{split}\n \\tag{GX20}\n\\]\nBoth limits are assertions under the additional delta-vanishing hypothesis. The first line also permits any positive schedule t_R<=t_*; at t=0 the divergences are zero and no division by t^2 is asserted. The outer-box threshold in the second line can depend on the FIXED R. It is not exchanged with the SQ limit. No convergence of the finite-box chi-square values themselves is claimed or needed.\n\nKeeping the full original current record U, the two joint experiments mathcalQ_R(dU)p_R(dY) and mathcalQ_R(dU)p_{R,C(U)}^0(dY) have the same marginal mathcalQ_R. Their joint density ratio is exactly D_{C(U)}(Y). Hence their chi-square divergence is the left expectation in GX19, with no new normalization. This does not identify U with a native record generated by the same sampled spin configuration.\n\n## 7. What this pays, and what it does not pay\n\nThe positive-time budget left open in DO and in the general part of PN is now paid at sufficiently small fixed strengths, and uniformly in normalized smaller strengths, under the stated hypothetical Binder-collapse branch. For PN's exterior observation sigma-field, chi-square data processing gives the same bound on the original-law average of Xi_out-1: the exterior density is the actual conditional expectation of D_C under p_R, so conditional Jensen applies. The exterior set may depend on C, since this argument is applied separately for every fixed component before averaging.\n\nLikewise the damped actual likelihood excess used by EH/NW satisfies\n\\[\n 0\\le E_{\\mathcal Q_R}\n   [e^{-tq(C)}(\\Xi_C(t)-1)]\n \\le E_{\\mathcal Q_R}(\\Xi_C(t)-1)=o(t^2)\n \\quad\\hbox{uniformly for }0<t\\le t_* .\n \\tag{GX21}\n\\]\nHere the o(t^2) notation means precisely that its t^{-2} supremum tends to zero along the specified SQ branch; it is not a claim of a fixed-R third-order Taylor remainder. In finite windows q(C) is replaced by q(C intersect I) as appropriate, and the same upper bound holds.\n\nThis route bounds the actual likelihood itself without bounding EH's field-dependent escort production J(t) pointwise or proving a uniform differential inequality for it. Therefore GX21 is not presented as a proof of every stronger sufficient condition previously labelled EH17. GE remains a static theorem; it is used at an intermediate Gaussian likelihood, not incorrectly substituted for a field-dependent covariance.\n\nNative-information lower bounds, plane-screen contraction and the scale-first hard-boundary restoration are still separate questions. Existing native prediction upper comparisons may now use the actual likelihood budget, but their missing positive native gain is not generated by the bound. In particular the complete union component C is not replaced by an individual first-color odd component, and a geometry law conditioned on four-source collision is not substituted for mathcal Q_R. Dividing an o(1) error by an unknown delta_R has not been justified. No lower bound for the R-first native mean, no all-real-scale Binder floor, and no non-Gaussian conformal scaling limit follows here. The original target remains OPEN.\n\n## 8. Exact sources, actual reading scope and roles\n\nThe principal new peer input is Ising 3.3.3 work/uniform-genuine-deletion-output-relative-entropy.md at repository commit f93465ecf39d2ed5e3d463e269f907ab161a1e03, under prefix research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/. Its actual Git blob is e34cc6701e6e18b55219bf075871a0b50cd7ff16, 39,292 UTF-8 bytes /491 literal LF, SHA-256 069a4e032f053ccc645590d9f691976014771a0c45785c6b5d9cc0674f69967b. Its actual complete review is work/review-uniform-genuine-deletion-output-relative-entropy.md at that same pin, blob 3d46bcf427e6bd168b8c1707a2580d40ac551551, 29,973 bytes /277 LF, SHA-256 af1898241614a6e0cd2110c3fad5a84147c8d8877911d2b84def4958d12b3f76. Both exact repository paths were freshly fetched and matched; ALL main LF1--491 and review LF1--277 were read during this author continuation. The review's verdict was not substituted for its arguments. Adopted DO inputs are explicitly GX3, original Schur normalization, and DO15/22/23/25 genuine-domain, actual-current and countable-output passages. DO's original relative-entropy theorem alone would not imply GX19.\n\nThis unit's GE canonical is work/static-exponential-covariance-deletion-tails.md, actual immutable blob b46d023fd437fdfb7aa6296ef3307d62131252c1, 21,545 bytes /241 LF, SHA-256 2fe9e24b93d681657cb3edd9ac7948951f224e97cd9e1817dfefb68430089f95. Its actual full review is work/review-static-exponential-covariance-deletion-tails.md, blob d2fef7cee9b4be6624a485d0e4cd175a651ff733, 29,384 bytes /174 LF, SHA-256 3fe8b852d28490c8b028721f14ba993dd52b880bea34c4b822335ebb2b976c5d. The current author previously completed that entire nonauthor review and complete final canonical binding. This continuation retains that full reading and freshly reopens the exact static first-moment tail, weighted exponential bound and outer-first paragraphs in GE Sections 2--4. The earlier independent GE review is not counted as an independent review of the present new combination. GE6/11/14 and its actual-law scope, not its separate static ED corollary, are the GE inputs needed here.\n\nThe common upstream native-response source, retained from that complete GE review, is peer Ising 3.3.5 work/native-witness-response.md at 25df46635032d00e6cc751fdb62e60e063d8937d, blob 97a40fe3eafd90e7bdf95ca4692b9f19eacfc132, 21,437 bytes /388 LF, SHA-256 70db3638d6a06e1d295a67361f0f2c91f6188d0be76ea154b1253d7961681ee3. Its review path is work/native-witness-review.md, blob ae47ff5ea0ce2ed752f1e1f478031f26c3db62ed, 13,614 bytes /273 LF, SHA-256 a710f792e4d997e56893ede0f670362042dc50cf35a128d68046ca42c1010b47. Both were previously fully read by the current author; they were not freshly read in full again for GX. Their original-law response and same-SQ packet enter through the explicit DO/GE inputs.\n\nThe applications to PN/EH use their retained exact definitions. PN canonical work/pure-noise-erasure-and-exterior-likelihood.md is actual 73d129b809a0f8437717aa18c54b08869a47a7c8, 16,610 bytes /163 LF, SHA-256 c09f9bcdf051566ab93702510da83e54db57711f598f560f1f4101b8ed6f643a. Its full final review, independently completed immediately before this continuation, is actual a0903adada3b192b63840979c8a463c6f100e6c1, 26,263 bytes /153 LF, SHA-256 d7c13ccf58f300dc0a0579d1bbabeb1c008058e84dbe5cb281050327db9c590a, actual full readback 2026-10-08 13:37:31 UTC. EH canonical work/true-likelihood-escort-covariance-bridge.md is referenced here by its exact actual immutable object fcadb26f846610e5e80834f49844d4d065aa0119, 22,226 bytes /235 LF, SHA-256 852536c99a5553436a3adb48a046d96752bf670e28d82b39692aeb239f5b2d2e; the mathematical convention is the previously fully reviewed actual escort likelihood. The exact EH path was additionally resolved from its actual original canonical map d7d28d98ac86be181bdcae28b5cccf08b367d084; this was a path/scope lookup, not a new full reading of every map paragraph. Neither PN nor EH is an additional premise of GX5--GX20.\n\nThe source-intake request also named peer GR. Its actual main hard-plane-conditional-gaussian-rigidity.md at f93465ecf39d2ed5e3d463e269f907ab161a1e03, blob 6535c13e46e50e1791cef7b128a13776c1a06ea2, 26,165 bytes /324 LF, was read only through LF220 before root prioritized this new bridge; its full review was fetched but not read in this continuation. GR is NOT an input, and this is not a complete GR intake. No source depth is borrowed from another unit's review ledger: the FO/MG/BD/ID underlying manuscripts and their primary bibliographies were not all freshly reopened here. Their DO-adopted statements retain that stated dependency status. The finite Gaussian analytic bridge, including the hypercontractive input, is proved self-contained above; no new external primary theorem is silently assumed.\n\nThe author is also an earlier contributor to CK/SMV and an earlier reviewer of EH/PN/GE. Those retained roles do not make this manuscript a nonauthor review. This unit's root contributed the stronger-channel L4 proposal and scope checks; peer-unit authors or their respective agents called root are distinct people/roles and are not conflated with this unit's coordinating investigator. No finite enumeration, simulation, current-count cutoff, new toy model, remote repository mutation or Forum message was used for this proof. At author freeze the complete manuscript is held only in memory; it has not yet been independently reviewed or stored as a new remote object. Existing PN, GE, EH and other frozen manuscripts remain unchanged.\n",
+        "bytes": 28319,
+        "lines": 320,
+        "sha256": "bc0e564cd9f34eda92353e15bdd6d13dc92f6794912e1d691031a6f79770b16c",
+        "git_blob_sha": "bdb2e4bd1e1c9e66f483182521f382a1a4dd44f7",
+        "actual": true,
+        "freeze_utc": "2026-10-08 14:03:04 UTC",
+        "actual_create_utc": "2026-10-08 14:11:52 UTC",
+        "actual_single_object_readback_utc": "2026-10-08 14:12:03 UTC",
+        "root_full_readback_utc": "2026-10-08 14:13:55 UTC"
+      },
+      "canonical": {
+        "bytes": 29255,
+        "lines": 320,
+        "sha256": "046899c0c1d5ca9719162af66dfc9464210d8672eae526aaf24d967faa094946",
+        "git_blob_sha": "36c164f3d6c22406a00155af05351755275402ec",
+        "actual": true,
+        "actual_single_object_readback_utc": "2026-10-08 14:29:45 UTC"
+      },
+      "complete_actual_reversible_map": {
+        "text": "{\n  \"schema\": \"ising-3.3.2/gx-canonical-binding/v1\",\n  \"prepared_utc\": \"2026-10-08 14:29:39 UTC\",\n  \"raw\": {\n    \"bytes\": 28319,\n    \"lines\": 320,\n    \"sha256\": \"bc0e564cd9f34eda92353e15bdd6d13dc92f6794912e1d691031a6f79770b16c\",\n    \"git_blob_sha\": \"bdb2e4bd1e1c9e66f483182521f382a1a4dd44f7\",\n    \"actual\": true,\n    \"freeze_utc\": \"2026-10-08 14:03:04 UTC\",\n    \"actual_create_utc\": \"2026-10-08 14:11:52 UTC\",\n    \"actual_single_object_readback_utc\": \"2026-10-08 14:12:03 UTC\",\n    \"root_full_readback_utc\": \"2026-10-08 14:13:55 UTC\"\n  },\n  \"canonical\": {\n    \"bytes\": 29255,\n    \"lines\": 320,\n    \"sha256\": \"046899c0c1d5ca9719162af66dfc9464210d8672eae526aaf24d967faa094946\",\n    \"git_blob_sha\": \"36c164f3d6c22406a00155af05351755275402ec\"\n  },\n  \"path\": \"work/gaussian-reference-gluing-actual-deletion-likelihoods.md\",\n  \"review_path\": \"work/review-gaussian-reference-gluing-actual-deletion-likelihoods.md\",\n  \"replacements\": [\n    {\n      \"raw_line\": 3,\n      \"from\": \"Research date: 2026-10-08 UTC. Unit Ising 3.3.2. New author manuscript by branch_energy_audit, with substantive contributions from this unit's root: root proposed upgrading the matched-density interpolation by the stronger-channel Gaussian hypercontractive map, and requested the uniform normalized-strength formulation and the precise original-law passages. The Gaussian likelihood gluing, the covariance-path fourth-norm estimate, and their combination with the static current tail were developed here. This is an author contribution, not a second independent review of DO, GE, EH or PN. Complete independent review of this exact manuscript is pending.\",\n      \"to\": \"Research date: 2026-10-08 UTC. Unit Ising 3.3.2. New author manuscript by branch_energy_audit, with substantive contributions from this unit's root: root proposed upgrading the matched-density interpolation by the stronger-channel Gaussian hypercontractive map, and requested the uniform normalized-strength formulation and the precise original-law passages. The Gaussian likelihood gluing, the covariance-path fourth-norm estimate, and their combination with the static current tail were developed here. This is an author contribution, not a second independent review of DO, GE, EH or PN. Complete independent review of this exact manuscript is pending. The canonical links the [complete nonauthor review](review-gaussian-reference-gluing-actual-deletion-likelihoods.md), which found no required mathematical, normalization or scope correction. Author-freeze statements in this paragraph are historical; the review and subsequent immutable-object preservation are separate later acts.\"\n    },\n    {\n      \"raw_line\": 320,\n      \"from\": \"The author is also an earlier contributor to CK/SMV and an earlier reviewer of EH/PN/GE. Those retained roles do not make this manuscript a nonauthor review. This unit's root contributed the stronger-channel L4 proposal and scope checks; peer-unit authors or their respective agents called root are distinct people/roles and are not conflated with this unit's coordinating investigator. No finite enumeration, simulation, current-count cutoff, new toy model, remote repository mutation or Forum message was used for this proof. At author freeze the complete manuscript is held only in memory; it has not yet been independently reviewed or stored as a new remote object. Existing PN, GE, EH and other frozen manuscripts remain unchanged.\",\n      \"to\": \"The author is also an earlier contributor to CK/SMV and an earlier reviewer of EH/PN/GE. Those retained roles do not make this manuscript a nonauthor review. This unit's root contributed the stronger-channel L4 proposal and scope checks; peer-unit authors or their respective agents called root are distinct people/roles and are not conflated with this unit's coordinating investigator. No finite enumeration, simulation, current-count cutoff, new toy model, remote repository mutation or Forum message was used for this proof. At author freeze the complete manuscript is held only in memory; it has not yet been independently reviewed or stored as a new remote object. Existing PN, GE, EH and other frozen manuscripts remain unchanged. This final paragraph records the original author freeze and its proof-specific source scope. The exact raw was subsequently saved as bdb2e4bd1e1c9e66f483182521f382a1a4dd44f7 and fully read back at 2026-10-08 14:12:03 UTC. Its separately actual complete raw-review prefix is 1cc2e05ff282907e7e18b266df252526420e51ec, 31924 B /277 LF, SHA-256 b871d3d60657d7fd7ee0fc02f89c5312e40a180d8a34e972f5ac2c4e447ceb45, read back at 2026-10-08 14:28:34 UTC. Canonical binding and repository path/tree/commit/ref publication are distinct later operations. No later theorem is inserted as a premise of the frozen proof.\"\n    }\n  ],\n  \"verification\": {\n    \"full_forward_equal\": true,\n    \"full_inverse_equal\": true,\n    \"display_blocks\": 21,\n    \"all_math_blocks_equal\": true,\n    \"changed_raw_lines\": [\n      3,\n      320\n    ]\n  },\n  \"scope\": \"Only explicit author-freeze history, later actual preservation, and review navigation are appended. Every complete display and all other mathematical/source-scope assertions of GX remain byte-identical. No required repair.\",\n  \"raw_review_prefix\": {\n    \"bytes\": 31924,\n    \"lines\": 277,\n    \"sha256\": \"b871d3d60657d7fd7ee0fc02f89c5312e40a180d8a34e972f5ac2c4e447ceb45\",\n    \"git_blob_sha\": \"1cc2e05ff282907e7e18b266df252526420e51ec\",\n    \"actual\": true,\n    \"freeze_utc\": \"2026-10-08 14:22:37 UTC\",\n    \"actual_create_utc\": \"2026-10-08 14:28:18–14:28:19 UTC\",\n    \"actual_single_object_readback_utc\": \"2026-10-08 14:28:34 UTC\",\n    \"root_full_readback_utc\": \"2026-10-08 14:29:39 UTC\"\n  },\n  \"root_raw_read\": {\n    \"completed_utc\": \"2026-10-08 14:13:55 UTC\",\n    \"actual_blob\": \"bdb2e4bd1e1c9e66f483182521f382a1a4dd44f7\",\n    \"reading\": \"Complete author manuscript lines 1–115, 116–231, 232–320, including all unnumbered text, exact source and role boundaries. Root is an author-side contributor, not an independent reviewer.\",\n    \"all_lines\": true\n  },\n  \"root_review_prefix_read\": {\n    \"actual_git_blob_sha\": \"1cc2e05ff282907e7e18b266df252526420e51ec\",\n    \"completed_utc\": \"2026-10-08 14:29:39 UTC\",\n    \"fresh_ranges\": [\n      [\n        1,\n        99\n      ],\n      [\n        100,\n        196\n      ],\n      [\n        197,\n        277\n      ]\n    ],\n    \"all_277_lines_read\": true,\n    \"scope\": \"Root complete author-side reading of the separately actual full GX nonauthor review. Checked all Gaussian entropy/HC and covariance-path calculations, actual measure changes, original-law exponential average, finite outer and countable actual outputs, PN/EH applications and exact source roles; no required repair.\"\n  },\n  \"roles\": {\n    \"authors\": [\n      \"branch_energy_audit\",\n      \"root\"\n    ],\n    \"author_contributions\": \"Author derived the Gaussian ratio gluing, covariance-path fourth-norm bound, static exponential averaging and actual-law passages. Root supplied the substantive stronger-channel Gaussian hypercontractivity proposal and requested uniform normalized-strength and limit-order scope.\",\n    \"reviewer\": \"frontier_intake\",\n    \"prefreeze_derivation_participation\": false,\n    \"antecedent_roles\": \"Reviewer prepared complete DO/GE sources without the new derivation and has antecedent PG/EH and other source-specific roles, as separately disclosed in its full review; those are not additional votes.\"\n  },\n  \"source_boundary\": \"DO provides genuine-domain matched L2 and allowed inverse moments plus actual-current/countable-output passage. GE supplies only original-current static exponential tails. The Gaussian entropy/HC and ratio covariance-path proof is self-contained. PN/EH are exact definition/data-processing applications, not a proof of pointwise escort production or native lower bounds. Same original SQ-collapse hypothesis, original rates and outer-first limits remain explicit.\",\n  \"publication_boundary\": \"Preparation and prior actual raw-object identities only. Actual canonical/map storage, independent final binding and research publication/readback are separate later operations.\"\n}\n",
+        "bytes": 8131,
+        "lines": 95,
+        "sha256": "ab8387c1afe37a36e5933b8a74dfc40e65bfbfa8d850a752d71dce5889974075",
+        "git_blob_sha": "d84cb6797faa8265045406b7b1b7a1b53562525b",
+        "actual": true,
+        "actual_single_object_readback_utc": "2026-10-08 14:29:45 UTC"
+      },
+      "actual_canonical_map_readback": {
+        "completed_utc": "2026-10-08 14:29:45 UTC",
+        "all_equal": true,
+        "objects": [
+          {
+            "key": "gx.canonical",
+            "bytes": 29255,
+            "lines": 320,
+            "sha256": "046899c0c1d5ca9719162af66dfc9464210d8672eae526aaf24d967faa094946",
+            "git_blob_sha": "36c164f3d6c22406a00155af05351755275402ec"
+          },
+          {
+            "key": "gx.binding",
+            "bytes": 8131,
+            "lines": 95,
+            "sha256": "ab8387c1afe37a36e5933b8a74dfc40e65bfbfa8d850a752d71dce5889974075",
+            "git_blob_sha": "d84cb6797faa8265045406b7b1b7a1b53562525b"
+          }
+        ]
+      },
+      "root_raw_or_author_read": {
+        "completed_utc": "2026-10-08 14:13:55 UTC",
+        "actual_blob": "bdb2e4bd1e1c9e66f483182521f382a1a4dd44f7",
+        "reading": "Complete author manuscript lines 1–115, 116–231, 232–320, including all unnumbered text, exact source and role boundaries. Root is an author-side contributor, not an independent reviewer.",
+        "all_lines": true
+      }
+    },
+    "QL": {
+      "path": "work/quartic-actual-deletion-likelihood-coefficient.md",
+      "complete_actual_raw_author_text": {
+        "text": "# Quartic coefficient of the actual deletion likelihood\n\nResearch date: 2026-10-08 UTC. Unit Ising 3.3.2. Author: this unit's occupied-proof investigator. The coordinating investigator selected the original-output higher-order likelihood question and required the finite-model order of limits and the real-parameter Taylor qualification. The new coefficient and its contractions were derived by the present author. The earlier independent review of ED and authorship of GE/PN/TO are disclosed separately below; none supplies a nonauthor review of this manuscript. At author freeze independent review is pending.\n\nThe peer DE calculation identifies the cubic coefficient of the actual deletion likelihood. We compute the next coefficient, including all repeated observation indices. Its non-Gaussian part depends only on the fourth-cumulant deletion difference and one positive fourth-tensor contraction. The background cross term cancels exactly. ED then bounds the full quartic coefficient by (77/12) Lambda squared times Gamma plus Gamma squared/8. GE already controls the original-current average of these static quantities. This is a fixed-finite, right-sided finite-order expansion; no uniform positive-time remainder or convergent bulk power series is proved.\n\n## 1. Actual finite model, weighted tensors and retained input\n\nFix a finite free zero-field ferromagnetic pair-interaction Ising graph H, a deterministic deleted vertex set C, and a finite observed set I contained in H. All couplings are finite and nonnegative. Fix deterministic q_i>=0 for i in I. Put xi_i=sqrt(q_i) sigma_i in the original graph. In the alternative experiment, xi'_i is the corresponding weighted spin in the actual induced free graph H\\C when i survives and is zero when i is deleted. In particular a deleted observed coordinate carries pure Gaussian noise. The surviving alternative spin law is the free induced law, not the original spin marginal.\n\nLet p_t and p'_t be the densities relative to standard Gaussian probability gamma on R^I of sqrt(t)xi+Z and sqrt(t)xi'+Z. Define\n\\[\n \\begin{gathered}\n \\Xi_C(t)=\\int (p'_t)^2/p_t\\,d\\gamma\n     =1+\\int(p'_t-p_t)^2/p_t\\,d\\gamma,\\qquad t\\ge0,\\\\\n S=E_H[\\xi\\xi^{\\mathsf T}],\\quad\n T=E_{H\\setminus C}[\\xi'\\xi'^{\\mathsf T}],\\quad\n B=S-T,\\quad \\Gamma=\\operatorname{Tr}(B^2),\\quad\n \\Lambda=\\|S\\|_{\\rm op}.\n \\end{gathered}\n \\tag{QL1}\n\\]\nThe last expression for Xi uses both probability normalizations and retains the actual original output density in its denominator.\n\nWrite L=-kappa_4(xi) for the symmetric weighted fourth-cumulant tensor in H, L'=-kappa_4(xi') for its deleted counterpart, and D=L-L'. Every tensor sum is ordered and includes all repeated indices. A deleted coordinate is embedded as the zero random variable; it is not a parity reduction of a list of cumulant occurrences. Zero weights, the empty observer, the empty deletion, and the empty surviving graph are permitted.\n\nThe retained finite ED theorem and the ordinary fourth inequality give\n\\[\n \\begin{gathered}\n 0\\le D_{ijkl}\\le L_{ijkl},\\qquad\n L_{ijkl}\\le2(S_{ik}S_{jl}+S_{il}S_{jk}),\\\\\n \\|D\\|_{\\rm HS}^2\\le64\\operatorname{Tr}(B^2S^2)\n                         \\le64\\Lambda^2\\Gamma .\n \\end{gathered}\n \\tag{QL2}\n\\]\nThe first bound is the domain comparison proved there using the two four-state characters. It is not inferred from a new all-order Ursell monotonicity claim. GKS also gives 0<=T_ij<=S_ij and 0<=B_ij. Both S and T are positive semidefinite, but B need not be.\n\n## 2. Hermite normalization and finite-order legitimacy\n\nFor a symmetric k-tensor A, write H_k(A) for its full contraction against the order-k multivariate probabilists' Hermite tensor:\n\\[\n \\begin{gathered}\n H_k(A)(z)=\\sum_{i_1,\\ldots,i_k}\n A_{i_1\\ldots i_k}\n \\left.\\partial_{v_{i_1}}\\cdots\\partial_{v_{i_k}}\n       e^{v\\cdot z-|v|^2/2}\\right|_{v=0},\\\\\n E_\\gamma[H_k(A)H_\\ell(E)]\n ={\\bf1}_{\\{k=\\ell\\}}\\,k!\\,\\langle A,E\\rangle\n \\quad\\hbox{for symmetric tensors of the indicated orders}.\n \\end{gathered}\n \\tag{QL3}\n\\]\nThe inner product is the full ordered-index Euclidean contraction. This convention includes, for example, H_2(S)=z^T S z-Tr S and the usual repeated-coordinate Hermite polynomials. No distinct-index convention is used.\n\nLet M_{2r}=E_H xi^{\\otimes 2r}, M'_{2r}=E_{H\\setminus C}(xi')^{\\otimes2r}, and Delta_{2r}=M'_{2r}-M_{2r}. Gaussian convolution has the finite-order coefficients\n\\[\n \\begin{split}\n p_t&=1+\\frac t2H_2(S)+\\frac{t^2}{4!}H_4(M_4)\n                     +\\frac{t^3}{6!}H_6(M_6)+\\cdots,\\\\\n p'_t-p_t&=-\\frac t2H_2(B)+\\frac{t^2}{4!}H_4(\\Delta_4)\n                     +\\frac{t^3}{6!}H_6(\\Delta_6)+\\cdots .\n \\end{split}\n \\tag{QL4}\n\\]\nHere and below the dots are finite-order Taylor bookkeeping. They do not assert convergence after integration or a positive complex-analytic radius for Xi.\n\nFor a precise real-parameter justification, set u=sqrt(t) and Q=sum_{i in I}q_i. Both signal vectors have norm at most sqrt(Q), and both are centered and spin-flip symmetric. For real |u|<=u_0,\np_{u^2}(z)=exp(-u^2 Q/2) E exp(u xi.z)>=exp(-u_0^2 Q/2) by Jensen. For every fixed derivative order k, a derivative of either finite Gaussian mixture is bounded by a finite-model constant times (1+|z|)^k exp(c|z|). Derivatives of the reciprocal original density obey a bound of the same form, by the real lower bound and the usual finite product formula. Products with the numerator and their derivatives remain gamma-integrable uniformly in this real u interval.\n\nThus every fixed number of u derivatives of the actual integral is justified by dominated differentiation. The integral is even in u. Taylor through order nine with a bounded tenth derivative therefore gives the t^4 expansion with O_{H,I,q,C}(t^5) remainder claimed below. Arbitrarily high but fixed orders can be treated in the same manner, with new constants depending on the model and the order. The density denominator can have complex zeros depending on z, so pointwise density power series do not justify any uniform complex radius or bulk analytic expansion.\n\n## 3. The full quartic contraction and the exact cancellation\n\nLet Sym denote the average over all permutations of the four tensor slots and put\n\\[\n R=\\operatorname{Sym}(S\\otimes B),\\qquad\n U=\\operatorname{Sym}(B\\otimes B),\\qquad\n V=\\operatorname{Sym}(S\\otimes S).\n \\tag{QL5}\n\\]\nThus R averages the six assignments of S and B to two pairs, while U and V average their three pairings. Since L and D are fully symmetric, <L,U>=sum L_ijkl B_ij B_kl, and the same statement holds for D.\n\nExpanding the actual inverse denominator through order two in t, QL3--4 give the quartic coefficient\n\\[\n \\begin{split}\n c_4(C):=[t^4](\\Xi_C(t)-1)\n  ={}&\\frac{\\|\\Delta_4\\|_{\\rm HS}^2}{24}\n      +\\frac12\\langle R,\\Delta_4\\rangle\\\\\n    &+\\frac1{16}E_\\gamma[H_2(S)^2H_2(B)^2]\n      -\\frac14\\langle M_4,U\\rangle .\n \\end{split}\n \\tag{QL6}\n\\]\nThe notation [t^4] means the right-sided finite Taylor coefficient justified above. To check every factor, write a=H_2(S)/2, b=H_4(M_4)/24, d_1=-H_2(B)/2, and d_2=H_4(Delta_4)/24. In (p'-p)^2/p, the relevant terms are d_2^2, -2a d_1d_2, and (a^2-b)d_1^2. The possible 2d_1d_3 term vanishes by H_2--H_6 orthogonality. The identities E H_4(Delta_4)^2=24||Delta_4||^2 and E[H_2(S)H_2(B)H_4(Delta_4)]=24<R,Delta_4> give QL6. Likewise E[H_2(B)^2H_4(M_4)]=24<U,M_4>. The already established DE cubic term is -Tr(B^2S).\n\nThe moment-cumulant identity reads\n\\[\n M_4=-L+3V,\\qquad\n \\Delta_4=D-6R+3U.\n \\tag{QL7}\n\\]\nSubstituting it into QL6 cancels the D:R cross term exactly: its coefficients are -12/24 and +1/2. The surviving non-Gaussian expression is ||D||^2/24+<L+D,U>/4. The remaining expression depends only on S and T. It is a Wick polynomial, which can be evaluated using Gaussian signals with these covariance matrices.\n\nThis Gaussian comparison is solely an algebraic calculation of that common Wick polynomial. It is not a replacement of the original Ising law, its source normalization, or its true density denominator. For those auxiliary Gaussian signals define A_t=I+tS and E_t=-t A_t^{-1/2}B A_t^{-1/2}. Near zero the exact Gaussian integral is\n\\[\n \\Xi_G(t)=\\det(I-E_t^2)^{-1/2}.\n \\tag{QL8}\n\\]\nThis follows by integrating the ratio of the two Gaussian densities, whose covariances are I+tS and I+tT. The expression is valid for sufficiently small real t; S and T need not commute. Its trace expansion is\n\\[\n \\begin{split}\n \\operatorname{Tr}E_t^2\n &=t^2\\Gamma-2t^3\\operatorname{Tr}(B^2S)\\\\\n &\\quad+t^4\\{2\\operatorname{Tr}(B^2S^2)\n                     +\\operatorname{Tr}(BSBS)\\}+O(t^5),\\\\\n \\operatorname{Tr}E_t^4&=t^4\\operatorname{Tr}(B^4)+O(t^5).\n \\end{split}\n \\tag{QL9}\n\\]\nFor example the first expansion follows directly from\nTr E_t^2=t^2 Tr[(I+tS)^{-1}B(I+tS)^{-1}B]. Expanding the logarithm of QL8 and then its exponential adds Gamma^2/8 at fourth order. Therefore the actual Ising coefficient is\n\\[\n \\boxed{\\begin{split}\n \\Xi_C(t)&=1+\\frac{t^2}{2}\\Gamma\n             -t^3\\operatorname{Tr}(B^2S)+t^4c_4(C)\n             +O_{H,I,q,C}(t^5),\\\\\n c_4(C)&=\\frac{\\|D\\|_{\\rm HS}^2}{24}\n    +\\frac14\\sum_{i,j,k,l}(L+D)_{ijkl}B_{ij}B_{kl}\\\\\n &\\quad+\\operatorname{Tr}(B^2S^2)\n    +\\frac12\\operatorname{Tr}(BSBS)\n    +\\frac14\\operatorname{Tr}(B^4)+\\frac18\\Gamma^2 .\n \\end{split}}\n \\tag{QL10}\n\\]\nAll indices, including equal indices and deleted coordinates, are covered by the same finite identities. In particular a sixth raw moment or sixth cumulant is not needed for this coefficient.\n\n## 4. Dimension-free bound for the coefficient itself\n\nEvery term displayed in c_4(C) is nonnegative. The tensor contraction is nonnegative entrywise by QL2 and B_ij>=0. Also Tr(BSBS)=Tr[(S^{1/2}BS^{1/2})^2]>=0, which does not require B to be positive semidefinite.\n\nSince T is positive semidefinite and 0<=T_ij<=S_ij, the absolute-vector quadratic-form estimate gives ||T||op<=Lambda. Thus -Lambda I<=B<=Lambda I. Consequently\n\\[\n \\begin{gathered}\n \\operatorname{Tr}(B^2S^2)\\le\\Lambda^2\\Gamma,\\quad\n \\operatorname{Tr}(BSBS)\\le\\Lambda^2\\Gamma,\\quad\n \\operatorname{Tr}(B^4)\\le\\Lambda^2\\Gamma,\\\\\n \\frac14\\sum(L+D)_{ijkl}B_{ij}B_{kl}\n \\le2\\operatorname{Tr}(BSBS)\\le2\\Lambda^2\\Gamma .\n \\end{gathered}\n \\tag{QL11}\n\\]\nFor the last line, QL2 gives L+D<=2L<=4(S_ik S_jl+S_il S_jk), and each of the two contractions against B_ij B_kl equals Tr(BSBS). This explicitly accounts for both pairings.\n\nCombining QL2 and QL11 yields\n\\[\n \\boxed{\\quad\n 0\\le c_4(C)\\le\\frac{77}{12}\\Lambda^2\\Gamma_C+\\frac18\\Gamma_C^2 .\n \\quad}\n \\tag{QL12}\n\\]\nIndeed 64/24+2+1+1/2+1/4=77/12. There is no ambient Tr(S^2) term in this bound. No effort to optimize the numerical constant is made. If Gamma=0, ED implies D=0 and the full coefficient vanishes, as QL12 also states.\n\n## 5. Original-current averaging and the exact order of limits\n\nIn a fixed finite H, let f>=0 be nonzero and Q_{f,H} be the original law selecting ordered physical marks a,b with probability f_a f_b G_H(a,b)/V_{f,H}, where V_{f,H}=E_H X_f^2, then drawing independent currents with sources (a triangle b,empty). C is their full positive-union component of the marked root. When a=b the parity boundary cancels, but the marked root and its possibly isolated component remain. Channels of zero weight are omitted. The geometry can be drawn independently of the spin/noise experiment used to define Xi_C.\n\nThe source f and observation weights q are separate. S and Lambda are deterministic for this original H,q and are not recomputed after the deletion. Since only finitely many vertex sets C occur in a fixed H, the finite coefficient and its original-Q average satisfy\n\\[\n \\begin{split}\n E_Q c_4(C)\n &=\\lim_{t\\downarrow0}t^{-4}E_Q\n   [\\Xi_C(t)-1-\\tfrac12t^2\\Gamma_C\n                     +t^3\\operatorname{Tr}(B_C^2S)],\\\\\n 0\\le E_Qc_4(C)\n &\\le(77/12)\\Lambda^2 E_Q\\Gamma_C+(1/8)E_Q\\Gamma_C^2.\n \\end{split}\n \\tag{QL13}\n\\]\nA maximum over finitely many deletion sets justifies this averaging of the finite remainders. It supplies no uniform bound as H or the observation window grows.\n\nFor the prescribed critical free state, use exactly GE's full Gaussian source w_R(i)=exp(-|i|^2/(2R^2)), original infinite-state normalizer lambda_R=(G*w_R)(0), rates q_i=w_R(i)/lambda_R on finite I subset H, and f=w_R restricted to H. In particular neither lambda_R nor the source law is retuned after observing C. The positive Schur vector gives Lambda<=1. On GE's retained SQ list, its original finite-Q bounds give E_Q Gamma_{H,I}<=C sqrt(delta_H) and the mean-sensitive second-moment modulus, uniformly over I and sufficiently large outer boxes at each fixed R. Therefore\n\\[\n \\boxed{\\quad\n \\limsup_{H\\uparrow\\mathbb Z^3}\\ \\sup_{I\\subset H}\n E_{Q_{w_R|H,H}}c_{4,H,I}(C)\n \\le C_1\\sqrt{\\delta_R}\n       \\left(1+\\log\\frac{C_2}{\\sqrt{\\delta_R}}\\right),\n \\qquad R\\in{\\rm SQ}.\n \\quad}\n \\tag{QL14}\n\\]\nThe right side is defined to be zero when delta_R=0; constants can be chosen so it is nonnegative for the entire admissible deficit range. This follows from the already established GE18 modulus and the mean bound, not from a new assumption about the rate of deficit collapse.\n\nEach coefficient in QL14 is evaluated by the finite small-t limit first. Next comes the outer limsup, with a supremum of these already evaluated finite coefficients over I. Only then may R vary along the same SQ list. The coefficient consequently vanishes on any vanishing-deficit branch of that list. No such branch is assumed to exist. This is not a small-t bound uniform in H,I,R, not a construction of an infinite component law, and not a positive-time actual-output likelihood estimate. GE is used only for static original-Q moments.\n\n## 6. A finite-order ceiling on the moments that can occur\n\nThere is a simple general finite-order fact. Fix the same finite experiment and an integer n>=2. In formal bookkeeping for (p'-p)^2/p, each contribution at order t^n is an expectation of a product of Hermite factors of orders 2r_1,...,2r_m, where each r_j>=1 and sum r_j=n. The two factors supplied by p'-p also have positive orders. There are only finitely many such contributions at this fixed n.\n\nIf r_j>n-r_j for one factor, the product of all remaining factors has polynomial degree at most 2(n-r_j)<2r_j. It is orthogonal to the pure 2r_j Hermite layer under gamma. Thus this contribution is zero. It follows that\n\\[\n [t^n](\\Xi_C-1)\\ \\hbox{depends only on}\\ \n \\{M_{2r},M'_{2r}:1\\le r\\le\\lfloor n/2\\rfloor\\}.\n \\tag{QL15}\n\\]\nThis is a statement about each fixed finite-order Taylor coefficient, justified by the real derivative argument in Section 2. It does not assume or conclude convergence of an infinite power series.\n\nIn particular the fifth coefficient still involves moments of order at most four. Order six is the first order that can involve a sixth moment. Its direct square term is ||M'_6-M_6||^2/6!, and other terms contain linear contractions of that sixth moment or its difference with lower layers. This observation alone provides no general sixth-cumulant deletion estimate, sign for the full sixth coefficient, summable dimension-uniform majorant, or uniform positive-time remainder.\n\n## 7. Exact sources, reading scope, roles and open problem\n\nThe immediate new peer source is unit 3.3.5 work/deletion-energy-response.md, read completely at commit f93465ecf39d2ed5e3d463e269f907ab161a1e03: actual blob 17865c6a8961b1b8f948e45893af0626473bb3e1, 28,592 UTF-8 bytes /371 literal LF, SHA-256 099df2dbaad112645f2d77241e62549d94b2bcb86e8cd36581e4dff6c72c6070. Its complete work/deletion-energy-review.md was also read: c122309bbd558bd0f0f116463b769df2bbc09e92, 19,987 B /284 LF, SHA-256 80252dd018700ba7337de03ae442516fe8f04165716896d259a6dd4651eea6d3. DE11 already gives the actual cubic coefficient and reconstructs the Hermite normalization and finite real differentiation. Those existing steps are credited, not claimed new here. The present quartic cancellation and bound are new author-side deductions from those finite conventions and ED.\n\nFor overlap and scope, the same commit's complete work/posterior-cubic-energy.md and work/posterior-cubic-energy-review.md were freshly read: main 1839577089baefe3086f2005038ed7e530201b0d, 18,837 B /283 LF, SHA-256 327ba2be1cfd1c3f543f8d360ac82964cd24a9373e518a310b428f5df8c2bd55; review 5e69029cbc45b7341a44db0c937aa895d6038957, 21,604 B /264 LF, SHA-256 db9ac30265cdb98d4da70223878d58715f5d3df80b5e1290463350226744ec6d. Their complete-posterior cubic approximation on a diminishing-strength same-SQ schedule is a different result, not a premise of QL10--12. The peer ENTRY and full batch-16 report were also read; GN and MX were read only through those summaries and are not inputs. No peer checker or calibration output was fetched or executed. The deeper GLM/PC/PT/SW/ID/TE/SQ and primary ancestry was not freshly re-audited through this reading.\n\nThe quantitative tensor input is this unit's actual work/fourth-cumulant-deletion-difference-bound.md, canonical 7c643681a59e23402ec7e63d1f915867ab496899, 20,069 B /234 LF, SHA-256 a071d4880678f850d1ecbd8c52d9b98e1a7f5db38c4fde28035518ac6acdbbe9. This author previously completed its full nonauthor review, actual 22497f824dd75fe07b9cfc9b7da4756f619332be, 34,666 B /167 LF, SHA-256 68c5f7deef0aedddf0597dd1567abd791ced79a9d7aab75ef38f1854e7841672, and fully reread the canonical during GE. That is the retained reading scope here, not another fresh independent audit of ED or all its clock/primary sources. In particular the four-state comparison behind QL2 is retained through ED's exact finite proof; no new all-order CJN theorem or unverified colouring argument is required.\n\nThe static averaged input is the author's own GE, now actually published at 8c6c1639bb89746b13d32ed5ae2c590882dc1dcb, path work/static-exponential-covariance-deletion-tails.md in this unit: canonical b46d023fd437fdfb7aa6296ef3307d62131252c1, 21,545 B /241 LF, SHA-256 2fe9e24b93d681657cb3edd9ac7948951f224e97cd9e1817dfefb68430089f95. The exact published path was fetched and all 241 lines reread during preparation of this note. GE18 and its mean bound are the adopted statements; the original-Q definition, full bulk normalization and finite-first limits were reread with them. GE's separate complete nonauthor review is the branch investigator's work/review-static-exponential-covariance-deletion-tails.md, actual d2fef7cee9b4be6624a485d0e4cd175a651ff733, 29,384 B /174 LF, SHA-256 3fe8b852d28490c8b028721f14ba993dd52b880bea34c4b822335ebb2b976c5d. Its identity is supplied by the coordinating investigator's actual publication record; that review was not freshly read again for QL. Authorship of GE is not relabelled as independent review of it or this new note.\n\nThe elementary Gaussian determinant comparison also appeared, as a separately labelled reference-law calculation, in the author's PN raw 2630df5fc961cb8bee20b8afe6f3ca0147503aa2, 15,819 B /163 LF, SHA-256 89ed89fb3fd45ba7d87246200dd0ae598672108b85e63b5cd5ddb4fabd2491c9. QL8--9 derive the needed algebra again and do not import PN's other conditional-prior or actual-output results. The author's TO finite two-coordinate theorem is likewise not used to infer a many-coordinate result here.\n\nNo DO density-bridge draft, other investigator's current unpublished deduction, or acceptance label is an input. No research computation, fixture enumeration, simulation, or newly invoked primary-literature theorem was needed. At freeze the whole manuscript is a memory string; no remote object, repository path, tree, commit, ref or Forum was written during its preparation. Any subsequent exact-object preservation and nonauthor review are separate acts. The original non-Gaussian conformal scaling-limit problem and the fixed-positive-time uniform actual-likelihood step remain OPEN within the scope proved here.\n",
+        "bytes": 19684,
+        "lines": 223,
+        "sha256": "e8c6684f577edc1c2fb97f3019fac8ba33f18dc1f111cd34207e420a1196e992",
+        "git_blob_sha": "6ffdd70f42bebd48a41fabeffd405df3adfd4a19",
+        "actual": true,
+        "freeze_utc": "2026-10-08 13:57:23 UTC",
+        "actual_create_utc": "2026-10-08 14:11:49 UTC",
+        "actual_single_object_readback_utc": "2026-10-08 14:12:00 UTC",
+        "root_full_readback_utc": "2026-10-08 14:13:55 UTC"
+      },
+      "canonical": {
+        "bytes": 20613,
+        "lines": 223,
+        "sha256": "a5517df7cc41b0860c79e59fe89434decae7d613dcbd479d2c6f9737e4303392",
+        "git_blob_sha": "27cd180dd4a2bb95f39571e3319a020af634d08c",
+        "actual": true,
+        "actual_single_object_readback_utc": "2026-10-08 14:24:15 UTC"
+      },
+      "complete_actual_reversible_map": {
+        "text": "{\n  \"schema\": \"ising-3.3.2/ql-canonical-binding/v1\",\n  \"prepared_utc\": \"2026-10-08 14:24:00 UTC\",\n  \"raw\": {\n    \"bytes\": 19684,\n    \"lines\": 223,\n    \"sha256\": \"e8c6684f577edc1c2fb97f3019fac8ba33f18dc1f111cd34207e420a1196e992\",\n    \"git_blob_sha\": \"6ffdd70f42bebd48a41fabeffd405df3adfd4a19\",\n    \"actual\": true,\n    \"freeze_utc\": \"2026-10-08 13:57:23 UTC\",\n    \"actual_create_utc\": \"2026-10-08 14:11:49 UTC\",\n    \"actual_single_object_readback_utc\": \"2026-10-08 14:12:00 UTC\",\n    \"root_full_readback_utc\": \"2026-10-08 14:13:55 UTC\"\n  },\n  \"canonical\": {\n    \"bytes\": 20613,\n    \"lines\": 223,\n    \"sha256\": \"a5517df7cc41b0860c79e59fe89434decae7d613dcbd479d2c6f9737e4303392\",\n    \"git_blob_sha\": \"27cd180dd4a2bb95f39571e3319a020af634d08c\"\n  },\n  \"path\": \"work/quartic-actual-deletion-likelihood-coefficient.md\",\n  \"review_path\": \"work/review-quartic-actual-deletion-likelihood-coefficient.md\",\n  \"replacements\": [\n    {\n      \"raw_line\": 3,\n      \"from\": \"Research date: 2026-10-08 UTC. Unit Ising 3.3.2. Author: this unit's occupied-proof investigator. The coordinating investigator selected the original-output higher-order likelihood question and required the finite-model order of limits and the real-parameter Taylor qualification. The new coefficient and its contractions were derived by the present author. The earlier independent review of ED and authorship of GE/PN/TO are disclosed separately below; none supplies a nonauthor review of this manuscript. At author freeze independent review is pending.\",\n      \"to\": \"Research date: 2026-10-08 UTC. Unit Ising 3.3.2. Author: this unit's occupied-proof investigator. The coordinating investigator selected the original-output higher-order likelihood question and required the finite-model order of limits and the real-parameter Taylor qualification. The new coefficient and its contractions were derived by the present author. The earlier independent review of ED and authorship of GE/PN/TO are disclosed separately below; none supplies a nonauthor review of this manuscript. At author freeze independent review is pending. The canonical links the [complete nonauthor review](review-quartic-actual-deletion-likelihood-coefficient.md), which found no required mathematical, normalization or scope correction. Author-freeze statements in this paragraph are historical; the review and subsequent immutable-object preservation are separate later acts.\"\n    },\n    {\n      \"raw_line\": 223,\n      \"from\": \"No DO density-bridge draft, other investigator's current unpublished deduction, or acceptance label is an input. No research computation, fixture enumeration, simulation, or newly invoked primary-literature theorem was needed. At freeze the whole manuscript is a memory string; no remote object, repository path, tree, commit, ref or Forum was written during its preparation. Any subsequent exact-object preservation and nonauthor review are separate acts. The original non-Gaussian conformal scaling-limit problem and the fixed-positive-time uniform actual-likelihood step remain OPEN within the scope proved here.\",\n      \"to\": \"No DO density-bridge draft, other investigator's current unpublished deduction, or acceptance label is an input. No research computation, fixture enumeration, simulation, or newly invoked primary-literature theorem was needed. At freeze the whole manuscript is a memory string; no remote object, repository path, tree, commit, ref or Forum was written during its preparation. Any subsequent exact-object preservation and nonauthor review are separate acts. The original non-Gaussian conformal scaling-limit problem and the fixed-positive-time uniform actual-likelihood step remain OPEN within the scope proved here. This final paragraph records the original author freeze and its proof-specific source scope. The exact raw was subsequently saved as 6ffdd70f42bebd48a41fabeffd405df3adfd4a19 and fully read back at 2026-10-08 14:12:00 UTC. Its separately actual complete raw-review prefix is 1c942982659c7d88024e9433d80b872bf1c79750, 23553 B /185 LF, SHA-256 87caa81f5b33f85f0765410f45f89ab719f8fe4d826b5d16c67d4f3b5d766438, read back at 2026-10-08 14:23:16 UTC. Canonical binding and repository path/tree/commit/ref publication are distinct later operations. No later theorem is inserted as a premise of the frozen proof.\"\n    }\n  ],\n  \"verification\": {\n    \"full_forward_equal\": true,\n    \"full_inverse_equal\": true,\n    \"display_blocks\": 15,\n    \"all_math_blocks_equal\": true,\n    \"changed_raw_lines\": [\n      3,\n      223\n    ]\n  },\n  \"scope\": \"Only explicit author-freeze history, later actual preservation, and review navigation are appended. Every complete display and all other mathematical/source-scope assertions of QL remain byte-identical. No required repair.\",\n  \"raw_review_prefix\": {\n    \"bytes\": 23553,\n    \"lines\": 185,\n    \"sha256\": \"87caa81f5b33f85f0765410f45f89ab719f8fe4d826b5d16c67d4f3b5d766438\",\n    \"git_blob_sha\": \"1c942982659c7d88024e9433d80b872bf1c79750\",\n    \"actual\": true,\n    \"freeze_utc\": \"2026-10-08 14:21:33 UTC\",\n    \"actual_create_utc\": \"2026-10-08 14:23:02–14:23:03 UTC\",\n    \"actual_single_object_readback_utc\": \"2026-10-08 14:23:16 UTC\",\n    \"root_full_readback_utc\": \"2026-10-08 14:24:00 UTC\"\n  },\n  \"root_raw_read\": {\n    \"completed_utc\": \"2026-10-08 14:13:55 UTC\",\n    \"actual_blob\": \"6ffdd70f42bebd48a41fabeffd405df3adfd4a19\",\n    \"reading\": \"Complete author manuscript lines 1–104 and 105–223, including all unnumbered text, exact source and finite-order qualifications. Root supplied task scope and finite-parameter caution; this is author-side integration, not a nonauthor review.\",\n    \"all_lines\": true\n  },\n  \"root_review_prefix_read\": {\n    \"actual_git_blob_sha\": \"1c942982659c7d88024e9433d80b872bf1c79750\",\n    \"completed_utc\": \"2026-10-08 14:24:00 UTC\",\n    \"fresh_ranges\": [\n      [\n        1,\n        92\n      ],\n      [\n        93,\n        185\n      ]\n    ],\n    \"all_185_lines_read\": true,\n    \"scope\": \"Root complete author-side reading of the separately actual full QL nonauthor review. Checked real Taylor domination, exact Hermite denominator algebra and cancellation, noncommuting traces, sign/constant and finite-first static averaging; no required repair.\"\n  },\n  \"roles\": {\n    \"authors\": [\n      \"occupied_proof_review\",\n      \"root\"\n    ],\n    \"author_contributions\": \"Author derived the actual quartic coefficient, tensor cancellation and finite-order moment ceiling. Root selected the higher-coefficient task and required finite-model-first and real-parameter Taylor qualifications.\",\n    \"reviewer\": \"branch_energy_audit\",\n    \"prefreeze_derivation_participation\": false,\n    \"antecedent_roles\": \"Reviewer has prior GE/PN review and separate GX authorship. Its GX manuscript froze before it received QL; GX/DO are not QL premises, and its previous roles are not additional independent votes.\"\n  },\n  \"source_boundary\": \"DE supplies the credited finite cubic/Hermite convention. ED supplies the finite fourth-tensor deletion comparison, GE only the static coefficient average. Exact full/retained/partial author and reviewer reads remain those in the original source sections. GX/DO are not premises; no uniform Taylor remainder or all-order CJN assumption.\",\n  \"publication_boundary\": \"Preparation and prior actual raw-object identities only. Actual canonical/map storage, independent final binding and research publication/readback are separate later operations.\"\n}\n",
+        "bytes": 7428,
+        "lines": 91,
+        "sha256": "4cf4c6a1e47f55c9226750f80662881180b6157ebf104f9ebbd61fb2a20808c9",
+        "git_blob_sha": "f071ab20e922533674142a5b66dead575ca9b777",
+        "actual": true,
+        "actual_single_object_readback_utc": "2026-10-08 14:24:15 UTC"
+      },
+      "actual_canonical_map_readback": {
+        "completed_utc": "2026-10-08 14:24:15 UTC",
+        "all_equal": true,
+        "objects": [
+          {
+            "key": "ql.canonical",
+            "bytes": 20613,
+            "lines": 223,
+            "sha256": "a5517df7cc41b0860c79e59fe89434decae7d613dcbd479d2c6f9737e4303392",
+            "git_blob_sha": "27cd180dd4a2bb95f39571e3319a020af634d08c"
+          },
+          {
+            "key": "ql.binding",
+            "bytes": 7428,
+            "lines": 91,
+            "sha256": "4cf4c6a1e47f55c9226750f80662881180b6157ebf104f9ebbd61fb2a20808c9",
+            "git_blob_sha": "f071ab20e922533674142a5b66dead575ca9b777"
+          }
+        ]
+      },
+      "root_raw_or_author_read": {
+        "completed_utc": "2026-10-08 14:13:55 UTC",
+        "actual_blob": "6ffdd70f42bebd48a41fabeffd405df3adfd4a19",
+        "reading": "Complete author manuscript lines 1–104 and 105–223, including all unnumbered text, exact source and finite-order qualifications. Root supplied task scope and finite-parameter caution; this is author-side integration, not a nonauthor review.",
+        "all_lines": true
+      }
+    }
+  },
+  "independent_reviews": {
+    "GX": {
+      "path": "work/review-gaussian-reference-gluing-actual-deletion-likelihoods.md",
+      "final_actual_object": {
+        "bytes": 37805,
+        "lines": 297,
+        "sha256": "89a80f8d6c928c27b9650034369d08a21ca6cce8cf413b55d35f0ce4c23b3de0",
+        "git_blob_sha": "4d089afe87a2721df079dd275649872b1f9f1c41",
+        "actual": true,
+        "freeze_utc": "2026-10-08 14:31:49 UTC",
+        "actual_create_utc": "2026-10-08 14:33:12–14:33:13 UTC",
+        "actual_single_object_readback_utc": "2026-10-08 14:33:30 UTC",
+        "root_full_readback_utc": "2026-10-08 14:34:57 UTC"
+      },
+      "complete_separately_actual_raw_review_prefix": {
+        "text": "# Complete nonauthor review of Gaussian-reference gluing for actual deletion likelihoods\n\nReviewer: frontier_intake, Ising 3.3.2. GX authors: branch_energy_audit and this unit's coordinating investigator root, with the substantive stronger-channel hypercontractive proposal and other stated author-side roles. I did not propose, derive, precheck or supply a step of GX before its author freeze. My assigned preparatory work was a complete read of the already frozen DO and GE inputs; that preparation was not a GX derivation or a review vote on a then-unavailable manuscript. I am an earlier author of EH, PG and JD, and an earlier reviewer of TO and other stated inputs. Those roles remain separate from this new GX nonauthor review.\n\n**PASS for the exact actual raw author object bdb2e4bd1e1c9e66f483182521f382a1a4dd44f7, all GX1--GX21 and all its unnumbered implications, at the stated genuine-domain, original-current, small-strength and same-SQ quantifiers. No necessary mathematical or scope correction was identified.** The proof controls the second likelihood moment of two actual outputs. It does not infer this from relative entropy alone, replace a true denominator with a Gaussian reference without payment, prove a native lower floor, or establish the original conformal-limit goal.\n\n## 1. Exact object, complete reading and role independence\n\nI fetched the complete actual GX immutable blob from ACACIA0047/ising-model and freshly read all 320 lines in the consecutive ranges 1--110, 111--220 and 221--320. I independently recomputed the identity from the full string, counted all 21 complete display blocks and checked the consecutive tags GX1--GX21.\n\n| Item | Exact value |\n| --- | --- |\n| Reviewed title | Gaussian-reference gluing for actual deletion likelihoods |\n| Actual raw Git blob | bdb2e4bd1e1c9e66f483182521f382a1a4dd44f7 |\n| UTF-8 bytes / literal LF | 28319 / 320 |\n| SHA-256 | bc0e564cd9f34eda92353e15bdd6d13dc92f6794912e1d691031a6f79770b16c |\n| Mathematical blocks | 21 complete displays; GX1--GX21 |\n| Supplied author freeze | 2026-10-08 14:03:04 UTC |\n| Supplied actual create / readback | 2026-10-08 14:11:52 / 14:12:03 UTC |\n\nThe freeze and storage times in the last two rows are author/parent provenance, not operations performed by this reviewer. My actual full GX/source identity recomputation completed by the observed clock 2026-10-08 14:15:16 UTC, and the complete display/tag check by 14:17:00 UTC. This mathematical review began from the already frozen actual body. There has been no author-manuscript edit, prefreeze contribution, numerical calibration or cross-development with the author.\n\nNo canonical version or its reversible map has yet been supplied for this review. The raw's memory-only/pending-review sentences describe its earlier author-freeze stage and do not negate the later actual object fetched here. This report freezes one complete raw review; it invents no earlier raw-review prefix or final canonical binding.\n\nI checked the exact measures in every norm, the two actual likelihood directions, the time parameters in the strong-to-weak channel, the Gaussian ratio exponents, all true current normalizers, the fixed-scale current passage and the full-output martingale passage. I also checked the PN exterior and EH damped applications against their actual definitions. I did not read or participate in QL.\n\n## 2. Original parameters, domains and the precise adopted inputs\n\nGX uses the prescribed critical free state, the original full Gaussian w_R, and the unchanged bulk rates q_i=w_i/lambda_R on the existing SQ list. V_R and delta_R are also those of the original source and state. Finite current mixtures have their genuine finite V_{R,Lambda}; this is not a reason to change the deterministic observation rates. A Binder-vanishing branch is an additional hypothesis, not a branch whose existence this theorem proves.\n\nA genuine domain is an induced free domain of that original lattice, possibly infinite after the explicit free-domain passage. Its signal is sigma on surviving vertices and zero elsewhere. All observed zero signals therefore produce pure noise. The theorem is not stated for arbitrary unrelated priors, arbitrary changed couplings, nonfree boundary states, or source-dependent renormalizations.\n\nThe covariance S_H,I is PSD because it is the covariance of the weighted signal. Its entries are nonnegative and dominated by those of the original covariance. For the Schur vector sqrt(w_i), the original convolution bound gives S_H,I v<=v. Taking absolute values in a Rayleigh vector proves the norm bound, including zero rows and columns at deleted vertices. Thus 0<=S_H,I<=Id as quadratic forms. This is a separate norm bound for each domain, not a Loewner ordering of two different domain covariances.\n\nThe DO input in GX3 is genuinely uniform over both the domain H and the finite observation set I. DO14 supplies\n\\[\n \\|\\nu_{H,I,t}-1\\|_{L^2(Q_{H,I,t})}^2\\le t^3 e_R\n\\]\nwith the original e_R and original delta_R. DO10 supplies positive and inverse matched-density moments at fixed allowed exponents. The particular inverse powers two and four satisfy its restriction. The stronger channel uses that same estimate at 4t, only after imposing 4t<=alpha_0. The proof would not work with a merely unpunctured density estimate; the actual DO genuine-hole theorem is the input used.\n\nIn the complete preparatory DO main/review read I checked the stated route to this uniformity: fourth-deficit coupling/source comparison, the original rather than surviving-site weights, fixed-degree absolute cumulant tensors, the matched Hermite cancellation, and the complete stronger-channel tail. Its e_R is bounded independently of the hole and window and tends to zero on the specified branch. No all-degree growth control or new complex zero-free radius is silently demanded by GX.\n\nThose DO constructions and their foundational CLK/FO/MG/BD/ID results retain their declared dependency status. I did not freshly re-audit every primary proof behind DO. Here they are explicit, fully read theorem inputs with the exact hypotheses above, not consequences of accepting a review label.\n\n## 3. Self-contained Gaussian entropy and hypercontractivity step\n\nThe entropy identity GX8 is valid first in the stated smooth positive bounded class bounded away from zero. Along the invariant Gaussian Ornstein--Uhlenbeck semigroup,\n\\[\n -\\frac{d}{ds}\\operatorname{Ent}_\\gamma(P_sF)\n =E_\\gamma\\frac{|\\nabla P_sF|^2}{P_sF}.\n\\]\nThe entropy tends to zero at infinite semigroup time. Gradient commutation and pointwise weighted Cauchy--Schwarz give\n\\[\n |\\nabla P_sF|^2/(P_sF)\n \\le e^{-2s}P_s(|\\nabla F|^2/F).\n\\]\nIntegration and invariance therefore give the factor one-half in GX8. All terms have the correct sign; no dimension constant appears.\n\nFor h_s=P_sf and r(s)=1+e^{2s}, direct differentiation of log(E h_s^r)/r produces exactly the entropy term r'/r^2 times Ent(h_s^r)/E h_s^r and the negative Dirichlet term (r-1)E[h_s^{r-2}|\\nabla h_s|^2]/E h_s^r. Applying GX8 to h_s^r supplies the factor r^2/2. Since r'=2(r-1), the two terms cancel in the required upper bound.\n\nAt s=0, r=2; at e^{-s}=1/sqrt(3), r=4. This proves the scalar Mehler L2-to-L4 contraction. Positivity gives |P_sf|<=P_s|f| for signed f. Bounded smooth approximation in L2, followed by the obtained contraction, extends it to every finite-L2 function used here. The stated cutoff and positive-constant approximations are sufficient; no differentiability of an unbounded likelihood is assumed before this extension.\n\nFor a symmetric Gaussian correlation matrix M with norm at most 1/sqrt(3), the Mehler operator with correlation sqrt(3)M is Markov and preserves gamma. Conditional Jensen makes it an L4 contraction. Its composition with the scalar-correlation 1/sqrt(3) operator has correlation M by direct Gaussian covariance addition, yielding ||T_M f||_4<=||f||_2. This is valid even without choosing signs for the eigenvalues; the actual M below is positive. No theorem about two different Ising domain covariances commuting is used.\n\nThus GX8--GX9 supply the needed Gaussian analytic fact within the new proof. I did not import an external unverified hypercontractivity citation or rely on a numeric estimate of this contraction.\n\n## 4. The strong-to-weak channel has the correct time and reference\n\nFix one domain and one finite window. With its SAME signal prior and SAME S, the degradation Y=Y_4/2+sqrt(3/4)N' maps the strength-4t channel exactly to the strength-t channel: the signal coefficient becomes sqrt(t), and the independent noise variance becomes one. It also maps the covariance-matched Gaussian reference Q_{4t} to Q_t.\n\nAfter standardizing each of these two references for this one domain, the cross covariance is\n\\[\n M=\\tfrac12(Id+tS)^{-1/2}(Id+4tS)^{1/2}.\n\\]\nBoth factors are functions of this same S. The spectral ratio (1+4tx)/(4(1+tx)) increases in x in [0,1]. Its maximum is at x=1, and for t<=1/64 it is at most 17/65<1/3. The manuscript's t_0<=alpha_0/4<=1/256 is more than sufficient for that displayed numerical margin.\n\nThe weak matched likelihood is the conditional expectation of the strong matched likelihood under this Gaussian degradation. The subtraction of one is preserved. Applying the preceding L2-to-L4 contraction and DO's actual estimate at strength 4t gives\n\\[\n \\|\\nu_t-1\\|_{L^4(Q_t)}^2\n \\le\\|\\nu_{4t}-1\\|_{L^2(Q_{4t})}^2\n \\le (4t)^3e_R=64t^3e_R.\n\\]\nThis is GX11 with the correct powers and constant. It is a squared fourth norm on the left, not a fourth moment bounded by the same expression.\n\nWhitening identifies the norms for this one degradation only. It does not identify the physical coordinates or density functions of two different domains. The later gluing keeps that distinction explicitly. In particular no unmatched fourth moment is substituted for this matched fourth norm.\n\n## 5. Gaussian ratio moments with arbitrary-sign covariance difference\n\nFor two domains, C_j=Id+tS_j lie between Id and (1+t)Id. Whitening only by C_0 produces the real symmetric\n\\[\n D=C_0^{-1/2}(C_1-C_0)C_0^{-1/2}.\n\\]\nThe separate PSD norm bounds imply -Id<=S_1-S_0<=Id, hence ||D||<=t. Also v=Tr D^2<=t^2 Gamma_I by Hilbert--Schmidt multiplication and ||C_0^{-1/2}||<=1. None of this asserts that D or S_1-S_0 is PSD.\n\nDiagonalizing this SINGLE D, Gaussian integration gives exactly\n\\[\n E_\\gamma L_s^p\n =\\det(Id+sD)^{-(p-1)/2}\n       \\det(Id-(p-1)sD)^{-1/2}.\n\\]\nFor p=4,6 and t<=1/16, every denominator matrix is strictly positive uniformly in 0<=s<=1. Negative eigenvalues are also covered since Id+sD stays uniformly positive. The density is that of N(0,Id+sD) relative to gamma, so the direction and determinant powers in GX12 are correct.\n\nThe scalar logarithm f_p(d) has zero value and zero first derivative at zero. Its second derivative is uniformly bounded on the compact eigenvalue interval; applying it to s d gives an upper bound C_p s^2 d^2<=C_p d^2. Summing proves E L_s^p<=exp(C_p v). The canceled first-order term is what avoids a trace or observation-dimension background price. Merely bounding each determinant separately would not give this conclusion.\n\nOnly D is diagonalized. The argument does not require C_0 and C_1, or S_0 and S_1, to commute. Their original source and domain dependence remains entirely inside these matrices.\n\n## 6. The covariance-path fourth-norm difference retains the small factor\n\nDifferentiating log L_s gives the displayed a_s: minus one-half the trace of (Id+sD)^{-1}D plus one-half the quadratic form with matrix (Id+sD)^{-1}D(Id+sD)^{-1}. Under the normalized fourth tilt L_s^4/E L_s^4, the precision is 4(Id+sD)^{-1}-3Id. Its covariance is therefore\n\\[\n B_s=(Id+sD)(Id-3sD)^{-1}.\n\\]\nThis tilt is an actual centered Gaussian because of the same strict eigenvalue margin. It is not a posterior Ising replacement.\n\nWriting x=B_s^{1/2}z makes the quadratic score matrix\n\\[\n M_s=D[(Id+sD)(Id-3sD)]^{-1}.\n\\]\nSubtracting the original trace term from one-half Tr M_s gives exactly\n\\[\n E_{(4,s)}a_s\n =\\tfrac{3s}{2}\\operatorname{Tr}\n       \\{D^2[(Id+sD)(Id-3sD)]^{-1}\\}.\n\\]\nThe coefficient is 3s/2. Its absolute value is at most C v, and ||M_s||_HS<=C sqrt(v). All matrices in this calculation are functions of D, so this local commutation is justified.\n\nFor a standard Gaussian z, diagonalization of a symmetric M gives\n\\[\n E(z^TMz-\\operatorname{Tr}M)^4\n =12(\\operatorname{Tr}M^2)^2+48\\operatorname{Tr}M^4.\n\\]\nIncluding the one-half in the centered score gives the bound (15/4)^{1/4}||M||_HS for its fourth norm. Thus the full tilted score has fourth norm at most C(sqrt(v)+v). Both the centered term and the nonzero tilted mean have been retained.\n\nSince partial_s L_s=L_s a_s, Minkowski gives the integral in GX14. Its integrand is (E L_s^4)^{1/4} times the fourth score norm under the normalized fourth tilt. The strict finite-dimensional Gaussian margins ensure integrability of every polynomial score factor uniformly in s; differentiation and the integral representation of L_1-1 are legitimate.\n\nSquaring the resulting bound and using (sqrt(v)+v)^2<=2(v+v^2)<=2v exp(v) proves\n\\[\n \\|L_1-1\\|_{L^4(\\gamma)}^2\\le C v e^{K_Gv}.\n\\]\nAt v=0 the density is identically one and the bound is exact. Returning to physical coordinates gives both the L6 ratio moment and the L4 difference bound against Q_0. This extra difference calculation is essential: a bare bounded ratio moment would lose the factor t^2 Gamma.\n\n## 7. Every measure change in the actual density gluing\n\nPut nu_j=dp_j/dQ_j in the same physical y coordinates and L=dQ_1/dQ_0. The true difference is p_1-p_0=(nu_1 L-nu_0)Q_0. Normalization of both actual laws gives\n\\[\n \\chi^2(p_1\\Vert p_0)\n =E_{Q_0}[(nu_1L-nu_0)^2/nu_0].\n\\]\nAll finite densities are strictly positive. Decomposing nu_1L-nu_0 as (nu_1-1)L+(L-1)-(nu_0-1), then squaring, yields the three terms in GX15 with coefficient three.\n\nThe nontrivial numerator term obeys exactly\n\\[\n \\begin{split}\n T_A\n &=E_{Q_1}[(nu_1-1)^2L/nu_0]\\\\\n &\\le\\|nu_1-1\\|_{L^4(Q_1)}^2\n         (E_{Q_1}L^2nu_0^{-2})^{1/2}\\\\\n &=\\|nu_1-1\\|_{L^4(Q_1)}^2\n         (E_{Q_0}L^3nu_0^{-2})^{1/2}\\\\\n &\\le\\|nu_1-1\\|_{L^4(Q_1)}^2\n         (E_{Q_0}L^6)^{1/4}\n         (E_{Q_0}nu_0^{-4})^{1/4}.\n \\end{split}\n\\]\nThe change from Q_1 to Q_0 supplies the third L power. The fourth norm of nu_1 is still under its OWN reference Q_1. The inverse fourth moment is under the denominator reference Q_0. No density moment has crossed reference measures without its factor.\n\nFor T_G and T_H, ordinary Cauchy--Schwarz under Q_0 gives the respective squared L4 differences times (E nu_0^{-2})^{1/2}. Those inverse moments are allowed DO moments of the genuine denominator-domain output. They are uniformly bounded over the stipulated time interval by GX3; their exp(Ct^3) factors can be absorbed into a fixed constant.\n\nGX11 bounds each matched-density error by C t^3 e_R. The Gaussian-ratio terms contribute at most C t^2 Gamma exp(K_Gt^2 Gamma), and the numerator measure change contributes exp((C_6/4)t^2 Gamma). Choosing K as in the text proves GX5 with constants independent of R, domains, window and t. This is a bound for an actual Ising-output chi-square, not for a Gaussian covariance surrogate.\n\nExchanging the two endpoints repeats the same proof with the same constants because all domain estimates are uniform and Gamma is symmetric in the two covariances. No sign of the covariance difference or nesting of the two domains is needed for the deterministic comparison. Empty windows and t=0 give zero directly. If Gamma=0, the t^3 e_R term remains: equal covariances of general higher-dimensional Ising marginals have not been assumed to determine their entire laws.\n\n## 8. The GE input pays precisely the intermediate Gaussian exponential price\n\nThe adopted GE tail holds under the original finite ordered pair-source-plus-vacuum law, uniformly on the specified SQ after a possibly R-dependent outer threshold. It includes the full observation Gamma, all repeated physical endpoints and the diagonal. It is not a tail under an actual-output escort or under a collision-conditioned law.\n\nThe complete GE main/review preparatory read verifies the required nature of the input. The deterministic weak-L2 kernel envelope and the POINTWISE original expectation of the unsquared loss give a low/high split with a logarithmically bounded low part and exponentially tunable expected high part. This yields an exponential FIRST-MOMENT tail, not merely a probability tail. No independence of the loss entries is assumed.\n\nFor 0<theta<c, GE supplies\n\\[\n E[\\Gamma e^{\\theta\\Gamma}]\n \\le \\frac{c}{c-\\theta}M^{\\theta/c}m^{1-\\theta/c},\n \\qquad m=E\\Gamma.\n\\]\nWhen 0<=theta<=c/2, this is at most C sqrt(m), uniformly for 0<=m<=M. For 0<m<=1, the power 1-theta/c is at least one-half; for m in [1,M] a constant covers the remaining interval. At theta=0 use m<=sqrt(M)sqrt(m). At m=0, nonnegativity makes Gamma zero almost surely. These zero and endpoint cases are handled without division by m.\n\nThe bound E exp(theta Gamma)<=C follows from exp(theta Gamma)-1<=theta Gamma exp(theta Gamma), with the same zero conventions. Choose fixed t_*>0 so that t_*<=t_0 and Kt_*^2<=c/2. Since K,c are independent of scale and box, this is a genuine positive strength independent of R. It can be small and is not an arbitrary prescribed strength.\n\nIn a finite box, Gamma_I<=Gamma_Lambda,C. Averaging GX5 and applying these two static exponential bounds gives\n\\[\n E_{\\mathcal Q_{R,\\Lambda}}\\chi^2(p_{\\Lambda\\setminus C,I,t}\\Vert p_{\\Lambda,I,t})\n \\le Ct^3e_R+Ct^2\\sqrt{m_{R,\\Lambda}}.\n\\]\nThis proves GX17 and its t^{-2} supremum with t_*e_R. The exchange direction follows identically. The argument uses GE on the Gaussian-reference exponential factor; it does NOT substitute zero-field Gamma for a posterior-field covariance.\n\nCoordinates outside the finite box carry common pure noise, so allowing finite I outside Lambda does not enlarge the divergence. The same bound applies uniformly to every finite I. The original current law remains normalized by V_{R,Lambda}; no collision factor, source reweighting or new current tilt is introduced.\n\n## 9. Fixed-R current passage and static exponential observables\n\nFor the actual root record, DO22 imports the separately constructed complete marked-record TV convergence at fixed R. It includes the original ordered endpoints, colors, internal integer counts and finite positive-union component. It is not TV convergence of the entire infinite currents. Physical endpoint repetition retains the root component.\n\nFor each fixed finite C, free spin convergence on the actual deleted domains gives entrywise covariance convergence. The prescribed q is summable at this fixed R, so truncating the double sum followed by its q-tail proves Gamma_Lambda,C to Gamma_C. Every such quantity is bounded by (sum q)^2. Defining the finite observable by C intersect Lambda on records not yet contained in the box makes one legitimate countable-record observable and agrees with the physical finite law.\n\nThe error in its expectation is bounded by twice that fixed-R bound times the TV distance, plus the limiting-law expectation of the pointwise difference. Bounded convergence handles the latter. This proves m_{R,Lambda} to m_R. Combining with the already established NW/DO mean gives m_R<=C sqrt(delta_R), exactly GX18.\n\nAt fixed R, the functions x exp(theta x) and exp(theta x) are bounded and continuous on 0<=x<=(sum q)^2. The same argument therefore passes their expectations. Their deterministic bounds may grow with R, but R has not changed during this passage. The inequalities obtained after the passage retain uniform constants because the finite-box GE right sides were uniform. This is a valid use of fixed-scale bounded convergence, not an unproved uniform-in-R current tail theorem.\n\nThe finite-box exponential estimate is valid after an outer threshold depending on R, which is sufficient for the subsequent limsup. The same single finite bound was already uniform in t and I; hence their normalized suprema can remain inside that outer limsup. No convergence of finite-box chi-square values, and no simultaneous outer/scale limit, is needed.\n\n## 10. Actual infinite-domain marginals and the complete output likelihood\n\nFor every fixed finite C, DO Section 5 supplies the finite-window matched estimates for the genuine infinite free domains Z^3 and Z^3 minus C. Those estimates are obtained by finite-domain exhaustion before the full countable observation passage. The finite-window proof of GX5 consequently applies directly to the actual infinite-domain marginals, with the same original rates and e_R.\n\nDO23 supplies the complete positive density D_C=dp_{R,C}^0/dp_R of the actual deleted-spin output. The deleted prior removes ALL of C; a smaller observation window observes pure noise only on its intersection with C while still using the fully deleted prior. It is not a law obtained by deleting only observed sites. The density has mean one and is positive almost surely.\n\nFor increasing windows I_n, D_{C,n}=E_{p_R}[D_C|Y_{I_n}] is a mean-one likelihood martingale. Its squared norm is nondecreasing by conditional Jensen. The martingale converges almost surely and in L1 to D_C because it consists of conditional expectations of one integrable variable on generating sigma-fields. Fatou gives E D_C^2<=liminf E D_{C,n}^2; conditional Jensen gives the reverse bound when the former is finite, and the infinite case is automatic. Thus the squared norms converge to E D_C^2, allowing infinity before the estimate.\n\nSubtracting one preserves monotonicity and nonnegativity. Monotone convergence over the unchanged Q_R component law therefore passes the finite-window uniform estimate to the complete actual-output chi-square. Positivity of D_C also identifies 1/D_C as the inverse likelihood under p_{R,C}^0, so the same argument and the exchanged finite bound handle the reverse direction. No mutually compatible domain whitenings or infinite Euclidean Gaussian vector is postulated.\n\nFor each fixed t in the allowed interval the resulting bound has the same right side, so the supremum over t can then be taken. This does not interchange a time limit with a derivative or with the current construction. It proves GX19,\n\\[\n \\sup_{0<t\\le t_*}t^{-2}E_{\\mathcal Q_R}(\\Xi_C(t)-1)\n \\le C(t_*e_R+\\sqrt{m_R})\n \\le C(t_*e_R+\\delta_R^{1/4}),\n\\]\nand the corresponding reverse divergence. The second moments are finite for Q_R-almost every C at every fixed allowed time. In fact the deterministic finite-C full-window bound also remains finite because its fixed-R Gamma is finite.\n\nOn the specified same-SQ Binder-vanishing branch, e_R to zero and delta_R to zero give both GX20 statements. The first permits any positive schedule t_R<=t_*; no normalized t=0 expression is asserted. The second retains the outer limit at each fixed R and its possibly R-dependent threshold before scale changes.\n\nKeeping the full original record U gives two joint laws with the SAME Q_R marginal. Their joint density is D_{C(U)}, so their joint chi-square equals the displayed average without another normalizer. This identity does not couple U to the observed spin sample, and it does not turn U into an independently defined native odd record by notation.\n\n## 11. PN exterior, EH damping, and what has not been proved\n\nI freshly read the whole actual PN canonical to check its definitions and the exterior application. For each fixed C, the exterior output marginal of the true deleted experiment is compared with the exterior marginal of the original experiment. It is not compared with an incorrectly equal outside prior. The exterior likelihood is E_{p_R}[D_C|Y_{outside C}], or the corresponding finite-window marginal. Conditional Jensen bounds its chi-square by the full one. The exterior coordinate set can depend on C because C is held fixed in this deterministic data-processing step before the original-law average.\n\nNo special all-erased-coordinate theorem or conditional centering result from PN is required for that application. The full current component is not a connected component of the deterministic interaction graph. Reading PN in full here does not promote its separate source bibliography or full independent review into a new audit performed by me.\n\nI also freshly reopened the EH canonical definitions and its actual damped excess. Its Xi has the same orientation, zero-signal deletion convention and prescribed rates. The component distribution is the original source-plus-vacuum law, while an independently sampled native set is a separate variable. Thus 0<=exp(-tq(C))<=1 and Xi_C-1>=0 give GX21 directly from GX19, with q(C intersect I) in finite windows.\n\nThe uniform little-o notation in GX21 means that the t^{-2} supremum tends to zero along the stated R branch. It is not a fixed-R Taylor expansion or a claim about a derivative at zero. No differentiation of the proved one-sided function bound has occurred.\n\nGX controls the actual likelihood excess itself. It neither bounds EH's posterior-weighted field-HS production J(t) pointwise nor proves the integral of that potentially larger sufficient certificate vanishes. The theorem therefore legitimately bypasses that certificate for the stated output conclusion without being a proof of every condition called EH17. GE remains a zero-field static theorem.\n\nThe result establishes no positive native-information floor, no chi-scale native mean or capacity estimate, no plane-screen contraction, no scale-first hard-boundary recovery, no existence of a Binder-collapse branch and no positive Binder floor. The original SQ is not upgraded to all real scales. An unknown delta_R cannot be canceled from a conditioned experiment by dividing these errors. The original fixed pure-power, full non-Gaussian conformal-limit objective remains open.\n\n## 12. Complete source identities and exact fresh/retained reading\n\nThe four main preparatory sources below were actually fetched at the requested exact pins, read completely, and independently hashed before GX was supplied. Their complete-reading/identity preparation finished at 2026-10-08 13:52:41 UTC. I retain that reading for GX and do not call it a second separate fresh full read or a proof contribution to GX.\n\n| Input and precise path | Actual Git blob | UTF-8 B / LF | SHA-256 |\n| --- | --- | ---: | --- |\n| peer333 work/uniform-genuine-deletion-output-relative-entropy.md | e34cc6701e6e18b55219bf075871a0b50cd7ff16 | 39292 /491 | 069a4e032f053ccc645590d9f691976014771a0c45785c6b5d9cc0674f69967b |\n| peer333 work/review-uniform-genuine-deletion-output-relative-entropy.md | 3d46bcf427e6bd168b8c1707a2580d40ac551551 | 29973 /277 | af1898241614a6e0cd2110c3fad5a84147c8d8877911d2b84def4958d12b3f76 |\n| own work/static-exponential-covariance-deletion-tails.md | b46d023fd437fdfb7aa6296ef3307d62131252c1 | 21545 /241 | 2fe9e24b93d681657cb3edd9ac7948951f224e97cd9e1817dfefb68430089f95 |\n| own work/review-static-exponential-covariance-deletion-tails.md | d2fef7cee9b4be6624a485d0e4cd175a651ff733 | 29384 /174 | 3fe8b852d28490c8b028721f14ba993dd52b880bea34c4b822335ebb2b976c5d |\n\nThe peer333 prefix is research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/, at f93465ecf39d2ed5e3d463e269f907ab161a1e03. DO main coverage was 1--130, 131--265, 266--390 and 391--491; review coverage was 1--100, 101--205 and 206--277, including adoption banners and complete source-scope statements. Both actual exact-path responses matched the table. Their peer-unit root is not our unit's coordinating investigator.\n\nThe own prefix is research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/, with GE exact-path verification at 8c6c1639bb89746b13d32ed5ae2c590882dc1dcb. GE main coverage was 1--125 and 126--241; review coverage was 1--90 and 91--174, including final canonical binding. I first fetched their actual blobs and then fetched both exact published paths; the full strings and server Git identities matched.\n\nDuring GX I additionally actually fetched and read the entire PN canonical, work/pure-noise-erasure-and-exterior-likelihood.md, blob 73d129b809a0f8437717aa18c54b08869a47a7c8, 16610 B /163 LF, SHA-256 c09f9bcdf051566ab93702510da83e54db57711f598f560f1f4101b8ed6f643a. All lines 1--163 were displayed and read. The adopted application uses its original/alternative outside marginal definitions and the deterministic data-processing relation. I did not newly read the complete PN review or its external primary inputs; its other proved statements are not additional premises of GX5--GX20.\n\nI actually fetched EH canonical, work/true-likelihood-escort-covariance-bridge.md, blob fcadb26f846610e5e80834f49844d4d065aa0119, 22226 B /235 LF, SHA-256 852536c99a5553436a3adb48a046d96752bf670e28d82b39692aeb239f5b2d2e. Fresh mathematical reading was lines 1--34 and 101--216, plus a whole-body heading scan. The remaining EH lines were not freshly reread in GX. They remain my earlier author input, with its separate completed review status. The needed original likelihood, component law, damped excess and stronger-unpaid-certificate distinction all lie in the fresh ranges.\n\nNW's original law and zero-field response are explicit DO/GE inputs. Its canonical 97a40fe3eafd90e7bdf95ca4692b9f19eacfc132 and my earlier bounded rereads are retained; I did not fetch or freshly read its entire main/review again in GX. The FO/MG/BD/CLK/ID ancestor manuscripts, complete source audit ledgers, and external primary papers cited by DO/GE were not all independently reopened here. Reading their reconstructed arguments and declared hypotheses in the complete DO/GE main/review bodies is not misreported as those ancestor-file reads.\n\nNo GR theorem or partial GR reading was used by this reviewer. No QL manuscript or derivation was read, requested or contributed to. I did not make a new Gaussian-reference example, run a fixture, or conduct a numerical search. The finite Gaussian calculations in Sections 3--7 were independently verified from the displayed exact formulas, not from test outputs.\n\n## 13. Verdict, preservation and unresolved scope\n\nThe full new proof is valid with the specified original parameters and dependencies. The important nontrivial points are all paid: a strong-to-weak matched L4 SMALLNESS estimate rather than mere bounded moments; a dimension-independent Gaussian ratio price depending on the covariance DIFFERENCE; an L4 ratio-difference estimate retaining its quadratic small factor; correctly directed double-reference changes of measure; and a true original-current exponential budget for that intermediate Gaussian price. No KL-to-chi-square implication was assumed.\n\nBoth finite and complete-output conclusions preserve original current laws and zero-signal deletion. Fixed-R current convergence and fixed-R output martingales precede the same-SQ scale limit. The normalized small-strength supremum follows from one uniform finite bound rather than an exchange of unproved limiting equalities.\n\n**Final raw-review decision: PASS for exact GX bdb2e4bd1e1c9e66f483182521f382a1a4dd44f7, GX1--GX21 and the stated PN/EH applications. No necessary mathematical, normalization or scope correction is requested.** This pays the actual likelihood second-moment budget at a sufficiently small scale-independent positive strength, uniformly for normalized smaller strengths, under the explicitly assumed same-SQ Binder-collapse branch. It does not pay the separate lower-bound or full-field construction problems.\n\nThis is one complete review frozen in memory only. It does not assert an actual remote save of this review, a canonical/map binding, a repository path write, commit, ref, Forum event or publication. Any later exact-object storage requires its own narrow authorization. Any later canonical binding must preserve this whole raw-review prefix and record the actual full-text read and reversible comparison. No existing author or review artifact has been modified.\n",
+        "bytes": 31924,
+        "lines": 277,
+        "sha256": "b871d3d60657d7fd7ee0fc02f89c5312e40a180d8a34e972f5ac2c4e447ceb45",
+        "git_blob_sha": "1cc2e05ff282907e7e18b266df252526420e51ec",
+        "actual": true,
+        "freeze_utc": "2026-10-08 14:22:37 UTC",
+        "actual_create_utc": "2026-10-08 14:28:18–14:28:19 UTC",
+        "actual_single_object_readback_utc": "2026-10-08 14:28:34 UTC",
+        "root_full_readback_utc": "2026-10-08 14:29:39 UTC"
+      },
+      "root_prefix_read": {
+        "actual_git_blob_sha": "1cc2e05ff282907e7e18b266df252526420e51ec",
+        "completed_utc": "2026-10-08 14:29:39 UTC",
+        "fresh_ranges": [
+          [
+            1,
+            99
+          ],
+          [
+            100,
+            196
+          ],
+          [
+            197,
+            277
+          ]
+        ],
+        "all_277_lines_read": true,
+        "scope": "Root complete author-side reading of the separately actual full GX nonauthor review. Checked all Gaussian entropy/HC and covariance-path calculations, actual measure changes, original-law exponential average, finite outer and countable actual outputs, PN/EH applications and exact source roles; no required repair."
+      },
+      "root_final_read": {
+        "actual_git_blob_sha": "4d089afe87a2721df079dd275649872b1f9f1c41",
+        "completed_utc": "2026-10-08 14:34:57 UTC",
+        "fresh_ranges": [
+          [
+            278,
+            297
+          ]
+        ],
+        "prior_complete_prefix": {
+          "actual_git_blob_sha": "1cc2e05ff282907e7e18b266df252526420e51ec",
+          "completed_utc": "2026-10-08 14:29:39 UTC",
+          "fresh_ranges": [
+            [
+              1,
+              99
+            ],
+            [
+              100,
+              196
+            ],
+            [
+              197,
+              277
+            ]
+          ],
+          "all_277_lines_read": true,
+          "scope": "Root complete author-side reading of the separately actual full GX nonauthor review. Checked all Gaussian entropy/HC and covariance-path calculations, actual measure changes, original-law exponential average, finite outer and countable actual outputs, PN/EH applications and exact source roles; no required repair."
+        },
+        "entire_review_covered": true,
+        "scope": "Root has read the complete unchanged actual 277-LF raw-review prefix and all 20 appended final-binding lines. Canonical/map identities, only two history/navigation additions, all 21 preserved displays and unchanged scopes match. Author-side integration, not an independent extra review."
+      },
+      "roles": {
+        "authors": [
+          "branch_energy_audit",
+          "root"
+        ],
+        "author_contributions": "Author derived the Gaussian ratio gluing, covariance-path fourth-norm bound, static exponential averaging and actual-law passages. Root supplied the substantive stronger-channel Gaussian hypercontractivity proposal and requested uniform normalized-strength and limit-order scope.",
+        "reviewer": "frontier_intake",
+        "prefreeze_derivation_participation": false,
+        "antecedent_roles": "Reviewer prepared complete DO/GE sources without the new derivation and has antecedent PG/EH and other source-specific roles, as separately disclosed in its full review; those are not additional votes."
+      }
+    },
+    "QL": {
+      "path": "work/review-quartic-actual-deletion-likelihood-coefficient.md",
+      "final_actual_object": {
+        "bytes": 27466,
+        "lines": 201,
+        "sha256": "47abca23f2d7b64d1cf6f0f5e49ad982094a9f05a6e3a796133826639fe52c48",
+        "git_blob_sha": "6f8cc6e7af25a54a926dd4b13e4f8a3b541d44b1",
+        "actual": true,
+        "freeze_utc": "2026-10-08 14:25:49 UTC",
+        "actual_create_utc": "2026-10-08 14:26:53 UTC",
+        "actual_single_object_readback_utc": "2026-10-08 14:27:06 UTC",
+        "root_full_readback_utc": "2026-10-08 14:27:53 UTC"
+      },
+      "complete_separately_actual_raw_review_prefix": {
+        "text": "# Complete nonauthor review of QL: quartic actual deletion likelihood\n\nResearch date: 2026-10-08 UTC. Reviewer: branch_energy_audit, Ising 3.3.2. Reviewed author object: \"Quartic coefficient of the actual deletion likelihood\", actual Git blob 6ffdd70f42bebd48a41fabeffd405df3adfd4a19 in ACACIA0047/ising-model. It is 19,684 UTF-8 bytes /223 literal LF, SHA-256 e8c6684f577edc1c2fb97f3019fac8ba33f18dc1f111cd34207e420a1196e992. The actual complete string was fetched, locally rehashed, and all LF1--223, all 15 displayed blocks QL1--15, and every surrounding assertion were read. The author's actual object identity agrees with the supplied identity.\n\n**Verdict: PASS at the precise finite-model and iterated-limit scope stated in the manuscript. No necessary mathematical or scope correction was found.** This is a review of the exact raw object above, not a certification of a future canonical, repository path, tree, commit or publication. The conclusion includes the quartic identity, its nonnegative bound with constant 77/12, its static original-current average and the general fixed-order Hermite ceiling. It does not turn the finite Taylor remainder into a uniform positive-time theorem.\n\nThe author is occupied_proof_review, with this unit's root supplying the stated question/direction and finite-real-Taylor scope. I did not contribute to QL before its freeze. I previously reviewed GE and PN, and am the author of the separately frozen GX Gaussian-reference gluing manuscript. Those roles are disclosed rather than counted as extra independent votes for QL. The two papers share earlier Gaussian likelihood conventions, but my GX author work was frozen and actually preserved before I received and read the QL mathematical text. GX is not used below to justify QL or to rewrite its original scope. No claim of ignorance of the common background is made.\n\n## 1. Exact probability law and the finite Taylor denominator\n\nThe finite original model is a free zero-field ferromagnetic pair-interaction Ising graph with finite nonnegative couplings. Its alternative is the genuine free induced model after deterministic vertex deletion. The observer vector in the alternative is zero at deleted coordinates; surviving spins follow the deleted graph's law, not the original model's marginal. Source coefficients used later to select a current are separate from, and need not equal, the observer weights q. All output noises are fresh independent standard Gaussians.\n\nBoth output densities in QL1 are relative to the SAME standard Gaussian probability gamma. Consequently the actual deletion density ratio is p'_t/p_t and its second moment under the ORIGINAL output is integral (p'_t)^2/p_t dgamma. Since each density integrates to one, subtracting one yields exactly integral (p'_t-p_t)^2/p_t. I independently checked this normalization: expansion of the square gives Xi-2+1, with no partition factor, diagonal correction, or Gaussian-reference denominator left over.\n\nThe signal covariance matrices S,T are positive semidefinite. GKS and zero embedding give 0<=T_ij<=S_ij entrywise, so B=S-T is entrywise nonnegative and symmetric; it need not be positive semidefinite. Gamma=Tr B^2 is its squared Hilbert--Schmidt norm. In particular one cannot apply a covariance-deletion Loewner inequality to simplify the proof. Empty observation windows, zero rates, empty deleted sets and empty surviving graphs are allowed and have the stated direct interpretations.\n\nFor completeness, I reconstructed the real-parameter legitimacy separately from the formal Hermite algebra. Let u be real, Q=sum q_i, and xi=sqrt(q)sigma. The original signal has EXACT squared norm Q and mean zero. Spin flip makes the original and deleted densities even in u. For |u|<=u_0,\n\\[\n p_{u^2}(z)=e^{-u^2Q/2}E e^{u\\xi\\cdot z}\n \\ge e^{-u_0^2Q/2}.\n \\tag{RQL1}\n\\]\nThe equality for negative u uses spin-flip symmetry, since the usual channel parameter is sqrt(t). The alternative signal has its own constant squared norm, at most Q. Its norm need not equal Q, and no equality of the two norms was used.\n\nFor every fixed derivative order in u, derivatives of a bounded-signal Gaussian mixture are dominated on this real interval by a finite-model polynomial in |z| times exp(c|z|+c). Derivatives of the reciprocal original density have the same type of domination, by RQL1 and the finite Leibniz/reciprocal formula. Products appearing in (p'-p)^2/p therefore have a common gamma-integrable dominating function at each chosen order. This permits dominated differentiation through at least order ten.\n\nThe integral is even in u. Taylor through order nine, with bounded tenth derivative, has remainder O(u^{10}); all odd coefficients vanish. Substitution t=u^2 gives the asserted expansion through t^4 with O_{H,I,q,C}(t^5) remainder. The constants may depend on the finite graph, window, weights, deleted set and derivative order. This proves QL Section 2 without asserting an integrated complex analytic radius or a uniform positive-time bulk remainder. The warning about possible complex denominator zeros is consistent with the proof: finite real differentiability suffices.\n\n## 2. Hermite conventions, repetitions and the actual quartic coefficient\n\nI used the probabilists' generating function exp(v.z-|v|^2/2). For fully symmetric tensors A,E, the derivative generating function and Gaussian integration give\nE H_k(A)H_l(E)=1_{k=l} k! <A,E>.\nThe inner product sums over all ordered indices, including every coincidence. This is exactly QL3; no distinct-site or distinct-coordinate convention is introduced. Repeated indices produce the usual repeated-coordinate Hermite polynomials automatically.\n\nThe channel expansion follows from the SAME generating function with v=u xi. Global spin flip removes odd moments. Thus the t^r coefficient of the original density is H_{2r}(M_{2r})/(2r)!, and that of its difference from the alternative is H_{2r}(Delta_{2r})/(2r)!. In particular its first difference is -H_2(B)/2 and the fourth raw-moment difference is a pure order-four Hermite term even though the two signal norms differ.\n\nWrite a=H_2(S)/2, b=H_4(M_4)/24, d_1=-H_2(B)/2, d_2=H_4(Delta_4)/24, d_3=H_6(Delta_6)/720. The coefficient at t^4 in the actual expression d_t^2/p_t is\n\\[\n E_\\gamma\\{d_2^2+2d_1d_3-2a d_1d_2+(a^2-b)d_1^2\\}.\n \\tag{RQL2}\n\\]\nThe term E d_1d_3 is zero by order-two/order-six orthogonality. This is the reason no sixth raw moment enters the quartic coefficient; it is not a claim that the sixth moment is zero or ordered under deletion.\n\nLet R=Sym(S tensor B), U=Sym(B tensor B), V=Sym(S tensor S), with Sym the AVERAGE over slot permutations. The top Hermite layer of H_2(S)H_2(B) is H_4(R), and that of H_2(B)^2 is H_4(U). Lower Hermite layers are orthogonal to every H_4 term. Therefore\n\\[\n \\begin{gathered}\n E H_2(S)H_2(B)H_4(Delta_4)=24<R,Delta_4>,\\\\\n E H_2(B)^2H_4(M_4)=24<U,M_4>.\n \\end{gathered}\n \\tag{RQL3}\n\\]\nThese identities hold with repeated coordinates; they can alternatively be read from the leading homogeneous monomials and Hermite orthogonality. The averaged tensor R has six assignments of S and B to two pairs, while U,V have three pairings because their two factors coincide.\n\nSubstitution into RQL2 yields precisely QL6:\n\\[\n c_4=\\frac{\\|\\Delta_4\\|^2}{24}\n      +\\frac12<R,Delta_4>\n      +\\frac1{16}E H_2(S)^2H_2(B)^2\n      -\\frac14<M_4,U>.\n \\tag{RQL4}\n\\]\nFor example -2 a d_1 d_2 has scalar factor +1/48 before applying RQL3, hence coefficient +1/2. The denominator contribution -b d_1^2 has scalar factor -1/96 and therefore gives -<M_4,U>/4. These factors check both the likelihood direction and the true denominator.\n\nThe second coefficient is E d_1^2=Gamma/2. The cubic coefficient is -E a d_1^2, since E d_1d_2=0. The connected Gaussian pairing identity E H_2(S)H_2(B)^2=8Tr(B^2S) gives -Tr(B^2S). This agrees with the earlier DE11 result; the negative cubic coefficient is not contradicted by Xi>=1.\n\n## 3. Exact fourth-cumulant cancellation and the noncommuting Gaussian calculation\n\nMoment-cumulant decomposition gives M_4=-L+3V and, using T=S-B,\n\\[\n Delta_4=D-6R+3U,\\qquad D=L-L'.\n \\tag{RQL5}\n\\]\nThe factor six is essential. Three times Sym(T tensor T) equals 3V-6R+3U, without assuming commutation of S and B.\n\nOn expanding the first two terms in RQL4, the cross coefficient of <D,R> is -12/24+1/2=0. The cross coefficient of <D,U> is 6/24=1/4. The remaining term from -<M_4,U>/4 is +<L,U>/4. Thus the entire non-Gaussian contribution is\n\\[\n \\frac{\\|D\\|^2}{24}+\\frac14<L+D,U>.\n \\tag{RQL6}\n\\]\nI checked that there is no omitted background term linear in D:R. The remaining covariance-only polynomial can be evaluated with auxiliary Gaussian priors of covariance S,T because setting all fourth cumulants to zero leaves exactly that same polynomial. This use of Gaussian priors is algebraic; the actual original density has not been replaced in RQL2 or RQL4.\n\nHere is an independent reconstruction of that polynomial which also checks the noncommuting case. Put A_t=I+tS and E_t=-t A_t^{-1/2} B A_t^{-1/2}. For sufficiently small real t, Gaussian integration in the eigenbasis of E_t gives\nXi_G(t)=det(I-E_t^2)^{-1/2}.\nIt is a comparison of the covariances I+tS and I+tT in the correct likelihood direction. These Gaussian output covariances are positive definite near zero even if the priors have singular covariance; no inverse of S or T is required.\n\nCyclic invariance of trace gives\n\\[\n \\begin{split}\n \\operatorname{Tr}E_t^2\n &=t^2\\operatorname{Tr}[(I+tS)^{-1}B(I+tS)^{-1}B]\\\\\n &=t^2\\Gamma-2t^3\\operatorname{Tr}(B^2S)\n   +t^4\\{2\\operatorname{Tr}(B^2S^2)+\\operatorname{Tr}(BSBS)\\}\n   +O(t^5),\\\\\n \\operatorname{Tr}E_t^4&=t^4\\operatorname{Tr}(B^4)+O(t^5).\n \\end{split}\n \\tag{RQL7}\n\\]\nThe two t^4 terms with S^2 become the same trace by cyclic permutation; the mixed S term remains Tr(BSBS), not Tr(B^2S^2). Hence this calculation does not assume S and B commute. Gaussian densities and determinant expressions are smooth near zero with a strict positive-definiteness margin, which also independently justifies evaluating their finite coefficients.\n\nExpanding log Xi_G=(1/2)Tr E_t^2+(1/4)Tr E_t^4+O(t^6), then its exponential, contributes Gamma^2/8 at order four. Adding RQL6 gives the complete QL10 formula:\n\\[\n \\begin{split}\n c_4={}&\\|D\\|^2/24+\\tfrac14\\sum_{i,j,k,l}(L+D)_{ijkl}B_{ij}B_{kl}\\\\\n &+\\operatorname{Tr}(B^2S^2)+\\tfrac12\\operatorname{Tr}(BSBS)\n   +\\tfrac14\\operatorname{Tr}(B^4)+\\tfrac18\\Gamma^2 .\n \\end{split}\n \\tag{RQL8}\n\\]\nFull symmetry of L,D makes <L+D,U> equal the displayed ordered contraction without an extra factor of three. This confirms the exact coefficient and all signs, including the repeated-index terms.\n\n## 4. The retained ED input and every quantitative bound\n\nQL2 correctly adopts the finite ED deletion theorem. I reopened the complete finite proof needed here, ED LF1--109, and also read its following LF110--150 during this review. In addition to retaining the previously fully read ED source and review, this fresh reading explicitly checks the zero embedding and both four-state characters.\n\nThe relevant ED proof compares F_+ and F_- separately, with F_+=L/2 and F_++F_- equal to the chosen sum of two covariance products. For surviving labels one embeds the deleted graph in a common vertex set with incident couplings set to zero. When a displayed coordinate is deleted, every zero-embedded four-slot or pair-product observable in question is zero; one cannot cancel a repeated deleted charge and then substitute an undeleted clock character. Character positivity supplies the needed comparison in that case. This is why all repeated deleted labels are covered.\n\nSubtracting the two character identities for the three pair partitions bounds D by twice the minimum of a+b,a+c,b+c, where a=S_ij S_kl-T_ij T_kl and b,c are the other two nonnegative pair-product differences. The elementary inequality min(a+b,a+c,b+c)^2<=(4/3)(ab+ac+bc), followed by a<=B_ij S_kl+S_ij B_kl and its relabelings, gives\n||D||^2<=64Tr(B^2S^2)<=64Lambda^2Gamma.\nEach crossed sum ab has four contractions Tr(B^2S^2); all ordered indices are retained. Thus QL's quantitative use of ED has the exact hypotheses and constant stated, without an all-order cumulant assumption.\n\nThe adopted pointwise bound 0<=D<=L and L_ijkl<=2(S_ik S_jl+S_il S_jk) is sufficient. Together with entrywise B>=0 it makes the non-Gaussian contraction in RQL8 nonnegative. This bound is not an assertion about mixed higher cumulants. No optimality of its factor is needed.\n\nFor every vector x, x^T T x<=|x|^T T|x|<=|x|^T S|x|<=Lambda||x||^2. With positive semidefiniteness of S,T, it follows that -Lambda I<=B<=Lambda I and ||B||<=Lambda, though B can be indefinite. I checked each covariance-polynomial term separately:\n\\[\n \\begin{gathered}\n \\operatorname{Tr}(B^2S^2)=\\|BS\\|_{\\rm HS}^2\\le\\Lambda^2\\Gamma,\\\\\n \\operatorname{Tr}(BSBS)=\\|S^{1/2}BS^{1/2}\\|_{\\rm HS}^2\n          \\le\\Lambda^2\\Gamma,\\qquad\n \\operatorname{Tr}(B^4)\\le\\Lambda^2\\Gamma .\n \\end{gathered}\n \\tag{RQL9}\n\\]\nThese are all nonnegative, including Tr(BSBS); none uses B>=0 as a matrix.\n\nFor the tensor contraction, L+D<=2L<=4(S_ik S_jl+S_il S_jk). Multiplying by B_ij B_kl and summing is legitimate by entrywise nonnegativity. Each of the two pair-product contractions equals Tr(BSBS). The factor one fourth therefore leaves at most 2Tr(BSBS), exactly as in QL11. There is no disconnected Tr(S^2)Gamma term.\n\nCombining the terms gives\n64/24+2+1+1/2+1/4=77/12.\nTherefore 0<=c_4<=(77/12)Lambda^2Gamma+Gamma^2/8. When Gamma=0, ED forces D=0 and all terms vanish. If Lambda=0, all nonzero-rate coordinates have already disappeared and S=T=B=D=0. Empty I, empty deletion and empty complement also follow directly. These checks establish QL11--12 with no hidden degree, dimension or minimum-coupling constant.\n\n## 5. Original-current averaging and the critical limit order\n\nAt fixed finite H the geometry law is the ORIGINAL ordered f_a f_b G_H(a,b)/V_{f,H} law followed by sourced-plus-vacuum currents. It is normalized by V_{f,H}=E_H X_f^2; since f>=0 is nonzero, diagonal terms make this positive. Repeated physical endpoints cancel only the source boundary and retain their marked component. Channels with zero G_H have zero endpoint weight. Only the vertex set C matters for Xi and its tensors, so all integer-current records with the same vertex set may be aggregated without truncating counts.\n\nThere are finitely many possible vertex sets C in fixed H. The Taylor remainder constants can therefore be maximized over those sets before taking t down to zero. This proves QL13 and its displayed subtraction, whose cubic sign is PLUS inside the remainder because the original cubic coefficient is negative. No interchange with an infinite geometry law or a growing graph is used.\n\nFor the critical specialization, q_i=w_R(i)/lambda_R keeps the original infinite-state normalizer, while the endpoint law in the finite graph keeps V_{w_R|H,H}. The source and observer arrays are not silently identified in the general theorem; their particular Gaussian relation is introduced only in QL Section 5. The Schur vector sqrt(w_R) and G_H<=G give Lambda<=1 without a covariance-deletion Loewner claim.\n\nI freshly reopened GE LF173--219 and independently checked how its exact mean-sensitive square modulus enters. At fixed R and sufficiently large original outer boxes, GE has m_H,I=E_Q Gamma_H,I<=C sqrt(delta_H), uniformly in I, and\nE_Q Gamma_H,I^2<=C m_H,I[1+log(C/m_H,I)].\nThe zero case is treated directly. The original finite normalization converges at fixed R, so delta_H tends to delta_R. Applying the increasing modulus on its prescribed bounded interval yields QL14, with a larger harmless C_2 if necessary to keep the displayed logarithmic expression nonnegative over the entire allowed deficit range. The separate linear term E Gamma is absorbed by the same modulus.\n\nThe correct order is: first compute c_{4,H,I}(C) by its fixed-finite t-down-to-zero limit; next average and take the outer limsup with the supremum over these ALREADY EVALUATED finite-window coefficients; only afterwards vary R on the same SQ list. Thus a specified delta_R-to-zero branch makes that coefficient budget vanish. It does not furnish a uniform Taylor estimate at a positive time or prove existence of such a branch. No actual infinite-component construction is needed for this particular finite-first statement.\n\nThe earlier GE review is retained source evidence, not an additional independent vote for this QL proof. Likewise the separate GX author manuscript is not inserted as a premise, nor used to retroactively alter QL's historical positive-time limitation. QL's closing sentence explicitly confines its open positive-time status to the scope proved by QL.\n\n## 6. The fixed-order moment ceiling\n\nI independently checked QL15 for all fixed integers n>=2. Expand the reciprocal density only to the finite order required. Since p_0=1, it is a finite algebraic sum of products of positive-order coefficients of p_t, together with the two mandatory positive-order coefficients from p'_t-p_t. Every contribution to t^n is therefore a Gaussian expectation of a product of pure Hermite layers of orders 2r_1,...,2r_m, with r_j>=1 and sum r_j=n.\n\nIf one r_j exceeds the sum of the others, the product of the other factors has total polynomial degree at most 2(n-r_j)<2r_j. A pure Hermite layer of order 2r_j is orthogonal to every polynomial of smaller total degree. That contribution is zero even with coincident indices or nontrivial contractions among the other factors. Hence every surviving coefficient uses only raw moments through order 2 floor(n/2).\n\nFor n=5 this is still order four. For n=6, the direct pair of sixth-layer difference terms contributes\nE[H_6(Delta_6)^2]/(6!)^2=||Delta_6||^2/6!.\nAny remaining occurrence of a sixth moment is linear against lower layers, since two order-three-in-t factors already exhaust degree six. This proves the last unnumbered paragraph as well as QL15. It neither proves an all-order sign pattern nor bounds the size or growth of the finite-order coefficients. The finite real derivative argument in Section 1 justifies each such fixed-order coefficient; no infinite formal series is promoted to an analytic expansion.\n\n## 7. Sources actually read, retained sources, and exclusions\n\nThe QL author object identified at the opening was freshly fetched and entirely read, LF1--223, with all 15 displays. Its complete raw byte identity was recomputed locally, not inferred from a verdict or from a computed-but-uncreated object. The new QL mathematical deduction was rebuilt in Sections 1--6 of this review. No numerical checker, enumeration, current-count cutoff, simulation, symbolic execution or fitted approximation was run for this review; the contractions above are direct finite algebra.\n\nThe immediate peer source is research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/deletion-energy-response.md at f93465ecf39d2ed5e3d463e269f907ab161a1e03, actual 17865c6a8961b1b8f948e45893af0626473bb3e1, 28,592 B /371 LF, SHA-256 099df2dbaad112645f2d77241e62549d94b2bcb86e8cd36581e4dff6c72c6070. Its actual review is the same prefix's work/deletion-energy-review.md, c122309bbd558bd0f0f116463b769df2bbc09e92, 19,987 B /284 LF, SHA-256 80252dd018700ba7337de03ae442516fe8f04165716896d259a6dd4651eea6d3. Both complete strings were fetched and hashed, then separately fetched by those exact paths at the pin and matched byte for byte. My NEW MATHEMATICAL READ ranges were DE LF1--140 and LF320--371, and review LF1--67 and LF269--284. Thus the source/current conventions, the complete finite cubic likelihood proof and its real-Taylor qualification were freshly read; this is explicitly NOT a new complete review of DE's third-occupation theorem or its posterior-energy consequences. The closing source/calibration paragraphs were read for scope, not their checkers fetched or run.\n\nThe quantitative input ED is this unit's work/fourth-cumulant-deletion-difference-bound.md, actual canonical 7c643681a59e23402ec7e63d1f915867ab496899, 20,069 B /234 LF, SHA-256 a071d4880678f850d1ecbd8c52d9b98e1a7f5db38c4fde28035518ac6acdbbe9. Its full review is actual 22497f824dd75fe07b9cfc9b7da4756f619332be, 34,666 B /167 LF, SHA-256 68c5f7deef0aedddf0597dd1567abd791ced79a9d7aab75ef38f1854e7841672. I previously read both complete objects as inputs to my GE review. In this QL turn I freshly read ED LF1--150, including the ENTIRE finite ED1--ED9 proof required for QL2 and its repeated-zero-embedding rule. Its deeper finite-clock primary source retains its recorded earlier proof status; I did not perform a new whole-ancestry read or call the author's old ED review my own independent ED review.\n\nGE's actual canonical is b46d023fd437fdfb7aa6296ef3307d62131252c1, 21,545 B /241 LF, SHA-256 2fe9e24b93d681657cb3edd9ac7948951f224e97cd9e1817dfefb68430089f95; its actual complete final review by me is d2fef7cee9b4be6624a485d0e4cd175a651ff733, 29,384 B /174 LF, SHA-256 3fe8b852d28490c8b028721f14ba993dd52b880bea34c4b822335ebb2b976c5d. Paths are work/static-exponential-covariance-deletion-tails.md and work/review-static-exponential-covariance-deletion-tails.md under this unit's prefix. The complete GE mathematical review and canonical binding are retained, and GE LF173--219 were freshly reopened for this QL audit. The actual publication pin 8c6c1639bb89746b13d32ed5ae2c590882dc1dcb is credited as supplied in QL's source record; this turn uses the independently rehashed immutable canonical, without claiming an additional full publication-tree audit.\n\nPN's Gaussian-reference determinant convention was previously fully read and reviewed by me. QL8--9 were independently recomputed here, so no general PN theorem is required for this review. The peer posterior-cubic-energy main/review, its ENTRY, GN/MX summaries and author checkers mentioned in QL's historical ledger were NOT newly fetched or mathematically read by this reviewer; they are not premises of QL10--15. I do not inherit the author's full reading of them as my own. No new external primary-literature theorem was invoked in the finite coefficient proof. Existing GKS, four-state comparison and same-SQ input dependencies remain explicit through ED and GE.\n\n## 8. Final scope and preservation\n\nAll QL1--15 and the finite-first and moment-ceiling prose are accepted. The exact quartic coefficient has a positive expression and a dimension-independent static bound, but this does not imply that every coefficient of the actual likelihood is positive: the known cubic coefficient is negative. The manuscript does not promise a uniform bulk real/complex Taylor radius, a uniform positive-time remainder, a native lower gain, or the original conformal scaling-limit conclusion.\n\nNo necessary wording, mathematical or provenance correction was requested for this raw manuscript. The old author identities and source-depth claims are not expanded by this review. A future canonical will need an actual full-string binding before this review can cover that separate object.\n\nThe entire review is frozen only as a memory string at this stage. No new remote blob, repository path, tree, commit, ref, peer file, prior frozen manuscript or Forum message was written during this QL audit. The source fetches were read-only. The coordinating investigator and QL author have not supplied a mathematical repair during this review. My previous GE/PN reviewer roles and current GX author role are disclosed above; this new complete QL reconstruction is a nonauthor review of a separately derived manuscript.\n",
+        "bytes": 23553,
+        "lines": 185,
+        "sha256": "87caa81f5b33f85f0765410f45f89ab719f8fe4d826b5d16c67d4f3b5d766438",
+        "git_blob_sha": "1c942982659c7d88024e9433d80b872bf1c79750",
+        "actual": true,
+        "freeze_utc": "2026-10-08 14:21:33 UTC",
+        "actual_create_utc": "2026-10-08 14:23:02–14:23:03 UTC",
+        "actual_single_object_readback_utc": "2026-10-08 14:23:16 UTC",
+        "root_full_readback_utc": "2026-10-08 14:24:00 UTC"
+      },
+      "root_prefix_read": {
+        "actual_git_blob_sha": "1c942982659c7d88024e9433d80b872bf1c79750",
+        "completed_utc": "2026-10-08 14:24:00 UTC",
+        "fresh_ranges": [
+          [
+            1,
+            92
+          ],
+          [
+            93,
+            185
+          ]
+        ],
+        "all_185_lines_read": true,
+        "scope": "Root complete author-side reading of the separately actual full QL nonauthor review. Checked real Taylor domination, exact Hermite denominator algebra and cancellation, noncommuting traces, sign/constant and finite-first static averaging; no required repair."
+      },
+      "root_final_read": {
+        "actual_git_blob_sha": "6f8cc6e7af25a54a926dd4b13e4f8a3b541d44b1",
+        "completed_utc": "2026-10-08 14:27:53 UTC",
+        "fresh_ranges": [
+          [
+            186,
+            201
+          ]
+        ],
+        "prior_complete_prefix": {
+          "actual_git_blob_sha": "1c942982659c7d88024e9433d80b872bf1c79750",
+          "completed_utc": "2026-10-08 14:24:00 UTC",
+          "fresh_ranges": [
+            [
+              1,
+              92
+            ],
+            [
+              93,
+              185
+            ]
+          ],
+          "all_185_lines_read": true,
+          "scope": "Root complete author-side reading of the separately actual full QL nonauthor review. Checked real Taylor domination, exact Hermite denominator algebra and cancellation, noncommuting traces, sign/constant and finite-first static averaging; no required repair."
+        },
+        "entire_review_covered": true,
+        "scope": "Complete actual unchanged 185-LF prefix plus all 16 appended final-binding lines read by root; all identities, exact replacements and 15 displays match. Author-side integration, not another independent vote."
+      },
+      "roles": {
+        "authors": [
+          "occupied_proof_review",
+          "root"
+        ],
+        "author_contributions": "Author derived the actual quartic coefficient, tensor cancellation and finite-order moment ceiling. Root selected the higher-coefficient task and required finite-model-first and real-parameter Taylor qualifications.",
+        "reviewer": "branch_energy_audit",
+        "prefreeze_derivation_participation": false,
+        "antecedent_roles": "Reviewer has prior GE/PN review and separate GX authorship. Its GX manuscript froze before it received QL; GX/DO are not QL premises, and its previous roles are not additional independent votes."
+      }
+    }
+  },
+  "sources": {
+    "GX_complete_source_section": {
+      "text": "## 8. Exact sources, actual reading scope and roles\n\nThe principal new peer input is Ising 3.3.3 work/uniform-genuine-deletion-output-relative-entropy.md at repository commit f93465ecf39d2ed5e3d463e269f907ab161a1e03, under prefix research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/. Its actual Git blob is e34cc6701e6e18b55219bf075871a0b50cd7ff16, 39,292 UTF-8 bytes /491 literal LF, SHA-256 069a4e032f053ccc645590d9f691976014771a0c45785c6b5d9cc0674f69967b. Its actual complete review is work/review-uniform-genuine-deletion-output-relative-entropy.md at that same pin, blob 3d46bcf427e6bd168b8c1707a2580d40ac551551, 29,973 bytes /277 LF, SHA-256 af1898241614a6e0cd2110c3fad5a84147c8d8877911d2b84def4958d12b3f76. Both exact repository paths were freshly fetched and matched; ALL main LF1--491 and review LF1--277 were read during this author continuation. The review's verdict was not substituted for its arguments. Adopted DO inputs are explicitly GX3, original Schur normalization, and DO15/22/23/25 genuine-domain, actual-current and countable-output passages. DO's original relative-entropy theorem alone would not imply GX19.\n\nThis unit's GE canonical is work/static-exponential-covariance-deletion-tails.md, actual immutable blob b46d023fd437fdfb7aa6296ef3307d62131252c1, 21,545 bytes /241 LF, SHA-256 2fe9e24b93d681657cb3edd9ac7948951f224e97cd9e1817dfefb68430089f95. Its actual full review is work/review-static-exponential-covariance-deletion-tails.md, blob d2fef7cee9b4be6624a485d0e4cd175a651ff733, 29,384 bytes /174 LF, SHA-256 3fe8b852d28490c8b028721f14ba993dd52b880bea34c4b822335ebb2b976c5d. The current author previously completed that entire nonauthor review and complete final canonical binding. This continuation retains that full reading and freshly reopens the exact static first-moment tail, weighted exponential bound and outer-first paragraphs in GE Sections 2--4. The earlier independent GE review is not counted as an independent review of the present new combination. GE6/11/14 and its actual-law scope, not its separate static ED corollary, are the GE inputs needed here.\n\nThe common upstream native-response source, retained from that complete GE review, is peer Ising 3.3.5 work/native-witness-response.md at 25df46635032d00e6cc751fdb62e60e063d8937d, blob 97a40fe3eafd90e7bdf95ca4692b9f19eacfc132, 21,437 bytes /388 LF, SHA-256 70db3638d6a06e1d295a67361f0f2c91f6188d0be76ea154b1253d7961681ee3. Its review path is work/native-witness-review.md, blob ae47ff5ea0ce2ed752f1e1f478031f26c3db62ed, 13,614 bytes /273 LF, SHA-256 a710f792e4d997e56893ede0f670362042dc50cf35a128d68046ca42c1010b47. Both were previously fully read by the current author; they were not freshly read in full again for GX. Their original-law response and same-SQ packet enter through the explicit DO/GE inputs.\n\nThe applications to PN/EH use their retained exact definitions. PN canonical work/pure-noise-erasure-and-exterior-likelihood.md is actual 73d129b809a0f8437717aa18c54b08869a47a7c8, 16,610 bytes /163 LF, SHA-256 c09f9bcdf051566ab93702510da83e54db57711f598f560f1f4101b8ed6f643a. Its full final review, independently completed immediately before this continuation, is actual a0903adada3b192b63840979c8a463c6f100e6c1, 26,263 bytes /153 LF, SHA-256 d7c13ccf58f300dc0a0579d1bbabeb1c008058e84dbe5cb281050327db9c590a, actual full readback 2026-10-08 13:37:31 UTC. EH canonical work/true-likelihood-escort-covariance-bridge.md is referenced here by its exact actual immutable object fcadb26f846610e5e80834f49844d4d065aa0119, 22,226 bytes /235 LF, SHA-256 852536c99a5553436a3adb48a046d96752bf670e28d82b39692aeb239f5b2d2e; the mathematical convention is the previously fully reviewed actual escort likelihood. The exact EH path was additionally resolved from its actual original canonical map d7d28d98ac86be181bdcae28b5cccf08b367d084; this was a path/scope lookup, not a new full reading of every map paragraph. Neither PN nor EH is an additional premise of GX5--GX20.\n\nThe source-intake request also named peer GR. Its actual main hard-plane-conditional-gaussian-rigidity.md at f93465ecf39d2ed5e3d463e269f907ab161a1e03, blob 6535c13e46e50e1791cef7b128a13776c1a06ea2, 26,165 bytes /324 LF, was read only through LF220 before root prioritized this new bridge; its full review was fetched but not read in this continuation. GR is NOT an input, and this is not a complete GR intake. No source depth is borrowed from another unit's review ledger: the FO/MG/BD/ID underlying manuscripts and their primary bibliographies were not all freshly reopened here. Their DO-adopted statements retain that stated dependency status. The finite Gaussian analytic bridge, including the hypercontractive input, is proved self-contained above; no new external primary theorem is silently assumed.\n\nThe author is also an earlier contributor to CK/SMV and an earlier reviewer of EH/PN/GE. Those retained roles do not make this manuscript a nonauthor review. This unit's root contributed the stronger-channel L4 proposal and scope checks; peer-unit authors or their respective agents called root are distinct people/roles and are not conflated with this unit's coordinating investigator. No finite enumeration, simulation, current-count cutoff, new toy model, remote repository mutation or Forum message was used for this proof. At author freeze the complete manuscript is held only in memory; it has not yet been independently reviewed or stored as a new remote object. Existing PN, GE, EH and other frozen manuscripts remain unchanged.\n",
+      "scope": "Exact complete original author Section 8, LF308–320, preserved before any canonical history additions."
+    },
+    "QL_complete_source_section": {
+      "text": "## 7. Exact sources, reading scope, roles and open problem\n\nThe immediate new peer source is unit 3.3.5 work/deletion-energy-response.md, read completely at commit f93465ecf39d2ed5e3d463e269f907ab161a1e03: actual blob 17865c6a8961b1b8f948e45893af0626473bb3e1, 28,592 UTF-8 bytes /371 literal LF, SHA-256 099df2dbaad112645f2d77241e62549d94b2bcb86e8cd36581e4dff6c72c6070. Its complete work/deletion-energy-review.md was also read: c122309bbd558bd0f0f116463b769df2bbc09e92, 19,987 B /284 LF, SHA-256 80252dd018700ba7337de03ae442516fe8f04165716896d259a6dd4651eea6d3. DE11 already gives the actual cubic coefficient and reconstructs the Hermite normalization and finite real differentiation. Those existing steps are credited, not claimed new here. The present quartic cancellation and bound are new author-side deductions from those finite conventions and ED.\n\nFor overlap and scope, the same commit's complete work/posterior-cubic-energy.md and work/posterior-cubic-energy-review.md were freshly read: main 1839577089baefe3086f2005038ed7e530201b0d, 18,837 B /283 LF, SHA-256 327ba2be1cfd1c3f543f8d360ac82964cd24a9373e518a310b428f5df8c2bd55; review 5e69029cbc45b7341a44db0c937aa895d6038957, 21,604 B /264 LF, SHA-256 db9ac30265cdb98d4da70223878d58715f5d3df80b5e1290463350226744ec6d. Their complete-posterior cubic approximation on a diminishing-strength same-SQ schedule is a different result, not a premise of QL10--12. The peer ENTRY and full batch-16 report were also read; GN and MX were read only through those summaries and are not inputs. No peer checker or calibration output was fetched or executed. The deeper GLM/PC/PT/SW/ID/TE/SQ and primary ancestry was not freshly re-audited through this reading.\n\nThe quantitative tensor input is this unit's actual work/fourth-cumulant-deletion-difference-bound.md, canonical 7c643681a59e23402ec7e63d1f915867ab496899, 20,069 B /234 LF, SHA-256 a071d4880678f850d1ecbd8c52d9b98e1a7f5db38c4fde28035518ac6acdbbe9. This author previously completed its full nonauthor review, actual 22497f824dd75fe07b9cfc9b7da4756f619332be, 34,666 B /167 LF, SHA-256 68c5f7deef0aedddf0597dd1567abd791ced79a9d7aab75ef38f1854e7841672, and fully reread the canonical during GE. That is the retained reading scope here, not another fresh independent audit of ED or all its clock/primary sources. In particular the four-state comparison behind QL2 is retained through ED's exact finite proof; no new all-order CJN theorem or unverified colouring argument is required.\n\nThe static averaged input is the author's own GE, now actually published at 8c6c1639bb89746b13d32ed5ae2c590882dc1dcb, path work/static-exponential-covariance-deletion-tails.md in this unit: canonical b46d023fd437fdfb7aa6296ef3307d62131252c1, 21,545 B /241 LF, SHA-256 2fe9e24b93d681657cb3edd9ac7948951f224e97cd9e1817dfefb68430089f95. The exact published path was fetched and all 241 lines reread during preparation of this note. GE18 and its mean bound are the adopted statements; the original-Q definition, full bulk normalization and finite-first limits were reread with them. GE's separate complete nonauthor review is the branch investigator's work/review-static-exponential-covariance-deletion-tails.md, actual d2fef7cee9b4be6624a485d0e4cd175a651ff733, 29,384 B /174 LF, SHA-256 3fe8b852d28490c8b028721f14ba993dd52b880bea34c4b822335ebb2b976c5d. Its identity is supplied by the coordinating investigator's actual publication record; that review was not freshly read again for QL. Authorship of GE is not relabelled as independent review of it or this new note.\n\nThe elementary Gaussian determinant comparison also appeared, as a separately labelled reference-law calculation, in the author's PN raw 2630df5fc961cb8bee20b8afe6f3ca0147503aa2, 15,819 B /163 LF, SHA-256 89ed89fb3fd45ba7d87246200dd0ae598672108b85e63b5cd5ddb4fabd2491c9. QL8--9 derive the needed algebra again and do not import PN's other conditional-prior or actual-output results. The author's TO finite two-coordinate theorem is likewise not used to infer a many-coordinate result here.\n\nNo DO density-bridge draft, other investigator's current unpublished deduction, or acceptance label is an input. No research computation, fixture enumeration, simulation, or newly invoked primary-literature theorem was needed. At freeze the whole manuscript is a memory string; no remote object, repository path, tree, commit, ref or Forum was written during its preparation. Any subsequent exact-object preservation and nonauthor review are separate acts. The original non-Gaussian conformal scaling-limit problem and the fixed-positive-time uniform actual-likelihood step remain OPEN within the scope proved here.\n",
+      "scope": "Exact complete original author Section 7, LF211–223; its final OPEN statement is the author's finite-coefficient scope at freeze and is not rewritten using the independent GX theorem."
+    },
+    "GX_inputs": {
+      "DO": {
+        "main": {
+          "bytes": 39292,
+          "lines": 491,
+          "sha256": "069a4e032f053ccc645590d9f691976014771a0c45785c6b5d9cc0674f69967b",
+          "git_blob_sha": "e34cc6701e6e18b55219bf075871a0b50cd7ff16",
+          "actual": true,
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/uniform-genuine-deletion-output-relative-entropy.md",
+          "ref": "f93465ecf39d2ed5e3d463e269f907ab161a1e03"
+        },
+        "review": {
+          "bytes": 29973,
+          "lines": 277,
+          "sha256": "af1898241614a6e0cd2110c3fad5a84147c8d8877911d2b84def4958d12b3f76",
+          "git_blob_sha": "3d46bcf427e6bd168b8c1707a2580d40ac551551",
+          "actual": true,
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-uniform-genuine-deletion-output-relative-entropy.md",
+          "ref": "f93465ecf39d2ed5e3d463e269f907ab161a1e03"
+        },
+        "root_main_read": {
+          "actual_git_blob_sha": "e34cc6701e6e18b55219bf075871a0b50cd7ff16",
+          "completed_utc": "2026-10-08 13:44:30 UTC",
+          "fresh_ranges": [
+            [
+              1,
+              133
+            ],
+            [
+              134,
+              280
+            ],
+            [
+              281,
+              399
+            ],
+            [
+              400,
+              491
+            ]
+          ],
+          "all_491_lines_read": true,
+          "scope": "Complete later peer DO main read by root for the next actual-likelihood continuation. Verified all finite original-normalizer/domain hypotheses, matched-density interfaces, moment range, actual law construction and strength/outer/scale order. This is not a new proof of every FO/MG/BD/ID ancestor and is not a premise of frozen PN/TO."
+        },
+        "root_review_read": {
+          "actual_git_blob_sha": "3d46bcf427e6bd168b8c1707a2580d40ac551551",
+          "completed_utc": "2026-10-08 13:45:43 UTC",
+          "fresh_ranges": [
+            [
+              1,
+              100
+            ],
+            [
+              101,
+              200
+            ],
+            [
+              201,
+              277
+            ]
+          ],
+          "all_277_lines_read": true,
+          "scope": "Root complete peer DO nonauthor review read. Reconstructed original-domain fourth transfer, fixed-degree absolute cumulant input, actual Fisher subtraction, physical and whitened Hessians, finite tilt moment range, Mehler tail, countable-record martingales and original-Q limit identification. Inherited FO/MG/BD/ID proofs retain their declared source scope; no new complete ancestor audit. New follow-on composition only, not PN/TO input."
+        },
+        "adopted": "Uniform true-domain matched L2 density error and allowed positive/inverse density moments, original Schur normalization, finite/free-domain extension, original complete-record TV, finite-hole actual Radon–Nikodym density and covariance-square mean passage. GX does not infer its chi-square result merely from DO's KL conclusion.",
+        "author_scope": "Both full main491 and review277 fresh during GX preparation.",
+        "nonauthor_preparation": {
+          "reader": "frontier_intake",
+          "completed_utc": "2026-10-08 13:52:41 UTC",
+          "fresh_full_main": 491,
+          "fresh_full_review": 277,
+          "derivation_exposure": "No GX derivation received before actual author freeze; new proof only read after bdb2e4bd1e1c9e66f483182521f382a1a4dd44f7 was actual."
+        }
+      },
+      "GE": {
+        "canonical": {
+          "bytes": 21545,
+          "lines": 241,
+          "sha256": "2fe9e24b93d681657cb3edd9ac7948951f224e97cd9e1817dfefb68430089f95",
+          "git_blob_sha": "b46d023fd437fdfb7aa6296ef3307d62131252c1",
+          "actual": true,
+          "actual_single_object_readback_utc": "2026-10-08 13:10:07 UTC"
+        },
+        "review": {
+          "bytes": 29384,
+          "lines": 174,
+          "sha256": "3fe8b852d28490c8b028721f14ba993dd52b880bea34c4b822335ebb2b976c5d",
+          "git_blob_sha": "d2fef7cee9b4be6624a485d0e4cd175a651ff733",
+          "actual": true,
+          "freeze_utc": "2026-10-08 13:11:28 UTC",
+          "actual_create_utc": "2026-10-08 13:12:07 UTC",
+          "actual_single_object_readback_utc": "2026-10-08 13:12:17 UTC",
+          "root_full_readback_utc": "2026-10-08 13:12:48 UTC"
+        },
+        "published_commit": "8c6c1639bb89746b13d32ed5ae2c590882dc1dcb",
+        "path": "work/static-exponential-covariance-deletion-tails.md",
+        "adopted": "Original-current static Gamma tail, mean-sensitive weighted exponential moments, uniform finite-outer constants and same-SQ mean bound. No field-dependent covariance estimate is substituted.",
+        "author_scope": "Author completed earlier full GE nonauthor review and final binding; new task reopens exact static and limit sections, as recorded in GX.",
+        "nonauthor_preparation": {
+          "reader": "frontier_intake",
+          "completed_utc": "2026-10-08 13:52:41 UTC",
+          "fresh_full_canonical": 241,
+          "fresh_full_final_review": 174
+        }
+      },
+      "NW": {
+        "main": {
+          "bytes": 21437,
+          "lines": 388,
+          "sha256": "70db3638d6a06e1d295a67361f0f2c91f6188d0be76ea154b1253d7961681ee3",
+          "git_blob_sha": "97a40fe3eafd90e7bdf95ca4692b9f19eacfc132",
+          "actual": true
+        },
+        "root_complete_main": {
+          "completed_utc": "2026-10-08 13:58:42 UTC",
+          "actual_blob": "97a40fe3eafd90e7bdf95ca4692b9f19eacfc132",
+          "lines": 388,
+          "reading": "Full main body combined from prior full 215–388 at 12:40:33 and fresh 1–125 at 13:56:49 plus 126–214 at 13:58:42. Review remains bounded 153–240, not a new complete review. Post-PN freeze source checking for GX/native implication only; not retroactively added to old author/review premises.",
+          "new_ranges": [
+            [
+              1,
+              125
+            ],
+            [
+              126,
+              214
+            ]
+          ],
+          "retained_ranges": [
+            [
+              215,
+              388
+            ]
+          ]
+        },
+        "scope": "Original actual-likelihood/current-law ancestor through DO/GE. Root's complete main reading combines disclosed old and new ranges. Its prior bounded review reading is not relabelled full; no new native lower or all-ancestor primary audit."
+      },
+      "PN": {
+        "canonical": {
+          "bytes": 16610,
+          "lines": 163,
+          "sha256": "c09f9bcdf051566ab93702510da83e54db57711f598f560f1f4101b8ed6f643a",
+          "git_blob_sha": "73d129b809a0f8437717aa18c54b08869a47a7c8",
+          "actual": true,
+          "actual_server_sha": "73d129b809a0f8437717aa18c54b08869a47a7c8"
+        },
+        "review": {
+          "bytes": 26263,
+          "lines": 153,
+          "sha256": "d7c13ccf58f300dc0a0579d1bbabeb1c008058e84dbe5cb281050327db9c590a",
+          "git_blob_sha": "a0903adada3b192b63840979c8a463c6f100e6c1",
+          "actual": true,
+          "freeze_utc": "2026-10-08 13:36:11 UTC",
+          "actual_create_utc": "2026-10-08 13:37:20–13:37:21 UTC",
+          "actual_single_object_readback_utc": "2026-10-08 13:37:31 UTC"
+        },
+        "published_commit": "ebe4a0425b21ac8a2e304eb44310bc9c5cdeb846",
+        "scope": "Only precise exterior conditional-likelihood definitions for the data-processing application. Not a separate premise of the finite gluing theorem."
+      },
+      "EH": {
+        "canonical": {
+          "bytes": 22226,
+          "lines": 235,
+          "sha256": "852536c99a5553436a3adb48a046d96752bf670e28d82b39692aeb239f5b2d2e",
+          "git_blob_sha": "fcadb26f846610e5e80834f49844d4d065aa0119",
+          "actual": true,
+          "actuality_basis": "Actual published canonical retained through batch60 and subsequent publication/readback records; current immutable object is the exact source named in the complete GX source section."
+        },
+        "scope": "Retained actual damped likelihood definition through the exact fcadb26f846610e5e80834f49844d4d065aa0119 object named in GX; no pointwise escort-production assertion inferred."
+      }
+    },
+    "QL_inputs": {
+      "ED": {
+        "canonical": {
+          "bytes": 20069,
+          "lines": 234,
+          "sha256": "a071d4880678f850d1ecbd8c52d9b98e1a7f5db38c4fde28035518ac6acdbbe9",
+          "git_blob_sha": "7c643681a59e23402ec7e63d1f915867ab496899"
+        },
+        "review": {
+          "bytes": 34666,
+          "lines": 167,
+          "sha256": "68c5f7deef0aedddf0597dd1567abd791ced79a9d7aab75ef38f1854e7841672",
+          "git_blob_sha": "22497f824dd75fe07b9cfc9b7da4756f619332be",
+          "actual": true,
+          "root_actual_readback_utc": "2026-10-08 12:28:15 UTC",
+          "freeze_utc": "2026-10-08 12:27:09 UTC",
+          "create_utc": "2026-10-08 12:27:57 UTC",
+          "actual_single_object_readback_utc": "2026-10-08 12:28:06 UTC"
+        },
+        "published_commit": "197879e49da25acaa8933e7b2a95086f1f24e847",
+        "path": "work/fourth-cumulant-deletion-difference-bound.md",
+        "adopted": "Finite weighted fourth-cumulant deletion tensor bound and entrywise comparison, with ordered physical repeats, zero embedding and B not assumed PSD. Author retains its previous complete nonauthor ED review; reviewer discloses its own complete retained and bounded fresh scope."
+      },
+      "GE": {
+        "canonical": {
+          "bytes": 21545,
+          "lines": 241,
+          "sha256": "2fe9e24b93d681657cb3edd9ac7948951f224e97cd9e1817dfefb68430089f95",
+          "git_blob_sha": "b46d023fd437fdfb7aa6296ef3307d62131252c1",
+          "actual": true,
+          "actual_single_object_readback_utc": "2026-10-08 13:10:07 UTC"
+        },
+        "review": {
+          "bytes": 29384,
+          "lines": 174,
+          "sha256": "3fe8b852d28490c8b028721f14ba993dd52b880bea34c4b822335ebb2b976c5d",
+          "git_blob_sha": "d2fef7cee9b4be6624a485d0e4cd175a651ff733",
+          "actual": true,
+          "freeze_utc": "2026-10-08 13:11:28 UTC",
+          "actual_create_utc": "2026-10-08 13:12:07 UTC",
+          "actual_single_object_readback_utc": "2026-10-08 13:12:17 UTC",
+          "root_full_readback_utc": "2026-10-08 13:12:48 UTC"
+        },
+        "author_scope": "Full canonical241 freshly reopened for QL at its actual published path; separate final GE review identified through actual root publication record, not falsely called freshly reread by the author.",
+        "adopted": "Static original-Q first/second moment modulus only, finite Taylor coefficient first and finite-outer limsup second."
+      },
+      "peer335_exact_read_only_intake": {
+        "text": "{\n  \"record_type\": \"Read-only mathematical intake; not a new proof manuscript or a complete audit of all ancestors\",\n  \"reader\": \"occupied_proof_review\",\n  \"pin\": \"f93465ecf39d2ed5e3d463e269f907ab161a1e03\",\n  \"completed_utc\": \"2026-10-08 13:45:41 UTC\",\n  \"objects\": [\n    {\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/ENTRY.md\",\n      \"actual_blob\": \"810181d0c1c36c3cf040190b667fcbf38916c7b7\",\n      \"bytes\": 6092,\n      \"lines\": 64,\n      \"sha256\": \"0a68f911cf7af1aed4a839511e995f84e7814adcb56b6f56309025a80f7f7d10\",\n      \"git_blob_sha\": \"810181d0c1c36c3cf040190b667fcbf38916c7b7\",\n      \"reading\": \"Complete body, including unnumbered text. No checker execution.\"\n    },\n    {\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-16.md\",\n      \"actual_blob\": \"ebf77ab40d3ee7c2d10d93e53acbd25e43240a0b\",\n      \"bytes\": 25893,\n      \"lines\": 370,\n      \"sha256\": \"05054febf5be2022a33c4adf3a5562da648065f7151d874994d827fc5bcb3477\",\n      \"git_blob_sha\": \"ebf77ab40d3ee7c2d10d93e53acbd25e43240a0b\",\n      \"reading\": \"Complete body, including unnumbered text. No checker execution.\"\n    },\n    {\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/deletion-energy-response.md\",\n      \"actual_blob\": \"17865c6a8961b1b8f948e45893af0626473bb3e1\",\n      \"bytes\": 28592,\n      \"lines\": 371,\n      \"sha256\": \"099df2dbaad112645f2d77241e62549d94b2bcb86e8cd36581e4dff6c72c6070\",\n      \"git_blob_sha\": \"17865c6a8961b1b8f948e45893af0626473bb3e1\",\n      \"reading\": \"Complete body, including unnumbered text. No checker execution.\"\n    },\n    {\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/deletion-energy-review.md\",\n      \"actual_blob\": \"c122309bbd558bd0f0f116463b769df2bbc09e92\",\n      \"bytes\": 19987,\n      \"lines\": 284,\n      \"sha256\": \"80252dd018700ba7337de03ae442516fe8f04165716896d259a6dd4651eea6d3\",\n      \"git_blob_sha\": \"c122309bbd558bd0f0f116463b769df2bbc09e92\",\n      \"reading\": \"Complete body, including unnumbered text. No checker execution.\"\n    },\n    {\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-cubic-energy.md\",\n      \"actual_blob\": \"1839577089baefe3086f2005038ed7e530201b0d\",\n      \"bytes\": 18837,\n      \"lines\": 283,\n      \"sha256\": \"327ba2be1cfd1c3f543f8d360ac82964cd24a9373e518a310b428f5df8c2bd55\",\n      \"git_blob_sha\": \"1839577089baefe3086f2005038ed7e530201b0d\",\n      \"reading\": \"Complete body, including unnumbered text. No checker execution.\"\n    },\n    {\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-cubic-energy-review.md\",\n      \"actual_blob\": \"5e69029cbc45b7341a44db0c937aa895d6038957\",\n      \"bytes\": 21604,\n      \"lines\": 264,\n      \"sha256\": \"db9ac30265cdb98d4da70223878d58715f5d3df80b5e1290463350226744ec6d\",\n      \"git_blob_sha\": \"5e69029cbc45b7341a44db0c937aa895d6038957\",\n      \"reading\": \"Complete body, including unnumbered text. No checker execution.\"\n    }\n  ],\n  \"adopted_reconstructions\": {\n    \"DE\": \"Reconstructed finite original ordered nonnegative source-pair-plus-vacuum law, including repeated physical root and zero-response undivided convention; DE5 mixed third mass identity via actual Gaussian likelihood cubic coefficient and undivided source polarization; DE16-18 singleton/pointwise three-visit and six-product bound; DE21 all-real first three mass moments 1,2,10. DE11 actual Xi=1+t^2 Gamma/2-t^3 Tr(B^2 S)+O(t^4) is fixed finite, not uniform. DE26 complete posterior all-t upper retains t^4/(1+t).\",\n    \"PE\": \"Reconstructed exact finite h=n-ell b.y and actual h/ell residual; relative positive-source cubic correction; Hermite degree >=5 tail and unweighted orthogonality; quantitative weight removal and actual-output cubic polynomial approximation. Conditional on explicitly retained GLM/PC/PT/SW finite budgets and original SQ estimates, the proof gives coefficient one on alpha_R(1+log R)->0. It does not provide a fixed-positive-alpha bulk deletion-relative chi-square estimate.\"\n  },\n  \"source_boundary\": [\n    \"DE/PE mains and their complete reviews are freshly read, not merely acceptance labels. Their checks, code, source ledgers and saved calibration outputs were not fetched or run in this intake.\",\n    \"GLM, PC, PT, SW, ID, TE, and deeper SQ/infrared/current/primary ancestors were not freshly fully re-audited in this intake. Explicit statements and finite algebra reproduced within the two mains/reviews were reconstructed; externally supplied uniform covariance-square/SQ and complete-record passage theorems remain retained inputs with their declared law and order of limits.\",\n    \"GN and MX were read only as ENTRY and full batch-16 report summaries. Their main proofs and reviews are not adopted as new premises.\",\n    \"The attempted path output/status.md returned 404; actual status read is output/batch-16.md. A failed lookup is not a read source.\",\n    \"Existing ED, GE, PN, TO roles remain separate: reader was ED nonauthor reviewer and is GE/PN/TO author. No self-independent-review claim is made for those inputs or the new fourth-order exploration.\"\n  ],\n  \"remaining_gap\": \"DE's third mass moment supplies ordinary mass-square UI and PE supplies a diminishing-strength actual-output approximation; neither by itself gives uniform fixed-positive-time control of the true denominator in Xi_C. A candidate fourth coefficient identity is being reconstructed separately and is not certified by this intake.\",\n  \"storage\": \"Memory-only record. All six referenced repository objects are actual fetched immutable content at the fixed commit. No new remote object, tree, path, ref, commit, or Forum write.\"\n}\n",
+        "bytes": 5726,
+        "lines": 75,
+        "sha256": "fddbc37af71cdd5f3bc0b19480f7e5f7c7cb183797c3daa509dcb4f05f7caec8",
+        "git_blob_sha": "1f7435d630475b9989766490d0a18b27fb6eb913",
+        "actual": false,
+        "content_origin": "Exact complete agent message; original referenced blobs actual fetched by agent",
+        "complete_utc": "2026-10-08 13:45:41 UTC"
+      },
+      "noninputs": "PE is overlap/source-scope background. DO, GX, GN/MX main proofs, all-order CJN monotonicity and any pointwise posterior-to-static deletion bound are not QL premises."
+    },
+    "separate_route_intake": {
+      "GR": {
+        "main": {
+          "bytes": 26165,
+          "lines": 324,
+          "sha256": "94fe0e408ed77c8614d3337c391ca280fd96d0a7afdfb5377cb85e58fa5cb15a",
+          "git_blob_sha": "6535c13e46e50e1791cef7b128a13776c1a06ea2",
+          "actual": true,
+          "ref": "f93465ecf39d2ed5e3d463e269f907ab161a1e03",
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/hard-plane-conditional-gaussian-rigidity.md"
+        },
+        "review": {
+          "bytes": 30226,
+          "lines": 284,
+          "sha256": "8816f127f5bbc7a538c7e81aca3bfb6a0a992e311ef65c00f322378759fa419e",
+          "git_blob_sha": "3d6bf7f8251ea4302c38316290c157fd6e847970",
+          "actual": true,
+          "ref": "f93465ecf39d2ed5e3d463e269f907ab161a1e03",
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-hard-plane-conditional-gaussian-rigidity.md"
+        },
+        "root_main_read": {
+          "actual_git_blob_sha": "6535c13e46e50e1791cef7b128a13776c1a06ea2",
+          "completed_utc": "2026-10-08 13:44:30 UTC",
+          "fresh_ranges": [
+            [
+              1,
+              125
+            ],
+            [
+              126,
+              220
+            ],
+            [
+              221,
+              311
+            ],
+            [
+              312,
+              324
+            ]
+          ],
+          "all_324_lines_read": true,
+          "scope": "Complete peer GR main reading, including self-contained Hardy/factor rigidity and stability proofs and actual hard-plane application. Peer review not yet read by root and no microscopic response or native gain transfer inferred."
+        },
+        "root_review_read": {
+          "completed_utc": "2026-10-08 14:15:18 UTC",
+          "actual_blob": "3d6bf7f8251ea4302c38316290c157fd6e847970",
+          "all_lines": true,
+          "ranges": [
+            [
+              1,
+              145
+            ],
+            [
+              146,
+              284
+            ]
+          ],
+          "scope": "Complete review body and canonical/primary-history append read by root. Together with prior complete main reading this is a full source intake of repository GR main/review. Root has not freshly opened or fully read the primary Zheng–Zhou paper, GR source audit or its external ancestry; no new independent theorem review of GR is claimed. Not a GX or QL premise."
+        },
+        "scope": "Root has now read both complete repository bodies for route selection. The paper proves conditional Gaussian shape for a fixed macroscopic vector under the same-SQ collapse hypothesis. It provides no microscopic response bound, rate, trace sufficiency or native lower bound. Root did not newly read the cited primary Zheng–Zhou paper. GR is not a GX or QL premise."
+      },
+      "GN_before_new_agent_intake": {
+        "main": {
+          "bytes": 26158,
+          "lines": 449,
+          "sha256": "7499a003e10961f2f18343be9ca5312b48413a0ef4d3a38bef7f91f2d52617f5",
+          "git_blob_sha": "ac90a252703381f36e13c6a0771c3b250991ff28",
+          "actual": true,
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-gain-response.md",
+          "ref": "2ef69dde1fe7a2c71a3c17b3650cab91b422fd8c"
+        },
+        "review": {
+          "bytes": 24896,
+          "lines": 337,
+          "sha256": "91fd80c778dc64fde95ef350423240ff70c2e4b7297fac2ec0e0ec88950fd198",
+          "git_blob_sha": "40c71724a670f5da0b8db139a7b8a5b6e1eb2e0c",
+          "actual": true,
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-gain-review.md",
+          "ref": "2ef69dde1fe7a2c71a3c17b3650cab91b422fd8c"
+        },
+        "root_scope": "Main LF1–265 only; review not yet read by root. A separate subsequent occupied investigator task is reading the full source for native-capacity work; its eventual scope is not borrowed into either frozen author source history."
+      },
+      "CJN": {
+        "existing_counterexample": {
+          "bytes": 8622,
+          "lines": 129,
+          "sha256": "e80c4e1534edb78b088bd687bffbb28454f8ada77a7aa92bb3192f306561880a",
+          "git_blob_sha": "d2d48281009f49db152db4d89ff21fce03c4e5f4",
+          "actual": true
+        },
+        "root_scope": {
+          "completed_utc": "2026-10-08 13:40:31 UTC",
+          "raw_all_129_lines": true,
+          "review_fresh_ranges": [
+            [
+              133,
+              172
+            ]
+          ],
+          "scope": "Fresh complete own existing auxiliary-colouring counterexample and complete corresponding review section plus conclusion only. The Prop.2(43) assertion fails, not a counterexample to the unrestricted main theorem; no all-order monotonicity proof adopted from the new primary statement lookup."
+        },
+        "primary_scope": {
+          "url": "https://arxiv.org/html/2207.12247v2",
+          "refs": [
+            "turn140view1",
+            "turn141view0",
+            "turn141view1"
+          ],
+          "root_fresh_html_lines": [
+            [
+              30,
+              189
+            ]
+          ],
+          "scope": "Official finite-model theorem statement, repeated-label quantifier, zero-field convention and initial current derivative construction read. This is NOT adoption or a complete proof audit. Subsequent agent reminder identifies existing own CJN restricted-colouring counterexample and peer proof-audit boundaries, requiring inspection before any all-order premise.",
+          "existing_audit_reminder": "occupied_proof_review 2026-10-08 continuation; main theorem not refuted by the auxiliary assertion counterexample."
+        },
+        "boundary": "The existing restricted-colouring auxiliary counterexample is unchanged. It does not refute the unrestricted original theorem. No audited all-order repair or all-order monotonicity is adopted as a new GX/QL input; the required four-point comparison is through ED/CLK and DO uses its declared absolute common-source budgets."
+      }
+    },
+    "roles": {
+      "gx": {
+        "authors": [
+          "branch_energy_audit",
+          "root"
+        ],
+        "author_contributions": "Author derived the Gaussian ratio gluing, covariance-path fourth-norm bound, static exponential averaging and actual-law passages. Root supplied the substantive stronger-channel Gaussian hypercontractivity proposal and requested uniform normalized-strength and limit-order scope.",
+        "reviewer": "frontier_intake",
+        "prefreeze_derivation_participation": false,
+        "antecedent_roles": "Reviewer prepared complete DO/GE sources without the new derivation and has antecedent PG/EH and other source-specific roles, as separately disclosed in its full review; those are not additional votes."
+      },
+      "ql": {
+        "authors": [
+          "occupied_proof_review",
+          "root"
+        ],
+        "author_contributions": "Author derived the actual quartic coefficient, tensor cancellation and finite-order moment ceiling. Root selected the higher-coefficient task and required finite-model-first and real-parameter Taylor qualifications.",
+        "reviewer": "branch_energy_audit",
+        "prefreeze_derivation_participation": false,
+        "antecedent_roles": "Reviewer has prior GE/PN review and separate GX authorship. Its GX manuscript froze before it received QL; GX/DO are not QL premises, and its previous roles are not additional independent votes."
+      }
+    },
+    "law_boundary": "Original critical full-state w,V,lambda and q are unchanged; actual finite endpoint normalizer V_R,Lambda is retained before its limit. Complete source-plus-vacuum positive component, one-color native odd component, independent vacancy record, matched Gaussian reference and actual output remain distinct. GX uses the same stipulated SQ collapse branch and a fixed sufficiently small strength interval; QL evaluates every finite coefficient before outer/SQ limits.",
+    "source_boundary": "All author/source/review roles are proof-specific. Complete repository main/review readings are distinguished from bounded fresh ranges, retained earlier reads and external primary ancestry. No result is adopted from an acceptance label, a filename, an empty search or another unit's greater age/number.",
+    "original_goal": "OPEN. GX conditionally pays the actual small-positive-strength deletion-likelihood budget on a stipulated same-SQ Binder-collapse branch; it does not establish that branch or its negation. No native positive gain, scale-first mean-screen or trace-sufficiency closure, positive Binder floor, full fixed-power all-real-mesh non-Gaussian conformal limit, or complete OS/conformal conclusion is proved."
+  },
+  "verification": {
+    "required_mathematical_or_scope_corrections": 0,
+    "history_navigation_changes_only": true,
+    "both_raw_reviews_separately_actual": true,
+    "both_final_review_prefixes_preserved": true,
+    "independent_final_bindings": {
+      "GX": {
+        "verdict": "PASS",
+        "reviewer": "frontier_intake",
+        "actual_final_review": "4d089afe87a2721df079dd275649872b1f9f1c41"
+      },
+      "QL": {
+        "verdict": "PASS",
+        "reviewer": "branch_energy_audit",
+        "actual_final_review": "6f8cc6e7af25a54a926dd4b13e4f8a3b541d44b1"
+      }
+    },
+    "no_new_numerical_execution": true,
+    "original_target": "OPEN",
+    "GX": {
+      "full_forward_equal": true,
+      "full_inverse_equal": true,
+      "display_blocks": 21,
+      "all_math_blocks_equal": true,
+      "changed_raw_lines": [
+        3,
+        320
+      ]
+    },
+    "QL": {
+      "full_forward_equal": true,
+      "full_inverse_equal": true,
+      "display_blocks": 15,
+      "all_math_blocks_equal": true,
+      "changed_raw_lines": [
+        3,
+        223
+      ]
+    },
+    "all_display_blocks_preserved": 36
+  },
+  "original_goal": "OPEN. GX conditionally pays the actual small-positive-strength deletion-likelihood budget on a stipulated same-SQ Binder-collapse branch; it does not establish that branch or its negation. No native positive gain, scale-first mean-screen or trace-sufficiency closure, positive Binder floor, full fixed-power all-real-mesh non-Gaussian conformal limit, or complete OS/conformal conclusion is proved.",
+  "publication_boundary": "Preparation and actual immutable-object identities only. Research tree/commit/ref publication and actual changed-body verification are separate later operations. A subsequent two-file handoff will record completed publication."
+}
