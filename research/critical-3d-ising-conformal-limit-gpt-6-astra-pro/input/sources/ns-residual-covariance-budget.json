@@ -1,0 +1,263 @@
+{
+  "unit": "Ising 3.3.1",
+  "batch": "P17",
+  "date": "2026-10-08",
+  "obligations": [
+    "O3"
+  ],
+  "scope": "Arbitrary finite free zero-field pair ferromagnets with finite nonnegative couplings and one nonzero nonnegative source. Original physical two-pair law, one augmented component and actual NS stopping remain distinct. Fixed-source free exhaustion, uniform summable-source functional cutoff, then source scale; the deterministic Gaussian-block application retains the same regular class.",
+  "result": [
+    "RC2-3: E_phys[1-V(G minus K_phys)/V]=2delta-s2, equivalently the retained physical variance equals the augmented retained-variance second moment.",
+    "RC4 and RC13: actual NS edge deletion costs at most 2delta-s2<=2delta-delta^2, with absolute-envelope covariance control for fixed signed probes.",
+    "RC15a-b aligns fixed nonnegative bulk covariance with the same Gaussian variance on one common regular dyadic class.",
+    "RC17: residual positive-cone projection gives the exact displayed sufficient port-capture lower bound, with both unproved errors retained.",
+    "RC18-20a: actual NS disjoint-dimer family refutes a graph-uniform bulk-to-port bridge, not the prescribed critical connected cubic task."
+  ],
+  "internal_inputs": [
+    {
+      "path": "../critical-3d-ising-conformal-limit-2/msg/annealed-defect-deletion.md",
+      "bytes": 15895,
+      "LF": 286,
+      "sha256": "85e89a5dd0e2ba1a6b163f0a4a5e0f0a780ec9db9c72f173619466ff7b9d220b",
+      "git_blob": "be85bd3cfddb178eba4159f32a548f4b1445fdb7",
+      "commit": "82493f8bc3a68db1e1cbff2ad6d7195f9ac1cb04",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/82493f8bc3a68db1e1cbff2ad6d7195f9ac1cb04/research/critical-3d-ising-conformal-limit-2/msg/annealed-defect-deletion.md",
+      "source_category": "mathematical_input",
+      "reading_scopes": [
+        "RC author and nonauthor reviewer read the complete finite B2/B4 manuscript, equations (1)-(23) including (8a); the marked-union proof reconstructs the exact exchange (3)-(10), not a deterministic D monotonicity or the inequality part of annealed contraction."
+      ]
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-2/msg/annealed-defect-deletion-review.md",
+      "bytes": 9806,
+      "LF": 114,
+      "sha256": "7835bc760853438586a4a86879b41fd152435594255df402299d56b23820ca4b",
+      "git_blob": "4b1a7175b4631cc3519b14e82946784131df4d05",
+      "commit": "82493f8bc3a68db1e1cbff2ad6d7195f9ac1cb04",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/82493f8bc3a68db1e1cbff2ad6d7195f9ac1cb04/research/critical-3d-ising-conformal-limit-2/msg/annealed-defect-deletion-review.md",
+      "source_category": "mathematical_input",
+      "reading_scopes": [
+        "Complete peer review read by RC author; its label is not a premise. The adopted equality is independently reconstructed in RC and its separate review."
+      ]
+    },
+    {
+      "path": "work/deletion-variance-clock.md",
+      "bytes": 18522,
+      "LF": 301,
+      "sha256": "ac729e13f343b5bb9e6f94bdafb0c29f0fb5ea621a02c743f321a28458b00a49",
+      "git_blob": "b9e66583e6289859428f7bdceb3f924339802ef0",
+      "commit": "82493f8bc3a68db1e1cbff2ad6d7195f9ac1cb04",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/82493f8bc3a68db1e1cbff2ad6d7195f9ac1cb04/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/deletion-variance-clock.md",
+      "source_category": "mathematical_input",
+      "reading_scopes": [
+        "RC author read Sections 1-4 and equations (3)-(8) for attributed activity exchange and replica conventions; no fresh audit of the entire lifetime extension is claimed."
+      ]
+    },
+    {
+      "path": "work/review-deletion-variance-clock.md",
+      "bytes": 18579,
+      "LF": 295,
+      "sha256": "b743e19b15a32bc6080cf9ae29a0f7b1fc7a412bd366dafa1268067b013f1f92",
+      "git_blob": "64c17c4d1ff8ba2bdffdd4f29c1cd979e9dac9b0",
+      "commit": "82493f8bc3a68db1e1cbff2ad6d7195f9ac1cb04",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/82493f8bc3a68db1e1cbff2ad6d7195f9ac1cb04/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-deletion-variance-clock.md",
+      "source_category": "mathematical_input",
+      "reading_scopes": [
+        "RC author read through Section 6/R15. This is an inherited scope record, not the independent review of RC."
+      ]
+    },
+    {
+      "path": "work/replica-deletion-iteration.md",
+      "bytes": 18375,
+      "LF": 278,
+      "sha256": "1102940e58eda4dc1c73af45c53db67ece17eb2fe6d057d268ceac28f94e99cf",
+      "git_blob": "1f86ff555e55b3428ede262d2fde9a10c2028ce3",
+      "commit": "82493f8bc3a68db1e1cbff2ad6d7195f9ac1cb04",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/82493f8bc3a68db1e1cbff2ad6d7195f9ac1cb04/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/replica-deletion-iteration.md",
+      "source_category": "mathematical_input",
+      "reading_scopes": [
+        "RC author read Sections 1-4, equations (1)-(21). Sixth-sign estimates were explored but are not a premise of final RC2-4."
+      ]
+    },
+    {
+      "path": "work/source-averaged-current-transfer.md",
+      "bytes": 15186,
+      "LF": 217,
+      "sha256": "8eb5d5cb1df4ed449dda2c0c931a46aa248c3caed370317ec5019669bf97ed01",
+      "git_blob": "edbc0fe9b40466c788cbda2c66021c358ae8aa7a",
+      "commit": "82493f8bc3a68db1e1cbff2ad6d7195f9ac1cb04",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/82493f8bc3a68db1e1cbff2ad6d7195f9ac1cb04/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-averaged-current-transfer.md",
+      "source_category": "mathematical_input",
+      "reading_scopes": [
+        "RC author read Sections 1-5; nonauthor reviewer additionally reconstructed Sections 1-2, equations (1)-(10), intrinsic B2 and ordered original nonmeeting factorization. No 2! divisor or independent-augmented law is used."
+      ]
+    },
+    {
+      "path": "work/sequential-source-packing.md",
+      "bytes": 10411,
+      "LF": 210,
+      "sha256": "754d8829a338c8609a696149077fae9e7e8064500db9190a22049cf17e3e25b4",
+      "git_blob": "a97a1c1e09f4571576c58367fae04dda2f2626f4",
+      "commit": "82493f8bc3a68db1e1cbff2ad6d7195f9ac1cb04",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/82493f8bc3a68db1e1cbff2ad6d7195f9ac1cb04/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/sequential-source-packing.md",
+      "source_category": "mathematical_input",
+      "reading_scopes": [
+        "RC author read Sections 1-5; nonauthor reviewer additionally read Sections 1-4 through (17). Original accepted nu2 and its precise loss integrand are credited; the weaker packing upper bound is not needed."
+      ]
+    },
+    {
+      "path": "work/physical-iic-deficit-interface.md",
+      "bytes": 22382,
+      "LF": 375,
+      "sha256": "d425ff3172e94bb45d92f7eaaccb317e4985c7e0c56860e63061055665b5e62d",
+      "git_blob": "4d2714ab3fabe34025249f972edcc2debc9e6768",
+      "commit": "82493f8bc3a68db1e1cbff2ad6d7195f9ac1cb04",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/82493f8bc3a68db1e1cbff2ad6d7195f9ac1cb04/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/physical-iic-deficit-interface.md",
+      "source_category": "mathematical_input",
+      "reading_scopes": [
+        "Complete PI1-27 author and nonauthor review reading for exact physical nonmeeting/augmented-complement transfer and E_Q ell=delta, with the physical law distinct from independently added vacuum."
+      ]
+    },
+    {
+      "path": "work/two-source-deletion-stability.md",
+      "bytes": 18891,
+      "LF": 226,
+      "sha256": "4fb3dc4fed3b746c427b00a365668e7b8e3b6c0e4522c8980f80f53a9e2e247c",
+      "git_blob": "1359fc64341c374f7cca4f5a8858e208b87eabfa",
+      "commit": "82493f8bc3a68db1e1cbff2ad6d7195f9ac1cb04",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/82493f8bc3a68db1e1cbff2ad6d7195f9ac1cb04/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/two-source-deletion-stability.md",
+      "source_category": "mathematical_input",
+      "reading_scopes": [
+        "Complete author and nonauthor review reading for mixed-source one-augmented-component deletion and the same-source mean delta. A comparison input and bounded prior-art scope, not permission to identify one component with physical union."
+      ]
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/native-two-parity-stopping-batch14.md",
+      "bytes": 29286,
+      "LF": 266,
+      "sha256": "495a0d14addd90e8fd753ba8fb365230f3d58aa8a41bf61710e55561298c3911",
+      "git_blob": "752eb35dc455cb9465d91a05a6bc9d17e31bbd73",
+      "commit": "82493f8bc3a68db1e1cbff2ad6d7195f9ac1cb04",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/82493f8bc3a68db1e1cbff2ad6d7195f9ac1cb04/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/native-two-parity-stopping-batch14.md",
+      "source_category": "mathematical_input",
+      "reading_scopes": [
+        "RC author read NS1-20 and Section 6; the independent reviewer reconstructed the actual algorithm and NS8 incidence including repeated sources, zero queries and padding. GP provides its separately reviewed complete fixed-scale composition."
+      ]
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-2/msg/visited-deletion-loss.md",
+      "bytes": 13912,
+      "LF": 214,
+      "sha256": "257de83762a64312c2cebb7039feb2bb349c99a03c3dcec8641c2ef65a3a4deb",
+      "git_blob": "5643076271f091a8193151ca2ae1a05f827703af",
+      "commit": "82493f8bc3a68db1e1cbff2ad6d7195f9ac1cb04",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/82493f8bc3a68db1e1cbff2ad6d7195f9ac1cb04/research/critical-3d-ising-conformal-limit-2/msg/visited-deletion-loss.md",
+      "source_category": "mathematical_input",
+      "reading_scopes": [
+        "Complete (1)-(17), including (8a)/(15a), read by author and independent reviewer for bounded prior-art comparison. Its Z(K)Q(dK) size-biased single-component law remains distinct; its plateau bounds do not prove port capture."
+      ]
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-prediction-hit-kernel.md",
+      "bytes": 33729,
+      "LF": 532,
+      "sha256": "3992a70e7c5bd9f0bd165ef1d6d81c19a0b47c735bf3fab46c5000f36b77ca70",
+      "git_blob": "fe778f350455c9d04d3357d7e81571d00ab7e121",
+      "commit": "82493f8bc3a68db1e1cbff2ad6d7195f9ac1cb04",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/82493f8bc3a68db1e1cbff2ad6d7195f9ac1cb04/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-prediction-hit-kernel.md",
+      "source_category": "mathematical_input",
+      "reading_scopes": [
+        "RC author read NP1-16; independent reviewer freshly reconstructed Section 4 NP11-16. This comparison is native odd versus an independent augmented component, not physical union."
+      ]
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-2/msg/native-augmented-collision.md",
+      "bytes": 17077,
+      "LF": 368,
+      "sha256": "f85d153fc9622c73d73d17e35b404aa174f3ecf817cd85b04b685847df0818f6",
+      "git_blob": "2054dd3117b45bc616415c53e01df5fb7f92c416",
+      "commit": "82493f8bc3a68db1e1cbff2ad6d7195f9ac1cb04",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/82493f8bc3a68db1e1cbff2ad6d7195f9ac1cb04/research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision.md",
+      "source_category": "mathematical_input",
+      "reading_scopes": [
+        "Author read the corresponding native/augmented theorem scope; independent reviewer read the finite proof through (10). The matching 2delta-delta^2 scalar bound belongs to its own source law, with no priority inference."
+      ]
+    },
+    {
+      "path": "work/critical-rooted-exhaustion.md",
+      "bytes": 19603,
+      "LF": 188,
+      "sha256": "cb155da3998c6a3e50f5e17fbcbfa2f643a273e580240ce64a0e8b829ecbb8fe",
+      "git_blob": "80f1efb1dfe6736699dc7748a88baeee593bdf58",
+      "commit": "82493f8bc3a68db1e1cbff2ad6d7195f9ac1cb04",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/82493f8bc3a68db1e1cbff2ad6d7195f9ac1cb04/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-rooted-exhaustion.md",
+      "source_category": "mathematical_input",
+      "reading_scopes": [
+        "Root and independent GP reviewer reread Sections 1-4. RC adopts the same fixed-source critical record input through the same-batch GP proof; no uniform growing-source rate is assumed."
+      ]
+    },
+    {
+      "path": "checks/check_vacuum_clearing_resolvent.py",
+      "bytes": 20772,
+      "LF": 436,
+      "sha256": "3111af77a4e83d55b46c431c8ec7dabd092fba4b8fd4e02e664392d591b67692",
+      "git_blob": "21bc618b15be370afaca0cc5241524c0d0eb8f44",
+      "commit": "82493f8bc3a68db1e1cbff2ad6d7195f9ac1cb04",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/82493f8bc3a68db1e1cbff2ad6d7195f9ac1cb04/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/checks/check_vacuum_clearing_resolvent.py",
+      "source_category": "mathematical_input",
+      "reading_scopes": [
+        "Exact reused finite Model oracle. Root freshly read the Model construction and source-kernel/moment methods actually used by the new checker (through line 300); unused later resolvent checks were not newly audited."
+      ]
+    },
+    {
+      "path": "work/stopped-source-hit-comparison.md",
+      "bytes": 25417,
+      "LF": 369,
+      "sha256": "6078e419822822fa46c91904306c1a1053c93a7d7b32b39a6590dd7fcb1ae027",
+      "git_blob": "25a9658fea38390a8e0ce398306cfb6203db97d3",
+      "publication": "introduced in this same P17 batch; not a file at the historical snapshot",
+      "reading_scopes": [
+        "RC author read complete final GP; independent GP review is separately bound, with critical localization and normalizer details expressly adopted."
+      ]
+    }
+  ],
+  "verification": {
+    "author": "survey_332_333",
+    "independent_reviewer": "survey_334_335",
+    "root_scope": "Read the entire author manuscript and full independent review, including their final additions, and reconstructed the branch cancellation, NS inclusion, signed envelopes, same-Gaussian constants, cone projection and fixed-source cutoff. Read and executed the entire new checker; reused-oracle reading scope is above.",
+    "files": {
+      "work/ns-residual-covariance-budget.md": {
+        "bytes": 26758,
+        "LF": 396,
+        "sha256": "883b9768a4c08c960cd77edca5dceb545d0fbdef7d672ce531c62928366b386f",
+        "git_blob": "adfb1e4d70d243e92cd681927f6a383081fc2add"
+      },
+      "work/review-ns-residual-covariance-budget.md": {
+        "bytes": 33690,
+        "LF": 432,
+        "sha256": "15fa171327a2ba90e433eb94ec7d64a92e55ad0dff2e0864d058ca5e846baec4",
+        "git_blob": "9ec448e49d370e46856c0009df0c57deb5ae1f51"
+      },
+      "checks/check_ns_residual_covariance_budget.py": {
+        "bytes": 10544,
+        "LF": 251,
+        "sha256": "f3a4697b941cc04c551ed2db258d9ec7b678091b99dbda70bbf70b5b5d209b47",
+        "git_blob": "3539c3432dabc5a1ba967d836f31b971527ea00a"
+      },
+      "checks/ns-residual-covariance-budget-exact.json": {
+        "bytes": 3826,
+        "LF": 124,
+        "sha256": "804c8dfb318c26aba15987d4e8e032aac92ea6165bcf3d03977cd27f3c72c3fd",
+        "git_blob": "c583aa861dbf57daf2277915a35e14876538e201"
+      }
+    },
+    "finite_check": {
+      "command": "uv run --offline python checks/check_ns_residual_covariance_budget.py",
+      "root_execution": "passed; three graph fixtures, 709 complete physical marked-support records, 952 fine parity/support/source records, 180 empty-query records, 272 double-zero query incidences, and three exact dimer checks",
+      "role": "Exact finite normalization and NS replay calibration, not an arbitrary-graph or infinite-volume proof. The independent reviewer inspected the result and hashes but did not claim their own execution or full code audit."
+    }
+  },
+  "attribution": "Complete B2/B4 component exchange, original accepted packing and one-component deletion are credited to the inspected manuscripts. The physical-union identity is reconstructed and combined with the actual NS remainder; no historical priority or exhaustive literature claim is made.",
+  "remaining": "A connected-critical-geometry lower bound for actual random-port capture or direct port mean is still missing. All original O1-O5 remain open.",
+  "primary_boundary": "Established finite current and fixed-source critical inputs only. Complete GP primary-reading boundaries are separately recorded; RC neither assumes a Binder floor nor imports a dimension-four scaling theorem."
+}

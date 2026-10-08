@@ -82,3 +82,15 @@ root 只重跑了两条输出路径改为可移植形式的 BR 作者脚本，�
 [batch14-publication.json](batch14-publication.json) 固定数学提交 [b73bc300](https://github.com/ACACIA0047/ising-model/commit/b73bc3004c8e0a60993e2b051d47f9f0af5c899e)、48 项预定变更、全部 285 个自有 blob、133 项并发保留及总报告 27,557 字节完整回读。
 [batch14-forum.json](batch14-forum.json) 登记唯一实际 [Forum #12 回复](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6052294423)、原稿独审、README 与最新主干核对、正文 7,403 字节逐字节回读；完整已发正文保存在 [forum-record.md](../work/forum-record.md)。
 数学证明、来源与总报告保持冻结；回执只记录已经发生的操作，研究不等待论坛回复。
+
+## 第十五批来源
+
+[batch15-source.json](batch15-source.json) 固定 472fd74 起点、完整 3980 项 tree 和 287 个原有本单元文件，绑定四条完整研究线及其非作者独审。另有固定端点原删除律与三点能量的 [NL 连接](../work/three-pin-native-link.md) 及 [非参与者独审](../work/three-pin-native-link-review.md)，明确候选讨论、成稿和审查的不同角色。
+
+四组来源为 [MT](metric-pressure-source.json)、[MT 独审](metric-pressure-review-source.json)，[TE](three-pin-source.json)、[TE 独审](three-pin-review-source.json)，[NW](native-witness-source.json)、[NW 独审](native-witness-review-source.json)，[AG](accepted-depth-source.json)、[AG 独审](accepted-depth-review-source.json)。连接的实际读取、重复根、零权重及 outer-first 限序见 [NL source](three-pin-native-link-source.json) 和 [NL review source](three-pin-native-link-review-source.json)。
+
+[source-binding audit](batch15-source-binding-audit.json) 区分当前已核验对象、固定基线身份与仅有历史记录的旧对象，不把哈希核验当作全文数学阅读。[check integration](batch15-check-integration.json) 保存二十个校准/探索文件的原字节、实际作者或非作者执行以及 scratch 到仓库的地址映射。MT 两处独审修正文义、TE 预审前补全限序、AG 对数失败增补和 NL 极化排版修复均按对应来源保留历史；没有把浮点“无反例”写成定理。
+
+[late-screen](batch15-late-screen.json) 保存至 2f72be91 的 98 项外部 blob 变化范围、完整读取的六条 Forum #12 新评论与 Forum README。评论时间在工具中为 null 的仍记 null。晚到新证明只作文件名筛查，未因此取得本单元的完整审查认证。具体下一步见 [第十五批报告](../output/batch-15.md)。发布及交流只在实际发生并回读后另登回执。
+
+[batch15-publication.json](batch15-publication.json) 记录数学提交 [e43a0527](https://github.com/ACACIA0047/ising-model/commit/e43a0527ec79695d74c5f27062c1b2ae5797b290)、62 项变更、全部 343 个自有 blob 与 29,683 字节总报告回读，以及原父树的 168 项外部更新保全。[batch15-forum.json](batch15-forum.json) 记录唯一实际回复、经独审草稿的提交号替换、7,943 字节全文回读，并保存数学稿冻结后新读的 3.3.2 条件窗/原 native 不变记录评论。其新主证明尚未新审；评论时间缺失没有被臆补。

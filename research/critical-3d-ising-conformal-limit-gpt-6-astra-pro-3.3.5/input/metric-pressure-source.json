@@ -1,0 +1,402 @@
+{
+  "document": "metric-pressure-response.md",
+  "batch": 15,
+  "author": "spectral_coercivity",
+  "date_utc": "2026-10-08",
+  "status": "Author proof frozen for independent review; not a solution of the original problem.",
+  "scope": "Actual critical zero-field nearest-neighbor free state; all real N >= 1, fixed nonzero trace-free u and real Schwartz h. MT1-MT42.",
+  "main": {
+    "path": "/workspace/scratch/1b6c58997101/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/metric-pressure-response.md",
+    "bytes": 22892,
+    "LF_lines": 548,
+    "git_blob": "fcfc1420c0bf9fe2a6a4f53d795db6b4a767b267",
+    "sha256": "77e46b5e481e3b5e92136136ba123e7a8d55abbbdffcc22913b6df784f96c960"
+  },
+  "baseline": {
+    "repository": "ACACIA0047/ising-model",
+    "ref": "472fd74f18c1200ea51e901e61199aec39289567",
+    "tree_sha": "4b884762874c62a115904d4c975912eaa01b67a3",
+    "tree_entries": 3980,
+    "tree_truncated": false,
+    "tree_cache": {
+      "path": "/workspace/scratch/1b6c58997101/batch15-start-tree.json",
+      "bytes": 1465022,
+      "LF_lines": 31694,
+      "git_blob": "c23fa1cc023b413c35e4fd7b7033fe56f52a6b70",
+      "sha256": "a0ec3a221c6b477ef6f463f1de9469b86ad6f523a41d8188293766a810312c24"
+    },
+    "owned_baseline": {
+      "path": "/workspace/scratch/1b6c58997101/batch15-base-inventory.json",
+      "bytes": 84377,
+      "LF_lines": 2011,
+      "git_blob": "a5f92afc406f92d5ab8e1d5e2b2199ecf518024e",
+      "sha256": "e6a62723cc00b9da7358c869bd0c6dfee4087e0d68841628b4b8a54b5d911b55"
+    },
+    "peer_change_inventory": {
+      "path": "/workspace/scratch/1b6c58997101/batch15-initial-peer-changes.json",
+      "bytes": 106664,
+      "LF_lines": 2868,
+      "git_blob": "67154edaf7d8faa860386b4abe430c093c941793",
+      "sha256": "44cf7e12a5ee40d5b359cf6bf6aa50997999d7caeba999530f5ed651670ddd5a"
+    },
+    "inventory_use": "Tree and hashes verified programmatically; change list is navigation, not a claim of reading 408 peer bodies."
+  },
+  "guidance": [
+    {
+      "path": "/workspace/scratch/1b6c58997101/ising-model/AGENTS.md",
+      "bytes": 998,
+      "LF_lines": 31,
+      "git_blob": "7420ad91d0284bae8b03d6ade14b414c04de92a6",
+      "sha256": "800d88d9bd8e3b3763e1a6ab16c66efe6aec7b87a923f0382622a5b39a8b0f43",
+      "identity": "Local guidance cache, full semantic read. This local blob is NOT assigned to the remote ref.",
+      "note": "998 bytes; differs from remote only by one trailing LF. No AGENTS2 read."
+    },
+    {
+      "path": "/workspace/scratch/1b6c58997101/batch15-metric-remote-AGENTS.md",
+      "bytes": 997,
+      "LF_lines": 30,
+      "git_blob": "a25aef365903faa0f4faed1f8b6255385620b25d",
+      "sha256": "afe333ebbc3f829b825e8687cf14fe4281a03f577c9cb0444e46990ce3ec6a92",
+      "repository": "ACACIA0047/ising-model",
+      "ref": "472fd74f18c1200ea51e901e61199aec39289567",
+      "repository_path": "AGENTS.md",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/472fd74f18c1200ea51e901e61199aec39289567/AGENTS.md",
+      "identity": "Exact github_fetch_blob return; 997 bytes; full semantic read.",
+      "git_blob_expected": "a25aef365903faa0f4faed1f8b6255385620b25d"
+    },
+    {
+      "path": "/workspace/scratch/1b6c58997101/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/ENTRY.md",
+      "bytes": 4655,
+      "LF_lines": 58,
+      "git_blob": "a8306ef1bd22bfb53c3f527d33689c1a1fe5aa53",
+      "sha256": "b40e7909c805639e17a2e0f9ffa95fda86f9eda1f4a1e99f20829ca25fca92ca",
+      "repository": "ACACIA0047/ising-model",
+      "ref": "472fd74f18c1200ea51e901e61199aec39289567",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/ENTRY.md",
+      "fixed_tree_verified": true,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/472fd74f18c1200ea51e901e61199aec39289567/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/ENTRY.md",
+      "semantic_read_scope_this_batch": "Complete file.",
+      "use": "Task scope, own write boundary, equal read-only peer status."
+    },
+    {
+      "path": "/workspace/scratch/1b6c58997101/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/problem.md",
+      "bytes": 2304,
+      "LF_lines": 19,
+      "git_blob": "a7f72f81c2525372171d0ae3b6470d77a32bf8c6",
+      "sha256": "31ea07693014d989d8c1ad32ee69fce36a0a9407e9978ec1e393ff2d59848a4b",
+      "repository": "ACACIA0047/ising-model",
+      "ref": "472fd74f18c1200ea51e901e61199aec39289567",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/problem.md",
+      "fixed_tree_verified": true,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/472fd74f18c1200ea51e901e61199aec39289567/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/problem.md",
+      "semantic_read_scope_this_batch": "Complete file.",
+      "use": "Original full-law, moments, OS, non-Gaussian and full Mobius quantifiers."
+    }
+  ],
+  "inherited_sources": [
+    {
+      "path": "/workspace/scratch/1b6c58997101/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/residual-recovery-response.md",
+      "bytes": 27318,
+      "LF_lines": 633,
+      "git_blob": "b71f0f2b95d3678b6ac8c1d8764880227809c6b0",
+      "sha256": "05814747e11e9e0b43e24cdbbbea586c0760768bf7e3ba37a0a3aa25ea310b98",
+      "repository": "ACACIA0047/ising-model",
+      "ref": "472fd74f18c1200ea51e901e61199aec39289567",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/residual-recovery-response.md",
+      "fixed_tree_verified": true,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/472fd74f18c1200ea51e901e61199aec39289567/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/residual-recovery-response.md",
+      "semantic_read_scope_this_batch": "This batch: complete section 9 onward (LF 477-633), plus formula navigation; prior batch: author of full manuscript.",
+      "use": "MT1-MT5 inherit and rederive RR42-RR47; MT23 inherits RR48-RR50. Gaussian reference results are not new assumptions."
+    },
+    {
+      "path": "/workspace/scratch/1b6c58997101/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/residual-recovery-review.md",
+      "bytes": 15882,
+      "LF_lines": 296,
+      "git_blob": "8e85795039de40007bc0d0305bffd021f2486597",
+      "sha256": "d5c0e56b7556c0a660768210dce076823859d3eda55e45afc3339c17af45a1f3",
+      "repository": "ACACIA0047/ising-model",
+      "ref": "472fd74f18c1200ea51e901e61199aec39289567",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/residual-recovery-review.md",
+      "fixed_tree_verified": true,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/472fd74f18c1200ea51e901e61199aec39289567/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/residual-recovery-review.md",
+      "semantic_read_scope_this_batch": "Complete file, LF 1-296.",
+      "use": "Nonauthor prior PASS, including actual conditional law, centering and Walsh source."
+    },
+    {
+      "path": "/workspace/scratch/1b6c58997101/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/residual-recovery-source.json",
+      "bytes": 17748,
+      "LF_lines": 280,
+      "git_blob": "00a44c16fce5ce897bea93f953412133be7910f2",
+      "sha256": "60051fb52f9bd14ca175a62211f70143ddc775e3c820ee5d1819b21505445fe2",
+      "repository": "ACACIA0047/ising-model",
+      "ref": "472fd74f18c1200ea51e901e61199aec39289567",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/residual-recovery-source.json",
+      "fixed_tree_verified": true,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/472fd74f18c1200ea51e901e61199aec39289567/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/residual-recovery-source.json",
+      "semantic_read_scope_this_batch": "Metadata/hash binding only this batch; prior author source.",
+      "use": "Preserve inherited source chain and presentation-only repair identity."
+    },
+    {
+      "path": "/workspace/scratch/1b6c58997101/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/residual-recovery-review-source.json",
+      "bytes": 18786,
+      "LF_lines": 307,
+      "git_blob": "05c2981cfa141ed36dfa7e9054fe22d59c49f18a",
+      "sha256": "030e4b7f15f2f2b5bf3011150f39513cd51c87875563764ce2e50bbab8886f8a",
+      "repository": "ACACIA0047/ising-model",
+      "ref": "472fd74f18c1200ea51e901e61199aec39289567",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/residual-recovery-review-source.json",
+      "fixed_tree_verified": true,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/472fd74f18c1200ea51e901e61199aec39289567/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/residual-recovery-review-source.json",
+      "semantic_read_scope_this_batch": "Metadata/hash binding only this batch.",
+      "use": "Preserve prior nonauthor source identity; not a fresh full source audit."
+    },
+    {
+      "path": "/workspace/scratch/1b6c58997101/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/slow-spectrum-response.md",
+      "bytes": 32691,
+      "LF_lines": 810,
+      "git_blob": "4d52eee2ad9e8e595c8a98e7dc64acbcfe6a2854",
+      "sha256": "ce9c6728219e0cfef7ab75e48a7beab877cd48cc4ec919636ece6d4230fc190e",
+      "repository": "ACACIA0047/ising-model",
+      "ref": "472fd74f18c1200ea51e901e61199aec39289567",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/slow-spectrum-response.md",
+      "fixed_tree_verified": true,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/472fd74f18c1200ea51e901e61199aec39289567/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/slow-spectrum-response.md",
+      "semantic_read_scope_this_batch": "LF 1-110, including SS1-SS8 and complete adopted SS2 statement.",
+      "use": "Only MT36 optionally adopts static stress variance from SS2; MT8-MT34 are independent of SS2."
+    },
+    {
+      "path": "/workspace/scratch/1b6c58997101/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/score-tilt-response.md",
+      "bytes": 22729,
+      "LF_lines": 544,
+      "git_blob": "57888ae0a9c792e57982d8983eabcd3d5b8451e6",
+      "sha256": "060af52d3d9a62818fe382d9e99381e4a46a0fa66e5478e2deabdf2945148a19",
+      "repository": "ACACIA0047/ising-model",
+      "ref": "472fd74f18c1200ea51e901e61199aec39289567",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/score-tilt-response.md",
+      "fixed_tree_verified": true,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/472fd74f18c1200ea51e901e61199aec39289567/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/score-tilt-response.md",
+      "semantic_read_scope_this_batch": "LF 1-160 and LF 400-544 (EOF).",
+      "use": "Novelty/boundary check: known score Laplace and physical residual expUI distinction; no new ST theorem adopted."
+    },
+    {
+      "path": "/workspace/scratch/1b6c58997101/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/boundary-recovery-response.md",
+      "bytes": 24163,
+      "LF_lines": 564,
+      "git_blob": "63bf307861d590ef4a9417a80cf48bae0fce3937",
+      "sha256": "8f0e1bb591f004a990bf0550bccac9bbd95f72e507290078e14c2ba086efb53c",
+      "repository": "ACACIA0047/ising-model",
+      "ref": "472fd74f18c1200ea51e901e61199aec39289567",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/boundary-recovery-response.md",
+      "fixed_tree_verified": true,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/472fd74f18c1200ea51e901e61199aec39289567/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/boundary-recovery-response.md",
+      "semantic_read_scope_this_batch": "This batch: search hits for critical uniqueness; full authorship in batch 13.",
+      "use": "Navigation to ADS exact uniqueness source; BR recovery results not assumed."
+    },
+    {
+      "path": "/workspace/scratch/1b6c58997101/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/boundary-recovery-source.json",
+      "bytes": 17982,
+      "LF_lines": 299,
+      "git_blob": "ad245bdef9faeef8205ad9c8f3274c6a2157ad58",
+      "sha256": "2822a24a3ed2691aff782bfee0a6fd3a584bd61d1050ecf6d5ab1a559bbd6dd0",
+      "repository": "ACACIA0047/ising-model",
+      "ref": "472fd74f18c1200ea51e901e61199aec39289567",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/boundary-recovery-source.json",
+      "fixed_tree_verified": true,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/472fd74f18c1200ea51e901e61199aec39289567/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/boundary-recovery-source.json",
+      "semantic_read_scope_this_batch": "LF 150-215.",
+      "use": "Locate ADS primary version and exact previously read scope; fresh primary retrieval performed."
+    }
+  ],
+  "primary_sources": [
+    {
+      "authors": [
+        "Michael Aizenman",
+        "Hugo Duminil-Copin",
+        "Vladas Sidoravicius"
+      ],
+      "title": "Random Currents and Continuity of Ising Model's Spontaneous Magnetization",
+      "version": "arXiv:1311.1937v3",
+      "version_date": "2014-06-29",
+      "url": "https://arxiv.org/pdf/1311.1937v3",
+      "journal": "Communications in Mathematical Physics 334 (2015), 719-742",
+      "doi": "10.1007/s00220-014-2093-y",
+      "read_scope": [
+        {
+          "portion": "Model conventions C1-C4, Theorem 1.2 statement and remarks, Proposition 1.3 and Corollaries 1.4-1.5",
+          "parsed_lines": "48-459",
+          "pdf_zero_based_pages": "1-8",
+          "adopted": "The original 3D nearest-neighbor critical plus magnetization vanishes. Published susceptibility divergence in Remark ii (335-338), transferred to criticality by ferromagnetic monotonicity, is used only in MT38-MT40."
+        },
+        {
+          "portion": "Complete section 3.3, Proof of Corollary 1.4",
+          "parsed_lines": "1544-1713",
+          "pdf_zero_based_pages": "23-25",
+          "adopted": "Check the published infrared/transience route and exact nearest-neighbor scope; no fresh reproof of FSS or the random-current core."
+        },
+        {
+          "portion": "Complete Appendix B Proposition B.1 statement and proof",
+          "parsed_lines": "1872-1937",
+          "pdf_zero_based_pages": "26-28",
+          "adopted": "Vanishing plus magnetization implies Gibbs uniqueness. MT8-MT12 independently prove the needed nontranslation-invariant weak-multibody perturbation estimate."
+        }
+      ],
+      "tool_refs": [
+        "turn334view0",
+        "turn335view0",
+        "turn336view0",
+        "turn336view1"
+      ],
+      "retrieval_kind": "Parsed primary PDF text, not visual screenshot inspection.",
+      "parsed_retrieval_cache": {
+        "path": "/workspace/scratch/1b6c58997101/batch15-metric-primary-read.json",
+        "bytes": 19633,
+        "LF_lines": 9,
+        "git_blob": "fdb5aaacb730d61d0e1c0d552d3a3358e6a3f73c",
+        "sha256": "0360f98d2667ed90f08a17b8a0ef718803c4bdbae45ae744f70fd250d579b7ef"
+      },
+      "cache_identity_note": "The cache bytes/hash identify the MCP parsed retrieval transcript, NOT the original PDF binary.",
+      "not_claimed": "No complete 33-page proof audit; no quantitative critical magnetization rate; susceptibility statement is a published input, not newly reproved."
+    }
+  ],
+  "peer_method_screen": [
+    {
+      "repository_path": "research/critical-3d-ising-conformal-limit-defect/work/junction-ward-response.md",
+      "cache": {
+        "path": "/workspace/scratch/1b6c58997101/batch15-metric-junction-ward-response.md",
+        "bytes": 16677,
+        "LF_lines": 377,
+        "git_blob": "367299f41ba9a05db372381766eadd4222343208",
+        "sha256": "9fbbbce268af4b537c7ece787ccb7c77b32df2e561de08d4eb09973cb4cbd6de"
+      },
+      "ref": "472fd74f18c1200ea51e901e61199aec39289567",
+      "git_blob": "367299f41ba9a05db372381766eadd4222343208",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/472fd74f18c1200ea51e901e61199aec39289567/research/critical-3d-ising-conformal-limit-defect/work/junction-ward-response.md",
+      "read_scope": "Complete canonical work file; corresponding msg review and full ancestor chain not read.",
+      "use": "Method screen only: exact twist-junction Ward and energy-column response concern a different state/source; no theorem adopted."
+    },
+    {
+      "repository_path": "research/critical-3d-ising-conformal-limit-defect/work/slab-boundary-score-entropy.md",
+      "cache": {
+        "path": "/workspace/scratch/1b6c58997101/batch15-metric-slab-boundary-score-entropy.md",
+        "bytes": 13745,
+        "LF_lines": 244,
+        "git_blob": "fdfd889cdbc972748328c6d8a3e23c8e71195f79",
+        "sha256": "2bf013e96489807a310806c3f9bcf93ad0e31cd2125b392009d39863f949bbeb"
+      },
+      "ref": "472fd74f18c1200ea51e901e61199aec39289567",
+      "git_blob": "fdfd889cdbc972748328c6d8a3e23c8e71195f79",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/472fd74f18c1200ea51e901e61199aec39289567/research/critical-3d-ising-conformal-limit-defect/work/slab-boundary-score-entropy.md",
+      "read_scope": "Complete canonical work file; corresponding msg review and full ancestor chain not read.",
+      "use": "Method screen only: its |kappa_e| <= beta_c cone does not include general original trace-free pair tilt. MT8 is separately proved and allows signed weak multibody perturbations."
+    }
+  ],
+  "search_screen_only": [
+    {
+      "title": "A note on concentration for polynomials in the Ising model",
+      "arxiv": "1809.03187",
+      "tool_ref": "turn332academia24",
+      "scope": "Search-return abstract only; mentions Dobrushin condition. Not adopted or used as a critical-model theorem."
+    },
+    {
+      "title": "Uniform Hanson-Wright type concentration inequalities for unbounded entries via the entropy method",
+      "arxiv": "1812.03548",
+      "tool_ref": "turn332academia26",
+      "scope": "Search-return abstract only; Dobrushin Ising extension not adopted."
+    },
+    {
+      "title": "A note on the Hanson-Wright inequality for random vectors with dependencies",
+      "arxiv": "1409.8457",
+      "tool_ref": "turn332academia27",
+      "scope": "Search-return abstract only; convex concentration premise not adopted."
+    }
+  ],
+  "new_proof_interfaces": [
+    "MT8-MT12: finite-box arbitrary-boundary comparison, signed finite-range perturbation norm delta, original critical plus magnetization modulus; far covariance and weighted contact self-averaging under the actual perturbed law.",
+    "MT14-MT18: original globally normalized tM+lambdaI tilts are actual weak local interactions; unknown partition growth is irrelevant to their local kernels.",
+    "MT19: positive innovation variance with finite-energy lower bound; this is contact variance, not renormalized stress amplitude.",
+    "MT21-MT23: real compact-parameter Gaussian pressure DIFFERENCE, with remaining actual quadratic/quartic predictor pressure untouched.",
+    "MT24-MT28: conditional means/variances, real-mgf conditional decoupling, innovation Gaussian law and fixed moments in the actual mixed tilt.",
+    "MT29-MT34: full odd-record TV convergence between TWO tilts, alongside nonzero full-configuration TV and exact KL/affinity limits; no claim that either tilt approaches original mu in total variation.",
+    "MT37: exact true-tilt variance tower; unbounded predictor cross term remains.",
+    "MT38-MT40: actual critical magnetic-source pressure divergence showing that weak local stability alone does not imply whole-source Laplace bounds.",
+    "MT41-MT42: exact one-star Walsh absolute-coefficient budget, with a strict noniteration boundary."
+  ],
+  "calibration": {
+    "role": "Author finite algebra/actual Gibbs calibration; not an independent review.",
+    "script": {
+      "path": "/workspace/scratch/1b6c58997101/batch15_metric_pressure_check.py",
+      "bytes": 7714,
+      "LF_lines": 161,
+      "git_blob": "a249461202760cc723994ac8381e61f868b2e854",
+      "sha256": "722df2ff9d06ad994cdb47a10481bb479945034047fa97d4f9530fb46515a6d7"
+    },
+    "result": {
+      "path": "/workspace/scratch/1b6c58997101/batch15-metric-pressure-check.json",
+      "bytes": 4808,
+      "LF_lines": 185,
+      "git_blob": "6d4f2c25422e151bb07e2fb86e581456267c5ff5",
+      "sha256": "f627b00413a604c5b23843fb1d8aaea9f3b3a7f69b982cd53d34d56ef9c41aee"
+    },
+    "command": "uv run --offline python batch15_metric_pressure_check.py",
+    "working_directory": "/workspace/scratch/1b6c58997101",
+    "execution_status": "PASS",
+    "exact_scope": "Three trace-free directions on a free 2x2x2 cube at beta=log(2)/2: 768 rational state rows, 48 exact odd fibers, 3 exact full-variance towers. Six-symbol Walsh: 24 zero-sum coefficient patterns at z=2,3,5, all 64 characters and all 64 spin words.",
+    "floating_scope": "12 actual mixed Gibbs laws, 192 conditional log-Laplace/Taylor checks, 384 conditional derivative identities, original mixture likelihood/odd-marginal identity/KL/tilted full-variance tower. Maximum identity error 7.771561172376096e-16, tolerance 3e-11.",
+    "limitations": "Exp/log/hyperbolic stages are ordinary floating checks, not interval certification. No beta_c numerical substitution; no critical pressure, chi, kappa, q_infinity or infinite-volume limit is computed."
+  },
+  "failed_routes_and_limits": [
+    "Original-state V_N self-averaging alone cannot remove e^{tM_N}; MT8-MT18 are the new step that pays the actual weight.",
+    "Local weak-perturbation convergence does not control global source pressure: MT40 uses the original critical law and a different, linear magnetic source to demonstrate failure.",
+    "Uniform real pressure-difference convergence cannot be differentiated twice without additional bounds; MT37 keeps the original predictor cross term.",
+    "One-star Walsh coefficient improvement cannot be iterated as the same nearest-neighbor conditional law after decimation.",
+    "Peer slab estimates require a critically dominated cone not available for all trace-free physical tilts.",
+    "No physical residual expUI, no nonsummable BR relative recovery, no q_infinity=0, no non-Gaussian witness or conformal full-limit completion."
+  ],
+  "error_history": [
+    {
+      "reported_by": "native_witness, independent reviewer",
+      "kind": "One-sentence scope correction; no formula or proof change.",
+      "old_main": {
+        "git_blob": "11f35233e205f2feafd92eeb4a12be534bf87188",
+        "bytes": 22862,
+        "LF_lines": 548,
+        "sha256": "71276775e537ee73fa01e3e11e2305e08bd038ecc102a247f9e74359b6c93fd3"
+      },
+      "old_source": {
+        "git_blob": "aaac6b32abd9e5e0a537bcac2b1b8643c7cbd97a",
+        "bytes": 23099,
+        "LF_lines": 361,
+        "sha256": "b8169883e4ad079bccab6f4520b8642fb1828a30e62e91bc7930e6af1028f898"
+      },
+      "old_text": "RR 已证明原 F 和 M 的正负 Laplace 在同一参数处同时统一有界。",
+      "new_text": "RR 已证明原 F 与 M 的正负 Laplace 在同一参数处的统一有界性等价。",
+      "reason": "The original sentence literally asserted boundedness, but RR proves equivalence of the two boundedness properties. The remaining predictor pressure is unproved.",
+      "verification": "At the first repair, replacing this unique new UTF-8 sentence by the old sentence recovered the previous main byte-for-byte. The subsequent independent clarification is recorded separately."
+    },
+    {
+      "reported_by": "native_witness, independent reviewer",
+      "kind": "Clarify proof wording for MT41; displayed formulas unchanged.",
+      "prior_repair_main": {
+        "git_blob": "67dc211e9385e345e3d4637964ef87f96eb7b412",
+        "bytes": 22868,
+        "LF_lines": 548,
+        "sha256": "1a423572a8a1ffe0ae47b26efa1534eb0a31099ceed39b5fc97e68aa4c8ec4a5"
+      },
+      "prior_repair_source": {
+        "git_blob": "fee77fd0caeaa34902c9f2161418888815d083f3",
+        "bytes": 24257,
+        "LF_lines": 382,
+        "sha256": "78811364c6c8fc372e3dfe90c949e5d99d951c610a1b529ceefd7e59193900f8"
+      },
+      "old_text": "这里四元子集与其二元补集的系数绝对值相同，",
+      "new_text": "这里四元子集与其二元补集对应的线性和 \\(|\\sum_{j\\in J}c_j|\\) 相同，",
+      "reason": "The equal absolute values belong to the subset coefficient SUMS before the different common degree-2/degree-4 multipliers, not to the final Walsh coefficients. MT41-MT42 were already correct.",
+      "verification": "Undoing this unique sentence recovers the first repaired main; undoing both recorded sentences recovers original frozen 11f35233 byte-for-byte. No other main content changed."
+    }
+  ],
+  "structural_check": {
+    "tag_sequence": "MT1-MT42, consecutive and unique",
+    "control_characters": "No CR or unexpected ASCII controls in current main."
+  },
+  "write_boundary": "Only new own work/metric-pressure-response.md and input/metric-pressure-source.json plus scratch. No navigation/old proof/other unit/AGENTS/STATUS modifications; no commit or forum action."
+}

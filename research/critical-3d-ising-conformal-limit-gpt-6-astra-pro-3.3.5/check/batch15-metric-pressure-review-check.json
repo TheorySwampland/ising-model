@@ -1,0 +1,135 @@
+{
+  "status": "PASS",
+  "independence": "New nonauthor implementation. No author script or saved computed tables read or imported.",
+  "model": {
+    "graph": "free 3x2x2 induced cuboid in Z^3",
+    "vertices": 12,
+    "edges": 20,
+    "states": 4096,
+    "odd_fibers": 64,
+    "beta": "log(3)/2; not beta_c",
+    "real_scale": "No asymptotic scale is numerically claimed.",
+    "source": "signed rational edge fixture; not asserted centered in this finite noncubic box"
+  },
+  "exact_rational": {
+    "conditional_and_tower_checks": 4225,
+    "walsh_coefficient_checks": 256,
+    "walsh_norm_checks": 8,
+    "alpha": "66/205",
+    "beta4": "-16/205",
+    "correction": "Only complementary linear sums have equal absolute value; actual Walsh coefficients do not."
+  },
+  "floating": {
+    "parameter_pairs": [
+      [
+        -0.8,
+        0.35
+      ],
+      [
+        0.6,
+        -0.7
+      ],
+      [
+        0.4,
+        0.4
+      ],
+      [
+        -0.65,
+        -0.65
+      ],
+      [
+        0.25,
+        0
+      ]
+    ],
+    "checks_by_identity": {
+      "conditional_K": 320,
+      "conditional_J": 320,
+      "conditional_W": 320,
+      "mixed_conditional_mgf": 640,
+      "pressure_delta": 5,
+      "cross_boundary_DLR": 2048,
+      "full_likelihood": 2,
+      "odd_likelihood": 128,
+      "likelihood_p_moment": 8,
+      "KL_Q_P": 2,
+      "KL_P_Q": 2,
+      "full_tilt_variance_tower": 2
+    },
+    "max_absolute_error_by_identity": {
+      "conditional_K": 7.841492212501411e-16,
+      "conditional_J": 2.7755575615628914e-17,
+      "conditional_W": 1.3877787807814457e-17,
+      "mixed_conditional_mgf": 1.1102230246251565e-15,
+      "pressure_delta": 4.440892098500626e-16,
+      "cross_boundary_DLR": 3.3306690738754696e-16,
+      "full_likelihood": 4.440892098500626e-16,
+      "odd_likelihood": 8.881784197001252e-16,
+      "likelihood_p_moment": 6.661338147750939e-16,
+      "KL_Q_P": 6.353424730765056e-17,
+      "KL_P_Q": 2.5912431922403556e-17,
+      "full_tilt_variance_tower": 4.336808689942018e-19
+    },
+    "tolerance": 2e-11,
+    "certified_interval": false
+  },
+  "cross_boundary_check": {
+    "box": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ]
+    ],
+    "outside_fibers": 1024,
+    "included_star_centers": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        2,
+        0,
+        0
+      ]
+    ],
+    "crossing_stars_centered_outside_box": [
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        2,
+        0,
+        0
+      ]
+    ]
+  },
+  "limits": [
+    "No finite-size or critical-limit numerical claim.",
+    "Finite enumeration does not prove DLR stability, pressure convergence, or UI.",
+    "No predictor pressure bound, stress exponential tails, or non-Gaussian/conformal conclusion."
+  ]
+}

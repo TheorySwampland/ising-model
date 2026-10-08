@@ -2,7 +2,213 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: a common collision mass, cost and conditional-mean window
+## Latest research batch: native mass and one original-even deletion remainder
+
+Batch59 publishes [NT](work/native-thermal-response-and-even-remainder.md), its [fixed-cycle companion LC](work/fixed-cycle-native-remainder-comparison.md), and their [complete joint non-author review](work/review-native-thermal-and-cycle-remainder.md).
+
+NT keeps the exact nonnegative remainder in the earlier native attenuation identity and expresses it through complete components of a SINGLE original sourceless parity graph. It relates weighted native edge mass to a precisely specified thermal response plus that remainder, with the physical-endpoint correction retained for vertex mass. LC uses an injective fixed-cycle toggle to pay the isolated-even-vertex contribution. On the critical cubic lattice it makes the remainder comparable, by fixed constants, to the original native mean.
+
+This is a reduced lower-bound problem, not its solution. The manuscript also gives an actual averaged finite-tree obstruction to a graph-uniform native/augmented reverse comparison, and a deterministic forest-operator calibration at the actual cubic critical coupling. The latter is not applied to random current-support trees.
+
+See the [source index](input/batch59-source-index.json) for both unchanged raw manuscripts, the exact joint map, the separately actual raw-review prefix and the two required mathematical-scope wording repairs. The original conformal-limit goal remains open.
+
+## Previous research batch: exact comparisons between the current frontier laws
+
+Batch58 publishes [original-law frontier comparisons](work/original-law-frontier-comparisons.md) and its [complete non-author review](work/review-original-law-frontier-comparisons.md). It reconstructs the finite AV annealed-mask variance identity, RC331's original NS residual-covariance budget, GP's actual-port prediction criterion, and NW/NL's deletion-response and likelihood formulas under their stated hypotheses.
+
+Two precise combinations are recorded: the mixed PM second-moment loss equals the NW squared deletion response in expectation; AF's native conditional mean obeys a tower identity against the same augmented component's response. These preserve the source normalizers, genuine deleted graphs and distinction between a native first color and an independent native sample.
+
+The comparison supplies no lower bound for actual random-port capture or native energy, and no positive-time likelihood or large-strength screen estimate. The [source index](input/batch58-source-index.json) archives the frozen report, exact canonical map, separately saved review prefix and detailed full/partial reading scopes. See [status](output/status.md) for the remaining mathematical gaps.
+
+## Previous research batch: mixed source plane windows and the exact cross likelihood
+
+Batch57 publishes [PM](work/plane-window-pair-current-laws.md) and its [complete non-author review](work/review-plane-window-pair-current-laws.md). The full Gaussian plane capture is explicitly identified as prior GP/SQ/unit2 work; PM's source normalization, mixed loss and finite reflected likelihood combinations retain their precise scope.
+
+The finite original mixed pair-source-plus-vacuum law is normalized by \(C_{fh}=\langle X_fX_h\rangle>0\). Its exact mass-square formula retains the product of the two potential losses on the SAME genuinely deleted graph:
+\[
+ C_{fh}E M_g^2
+ =\sum_{z,w}g_zg_wG_{zw}[F_f(z)F_h(w)+F_h(z)F_f(w)]
+ -\sum_{z,w}g_zg_w E_w^{00}[(F_f(z)-F_f^A(z))(F_h(z)-F_h^A(z))].
+\]
+All physical and query repeats are retained. The resulting upper bound is the integrated existing SQ16 two-hit estimate; it is not a new general two-hit inequality.
+
+On the same prescribed SQ radii, full-Gaussian self, positive-half Gaussian self and reflected cross-source laws each have a positive-probability window with patch mass at least \(c\chi_R/R\) and full weighted plane mass at most \(C\chi_R/R\). Their source normalizers are separately controlled. The full-Gaussian patch mean/quantile are existing GP results; the cross lower quantile also follows from earlier SQ/unit2 positive-mixture arguments. This manuscript records the exact mixed remainder, the weighted whole-plane and half-SELF-source applications, and an alternative finite-reflection cross-normalizer proof.
+
+For a finite reflected graph and its entire separating plane, the exact cross-source hard-minus-erasure gap is
+\[
+ C_\times E_{Q_\times}[\eta_C\Xi_C],
+ \qquad \Xi_C=1+\chi^2(P_{\rm deleted\ output}\Vert P_{\rm original\ output}).
+\]
+It is bounded above by RPE's expected free covariance in the actual vertex-deleted graph. The negative avoided-whole-plane term vanishes because every cross component must meet that plane; this does not apply to a patch or self-source law.
+
+
+No full lower tail, likelihood uniform integrability or high-strength screen is proved. The plane observer is total positive support, with no native-odd identification. See [status](output/status.md), [source audit](work/source-audit.md) and the [unchanged source archive](input/batch57-plane-source-archive.json).
+
+## Previous research batch: original native parity and exact block penalties
+
+Batch56 publishes [AF](work/affine-native-component-block-penalties.md) and its [complete non-author review](work/review-affine-native-component-block-penalties.md). It directly addresses the gap left by PQ's total-odd lower tail.
+
+On the ORIGINAL ordered pair-source-plus-vacuum law \(Q_f\), conditioning on the complete marked positive EDGE support makes the first odd graph uniform on its affine source class. This conditional first parity is independent of the internal total-count sizes. The second parity remains its symmetric difference with the total parity; the two colors are not independently regenerated.
+
+The standard cycle-space direct sum yields an exact native visit probability
+\[
+ q_K^{a,b}(z)=\prod_{D\text{ on the }a\text{--}z\text{ block route}}\kappa_D.
+\]
+Each local boundary comes from the original \(a\)--\(b\) source route. The product includes the actual within-block connection probabilities, even for a single large biconnected block.
+
+A uniformly coupled cubic box admits positive total-current fibers with arbitrarily large total-odd mass but bounded conditional native mean. The stronger two-row ladder has ONE biconnected block and maximum support degree three. Its exact law gives
+\[
+ O=M=2(L+1),\qquad N=2(J_L+1),\quad P(J_L\ge j)=2^{-j},
+ \qquad EN=4-2^{1-L}.
+\]
+The ordered total-record weight is exactly \(2^L\beta^{4L+1} f_af_b Z_0(H\setminus K)^2/(V_f Z_0(H)^2)\). The cactus and repeated-physical-mark variants are also computed. These are positive finite fibers and fixed-record outer-limit events, with no nonvanishing critical probability as \(L\) grows asserted.
+
+Let \(\operatorname{cost}(z)=-\log q_K^{a,b}(z)\) and \(L_{R,h}=\sum_{z\in K}f(z/R)1_{\{\operatorname{cost}(z)\le h\}}\). The exact conditional mean and the already available original-pair occupied second moment imply that a positive native susceptibility-scale mean, a positive native quantile, and
+\[
+ \liminf_R E_{Q_{f,R}}L_{R,h}/\chi_R>0
+ \quad\text{for some fixed finite }h
+\]
+are equivalent. This annealed criterion is **OPEN**. Total-odd mass estimates alone do not bound it.
+
+
+The finite formulas include coincident source marks and the isolated physical root. Existing parity-counting, native Laplace, saturation and odd-union results are credited at their actual laws; none is promoted to a proof of the open averaged criterion. See the [source index](input/batch56-source-index.json) for exact objects, complete raw/review-prefix preservation and reading boundaries.
+
+## Previous research batch: spatial occupation and optional-seed mean collapse
+
+Batch55 publishes [OSPO](work/spatial-collision-occupation-and-mean-collapse.md) and its [complete non-author review](work/review-spatial-collision-occupation-and-mean-collapse.md). Peer OS and PO retain authorship of the two adopted inputs. The new deductions concern deterministic-region windows, tightness of a total-occupation measure, and the precise PB transfer.
+
+The adopted peer OS estimate gives
+\[
+ E_{\widehat Q_R}(\nu_R-\mu_R)^2\le C\chi_R^{3/2}=o(\chi_R^2).
+\]
+Its proof uses the uniform one-seed bubble bound \(B^*_{f,R}\le C\sqrt{\chi_R}\) on the actual deleted graphs. The two nonnegative mass-square budgets \(E\mu_R^2/\chi_R^2\) and the averaged residual positive covariance divided by \(\chi_R^2\) remain OPEN.
+
+Peer PO supplies the pointwise total-component occupation and physical-mark marginals. For every deterministic nonempty lattice set \(S_R\) in a fixed positive source core, with \(v_R=|S_R|/R^3\), the LQ consequence gives probability at least \(c v_R\) for mass at least \(c'\chi_R v_R\). The local mass/cost/mean window uses lower thresholds of order \(\chi_R v_R\) for mass and \(\chi_R v_R^2\) for cost and both means; all upper thresholds are of order \(\chi_R\). This is not an assertion for a set selected from the currents. LQ's earlier core-cube quantile remains credited.
+
+The normalized finite occupation measures
+\[
+ \rho_R=\chi_R^{-1}\sum_{z\in K}f(z/R)\delta_{z/R}
+\]
+are tight in the weak topology of finite positive measures. Their subsequential mean measures have density bounded by \(Cf\); samplewise absolute continuity or absence of atoms is not proved. Joint limits with the four physical marks and normalized mass/cost/mean coordinates exist along subsequences, and the two mean coordinates agree. No identification with the Ising spin-field scaling limit follows.
+
+PB's now published coarse-density comparison transfers these stated coarse bounds to the original law conditioned on native intersection, with density between \(2/3\) and \(3/2\). The old \(\mu,\nu,A\) remain the same record functions under that conditioning; their old conditional-expectation or drift interpretation is not transferred. Other physical-mark marginals use the actual pair-preserving transitive symmetries. Returning to the unconditioned experiment retains \(\delta_R\).
+
+The [normalizer dependency intake](input/batch55-normalizer-active-scope.md) is separately bounded and has no role as a new OSPO premise. See [status](output/status.md), [sources](work/source-audit.md) and the [batch source index](input/batch55-source-index.json) for exact evidence and remaining scope.
+
+## Previous research batch: two soft ports and trees of three-terminal cells
+
+Batch54 publishes [ST: soft two-port prediction](work/soft-two-port-prediction-cell-trees.md) and its [complete non-author review](work/review-soft-two-port-prediction-cell-trees.md). It concerns the original finite free zero-field double-vacuum law and the best LINEAR spin predictor on the same graph.
+
+For a finite cell with entry \(x\) and exit ports \(u,v\), put \(a=G(x,u)\), \(b=G(x,v)\), \(c=G(u,v)\), and \(d=P^{00}(x,u,v\text{ joined})\). Exposing the TRUE complete vacuum component of \(x\) leaves \(Y=G_{H\setminus C_x}(u,v)\) with
+\[
+ EY=c-ab,\qquad EY^2=c^2-d,\qquad0\le Y\le c.
+\]
+Thus \(d\ge abc\). For descendant prediction strengths \(s,t\), the exact noisy Gram energy is
+\[
+ Q(s,t)=\frac{a^2s+b^2t-2abc\,st}{1-c^2st}.
+\]
+Clamping \(s,t\) at \(1/2\), using the negative three-site inclusion-exclusion term and Gram monotonicity proves
+\[
+ H(\min(1,2s),\min(1,2t))\le2Q(s,t).
+\]
+Here \(H(r_u,r_v)=a^2r_u+b^2r_v-d r_ur_v\) uses two independent descendant hit flags; cell connections themselves are not assumed independent.
+
+A singly attached descendant's complete observed linear span can be compressed to its optimal junction predictor: all other directions have zero conditional mean at the junction and are orthogonal to the parent cell and other descendants. This retains every linear observation direction that can affect the parent. The corresponding Gram matrix has the actual cell correlations and diagonal noise \((1-q)/q\); zero-strength ports are omitted.
+
+Exact original-current factorization on the cell/junction incidence forest supplies independent descendant hit flags. The new soft certificate and the credited RT junction recursion give \(q\le p\le2q\) for arbitrary finite cells with at most three designated junctions, provided the root and observations are junctions. RT's finite-tree family already proves sharpness of2; it is not a new three-dimensional critical example.
+
+Keeping the original cells after every deterministic deletion preserves the theorem even when a cell splits internally. FH's true failed-component continuation then satisfies \(h/2\le EC_H\le h\); its existing upper-moment bounds remain credited to FH. A cell with more than two exits after entry requires another certificate. General BT blocks and general cubic remainders are not thereby covered.
+
+The original-source consequence compares the same first-hit cost with an \(h\)-weighted set of qualifying NS records. No lower bound for that set, the cost, or \(\delta_R\) follows. All prior collision/pair-law windows retain their separate laws and the full original target remains open.
+
+## Previous research batch: pair-source total-odd mass away from zero
+
+Batch53 publishes [PQ: pair-source-plus-vacuum total-odd lower tails](work/pair-source-vacuum-total-odd-lower-tail.md) and its [complete non-author review](work/review-pair-source-vacuum-total-odd-lower-tail.md).
+
+The law \(Q_{f,R}\) samples an ordered pair with weight \(f_R(a)f_R(b)G(a,b)/V_{f,R}\), then two independent ORIGINAL currents with boundaries \(a\triangle b\) and empty. Let \(K\) be their full positive-total-current component at the marked root, \(M_{g,R}=\sum_{z\in K}g_R(z)\), and \(O_{g,R}\) the same observer mass on vertices incident to odd TOTAL current. The extra vacuum and all repeated physical marks remain part of this law; there is no four-source joining condition.
+
+The exact arbitrary-observer second moment is
+\[
+ V_f E_{Q_f}M_g^2
+ =2\sum_{z,w}g_zg_wF_f(z)F_f(w)G(z,w)
+ -\sum_{z,w}g_zg_w E_w(F_f(z)-F_f^{A_w}(z))^2 ,
+\]
+where \(A_w\) is the TRUE complement of a complete double-vacuum component. Thus \(E M_g^2\le2F_{f,*}^2V_g/V_f\). The square remains inside the deletion expectation. The self-observer estimate and stronger full-mass lower tail are credited to the already published DS/WC work.
+
+For every fixed nonzero nonnegative Schwartz source \(f\) and fixed nonnegative Schwartz observer \(g\),
+\[
+ \|(M_{g,R}-121O_{g,R})_+\|_{L^2(Q_{f,R})}
+ \le C_g+C_{f,g}\chi_R/R^2=o(\chi_R).
+\]
+For \(g=f\), the already proved WC full-mass lower tail consequently gives, for sufficiently small \(\epsilon>0\),
+\[
+ Q_{f,R}(O_{f,R}\le\epsilon\chi_R)
+ \le C_f\epsilon+
+ C_f\epsilon^{-2}(\chi_R^{-1}+R^{-2})^2.
+\]
+The free outer limit is completed at each fixed scale, followed by ALL sufficiently large real scales. Every joint subsequential limit \((M,O)\) of the normalized full and total-odd masses satisfies \(0<O\le M\le121O<\infty\) almost surely and has \(E O^{-r}<\infty\) for \(0<r<1\).
+
+The before-joining conditional parity/support exploration has no collision-probability penalty. Its full six-direction nonbacktracking kernel has total coefficient121. Pairing opposite displacements bounds its deterministic error by \(R^{-2}\) times a polynomial-decay envelope; the arbitrary-observer quadratic identity pays that envelope under the SAME source law. This does not provide higher mass moments by itself.
+
+Finite-scale total-odd mass has a genuine zero atom, so finite-scale negative moments are not claimed. The newer peer CL budget has the same component law, but still contains a specified observation-window miss factor and a deleted-to-original output chi-square factor. Source-covering observations plus a separate uniform likelihood bound would suffice in the stated limit order; those assumptions are not proved here. Native first-current mass, collision probability, Binder amplitude and the full field target remain open.
+
+## Previous research batch: invariant windows and native intersection
+
+Batch52 publishes [pairing-invariant native-intersection windows](work/pairing-invariant-native-intersection-window.md) and their [complete non-author review](work/review-pairing-invariant-native-intersection-window.md). The two-thirds fixed-fiber injection is credited to unit 2. The new contribution keeps an arbitrary nonnegative invariant weight in the injection, adds the original-color-preserving residue lift, and identifies the resulting two coarse conditional laws.
+
+The original four-source experiment uses two independent original colored currents, ordered physical marks including repetitions, and the normalization \(V_f^2\). Let \(E_4\) be total four-mark joining, \(\delta=Q(E_4)\), and \(I\subset E_4\) the intersection of their two native odd-source components. The compatible CK residue lift is appended independently of the original coloring conditional on the complete total record. Under \(\widehat Q=Q(\,\cdot\,|E_4)\), retain the sigma-field \(\mathcal H\) generated by the marked total record and this lift, restricted to functions invariant under the three formal source pairings.
+
+For every nonnegative \(\mathcal H\)-measurable weight \(\psi\), the original raw weights and unit 2's fixed-fiber injection give
+\[
+ \frac23 E_{\widehat Q}\psi
+ \le E_{\widehat Q}(\psi{\bf1}_I)
+ \le E_{\widehat Q}\psi .
+\]
+Writing \(\theta=Q(I)\), the restricted density of \(Q(\,\cdot\,|I)\) relative to \(\widehat Q\) lies between \(2\delta/(3\theta)\) and \(\delta/\theta\), hence between \(2/3\) and \(3/2\). This is a statement about the invariant record field; the full colored law does not have the asserted two-sided density.
+
+The existing CK functions \(O,M,A_*,\mu,\nu\) are all invariant record functions. Their original conditional-mean and predictable-cost meanings remain those under \(\widehat Q\). After conditioning on \(I\), the proof compares these same functions and does not redefine them as new conditional means or assume a new independent residual law.
+
+Consequently every nonnegative function of these five variables has comparable expectations under \(\widehat Q_R\) and \(Q_R(\,\cdot\,|I_R)\), with constants at most \(3/2\) in either direction. The JW common susceptibility-scale window survives under native-intersection conditioning with probability at least two thirds of its existing probability. In the unconditioned original experiment its probability remains at least a positive constant times \(\delta_R\).
+
+Repeated physical marks, isolated roots, positive-even and zero queried edges, complete deleted components, and every fixed-scale source tail are retained. A positive-current bridge-cycle record distinguishes large total-odd mass from native mass; it is a pointwise distinction, not a uniform critical-probability example. Neither an individual native lower mass nor a native energy bound follows.
+
+The proof and source index distinguish actual loose-object preservation from later path/ref publication. The full fixed-lattice target in [input/problem.md](input/problem.md) remains open.
+
+## Previous research batch: vacuum-cloud comparison across articulation vertices
+
+Batch51 publishes the [BT block-closure theorem](work/articulation-vacuum-cloud-comparison.md) and its [complete non-author review](work/review-articulation-vacuum-cloud-comparison.md). Consider two original free zero-field sourceless integer currents on a finite simple ferromagnetic graph. For deterministic seeds T, write p_H(x,T) for the probability that the complete positive-total-current component of x meets T, retaining isolated roots.
+
+The local hypothesis asks that for every pair of nested induced domains D subset D' in a block, every surviving root and every deterministic target,
+\[
+ p_{B[D]}(x,T\cap D)\le p_{B[D']}(x,T\cap D').
+\]
+If this property holds in every ORIGINAL block, it holds in the full graph. This is a scalar hit comparison, with hereditary quantifiers. It does not assert positive association or a coupling of complete block supports.
+
+Two integer-current graphs sharing just one vertex factor exactly: the restriction on either side can have only that vertex as a possible odd boundary, so parity forces it even. Factorial weights multiply and the normalized sourceless restrictions are independent. For an induced deletion, the proof keeps the same original block family B[D]. Even if a cell disconnects or its attachment disappears, peeling the old incidence forest gives the same product law. Shared isolated vertices contribute current partition one.
+
+Root that incidence tree at each surviving observer. Descendant branches supply independent Bernoulli hit indicators at the child attachments. Conditional on those indicators, the parent's hit probability is its actual block kernel evaluated on the selected attachment set. A child subtree cannot connect two different ports of the parent block, since that would create a cycle in the incidence tree. Coupling just these Bernoulli indicators by common uniforms and using the local hereditary inequality closes the recursion. Increasing the target in the same block enlarges the event directly and requires no FKG.
+
+The concrete local inputs are analytic. A seed-incident edge is handled by exposing the complete root component avoiding the target; a root-incident edge instead requires exposing the ENTIRE seed cloud. In each case the relevant partition-ratio derivative has the GKS sign. On at most four vertices, either there is one target and p=G^2, or every edge touches the root or a target. This proves the full local comparison without relying on HM's old numerical tests. A cycle of any length has the exact CF support representation and its deletion coupling.
+
+Consequently the theorem covers every graph whose blocks are simple cycles or have at most four vertices. It strictly extends cacti: K4 and diamond blocks are permitted despite overlapping cycles. It is not a theorem for all planar, series-parallel or cubic graphs.
+
+For cloud mass M=sum_(z in cloud)g_z, mu=EM and same-component square sum S, actual complete-component deletion gives
+\[
+ EM^2=S+\sum_xg_xE[1_{\{C_x\cap T\ne\varnothing\}}
+                       \mu_{H\setminus C_x}(T\setminus C_x)].
+\]
+The proved deterministic domain comparison bounds the second term by mu^2, so Var M<=S. The existing scalar three-visit estimate and deduplicated exploration give S<=2Lambda mu and E(M-A_*)^2<=S. The L2 triangle inequality, without assuming that A_* and M-A_* are orthogonal, yields
+\[
+ \operatorname{Var}M\le2\Lambda\mu,\qquad
+ \operatorname{Var}A_*\le8\Lambda\mu.
+\]
+On forests the earlier exact three-visit identity improves these constants to1 and4. These are variance statements; a large deterministic seed mass does not have its squared mean removed. In particular an edgeless graph can have positive S and deterministic M=A_*.
+
+The [source index](input/batch51-source-index.json) preserves the full raw, canonical map and review-prefix records. A reviewer-detected time-label error in an earlier loose map was corrected in that single metadata field; the old actual map and exact correction remain recorded. The three canonical prose/scope changes retain all15 mathematical displays.
+
+The original critical lattice is not assumed to admit this block decomposition after its actual stopping exploration. Replacing its residual graph by a selected cactus or treating sampled zero crossings as absent interactions would change the law. General conditional variance, the coarser stopping mean, positive native energy and the unconditioned collision amplitude remain open. The already proved batch50 conditional mass/cost/two-mean window remains valid without those p2 bounds.
+
+## Previous research batch: a common collision mass, cost and conditional-mean window
 
 Batch50 publishes [JW](work/joint-collision-mass-and-cost-window.md) and its [complete non-author review](work/review-joint-collision-mass-and-cost-window.md). For every fixed nonzero nonnegative Schwartz source, five actual random variables lie in the same susceptibility-scale window with a uniformly positive probability under the original four-source law conditioned on E4:
 \[

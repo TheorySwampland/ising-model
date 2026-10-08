@@ -1,0 +1,1097 @@
+{
+  "records": {
+    "one-spin-current-normalizer-audit/source-identities.json": {
+      "bytes": 5817,
+      "LF": 115,
+      "sha256": "a7023166c0e186c1985afe91a01e8cbfdaa655196a4c54e0d0c970a6e985838c",
+      "git_blob": "22ee0490c370e8d3c9d64a62516f23335840bc6d",
+      "record": {
+        "unit": "Ising 3.3.3",
+        "author_and_actual_reader": "/root/retained_profile_continuation",
+        "scope": "Narrow one-spin audit of Aizenman Appendix C (C.11)-(C.13); neither whole-paper review nor challenge to the original DSS theorem.",
+        "primary_sources": [
+          {
+            "title": "Michael Aizenman, Geometric analysis of Ising models, Part III",
+            "version": "arXiv:2509.02850v3, submitted 2025-09-18",
+            "metadata_url": "https://arxiv.org/abs/2509.02850",
+            "metadata_ref": "turn520view0",
+            "metadata_read_scope": "Complete returned metadata, lines 0-168; v1 2025-09-02, v2 2025-09-04, v3 2025-09-18. A later HTML rendering Date is not treated as a revision.",
+            "html_url": "https://arxiv.org/html/2509.02850v3",
+            "html_actual_reading": [
+              {
+                "scope": "Complete section 7.3, rendered lines 457-525",
+                "refs": [
+                  "turn523view0",
+                  "turn524view0"
+                ]
+              },
+              {
+                "scope": "Complete Appendix C, rendered lines 926-1006",
+                "refs": [
+                  "turn522view0"
+                ]
+              }
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2509.02850v3",
+            "pdf_actual_reading": {
+              "parsed_text": "Complete Appendix C, parsed lines 2384-2510",
+              "parsed_text_ref": "turn523view1",
+              "local_visual_reading": "Official v3 PDF downloaded, printed pages 39 and 40 rendered with pdftoppm and both local PNGs actually viewed and read. Graph, Z definitions, C.11-C.13, and intervening proof text visible.",
+              "whole_pdf_read": false
+            },
+            "local_primary_identities": [
+              {
+                "path": "arxiv-2509.02850v3.pdf",
+                "bytes": 4641685,
+                "sha256": "0c6cc470a48c1463551db465d023c42d6b03e37ce9ac1c948b3bea8794c3e070",
+                "git_blob_sha1": "3c977767b5a28373a94a013ea3955a27895b62cf"
+              },
+              {
+                "path": "v3-page-39.png",
+                "bytes": 262317,
+                "sha256": "7ca9bf45632ac2962a692a7f0e99428ee2ff927b2c80a3603b986fcb7a09c880",
+                "git_blob_sha1": "69b56c58a2af9d78ebc8258717b21aa84c831061"
+              },
+              {
+                "path": "v3-page-40.png",
+                "bytes": 270460,
+                "sha256": "446d2d44591cf75985ecfed063d231a6542bd4905dc3c641992dbe28acbc7342",
+                "git_blob_sha1": "a62360bd55a66e1ad2b6cac2a932758251209a72"
+              }
+            ],
+            "pdf_renderer_command": "pdftoppm -f 39 -l 40 -scale-to 1800 -png arxiv-2509.02850v3.pdf v3-page",
+            "normalizer_checked": "C.11 and its stated minus analogue use Z_tilde squared, with Z_tilde defined for h+abs(g); the actual mixed-current normalizer is Z_plus_or_minus times Z_tilde."
+          },
+          {
+            "title": "Initial v1 retrieval of the same paper",
+            "version": "arXiv:2509.02850v1",
+            "html_url": "https://arxiv.org/html/2509.02850v1",
+            "pdf_url": "https://arxiv.org/pdf/2509.02850v1",
+            "actual_reading": "Section 7.3 and Appendix C HTML, and Appendix C PDF parsed text, read before separately retrieving and reading v3. No v1 page-image reading claim.",
+            "refs": [
+              "turn517view0",
+              "turn517view1",
+              "turn517view2",
+              "turn518view0",
+              "turn519view1",
+              "turn519view3"
+            ],
+            "versions_assumed_byte_identical": false
+          },
+          {
+            "title": "Ding-Song-Sun original correlation inequality",
+            "url": "https://arxiv.org/html/2107.09243v3",
+            "ref": "turn524view1",
+            "actual_reading": "Setup, Theorem 1.1 and Corollary 1.3 at rendered lines 45-88; no new full proof review in this audit.",
+            "scope": "Finite ferromagnetic couplings, arbitrary signed background g, nonnegative comparison field h; original theorem unaffected by the later auxiliary equalities checked here."
+          }
+        ],
+        "retrieval_record": {
+          "path": "retrieval-text-blocks.json",
+          "bytes": 210958,
+          "sha256": "fbeeee9103d1b249176fd4006226238412d78b6efdeb70c0aa10820cc392af99",
+          "git_blob_sha1": "9662b6f02ee0b2255f0aa8c62cd6292d893767ae",
+          "lf_count": 95
+        },
+        "screenshot_scope_correction": "Web screenshot requests turn520view1/2 (v1) and turn522view1/2 (v3) returned only text image markers. They did not establish visual reading. Only the later local v3 page-39 and page-40 PNG views establish the visual check.",
+        "finite_calibration": {
+          "physical_spins": 1,
+          "ghost_edges": 2,
+          "h": "log(3)/2",
+          "g": "log(2)/2",
+          "actual_spin_method": "Two-state weights (6,1) and (3,2), with common scale sqrt(6)",
+          "current_method": "Complete even/odd generating-function sums; no occupation cutoff",
+          "arithmetic": "fractions.Fraction only",
+          "checker_executions_by_author": 1,
+          "parameter_search": false,
+          "result_identity": {
+            "path": "exact-output.json",
+            "bytes": 2138,
+            "sha256": "2793f2b1ba3fe6ca4cb8eb80dfddc1a22fb6b6dee66ead4cb9910b6c2bb8b817",
+            "git_blob_sha1": "315b1b4b42a72f93fbfdbb66016220474d7db5bc",
+            "lf_count": 100
+          }
+        },
+        "dependencies_and_roles": {
+          "new_math": "Author independently derives mixed-current normalization and the exact two-state and full-current calculations.",
+          "parent": "Root received the suspected discrepancy, requested the smallest explicit check, and planned an independent reopening of the primary v3. This coordination is not a completed independent review.",
+          "independent_review": "Pending; current_six_degree_continuation did not contribute to this note before freeze.",
+          "previous_frozen_work": "No previous frozen manuscript, source ledger, review, repository file, or peer unit was modified. PD uses the original DSS theorem. CL/HP signed-field component expansions do not use the checked Appendix C equalities.",
+          "unresolved": "CL8 conditional gain versus original hit and CL18 one-pin payment remain unproved; the audit does not solve or disprove them."
+        }
+      }
+    },
+    "one-spin-current-normalizer-audit/frozen.json": {
+      "bytes": 2634,
+      "LF": 70,
+      "sha256": "1eedd4e47b816a88c5318949d100137ae43583621cbf055bfbdba3c125630066",
+      "git_blob": "8b7b332f349c9d3034d59ae14f72e1c0a199d935",
+      "record": {
+        "unit": "Ising 3.3.3",
+        "version": "one-spin current normalizer audit v1",
+        "frozen_at_utc": "2026-10-08 08:58:55 UTC",
+        "author": "/root/retained_profile_continuation",
+        "status": "Author analytic and exact finite check complete; independent non-author review pending",
+        "invariants": "Frozen files must not be modified. Reviewers run a checker copy in a new directory. Whole PDF retained for precise source identity, not represented as fully read.",
+        "files": [
+          {
+            "path": "one-spin-current-normalizer-audit.md",
+            "bytes": 11922,
+            "sha256": "4a4c527337109e34983fa357ec4408a02f5ba267b86df0c0efe8f064c8a87456",
+            "git_blob_sha1": "fc29c297f9d7f2e3df559ecaa32c7d6a354fc470",
+            "lf_count": 157
+          },
+          {
+            "path": "check-one-spin-exact.py",
+            "bytes": 3185,
+            "sha256": "9d1993ff43cf7f7edf6f7b5eb7c3396deac9d3a218ce5436853b1857bdd1c4a1",
+            "git_blob_sha1": "5de15134dc9f9a9bf1bc7089b922601684374de9",
+            "lf_count": 80
+          },
+          {
+            "path": "exact-output.json",
+            "bytes": 2138,
+            "sha256": "2793f2b1ba3fe6ca4cb8eb80dfddc1a22fb6b6dee66ead4cb9910b6c2bb8b817",
+            "git_blob_sha1": "315b1b4b42a72f93fbfdbb66016220474d7db5bc",
+            "lf_count": 100
+          },
+          {
+            "path": "retrieval-text-blocks.json",
+            "bytes": 210958,
+            "sha256": "fbeeee9103d1b249176fd4006226238412d78b6efdeb70c0aa10820cc392af99",
+            "git_blob_sha1": "9662b6f02ee0b2255f0aa8c62cd6292d893767ae",
+            "lf_count": 95
+          },
+          {
+            "path": "arxiv-2509.02850v3.pdf",
+            "bytes": 4641685,
+            "sha256": "0c6cc470a48c1463551db465d023c42d6b03e37ce9ac1c948b3bea8794c3e070",
+            "git_blob_sha1": "3c977767b5a28373a94a013ea3955a27895b62cf"
+          },
+          {
+            "path": "v3-page-39.png",
+            "bytes": 262317,
+            "sha256": "7ca9bf45632ac2962a692a7f0e99428ee2ff927b2c80a3603b986fcb7a09c880",
+            "git_blob_sha1": "69b56c58a2af9d78ebc8258717b21aa84c831061"
+          },
+          {
+            "path": "v3-page-40.png",
+            "bytes": 270460,
+            "sha256": "446d2d44591cf75985ecfed063d231a6542bd4905dc3c641992dbe28acbc7342",
+            "git_blob_sha1": "a62360bd55a66e1ad2b6cac2a932758251209a72"
+          },
+          {
+            "path": "source-identities.json",
+            "bytes": 5817,
+            "sha256": "a7023166c0e186c1985afe91a01e8cbfdaa655196a4c54e0d0c970a6e985838c",
+            "git_blob_sha1": "22ee0490c370e8d3c9d64a62516f23335840bc6d",
+            "lf_count": 115
+          },
+          {
+            "path": "build-metadata.py",
+            "bytes": 7843,
+            "sha256": "5eb8554a394cda17b627269cf1661dbeb4c0766e0777242432a6d0bcbe648cc6",
+            "git_blob_sha1": "9e63f0fec99fcd64ddf55ef0c67b0c1bd8d63735",
+            "lf_count": 135
+          }
+        ]
+      }
+    },
+    "review-one-spin-current-normalizer/source-identities.json": {
+      "bytes": 14142,
+      "LF": 281,
+      "sha256": "6343b533d9a85b69889f26fc819725bb2fd2c2efb93f14884dc2f953d41a81cd",
+      "git_blob": "af124d2b88d8944b2b144c2a212b871690fa43d9",
+      "record": {
+        "unit": "Ising 3.3.3",
+        "reviewer": "/root/current_six_degree_continuation",
+        "author": "/root/retained_profile_continuation",
+        "verdict": "PASS; no required mathematical revision; N1-N12 fully reconstructed. The actual original DSS theorem and unrelated paper statements are not refuted.",
+        "independence": "Reviewer did not read or contribute to the new audit before author freeze at 2026-10-08 08:58:55 UTC. Root assignment and source reopening are not substituted for independent proof checking.",
+        "review_document": {
+          "path": "review-one-spin-current-normalizer/review-one-spin-current-normalizer-audit.md",
+          "bytes": 11769,
+          "sha256": "b5df803aafe82dd5dcd904d44c2ef562aeb570c89107cab330436a52c337ebea",
+          "git_blob_sha1": "98876f8af8202f24d7bccc76cbb3400c44093f15",
+          "lf_count": 119
+        },
+        "original_author_artifacts": [
+          {
+            "path": "one-spin-current-normalizer-audit/one-spin-current-normalizer-audit.md",
+            "bytes": 11922,
+            "sha256": "4a4c527337109e34983fa357ec4408a02f5ba267b86df0c0efe8f064c8a87456",
+            "git_blob_sha1": "fc29c297f9d7f2e3df559ecaa32c7d6a354fc470",
+            "lf_count": 157,
+            "actual_review_scope": "Full 157 LF freshly read and N1-N12 independently reconstructed; final author identity reverified."
+          },
+          {
+            "path": "one-spin-current-normalizer-audit/check-one-spin-exact.py",
+            "bytes": 3185,
+            "sha256": "9d1993ff43cf7f7edf6f7b5eb7c3396deac9d3a218ce5436853b1857bdd1c4a1",
+            "git_blob_sha1": "5de15134dc9f9a9bf1bc7089b922601684374de9",
+            "lf_count": 80,
+            "actual_review_scope": "Full 80 LF freshly read; exact unchanged copy executed once in reviewer calibration directory."
+          },
+          {
+            "path": "one-spin-current-normalizer-audit/exact-output.json",
+            "bytes": 2138,
+            "sha256": "2793f2b1ba3fe6ca4cb8eb80dfddc1a22fb6b6dee66ead4cb9910b6c2bb8b817",
+            "git_blob_sha1": "315b1b4b42a72f93fbfdbb66016220474d7db5bc",
+            "lf_count": 100,
+            "actual_review_scope": "Full 100 LF freshly read; exact byte comparison with the reviewer output passed."
+          },
+          {
+            "path": "one-spin-current-normalizer-audit/retrieval-text-blocks.json",
+            "bytes": 210958,
+            "sha256": "fbeeee9103d1b249176fd4006226238412d78b6efdeb70c0aa10820cc392af99",
+            "git_blob_sha1": "9662b6f02ee0b2255f0aa8c62cd6292d893767ae",
+            "lf_count": 95,
+            "actual_review_scope": "Exact identity verified and nine-record inventory inspected; not a new complete reading. A first inventory command accidentally printed truncated content, so no extra full-reading credit is taken. No independent v1 audit."
+          },
+          {
+            "path": "one-spin-current-normalizer-audit/arxiv-2509.02850v3.pdf",
+            "bytes": 4641685,
+            "sha256": "0c6cc470a48c1463551db465d023c42d6b03e37ce9ac1c948b3bea8794c3e070",
+            "git_blob_sha1": "3c977767b5a28373a94a013ea3955a27895b62cf",
+            "actual_review_scope": "Whole file identity verified. Official v3 URL independently reopened; existing local PDF extracted and relevant text read, plus images of printed pages 18, 39, 40 actually viewed. Neither newly redownloaded nor wholly read by reviewer."
+          },
+          {
+            "path": "one-spin-current-normalizer-audit/v3-page-39.png",
+            "bytes": 262317,
+            "sha256": "7ca9bf45632ac2962a692a7f0e99428ee2ff927b2c80a3603b986fcb7a09c880",
+            "git_blob_sha1": "69b56c58a2af9d78ebc8258717b21aa84c831061",
+            "actual_review_scope": "Full page image freshly viewed at original detail; enhanced graph, C.5-C.10 and definitions of Z_plus, Z_minus, Z_tilde."
+          },
+          {
+            "path": "one-spin-current-normalizer-audit/v3-page-40.png",
+            "bytes": 270460,
+            "sha256": "446d2d44591cf75985ecfed063d231a6542bd4905dc3c641992dbe28acbc7342",
+            "git_blob_sha1": "a62360bd55a66e1ad2b6cac2a932758251209a72",
+            "actual_review_scope": "Full page image freshly viewed at original detail; C.11-C.13 and intervening proof text."
+          },
+          {
+            "path": "one-spin-current-normalizer-audit/source-identities.json",
+            "bytes": 5817,
+            "sha256": "a7023166c0e186c1985afe91a01e8cbfdaa655196a4c54e0d0c970a6e985838c",
+            "git_blob_sha1": "22ee0490c370e8d3c9d64a62516f23335840bc6d",
+            "lf_count": 115,
+            "actual_review_scope": "Full 115 LF freshly read; author-reported reading and execution history distinguished from reviewer acts."
+          },
+          {
+            "path": "one-spin-current-normalizer-audit/build-metadata.py",
+            "bytes": 7843,
+            "sha256": "5eb8554a394cda17b627269cf1661dbeb4c0766e0777242432a6d0bcbe648cc6",
+            "git_blob_sha1": "9e63f0fec99fcd64ddf55ef0c67b0c1bd8d63735",
+            "lf_count": 135,
+            "actual_review_scope": "Identity checked only; not read as mathematical evidence and not executed."
+          },
+          {
+            "path": "one-spin-current-normalizer-audit/frozen.json",
+            "bytes": 2634,
+            "sha256": "1eedd4e47b816a88c5318949d100137ae43583621cbf055bfbdba3c125630066",
+            "git_blob_sha1": "8b7b332f349c9d3034d59ae14f72e1c0a199d935",
+            "lf_count": 70,
+            "actual_review_scope": "Full 70 LF freshly read; all nine listed objects independently verified against it."
+          }
+        ],
+        "fresh_primary_reading": [
+          {
+            "url": "https://arxiv.org/html/2509.02850v3",
+            "version": "arXiv:2509.02850v3, 2025-09-18",
+            "actual_scopes": [
+              {
+                "range": "Rendered 114-126",
+                "subject": "Normalized spin measure and partition function, 2.1-2.3",
+                "refs": [
+                  "turn529view0",
+                  "turn533view0"
+                ]
+              },
+              {
+                "range": "Rendered 157-242, complete sections 4.1 and 4.2",
+                "subject": "Standard weights, source parity, normalized expansion, labelled-copy switching proof",
+                "refs": [
+                  "turn529view0",
+                  "turn533view1"
+                ]
+              },
+              {
+                "range": "Rendered 397-404 and 423-431",
+                "subject": "Frustration, support cycles, Definition 7.1 and signed connection parity",
+                "refs": [
+                  "turn530view5"
+                ]
+              },
+              {
+                "range": "Rendered 457-525, complete section 7.3",
+                "subject": "Absolute weights, 7.12 signed expansion, Definition 7.3, Lemma 7.4, Theorem 7.5 and complete proof/7.19",
+                "refs": [
+                  "turn530view5",
+                  "turn531view0",
+                  "turn532view0"
+                ]
+              },
+              {
+                "range": "Rendered 926-1006, complete Appendix C",
+                "subject": "Hypotheses, enhanced graph, all three normalizers, C.11-C.13 and full intervening proof",
+                "refs": [
+                  "turn531view1",
+                  "turn532view1"
+                ]
+              }
+            ],
+            "whole_html_audit": false,
+            "fresh_source_blocks": "review-one-spin-current-normalizer/sources/retrieval-text-blocks.json"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2509.02850v3",
+            "fresh_open_ref": "turn529view2",
+            "fresh_metadata": "Official PDF opened; tool reports 53 pages. Not a new complete PDF download.",
+            "bound_file": "one-spin-current-normalizer-audit/arxiv-2509.02850v3.pdf",
+            "actual_local_text_ranges": {
+              "file": "review-one-spin-current-normalizer/sources/arxiv-2509.02850v3-layout.txt",
+              "ranges": [
+                [
+                  860,
+                  1000
+                ],
+                [
+                  1959,
+                  2088
+                ]
+              ]
+            },
+            "images_actually_viewed": [
+              "review-one-spin-current-normalizer/sources/v3-page-18.png",
+              "one-spin-current-normalizer-audit/v3-page-39.png",
+              "one-spin-current-normalizer-audit/v3-page-40.png"
+            ],
+            "extraction_command": "pdftotext -layout one-spin-current-normalizer-audit/arxiv-2509.02850v3.pdf review-one-spin-current-normalizer/sources/arxiv-2509.02850v3-layout.txt",
+            "new_renderer_command": "pdftoppm -f 18 -l 18 -scale-to 1800 -png one-spin-current-normalizer-audit/arxiv-2509.02850v3.pdf review-one-spin-current-normalizer/sources/v3-page",
+            "whole_pdf_read": false
+          },
+          {
+            "url": "https://arxiv.org/abs/2509.02850",
+            "refs": [
+              "turn529view1",
+              "turn530view3"
+            ],
+            "actual_scope": "Submission history rendered 26-43; v3 2025-09-18, no later rendering date treated as revision."
+          },
+          {
+            "url": "https://arxiv.org/html/2107.09243v3",
+            "refs": [
+              "turn532view2"
+            ],
+            "actual_scope": "Rendered 48-78: finite ferromagnetic graph setup, Theorem 1.1, Corollary 1.3 and deletion interpretation. No new full DSS proof audit in this review."
+          }
+        ],
+        "source_typography_clarification": {
+          "observation": "Aizenman v3 7.11 duplicates n((x,y)) in its exponent in both HTML and actual PDF page 18. C.11 has stray y.",
+          "checked_convention": "N2 is the standard factorial current weight explicitly fixed by 4.3-4.5 and 7.12; observable is sigma_x sigma_ghost fixed by source set and C.9.",
+          "scope": "These typographical discrepancies are disclosed, not used to produce the three auxiliary-equality failures and not counted as an author mathematical correction."
+        },
+        "prior_independent_reviews": [
+          {
+            "path": "review-reflection-plane-deletion/review-reflection-plane-erasure-deletion-bound.md",
+            "bytes": 22734,
+            "sha256": "2a2d61c36d93495fd0b07a37b68e93c7762abc94a34bf9549d00f03c07810b28",
+            "git_blob_sha1": "ac2fc2c20dc3c3a53e7b473828ca4fe122d62f36",
+            "lf_count": 285,
+            "actual_review_scope": "Own complete earlier PD independent review. Rehashed now, not freshly reread; original DSS proof/finite setup was previously reconstructed, not inferred from Appendix C."
+          },
+          {
+            "path": "review-reflection-plane-deletion/source-identities.json",
+            "bytes": 16897,
+            "sha256": "6e8d6b681d86ab1f1d6cd38e5fdcc29c8f5ef0616807b22792f524f01ce6a789",
+            "git_blob_sha1": "35089fe33312938d4b3067da0a9c7717a8fb64a8",
+            "lf_count": 323,
+            "actual_review_scope": "Own earlier PD source scope and frozen identity; rehashed, no new full reading."
+          },
+          {
+            "path": "review-conditional-current-likelihood/review-conditional-current-likelihood-and-erasure-budget.md",
+            "bytes": 27413,
+            "sha256": "a762ec01deb5134f603d4ac7ffd5f198327b68ed3e1508ac01b2c7bf4e3dfa04",
+            "git_blob_sha1": "d3f730bd92ea622a281765ffaaeb858652d302d7",
+            "lf_count": 230,
+            "actual_review_scope": "Own complete earlier CL independent review. Rehashed now, not freshly reread; HP/CL component derivation did not use Aizenman C.11-C.13."
+          },
+          {
+            "path": "review-conditional-current-likelihood/source-identities.json",
+            "bytes": 10687,
+            "sha256": "c66c6a34aa52095626278370b849b159e8103a4d64748df4a0668ca5383573fe",
+            "git_blob_sha1": "26912cd15bb0513a8d2f03ba417c9c4d6b8fb636",
+            "lf_count": 143,
+            "actual_review_scope": "Own earlier CL source scope and frozen identity; rehashed, no new full reading."
+          }
+        ],
+        "reviewer_generated_artifacts": [
+          {
+            "path": "review-one-spin-current-normalizer/sources/retrieval-text-blocks.json",
+            "bytes": 103511,
+            "sha256": "049600c6e9797e9792594060ac7cabf1e460822a52b35c135058c3912fc19b5c",
+            "git_blob_sha1": "378616e656a442f574230e51dfe928c350159cb1",
+            "lf_count": 45,
+            "actual_review_scope": "Exact fresh web text blocks from four saved calls; actual main reading ranges specified below. Broader returned context is not a whole-paper audit. The initial open metadata call was read but is not duplicated in this capture."
+          },
+          {
+            "path": "review-one-spin-current-normalizer/sources/arxiv-2509.02850v3-layout.txt",
+            "bytes": 169994,
+            "sha256": "1047b4f9ab510aabde7da4ad6f1ab50a229bd6fa272b15f543c47eb03a22fff9",
+            "git_blob_sha1": "3a5446a6a83896808a0f1b2a4820cdfa47231e3d",
+            "lf_count": 2938,
+            "actual_review_scope": "Reviewer-created complete pdftotext -layout extraction; actual local lines read were 860-1000 and 1959-2088. Full extraction is not a full-PDF reading."
+          },
+          {
+            "path": "review-one-spin-current-normalizer/sources/v3-page-18.png",
+            "bytes": 275032,
+            "sha256": "f1f24fc23baae8b482aa13d45464df8bf4118633c60f5106d6fddda6f56c09f9",
+            "git_blob_sha1": "d20695011b21d9214e928cc471b0031e16e0a3b1",
+            "actual_review_scope": "Reviewer-rendered printed page 18 from the exact bound PDF; entire page image actually viewed. Visible duplicated exponent in 7.11 and consistent standard weight in 7.12."
+          },
+          {
+            "path": "review-one-spin-current-normalizer/calibration/check-one-spin-exact.py",
+            "bytes": 3185,
+            "sha256": "9d1993ff43cf7f7edf6f7b5eb7c3396deac9d3a218ce5436853b1857bdd1c4a1",
+            "git_blob_sha1": "5de15134dc9f9a9bf1bc7089b922601684374de9",
+            "lf_count": 80,
+            "actual_review_scope": "Exact author checker copy; full 80 LF read before copying and executing once."
+          },
+          {
+            "path": "review-one-spin-current-normalizer/calibration/exact-output.json",
+            "bytes": 2138,
+            "sha256": "2793f2b1ba3fe6ca4cb8eb80dfddc1a22fb6b6dee66ead4cb9910b6c2bb8b817",
+            "git_blob_sha1": "315b1b4b42a72f93fbfdbb66016220474d7db5bc",
+            "lf_count": 100,
+            "actual_review_scope": "Only reviewer checker execution result; full 100 LF read and byte-equal to author output."
+          }
+        ],
+        "calibration": {
+          "executions": 1,
+          "command": "uv run --no-project python -B review-one-spin-current-normalizer/calibration/check-one-spin-exact.py",
+          "exact_copy_verified": true,
+          "exact_output_byte_equal": true,
+          "parameter_search": false,
+          "current_cutoff": false,
+          "floating_point": false
+        },
+        "preservation": "All author, peer, repository and previous frozen files remain unmodified. Only this fresh review directory was written. No publication, Forum message, or external correspondence.",
+        "limits": [
+          "Only the specified later auxiliary equalities under their stated graph and consistent standard weights are rejected.",
+          "No refutation of DSS, of Aizenman Theorem 7.5, or of the whole paper.",
+          "No current-hit inequality, one-pin budget, screen rate, or critical scaling-limit closure follows.",
+          "Author v1 capture history is not imported as reviewer reading."
+        ]
+      }
+    },
+    "review-one-spin-current-normalizer/frozen.json": {
+      "bytes": 7789,
+      "LF": 168,
+      "sha256": "f10666547e8b2689b8049e6be3baff03285efe7eeed807abd8a3cfc3df6ee7e0",
+      "git_blob": "d40ef4df2e81f85044d59750d6028d11073574fb",
+      "record": {
+        "unit": "Ising 3.3.3",
+        "version": "one-spin current normalizer audit independent review v1",
+        "frozen_at_utc": "2026-10-08T09:09:24.061075+00:00",
+        "reviewer": "/root/current_six_degree_continuation",
+        "author_of_reviewed_note": "/root/retained_profile_continuation",
+        "verdict": "PASS; no required mathematical revision. All N1-N12 reconstructed under original consistent standard current weights; narrow C.11-C.13 failures only.",
+        "workspace_root": "/workspace/scratch/321656ef29d0",
+        "path_convention": "Paths are relative to workspace_root; exact author and prior review sources are bound read-only without duplication.",
+        "invariants": "No frozen object may be modified. Any future checker replay must use a new copy and new directory. The author and reviewer each executed the specified exact calibration once in their respective directories; no scan or current cutoff.",
+        "author_frozen_version_sha256": "1eedd4e47b816a88c5318949d100137ae43583621cbf055bfbdba3c125630066",
+        "reading_scope": "Full author note/ledger/freeze/checker/output; fresh official v3 4.1-4.2, 7.3 and Appendix C plus relevant definitions/normalizer; PDF images 18,39,40 actually viewed. Exact scopes and exclusions in source-identities.json.",
+        "source_typography": "Duplicated 7.11 exponent and C.11 stray y explicitly distinguished from the substantive current equalities; N2 fixed by 4.3-4.5 and 7.12.",
+        "verified_bound_inputs": 19,
+        "exact_checker_copy_and_output_pairs": 2,
+        "artifacts": [
+          {
+            "path": "review-one-spin-current-normalizer/review-one-spin-current-normalizer-audit.md",
+            "bytes": 11769,
+            "sha256": "b5df803aafe82dd5dcd904d44c2ef562aeb570c89107cab330436a52c337ebea",
+            "git_blob_sha1": "98876f8af8202f24d7bccc76cbb3400c44093f15",
+            "lf_count": 119
+          },
+          {
+            "path": "review-one-spin-current-normalizer/source-identities.json",
+            "bytes": 14142,
+            "sha256": "6343b533d9a85b69889f26fc819725bb2fd2c2efb93f14884dc2f953d41a81cd",
+            "git_blob_sha1": "af124d2b88d8944b2b144c2a212b871690fa43d9",
+            "lf_count": 281
+          },
+          {
+            "path": "review-one-spin-current-normalizer/sources/retrieval-text-blocks.json",
+            "bytes": 103511,
+            "sha256": "049600c6e9797e9792594060ac7cabf1e460822a52b35c135058c3912fc19b5c",
+            "git_blob_sha1": "378616e656a442f574230e51dfe928c350159cb1",
+            "lf_count": 45
+          },
+          {
+            "path": "review-one-spin-current-normalizer/sources/arxiv-2509.02850v3-layout.txt",
+            "bytes": 169994,
+            "sha256": "1047b4f9ab510aabde7da4ad6f1ab50a229bd6fa272b15f543c47eb03a22fff9",
+            "git_blob_sha1": "3a5446a6a83896808a0f1b2a4820cdfa47231e3d",
+            "lf_count": 2938
+          },
+          {
+            "path": "review-one-spin-current-normalizer/sources/v3-page-18.png",
+            "bytes": 275032,
+            "sha256": "f1f24fc23baae8b482aa13d45464df8bf4118633c60f5106d6fddda6f56c09f9",
+            "git_blob_sha1": "d20695011b21d9214e928cc471b0031e16e0a3b1"
+          },
+          {
+            "path": "review-one-spin-current-normalizer/calibration/check-one-spin-exact.py",
+            "bytes": 3185,
+            "sha256": "9d1993ff43cf7f7edf6f7b5eb7c3396deac9d3a218ce5436853b1857bdd1c4a1",
+            "git_blob_sha1": "5de15134dc9f9a9bf1bc7089b922601684374de9",
+            "lf_count": 80
+          },
+          {
+            "path": "review-one-spin-current-normalizer/calibration/exact-output.json",
+            "bytes": 2138,
+            "sha256": "2793f2b1ba3fe6ca4cb8eb80dfddc1a22fb6b6dee66ead4cb9910b6c2bb8b817",
+            "git_blob_sha1": "315b1b4b42a72f93fbfdbb66016220474d7db5bc",
+            "lf_count": 100
+          }
+        ],
+        "unchanged_external_inputs": [
+          {
+            "path": "one-spin-current-normalizer-audit/one-spin-current-normalizer-audit.md",
+            "bytes": 11922,
+            "sha256": "4a4c527337109e34983fa357ec4408a02f5ba267b86df0c0efe8f064c8a87456",
+            "git_blob_sha1": "fc29c297f9d7f2e3df559ecaa32c7d6a354fc470",
+            "lf_count": 157
+          },
+          {
+            "path": "one-spin-current-normalizer-audit/check-one-spin-exact.py",
+            "bytes": 3185,
+            "sha256": "9d1993ff43cf7f7edf6f7b5eb7c3396deac9d3a218ce5436853b1857bdd1c4a1",
+            "git_blob_sha1": "5de15134dc9f9a9bf1bc7089b922601684374de9",
+            "lf_count": 80
+          },
+          {
+            "path": "one-spin-current-normalizer-audit/exact-output.json",
+            "bytes": 2138,
+            "sha256": "2793f2b1ba3fe6ca4cb8eb80dfddc1a22fb6b6dee66ead4cb9910b6c2bb8b817",
+            "git_blob_sha1": "315b1b4b42a72f93fbfdbb66016220474d7db5bc",
+            "lf_count": 100
+          },
+          {
+            "path": "one-spin-current-normalizer-audit/retrieval-text-blocks.json",
+            "bytes": 210958,
+            "sha256": "fbeeee9103d1b249176fd4006226238412d78b6efdeb70c0aa10820cc392af99",
+            "git_blob_sha1": "9662b6f02ee0b2255f0aa8c62cd6292d893767ae",
+            "lf_count": 95
+          },
+          {
+            "path": "one-spin-current-normalizer-audit/arxiv-2509.02850v3.pdf",
+            "bytes": 4641685,
+            "sha256": "0c6cc470a48c1463551db465d023c42d6b03e37ce9ac1c948b3bea8794c3e070",
+            "git_blob_sha1": "3c977767b5a28373a94a013ea3955a27895b62cf"
+          },
+          {
+            "path": "one-spin-current-normalizer-audit/v3-page-39.png",
+            "bytes": 262317,
+            "sha256": "7ca9bf45632ac2962a692a7f0e99428ee2ff927b2c80a3603b986fcb7a09c880",
+            "git_blob_sha1": "69b56c58a2af9d78ebc8258717b21aa84c831061"
+          },
+          {
+            "path": "one-spin-current-normalizer-audit/v3-page-40.png",
+            "bytes": 270460,
+            "sha256": "446d2d44591cf75985ecfed063d231a6542bd4905dc3c641992dbe28acbc7342",
+            "git_blob_sha1": "a62360bd55a66e1ad2b6cac2a932758251209a72"
+          },
+          {
+            "path": "one-spin-current-normalizer-audit/source-identities.json",
+            "bytes": 5817,
+            "sha256": "a7023166c0e186c1985afe91a01e8cbfdaa655196a4c54e0d0c970a6e985838c",
+            "git_blob_sha1": "22ee0490c370e8d3c9d64a62516f23335840bc6d",
+            "lf_count": 115
+          },
+          {
+            "path": "one-spin-current-normalizer-audit/build-metadata.py",
+            "bytes": 7843,
+            "sha256": "5eb8554a394cda17b627269cf1661dbeb4c0766e0777242432a6d0bcbe648cc6",
+            "git_blob_sha1": "9e63f0fec99fcd64ddf55ef0c67b0c1bd8d63735",
+            "lf_count": 135
+          },
+          {
+            "path": "one-spin-current-normalizer-audit/frozen.json",
+            "bytes": 2634,
+            "sha256": "1eedd4e47b816a88c5318949d100137ae43583621cbf055bfbdba3c125630066",
+            "git_blob_sha1": "8b7b332f349c9d3034d59ae14f72e1c0a199d935",
+            "lf_count": 70
+          },
+          {
+            "path": "review-reflection-plane-deletion/review-reflection-plane-erasure-deletion-bound.md",
+            "bytes": 22734,
+            "sha256": "2a2d61c36d93495fd0b07a37b68e93c7762abc94a34bf9549d00f03c07810b28",
+            "git_blob_sha1": "ac2fc2c20dc3c3a53e7b473828ca4fe122d62f36",
+            "lf_count": 285
+          },
+          {
+            "path": "review-reflection-plane-deletion/source-identities.json",
+            "bytes": 16897,
+            "sha256": "6e8d6b681d86ab1f1d6cd38e5fdcc29c8f5ef0616807b22792f524f01ce6a789",
+            "git_blob_sha1": "35089fe33312938d4b3067da0a9c7717a8fb64a8",
+            "lf_count": 323
+          },
+          {
+            "path": "review-conditional-current-likelihood/review-conditional-current-likelihood-and-erasure-budget.md",
+            "bytes": 27413,
+            "sha256": "a762ec01deb5134f603d4ac7ffd5f198327b68ed3e1508ac01b2c7bf4e3dfa04",
+            "git_blob_sha1": "d3f730bd92ea622a281765ffaaeb858652d302d7",
+            "lf_count": 230
+          },
+          {
+            "path": "review-conditional-current-likelihood/source-identities.json",
+            "bytes": 10687,
+            "sha256": "c66c6a34aa52095626278370b849b159e8103a4d64748df4a0668ca5383573fe",
+            "git_blob_sha1": "26912cd15bb0513a8d2f03ba417c9c4d6b8fb636",
+            "lf_count": 143
+          }
+        ],
+        "scope_limits": [
+          "Original DSS theorem remains valid; no inference of whole-paper refutation.",
+          "N3 correctly normalized signed expansion is preserved.",
+          "No new current-hit comparison, conditional one-pin budget, positive-dose contraction, or original scaling-limit solution."
+        ]
+      }
+    },
+    "root-normalizer-adoption/verified-inputs.json": {
+      "bytes": 7187,
+      "LF": 178,
+      "sha256": "1670f442c917979adc79ff006e6656c5a420bc01f96146fca782d64139ef470b",
+      "git_blob": "b2903745ad9b03b0b19972928db793ebbde464bb",
+      "record": {
+        "unit": "Ising 3.3.3",
+        "batch": 63,
+        "author_frozen_files": 9,
+        "review_bound_inputs_excluding_review_and_ledger": 19,
+        "equal_checker_and_output_pairs": 2,
+        "objects": [
+          {
+            "path": "one-spin-current-normalizer-audit/one-spin-current-normalizer-audit.md",
+            "bytes": 11922,
+            "LF": 157,
+            "sha256": "4a4c527337109e34983fa357ec4408a02f5ba267b86df0c0efe8f064c8a87456",
+            "git_blob": "fc29c297f9d7f2e3df559ecaa32c7d6a354fc470"
+          },
+          {
+            "path": "one-spin-current-normalizer-audit/check-one-spin-exact.py",
+            "bytes": 3185,
+            "LF": 80,
+            "sha256": "9d1993ff43cf7f7edf6f7b5eb7c3396deac9d3a218ce5436853b1857bdd1c4a1",
+            "git_blob": "5de15134dc9f9a9bf1bc7089b922601684374de9"
+          },
+          {
+            "path": "one-spin-current-normalizer-audit/exact-output.json",
+            "bytes": 2138,
+            "LF": 100,
+            "sha256": "2793f2b1ba3fe6ca4cb8eb80dfddc1a22fb6b6dee66ead4cb9910b6c2bb8b817",
+            "git_blob": "315b1b4b42a72f93fbfdbb66016220474d7db5bc"
+          },
+          {
+            "path": "one-spin-current-normalizer-audit/retrieval-text-blocks.json",
+            "bytes": 210958,
+            "LF": 95,
+            "sha256": "fbeeee9103d1b249176fd4006226238412d78b6efdeb70c0aa10820cc392af99",
+            "git_blob": "9662b6f02ee0b2255f0aa8c62cd6292d893767ae"
+          },
+          {
+            "path": "one-spin-current-normalizer-audit/arxiv-2509.02850v3.pdf",
+            "bytes": 4641685,
+            "LF": 29391,
+            "sha256": "0c6cc470a48c1463551db465d023c42d6b03e37ce9ac1c948b3bea8794c3e070",
+            "git_blob": "3c977767b5a28373a94a013ea3955a27895b62cf"
+          },
+          {
+            "path": "one-spin-current-normalizer-audit/v3-page-39.png",
+            "bytes": 262317,
+            "LF": 785,
+            "sha256": "7ca9bf45632ac2962a692a7f0e99428ee2ff927b2c80a3603b986fcb7a09c880",
+            "git_blob": "69b56c58a2af9d78ebc8258717b21aa84c831061"
+          },
+          {
+            "path": "one-spin-current-normalizer-audit/v3-page-40.png",
+            "bytes": 270460,
+            "LF": 755,
+            "sha256": "446d2d44591cf75985ecfed063d231a6542bd4905dc3c641992dbe28acbc7342",
+            "git_blob": "a62360bd55a66e1ad2b6cac2a932758251209a72"
+          },
+          {
+            "path": "one-spin-current-normalizer-audit/source-identities.json",
+            "bytes": 5817,
+            "LF": 115,
+            "sha256": "a7023166c0e186c1985afe91a01e8cbfdaa655196a4c54e0d0c970a6e985838c",
+            "git_blob": "22ee0490c370e8d3c9d64a62516f23335840bc6d"
+          },
+          {
+            "path": "one-spin-current-normalizer-audit/build-metadata.py",
+            "bytes": 7843,
+            "LF": 135,
+            "sha256": "5eb8554a394cda17b627269cf1661dbeb4c0766e0777242432a6d0bcbe648cc6",
+            "git_blob": "9e63f0fec99fcd64ddf55ef0c67b0c1bd8d63735"
+          },
+          {
+            "path": "review-one-spin-current-normalizer/review-one-spin-current-normalizer-audit.md",
+            "bytes": 11769,
+            "LF": 119,
+            "sha256": "b5df803aafe82dd5dcd904d44c2ef562aeb570c89107cab330436a52c337ebea",
+            "git_blob": "98876f8af8202f24d7bccc76cbb3400c44093f15"
+          },
+          {
+            "path": "review-one-spin-current-normalizer/source-identities.json",
+            "bytes": 14142,
+            "LF": 281,
+            "sha256": "6343b533d9a85b69889f26fc819725bb2fd2c2efb93f14884dc2f953d41a81cd",
+            "git_blob": "af124d2b88d8944b2b144c2a212b871690fa43d9"
+          },
+          {
+            "path": "review-one-spin-current-normalizer/sources/retrieval-text-blocks.json",
+            "bytes": 103511,
+            "LF": 45,
+            "sha256": "049600c6e9797e9792594060ac7cabf1e460822a52b35c135058c3912fc19b5c",
+            "git_blob": "378616e656a442f574230e51dfe928c350159cb1"
+          },
+          {
+            "path": "review-one-spin-current-normalizer/sources/arxiv-2509.02850v3-layout.txt",
+            "bytes": 169994,
+            "LF": 2938,
+            "sha256": "1047b4f9ab510aabde7da4ad6f1ab50a229bd6fa272b15f543c47eb03a22fff9",
+            "git_blob": "3a5446a6a83896808a0f1b2a4820cdfa47231e3d"
+          },
+          {
+            "path": "review-one-spin-current-normalizer/sources/v3-page-18.png",
+            "bytes": 275032,
+            "LF": 830,
+            "sha256": "f1f24fc23baae8b482aa13d45464df8bf4118633c60f5106d6fddda6f56c09f9",
+            "git_blob": "d20695011b21d9214e928cc471b0031e16e0a3b1"
+          },
+          {
+            "path": "review-one-spin-current-normalizer/calibration/check-one-spin-exact.py",
+            "bytes": 3185,
+            "LF": 80,
+            "sha256": "9d1993ff43cf7f7edf6f7b5eb7c3396deac9d3a218ce5436853b1857bdd1c4a1",
+            "git_blob": "5de15134dc9f9a9bf1bc7089b922601684374de9"
+          },
+          {
+            "path": "review-one-spin-current-normalizer/calibration/exact-output.json",
+            "bytes": 2138,
+            "LF": 100,
+            "sha256": "2793f2b1ba3fe6ca4cb8eb80dfddc1a22fb6b6dee66ead4cb9910b6c2bb8b817",
+            "git_blob": "315b1b4b42a72f93fbfdbb66016220474d7db5bc"
+          },
+          {
+            "path": "one-spin-current-normalizer-audit/frozen.json",
+            "bytes": 2634,
+            "LF": 70,
+            "sha256": "1eedd4e47b816a88c5318949d100137ae43583621cbf055bfbdba3c125630066",
+            "git_blob": "8b7b332f349c9d3034d59ae14f72e1c0a199d935"
+          },
+          {
+            "path": "review-reflection-plane-deletion/review-reflection-plane-erasure-deletion-bound.md",
+            "bytes": 22734,
+            "LF": 285,
+            "sha256": "2a2d61c36d93495fd0b07a37b68e93c7762abc94a34bf9549d00f03c07810b28",
+            "git_blob": "ac2fc2c20dc3c3a53e7b473828ca4fe122d62f36"
+          },
+          {
+            "path": "review-reflection-plane-deletion/source-identities.json",
+            "bytes": 16897,
+            "LF": 323,
+            "sha256": "6e8d6b681d86ab1f1d6cd38e5fdcc29c8f5ef0616807b22792f524f01ce6a789",
+            "git_blob": "35089fe33312938d4b3067da0a9c7717a8fb64a8"
+          },
+          {
+            "path": "review-conditional-current-likelihood/review-conditional-current-likelihood-and-erasure-budget.md",
+            "bytes": 27413,
+            "LF": 230,
+            "sha256": "a762ec01deb5134f603d4ac7ffd5f198327b68ed3e1508ac01b2c7bf4e3dfa04",
+            "git_blob": "d3f730bd92ea622a281765ffaaeb858652d302d7"
+          },
+          {
+            "path": "review-conditional-current-likelihood/source-identities.json",
+            "bytes": 10687,
+            "LF": 143,
+            "sha256": "c66c6a34aa52095626278370b849b159e8103a4d64748df4a0668ca5383573fe",
+            "git_blob": "26912cd15bb0513a8d2f03ba417c9c4d6b8fb636"
+          },
+          {
+            "path": "review-one-spin-current-normalizer/frozen.json",
+            "bytes": 7789,
+            "LF": 168,
+            "sha256": "f10666547e8b2689b8049e6be3baff03285efe7eeed807abd8a3cfc3df6ee7e0",
+            "git_blob": "d40ef4df2e81f85044d59750d6028d11073574fb"
+          },
+          {
+            "path": "root-signed-current-primary-intake/reading-scope.json",
+            "bytes": 2260,
+            "LF": 59,
+            "sha256": "f837b6933fb18625cad1f3babb175f394991247260322b4bb747936fcbcd171a",
+            "git_blob": "cfdc026796f6997bb5cd7214b6bfea9f026d7799"
+          },
+          {
+            "path": "root-signed-current-primary-intake/retrieval-records.json",
+            "bytes": 103288,
+            "LF": 43,
+            "sha256": "96e13de2baff36a60f4452d95cb57a9088fcbe4f52a655ee407b17107fe89bff",
+            "git_blob": "187abf580e06139ff617ea6b755fd4ae924b61f2"
+          }
+        ],
+        "scope": "Exact frozen inputs and prior bound ledgers/reviews verified, including original metadata key normalization. Primary PDF, images and source-return captures are hash-bound local inputs, not republished in full. Root fully read the specified proof/ledger/freeze/checker/output objects and its stated primary excerpts; no whole-paper read or new numerical execution by root."
+      }
+    },
+    "root-normalizer-adoption/root-roles.json": {
+      "bytes": 1377,
+      "LF": 32,
+      "sha256": "5503581786da2900a64ea1e946337a2d94028529562c43895bed01e0de28f8c3",
+      "git_blob": "9b8cd9c26695dce7da0dc38954a3783e9a95b1cd",
+      "record": {
+        "unit": "Ising 3.3.3",
+        "batch": 63,
+        "mathematical_author": "retained_profile_continuation",
+        "independent_reviewer": "current_six_degree_continuation",
+        "root_role": "Requested a concrete one-spin calibration and reopened primary v3; adoption readback and independent arithmetic reconstruction. Not counted as an additional completed independent review.",
+        "root_complete_reads": {
+          "author": 157,
+          "author_ledger": 115,
+          "author_freeze": 70,
+          "checker": 80,
+          "exact_output": 100,
+          "review": 119,
+          "review_ledger": 281,
+          "review_freeze": 168
+        },
+        "primary_reading_scope_record": "root-signed-current-primary-intake/reading-scope.json",
+        "reviewer_primary_scope": "Fresh official v3 sections4.1-4.2,7.3,AppendixC and specified normalizer/frustration definitions; actual PDF page images18,39,40. No whole53-page or journal-version audit.",
+        "calibration_executions": {
+          "author": 1,
+          "independent_reviewer": 1,
+          "root": 0
+        },
+        "adoption": "Two banners only. Checker and exact output published byte-for-byte; a new clearly labeled publication guard is separate from both historical freezes.",
+        "not_claimed": [
+          "Refutation of original DSS theorem",
+          "Whole-paper refutation",
+          "Proof of CL8 or CL18",
+          "Same-law positive-dose plane screening",
+          "Original non-Gaussian full conformal scaling-limit solution"
+        ]
+      }
+    },
+    "root-signed-current-primary-intake/reading-scope.json": {
+      "bytes": 2260,
+      "LF": 59,
+      "sha256": "f837b6933fb18625cad1f3babb175f394991247260322b4bb747936fcbcd171a",
+      "git_blob": "cfdc026796f6997bb5cd7214b6bfea9f026d7799",
+      "record": {
+        "unit": "Ising 3.3.3",
+        "reader": "root",
+        "purpose": "Independent primary-source checking of the frozen one-spin current normalizer candidate; no new premise for PD/PS/CL.",
+        "source": {
+          "title": "Geometric analysis of Ising models, Part III",
+          "author": "Michael Aizenman",
+          "html": "https://arxiv.org/html/2509.02850v3",
+          "pdf": "https://arxiv.org/pdf/2509.02850v3",
+          "abstract": "https://arxiv.org/abs/2509.02850",
+          "version": "v3, 18 September 2025 17:52:52 UTC; renderer printed date not treated as version date"
+        },
+        "actual_read": {
+          "html_ranges": [
+            [
+              457,
+              525
+            ],
+            [
+              926,
+              1006
+            ]
+          ],
+          "pdf_rendered_ranges": [
+            [
+              2439,
+              2506
+            ]
+          ],
+          "abstract_ranges": [
+            [
+              21,
+              31
+            ]
+          ],
+          "html_scope": "Complete section7.3 including positive absolute-current convention, FF definition, duplicated partition ratio and correlation proof; complete AppendixC statement/setup and alternate proof through C13 plus following scope paragraph.",
+          "pdf_scope": "Text extraction of printed pp39-40 normalizer definitions and C11-C13, not an image/pixel inspection by root.",
+          "source_calibration": "Root independently rederived single-site h=log3/2,g=log2/2 spin values 5/7,1/5, C11-minus raw normalization1/7, C12 displayed raw sum32/49 and C13 raw reference sum10/7."
+        },
+        "retrieval_refs": [
+          "turn525view0",
+          "turn525view1",
+          "turn525view2",
+          "turn526view0",
+          "turn526view2",
+          "turn526view3",
+          "turn527view0",
+          "turn527view1",
+          "turn527view2",
+          "turn528view0",
+          "turn528view1"
+        ],
+        "qualifications": [
+          "Initial large multi-result outputs were truncated. Needed HTML ranges were later extracted/reopened completely; no whole-paper read is claimed.",
+          "PDF interface read is parsed text only. Author's later local pixel viewing is not attributed to root.",
+          "Source-return capture identity is not full original HTML/PDF identity. No root visual inspection, no full-v1 read, no whole-journal-version audit.",
+          "Candidate is a finite normalization calibration, not a refutation of the original DSS theorem; PD uses the independently checked original DSS proof."
+        ]
+      }
+    }
+  },
+  "actual_reverified_sources": {
+    "one-spin-current-normalizer-audit/arxiv-2509.02850v3.pdf": {
+      "bytes": 4641685,
+      "LF": 29391,
+      "sha256": "0c6cc470a48c1463551db465d023c42d6b03e37ce9ac1c948b3bea8794c3e070",
+      "git_blob": "3c977767b5a28373a94a013ea3955a27895b62cf"
+    },
+    "one-spin-current-normalizer-audit/v3-page-39.png": {
+      "bytes": 262317,
+      "LF": 785,
+      "sha256": "7ca9bf45632ac2962a692a7f0e99428ee2ff927b2c80a3603b986fcb7a09c880",
+      "git_blob": "69b56c58a2af9d78ebc8258717b21aa84c831061"
+    },
+    "one-spin-current-normalizer-audit/v3-page-40.png": {
+      "bytes": 270460,
+      "LF": 755,
+      "sha256": "446d2d44591cf75985ecfed063d231a6542bd4905dc3c641992dbe28acbc7342",
+      "git_blob": "a62360bd55a66e1ad2b6cac2a932758251209a72"
+    },
+    "one-spin-current-normalizer-audit/retrieval-text-blocks.json": {
+      "bytes": 210958,
+      "LF": 95,
+      "sha256": "fbeeee9103d1b249176fd4006226238412d78b6efdeb70c0aa10820cc392af99",
+      "git_blob": "9662b6f02ee0b2255f0aa8c62cd6292d893767ae"
+    },
+    "one-spin-current-normalizer-audit/exact-output.json": {
+      "bytes": 2138,
+      "LF": 100,
+      "sha256": "2793f2b1ba3fe6ca4cb8eb80dfddc1a22fb6b6dee66ead4cb9910b6c2bb8b817",
+      "git_blob": "315b1b4b42a72f93fbfdbb66016220474d7db5bc"
+    },
+    "one-spin-current-normalizer-audit/one-spin-current-normalizer-audit.md": {
+      "bytes": 11922,
+      "LF": 157,
+      "sha256": "4a4c527337109e34983fa357ec4408a02f5ba267b86df0c0efe8f064c8a87456",
+      "git_blob": "fc29c297f9d7f2e3df559ecaa32c7d6a354fc470"
+    },
+    "one-spin-current-normalizer-audit/check-one-spin-exact.py": {
+      "bytes": 3185,
+      "LF": 80,
+      "sha256": "9d1993ff43cf7f7edf6f7b5eb7c3396deac9d3a218ce5436853b1857bdd1c4a1",
+      "git_blob": "5de15134dc9f9a9bf1bc7089b922601684374de9"
+    },
+    "one-spin-current-normalizer-audit/source-identities.json": {
+      "bytes": 5817,
+      "LF": 115,
+      "sha256": "a7023166c0e186c1985afe91a01e8cbfdaa655196a4c54e0d0c970a6e985838c",
+      "git_blob": "22ee0490c370e8d3c9d64a62516f23335840bc6d"
+    },
+    "one-spin-current-normalizer-audit/build-metadata.py": {
+      "bytes": 7843,
+      "LF": 135,
+      "sha256": "5eb8554a394cda17b627269cf1661dbeb4c0766e0777242432a6d0bcbe648cc6",
+      "git_blob": "9e63f0fec99fcd64ddf55ef0c67b0c1bd8d63735"
+    },
+    "review-one-spin-current-normalizer/review-one-spin-current-normalizer-audit.md": {
+      "bytes": 11769,
+      "LF": 119,
+      "sha256": "b5df803aafe82dd5dcd904d44c2ef562aeb570c89107cab330436a52c337ebea",
+      "git_blob": "98876f8af8202f24d7bccc76cbb3400c44093f15"
+    },
+    "one-spin-current-normalizer-audit/frozen.json": {
+      "bytes": 2634,
+      "LF": 70,
+      "sha256": "1eedd4e47b816a88c5318949d100137ae43583621cbf055bfbdba3c125630066",
+      "git_blob": "8b7b332f349c9d3034d59ae14f72e1c0a199d935"
+    },
+    "review-reflection-plane-deletion/review-reflection-plane-erasure-deletion-bound.md": {
+      "bytes": 22734,
+      "LF": 285,
+      "sha256": "2a2d61c36d93495fd0b07a37b68e93c7762abc94a34bf9549d00f03c07810b28",
+      "git_blob": "ac2fc2c20dc3c3a53e7b473828ca4fe122d62f36"
+    },
+    "review-reflection-plane-deletion/source-identities.json": {
+      "bytes": 16897,
+      "LF": 323,
+      "sha256": "6e8d6b681d86ab1f1d6cd38e5fdcc29c8f5ef0616807b22792f524f01ce6a789",
+      "git_blob": "35089fe33312938d4b3067da0a9c7717a8fb64a8"
+    },
+    "review-conditional-current-likelihood/review-conditional-current-likelihood-and-erasure-budget.md": {
+      "bytes": 27413,
+      "LF": 230,
+      "sha256": "a762ec01deb5134f603d4ac7ffd5f198327b68ed3e1508ac01b2c7bf4e3dfa04",
+      "git_blob": "d3f730bd92ea622a281765ffaaeb858652d302d7"
+    },
+    "review-conditional-current-likelihood/source-identities.json": {
+      "bytes": 10687,
+      "LF": 143,
+      "sha256": "c66c6a34aa52095626278370b849b159e8103a4d64748df4a0668ca5383573fe",
+      "git_blob": "26912cd15bb0513a8d2f03ba417c9c4d6b8fb636"
+    },
+    "review-one-spin-current-normalizer/sources/retrieval-text-blocks.json": {
+      "bytes": 103511,
+      "LF": 45,
+      "sha256": "049600c6e9797e9792594060ac7cabf1e460822a52b35c135058c3912fc19b5c",
+      "git_blob": "378616e656a442f574230e51dfe928c350159cb1"
+    },
+    "review-one-spin-current-normalizer/sources/arxiv-2509.02850v3-layout.txt": {
+      "bytes": 169994,
+      "LF": 2938,
+      "sha256": "1047b4f9ab510aabde7da4ad6f1ab50a229bd6fa272b15f543c47eb03a22fff9",
+      "git_blob": "3a5446a6a83896808a0f1b2a4820cdfa47231e3d"
+    },
+    "review-one-spin-current-normalizer/sources/v3-page-18.png": {
+      "bytes": 275032,
+      "LF": 830,
+      "sha256": "f1f24fc23baae8b482aa13d45464df8bf4118633c60f5106d6fddda6f56c09f9",
+      "git_blob": "d20695011b21d9214e928cc471b0031e16e0a3b1"
+    },
+    "review-one-spin-current-normalizer/calibration/check-one-spin-exact.py": {
+      "bytes": 3185,
+      "LF": 80,
+      "sha256": "9d1993ff43cf7f7edf6f7b5eb7c3396deac9d3a218ce5436853b1857bdd1c4a1",
+      "git_blob": "5de15134dc9f9a9bf1bc7089b922601684374de9"
+    },
+    "review-one-spin-current-normalizer/calibration/exact-output.json": {
+      "bytes": 2138,
+      "LF": 100,
+      "sha256": "2793f2b1ba3fe6ca4cb8eb80dfddc1a22fb6b6dee66ead4cb9910b6c2bb8b817",
+      "git_blob": "315b1b4b42a72f93fbfdbb66016220474d7db5bc"
+    },
+    "review-one-spin-current-normalizer/source-identities.json": {
+      "bytes": 14142,
+      "LF": 281,
+      "sha256": "6343b533d9a85b69889f26fc819725bb2fd2c2efb93f14884dc2f953d41a81cd",
+      "git_blob": "af124d2b88d8944b2b144c2a212b871690fa43d9"
+    },
+    "review-one-spin-current-normalizer/frozen.json": {
+      "bytes": 7789,
+      "LF": 168,
+      "sha256": "f10666547e8b2689b8049e6be3baff03285efe7eeed807abd8a3cfc3df6ee7e0",
+      "git_blob": "d40ef4df2e81f85044d59750d6028d11073574fb"
+    },
+    "root-signed-current-primary-intake/reading-scope.json": {
+      "bytes": 2260,
+      "LF": 59,
+      "sha256": "f837b6933fb18625cad1f3babb175f394991247260322b4bb747936fcbcd171a",
+      "git_blob": "cfdc026796f6997bb5cd7214b6bfea9f026d7799"
+    },
+    "root-signed-current-primary-intake/retrieval-records.json": {
+      "bytes": 103288,
+      "LF": 43,
+      "sha256": "96e13de2baff36a60f4452d95cb57a9088fcbe4f52a655ee407b17107fe89bff",
+      "git_blob": "187abf580e06139ff617ea6b755fd4ae924b61f2"
+    }
+  },
+  "unresolved_declared_paths": [],
+  "root_readback": "Complete author157/ledger115/freeze70/checker80/output100, independent review119/ledger281/freeze168. Root's actual official primary HTML457-525/926-1006, PDF parsed2439-2506 and version21-31 are separately recorded; no root pixel or whole-paper audit. Author9 frozen files, reviewer19 bound inputs plus own objects/freezes, both exact copy/output pairs fully reverified. Author1 and independent reviewer1 analytic Fraction checker executions; root0 new execution."
+}

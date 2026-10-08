@@ -1,0 +1,925 @@
+{
+  "label": "Exact finite proof calibration, not a critical amplitude theorem",
+  "current_count_truncation": false,
+  "oracle": "Independent spin sums and all five exact parity/support edge states",
+  "source_scope": "Finite zero-field free pair ferromagnets; nonnegative a,b; original double vacuum",
+  "successful_component_deleted": true,
+  "graph": [
+    {
+      "name": "three_vertex_path",
+      "vertices": 3,
+      "edges": [
+        {
+          "u": 0,
+          "v": 1,
+          "tanh_J": "1/3"
+        },
+        {
+          "u": 1,
+          "v": 2,
+          "tanh_J": "1/3"
+        }
+      ]
+    },
+    {
+      "name": "inhomogeneous_four_cycle",
+      "vertices": 4,
+      "edges": [
+        {
+          "u": 0,
+          "v": 1,
+          "tanh_J": "1/3"
+        },
+        {
+          "u": 1,
+          "v": 2,
+          "tanh_J": "1/2"
+        },
+        {
+          "u": 2,
+          "v": 3,
+          "tanh_J": "2/5"
+        },
+        {
+          "u": 3,
+          "v": 0,
+          "tanh_J": "1/4"
+        }
+      ]
+    },
+    {
+      "name": "cycle_with_latent_junction_and_tail",
+      "vertices": 5,
+      "edges": [
+        {
+          "u": 0,
+          "v": 1,
+          "tanh_J": "1/3"
+        },
+        {
+          "u": 1,
+          "v": 2,
+          "tanh_J": "2/5"
+        },
+        {
+          "u": 2,
+          "v": 3,
+          "tanh_J": "1/4"
+        },
+        {
+          "u": 3,
+          "v": 0,
+          "tanh_J": "1/2"
+        },
+        {
+          "u": 3,
+          "v": 4,
+          "tanh_J": "1/3"
+        }
+      ]
+    },
+    {
+      "name": "inhomogeneous_two_square_ladder",
+      "vertices": 6,
+      "edges": [
+        {
+          "u": 0,
+          "v": 1,
+          "tanh_J": "1/3"
+        },
+        {
+          "u": 1,
+          "v": 2,
+          "tanh_J": "2/5"
+        },
+        {
+          "u": 3,
+          "v": 4,
+          "tanh_J": "1/4"
+        },
+        {
+          "u": 4,
+          "v": 5,
+          "tanh_J": "1/3"
+        },
+        {
+          "u": 0,
+          "v": 3,
+          "tanh_J": "1/2"
+        },
+        {
+          "u": 1,
+          "v": 4,
+          "tanh_J": "1/3"
+        },
+        {
+          "u": 2,
+          "v": 5,
+          "tanh_J": "2/5"
+        }
+      ]
+    },
+    {
+      "name": "disconnected_with_explicit_zero_edge",
+      "vertices": 5,
+      "edges": [
+        {
+          "u": 0,
+          "v": 1,
+          "tanh_J": "1/3"
+        },
+        {
+          "u": 2,
+          "v": 3,
+          "tanh_J": "1/2"
+        },
+        {
+          "u": 1,
+          "v": 2,
+          "tanh_J": "0"
+        }
+      ]
+    }
+  ],
+  "case": [
+    {
+      "name": "path_two_target_correlation",
+      "graph": "three_vertex_path",
+      "A": [
+        1
+      ],
+      "B": [
+        0,
+        2
+      ],
+      "order": [
+        1
+      ],
+      "a": [
+        "0",
+        "1",
+        "0"
+      ],
+      "b": [
+        "1",
+        "0",
+        "1"
+      ],
+      "V_a": "1",
+      "V_b": "20/9",
+      "cross": "2/3",
+      "r_rho_squared": "1/5",
+      "h": "17/81",
+      "L": "1/5",
+      "e_b": "4/9",
+      "H_b": "4/9",
+      "H_b_direct_source_oracle": "4/9",
+      "mean_pre_hit_variance_loss": "4/9",
+      "mean_post_success_tail": "0",
+      "mean_cross_loss": "2/3",
+      "mean_a_variance_loss": "1",
+      "mean_terminal_cross": "0",
+      "mean_terminal_a_variance": "0",
+      "mean_terminal_b_variance": "16/9",
+      "mean_fully_cleared_b_variance": "16/9",
+      "E_cost_squared": "1/25",
+      "E_cost_cubed": "1/125",
+      "vacuum_partition_atoms": 4,
+      "max_reached_trials": 1,
+      "failed_partition_atoms_with_positive_cost": 1,
+      "checked": [
+        "source / spin partition and two-point normalization",
+        "actual induced-domain first-hit linear prediction",
+        "successful component deleted before terminal covariance",
+        "three exact covariance telescope identities",
+        "direct-source H equals complete-clearing H",
+        "H equals pre-hit variance loss plus post-success tail",
+        "L >= r*(1-h)^2",
+        "e_b <= H_b <= V_b*(L+h) <= 2*V_b*h",
+        "h >= r/2",
+        "retained FH second and third cost moment bounds"
+      ]
+    },
+    {
+      "name": "cycle_forward_nonuniform_sources",
+      "graph": "inhomogeneous_four_cycle",
+      "A": [
+        0,
+        2
+      ],
+      "B": [
+        1,
+        3
+      ],
+      "order": [
+        0,
+        2
+      ],
+      "a": [
+        "1/2",
+        "0",
+        "3/2",
+        "0"
+      ],
+      "b": [
+        "0",
+        "2",
+        "0",
+        "1/3"
+      ],
+      "V_a": "353/122",
+      "V_b": "2461/549",
+      "cross": "1625/732",
+      "r_rho_squared": "2640625/6949864",
+      "h": "1831/3721",
+      "L": "990767/2128412",
+      "e_b": "1474721/845460",
+      "H_b": "60886/33489",
+      "H_b_direct_source_oracle": "60886/33489",
+      "mean_pre_hit_variance_loss": "59329/33489",
+      "mean_post_success_tail": "173/3721",
+      "mean_cross_loss": "47713/22326",
+      "mean_a_variance_loss": "38881/14884",
+      "mean_terminal_cross": "1233/14884",
+      "mean_terminal_a_variance": "4185/14884",
+      "mean_terminal_b_variance": "10088/3721",
+      "mean_fully_cleared_b_variance": "9915/3721",
+      "E_cost_squared": "139704109667/594116412032",
+      "E_cost_cubed": "20358235328062067/165839278788964352",
+      "vacuum_partition_atoms": 12,
+      "max_reached_trials": 2,
+      "failed_partition_atoms_with_positive_cost": 1,
+      "checked": [
+        "source / spin partition and two-point normalization",
+        "actual induced-domain first-hit linear prediction",
+        "successful component deleted before terminal covariance",
+        "three exact covariance telescope identities",
+        "direct-source H equals complete-clearing H",
+        "H equals pre-hit variance loss plus post-success tail",
+        "L >= r*(1-h)^2",
+        "e_b <= H_b <= V_b*(L+h) <= 2*V_b*h",
+        "h >= r/2",
+        "retained FH second and third cost moment bounds"
+      ]
+    },
+    {
+      "name": "cycle_reverse_order_same_sources",
+      "graph": "inhomogeneous_four_cycle",
+      "A": [
+        0,
+        2
+      ],
+      "B": [
+        1,
+        3
+      ],
+      "order": [
+        2,
+        0
+      ],
+      "a": [
+        "1/2",
+        "0",
+        "3/2",
+        "0"
+      ],
+      "b": [
+        "0",
+        "2",
+        "0",
+        "1/3"
+      ],
+      "V_a": "353/122",
+      "V_b": "2461/549",
+      "cross": "1625/732",
+      "r_rho_squared": "2640625/6949864",
+      "h": "1831/3721",
+      "L": "7888747/17027296",
+      "e_b": "1474721/845460",
+      "H_b": "60886/33489",
+      "H_b_direct_source_oracle": "60886/33489",
+      "mean_pre_hit_variance_loss": "59224/33489",
+      "mean_post_success_tail": "554/11163",
+      "mean_cross_loss": "97169/44652",
+      "mean_a_variance_loss": "41869/14884",
+      "mean_terminal_cross": "163/3721",
+      "mean_terminal_a_variance": "1197/14884",
+      "mean_terminal_b_variance": "30299/11163",
+      "mean_fully_cleared_b_variance": "9915/3721",
+      "E_cost_squared": "1049466170413/4752931296256",
+      "E_cost_cubed": "143002176354838267/1326714230311714816",
+      "vacuum_partition_atoms": 12,
+      "max_reached_trials": 2,
+      "failed_partition_atoms_with_positive_cost": 1,
+      "checked": [
+        "source / spin partition and two-point normalization",
+        "actual induced-domain first-hit linear prediction",
+        "successful component deleted before terminal covariance",
+        "three exact covariance telescope identities",
+        "direct-source H equals complete-clearing H",
+        "H equals pre-hit variance loss plus post-success tail",
+        "L >= r*(1-h)^2",
+        "e_b <= H_b <= V_b*(L+h) <= 2*V_b*h",
+        "h >= r/2",
+        "retained FH second and third cost moment bounds"
+      ]
+    },
+    {
+      "name": "cycle_latent_vertex",
+      "graph": "cycle_with_latent_junction_and_tail",
+      "A": [
+        0,
+        4
+      ],
+      "B": [
+        1,
+        2
+      ],
+      "order": [
+        4,
+        0
+      ],
+      "a": [
+        "2/3",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "b": [
+        "0",
+        "3/2",
+        "1/5",
+        "0",
+        "0"
+      ],
+      "V_a": "307/183",
+      "V_b": "15559/6100",
+      "cross": "103/183",
+      "r_rho_squared": "1060900/14329839",
+      "h": "1763/11163",
+      "L": "4023001/25674900",
+      "e_b": "18909989/49509125",
+      "H_b": "427349/1116300",
+      "H_b_direct_source_oracle": "427349/1116300",
+      "mean_pre_hit_variance_loss": "1704671/4465200",
+      "mean_post_success_tail": "63/59536",
+      "mean_cross_loss": "25069/44652",
+      "mean_a_variance_loss": "168322/100467",
+      "mean_terminal_cross": "21/14884",
+      "mean_terminal_a_variance": "221/100467",
+      "mean_terminal_b_variance": "9684517/4465200",
+      "mean_fully_cleared_b_variance": "604987/279075",
+      "E_cost_squared": "618327777353/24314772172500",
+      "E_cost_cubed": "31872143370776303/7675565705553937500",
+      "vacuum_partition_atoms": 24,
+      "max_reached_trials": 2,
+      "failed_partition_atoms_with_positive_cost": 10,
+      "checked": [
+        "source / spin partition and two-point normalization",
+        "actual induced-domain first-hit linear prediction",
+        "successful component deleted before terminal covariance",
+        "three exact covariance telescope identities",
+        "direct-source H equals complete-clearing H",
+        "H equals pre-hit variance loss plus post-success tail",
+        "L >= r*(1-h)^2",
+        "e_b <= H_b <= V_b*(L+h) <= 2*V_b*h",
+        "h >= r/2",
+        "retained FH second and third cost moment bounds"
+      ]
+    },
+    {
+      "name": "ladder_two_latent_vertices",
+      "graph": "inhomogeneous_two_square_ladder",
+      "A": [
+        0,
+        5
+      ],
+      "B": [
+        2,
+        3
+      ],
+      "order": [
+        0,
+        5
+      ],
+      "a": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/4"
+      ],
+      "b": [
+        "0",
+        "0",
+        "2/3",
+        "5/4",
+        "0",
+        "0"
+      ],
+      "V_a": "100903/89328",
+      "V_b": "199543/89328",
+      "cross": "118925/133992",
+      "r_rho_squared": "56572622500/181210385961",
+      "h": "1476868/3463321",
+      "L": "786368930488914031495/1865087789092430941311",
+      "e_b": "20737373675/28481570284",
+      "H_b": "30451967/41559852",
+      "H_b_direct_source_oracle": "30451967/41559852",
+      "mean_pre_hit_variance_loss": "798683629/1122116004",
+      "mean_post_success_tail": "5879870/280529001",
+      "mean_cross_loss": "650156035/748077336",
+      "mean_a_variance_loss": "554873305/498718224",
+      "mean_terminal_cross": "1725280/93509667",
+      "mean_terminal_a_variance": "529259/31169889",
+      "mean_terminal_b_variance": "6831702605/4488464016",
+      "mean_fully_cleared_b_variance": "249541655/166239408",
+      "E_cost_squared": "24648045409807367293785725638571268076211/132919790736992237327635540525916055698560",
+      "E_cost_cubed": "8203949988972103911010452470892456451939604440573730939299740203/97617575078849417459296224713161890117061354622592414884026368000",
+      "vacuum_partition_atoms": 74,
+      "max_reached_trials": 2,
+      "failed_partition_atoms_with_positive_cost": 16,
+      "checked": [
+        "source / spin partition and two-point normalization",
+        "actual induced-domain first-hit linear prediction",
+        "successful component deleted before terminal covariance",
+        "three exact covariance telescope identities",
+        "direct-source H equals complete-clearing H",
+        "H equals pre-hit variance loss plus post-success tail",
+        "L >= r*(1-h)^2",
+        "e_b <= H_b <= V_b*(L+h) <= 2*V_b*h",
+        "h >= r/2",
+        "retained FH second and third cost moment bounds"
+      ]
+    },
+    {
+      "name": "ladder_reverse_order",
+      "graph": "inhomogeneous_two_square_ladder",
+      "A": [
+        0,
+        5
+      ],
+      "B": [
+        2,
+        3
+      ],
+      "order": [
+        5,
+        0
+      ],
+      "a": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1/4"
+      ],
+      "b": [
+        "0",
+        "0",
+        "2/3",
+        "5/4",
+        "0",
+        "0"
+      ],
+      "V_a": "100903/89328",
+      "V_b": "199543/89328",
+      "cross": "118925/133992",
+      "r_rho_squared": "56572622500/181210385961",
+      "h": "1476868/3463321",
+      "L": "1445210595984809167/3423183310993800588",
+      "e_b": "20737373675/28481570284",
+      "H_b": "30451967/41559852",
+      "H_b_direct_source_oracle": "30451967/41559852",
+      "mean_pre_hit_variance_loss": "82209317/124679556",
+      "mean_post_success_tail": "2286646/31169889",
+      "mean_cross_loss": "192747265/249359112",
+      "mean_a_variance_loss": "471382921/498718224",
+      "mean_terminal_cross": "3571520/31169889",
+      "mean_terminal_a_variance": "5747408/31169889",
+      "mean_terminal_b_variance": "785211301/498718224",
+      "mean_fully_cleared_b_variance": "249541655/166239408",
+      "E_cost_squared": "29897490946510880585200298684038169/156718204768600594500448714895865344",
+      "E_cost_cubed": "419805282299440064308617676489113592251496173967758271/4713832100942064082929515573667850623409404708384866304",
+      "vacuum_partition_atoms": 74,
+      "max_reached_trials": 2,
+      "failed_partition_atoms_with_positive_cost": 16,
+      "checked": [
+        "source / spin partition and two-point normalization",
+        "actual induced-domain first-hit linear prediction",
+        "successful component deleted before terminal covariance",
+        "three exact covariance telescope identities",
+        "direct-source H equals complete-clearing H",
+        "H equals pre-hit variance loss plus post-success tail",
+        "L >= r*(1-h)^2",
+        "e_b <= H_b <= V_b*(L+h) <= 2*V_b*h",
+        "h >= r/2",
+        "retained FH second and third cost moment bounds"
+      ]
+    },
+    {
+      "name": "zero_cross_correlation_disconnected",
+      "graph": "disconnected_with_explicit_zero_edge",
+      "A": [
+        0,
+        4
+      ],
+      "B": [
+        2,
+        3
+      ],
+      "order": [
+        4,
+        0
+      ],
+      "a": [
+        "1",
+        "0",
+        "0",
+        "0",
+        "1/2"
+      ],
+      "b": [
+        "0",
+        "0",
+        "1",
+        "2/3",
+        "0"
+      ],
+      "V_a": "5/4",
+      "V_b": "19/9",
+      "cross": "0",
+      "r_rho_squared": "0",
+      "h": "0",
+      "L": "0",
+      "e_b": "0",
+      "H_b": "0",
+      "H_b_direct_source_oracle": "0",
+      "mean_pre_hit_variance_loss": "0",
+      "mean_post_success_tail": "0",
+      "mean_cross_loss": "0",
+      "mean_a_variance_loss": "5/4",
+      "mean_terminal_cross": "0",
+      "mean_terminal_a_variance": "0",
+      "mean_terminal_b_variance": "19/9",
+      "mean_fully_cleared_b_variance": "19/9",
+      "E_cost_squared": "0",
+      "E_cost_cubed": "0",
+      "vacuum_partition_atoms": 4,
+      "max_reached_trials": 2,
+      "failed_partition_atoms_with_positive_cost": 0,
+      "checked": [
+        "source / spin partition and two-point normalization",
+        "actual induced-domain first-hit linear prediction",
+        "successful component deleted before terminal covariance",
+        "three exact covariance telescope identities",
+        "direct-source H equals complete-clearing H",
+        "H equals pre-hit variance loss plus post-success tail",
+        "L >= r*(1-h)^2",
+        "e_b <= H_b <= V_b*(L+h) <= 2*V_b*h",
+        "h >= r/2",
+        "retained FH second and third cost moment bounds"
+      ]
+    },
+    {
+      "name": "zero_a_source_retained_ports",
+      "graph": "inhomogeneous_four_cycle",
+      "A": [
+        0,
+        2
+      ],
+      "B": [
+        1,
+        3
+      ],
+      "order": [
+        0,
+        2
+      ],
+      "a": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "b": [
+        "0",
+        "1",
+        "0",
+        "1/2"
+      ],
+      "V_a": "0",
+      "V_b": "373/244",
+      "cross": "0",
+      "r_rho_squared": "0",
+      "h": "1831/3721",
+      "L": "990767/2128412",
+      "e_b": "252929/375760",
+      "H_b": "5159/7442",
+      "H_b_direct_source_oracle": "5159/7442",
+      "mean_pre_hit_variance_loss": "10105/14884",
+      "mean_post_success_tail": "213/14884",
+      "mean_cross_loss": "0",
+      "mean_a_variance_loss": "0",
+      "mean_terminal_cross": "0",
+      "mean_terminal_a_variance": "0",
+      "mean_terminal_b_variance": "3162/3721",
+      "mean_fully_cleared_b_variance": "12435/14884",
+      "E_cost_squared": "139704109667/594116412032",
+      "E_cost_cubed": "20358235328062067/165839278788964352",
+      "vacuum_partition_atoms": 12,
+      "max_reached_trials": 2,
+      "failed_partition_atoms_with_positive_cost": 1,
+      "checked": [
+        "source / spin partition and two-point normalization",
+        "actual induced-domain first-hit linear prediction",
+        "successful component deleted before terminal covariance",
+        "three exact covariance telescope identities",
+        "direct-source H equals complete-clearing H",
+        "H equals pre-hit variance loss plus post-success tail",
+        "L >= r*(1-h)^2",
+        "e_b <= H_b <= V_b*(L+h) <= 2*V_b*h",
+        "h >= r/2",
+        "retained FH second and third cost moment bounds"
+      ]
+    },
+    {
+      "name": "zero_b_source_retained_ports",
+      "graph": "inhomogeneous_four_cycle",
+      "A": [
+        0,
+        2
+      ],
+      "B": [
+        1,
+        3
+      ],
+      "order": [
+        2,
+        0
+      ],
+      "a": [
+        "1",
+        "0",
+        "1",
+        "0"
+      ],
+      "b": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "V_a": "154/61",
+      "V_b": "0",
+      "cross": "0",
+      "r_rho_squared": "0",
+      "h": "1831/3721",
+      "L": "7888747/17027296",
+      "e_b": "0",
+      "H_b": "0",
+      "H_b_direct_source_oracle": "0",
+      "mean_pre_hit_variance_loss": "0",
+      "mean_post_success_tail": "0",
+      "mean_cross_loss": "0",
+      "mean_a_variance_loss": "8197/3721",
+      "mean_terminal_cross": "0",
+      "mean_terminal_a_variance": "1197/3721",
+      "mean_terminal_b_variance": "0",
+      "mean_fully_cleared_b_variance": "0",
+      "E_cost_squared": "1049466170413/4752931296256",
+      "E_cost_cubed": "143002176354838267/1326714230311714816",
+      "vacuum_partition_atoms": 12,
+      "max_reached_trials": 2,
+      "failed_partition_atoms_with_positive_cost": 1,
+      "checked": [
+        "source / spin partition and two-point normalization",
+        "actual induced-domain first-hit linear prediction",
+        "successful component deleted before terminal covariance",
+        "three exact covariance telescope identities",
+        "direct-source H equals complete-clearing H",
+        "H equals pre-hit variance loss plus post-success tail",
+        "L >= r*(1-h)^2",
+        "e_b <= H_b <= V_b*(L+h) <= 2*V_b*h",
+        "h >= r/2",
+        "retained FH second and third cost moment bounds"
+      ]
+    },
+    {
+      "name": "zero_coefficient_at_one_seed",
+      "graph": "inhomogeneous_four_cycle",
+      "A": [
+        0,
+        2
+      ],
+      "B": [
+        1,
+        3
+      ],
+      "order": [
+        0,
+        2
+      ],
+      "a": [
+        "0",
+        "0",
+        "1",
+        "0"
+      ],
+      "b": [
+        "0",
+        "3/4",
+        "0",
+        "0"
+      ],
+      "V_a": "1",
+      "V_b": "9/16",
+      "cross": "24/61",
+      "r_rho_squared": "1024/3721",
+      "h": "1831/3721",
+      "L": "990767/2128412",
+      "e_b": "6471/34160",
+      "H_b": "11889/59536",
+      "H_b_direct_source_oracle": "11889/59536",
+      "mean_pre_hit_variance_loss": "11511/59536",
+      "mean_post_success_tail": "189/29768",
+      "mean_cross_loss": "1401/3721",
+      "mean_a_variance_loss": "3256/3721",
+      "mean_terminal_cross": "63/3721",
+      "mean_terminal_a_variance": "465/3721",
+      "mean_terminal_b_variance": "10989/29768",
+      "mean_fully_cleared_b_variance": "1350/3721",
+      "E_cost_squared": "139704109667/594116412032",
+      "E_cost_cubed": "20358235328062067/165839278788964352",
+      "vacuum_partition_atoms": 12,
+      "max_reached_trials": 2,
+      "failed_partition_atoms_with_positive_cost": 1,
+      "checked": [
+        "source / spin partition and two-point normalization",
+        "actual induced-domain first-hit linear prediction",
+        "successful component deleted before terminal covariance",
+        "three exact covariance telescope identities",
+        "direct-source H equals complete-clearing H",
+        "H equals pre-hit variance loss plus post-success tail",
+        "L >= r*(1-h)^2",
+        "e_b <= H_b <= V_b*(L+h) <= 2*V_b*h",
+        "h >= r/2",
+        "retained FH second and third cost moment bounds"
+      ]
+    },
+    {
+      "name": "empty_seed_set",
+      "graph": "inhomogeneous_four_cycle",
+      "A": [],
+      "B": [
+        1,
+        3
+      ],
+      "order": [],
+      "a": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "b": [
+        "0",
+        "1",
+        "0",
+        "2"
+      ],
+      "V_a": "0",
+      "V_b": "373/61",
+      "cross": "0",
+      "r_rho_squared": "0",
+      "h": "0",
+      "L": "0",
+      "e_b": "0",
+      "H_b": "0",
+      "H_b_direct_source_oracle": "0",
+      "mean_pre_hit_variance_loss": "0",
+      "mean_post_success_tail": "0",
+      "mean_cross_loss": "0",
+      "mean_a_variance_loss": "0",
+      "mean_terminal_cross": "0",
+      "mean_terminal_a_variance": "0",
+      "mean_terminal_b_variance": "373/61",
+      "mean_fully_cleared_b_variance": "373/61",
+      "E_cost_squared": "0",
+      "E_cost_cubed": "0",
+      "vacuum_partition_atoms": 12,
+      "max_reached_trials": 0,
+      "failed_partition_atoms_with_positive_cost": 0,
+      "checked": [
+        "source / spin partition and two-point normalization",
+        "actual induced-domain first-hit linear prediction",
+        "successful component deleted before terminal covariance",
+        "three exact covariance telescope identities",
+        "direct-source H equals complete-clearing H",
+        "H equals pre-hit variance loss plus post-success tail",
+        "L >= r*(1-h)^2",
+        "e_b <= H_b <= V_b*(L+h) <= 2*V_b*h",
+        "h >= r/2",
+        "retained FH second and third cost moment bounds"
+      ]
+    },
+    {
+      "name": "empty_target_set",
+      "graph": "inhomogeneous_four_cycle",
+      "A": [
+        0,
+        2
+      ],
+      "B": [],
+      "order": [
+        0,
+        2
+      ],
+      "a": [
+        "1",
+        "0",
+        "2",
+        "0"
+      ],
+      "b": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "V_a": "369/61",
+      "V_b": "0",
+      "cross": "0",
+      "r_rho_squared": "0",
+      "h": "0",
+      "L": "0",
+      "e_b": "0",
+      "H_b": "0",
+      "H_b_direct_source_oracle": "0",
+      "mean_pre_hit_variance_loss": "0",
+      "mean_post_success_tail": "0",
+      "mean_cross_loss": "0",
+      "mean_a_variance_loss": "369/61",
+      "mean_terminal_cross": "0",
+      "mean_terminal_a_variance": "0",
+      "mean_terminal_b_variance": "0",
+      "mean_fully_cleared_b_variance": "0",
+      "E_cost_squared": "0",
+      "E_cost_cubed": "0",
+      "vacuum_partition_atoms": 12,
+      "max_reached_trials": 2,
+      "failed_partition_atoms_with_positive_cost": 0,
+      "checked": [
+        "source / spin partition and two-point normalization",
+        "actual induced-domain first-hit linear prediction",
+        "successful component deleted before terminal covariance",
+        "three exact covariance telescope identities",
+        "direct-source H equals complete-clearing H",
+        "H equals pre-hit variance loss plus post-success tail",
+        "L >= r*(1-h)^2",
+        "e_b <= H_b <= V_b*(L+h) <= 2*V_b*h",
+        "h >= r/2",
+        "retained FH second and third cost moment bounds"
+      ]
+    }
+  ],
+  "entrywise_failure": {
+    "graph": "three_vertex_path",
+    "A": [
+      1
+    ],
+    "B": [
+      0,
+      2
+    ],
+    "u": 0,
+    "v": 2,
+    "tanh_J": "1/3",
+    "G_uv": "1/9",
+    "H_uv": "1/9",
+    "h": "17/81",
+    "h_times_G_uv": "17/729",
+    "strict_excess": "64/729",
+    "rejected_shortcut": "H_uv(A) <= h(A,B)*G_uv",
+    "scope": "Exact finite nearest-neighbor path. Full positive quadratic statement is not refuted."
+  },
+  "current_state_enumeration_count": {
+    "three_vertex_path": 25,
+    "inhomogeneous_four_cycle": 625,
+    "cycle_with_latent_junction_and_tail": 3125,
+    "inhomogeneous_two_square_ladder": 78125,
+    "disconnected_with_explicit_zero_edge": 125
+  },
+  "case_count": 12,
+  "all_checks_passed": true,
+  "not_inferred": [
+    "A scale-uniform positive original NS average",
+    "ordinary-fold Gamma positivity",
+    "native odd-component lower energy",
+    "universal factor-one group comparison",
+    "full non-Gaussian conformal scaling limit"
+  ]
+}

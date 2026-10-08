@@ -1,0 +1,123 @@
+# First-hit cost and positive two-port correlation
+
+2026-10-08. Independent candidate by `/root/survey_334_335`, following a read-only audit of Ising 3.3.4 NS/FH. This is a scratch derivation, not a published claim. Root has independently checked the proposed argument and arranged a separate reviewer. The original critical non-Gaussian conformal-limit problem is not solved.
+
+## Finite statement
+
+Let `H` be a finite zero-field free pair-ferromagnet with finite nonnegative couplings. Let nonempty `A,B` be disjoint vertex sets. Sample two original independent sourceless integer currents. Fix an order on A before seeing those currents, and perform the FH exploration: in the current induced remaining graph `D_i`, select the first surviving A vertex `t_i`, read its entire union-support component `C_i`, stop at its first intersection with B, or delete a failed component and continue until A is exhausted. Components include isolated roots and are revealed with both zero crossing counts.
+
+Let
+
+`h=P_H^{00}(A <-> B)`,
+
+`q_i=G_{D_i}(t_i,B)G_{D_i}(B,B)^(-1)G_{D_i}(B,t_i)`,
+
+`C=sum_reached q_i`, `L=E C`.
+
+Finite energy makes the Gram inverse well defined. All B vertices survive before each reached trial. FH/HP give `0<=L<=h`.
+
+For arbitrary deterministic nonnegative source arrays a,b supported on A,B respectively, put
+
+`V_a=a^T G_H a`, `V_b=b^T G_H b`, `P=a^T G_H b`,
+
+`x=rho^2=P^2/(V_a V_b)`.
+
+When either source is zero define x=0; otherwise the variances are strictly positive, and `0<=x<=1`. Proposed new lower statement:
+
+**(FC1)** `L >= x (1-h)^2`.
+
+Consequently
+
+**(FC2)** `h >= g(x) = 2x/[1+2x+sqrt(1+4x)] >= kappa x`,
+
+where `kappa=(3-sqrt(5))/2`, with `g(0)=0`. These statements hold for every chosen A order and every allowed positive pair a,b. No graph architecture, degree bound, spectral gap, critical exponent, or reverse prediction theorem is used.
+
+The function g is the smaller solution of `h=x(1-h)^2`; its rationalized formula avoids division by x at zero. `g(x)/x` decreases on [0,1], attaining kappa at x=1. Nontrivial disjoint sources on a finite-coupling graph actually have x<1, but [0,1] is the convenient closed range for all limits.
+
+## Terminal convention
+
+For the proof only, also delete the successful component before ending the exploration. This does not change the reached trial set, q_i, C, L, or h. It merely supplies a final induced graph `D_fin`. On a complete failure all A vertices are gone; on success some B vertices may now be gone as well. Every source array is automatically restricted to the current domain, with covariance extended by zero at absent vertices.
+
+This convention is essential. Stopping just before deletion of the successful component would leave a last covariance increment outside the telescoping sum.
+
+## One-component covariance identity
+
+For any current remaining graph D and root t, the exact HP15b–c singleton clearing identity is
+
+`G_D(u,v)-E_D^{00}G_{D\C_t}(u,v)=G_D(u,t)G_D(t,v)`.
+
+It includes absent endpoints through zero extension and repeated labels. It is proved by full component factorization and ordinary current switching, not by a graph-monotonicity assumption for covariance matrices.
+
+At every reached trial the conditional current law on D_i is two fresh independent vacuums. Define `F_{a,D}(t)=sum_u a_u G_D(t,u)` and similarly for b. The identity gives exact predictable covariance losses
+
+**(FC3)** `E[P(D_i)-P(D_i\C_i) | past]=F_{a,D_i}(t_i)F_{b,D_i}(t_i)`,
+
+where `P(D)=a^T G_D b`, and
+
+**(FC4)** `E[V_a(D_i)-V_a(D_i\C_i) | past]=F_{a,D_i}(t_i)^2`.
+
+There are at most |A| trials, so finite optional telescoping uses no integrability theorem beyond finite sums.
+
+## Cross-potential retained on success
+
+Nonnegative source coefficients and entrywise GKS give `0<=P(D_fin)<=P(H)`. On complete failure `P(D_fin)=0`, because no A vertex remains. Therefore
+
+`E P(D_fin)<=h P`.
+
+Telescoping FC3 gives
+
+**(FC5)** `(1-h)P <= E sum_reached F_{a,D_i}(t_i)F_{b,D_i}(t_i)`.
+
+Telescoping FC4 and positive semidefiniteness of the remaining covariance give
+
+**(FC6)** `E sum_reached F_{a,D_i}(t_i)^2 <= V_a`.
+
+FC6 does not require pathwise PSD monotonicity; the conditional identity and nonnegative final variance suffice. FC5 does require the nonnegative source convention for the pathwise cross-potential comparison.
+
+## Projection pays the other side
+
+Before a reached trial all B vertices are present. Let `v_i` be the L2 projection of sigma_ti onto the linear span of the B spins under the actual D_i spin law. Then `||v_i||^2=q_i`, and `X_b` belongs to that span. Hence
+
+`F_{b,D_i}(t_i)^2=<v_i,X_b>^2 <=q_i V_b(D_i)`.
+
+Nonnegative b and entrywise GKS give `V_b(D_i)<=V_b(H)`. Thus
+
+**(FC7)** `E sum_reached F_{b,D_i}(t_i)^2 <= V_b L`.
+
+Apply Cauchy–Schwarz to the finite measure on pairs (current realization, reached trial): by FC5–7,
+
+`(1-h)P <= sqrt[V_a V_b L]`.
+
+Squaring proves FC1. Combining FC1 with FH's L<=h and solving the quadratic yields FC2.
+
+## Original NS average
+
+At the fixed NS experiment, retain the original ordered pair-pair density with denominator V_w^2. Condition only on its genuine synchronous stopping record and queried padding. On an already connected record h=1 and C=1. On a disjoint record, H is the actual common edge-deleted graph and A=T_-, B=T_+ are its marked port sets.
+
+Choose any nonnegative finite a(alpha,xi), b(alpha,xi) supported on these ports, measurable before the remaining vacuum currents are sampled. On the disjoint branch define x from that actual H covariance. On the already joined branch set x=1. These conventions retain every physical repeated label and the empty-query branch.
+
+NS gives `delta_w=E_original h`. Recordwise FC2 therefore gives
+
+**(FC8)** `delta_w >= E_original g(x) >= kappa E_original x`.
+
+Equivalently, for any `u in (0,1]`,
+
+`delta_w >= g(u) P_original(x>=u)`.
+
+Thus a positive original-probability event carrying a nondegenerate correlation ratio suffices for a positive Binder amplitude. It is not supplied by the present algebra. Neither collision-conditioned probabilities nor independently augmented port laws may be used in that event. In particular, no `1/delta_w` appears in its definition.
+
+One may optimize x over nonzero nonnegative rational vectors on the finite ports; the supremum is measurable and remains in [0,1]. Equivalently, define the optimal positive two-port correlation on each finite residual graph. The finite theorem applies to each vector pair, so the pointwise supremum is legitimate. This is not an order chosen after reading the remainder.
+
+## Fixed-source and critical passage
+
+The candidate uses only bounded x and h after the finite proof. Therefore NS's already retained fixed-source total-variation localization and pointwise convergence of finite residual covariance matrices pass FC8 at each fixed source tuple, followed by finite-source mixture. For the original Gaussian w_R, take the free outer limit first at each fixed finite source cutoff, then remove the cutoff at fixed real R, exactly as NS21–23. Only afterward vary R. No new unbounded-core UI is required for FC8.
+
+For an optimized x, take a fixed rational pair on a fixed finite record first; the countable supremum can be defined directly in the limiting graph. Boundedness and finite-record truncation then pass its expectation under the same NS source mechanism. The entire historical infinite current localization chain remains inherited, not newly reproved here.
+
+This supplies `delta_R>=kappa E_original x_R` at every fixed real R for that original source. It does not prove a positive liminf for either side, a native lower-energy theorem, or ordinary-fold Gamma positivity.
+
+## Relation to the stronger question
+
+FC2 does not establish the more attractive `h>=rho^2`. The derivation loses both the successful residual cross-potential and a global Cauchy–Schwarz step; controlling their interaction may improve the constant. It is also distinct from a proposed universal singleton `p_t(B)<=2q_t(B)` or `p_t(B)<=2e_t(B)`. The latter are inverse comparisons, while FC2 is a lower bound for two-set hitting from an ordinary spin correlation ratio.
+
+The next finite investigation is to test `h>=rho^2` and the two singleton reverse comparisons on genuine cyclic ferromagnets using exact spin partitions and exact double-vacuum component weights. Numerical support does not prove any graph-uniform theorem; a finite counterexample would only limit the proposed general comparison, not refute the critical cubic original target.

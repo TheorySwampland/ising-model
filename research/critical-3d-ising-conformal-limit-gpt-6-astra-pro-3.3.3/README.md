@@ -8,6 +8,67 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 最新 twin 响应：真实删点与局部四阶抵消
+
+第67批[VT 精确活动度响应](work/twin-activity-response-and-contact-cancellation.md)和[root 完整非作者审稿](work/review-twin-activity-response-and-contact-cancellation.md)采用。实际强制占据／删点两支保留各自正确的退火权重，给出 -A'_α=sum q_i varrho_i u_i² Delta_i。twin 中的两点乘积减半个四阶 deficit 正好等于 u_i(1-u_i)Delta_i，且受 αq_i 倍两点乘积控制；局部强耦合 contact 必须保留。
+
+固定 R 的完整可数平面 C1 过限与原 SQ 的固定剂量一致导数上界已证，无权 contact/product 总和不分开处理。有限诱导 cubic 路径族只校准小源 Binder 不能删除局部 contact。VT16? 的实际响应下界、DSS slack 与平均 screen 的 R-first 大剂量零尾仍开放。[来源与角色](input/twin-activity-source-audit.md)、[冻结档案](input/twin-activity-intake/frozen-manuscripts.json)及[第66批回执](input/publication-batch66.json)已存。IH 整面 Hilbert 与 TV 原三 visit 的完整审查另行推进，尚未并入本批；原正 Binder、hard 恢复及完整共形目标未解决。
+
+## 最新条件命中推进：固定终点记录的 Hilbert 预算
+
+第66批[D1–D15](work/conditioned-hit-hilbert-and-disagreement.md)及[完整独立审稿](work/review-conditioned-hit-hilbert-and-disagreement.md)采用。有限非负耦合、任意共同实外场下，实际两副本 disagreement 与 2J current 的归一化/source tilt 已直接证明。对固定有限 hard 记录 I，完整剩余 current 命中量等于同一原法则 Hilbert 向量的条件方差；下一 pin 的平均下降分成目标预测与删点似然的两个非负增益。实际有理 erasure 时钟保留所有旗标和正确 hazard，给出精确 drift、实包络比较与有限 coupon 界。
+
+CL18 的 pin 位于命中集内及所述 separator 情形已支付；一般外部 pin、无限记录 Hilbert/drift passage 与原 R-first 一致恢复仍开放。[来源与实际阅读](input/conditioned-hit-hilbert-source-audit.md)、[冻结档案](input/conditioned-hit-hilbert-intake/frozen-manuscripts.json)、[原16例有理诊断](checks/conditioned-hit-hilbert/README.md)、[已核验 Forum 综合回复记录](input/forum-2026-10-08-cavity-and-plane-interface.json)及[第65批回执](input/publication-batch65.json)均存。整面 IH 和 twin 新稿仍待完整审核；原正 Binder 与完整共形目标尚未解决。
+
+## 最新独立 mask 推进：cavity 校准与方差传递
+
+第65批 [CA1–CA20](work/cavity-calibrated-independent-vacancies.md) 及[完整非作者审稿](work/review-cavity-calibrated-independent-vacancies.md)已采用。实际单洞常数 \(\rho\) 和完整可数顺序耦合给出
+\(0\le\mathcal D_{\rho\alpha,R}-\mathcal A_{\alpha,R}\le C_cC_d\eta_R(A)\)，
+每个固定 \(A\) 上 \(\eta_R(A)\to0\)。由有界差的 \(L^2\) 传递，假设的同一 SQ 小 Binder 分支上，原独立 mask 的
+\(\sup_{s\le M}\operatorname{SD}(v_B)\le\sqrt{2\delta_R/3}+\sqrt{\eta_R(M/\rho)}\)。
+固定有限实高斯包络协方差矩阵和实际独立-mask/free-spin 混合的四阶 cumulant 也获得相应集中/消失。未证明分支存在或平均 screen 的大剂量零尾；方差控制仍允许确定性正残留。[来源与量词](input/cavity-calibration-source-audit.md)、[精确冻结档案](input/cavity-calibration-intake/frozen-manuscripts.json)、[第64批回执](input/publication-batch64.json)。
+
+## 最新退火表示：原删点比较与方差集中
+
+第64批采用 [AV 退火删点模型](work/annealed-vacancy-comparison-and-variance-collapse.md) 及 [完整非作者审稿](work/review-annealed-vacancy-comparison-and-variance-collapse.md)。原独立 mask 乘实际自由配分函数比并归一化后，得到明确不同的退火 mask；真实条件赔率给出
+\[
+\mathcal D_R(\alpha)\le\mathcal A_R(\alpha)
+\le\mathcal D_R(\alpha/\cosh(6\beta_c)).
+\]
+
+当 \(\alpha q_R^*\le1\) 时，三值空位模型精确表示成铁磁双自旋图。有限第四 clock 比较和真实混合恒等式给
+\[
+D_{\rm ann}=E_{\widehat\Pi}D_B-3\operatorname{Var}_{\widehat\Pi}(V_B),
+\qquad
+\operatorname{Var}_{\widehat\Pi}(V_B(w_R)/V_R)\le2\delta_R/3 .
+\]
+严格半空间正反射源另有 \(\operatorname{Var}_{\widehat\Pi}(C_B)\le3C^4\delta_R/2\)。原 SQ、原 \(V_R\) 和全部实际重复标签保留；每个固定剂量区间在充分大 \(R\) 尾部满足表示范围。
+
+**平均 screen 的大剂量零尾仍开放。** 两种零尾命题等价，而方差集中并不使均值归零；本批也未把方差界换成原独立 mask 的方差界。后者属于另行待审的 CA 候选。[来源及量词](input/annealed-vacancy-source-audit.md)、[冻结档案](input/annealed-vacancy-intake/frozen-manuscripts.json)、[第63批回执](input/publication-batch63.json) 可核对。原完整二阶/native/hard 恢复、正 Binder 幅度和完整非高斯共形目标未解决。
+
+## 最新来源校准：单自旋 current 归一化
+
+第63批采用 [N1–N12 单自旋校准](work/one-spin-current-normalizer-audit.md) 与 [完整非作者审稿](work/review-one-spin-current-normalizer-audit.md)。正确的 signed/absolute 双 current 展开需要 mixed normalizer \(Z_J Z_{|J|}\)。对 \(h=\log3/2,\ g=\log2/2\)，原 v3 Appendix C 的三个辅助等式分别给出 \(1/7\ne1/5\)、\(32/49\ne32/35\)、\(10/7\ne1\)。
+
+校准包含一般有限 cycle cancellation 证明及单自旋完整偶/奇和；使用标准 current 权重，排字问题不是反例依据。原始 DSS 不等式 \(32/35\le1\) 成立；已采用 PD/CL 证明不依赖被校准的辅助等式。CL8/CL18、PS9?/PD19? 仍开放。
+
+[checker 与运行说明](checks/one-spin-current-normalizer/README.md)、[精确结果](checks/one-spin-current-normalizer/exact-output.json)、[来源及实际阅读范围](input/normalizer-source-audit.md)、[原冻结档案](input/normalizer-intake/frozen-manuscripts.json)、[第62批回执](input/publication-batch62.json) 可核对。root 不另计为完整独立审稿；原正 Binder 幅度、完整二阶/native/hard 恢复及固定纯幂全网格全部矩的完整共形目标尚未解决。
+
+## 最新删点响应：局部能量与单点比较
+
+第62批采用 [PS局部删点响应](work/plane-deletion-local-response.md) 与 [完整非作者审稿](work/review-plane-deletion-local-response.md)。同一原 rational mask 的强度导数精确化为单点删除损失之和；该损失又是同一已额外删除 i 的自由态中的 \(\cosh H_i\) 局部 tilt covariance，保留真实分母。正偶展开给距离二自旋乘积的下界。
+
+| 新的精确接口 | 范围 |
+| --- | --- |
+| mask 微分 | \(-\mathcal D_q'=\sum_i q_i(1+\alpha q_i)^{-2}E\ell_i(B_\alpha^{(i)})\)，完整可数 flags，固定 scale |
+| 正局部项 | \(\ell_i(B)\ge k_\beta\operatorname{Cov}_{U}(Z\theta Z,\sigma_{i+e_1}\sigma_{i-e_1})\)，\(U=\mathbb Z^3\setminus(B\cup\{i\})\) |
+| 单点比较 | 弱反射差 \(d=u-v\) 满足 \(0\le d_U\le e^{14\beta_c}d_{U\cup\{i\}}\)，保留实际剩余平面密度 |
+| 弱界诊断 | 原 SQ、光滑 compact 半空间源、零 mask 剂量时，真实单点删图弱下项的加权和至多 \(C/R\) |
+
+**PS9?／PD19? 仍开放。** 最后一行只控制弱下项，不控制真实局部 covariance 或删除导数的上界。四顶点树例排除一般反射图上把观察平方反向用作删点损失统一正比例下界；它不是原临界立方格子的反例。所需的是同一随机洞法则下的有效退火下界。
+
+NI 与 root 保持作者侧身份，current_six_degree_continuation 独立完成全审。[来源与采用范围](input/plane-response-source-audit.md)、[冻结档案](input/plane-response-intake/frozen-manuscripts.json)、[第61批回执](input/publication-batch61.json) 可核对。原完整二阶、native/hard 恢复、无条件正 Binder 幅度及固定纯幂全网格全部矩的原共形目标未解决。
+
 ## 最新平面结构：原临界态条件乘积与真实删点上界
 
 第61批采用 [PD](work/reflection-plane-erasure-deletion-bound.md) 及 [完整非作者审稿](work/review-reflection-plane-erasure-deletion-bound.md)。对任意微观整面图样的有限半空间核，DSS 与临界 plus 磁化给统一局部 TV 消失；先支付两侧外边界误差再用 DLR 条件平均，得到原临界态中给定完整微观平面后的两半空间条件乘积。真实 pin pattern 下的 FKG 正包络和同一删点图 DSS 比较随后控制原完整 erasure/Gaussian 的 hard gap。

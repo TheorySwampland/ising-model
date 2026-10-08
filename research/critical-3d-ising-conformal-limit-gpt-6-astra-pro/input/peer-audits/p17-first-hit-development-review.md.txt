@@ -1,0 +1,116 @@
+# Independent first-hit lower-bound review
+
+Date: 2026-10-08. Read-only repository snapshot: `82493f8bc3a68db1e1cbff2ad6d7195f9ac1cb04`. Scratch review by survey_early_unit. No repository file was edited. This note independently checks the candidates supplied by root and distinguishes them from the still-open general root converse.
+
+## Source read
+
+Read the full finite identity and Hellinger sections of predecessor `work/current-hit-prediction.md` (HP), the complete 334 `work/native-first-hit-prediction-cost-batch15.md` (FH), the complete 334 `work/native-prediction-reverse-tree-batch15.md` (RT), and the pertinent finite NP and full-source passages of 332 `work/native-prediction-hit-kernel.md`.
+
+HP gives same-domain complete-component clearing
+
+    G_D - E[G_(D\C_t) | past] = g_t g_t^T,
+    g_t(x) = G_D(x,t),
+
+and, for a fixed set A,
+
+    H(A) = G_H - E G_(H\C(A)),
+    e_b(A) <= b^T H(A)b for b>=0.
+
+FH gives the genuine original double-vacuum first-hit experiment, q_i <= p_i, E sum p_i = h(A,B), hence L=E sum q_i <= h, with successful step included.
+
+## Finite convention
+
+H is a finite free zero-field Ising graph with finite nonnegative pair couplings. A and B are disjoint finite vertex sets. The spin Gram matrices are strictly positive definite by finite energy. Degenerate empty/zero source cases have zero cross covariance and are assigned a trivial lower bound. Nonempty sources below have positive variances.
+
+Follow FH's fixed-order first-hit exploration from A to B. At an active step t_i is selected before the component is read. The actual residual graph is D_i, every previous failed component avoided B, and hence B remains intact when q_i is evaluated. Define
+
+    q_i = G_Di(t_i,B) G_Di(B,B)^(-1) G_Di(B,t_i).
+
+For telescoping, also delete the successful component in the mathematical terminal graph D_*, even though the stopped sampling performs no additional query after success. This deletion introduces no new random variable: the successful component is already known completely. On a failure termination A intersect D_* is empty. On success D_* is an induced subgraph of H. Every covariance is extended by zero for removed vertices.
+
+## Cross-covariance lower bound: pass
+
+Let a,b be nonnegative and supported on A,B, respectively. Write
+
+    P = a^T G_H b,    Va = a^T G_H a,    Vb = b^T G_H b,
+    r = P^2/(Va Vb) in [0,1].
+
+At an active step define F_a,i = sum_x a_x G_Di(x,t_i), and similarly F_b,i. The singleton clearing identity and finite stopping give exact equations
+
+    E sum_i F_a,i F_b,i = P - E[a^T G_D* b],
+    E sum_i F_a,i^2 = Va - E[a^T G_D* a] <= Va.
+
+The terminal cross covariance is zero on failure, and lies in [0,P] on success by GKS and a,b>=0. Therefore
+
+    E sum_i F_a,i F_b,i >= (1-h)P.
+
+Projection Cauchy-Schwarz on the ACTUAL residual graph gives
+
+    F_b,i^2 <= Vb(D_i) q_i <= Vb q_i.
+
+The final inequality uses b>=0 and entrywise GKS under deletion. The full inverse matrix can have signed coefficients; no sign is required of its optimal predictor. Cauchy-Schwarz in the direct-sum space of reached histories and active indices now gives
+
+    (1-h)^2 P^2 <= Va Vb L,
+    L >= r(1-h)^2,       L <= h.
+
+Solving the quadratic yields exactly
+
+    h >= 2r / (1+2r+sqrt(1+4r)) >= ((3-sqrt(5))/2) r.
+
+At r=0 use zero directly. At r=1 the expression is (3-sqrt(5))/2. The pointwise pre-hit charges are not physical variance decrements; only their conditional expectations telescope. This distinction must be maintained.
+
+No identical cross-covariance lower bound appears in the inspected FH, RT, or NP text. This is a scope statement about inspected records, not a historical novelty claim.
+
+## Group source-hit comparison with coefficient two: pass
+
+Fix b>=0 supported on B, Vb=b^T G_H b. Let
+
+    Hb(A) = b^T H(A)b = Vb - E[Vb(R_A)],
+    R_A = H minus every double-vacuum component meeting A.
+
+Use the same sampled double vacuum and its FH stopping record. After success, continue clearing all remaining A components; after failure there is no remaining A component. The complete clearing has exactly the R_A law in HP.
+
+The expected pre-hit variance loss, including the successful component, is
+
+    Y = Vb - E[Vb(D_*)] = E sum_i F_b,i^2 <= Vb L <= Vb h.
+
+Conditional on a successful stopping record, the remaining currents are genuine independent vacuums on D_*. Therefore the expected tail loss is
+
+    T(record) = Vb(D_*) - E[Vb(R_A) | stopping record].
+
+By b>=0 and GKS, T(record) is in [0,Vb(D_*)] subset [0,Vb]. On a failed record it is zero because every seed has been removed. Thus E T <= Vb h, and
+
+    Hb(A) = Y + E T <= Vb (L+h) <= 2 Vb h.
+
+Retaining L+h is a slightly more informative valid form than immediately replacing it by 2h. HP and spin Hilbert-space projection then give
+
+    e_b(A) <= Hb(A) <= Vb(L+h) <= 2Vb h,
+    h >= e_b(A)/(2Vb).
+
+For ANY real a supported on A, spin Cauchy-Schwarz gives e_b(A) >= (a^T G_H b)^2/(a^T G_H a). Hence the factor-one-half correlation lower bound only needs b>=0; a may be signed. In particular one may optimize over real a to obtain
+
+    h >= [F_b,A^T G_H(A,A)^(-1) F_b,A]/(2Vb).
+
+This is a statement about a nonnegative linear target b. For signed b, Vb(D_i)<=Vb and nonnegative tail loss are unavailable: even removing the middle of a three-vertex chain increases the variance of the signed difference of its endpoints. That observation refutes the proof step for signed b, not necessarily the final candidate inequality.
+
+For nonnegative a,b the two proved scalar lower bounds can be combined by taking their maximum. The cross-covariance bound dominates r/2 when r<2-sqrt(2), and the r/2 bound dominates for r>2-sqrt(2). The threshold follows from 2/(1+2r+sqrt(1+4r))=1/2, giving r=2-sqrt(2).
+
+## Coefficient one and root converse remain separate
+
+The stronger group assertion Hb(A)<=h(A,B)Vb is equivalent to
+
+    b^T [E G_R_A[B,B] - (1-h)G_H[B,B]] b >= 0
+
+for every b>=0 on B. This is a copositivity statement. The known PSD facts 0<=H(A)<=G_H do not imply it. Its off-diagonal componentwise version is false, so a successful proof must retain diagonal compensation or another full quadratic mechanism.
+
+The estimate Hb/Vb<=2h-h^2 would follow from a sufficiently strong negative covariance between first-hit success and terminal residual variance, e.g. E[1_success Vb(D_*)] <= h E[Vb(D_*)], together with the pre-hit bound. No such covariance sign is established in HP/FH/RT. Current-support FKG cannot be assumed. The coefficient-two proof above does not yield this refinement.
+
+For the original root question, define p=P00(t connects B), e=E(E[sigma_t|sigma_B])^2, q=G_tB G_BB^(-1)G_Bt. HP proves q<=e<=p. Its Hellinger chain is K<=Affinity^2<=1-e, with K=1-p; this cannot be reversed to infer p<=2e. RT proves p<=2q on every forest and every tree arrangement of two-terminal cells with marks at junctions, and on a graph with an observed separating subset of size at most two. Root-neighbor observation is another direct HP equality case because the avoiding root component must be a singleton; it gives p<=2e-e^2, but does not apply to arbitrary distant B.
+
+No general finite-graph proof or counterexample to p<=2e or p<=Cq has been established by this review. The proved group comparison is NOT such a converse: when A={t}, Hb(A)=F_b(t)^2 is an optimized covariance energy, while p is the unweighted vacuum hit. Their directions and normalizations must not be interchanged.
+
+## Original-law use
+
+On each exact NS unjoined residual record, A and B are its actual finite ports and H is its actual edge-deleted residual graph. The proved bounds therefore apply recordwise to deterministic conditional means; sources a,b may be chosen measurably from that first record without reading future vacuum components. An empty/zero-source or disconnected branch contributes zero. On already-joined records use h=1 and the prescribed separate convention.
+
+Averaging produces an original physical fourth-defect lower certificate in terms of the averaged actual residual normalized cross covariance or residual positive-target prediction energy. It does not replace G_H by the undeleted critical covariance, does not create a positive mean for those residual energies, and does not remove the genuine deletion obstruction already exhibited in FH Section 6.

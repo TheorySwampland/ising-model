@@ -1,0 +1,223 @@
+{
+  "stage": "pre-review author completion",
+  "manuscript_v1": "# Three-pin response and the squared fourth-defect energy\n\nResearch date: 2026-10-08 UTC. Unit Ising 3.3.5. Author: root. This is a continuation of the original critical spin-law problem. The peer Ising 3.3.2 TP manuscript supplies the infinitesimal complete-erasure observable and its exact three-spin projection. The peer Ising 3.3.3 SQ/SB work supplies the fixed scale sequence, spatial envelope and weak-L4 fourth-defect estimate. Their mechanisms are credited below. This manuscript adds the conditional-regression identity, a quantitative identification of the observable with the positive squared fourth defect, and localization of that square. It supplies no positive amplitude floor.\n\n## 1. Objects, scale input and conclusions\n\nUse the prescribed infinite-volume critical free zero-field nearest-neighbor Ising state on Z3. All site sums below refer to this same state. At a Gaussian width R put\n\\[\n\\begin{gathered}\nw_x=e^{-|x|_2^2/(2R^2)},\\quad W=\\sum_xw_x,\\quad\nX=\\sum_xw_x\\sigma_x,\\quad F_i=E[X\\sigma_i],\\\\\n\\lambda=F_0,\\quad V=EX^2,\\quad r=V/(\\lambda W),\\\\\nU(x,i,j,k)=-\\kappa_4(\\sigma_x,\\sigma_i,\\sigma_j,\\sigma_k)\\ge0,\\quad\nU_X(i,j,k)=\\sum_xw_xU(x,i,j,k),\\\\\nD=-\\kappa_4(X)=2\\delta_R V^2,\\quad\n\\nu_R(i)=w_i/W,\\quad Z_R(i,j,k)=WU_X(i,j,k)/\\lambda^2 .\n\\end{gathered}\n\\tag{TE1}\n\\]\nThe source is the full positive summable Gaussian, including every tail site. Repeated physical labels remain in U, D and Z. The probability measure \\(\\nu_R^{\\otimes3}\\) is a deterministic summation device; it is not an independent-spin law.\n\nTake precisely the pre-existing SQ radii \\(R_j=\\lfloor n_j/16\\rfloor\\), with their one fixed quasirecord constant, removing repetitions and a finite initial part. The inputs reconstructed in SB5–SB16 and our PT21–PT24 are\n\\[\n\\begin{gathered}\nW\\asymp R^3,\\quad cR^{3/2}\\le\\lambda\\le CR^2,\\quad\n0\\le F_i\\le\\lambda,\\quad c\\le r\\le1,\\\\\nG(x)\\le C/(1+|x|_\\infty),\\quad\n\\sup_i\\sum_jw_jG(i-j)^2\\le CR,\\\\\n\\frac W\\lambda G(x)\\le C\\max\\{1,[R/(1+|x|_\\infty)]^{3/2}\\},\\\\\n\\frac{\\chi_m}{\\lambda}\\le C[(m+1)/(R+1)]^{3/2}\n\\quad(0\\le m\\le R),\\qquad\n\\chi_m=\\sum_{|x|_\\infty\\le m}G(x).\n\\end{gathered}\n\\tag{TE2}\n\\]\nEvery constant in a scale estimate refers to this one sequence. No intersection with another set of records is taken.\n\nFor a distinct unordered triple \\(T=\\{i,j,k\\}\\), let \\(P_T\\) be the complete linear spin projection, and define\n\\[\n\\Delta_T=\\|E[X\\mid\\sigma_T]\\|_2^2-\\|P_TX\\|_2^2,\\qquad\nK_3(R)=\\frac1{\\lambda^3V}\\sum_{i<j<k}w_iw_jw_k\\Delta_{\\{i,j,k\\}}.\n\\tag{TE3}\n\\]\nThe peer TP theorem identifies \\(K_3=\\lim_{\\alpha\\downarrow0}A_E(R,\\alpha)\\) for the original rational independent mask, at each fixed R. Its exact finite-strength error is\n\\(-\\alpha(W/\\lambda)^4/6\\le A_E-K_3\\le\\alpha(W/\\lambda)^4/24\\).\nThat identification and the complete-erasure experiment are inherited; they are not reproved as a new result here.\n\nDefine the all-ordered-label squared fourth energy\n\\[\nJ_3(R)=\\frac1{6\\lambda^3 V}\\sum_{i,j,k}w_iw_jw_kU_X(i,j,k)^2\n       =\\frac1{6r}\\int Z_R^2\\,d\\nu_R^{\\otimes3}.\n\\tag{TE4}\n\\]\nThe factor six is essential: K uses each distinct unordered triple once; J includes every ordered triple and every feature collision.\n\nThe main quantitative comparison is\n\\[\n\\boxed{\\quad\nJ_3-C\\{\\delta_R^{1/3}R^{-1/2}+R^{-3/2}\\}\n\\ \\le K_3\\le J_3+CR^{-1}.\n\\quad}\n\\tag{TE5}\n\\]\nIn particular\n\\[\n|K_3-J_3|\\le C\\{\\delta_R^{1/3}R^{-1/2}+R^{-1}\\}\\longrightarrow0,\\qquad\n\\frac23r^3\\delta_R^2\\le J_3\\le C\\delta_R^{2/3}.\n\\tag{TE6}\n\\]\nThe upper side of TE5 uses positivity of the actual three-pin regression correction. It does not assume a sign of the cubic conditional coefficient.\n\nThere is also a uniform localization statement. Write \\(Z_R^{\\rm cut}\\) for Z with its hidden source leg restricted to\n\\[\n|x|_\\infty\\le MR,\\qquad\n\\min_{\\ell\\in\\{i,j,k\\}}|x-\\ell|_\\infty>\\varepsilon R.\n\\]\nFor \\(M\\ge1\\), \\(0<\\varepsilon\\le1\\),\n\\[\n\\begin{gathered}\n\\int (Z_R-Z_R^{\\rm cut})^2\\,d\\nu_R^3\n \\le C\\{(\\varepsilon+R^{-1})+e^{-cM^2}\\},\\\\\n\\int_{\\min_{\\ell\\ne m}|i_\\ell-i_m|_\\infty\\le\\varepsilon R}\n Z_R^2\\,d\\nu_R^3\n \\le C(\\varepsilon+R^{-1})^{3/2},\\\\\n\\int_{\\max_\\ell|i_\\ell|_\\infty>MR}Z_R^2\\,d\\nu_R^3\n \\le Ce^{-cM^2}.\n\\end{gathered}\n\\tag{TE7}\n\\]\nThus the square has no hidden mass at a feature collision or spatial infinity, and removing collisions of the integrated source leg is small in its actual L2 norm. These are properties of the original deterministic coefficients, not a hypothesized continuum law.\n\n## 2. Three-pin regression is a conditional covariance average\n\nFirst work on a finite zero-field pair-ferromagnetic graph H. Assume the incident coupling sum is at most \\(J_*\\), and use a nonnegative source \\(X=\\sum_xw_x\\sigma_x\\). For the cubic application \\(J_*=6\\beta_c\\). Put\n\\[\nG_T=(E\\sigma_\\ell\\sigma_m)_{\\ell,m\\in T},\\qquad\nb=G_T^{-1}F_T .\n\\]\nFinite energy makes this inverse well defined. Fix \\(i\\in T\\), and let \\(S=T\\setminus\\{i\\}=\\{j,k\\}\\).\nUnder simultaneous spin flip, \\(E[X\\mid\\sigma_S]\\) and\n\\(E[\\sigma_i\\mid\\sigma_S]\\) are odd functions of two binary variables.\nEvery such function is exactly a linear combination of \\(\\sigma_j,\\sigma_k\\).\nConsequently the Frisch–Waugh residual calculation is exact:\n\\[\n\\boxed{\\quad\nb_i=\n\\frac{E\\{\\operatorname{Cov}(X,\\sigma_i\\mid\\sigma_j,\\sigma_k)\\}}\n     {E\\{\\operatorname{Var}(\\sigma_i\\mid\\sigma_j,\\sigma_k)\\}}.\n\\quad}\n\\tag{TE8}\n\\]\nThe denominator is positive. This step would not follow merely from spin-flip symmetry after conditioning three or more other spins.\n\nFor a specified sign pair \\(s=(s_j,s_k)\\), put\n\\[\na_i(s)=\\frac12\\{E[X\\mid\\sigma_i=+1,\\sigma_S=s]\n                    -E[X\\mid\\sigma_i=-1,\\sigma_S=s]\\},\\qquad\nv_i(s)=\\operatorname{Var}(\\sigma_i\\mid\\sigma_S=s).\n\\]\nFor a binary variable, conditional covariance divided by conditional variance is exactly this half jump. Hence \\(b_i=E[v_i a_i]/E[v_i]\\). Conditioning the two spins produces an Ising model on \\(H\\setminus S\\) with possibly signed fields. The FKG inequality remains valid for these fixed fields. Since the remaining coefficients of X are nonnegative,\n\\[\na_i(s)\\ge w_i.\n\\]\nFor the other side, apply Ding–Song–Sun Theorem 1.1 to that same deleted graph, with its induced signed background and an infinite observation field only at i. Spin-flip symmetry in the zero-background comparison identifies its half jump at x with \\(G_{H\\setminus S}(x,i)\\). Thus\n\\[\nw_i\\le a_i(s)\\le F_i^{H\\setminus S}:=\n \\sum_{x\\notin S}w_xG_{H\\setminus S}(x,i).\n\\]\nZero-field ferromagnetic edge/vertex deletion decreases these correlations, so\n\\[\n\\boxed{\\quad\nw_i\\le b_i\\le F_i^{H\\setminus S}\\le F_i.\n\\quad}\n\\tag{TE9}\n\\]\nThe two source terms at pinned sites are constants and disappear from the half jump; they are not inadvertently reintroduced in the deleted-domain response. The source term at i contributes exactly \\(w_i\\).\n\nOnly the last uniform normalizer \\(F_i\\le\\lambda\\) is specific to the full critical Gaussian source. TE8–TE9 hold for any nonnegative finite source on the indicated finite graph. We do not infer a sign for larger-mask regression coefficients, an inverse-covariance M-matrix theorem, or monotonicity of nonlinear prediction under deletion.\n\n## 3. Exact physical background contrast\n\nSpin flip implies \\(a_i(s)=a_i(-s)\\); hence it depends on the two-spin product \\(\\tau=s_js_k\\). Write its two values as \\(a_+,a_-\\), and define\n\\[\nd_\\pm=P(\\sigma_j\\sigma_k=\\pm1)\\,v_i(\\sigma_j\\sigma_k=\\pm1),\n\\qquad d=d_++d_->0 .\n\\tag{TE10}\n\\]\nThe conditional variance has the same spin-flip invariance. If\n\\(p=G_{ij},q=G_{ik},s=G_{jk}\\), then\n\\[\nm_\\pm=\\frac{p\\pm q}{1\\pm s},\\qquad\nd_\\pm=\\frac{1\\pm s}{2}(1-m_\\pm^2),\\qquad\nb_i=\\frac{d_+a_++d_-a_-}{d}.\n\\tag{TE11}\n\\]\nHere \\(m_\\pm\\) is the mean at i when \\(\\sigma_j=+1,\\sigma_k=\\pm1\\); the two-spin marginal gives these formulas directly. All denominators are positive by finite energy.\n\nLet \\(U_i=\\sigma_i-E[\\sigma_i\\mid\\sigma_S]\\).\nFirst removing the two-spin conditional mean from \\(E[X\\mid\\sigma_T]\\) leaves \\(a_i(\\tau)U_i\\).\nThe remaining projection onto the i direction removes \\(b_iU_i\\).\nTherefore the entire three-pin nonlinear gain is\n\\[\n\\boxed{\\quad\n\\Delta_T=\\frac{d_+d_-}{d}(a_+-a_-)^2.\n\\quad}\n\\tag{TE12}\n\\]\nThis is an exact equality with the complete linear subtraction.\n\nFor comparison with TP, put\n\\[\nt_T=(G_{jk},G_{ik},G_{ij})^{\\mathsf T},\\quad\nH_T=\\sigma_i\\sigma_j\\sigma_k-t_T^{\\mathsf T}G_T^{-1}\\sigma_T,\\quad\n\\rho_T=EH_T^2,\\quad h_T=E[XH_T].\n\\]\nThe residual of the cubic product after the first two spins is \\(\\tau U_i\\).\nSubtracting its last linear projection gives\n\\[\nH_T=\\left(\\tau-\\frac{d_+-d_-}{d}\\right)U_i,\\qquad\n\\rho_T=\\frac{4d_+d_-}{d},\\qquad\nh_T=\\frac{\\rho_T}{2}(a_+-a_-),\\qquad\n\\Delta_T=h_T^2/\\rho_T .\n\\tag{TE13}\n\\]\nIn particular TE12 does not presume that aligned backgrounds have a larger or smaller half jump. The inequalities \\(w_i\\le a_\\pm\\le F_i^{H\\setminus S}\\) do not compare \\(a_+\\) to \\(a_-\\). That sign question is left open here.\n\n## 4. Finite energy and the exact fourth correction\n\nLet \\(\\epsilon_*=(1+e^{2J_*})^{-1}\\) and \\(k_*=8\\epsilon_*^3\\).\nEach three-spin marginal atom has probability at least \\(\\epsilon_*^3\\), by successive conditioning. The four odd monomials are orthonormal under the uniform three-spin law. Their actual Gram matrix is at least \\(k_*I\\). Consequently\n\\[\nG_T\\succeq k_*I,\\qquad k_*\\le\\rho_T\\le1,\\qquad\n0\\le\\rho_T^{-1}-1\n \\le k_*^{-2}\\{G_{ij}^2+G_{ik}^2+G_{jk}^2\\}.\n\\tag{TE14}\n\\]\nThe last statement uses \\(1-\\rho=t_T^{\\mathsf T}G_T^{-1}t_T\\) before dividing by \\(\\rho\\).\n\nExpanding the three Wick pairings and using \\(b^{\\mathsf T}G_T=F_T^{\\mathsf T}\\) gives the inherited TP identity\n\\[\nh_T=-U_X(i,j,k)+C_T,\\qquad\nC_T=2\\sum_{\\ell\\in T}b_\\ell\n          G_{\\ell,m(\\ell)}G_{\\ell,n(\\ell)}\\ge0.\n\\tag{TE15}\n\\]\nThe two other sites in T are \\(m(\\ell),n(\\ell)\\).\nIndeed \\(U(i,i,j,k)=2G_{ij}G_{ik}\\), with the analogous identities for j,k.\nTE9 supplies \\(0\\le b_\\ell\\le\\lambda\\) in the actual source.\nThe nonnegative correction C is small after the full weighted contraction; it is not set to zero for an individual triple.\n\nDefine \\(\\widehat C_T=WC_T/\\lambda^2\\) only for distinct triples and extend it by zero on feature collisions. If\n\\(B_i=\\sum_jw_jG(i-j)^2\\), then the three-term square bound gives\n\\[\n\\begin{split}\n\\sum_{i,j,k\\ {\\rm distinct}}w_iw_jw_k C_T^2\n&\\le36\\lambda^2\\sum_iw_i B_i^2\n \\le C\\lambda^2 W R^2,\\\\\n\\int\\widehat C_T^2\\,d\\nu_R^3\n&\\le C R^2/\\lambda^2\\le CR^{-1}.\n\\end{split}\n\\tag{TE16}\n\\]\nThe bound includes adjacent sites, with no sparse-mask event or separation hypothesis. Its finite-energy constants depend only on the fixed original model.\n\n## 5. Weak-L4, Gram error and the quantitative comparison\n\nFor clarity we reconstruct the SB input used at this point.\nThe fourth-current minimum gives\n\\[\nU_X(i,j,k)\\le2\\min\\{F_iG_{jk},F_jG_{ik},F_kG_{ij}\\}.\n\\]\nTogether with TE2 this gives\n\\[\nZ_R\\le C\\max\\{1,[R/(1+\\operatorname{diam}_\\infty\\{i,j,k\\})]^{3/2}\\},\n\\qquad \\int Z_R\\,d\\nu_R^3=2r^2\\delta_R.\n\\tag{TE17}\n\\]\nFor t above one fixed constant, \\(Z_R>t\\) forces each of the two other sites into a ball of radius \\(CRt^{-2/3}\\) around the first, with \\(1+\\operatorname{diam}\\) bounded by that radius. If this bound is below one the event is empty. Otherwise each ball has \\(\\nu_R\\)-mass at most \\(Ct^{-2}\\). Thus\n\\[\n\\nu_R^3(Z_R>t)\\le C\\min\\{1,t^{-4}\\},\\qquad\n\\int Z_R^2\\,d\\nu_R^3\\le C\\delta_R^{2/3}.\n\\tag{TE18}\n\\]\nThe second estimate splits at a threshold of order \\(\\delta_R^{-1/3}\\), keeping the boundary term in the layer-cake formula. This is precisely SB14–SB16; the exponent is peer work.\n\nTwo elementary consequences will be useful. For every event A and every nonnegative \\(Y\\le Z_R\\), with \\(m=\\int Y\\,d\\nu_R^3\\),\n\\[\n\\int_A Z_R^2\\,d\\nu_R^3\\le C\\nu_R^3(A)^{1/2},\\qquad\n\\int Y^2\\,d\\nu_R^3\\le C m^{2/3}.\n\\tag{TE19}\n\\]\nThe first integrates \\(\\min\\{\\nu_R^3(A),Cs^{-2}\\}\\) for \\(Z_R^2>s\\).\nThe second splits \\(Y^2\\) at a level of order \\(m^{-1/3}\\); the case \\(m=0\\) is immediate, and bounded m only changes C.\n\nFeature collisions have probability at most\n\\(3\\sum_i\\nu_R(i)^2\\le C/W\\). Hence\n\\[\n\\int_{\\{i=j\\ {\\rm or}\\ i=k\\ {\\rm or}\\ j=k\\}}Z_R^2\\,d\\nu_R^3\n \\le CR^{-3/2}.\n\\tag{TE20}\n\\]\nThis is an estimate on the omitted diagonal energy, not its deletion from the definition of J.\n\nFor any specified pair, the actual infrared bound and \\(\\sup_i\\nu_R(i)\\le CR^{-3}\\) give\n\\[\n\\nu_R^3(G_{ij}^2>s)\\le C\\min\\{1,R^{-3}s^{-3/2}\\},\\quad 0<s\\le1.\n\\]\nApply TE19 to this event and then integrate s:\n\\[\n\\begin{split}\n\\int Z_R^2G_{ij}^2\\,d\\nu_R^3\n&\\le C\\int_0^1\\min\\{1,R^{-3/2}s^{-3/4}\\}\\,ds\n \\le CR^{-3/2},\\\\\n\\int_{\\rm distinct}Z_R^2(\\rho_T^{-1}-1)\\,d\\nu_R^3\n&\\le CR^{-3/2}.\n\\end{split}\n\\tag{TE21}\n\\]\nNo independence between Z and G is used. The interval below \\(s\\asymp R^{-2}\\) contributes \\(O(R^{-2})\\); the rest is \\(O(R^{-3/2})\\). Repeated pair labels are allowed in the auxiliary bound.\n\nNow TE3, TE13 and TE15 give the exact normalized relation\n\\[\n6rK_3=\\int_{\\rm distinct}\n       \\frac{(Z_R-\\widehat C_T)^2}{\\rho_T}\\,d\\nu_R^3,\\qquad\n6rJ_3=\\int Z_R^2\\,d\\nu_R^3.\n\\tag{TE22}\n\\]\nFor the upper side, the mixed term \\(-2Z_R\\widehat C_T/\\rho_T\\) is nonpositive. TE16, TE20–TE21 and \\(\\rho_T^{-1}\\le k_*^{-1}\\) yield\n\\(K_3-J_3\\le CR^{-1}\\).\nFor the lower side, discard the nonnegative Gram and correction-square terms. Cauchy–Schwarz, TE16 and TE18 give\n\\[\n\\int_{\\rm distinct}Z_R\\widehat C_T/\\rho_T\\,d\\nu_R^3\n \\le C\\delta_R^{1/3}R^{-1/2}.\n\\]\nOnly the diagonal TE20 is additionally lost. This proves TE5.\nFinally Jensen gives\n\\[\nJ_3\\ge(6r)^{-1}\\left(\\int Z_R\\,d\\nu_R^3\\right)^2\n =\\tfrac23r^3\\delta_R^2,\n\\]\nand TE18 gives its upper bound. All assertions of TE6 follow.\n\nThe resulting vanishing equivalence between K and the Binder defect is consistent with TP's earlier criterion. TE5 adds a quantitative identification with an explicitly nonnegative square; it does not strengthen that criterion into a positive lower floor.\n\n## 6. Localization of the integrated source and the energy measure\n\nFor the hidden source tail let\n\\[\nZ_{\\rm tail}=(W/\\lambda^2)\\sum_{|x|_\\infty>MR}w_xU(x,i,j,k).\n\\]\nUsing the pairing \\(U(x,i,j,k)\\le2G_{xi}G_{jk}\\), all coefficients positive, and \\(F_x\\le\\lambda\\), yields\n\\[\n\\int Z_{\\rm tail}\\,d\\nu_R^3\n \\le\\frac{2V}{\\lambda^2W^2}\n       \\sum_{|x|_\\infty>MR}w_xF_x\n \\le2r\\,\\frac{\\sum_{|x|_\\infty>MR}w_x}{W}\n \\le Ce^{-cM^2}.\n\\tag{TE23}\n\\]\nSince \\(0\\le Z_{\\rm tail}\\le Z_R\\), TE19 proves the same Gaussian-tail form for its squared norm, with possibly different c.\n\nFor contact with i put\n\\(Z_{\\rm near,i}=(W/\\lambda^2)\\sum_{|x-i|_\\infty\\le\\varepsilon R}w_xU(x,i,j,k)\\).\nThe same pairing gives\n\\[\n\\begin{split}\n\\int Z_{\\rm near,i}\\,d\\nu_R^3\n&\\le\\frac{2V}{\\lambda^2W^2}\n      \\sum_{i,x:\\ |x-i|_\\infty\\le\\varepsilon R}w_iw_xG_{xi}\\\\\n&\\le 2r\\,\\chi_{\\lfloor\\varepsilon R\\rfloor}/\\lambda\n \\le C(\\varepsilon+R^{-1})^{3/2}.\n\\end{split}\n\\tag{TE24}\n\\]\nAgain \\(Z_{\\rm near,i}\\le Z_R\\), so its squared norm is at most\n\\(C(\\varepsilon+R^{-1})\\). A finite union over the three pins and the source tail gives the first line of TE7. For the other two lines, the feature-collision strip has \\(\\nu_R^3\\)-mass at most \\(C(\\varepsilon+R^{-1})^3\\), while a feature-tail event has Gaussian-small mass; apply TE19. This also pays exact microscopic source-feature coincidences.\n\nIn particular the finite positive measures\n\\[\n\\eta_R=\\sum_{i,j,k}\\nu_R(i)\\nu_R(j)\\nu_R(k)Z_R(i,j,k)^2\n                 \\delta_{(i/R,j/R,k/R)}\n\\tag{TE25}\n\\]\nhave uniformly bounded masses and are tight on \\((\\mathbb R^3)^3\\).\nEvery weak subsequential limit gives zero mass to the feature diagonals. It is absolutely continuous with respect to the product Gaussian probability \\(\\nu_\\infty^3\\), where\n\\(d\\nu_\\infty(x)=(2\\pi)^{-3/2}e^{-|x|_2^2/2}dx\\).\nIndeed TE19 extends by layer cake to continuous compactly supported tests; Riemann-sum convergence of \\(\\nu_R\\) passes the \\(L^{2,1}(\\nu_\\infty^3)\\) bound. Equivalently, approximate sets by open neighborhoods with \\(\\nu_\\infty^3\\)-null boundaries to obtain\n\\(\\eta(A)\\le C\\nu_\\infty^3(A)^{1/2}\\).\nThus \\(d\\eta/d\\nu_\\infty^3\\) has a uniformly bounded weak-L2 norm.\nExistence of these finite-measure subsequences is not uniqueness or existence of a fixed-power spin-field limit.\n\n## 7. A conditional continuum identification with explicit extra hypotheses\n\nThis paragraph records a reusable implication, not a new claim that its hypotheses hold. Suppose, along a subsequence of these same SQ radii, the rescaled point kernels\n\\[\ng_R(x,y)=\\frac W\\lambda G(i-j),\\qquad\nu_R(x_0,x_1,x_2,x_3)=\\frac{W^2}{\\lambda^2}U(i_0,i_1,i_2,i_3),\n\\quad i_\\ell/R\\to x_\\ell,\n\\tag{TE26}\n\\]\nconverge locally uniformly on compact sets with all indicated continuum arguments distinct, to kernels g,u. More precisely, local uniformity means uniform convergence over the lattice tuples in each compact subset of the distinct-point set, with continuous limiting kernels. These are extra regularity and convergence inputs. They are stronger than distributional moment convergence alone.\n\nThen TE2 and the fourth-current minimum control g and u on compact sets away from diagonals. Pair-contact summation for g costs \\(C(\\varepsilon+R^{-1})^{3/2}\\), by TE2; Gaussian tails cost \\(Ce^{-cM^2}\\) for its positive weighted integral. Consequently\n\\[\nr_R\\longrightarrow r_\\infty:=\\int g(x,y)\\,d\\nu_\\infty(x)d\\nu_\\infty(y)\\in[c,1].\n\\]\nRestrict the features and the source leg to a compact set with all four arguments separated. Ordinary Riemann sums and the assumed uniform convergence then identify the squared source integral there. TE7 removes feature strips and tails, and TE23–TE24 remove the hidden source exclusions in L2. It follows that\n\\[\n\\boxed{\\quad\nK_3(R)-J_3(R)\\to0,\\qquad\nK_3(R),J_3(R)\\to\n\\frac1{6r_\\infty}\n \\int\\left[\\int u(x,x_1,x_2,x_3)\\,d\\nu_\\infty(x)\\right]^2\n       \\prod_{\\ell=1}^3d\\nu_\\infty(x_\\ell).\n\\quad}\n\\tag{TE27}\n\\]\nThe iterated cutoff proof establishes the square-integrability in this formula rather than assuming it. It neither chooses a power-law renormalization nor proves the kernel hypotheses, scalar OS, clustering, all Schwartz mixed moments, a full-mesh limit or any conformal transformation law.\n\n## 8. Checks, failed inference and source scope\n\nThe [exact finite checker](../check/batch15_three_pin_check.py) was actually executed once with uv run --offline python and returned [PASS](../check/batch15-three-pin-check.json). Integer spin weights and fractions.Fraction cover nine graphs, eighteen positive or one-site source choices, 336 distinct triples, 1,008 oriented background comparisons, 1,746 repeated-fourth identities and eighteen fully weighted ordered-energy identities. The conditional gain is computed from the full finite spin law before comparison with TE8–TE15 and TE22. All FKG/DSS deletion inequalities hold in these examples; 690 oriented contrasts are nonzero. These checks calibrate exact finite algebra and factors; the SQ estimates and limiting arguments are proved above.\n\nAn earlier exploratory scan used floating arithmetic on 700 eight-spin zero-field graphs and 35 triples per graph (24,500 triple observations). It included 200 weighted cubes, 200 weighted bipartite graphs and 300 weighted general graphs. The last family was not restricted to the cubic degree bound. No positive h was resolved beyond roundoff; the largest displayed value was about \\(3.0\\cdot10^{-15}\\), and some tiny negative regression coefficients were also roundoff sized. This is neither an exact sign proof nor evidence for a critical amplitude floor. The attempted route through a universal sign of \\(a_+-a_-\\) is left unproved, and no such sign is used in TE5. The exact FKG proof replaces the numerical suggestion of nonnegative b only for the stated three-pin positive-source problem.\n\n| Input | Fixed read object and actual use |\n| --- | --- |\n| Ising 3.3.2 TP main and complete independent review | Read in full at repository commit 472fd74f18c1200ea51e901e61199aec39289567. Main blob 7588d8783e524ea625f9cd1c32bd5ffd6fe0da64; review blob b9248e781d5392aaa84f11b5655bbb213878ff46. TP's finite mask expansion, complete odd projection, finite-energy constants, repeated-label algebra and existing Binder criterion were reconstructed. These results retain peer authorship. |\n| Ising 3.3.3 SB main and complete independent review | Same fixed commit. Main blob b8d267416c47a9aa9f248b79839e96772333d1fd; review blob 388c755ab5a8a3232d035e2b454e1831e78ec679. Both read in full. The SQ construction, susceptibility ratio, actual infrared input, Gaussian response and weak-L4 proof used here were directly reconstructed. The historical bubble, MMS, infrared and current primary audits are retained; this is not a fresh audit of every upstream paper. |\n| Own PT and retained review | The published batch-14 objects remain unchanged. The whole prior author/review work is retained; PT section 6 was freshly reread for the exact normalized three-point coefficient and all repeated-label conventions. |\n| Ding–Song–Sun, A New Correlation Inequality for Ising models with external fields | arXiv:2107.09243v3, https://arxiv.org/html/2107.09243v3 . The finite-graph setup, pinning convention, Theorem 1.1, Corollary 1.3 and Remarks 1.2/1.4 were directly read in the original text. TE9 uses Theorem 1.1 with a single infinite field after deleting the other two pinned sites. The paper's full double-induction proof was not re-audited in this batch. |\n| Ising 3.3.4 EC/EL intake | Main EC and its full review, main EL and the combination review were read at the same fixed commit. They motivate the infinitesimal observable's relevance, but their complete-posterior tail and native floor are not premises for TE5–TE27. The EL combination review audits only its indicated final combination, not the whole EL proof. |\n\nThe [source index](../input/three-pin-source.json) records exact bytes, scopes and the failed numerical inference. A subsequent nonauthor review must be recorded separately from this author derivation. No peer unit is modified.\n\nThe remaining decisive step is a strictly positive lower energy on the original critical scales, followed by the original full-mesh, fixed-power, non-Gaussian conformal-limit goals. TE27 makes a possible continuum energy explicit; it does not supply that step.\n",
+  "source_v1": {
+    "research_batch": 15,
+    "author": "root",
+    "unit": "Ising 3.3.5",
+    "snapshot_ref": "472fd74f18c1200ea51e901e61199aec39289567",
+    "snapshot_tree": "4b884762874c62a115904d4c975912eaa01b67a3",
+    "manuscript": {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/three-pin-response.md",
+      "bytes": 22103,
+      "lf": 396,
+      "sha256": "fad6b24df249770e67b097248c1de57f4da1aec9564a85c2cbf75b0ae8ef6d56",
+      "git_blob": "8f3378f2836aac3467e15f44ef96ecb99876cc35"
+    },
+    "status": "author freeze; independent nonauthor review pending in a separate file",
+    "new_proofs": [
+      "TE8--TE13: exact two-background conditional covariance/contrast identities, positive three-pin regression via FKG and published DSS",
+      "TE5--TE6/TE14--TE22: quantitative K3--J3 identification with all ordered collisions and vanishing correction/Gram errors",
+      "TE7/TE23--TE25: squared coefficient localization including hidden source collisions, tight absolutely continuous subsequential energy measures",
+      "TE26--TE27: explicitly conditional continuum square identification under locally uniform off-diagonal point-kernel convergence"
+    ],
+    "inherited_results": [
+      "TP: infinitesimal original complete-erasure observable, complete odd projection and earlier Binder criterion",
+      "SQ/SB: fixed quasirecord scales, susceptibility ratio, actual infrared and Gaussian package, same-source weak-L4 estimate with delta^(2/3)"
+    ],
+    "peer_sources": [
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/infinitesimal-erasure-three-pin-energy.md",
+        "ref": "472fd74f18c1200ea51e901e61199aec39289567",
+        "git_blob": "7588d8783e524ea625f9cd1c32bd5ffd6fe0da64",
+        "display_url": "https://github.com/ACACIA0047/ising-model/blob/472fd74f18c1200ea51e901e61199aec39289567/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/infinitesimal-erasure-three-pin-energy.md",
+        "bytes": 25863,
+        "sha256": "32a82ff4455fc747a2a297c9cc7eebcfe8dbca2884a82a0d2285bdfa9fddc0c3",
+        "lf": 298,
+        "read_scope": "complete fixed main or review",
+        "reader": "root",
+        "reconstruction": "TP1--TP13/TP15 rederived for TE objects, normalizations and finite projection; TP criterion and infinitesimal mask expansion retain peer authorship."
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-infinitesimal-erasure-three-pin-energy.md",
+        "ref": "472fd74f18c1200ea51e901e61199aec39289567",
+        "git_blob": "b9248e781d5392aaa84f11b5655bbb213878ff46",
+        "display_url": "https://github.com/ACACIA0047/ising-model/blob/472fd74f18c1200ea51e901e61199aec39289567/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-infinitesimal-erasure-three-pin-energy.md",
+        "bytes": 37092,
+        "sha256": "34f5a7059c941ef91394193acda9550bb0334086345a783eb8be53434ef3e0c2",
+        "lf": 184,
+        "read_scope": "complete fixed main or review",
+        "reader": "root",
+        "reconstruction": "All TP statements, factors, fixed-scale alpha limit, finite energy and source/proof binding; peer review is not itself a premise."
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/erasure-complete-small-strength-batch14.md",
+        "ref": "472fd74f18c1200ea51e901e61199aec39289567",
+        "git_blob": "c8f05dee49f7c6e326feee4252a8048acf50ca44",
+        "display_url": "https://github.com/ACACIA0047/ising-model/blob/472fd74f18c1200ea51e901e61199aec39289567/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/erasure-complete-small-strength-batch14.md",
+        "bytes": 24110,
+        "sha256": "8578af6903ca7c6b04190018bb39ee07f720f73702b3cf8dc61b99dc9665be38",
+        "lf": 351,
+        "read_scope": "complete fixed main or review",
+        "reader": "root",
+        "reconstruction": "EC/EL context intake, upper/lower experiment and quantifiers; not premises of TE5--TE27"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-erasure-complete-small-strength-batch14.md",
+        "ref": "472fd74f18c1200ea51e901e61199aec39289567",
+        "git_blob": "ef8b1c4f224640d4e8023c01ec04c75fc1db6839",
+        "display_url": "https://github.com/ACACIA0047/ising-model/blob/472fd74f18c1200ea51e901e61199aec39289567/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-erasure-complete-small-strength-batch14.md",
+        "bytes": 16105,
+        "sha256": "33a259e12091d27bed5668382421b37e7f4196e37250d99f1ac8781f7062cf11",
+        "lf": 252,
+        "read_scope": "complete fixed main or review",
+        "reader": "root",
+        "reconstruction": "EC/EL context intake, upper/lower experiment and quantifiers; not premises of TE5--TE27"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/erasure-binder-lower-reconstruction-batch14.md",
+        "ref": "472fd74f18c1200ea51e901e61199aec39289567",
+        "git_blob": "a96ce0bfbcd4946d5dcd4b498525f325cd4160e4",
+        "display_url": "https://github.com/ACACIA0047/ising-model/blob/472fd74f18c1200ea51e901e61199aec39289567/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/erasure-binder-lower-reconstruction-batch14.md",
+        "bytes": 17464,
+        "sha256": "9ec6066941d34a94daa36a5cb7c04987e2692f39fd9b3cc66c969e4a3e4b5923",
+        "lf": 259,
+        "read_scope": "complete fixed main or review",
+        "reader": "root",
+        "reconstruction": "EC/EL context intake, upper/lower experiment and quantifiers; not premises of TE5--TE27"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-erasure-binder-combination-batch14.md",
+        "ref": "472fd74f18c1200ea51e901e61199aec39289567",
+        "git_blob": "b9cfdb00067436327c11d2fa90d34a33b2f8aa51",
+        "display_url": "https://github.com/ACACIA0047/ising-model/blob/472fd74f18c1200ea51e901e61199aec39289567/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-erasure-binder-combination-batch14.md",
+        "bytes": 5700,
+        "sha256": "35ecc894039479d8ee241e0824d13406b5e0389cedefa0455d35ff408d9cfb08",
+        "lf": 97,
+        "read_scope": "complete 97-LF combination review; its mathematical coverage is EL21--EL22, not the whole EL manuscript",
+        "reader": "root",
+        "reconstruction": "context-only evidence for the all-strength lower/upper combination; not a TE proof premise"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-scale-binder-cubic.md",
+        "display_url": "https://github.com/ACACIA0047/ising-model/blob/472fd74f18c1200ea51e901e61199aec39289567/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-scale-binder-cubic.md",
+        "bytes": 24761,
+        "sha256": "e23bb590476602c9f656b9aeaf8c5a309a06536a4839b2d01203e6120028b826",
+        "lf": 380,
+        "git_blob": "b8d267416c47a9aa9f248b79839e96772333d1fd",
+        "ref": "472fd74f18c1200ea51e901e61199aec39289567",
+        "reader": "root",
+        "read_scope": "complete fixed published text; repaired tool-output truncation by focused rereads",
+        "reconstruction": "SQ/SB scale selection, susceptibility ratio, infrared/Gaussian package and same-source weak-L4 argument fully reconstructed where used; upstream primary audits retained, not freshly repeated"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-square-root-scale-binder-cubic.md",
+        "display_url": "https://github.com/ACACIA0047/ising-model/blob/472fd74f18c1200ea51e901e61199aec39289567/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-square-root-scale-binder-cubic.md",
+        "bytes": 21435,
+        "sha256": "d7f06a1b2636e6b1b0363dbd3b86521693f5dceb2dc5ababff955e6863507fb2",
+        "lf": 258,
+        "git_blob": "388c755ab5a8a3232d035e2b454e1831e78ec679",
+        "ref": "472fd74f18c1200ea51e901e61199aec39289567",
+        "reader": "root",
+        "read_scope": "complete fixed published text; repaired tool-output truncation by focused rereads",
+        "reconstruction": "SQ/SB scale selection, susceptibility ratio, infrared/Gaussian package and same-source weak-L4 argument fully reconstructed where used; upstream primary audits retained, not freshly repeated"
+      }
+    ],
+    "retained_own_sources": [
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-tail-response.md",
+        "bytes": 29685,
+        "lf": 520,
+        "sha256": "f60c87ba1c6db5c170974dc5e39e9c0ed3fced58cc039e4125347f29cabc2fd8",
+        "git_blob": "2e1183c3e71c8c1f4d233978b6fcc0dfc5bf0f16",
+        "ref": "472fd74f18c1200ea51e901e61199aec39289567",
+        "read_scope": "fresh reread PT section 6; prior author derivation retained"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-tail-review.md",
+        "bytes": 27800,
+        "lf": 340,
+        "sha256": "6c3960b929c90c2cc965ac85816671704f0d326d36c14332eda24a7665da2d6c",
+        "git_blob": "ea20734e3c9053304a9bc0b557783963924d81d1",
+        "ref": "472fd74f18c1200ea51e901e61199aec39289567",
+        "read_scope": "previous complete batch-14 reading/review retained; no new full reading asserted"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/posterior-tail-source.json",
+        "bytes": 19458,
+        "lf": 296,
+        "sha256": "029b3158819e854e5166604c15a838920a21da0ab0060d25f30a4196dfc91ace",
+        "git_blob": "569430cc550d6c0cd671e3c35e043df8a85e05e7",
+        "ref": "472fd74f18c1200ea51e901e61199aec39289567",
+        "read_scope": "previous complete batch-14 reading/review retained; no new full reading asserted"
+      }
+    ],
+    "primary_source": {
+      "authors": "Jian Ding, Jian Song, Rongfeng Sun",
+      "title": "A New Correlation Inequality for Ising models with external fields",
+      "url": "https://arxiv.org/html/2107.09243v3",
+      "arxiv": "2107.09243v3",
+      "retrieval_reference": "turn337view0",
+      "reader": "root",
+      "direct_read": "Original finite-graph setup, pinning convention, Theorem 1.1, Corollary 1.3 and Remarks 1.2/1.4 (HTML lines 43--84).",
+      "used": "Theorem 1.1 with a single infinite observation field after removing two pinned vertices, for the uniform half-jump bound in TE9.",
+      "not_claimed": "No fresh full double-induction proof audit. No monotonicity as arbitrary signed fields increase. No infinite pin-count extension of three-spin regression."
+    },
+    "executed_checks": {
+      "run_count": 1,
+      "command": "uv run --offline python research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/batch15_three_pin_check.py",
+      "status": "PASS",
+      "counts": {
+        "models": 9,
+        "source_choices": 18,
+        "distinct_triples": 336,
+        "oriented_backgrounds": 1008,
+        "repeated_fourth_identities": 1746,
+        "weighted_energy_identities": 18
+      },
+      "script": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/batch15_three_pin_check.py",
+        "bytes": 8346,
+        "lf": 208,
+        "sha256": "933c465a9a5409eeb07d066b52f631ad953e4e664f9b0a8283d0b252dfdbf3de",
+        "git_blob": "8df6da9cda902049358103e6b8b8baee96f8d3e3"
+      },
+      "result": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/batch15-three-pin-check.json",
+        "bytes": 4052,
+        "lf": 146,
+        "sha256": "b81c8bf5f44d6a5decb8c9e9be6e47d7a5777603d511d1b00714fff30d6575fb",
+        "git_blob": "dc9d69482274ab104c6e4f2c6ac0d11efa4c0355"
+      },
+      "scope": "Exact finite spin-law algebra, half jumps, regression, deleted-domain comparisons, repeated labels and all-ordered factor six; not scale asymptotics or a critical floor."
+    },
+    "exploratory_failure": {
+      "question": "Can the sign of the cubic conditional coefficient or the two-background half-jump difference supply a positive witness?",
+      "attempt": "700 eight-spin zero-field graphs; 24500 root-target/triple probes, float arithmetic, seed 15008.",
+      "outcome": "No resolved positive h outside roundoff; no exact universal sign proof. Largest h approximately 3.0e-15. General graphs were not constrained to cubic degree.",
+      "decision": "Sign remains unproved and is not used. Three-pin b positivity instead has the exact FWL/FKG proof; no larger-mask inverse-covariance theorem inferred.",
+      "script": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/batch15_three_pin_probe.py",
+        "bytes": 2171,
+        "lf": 48,
+        "sha256": "c5d7a2c364b034656e5edcd996c5a38d447fa1b45c79cbae81359f483dec254e",
+        "git_blob": "c6ac5c6f598b9789491580cdcbc6e6dd385f861f"
+      },
+      "result": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/batch15-three-pin-probe.json",
+        "bytes": 4328,
+        "lf": 349,
+        "sha256": "8f98cf1d38fe22b5462a1918801dfef2c51c25d23f8224b60b4482255405657b",
+        "git_blob": "2a667ad35f9479775e451029594f6ed14b97045c"
+      }
+    },
+    "boundaries": [
+      "Only the pre-existing SQ sequence is used for quantitative scale bounds.",
+      "No positive limiting Binder or three-pin energy floor.",
+      "No independence between fourth coefficients and covariance factors in TE21.",
+      "Conditional TE27 requires explicit locally uniform point-kernel convergence, not merely distributional moments.",
+      "No fixed-power full-mesh law, all Schwartz moments, scalar OS/clustering or full Mobius covariance is proved.",
+      "Other units were read-only; no source file or old frozen proof was modified."
+    ]
+  }
+}

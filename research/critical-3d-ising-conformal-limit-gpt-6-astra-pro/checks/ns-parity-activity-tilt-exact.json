@@ -1,0 +1,195 @@
+{
+  "scope": "Exact finite parity/spin calibration; no infinite-volume or capacity theorem is numerically certified.",
+  "law": "Original ordered pair-pair source law, conditioned only on the specified four source sets; padding is marginalized.",
+  "construction": "Complete parity fields are independently enumerated and the actual fixed-order NS algorithm is replayed; spin normalizers and thermal responses are independently summed.",
+  "fixtures": [
+    {
+      "fixture": "edge_all_original_marks",
+      "vertices": 2,
+      "edges": 1,
+      "conditioned_source_sets": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "raw_complete_parity_pairs": 16,
+      "same_raw_count_after_softening": true,
+      "aggregated_stopping_records": 16,
+      "empty_query_records": 4,
+      "queried_double_zero_incidences": 0,
+      "queried_double_odd_incidences": 4,
+      "normalizer_ratio": "961/1369",
+      "mean_Lambda": "961/1369",
+      "mean_Lambda_rho_squared": "961/1369",
+      "mean_activity": "24/37",
+      "spin_thermal_score": "24/37",
+      "mean_parity_gap": "0",
+      "low_activity_tails": [
+        {
+          "q": 0,
+          "actual": "625/1369",
+          "upper": "961/1369"
+        },
+        {
+          "q": 1,
+          "actual": "1225/1369",
+          "upper": "1"
+        },
+        {
+          "q": 2,
+          "actual": "1",
+          "upper": "1"
+        }
+      ],
+      "all_exact": true
+    },
+    {
+      "fixture": "unequal_cycle_all_original_marks",
+      "vertices": 4,
+      "edges": 4,
+      "conditioned_source_sets": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "raw_complete_parity_pairs": 1024,
+      "same_raw_count_after_softening": true,
+      "aggregated_stopping_records": 976,
+      "empty_query_records": 16,
+      "queried_double_zero_incidences": 376,
+      "queried_double_odd_incidences": 960,
+      "normalizer_ratio": "2269373422719481/3600321727187761",
+      "mean_Lambda": "1390928551/2271380281",
+      "mean_Lambda_rho_squared": "2269373422719481/3600321727187761",
+      "mean_activity": "2087375760/2271380281",
+      "spin_thermal_score": "25410960/30644737",
+      "mean_parity_gap": "65560835520/1460497520683",
+      "low_activity_tails": [
+        {
+          "q": 0,
+          "actual": "787995961/2271380281",
+          "upper": "2269373422719481/3600321727187761"
+        },
+        {
+          "q": 1,
+          "actual": "1762605961/2271380281",
+          "upper": "1"
+        },
+        {
+          "q": 2,
+          "actual": "2181541561/2271380281",
+          "upper": "1"
+        },
+        {
+          "q": 3,
+          "actual": "2266001881/2271380281",
+          "upper": "1"
+        },
+        {
+          "q": 4,
+          "actual": "1",
+          "upper": "1"
+        }
+      ],
+      "all_exact": true
+    },
+    {
+      "fixture": "cycle_chord_separated_ordered_marks",
+      "vertices": 4,
+      "edges": 5,
+      "conditioned_source_sets": [
+        [
+          0
+        ],
+        [
+          2
+        ],
+        [
+          1
+        ],
+        [
+          3
+        ]
+      ],
+      "raw_complete_parity_pairs": 16,
+      "same_raw_count_after_softening": true,
+      "aggregated_stopping_records": 16,
+      "empty_query_records": 0,
+      "queried_double_zero_incidences": 11,
+      "queried_double_odd_incidences": 20,
+      "normalizer_ratio": "3330539740778/7885043829525",
+      "mean_Lambda": "396842/1057725",
+      "mean_Lambda_rho_squared": "3330539740778/7885043829525",
+      "mean_activity": "99727/39175",
+      "spin_thermal_score": "236101219/113489975",
+      "mean_parity_gap": "674/2897",
+      "low_activity_tails": [
+        {
+          "q": 0,
+          "actual": "0",
+          "upper": "3330539740778/7885043829525"
+        },
+        {
+          "q": 1,
+          "actual": "133/1567",
+          "upper": "1665269870389/2628347943175"
+        },
+        {
+          "q": 2,
+          "actual": "745/1567",
+          "upper": "4995809611167/5256695886350"
+        },
+        {
+          "q": 3,
+          "actual": "7019/7835",
+          "upper": "1"
+        },
+        {
+          "q": 4,
+          "actual": "39103/39175",
+          "upper": "1"
+        },
+        {
+          "q": 5,
+          "actual": "1",
+          "upper": "1"
+        }
+      ],
+      "all_exact": true
+    }
+  ]
+}

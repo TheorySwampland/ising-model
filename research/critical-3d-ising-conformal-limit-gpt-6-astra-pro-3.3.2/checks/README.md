@@ -1,5 +1,105 @@
 # Reproducible finite mathematical checks
 
+## Batch59: two original-law manuscripts and the necessary scope repairs
+
+The [joint review](../work/review-native-thermal-and-cycle-remainder.md) independently reconstructs all NT1--NT20 and LC1--LC13 calculations and unnumbered claims. The two raw author objects stay separate: NT84d3c943d6a3b0394206d571a302dfd7c60f0487 (25278B/255LF) and LCc29721337ec0d0d6f5b8feaf12478991f039b67e (14447B/166LF). Its raw41638B/186LF prefix is separately actual5a01a573417e8405f05a934107c9d9c2353b97de.
+
+The actual canonicals are NT4ecd4d23b52fc9326c8d4e9a282d04e1aca5e241 (26488B/255LF) and LCc42331913f51be6e0495060f1922cbb256f16486 (15531B/166LF). Joint mapb96c3abe80743fd025867d7dbc36f77fe8f263a2 (15343B/178LF) gives complete unique forward/inverse equality and all33 unchanged displayed blocks. NT replacements are at3,70,183,185,255; LC replacements at3,164,166.
+
+NT70 now describes a uniform first-order coupling direction by the actual coefficient \(a_et_e/(1-t_e^2)\). NT183 and185 explicitly retain fixed nonzero nonnegative Schwartz-profile assumptions through NT17. These are two necessary mathematical-scope repairs, not merely bibliography changes. LC needs no mathematical correction.
+
+The review checks the original single-even normalizer, component exchange, repeated roots, occupied-degree inequalities, every-edge toggle ratio, overlapping assigned cycles, finite boundary squares and fixed-R summable tails. No simulation or new graph enumeration is used. Actual publication and subsequent handoff verification are recorded after their separate writes.
+
+## Batch58: mixed deletion identities and separate source-law checks
+
+The [comparison](../work/original-law-frontier-comparisons.md) has a [complete non-author reconstruction and binding review](../work/review-original-law-frontier-comparisons.md). Root verified the five unique forward/inverse prose replacements at raw lines1,3,13,179,238, all22 unchanged mathematical display blocks and the unchanged actual184-LF review prefix. The final215-LF review resolves the initial-versus-later PM/AF reading chronology.
+
+The actual raw is3a7ec2ce38dccc4c485679a4872fad5778b1d4e8 (33662B/238LF); canonical4290340f49a24f176490dae3ed5ef4312af2111d (35543B/238LF); map54d719219f3ee49550c97d61a24784badf25189a (11532B/124LF); final review59c537c52d4ff3cc465bddaa7ec5dba27ee9e1fd (48288B/215LF). Its40847B/184LF prefix is separately actuald41089d4c86be248b0c9c773f2b2fa97b657163c.
+
+Mathematical checks retain the annealed-mask change of law, the unconditioned NS normalization, repeated marks in positive polarization, the exact direction of the likelihood ratio and the different native-sample couplings. No numerical check or whole external-source audit is newly claimed. Object preservation, later full tree publication and subsequent handoff readbacks remain separate completed-after-write records.
+
+## Batch57: mixed second-moment remainder and corrected provenance
+
+The [PM proof](../work/plane-window-pair-current-laws.md) and [complete non-author review](../work/review-plane-window-pair-current-laws.md) retain all16 display blocks/PM1--PM16. Eight precise prose/history replacements at raw lines3,5,60,108,166,230,251,253 give complete forward/inverse equality. Earlier-result qualifications appear in the opening, PM5, full-Gaussian/window discussion and expanded source section.
+
+Actual raw1d3d46d022b0115729599dcd89c45ac331d66217:24128B/253LF; final canonicaldf883030be6686848285b9ac46799034ffb0faf9:30845B/271LF; final map8680a5e6004977db3519c08fe573af1f3d35291a:22209B/230LF; final review28f89e938e66298241e02c25ab9095b05adbf60b:36720B/163LF. The unchanged30785B/139LF prefix is separately actual0ff78751e4693f13892e43ccb28f65de978866e7.
+
+The earlier actual canonicalbecc6241abb4cf16c26b0dea7b4fd1b61457c8bd and map9e078a00d2bb8740e652e31da3c1d6825e4329db were never path/ref-published. The reviewer caught a prose splice before PM14; only its final introductory clause was moved within line166. Both histories are preserved in the source index, and no display changed.
+
+The review reconstructs all mixed normalizers and diagonal terms, the genuine product-loss remainder, the plane trial for cross covariance, fixed-R summable source/component passage, and the exact likelihood direction. It independently read the complete postfreeze mathematical sources and confirmed that full Gaussian capture and the two-hit upper bound are already known. It did not promote finite record TV to likelihood-square uniform integrability.
+
+The actual source archive contains three full unchanged texts; their computed component Git identities are not separately actual blobs. Root fully read PM/raw review and the105LF overlap report, not every source or both older RPE/PS intakes. No numerical or current-cutoff replay was used. Publication and subsequent handoff checks are separate completed-after-write records.
+
+## Batch56: exact affine fibers, both obstructions and the remaining mean criterion
+
+The [AF proof](../work/affine-native-component-block-penalties.md) and [complete non-author review](../work/review-affine-native-component-block-penalties.md) retain all22 displays and tagsAF1--AF20. Two exact provenance/history additions at raw lines3,279 give complete forward/inverse equality; all other text is unchanged.
+
+Actual raw7a70077b9bc365489fbff6ecc288157916fcd1ac:32209B/279LF; canonicalf7bbb2df5a3564f5a1886cceb7c6ca329ee80406:33221B/279LF; map2323f54d74e4943688892ef0a281a4567de7d791:7593B/80LF; final review64de140689ad90e369fa398e1b359ff540f82141:40250B/174LF. Its34465B/149LF prefix IS an actual separately preserved object,1f74d191add49ea4cea1da5ec64d46089a8e0acf; it is not an unsaved prefix identity.
+
+The complete non-author review reconstructs the original \(V_fZ_0^2\) normalizer; equal edge parity allocation sums; full positive EDGE-support conditioning; total-count independence; the second parity's exact symmetric-difference coupling; local source boundaries; and within-block connectivity composition. It checks both integer-weight constructions, the distinct/repeated-mark variants, Gaussian fiber bounds and the positive fixed-record outer-box passage.
+
+The ladder allocation count before factorial division is \(2^{2L}\), leaving \(2^L\) after its \(L\) factors of \(2!\). Its entire support is one biconnected block, so merely bounding the number of articulation blocks does not control its local penalty. The conditional expectation and native mean/quantile/low-penalty criterion are checked under the retained original pair-law second moment. No annealed lower estimate is inserted.
+
+The author's source ledger and the reviewer's narrower fresh reading set remain separate. Root's whole raw and final-review reading is contributor-side; it supplied the ladder construction. No numerical enumeration, simulation, current truncation or new primary-paper audit was used. Actual publication and later handoff are verified after writing.
+
+## Batch55: complete local-window and random-measure review
+
+The [OSPO proof](../work/spatial-collision-occupation-and-mean-collapse.md) and [complete non-author review](../work/review-spatial-collision-occupation-and-mean-collapse.md) retain all13 display blocks/IN1--IN13 and all unnumbered mathematics. Five exact title/provenance/history replacements at raw lines1,3,133,191,193 give full forward and inverse string equality.
+
+Actual raw88c3e9b05230ad170310f63544a397495ed71cbb:22365B/193LF; canonicalcbbf0c0813361691976d3af43d9387f3dbaae21b:24072B/193LF; mapc2f3bb73c497124bada78889ba80430fe3a171b1:12515B/203LF; final review1011676ee2a2534a6dbcdc0b40b4e0c8b4084977:41592B/212LF. The exact33392B/171LF review prefix is retained in the source index and was not separately saved as an actual object.
+
+The full review reconstructs the one-seed bubble rather than substituting the larger Gram operator norm, the actual conditional projection law, pointwise deficit/spatial marginal bounds, the cardinality-uniform LQ bound and the squared-volume local cost/mean thresholds. It checks weak tightness of finite positive measures, closed-window Portmanteau, equality of limiting normalized means, and why a mean-density bound does not imply samplewise absolute continuity.
+
+PB transfer is restricted to invariant coarse functions; physical-mark marginals beyond the anchor use the exact pair-preserving symmetries. No new conditional means under intersection, random-region theorem, local odd-mass theorem or joint event with an independently selected global window is inserted.
+
+Author and reviewer freshly read all four peer OS/PO main/review texts. Root freshly read both full peer mains, the complete OSPO raw and final review; its peer-review byte binding is not relabeled a new full peer-review reading. The independent reviewer additionally checked both actual PB published paths against its previously complete review. Root's ten-body PB publication audit retains its own attribution.
+
+The [79-LF normalizer intake](../input/batch55-normalizer-active-scope.md) is a separate bounded dependency check. Its primary-paper and active-manuscript ranges are explicitly disclosed by frontier_intake; root's full intake reading does not become a fresh whole-primary audit. No checker, simulation or new numerical test was executed for this batch. Complete publication and later handoff verification are recorded after writing.
+
+## Batch54: complete observed-span compression and soft-port closure
+
+The [ST proof](../work/soft-two-port-prediction-cell-trees.md) and [complete non-author review](../work/review-soft-two-port-prediction-cell-trees.md) retain all16 mathematical blocks/ST1--ST16. Two exact whole-paragraph history/navigation replacements at raw lines3,235 give complete forward/inverse equality. No post-freeze virtual-star observation is inserted.
+
+Actual raw 2375710019027b88b817115bae81eb43b17f545e:28003B/235LF; canonical c7da28e9ea40c8ed6a71159061b5991c31205242:28621B/235LF; map 4b761dc2d4d8f7636678562fd103e3f88611775f:3883B/54LF; final review 81642314eb879b4777163f2a60dd40cb3482ee29:35834B/199LF. The source index preserves complete original raw/map and the exact29908B/174LF review prefix; the latter was not separately saved as an actual object.
+
+The complete review covers the two moments of the same TRUE deleted covariance, \(d\ge abc\), the one-half clamp, noisy Gram monotonicity, and full observed-span compression. It checks original cell current/spin factorization, independent subtree flags, the alternating OR/odds recursion without an accumulating constant, every actual surviving cell after edge/vertex deletion, and the first-hit history which deletes only failed complete components.
+
+RT18's hard-two-target result is retained as prior work; no new hard-target claim is made. The root/observed-junction restriction and actual NS port condition are explicit, including larger cell interiors and an isolated-spin example with vanishing deficit. No numerical replay, simulation, general-current FKG or new external-primary audit was used.
+
+Both author and reviewer freshly read complete RT182/RT-review144, FH309/FH-review86 and HP474 at their exact source refs. Root's complete ST raw/final-review reading is contributor-side and does not silently claim another complete reading of those five source bodies. Actual publication and subsequent handoff are checked after writing.
+
+## Batch53: pair-law exploration, mixed observer and limiting negative moments
+
+The [PQ proof](../work/pair-source-vacuum-total-odd-lower-tail.md) and [complete non-author review](../work/review-pair-source-vacuum-total-odd-lower-tail.md) retain the original \(V_f\) normalizer and an additional original vacuum. Two declared prose/history replacements at raw lines3 and279 leave all18 full mathematical displays/PQ1--PQ18 byte-identical, with exact full forward and inverse strings.
+
+Actual raw 29f6a02538478fbb7f0c8ad1fcc2e79342788f9a:31424B/279LF; canonical 83eab127ad905e48c92d79f2d596bb9473b0ec91:32036B/279LF; actual map 05d84532bed49e9d2653fb92a6f7b89e81cfd38f:4042B/40LF; complete actual review 6ff6b4f37fef91be733509e45b8094045b8f3393:33868B/230LF. The [source index](../input/batch53-source-index.json) preserves all identities, the complete raw, full reversible map and exact29222B/208LF unchanged review prefix. That prefix is not a separately saved object.
+
+The complete review reconstructs arbitrary-observer deletion, automatic compatibility of each total component, the finite parity support law, adaptive even-edge conditional bounds, full-lattice reflection and the same-source polynomial-envelope payment. It checks all repeated-label cases, the finite-scale odd-mass zero atom, limiting Portmanteau/inverse-moment directions, and fixed-R complete-record/source-tail passage. The CL likelihood direction is deleted output relative to original output, with both window coverage and uniform likelihood control kept explicit.
+
+Root read the complete279-line raw and230-line final review as a disclosed contributor. The reviewer independently read DS/MQ/CL in full and the exact WC/WX/WQ/PC ranges stated in its source table; no new whole external-primary audit or numerical experiment is claimed. Source fetch identity and mathematical reading scopes are distinct.
+
+The Forum receipt records one actually posted, fully matched body and eleven exact cited-path bindings. A local old-store shape mismatch initially over-reported old comments as new and produced a truncated display; the exact15-comment IDs then confirmed no new reply beyond the already fully read context. That display is not counted as a new full reread. No publication or mathematical claim depends on it.
+
+## Batch52: exact original-color weights and invariant-law transfer
+
+The [PB manuscript](../work/pairing-invariant-native-intersection-window.md) and [complete independent review](../work/review-pairing-invariant-native-intersection-window.md) are bound by three exact prose/history replacements, with all22 displayed mathematical blocks and PB1--PB18 unchanged. Full forward and inverse strings match. The final review preserves its exact33,169-byte /158-LF raw-review prefix, which was not separately saved as a remote object.
+
+The actual raw is 2b142b1b7bacfacc975b906c9c36371c3138ceb5; actual canonical cec625796675662cd8a6987d219ea9427e5178db; actual map 14ba4ed6bc789c1e2912472afb316a9a86fa9dc2; actual complete review 2700fd43f69acd813e354ab662042103cbed2dcd. Their byte/LF/SHA-256 identities, complete original raw, complete map and unchanged review prefix are retained in the [source index](../input/batch52-source-index.json). Root's full reading is contributor-side, not another independent review.
+
+Verification covers the labeled-link versus odd-parity fibers, original binomial weights, the whole-blue-component path injection, repeated formal channels, an independently appended compatible lift, invariance of the actual CK queried record and its old conditional means, and fixed-scale actual original-color record convergence. The density bounds are restricted to invariant observables; no density assertion for the full colored law is made. The unconditioned window keeps its \(\delta_R\) factor.
+
+The actual unit 2 main and review at d186c1416c8d4e45e91b3ba1ee0595b9aba3c2bf were freshly read in full by root and the PB reviewer. The later fully averaged sharpness paragraph in that main is not a PB premise and is not silently treated as covered by the older unit 2 review. No new graph enumeration, numerical fit, current-count truncation or full external-primary audit was run for this batch. Publication checks use full returned strings and complete tree maps; any subsequent handoff is verified only after writing.
+
+## Fifty-first batch: exact block factors and scalar message closure
+
+The [BT proof](../work/articulation-vacuum-cloud-comparison.md) and [complete non-author review](../work/review-articulation-vacuum-cloud-comparison.md) verify all15 BT displays. The checks retain original cells after deletion, account for disconnected cells and removed attachments, distinguish current from unnormalized spin partition factors, and use independent scalar child messages only where their edge families are disjoint.
+
+The root-component and whole-seed-cloud exposures are distinct. Both are reconstructed for the at-most-four-vertex local theorem; no K4 numerical output is used as evidence. The cycle input is the existing exact CF coupling. Ordered observer pairs, actual zero crossing counts, skipped seeds and the operator-norm comparison all retain their stated laws.
+
+The final canonical has three exact prose/scope replacements at3/191/215, with full forward/inverse equality and unchanged mathematical blocks. The edgeless case explicitly permits positive S with zero variances. The reviewer also caught a stray time in an earlier binding map; only root_raw_read.scope changed in the corrected actual map, and the previous object is preserved in the source record.
+
+The final review preserves its26198-byte141-LF prefix and adds the complete actual canonical/map binding. No new graph enumeration, driver replay or current-count truncation is part of this batch. See the [artifact report](batch51-artifact-report.json).
+
 ## Fiftieth batch: predictable budget and a simultaneous five-variable event
 
 The [JW proof](../work/joint-collision-mass-and-cost-window.md) and [complete non-author review](../work/review-joint-collision-mass-and-cost-window.md) check the pre-increment measurability of A_i, exclusion of its crossing step, zero increments, tower expectation, both conditional-mean versions, true edge-deleted residual kernels, and the atom-safe fixed-R passage. Three lower-failure budgets and three mean-controlled upper tails are removed from the SAME LQ event.

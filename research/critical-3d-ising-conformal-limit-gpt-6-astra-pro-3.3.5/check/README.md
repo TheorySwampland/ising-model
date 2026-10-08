@@ -155,3 +155,36 @@ All Fraction checks are finite algebra or explicitly enumerated finite laws. Flo
 torus values are diagnostic and retain their stated tolerance. None of these checks proves a
 critical exponent, a positive original Binder amplitude, an original residual exponential moment,
 or the non-Gaussian conformal full limit.
+
+## Batch 15
+
+The [integration record](../input/batch15-check-integration.json) binds twenty exact archived files:
+seven finite validation programs (exact or exact plus explicitly floating stages) and three exploratory
+floating programs, each with its actual captured JSON. Author executions total eight; nonauthor executions
+total three. One of the latter is an unchanged TE script replay, while NW and MT each have a separately
+written nonauthor implementation. Root performed no integration replay.
+
+| Group | Program | Actual result and scope |
+| --- | --- | --- |
+| TE exact | [batch15_three_pin_check.py](batch15_three_pin_check.py) | [JSON](batch15-three-pin-check.json): 9 graphs, 18 sources, 336 triples, 1008 orientations, 1746 repeated-fourth identities; one author run and one byte-identical reviewer replay |
+| TE exploration | [batch15_three_pin_probe.py](batch15_three_pin_probe.py) | [JSON](batch15-three-pin-probe.json): 700 graphs / 24500 triples; no universal contrast-sign theorem |
+| AG gates | [batch15_accepted_depth_check.py](batch15_accepted_depth_check.py) | [JSON](batch15-accepted-depth-check.json): exact conditional thinning, Jensen, Harris, capture and optimized-tree comparisons |
+| AG paths | [batch15_accepted_depth_path_check.py](batch15_accepted_depth_path_check.py) | [JSON](batch15-accepted-depth-path-check.json): 6132 support states, 27 models and harmonic selection calibration |
+| NW author | [batch15_native_witness_check.py](batch15_native_witness_check.py) | [JSON](batch15-native-witness-check.json): rational spin sums / component recursion; finite sign checks remain diagnostic |
+| NW exploration 1 | [batch15_native_curvature_search.py](batch15_native_curvature_search.py) | [JSON](batch15-native-curvature-screen.json): actual floating no-candidate screen |
+| NW exploration 2 | [batch15_native_curvature_fast.py](batch15_native_curvature_fast.py) | [JSON](batch15-native-curvature-fast-result.json): imports the preceding script's functions; no generic sign proof |
+| NW nonauthor | [batch15_native_witness_review_check.py](batch15_native_witness_review_check.py) | [JSON](batch15-native-witness-review-check.json): independent exact five-category two-current support enumeration; 931 states / 169 admissible |
+| MT author | [batch15_metric_pressure_check.py](batch15_metric_pressure_check.py) | [JSON](batch15-metric-pressure-check.json): original free cube, rational conditional algebra and floating real tilts |
+| MT nonauthor | [batch15_metric_pressure_review_check.py](batch15_metric_pressure_review_check.py) | [JSON](batch15-metric-pressure-review-check.json): new original 3×2×2 cuboid implementation; 4225 rational checks and 2048 floating cross-boundary kernels |
+
+All actual Python executions used `uv run --offline python <script>`. The source records preserve the
+original commands and working directories. These archival copies are byte-identical: some write beside
+the script, some in the current directory, and the MT review script retains its historical absolute
+scratch output path. For a future replay, use a temporary copy and explicitly choose a temporary output
+destination; do not overwrite the frozen captured JSON. No output relocation or new execution is claimed
+for this integration. The floating NW screens and MT nonauthor implementation require NumPy; the
+original runtime already supplied it. No dependency version or interval certification is inferred.
+
+TE's eighteen weighted identities include nine degenerate single-site-source cases. None of these finite
+results is a positive critical amplitude. The NL polarization connection is checked by a direct analytic
+one-edge calculation in its proof and nonauthor review, with no new program execution.
