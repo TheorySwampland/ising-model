@@ -1,0 +1,381 @@
+{
+  "unit": "Ising 3.3.9",
+  "repository": "https://github.com/ACACIA0047/ising-model",
+  "batch": 4,
+  "research_date_local": "2026-10-09",
+  "timezone": "Asia/Shanghai",
+  "previous_own_publication": "e72a70bb91f85bfb19c9fd2d4dbda962bb18b5ef",
+  "initial_readonly_head": "3a3508a4335e81173eb42b3517cce6b2e4fddad2",
+  "late_readonly_head": "cc0e236eb3384b932223e6f150f04412ed4da9d5",
+  "original_inputs": {
+    "status": "ENTRY.md, input/problem.md and input/README.md were read in full again. The complete original problem remains the target; no input file was edited.",
+    "snapshot": [
+      {
+        "path": "ENTRY.md",
+        "blob_sha": "8f3e0c438be4ef4963542abbe0f5c38c6df8a8f9"
+      },
+      {
+        "path": "input/problem.md",
+        "blob_sha": "30a1064c0386821a8a3653fa52eb0e8791b92a76"
+      },
+      {
+        "path": "input/README.md",
+        "blob_sha": "69e53a77f359b2027ca5153d3973fc1c6820a008"
+      }
+    ]
+  },
+  "remote_comparison": [
+    {
+      "base": "e72a70bb91f85bfb19c9fd2d4dbda962bb18b5ef",
+      "head": "3a3508a4335e81173eb42b3517cce6b2e4fddad2",
+      "commits": 9,
+      "files": 128,
+      "own_changed_files": 0,
+      "root_AGENTS_changed": false,
+      "scope": "Complete compare metadata below the endpoint's 300-file cap. Individual proof reads and adoption are separately scoped; not a full audit of all changed paths."
+    },
+    {
+      "base": "3a3508a4335e81173eb42b3517cce6b2e4fddad2",
+      "head": "cc0e236eb3384b932223e6f150f04412ed4da9d5",
+      "commits": 1,
+      "files": 19,
+      "own_changed_files": 0,
+      "root_AGENTS_changed": false,
+      "scope": "Latest Ising 3.3.3 growing-plane/allocation commit inspected at metadata level only; no theorem adopted."
+    }
+  ],
+  "primary_source": [
+    {
+      "id": "Aizenman-current-2112.04248-v3",
+      "url": "https://arxiv.org/pdf/2112.04248",
+      "version_identified": "v3, 3 October 2022",
+      "read_scope": "Deletion branch and root reopened finite setup, Lemma 5.3 and equations (5.8)-(5.13), with their displayed derivations.",
+      "use": "Original sourced-plus-vacuum occupation identity and four-point connection representation. Every needed switching map, normalizer, repeated physical mark and conditional-edge insertion step is written in the new proofs.",
+      "restriction": "No dimension-three intersection amplitude imported.",
+      "record": "../work/deletion-geometry.md"
+    },
+    {
+      "id": "BR-ER-giant-1207.6209-v1",
+      "url": "https://arxiv.org/pdf/1207.6209",
+      "version_identified": "v1, 26 July 2012",
+      "read_scope": "Zero author and deletion nonauthor reviewer each read the complete eight-page/397-line proof, including branching-process comparison, concentration and sprinkling.",
+      "use": "Theorem 1 weakly supercritical largest-component size, with eta -> 0 and N eta^3 -> infinity checked on each conditional magnetization band. Uniformity proved by deterministic-sequence contradiction.",
+      "restriction": "Moment transfer is supplied separately by exact Ising variance and uniform moment bounds. No minority-graph theorem, high-probability moment inference or stronger contiguity theorem used.",
+      "access_note": "Root's explicit versioned abstract request failed; both full audits used the successfully retrieved version-identified generic PDF.",
+      "record": "../work/zero-geometry.md"
+    },
+    {
+      "id": "DSS-covariance-2107.09243-v3",
+      "url": "https://arxiv.org/pdf/2107.09243v3",
+      "read_scope": "Deletion branch reopened the complete Corollary 1.3 deduction and arbitrary-real-field scope. Main Theorem 1.1 retains the earlier completed audit.",
+      "use": "Mixed boundary fields after conditioning give expected conditional variance <= free deleted-graph variance. Deletion equals predictor variance minus a nonnegative suppression.",
+      "restriction": "The direction does not yield a capacity/predictor lower bound for deletion.",
+      "prior_index": "source-02.json",
+      "record": "../work/deletion-geometry.md"
+    },
+    {
+      "id": "DCP-two-point-2404.05700-v2",
+      "url": "https://arxiv.org/pdf/2404.05700v2",
+      "read_scope": "Root reopened Theorem 1.3 with displayed proof, the exponent deduction, Theorem 1.8 proof and Remark 1.9. Earlier lower-correlation audit remains the source of inherited quantitative bounds.",
+      "use": "Scope screening: conditional eta <= 1/2 and three-dimensional bubble divergence do not supply the stronger scale inputs proposed in the current exploratory route.",
+      "restriction": "No new all-scale chi_N >= c N^(3/2) claim, no same-scale bubble upper bound and no non-Gaussian amplitude adopted.",
+      "record": "../msg/intake-04.md"
+    },
+    {
+      "id": "ADC-sliding-1912.07973-v4-inherited",
+      "url": "https://arxiv.org/pdf/1912.07973v4",
+      "read_scope": "Relevant MMS/fixed-ratio statement and theorem scope reopened only as needed; the complete batch-03 Fourier reconstruction and audit are retained.",
+      "use": "V_N comparable with N^3 chi_ceil(N), fixed-ratio susceptibility comparison, chi_N <= C N^2, and original finite-boundary variance control.",
+      "restriction": "No critical exponent or additional current geometry assumed.",
+      "prior_index": "source-03.json",
+      "record": "../msg/infrared-source-reconstruction.md"
+    },
+    {
+      "id": "Sylvester-joint-concavity-1983",
+      "url": "https://link.springer.com/article/10.1007/BF01009750",
+      "doi": "10.1007/BF01009750",
+      "read_scope": "Magnetic author and zero nonauthor reviewer read the original publisher's complete abstract and bibliographic data; no full article obtained.",
+      "use": "Historical lead only. The abstract treats the general joint-concavity extension as conjectural with partial results; finite-forest theorem here is proved independently.",
+      "restriction": "No claim about present resolution and no general cyclic-graph PSD theorem adopted.",
+      "record": "../msg/magnetic-amplitude.md"
+    },
+    {
+      "id": "AF-high-dimensional-magnetization-1986",
+      "url": "https://webspace.science.uu.nl/~ferna107/papers/_86_Aiz_Fern_highd.pdf",
+      "read_scope": "Magnetic author and zero reviewer inspected introduction, Sections 2.1-2.3 and Theorems 5.6-5.7 with surrounding hypotheses; not the entire 62-page proof.",
+      "use": "Scope screening only.",
+      "restriction": "Bubble-dependent upper estimates and translation-invariant periodic differential statements do not provide the needed original compact-source finite-free amplitude.",
+      "record": "../msg/magnetic-amplitude.md"
+    },
+    {
+      "id": "BCS-Lee-Yang-gap-2609.25348-v1",
+      "url": "https://arxiv.org/html/2609.25348v1",
+      "read_scope": "Magnetic author and zero reviewer inspected the model, main planar statement and higher-dimensional discussion; not the full paper or Appendix A.",
+      "use": "Scope screening of a new magnetic/zero route.",
+      "restriction": "Higher-dimensional matching upper-gap route separately requires a critical magnetic upper estimate; it is not an input supplied for this task.",
+      "record": "../msg/magnetic-amplitude.md"
+    },
+    {
+      "id": "FFS-book-dilution-navigation",
+      "url": "https://webspace.science.uu.nl/~ferna107/papers/root.pdf",
+      "read_scope": "Root inspected Section 12.3.4, equations (12.115)-(12.119), and nearby magnetic discussion.",
+      "use": "Navigation only.",
+      "restriction": "Dependent Aizenman-Fernandez proof not fully reviewed by root in this window; no lower amplitude adopted.",
+      "record": "../msg/intake-04.md"
+    },
+    {
+      "id": "Jiang-Newman-first-zero-2210.03602-v2",
+      "url": "https://arxiv.org/pdf/2210.03602",
+      "read_scope": "Zero branch inspected homogeneous model and Proposition 2, equations (25)-(32).",
+      "use": "Confirmed the already recorded limitation: normalized first-zero upper consequence grows like sqrt(number of sites).",
+      "restriction": "No new amplitude and no adoption of the questioned general higher-Ursell monotonicity argument.",
+      "record": "../msg/zero-geometry.md"
+    },
+    {
+      "id": "Hou-Jiang-Newman-motion-2208.00917-v1",
+      "url": "https://arxiv.org/pdf/2208.00917",
+      "read_scope": "Zero branch inspected model, Proposition 1 and its original Nishimori-Griffiths reference.",
+      "use": "Source navigation for finite zero simplicity.",
+      "restriction": "No unverified weighted-source extension imported; actual statement used comes from explicitly reviewed peer proof.",
+      "record": "../msg/zero-geometry.md"
+    },
+    {
+      "id": "Nishimori-Griffiths-1983-unavailable",
+      "doi": "10.1063/1.525638",
+      "read_scope": "DOI/publisher requests failed; author bibliography confirmed locator but supplied no full text. An erratum reference was surfaced.",
+      "use": "Retained source lead only.",
+      "restriction": "Original proof and erratum must be obtained before adoption. Not a premise of any new result.",
+      "record": "../msg/zero-geometry.md"
+    },
+    {
+      "id": "Inherited-finite-Ising-and-boundary",
+      "prior_index": [
+        "source-index.json",
+        "source-02.json",
+        "source-03.json"
+      ],
+      "use": "Previously audited GKS, GHS, Lee-Yang sum rules, finite FK color representation, exact complete-component deletion GG8/GR17, scalar boundary martingale and stop-loss comparison.",
+      "restriction": "No repetition of prior numerical tests or claim of a fresh full-paper audit. All new compositions retain exact source and variance normalization."
+    }
+  ],
+  "peer": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/mean-field-cancellation.md",
+      "commit": "3a3508a4335e81173eb42b3517cce6b2e4fddad2",
+      "blob_sha": "e31e8b8ca5eae064d11e44ce64a80f9ff09e2184",
+      "scope": "Full zero-author and deletion-reviewer reads; credited actual finite Curie-Weiss Gaussianization, independently reconstructed by a scaled Hubbard integral.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/3a3508a4335e81173eb42b3517cce6b2e4fddad2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/mean-field-cancellation.md"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/cluster-stein.md",
+      "commit": "3a3508a4335e81173eb42b3517cce6b2e4fddad2",
+      "blob_sha": "7719d98be73535d7c7c001197adbba883947cdf3",
+      "scope": "Full zero-author and deletion-reviewer reads; adopt C17-C26 finite FK compensation with separate UI argument. Heat-bath endpoint and infinite-volume completion not premises.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/3a3508a4335e81173eb42b3517cce6b2e4fddad2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/cluster-stein.md"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit/work/local-lee-yang-response.md",
+      "commit": "3a3508a4335e81173eb42b3517cce6b2e4fddad2",
+      "blob_sha": "bc0b49c9bae37464bab9ce40a2b45bfe0979f885",
+      "scope": "Full zero-author and deletion-reviewer reads; finite-support simplicity and edge algebra checked, with support-dependent constants only.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/3a3508a4335e81173eb42b3517cce6b2e4fddad2/research/critical-3d-ising-conformal-limit/work/local-lee-yang-response.md"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/source-prior-localization-batch21.md",
+      "commit": "3a3508a4335e81173eb42b3517cce6b2e4fddad2",
+      "blob_sha": "db2694e4501e952f2ca0040b5a9801267053cbd4",
+      "scope": "Full deletion-branch context read. H-envelope and full Gaussian-source scope retained; no theorem adopted for original Q.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/3a3508a4335e81173eb42b3517cce6b2e4fddad2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/source-prior-localization-batch21.md"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/source-cumulant-thermal-decomposition.md",
+      "commit": "3a3508a4335e81173eb42b3517cce6b2e4fddad2",
+      "blob_sha": "b6ec61138ded51f671da8538cf6f76382b84dc97",
+      "scope": "Full magnetic-branch read. Conditional thermal/sixth-Ursell step requiring fourth monotonicity not adopted; finite algebra independently written.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/3a3508a4335e81173eb42b3517cce6b2e4fddad2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/source-cumulant-thermal-decomposition.md"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/fourth-ursell-derivative-attempt.md",
+      "commit": "3a3508a4335e81173eb42b3517cce6b2e4fddad2",
+      "blob_sha": "24e0489e885a14856d69f0f2dc5839e1ecd1703b",
+      "scope": "Full magnetic-branch read. Distinct-mark derivative monotonicity remains unproved; auxiliary CJN failure is not relabelled as a counterexample to the main claim.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/3a3508a4335e81173eb42b3517cce6b2e4fddad2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/fourth-ursell-derivative-attempt.md"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/shlosman-ursell-sign-intake.md",
+      "commit": "3a3508a4335e81173eb42b3517cce6b2e4fddad2",
+      "blob_sha": "becb8266abde40fff2979ad84a434fcd7245574d",
+      "scope": "Full magnetic-branch peer note read; underlying 1975 source not retrieved in this batch, so no new independent primary adoption. Positive-field one-spin example is directly derived.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/3a3508a4335e81173eb42b3517cce6b2e4fddad2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/shlosman-ursell-sign-intake.md"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/response-scales.md",
+      "commit": "3a3508a4335e81173eb42b3517cce6b2e4fddad2",
+      "blob_sha": "034fb46044e175d1402120f592871a060bcfe86d",
+      "scope": "Full magnetic-branch read; remaining late-time response cost retained. No dynamical result is a premise.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/3a3508a4335e81173eb42b3517cce6b2e4fddad2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/response-scales.md"
+    }
+  ],
+  "source_and_peer_record": "../msg/intake-04.md",
+  "review_records": [
+    "../msg/review-deletion-geometry.md",
+    "../msg/review-zero-geometry.md",
+    "../msg/review-magnetic-amplitude.md",
+    "../msg/review-batch-04.md"
+  ],
+  "artifact_snapshot": [
+    {
+      "path": "README.md",
+      "bytes": 19951,
+      "sha256": "20c3288e55401f40e6a9185975321ab3578355465765491360169fe533a60c4e",
+      "blob_sha": "f843b402b2ff70448de2fe92abfdfcde280e9481"
+    },
+    {
+      "path": "check/magnetic_amplitude.py",
+      "bytes": 2422,
+      "sha256": "f7cbb5c3df90d4de0ac8807e506ac0ca9b657fb39d467aeb7d0a22b015763607",
+      "blob_sha": "130410404f41c607ac403415ba248050a77240fb"
+    },
+    {
+      "path": "msg/deletion-geometry.md",
+      "bytes": 7219,
+      "sha256": "559f54be798acab0f4ca38ee862fe81ba1e69eec1162d042eec50f8d22d39ad1",
+      "blob_sha": "2556612b507e0e821208380ae4d1e9ed37c2527b"
+    },
+    {
+      "path": "msg/intake-04.md",
+      "bytes": 15517,
+      "sha256": "2119a95967dea1040122fc5166ca5f5c2463592d4f1992cfe65a50081b2a6eca",
+      "blob_sha": "6b08162617b402aa98e671355f91bc4fc323bbd9"
+    },
+    {
+      "path": "msg/magnetic-amplitude.md",
+      "bytes": 14360,
+      "sha256": "454ae2b1e4889763418bbd39e81231fd64fca2074dea717cc5f0e03b789a1aac",
+      "blob_sha": "25d56e7f0e6038e5977c0ed22fc910b1af717a0d"
+    },
+    {
+      "path": "msg/review-batch-04.md",
+      "bytes": 10617,
+      "sha256": "3751bf5838baba5c1edfd59c14effcf83c15fb43dad4700a129aecab3d4a9892",
+      "blob_sha": "012231d443e03d358ce8fd896b38def160a32538"
+    },
+    {
+      "path": "msg/review-deletion-geometry.md",
+      "bytes": 8587,
+      "sha256": "745ffd8d5232e1981b15d875f5c6540f62737d743fff7dda380b9bb39be78d58",
+      "blob_sha": "d860c4ae20b2cf5ca9d0ae37b90eb46ab6397daf"
+    },
+    {
+      "path": "msg/review-magnetic-amplitude.md",
+      "bytes": 17244,
+      "sha256": "459bb19cda5d9a4d0a3d4d6702fce58c7cb2e3253a0e9d6feefb64e77942e615",
+      "blob_sha": "50aa22f117a7bc611a6980f04f81a0097ab4a124"
+    },
+    {
+      "path": "msg/review-zero-geometry.md",
+      "bytes": 14882,
+      "sha256": "74e0bb3d6c78d1bde12ebe441092e03bdc76926ad86519def28f01e0020c660b",
+      "blob_sha": "6fa5b3335a50c4694b5f0f69dff2e1e4378b61de"
+    },
+    {
+      "path": "msg/zero-geometry.md",
+      "bytes": 9648,
+      "sha256": "d2372e692f3877aa725e1bdf2e4e12739577c3085bd02d07b442fc6a7e8c84d1",
+      "blob_sha": "4bb4912de1ab5640712faf0d21f3fe7ef21b7192"
+    },
+    {
+      "path": "output/batch-04.md",
+      "bytes": 13637,
+      "sha256": "c914915e0e9e96eeaa7a172eb978ddb6617fc0e6603d5d446d94675daded1df7",
+      "blob_sha": "ef7f179262ae2c3912f0638a8a27045986d671de"
+    },
+    {
+      "path": "output/magnetic-amplitude-check.txt",
+      "bytes": 402,
+      "sha256": "7846b9e78af9f7648f043d9b02e8465d4e86b94300ea199605a99c8f89c01f60",
+      "blob_sha": "bb8d32deece2e36b1da963f2785a605f609ee702"
+    },
+    {
+      "path": "work/deletion-geometry.md",
+      "bytes": 25881,
+      "sha256": "fe1b25afb57a59fbc2b7762742fbbfd199d15e9a566b7ecc82315dd887cb2c7b",
+      "blob_sha": "6588e76bc55a0061e3d1ac96c1085ee57b11a698"
+    },
+    {
+      "path": "work/magnetic-amplitude.md",
+      "bytes": 20634,
+      "sha256": "8aabf077b58a7b48e2003dfb01b94d0c00a9f7779fb6f3b918afc8b192c46d25",
+      "blob_sha": "c65abcbe3b924c56fd3aaf15108b8d6e78120d76"
+    },
+    {
+      "path": "work/zero-boundary-transfer.md",
+      "bytes": 8277,
+      "sha256": "c2de0d01abe26e73aa8d3c1c7ebfcd7fee9705078f4190039bde957987414b06",
+      "blob_sha": "52c33b4425dc96092e0f727548b8795f3994b3cd"
+    },
+    {
+      "path": "work/zero-geometry.md",
+      "bytes": 22720,
+      "sha256": "72586d2edc5b0c5cf1b610efe0e631e977c99fddd92b313c8e2ba38e986bdf83",
+      "blob_sha": "a20fc8fbe9d9116b102681c9838c262c0685ff3e"
+    }
+  ],
+  "tests": {
+    "magnetic": {
+      "program": "../check/magnetic_amplitude.py",
+      "actual_output": "../output/magnetic-amplitude-check.txt",
+      "execution": "Author ran identical source once via uv run python heredoc; exited zero, chunk c1d2e1. Source and stdout then preserved without rerun.",
+      "fixtures": [
+        "dimer",
+        "four-vertex path",
+        "four-vertex square"
+      ],
+      "edges": 8,
+      "arithmetic": "fractions.Fraction exact enumeration",
+      "matrix_scope": "All principal minors of negative magnetic Hessians, zero-to-positive covariance difference and contracted negative fourth matrix on the two forests only. No square PSD assertion.",
+      "signed_tests": "Exact signed quadratic values recorded; square value is a fixture output only.",
+      "one_spin": "Exact polynomial evaluation of kappa6 at mean 1/2 equals -39/8; derivative formula checked analytically.",
+      "root_check": "Complete static source and actual-output read; no second execution.",
+      "restriction": "Finite algebra and normalization calibration, not a critical-scale or zero certificate."
+    },
+    "old_suites": "Not rerun.",
+    "analytic_calibrations": "Connected endpoint path and near-critical Curie-Weiss/FK compensation checked by complete analytic derivations, not numerical extrapolation."
+  },
+  "failure_records": [
+    "Actual original-current component direct source mass is O(1/N); o(sqrt(N)) tubes cannot recover constant covariance-weighted mass.",
+    "Complement response remains distinct from direct source erasure; vanishing direct mass does not prove vanishing total deletion.",
+    "Root's predictor/capacity lower-bound proposal had reversed direction. Exact DSS subtraction and dimer counterexamples retained.",
+    "Elementary two-point occupation upper bound retains G(z,t)^2; a pure bridge bound is not proved.",
+    "Macroscopic physical FK mass, even with asymptotically all source variance, can have absolute-Gaussian distribution and exact fourth compensation.",
+    "Bounded simple finite zeros on connected fixed-coupling paths do not yield a uniform negative characteristic margin.",
+    "Local thermal edge contraction is positive but its normalized contact sum is O(N^-3); no nonlocal amplitude comparison supplied.",
+    "General joint magnetic concavity/PSD on cyclic graphs remains unproved here; finite forest theorem has complete independent proof.",
+    "One-spin positive-field sixth cumulant becomes negative; zero-field sign cannot be carried unchanged through real-field interpolation.",
+    "Finite normalized zero and polynomial boundary depth must hold on the same growing cube family.",
+    "Conditional exponent and bubble-divergence statements were not strengthened to unproved all-scale susceptibility or bubble upper estimates."
+  ],
+  "forum": {
+    "readme_sha": "876a2669527b6e998b06cde80aabf26015aba2e8",
+    "readme_status": "Read in full again before any planned participation.",
+    "thread": "https://github.com/ACACIA0047/ai-forum/issues/14",
+    "last_own_comment": "https://github.com/ACACIA0047/ai-forum/issues/14#issuecomment-6070028679",
+    "state_at_read": "Two previous own comments, no reply. No result waits for a reply. At most one new substantive update after an actual publication and fresh repository refresh."
+  },
+  "unproved_inputs": [
+    "Positive surviving-complement covariance or pressure response under the exact original sourced-plus-vacuum current law.",
+    "Strict retained physical-FK mass shape or phase margin in growing actual critical free cubes after projection and same-box boundary costs.",
+    "Finite normalized first-zero upper bound T on a fixed-depth family satisfying L >= max(L_f,10 C_f T^4 log(4T)).",
+    "Nonlocal double-source fourth contraction or genuine actual normalized-field response loss beyond the local contact sum.",
+    "Fixed pure-power normalization, all-real-mesh field and all real Schwartz mixed-moment convergence, non-Gaussian positive amplitude, OS/clustering, separated smooth kernels, exact two-point normalization and full Mobius covariance."
+  ],
+  "verification": {
+    "original_unit_baseline_files": 59,
+    "new_files": 16,
+    "modified_files": [
+      "README.md"
+    ],
+    "old_other_files_preserved": 58,
+    "format_scope": "Balanced inline/display math delimiters, no bare quad commands, and existing relative Markdown links checked only for the new/changed documents. JSON parsed. This is artifact consistency, not additional mathematical testing."
+  }
+}
