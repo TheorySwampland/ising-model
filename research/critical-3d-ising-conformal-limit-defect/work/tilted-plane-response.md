@@ -1,6 +1,6 @@
 # Physical plane response along a tilted segment
 
-Research date: 2026-10-08. This note proves a logarithmic Fisher bound for the **complete central physical plane**, uniformly over the admissible amplitude of a finite segment source. A mixed partition function also gives an exponential lower bound for the physical-plane affinity between any two admissible amplitudes. The exact mixed-partition identity is finite-width; its bound passes to the canonical complete-plane law. A stronger relative-entropy window and the corresponding tilted complete-slab Fisher estimate remain open.
+Research date: 2026-10-08. This note proves a logarithmic Fisher bound for the **complete central physical plane**, uniformly over the admissible amplitude of a finite segment source. A mixed partition function also gives an exponential lower bound for the physical-plane affinity between any two admissible amplitudes. The exact mixed-partition identity is finite-width; its bound passes to the canonical complete-plane law. The subsequent [complete-slab theorem](tilted-slab-response.md) proves the corresponding uniform Fisher bound and extends the entropy window to arbitrary admissible baselines. A stronger entropy window and unrestricted thicker-slab logarithmic affinity control remain open.
 
 ## Setting
 
@@ -190,7 +190,7 @@ For the literal unit-strength shift of the length-\(2N+1\) segment through the o
 
 Thus the affinity of these complete physical-plane marginals cannot vanish faster than this power of segment length. The lower bound still tends to zero, so it does not prove a nonzero overlap of the two entire translated straight-line states.
 
-## Why the complete slab needs another step
+## The additional complete-slab step
 
 Let \(0<h<N\), and observe the full physical slab \([-h,h]\). In the tilted strip, the projected score has the exact form
 
@@ -212,7 +212,7 @@ Indeed, viewed from \(z=h\), the tilted source extends \(N-h\) sites toward the 
 
 is not an established identity in this background. It was valid for the unperturbed stationary strip in the existing slab theorem; transplanting it to the tilted slab would be an error.
 
-Equation (2) bounds the central variance by \(C_E(2h+1)\), with the existing \(C_E\), and bounds cross covariances of distinct physical source blocks. It does not alone bound the two individual variances of the conditional boundary functions in (13). No width-uniform \(O(h+\log N)\) Fisher bound at nonzero amplitude for the complete slab is established here.
+Equation (2) bounds the central variance by \(C_E(2h+1)\), with the existing \(C_E\), and bounds cross covariances of distinct physical source blocks. It does not alone bound the two individual variances of the conditional boundary functions in (13). The subsequent [slab proof](tilted-slab-response.md) compares each boundary law with a shorter reflection-symmetric softened segment. Its remote-end projected density estimate and a canonical fourth moment supply the additional variance control, proving \(I_{N,h}(\theta)\le C[h+\log(2N)]\) for all admissible amplitudes. This does not validate (14) in the original asymmetric background.
 
 ## Entropy scope
 
@@ -222,4 +222,4 @@ The known source-range and full-density moment estimates remain of order \(N\) i
 
 ## Dependency and review
 
-The task baseline was `fcbc54b1158766e99e813e2e27d6570357ec0639`. The signed energy product estimate, admissible tilted-state passage, and existing physical-slice approximation were used as established inputs; their earlier verifications were not repeated. The root agent independently read and reconstructed the finite-strip score identity, constants, mixed-source central overlap, rectangle identity, and canonical inequality-only limit passage, and approved them. The further independent [written-file review](../msg/tilted-plane-fisher-review.md) passed the all-amplitude Fisher and mixed-affinity formulas, their constants, the inhomogeneous admissibility, and the finite-observation/full-plane passage. The [handoff](../msg/tilted-slab-fisher.md) records the remaining slab and entropy limitations. No continuum displacement matching or bulk conformal result follows from this fixed-lattice plane estimate.
+The task baseline was `fcbc54b1158766e99e813e2e27d6570357ec0639`. The signed energy product estimate, admissible tilted-state passage, and existing physical-slice approximation were used as established inputs; their earlier verifications were not repeated. The root agent independently read and reconstructed the finite-strip score identity, constants, mixed-source central overlap, rectangle identity, and canonical inequality-only limit passage, and approved them. The further independent [written-file review](../msg/tilted-plane-fisher-review.md) passed the all-amplitude Fisher and mixed-affinity formulas, their constants, the inhomogeneous admissibility, and the finite-observation/full-plane passage. The [original handoff](../msg/tilted-slab-fisher.md) records the slab and entropy limitations at that stage; the new slab theorem resolves its Fisher question while retaining the entropy length factor. No continuum displacement matching or bulk conformal result follows from this fixed-lattice plane estimate.

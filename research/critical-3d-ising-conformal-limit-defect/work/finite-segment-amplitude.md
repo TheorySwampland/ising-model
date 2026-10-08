@@ -316,7 +316,7 @@ J(P_{\theta_N,N},P_0)=O(N^{-1}),
 
 These bounds use \(I_N=O(\log N)\) and \(L_N^2=O(N)\). They are uniform in the size of the observed transverse plane, not merely for a fixed finite local observable.
 
-The amplitude window in (19) shrinks with \(N\). It does not cover \(\theta=1\) for an arbitrarily long fully shifted segment, and it does not control the overlap of entire translated straight-line Perron states. A uniform estimate through that finite path would still require new information. Likewise, the proved bounds do not settle the second inverse-gap endpoint: the logarithmic Fisher upper bound can still grow without bound.
+The amplitude window in (19) shrinks with \(N\). It does not cover \(\theta=1\) for an arbitrarily long fully shifted segment, and it does not control the overlap of entire translated straight-line Perron states. The later [tilted-plane theorem](tilted-plane-response.md) and [tilted-slab theorem](tilted-slab-response.md) control Fisher information throughout the admissible path and provide finite-amplitude distance bounds; a positive long-segment overlap still does not follow. Likewise, the proved bounds do not settle the second inverse-gap endpoint: the logarithmic Fisher upper bound can still grow without bound.
 
 ## Review
 
