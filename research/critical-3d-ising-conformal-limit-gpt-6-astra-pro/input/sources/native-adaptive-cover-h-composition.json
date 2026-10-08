@@ -1,0 +1,133 @@
+{
+  "unit": "Ising 3.3.1",
+  "date": "2026-10-08",
+  "obligations": [
+    "O3"
+  ],
+  "scope": "Original Gaussian ordered endpoint/native law in the prescribed critical free state, retaining the marked odd-edge component and the coupled augmented full component. For every real N>=1, deterministic integer k>=1 and 0<=r<=1, arbitrary fully record-adaptive covering sets of diameter at most rN obey the susceptibility-ratio estimate. The exponent3/2 version holds on H/SQ with the actual mesh term; the all-real two-sided-power calibration is explicitly conditional.",
+  "result": [
+    "Peer NC11: E C_(N,k,r)^2<=Ck chi_floor(rN)/chi_N under the actual original-native law. The supremum is over fully adaptive finite-diameter sets; disjointization pays exactly one factor k.",
+    "Existing SI19–20 substitutes directly into NC11 to give Ck(r+N^-1)^(3/2) on the same H/SQ widths, without a new scale selector, a strict-record-list intersection or a grid union bound.",
+    "When k_N(r_N+N^-1)^(3/2)->0, covered mass vanishes in L2/probability. This is not positive total native mass or a uniform critical-order3/2-energy theorem.",
+    "The additional two-sided power calibration has exponent3-p and the specified clump probability exponent3-2p-p^2/3. It remains conditional and proves no actual critical exponent or finite-event probability lower bound."
+  ],
+  "internal_inputs": [
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-adaptive-cover-mass.md",
+      "bytes": 15152,
+      "sha256": "f70890b4a7ef762d499f746d6f090c7442c903747cc820d856473262d3c934da",
+      "git_blob": "11cbf42d195f9d7c043238bbdbcaf39ee78b4436",
+      "source_category": "mathematical_author",
+      "uses": [
+        "NB author",
+        "NC bounded intake"
+      ],
+      "reading_scopes": [
+        "Fresh complete 246-line author, NC1-17 independently reconstructed. Context and upper-cover comparison; not a premise of finite NB2."
+      ],
+      "original_read_commits": [
+        "cfa1732925ba7ed3974cf90fec4273e5ef629bcc"
+      ],
+      "commit": "45372c2790b68e779f0e2efc60b987b9e9b75fc7",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/45372c2790b68e779f0e2efc60b987b9e9b75fc7/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-adaptive-cover-mass.md"
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-native-adaptive-cover-mass.md",
+      "bytes": 20288,
+      "sha256": "99cdc91befe3a3be191e9826841c58794baa6db091fd89501e5712d74f4f2961",
+      "git_blob": "7b6ed0e144d8abec1c3ffdf8bdf5919c72cd5e98",
+      "source_category": "proof_review",
+      "uses": [
+        "NB author",
+        "NC bounded intake"
+      ],
+      "reading_scopes": [
+        "Fresh complete 150-line review; no inference from PASS label alone."
+      ],
+      "original_read_commits": [
+        "cfa1732925ba7ed3974cf90fec4273e5ef629bcc"
+      ],
+      "commit": "45372c2790b68e779f0e2efc60b987b9e9b75fc7",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/45372c2790b68e779f0e2efc60b987b9e9b75fc7/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-native-adaptive-cover-mass.md"
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch31-source-index.json",
+      "bytes": 178355,
+      "sha256": "3f1cceb5ae75f3d1f2aec93212ec46cf5d6e3b7d5d34796aa07a6e90307f75b5",
+      "git_blob": "d09bc92974dac870589b5209dcd3a14b2114962f",
+      "source_category": "provenance",
+      "uses": [
+        "NB author",
+        "NC bounded intake"
+      ],
+      "reading_scopes": [
+        "Exact complete bytes; proof/review/source verification and reading/provenance/publication records inspected. No complete historical tree preservation recertification."
+      ],
+      "original_read_commits": [
+        "cfa1732925ba7ed3974cf90fec4273e5ef629bcc"
+      ],
+      "commit": "45372c2790b68e779f0e2efc60b987b9e9b75fc7",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/45372c2790b68e779f0e2efc60b987b9e9b75fc7/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch31-source-index.json"
+    },
+    {
+      "path": "work/review-current-sq-8811-intake.md",
+      "bytes": 20391,
+      "sha256": "9035a0f4bc15fd3376bd40e078f057bbace0e02d84ac5a6f555908fcf77bd982",
+      "git_blob": "605ceaf7627699299ae96440305f9b0536234a86",
+      "source_category": "proof_review",
+      "uses": [
+        "BQ/BI retained chain",
+        "NB retained chain",
+        "NB independent review"
+      ],
+      "reading_scopes": [
+        "Prior full SQ/SB/OE/WB plus BR hypothesis-composition audit retained.",
+        "Retained independent review, not a fresh primary-paper proof review.",
+        "Fresh sections 2-3 and reading/scope statements; not a new complete audit of every cited source."
+      ],
+      "original_read_commits": [],
+      "commit": "45372c2790b68e779f0e2efc60b987b9e9b75fc7",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/45372c2790b68e779f0e2efc60b987b9e9b75fc7/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-current-sq-8811-intake.md"
+    },
+    {
+      "path": "work/current-sq-8811-intake/intake.md",
+      "bytes": 19539,
+      "sha256": "1f6b0ece65e3ce15384c60f794ee0e07293d90bb62b6b9c07d355974c5082dc6",
+      "git_blob": "82df4270508055e892a5ca1b22ca518aa67af849",
+      "source_category": "inherited_mathematical_interface",
+      "uses": [
+        "NB retained chain",
+        "NB independent review"
+      ],
+      "reading_scopes": [
+        "Own authored complete SQ/H source intake and SI16-20 derivation; geometry complete non-author review retained.",
+        "Fresh section 5, SI16-SI20; SQ implies the H inequality class, then H implies normalized susceptibility bounds, independently reconstructed."
+      ],
+      "original_read_commits": [],
+      "commit": "45372c2790b68e779f0e2efc60b987b9e9b75fc7",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/45372c2790b68e779f0e2efc60b987b9e9b75fc7/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/current-sq-8811-intake/intake.md"
+    }
+  ],
+  "verification": {
+    "proof": "work/current-native-cfa-intake/intake.md",
+    "review": null,
+    "kind": "Complete fixed-cfa peer-author and full-nonauthor-review reading, independent NC1–17 reconstruction, and coordinator full source/intake reading. The H corollary substitutes the previously independently reviewed SI estimate. No separate nonauthor review of this intake document itself is claimed.",
+    "files": {
+      "work/current-native-cfa-intake/intake.md": {
+        "bytes": 6616,
+        "sha256": "f9e481cf0edeadff5f352a85943f2524d0a0a5ce1290ee68b941cda96d63b527",
+        "git_blob": "48ebe1f9106d062e8bf95e66dddf7e2890c0eb71"
+      },
+      "work/current-native-cfa-intake/intake.json": {
+        "bytes": 3597,
+        "sha256": "8321c400a48d15c99a408d21b1ad6d89242a834bff58c77e69daf8c48dc483d8",
+        "git_blob": "69bda950ae3430ae99e830b47d2b17129ab3f39d"
+      }
+    }
+  },
+  "archive_boundary": "All authoring-stage intakes, manifests and completed reviews retain their exact bytes and actual reading dates. The current record resolves the actual adopted paths; original proposed paths and pending labels are historical. A null review makes no separate nonauthor-review claim for the intake itself.",
+  "primary_boundary": "Only expressly recorded new statement/applicability checks and finite arguments are freshly reconstructed. Earlier current-existence, DSS, DS, Lee–Yang, infrared and MMS qualifications are retained. Exact hashes do not certify every historical primary proof.",
+  "remaining": "Positive original non-Gaussian amplitude, the actual native susceptibility-scale lower-energy premise, required complete numerator/degree tails and original O1–O5 remain open.",
+  "research_companion": "work/native-mean-bubble-bridge.md",
+  "companion_boundary": "The frozen intake companion mention resolves to this current sibling-work path; no scratch absolute path or earlier publication locator is rewritten."
+}
