@@ -1,0 +1,136 @@
+{
+  "schema": "ising-3.3.2/batch80-artifact-report/v2",
+  "prepared_utc": "2026-10-08 23:47:13 UTC",
+  "files_excluding_this_report": [
+    {
+      "path": "ENTRY.md",
+      "kind": "modified",
+      "bytes": 214926,
+      "lines": 1376,
+      "sha256": "c78d4a93b9ae8453a123f515ff1eeba635b402a759a336b6aa5fbe6c29e25188",
+      "git_blob_sha": "8a2e67ecd393de4fb805f7673dbb99995b52ee64"
+    },
+    {
+      "path": "README.md",
+      "kind": "modified",
+      "bytes": 279581,
+      "lines": 2505,
+      "sha256": "4edfbbd4ec3656bfc5ddbfe0f1dd307d7113da7d7d18ff3018d050bb858fe104",
+      "git_blob_sha": "3d971fe054b68dbaa411c6e8e655c9d6b001ba56"
+    },
+    {
+      "path": "checks/README.md",
+      "kind": "modified",
+      "bytes": 147018,
+      "lines": 833,
+      "sha256": "e0efe147551639daf7d48ffc64d53bb8a7c6b20e2338272200bf3b85d0fff001",
+      "git_blob_sha": "b34b761fa01a2bbf9c307caa95d7994274aa1e91"
+    },
+    {
+      "path": "output/status.md",
+      "kind": "modified",
+      "bytes": 361399,
+      "lines": 3798,
+      "sha256": "244b3a194096f7831156e546a66d4eb20ebc61de8a71b766669edfd31000ec6b",
+      "git_blob_sha": "1bf5458dd741a8299213468dd6c6c913e0778796"
+    },
+    {
+      "path": "work/source-audit.md",
+      "kind": "modified",
+      "bytes": 300612,
+      "lines": 1504,
+      "sha256": "26c76fcbe6d65f93b4f065200916ea5205613b92e02df6518c42b3e5e9f0b11b",
+      "git_blob_sha": "c38ef18556c6b07d9c24f1d7a98958f0961b30e4"
+    },
+    {
+      "path": "work/all-scale-bubble-queue-count.md",
+      "kind": "new",
+      "bytes": 19161,
+      "lines": 203,
+      "sha256": "f223ae27120642f56ead402695c55eba03f3fa99ca54efa16c87c3b241f1e349",
+      "git_blob_sha": "bac3238c92d70f00185aec0ae8cc0ab3437396b5"
+    },
+    {
+      "path": "work/review-all-scale-bubble-queue-count.md",
+      "kind": "new",
+      "bytes": 31196,
+      "lines": 239,
+      "sha256": "f573670bec1c69d34bdc0e2dfb1b3fc08c7b5a0c8e108ac5fc21af64267341a4",
+      "git_blob_sha": "83c6067e8e5b9e8a4d67ad99c1c64537fd022d99"
+    },
+    {
+      "path": "input/batch80-resumption.md",
+      "kind": "new",
+      "bytes": 10636,
+      "lines": 99,
+      "sha256": "c26db969fd8656057756f00a6d8f93e1d16a912cb4f654f59b715757bc5dbc26",
+      "git_blob_sha": "746c7f574eac3d3ea58828ec38c8ef0f755879ef"
+    },
+    {
+      "path": "input/batch80-source-index.json",
+      "kind": "new",
+      "bytes": 137860,
+      "lines": 1091,
+      "sha256": "4aae4251946e6ea9d44cd0b97eb7b3643ae5ef7a20d555239faa0f35524db74b",
+      "git_blob_sha": "3b242473b26d9dd882c771ed323bc1815b77449b"
+    }
+  ],
+  "verification": {
+    "required_mathematical_or_scope_corrections": 0,
+    "all_raw_reviews_separately_actual": true,
+    "all_final_review_prefixes_preserved": true,
+    "independent_final_bindings": {
+      "BQC": {
+        "reviewer": "capacity_boundary_research",
+        "complete_mathematical_reviewer": "capacity_boundary_research",
+        "final_binding_scope": "Same complete mathematical reviewer performs final exact binding.",
+        "verdict": "PASS",
+        "actual_final_review": "83c6067e8e5b9e8a4d67ad99c1c64537fd022d99"
+      }
+    },
+    "history_navigation_changes_only": false,
+    "declared_source_attribution_additions": {
+      "BQC": null
+    },
+    "no_new_numerical_execution": true,
+    "execution_validation": {
+      "new_mathematical_computation": false,
+      "scope": "The BQC mathematical proof is analytic. No numerical experiment or theorem prover is used. Executed checks concern complete UTF-8 text, literal LF/CR/terminal LF, SHA-256/Git identities, reversible canonical changes and all13display blocks; the prior exploratory LD scan remains separately archived in79 and is not BQC evidence."
+    },
+    "original_target": "OPEN",
+    "required_source_provenance_corrections": 1,
+    "declared_source_provenance_corrections": {
+      "BQC": [
+        {
+          "raw_line": 198,
+          "from": "Root's earlier SPC coauthorship is disclosed.",
+          "to": "SPC is credited to peer_survey_b and the Ising 3.3.5 root; no earlier SPC coauthorship by the present Ising 3.3.2 authors is asserted here.",
+          "reason": "The actual SPC header and author ledger identify the unit-local root of Ising 3.3.5. Its authorship cannot be assigned to this Ising 3.3.2 root or hpc_author_sanity. Required author-source correction 1 from the complete nonauthor review."
+        }
+      ]
+    },
+    "BQC": {
+      "full_forward_equal": true,
+      "full_inverse_equal": true,
+      "display_blocks": 13,
+      "all_math_blocks_equal": true,
+      "changed_raw_lines": [
+        3,
+        198,
+        203
+      ],
+      "required_mathematical_corrections": 0,
+      "required_source_provenance_corrections": 1,
+      "explicit_source_provenance_corrections": [
+        {
+          "raw_line": 198,
+          "from": "Root's earlier SPC coauthorship is disclosed.",
+          "to": "SPC is credited to peer_survey_b and the Ising 3.3.5 root; no earlier SPC coauthorship by the present Ising 3.3.2 authors is asserted here.",
+          "reason": "The actual SPC header and author ledger identify the unit-local root of Ising 3.3.5. Its authorship cannot be assigned to this Ising 3.3.2 root or hpc_author_sanity. Required author-source correction 1 from the complete nonauthor review."
+        }
+      ]
+    },
+    "all_display_blocks_preserved": 13
+  },
+  "scope": "Identity/link/reversible-map checks are distinct from complete manuscript reviews. Mathematical computations, if used, are separately documented in execution_validation; no future publication certified."
+}

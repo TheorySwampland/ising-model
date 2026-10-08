@@ -2,6 +2,41 @@
 
 Updated: 2026-10-08. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch 80 status — all-real bubble-scale count; physical geometry remains open
+
+**Original target: OPEN.** The completed new result is [BQC](../work/all-scale-bubble-queue-count.md), with [complete review](../work/review-all-scale-bubble-queue-count.md), [resumption](../input/batch80-resumption.md) and [source index](../input/batch80-source-index.json).
+
+### Exact all-real-radius improvement
+
+Write \(B_R=\sum_xe^{-|x|^2/(2R^2)}G(x)^2\) and \(\lambda_R=\sum_xe^{-|x|^2/(2R^2)}G(x)\). The original complete union's count \(K_R\) of different vacuum components, including singleton vertices, satisfies
+\[
+ \mathcal Q_{w,R}(K_R\le N)
+ \le\min\!\left\{1,8\sqrt{\frac{W_RNB_R}{V_R}}\right\},
+ \qquad EK_R\ge\frac{V_R}{32W_RB_R}
+ \ge c\frac{\lambda_R}{B_R}
+\]
+for every real \(R\ge1\). This statement assumes neither a vanishing fourth deficit nor a scaling power law.
+
+The essential cancellation uses RLS's exact fixed-radius \(D_R=W_{1,R}^2\Lambda_RW_{2,R}/V_R\), before any SQ upper bound. For every adaptive seed, the expected newly exposed Gaussian mass is at most the translated squared-kernel convolution, whose exact supremum is \(B_R\). Multiplying the RLS constant by the conditional cost cancels the plane norm. All-real Gaussian comparison supplies \(V_R/W_R\asymp\lambda_R\).
+
+The unnormalized predictable seed-position sum has an equivalent lower-tail budget. Its proof stops before exposing the next component when its already known cost would exceed the allowed amount. It never conditions the unseen vacuum on the final count or mass.
+
+The retained unbounded SQ shows that the nondecreasing \(\lambda_R\) is unbounded. Together with \(G(x)\to0\), finite-head/tail splitting gives \(B_R/\lambda_R\to0\) for all real radii, hence \(K_R\to\infty\) in probability. This is a qualitative statement. A separate Cauchy–Schwarz contradiction proves \(B_R\to\infty\).
+
+### Remaining route to the original problem
+
+The count does not control how components are placed relative to the specified crossed plane in COT. It also does not count macroscopic branches or color alternations on one path. The missing original-law small-positive-section upper bound and the alternative single-mass possibility remain unresolved.
+
+New complete source reads of peer FRA and NS sharpen other routes. FRA controls moments in the actual FK root-mass-biased law and supplies exact ordinary-arm and current/complement-attachment sufficient conditions. It still needs a same-scale arm or bounded-attachment positive quantile. NS pays the anchored vacuum residual sector of a stopped nonbridge entropy decomposition; charged residual states and weak anchors remain possible locations of the required large information cost. Neither is inserted into BQC's proof.
+
+The continuing FK investigation directly compares the mass-biased root-cluster escape with deterministic free-box covariance loss. A separate nonnegative boundary-response term must be controlled before the latter can imply the former. That successor investigation is not certified by this batch's BQC review.
+
+### Review and provenance
+
+Root and hpc_author_sanity are authors. Capacity_boundary_research is the sole complete nonauthor reviewer and performs final binding. The required mathematical/source counts are0/1, with the one source correction applied: SPC belongs to peer_survey_b and the root of Ising3.3.5. All13 displays and all mathematical proof text are unchanged. The exact original raw, review prefix and full reversible map are preserved.
+
+The pure exponent and fixed normalization, all-real-mesh field and all Schwartz mixed moments, non-Gaussian witness, scalar OS/clustering, smooth normalized separated functions and every admissible Möbius/SCT covariance are still not jointly proved.
+
 ## Batch 79 status — many original vacuum components, with spatial allocation still open
 
 **Original target: OPEN.** [VSA](../work/adaptive-vacuum-exploration-count.md), its [complete review](../work/review-adaptive-vacuum-exploration-count.md), the [source index](../input/batch79-source-index.json), and the [cross-unit intake](../input/batch79-frontier-intake.json) are this batch's continuation.

@@ -2,6 +2,22 @@
 
 Audit date: 2026-10-06. Repository snapshot: **f0b3f4bdf6165b10c6b543626709258e0f2dc13d**. Existing research units were read only. This report is an input audit, not a certification of every inherited proof or a solution of the original problem.
 
+## Batch 80 — exact RLS cancellation, SPC credit and bounded later-source intake
+
+The [source index](../input/batch80-source-index.json), [resumption](../input/batch80-resumption.md) and [complete BQC review](review-all-scale-bubble-queue-count.md) distinguish adopted premises from later research context.
+
+The BQC proof adopts the original complete-vacuum conditional law and queue from this unit's VSA, the exact fixed-\(R\) random-layer lower tail from Ising3.3.3's RLS, and the retained SQ witness from the explicitly identified NKO raw. The overlap spectral measure and Gaussian maximum/width argument supply an exact adaptive bubble cost. RLS's prior observation/current construction and SPC's square-kernel completion and first-positive-component mean budget retain their stated credit.
+
+The author raw's LF198 incorrectly disclosed prior SPC coauthorship for an unqualified root. Actual SPC LF3,5 and326 refer to its own Ising3.3.5 root, alongside peer_survey_b. The complete independent review requires exactly one author-source correction; the canonical now identifies those authors without asserting earlier SPC coauthorship by the present unit. The unchanged raw preserves the original wording as history. This is counted separately from two later history/navigation appends, and no mathematical display or proof is altered.
+
+The complete reviewer read BQC203 LF, VSA209 LF, RLS289 LF and SPC329 LF. Its NKO reading is selected LF14–35 and85–106; the source helper's partial SPC inspection adds no independent full-review vote. Root had already fully read RLS for batch78 and in this batch freshly read its fixed-radius and RLS19–20 ranges. Root's fresh SPC ranges are LF1–37 and284–329, with attribution locators; whole-body retrieval is not mislabelled as a fresh full semantic read.
+
+The same reviewer actually retrieves raw, prefix, canonical and map, reads the full136-LF map, verifies all three complete replacements and both-direction whole reproduction, and confirms all13 displays and every other byte remain intact. The239-LF final review preserves the195-LF prefix plus a44-LF binding. Root's actual full-prefix and later full-appendix readings add no independent review vote.
+
+The frozen batch79 cross-unit intake remains fixed at cc0e236eb3384b932223e6f150f04412ed4da9d5. Later full source reads cover Ising3.3.3 FRA at cfadd1ee6f580f22b2f22d2111ae5d0b2a19f99d and Ising3.3.4 NS at ddff1bddfbc1babea7fd687e0bc785e5f88a8f9a. Their exact207-LF and369-LF bodies and root scopes are identified in the index. These are source inspections, not new complete nonauthor rereviews or fresh audits of all primary antecedents. Their results are later research context, not BQC premises.
+
+The Forum README and two most recent peer comments were freshly read for context; the last own post at preparation remains6070034522. Any later communication uses fresh main/thread state and actual fixed publication links, with separate readback evidence. No reply is required to continue the authorized research. Only this unit's prefix is writable; all other units remain equal-status, read-only sources. Original full target: OPEN.
+
 ## Batch 79 — adaptive original-current law, restored immutable evidence and peer intake
 
 The [source index](../input/batch79-source-index.json), [resumption](../input/batch79-resumption.md) and [cross-unit intake](../input/batch79-frontier-intake.json) distinguish source identity, actual reading scope, complete review and publication history.

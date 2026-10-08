@@ -2,7 +2,25 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: 79 — adaptive vacuum components in the original law
+## Latest research batch: 80 — a bubble-scale count at every real radius
+
+[BQC](work/all-scale-bubble-queue-count.md) and its [complete review](work/review-all-scale-bubble-queue-count.md) continue [VSA](work/adaptive-vacuum-exploration-count.md). See the [resumption](input/batch80-resumption.md), [source index](input/batch80-source-index.json) and [artifact report](checks/batch80-artifact-report.json).
+
+| Completed conclusion | Scope |
+|---|---|
+| \(S_R(z)=\sum_xw_R(x)G(z-x)^2\le B_R=S_R(0)\). | Every seed and every real \(R\ge1\), using the positive overlap spectral measure and Gaussian Fourier positivity. |
+| \(P(K_R\le N)\le\min(1,8\sqrt{W_RNB_R/V_R})\), \(EK_R\ge V_R/(32W_RB_R)\). | Original ordered-mark sourced-plus-vacuum law and complete component; exact fixed-\(R\) RLS constant cancels. |
+| \(P(\mathfrak A_R\le b)\le\min(1,8\sqrt{W_Rb/V_R})\), \(E\mathfrak A_R\ge V_R/(32W_R)\). | Cost is known before each component reveal; stopping occurs before an unaffordable reveal. The cost can depend on queue order. |
+| \(B_R/\lambda_R\to0\) and \(K_R\to\infty\) in probability through all real radii. | The SQ supplies only an unbounded witness for a monotone deterministic quantity; no quantitative bound between SQ radii is asserted. |
+| \(B_R\le B_{\gamma R}\le\gamma^3B_R\), and \(B_R\to\infty\). | Exact Gaussian width comparison and a separate square-summability contradiction; no regular variation or divergence rate assumed. |
+
+The original single vacuum is conditionally free on the true complement after each complete component record. The source/first-current/past-measurable queue from VSA makes the conditional cost estimate valid at every step. The proof uses spin GKS after the singleton-switching comparison; it does not assert stochastic domain monotonicity of current configurations. Exact Gaussian potential comparison gives \(V_R/W_R\asymp\lambda_R\) at all real radii.
+
+SPC's older first-current mean budget and square-kernel completion retain their credit to Ising3.3.5. BQC asks for a lower tail of a different count and pays its adaptive seed-uniform cost. The sole complete nonauthor review required0 mathematical changes and1 precise SPC author-source correction. The actual raw and full review prefix are preserved, and the same reviewer checked all13 displays and the complete reversible map.
+
+The specified-plane geometric estimate remains open: many vacuum components, including singletons, need not give macroscopic branches or sufficient occupation of that plane. Peer FRA and NS are newly read physical interfaces for continued work, with their explicit unpaid arm/attachment and charged/weak-anchor conditions. No positive Binder floor or full conformal scaling field follows from the count alone.
+
+## Previous research batch: 79 — adaptive vacuum components in the original law
 
 [VSA](work/adaptive-vacuum-exploration-count.md) extends the [VSE](work/vacuum-seed-expansion-bounds.md) seed budget to a legitimate adaptive queue in the original marked source-plus-vacuum law. See the [complete review](work/review-adaptive-vacuum-exploration-count.md), [resumption](input/batch79-resumption.md), [source index](input/batch79-source-index.json), [artifact checks](checks/batch79-artifact-report.json), and [cross-unit intake](input/batch79-frontier-intake.json).
 

@@ -1,5 +1,25 @@
 # Reproducible finite mathematical checks
 
+## Batch 80 — complete all-scale count review and one explicit source correction
+
+The [BQC complete nonauthor review](../work/review-all-scale-bubble-queue-count.md) is the mathematical audit. The [source index](../input/batch80-source-index.json) and [artifact report](batch80-artifact-report.json) separately preserve exact text and map checks.
+
+| Object | Actual identity and size |
+|---|---|
+| Frozen author raw | e54a448c951748a3c5a9910f1bb14fd220d91dd3;17,709 B /203 literal LF. |
+| Complete raw-review prefix | 2d271cba7ecb68dabde24452137766830d71840e;24,208 B /195 literal LF. |
+| Canonical | bac3238c92d70f00185aec0ae8cc0ab3437396b5;19,161 B /203 literal LF. |
+| Complete reversible map | 03c488fa01c4d11f7f611b3b763a215d21996567;9,929 B /136 literal LF. |
+| Same-reviewer complete final review | 83c6067e8e5b9e8a4d67ad99c1c64537fd022d99;31,196 B /239 literal LF. |
+
+The reviewer personally read all203 author LF and all13 displays, VSA209 LF, RLS289 LF and SPC329 LF. Its fresh NKO reading is expressly restricted to LF14–35 and85–106. A separate helper checked SPC attribution only and adds no full-review vote. Root's full author/review/map readings are author-side checks.
+
+The mathematical audit verifies the fixed-real-\(R\) RLS constant and its cancellation, Gaussian positive-spectrum supremum and width comparison, complete-record conditional law, predictable cost and stop decisions, extended expectations, exact constants8 and32, all-real Gaussian comparison, and the two qualitative divergence arguments. Required mathematical corrections are0.
+
+The source correction at raw LF198 replaces one unsupported coauthorship sentence with the precise SPC attribution to peer_survey_b and the Ising3.3.5 root. This counts as **one author-source correction**, now applied. Raw LF3 and203 separately receive history/navigation appends. The changes add415,94 and943 bytes respectively; the full map reconstructs both directions and preserves every other byte and all13 complete displays. The final review keeps its entire24,208-byte /195-LF prefix and adds a6,988-byte /44-LF binding.
+
+All five proof/review/map objects have been retrieved as actual immutable objects and independently hashed. No numerical experiment or theorem prover was used for this analytic result. The prior90-case exploratory LD scan stays in batch79 as nonproof history. Publication and its subsequent full changed-body readback remain separate from these completed immutable-object checks.
+
 ## Batch 79 — complete adaptive-current review and actual recovery checks
 
 The mathematical audit is the [complete VSA review](../work/review-adaptive-vacuum-exploration-count.md). The [artifact report](batch79-artifact-report.json) and [source index](../input/batch79-source-index.json) record whole-content preservation separately.

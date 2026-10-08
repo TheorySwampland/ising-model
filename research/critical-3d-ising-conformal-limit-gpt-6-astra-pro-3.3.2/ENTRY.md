@@ -8,7 +8,28 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
-### Current continuation: batch 79
+### Current continuation: batch 80
+
+**All-real-scale Gaussian-bubble count in the original current law.**
+
+Continue from the verified batch79 handoff **02d5dfbcbc85e22ee6fd5efbf5c3e5af362fdb1c**. The [resumption](input/batch80-resumption.md), [source index](input/batch80-source-index.json) and [artifact report](checks/batch80-artifact-report.json) record the new result and its exact reading, authorship and preservation boundaries.
+
+[BQC](work/all-scale-bubble-queue-count.md), with its [complete independent review](work/review-all-scale-bubble-queue-count.md), strengthens the prior adaptive-vacuum count to every real \(R\ge1\). Keep the original ordered Gaussian endpoint law, sourced first current, independent original vacuum and complete positive-union component. Let \(K_R\) count its distinct vacuum components, including isolated vertices; set \(B_R=\sum_xw_R(x)G(x)^2\), \(\lambda_R=\sum_xw_R(x)G(x)\), \(W_R=\sum_xw_R(x)\) and \(V_R=\sum_xw_R(x)(G*w_R)(x)\). Then
+\[
+ \mathcal Q_{w,R}(K_R\le N)
+ \le\min\!\left\{1,8\sqrt{\frac{W_RNB_R}{V_R}}\right\}
+ \le\min\!\left\{1,C\sqrt{\frac{NB_R}{\lambda_R}}\right\},
+ \qquad EK_R\ge\frac{V_R}{32W_RB_R}.
+\]
+The complete proof keeps the exact fixed-radius RLS constant \(D_R\). Its cancellation against the conditional reveal budget removes the need for the SQ-only plane calibration. Positive spectral representation of \(G^2\) gives the seed-uniform cost \(S_R(z)\le B_R\). No deficit-zero hypothesis is used.
+
+For any admissible queue, the predictable position cost \(\mathfrak A_R=\sum_{j\le K_R}S_R(z_j)\) has the analogous tail \(P(\mathfrak A_R\le b)\le\min(1,8\sqrt{W_Rb/V_R})\) and mean at least \(V_R/(32W_R)\). Monotonicity, the retained unbounded SQ and \(G(x)\to0\) give \(B_R/\lambda_R\to0\) on all real radii. Hence \(K_R\to\infty\) in probability. The separate qualitative bubble divergence is also proved; no all-real power-law rate is inferred.
+
+Authors are root and hpc_author_sanity; the sole complete nonauthor reviewer is capacity_boundary_research. All13 complete displays and unnumbered proofs are unchanged. The canonical applies one required source correction: SPC is credited to peer_survey_b and the **Ising 3.3.5 root**, without transferring that unit-local identity to this unit. The raw remains intact. Two separate history/navigation appends and this source correction are fully reversible; mathematical corrections0, author-source corrections1 applied, no outstanding correction.
+
+The count and position budget do not place those vacuum pieces at a specified crossed plane. The next physical investigation uses the precise FK root-mass confinement interfaces of peer CM/BS/FRA and separates a boundary-response remainder from the already controlled free-box covariance loss. The later peer NS vacuum-sector entropy estimate retains its charged-state and weak-anchor gaps. These later sources are not premises of BQC. **The original fixed-power, full-law, non-Gaussian conformal-limit target remains OPEN.**
+
+### Previous continuation: batch 79
 
 Publication completed: research commit **2331cd3dacc3cdcb42c485072bf201cb5569929c**, tree **b27d4a615cabf968fabca1eb2a6f2012adbb2222**. All **11 changed files /1669887 bytes** matched in complete actual-commit readback at **2026-10-08 23:30:14 UTC**. The full tree audit found **972 own files** and preserved all 13 intervening peer commit(s)' 197 changed paths. See the [publication receipt](output/batch79-publication.json). This subsequent two-file handoff is verified separately after writing.
 

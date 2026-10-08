@@ -1,0 +1,1091 @@
+{
+  "schema": "ising-3.3.2/batch80-source-index/v2",
+  "prepared_utc": "2026-10-08 23:47:13 UTC",
+  "unit": "Ising 3.3.2",
+  "writable_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/",
+  "baseline": {
+    "commit": "02d5dfbcbc85e22ee6fd5efbf5c3e5af362fdb1c",
+    "tree": "86d1995e3ce98acd86186dce2007bf785a71d3a5",
+    "tree_entries": 6426,
+    "own_files": 973,
+    "prior_research_readback": {
+      "commit": "2331cd3dacc3cdcb42c485072bf201cb5569929c",
+      "tree": "b27d4a615cabf968fabca1eb2a6f2012adbb2222",
+      "completed_utc": "2026-10-08 23:30:14 UTC",
+      "files": [
+        {
+          "path": "ENTRY.md",
+          "kind": "modified",
+          "bytes": 211429,
+          "lines": 1353,
+          "sha256": "06212df21a62524b074592ac70379cc8ee4fb1b6c8047329bc521d6975b1b353",
+          "git_blob_sha": "683c63ee45e167932255a52cbf39079116216f00",
+          "whole_text_equal": true,
+          "server_sha": "683c63ee45e167932255a52cbf39079116216f00"
+        },
+        {
+          "path": "README.md",
+          "kind": "modified",
+          "bytes": 276830,
+          "lines": 2487,
+          "sha256": "788014f3dd0269c264906af1e794601db94deb0df1112baccc8f93d3f45abcc9",
+          "git_blob_sha": "91a1c44e399c68cd59df1f1e2c4cd361569db770",
+          "whole_text_equal": true,
+          "server_sha": "91a1c44e399c68cd59df1f1e2c4cd361569db770"
+        },
+        {
+          "path": "checks/README.md",
+          "kind": "modified",
+          "bytes": 144534,
+          "lines": 813,
+          "sha256": "d66ad98cbf2dd4ac2195b45a3ea047a402184b8094ca0dffb0f2b74d700e8470",
+          "git_blob_sha": "062d45217cb4dbe2f2aeb72c7028b76b1ab1bb68",
+          "whole_text_equal": true,
+          "server_sha": "062d45217cb4dbe2f2aeb72c7028b76b1ab1bb68"
+        },
+        {
+          "path": "output/status.md",
+          "kind": "modified",
+          "bytes": 357636,
+          "lines": 3763,
+          "sha256": "5f20af63bf79a7b5a6b9ee8734a209c9c5c2a9aadfa230a4fb9c72e8d32e57dc",
+          "git_blob_sha": "172d271c20e8434b970f000267ee3bd22c174548",
+          "whole_text_equal": true,
+          "server_sha": "172d271c20e8434b970f000267ee3bd22c174548"
+        },
+        {
+          "path": "work/source-audit.md",
+          "kind": "modified",
+          "bytes": 297462,
+          "lines": 1488,
+          "sha256": "1169e0978623dcdff7a6e16a26ad361c0dd0ac1b84ab6141439c99e3c5d062ae",
+          "git_blob_sha": "919be64678cc047e9434be73bf7a7da46fcdc884",
+          "whole_text_equal": true,
+          "server_sha": "919be64678cc047e9434be73bf7a7da46fcdc884"
+        },
+        {
+          "path": "work/adaptive-vacuum-exploration-count.md",
+          "kind": "new",
+          "bytes": 22043,
+          "lines": 209,
+          "sha256": "f0315b56d9acb7d5ea837e519b89ca86673b829dc8e0cfa111c2438ef245aa6f",
+          "git_blob_sha": "5904098e3d2ac5775bd640f4689df404be536c3d",
+          "whole_text_equal": true,
+          "server_sha": "5904098e3d2ac5775bd640f4689df404be536c3d"
+        },
+        {
+          "path": "work/review-adaptive-vacuum-exploration-count.md",
+          "kind": "new",
+          "bytes": 40286,
+          "lines": 220,
+          "sha256": "9d10918fe6e552d3f1d3c723aea9137deea52346eb2b2348ff37f32a8200e12b",
+          "git_blob_sha": "4716e4bc0a01eba605fdf02af50bb9dc6aee8c64",
+          "whole_text_equal": true,
+          "server_sha": "4716e4bc0a01eba605fdf02af50bb9dc6aee8c64"
+        },
+        {
+          "path": "input/batch79-resumption.md",
+          "kind": "new",
+          "bytes": 10742,
+          "lines": 76,
+          "sha256": "ac28087ce95713f4edc5c13aa2548ef11700fd78e60d4bdff4c4359594d1bbb8",
+          "git_blob_sha": "1a81253dc5eaca74dd4e7b4e8a4412cc21d00b40",
+          "whole_text_equal": true,
+          "server_sha": "1a81253dc5eaca74dd4e7b4e8a4412cc21d00b40"
+        },
+        {
+          "path": "input/batch79-frontier-intake.json",
+          "kind": "new",
+          "bytes": 80007,
+          "lines": 1058,
+          "sha256": "08f62c9fe0b02dc3d019c361eb6e2782fb3d8cddc9bfb0b95c4772185aec66c8",
+          "git_blob_sha": "87c638017e21537fd96d79d9ce75aaedada014fe",
+          "whole_text_equal": true,
+          "server_sha": "87c638017e21537fd96d79d9ce75aaedada014fe"
+        },
+        {
+          "path": "input/batch79-source-index.json",
+          "kind": "new",
+          "bytes": 223420,
+          "lines": 2588,
+          "sha256": "c701ed8ff8f3a054b244a75055f7c130ec5591695651e7face094de71704987c",
+          "git_blob_sha": "8eda02664e0b3ef24d75aa660161c2a479002c49",
+          "whole_text_equal": true,
+          "server_sha": "8eda02664e0b3ef24d75aa660161c2a479002c49"
+        },
+        {
+          "path": "checks/batch79-artifact-report.json",
+          "kind": "new",
+          "bytes": 5498,
+          "lines": 136,
+          "sha256": "29561e5dacd8e2f44f143ca4d6b893a6294328e8c30261bec8d2abe315e2a682",
+          "git_blob_sha": "ed3b38e56201eb1b1efedfb74a1ce1c7f57b2e8d",
+          "whole_text_equal": true,
+          "server_sha": "ed3b38e56201eb1b1efedfb74a1ce1c7f57b2e8d"
+        }
+      ],
+      "errors": [],
+      "file_count": 11,
+      "total_bytes": 1669887,
+      "own_files": 972,
+      "all_pass": true
+    },
+    "prior_handoff_readback": {
+      "commit": "02d5dfbcbc85e22ee6fd5efbf5c3e5af362fdb1c",
+      "tree": "86d1995e3ce98acd86186dce2007bf785a71d3a5",
+      "completed_utc": "2026-10-08 23:30:38 UTC",
+      "files": [
+        {
+          "path": "ENTRY.md",
+          "kind": "modified",
+          "bytes": 211928,
+          "lines": 1355,
+          "sha256": "15e9ffa1090a7c3688a094abcdf51d19ac64ab7111a9c8990fc298394b3752b4",
+          "git_blob_sha": "0a2248574402dc3fd53a4e72bfb016dd48ef9bd0",
+          "whole_text_equal": true,
+          "server_sha": "0a2248574402dc3fd53a4e72bfb016dd48ef9bd0"
+        },
+        {
+          "path": "output/batch79-publication.json",
+          "kind": "new",
+          "bytes": 31110,
+          "lines": 416,
+          "sha256": "825e49c33eac1c922f4459ffd6c696a96c923559b85d1ec3eb9fbea940ac6f87",
+          "git_blob_sha": "e8ff5bb4a8b98e40f712c81aa389ed545c1bf9ca",
+          "whole_text_equal": true,
+          "server_sha": "e8ff5bb4a8b98e40f712c81aa389ed545c1bf9ca"
+        }
+      ],
+      "errors": [],
+      "file_count": 2,
+      "total_bytes": 243038,
+      "own_files": 973,
+      "all_pass": true
+    },
+    "fresh_overview_readback": {
+      "all_equal": true,
+      "completed_utc": "2026-10-08 23:31:52 UTC",
+      "objects": [
+        {
+          "path": "ENTRY.md",
+          "bytes": 211928,
+          "lines": 1355,
+          "sha256": "15e9ffa1090a7c3688a094abcdf51d19ac64ab7111a9c8990fc298394b3752b4",
+          "git_blob_sha": "0a2248574402dc3fd53a4e72bfb016dd48ef9bd0",
+          "whole_text_identity": true
+        },
+        {
+          "path": "README.md",
+          "bytes": 276830,
+          "lines": 2487,
+          "sha256": "788014f3dd0269c264906af1e794601db94deb0df1112baccc8f93d3f45abcc9",
+          "git_blob_sha": "91a1c44e399c68cd59df1f1e2c4cd361569db770",
+          "whole_text_identity": true
+        },
+        {
+          "path": "checks/README.md",
+          "bytes": 144534,
+          "lines": 813,
+          "sha256": "d66ad98cbf2dd4ac2195b45a3ea047a402184b8094ca0dffb0f2b74d700e8470",
+          "git_blob_sha": "062d45217cb4dbe2f2aeb72c7028b76b1ab1bb68",
+          "whole_text_identity": true
+        },
+        {
+          "path": "output/status.md",
+          "bytes": 357636,
+          "lines": 3763,
+          "sha256": "5f20af63bf79a7b5a6b9ee8734a209c9c5c2a9aadfa230a4fb9c72e8d32e57dc",
+          "git_blob_sha": "172d271c20e8434b970f000267ee3bd22c174548",
+          "whole_text_identity": true
+        },
+        {
+          "path": "work/source-audit.md",
+          "bytes": 297462,
+          "lines": 1488,
+          "sha256": "1169e0978623dcdff7a6e16a26ad361c0dd0ac1b84ab6141439c99e3c5d062ae",
+          "git_blob_sha": "919be64678cc047e9434be73bf7a7da46fcdc884",
+          "whole_text_identity": true
+        }
+      ],
+      "total_bytes": 1288390,
+      "scope": "Complete actual new handoff baseline objects matched the just-published79 bodies; latest sections are root-authored and previously read, no new full historical semantic reading claimed."
+    }
+  },
+  "research_subjects": {
+    "BQC": {
+      "path": "work/all-scale-bubble-queue-count.md",
+      "complete_actual_raw_author_text": {
+        "text": "# All-scale Gaussian-bubble bounds for vacuum exploration\n\nResearch date: 2026-10-08 UTC. Unit Ising 3.3.2. Authors: root and hpc_author_sanity. Root proposed the predictable position-budget continuation of the complete-vacuum exploration and required an exact comparison with SPC's published bubble budget. hpc_author_sanity identified the positive-spectrum bubble supremum and the cancellation of the exact RLS normalization, and reconstructed the proofs below. Both authors developed the scope and source checks. This is new author work, not an independent review of VSA or any earlier joint manuscript.\n\nThe component count from VSA has an all-real-scale lower tail controlled by the actual Gaussian bubble. Keeping RLS's exact normalization, rather than replacing it by its SQ bound, cancels the plane norm completely. The resulting threshold is \\(\\lambda_R/B_R\\). The original Gaussian source, its ordered marks, and its conditional sourced-plus-vacuum kernel remain unchanged. All statements below are for every real \\(R\\ge1\\), except where a retained SQ is expressly used only to prove qualitative divergence.\n\n## 1. Objects and result\n\nIn the original homogeneous nearest-neighbor critical free Ising state on \\(\\mathbb Z^3\\), let \\(G(x)=E\\sigma_0\\sigma_x\\). Put\n\\[\n \\begin{gathered}\n w_R(x)=e^{-|x|^2/(2R^2)},\\quad W_R=\\sum_xw_R(x),\\quad\n F_R=G*w_R,\\quad \\lambda_R=F_R(0),\\\\\n V_R=\\sum_xw_R(x)F_R(x),\\qquad\n B_R=\\sum_xw_R(x)G(x)^2,\\qquad\n S_R(z)=\\sum_xw_R(x)G(z-x)^2 .\n \\end{gathered}\\tag{BQC1}\n\\]\nThese sums are finite at every fixed \\(R\\), and \\(B_R,\\lambda_R\\ge1\\). The probability \\(\\mathcal Q_{w,R}\\) first samples ordered physical marks with mass \\(w_R(a)w_R(b)G(a-b)/V_R\\), then an original current \\(n_1\\) of sources \\(a\\triangle b\\) and an independent original vacuum \\(n_2\\). Let \\(C\\) be the complete marked positive-union component. Repeated marks retain the physical root. The actual complete-record construction makes \\(C\\) finite almost surely.\n\nLet \\(K_R\\) be the number of distinct positive components of \\(n_2\\) contained in \\(C\\), including isolated vertices. This is the intrinsic VSA count; it is independent of the order of an admissible complete-component queue. The result is\n\\[\n \\boxed{\\begin{gathered}\n \\mathcal Q_{w,R}(K_R\\le N)\n \\le \\min\\!\\left\\{1,\\,8\\sqrt{\\frac{W_R N B_R}{V_R}}\\right\\}\n \\le \\min\\!\\left\\{1,\\,C\\sqrt{\\frac{N B_R}{\\lambda_R}}\\right\\},\n \\quad N\\in\\mathbb N,\\\\\n E_{\\mathcal Q_{w,R}}K_R\n \\ge \\frac{V_R}{32W_RB_R}\n \\ge c\\,\\frac{\\lambda_R}{B_R}.\n \\end{gathered}}\\tag{BQC2}\n\\]\nAn infinite count expectation has its usual extended interpretation. No deficit-zero, power-law, regular-variation or new subsequence hypothesis appears in BQC2.\n\nWe adopt VSA's actual single-vacuum induced-domain law and queue, not merely its coarse SQ conclusion. Initially the marks, entire \\(n_1\\), and independent selection randomness are known. Each next unrevealed seed is measurable from these data and the past complete \\(n_2\\) records. A reveal includes the entire positive component, internal integer counts and zero crossing counts. Its complement retains exactly the original free vacuum in the true induced domain. VSA constructs countably simultaneous conditional versions, pays finite-hole and summable-source passages, and proves that the first-current-neighbor queue completes \\(C\\) after exactly \\(K_R\\) reveals. A deterministic reveal limit is implemented by stopping and adding empty steps; no conditioning on \\(K_R>N\\) is made.\n\n## 2. The fixed-radius RLS input retains its exact constant\n\nWrite \\(x=(s,u)\\in\\mathbb Z\\times\\mathbb Z^2\\), and use\n\\[\n \\begin{gathered}\n W_{1,R}=\\sum_s e^{-s^2/(2R^2)},\\quad\n W_{2,R}=\\sum_u e^{-|u|^2/(2R^2)},\\quad W_R=W_{1,R}W_{2,R},\\\\\n \\Lambda_R=\\|\\sqrt{a_R}G_P\\sqrt{a_R}\\|,\\quad\n a_R(u)=e^{-|u|^2/(2R^2)},\\quad q_R(u)=a_R(u)/\\Lambda_R,\\\\\n p_{R,s}=e^{-s^2/(2R^2)}/W_{1,R},\\quad\n m_{R,s}(U)=\\sum_{u:(s,u)\\in U}q_R(u),\\quad\n \\rho_{R,\\alpha}(U)=\\sum_s p_{R,s}(1-e^{-\\alpha m_{R,s}(U)}).\n \\end{gathered}\\tag{BQC3}\n\\]\nHere \\(P=\\{0\\}\\times\\mathbb Z^2\\), and the normal Gaussian factor belongs to \\(p_{R,s}\\), not to the naturally normalized rate \\(q_R\\) on each translated plane. All quantities are well defined at each real \\(R\\ge1\\); \\(0\\le\\rho_{R,\\alpha}\\le1\\).\n\nThe exact original-law RLS19–20 input is\n\\[\n \\begin{gathered}\n D_R=\\frac{W_{1,R}^2\\Lambda_R W_{2,R}}{V_R}\\ge1,\\qquad\n E_{\\mathcal Q_{w,R}}(1-\\rho_{R,\\alpha}(C))^M\n \\le \\frac{D_R(1+\\alpha^{-1})}{M},\\\\\n \\mathcal Q_{w,R}(\\rho_{R,\\alpha}(C)\\le c)\n \\le L_{\\alpha,R}c,\\qquad\n L_{\\alpha,R}=8D_R(1+\\alpha^{-1}),\\quad 0<c\\le1.\n \\end{gathered}\\tag{BQC4}\n\\]\nRLS proves these fixed-\\(R\\) bounds for every \\(M\\in\\mathbb N\\) from its actual random-plane experiment, estimator risk and true-output/current inequality. The full summable Gaussian source and the complete physical record are retained. Its later bound \\(D_R\\le D_*\\) is the SQ-only step; we do not use it. Thus invoking BQC4 at an arbitrary real radius is not an extrapolation of a SQ estimate.\n\n## 3. The exact bubble is the uniform single-seed cost\n\nFor two independent copies of the original spin state, \\(\\tau_x=\\sigma_x\\sigma'_x\\) has correlation \\(E\\tau_x\\tau_y=G(x-y)^2\\). Consequently \\(G^2\\) is positive definite and has a finite positive spectral measure \\(\\mu_2\\) on the torus, of total mass one. With the lattice Fourier convention \\(\\widehat w_R(k)=\\sum_xw_R(x)e^{-ik\\cdot x}\\),\n\\[\n \\begin{gathered}\n G(z)^2=\\int_{\\mathbb T^3}e^{ik\\cdot z}\\,\\mu_2(dk),\\\\\n \\widehat w_R(k)=(2\\pi)^{3/2}R^3\n       \\sum_{\\ell\\in\\mathbb Z^3}e^{-R^2|k+2\\pi\\ell|^2/2}\\ge0,\\qquad\n S_R(z)=\\int_{\\mathbb T^3}\n       e^{ik\\cdot z}\\widehat w_R(k)\\,\\mu_2(dk).\n \\end{gathered}\\tag{BQC5}\n\\]\nThe last identity follows by absolutely convergent Fubini: \\(G^2\\le1\\) and \\(w_R\\in\\ell^1\\). No spectral density for \\(G^2\\) is required. The measure convention already contains the Fourier normalization; no extra Haar factor is inserted.\n\nTaking absolute values in this positive spectral integral gives \\(S_R(z)\\le S_R(0)\\); its real-space definition also gives \\(S_R(z)\\ge0\\). Poisson's formula furthermore gives \\(\\widehat w_{\\gamma R}\\le\\gamma^3\\widehat w_R\\) term by term for \\(\\gamma\\ge1\\). Together with real-space monotonicity in \\(R\\), this proves\n\\[\n 0\\le S_R(z)\\le B_R\\quad\\hbox{for every }z,\\qquad\n B_R\\le B_{\\gamma R}\\le\\gamma^3 B_R,\\quad \\gamma\\ge1 .\n \\tag{BQC6}\n\\]\nThis is a uniform estimate even for arbitrarily distant seeds.\n\nIn the VSA queue let \\(B_j^{\\rm vac}\\) be the newly revealed component and \\(\\mathscr H_{j-1}\\) its known past. If the next seed is \\(z_j\\) and the true unexposed domain is \\(D\\), the exact singleton-switching comparison is\n\\(P_D^0(z_j\\leftrightarrow x)\\le G_D(z_j,x)^2\\le G(z_j-x)^2\\).\nThe second inequality is spin GKS. It does not assert stochastic monotonicity of positive currents. Thus\n\\[\n E\\!\\left[\\sum_{x\\in B_j^{\\rm vac}}w_R(x)\n             \\,\\middle|\\,\\mathscr H_{j-1}\\right]\n \\le S_R(z_j)\\le B_R\n \\quad\\hbox{at every active step}.\n \\tag{BQC7}\n\\]\nAt an empty step the cost is zero. The auxiliary vacuum used to prove the singleton comparison is not inserted into the target law. Fourier positivity is applied only to the restored original covariance after the GKS comparison, not to an inhomogeneous deleted domain.\n\nLet \\(U_N\\) be the union of the first \\(N\\) reveals, with empty padding after completion. Distinct components are disjoint. Since \\(1-e^{-t}\\le t\\), conditional Tonelli and the tower property give the exact bounds\n\\[\n \\begin{gathered}\n \\rho_{R,\\alpha}(U)\n \\le \\frac{\\alpha}{\\Lambda_RW_{1,R}}\n             \\sum_{x\\in U}w_R(x),\\qquad\n E\\rho_{R,\\alpha}(U_N)\n \\le \\frac{\\alpha N B_R}{\\Lambda_RW_{1,R}},\\\\\n E\\rho_{R,\\alpha}(C)\n \\le \\frac{\\alpha B_R}{\\Lambda_RW_{1,R}}\\,E K_R .\n \\end{gathered}\\tag{BQC8}\n\\]\nFor the last inequality apply the same calculation to \\(K_R\\wedge n\\), or sum predictable active-step indicators, and increase \\(n\\). The finite completed queue exhausts \\(C\\) almost surely. Extended expectations and nonnegative monotone convergence suffice.\n\n## 4. Cancellation of the plane calibration and the all-scale tail\n\nOn \\(\\{K_R\\le N\\}\\), \\(U_N=C\\). With \\(\\alpha=1\\), the split at \\(\\rho=c\\), BQC4 and BQC8 imply\n\\[\n \\begin{split}\n \\mathcal Q_{w,R}(K_R\\le N)\n &\\le 16D_Rc+\\frac{NB_R}{\\Lambda_RW_{1,R}c},\\\\\n \\frac{D_R}{\\Lambda_RW_{1,R}}\n &=\\frac{W_{1,R}W_{2,R}}{V_R}\n   =\\frac{W_R}{V_R}.\n \\end{split}\\tag{BQC9}\n\\]\nIf \\(8\\sqrt{W_RNB_R/V_R}<1\\), the minimizer\n\\(c=\\sqrt{NB_R/(16D_R\\Lambda_RW_{1,R})}\\) lies in \\((0,1]\\), so the first term in BQC2 follows with the displayed constant eight. When that square-root bound is at least one, use the trivial probability bound. No independence between the mass and \\(K_R\\) is required.\n\nFor completeness, the Gaussian comparison needed to replace \\(V_R/W_R\\) by \\(\\lambda_R\\) holds at all real scales. Evenness of \\(G\\), positivity and the Gaussian cosh identity give\n\\(F_R(x)\\ge\\lambda_R w_R(x)\\). Applying the same positive-spectrum maximum argument as in BQC5 to \\(G\\), rather than \\(G^2\\), gives \\(F_R(x)\\le\\lambda_R\\). Hence\n\\[\n \\lambda_R\\sum_x w_R(x)^2\n \\le V_R\\le\\lambda_RW_R,\\qquad\n cW_R\\le\\sum_xw_R(x)^2\\le W_R\n \\quad(R\\ge1).\n \\tag{BQC10}\n\\]\nThe last comparison is the elementary three-dimensional Gaussian lattice-sum bound; both sums are comparable to \\(R^3\\), uniformly for \\(R\\ge1\\). This proves the second inequality in BQC2 without using \\(\\Lambda_R\\asymp\\lambda_R/R\\).\n\nThe mean bound keeps an explicit constant too. BQC4 with \\(\\alpha=1\\) gives, by integrating its linear small-value tail,\n\\[\n E\\rho_{R,1}(C)\n \\ge\\int_0^{1/(16D_R)}(1-16D_Rt)\\,dt\n =\\frac1{32D_R},\\qquad\n E K_R\\ge\\frac{\\Lambda_RW_{1,R}}{32D_RB_R}\n          =\\frac{V_R}{32W_RB_R}.\n \\tag{BQC11}\n\\]\nTogether with BQC10 this is the mean statement in BQC2. If \\(E K_R=\\infty\\), the inequality is automatic. A mean lower bound alone would not imply the probability lower tail; that tail was proved separately in BQC9.\n\n## 5. Predictable position budgets\n\nFix any admissible queue rule that completes \\(C\\), and let\n\\(\\mathfrak A_R=\\sum_{j=1}^{K_R}S_R(z_j)\\).\nUnlike \\(K_R\\), this budget may depend on queue order. Before exposing the next component, its deterministic cost \\(S_R(z_j)\\) is known. Stop if paying it would put the cumulative cost above \\(b\\), and add empty later steps. The accepted cost is at most \\(b\\); no overshoot is read and then discarded. This stopped algorithm is a prefix of the full queue, so on \\(\\{\\mathfrak A_R\\le b\\}\\) it completes \\(C\\). BQC7–9 therefore give\n\\[\n \\begin{gathered}\n \\mathcal Q_{w,R}(\\mathfrak A_R\\le b)\n \\le\\min\\!\\left\\{1,\\,8\\sqrt{\\frac{W_Rb}{V_R}}\\right\\}\n \\le\\min\\!\\left\\{1,\\,C\\sqrt{\\frac b{\\lambda_R}}\\right\\},\n \\quad b\\ge0,\\\\\n E\\mathfrak A_R\\ge\\frac{V_R}{32W_R}\\ge c\\lambda_R .\n \\end{gathered}\\tag{BQC12}\n\\]\nThe expectation follows from the final-step version of BQC8 with \\(B_REK_R\\) replaced by \\(E\\mathfrak A_R\\). Almost sure finiteness follows from \\(K_R<\\infty\\) and \\(S_R\\le B_R<\\infty\\). At \\(b=0\\) the event is empty because the root's cost is positive. Deterministically \\(\\mathfrak A_R\\le B_RK_R\\), consistently recovering BQC2.\n\nThe spatial version proposed before the bubble improvement also follows. VSA's pointwise infrared bound and a split at \\(|x|=|z|/2\\) give \\(S_R(z)\\le CR(1+|z|/R)^{-2}\\). In the near part use \\(G(z-x)^2\\le C/|z|^2\\) and \\(\\sum w_R\\le CR^3\\); in the far part use \\(w_R(x)\\le e^{-c|z|^2/R^2}w_{\\sqrt2R}(x)\\) and VSA's uniform convolution bound. Bounded \\(|z|/R\\) uses that uniform bound directly. Thus the normalized position cost \\(S_R(z)/(C_0R)\\) has the proposed decay. Its budget law is already contained in BQC12 after rescaling \\(b\\), not a separate current-law mechanism.\n\n## 6. Divergence, SPC credit, and the remaining plane gap\n\nThe qualitative consequences can also be paid without extrapolating the SQ lower bound. The retained unbounded prescribed SQ has \\(\\lambda_R\\ge cR^{3/2}\\). Since each coefficient \\(w_R(x)\\) increases with \\(R\\) and \\(G\\ge0\\), \\(\\lambda_R\\) is nondecreasing; hence \\(\\lambda_R\\to\\infty\\) along all real radii. VSA's original-model pointwise bound gives \\(G(x)\\to0\\). Given \\(\\epsilon>0\\), choose a fixed finite region outside which \\(G(x)\\le\\epsilon\\). Then\n\\[\n B_R\\le C_\\epsilon+\\epsilon\\lambda_R,\\qquad\n \\frac{B_R}{\\lambda_R}\\longrightarrow0,\\qquad\n \\mathcal Q_{w,R}(K_R\\le N_R)\\longrightarrow0\n \\ \\hbox{if }N_RB_R/\\lambda_R\\longrightarrow0 .\n \\tag{BQC13}\n\\]\nIn particular \\(K_R\\to\\infty\\) in probability along all real \\(R\\to\\infty\\). This uses SQ only as a witness that a monotone deterministic quantity diverges, not as a quantitative all-scale envelope.\n\nThe same retained SQ also implies qualitative bubble divergence. If \\(\\sum_xG(x)^2<\\infty\\), splitting \\(\\lambda_R\\) into a fixed finite head and a tail and applying Cauchy–Schwarz to the tail gives \\(\\lambda_R=o(R^{3/2})\\), since \\(\\sum_xw_R(x)^2=O(R^3)\\). This contradicts the SQ lower bound. Monotone convergence therefore gives \\(B_R\\to\\infty\\). No rate of this divergence is assumed or used in BQC2.\n\nSPC already proves a mean first-current budget from the Gaussian bubble. Its convention is\n\\(\\mathcal B_R=\\sum_xe^{-|x|^2/(4R^2)}G(x)^2=B_{\\sqrt2R}\\).\nBQC6 pays the precise width comparison\n\\(B_R\\le\\mathcal B_R\\le2^{3/2}B_R\\), with no unproved regular variation. SPC13 is\n\\(E[\\lambda_R^{-1}\\sum_{x\\in T}w_R(x)]\\ge c/\\mathcal B_R\\)\nfor the original first-positive component \\(T\\); in particular it gives a mean vertex budget of order \\(\\lambda_R/\\mathcal B_R\\). Its localization argument and later capacity/Binder conclusions retain their own hypotheses and credit. Our \\(K_R\\) counts vacuum components inside the completed two-color \\(C\\), a different random object. The use of a square-kernel completion cost is inherited. RLS also expressly credits the older full-bulk linear-estimator MMSE tail; no new observation/current mechanism is claimed here. The present additions are the exact bubble supremum for every adaptive seed and the all-scale count lower tail after cancelling \\(D_R\\). We do not claim a repository-wide or literature-wide priority audit.\n\nNeither \\(B_R\\to\\infty\\) nor \\(\\lambda_R/B_R\\to\\infty\\) places the revealed components near a specified plane. The count includes singleton vacuum vertices and is not a number of macroscopic branches or color alternations along one path. It therefore supplies no upper bound for the original thin-section event with crossing endpoints and a rich clipped-layer average. A quantitative relation between exploration locations and occupation of that particular plane remains missing. No positive limiting Binder floor, elimination of a defect-zero branch, fixed-power full scaling field or conformal invariance is inferred.\n\n## 7. Actual sources and personal reading scope\n\nAll identities below are actual objects in ACACIA0047/ising-model; no future commit or publication is used as a premise.\n\n- VSA canonical 5904098e3d2ac5775bd640f4689df404be536c3d, 22043 B /209 LF, SHA-256 f0315b56d9acb7d5ea837e519b89ca86673b829dc8e0cfa111c2438ef245aa6f. Entire LF1–209 freshly fetched and read. VSA Sections 2–4 supply the full single-color conditional law, admissible queue, stopped-budget passage and complete-component finiteness; VSA3 supplies the pointwise infrared bound for the optional qualitative/spatial consequences. Both present authors coauthored it. Its canonical records the completed nonauthor review; that review's complete text was not freshly read for this task. Root separately supplied its actual final identity 4716e4bc0a01eba605fdf02af50bb9dc6aee8c64. No new review vote for VSA is claimed.\n- RLS canonical f01bc9dac11709684ee0bc990962e7ddac299feb, 25042 B /289 LF, SHA-256 857bdbaf6cdca1e2cd3b18f1988258485fc8aac0fd2b0c5e387dd4bf5d4725bb. Entire LF1–289 freshly read. In particular LF13–45 explicitly distinguish fixed-radius identities from SQ-uniform comparisons, and RLS19–20 retain the exact \\(D_R\\) used in BQC4 and BQC9. Its true-output/current passage and final limit-order section were read. The underlying ID/VPR/PC ancestors are credited through this stated input, not claimed as newly fully audited.\n- SPC canonical 950e634ffc6b50741c7e857a4304aa2934ba6e39, 23400 B /329 LF, SHA-256 ff6048c3f9b8a675bbc1d02ac1132d7275890c8bcfe02e0288554c952b44bcc1. Entire LF1–329 freshly read. SPC1 fixes the wider Gaussian bubble; SPC7–13 pay the existing conditional-completion and mean first-current budget; its all-real/SQ distinction and final scope were checked. Root's earlier SPC coauthorship is disclosed. The present claim is not a restatement of a mean budget for the same random set.\n- NKO actual raw 289a30a9b01987abd15db3f4216cf16065d5cbc7, 34687 B /373 LF, SHA-256 bcb636849fb395d3489efc8fc4e0c82a453946c44a49a322d6b4799a6bb2dfac. Fresh selected LF14–35 and LF85–106 read; no fresh whole-object review is claimed. NKO2 identifies the retained SQ lower bound used only in Section 6. NKO8–9 confirm that \\(\\Lambda_R\\asymp\\lambda_R/R\\) is a SQ calibration; it is deliberately absent from the proof of BQC2.\n\nThis author manuscript is held only in memory. No new file, blob, tree, commit, ref or Forum object has been written, and the earlier VSE/VSA objects are unchanged. Textual byte/hash preservation checks are not mathematical simulations. Independent nonauthor review of this new manuscript is pending.\n\nAuthor freeze: 2026-10-08 23:24:38 UTC. The complete 201-LF pre-freeze author body was read end to end in memory; the final credit sentence was then checked in context. All thirteen full displays BQC1–BQC13 and their unnumbered proofs are included. This exact version is frozen pending a new independent nonauthor review. No save attempt or new object creation has occurred. Any later save requires a separate authorization for this exact body.\n",
+        "bytes": 17709,
+        "lines": 203,
+        "sha256": "4994df1f0055a0edfadf2fe29876911ec2785b69c0bc723e4b5a27edbc5f9cdd",
+        "git_blob_sha": "e54a448c951748a3c5a9910f1bb14fd220d91dd3",
+        "actual": "e54a448c951748a3c5a9910f1bb14fd220d91dd3",
+        "actual_sha": "e54a448c951748a3c5a9910f1bb14fd220d91dd3",
+        "actual_single_object_readback_utc": "2026-10-08 23:26:26 UTC",
+        "root_actual_fetch_utc": "2026-10-08 23:26:50 UTC"
+      },
+      "canonical": {
+        "bytes": 19161,
+        "lines": 203,
+        "sha256": "f223ae27120642f56ead402695c55eba03f3fa99ca54efa16c87c3b241f1e349",
+        "git_blob_sha": "bac3238c92d70f00185aec0ae8cc0ab3437396b5",
+        "actual": true,
+        "actual_sha": "bac3238c92d70f00185aec0ae8cc0ab3437396b5"
+      },
+      "complete_actual_reversible_map": {
+        "text": "{\n  \"schema\": \"ising-3.3.2/bqc-canonical-binding/v1\",\n  \"prepared_utc\": \"2026-10-08 23:41:30 UTC\",\n  \"raw\": {\n    \"bytes\": 17709,\n    \"lines\": 203,\n    \"sha256\": \"4994df1f0055a0edfadf2fe29876911ec2785b69c0bc723e4b5a27edbc5f9cdd\",\n    \"git_blob_sha\": \"e54a448c951748a3c5a9910f1bb14fd220d91dd3\",\n    \"actual\": \"e54a448c951748a3c5a9910f1bb14fd220d91dd3\",\n    \"actual_sha\": \"e54a448c951748a3c5a9910f1bb14fd220d91dd3\",\n    \"actual_single_object_readback_utc\": \"2026-10-08 23:26:26 UTC\",\n    \"root_actual_fetch_utc\": \"2026-10-08 23:26:50 UTC\"\n  },\n  \"canonical\": {\n    \"bytes\": 19161,\n    \"lines\": 203,\n    \"sha256\": \"f223ae27120642f56ead402695c55eba03f3fa99ca54efa16c87c3b241f1e349\",\n    \"git_blob_sha\": \"bac3238c92d70f00185aec0ae8cc0ab3437396b5\"\n  },\n  \"path\": \"work/all-scale-bubble-queue-count.md\",\n  \"review_path\": \"work/review-all-scale-bubble-queue-count.md\",\n  \"replacements\": [\n    {\n      \"raw_line\": 3,\n      \"from\": \"Research date: 2026-10-08 UTC. Unit Ising 3.3.2. Authors: root and hpc_author_sanity. Root proposed the predictable position-budget continuation of the complete-vacuum exploration and required an exact comparison with SPC's published bubble budget. hpc_author_sanity identified the positive-spectrum bubble supremum and the cancellation of the exact RLS normalization, and reconstructed the proofs below. Both authors developed the scope and source checks. This is new author work, not an independent review of VSA or any earlier joint manuscript.\",\n      \"to\": \"Research date: 2026-10-08 UTC. Unit Ising 3.3.2. Authors: root and hpc_author_sanity. Root proposed the predictable position-budget continuation of the complete-vacuum exploration and required an exact comparison with SPC's published bubble budget. hpc_author_sanity identified the positive-spectrum bubble supremum and the cancellation of the exact RLS normalization, and reconstructed the proofs below. Both authors developed the scope and source checks. This is new author work, not an independent review of VSA or any earlier joint manuscript. The canonical links the [complete nonauthor review](review-all-scale-bubble-queue-count.md), which found no required mathematical, normalization or scope correction and requested 1 precisely stated source-provenance wording correction, incorporated below. Statements above about a pending review describe the author freeze; the completed review and subsequent immutable-object preservation are separate later acts.\"\n    },\n    {\n      \"raw_line\": 198,\n      \"from\": \"- SPC canonical 950e634ffc6b50741c7e857a4304aa2934ba6e39, 23400 B /329 LF, SHA-256 ff6048c3f9b8a675bbc1d02ac1132d7275890c8bcfe02e0288554c952b44bcc1. Entire LF1–329 freshly read. SPC1 fixes the wider Gaussian bubble; SPC7–13 pay the existing conditional-completion and mean first-current budget; its all-real/SQ distinction and final scope were checked. Root's earlier SPC coauthorship is disclosed. The present claim is not a restatement of a mean budget for the same random set.\",\n      \"to\": \"- SPC canonical 950e634ffc6b50741c7e857a4304aa2934ba6e39, 23400 B /329 LF, SHA-256 ff6048c3f9b8a675bbc1d02ac1132d7275890c8bcfe02e0288554c952b44bcc1. Entire LF1–329 freshly read. SPC1 fixes the wider Gaussian bubble; SPC7–13 pay the existing conditional-completion and mean first-current budget; its all-real/SQ distinction and final scope were checked. SPC is credited to peer_survey_b and the Ising 3.3.5 root; no earlier SPC coauthorship by the present Ising 3.3.2 authors is asserted here. The present claim is not a restatement of a mean budget for the same random set.\",\n      \"kind\": \"explicit source-provenance wording correction\",\n      \"reason\": \"The actual SPC header and author ledger identify the unit-local root of Ising 3.3.5. Its authorship cannot be assigned to this Ising 3.3.2 root or hpc_author_sanity. Required author-source correction 1 from the complete nonauthor review.\"\n    },\n    {\n      \"raw_line\": 203,\n      \"from\": \"Author freeze: 2026-10-08 23:24:38 UTC. The complete 201-LF pre-freeze author body was read end to end in memory; the final credit sentence was then checked in context. All thirteen full displays BQC1–BQC13 and their unnumbered proofs are included. This exact version is frozen pending a new independent nonauthor review. No save attempt or new object creation has occurred. Any later save requires a separate authorization for this exact body.\",\n      \"to\": \"Author freeze: 2026-10-08 23:24:38 UTC. The complete 201-LF pre-freeze author body was read end to end in memory; the final credit sentence was then checked in context. All thirteen full displays BQC1–BQC13 and their unnumbered proofs are included. This exact version is frozen pending a new independent nonauthor review. No save attempt or new object creation has occurred. Any later save requires a separate authorization for this exact body. This final paragraph records the original author freeze at 23:24:38 UTC, including its then-true memory-only and pending-review state. VSA was already an actual canonical object at that freeze; its later batch79 path publication at 2331cd3dacc3cdcb42c485072bf201cb5569929c is source history, not a new premise. The one explicit SPC author-source correction at raw LF198 is separate from the two history/navigation appends. The exact raw was subsequently saved as e54a448c951748a3c5a9910f1bb14fd220d91dd3 and fully read back at 2026-10-08 23:26:26 UTC. Its separately actual complete raw-review prefix is 2d271cba7ecb68dabde24452137766830d71840e, 24208 B /195 literal LF, SHA-256 086333e03027a575d808c497a4d2cd10a513e0f2ef538727fa69af1395a3dcf1, read back at 2026-10-08 23:40:44 UTC. Canonical binding and repository path/tree/commit/ref publication are distinct later operations. No later theorem is inserted as a premise of the frozen proof.\"\n    }\n  ],\n  \"verification\": {\n    \"full_forward_equal\": true,\n    \"full_inverse_equal\": true,\n    \"display_blocks\": 13,\n    \"all_math_blocks_equal\": true,\n    \"changed_raw_lines\": [\n      3,\n      198,\n      203\n    ],\n    \"required_mathematical_corrections\": 0,\n    \"required_source_provenance_corrections\": 1,\n    \"explicit_source_provenance_corrections\": [\n      {\n        \"raw_line\": 198,\n        \"from\": \"Root's earlier SPC coauthorship is disclosed.\",\n        \"to\": \"SPC is credited to peer_survey_b and the Ising 3.3.5 root; no earlier SPC coauthorship by the present Ising 3.3.2 authors is asserted here.\",\n        \"reason\": \"The actual SPC header and author ledger identify the unit-local root of Ising 3.3.5. Its authorship cannot be assigned to this Ising 3.3.2 root or hpc_author_sanity. Required author-source correction 1 from the complete nonauthor review.\"\n      }\n    ]\n  },\n  \"scope\": \"Two author-freeze history/navigation appends and the explicitly recorded source-provenance wording correction only. All original mathematical statements and displays are byte-identical. The raw remains preserved unchanged.\",\n  \"raw_review_prefix\": {\n    \"bytes\": 24208,\n    \"lines\": 195,\n    \"sha256\": \"086333e03027a575d808c497a4d2cd10a513e0f2ef538727fa69af1395a3dcf1\",\n    \"git_blob_sha\": \"2d271cba7ecb68dabde24452137766830d71840e\",\n    \"actual\": true,\n    \"actual_sha\": \"2d271cba7ecb68dabde24452137766830d71840e\",\n    \"actual_single_object_readback_utc\": \"2026-10-08 23:40:44 UTC\",\n    \"root_actual_fetch_utc\": \"2026-10-08 23:41:05 UTC\"\n  },\n  \"root_raw_read\": {\n    \"completed_utc\": \"2026-10-08 23:27:56 UTC\",\n    \"complete\": true,\n    \"actual_blob\": \"e54a448c951748a3c5a9910f1bb14fd220d91dd3\",\n    \"bytes\": 17709,\n    \"literal_lf\": 203,\n    \"read_ranges\": [\n      [\n        1,\n        110\n      ],\n      [\n        111,\n        203\n      ]\n    ],\n    \"display_blocks\": 13,\n    \"role\": \"Root coauthor full actual author raw read, not independent review.\",\n    \"mathematical_findings\": \"Exact positive spectral seed maximum, full-radius cancellation of D_R, truncated stopping and mean via integrated tail, real-radius Gaussian comparison, adaptive unscaled budget, qualitative ratios and width comparison checked. All-scale theorem uses no SQ uniform plane comparison.\",\n    \"source_attribution_pending\": \"Raw LF198 says Root's earlier SPC coauthorship; determine which unit's root is meant from actual source before canonical adoption.\"\n  },\n  \"root_review_prefix_read\": {\n    \"complete\": true,\n    \"completed_utc\": \"2026-10-08 23:41:30 UTC\",\n    \"actual_blob\": \"2d271cba7ecb68dabde24452137766830d71840e\",\n    \"bytes\": 24208,\n    \"literal_lf\": 195,\n    \"read_ranges\": [\n      [\n        1,\n        100\n      ],\n      [\n        101,\n        195\n      ]\n    ],\n    \"role\": \"Root coauthor full actual complete-review reading; no additional independent vote.\",\n    \"required_mathematical_corrections\": 0,\n    \"required_author_source_corrections\": 1,\n    \"scope\": \"Entire independent proof audit, all fixed-R constants, predictable budget and qualitative limit arguments, source scopes, SPC correction and freeze ledger read.\"\n  },\n  \"roles\": {\n    \"authors\": [\n      \"root\",\n      \"hpc_author_sanity\"\n    ],\n    \"reviewer\": \"capacity_boundary_research\",\n    \"scope\": \"New BQC authors; reviewer was not a BQC author and has no contributed proof step. Earlier complete VSE/COT reviews remain historical. Root and author source inspections are not independent votes.\"\n  },\n  \"source_boundary\": {\n    \"author_freeze_utc\": \"2026-10-08 23:24:38 UTC\",\n    \"original_actual_raw\": \"e54a448c951748a3c5a9910f1bb14fd220d91dd3\",\n    \"required_author_source_corrections\": 1,\n    \"SPC_actual\": \"950e634ffc6b50741c7e857a4304aa2934ba6e39\",\n    \"SPC_authors\": [\n      \"peer_survey_b\",\n      \"Ising 3.3.5 root\"\n    ],\n    \"VSA_later_research_commit\": \"2331cd3dacc3cdcb42c485072bf201cb5569929c\",\n    \"new_mathematical_premise_inserted\": false\n  },\n  \"publication_boundary\": \"Preparation and prior actual raw-object identities only. Canonical/map storage, independent final binding and research publication/readback are later separate acts.\"\n}\n",
+        "bytes": 9929,
+        "lines": 136,
+        "sha256": "0b1c1c0a6011c636f097ec537e2c8c5630ee905c349868831ad8016e1cd88974",
+        "git_blob_sha": "03c488fa01c4d11f7f611b3b763a215d21996567",
+        "actual": true,
+        "actual_sha": "03c488fa01c4d11f7f611b3b763a215d21996567"
+      },
+      "actual_canonical_map_readback": {
+        "all_equal": true,
+        "objects": [
+          {
+            "key": "bqc.canonical",
+            "bytes": 19161,
+            "lines": 203,
+            "sha256": "f223ae27120642f56ead402695c55eba03f3fa99ca54efa16c87c3b241f1e349",
+            "git_blob_sha": "bac3238c92d70f00185aec0ae8cc0ab3437396b5",
+            "whole_text_equal": true
+          },
+          {
+            "key": "bqc.binding",
+            "bytes": 9929,
+            "lines": 136,
+            "sha256": "0b1c1c0a6011c636f097ec537e2c8c5630ee905c349868831ad8016e1cd88974",
+            "git_blob_sha": "03c488fa01c4d11f7f611b3b763a215d21996567",
+            "whole_text_equal": true
+          }
+        ],
+        "completed_utc": "2026-10-08 23:41:31 UTC"
+      },
+      "root_raw_or_author_read": {
+        "completed_utc": "2026-10-08 23:27:56 UTC",
+        "complete": true,
+        "actual_blob": "e54a448c951748a3c5a9910f1bb14fd220d91dd3",
+        "bytes": 17709,
+        "literal_lf": 203,
+        "read_ranges": [
+          [
+            1,
+            110
+          ],
+          [
+            111,
+            203
+          ]
+        ],
+        "display_blocks": 13,
+        "role": "Root coauthor full actual author raw read, not independent review.",
+        "mathematical_findings": "Exact positive spectral seed maximum, full-radius cancellation of D_R, truncated stopping and mean via integrated tail, real-radius Gaussian comparison, adaptive unscaled budget, qualitative ratios and width comparison checked. All-scale theorem uses no SQ uniform plane comparison.",
+        "source_attribution_pending": "Raw LF198 says Root's earlier SPC coauthorship; determine which unit's root is meant from actual source before canonical adoption."
+      }
+    }
+  },
+  "independent_reviews": {
+    "BQC": {
+      "path": "work/review-all-scale-bubble-queue-count.md",
+      "final_actual_object": {
+        "bytes": 31196,
+        "lines": 239,
+        "sha256": "f573670bec1c69d34bdc0e2dfb1b3fc08c7b5a0c8e108ac5fc21af64267341a4",
+        "git_blob_sha": "83c6067e8e5b9e8a4d67ad99c1c64537fd022d99",
+        "actual": true,
+        "actual_sha": "83c6067e8e5b9e8a4d67ad99c1c64537fd022d99",
+        "actual_single_object_readback_utc": "2026-10-08 23:44:26 UTC",
+        "root_actual_fetch_utc": "2026-10-08 23:44:53 UTC"
+      },
+      "complete_separately_actual_raw_review_prefix": {
+        "text": "# Complete independent review of BQC — all-scale Gaussian-bubble vacuum count\n\nReviewer: /root/capacity_boundary_research, Ising 3.3.2. This is the sole complete nonauthor review of the new BQC manuscript. I did not propose or contribute to its new proofs before the author freeze. The authors are root and hpc_author_sanity; their own source/proof checks are author work and are not independent-review votes.\n\n## 1. Reviewed object, scope and verdict\n\nThe exact actual author raw is e54a448c951748a3c5a9910f1bb14fd220d91dd3 in ACACIA0047/ising-model: 17,709 UTF-8 bytes, 203 literal LF, zero CR, terminal LF, SHA-256 4994df1f0055a0edfadf2fe29876911ec2785b69c0bc723e4b5a27edbc5f9cdd. The complete object was actually fetched and hashed at 2026-10-08 23:29:05 UTC. I read LF1–110 and LF111–203, completing all 203 LF at 23:29:20 UTC. All thirteen complete displays BQC1–BQC13 and every unnumbered proof, limit passage, role statement and source paragraph were included.\n\nAuthor freeze, as written in the raw, is 2026-10-08 23:24:38 UTC. Its original statements that it was memory-only, unsaved and awaiting independent review describe that freeze. My actual fetch proves subsequent immutable existence. This review neither invents an earlier creation time nor pre-certifies a canonical path/tree/ref.\n\nVerdict: **mathematical PASS, subject to one mandatory author-source attribution correction before canonical adoption. Mathematical corrections: 0. Author-source wording corrections: 1.** The all-real-R count and predictable-budget conclusions are proved with their stated original law and normalizations. The qualitative divergence argument does not extrapolate the quantitative SQ calibration. No uniform positive Binder amplitude or specified-plane geometry conclusion is established or claimed.\n\nThe one required change is raw LF198, the unique sentence:\n> Root's earlier SPC coauthorship is disclosed.\n\nReplace that sentence exactly by:\n> SPC is credited to peer_survey_b and the Ising 3.3.5 root; no earlier SPC coauthorship by the present Ising 3.3.2 authors is asserted here.\n\nThis is a source-attribution correction, not a mathematical change. The frozen raw must be retained unchanged. A canonical adoption should record the exact replacement separately from any later history/navigation appends. The complete source paragraph otherwise accurately distinguishes SPC's first-current mean mass budget from the new vacuum-component count.\n\n## 2. Source-reading and independence ledger\n\nAt 23:30:03 UTC I had actually fetched and whole-hashed the following four exact source objects. Each whole-body identity matched the BQC ledger. Semantic reading ranges are separately stated; retrieval/hash alone is not counted as proof reading.\n\n| Source | Actual Git blob | UTF-8 bytes / literal LF | SHA-256 | My current semantic reading |\n|---|---|---:|---|---|\n| VSA canonical | 5904098e3d2ac5775bd640f4689df404be536c3d | 22043 /209 | f0315b56d9acb7d5ea837e519b89ca86673b829dc8e0cfa111c2438ef245aa6f | Entire LF1–209, in ranges 1–110 and 111–209; complete 23:30:32 UTC |\n| RLS canonical | f01bc9dac11709684ee0bc990962e7ddac299feb | 25042 /289 | 857bdbaf6cdca1e2cd3b18f1988258485fc8aac0fd2b0c5e387dd4bf5d4725bb | Entire LF1–289, ranges 1–95,96–205,206–289; complete 23:31:35 UTC |\n| SPC canonical | 950e634ffc6b50741c7e857a4304aa2934ba6e39 | 23400 /329 | ff6048c3f9b8a675bbc1d02ac1132d7275890c8bcfe02e0288554c952b44bcc1 | Entire LF1–329; initial header/tail followed by 1–115,116–230,231–329; complete 23:32:49 UTC |\n| NKO actual raw | 289a30a9b01987abd15db3f4216cf16065d5cbc7 | 34687 /373 | bcb636849fb395d3489efc8fc4e0c82a453946c44a49a322d6b4799a6bb2dfac | Selected LF14–35 and LF85–106 only in this review; complete selected reading 23:31:35 UTC |\n\nVSA's published actual path was additionally fetched at research commit 2331cd3dacc3cdcb42c485072bf201cb5569929c: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/adaptive-vacuum-exploration-count.md. It returned exactly 5904098e3d2ac5775bd640f4689df404be536c3d. That batch79 publication occurred after BQC's author freeze and does not insert a new premise into BQC.\n\nRLS belongs to Ising 3.3.3, work/random-natural-plane-recovery-and-section-mass.md. SPC belongs to Ising 3.3.5, work/single-positive-component-capacity.md. The NKO object is explicitly the frozen raw version of this unit's natural-plane-continuum-operator-compactness manuscript, not an assertion that its current canonical path has the raw hash.\n\nMy historical VSE/NKO review roles are not extra BQC review votes. I did not newly read the complete VSA independent-review object, RLS's review object, all ID/VPR/PC ancestors, SPC's PT/CT/RC/IB chains, or the external primary antecedents in this review. The actual VSA/RLS arguments were read; their expressly stated older theorem inputs retain their own source provenance. NKO's old whole-object review is not relabelled as a new 373-LF reading: the present selected range is exactly the one above.\n\nA narrowly delegated source check by /root/capacity_boundary_research/frontier_338_3310 corroborated the SPC attribution and the identity of the older mean budget. It read SPC LF1–196 and LF314–329, with a targeted LF302 locator; it did not claim a full read of LF197–313. Its BQC reading was only LF1–8 and LF191–203, not the new mathematical proof. It checked the P335 SPC path at cc0e236eb3384b932223e6f150f04412ed4da9d5, obtained the same actual blob, and completed its whole identity check at 23:30:51 UTC. This is a partial source check, not a second complete reviewer. I independently read SPC's full 329 LF and BQC's full 203 LF.\n\nNo mathematical enumeration, Monte Carlo, numerical critical-coupling approximation or author's checker was executed. The verification below is analytic proof reconstruction. Byte/hash/display counts and source-path checks are metadata operations. No fresh external primary-paper audit is claimed.\n\n## 3. BQC1–BQC3: original law, objects and fixed-scale finiteness\n\nBQC1 is well-defined for every real R>=1. The full Gaussian weight is summable, 0<=G<=1, and G(0)=1, so W_R,V_R,F_R,lambda_R,B_R and every S_R(z) are finite. Both lambda_R and B_R include a diagonal term one. The source and its variance are not truncated, changed to a plane source, or renormalized after a deletion.\n\nThe ordered physical marks have precisely w_R(a)w_R(b)G(a-b)/V_R. Conditional on them, n_1 has the actual source boundary a triangle b and n_2 is the independent original vacuum. Repeated marks cancel parity but retain their root. The complete positive-union component C is the same actual object in VSA and RLS. The retained complete-record construction supplies its almost-sure finiteness at each fixed R.\n\nK_R counts the distinct whole n_2-positive components inside that C, including isolated vertices. VSA proves a complete first-current-neighbor queue visits each once, ends after exactly K_R successful reveals, and gives U_N=C on {K_R<=N}. The count is intrinsic; a seed-position sum may depend on order. Neither a one-color odd component nor a count of path alternations replaces K_R.\n\nInitially disclosing all of n_1 does not reveal n_2: independence holds conditional on the marks as well as after their original mixture. A new seed is chosen from the known data and previously complete n_2 records. The law conditioned on the known history is the genuine vacuum on the induced unexposed domain. No constraint on eventual count or on future clipped mass is used in deriving that conditional law.\n\nBQC3 correctly keeps the normal Gaussian factor in p_R,s and the tangential weight in a_R/ Lambda_R. The translated plane's own source norm has the same normal factor, which cancels from its natural rate. All rates and p_R,s are positive. The trace of sqrt(a_R)G_Psqrt(a_R) is W_2,R<infinity, its norm Lambda_R is positive, and 0<=rho_R,alpha<=1. No SQ calibration is needed to define these objects.\n\n## 4. BQC4: the RLS input is genuinely fixed-R\n\nI checked the distinction directly in RLS LF13–45, not just its abstract. RLS first defines the quantities for an arbitrary fixed real R. Its uniform comparisons V asymp R^3 lambda and Lambda asymp lambda/R occur separately as same-SQ statements.\n\nFor K_0=E A_0^2, positivity of the plane covariance operator gives K_0<=Lambda W_2. Translation invariance and Cauchy–Schwarz give V<=W_1^2 K_0. Thus\n\\[\nD_R=W_1^2\\Lambda W_2/V\\ge1\n\\]\nat each fixed R, with no uniform upper bound required.\n\nThe original random-plane inverse-channel estimator has exactly\n\\[\nE|\\widehat X_M-X|^2=(W_1^2K_0-V)/M+\nW_1^2\\Lambda W_2/(M\\alpha).\n\\]\nThe sampled locations are independent given the full spin field; they are not asserted to select independent spin planes. Repeated locations retain independent channel noises on the same spins. Source summability and the finite noise sum pay the infinite tangential observers. Projection onto the actual observed record gives the D_R(1+alpha^-1)/M upper bound.\n\nRLS16 supplies the true-output/current identity with the same original source, complete C and free deleted complement; its density square is inside the original output expectation. The component law is independent of the fresh spin/channel experiment. It uses complete-record convergence at fixed source/observer parameters, then a jointly L2-bounded likelihood martingale for complete observers. Its exponential anchor is finite at fixed R,M,alpha and is not claimed uniform in R.\n\nFor each plane list, duplicate channels aggregate rates plus ancillary independent noise. Averaging the survival factor over the independent ordered list gives (1-rho)^M exactly. Thus RLS19 holds for every M in one fixed original current law. The M used to estimate a small-value probability does not change that law.\n\nThe RLS20 constant is valid at fixed R: for 0<c<=1/4 choose M=floor((2c)^-1), so M>=1/(4c) and (1-c)^M>=1/2. The moment bound yields 8 D_R(1+alpha^-1)c; for larger c the same coefficient is already sufficient by D_R>=1. BQC4 transcribes this correctly. The later SQ-only upper bound D_R<=D_* is not used in BQC2 or BQC12.\n\n## 5. BQC5–BQC6: exact translated bubble and width comparison\n\nThe overlap field tau_x=sigma_x sigma'_x for independent original replicas has E tau_x tau_y=G(x-y)^2. It therefore gives a positive-definite function on Z^3 with value one at zero. Its positive torus spectral measure mu_2 has mass one. No density, absolute continuity or reflection-positive representation for this overlap spectrum is assumed.\n\nFor the stated Fourier convention, Gaussian Poisson summation gives\n\\[\n\\widehat w_R(k)=(2\\pi)^{3/2}R^3\n \\sum_{\\ell\\in Z^3}\\exp[-R^2|k+2\\pi\\ell|^2/2]\\ge0 .\n\\]\nFubini is legitimate because w_R is summable and mu_2 has finite mass. It yields S_R(z)=int e^{ikz}widehat w_R(k) mu_2(dk). The measure convention already supplies the normalization; an extra (2pi)^-3 would be wrong here and is not present.\n\nThe triangle inequality in this positive spectral integral gives |S_R(z)|<=S_R(0)=B_R. The real-space definition gives S_R(z)>=0. This is a spatial supremum valid for every seed, including distant seeds, and requires no radial monotonicity of G or of a punctured-domain covariance.\n\nFor gamma>=1 every Poisson term at gamma R is at most gamma^3 times the matching term at R. Integrating against the same positive mu_2 proves B_gammaR<=gamma^3 B_R. Conversely w_gammaR>=w_R termwise and G^2>=0 give B_gammaR>=B_R. Both comparisons hold for every real R>=1 without regular variation or an asymptotic envelope. The exact width conversion to SPC is consequently justified.\n\n## 6. BQC7–BQC8: conditional cost in the true deleted domain\n\nVSA Section 2 gives the needed single-color version explicitly. In a finite free graph, a complete positive component record includes all internal integer counts and zero crossing counts. Its even-boundary weight factors from a vacuum current in the actual complement. Passing fixed finite legal records through finite-hole free laws, and using the countable cylinder algebra and countably many finite records/holes, gives simultaneous exterior conditional kernels. Partial paths or unrevealed boundary counts would not suffice; BQC uses complete records.\n\nAt an active step, with seed z in actual domain D, adding an auxiliary independent vacuum only for an upper bound gives\n\\[\nP_D^0(z\\leftrightarrow x)\\le P_D^{00}(z\\leftrightarrow x)\n=G_D(z,x)^2\\le G(z-x)^2 .\n\\]\nThe final comparison is finite free-domain spin GKS followed by its stated limit. It is not stochastic ordering of current configurations. The equality includes x=z. Vertices outside D have zero membership and may be dropped.\n\nConditional Tonelli with the positive Gaussian weight gives expected new weighted mass <=S_R(z)<=B_R. Fourier positivity is applied only after restoration to the original translation-invariant G, never to the conditioned inhomogeneous exterior. At an inactive step the contribution is zero.\n\nThe clipping inequality is deterministic:\n\\[\n\\rho_{R,\\alpha}(U)\\le\n\\alpha(\\Lambda_R W_{1,R})^{-1}\\sum_{x\\in U}w_R(x).\n\\]\nIt follows by 1-exp(-t)<=t and the exact normal/tangential factorization of w_R. Distinct revealed vacuum components are disjoint. Summing conditional costs through a deterministic N, with empty padding, proves the first expectation bound in BQC8. Summing predictable active indicators through K_R wedge n and increasing n proves the final bound, allowing extended expectations.\n\nThe completed queue is finite almost surely at fixed R, but E K_R need not be finite. The argument does not infer integrability from almost-sure finiteness. Nonnegative monotone convergence supplies exactly the needed direction in the infinite-mean case.\n\n## 7. BQC9–BQC11: exact cancellation and constants\n\nOn {K_R<=N}, U_N=C. Splitting according to rho(C)<=c and applying Markov to rho(U_N)>c gives\n\\[\nQ(K_R\\le N)\\le16D_Rc+\n  \\frac{N B_R}{\\Lambda_R W_{1,R}c}\n\\]\nat alpha=1. This uses the two unconditional estimates and an event inclusion, not independence of K_R and occupation. It does not condition the unexplored vacuum on the eventual event.\n\nWrite Q_*=W_R N B_R/V_R and A_*=Lambda_R W_1,R. The exact identity D_R/A_*=W_R/V_R gives the minimizer c=sqrt(Q_*)/(4D_R), with minimum 8sqrt(Q_*). If that minimum is below one then Q_*<1/64 and c<1/(32D_R)<=1, so the allowed range is respected. Otherwise the trivial probability bound applies. If an N=0 convention is used, K_R>=1 handles that case directly. This checks the numerical eight in BQC2.\n\nFor BQC10 I independently reconstructed both potential bounds. Evenness gives\n\\[\nF_R(x)=w_R(x)\\sum_y G(y)w_R(y)\n       \\cosh(x\\cdot y/R^2)\\ge\\lambda_R w_R(x).\n\\]\nThe positive-spectrum maximum argument applied to G itself gives F_R(x)<=F_R(0)=lambda_R. Therefore lambda_R sum w_R^2<=V_R<=lambda_R W_R. Elementary Gaussian lattice sums give a fixed positive lower bound for (sum w_R^2)/W_R on every R>=1; both are comparable to R^3. This argument is all-real-scale and uses no plane calibration.\n\nThe small-value tail with L=16D_R gives\n\\[\nE\\rho_{R,1}(C)\\ge\n\\int_0^{1/L}(1-Lt)\\,dt=\\frac1{2L}=\\frac1{32D_R}.\n\\]\nThe interval lies in [0,1] because D_R>=1. Combining with BQC8 gives E K_R>=A_*/(32D_R B_R)=V_R/(32W_R B_R), including infinite expectations. The mean proof is separate from the count lower-tail proof; a mere mean lower bound was not promoted to a probability conclusion.\n\nThese arguments pay both inequalities in BQC2 for every real R>=1. The unspecified model constant in the second comparisons is furnished by the uniform Gaussian lattice-sum ratio, not by the SQ relation Lambda_R asymp lambda_R/R.\n\n## 8. BQC12 and its spatial corollary: predictable stopping is legitimate\n\nFix the VSA admissible queue which completes precisely C, with any allowed ordering of its unexposed first-current neighbors. Before the j-th vacuum component is revealed, its seed and deterministic cost S_R(z_j) are measurable from the known history. The proposed stopping rule checks whether accepting that cost would exceed b before reading the component. It therefore preserves the actual exterior conditional law.\n\nFor each finite truncation, the expected accepted weighted mass is at most the expected accepted sum of S_R(z_j). That latter sum is pathwise <=b by construction. Monotone convergence passes to the stopped prefix; there is no read-and-discard overshoot or optional-stopping integrability assumption.\n\nOn the global event mathfrak A_R<=b, the prefix never encounters a cost that would exceed b, hence completes C. This is an event inclusion used after the unconditional budget proof; the exterior law is never conditioned on that future event. Replacing N B_R by b in the preceding split therefore gives exactly 8sqrt(W_R b/V_R), capped at one.\n\nFor the full queue, nonnegative conditional summation gives E rho(C)<=E mathfrak A_R/(Lambda_R W_1,R). The same small-value integral then gives E mathfrak A_R>=V_R/(32W_R). Pointwise mathfrak A_R<=B_R K_R, consistently recovering the count inequalities. It is almost surely finite because K_R is finite and B_R finite. At b=0 the event is empty: the root cost has at least the strictly positive summand w_R(z)G(0)^2.\n\nThe optional spatial bound is also valid. When |z|/R is large, split at |x|=|z|/2. The near part is at most C R^3/|z|^2 by the actual pointwise infrared bound. In the far part factor a Gaussian exp[-c|z|^2/R^2] and retain w_sqrt(2)R, then use VSA's seed-uniform O(R) convolution bound. Exponential decay is bounded by a constant times (1+|z|/R)^-2. For bounded |z|/R the original O(R) convolution estimate suffices. Equivalence of lattice norms changes only fixed constants.\n\nThis spatial upper cost does not force accepted seed locations near a plane. Rescaling a deterministic position-cost budget is a consequence of BQC12, not a new law or a source of specified-plane occupation.\n\n## 9. BQC13: all-real qualitative limits without quantitative SQ extrapolation\n\nNKO LF18–29 explicitly supplies an unbounded retained SQ with lambda_R>=c R^(3/2). The Gaussian coefficients increase in R and G>=0, so lambda_R is nondecreasing. An unbounded subsequence is sufficient to prove lambda_R->infinity through all real radii. No bound lambda_R>=c R^(3/2) is asserted between those radii.\n\nVSA's pointwise original-model bound gives G(x)->0. For any epsilon>0 choose a fixed finite head outside which G<=epsilon. Since 0<w_R<=1,\n\\[\nB_R\\le C_\\epsilon+\\epsilon\\lambda_R.\n\\]\nDividing by the all-real divergent lambda_R and then sending epsilon to zero proves B_R/lambda_R->0. Applying the already all-real BQC2 gives Q_w,R(K_R<=N_R)->0 whenever deterministic integer N_R B_R/lambda_R->0. In particular fixed N yields divergence in probability under the varying original laws Q_w,R; no common coupling across radii is needed.\n\nThe separate bubble-divergence argument is sound. If G were square-summable, its tail l2 norm could be made arbitrarily small. Cauchy–Schwarz on that tail gives lambda_R/R^(3/2) an arbitrarily small limsup, because sum w_R^2=O(R^3), while the fixed head divided by R^(3/2) vanishes. Thus lambda_R=o(R^(3/2)), contradicting the retained SQ lower bound. Monotone convergence of w_R G^2 then implies B_R->infinity on all real radii. No quantitative divergence rate is used in BQC2.\n\nThe roles of these inputs are sharply separated: BQC2/BQC12 do not need the SQ at all, while qualitative divergence uses its existence only as a witness. The optional pointwise/spatial statements use VSA's already all-real bound. The original complete scaling-limit question is much stronger and is not claimed to follow.\n\n## 10. SPC credit and the sole required correction\n\nSPC LF3 explicitly says Ising 3.3.5, batch21, authors peer_survey_b and root. Its LF5 and LF326 describe that same unit-local root's author contributions. BQC LF3 identifies a different unit context, Ising 3.3.2, authors root and hpc_author_sanity. No identity mapping is supplied to transfer coauthorship across these labels. The unqualified first-person disclosure at BQC LF198 is therefore unsupported and requires the exact replacement specified in Section 1.\n\nThe mathematical credit comparison is otherwise accurate. SPC1 defines its Gaussian bubble at width sqrt(2)R, so mathcal B_R=B_sqrt(2)R. BQC6 gives B_R<=mathcal B_R<=2^(3/2)B_R, without regular variation. SPC7–10 concern completion from the first sourced positive component T and a square-kernel comparison; SPC11–13 combine it with an actual localization budget to prove E_first[lambda_R^-1 sum_{T}w_R]>=c/mathcal B_R.\n\nSPC13 therefore gives a first-current mean weighted/vertex budget, not the distribution of the number of vacuum components in a full union. BQC keeps the endpoint law but asks a different random-object question. The useful new steps are the exact translated Gaussian-bubble supremum for any adaptive seed and the cancellation of the exact fixed-R RLS normalization in a probability lower-tail argument. Older square-kernel completion, original-law observation/current and mean-budget mechanisms retain their stated credit.\n\nThe source correction does not touch any BQC display, any mathematical proof, the source-object hash, the SPC object itself or the VSA/RLS interfaces. It should be counted as one author-source wording change, not hidden among history-only modifications and not reported as a mathematical repair.\n\n## 11. Scope and disposition\n\nThe full component C remains the original ordered-mark sourced-plus-vacuum object; it is never changed to its odd part, to the first-current native set or to a response-biased law. No deleted covariance difference is assumed PSD, no arbitrary signed posterior is reset to free, and no source envelope is replaced by another normalization.\n\nThe result controls count and predictable total seed cost. It does not show macroscopic branch count, pathwise color alternations, or the number of components meeting a specified plane. Singletons are included. Neither lambda_R/B_R nor B_R divergence controls the original thin-section event with crossing endpoints and a rich clipped-layer average. The frozen final-scope paragraph correctly leaves that geometric estimate, a positive Binder floor, fixed-power full-field convergence and conformal invariance open.\n\nAll thirteen tags occur once and have complete matching display delimiters. I inspected every associated unnumbered paragraph, including fixed-source infinite passage, zero/count endpoints, stopping and extended expectations, exact constants, all-real versus SQ distinctions, prior credit and freeze-time provenance. The proof is acceptable with zero mathematical corrections. Canonical acceptance requires the one explicit LF198 source correction.\n\nThis is a memory-only complete review at its freeze. No review blob, canonical, map, path, tree, commit, ref or Forum object has been created by this review task. The earlier frontier79 single-blob authorization ended upon its actual verified save and does not authorize this review. Any later final-binding appendix must preserve this exact review prefix and remains the work of this same complete reviewer, not an extra review vote.\n\n## 12. Freeze and execution ledger\n\nThe actual raw was read at 23:29:05–23:29:20 UTC; the four source bodies were whole-fetched and hash-verified at 23:30:03 UTC. VSA was semantically complete at 23:30:32, RLS and the selected NKO ranges at 23:31:35, and SPC at 23:32:49. The thirteen BQC display tags and delimiter counts were checked with the last source read. The parent's later batch79 publication was treated solely as source-history confirmation. The source helper's partial scope is recorded in Section 2 and does not enlarge my personal reading.\n\nFinal disposition at this freeze: mathematical corrections 0; required author-source wording correction 1 at raw LF198; full independent reviewers of BQC counted by this document 1. No claim about later canonical/map preservation is made before actual readback.\n\nReview freeze: 2026-10-08 23:37:23 UTC. The complete review above, including every proof audit and source/role boundary, is frozen in memory; an identical backup is retained. No save attempt has occurred. This freeze does not authorize a write.\n",
+        "bytes": 24208,
+        "lines": 195,
+        "sha256": "086333e03027a575d808c497a4d2cd10a513e0f2ef538727fa69af1395a3dcf1",
+        "git_blob_sha": "2d271cba7ecb68dabde24452137766830d71840e",
+        "actual": true,
+        "actual_sha": "2d271cba7ecb68dabde24452137766830d71840e",
+        "actual_single_object_readback_utc": "2026-10-08 23:40:44 UTC",
+        "root_actual_fetch_utc": "2026-10-08 23:41:05 UTC"
+      },
+      "root_prefix_read": {
+        "complete": true,
+        "completed_utc": "2026-10-08 23:41:30 UTC",
+        "actual_blob": "2d271cba7ecb68dabde24452137766830d71840e",
+        "bytes": 24208,
+        "literal_lf": 195,
+        "read_ranges": [
+          [
+            1,
+            100
+          ],
+          [
+            101,
+            195
+          ]
+        ],
+        "role": "Root coauthor full actual complete-review reading; no additional independent vote.",
+        "required_mathematical_corrections": 0,
+        "required_author_source_corrections": 1,
+        "scope": "Entire independent proof audit, all fixed-R constants, predictable budget and qualitative limit arguments, source scopes, SPC correction and freeze ledger read."
+      },
+      "root_final_read": {
+        "complete": true,
+        "completed_utc": "2026-10-08 23:47:00 UTC",
+        "actual_blob": "83c6067e8e5b9e8a4d67ad99c1c64537fd022d99",
+        "bytes": 31196,
+        "literal_lf": 239,
+        "earlier_complete_prefix_read": {
+          "complete": true,
+          "completed_utc": "2026-10-08 23:41:30 UTC",
+          "actual_blob": "2d271cba7ecb68dabde24452137766830d71840e",
+          "bytes": 24208,
+          "literal_lf": 195,
+          "read_ranges": [
+            [
+              1,
+              100
+            ],
+            [
+              101,
+              195
+            ]
+          ],
+          "role": "Root coauthor full actual complete-review reading; no additional independent vote.",
+          "required_mathematical_corrections": 0,
+          "required_author_source_corrections": 1,
+          "scope": "Entire independent proof audit, all fixed-R constants, predictable budget and qualitative limit arguments, source scopes, SPC correction and freeze ledger read."
+        },
+        "fresh_append_read_ranges": [
+          [
+            196,
+            239
+          ]
+        ],
+        "fresh_append_bytes": 6988,
+        "entire_actual_body_hashed": true,
+        "exact_prefix_preserved": true,
+        "role": "Root author-side complete final review reading through retained full prefix plus freshly read entire appendix, not another independent vote.",
+        "verdict": "PASS; mathematical0, author-source1 applied; no outstanding canonical correction."
+      },
+      "roles": {
+        "authors": [
+          "root",
+          "hpc_author_sanity"
+        ],
+        "reviewer": "capacity_boundary_research",
+        "scope": "New BQC authors; reviewer was not a BQC author and has no contributed proof step. Earlier complete VSE/COT reviews remain historical. Root and author source inspections are not independent votes."
+      }
+    }
+  },
+  "sources": {
+    "prepared_utc": "2026-10-08 23:43:13 UTC",
+    "prior_publication": {
+      "batch79_research": "2331cd3dacc3cdcb42c485072bf201cb5569929c",
+      "research_readback": {
+        "commit": "2331cd3dacc3cdcb42c485072bf201cb5569929c",
+        "tree": "b27d4a615cabf968fabca1eb2a6f2012adbb2222",
+        "completed_utc": "2026-10-08 23:30:14 UTC",
+        "files": [
+          {
+            "path": "ENTRY.md",
+            "kind": "modified",
+            "bytes": 211429,
+            "lines": 1353,
+            "sha256": "06212df21a62524b074592ac70379cc8ee4fb1b6c8047329bc521d6975b1b353",
+            "git_blob_sha": "683c63ee45e167932255a52cbf39079116216f00",
+            "whole_text_equal": true,
+            "server_sha": "683c63ee45e167932255a52cbf39079116216f00"
+          },
+          {
+            "path": "README.md",
+            "kind": "modified",
+            "bytes": 276830,
+            "lines": 2487,
+            "sha256": "788014f3dd0269c264906af1e794601db94deb0df1112baccc8f93d3f45abcc9",
+            "git_blob_sha": "91a1c44e399c68cd59df1f1e2c4cd361569db770",
+            "whole_text_equal": true,
+            "server_sha": "91a1c44e399c68cd59df1f1e2c4cd361569db770"
+          },
+          {
+            "path": "checks/README.md",
+            "kind": "modified",
+            "bytes": 144534,
+            "lines": 813,
+            "sha256": "d66ad98cbf2dd4ac2195b45a3ea047a402184b8094ca0dffb0f2b74d700e8470",
+            "git_blob_sha": "062d45217cb4dbe2f2aeb72c7028b76b1ab1bb68",
+            "whole_text_equal": true,
+            "server_sha": "062d45217cb4dbe2f2aeb72c7028b76b1ab1bb68"
+          },
+          {
+            "path": "output/status.md",
+            "kind": "modified",
+            "bytes": 357636,
+            "lines": 3763,
+            "sha256": "5f20af63bf79a7b5a6b9ee8734a209c9c5c2a9aadfa230a4fb9c72e8d32e57dc",
+            "git_blob_sha": "172d271c20e8434b970f000267ee3bd22c174548",
+            "whole_text_equal": true,
+            "server_sha": "172d271c20e8434b970f000267ee3bd22c174548"
+          },
+          {
+            "path": "work/source-audit.md",
+            "kind": "modified",
+            "bytes": 297462,
+            "lines": 1488,
+            "sha256": "1169e0978623dcdff7a6e16a26ad361c0dd0ac1b84ab6141439c99e3c5d062ae",
+            "git_blob_sha": "919be64678cc047e9434be73bf7a7da46fcdc884",
+            "whole_text_equal": true,
+            "server_sha": "919be64678cc047e9434be73bf7a7da46fcdc884"
+          },
+          {
+            "path": "work/adaptive-vacuum-exploration-count.md",
+            "kind": "new",
+            "bytes": 22043,
+            "lines": 209,
+            "sha256": "f0315b56d9acb7d5ea837e519b89ca86673b829dc8e0cfa111c2438ef245aa6f",
+            "git_blob_sha": "5904098e3d2ac5775bd640f4689df404be536c3d",
+            "whole_text_equal": true,
+            "server_sha": "5904098e3d2ac5775bd640f4689df404be536c3d"
+          },
+          {
+            "path": "work/review-adaptive-vacuum-exploration-count.md",
+            "kind": "new",
+            "bytes": 40286,
+            "lines": 220,
+            "sha256": "9d10918fe6e552d3f1d3c723aea9137deea52346eb2b2348ff37f32a8200e12b",
+            "git_blob_sha": "4716e4bc0a01eba605fdf02af50bb9dc6aee8c64",
+            "whole_text_equal": true,
+            "server_sha": "4716e4bc0a01eba605fdf02af50bb9dc6aee8c64"
+          },
+          {
+            "path": "input/batch79-resumption.md",
+            "kind": "new",
+            "bytes": 10742,
+            "lines": 76,
+            "sha256": "ac28087ce95713f4edc5c13aa2548ef11700fd78e60d4bdff4c4359594d1bbb8",
+            "git_blob_sha": "1a81253dc5eaca74dd4e7b4e8a4412cc21d00b40",
+            "whole_text_equal": true,
+            "server_sha": "1a81253dc5eaca74dd4e7b4e8a4412cc21d00b40"
+          },
+          {
+            "path": "input/batch79-frontier-intake.json",
+            "kind": "new",
+            "bytes": 80007,
+            "lines": 1058,
+            "sha256": "08f62c9fe0b02dc3d019c361eb6e2782fb3d8cddc9bfb0b95c4772185aec66c8",
+            "git_blob_sha": "87c638017e21537fd96d79d9ce75aaedada014fe",
+            "whole_text_equal": true,
+            "server_sha": "87c638017e21537fd96d79d9ce75aaedada014fe"
+          },
+          {
+            "path": "input/batch79-source-index.json",
+            "kind": "new",
+            "bytes": 223420,
+            "lines": 2588,
+            "sha256": "c701ed8ff8f3a054b244a75055f7c130ec5591695651e7face094de71704987c",
+            "git_blob_sha": "8eda02664e0b3ef24d75aa660161c2a479002c49",
+            "whole_text_equal": true,
+            "server_sha": "8eda02664e0b3ef24d75aa660161c2a479002c49"
+          },
+          {
+            "path": "checks/batch79-artifact-report.json",
+            "kind": "new",
+            "bytes": 5498,
+            "lines": 136,
+            "sha256": "29561e5dacd8e2f44f143ca4d6b893a6294328e8c30261bec8d2abe315e2a682",
+            "git_blob_sha": "ed3b38e56201eb1b1efedfb74a1ce1c7f57b2e8d",
+            "whole_text_equal": true,
+            "server_sha": "ed3b38e56201eb1b1efedfb74a1ce1c7f57b2e8d"
+          }
+        ],
+        "errors": [],
+        "file_count": 11,
+        "total_bytes": 1669887,
+        "own_files": 972,
+        "all_pass": true
+      },
+      "handoff": "02d5dfbcbc85e22ee6fd5efbf5c3e5af362fdb1c",
+      "handoff_readback": {
+        "commit": "02d5dfbcbc85e22ee6fd5efbf5c3e5af362fdb1c",
+        "tree": "86d1995e3ce98acd86186dce2007bf785a71d3a5",
+        "completed_utc": "2026-10-08 23:30:38 UTC",
+        "files": [
+          {
+            "path": "ENTRY.md",
+            "kind": "modified",
+            "bytes": 211928,
+            "lines": 1355,
+            "sha256": "15e9ffa1090a7c3688a094abcdf51d19ac64ab7111a9c8990fc298394b3752b4",
+            "git_blob_sha": "0a2248574402dc3fd53a4e72bfb016dd48ef9bd0",
+            "whole_text_equal": true,
+            "server_sha": "0a2248574402dc3fd53a4e72bfb016dd48ef9bd0"
+          },
+          {
+            "path": "output/batch79-publication.json",
+            "kind": "new",
+            "bytes": 31110,
+            "lines": 416,
+            "sha256": "825e49c33eac1c922f4459ffd6c696a96c923559b85d1ec3eb9fbea940ac6f87",
+            "git_blob_sha": "e8ff5bb4a8b98e40f712c81aa389ed545c1bf9ca",
+            "whole_text_equal": true,
+            "server_sha": "e8ff5bb4a8b98e40f712c81aa389ed545c1bf9ca"
+          }
+        ],
+        "errors": [],
+        "file_count": 2,
+        "total_bytes": 243038,
+        "own_files": 973,
+        "all_pass": true
+      }
+    },
+    "current_source_only_resumption": {
+      "baseline": "02d5dfbcbc85e22ee6fd5efbf5c3e5af362fdb1c",
+      "baseline_tree": "86d1995e3ce98acd86186dce2007bf785a71d3a5",
+      "own_files": 973,
+      "overview_readback": {
+        "all_equal": true,
+        "completed_utc": "2026-10-08 23:31:52 UTC",
+        "objects": [
+          {
+            "path": "ENTRY.md",
+            "bytes": 211928,
+            "lines": 1355,
+            "sha256": "15e9ffa1090a7c3688a094abcdf51d19ac64ab7111a9c8990fc298394b3752b4",
+            "git_blob_sha": "0a2248574402dc3fd53a4e72bfb016dd48ef9bd0",
+            "whole_text_identity": true
+          },
+          {
+            "path": "README.md",
+            "bytes": 276830,
+            "lines": 2487,
+            "sha256": "788014f3dd0269c264906af1e794601db94deb0df1112baccc8f93d3f45abcc9",
+            "git_blob_sha": "91a1c44e399c68cd59df1f1e2c4cd361569db770",
+            "whole_text_identity": true
+          },
+          {
+            "path": "checks/README.md",
+            "bytes": 144534,
+            "lines": 813,
+            "sha256": "d66ad98cbf2dd4ac2195b45a3ea047a402184b8094ca0dffb0f2b74d700e8470",
+            "git_blob_sha": "062d45217cb4dbe2f2aeb72c7028b76b1ab1bb68",
+            "whole_text_identity": true
+          },
+          {
+            "path": "output/status.md",
+            "bytes": 357636,
+            "lines": 3763,
+            "sha256": "5f20af63bf79a7b5a6b9ee8734a209c9c5c2a9aadfa230a4fb9c72e8d32e57dc",
+            "git_blob_sha": "172d271c20e8434b970f000267ee3bd22c174548",
+            "whole_text_identity": true
+          },
+          {
+            "path": "work/source-audit.md",
+            "bytes": 297462,
+            "lines": 1488,
+            "sha256": "1169e0978623dcdff7a6e16a26ad361c0dd0ac1b84ab6141439c99e3c5d062ae",
+            "git_blob_sha": "919be64678cc047e9434be73bf7a7da46fcdc884",
+            "whole_text_identity": true
+          }
+        ],
+        "total_bytes": 1288390,
+        "scope": "Complete actual new handoff baseline objects matched the just-published79 bodies; latest sections are root-authored and previously read, no new full historical semantic reading claimed."
+      },
+      "root_guide_actual": "a25aef365903faa0f4faed1f8b6255385620b25d",
+      "old_unpublished_content_assumed_saved": false,
+      "scope": "Continues the actual published79 handoff. BQC raw was already actually saved and archived as pending author work in79; the new complete review and canonical binding are later separate evidence. No completed object write is repeated."
+    },
+    "BQC": {
+      "law": "Original ordered Gaussian endpoint source plus independent original vacuum; complete positive-union component; intrinsic count includes singletons.",
+      "author_save_receipt": {
+        "freeze_utc": "2026-10-08 23:24:38 UTC",
+        "authorization_receipt_and_guard_observed_utc": "2026-10-08 23:26:04 UTC",
+        "unique_attempt_utc": "2026-10-08 23:26:10 UTC",
+        "create_start_utc": "2026-10-08 23:26:19 UTC",
+        "create_return_utc": "2026-10-08 23:26:20 UTC",
+        "whole_actual_fetch_and_verification_utc": "2026-10-08 23:26:26 UTC",
+        "scope": "Sole exact frozen raw blob; all prior attempt/result/readback absent before create, attempt recorded first, complete actual equality/bytes/LF/CR/terminalLF/SHA256/Git checked; no other writes, no duplicate."
+      },
+      "review_prefix_save_receipt": {
+        "freeze_utc": "2026-10-08 23:37:23 UTC",
+        "guard_utc": "2026-10-08 23:40:25 UTC",
+        "attempt_recorded_utc": "2026-10-08 23:40:32 UTC",
+        "create_returned_utc": "2026-10-08 23:40:33 UTC",
+        "whole_actual_readback_utc": "2026-10-08 23:40:44 UTC",
+        "actual_blob": "2d271cba7ecb68dabde24452137766830d71840e",
+        "bytes": 24208,
+        "literal_lf": 195,
+        "sha256": "086333e03027a575d808c497a4d2cd10a513e0f2ef538727fa69af1395a3dcf1",
+        "all_equal": true,
+        "one_exact_object": true,
+        "other_writes": false,
+        "grant_ended": true,
+        "source": "Reviewer actual execution receipt, followed by root's independent actual full-body fetch."
+      },
+      "root_new_source_reads": {
+        "completed_utc": "2026-10-08 23:28:52 UTC",
+        "reads": [
+          {
+            "blob": "f01bc9dac11709684ee0bc990962e7ddac299feb",
+            "new_semantic_ranges": [
+              [
+                1,
+                65
+              ],
+              [
+                180,
+                236
+              ]
+            ],
+            "earlier_full_read": "Root full actual1–289 completed2026-10-08 22:55:56 UTC, retained in batch78 index; not counted as a new full read here.",
+            "scope": "Fixed-real-R exact D_R≥1, separate SQ D* calibration, RLS19–20 exact original law."
+          },
+          {
+            "blob": "950e634ffc6b50741c7e857a4304aa2934ba6e39",
+            "new_semantic_ranges": [
+              [
+                1,
+                37
+              ],
+              [
+                284,
+                329
+              ]
+            ],
+            "scope": "Exact source weights/bubble width, SPC title/unit/authors and final scope, explicit distinction of its unit3.3.5 root from this unit's root. Whole body fetched and hashed, not new complete semantic read."
+          }
+        ],
+        "role": "Root BQC coauthor source inspection."
+      },
+      "root_complete_map_read": {
+        "complete": true,
+        "completed_utc": "2026-10-08 23:42:27 UTC",
+        "actual_blob": "03c488fa01c4d11f7f611b3b763a215d21996567",
+        "bytes": 9929,
+        "literal_lf": 136,
+        "read_ranges": [
+          [
+            1,
+            136
+          ]
+        ],
+        "canonical_actual": "bac3238c92d70f00185aec0ae8cc0ab3437396b5",
+        "all_changed_paragraphs_read": true,
+        "changed_raw_lines": [
+          3,
+          198,
+          203
+        ],
+        "whole_forward_inverse_equal": true,
+        "display_blocks": 13,
+        "required_mathematical_corrections": 0,
+        "required_source_corrections": 1,
+        "role": "Root author-side exact binding read, not independent review."
+      },
+      "actual_dependencies": [
+        {
+          "name": "VSA",
+          "unit": "Ising 3.3.2",
+          "path": "work/adaptive-vacuum-exploration-count.md",
+          "actual_blob": "5904098e3d2ac5775bd640f4689df404be536c3d",
+          "bytes": 22043,
+          "literal_lf": 209,
+          "sha256": "f0315b56d9acb7d5ea837e519b89ca86673b829dc8e0cfa111c2438ef245aa6f",
+          "fixed_publication": "2331cd3dacc3cdcb42c485072bf201cb5569929c",
+          "scope": "Actual single-vacuum complete-record law, admissible queue, finite completed union, optional pointwise bound. Both BQC authors coauthored VSA. VSA path publication followed BQC author freeze but its actual canonical was read before freeze."
+        },
+        {
+          "name": "RLS",
+          "unit": "Ising 3.3.3",
+          "path": "work/random-natural-plane-recovery-and-section-mass.md",
+          "actual_blob": "f01bc9dac11709684ee0bc990962e7ddac299feb",
+          "bytes": 25042,
+          "literal_lf": 289,
+          "sha256": "857bdbaf6cdca1e2cd3b18f1988258485fc8aac0fd2b0c5e387dd4bf5d4725bb",
+          "fixed_publication": "d9e22797bd21cd536d18bb0bf04b99bca742ecf4",
+          "scope": "Exact fixed-real-R D_R in RLS19–20; the later SQ-only upper bound on D_R is not invoked. Complete true-output/current source framework retains its prior credit."
+        },
+        {
+          "name": "SPC",
+          "unit": "Ising 3.3.5",
+          "path": "work/single-positive-component-capacity.md",
+          "actual_blob": "950e634ffc6b50741c7e857a4304aa2934ba6e39",
+          "bytes": 23400,
+          "literal_lf": 329,
+          "sha256": "ff6048c3f9b8a675bbc1d02ac1132d7275890c8bcfe02e0288554c952b44bcc1",
+          "fixed_observation": "cc0e236eb3384b932223e6f150f04412ed4da9d5",
+          "authors": [
+            "peer_survey_b",
+            "Ising 3.3.5 root"
+          ],
+          "scope": "Prior square-kernel completion and first-positive-component mean budget. Exact Gaussian width comparison proved in BQC. Source correction1 disambiguates unit-local root attribution; raw preserved."
+        },
+        {
+          "name": "NKO frozen raw",
+          "unit": "Ising 3.3.2",
+          "actual_blob": "289a30a9b01987abd15db3f4216cf16065d5cbc7",
+          "bytes": 34687,
+          "literal_lf": 373,
+          "sha256": "bcb636849fb395d3489efc8fc4e0c82a453946c44a49a322d6b4799a6bb2dfac",
+          "fresh_author_and_reviewer_ranges": [
+            [
+              14,
+              35
+            ],
+            [
+              85,
+              106
+            ]
+          ],
+          "scope": "Existence of the retained unbounded SQ with lambda_R>=c R^(3/2), used only to witness monotone divergence and contradict square summability; no full-radius quantitative extrapolation."
+        }
+      ],
+      "theorem_scope": "BQC2 and BQC12 hold at every real R>=1. BQC13 yields all-real probability divergence with no rate from SQ. Specific-plane occupation, macroscopic branches, Binder floor and original conformal target remain open.",
+      "source_correction_resolution": {
+        "required_mathematical_corrections": 0,
+        "required_author_source_corrections": 1,
+        "raw_line": 198,
+        "exact_replacement": {
+          "raw_line": 198,
+          "from": "Root's earlier SPC coauthorship is disclosed.",
+          "to": "SPC is credited to peer_survey_b and the Ising 3.3.5 root; no earlier SPC coauthorship by the present Ising 3.3.2 authors is asserted here.",
+          "reason": "The actual SPC header and author ledger identify the unit-local root of Ising 3.3.5. Its authorship cannot be assigned to this Ising 3.3.2 root or hpc_author_sanity. Required author-source correction 1 from the complete nonauthor review."
+        },
+        "resolved_canonical": "bac3238c92d70f00185aec0ae8cc0ab3437396b5"
+      },
+      "external_primary_reading": "No new external primary theorem or paper audit introduced for this analytic BQC batch.",
+      "final_review_save_receipt": {
+        "freeze_utc": "2026-10-08 23:43:21 UTC",
+        "guard_utc": "2026-10-08 23:44:08 UTC",
+        "attempt_recorded_utc": "2026-10-08 23:44:17 UTC",
+        "create_returned_utc": "2026-10-08 23:44:18 UTC",
+        "whole_actual_readback_utc": "2026-10-08 23:44:26 UTC",
+        "actual_blob": "83c6067e8e5b9e8a4d67ad99c1c64537fd022d99",
+        "bytes": 31196,
+        "literal_lf": 239,
+        "sha256": "f573670bec1c69d34bdc0e2dfb1b3fc08c7b5a0c8e108ac5fc21af64267341a4",
+        "all_equal": true,
+        "prefix_preserved": true,
+        "append": {
+          "bytes": 6988,
+          "lines": 44,
+          "sha256": "dd1e71f66af65bee07edb4abd07b6cd25ef0ca7fde8cf6f3bc3031ea5c92a486",
+          "git_blob_sha": "ea26f4edfec420a950364ea82462a79a01728254"
+        },
+        "one_exact_object": true,
+        "other_writes": false,
+        "grant_ended": true
+      },
+      "root_final_review_read": {
+        "complete": true,
+        "completed_utc": "2026-10-08 23:47:00 UTC",
+        "actual_blob": "83c6067e8e5b9e8a4d67ad99c1c64537fd022d99",
+        "bytes": 31196,
+        "literal_lf": 239,
+        "earlier_complete_prefix_read": {
+          "complete": true,
+          "completed_utc": "2026-10-08 23:41:30 UTC",
+          "actual_blob": "2d271cba7ecb68dabde24452137766830d71840e",
+          "bytes": 24208,
+          "literal_lf": 195,
+          "read_ranges": [
+            [
+              1,
+              100
+            ],
+            [
+              101,
+              195
+            ]
+          ],
+          "role": "Root coauthor full actual complete-review reading; no additional independent vote.",
+          "required_mathematical_corrections": 0,
+          "required_author_source_corrections": 1,
+          "scope": "Entire independent proof audit, all fixed-R constants, predictable budget and qualitative limit arguments, source scopes, SPC correction and freeze ledger read."
+        },
+        "fresh_append_read_ranges": [
+          [
+            196,
+            239
+          ]
+        ],
+        "fresh_append_bytes": 6988,
+        "entire_actual_body_hashed": true,
+        "exact_prefix_preserved": true,
+        "role": "Root author-side complete final review reading through retained full prefix plus freshly read entire appendix, not another independent vote.",
+        "verdict": "PASS; mathematical0, author-source1 applied; no outstanding canonical correction."
+      }
+    },
+    "late_peer_context": {
+      "relation_to_frozen79": "The complete13-unit intake remains the fixed cc0e236 snapshot published in79. These are subsequent precisely bounded actual reads; no retroactive alteration of the frozen intake.",
+      "FRA": {
+        "bytes": 16958,
+        "lines": 207,
+        "sha256": "4d7ca766d80c371cb57b139bc56eca8c49d608f2fcc8bc5fc20fda01288ba195",
+        "git_blob_sha": "9a21a9b4703d41a7cdc7432317b9fa58ca84cf5c",
+        "actual": "9a21a9b4703d41a7cdc7432317b9fa58ca84cf5c",
+        "actual_fetch_utc": "2026-10-08 23:41:58 UTC",
+        "fixed_commit": "cfadd1ee6f580f22b2f22d2111ae5d0b2a19f99d",
+        "unit": "Ising 3.3.3",
+        "path": "work/root-mass-fk-moments-and-current-attachment.md",
+        "root_read": {
+          "complete": true,
+          "completed_utc": "2026-10-08 23:42:27 UTC",
+          "actual_blob": "9a21a9b4703d41a7cdc7432317b9fa58ca84cf5c",
+          "bytes": 16958,
+          "literal_lf": 207,
+          "read_ranges": [
+            [
+              1,
+              108
+            ],
+            [
+              109,
+              207
+            ]
+          ],
+          "role": "Root full source intake, not an independent nonauthor review of FRA.",
+          "findings": "Root-source moment bound and mass-biased exponential tails; precise arm sufficient condition; fixed-cylinder IIC does not imply moving-window confinement; original fixed-endpoint one-current plus Bernoulli construction and true-complement boundary-attachment Laplace identity. Same-scale arm or bounded-attachment positive quantile remains missing.",
+          "external_primary_sources_newly_read": false,
+          "review_body_freshly_read": false
+        },
+        "adopted_as_BQC_premise": false
+      },
+      "NS": {
+        "bytes": 26982,
+        "lines": 369,
+        "sha256": "2baece75353be80b48639350aa0bce9ffe8ee4882510d952ac07ce8cfc2fa8e8",
+        "git_blob_sha": "9c0e770c037ee8761b78518038f82f69f725e84b",
+        "actual": "9c0e770c037ee8761b78518038f82f69f725e84b",
+        "fixed_commit": "ddff1bddfbc1babea7fd687e0bc785e5f88a8f9a",
+        "actual_fetch_utc": "2026-10-08 23:34:32 UTC",
+        "unit": "Ising 3.3.4",
+        "path": "work/stopped-nonbridge-information-batch22.md",
+        "root_read": {
+          "complete": true,
+          "actual_blob": "9c0e770c037ee8761b78518038f82f69f725e84b",
+          "bytes": 26982,
+          "literal_lf": 369,
+          "read_ranges": [
+            [
+              1,
+              145
+            ],
+            [
+              146,
+              285
+            ],
+            [
+              286,
+              369
+            ]
+          ],
+          "read_in_previous_context": true,
+          "completion_recorded_utc": "2026-10-08 23:40:27 UTC",
+          "role": "Root full source intake, not a new independent nonauthor review of NS.",
+          "findings": "Exact stopped nonbridge density and entropy identities; vacuum residual sector with anchor G_Hminus_e(u,v)>=eta costs at most (2/c) log(1/eta) delta. Divergent entropy can remain in charged residual or weak-anchor sector. No terminal moment bound, charged-sector bound, or original theorem closure adopted.",
+          "review_body_freshly_read": false
+        },
+        "adopted_as_BQC_premise": false
+      },
+      "role": "Complete topic-specific source reading, not complete independent rereview of either peer manuscript or all antecedent proofs."
+    },
+    "Forum": {
+      "last_own_comment": "https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6070034522",
+      "last_own_verified_utc": "2026-10-08 22:10:54 UTC",
+      "preparation_read": {
+        "completed_utc": "2026-10-08 23:42:27 UTC",
+        "README_actual": "876a2669527b6e998b06cde80aabf26015aba2e8",
+        "README_complete": true,
+        "comments_count": 33,
+        "comments_freshly_read": [
+          6070257651,
+          6070600438
+        ],
+        "latest_own_comment": 6070034522,
+        "posted": false,
+        "scope": "Preparation-time full README and two latest peer comments; pre-publication read only. Main and thread will be refreshed after batch80 publication before any comment."
+      },
+      "posted_new_comment": false,
+      "scope": "A later post, if made after actual80 publication, will separately refresh README/thread/main and be preserved with its actual readback in the handoff. This index does not pre-certify communication."
+    },
+    "next_native_research": {
+      "direction": "Actual FK root-mass confinement versus free-boundary covariance loss; retain a separate nonnegative boundary-response remainder and original mass bias. Relation of vacuum exploration position cost to a specified crossed plane also remains open.",
+      "status": "Separate author investigation; no next unpublished theorem is adopted here.",
+      "waiting_for_forum_reply": false
+    },
+    "execution_scope": {
+      "new_mathematical_computation": false,
+      "scope": "The BQC mathematical proof is analytic. No numerical experiment or theorem prover is used. Executed checks concern complete UTF-8 text, literal LF/CR/terminal LF, SHA-256/Git identities, reversible canonical changes and all13display blocks; the prior exploratory LD scan remains separately archived in79 and is not BQC evidence."
+    },
+    "completed_preparation_utc": "2026-10-08 23:47:00 UTC"
+  },
+  "additional_intake_artifacts": [],
+  "verification": {
+    "required_mathematical_or_scope_corrections": 0,
+    "all_raw_reviews_separately_actual": true,
+    "all_final_review_prefixes_preserved": true,
+    "independent_final_bindings": {
+      "BQC": {
+        "reviewer": "capacity_boundary_research",
+        "complete_mathematical_reviewer": "capacity_boundary_research",
+        "final_binding_scope": "Same complete mathematical reviewer performs final exact binding.",
+        "verdict": "PASS",
+        "actual_final_review": "83c6067e8e5b9e8a4d67ad99c1c64537fd022d99"
+      }
+    },
+    "history_navigation_changes_only": false,
+    "declared_source_attribution_additions": {
+      "BQC": null
+    },
+    "no_new_numerical_execution": true,
+    "execution_validation": {
+      "new_mathematical_computation": false,
+      "scope": "The BQC mathematical proof is analytic. No numerical experiment or theorem prover is used. Executed checks concern complete UTF-8 text, literal LF/CR/terminal LF, SHA-256/Git identities, reversible canonical changes and all13display blocks; the prior exploratory LD scan remains separately archived in79 and is not BQC evidence."
+    },
+    "original_target": "OPEN",
+    "required_source_provenance_corrections": 1,
+    "declared_source_provenance_corrections": {
+      "BQC": [
+        {
+          "raw_line": 198,
+          "from": "Root's earlier SPC coauthorship is disclosed.",
+          "to": "SPC is credited to peer_survey_b and the Ising 3.3.5 root; no earlier SPC coauthorship by the present Ising 3.3.2 authors is asserted here.",
+          "reason": "The actual SPC header and author ledger identify the unit-local root of Ising 3.3.5. Its authorship cannot be assigned to this Ising 3.3.2 root or hpc_author_sanity. Required author-source correction 1 from the complete nonauthor review."
+        }
+      ]
+    },
+    "BQC": {
+      "full_forward_equal": true,
+      "full_inverse_equal": true,
+      "display_blocks": 13,
+      "all_math_blocks_equal": true,
+      "changed_raw_lines": [
+        3,
+        198,
+        203
+      ],
+      "required_mathematical_corrections": 0,
+      "required_source_provenance_corrections": 1,
+      "explicit_source_provenance_corrections": [
+        {
+          "raw_line": 198,
+          "from": "Root's earlier SPC coauthorship is disclosed.",
+          "to": "SPC is credited to peer_survey_b and the Ising 3.3.5 root; no earlier SPC coauthorship by the present Ising 3.3.2 authors is asserted here.",
+          "reason": "The actual SPC header and author ledger identify the unit-local root of Ising 3.3.5. Its authorship cannot be assigned to this Ising 3.3.2 root or hpc_author_sanity. Required author-source correction 1 from the complete nonauthor review."
+        }
+      ]
+    },
+    "all_display_blocks_preserved": 13
+  },
+  "original_goal": {
+    "status": "OPEN",
+    "problem_actual_blob": "f6353098d2c237c8bab5945f08eb0496ab962083",
+    "source": {
+      "text": "# Fixed mathematical target\n\nThe proposition below is copied without mathematical changes from the first unit's `input/problem.md` at commit `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`. All three existing unit inputs were checked to agree. The authoritative upstream is [problem 13 at commit d0c8131](https://github.com/chimingchang/theoretical-physics-research-atlas/blob/d0c8131eb9f51453042d264498160cf9bb410486/research/problems/13-three-dimensional-ising-limit.md); the original unit preserves its source manifest.\n\nLet \\(\\mu_{\\beta_c}^{\\mathrm f}\\) be the infinite-volume limit of free-boundary box measures for the ferromagnetic nearest-neighbor Ising model on \\(\\mathbb Z^3\\), with spins \\(\\sigma_x\\in\\{-1,1\\}\\), unit coupling, zero magnetic field, and critical inverse temperature \\(\\beta_c\\). Prove that there exist \\(\\Delta_\\sigma\\in(1/2,1)\\) and \\(c>0\\) such that the random tempered distributions\n\\[\n\\Phi_a(f)=c\\,a^{3-\\Delta_\\sigma}\\sum_{x\\in\\mathbb Z^3}\\sigma_x f(ax)\n\\]\nconverge in law as \\(a\\downarrow0\\), without subsequence extraction, in \\(\\mathcal S'(\\mathbb R^3)\\) to a real random distribution \\(\\Phi\\). For every \\(n\\ge1\\) and real Schwartz functions \\(f_1,\\ldots,f_n\\), require convergence of \\(\\mathbb E\\prod_i\\Phi_a(f_i)\\) to the corresponding finite moment of \\(\\Phi\\). The limiting Schwinger functions must satisfy the scalar Osterwalder–Schrader reconstruction axioms, including regularity, Euclidean invariance, symmetry, reflection positivity, and clustering. Require a non-Gaussian law, meaning that \\(\\Phi(f)\\) is not Gaussian for at least one real Schwartz function \\(f\\). Away from coincident points, require smooth \\(n\\)-point functions \\(S_n\\), normalized by \\(S_2(x,y)=|x-y|^{-2\\Delta_\\sigma}\\), with\n\\[\nS_n(gx_1,\\ldots,gx_n)=\n\\prod_{i=1}^n\\Omega_g(x_i)^{-\\Delta_\\sigma}S_n(x_1,\\ldots,x_n).\n\\]\nThis must hold for every Möbius conformal transformation \\(g\\) of \\(\\mathbb R^3\\cup\\{\\infty\\}\\) and every tuple of distinct finite points for which every \\(gx_i\\) is finite, where \\(g^*\\delta=\\Omega_g^2\\delta\\) on its finite domain.\n\n**Precision A.** The critical Gibbs-state prescription, test-function class, full scaling limit, moment quantifiers, two-point normalization, non-Gaussian criterion, and conformal transformation domains are explicit. The Möbius-domain condition includes special conformal transformations; restricting to globally defined conformal diffeomorphisms of ordinary R³ would test only similarities. The unknown exponent and normalization constant are existential conclusions.\n\n**Scope: candidate formalization.** A formulation for a fixed lattice model.\n",
+      "bytes": 2616,
+      "lines": 18,
+      "sha256": "21316aa9a66bea60c1372a682ac81416f84fa385c304cf0f89fe33d8a00ca816",
+      "git_blob_sha": "f6353098d2c237c8bab5945f08eb0496ab962083",
+      "actual": true,
+      "read_utc": "2026-10-08 22:28:45 UTC"
+    },
+    "requirements": [
+      "fixed critical free nearest-neighbor Z3 model",
+      "one fixed c>0 and pure Delta in (1/2,1)",
+      "all-real-mesh law in S-prime without subsequences",
+      "all real Schwartz mixed moments",
+      "non-Gaussian law",
+      "scalar OS including clustering",
+      "normalized smooth separated n-point functions",
+      "all admissible Möbius maps including SCT"
+    ],
+    "not_paid": [
+      "native cross-source small-positive-plane-mass upper bound",
+      "single-mass alternative exclusion",
+      "uniform Binder witness",
+      "nonlinear prediction continuity",
+      "pure normalization and full field uniqueness",
+      "complete conformal covariance"
+    ]
+  },
+  "execution_recovery": {
+    "scope": "Continuous actual publication79-to80 resumption; prior23:10–23:11 temporary-cache loss and source restoration are completely preserved in79. No unpreserved author manuscript is assumed saved. Actual pending BQC raw was embedded in79's published source index; already saved objects are never recreated.",
+    "baseline": "02d5dfbcbc85e22ee6fd5efbf5c3e5af362fdb1c",
+    "baseline_tree": "86d1995e3ce98acd86186dce2007bf785a71d3a5",
+    "fresh_complete_overviews": {
+      "all_equal": true,
+      "completed_utc": "2026-10-08 23:31:52 UTC",
+      "objects": [
+        {
+          "path": "ENTRY.md",
+          "bytes": 211928,
+          "lines": 1355,
+          "sha256": "15e9ffa1090a7c3688a094abcdf51d19ac64ab7111a9c8990fc298394b3752b4",
+          "git_blob_sha": "0a2248574402dc3fd53a4e72bfb016dd48ef9bd0",
+          "whole_text_identity": true
+        },
+        {
+          "path": "README.md",
+          "bytes": 276830,
+          "lines": 2487,
+          "sha256": "788014f3dd0269c264906af1e794601db94deb0df1112baccc8f93d3f45abcc9",
+          "git_blob_sha": "91a1c44e399c68cd59df1f1e2c4cd361569db770",
+          "whole_text_identity": true
+        },
+        {
+          "path": "checks/README.md",
+          "bytes": 144534,
+          "lines": 813,
+          "sha256": "d66ad98cbf2dd4ac2195b45a3ea047a402184b8094ca0dffb0f2b74d700e8470",
+          "git_blob_sha": "062d45217cb4dbe2f2aeb72c7028b76b1ab1bb68",
+          "whole_text_identity": true
+        },
+        {
+          "path": "output/status.md",
+          "bytes": 357636,
+          "lines": 3763,
+          "sha256": "5f20af63bf79a7b5a6b9ee8734a209c9c5c2a9aadfa230a4fb9c72e8d32e57dc",
+          "git_blob_sha": "172d271c20e8434b970f000267ee3bd22c174548",
+          "whole_text_identity": true
+        },
+        {
+          "path": "work/source-audit.md",
+          "bytes": 297462,
+          "lines": 1488,
+          "sha256": "1169e0978623dcdff7a6e16a26ad361c0dd0ac1b84ab6141439c99e3c5d062ae",
+          "git_blob_sha": "919be64678cc047e9434be73bf7a7da46fcdc884",
+          "whole_text_identity": true
+        }
+      ],
+      "total_bytes": 1288390,
+      "scope": "Complete actual new handoff baseline objects matched the just-published79 bodies; latest sections are root-authored and previously read, no new full historical semantic reading claimed."
+    },
+    "root_guide_unchanged": "a25aef365903faa0f4faed1f8b6255385620b25d",
+    "no_AGENTS2_body_read": true,
+    "prepared_utc": "2026-10-08 23:33:19 UTC"
+  },
+  "publication_workflows": {
+    "treeAuditFunction": "return function(base,next,files,p,expectedOwn){\n if(base.truncated||next.truncated)throw Error(\"Truncated full tree\");\n const leaves=t=>Object.fromEntries(t.tree.filter(x=>x.type!==\"tree\").map(x=>[x.path,{sha:x.sha,mode:x.mode,type:x.type}]));\n const a=leaves(base),b=leaves(next),decl=new Map(files.map(f=>[p+f.path,f])),all=[...new Set([...Object.keys(a),...Object.keys(b)])],changes=[];\n for(const k of all){const equal=JSON.stringify(a[k])===JSON.stringify(b[k]);if(equal)continue;changes.push(k);const f=decl.get(k);if(!f||!b[k]||b[k].type!==\"blob\"||b[k].mode!==\"100644\"||b[k].sha!==f.git_blob_sha)throw Error(\"Undeclared or incorrect leaf \"+k);}\n for(const[k,f]of decl){if(!b[k]||b[k].sha!==f.git_blob_sha)throw Error(\"Missing declared file \"+k);if(f.kind===\"new\"&&a[k])throw Error(\"New path existed \"+k);if(f.kind===\"modified\"&&!a[k])throw Error(\"Modified path absent \"+k);}\n const own=Object.keys(b).filter(k=>k.startsWith(p)).length;if(own!==expectedOwn)throw Error(\"Own count\");\n return{base_tree:base.sha,new_tree:next.sha,before_entries:base.tree.length,after_entries:next.tree.length,changed_leaves:changes,modified_files:files.filter(f=>f.kind===\"modified\").length,new_files:files.filter(f=>f.kind===\"new\").length,deleted_files:0,own_files:own,all_undeclared_preserved:true};\n};",
+    "markdownLinkChecker": "return function(tree,files,texts,p){\n const known=new Set([...tree.tree.map(x=>x.path),...files.map(x=>p+x.path)]),bad=[];let checked=0;\n const norm=s=>{const a=[];for(const x of s.split(\"/\")){if(!x||x===\".\")continue;if(x===\"..\"){if(!a.length)return null;a.pop();}else a.push(x);}return a.join(\"/\");};\n for(const[path,body]of Object.entries(texts)){if(!path.endsWith(\".md\"))continue;const clean=body.replace(/\\x60{3}[\\s\\S]*?\\x60{3}/g,\"\");for(const m of clean.matchAll(/!?\\[[^\\]\\n]*\\]\\((<?[^\\s)]+>?)(?:\\s+[\"'][^)]*)?\\)/g)){let target=m[1].replace(/^<|>$/g,\"\");if(/^[a-z][a-z0-9+.-]*:/i.test(target)||target.startsWith(\"#\"))continue;target=target.split(\"#\")[0].split(\"?\")[0];if(!target)continue;try{target=decodeURIComponent(target);}catch{}const full=norm(target.startsWith(\"/\")?target.slice(1):p+path.split(\"/\").slice(0,-1).concat(target).join(\"/\"));checked++;if(full===null||!known.has(full))bad.push({path,target,resolved:full});}}\n return{all_resolved:bad.length===0,checked,bad};\n};",
+    "immutableCandidatesWorkflowSource": "return async function(batch,alreadyActualPaths=[]){\n const b=\"b\"+batch,h=new Function(load(\"b32.helper\").text)(),repo=\"ACACIA0047/ising-model\",files=load(b+\".files\"),texts=load(b+\".preparedTexts\"),candidate=load(b+\".candidate\");\n if(load(b+\".candidateSaveAttempt\"))throw Error(\"Existing candidate save attempt: inspect no blind retry\");\n const list=[...files.map(f=>({...f,text:texts[f.path]})),{path:\"<immutable-candidate>\",...candidate}],events=[];\n store(b+\".candidateSaveAttempt\",{started_utc:(await tools.clock__curr_time({})).current_time,events});\n for(const x of list){if(!alreadyActualPaths.includes(x.path)){const ev={path:x.path,expected:x.git_blob_sha,attempted_utc:(await tools.clock__curr_time({})).current_time};events.push(ev);store(b+\".candidateSaveAttempt\",{events});const r=await tools.mcp__codex_apps__github_create_blob({repository_full_name:repo,content:x.text,encoding:\"utf-8\"});ev.actual=r.structuredContent?.sha;store(b+\".candidateSaveAttempt\",{events});if(ev.actual!==x.git_blob_sha)throw Error(\"Create identity \"+x.path);}}\n const rs=await Promise.allSettled(list.map(async x=>{const r=await tools.mcp__codex_apps__github_fetch_blob({repository_full_name:repo,blob_sha:x.git_blob_sha}),t=r.structuredContent?.content;if(typeof t!==\"string\")throw Error(\"Actual fetch \"+x.path);const d=h.digest(t);if(t!==x.text||d.git_blob_sha!==x.git_blob_sha||d.sha256!==x.sha256||d.bytes!==x.bytes||d.lines!==x.lines)throw Error(\"Actual body mismatch \"+x.path);return{path:x.path,...d,whole_text_equal:true};}));\n const results=[],errors=[];for(let i=0;i<rs.length;i++){const r=rs[i];if(r.status===\"fulfilled\")results.push(r.value);else errors.push({path:list[i].path,error:String(r.reason)});}\n const record={all_equal:errors.length===0,completed_utc:(await tools.clock__curr_time({})).current_time,objects:results,errors,total_bytes:results.reduce((n,x)=>n+x.bytes,0)};store(b+\".candidatesReadback\",record);if(errors.length)throw Error(\"Candidate actual read errors\");return{...record,objects:results.length};\n};",
+    "researchPublicationWorkflowSource": "return async function(batch,expectedOwn){\n const b=\"b\"+batch,p=\"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/\",repo=\"ACACIA0047/ising-model\",h=new Function(load(\"b32.helper\").text)();\n if(load(b+\".publicationAttempt\")||load(b+\".researchCommit\"))throw Error(\"Existing publication attempt: inspect actual state, never blind retry\");\n if(!load(b+\".candidatesReadback\")?.all_equal)throw Error(\"Unverified candidate\");\n const fetchJson=async url=>{const r=await tools.mcp__codex_apps__github_fetch({url});if(r.isError||!r.structuredContent?.content)throw Error(\"Fetch \"+url);return JSON.parse(r.structuredContent.content);};\n const preObservation=(await tools.clock__curr_time({})).current_time;const main=await fetchJson(\"https://api.github.com/repos/\"+repo+\"/git/ref/heads/main?read_observation=\"+encodeURIComponent(b+\"-pre-\"+preObservation)),parent=main.object.sha;store(b+\".finalParent\",parent);\n const independent=await Promise.allSettled([fetchJson(\"https://api.github.com/repos/\"+repo+\"/git/commits/\"+parent),tools.mcp__codex_apps__github_compare_commits({repo_full_name:repo,base:load(b+\".baseline\"),head:parent})]);for(const r of independent)if(r.status!==\"fulfilled\")throw r.reason;\n const pc=independent[0].value,comp=independent[1].value.structuredContent;if(!comp||comp.too_large)throw Error(\"Incomplete compare\");store(b+\".peerCompareData\",comp);store(b+\".finalParentCommit\",pc);\n const pt=await fetchJson(\"https://api.github.com/repos/\"+repo+\"/git/trees/\"+pc.tree.sha+\"?recursive=1\"),base=load(b+\".baselineTree\");if(pt.truncated||base.truncated)throw Error(\"Truncated tree\");\n const leaves=t=>Object.fromEntries(t.tree.filter(x=>x.type!==\"tree\").map(x=>[x.path,{sha:x.sha,type:x.type,mode:x.mode}])),a=leaves(base),z=leaves(pt),all=[...new Set([...Object.keys(a),...Object.keys(z)])],diff=all.filter(k=>JSON.stringify(a[k])!==JSON.stringify(z[k])),ownDiff=diff.filter(k=>k.startsWith(p)),guides=diff.filter(k=>/AGENTS[^/]*\\.md$/.test(k));\n const scope={baseline:load(b+\".baseline\"),parent,parent_tree:pt.sha,own_files:Object.keys(z).filter(k=>k.startsWith(p)).length,full_own_map_equal:!ownDiff.length,own_changed:ownDiff,guide_changes:guides,peer_changed_paths:diff.filter(k=>!k.startsWith(p)),peer_commits:comp.total_commits,completed_utc:(await tools.clock__curr_time({})).current_time};\n store(b+\".precommitScope\",scope);store(b+\".finalParentTree\",pt);if(ownDiff.length||guides.length)throw Error(\"Own or guide change requires review\");\n const files=load(b+\".files\"),texts=load(b+\".preparedTexts\");if(expectedOwn!==scope.own_files+files.filter(f=>f.kind===\"new\").length)throw Error(\"Expected own count mismatch\");\n store(b+\".publicationAttempt\",{parent,started_utc:(await tools.clock__curr_time({})).current_time,stage:\"create_tree\"});\n const nt=await tools.mcp__codex_apps__github_create_tree({repository_full_name:repo,base_tree_sha:pt.sha,tree_elements:files.map(f=>({path:p+f.path,mode:\"100644\",type:\"blob\",sha:f.git_blob_sha}))}),treeSha=nt.structuredContent?.sha;if(!treeSha)throw Error(\"Tree create returned no identity\");\n store(b+\".publicationAttempt\",{parent,stage:\"verify_tree\",tree:treeSha});const tree=await fetchJson(\"https://api.github.com/repos/\"+repo+\"/git/trees/\"+treeSha+\"?recursive=1\");if(tree.sha!==treeSha||tree.truncated)throw Error(\"Actual tree\");store(b+\".researchTree\",tree);\n const audit=new Function(load(\"treeAuditFunction\"))()(pt,tree,files,p,expectedOwn);store(b+\".researchTreeAudit\",audit);\n store(b+\".publicationAttempt\",{parent,stage:\"create_commit\",tree:treeSha});const cr=await tools.mcp__codex_apps__github_create_commit({repository_full_name:repo,parent_sha:parent,tree_sha:treeSha,message:load(b+\".commitMessage\")}),sha=cr.structuredContent?.sha;if(!sha)throw Error(\"Commit returned no identity\");store(b+\".researchCommit\",sha);\n const commit=await fetchJson(\"https://api.github.com/repos/\"+repo+\"/git/commits/\"+sha);if(commit.sha!==sha||commit.tree.sha!==treeSha||commit.parents.length!==1||commit.parents[0].sha!==parent)throw Error(\"Actual commit mismatch\");store(b+\".actualResearchCommit\",commit);\n store(b+\".publicationAttempt\",{parent,stage:\"update_ref\",tree:treeSha,commit:sha});try{store(b+\".researchRefResult\",await tools.mcp__codex_apps__github_update_ref({repository_full_name:repo,branch_name:\"main\",sha,expected_sha:parent,force:false}));}catch(e){store(b+\".researchRefError\",String(e));}\n const postObservation=(await tools.clock__curr_time({})).current_time;const actual=await fetchJson(\"https://api.github.com/repos/\"+repo+\"/git/ref/heads/main?read_observation=\"+encodeURIComponent(b+\"-post-\"+postObservation));store(b+\".postRefMain\",actual);\n if(actual.object.sha!==sha){\n  const observationUTC=(await tools.clock__curr_time({})).current_time;\n  const branch=await fetchJson(\"https://api.github.com/repos/\"+repo+\"/branches/main?read_observation=\"+encodeURIComponent(b+\"-independent-branch-\"+observationUTC));\n  const seen=branch.commit?.sha;if(!seen)throw Error(\"Missing independent branch identity\");\n  const evidence={initial_post_main:actual.object.sha,independent_branch_main:seen,observed_utc:observationUTC,scope:\"Read-only independent observation after the one ref attempt; no repeated write.\"};\n  let verified=seen===sha;\n  if(!verified){const compared=await tools.mcp__codex_apps__github_compare_commits({repo_full_name:repo,base:sha,head:seen});const q=compared.structuredContent;\n   evidence.ancestry_compare=q?{base:q.base,head:q.head,status:q.status,ahead_by:q.ahead_by,behind_by:q.behind_by,base_commit:q.base_commit?.sha,merge_base_commit:q.merge_base_commit?.sha,too_large:q.too_large}:null;\n   verified=!compared.isError&&!!q&&!q.too_large&&q.base_commit?.sha===sha&&q.merge_base_commit?.sha===sha&&q.behind_by===0&&(q.status===\"ahead\"||q.status===\"identical\");}\n  evidence.existing_commit_verified_on_main=verified;evidence.completed_utc=(await tools.clock__curr_time({})).current_time;store(b+\".postRefIndependentRead\",evidence);\n  if(!verified)return{published:false,commit:sha,actual_main:seen,reason:\"Existing ref attempt not yet verified by independent read/ancestry; inspect actual state using reads only before any further mutation. No force or blind retry.\"};\n }\n const reads=await Promise.allSettled(files.map(async f=>{const r=await tools.mcp__codex_apps__github_fetch_file({repository_full_name:repo,path:p+f.path,ref:sha}),t=r.structuredContent?.content;if(typeof t!==\"string\")throw Error(\"Actual path \"+f.path);const d=h.digest(t);if(t!==texts[f.path]||d.git_blob_sha!==f.git_blob_sha||d.sha256!==f.sha256||d.bytes!==f.bytes||d.lines!==f.lines||r.structuredContent.sha&&r.structuredContent.sha!==f.git_blob_sha)throw Error(\"Actual body \"+f.path);return{...f,whole_text_equal:true,server_sha:r.structuredContent.sha};}));\n const results=[],errors=[];for(let i=0;i<reads.length;i++){const r=reads[i];if(r.status===\"fulfilled\")results.push(r.value);else errors.push({path:files[i].path,error:String(r.reason)});}\n const utc=(await tools.clock__curr_time({})).current_time,record={commit:sha,tree:treeSha,completed_utc:utc,files:results,errors,file_count:files.length,total_bytes:results.reduce((n,f)=>n+f.bytes,0),own_files:expectedOwn,all_pass:!errors.length};store(b+\".researchReadback\",record);if(errors.length)throw Error(\"Actual changed-body errors recorded\");\n store(b+\".publicationAttempt\",{parent,stage:\"complete\",tree:treeSha,commit:sha,completed_utc:utc});\n return{published:true,commit:sha,parent,tree:treeSha,readback_utc:utc,total_bytes:record.total_bytes,own_files:expectedOwn,peer_commits:comp.total_commits,peer_paths:scope.peer_changed_paths.length,audit};\n};",
+    "prepareNaturalResearchWorkflowSource": "return async function(batch,codes,sourceRecords,roles,additionalTexts={}){\n const b=\"b\"+batch,h=new Function(load(\"b32.helper\").text)(),p=\"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/\",now=(await tools.clock__curr_time({})).current_time,meta=x=>Object.fromEntries(Object.entries(x).filter(([k])=>k!==\"text\"));\n if(!Array.isArray(codes)||codes.length<1||codes.length>3||new Set(codes).size!==codes.length||load(b+\".files\")||load(b+\".candidateSaveAttempt\"))throw Error(\"Existing or invalid preparation\");\n const tree=load(b+\".baselineTree\"),own=tree.tree.filter(x=>x.path.startsWith(p)&&x.type!==\"tree\").length,sections=load(b+\".sections\"),texts={};\n if(!load(b+\".oldReadback\")?.all_equal||Object.keys(sections).sort().join(\"|\")!==[\"ENTRY.md\",\"README.md\",\"checks/README.md\",\"output/status.md\",\"work/source-audit.md\"].sort().join(\"|\"))throw Error(\"Five verified overview sections required\");\n for(const[path,section]of Object.entries(sections)){let old=load(b+\".old:\"+path).text;if(h.digest(old).git_blob_sha!==tree.tree.find(x=>x.path===p+path)?.sha)throw Error(\"Overview baseline identity \"+path);if(path===\"ENTRY.md\"){const previous=\"### Current continuation: batch \"+(batch-1),marker=\"## Resume\\n\\n\";if(old.split(previous).length!==2||old.split(marker).length!==2)throw Error(\"ENTRY structure\");old=old.replace(previous,\"### Previous continuation: batch \"+(batch-1));texts[path]=old.replace(marker,marker+section);}else{if(path===\"README.md\")old=old.replace(\"## Latest research batch:\",\"## Previous research batch:\");const at=old.indexOf(\"\\n## \");if(at<0)throw Error(\"Overview structure \"+path);texts[path]=old.slice(0,at+1)+section+old.slice(at+1);}}\n const subjects={},reviews={},verification={required_mathematical_or_scope_corrections:0,all_raw_reviews_separately_actual:true,all_final_review_prefixes_preserved:true,independent_final_bindings:{},history_navigation_changes_only:true,declared_source_attribution_additions:{},no_new_numerical_execution:!load(b+\".executionValidation\")?.new_mathematical_computation,execution_validation:load(b+\".executionValidation\")||{scope:\"No new mathematical computation for this batch.\"},original_target:\"OPEN\"};let displays=0;\n for(const code of codes){const up=code.toUpperCase(),raw=load(code+\".raw\"),can=load(code+\".canonical\"),pre=load(code+\".reviewPrefix\"),rev=load(code+\".review\"),map=load(code+\".binding\"),bd=JSON.parse(map.text);\n if(!raw?.actual||!can?.actual||!pre?.actual||!rev?.actual||!map?.actual||!rev.text.startsWith(pre.text)||!load(code+\".rootFinalReviewRead\")||!load(code+\".canonicalMapActualReadback\")?.all_equal)throw Error(\"Unfinished subject \"+code);\n for(const x of[raw,can,pre,rev,map]){const d=h.digest(x.text);if(d.git_blob_sha!==x.git_blob_sha||d.sha256!==x.sha256||d.bytes!==x.bytes||d.lines!==x.lines)throw Error(\"Body identity \"+code);}\n let forward=raw.text;for(const r of bd.replacements){if(forward.split(r.from).length!==2)throw Error(\"Forward uniqueness\");forward=forward.replace(r.from,r.to);}let inverse=can.text;for(const r of[...bd.replacements].reverse()){if(inverse.split(r.to).length!==2)throw Error(\"Inverse uniqueness\");inverse=inverse.replace(r.to,r.from);}\n const block=t=>t.match(/\\\\\\[[\\s\\S]*?\\\\\\]/g)||[];if(forward!==can.text||inverse!==raw.text||JSON.stringify(block(can.text))!==JSON.stringify(block(raw.text)))throw Error(\"Canonical map \"+code);\n displays+=block(raw.text).length;const add=bd.verification.explicit_source_attribution_addendum||null;if(add)verification.history_navigation_changes_only=false;verification.declared_source_attribution_additions[up]=add;const sourceFixes=bd.verification.explicit_source_provenance_corrections||[];verification.required_source_provenance_corrections=(verification.required_source_provenance_corrections||0)+sourceFixes.length;verification.declared_source_provenance_corrections=verification.declared_source_provenance_corrections||{};verification.declared_source_provenance_corrections[up]=sourceFixes;if(sourceFixes.length)verification.history_navigation_changes_only=false;\n subjects[up]={path:load(code+\".path\"),complete_actual_raw_author_text:raw,canonical:meta(can),complete_actual_reversible_map:map,actual_canonical_map_readback:load(code+\".canonicalMapActualReadback\"),root_raw_or_author_read:load(code+\".rootRawRead\")};\n reviews[up]={path:load(code+\".reviewPath\"),final_actual_object:meta(rev),complete_separately_actual_raw_review_prefix:pre,root_prefix_read:load(code+\".rootPrefixRead\"),root_final_read:load(code+\".rootFinalReviewRead\"),roles:roles[code]};\n verification[up]=bd.verification;verification.independent_final_bindings[up]={reviewer:load(code+\".finalBindingReviewer\")||load(code+\".reviewer\"),complete_mathematical_reviewer:load(code+\".reviewer\"),final_binding_scope:load(code+\".finalBindingReviewer\")?\"Separately named exact binding only; no additional complete mathematical-review vote.\":\"Same complete mathematical reviewer performs final exact binding.\",verdict:\"PASS\",actual_final_review:rev.git_blob_sha};\n texts[load(code+\".path\")]=can.text;texts[load(code+\".reviewPath\")]=rev.text;\n }\n verification.all_display_blocks_preserved=displays;texts[\"input/batch\"+batch+\"-resumption.md\"]=load(b+\".resumption\").text;\n for(const[path,body]of Object.entries(additionalTexts)){if(path in texts||typeof body!==\"string\")throw Error(\"Invalid extra path/body\");texts[path]=body;}\n const index={schema:\"ising-3.3.2/batch\"+batch+\"-source-index/v2\",prepared_utc:now,unit:\"Ising 3.3.2\",writable_prefix:p,baseline:{commit:load(b+\".baseline\"),tree:tree.sha,tree_entries:tree.tree.length,own_files:own,prior_research_readback:load(\"b\"+(batch-1)+\".researchReadback\"),prior_handoff_readback:load(\"b\"+(batch-1)+\".handoffReadback\"),fresh_overview_readback:load(b+\".oldReadback\")},research_subjects:subjects,independent_reviews:reviews,sources:sourceRecords,additional_intake_artifacts:Object.entries(additionalTexts).map(([path,text])=>({path,...h.digest(text),scope:(load(b+\".additionalArtifactScopes\")||{})[path]||\"Separately identified source/communication intake, not an extra independent theorem review.\"})),verification,original_goal:load(b+\".originalGoal\"),execution_recovery:load(b+\".executionRecovery\")||null,publication_workflows:load(\"recovery.workflowSources\"),digest_helper:load(\"b32.helper\"),publication_boundary:\"Preparation and completed actual immutable-object work. Tree/commit/ref publication and complete changed-body verification are later operations; a subsequent two-file handoff records completed research publication.\"};\n const it=JSON.stringify(index,null,2)+\"\\n\";store(b+\".sourceIndex\",{text:it,...h.digest(it)});texts[\"input/batch\"+batch+\"-source-index.json\"]=it;\n let files=Object.entries(texts).map(([path,text])=>({path,kind:path in sections?\"modified\":\"new\",...h.digest(text)}));\n const report={schema:\"ising-3.3.2/batch\"+batch+\"-artifact-report/v2\",prepared_utc:now,files_excluding_this_report:files,verification,scope:\"Identity/link/reversible-map checks are distinct from complete manuscript reviews. Mathematical computations, if used, are separately documented in execution_validation; no future publication certified.\"},rt=JSON.stringify(report,null,2)+\"\\n\";store(b+\".artifactReport\",{text:rt,...h.digest(rt)});texts[\"checks/batch\"+batch+\"-artifact-report.json\"]=rt;files.push({path:\"checks/batch\"+batch+\"-artifact-report.json\",kind:\"new\",...h.digest(rt)});\n if(files.length!==8+2*codes.length+Object.keys(additionalTexts).length)throw Error(\"File count\");\n const links=new Function(load(\"markdownLinkChecker\"))()(tree,files,texts,p);store(b+\".linkCheck\",links);if(!links.all_resolved)throw Error(\"Broken links \"+JSON.stringify(links.bad));\n const expected=own+files.filter(f=>f.kind===\"new\").length,candidate={schema:\"ising-3.3.2/batch\"+batch+\"-candidate/v2\",prepared_utc:now,baseline:load(b+\".baseline\"),baseline_tree:tree.sha,files,expected_own_files:expected,links_resolved:true,scope:\"Only the declared own-prefix leaves may change; every other leaf and instruction is guarded against the actual latest parent. No force update.\"},ct=JSON.stringify(candidate,null,2)+\"\\n\";\n store(b+\".candidate\",{text:ct,...h.digest(ct)});store(b+\".files\",files);store(b+\".preparedTexts\",texts);store(b+\".verification\",verification);return{files:files.length,total_bytes:files.reduce((n,x)=>n+x.bytes,0),expected_own_files:expected,displays,index:h.digest(it),candidate:h.digest(ct),links};\n};",
+    "handoffWorkflowSource": "return async function(batch,extra){\n const b=\"b\"+batch,hb=b+\"h\",h=new Function(load(\"b32.helper\").text)(),meta=x=>Object.fromEntries(Object.entries(x).filter(([k])=>k!==\"text\")),rb=load(b+\".researchReadback\"),rt=load(b+\".researchTree\"),research=load(b+\".researchCommit\");\n if(load(b+\".handoffCommit\")||load(hb+\".files\")||load(hb+\".publicationAttempt\"))throw Error(\"Existing handoff state: inspect no retry\");\n if(!rb?.all_pass||!research||!rt)throw Error(\"Research not completely read back\");\n const receipt={schema:\"ising-3.3.2/batch\"+batch+\"-publication/v2\",unit:\"Ising 3.3.2\",publication_branch:\"main\",research_commit:research,parent:load(b+\".finalParent\"),tree:rt.sha,research_readback:rb,whole_tree_check:load(b+\".researchTreeAudit\"),peer_changes_preserved:load(b+\".precommitScope\"),candidate:meta(load(b+\".candidate\")),source_index:meta(load(b+\".sourceIndex\")),artifact_report:meta(load(b+\".artifactReport\")),research_scope:extra,handoff_scope:\"This record certifies completed research publication and actual changed-body reading only. The two-file ENTRY/receipt handoff next uses a fresh actual main, full own/instruction identity guard and preservation of all undeclared leaves, then receives its own actual commit-body readback. That later event is not pre-certified here.\"};\n const receiptText=JSON.stringify(receipt,null,2)+\"\\n\",old=load(b+\".preparedTexts\")[\"ENTRY.md\"],heading=\"### Current continuation: batch \"+batch+\"\\n\\n\";if(old.split(heading).length!==2)throw Error(\"Handoff ENTRY heading\");\n const paragraph=\"Publication completed: research commit **\"+research+\"**, tree **\"+rt.sha+\"**. All **\"+rb.file_count+\" changed files /\"+rb.total_bytes+\" bytes** matched in complete actual-commit readback at **\"+rb.completed_utc+\"**. The full tree audit found **\"+rb.own_files+\" own files** and preserved all \"+load(b+\".precommitScope\").peer_commits+\" intervening peer commit(s)' \"+load(b+\".precommitScope\").peer_changed_paths.length+\" changed paths. See the [publication receipt](output/batch\"+batch+\"-publication.json). This subsequent two-file handoff is verified separately after writing.\\n\\n\";\n const entry=old.replace(heading,heading+paragraph),texts={\"ENTRY.md\":entry,[\"output/batch\"+batch+\"-publication.json\"]:receiptText},files=Object.entries(texts).map(([path,text])=>({path,kind:path===\"ENTRY.md\"?\"modified\":\"new\",...h.digest(text)})),candidateText=JSON.stringify({schema:\"ising-3.3.2/batch\"+batch+\"-handoff-candidate/v1\",research,files,expected_own_files:rb.own_files+1},null,2)+\"\\n\";\n store(hb+\".baseline\",research);store(hb+\".baselineTree\",rt);store(hb+\".files\",files);store(hb+\".preparedTexts\",texts);store(hb+\".candidate\",{text:candidateText,...h.digest(candidateText)});store(hb+\".commitMessage\",\"Ising 3.3.2 batch\"+batch+\": record verified publication and continuation\");\n const links=new Function(load(\"markdownLinkChecker\"))()(rt,files,texts,\"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/\");if(!links.all_resolved)throw Error(\"Handoff links \"+JSON.stringify(links.bad));\n await new Function(load(\"immutableCandidatesWorkflowSource\"))()(String(batch)+\"h\",[]);\n const result=await new Function(load(\"researchPublicationWorkflowSource\"))()(String(batch)+\"h\",rb.own_files+1);\n store(b+\".publicationReceipt\",{text:receiptText,...h.digest(receiptText)});store(b+\".handoffEntry\",{text:entry,...h.digest(entry)});store(b+\".handoffCommit\",load(hb+\".researchCommit\"));store(b+\".handoffTree\",load(hb+\".researchTree\"));store(b+\".handoffTreeAudit\",load(hb+\".researchTreeAudit\"));const completedHandoffReadback=load(hb+\".researchReadback\");if(completedHandoffReadback)store(b+\".handoffReadback\",completedHandoffReadback);store(b+\".handoffWorkflowResult\",result);\n if(result.published){store(\"b\"+(batch+1)+\".baseline\",result.commit);store(\"b\"+(batch+1)+\".initialMain\",result.commit);store(\"b\"+(batch+1)+\".baselineTree\",load(hb+\".researchTree\"));}\n return result;\n};",
+    "canonicalHistoryWorkflowSource": "return async function(code,sourceBoundary){\n const options=load(code+\".canonicalOptions\")||{},fixes=options.sourceCorrections||[];const h=new Function(load(\"b32.helper\").text)(),r=load(code+\".raw\"),pre=load(code+\".reviewPrefix\"),now=(await tools.clock__curr_time({})).current_time,meta=x=>Object.fromEntries(Object.entries(x).filter(([k])=>k!==\"text\"));\n if(load(code+\".canonical\")||load(code+\".canonicalSaveAttempt\")||!r?.actual||!pre?.actual||!load(code+\".rootPrefixRead\")?.complete||!load(code+\".rootRawRead\"))throw Error(\"Unfinished or duplicate canonical preparation \"+code);\n const a=r.text.split(\"\\n\");let last=a.length-1;while(last>=0&&!a[last])last--;if(last<3||!a[2])throw Error(\"Missing history paragraphs\");\n const reviewBase=load(code+\".reviewPath\").split(\"/\").pop();\n const verdict=fixes.length?\"found no required mathematical, normalization or scope correction and requested \"+fixes.length+\" precisely stated source-provenance wording correction, incorporated below\":\"found no required mathematical, normalization, source-attribution or scope correction\";const navigation=\" The canonical links the [complete nonauthor review](\"+reviewBase+\"), which \"+verdict+\". Statements above about a pending review describe the author freeze; the completed review and subsequent immutable-object preservation are separate later acts.\";\n const history=(options.historyIntroduction||\" This final paragraph records the original author freeze and its then-current source/execution scope.\")+\" The exact raw was subsequently saved as \"+r.git_blob_sha+\" and fully read back at \"+r.actual_single_object_readback_utc+\". Its separately actual complete raw-review prefix is \"+pre.git_blob_sha+\", \"+pre.bytes+\" B /\"+(pre.text.match(/\\n/g)||[]).length+\" literal LF, SHA-256 \"+pre.sha256+\", read back at \"+pre.actual_single_object_readback_utc+\". Canonical binding and repository path/tree/commit/ref publication are distinct later operations. No later theorem is inserted as a premise of the frozen proof.\";\n const replacements=[{raw_line:3,from:a[2],to:a[2]+navigation},{raw_line:last+1,from:a[last],to:a[last]+history}];for(const f of fixes){const before=a[f.raw_line-1];if(typeof before!==\"string\"||before.split(f.from).length!==2)throw Error(\"Source correction does not match\");replacements.push({raw_line:f.raw_line,from:before,to:before.replace(f.from,f.to),kind:\"explicit source-provenance wording correction\",reason:f.reason});}replacements.sort((a,b)=>a.raw_line-b.raw_line);let text=r.text;\n for(const q of replacements){if(text.split(q.from).length!==2)throw Error(\"Nonunique replacement\");text=text.replace(q.from,q.to);}\n let inverse=text;for(const q of[...replacements].reverse()){if(inverse.split(q.to).length!==2)throw Error(\"Nonunique inverse\");inverse=inverse.replace(q.to,q.from);}\n const blocks=t=>t.match(/\\\\\\[[\\s\\S]*?\\\\\\]/g)||[];if(inverse!==r.text||JSON.stringify(blocks(text))!==JSON.stringify(blocks(r.text)))throw Error(\"Map changed mathematics\");\n const can={text,...h.digest(text)},map={schema:\"ising-3.3.2/\"+code+\"-canonical-binding/v1\",prepared_utc:now,raw:meta(r),canonical:meta(can),path:load(code+\".path\"),review_path:load(code+\".reviewPath\"),replacements,verification:{full_forward_equal:true,full_inverse_equal:true,display_blocks:blocks(r.text).length,all_math_blocks_equal:true,changed_raw_lines:replacements.map(x=>x.raw_line),required_mathematical_corrections:0,required_source_provenance_corrections:fixes.length,explicit_source_provenance_corrections:fixes},scope:fixes.length?\"Two author-freeze history/navigation appends and the explicitly recorded source-provenance wording correction only. All original mathematical statements and displays are byte-identical. The raw remains preserved unchanged.\":\"Only explicit author-freeze history, actual later preservation and complete-review navigation are appended. Every original statement and mathematical display remains byte-identical; no required repair.\",raw_review_prefix:meta(pre),root_raw_read:load(code+\".rootRawRead\"),root_review_prefix_read:load(code+\".rootPrefixRead\"),roles:load(code+\".roles\"),source_boundary:sourceBoundary,publication_boundary:\"Preparation and prior actual raw-object identities only. Canonical/map storage, independent final binding and research publication/readback are later separate acts.\"};\n const mt=JSON.stringify(map,null,2)+\"\\n\";store(code+\".canonical\",can);store(code+\".binding\",{text:mt,...h.digest(mt)});\n store(code+\".canonicalSaveAttempt\",{started_utc:now,objects:[meta(can),meta(load(code+\".binding\"))],scope:\"Only these two exact immutable objects, once each. No path/tree/commit/ref.\"});\n const events=[];\n for(const key of[code+\".canonical\",code+\".binding\"]){const o=load(key),start=(await tools.clock__curr_time({})).current_time,result=await tools.mcp__codex_apps__github_create_blob({repository_full_name:\"ACACIA0047/ising-model\",content:o.text,encoding:\"utf-8\"});store(key+\".create_result\",result);const sc=result.structuredContent;let s=sc;if(typeof s?.content===\"string\"){try{s=JSON.parse(s.content);}catch{}}const actual=s?.sha||s?.blob?.sha;if(result.isError||actual!==o.git_blob_sha)throw Error(\"Create identity \"+key+\" \"+JSON.stringify(result));events.push({key,started_utc:start,completed_utc:(await tools.clock__curr_time({})).current_time,sha:actual});}\n const results=await Promise.allSettled([code+\".canonical\",code+\".binding\"].map(async key=>{const expected=load(key),result=await tools.mcp__codex_apps__github_fetch_blob({repository_full_name:\"ACACIA0047/ising-model\",blob_sha:expected.git_blob_sha});store(key+\".actual_fetch_result\",result);const body=result.structuredContent?.content;if(result.isError||typeof body!==\"string\")throw Error(\"Fetch result \"+key);const d=h.digest(body);if(body!==expected.text||d.git_blob_sha!==expected.git_blob_sha||d.sha256!==expected.sha256||d.bytes!==expected.bytes)throw Error(\"Readback \"+key);store(key,{...expected,text:body,actual:true,actual_sha:d.git_blob_sha});return{key,...d,whole_text_equal:true};}));\n for(const x of results)if(x.status!==\"fulfilled\")throw Error(String(x.reason));\n const readback={all_equal:true,objects:results.map(x=>x.value),completed_utc:(await tools.clock__curr_time({})).current_time};store(code+\".canonicalSaveEvents\",events);store(code+\".canonicalMapActualReadback\",readback);return readback;\n};",
+    "prepared_utc": "2026-10-08 21:11:49 UTC",
+    "scope": "Exact current restored-and-amended artifact workflows. Batch76 adds only the optional truthful history introduction recorded in b76.helperUpdates; proof/raw text, source correction declarations, write guards and same-reviewer final binding requirements remain unchanged."
+  },
+  "digest_helper": {
+    "text": "function utf8(s) {\n  const a=[]; for(const ch of s){const c=ch.codePointAt(0);if(c<128)a.push(c);else if(c<2048)a.push(192|(c>>6),128|(c&63));else if(c<65536)a.push(224|(c>>12),128|((c>>6)&63),128|(c&63));else a.push(240|(c>>18),128|((c>>12)&63),128|((c>>6)&63),128|(c&63));}return a;\n}\nfunction padded(bytes){const a=bytes.slice(),n=a.length; a.push(128);while(a.length%64!==56)a.push(0);const hi=Math.floor(n/536870912),lo=(n*8)>>>0;for(let s=24;s>=0;s-=8)a.push((hi>>>s)&255);for(let s=24;s>=0;s-=8)a.push((lo>>>s)&255);return a;}\nconst rol=(x,n)=>(x<<n)|(x>>>(32-n)),ror=(x,n)=>(x>>>n)|(x<<(32-n));\nconst hx=a=>a.map(x=>(x>>>0).toString(16).padStart(8,\"0\")).join(\"\");\nfunction sha1(bytes){\n const a=padded(bytes),h=[0x67452301,0xefcdab89,0x98badcfe,0x10325476,0xc3d2e1f0],w=new Array(80);\n for(let i=0;i<a.length;i+=64){for(let j=0;j<16;j++)w[j]=(a[i+4*j]<<24)|(a[i+4*j+1]<<16)|(a[i+4*j+2]<<8)|a[i+4*j+3];for(let j=16;j<80;j++)w[j]=rol(w[j-3]^w[j-8]^w[j-14]^w[j-16],1);let [A,B,C,D,E]=h;for(let j=0;j<80;j++){let f,k;if(j<20){f=(B&C)|(~B&D);k=0x5a827999;}else if(j<40){f=B^C^D;k=0x6ed9eba1;}else if(j<60){f=(B&C)|(B&D)|(C&D);k=0x8f1bbcdc;}else{f=B^C^D;k=0xca62c1d6;}const t=(rol(A,5)+f+E+k+w[j])|0;E=D;D=C;C=rol(B,30);B=A;A=t;}const v=[A,B,C,D,E];for(let j=0;j<5;j++)h[j]=(h[j]+v[j])|0;}return hx(h);\n}\nfunction sha256(bytes){\n const k=[0x428a2f98,0x71374491,0xb5c0fbcf,0xe9b5dba5,0x3956c25b,0x59f111f1,0x923f82a4,0xab1c5ed5,0xd807aa98,0x12835b01,0x243185be,0x550c7dc3,0x72be5d74,0x80deb1fe,0x9bdc06a7,0xc19bf174,0xe49b69c1,0xefbe4786,0x0fc19dc6,0x240ca1cc,0x2de92c6f,0x4a7484aa,0x5cb0a9dc,0x76f988da,0x983e5152,0xa831c66d,0xb00327c8,0xbf597fc7,0xc6e00bf3,0xd5a79147,0x06ca6351,0x14292967,0x27b70a85,0x2e1b2138,0x4d2c6dfc,0x53380d13,0x650a7354,0x766a0abb,0x81c2c92e,0x92722c85,0xa2bfe8a1,0xa81a664b,0xc24b8b70,0xc76c51a3,0xd192e819,0xd6990624,0xf40e3585,0x106aa070,0x19a4c116,0x1e376c08,0x2748774c,0x34b0bcb5,0x391c0cb3,0x4ed8aa4a,0x5b9cca4f,0x682e6ff3,0x748f82ee,0x78a5636f,0x84c87814,0x8cc70208,0x90befffa,0xa4506ceb,0xbef9a3f7,0xc67178f2];\n const a=padded(bytes),h=[0x6a09e667,0xbb67ae85,0x3c6ef372,0xa54ff53a,0x510e527f,0x9b05688c,0x1f83d9ab,0x5be0cd19],w=new Array(64);\n for(let i=0;i<a.length;i+=64){for(let j=0;j<16;j++)w[j]=(a[i+4*j]<<24)|(a[i+4*j+1]<<16)|(a[i+4*j+2]<<8)|a[i+4*j+3];for(let j=16;j<64;j++){const x=w[j-15],y=w[j-2];w[j]=(w[j-16]+(ror(x,7)^ror(x,18)^(x>>>3))+w[j-7]+(ror(y,17)^ror(y,19)^(y>>>10)))|0;}let [A,B,C,D,E,F,G,H]=h;for(let j=0;j<64;j++){const t1=(H+(ror(E,6)^ror(E,11)^ror(E,25))+((E&F)^(~E&G))+k[j]+w[j])|0,t2=((ror(A,2)^ror(A,13)^ror(A,22))+((A&B)^(A&C)^(B&C)))|0;H=G;G=F;F=E;E=(D+t1)|0;D=C;C=B;B=A;A=(t1+t2)|0;}const v=[A,B,C,D,E,F,G,H];for(let j=0;j<8;j++)h[j]=(h[j]+v[j])|0;}return hx(h);\n}\nfunction digest(s){const b=utf8(s);return{bytes:b.length,lines:s.split(\"\\n\").length-(s.endsWith(\"\\n\")?1:0),sha256:sha256(b),git_blob_sha:sha1(utf8(\"blob \"+b.length+\"\\0\").concat(b))};}\nreturn {digest,sha1,sha256,utf8};\n",
+    "bytes": 2951,
+    "lines": 17,
+    "sha256": "abeb1d2a9d7530a42e909c63d4a4e810c41900adcab31a2af5ee59c2e0bb7be1",
+    "git_blob_sha": "e734ceb2f38786dacb508514a3b8440332026ba9",
+    "actual": "e734ceb2f38786dacb508514a3b8440332026ba9",
+    "recovered_actual_utc": "2026-10-08 20:40:00 UTC"
+  },
+  "publication_boundary": "Preparation and completed actual immutable-object work. Tree/commit/ref publication and complete changed-body verification are later operations; a subsequent two-file handoff records completed research publication."
+}
