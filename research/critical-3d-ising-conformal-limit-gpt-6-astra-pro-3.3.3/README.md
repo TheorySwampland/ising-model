@@ -8,6 +8,33 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 最新全强度推进：完整 bulk 增益与移动谱质量律
+
+第78批采用 [AS1–AS31](work/all-strength-native-gain-and-mass-resolvent.md)及[完整独立非作者审稿](work/review-all-strength-native-gain-and-mass-resolvent.md)。全部渐近结论仍以原同 SQ 的 Binder 缺陷 \(\delta_R\to0\) 为前提，保持原 bulk \(q=w/\lambda\)、方差 \(V\)、顺序端点加 vacuum 的完整 \(\mathcal Q_R\) 和物理重合标签。对实际 current mass \(M_R=q(C)\)，原谱 \(K=\sqrt q\,G\sqrt q\) 的 source-weighted 概率 \(\nu_R\) 给出
+\[
+ H_R(t)-L_R(t)=\Delta_R(t)+E_R(t)\ge0,\qquad
+ H_R(t)=\int_{[0,1]}(1+t\kappa)^{-1}\nu_R(d\kappa).
+\]
+这里 \(L_R=E_{\mathcal Q_R}e^{-tM_R}\)，\(E_R=E_{\mathcal Q_R}[e^{-tM_R}(\Xi_C(t)-1)]\)。每个固定实尺度、所有有限 \(t\) 的实际完整似然与等式均已证明；固定尺度指数界不当作尺度一致误差。
+
+SHF/DX 的同一小强度区间、真实一／二次访问公式与 Laplace 唯一性给出
+\[
+ d_{\rm BL}(\operatorname{Law}M_R,\operatorname{Law}(\Lambda_RE_0))\to0,\qquad
+ W_2(\operatorname{Law}M_R,\operatorname{Law}(\Lambda_RE_0))\to0,
+\]
+其中 \(\Lambda_R\sim\nu_R\)，\(E_0\) 为独立均值一指数变量。谱律可以随尺度变化；不假定固定 Gaussian 核，不改选便利 SQ 子序列。二阶矩收敛通过保留的 \(\Gamma_R\) 正余项获得，平方一致可积有独立论证。
+
+真实 full-bulk 统计使 \(H_R(t)\le(1+c_0t)^{-1}\)，从而
+\[
+ \sup_{t\ge0}(\Delta_R+E_R)\to0,\quad
+ \sup_{t>0}t^{-3}\Delta_R\to0,\quad
+ \sup_{t>0}t^{-2}E_R\to0,\quad
+ \sup_{t\ge0}\mathcal J_{R,t}^{\rm nat}/V_R\to0.
+\]
+这些包括随尺度变化的任何有限强度。有限强度 native 上界中的 \(2\delta_R-\delta_R^2\) 初始项仍保留；固定有限维有界 profile 的 BL envelope 推论使用同一真实观测和几何法则。完整 bulk 的强度尾不自动转给自然平面或外部 strip，正 native／热响应下界仍缺，原始非高斯共形联合问题未解决。
+
+[来源与量词](input/all-strength-native-source-audit.md)、[冻结正文及审稿](input/all-strength-native-intake/frozen-manuscripts.json)、[精确来源档案](input/all-strength-native-intake/source-identities.json)、[后冻结 GX/QL/P21 对照](input/all-strength-native-intake/postfreeze-peer-intake.md)、[第77批核验](input/publication-batch77.json)。确定有界空间倍率稿与有界目标包络稿各自另行冻结和独立审查，不作为本批隐含前提。
+
 ## 最新局部响应推进：真实热响应与空位响应双向比较
 
 第77批采用 [LT1–LT25](work/local-thermal-and-vacancy-response.md)及[完整独立非作者审稿](work/review-local-thermal-and-vacancy-response.md)。对实际退火三值自旋法则，保持原活动率 \(r_i=\alpha q_i\in[0,1]\)，非负源在 eligible 集上为零。令 \(A=E_\alpha[XY]\)、\({\cal E}_q=\sum_iq_i\operatorname{Cov}_\alpha(XY,{\cal H}_i)\)，其中 \({\cal H}_i\) 是物理入射能量，已证

@@ -2,7 +2,34 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
-更新：2026-10-08 UTC，第77批LT经完整独立非作者审稿采用：同一实际退火自旋法则中，η_* E_q≤−A′≤c_+ E_q；保留真实占据概率导数、forced普通点fan10/unforced twin fan20和固定R完整平面自旋C¹限序。有限桥解释采用真实G-weighted源，不推出无限twin-current。原同SQ固定剂量范围下无需Binder趋零前提；热响应宏观正下界仍缺。**原始联合问题尚未解决。** [来源](../input/local-thermal-source-audit.md)、[第76批核验](../input/publication-batch76.json)。
+更新：2026-10-08 UTC，第78批AS经完整独立非作者审稿采用：原同SQ缺陷趋零条件下，实际current mass在BL/W₂中逼近移动谱指数混合，完整bulk的sup_t(Δ+E)、两项齐次上确界与sup_t native增益/V均趋零；强度可随尺度变化。实际全记录似然、二次访问正余项和平方一致可积已支付。没有正native/thermal下界或自然plane转移。**原始联合问题尚未解决。** [来源](../input/all-strength-native-source-audit.md)、[第77批核验](../input/publication-batch77.json)。
+
+## 最新全强度推进：完整 bulk 增益与移动谱质量律
+
+第78批采用 [AS1–AS31](../work/all-strength-native-gain-and-mass-resolvent.md)及[完整独立非作者审稿](../work/review-all-strength-native-gain-and-mass-resolvent.md)。全部渐近结论仍以原同 SQ 的 Binder 缺陷 \(\delta_R\to0\) 为前提，保持原 bulk \(q=w/\lambda\)、方差 \(V\)、顺序端点加 vacuum 的完整 \(\mathcal Q_R\) 和物理重合标签。对实际 current mass \(M_R=q(C)\)，原谱 \(K=\sqrt q\,G\sqrt q\) 的 source-weighted 概率 \(\nu_R\) 给出
+\[
+ H_R(t)-L_R(t)=\Delta_R(t)+E_R(t)\ge0,\qquad
+ H_R(t)=\int_{[0,1]}(1+t\kappa)^{-1}\nu_R(d\kappa).
+\]
+这里 \(L_R=E_{\mathcal Q_R}e^{-tM_R}\)，\(E_R=E_{\mathcal Q_R}[e^{-tM_R}(\Xi_C(t)-1)]\)。每个固定实尺度、所有有限 \(t\) 的实际完整似然与等式均已证明；固定尺度指数界不当作尺度一致误差。
+
+SHF/DX 的同一小强度区间、真实一／二次访问公式与 Laplace 唯一性给出
+\[
+ d_{\rm BL}(\operatorname{Law}M_R,\operatorname{Law}(\Lambda_RE_0))\to0,\qquad
+ W_2(\operatorname{Law}M_R,\operatorname{Law}(\Lambda_RE_0))\to0,
+\]
+其中 \(\Lambda_R\sim\nu_R\)，\(E_0\) 为独立均值一指数变量。谱律可以随尺度变化；不假定固定 Gaussian 核，不改选便利 SQ 子序列。二阶矩收敛通过保留的 \(\Gamma_R\) 正余项获得，平方一致可积有独立论证。
+
+真实 full-bulk 统计使 \(H_R(t)\le(1+c_0t)^{-1}\)，从而
+\[
+ \sup_{t\ge0}(\Delta_R+E_R)\to0,\quad
+ \sup_{t>0}t^{-3}\Delta_R\to0,\quad
+ \sup_{t>0}t^{-2}E_R\to0,\quad
+ \sup_{t\ge0}\mathcal J_{R,t}^{\rm nat}/V_R\to0.
+\]
+这些包括随尺度变化的任何有限强度。有限强度 native 上界中的 \(2\delta_R-\delta_R^2\) 初始项仍保留；固定有限维有界 profile 的 BL envelope 推论使用同一真实观测和几何法则。完整 bulk 的强度尾不自动转给自然平面或外部 strip，正 native／热响应下界仍缺，原始非高斯共形联合问题未解决。
+
+[来源与量词](../input/all-strength-native-source-audit.md)、[冻结正文及审稿](../input/all-strength-native-intake/frozen-manuscripts.json)、[精确来源档案](../input/all-strength-native-intake/source-identities.json)、[后冻结 GX/QL/P21 对照](../input/all-strength-native-intake/postfreeze-peer-intake.md)、[第77批核验](../input/publication-batch77.json)。确定有界空间倍率稿与有界目标包络稿各自另行冻结和独立审查，不作为本批隐含前提。
 
 ## 最新局部响应推进：真实热响应与空位响应双向比较
 
