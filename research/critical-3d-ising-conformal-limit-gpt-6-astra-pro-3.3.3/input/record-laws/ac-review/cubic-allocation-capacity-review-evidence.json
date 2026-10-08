@@ -1,0 +1,413 @@
+{
+  "created_at_utc": "2026-10-08T21:04:10.126369+00:00",
+  "reviewer": "/root/transport_review",
+  "review_scope": "Complete nonauthor review of AC v1; one review vote only.",
+  "roles": {
+    "author": "new_unit_intake",
+    "root": "Author-side AC19-AC20 contributor",
+    "reviewer_supplied_pre_freeze_proof_contribution": false
+  },
+  "verdict": "PASS; no mandatory correction",
+  "full_primary_read": [
+    "actual-cubic-allocation-capacity-obstruction.md: all 276 LF and AC1-AC22",
+    "check_cubic_allocation_capacity.py: all 148 LF",
+    "cubic-allocation-capacity-report.json: all 114 LF",
+    "source-manifest.json: all 368 LF",
+    "freeze.json: all 269 LF"
+  ],
+  "identity_verification": {
+    "author_freeze_objects_checked": 25,
+    "author_manifest_sources_checked": 18,
+    "objects_preserved_including_freeze": 26,
+    "all_original_copy_bytes_matched_at_final_freeze": true,
+    "manifest": "identity-verified-inputs.json"
+  },
+  "execution": {
+    "independent_replay_count": 1,
+    "command": "uv run python cubic-allocation-capacity-review/replay/check_cubic_allocation_capacity.py",
+    "exit_code": 0,
+    "status": "PASS",
+    "author_report_byte_equal": true,
+    "replay_report_bytes": 6614,
+    "replay_report_raw_LF": 114,
+    "replay_report_sha256": "c5c35a32fd6c51c57b714f1f27080491d0aef6cbb223fd0e4e7893801b9f1a5e",
+    "replay_report_git_blob": "1e67c206ab8cf5224df43d47f2bcb6e08f797067",
+    "fresh_independently_written_math_checkers": 0,
+    "scope": "Exact finite full-cube fixture replay only; not proof of all scales, critical passage or annealed comparison."
+  },
+  "source_read_scope": [
+    {
+      "file": "sources/adopted/FE.md",
+      "identity": {
+        "bytes": 17033,
+        "raw_LF": 215,
+        "raw_CR": 0,
+        "sha256": "58dd809a96a399b0f42c1581ae5a33bbbb29ddf428dbc32ada47bc0e35c550c3",
+        "git_blob": "ad7106aa37f4f4c93936551281544bfd02c55d45"
+      },
+      "reviewer_read_scope": {
+        "current_full_read": true,
+        "current_ranges_raw_LF": [
+          [
+            1,
+            215
+          ]
+        ],
+        "use": "Fixed-source local integer-count convergence and complete two-current record passage."
+      },
+      "author_manifest_ref": "b8490728fd7e6368fde0f9ba0a750b19ee18b92c",
+      "provenance_boundary": "Captured provenance adopted; no new remote ref fetch. Author reading scope is not inherited by reviewer."
+    },
+    {
+      "file": "sources/adopted/IB.md",
+      "identity": {
+        "bytes": 14273,
+        "raw_LF": 239,
+        "raw_CR": 0,
+        "sha256": "eda20dfa5792e0ac75a8f9ed84056b2dcac4315dbac68c97f21ec7d481390c73",
+        "git_blob": "fae51cf77c23b866f732ae2cbf0a3a7ba0048a0b"
+      },
+      "reviewer_read_scope": {
+        "current_full_read": false,
+        "current_ranges_raw_LF": [
+          [
+            1,
+            72
+          ]
+        ],
+        "earlier_review_read": "Full 239-LF read in the immediately preceding FA review, same blob.",
+        "use": "Actual infrared bound and scope; no SQ lower bound used in AC5."
+      },
+      "author_manifest_ref": "b8490728fd7e6368fde0f9ba0a750b19ee18b92c",
+      "provenance_boundary": "Captured provenance adopted; no new remote ref fetch. Author reading scope is not inherited by reviewer."
+    },
+    {
+      "file": "sources/adopted/RC.md",
+      "identity": {
+        "bytes": 16021,
+        "raw_LF": 251,
+        "raw_CR": 0,
+        "sha256": "14d38bba92010b8840d4bf2ddeedd5c7ce51a0b39abd4e94099b25118a88772f",
+        "git_blob": "f69e616b5f9132d285a33df8bd3cc67958c647dd"
+      },
+      "reviewer_read_scope": {
+        "current_full_read": false,
+        "current_ranges_raw_LF": [
+          [
+            1,
+            115
+          ]
+        ],
+        "use": "RC5 all-real Gaussian comparisons; precise distinction from SQ estimates."
+      },
+      "author_manifest_ref": "b8490728fd7e6368fde0f9ba0a750b19ee18b92c",
+      "provenance_boundary": "Captured provenance adopted; no new remote ref fetch. Author reading scope is not inherited by reviewer."
+    },
+    {
+      "file": "sources/adopted/NB.md",
+      "identity": {
+        "bytes": 12758,
+        "raw_LF": 307,
+        "raw_CR": 0,
+        "sha256": "2666e3efcc6ec5f020ce95a26d53697ad1b32e8e24cfdd303c2f047d97a932d3",
+        "git_blob": "f0797b11651fb04ea370486565a62f087bd3ea19"
+      },
+      "reviewer_read_scope": {
+        "current_full_read": false,
+        "current_ranges_raw_LF": [
+          [
+            75,
+            150
+          ]
+        ],
+        "use": "Original law and NB8-NB9 trial/Cauchy principle."
+      },
+      "author_manifest_ref": "b8490728fd7e6368fde0f9ba0a750b19ee18b92c",
+      "provenance_boundary": "Captured provenance adopted; no new remote ref fetch. Author reading scope is not inherited by reviewer."
+    },
+    {
+      "file": "sources/adopted/PT.md",
+      "identity": {
+        "bytes": 19428,
+        "raw_LF": 241,
+        "raw_CR": 0,
+        "sha256": "be5bb8983baa2acb4712899459051ad18fad4468134a089de82aede881531edf",
+        "git_blob": "5586b35a10d8bdb0cb18f779bf27400ae2d91c76"
+      },
+      "reviewer_read_scope": {
+        "current_full_read": false,
+        "current_ranges_raw_LF": [],
+        "earlier_review_read": "Full 241-LF read in the immediately preceding FA review, same blob.",
+        "use": "Existing mean positive-component prediction/capacity upper budget."
+      },
+      "author_manifest_ref": "3af321246c5c24f3961748deda8c5d8b2675df69",
+      "provenance_boundary": "Captured provenance adopted; no new remote ref fetch. Author reading scope is not inherited by reviewer."
+    },
+    {
+      "file": "sources/adopted/CI.md",
+      "identity": {
+        "bytes": 19609,
+        "raw_LF": 374,
+        "raw_CR": 0,
+        "sha256": "0308337490158792997ade6a370f2bbe16a2ee291ac60417c228a12c8819bf36",
+        "git_blob": "9221cece5018a28e9baff77197da7824d6d7b967"
+      },
+      "reviewer_read_scope": {
+        "current_full_read": false,
+        "current_ranges_raw_LF": [
+          [
+            245,
+            374
+          ]
+        ],
+        "use": "Full CI18-CI20 allocation derivation, CI17/CI21 boundaries and fixed-scale limitations."
+      },
+      "author_manifest_ref": null,
+      "provenance_boundary": "Captured provenance adopted; no new remote ref fetch. Author reading scope is not inherited by reviewer."
+    },
+    {
+      "file": "sources/adopted/PC-v2.md",
+      "identity": {
+        "bytes": 13697,
+        "raw_LF": 345,
+        "raw_CR": 0,
+        "sha256": "a05e9e05ccf883e5600038d6b421a38c416e6f5afb92ea09cb144574d84a0d92",
+        "git_blob": "9a643e31e96cb9f5e1ea64836bf22223a6c0f35b"
+      },
+      "reviewer_read_scope": {
+        "current_full_read": false,
+        "current_ranges_raw_LF": [],
+        "earlier_review_read": "Full v2 read as dependency during PF review; not an independent PC review by this reviewer.",
+        "use": "Tree-only capacity/nonlinear-prediction identity remains outside AC's cubic argument."
+      },
+      "author_manifest_ref": null,
+      "provenance_boundary": "Captured provenance adopted; no new remote ref fetch. Author reading scope is not inherited by reviewer."
+    },
+    {
+      "file": "sources/unit2/critical-block-augmentation.md",
+      "identity": {
+        "bytes": 20194,
+        "raw_LF": 356,
+        "raw_CR": 0,
+        "sha256": "bf822af8c9bd6b6dd65f42ad61d3ad1fe25c79de0457ded3ec7a0fbaee31e3c3",
+        "git_blob": "f528b81343c340dea3e56750d7f95ed9cf0b93ef"
+      },
+      "reviewer_read_scope": {
+        "current_full_read": false,
+        "current_ranges_raw_LF": [],
+        "use": "Identity-preserved author source only; its body was not newly read for AC."
+      },
+      "author_manifest_ref": "74cbd4b46942c393345d1d760e64bcfbc5b38af8",
+      "provenance_boundary": "Captured provenance adopted; no new remote ref fetch. Author reading scope is not inherited by reviewer."
+    },
+    {
+      "file": "sources/unit2/cyclic-augmentation.md",
+      "identity": {
+        "bytes": 13301,
+        "raw_LF": 227,
+        "raw_CR": 0,
+        "sha256": "e9b8d43c1bac47d84c152067643ec3af9a4153792b5f4dda74e9e09b393da35c",
+        "git_blob": "a598280c5119f379e211bc7fbc05d1ff354c64ee"
+      },
+      "reviewer_read_scope": {
+        "current_full_read": false,
+        "current_ranges_raw_LF": [],
+        "use": "Identity-preserved author source only; its body was not newly read for AC."
+      },
+      "author_manifest_ref": "74cbd4b46942c393345d1d760e64bcfbc5b38af8",
+      "provenance_boundary": "Captured provenance adopted; no new remote ref fetch. Author reading scope is not inherited by reviewer."
+    },
+    {
+      "file": "sources/unit2/four-current-switch-review.md",
+      "identity": {
+        "bytes": 6975,
+        "raw_LF": 55,
+        "raw_CR": 0,
+        "sha256": "eddadf2f7daadaea83b68096f9db35b0c601ed7469a33ff7117cf50c45569752",
+        "git_blob": "330e780eae420155b1e47b54c87c0200f1c81495"
+      },
+      "reviewer_read_scope": {
+        "current_full_read": true,
+        "current_ranges_raw_LF": [
+          [
+            1,
+            55
+          ]
+        ],
+        "use": "Existing audit and stronger fixed-boundary-sector refinement; historical reviewer participation disclosed."
+      },
+      "author_manifest_ref": "74cbd4b46942c393345d1d760e64bcfbc5b38af8",
+      "provenance_boundary": "Captured provenance adopted; no new remote ref fetch. Author reading scope is not inherited by reviewer."
+    },
+    {
+      "file": "sources/unit2/four-current-switch.md",
+      "identity": {
+        "bytes": 8898,
+        "raw_LF": 124,
+        "raw_CR": 0,
+        "sha256": "f5b52438309a74bea1cea82b5183b2de2987c5cd99d58dfcb26b4b23d7e32f5f",
+        "git_blob": "2481c267ac3820755968a3e304c482826babfa70"
+      },
+      "reviewer_read_scope": {
+        "current_full_read": true,
+        "current_ranges_raw_LF": [
+          [
+            1,
+            124
+          ]
+        ],
+        "use": "Prior fixed-total/full-source contraction obstruction for a distinct four-current observable."
+      },
+      "author_manifest_ref": "74cbd4b46942c393345d1d760e64bcfbc5b38af8",
+      "provenance_boundary": "Captured provenance adopted; no new remote ref fetch. Author reading scope is not inherited by reviewer."
+    },
+    {
+      "file": "sources/unit2/native-capacity.md",
+      "identity": {
+        "bytes": 19889,
+        "raw_LF": 325,
+        "raw_CR": 0,
+        "sha256": "85b57b14a51564b253b1217eab85bc5d6cecf014f7450f01299d13c7d9e4d15b",
+        "git_blob": "32998b974c7a06e130d0c59549b2e682b873f3c8"
+      },
+      "reviewer_read_scope": {
+        "current_full_read": false,
+        "current_ranges_raw_LF": [],
+        "use": "Identity-preserved author source only; its body was not newly read for AC."
+      },
+      "author_manifest_ref": "74cbd4b46942c393345d1d760e64bcfbc5b38af8",
+      "provenance_boundary": "Captured provenance adopted; no new remote ref fetch. Author reading scope is not inherited by reviewer."
+    },
+    {
+      "file": "sources/unit2/native-energy-independence.md",
+      "identity": {
+        "bytes": 32628,
+        "raw_LF": 380,
+        "raw_CR": 0,
+        "sha256": "9a741b67b1ef03799278910f2f34346378b3e4b4dda5d50b27d69ec48728fb05",
+        "git_blob": "530bc66a90153e7e40cdc0d022284f44e5160ab1"
+      },
+      "reviewer_read_scope": {
+        "current_full_read": false,
+        "current_ranges_raw_LF": [],
+        "use": "Identity-preserved author source only; its body was not newly read for AC."
+      },
+      "author_manifest_ref": "74cbd4b46942c393345d1d760e64bcfbc5b38af8",
+      "provenance_boundary": "Captured provenance adopted; no new remote ref fetch. Author reading scope is not inherited by reviewer."
+    },
+    {
+      "file": "sources/unit2/native-pairing-counterexample.md",
+      "identity": {
+        "bytes": 8260,
+        "raw_LF": 103,
+        "raw_CR": 0,
+        "sha256": "b8de7ac7322c6abca7275923096429ea1840d652a0362213843946263ef8266f",
+        "git_blob": "f15fab5ef91378ac5c0e18dca053509294feb305"
+      },
+      "reviewer_read_scope": {
+        "current_full_read": false,
+        "current_ranges_raw_LF": [],
+        "use": "Identity-preserved author source only; its body was not newly read for AC."
+      },
+      "author_manifest_ref": "74cbd4b46942c393345d1d760e64bcfbc5b38af8",
+      "provenance_boundary": "Captured provenance adopted; no new remote ref fetch. Author reading scope is not inherited by reviewer."
+    },
+    {
+      "file": "sources/unit2/overlap-hierarchy-obstruction.md",
+      "identity": {
+        "bytes": 14074,
+        "raw_LF": 330,
+        "raw_CR": 0,
+        "sha256": "215623b933b49a36949bec0515326c927f84fa181b3cb34b2ef8ebd2d496c83c",
+        "git_blob": "dca7fbacc6396f6415cdf1319632f01cb1598da9"
+      },
+      "reviewer_read_scope": {
+        "current_full_read": false,
+        "current_ranges_raw_LF": [],
+        "use": "Identity-preserved author source only; its body was not newly read for AC."
+      },
+      "author_manifest_ref": "74cbd4b46942c393345d1d760e64bcfbc5b38af8",
+      "provenance_boundary": "Captured provenance adopted; no new remote ref fetch. Author reading scope is not inherited by reviewer."
+    },
+    {
+      "file": "sources/same-sq-native-mass-and-capacity.md",
+      "identity": {
+        "bytes": 22902,
+        "raw_LF": 315,
+        "raw_CR": 0,
+        "sha256": "2161dbbbcf04a53a565ff8436ecd37df0d5dd6b11e3b1c132d70b44ddb1e71a1",
+        "git_blob": "a2945c8e5a903866bf181d972cb46f701180bded"
+      },
+      "reviewer_read_scope": {
+        "current_full_read": false,
+        "current_ranges_raw_LF": [
+          [
+            1,
+            119
+          ],
+          [
+            296,
+            315
+          ]
+        ],
+        "additional_scope": "Keyword-search snippets elsewhere, not a full semantic read.",
+        "use": "Same-SQ native mass/capacity statement, possible vanishing threshold and unchanged source versus enlarged observation window."
+      },
+      "author_manifest_ref": "74cbd4b46942c393345d1d760e64bcfbc5b38af8",
+      "provenance_boundary": "Captured provenance adopted; no new remote ref fetch. Author reading scope is not inherited by reviewer."
+    },
+    {
+      "file": "sources/review-same-sq-native-mass-and-capacity.md",
+      "identity": {
+        "bytes": 26721,
+        "raw_LF": 241,
+        "raw_CR": 0,
+        "sha256": "6833344c33b96f6492b73c78033d4aa3ea500299be1069f9084e3474eff74f73",
+        "git_blob": "f4ec2913711c6f8daeaad5f2257a95533a3a9140"
+      },
+      "reviewer_read_scope": {
+        "current_full_read": false,
+        "current_ranges_raw_LF": [
+          [
+            1,
+            45
+          ]
+        ],
+        "use": "Existing review decision, scope and initial capacity/normalization audit only."
+      },
+      "author_manifest_ref": "74cbd4b46942c393345d1d760e64bcfbc5b38af8",
+      "provenance_boundary": "Captured provenance adopted; no new remote ref fetch. Author reading scope is not inherited by reviewer."
+    },
+    {
+      "file": "sources/ns-terminal-information-obstruction.md",
+      "identity": {
+        "bytes": 22855,
+        "raw_LF": 348,
+        "raw_CR": 0,
+        "sha256": "cf67b872f1bef4e0760efae238f090fb2c08b256ce5dd97d69a3e89fcc4cbca3",
+        "git_blob": "de338be1aa1d19192a825378e0b218f2b631e655"
+      },
+      "reviewer_read_scope": {
+        "current_full_read": false,
+        "current_ranges_raw_LF": [
+          [
+            265,
+            342
+          ]
+        ],
+        "use": "All BI27-BI30 and scope limits; changed four-source six-query setting, positive-cylinder/free-hole mechanism."
+      },
+      "author_manifest_ref": "78f6b73a64659dce9db4ea8d816ecd09305727e4",
+      "provenance_boundary": "Captured provenance adopted; no new remote ref fetch. Author reading scope is not inherited by reviewer."
+    }
+  ],
+  "explicit_limits": [
+    "Exactly one independent replay of the author checker; no new mathematical checker and no extra finite-graph scan.",
+    "Author-reported two executions remain author history.",
+    "Metadata helper scripts and remote pin JSON were identity-checked, not all independently executed or semantically audited.",
+    "No ancestor checker, complete external primary-paper audit, or repository-wide priority claim.",
+    "Positive-probability but exponentially rare conditional records do not disprove an annealed capacity comparison.",
+    "No actual critical average fee/capacity payment or solution of the original non-Gaussian conformal-limit problem.",
+    "No author/unit/remote objects were modified."
+  ]
+}

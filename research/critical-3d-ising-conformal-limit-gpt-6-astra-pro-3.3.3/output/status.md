@@ -2,6 +2,18 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
+## REC 接续：完整记录、实际容量与原源换权
+
+[本批报告](../output/continuation-record-laws-2026-10-08.md)和[采用审计](../input/record-laws-source-audit.md)采用三份原 v1 与三项完整非作者审查，由两位审查者分别完成；root 对三稿都有作者侧贡献，采用读取不增加独审票。正文、freeze、代码、来源身份和实际执行报告见[冻结数据包](../input/record-laws/README.md)与[总清单](../input/record-laws-source-manifest.json)。
+
+[PR](../work/source-pair-reweighting-on-h-scales.md)从 P25 的原全空间下包络和同一个 H/SQ 假设证明 \(F_R(a)\ge c\lambda_R e^{-C|a|_1/R}\)，以及原 pair law \(\pi_R=w_aw_bG_{ab}/V_R\) 相对独立原边缘 \(\nu_R=\rho_R\otimes\rho_R\) 的密度 \(r_R=d\pi_R/d\nu_R\) 满足全部固定 \(1\le q<2\) 的一致矩界。结合 P25 已证 reciprocal 密度的所有有限矩，给定相同 marks 后保持相同条件 current kernel，可向任意完整记录事件和有界目标传递趋零或固定正均值；隐藏 marks 与固定多个 pairs 同时处理。不同 pairing 的 kernel、线性 \(O(\delta_R)\) 率和 late response 控制没有由此支付。[PR 完整审稿](../work/review-source-pair-reweighting-on-h-scales.md)采用无改动原稿。
+
+[AC](../work/actual-cubic-allocation-capacity-obstruction.md)在实际临界 cubic 模型中，以两类精确总流 cylinder 保留全部可行 ordered marks 及原完整 Gaussian 源，得到 \(\operatorname{Cap}_R^F(C)\ge c_0\)、\(E[\operatorname{Cap}_R^F(T)\mid\mathcal E_R^s]\le C/R\)。所构造记录每个固定 R 原概率为正且至多 \(C_J e^{-c_JR^3}\)；这排除逐记录统一容量比较，原 source-average 比较仍开放。[完整审稿](../work/review-actual-cubic-allocation-capacity-obstruction.md)及一次独立重放同一作者 exact cube 代码保存真实核验范围，不将重放计为独立实现。
+
+[FA](../work/retained-avoidance-fee-attempt.md)证明独立原边缘探针的 deleted-source 比例平方平均至少 \((1-\delta)^4\)，并定位丢弃 joint avoidance、放大为 full-C visits 后的确定性上预算在同 SQ 不趋零。该上界诊断没有给真实费用下界，也不排除 clipped 或 retained-avoidance 的更小平均。[FA 完整审稿](../work/review-retained-avoidance-fee-attempt.md)覆盖原共同流关系与限序。
+
+[P25 接入](../input/peer331-p25-intake/README.md)采用三主稿及一完整 peer 审稿的准确范围；[FK 信息接入](../input/peer336-fk-information-intake/README.md)保留绝对阶乘矩／熵界与小缺陷控制的区别。此前 CAP 的[87件实际完整回读](../input/continuation-cap-publication-readback.json)归档。本批完整保留并发第91批及其他全部 unit；真实平均容量／费用、固定正非高斯幅度、固定纯幂全实网格极限及完整 Möbius 协变仍开放。
+
 ## 第91批：随机平面恢复与条件 Markov 结构
 
 [RLS 主稿](../work/random-natural-plane-recovery-and-section-mass.md)和[完整非作者审稿](../work/review-random-natural-plane-recovery-and-section-mass.md)在原临界完整 Gaussian 源、同一自旋场及同一 SQ 上给出 IID 层观察的精确均方误差 \((W_1^2K_0-V)/M+W_1^2\Lambda W_2/(M\alpha)\)。由实际完整标记电流／输出恒等式得到原增广 \(C\) 的 clipped 层质量小值概率 \(O(\varepsilon)\) 及高概率 \(cR\) 层、每层 \(c\sqrt R\) 顶点。该结论不假设 \(\delta_R\to0\)；固定层窗保留源尾，原单流 \(T/S\) 容量和固定总剂量恢复均不从中自动推出。

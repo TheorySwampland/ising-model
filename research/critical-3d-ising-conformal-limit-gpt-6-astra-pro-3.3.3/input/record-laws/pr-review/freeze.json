@@ -1,0 +1,120 @@
+{
+  "schema": "PR-independent-review-freeze-v1",
+  "frozen_utc": "2026-10-08T21:04:30.970949+00:00",
+  "verdict": "PASS on original author v1; no mandatory correction or author revision",
+  "reviewer": "new_unit_intake",
+  "reviewed_author_identity": {
+    "bytes": 13845,
+    "raw_LF": 211,
+    "raw_CR": 0,
+    "sha256": "dd15826880b758d6d8239fcc6367b16e1829e8d6b7734324048b3125aee99b56",
+    "git_blob": "b3467f8c0cd1e6358ab90ff813c07cbc6deb561c"
+  },
+  "mathematical_test_programs_run": 0,
+  "evidence": "Complete analytic reconstruction in review; five archived source/author identities and two independent fixed-ref GitHub source identities verified separately, not mathematical tests.",
+  "files": [
+    {
+      "file": "author-freeze.json",
+      "identity": {
+        "bytes": 893,
+        "raw_LF": 24,
+        "raw_CR": 0,
+        "sha256": "e2b84372b24c5620a0639b86ebc669bce19d60c4a6eabbf9806f5d33f4679c86",
+        "git_blob": "dce6cf8752289fb98a4cf22d834b04a1a670b77f"
+      }
+    },
+    {
+      "file": "author-source-manifest.json",
+      "identity": {
+        "bytes": 1490,
+        "raw_LF": 35,
+        "raw_CR": 0,
+        "sha256": "92eb9ec4467fbb4b481fbfaa187b13374a696e50b092a30c331efc145a0e72ae",
+        "git_blob": "502f534793e0552a5d934ae3b38f1d5edf02de27"
+      }
+    },
+    {
+      "file": "author-source-pair-reweighting-on-h-scales.md",
+      "identity": {
+        "bytes": 13845,
+        "raw_LF": 211,
+        "raw_CR": 0,
+        "sha256": "dd15826880b758d6d8239fcc6367b16e1829e8d6b7734324048b3125aee99b56",
+        "git_blob": "b3467f8c0cd1e6358ab90ff813c07cbc6deb561c"
+      }
+    },
+    {
+      "file": "identity-verification.json",
+      "identity": {
+        "bytes": 2285,
+        "raw_LF": 74,
+        "raw_CR": 0,
+        "sha256": "49c56a74ee044a1b7f790b4130230b2d91ebfe79f0e994e76de5dd5e2c664378",
+        "git_blob": "28ad7f0fe103fbaad70e3a55040d1c75af6640ac"
+      }
+    },
+    {
+      "file": "remote-source-verification.json",
+      "identity": {
+        "bytes": 1342,
+        "raw_LF": 27,
+        "raw_CR": 0,
+        "sha256": "b084701049d83a657bbf2a64849081a83c61bb8824e432bd9a2640c40a1ab96e",
+        "git_blob": "0e86da10ac9c3755fd04f4e5e40feb3ebace80b9"
+      }
+    },
+    {
+      "file": "review-source-pair-reweighting-on-h-scales.md",
+      "identity": {
+        "bytes": 16893,
+        "raw_LF": 173,
+        "raw_CR": 0,
+        "sha256": "a06c64d1c41ba4e5733392a91dab1a927f010ecdba67d00296f888391a9c8006",
+        "git_blob": "bb58815e273133822d55ab751e7d8711dfa902ed"
+      }
+    },
+    {
+      "file": "source-read-scope.json",
+      "identity": {
+        "bytes": 4793,
+        "raw_LF": 113,
+        "raw_CR": 0,
+        "sha256": "ffb2ba4359b34f9c2e4a8403e928167b51272f88c3b158db0d17a923f0dd9190",
+        "git_blob": "5e6c35702d6ac384cd15d087a4307da281eb652a"
+      }
+    },
+    {
+      "file": "sources/initial-gaussian-source-response.md",
+      "identity": {
+        "bytes": 20775,
+        "raw_LF": 303,
+        "raw_CR": 0,
+        "sha256": "64d693ccc44777172d3e1449c64e7a8e40a3f5ad7730210f38c0495f3666316c",
+        "git_blob": "dcce50b03e3d44554820b73cd6cbe53f2b8e82dd"
+      }
+    },
+    {
+      "file": "sources/review-p25-source-localization.md",
+      "identity": {
+        "bytes": 26222,
+        "raw_LF": 194,
+        "raw_CR": 0,
+        "sha256": "f914a6fa318a624f468c65dd024c680165f600f869587ccf3163f1c975c3097c",
+        "git_blob": "d3f1919d789ad76d3a226295dcee45b41470dcda"
+      }
+    },
+    {
+      "file": "verify_pr_review_identities.py",
+      "identity": {
+        "bytes": 1641,
+        "raw_LF": 29,
+        "raw_CR": 0,
+        "sha256": "a020932020ea273c88a0487071087b718cd83791243ca9db0f04bec11141d4f8",
+        "git_blob": "2facaff6d5c1a53bf32740b874f060409535fe6c"
+      }
+    }
+  ],
+  "read_scope": "source-read-scope.json",
+  "independence": "Root PR author; foundation_audit forward lifting contribution; reviewer no candidate derivation/edit. One PR nonauthor review, no new P25 vote.",
+  "immutability": "All listed objects frozen. Any later correction must use a new version/diff/freeze rather than alter this packet."
+}

@@ -1,0 +1,21 @@
+# Bounded read-only intake: original pair versus independent original marginals
+
+2026-10-08 UTC. This is an attribution/read-scope memo. No reverse-moment proof, record-lifting derivation, mathematical checker, or nonauthor review has been performed here. That separation preserves this agent's eligibility to review root's forthcoming candidate.
+
+Within the exact sources and ranges recorded in manifest.json, I did not find an already stated theorem giving uniform reverse moments of dπ/dν for 1<q<2 on the same H/SQ family, or mutual contiguity of their complete record laws after retaining the original conditional-current kernel. This is a bounded absence finding, not a repository-wide priority assertion.
+
+The intended measures are P25's π_R(a,b)=w_a w_b G(a-b)/V, its marginal ρ_R(a)=w_a F_a/V, and ν_R=ρ_R⊗ρ_R. Repeated and ordered marks remain. The following nearby existing statements should keep their own credit and scope.
+
+| Pinned source | Read scope and existing result | Boundary for the proposed continuation |
+| --- | --- | --- |
+| P25 initial-gaussian-source-response, blob dcce50b03e3d44554820b73cd6cbe53f2b8e82dd | Full body. IM9–10 gives T=dν/dπ and its exact Rényi identity; IM13–18 proves the scale-relative exponential lower envelope; IM19–21 gives every fixed finite p moment Eπ T^p on IM-H. IM22–23 controls response mass selected by the initial marks. | The density direction is ν relative to π. No theorem for Eν(dπ/dν)^q was found in this text. Its explicit later-height limitation concerns response selection from later histories; it should not be confused with an already proved identical-kernel whole-record theorem. |
+| Own CIC, blob c6ee9bc1eceb40dfe330f7fa7e90efeeac721cc9 | Full body. CIC8–11 calibrates the same SQ potential and source-pair probabilities in the core, with a two-sided R^-6 bound for core pairs separated by R/4. CIC16 gives bounded initial response on the core; CIC19? remains unpaid. | Bounded source-sector estimates do not constitute the full uncut-Gaussian reverse likelihood moment theorem under consideration. |
+| Peer 3.3.4 SR, blob 4ea05ef25c6de8851f465e191bbe4da0d314fa91 | Raw LF 1–160, SR1–12. Conditional visit switches to two sourced currents sharing k; their independent partner densities are w_x G(x,k)/F_k. Total-count components are preserved by the switch; original color allocation is explicitly replaced. | This auxiliary pair law is not ρ⊗ρ, and the current kernel is changed by switching. Its exact law identity is not the proposed same-kernel lifting. Remaining sections were keyword-scanned only in this task. |
+| Own GLM, blob 711bf6e6c0d8a34be51cda78d0d000bd2599c0d1 | Raw LF 1–40 and 123–147. Positive/inverse likelihood moments and complete countable-output mutual absolute continuity concern an actual Gaussian observation channel relative to pure noise. | Different measure space and likelihood; neither π nor ν is its reference law. |
+| Own Gaussian-source logarithmic comparison, blob 643e6f11dca64694caf0532582f3bb62423025d3 | Opening result/scope, raw LF 1–15. It compares Gaussian-source log-MGF/Binder quantities across scales. | Not an endpoint-pair likelihood theorem. No full proof read is claimed for this deduplication. |
+
+All five remote sources above are pinned to 78f6b73a64659dce9db4ea8d816ecd09305727e4. P25's author-stage header is preserved; its publication/review status is not inferred solely from that historical line. Its existing review was read by root, not by this agent in the present search.
+
+A filename/keyword scan of the local own-unit work also surfaced moving-root/IIC, path source-transport, and Gaussian-channel likelihood notes. These have different laws or local-window scope. The scan and exact local byte identities are logged as leads only; they are not current-remote whole-file audits. Prior complete reads of CI/PT/RC/IB/FE/NB supplied no recalled theorem of the requested pair-contiguity form, but those files were not reread here.
+
+No candidate formulas were supplied to root by this branch. Root should retain credit for any new reverse estimate and complete-record theorem that survives a separate full nonauthor review. The AC author packet is unrelated and remains unchanged.
