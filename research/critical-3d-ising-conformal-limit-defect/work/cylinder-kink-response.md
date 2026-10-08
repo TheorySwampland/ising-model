@@ -4,6 +4,8 @@ Research date: 2026-10-08. A finite free cylinder has a polynomial spectral gap 
 
 All results below concern finite free transverse width. They do not give an infinite-width overlap, a generic fixed-angle ribbon bound, or a continuum displacement normalization.
 
+The later [canonical junction and relocation theorem](junction-relocation.md) identifies normalized physical bridge insertions in infinite width and controls ratios obtained by preserving the local kink transitions. It gives width-uniform displacement-over-gap errors, actual growing-kink full-space limits, and summable interaction for compact-excursion relocation. These relative ratios do not require a positive limit for the individual affinities estimated here.
+
 ## Cylinder and local affinity
 
 Fix a finite nonempty \(W\subset\mathbb Z^2\), write \(A=|W|\), and use free transverse boundary. Let \(K=K_{\rm IR}\ge1\), and put
