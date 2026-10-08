@@ -2,6 +2,20 @@
 
 Audit date: 2026-10-06. Repository snapshot: **f0b3f4bdf6165b10c6b543626709258e0f2dc13d**. Existing research units were read only. This report is an input audit, not a certification of every inherited proof or a solution of the original problem.
 
+## Batch67 source audit: original spectral mass and credited subdeletion closure
+
+[MS](original-component-mass-spectral-mixture.md) uses the exact NW current/posterior identity, the fixed-positive-strength MP theorem, own published GX, and the DE/TE/GE moment packet. The finite-\(R\), all-finite-strength domination, spectral Laplace-law identification, paid third-moment endpoint and all-strength absolute corollary are the new author combination. Its full author source table records actual complete, partial and retained reads. Root's spectral construction, exact third-moment request and all-strength extension are substantive authorship.
+
+[ND](native-subdeletion-output-likelihoods.md) credits GX/DX for the deterministic actual-output comparison. Its additional entrywise two-subdeletion interval, simultaneous original-law envelope, exact first-color native marginal and ordered actual-law passages are separately reconstructed in the [complete nonauthor review](review-native-subdeletion-output-likelihoods.md). Root proposed the subset/native marginal direction; occupied developed the full corollary. Branch's old GX authorship and GE input review are not independent votes on those inputs.
+
+The [MS nonauthor review](review-original-component-mass-spectral-mixture.md) follows the MS freeze; frontier had only published-source preparation before exposure to the new proof. Prior GX and other source roles remain disclosed. Both raw reviews are saved separately before canonical maps; final bindings append to those exact prefixes. Only explicit history and navigation additions distinguish raw/canonical author texts, with full forward/inverse replay and mathematical display identity.
+
+The [DX/SHF intake](../input/batch67-peer-dx-shf-intake.json) gives complete root readings of both new peer mains and complete reviews at 49750f735354bbf8060266fbb64bbda159d47dee. Those results were discovered after batch66 publication; DX's earlier published actual budget overlaps GX and improves the strength order. SHF's deterministic signed/external-target Gaussian estimate improves MP's fixed-strength scope. Neither is retroactively a frozen GX/QL premise; MS uses MP/GX as stated, and ND explicitly adds DX as a later credited input.
+
+The separate [native-capacity intake](../input/batch67-native-capacity-intake.json) preserves occupied's exact research record and identities, including source-specific partial reads. Its GN persistence/bubble and domain-potential combinations are credited existing results, not new independent theorems. Root's full reading of that intake does not convert the investigator's complete source readings into root's. The [Forum archive](../input/forum-reply-batch66.json) contains an actual message and exact readback, reporting already-published batch66 before this batch's adoption.
+
+The [source index](../input/batch67-source-index.json) archives exact raw authors/review prefixes/maps, declared roles and fresh-vs-retained limits. No entire ancestral primary-paper audit, native positive floor, posterior signed-field analogue, or full conformal solution is inferred from these inputs.
+
 ## Batch66 source audit: actual-density composition and a separate finite coefficient
 
 [GX](gaussian-reference-gluing-actual-deletion-likelihoods.md) is authored by branch_energy_audit with root's substantive stronger-channel L4 suggestion and scope work. frontier_intake gives its separate complete nonauthor review after the actual author freeze. That reviewer had prepared the complete published DO491/review277 and GE241/review174 inputs before seeing GX; those preparations did not expose the new gluing proof. Earlier EH/PG/JD author roles are disclosed in the review and are not additional independent votes.

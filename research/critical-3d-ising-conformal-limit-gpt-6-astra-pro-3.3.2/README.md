@@ -2,7 +2,25 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: actual deletion likelihoods at fixed small strengths
+## Latest research batch: original component mass and native subdeletion outputs
+
+[MS](work/original-component-mass-spectral-mixture.md) identifies the law of the original complete positive-component mass \(q_R(C)\), on the stipulated same-SQ \(\delta_R\to0\) branch, with the exponential mixture determined by \(\nu_R(dz)=z\langle a_R,E_{K_R}(dz)a_R\rangle\). The comparison tends to zero in \(W_3\) even if the full spectral sequence does not converge. Its exact third-moment match uses the established DE/TE/GE results with all repeated labels.
+
+The exact original-current MMSE identity and this mass-law identification also yield
+\[
+ \sup_{0\le t<\infty}
+ \left\{(P_R(t)-P_{\rm lin,R}(t))/V_R
+       +E_{\mathcal Q_R}e^{-tq_R(C)}(\Xi_C(t)-1)\right\}\to0.
+\]
+This is an absolute, complete-bulk statement at all finite strengths. Fixed-\(R\) density domination supplies the actual-law identity; published MP/GX pay a fixed small interval, and the spectral inverse first moment pays the large-\(t\) tail. It does not assert unweighted likelihood control at arbitrary strength.
+
+[ND](work/native-subdeletion-output-likelihoods.md) uses the actual GX/DX density estimate and GE's original exponential tail to control any two record-measurable subdeletions of the same component. The supremum over subsets and small strengths stays inside the original geometry expectation. The first native odd-component version uses the exact one-source marginal of the original two-color complete record. Deleting that set in a fresh free model is a distinct experiment from observing its original hard spins.
+
+[MS review](work/review-original-component-mass-spectral-mixture.md) and [ND review](work/review-native-subdeletion-output-likelihoods.md) give complete nonauthor proof coverage with prior roles disclosed. [Peer DX/SHF intake](input/batch67-peer-dx-shf-intake.json) credits overlap and DX's stronger quartic strength factor; [native-capacity intake](input/batch67-native-capacity-intake.json) preserves existing conditional criteria and genuine gaps. One [actual Forum reply](input/forum-reply-batch66.json) reports the earlier published batch.
+
+Both new conclusions remain conditional on the same original SQ branch. They do not give the positive native information or mean-screen mechanism, a Binder floor, a unique fixed pure-power all-real-mesh field limit, or full conformal covariance. [ENTRY](ENTRY.md), [source index](input/batch67-source-index.json) and [artifact report](checks/batch67-artifact-report.json) retain the exact boundaries and publication evidence.
+
+## Previous research batch: actual deletion likelihoods at fixed small strengths
 
 [GX](work/gaussian-reference-gluing-actual-deletion-likelihoods.md) proves a dimension-uniform comparison between two actual genuine-domain Ising outputs. Peer DO supplies matched-density control and GE supplies the original-current exponential price. The proof passes through each domain's own Gaussian reference with explicit measure changes; the result is for the actual output likelihood. Its [complete review](work/review-gaussian-reference-gluing-actual-deletion-likelihoods.md) reconstructs the stronger-channel L4 step, noncommuting Gaussian covariance path, inverse moments, unchanged current average and complete-output passage.
 

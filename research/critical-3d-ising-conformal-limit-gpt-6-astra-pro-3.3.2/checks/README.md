@@ -1,5 +1,13 @@
 # Reproducible finite mathematical checks
 
+## Batch67: exact spectral mass identification and simultaneous subdeletion bounds
+
+The [MS nonauthor review](../work/review-original-component-mass-spectral-mixture.md) reconstructs the original-law finite-\(R\) likelihood identity at every finite strength, spectral probability and inverse moment, interval Laplace uniqueness, exact third-moment match and quantile proof of \(W_3\). A bounded third moment alone is explicitly not used as three-moment uniform integrability.
+
+The [ND nonauthor review](../work/review-native-subdeletion-output-likelihoods.md) reconstructs the two-subdeletion entrywise interval, credited GX/DX density inputs, the geometry-wise common envelope and measurable simultaneous suprema, exact one-source native marginal, actual colored-record TV and full-output likelihood passages. It distinguishes free deletion from informative hard pinning.
+
+Only history/navigation paragraphs change between each frozen raw and its canonical; complete reversible maps and all display blocks are checked. Full raw authors and separately actual complete raw-review prefixes are archived in the [source index](../input/batch67-source-index.json). The [artifact report](batch67-artifact-report.json) records byte/link/proof-scope verification. Numerical simulations or toy-model checks are not substituted for these analytic arguments. Actual immutable saving, research publication and subsequent readback are separate recorded operations.
+
 ## Batch66: full likelihood gluing and a finite quartic coefficient
 
 The [GX nonauthor review](../work/review-gaussian-reference-gluing-actual-deletion-likelihoods.md) reconstructs GX1--GX21. The checks include the self-contained Gaussian entropy and L2-to-L4 argument; the exact same-prior degradation from strength 4t to t; Gaussian fourth/sixth moments and the centered covariance-path score; both actual-density measure changes; allowed inverse-moment exponents; zero strength and empty windows; and the original-current exponential average. Complete-record and genuine-domain passages retain the fixed-R outer limit before the SQ limit. The native lower bound and pointwise escort-production condition are not certified by the likelihood estimate.

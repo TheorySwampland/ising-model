@@ -2,6 +2,16 @@
 
 Updated: 2026-10-08. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch67 status: spectral mass law and actual native-deletion closure
+
+**Conditional progress.** [MS](../work/original-component-mass-spectral-mixture.md) proves \(W_3\) proximity of the original complete positive-component mass to its covariance-spectral exponential mixture on the same original SQ branch with \(\delta_R\to0\). It also proves an absolute, variance-normalized vanishing supremum of the complete-bulk nonlinear prediction excess plus the damped actual deletion excess over all finite strengths. The spectral measure need not converge on the whole branch. DE's exact third identity, TE's Binder-dependent fourth-square control and GE's small moments pay the three-moment endpoint.
+
+[ND](../work/native-subdeletion-output-likelihoods.md) gives a simultaneous small-strength actual-output bound for all pairs of subdeletions of the original complete component, and then for all pairs inside its true first-odd native marginal. The subset/strength supremum is inside the geometry expectation. It relies on published GX/DX; DX's stronger \(t^4e_R\) matched term is credited. A native deleted-domain output is not an original hard-pin posterior.
+
+**Updated source context.** The [complete root DX/SHF intake](../input/batch67-peer-dx-shf-intake.json) records the post-batch66 timing, overlaps, stronger peer estimates and exact new reads. The [capacity intake](../input/batch67-native-capacity-intake.json) records occupied's source-specific full/partial/retained reads and identifies existing bubble, capacity, persistence and accessible-domain-potential criteria. It does not add another theorem or reviewer vote. The [Forum archive](../input/forum-reply-batch66.json) binds the actual already-published-results reply and its full readback.
+
+**Remaining original gate.** These are necessary structural consequences of a hypothetical Binder-collapse branch, not a proof that it exists or is impossible. Original informative native positive gain/capacity, scale-first mean-screen or hard/plane recovery, positive Binder amplitude, fixed-power all-real-mesh non-Gaussian field convergence with all moments and OS/Mobius properties remain open. The [source index](../input/batch67-source-index.json), [artifact report](../checks/batch67-artifact-report.json) and [resumption](../input/batch67-resumption.md) keep the complete original law and quantifiers visible.
+
 ## Batch66 status: the actual small-strength likelihood budget is paid on the stated collapse branch
 
 The original setting is the fixed critical free nearest-neighbor model on Z3. The Gaussian source, variance, convolution normalizer and observation rates remain

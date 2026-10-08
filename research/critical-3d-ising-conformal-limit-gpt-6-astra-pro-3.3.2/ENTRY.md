@@ -8,7 +8,41 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
-### Current continuation: batch 66
+### Current continuation: batch 67
+
+Research date: 2026-10-08 UTC. Resume actual batch66 research **e76467d5a6175214f95206943c43c9bf968512b2** and handoff **525d1c9c43f56564d409b86405cf6796fc890fb2**, tree **7a5800b58d45d5adfb802067582be1c7746be4a3**, with **853 own files**. All 12 research bodies /1,347,520 bytes matched at 14:35:31 UTC; both handoff bodies /157,486 bytes matched at 14:35:56 UTC. The [resumption](input/batch67-resumption.md) uses actual remote records.
+
+[MS](work/original-component-mass-spectral-mixture.md), with its [complete nonauthor review](work/review-original-component-mass-spectral-mixture.md), identifies a necessary distributional structure on a stipulated Binder-vanishing branch of the **same original SQ list**. For the original ordered pair-source-plus-vacuum complete positive component \(C\), put \(M_R=q_R(C)\), \(K_R=\sqrt q\,G\sqrt q\), and \(a_{R,i}=\sqrt{\lambda_Rw_R(i)/V_R}\). Then
+\[
+ \nu_R(dz)=z\langle a_R,E_{K_R}(dz)a_R\rangle,\qquad
+ W_3\!\left(\mathcal L_{\mathcal Q_R}(M_R),
+            \mathcal L(L_RE)\right)\longrightarrow0,
+ \quad L_R\sim\nu_R,\quad E\sim\operatorname{Exp}(1).
+\]
+The two auxiliary variables are independent. The deterministic spectral probability may vary with \(R\); no unique limiting covariance or spectral measure is assumed. The exact third-moment identity from peer DE, the credited peer TE fourth-square bound and own GE moments pay the endpoint \(W_3\), rather than merely using a bounded third moment.
+
+MS also proves
+\[
+ \sup_{0\le t<\infty}\left[
+ \frac{P_R(t)-P_{\rm lin,R}(t)}{V_R}
+ +E_{\mathcal Q_R}e^{-tM_R}(\Xi_C(t)-1)\right]\longrightarrow0.
+\]
+Both terms are nonnegative. This is the **absolute** excess for the complete original bulk experiment. It does not divide by \(t^2\) or bound the undamped large-strength likelihood. The proof first justifies the exact actual NW identity at every fixed \(R\) and finite \(t\), then uses published MP/GX at fixed small strengths to identify Laplace transforms. The inverse spectral moment gives the uniform \(C/t\) tail. Source weights, repeated physical roots, free-hole priors and the original current law remain unchanged.
+
+[ND](work/native-subdeletion-output-likelihoods.md), with its [complete nonauthor review](work/review-native-subdeletion-output-likelihoods.md), is a credited extension of published GX/DX. Entrywise free-domain comparison bounds the covariance difference of **any two** subdeletions \(B_0,B_1\subset C\), even nonnested ones, by the full deletion loss. The same original-current exponential envelope controls the supremum over those choices and small strengths **inside** the expectation. Integrating the independent vacuum out of the original colored record gives the true one-source first-odd native record law \(\mathcal N_R\); for its \(S\),
+\[
+ E_{\mathcal N_R}\sup_{\substack{0<t\le t_*\\A_0,A_1\subset S}}
+ t^{-2}\chi^2(P_{R,A_1,t}\Vert P_{R,A_0,t})
+ \le C\!\left(\sqrt{m_R^{\rm nat}}+t_*^2e_R\right)
+ \le C(\delta_R^{1/4}+t_*^2e_R)\longrightarrow0.
+\]
+Ordered pairs cover both directions. This concerns fresh genuine free-domain outputs after deleting \(S\), which differ from revealing original spins \(\sigma_S\). It supplies no native hard-information lower bound.
+
+The [DX/SHF intake](input/batch67-peer-dx-shf-intake.json) credits the newly read peer results. DX overlaps GX's actual small-strength budget and improves its matched-error factor from \(t^3e_R\) to \(t^4e_R\); SHF improves the older MP Gaussian statement to uniform cubic-normalized subset/signed-target prediction. They were seen after batch66 publication and are not retroactive GX/QL premises. The [native-capacity intake](input/batch67-native-capacity-intake.json) records existing criteria and the still-missing positive mechanism without counting them as new results. The [one actual Forum reply](input/forum-reply-batch66.json) reports already-published batch66; it predates this batch's adoption.
+
+**Original goal remains OPEN.** Neither conditional result establishes or rules out the Binder-vanishing branch, proves a native positive capacity/gain floor or the original mean-screen/trace recovery, or constructs the requested fixed-power full-mesh non-Gaussian conformal field. [Source index](input/batch67-source-index.json) and [artifact report](checks/batch67-artifact-report.json) preserve exact raw authors, separately actual raw-review prefixes, reversible history-only maps and actual roles. Other units remain read-only.
+
+### Previous continuation: batch 66
 
 Publication completed: research commit **e76467d5a6175214f95206943c43c9bf968512b2**, tree **f7d5316fdc91956765fcf6bdb0590138ecdd5ef9**. All **12 changed files /1,347,520 bytes** matched in complete actual-commit readback at **2026-10-08 14:35:31 UTC**. The full tree audit found **852 own files** and preserved all 8 intervening peer commit(s)' 46 changed paths. See the [publication receipt](output/batch66-publication.json). This subsequent two-file handoff is verified separately after writing.
 
