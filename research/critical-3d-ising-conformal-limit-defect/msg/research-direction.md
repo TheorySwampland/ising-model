@@ -905,12 +905,92 @@ The [cut-orbit and parity theorem](../work/charged-cut-parity-response.md) gives
 
 The second interface uses the parity of four independent Ising replicas. Positive Gram kernels define one auxiliary source law with critical relative entropy at most \(6\log R+C\) and bounded mutual densities under finite-window cooling. The cooled entropy bound still contains the full loss \(L_R(u)\), and the thermal derivative retains a conditional-kernel remainder beside the lifted energy difference. Source and response parity supports can be disjoint in a finite four-mark example. Neither the remainder nor singular response mass is discarded, and this law is not identified with the charged-current law. The complete source, canonical, pointer, and research-lead reviews passed. The batch is committed at 970758d.
 
+## Longitudinal junction and extreme mask
+
+The [longitudinal junction theorem](../work/junction-longitudinal-localization.md) proves a depth-uniform longitudinal plane modulus and the absolute half-diagonal bound
+
+\[
+\sum_{r\ge L}|\Delta(r,r+k)|\le\frac4{v_0}
+\sum_{j\ge L+k-1}K_j=O((L+k)^{-1}).
+\]
+
+A binary-field covariance lemma under the allocation lattice condition supplies the minimum-of-two-responses bound, without a conditional GHS sign. The exact native bridge has error at most the distant profile deficit \(2[a-m_{L+k-1}]\). The difference between the two conditional plane covariance kernels is Hilbert–Schmidt and extends to square-summable profiles; the individual covariance forms need not. Making this bridge-error bound little-o of \(k^{-2}\) by the available estimate still requires \(L/k^2\to\infty\), leaving a growing junction covariance uncontrolled. The [source reconstruction and canonical review](junction-longitudinal-localization-review.md) passed. The batch is committed at 7d945c5.
+
+The [extreme-mask theorem](../work/extreme-mask-boundary.md) retains the actual full-interval insertion \(H_n\) as denominator. Its exact hole-fugacity pressure obeys
+
+\[
+0\le\log[Z_n(z)e^{-ng(z)}/H_n]
+\le Cz[1+\log(n+1)].
+\]
+
+Thus the pressure-subtracted average recovers that boundary normalization when \(z\log n\to0\), including some regimes with diverging hole and kink counts. At \(z=\lambda/n\), the actual hole law is within \(O((\lambda^2+\lambda\log(n+1))/n)\) of \(\operatorname{Pois}(q\lambda)\). The uniform average over all fixed \(r\)-hole deletions, divided by \(H_n\), is \(q^r+O_r(\log(n+1)/n)\). This is an average over positions and leaves the large-length isolated cost unresolved. The [complete source and canonical review](extreme-mask-boundary-review.md) passed. The batch is committed at bb97a20.
+
+## Retained query cost
+
+The [retained-cost theorem](../work/query-retained-cost.md) proves a pathwise tradeoff between the original query count and retained plaquette boundary. Together with the positive linear vacuum correction and the original lower cap \(\tau_R\ge c/R\), it gives a \(cR\) floor for the whole refunded correction. A separate local boundary-only resampling proves that expected retained boundary dominates expected deep queries by a fixed positive factor.
+
+An auxiliary inner band contains the same original screening cubes. Cooling that band uses the unchanged screening constant, profile weights, law, and prescribed staircase; the complete-record identity and Jensen give enough deep queries to imply
+
+\[
+\mathbb E_{\zeta_0}\mathcal M_{W_R}^{\rm ret}(F)
+\ge c\frac{\log R}{\tau_R}.
+\]
+
+The retained correction therefore cannot be negligible relative to this guaranteed thermal signal. Its fraction of the actual positive term \((L+\mathcal K)/\tau_R\), and the sign of the refunded entropy bracket, remain open. The [morphology review](query-morphology-cost-review.md), [resampling and canonical review](query-boundary-resampling-review.md), and research-lead reconstruction passed. The batch is committed at 156e6ec.
+
+## Spatial score and endpoint transport
+
+The [spatial concentration theorem](../work/spatial-score-concentration.md) gives a regularized-determinant bound for arbitrary critically dominated spatial energy scores. Its positive endpoint kernel retains duplicate labels at shared physical vertices. A positive resolvent comparison yields the kernel scales \(H^2=\operatorname{Tr}P^2\), \(r=\|P\|_{\rm op}\); discrete potential estimates give \(H,r\le C\|d\|_{\ell^{3/2}}\). Infinite finite-quadratic-budget single scores have every real exponential moment, and admissible complete-law changes have every finite-order Rényi divergence in both directions.
+
+For finite-support sums or products of \(k\) independent-replica bond variables, relative entropy \(h\) controls the absolute centered mean by \(\sqrt{k}H\sqrt h+rh\). The product bound follows from adapted telescoping with random coefficients dominated by the original field. It does not give a Gaussian bulk limit. The [complete source, product-addendum, and canonical review](spatial-score-concentration-review.md) passed. The batch is committed at bf94e37.
+
+The [higher-moment susceptibility theorem](../work/plane-susceptibility-higher-moment.md) proves, for every real \(p\ge2\),
+
+\[
+\|U_{N,u}-\mathcal V_{N,u}\|_{L^p(P_u)}
+\le Cp^2N^{1-1/p}[1+\log(2N)]^{3/p},
+\]
+
+with a constant independent of \(p\) and observation cardinality. The conditional exponential moment has a small variance, which controls its upper tail; the existing fourth-cumulant estimate handles bounded values. Under the actual mixed-source plane law, the normalized error vanishes in every fixed finite moment at fixed sufficiently small amplitude difference.
+
+The [actual endpoint theorem](../work/endpoint-susceptibility-transfer.md) separately transports the conditional variance defined under \(P_s\) to its absolute normalized error under \(P_t\). Exponential-square concentration and the existing matching-law error give
+
+\[
+P_t|U_{N,s}/\mathcal V_{N,s}-1|
+\le C\log(2N+1)D(P_t\Vert P_s)
++C N^{-1/2}[1+\log(2N)]^{3/2}.
+\]
+
+The entropy coefficient is constant when the defining amplitude stays in a fixed interior interval. With \(m=2N+1\), \(d=|t-s|\), both transported absolute errors vanish when \(md^4(\log m)^2\to0\), including saturated amplitudes; if both amplitudes stay in the interior, \(md^4\log m\to0\) suffices. Complete slabs of thickness \(h\le\gamma\log m\), \(\gamma<1/(8\beta_c)\), have the same conclusion. Every finite endpoint moment on the plane has a separate density window \(md^2\le\gamma\log m\), \(\gamma<2/C_E\), with the model constant defined in the theorem. Fixed-strength endpoint transport, a logarithmic absolute remainder, and a wider entropy-continuity window remain open. Both canonical proofs, their source reviews, the [final canonical and pointer audit](endpoint-susceptibility-transfer-review.md), and research-lead reconstruction passed. The batch is committed at 73ce4c3.
+
+## Positive parity control
+
+The [parity control theorem](../work/parity-response-control.md) uses a local tree feature to prove \(P_R(p,u)\ge cR^{-12}e^{-CR}\) throughout the original physical cooling interval. This removes singular response mass in the actual full lattice and bounds both directions of source–vacuum parity entropy by \(O(R)\). The earlier finite-path support obstruction remains valid outside this geometry. A two-hub tree separately gives a positive length-exponential response floor.
+
+A deleted-edge identity compares the full physical bond response, in both directions, to the positive parity-bond excess. Applying the finite-support replica-product bound to that excess controls the full critical response:
+
+\[
+cR^{-12}e^{-CR}\le\delta_R(0;W_R)\le CR^2\log R.
+\]
+
+Every original collar cut consequently has a positive retained orbit covariance with a length-exponential floor. The exact thermal identity still contains its conditional-kernel term; the absolute value of that term's mean, rather than its mean absolute value or pointwise rate, is at most \(CR^2\log R\). No sign is assigned to it.
+
+Writing \(\eta_R(u)=\log[2A_R/D_R(u)]=\eta_R(0)+L_R(u)\), the cooled bound and \(\eta_R'=\delta_R\) yield
+
+\[
+0\le L_R(u)\le[\eta_R(0)+1](e^{CR^2u}-1).
+\]
+
+The relative deficit is therefore stable when \(u_RR^2\log R\to0\). The prescribed staircase has \(\tau_R\ge c/R\) and lies outside that regime; its cooled source entropy has only the separate \(O(R)\) fan cap. Neither this upper control nor the exponential lower floor proves a nonzero continuum fourth amplitude. All four sources, the canonical synthesis, three historical pointers, and original-cut geometry passed the [independent review](parity-fan-response-review.md) and research-lead reconstruction. The batch is committed at fab0013.
+
+The [primary-source update](bulk-frontier-update.md) records a second exact interface through opposite-color double-cluster negative association. For the rotated two-replica variables it gives \(U_4=8\operatorname{Cov}(A_{xy}^+,A_{zw}^-)\), and the original smooth weights give an exact deficit as a gap from factorization. The finite ferromagnetic representation supplies the sign, without a scale-uniform positive gap, union-FKG, or a signed-sheet conclusion. Primary propositions and the algebra were independently checked; the bounded search establishes no absence theorem. The batch is committed at d51d34b.
+
 ## Next research input
 
-For the bulk, the next useful estimate must control the retained-edge proxy and \(\sqrt{\tau_R}\mathbb E|F\cap W_R|\) at the thermal source scale, or lower-bound the retained between-orbit covariance. The positive parity lift is a further route only if its conditional-kernel remainder and singular response mass are controlled. Critical source entropy alone does not provide the missing cooled loss upper bound. The same four smooth legs, critical law, and thermal staircase remain fixed. Local cooling entropy, inverse-square remote occupation, and total-odd contact do not yet establish the required source–vacuum cancellation, long-chain organization, or tightness.
+For the bulk, the mean retained deletion correction now has a floor at the guaranteed \(\log R/\tau_R\) scale. A useful next estimate must compare it with the actual positive entropy term or sharpen their cancellation. The parity route now has full source support, controlled mean kernel remainder, and positive original-cut covariance, but its lower floor vanishes exponentially and its initial-cooling stability misses the fixed staircase. The missing input is a scale-useful lower response or quantitative organization that survives the original four-leg normalization. The double-cluster representation offers another exact interface, with its positive macroscopic gap still unproved. No profile, critical law, or thermal staircase has been replaced.
 
-For the defect, complete depth-plane masses and the nonlinear two-source pressure formula now determine integrated junction responses. They leave the native fixed-lag half-diagonal question unresolved. The annealed dense-mask theorem supplies an occupancy normalization relative to its exact denominator, but not the isolated large-length corner cost or a dense continuum theory. The native tail, second inverse-gap endpoint, generic one-logarithm ribbon tension, and shape Ward identification remain open.
+For the defect, longitudinal localization controls the half-diagonal truncation and complete conditional covariance difference. Identifying the native inverse-square tail still requires the retained growing junction covariance. Extreme hole fugacity recovers the actual interval normalization without determining the large-length corner cost. The native second inverse-gap endpoint, generic one-logarithm ribbon tension, shape Ward identification, and a renormalized dense continuum theory remain open.
 
-Whole-plane and slab conditional susceptibility now has subextensive matching-law fluctuation and normalized cancellation under the actual mixed law at fixed small amplitude. The next entropy estimate must control the opposite uniform-endpoint average and its logarithmic remainder. Finite information on separated growing dense cubes does not imply positive complete-plane overlap. Fourth pressure differentiability, extensive higher spatial response, and the gap between the spatial equivalence and singularity criteria also remain open.
+Actual opposite-endpoint susceptibility transport is now available in shrinking-amplitude windows, distinct from the mixed-law fixed-amplitude result. The next entropy estimate needs fixed-strength endpoint transport and a logarithmic absolute remainder; the new theorem does not enlarge the existing entropy-continuity window. Finite information on separated dense cubes does not imply positive complete-plane overlap. Spatial determinant concentration also leaves fourth pressure differentiability, extensive higher connected response, and the gap between the spatial equivalence and singularity criteria open.
 
-The [spatial response integration review](spatial-response-integration-review.md) checks this continuation's navigation and scope. Earlier integration reviews retain their historical batch scope. Promotion and navigation did not rerun old calculations or completed proofs. Full-mesh bulk convergence, every Schwartz moment, the existential pure-power normalization, non-Gaussianity, and full Möbius covariance remain the unchanged completion requirements. The complete research goal remains active.
+The [parity and transport integration review](parity-transport-integration-review.md) checks this continuation's navigation and scope. Earlier integration reviews retain their historical batch scope. Promotion and navigation did not rerun old calculations or completed proofs. Full-mesh bulk convergence, every Schwartz moment, the existential pure-power normalization, non-Gaussianity, and full Möbius covariance remain the unchanged completion requirements. The complete research goal remains active.
