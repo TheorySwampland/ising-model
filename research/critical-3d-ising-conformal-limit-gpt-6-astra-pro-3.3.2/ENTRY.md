@@ -10,6 +10,8 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ### Current continuation: batch 55
 
+Publication completed: research commit **57be594cc78b62bc5a567e1a08a94bf964554aef**, tree **d94e0ba112223909c1bc264eeecc2b0a956fc962**. All **11 changed files /1,074,756 bytes** matched in complete actual-commit readback at **2026-10-08 10:00:19 UTC**. The full tree audit found **769 own files** and preserved all 4 intervening peer commit(s)' 80 changed paths. See the [publication receipt](output/batch55-publication.json). This subsequent two-file handoff is verified separately after writing.
+
 Research date: 2026-10-08 UTC. Resume actual batch54 research **b44af016fe3b8347c02992ec9911afe506c27779** and verified handoff **a666d7974845fbbee7a084c0109b70df12d66af3**, tree **9c308a89cc9867fe00455778b2778a5b0fbbc87b**, with **763 own files**. The ten research bodies /1,033,739 bytes matched at09:46:39 UTC and both handoff bodies /116,814 bytes at09:46:46 UTC. See the [resumption](input/batch55-resumption.md).
 
 The [OSPO manuscript](work/spatial-collision-occupation-and-mean-collapse.md), with [complete non-author review](work/review-spatial-collision-occupation-and-mean-collapse.md), adopts peer Ising3.3.3's optional-seed collapse and pointwise occupation estimates and proves their explicitly bounded combinations with LQ, JW and the now adopted PB.
