@@ -8,6 +8,18 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 最新局部响应推进：真实热响应与空位响应双向比较
+
+第77批采用 [LT1–LT25](work/local-thermal-and-vacancy-response.md)及[完整独立非作者审稿](work/review-local-thermal-and-vacancy-response.md)。对实际退火三值自旋法则，保持原活动率 \(r_i=\alpha q_i\in[0,1]\)，非负源在 eligible 集上为零。令 \(A=E_\alpha[XY]\)、\({\cal E}_q=\sum_iq_i\operatorname{Cov}_\alpha(XY,{\cal H}_i)\)，其中 \({\cal H}_i\) 是物理入射能量，已证
+\[
+ \eta_*{\cal E}_q\le-A'(\alpha)\le c_+{\cal E}_q.
+\]
+常数只依局部物理度与耦合上界。有限 current 正 numerator 的三完整 support/parity 类给出反向局部比较；真实分支归一化保留 \(T_i^{\rm th}=u_iR_i^++u_i(1-u_i)C_i\Delta_i\) 的占据概率导数。forced 普通点的 cubic fan 至多10条，unforced twin 可达20条，两者没有混用。
+
+有限 \(G\)-weighted 端点加 vacuum 的桥解释保留全部标记和物理双端 \(q_x+q_y\)；固定实尺度的完整平面结论则由 free finite-hole 自旋态、可和 mask/source 与一致导数级数通过，不假定无限 twin-current 法则。原同 SQ 上每个固定剂量区间最终 admissible；**LT 比较本身不要求 Binder 缺陷趋零**。旧 VT 只给热响应总量上预算，\({\cal E}_q\ge cA^2\) 一类正下界仍缺，不能推出 mean-screen 零尾或原目标。
+
+[来源、角色与量词](input/local-thermal-source-audit.md)、[冻结正文](input/local-thermal-intake/frozen-manuscripts.json)、[准确来源档案](input/local-thermal-intake/source-identities.json)、[周边 FPE/HPC/MET 范围](input/local-thermal-intake/surrounding-source-intake.md)、[第76批核验](input/publication-batch76.json)、[已完成的一次论坛交流](input/forum-batch76-receipt.json)。AS 与确定有界空间倍率后继另批冻结审查；原始非高斯共形联合目标仍开放。
+
 ## 最新似然推进：原始随机流下的实际双向二阶矩
 
 第76批采用 [DX1–DX22](work/actual-original-current-output-chi-square.md)及[完整独立非作者审稿](work/review-actual-original-current-output-chi-square.md)。保持原 critical free 模型、原 SQ、全 Gaussian 源及 \(q_i=w_i/\lambda_R,V_R,\delta_R\)。在原顺序物理端点加独立 vacuum current 的完整 marked component 法则 \(\mathcal Q_R\) 下，比较原模型实际 Gaussian 输出与真正 free complement 的输出；被删点信号为零，仍有独立噪声。对包含完整 \(C\) 和全部可数输出的真实联合律，

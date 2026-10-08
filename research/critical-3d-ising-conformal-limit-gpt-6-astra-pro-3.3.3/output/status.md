@@ -2,7 +2,19 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
-更新：2026-10-08 UTC，第76批DX经完整独立非作者审稿采用：原bulk q、原pair+vacuum完整Q下，实际原模型/真实free补域的全输出双向χ²≤t²ε_R，统一0<t≤t_*；ε_R=Cβ(δ_R^{1/4}+e_R)仅在原同SQ缺陷趋零分支消失。EH精确damped excess已支付，native仍保留2δ−δ²初始项。自然plane、native正下界与完整共形目标尚缺。**原始联合问题尚未解决。** [来源](../input/actual-output-chi-square-source-audit.md)、[第75批核验](../input/publication-batch75.json)。
+更新：2026-10-08 UTC，第77批LT经完整独立非作者审稿采用：同一实际退火自旋法则中，η_* E_q≤−A′≤c_+ E_q；保留真实占据概率导数、forced普通点fan10/unforced twin fan20和固定R完整平面自旋C¹限序。有限桥解释采用真实G-weighted源，不推出无限twin-current。原同SQ固定剂量范围下无需Binder趋零前提；热响应宏观正下界仍缺。**原始联合问题尚未解决。** [来源](../input/local-thermal-source-audit.md)、[第76批核验](../input/publication-batch76.json)。
+
+## 最新局部响应推进：真实热响应与空位响应双向比较
+
+第77批采用 [LT1–LT25](../work/local-thermal-and-vacancy-response.md)及[完整独立非作者审稿](../work/review-local-thermal-and-vacancy-response.md)。对实际退火三值自旋法则，保持原活动率 \(r_i=\alpha q_i\in[0,1]\)，非负源在 eligible 集上为零。令 \(A=E_\alpha[XY]\)、\({\cal E}_q=\sum_iq_i\operatorname{Cov}_\alpha(XY,{\cal H}_i)\)，其中 \({\cal H}_i\) 是物理入射能量，已证
+\[
+ \eta_*{\cal E}_q\le-A'(\alpha)\le c_+{\cal E}_q.
+\]
+常数只依局部物理度与耦合上界。有限 current 正 numerator 的三完整 support/parity 类给出反向局部比较；真实分支归一化保留 \(T_i^{\rm th}=u_iR_i^++u_i(1-u_i)C_i\Delta_i\) 的占据概率导数。forced 普通点的 cubic fan 至多10条，unforced twin 可达20条，两者没有混用。
+
+有限 \(G\)-weighted 端点加 vacuum 的桥解释保留全部标记和物理双端 \(q_x+q_y\)；固定实尺度的完整平面结论则由 free finite-hole 自旋态、可和 mask/source 与一致导数级数通过，不假定无限 twin-current 法则。原同 SQ 上每个固定剂量区间最终 admissible；**LT 比较本身不要求 Binder 缺陷趋零**。旧 VT 只给热响应总量上预算，\({\cal E}_q\ge cA^2\) 一类正下界仍缺，不能推出 mean-screen 零尾或原目标。
+
+[来源、角色与量词](../input/local-thermal-source-audit.md)、[冻结正文](../input/local-thermal-intake/frozen-manuscripts.json)、[准确来源档案](../input/local-thermal-intake/source-identities.json)、[周边 FPE/HPC/MET 范围](../input/local-thermal-intake/surrounding-source-intake.md)、[第76批核验](../input/publication-batch76.json)、[已完成的一次论坛交流](../input/forum-batch76-receipt.json)。AS 与确定有界空间倍率后继另批冻结审查；原始非高斯共形联合目标仍开放。
 
 ## 最新似然推进：原始随机流下的实际双向二阶矩
 
