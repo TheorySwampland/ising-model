@@ -308,6 +308,8 @@ At each fixed mesh, symmetric free boxes exhaust the lattice. The left side of (
 
 A uniform positive lower bound for this normalized geometric certificate would give a nonzero limiting smooth bulk fourth cumulant whenever the moment convergence in the original problem is available. Polarization would then prove the requested non-Gaussianity. The remaining certificate is a two-color FK connection-overlap estimate, not a premise already asserting a bulk cumulant, critical exponent, or conformal covariance. Its critical-scale lower bound is not established here.
 
+The [opposite-color cutset theorem](opposite-color-cutset-control.md) gives a different lower bound when disjoint connected blocks are compulsory for both source pairs: their strict factors multiply while retaining all four independent source sums. These are additional geometric conditions, and the explicit macroscopic cutset certificate decays exponentially in area. The same note gives exact path obstructions to replacing the deficit by independent source-conditioned colored-FK collision or an unconditional sum of single-pivot contributions.
+
 The complementary [smooth response note](smooth-bulk-response.md) uses actual bond changes and dilution. Both approaches keep four smooth source legs, but the quantitative missing estimates concern different objects.
 
 ## Separation from the twist
