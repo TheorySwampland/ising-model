@@ -10,6 +10,8 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ### Current continuation: batch 54
 
+Publication completed: research commit **b44af016fe3b8347c02992ec9911afe506c27779**, tree **74468a7f5e13a99d5e62b57f9618a1d9f97eae02**. All **10 changed files /1,033,739 bytes** matched in complete actual-commit readback at **2026-10-08 09:46:39 UTC**. The full tree audit found **762 own files** and preserved all 2 intervening peer commit(s)' 37 changed paths. See the [publication receipt](output/batch54-publication.json). This subsequent two-file handoff is verified separately after writing.
+
 Research date: 2026-10-08 UTC. Resume actual batch53 research **21dfbde27a959462a91b2f15c9fc328b396e76f4** and verified handoff **c553504985be857c390ae838b77df12beacf0d40**, tree **ee1a1eb71c63c0cc6ef92a4239f0a5a4b40a4a43**, with **757 own files**. All ten research bodies /1,042,043 bytes matched at09:34:32 UTC and both handoff bodies /109,454 bytes at09:36:28 UTC. See the [resumption](input/batch54-resumption.md).
 
 The [ST proof](work/soft-two-port-prediction-cell-trees.md), with [complete non-author review](work/review-soft-two-port-prediction-cell-trees.md), extends the sharp finite reverse prediction bound from trees of two-terminal cells to trees of cells with at most THREE designated junctions. The root and every observed vertex must be junctions. The pre-existing arbitrary-graph two-HARD-target theorem remains credited to peer RT18.
