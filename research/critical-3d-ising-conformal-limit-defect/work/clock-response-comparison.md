@@ -432,6 +432,8 @@ At the homogeneous reference \(J_e=\beta_c\), equation (4) has a uniform local c
 
 The estimates do not supply that macroscopic derivative lower bound, prevent screening by depletion, or establish a continuum non-Gaussian limit. In particular, the local current-intensity estimate is distinct from a spatial occupation or escape estimate.
 
+The [positive parity representation](charged-cut-parity-response.md#common-parity-kernel) gives normalized nonnegative source and bond-response kernels under one actual four-Ising parity law. The resulting auxiliary source law has critical entropy at most \(6\log R+C\) and a bounded finite-window cooling likelihood. Its bond response can have mass where the source kernel vanishes, and its exact thermal derivative retains a separate conditional-kernel term alongside energy transport. Neither that singular mass nor the remainder is removed by the source entropy bound; the cooled entropy estimate also retains the full thermal loss.
+
 ## Review
 
 The derivative and deletion derivations were independently audited in [the derivative review](../msg/clock-derivative-bound-review.md) and [the bond-response review](../msg/four-leg-bond-response-review.md). The [synthesis review](../msg/clock-response-comparison-review.md) audits the final canonical file and the all-order response derivation. Detailed source notes record [the derivative](../msg/clock-derivative-bound.md), [the deletion](../msg/four-leg-bond-response.md), and [the higher response](../msg/clock-higher-response-bound.md). No finite scan or general-order literature claim is used.
