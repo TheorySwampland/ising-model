@@ -8,7 +8,33 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
-### Current continuation: batch 56
+### Current continuation: batch 57
+
+Research date:2026-10-08 UTC. Resume actual batch56 research **0a9df313aacfda9d7b0c33f9e1f9020dff732ab5** and verified handoff **1f9da3558686d2141e0c38dce592ccc88487bdb6**, tree **18b7cc889103c11dfd06c9b524ddce50ee330dd3**, with **776 own files**. The ten research bodies /1,094,127 bytes matched at10:08:58 UTC and both handoff bodies /117,491 bytes at10:10:23 UTC. An intervening peer331 publication was preserved in that handoff; its ten changed paths and unchanged guides are recorded in the [resumption](input/batch57-resumption.md) and source index.
+
+The [PM manuscript](work/plane-window-pair-current-laws.md) and [complete non-author review](work/review-plane-window-pair-current-laws.md) publish a mixed-source plane interface with the earlier GP/SQ/unit2 capture results explicitly credited.
+
+The finite original mixed pair-source-plus-vacuum law is normalized by \(C_{fh}=\langle X_fX_h\rangle>0\). Its exact mass-square formula retains the product of the two potential losses on the SAME genuinely deleted graph:
+\[
+ C_{fh}E M_g^2
+ =\sum_{z,w}g_zg_wG_{zw}[F_f(z)F_h(w)+F_h(z)F_f(w)]
+ -\sum_{z,w}g_zg_w E_w^{00}[(F_f(z)-F_f^A(z))(F_h(z)-F_h^A(z))].
+\]
+All physical and query repeats are retained. The resulting upper bound is the integrated existing SQ16 two-hit estimate; it is not a new general two-hit inequality.
+
+On the same prescribed SQ radii, full-Gaussian self, positive-half Gaussian self and reflected cross-source laws each have a positive-probability window with patch mass at least \(c\chi_R/R\) and full weighted plane mass at most \(C\chi_R/R\). Their source normalizers are separately controlled. The full-Gaussian patch mean/quantile are existing GP results; the cross lower quantile also follows from earlier SQ/unit2 positive-mixture arguments. This manuscript records the exact mixed remainder, the weighted whole-plane and half-SELF-source applications, and an alternative finite-reflection cross-normalizer proof.
+
+For a finite reflected graph and its entire separating plane, the exact cross-source hard-minus-erasure gap is
+\[
+ C_\times E_{Q_\times}[\eta_C\Xi_C],
+ \qquad \Xi_C=1+\chi^2(P_{\rm deleted\ output}\Vert P_{\rm original\ output}).
+\]
+It is bounded above by RPE's expected free covariance in the actual vertex-deleted graph. The negative avoided-whole-plane term vanishes because every cross component must meet that plane; this does not apply to a patch or self-source law.
+
+
+The [source archive](input/batch57-plane-source-archive.json) preserves the two earlier RPE/PS intakes and the unchanged postfreeze overlap finding. Their actual reading history is not moved before the raw freeze. The scale-first small-mass tail, real likelihood control, random-deletion screen, actual native energy and full non-Gaussian conformal-limit target remain **OPEN**.
+
+### Previous continuation: batch 56
 
 Publication completed: research commit **0a9df313aacfda9d7b0c33f9e1f9020dff732ab5**, tree **16939e09da2e76070f704fd2518d694269230ab7**. All **10 changed files /1,094,127 bytes** matched in complete actual-commit readback at **2026-10-08 10:08:58 UTC**. The full tree audit found **775 own files** and preserved all 0 intervening peer commit(s)' 0 changed paths. See the [publication receipt](output/batch56-publication.json). This subsequent two-file handoff is verified separately after writing.
 

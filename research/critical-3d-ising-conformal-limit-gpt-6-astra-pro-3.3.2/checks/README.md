@@ -1,5 +1,17 @@
 # Reproducible finite mathematical checks
 
+## Batch57: mixed second-moment remainder and corrected provenance
+
+The [PM proof](../work/plane-window-pair-current-laws.md) and [complete non-author review](../work/review-plane-window-pair-current-laws.md) retain all16 display blocks/PM1--PM16. Eight precise prose/history replacements at raw lines3,5,60,108,166,230,251,253 give complete forward/inverse equality. Earlier-result qualifications appear in the opening, PM5, full-Gaussian/window discussion and expanded source section.
+
+Actual raw1d3d46d022b0115729599dcd89c45ac331d66217:24128B/253LF; final canonicaldf883030be6686848285b9ac46799034ffb0faf9:30845B/271LF; final map8680a5e6004977db3519c08fe573af1f3d35291a:22209B/230LF; final review28f89e938e66298241e02c25ab9095b05adbf60b:36720B/163LF. The unchanged30785B/139LF prefix is separately actual0ff78751e4693f13892e43ccb28f65de978866e7.
+
+The earlier actual canonicalbecc6241abb4cf16c26b0dea7b4fd1b61457c8bd and map9e078a00d2bb8740e652e31da3c1d6825e4329db were never path/ref-published. The reviewer caught a prose splice before PM14; only its final introductory clause was moved within line166. Both histories are preserved in the source index, and no display changed.
+
+The review reconstructs all mixed normalizers and diagonal terms, the genuine product-loss remainder, the plane trial for cross covariance, fixed-R summable source/component passage, and the exact likelihood direction. It independently read the complete postfreeze mathematical sources and confirmed that full Gaussian capture and the two-hit upper bound are already known. It did not promote finite record TV to likelihood-square uniform integrability.
+
+The actual source archive contains three full unchanged texts; their computed component Git identities are not separately actual blobs. Root fully read PM/raw review and the105LF overlap report, not every source or both older RPE/PS intakes. No numerical or current-cutoff replay was used. Publication and subsequent handoff checks are separate completed-after-write records.
+
 ## Batch56: exact affine fibers, both obstructions and the remaining mean criterion
 
 The [AF proof](../work/affine-native-component-block-penalties.md) and [complete non-author review](../work/review-affine-native-component-block-penalties.md) retain all22 displays and tagsAF1--AF20. Two exact provenance/history additions at raw lines3,279 give complete forward/inverse equality; all other text is unchanged.

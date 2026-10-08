@@ -2,6 +2,30 @@
 
 Updated: 2026-10-08. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch57 status: a precise plane likelihood interface, with the screen still open
+
+The [PM manuscript](../work/plane-window-pair-current-laws.md) and [complete non-author review](../work/review-plane-window-pair-current-laws.md) explicitly preserve prior ownership of the full-Gaussian plane mean/quantile and the inherited two-hit upper inequality.
+
+The finite original mixed pair-source-plus-vacuum law is normalized by \(C_{fh}=\langle X_fX_h\rangle>0\). Its exact mass-square formula retains the product of the two potential losses on the SAME genuinely deleted graph:
+\[
+ C_{fh}E M_g^2
+ =\sum_{z,w}g_zg_wG_{zw}[F_f(z)F_h(w)+F_h(z)F_f(w)]
+ -\sum_{z,w}g_zg_w E_w^{00}[(F_f(z)-F_f^A(z))(F_h(z)-F_h^A(z))].
+\]
+All physical and query repeats are retained. The resulting upper bound is the integrated existing SQ16 two-hit estimate; it is not a new general two-hit inequality.
+
+On the same prescribed SQ radii, full-Gaussian self, positive-half Gaussian self and reflected cross-source laws each have a positive-probability window with patch mass at least \(c\chi_R/R\) and full weighted plane mass at most \(C\chi_R/R\). Their source normalizers are separately controlled. The full-Gaussian patch mean/quantile are existing GP results; the cross lower quantile also follows from earlier SQ/unit2 positive-mixture arguments. This manuscript records the exact mixed remainder, the weighted whole-plane and half-SELF-source applications, and an alternative finite-reflection cross-normalizer proof.
+
+For a finite reflected graph and its entire separating plane, the exact cross-source hard-minus-erasure gap is
+\[
+ C_\times E_{Q_\times}[\eta_C\Xi_C],
+ \qquad \Xi_C=1+\chi^2(P_{\rm deleted\ output}\Vert P_{\rm original\ output}).
+\]
+It is bounded above by RPE's expected free covariance in the actual vertex-deleted graph. The negative avoided-whole-plane term vanishes because every cross component must meet that plane; this does not apply to a patch or self-source law.
+
+
+The fixed positive mass window does not remove a limiting zero atom, control \(\Xi_C\), or show that the screen vanishes when scale is taken before strength. PS's local response is evaluated in actual random deleted domains; original-law occupation is not a lower bound on that response. Neither total-odd nor first-native plane mass follows from this nonsmooth observer. The open native, Binder and original conformal-limit goals remain unchanged.
+
 ## Batch56 status: exact native averaging, with its critical lower budget still open
 
 The [AF manuscript](../work/affine-native-component-block-penalties.md) and [complete non-author review](../work/review-affine-native-component-block-penalties.md) settle a finite structural comparison and isolate the actual remaining averaged quantity.

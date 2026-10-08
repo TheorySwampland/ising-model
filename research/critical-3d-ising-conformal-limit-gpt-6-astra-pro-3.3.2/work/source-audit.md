@@ -2,6 +2,20 @@
 
 Audit date: 2026-10-06. Repository snapshot: **f0b3f4bdf6165b10c6b543626709258e0f2dc13d**. Existing research units were read only. This report is an input audit, not a certification of every inherited proof or a solution of the original problem.
 
+## Batch57 source audit: earlier Gaussian capture and the actual mixed likelihood law
+
+The [PM manuscript](plane-window-pair-current-laws.md) has a [complete non-author review](review-plane-window-pair-current-laws.md). Occupied_proof_review and root are author/direction contributors; branch_energy_audit reconstructed PM independently, with its prior DS and PQ roles disclosed. Its earlier-input participation is not another independent vote on those inputs.
+
+The final actual raw/canonical/map/review identities, complete frozen raw, actual139LF review prefix, actual source archive and both canonical preparation histories are in the [source index](../input/batch57-source-index.json). Final canonicaldf883030be6686848285b9ac46799034ffb0faf9 and map8680a5e6004977db3519c08fe573af1f3d35291a were fully read back at10:14:18 UTC; final review28f89e938e66298241e02c25ab9095b05adbf60b was fully read back at10:17:52 UTC. Its exact prefix0ff78751e4693f13892e43ccb28f65de978866e7 was separately actual at10:00:24 UTC.
+
+The [actual source archive](../input/batch57-plane-source-archive.json), e24b13d86777f2857e2c30a1821a00446c708587,45534B/78LF,SHA-256 eddb1d7ea36288522e32853b5511f0e5bafebb48aec3b685636f629be2fdb3ea, preserves three complete unchanged reports: RPE115LF, PS79LF and the postfreeze overlap105LF. Their individual Git-style identities were computed, not separately stored. The exact original freeze histories are retained without invented timestamps.
+
+The author and reviewer fully read peer334 GP201/review205 at51ea0d8c3636658305fb05c16408190c48a5e922, unit2 plane-clearing499/review141 at240b360649f468716071ad53cf954038372e038c, and SQ245. The reviewer additionally bound SQ's path at8da58aa6c594e7e3999ab5d0dd57234a5d518b85. GP6/8 already gives the full Gaussian contact mean at all real source scales; GP11/12 gives its selected-scale positive quantile. SQ16's existing upper inequality contracts to PM5, and SQ/unit2 already supplies cross-block contact and positive-mixture capture. The same-SQ quadratic scope is not upgraded to all real scales.
+
+RPE236/review287, PS164/review141, the retained CL264 and HP474 supply their exact finite/reflection/deletion interfaces. The review's eleven actual path checks and its fresh versus retained ranges are stated in full; no new whole QT, DSS or ADC primary proof audit is asserted. Root read full PM/raw review and the complete overlap report, while the two earlier intake bodies and all their sources keep their separate author/reviewer reading depth. The older Forum comment was a navigation trigger, not a new proof or a new message by this batch.
+
+Eight provenance additions resolve the initial attribution issue. The reviewer also caught one sentence-to-display splice; its corrected line166 is the only difference between two actual canonical preparation objects. Frozen raw, review prefix and source reports stay unchanged. Later NW/AF combinations and new native thermal work are separate research and are not inserted retrospectively. The original non-Gaussian conformal-limit target remains open.
+
 ## Batch56 source audit: direct affine counting and a scoped original-law criterion
 
 The [AF manuscript](affine-native-component-block-penalties.md) has a [complete non-author review](review-affine-native-component-block-penalties.md). Branch_energy_audit authored the block/cactus development; root supplied the substantive single-block ladder and direction; occupied_proof_review reconstructed the full AF proof independently. Its earlier PQ/CF authorship is disclosed and is not an additional independent review of those inputs.

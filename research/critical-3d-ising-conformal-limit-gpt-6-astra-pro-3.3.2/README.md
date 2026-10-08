@@ -2,7 +2,31 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: original native parity and exact block penalties
+## Latest research batch: mixed source plane windows and the exact cross likelihood
+
+Batch57 publishes [PM](work/plane-window-pair-current-laws.md) and its [complete non-author review](work/review-plane-window-pair-current-laws.md). The full Gaussian plane capture is explicitly identified as prior GP/SQ/unit2 work; PM's source normalization, mixed loss and finite reflected likelihood combinations retain their precise scope.
+
+The finite original mixed pair-source-plus-vacuum law is normalized by \(C_{fh}=\langle X_fX_h\rangle>0\). Its exact mass-square formula retains the product of the two potential losses on the SAME genuinely deleted graph:
+\[
+ C_{fh}E M_g^2
+ =\sum_{z,w}g_zg_wG_{zw}[F_f(z)F_h(w)+F_h(z)F_f(w)]
+ -\sum_{z,w}g_zg_w E_w^{00}[(F_f(z)-F_f^A(z))(F_h(z)-F_h^A(z))].
+\]
+All physical and query repeats are retained. The resulting upper bound is the integrated existing SQ16 two-hit estimate; it is not a new general two-hit inequality.
+
+On the same prescribed SQ radii, full-Gaussian self, positive-half Gaussian self and reflected cross-source laws each have a positive-probability window with patch mass at least \(c\chi_R/R\) and full weighted plane mass at most \(C\chi_R/R\). Their source normalizers are separately controlled. The full-Gaussian patch mean/quantile are existing GP results; the cross lower quantile also follows from earlier SQ/unit2 positive-mixture arguments. This manuscript records the exact mixed remainder, the weighted whole-plane and half-SELF-source applications, and an alternative finite-reflection cross-normalizer proof.
+
+For a finite reflected graph and its entire separating plane, the exact cross-source hard-minus-erasure gap is
+\[
+ C_\times E_{Q_\times}[\eta_C\Xi_C],
+ \qquad \Xi_C=1+\chi^2(P_{\rm deleted\ output}\Vert P_{\rm original\ output}).
+\]
+It is bounded above by RPE's expected free covariance in the actual vertex-deleted graph. The negative avoided-whole-plane term vanishes because every cross component must meet that plane; this does not apply to a patch or self-source law.
+
+
+No full lower tail, likelihood uniform integrability or high-strength screen is proved. The plane observer is total positive support, with no native-odd identification. See [status](output/status.md), [source audit](work/source-audit.md) and the [unchanged source archive](input/batch57-plane-source-archive.json).
+
+## Previous research batch: original native parity and exact block penalties
 
 Batch56 publishes [AF](work/affine-native-component-block-penalties.md) and its [complete non-author review](work/review-affine-native-component-block-penalties.md). It directly addresses the gap left by PQ's total-odd lower tail.
 
