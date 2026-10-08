@@ -466,6 +466,8 @@ p(t)\le-2\beta^2\operatorname{sech}^2(6\beta)\,t(1-t),
 
 The width limit preserves this uniform bound. The separate [softened-seam review](../msg/softened-seam-review.md) checks both this strengthening and (25)–(30).
 
+The [strict junction contraction](strict-junction-contraction.md) strengthens the midpoint pressure bound; its [dense kink consequence](dense-kink-pressure.md) gives a uniform positive cost per shifted run after the separate plateau pressures are removed, including one-row gaps.
+
 ## Scope of the mechanism
 
 The reflection and gauge transformation compare two entire straight line positions on a finite strip with matching boundary shape. They force equal transfer maxima. The critical boundary comparison then turns that finite-width equality into a sublinear cost for shifting an arbitrarily long finite segment in the full lattice. This is a rigorous discrete translation mechanism and a telescoping endpoint sum rule. It is not a Ward identity for an infinitesimal continuum displacement.

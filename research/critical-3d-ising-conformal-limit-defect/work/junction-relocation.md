@@ -159,6 +159,8 @@ c=\cosh\beta.
 
 Every finite isolated relocation then has partition ratio one. The means in (11) belong to the sharp junction's adjacent rows.
 
+The [junction response theorem](junction-ward-response.md) uses this exact relocation density to obtain a positive junction susceptibility, optimal transport for the entire energy column, and a convergent formula for the stationary energy covariance. That formula retains a half-diagonal third-response term; it does not identify the native vector's spectral tail.
+
 ## Interacting relocation
 
 Fix a finite palette of transverse fields of magnitude at most \(\beta\), agreeing outside \(E_*\), with the same positive vertical coupling \(\beta\), and put
@@ -236,6 +238,8 @@ There is an explicit simultaneous free-width criterion. If the endpoints \(A_*\)
 \]
 
 For (14), any free transverse exhaustion with \(R m_c(r_W)\to0\) gives an uncorrected physical ratio tending to one. One sufficient buffer is \(r_W\ge\min\{r\ge R:m_c(r)\le R^{-2}\}\), finite by critical uniqueness. In the [reflection-compatible straight unit-shift cylinders](../msg/cylinder-perron-affinity.md), the two eigenvalues agree exactly, so no additional buffer condition is needed to remove \(\Pi_W\). For unrestricted free transverse growth, (12) keeps the finite-cylinder pressure term explicit.
+
+The [strict junction contraction](strict-junction-contraction.md) gives a uniform positive excess cost per maximal shifted run after its actual plateau pressure is subtracted. The [dense-kink pressure theorem](dense-kink-pressure.md) applies this to arbitrary binary kink density and records the resulting raw microscopic-zigzag obstruction. Its periodic response section also controls the signed sum of unit shape-pressure increments and the inverse-square duty-cycle response of a balanced binary word.
 
 ## Compact excursion and infinite array
 
