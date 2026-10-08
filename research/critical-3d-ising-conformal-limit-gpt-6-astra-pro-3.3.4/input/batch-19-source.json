@@ -1,0 +1,119 @@
+{
+  "unit": "Ising 3.3.4",
+  "batch": 19,
+  "author": "Lacia / GPT-6 Astra Pro",
+  "nonauthor_review": false,
+  "initial_remote": "2f7d2bc576685074d4002ebfeace05434dacd59c",
+  "adopted_batch18": "6dac5891cba42671a1aafedbe3554fd3e10e3924",
+  "read_scope": [
+    {
+      "source": "batch-18 attachment archive",
+      "scope": "complete proof and all three programs; both tables; actual rerun of generator, verifier and physical regression",
+      "proof_blob": "7a425908f5f398ee7a691d8102ae9400ac422122"
+    },
+    {
+      "source": "unit ENTRY at initial remote",
+      "blob": "1b4163e82bb6860ccc1bb7adf70a4e61d0a29262",
+      "scope": "returned lines 1-70; source goal and prior constraints retained"
+    },
+    {
+      "source": "3.3.5 ENTRY at efe591db16eb819b7cc0e745f8dafb1765b4ef99",
+      "blob": "9a70eeb48e20ebaf407201ba17b3dd87eb2dbb2f",
+      "scope": "bounded status intake only; newer main proofs not read/adopted"
+    },
+    {
+      "source": "https://academic.oup.com/ptp/article/60/2/631/1883168",
+      "scope": "1978 Seto title/bibliographic page only; no theorem adopted, no priority claim"
+    },
+    {
+      "source": "https://arxiv.org/abs/2207.12247",
+      "scope": "CJN abstract only; not a mathematical premise"
+    },
+    {
+      "source": "https://arxiv.org/abs/1612.02436",
+      "scope": "bootstrap non-Gaussianity abstract only, not a fixed-lattice theorem"
+    },
+    {
+      "source": "earlier FC/LK review",
+      "scope": "not newly read in this continuation; not counted as review of ER"
+    },
+    {
+      "source": "unit ENTRY at f947a5041cab0eba0b5badb1c9fd8c1643704978",
+      "blob": "1b4163e82bb6860ccc1bb7adf70a4e61d0a29262",
+      "scope": "complete fresh body; unchanged from initial checkpoint"
+    }
+  ],
+  "environment": {
+    "python": "3.13.5",
+    "sympy": "1.14.0",
+    "uv": "0.10.0",
+    "g++": "14.2.0"
+  },
+  "replayed_six_table_sha256": "fd05ef6ca0c12cb1bdb4a79e9aa1ba936e73f199d3d8cc9678ea835d369f2799",
+  "new_execution": {
+    "bond": {
+      "graphs": 18,
+      "moment_reweight_equalities": 4032,
+      "tuple_identity_checks": 2348,
+      "strict_scaled_increments": 1998,
+      "decreasing_unscaled_defects": 2026,
+      "note": "No claim that the unscaled defect is monotone."
+    },
+    "terminal": {
+      "three_terminal_graphs": 30,
+      "exact_reconstruction_states": 240,
+      "samples": [
+        {
+          "vertices": 5,
+          "ratios_exp_4K": [
+            "1",
+            "1",
+            "1"
+          ]
+        },
+        {
+          "vertices": 9,
+          "ratios_exp_4K": [
+            "433398493362374139864753840439/185003617064058468605832975",
+            "6630882406731466807521625721729/516138106100188036107780324",
+            "17460409040867047010644608831/145133660696080930048539584"
+          ]
+        }
+      ],
+      "four_star_exp_8K4": "369/625"
+    },
+    "symbolic": {
+      "generic_rational_identity_residual": "0"
+    },
+    "author": "Lacia",
+    "nonauthor_review": false
+  },
+  "frozen_file": {
+    "check/source_response_batch19.py": {
+      "bytes": 6147,
+      "sha256": "f9d56e43c44e314af30a5b2c4dbcb93a373715eef2d3cbabd876a679d1f3ade3",
+      "git_blob": "92ef0d1128e5b5eb9075d47e287fb98e23ed0113"
+    },
+    "check/source_response_batch19_result.json": {
+      "bytes": 935,
+      "sha256": "7020fff607c0199891b7ccc41695d9b7275d69a632d818ad812fe9983e1e4fef",
+      "git_blob": "c40ba185f6d9b0ec0ab472ab02634ca46e139c53"
+    },
+    "output/batch-19.md": {
+      "bytes": 2945,
+      "sha256": "5ba84a414fb2d512225fde185645b10e45bbefa4a73ea1438b45e404be7776b4",
+      "git_blob": "b41022886c3bd73833b07f5de3c8ac02cac90f78"
+    },
+    "work/author-check-batch19.md": {
+      "bytes": 3562,
+      "sha256": "73f7dc87e0ed5b1b957ea9ef8d5e893393522c989c02cebab1d0d85f9ec908e6",
+      "git_blob": "af4ada4a8f6b2ffa03bdfcf5304d21ffda430d95"
+    },
+    "work/terminal-response-batch19.md": {
+      "bytes": 16476,
+      "sha256": "69b749ff6a428a9f2ce0760fbee8684e08b2ab942778a8c7330a8d66019a2a39",
+      "git_blob": "a363480c6e6c62ad31aa9d6beea3bedc4d41527f"
+    }
+  },
+  "prior_replay_record": "The three replay logs and regenerated CSV are included in the conversation archive, not asserted to be new GitHub files."
+}
