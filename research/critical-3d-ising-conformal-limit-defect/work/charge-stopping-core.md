@@ -7,6 +7,8 @@ Research date: 2026-10-08. A deterministic exploration gives a connected core \(
 \]
 There is no inverse fourth-deficit factor. Thermal contact already occurs in \(A\), and its edge-deletion cost is no larger than the previous full-skeleton cost. The remaining source-scale question is an upper size bound for this exposed core.
 
+The later [query-response theorem](stopping-query-response.md) gives a bounded martingale and a lower response certificate at any adapted prefix, including first joining of the four physical sources. That earlier prefix can be strictly smaller, but its remainder stays charged and it does not inherit the vacuum fiber or the thermal-contact statement proved here.
+
 ## Fixed law and stopping rule
 
 Retain the four original fixed nonzero \(f_i\in C_c^\infty(\mathbb R^3)\), nonnegative with disjoint compact supports, the weights \(w_{i,R}(x)=b_Rf_i(x/R)\), and the prescribed critical nearest-neighbor free state. Use the [exact charged-flow coupling](four-charge-flow.md) with the original endpoint weights. Its residue field has
