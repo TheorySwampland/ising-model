@@ -14,6 +14,8 @@
 
 ### 补充背景
 
+2026-10-08 UTC，第56批[LQ原current正分位](work/collision-mass-laplace-quantile.md)及[完整非作者审稿](work/review-collision-mass-laplace-quantile.md)已采用。保留演化势函数并用正删除半群，得到原碰撞条件律的指数Laplace下界；固定非负Schwartz自源在全部充分大实数R上，质量与正核心占据有χ_R正分位，且总奇边/总质量同处[cχ_R,Cχ_R]的事件概率为正。无需先解二阶矩预算；该预算、取消条件后的δ_R、单色native及完整hard恢复仍开放。[来源与角色](input/collision-mass-laplace-source-audit.md)、[第55批回执](input/publication-batch55.json)已存。固定纯幂全场/全部Schwartz矩和完整非高斯共形目标仍未解决。
+
 2026-10-08 UTC，第55批[CS完整Gaussian/erasure夹逼](work/finite-energy-channel-sandwich.md)及[完整非作者审稿](work/review-finite-energy-channel-sandwich.md)已采用。有限能量的真实条件方差下界保留随机半差，得到任意L²目标两侧完整能量比较；确定q_*→0时，两家相对于同一hard记录的R-first大强度尾相等，但共同尾零尚未证。同SQ完整strip/外部目标可用，不需要Binder消失；RP原retained强度条件保留。CS17有限谱包络未给无限strip统一谱预算。[来源/角色](input/finite-energy-channel-source-audit.md)与[第54批回执](input/publication-batch54.json)已存。实际native/完整hard恢复、正Binder幅度、固定纯幂全场/全部矩与完整非高斯共形目标仍开放。
 
 2026-10-08 UTC，第54批[AB真实逐补域bubble预算](work/adaptive-bubble-sum-and-pathwise-obstruction.md)与[完整独立审稿](work/review-adaptive-bubble-sum-and-pathwise-obstruction.md)已采用。原完整current质量M与可预测和A精确等均值、L2差为O(χ)，故两个尚未证明的χ²预算等价；固定尺度原完整记录传递无需预设平均seed数。原临界Hamilton路径仅排除统一逐样本A≤Cχ，未否定平均预算。[peer42接入](input/adaptive-bubble-peer42/intake.md)明确VC的实质交集及CO变化图范围，不主张优先权。[来源/角色](input/adaptive-bubble-source-audit.md)和[第53批发布](input/publication-batch53.json)已存。原native/完整边界恢复、正Binder幅度、固定纯幂全场/全部矩与完整共形/OS目标仍开放；原始联合问题尚未解决。

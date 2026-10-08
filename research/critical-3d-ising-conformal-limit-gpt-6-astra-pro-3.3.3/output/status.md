@@ -2,7 +2,29 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
-更新：2026-10-08 UTC，第55批CS及完整非作者审稿已采用：实际随机半差的完整Gaussian/erasure夹逼；确定q_*→0时同一hard记录的R-first大强度尾等价，尚未证共同值为零。完整strip与外部L²/BL目标覆盖，无Binder-smallness前提；RP retained条件和有限谱包络边界保留。原native/完整hard恢复、正Binder幅度、全部网格纯幂场/Schwartz矩及完整SCT仍开放。**原始联合问题尚未解决。** [来源](../input/finite-energy-channel-source-audit.md)、[第54批发布](../input/publication-batch54.json)。
+更新：2026-10-08 UTC，第56批LQ与完整非作者审稿已采用：演化势函数/正删除半群给原碰撞条件律的Laplace及χ_R正分位，覆盖完整Schwartz自源、正核心占据与总奇边/总质量有界分位窗，无需二阶矩前提。原无条件δ_R、统一二阶预算、单色native/完整hard恢复及Gaussian/erasure共同hard尾零仍开放；固定纯幂全网格/全部矩与完整SCT未证。**原始联合问题尚未解决。** [来源](../input/collision-mass-laplace-source-audit.md)、[第55批发布](../input/publication-batch55.json)。
+
+## 最新原 current 正分位：演化势函数的 Laplace 下界
+
+第56批采用[碰撞质量 Laplace 正分位 LQ](../work/collision-mass-laplace-quantile.md)与[完整非作者审稿](../work/review-collision-mass-laplace-quantile.md)。有限自由零场铁磁图、同一非负四源和 \(g\le a_0f\) 下，真实完整 vacuum 分量清除给
+\[
+\Phi_g\le Q_gD\le4\Phi_g,\qquad 0\le Q_g\Phi_g\le5a_0F_*\Phi_g.
+\]
+只对正删除半群应用后式，结合原碰撞条件律的标记Laplace恒等式，有
+\[
+1-\widehat{\mathbf E}e^{-tM_g}\ge {r_g\over5a_0F_*}(1-e^{-5a_0F_*t}),\qquad
+\widehat{\mathbf Q}(M_g>r_g/2)\ge{(1-\log2)r_g\over10a_0F_*},
+\quad r_g=\Phi_g/D.
+\]
+全部物理重复标记、零耦合、真实诱导补域和原 \(\delta=D/(2V^2)\) 均保留。
+
+每个固定实数 \(R\) 先过真实自由外框/完整记录TV及Schwartz尾，再用SX的正核心/正锥估计，得到原临界态中任意固定非零非负Schwartz自源的质量与正核心占据量的 \(\chi_R\) 正分位，对全部充分大实数 \(R\) 成立。全Gaussian源也包括。SX总奇边误差与一阶Markov进一步给同一事件
+\[
+\widehat{\mathbf Q}_R(a\chi_R\le O_R\le M_{f_R}\le b\chi_R)\ge q>0.
+\]
+无需先证明质量二阶矩；该更强预算仍开放。\(O_R\) 是两条current之和的总奇边质量，未换成单色native。取消碰撞条件仍须乘 \(\delta_R\)，实际无条件正幅度、native/完整hard恢复、固定纯幂全场/全部矩和完整非高斯共形极限仍未证。
+
+作者及root的指数改进贡献、独审357 LF的完整复核、实际原始文献读段与未复核的历史输入见[来源说明](../input/collision-mass-laplace-source-audit.md)。两份冻结数学正文未改。第55批完整Gaussian/erasure大强度尾等价的[发布回执](../input/publication-batch55.json)已保存，共同尾零仍开放。
 
 ## 最新完整观测比较：Gaussian 与原 erasure 的大强度尾等价
 
