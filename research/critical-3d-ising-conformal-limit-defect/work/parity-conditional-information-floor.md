@@ -373,6 +373,8 @@ The normalized-coordinate source Fisher gap is at least \(c_*a_\Omega R\) throug
 
 The accepted weak initial segment \(s=\varepsilon R^{-2}\) has squared direction norm \(O(\varepsilon^2R^{-1})\), so this lower bound is consistent with its vanishing reconstruction errors. The conclusion (21) supplies the different behavior of the prescribed original endpoint, without an estimate on its source density ceiling.
 
+The separate [physical energy record theorem](parity-energy-record-reconstruction.md) augments the unchanged original source observation by total cooling energy \(E\), or a quantization of its parity-centered residual, and reconstructs through the fixed critical vacuum kernel conditioned on \((p,Z)\). Exact energy gives exact reconstruction throughout the prescribed original interval; quantization gives uniform KL, total-variation, and normalized-coordinate Fisher bounds. For vanishing reconstruction error in this baseline-conditioned decoder class, the optimal retained conditional Shannon information has order \(\Theta(\log R)\), while deterministic local acquisition with uniformly bounded query support has optimal order \(\Theta(R^3)\). These bounds do not exclude arbitrary parameter-adapting reconstruction kernels.
+
 ## Scope and provenance
 
 The new local statement is the almost-sure conditional lower bound (2), obtained from independent two-vertex blocks inside the complete four-spin parity fiber. The original positive source law enters only through its unchanged conditional lift and absolute continuity. The original collar and staircase then force the quantitative reconstruction separation (21).
