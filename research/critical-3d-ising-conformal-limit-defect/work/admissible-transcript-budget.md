@@ -291,6 +291,8 @@ A legal but noncertifying prefix under \(\mathbb P_\Lambda\) still has the extra
 
 The new restriction concerns exact complete-record masses, with the original source normalizers, and their actual contributions to (14). It neither gives an exponential lower bound on an average completion-likelihood penalty nor prevents a useful method from summing exponentially many histories implicitly. It does not bound common-normalizer ensembles or rule out a quantitative geometric estimate that survives aggregation. The missing critical encounter or contraction estimate remains unresolved.
 
+The [sparse-defect cluster sum](sparse-defect-cluster-sum.md), using the [boundary-normalized cluster law](colored-cluster-domain-control.md), implicitly sums all complete cluster domains with ambient induced defect \(b+c\le(|S|-1)/4096\). [Critical nonpercolation and source-law convergence](colored-cluster-nonpercolation.md) remove outer-boundary and infinite-cluster residuals after fixed-source exhaustion. These whole-cluster bounds retain the original \(\pi_{\mathbf x},q_{12},q_{34}\) and signed-score form \(1-y/q_{34}\) from (14), with \(y\) conditioned on the complete cluster. They do not enumerate complete records or give a positive macroscopic deficit lower bound.
+
 ## Source and review
 
 The [complete source](../msg/admissible-transcript-mass.md), equations (1)–(19), records this proof and its original-source scope. The research lead also read and reconstructed that complete source and its independent review. This canonical transfer preserves all nineteen equations and their full proofs without a new mathematical claim.
