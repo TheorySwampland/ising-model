@@ -1,0 +1,224 @@
+{
+  "status": "PASS",
+  "check": "accepted-depth-response AG3--AG28",
+  "four_vertex": {
+    "parameter_eta": "1/2",
+    "cross_edge_exp_alpha": "5/4",
+    "counts": {
+      "connected_internal_graphs": 38,
+      "graph_forced_pairs": 624,
+      "positive_thinning_states": 3834,
+      "jensen_comparisons": 9984,
+      "harris_partition_comparisons": 15865,
+      "root_gate_trees": 1677,
+      "gate_capture_comparisons": 1677,
+      "root_tree_exponential_comparisons": 26832,
+      "optimized_tree_exponential_comparisons": 9984
+    },
+    "strict_jensen_instances": 4806,
+    "strict_harris_instances": 6699,
+    "scope": "Exact conditional Bernoulli identities; no current-source or critical mixture test."
+  },
+  "two_edge_posthoc_selection": {
+    "rows": [
+      {
+        "p": "1/5",
+        "physical_r": "1/25",
+        "fixed_eta": [
+          {
+            "eta": "0",
+            "integral": "1/25",
+            "r_eta": "0"
+          },
+          {
+            "eta": "1/4",
+            "integral": "3/80",
+            "r_eta": "1/400"
+          },
+          {
+            "eta": "1/2",
+            "integral": "3/100",
+            "r_eta": "1/100"
+          },
+          {
+            "eta": "3/4",
+            "integral": "7/400",
+            "r_eta": "9/400"
+          }
+        ],
+        "posthoc_integral": "1/20",
+        "posthoc_ratio": "5/4",
+        "prior_mixture_integral": "7/200",
+        "selected_prior_discounted_integral": "1/40"
+      },
+      {
+        "p": "1/3",
+        "physical_r": "1/9",
+        "fixed_eta": [
+          {
+            "eta": "0",
+            "integral": "1/9",
+            "r_eta": "0"
+          },
+          {
+            "eta": "1/4",
+            "integral": "5/48",
+            "r_eta": "1/144"
+          },
+          {
+            "eta": "1/2",
+            "integral": "1/12",
+            "r_eta": "1/36"
+          },
+          {
+            "eta": "3/4",
+            "integral": "7/144",
+            "r_eta": "1/16"
+          }
+        ],
+        "posthoc_integral": "5/36",
+        "posthoc_ratio": "5/4",
+        "prior_mixture_integral": "7/72",
+        "selected_prior_discounted_integral": "5/72"
+      },
+      {
+        "p": "1/2",
+        "physical_r": "1/4",
+        "fixed_eta": [
+          {
+            "eta": "0",
+            "integral": "1/4",
+            "r_eta": "0"
+          },
+          {
+            "eta": "1/4",
+            "integral": "15/64",
+            "r_eta": "1/64"
+          },
+          {
+            "eta": "1/2",
+            "integral": "3/16",
+            "r_eta": "1/16"
+          },
+          {
+            "eta": "3/4",
+            "integral": "7/64",
+            "r_eta": "9/64"
+          }
+        ],
+        "posthoc_integral": "5/16",
+        "posthoc_ratio": "5/4",
+        "prior_mixture_integral": "7/32",
+        "selected_prior_discounted_integral": "5/32"
+      },
+      {
+        "p": "2/3",
+        "physical_r": "4/9",
+        "fixed_eta": [
+          {
+            "eta": "0",
+            "integral": "4/9",
+            "r_eta": "0"
+          },
+          {
+            "eta": "1/4",
+            "integral": "5/12",
+            "r_eta": "1/36"
+          },
+          {
+            "eta": "1/2",
+            "integral": "1/3",
+            "r_eta": "1/9"
+          },
+          {
+            "eta": "3/4",
+            "integral": "7/36",
+            "r_eta": "1/4"
+          }
+        ],
+        "posthoc_integral": "5/9",
+        "posthoc_ratio": "5/4",
+        "prior_mixture_integral": "7/18",
+        "selected_prior_discounted_integral": "5/18"
+      }
+    ],
+    "scope": "Legal empty-parity, two-repeat-root, two-edge current fibers."
+  },
+  "parallel_gate_chains": {
+    "series_rows": [
+      {
+        "gates": 4,
+        "parallel_edges": 8,
+        "union_bound_capture_lower": "63/64",
+        "exact_capture_float_for_display": 0.9844663145486265,
+        "exact_fine_capacity_float_for_display": 0.6242950769699741,
+        "comparisons": "rational exact; floats are display only"
+      },
+      {
+        "gates": 16,
+        "parallel_edges": 8,
+        "union_bound_capture_lower": "15/16",
+        "exact_capture_float_for_display": 0.9392980958938164,
+        "exact_fine_capacity_float_for_display": 0.1519006530010135,
+        "comparisons": "rational exact; floats are display only"
+      },
+      {
+        "gates": 64,
+        "parallel_edges": 8,
+        "union_bound_capture_lower": "3/4",
+        "exact_capture_float_for_display": 0.7784196093554429,
+        "exact_fine_capacity_float_for_display": 0.0005324006332554516,
+        "comparisons": "rational exact; floats are display only"
+      },
+      {
+        "gates": 256,
+        "parallel_edges": 10,
+        "union_bound_capture_lower": "3/4",
+        "exact_capture_float_for_display": 0.7787056584873919,
+        "exact_fine_capacity_float_for_display": 2.5320518780348307e-11,
+        "comparisons": "rational exact; floats are display only"
+      },
+      {
+        "gates": 1024,
+        "parallel_edges": 12,
+        "union_bound_capture_lower": "3/4",
+        "exact_capture_float_for_display": 0.7787770124513816,
+        "exact_fine_capacity_float_for_display": 2.5328133730666624e-36,
+        "comparisons": "rational exact; floats are display only"
+      }
+    ],
+    "cubic_fixtures": [
+      {
+        "n": 2,
+        "m": 8,
+        "L_vertices": 24,
+        "O_edges": 24,
+        "occupied_double_even_rungs": 16,
+        "closed_K_L_contacts": 1,
+        "first_parity_boundary": [],
+        "second_parity_boundary": [],
+        "counts": "first color 1 on cycles, 2 on rungs; second color 0; all other box edges 0"
+      },
+      {
+        "n": 3,
+        "m": 10,
+        "L_vertices": 40,
+        "O_edges": 40,
+        "occupied_double_even_rungs": 30,
+        "closed_K_L_contacts": 1,
+        "first_parity_boundary": [],
+        "second_parity_boundary": [],
+        "counts": "first color 1 on cycles, 2 on rungs; second color 0; all other box edges 0"
+      }
+    ],
+    "scope": "Supported finite configurations; no uniform original-probability claim."
+  },
+  "arithmetic": "Fraction/integer exact; no mathematical conclusion uses display floats.",
+  "limitations": [
+    "No critical simulation.",
+    "No re-execution of earlier NR original-source W^2 enumerations.",
+    "No test of a susceptibility-scale averaged remainder.",
+    "No substitute for the analytic proof or a nonauthor review."
+  ],
+  "script_sha256": "df28e9e8c5448a9352d566689e4ee45d5b7832bc103ff2f5648855484eb30358"
+}

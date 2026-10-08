@@ -1,0 +1,225 @@
+{
+  "batch": 15,
+  "unit": "Ising 3.3.5",
+  "date_utc": "2026-10-08",
+  "reviewer": "spectral_coercivity",
+  "status": "PASS for NL1--NL8, restricted to the exact finite original source-plus-vacuum law, fixed-scale outer-first mean limit and ordered squared-mean energy representation.",
+  "review": {
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/three-pin-native-link-review.md",
+    "bytes": 7362,
+    "lf": 154,
+    "git_blob": "83410686eb9013ef539b2f9a3c72ab76f115c434",
+    "sha256": "f0fe940234e2387cc64b2a880dda6799c83f61274eca06ab26a06780fb2b68c6",
+    "terminal_lf": true,
+    "cr_count": 0
+  },
+  "reviewed_main": {
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/three-pin-native-link.md",
+    "bytes": 11954,
+    "lf": 180,
+    "git_blob": "5c07fe8004b99dbb89351b958242180832f8e191",
+    "sha256": "335edab7cf70d6dd43dba1846b8e5da41d0c36dd74acb59371967a9834aebe25",
+    "terminal_lf": true,
+    "cr_count": 0,
+    "reading_scope": "Complete initial draft and complete final LF 1--180 read; all NL1--NL8 independently reconstructed."
+  },
+  "reviewed_source": {
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/three-pin-native-link-source.json",
+    "bytes": 28341,
+    "lf": 227,
+    "git_blob": "1a5f534b1b8e67d845e7adb4c7ee36c095358532",
+    "sha256": "18f9c4b0acdd82e488eb3a7b2bff714f97fb99a459f448a3c24d1e3871e2b546",
+    "terminal_lf": true,
+    "cr_count": 0,
+    "reading_scope": "Complete JSON structure read; full embedded original manuscript had already been read as the initial draft; its bytes and all three replacements were independently reconstructed against final main."
+  },
+  "baseline": {
+    "repository": "ACACIA0047/ising-model",
+    "ref": "472fd74f18c1200ea51e901e61199aec39289567",
+    "tree": "4b884762874c62a115904d4c975912eaa01b67a3",
+    "entries": 3980,
+    "truncated": false,
+    "qualification": "This fixes the shared upstream checkpoint only. NW, TE, their batch-15 reviews and this new link are explicitly local frozen batch-15 objects."
+  },
+  "independence": {
+    "reviewer_nonparticipant": true,
+    "native_witness": "First proposed the fixed-k candidate and TE link in same-batch discussion.",
+    "root": "Rederived and supplied the candidate/polarization direction to the manuscript author. Contributor, not a nonparticipating reviewer of NL.",
+    "accepted_depth": "NL author; actual law, root/zero-weight/limit details and manuscript. Prior independent TE review does not make NL self-review independent.",
+    "spectral_coercivity": "Previously independently reviewed NW, but did not propose or derive the NL connection before assignment. Independently reconstructed the present link and identified the initial missing additive plus.",
+    "priority_scope": "These are same-batch conversation contributions, not an assertion of prior public discovery."
+  },
+  "inputs": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-witness-response.md",
+      "bytes": 21437,
+      "lf": 388,
+      "git_blob": "97a40fe3eafd90e7bdf95ca4692b9f19eacfc132",
+      "sha256": "70db3638d6a06e1d295a67361f0f2c91f6188d0be76ea154b1253d7961681ee3",
+      "terminal_lf": true,
+      "cr_count": 0,
+      "reading_scope": "Full LF 1--388 independently read and reconstructed in my immediately preceding NW review; exact bytes rechecked for NL. NW1--NW3, NW18 and the outer-first scope were revisited for this link.",
+      "mathematical_use": "Actual complete union component factorization with repeated physical roots; unnormalized fourth derivative identity; safe fixed-source outer-volume order.",
+      "role": "Mathematical input; native_witness author; this reviewer previously nonauthor.",
+      "ref_status": "Local frozen batch-15 object. Not attributed to the earlier upstream baseline commit."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/native-witness-source.json",
+      "bytes": 22794,
+      "lf": 358,
+      "git_blob": "09927b54a6aa6020765d381163598d7aaffb2c55",
+      "sha256": "3ad40d2e5ad192ce6329b8fad61bbdfc56eef07a3dc60260b4ab44c9c4b38a47",
+      "terminal_lf": true,
+      "cr_count": 0,
+      "reading_scope": "Full LF 1--358 read during the prior same-batch NW independent review; exact bytes rechecked for NL.",
+      "mathematical_use": "Identity and actual source ancestry; no new wholesale ancestor read is claimed.",
+      "role": "Source record.",
+      "ref_status": "Local frozen batch-15 object. Not attributed to the earlier upstream baseline commit."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-witness-review.md",
+      "bytes": 13614,
+      "lf": 273,
+      "git_blob": "ae47ff5ea0ce2ed752f1e1f478031f26c3db62ed",
+      "sha256": "a710f792e4d997e56893ede0f670362042dc50cf35a128d68046ca42c1010b47",
+      "terminal_lf": true,
+      "cr_count": 0,
+      "reading_scope": "Previously written after my full independent NW reconstruction; exact bytes rechecked.",
+      "mathematical_use": "Existing NW audit context; its PASS label is not a substitute for the fresh NL factor and limit proof.",
+      "role": "Prior independent review by this reviewer, not a new independent review of my own review.",
+      "ref_status": "Local frozen batch-15 object. Not attributed to the earlier upstream baseline commit."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/native-witness-review-source.json",
+      "bytes": 15495,
+      "lf": 236,
+      "git_blob": "782a5e12f7fcc499f22f53c247e857329f574473",
+      "sha256": "064eae93c8198f667532f83091810734c35ef8d46d0aaf65a0a30e60bf31d631",
+      "terminal_lf": true,
+      "cr_count": 0,
+      "reading_scope": "Previously generated and verified for my independent NW review; exact bytes rechecked.",
+      "mathematical_use": "Preserves prior source-read and independent-execution scope; those execution counts are not repeated as NL checks.",
+      "role": "Prior review source.",
+      "ref_status": "Local frozen batch-15 object. Not attributed to the earlier upstream baseline commit."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/three-pin-response.md",
+      "bytes": 23088,
+      "lf": 398,
+      "git_blob": "e85d158819d9a49849cc7921a4a0bec350d12b53",
+      "sha256": "29534a150db6c296e06dba5d684ad5dc9d1c13b4a1c83aea1d18c0bfba1db3fa",
+      "terminal_lf": true,
+      "cr_count": 0,
+      "reading_scope": "Fresh LF 1--270 read for this task. No claim of a fresh complete TE manuscript or primary-ancestry review.",
+      "mathematical_use": "TE1/TE4 exact full Gaussian source and Z/J normalization; ordered triples, collisions and the scope of the existing TE5 same-SQ comparison. TE27 extra kernel convergence is not assumed.",
+      "role": "Mathematical definitions/interface; root author.",
+      "ref_status": "Local frozen batch-15 object. Not attributed to the earlier upstream baseline commit."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/three-pin-source.json",
+      "bytes": 14414,
+      "lf": 230,
+      "git_blob": "ad4152c1fba387efe9e7e68f1f6f85681bd79db9",
+      "sha256": "f6f62dfbb1dc81c8c788630d82a111f4faca10838b18c286d0c6d38a25ee820f",
+      "terminal_lf": true,
+      "cr_count": 0,
+      "reading_scope": "Fresh LF 1--55 only, for identity and adoption orientation; current full bytes hashed without asserting complete semantic read.",
+      "mathematical_use": "Identity only; inherited source-chain entries are not adopted as newly read.",
+      "role": "Source record, limited reading.",
+      "ref_status": "Local frozen batch-15 object. Not attributed to the earlier upstream baseline commit."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/three-pin-review.md",
+      "bytes": 29759,
+      "lf": 332,
+      "git_blob": "e65dd25e71f417ae9bc0ed64dee8c815eb707504",
+      "sha256": "ecad762be121151e54c87b16c345a956c763d219138311217e8cc8c705d8ef0f",
+      "terminal_lf": true,
+      "cr_count": 0,
+      "reading_scope": "Fresh LF 1--130 only.",
+      "mathematical_use": "Existing TE normalization, collision and same-sequence review scope. Not a second full TE review.",
+      "role": "Independent TE review by accepted_depth before NL authorship.",
+      "ref_status": "Local frozen batch-15 object. Not attributed to the earlier upstream baseline commit."
+    }
+  ],
+  "reconstructed_claims": [
+    "RNL1: W_xy symmetry and exact complete-root factorization for both distinct and repeated endpoints, with full vacuum exterior partitions and zero crossing currents.",
+    "RNL2--RNL4: unnormalize NW18 before source polarization; equality for epsilon>=0 fixes the linear coefficient; independently differentiate the polarized field covariance to verify the remaining denominator two.",
+    "RNL5: original ordered endpoint mixture and precise w_k=0<F_k direct-law interpretation; F_k=0 only unnormalized zero identity; no conditioning on null endpoint events.",
+    "Repeated features and physical roots: diagonal deletion indicator, root k always deleted, U_X(i,i,k)=2F_i G_ik and U_X(k,j,k)=2F_k G_kj, including all labels equal.",
+    "RNL6: original TE Z and six-times ordered J3 give the square of a deletion-response mean, not the expectation of its square; preserve all collisions and normalizers.",
+    "RNL7/NL8: fixed R and fixed feature tuple precede free outer boxes; summable full Gaussian source and original spin moments give convergent means; direct bound U<=2F_k<=2W_R supplies fixed-R dominated convergence for all triples; only then use existing TE5 along the original SQ.",
+    "No convergence or construction of an infinite nonlocal component law is inferred from convergence of its finite-box means."
+  ],
+  "initial_error_and_revision": {
+    "initial_main_identity": {
+      "path": "preserved initial NL manuscript embedded below",
+      "bytes": 11554,
+      "lf": 180,
+      "git_blob": "469f9f4ecb68e5aad0e18cd635c17c5bde869779",
+      "sha256": "d98a1e852cfc3f7954cd23522f3cd78cb9d83fe1131ee945558494eda7c0c696",
+      "terminal_lf": true,
+      "cr_count": 0
+    },
+    "initial_full_text_location": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/three-pin-native-link-source.json#/initial_draft_and_corrections/initial_draft_utf8",
+    "identified_by": "spectral_coercivity",
+    "error": "One missing literal additive plus before the first-order 2 epsilon cumulant term in the displayed polarization expansion. Final main corrects it.",
+    "other_revisions": "Only opening and closing contributor/review-status paragraphs were completed.",
+    "exact_replacements": [
+      {
+        "line": 3,
+        "kind": "complete contributor attribution and review status",
+        "from_exact": "2026-10-08 UTC，Ising 3.3.5，第十五批。作者：accepted_depth。root 提出了混合源连接候选及极化方向；本稿核对实际分区权重，完成零权重、重复端点与原无限态限序的证明。状态为**作者冻结，后续复核待做**。这里没有宣称该新连接已经获得独立审查。\n",
+        "to_exact": "2026-10-08 UTC，Ising 3.3.5，第十五批。作者：accepted_depth。native_witness 先向 root 提供 fixed-k ordered-source 极化恒等式及其与 TE 的连接；root 独立重推后，将候选与极化方向交给本作者。accepted_depth 完成原 source-law、分区权重、零权重、重复端点与 outer-first 核对及成稿。状态为**作者冻结，最终复核待做**。\n"
+      },
+      {
+        "line": 75,
+        "kind": "missing additive plus sign",
+        "from_exact": "2\\varepsilon\\kappa_4(X,\\sigma_k,\\sigma_i,\\sigma_j)\n",
+        "to_exact": "+2\\varepsilon\\kappa_4(X,\\sigma_k,\\sigma_i,\\sigma_j)\n"
+      },
+      {
+        "line": 180,
+        "kind": "complete contributor attribution and review status",
+        "from_exact": "root 的候选提出与极化方向保留其贡献；本稿的成稿和边界核对由 accepted_depth 完成，后续复核尚未发生。没有修改 NW、TE、既有 review/source、其他 unit、导航或 repository 指南，也未执行远端保存或提交。\n",
+        "to_exact": "上述 native_witness、root 的讨论是本批贡献记录，不是先前仓库中的主证明，也不主张更早公开优先权；采用的数学输入仍是冻结 NW/TE。spectral_coercivity 未参与该连接的提出或推导，担任本稿的独立审稿者。其初稿校对指出极化展开一次项前漏一个加号；本版只修复该数学符号并补全贡献说明，原稿全文与可逆更正记录保存在 source，最终冻结审查另行记录。没有修改 NW、TE、既有 review/source、其他 unit、导航或 repository 指南，也未执行远端保存或提交。\n"
+      }
+    ],
+    "independent_forward_reconstruction_equal_final": true,
+    "independent_reverse_reconstruction_equal_initial": true,
+    "independent_initial_identity_verified": true,
+    "displayed_math_blocks": 16,
+    "independently_changed_displayed_math_block_zero_based_indices": [
+      7
+    ],
+    "unchanged_other_displayed_blocks": 15,
+    "only_math_change": "One ASCII + inserted in displayed block 8.",
+    "NL1_to_NL8_tags_each_once_and_unchanged": true
+  },
+  "calibration_scope": {
+    "new_mathematical_programs_executed": 0,
+    "new_numerical_tests": 0,
+    "analytic_calibration": "Independently hand-checked one edge: repeated source masses 1-t^2 and t^2, and zero k-weight source with F_k=t>0 concentrated on the full edge. This is not a new numerical execution.",
+    "prior_NW_checker_rerun": false,
+    "bookkeeping_execution": "Only JSON parsing, byte identities, exact forward/reverse edits, display/tag preservation and source-binding checks were executed; not counted as mathematical calibration."
+  },
+  "limits": [
+    "No positive critical three-pin/Binder amplitude.",
+    "No replacement of complete source-plus-vacuum geometry by native one-current odd geometry or total parity.",
+    "No three-visit chain, third component mass moment, actual output chi-square estimate or positive-drift budget.",
+    "No reverse Jensen inference from a squared mean to the mean of the square.",
+    "No new real-scale sequence, scale/outer-volume exchange, TE27 kernel-convergence assumption or infinite-component-law construction.",
+    "No new primary web theorem adopted for the elementary polarization link; no fresh full CL/NPR/NI/PC or TE primary-ancestry read.",
+    "Original non-Gaussian conformal full scaling-limit target remains open."
+  ],
+  "administrative": {
+    "authorized_new_files": [
+      "work/three-pin-native-link-review.md",
+      "input/three-pin-native-link-review-source.json"
+    ],
+    "mathematical_manuscripts_changed": false,
+    "prior_sources_or_reviews_changed": false,
+    "other_unit_or_navigation_changed": false,
+    "commit_or_forum_write": false
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "status": "PASS",
+  "method": "Exact independent 5-category current-pair support enumeration and rational spin sums. No author code imported or run.",
+  "counts": {
+    "pair_support_configurations": 931,
+    "admissible_pair_configurations": 169,
+    "fourth_identity_entries": 71,
+    "two_visit_entries": 71,
+    "quadratic_sum_rules": 7,
+    "signed_field_variance_identities": 21,
+    "signed_field_generator_identities": 63,
+    "hard_negative_square_identities": 70
+  },
+  "fixtures": [
+    {
+      "name": "single",
+      "V": "1",
+      "delta": "1",
+      "component_masses": {
+        "1": "1"
+      },
+      "special_path": null
+    },
+    {
+      "name": "edge",
+      "V": "19/3",
+      "delta": "297/361",
+      "component_masses": {
+        "1": "8/57",
+        "2": "32/57",
+        "3": "17/57"
+      },
+      "special_path": null
+    },
+    {
+      "name": "path_middle",
+      "V": "1",
+      "delta": "1",
+      "component_masses": {
+        "2": "64/81",
+        "3": "8/81",
+        "6": "8/81",
+        "7": "1/81"
+      },
+      "special_path": {
+        "PH": "1/5",
+        "hit": "17/81",
+        "negative_square": "4/405"
+      }
+    },
+    {
+      "name": "triangle",
+      "V": "421/16",
+      "delta": "304331/354482",
+      "component_masses": {
+        "1": "21/842",
+        "2": "75/842",
+        "3": "1071/26944",
+        "4": "5103/26944",
+        "5": "75/842",
+        "6": "777/3368",
+        "7": "4541/13472"
+      },
+      "special_path": null
+    },
+    {
+      "name": "four_cycle",
+      "V": "1041/41",
+      "delta": "242315/361227",
+      "component_masses": {
+        "1": "432/14227",
+        "2": "1728/14227",
+        "3": "816/14227",
+        "4": "432/14227",
+        "6": "816/14227",
+        "7": "256/14227",
+        "8": "3888/14227",
+        "9": "1344/14227",
+        "11": "2432/42681",
+        "12": "1344/14227",
+        "13": "1040/42681",
+        "14": "2432/42681",
+        "15": "1203/14227"
+      },
+      "special_path": null
+    },
+    {
+      "name": "three_star",
+      "V": "87/4",
+      "delta": "3937/5046",
+      "component_masses": {
+        "1": "10/87",
+        "2": "5/116",
+        "3": "7/174",
+        "5": "5/348",
+        "7": "7/1392",
+        "8": "9/29",
+        "9": "185/522",
+        "11": "17/261",
+        "13": "185/4176",
+        "15": "17/2088"
+      },
+      "special_path": null
+    },
+    {
+      "name": "disconnected",
+      "V": "281/15",
+      "delta": "38619/78961",
+      "component_masses": {
+        "1": "40/843",
+        "2": "160/843",
+        "3": "85/843",
+        "4": "567/1405",
+        "8": "63/1405",
+        "12": "60/281"
+      },
+      "special_path": null
+    }
+  ],
+  "scope": "Finite original source-plus-vacuum laws, signed fields, all hard sets. No general restricted curvature sign, critical model asymptotic, native third mass or actual Gaussian-output chi-square estimate asserted."
+}

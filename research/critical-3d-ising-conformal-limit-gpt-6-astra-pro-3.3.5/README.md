@@ -4,6 +4,8 @@
 
 ## Result
 
+[第十五批结果](output/batch-15.md) 在真实实倾斜下重新证明接触自平均，得到原无迹应力源与真实奇边缘预测源的压强差趋于严格正的 Gaussian 二次项；剩余二次加四次预测压强仍未控制。同一 SQ 的三针完整非线性增益被定量识别为四阶缺陷的平方能量，隐藏源接触与全部尾部已支付；正能量幅度仍未证明。原双电流删除协方差有四阶与 two-visit 精确恒等式及平均 HS 预算，真实 Gaussian 输出的 chi-square 成本仍保留。原接受几何允许固定核下优化门束树；事后免费选稀释比例则有对数发散的有限路径反例。四份主稿、四份非作者独审及原源极化连接分别保存，完整原题仍未证明。
+
 [首批结果](output/batch-01.md) 给出完整证明索引、准确前提、检查和剩余缺口。核心进展是固定 Ising 的精确辅助场表示及全分布同极限转移，以及包含二阶接触项的物理响应匹配。原始键应力与具体辅助二次应力的概率紧性被严格排除；这不排除重整化 Schwinger 插入。
 
 [第二批结果](output/batch-02.md) 把体积涨落障碍扩展到有限程剪切和任意系数的局部导数改进，并证明一个带显式常数的条件性非高斯四点证书。所需有限反射范数与混合配对下界仍须从模型证明。
@@ -117,9 +119,19 @@
 | 原 reserve 指数捕获、浅层接触支付与深层剩余 | [native recovery](work/native-recovery-response.md) | [native recovery review](work/native-recovery-review.md) |
 | 有符号 Gaussian 核、真实倾斜缺陷与原 Gibbs 单次消去 | [residual recovery](work/residual-recovery-response.md) | [residual recovery review](work/residual-recovery-review.md) |
 
+### 第十五批证明索引
+
+| 内容 | 主稿 | 非作者复核 |
+| --- | --- | --- |
+| 原实倾斜、弱多体 DLR、条件接触压强与完整记录极限 | [metric pressure](work/metric-pressure-response.md) | [metric pressure review](work/metric-pressure-review.md) |
+| 三针回归正性、四阶平方能量、全部接触与条件核极限 | [three-pin response](work/three-pin-response.md) | [three-pin review](work/three-pin-review.md) |
+| 原双电流删除 likelihood、filtering、四阶与 two-visit 余项 | [native witness](work/native-witness-response.md) | [native witness review](work/native-witness-review.md) |
+| 门束树优化、原接受成本、稀释参数事后选择的失败 | [accepted depth](work/accepted-depth-response.md) | [accepted depth review](work/accepted-depth-review.md) |
+| 固定端点原删除律与三点平方能量的极化连接 | [three-pin native link](work/three-pin-native-link.md) | [link review](work/three-pin-native-link-review.md) |
+
 ## Reproduction
 
-[check/README.md](check/README.md) 给出 `uv run` 命令。有限枚举和矩阵计算使用标准库与精确算术；没有以数值有限尺寸拟合代替临界定理。
+[check/README.md](check/README.md) 给出 `uv run` 命令。有限枚举和矩阵计算的标准库、NumPy、精确有理算术或浮点阶段按各脚本登记；没有以数值有限尺寸拟合代替临界定理。
 
 ## Source
 
@@ -127,6 +139,6 @@
 
 ## Continuation
 
-第十四批接续重点：固定 NR 深度后估计原接受平均中的深层接触与局部消息；在原 native 可测记录内构造正非线性方向，在 \(\delta_R=o(\alpha)\) 时保留至少主阶的线性删除成本；控制真实 pair tilt 的方差超额积分或原奇边缘四次源压力。晚到 [matched-reference 完整后验核读](input/batch14-late-screen.md) 已使同一 SQ 固定小正强度的次数尾不再作为开放接口；其 fixed-alpha/scale/degree 次序与 PT 的显式缩弱强度界分别保留。具体见 [open estimates §§4.29–4.32](work/open-estimates.md)，原全实尺度固定幂 law、正 Binder 和特殊共形协变继续是目标。
+第十五批接续重点：研究三点平方能量的原删除解释与正幅度；支付真实 Gaussian 输出的似然平方权或指定命中子和的累计正漂移；在固定稀释核下估计原接受平均的优化树成本及全部 AD 消息；控制 MT 已准确剥离条件接触后的真实奇边缘二次加四次预测压强。详见 [本批接续问题](output/batch-15.md) 与 [open estimates §§4.33–4.36](work/open-estimates.md)。既有 matched-reference 固定小强度完整尾保持有效，但不提供正 Binder；三次分量访问的候选界未获 exact source-law 核准，不作为输入。原全实尺度固定幂 law、正 Binder 和特殊共形协变继续是目标。
 
 持续记录见 [work/ledger.md](work/ledger.md)，精确待证估计与完整目标对照见 [work/open-estimates.md](work/open-estimates.md)。后续在真实各向异性 N/F、真实源簇的平均删域作用、边界非线性预测、正磁化四阶缺陷及固定纯幂全尺度识别之间按估计调整投入。已有 law 极限的全部 Schwartz 矩、离对角实解析、原格点点核识别、连续旋转、全平面 RP 及 Gaussian 配对接触均已接通；全族固定幂紧性还供给无标量接触、聚类和平面迹。微观融合已有连通管预算和真实键源差分，但应力尺度所需的更强有符号抵消及非零混合响应仍缺失。第九批已完成二次动量接触余项的独立重建及同步全文对照，后续优先考察保留准确源实现的接触减除、比现有 Dirichlet 预算更强的分离谱消失，以及同一个源的非零 packet 响应。原始键场的独立 Gaussian 接触噪声与正间隙 OS 作用分别处理；正源路线保留有符号尺度抵消及 scalar fusion 的严格缺口。固定纯幂非零全 law、严格非 Gaussian 幅度和特殊共形协变仍未建立。原题的模型、归一化、全序列与全部有限 admissible Möbius 量词保持不变。
