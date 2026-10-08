@@ -2,6 +2,27 @@
 
 Audit date: 2026-10-06. Repository snapshot: **f0b3f4bdf6165b10c6b543626709258e0f2dc13d**. Existing research units were read only. This report is an input audit, not a certification of every inherited proof or a solution of the original problem.
 
+## Batch73 source audit — prediction, current law and genuine potentials
+
+[PB](prediction-boundary-collective-loop-cost.md) and its [independent review](review-prediction-boundary-collective-loop-cost.md) preserve the original-Q experiment and separate unchanged spin law. [CMG](positive-potential-resolvents-and-markov-boundary.md) and its [independent review](review-positive-potential-resolvents-and-markov-boundary.md) preserve genuine coordinate multiplication and distinguish positive occupation from local precision. The [source index](../input/batch73-source-index.json) archives complete raw texts, complete actual raw-review prefixes, exact maps, roles and actual-reading scopes.
+
+| Credited input | Actual Git blob | Adopted content and boundary |
+|---|---|---|
+| BP canonical / full proof | 4145406234a6ab091be4c726891e9908efbbe1a4 /3d52606c262605ae02f8231c91e97343752262e5 | Actual mixed conditional fields and entrywise DSS comparison; not Loewner domination |
+| HP / own NP | 3c3876178ed92e47961d7ee0aaa6c2ab057ca9da /fe778f350455c9d04d3357d7e81571d00ab7e121 | Current hit/prediction slack and fixed-real-scale source passage |
+| SCC / SACT | c7a751dc3f1f1d6d0ebea038ee4ec78cb8d7648a /edbc0fe9b40466c788cbda2c66021c358ae8aa7a | Exact current deletion/component recurrence; SACT Section4 already proves the common-source forest bound |
+| Forest supplement | 7f1034b2afd02738a1ad17dc2dfb6188e376d987 | Full253-LF manuscript read at separately recorded author/reviewer/root times; extra attribution, no required PB rewrite |
+| CLC | e4529762d9eac1dac49bb878e9d93a4586090119 | Owns old K10/CW fixtures, quartic/current-size inputs and collective collision correction; new PB isolates genuine spin prediction |
+| RC / OE | f69e616b5f9132d285a33df8bd3cc67958c647dd /f6baaca18bf2b7159fca03ac3fe4b31ac9e5527d | Original-SQ physical capacity/energy at their own exact normalizations; endpoint logarithm remains |
+| RHC main / review / audit | 5ec7d83fb4d4006a296903558e04a773675be2ee /fe5f6eef5556cb3f785cdc3652f7f54f705768d4 /0319203207de890853ec42bf612a15dfc6425a76 | Actual batch86 banners and preserved batch85 history; response clock differs from ordinary spin prediction |
+| OP / NPM | ee24cb9e12350e440852fe6e045462b85e7a5ab5 /2b249ccc73fcafde0c29a4ff00b9e5a721e856c4 | Linear site channel and fixed-profile occupation consistency; no identified continuum inverse or locality |
+
+PB's [frozen author ledger](../input/batch73-prediction-boundary-source-execution.json) records17 direct bodies, primary statement ranges, exact K10 execution and earlier non-proof floating diagnostics. Its independent reviewer actually reads those17 plus the forest supplement:18 bodies /4912 LF. Linked ancestors are not thereby newly read. Root reads the full PB and review, the forest body, selected SACT Section4, actual RHC main/review/audit and the official DSS statement, with separate scopes.
+
+CMG's structural mechanism has historical antecedents; Sokal1982 Section5 p374 is cited only as historical evidence, not the status of a question in2026. Primary total-positivity, fractional Gaussian and stable/Feynman–Kac sources are read in the exact sections declared by each reader. Independent review identifies one necessary provenance correction: arXiv1905.00516v3 still has Section5.3, but omits the old cycle-specific passage/proposition. Root directly checks the full current Section5.3; the reviewer independently compares the older author-uploaded passage. Both raw250 and its replacement are preserved in the map. No displayed proof or mathematical scope changes.
+
+Identity, complete/selected semantic reading, computation and path/tree publication are distinct. Every unit remains equal and read-only outside P332. A source-ratio clock, auxiliary complete graph, block covariance, fractional Gaussian comparison or unpublished next investigation is not promoted to a solution of the original Ising conformal-limit problem.
+
 ## Batch72 source audit — NPM plane normalization and limiting-law scope
 
 The [NPM manuscript](natural-plane-occupation-measures.md) contains all275 frozen author lines and21 complete displays; its [review](review-natural-plane-occupation-measures.md) preserves the sole complete nonauthor mathematical review plus a separately signed later exact binding. The [source index](../input/batch72-source-index.json) archives the full actual raw manuscript, full raw review prefix, reversible map, roles and actual-read records. The old primary/source ancestry is adopted only at the exact complete, selected or retained reading scope in those bodies.

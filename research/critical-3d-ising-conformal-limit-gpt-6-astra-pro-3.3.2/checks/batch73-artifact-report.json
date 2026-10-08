@@ -1,0 +1,451 @@
+{
+  "schema": "ising-3.3.2/batch73-artifact-report/v2",
+  "prepared_utc": "2026-10-08 19:35:37 UTC",
+  "files_excluding_this_report": [
+    {
+      "path": "ENTRY.md",
+      "kind": "modified",
+      "bytes": 184699,
+      "lines": 1242,
+      "sha256": "66e6ff3b5764e2f01a5141a018056f49472813a70bbb80828ae0e6fe2d618739",
+      "git_blob_sha": "6f47d20ddfabf2ef6f9a4b96dfe5d4c613793d8b"
+    },
+    {
+      "path": "README.md",
+      "kind": "modified",
+      "bytes": 256646,
+      "lines": 2391,
+      "sha256": "87bdfc04b5e01ccdebbcd5a4d9157670aedceed11cbd403fd7e77cf30680e501",
+      "git_blob_sha": "7c405c03e7e46c5984df5f46e6ed851efd95ca2d"
+    },
+    {
+      "path": "checks/README.md",
+      "kind": "modified",
+      "bytes": 129002,
+      "lines": 730,
+      "sha256": "27107542262c7adcd2128b0f687c823f64cd38a089f6566ed853f032bc5278fe",
+      "git_blob_sha": "bff9ddf2ee825fe1feda027c0b5544f3c5199b71"
+    },
+    {
+      "path": "output/status.md",
+      "kind": "modified",
+      "bytes": 335497,
+      "lines": 3642,
+      "sha256": "79873a52f7ed4805253fd2f2c85d574ed0669359869ade631a94130d72c7207c",
+      "git_blob_sha": "bb709a1e8c3f50c38214e31e2b12ed73d5c035d2"
+    },
+    {
+      "path": "work/source-audit.md",
+      "kind": "modified",
+      "bytes": 276751,
+      "lines": 1389,
+      "sha256": "0b2e7c7d977147e1ce0e84a28086b87e84c1516fb1e3e127485fec2d37c82f9a",
+      "git_blob_sha": "41b9e897480b39e08951877974529a515a20eaa0"
+    },
+    {
+      "path": "work/prediction-boundary-collective-loop-cost.md",
+      "kind": "new",
+      "bytes": 22517,
+      "lines": 290,
+      "sha256": "ce151e3859523a91815a3ee22dfc0b795c11902458e5c572e7a050737f7f7905",
+      "git_blob_sha": "b3441f980238beaf1e1d6c2eb121acb93831e04e"
+    },
+    {
+      "path": "work/review-prediction-boundary-collective-loop-cost.md",
+      "kind": "new",
+      "bytes": 36461,
+      "lines": 260,
+      "sha256": "ed3eaac8fc72f34aad8b46d8297e5dd7003522ef0d4e5ffde31cc3856c011e32",
+      "git_blob_sha": "f79c4323d2b035a85d41d558c1ec74b5c14a36b8"
+    },
+    {
+      "path": "work/positive-potential-resolvents-and-markov-boundary.md",
+      "kind": "new",
+      "bytes": 28241,
+      "lines": 270,
+      "sha256": "89833a76cf0624811b21baf93df3865e49f9baee3410797d3724f652fc1a596d",
+      "git_blob_sha": "f76aaa45a78d21e7945bff08bfd359a4f76eae20"
+    },
+    {
+      "path": "work/review-positive-potential-resolvents-and-markov-boundary.md",
+      "kind": "new",
+      "bytes": 45425,
+      "lines": 270,
+      "sha256": "634baacf81b44d894c4e24ec7b1872e9326fa7cd74754c59f04670883c091416",
+      "git_blob_sha": "b7be4195784198a618d191fe4cfea0d24500658c"
+    },
+    {
+      "path": "input/batch73-resumption.md",
+      "kind": "new",
+      "bytes": 8402,
+      "lines": 43,
+      "sha256": "a0893cbc8bf392939f4a3cea048258b9d2320eb9267e63fac718bf713f0c5946",
+      "git_blob_sha": "bdf4292f1412e4457d96f598a4dd0034f279199f"
+    },
+    {
+      "path": "checks/prediction-boundary-k10-exact-body.js",
+      "kind": "new",
+      "bytes": 2421,
+      "lines": 32,
+      "sha256": "3cf4635016ae0a4bd190d23963b39df08db6ec255c4ad993f1b95958c9f745d9",
+      "git_blob_sha": "af6be951bd6a94ab3647ff143890e5381dd50515"
+    },
+    {
+      "path": "checks/prediction-boundary-k10-exact-output.json",
+      "kind": "new",
+      "bytes": 3161,
+      "lines": 20,
+      "sha256": "8a70645d9687efda557d02486136aa5f5082ad53a1482ca668e018908068cb32",
+      "git_blob_sha": "e0ebb096972e8476824f587ac8bb6b3bb00e7662"
+    },
+    {
+      "path": "input/batch73-prediction-boundary-source-execution.json",
+      "kind": "new",
+      "bytes": 14329,
+      "lines": 308,
+      "sha256": "17440a6bc951a6cd0a84ec28fb25d2a963fc1756cc22095ec0d64246582bb17a",
+      "git_blob_sha": "5a5c1ece2f6ea296ad78d1053cb1077ea52a5bad"
+    },
+    {
+      "path": "input/batch73-source-index.json",
+      "kind": "new",
+      "bytes": 305426,
+      "lines": 1530,
+      "sha256": "bab475c09bab96e61b174593c413cd81ff1552913f9b01a2f4869c99c5a154c1",
+      "git_blob_sha": "7dcd7d5d231aef74111ac540c015eb7adac875c5"
+    }
+  ],
+  "verification": {
+    "required_mathematical_or_scope_corrections": 0,
+    "all_raw_reviews_separately_actual": true,
+    "all_final_review_prefixes_preserved": true,
+    "independent_final_bindings": {
+      "PB": {
+        "reviewer": "batch71_recovery/markov_fractional_sources",
+        "complete_mathematical_reviewer": "batch71_recovery/markov_fractional_sources",
+        "final_binding_scope": "Same complete mathematical reviewer performs final exact binding.",
+        "verdict": "PASS",
+        "actual_final_review": "f79c4323d2b035a85d41d558c1ec74b5c14a36b8"
+      },
+      "CMG": {
+        "reviewer": "capacity_boundary_research",
+        "complete_mathematical_reviewer": "capacity_boundary_research",
+        "final_binding_scope": "Same complete mathematical reviewer performs final exact binding.",
+        "verdict": "PASS",
+        "actual_final_review": "b7be4195784198a618d191fe4cfea0d24500658c"
+      }
+    },
+    "history_navigation_changes_only": false,
+    "declared_source_attribution_additions": {
+      "PB": null,
+      "CMG": null
+    },
+    "no_new_numerical_execution": false,
+    "execution_validation": {
+      "new_mathematical_computation": true,
+      "exact_PB": {
+        "code_blob": "af6be951bd6a94ab3647ff143890e5381dd50515",
+        "output_blob": "e0ebb096972e8476824f587ac8bb6b3bb00e7662",
+        "started_utc": "2026-10-08 19:09:11 UTC",
+        "completed_utc": "2026-10-08 19:09:11 UTC",
+        "whole_output_equal": true,
+        "output_digest": {
+          "bytes": 3161,
+          "lines": 20,
+          "sha256": "8a70645d9687efda557d02486136aa5f5082ad53a1482ca668e018908068cb32",
+          "git_blob_sha": "e0ebb096972e8476824f587ac8bb6b3bb00e7662"
+        },
+        "check_results": {
+          "gapGT13over1000": true,
+          "gapLT14over1000": true,
+          "bPositive": true,
+          "sPositive": true,
+          "Qnonnegative": true
+        },
+        "Qsum": "1/1",
+        "original_deletion_identity_error": "0/1",
+        "scope": "Coordinator author-side exact replay of the whole inspected 32-logical-line /31-literal-LF pure BigInt checker, after independent algebraic reconstruction of PB5–PB7. Same-checker replay is not an independent new algorithm or nonauthor mathematical review. No floating inference or current multiplicity cutoff.",
+        "pre_execution_review": "Complete checker and output were read in full: checker32 logical lines/31 literal LF/no terminal LF. Code only implements finite integer/rational sums and binomial coefficients.",
+        "line_count_correction": {
+          "bytes": 2421,
+          "literal_LF": 31,
+          "logical_lines": 32,
+          "terminal_LF": false,
+          "CR": 0,
+          "scope": "The retained digest helper's lines field counts logical lines for non-LF-terminated text. Earlier coordinator/author task messages loosely said32 LF; the actual checker has31 literal LF and32 logical lines, with no terminal LF. Frozen checker/ledger bytes are unchanged.",
+          "verified_utc": "2026-10-08 19:13:11 UTC"
+        }
+      },
+      "author_PB": {
+        "start": {
+          "current_time": "2026-10-08 18:59:04 UTC"
+        },
+        "finish": {
+          "current_time": "2026-10-08 18:59:04 UTC"
+        },
+        "source": {
+          "bytes": 2421,
+          "lines": 32,
+          "sha256": "3cf4635016ae0a4bd190d23963b39df08db6ec255c4ad993f1b95958c9f745d9",
+          "git_blob_sha": "af6be951bd6a94ab3647ff143890e5381dd50515"
+        },
+        "output": {
+          "bytes": 3161,
+          "lines": 20,
+          "sha256": "8a70645d9687efda557d02486136aa5f5082ad53a1482ca668e018908068cb32",
+          "git_blob_sha": "e0ebb096972e8476824f587ac8bb6b3bb00e7662"
+        },
+        "input": {
+          "graph": "K_10",
+          "n": 10,
+          "t": "1/10",
+          "f": "all ten coordinates equal one"
+        },
+        "Qsum": "1/1",
+        "identity": "0/1",
+        "checks": {
+          "gapGT13over1000": true,
+          "gapLT14over1000": true,
+          "bPositive": true,
+          "sPositive": true,
+          "Qnonnegative": true
+        }
+      },
+      "exploratory_PB_not_proof": {
+        "screen_120": {
+          "actually_run": true,
+          "clock": "2026-10-08 18:42:55 UTC",
+          "model": "120 finite seven-vertex auxiliary graphs, fixed LCG seed 239512",
+          "arithmetic": "floating",
+          "max_ratio": 1.0984406044548072,
+          "max_deletion_identity_error": 1.9984014443252818e-15,
+          "max_Q_mass_error": 8.881784197001252e-16,
+          "min_normalized_connected_coefficient": -2.8033131371785203e-15,
+          "conclusion": "No counterexample found; not a theorem, absence claim or critical conclusion; output not adopted as proof"
+        },
+        "K10_float": {
+          "actually_run": true,
+          "timestamp": "Individual run timestamp not recorded; before exact 18:59:04 UTC rerun",
+          "role": "Full-subset floating diagnosis of the old fixture prompted exact rational projection certificate",
+          "adopted_as_certificate": false
+        }
+      },
+      "scope": "PB K10 has exact BigInt rational evidence and distinct author/root/reviewer same-source replays; CW is analytic. CMG has an independently implemented and actually executed finite rational checker, fully preserved in its actual evidence bundle. Root read its complete code/output without adding a duplicate run. Exploratory floats are not proof. No limiting, original-model or conformal theorem is certified by numerical extrapolation.",
+      "checker_line_count": {
+        "bytes": 2421,
+        "literal_LF": 31,
+        "logical_lines": 32,
+        "terminal_LF": false,
+        "CR": 0,
+        "scope": "The retained digest helper's lines field counts logical lines for non-LF-terminated text. Earlier coordinator/author task messages loosely said32 LF; the actual checker has31 literal LF and32 logical lines, with no terminal LF. Frozen checker/ledger bytes are unchanged.",
+        "verified_utc": "2026-10-08 19:13:11 UTC"
+      },
+      "independent_PB": {
+        "reviewer": "batch71_recovery/markov_fractional_sources",
+        "actual_review": "08b0fa4b3d36f0a21aaa5318aa998859cb9eba0e",
+        "execution_utc": "2026-10-08 19:13:33 UTC",
+        "same_checker": true,
+        "independent_implementation": false,
+        "whole_output_equal": true,
+        "code_blob": "af6be951bd6a94ab3647ff143890e5381dd50515",
+        "output_blob": "e0ebb096972e8476824f587ac8bb6b3bb00e7662"
+      },
+      "independent_CMG": {
+        "actual_evidence_bundle": {
+          "bytes": 56181,
+          "lines": 145,
+          "sha256": "8ee1fc3533756b79811548b1d683d0c742c09051821bf37d4e0a7386caf82821",
+          "git_blob_sha": "31bbbe61eb5182f00019671549a477b92e7c000a",
+          "actual": true,
+          "freeze_utc": "2026-10-08 19:27:37 UTC",
+          "actual_create_started_utc": "2026-10-08 19:29:07 UTC",
+          "actual_create_completed_utc": "2026-10-08 19:29:07 UTC",
+          "actual_single_object_readback_utc": "2026-10-08 19:29:17 UTC",
+          "root_actual_fetch_utc": "2026-10-08 19:30:03 UTC"
+        },
+        "nested_verification": {
+          "all_equal": true,
+          "objects": [
+            {
+              "key": "review",
+              "bytes": 36764,
+              "lines": 217,
+              "sha256": "635a329ab82f1b393a294324c3a63f215e93b1269b99882715ee02723c5e1859",
+              "git_blob_sha": "4d42127eaff850d5923a94bdd09a4ac3004935f7",
+              "literal_lf": 217,
+              "whole_frozen_identity_equal": true
+            },
+            {
+              "key": "checker",
+              "bytes": 6819,
+              "lines": 61,
+              "sha256": "13cc0a3aa85a8ef6879c4717ba944a48fd83dfb94f171e591f3209e51f073676",
+              "git_blob_sha": "c2c8abca2139140a453848f6044bc38bc6955524",
+              "literal_lf": 61,
+              "whole_frozen_identity_equal": true
+            },
+            {
+              "key": "actual_checker_output",
+              "bytes": 4673,
+              "lines": 286,
+              "sha256": "3dcaf3ca4e5af848e325a65ab7f1d939a9ccf1c209665e6cfd5c615379a7293e",
+              "git_blob_sha": "326355aa06003e221956a23253481c6321b751c2",
+              "literal_lf": 286,
+              "whole_frozen_identity_equal": true
+            }
+          ],
+          "completed_utc": "2026-10-08 19:30:23 UTC"
+        },
+        "execution_ledger": {
+          "schema": "cmg-review-execution-ledger-v1",
+          "reviewer": "capacity_boundary_research",
+          "role": "sole complete independent nonauthor mathematical reviewer of frozen CMG",
+          "reviewed_actual_blob": {
+            "bytes": 27153,
+            "lines": 270,
+            "sha256": "a9e5349a8e8ac791363796b05c7011a8ed444f8ae0648c7eb2430fb13b7cbed8",
+            "git_blob_sha": "76ae94e5d2cc2ef6c5aee4f8f9e5e2adbaee161e"
+          },
+          "author_freeze_utc": "2026-10-08 19:08:29 UTC",
+          "review_freeze_utc": "2026-10-08 19:27:37 UTC",
+          "proof_tags_checked": [
+            "CMG1",
+            "CMG2",
+            "CMG3",
+            "CMG4",
+            "CMG5",
+            "CMG6",
+            "CMG7",
+            "CMG8",
+            "CMG9",
+            "CMG10",
+            "CMG11",
+            "CMG12",
+            "CMG13",
+            "CMG14",
+            "CMG15",
+            "CMG16",
+            "CMG17",
+            "CMG18",
+            "CMG19",
+            "CMG20",
+            "CMG21",
+            "CMG22"
+          ],
+          "independent_execution": {
+            "start_utc": "2026-10-08 19:19:33 UTC",
+            "finish_utc": "2026-10-08 19:19:33 UTC",
+            "invocation": "new Function(exact checker source)() in functions.exec V8; the serialized checker string has one terminal LF",
+            "language": "JavaScript; BigInt exact rational arithmetic",
+            "source_identity": {
+              "bytes": 6819,
+              "lines": 61,
+              "sha256": "13cc0a3aa85a8ef6879c4717ba944a48fd83dfb94f171e591f3209e51f073676",
+              "git_blob_sha": "c2c8abca2139140a453848f6044bc38bc6955524"
+            },
+            "output_identity": {
+              "bytes": 4673,
+              "lines": 286,
+              "sha256": "3dcaf3ca4e5af848e325a65ab7f1d939a9ccf1c209665e6cfd5c615379a7293e",
+              "git_blob_sha": "326355aa06003e221956a23253481c6321b751c2"
+            },
+            "first_and_only_checker_execution": true,
+            "all_assertions_passed": true,
+            "no_floating_point_sign_decision": true,
+            "label_scope_note": "Checker label CMG8 zero-u refers to the adjacent Section 2 unnumbered example; the numbered Dirichlet-form display was reviewed analytically."
+          },
+          "hashing_helper": {
+            "actual_existing_git_blob": "e734ceb2f38786dacb508514a3b8440332026ba9",
+            "retained_exact_source_digest": {
+              "bytes": 2951,
+              "lines": 17,
+              "sha256": "abeb1d2a9d7530a42e909c63d4a4e810c41900adcab31a2af5ee59c2e0bb7be1",
+              "git_blob_sha": "e734ceb2f38786dacb508514a3b8440332026ba9"
+            },
+            "use_scope": "Previously actually read and calibrated helper retained in memory, recomputed identity in this review; no new primary-paper reading claim."
+          },
+          "source_binding_checks": {
+            "checkpoint_queried": "60be50e24f1e89a5ff4b94bcda71bd9b5473e02c",
+            "tree_entries": 5023,
+            "truncated": false,
+            "path_bindings": [
+              {
+                "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/bounded-precision-occupation-spectral-mixtures.md",
+                "actual_blob": "ee24cb9e12350e440852fe6e045462b85e7a5ab5",
+                "bytes": 34951
+              },
+              {
+                "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/natural-plane-occupation-measures.md",
+                "actual_blob": "2b249ccc73fcafde0c29a4ff00b9e5a721e856c4",
+                "bytes": 31057
+              }
+            ],
+            "npm_raw_canonical_differing_lines": [
+              3,
+              275
+            ],
+            "npm_original_review_is_exact_prefix": true,
+            "npm_review_semantic_scope": "Original prefix fetched and hashed, not completely semantically reread; signed binding appendix read in full."
+          },
+          "persistence_status": "memory-only; no write attempted or authorized in this CMG review task; prospective hashes are not actual saved objects"
+        },
+        "root_full_code_output_read_utc": "2026-10-08 19:30:31 UTC",
+        "root_reexecuted": false,
+        "complete_evidence_archive_location": "sources.CMG.complete_actual_review_evidence_bundle.text in the batch73 source index"
+      }
+    },
+    "original_target": "OPEN",
+    "required_source_provenance_corrections": 1,
+    "declared_source_provenance_corrections": {
+      "PB": [],
+      "CMG": [
+        {
+          "raw_line": 250,
+          "from": "omits that section",
+          "to": "omits that cycle-specific passage and proposition",
+          "reason": "The accessed v3 retains Section5.3 on Ising models without external field; it omits the old cycle-specific passage and Proposition5.3, not that entire section. The new finite counterexample is independently derived and unchanged.",
+          "reported_by": "capacity_boundary_research",
+          "report_utc": "2026-10-08 19:22:18 UTC or shortly after (message received; no separate clock captured)"
+        }
+      ]
+    },
+    "PB": {
+      "full_forward_equal": true,
+      "full_inverse_equal": true,
+      "display_blocks": 33,
+      "all_math_blocks_equal": true,
+      "changed_raw_lines": [
+        3,
+        290
+      ],
+      "required_mathematical_corrections": 0,
+      "required_source_provenance_corrections": 0,
+      "explicit_source_provenance_corrections": []
+    },
+    "CMG": {
+      "full_forward_equal": true,
+      "full_inverse_equal": true,
+      "display_blocks": 22,
+      "all_math_blocks_equal": true,
+      "changed_raw_lines": [
+        3,
+        250,
+        270
+      ],
+      "required_mathematical_corrections": 0,
+      "required_source_provenance_corrections": 1,
+      "explicit_source_provenance_corrections": [
+        {
+          "raw_line": 250,
+          "from": "omits that section",
+          "to": "omits that cycle-specific passage and proposition",
+          "reason": "The accessed v3 retains Section5.3 on Ising models without external field; it omits the old cycle-specific passage and Proposition5.3, not that entire section. The new finite counterexample is independently derived and unchanged.",
+          "reported_by": "capacity_boundary_research",
+          "report_utc": "2026-10-08 19:22:18 UTC or shortly after (message received; no separate clock captured)"
+        }
+      ]
+    },
+    "all_display_blocks_preserved": 55
+  },
+  "scope": "Identity/link/reversible-map checks are distinct from complete manuscript reviews. Mathematical computations, if used, are separately documented in execution_validation; no future publication certified."
+}

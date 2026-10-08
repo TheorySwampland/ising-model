@@ -2,7 +2,22 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: 72 — natural-plane occupation measures
+## Latest research batch: 73 — prediction remainder and positive-potential structure
+
+| Manuscript and hypotheses | Established result | Remaining limitation |
+|---|---|---|
+| [PB](work/prediction-boundary-collective-loop-cost.md), finite free zero-field ferromagnet with one common nonnegative source | Original-Q averaging stays separate from the spin conditional law; Pi=delta+b, Theta=Pi+s, b,s>=0 | Credited old identities; no generic fixed-C comparison |
+| PB, old K10 fixture at tanh J=1/10 | New exact genuine-prediction correction satisfies13/1000<b-delta/10<14/1000 | Violates the forest coefficient, not Pi<=2delta or every fixed factor |
+| PB, old critical complete-graph family J=1/n | Uniform analytical conditional-field window gives liminf b_n>0 despite t_max→0 | Growing degree and auxiliary source; no critical cubic counterexample |
+| [CMG](work/positive-potential-resolvents-and-markov-boundary.md), finite SPD A with A^-1u>0 | Full CM iff symmetric M-matrix precision and u>=0; finite killed-chain h-transform including zero killing coordinates | No continuum inverse/domain or locality theorem |
+| CMG, actual sitewise Gaussian linear observations | Exact Schur residual and finite criterion; exact positive-block and mixed-field diagnostics | Block-sum observations differ from independent site potentials |
+| CMG, transient fractional comparison | One positive source-path measure realizes all bounded positive potentials; precision is nonlocal and two-point OS holds | Gaussian comparison, not the non-Gaussian Ising limit |
+
+The [PB review](work/review-prediction-boundary-collective-loop-cost.md) reconstructs the conditional-spin variance proof and all exact rational sums. The [CMG review](work/review-positive-potential-resolvents-and-markov-boundary.md) independently checks the criterion, matrices, site-Schur boundary and fractional construction. The sole requested change is a precisely recorded source-version wording in CMG; all55 complete mathematical display blocks stay unchanged. [Checks](checks/README.md) distinguish derivation, arithmetic reproduction and immutable-object verification.
+
+The original-model route still needs a law-preserving boundary/native estimate and a nonvanishing critical witness. The logarithmic capacity lower bound stays logarithmic even under a hypothetical fixed b/delta factor. NPM's conditional spatial law and these finite tests do not yet identify a unique continuum Ising operator. The original pure-power, full-mesh, non-Gaussian conformal-limit goal remains open. [Status](output/status.md) | [Sources](input/batch73-source-index.json).
+
+## Previous research batch: 72 — natural-plane occupation measures
 
 [NPM](work/natural-plane-occupation-measures.md) and its [review](work/review-natural-plane-occupation-measures.md) construct the naturally normalized plane measure of the original bulk-source complete current component. This adds a spatial measure theorem to the previous scalar VW result. The source mixture, vacuum current and prescribed SQ are unchanged; lambda_G is comparable to lambda_R/R, so this observer is outside the old bounded bulk-precision hypothesis.
 
