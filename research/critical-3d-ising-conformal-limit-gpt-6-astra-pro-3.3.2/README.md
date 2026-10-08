@@ -2,7 +2,21 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: 75 — faithful plane covariance and the occupation-law factor
+## Latest research batch: 76 — complete microscopic plane prediction, from smooth to point sources
+
+Batch 76 adds [HPC](work/hard-plane-linear-energy-continuity.md) and its [complete independent review](work/review-hard-plane-linear-energy-continuity.md), followed by [HPS](work/separated-source-plane-prediction.md) and its [complete independent review](work/review-separated-source-plane-prediction.md). The original non-Gaussian conformal-limit target remains **OPEN**.
+
+HPC proves the missing upper bound for the full microscopic plane's optimal linear prediction of the original Gaussian and every other fixed real Schwartz source. Its proof retains the original Gaussian calibration and selected SQ list. Critical Fourier absolute continuity and coordinate momentum monotonicity are proved from the named subcritical primary statements and the finite-free endpoint passage. Separate three- and two-dimensional periodizations identify the full spectral measure and its true plane marginal. Essential-uniform density convergence on good boxes, paid discarded source mass, and a smaller truncated fiber denominator then give the upper bound; fixed smooth momentum decoders and the independently convergent plane marginal give the lower bound. No inverse is passed through a norm limit.
+
+For the Gaussian, this identifies the hard-plane linear residual with PFI's strict continuum residual on every selected kernel branch. Subsequence compactness gives a qualitative eventual lower bound above zero and upper bound below one across the prescribed SQ list. The same proof gives uniform soft-to-hard approximation of the actual linear-noise profile and convergence for arbitrary strengths tending to infinity on a selected branch. These statements do not extend the current occupation-law error to growing strength or identify a prelimit occupation atom.
+
+HPS transfers the smooth-source theorem to deterministic signed lattice measures in a fixed compact set separated from the plane, with uniformly bounded total variation and a weak measure limit. The approximation error is measured by the continuous off-diagonal reflected covariance, using a direct site-reflection-positive inequality. This pays point sources and their finite Gram matrices even though their ordinary bulk variances can diverge in the chosen scaling. The continuum limit is the Riesz representer of a boundary functional, not an asserted continuum point random variable. Folding treats two-sided separated sources in the precise symmetric projection sense.
+
+Only after this linear theorem is established does HPS invoke the separately credited critical infinite-plane conditional-product identity from Unit 3.3.7. It yields a nonnegative exact limiting defect between nonlinear conditional energy and linear energy. Under an additional Riesz covariance assumption, the point defect is strictly positive for exponents in (1/2,1), with the known explicit coefficient. The general SQ-kernel theorem asserts no such strictness. The full nonlinear boundary-posterior upper-semicontinuity required by CP remains open.
+
+The complete provenance and execution boundaries are in the [batch 76 resumption](input/batch76-resumption.md), [source index](input/batch76-source-index.json) and [artifact report](checks/batch76-artifact-report.json). No new mathematical simulation or numerical experiment is used. The next trace-form investigation tests whether the occupation-law Dirichlet condition is already compatible with original two-point structure; it does not retroactively strengthen these results.
+
+## Previous research batch: 75 — faithful plane covariance and the occupation-law factor
 
 Batch 75 continues the actual critical free nearest-neighbor Ising model and the same SQ radii used in [NKO](work/natural-plane-continuum-operator-compactness.md). It adds [PFI](work/natural-plane-faithfulness-and-bulk-projection.md) with its [complete review](work/review-natural-plane-faithfulness-and-bulk-projection.md), and [ICM](work/occupation-laplace-dirichlet-factor.md) with its [complete review](work/review-occupation-laplace-dirichlet-factor.md). Other units remain equal and read-only; their theorems are reused only after checking the relevant assumptions and actual text.
 

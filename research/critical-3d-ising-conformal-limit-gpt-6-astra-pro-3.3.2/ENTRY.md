@@ -8,7 +8,23 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
-### Current continuation: batch 75
+### Current continuation: batch 76
+
+The original target remains **OPEN**. This batch closes the previously explicit microscopic **linear** energy-continuity gap in two stages: [HPC, the complete plane and fixed smooth sources](work/hard-plane-linear-energy-continuity.md), and [HPS, deterministic signed sources separated from the plane](work/separated-source-plane-prediction.md). Both use the original critical free nearest-neighbor model and the same prescribed SQ radii and extracted kernel as [NKO](work/natural-plane-continuum-operator-compactness.md).
+
+**HPC controls all microscopic plane coefficients.** It proves that the optimal closed-linear-span prediction energy converges to the continuum fiber-regression energy. The additional original-model input is coordinate momentum monotonicity, paid at the critical free endpoint. Good-box density convergence, a uniform polynomial spectral mass budget, source-tail control and a truncated normal denominator give the upper bound. A separately proved convergence of the genuine plane spectral marginal gives the lower bound. Generic operator/source convergence alone is not substituted for this argument.
+
+For the original Gaussian source, [PFI](work/natural-plane-faithfulness-and-bulk-projection.md) now yields a qualitative fixed two-sided linear-residual bound on the prescribed SQ tail. The genuine linear-noise proxy approaches its hard-plane limit uniformly in the stated successive-limit sense, and along each selected branch any observation strengths tending to infinity have the same limit. Every fixed real Schwartz source also has the stated unnormalized variance, linear-energy and residual limits; this does not assert a positive recovered fraction for every source.
+
+**HPS includes point sources without constructing point-valued fields.** For deterministic signed lattice measures supported in one fixed compact positive-distance half-space set, with bounded total variation and weak limit, the optimal plane prediction energy converges to the norm of a continuum boundary functional. Direct finite-box reflection positivity pays the error in replacing such a source by a fixed smooth one. The reflected kernel never meets its singular diagonal. Finite families and folded sources on both separated sides are included with their stated quantifiers.
+
+A separate HPS section imports Unit 3.3.7's actual critical infinite-plane conditional-product theorem, after checking its precise DSS/ADS premises. This identifies the limiting **difference** between full nonlinear conditional-prediction energy and optimal linear-prediction energy as a nonnegative reflected-energy defect. Under the additional, unproved Riesz hypothesis with exponent in (1/2,1), the point-source defect has the explicit strictly positive constant calculated by that unit. HPS supplies the missing microscopic linear upper bound at this interface; it does not establish the Riesz hypothesis or conditional-posterior continuity.
+
+The [CP6/CP14 criterion](work/conditional-boundary-projection-continuity.md) for the full conditional projection remains unpaid. Neither a linear residual floor nor a microscopic nonlinear-minus-linear gap proves a non-Gaussian limiting field by itself. A native nonvanishing original critical witness, fixed pure-power normalization, all-real-mesh field uniqueness, all Schwartz moments and full conformal covariance remain open.
+
+Both manuscripts have one complete nonauthor review each. The [source index](input/batch76-source-index.json), [resumption record](input/batch76-resumption.md) and [artifact report](checks/batch76-artifact-report.json) retain the exact raw objects, separate raw-review prefixes, reversible canonical maps, final bindings and reading scopes. Root is an author/contributor and supplies no additional independent review vote. Later trace-form compatibility work is a separate investigation and is not a premise here.
+
+### Previous continuation: batch 75
 
 Publication completed: research commit **d036df34984483636a05e297899c57192588687f**, tree **d789eceda4fc5f436c19641be470291f98c91ce5**. All **12 changed files /1690542 bytes** matched in complete actual-commit readback at **2026-10-08 20:50:11 UTC**. The full tree audit found **935 own files** and preserved all 7 intervening peer commit(s)' 154 changed paths. See the [publication receipt](output/batch75-publication.json). This subsequent two-file handoff is verified separately after writing.
 

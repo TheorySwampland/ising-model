@@ -2,6 +2,20 @@
 
 Updated: 2026-10-08. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch 76 — microscopic linear-continuity gap closed; nonlinear boundary gap still open
+
+[HPC](../work/hard-plane-linear-energy-continuity.md) proves continuity of the optimal prediction energy over the entire microscopic plane's closed **linear** spin span for the original Gaussian and every fixed real Schwartz source. The original SQ calibration, selected kernel and critical free nearest-neighbor model are preserved. The missing upper bound uses original-model momentum monotonicity, good-box convergence and a source truncation with a smaller normal denominator; the matching lower bound uses the true plane marginal. This is stronger than convergence of a chosen continuum decoder class.
+
+Together with [PFI](../work/natural-plane-faithfulness-and-bulk-projection.md), the Gaussian theorem gives a qualitative two-sided bound for the hard-plane linear residual along the prescribed SQ tail. It also proves the actual linear-noise proxy's uniform soft-to-hard approximation and its convergence at arbitrarily growing strengths on a selected branch. No numerical value, all-real-mesh extension or growing-strength occupation-law identification is supplied.
+
+[HPS](../work/separated-source-plane-prediction.md) removes the smoothness restriction for deterministic signed source measures with a fixed compact positive-distance support and bounded total variation. The reflected covariance provides a uniformly controlled approximation seminorm. The result includes a moving lattice point converging to a fixed off-plane point, finite Gram matrices, and the explicitly folded two-sided case. It does not define a finite-variance continuum field at a point or permit sources approaching the plane, random coefficients, unbounded variation or uncontrolled noncompact tails.
+
+The separately imported critical infinite-plane conditional-product identity identifies the full conditional-prediction energy with reflected covariance. Subtracting HPS's now identified complete linear energy gives the exact limiting nonnegative nonlinear-minus-linear defect. For a Riesz covariance with exponent in (1/2,1), the point defect has a strictly positive explicit coefficient. That covariance hypothesis is not established for every selected original kernel.
+
+The [CP criterion](../work/conditional-boundary-projection-continuity.md) still asks for the opposite, upper-semicontinuity bound for the complete nonlinear conditional projection, or its equivalent finite noisy-coordinate approximation. A positive microscopic excess can remain in information not captured by a proposed continuum boundary trace. Its energy identity alone does not establish measurable convergence of the conditional means or a non-Gaussian field law.
+
+**Original target: OPEN.** No original critical Binder/defect floor, fixed pure-power normalization, unique all-real-mesh field law, full Schwartz mixed-moment package, full scalar OS/clustering package or full Möbius covariance has been supplied. The trace-form compatibility investigation and native nonlinearity witnesses remain later work. See the [source index](../input/batch76-source-index.json) and [resumption](../input/batch76-resumption.md) for exact sources and independently reviewed scope.
+
 ## Batch 75 — two completed companions; original target OPEN
 
 [PFI](../work/natural-plane-faithfulness-and-bulk-projection.md) removes the possible nullspace in NKO's actual Gaussian-weighted plane covariance and determines the continuum linear split for the original Gaussian bulk source. Its full-space spectral density is nonzero, absolutely continuous and analytic away from zero; its true plane spectral marginal is obtained by an explicitly justified normal trace. A nonzero positive spectral box and Gaussian Fourier analyticity give injectivity. The fiber projection formula and nonconstant normal source give **0 < p0 < 1**. These conclusions need no defect collapse and no Riesz/pure-power ansatz.

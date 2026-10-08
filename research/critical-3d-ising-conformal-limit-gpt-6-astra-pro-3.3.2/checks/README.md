@@ -1,5 +1,17 @@
 # Reproducible finite mathematical checks
 
+## Batch 76 verification: complete microscopic linear energy and separated sources
+
+The [HPC review](../work/review-hard-plane-linear-energy-continuity.md) covers all **422 raw LF /40 complete displays**, including the critical-state Fourier passage, original normalization, independent plane marginal, good-box convergence, source budgets, quotient at a zero denominator, complete linear-span variational bounds and fixed Schwartz extension. The [HPS review](../work/review-separated-source-plane-prediction.md) covers all **344 raw LF /29 complete displays**, including the signed-measure quantifiers, reflection-positive error estimate, fixed-smoothing order of limits, continuum functional, point and folding cases, separately imported infinite-plane theorem and conditional Riesz calculation.
+
+Each is one complete independent nonauthor review. Root's author-side complete readings and the named coauthor sanity checks do not add independent votes. The later exact canonical binding by the same reviewer also adds no new mathematical-review vote.
+
+The [artifact report](batch76-artifact-report.json) and [source index](../input/batch76-source-index.json) distinguish complete analytical review from executed identity checks: every whole raw and review body is actually preserved, the canonical maps run forward and backward exactly, all **69 full display blocks** are unchanged, and link checks use the actual baseline plus the declared candidate paths. There is no simulation, numerical Fourier experiment, finite-spin enumeration or executed mathematical test.
+
+HPC's raw ends in its frozen scope paragraph; its author-freeze clock was separately recorded metadata. The canonical's appended history states this explicitly. A narrowly recorded optional history-introduction change in the artifact helper prevents inventing a freeze sentence in the raw. It alters neither the raw nor any mathematical statement, source correction declaration, independent-review requirement or guarded publication rule.
+
+These checks do not prove the original field-law goal, a nonlinear conditional-posterior estimate, a Riesz exponent, a Binder floor, or future publication. Publication receipts separately record the actual latest-parent scope guard, tree, commit, nonforce expected-SHA update and whole changed-body verification.
+
 ## Batch 75 verification: PFI and ICM
 
 The [PFI complete review](../work/review-natural-plane-faithfulness-and-bulk-projection.md) audits all 215 raw LF and all 17 complete PFI displays. The [ICM complete review](../work/review-occupation-laplace-dirichlet-factor.md) audits all 371 raw LF and all 34 complete ICM displays. Each includes every unnumbered argument, hypothesis, normalization, scope qualification and its own actual source-reading ledger. Both conclude PASS with zero required mathematical and zero source-text corrections.

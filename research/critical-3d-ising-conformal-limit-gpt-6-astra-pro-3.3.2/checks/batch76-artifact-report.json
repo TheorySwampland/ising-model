@@ -1,0 +1,185 @@
+{
+  "schema": "ising-3.3.2/batch76-artifact-report/v2",
+  "prepared_utc": "2026-10-08 21:40:57 UTC",
+  "files_excluding_this_report": [
+    {
+      "path": "ENTRY.md",
+      "kind": "modified",
+      "bytes": 197627,
+      "lines": 1292,
+      "sha256": "16bac5c6b45f80ca6ec239ec69a79e3881db55aa852c4ae07b221d4deb60f95d",
+      "git_blob_sha": "006f66728c048dd55f98fe471b8b746a3a5775e3"
+    },
+    {
+      "path": "README.md",
+      "kind": "modified",
+      "bytes": 265909,
+      "lines": 2436,
+      "sha256": "0416f87c86241489714a39732ab737a2c6845f53e26d1dba065c51cc23d27167",
+      "git_blob_sha": "253a83b114257a7c94076f0e589c1eedd85a5d9c"
+    },
+    {
+      "path": "checks/README.md",
+      "kind": "modified",
+      "bytes": 136192,
+      "lines": 766,
+      "sha256": "fa1226c2531d959fb97504c783c13bb446b69815240f24b460c9b746c4d036b7",
+      "git_blob_sha": "4167cd69fcce028a68d75cc03192c7f6cd5d2983"
+    },
+    {
+      "path": "output/status.md",
+      "kind": "modified",
+      "bytes": 344932,
+      "lines": 3682,
+      "sha256": "1b7162d1e8d3f246a3412a27dbd5a7729509aa59e5817a76f33362066af7c121",
+      "git_blob_sha": "06c1ed28d94403ea5c9ac558474e144f55c1dd38"
+    },
+    {
+      "path": "work/source-audit.md",
+      "kind": "modified",
+      "bytes": 286605,
+      "lines": 1436,
+      "sha256": "1438214f9772c131655bd3ee3ce823eeec707d9779c6691a2367679d98b6dadd",
+      "git_blob_sha": "dad8b49efabdf176fcfb9dfddc55585716c7b8a0"
+    },
+    {
+      "path": "work/hard-plane-linear-energy-continuity.md",
+      "kind": "new",
+      "bytes": 36450,
+      "lines": 422,
+      "sha256": "6eb03722af88035904498589c12d5531b2e60d327a94f86e53cdce808256909f",
+      "git_blob_sha": "f6ec9c0fb5080a81b72d8dde6bb0659762dfc0c7"
+    },
+    {
+      "path": "work/review-hard-plane-linear-energy-continuity.md",
+      "kind": "new",
+      "bytes": 53810,
+      "lines": 310,
+      "sha256": "82ea9a619b8ce5280d0cb3464a0330d3fd76e412bd47e4d55685e7733c11834c",
+      "git_blob_sha": "21c930589066e7d0ef31a375a7fdb91230aa5d1b"
+    },
+    {
+      "path": "work/separated-source-plane-prediction.md",
+      "kind": "new",
+      "bytes": 31160,
+      "lines": 344,
+      "sha256": "86d4808ff7517d6dcef0089131a506bc42511391cb4e96cc3db33593ac73511d",
+      "git_blob_sha": "917f61f2b34a02ca243158861df9099711f1d400"
+    },
+    {
+      "path": "work/review-separated-source-plane-prediction.md",
+      "kind": "new",
+      "bytes": 48292,
+      "lines": 297,
+      "sha256": "7b5ea911cce07b1c03907a9809c52677090762396c0ae3e82543a1f30b66cce3",
+      "git_blob_sha": "3fe9ffef6722c62a79f484defb4e7b3469373cc3"
+    },
+    {
+      "path": "input/batch76-resumption.md",
+      "kind": "new",
+      "bytes": 11855,
+      "lines": 63,
+      "sha256": "bdc377ddd0f2fb9cca306fc4b9504588268f1a23dd21e59cb93f98c0566380cb",
+      "git_blob_sha": "9d513b33e31134fb6ae7212398682eff3f9f1982"
+    },
+    {
+      "path": "input/batch76-source-index.json",
+      "kind": "new",
+      "bytes": 368658,
+      "lines": 1392,
+      "sha256": "903e3348a219ecaf25ecee7e01ca55dea8df2daab111c3e129b5810a8558be10",
+      "git_blob_sha": "6f977115a762f9c5efe587af0efd00d39b0d1500"
+    }
+  ],
+  "verification": {
+    "required_mathematical_or_scope_corrections": 0,
+    "all_raw_reviews_separately_actual": true,
+    "all_final_review_prefixes_preserved": true,
+    "independent_final_bindings": {
+      "HPC": {
+        "reviewer": "capacity_boundary_research",
+        "complete_mathematical_reviewer": "capacity_boundary_research",
+        "final_binding_scope": "Same complete mathematical reviewer performs final exact binding.",
+        "verdict": "PASS",
+        "actual_final_review": "21c930589066e7d0ef31a375a7fdb91230aa5d1b"
+      },
+      "HPS": {
+        "reviewer": "capacity_boundary_research",
+        "complete_mathematical_reviewer": "capacity_boundary_research",
+        "final_binding_scope": "Same complete mathematical reviewer performs final exact binding.",
+        "verdict": "PASS",
+        "actual_final_review": "3fe9ffef6722c62a79f484defb4e7b3469373cc3"
+      }
+    },
+    "history_navigation_changes_only": true,
+    "declared_source_attribution_additions": {
+      "HPC": null,
+      "HPS": null
+    },
+    "no_new_numerical_execution": true,
+    "execution_validation": {
+      "new_mathematical_computation": false,
+      "scope": "HPC and HPS are analytical proofs. Their complete manuscript reviews are separate from hashes, exact immutable-object equality, whole reversible maps, preserved display checks, link checks and tree/CAS guards. No simulation, numerical Fourier experiment, finite-spin enumeration or new mathematical program execution is used.",
+      "complete_display_blocks": 69,
+      "raw_proof_lines": 766,
+      "subjects": {
+        "HPC": {
+          "raw_lines": 422,
+          "displays": 40,
+          "authors": [
+            "batch71_recovery",
+            "root",
+            "batch71_recovery/markov_fractional_sources",
+            "batch71_recovery/hpc_author_sanity"
+          ],
+          "sole_nonauthor_reviewer": "capacity_boundary_research"
+        },
+        "HPS": {
+          "raw_lines": 344,
+          "displays": 29,
+          "authors": [
+            "root",
+            "batch71_recovery",
+            "batch71_recovery/hpc_author_sanity"
+          ],
+          "sole_nonauthor_reviewer": "capacity_boundary_research"
+        }
+      },
+      "source_readings": "Complete prior and fresh selected reads, author checks, independent review, external theorem statements and identity-only fetches are recorded separately. No complete external-paper audit or exhaustive priority search is claimed."
+    },
+    "original_target": "OPEN",
+    "required_source_provenance_corrections": 0,
+    "declared_source_provenance_corrections": {
+      "HPC": [],
+      "HPS": []
+    },
+    "HPC": {
+      "full_forward_equal": true,
+      "full_inverse_equal": true,
+      "display_blocks": 40,
+      "all_math_blocks_equal": true,
+      "changed_raw_lines": [
+        3,
+        422
+      ],
+      "required_mathematical_corrections": 0,
+      "required_source_provenance_corrections": 0,
+      "explicit_source_provenance_corrections": []
+    },
+    "HPS": {
+      "full_forward_equal": true,
+      "full_inverse_equal": true,
+      "display_blocks": 29,
+      "all_math_blocks_equal": true,
+      "changed_raw_lines": [
+        3,
+        344
+      ],
+      "required_mathematical_corrections": 0,
+      "required_source_provenance_corrections": 0,
+      "explicit_source_provenance_corrections": []
+    },
+    "all_display_blocks_preserved": 69
+  },
+  "scope": "Identity/link/reversible-map checks are distinct from complete manuscript reviews. Mathematical computations, if used, are separately documented in execution_validation; no future publication certified."
+}
