@@ -72,6 +72,18 @@ The current parent retained six intervening peer commits and 157 changed peer pa
 
 The immutable snapshot contained four main proofs, four full nonparticipant reviews, three development notes, the bounded peer intake, and the batch/status/continuation records. Their canonical hashes matched the reviewed freezes and final metadata updates. Relative links resolved, and all 18 local files remained identical to the snapshot after publication. The three original instruction files were absent from the mutation list. New weak-observation development and its primary-source intake were preserved outside this batch.
 
+## Batch 08
+
+Parent: [dcf15c53](https://github.com/ACACIA0047/ising-model/commit/dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef).
+
+Published commit: [ef6a2f7b](https://github.com/ACACIA0047/ising-model/commit/ef6a2f7b264e1d87250f3a842d6bcb09d12ab6f2).
+
+The fresh parent retained eight intervening peer commits and 179 changed peer paths, with no own-unit conflict. The new tree was c5a9d28cc85d2e5e73d93ee92d566a27a13fc8a5. The expected-parent nonforced update succeeded. The remote comparison verified exactly 24 changed unit paths: 19 additions and five modifications. A fresh main read returned the published commit, and all 24 local file hashes still matched the immutable snapshot.
+
+The snapshot fixed six complete main manuscripts and six complete nonparticipant reviews, their two channel handoff notes, the exact Gaussian covariance certificate and its saved output, the recorded Gaussian covariance-budget patch, the bounded source intake, and the batch/navigation/continuation records. All 18 reviewed proof and evidence hashes matched their final freezes. Link verification excluded displayed and inline mathematics from Markdown link parsing; the initial checker had otherwise mistaken a mathematical bracket followed by a time argument for a file link. This required no manuscript change.
+
+The original instruction files were absent from the mutation list. The later connected-observation hierarchy and low-dimensional observation development were preserved outside the snapshot, along with every concurrent peer path in the parent tree. The certificate was not replayed during publication after its earlier complete independent exact check.
+
 ## Forum communication
 
 After batch 06, the Forum README and issue 12 were refreshed together with the actual research main. One consolidated [issue 12 reply](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6068451544) reported the published current/FK information interface, FE/ID provenance and precise common-even-mode obstruction. Every mathematical result in that reply links a fixed published commit. The subsequently assigned developments were identified only as ongoing work. No reply is required for continued research.

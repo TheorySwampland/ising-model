@@ -104,3 +104,34 @@ The preferred next work is therefore a source-connected estimate of the actual n
 The [original Gaussian-source theorem](../work/weak-observation-gaussian-source.md) separately proves \(A_R\ge c\lambda_R^2/[R^3\mathcal B(2R)]\), using actual translation invariance and positive definiteness and no exponent assumption. Its nonvanishing is a further spatial problem. The conditional power-law threshold at exponent \(3/2\) is a diagnostic, not a replacement target. The [bounded literature intake](weak-observation-literature-intake.md) does not find a verified theorem supplying either missing step; inaccessible full text is recorded as inaccessible, not as an absence claim.
 
 The eighth batch contains six separately reviewed manuscripts, with the shared coefficient hierarchy and filtering observations counted once as overlapping development. The old tree threshold, scalar compensation and complete-FK disclosure failures remain closed tasks unless new physical evidence changes their assumptions. The exact full problem remains the completion criterion.
+
+## Decision after the connected and thermal batch
+
+The [connected hierarchy](../work/connected-observation-hierarchy.md) proves exact reduction to connected finite models under the actual normalized output law. Disconnected vacuum factors and source dilution have now been handled analytically; repeating the earlier independent-block examples will not resolve the remaining connected problem. The Gaussian third derivative is nonpositive, and the next derivative is controlled by the fourth observation source tensor L plus an already paid \(192A\). The [repeated-index proof](../work/source-cumulant-repeated-indices.md) pays every repeated-coordinate contribution, leaving the four-distinct part as the relevant initial test.
+
+The [thermal decomposition](../work/source-cumulant-thermal-decomposition.md) now gives a more physical statement of that test:
+\[
+L_J=P_J+\frac{u_JG_J}{C}D_XU_4(J),\qquad
+0\le P_J\le S_J,\qquad \|S\|_{\rm HS}\le24\sqrt A.
+\]
+The [complete classical intake](shlosman-ursell-sign-intake.md) and [independent review](sixth-ursell-sign-independent-review.md) supply the required sixth-Ursell sign from Sylvester 1975. They preserve repeated formal positions and the original fixed critical/summable-source passage. They do not use the inaccessible general Shlosman proof or the disputed CJN proof.
+
+Consequently
+\[
+\|L_-\|_{\rm HS}^2\le2304A,\qquad
+\|R_+\|_{\rm HS}\le\|L\|_{\rm HS}
+\le\|R_+\|_{\rm HS}+48\sqrt A,
+\quad R_J=\frac{u_JG_J}{C}D_XU_4(J).
+\]
+The most focused new initial estimate is therefore
+\(\|R_+\|_{\rm HS}^2\le K_+A\), uniformly under the stated normalization or in a sufficient actual critical subclass. It is weaker than proving \(D_XU_4\le0\) pointwise. The [direct derivative attempt](../work/fourth-ursell-derivative-attempt.md) proves that sign for repeated observation labels by GKS, so only four distinct observations can contribute to \(R_+\). For them it records the exact original-source weighted comparison \(\sum_{x<y}2w_xw_y(\partial_{J_{xy}}N-2G_{xy}N)\), not merely increase of an unnormalized current numerator.
+
+The apparently convenient general monotonicity input was independently audited before adoption. The written auxiliary constrained proposition in CJN has a seven-edge counterexample; the subsequent stronger search located exactly that example already published in Borgnia–Chung–Shapiro 2026, Appendix A. The unit therefore records an independent reconstruction with prior credit. The counterexample does not refute the unrestricted proposition or the main theorem, but the supplied induction does not establish the needed input as written. No full \(2304A\) tensor norm or \(2496A\) fourth derivative is promoted from this source. A repair needs a preserved restricted class or a different argument; no further enumeration of the same example is justified.
+
+The [bounded observation](../work/low-dimensional-allocation-observation.md) is a second concrete branch. Its normalized logistic bit has \(m_Y=1\) and an original forced-source signal \(b\ge2\sqrt A/9\). The exact missing quantity is
+\[
+\operatorname{Cov}(f,g\mid Y=y)=b^2-\delta.
+\]
+A finite-pin product face in the actual critical allocation disproves generic posterior lattice-condition preservation for this channel. It does not disprove the special source-covariance sign. Thus useful new work must estimate that particular covariance or another controlled residual. An increasing scalar statistic by itself supplies no further justification. The one-coordinate alternative preserves FKG but retains the explicit \(\sum_i u_i^2\) sampling cost.
+
+Neither branch yet controls the actual positive-time averaged \(H_m\) square, and even such a bound would leave the nonvanishing Gaussian-source spatial ratio as a separate obligation. The current allocation weights, source normalizer and full prescribed target remain unchanged. The new evidence supports these focused quantitative questions, with the older generic scans and already settled posterior mechanisms held closed.

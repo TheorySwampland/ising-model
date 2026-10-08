@@ -1,6 +1,6 @@
 # Continuation checkpoint
 
-Unit: Ising 3.3.6. Checkpoint: 2026-10-09, Asia/Shanghai, after review of the eighth mathematical batch. This is a resumable research record; the original problem is still active.
+Unit: Ising 3.3.6. Checkpoint: 2026-10-09, Asia/Shanghai, after review of the ninth mathematical batch. This is a resumable research record; the original problem is still active.
 
 ## Governing target
 
@@ -94,6 +94,72 @@ Here \(w_R(x)=e^{-|x|^2/(2R^2)}\), \(\lambda_R=(G*w_R)(0)\), and \(\mathcal B(2R
 
 Two new exact failures constrain the next method. An independently checked \(K_{64}\) ferromagnet disproves pathwise preservation \(R_t\preceq I\) under the original covariance normalization, while leaving averaged estimates open. The [fixed-source block proof](../work/weak-observation-linked-blocks.md) and [positive-response source-adapted extension](../work/weak-observation-active-blocks.md) show that an isolated inverse output density and an unweighted even numerator can grow exponentially even while their correctly normalized posterior has the desired variance scale. In the extension, \(\delta,A,\operatorname{Var}(m_t)\) all have order \(1/n\). These are precise finite-graph calibration results, not failures of the intended normalized bound.
 
+## Connected tensor and bounded-observation checkpoint
+
+The [connected hierarchy](../work/connected-observation-hierarchy.md) proves exact reduction to connected finite models. If the original graph has independent components b and \(p_b=C_b/C\), the actual base output factors, with
+\[
+\delta=\sum_b p_b^2\delta_b,\qquad
+A=\sum_b p_b^2A_b,\qquad
+V_m(t)=\sum_b p_b^2V_{m_b}(t).
+\]
+The source-tilted full output need not itself be a product. Source-free components contribute no even variance. Thus the normalized ratio is a weighted combination of connected-component ratios, and more disconnected-block calibrations do not test the remaining connected estimate.
+
+At zero time put \(Z_i=u_iq_i\),
+\(H_{ij}=\operatorname{cum}(m,Z_i,Z_j)\) and
+\(L_{ijkl}=\operatorname{cum}(m,Z_i,Z_j,Z_k,Z_l)\).
+The exact hierarchy gives
+\[
+V_m'''(0)=-6\operatorname{tr}(MH^2)\in[-24A,0],
+\qquad
+V_m''''(0)\le\|L\|_{\rm HS}^2+192A.
+\]
+The [repeated-position appendix](../work/source-cumulant-repeated-indices.md) proves
+\(\sum_{\rm repeated}L_{ijkl}^2\le384A\), hence the alternative bound
+\(V_m''''(0)\le S_{\rm distinct}+576A\).
+These are exact fixed-experiment derivatives, not a scale-uniform remainder.
+
+The [thermal decomposition](../work/source-cumulant-thermal-decomposition.md) is now the most focused initial-tensor interface. For a four-position tuple J,
+\[
+L_J=P_J+R_J,\qquad
+R_J=\frac{u_JG_J}{C}D_XU_4(J),\qquad
+0\le P_J\le S_J,\qquad
+\|S\|_{\rm HS}\le24\sqrt A.
+\]
+Here \(G_J=\langle\prod_{a\in J}\sigma_a\rangle\), \(u_J=\prod_{a\in J}u_a\), and \(D_X\) is the single-spin derivative under the bounded tilt \(e^{\lambda X^2}\), with baseline C retained. The chain tensor S sums the 24 formal permutations of
+\[
+u_i u_j u_k u_l\sqrt{s_i s_l}\,G_{ij}G_{jk}G_{kl}.
+\]
+Its single-chain squared norm is \((us)^TM^3(us)\le A\).
+
+The [classical source intake](../msg/shlosman-ursell-sign-intake.md) and [full nonparticipant review](../msg/sixth-ursell-sign-independent-review.md) verify Sylvester 1975, Theorem 3.1 for the needed sixth-order sign. The original relevant proof, including complex Fourier signs and repeated physical sites, was obtained and checked. Shlosman's general proof was not obtained, and is not an adopted premise. The verified S6 input yields the unconditional conclusions
+\[
+\|L_-\|_{\rm HS}^2\le2304A,\qquad
+\|R_+\|_{\rm HS}\le\|L\|_{\rm HS}
+\le\|R_+\|_{\rm HS}+48\sqrt A.
+\]
+The positive and negative parts are entrywise. The next initial estimate is
+\(\|R_+\|_{\rm HS}^2\le K_+A\).
+If it held, the fourth derivative would be bounded by
+\(((48+\sqrt{K_+})^2+192)A\).
+It is not presently proved.
+
+The stronger pointwise input \(D_XU_4\le0\), denoted M4, would give the full constants 2304 and 2496. The [direct attempt](../work/fourth-ursell-derivative-attempt.md) proves M4 for all repeated observation patterns using GKS, so \(R_+\) can be nonzero only for four distinct observations. For them, with the standard unnormalized connected two-current weight N, the exact required derivative bracket is \(\partial_{J_e}N-2G_eN\), or its sum with weights \(2w_xw_y\). The denominator is the square of the vacuum-current partition function. Increase of N alone is not enough.
+
+The offered general monotonicity source was audited before adoption. The [CJN source audit](../msg/source-cumulant-thermal-decomposition-review.md), [query reconstruction](../msg/cjn-ursell-source-note.md), and [independent review](../msg/cjn-proposition2-independent-review.md) confirm a counterexample to the written auxiliary Proposition 2(43). The same counterexample was subsequently found in the already public Borgnia–Chung–Shapiro 2026 Appendix A, which receives priority credit. The constrained sum is +1 where a nonpositive sign is claimed; the unconstrained sum on that graph is -2 and has the correct sign. This does not refute the main monotonicity theorem. It blocks adopting its supplied induction without a repair or another proof. The exact finite certificate was replayed once, and no more scan of this example is needed.
+
+The [low-dimensional observation](../work/low-dimensional-allocation-observation.md) provides a different exact interface. For \(A>0\), set \(v=us/\sqrt A\), \(T=\sum_i u_iv_iq_i\), and observe a normalized bit with
+\[
+P(Y=y\mid q)=\frac{1+y\tanh(T/3)}2.
+\]
+Writing \(b=E[d\tanh(T/3)]\), the result is
+\[
+b\ge\frac29\sqrt A,\qquad m_Y=1,\qquad
+\|\operatorname{Law}_f(Y)-\operatorname{Law}_g(Y)\|_{\rm TV}=b.
+\]
+The exact residual is \(\operatorname{Cov}(f,g\mid Y=y)=b^2-\delta\). Its required nonpositive sign is unproved. The manuscript constructs two conditionally independent center bits after a positive-probability finite checkerboard pin in the actual critical cubic allocation. Logistic and Poisson likelihoods then fail the posterior lattice condition on this face. This rules out the generic preservation argument, but does not prove nonassociation of the unpinned posterior or failure of the special source covariance. A revealed single-coordinate alternative does preserve FKG, with gain \(\lambda^2\sum_i\pi_i s_i^2\); the natural allocation strengths give \(\lambda^2 A/\sum_i u_i^2\), retaining the trace cost.
+
+All of the new physical tensor and channel conclusions cover the actual critical law at each fixed finite observation window and each fixed nonnegative summable source. None establishes the positive-time uniform even bound, a nonvanishing actual spatial ratio, or the full scaling-limit target.
+
 ## Earlier quantitative obstruction
 
 The non-Gaussianity bridge still needs a positive macroscopic deficit in the original smooth-source critical model. The common even variance in δ=E(d²)−Var(m) is not paid by the available absolute information ceiling.
@@ -152,12 +218,12 @@ The sixth-batch strengthening was developed by the endpoint contributor, with ro
 
 Owner requested continued research after the sixth checkpoint and again during subsequent development. The seventh-batch fourth geometry, quotient-color law, legal edge response and CMR sufficiency are published at 52fb9880fe2dca935f3ecab9d35b721b64af177e. Their complete reviews and inherited proof boundaries remain unchanged.
 
-The eighth batch now freezes six new manuscripts: binary weak observation, Gaussian filtering, uniform directional Laplace bounds, the original Gaussian-source geometry, and the two exact output-cancellation calibrations. Endpoint independently reviewed both channel manuscripts and the positive-source extension; query independently reviewed the coordinator's new spatial proof; energy independently reviewed the coordinator's new directional proof; the coordinator independently reviewed the fixed-source block calibration. Shared coefficient and filtering development is disclosed and counted once. The Gaussian covariance-budget increment has a separate recorded freeze and review passage. No mathematical review is manufactured from an author's own derivation.
+The eighth batch is published at ef6a2f7b264e1d87250f3a842d6bcb09d12ab6f2. It freezes binary weak observation, Gaussian filtering, uniform directional Laplace bounds, the original Gaussian-source geometry, and both exact output-cancellation calibrations. Its complete nonparticipant reviews and mathematical freezes remain unchanged.
 
-The next task is the actual normalized even posterior estimate, preferably through a source-connected cancellation or the Gaussian averaged kernel square. The query contributor has been assigned a connected-observation hierarchy, beginning with exact independent-component reduction and then the genuinely connected estimate. The energy contributor investigates whether a low-dimensional observation can retain the posterior lattice property and convert deterministic source separation to original covariance. Those later files are not accepted inputs of the eighth batch and remain outside its immutable publication snapshot. Nonparticipant review will follow any complete new mathematical freeze.
+The ninth batch completes the connected hierarchy, repeated-index appendix, thermal decomposition and TD20 extension, bounded logistic observation, and the exact direct derivative attempt. Each has a complete nonparticipant review. The classical Sylvester proof intake has its own independent primary-proof review; its reviewer is disclosed as a thermal codeveloper and is not counted again as the thermal reviewer. The CJN obstruction is independently checked and credited as a prior public result. Its discovery agreement, source review and exact enumeration are not counted as separate new results.
 
-No uniform even-mode bound, scale-uniform Taylor remainder, or nonvanishing actual spatial ratio is presently accepted. The original full conformal-limit target is unchanged. The [eighth batch](batch-08.md) contains the exact proved statements and open implications so that further work can start at the remaining estimate rather than repeat completed coefficient calculations or block calibrations.
+No uniform even-mode bound, scale-uniform Taylor remainder, or nonvanishing actual spatial ratio is presently accepted. The most focused new tasks are the positive thermal-response square on four distinct observations, the actual normalized averaged source-Hessian square at positive time, and the logistic channel's specific source covariance. The [ninth batch](batch-09.md) records their exact interfaces and source boundaries so that continuation can begin with these remaining estimates rather than repeat finished component reduction, repeated-index algebra or posterior-face tests.
 
-The [bounded peer intake](../input/batch07-peer-frontier.json) fixes four read-only manuscripts at commit 78f6b73a64659dce9db4ea8d816ecd09305727e4. Their remaining gaps are retained, and they are not new proof premises. The [weak-observation literature intake](../msg/weak-observation-literature-intake.md) distinguishes verified primary theorem scope from unavailable full text. The [Forum reply](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6068451544) links the earlier fixed published results and common-even-mode obstruction; no further immediate reply is planned.
+The [bounded peer intake](../input/batch07-peer-frontier.json) fixes four read-only manuscripts at commit 78f6b73a64659dce9db4ea8d816ecd09305727e4. Their remaining gaps are retained, and they are not new proof premises. The [weak-observation literature intake](../msg/weak-observation-literature-intake.md) distinguishes verified primary theorem scope from unavailable full text. The [new bounded intake](../msg/batch09-literature-and-forum-intake.md) records the additional primary sources and the single new Forum reply read after the earlier [unit update](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6068451544). Any new Forum communication must follow a fixed publication and another relevant remote-state refresh; continuation does not depend on a response.
 
-Publishing must start from a fresh main read, retain every intervening peer commit, change only this unit's explicit immutable snapshot, and use a nonforced expected-parent update. No reset, stash, deletion of concurrent work, or alteration of the three original instruction files is authorized by this workflow. The [publication journal](publication.md) and natural [batch records](batch-08.md) preserve the concrete transitions. A future continuation should inspect actual remote state rather than assume that a previous background task finished.
+Publishing must start from a fresh main read, retain every intervening peer commit, change only this unit's explicit immutable snapshot, and use a nonforced expected-parent update. No reset, stash, deletion of concurrent work, or alteration of the three original instruction files is authorized by this workflow. The [publication journal](publication.md) and natural [batch records](batch-09.md) preserve the concrete transitions. A future continuation should inspect actual remote state rather than assume that a previous background task finished.
