@@ -2,7 +2,7 @@
 
 Date: 2026-10-08. Starting repository revision: `220b5e1`. The unit's `ENTRY.md`, `input/README.md`, and complete `input/problem.md` have been read. The full bulk proposition remains the target; starting the unit is not a substitute for solving that proposition.
 
-This record preserves successive research decisions. Statements of what remained open at an earlier stage are superseded by the later continuation sections and the current [status](../output/status.md). The general signed energy comparison is proved, the softened pressure is now \(C^2\), and unit-strength finite shifts have logarithmic endpoint cost and polynomial complete-plane affinity. Global line-coupling equivalence and new compact four-source response estimates are recorded in the latest continuation below. The complete bulk proposition remains unresolved.
+This record preserves successive research decisions. Statements of what remained open at an earlier stage are superseded by the later continuation sections and the current [status](../output/status.md). The general signed energy comparison, signed line-response continuity, positive spatial three-energy bound, and all-amplitude complete-slab Fisher estimate are proved. The latest continuation adds growing-ribbon force control, an exact four-charge current representation, and critical-endpoint transport with its vacuum correction retained. The complete bulk proposition remains unresolved.
 
 ## First question
 
@@ -307,7 +307,7 @@ The separate [tilted-plane theorem](../work/tilted-plane-response.md) gives \(I_
 \operatorname{TV}(P_s,P_t)\le\sqrt{1-e^{-L_N(t-s)^2}}.
 \]
 
-At unit strength, complete-plane affinity is bounded below by a model constant times \(N^{-4\beta_c^2K_{\rm IR}^2}\). The [independent actual-file review](tilted-plane-fisher-review.md) passed the central-rung factor, all-amplitude admissibility, and inequality-only canonical passage. A positive infinite-line overlap, a tilted growing-slab Fisher estimate, and a logarithmic relative-entropy bound remain separate questions. Neither this projected Fisher control nor the pressure curvature supplies the vector's second inverse-gap moment. The response batch and historical scope corrections are committed at `4b4ce64`.
+At unit strength, complete-plane affinity is bounded below by a model constant times \(N^{-4\beta_c^2K_{\rm IR}^2}\). The [independent actual-file review](tilted-plane-fisher-review.md) passed the central-rung factor, all-amplitude admissibility, and inequality-only canonical passage. At that stage, a positive infinite-line overlap, a tilted growing-slab Fisher estimate, and a logarithmic relative-entropy bound remained separate questions. The later complete-slab continuation resolves the Fisher question. Neither projected Fisher control nor pressure curvature supplies the vector's second inverse-gap moment. The response batch and historical scope corrections are committed at `4b4ce64`.
 
 ## Periodic interaction continuation
 
@@ -368,8 +368,79 @@ The [critical contact theorem](fourth-monotone-contact.md) then reweights intrin
 
 Here \(\kappa_R=-\log(1-s_R/\beta_c)\to0\). Finite-component multiplicities are removed before passing to the actual critical set law. A mark rate \(A_c\kappa_R/\log R\) consequently gives compact clearing limsup at most \(e^{-4t}\), with all original source coefficients unchanged. The [contact review](fourth-monotone-contact-review.md) and research-lead reconstruction passed the normalization and limits. This mass-dependent scale has no proved comparison with the deterministic linear scale \(R\). The thermal and contact batch is committed at `2e6a0e2`.
 
-## Next research input
+## Frontier after thermal continuation
 
 The new finite and thermodynamic results remove several normalization and parameter-limit obstacles, while the original bulk fourth-amplitude lower bound remains missing. The compact thermal path now gives an actual near-critical relative loss; useful next work must quantify its weakening scale, move a large response to the critical endpoint, control the shifted-deficit profile beyond scalar transport, or prevent depletion from screening an extensive response. Fixed higher local derivative bounds alone do not provide that input.
 
-For the defect, polynomial kink and physical-plane affinity bounds leave a positive entire-line overlap and the second inverse-gap endpoint unresolved. A tilted growing-slab estimate, sharper projected entropy, and a renormalized shape Ward relation remain possible directions. Generic ribbon pressure now has logarithmic finite-length error, but growing-width geometry needs stronger width control. The full bulk law, every Schwartz moment, pure-power normalization, non-Gaussianity, and Möbius covariance remain the unchanged completion requirements. All six batches above are progress toward those requirements; they do not complete the research goal.
+For the defect, polynomial kink and physical-plane affinity bounds left a positive entire-line overlap and the second inverse-gap endpoint unresolved. A tilted growing-slab estimate, sharper projected entropy, and a renormalized shape Ward relation were the next directions. The continuation below resolves the first and adds growing-width response control. The full bulk law, every Schwartz moment, pure-power normalization, non-Gaussianity, and Möbius covariance remain the unchanged completion requirements. The preceding six batches are progress toward those requirements; they do not complete the research goal.
+
+## Signed line continuity continuation
+
+The [line-response theorem](../work/line-response-continuity.md) turns the fixed-order signed response bound into an operator modulus. Symmetry of the third cumulant permits the most separated two row indices to serve as probes; summing its diameter-square majorant over the third position gives an inverse-distance derivative bound. Intersecting this with the original inverse-square covariance tail gives
+
+\[
+\|\mathsf C(k')-\mathsf C(k)\|\le\omega(\|k'-k\|_\infty),
+\qquad \omega(\delta)=O(\delta\log(e/\delta)).
+\]
+
+Finite-support interpolation, uniqueness, and the common summable envelope justify the infinite-profile passage. On the square-summable equivalence class, this proves the actual centered density \(\exp(X_d-\Psi_k(d))\), differentiable mean response, and uniform quadratic entropy and affinity errors. Vanishing sup norm, bounded square norm, and convergent Fisher variance give Gaussian score and likelihood limits even at varying nonstationary signed baselines. The one-sided admissible Laplace interval suffices by an interior exponential tilt; negative extrapolation is unnecessary. The resulting total-variation limit is \(2\Phi(\sqrt v/2)-1\).
+
+For the homogeneous softened line, \(p''\) has the same logarithmic modulus and the second-order Taylor remainder is \(O(|h|^3\log(e/|h|))\). No third derivative or general all-score-moment statement is inferred. The [independent review](line-response-continuity-review.md) passed every operator, density, probability, and pressure interface. The batch, including earlier theorem pointers, is committed at `a4092e8`.
+
+## Spatial energy continuation
+
+The [positive three-energy theorem](../work/spatial-energy-response.md) retains all six endpoint slots and proves the coefficient-one sum of eight connected Gaussian matchings. Its proof differentiates the exact two-character identity at a nonnegative background, uses positive character monotonicity, and then applies the energy covariance envelope. The resulting three-propagator cycle is absolutely summable over two transverse-row indices, with exact scalar sum \(\pi^2+1\). This gives a Lipschitz covariance-operator bound for nonnegative row profiles.
+
+An exact positive cycle shows why two energy-covariance factors would decay too fast, and establishes sharpness of the coefficient one. The [signed unicyclic proof](signed-cycle-three-energy.md) controls the frustrated denominator by routing and a scalar convexity inequality. Repeated probes also satisfy the same bound on every signed graph. The general signed multicyclic theorem remains open: a frustrated triangle disproves the stronger derivative-comparison shortcut, although it does not disprove the final cycle envelope. The [spatial review](spatial-energy-response-review.md), [signed-cycle review](signed-cycle-three-energy-review.md), reciprocal analytic checks, and research-lead reconstruction passed. This batch is committed at `6764e1f`.
+
+## Complete slab continuation
+
+The [tilted slab theorem](../work/tilted-slab-response.md) resolves the actual complete-slab Fisher question:
+
+\[
+I_{N,h}(\theta)\le C[h+\log(2N)],
+\qquad 0\le\theta\le1.
+\]
+
+At the right boundary, shorten the source to the segment centered there. Its conditional right-source mean is the same function as in the actual law. The missing far-left source has a small projected chi-square density cost, obtained by reflecting it outside the short segment. Allocation stochastic order, the homogeneous fourth moment, and an inward-tilt endpoint patch give the required finite-source fourth moment. Cauchy–Schwarz transfers the reference logarithmic variance at additive cost \(O(h)\). The finite-observation passage uses this moment only after transverse exhaustion and preserves all physical spin orientations.
+
+For arbitrary baseline amplitudes, total variation vanishes when \(d_N^2[h_N+\log(2N)]\to0\). Orienting nearby endpoints so that the doubled source is admissible and applying the existing likelihood-tail lemma gives vanishing of both entropies under \(Nd_N^4[h_N+\log(2N)]\to0\). This retains the entropy length factor. The exact [swap-factor identity](tilted-slab-swap-factor.md) still isolates an unresolved exterior-orientation affinity for unrestricted finite amplitude; Fisher integration alone does not control its negative logarithm. The [full canonical review](tilted-slab-gluing.md#final-canonical-review), [variance review](tilted-slab-variance-review.md), [entropy review](tilted-slab-entropy-review.md), and research-lead reconstruction passed. The batch and historical scope corrections are committed at `4dd392c`.
+
+## Growing ribbon continuation
+
+The [growing-ribbon theorem](../work/growing-ribbon-response.md) uses the actual bottom and top row changes of a commutator sheet. Linear independence of its two rational displacement vectors gives a uniform separation bound. After the row masks are disjoint, the full-strength signed interpolation stays admissible and its mixed covariance sum yields
+
+\[
+|\Delta_M^2F_{N,M}|
+\le C\min\{N/(M+1),N^2/(M+1)^2\}.
+\]
+
+Small widths are handled directly by finite energy. The nonnegative global free-energy bound and a discrete Taylor estimate then give \(|\Delta_MF_{N,M}|=O(\sqrt N\log N)\) at bounded aspect ratio and \(|\Delta\tau_M|=O(\log M/\sqrt M)\to0\). These statements include the generic direction \((1,2,3)\), allow microscopic overlap of the filling, and assume neither width concavity nor rotated reflection. The force bound is not summable; the absolute loop bound and current tension upper bound are unchanged. The [independent complete review](growing-ribbon-response-review.md) and research-lead reconstruction passed. The batch is committed at `dff96c7`.
+
+## Four-charge flow continuation
+
+The [four-charge theorem](../work/four-charge-flow.md) identifies the entire joined two-current total-count array with a positive mod-four directed flow. The equality is coefficientwise at each labeled edge-copy multigraph and retains the original independent disjoint source weights and rare-event normalizer. Its nonzero-residue source component is a skeleton inside the actual filled component. Independent Bernoulli decoration on zero residues recovers the full finite support, including attached vacuum components; conditioning on the final filled set changes that independence. The existing total-variation limit of finite component sets lifts through their intrinsic kernel to a critical internal-flow law.
+
+The [source-flow screen](clock-flow-screening.md) subtracts the exact full vacuum degree before bounding the interior contribution. It multiplies the sharp positive logarithmic derivative coefficient by the active source-edge probability. Combining this event with the occupation comparison and retained-pair stars gives inverse-square remote response and uniform per-bond vanishing beyond \(R^2/\log R\). It does not give a sum over an unrestricted three-dimensional region.
+
+Erasing a prescribed all-two residue cycle preserves the charge constraint and costs \(\prod_e\tanh^2J_e\), uniformly under source conditioning. The exact square-lattice threshold, verified in the primary source, and plane comparison make its cubic cycle-count factor strictly below one. Consequently such cycles inside the actual charged skeleton have global length \(O(\log R)\) outside an event of probability \(O(R^{-1})\). Odd-residue excursions remain. A reflected two-arm calibration shows why absence of source-free skeleton bridges does not supply a universal square-root screen. The separate [flow audit](clock-flow-screening-review.md) and [research-lead full synthesis audit](four-charge-flow-review.md) passed; the latter explicitly records its authorship and the uncompleted earlier child-review request. This batch is committed at `41bfecb`.
+
+## Critical endpoint continuation
+
+The [endpoint transport](critical-shell-response.md) expresses a finite-window fourth deficit as \(P(z)/H(z)^2\) under common tangent scaling, with nonnegative polynomial coefficients and source-free \(H\). The coefficient laws give the exact identity
+
+\[
+\log(Q_0/Q_\tau)
+=\tau\delta_W+2\mathcal B_W(\tau)-\mathcal B_P(\tau),
+\qquad \mathcal B_W,\mathcal B_P\ge0.
+\]
+
+Here \(\delta_W\) is the original endpoint tangent response. The correction is an exactly defined vacuum fluctuation quantity. Its variance is a sum of actual energy covariances, with shell envelope \(CR^4\). The published mass staircase is capped so that \(s_R\ge c/R\); inserting only its guaranteed logarithmic loss and this quadratic allowance makes the explicit lower certificate eventually zero. That statement gives no upper bound on the true response or exact cost and does not exclude another weakening scale.
+
+A finite four-cycle attains equality with the full factor-two correction. Other finite cubic examples exhibit both signs of physical-coupling curvature, so a universal curvature shortcut cannot remove the correction. The [independent actual-file review](critical-shell-response-review.md) and research-lead reconstruction passed all identities, constants, limits, and scope qualifications. This batch is committed at `49f81c7`.
+
+## Next research input
+
+The bulk frontier is a scale estimate that turns relative thermal loss into a positive critically normalized fourth amplitude. The exact endpoint identity narrows one route to its vacuum correction or compensating numerator gap; the current \(CR^4\) allowance does not do this. The actual flow law permits response and excursion questions to be asked on the correct charged geometry, but odd-residue cycles, extensive response summation, source-scale tightness, and the shifted-deficit profile in a compact source-excluding window remain uncontrolled.
+
+For the defect, the signed cycle bound beyond the unicyclic case, unrestricted thick-slab logarithmic affinity, sharper projected entropy, positive entire-line overlap, and the second inverse-gap endpoint remain distinct next estimates. The vanishing ribbon force is useful shape information but is not a continuum Ward identity or a one-logarithm absolute bound for generic loops. The six new batches prove the stated finite and thermodynamic advances; full-mesh bulk convergence, every Schwartz moment, the prescribed pure-power normalization, non-Gaussianity, and full Möbius covariance remain open.

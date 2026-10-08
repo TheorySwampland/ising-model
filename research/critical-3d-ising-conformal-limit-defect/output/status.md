@@ -112,7 +112,16 @@ The [connected clock-response theorem](../work/clock-response-comparison.md) ext
 
 The positive logarithmic derivative is at most \(2[\coth J_e-G_J(e)]\); this and the corresponding connected-current mean bound \(\mathbb E(n_{1,e}+n_{2,e})\le2J_e\coth J_e\) are sharp on a two-hub tree. Every fixed-order local derivative of \(Q_\kappa\) retains \(Q_J\) as its envelope, with explicit order and local-coupling constants. Higher connected energy cumulants likewise retain the original two crossing propagator products. The constants give no spatial decay in the extra insertion positions and no summability over a growing response region.
 
-The same theorem proves the exact normalized deletion/flip decomposition, including
+The [spatial three-energy theorem](../work/spatial-energy-response.md) adds a sharper estimate at every **nonnegative** background:
+
+\[
+|\operatorname{cum}_J(E_1,E_2,E_3)|
+\le\sum_{\text{eight connected endpoint matchings}}G_JG_JG_J.
+\]
+
+The coefficient one is sharp, including absent or repeated probe edges. Positive clock monotonicity bounds the derivative of the character difference by the derivative of its sum; the energy covariance theorem then produces the eight terms. On a straight transverse row the majorant is \(8B^3/[(1+|i-j|)(1+|j-k|)(1+|k-i|)]\), whose double sum is \(8B^3(\pi^2+1)\). Thus the positive-background row covariance operator is Lipschitz in the sup norm of the couplings. A [signed unicyclic theorem](../msg/signed-cycle-three-energy.md) proves the same cycle envelope for actual edge probes, but the general signed multicyclic extension remains open. An exact positive cycle rules out a graph-uniform product of two energy-covariance envelopes; a frustrated triangle separately rules out differentiating the normalized comparison into the stronger derivative comparison.
+
+The connected clock-response theorem also proves the exact normalized deletion/flip decomposition, including
 
 \[
 Q_J-Q_{J^{e,0}}
@@ -173,6 +182,15 @@ The [generic-direction obstruction](../work/patch-composition-obstruction.md) pr
 
 The [periodic packet theorem](../work/periodic-shape-cost.md) uses actual mixed shape interactions before adding separate patch costs. For a fixed admissible bond packet repeated along any lattice vector in a periodic background, it proves a pressure \(p\) and the exact remainder \(|\Phi_N-Np|\le\sum_{r\ge1}\min(N,r)A(r)=O(\log N)\), where \(A(r)\) is the full positive crossing-product kernel between packets. A finite translation-orbit reduction extends this to every fixed ribbon cell. In particular, for fixed \(M\), the genuine generic-direction ribbon \([(XY^2Z^3)^N,Z^M]\) satisfies \(F_N=N\tau_M+O_M(\log N)\). Disorder composition and the earlier global bounds give \(\kappa(\beta_c)/2\le\tau_M\le C\log^2(2+M)\). The remainder constant depends on width; the theorem does not permit substituting \(M=N\) with a uniform logarithmic error.
 
+The [growing-ribbon response theorem](../work/growing-ribbon-response.md) now treats arbitrary fixed nearest-neighbor words \(P,Q\) with linearly independent displacements and \(F_{N,M}=F([P^N,Q^M])\). Two actual opposite-row flips, interpolated only when their masks are disjoint, give
+
+\[
+|\Delta_M^2F_{N,M}|
+\le C\min\{N/(M+1),N^2/(M+1)^2\}.
+\]
+
+The finitely many small widths use finite energy directly. A discrete Taylor estimate and the known nonnegative global cost imply \(|\Delta_MF_{N,M}|\le C_{\rm aspect}\sqrt N\log(N+2)\) at bounded aspect ratio and \(|\tau_{M+1}-\tau_M|\le C\log(M+2)/\sqrt{M+1}\to0\). These are full-strength width deformations of generic loops. The latter bound is not summable and does not prove convergence of \(\tau_M\); the absolute \(O(\ell\log^2\ell)\) loop bound is unchanged.
+
 ### Critical thermodynamic limit
 
 The [thermodynamic note](../work/thermodynamic-limit.md) combines Newman's signed FK comparison with the Aizenman–Duminil-Copin–Sidoravicius critical magnetization theorem. It establishes a unique Gibbs state for every deterministic dimensionless coupling field \(|\kappa_e|\le\beta_c\), including an infinite sheet. This is a corollary of known results with the normalization and transfer steps made explicit.
@@ -207,6 +225,18 @@ The [critical-rate theorem](../work/critical-modulus.md) instead uses Newman's f
 where \(R\) is the sup-norm separation of the endpoint sets. A corresponding weighted Walsh-coefficient estimate controls every pair of fixed local probes. This is a genuine power upper bound. Its dependence on both supports prevents using it to quantify arbitrary prescribed-boundary influence. The checked primary literature still leaves a polynomial upper bound for the three-dimensional critical wired one-arm probability open.
 
 For a line of disjoint transverse bonds, the [coupling-equivalence theorem](../work/line-coupling-equivalence.md) gives a complete-state classification. If two canonical critical fields differ only on that row and \(S=\sum_j(\kappa^1_{e_j}-\kappa^0_{e_j})^2\), then \(S<\infty\) is equivalent to mutual absolute continuity; \(S=\infty\) implies mutual singularity. In the finite case, each relative entropy and negative logarithmic affinity are bounded above and below by positive model constants times \(S\). The upper estimate uses summable energy covariance along the admissible path; the lower estimate conditions on independent endpoint spins and uses finite energy. Truncated densities converge in total variation, so no infinite product insertion is assumed. Uniformly over such changes, complete-state total variation tends to zero exactly when \(S\to0\), and tends to one exactly when \(S\to\infty\). Infinitely many full-strength rung flips therefore give globally singular laws even in the sparse examples whose physical-slab marginals remain absolutely continuous.
+
+The [line-response continuity theorem](../work/line-response-continuity.md) quantifies this equivalence class. For arbitrary signed admissible row profiles \(k,k'\), their energy covariance operators satisfy
+
+\[
+\|\mathsf C(k')-\mathsf C(k)\|_{\ell^2\to\ell^2}
+\le\omega(\|k'-k\|_\infty),
+\qquad \omega(\delta)=O(\delta\log(e/\delta)).
+\]
+
+Symmetry of the third cumulant turns the local response bound into a diameter-square estimate. Integrating over the third row position and intersecting with the original covariance decay gives the displayed summable difference bound. For every admissible \(d\in\ell^2\), the actual density is \(d\mu_{k+d}/d\mu_k=\exp(X_d-\Psi_k(d))\), where \(X_d\) is the centered \(L^2\) row-energy sum. Both entropies differ from \(\langle d,\mathsf C(k)d\rangle/2\) by at most \(\|d\|_2^2\omega(\|d\|_\infty)/2\); negative log affinity has the analogous coefficient \(1/8\).
+
+For varying signed baselines and admissible increments with bounded square norm, vanishing sup norm, and \(\langle d_N,\mathsf C(k_N)d_N\rangle\to v\), the log likelihood under the initial law converges to \(\mathcal N(-v/2,v)\). Total variation tends to \(2\Phi(\sqrt v/2)-1\), affinity to \(e^{-v/8}\), and both entropies to \(v/2\). The proof uses only an admissible one-sided Laplace interval and the established density convergence. It asserts neither every score moment in this generality nor Gaussianity of the bulk spin field.
 
 ### Straight-line vector
 
@@ -313,6 +343,8 @@ p''(t)=4\beta_c^2\chi(t),\qquad
 
 Both finite-width pressures and actual finite-segment pressures converge in \(C^2\). The all-background inverse-square energy estimate supplies a uniform summable tail; locally convergent couplings and uniqueness control the remaining finite-distance terms. The energy CLT, every moment, and compact real Laplace transforms also converge uniformly over \(t\in[0,1]\). At the endpoints an additional stochastic-order and determinant argument controls the outward Laplace tail. These are scalar energy fluctuations, not a vector displacement limit.
 
+The line-response theorem further gives \(|p''(t)-p''(s)|\le4\beta_c^2\omega(2\beta_c|t-s|)\) and a uniform second-order Taylor remainder \(O(|h|^3\log(e/|h|))\), including one-sided endpoint increments. This improves second-order regularity without establishing a third derivative or analyticity.
+
 The pressure remains strictly negative in the interior and zero at both endpoints. Full finite-source entropy rates are its Bregman gaps, and affinity exponents are its midpoint gaps. In particular both full-state unit-shift entropy rates equal \(2\beta_c a_\beta\), and its full-state affinity exponent is \(-p(1/2)>0\). Those global laws become distinguishable despite the zero unit-shift partition pressure. Neither the pressure curvature nor these rates bound the second inverse-gap moment needed for physical Perron fidelity.
 
 The [boundary-step theorem](../work/boundary-step-response.md) now sums the allocation response over a complete plane of probe positions. If \(\alpha=2\mathbf1_A-1\), \(u\) softens the one-row step, and \(g_r=G_c(2r+1,0,0)\), then
@@ -352,7 +384,7 @@ I_N(\theta)\le4L_N,\qquad
 \operatorname{TV}(P_s,P_t)\le\sqrt{1-e^{-L_N(t-s)^2}}.
 \]
 
-A mixed partition ratio pairs one longitudinal half from each amplitude; its central rung has the admissible midpoint coupling. Its exact identity is used only at finite transverse width, then its inequality passes through finite observed sets. For a literal unit-strength segment through the plane, affinity is at least a positive model constant times \((2N)^{-4\beta_c^2K_{\rm IR}^2}\). This is an \(O(\log N)\) Rényi-divergence bound of order one half, not a logarithmic relative-entropy bound or a positive entire-line overlap. A tilted slab with two distinct boundary planes still requires additional control.
+A mixed partition ratio pairs one longitudinal half from each amplitude; its central rung has the admissible midpoint coupling. Its exact identity is used only at finite transverse width, then its inequality passes through finite observed sets. For a literal unit-strength segment through the plane, affinity is at least a positive model constant times \((2N)^{-4\beta_c^2K_{\rm IR}^2}\). This is an \(O(\log N)\) Rényi-divergence bound of order one half, not a logarithmic relative-entropy bound or a positive entire-line overlap. The complete-slab Fisher extension is now proved below; unrestricted thicker-slab logarithmic affinity remains open.
 
 The subsequent [growing-segment amplitude theorem](../work/finite-segment-amplitude.md) controls that remainder in an explicit shrinking amplitude window. Allocation association puts a centered one-row energy sum below the corresponding two-row vector sum in convex order, so the vector's all-order moment bounds transfer to the segment score. With an explicit \(L_N\asymp\sqrt N\), and \(|\theta|L_N\le1/4\), the complete physical slice laws satisfy
 
@@ -405,6 +437,22 @@ V_{N,h}\asymp h+\log(2N).
 \]
 
 Both relative entropies vanish under \(N\theta_N^4[h_N+\log(2N)]\to0\), while total variation only needs \(\theta_N^2[h_N+\log(2N)]\to0\). At a single physical plane, these conditions allow \(\theta_N=o((N\log N)^{-1/4})\) for both entropies and \(\theta_N=o((\log N)^{-1/2})\) for total variation. The proof controls central energy variance uniformly along the admissible path, then bounds the upper and lower likelihood tails separately. This improvement concerns positive geometric softening; the earlier two-sign determinant window retains its own scope. No fixed nonzero amplitude through the observed slab is covered by these vanishing conditions.
+
+The [tilted complete-slab theorem](../work/tilted-slab-response.md) now proves
+
+\[
+I_{N,h}(\theta)\le W_{N,h}\le C[h+\log(2N)],
+\qquad 0\le\theta\le1,
+\]
+
+and, for arbitrary admissible \(s,t\),
+
+\[
+1-\mathcal A(P_s,P_t)\le W_{N,h}|t-s|^2/8,
+\qquad \operatorname{TV}(P_s,P_t)\le\sqrt{W_{N,h}}|t-s|/2.
+\]
+
+At each boundary, a shorter reflection-symmetric softened segment has the same conditional exterior score function. Adding the missing remote source changes its boundary density by a controlled chi-square amount; a canonical fourth moment transfers the score variance at additive cost \(O(h)\). Finite observations pass to the full physical slab without an infinite-plane factorization assumption. Choosing an admissible orientation for the doubled source and using the likelihood-tail lemma also makes both entropies vanish under \(N|t-s|^4[h+\log(2N)]\to0\), uniformly in the baselines. The entropy length factor remains. Fisher integration gives no unrestricted bound on negative log affinity for a thick slab.
 
 For two unit-strength finite rung blocks of length \(L\), one on either side at distance at least \(D\) from the slab, the [unit-strength theorem](../work/unit-shift-localization.md) removes the previous exponential separation cost. Put \(\eta=2\beta_c^2K_{\rm IR}^2L^2/D^2\) and \(\delta=e^\eta-1\). Uniformly in slab thickness,
 
@@ -527,7 +575,7 @@ The [collision escape theorem](../work/collision-component-escape.md) uses a sou
 \le\min\{1,CR^4/L\},\qquad L\ge C_0R.
 \]
 
-Fixed component-set atoms converge through local partition-ratio observables, while this tail gives tightness. Hence free-box collision-component set laws converge in total variation to an actual critical law on finite connected sets. Fixed finite-hub occupations now have convergent expectations; internal current-color records are not asserted to converge. For \(0<p<1\), the component radius has moment \(O(R^{4p})\). Truncating a separating slab at radius \(L\) retains the relative clearing contraction with error \(CR^4/L\). The required cutoff can grow faster than the source scale and does not settle a fixed macroscopic window.
+Fixed component-set atoms converge through local partition-ratio observables, while this tail gives tightness. Hence free-box collision-component set laws converge in total variation to an actual critical law on finite connected sets. Fixed finite-hub occupations now have convergent expectations. This set theorem alone does not retain internal records; the four-charge construction below supplies a separate internal-flow lift. For \(0<p<1\), the component radius has moment \(O(R^{4p})\). Truncating a separating slab at radius \(L\) retains the relative clearing contraction with error \(CR^4/L\). The required cutoff can grow faster than the source scale and does not settle a fixed macroscopic window.
 
 The [logarithmic escape refinement](../work/critical-component-tightness.md) adopts a separately proved and independently reconstructed peer theorem: \(n^2G_c(ne_1)/\log n\to\infty\) through every scale. Substitution into the exact \(24K_{\rm IR}/(Lm_R^2)\) bound gives
 
@@ -562,6 +610,27 @@ The [critical contact consequence](../msg/fourth-monotone-contact.md) transfers 
 
 The proof reweights intrinsic component currents, retains the full/complement partition quotient, and uses exact parity-conditioned edge means before passing to the actual set law. It requires no infinite colored-current law. For per-site mark rate \(A_c\kappa_R/\log R\), the compact clearing transform has limsup at most \(e^{-4t}\). This shell remains compact in physical coordinates and disjoint from all four sources. Its mass-dependent occupation scale has no proved comparison with \(R\), so no superlinear contact exponent is asserted.
 
+The [four-charge flow theorem](../work/four-charge-flow.md) identifies the entire undirected total-multiplicity array of the joined pair currents with a positive directed flow whose divergence is one charge at each of the four distinct sources modulo four. Its nonzero-residue source skeleton \(K_{\rm sk}\) lies inside the actual filled component \(K\). Conditional on the full finite residue field, independent Bernoulli edges of probability \(\tanh^2J_e\) decorate the zero residues and recover the full support. Conditioning on the filled component does not preserve that independence. An intrinsic kernel on each finite \(K\) lifts the proved set-law convergence to an actual critical internal-flow record.
+
+Exterior vacuum cancellation yields the spatial response screen
+
+\[
+0\le\partial_e\log D_R
+\le2(\coth\beta_c-G(e))\,
+\mathbb P_R(e\text{ carries nonzero residue in }K_{\rm sk}).
+\]
+
+The occupation upper bound and retained-pair source stars give an inverse-square majorant \(C/[m_R^2(1+d_R(e))^2]\) for that probability. Hence the per-bond logarithmic response vanishes uniformly at distances at least \(R^2/\log R\) from all source supports. This is not a summed three-dimensional response bound. Erasing a prescribed all-two residue cycle gives probability at most \(\prod_{e\in\gamma}\tanh^2J_e\). Since \(5\tanh^2\beta_c<1\), such cycles have exponential length tails; inside the actual charged skeleton, a cycle longer than \(A\log R\) occurs with probability at most \(C/R\). Odd residues remain uncontrolled, so full-component escape is not improved.
+
+The [critical-endpoint transport theorem](../msg/critical-shell-response.md) gives an exact refinement of the thermal-shell interface. On any finite positive window, common tangent cooling has \(Q_\tau=P(e^{-\tau})/H(e^{-\tau})^2\), with positive coefficient polynomials and source-free \(H\). If \(\delta_W\) is the original tangent response and \(\mathcal B_W,\mathcal B_P\) are the centered logarithmic transforms of their coefficient laws, then
+
+\[
+\log(Q_0/Q_\tau)=\tau\delta_W+2\mathcal B_W(\tau)-\mathcal B_P(\tau),
+\qquad \mathcal B_W,\mathcal B_P\ge0.
+\]
+
+The vacuum count variance is an exact sum of edge-energy covariances and has shell bound \(CR^4\), giving \(2\mathcal B_W\le CR^4\tau^2\). With the published capped staircase and only its guaranteed logarithmic loss, this allowance makes the resulting endpoint lower certificate eventually zero. It does not upper-bound the actual response, show the exact vacuum cost is large, or exclude a different weakening scale. A finite four-cycle attains equality with the full correction; other finite cubic examples exclude either universal sign of physical-coupling curvature. A positive critical-endpoint estimate remains missing.
+
 ## Excluded shortcut
 
 * **Importing GKS into a twist.** An exact free \(2\times3\times3\) box with a closed interior elementary twist loop has negative covariance between two disjoint positive bond energies at the exact three-dimensional critical coupling. The [integer-polynomial certificate](../script/closed_loop_certificate.py) proves this on a rational interval containing that coupling, without a numerical estimate of \(\beta_c\).
@@ -584,6 +653,7 @@ The finite deformation formula in the bridge note does recover a true lattice \(
 | FK domination | [Independent proof audit](../msg/finite-audit.md), including the corrected free-limit scope |
 | General signed energy product and fourth-Ursell comparison | Independent [clock positivity audit](../msg/clock-comparison-review.md), [complete theorem review](../msg/signed-energy-product-review.md), and research-lead reconstruction; all include mixed normalization and the critical free-volume passage |
 | Local fourth-deficit derivative, higher energy cumulant, and deletion budget | Independent [derivative review](../msg/clock-derivative-bound-review.md), [deletion review](../msg/four-leg-bond-response-review.md), and [complete higher-response synthesis audit](../msg/clock-response-comparison-review.md) |
+| Positive spatial three-energy bound and row summability | Independent [canonical spatial audit](../msg/spatial-energy-response-review.md), [signed unicyclic audit](../msg/signed-cycle-three-energy-review.md), and research-lead reconstruction of the sharpness and obstruction calculations |
 | Signed energy product bound on finite graph classes | Independent [analytic and certificate review](../msg/energy-positive-class-review.md), with exact [K4 coefficient metadata](../work/k4-energy-certificate.json) |
 | Hidden-terminal trace and earlier comparison interface | Independent [trace and exact-family review](../msg/hidden-terminal-interface-review.md), with execution provenance, and [four-replica algebra review](../msg/energy-four-replica-interface-review.md); the clock theorem resolves their normalized target |
 | Arbitrary-rung same-model product obstruction | Exact [four-cycle and diamond derivation](../msg/allocation-covariance-obstruction.md), with independently checked transfer factors and the retained [symbolic checker](../work/allocation-covariance-check.py) |
@@ -593,8 +663,10 @@ The finite deformation formula in the bridge note does recover a true lattice \(
 | Oblique reflection, rational polygon, and ordered digitization | Independent fold, restoration, chain, constant, and scope audits in [oblique geometry report](../msg/oblique-loop-bound.md) |
 | Sharp generic-direction patch-method obstruction | Independent slicing proof and separate projection/area-formula audit recorded in [generic oblique report](../msg/generic-oblique-obstruction.md) |
 | Periodic packet pressure, logarithmic kink cost, and rational ribbon | Independent pressure review and complete research-lead reconstruction recorded in [periodic shape report](../msg/oblique-interaction-response.md), including the finite-width constants and orbit reduction |
+| Growing rational ribbon curvature and width force | Independent [complete geometry and discrete-response review](../msg/growing-ribbon-response-review.md) and research-lead reconstruction |
 | Thermodynamic uniqueness and uniform clustering | Primary-source interface and stopped-exploration [review](../msg/thermodynamic-boundary-review.md) |
 | Exact line-coupling equivalence and singularity criterion | Independent [quadratic response, finite conditional disintegration, and infinite-density review](../msg/line-coupling-equivalence-review.md) |
+| Signed line continuity, infinite exponential insertion, and Gaussian likelihood | Independent [operator, density, entropy, likelihood, and pressure audit](../msg/line-response-continuity-review.md), including the one-sided Laplace uniqueness step |
 | Gaussian and dimer obstruction | Independent exact-algebra review recorded in [bridge report](../msg/bulk-bridge.md) |
 | Straight-line spectrum | Independent written-proof review recorded in [spectral report](../msg/line-spectral.md) |
 | Vector geometry, normalization, variance | [Independent vector review](../msg/vector-response-review.md), including the finite-volume centering clarification |
@@ -616,6 +688,7 @@ The finite deformation formula in the bridge note does recover a true lattice \(
 | Boundary-step plane response, transport, and entropy | [Independent written review](../msg/boundary-step-response.md), including the entropy and affinity addendum |
 | Endpoint energy and full physical-slice Fisher response | Independent transfer, conditional-expectation, and orientation audit in [physical-slice report](../msg/physical-slice-response.md) |
 | Physical-plane response at every admissible amplitude | Independent [tilted Fisher and mixed-partition review](../msg/tilted-plane-fisher-review.md), including the polynomial unit-strength affinity and canonical inequality-only passage |
+| Complete-slab response at every admissible amplitude | Independent [full canonical audit](../msg/tilted-slab-gluing.md#final-canonical-review), separate [variance audit](../msg/tilted-slab-variance-review.md) and [arbitrary-baseline entropy review](../msg/tilted-slab-entropy-review.md), plus research-lead reconstruction |
 | Controlled amplitude on a growing segment | Convex-order, exponential remainder, and two-direction entropy audit in [amplitude report](../msg/finite-segment-amplitude.md) |
 | Complete physical-plane decoupling | Independent [covariance and conditional-RP audit](../msg/segment-rp-covariance-review.md) and [written-theorem review](../msg/segment-slice-decoupling-review.md) |
 | Growing normalized amplitude and full-state response | Independent [determinant, uniform-rate, entropy, and likelihood review](../msg/segment-moderate-amplitude-review.md) |
@@ -635,6 +708,8 @@ The finite deformation formula in the bridge note does recover a true lattice \(
 | Critical collision-component law, escape, and compact slab truncation | Independent [screen, atom-limit, tightness, and moment review](../msg/collision-component-escape-review.md), including the exact source normalization |
 | Logarithmic escape gain | Independent [peer-input and exact transfer review](../msg/critical-component-tightness-review.md), plus research-lead reconstruction of the credited axial theorem and its primary inputs |
 | Vanishing thermal shell and original critical contact | Independent [thermal-path review](../msg/fourth-monotone-response-review.md) and [component reweighting and contact review](../msg/fourth-monotone-contact-review.md), with primary-source and research-lead checks |
+| Critical-endpoint transport and its vacuum correction | Independent [cavity, exact-cost, variance, and curvature audit](../msg/critical-shell-response-review.md), including the zero-certificate scope, and research-lead reconstruction |
+| Four-charge current identity, spatial response, and residue-two cycle | Independent [flow-screen audit](../msg/clock-flow-screening-review.md), source-geometry reconstruction, and complete [research-lead synthesis review](../msg/four-charge-flow-review.md) with primary-source verification |
 | Two-hub cluster gluing and cancellation boundary | Independent [gluing review](../msg/two-hub-gluing-review.md), [symbolic obstruction review](../msg/two-hub-cancellation-review.md), and the separately scoped [exact tree result](../work/two-hub-cancellation-check.json) |
 | Four-source clearing, occupation comparison, and separator contraction | Independent [component, covariance-loss, and clearing review](../msg/collision-clearing-review.md), including repeated marks and the full-slab limit; separately scoped [shell review](../msg/radial-shell-occupation-review.md) |
 | Transverse positivity and dipole obstruction | [Actual-state check](../msg/transverse-rp-check.md) and [comparison check](../msg/gradient-comparison-check.md) |
@@ -647,12 +722,12 @@ A separate [product-comparison investigation](../msg/covariance-product-check.md
 
 The leading concrete question is now the gap between the proved \(C(n)=O(n^{-2})\) bound and displacement-scale \(n^{-4}\) behavior, with operator matching and a nonzero amplitude still required. The first vector susceptibility is settled. A next quantitative target is the second inverse-gap moment, or equivalent first longitudinal moment \(\sum_n(n+1)C(n)\), which the current quadratic spectral-tail estimate leaves at its logarithmic endpoint. The translated-segment kernel has such control, but transferring it to the original vector requires a new estimate on its ground-state factor.
 
-The growing partition-ratio loss is removed for arbitrary signed energy covariances and fixed higher local connected responses. The softened pressure is now \(C^2\), and unit-strength endpoint costs and complete-plane Rényi divergence have logarithmic upper bounds. These conclusions still control first inverse-gap or finite-source quantities; they do not settle vector fidelity, a nonzero separated response amplitude, or a shape Ward comparison. Higher local insertion bounds retain no decay in the extra insertion positions, so an additional summation estimate is needed before they can control an extensive response. The Gaussian contact theorem does not supply the desired separated displacement information.
+The growing partition-ratio loss is removed for arbitrary signed energy covariances and fixed higher local connected responses. The softened pressure now has a logarithmic modulus for its second derivative, and unit-strength endpoint costs and complete-plane Rényi divergence have logarithmic upper bounds. These conclusions do not settle vector fidelity, a nonzero separated response amplitude, or a shape Ward comparison. The positive three-energy triangle supplies row summability, while its general signed multicyclic extension and extensive three-dimensional summation remain open. Gaussian contact and likelihood limits do not supply the desired separated displacement information or the bulk spin law.
 
-The planar free energy is controlled between a perimeter lower bound and a perimeter-times-logarithm upper bound; arbitrary closed loops have an upper bound of order length times its squared logarithm. The extra logarithm is removed for the established reflection-compatible classes. Recombining the current patch library cannot remove it in general. Joint normalized interactions now supply \(N\tau_M+O_M(\log N)\) for fixed-width generic ribbons, but the constants and the available \(\tau_M\le C\log^2M\) bound do not settle growing-width loops. Sharper width dependence or a new geometric comparison remains necessary. Summability of the one-dimensional bulk propagator restriction would also improve the planar and allocation estimates, and is not inferred from the current infrared bound.
+The planar free energy is controlled between a perimeter lower bound and a perimeter-times-logarithm upper bound; arbitrary closed loops have an upper bound of order length times its squared logarithm. The extra logarithm is removed for the established reflection-compatible classes. Recombining the current patch library cannot remove it in general. Joint normalized interactions supply \(N\tau_M+O_M(\log N)\) for fixed-width generic ribbons, and the new opposite-row estimate gives a sublinear full-row width cost at bounded aspect ratio and \(\Delta\tau_M\to0\). It does not improve the available \(\tau_M\le C\log^2M\) upper bound or prove a limiting tension. Sharper width control or a new geometric comparison remains necessary. Summability of the one-dimensional bulk propagator restriction would also improve the planar and allocation estimates, and is not inferred from the current infrared bound.
 
-The four-smooth-leg target still needs a lower bound that stays positive at critical normalization. The new compact thermal path produces almost-total relative loss over \(s_R\downarrow0\), and exact component reweighting gives an original-state contact lower tail. A next quantitative input is a useful bound on that weakening scale, a comparison placing its large response at \(s=0\), or stronger normalized shifted-deficit control. The local derivative theorem alone only bounds that response above by the original deficit times a local constant. Positive-packet ceilings and the scalar envelope audit retain their specific mechanism scope; the thermal construction is an additional Ising input. The improved component cutoff \(R^4/\log^2R\) is still much larger than the source scale. Source-scale tightness, improved gluing control, and a nonzero normalized deficit remain open. The original moment convergence, full law, and conformal requirements remain additional obligations.
+The four-smooth-leg target still needs a lower bound that stays positive at critical normalization. The compact thermal path produces almost-total relative loss over \(s_R\downarrow0\), and exact component reweighting gives an original-state contact lower tail. Endpoint transport now isolates the precise vacuum correction; its current variance allowance supplies no positive certificate at the published staircase. Useful next input would control that exact correction or numerator compensation, quantify the weakening scale, or strengthen normalized shifted-deficit control. The flow representation screens each positive response by an active skeleton edge, but its present inverse-square remote bound does not sum over an unrestricted bulk region. Positive-packet ceilings and the scalar envelope audit retain their specific mechanism scope. The improved component cutoff \(R^4/\log^2R\) is still much larger than the source scale, and residue-two-cycle suppression leaves odd-residue excursions. Source-scale tightness, improved gluing control, and a nonzero normalized deficit remain open. The original moment convergence, full law, and conformal requirements remain additional obligations.
 
-For physical shape response, the positive-amplitude window reaches \(\theta_N^2(h_N+\log N)\to0\) in total variation and \(N\theta_N^4(h_N+\log N)\to0\) in both entropies. The central plane now also has polynomial affinity at full unit amplitude, while remote blocks and sparse infinite changes retain their earlier estimates. What remains open is a positive entire-line physical overlap, a nonzero-amplitude Fisher bound for a growing slab, sharper projected relative entropy, and the vector's second inverse-gap endpoint. Global equivalence is now classified by the row coupling difference's \(\ell^2\) norm; it must not be substituted for any of these observed-law or Perron questions. The local classification still requires a shape Ward object to specify its renormalized meaning beyond an ordinary field built from a fixed finite-range probe.
+For physical shape response, complete-slab Fisher information is now \(O(h+\log N)\) at every admissible amplitude. The total-variation and both entropy windows apply to differences \(d_N\) between arbitrary baselines: respectively \(d_N^2(h_N+\log N)\to0\) and \(Nd_N^4(h_N+\log N)\to0\). The central plane also has polynomial affinity at full unit amplitude, while remote blocks and sparse infinite changes retain their earlier estimates. What remains open is unrestricted logarithmic affinity for a thicker slab, a positive entire-line physical overlap, sharper projected relative entropy, and the vector's second inverse-gap endpoint. Global row equivalence, its differentiable response, and Gaussian likelihood limits must not be substituted for those observed-law or Perron questions. The local classification still requires a shape Ward object to specify its renormalized meaning beyond an ordinary field built from a fixed finite-range probe.
 
 Neighboring units were consulted read-only. The source-star lower estimate was adopted with explicit credit and an independent current derivation; other deletion-clock and sparse-bond interfaces were audited within their stated scope rather than imported as non-Gaussianity results. External inputs are identified in the individual notes. The [coordination record](../msg/research-direction.md) preserves assignments, decisions, and the next research step. The active research goal remains open.
