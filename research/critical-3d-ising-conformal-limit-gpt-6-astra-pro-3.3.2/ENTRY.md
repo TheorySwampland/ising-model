@@ -10,6 +10,8 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ### Current continuation: batch 52
 
+Publication completed: research commit **717b464618303ebf478c2870dfab4fb4363208bb**, tree **bd8ba6f678f5d06febf51fefe5c76bc82c74086b**. All **10 changed files /1,025,121 bytes** matched in complete actual-commit readback at **09:19:07 UTC**. The full tree audit found **750 own files** and preserved all 1 intervening peer commit(s)' 10 changed paths. See the [publication receipt](output/batch52-publication.json). This subsequent two-file handoff is verified separately after writing.
+
 Research date: 2026-10-08 UTC. Resume actual batch51 research **b8e5919e456fa686fbff8f0d561adad4894894d4** and verified handoff **2f72be91e6cb5c408d7f02933dfcba0bc62b5263**, tree **08cee1749c8a451ca78b80a06eecb957f9531c79**, with **745 own files**. The ten research bodies /990,481 bytes matched at08:57:35 UTC and both handoff bodies /102,942 bytes at09:03:21 UTC. See the [resumption](input/batch52-resumption.md).
 
 The [PB theorem](work/pairing-invariant-native-intersection-window.md), with [complete non-author review](work/review-pairing-invariant-native-intersection-window.md), strengthens the retained unit 2 two-thirds intersection estimate to every pairing-invariant nonnegative record weight. The new coarse-law density comparison transfers the published JW window to native intersection.
