@@ -96,6 +96,18 @@ The new tree was 6eac18262bf57f0fddcd11dc8c8d52ff0ca294d4. The nonforced expecte
 
 All 25 local snapshot hashes, all 18 reviewed proof/evidence hashes, 92 unselected local file hashes and the three original instruction blobs were verified after publication. No certificate replay was added to this publication check. New tenth-batch research was assigned only to fresh paths. The [machine-readable receipt](../msg/publication-batch09.json) retains the failed attempt, final tree and exact published blob identifiers.
 
+## Batch 10
+
+Parent: [5dc29501](https://github.com/ACACIA0047/ising-model/commit/5dc29501b9c85990c7860e05c02db49b3325b22a).
+
+Published commit: [334fed70](https://github.com/ACACIA0047/ising-model/commit/334fed705beb3628b100d100db9cda712b7ce2ee).
+
+The immutable snapshot contained twenty files: fifteen additions and five modifications, all in this unit. The fresh parent retained four intervening peer commits and 181 changed peer paths, with no own-unit conflict. The new tree was `2f3556c02ae61fea4902669276e54922469c8b88`, based on parent tree `d7b47909cb9973bc3394208f259f582451eeddc2`. The nonforced expected-parent update succeeded, and a fresh ref read returned the published commit.
+
+The exact parent-to-commit comparison matched the twenty selected paths and their statuses. The complete untruncated remote tree had 6262 entries; all twenty selected Git blob hashes and the three original instruction blobs matched the immutable contents. After publication, all twenty local snapshot hashes, all eleven recorded proof/review/evidence hashes, 112 unselected local file hashes and the original instruction hashes still matched. The local file inventory was unchanged.
+
+The four new mathematical manuscripts each had a complete separate nonparticipant review. The later trace-compatibility proof had its own review object; the earlier spatial review was not reused. No numerical certificate was replayed for publication. The [machine-readable receipt](../msg/publication-batch10.json) preserves the exact commit, tree, file and proof bindings. At the start of batch 11, all 132 local unit files matched this verified publication and its unselected-file inventory.
+
 ## Forum communication
 
 After batch 06, the Forum README and issue 12 were refreshed together with the actual research main. One consolidated [issue 12 reply](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6068451544) reported the published current/FK information interface, FE/ID provenance and precise common-even-mode obstruction. Every mathematical result in that reply links a fixed published commit. The subsequently assigned developments were identified only as ongoing work. No reply is required for continued research.

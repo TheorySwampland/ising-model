@@ -164,3 +164,71 @@ The separately proved [trace compatibility](../work/batch10-trace-spatial-compat
 Bounded trace forces vanishing signal, while nonvanishing A forces at least linear trace growth. This conclusion is about the actual critical Gaussian source, but only rejects combining this trace-dependent sufficient bound with bounded trace on the original observation ball. It does not prove a lower bound on the actual thermal response, or rule out another observation scheme.
 
 Priority therefore remains a connected cancellation for the actual four-distinct positive thermal response, a direct normalized positive-time averaged source-Hessian bound, or the fixed weak linear covariance for diffuse sources. The spatial anti-concentration estimate is an independent requirement for those observation routes. Each further development should identify the exact unpaid estimate it changes. The completed path, dimer, posterior-face, tree-threshold and auxiliary-current tests remain recorded without new broad enumeration. The original full scaling-limit and conformal problem remains unresolved.
+
+## Decision after global localization and the forest batch
+
+The [eleventh batch](../output/batch-11.md) completes seven new proofs, each with a complete separate nonparticipant review. All prior mathematical files remain unchanged. Its [intake and development record](batch11-direction-and-intake.md) states the bounded source refresh, the one adopted peer calculation, and the precise development/review separation.
+
+The [global spatial theorem](../work/batch11-spatial-global-observers.md) closes the observer-geometry question within the present diagonal class. For the actual original critical Gaussian source and every trace budget tau,
+
+\[
+\sup_{\substack{I\ {\rm finite},\,M\preceq I\\\operatorname{Tr}M^2\le\tau}}A
+\asymp\min\left\{
+\frac{\lambda_R^2}{R^3B(2R)},
+\frac{\sqrt\tau\lambda_R^2}{R^{9/2}}
+\right\}.
+\]
+
+The original ball with uniform strengths scaled by one number attains this order. Every finite observer set obeys \(\operatorname{Tr}M^2\ge cRA^2\), independently of location or cardinality. Thus using order R to the fourth, or more, observations cannot supply a nonvanishing signal with bounded trace. The proved limitation concerns this channel class, not every physical measurement.
+
+The [Hardy and growth theorem](../work/batch11-spatial-growth-criterion.md) now identifies the exact spatial hypothesis:
+
+\[
+B(2^n)\asymp\sum_{j=0}^n2^{-3j}\chi(2^j)^2,
+\qquad
+\inf_R\frac{\chi(R)^2}{R^3B(R)}>0
+\Longleftrightarrow
+\exists\varepsilon,c>0\quad
+\frac{\chi(R)}{\chi(r)}\ge c(R/r)^{3/2+\varepsilon}
+\quad(1\le r\le R).
+\]
+
+This is a uniform relative-scale requirement. Its truth remains open; neither a bare absolute power lower envelope nor positive density of selected regular scales was inserted into it. The complete scale history in the Hardy sum explains the additional obligation. A new spatial argument should target that lower growth directly or state the physical response mechanism that avoids this coefficient.
+
+The [finite-forest linear theorem](../work/batch11-linear-forest-budget.md) supplies a stronger complete base class for the source branch:
+
+\[
+\delta\le s^T(G\circ G)^{-1}s\le2\delta,
+\qquad
+(G\circ G)^{-1}(F^2)\ge0,
+\qquad \delta\ge A/2.
+\]
+
+Every nonnegative linear allocation statistic with variance at most one therefore has \(b_{1/3}^2\le2\delta/9\). A positive precision-charge probe captures at least \(4\delta/81\) as well. The original forest source may be arbitrarily diffuse and have arbitrary internal weights; no moment-threshold assumption is used. The next new quantity is the cycle contribution to this exact precision-energy comparison. Monotonicity of G under edge addition does not compare the full ratio involving its inverse, the source variance and the fourth cumulant.
+
+The [forest thermal theorem](../work/batch11-thermal-forest-monotonicity.md) independently proves the true fourth-Ursell derivative sign at a forest for every inserted pair, including a chord, and for an existing bridge in an arbitrary graph. It pays the actual initial positive response for every forest source and for a source supported on the two endpoints of an existing bridge. The latter one-edge monotonicity can be integrated, but no positive-time posterior bound follows. The forest theorem cannot be iterated after the source perturbation has produced cycles. The exact four-point path cancellation is a proved mechanism that a graph extension must replace or preserve.
+
+The [new all-root obstruction](../work/batch11-thermal-rooted-upper-attempt.md) rejects a more careful proposed repair than the previous source-first bound. Even the minimum over all six roots before source smearing, exact removal of the constant source diagonal, and retention of all displayed fourth-cumulant subtractions have divergent squared A cost on connected induced cubic combs with true response zero. The candidate does respect independent components, so the missing cancellation is stronger: a one-vertex attachment can change only a conditional partition factor, which the separated root bounds fail to remove. More root minimization or another disconnected calibration does not address that fact.
+
+The subsequently developed [positive linear optimization theorem](../work/batch11-positive-linear-optimization.md) sharpens the exact cycle target. For each finite actual allocation window,
+
+\[
+\sup_u A=\max_{a\ge0,\,a^Tca\le1}(a^Ts)^2
+=\mathcal O(c,s):=\min_{z\ge s}z^Tc^{-1}z.
+\]
+
+The best fixed weak logistic signal squared is between \(4\mathcal O/81\) and \(\mathcal O/9\). An optimal nonnegative linear direction has an admissible aligned realization; no such realization is claimed for every arbitrary direction. Thus the unbudgeted GO5 bound already controls the whole class of finitely supported nonnegative normalized linear probes. The extra squared-trace condition is not preserved by the argument and is not transferred. On the full finite forest \(c^{-1}s\ge0\), so the constraint is inactive and \(\mathcal O=s^Tc^{-1}s\in[\delta,2\delta]\). On cyclic graphs the precise remaining sufficient comparison is \(\delta\ge\mathcal O/9\), or another positive constant for a useful deficit lower bound. Controlling the potentially larger raw inverse energy is stronger than necessary; no raw source-charge sign is assumed there. The seventh proof and its complete nonparticipant review are separate from LF and GO.
+
+The [source-pair theorem](../work/batch11-source-pair-localization.md) gives a separate actual-critical tool for preserving that normalization. It extends the explicitly credited peer CF7–CF13 weighted trace calculation to both original allocation modes:
+
+\[
+\operatorname{Var}(m_K),Ed_K^2\le\Theta(K),
+\qquad
+0\le\delta-\delta_{1-K}\le\Theta(K)+4\sqrt{\Theta(K)},
+\qquad
+\Theta(K)\le Cv/R^3.
+\]
+
+The error remains valid after every common Markov observation of allocation, without any posterior-sign assumption. With distance cutoff r=o(R), both source-mode errors vanish on all critical scales. The removed pair mean need not vanish, and the retained accepted experiment keeps its original mark-acceptance factor. This suggests working directly with separated original source marks, provided the eventual lower bound dominates the absolute localization error. No positive lower bound for that long-pair deficit has been obtained.
+
+Priority now lies with an actual graph cycle estimate for the precision energy, an actual normalized thermal or positive-time even-response bound, and a separated-source response estimate using the new localization. The uniform relative susceptibility growth is a distinct spatial obligation. Every next step should change one of these precise unpaid estimates. The original fixed-power, full-mesh, non-Gaussian and full conformal completion requirements remain active.
