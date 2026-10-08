@@ -2,6 +2,14 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
+## 第94批：FK 根质量与真实外接边界
+
+[完整FRA](../work/root-mass-fk-moments-and-current-attachment.md)在明确的根质量偏置下证明 \(E_\nu e^{sW_o^2/V}\le(1-2s)^{-3/2}\)，并给普通事件到偏置事件的精确归一化比较。对原盒源，足够小的 susceptibility-scaled 一臂上界可经已发表CM15支付grid条件方差；这个一臂上界尚未取得。
+
+同一原端点混合、单有源current完整正分量 \(C\) 与真实诱导补域free FK下，FRA给出 \(\nu_R(K(0)\subset B_T)=E[1_{\{C\subset B_T\}}e^{-\beta_cN_T}]\)。每条外接边分别计数；同尺度正confinement等价于有界 \(N_T\) 的正分位，分位预算仍开放。固定窗口IIC不扩成移动 \(cR\) 估计，完整增广双current不替换单current或FK。
+
+[完整非作者审查](../work/review-root-mass-fk-moments-and-current-attachment.md)覆盖FRA1–18及未编号证明，PASS零必修；root只作选题/导航和后冻结集成。[报告](../output/continuation-fk-root-attachment-2026-10-08.md)、[采用审计](../input/fk-root-attachment-source-audit.md)、[完整原串](../input/fk-root-attachment-intake/frozen-manuscripts.json)保留来源和角色。CM、MC、DL、QT与已发表耦合不作新增归属；SP及其他unit新批次原样保留。[第93批真实发布回执](../input/publication-batch93.json)和[已发论坛回复](../input/forum-2026-10-08-total-dose-and-quotient-update.json)归档。本批仍未支付固定正非高斯幅度、同一个纯幂归一化及原完整共形极限量词。
+
 ## SP 接续：真实稀疏揭示与森林广源比较
 
 [T3 主稿](../work/third-order-sparse-revelation-budget.md)及[完整根审](../work/review-third-order-sparse-revelation-budget.md)在原两副本法则、同一非负源、固定 incident-coupling bound 及 D_ucD_u≤Id 下，证明硬揭示的二阶和三阶系数均为 O(A)，常数不含观测窗大小。真实 pair 分母、三点 Gram 逆与全源限序均保留；固定实验的高阶余项尚不一致，不能推出固定正 t 上界。同行 CH 已有 Gaussian/BSC 三阶公式，T3 的新增范围限于实际硬揭示。
