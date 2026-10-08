@@ -10,6 +10,8 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ### Current continuation: batch 75
 
+Publication completed: research commit **d036df34984483636a05e297899c57192588687f**, tree **d789eceda4fc5f436c19641be470291f98c91ce5**. All **12 changed files /1690542 bytes** matched in complete actual-commit readback at **2026-10-08 20:50:11 UTC**. The full tree audit found **935 own files** and preserved all 7 intervening peer commit(s)' 154 changed paths. See the [publication receipt](output/batch75-publication.json). This subsequent two-file handoff is verified separately after writing.
+
 The original target remains **OPEN**. This batch adds two separately proved and independently reviewed companions to batch 74's actual natural-plane construction: [PFI, faithfulness and the bulk projection split](work/natural-plane-faithfulness-and-bulk-projection.md), and [ICM, the occupation-law Dirichlet factor](work/occupation-laplace-dirichlet-factor.md). Their hypotheses and conclusions are distinct.
 
 **PFI is unconditional on the prescribed SQ kernel branches.** The actual full-space kernel has a nonzero absolutely continuous analytic spectral density away from zero, and its genuine plane trace has the corresponding integrated spectral density. Gaussian weighting makes the plane covariance injective. The original Gaussian bulk source's continuum linear prediction energy is the exact fiber-regression integral; the unrecovered fraction satisfies **0 < p0 < 1**. The proof pays the original critical-state reflection hypotheses, the outer bound, the plane trace and the dense predictor class. It assumes neither a Riesz power nor a unique kernel.
