@@ -2,6 +2,41 @@
 
 Updated: 2026-10-08. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch71 status: original bulk high-strength endpoints now have an all-real-scale rate
+
+**Fixed-scale sharpness.** [HS](../work/fixed-scale-high-strength-sharpness.md) proves, for every fixed real \(R\ge1\) in the original full-bulk Gaussian experiment,
+\[
+ tu_R,\ tL_R,\ td_R\to0,\qquad
+ tH_R\uparrow c_R=\lambda_RW_R/V_R,\qquad
+ t\epsilon_R,\ t(\epsilon_R+d_R)\to c_R .
+\]
+The two strength-multiplied gaps have supremum exactly \(c_R\) over finite \(t>0\). The estimator is a properly completed debiased sign decoder, and finite energy removes the original weighted covariance kernel. This fixed-scale theorem retains the existing MS/AS/NW actual output identity and supplies no scale-uniform rate by itself.
+
+**Uniform continuation.** [QH](../work/uniform-high-strength-original-bulk-endpoint.md) proves a common upper bound for the six nonnegative errors
+\[
+ \mathcal E_R(t)=
+ \max\{tu_R,\ c_R-tH_R,\ tL_R,\ td_R,\quad
+       c_R-t\epsilon_R,\ c_R-t(\epsilon_R+d_R)\}.
+\]
+For every real \(R\ge1\) and finite \(t>0\),
+\[
+ \mathcal E_R(t)\le C\rho(t/\lambda_R),\qquad
+ \rho(A)=
+ \begin{cases}1,&0<A\le1,\\
+ (1+\log A)^{3/2}/A,&A\ge1.
+ \end{cases}
+\]
+Thus \(\sup_{R\ge1,\ t\ge B\lambda_R}\mathcal E_R(t)
+\le C(1+\log B)^{3/2}/B\to0\) for \(B\ge e\). No defect-zero branch or SQ subsequence is assumed. This is a sufficient approach window, with no optimality claim for the logarithm, no convergence claim for \(c_R\), and no implication that \(t\epsilon_R\) is monotone.
+
+**Proof inputs and exact law.** The new rate combines HS, old SE5 and old SR20. The checkerboard bound yields \(K_R\succeq\eta\,\operatorname{diag}(q)\); variational inverse order handles the noncommuting matrices. The Gaussian-shell bound applies to the actual lattice sums at every real radius. Original \(w,V,\lambda,q\), ordered source pair and independent vacuum, repeated physical roots, genuine free complementary spins, actual output denominator and damping are unchanged. All infinite source/current/output passages are completed at fixed \(R,t\) before the uniform estimate is used.
+
+**Acceptance and recovery.** HS has a complete nonauthor review by frontier; QH has one by occupied, with occupied's HS authorship disclosed. Their final bindings accept the actual canonicals and preserve all 37 displays. QH's missing specific SR20 credit is resolved in an explicit later source-attribution addition, without rewriting the freeze chronology. After publication preparation was interrupted, the already saved ten proof/review/map objects were recovered and rehashed. New overview wording was reconstructed at 2026-10-08 18:36:35 UTC; the earlier unsaved draft is not asserted preserved. These recovery checks do not add mathematical review votes.
+
+**Read-only spatial frontier.** The [saved intake](../input/batch71-capacity-extinction-intake.md) reads RC's original augmented-component capacity event together with the earlier OE energy budget. SH controls early response on the fixed SQ in a response-weighted law; ES identifies the alternative-pairing sector of actual colored extinction. Positive augmented capacity and positive response do not give a lower bound for first-color native information. Root's complete RC reading, branch's wider complete source intake and later recovery reading of that intake are separately recorded.
+
+**Still unpaid.** A positive original native/Binder mechanism, hard-plane or continuum-trace conditional-mean recovery, undamped natural-plane likelihood control, the fixed pure exponent and all-real-mesh full Schwartz-field limit, non-Gaussianity, complete OS/clustering properties and full Möbius covariance remain open. The current high-strength statement concerns the original bulk observer. Subsequent natural-plane occupation-measure work is not a premise of this batch.
+
 ## Batch70 status: natural-plane moving W3 and cubic tails are paid conditionally
 
 **New three-query response.** [TQ](../work/natural-plane-three-query-response.md) proves \(-\kappa_4(Z,T,T,T)\le C_\zeta\delta_R^{1/13}\) and \(J_3^{\rm pl}\le C_\zeta\delta_R^{2/65}\) for compact natural plane profiles. It keeps the same SQ, original bulk target and current law. QT/NP provide the plane and exact-layer inputs; DE/TE provide the existing response identities and minimum method.

@@ -2,7 +2,30 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: natural-plane cubic response, mixed deletion and moving W3
+## Latest research batch: sharp bulk high-strength endpoints and a uniform scale window
+
+[HS](work/fixed-scale-high-strength-sharpness.md) identifies the exact high-strength endpoint in the complete original Gaussian bulk experiment. For each fixed \(R\ge1\), the nonlinear reconstruction error and original damped deletion excess are \(o(1/t)\), while the linear residual has coefficient \(c_R=\lambda_RW_R/V_R\). Consequently
+\[
+ \sup_{0<t<\infty}t\epsilon_R(t)
+ =\sup_{0<t<\infty}t(\epsilon_R(t)+d_R(t))
+ =c_R .
+\]
+The countable debiased sign decoder includes the necessary \(L^2\)-target-existence condition. Finite energy gives injectivity for the original strictly positive bulk rates, with no uniform covariance gap. The actual completed output identity remains an MS/AS/NW input. Read its [complete review](work/review-fixed-scale-high-strength-sharpness.md) for the exact fixed-scale quantifiers.
+
+The later [QH](work/uniform-high-strength-original-bulk-endpoint.md) makes this approach uniform over every real \(R\ge1\), with no SQ or Binder-vanishing assumption. For \(A=t/\lambda_R\ge1\), each of
+\[
+ tu_R,\quad c_R-tH_R,\quad tL_R,\quad td_R,\quad
+ c_R-t\epsilon_R,\quad c_R-t(\epsilon_R+d_R)
+\]
+is nonnegative and at most \(C(1+\log A)^{3/2}/A\). For \(0<A\le1\) the same six errors have a constant upper bound. Every schedule \(t_R/\lambda_R\to\infty\) therefore reaches the endpoint uniformly, without requiring a limit for \(c_R\).
+
+The new uniform rate combines HS's decoder, old SE5 finite-energy coercivity, old SR20 Gaussian-cosh comparison and a Gaussian-shell estimate. Its noncommuting inverse-order step is explicit. The [QH review](work/review-uniform-high-strength-original-bulk-endpoint.md) accepts all 18 displays and confirms that the later explicit SR20 attribution resolves its only adoption requirement. HS and QH retain separate author/reviewer roles; QH's reviewer coauthored the earlier HS input and does not add an HS review vote.
+
+All 37 proof displays are unchanged between actual raw and canonical texts. QH has a declared source-attribution addition in its reversible map, alongside history/navigation. The [resumption](input/batch71-resumption.md), [source index](input/batch71-source-index.json) and [artifact report](checks/batch71-artifact-report.json) distinguish actual object recovery from the interrupted unsaved draft and from subsequent publication. The five new overview sections were reconstructed at 2026-10-08 18:36:35 UTC.
+
+The separate [capacity/extinction intake](input/batch71-capacity-extinction-intake.md) preserves the precise augmented-component and response-weighted laws of RC/OE/SH/ES. Their positive spatial or response statements still require a lawful transfer to the first-color native information quantity. The [Forum comment](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6066207810) concerns the already published batch70 natural-plane work. The original non-Gaussian conformal field goal remains OPEN.
+
+## Previous research batch: natural-plane cubic response, mixed deletion and moving W3
 
 [TQ](work/natural-plane-three-query-response.md) and [MP](work/mass-weighted-natural-plane-covariance-deletion.md) keep the original bulk Gaussian source and complete source-pair-plus-vacuum law while using the actual naturally normalized plane observer.
 

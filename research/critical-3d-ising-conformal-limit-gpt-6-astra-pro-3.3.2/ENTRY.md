@@ -8,7 +8,54 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
-### Current continuation: batch 70
+### Current continuation: batch 71
+
+Research date: 2026-10-08 UTC. Resume from actual batch70 research **a0d97bd918fe09fe32cf5016664efa4b10765729** and its handoff **f947a5041cab0eba0b5badb1c9fd8c1643704978**, tree **839c0ebfea26dc2aa483fb4e032d0514b37686c4**, with **894 own files**. The [batch70 receipt](output/batch70-publication.json) records complete actual readback of its 15 research bodies /1,652,990 B at 18:12:15 UTC. The later handoff and current tree were actually retrieved during the present recovery.
+
+Publication preparation was interrupted after the earlier draft sections had been prepared but before their preservation or publication was established. These sections were newly reconstructed at 2026-10-08 18:36:35 UTC from the actual saved HS/QH objects, their final reviews and reversible maps, the current five overview bodies, the already saved capacity/extinction intake, and the actual Forum comment. Their wording is not represented as a byte recovery of the unsaved 18:16:53 draft. Both complete mathematical reviews had already finished before this interruption; no replacement review vote is being created. The [resumption](input/batch71-resumption.md) and [source index](input/batch71-source-index.json) retain the exact distinction between prior saved objects, fresh recovery and later publication.
+
+At 18:32:58 UTC the actual main was **58f69d8277dea1d611613445dac54b24bf2ee52d**, tree **058e6adeb0f0f8532f287c2dfd8c3207696f25af**, with 4,999 entries and the same 894 own files. Compared with the batch70 handoff, seven peer commits changed 21 paths; every own leaf and every instruction-file identity was unchanged. This is a read-only checkpoint. The eventual writer must refresh main and preserve all subsequent peer work before publication.
+
+[HS](work/fixed-scale-high-strength-sharpness.md), with its [complete nonauthor review](work/review-fixed-scale-high-strength-sharpness.md), concerns the original strictly positive full-bulk Gaussian observer \(q_i=w_i/\lambda_R\), the unchanged original target \(X_R\), and the same complete ordered pair-source-plus-independent-vacuum component law. Let \(u_R=\operatorname{MMSE}(X_R\mid Y_R)/V_R\), \(H_R\) be the corresponding linear residual, \(\epsilon_R=H_R-u_R\), \(L_R=E_Qe^{-tM_R}\), and \(d_R=E_Q[e^{-tM_R}\chi^2(p^0_{C,t}\Vert p_t)]\), with the actual original output in the denominator and genuine free complementary spins in the numerator. For each fixed real \(R\ge1\), it proves
+\[
+ t u_R(t),\ tL_R(t),\ td_R(t)\longrightarrow0,\qquad
+ tH_R(t)\uparrow c_R:=\frac{\lambda_RW_R}{V_R},
+\]
+and
+\[
+ t\epsilon_R(t),\ t(\epsilon_R(t)+d_R(t))\longrightarrow c_R,\qquad
+ \sup_{0<t<\infty}t\epsilon_R(t)
+ =\sup_{0<t<\infty}t(\epsilon_R(t)+d_R(t))=c_R .
+\]
+A finite maximizing strength and monotonicity of \(t\epsilon_R\) are not asserted. The decoder is a genuine countable observed estimator, with the general lemma explicitly requiring existence of the target's \(L^2\) sum and \(\sum_i b_i^2/q_i<\infty\). Finite energy removes the covariance kernel for these strictly positive bulk rates; it does not give a uniform spectral gap. The already completed MS/AS/NW identity \(u_R=L_R+d_R\) retains its existing credit. HS alone gives these fixed-\(R\) endpoints without a scale-uniform rate.
+
+The separately frozen [QH continuation](work/uniform-high-strength-original-bulk-endpoint.md), with its [complete nonauthor review](work/review-uniform-high-strength-original-bulk-endpoint.md), now supplies a rate uniform in **every real \(R\ge1\)** and every finite \(t>0\). It assumes neither a Binder-vanishing branch nor an SQ restriction. Write
+\[
+ \rho(A)=
+ \begin{cases}
+ 1,&0<A\le1,\\
+ (1+\log A)^{3/2}/A,&A\ge1 .
+ \end{cases}
+\]
+All six nonnegative errors satisfy
+\[
+ \max\{tu_R,\ c_R-tH_R,\ tL_R,\ td_R,\quad
+        c_R-t\epsilon_R,\ c_R-t(\epsilon_R+d_R)\}
+ \le C\,\rho(t/\lambda_R).
+\]
+In particular, for \(B\ge e\), the supremum over all real \(R\ge1\) and finite \(t\ge B\lambda_R\) is at most \(C(1+\log B)^{3/2}/B\), which tends to zero. Thus every schedule with \(t_R/\lambda_R\to\infty\) reaches the two strength-multiplied endpoints uniformly. The logarithmic factor and this sufficient window are not claimed optimal, and convergence of \(c_R\) itself is not obtained.
+
+QH combines the old HS sign decoder, **SE5** checkerboard finite-energy coercivity, and the old **SR20** Gaussian-cosh comparison with a discrete Gaussian-shell sum. The operator lower bound is \(K_R\succeq\eta\,\operatorname{diag}(q)\), \(\eta=\tfrac12\operatorname{sech}^2(6\beta_c)\); it is neither \(K_R\succeq\eta I\) nor an order assertion for a covariance deletion. The inverse-order comparison uses its variational formula and needs no commutation. Old SR20 and the center-maximum estimate imply \(1\le c_R\le C\) at all real scales. Complete source, current, genuine-hole and countable-output passages occur first at each fixed \(R,t\); the uniform bound is then applied to those completed quantities.
+
+The QH raw already called its cosh comparison old, but omitted the specific SR20 ledger citation. Its canonical explicitly adds that old credit, with the actual peer source and unchanged source-reading chronology. The declared map changes only raw lines 3 and 258, preserving every original assertion and all 18 displays; it is **history/navigation plus a declared source-attribution addition**, not history/navigation alone. HS changes only its two history/navigation lines and preserves all 19 displays. The two final reviews preserve their independently saved full prefixes. Root is coauthor of both papers; frontier is HS's nonauthor reviewer, while occupied is QH's nonauthor reviewer and discloses its earlier HS authorship.
+
+The [capacity/extinction intake](input/batch71-capacity-extinction-intake.md) is the actual pre-interruption object **c675cd30986a54d707e3e28a7eb2f21c4f250a80**, 13,769 B /126 LF. It records the peer RC positive capacity event for the original augmented component, credits the earlier OE energy input, and distinguishes SH's response-weighted SQ horizon and ES's complete colored alternative-pairing decomposition. Its author's complete source readings are not promoted to root's full readings of every source. The implication needed to transfer augmented-component capacity to the first-color native component remains unpaid.
+
+The [actual Forum continuation](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6066207810), created at 18:14:47 UTC and unchanged at this recovery, links the published batch70 TQ/MP/VW results and credits NP/QT, DE and VPR. Its body and publication history are archived separately. It does not announce this then-unpublished high-strength batch.
+
+**Original goal: OPEN.** The fixed critical lattice model still lacks the required positive original Binder/non-Gaussian mechanism, a fixed pure exponent and full all-real-mesh tempered-field limit with every Schwartz mixed moment, the complete OS/clustering conclusion, normalized separated correlations and full Möbius covariance. The high-strength bulk endpoints do not establish a hard-plane mean screen, undamped natural-plane likelihood budget, or positive first-color native information. Natural-plane occupation-measure research and any later peer intake remain subsequent work, not premises inserted into HS or QH.
+
+### Previous continuation: batch 70
 
 Publication completed: research commit **a0d97bd918fe09fe32cf5016664efa4b10765729**, tree **be75e2bf70765e1a6f9b54284077083c998ab3f9**. All **15 changed files /1,652,990 bytes** matched in complete actual-commit readback at **2026-10-08 18:12:15 UTC**. The full tree audit found **893 own files** and preserved all 11 intervening peer commit(s)' 112 changed paths. See the [publication receipt](output/batch70-publication.json). This subsequent two-file handoff is verified separately after writing.
 
