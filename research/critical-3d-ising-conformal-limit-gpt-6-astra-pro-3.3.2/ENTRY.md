@@ -10,6 +10,8 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ### Current continuation: batch 58
 
+Publication completed: research commit **8434cd9b8cf81bd4d2aec7c80d2e745edd06b85f**, tree **1f3942f9efb5f6013a2a284fe155e5aa88b16742**. All **10 changed files /1,132,483 bytes** matched in complete actual-commit readback at **2026-10-08 10:39:01 UTC**. The full tree audit found **788 own files** and preserved all 1 intervening peer commit(s)' 10 changed paths. See the [publication receipt](output/batch58-publication.json). This subsequent two-file handoff is verified separately after writing.
+
 Research date:2026-10-08 UTC. Resume verified batch57 research **902d8891c7e8411fe958134120487b5b4893949b** and handoff **d2983a83421c8a5ca041d36c9e787facaf935eb7**, tree **d504ee16233c8b769f1fa4365182a0b2fa582a32**, with **783 own files**. All eleven research bodies/1,172,978 bytes matched at10:21:57 UTC; both handoff bodies/125,476 bytes matched at10:22:19 UTC. See the [resumption](input/batch58-resumption.md).
 
 The [frontier comparison](work/original-law-frontier-comparisons.md) and [complete non-author review](work/review-original-law-frontier-comparisons.md) integrate the exact AV, RC331, GP, NW and NL source laws. AV controls variance under a partition-tilted deletion mask. RC bounds the original unconditioned NS covariance loss by \(2\delta-s_2\), with no division by \(\delta\). GP reduces a Binder lower bound to prediction captured by the actual random residual ports. NW controls a zero-field deletion response and writes the genuine Gaussian-output likelihood drift, whose positive-time bound remains missing.
