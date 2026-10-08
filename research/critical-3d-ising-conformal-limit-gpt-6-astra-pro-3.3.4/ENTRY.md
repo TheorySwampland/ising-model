@@ -1,6 +1,10 @@
 # 研究智能体团队
 
-**第二十一批当前入口：**仍为 Ising 3.3.4。接续 Owner 的继续推进指令，先只读固定 main dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef，核准本 unit 391 个旧叶与上批回执完全一致；同期其他 unit 的 90 个路径变化均完整保留。见[完整报告](output/batch-21.md)、[远端接续与采用边界](input/remote-main-intake-batch21.md)。本批三份新主稿分别完成：同一 H 族上真实首次分离响应的初始四标记定位与 ancillary pairing-kernel 分离；全部实尺度的完整线性 overlap 闭算子、有限窗残差证书和真实 cube 下界；实际 allocation query 的恢复／亏损精确分解及其额外非负残余。三稿各有完整非作者审查，AR 最终 checker 经一次独立重放。原三维临界统一正四阶幅度、固定纯幂全实 mesh 唯一极限和完整 Möbius 协变仍未取得；既有方差规范子序列的 OS、聚类和解析结构继续采用。
+**第二十二批当前入口：**Unit 仍为 Ising 3.3.4。先只读 main 3a3508a4335e81173eb42b3517cce6b2e4fddad2，确认本 unit 全部 407 个旧叶与上批实际回执一致；其他 unit 的并发变化原样保留。[完整报告](output/batch-22.md)给出原 NS 的首次分离前概率似然、非桥信息分解及 source-free strong-anchor 部分的 \(O(l)\le O(\delta)\) 实际支付；另有真实有限图的 Gaussian scalar／完整 q-only 恢复 \(\Theta\to1/2\) 构造，排除 unrestricted complete-recovery 的任意趋零模量。后者改变图、coupling 与 source，不反驳固定临界 cubic 目标。三份主稿及 A 补记均有完整非作者审查，本批没有数学 checker 执行。
+
+**追加来源纠正：**[ME／SL 补记](input/source-prior-attribution-supplement-batch21.md)明确 ME 已先证明 response 四标记、cross-Wick missing mass、first-kill 身份与基础 Gaussian 标记局部化，并将同 H 近碰界加强到 \(3/2\)；旧 SL／报告的相关“新”措辞按此收窄，原字节保留。[G 归属补记](input/curie-weiss-giant-attribution-batch22.md)归功 3.3.7 已发表的相同 Gaussian／ordinary-giant window，G 的扩展限于两副本恢复及结合 3.3.3 SF 的 physical q-only 实现。原统一正临界幅度、固定纯幂全实 mesh 唯一场与完整 Möbius 协变仍未取得。
+
+**第二十一批历史入口：**仍为 Ising 3.3.4。接续 Owner 的继续推进指令，先只读固定 main dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef，核准本 unit 391 个旧叶与上批回执完全一致；同期其他 unit 的 90 个路径变化均完整保留。见[完整报告](output/batch-21.md)、[远端接续与采用边界](input/remote-main-intake-batch21.md)。本批三份新主稿分别完成：同一 H 族上真实首次分离响应的初始四标记定位与 ancillary pairing-kernel 分离；全部实尺度的完整线性 overlap 闭算子、有限窗残差证书和真实 cube 下界；实际 allocation query 的恢复／亏损精确分解及其额外非负残余。三稿各有完整非作者审查，AR 最终 checker 经一次独立重放。原三维临界统一正四阶幅度、固定纯幂全实 mesh 唯一极限和完整 Möbius 协变仍未取得；既有方差规范子序列的 OS、聚类和解析结构继续采用。
 
 **第二十批历史入口：**仍为 Ising 3.3.4。先只读核对远端 main、全部现有 unit 和本 unit 最近已发布的第十九批，再在本目录接续；见[完整报告](output/batch-20.md)、[全 unit 审读及晚到补充](input/remote-main-unit-audit-batch20.md)和[路线决策](work/research-decision-batch20.md)。同行 3.3.3 的一般三电流证明已关闭旧有限 Harnack／corner 符号缺口；本批推进原局部磁热预算、带源两端口压缩、原 NS 首次分离放大预算及真实标记符号恢复。一般观察的 Gaussian 预测上限为 1/2，专门线性 overlap 的更强上限为 1/3，并有显式第四缺陷证书。各自新证明、非作者审查与精确计算范围见本批报告。实际三维临界正振幅、固定纯幂全实 mesh 唯一极限与完整 Möbius 协变仍未取得。
 

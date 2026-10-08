@@ -7,7 +7,22 @@
 - [output/status.md](output/status.md)：当前证据、缺口与接续目标。
 - [work/research-log.md](work/research-log.md)：按自然批次记录发现、失败与决策。
 
-## 第二十一批当前入口
+## 第二十二批当前入口
+
+[本批完整报告](output/batch-22.md)接续第二十一批已发表数学及实际收据。启动 head 为 3a3508a4335e81173eb42b3517cce6b2e4fddad2；407 个本 unit 旧叶完全一致，同期 25 个其他变化路径仅在 3.3.6。13 个同级 unit 的继承、此次正文阅读和未读范围见[只读 intake](input/remote-main-intake-batch22.md)，精确版本和各阅读者范围见[33 项来源](input/batch22-source.json)。
+
+| 当前结果 | 主稿／附记 | 完整非作者审查 |
+|---|---|---|
+| 原 NS 的 pre-separation 概率 RN、nonbridge entropy account，source-free 且 \(\gamma\ge\eta\) 部分由原 \(l\le\delta\) 支付 | [N-v2](work/stopped-nonbridge-information-batch22.md)、[v1→v2 记录](input/stopped-nonbridge-revisions-batch22.md) | [root review](work/review-stopped-nonbridge-information-batch22.md) |
+| 真正有限物理复制的精确恢复式和 Jensen 下界，完整恢复与亏损之比无统一常数 | [R](work/physical-recovery-replication-batch22.md) | [response review](work/review-physical-recovery-replication-batch22.md) |
+| Gaussian 全固定矩、\(\delta\to0\) 与完整 q-only \(\Theta\to1/2\) 共存，否定 unrestricted vanishing modulus | [G](work/curie-weiss-giant-recovery-batch22.md)＋[必须附带的先行来源补记](input/curie-weiss-giant-attribution-batch22.md) | [一并完整 review](work/review-curie-weiss-giant-recovery-batch22.md) |
+| 旧 ME 已有 stronger marked response；同 H 组合给 \(3/2\) 近碰界，纠正旧 SL 新颖性措辞 | [A 追加补记](input/source-prior-attribution-supplement-batch21.md) | [root review](work/review-source-prior-attribution-supplement-batch22.md) |
+
+N 的整体 entropy 下界需要同一 H 的初始矩；其 source-free strong-anchor 部分支付则在每个实固定 Gaussian 尺度成立。G 与 R 改变 finite graph family，不用于否定固定 critical cubic 专属 linear／weak-observation 估计。原题未付正幅度、固定纯幂、全实 mesh 唯一性与完整共形协变继续保留。旧已有方差规范子序列的 OS／聚类／解析结构仍采用。
+
+原 11 份作者／review 冻结对象精确复制，旧数学稿、旧审查和旧报告不改字节；形成时 scratch／未审状态由新 review 和本报告更新证据层。角色、版本和零数学 checker 执行见[manifest](check/batch22-manifest.json)。ME 和 G 两项归属修正是当前采用范围的必要说明，不能只引用原稿较宽的新颖性表述。
+
+## 第二十一批历史入口
 
 [本批完整报告](output/batch-21.md)接续已发布的第二十批研究及回执。启动快照为 dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef；本 unit 全部 391 个旧叶不变，同期 90 个其他路径变化全部来自 3.3.3。13 个平等 unit 的继承阅读范围、实际新增采用和未读边界见[远端接续](input/remote-main-intake-batch21.md)，24 个精确来源身份见[源索引](input/batch21-source.json)。其他 unit 的文件只读。
 

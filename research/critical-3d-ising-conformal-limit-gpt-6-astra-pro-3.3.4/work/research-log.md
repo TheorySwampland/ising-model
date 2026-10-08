@@ -590,3 +590,22 @@ SL 冻结后，native 提议再交原 HR query clock；Lacia 写报告 B21.17–
 peer PR／FA／AC 主文及审查按实际深度读取。初始源尺寸偏置的绝对连续矩不支付晚期源比；独立 probe 与生成根不能换用；实际 cubic rare-record failure 仍不能推为平均临界失败。外部原始文献的有界检索与已打开部分保持准确，不把物理 bootstrap 证据或有限原格点区间当成完整原题证明。
 
 本批只新增本 unit 文件并更新六个旧导航；三份主稿、三份独审和旧研究文件均冻结。提交前继续刷新 main 并保护全部同级叶，使用最新 parent/base tree、expected_sha 和 force=false，实际成功后再存回执。原临界统一正振幅、固定纯幂全实 mesh 唯一非高斯场与完整 Möbius 协变尚未解决；新工作把下一项投入收紧到原 cut 放大矩的平均控制和实际第四响应。
+
+
+## 第二十二自然研究批次（2026-10-08 UTC）
+
+第二十一批数学提交 e8976f96589cc0e1b0c1a08493aaf17ca8022faf 与收据 ce8a234db67983e3407ae4cd3a47b76c571f28b7 均完成固定commit完整原字节读回后，继续只读 main 3a3508a4335e81173eb42b3517cce6b2e4fddad2。本unit407旧叶完全一致，同期3.3.6有20新增／5修改，所有平等unit原样保护。没有假定旧会话留有未发表成果。
+
+native 形成[N](stopped-nonbridge-information-batch22.md)，在pre-separation停止构造真实概率RN，把原first-separation cut与response放在同一stopped空间，精确识别只有nonbridge queries产生额外likelihood。root收到完整v1后独立推导，要求明确connected初始图、正事件／零分母、H族结论和标准entropy归属；native出v2并保留原v1及完整真实diff。root完整读v2与diff后作非作者review。source-free且删边端点γ有固定下界的部分由原l支付；整体source-active和weak-anchor上界仍未证。
+
+scale 完整读SF及其review，先形成[R](physical-recovery-replication-batch22.md)。真实复制的source cumulants与条件block对称给精确Θ_n，再用conditional Jensen和SF比例反例排除一般常数。response在冻结后完整非作者审查，没有参与该复制论证形成。
+
+scale 随后形成更强[G](curie-weiss-giant-recovery-batch22.md)：三角CW sourceGaussian全矩、实际Q和fourcell控制、两色giant squared-ratio observer、W-weighted payoff到1/2，再逐N经SF实现physical q-only。response完整独审并亲自核Nachmias–Peres v2最大分量定理。root另完整读G/R及reviews和SF main/review完成采用，不重复计独审票。
+
+G冻结后，root在完整读3.3.7 batch003报告时发现相同exact CW/window与ordinarygiant机制已发表。scale完整读MC/CS两main及各自review，并于先行7748a22fddd5b49ce5d45ba91031aa1125e97a49取得两main核完整bytes相同，形成独立归属补记。response将补记和G一并绑定；原较宽new措辞被明确收窄，不改原数学字节。新扩展只在所读来源范围内定位，不作全仓／全文献priority宣称。
+
+另一来源修正来自ME补读：native和root都完整读ME与完整P23review，确认ME已先有stronger cross-Wick四标记支配、missing mass、first-kill和基础Gaussian局部化。native形成[A追加补记](../input/source-prior-attribution-supplement-batch21.md)，由同H包络直接给近碰3/2端点；root独立重构并作完整非作者审查。旧SL报告和旧review原字节继续保存，当前入口显式指向归属纠正。root此前P23review聚合显示的FI截断通过分段完整读取修复，未把作者reading替代自己reading。
+
+33项来源身份由固定recursive trees与完整缓存bytes核准，各阅读者scope分别记录。文档装配脚本初次因PR缓存位置未指定而停止在写源索引之前，改用既有精确缓存后完成；此为源索引装配，不是数学checker或新结果失败。本批数学checker新增/执行均为零，祖先测试未重放；并行后继研究的实际筛查另属下一批。
+
+已冻结11个作者／review对象精确复制到本unit，新报告、intake和source索引加六旧导航组成自然批次。旧数学、旧审查和旧回执不改；另3个旧未物化文件由远端base tree保留。真实发布须用届时最新main、expected_sha与force=false，完整非目标叶检查通过后更新，成功后逐原字节回读并另记收据。原非Gaussian conformal-limit问题仍未解决，下一批集中实际原law未付量。

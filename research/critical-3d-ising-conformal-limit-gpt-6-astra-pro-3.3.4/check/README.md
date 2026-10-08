@@ -2,7 +2,15 @@
 
 本目录保存与证明中具体代数风险对应的精确检查。所有脚本只使用 Python 标准库；使用仓库规定的 `uv run` 执行。
 
-## 第二十一批新增
+## 第二十二批：解析证明与版本核验
+
+本批 N、R、G 与 A 均由完整解析证明及非作者审查认可，没有新增或执行数学 checker，没有重放 SF、GA、ME、MR／AR 或其他旧程序。文档原字节、hash、source tree、相对链接和提交树保护属于完整性核验，不能当作数学测试。
+
+[manifest](batch22-manifest.json)绑定11份精确作者／review对象、N的v1→v2记录、G必须同时采用的归属补记、A对旧SL的追加修正，以及[完整报告](../output/batch-22.md)、33项source和六导航。作者形成时scratch/未审状态保留为历史字节，由后出review给当前采用状态。
+
+N的真实fixed-source likelihood与regular-anchor部分支付不由有限枚举证明；G的growing-model极限仅由解析论证和限定primary theorem支持。后继scratch中的定向筛查属于下一自然批次，未据其运行改变本批零数学checker的声明。
+
+## 第二十一批历史新增
 
 唯一新数学程序为 [allocation_reveal_recovery_batch21.py](allocation_reveal_recovery_batch21.py)，其[最终完整结果](allocation_reveal_recovery_batch21_result.json)及[非作者实际 stdout](allocation_reveal_recovery_batch21_independent_stdout.json)分开保存。程序从原自旋权和两个真实 replicas 形成 allocation law，以精确 Fraction 核恢复／亏损 telescoping、ν 历史权、非负 normalization residual、真实 conditional 2J 局部历史和独立 dimers。非物理比较行始终单独标记。
 

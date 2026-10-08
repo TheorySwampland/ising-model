@@ -1,6 +1,8 @@
 # 当前状态
 
-日期：2026-10-08 UTC（北京时间 2026-10-09）。当前为第二十一自然研究批次：[完整报告](batch-21.md)、[远端接续](../input/remote-main-intake-batch21.md)、[组合与导航核对](../work/review-batch21-integration.md)。启动 main dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef 的 391 个本 unit 旧叶均与第二十批回执一致。下方 §91—94 给本批新结果及确切剩余量词；历史段落继续保留原批次的时间与采用范围。
+日期：2026-10-08 UTC（北京时间 2026-10-09）。当前为第二十二自然研究批次：[完整报告](batch-22.md)、[只读接续](../input/remote-main-intake-batch22.md)。原 NS 已得一部分真实非桥信息支付；真实有限图完整 q-only 恢复有 \(\delta\to0,\Theta\to1/2\) 的严格构造。后者不反驳固定临界 cubic 原题。下方 §95—100 给结果和剩余量词。旧 SL 的基础 marked-response 新颖性按[A 追加纠正](../input/source-prior-attribution-supplement-batch21.md)收窄，G 采用必须带[先行窗口补记](../input/curie-weiss-giant-attribution-batch22.md)。
+
+第二十一批历史入口（2026-10-08 UTC）：[完整报告](batch-21.md)、[远端接续](../input/remote-main-intake-batch21.md)、[组合与导航核对](../work/review-batch21-integration.md)。启动 main dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef 的 391 个本 unit 旧叶均与第二十批回执一致。下方 §91—94 给本批新结果及确切剩余量词；历史段落继续保留原批次的时间与采用范围。
 
 第二十批历史入口（2026-10-08）：[完整报告](batch-20.md)、[全 unit 远端审读](../input/remote-main-unit-audit-batch20.md)、[路线决策](../work/research-decision-batch20.md)。启动只读核准本 unit 最近的第十九批提交 `544dd1b0ef02e31d46094f32e09abb2e2819636d` 与 361 个旧 blob；不假定旧会话有未发布成果。下方 §87—90 更新当前数学状态，旧正文与旧发布记录保持历史范围。
 
@@ -1980,3 +1982,42 @@ CP与FC各有且仅有一次最终非作者完整复跑，输出与作者结果�
 三份新主稿各有完整非作者审查；[集成核对](../work/review-batch21-integration.md)只对新组合 B21.17–18 增加相应独立重构，对既有主稿不重复计票。冻结数学与版本由[manifest](../check/batch21-manifest.json)绑定；实际 expected-head 提交、全树保护与读回只在成功后另存 publication receipt。
 
 原临界统一正四阶幅度仍开放。既有实际方差规范非零子序列、全矩、OS、聚类与分离点解析结构继续保留；本批没有证明固定纯幂归一化、全实 mesh 唯一非高斯分布场或完整 Möbius 协变，也没有给原确切模型与量词的严格否定。下一步集中于真实 cut 放大矩的联合平均控制或越过线性 1/3 门槛的实际第四响应。
+
+
+## 95. 第二十二批：原 pre-separation likelihood 与非桥 entropy
+
+[N-v2](../work/stopped-nonbridge-information-batch22.md)及[root 完整独审](../work/review-stopped-nonbridge-information-batch22.md)在初始 connected 模型与实际固定源临界 passage 下，以原 pair law 加独立 target pair 为 P，以 χ4/c 加 shifted source 为 Q，保持原 query policy，在首次分离边揭示前停下。终端真实 RN 为 r_T/(cb)，c=3−2δ。固定尺度的概率归一和 UI 不被扩大成跨尺度矩界。
+
+Q 的 separation probability 是 m/c，P 的相同事件质量不超过 l≤δ。桥边若未分离 targets 则 forced bits 相同，新 likelihood 只在此前 nonbridge answers 积累。标准 chain rule 给 total entropy = initial entropy + Q 平均 nonbridge KL；同 H 初始矩支付后，后者至少 (m/c)log(1/δ)−C。只在 H 上的一致上界只能先得 H 上的 floor，不能新增坏序列必与 H 相交的假设。
+
+## 96. 已支付的 source-free strong-anchor 部分
+
+在原第一色剩余源为空的 nonbridge query，γ=G_H−e(u,v)，原 r=G_H(x,y)。精确 one-bond identity 给 G_H(q_xy−p0)=(1−p0)(G_H−G_H−e)。原 Q/P 与 target prior 的抵消使真实总 KL 在 γ≥η 子集上不超过 (2/c)log(1/η)l≤(2/c)log(1/η)δ，全部固定实 Gaussian 尺度成立，无需 H。三边 intact plaquette detour 是一个充分 anchor 条件。
+
+未付贡献明确是 source-active states 或 vacuum residual 的 weak anchors。罕见单态公式中的逆相关不证明平均失败；真实 source-weighted response 仍需另外支付。N-v1、v2 与真实修订记录均保留。
+
+## 97. ME 来源纠正与同 H 的近碰端点
+
+[A](../input/source-prior-attribution-supplement-batch21.md)及[完整独审](../work/review-source-prior-attribution-supplement-batch22.md)确认 ME 已给 K_marks≤Ξ、缺失质量2δ−l、normalized TV≤δ、fixed-tuple first-kill 身份与 Gaussian 标记基础局部化。旧 B21.2 前“真正的新原律连接”及 SL review 的相关“新”措辞均按此追加收窄；旧证明不撤销、字节不追改。
+
+在相同 H 包络下，χ_r/λ_R≤C((r+1)/R)^(3/2)，两个 crossed pair products 的六距离 union 是4s+8h。因此 Khat(Ωc)≤C/m[e^(−M²/4)+(ε+R⁻¹)^(3/2)]，强于原 q<2 Hölder 幂。仅支配四标记边缘，不能据此支配完整 selected history。
+
+## 98. 实际有限复制与完整恢复的强边界
+
+[R](../work/physical-recovery-replication-batch22.md)和[独审](../work/review-physical-recovery-replication-batch22.md)证明 δ_n=δ/n、Θ_n=(1/n)E[d1²/mbar_n]≥(δ+Var m)/(n−1+M)。实际输出边缘为 mbar_n μ^n，未替换为 ν^n。结合 SF 得任意有限统一常数失效；单此复制论证不否定趋零模量。
+
+进一步的[G](../work/curie-weiss-giant-recovery-batch22.md)及[一并独审](../work/review-curie-weiss-giant-recovery-batch22.md)构造真实 connected finite pair-Ising 家族，source 全固定矩趋于 Gaussian、正δ→0，却有完整 nonlinear q-only Θ→1/2。四 actual spin-pair cells 上的两色 giant bounded observer 趋于 full-replica regression，W-weighted UI 支付误差，再逐 finite N 用 SF 的 finite subdivision 将 record payoff 变成真正 q-only。全顶点正源由有限连续扰动实现。
+
+因此 unrestricted complete-recovery 的任意 vanishing modulus 不存在。该家族 degree、coupling、source 一同改变，没有固定 cubic Gaussian profile；不反驳 deterministic linear、normalized weak channel 或原临界专属估计。
+
+## 99. G 的先行归属、独审角色与执行
+
+G 的同一 CW coupling/window、Gaussian all-moment、ordinary giant、compact-band uniformization 和 UI 已有 3.3.7 先行证明。G 的[归属补记](../input/curie-weiss-giant-attribution-batch22.md)为采用必需，区别 ordinary p=1−e^(−2J) 两 cells 与 agreement p=1−e^(−4J) 四 cells。SF 物理细分全部归功3.3.3；新扩展范围为两副本 hidden-sign recovery 及其q-only实现。
+
+N/A 作者 native、独审root；R/G作者scale、独审response。三主稿与A各一次完整非作者审查，不重复计算上游票。作者冻结的历史scratch/未审说明由后出review和报告更新证据状态，正文原字节保留。[manifest](../check/batch22-manifest.json)绑定全部版本。本批无数学checker新写或执行，文档原字节核验不是数学测试。
+
+## 100. 原目标与后续研究门槛
+
+现有实际方差规范子序列场的非零性、全矩、OS/聚类及分离点解析结构保持已付。统一正临界第四幅度、固定纯幂全实mesh唯一非Gaussian场、完整允许Möbius/SCT协变仍未解决。本批没有给这一确切联合命题的严格否定。
+
+下一项投入是原 NS source-active/weak-anchor 信息支付或实际 critical linear/weak-observation 的专属预算。后继scratch推导与筛查另按自然批次冻结审查，不混入本批已认可结果。所有其他unit继续只读，提交依当时main完整tree和expected_sha，成功与回读另存真实收据。

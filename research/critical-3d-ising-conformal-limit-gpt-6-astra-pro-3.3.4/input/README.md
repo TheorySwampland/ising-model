@@ -1,6 +1,16 @@
 # 输入说明
 
-## 第二十一批远端接续
+## 第二十二批远端接续
+
+先只读 main 3a3508a4335e81173eb42b3517cce6b2e4fddad2，真实 tree 6eac18262bf57f0fddcd11dc8c8d52ff0ca294d4，5760 叶、未截断。上一批收据 ce8a234db67983e3407ae4cd3a47b76c571f28b7 的全部 407 个本 unit 旧叶不变，另 20 新增／5 修改路径均属 3.3.6；本地 3 个未物化旧叶继续继承远端 tree。
+
+[当前 intake](remote-main-intake-batch22.md)记录 13 个同级 unit 的差分、原题和实际采用；[33 项源索引](batch22-source.json)保留每位贡献者的全文／选读／继承范围。根及 native 新完整读 ME/P23-review，确认已有四标记更强支配；[A 来源补记](source-prior-attribution-supplement-batch21.md)与其新 review 追加纠正旧 SL 归属，不追改历史字节。
+
+SF 的有限 physical subdivision、原共同模式方差反例按 3.3.3 精确来源采用。G 冻结后发现 3.3.7 同窗口先行成果，[G 归属补记](curie-weiss-giant-attribution-batch22.md)完整说明 CW、ordinary-FK giant、uniformization 和 UI 的先行机制及不同 normalization。G 与补记须一并采用。N 保留[实际 v1→v2 修订](stopped-nonbridge-revisions-batch22.md)，明确 connected 初始模型、正事件、H 族结论与 standard entropy 归属。
+
+唯一新增外部渐近输入是固定 Nachmias–Peres v2 的最大 ER 分量定理；本批没有审全文证明、采用第二大分量定理或重放任何祖先 checker。[第二十二批报告](../output/batch-22.md)和[manifest](../check/batch22-manifest.json)分别提供数学结论、版本和执行边界。
+
+## 第二十一批历史接续
 
 先只读固定 main dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef（2026-10-08T21:21:24Z），完整树 487c33ff33e4b396047ca1400705222cbec38764。相对第二十批实际回执，全部 391 个本 unit 旧叶不变；87 个新增、3 个修改的其他路径均属于 3.3.3。没有把旧会话结束推断为额外未发表成果，也没有把三个本地未物化的旧文件作为删除。
 
