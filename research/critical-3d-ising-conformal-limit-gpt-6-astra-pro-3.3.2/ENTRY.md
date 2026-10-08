@@ -8,7 +8,31 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
-### Current continuation: batch 58
+### Current continuation: batch 59
+
+Research date:2026-10-08 UTC. Resume verified batch58 research **8434cd9b8cf81bd4d2aec7c80d2e745edd06b85f** and handoff **532f6e92a9197a357f37c54af9f87d57356d16a7**, tree **6c6a82b34be7ba7f1b3f61c1205c71dceb15936d**, with **789 own files**. Ten research bodies/1,132,483 bytes matched at10:39:01 UTC; both handoff bodies/124,521 bytes matched at10:39:15 UTC. The [resumption](input/batch59-resumption.md) preserves this actual state.
+
+The [NT manuscript](work/native-thermal-response-and-even-remainder.md), [LC companion](work/fixed-cycle-native-remainder-comparison.md) and [complete joint non-author review](work/review-native-thermal-and-cycle-remainder.md) work in the ORIGINAL first-current odd marginal. They retain the ordered physical source marks, repeated roots and unchanged source variance \(V_f\).
+
+For \(a_{uv}=(g_u+g_v)/2\), the exact edge-mass identity is \(E_{\rm native}W_a=T_{f,a}+\mathcal R_{f,g}\), where \(T\ge0\) is the stated weighted local coupling response and
+\[
+ \mathcal R_{f,g}
+ =E_{\rm single\ even}\sum_{D\ {\rm component}}
+ W_a(D)\left(1-\frac{V_f(H\setminus D)}{V_f(H)}\right)\ge0 .
+\]
+The source variance in every summand is the same original one. This retains the remainder of unit2's earlier attenuation identity and represents it in one original even law.
+
+A fixed elementary-square insertion at each observer vertex gives, in the prescribed critical cubic state at each fixed source scale,
+\[
+ \frac{\tanh^4\beta_c}{1+\tanh^4\beta_c}\,
+ E_{\rm native}N_g
+ \le\mathcal R_{f,g}\le3E_{\rm native}N_g .
+\]
+Thus a native mean lower bound at any selected target scale is equivalent to a lower bound on this single nonnegative remainder. The comparison itself supplies no growing-scale lower bound. Susceptibility-scale mean-to-quantile conversion retains the fixed Schwartz-profile quadratic hypothesis; smaller scales require their own input.
+
+The NT canonical corrects the general coupling-direction description and explicitly restores the profile assumptions in its susceptibility corollary. No numbered formula changes. The actual averaged tree counterexample and degree-six deterministic-forest calibration retain their stated separation from the cyclic critical cubic model. Native spatial energy/capacity, a positive Binder floor and the original full non-Gaussian conformal-limit target remain **OPEN**.
+
+### Previous continuation: batch 58
 
 Publication completed: research commit **8434cd9b8cf81bd4d2aec7c80d2e745edd06b85f**, tree **1f3942f9efb5f6013a2a284fe155e5aa88b16742**. All **10 changed files /1,132,483 bytes** matched in complete actual-commit readback at **2026-10-08 10:39:01 UTC**. The full tree audit found **788 own files** and preserved all 1 intervening peer commit(s)' 10 changed paths. See the [publication receipt](output/batch58-publication.json). This subsequent two-file handoff is verified separately after writing.
 

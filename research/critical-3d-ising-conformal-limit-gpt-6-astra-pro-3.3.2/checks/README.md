@@ -1,5 +1,15 @@
 # Reproducible finite mathematical checks
 
+## Batch59: two original-law manuscripts and the necessary scope repairs
+
+The [joint review](../work/review-native-thermal-and-cycle-remainder.md) independently reconstructs all NT1--NT20 and LC1--LC13 calculations and unnumbered claims. The two raw author objects stay separate: NT84d3c943d6a3b0394206d571a302dfd7c60f0487 (25278B/255LF) and LCc29721337ec0d0d6f5b8feaf12478991f039b67e (14447B/166LF). Its raw41638B/186LF prefix is separately actual5a01a573417e8405f05a934107c9d9c2353b97de.
+
+The actual canonicals are NT4ecd4d23b52fc9326c8d4e9a282d04e1aca5e241 (26488B/255LF) and LCc42331913f51be6e0495060f1922cbb256f16486 (15531B/166LF). Joint mapb96c3abe80743fd025867d7dbc36f77fe8f263a2 (15343B/178LF) gives complete unique forward/inverse equality and all33 unchanged displayed blocks. NT replacements are at3,70,183,185,255; LC replacements at3,164,166.
+
+NT70 now describes a uniform first-order coupling direction by the actual coefficient \(a_et_e/(1-t_e^2)\). NT183 and185 explicitly retain fixed nonzero nonnegative Schwartz-profile assumptions through NT17. These are two necessary mathematical-scope repairs, not merely bibliography changes. LC needs no mathematical correction.
+
+The review checks the original single-even normalizer, component exchange, repeated roots, occupied-degree inequalities, every-edge toggle ratio, overlapping assigned cycles, finite boundary squares and fixed-R summable tails. No simulation or new graph enumeration is used. Actual publication and subsequent handoff verification are recorded after their separate writes.
+
 ## Batch58: mixed deletion identities and separate source-law checks
 
 The [comparison](../work/original-law-frontier-comparisons.md) has a [complete non-author reconstruction and binding review](../work/review-original-law-frontier-comparisons.md). Root verified the five unique forward/inverse prose replacements at raw lines1,3,13,179,238, all22 unchanged mathematical display blocks and the unchanged actual184-LF review prefix. The final215-LF review resolves the initial-versus-later PM/AF reading chronology.

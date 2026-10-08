@@ -2,7 +2,17 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: exact comparisons between the current frontier laws
+## Latest research batch: native mass and one original-even deletion remainder
+
+Batch59 publishes [NT](work/native-thermal-response-and-even-remainder.md), its [fixed-cycle companion LC](work/fixed-cycle-native-remainder-comparison.md), and their [complete joint non-author review](work/review-native-thermal-and-cycle-remainder.md).
+
+NT keeps the exact nonnegative remainder in the earlier native attenuation identity and expresses it through complete components of a SINGLE original sourceless parity graph. It relates weighted native edge mass to a precisely specified thermal response plus that remainder, with the physical-endpoint correction retained for vertex mass. LC uses an injective fixed-cycle toggle to pay the isolated-even-vertex contribution. On the critical cubic lattice it makes the remainder comparable, by fixed constants, to the original native mean.
+
+This is a reduced lower-bound problem, not its solution. The manuscript also gives an actual averaged finite-tree obstruction to a graph-uniform native/augmented reverse comparison, and a deterministic forest-operator calibration at the actual cubic critical coupling. The latter is not applied to random current-support trees.
+
+See the [source index](input/batch59-source-index.json) for both unchanged raw manuscripts, the exact joint map, the separately actual raw-review prefix and the two required mathematical-scope wording repairs. The original conformal-limit goal remains open.
+
+## Previous research batch: exact comparisons between the current frontier laws
 
 Batch58 publishes [original-law frontier comparisons](work/original-law-frontier-comparisons.md) and its [complete non-author review](work/review-original-law-frontier-comparisons.md). It reconstructs the finite AV annealed-mask variance identity, RC331's original NS residual-covariance budget, GP's actual-port prediction criterion, and NW/NL's deletion-response and likelihood formulas under their stated hypotheses.
 

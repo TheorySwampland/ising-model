@@ -2,6 +2,28 @@
 
 Updated: 2026-10-08. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch59 status: the native lower-bound task reduces to a single even-component remainder
+
+The [NT proof](../work/native-thermal-response-and-even-remainder.md), [LC proof](../work/fixed-cycle-native-remainder-comparison.md) and [complete non-author review](../work/review-native-thermal-and-cycle-remainder.md) preserve the original first-current odd law and its source normalization.
+
+NT proves \(E_{\rm native}W_a=T+\mathcal R\). The thermal direction is exactly \(J'_e(1)=a_et_e/(1-t_e^2)\), and the remainder is the original single-even expectation of weighted component edge mass times its fresh induced-graph source-variance loss. For observer g, the edge-to-vertex comparison is
+\[
+ \frac2d(T+\mathcal R)\le E_{\rm native}N_g
+ \le T+\mathcal R+E_{\rm native}(g_a+g_b)/2 .
+\]
+It includes repeated physical marks and isolated roots.
+
+LC improves the interface on graphs with fixed short positive cycles through the observer support. On the actual cubic lattice,
+\[
+ c_*E_{\rm native}N_g\le\mathcal R\le3E_{\rm native}N_g,
+ \qquad c_*=\tanh^4\beta_c/(1+\tanh^4\beta_c)>0.
+\]
+It pays isolated even vertices by separate fixed-cycle injections; it asserts no parity FKG or recordwise lower bound. The original fixed-R source/component constructions precede all scale limits.
+
+The remaining task is to show that this remainder is large at a scale sufficient for a native spatial-energy or capacity argument. No such critical lower estimate is supplied by these comparisons. The susceptibility-scale positive-quantile criterion retains the fixed-profile PQ/AF second moment; it is not declared necessary for every conformal-limit route. A tree obstruction uses a different coupling/source geometry, while the forest bound uses a deterministic interaction graph. Neither is a counterexample to the original target.
+
+Later escort likelihood, pointwise-field obstruction, CA and P18 investigations are separate from these frozen proofs. The original Binder and full non-Gaussian conformal-limit goals remain **OPEN**.
+
 ## Batch58 status: exact law comparisons, with the critical lower bounds still open
 
 The [frontier report](../work/original-law-frontier-comparisons.md) and [complete review](../work/review-original-law-frontier-comparisons.md) distinguish five usable interfaces.

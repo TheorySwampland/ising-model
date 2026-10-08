@@ -2,6 +2,18 @@
 
 Audit date: 2026-10-06. Repository snapshot: **f0b3f4bdf6165b10c6b543626709258e0f2dc13d**. Existing research units were read only. This report is an input audit, not a certification of every inherited proof or a solution of the original problem.
 
+## Batch59 source audit: native attenuation, complete component exchange and fixed cycles
+
+[NT](native-thermal-response-and-even-remainder.md) and [LC](fixed-cycle-native-remainder-comparison.md) are two separately frozen branch_energy_audit manuscripts with root's disclosed author-side direction, coupling/degree and cycle/limit checks. occupied_proof_review supplied their [complete joint non-author review](review-native-thermal-and-cycle-remainder.md), retaining its earlier PQ authorship and AF review role. Its new review is not a second independent review of its own PQ input.
+
+Unit2's native-capacity and native-component-laplace machinery is credited. The exact weighted derivative is implicit in the older attenuation identity; NT keeps its remainder and proves the complete single-even-component exchange. LC rederives the adopted vacancy and remainder identities before its new fixed-cycle comparison. The source law is never replaced by a double-vacuum or collision-conditioned law.
+
+The exact author ledgers identify native-capacity325, Laplace254/review74 and native-parity-saturation179 at retained inventory73e17fa1bc2d211a5d5a35b440dbb3152821391b. The reviewer newly read all native-capacity325 and Laplace-review74, and its precise Laplace/saturation/AF/PQ reread ranges are in the actual186-LF review prefix. Source labels and full hashes do not convert those ranges into new full-file audits. Root fully read NT255, LC166 and the joint review, with its author role retained.
+
+The scalar square-lattice critical value is supported by the identified Beffara--Duminil-Copin primary abstract/opening theorem. Root separately opened the exact v3 abstract; none of these bounded checks is called a new full-paper proof audit. The tree operator and dimension comparisons are derived explicitly in NT.
+
+The [source index](../input/batch59-source-index.json) preserves both complete actual raws, the whole actual joint map, the whole separately actual raw-review prefix and the final binding. Two mathematical-scope repairs at NT70 and183/185 are recorded explicitly; all33 numbered displays are unchanged. Later CA/P18 and real-likelihood investigations are not retrospective mathematical premises. No new Forum message is part of this batch.
+
 ## Batch58 source audit: current-law comparisons and bounded reading depth
 
 The [frontier report](original-law-frontier-comparisons.md) was authored by frontier_intake; occupied_proof_review supplied the [complete non-author review](review-original-law-frontier-comparisons.md). The latter's PM author and AF reviewer roles, and root's substantive AF/PM direction, remain disclosed. They are not additional independent certifications of those earlier manuscripts.

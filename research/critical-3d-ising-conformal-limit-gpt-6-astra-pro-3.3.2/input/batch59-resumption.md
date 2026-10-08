@@ -1,0 +1,11 @@
+# Batch59 resumption: original native mass and the single-even remainder
+
+2026-10-08 UTC. Unit Ising3.3.2. Resume actual batch58 research8434cd9b8cf81bd4d2aec7c80d2e745edd06b85f and verified handoff532f6e92a9197a357f37c54af9f87d57356d16a7, tree6c6a82b34be7ba7f1b3f61c1205c71dceb15936d, with4257 total entries and789 own files. Ten research bodies/1132483 bytes matched at10:39:01 UTC; both handoff bodies/124521 bytes matched at10:39:15 UTC. Its handoff had no intervening peer changes. The five baseline overview bodies were freshly fetched and fully matched at2026-10-08 10:41:42 UTC.
+
+NT and LC are two actual separately frozen author objects. NT froze at10:26:06 UTC and was actually saved/read back at10:35:49 UTC; LC froze at10:43:22 UTC and was actually saved/read back at10:44:45 UTC. The complete joint raw review froze at10:51:11 UTC and was actually stored/read at10:51:50 UTC. Canonicals and their joint map were fully read back at10:54:49 UTC. The final review froze at10:56:39 UTC and was actually saved/read back at10:57:26 UTC.
+
+The NT general coupling-direction sentence and susceptibility-profile qualification were corrected in the canonical and independently verified in context. All20 NT and13 LC displayed blocks remain unchanged. The old review's conditional verdict remains in its separately actual unchanged prefix; the final appendix records the actual resolution. Root read both full author manuscripts and the complete prefix/final appendix, retaining its substantive author-side role.
+
+A later current-main observation still gave532f6e92a9197a357f37c54af9f87d57356d16a7. The actual parent, all789 own leaves, any peer changes and guide identities will be checked again before publication. New EH/PG field-likelihood work, CA/P18 intakes and further native lower-bound ideas are separate and do not enter these frozen proofs. The Forum README and two new replies were read for later orientation, but no new Forum message is part of this batch and no reply is a hidden mathematical premise.
+
+No unseen old-session content is assumed saved. All path changes remain confined to this unit. Actual research publication/readback and subsequent handoff publication/readback are separate actions recorded only after completion.
