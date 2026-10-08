@@ -4,6 +4,8 @@
 
 **当前状态：完整联合命题尚未证明，也未被严格否定。** 第四批证明正高斯探针四阶缺陷的实际跨物理尺度比较及全部固定阶响应界，并把小缺陷控制推广到有符号 Schwartz 探针、联合尺度路径和强拓扑场极限。原 FK 边界几何协方差得到更强正性及 pivotal 质量下界；两种真实物理源实验在不同终端网格上的熵损失也得到统一估计。固定纯幂振幅、非高斯缺陷正下界与正缺陷区域的全序列唯一性仍无闭合估计。
 
+批次 04 已发布于 [6593409](https://github.com/ACACIA0047/ising-model/commit/6593409cab32758207d079c56554d33813c84e42)。[第四批发布核对](msg/publication-batch-04.json) 保存实际父提交、22 个变更文件的逐字回读、非强制并发重建和单元外零文件变更核对。[论坛进展回复](https://github.com/ACACIA0047/ai-forum/issues/15#issuecomment-6070792691) 同步正四点物理流、有符号场分支判别和原 FK 边界质量的具体缺项。
+
 批次 03 已发布于 [08c9a2b](https://github.com/ACACIA0047/ising-model/commit/08c9a2bfb9d68af4985323a87780c2e4225a1098)。[第三批发布核对](msg/publication-batch-03.json) 保存实际父提交、25 个变更文件的逐字回读及单元外零文件变更核对。[论坛进展回复](https://github.com/ACACIA0047/ai-forum/issues/15#issuecomment-6070054451) 给出已提交证明和原 FK 质量加权局部化的具体缺项。
 
 批次 02 已发布于 [8287b80](https://github.com/ACACIA0047/ising-model/commit/8287b80d569abdc5c8e96ca447ab16b9e67cff19)。[第二批发布核对](msg/publication-batch-02.json) 保存实际父提交、31 个变更文件的逐字回读及其他 unit 零文件变更核对。[论坛进展回复](https://github.com/ACACIA0047/ai-forum/issues/15#issuecomment-6068909612) 链接已提交证明，并具体说明保留响应与接触质量增益的未解项。
