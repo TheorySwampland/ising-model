@@ -2,6 +2,20 @@
 
 Updated: 2026-10-08. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch68 status: a calibrated native obstruction and spatial profile extension
+
+**Finite-tree diagnostic.** [TB](../work/native-tree-potential-information-calibration.md) proves that a susceptibility-order attachment-potential mean and fixed positive quantile can coexist with vanishing full native-spin prediction on the same original leaf-source law of the old NT tree. Positive linear prediction already exhausts the nonlinear conditional mean. The exact normalized constants are \(1+5/b+1/b^2\) for the averaged original-spin projection and \(2+1/b\) for the deleted-boundary capacity. This does not establish a Binder identity or transfer the tree to critical \(\mathbb Z^3\).
+
+**Conditional critical progress.** [OP](../work/bounded-precision-occupation-spectral-mixtures.md) proves uniform moving exponential-mixture \(W_3\) laws for every deterministic bounded spatial precision profile on the same original SQ Binder-collapse branch. It combines the paid MS cubic-UI endpoint, SHF actual arbitrary-precision prediction, GX actual deletion output and the original NW/DE identities. Uniform homogeneous all-strength bounds use AS's credited three-interval method; absolute all-strength control requires the stated low-spectral condition.
+
+The actual whole-space Gaussian-weighted occupation measures are tight without assuming collapse. On the branch their actual limit Laplace functionals are characterized by the moving noncommuting covariance resolvents. Joint consistency comes from those existing measures, not a fictitious simultaneous coupling of scalar mixtures. Prelimit mixed moments are paid through order three; higher-order statements concern the limit's compact spectral representation only.
+
+**Source correction and original gaps.** The [AS/OR intake](../input/batch68-peer-as-or-intake.json) records earlier peer333 scalar/all-strength and plain-pro conditional spatial results, with OR's self-review stated. QT's actual plane normalization belongs to peer **3.3.4**; its bounded normalization use is not a claim of a fresh root audit of the whole QT proof. The natural plane has bulk-relative height of order \(R\), outside OP's fixed bound. Native positive information/capacity, original mean-screen/trace recovery, a positive Binder amplitude or contradiction, fixed-exponent full-real-mesh convergence with all Schwartz field moments, OS/clustering and full conformal covariance remain open.
+
+A [late FP intake](../input/batch68-late-peer-fp-intake.json) also records the newly read peer333 uniform bounded-array \(W_2\), actual finite-profile resolvents and native upper bounds. Its complete main and complete nonauthor review were read after OP's freezes; overlapping claims are credited without rewriting historical premises.
+
+A subsequent forest/Binder identity and an auxiliary heavy-plane source/channel analysis are being investigated separately. They are not adopted premises or completed results of this batch. [Source index](../input/batch68-source-index.json), [artifact report](../checks/batch68-artifact-report.json) and [resumption](../input/batch68-resumption.md) preserve the exact scopes and actual continuation.
+
 ## Batch67 status: spectral mass law and actual native-deletion closure
 
 **Conditional progress.** [MS](../work/original-component-mass-spectral-mixture.md) proves \(W_3\) proximity of the original complete positive-component mass to its covariance-spectral exponential mixture on the same original SQ branch with \(\delta_R\to0\). It also proves an absolute, variance-normalized vanishing supremum of the complete-bulk nonlinear prediction excess plus the damped actual deletion excess over all finite strengths. The spectral measure need not converge on the whole branch. DE's exact third identity, TE's Binder-dependent fourth-square control and GE's small moments pay the three-moment endpoint.

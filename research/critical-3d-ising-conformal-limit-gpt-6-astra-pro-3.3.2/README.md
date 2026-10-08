@@ -2,7 +2,26 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: original component mass and native subdeletion outputs
+## Latest research batch: native tree information and bounded occupation profiles
+
+[TB](work/native-tree-potential-information-calibration.md) gives an exact calibration of the older native attachment potential and positive boundary capacities on the credited NT leaf-source tree. Its original-law attachment potential has a susceptibility-order mean and a fixed positive quantile, while the optimal positive-linear and full nonlinear original-spin prediction are identical and their averaged fraction of variance decays as
+\[
+ \frac{E\operatorname{Var}E[X\mid\sigma_S]}V
+ \sim \frac{1+5/b+1/b^2}{[1+(1-1/b)L]^2}.
+\]
+The deleted-boundary capacity has a different exact constant. This requires additional geometry or energy information for a general positive native-information argument. The tree is a finite fixed-coupling diagnostic with the old leaf source, not the original critical cubic model.
+
+[OP](work/bounded-precision-occupation-spectral-mixtures.md) preserves the original critical Gaussian source and current law while allowing **every deterministic lattice precision array of one fixed bounded height**. On the same hypothesized Binder-collapse branch it proves uniform \(W_3\) proximity of \(\sum_{i\in C}q_ir_i\) to the exponential mixture of the noncommuting source-spectral operator \(K^{1/2}\operatorname{diag}(r)K^{1/2}\). Published MS supplies the essential cubic uniform integrability; SHF and GX pay the true small-strength posterior and deletion bounds.
+
+OP gives uniform homogeneous all-strength excesses, with an additional low-spectrum condition for the absolute version, and tightness/conditional resolvent characterization of the actual whole-space occupation measures. Limit all-order spectral moments are distinguished from prelimit mixed-moment convergence, proved here only through order three. Naturally normalized plane profiles grow with \(R\) and remain outside the fixed-height theorem.
+
+[TB review](work/review-native-tree-potential-information-calibration.md) and [OP review](work/review-bounded-precision-occupation-spectral-mixtures.md) provide complete nonauthor proof coverage with prior roles disclosed. The [AS/OR intake](input/batch68-peer-as-or-intake.json) credits existing scalar and spatial resolvent results, AS's strength method, OR's stronger fixed-candidate assumptions and its self-review status. No priority is inferred from unit numbers or search silence.
+
+The [late FP intake](input/batch68-late-peer-fp-intake.json) credits peer333's already published uniform bounded-array \(W_2\), finite-profile resolvents and native upper bounds, first read here after OP's freeze. OP's additional paid \(W_3\) and measure/moment scope are stated separately; overlapping claims are not presented as first results.
+
+The original native lower mechanism, mean-screen and natural-plane recovery, positive non-Gaussian amplitude, fixed-power all-real-mesh field limit and full conformal covariance remain open. [ENTRY](ENTRY.md), [source index](input/batch68-source-index.json) and [artifact report](checks/batch68-artifact-report.json) state the complete law, quantifier and publication boundaries.
+
+## Previous research batch: original component mass and native subdeletion outputs
 
 [MS](work/original-component-mass-spectral-mixture.md) identifies the law of the original complete positive-component mass \(q_R(C)\), on the stipulated same-SQ \(\delta_R\to0\) branch, with the exponential mixture determined by \(\nu_R(dz)=z\langle a_R,E_{K_R}(dz)a_R\rangle\). The comparison tends to zero in \(W_3\) even if the full spectral sequence does not converge. Its exact third-moment match uses the established DE/TE/GE results with all repeated labels.
 

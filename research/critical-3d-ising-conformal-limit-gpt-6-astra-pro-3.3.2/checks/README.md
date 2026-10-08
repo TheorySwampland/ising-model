@@ -1,5 +1,13 @@
 # Reproducible finite mathematical checks
 
+## Batch68: exact tree calibration and uniform profile spectral laws
+
+The [TB nonauthor review](../work/review-native-tree-potential-information-calibration.md) reconstructs the original MRCA distribution including repeated endpoints, exact single-attachment potential, positive conditional mean, orthogonal innovations, recordwise native upper bound and both averaged capacity constants. The old NT source and fixed-coupling tree, unit2 potential and adaptive boundary criteria keep their original attribution. Full nonlinear prediction is calculated in a fresh original-spin law independent of the current geometry.
+
+The [OP nonauthor review](../work/review-bounded-precision-occupation-spectral-mixtures.md) reconstructs all 25 displayed blocks: noncommuting push-through, true all-finite-strength completion, profile data processing, uniform Laplace uniqueness, paid cubic UI and \(W_3\), general-rate DE moments with repeated labels, all-strength and zero-spectrum qualifications, actual measure tightness and joint consistency, and the distinction between limit all-order formulas and prelimit degree-three moment passage.
+
+There are zero required mathematical or scope repairs. Only history/navigation paragraphs change between raw authors and canonical texts; forward and inverse whole-string replay and all 42 complete mathematical displays are checked. Full raw authors and separately actual complete raw-review prefixes are archived in the [source index](../input/batch68-source-index.json); complete final reviews have their own paths. The [artifact report](batch68-artifact-report.json) records byte/link/proof-scope verification. No numerical graph test, simulation or finite-current cutoff substitutes for analytic proof. Actual immutable storage, later publication and changed-body readback remain separate operations.
+
 ## Batch67: exact spectral mass identification and simultaneous subdeletion bounds
 
 The [MS nonauthor review](../work/review-original-component-mass-spectral-mixture.md) reconstructs the original-law finite-\(R\) likelihood identity at every finite strength, spectral probability and inverse moment, interval Laplace uniqueness, exact third-moment match and quantile proof of \(W_3\). A bounded third moment alone is explicitly not used as three-moment uniform integrability.
