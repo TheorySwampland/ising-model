@@ -4,7 +4,57 @@
 
 ## 当前结论
 
-**完整非高斯共形标度极限尚未证明，也未被否定。** 第一批完成了原模型真实磁响应的比较链、完全有限输入的四阶缺陷证书，以及固定比例比较半径在许多实数尺度上的控制。尺度一致的非高斯正幅度仍缺少独立输入。
+**完整非高斯共形标度极限尚未证明，也未被否定。** 第二批把有限自由体系与原临界态之间的边界误差控制为二阶量，并据此建立偶矩、四阶亏损与复零点的转移证书。真实条件边界与磁场屏蔽两条分支也留下了定量的失败记录。尺度一致的非高斯正幅度仍缺少独立输入。
+
+## 第二批：边界误差、原态转移与实际倾斜
+
+对有限非零正源 \(M=\sum_xw_x\sigma_x\)，令有限域 \(A\) 包含其完整支撑，记
+\[
+v=E_A^{\mathrm f}M^2,\qquad
+B=E_A^+M,\qquad
+V=E_{\mu_c}M^2,\qquad \varepsilon=B^2/v.
+\]
+本批已证明：
+
+1. 原态响应与有限自由响应之间满足
+   \[
+   0\le m_{\mu_c}(h)-m_A^{\mathrm f}(h)
+   \le B\tanh(hB),\qquad h\ge0,
+   \]
+   从而 \(0\le V-v\le B^2\)。证明保留真实倾斜后的对称接线边界，使用两次 Ding–Song–Sun 的有限图比较。
+
+2. 令 \(K_{\mathrm f}=3-E_A^{\mathrm f}M^4/v^2\)、\(K=3-E_{\mu_c}M^4/V^2\)，则
+   \[
+   |K-K_{\mathrm f}|
+   \le\min\{2,6e\varepsilon(1+\varepsilon)\}.
+   \]
+   更一般的偶矩误差和使用严格 \(\beta_c\) 区间的完全有限证书均有完整证明；没有假定第四累积量随耦合单调。
+
+3. 偶矩原系数的非负性把实场估计延伸为完整复平面上的生成函数差界。以有限方差 \(v\) 归一化后，误差至多
+   \[
+   \frac{\varepsilon |z|^2}{2}
+   \exp\!\left(\frac{1+\varepsilon}{2}|z|^2\right).
+   \]
+   有严格轮廓余量的有限自由 Lee–Yang 零点因此可经 Rouché 转到原态。仍需在增长源尺度上证明可用的轮廓余量和边界预算。
+
+4. 对共同条件边界的真实倾斜 \(\nu_h\)，以及删除边界后的自由源方差 \(C\)，有
+   \[
+   0\le \log Ee^{hM}
+   -D_{\mathrm{KL}}(\nu_0\Vert\nu_h)\le Ch^2/2.
+   \]
+   若 \(C/V\le1/2\)，冻结零场边界在 \(h=V^{-1/2}\) 时至少漏掉 \(\sqrt V/4\) 的响应。独立 dimer 家族严格否定了把最坏边界均值平方直接换成典型预测方差的普适正幅度猜想。
+
+5. 在原归一化紧支撑场 \(g_x=tw_x/\sqrt V\) 下，Ott 偶 ghost 插入法的全部可用作用量满足
+   \[
+   \sum_x\log\cosh g_x
+   \le \frac{t^2\sum_xw_x^2}{2V}
+   =O_f(\chi_N^{-1})\to0.
+   \]
+   此插入因子单独不能提供固定磁响应损失。源电流自身到 ghost 的连接、以及两电流交替连接，仍是未估计的输入。
+
+完整证明、独立复核、有限校准与来源范围见 [第二批报告](output/batch-02.md) 和 [本批来源索引](input/source-02.json)。
+
+## 第一批保留的结果
 
 对固定非零正平滑探针 \(f\)，令
 
@@ -14,7 +64,7 @@ V_N=E M_N^2,\qquad
 K_N=-\kappa_4(M_N)/V_N^2.
 \]
 
-所有归一化量仅在 \(V_N>0\) 时定义；正平台保证这对充分大的实数 \(N\) 成立。本批主要结果为：
+所有归一化量仅在 \(V_N>0\) 时定义；正平台保证这对充分大的实数 \(N\) 成立。第一批主要结果为：
 
 1. 对任意有限正源，有限内图给出的方差下界 \(0<v\le V\) 和有限正边界盒的响应上界 \(U(h)\) 产生原无限自由态证书
    \[
@@ -39,6 +89,17 @@ K_N=-\kappa_4(M_N)/V_N^2.
 
 | 文件 | 内容与地位 |
 | --- | --- |
+| [wired-response.md](work/wired-response.md) | 完整源包围域的对称接线响应、双 DSS 证明、二阶边界预算、有限非线性证书与适用边界。 |
+| [boundary-moment-transfer.md](work/boundary-moment-transfer.md) | 原始偶矩、归一化四阶亏损、全实生成函数及严格临界耦合区间的转移。 |
+| [complex-boundary-transfer.md](work/complex-boundary-transfer.md) | 复生成函数误差、Rouché 零点证书、负特征函数简化判据及有限轮廓核验。 |
+| [conditional-response.md](work/conditional-response.md) | 实际条件边界的似然、逆相对熵、响应与 TV 下界；采用既有 grid 投影并保留失败反例。 |
+| [field-screening.md](work/field-screening.md) | 偶 ghost 插入预算趋零、有限正边界场比较及混号条件协方差的正确方向。 |
+| [review-batch-02.md](msg/review-batch-02.md) | 根对三个并行证明、原始来源与条件校准代码的独立复核。 |
+| [review-boundary-moment-transfer.md](msg/review-boundary-moment-transfer.md) | 非作者对全部偶矩与四阶转移、常数、归一化及临界区间证书的复核。 |
+| [review-wired-check.md](msg/review-wired-check.md) | 精确接线校准的独立静态审阅、覆盖范围及未作的数值推断。 |
+| [conditional-response-check.json](output/conditional-response-check.json) | 共同边界 dimer 的 33 条精确断言与错误替换的定向否证。 |
+| [wired-response-check.json](output/wired-response-check.json) | 15 组零场与 45 组正场的有理接线、混合导数及 DSS 前提校准。 |
+| [field-source-intake.md](msg/field-source-intake.md) | 本批磁场来源窗口、版本、维数限制与未取得的尺度输入。 |
 | [real-response.md](work/real-response.md) | 原正源响应上界、Lee–Yang 下界、截距与斜率优化、全尺度定性放大、四点分离预算。 |
 | [finite-response-certificate.md](work/finite-response-certificate.md) | 证书输入完全有限化；方差下界的替换方向及有限外盒到原态的极限顺序。 |
 | [magnetic-scale.md](work/magnetic-scale.md) | 固定比例半径的实数好尺度定理；诊断自适应小半径的幅度失配。 |
@@ -64,6 +125,6 @@ b_{\lfloor\lambda N\rfloor}^{\,2}
 
 沿无界好尺度子集的一致常数，或建立另一个确实减少原正源归一化磁响应的上界。此输入加上本批定理会产生正四阶幅度。临界连续性只给 \(b_R\downarrow0\)，不提供所需的同尺度比较。
 
-若改走有限证书，目标是同一组有限计算满足 \(C_N\le\theta v_N\)、\(B_N^2\le A_*v_N\)，其中 \(\theta<1\) 与 \(A_*<\infty\) 均与尺度无关。单个有限规模证书不能替代这一一致性。
+若改走第一批有限证书，目标是同一组有限计算满足 \(C_N\le\theta v_N\)、\(B_N^2\le A_*v_N\)，其中 \(\theta<1\) 与 \(A_*<\infty\) 均与尺度无关。第二批提供另一选择：在包含完整源的有限自由域上取得正四阶亏损或有余量的有界归一化零点，同时让 \(B_N^2/v_N\) 足够小。临界连续性可以为每个固定源选择很深的逼近盒；它没有给出盒深相对源尺度的上界，也没有给出有限自由亏损的正幅度。单个有限规模证书不能替代所需的一致性。
 
 继续研究时保留原始正探针和全部量词：即使获得上述非高斯幅度，固定纯幂场归一化、全网格分布与所有 Schwartz 混合矩收敛、OS 公理、非零二点函数和完整 Möbius 协变仍需证明。已经取得的有限证书和来源失败记录可直接接续，无新疑点时不必重新跑既有校准。

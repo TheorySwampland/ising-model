@@ -1,0 +1,219 @@
+{
+  "unit": "Ising 3.3.9",
+  "repository": "https://github.com/ACACIA0047/ising-model",
+  "batch": 2,
+  "research_date_local": "2026-10-09",
+  "timezone": "Asia/Shanghai",
+  "previous_own_publication": "b2bdcc3da72365ff5b98fb35be82206312dda5e7",
+  "initial_readonly_head": "74cbd4b46942c393345d1d760e64bcfbc5b38af8",
+  "late_readonly_head": "8d28306791611d3bb327ae53512d990663e1110c",
+  "original_inputs": {
+    "index": "source-index.json",
+    "status": "ENTRY.md, input/problem.md and input/README.md were read in full in batch 1; their bytes remain unchanged. Full original target remains open."
+  },
+  "primary_source": [
+    {
+      "id": "DSS-2022-v3",
+      "url": "https://arxiv.org/pdf/2107.09243v3",
+      "status": "Adopted finite theorem; full relevant proof independently read by root and branches",
+      "read_scope": "Finite graph and arbitrary real background-field convention; Theorem 1.1; full two-parameter induction and Lemma 2.1; Corollary 1.3 and both proofs.",
+      "use": "Two symmetric increment comparisons yield wired response error; arbitrary signed-field covariance bounds yield conditional concentration and endpoint factor.",
+      "restriction": "No signed-ray monotonicity or positive subcritical exponential rate imported at beta_c."
+    },
+    {
+      "id": "Ott-2019-v2",
+      "url": "https://arxiv.org/abs/1810.06869v2",
+      "access_url": "https://arxiv.org/pdf/1810.06869",
+      "status": "Finite definitions, switching and insertion proof independently read",
+      "read_scope": "Paper PDF labels itself arXiv:1810.06869v2, 26 June 2019; sections 2.2-2.4, Lemma 3.2 complete proof, Appendix A.1; Theorem 1.2 scope.",
+      "use": "Finite inhomogeneous even ghost-edge insertion comparison reconstructed in field-screening.md.",
+      "restriction": "The prefactor is the untruncated two-point function at the same positive field. Full Ornstein-Zernike asymptotics and uniform joint field-distance limits are not adopted.",
+      "access_note": "Explicit versioned PDF endpoint failed for root; version-identified unversioned PDF was accessible."
+    },
+    {
+      "id": "DLMF-Rouche",
+      "url": "https://dlmf.nist.gov/1.10#iv",
+      "status": "Primary reference statement directly checked by root",
+      "use": "Argument principle and Rouche theorem count zeros with multiplicity on a strictly nonzero contour.",
+      "restriction": "No numerical contour validation is inferred from plots or floating samples."
+    },
+    {
+      "id": "Inherited-critical-and-LY-inputs",
+      "index": "source-index.json",
+      "status": "Previously audited inputs retained without changing their scope",
+      "use": "Critical continuity b_R to 0; native susceptibility comparison; positive-source paired Lee-Yang product and fourth bound.",
+      "restriction": "No quantitative plus-boundary decay, critical exponent existence, scale-uniform normalized-zero radius, or d=4 theorem adopted for d=3."
+    }
+  ],
+  "secondary_scope_audit": {
+    "record": "../msg/field-source-intake.md",
+    "status": "Targeted primary-source search, not a proof dependency or exhaustive nonexistence claim",
+    "candidates": [
+      "Frohlich-Rodriguez 1512.05707v1: homogeneous asymptotic mass gap is insufficient at normalized source field; no uniform finite amplitude imported.",
+      "One-arm 2510.23423v2: finite boundary interpolation inspected; magnetic upper bound has d>=4 restriction.",
+      "Hutchcroft 2007.15625v1: required nonamenability fails for Z^3.",
+      "September 2026 continuous-spin DSS extensions: no target critical amplitude supplied; not adopted.",
+      "Previously unavailable Newman, Shlosman and Ellis-Newman full texts were not silently imported or repetitively searched."
+    ]
+  },
+  "peer": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/semigroup-stein.md",
+      "commit": "74cbd4b46942c393345d1d760e64bcfbc5b38af8",
+      "blob_sha": "c25fbf2a1b291ab8f9a6d9176e3c3a8a5993e35e",
+      "scope": "Root complete read; positive response configuration law is T mu, not the unweighted law; persistent signed covariance remains missing.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/74cbd4b46942c393345d1d760e64bcfbc5b38af8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/semigroup-stein.md"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/configuration-potential.md",
+      "commit": "74cbd4b46942c393345d1d760e64bcfbc5b38af8",
+      "blob_sha": "694657afe8257c3340d209ee9381c7370a194829",
+      "scope": "Root complete read; negative nominal killing and nonlocal repaired potential do not supply independent magnetic amplitude.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/74cbd4b46942c393345d1d760e64bcfbc5b38af8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/configuration-potential.md"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/retained-scale-curvature.md",
+      "commit": "74cbd4b46942c393345d1d760e64bcfbc5b38af8",
+      "blob_sha": "bab269c5f52f72b9d95ba7b04d0d0f6a11fff5bd",
+      "scope": "Root complete read; physical-scale curvature integrability is a remaining condition, not a proved input.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/74cbd4b46942c393345d1d760e64bcfbc5b38af8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/retained-scale-curvature.md"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/amplitude-mechanism.md",
+      "commit": "74cbd4b46942c393345d1d760e64bcfbc5b38af8",
+      "blob_sha": "0641ddbb052f865b888ba03927bf1573dc36a0a0",
+      "scope": "Complete root and branch reads; adopt conditional residual, pressure comparison and native grid rate, with direct positive-source reconstruction in review-batch-02.md.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/74cbd4b46942c393345d1d760e64bcfbc5b38af8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/amplitude-mechanism.md"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/pinned-ghs-macroscopic-defect.md",
+      "commit": "74cbd4b46942c393345d1d760e64bcfbc5b38af8",
+      "blob_sha": "1f87808f431124106d803016a70bf63693fd09af",
+      "scope": "Complete prior and current branch reads; acknowledge finite GKS wiring/pinning overlap. Do not transfer an unproved scale amplitude.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/74cbd4b46942c393345d1d760e64bcfbc5b38af8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/pinned-ghs-macroscopic-defect.md"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/boundary-covariance-minimum.md",
+      "commit": "74cbd4b46942c393345d1d760e64bcfbc5b38af8",
+      "blob_sha": "1891777ef354c4a444e888a54468d2317ee91234",
+      "scope": "Symmetric branch overlap check; quadratic maximal-boundary budget acknowledged; proposed lower covariance comparison not a premise.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/74cbd4b46942c393345d1d760e64bcfbc5b38af8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/boundary-covariance-minimum.md"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/initial-gaussian-source-response.md",
+      "commit": "8d28306791611d3bb327ae53512d990663e1110c",
+      "blob_sha": "dcce50b03e3d44554820b73cd6cbe53f2b8e82dd",
+      "scope": "Full branch read and direct conditional IM-H to moment-envelope proof check; do not assume intersection with this unit's good scales or pass initial bounds to later conditional graphs.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/8d28306791611d3bb327ae53512d990663e1110c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/initial-gaussian-source-response.md"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-terminal-information-obstruction.md",
+      "commit": "8d28306791611d3bb327ae53512d990663e1110c",
+      "blob_sha": "de338be1aa1d19192a825378e0b218f2b631e655",
+      "scope": "Full branch read; information and finite containment obstructions checked with their exact source/graph scope. No original magnetic amplitude supplied.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/8d28306791611d3bb327ae53512d990663e1110c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-terminal-information-obstruction.md"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/fk-source-information-sharpening.md",
+      "commit": "8d28306791611d3bb327ae53512d990663e1110c",
+      "blob_sha": "5e7f1f8cc27d64d44dc77b23969946532a8b8308",
+      "scope": "Root complete read and finite two-replica projection/information algebra checked. The dependent infinite current-FK completion proof was not re-audited in this batch; no new infinite theorem adopted as a premise.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/8d28306791611d3bb327ae53512d990663e1110c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/fk-source-information-sharpening.md"
+    }
+  ],
+  "review_records": [
+    "../msg/review-batch-02.md",
+    "../msg/review-boundary-moment-transfer.md",
+    "../msg/review-complex-boundary-transfer.md",
+    "../msg/review-wired-check.md",
+    "../msg/peer-intake-02.md",
+    "../msg/late-peer-intake.md"
+  ],
+  "artifact_snapshot": [
+    {
+      "path": "check/conditional_response.py",
+      "bytes": 7972,
+      "sha256": "d91efe7b87e4cdf8af417aae80a926900ed8dcec7fe43ca2ac62877a20b5ff7e",
+      "blob_sha": "701fcad300be91f09e14efb88f4d21602b22a788"
+    },
+    {
+      "path": "check/wired_response.py",
+      "bytes": 7469,
+      "sha256": "c8e5bf98a4485eaf5e1d446d00637bd29efd73c1ed01f168daee62ea3329ffca",
+      "blob_sha": "ac97086b4b73cbde34fe37b64a060cbe89231128"
+    },
+    {
+      "path": "output/conditional-response-check.json",
+      "bytes": 2336,
+      "sha256": "5d750d1a6672e0f48e1f7a654d7776c2e21d14da019113321d6dcc5a927ddbd8",
+      "blob_sha": "1e57c1a52a6013f688f6c64e45def2f423c95577"
+    },
+    {
+      "path": "output/wired-response-check.json",
+      "bytes": 14770,
+      "sha256": "333517b9ed41a4392724a1eceb3637f44f1cdbb9c13cbec62e35d2c89af47c96",
+      "blob_sha": "d9643cc51c9f86e9a08e17748e3885675810f65f"
+    },
+    {
+      "path": "work/boundary-moment-transfer.md",
+      "bytes": 11426,
+      "sha256": "a7cb1eee583d8db0a61323b8977208a0516b289f44df34055f35b3f7f0fa9437",
+      "blob_sha": "a511603b536852ed7efa9f46a4960f8e8d01c5a7"
+    },
+    {
+      "path": "work/complex-boundary-transfer.md",
+      "bytes": 12016,
+      "sha256": "6b6827f65786506556d925e731f268388a7aa2f0cad606f9e32d2d1743f65132",
+      "blob_sha": "d1d6d5148ee0397699fcbbc1bdd06cbd969a4890"
+    },
+    {
+      "path": "work/conditional-response.md",
+      "bytes": 19903,
+      "sha256": "f0a0dc71299186bc4cf8efe50b3c55851f25b6ea17120bb0926e29386ef48b9f",
+      "blob_sha": "5eacf6575c55c01304e6e275d8c1cab02b07b778"
+    },
+    {
+      "path": "work/field-screening.md",
+      "bytes": 13131,
+      "sha256": "640ca736d2eeb30af7bf2bc78589b5062e8c6e6d8a4adf9830dcf1c8e7929e7b",
+      "blob_sha": "3d4c5b3f5279b947aa76dc13b0928ef8a20f8f8a"
+    },
+    {
+      "path": "work/wired-response.md",
+      "bytes": 18746,
+      "sha256": "2f3086480a37dbb18811c0c55cd7ed8f5d8bac2febd1837189606e14419870bb",
+      "blob_sha": "d4395a5ebe78a94055ba97f0dde786d558eca86f"
+    }
+  ],
+  "tests": {
+    "wired": {
+      "result": "../output/wired-response-check.json",
+      "zero_field_parameter_cases": 15,
+      "positive_field_parameter_cases": 45,
+      "dss_pairs": 45,
+      "mixture_identities": 45,
+      "source_domain_rejection": 1,
+      "scope": "Exact rational calibration of finite premises and mixture; the full B*tanh(h*B) envelope is proved analytically."
+    },
+    "conditional": {
+      "result": "../output/conditional-response-check.json",
+      "exact_assertions": 33,
+      "scope": "One dimer and independent replication, including strict refutation at n=10."
+    },
+    "old_suite": "No repeat of batch-1 checks; no numerical critical zero-contour validation performed."
+  },
+  "failure_records": [
+    "Small independent-even-ghost total action under the original normalized compact source cannot alone create a fixed suppression.",
+    "Frozen zero-field boundary law loses an order-one normalized response when deleted free interior variance is at most half.",
+    "Typical predictor variance cannot universally replace maximal boundary mean squared, as independent dimers show.",
+    "A zero-field ghost cannot replace an exterior that still carries source weight.",
+    "Fixed-source deep-box approximation does not control physical box depth or growing-source normalized-zero radius."
+  ],
+  "unproved_inputs": [
+    "Scale-uniform positive fourth-deficit amplitude for the original critical probes.",
+    "Finite free positive fourth-deficit or bounded normalized-zero certificates with a compatible source-enclosing boundary error.",
+    "Original source-current or alternating two-current ghost attachment at variance-normalized magnetic field.",
+    "Independent upper amplitude for the actual boundary reverse entropy or normalized pressure.",
+    "Full original pure-power field and all real-Schwartz mixed-moment convergence, OS/clustering, separated kernels and full Mobius covariance."
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "status": "PASS",
+  "scope": "One exact finite Ising dimer and its independent replication; not beta_c.",
+  "convention": {
+    "exp_2J": "3",
+    "exp_2h": "3",
+    "source": "sigma + tau",
+    "observed_boundary": "tau",
+    "tilted_boundary_density": "E[exp(h M)|tau] / E[exp(h M)]"
+  },
+  "one_dimer": {
+    "variance": "3",
+    "fourth_moment": "12",
+    "fourth_defect": "15",
+    "predictor_variance": "9/4",
+    "residual_variance": "3/4",
+    "source_generating": "3/2",
+    "boundary_generating": {
+      "-1": "1/2",
+      "1": "5/2"
+    },
+    "tilted_boundary": {
+      "-1": "1/6",
+      "1": "5/6"
+    },
+    "conditional_response": {
+      "-1": "-1",
+      "1": "9/5"
+    },
+    "frozen_response": "2/5",
+    "actual_response": "4/3",
+    "tilted_predictor": "1",
+    "exp_twice_reverse_entropy": "9/5",
+    "exp_twice_frozen_pressure": "5/4"
+  },
+  "replication": {
+    "number": 10,
+    "free_slope_over_variance": "1/3",
+    "predictor_variance_over_variance": "3/4",
+    "actual_normalized_defect": "1/6",
+    "false_substitution_bound": "8/45",
+    "substitution_refuted": true,
+    "general_normalized_defect": "5/(3 n)"
+  },
+  "assertion_count": 33,
+  "assertion": [
+    "zero source mean",
+    "variance",
+    "fourth moment",
+    "fourth defect",
+    "source generating function",
+    "actual source response",
+    "zero boundary marginal -1",
+    "conditional predictor -1",
+    "conditional residual variance -1",
+    "actual likelihood ratio -1",
+    "zero boundary marginal 1",
+    "conditional predictor 1",
+    "conditional residual variance 1",
+    "actual likelihood ratio 1",
+    "positive conditional generating",
+    "negative conditional generating",
+    "positive tilted boundary marginal",
+    "negative tilted boundary marginal",
+    "positive conditional response",
+    "negative conditional response",
+    "frozen conditional response",
+    "actual conditional average",
+    "tilted conditional predictor",
+    "predictor variance",
+    "total variance decomposition",
+    "exponential reverse entropy",
+    "exponential frozen pressure",
+    "exact annealed entropy decomposition",
+    "replicated half-slope ratio",
+    "replicated predictor ratio",
+    "replicated normalized defect",
+    "proposed variance substitution",
+    "proposed variance substitution is rigorously false"
+  ]
+}
