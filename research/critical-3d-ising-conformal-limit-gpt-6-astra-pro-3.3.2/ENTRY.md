@@ -8,7 +8,9 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
-### Current continuation: batch 42
+### Published continuation: batch 42
+
+Research commit **8126ab8ba2bc6bdfc4ea094c29a7c3038ff025cb**, parent **3358a9bd42d3dc3cc4d1c7eb58961da54e3fcd56**, tree **249650ff39f2a58a3babb4a52b5afdd592bb1af6** is actually on main. All **12 changed files / 900,032 bytes** matched complete commit readback at **2026-10-08 05:52:16 UTC**; the research tree contains **676 own files**. Two intervening peer commits affecting 21 peer paths and no own path were preserved. Every undeclared tree entry was checked. The [publication receipt](output/batch42-publication.json) records this completed research check; its own handoff is checked after writing.
 
 Research date: 2026-10-08 UTC. The actual saved baseline is batch41 research **5bcc919e1ec963df695324c98217a31b0fcb93d6**, then handoff **6c28620961c31e97de35bfc7d7cb2666cdd7108e**, tree **d8ecaf480adca7898e7157ac3be7ec846ca81340**, with **669 own files**. The ten research files /813,461 bytes were fully read back at 05:33:25 UTC and both handoff files /70,772 bytes at 05:35:18 UTC. See the [resumption](input/batch42-resumption.md).
 
