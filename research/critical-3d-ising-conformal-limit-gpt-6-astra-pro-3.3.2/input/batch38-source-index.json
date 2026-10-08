@@ -1,0 +1,498 @@
+{
+  "schema": "batch38-source-index-v1",
+  "unit": "Ising 3.3.2",
+  "repository": "ACACIA0047/ising-model",
+  "writable_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/",
+  "research_date_utc": "2026-10-08",
+  "actual_baseline": {
+    "commit": "ee23e61089e68b4c16357afed83ebfe19d0f3e92",
+    "tree": "0f291a2017fd1f82ad9cd6aa4da8d3252c47eba2",
+    "own_files": 644,
+    "prior_research_readback": {
+      "commit": "994eb50d57209c2b8093683e36805397c82ae1a6",
+      "completed_at_utc": "2026-10-08 04:11:57 UTC",
+      "file_count": 10,
+      "total_bytes": 810080,
+      "pass": true,
+      "files": [
+        {
+          "path": "ENTRY.md",
+          "bytes": 53163,
+          "lines": 291,
+          "sha256": "ffbb969e2e64fd00e08b2a61ce277fb5a27dedd36fefee7f42714e828e934872",
+          "git_blob_sha": "2f8259fc06a3a28992aef5ac1ac6c384f21353e1",
+          "server_blob_sha": "2f8259fc06a3a28992aef5ac1ac6c384f21353e1",
+          "full_bytes_read": true
+        },
+        {
+          "path": "README.md",
+          "bytes": 140533,
+          "lines": 1313,
+          "sha256": "831d9592257a4e2485a5961769b81b27f5545d17cdf653f459885e95e5d1ca96",
+          "git_blob_sha": "5b15fa124641ac228a649629454f61d7584bdabd",
+          "server_blob_sha": "5b15fa124641ac228a649629454f61d7584bdabd",
+          "full_bytes_read": true
+        },
+        {
+          "path": "checks/README.md",
+          "bytes": 51553,
+          "lines": 336,
+          "sha256": "b2839a60507b720bae57a4b922de44a5cc9d7eb6a66d90a10c7299f8f86ea74f",
+          "git_blob_sha": "887e470f5ba51960eb0d2200b743f247c83032f7",
+          "server_blob_sha": "887e470f5ba51960eb0d2200b743f247c83032f7",
+          "full_bytes_read": true
+        },
+        {
+          "path": "output/status.md",
+          "bytes": 238491,
+          "lines": 2831,
+          "sha256": "b4cdac2b9886ad9cef1eecf5f495a913549b981164940e403a0720b97af077b1",
+          "git_blob_sha": "c53e3dcdebbdb2456c89331f7a857d056742e9e0",
+          "server_blob_sha": "c53e3dcdebbdb2456c89331f7a857d056742e9e0",
+          "full_bytes_read": true
+        },
+        {
+          "path": "work/source-audit.md",
+          "bytes": 148882,
+          "lines": 824,
+          "sha256": "73ed84aa398a2716a720e4ee401597d6079dc6cba9bf707e747f5f9aacaf700c",
+          "git_blob_sha": "93854865c71b98e2caa97635fe1e1cff479e4192",
+          "server_blob_sha": "93854865c71b98e2caa97635fe1e1cff479e4192",
+          "full_bytes_read": true
+        },
+        {
+          "path": "work/self-source-weighted-odd-exploration.md",
+          "bytes": 27236,
+          "lines": 323,
+          "sha256": "cbf77fe9b5b1392e13342a50b785a726e5b3918e23a41dbe5aa2d7d2982f46b2",
+          "git_blob_sha": "b3b0120663fcc0d70052790356d7f9bb1b4e3ac7",
+          "server_blob_sha": "b3b0120663fcc0d70052790356d7f9bb1b4e3ac7",
+          "full_bytes_read": true
+        },
+        {
+          "path": "work/review-self-source-weighted-odd-exploration.md",
+          "bytes": 27996,
+          "lines": 182,
+          "sha256": "0ca91ce3f3f552863de2e2024bad323199ef0e379285918de4204d0765711754",
+          "git_blob_sha": "d5e1c2427ebd7f9d47fc202b00560ac8fed64846",
+          "server_blob_sha": "d5e1c2427ebd7f9d47fc202b00560ac8fed64846",
+          "full_bytes_read": true
+        },
+        {
+          "path": "input/batch37-resumption.md",
+          "bytes": 2603,
+          "lines": 13,
+          "sha256": "5cd718c2d71ea1e157d19f2fa526b2de561c09504ab9548c03148a10d497b5e1",
+          "git_blob_sha": "5275fbf086be40d1343fae6b0d8e0c1fe5ca8fb6",
+          "server_blob_sha": "5275fbf086be40d1343fae6b0d8e0c1fe5ca8fb6",
+          "full_bytes_read": true
+        },
+        {
+          "path": "input/batch37-source-index.json",
+          "bytes": 103341,
+          "lines": 732,
+          "sha256": "572bab7968ce819294df5199da9aa451ad5ec6288ac0e1290c6708ab44849868",
+          "git_blob_sha": "3a4c53290b248a0611b72bfacd8ed730156b6ee7",
+          "server_blob_sha": "3a4c53290b248a0611b72bfacd8ed730156b6ee7",
+          "full_bytes_read": true
+        },
+        {
+          "path": "checks/batch37-artifact-report.json",
+          "bytes": 16282,
+          "lines": 365,
+          "sha256": "5dcf0869a616df848b11ad05ee635a644281165df3b64e74fb8aef58b8e0a301",
+          "git_blob_sha": "030257a1c8e65a418b30d9576743889d5400088f",
+          "server_blob_sha": "030257a1c8e65a418b30d9576743889d5400088f",
+          "full_bytes_read": true
+        }
+      ]
+    },
+    "prior_handoff_readback": {
+      "commit": "ee23e61089e68b4c16357afed83ebfe19d0f3e92",
+      "completed_at_utc": "2026-10-08 04:13:19 UTC",
+      "pass": true,
+      "file_count": 2,
+      "total_bytes": 60171,
+      "files": [
+        {
+          "path": "ENTRY.md",
+          "bytes": 53760,
+          "lines": 293,
+          "sha256": "55ef83e7d86b3adaf55b5c89a14bb4007c93676eb7938ac21078edbedec5b48d",
+          "git_blob_sha": "7a1b1cf6d30cb255c617dcef243eb5117593f547",
+          "server_blob_sha": "7a1b1cf6d30cb255c617dcef243eb5117593f547",
+          "full_bytes_read": true
+        },
+        {
+          "path": "output/batch37-publication.json",
+          "bytes": 6411,
+          "lines": 163,
+          "sha256": "5d2a105f43b18e213511c41b947dd53cae84643b1db9e331fa692025d4f00fa6",
+          "git_blob_sha": "ebc24ac7c1441141496b3b9000047a3242d2f10f",
+          "server_blob_sha": "ebc24ac7c1441141496b3b9000047a3242d2f10f",
+          "full_bytes_read": true
+        }
+      ]
+    },
+    "handoff_peer_drift": {
+      "base": "994eb50d57209c2b8093683e36805397c82ae1a6",
+      "head": "669d70b314d5f5f9d053cb66de146eaa69811826",
+      "ahead_by": 3,
+      "behind_by": 0,
+      "changed_paths": [
+        "research/critical-3d-ising-conformal-limit-defect/README.md",
+        "research/critical-3d-ising-conformal-limit-defect/msg/noncontact-core-integration-review.md",
+        "research/critical-3d-ising-conformal-limit-defect/msg/research-direction.md",
+        "research/critical-3d-ising-conformal-limit-defect/msg/stopping-articulation-entropy.md",
+        "research/critical-3d-ising-conformal-limit-defect/msg/stopping-core-cost-review.md",
+        "research/critical-3d-ising-conformal-limit-defect/msg/stopping-core-critical-entropy-review.md",
+        "research/critical-3d-ising-conformal-limit-defect/msg/stopping-core-separator-cost.md",
+        "research/critical-3d-ising-conformal-limit-defect/msg/stopping-deletion-dipole.md",
+        "research/critical-3d-ising-conformal-limit-defect/output/status.md",
+        "research/critical-3d-ising-conformal-limit-defect/work/charge-stopping-core.md",
+        "research/critical-3d-ising-conformal-limit-defect/work/stopping-core-cost.md"
+      ],
+      "own_paths_changed": 0,
+      "full_own_entries_equal": true
+    },
+    "unpublished_handoff_attempts": [
+      {
+        "sha": "f2163679f8975eabaa4db85c0d716f96b9e5c855",
+        "parent": "994eb50d57209c2b8093683e36805397c82ae1a6",
+        "tree": "60b063118dae36c27d412ec6d33d9c3c9921aa88",
+        "error": {
+          "error": "GithubGraphQLAPIError: [{'message': 'Something went wrong while executing your query on 2026-10-08T04:12:41Z. Please include `43C8:1A294B:F048:129A4:6AC71838` when reporting this issue.'}]",
+          "error_code": "UNKNOWN"
+        },
+        "actual_observed_head": "669d70b314d5f5f9d053cb66de146eaa69811826"
+      }
+    ],
+    "handoff_complete_tree_verification": {
+      "base_tree": "f34ed85a2c52552e0fb1131e9032c8f8c1163822",
+      "new_tree": "0f291a2017fd1f82ad9cd6aa4da8d3252c47eba2",
+      "before_entries": 3531,
+      "after_entries": 3532,
+      "unchanged_entries": 3527,
+      "allowed_ancestor_changes": [
+        "research",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/output"
+      ],
+      "new_files": 1,
+      "modified_files": 1,
+      "deleted_files": 0,
+      "own_files": 644,
+      "all_undeclared_preserved": true
+    }
+  },
+  "contribution": {
+    "title": "Exact deletion semigroup and marked-component Laplace transforms",
+    "path": "work/deletion-semigroup-marked-laplace.md",
+    "raw": {
+      "text": "# Exact deletion semigroup and marked-component Laplace transforms\n\nResearch contribution prepared in memory by branch_energy_audit, 2026-10-08 UTC, unit Ising 3.3.2. This is a new finite-law derivation, not an independent review of itself. No frozen manuscript, repository path, remote object or Forum entry is changed. The finite identities retained in HP/SM/SB are credited below; no historical novelty is asserted for the semigroup construction. All conclusions here are finite-volume unless explicitly called a possible later passage.\n\n## 1. State space and complete-current factorization\n\nFix a finite loopless free zero-field ferromagnetic graph H=(V,E), finite nonnegative pair couplings, and deterministic rates g_z>=0. For a domain A subset V, keep its original induced couplings. Write Z_0(A) for its sourceless current partition function and Xi(A)=Z_0(A)^2. Sample exactly two independent original sourceless integer currents in A, with the usual factorial weights. Their full positive-union connected components form a partition Pi_A, including isolated vertices.\n\nFor nonempty S subset V, let c(S) be the sum of the two-current weights in H[S] over pairs whose two boundaries are empty and whose positive union is connected with vertex set S. In particular c({z})=1. Zero weights cause no difficulty. Complete-component factorization gives\n\\[\n \\Xi(A)=\\sum_{\\pi\\ {\\rm partition\\ of}\\ A}\\prod_{C\\in\\pi}c(C),\n \\qquad\n P_A^{00}(\\Pi_A=\\pi)=\\frac{\\prod_{C\\in\\pi}c(C)}{\\Xi(A)}.                 \\tag{DS1}\n\\]\nEvery crossing edge has count zero in both currents. Conditional on a complete component and its full integer record, the complement has exactly two fresh independent original sourceless currents on the induced complement. Its law depends on the removed vertex set, not the internal record. Summing over internal records proves the same assertion conditional on that vertex set. These are direct factorizations of the original current weights, not current positive association.\n\nDefine a kernel on functions of domains by\n\\[\n (K_z h)(A)=\n \\begin{cases}\n E_A^{00}h(A\\setminus C_z),&z\\in A,\\\\\n h(A),&z\\notin A.\n \\end{cases}\n \\qquad\n L_g=\\sum_{z\\in V}g_z(K_z-I).                                      \\tag{DS2}\n\\]\nThe sum equals the problem's sum over z in A.\n\nFor a fixed domain, first revealing C_z and then, if needed, the w-component in the true complement has exactly the same law as revealing C_z union C_w in the original pre-sampled partition. The latter union does not depend on the order. Therefore, as operators on all domain functions,\n\\[\n K_z^2=K_z,\\qquad K_zK_w=K_wK_z.                                   \\tag{DS3}\n\\]\nWhen w belongs to C_z, its second kernel is the identity because w has already been removed. This case is necessary for the idempotence and commutation formulas.\n\n## 2. A genuine Markov realization by component clocks\n\nIndependently of Pi_H, give every vertex z an independent exponential clock of rate g_z (an infinite waiting time if g_z=0). Remove each original component as soon as the first clock among its vertices rings. Conditional on the original partition, distinct components have independent exponential removal times with rates\n\\[\n g(C)=\\sum_{z\\in C}g_z.\n\\]\nLet A_t be the remaining vertex set. Conditional on Pi_H, surviving components are independently retained with probability e^{-t g(C)}.\n\nFor a fixed candidate remainder A, the exact marginal is\n\\[\n P(A_t=A)=\n \\frac{e^{-t g(A)}\\Xi(A)}{\\Xi(H)}\n \\sum_{\\pi\\ {\\rm partition\\ of}\\ H\\setminus A}\n      \\prod_{C\\in\\pi}c(C)(1-e^{-t g(C)}).                           \\tag{DS4}\n\\]\nA component crossing A and its complement cannot occur on this event. Inside A the survival factor is\n\\[\n \\prod_{C\\in\\Pi_A}e^{-tg(C)}=e^{-t g(A)},\n\\]\nindependent of the internal partition. Thus conditional on A_t=A, the unexposed currents inside A have their original free double-vacuum law, including the complete integer counts.\n\nThe same argument holds with the full observed deletion history: each already deleted component contributes only its own current weight and a clock density g(C)e^{-s g(C)} at its removal time, while every current component remaining at time t contributes the common factor e^{-tg(A_t)}. None of these factors tilts the internal current record of A_t. The surviving vertex clocks are memoryless and independent of that record. The deletion process is consequently Markov, with generator exactly L_g. It is not merely a one-time mixture having the right marginal.\n\nAlgebraically, DS3 gives its transition operator\n\\[\n P_t^g=e^{tL_g}\n   =\\prod_{z\\in V}\\bigl[e^{-tg_z}I+(1-e^{-tg_z})K_z\\bigr].           \\tag{DS5}\n\\]\nEquivalently, independently mark vertices with probabilities 1-e^{-tg_z} and delete the union of the original current components containing any mark. The finite product and the component-clock construction agree exactly.\n\nThe kernels K_z are positive Markov operators. The commuting idempotents Delta_z=I-K_z are not positive operators on arbitrary functions. In particular DS3 does not permit applying -L_g to an arbitrary pointwise inequality.\n\n## 3. A marked-component clearing lemma\n\nThere is a useful class of domain observables beyond formal generator rewriting. Fix a finite list of ordered physical marks x, with nonnegative coefficients a(x) that are restricted unchanged to each domain. Let the two source sets A_1(x),A_2(x) be supported on these marks and have even cardinality. Let U be the union of all positive-union components carrying at least one physical mark. Repeated physical marks remain present even when their parity cancels.\n\nLet E be the same function, in every ambient domain, of the ordered marks and the complete current records in U. Consider the unnormalized-positive observable\n\\[\n h(B)=\\frac1{Z_0(B)^2}\n \\sum_{x\\ {\\rm in}\\ B}a(x)\n \\sum_{\\partial n_1=A_1(x),\\,\\partial n_2=A_2(x)}\n      w_B(n_1)w_B(n_2)\\,1_E.                                     \\tag{DS6}\n\\]\nIf h(H)>0, let nu_h be its normalized marked-current law in H.\n\nFor any deterministic set S of query vertices, complete-component factorization proves\n\\[\n \\left(\\prod_{z\\in S}K_z\\right)h(H)\n       =h(H)\\,\\nu_h(U\\cap S=\\varnothing).                          \\tag{DS7}\n\\]\nHere is the normalization argument. On the avoidance event, every component hit by a query is unmarked and has zero boundary in each current. Its internal two-current weights are exactly the vacuum weights in the deletion kernel. Multiplying the kernel weight by the complement value h cancels the complement factor Z_0(B)^2. The resulting sum is precisely the original marked-current numerator on the avoidance event, divided by Z_0(H)^2. Conversely every record on that avoidance event decomposes uniquely this way. The event E is unchanged because it only uses the untouched marked components. Iterating the one-query factorization, or using DS3, proves the stated formula.\n\nExpanding the finite commuting product DS5 now gives the exact Laplace transform\n\\[\n P_t^g h(H)=h(H)\\,E_{\\nu_h}e^{-t g(U)}.                            \\tag{DS8}\n\\]\nIndeed, conditional on U, all independent marks must avoid U. The probability of this is exactly e^{-t g(U)}. The marked-current mixture is precisely nu_h on H with its already specified event E; no further endpoint retuning or event conditioning is introduced.\n\nMore generally, for nonempty S, inclusion-exclusion in DS7 yields\n\\[\n \\left(\\prod_{z\\in S}\\Delta_z\\right)h(H)\n       =h(H)\\,\\nu_h(S\\subset U).                                 \\tag{DS9}\n\\]\nRepeated Delta_z factors are handled by idempotence, matching repeated query indicators. Thus\n\\[\n (-L_g)^k h(H)=h(H)E_{\\nu_h}g(U)^k,\\qquad k=0,1,2,\\ldots.           \\tag{DS10}\n\\]\nAll sums, expectations and derivatives are finite or absolutely summable at fixed H. If h(H)=0, the positive numerator vanishes and DS7--DS10 are read in their undivided form, without inventing a conditioned law.\n\n## 4. Exact original-law applications\n\nFix a nonzero nonnegative source f. It is independent of the rates g until we explicitly set g=f. Set\n\\[\n V(A)=\\langle X_{f|A}^2\\rangle_A,\\quad\n D(A)=-\\kappa_{4,A}(X_{f|A}),\\quad\n F_z(A)=\\langle X_{f|A}\\sigma_z\\rangle_A,\\quad\n q_z(A)=-\\kappa_{4,A}(X_{f|A},X_{f|A},X_{f|A},\\sigma_z).\n\\]\nThe last two quantities are zero when z is absent.\n\nThe standard pair and four-point connected-current expansions put each of V,D,F_z,q_z in DS6:\n\n* For V, nu_h is the original ordered f-pair source law followed by one pair-source current and one independent vacuum. Its marked union is the complete occupied component K of the physical pair; coincident endpoints retain a root.\n* For D, use twice the original ordered same-f four-source connected numerator. Its normalized law is exactly the original two-sourced-current law conditioned on all four physical marks joining. The normalization is D/(2V^2), including all repeated marks.\n* For F_z, use the original f,delta_z pair-source-plus-vacuum law. Its marked component contains the physical z.\n* For q_z, use the original nonnegative mixed fourth source (f,f,f,delta_z), conditioned on physical joining, where the undivided numerator is twice the connected mass. This law is omitted if q_z=0.\n\nIn particular, with g=f,\n\\[\n \\boxed{P_t^f V(H)=V(H)E_{Q_f^{\\rm pair+vac}}e^{-tM_f(K)},\\qquad\n P_t^f D(H)=D(H)E_{\\widehat Q_f^{\\rm four}}e^{-tM_f(K)}.}           \\tag{DS11}\n\\]\nThe two laws in this display are different. The second is precisely the critical collision law whose second moment is the remaining SB gate. The semigroup does not transfer the first law's estimates to the second.\n\nSimilarly,\n\\[\n P_t^g F_z(H)=F_z(H)E_{\\nu_{F_z}}e^{-tg(K)},\\qquad\n P_t^g q_z(H)=q_z(H)E_{\\nu_{q_z}}e^{-tg(K)}.                       \\tag{DS12}\n\\]\nThese are exact positive Laplace representations, with original physical sources.\n\nThere is also a useful normalization check. V(A)^2 is represented by two original sourced currents with the original ordered four endpoint density, without imposing joining. Its marked union U is the union of the components carrying all four physical marks, potentially more than one component when they do not join. Therefore\n\\[\n P_t^g[V^2](H)=V(H)^2 E_{Q_f^{\\rm four}}e^{-tg(U)}.                \\tag{DS13}\n\\]\nThis is P_t applied to the pointwise square, not (P_t V)^2. On the joining event U=K, twice its original numerator gives the second equality in DS11.\n\nThe retained singleton identities are recovered directly:\n\\[\n \\Delta_zV=F_z^2,\\quad \\Delta_wF_z=F_wG_{zw},\\quad\n \\Delta_zD=2T_z.                                                  \\tag{DS14}\n\\]\nDS9 applied to D also gives Delta_w Delta_z D=2T_{zw}, and all higher queried-visit identities in the same physical law. No arbitrary additional event is inserted into a singleton switching identity; DS7 gives the separate full-component factorization.\n\n## 5. Quadratic loss, the product obstruction and the open budget\n\nNow take the rates g=f. Write\n\\[\n R(A)=\\sum_zf_zF_z(A)^2,\\qquad\n \\Phi(A)=\\sum_zf_zF_z(A)q_z(A),\\qquad\n \\Psi(A)=\\sum_zf_z\\Gamma_z(A),\n\\]\nwith Gamma_z the expectation of the square of the scalar variance loss in A. The exact generator relations are\n\\[\n L_fV=-R,\\qquad\n L_f(V^2)-2V L_fV=\\Psi,\\qquad\n -L_fD=4\\Phi-6\\Psi,\\qquad\n \\mathfrak B_f(H)=-L_f\\Psi(H).                                   \\tag{DS15}\n\\]\nThe last two identities are precisely the retained SM/SB identities, with the square inside the expectation. They are not new sign assertions.\n\nDS11 supplies their real moment interpretation:\n\\[\n (-L_f)D=D E_{\\widehat Q_f}M_f,\\qquad\n (-L_f)^2D=D E_{\\widehat Q_f}M_f^2.                               \\tag{DS16}\n\\]\nCombining DS15--DS16 gives\n\\[\n D E_{\\widehat Q_f}M_f^2\n      =4(-L_f)\\Phi-6\\mathfrak B_f,\n\\]\nwhich is the earlier exact SB remainder formula. The semigroup identifies the whole positive spectral measure behind the moment, but does not bound its second moment.\n\nThe domain monotonicity of F_z and q_z proved by finite GKS and the independent fourth-clock theorem implies Phi(A)<=Phi(H), and thus (-L_f)Phi>=0. It does not prove that Gamma_z or Psi is domain monotone.\n\nIn particular, DS12 cannot be multiplied to obtain a formula for P_t(F_z q_z). The same deletion kernel acts on both factors, while their separate marked-current representations each already have denominator Z_0(A)^2. Their product has denominator Z_0(A)^4. Multiplying by the double-vacuum deletion weight cancels only one factor Z_0(A)^2, leaving a genuine remaining-domain normalizer. Even cancelling the redundant vacuum partition factor in the pair representation of F_z leaves an inverse Z_0(A) factor. Replacing the remaining normalizer by a fixed reference or by independent deletion would change the law.\n\nThe exact all-time product identity is only\n\\[\n \\begin{aligned}\n \\Phi(H)-P_t\\Phi(H)\n =\\sum_z f_z\\{&\n F_z(H)[q_z(H)-P_tq_z(H)]\\\\\n &+q_z(H)[F_z(H)-P_tF_z(H)]\\\\\n &-E[(F_z(H)-F_z(A_t))(q_z(H)-q_z(A_t))]\\}.\n \\end{aligned}                                                   \\tag{DS17}\n\\]\nThe last expectation is nonnegative by the finite domain comparisons. Differentiating DS17 at zero recovers the SB cross-loss term; discarding it in the wrong direction would lose the remaining issue.\n\nThere is one useful boundary on what is already controlled. From DS14,\n\\[\n (-L_f)R\n =2\\sum_{z,w}f_zf_wF_zF_wG_{zw}\n   -\\sum_{z,w}f_zf_wE_w^{00}(F_z-F_z^{A\\setminus C_w})^2.\n\\]\nThis identity is evaluated at a domain A, with all displayed quantities taken in A. Because the realized loss satisfies 0<=F_z-F_z^{A\\setminus C_w}<=F_z, the right side lies between one and two times its first sum without the coefficient two. In particular,\n\\[\n 0\\le(-L_f)^2V\\le2F_*^2V.\n\\]\nThis reproduces the older occupied two-visit moment bound under the pair-plus-vacuum law. It is not a collision-conditioned moment bound.\n\nLet D_t=P_tD. DS11 gives complete monotonicity and\n\\[\n (\\log D_t)''=\\operatorname{Var}_{\\widehat Q_{f,t}}(M_f)\\ge0,\n \\qquad\n \\widehat Q_{f,t}\\propto e^{-tM_f}\\widehat Q_f .\n\\]\nThis supplies lower curvature, not an upper curvature estimate at t=0. The required bound D_t''|_{t=0}<=C F_*^2D is exactly the unresolved second-moment question. The pointwise inequality -L_fD<=4F_*D does not allow applying -L_f as an order-preserving operator. Its valid positive-semigroup consequence is only the lower Laplace bound P_tD>=e^{-4F_*t}D, consistent with the known first moment.\n\nThus this contribution proves the Markov realization and exact original-law Laplace formulas. It proves neither Psi excessivity nor a uniform bound on the critical negative part of mathfrak B_f. It also supplies no positive Binder amplitude or native odd-component lower event.\n\n## 6. Source, role and limit boundary\n\nThe exact complete-component factorization and singleton clearing inputs are the same actual free-current inputs retained in HP and reproduced in SM/SB. The adopted own finite texts are SM, blob c979d46cbec1fa60fd524d72a55d55d31984e2a8, and SB, blob 858e202d49151814556553d45359d31920710184. Both complete texts were available and read in the recent work; this derivation does not claim a fresh primary-paper audit or a new independent review of my earlier SB contribution.\n\nThe connected-activity decomposition in DS1 is also the decomposition already used in my PA contribution, work/weighted-partition-average-calibration.md, published canonical blob eba7d8d8f368d18fbce0252b6ca6ff8a5e038ef1. It is reconstructed directly here, not claimed as a new formula or a fresh complete PA review.\n\nThe fourth-domain comparison used only in DS17 and the monotonicity of Phi is the independent finite clock proof, blob 4b31d0e121b4678328a042b8ca4518afc62bb4b0, completely reread in the immediately preceding CJN impact check. No rejected restricted-coefficient assertion is used.\n\nAll formulas here are for finite H and fixed rates/source. DS11 can be a starting point for a separately justified fixed-source outer-volume passage using the already retained complete-record law, but no infinite graphical construction or simultaneous large-scale limit is asserted in this note. No numerical test, external new theorem, remote write or file modification was used. A separate non-author review would be required before adopting this contributed manuscript as a new reviewed result.\n",
+      "bytes": 16187,
+      "lines": 224,
+      "sha256": "064e5ba2aefcc79711bfca8bec4ac0701acd6068347be08e2fb0db0b84a80e8f",
+      "git_blob_sha": "209bf1578c823a0e84f25ac033cae95dd10375bd"
+    },
+    "canonical": {
+      "bytes": 16882,
+      "lines": 224,
+      "sha256": "b6c5cf10a7515a1ff9e4123d78072e1807ff7f881ecddd81510896fd65acd9d9",
+      "git_blob_sha": "03b4ffb22d40dee49adbe1887dd4b42f6bd1462d"
+    },
+    "binding": {
+      "bytes": 3593,
+      "lines": 35,
+      "sha256": "6c0d5b17b3ea19c86794b86bae88a9b6659c9ebc5392968ca0b769b7e47274ef",
+      "git_blob_sha": "f3d02dfb655b49846e5615de7e63881ca109ff33",
+      "record": {
+        "schema": "ds-canonical-binding-v1",
+        "path": "work/deletion-semigroup-marked-laplace.md",
+        "raw": {
+          "bytes": 16187,
+          "lines": 224,
+          "sha256": "064e5ba2aefcc79711bfca8bec4ac0701acd6068347be08e2fb0db0b84a80e8f",
+          "git_blob_sha": "209bf1578c823a0e84f25ac033cae95dd10375bd"
+        },
+        "canonical": {
+          "bytes": 16882,
+          "lines": 224,
+          "sha256": "b6c5cf10a7515a1ff9e4123d78072e1807ff7f881ecddd81510896fd65acd9d9",
+          "git_blob_sha": "03b4ffb22d40dee49adbe1887dd4b42f6bd1462d"
+        },
+        "replacements": [
+          {
+            "kind": "contributor-roles-and-navigation",
+            "from": "Research contribution prepared in memory by branch_energy_audit, 2026-10-08 UTC, unit Ising 3.3.2. This is a new finite-law derivation, not an independent review of itself. No frozen manuscript, repository path, remote object or Forum entry is changed. The finite identities retained in HP/SM/SB are credited below; no historical novelty is asserted for the semigroup construction. All conclusions here are finite-volume unless explicitly called a possible later passage.",
+            "to": "Research batch 38, 2026-10-08 UTC, unit Ising 3.3.2. Author: branch_energy_audit. Root suggested the deletion-semigroup direction; occupied_proof_review had earlier supplied a finite commuting/idempotent-kernel observation. The complete marked-law and Markov derivation below is this new contribution, not an independent review of itself. The [complete reconstruction review](review-deletion-semigroup-marked-laplace.md) by occupied_proof_review discloses that earlier input and its other roles. The [source index](../input/batch38-source-index.json) binds the exact raw manuscript and editorial map. The finite identities retained in HP/SM/SB are credited below; no historical novelty is asserted for the semigroup construction. All conclusions here are finite-volume unless explicitly called a possible later passage."
+          },
+          {
+            "kind": "actual-preservation-history-and-navigation",
+            "from": "All formulas here are for finite H and fixed rates/source. DS11 can be a starting point for a separately justified fixed-source outer-volume passage using the already retained complete-record law, but no infinite graphical construction or simultaneous large-scale limit is asserted in this note. No numerical test, external new theorem, remote write or file modification was used. A separate non-author review would be required before adopting this contributed manuscript as a new reviewed result.",
+            "to": "All formulas here are for finite H and fixed rates/source. DS11 can be a starting point for a separately justified fixed-source outer-volume passage using the already retained complete-record law, but no infinite graphical construction or simultaneous large-scale limit is asserted in this note. At its author-draft freeze no numerical test, external new theorem, remote write or file modification had been used. The complete frozen text was subsequently saved exactly as Git blob 209bf1578c823a0e84f25ac033cae95dd10375bd under limited preservation authority and fetched back in full. The [complete reconstruction review](review-deletion-semigroup-marked-laplace.md) and [source index](../input/batch38-source-index.json) record the separate review, its input overlap and the later canonical binding. The original critical problem remains open."
+          }
+        ],
+        "full_forward": true,
+        "full_inverse": true,
+        "displays": 25,
+        "displays_unchanged": true,
+        "tags": 17,
+        "tags_unchanged": true,
+        "scope": "Two provenance/navigation paragraphs only; all finite mathematics remains unchanged."
+      }
+    },
+    "review": {
+      "bytes": 22448,
+      "lines": 121,
+      "sha256": "71fae82ac2b0eda2cb5bf98b192e73c2262f50df4309acd46a888b3083272127",
+      "git_blob_sha": "a4d1619520fedcfb0cf7a5f1462a714f42212575",
+      "raw_prefix": {
+        "bytes": 19831,
+        "lines": 109,
+        "sha256": "48f7fbcb5a74972407ddaa3f75eaa29210ec74ddf24d22f8a888efc89c497182",
+        "git_blob_sha": "c1005aa99506ec785d39e834901e9b34b35395e1",
+        "preserved_verbatim": true,
+        "separately_stored": false,
+        "available_inside_final_review": true
+      },
+      "storage": "Final review was subsequently preserved exactly once under limited authority and fetched back in full. Historical no-write statements describe its preparation."
+    }
+  },
+  "sources": [
+    {
+      "key": "HP",
+      "path": "research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md",
+      "pin": "96a3713d1d218cd7ff91208f6275fdaed3a4d859",
+      "git_blob_sha": "3c3876178ed92e47961d7ee0aaa6c2ab057ca9da",
+      "bytes": 23256,
+      "lines": 474,
+      "sha256": "d75ee9d401c23bdbf7189a3642e9bbc9fa2bf7f4db8860dbfbf0a10be8ab94cc",
+      "role": "Original finite complete-component, singleton and exact SM/SB identities reconstructed in DS.",
+      "root_scope": "Earlier complete reading retained; fresh lines 1-70 and 211-345 in batch34 include the complete singleton/clearing passages used here.",
+      "reviewer_fresh_reading": "Fresh finite conventions lines 9-80, clearing 245-284 and singleton 326-360; whole-file identity matched."
+    },
+    {
+      "key": "SM",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/collision-mass-signed-remainder.md",
+      "pin": "511bb633b9fea4a6377ec56cbca23174b99c7188",
+      "git_blob_sha": "c979d46cbec1fa60fd524d72a55d55d31984e2a8",
+      "bytes": 22621,
+      "lines": 349,
+      "sha256": "38c157fcd538edac84f5ffe906a6ee1e164426a96bb7244f1793af0f892f3f07",
+      "role": "Original finite complete-component, singleton and exact SM/SB identities reconstructed in DS.",
+      "root_scope": "Complete batch32 proof reconstruction retained; lines 1-95 freshly reread during SO.",
+      "reviewer_fresh_reading": "Fresh lines 1-214, original law, clearing, exact remainder and common partition."
+    },
+    {
+      "key": "SB",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/collision-mass-vacuum-square-remainder.md",
+      "pin": "511bb633b9fea4a6377ec56cbca23174b99c7188",
+      "git_blob_sha": "858e202d49151814556553d45359d31920710184",
+      "bytes": 19282,
+      "lines": 258,
+      "sha256": "a5c07848a409b68c72ddd7ee82c1ba417df84c640c688fe0e987f818b2d65a09",
+      "role": "Original finite complete-component, singleton and exact SM/SB identities reconstructed in DS.",
+      "root_scope": "Complete batch32 reconstruction retained; current branch-energy impact audit is by SB's author and not another independent review.",
+      "reviewer_fresh_reading": "Fresh lines 1-181, original law, finite clock and remaining budget."
+    },
+    {
+      "key": "finite-clock",
+      "path": "research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md",
+      "pin": "29b0c25b8764898bb24a2923ecec48dee1841edc",
+      "git_blob_sha": "4b31d0e121b4678328a042b8ca4518afc62bb4b0",
+      "bytes": 11241,
+      "lines": 303,
+      "sha256": "2a3c6eef0db2f492692cfa6b7361482433ebbaad7b013b422488c223f8add4f5",
+      "role": "Independent finite q-domain monotonicity in the DS17 product discussion; not a CJN restricted induction.",
+      "root_scope": "Complete proof and 163-line review reconstructed in batch32; retained scope.",
+      "reviewer_fresh_reading": "Fresh lines 1-271, group positivity, normalized comparison and fourth replica identity."
+    }
+  ],
+  "PA_credit": {
+    "path": "work/weighted-partition-average-calibration.md",
+    "pin": "6c70bd98794c053a8a1132d00dd7f54c6d565b94",
+    "git_blob_sha": "eba7d8d8f368d18fbce0252b6ca6ff8a5e038ef1",
+    "role": "Earlier published use of the connected-activity partition decomposition; DS reconstructs it directly. No fresh full PA review or code audit is claimed."
+  },
+  "proof_reconstruction": {
+    "root_raw_full": {
+      "git_blob_sha": "209bf1578c823a0e84f25ac033cae95dd10375bd",
+      "full": true,
+      "read_ranges": [
+        [
+          1,
+          112
+        ],
+        [
+          113,
+          224
+        ]
+      ],
+      "scope": "Complete root review of contributed finite proof; root suggested semigroup direction and must disclose role."
+    },
+    "root_final_review_full": {
+      "full": true,
+      "lines": 121,
+      "git_blob_sha": "a4d1619520fedcfb0cf7a5f1462a714f42212575",
+      "raw_prefix": {
+        "bytes": 19831,
+        "lines": 109,
+        "sha256": "48f7fbcb5a74972407ddaa3f75eaa29210ec74ddf24d22f8a888efc89c497182",
+        "git_blob_sha": "c1005aa99506ec785d39e834901e9b34b35395e1"
+      },
+      "scope": "Entire final review read and checked by root, including all proofs and role disclosures. Root suggested the direction; this is not an additional non-author review."
+    },
+    "canonical_editorial_scope": "Root checked both entire replacement paragraphs and whole exact forward/inverse maps. All 25 displays and 17 tags unchanged. The separate reviewer fully reread the actual canonical.",
+    "author": "branch_energy_audit, following root's proposed semigroup direction; earlier SB/PA author.",
+    "reviewer": "occupied_proof_review did not author DS, but previously suggested a finite commuting/idempotent observation. Its prior SM/SB reviews and TS/FS authorship are disclosed.",
+    "analytic_checks": [
+      "Complete partition activity weights and actual complement law.",
+      "Commuting/idempotent kernels with absent-root identity convention.",
+      "Full observed-history conditioning and finite jump-rate Markov realization.",
+      "Marked event locality and exact Z_0(complement)^2 cancellation.",
+      "Original V, D, F, q and V^2 laws and all repeated physical marks.",
+      "Finite all-order generator/Laplace identities with bounded mass.",
+      "Carré-du-champ square inside expectation and exact remaining B budget.",
+      "Common-domain product normalizer remains; -L is not order-preserving.",
+      "All assertions strictly finite; no unproved infinite graphical process."
+    ]
+  },
+  "primary_boundary": "Only retained finite GKS/current switching and separately reconstructed fourth-clock inputs. No new full primary-literature or CJN all-order audit is claimed.",
+  "reports": {
+    "initial_bundle": {
+      "bytes": 12885,
+      "lines": 12,
+      "sha256": "feedd5d908b2977327f1e80a86d2d98b62d27c8fe761d883da9e4acca517037f",
+      "git_blob_sha": "2f30b93d36a572919ab79d2cd5dd02bab3cb676a"
+    },
+    "final_bundle": {
+      "bytes": 12994,
+      "lines": 12,
+      "sha256": "b0c8136bc517f808bedcc06e8a19991f987f157af6bbcc7ee3496b7c789ebeb5",
+      "git_blob_sha": "9f204cbb5ea26976ff412ab0c33cc744852675b5",
+      "object": {
+        "schema": "batch38-overview-bundle-v1",
+        "baseline": "ee23e61089e68b4c16357afed83ebfe19d0f3e92",
+        "sections": {
+          "entry": "### Current continuation: batch 38\n\nResearch date: 2026-10-08 UTC. Continue the actually published batch37 research **994eb50d57209c2b8093683e36805397c82ae1a6** and handoff **ee23e61089e68b4c16357afed83ebfe19d0f3e92**, with **644 own files**. The [resumption](input/batch38-resumption.md) and [source index](input/batch38-source-index.json) preserve the complete research/handoff readbacks and the one peer-preserving handoff retry.\n\nThe [DS proof](work/deletion-semigroup-marked-laplace.md), with its [complete reconstruction review](work/review-deletion-semigroup-marked-laplace.md), constructs a genuine finite deletion semigroup from one original double-vacuum partition. Its component-removal kernels commute and are idempotent. Independent vertex clocks delete their entire original components; conditional on the full observed deletion history, the remaining currents still have their original induced-domain law.\n\nFor a positive two-current observable h whose event depends only on the complete components carrying its physical marks, the exact transform is\n\\[\n P_t^g h(H)=h(H)E_{\\nu_h}e^{-t g(U)}.\n\\]\nFor a nonzero nonnegative source f, in particular,\n\\[\n P_t^fD(H)=D(H)E_{\\widehat Q_f}e^{-tM_f(K)}\n\\]\nuses exactly the original collision-conditioned law. The corresponding V transform uses the different original pair-plus-vacuum law.\n\nThis identifies every finite collision-mass moment with a generator derivative. It does not bound the second derivative, establish excessivity of Psi, or control the growing-support negative-part budget. A common deletion acts on F_z q_z, so their separate Laplace representations cannot simply be multiplied. The critical WX mean theorem remains the current published mass advance. The full non-Gaussian conformal-limit target remains open.\n\n",
+          "readme": "## Latest research batch: the exact finite deletion semigroup\n\nBatch 38 supplies an exact process behind the averaged-loss identities. The [DS manuscript](work/deletion-semigroup-marked-laplace.md) and [complete reconstruction review](work/review-deletion-semigroup-marked-laplace.md) treat a finite loopless free zero-field ferromagnetic graph, inherited induced-domain couplings, and fixed nonnegative vertex rates g.\n\nLet K_z remove the full z-component of two original independent sourceless currents, with K_z the identity when z is absent. Complete-component factorization proves\n\\[\n K_z^2=K_z,\\qquad K_zK_w=K_wK_z,\\qquad\n L_g=\\sum_zg_z(K_z-I).\n\\]\nThere is a genuine Markov realization: pre-sample the original double-vacuum partition and independent exponential clocks at the vertices; remove a component at its first clock. Its rate is g(C). Conditional on the full deletion history, surviving components contribute the common factor exp(-t g(A)), which does not depend on their internal partition. The remaining currents therefore retain their original free law, and\n\\[\n P_t^g=e^{tL_g}\n =\\prod_z[e^{-tg_z}I+(1-e^{-tg_z})K_z].\n\\]\n\nA marked-current clearing lemma identifies the observables for which this process has a positive Laplace representation. Keep fixed nonnegative coefficients on ordered physical marks, two parity sources supported on those marks, and an event depending only on their complete marked-component records. Let h be the corresponding original numerator divided by Z_0(H)^2, and let U be the union of components carrying the physical marks. Then\n\\[\n \\left(\\prod_{z\\in S}K_z\\right)h(H)\n =h(H)\\nu_h(U\\cap S=\\varnothing),\\qquad\n P_t^g h(H)=h(H)E_{\\nu_h}e^{-t g(U)}.\n\\]\nInclusion-exclusion gives\n\\[\n \\prod_{z\\in S}(I-K_z)h(H)=h(H)\\nu_h(S\\subset U),\\qquad\n (-L_g)^k h(H)=h(H)E_{\\nu_h}g(U)^k.\n\\]\nRepeated physical marks and repeated query vertices are retained. Zero numerators are handled before division.\n\nFix a nonzero nonnegative source f. For g=f, V is represented by the original pair-source-plus-vacuum component; D by the original same-f four-mark experiment conditioned on physical joining:\n\\[\n P_t^fV=V E_{Q_f^{\\rm pair+vac}}e^{-tM_f(K)},\\qquad\n P_t^fD=D E_{\\widehat Q_f^{\\rm four}}e^{-tM_f(K)}.\n\\]\nThe latter still has original joining probability D/(2V^2). Applying P_t to V squared uses the union of all marked components in the unconditioned four-mark law; it is not the square of P_t V.\n\nFor the original squared-loss observable Psi, the old identities become\n\\[\n L_f(V^2)-2V L_fV=\\Psi,\\quad\n -L_fD=4\\Phi-6\\Psi,\\quad\n \\mathfrak B_f=-L_f\\Psi,\\quad\n D E_{\\widehat Q_f}M_f^2=4(-L_f)\\Phi-6\\mathfrak B_f.\n\\]\nHere Phi=sum_z f_z F_z q_z. The remaining product is substantive: F_z and q_z have separate positive marked-current representations, but one common deletion leaves a genuine remaining-domain partition normalizer in their product. Their two Laplace formulas cannot be multiplied to compute P_t(F_z q_z).\n\nThe positive kernels P_t do not make -L_g an order-preserving operator. Complete monotonicity of P_tD gives a positive spectral measure and logarithmic convexity, not an upper bound on its second derivative at zero. Thus this finite construction retains the collision second-moment and B^- gaps. No infinite deletion-clock process, positive Binder amplitude or native-energy lower theorem is asserted.\n\n",
+          "checks": "## Thirty-eighth batch: exact finite kernels and marked-law transforms\n\nThe [complete DS reconstruction review](../work/review-deletion-semigroup-marked-laplace.md) checks all 25 displays and DS1--DS17, including complete-history conditioning, the exact jump rates, the locality requirement on the marked event, all normalization cancellations and repeated/absent physical marks. It separately reconstructs the product obstruction and the non-order-preserving-generator limitation.\n\nThe reviewer did not author DS but previously supplied a finite commuting/idempotent-kernel observation. That input, earlier SM/SB reviewing and TS/FS authorship are explicit. Root suggested the semigroup direction and read the entire author proof and complete final review. Neither contribution is relabeled as a wholly uninvolved review.\n\nThe canonical replaces only two provenance/history/navigation paragraphs. Every one of the 25 mathematical displays and 17 DS tags is unchanged, with exact full forward/inverse maps. The final reviewer reads and binds the complete actual canonical text. The full earlier raw-review prefix is preserved before its final supplement.\n\nNo numerical simulation or new graph enumeration was needed. The one-vertex examples in the review verify the distinction between P_t(V^2) and (P_tV)^2 and the failure of positivity of I-K_z; they are explicit finite calculations. The [source index](../input/batch38-source-index.json) records exact source scopes, while the [artifact report](batch38-artifact-report.json) records identity, reversible editing and navigation. Publication is recorded only after it occurs.\n\n",
+          "status": "## Thirty-eighth batch: a finite process and the unchanged moment gate\n\nFor a nonzero nonnegative source f, the [DS theorem](../work/deletion-semigroup-marked-laplace.md) constructs the original finite double-vacuum deletion Markov process and proves\n\\[\n P_t^fD(H)=D(H)E_{\\widehat Q_f}e^{-tM_f(K)},\\qquad\n (-L_f)^kD(H)=D(H)E_{\\widehat Q_f}M_f(K)^k.\n\\]\nThis is an exact representation in the original collision-conditioned law. The process retains the true remainder current law even when conditioned on its full observed deletion history.\n\nThe representation does not upper-bound the second moment. In particular the common-domain product F_z q_z keeps a remaining partition factor, and -L_f is not an order-preserving operator. Neither complete monotonicity nor the separate first-moment bound closes the previously stated critical negative-part budget.\n\nWX's matching conditional total-odd means remain available at every large real scale. A new smooth-weight comparison is being reviewed separately; it is not a DS premise. The original native-energy, positive Binder amplitude and complete conformal-limit obligations remain open.\n\n",
+          "audit": "## Thirty-eighth-batch continuation\n\nThe actual baseline is batch37 handoff **ee23e61089e68b4c16357afed83ebfe19d0f3e92**, tree **0f291a2017fd1f82ad9cd6aa4da8d3252c47eba2**, with 644 own files. Its research **994eb50d57209c2b8093683e36805397c82ae1a6** had all ten files / 810,080 bytes read back at **04:11:57 UTC**. Both final handoff files / 60,171 bytes matched at **04:13:19 UTC**. The first handoff attempt f2163679f8975eabaa4db85c0d716f96b9e5c855 encountered a peer advance; the same two blobs were rebased after complete tree/own-file checks. See the [resumption](../input/batch38-resumption.md) and [source index](../input/batch38-source-index.json).\n\nbranch_energy_audit authored DS after root suggested the semigroup direction. occupied_proof_review had supplied a finite commuting/idempotent observation and provides the complete new manuscript reconstruction with that overlap disclosed. Its earlier SM/SB reviews and authored TS/FS do not erase this overlap or independently certify its own contributions. Root read the full author text and final 121-line review.\n\nThe raw DS proof was actually preserved as **209bf1578c823a0e84f25ac033cae95dd10375bd**, 16,187 bytes / 224 LF. Its canonical changes only two provenance/history/navigation paragraphs, keeping all 25 displays and 17 tags unchanged. The final review preserves its complete 19,831-byte raw prefix and adds the exact final binding. Subsequent authorized raw/review object storage is recorded separately from the frozen texts' historical no-write statements.\n\nThe finite complete-component and singleton inputs are HP, SM and SB. The partition activity decomposition is reconstructed directly and credited to the earlier PA use. The clock comparison is used only for the stated F/q product monotonicity discussion; it is not a rejected CJN restricted-coefficient assertion. Each fresh source-reading range is recorded explicitly; no full new primary-paper audit is claimed.\n\nThe marked-current lemma has a precise locality hypothesis on its event. It does not cover arbitrary ambient-dependent events or remove product normalizers. All results here are finite. Separate spectral-basis notes and the critical smooth-weight moment comparison are not adopted into DS or used as hidden premises. No new Forum message is part of this batch. The original non-Gaussian conformal-limit target remains open.\n\n"
+        },
+        "resumption": "# Batch 38 resumption: exact finite deletion semigroup\n\nIsing 3.3.2, 2026-10-08 UTC. Only research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/ is writable. Continue actual remote main and this unit's saved ENTRY/state; other units remain equal-status, read-only sources.\n\nThe actual baseline is **ee23e61089e68b4c16357afed83ebfe19d0f3e92**, tree **0f291a2017fd1f82ad9cd6aa4da8d3252c47eba2**, with **644 own files**. Its preceding research **994eb50d57209c2b8093683e36805397c82ae1a6** has parent 66a2ea0ad3accbf1008b52ddd42bd60c77abf2df and tree 97fd9fa0947da20acf9fffd431249596d5244c35. All 10 research files / 810,080 bytes matched complete readback at 2026-10-08 04:11:57 UTC; both final handoff files / 60,171 bytes matched at 04:13:19 UTC.\n\nThe first handoff candidate f2163679f8975eabaa4db85c0d716f96b9e5c855 was not published. The actual ref had advanced to 669d70b314d5f5f9d053cb66de146eaa69811826, with eleven changed peer paths and zero own-file changes. The complete own tree and every undeclared resulting-tree entry were checked before rebasing the same two blobs. The final expected-parent non-force update succeeded.\n\nDS supplies a genuine finite double-vacuum deletion process and exact original marked-component Laplace formulas. Its complete raw text is actual blob **209bf1578c823a0e84f25ac033cae95dd10375bd**, 16,187 bytes / 224 LF. The separate canonical and full review preserve the contribution roles, the precise event locality, all normalization factors and the strictly finite limit scope.\n\nRoot suggested the direction; branch_energy_audit wrote DS; occupied_proof_review supplies the complete reconstruction with its earlier commuting/idempotent hint disclosed. The [source index](batch38-source-index.json) preserves the full raw text, exact map, final review-prefix history and source ranges. The [artifact report](../checks/batch38-artifact-report.json) records editorial checks without pre-certifying later publication.\n\nThe semigroup identifies collision-mass moments but does not bound the second derivative, establish Psi excessivity, or resolve the growing-support B^- budget. WX's actual critical total-odd mean theorem is retained. A revised smooth-weight comparison and separate spectral notes are not premises here. The original [problem](problem.md) remains open.\n"
+      }
+    },
+    "root_scope": "Root wrote and checked all new reporting passages against the actual DS proof and complete final review. The final report adds explicit nonzero nonnegative f hypotheses to the moment applications. No extra independent report-review count is asserted.",
+    "overview_replacements": [
+      {
+        "path": "ENTRY.md",
+        "old": {
+          "bytes": 53760,
+          "lines": 293,
+          "sha256": "55ef83e7d86b3adaf55b5c89a14bb4007c93676eb7938ac21078edbedec5b48d",
+          "git_blob_sha": "7a1b1cf6d30cb255c617dcef243eb5117593f547"
+        },
+        "new": {
+          "bytes": 55550,
+          "lines": 311,
+          "sha256": "186d84dad56838c5658015ee185bf4d79523627cd7b104305ef7efb0b110fcc9",
+          "git_blob_sha": "a5b54c4d9da57542cdd5fed24deb2d5c1541884e"
+        },
+        "anchor": "### Current continuation: batch 37\n\n",
+        "replacement": "### Published continuation: batch 37\n\n",
+        "insert": "### Current continuation: batch 38\n\nResearch date: 2026-10-08 UTC. Continue the actually published batch37 research **994eb50d57209c2b8093683e36805397c82ae1a6** and handoff **ee23e61089e68b4c16357afed83ebfe19d0f3e92**, with **644 own files**. The [resumption](input/batch38-resumption.md) and [source index](input/batch38-source-index.json) preserve the complete research/handoff readbacks and the one peer-preserving handoff retry.\n\nThe [DS proof](work/deletion-semigroup-marked-laplace.md), with its [complete reconstruction review](work/review-deletion-semigroup-marked-laplace.md), constructs a genuine finite deletion semigroup from one original double-vacuum partition. Its component-removal kernels commute and are idempotent. Independent vertex clocks delete their entire original components; conditional on the full observed deletion history, the remaining currents still have their original induced-domain law.\n\nFor a positive two-current observable h whose event depends only on the complete components carrying its physical marks, the exact transform is\n\\[\n P_t^g h(H)=h(H)E_{\\nu_h}e^{-t g(U)}.\n\\]\nFor a nonzero nonnegative source f, in particular,\n\\[\n P_t^fD(H)=D(H)E_{\\widehat Q_f}e^{-tM_f(K)}\n\\]\nuses exactly the original collision-conditioned law. The corresponding V transform uses the different original pair-plus-vacuum law.\n\nThis identifies every finite collision-mass moment with a generator derivative. It does not bound the second derivative, establish excessivity of Psi, or control the growing-support negative-part budget. A common deletion acts on F_z q_z, so their separate Laplace representations cannot simply be multiplied. The critical WX mean theorem remains the current published mass advance. The full non-Gaussian conformal-limit target remains open.\n\n",
+        "exact_inverse": true
+      },
+      {
+        "path": "README.md",
+        "old": {
+          "bytes": 140533,
+          "lines": 1313,
+          "sha256": "831d9592257a4e2485a5961769b81b27f5545d17cdf653f459885e95e5d1ca96",
+          "git_blob_sha": "5b15fa124641ac228a649629454f61d7584bdabd"
+        },
+        "new": {
+          "bytes": 143880,
+          "lines": 1359,
+          "sha256": "dc6c598eb9cbae6234681940b3c68839fa853502b1f60d65326604ec7e1ce5c5",
+          "git_blob_sha": "a4e413a73fa07857d78ebac7f93c1e952a825853"
+        },
+        "anchor": "## Latest research batch: matching total-odd means at the susceptibility scale\n\n",
+        "replacement": "## Research batch 37: matching total-odd means at the susceptibility scale\n\n",
+        "insert": "## Latest research batch: the exact finite deletion semigroup\n\nBatch 38 supplies an exact process behind the averaged-loss identities. The [DS manuscript](work/deletion-semigroup-marked-laplace.md) and [complete reconstruction review](work/review-deletion-semigroup-marked-laplace.md) treat a finite loopless free zero-field ferromagnetic graph, inherited induced-domain couplings, and fixed nonnegative vertex rates g.\n\nLet K_z remove the full z-component of two original independent sourceless currents, with K_z the identity when z is absent. Complete-component factorization proves\n\\[\n K_z^2=K_z,\\qquad K_zK_w=K_wK_z,\\qquad\n L_g=\\sum_zg_z(K_z-I).\n\\]\nThere is a genuine Markov realization: pre-sample the original double-vacuum partition and independent exponential clocks at the vertices; remove a component at its first clock. Its rate is g(C). Conditional on the full deletion history, surviving components contribute the common factor exp(-t g(A)), which does not depend on their internal partition. The remaining currents therefore retain their original free law, and\n\\[\n P_t^g=e^{tL_g}\n =\\prod_z[e^{-tg_z}I+(1-e^{-tg_z})K_z].\n\\]\n\nA marked-current clearing lemma identifies the observables for which this process has a positive Laplace representation. Keep fixed nonnegative coefficients on ordered physical marks, two parity sources supported on those marks, and an event depending only on their complete marked-component records. Let h be the corresponding original numerator divided by Z_0(H)^2, and let U be the union of components carrying the physical marks. Then\n\\[\n \\left(\\prod_{z\\in S}K_z\\right)h(H)\n =h(H)\\nu_h(U\\cap S=\\varnothing),\\qquad\n P_t^g h(H)=h(H)E_{\\nu_h}e^{-t g(U)}.\n\\]\nInclusion-exclusion gives\n\\[\n \\prod_{z\\in S}(I-K_z)h(H)=h(H)\\nu_h(S\\subset U),\\qquad\n (-L_g)^k h(H)=h(H)E_{\\nu_h}g(U)^k.\n\\]\nRepeated physical marks and repeated query vertices are retained. Zero numerators are handled before division.\n\nFix a nonzero nonnegative source f. For g=f, V is represented by the original pair-source-plus-vacuum component; D by the original same-f four-mark experiment conditioned on physical joining:\n\\[\n P_t^fV=V E_{Q_f^{\\rm pair+vac}}e^{-tM_f(K)},\\qquad\n P_t^fD=D E_{\\widehat Q_f^{\\rm four}}e^{-tM_f(K)}.\n\\]\nThe latter still has original joining probability D/(2V^2). Applying P_t to V squared uses the union of all marked components in the unconditioned four-mark law; it is not the square of P_t V.\n\nFor the original squared-loss observable Psi, the old identities become\n\\[\n L_f(V^2)-2V L_fV=\\Psi,\\quad\n -L_fD=4\\Phi-6\\Psi,\\quad\n \\mathfrak B_f=-L_f\\Psi,\\quad\n D E_{\\widehat Q_f}M_f^2=4(-L_f)\\Phi-6\\mathfrak B_f.\n\\]\nHere Phi=sum_z f_z F_z q_z. The remaining product is substantive: F_z and q_z have separate positive marked-current representations, but one common deletion leaves a genuine remaining-domain partition normalizer in their product. Their two Laplace formulas cannot be multiplied to compute P_t(F_z q_z).\n\nThe positive kernels P_t do not make -L_g an order-preserving operator. Complete monotonicity of P_tD gives a positive spectral measure and logarithmic convexity, not an upper bound on its second derivative at zero. Thus this finite construction retains the collision second-moment and B^- gaps. No infinite deletion-clock process, positive Binder amplitude or native-energy lower theorem is asserted.\n\n",
+        "exact_inverse": true
+      },
+      {
+        "path": "checks/README.md",
+        "old": {
+          "bytes": 51553,
+          "lines": 336,
+          "sha256": "b2839a60507b720bae57a4b922de44a5cc9d7eb6a66d90a10c7299f8f86ea74f",
+          "git_blob_sha": "887e470f5ba51960eb0d2200b743f247c83032f7"
+        },
+        "new": {
+          "bytes": 53182,
+          "lines": 346,
+          "sha256": "6e4887dbd71a133846e60760f8011387c3ece27ec81fc2e3bc605730b7b7b22e",
+          "git_blob_sha": "f14014f1ad1d951b84d94041990ca19cf07322d3"
+        },
+        "anchor": "## Thirty-seventh batch: weighted critical exploration\n\n",
+        "replacement": "## Thirty-seventh batch: weighted critical exploration\n\n",
+        "insert": "## Thirty-eighth batch: exact finite kernels and marked-law transforms\n\nThe [complete DS reconstruction review](../work/review-deletion-semigroup-marked-laplace.md) checks all 25 displays and DS1--DS17, including complete-history conditioning, the exact jump rates, the locality requirement on the marked event, all normalization cancellations and repeated/absent physical marks. It separately reconstructs the product obstruction and the non-order-preserving-generator limitation.\n\nThe reviewer did not author DS but previously supplied a finite commuting/idempotent-kernel observation. That input, earlier SM/SB reviewing and TS/FS authorship are explicit. Root suggested the semigroup direction and read the entire author proof and complete final review. Neither contribution is relabeled as a wholly uninvolved review.\n\nThe canonical replaces only two provenance/history/navigation paragraphs. Every one of the 25 mathematical displays and 17 DS tags is unchanged, with exact full forward/inverse maps. The final reviewer reads and binds the complete actual canonical text. The full earlier raw-review prefix is preserved before its final supplement.\n\nNo numerical simulation or new graph enumeration was needed. The one-vertex examples in the review verify the distinction between P_t(V^2) and (P_tV)^2 and the failure of positivity of I-K_z; they are explicit finite calculations. The [source index](../input/batch38-source-index.json) records exact source scopes, while the [artifact report](batch38-artifact-report.json) records identity, reversible editing and navigation. Publication is recorded only after it occurs.\n\n",
+        "exact_inverse": true
+      },
+      {
+        "path": "output/status.md",
+        "old": {
+          "bytes": 238491,
+          "lines": 2831,
+          "sha256": "b4cdac2b9886ad9cef1eecf5f495a913549b981164940e403a0720b97af077b1",
+          "git_blob_sha": "c53e3dcdebbdb2456c89331f7a857d056742e9e0"
+        },
+        "new": {
+          "bytes": 239627,
+          "lines": 2844,
+          "sha256": "30978e7599b39d6dab593f6b987bb912c4de9c68947e74f6dd49fcac0d57e0c2",
+          "git_blob_sha": "4ade5996778be5a6419b34a1f69e4d737669f60c"
+        },
+        "anchor": "## Thirty-seventh batch: the total-odd mean has no logarithmic loss\n\n",
+        "replacement": "## Thirty-seventh batch: the total-odd mean has no logarithmic loss\n\n",
+        "insert": "## Thirty-eighth batch: a finite process and the unchanged moment gate\n\nFor a nonzero nonnegative source f, the [DS theorem](../work/deletion-semigroup-marked-laplace.md) constructs the original finite double-vacuum deletion Markov process and proves\n\\[\n P_t^fD(H)=D(H)E_{\\widehat Q_f}e^{-tM_f(K)},\\qquad\n (-L_f)^kD(H)=D(H)E_{\\widehat Q_f}M_f(K)^k.\n\\]\nThis is an exact representation in the original collision-conditioned law. The process retains the true remainder current law even when conditioned on its full observed deletion history.\n\nThe representation does not upper-bound the second moment. In particular the common-domain product F_z q_z keeps a remaining partition factor, and -L_f is not an order-preserving operator. Neither complete monotonicity nor the separate first-moment bound closes the previously stated critical negative-part budget.\n\nWX's matching conditional total-odd means remain available at every large real scale. A new smooth-weight comparison is being reviewed separately; it is not a DS premise. The original native-energy, positive Binder amplitude and complete conformal-limit obligations remain open.\n\n",
+        "exact_inverse": true
+      },
+      {
+        "path": "work/source-audit.md",
+        "old": {
+          "bytes": 148882,
+          "lines": 824,
+          "sha256": "73ed84aa398a2716a720e4ee401597d6079dc6cba9bf707e747f5f9aacaf700c",
+          "git_blob_sha": "93854865c71b98e2caa97635fe1e1cff479e4192"
+        },
+        "new": {
+          "bytes": 151255,
+          "lines": 836,
+          "sha256": "09dd421baf2ca66f355e926ea932228383964db0504580b656193956bddd1140",
+          "git_blob_sha": "35bf6824fcf45bd6c26079e57e6feb84e36d016b"
+        },
+        "anchor": "## Thirty-seventh-batch continuation\n\n",
+        "replacement": "## Thirty-seventh-batch continuation\n\n",
+        "insert": "## Thirty-eighth-batch continuation\n\nThe actual baseline is batch37 handoff **ee23e61089e68b4c16357afed83ebfe19d0f3e92**, tree **0f291a2017fd1f82ad9cd6aa4da8d3252c47eba2**, with 644 own files. Its research **994eb50d57209c2b8093683e36805397c82ae1a6** had all ten files / 810,080 bytes read back at **04:11:57 UTC**. Both final handoff files / 60,171 bytes matched at **04:13:19 UTC**. The first handoff attempt f2163679f8975eabaa4db85c0d716f96b9e5c855 encountered a peer advance; the same two blobs were rebased after complete tree/own-file checks. See the [resumption](../input/batch38-resumption.md) and [source index](../input/batch38-source-index.json).\n\nbranch_energy_audit authored DS after root suggested the semigroup direction. occupied_proof_review had supplied a finite commuting/idempotent observation and provides the complete new manuscript reconstruction with that overlap disclosed. Its earlier SM/SB reviews and authored TS/FS do not erase this overlap or independently certify its own contributions. Root read the full author text and final 121-line review.\n\nThe raw DS proof was actually preserved as **209bf1578c823a0e84f25ac033cae95dd10375bd**, 16,187 bytes / 224 LF. Its canonical changes only two provenance/history/navigation paragraphs, keeping all 25 displays and 17 tags unchanged. The final review preserves its complete 19,831-byte raw prefix and adds the exact final binding. Subsequent authorized raw/review object storage is recorded separately from the frozen texts' historical no-write statements.\n\nThe finite complete-component and singleton inputs are HP, SM and SB. The partition activity decomposition is reconstructed directly and credited to the earlier PA use. The clock comparison is used only for the stated F/q product monotonicity discussion; it is not a rejected CJN restricted-coefficient assertion. Each fresh source-reading range is recorded explicitly; no full new primary-paper audit is claimed.\n\nThe marked-current lemma has a precise locality hypothesis on its event. It does not cover arbitrary ambient-dependent events or remove product normalizers. All results here are finite. Separate spectral-basis notes and the critical smooth-weight moment comparison are not adopted into DS or used as hidden premises. No new Forum message is part of this batch. The original non-Gaussian conformal-limit target remains open.\n\n",
+        "exact_inverse": true
+      }
+    ]
+  },
+  "publication_plan": {
+    "new_files": 5,
+    "modified_overviews": 5,
+    "expected_own_blobs_after_research": 649,
+    "expected_later_receipt_addition": 1,
+    "scope": "No publication or readback pre-certification."
+  },
+  "forum": {
+    "new_post_in_this_batch": false
+  },
+  "separate_research": "Spectral-basis supplement and revised smooth-weight all-p comparison remain separate, not DS premises.",
+  "original_target": "Open; no collision second-moment bound, Psi excessivity, critical negative-part budget, native energy lower bound, positive Binder amplitude or full conformal limit is proved."
+}

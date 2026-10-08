@@ -1,0 +1,163 @@
+{
+  "schema": "batch38-publication-v1",
+  "unit": "Ising 3.3.2",
+  "repository": "ACACIA0047/ising-model",
+  "scope": "Actual research publication and completed full readback; this receipt does not pre-certify its own later handoff commit.",
+  "research": {
+    "commit": "dc2f081faeb40e8d6db2e76f7d93ebbe9a9bde34",
+    "parent": "ee23e61089e68b4c16357afed83ebfe19d0f3e92",
+    "tree": "2f90864ba6fe0b7262cd0e45b9c9e5ec8dbb5c3c",
+    "own_files": 649
+  },
+  "baseline": {
+    "commit": "ee23e61089e68b4c16357afed83ebfe19d0f3e92",
+    "tree": "0f291a2017fd1f82ad9cd6aa4da8d3252c47eba2",
+    "own_files": 644
+  },
+  "candidate_manifest": {
+    "bytes": 2913,
+    "lines": 87,
+    "sha256": "22eef7f5539110dedaa1c3c3c571e70cf61cc9df05aa583f21e64a0fabf999bb",
+    "git_blob_sha": "51260f193ba10b39f60f707ecc7a9bdcd264ff38"
+  },
+  "source_index": {
+    "bytes": 64402,
+    "lines": 498,
+    "sha256": "9afd526899ba9a09d50396a9645b827f628d7dbbb4ed01e2e34e7098aeb9afa2",
+    "git_blob_sha": "22f598efadaf939ab5bb429cb7629c93bd228ce4"
+  },
+  "artifact_report": {
+    "bytes": 13808,
+    "lines": 305,
+    "sha256": "ddb9aa70d4f00dd0d8e16b45c256ac09f5a290e4388d7f3d6fdb9970fa11a0b4",
+    "git_blob_sha": "7718a04961360e90dc091812f4f6790840851658"
+  },
+  "complete_tree_verification": {
+    "base_tree": "0f291a2017fd1f82ad9cd6aa4da8d3252c47eba2",
+    "new_tree": "2f90864ba6fe0b7262cd0e45b9c9e5ec8dbb5c3c",
+    "before_entries": 3532,
+    "after_entries": 3537,
+    "unchanged_entries": 3521,
+    "allowed_ancestor_changes": [
+      "research",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/checks",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/output",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work"
+    ],
+    "new_files": 5,
+    "modified_files": 5,
+    "deleted_files": 0,
+    "own_files": 649,
+    "all_undeclared_preserved": true
+  },
+  "readback": {
+    "commit": "dc2f081faeb40e8d6db2e76f7d93ebbe9a9bde34",
+    "completion_utc": "2026-10-08 04:25:09 UTC",
+    "files": [
+      {
+        "path": "ENTRY.md",
+        "bytes": 55550,
+        "lines": 311,
+        "sha256": "186d84dad56838c5658015ee185bf4d79523627cd7b104305ef7efb0b110fcc9",
+        "git_blob_sha": "a5b54c4d9da57542cdd5fed24deb2d5c1541884e",
+        "server_sha": "a5b54c4d9da57542cdd5fed24deb2d5c1541884e",
+        "full_text_match": true
+      },
+      {
+        "path": "README.md",
+        "bytes": 143880,
+        "lines": 1359,
+        "sha256": "dc6c598eb9cbae6234681940b3c68839fa853502b1f60d65326604ec7e1ce5c5",
+        "git_blob_sha": "a4e413a73fa07857d78ebac7f93c1e952a825853",
+        "server_sha": "a4e413a73fa07857d78ebac7f93c1e952a825853",
+        "full_text_match": true
+      },
+      {
+        "path": "checks/README.md",
+        "bytes": 53182,
+        "lines": 346,
+        "sha256": "6e4887dbd71a133846e60760f8011387c3ece27ec81fc2e3bc605730b7b7b22e",
+        "git_blob_sha": "f14014f1ad1d951b84d94041990ca19cf07322d3",
+        "server_sha": "f14014f1ad1d951b84d94041990ca19cf07322d3",
+        "full_text_match": true
+      },
+      {
+        "path": "output/status.md",
+        "bytes": 239627,
+        "lines": 2844,
+        "sha256": "30978e7599b39d6dab593f6b987bb912c4de9c68947e74f6dd49fcac0d57e0c2",
+        "git_blob_sha": "4ade5996778be5a6419b34a1f69e4d737669f60c",
+        "server_sha": "4ade5996778be5a6419b34a1f69e4d737669f60c",
+        "full_text_match": true
+      },
+      {
+        "path": "work/source-audit.md",
+        "bytes": 151255,
+        "lines": 836,
+        "sha256": "09dd421baf2ca66f355e926ea932228383964db0504580b656193956bddd1140",
+        "git_blob_sha": "35bf6824fcf45bd6c26079e57e6feb84e36d016b",
+        "server_sha": "35bf6824fcf45bd6c26079e57e6feb84e36d016b",
+        "full_text_match": true
+      },
+      {
+        "path": "work/deletion-semigroup-marked-laplace.md",
+        "bytes": 16882,
+        "lines": 224,
+        "sha256": "b6c5cf10a7515a1ff9e4123d78072e1807ff7f881ecddd81510896fd65acd9d9",
+        "git_blob_sha": "03b4ffb22d40dee49adbe1887dd4b42f6bd1462d",
+        "server_sha": "03b4ffb22d40dee49adbe1887dd4b42f6bd1462d",
+        "full_text_match": true
+      },
+      {
+        "path": "work/review-deletion-semigroup-marked-laplace.md",
+        "bytes": 22448,
+        "lines": 121,
+        "sha256": "71fae82ac2b0eda2cb5bf98b192e73c2262f50df4309acd46a888b3083272127",
+        "git_blob_sha": "a4d1619520fedcfb0cf7a5f1462a714f42212575",
+        "server_sha": "a4d1619520fedcfb0cf7a5f1462a714f42212575",
+        "full_text_match": true
+      },
+      {
+        "path": "input/batch38-resumption.md",
+        "bytes": 2317,
+        "lines": 13,
+        "sha256": "95816183e5cb4ed59bb438d75f751fb769f65cf69c12be66d863f433285135d7",
+        "git_blob_sha": "63be9d463995448989be325b5b7f6065a48e7a58",
+        "server_sha": "63be9d463995448989be325b5b7f6065a48e7a58",
+        "full_text_match": true
+      },
+      {
+        "path": "input/batch38-source-index.json",
+        "bytes": 64402,
+        "lines": 498,
+        "sha256": "9afd526899ba9a09d50396a9645b827f628d7dbbb4ed01e2e34e7098aeb9afa2",
+        "git_blob_sha": "22f598efadaf939ab5bb429cb7629c93bd228ce4",
+        "server_sha": "22f598efadaf939ab5bb429cb7629c93bd228ce4",
+        "full_text_match": true
+      },
+      {
+        "path": "checks/batch38-artifact-report.json",
+        "bytes": 13808,
+        "lines": 305,
+        "sha256": "ddb9aa70d4f00dd0d8e16b45c256ac09f5a290e4388d7f3d6fdb9970fa11a0b4",
+        "git_blob_sha": "7718a04961360e90dc091812f4f6790840851658",
+        "server_sha": "7718a04961360e90dc091812f4f6790840851658",
+        "full_text_match": true
+      }
+    ],
+    "file_count": 10,
+    "total_bytes": 763351,
+    "all_full_text_match": true
+  },
+  "unpublished_attempts": [],
+  "peer_drift_during_research_publication": {
+    "detected": false,
+    "actual_parent_equals_baseline": true
+  },
+  "forum": {
+    "new_post_in_this_batch": false
+  },
+  "original_target": "Open; finite marked Laplace/generator identities do not establish the remaining critical second-moment budget."
+}

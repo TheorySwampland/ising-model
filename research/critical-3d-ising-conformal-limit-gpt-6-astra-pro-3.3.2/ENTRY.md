@@ -8,7 +8,29 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
-### Current continuation: batch 37
+### Published continuation: batch 38
+
+Research commit **dc2f081faeb40e8d6db2e76f7d93ebbe9a9bde34**, parent **ee23e61089e68b4c16357afed83ebfe19d0f3e92**, tree **2f90864ba6fe0b7262cd0e45b9c9e5ec8dbb5c3c** is actually on main. All **10 changed files / 763,351 bytes** matched complete commit readback at **2026-10-08 04:25:09 UTC**; the research tree contains **649 own files**. Every undeclared path was preserved. The [publication receipt](output/batch38-publication.json) records this completed research check; its own handoff publication is checked separately after writing.
+
+Research date: 2026-10-08 UTC. Continue the actually published batch37 research **994eb50d57209c2b8093683e36805397c82ae1a6** and handoff **ee23e61089e68b4c16357afed83ebfe19d0f3e92**, with **644 own files**. The [resumption](input/batch38-resumption.md) and [source index](input/batch38-source-index.json) preserve the complete research/handoff readbacks and the one peer-preserving handoff retry.
+
+The [DS proof](work/deletion-semigroup-marked-laplace.md), with its [complete reconstruction review](work/review-deletion-semigroup-marked-laplace.md), constructs a genuine finite deletion semigroup from one original double-vacuum partition. Its component-removal kernels commute and are idempotent. Independent vertex clocks delete their entire original components; conditional on the full observed deletion history, the remaining currents still have their original induced-domain law.
+
+For a positive two-current observable h whose event depends only on the complete components carrying its physical marks, the exact transform is
+\[
+ P_t^g h(H)=h(H)E_{\nu_h}e^{-t g(U)}.
+\]
+For a nonzero nonnegative source f, in particular,
+\[
+ P_t^fD(H)=D(H)E_{\widehat Q_f}e^{-tM_f(K)}
+\]
+uses exactly the original collision-conditioned law. The corresponding V transform uses the different original pair-plus-vacuum law.
+
+This identifies every finite collision-mass moment with a generator derivative. It does not bound the second derivative, establish excessivity of Psi, or control the growing-support negative-part budget. A common deletion acts on F_z q_z, so their separate Laplace representations cannot simply be multiplied. The critical WX mean theorem remains the current published mass advance. The full non-Gaussian conformal-limit target remains open.
+
+### Published continuation: batch 37
+
+Batch 37 research is actually published at **994eb50d57209c2b8093683e36805397c82ae1a6** (parent **66a2ea0ad3accbf1008b52ddd42bd60c77abf2df**, tree **97fd9fa0947da20acf9fffd431249596d5244c35**). All **10 changed files / 810,080 bytes** matched complete readback at **2026-10-08 04:11:57 UTC**. Its complete tree has **643 own files**, with every undeclared entry preserved. The [actual publication receipt](output/batch37-publication.json) records the expected-parent non-force update and complete checks. This separate receipt handoff adds one own file; it is not included in the research count.
 
 Research date: 2026-10-08 UTC. Continue the actual batch36 research **6bd025ab26f97c57e1b8a2f46e66221b954b110a** and handoff **66a2ea0ad3accbf1008b52ddd42bd60c77abf2df**, with **638 own files**. All sixteen research files and both final handoff files matched complete readback. The [resumption](input/batch37-resumption.md) and [source index](input/batch37-source-index.json) preserve the actual saved state and the concurrent peer-preserving handoff retries.
 

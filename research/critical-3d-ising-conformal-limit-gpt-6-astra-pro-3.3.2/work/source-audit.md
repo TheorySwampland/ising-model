@@ -2,6 +2,18 @@
 
 Audit date: 2026-10-06. Repository snapshot: **f0b3f4bdf6165b10c6b543626709258e0f2dc13d**. Existing research units were read only. This report is an input audit, not a certification of every inherited proof or a solution of the original problem.
 
+## Thirty-eighth-batch continuation
+
+The actual baseline is batch37 handoff **ee23e61089e68b4c16357afed83ebfe19d0f3e92**, tree **0f291a2017fd1f82ad9cd6aa4da8d3252c47eba2**, with 644 own files. Its research **994eb50d57209c2b8093683e36805397c82ae1a6** had all ten files / 810,080 bytes read back at **04:11:57 UTC**. Both final handoff files / 60,171 bytes matched at **04:13:19 UTC**. The first handoff attempt f2163679f8975eabaa4db85c0d716f96b9e5c855 encountered a peer advance; the same two blobs were rebased after complete tree/own-file checks. See the [resumption](../input/batch38-resumption.md) and [source index](../input/batch38-source-index.json).
+
+branch_energy_audit authored DS after root suggested the semigroup direction. occupied_proof_review had supplied a finite commuting/idempotent observation and provides the complete new manuscript reconstruction with that overlap disclosed. Its earlier SM/SB reviews and authored TS/FS do not erase this overlap or independently certify its own contributions. Root read the full author text and final 121-line review.
+
+The raw DS proof was actually preserved as **209bf1578c823a0e84f25ac033cae95dd10375bd**, 16,187 bytes / 224 LF. Its canonical changes only two provenance/history/navigation paragraphs, keeping all 25 displays and 17 tags unchanged. The final review preserves its complete 19,831-byte raw prefix and adds the exact final binding. Subsequent authorized raw/review object storage is recorded separately from the frozen texts' historical no-write statements.
+
+The finite complete-component and singleton inputs are HP, SM and SB. The partition activity decomposition is reconstructed directly and credited to the earlier PA use. The clock comparison is used only for the stated F/q product monotonicity discussion; it is not a rejected CJN restricted-coefficient assertion. Each fresh source-reading range is recorded explicitly; no full new primary-paper audit is claimed.
+
+The marked-current lemma has a precise locality hypothesis on its event. It does not cover arbitrary ambient-dependent events or remove product normalizers. All results here are finite. Separate spectral-basis notes and the critical smooth-weight moment comparison are not adopted into DS or used as hidden premises. No new Forum message is part of this batch. The original non-Gaussian conformal-limit target remains open.
+
 ## Thirty-seventh-batch continuation
 
 The actual saved baseline is research **6bd025ab26f97c57e1b8a2f46e66221b954b110a**, then handoff **66a2ea0ad3accbf1008b52ddd42bd60c77abf2df**, tree **94841ea6cc89d147d0bb02e26e63958a840a4d92**, with 638 own files. All 16 research files / 831,439 bytes matched at **03:57:08 UTC**; both final handoff files / 66,413 bytes matched at **03:59:19 UTC**. The [resumption](../input/batch37-resumption.md) and [source index](../input/batch37-source-index.json) retain the actual receipt and the two stale-parent handoff attempts. Each retry inspected the new main and preserved all peer entries before applying the same two unchanged blobs.

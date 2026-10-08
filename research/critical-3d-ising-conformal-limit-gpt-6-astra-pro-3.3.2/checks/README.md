@@ -1,5 +1,15 @@
 # Reproducible finite mathematical checks
 
+## Thirty-eighth batch: exact finite kernels and marked-law transforms
+
+The [complete DS reconstruction review](../work/review-deletion-semigroup-marked-laplace.md) checks all 25 displays and DS1--DS17, including complete-history conditioning, the exact jump rates, the locality requirement on the marked event, all normalization cancellations and repeated/absent physical marks. It separately reconstructs the product obstruction and the non-order-preserving-generator limitation.
+
+The reviewer did not author DS but previously supplied a finite commuting/idempotent-kernel observation. That input, earlier SM/SB reviewing and TS/FS authorship are explicit. Root suggested the semigroup direction and read the entire author proof and complete final review. Neither contribution is relabeled as a wholly uninvolved review.
+
+The canonical replaces only two provenance/history/navigation paragraphs. Every one of the 25 mathematical displays and 17 DS tags is unchanged, with exact full forward/inverse maps. The final reviewer reads and binds the complete actual canonical text. The full earlier raw-review prefix is preserved before its final supplement.
+
+No numerical simulation or new graph enumeration was needed. The one-vertex examples in the review verify the distinction between P_t(V^2) and (P_tV)^2 and the failure of positivity of I-K_z; they are explicit finite calculations. The [source index](../input/batch38-source-index.json) records exact source scopes, while the [artifact report](batch38-artifact-report.json) records identity, reversible editing and navigation. Publication is recorded only after it occurs.
+
 ## Thirty-seventh batch: weighted critical exploration
 
 The [complete WX review](../work/review-self-source-weighted-odd-exploration.md) reconstructs the original auxiliary color law, every repeated-mark case, conditional partial-edge probabilities, the deterministic nonbacktracking resolvent, the actual exploration filtration, exponential supermartingale, joining normalization, tail localization and fixed-R passage. It also checks the unchanged-law susceptibility lower and upper mean inputs. The reviewer is not a WX author; its earlier SO review and SB/PA contributions are disclosed.
