@@ -1,5 +1,17 @@
 # Reproducible finite mathematical checks
 
+## Batch70: natural-plane response, mixed deletion and cubic law
+
+The [TQ review](../work/review-natural-plane-three-query-response.md) reconstructs the complete 28-display proof: original source/current law, natural norm, exact discrete layers and zero-thickness case, the three-slot \(1/13\) exponent, all-repetition weak-\(8/3\) triple interpolation and \(2/65\), noncommuting contraction and zero atom, arbitrary-rate DE identities, old constant ten, actual likelihood direction and fixed-array completion, exact gap signs and both orders of small-strength limits. TQ's scalar moment counterexample keeps its explicitly non-Ising scope.
+
+The [MP review](../work/review-mass-weighted-natural-plane-covariance-deletion.md) reconstructs the complete 19-display proof: pointwise DE coefficient multiplicities including repeated sites, fourth-square absorption, actual covariance/operator second-moment bound, full discrete plane convolution and strict high-threshold atoms, the unchanged source normalization, \(u_R^{1/8}\), weighted tail and every \(p<3/2\), whole-Gaussian-observer passage at fixed \(R\), and the separate compact-profile TQ combination. The original current structure is additional to the old separate moment bounds.
+
+The [VW review](../work/review-natural-plane-cubic-wasserstein-completion.md) checks the separate late VPR input against exactly the same source, current law, natural operator and spectral probability. It reconstructs the full Gaussian three-slot extension, all repeated-site kernel counts, actual fixed-\(R\) countable-observer sums, exact cubic-moment coefficient, third finite difference and quantitative tail, zero-defect case, cubic uniform integrability, quantile coupling and whole-branch moving \(W_3\). It retains the possible zero atom and the difference between scalar law comparison and hard-plane recovery.
+
+Each final review retains its separately actual complete raw-review prefix. Canonical maps append only historical preservation and review navigation, with full forward/inverse replay and all 69 display blocks unchanged. Complete semantic proof reviews and byte-identity checks are recorded as distinct acts. No numerical driver, simulation or graph enumeration was needed or run for these analytic proofs.
+
+The [artifact report](batch70-artifact-report.json) and [source index](../input/batch70-source-index.json) keep personal fresh/retained/partial source scopes, manuscript-specific author roles and conditional hypotheses. The [frontier intake](../input/batch70-frontier-intake.json) separately checks current Wick source/canonical bytes and its final receipt without claiming to have recovered every historical intermediate file. No unseen ancestor audit or future publication is pre-certified.
+
 ## Batch69: forest identity and plane-Hermite constraints
 
 The [FB review](../work/review-forest-native-projection-binder-identity.md) independently reconstructs all 20 displays and unnumbered arguments: original ordered endpoints, marked singletons and zero sectors, path conditional variance, signed-target mixed cumulants, nonlinear/positive-cone equality, unrevealed-exterior physical meeting, exact fourth-moment recursions and the dependent-level martingale CLT with all fixed moments. It credits old NT/TB and records the reviewer's prior NT authorship.

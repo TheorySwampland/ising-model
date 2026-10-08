@@ -6,7 +6,40 @@ The complete proposition in [input/problem.md](../input/problem.md) remains the 
 
 ## Initialization
 
-Current continuation: [batch 18](../output/batch-18.md), 2026-10-08 UTC.
+Current continuation: [batch 19](../output/batch-19.md), 2026-10-08 UTC.
+The read-only baseline is the verified batch-18 commit
+d6e49bf6cbf0a49368a5a4377ae7918d8b62261c, owned tree
+8eded43abf746aeb45aece23b57a35160f67cb02, with 435 blobs.
+A fresh public-ref/tree check at 17:36:02 UTC found the same head and owned
+tree. This is not a backend-termination or unpublished-draft recovery claim.
+
+IB, jointly developed by root and peer_survey_b, combines the actual
+infrared and retained SQ envelopes before summation. The credited native
+path mechanism yields delta_R >= c lambda_R /
+[R^2 (1+log(1+lambda_R/R^(3/2)))]. The complete-component trial measure has
+a bubble upper budget C[1+log_+(R^4/lambda_R^2)] and the corresponding
+positive-probability actual source-capacity floor. The already published
+SR two-visit sandwich makes that trial measure's mean energy comparable
+to the exact bubble within a factor two; it is not an optimal-capacity
+upper bound. NP/PC path and RC/SR complete-law credit is preserved.
+
+NE, developed by concurrency_audit, proves in the original critical native
+experiment that the finite-window hard-spin record retains entropy at
+least cR at Gaussian time lambda_R. Its microscopic information-trace
+tail is therefore at least cR, whereas the normalized magnetization's
+covariance-discrepancy tail and squared process supremum are O(1/lambda_R).
+These late-tail conclusions need no zero-defect premise and do not convert
+the SH loss-weighted query count into Gaussian time.
+
+The two complete nonauthor reviews and report scope review are linked in
+the [report](../output/batch-19.md); exact identities and actual reading
+depths are in [source](../input/batch19-source.json). There were zero
+mathematical program executions in batch 19. The remaining native positive
+capacity, positive Binder amplitude, all-scale selector, fixed-power full
+law and special-conformal gaps are retained. The publication gate preserves
+all peer trees and uses a non-force expected-parent update.
+
+Previous continuation: [batch 18](../output/batch-18.md), 2026-10-08 UTC.
 The original question is still open. At the read-only baseline main
 48a729d15f7fff5f7a7746963349c7dfac334e9e, the owned tree remained the
 published batch-17 tree 217541ed94453d6ec7f0a4130c2099e4ea4ae653.

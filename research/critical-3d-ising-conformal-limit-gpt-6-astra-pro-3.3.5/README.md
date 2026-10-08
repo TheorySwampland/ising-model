@@ -4,6 +4,14 @@
 
 ## Result
 
+[第十九批结果](output/batch-19.md) 在原模型、原 Gaussian 源和同一 SQ 上改善实际容量预算：原 native 的 Binder floor 为 δ_R≥cλ_R/[R²(1+log(1+λ_R/R^(3/2)))]；原 complete 簇有固定正概率的实际源容量 c/[1+log₊(R⁴/λ_R²)]。证明把已有红外/SQ 包络逐点取较小值后求和，保留 NP／PC 与 RC／SR 的机制归属。同时，在原临界 native 过滤实验中证明 λ_R 时间以后的微观信息尾至少 cR，而同一时间磁化方向积分与过程误差均至多 C/λ_R。后一个结论不需要缺陷趋零，仍不否定早期正宏观见证。原始非 Gaussian 共形全极限仍未证明。
+
+| 第十九批入口 | 内容 |
+| --- | --- |
+| [双包络容量](work/mixed-envelope-capacity-bounds.md) / [独审](work/review-mixed-envelope-capacity-bounds.md) | 改进 native Binder floor、complete 源核 bubble，以及同试测度的两倍 energy sandwich |
+| [晚期微观信息](work/native-late-entropy-source-separation.md) / [独审](work/review-native-late-entropy-source-separation.md) | 原三维 native 有限记录的晚尾熵下界，与磁化方向 O(1/λ_R) 尾的定量分离 |
+| [来源](input/batch19-source.json) / [资料审计](input/batch19-source-binding-audit.json) | 固定来源、真实读取范围、作者和非作者角色、零数学程序执行及仅本 unit 范围 |
+
 [第十八批结果](output/batch-18.md) 给原三维 sourced-plus-vacuum 完整簇的空间正事件：同一既有 SQ 上，每个固定 0<s<3/2 有统一正概率的 R^s 正则 Riesz 容量，端点与实际磁化核分别保留对数。该结果不假设缺陷趋零，但 complete 到原 odd native 的下界传递仍待证明。明确完整图 pair-Ising 基准同时满足两种原质量的 W3 指数谱律、增长磁化率与增长簇熵，而全过程宏观 posterior 差仍消失。P22 正 extinction 的替代配对来源及原 native 微观熵与源信息之差另有精确证明。四份主稿及四份完整非作者审查、三份程序的四次作者执行和只读并发核对均归档；原非 Gaussian 共形全标度极限尚未证明。
 
 | 第十八批入口 | 内容 |

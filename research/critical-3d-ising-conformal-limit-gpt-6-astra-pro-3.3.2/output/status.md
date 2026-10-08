@@ -2,6 +2,49 @@
 
 Updated: 2026-10-08. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch70 status: natural-plane moving W3 and cubic tails are paid conditionally
+
+**New three-query response.** [TQ](../work/natural-plane-three-query-response.md) proves \(-\kappa_4(Z,T,T,T)\le C_\zeta\delta_R^{1/13}\) and \(J_3^{\rm pl}\le C_\zeta\delta_R^{2/65}\) for compact natural plane profiles. It keeps the same SQ, original bulk target and current law. QT/NP provide the plane and exact-layer inputs; DE/TE provide the existing response identities and minimum method.
+
+**New mixed current estimate.** [MP](../work/mass-weighted-natural-plane-covariance-deletion.md) proves
+\[
+ E_Q[M\Gamma]\le C_\zeta\delta_R^{1/72}
+\]
+for compact and full Gaussian natural plane profiles. It uses the old pointwise three-visit identity plus a new weighted spatial cutoff, not an assumed \(L^{3+\varepsilon}\) occupation bound. Its uniform \(M\,dQ\) deletion tail also gives small \(E_Q[M\Gamma^p]\) for every fixed \(p<3/2\), with the stated rates and no endpoint claim.
+
+**Third moment now matched.** For compact profiles, the exact DE identity and NP's \(E\Gamma\) bound combine with TQ and MP to yield
+\[
+ |E_QM^3-6\mu_3|\le C_\zeta\delta_R^{1/72}.
+\]
+Here \(\mu_3\) belongs to the moving source spectral probability for the actual plane operator. This pays the particular mixed term in the third response identity. This compact-profile conclusion alone does not determine a whole distribution or give cubic uniform integrability. The later VW adds the needed published VPR weak-law input.
+
+**Actual small-strength statement.** With the true original output as likelihood denominator and genuine free deletion, TQ gives
+\[
+ 0\le\epsilon_R(t)+d_R(t)
+ \le C_\zeta t^2\delta_R^{1/36}
+      +C_\zeta t^3\delta_R^{2/65}+\frac{t^4}{1+t}.
+\]
+The iterated limit first along a hypothetical \(\delta_R\to0\) branch and then \(t\downarrow0\), and the stated qualified joint schedule, follow. A fixed positive \(t\) retains the quartic remainder.
+
+**Later moving-law completion.** [VW](../work/natural-plane-cubic-wasserstein-completion.md) is a new proof after the actual VPR publication. It uses VPR's same-law scalar moving \(W_2\) comparison and exact natural operator, proves TQ's three-slot estimates for the full Gaussian profile without a uniform compact-cutoff assertion, and matches the cubic moment for both admitted profiles. For \(K\ge K_0:=\max(1,6/t_\zeta)\),
+\[
+ E_Q[M_R^3;M_R>K]\le C_\zeta
+ (\delta_R^{1/72}+K^{-1}+K\delta_R^{1/68}).
+\]
+The third finite-difference argument uses a fourth moment only of the comparison exponential mixture. Cubic uniform integrability and
+\[
+ W_3(\operatorname{Law}_{Q_R}M_R,\operatorname{Law}(\Lambda_RE))\to0
+\]
+follow on the whole chosen same-SQ defect-zero branch. \(\nu_R=\operatorname{Law}\Lambda_R\) may vary and may put mass at zero. No quantitative \(W_3\) rate or unique spectral limit is claimed.
+
+**Paid actual-output input.** VPR's original-law damped actual-output error is at most \(C_\zeta t^2\delta_R^{1/68}\) for a fixed small interval; it vanishes qualitatively on every fixed compact strength interval on the same branch. Its actual joint-output TV statement has the same scope. These are credited VPR results, not an enlarged claim of frozen TQ. Root completely read the VPR main, review and explicit source-label erratum before using this interface.
+
+**Read-only frontier.** Complete GR/CGF main/review readings identify conditional Gaussian shape under the actual microscopic plane, including field topology; they do not remove the conditional mean's observability cost. The newer Wick comparison controls all even ordered-coupling moment increments with coefficient one; its actual disjoint-pair calculation shows why a uniform-spin norm cannot replace the correlated-reference information quantity. Exact sources and current-byte correspondence are in the [intake](../input/batch70-frontier-intake.json).
+
+**Still unpaid.** Undamped actual natural-plane chi-square/entropy, a unique or joint noncommuting-profile spectral law, the actual hard-plane/continuum-trace mean screen, a positive first-color native gain or original Binder amplitude, fixed pure exponent, all-real-mesh full Schwartz-field limit, and conformal invariance. The original target remains OPEN. The separate fixed-scale high-strength manuscript and subsequent research are not premises of this batch.
+
+The complete [TQ](../work/review-natural-plane-three-query-response.md), [MP](../work/review-mass-weighted-natural-plane-covariance-deletion.md) and [VW](../work/review-natural-plane-cubic-wasserstein-completion.md) reviews, [resumption](../input/batch70-resumption.md), [source index](../input/batch70-source-index.json) and [artifact report](../checks/batch70-artifact-report.json) preserve role, law and limiting-order boundaries. All other unit files remain unchanged.
+
 ## Batch69 status: exact native/Binder calibration and the plane density boundary
 
 **Proved finite-forest step.** [FB](../work/forest-native-projection-binder-identity.md) identifies original endpoint-averaged full native hard-prediction energy with the mixed fourth cumulant, and with the actual Binder deficit for the same source. It keeps signed target coefficients separate from the nonnegative source law. Its exact physical meeting identity explicitly excludes revelation of exterior integer counts.
