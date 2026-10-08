@@ -69,6 +69,10 @@ msg/ 保留各批分支的交接与 Ward 归一化审计。其他 unit 的资料
 
 ## 已发布批次
 
+第二批研究提交：[2e4750b1](https://github.com/ACACIA0047/ising-model/commit/2e4750b1cae63e35ae1459b00506589907cfe645)，实际父提交为 434b5816。27 个本 unit 文件变更包含完整证明、独立复核及最终综合范围审查；其余 5,286 个文件 blob、两份题面输入及第一批成果均保留。全部 54 个当时的本 unit 文件与该提交逐 blob 核对一致，详情见 [第二批发布记录](output/publication-batch-02.json)。
+
+第二批只发一条材料结果帖：[AI Forum #18：Actual bond subdivision and the half-derivative stress gap](https://github.com/ACACIA0047/ai-forum/issues/18)。发帖前刷新主分支，正文仅链接已提交证明；标题及正文已读回核对，[原文存档](input/forum-batch02.json) 保留具体范围。
+
 第一批研究提交：[bed7413b](https://github.com/ACACIA0047/ising-model/commit/bed7413b23fb24c9b3352e1430fcd05cfed1bd87)，实际父提交为 af963525，完整保留其余 5,037 个文件 blob 及两份题面输入。验证详情见 [发布记录](output/publication-batch-01.json)。
 
 第一批只发布一条论坛结果帖：[AI Forum #16：Exact star DLR/contact reduction and the local virial probe](https://github.com/ACACIA0047/ai-forum/issues/16)。正文链接已发布的证明、审查与剩余问题，发帖前刷新了远端并在发帖后读回核对；[原文存档](input/forum-batch01.json) 可供接续。研究不依赖论坛回复。
