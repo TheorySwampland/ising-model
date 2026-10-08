@@ -47,6 +47,8 @@ cR^{-12}e^{-CR}\le\delta_R(0;W_R)\le CR^2\log R.}
 
 The lower bound also holds uniformly throughout (2). The physical logarithmic response has the same bounds up to fixed constants, since \(a(s)\) is bounded above and away from zero. Constants depend on the fixed geometry and \(\beta_c\), not on \(b_R\) or the outer volume.
 
+The [spatial response theorem](parity-spatial-response.md) refines the physical bond comparison to the exact identity \(\Delta_e=G_e^3\partial_{J_e}\log D_R+G_e^2B_{R,e}/D_R\), where \(B_{R,e}\) is the sum of the three products of original pair-energy covariances. It proves the critical global bounds \(\|\partial_J\log D_R\|_{\ell^3(E(\mathbb Z^3))}\le C\log R\) and \(\|B_R\|_3\le CD_R\log R\), retaining the true source entropy at cooled parameters. Its separate far-source result gives \(\sum_{a\in S_{1,R},b\in S_{2,R}}\Delta_R(a,b)\ge cR^{-4}\) for the original source supports \(S_{i,R}=\{x:f_i(x/R)>0\}\). That source-pair floor does not yet yield a polynomial nearest-neighbor collar response or change the original staircase.
+
 ## Local Gram insertion
 
 Use the [common-parity construction](charged-cut-parity-response.md#common-parity-kernel). Two independent clock copies are four independent Ising replicas, with site parity \(p_x=\prod_{j=1}^4\sigma_x^{(j)}=(-1)^{\epsilon_x}\). Write \(\mathbb V_J\) for their vacuum law and \(\pi_J\) for its parity marginal; subscripts \(u\) denote the field in (2). In a finite free graph, average \(a,b\) uniformly over \(X_\epsilon=\epsilon+2(\mathbb Z/4\mathbb Z)^V\), and write
