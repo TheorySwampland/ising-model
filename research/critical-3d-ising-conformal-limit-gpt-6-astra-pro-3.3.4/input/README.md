@@ -57,3 +57,16 @@ Duminil-Copin–Panis v2 的模型、MMS、三维临界 sharp length 与(1.13)�
 AL 的全尺度观测成果有明确归功与 [独立采用稿](../work/all-scale-observation-adoption.md)；NK/TC 的有限核与最高次数输入按已读范围核对。晚到 [CM 刷新](../work/late-batch-11-refresh.md) 全文读新主稿与审稿，对 BG/CG 仅重算指定接口；其原 Binder 与历史 heat 链没有被重新标成整链认证。
 
 本批采用稿、独审及精确 checker 身份另列于索引，完整数学与导航快照见 [batch-11-manifest.json](../check/batch-11-manifest.json)。所选尺度 RC、全实尺度 PL、完整 Gaussian 三次空间与原 Bernoulli full mask 保持不同对象。待独审的 [lacunary 核提案](../work/lacunary-row-tail-proposal.md) 单独标识，不作为已证明输入。旧来源、原题、发表 JSON 与旧数学 manifest 均保留原字节。
+
+## 第十二批来源
+
+[batch-12-sources.json](batch-12-sources.json)以 c371505fb782c56d8dc9994101c4b30b297c3179／ec0e714d875241d8fac8bef13039330dafee4fa8 为主要同行固定树，登记实际文件的字节、SHA-256、Git blob 和逐阅读者范围。上一批数学 cd7757c2 与实际回执 d8e19343 分开；恢复时192份本单元研究文件一致、318条其他 unit 变化只读。作者全文阅读、root 全文或指定段落复算、第二复核的限定范围均不合并成整条历史证明重认证。
+
+新同行输入包括3.3.2的 OA／WB／CPB 与3.3.3的 SB／SQ、AP、DS、QF，以及 plain-pro 的第五残余和 compact-source additive Gaussian 五次工作。BQ 将后者明确归功，新增采用对象仍是原全空间 Bernoulli bulk 实验及同一 SQ 序列；不与本单元平面 RC 列求交。两个引用编号从 SB18 校正为 SB17–SB19，审前缓存和旧来源 JSON 不改写。
+
+Lebowitz 1974 的六页抽取文本完整读取；DSS 重开有限体积 arbitrary-background theorem／corollary 的具体条件；CJN 用于零场纯自旋六阶符号及已明示的重复点范围；二维临界值只取 Beffara–Duminil-Copin 定理陈述及 q=2 specialization。网页工具 JSON 容器哈希、抽取文本哈希、实际论文身份分开，未假称保存了未经下载的出版社原文。失败访问和继承的未重开历史来源明确保留。
+
+新主稿／独审／两项精确程序与输出的15个数学对象另逐项绑定。新采用表见 [集成稿](../work/review-batch-12.md)，完整提交前快照见 [batch-12-manifest.json](../check/batch-12-manifest.json)。旧 lacunary 提案本批已经独审并由 RT 加强，但旧提案首页继续保留历史字节；它只是协方差类别障碍，未实现实际 Ising 高阶律。AI Forum 的 README 与两条新回复保存实际阅读范围，只作定向背景，是否发帖以另存的实际回执为准。
+
+发表前在31eb71b570de40bba5075e7e5a4a7da15c9e0397另有177条其他 unit 路径变化、own零变化。[限定接续](batch-12-publication-intake.md)与[身份记录](batch-12-publication-intake.json)分别保存九份唯一同行文件及每位读取者实际范围：NC 主／审、平行 BQR 主／审、CQ 主／审、AS 两份限定段落、3.3.5批次摘要仅作方向参考。root 另由同一正张量的端点尾与已审六源质量组合出 LC12.1–LC12.6，经 observation12 独立复算。该记录不扩写旧索引，不将当前 BQR 与较早审稿绑定版本的身份差异抹去，不把原 unit 报告的不可恢复旧稿算成本批已取回。没有在这次有界接续中新开一级文献或复审完整历史链。
+
