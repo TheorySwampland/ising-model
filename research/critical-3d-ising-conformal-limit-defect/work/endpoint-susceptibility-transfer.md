@@ -15,6 +15,8 @@ The accepted endpoint entropy bound then proves transported absolute bulk-suscep
 
 The entropy argument is given in (E1)–(E25). A separate density proof below, (D1)–(D18) with (D8a)–(D8c), supplies finite-order Rényi bounds used by the higher-moment companion. The broader absolute-first-moment window and the narrower density window remain distinct.
 
+The separate [symmetric sparse likelihood theorem](symmetric-sparse-plane-likelihood.md) proves both complete-plane density directions and transports every fixed susceptibility moment between fixed reflected sparse profiles, including infinitely many unit-strength rung changes. Its spatial spacing condition permits those profiles to remain fixed as the finite susceptibility source grows. The fixed-strength homogeneous uniform endpoint remains open.
+
 Two later supporting obstructions identify limits of the available methods. The [concentrated reflected-source example](../msg/concentrated-half-source-obstruction.md) retains Gaussian source concentration, extensive variance, every matching susceptibility moment, and the reflected half-source identities, yet the opposite fixed endpoint expectation of its normalized susceptibility diverges; that model is noncubic and lacks the critical spatial comparison for arbitrary physical coupling profiles. The [six-spin cubic ladder](../msg/cubic-ladder-susceptibility-sign.md), with all omitted couplings zero, shows that the transported correction can have either sign and that deleting it strictly underestimates entropy even along a ferromagnetic interpolation. Neither obstruction refutes the prescribed full critical cubic model's endpoint target or a proof using additional spatial information.
 
 ## Actual source and observation

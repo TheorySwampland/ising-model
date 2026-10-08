@@ -4,6 +4,8 @@ Research date: 2026-10-08. The normalized finite-source interpolation in [unit-s
 
 The later [boundary-score theorem](slab-boundary-score-entropy.md) uses a different weighted absolute-summability condition to prove bounded mutual slab densities, both entropy directions, and uniform convergence of the observed log densities for arbitrary signed admissible backgrounds. Neither sufficient condition is asserted to imply the other.
 
+For reflected plane profiles, the [symmetric sparse likelihood theorem](symmetric-sparse-plane-likelihood.md) proves both likelihood directions and every fixed finite Rényi order under its stronger spacing condition, including infinitely many full-strength rung changes. It also transports every fixed susceptibility moment between those fixed sparse-profile laws. The fixed-strength homogeneous row endpoint remains open.
+
 ## Statement
 
 Use the canonical straight critical twist state \(\mu_0\), its rung energies \(\alpha_{q_j}\), and an integer slab half-width \(h\ge0\). Let
