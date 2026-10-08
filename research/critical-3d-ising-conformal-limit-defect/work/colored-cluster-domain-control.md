@@ -367,6 +367,8 @@ Thus, in the original source normalization, the sum over all induced-path cluste
 
 The conclusion concerns full plus-cluster vertex sets whose **ambient induced graph** is a path. It does not concern an arbitrary cluster that contains a path, all trees, or all sets of small capacity. The exterior duplex identity retains its boundary interaction and does not independently prove a macroscopic gap. Additional control of more complex source clusters remains necessary.
 
+The [normalization-paid rung estimate](cluster-rung-compensation.md) bounds the positive compensation in (5a) after multiplication by the exact cluster boundary normalizer. It provides both a normalization-loss bound and an ordinary-temperature boundary Green kernel bound. Its finite averaged lower comparison retains the actual cluster probabilities, all four original profiles, and both pair normalizers. It does not assert that the comparison is positive or that its unrestricted counterfactual cluster and kernel sums converge in infinite volume.
+
 The two peer inputs read were the complete source-domain confinement argument and the residual positive-transport argument, with their stated source-law and geometry restrictions. They were used to identify a comparison strategy and its limitations; no peer unit was modified and no NS probability was imported as a colored-FK probability.
 
 ## Source and review
