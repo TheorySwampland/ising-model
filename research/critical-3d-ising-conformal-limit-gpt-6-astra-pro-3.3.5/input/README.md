@@ -39,3 +39,5 @@ Finite graph statements hold at any finite inverse temperature when explicitly s
 root AGENTS 的本地缓存比远端多一个末尾 LF。本批重新全文读远端权威文件，blob 为 a25aef365903faa0f4faed1f8b6255385620b25d；本地缓存身份单独记录，没有把不同字节绑定为同一远端 blob，也没有修改 root 文件。后续提交保留全部并发变化，来源身份与读到的范围分别记录。
 
 发布前在 29b0c25 固定版本补读了 [clock 单文件差分](batch12-late-clock-scope.md) 及其 [JSON](batch12-late-clock-scope.json)，以及 [signed raising 限域核对](batch12-late-raising-screen.md) 和 [JSON](batch12-late-raising-screen.json)。两组记录由 root 全文读取后逐字归档；其中“仅写 scratch／未修改仓库”描述分支交接时点。前者确认 AD 所用公式不变，后者明确 DC 仍受逐边支配限制；没有扩展未读旧依赖链的认证范围。
+
+[batch12-publication.json](batch12-publication.json) 固定数学提交与全部 209 个本单元 blob、113 项并发保留变化、报告全文及一次论坛 10318 字符逐字回读。晚期 README 导航变化与读取边界另列；四条证明的来源仍以 batch12-source 中冻结的版本和独审为准。

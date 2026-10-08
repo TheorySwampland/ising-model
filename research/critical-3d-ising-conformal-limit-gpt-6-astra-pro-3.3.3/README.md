@@ -8,6 +8,43 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 最新完整通道结果：后验能量比较与 Gaussian 似然矩
+
+[EG](work/complete-posterior-energy-comparison.md)和[完整审查](work/review-complete-posterior-energy-comparison.md)对原同一铁磁 spin prior、非负线性目标、全部 erasure flags／revealed spins 及全部 sitewise Gaussian 坐标证明
+
+\[
+-\sum_i\pi_i s_iF_i^2
+\le P_E-P_G
+\le2\sum_i\pi_iF_i^2\sum_{j\ne i}\pi_jG_{ij}^2,
+\qquad s_i=\frac{\pi_i}{1-\pi_i},\quad0\le\pi_i\le\tfrac12.
+\]
+
+这里 \(P_E,P_G\) 是各自完整最优平方预测能量。归一化 DSS half-jump、精确 binary channel 估计和同背景 hybrid telescope 保留所有 microscopic coordinates，不需要次数截断或 good-mask 假设。SO／PS 的共同完整 linear benchmark 保持来源归属；EG10a 审稿参与增强与后续非参与复核明确记录。
+
+[GLM](work/gaussian-likelihood-moment-budget.md)及[完整非作者审查](work/review-gaussian-likelihood-moment-budget.md)进一步控制 Gaussian 输出相对于原 product-noise 的完整似然 \(\ell\)。记 \(A=\sqrt S G\sqrt S\)、\(\kappa_s=\|A\|<1\)、\(T=\operatorname{Tr}A^2\) 及 \(J_\kappa=[-\log(1-\kappa)-\kappa]/\kappa^2\)、\(J_0=1/2\)，则
+
+\[
+E_\gamma\ell^{-r}\le e^{T(rJ_{\kappa_s}+r^2/2)}
+\quad(r\ge0),\qquad
+E_\gamma\ell^q\le
+ e^{\,Tq(q-1)/[2(1-q\kappa_s)^2]}
+\quad(q\ge1,\ q\kappa_s<1).
+\]
+
+原同一 SQ、同源 Gaussian、原 rational 完整 mask 上，\(L_R=1+\log R\) 给
+
+\[
+T\le C\alpha^2L_R,\qquad
+|P_E-P_G|
+ \le C\alpha^2V_R
+     \min\!\left(\frac R{\lambda_R},\frac{\lambda_R L_R}{W_R}\right)
+ \le C\alpha^2V_R\frac{\sqrt{L_R}}R.
+\]
+
+取 \(\alpha_R=b/\sqrt{L_R}\) 时，所有固定正／负似然矩在相应充分晚尾部一致有界，能量差／\(\alpha_R^3V_R\) 为 \(O_b(L_R/R)\)。有限体积、正 \(\ell^1\) 源、countable 全 Gaussian record 和原几乎必然有限 erasure mask 的极限均保留。
+
+[协调核查](work/review-gaussian-channel-likelihood-chain.md)、[来源范围](input/gaussian-channel-source-audit.md)、[冻结原文](input/gaussian-channel/frozen-manuscripts.json)与[第42批发布回读](input/publication-batch42.json)已保存。该结果提供完整能量与密度预算；完整 residual numerator 的次数尾、CP17、实际正幅度、固定纯幂全场 F 与完整 SCT 仍开放，原始联合问题尚未解决。
+
 ## 最新 SQ 五次结果：完整增益受 Binder 缺陷控制
 
 [BQR](work/square-root-scale-binder-quintic.md)与[新的完整非作者审查](work/review-square-root-scale-binder-quintic.md)在原 SQ 半径 \(R=\lfloor n/16\rfloor\)、原 Gaussian 目标和原 rational 独立完整 mask 上证明

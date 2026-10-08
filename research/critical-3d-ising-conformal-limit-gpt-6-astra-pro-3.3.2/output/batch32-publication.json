@@ -1,0 +1,179 @@
+{
+  "schema": "ising-3.3.2-batch32-publication-v1",
+  "unit": "Ising 3.3.2",
+  "research_commit": "511bb633b9fea4a6377ec56cbca23174b99c7188",
+  "research_commit_url": "https://github.com/ACACIA0047/ising-model/commit/511bb633b9fea4a6377ec56cbca23174b99c7188",
+  "parent_commit": "5dad00dfc00331f8a7f1d244f885dbec265f32d2",
+  "tree": "1d1c4dc0afff785ee847aa6ac4edab83a68d26ae",
+  "reference_update": {
+    "branch": "main",
+    "force": false,
+    "expected_sha": "5dad00dfc00331f8a7f1d244f885dbec265f32d2",
+    "success": true
+  },
+  "assembly_baseline": "573d39a8a7ed0b9dfa39d88a57522fe0cbc36624",
+  "concurrent_preservation": {
+    "from": "573d39a8a7ed0b9dfa39d88a57522fe0cbc36624",
+    "to": "5dad00dfc00331f8a7f1d244f885dbec265f32d2",
+    "peer_commits": 10,
+    "changed_peer_paths": 89,
+    "changed_own_paths": 0,
+    "all_own_metadata_equal_to_batch31_handoff": true
+  },
+  "complete_tree_verification": {
+    "base": "5dad00dfc00331f8a7f1d244f885dbec265f32d2",
+    "base_tree": "9b9adff857d2ae4cb9ee6639ced30bb0c722f1ab",
+    "new_tree": "1d1c4dc0afff785ee847aa6ac4edab83a68d26ae",
+    "old_entries": 3225,
+    "new_entries": 3234,
+    "unchanged_nondeclared_nonancestor_entries": 3214,
+    "changed_ancestor_trees": 6,
+    "changed_old_files": 5,
+    "new_files": 9,
+    "own_blobs": 597,
+    "undeclared_changes": 0,
+    "deletions": 0
+  },
+  "changed_file_readback": {
+    "completed_at_utc": "2026-10-08 01:58:16 UTC",
+    "files": [
+      {
+        "path": "ENTRY.md",
+        "bytes": 37303,
+        "lines": 192,
+        "sha256": "f9a76fafc980a8d90aed79e7b1bbb3f5247ccdb19127e3892dd1d7b3c34fc7cc",
+        "git_blob_sha": "373ea04cabf79aea8ee3ade0f66a22f218022cc8",
+        "returned_blob": "373ea04cabf79aea8ee3ade0f66a22f218022cc8",
+        "complete_readback": true
+      },
+      {
+        "path": "README.md",
+        "bytes": 121037,
+        "lines": 1119,
+        "sha256": "ea62a098b869911dcb4fe859fe80304bbbdd66e903c8d8715897720f45e7360d",
+        "git_blob_sha": "5e3a75434c41ae1e0d6219f77b715ae2e9d340fb",
+        "returned_blob": "5e3a75434c41ae1e0d6219f77b715ae2e9d340fb",
+        "complete_readback": true
+      },
+      {
+        "path": "checks/README.md",
+        "bytes": 40160,
+        "lines": 273,
+        "sha256": "9ebdd66dcb81a37e11d540e2bbd6f928fb80b39472a7e5bbd9de13ab34f0ec27",
+        "git_blob_sha": "7c1174501ea6d95f7478845097b2a408297979b5",
+        "returned_blob": "7c1174501ea6d95f7478845097b2a408297979b5",
+        "complete_readback": true
+      },
+      {
+        "path": "output/status.md",
+        "bytes": 229227,
+        "lines": 2737,
+        "sha256": "d95e1e5c54c1d3a7042e7197819133216088bddb1dd4121b3938c2143bff0cb7",
+        "git_blob_sha": "154fc24b1280a7467a83a84a6b35227195134409",
+        "returned_blob": "154fc24b1280a7467a83a84a6b35227195134409",
+        "complete_readback": true
+      },
+      {
+        "path": "work/source-audit.md",
+        "bytes": 131349,
+        "lines": 746,
+        "sha256": "2cbdc3314cc310f98e29d0d24c8a8e8cbbd2034aa73b43c338133a69e54da505",
+        "git_blob_sha": "0fd5435bf02d7e2fd1ea2e856045e6e4fab396d4",
+        "returned_blob": "0fd5435bf02d7e2fd1ea2e856045e6e4fab396d4",
+        "complete_readback": true
+      },
+      {
+        "path": "work/collision-mass-signed-remainder.md",
+        "bytes": 22621,
+        "lines": 349,
+        "sha256": "38c157fcd538edac84f5ffe906a6ee1e164426a96bb7244f1793af0f892f3f07",
+        "git_blob_sha": "c979d46cbec1fa60fd524d72a55d55d31984e2a8",
+        "returned_blob": "c979d46cbec1fa60fd524d72a55d55d31984e2a8",
+        "complete_readback": true
+      },
+      {
+        "path": "work/review-collision-mass-signed-remainder.md",
+        "bytes": 26311,
+        "lines": 205,
+        "sha256": "f8fbc1e78017658f0b3e8b590779dec99d159b6566c0e68e38092edeed796ce1",
+        "git_blob_sha": "eb488911d913aeca61c4c3f997e9bf26bd59fc4c",
+        "returned_blob": "eb488911d913aeca61c4c3f997e9bf26bd59fc4c",
+        "complete_readback": true
+      },
+      {
+        "path": "work/collision-mass-vacuum-square-remainder.md",
+        "bytes": 19282,
+        "lines": 258,
+        "sha256": "a5c07848a409b68c72ddd7ee82c1ba417df84c640c688fe0e987f818b2d65a09",
+        "git_blob_sha": "858e202d49151814556553d45359d31920710184",
+        "returned_blob": "858e202d49151814556553d45359d31920710184",
+        "complete_readback": true
+      },
+      {
+        "path": "work/review-collision-mass-vacuum-square-remainder.md",
+        "bytes": 24348,
+        "lines": 226,
+        "sha256": "99f2aa77412324deb6aeb3099766131dd9c900b685b1f671422019a6cf460ed7",
+        "git_blob_sha": "94b5ec6ebf0498b58647b274c211ce4c5e6fada4",
+        "returned_blob": "94b5ec6ebf0498b58647b274c211ce4c5e6fada4",
+        "complete_readback": true
+      },
+      {
+        "path": "checks/collision-remainder-exact.js",
+        "bytes": 6209,
+        "lines": 93,
+        "sha256": "2212dbc7d4457275379903e52a60d8607aed517d365ff1919615ffa70be89fbb",
+        "git_blob_sha": "14c4eb489c99f4f248e95da52340fb412cf55507",
+        "returned_blob": "14c4eb489c99f4f248e95da52340fb412cf55507",
+        "complete_readback": true
+      },
+      {
+        "path": "checks/collision-remainder-exact-output.json",
+        "bytes": 6242,
+        "lines": 371,
+        "sha256": "86a59b53d35cbefb0125d8f3b02df3c9bd8b880ec41e2772fb5186c281686ba9",
+        "git_blob_sha": "db7a9d9698d2004bf41be7d2157827505b6ff8a4",
+        "returned_blob": "db7a9d9698d2004bf41be7d2157827505b6ff8a4",
+        "complete_readback": true
+      },
+      {
+        "path": "input/batch32-resumption.md",
+        "bytes": 6576,
+        "lines": 39,
+        "sha256": "7f2268981165dedc214a2dec84f0d6bfd0b5d6a1eacc30a3b16044c1764e3ace",
+        "git_blob_sha": "8866e5ecd91752cbea1394e809b8377e6ffe2b9d",
+        "returned_blob": "8866e5ecd91752cbea1394e809b8377e6ffe2b9d",
+        "complete_readback": true
+      },
+      {
+        "path": "input/batch32-source-index.json",
+        "bytes": 198530,
+        "lines": 1277,
+        "sha256": "b7ff29004d7445111f239888ae5f8773b7ed01f8c86e122d384f74c823f07e7d",
+        "git_blob_sha": "246f4064c059d6d405c7493a3cb850ca3850c5fc",
+        "returned_blob": "246f4064c059d6d405c7493a3cb850ca3850c5fc",
+        "complete_readback": true
+      },
+      {
+        "path": "checks/batch32-artifact-report.json",
+        "bytes": 12797,
+        "lines": 388,
+        "sha256": "cc50d4295c362519e57013da03f25666d922d9195cf5f34978c752c3df2290e4",
+        "git_blob_sha": "b461969ccf59c1a28f94146c8f336b9fbd85e746",
+        "returned_blob": "b461969ccf59c1a28f94146c8f336b9fbd85e746",
+        "complete_readback": true
+      }
+    ],
+    "total_bytes": 881992,
+    "commit": "511bb633b9fea4a6377ec56cbca23174b99c7188",
+    "tree": "1d1c4dc0afff785ee847aa6ac4edab83a68d26ae",
+    "parent": "5dad00dfc00331f8a7f1d244f885dbec265f32d2"
+  },
+  "candidate_manifest": {
+    "bytes": 3920,
+    "lines": 110,
+    "sha256": "aa93128a6151437c44a35cb7d79ed8aa0af22229742b4000c0d0ebaf78e3fb66",
+    "git_blob_sha": "d78f969fd87128d3686ff3008df99a10a441b793"
+  },
+  "publication_scope": "This receipt records completed research publication and complete readback only. It is added by a later handoff commit and cannot identify that commit from within itself. No new Forum action is claimed. Mathematical limits remain as stated in SM/SB and their complete reviews."
+}

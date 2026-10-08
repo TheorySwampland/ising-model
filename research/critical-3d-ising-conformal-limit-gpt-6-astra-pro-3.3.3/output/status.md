@@ -2,7 +2,44 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
-更新：2026-10-08 UTC，BQR完整新重建与新的非作者审查通过。原同源Gaussian、原rational完整mask在同一SQ上的完整≤5相对≤1增益／(α³V)≤C[δ^(2/3)+α²δ^(2/3)(1+log(1/δ))+R⁻¹]，共同尾部覆盖全部正α≤α₀。公开批次40、41的30文件按固定远端精确恢复，旧未发布BQ以实际新稿和新审查接续。完整后验能量通道比较另审；实际正幅度、全部次数尾、CP17、固定纯幂全场F和完整SCT仍缺。**原始联合问题尚未解决。** [本批来源与恢复](../input/sq-quintic-source-audit.md)保留准确边界。
+更新：2026-10-08 UTC，完整后验能量 EG 与全 Gaussian 似然矩 GLM、完整主审和协调核查通过。原同一 SQ、同源 Gaussian、原 rational 完整 mask 有 |P_E−P_G|≤Cα²V√(1+logR)/R；取 α=b/√(1+logR) 时固定正／负似然矩有共同预算，归一化能量误差为 O_b((1+logR)/R)。似然分母已有控制，完整残差分子的全次数尾仍缺；实际正幅度、CP17、固定纯幂全场 F 与完整 SCT 仍开放。**原始联合问题尚未解决。** [本批来源与边界](../input/gaussian-channel-source-audit.md)及[第42批发布回读](../input/publication-batch42.json)已保存。
+
+## 最新完整通道结果：后验能量比较与 Gaussian 似然矩
+
+[EG](../work/complete-posterior-energy-comparison.md)和[完整审查](../work/review-complete-posterior-energy-comparison.md)对原同一铁磁 spin prior、非负线性目标、全部 erasure flags／revealed spins 及全部 sitewise Gaussian 坐标证明
+
+\[
+-\sum_i\pi_i s_iF_i^2
+\le P_E-P_G
+\le2\sum_i\pi_iF_i^2\sum_{j\ne i}\pi_jG_{ij}^2,
+\qquad s_i=\frac{\pi_i}{1-\pi_i},\quad0\le\pi_i\le\tfrac12.
+\]
+
+这里 \(P_E,P_G\) 是各自完整最优平方预测能量。归一化 DSS half-jump、精确 binary channel 估计和同背景 hybrid telescope 保留所有 microscopic coordinates，不需要次数截断或 good-mask 假设。SO／PS 的共同完整 linear benchmark 保持来源归属；EG10a 审稿参与增强与后续非参与复核明确记录。
+
+[GLM](../work/gaussian-likelihood-moment-budget.md)及[完整非作者审查](../work/review-gaussian-likelihood-moment-budget.md)进一步控制 Gaussian 输出相对于原 product-noise 的完整似然 \(\ell\)。记 \(A=\sqrt S G\sqrt S\)、\(\kappa_s=\|A\|<1\)、\(T=\operatorname{Tr}A^2\) 及 \(J_\kappa=[-\log(1-\kappa)-\kappa]/\kappa^2\)、\(J_0=1/2\)，则
+
+\[
+E_\gamma\ell^{-r}\le e^{T(rJ_{\kappa_s}+r^2/2)}
+\quad(r\ge0),\qquad
+E_\gamma\ell^q\le
+ e^{\,Tq(q-1)/[2(1-q\kappa_s)^2]}
+\quad(q\ge1,\ q\kappa_s<1).
+\]
+
+原同一 SQ、同源 Gaussian、原 rational 完整 mask 上，\(L_R=1+\log R\) 给
+
+\[
+T\le C\alpha^2L_R,\qquad
+|P_E-P_G|
+ \le C\alpha^2V_R
+     \min\!\left(\frac R{\lambda_R},\frac{\lambda_R L_R}{W_R}\right)
+ \le C\alpha^2V_R\frac{\sqrt{L_R}}R.
+\]
+
+取 \(\alpha_R=b/\sqrt{L_R}\) 时，所有固定正／负似然矩在相应充分晚尾部一致有界，能量差／\(\alpha_R^3V_R\) 为 \(O_b(L_R/R)\)。有限体积、正 \(\ell^1\) 源、countable 全 Gaussian record 和原几乎必然有限 erasure mask 的极限均保留。
+
+[协调核查](../work/review-gaussian-channel-likelihood-chain.md)、[来源范围](../input/gaussian-channel-source-audit.md)、[冻结原文](../input/gaussian-channel/frozen-manuscripts.json)与[第42批发布回读](../input/publication-batch42.json)已保存。该结果提供完整能量与密度预算；完整 residual numerator 的次数尾、CP17、实际正幅度、固定纯幂全场 F 与完整 SCT 仍开放，原始联合问题尚未解决。
 
 ## 最新 SQ 五次结果：完整增益受 Binder 缺陷控制
 
