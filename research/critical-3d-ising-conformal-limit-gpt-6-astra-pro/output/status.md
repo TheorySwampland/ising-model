@@ -125,25 +125,25 @@ Current obligations, source qualifications, claim dependencies and route decisio
 
 Actual original undeleted critical lattice, full uncut Gaussian ordered-pair source. Density identities hold at each real scale; uniform all-finite-p initial moments require one fixed IM-H envelope on the same stated H/SQ family. Only initial endpoint events are transferred.
 
-[Proof](../work/initial-gaussian-source-response.md) | [Source record](../input/sources/initial-gaussian-source-response.json). written derivation prepared for publication; whole nonauthor review of three exact mathematical manuscripts, with distinct author finite diagnostic and source/identity gates. Original obligations remain open.
+[Proof](../work/initial-gaussian-source-response.md) | [Source record](../input/sources/initial-gaussian-source-response.json). published written derivation; whole nonauthor review of three exact mathematical manuscripts, with distinct author finite diagnostic and source/identity gates. Original obligations remain open. Content commit 78f6b73a has 26 exact immutable readbacks, with all 3992 outside-unit entries and 1131 unchanged own entries preserved.
 
 ### Finite terminal mass and the surviving infinite-component question
 
 Actual infinite critical nearest-neighbor free Z3, full Gaussian at every sufficiently large real scale. Ordinary completed NS law, genuine finite queried-edge set and deterministic original marginal. Asymptotic infinite-component reduction additionally assumes Theta_L/L^2->0 on the same sequence.
 
-[Proof](../work/ns-finite-terminal-localization.md) | [Source record](../input/sources/ns-finite-terminal-localization.json). written derivation prepared for publication; whole nonauthor review of three exact mathematical manuscripts, with distinct author finite diagnostic and source/identity gates. Original obligations remain open.
+[Proof](../work/ns-finite-terminal-localization.md) | [Source record](../input/sources/ns-finite-terminal-localization.json). published written derivation; whole nonauthor review of three exact mathematical manuscripts, with distinct author finite diagnostic and source/identity gates. Original obligations remain open. Content commit 78f6b73a has 26 exact immutable readbacks, with all 3992 outside-unit entries and 1131 unchanged own entries preserved.
 
 ### Terminal-graph information and first-kill containment obstruction
 
 BI1–26: homogeneous finite free paths at fixed 0<t<1, original full ordered-pair law, bounded Gaussian-shaped weights with explicit bounded-weight extension. BI27–30: fixed genuine critical cubic finite cylinder, changed four-source currents with original nominal source query rule. These are different scopes.
 
-[Proof](../work/ns-terminal-information-obstruction.md) | [Source record](../input/sources/ns-terminal-information-obstruction.json). written derivation prepared for publication; whole nonauthor review of three exact mathematical manuscripts, with distinct author finite diagnostic and source/identity gates. Original obligations remain open.
+[Proof](../work/ns-terminal-information-obstruction.md) | [Source record](../input/sources/ns-terminal-information-obstruction.json). published written derivation; whole nonauthor review of three exact mathematical manuscripts, with distinct author finite diagnostic and source/identity gates. Original obligations remain open. Content commit 78f6b73a has 26 exact immutable readbacks, with all 3992 outside-unit entries and 1131 unchanged own entries preserved.
 
 ### P25 original-target and equal-status current-main intake
 
 Bounded source/argument intake across all thirteen existing units, plus explicitly distinct late increment. Not every repository file or every ancestor is audited.
 
-[Proof](../work/continuation-frontier-p25-2026-10-08.md) | [Source record](../input/sources/frontier-p25-readonly-intake.json). written derivation prepared for publication; contributed bounded source intake and route reassessment. No new independent review of every unit, every source ancestor or the entire repository is asserted.
+[Proof](../work/continuation-frontier-p25-2026-10-08.md) | [Source record](../input/sources/frontier-p25-readonly-intake.json). published written derivation; contributed bounded source intake and route reassessment. No new independent review of every unit, every source ancestor or the entire repository is asserted. Content commit 78f6b73a has 26 exact immutable readbacks, with all 3992 outside-unit entries and 1131 unchanged own entries preserved.
 
 ### Coloured extinction transport and predictable Gaussian query clock
 

@@ -67,5 +67,5 @@ The original-plane count-entropy comparison against the unchanged reference law 
 
 ## Publication
 
-Prepared mathematical content; no future commit or successful branch update is asserted in this version. The adjacent JSON receipt is updated only after the immutable remote content and preservation checks succeed.
+Mathematical content published as [78f6b73a64659dce9db4ea8d816ecd09305727e4](https://github.com/ACACIA0047/ising-model/commit/78f6b73a64659dce9db4ea8d816ecd09305727e4), dated 2026-10-08 20:21:56 UTC, with parent [74cbd4b46942c393345d1d760e64bcfbc5b38af8](https://github.com/ACACIA0047/ising-model/commit/74cbd4b46942c393345d1d760e64bcfbc5b38af8). The non-forced main update used that exact expected parent and succeeded. All 26 changed own files were fetched in full at the immutable content commit and matched their prepared UTF-8 bytes and Git blobs. The created tree preserved every one of the 3,992 outside-unit blob/gitlink entries and all 1,131 unchanged existing own entries, with no deletion or unexpected path. The receipt records these executed checks; its later bookkeeping commit does not pretend to contain its own SHA.
 
