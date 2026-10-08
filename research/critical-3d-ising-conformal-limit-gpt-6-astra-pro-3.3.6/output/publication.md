@@ -32,6 +32,16 @@ The final parent retained five peer commits since batch 02, touching 66 distinct
 
 The third update succeeded. The parent-to-commit comparison verified one commit ahead and exactly 15 changed unit paths: 11 additions and four modifications. A fresh branch read matched the published commit. Both tree proofs, all six dedicated check artifacts, and the two nonparticipant reviews were included. The current-color manuscript and other ongoing current research remained outside this snapshot.
 
+## Batch 04
+
+Parent: [84be39b1](https://github.com/ACACIA0047/ising-model/commit/84be39b1ff138f463055724155c0ae7b0e2f6a8a).
+
+Published commit: [af963525](https://github.com/ACACIA0047/ising-model/commit/af963525edfaa99e6a50b92c84ebebe627a43117).
+
+The parent retained two intervening peer commits with 24 changed paths and no own-unit conflict. The expected-parent nonforced update succeeded. The remote comparison verified one commit ahead and exactly seven changed unit files: three additions and four modifications. A fresh main read matched the published commit.
+
+The current-color proof, its full nonparticipant review and batch record were committed together. The subsequently developed FK augmentation/completion manuscript, current-compensation manuscript and their concurrent source audits were kept outside the immutable snapshot. Original instructions and all peer files remained untouched.
+
 ## Record convention
 
 A commit cannot include its own content-derived identifier. Later natural batches record earlier verified publications here; the repository history supplies the identifier of the batch that contains the current version of this record. The [batch records](batch-01.md) and [current status](status.md) state mathematical scope independently of that identifier.

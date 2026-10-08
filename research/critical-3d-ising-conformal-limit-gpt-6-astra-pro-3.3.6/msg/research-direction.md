@@ -49,7 +49,20 @@ D(f\mu\Vert\mu)=D(m\mu\Vert\mu)+I(S;q),
 \]
 The unforced coloring entropy is at most \(\log2\), while its entire source current record may contain much more information. The even two-site coefficient is an enhanced connection probability of the full current union. It is not the scalar correction \(A_w-\delta_w\) of a separate two-component collision experiment.
 
-The next bounded research tasks are to compare those two actual same-source responses without dropping partition factors, and to determine whether a precisely normalized FK augmentation can complete the infinite-current component law. The former must not identify two distinct compensation terms by analogy. The latter must not assume domain monotonicity of a single current at twice critical coupling or interchange an infinite connection event with local convergence. A source-only current remains a different law from the present sourced-plus-vacuum union.
+Those two bounded tasks have now produced reviewed results. The [FK output proof](../work/current-fk-completion.md) gives the same-source density \(\rho=C^{-1}\sum_DW_D^2\) and full-output information ceiling \(\log(3-2\delta)\). A source-averaged tail transfer has constant at most \(\sqrt3\), without revealing a particular source pair. The resulting actual critical component-color identity and fixed summable-source recovery are proved in the required order.
+
+The [priority audit](current-completion-peer-scope.md) found existing broader FE/ID completion results in Ising 3.3.3. Their scope is credited. This unit's current-record argument is an independent reconstruction used to complete its new hidden-mark FK/color interface, not another claim to first establish qualitative current finiteness or complete-record convergence.
+
+The [same-source compensation proof](../work/current-cluster-comparison.md) excludes the tempting payment \(\operatorname{Var}(m)\le K(A-\delta)\) for every universal finite \(K\). Its actual induced-path family has an exponentially divergent ratio while the physical \(\delta\) tends to one half. This does not settle \(\operatorname{Var}(m)\le K\delta\), and does not justify abandoning that distinct candidate.
+
+The remaining exact finite interface is
+\[
+2[\delta+\operatorname{Var}(m)]=B_{\rm col}-J_{\rm col},
+\qquad J_{\rm col}\ge0.
+\]
+Here \(B_{\rm col}\) weights collisions by a same-color likelihood overlap; it is not the unweighted augmented collision \(A\). A useful next estimate must retain that weight or exploit an original-current spatial response. The newly bounded FK output gives a common physical probability space for the attempt. Its containment supplies upper-tail control only, so a large FK component cannot by itself give a lower bound for the underlying current component or its native two-source intersection.
+
+The current source fields, original normalizers, all original marks and the fixed-source limit order are now explicitly connected. Further work should target the missing quantitative response. Reproving current nonpercolation, repeating completed tree threshold scans, or replacing the response by the already disproved scalar correction would not add evidence.
 
 ## Retained open branch
 
