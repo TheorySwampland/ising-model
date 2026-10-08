@@ -8,6 +8,21 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 最新平面结构：原临界态条件乘积与真实删点上界
+
+第61批采用 [PD](work/reflection-plane-erasure-deletion-bound.md) 及 [完整非作者审稿](work/review-reflection-plane-erasure-deletion-bound.md)。对任意微观整面图样的有限半空间核，DSS 与临界 plus 磁化给统一局部 TV 消失；先支付两侧外边界误差再用 DLR 条件平均，得到原临界态中给定完整微观平面后的两半空间条件乘积。真实 pin pattern 下的 FKG 正包络和同一删点图 DSS 比较随后控制原完整 erasure/Gaussian 的 hard gap。
+
+| 本批接口 | 已证范围 |
+| --- | --- |
+| 反射平面 | \(P_P(F)=E(F\theta F)\)，保持非中心化；对原态 \(L^2\) 半空间目标成立 |
+| 真实删除 | 原 flags 下 \(0\le P_P(F)-P_{\mathsf E_\alpha}(F)\le\mathcal D_q(\alpha;Z)\)，其中 \(\mathcal D_q=E_BG^{\rm f}_{\mathbb Z^3\setminus B}(Z,\theta Z)\) |
+| 完整 Gaussian | 同一正包络下 gap 至多 \(\mathcal D_q(\nu\alpha;Z)\)，\(\nu=\operatorname{sech}^2(6\beta_c)\)；固定 scale 的可数坐标通过 |
+| 原 SQ 平面校准 | 完整 Gaussian 平面 \(\lambda_R^{\rm pl,G}\asymp\lambda_R/R\)，\(q_R^*\le CR^{-1/2}\)，自然 profile 高度 \(\Theta(R)\) |
+
+**PD19? 仍开放：** 需要先在原同一 SQ 取 \(R\to\infty\)，再让强度 \(M\to\infty\)，证明 \(\mathcal D_R(M)\) 的 limsup 为零。DSS 现有总剂量界控制删除损失的上界，不能反向推出该衰减。微观平面条件乘积不自动成为宏观 trace 的条件乘积，也不支付完整 strip/retained CP17 恢复。
+
+root 保持作者侧角色，current_six_degree_continuation 完成独立非作者全审；两个冻结正文均保持。[来源与采用范围](input/reflection-plane-source-audit.md)、[原始冻结档案](input/reflection-plane-intake/frozen-manuscripts.json)、[作者只读 intake](input/reflection-plane-intake/peer-plane-scope-intake.md) 和 [第60批回执](input/publication-batch60.json) 可核对。无条件正 Binder 幅度、完整二阶/native/hard 预算及固定纯幂全网格全部矩的原非高斯共形目标仍未解决。
+
 ## 最新空间预算：原四源的逐点占据与单标记边缘
 
 第60批[OI正文](work/pointwise-fourth-deficit-and-collision-occupation.md)与[完整非作者审稿](work/review-pointwise-fourth-deficit-and-collision-occupation.md)已采用。原同一 Schwartz 自源碰撞律中，两个整数平移平均给 \(q_R(z)/D_R\le C_fR^{-3}\)，在固定有缓冲正 core 有匹配下界。实际占据因此全空间至多 \(C_f\chi_R/R^3\)，在内 core 至少 \(c_f\chi_R/R^3\)。

@@ -14,6 +14,8 @@
 
 ### 补充背景
 
+2026-10-08 UTC，第61批[PD反射平面与真实删点界](work/reflection-plane-erasure-deletion-bound.md)及[完整非作者审稿](work/review-reflection-plane-erasure-deletion-bound.md)已采用。原临界态给定完整微观平面后的两侧条件乘积成立；原完整 erasure/Gaussian 的 hard gap 由同一随机删点自由态跨面相关性控制；同 SQ 的完整 Gaussian 平面校准成立。PD19? 所需先 R 后强度的衰减仍开放，微观条件乘积未提升为宏观 trace 结构。[来源与限序](input/reflection-plane-source-audit.md)、[原 intake](input/reflection-plane-intake/peer-plane-scope-intake.md)和[第60批回执](input/publication-batch60.json)已存。原正 Binder 幅度、完整二阶/native/hard 恢复及固定纯幂全网格全部矩的非高斯共形目标尚未解决。
+
 2026-10-08 UTC，第60批[OI逐点亏量与占据](work/pointwise-fourth-deficit-and-collision-occupation.md)和[完整非作者审稿](work/review-pointwise-fourth-deficit-and-collision-occupation.md)已采用。原同一Schwartz碰撞律中 q_R(z)/D_R≤C/R³，正core内双向可比；原K占据概率为χ_R/R³量级，固定物理标签边缘精确为f_R(z)q_R(z)/D_R。确定小区域有体积分数预算；单mark弱极限有受控Lebesgue密度，但不推出joint密度、随机间距或field极限。[来源历史](input/pointwise-occupation-source-audit.md)、[原checkpoint](input/pointwise-occupation-intake/pre-freeze-checkpoint.md)和[第59批回执](input/publication-batch59.json)已存。原无条件δ_R、二阶/native/hard预算及固定纯幂全网格全部矩的非高斯共形目标仍未解决。
 
 2026-10-08 UTC，第59批[SV可选种子方差降阶](work/optional-seed-variance-collapse.md)及[完整非作者审稿](work/review-optional-seed-variance-collapse.md)已采用。原同一Schwartz四自源扩充律中 E(F_R−μ_R)²≤Cχ_R^(3/2)，故归一化条件均值的L²差趋零；共同正窗口另由LQ与条件Markov取得。停止记录均值平方和正residual协方差的χ_R²预算仍未证，算子范数保持O(χ_R)，原无条件δ_R未取消。[来源与角色](input/optional-seed-variance-source-audit.md)、[AQ精确后来绑定](input/optional-seed-variance-intake/adoption-bindings.json)及[第58批回执](input/publication-batch58.json)已存。固定纯幂全网格全部矩与非高斯完整共形原始问题未解决。
