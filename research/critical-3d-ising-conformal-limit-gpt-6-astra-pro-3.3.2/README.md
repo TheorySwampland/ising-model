@@ -2,7 +2,15 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: exact posterior drift and a growing native remainder
+## Latest research batch: actual output identities and all Schwartz Gaussianizing moments
+
+Batch62 publishes two separately reviewed results. [JI](work/true-output-radial-and-divergence-identities.md) derives exact radial and weighted-divergence identities for the genuine EH/JD output experiment. It also identifies the source-summed mean-score cancellation and the component-dependent covariance term left after inserting the deletion energy. The [review](work/review-true-output-radial-and-divergence-identities.md) checks all finite integration-by-parts boundary terms and the actual source normalization. Positive-time control remains open.
+
+[CG](work/independent-vacancy-schwartz-gaussianization.md) composes peer CA's independently punctured covariance concentration with the reviewed SD positive-envelope/Lee--Yang argument and defect-unit CLK's finite fourth-kernel comparison. On CA's unchanged hypothesized Binder-vanishing sequence, it proves all fixed Schwartz Gaussian mixed-moment asymptotics at the actual independent dose, retaining the actual prelimit mean covariance. It also proves uniform negative-Hermite-space tightness and Gaussianity of every subsequential field limit on that branch. The [separate review](work/review-independent-vacancy-schwartz-gaussianization.md) reconstructs the all-order constants, complex analytic passage, mean-centering, cutoff order and field tightness.
+
+The original critical target remains open. Neither result identifies the covariance means, rules out the Gaussianizing branch, proves a native positive witness or supplies the fixed-power all-real-mesh non-Gaussian conformal limit. Exact raw sources, reviews and author roles are retained in the [source index](input/batch62-source-index.json).
+
+## Previous research batch: exact posterior drift and a growing native remainder
 
 Batch61 publishes two separately reviewed deductions. [JD](work/posterior-covariance-deletion-drift.md) differentiates the actual posterior-weighted covariance deletion budget, retaining the full Itô cross term and the alternative-model innovation correction. It proves initial contraction by both a filtering calculation and a repeated-pin cumulant identity. Its explicit positive-time remainder is still unpaid; the [review](work/review-posterior-covariance-deletion-drift.md) does not infer global decay from the initial sign.
 

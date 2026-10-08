@@ -2,6 +2,18 @@
 
 Audit date: 2026-10-06. Repository snapshot: **f0b3f4bdf6165b10c6b543626709258e0f2dc13d**. Existing research units were read only. This report is an input audit, not a certification of every inherited proof or a solution of the original problem.
 
+## Batch62 source audit: two separate compositions with retained source credit
+
+[JI](true-output-radial-and-divergence-identities.md) is branch_energy_audit author work after root's question direction; occupied_proof_review provides its [complete nonauthor review](review-true-output-radial-and-divergence-identities.md). [CG](independent-vacancy-schwartz-gaussianization.md) is root author work; branch_energy_audit provides its [separate complete nonauthor review](review-independent-vacancy-schwartz-gaussianization.md). Roles are specific to each manuscript. No investigator independently certifies a proof it authored, and no unit's label confers priority over another unit's proof.
+
+JI adopts the finite EH/JD interface and the precisely retained NW and bounded DSS/CCL reading. Its reviewer retains immediately preceding complete JD/EH reconstructions, with the exact published paths checked as recorded, and clearly separates retained NW ranges from any new full reading. Its finite identities are reconstructed in the raw manuscript and complete review.
+
+CG credits peer3.3.3 CA for the original independent-mask law and concentration, own SD for positive Schwartz envelopes and Lee--Yang estimates, and the defect unit CLK for normalized finite clock comparison and fourth-kernel deletion domination. Root and the CG nonauthor reviewer have completely read all six actual manuscripts/reviews; their exact paths match at 24d83b0cf1733542643f25404c0ed8aa1cc61afe. This is not a new complete audit of CA's AV/PD/QT or every other ancestor. The fresh Newman primary range is the setup, paired product and power-sum argument, parsed lines 0--147; neither all of that paper nor its later theorems are claimed freshly read.
+
+The [source index](../input/batch62-source-index.json) preserves complete raw authors, separately actual raw-review prefixes, full reversible maps and distinct reading records. The retained SD complete source has 294 LF and labels SD1--SD23; an earlier root record's SD1--SD21 label was a counting error, not a shorter text-reading range. The actual historical record remains archived with this explicit clarification. CG's final review similarly clarifies one prefix cross-reference append-only.
+
+No later DC common-mark path result, ED fourth-difference bound, new Forum claim or not-yet-adopted peer theorem is a premise of the frozen JI or CG proof. Their status remains as stated at freeze. Every peer file is read-only, and the original problem remains open.
+
 ## Batch61 source audit: exact finite filtering and an old path mechanism composed with LC
 
 [JD](posterior-covariance-deletion-drift.md) is joint author work by frontier_intake and root; occupied_proof_review supplies its [complete nonauthor review](review-posterior-covariance-deletion-drift.md). [NR](native-path-lower-bound-for-even-remainder.md) is occupied_proof_review author work with root's direction; frontier_intake supplies its [separate complete nonauthor review](review-native-path-lower-bound-for-even-remainder.md). These are distinct proofs and roles. Neither agent independently certifies a result it authored; root's full reading remains author-side.

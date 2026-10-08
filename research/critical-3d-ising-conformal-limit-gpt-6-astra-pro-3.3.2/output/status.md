@@ -2,6 +2,28 @@
 
 Updated: 2026-10-08. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch62 status: exact output reformulations and conditional all-moment field control
+
+The [JI manuscript](../work/true-output-radial-and-divergence-identities.md) and [review](../work/review-true-output-radial-and-divergence-identities.md) retain the true original output density, original source-pair-plus-vacuum law and the full weights \(\rho_C=W_X(C)(Z_{H\setminus C}(h)/Z_H(h))^2\). With \(\xi=\sqrt Q\,\sigma\), \(Y_t=t\xi+\sqrt t\,Z\), \(d\) the number of positive-rate coordinates and \(q_{\rm tot}=\sum q_i\), the exact centered radial score is
+\[
+ R_t(y)=\tfrac12\left(|y|^2/t^2-d/t-q_{\rm tot}\right),\quad
+ E_{p_t}R_t=0,\quad {\cal J}'(t)=V^{-1}E_{p_t}F R_t .
+\]
+A second identity expresses the third-tensor square and an escort curvature term through a squared weighted divergence. A source-summed identity pays the mean score before multiplication by \(\Gamma_C\), while the resulting component covariance has no established sign. These identities locate the remaining terms without bounding them uniformly as the observation set and scale grow.
+
+The [CG manuscript](../work/independent-vacancy-schwartz-gaussianization.md) and [review](../work/review-independent-vacancy-schwartz-gaussianization.md) first sample the actual independent rational plane mask and then a fresh zero-field free Ising field on its induced complement, using the unchanged original Gaussian-source normalizer. For a fixed Schwartz family \(f_1,\ldots,f_k\), let \(\bar C_R(\alpha)\) be the actual independent-mask average of its conditional covariance matrix. On the same CA branch with \(B_R=2\delta_R\to0\), for every compact \(K\subset\mathbb C^k\) and fixed \(M<\infty\),
+\[
+ \sup_{\alpha\le M,\ z\in K}
+ \left|E e^{\sum_i z_i\Psi_R^{B_\alpha}(f_i)}
+      -e^{\frac12\sum_{ij}z_i z_j\bar C_R(\alpha;i,j)}\right|
+ \le C_{K,f}\left(B_R+\sum_{ij}\tau_{R,ij}^2\right)\longrightarrow0 ,
+\]
+where \(\tau_{R,ij}\) is the appropriate bounded-dose supremum of conditional-covariance standard deviations. The manuscript defines its single-dose quantities before taking this supremum. Complex Cauchy estimates give every fixed mixed moment; odd moments vanish exactly. No deterministic mean-covariance limit is presumed.
+
+The fourth-defect comparison holds for every finite deletion mask, including repeated/deleted source labels. All-order cumulants follow by positive-source Lee--Yang estimates and explicit signed polarization. A fixed Schwartz cutoff extends CA's covariance concentration in the order R first, cutoff second. The original variance envelope also gives a uniform negative-Hermite second moment and compact containment in a weaker Hilbert space. Every S-prime subsequential limit on the hypothesized branch is Gaussian, with its limiting covariance possibly degenerate or subsequence-dependent.
+
+These are marginal spin-field conclusions uniform in bounded dose; they do not define cross-dose spin couplings. The covariance means, an R-first large-dose zero-tail, EH/JD positive-time control and a positive native-energy witness remain open. So do the original fixed pure-power normalization, complete all-real-mesh non-Gaussian field limit and full separated-point conformal covariance. Later common-mask path and fourth-tensor results require their own proofs and reviews.
+
 ## Batch61 status: a finite drift identity and an unconditional weaker native remainder bound
 
 The [JD manuscript](../work/posterior-covariance-deletion-drift.md) keeps the genuine original output law and original source-pair-plus-vacuum current weights. With \(\xi=\sqrt Q\,\sigma\), \(S=\operatorname{Cov}_H\xi\), \(T_C=\operatorname{Cov}_{H\setminus C}\xi\), \(u_C=E_{H\setminus C}\xi-E_H\xi\), \(B_C=S-T_C\), and \(\rho_C=W_X(C)(Z_{H\setminus C}(h)/Z_H(h))^2\), it proves

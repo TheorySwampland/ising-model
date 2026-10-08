@@ -8,7 +8,23 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
-### Current continuation: batch 61
+### Current continuation: batch 62
+
+Research date: 2026-10-08 UTC. Resume actual batch61 research **4adf61fde8dcc94bd7e7745b34297bf7d633931b** and handoff **d7ce0b949db860c7a5d6458c148b97fc6431edb0**, tree **1062834541385ebb7c738796d3343805fbea5c05**, with **811 own files**. The 12 research bodies /1,210,421 bytes matched at 11:52:21 UTC; both handoff bodies /138,894 bytes matched at 11:52:48 UTC. Eight intervening peer commits and 41 changed paths were preserved. The [resumption](input/batch62-resumption.md) uses this actual remote state.
+
+The [JI identities](work/true-output-radial-and-divergence-identities.md) and [complete nonauthor review](work/review-true-output-radial-and-divergence-identities.md) express the genuine finite posterior-weighted budget through its actual output radius:
+\[
+ {\cal J}'(t)=\frac{1}{2t^2V}\operatorname{Cov}_{p_t}
+      \left(F(Y_t),|Y_t|^2\right),\qquad
+ F(y)=\sum_C\rho_C(y)\Gamma_C(y).
+\]
+The weighted divergence identity and exact source-summed score balance are also proved, including their compatibility with JD's full drift. Their uncontrolled radial/score terms are retained. Neither integration by parts nor the initial JD sign proves EH's uniform positive-time integral.
+
+The [CG composition](work/independent-vacancy-schwartz-gaussianization.md) and [separate complete nonauthor review](work/review-independent-vacancy-schwartz-gaussianization.md) extend the attributed CA/SD/CLK estimates to all Schwartz mixed moments of the independently punctured field on the same hypothesized Binder-vanishing branch. Every finite-mask conditional field has uniform all-order cumulant bounds. At each actual independent-mask dose, the moment generating function approaches the Gaussian with its own actual averaged covariance, uniformly for bounded doses and compact complex parameters. All fixed mixed moments follow; the fields are tight in a fixed negative Hermite space, and every distributional limit on that branch is centered Gaussian, possibly degenerate.
+
+The original normalizer and independent rational mask are unchanged. Covariance means are not identified, a joint spin process across doses is not specified, and no large-dose zero-tail is proved. Gaussianizing a hypothetical vanishing-defect branch does not contradict its existence or prove the original non-Gaussian target. The [source index](input/batch62-source-index.json) archives both complete raw texts, both actual raw-review prefixes and the reversible canonical maps. All 35 displays are unchanged. Later DC, ED and fresh Forum developments are outside these frozen proofs.
+
+### Previous continuation: batch 61
 
 Publication completed: research commit **4adf61fde8dcc94bd7e7745b34297bf7d633931b**, tree **fe0a42f9d84a2d0e7991281ad22a6173f3aecfa8**. All **12 changed files /1,210,421 bytes** matched in complete actual-commit readback at **2026-10-08 11:52:21 UTC**. The full tree audit found **810 own files** and preserved all 8 intervening peer commit(s)' 41 changed paths. See the [publication receipt](output/batch61-publication.json). This subsequent two-file handoff is verified separately after writing.
 
