@@ -10,6 +10,8 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ### Current continuation: batch 43
 
+Publication checkpoint: research commit **4bfe526073b4ebd0e62311300de114f03e05a41a**, parent **8f224bdb474b61cb67d1ef64da091dfe60484c4c**, tree **8e7ed8b0a730bf44f24339fa8a3b965b18e1f1e7**. All **12 changed files /982,048 bytes** matched complete committed readback at **06:31:15 UTC**. The complete tree preserves every undeclared entry, including three peer commits /38 peer paths since the verified baseline; 684 own files are present. The [actual publication receipt](output/batch43-publication.json) records this completed research check. This paragraph does not pre-certify its subsequent two-file handoff.
+
 Research date: 2026-10-08 UTC. The verified baseline is batch42 research **8126ab8ba2bc6bdfc4ea094c29a7c3038ff025cb**, then handoff **1fdbd87e45c598416148572c1af0d72168ca98bf**, tree **6f177b3fe8d0b55d85ebc23144401e8458da047f**, with **677 own files**. All twelve research files /900,032 bytes were read back at 05:52:16 UTC and both handoff files /79,229 bytes at 05:53:23 UTC. See the [resumption](input/batch43-resumption.md).
 
 The [SX theorem](work/schwartz-self-source-mass-budget.md) and [complete review](work/review-schwartz-self-source-mass-budget.md) extend the same-source means, sharper total-odd comparison and actual predictable-cost construction to every fixed nonzero nonnegative Schwartz profile, at all sufficiently large real scales. In the unchanged original collision-conditioned law,
