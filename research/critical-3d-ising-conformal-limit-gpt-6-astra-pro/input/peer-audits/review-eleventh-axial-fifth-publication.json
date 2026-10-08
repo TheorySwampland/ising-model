@@ -1,0 +1,646 @@
+{
+  "unit": "Ising 3.3.1",
+  "date": "2026-10-08",
+  "reviewer": "survey_geometry",
+  "verdict": "PASS: no mandatory editorial, provenance or declared-scope correction in the final 21-path snapshot",
+  "role": "Bounded publication review. Earlier complete non-author FS1-FS24 mathematical reviewer; not BR author or BR mathematical reviewer. This is not a repeat complete BR proof or primary-paper audit.",
+  "execution_boundary": {
+    "repository_written": false,
+    "peers_written": false,
+    "frozen_math_written": false,
+    "assembly_run": false,
+    "gate_run": false,
+    "numerical_tests_run": false,
+    "remote_mutation": false,
+    "outputs": [
+      "peer-read/review-eleventh-axial-fifth-publication.md",
+      "peer-read/review-eleventh-axial-fifth-publication.json"
+    ]
+  },
+  "read_scope": {
+    "complete": [
+      "current ENTRY",
+      "new axial/fifth handoff Markdown and decoded JSON",
+      "new BR and FS source records",
+      "four author/review manifests",
+      "complete semantic research-plan delta",
+      "complete BR independent mathematical review"
+    ],
+    "bounded": [
+      "BR author lines 1-116: objects, theorem, scale and susceptibility comparison",
+      "CATALOG and status delta",
+      "prior DS source clarification and pinned DS definition/field paragraph",
+      "tenth review introduction, snapshot/refresh metadata and all historical 15 bindings",
+      "complete 96 source-preservation delta"
+    ],
+    "retained": "Separate complete non-author FS1-FS24 mathematical review at unchanged frozen bytes; historical primary-source scopes are not renewed."
+  },
+  "snapshot": {
+    "head": "96a3713d1d218cd7ff91208f6275fdaed3a4d859",
+    "staged_own_paths": 21,
+    "working_equals_staged": true,
+    "publication_not_asserted": true,
+    "prepared_tree_reported_by_coordinator": "26ff963648a977356b7df89268e7d3997175bff0"
+  },
+  "bindings": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/CATALOG.md",
+      "bytes": 79200,
+      "lines": 902,
+      "sha256": "96a7983e9a638a88c8f84191ea004744ba9392012438c0e44bbecbd4b04c6e69",
+      "git_blob": "5dc506ad8d7dff1491d1247499944118a70fa041",
+      "stage_equals_worktree": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/ENTRY.md",
+      "bytes": 19520,
+      "lines": 73,
+      "sha256": "e87215ae7e3c8d405dfc9557dad314d2acbaf0b2003206416134a5de35639fa1",
+      "git_blob": "dd614fe3b65831faa27c384585be29ba0605cbe3",
+      "stage_equals_worktree": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/bulk-cubic-plane-records-author-manifest.json",
+      "bytes": 12941,
+      "lines": 179,
+      "sha256": "ad8d2e9b3e79d6015285d35d73b1ec230dd142a71d9976fcb63a032c87cae875",
+      "git_blob": "03e3e486fa1b019450396007c15c74fbb9ed48d5",
+      "stage_equals_worktree": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/bulk-cubic-plane-records-review-bindings.json",
+      "bytes": 13032,
+      "lines": 230,
+      "sha256": "636757124286a83dbbd28b721f5a1b4d13315ba2059936886cafa567a79f43ff",
+      "git_blob": "77633704a13d17e608f3931604898d5f2c7380c9",
+      "stage_equals_worktree": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/fifth-residual-author-manifest.json",
+      "bytes": 3167,
+      "lines": 69,
+      "sha256": "2bfd040ed26377ebd85a8ea12c2f9ce1884f38a6ea5c7ed99b76aa7c64d913df",
+      "git_blob": "980786ad1c77205f25f6da5fa7ae2fe9ea0975aa",
+      "stage_equals_worktree": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/fifth-residual-review-bindings.json",
+      "bytes": 6375,
+      "lines": 137,
+      "sha256": "bdf788c07e780c077aec4f7530ab7bd3225bc54f27c32d8740fefddcaed8b44e",
+      "git_blob": "bba260399b960b952ee775d7d0c539f8eed57e51",
+      "stage_equals_worktree": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/replica-localization-047b-source.txt",
+      "bytes": 16229,
+      "lines": 335,
+      "sha256": "1fd3ec338da4a917df2923967578598282b07b0c975a056275ce7292be4ef361",
+      "git_blob": "617875d7af62c2547d47078407154839f23bb933",
+      "stage_equals_worktree": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/review-tenth-uniform-cubic-publication.json",
+      "bytes": 24099,
+      "lines": 430,
+      "sha256": "96ce937cd7cdd386043355ebbeaf3be37c654db879f973264bb16849e5e5b46d",
+      "git_blob": "0f3559dbdc8cb79b33a519a59c5d38a27d593674",
+      "stage_equals_worktree": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/review-tenth-uniform-cubic-publication.md",
+      "bytes": 13959,
+      "lines": 82,
+      "sha256": "e6d84e51afbb7079af364e936a22169b38bb91a36bd6905e19f95f5b1b404e1b",
+      "git_blob": "94b89073c9c352464065d87be2fb3ff33ecd7ecc",
+      "stage_equals_worktree": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/research-plan.json",
+      "bytes": 204479,
+      "lines": 3388,
+      "sha256": "aba2d034e888b0bc48daaaa00c3a6587c286c73c2499d39d6f6d49bcec777511",
+      "git_blob": "757ec6d11d2baba2690a10f335b7f32cf595aa3a",
+      "stage_equals_worktree": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/bulk-cubic-budget-on-plane-records.json",
+      "bytes": 15015,
+      "lines": 192,
+      "sha256": "0804e6cf9f883c518f6847fd0d35d88f2b9381c2ac5a70c5969a4d4202760f4a",
+      "git_blob": "d8ba9b3cd6f50efc572877227dec4ff0ad223fd4",
+      "stage_equals_worktree": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/d8e193-all-degree-schur-intake-and-budget.json",
+      "bytes": 8834,
+      "lines": 107,
+      "sha256": "0adaa44b4cdb31c06a9ddd972db4fd1fd3afaf60dcbc6db2595eb1f14aaecd1f",
+      "git_blob": "1c0579c087f0ec8c6ccb91c3bf004fc4a8b65d29",
+      "stage_equals_worktree": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/fifth-residual-six-point-budget.json",
+      "bytes": 7631,
+      "lines": 95,
+      "sha256": "ced5855cee852530b5fb7e59a6d2d9ede9ac74e57ebe4c3d2fb33c4a58e474dd",
+      "git_blob": "b2cb7e78c05e64459530aba8f2ca99273dcc6075",
+      "stage_equals_worktree": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/ordinary-fold-connector-defect-interface.json",
+      "bytes": 6501,
+      "lines": 92,
+      "sha256": "a0bc5658ccdff0dd837efaf00e1f9ff32460e9be0abe389b8c0ab2aeda567071",
+      "git_blob": "0ef58d95676f482ef55a65da5108fc3717431493",
+      "stage_equals_worktree": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/axial-cubic-and-fifth-response-2026-10-08.json",
+      "bytes": 13158,
+      "lines": 256,
+      "sha256": "48b94cae5875b6d2dc03b6b13a5e487ee8a8f386b1902361126af24659422371",
+      "git_blob": "ef84026c8a86d3d8bc94377e109bb7d0d1d1afff",
+      "stage_equals_worktree": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/axial-cubic-and-fifth-response-2026-10-08.md",
+      "bytes": 13319,
+      "lines": 155,
+      "sha256": "9d247a19981c308cdc7ffe153a282c451fe87cfb04bef6c892dc12ca69bbf538",
+      "git_blob": "dab6d0615a932f1f9f1658a7552bc3387e0c1e4e",
+      "stage_equals_worktree": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/status.md",
+      "bytes": 41599,
+      "lines": 372,
+      "sha256": "aeb0e9457dbf1e55a00abfeafedf53ecd64216b83eccb4c2a312c73c7809ff8f",
+      "git_blob": "116bfe4a803344517021fa6981255f706abf13b5",
+      "stage_equals_worktree": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/bulk-cubic-budget-on-plane-records.md",
+      "bytes": 20349,
+      "lines": 337,
+      "sha256": "200a6003b19aadd0e289e9249bb4d76562a4dc86ca2aeb4f573fdaa9e70306af",
+      "git_blob": "fd02042a9b9a10c937295baa60cac8e0521b967d",
+      "stage_equals_worktree": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fifth-residual-six-point-budget.md",
+      "bytes": 20617,
+      "lines": 347,
+      "sha256": "61e62357c2bef4891d7bd362a3dcf627abe66fd0b9e11c85540f4cb12c6450c0",
+      "git_blob": "b62514f71c2db74982970636fdd9c6e978971597",
+      "stage_equals_worktree": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-bulk-cubic-budget-on-plane-records.md",
+      "bytes": 17162,
+      "lines": 140,
+      "sha256": "551978823335cb0ab2a25b0c470ff4ba94d764d9c5423278c6e9791d60c750e8",
+      "git_blob": "60b7899f06d27abf0b6f8f8bf0efe70037adedb5",
+      "stage_equals_worktree": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-fifth-residual-six-point-budget.md",
+      "bytes": 19046,
+      "lines": 197,
+      "sha256": "6d241e5acf24b4d46e820cdee71ca72557852ca4c326227f64c272d10da3a842",
+      "git_blob": "2257b308c2ff9cabb9fe48d973a8b1cc04da0a56",
+      "stage_equals_worktree": true
+    }
+  ],
+  "source_pin_checks": [
+    {
+      "source_record": "bulk-cubic-budget-on-plane-records",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/plane-susceptibility-lower-bound.md",
+      "commit": "4f87192f4d93489edb977907ac7eff842be77134",
+      "bytes": 14829,
+      "lines": 263,
+      "sha256": "5cbedb6ae4c62f89fda8be03c879d188e972e21f2e887d3685e92721a3794a42",
+      "git_blob": "63955e94e48893c58da008df87c7ceb999bde8c8",
+      "commit_and_worktree_equal": true
+    },
+    {
+      "source_record": "bulk-cubic-budget-on-plane-records",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-plane-susceptibility-lower-bound.md",
+      "commit": "4f87192f4d93489edb977907ac7eff842be77134",
+      "bytes": 14967,
+      "lines": 165,
+      "sha256": "4490cd568930edb53f39d8b598558c083a1bde5bc67575bdbd302d43006dbe11",
+      "git_blob": "ab4b569907a70bdd6a5289711f7021d1bc99a57b",
+      "commit_and_worktree_equal": true
+    },
+    {
+      "source_record": "bulk-cubic-budget-on-plane-records",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/regular-scale-cubic-source.md",
+      "commit": "4f87192f4d93489edb977907ac7eff842be77134",
+      "bytes": 12753,
+      "lines": 259,
+      "sha256": "9efdd0b8a0afdcf965f5eeef4209d3ecff9f249a874240b32e57d09726db2e8c",
+      "git_blob": "0dce4059c5f0168ce4bc97db21681a151998e6f3",
+      "commit_and_worktree_equal": true
+    },
+    {
+      "source_record": "bulk-cubic-budget-on-plane-records",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-regular-scale-cubic-source.md",
+      "commit": "4f87192f4d93489edb977907ac7eff842be77134",
+      "bytes": 19107,
+      "lines": 271,
+      "sha256": "f1e5cb60506ffb09a63c43fdeddd9ce7f49cc45cb7874a50905265956e874272",
+      "git_blob": "419f341340c90aff9cd6888a0b5066bca842f836",
+      "commit_and_worktree_equal": true
+    },
+    {
+      "source_record": "bulk-cubic-budget-on-plane-records",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/binder-cubic-995-source.txt",
+      "commit": "4f87192f4d93489edb977907ac7eff842be77134",
+      "bytes": 20540,
+      "lines": 311,
+      "sha256": "87bed7a10439cc52be6fe743a9c71caaa49107313a3eb27f0ea75d17fc6050c1",
+      "git_blob": "fe18197ec4188a365584950d4d4101d1eaa21055",
+      "commit_and_worktree_equal": true
+    },
+    {
+      "source_record": "bulk-cubic-budget-on-plane-records",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-binder-sensitive-full-mask-cubic.md",
+      "commit": "4f87192f4d93489edb977907ac7eff842be77134",
+      "bytes": 21315,
+      "lines": 306,
+      "sha256": "3570de86bc4a2ef77146d30647fed5ba1bb80e5de316d34765e94f37ac61badf",
+      "git_blob": "1271fab52b59ddd2b026f441f8112de85f2a2925",
+      "commit_and_worktree_equal": true
+    },
+    {
+      "source_record": "bulk-cubic-budget-on-plane-records",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/binder-cubic-source-audit.md",
+      "commit": "4f87192f4d93489edb977907ac7eff842be77134",
+      "bytes": 7892,
+      "lines": 69,
+      "sha256": "e8c706f552df8e6d5e8394fc67cd08d9d227f9c8be9da1662f91988f5146563d",
+      "git_blob": "ad68dd298a41fbdfc3449060f3333b5846511cb7",
+      "commit_and_worktree_equal": true
+    },
+    {
+      "source_record": "bulk-cubic-budget-on-plane-records",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/all-strength-original-target-cubic-budget.md",
+      "commit": "4f87192f4d93489edb977907ac7eff842be77134",
+      "bytes": 13049,
+      "lines": 323,
+      "sha256": "526bec8f27432df98db39a2b66cd6152bcbe7bc10252ee598cfce38cb2a9e2e6",
+      "git_blob": "1f1121cf418ce6ef377819e167704ba225bd6c46",
+      "commit_and_worktree_equal": true
+    },
+    {
+      "source_record": "bulk-cubic-budget-on-plane-records",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-all-strength-original-target-cubic-budget.md",
+      "commit": "4f87192f4d93489edb977907ac7eff842be77134",
+      "bytes": 16853,
+      "lines": 169,
+      "sha256": "4590cd9f7293214eb4461a0ae6b9fd7c3ff91c08a2d77499eaf04f788d1977e2",
+      "git_blob": "cb907b954a87d525074d36ee2bd1b78f2949fc57",
+      "commit_and_worktree_equal": true
+    },
+    {
+      "source_record": "bulk-cubic-budget-on-plane-records",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/full-mask-far-row-factorial-budget.md",
+      "commit": "4f87192f4d93489edb977907ac7eff842be77134",
+      "bytes": 9790,
+      "lines": 277,
+      "sha256": "f89e8d1899603dacf1f209f5ca1abf093f7c26bb6f2f57134346609193c4e196",
+      "git_blob": "9697bc826cd3bc51b40f279da1c8e077bfb47168",
+      "commit_and_worktree_equal": true
+    },
+    {
+      "source_record": "bulk-cubic-budget-on-plane-records",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-full-mask-far-row-factorial-budget.md",
+      "commit": "4f87192f4d93489edb977907ac7eff842be77134",
+      "bytes": 12654,
+      "lines": 168,
+      "sha256": "40ba346801fa18ba77a5e0161c9a5aa67a2f708294cfa856ce5dadaf9cdbc09e",
+      "git_blob": "598be03f9ad443d352e9c6f6755f73c36b0c23da",
+      "commit_and_worktree_equal": true
+    },
+    {
+      "source_record": "bulk-cubic-budget-on-plane-records",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ordinary-fold-mesoscopic-source-separation.md",
+      "commit": "4f87192f4d93489edb977907ac7eff842be77134",
+      "bytes": 13754,
+      "lines": 314,
+      "sha256": "8dfb8091e30cbc05bdde1a392386517c14d1dee7418305b2feeb40c2d5ba1414",
+      "git_blob": "7561d5417e1bf8fe1140139ada40ab6290694c3d",
+      "commit_and_worktree_equal": true
+    },
+    {
+      "source_record": "bulk-cubic-budget-on-plane-records",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/positive-source-clock-and-defect-adoption.md",
+      "commit": "4f87192f4d93489edb977907ac7eff842be77134",
+      "bytes": 12381,
+      "lines": 293,
+      "sha256": "f7c44e4cdaa8b8fe6e3a6ad11da616aa42fbce76fe639607e67eda2a3e3dc0aa",
+      "git_blob": "3571a9631fc76917a80bf74ad92fb48e89237c91",
+      "commit_and_worktree_equal": true
+    },
+    {
+      "source_record": "bulk-cubic-budget-on-plane-records",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-degree-top-schur.md",
+      "commit": "4f87192f4d93489edb977907ac7eff842be77134",
+      "bytes": 12242,
+      "lines": 226,
+      "sha256": "99cf107f00ed37c00b406a1d0ad5c31f60ebd1d6461809271d5636a1a8e66d05",
+      "git_blob": "e22e910d7f158c69dfa4bef3f0b7822006c440e9",
+      "commit_and_worktree_equal": true
+    },
+    {
+      "source_record": "bulk-cubic-budget-on-plane-records",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-heat-scale-bridge.md",
+      "commit": "4f87192f4d93489edb977907ac7eff842be77134",
+      "bytes": 26872,
+      "lines": 586,
+      "sha256": "43ce0e3c934d14aa073be18d93015d6cd11280c65548609bf817adfc9910f0da",
+      "git_blob": "e6ef035f99f0058436c54cf3563d6a8c9a8a991e",
+      "commit_and_worktree_equal": true
+    },
+    {
+      "source_record": "fifth-residual-six-point-budget",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/normal-ordered-kernel-notes.md",
+      "commit": "4f87192f4d93489edb977907ac7eff842be77134",
+      "bytes": 21442,
+      "lines": 527,
+      "sha256": "97d7b2febbdd6d31fa9669060573a44573bd4aa1bf7dcc559b03f9d814cd29d2",
+      "git_blob": "e4a9eca0aedf192fd9c89cd0ad86eaf42a26c2dd",
+      "commit_and_worktree_equal": true
+    },
+    {
+      "source_record": "fifth-residual-six-point-budget",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/full-mask-cubic-upper-budget.md",
+      "commit": "4f87192f4d93489edb977907ac7eff842be77134",
+      "bytes": 20201,
+      "lines": 357,
+      "sha256": "ac60d8c3aede45556cffbdf9bb8220de03368ec48bc4d7c3fb6b1077e912d4bd",
+      "git_blob": "870dc3eb7f17766d8f3598a15075a69361208fdd",
+      "commit_and_worktree_equal": true
+    },
+    {
+      "source_record": "fifth-residual-six-point-budget",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-degree-top-schur.md",
+      "commit": "4f87192f4d93489edb977907ac7eff842be77134",
+      "bytes": 12242,
+      "lines": 226,
+      "sha256": "99cf107f00ed37c00b406a1d0ad5c31f60ebd1d6461809271d5636a1a8e66d05",
+      "git_blob": "e22e910d7f158c69dfa4bef3f0b7822006c440e9",
+      "commit_and_worktree_equal": true
+    },
+    {
+      "source_record": "fifth-residual-six-point-budget",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/full-mask-far-row-factorial-budget.md",
+      "commit": "4f87192f4d93489edb977907ac7eff842be77134",
+      "bytes": 9790,
+      "lines": 277,
+      "sha256": "f89e8d1899603dacf1f209f5ca1abf093f7c26bb6f2f57134346609193c4e196",
+      "git_blob": "9697bc826cd3bc51b40f279da1c8e077bfb47168",
+      "commit_and_worktree_equal": true
+    },
+    {
+      "source_record": "fifth-residual-six-point-budget",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/d8e193-all-degree-schur-intake-and-budget.md",
+      "commit": "4f87192f4d93489edb977907ac7eff842be77134",
+      "bytes": 17206,
+      "lines": 196,
+      "sha256": "969f7d01b954d8e4c289685b22693e3d74cdc155963d7156a6cfc6cd670ca5fb",
+      "git_blob": "3681345e054af065266abe0aa3c6cc05b4581eed",
+      "commit_and_worktree_equal": true
+    }
+  ],
+  "source_identity_declarations": 20,
+  "source_identity_unique_paths": 18,
+  "handoff_frozen_bindings_checked": 8,
+  "verbatim_copies": [
+    {
+      "adopted": "work/bulk-cubic-budget-on-plane-records.md",
+      "frozen_scratch": "peer-read/bulk-cubic-budget-on-plane-records.md",
+      "bytes": 20349,
+      "lines": 337,
+      "sha256": "200a6003b19aadd0e289e9249bb4d76562a4dc86ca2aeb4f573fdaa9e70306af",
+      "git_blob": "fd02042a9b9a10c937295baa60cac8e0521b967d",
+      "verbatim": true
+    },
+    {
+      "adopted": "input/peer-audits/bulk-cubic-plane-records-author-manifest.json",
+      "frozen_scratch": "peer-read/bulk-cubic-budget-on-plane-records.json",
+      "bytes": 12941,
+      "lines": 179,
+      "sha256": "ad8d2e9b3e79d6015285d35d73b1ec230dd142a71d9976fcb63a032c87cae875",
+      "git_blob": "03e3e486fa1b019450396007c15c74fbb9ed48d5",
+      "verbatim": true
+    },
+    {
+      "adopted": "work/review-bulk-cubic-budget-on-plane-records.md",
+      "frozen_scratch": "peer-read/review-bulk-cubic-budget-on-plane-records.md",
+      "bytes": 17162,
+      "lines": 140,
+      "sha256": "551978823335cb0ab2a25b0c470ff4ba94d764d9c5423278c6e9791d60c750e8",
+      "git_blob": "60b7899f06d27abf0b6f8f8bf0efe70037adedb5",
+      "verbatim": true
+    },
+    {
+      "adopted": "input/peer-audits/bulk-cubic-plane-records-review-bindings.json",
+      "frozen_scratch": "peer-read/review-bulk-cubic-budget-on-plane-records.json",
+      "bytes": 13032,
+      "lines": 230,
+      "sha256": "636757124286a83dbbd28b721f5a1b4d13315ba2059936886cafa567a79f43ff",
+      "git_blob": "77633704a13d17e608f3931604898d5f2c7380c9",
+      "verbatim": true
+    },
+    {
+      "adopted": "work/fifth-residual-six-point-budget.md",
+      "frozen_scratch": "peer-read/fifth-residual-six-point-budget.md",
+      "bytes": 20617,
+      "lines": 347,
+      "sha256": "61e62357c2bef4891d7bd362a3dcf627abe66fd0b9e11c85540f4cb12c6450c0",
+      "git_blob": "b62514f71c2db74982970636fdd9c6e978971597",
+      "verbatim": true
+    },
+    {
+      "adopted": "input/peer-audits/fifth-residual-author-manifest.json",
+      "frozen_scratch": "peer-read/fifth-residual-six-point-budget.json",
+      "bytes": 3167,
+      "lines": 69,
+      "sha256": "2bfd040ed26377ebd85a8ea12c2f9ce1884f38a6ea5c7ed99b76aa7c64d913df",
+      "git_blob": "980786ad1c77205f25f6da5fa7ae2fe9ea0975aa",
+      "verbatim": true
+    },
+    {
+      "adopted": "work/review-fifth-residual-six-point-budget.md",
+      "frozen_scratch": "peer-read/review-fifth-residual-six-point-budget.md",
+      "bytes": 19046,
+      "lines": 197,
+      "sha256": "6d241e5acf24b4d46e820cdee71ca72557852ca4c326227f64c272d10da3a842",
+      "git_blob": "2257b308c2ff9cabb9fe48d973a8b1cc04da0a56",
+      "verbatim": true
+    },
+    {
+      "adopted": "input/peer-audits/fifth-residual-review-bindings.json",
+      "frozen_scratch": "peer-read/review-fifth-residual-six-point-budget.json",
+      "bytes": 6375,
+      "lines": 137,
+      "sha256": "bdf788c07e780c077aec4f7530ab7bd3225bc54f27c32d8740fefddcaed8b44e",
+      "git_blob": "bba260399b960b952ee775d7d0c539f8eed57e51",
+      "verbatim": true
+    },
+    {
+      "adopted": "input/peer-audits/review-tenth-uniform-cubic-publication.md",
+      "frozen_scratch": "peer-read/review-tenth-uniform-cubic-publication.md",
+      "bytes": 13959,
+      "lines": 82,
+      "sha256": "e6d84e51afbb7079af364e936a22169b38bb91a36bd6905e19f95f5b1b404e1b",
+      "git_blob": "94b89073c9c352464065d87be2fb3ff33ecd7ecc",
+      "verbatim": true
+    },
+    {
+      "adopted": "input/peer-audits/review-tenth-uniform-cubic-publication.json",
+      "frozen_scratch": "peer-read/review-tenth-uniform-cubic-publication.json",
+      "bytes": 24099,
+      "lines": 430,
+      "sha256": "96ce937cd7cdd386043355ebbeaf3be37c654db879f973264bb16849e5e5b46d",
+      "git_blob": "0f3559dbdc8cb79b33a519a59c5d38a27d593674",
+      "verbatim": true
+    }
+  ],
+  "local_markdown_links_checked": 80,
+  "historical_receipt_local_git_verified": {
+    "commit": "4f87192f4d93489edb977907ac7eff842be77134",
+    "parent": "8d3a8337624aac39e876634ecfea377698860c4a",
+    "tree": "016808d37ec682f8f39d2e09d47be3ba9e4f4c1e",
+    "changed_files": 15,
+    "outside_blobs": 1987,
+    "old_review_snapshot": "7a89aed09edef496e26dbd331c6c40e4c0036704",
+    "old_review_all_15_bindings_match_published_commit": true,
+    "observed_merge": "96a3713d1d218cd7ff91208f6275fdaed3a4d859",
+    "observed_merge_not_present_in_local_git": false,
+    "observed_merge_parents": [
+      "86c93489addb0a6dfdf0653f0eb51bc2e8bb538e",
+      "4f87192f4d93489edb977907ac7eff842be77134"
+    ]
+  },
+  "connector_provenance": {
+    "compare": {
+      "base": "4f87192f4d93489edb977907ac7eff842be77134",
+      "head": "96a3713d1d218cd7ff91208f6275fdaed3a4d859",
+      "status": "ahead",
+      "ahead_by": 6,
+      "behind_by": 0,
+      "merge_base": "4f87192f4d93489edb977907ac7eff842be77134"
+    },
+    "archive": {
+      "exact_plugin_content_equals_archive": true,
+      "commit": "047b2744f581ba861fe41424c559588792a20d72",
+      "repository_path": "research/critical-3d-ising-conformal-limit-defect/work/replica-localization.md",
+      "git_blob": "617875d7af62c2547d47078407154839f23bb933",
+      "fresh_mathematical_adoption": false
+    }
+  },
+  "registry": {
+    "claims": 134,
+    "sources": 40,
+    "records": 49,
+    "new_claims": [
+      "AXIAL_SCALE_ORIGINAL_TARGET_CUBIC_BUDGET",
+      "FIFTH_DIRECT_SIX_POINT_RESPONSE_BUDGET"
+    ],
+    "existing_claim_objects_unchanged": true,
+    "obligations_all_open": true
+  },
+  "scope_findings": [
+    "BR preserves the original infinite free critical state, Gaussian-profile bulk mask, actual target variance, fixed positive compact profile or Gaussian target, every small strength, and distinct axial endpoint scales.",
+    "No intersection/density/all-real Binder implication, plane-optimizer transfer or positive compatible gain is asserted.",
+    "FS preserves complete linear and complete cubic subtraction, the actual same-mask C5, all 15 walk classes, proper repeated-bit weights, direct-only alpha5 scope and the fixed-scale-only domination.",
+    "The finite five-leaf correction is a nonzero identity obstruction, not a norm counterexample.",
+    "DS zero-original-field clarification retains arbitrary fixed pins; additional bounded field changes DJ to DJ+hstar; frozen AB and DS text unchanged.",
+    "O1-O5, positive original common-order Gamma, dense count entropy, the full fifth budget and posterior tail remain open.",
+    "The separate CJ scratch result and stronger signed-energy peer intake are not adopted by this publication."
+  ],
+  "assembly_recovery": {
+    "coordinator_report": "Initial assembly stopped after copying on a mistaken existing claim identifier; resumed from exact-copy checkpoint after correcting the reference.",
+    "final_existing_claim_id": "FULL_MASK_HIGHER_RESIDUAL_RESPONSE_INTERFACE",
+    "identifier_exists": true,
+    "all_frozen_copies_verified": true,
+    "assembly_replayed_by_reviewer": false
+  },
+  "coordinator_reported_gate": {
+    "indexed_files": 853,
+    "claims": 134,
+    "sources": 40,
+    "records": 49,
+    "dependency_paths": 241,
+    "pins": 236,
+    "local_links": 1925,
+    "markdown_files": 366,
+    "negative_controls": 13,
+    "recovery_members": 46,
+    "recovery_groups": 10,
+    "rerun_by_reviewer": false
+  },
+  "refresh_delta": {
+    "initial_head": "4f87192f4d93489edb977907ac7eff842be77134",
+    "final_head": "96a3713d1d218cd7ff91208f6275fdaed3a4d859",
+    "peer_changed_paths": 42,
+    "own_parent_subtree_identical": true,
+    "added_paths": [
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/replica-localization-047b-source.txt",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/ordinary-fold-connector-defect-interface.json"
+    ],
+    "modified_prior_paths": [
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/CATALOG.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/axial-cubic-and-fifth-response-2026-10-08.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/axial-cubic-and-fifth-response-2026-10-08.md"
+    ],
+    "all_other_prior_paths_unchanged": true,
+    "frozen_copies_unchanged": 10,
+    "handoff_and_catalogue_inverse_recover_prior_hashes": true,
+    "source_locator_inverse_recovers_prior_object": true,
+    "archive": {
+      "path": "input/peer-audits/replica-localization-047b-source.txt",
+      "bytes": 16229,
+      "sha256": "1fd3ec338da4a917df2923967578598282b07b0c975a056275ce7292be4ef361",
+      "git_blob": "617875d7af62c2547d47078407154839f23bb933",
+      "origin": {
+        "commit": "047b2744f581ba861fe41424c559588792a20d72",
+        "repository_path": "research/critical-3d-ising-conformal-limit-defect/work/replica-localization.md",
+        "url": "https://github.com/ACACIA0047/ising-model/blob/047b2744f581ba861fe41424c559588792a20d72/research/critical-3d-ising-conformal-limit-defect/work/replica-localization.md"
+      },
+      "scope": "Exact originally adopted047b source bytes preserved before the newer96a3713 peer file is materialized. The new own archive is not claimed to exist at047b; the allocation/FKG input and frozen OF mathematics are unchanged."
+    },
+    "latest_peer_bytes_preserved": [
+      {
+        "path": "research/critical-3d-ising-conformal-limit-defect/work/replica-localization.md",
+        "bytes": 16324,
+        "lines": 335,
+        "sha256": "7c77d05ed884ad7f0391285fd2babbdec357e5c91407292ef0eb29fdf265d898",
+        "git_blob": "b49d7ef20eef11a42eb84717902d1e3ca7863714"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-defect/work/shifted-current-seed.md",
+        "bytes": 14395,
+        "lines": 260,
+        "sha256": "c579942afb9c0c039c528d02e07cfc62c5df3949803c366efce20b2b097539ce",
+        "git_blob": "b4fd7881bc87c08f18e0f705423ea22c37a4ac3c"
+      }
+    ],
+    "merge_parents_raw_commit_locally_verified": [
+      "86c93489addb0a6dfdf0653f0eb51bc2e8bb538e",
+      "4f87192f4d93489edb977907ac7eff842be77134"
+    ]
+  },
+  "mandatory_corrections": [],
+  "remaining_blockers": [],
+  "review_markdown_identity": {
+    "path": "peer-read/review-eleventh-axial-fifth-publication.md",
+    "bytes": 13886,
+    "lines": 254,
+    "sha256": "a522e6aa0708e707792e229440f12ede09f579e29505caa723234256d182466f",
+    "git_blob": "ba18088793c49a7c63c25f238fedc4fcfd117f24"
+  }
+}

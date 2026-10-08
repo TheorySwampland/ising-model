@@ -1,0 +1,233 @@
+{
+  "unit": "Ising 3.3.1",
+  "date": "2026-10-08",
+  "original_obligations": {
+    "O1": "open",
+    "O2": "open",
+    "O3": "open",
+    "O4": "open",
+    "O5": "open"
+  },
+  "current_results": {
+    "CJ": [
+      "CJ3: ||H35^T S3^-1 r3||^2 <= K_q M^2 Delta_B, K_q=(63/4)(1+q)^5+25(1+q)^3 q<=704. The full linear Appell part cancels by exact orthogonality.",
+      "CJ13: for alpha<beta, C5(alpha)<=100 K_q exp((beta-alpha)L) alpha^5/[beta^3(beta-alpha)^2] E_beta[1_good Delta_B]. Exact complete-mask rational-odds tilt preserves every correlation.",
+      "CJ6: C5(alpha)/(alpha^5 V_f)<=C_f[L^2 delta_f^(8/13)+1+alpha L+(W N/lambda^2)^2], with L=W/lambda and beta=alpha+1/L. Fixed-scale M^2 domination closes the ordered limits.",
+      "CJ16 only diagnoses spatial costs of two current sufficient upper arguments: in the displayed FS sufficient direct regime alpha L>=c N^(1/3). This is not a lower bound on the actual correction."
+    ],
+    "raw_degree": [
+      "Finite DU/RA/RY/HF chain: adjacent-layer restriction, exact raising/drop identities, reciprocal degree reversal, complete Schur-field Hessian and the full Dirichlet-form reduction.",
+      "For all-pinned gap g0 and drop-frame bounds d_i, Lambda_i=g0 sum_(j<=i)1/d_j. RY commutator budgets L_r give d_i=c0^-1 sum_(r<i)(1+L_r); sufficient reciprocal divergence remains an unproved actual hypothesis.",
+      "Actual unpinned E1 paired-defect estimate ||K_uv||<=G_uv is not an E3 or all-pinning theorem. Polynomial-square tilts need not be pair-Ising field tilts.",
+      "RI4: E||posterior-P_le_k X_f||^2/V_f<=alpha/Lambda_(k+1)+C alpha^3 epsilon_N conditionally on the uniform frame hypothesis. After alpha^3 normalization the first term is alpha^-2/Lambda_(k+1).",
+      "RI5 retains every FS cubic counterterm in the E3 commutator interface. RI6 bounds the cross response only in the ordinary fifth-feature Gram metric; it does not bound the Euclidean C5 or inverse true fifth Schur."
+    ]
+  },
+  "preceding_publication": {
+    "unit": "Ising 3.3.1",
+    "commit": "79d34fb48d5cc310980f6a5494705d1ed741af4a",
+    "first_parent": "0426180b7c2bfd4583bd6f330ecf24739f76f172",
+    "second_parent": "02892e5e9213c0b6e955dd4c712184b5b36adf8a",
+    "tree": "60efc13f9404d0feffd0a3a79b5b9891bf06804c",
+    "main_at_readback": "79d34fb48d5cc310980f6a5494705d1ed741af4a",
+    "all_changed_paths_exact": true,
+    "changed_files": [
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/CATALOG.md",
+        "git_blob": "5dc506ad8d7dff1491d1247499944118a70fa041",
+        "bytes": 79200,
+        "exact_content": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/ENTRY.md",
+        "git_blob": "dd614fe3b65831faa27c384585be29ba0605cbe3",
+        "bytes": 19520,
+        "exact_content": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/bulk-cubic-plane-records-author-manifest.json",
+        "git_blob": "03e3e486fa1b019450396007c15c74fbb9ed48d5",
+        "bytes": 12941,
+        "exact_content": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/bulk-cubic-plane-records-review-bindings.json",
+        "git_blob": "77633704a13d17e608f3931604898d5f2c7380c9",
+        "bytes": 13032,
+        "exact_content": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/fifth-residual-author-manifest.json",
+        "git_blob": "980786ad1c77205f25f6da5fa7ae2fe9ea0975aa",
+        "bytes": 3167,
+        "exact_content": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/fifth-residual-review-bindings.json",
+        "git_blob": "bba260399b960b952ee775d7d0c539f8eed57e51",
+        "bytes": 6375,
+        "exact_content": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/replica-localization-047b-source.txt",
+        "git_blob": "617875d7af62c2547d47078407154839f23bb933",
+        "bytes": 16229,
+        "exact_content": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/review-tenth-uniform-cubic-publication.json",
+        "git_blob": "0f3559dbdc8cb79b33a519a59c5d38a27d593674",
+        "bytes": 24099,
+        "exact_content": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/review-tenth-uniform-cubic-publication.md",
+        "git_blob": "94b89073c9c352464065d87be2fb3ff33ecd7ecc",
+        "bytes": 13959,
+        "exact_content": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/research-plan.json",
+        "git_blob": "757ec6d11d2baba2690a10f335b7f32cf595aa3a",
+        "bytes": 204479,
+        "exact_content": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/bulk-cubic-budget-on-plane-records.json",
+        "git_blob": "d8ba9b3cd6f50efc572877227dec4ff0ad223fd4",
+        "bytes": 15015,
+        "exact_content": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/d8e193-all-degree-schur-intake-and-budget.json",
+        "git_blob": "1c0579c087f0ec8c6ccb91c3bf004fc4a8b65d29",
+        "bytes": 8834,
+        "exact_content": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/fifth-residual-six-point-budget.json",
+        "git_blob": "b2cb7e78c05e64459530aba8f2ca99273dcc6075",
+        "bytes": 7631,
+        "exact_content": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/ordinary-fold-connector-defect-interface.json",
+        "git_blob": "0ef58d95676f482ef55a65da5108fc3717431493",
+        "bytes": 6501,
+        "exact_content": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/axial-cubic-and-fifth-response-2026-10-08.json",
+        "git_blob": "ef84026c8a86d3d8bc94377e109bb7d0d1d1afff",
+        "bytes": 13158,
+        "exact_content": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/axial-cubic-and-fifth-response-2026-10-08.md",
+        "git_blob": "dab6d0615a932f1f9f1658a7552bc3387e0c1e4e",
+        "bytes": 13319,
+        "exact_content": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/status.md",
+        "git_blob": "116bfe4a803344517021fa6981255f706abf13b5",
+        "bytes": 41599,
+        "exact_content": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/bulk-cubic-budget-on-plane-records.md",
+        "git_blob": "fd02042a9b9a10c937295baa60cac8e0521b967d",
+        "bytes": 20349,
+        "exact_content": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fifth-residual-six-point-budget.md",
+        "git_blob": "b62514f71c2db74982970636fdd9c6e978971597",
+        "bytes": 20617,
+        "exact_content": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-bulk-cubic-budget-on-plane-records.md",
+        "git_blob": "60b7899f06d27abf0b6f8f8bf0efe70037adedb5",
+        "bytes": 17162,
+        "exact_content": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-fifth-residual-six-point-budget.md",
+        "git_blob": "2257b308c2ff9cabb9fe48d973a8b1cc04da0a56",
+        "bytes": 19046,
+        "exact_content": true
+      }
+    ],
+    "outside_blob_mode_entries_unchanged": 2020,
+    "reviewed_snapshot_parent": "96a3713d1d218cd7ff91208f6275fdaed3a4d859",
+    "own_reviewed_bytes_unchanged_after_peer_refresh": true,
+    "initial_commit": "02892e5e9213c0b6e955dd4c712184b5b36adf8a",
+    "initial_ref_attempt": "GitHub returned UNKNOWN GraphQL error; ref reread showed concurrent peer receipt 0426180, ancestry diverged at 3697; reviewed own payload merged without force",
+    "scope": "Exact artifact publication and outside-tree preservation; not analytic certification or O1-O5 closure."
+  },
+  "frozen_objects": {
+    "work/fifth-correction-joint-budget-exploration.md": {
+      "bytes": 17022,
+      "sha256": "e45e60b7285b96cc9e9bba55af76e75de1e9ed0ea280d23aca0942fba3ea44c1",
+      "git_blob": "cf09a348523be5f8371c11b4b3c5d6b805b2256a"
+    },
+    "work/review-fifth-correction-joint-budget.md": {
+      "bytes": 15272,
+      "sha256": "989393b270849a6ce7a832006fa011b440d77ae11c57f4f8b593de41e42d4a93",
+      "git_blob": "b6f2fa74b99bd95876d2b536f6755d91d89c55ef"
+    },
+    "input/peer-audits/fifth-correction-joint-review-bindings.json": {
+      "bytes": 7421,
+      "sha256": "01c6bb4d1e0ced4fbd71d1734deec98e6548c565ac0ebb984865ebb65f5adc56",
+      "git_blob": "b3cc5a422b14afece1f5fbaf1eb3f3d1f03bbc76"
+    },
+    "input/peer-audits/8d3-raw-degree-intake-original.txt": {
+      "bytes": 17560,
+      "sha256": "1b43078a5d4f2bc3f9781277d60e5c118e4706f99bfe7ed7eede70fd7b74839c",
+      "git_blob": "80577b5ed7a6fb21029706638614c71017d6a0a5"
+    },
+    "input/peer-audits/8d3-raw-degree-intake-original.json": {
+      "bytes": 17251,
+      "sha256": "f9ab297cdd6f6b5a1bfb95629425e0d49e85b23e2e2ca83ec4652b83ca35fc65",
+      "git_blob": "a1c77e464d883b8dc67fc56260d9dacf9228bbac"
+    },
+    "work/raw-degree-operator-intake-publication.md": {
+      "bytes": 18508,
+      "sha256": "e09784657fcdaa4dcdca8868a6c3e77bdba8f4f08349dfdcfd015b77ce88f9e7",
+      "git_blob": "5c4b4d13138c1b2fd8605610dc422ad443bb1cd3"
+    },
+    "input/peer-audits/8d3-raw-degree-intake-publication.json": {
+      "bytes": 21395,
+      "sha256": "1b6299b312a20ce1d636e2a198a87ad7175d679d46370705465e1828ea6894d3",
+      "git_blob": "261f51a738e85d7d7d0613bea2ddd942d2a1ccfd"
+    },
+    "input/peer-audits/review-eleventh-axial-fifth-publication.md": {
+      "bytes": 13886,
+      "sha256": "a522e6aa0708e707792e229440f12ede09f579e29505caa723234256d182466f",
+      "git_blob": "ba18088793c49a7c63c25f238fedc4fcfd117f24"
+    },
+    "input/peer-audits/review-eleventh-axial-fifth-publication.json": {
+      "bytes": 29600,
+      "sha256": "08b50f00f0ce2d0017dfb619bc98378fe16678f54b3586928a58ddf09d5f412e",
+      "git_blob": "229657540e6a9c6a2df585a30cad0f4301f1415a"
+    }
+  },
+  "source_records": [
+    "input/sources/fifth-correction-joint-budget.json",
+    "input/sources/raw-degree-operator-current-intake.json"
+  ],
+  "review_boundary": "Full non-author CJ proof review; bounded independent peer operator-chain intake; coordinator full intake and RI4-RI6 reconstruction. No fresh whole primary-paper audit.",
+  "active_route": {
+    "active": "Original ordinary-fold amplitude through collective conditional resampling and one source-compatible deterministic reveal order",
+    "next": "Target liminf_R Gamma_R^sep>0 under the unchanged original variance. CR12-CR15 give a sufficient actual common-record two-completion integral over a deterministic source-scale prefix, with the MS source restriction and no extra pivot factor. Bound its CR19 combined seed-minus-conditional-loss term before the outer limsup, or produce one admissible deterministic order capturing enough of the complete source sum. AP retains reflected, insertion and transport remainders; its common-pivot compensation is only a finite-line result. No fixed reveal-density window or critical-box remainder bound is known. The exact-divisor product seed has a vanishing certificate and supplies no Gamma upper bound. New UB4 controls complete cubic prediction for all small strengths on its specified records, but gives no positive gain or comparison to Gamma; it is a qualified interface, not a second active route. The FCB macroscopic version retains its own record set, with no arbitrary intersection asserted. BR supplies a stronger qualified upper interface on its different H-selected scales, without a positive gain or scale-set intersection. CJ3/CJ13 now give the same-mask fifth correction a finite joint estimate and exact strength tilt; CJ6 retains spatial losses, so scale-uniform fifth and full posterior bounds remain unproved. The bounded raw-degree intake gives a conditional full-mask consequence but no all-layer/all-pinning frame estimate. These upper interfaces still give no lower common-record Gamma amplitude; the active route and count-entropy challenger are unchanged.",
+    "challenger": "Original-plane high-branch-density count entropy at the unchanged growing horizon: H_dense=sum mu_dense(k) log_+(mu_dense(k)/q_k)=o(log(1/delta_R)) for each fixed L. Keep the original unconditioned q reference and outer-volume-before-R-before-L order. C/LB prove the reduction; FC shows that a graph-uniform product of projected mixed-source means cannot close the remaining comparison. Even the entropy premise gives only clearing/reflected linear recovery and still needs an independent appropriate physical/nonlinear or reflected gap.",
+    "parked": "The global same-source A_w<=2delta_w and accepted-history h-r<=2J, J<=h/4 candidate remain open and retained, but are not an additional active route. Fixed-topology enumeration, relaxed all-tree decorations, direct soft-plane clock removal and the old BG relative trial error are not current targets. Twist near-perimeter free energy and translated allocation-slice entropy do not supply the original source-count change of law. All original O1/O2/O4/O5 and the actual positive amplitude retain their separate obligations."
+  },
+  "remaining": [
+    "Spatial losses remain unbounded under a rate-free vanishing-defect premise. No scale-uniform fifth response, all-degree posterior tail, positive native gain, Gamma amplitude or O1-O5 closure.",
+    "All-layer/all-pinning commutator or frame control remains open, as do the complete critical posterior tail, fixed macroscopic record identification and original positive fourth amplitude."
+  ],
+  "publication_scope": "The introducing commit binds this batch. This handoff records the preceding completed publication only; final remote readback follows publication.",
+  "checker_scope": "No validator or negative-control change in this batch. Existing artifact gate is distinct from analytic proof and complete checkout of every peer unit."
+}

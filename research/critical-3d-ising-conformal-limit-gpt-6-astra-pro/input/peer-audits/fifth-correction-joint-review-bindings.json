@@ -1,0 +1,134 @@
+{
+  "title": "Independent review of the joint fifth-correction budget",
+  "unit": "Ising 3.3.1",
+  "reviewer": "survey_stress",
+  "reviewer_role": "non-author independent mathematical reviewer of CJ1-CJ16",
+  "review_completed_utc_date": "2026-10-07",
+  "author_research_date_label": "2026-10-08",
+  "status": "PASS",
+  "requested_author_changes": [],
+  "review_kind": "Complete CJ proof and scope review; inherited primary/source audits retain their specified limits; not formal verification.",
+  "author": {
+    "path": "peer-read/fifth-correction-joint-budget-exploration.md",
+    "bytes": 17022,
+    "lines": 432,
+    "sha256": "e45e60b7285b96cc9e9bba55af76e75de1e9ed0ea280d23aca0942fba3ea44c1",
+    "git_blob": "cf09a348523be5f8371c11b4b3c5d6b805b2256a"
+  },
+  "review": {
+    "path": "peer-read/review-fifth-correction-joint-budget.md",
+    "bytes": 15272,
+    "lines": 159,
+    "sha256": "989393b270849a6ce7a832006fa011b440d77ae11c57f4f8b593de41e42d4a93",
+    "git_blob": "b6f2fa74b99bd95876d2b536f6755d91d89c55ef"
+  },
+  "sources": [
+    {
+      "path": "peer-read/all-strength-original-target-cubic-budget.md",
+      "bytes": 13049,
+      "lines": 323,
+      "sha256": "526bec8f27432df98db39a2b66cd6152bcbe7bc10252ee598cfce38cb2a9e2e6",
+      "git_blob": "1f1121cf418ce6ef377819e167704ba225bd6c46",
+      "reading_scope": "Complete author reopened; UB1-3,5,8,11 and Section 5 limit convention independently rechecked for this substitution. Prior full independent UB review and its bounded historical input audit retained."
+    },
+    {
+      "path": "peer-read/fifth-residual-six-point-budget.md",
+      "bytes": 20617,
+      "lines": 347,
+      "sha256": "61e62357c2bef4891d7bd362a3dcf627abe66fd0b9e11c85540f4cb12c6450c0",
+      "git_blob": "b62514f71c2db74982970636fdd9c6e978971597",
+      "reading_scope": "Sections 1-2,5-6,8 reopened: exact feature and projection definitions, FS17 sufficient strength regime, correction and fixed-scale limits. Prior FS14 and needed feature algebra checks retained; this reviewer is not the full historical FS reviewer."
+    },
+    {
+      "path": "peer-read/d8e193-normal-ordered-kernel-notes.md",
+      "bytes": 21442,
+      "lines": 527,
+      "sha256": "97d7b2febbdd6d31fa9669060573a44573bd4aa1bf7dcc559b03f9d814cd29d2",
+      "git_blob": "e4a9eca0aedf192fd9c89cd0ad86eaf42a26c2dd",
+      "reading_scope": "Section 1 finite labelled recursion NK2/repeated-formal-mark convention and source table reopened. Wick induction independently reconstructed. No new primary switching or planar NK audit.",
+      "repository": "ACACIA0047/ising-model",
+      "commit": "d8e193435e166080505cf25d84a2390e8a26f89d",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/normal-ordered-kernel-notes.md",
+      "acquisition_scope": "Previously fetched pinned GitHub bytes; reopened local exact cache in this review."
+    },
+    {
+      "path": "peer-read/review-all-strength-original-target-cubic-budget.md",
+      "bytes": 16853,
+      "lines": 169,
+      "sha256": "4590cd9f7293214eb4461a0ae6b9fd7c3ff91c08a2d77499eaf04f788d1977e2",
+      "git_blob": "cb907b954a87d525074d36ee2bd1b78f2949fc57",
+      "reading_scope": "Prior complete independent review by this reviewer; byte identity checked for provenance, not represented as a new review of every upstream source."
+    }
+  ],
+  "checked_claims": [
+    {
+      "range": "CJ1-CJ2",
+      "result": "Complete cubic quotient gives h5(S)=E[Z3 W5(S)] for an arbitrary odd L2 target; full observed linear space and empty-vector conventions retained."
+    },
+    {
+      "range": "CJ7-CJ8",
+      "result": "NK2 plus its distinguished term gives Wick induction for repeated formal labels. Unordered distinct raw Gram rows equal ordered distinct rows divided by k!, followed by nonnegative enlargement. Constants 15/3!=5/2 and 945/5!=63/8 verified."
+    },
+    {
+      "range": "CJ9-CJ10,CJ3",
+      "result": "Unordered contraction costs 10 Q2 with Q2<=Mq/2. All W5 linear terms, including internal fourth-cumulant terms, cancel exactly against Z3. The remaining synthesis bound is [63 R^5/4+25 R^3 q] M^2 Delta<=704 M^2 Delta."
+    },
+    {
+      "range": "CJ11-CJ13",
+      "result": "Countable rational-odds atom identity includes all absence flags. Alpha changes only mask law. Same target, good threshold and complete spaces are retained. Psi5<=100 x^5/(1-x)^2 yields alpha^5/[beta^3(beta-alpha)^2] with no product of correlated expectations."
+    },
+    {
+      "range": "CJ14-CJ15",
+      "result": "UB11 good-event four-stratum estimate plus actual compact-target comparison yields (1+beta^2)delta_f^(8/13)+beta/L+(N/lambda)^2; no separate bad-mask term or projection monotonicity inserted."
+    },
+    {
+      "range": "CJ4-CJ6",
+      "result": "At sufficiently large UB susceptibility records L>=cN and alpha<=alpha0/2 permit beta=alpha+1/L<=alpha0. Exact losses are L^2 delta_f^(8/13)+1+alpha L+(W N/lambda^2)^2, uniformly over all positive requested strengths in that interval."
+    },
+    {
+      "range": "CJ16",
+      "result": "FS17 displayed sufficient regime alpha>=c lambda^(-1/3) implies alpha L>=c W/lambda^(4/3)>=c N^(1/3). This is divergence of a current upper-bound cost, not an actual correction lower bound."
+    }
+  ],
+  "limits": {
+    "order": "Fixed finite observation/source cutoff; free outer exhaustion; fixed-N summable source cutoff; coupled observation-window exhaustion to the full almost-surely-finite mask; only then selected N and varying allowed alpha.",
+    "good_mask": "Original infinite-covariance row rule dominates finite-free rows; target and good rule are independent of alpha.",
+    "domination": "On good windows 704 M^2 V_f is integrable at each fixed N,alpha; positive cutoffs have variance at most the original V_f. Windows eventually equal each realized finite full mask.",
+    "excluded_exchanges": [
+      "No arbitrary finite-box susceptibility lower bound",
+      "No growing-mask uniform convergence",
+      "No spatial/degree-tail interchange",
+      "No intersection with an unrelated scale set"
+    ]
+  },
+  "inherited_provenance": {
+    "UB_spatial_input": "Peer 3.3.3 BCU at 995e3259167d8cbda3e8b6b28ae0d73178d0737a, plus own FB/PC/MS as bounded in prior full UB review; not freshly whole-chain audited here.",
+    "NK2_upstream": "Peer 3.3.4 contact-removal.md at f245ef496b4de1c8fba44871c6b1f1f2afa9163c, blob e3a32559d05ae9c9627b264246d94293fdd4fef3, and ADC finite switching, as specified in NK source table; upstream complete proof not newly reopened.",
+    "unused_successors": [
+      "Later FA theorem",
+      "BR plane-record theorem",
+      "NK conditional planar assumptions",
+      "Raw-degree all-pin coercivity conjecture"
+    ]
+  },
+  "not_proved": [
+    "Uniform O(alpha^5 V_f) fifth correction on an original spatial scale tail",
+    "Uniform full fifth-response estimate",
+    "Summable full-posterior degree tail",
+    "Positive critical Binder amplitude",
+    "Positive ordinary-fold insertion or count entropy estimate",
+    "Any closure of original O1-O5"
+  ],
+  "operations": {
+    "author_or_repository_modified": false,
+    "peer_modified": false,
+    "numerics_run": false,
+    "checker_run": false,
+    "gate_run": false,
+    "assembly_run": false,
+    "written_paths": [
+      "peer-read/review-fifth-correction-joint-budget.md",
+      "peer-read/review-fifth-correction-joint-budget.json"
+    ]
+  }
+}
