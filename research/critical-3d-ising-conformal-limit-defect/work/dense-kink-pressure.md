@@ -160,6 +160,8 @@ The canonical proof first passes each finite insertion to full space and then ta
 
 The [dilute normalization theorem](dilute-kink-normalization.md) complements this lower bound with a logarithmic upper cost for a two-block period. It extracts the canonical isolated-excursion self-cost monotonically as the other gap grows, gives a quadratic dilution rate, and controls growing periodic and finite words after their specified isolated self-costs are removed.
 
+For annealed averages of full-strength masks, the [dense-mask normalization theorem](dense-mask-normalization.md) identifies a susceptibility-dependent finite factor for a balanced occupancy constraint and proves that the weighted masks have linearly many kinks. It retains the exact all-mask denominator and leaves the large-length single-interval cost unresolved.
+
 ## Bare zigzag obstruction
 
 In that actual straight geometry, let \(I_N=\{1,3,\ldots,2N-1\}\). There are \(N\) unit bulges separated by one unchanged row, with complete sign-field closure at each bulge. Equation (9) gives
