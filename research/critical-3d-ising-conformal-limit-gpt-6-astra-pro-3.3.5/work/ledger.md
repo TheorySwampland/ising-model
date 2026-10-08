@@ -365,3 +365,56 @@ clarifications and one-byte typesetting correction have a separate approved bind
 retain their actual executor attribution; no additional critical simulation or proof from enumeration is claimed.
 No batch-13 Forum message was posted, and no research step depends on a reply. The original non-Gaussian
 conformal full scaling-limit goal and the four stated model-estimate gaps remain open.
+
+## Batch 14 — complete posterior tails, native reserve capture and original pressure
+
+2026-10-08. Starting main 3e02da8521761cc4eb9cde1e75f6026c16565fb2, complete tree
+45fb2888826361d9261de65d627c3f58cff23fbf, 3430 entries. All 242 baseline own files match
+the batch-13 record. Root exact remote AGENTS, own ENTRY and the full original problem were read;
+the root local guidance cache differs by one final LF and was preserved. No AGENTS2 reading.
+Python continues through uv. Other units remain read-only and equal.
+
+The four proof/review pairs are PT (root / nonlinear_frontier), OP (nonlinear_frontier / root),
+NR (accepted_geometry / spectral_coercivity), and RR (spectral_coercivity / accepted_geometry).
+All full nonauthor reviews passed. See [batch-14.md](../output/batch-14.md).
+
+- PT gives the actual complete posterior polynomial error CQT² at one fixed small trace threshold,
+  the same threshold at every fixed polynomial order, complete cubic noise-Schur coercivity,
+  the correct mask-adaptive erasure linear order and an explicit dense weak-observation schedule.
+- OP makes the degree cost exp(Cm² log(m+1)) explicit, records the genuine mask-cardinality tail,
+  and proves a main-order native linear deletion loss when delta_R=o(alpha). A finite original star excludes nonlinear
+  gain monotonicity under deletion.
+- NR keeps the exact physical two-current/W² accepted law and proves reserve capture with r-r_eta.
+  Shallow contact costs at most c_D r with c_D linear in D; the remaining deep/AD-message average
+  is explicit. Path and legal plaquette records delimit what small-even-component control can do.
+- RR gives the actual-G signed Gaussian small kernel with its indispensable diagonal correction,
+  a same-covariance four-cycle failure of unit-constant domination, the true tilted-variance excess
+  integral, and a same-parameter original Gibbs one-step decimation to a quadratic/quartic odd source.
+
+The four author sources and four review sources retain fixed identities and exact reading scopes.
+The OP bibliographic-title-only repair was independently inverted to its old blob.
+One initial PT source build stopped on the known local/remote guidance LF difference and used exact remote
+bytes afterwards. No root or peer guidance file was changed. Draft report TeX escaping and one CR were
+repaired before public-report review. Final structural checking also found one literal CR in the RR
+author's inline even-sublattice variance inequality; the author and its nonauthor reviewer handled the
+reversible TeX-only repair and renewed identity bindings before publication.
+
+Seven finite calibration pairs are preserved. The six delegated groups were read and integrated by
+nonlinear_frontier; three output-path-only copies were executed and all original reports retained.
+Root's PT check was executed once. Author calculations, independent reviewer calculations and portability
+runs retain their separate attributions in [check integration](../input/batch14-check-integration.json).
+These checks do not estimate the critical model or prove an infinite-volume tail.
+
+At bounded late main 26ebc3e8e93ce3faa28c11520a2e28e4aba868c7, tree
+6ec83cf6e6d01aa934d2c44a650fbce18c035067, all 242 own baseline blobs remained unchanged.
+Root fully read and reconstructed the newly adopted peer matched-reference complete-posterior proof
+and its complete review; accepted_geometry separately read/reconstructed the matched moment proof
+and its complete review. Exact scope is in [late screen](../input/batch14-late-screen.md) and
+[moment screen](../input/batch14-late-moment-screen.md). Fixed small positive strength and
+same-SQ complete posterior tails are now available by the peer stronger-experiment mechanism.
+They are not retroactively premises of the four frozen manuscripts and do not create a positive Binder gap.
+
+Next priority is the original accepted deep-contact/message budget, native-measurable positive witnesses,
+and actual tilted variance or odd-marginal pressure. Original fixed-power all-real-mesh full law,
+strict non-Gaussian amplitude and full finite-admissible Mobius covariance remain open.
+Publication and any Forum exchange are recorded only after they actually occur.

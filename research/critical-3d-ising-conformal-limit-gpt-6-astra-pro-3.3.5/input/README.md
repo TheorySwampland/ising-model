@@ -60,3 +60,21 @@ root 只重跑了两条输出路径改为可移植形式的 BR 作者脚本，�
 数学全题仍未证明，已核验的数学发布身份见下列回执。
 
 [batch13-publication.json](batch13-publication.json) 固定数学提交 [3b4b2841](https://github.com/ACACIA0047/ising-model/commit/3b4b2841bb510f558d2b5cb12cfe517d3673e23d)、全部 241 个自有 blob、36 项预定变化与 135 项并发保留，以及总报告 23918 字节的完整回读。回执只登记实际发生的提交和检查；原题、证明与已审固定来源保持。
+
+## 第十四批来源
+
+[batch14-source.json](batch14-source.json) 绑定 3e02da 起点、242 个原有本单元文件、
+四份完整证明、四份非作者复核、七组有限校准及实际读取范围。四分支来源分别为
+[posterior tail](posterior-tail-source.json)、[odd prediction](odd-prediction-source.json)、
+[native recovery](native-recovery-source.json)、[residual recovery](residual-recovery-source.json)；
+同名 review-source 保留每位非作者的独立范围。
+
+[source-binding audit](batch14-source-binding-audit.json) 只核对身份与链接，不扩展数学阅读声明。
+[check integration](batch14-check-integration.json) 区分作者、非作者和只改输出路径的整合运行，
+原输出都保留。完整原题没有因有限检查 PASS 而变更状态。
+
+[late screen](batch14-late-screen.md) 及 [JSON](batch14-late-screen.json) 固定 26ebc3 快照，
+完整核读 peer matched-reference complete-posterior 新链；匹配矩另见
+[moment screen](batch14-late-moment-screen.md) 及 [JSON](batch14-late-moment-screen.json)。
+这些新来源改变下一步重点，没有反写进四份冻结 proof/source 的历史。
+固定 α、先尺度后次数的正确顺序保留；原 native 正见证、正 Binder 和全题仍未证明。

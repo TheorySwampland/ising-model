@@ -113,3 +113,45 @@ byte-exactly, without claiming a duplicate run. The JSON binds the executed scri
 
 None of these checks estimates a critical exponent, proves the original positive Binder gap or replaces the original
 non-Gaussian conformal-limit problem.
+
+## Batch 14
+
+From this unit directory, all seven scripts use the standard library and write their JSON beside the script:
+
+```sh
+uv run --offline python check/posterior_tail_check.py
+uv run --offline python check/odd_prediction_check.py
+uv run --offline python check/native_recovery_check.py
+uv run --offline python check/residual_recovery_check.py
+uv run --offline python check/posterior_tail_review_check.py
+uv run --offline python check/native_recovery_review_check.py
+uv run --offline python check/residual_recovery_review_check.py
+```
+
+The first is root's exact PT author calibration: 11 Hermite levels, six cubic Schur cases and
+72 two-spin covariance-only erasure/Gaussian linear comparisons. It was executed once.
+OP checks the partition majorant through m=12 and four exact original star laws.
+NR author checks the conditional Bernoulli-support identities on all four-vertex environments,
+including forced graphs beyond those arising from a prescribed current parity.
+RR author separates exact gradient/Walsh/four-cycle algebra from floating conditional-pressure
+and explicit Gaussian-torus diagnostics; the torus covariance is not the critical Ising covariance.
+
+The three review scripts were independently written by the respective nonauthors.
+PT review computes eight Hermite quotient orders against an independent tanh ODE recursion.
+NR review integrates all integer current multiplicities analytically, retaining the original finite
+source/partner mixture: 552 W² internal-record equalities and 192 reserve capture identities, over
+6116 physical states and 49700 posterior label states. RR review checks original four-cycles,
+960 Walsh cases and the actual eight-spin free cube's 240 conditional moment generating functions.
+The cube is at an explicit finite coupling, not the unknown critical coupling.
+
+See [batch14-check-integration.json](../input/batch14-check-integration.json) for all exact hashes,
+original reports, output-path-only differences and execution identities. OP author, RR author and
+NR reviewer archive copies each changed only one output-path statement and were executed by
+the integrator; all finite results matched their originals, with OP's script checksum changed as expected.
+Their .original.json files preserve original output bytes. The other three delegated pairs were
+copied byte-for-byte and were not redundantly rerun. Root did not claim these integration executions.
+
+All Fraction checks are finite algebra or explicitly enumerated finite laws. Floating logarithms or
+torus values are diagnostic and retain their stated tolerance. None of these checks proves a
+critical exponent, a positive original Binder amplitude, an original residual exponential moment,
+or the non-Gaussian conformal full limit.

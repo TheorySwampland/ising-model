@@ -1,0 +1,198 @@
+{
+  "status": "PASS",
+  "arithmetic": "Exact Fraction after analytic cosh/sinh summation of all integer current counts.",
+  "scope": "Independent finite original-source mixture including partners, both legal parity fields, complete union support, actual nonconnection, W^2 internal-record color swap, and auxiliary posterior thinning.",
+  "models": [
+    {
+      "model": "uniform_free_square",
+      "vertices": 4,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "tanh_J": [
+        "1/5",
+        "1/5",
+        "1/5",
+        "1/5"
+      ],
+      "w": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "root_law": "nu tensor nu with nu_x=w_x F_x/Var(M_w)",
+      "root_pairs": 16,
+      "physical_marks_parities_support_states": 2736,
+      "auxiliary_base_label_states": 22512,
+      "accepted_internal_record_equalities": 212,
+      "r": "5980441/10660225",
+      "accepted_repeated_partner_mass": "4593384/10660225",
+      "eta_checks": [
+        {
+          "eta": "0",
+          "r_eta": "7434463/13645088",
+          "integral_expY_minus1": "5512537/341127200"
+        },
+        {
+          "eta": "1/3",
+          "r_eta": "158343317/287826075",
+          "integral_expY_minus1": "625718/57565215"
+        },
+        {
+          "eta": "1/2",
+          "r_eta": "3017291447/5458035200",
+          "integral_expY_minus1": "8938869/1091607040"
+        },
+        {
+          "eta": "2/3",
+          "r_eta": "1705531783/3070144800",
+          "integral_expY_minus1": "673409/122805792"
+        }
+      ]
+    },
+    {
+      "model": "nonuniform_free_square",
+      "vertices": 4,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "tanh_J": [
+        "1/5",
+        "1/4",
+        "1/3",
+        "2/5"
+      ],
+      "w": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "root_law": "nu tensor nu with nu_x=w_x F_x/Var(M_w)",
+      "root_pairs": 16,
+      "physical_marks_parities_support_states": 2736,
+      "auxiliary_base_label_states": 22512,
+      "accepted_internal_record_equalities": 212,
+      "r": "8309359/12490002",
+      "accepted_repeated_partner_mass": "1349441/4163334",
+      "eta_checks": [
+        {
+          "eta": "0",
+          "r_eta": "11798203/18735003",
+          "integral_expY_minus1": "1331671/37470006"
+        },
+        {
+          "eta": "1/3",
+          "r_eta": "648781703/1011690162",
+          "integral_expY_minus1": "12138188/505845081"
+        },
+        {
+          "eta": "1/2",
+          "r_eta": "36374249/56205009",
+          "integral_expY_minus1": "17107/944622"
+        },
+        {
+          "eta": "2/3",
+          "r_eta": "991151753/1517535243",
+          "integral_expY_minus1": "36870731/3035070486"
+        }
+      ]
+    },
+    {
+      "model": "nonuniform_free_path",
+      "vertices": 4,
+      "edges": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "tanh_J": [
+        "1/5",
+        "1/4",
+        "1/3"
+      ],
+      "w": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "root_law": "nu tensor nu with nu_x=w_x F_x/Var(M_w)",
+      "root_pairs": 16,
+      "physical_marks_parities_support_states": 644,
+      "auxiliary_base_label_states": 4676,
+      "accepted_internal_record_equalities": 128,
+      "r": "2089347/3416498",
+      "accepted_repeated_partner_mass": "1305551/3416498",
+      "eta_checks": [
+        {
+          "eta": "0",
+          "r_eta": "994489/1708249",
+          "integral_expY_minus1": "100369/3416498"
+        },
+        {
+          "eta": "1/3",
+          "r_eta": "54593161/92245446",
+          "integral_expY_minus1": "909604/46122723"
+        },
+        {
+          "eta": "1/2",
+          "r_eta": "8154553/13665992",
+          "integral_expY_minus1": "202835/13665992"
+        },
+        {
+          "eta": "2/3",
+          "r_eta": "27748225/46122723",
+          "integral_expY_minus1": "915919/92245446"
+        }
+      ]
+    }
+  ],
+  "author_script_run": false,
+  "limits": [
+    "Finite free 4-vertex nearest-neighbor squares/path only, with stated noncritical rational tanh couplings.",
+    "No full infinite-volume Gaussian source or critical 3D simulation.",
+    "Counts are analytically integrated, not individually enumerated or truncated.",
+    "Does not numerically test logarithmic NR15-23 bounds; their convexity and optimization are audited analytically."
+  ]
+}

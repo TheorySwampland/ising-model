@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "reviewer": "/root/accepted_geometry",
+  "independent_of_author_script": true,
+  "four_cycle": {
+    "couplings": 3,
+    "configurations_per_coupling": 16,
+    "exact_mgf_checks": 15,
+    "results": [
+      {
+        "z": "2",
+        "ising_variance": "128/41",
+        "gaussian_variance": "4096/1681",
+        "variance_gap": "1152/1681"
+      },
+      {
+        "z": "3",
+        "ising_variance": "36/17",
+        "gaussian_variance": "324/289",
+        "variance_gap": "288/289"
+      },
+      {
+        "z": "5",
+        "ising_variance": "100/97",
+        "gaussian_variance": "2500/9409",
+        "variance_gap": "7200/9409"
+      }
+    ]
+  },
+  "six_star": {
+    "exact_polynomial_cases": 960,
+    "exact_walsh_coefficients": 96,
+    "coefficient_vectors": "A basis of the sum-zero coefficient space, five vectors.",
+    "arithmetic": "Fraction; beta = log(z)/2 for z=2,3,5."
+  },
+  "cube": {
+    "graph": "Free 2x2x2 cube, 8 spins and 12 nearest-neighbor edges.",
+    "beta": "log(2)/2, a finite-model calibration, not beta_c",
+    "source_patterns": 3,
+    "spin_configurations": 256,
+    "exact_conditional_mgf_checks": 240,
+    "exact_variance_towers": 3,
+    "pressure_inequality_check": "Floating log evaluation of exact rational conditional mgfs, tolerance 1e-10; proof uses convexity.",
+    "minimum_nonzero_parameter_margin": 0.0
+  },
+  "script_sha256": "733afa48f3c33d42c6c76a30aff885ca11d292b01a0bcf6aafd66807953bd2f0",
+  "not_claimed": "No critical simulation, no estimate of kappa or q_infinity, no tilted critical pressure bound, no re-run of author code."
+}

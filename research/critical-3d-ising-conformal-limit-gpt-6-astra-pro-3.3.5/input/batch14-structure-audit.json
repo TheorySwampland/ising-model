@@ -1,0 +1,3172 @@
+{
+  "title": "Batch 14 own-unit structure audit",
+  "date_UTC": "2026-10-08",
+  "auditor": "nonlinear_frontier",
+  "status": "PASS_WITH_DEFERRED_SOURCE_INDEX",
+  "baseline": {
+    "path": "/workspace/scratch/1b6c58997101/batch14-base-inventory.json",
+    "entries": 242,
+    "bytes": 46830,
+    "lines": 1212,
+    "lf_count": 1212,
+    "git_blob": "af1c93c2e3e03c9ef41ec730361cb17ba66bcb48",
+    "sha256": "7cb0e766dcee3364c9bbf967bd0258e62a61c56947bef99b08f13ac960e6ef3d"
+  },
+  "scope": "Read-only own-unit structure and identity check relative to the 242-file baseline. No mathematical calibration executed and no proof validity inferred. Only this new audit JSON was written. The explicitly planned batch14-source.json is outside this frozen snapshot and is delegated to root final validation after this audit, to avoid circular hashes.",
+  "method": {
+    "Python": "ast.parse only; no imports or script execution",
+    "JSON": "UTF-8 parse with duplicate-key rejection",
+    "Markdown": "Per-file duplicate explicit tag detection and stack check for TeX display/inline and dollar math delimiters after masking fenced/inline code; local relative link existence checked, no remote URL validation",
+    "controls": "Raw ASCII below 32 except TAB/LF, and DEL, rejected; CR counted as a problem. No terminal-LF requirement.",
+    "identity": "All 16 frozen proof/source objects compared on bytes, lines, LF count, Git blob and SHA256 to completed source-binding audit",
+    "self_exclusion": "This output JSON excludes its own current bytes from inventory to avoid self-hash recursion; final serialized JSON parsed before writing."
+  },
+  "summary": {
+    "baseline_unchanged": 237,
+    "new_files_excluding_self": 41,
+    "modified_baseline_files": 5,
+    "new_or_modified_checked": 46,
+    "python": 7,
+    "json": 23,
+    "markdown": 16,
+    "frozen_objects": 16,
+    "issues": 0,
+    "pending": 0,
+    "deferred_source_index_links": 2,
+    "report_B14_tags_complete_and_unique": true
+  },
+  "new_paths": [
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/native_recovery_check.json",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/native_recovery_check.py",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/native_recovery_review_check.json",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/native_recovery_review_check.original.json",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/native_recovery_review_check.py",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/odd_prediction_check.json",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/odd_prediction_check.original.json",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/odd_prediction_check.py",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/posterior_tail_check.json",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/posterior_tail_check.py",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/posterior_tail_review_check.json",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/posterior_tail_review_check.py",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/residual_recovery_check.json",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/residual_recovery_check.original.json",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/residual_recovery_check.py",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/residual_recovery_review_check.json",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/residual_recovery_review_check.py",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch14-check-integration.json",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch14-late-moment-screen.json",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch14-late-moment-screen.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch14-late-screen.json",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch14-late-screen.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch14-report-review.json",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch14-source-binding-audit.json",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/native-recovery-review-source.json",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/native-recovery-source.json",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/odd-prediction-review-source.json",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/odd-prediction-source.json",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/posterior-tail-review-source.json",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/posterior-tail-source.json",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/residual-recovery-review-source.json",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/residual-recovery-source.json",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-14.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-recovery-response.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-recovery-review.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/odd-prediction-response.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/odd-prediction-review.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-tail-response.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-tail-review.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/residual-recovery-response.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/residual-recovery-review.md"
+  ],
+  "modified_baseline_paths": [
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/README.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/README.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/README.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/ledger.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/open-estimates.md"
+  ],
+  "records": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/native_recovery_check.json",
+      "change": "new",
+      "bytes": 1156,
+      "lines": 31,
+      "lf_count": 31,
+      "git_blob": "591d62af3cbe0663f61ff0b458e1f1d6b6138cf8",
+      "sha256": "74edfa6fd4d25e2d13652936c2db82c2ed54b3acb88e74ed1003e21fa1a47200",
+      "ascii_control_check": "PASS",
+      "json_parse": "PASS"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/native_recovery_check.py",
+      "change": "new",
+      "bytes": 7816,
+      "lines": 187,
+      "lf_count": 187,
+      "git_blob": "05415223a83acc33d9b3a868ca09b444b092f8fd",
+      "sha256": "e0e5c1a6319b98751447502c4850dec1c9377bca79066a54918f591d709333ba",
+      "ascii_control_check": "PASS",
+      "python_ast": "PASS"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/native_recovery_review_check.json",
+      "change": "new",
+      "bytes": 4772,
+      "lines": 198,
+      "lf_count": 198,
+      "git_blob": "30826e5af8a8aab090b76618e1e02d09d9dc6a41",
+      "sha256": "3e31b392ca8c7be1f0d39e2f7405fc6c8a0096b52559012f71c0873b74f55a47",
+      "ascii_control_check": "PASS",
+      "json_parse": "PASS"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/native_recovery_review_check.original.json",
+      "change": "new",
+      "bytes": 4772,
+      "lines": 198,
+      "lf_count": 198,
+      "git_blob": "30826e5af8a8aab090b76618e1e02d09d9dc6a41",
+      "sha256": "3e31b392ca8c7be1f0d39e2f7405fc6c8a0096b52559012f71c0873b74f55a47",
+      "ascii_control_check": "PASS",
+      "json_parse": "PASS"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/native_recovery_review_check.py",
+      "change": "new",
+      "bytes": 7925,
+      "lines": 164,
+      "lf_count": 164,
+      "git_blob": "bf09fc37d12ca28957271aab099b4fbb5f791613",
+      "sha256": "8ae532953427a8d520a564776e10fa877ae492bfebc6889e88a906a2d2444e07",
+      "ascii_control_check": "PASS",
+      "python_ast": "PASS"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/odd_prediction_check.json",
+      "change": "new",
+      "bytes": 2828,
+      "lines": 112,
+      "lf_count": 112,
+      "git_blob": "4b7efe4c15b8f24d8006871fbf1070f35b677b6a",
+      "sha256": "d64b64d39cf30e272d067eee4e41473477e0af10927be36241329632d13cd473",
+      "ascii_control_check": "PASS",
+      "json_parse": "PASS"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/odd_prediction_check.original.json",
+      "change": "new",
+      "bytes": 2828,
+      "lines": 112,
+      "lf_count": 112,
+      "git_blob": "4c3e799af3a4f303241791bd5455053c1cdf5f7e",
+      "sha256": "3354031ab7d573b8e350215fc48241cfc24fb5178e296327668e8cf90e791a10",
+      "ascii_control_check": "PASS",
+      "json_parse": "PASS"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/odd_prediction_check.py",
+      "change": "new",
+      "bytes": 3922,
+      "lines": 97,
+      "lf_count": 97,
+      "git_blob": "f4786a0f37b6a0077aa77b9f794fcd3f490c0623",
+      "sha256": "5338f2f803a1dc0ccad2338a622a8887dd3c0351b719bfaa195b58e4642bee57",
+      "ascii_control_check": "PASS",
+      "python_ast": "PASS"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/posterior_tail_check.json",
+      "change": "new",
+      "bytes": 22407,
+      "lines": 1222,
+      "lf_count": 1222,
+      "git_blob": "037f934b873c7cb516a9c8e9b95045ba02c330cc",
+      "sha256": "1ce745c6d5acfd143a7281923bc78206399fc2f67d125784eaab3badfd7a81ac",
+      "ascii_control_check": "PASS",
+      "json_parse": "PASS"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/posterior_tail_check.py",
+      "change": "new",
+      "bytes": 6094,
+      "lines": 168,
+      "lf_count": 168,
+      "git_blob": "4f0386bd1a5ae36a8df7c55965b1f14c6a13facc",
+      "sha256": "7a62ae359eab57656361954bdf83e388fcecd8fe3c880c80994d72a77f94e9fe",
+      "ascii_control_check": "PASS",
+      "python_ast": "PASS"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/posterior_tail_review_check.json",
+      "change": "new",
+      "bytes": 1539,
+      "lines": 65,
+      "lf_count": 65,
+      "git_blob": "7743c652cd17b22e0cac2336efedbf06573177b7",
+      "sha256": "89ea163f1262bfad6fc62c5d49f18dff05897894b0c7015f6a72b8f6612f4542",
+      "ascii_control_check": "PASS",
+      "json_parse": "PASS"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/posterior_tail_review_check.py",
+      "change": "new",
+      "bytes": 2184,
+      "lines": 47,
+      "lf_count": 47,
+      "git_blob": "f5295c188e658d874bdf229fa762c235244d25a7",
+      "sha256": "fb786eb20ea4aa7e41d6551a2de00f2e82a78ac507e8fdf474d8395585019c77",
+      "ascii_control_check": "PASS",
+      "python_ast": "PASS"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/residual_recovery_check.json",
+      "change": "new",
+      "bytes": 3412,
+      "lines": 120,
+      "lf_count": 120,
+      "git_blob": "387472cdb9bd79d1c91c5f9521b8ac784d040109",
+      "sha256": "c75c94015ccab8f4b803762c3342649f4dbc950d4e744607c4ea41cdec12478d",
+      "ascii_control_check": "PASS",
+      "json_parse": "PASS"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/residual_recovery_check.original.json",
+      "change": "new",
+      "bytes": 3412,
+      "lines": 120,
+      "lf_count": 120,
+      "git_blob": "387472cdb9bd79d1c91c5f9521b8ac784d040109",
+      "sha256": "c75c94015ccab8f4b803762c3342649f4dbc950d4e744607c4ea41cdec12478d",
+      "ascii_control_check": "PASS",
+      "json_parse": "PASS"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/residual_recovery_check.py",
+      "change": "new",
+      "bytes": 6189,
+      "lines": 134,
+      "lf_count": 134,
+      "git_blob": "5d84f92950bd5ae695d461fe4aee7f66f4d95e83",
+      "sha256": "3b0fe8a9300b4e6be34a9113052d0e70faea9cdfdc4cd0d14dda520bda8cc878",
+      "ascii_control_check": "PASS",
+      "python_ast": "PASS"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/residual_recovery_review_check.json",
+      "change": "new",
+      "bytes": 1607,
+      "lines": 48,
+      "lf_count": 48,
+      "git_blob": "28b67606e61aa1380ed6c27c19cb023f002f9214",
+      "sha256": "058b5daf98b667d18071f7de7dd15e0774831084bfd1c2002478fe8cbd8ca2e5",
+      "ascii_control_check": "PASS",
+      "json_parse": "PASS"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/residual_recovery_review_check.py",
+      "change": "new",
+      "bytes": 6923,
+      "lines": 160,
+      "lf_count": 160,
+      "git_blob": "2f92d8ac2183e24c865edccb8bc22cf178743f6c",
+      "sha256": "733afa48f3c33d42c6c76a30aff885ca11d292b01a0bcf6aafd66807953bd2f0",
+      "ascii_control_check": "PASS",
+      "python_ast": "PASS"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch14-check-integration.json",
+      "change": "new",
+      "bytes": 18458,
+      "lines": 351,
+      "lf_count": 351,
+      "git_blob": "318adb14f13ee2061604ead4be75942ee4b432a3",
+      "sha256": "307b27a18d579c4da749b46f6e0bde713d55ed3c32c718699fd8842a15c7a34c",
+      "ascii_control_check": "PASS",
+      "json_parse": "PASS"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch14-late-moment-screen.json",
+      "change": "new",
+      "bytes": 13120,
+      "lines": 215,
+      "lf_count": 215,
+      "git_blob": "28b6d5bd39f31d59c0dc7136ca14e541ec9136b0",
+      "sha256": "60b493f1418d032e01e7f9f975e65e141fb7d1268d4329453ac09b5279cd5524",
+      "ascii_control_check": "PASS",
+      "json_parse": "PASS"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch14-late-moment-screen.md",
+      "change": "new",
+      "bytes": 10727,
+      "lines": 212,
+      "lf_count": 212,
+      "git_blob": "b7aebf013fd001aa14a48c6ad5637c5f929d677b",
+      "sha256": "03e7b021235d4af8a92da45d05a19e825a805841575056be8876befb6ce5a7e4",
+      "ascii_control_check": "PASS",
+      "math_tags": {
+        "count": 12,
+        "duplicates": {},
+        "labels": [
+          "LM1",
+          "LM2",
+          "LM3",
+          "LM4",
+          "LM5",
+          "LM6",
+          "LM7",
+          "LM8",
+          "LM9",
+          "LM10",
+          "LM11",
+          "LM12"
+        ]
+      },
+      "math_delimiters": {
+        "status": "PASS",
+        "counts": {
+          "\\[": 12,
+          "\\]": 12,
+          "\\(": 38,
+          "\\)": 38
+        },
+        "errors": []
+      },
+      "relative_links": {
+        "count": 0,
+        "missing": 0,
+        "records": []
+      }
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch14-late-screen.json",
+      "change": "new",
+      "bytes": 17819,
+      "lines": 419,
+      "lf_count": 419,
+      "git_blob": "98f92e3e65dd488026bf130e9a2ba90c87ae6a8e",
+      "sha256": "ba80697d010d3a4aad0979860feae89a9fe14550865832075651a6362249ec56",
+      "ascii_control_check": "PASS",
+      "json_parse": "PASS"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch14-late-screen.md",
+      "change": "new",
+      "bytes": 13448,
+      "lines": 143,
+      "lf_count": 143,
+      "git_blob": "b3f2c8617440de89e86f3b265d66c6cb8cc5a73e",
+      "sha256": "33d0f05c067b87f05892e21f54df9e85a164c4b726ccedc911f9edd52c8544ea",
+      "ascii_control_check": "PASS",
+      "math_tags": {
+        "count": 6,
+        "duplicates": {},
+        "labels": [
+          "LS14.1",
+          "LS14.2",
+          "LS14.3",
+          "LS14.4",
+          "LS14.5",
+          "LS14.6"
+        ]
+      },
+      "math_delimiters": {
+        "status": "PASS",
+        "counts": {
+          "\\(": 90,
+          "\\)": 90,
+          "\\[": 16,
+          "\\]": 16
+        },
+        "errors": []
+      },
+      "relative_links": {
+        "count": 3,
+        "missing": 0,
+        "records": [
+          {
+            "target": "batch14-late-screen.json",
+            "line": 7,
+            "exists": true
+          },
+          {
+            "target": "batch14-late-moment-screen.md",
+            "line": 16,
+            "exists": true
+          },
+          {
+            "target": "batch14-late-moment-screen.json",
+            "line": 16,
+            "exists": true
+          }
+        ]
+      }
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch14-report-review.json",
+      "change": "new",
+      "bytes": 18135,
+      "lines": 342,
+      "lf_count": 342,
+      "git_blob": "0519c3c1806e6b1c3920ee12e2597e5cfe5b4743",
+      "sha256": "aea7ee4048807575af651e7706595bee715b89bee2abb21a4e1f5a6d011eae31",
+      "ascii_control_check": "PASS",
+      "json_parse": "PASS"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch14-source-binding-audit.json",
+      "change": "new",
+      "bytes": 345385,
+      "lines": 6628,
+      "lf_count": 6628,
+      "git_blob": "30cc215f634050a042dfe8208e23b5b04d5d5ebb",
+      "sha256": "adea602f33a847b8a3684dbc27ff49de18344e1e10dcb0ad06e1eddc5f48d7ea",
+      "ascii_control_check": "PASS",
+      "json_parse": "PASS"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/native-recovery-review-source.json",
+      "change": "new",
+      "bytes": 14978,
+      "lines": 296,
+      "lf_count": 296,
+      "git_blob": "46086f95c82b0805bc89d0d63668662513528f9c",
+      "sha256": "c26a2046970dcd0e4706a4c68f76d912a063c6fcf9acbee09b90a80719e70faa",
+      "ascii_control_check": "PASS",
+      "json_parse": "PASS"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/native-recovery-source.json",
+      "change": "new",
+      "bytes": 18730,
+      "lines": 266,
+      "lf_count": 266,
+      "git_blob": "02b71a138249d7761dabe51b5294b2c10a9108ee",
+      "sha256": "a4e26e08037ba4f005f7f752b7b84f37283adb2604060cf39daca0b604c2b085",
+      "ascii_control_check": "PASS",
+      "json_parse": "PASS"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/odd-prediction-review-source.json",
+      "change": "new",
+      "bytes": 22967,
+      "lines": 397,
+      "lf_count": 397,
+      "git_blob": "e0758f7fb2f4f337290fce6cc5909aecc7d10089",
+      "sha256": "8fe78ac018634034caa4fa0f61fef3628d03ed83aedf38f9304221e167082747",
+      "ascii_control_check": "PASS",
+      "json_parse": "PASS"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/odd-prediction-source.json",
+      "change": "new",
+      "bytes": 23234,
+      "lines": 336,
+      "lf_count": 336,
+      "git_blob": "17b7c358c295a3741a5da2dc13c4aacfd9e8af8e",
+      "sha256": "1415ceb062d6b049ae16526e141e2540baf62f1e6a6a9d1abb2a69a3b5f441e4",
+      "ascii_control_check": "PASS",
+      "json_parse": "PASS"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/posterior-tail-review-source.json",
+      "change": "new",
+      "bytes": 28994,
+      "lines": 442,
+      "lf_count": 442,
+      "git_blob": "4712fd59486ff4ec06a3ab2f9385e8c72180b297",
+      "sha256": "7c39b78ccfa2302851866d7af7efcc32a3fb39cd2397f6fd178a48274d0533cb",
+      "ascii_control_check": "PASS",
+      "json_parse": "PASS"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/posterior-tail-source.json",
+      "change": "new",
+      "bytes": 19458,
+      "lines": 296,
+      "lf_count": 296,
+      "git_blob": "569430cc550d6c0cd671e3c35e043df8a85e05e7",
+      "sha256": "029b3158819e854e5166604c15a838920a21da0ab0060d25f30a4196dfc91ace",
+      "ascii_control_check": "PASS",
+      "json_parse": "PASS"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/residual-recovery-review-source.json",
+      "change": "new",
+      "bytes": 18786,
+      "lines": 307,
+      "lf_count": 307,
+      "git_blob": "05c2981cfa141ed36dfa7e9054fe22d59c49f18a",
+      "sha256": "030e4b7f15f2f2b5bf3011150f39513cd51c87875563764ce2e50bbab8886f8a",
+      "ascii_control_check": "PASS",
+      "json_parse": "PASS"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/residual-recovery-source.json",
+      "change": "new",
+      "bytes": 17748,
+      "lines": 280,
+      "lf_count": 280,
+      "git_blob": "00a44c16fce5ce897bea93f953412133be7910f2",
+      "sha256": "60051fb52f9bd14ca175a62211f70143ddc775e3c820ee5d1819b21505445fe2",
+      "ascii_control_check": "PASS",
+      "json_parse": "PASS"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-14.md",
+      "change": "new",
+      "bytes": 27557,
+      "lines": 351,
+      "lf_count": 351,
+      "git_blob": "7e70ad025d5ab1e3849e0bc5cdcd6f2ce284c21c",
+      "sha256": "6ff3f68e549dd705690c45dac89ecec235e0f37bed515a17b046af8efe0a866e",
+      "ascii_control_check": "PASS",
+      "math_tags": {
+        "count": 23,
+        "duplicates": {},
+        "labels": [
+          "B14.1",
+          "B14.2",
+          "B14.3",
+          "B14.4",
+          "B14.5",
+          "B14.6",
+          "B14.7",
+          "B14.8",
+          "B14.9",
+          "B14.10",
+          "B14.11",
+          "B14.12",
+          "B14.13",
+          "B14.14",
+          "B14.15",
+          "B14.16",
+          "B14.17",
+          "B14.18",
+          "B14.19",
+          "B14.20",
+          "B14.21",
+          "B14.22",
+          "B14.23"
+        ]
+      },
+      "math_delimiters": {
+        "status": "PASS",
+        "counts": {
+          "\\(": 178,
+          "\\)": 178,
+          "\\[": 26,
+          "\\]": 26
+        },
+        "errors": []
+      },
+      "relative_links": {
+        "count": 15,
+        "missing": 1,
+        "records": [
+          {
+            "target": "../input/problem.md",
+            "line": 3,
+            "exists": true
+          },
+          {
+            "target": "../work/posterior-tail-response.md",
+            "line": 17,
+            "exists": true
+          },
+          {
+            "target": "../work/posterior-tail-review.md",
+            "line": 17,
+            "exists": true
+          },
+          {
+            "target": "../work/odd-prediction-response.md",
+            "line": 18,
+            "exists": true
+          },
+          {
+            "target": "../work/odd-prediction-review.md",
+            "line": 18,
+            "exists": true
+          },
+          {
+            "target": "../work/native-recovery-response.md",
+            "line": 19,
+            "exists": true
+          },
+          {
+            "target": "../work/native-recovery-review.md",
+            "line": 19,
+            "exists": true
+          },
+          {
+            "target": "../work/residual-recovery-response.md",
+            "line": 20,
+            "exists": true
+          },
+          {
+            "target": "../work/residual-recovery-review.md",
+            "line": 20,
+            "exists": true
+          },
+          {
+            "target": "../work/scalar-limit-reduction.md",
+            "line": 22,
+            "exists": true
+          },
+          {
+            "target": "../input/batch14-source.json",
+            "line": 28,
+            "exists": false
+          },
+          {
+            "target": "../input/batch14-late-screen.md",
+            "line": 303,
+            "exists": true
+          },
+          {
+            "target": "../input/batch14-source-binding-audit.json",
+            "line": 326,
+            "exists": true
+          },
+          {
+            "target": "../check/README.md",
+            "line": 328,
+            "exists": true
+          },
+          {
+            "target": "../input/batch14-check-integration.json",
+            "line": 340,
+            "exists": true
+          }
+        ]
+      }
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-recovery-response.md",
+      "change": "new",
+      "bytes": 15458,
+      "lines": 351,
+      "lf_count": 351,
+      "git_blob": "10c281867c728bb5c10158758028b8c10d1fe722",
+      "sha256": "ee1491eb2d3af823e21d0545e1bc364bdda3e994d42f6bd493a5f3ea5b1c6c3d",
+      "ascii_control_check": "PASS",
+      "math_tags": {
+        "count": 24,
+        "duplicates": {},
+        "labels": [
+          "NR1",
+          "NR2",
+          "NR3",
+          "NR4",
+          "NR5",
+          "NR6",
+          "NR7",
+          "NR8",
+          "NR9",
+          "NR10",
+          "NR11",
+          "NR12",
+          "NR13",
+          "NR14",
+          "NR15",
+          "NR16",
+          "NR17",
+          "NR18",
+          "NR19",
+          "NR20",
+          "NR21",
+          "NR22",
+          "NR23",
+          "NR24"
+        ]
+      },
+      "math_delimiters": {
+        "status": "PASS",
+        "counts": {
+          "\\(": 33,
+          "\\)": 33,
+          "\\[": 24,
+          "\\]": 24
+        },
+        "errors": []
+      },
+      "relative_links": {
+        "count": 3,
+        "missing": 0,
+        "records": [
+          {
+            "target": "accepted-cost-response.md",
+            "line": 5,
+            "exists": true
+          },
+          {
+            "target": "accepted-domain-response.md",
+            "line": 5,
+            "exists": true
+          },
+          {
+            "target": "../input/native-recovery-source.json",
+            "line": 7,
+            "exists": true
+          }
+        ]
+      }
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-recovery-review.md",
+      "change": "new",
+      "bytes": 15218,
+      "lines": 274,
+      "lf_count": 274,
+      "git_blob": "ba429a42ef95e92ac39312e88647e27358ec0dd6",
+      "sha256": "f6ccd418f0dc0f0d0ba5870bb42a687d86da984d21692881bda4234ccd90716d",
+      "ascii_control_check": "PASS",
+      "math_tags": {
+        "count": 3,
+        "duplicates": {},
+        "labels": [
+          "NRR1",
+          "NRR2",
+          "NRR3"
+        ]
+      },
+      "math_delimiters": {
+        "status": "PASS",
+        "counts": {
+          "\\(": 126,
+          "\\)": 126,
+          "\\[": 11,
+          "\\]": 11
+        },
+        "errors": []
+      },
+      "relative_links": {
+        "count": 2,
+        "missing": 0,
+        "records": [
+          {
+            "target": "native-recovery-response.md",
+            "line": 4,
+            "exists": true
+          },
+          {
+            "target": "../input/native-recovery-review-source.json",
+            "line": 12,
+            "exists": true
+          }
+        ]
+      }
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/odd-prediction-response.md",
+      "change": "new",
+      "bytes": 29382,
+      "lines": 458,
+      "lf_count": 458,
+      "git_blob": "3f5b82316720a6fbe8fb1e981a5f4f626e80a871",
+      "sha256": "ce8ae12ffe23e87942d0e5072cb9ba019109bcd060bfd480d436b848df2c65d4",
+      "ascii_control_check": "PASS",
+      "math_tags": {
+        "count": 30,
+        "duplicates": {},
+        "labels": [
+          "OP1",
+          "OP2",
+          "OP3",
+          "OP4",
+          "OP5",
+          "OP6",
+          "OP7",
+          "OP8",
+          "OP9",
+          "OP10",
+          "OP11",
+          "OP12",
+          "OP13",
+          "OP14",
+          "OP15",
+          "OP16",
+          "OP17",
+          "OP18",
+          "OP19",
+          "OP20",
+          "OP21",
+          "OP22",
+          "OP23",
+          "OP24",
+          "OP25",
+          "OP26",
+          "OP27",
+          "OP28",
+          "OP29",
+          "OP30"
+        ]
+      },
+      "math_delimiters": {
+        "status": "PASS",
+        "counts": {
+          "\\(": 188,
+          "\\)": 188,
+          "\\[": 41,
+          "\\]": 41
+        },
+        "errors": []
+      },
+      "relative_links": {
+        "count": 1,
+        "missing": 0,
+        "records": [
+          {
+            "target": "../input/odd-prediction-source.json",
+            "line": 7,
+            "exists": true
+          }
+        ]
+      }
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/odd-prediction-review.md",
+      "change": "new",
+      "bytes": 16388,
+      "lines": 195,
+      "lf_count": 195,
+      "git_blob": "7cd5874849e1751687ee01f4e74084ccb5f8ae61",
+      "sha256": "7e363754a7c9d5f39558e680b38b144ef15d16067bb3c1cd7e0a11c17c94a7b1",
+      "ascii_control_check": "PASS",
+      "math_tags": {
+        "count": 9,
+        "duplicates": {},
+        "labels": [
+          "ROP1",
+          "ROP2",
+          "ROP3",
+          "ROP4",
+          "ROP5",
+          "ROP6",
+          "ROP7",
+          "ROP8",
+          "ROP9"
+        ]
+      },
+      "math_delimiters": {
+        "status": "PASS",
+        "counts": {
+          "\\(": 122,
+          "\\)": 122,
+          "\\[": 16,
+          "\\]": 16
+        },
+        "errors": []
+      },
+      "relative_links": {
+        "count": 2,
+        "missing": 0,
+        "records": [
+          {
+            "target": "odd-prediction-response.md",
+            "line": 7,
+            "exists": true
+          },
+          {
+            "target": "../input/odd-prediction-review-source.json",
+            "line": 11,
+            "exists": true
+          }
+        ]
+      }
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-tail-response.md",
+      "change": "new",
+      "bytes": 29685,
+      "lines": 520,
+      "lf_count": 520,
+      "git_blob": "2e1183c3e71c8c1f4d233978b6fcc0dfc5bf0f16",
+      "sha256": "f60c87ba1c6db5c170974dc5e39e9c0ed3fced58cc039e4125347f29cabc2fd8",
+      "ascii_control_check": "PASS",
+      "math_tags": {
+        "count": 31,
+        "duplicates": {},
+        "labels": [
+          "PT1",
+          "PT2",
+          "PT3",
+          "PT4",
+          "PT5",
+          "PT6",
+          "PT7",
+          "PT8",
+          "PT9",
+          "PT10",
+          "PT11",
+          "PT12",
+          "PT13",
+          "PT14",
+          "PT15",
+          "PT16",
+          "PT17",
+          "PT18",
+          "PT19",
+          "PT20",
+          "PT21",
+          "PT22",
+          "PT23",
+          "PT24",
+          "PT25",
+          "PT26",
+          "PT27",
+          "PT28",
+          "PT29",
+          "PT30",
+          "PT31"
+        ]
+      },
+      "math_delimiters": {
+        "status": "PASS",
+        "counts": {
+          "\\[": 42,
+          "\\]": 42,
+          "\\(": 193,
+          "\\)": 193
+        },
+        "errors": []
+      },
+      "relative_links": {
+        "count": 4,
+        "missing": 0,
+        "records": [
+          {
+            "target": "posterior-tail-review.md",
+            "line": 4,
+            "exists": true
+          },
+          {
+            "target": "../input/posterior-tail-source.json",
+            "line": 5,
+            "exists": true
+          },
+          {
+            "target": "../check/posterior_tail_check.py",
+            "line": 498,
+            "exists": true
+          },
+          {
+            "target": "../check/posterior_tail_check.json",
+            "line": 498,
+            "exists": true
+          }
+        ]
+      }
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-tail-review.md",
+      "change": "new",
+      "bytes": 27800,
+      "lines": 340,
+      "lf_count": 340,
+      "git_blob": "ea20734e3c9053304a9bc0b557783963924d81d1",
+      "sha256": "6c3960b929c90c2cc965ac85816671704f0d326d36c14332eda24a7665da2d6c",
+      "ascii_control_check": "PASS",
+      "math_tags": {
+        "count": 0,
+        "duplicates": {},
+        "labels": []
+      },
+      "math_delimiters": {
+        "status": "PASS",
+        "counts": {
+          "\\[": 32,
+          "\\]": 32,
+          "\\(": 190,
+          "\\)": 190
+        },
+        "errors": []
+      },
+      "relative_links": {
+        "count": 3,
+        "missing": 0,
+        "records": [
+          {
+            "target": "posterior-tail-response.md",
+            "line": 7,
+            "exists": true
+          },
+          {
+            "target": "../input/posterior-tail-source.json",
+            "line": 7,
+            "exists": true
+          },
+          {
+            "target": "../input/posterior-tail-review-source.json",
+            "line": 7,
+            "exists": true
+          }
+        ]
+      }
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/residual-recovery-response.md",
+      "change": "new",
+      "bytes": 27318,
+      "lines": 633,
+      "lf_count": 633,
+      "git_blob": "b71f0f2b95d3678b6ac8c1d8764880227809c6b0",
+      "sha256": "05814747e11e9e0b43e24cdbbbea586c0760768bf7e3ba37a0a3aa25ea310b98",
+      "ascii_control_check": "PASS",
+      "math_tags": {
+        "count": 51,
+        "duplicates": {},
+        "labels": [
+          "RR1",
+          "RR2",
+          "RR3",
+          "RR4",
+          "RR5",
+          "RR6",
+          "RR7",
+          "RR8",
+          "RR9",
+          "RR10",
+          "RR11",
+          "RR12",
+          "RR13",
+          "RR14",
+          "RR15",
+          "RR16",
+          "RR17",
+          "RR18",
+          "RR19",
+          "RR20",
+          "RR21",
+          "RR22",
+          "RR23",
+          "RR24",
+          "RR25",
+          "RR26",
+          "RR27",
+          "RR28",
+          "RR29",
+          "RR30",
+          "RR31",
+          "RR32",
+          "RR33",
+          "RR34",
+          "RR35",
+          "RR36",
+          "RR37",
+          "RR38",
+          "RR39",
+          "RR40",
+          "RR41",
+          "RR42",
+          "RR43",
+          "RR44",
+          "RR45",
+          "RR46",
+          "RR47",
+          "RR48",
+          "RR49",
+          "RR50",
+          "RR51"
+        ]
+      },
+      "math_delimiters": {
+        "status": "PASS",
+        "counts": {
+          "\\(": 178,
+          "\\)": 178,
+          "\\[": 54,
+          "\\]": 54
+        },
+        "errors": []
+      },
+      "relative_links": {
+        "count": 2,
+        "missing": 0,
+        "records": [
+          {
+            "target": "../input/residual-recovery-source.json",
+            "line": 6,
+            "exists": true
+          },
+          {
+            "target": "../input/problem.md",
+            "line": 8,
+            "exists": true
+          }
+        ]
+      }
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/residual-recovery-review.md",
+      "change": "new",
+      "bytes": 15882,
+      "lines": 296,
+      "lf_count": 296,
+      "git_blob": "8e85795039de40007bc0d0305bffd021f2486597",
+      "sha256": "d5c0e56b7556c0a660768210dce076823859d3eda55e45afc3339c17af45a1f3",
+      "ascii_control_check": "PASS",
+      "math_tags": {
+        "count": 11,
+        "duplicates": {},
+        "labels": [
+          "RRR1",
+          "RRR2",
+          "RRR3",
+          "RRR4",
+          "RRR5",
+          "RRR6",
+          "RRR7",
+          "RRR8",
+          "RRR9",
+          "RRR10",
+          "RRR11"
+        ]
+      },
+      "math_delimiters": {
+        "status": "PASS",
+        "counts": {
+          "\\(": 65,
+          "\\)": 65,
+          "\\[": 11,
+          "\\]": 11
+        },
+        "errors": []
+      },
+      "relative_links": {
+        "count": 6,
+        "missing": 0,
+        "records": [
+          {
+            "target": "residual-recovery-response.md",
+            "line": 4,
+            "exists": true
+          },
+          {
+            "target": "../input/residual-recovery-review-source.json",
+            "line": 9,
+            "exists": true
+          },
+          {
+            "target": "score-tilt-response.md",
+            "line": 21,
+            "exists": true
+          },
+          {
+            "target": "score-tilt-review.md",
+            "line": 21,
+            "exists": true
+          },
+          {
+            "target": "slow-spectrum-response.md",
+            "line": 22,
+            "exists": true
+          },
+          {
+            "target": "boundary-recovery-response.md",
+            "line": 23,
+            "exists": true
+          }
+        ]
+      }
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/README.md",
+      "change": "modified_baseline",
+      "bytes": 29548,
+      "lines": 130,
+      "lf_count": 130,
+      "git_blob": "4dfd45ebe4e13d20c872d2bc455599aa305aef29",
+      "sha256": "7152040901c033f25d33222e0450614415724e44fe4fcbbf139cbf81ac34a54f",
+      "ascii_control_check": "PASS",
+      "math_tags": {
+        "count": 0,
+        "duplicates": {},
+        "labels": []
+      },
+      "math_delimiters": {
+        "status": "PASS",
+        "counts": {
+          "\\(": 27,
+          "\\)": 27
+        },
+        "errors": []
+      },
+      "relative_links": {
+        "count": 163,
+        "missing": 0,
+        "records": [
+          {
+            "target": "ENTRY.md",
+            "line": 3,
+            "exists": true
+          },
+          {
+            "target": "input/problem.md",
+            "line": 3,
+            "exists": true
+          },
+          {
+            "target": "output/batch-01.md",
+            "line": 7,
+            "exists": true
+          },
+          {
+            "target": "output/batch-02.md",
+            "line": 9,
+            "exists": true
+          },
+          {
+            "target": "output/batch-03.md",
+            "line": 11,
+            "exists": true
+          },
+          {
+            "target": "output/batch-04.md",
+            "line": 13,
+            "exists": true
+          },
+          {
+            "target": "output/batch-05.md",
+            "line": 15,
+            "exists": true
+          },
+          {
+            "target": "output/batch-06.md",
+            "line": 17,
+            "exists": true
+          },
+          {
+            "target": "output/batch-07.md",
+            "line": 19,
+            "exists": true
+          },
+          {
+            "target": "output/batch-08.md",
+            "line": 21,
+            "exists": true
+          },
+          {
+            "target": "output/batch-09.md",
+            "line": 23,
+            "exists": true
+          },
+          {
+            "target": "output/batch-10.md",
+            "line": 25,
+            "exists": true
+          },
+          {
+            "target": "output/batch-11.md",
+            "line": 27,
+            "exists": true
+          },
+          {
+            "target": "output/batch-12.md",
+            "line": 29,
+            "exists": true
+          },
+          {
+            "target": "output/batch-13.md",
+            "line": 31,
+            "exists": true
+          },
+          {
+            "target": "output/batch-14.md",
+            "line": 33,
+            "exists": true
+          },
+          {
+            "target": "input/batch13-source.json",
+            "line": 35,
+            "exists": true
+          },
+          {
+            "target": "input/batch13-publication.json",
+            "line": 35,
+            "exists": true
+          },
+          {
+            "target": "work/forum-record.md",
+            "line": 37,
+            "exists": true
+          },
+          {
+            "target": "input/batch12-publication.json",
+            "line": 37,
+            "exists": true
+          },
+          {
+            "target": "work/forum-record.md",
+            "line": 39,
+            "exists": true
+          },
+          {
+            "target": "input/batch11-publication.json",
+            "line": 39,
+            "exists": true
+          },
+          {
+            "target": "work/forum-record.md",
+            "line": 41,
+            "exists": true
+          },
+          {
+            "target": "input/batch10-publication.json",
+            "line": 41,
+            "exists": true
+          },
+          {
+            "target": "input/batch09-publication.json",
+            "line": 43,
+            "exists": true
+          },
+          {
+            "target": "work/forum-record.md",
+            "line": 43,
+            "exists": true
+          },
+          {
+            "target": "input/batch08-publication.json",
+            "line": 45,
+            "exists": true
+          },
+          {
+            "target": "work/forum-record.md",
+            "line": 47,
+            "exists": true
+          },
+          {
+            "target": "work/review-peer-progress.md",
+            "line": 47,
+            "exists": true
+          },
+          {
+            "target": "work/anisotropic-response.md",
+            "line": 51,
+            "exists": true
+          },
+          {
+            "target": "work/review-first-batch.md",
+            "line": 51,
+            "exists": true
+          },
+          {
+            "target": "work/ward-bridge.md",
+            "line": 52,
+            "exists": true
+          },
+          {
+            "target": "work/review-first-batch.md",
+            "line": 52,
+            "exists": true
+          },
+          {
+            "target": "work/auxiliary-field.md",
+            "line": 53,
+            "exists": true
+          },
+          {
+            "target": "work/review-auxiliary-field.md",
+            "line": 53,
+            "exists": true
+          },
+          {
+            "target": "work/auxiliary-response.md",
+            "line": 54,
+            "exists": true
+          },
+          {
+            "target": "work/review-auxiliary-response.md",
+            "line": 54,
+            "exists": true
+          },
+          {
+            "target": "work/auxiliary-ward.md",
+            "line": 55,
+            "exists": true
+          },
+          {
+            "target": "work/review-auxiliary-ward.md",
+            "line": 55,
+            "exists": true
+          },
+          {
+            "target": "work/bulk-improvement.md",
+            "line": 56,
+            "exists": true
+          },
+          {
+            "target": "work/review-bulk-improvement.md",
+            "line": 56,
+            "exists": true
+          },
+          {
+            "target": "work/stress-gaussian-criterion.md",
+            "line": 57,
+            "exists": true
+          },
+          {
+            "target": "work/review-stress-gaussian-criterion.md",
+            "line": 57,
+            "exists": true
+          },
+          {
+            "target": "work/plane-os-gaussian-criterion.md",
+            "line": 58,
+            "exists": true
+          },
+          {
+            "target": "work/review-plane-os-gaussian-criterion.md",
+            "line": 58,
+            "exists": true
+          },
+          {
+            "target": "work/lattice-os-certificate.md",
+            "line": 59,
+            "exists": true
+          },
+          {
+            "target": "work/review-lattice-os-certificate.md",
+            "line": 59,
+            "exists": true
+          },
+          {
+            "target": "work/separated-source-response.md",
+            "line": 60,
+            "exists": true
+          },
+          {
+            "target": "work/review-separated-source-response.md",
+            "line": 60,
+            "exists": true
+          },
+          {
+            "target": "work/review-neighbor-moment.md",
+            "line": 61,
+            "exists": true
+          },
+          {
+            "target": "work/review-scalar-contact.md",
+            "line": 61,
+            "exists": true
+          },
+          {
+            "target": "work/variance-auxiliary.md",
+            "line": 62,
+            "exists": true
+          },
+          {
+            "target": "work/review-cluster-auxiliary.md",
+            "line": 62,
+            "exists": true
+          },
+          {
+            "target": "work/translation-restoration.md",
+            "line": 63,
+            "exists": true
+          },
+          {
+            "target": "work/review-translation-restoration.md",
+            "line": 63,
+            "exists": true
+          },
+          {
+            "target": "work/stress-norm-estimate.md",
+            "line": 64,
+            "exists": true
+          },
+          {
+            "target": "work/review-stress-norm-estimate.md",
+            "line": 64,
+            "exists": true
+          },
+          {
+            "target": "work/scalar-contact.md",
+            "line": 65,
+            "exists": true
+          },
+          {
+            "target": "work/cluster-transfer.md",
+            "line": 65,
+            "exists": true
+          },
+          {
+            "target": "work/review-scalar-contact.md",
+            "line": 65,
+            "exists": true
+          },
+          {
+            "target": "work/review-cluster-auxiliary.md",
+            "line": 65,
+            "exists": true
+          },
+          {
+            "target": "work/exponent-obstruction.md",
+            "line": 66,
+            "exists": true
+          },
+          {
+            "target": "work/current-intersection.md",
+            "line": 66,
+            "exists": true
+          },
+          {
+            "target": "work/review-exponent-current.md",
+            "line": 66,
+            "exists": true
+          },
+          {
+            "target": "work/lee-yang-certificate.md",
+            "line": 67,
+            "exists": true
+          },
+          {
+            "target": "work/review-lee-yang-certificate.md",
+            "line": 67,
+            "exists": true
+          },
+          {
+            "target": "work/power-tightness.md",
+            "line": 68,
+            "exists": true
+          },
+          {
+            "target": "work/review-power-tightness.md",
+            "line": 68,
+            "exists": true
+          },
+          {
+            "target": "work/two-point-upgrade.md",
+            "line": 69,
+            "exists": true
+          },
+          {
+            "target": "work/review-two-point-upgrade.md",
+            "line": 69,
+            "exists": true
+          },
+          {
+            "target": "work/single-current-occupancy.md",
+            "line": 70,
+            "exists": true
+          },
+          {
+            "target": "work/review-single-current-occupancy.md",
+            "line": 70,
+            "exists": true
+          },
+          {
+            "target": "work/deletion-response.md",
+            "line": 71,
+            "exists": true
+          },
+          {
+            "target": "work/review-deletion-response.md",
+            "line": 71,
+            "exists": true
+          },
+          {
+            "target": "work/normal-regularity.md",
+            "line": 72,
+            "exists": true
+          },
+          {
+            "target": "work/review-normal-regularity.md",
+            "line": 72,
+            "exists": true
+          },
+          {
+            "target": "work/plane-trace.md",
+            "line": 73,
+            "exists": true
+          },
+          {
+            "target": "work/review-plane-trace.md",
+            "line": 73,
+            "exists": true
+          },
+          {
+            "target": "work/boundary-prediction.md",
+            "line": 74,
+            "exists": true
+          },
+          {
+            "target": "work/review-boundary-prediction.md",
+            "line": 74,
+            "exists": true
+          },
+          {
+            "target": "work/boundary-markov-audit.md",
+            "line": 75,
+            "exists": true
+          },
+          {
+            "target": "work/review-boundary-markov.md",
+            "line": 75,
+            "exists": true
+          },
+          {
+            "target": "work/normal-extension.md",
+            "line": 76,
+            "exists": true
+          },
+          {
+            "target": "work/review-normal-extension.md",
+            "line": 76,
+            "exists": true
+          },
+          {
+            "target": "work/boundary-response.md",
+            "line": 77,
+            "exists": true
+          },
+          {
+            "target": "work/review-boundary-response.md",
+            "line": 77,
+            "exists": true
+          },
+          {
+            "target": "work/review-peer-progress.md",
+            "line": 78,
+            "exists": true
+          },
+          {
+            "target": "work/review-magnetization-coupling.md",
+            "line": 79,
+            "exists": true
+          },
+          {
+            "target": "work/contact-transfer.md",
+            "line": 80,
+            "exists": true
+          },
+          {
+            "target": "work/review-pair-fusion.md",
+            "line": 80,
+            "exists": true
+          },
+          {
+            "target": "work/review-contact-transfer.md",
+            "line": 80,
+            "exists": true
+          },
+          {
+            "target": "work/rotation-transfer.md",
+            "line": 81,
+            "exists": true
+          },
+          {
+            "target": "work/review-rotation-transfer.md",
+            "line": 81,
+            "exists": true
+          },
+          {
+            "target": "work/fusion-response.md",
+            "line": 82,
+            "exists": true
+          },
+          {
+            "target": "work/review-fusion-response.md",
+            "line": 82,
+            "exists": true
+          },
+          {
+            "target": "work/thermal-trace-response.md",
+            "line": 83,
+            "exists": true
+          },
+          {
+            "target": "work/review-thermal-trace-response.md",
+            "line": 83,
+            "exists": true
+          },
+          {
+            "target": "work/scalar-limit-reduction.md",
+            "line": 84,
+            "exists": true
+          },
+          {
+            "target": "work/review-scalar-limit-reduction.md",
+            "line": 84,
+            "exists": true
+          },
+          {
+            "target": "work/dirichlet-fusion-transfer.md",
+            "line": 85,
+            "exists": true
+          },
+          {
+            "target": "work/review-dirichlet-fusion-transfer.md",
+            "line": 85,
+            "exists": true
+          },
+          {
+            "target": "work/symmetric-contact.md",
+            "line": 86,
+            "exists": true
+          },
+          {
+            "target": "work/review-symmetric-contact.md",
+            "line": 86,
+            "exists": true
+          },
+          {
+            "target": "work/review-symmetric-source.md",
+            "line": 86,
+            "exists": true
+          },
+          {
+            "target": "work/energy-descendant.md",
+            "line": 87,
+            "exists": true
+          },
+          {
+            "target": "work/review-energy-descendant.md",
+            "line": 87,
+            "exists": true
+          },
+          {
+            "target": "work/source-compatibility.md",
+            "line": 88,
+            "exists": true
+          },
+          {
+            "target": "work/review-source-compatibility.md",
+            "line": 88,
+            "exists": true
+          },
+          {
+            "target": "work/contact-noise.md",
+            "line": 89,
+            "exists": true
+          },
+          {
+            "target": "work/review-contact-noise.md",
+            "line": 89,
+            "exists": true
+          },
+          {
+            "target": "work/review-endpoint-progress.md",
+            "line": 90,
+            "exists": true
+          },
+          {
+            "target": "work/review-exterior-tilt.md",
+            "line": 90,
+            "exists": true
+          },
+          {
+            "target": "work/review-tilt-scale.md",
+            "line": 90,
+            "exists": true
+          },
+          {
+            "target": "work/contact-law-response.md",
+            "line": 91,
+            "exists": true
+          },
+          {
+            "target": "work/review-contact-law-response.md",
+            "line": 91,
+            "exists": true
+          },
+          {
+            "target": "work/nonlinear-contact-response.md",
+            "line": 92,
+            "exists": true
+          },
+          {
+            "target": "work/review-nonlinear-contact-response.md",
+            "line": 92,
+            "exists": true
+          },
+          {
+            "target": "work/even-local-mixing.md",
+            "line": 93,
+            "exists": true
+          },
+          {
+            "target": "work/review-even-local-mixing.md",
+            "line": 93,
+            "exists": true
+          },
+          {
+            "target": "work/tensor-spectral-response.md",
+            "line": 94,
+            "exists": true
+          },
+          {
+            "target": "work/review-tensor-spectral-response.md",
+            "line": 94,
+            "exists": true
+          },
+          {
+            "target": "work/positive-response-transfer.md",
+            "line": 95,
+            "exists": true
+          },
+          {
+            "target": "work/review-positive-response-transfer.md",
+            "line": 95,
+            "exists": true
+          },
+          {
+            "target": "work/even-moment-response.md",
+            "line": 96,
+            "exists": true
+          },
+          {
+            "target": "work/review-even-moment-response.md",
+            "line": 96,
+            "exists": true
+          },
+          {
+            "target": "work/fourth-contact-response.md",
+            "line": 97,
+            "exists": true
+          },
+          {
+            "target": "work/review-fourth-contact-response.md",
+            "line": 97,
+            "exists": true
+          },
+          {
+            "target": "work/slow-spectrum-response.md",
+            "line": 98,
+            "exists": true
+          },
+          {
+            "target": "work/review-slow-spectrum-response.md",
+            "line": 98,
+            "exists": true
+          },
+          {
+            "target": "work/accepted-interaction-response.md",
+            "line": 99,
+            "exists": true
+          },
+          {
+            "target": "work/review-accepted-interaction-response.md",
+            "line": 99,
+            "exists": true
+          },
+          {
+            "target": "work/spectral-coercivity-response.md",
+            "line": 100,
+            "exists": true
+          },
+          {
+            "target": "work/review-spectral-coercivity-response.md",
+            "line": 100,
+            "exists": true
+          },
+          {
+            "target": "work/dominated-contact-response.md",
+            "line": 101,
+            "exists": true
+          },
+          {
+            "target": "work/review-dominated-contact-response.md",
+            "line": 101,
+            "exists": true
+          },
+          {
+            "target": "work/nonlinear-prediction-response.md",
+            "line": 102,
+            "exists": true
+          },
+          {
+            "target": "work/review-nonlinear-prediction-response.md",
+            "line": 102,
+            "exists": true
+          },
+          {
+            "target": "work/accepted-domain-response.md",
+            "line": 103,
+            "exists": true
+          },
+          {
+            "target": "work/review-accepted-domain-response.md",
+            "line": 103,
+            "exists": true
+          },
+          {
+            "target": "work/score-tilt-response.md",
+            "line": 104,
+            "exists": true
+          },
+          {
+            "target": "work/score-tilt-review.md",
+            "line": 104,
+            "exists": true
+          },
+          {
+            "target": "work/boundary-recovery-response.md",
+            "line": 105,
+            "exists": true
+          },
+          {
+            "target": "work/boundary-recovery-review.md",
+            "line": 105,
+            "exists": true
+          },
+          {
+            "target": "work/accepted-cost-response.md",
+            "line": 106,
+            "exists": true
+          },
+          {
+            "target": "work/accepted-cost-review.md",
+            "line": 106,
+            "exists": true
+          },
+          {
+            "target": "work/posterior-information-response.md",
+            "line": 107,
+            "exists": true
+          },
+          {
+            "target": "work/posterior-information-review.md",
+            "line": 107,
+            "exists": true
+          },
+          {
+            "target": "work/posterior-tail-response.md",
+            "line": 113,
+            "exists": true
+          },
+          {
+            "target": "work/posterior-tail-review.md",
+            "line": 113,
+            "exists": true
+          },
+          {
+            "target": "work/odd-prediction-response.md",
+            "line": 114,
+            "exists": true
+          },
+          {
+            "target": "work/odd-prediction-review.md",
+            "line": 114,
+            "exists": true
+          },
+          {
+            "target": "work/native-recovery-response.md",
+            "line": 115,
+            "exists": true
+          },
+          {
+            "target": "work/native-recovery-review.md",
+            "line": 115,
+            "exists": true
+          },
+          {
+            "target": "work/residual-recovery-response.md",
+            "line": 116,
+            "exists": true
+          },
+          {
+            "target": "work/residual-recovery-review.md",
+            "line": 116,
+            "exists": true
+          },
+          {
+            "target": "check/README.md",
+            "line": 120,
+            "exists": true
+          },
+          {
+            "target": "input/literature.md",
+            "line": 124,
+            "exists": true
+          },
+          {
+            "target": "work/literature-route.md",
+            "line": 124,
+            "exists": true
+          },
+          {
+            "target": "input/neighbor-review.json",
+            "line": 124,
+            "exists": true
+          },
+          {
+            "target": "input/batch14-late-screen.md",
+            "line": 128,
+            "exists": true
+          },
+          {
+            "target": "work/open-estimates.md",
+            "line": 128,
+            "exists": true
+          },
+          {
+            "target": "work/ledger.md",
+            "line": 130,
+            "exists": true
+          },
+          {
+            "target": "work/open-estimates.md",
+            "line": 130,
+            "exists": true
+          }
+        ]
+      }
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/check/README.md",
+      "change": "modified_baseline",
+      "bytes": 17489,
+      "lines": 157,
+      "lf_count": 157,
+      "git_blob": "79babacf212352d9726a8e7dc8b2cdac9e698a67",
+      "sha256": "f09cc5b47c871ded414b6efc484fa45ccf611981bc09ee48aab8e5b0ef5ea7bb",
+      "ascii_control_check": "PASS",
+      "math_tags": {
+        "count": 0,
+        "duplicates": {},
+        "labels": []
+      },
+      "math_delimiters": {
+        "status": "PASS",
+        "counts": {},
+        "errors": []
+      },
+      "relative_links": {
+        "count": 2,
+        "missing": 0,
+        "records": [
+          {
+            "target": "../work/accepted-graph-audit.md",
+            "line": 54,
+            "exists": true
+          },
+          {
+            "target": "../input/batch14-check-integration.json",
+            "line": 147,
+            "exists": true
+          }
+        ]
+      }
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/README.md",
+      "change": "modified_baseline",
+      "bytes": 7859,
+      "lines": 80,
+      "lf_count": 80,
+      "git_blob": "bd365d58dc0a478ae5a5e9fff67ac9b8c876b401",
+      "sha256": "a90fc666ca87c4be00538c618f6e2827da54418e0dac5644a52c642367c64114",
+      "ascii_control_check": "PASS",
+      "math_tags": {
+        "count": 0,
+        "duplicates": {},
+        "labels": []
+      },
+      "math_delimiters": {
+        "status": "PASS",
+        "counts": {},
+        "errors": []
+      },
+      "relative_links": {
+        "count": 43,
+        "missing": 1,
+        "records": [
+          {
+            "target": "batch10-source.json",
+            "line": 18,
+            "exists": true
+          },
+          {
+            "target": "contact-law-response-source.json",
+            "line": 18,
+            "exists": true
+          },
+          {
+            "target": "source-pins-batch10-tensor.json",
+            "line": 18,
+            "exists": true
+          },
+          {
+            "target": "positive-response-source.json",
+            "line": 18,
+            "exists": true
+          },
+          {
+            "target": "batch10-publication.json",
+            "line": 24,
+            "exists": true
+          },
+          {
+            "target": "batch10-source.json",
+            "line": 24,
+            "exists": true
+          },
+          {
+            "target": "batch11-source.json",
+            "line": 29,
+            "exists": true
+          },
+          {
+            "target": "even-moment-source.json",
+            "line": 29,
+            "exists": true
+          },
+          {
+            "target": "fourth-contact-source.json",
+            "line": 29,
+            "exists": true
+          },
+          {
+            "target": "slow-spectrum-source.json",
+            "line": 29,
+            "exists": true
+          },
+          {
+            "target": "accepted-interaction-source.json",
+            "line": 29,
+            "exists": true
+          },
+          {
+            "target": "batch11-late-peer-screen.md",
+            "line": 31,
+            "exists": true
+          },
+          {
+            "target": "batch11-late-peer-screen.json",
+            "line": 31,
+            "exists": true
+          },
+          {
+            "target": "batch11-publication.json",
+            "line": 33,
+            "exists": true
+          },
+          {
+            "target": "batch12-source.json",
+            "line": 37,
+            "exists": true
+          },
+          {
+            "target": "spectral-coercivity-source.json",
+            "line": 37,
+            "exists": true
+          },
+          {
+            "target": "dominated-contact-source.json",
+            "line": 37,
+            "exists": true
+          },
+          {
+            "target": "nonlinear-prediction-source.json",
+            "line": 37,
+            "exists": true
+          },
+          {
+            "target": "accepted-domain-source.json",
+            "line": 37,
+            "exists": true
+          },
+          {
+            "target": "batch12-late-clock-scope.md",
+            "line": 41,
+            "exists": true
+          },
+          {
+            "target": "batch12-late-clock-scope.json",
+            "line": 41,
+            "exists": true
+          },
+          {
+            "target": "batch12-late-raising-screen.md",
+            "line": 41,
+            "exists": true
+          },
+          {
+            "target": "batch12-late-raising-screen.json",
+            "line": 41,
+            "exists": true
+          },
+          {
+            "target": "batch12-publication.json",
+            "line": 43,
+            "exists": true
+          },
+          {
+            "target": "batch13-source.json",
+            "line": 47,
+            "exists": true
+          },
+          {
+            "target": "score-tilt-source.json",
+            "line": 49,
+            "exists": true
+          },
+          {
+            "target": "boundary-recovery-source.json",
+            "line": 50,
+            "exists": true
+          },
+          {
+            "target": "accepted-cost-source.json",
+            "line": 51,
+            "exists": true
+          },
+          {
+            "target": "posterior-information-source.json",
+            "line": 52,
+            "exists": true
+          },
+          {
+            "target": "batch13-late-screen.md",
+            "line": 55,
+            "exists": true
+          },
+          {
+            "target": "batch13-late-screen.json",
+            "line": 55,
+            "exists": true
+          },
+          {
+            "target": "batch13-publication.json",
+            "line": 62,
+            "exists": true
+          },
+          {
+            "target": "batch14-source.json",
+            "line": 66,
+            "exists": false
+          },
+          {
+            "target": "posterior-tail-source.json",
+            "line": 68,
+            "exists": true
+          },
+          {
+            "target": "odd-prediction-source.json",
+            "line": 68,
+            "exists": true
+          },
+          {
+            "target": "native-recovery-source.json",
+            "line": 69,
+            "exists": true
+          },
+          {
+            "target": "residual-recovery-source.json",
+            "line": 69,
+            "exists": true
+          },
+          {
+            "target": "batch14-source-binding-audit.json",
+            "line": 72,
+            "exists": true
+          },
+          {
+            "target": "batch14-check-integration.json",
+            "line": 73,
+            "exists": true
+          },
+          {
+            "target": "batch14-late-screen.md",
+            "line": 76,
+            "exists": true
+          },
+          {
+            "target": "batch14-late-screen.json",
+            "line": 76,
+            "exists": true
+          },
+          {
+            "target": "batch14-late-moment-screen.md",
+            "line": 78,
+            "exists": true
+          },
+          {
+            "target": "batch14-late-moment-screen.json",
+            "line": 78,
+            "exists": true
+          }
+        ]
+      }
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/ledger.md",
+      "change": "modified_baseline",
+      "bytes": 84943,
+      "lines": 420,
+      "lf_count": 420,
+      "git_blob": "8ec8a56493d95c150636b84ed2d9ba85793d9f68",
+      "sha256": "650318538701df020c7dbe143a0b09e841df279fb41a5498f965eb34817a1231",
+      "ascii_control_check": "PASS",
+      "math_tags": {
+        "count": 0,
+        "duplicates": {},
+        "labels": []
+      },
+      "math_delimiters": {
+        "status": "PASS",
+        "counts": {
+          "\\(": 1,
+          "\\)": 1
+        },
+        "errors": []
+      },
+      "relative_links": {
+        "count": 29,
+        "missing": 0,
+        "records": [
+          {
+            "target": "../input/problem.md",
+            "line": 5,
+            "exists": true
+          },
+          {
+            "target": "../output/batch-01.md",
+            "line": 22,
+            "exists": true
+          },
+          {
+            "target": "../output/batch-02.md",
+            "line": 30,
+            "exists": true
+          },
+          {
+            "target": "../output/batch-03.md",
+            "line": 42,
+            "exists": true
+          },
+          {
+            "target": "../output/batch-04.md",
+            "line": 58,
+            "exists": true
+          },
+          {
+            "target": "../output/batch-05.md",
+            "line": 80,
+            "exists": true
+          },
+          {
+            "target": "../output/batch-06.md",
+            "line": 96,
+            "exists": true
+          },
+          {
+            "target": "../output/batch-07.md",
+            "line": 124,
+            "exists": true
+          },
+          {
+            "target": "forum-record.md",
+            "line": 146,
+            "exists": true
+          },
+          {
+            "target": "forum-record.md",
+            "line": 154,
+            "exists": true
+          },
+          {
+            "target": "../input/batch08-publication.json",
+            "line": 154,
+            "exists": true
+          },
+          {
+            "target": "../output/batch-08.md",
+            "line": 156,
+            "exists": true
+          },
+          {
+            "target": "../input/batch09-publication.json",
+            "line": 176,
+            "exists": true
+          },
+          {
+            "target": "forum-record.md",
+            "line": 178,
+            "exists": true
+          },
+          {
+            "target": "../output/batch-09.md",
+            "line": 180,
+            "exists": true
+          },
+          {
+            "target": "open-estimates.md",
+            "line": 200,
+            "exists": true
+          },
+          {
+            "target": "../output/batch-10.md",
+            "line": 208,
+            "exists": true
+          },
+          {
+            "target": "open-estimates.md",
+            "line": 224,
+            "exists": true
+          },
+          {
+            "target": "../input/batch10-publication.json",
+            "line": 232,
+            "exists": true
+          },
+          {
+            "target": "../input/batch11-publication.json",
+            "line": 261,
+            "exists": true
+          },
+          {
+            "target": "../output/batch-12.md",
+            "line": 267,
+            "exists": true
+          },
+          {
+            "target": "../input/batch12-publication.json",
+            "line": 293,
+            "exists": true
+          },
+          {
+            "target": "../output/batch-13.md",
+            "line": 304,
+            "exists": true
+          },
+          {
+            "target": "../input/batch13-late-screen.md",
+            "line": 337,
+            "exists": true
+          },
+          {
+            "target": "../input/batch13-publication.json",
+            "line": 361,
+            "exists": true
+          },
+          {
+            "target": "../output/batch-14.md",
+            "line": 379,
+            "exists": true
+          },
+          {
+            "target": "../input/batch14-check-integration.json",
+            "line": 405,
+            "exists": true
+          },
+          {
+            "target": "../input/batch14-late-screen.md",
+            "line": 412,
+            "exists": true
+          },
+          {
+            "target": "../input/batch14-late-moment-screen.md",
+            "line": 413,
+            "exists": true
+          }
+        ]
+      }
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/open-estimates.md",
+      "change": "modified_baseline",
+      "bytes": 64632,
+      "lines": 818,
+      "lf_count": 818,
+      "git_blob": "5ccd4f107f8210d9724725abd755521d1ea15a71",
+      "sha256": "052819c80d2f8b0f2f1fd77609bed50a0c300d2ce1f6b043b85ca9bea54d7bdb",
+      "ascii_control_check": "PASS",
+      "math_tags": {
+        "count": 18,
+        "duplicates": {},
+        "labels": [
+          "1",
+          "2",
+          "N",
+          "F",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "D",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13",
+          "BP",
+          "14"
+        ]
+      },
+      "math_delimiters": {
+        "status": "PASS",
+        "counts": {
+          "\\[": 62,
+          "\\]": 62,
+          "\\(": 220,
+          "\\)": 220
+        },
+        "errors": []
+      },
+      "relative_links": {
+        "count": 62,
+        "missing": 0,
+        "records": [
+          {
+            "target": "../input/problem.md",
+            "line": 3,
+            "exists": true
+          },
+          {
+            "target": "exponent-obstruction.md",
+            "line": 13,
+            "exists": true
+          },
+          {
+            "target": "review-neighbor-moment.md",
+            "line": 13,
+            "exists": true
+          },
+          {
+            "target": "lattice-os-certificate.md",
+            "line": 71,
+            "exists": true
+          },
+          {
+            "target": "separated-source-response.md",
+            "line": 105,
+            "exists": true
+          },
+          {
+            "target": "lee-yang-certificate.md",
+            "line": 112,
+            "exists": true
+          },
+          {
+            "target": "current-intersection.md",
+            "line": 116,
+            "exists": true
+          },
+          {
+            "target": "single-current-occupancy.md",
+            "line": 122,
+            "exists": true
+          },
+          {
+            "target": "deletion-response.md",
+            "line": 170,
+            "exists": true
+          },
+          {
+            "target": "review-magnetization-coupling.md",
+            "line": 190,
+            "exists": true
+          },
+          {
+            "target": "power-tightness.md",
+            "line": 225,
+            "exists": true
+          },
+          {
+            "target": "two-point-upgrade.md",
+            "line": 244,
+            "exists": true
+          },
+          {
+            "target": "normal-regularity.md",
+            "line": 257,
+            "exists": true
+          },
+          {
+            "target": "plane-trace.md",
+            "line": 267,
+            "exists": true
+          },
+          {
+            "target": "boundary-prediction.md",
+            "line": 292,
+            "exists": true
+          },
+          {
+            "target": "boundary-markov-audit.md",
+            "line": 312,
+            "exists": true
+          },
+          {
+            "target": "normal-extension.md",
+            "line": 316,
+            "exists": true
+          },
+          {
+            "target": "review-normal-extension.md",
+            "line": 316,
+            "exists": true
+          },
+          {
+            "target": "contact-transfer.md",
+            "line": 326,
+            "exists": true
+          },
+          {
+            "target": "boundary-response.md",
+            "line": 332,
+            "exists": true
+          },
+          {
+            "target": "contact-transfer.md",
+            "line": 348,
+            "exists": true
+          },
+          {
+            "target": "rotation-transfer.md",
+            "line": 360,
+            "exists": true
+          },
+          {
+            "target": "review-rotation-transfer.md",
+            "line": 360,
+            "exists": true
+          },
+          {
+            "target": "fusion-response.md",
+            "line": 364,
+            "exists": true
+          },
+          {
+            "target": "thermal-trace-response.md",
+            "line": 387,
+            "exists": true
+          },
+          {
+            "target": "review-thermal-trace-response.md",
+            "line": 387,
+            "exists": true
+          },
+          {
+            "target": "scalar-limit-reduction.md",
+            "line": 402,
+            "exists": true
+          },
+          {
+            "target": "review-scalar-limit-reduction.md",
+            "line": 402,
+            "exists": true
+          },
+          {
+            "target": "symmetric-contact.md",
+            "line": 414,
+            "exists": true
+          },
+          {
+            "target": "review-symmetric-contact.md",
+            "line": 414,
+            "exists": true
+          },
+          {
+            "target": "dirichlet-fusion-transfer.md",
+            "line": 419,
+            "exists": true
+          },
+          {
+            "target": "review-symmetric-source.md",
+            "line": 419,
+            "exists": true
+          },
+          {
+            "target": "energy-descendant.md",
+            "line": 421,
+            "exists": true
+          },
+          {
+            "target": "source-compatibility.md",
+            "line": 431,
+            "exists": true
+          },
+          {
+            "target": "contact-noise.md",
+            "line": 433,
+            "exists": true
+          },
+          {
+            "target": "review-endpoint-progress.md",
+            "line": 439,
+            "exists": true
+          },
+          {
+            "target": "contact-law-response.md",
+            "line": 445,
+            "exists": true
+          },
+          {
+            "target": "review-contact-law-response.md",
+            "line": 454,
+            "exists": true
+          },
+          {
+            "target": "nonlinear-contact-response.md",
+            "line": 460,
+            "exists": true
+          },
+          {
+            "target": "fourth-contact-response.md",
+            "line": 464,
+            "exists": true
+          },
+          {
+            "target": "even-local-mixing.md",
+            "line": 468,
+            "exists": true
+          },
+          {
+            "target": "tensor-spectral-response.md",
+            "line": 478,
+            "exists": true
+          },
+          {
+            "target": "positive-response-transfer.md",
+            "line": 486,
+            "exists": true
+          },
+          {
+            "target": "even-moment-response.md",
+            "line": 508,
+            "exists": true
+          },
+          {
+            "target": "fourth-contact-response.md",
+            "line": 514,
+            "exists": true
+          },
+          {
+            "target": "slow-spectrum-response.md",
+            "line": 520,
+            "exists": true
+          },
+          {
+            "target": "accepted-interaction-response.md",
+            "line": 540,
+            "exists": true
+          },
+          {
+            "target": "accepted-graph-audit.md",
+            "line": 546,
+            "exists": true
+          },
+          {
+            "target": "spectral-coercivity-response.md",
+            "line": 550,
+            "exists": true
+          },
+          {
+            "target": "dominated-contact-response.md",
+            "line": 569,
+            "exists": true
+          },
+          {
+            "target": "nonlinear-prediction-response.md",
+            "line": 577,
+            "exists": true
+          },
+          {
+            "target": "accepted-domain-response.md",
+            "line": 590,
+            "exists": true
+          },
+          {
+            "target": "score-tilt-response.md",
+            "line": 605,
+            "exists": true
+          },
+          {
+            "target": "boundary-recovery-response.md",
+            "line": 623,
+            "exists": true
+          },
+          {
+            "target": "accepted-cost-response.md",
+            "line": 644,
+            "exists": true
+          },
+          {
+            "target": "posterior-information-response.md",
+            "line": 664,
+            "exists": true
+          },
+          {
+            "target": "posterior-tail-response.md",
+            "line": 687,
+            "exists": true
+          },
+          {
+            "target": "../input/batch14-late-screen.md",
+            "line": 702,
+            "exists": true
+          },
+          {
+            "target": "odd-prediction-response.md",
+            "line": 713,
+            "exists": true
+          },
+          {
+            "target": "native-recovery-response.md",
+            "line": 736,
+            "exists": true
+          },
+          {
+            "target": "residual-recovery-response.md",
+            "line": 762,
+            "exists": true
+          },
+          {
+            "target": "ledger.md",
+            "line": 796,
+            "exists": true
+          }
+        ]
+      }
+    }
+  ],
+  "frozen_identity_reference": {
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch14-source-binding-audit.json",
+    "bytes": 345385,
+    "lines": 6628,
+    "lf_count": 6628,
+    "git_blob": "30cc215f634050a042dfe8208e23b5b04d5d5ebb",
+    "sha256": "adea602f33a847b8a3684dbc27ff49de18344e1e10dcb0ad06e1eddc5f48d7ea"
+  },
+  "frozen_objects": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-recovery-response.md",
+      "status": "UNCHANGED",
+      "expected": {
+        "bytes": 15458,
+        "lines": 351,
+        "lf_count": 351,
+        "git_blob": "10c281867c728bb5c10158758028b8c10d1fe722",
+        "sha256": "ee1491eb2d3af823e21d0545e1bc364bdda3e994d42f6bd493a5f3ea5b1c6c3d"
+      },
+      "current": {
+        "bytes": 15458,
+        "lines": 351,
+        "lf_count": 351,
+        "git_blob": "10c281867c728bb5c10158758028b8c10d1fe722",
+        "sha256": "ee1491eb2d3af823e21d0545e1bc364bdda3e994d42f6bd493a5f3ea5b1c6c3d"
+      }
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/native-recovery-source.json",
+      "status": "UNCHANGED",
+      "expected": {
+        "bytes": 18730,
+        "lines": 266,
+        "lf_count": 266,
+        "git_blob": "02b71a138249d7761dabe51b5294b2c10a9108ee",
+        "sha256": "a4e26e08037ba4f005f7f752b7b84f37283adb2604060cf39daca0b604c2b085"
+      },
+      "current": {
+        "bytes": 18730,
+        "lines": 266,
+        "lf_count": 266,
+        "git_blob": "02b71a138249d7761dabe51b5294b2c10a9108ee",
+        "sha256": "a4e26e08037ba4f005f7f752b7b84f37283adb2604060cf39daca0b604c2b085"
+      }
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-recovery-review.md",
+      "status": "UNCHANGED",
+      "expected": {
+        "bytes": 15218,
+        "lines": 274,
+        "lf_count": 274,
+        "git_blob": "ba429a42ef95e92ac39312e88647e27358ec0dd6",
+        "sha256": "f6ccd418f0dc0f0d0ba5870bb42a687d86da984d21692881bda4234ccd90716d"
+      },
+      "current": {
+        "bytes": 15218,
+        "lines": 274,
+        "lf_count": 274,
+        "git_blob": "ba429a42ef95e92ac39312e88647e27358ec0dd6",
+        "sha256": "f6ccd418f0dc0f0d0ba5870bb42a687d86da984d21692881bda4234ccd90716d"
+      }
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/native-recovery-review-source.json",
+      "status": "UNCHANGED",
+      "expected": {
+        "bytes": 14978,
+        "lines": 296,
+        "lf_count": 296,
+        "git_blob": "46086f95c82b0805bc89d0d63668662513528f9c",
+        "sha256": "c26a2046970dcd0e4706a4c68f76d912a063c6fcf9acbee09b90a80719e70faa"
+      },
+      "current": {
+        "bytes": 14978,
+        "lines": 296,
+        "lf_count": 296,
+        "git_blob": "46086f95c82b0805bc89d0d63668662513528f9c",
+        "sha256": "c26a2046970dcd0e4706a4c68f76d912a063c6fcf9acbee09b90a80719e70faa"
+      }
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/residual-recovery-response.md",
+      "status": "UNCHANGED",
+      "expected": {
+        "bytes": 27318,
+        "lines": 633,
+        "lf_count": 633,
+        "git_blob": "b71f0f2b95d3678b6ac8c1d8764880227809c6b0",
+        "sha256": "05814747e11e9e0b43e24cdbbbea586c0760768bf7e3ba37a0a3aa25ea310b98"
+      },
+      "current": {
+        "bytes": 27318,
+        "lines": 633,
+        "lf_count": 633,
+        "git_blob": "b71f0f2b95d3678b6ac8c1d8764880227809c6b0",
+        "sha256": "05814747e11e9e0b43e24cdbbbea586c0760768bf7e3ba37a0a3aa25ea310b98"
+      }
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/residual-recovery-source.json",
+      "status": "UNCHANGED",
+      "expected": {
+        "bytes": 17748,
+        "lines": 280,
+        "lf_count": 280,
+        "git_blob": "00a44c16fce5ce897bea93f953412133be7910f2",
+        "sha256": "60051fb52f9bd14ca175a62211f70143ddc775e3c820ee5d1819b21505445fe2"
+      },
+      "current": {
+        "bytes": 17748,
+        "lines": 280,
+        "lf_count": 280,
+        "git_blob": "00a44c16fce5ce897bea93f953412133be7910f2",
+        "sha256": "60051fb52f9bd14ca175a62211f70143ddc775e3c820ee5d1819b21505445fe2"
+      }
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/residual-recovery-review.md",
+      "status": "UNCHANGED",
+      "expected": {
+        "bytes": 15882,
+        "lines": 296,
+        "lf_count": 296,
+        "git_blob": "8e85795039de40007bc0d0305bffd021f2486597",
+        "sha256": "d5c0e56b7556c0a660768210dce076823859d3eda55e45afc3339c17af45a1f3"
+      },
+      "current": {
+        "bytes": 15882,
+        "lines": 296,
+        "lf_count": 296,
+        "git_blob": "8e85795039de40007bc0d0305bffd021f2486597",
+        "sha256": "d5c0e56b7556c0a660768210dce076823859d3eda55e45afc3339c17af45a1f3"
+      }
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/residual-recovery-review-source.json",
+      "status": "UNCHANGED",
+      "expected": {
+        "bytes": 18786,
+        "lines": 307,
+        "lf_count": 307,
+        "git_blob": "05c2981cfa141ed36dfa7e9054fe22d59c49f18a",
+        "sha256": "030e4b7f15f2f2b5bf3011150f39513cd51c87875563764ce2e50bbab8886f8a"
+      },
+      "current": {
+        "bytes": 18786,
+        "lines": 307,
+        "lf_count": 307,
+        "git_blob": "05c2981cfa141ed36dfa7e9054fe22d59c49f18a",
+        "sha256": "030e4b7f15f2f2b5bf3011150f39513cd51c87875563764ce2e50bbab8886f8a"
+      }
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/odd-prediction-response.md",
+      "status": "UNCHANGED",
+      "expected": {
+        "bytes": 29382,
+        "lines": 458,
+        "lf_count": 458,
+        "git_blob": "3f5b82316720a6fbe8fb1e981a5f4f626e80a871",
+        "sha256": "ce8ae12ffe23e87942d0e5072cb9ba019109bcd060bfd480d436b848df2c65d4"
+      },
+      "current": {
+        "bytes": 29382,
+        "lines": 458,
+        "lf_count": 458,
+        "git_blob": "3f5b82316720a6fbe8fb1e981a5f4f626e80a871",
+        "sha256": "ce8ae12ffe23e87942d0e5072cb9ba019109bcd060bfd480d436b848df2c65d4"
+      }
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/odd-prediction-source.json",
+      "status": "UNCHANGED",
+      "expected": {
+        "bytes": 23234,
+        "lines": 336,
+        "lf_count": 336,
+        "git_blob": "17b7c358c295a3741a5da2dc13c4aacfd9e8af8e",
+        "sha256": "1415ceb062d6b049ae16526e141e2540baf62f1e6a6a9d1abb2a69a3b5f441e4"
+      },
+      "current": {
+        "bytes": 23234,
+        "lines": 336,
+        "lf_count": 336,
+        "git_blob": "17b7c358c295a3741a5da2dc13c4aacfd9e8af8e",
+        "sha256": "1415ceb062d6b049ae16526e141e2540baf62f1e6a6a9d1abb2a69a3b5f441e4"
+      }
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/odd-prediction-review.md",
+      "status": "UNCHANGED",
+      "expected": {
+        "bytes": 16388,
+        "lines": 195,
+        "lf_count": 195,
+        "git_blob": "7cd5874849e1751687ee01f4e74084ccb5f8ae61",
+        "sha256": "7e363754a7c9d5f39558e680b38b144ef15d16067bb3c1cd7e0a11c17c94a7b1"
+      },
+      "current": {
+        "bytes": 16388,
+        "lines": 195,
+        "lf_count": 195,
+        "git_blob": "7cd5874849e1751687ee01f4e74084ccb5f8ae61",
+        "sha256": "7e363754a7c9d5f39558e680b38b144ef15d16067bb3c1cd7e0a11c17c94a7b1"
+      }
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/odd-prediction-review-source.json",
+      "status": "UNCHANGED",
+      "expected": {
+        "bytes": 22967,
+        "lines": 397,
+        "lf_count": 397,
+        "git_blob": "e0758f7fb2f4f337290fce6cc5909aecc7d10089",
+        "sha256": "8fe78ac018634034caa4fa0f61fef3628d03ed83aedf38f9304221e167082747"
+      },
+      "current": {
+        "bytes": 22967,
+        "lines": 397,
+        "lf_count": 397,
+        "git_blob": "e0758f7fb2f4f337290fce6cc5909aecc7d10089",
+        "sha256": "8fe78ac018634034caa4fa0f61fef3628d03ed83aedf38f9304221e167082747"
+      }
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-tail-response.md",
+      "status": "UNCHANGED",
+      "expected": {
+        "bytes": 29685,
+        "lines": 520,
+        "lf_count": 520,
+        "git_blob": "2e1183c3e71c8c1f4d233978b6fcc0dfc5bf0f16",
+        "sha256": "f60c87ba1c6db5c170974dc5e39e9c0ed3fced58cc039e4125347f29cabc2fd8"
+      },
+      "current": {
+        "bytes": 29685,
+        "lines": 520,
+        "lf_count": 520,
+        "git_blob": "2e1183c3e71c8c1f4d233978b6fcc0dfc5bf0f16",
+        "sha256": "f60c87ba1c6db5c170974dc5e39e9c0ed3fced58cc039e4125347f29cabc2fd8"
+      }
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/posterior-tail-source.json",
+      "status": "UNCHANGED",
+      "expected": {
+        "bytes": 19458,
+        "lines": 296,
+        "lf_count": 296,
+        "git_blob": "569430cc550d6c0cd671e3c35e043df8a85e05e7",
+        "sha256": "029b3158819e854e5166604c15a838920a21da0ab0060d25f30a4196dfc91ace"
+      },
+      "current": {
+        "bytes": 19458,
+        "lines": 296,
+        "lf_count": 296,
+        "git_blob": "569430cc550d6c0cd671e3c35e043df8a85e05e7",
+        "sha256": "029b3158819e854e5166604c15a838920a21da0ab0060d25f30a4196dfc91ace"
+      }
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-tail-review.md",
+      "status": "UNCHANGED",
+      "expected": {
+        "bytes": 27800,
+        "lines": 340,
+        "lf_count": 340,
+        "git_blob": "ea20734e3c9053304a9bc0b557783963924d81d1",
+        "sha256": "6c3960b929c90c2cc965ac85816671704f0d326d36c14332eda24a7665da2d6c"
+      },
+      "current": {
+        "bytes": 27800,
+        "lines": 340,
+        "lf_count": 340,
+        "git_blob": "ea20734e3c9053304a9bc0b557783963924d81d1",
+        "sha256": "6c3960b929c90c2cc965ac85816671704f0d326d36c14332eda24a7665da2d6c"
+      }
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/posterior-tail-review-source.json",
+      "status": "UNCHANGED",
+      "expected": {
+        "bytes": 28994,
+        "lines": 442,
+        "lf_count": 442,
+        "git_blob": "4712fd59486ff4ec06a3ab2f9385e8c72180b297",
+        "sha256": "7c39b78ccfa2302851866d7af7efcc32a3fb39cd2397f6fd178a48274d0533cb"
+      },
+      "current": {
+        "bytes": 28994,
+        "lines": 442,
+        "lf_count": 442,
+        "git_blob": "4712fd59486ff4ec06a3ab2f9385e8c72180b297",
+        "sha256": "7c39b78ccfa2302851866d7af7efcc32a3fb39cd2397f6fd178a48274d0533cb"
+      }
+    }
+  ],
+  "issues": [],
+  "pending": [],
+  "implementation_note": "Initial JavaScript wrapper failed to parse literal backticks before executing any shell command or writing any file; changed scanner regex spelling to hex escapes. No repository source was affected.",
+  "initial_pass_history": {
+    "audit_blob": "13ef816ca7f29ca86c6cc7cf4459ce1f864beac1",
+    "summary": {
+      "new_files_excluding_self": 39,
+      "modified_baseline_files": 0,
+      "python": 7,
+      "json": 21,
+      "markdown": 11,
+      "frozen_objects": 16
+    },
+    "issue": {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/residual-recovery-response.md",
+      "byte_offset": 8375,
+      "LF_line": 200,
+      "ascii_code": 13,
+      "original_blob": "9c0dabed7b471c7c86f5b4ccb3ac5d4160a8c4c8"
+    },
+    "disposition": "Reported immediately to root and author; auditor performed no source edit. Author/reviewer repair and rebind recorded separately."
+  },
+  "freeze_stage": "Final recorded snapshot after nav5, late-screen/MG records, and RR reversible presentation repair plus author/reviewer/source-binding rebind.",
+  "deferred_source_index": {
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch14-source.json",
+    "reason": "Root explicitly generates the total source index after this structure audit to avoid a hash cycle; root final validation must parse it, bind identities and resolve these two links.",
+    "references": [
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-14.md",
+        "kind": "relative_link_missing",
+        "target": "../input/batch14-source.json",
+        "line": 28,
+        "exists": false
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/README.md",
+        "kind": "relative_link_missing",
+        "target": "batch14-source.json",
+        "line": 66,
+        "exists": false
+      }
+    ]
+  },
+  "repair_boundary": "The initial CR discovery was repaired by the RR author and independently checked by the RR reviewer. Their four final RR objects are now matched to the updated source-binding audit; the structure auditor edited none of them. RR missing terminal LF is accepted."
+}
