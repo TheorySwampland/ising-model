@@ -1,12 +1,12 @@
 # Artifact catalogue
 
-Generated from the actual unit tree: 853 files. Inclusion indicates availability, not proof certification.
+Generated from the actual unit tree: 866 files. Inclusion indicates availability, not proof certification.
 
 [Research entry](ENTRY.md) | [Current status](output/status.md) | [Research registry](input/research-plan.json)
 
 Pending bundle members are described in the [recovery guide](input/recovery/README.md); they are not installed proof bodies.
 
-## Derivation and working note (194)
+## Derivation and working note (196)
 
 * [work/adaptive-overlap-defect-certificates.md](work/adaptive-overlap-defect-certificates.md)
 * [work/all-strength-gaussian-posterior.md](work/all-strength-gaussian-posterior.md)
@@ -79,6 +79,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/exchangeable-transport-gap.md](work/exchangeable-transport-gap.md)
 * [work/field-curvature-and-pinning-budget.md](work/field-curvature-and-pinning-budget.md)
 * [work/field-envelope-posterior-slack.md](work/field-envelope-posterior-slack.md)
+* [work/fifth-correction-joint-budget-exploration.md](work/fifth-correction-joint-budget-exploration.md)
 * [work/fifth-residual-six-point-budget.md](work/fifth-residual-six-point-budget.md)
 * [work/finite-bond-resummation.md](work/finite-bond-resummation.md)
 * [work/finite-twist-affinity-obstruction.md](work/finite-twist-affinity-obstruction.md)
@@ -151,6 +152,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/quintic-rooted-spatial-control.md](work/quintic-rooted-spatial-control.md)
 * [work/random-deleted-field-transport.md](work/random-deleted-field-transport.md)
 * [work/random-deletion-operator-stability.md](work/random-deletion-operator-stability.md)
+* [work/raw-degree-operator-intake-publication.md](work/raw-degree-operator-intake-publication.md)
 * [work/reassessment-2026-10-04.md](work/reassessment-2026-10-04.md)
 * [work/replica-deletion-iteration.md](work/replica-deletion-iteration.md)
 * [work/replica-zero-constraint.md](work/replica-zero-constraint.md)
@@ -345,7 +347,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [checks/check_wired_source_brackets.py](checks/check_wired_source_brackets.py)
 * [checks/restore_handoff_sources.py](checks/restore_handoff_sources.py)
 
-## Input and decision registry (52)
+## Input and decision registry (58)
 
 * [input/certificate/cube-star-margin-recipe.json](input/certificate/cube-star-margin-recipe.json)
 * [input/certificates/overlapping-square-separator.json](input/certificates/overlapping-square-separator.json)
@@ -355,6 +357,9 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/peer-audits/13d0-posterior-source/manifest.json](input/peer-audits/13d0-posterior-source/manifest.json)
 * [input/peer-audits/73ca709-strength-uniform-cubic-intake.json](input/peer-audits/73ca709-strength-uniform-cubic-intake.json)
 * [input/peer-audits/73ca709-strength-uniform-cubic-intake.md](input/peer-audits/73ca709-strength-uniform-cubic-intake.md)
+* [input/peer-audits/8d3-raw-degree-intake-original.json](input/peer-audits/8d3-raw-degree-intake-original.json)
+* [input/peer-audits/8d3-raw-degree-intake-original.txt](input/peer-audits/8d3-raw-degree-intake-original.txt)
+* [input/peer-audits/8d3-raw-degree-intake-publication.json](input/peer-audits/8d3-raw-degree-intake-publication.json)
 * [input/peer-audits/a351-defect-and-conditioned-prediction-audit.md](input/peer-audits/a351-defect-and-conditioned-prediction-audit.md)
 * [input/peer-audits/a351-source-survey-pins.json](input/peer-audits/a351-source-survey-pins.json)
 * [input/peer-audits/all-degree-schur-review-bindings.json](input/peer-audits/all-degree-schur-review-bindings.json)
@@ -373,6 +378,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/peer-audits/defect-94-shifted-seed-intake.md](input/peer-audits/defect-94-shifted-seed-intake.md)
 * [input/peer-audits/defect-afe-current-frontier-intake.json](input/peer-audits/defect-afe-current-frontier-intake.json)
 * [input/peer-audits/defect-afe-current-frontier-intake.md](input/peer-audits/defect-afe-current-frontier-intake.md)
+* [input/peer-audits/fifth-correction-joint-review-bindings.json](input/peer-audits/fifth-correction-joint-review-bindings.json)
 * [input/peer-audits/fifth-residual-author-manifest.json](input/peer-audits/fifth-residual-author-manifest.json)
 * [input/peer-audits/fifth-residual-review-bindings.json](input/peer-audits/fifth-residual-review-bindings.json)
 * [input/peer-audits/full-mask-far-row-factorial-review-bindings.json](input/peer-audits/full-mask-far-row-factorial-review-bindings.json)
@@ -385,6 +391,8 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/peer-audits/replica-localization-047b-source.txt](input/peer-audits/replica-localization-047b-source.txt)
 * [input/peer-audits/review-eighth-occupation-publication.json](input/peer-audits/review-eighth-occupation-publication.json)
 * [input/peer-audits/review-eighth-occupation-publication.md](input/peer-audits/review-eighth-occupation-publication.md)
+* [input/peer-audits/review-eleventh-axial-fifth-publication.json](input/peer-audits/review-eleventh-axial-fifth-publication.json)
+* [input/peer-audits/review-eleventh-axial-fifth-publication.md](input/peer-audits/review-eleventh-axial-fifth-publication.md)
 * [input/peer-audits/review-fifth-ordinary-fold-publication.json](input/peer-audits/review-fifth-ordinary-fold-publication.json)
 * [input/peer-audits/review-fifth-ordinary-fold-publication.md](input/peer-audits/review-fifth-ordinary-fold-publication.md)
 * [input/peer-audits/review-ninth-degree-publication.json](input/peer-audits/review-ninth-degree-publication.json)
@@ -423,7 +431,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/recovery/payload-17.b64](input/recovery/payload-17.b64)
 * [input/recovery/unavailable-rooted-contact.json](input/recovery/unavailable-rooted-contact.json)
 
-## Proof review (106)
+## Proof review (107)
 
 * [work/review-all-degree-schur-intake-and-budget.md](work/review-all-degree-schur-intake-and-budget.md)
 * [work/review-all-strength-original-target-cubic-budget.md](work/review-all-strength-original-target-cubic-budget.md)
@@ -464,6 +472,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/review-even-channel-curvature.md](work/review-even-channel-curvature.md)
 * [work/review-even-spectral-gap.md](work/review-even-spectral-gap.md)
 * [work/review-exchangeable-transport-gap.md](work/review-exchangeable-transport-gap.md)
+* [work/review-fifth-correction-joint-budget.md](work/review-fifth-correction-joint-budget.md)
 * [work/review-fifth-residual-six-point-budget.md](work/review-fifth-residual-six-point-budget.md)
 * [work/review-finite-bond-resummation.md](work/review-finite-bond-resummation.md)
 * [work/review-finite-twist-affinity-obstruction.md](work/review-finite-twist-affinity-obstruction.md)
@@ -572,7 +581,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/thermal-window-ledger.md](work/thermal-window-ledger.md)
 * [work/transitive-thermal-ledger.md](work/transitive-thermal-ledger.md)
 
-## Result and check report (162)
+## Result and check report (164)
 
 * [output/adaptive-overlap-defect-checks.json](output/adaptive-overlap-defect-checks.json)
 * [output/all-strength-gaussian-checks.json](output/all-strength-gaussian-checks.json)
@@ -648,6 +657,8 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [output/horizon-entropy-publication-2026-10-08.md](output/horizon-entropy-publication-2026-10-08.md)
 * [output/iic-fixed-target-localization-checks.json](output/iic-fixed-target-localization-checks.json)
 * [output/induced-path-ir-constants.json](output/induced-path-ir-constants.json)
+* [output/joint-fifth-and-raw-degree-frontier-2026-10-08.json](output/joint-fifth-and-raw-degree-frontier-2026-10-08.json)
+* [output/joint-fifth-and-raw-degree-frontier-2026-10-08.md](output/joint-fifth-and-raw-degree-frontier-2026-10-08.md)
 * [output/likelihood-strip-obstruction-checks.json](output/likelihood-strip-obstruction-checks.json)
 * [output/logarithmic-chain-insertion-checks.json](output/logarithmic-chain-insertion-checks.json)
 * [output/loop-gap-checks.json](output/loop-gap-checks.json)
@@ -737,7 +748,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [output/wire-transport-invariance-checks.json](output/wire-transport-invariance-checks.json)
 * [output/wired-source-bracket-checks.json](output/wired-source-bracket-checks.json)
 
-## Source record (146)
+## Source record (148)
 
 * [input/sources/adaptive-overlap-defect-certificates.json](input/sources/adaptive-overlap-defect-certificates.json)
 * [input/sources/all-strength-gaussian-posterior.json](input/sources/all-strength-gaussian-posterior.json)
@@ -794,6 +805,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/sources/exchangeable-transport-gap.json](input/sources/exchangeable-transport-gap.json)
 * [input/sources/field-curvature-pinning.json](input/sources/field-curvature-pinning.json)
 * [input/sources/field-envelope-posterior-slack.json](input/sources/field-envelope-posterior-slack.json)
+* [input/sources/fifth-correction-joint-budget.json](input/sources/fifth-correction-joint-budget.json)
 * [input/sources/fifth-residual-six-point-budget.json](input/sources/fifth-residual-six-point-budget.json)
 * [input/sources/finite-bond-resummation.json](input/sources/finite-bond-resummation.json)
 * [input/sources/finite-twist-affinity-obstruction.json](input/sources/finite-twist-affinity-obstruction.json)
@@ -845,6 +857,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/sources/positive-source-clock-and-defect-adoption.json](input/sources/positive-source-clock-and-defect-adoption.json)
 * [input/sources/quintic-rooted-spatial-control.json](input/sources/quintic-rooted-spatial-control.json)
 * [input/sources/random-deletion-capacity.json](input/sources/random-deletion-capacity.json)
+* [input/sources/raw-degree-operator-current-intake.json](input/sources/raw-degree-operator-current-intake.json)
 * [input/sources/reassessment-2026-10-04.json](input/sources/reassessment-2026-10-04.json)
 * [input/sources/replica-deletion-iteration.json](input/sources/replica-deletion-iteration.json)
 * [input/sources/replica-zero-constraint.json](input/sources/replica-zero-constraint.json)

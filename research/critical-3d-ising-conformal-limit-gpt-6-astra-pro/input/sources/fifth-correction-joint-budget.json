@@ -1,0 +1,99 @@
+{
+  "unit": "Ising 3.3.1",
+  "date": "2026-10-08",
+  "obligations": [
+    "O3"
+  ],
+  "scope": "Finite zero-field ferromagnetic observed law with full support and complete good covariance row q<1; original critical Gaussian-profile rational bulk mask and actual Gaussian or fixed nonzero nonnegative compact smooth target for CJ6. All 0<alpha<=alpha0/2 on the original UB susceptibility records, with the full same-mask cubic optimum.",
+  "result": [
+    "CJ3: ||H35^T S3^-1 r3||^2 <= K_q M^2 Delta_B, K_q=(63/4)(1+q)^5+25(1+q)^3 q<=704. The full linear Appell part cancels by exact orthogonality.",
+    "CJ13: for alpha<beta, C5(alpha)<=100 K_q exp((beta-alpha)L) alpha^5/[beta^3(beta-alpha)^2] E_beta[1_good Delta_B]. Exact complete-mask rational-odds tilt preserves every correlation.",
+    "CJ6: C5(alpha)/(alpha^5 V_f)<=C_f[L^2 delta_f^(8/13)+1+alpha L+(W N/lambda^2)^2], with L=W/lambda and beta=alpha+1/L. Fixed-scale M^2 domination closes the ordered limits.",
+    "CJ16 only diagnoses spatial costs of two current sufficient upper arguments: in the displayed FS sufficient direct regime alpha L>=c N^(1/3). This is not a lower bound on the actual correction."
+  ],
+  "internal_inputs": [
+    {
+      "path": "work/all-strength-original-target-cubic-budget.md",
+      "bytes": 13049,
+      "sha256": "526bec8f27432df98db39a2b66cd6152bcbe7bc10252ee598cfce38cb2a9e2e6",
+      "git_blob": "1f1121cf418ce6ef377819e167704ba225bd6c46",
+      "commit": "79d34fb48d5cc310980f6a5494705d1ed741af4a",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/79d34fb48d5cc310980f6a5494705d1ed741af4a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/all-strength-original-target-cubic-budget.md",
+      "used": "Complete UB author reread and independently reconstructed in the full CJ review; the actual good-mask UB11 four-stratum estimate and UB record set are retained."
+    },
+    {
+      "path": "work/review-all-strength-original-target-cubic-budget.md",
+      "bytes": 16853,
+      "sha256": "4590cd9f7293214eb4461a0ae6b9fd7c3ff91c08a2d77499eaf04f788d1977e2",
+      "git_blob": "cb907b954a87d525074d36ee2bd1b78f2949fc57",
+      "commit": "79d34fb48d5cc310980f6a5494705d1ed741af4a",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/79d34fb48d5cc310980f6a5494705d1ed741af4a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-all-strength-original-target-cubic-budget.md",
+      "used": "Earlier complete independent UB review retained with its explicit primary and compact-target scope."
+    },
+    {
+      "path": "work/fifth-residual-six-point-budget.md",
+      "bytes": 20617,
+      "sha256": "61e62357c2bef4891d7bd362a3dcf627abe66fd0b9e11c85540f4cb12c6450c0",
+      "git_blob": "b62514f71c2db74982970636fdd9c6e978971597",
+      "commit": "79d34fb48d5cc310980f6a5494705d1ed741af4a",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/79d34fb48d5cc310980f6a5494705d1ed741af4a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fifth-residual-six-point-budget.md",
+      "used": "CJ author was the complete non-author FS reviewer; present CJ reviewer reopened the exact feature, correction, direct-budget and limit sections, not all FS sources again."
+    },
+    {
+      "path": "work/review-fifth-residual-six-point-budget.md",
+      "bytes": 19046,
+      "sha256": "6d241e5acf24b4d46e820cdee71ca72557852ca4c326227f64c272d10da3a842",
+      "git_blob": "2257b308c2ff9cabb9fe48d973a8b1cc04da0a56",
+      "commit": "79d34fb48d5cc310980f6a5494705d1ed741af4a",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/79d34fb48d5cc310980f6a5494705d1ed741af4a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-fifth-residual-six-point-budget.md",
+      "used": "Complete prior FS review supplies its full reading scope; no new duplicate full FS review is asserted."
+    },
+    {
+      "path": "../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/normal-ordered-kernel-notes.md",
+      "bytes": 21442,
+      "sha256": "97d7b2febbdd6d31fa9669060573a44573bd4aa1bf7dcc559b03f9d814cd29d2",
+      "git_blob": "e4a9eca0aedf192fd9c89cd0ad86eaf42a26c2dd",
+      "commit": "79d34fb48d5cc310980f6a5494705d1ed741af4a",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/79d34fb48d5cc310980f6a5494705d1ed741af4a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/normal-ordered-kernel-notes.md",
+      "used": "Finite NK2 recursion and repeated formal labels only. CJ7 independently derives Wick domination and CJ8-CJ9 its factorials. No planar NK1-P or sixth sign is used.",
+      "read_origin": "d8e193435e166080505cf25d84a2390e8a26f89d"
+    },
+    {
+      "path": "input/peer-audits/binder-cubic-995-source.txt",
+      "bytes": 20540,
+      "sha256": "87bed7a10439cc52be6fe743a9c71caaa49107313a3eb27f0ea75d17fc6050c1",
+      "git_blob": "fe18197ec4188a365584950d4d4101d1eaa21055",
+      "commit": "79d34fb48d5cc310980f6a5494705d1ed741af4a",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/79d34fb48d5cc310980f6a5494705d1ed741af4a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/binder-cubic-995-source.txt",
+      "used": "Complete old BCU author was reread by CJ author; the later peer wrapper adds only a navigation paragraph. Actual spatial use in CJ is through UB, with the earlier primary audit unchanged.",
+      "read_origin": {
+        "commit": "995e3259167d8cbda3e8b6b28ae0d73178d0737a",
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/binder-sensitive-full-mask-cubic.md"
+      }
+    }
+  ],
+  "verification": {
+    "proof": "work/fifth-correction-joint-budget-exploration.md",
+    "review": "work/review-fifth-correction-joint-budget.md",
+    "files": {
+      "work/fifth-correction-joint-budget-exploration.md": {
+        "bytes": 17022,
+        "sha256": "e45e60b7285b96cc9e9bba55af76e75de1e9ed0ea280d23aca0942fba3ea44c1",
+        "git_blob": "cf09a348523be5f8371c11b4b3c5d6b805b2256a"
+      },
+      "work/review-fifth-correction-joint-budget.md": {
+        "bytes": 15272,
+        "sha256": "989393b270849a6ce7a832006fa011b440d77ae11c57f4f8b593de41e42d4a93",
+        "git_blob": "b6f2fa74b99bd95876d2b536f6755d91d89c55ef"
+      },
+      "input/peer-audits/fifth-correction-joint-review-bindings.json": {
+        "bytes": 7421,
+        "sha256": "01c6bb4d1e0ced4fbd71d1734deec98e6548c565ac0ebb984865ebb65f5adc56",
+        "git_blob": "b3cc5a422b14afece1f5fbaf1eb3f3d1f03bbc76"
+      }
+    },
+    "kind": "Complete independent non-author CJ1-CJ16 mathematical review; coordinator fully read author/review and reconstructed finite synthesis, rational tilt, actual-model substitution and limit scope."
+  },
+  "archive_boundary": "Frozen author and complete review copied exactly. The author filename and pending-review wording record its earlier scratch stage; the completed current review is bound here.",
+  "remaining": "Spatial losses remain unbounded under a rate-free vanishing-defect premise. No scale-uniform fifth response, all-degree posterior tail, positive native gain, Gamma amplitude or O1-O5 closure."
+}
