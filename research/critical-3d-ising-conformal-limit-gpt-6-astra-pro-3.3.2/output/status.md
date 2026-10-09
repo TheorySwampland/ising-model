@@ -2,6 +2,19 @@
 
 Updated: 2026-10-09. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch 97 status — finite full response and deterministic odd activity
+
+**The original proposition remains OPEN.** The [report](batch97-report.md) and [source record](../input/batch97-source-index.json) adopt two whole reviewed, author-accepted formation95 subjects with no frozen mathematical edits.
+
+| Route | Paid interface | Missing original estimate |
+|---|---|---|
+| FIR | Same original full-chi response differs from a finite heavy-post-source remainder by early plus polynomial-near plus ordinary-loss errors. Old conditional positive mass transfers; exact signed query-root sums retain both orders. | The finite remainder's o(1) upper, actual source/exterior and parity costs. Finiteness does not imply smallness. |
+| Positive-field checkpoint | Exact odd moments/covariance, deterministic-set GHS variance, fixed-field local passage and original-scale activity-premise removal. Large fixed source-scale cubes have uniformly positive odd presence. | Actual magnetic q upper and GFR threshold; the cube is not the dependent full response component. |
+
+Actual concurrent HRB96 gives a response-weighted head and supported calibrations; it leaves the original spatial average. P333 LH independently supplies another finite original lift with pre-answer restricted-class thinning. P331/P335/P334 later report scopes retain respectively source/connection factors, an unpaid relative initial budget, and the required growing absolute-clock window. No formal FIR–LH comparison or automatic source-law identification follows.
+
+The raw checkpoint uses C_R/W_R for its magnetic normalization; it is not silently the clock lambda=E[X_R sigma_0]. The original non-Gaussian amplitude, fixed pure-power field construction, all-real uniqueness and full OS/clustering/Mobius-SCT obligations remain open. The existing field-law-to-mixed-moments implication remains paid. Separate successors in review are not this batch's premises.
+
 ## Batch 96 status — response-weighted heads and exact boundary contacts
 
 **The original proposition remains OPEN.** The [report](batch96-report.md), [HRB](../work/head-response-and-boundary-calibration.md) and [complete review](../work/review-head-response-and-boundary-calibration.md) separate the paid finite algebra from the missing original spatial average.

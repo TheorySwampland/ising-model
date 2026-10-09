@@ -2,7 +2,15 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: 96 — exact head weights and boundary contacts
+## Latest research batch: 97 — a finite original remainder and local magnetic activity
+
+The [batch97 report](output/batch97-report.md) adopts two exact frozen main/review pairs. [FIR](work/full-original-response-post-answer-remainder.md) carries the entire original chi mean into a finite actual heavy-post-answer remainder, with a paid early/polynomial-near/ordinary-loss difference and the unchanged conditional positive lower scope. Its [complete review](work/review-full-original-response-post-answer-remainder.md) keeps both ordered signed target coefficients, actual second source and exterior. The [positive-field checkpoint](work/positive-field-nonlinearity-checkpoint.md) proves actual deterministic regional odd activity with its activity premise paid on the original all-real tail; its [complete review](work/review-positive-field-nonlinearity-checkpoint.md) does not turn a lower response into the missing upper or a deterministic region into a dependent response component.
+
+Boundary supplies the sole whole FIR review; root supplies the sole whole checkpoint review, with its earlier GFR author role disclosed. Both PASS with zero author changes and complete author acceptance. The four canonical bodies and all original ledgers/freezes/acceptances are exact in the [source index](input/batch97-source-index.json). Actual same-unit HRB96 and all prior work are preserved after full main/review/report reception, with distinct source-continuation actors. See [resumption](input/batch97-resumption.md) and [all-unit inventory](input/batch97-intake-index.json).
+
+The original fixed pure-power, all-real-mesh non-Gaussian conformal field remains OPEN. The required finite residual upper, actual magnetic comparator and original FK root-mass estimate are not paid by these results. The correct field-law-to-all-required-moments implication remains paid.
+
+## Previous research batch: 96 — exact head weights and boundary contacts
 
 The [batch96 report](output/batch96-report.md) and [HRB manuscript](work/head-response-and-boundary-calibration.md) establish a paid response-weighted original head, a deterministic deletion upper estimate, and two supported original-law calibrations. The full Gaussian estimate Psi_R(C)/(24V_R^2 lambda_R^3) <= e^3 m_R(C)|C|/R^3 produces thin head components whose normalized weight tends to zero. The boundary-contact estimate is a lower bound for the exact head and its TSB flux, together with an upper bound for original nonconnection. Supported examples have positive fixed-scale mass; no uniform frequency or original annealed failure is asserted.
 

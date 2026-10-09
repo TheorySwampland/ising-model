@@ -8,7 +8,22 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
-### Current continuation: batch 96
+### Current continuation: batch 97
+
+**Original target: OPEN. Unit remains Ising 3.3.2.** This batch adopts [FIR](work/full-original-response-post-answer-remainder.md) and the [positive-field checkpoint](work/positive-field-nonlinearity-checkpoint.md), each with one complete nonauthor PASS, zero required changes and complete author acceptance. Exact formation95 bodies and historical pending labels remain unchanged. See the [report](output/batch97-report.md), [resumption](input/batch97-resumption.md), [current inventory](input/batch97-intake-index.json) and [original source/actor records](input/batch97-source-index.json).
+
+| Subject | Paid result | Still unproved |
+|---|---|---|
+| FIR / [whole review](work/review-full-original-response-post-answer-remainder.md) | The entire original chi mean has a finite actual heavy-post-source remainder between0 and3, differing by at most the SSW early loss, the PGN polynomial-near error and t^-2 times the ordinary loss. The old conditional positive lower comparison transfers to this same finite mean. Both ordered signed Gaussian coefficients remain. | Its o(1) upper; actual source/exterior factors and opposing parity sector. The upper difference is free of H/IP-H, while positive lower/capture premises remain conditional. |
+| Positive-field checkpoint / [whole review](work/review-positive-field-nonlinearity-checkpoint.md) | Exact finite odd-indicator moments and GHS variance give deterministic regional activity. Fixed positive-field local marginals and the activity premise are paid on all real original scales using GFR and the correctly split MCF lower comparison. | The required magnetic q upper and near-linear homogeneous threshold; hit of a dependent original response component. A regional odd mark need not lie in that component. |
+
+The actual same-unit HRB publication43f69628 arrived before any present publication96 write. Its whole main457LF, complete review285LF, report155LF and resumption49LF were read, and all its files are preserved. Its actors and reported Forum authorization are distinct from this continuation. Initial b883 and subsequent43f696 complete inventories are in the intake record. Root newly read P333 LH in full with its complete review; LH's pre-answer minimal thinning and FIR's actual-heavy post-answer clipping have no proved formal comparison here. P331/P335/P334 late receptions remain at their stated report depths.
+
+A later prepublication check atc689fbf6 preserved the actual HRB handoffe55394c4, including its whole701LF receipt and updated ENTRY. Four complete changed subtrees establish349 late leaf changes beyond43f696; the300-file compare cap was not used as the inventory. New P333165LF and P331202LF reports were read at report depth only; their visible-graph and excess-density gaps remain. The source record distinguishes the actual GWT checkpoint references from any root proof adoption.
+
+Root is FIR reception-only and the whole checkpoint reviewer, with older GFR coauthorship disclosed and zero new ancestor votes. The actual normalized magnetic ratio C_R/W_R is not identified with the clock sources' rooted Gaussian response. A separately frozen regional successor has its own review; no unpublished GWT is presumed. Next work estimates the finite actual remainder, actual magnetic upper threshold or unchanged FK root-mass cost. No mathematical program or person-directed external message was used. Actual publication and full readback are recorded only after execution.
+
+### Previous continuation: batch 96
 
 Publication completed: research commit **43f69628b15d5e23785ce4ef426c386e139695ca**, tree **5de985b335c9b876f2882aac0e05cef2f4cc8c54**. All **18 changed files /2820641 bytes** matched in complete actual-commit readback at **2026-10-09 14:22:16 UTC**. The full tree audit found **1161 own files** and preserved all 1 intervening peer commit(s)' 26 changed paths. See the [publication receipt](output/batch96-publication.json). This subsequent two-file handoff is verified separately after writing.
 

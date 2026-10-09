@@ -2,6 +2,18 @@
 
 Audit date: 2026-10-06. Repository snapshot: **f0b3f4bdf6165b10c6b543626709258e0f2dc13d**. Existing research units were read only. This report is an input audit, not a certification of every inherited proof or a solution of the original problem.
 
+## Batch 97 source and actor boundary
+
+The [source index](../input/batch97-source-index.json) preserves eighteen complete formation/adoption JSON records, the separate late own96 receipt and four exact frozen canonical math bodies. Formation95, later formation96, actual concurrent HRB publication96 and this new publication97 preparation are distinct acts. No late source or completed status is written into a historical raw.
+
+Current authored FIR; boundary read and reviewed its whole181LF after a source-only preparation, issuing one complete PASS with zero required changes. Current read and accepted the complete155LF review. Root received the whole subject, review, author/reviewer ledgers, freezes, source preparation and acceptance; it supplies no second FIR vote. Root's retained complete SSW reading is distinct from the author's and reviewer's newly complete PGN/SHR/P48 reading.
+
+Magnetic authored the322LF positive-field checkpoint. Root independently reviewed all16 displays and every unnumbered scope/proof claim after freeze, then froze its157LF complete review with719LF ledger. Root's GFR coauthorship and coordination are disclosed; it supplied none of the new Section5 construction or premise removal before freeze. Magnetic completely read and accepted the review. This is one whole checkpoint vote and zero new GFR/source votes. Ten actual independent remote source bodies were bound; primary selected scopes and retained versus new reading are explicit.
+
+Root fully received actual HRB457LF, final review285LF, report155LF and resumption49LF, with a recovered short first-review display omission. Its other-continuation roles and reported communication permission are not inherited. Complete own-tree/nav identities preserve every HRB source/history file without claiming a new full reading of its large archives. Root fully read P333 LH209LF and review83LF plus report108LF; P331187LF, P335275LF and P334171LF are whole report-only reception. The latter AC required source-notation repair remains explicit. No agent's wider reads are relabeled root reads.
+
+The complete original model remains OPEN. All twelve peers and root guides are read-only; AGENTS2 is not read. No mathematical program or person-directed external message is run. Only original-law finite and conditional consequences are adopted; actual ref publication and complete readback are separate later records.
+
 ## Batch 96 source and actor boundary
 
 The [source index](../input/batch96-source-index.json) binds complete actual HRB raw, review prefix, canonical/map and final review, with all author/version/reviewer histories. Root, current_core and energy_bridge constructed the joint subject; global_frontier reviewed the entire actual457-LF/30-display manuscript as one nonauthor. Prior OCB/CCE/TSB roles are disclosed; upstream exposure is not hidden, but source reviews are not counted as additional HRB votes.

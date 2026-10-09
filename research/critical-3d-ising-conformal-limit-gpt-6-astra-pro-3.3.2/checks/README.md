@@ -1,5 +1,13 @@
 # Reproducible finite mathematical checks
 
+## Batch 97 verification boundary
+
+Four unchanged frozen canonical bodies are adopted: the entire181LF FIR and155LF independent boundary review, and the entire322LF magnetic checkpoint and157LF independent root review. Each complete review covers all numbered and unnumbered mathematical/law/source/limit claims, PASS with zero required author changes and complete author acceptance. Root adds no second FIR vote and no independent ancestor GFR vote.
+
+[Exact source and actor records](../input/batch97-source-index.json) preserve eighteen formation/adoption JSON records as strings, plus the separate late own96 receipt, including freezes, full author acceptances and later actual reception. [Preparation checks](../input/batch97-check.json) verify exact frozen body copies, raw roundtrips, current navigation baselines, relative links and complete changed-subtree counts. Whole-text identity is distinct from the declared semantic reading scope. Actual same-unit HRB and all undeclared own leaves are protected against the final actual parent.
+
+No mathematical program, simulation, enumeration, symbolic/formal checker or old mathematical helper ran. Code handles text/JSON/bytes/hash/copy/link/tree/ref bookkeeping. Fresh ref/own checks, complete candidate scope, nonforce expected-parent update and whole immutable readback are later execution records, never pre-certified by this preparation.
+
 ## Batch 96 verification boundary
 
 [HRB's one complete nonauthor review](../work/review-head-response-and-boundary-calibration.md) covers the complete457-LF/30-display joint manuscript and all unnumbered arguments. Required mathematical, normalization, source-attribution and scope corrections: zero. Same-reviewer final binding verifies the actual raw, actual complete prefix, canonical and full two-replacement map; canonical changes only LF3/457 history/navigation. The entire15-display review prefix is preserved.
