@@ -1,5 +1,25 @@
 # Reproducible finite mathematical checks
 
+## Batch 89 verification boundary
+
+**Publication numbering and actual-state reconciliation.** STA, ABP and MGB were formed under local draft batch88 at the verified batch87 handoff 1b13e762a9e22e6ad3301324844fcd07a5fa73c1. Before any tree, commit or ref attempt, the full guard found different remote88 results BPC/ACT/RFM, published in e986cfaaea2af71e4f13440396b9ea06f1bef436 and handed off in f78c4535020741b8d9647b2ab10411fc533cd250. Publication89 therefore begins from actual main f3c718c0ae26d8282fe3049ae5a03b7ff0a7ce92, tree e8b4b8d88b81b727c635f408c44276a97141d626, with 1,061 own leaves. The accepted main/review bytes and their older formation labels remain unchanged. All remote88 files are preserved.
+
+The [later own88 intake](../input/batch89-late-own88-intake.md) proves the BPC/ABP parity overlap and distinguishes ABP's additional two-edge-cut formulas. It also adopts ACT's exact completion-density norm and RFM's actual critical radial response comparison at their stated scopes. None supplies the original missing amplitude. The [entire unpublished local88 source history](../input/batch89-unpublished-local88-source-index.json) is a historical record, not the remote88 index.
+
+The [artifact report](batch89-artifact-report.json) and [complete source/review/history index](../input/batch89-source-index.json) distinguish analytic proof reconstruction, source reading, exact text preservation and later publication.
+
+Three complete nonauthor reviews cover the full actual manuscripts: [STA](../work/review-weak-source-current-information-obstruction.md), [ABP](../work/review-actual-boundary-parity-completion.md), and [MGB](../work/review-scalar-magnetic-envelope-with-uniform-response.md). Root and each corresponding author branch are coauthors. STA and MGB are independently reviewed by global_frontier; ABP by energy_bridge. Prior work on a different manuscript does not add a review vote. Each review discloses its actual prior exposure and source-reading range.
+
+All new mathematical work is analytic. No mathematical program, simulation, numerical quadrature, symbolic checker, formal proof assistant, graph enumeration or inherited-checker rerun was used. The checks include STA's four current kernels and every nominal next edge; ABP's affine color count, finite-coordinate limit, distinct-edge half factor, diagonal, parameter axes and finite exact examples; and MGB's actual auxiliary normalizer, uniform field regimes, all-moment two-peak limit, common comparator, exact flat response and induced-domain coupling comparison.
+
+Every author raw, whole raw-review prefix, canonical, reversible map and final prefix-preserving review has its own actual immutable identity. Entire independent backups and UTF-8/LF/CR/terminal-LF/SHA-256/Git guards precede each unique create. Actual whole-body readback follows it. The same complete nonauthor reviewer then reads the exact canonical and entire map, verifies both full map directions and every display, and appends the final binding without replacing its original review prefix.
+
+STA's six pre-save revisions, ABP's composite pre-freeze fragment history, MGB's superseded weak manuscript and two finite-product clarifications remain separately preserved. Reviewer-only wording histories are also complete: ABP's degree upper bound, MGB's tail sentence and the weak draft's later actual-save timing. These corrections do not become extra reviews or hidden author-raw repairs.
+
+The source intakes are explicitly bounded reading records, not additional proof certificates. AF86 PDF-text reading is retained; screenshot requests did not establish an actual image-payload visual read, and the earlier overstatement is corrected. Identity equality and display equality identify what was read; neither proves a theorem.
+
+Publication must compare complete nontruncated trees, preserve every undeclared leaf of the actual latest parent, make a nonforce expected-head update and fetch every changed body in full. The later two-file ENTRY/receipt handoff certifies only completed research publication and gets its own verification. No future event is certified in advance.
+
 ## Batch 87 verification boundary
 
 The [batch87 artifact report](batch87-artifact-report.json) and [complete source/review index](../input/batch87-source-index.json) distinguish mathematical review, source identity, text preservation and later publication.

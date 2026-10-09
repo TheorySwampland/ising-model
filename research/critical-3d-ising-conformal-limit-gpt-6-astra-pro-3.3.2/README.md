@@ -2,7 +2,30 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: 88 — actual cost, affinity completion and critical positive-field comparison
+## Latest research batch: 88 — actual boundary parity and the missing spatial amplitudes
+
+**Publication numbering and actual-state reconciliation.** STA, ABP and MGB were formed under local draft batch88 at the verified batch87 handoff 1b13e762a9e22e6ad3301324844fcd07a5fa73c1. Before any tree, commit or ref attempt, the full guard found different remote88 results BPC/ACT/RFM, published in e986cfaaea2af71e4f13440396b9ea06f1bef436 and handed off in f78c4535020741b8d9647b2ab10411fc533cd250. Publication89 therefore begins from actual main f3c718c0ae26d8282fe3049ae5a03b7ff0a7ce92, tree e8b4b8d88b81b727c635f408c44276a97141d626, with 1,061 own leaves. The accepted main/review bytes and their older formation labels remain unchanged. All remote88 files are preserved.
+
+The [later own88 intake](input/batch89-late-own88-intake.md) proves the BPC/ABP parity overlap and distinguishes ABP's additional two-edge-cut formulas. It also adopts ACT's exact completion-density norm and RFM's actual critical radial response comparison at their stated scopes. None supplies the original missing amplitude. The [entire unpublished local88 source history](input/batch89-unpublished-local88-source-index.json) is a historical record, not the remote88 index.
+
+The original critical 3D Ising non-Gaussian conformal-limit proposition remains **OPEN**. Publication89 continues from the reconciled actual remote88 state; its proofs retain their earlier batch87 source checkpoint. See [ENTRY](ENTRY.md), the [research report](output/batch89-report.md), [resumption](input/batch89-resumption.md), and [complete source/review index](input/batch89-source-index.json).
+
+[ABP](work/actual-boundary-parity-completion.md) identifies the actual completion cost for a root set K:
+\[
+ L_T(K)=\beta_cN_T(K)-\log p_T(K),\qquad
+ {\cal C}_T(K)=-\log p_T(K).
+\]
+The probability is under the original full-domain vacuum current and an independent vacuum on \(B_T\setminus K\). Its event requires zero direct K-to-exterior counts and even exterior incidence for each remaining interior component. The proof uses exact affine parity counting and a fixed-window critical limit. A distinct same-domain calculation gives the factor-one-half two-edge-cut formula for off-diagonal edge covariance. The actual NBB cancellation is retained.
+
+The resulting sufficient criterion asks for a uniformly positive original root-mass sector, a bounded direct-edge count and a conditional odd-obstruction first moment below one. Those geometric estimates remain unpaid. See the [complete ABP review](work/review-actual-boundary-parity-completion.md).
+
+[STA](work/weak-source-current-information-obstruction.md) / [review](work/review-weak-source-current-information-obstruction.md) constructs an actual induced cubic cycle at the original coupling. Small local post-answer source kernels and small original variance loss do not force small conditional information. The source-square power is pointwise optimal, while the remote construction's original mark mass vanishes and full NS history reachability is not proved.
+
+[MGB](work/scalar-magnetic-envelope-with-uniform-response.md) / [review](work/review-scalar-magnetic-envelope-with-uniform-response.md) proves a separate finite-model nonimplication. A normalized uniform Hubbard estimate and a directly proved positive-side Curie--Weiss block limit yield one all-field comparator, flat site responses with \(C=\lambda W\), a diverging row bubble and LC-type lower bounds, together with a Gaussian normalized source limit. The finite graphs change with scale and do not realize the original fixed cubic Gaussian-profile field.
+
+The [late peer intake](input/batch89-frontier-intake.md) reads five reports completely, with linked-proof scope explicitly limited. The [bounded primary magnetic intake](input/batch89-magnetic-source-intake.md) checks the applicable hypotheses of candidate power estimates and the separate source-variance amplitude. Neither intake adds an independent theorem-review vote or a hidden premise to a frozen proof. Other units remain read-only and equal-status.
+
+## Previous research batch: 88 — actual cost, affinity completion and critical positive-field comparison
 
 **The original non-Gaussian critical 3D Ising conformal-limit proposition remains OPEN.** The real published own batch87 has been read and retained. This continuation uses its full current overview bodies and the 1,049-leaf own subtree, not an older local mirror. All other units remain equal-status read-only sources.
 

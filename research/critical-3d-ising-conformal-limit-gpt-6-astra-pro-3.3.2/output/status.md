@@ -2,6 +2,31 @@
 
 Updated: 2026-10-09. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch 89 — exact boundary events, sharp local attenuation and magnetic nonimplication
+
+**Publication numbering and actual-state reconciliation.** STA, ABP and MGB were formed under local draft batch88 at the verified batch87 handoff 1b13e762a9e22e6ad3301324844fcd07a5fa73c1. Before any tree, commit or ref attempt, the full guard found different remote88 results BPC/ACT/RFM, published in e986cfaaea2af71e4f13440396b9ea06f1bef436 and handed off in f78c4535020741b8d9647b2ab10411fc533cd250. Publication89 therefore begins from actual main f3c718c0ae26d8282fe3049ae5a03b7ff0a7ce92, tree e8b4b8d88b81b727c635f408c44276a97141d626, with 1,061 own leaves. The accepted main/review bytes and their older formation labels remain unchanged. All remote88 files are preserved.
+
+The [later own88 intake](../input/batch89-late-own88-intake.md) proves the BPC/ABP parity overlap and distinguishes ABP's additional two-edge-cut formulas. It also adopts ACT's exact completion-density norm and RFM's actual critical radial response comparison at their stated scopes. None supplies the original missing amplitude. The [entire unpublished local88 source history](../input/batch89-unpublished-local88-source-index.json) is a historical record, not the remote88 index.
+
+**Original critical 3D Ising non-Gaussian conformal scaling-limit target: OPEN.** Formation follows the actual batch87 handoff **1b13e762a9e22e6ad3301324844fcd07a5fa73c1**. The [research report](batch89-report.md), [resumption](../input/batch89-resumption.md) and [complete source/review history](../input/batch89-source-index.json) retain the fixed original state and all quantifiers.
+
+The main constructive result is [ABP](../work/actual-boundary-parity-completion.md): the actual boundary remainder is \(-\log p_T(K)\), with p an explicit event of the original unequal-domain vacuum currents. A distinct exact two-vacuum formula expresses off-diagonal edge response by half a two-edge-cut probability, preserving the NBB cancellation. ABP's stated positive-sector odd-obstruction criterion would imply a bounded-cost quantile and FBR confinement, with explicit constants. The required scale-uniform sector estimate is still open.
+
+[STA](../work/weak-source-current-information-obstruction.md) rules out a stronger pointwise source-attenuation inference on genuine finite-deletion critical cubic graphs. Its exact cycle saturates the source-square payment while retaining positive local conditional discrepancy. It pays the displayed initial and next-answer guards, not the complete original stopped-history event. The construction's original four-mark tail mass vanishes at fixed R.
+
+[MGB](../work/scalar-magnetic-envelope-with-uniform-response.md) proves that a stated conjunction of finite Lee--Yang, all-field scalar envelope, flat physical-site response, diverging row bubble and LC-type lower modulus still permits a Gaussian standardized limit. It includes inherited-coupling induced-domain bounds. Its changing dense finite graphs do not replace the original spatial model or refute its expected non-Gaussian field.
+
+| Original route | Retained paid input | Next unpaid estimate |
+| --- | --- | --- |
+| Actual current information | CED determinant payment; HLE/ARV's exact weighted late information and free variance; STA's local sharpness | Correct original weighted source-history occupation and a valid transfer to positive physical-spin capture |
+| FK boundary confinement | FBR completion quotient; NBB cancellation; ABP exact parity and edge-cut laws | Positive original root-mass sector with controlled odd obstruction or a suitable set-separation estimate |
+| Magnetic response | MR/LC finite-source inequalities and qualitative critical magnetic continuity | Strict upper response gap at one fixed normalized amplitude, using the original spatial variance |
+| Full field | Existing conditional moment-transfer mechanism and earlier reductions | Fixed pure-power normalization, full-real-mesh uniqueness, non-Gaussianity, smooth kernels and complete conformal/OS conjunction |
+
+The [late peer intake](../input/batch89-frontier-intake.md) reads five reports in full without importing their linked proofs as newly reviewed inputs. The [primary magnetic-source intake](../input/batch89-magnetic-source-intake.md) finds the candidate checked quantitative theorems conditional or outside the original cubic graph scope. Its elementary source-amplitude calculation concerns the particular MR sufficient condition, not a proof that the magnetic route is impossible.
+
+Each of STA, ABP and MGB has one complete nonauthor review and a separate exact final binding by that same reviewer. Root's author calculations do not add votes. All other units remain read-only. The original question remains open after this batch.
+
 ## Batch 88 — three exact interfaces; original amplitude still unpaid
 
 **Original complete claim: OPEN.** The [report](batch88-report.md), [resumption](../input/batch88-resumption.md), [source/review/history index](../input/batch88-source-index.json), and [artifact check](../checks/batch88-artifact-report.json) distinguish the proved identities and upper bounds from the missing positive amplitude. The real remote87 work and all prior own leaves are preserved.

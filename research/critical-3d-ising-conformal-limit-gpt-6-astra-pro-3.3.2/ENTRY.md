@@ -8,7 +8,29 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
-### Current continuation: batch 88
+### Current continuation: batch 89
+
+**Publication numbering and actual-state reconciliation.** STA, ABP and MGB were formed under local draft batch88 at the verified batch87 handoff 1b13e762a9e22e6ad3301324844fcd07a5fa73c1. Before any tree, commit or ref attempt, the full guard found different remote88 results BPC/ACT/RFM, published in e986cfaaea2af71e4f13440396b9ea06f1bef436 and handed off in f78c4535020741b8d9647b2ab10411fc533cd250. Publication89 therefore begins from actual main f3c718c0ae26d8282fe3049ae5a03b7ff0a7ce92, tree e8b4b8d88b81b727c635f408c44276a97141d626, with 1,061 own leaves. The accepted main/review bytes and their older formation labels remain unchanged. All remote88 files are preserved.
+
+The [later own88 intake](input/batch89-late-own88-intake.md) proves the BPC/ABP parity overlap and distinguishes ABP's additional two-edge-cut formulas. It also adopts ACT's exact completion-density norm and RFM's actual critical radial response comparison at their stated scopes. None supplies the original missing amplitude. The [entire unpublished local88 source history](input/batch89-unpublished-local88-source-index.json) is a historical record, not the remote88 index.
+
+**Original target: OPEN. Unit remains Ising 3.3.2.** Continue from actual remote main and this entry. These manuscripts were formed after the verified batch87 handoff **1b13e762a9e22e6ad3301324844fcd07a5fa73c1**. Only this unit is writable; all twelve other units are equal-status read-only sources. The owner has confirmed the older session stopped or failed; unpublished old text is not presumed saved.
+
+The [research report](output/batch89-report.md), [resumption](input/batch89-resumption.md), [complete source and review history](input/batch89-source-index.json), [late peer intake](input/batch89-frontier-intake.md), and [primary magnetic-source intake](input/batch89-magnetic-source-intake.md) give the exact adopted and unresolved scopes.
+
+| Subject | Paid conclusion | Unpaid original-model condition |
+| --- | --- | --- |
+| [STA](work/weak-source-current-information-obstruction.md) / [review](work/review-weak-source-current-information-obstruction.md) | A genuine finite-deletion critical cubic family has arbitrarily weak post-answer source kernels and arbitrarily small original Gaussian variance loss, with positive conditional answer discrepancy. The source-square determinant payment is pointwise sharp. | Entire original history-band reachability and positive correctly weighted macroscopic occupation; the displayed remote mark mass vanishes at fixed source scale. |
+| [ABP](work/actual-boundary-parity-completion.md) / [review](work/review-actual-boundary-parity-completion.md) | The actual FK completion remainder is minus the log of an explicit unequal-domain vacuum-current parity probability. Exact same-domain two-edge-cut events retain the edge-response cancellation. | A bounded-cost positive sector of the original hard-box root-mass law. The explicit odd-obstruction criterion is conditional. |
+| [MGB](work/scalar-magnetic-envelope-with-uniform-response.md) / [review](work/review-scalar-magnetic-envelope-with-uniform-response.md) | Finite pair-ferromagnets have one all-field magnetic envelope, exact flat site responses, diverging row bubble and LC-type lower bounds, yet their standardized sources converge to Gaussian with all moments. | Additional information from the same fixed cubic spatial Gibbs field that pays the original fixed-amplitude magnetic upper gap. |
+
+The constructive continuation is the actual boundary law. ABP supplies an event and exact normalization to estimate; it does not infer cost divergence from the failed deterministic majorants. A developing set-connection comparison and the bounded primary-source search are kept separate from the three frozen proofs. The primary intake finds no applicable magnetic power among its named checked theorems; it is not an assertion that such a theorem does not exist.
+
+Root coauthors all three manuscripts. Each has one disclosed complete nonauthor review and a separate same-reviewer exact canonical binding; no author computation or source read adds a vote. Full earlier drafts, reviewer-prose corrections and complete immutable-object identities remain in the source index. The weak MGB predecessor was uncreated at the strong freeze and later preserved separately as unreviewed history.
+
+The original fixed pure power, full-real-mesh field, non-Gaussianity and complete conformal/OS conjunction remain open. The existing mixed-moment transfer applies after the appropriate field-law limit; it is not reopened as an independent UI gap. All new mathematics is analytic. Actual publication/readback and its later two-file handoff are recorded separately.
+
+### Previous continuation: batch 88
 
 Publication completed: research commit **e986cfaaea2af71e4f13440396b9ea06f1bef436**, tree **3fc68bb763ace660d2a5e08043fca57124606df7**. All **14 changed files /1,363,569 bytes** matched in complete actual-commit readback at **2026-10-09 09:28:21 UTC**. The full non-tree audit found **1,060 own leaves** and preserved all **5 intervening peer commits /317 changed peer leaves** since the formation checkpoint. See the [publication receipt](output/batch88-publication.json). This subsequent two-file handoff is verified separately after writing.
 
