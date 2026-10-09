@@ -2,6 +2,14 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
+## GM/BI 接续：原 IIC 质量与独立无限交叠
+
+[GM主稿](../work/gaussian-root-mass-in-the-original-current-iic.md)/[全审](../work/review-gaussian-root-mass-in-the-original-current-iic.md)支付原相对根law的一、二阶Gaussian质量与尾界；[BI主稿](../work/independent-iic-intersections-and-bubble-growth.md)/[全审](../work/review-independent-iic-intersections-and-bubble-growth.md)支付临界平移能量、有限根距图式比值及每个指定x的独立双流IIC无限交叠概率≥1/4。两个sourced/vacuum组件彼此独立，未移作proper Q或原有限源law。b_R≥c log R下移动根o(log R)足够；没有宏观根距共同见证窗口。GM11仍为前极限删图平方缺陷，UC新候选另审。
+
+四原冻结包146件全核、132件归档/14外部解析返回引用、四规范原串；两份完整非作者审查PASS/必改0。作者transport，GM审者new_unit_intake、BI审者foundation；旧AR/SC/H2角色披露，不加祖先票。root完整接收641LF、独审0票，数学程序0。[报告](continuation-iic-mass-and-bubble-2026-10-09.md)、[审计](../input/iic-mass-and-bubble-source-audit.md)、[清单](../input/iic-mass-and-bubble-source-manifest.json)、[原件入口](../input/iic-mass-and-bubble/README.md)、[上一SR实际回执](../input/iic-mass-and-bubble/ising-regression-boundaries-publication-receipt.json)保留范围。
+
+原finite-source meeting传递、正Binder幅度、固定纯幂全实网格唯一共形场仍OPEN。同unit后台又有来源frontier发布，原文全部保留；后台完全停止与没有未发布并发工作仍未确认。
+
 ## RS/FM/P5 接续：回归符号与真实 Ising 范围
 
 [RS主稿](../work/regression-sign-and-relative-mgf-checkpoint.md)/[全审](../work/review-regression-sign-and-relative-mgf.md)、[FM主稿](../work/five-spin-mtp2-and-ising-boundary.md)/[全审](../work/review-five-spin-mtp2-and-ising-boundary.md)、[P5主稿](../work/five-vertex-pairwise-ising-inverse-m.md)/[全审](../work/review-five-vertex-pairwise-ising-inverse-m.md)分别支付条件inverse-M回归合同、一般翻转对称MTP2的四/五变量边界、至多五总顶点真实零场两体铁磁Ising的inverse-M。一般MTP2反例不是实际Ising边缘；五总顶点结论不是任意大图五点边缘。真实两自旋signed MGF常数一失败与正遗漏源RS3条件界严格区分。

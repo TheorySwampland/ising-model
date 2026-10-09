@@ -1,0 +1,19 @@
+# Old-source preparation for IIC intersection and the bubble
+
+Prepared by transport_review on 2026-10-09 UTC. This is author research preparation, not a nonauthor review. Root supplied a problem about paying GM's intersection diagram at different root separations; no formula or proof seed was supplied. The author wrote AR and GM; those roles are retained and no old review vote is added.
+
+The actual fixed law is GM's product of two independently sampled pair-plus-vacuum IIC experiments, each with its own vacuum current. GM was reread completely (201 LF), and its complete new NI review was read (114 LF). The proof objects, 22-file author freeze and 63-file review freeze, are retained in their original locations; only exact named source copies and freeze records are made here.
+
+The Gaussian Fourier maximum mechanism is retained from the fully read GM and its GW antecedent. Exact GW main/review copies are archived, but this preparation does not claim a new complete reading of 1018/189 LF. Their necessary selected parts are the GW4 spectral argument and its complete review discussion, already read in the preceding GM author task at main65–122/review45–79.
+
+The old critical-bubble-Hardy-growth main was read at LF1–197, covering its precise model and H2 statement, the complete Hardy proof and complete H2 deduction, and the start of its separate annular calculation. Its complete review was selected at LF1–217, including author/source disclosures and the full H2 review; later annular and matrix-norm material is not a premise. The all-real logarithmic lower bound in H2 is distinguished from Duminil-Copin–Panis Remark1.9, which directly gives a logarithm only for the squared box bubble in d=3. The initial broad rg output was truncated and is only a locator; it is not counted as a complete mathematical reading.
+
+Official Duminil-Copin–Panis arXiv:2404.05700v2 was opened at its bubble section. The actual selected premise is rendered LF215–254: definition, Theorem1.8, full displayed divergence proof, and Remark1.9. The fixed version is the same v2 used in the old reviewed chain. No full-paper reading or new finite-volume theorem is inferred. The primary is used for actual critical bubble divergence; the sharper H2 rate belongs to the old unit proof.
+
+Official Aizenman–Duminil-Copin arXiv:1912.07973v4 was opened at Section5.2. The needed selected contract is rendered LF680–749: periodic finite-volume Fourier modes and infrared inequality (5.9), subcritical infinite Fourier passage, and the explicit warning that critical susceptibility is not summable. The proposed subsequent analytic use must pass any translation-difference estimate through subcritical correlations and Fatou rather than pretend that critical G itself belongs to ℓ². These are old primary inputs, not a new four-dimensional theorem applied in three dimensions: Section5 states its n.n.f., d>2 scope.
+
+The raw returned web objects are preserved. Some returned context lies outside these selected proof scopes and is not adopted. No PDF screenshot or successful visual PDF inspection is claimed. No full literature search or priority conclusion is made.
+
+No candidate manuscript has been written before this source-preparation freeze. An informal possible squared-kernel calculation was developed while inspecting these old inputs and sent to root as an unreviewed candidate; this preparation does not pretend that author idea formation waited for a metadata operation. Root has provided no proof feedback. All later new estimates will be separated from these source claims.
+
+Execution: zero mathematical programs, zero received helpers. One self-written uv metadata operation copies/identifies these old inputs and freezes this preparation. Text tools and official web open/find are read-only. No old packet, repository, remote or Forum content is modified.

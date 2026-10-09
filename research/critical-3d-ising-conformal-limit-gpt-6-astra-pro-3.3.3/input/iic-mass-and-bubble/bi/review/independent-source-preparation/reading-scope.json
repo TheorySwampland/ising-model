@@ -1,0 +1,25 @@
+{
+  "status": "Independent pre-candidate source preparation; no candidate verdict",
+  "reader": "foundation_audit",
+  "candidate_opened": false,
+  "candidate_formulas_received": false,
+  "sources": [
+    {"id": "GM", "copy": "sources/GM.md", "fresh_ranges": [[1,201]], "mode": "complete frozen Markdown main", "complete": true},
+    {"id": "GM-review", "copy": "sources/GM-review.md", "fresh_ranges": [[1,114]], "mode": "complete frozen Markdown review", "complete": true},
+    {"id": "H2", "copy": "sources/H2.md", "fresh_ranges": [[1,175]], "mode": "selected exact Markdown original, 264 LF copied", "complete": false},
+    {"id": "H2-review", "copy": "sources/H2-review.md", "fresh_ranges": [[1,210]], "mode": "selected exact Markdown original, 374 LF copied", "complete": false}
+  ],
+  "fresh_repository_LF": 700,
+  "primary_adopted": [
+    {"id":"ADC-v4", "url":"https://arxiv.org/html/1912.07973v4", "renderer_ranges":[[680,749]], "scope":"complete section 5.2", "raw_document_downloaded":false, "visual_reading":false, "receipt":"primary/iic_next_adc52_open.json"},
+    {"id":"DCP-v2", "url":"https://arxiv.org/html/2404.05700v2", "renderer_ranges":[[215,254]], "scope":"Theorem 1.8 complete displayed proof and Remark 1.9", "raw_document_downloaded":false, "visual_reading":false, "receipt":"primary/iic_next_dcp18.json"}
+  ],
+  "fresh_primary_adopted_renderer_lines": 110,
+  "returned_context": "The find responses include additional source context and discovery snippets; not counted as whole-paper reading.",
+  "correction": "An initial message reported GM-review as 165 LF from an unrelated historical count. The actual full object read was the correct 18212-byte 114-LF file; direct wc and freeze binding corrected the report before this preparation froze.",
+  "source_navigation": "Transport supplied only old-source paths/pins and URLs. No new candidate directory, formula, request, ledger or proof was opened or received.",
+  "new_review_votes": 0,
+  "mathematical_programs": 0,
+  "received_helper_executions": 0,
+  "self_written_metadata_invocations": 1
+}

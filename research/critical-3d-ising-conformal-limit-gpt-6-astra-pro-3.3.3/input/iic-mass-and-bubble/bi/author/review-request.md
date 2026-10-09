@@ -1,0 +1,17 @@
+# Complete nonauthor review request: BI v1
+
+Please reconstruct all BI1–BI17, all unnumbered arguments, and the stated limit/observer/role boundaries. The author is transport_review, also author of AR/GM; root posed a question but supplied no proof. No mathematical program was used. Review sources according to the needed scope rather than inheriting their verdicts. Preserve this author package and all old packets.
+
+1. Confirm the actual four-current product experiment: each of two independent IIC samples is pair-source-at-infinity plus its own vacuum. The same-root case still has two samples. No native, proper-\(Q\), shared-vacuum or one-output law may be substituted.
+2. Check squared covariance positive definiteness and the nonnegative Fourier observer condition. Reconstruct the maximum \(A*f\le b_f\), the shifted weighted square \(b_f(x)\le b_f\), GKS \(h_f(x)\ge G(x)b_f\), all zero cases and the observer examples.
+3. Reconstruct BI8–10 exactly: the factor four, Cauchy on weighted pairs, all repeated sites, the all-\(R\) fixed-root ratio and the direction of Paley--Zygmund after replacing the second moment by its upper bound.
+4. Independently check the actual primary Fourier IR contract in general dimension \(d>2\). At subcritical \(\beta\), verify Plancherel, dispersion normalization up to the model constant and the radial integral \(O(|x|_2)\) in dimension three. No square of the critical spectral measure is allowed.
+5. Check pointwise subcritical-to-critical **free** covariance convergence using the two monotone suprema and finite-volume continuity, and then countable Fatou. The proof must not assume critical \(G\in\ell^2\), which conflicts with the bubble input.
+6. Verify the signed summands in \(b_R-h_R\): the sign of the whole sum comes from the earlier weighted Cauchy inequality, while its upper bound uses Cauchy and the translation energy. Check \(x=0\), finite \(q<1\), fixed \(x\), \(|x_R|=o(b_R)\), and the precise use of H2 for logarithmic moving roots.
+7. Distinguish the old H2 logarithmic box-bubble statement from DCP's direct divergence theorem and squared-bubble logarithm. Check Gaussian conversion \(w_R\ge e^{-3/2}\) inside the cube. Later annular and matrix conclusions of H are not premises.
+8. Check BI16's probability-one-space argument with fixed \(x\): \(J_R\uparrow N_x\), diverging thresholds, the order \(R\to\infty\), then integer count threshold, then \(\theta\downarrow0\). The resulting constant is \(1/4\); probability one and localization at radius comparable to the separation are not claimed.
+9. Check the finite-bubble contrast and the weaker no-translation bound \(G(x)^2/4\). Infinite expectation alone must not be used to infer infinite intersection.
+10. Audit the nonlocal boundary: arbitrary fixed roots have a common lower constant for the global infinite-intersection event, but this is not a window-scale bound for \(x_R\asymp R\), and cannot be passed backward to finite-source components. Check all observer/full-Gaussian/free-volume/SQ wording.
+11. Check sources and author history, including H-review's disclosed pre-final targeted contributions, selected rather than full H/primary reads, saved raw returns, and the distinct Panis \(d>4\) two-sourced-current union event. No literature priority claim or new ancestor review ticket is made.
+
+Write a new independent review packet. Any mandatory correction should be reported for a separate author version; do not alter this frozen package. No numerical replay is needed unless a specific risk cannot be resolved analytically.

@@ -1,0 +1,15 @@
+# Complete nonauthor review request: GM v1
+
+Please read the complete manuscript, all GM1–GM17 and unnumbered prose, and the exact old inputs actually needed. Do not inherit another review's verdict as proof. The author is transport_review, also AR's author; root supplied the question and received formula announcements but supplied no proof step. No current reviewer has contributed a step of this manuscript.
+
+1. Check CT14 multiplied by its source normalizer and polarized in two physical point sources: the coefficient two, source mass \(G(a,b)\), all endpoint/observer collisions, actual deleted free covariance, and finite-to-infinite bounded descendants. Match RP6 and distinguish its original one-output posterior formula, which is not used.
+2. Reconstruct the exact relative-root identity GM7 under the original full Gaussian \(\pi_s\). Check both translated covariance sums, source normalizer, physical diagonal marks, and the adapted observer. No proper four-source law or independent target is permitted.
+3. Verify complete joint-event convergence using AR's two return errors, a fixed local observation, then increasing return box. Check the order \(H\to\infty\), full fixed \(s\) source, \(s\to\infty\), \(L\to\infty\), and only afterwards fixed-observer sums.
+4. Verify the IIC two-hit upper kernel and exact *prelimit* deletion-square defect. The manuscript must not claim identification with the deletion covariance of the infinite IIC component.
+5. Reconstruct all-real Gaussian first and second moments, the constant two, collision diagonal, Paley--Zygmund and tail constants. Check positive spectral measure plus nonnegative Gaussian Fourier transform at every real \(R>0\).
+6. Check GM15 with explicit \(2\sqrt2\) and \(16\), including \(R>0,L\ge0\), sup-norm tail versus Euclidean Gaussian, and GW4 rather than its more specialized critical extension.
+7. Check the separate product of two full IIC experiments, exact first/two-point sums, diagram kernel, positivity/zero cases and sufficient ratio. Independence is across experiments only; no independence of sites, shared-vacuum factorization, posterior-output factorization, or transfer to native currents is claimed.
+8. Audit actual source scopes, old ADC/growing-window/RP attribution, repaired reading truncation, retained AR correction, author roles, zero math programs, and unchanged old source-preparation freeze. The novelty claim is bounded and does not encompass the older two-hit inequality.
+9. Check every final limitation: same original SQ without new subsequences, mass normalization not an exponent, no paid macroscopic separated-root diagram ratio, no field limit/conformality, and no general raw/posterior budget.
+
+Please write only a new independent review directory. If a mandatory correction is found, report it before any accepted verdict; the author will preserve v1 and prepare a separate revised object. Do not modify this package or its sources. No numerical replay is requested; this is a short analytic composition.
