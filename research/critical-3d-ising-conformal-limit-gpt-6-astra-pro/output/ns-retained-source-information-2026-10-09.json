@@ -1,0 +1,82 @@
+{
+  "unit": "Ising 3.3.1",
+  "batch": "P35",
+  "status": "reviewed_content_prepared_not_yet_published",
+  "baseline": "09c8f860cd9b297fc4a108ae003b79e1ce09c6d2",
+  "baseline_tree": "ab67ad80e6d92b6f93e510f5552ba5a7fe8248cd",
+  "previous_receipt": "09c8f860cd9b297fc4a108ae003b79e1ce09c6d2",
+  "own_files_verified_before_edit": 1288,
+  "proof": {
+    "path": "work/ns-source-determinant-retention.md",
+    "bytes": 19760,
+    "LF": 316,
+    "sha256": "9a73c6def4c45762af5547ca90b7f61d107bad0f8a096b8f73f509970270c6ff",
+    "git_blob": "4248598c0ce3b894f7a76a7e7ed284d4680b6de5"
+  },
+  "proof_review": "work/review-p35-source-determinant-retention.md",
+  "proof_review_record": "input/peer-audits/p35-proof-review.json",
+  "original_obligations": {
+    "O1": "open",
+    "O2": "open",
+    "O3": "open",
+    "O4": "open",
+    "O5": "open"
+  },
+  "mathematical_programs": "None; complete independent analytic review.",
+  "validation": {
+    "current_source": {
+      "blob_pins_checked": 769,
+      "dependency_paths_checked": 774,
+      "records_read": 116
+    },
+    "indexed_files": 1295,
+    "local_markdown_links_checked": 3065,
+    "materialized_markdown_files_checked": 504,
+    "mode": "full_checkout",
+    "negative_controls": [
+      "direct promotion through CJN7",
+      "transitive promotion through raw monotonicity",
+      "dependency cycle",
+      "unknown dependency",
+      "missing proof path",
+      "duplicate identifier",
+      "empty active route",
+      "empty challenger",
+      "missing current proof",
+      "unqualified current record",
+      "unknown supplemental dependency",
+      "duplicate supplemental identifier",
+      "supplemental dependency cycle"
+    ],
+    "passed": true,
+    "registry": {
+      "claims": 240,
+      "claims_requiring_flagged_source": [
+        "DENSE_COUNT_ENTROPY_CONDITIONAL_RECOVERY",
+        "ENTROPY_CONDITIONAL_REFLECTED_RECOVERY",
+        "ORDINARY_FOLD_POSITIVITY_CONDITIONAL_AMPLITUDE"
+      ],
+      "current_records": 116,
+      "declared_dependency_edges": 680,
+      "declared_path_references": 854,
+      "obligations": 5,
+      "sources": 65,
+      "supplemental_claims": 44,
+      "supplemental_sources": 3,
+      "unresolved_supplemental_dependencies": [
+        "COLORED_REPRESENTATION",
+        "CRITICAL_BUBBLE",
+        "GHS_POSITIVE_FIELD",
+        "GKS_FINITE",
+        "MMS"
+      ]
+    },
+    "scope": "Declared metadata, materialized links, source pins and exact recovery bytes only. No analytic-proof certification or completeness of declared dependencies is claimed.",
+    "verified_recovery": {
+      "groups": 10,
+      "members": 46
+    }
+  },
+  "publication": null,
+  "readbacks": null
+}
