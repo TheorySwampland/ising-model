@@ -4,7 +4,50 @@
 
 完整目标以 [ENTRY](ENTRY.md)、[题面](input/problem.md) 和 [输入说明](input/README.md) 为准。本 unit 研究指定三维临界最近邻 Ising 自旋场的固定纯幂、全网格、全部 Schwartz 混合矩、非高斯 OS 共形标度极限。**完整联合命题尚未证明，也没有得到针对该确切模型的严格反例。**
 
-## 当前接续：第九批
+## 当前接续：第十批
+
+第十批把同一个实际无迹应力接到了**真实最近邻耦合的有限响应和
+共同有源 current 律**。在原 mesh 单 bump 二矩前提下，还证明了
+确定性稀疏删键的整个随机场稳定性。SCT 两外腿的不同中点已转成
+显式源中心奇矩，未知核只依赖相对位移。完整 Ward、共同非零
+应力幅度及原题非 Gaussian 共形极限仍未证明。
+
+| 新结果 | 已经支付 | 继续需要 |
+|---|---|---|
+| [实际键响应 BW](work/bond-ward-response.md)；[独审](work/review-bond-ward-response.md) | 对角／shear 的真实 NN Hessian 和准确有限差分；有限耦合剂量 | 稠密 raw 求和的有符号匹配、共同 \(Z_T\) |
+| [正退火应力 AS](work/annealed-stress-response.md)；[独审](work/review-annealed-stress-response.md) | 有限 \(e^{sT}\) 的精确正表示，所有实现仍为 NN ferromagnet | 退火权重的完整响应；实际坐标流与 Ward |
+| [有源 current CF](work/current-fusion-response.md)；[独审](work/review-current-fusion-response.md) | 同源 occupation／联合删除公式；有界 exterior-parity 应力；准确端点碰撞 \(O(a^2)\) | 外部有源角向偏置，微观插入的迁移 |
+| [SCT 源中点 SR](work/sct-center-response.md)；[独审](work/review-sct-center-response.md) | 任意共同中心的准确奇矩展开；系数半径预算与额外 annular 项 | 新 response seminorm 的界、先 mesh 后半径的消失 |
+| [整个场删键 DS](work/deletion-stability-response.md)；[独审](work/review-deletion-stability-response.md) | 原 M0 下固定 \(H^*\) 的全场 Wasserstein、全部固定矩、共同子序列极限稳定性 | current 选图的准确条件律；保留微观应力记录的弱响应 |
+
+DS 对每个 mesh 的确定性有限支撑 \(0\le K_{a,e}\le\beta_c\)，
+含真删键，使用总剂量 \(D_a=\sum_e(\beta_c-K_{a,e})\)：
+\[
+ W_2(\operatorname{Law}_{K_a}\Phi_a,\operatorname{Law}_{\mu}\Phi_a;H^*)
+ \le C\mathfrak M\sqrt{D_a}\,a^3/|b_a|.
+\]
+\(H^*\) 为一个固定的加权 Sobolev 对偶，连续注入强 \(\mathcal S'\)；
+强紧性另由 Hermite 紧嵌入证明。所有固定 Schwartz 混合矩有相同阶差界，
+二点矩有更强的 \(CD_aa^6/b_a^2\)。
+题定纯幂下，实际删除 \(O(a^{-1})\) 条边的全场误差为
+\(O(a^{\Delta-1/2})\)。M0 与有效纯幂本身均未证明；
+任意 bump 传递只在充分小原 mesh 上使用。
+
+current 内部 plaquette 环翻转不改变 shear 的 exterior/source parity，
+所以局部混合不能单独支付角向偏置。即使删图固定，全场距离小也不自动
+迁移带微观 shear 记录的量；若图由源与探索历史选出，还须先识别其
+准确条件律。AS 的有限倾斜是退火表示，尚非一个有限坐标共形变换。
+SR 的新 response seminorm 仍是额外未付前提，保持先 mesh 后 \(R\)。
+
+先读 [第十批完整报告](output/batch-10.md)、
+[未闭合估计第 16 节](work/open-estimate.md)、
+[固定来源与实际读范围](input/batch10-source.json)、
+[综合范围审查](msg/review-batch10-scope.md)。
+五份主稿均经完整非作者重建并作者读回；AS 两处来源式号更正已保留，
+没有数值重跑。下一主任务是有源外部 attachment 的实际有符号响应，
+及其与 DS 条件律、微观插入的两道准确接口；并行估计 SCT 一阶源中心核。
+
+## 第九批结果（历史）
 
 第九批把同一个实际无迹应力的全部固定阶响应，缩减到**两枚应力自旋
 处在同一连通块的角向融合**。单正 bump 二矩前提下，不同块贡献为

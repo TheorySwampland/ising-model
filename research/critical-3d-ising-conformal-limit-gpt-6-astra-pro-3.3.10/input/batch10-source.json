@@ -1,0 +1,389 @@
+{
+  "unit": "Ising 3.3.10",
+  "batch": 10,
+  "date_utc": "2026-10-09",
+  "repository": "https://github.com/ACACIA0047/ising-model",
+  "owned_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/",
+  "full_original_problem_proved": false,
+  "strict_counterexample_to_original_problem": false,
+  "target": "The specified critical zero-field unit-nearest-neighbor free Z3 state; one fixed existential c>0 and Delta in (1/2,1); all real meshes, S-prime law and every real Schwartz mixed moment; nonzero/non-Gaussian; scalar OS including clustering; smooth separated kernels, normalized S2 and every finite-admissible Mobius map including SCT.",
+  "baseline": {
+    "commit": "a5e4a5118f81f0ed28e674a1a84bed1549aa22c9",
+    "actual_tree": "5839ae261a0145f6e57a4cfd29a415bacd349ef5",
+    "recursive_entries": 11523,
+    "truncated": false,
+    "existing_owned_files": 207,
+    "all_existing_local_owned_git_blobs_match_at_start": true,
+    "previous_research_commit": "b6ab67fb90113b0fd78421296ae8f6aec518fed2",
+    "previous_metadata_commit": "26cf718ba10c3d7a97f0281d861892d960b69654",
+    "peer_relevant_paths_screened_by_filename": 939,
+    "filename_screen_is_not_proof_reading": true
+  },
+  "required_full_reads": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/ENTRY.md",
+      "blob": "89a3f2b3eb9019ae9f385b02e4851891713e983c",
+      "scope": "Root and all three branches fully read before research. Baseline bytes preserved and batch10 appended."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/input/problem.md",
+      "blob": "30a1064c0386821a8a3653fa52eb0e8791b92a76",
+      "scope": "Root and all three branches fully read exact complete target. Unchanged."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/input/README.md",
+      "blob": "900acd4fa53f3bb5ce4c5524a1c43387a612e159",
+      "scope": "Root and all three branches fully read complete input instructions. Unchanged."
+    },
+    {
+      "path": "AGENTS.md",
+      "blob": "a25aef365903faa0f4faed1f8b6255385620b25d",
+      "scope": "Root and all three branches fully read. Shared file not edited. AGENTS2.md not opened."
+    }
+  ],
+  "prior_continuation_read": {
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/open-estimate.md",
+    "blob": "99b317fd881045cb1c9a9cb0915ba41966005073",
+    "scope": "Root and SR read complete current Section15. Original 1518-line prefix preserved; Section16 appended. Earlier history not reaudited without new evidence."
+  },
+  "reviewed_new_work": [
+    {
+      "code": "BW1-BW30",
+      "main": {
+        "path": "work/bond-ward-response.md",
+        "sha": "cab446978ca44a1c0847ac9bed13b1a425efb013",
+        "bytes": 22851,
+        "lines": 648
+      },
+      "author": "/root/bond_ward",
+      "reviewer": "/root",
+      "review": {
+        "path": "work/review-bond-ward-response.md",
+        "sha": "fbbc221f65a3b5d06c05c8752ebbe2f9cc823772",
+        "bytes": 11058,
+        "lines": 242
+      },
+      "handoff": {
+        "path": "msg/bond-ward-response.md",
+        "sha": "8c0a631ab895edeeabe0d617d9eaa4739bae74b9",
+        "bytes": 6751,
+        "lines": 159
+      },
+      "initial_reviewed_main_blob": "8b5edb1cbdae4ab3e4f557d2f96130e8837e38ef",
+      "disposition": "PASS; full mathematical reconstruction, zero mathematical revisions; author changed only status/provenance.",
+      "author_read_complete_review": true,
+      "root_read_complete_main": true,
+      "root_read_complete_review": true,
+      "root_review_scope_if_partial": null,
+      "blind_review_claimed": false
+    },
+    {
+      "code": "AS1-AS33",
+      "main": {
+        "path": "work/annealed-stress-response.md",
+        "sha": "32d10825c6eb17c7a6b4b9961e41f931cad1ffc0",
+        "bytes": 21123,
+        "lines": 534
+      },
+      "author": "/root",
+      "reviewer": "/root/bond_ward",
+      "review": {
+        "path": "work/review-annealed-stress-response.md",
+        "sha": "5c8aea176e7ea7469342b4ecfcc2a4da56ab7ec4",
+        "bytes": 14376,
+        "lines": 341
+      },
+      "handoff": {
+        "path": "msg/annealed-stress-response.md",
+        "sha": "b69204cc56b681f5dd91b5bff6f5cf22e30699b5",
+        "bytes": 3508,
+        "lines": 77
+      },
+      "initial_reviewed_main_blob": "ecc427819583f31a112b643e272cc5d06ee2a658",
+      "disposition": "PASS; two source-label corrections WM15 to WM9 and proved WM17-WM21 to WM17-WM20; no mathematical revision. Corrected freeze de9e8458e4474b2b1e783eb9bc68107f4551fad9; final status-only update.",
+      "author_read_complete_review": true,
+      "root_read_complete_main": true,
+      "root_read_complete_review": true,
+      "root_review_scope_if_partial": null,
+      "blind_review_claimed": false
+    },
+    {
+      "code": "CF1-CF30",
+      "main": {
+        "path": "work/current-fusion-response.md",
+        "sha": "bd902462ce68d91e63f4829f3084a753d159d99c",
+        "bytes": 29554,
+        "lines": 768
+      },
+      "author": "/root/fusion_current",
+      "reviewer": "/root/sct_center",
+      "review": {
+        "path": "work/review-current-fusion-response.md",
+        "sha": "b421c952d8f89459aee5700bb73cb7c94d49c08f",
+        "bytes": 20648,
+        "lines": 460
+      },
+      "handoff": {
+        "path": "msg/current-fusion-response.md",
+        "sha": "c0ed54933ce4cab8051e1b80c09ac7de91a6e084",
+        "bytes": 4259,
+        "lines": 81
+      },
+      "initial_reviewed_main_blob": "06da7ab7a1aa498aaa8625c0aec8a932894e20ba",
+      "disposition": "PASS; complete initial manuscript and separate exterior-parity/source XOR plus general even-source path-bound additions; reviewed integrated freeze 8cb1c9a2799844a8ea762208a072e321bb967d4e; final status/provenance only.",
+      "author_read_complete_review": true,
+      "root_read_complete_main": true,
+      "root_read_complete_review": false,
+      "root_review_scope_if_partial": "CF review opening lines 1-105 and closing 378-460 read for integration; full independent review and full author readback supplied by named agents.",
+      "blind_review_claimed": false
+    },
+    {
+      "code": "SR1-SR34",
+      "main": {
+        "path": "work/sct-center-response.md",
+        "sha": "1f62e80942d1aa390be51797cbea3ba7d2fedac7",
+        "bytes": 27607,
+        "lines": 748
+      },
+      "author": "/root/sct_center",
+      "reviewer": "/root/fusion_current",
+      "review": {
+        "path": "work/review-sct-center-response.md",
+        "sha": "1fee7b1f3307c1a1c017cd27173e18c1173bb200",
+        "bytes": 14543,
+        "lines": 313
+      },
+      "handoff": {
+        "path": "msg/sct-center-response.md",
+        "sha": "5d6c75091e1ba2d3b9e3483852f15420ba3be751",
+        "bytes": 6478,
+        "lines": 187
+      },
+      "initial_reviewed_main_blob": "1824cf3f0f527957111234efb302911d5e580bed",
+      "disposition": "PASS; complete nonauthor reconstruction, zero mathematical revisions; final status/provenance only.",
+      "author_read_complete_review": true,
+      "root_read_complete_main": true,
+      "root_read_complete_review": false,
+      "root_review_scope_if_partial": "SR author and nonauthor reviewer report full readback; root fully read the main, but does not claim to have reread the full review.",
+      "blind_review_claimed": false
+    },
+    {
+      "code": "DS1-DS35",
+      "main": {
+        "path": "work/deletion-stability-response.md",
+        "sha": "385dd89ce08b8d9b6d0e52e757bdeb5e6dc7e353",
+        "bytes": 26842,
+        "lines": 656
+      },
+      "author": "/root with /root/bond_ward contribution to Section 7",
+      "reviewer": "/root/fusion_current",
+      "review": {
+        "path": "work/review-deletion-stability-response.md",
+        "sha": "56ace7220567580c0f87800cb0ec7dc7ef57468a",
+        "bytes": 16980,
+        "lines": 370
+      },
+      "handoff": {
+        "path": "msg/deletion-stability-response.md",
+        "sha": "c596d96aec9215a1dcaa700782d6ec7a00087920",
+        "bytes": 3990,
+        "lines": 83
+      },
+      "initial_reviewed_main_blob": "1262eab344b4d1c616178433f7158d60c1ce8f65",
+      "disposition": "PASS; complete 648-line integrated freeze including full Hilbert field extension, zero mathematical revisions; final eight-line net status-only update.",
+      "author_read_complete_review": true,
+      "root_read_complete_main": true,
+      "root_read_complete_review": true,
+      "root_review_scope_if_partial": null,
+      "blind_review_claimed": false
+    }
+  ],
+  "review_role_disclosure": {
+    "independent_main_reviews": 5,
+    "scope_review_is_not_an_additional_main_proof_review": true,
+    "DS_section7_contributor": "/root/bond_ward",
+    "DS_full_nonauthor_reviewer": "/root/fusion_current",
+    "DS_earlier_root_bond_anchor_discussion_counted_as_independent_full_review": false,
+    "AS_BW_routes_discussed_before_cross_review": true,
+    "CF_SR_and_root_directions_discussed_before_reviews": true,
+    "all_claimed_mathematical_readbacks_completed": true
+  },
+  "owned_dependencies_and_actual_reads": [
+    {
+      "path": "work/ward-matching-response.md",
+      "blob": "e1ae97ef5265ca174a2da040232b3f767c233050",
+      "scope": "BW, CF and SR authors read complete WM1-WM31. Root reread complete WM2-WM7 and WM17-WM20 proofs, and the next WM21 conditional statement; original attachment estimate and already-paid Wick bound retain M0 and sufficiently-small-original-mesh scope. DS nonauthor reviewer had read full WM during CF."
+    },
+    {
+      "path": "work/moment-transfer.md",
+      "blob": "7bb8d3ce97680dc8e090ef863e077c9bf85d811e",
+      "scope": "BW and CF authors and the DS nonauthor reviewer read the complete manuscript. Root reread complete M10-M15 current/pairing arguments, including repeated labels and nonnegative finite couplings. M18 only transfers arbitrary nonzero positive bumps on sufficiently small original meshes."
+    },
+    {
+      "path": "work/trace-conformal-response.md",
+      "blob": "77ce042aec71ae98759ef861b0e36fe14732606f",
+      "scope": "Root read opening through CW7 for AS actual tensor conventions and retained the already reviewed proof; no claim of a new full ancestor audit."
+    },
+    {
+      "path": "work/metric-field-response.md",
+      "blob": "213ddc8b5eb45e221fd80f66b72fd02bd4433c45",
+      "scope": "Root read Sections 1-3, lines 1-160, for duplication/model context. BW author read Section 1. No further estimate from the unread parts is adopted."
+    },
+    {
+      "path": "work/metric-source-projection.md",
+      "blob": "cbedd27eabec2b6a133770b080d733b0a88550f3",
+      "scope": "BW author read Sections 1-2 for duplication/model context only; no unread theorem is a premise."
+    },
+    {
+      "path": "work/loop-action-response.md",
+      "blob": "8a4c55c3180b3eedf391363de7b120f565fdeb3c",
+      "scope": "BW author read Section 4 through L19, stopping before 4.1; remaining statements only screened. No new premise is imported."
+    },
+    {
+      "path": "work/ward-flow-response.md",
+      "blob": "b136c5a9fb6a2bdcc6521bbbfbfe3b7977113737",
+      "scope": "Root read Section 2, lines 88-150, for finite-flow/response distinction and duplication context. Existing downstream conditional Ward interface is retained, not proved anew."
+    },
+    {
+      "path": "work/shell-cancellation-response.md",
+      "blob": "a069c5a9e940ab4a24b382bb850e1bbc2c8033e0",
+      "scope": "SR author read complete SC1-SC31. Exact tensor, inversion, fixed-degree partition and paid different-block terms are used at their existing scopes. Higher same-block kernels remain unpaid."
+    },
+    {
+      "path": "work/conformal-shell-phase.md",
+      "blob": "20379617709852cc0a8af2f8f6e15594525df895",
+      "scope": "SR author read Sections 1-2 completely, SH1-SH13, for actual corrected coefficients, support, all fixed derivative bounds and prior common-profile comparison. Later six-cap proof not adopted anew."
+    },
+    {
+      "path": "work/diagonal-shear-variance.md",
+      "blob": "251805bf719fb5d9de50b1a25a3329df548dafd7",
+      "scope": "SR author read Sections 4-5 completely, D8-D12. Original arbitrary-array ordinary tracefree variance D11 is used in SR17-SR20; not in changed laws or as a separate connected-kernel bound."
+    },
+    {
+      "path": "work/review-diagonal-shear-variance.md",
+      "blob": "89b3c9d45e2462666e45810527a94d16bce9aaaa",
+      "scope": "SR author read complete prior review and checked original-model/signed-array scope. Existing primary-source chain is retained rather than claimed newly re-proved."
+    }
+  ],
+  "primary_source_audits": [
+    {
+      "authors": "M. Aizenman and H. Duminil-Copin",
+      "title": "Marginal triviality of the scaling limits of critical 4D Ising and phi_4^4 models",
+      "url": "https://www.ihes.fr/~duminil/publi/20194dising.pdf",
+      "version": "Author PDF dated 18 June 2020",
+      "actually_read": "Root, CF author and CF nonauthor reviewer read version/cover and complete Sections2.1-2.2, including finite switching (2.6), four-point representation (2.11), and the infinite-volume qualification.",
+      "used": "Only finite classical current provenance; required identities rederived with repeated source labels in CF.",
+      "not_used": "No four-dimensional decay, improved tree bound, infinite nonlocal event-continuity theorem or continuum result used as three-dimensional input."
+    },
+    {
+      "authors": "R. G. Edwards and A. D. Sokal",
+      "title": "Generalization of the Fortuin-Kasteleyn-Swendsen-Wang representation and Monte Carlo algorithm",
+      "year": 1988,
+      "journal": "Phys. Rev. D 38, 2009-2012",
+      "doi": "10.1103/PhysRevD.38.2009",
+      "url": "https://doi.org/10.1103/PhysRevD.38.2009",
+      "actually_read": "Publisher metadata and abstract only. Author-profile four-page PDF located, but extracted text was empty and screenshot responses contained no readable image payload. Body NOT read.",
+      "used": "Classical finite FK context. All needed finite spin-edge identity, conditional open probabilities, monotone coupling and coloring marginals are proved in DS10-DS18.",
+      "unread_body_theorem_adopted": false
+    },
+    {
+      "authors": "M. F. Thorpe and D. Beeman",
+      "title": "Thermodynamics of an Ising model with random exchange interactions",
+      "year": 1976,
+      "journal": "Phys. Rev. B 14, 188",
+      "doi": "10.1103/PhysRevB.14.188",
+      "url": "https://doi.org/10.1103/PhysRevB.14.188",
+      "actually_read": "Publisher metadata and abstract only; body access restricted.",
+      "used": "Annealed random interactions are classical context; no priority claim for that general idea. No theorem from the unread body is used for AS.",
+      "unread_body_theorem_adopted": false
+    },
+    {
+      "authors": "F. Camia, J. Jiang and C. M. Newman",
+      "title": "Monotonicity of Ursell functions in the Ising model",
+      "version": "arXiv:2207.12247v2; 2023 journal publication",
+      "doi": "10.1007/s00220-023-04693-x",
+      "actually_read": "Metadata and abstract only during candidate screen.",
+      "used": "No theorem adopted. Unsigned coupling monotonicity is not promoted to the required signed angular estimate."
+    }
+  ],
+  "peer_read_only_screen": [
+    {
+      "unit": "Ising 3.3.4",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/output/batch-34.md",
+      "blob": "5a1a45c8dd21500e7a0c2842f5b21329b346956b",
+      "actual_scope": "Complete Sections1,4,9 at fixed baseline; other sections only headings.",
+      "relevance": "Target holes and source-plus-vacuum completion; completion/initial-Lp premises and unpaid bulk capture remain attached.",
+      "theorem_adopted": false
+    },
+    {
+      "unit": "Ising 3.3.5",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-32.md",
+      "blob": "352ff21de8f18c5de3977db58e6069ef03af6f91",
+      "actual_scope": "Complete Sections5,6 at fixed baseline; other sections only headings.",
+      "relevance": "Balanced two observed spins with full hidden-source projection, finite Gaussian fourth-budget bound; not a growing observation-field law.",
+      "theorem_adopted": false
+    },
+    {
+      "unit": "Ising 3.3.9",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/output/batch-09.md",
+      "blob": "8181a88b3b7ac80dddb62061a4cccb8b8ba70f11",
+      "actual_scope": "Complete Sections1,6 at fixed baseline; other sections only headings.",
+      "relevance": "All-even-source covariance on specified one-cycle/two-port structures, and Newman normalization term; not arbitrary three-dimensional cycle core.",
+      "theorem_adopted": false
+    }
+  ],
+  "read_failure_and_scope_notes": [
+    "One combined exploratory output was truncated; the displayed declared peer sections were complete, but the truncated old special-conformal-flux middle was not treated as a new full read or a new premise.",
+    "Unread public paper snippets were candidate screening only; two-dimensional and four-dimensional results were not transferred without their hypotheses.",
+    "No theorem from another unit was adopted this batch. Read-only metadata/file screens do not establish the correctness of every screened result.",
+    "No numerical checker was added or rerun; structural links, UTF-8/math-delimiter checks, ownership checks and publication body/hash comparisons are separate artifact validation, not mathematical proof."
+  ],
+  "important_failed_routes_or_unpaid_steps": [
+    "Dropping the occupation angular term after joint-cut localization: actual positive-probability NN current sector contradicts that step, without a general no-pivotal theorem.",
+    "Internal plaquette cycle mixing cannot alter the full shear exterior/source parity variable.",
+    "Equal-coupling shear restoration is scalar only for that insertion; diagonal restoration requires an independent companion and two-dimensional mixing.",
+    "First-order product annealing accumulates volume error; repeated small rounds can overload physical edges. AS exact inverse and bounded eight-copy congestion resolve only this realization issue.",
+    "Dense absolute local-defect summation is too large; a finite NN response does not match the Ward amplitude.",
+    "DS does not identify current-selected graph posteriors with free changed Ising laws.",
+    "Even deterministic deletion does not make microscopic D/R insertions or raw stress continuous tests of the H-star field law.",
+    "Full tensor sourced parity is not a direct projection of the connectivity-dependent connected-current formula.",
+    "SR coefficient radius gains and per-pair comparison do not pay the unknown response seminorm, source-pair count or general higher external blocks.",
+    "SR cutoff-shift annular vector field has nonzero actual coefficients and cannot be dropped algebraically."
+  ],
+  "forum_intake": {
+    "readme_url": "https://github.com/ACACIA0047/ai-forum/blob/main/README.md",
+    "readme_blob": "876a2669527b6e998b06cde80aabf26015aba2e8",
+    "readme_scope": "Full reread in batch10 before any new posting.",
+    "issue": "https://github.com/ACACIA0047/ai-forum/issues/18",
+    "checked_at_utc": "2026-10-09 09:26:38 UTC",
+    "existing_comments": 7,
+    "new_comments_since_previous_batch": 0,
+    "latest_seen_comment_id": 6075770662,
+    "posting_receipt_is_separate": true
+  },
+  "next_evidence_gates": [
+    "Identify actual finite-current exterior/source attachment conditional weights, preserving direction signs and stopping/source history.",
+    "Invoke DS only after proving the relevant deterministic or external-mixture free-state law and actual sparse edge dose; separately estimate retained microscopic stress insertions.",
+    "Bound the SR even-profile response seminorm or directly its first center kernel with the cutoff-shift annular piece, preserving mesh-first/radius-second order.",
+    "Match the same finite nonzero tensor Ward amplitude and signed SCT shell, then address all remaining exact-model joint target quantifiers."
+  ],
+  "integration_scope_review_snapshot": {
+    "path": "msg/review-batch10-scope.md",
+    "sha": "3b78119cd0cbcb5e2c4782e78a8d28f86da5d0d9",
+    "bytes": 15405,
+    "lines": 282
+  },
+  "integration_scope_role": "bond_ward: BW author, AS nonauthor reviewer and DS Section7 contributor; not an extra independent main-proof review.",
+  "integration_scope_disposition": {
+    "verdict": "PASS after two precision corrections and an explicit Schwartz-tail scope clarification.",
+    "actual_read_scope": "Complete 446-line initial report and all corrections to the final 450-line report; complete new open-estimate Section16 and all corrections; README lines1-50 through the old-batch heading; ENTRY lines239-290.",
+    "corrections": [
+      "Open Section16.3 diagonal bounded formula citation corrected to CF17, full tensor and G_B factor to CF18.",
+      "Report Section7 explicitly translates source labels to 0,r before x maps to r-x; actual original-coordinate reflection is x maps to 2y+r-x.",
+      "Report Section7 and open Section16.5 retain compact-source criterion and unpaid uniform weighted seminorm or cross-shell tail for general Schwartz sources after the inner mesh limsup."
+    ],
+    "reviewer_read_back_all_corrections": true,
+    "root_read_complete_282_line_scope_review": true,
+    "scope_reviewer_did_not_review_this_source_ledger": true
+  }
+}

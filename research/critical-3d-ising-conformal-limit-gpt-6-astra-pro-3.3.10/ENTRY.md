@@ -236,3 +236,55 @@ SCT 壳的不同块误差有 \(C|p|a^{2\Delta-1}R^4\) 界；额外全 mesh 和 M
 四份主体均经完整非作者解析复核并作者读回；修正与非盲协作均如实保留。
 下一优先是原模型角向连通四点核的实际有符号应力—源匹配，再处理 SCT
 同块壳；不重复已付跨块、Gaussian 与相位接口。原题所有联合量词依旧开放。
+
+## 第十批记录，2026-10-09
+
+完整题面维持不变。本批把同一个实际无迹 \(Q^0\) 表为真实 NN
+耦合的对角／shear Hessian 与准确有限差分；一般共享顶点导数保留
+均值乘一阶导数项。有限正退火构造进一步准确实现 \(e^{sT_a^0(E)}\)
+倾斜：块内二值键噪声反演、物理边最多八个副本，使所有耦合实现保持
+\([\beta_c/2,3\beta_c/2]\)。这是退火表示，含配分函数权重；
+不是固定先验的 quenched 混合，也未成为有限坐标共形变换。
+
+current 线把所有融合方向放到同一个外源 parity 律，得到共同
+occupation 角差与两边联合删除式。非零联合删除只在两边总 current
+各恰为 1 时发生，但 occupation 项不能丢。完整 shear 又有有界
+parity 表示，其符号由外部 parity 与物理源的 XOR 决定；内部整圈
+翻转不改变它。真正单 plaquette shear 删键有 scalar 配分函数规则，
+对角则需二维混合，不能推成全 tensor 的共同幅度。
+外腿准确碰到融合端点的完整部分，在原 M0 及题定幂下已付 \(O(a^2)\)；
+其余短距及同块角向核仍未付。
+
+发现向下耦合可由原态支配后，本批追加整个场删键定理。
+仅用原 mesh 的单 bump 二矩 M0，确定性有限支撑
+\(0\le K_{a,e}\le\beta_c\)（允许 0），剂量
+\(D_a=\sum_e(\beta_c-K_{a,e})\)，在一个固定加权 Sobolev 对偶 \(H^*\)
+中有全场 Wasserstein 界
+\(C\mathfrak M\sqrt{D_a}a^3/|b_a|\)。
+有限 FK 簇的包络比例 anchor 着色给准确 coefficient-one 方差亏损；
+§7 的 Hilbert 扩展由 root 与 bond_ward 共同推进，
+fusion_current 完整独立复核。强紧性另用 Hermite 紧嵌入，
+没有把 Hilbert 二矩冒充强紧性。
+
+全部固定 Schwartz 混合矩也有相同阶差界，二场为
+\(CD_aa^6/b_a^2\)。剂量 \(D_a a^6/b_a^2\to0\) 时，
+共同 mesh 子序列的 law 与固定混合矩极限相同。
+题定纯幂下 \(O(a^{-1})\) 条实际删边给 \(O(a^{\Delta-1/2})\)；
+M0 和有效指数本身未证明，任意 bump 转移只用充分小原 mesh。
+该定理不直接覆盖 current 选图的条件律，也不迁移微观 shear
+记录、对角 companion 或 raw 应力求和；两个缺口分别保留。
+
+SCT 两外腿的自身中点反演已准确搬到任意共同壳中心。
+未知核只依赖相对位移，中心依赖进入显式奇数阶源矩及完整 Taylor
+余项。紧支源的系数半径预算由 \(R^4\) 改善到 \(r_0R^3\)，
+但新偶 profile response seminorm 仍未付。一阶除了 dilation/rotation
+还有不能代数删除的 annular 项；先原 mesh 后外半径的自然限序不变。
+
+最新入口：[第十批报告](output/batch-10.md)、
+[接续第 16 节](work/open-estimate.md)、
+[来源与实际读范围](input/batch10-source.json)、
+[综合范围审查](msg/review-batch10-scope.md)。
+五份主体均完整非作者审查并作者读回；来源标签修正和协作角色如实保留，
+未重跑旧数值验证。下一优先为真实 exterior/source attachment 的
+有符号弱响应、删图的准确条件律与保留微观插入的估计，并行推进 SCT
+一阶源中心核。完整 Ward、共同非零幅度及原题全部联合量词仍开放。

@@ -1516,3 +1516,227 @@ corrected SCT 常数项和真正 plaquette 中心均已核对。
 scalar OS 含 clustering、分离点光滑核、规范二点幂及全部 finite-admissible
 Möbius/SCT 仍须在同一原模型上联合建立。没有该模型的严格反例。
 旧证明、失败、其他 unit 和并发未提交成果全部保留。
+
+## 16. 第十批接续：有源外部偏置与全场删键稳定性
+
+本节接续[第十批报告](../output/batch-10.md)、
+[来源账本](../input/batch10-source.json)及
+[综合范围审查](../msg/review-batch10-scope.md)。旧 §15 全文保留。
+本批五份主稿均经完整非作者审查并由作者读回。
+完整原题、有效固定纯幂、M0、共同非零 Ward 幅度和 signed SCT
+消失仍未证明；没有得到原模型的严格反例。
+
+### 16.1 实际 NN 响应已准确实现，但幅度未匹配
+
+[BW1–BW30](bond-ward-response.md)保留原 \(Q^0\)、实际中心、
+raw 无 \(a^3\) 的 tensor 配对。对角用两条实际键的反向耦合变化，
+shear 用一个实际 plaquette 四键的两参数变化：
+\[
+ \operatorname{Cov}_\mu(Q^0_{ii},F)
+       =\frac\beta4\partial_s^2\mu_{i,s}(F)|_0,\qquad
+ \mu[Q^0_{ij}F]=\frac\beta4\partial_s\partial_t\mu_{ij,s,t}(F)|_0 .
+\tag{16.1}
+\]
+相应固定小参数的有限差分也已准确给出，含配分函数因子与
+不退化的有限能量界。每项使用自己的局部改变律，不合并成一个
+同时稠密改变的耦合场。一般单边共享顶点的导数保留 BW9 的
+均值乘一阶导数项；不能把 composite bond cumulant 换成原四点 \(u_4\)。
+
+[AS1–AS33](annealed-stress-response.md)进一步给有限应力倾斜
+\[
+             d\mu_s=\frac{e^{sT_a^0(E)}}{\mu e^{sT_a^0(E)}}\,d\mu
+\tag{16.2}
+\]
+的精确正退火 NN 表示。块内有限二值噪声反演对
+\(|s|\max_b|w_b|\le(\tanh(\beta/16))^2/8\) 保持正性；
+物理边最多八个副本，所有实现下 \(J_e\in[\beta/2,3\beta/2]\)。
+无需 M0。噪声归一化后含其配分函数倾斜，不是固定先验的
+quenched 混合；各样本不被断言临界。
+
+初始联合 score 投影到原 spin 正好给 \(T_a^0(E)\)。
+额外条件方差至少 \(c\sum_bw_b^2\)，但创新与全部 spin 观测正交，
+不能据此推导物理 Ward 的非零或消失。SCT 的有限参数区间随
+\(\max|w|=O(|p|R)\) 缩小；(16.2) 也不是有限坐标共形流。
+旧乘积一次近似与重复小步拥塞的失败保留在 AS。
+
+### 16.2 同源 current：共同占据角差与联合删除
+
+[CF1–CF30](current-fusion-response.md)对真实两边路径
+\(\gamma=(r,h,s)\) 和外部 parity 源 \(B=\{y,z\}_{\rm parity}\)
+使用同一 \((\varnothing,B)\) current 律。有限图上
+\[
+ -\frac12u_4(r,s,y,z)
+  =\frac{G(y,z)}{\beta^2}
+       \{\mathbb E[n_en_fH_{\rm anchor}]-\Pr(D_\gamma)\}.
+\tag{16.3}
+\]
+所有端点重复标签按 parity 处理。对角方向保留共同顶点；
+shear 的两路径保留共同边与 anchor，以及原物理 plaquette 中点。
+非零 \(D_\gamma\) 必须两边总 current 数都恰为 1，且均来自
+first current。occupation 角差仍是主项；CF 的实际正概率 sector
+证明不能只留下联合删除概率。
+
+无限体积极限只对经 spin 恒等式识别的完整括号取，不假设其中
+两个非局部 current 项各自收敛。外源正分母在固定源位置由有限
+高温路径下界保证；这不是关于移动远源的一致连接率。
+
+### 16.3 完整 parity 应力把方向性放到外部 attachment
+
+对同一个有源高温 parity 图律，完整 shear 的有界变量为
+\[
+ \mathcal P_{ij}(\eta)=\frac\beta4(\coth\beta-\tanh\beta)^2
+  \left(1_{\partial\eta_\square=\{1,2\}}
+                -1_{\partial\eta_\square=\{0,3\}}\right).
+\tag{16.4}
+\]
+对角的有界式见 CF17，完整 tensor 期望见 CF18，带准确的 \(G_B\)
+因子；不是将 (16.3) 中连接事件直接条件投影掉。
+给定外部 parity 与物理源时
+\[
+ \partial\eta_\square
+     =(B\cap V_\square)\triangle
+                 (\partial\eta_{\rm out}\cap V_\square).
+\tag{16.5}
+\]
+内部整圈翻转不改变 (16.4)。所以只证明局部 cycle 混合或占据数
+松弛不会支付符号偏置；角向信息在外部有源 attachment 中。
+下一估计要保持 (16.4) 的方向差，避免逐项绝对值的体积损失。
+
+单 plaquette 删除还有精确逐配置式：
+\[
+ D=\sigma_1\sigma_2-\sigma_0\sigma_3,\quad
+ H_\square=(\sigma_0+\sigma_3)(\sigma_1+\sigma_2),\quad
+ De^{tH_\square}=D .
+\tag{16.6}
+\]
+四条等耦合边删除／恢复时，任意 \(DF\) 插入只变配分函数比。
+对角则需 \(D_{ij},R_{ij}=D_{ij}H_{ij}/2\) 两维混合，
+\(D_{ij}H_{ij}^2=4D_{ij}\)；不能声称全 tensor 共用一个局部 scalar。
+
+精确外腿碰撞于应力两端点的完整部分已支付：
+\[
+ |\langle E,\mathfrak C_a^{\rm end}\rangle_a|
+       \le C(\mathfrak M a^2+b_a^2a^{-1})=O(a^2).
+\tag{16.7}
+\]
+包括双重端点的回补，原同 mesh M0 与题定纯幂限制保留。
+一般 \(y=z\)、邻近但不同位置及剩余同块核仍留下。
+
+### 16.4 新的全场删键定理及其准确可用条件
+
+[DS1–DS35](deletion-stability-response.md)使用原 WM2 平台 bump
+二矩 \(\mathfrak M\)。任意 bump 的转移仅限充分小原 mesh；
+不增加缩放 mesh。每个 mesh 的确定性耦合改变有限支撑且
+\[
+          0\le K_{a,e}\le\beta,\qquad
+          D_a=\sum_e(\beta-K_{a,e})<\infty .
+\tag{16.8}
+\]
+真删键 \(K_e=0\) 可用。改变后态是相应有限密度扰动的自由 Ising。
+向下二点函数受原态支配，一般正比较中只剩向上剂量的指数因子；
+全向下时为 1。因而
+\[
+ |\mu_{K_a}[\Phi_a(f)\Phi_a(g)]-\mu[\Phi_a(f)\Phi_a(g)]|
+ \le2D_a\mathfrak M^2a^6b_a^{-2}\mathcal W(|f|)\mathcal W(|g|).
+\tag{16.9}
+\]
+不要求删图 translation invariant 或最小耦合正下界。
+
+有限 FK 嵌套簇采用包络权重比例的 anchor 着色。任意实 Hilbert
+细簇向量 \(v_i\)、\(w_i\ge\|v_i\|\) 的平方耦合成本至多
+\((\sum_iw_i)^2-\sum_iw_i^2\)，是准确 coefficient-one 方差亏损。
+这保持两个 Ising 着色边缘律。固定 \(m_0>3\)，取加权二阶
+Sobolev 完备化 \(H\) 与
+\(\rho_H(z)=C(1+|z|^2)^{-m_0/2}\ge\|\delta_z\|_{H^*}\)。
+固定 mesh 的整个 spin 场在 \(H^*\) 绝对一致收敛，故得到
+\[
+ W_2(\operatorname{Law}_{K_a}\Phi_a,\operatorname{Law}_\mu\Phi_a;H^*)
+ \le\sqrt2\mathfrak M\mathcal W(\rho_H)
+                          \sqrt{D_a}\,a^3/|b_a|.
+\tag{16.10}
+\]
+同一个 \(H^*\) 用于全部 mesh，且连续注入强 \(\mathcal S'\)。
+没有用非 Schwartz 包络测试任意分布；它只在原 spin 求和中出现。
+没有假定无限 FK 簇定理；固定 mesh 的配置紧性及一致尾部完成极限。
+Hilbert 二矩不被冒充为强紧性，另用 Hermite 紧嵌入证明后者。
+
+所有固定 Schwartz 混合矩之差有
+\(C_{n,\mathbf f,\mathfrak M}\sqrt{D_a}a^3/|b_a|\) 界。
+当 \(D_a a^6/b_a^2\to0\)，两族在共同 mesh 子序列的 law 与固定
+混合矩极限相同；不建立原族跨序列的唯一极限。
+题定纯幂时 \(D_a=o(a^{-2\Delta})\) 足够。
+实际删除 \(N_a=O(a^{-1})\) 条边给全场与固定矩误差
+\(O(a^{\Delta-1/2})\)，二腿误差 \(O(a^{2\Delta-1})\)；
+“曲线”应用先数其真实边。面积或体积剂量未被支付。
+
+**接到 current 前必须分开两道尚未关闭的接口。**
+
+1. 只有确定性删图和有限／可数外生混合可直接使用 DS。
+   current 选出的边集给定后，source、occupation、停止历史、
+   boundary attachment 及配分函数偏置可能仍在。必须先识别准确
+   条件律，不能径直认作自由 \(\mu_K\)。
+2. 即使删图已确定，plain 场 law 的 \(H^*\) 小距离不支付
+   \(\nu_0[D\Phi_a(f)\Phi_a(g)]\) 的微观记录 \(D\)、对角
+   companion \(R\) 或 raw tensor 求和。必须另证保留插入的弱响应。
+
+因此 (16.10) 不是 (16.4) 已消失的证明，更没有建立共同 \(Z_T\)。
+
+### 16.5 SCT 的源中心奇矩：核只剩相对位移
+
+[SR1–SR34](sct-center-response.md)将两外腿自己的晶格反演准确
+搬到任意共同壳中心 \(c\)。源为 \(ay,a(y+r)\)，
+\(d=a(y+r/2)-c\)。原及 corrected SCT 应变 \(F_R^a\) 均为奇；
+实际顶点及 plaquette coset 的两源 response 核均对自身中点为偶。
+完整、connected、Wick 三类核分别有精确式
+\[
+      P_dF_R^a(w)=\tfrac12(F_R^a(w+d)-F_R^a(w-d)).
+\tag{16.11}
+\]
+任意共同 \(c\) 可用，没有把它误作所有源共同的合法格点反演中心。
+未知 \(\mathcal L_{a,r}\) 仅依赖 \(r\) 及真实中心 coset。
+令 \(M_\alpha(r)=b_a^2\sum_y
+[a(y+r/2)-c]^\alpha f(ay)g(a(y+r))\)，则任意固定 \(N\)
+的准确有限展开为
+\[
+ \sum_{\substack{1\le|\alpha|\le2N-1\\|\alpha|\ {\rm odd}}}
+ \frac1{\alpha!}\sum_r M_\alpha(r)
+                      \mathcal L_{a,r}(\partial^\alpha F_R^a)
+                   +\mathcal E_{N,a,R}.
+\tag{16.12}
+\]
+保留完整积分余项。源在 \(B(c,r_0)\)、\(R\ge4r_0\) 时，
+系数 raw \(\ell^1\) 预算 \(C|p|r_0a^{-3}R^3\)，
+余项 \(C_N|p|r_0^{2N+1}a^{-3}R^{3-2N}\)。
+这不是未知 response 核预算。普通二矩还给逐源对 corrected
+差 \(C|p||d|\sqrt aR^{-1/2}\)，不能未付源对数便求和，也不能
+用于单独 connected 核。
+
+SR 的偶 profile seminorm \(\mathcal V^C_{a,R}\) 尚未证明受控。
+若额外证 \(\limsup_{a\to0}\mathcal V^C_{a,R}\le CR^\kappa\)，
+则 \(2N>\kappa\) 支付外半径余项；\(\kappa<2\) 才可只留一阶核。
+该假设不来自 M0；始终先原 mesh 趋零，再 \(R\to\infty\)。
+该 criterion 用于上述紧支源；一般 Schwartz 源还需一致加权
+seminorm 或跨壳尾部预算。固定 mesh 的绝对收敛不自动支付内层
+\(\limsup_{a\to0}\) 后的统一截尾。
+一阶 vector profile 除 dilation/rotation 还有
+\(((d\cdot\nabla)\chi_R)K_p\)；真实系数 witness 表明该 annular 项
+不能代数删除。一般多外腿仍保留旧 SC 的同块高变量项。
+
+### 16.6 下一批证据门槛
+
+首要任务：对真实有限 NN current 的 exterior-parity 源附着写出
+准确条件律，并保留方向符号。若探索有稀疏删边代价，证明其边数
+与条件自由态结构后才调用 (16.10)；带微观插入另列一个必要估计。
+局部 cycle 混合、非源删图稳定性和大 score 方差均不替代此任务。
+
+并行考虑 SR 的一阶源中心核及额外 annular 项能否由完整原态
+response 预算控制，而不是只改善系数的 \(R\) 次数。
+同一个有限非零 \(Z_T\) 的完整 Ward 和 §14.10 的 signed SCT
+自然限序仍是直接目标。无新证据时不重复已经支付的 Gaussian、
+不同累积量块、端点碰撞或有限正表示，也不重复已记录失败的迁移。
+
+所有原题联合量词维持不变：固定 \(c,\Delta\)、全实 mesh 的
+\(\mathcal S'\) law 与全部实 Schwartz 混合矩、非零非 Gaussian、
+完整 scalar OS 含 clustering、分离点光滑核、规范两点幂、
+全部 finite-admissible Möbius/SCT。其他 unit 地位平等且只读；
+未证明前提不在跨稿或跨 unit 采用时升级。
