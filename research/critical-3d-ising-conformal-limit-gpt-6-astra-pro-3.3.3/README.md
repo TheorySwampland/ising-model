@@ -210,6 +210,14 @@ foundation_audit 作者、transport_review 完整非作者审稿，CK1–18 PASS
 
 CP/KR/CO 作者分别为 new_unit_intake / transport_review / foundation_audit，完整非作者审稿分别为 foundation_audit / new_unit_intake / transport_review，均 PASS、零必改。八冻结包194件、六规范正文保持原字节；[报告](output/continuation-core-occupation-2026-10-09.md)、[采用审计](input/core-occupation-source-audit.md)、[清单](input/core-occupation-source-manifest.json)、[来源包](input/core-occupation/README.md)和[Gaussian 实际成功回执](input/core-occupation/gaussian-interface-publication-receipt.json)列明全部范围。P32 guarded fixed-R KL 可积性已经付清，但其所需率与本批无权逆折扣仍未付；原全实唯一非高斯共形极限仍 OPEN。
 
+## 第126批：原 Gaussian 初始重叠的正密度尺度余量
+
+[SIE主稿](work/selected-original-gaussian-scales-and-positive-initial-overlap.md)及[完整非作者审查](work/review-selected-original-gaussian-scales-and-positive-initial-overlap.md)在真实临界自由零场模型保留原完整 Gaussian、V_R 和全部有序重复物理标记：全实 R≥2 有 c_R−1=Var(X_R²)/V_R²≥κ>0；在已有 SD E_(1/2)（对数下密度≥1/5）上，六对全分离小核心满足 E_PU[(ξ−1)1_Ω]≥d、1≤ξ≤K，从而原 B_R≥b>0、overlap=(1+B_R)/c_R。无需 H/IP-H 或 δ 塌缩。c−1 下界只给 δ 的上界；不证明非 Gaussian。
+
+TGT sole author，root 首次证明接触在双件冻结之后，全文重建 SIE1–38。唯一必改 A1 是 FVR 无条件正探针/GKS 前驱归属，v2 五项可逆文字修订保留 §§1–9 全447LF及全部公式原样；完整 PASS，数学修订0、未决0、祖先新票0。作者已完整读回并接受。六原件保持历史状态，SD selector 与 TV overlap 身份保留既有信用，NMS 另一负四阶归一化概率不混用。
+
+[报告](output/continuation-selected-initial-excess-margin-2026-10-09.md)、[来源账](input/selected-initial-excess-margin/source-identities.json)、[清单](output/continuation-selected-initial-excess-margin-publication-2026-10-09.json)、[第125批真实回执](input/publication-batch125.json)。未付全实 B 下界、任意指定高斯化子列相交、整个 ξ 的 UI、晚期完成 χ/源倒数/原生正捕获/Binder floor。新 FKM/GN 此时仅导航接入，其他同 unit 与 peer 未声明叶完整保留；原固定纯幂全实网格非高斯共形目标 OPEN。
+
 ## 第125批：分离源窗口与原查询初段的无条件消失
 
 [本批报告](output/continuation-separated-source-windows-2026-10-09.md) 采用 [SSW](work/separated-source-windows-and-original-prefix-loss.md) 与 [完整非作者审查](work/review-separated-source-windows-and-original-prefix-loss.md)。同一有限多源 current 的彼此远离固定根窗口，在完整整数计数 TV 中趋于独立局部 IIC；LOC 的原奇簇分解保留来源。原 Γ=ξ(π⊗π) 的相近/重复标记费用 ≤6N_L A_R/V_R+12N_L/√V_R，结合旧在线 2m 比较支付每个固定原 NS 查询段的首次分歧质量，无 H/IP-H、无 deficit-collapse 假设。

@@ -1,0 +1,827 @@
+{
+  "schema": "ising333-publication-manifest-v1",
+  "unit": "Ising 3.3.3",
+  "batch": 126,
+  "original_goal": "OPEN",
+  "prepared_after_full_orphan_readback_utc": "2026-10-09 13:32:58 UTC",
+  "expected_parent": "943d419ec70e758dc5f242df1253c98b0af39d6c",
+  "base_tree": "13d6364e4ec88771ff85ded72313ab92acdc1c86",
+  "base_entries": 14506,
+  "base_tree_truncated": false,
+  "writable_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/",
+  "preflight": {
+    "authorized_writable_prefix_only": true,
+    "all_six_frozen_objects_preserved": true,
+    "canonical_exact_prefix_and_copy_verified": true,
+    "review_and_source_scopes_personally_read": true,
+    "pure_insertions_only": true,
+    "all_other_leaves_must_remain_exact": true,
+    "AGENTS2_read": false,
+    "source_guards_exact_on_preparation_tree": true,
+    "canonical_whole_inverse_exact": true,
+    "all_new_paths_absent_in_preparation_tree": true,
+    "relative_links_checked": 23,
+    "new_paths_absent_on_actual_fresh_parent": true,
+    "applicable_instructions_unchanged": true
+  },
+  "proofs": {
+    "commit_message": "Ising 3.3.3 batch126: original initial overlap margin on positive-density scales\n\nAdopt the full SIE result after one complete nonauthor root review. Prove an all-real Gaussian quadratic-variance gap and a bounded positive original excess sector on the existing SD E_(1/2), hence B_R>=b without H/IP-H or a deficit-collapse premise.\n\nPreserve FVR unconditional predecessor credit and the attribution-only v1/v2 history. Zero required mathematical corrections; attribution A1 resolved; zero unresolved and ancestor votes. Keep original Gaussian marks and normalizers. No arbitrary-sequence intersection, late history bound, Binder floor or original conformal-limit closure is claimed. Preserve every undeclared same-unit and peer leaf.",
+    "new_adopted_manuscripts": 1,
+    "new_complete_independent_reviews": 1,
+    "new_ancestor_review_votes": 0,
+    "new_root_intake_review_votes": 0,
+    "author": "/root/tgt_independent_review",
+    "reviewer": "/root",
+    "review_verdict": "PASS; A1 attribution resolved, mathematical corrections0, unresolved0; author fully accepted",
+    "new_results": "All-real c_R-1 gap; original bounded positive excess sector and positive initial overlap margin on exactly the old SD positive-density real-scale set.",
+    "original_goal": "OPEN"
+  },
+  "raw_identities": [
+    {
+      "key": "SIE126_main",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer-audits/selected-initial-excess-margin-2026-10-09/author-main-v1.md",
+      "blob_sha": "7f77374f741d9d3d3fefb09df776b5c28209d470",
+      "bytes": 30554,
+      "LF": 487,
+      "sha256": "3abf7ff1881f937489afbff07d8778d9ec39b82ea9ea3060bafdd06baf39800c",
+      "role": "immutable author v1 main"
+    },
+    {
+      "key": "SIE126_metadata",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer-audits/selected-initial-excess-margin-2026-10-09/author-metadata-v1.json",
+      "blob_sha": "a6d853951a02ac2991ab0a89e3cfcb7031f9309d",
+      "bytes": 43223,
+      "LF": 757,
+      "sha256": "de403712a0ca4adcb51adf7355917b2d9d5bb347a720cabd9fed6b0fb02f252b",
+      "role": "immutable author v1 source/freezing history"
+    },
+    {
+      "key": "SIE126_v2_main",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer-audits/selected-initial-excess-margin-2026-10-09/author-main-v2.md",
+      "blob_sha": "46622a1acf6be71d0b5254219edbff829ea23896",
+      "bytes": 33545,
+      "LF": 497,
+      "sha256": "8f044f3000d49b739320f4b14a195b8f6c2b1155247857f1c412f682faa3e412",
+      "role": "immutable attribution-only author v2 main"
+    },
+    {
+      "key": "SIE126_v2_metadata",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer-audits/selected-initial-excess-margin-2026-10-09/author-metadata-v2.json",
+      "blob_sha": "f259c2277b99163fa3d64b3e392853240ea24d4b",
+      "bytes": 42158,
+      "LF": 562,
+      "sha256": "020afe84bcba6c49cb4a13976e3fd2bbaf2bae49e1b55a4d6280d4b3593c8ad2",
+      "role": "immutable v2 patch/source ledger"
+    },
+    {
+      "key": "SIE126_review",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer-audits/selected-initial-excess-margin-2026-10-09/review-main.md",
+      "blob_sha": "2b35a6d561155d347dff5e9b0901052268bd48f2",
+      "bytes": 21883,
+      "LF": 188,
+      "sha256": "9e943be8c71b7d61fd2546b21fd0f5016b3b55f92f539d3088aabb233098dc9a",
+      "role": "complete independent root review"
+    },
+    {
+      "key": "SIE126_review_metadata",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer-audits/selected-initial-excess-margin-2026-10-09/review-metadata.json",
+      "blob_sha": "a2a0b08371e1add23faccc406fad167f4bd38067",
+      "bytes": 24528,
+      "LF": 498,
+      "sha256": "c18b03d41967e5af4e9b851de40f10611ad5467a55e1e4146926096b33cbb04c",
+      "role": "complete review companion"
+    }
+  ],
+  "canonical_maps": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/selected-original-gaussian-scales-and-positive-initial-overlap.md",
+      "source_blob": "46622a1acf6be71d0b5254219edbff829ea23896",
+      "source_identity": {
+        "bytes": 33545,
+        "LF": 497,
+        "sha256": "8f044f3000d49b739320f4b14a195b8f6c2b1155247857f1c412f682faa3e412"
+      },
+      "transformation": "prepend exact administrative status, then whole immutable author v2",
+      "prefix_exact": "> Publication status — Ising 3.3.3 batch 126: adopted after one complete independent root review, with attribution A1 resolved and zero mathematical or unresolved findings. The frozen v2 manuscript below retains its historical pre-verdict language verbatim. The immutable v1/v2 pairs and final review are archived with the source ledger.\n\n",
+      "inverse_exact": true,
+      "target_identity": {
+        "bytes": 33886,
+        "LF": 499,
+        "sha256": "3136ec2d478b6c505302ba248d2155c1c9e6a17a13fc4ca183043e4bef2511da",
+        "blob_sha": "cda7221b3a09f35cf785af12faf4fa9e2b39a30b"
+      }
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-selected-original-gaussian-scales-and-positive-initial-overlap.md",
+      "source_blob": "2b35a6d561155d347dff5e9b0901052268bd48f2",
+      "transformation": "exact whole-string copy",
+      "inverse_exact": true,
+      "target_identity": {
+        "bytes": 21883,
+        "LF": 188,
+        "sha256": "9e943be8c71b7d61fd2546b21fd0f5016b3b55f92f539d3088aabb233098dc9a",
+        "blob_sha": "2b35a6d561155d347dff5e9b0901052268bd48f2"
+      }
+    }
+  ],
+  "index_insertions": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/ENTRY.md",
+      "anchor": "第125批完成 [分离源窗口与原查询初段的无条件消失]",
+      "inserted_exact": "第126批完成 [原 Gaussian 初始重叠的正密度尺度余量](work/selected-original-gaussian-scales-and-positive-initial-overlap.md)及[完整非作者审查](work/review-selected-original-gaussian-scales-and-positive-initial-overlap.md)：全实 R≥2 有 c_R−1≥κ；在已有 SD E_(1/2)（对数下密度≥1/5）上，原 Γ−P_U 在六对全分离小核心中保留固定正质量且 ξ 有界，从而 B_R≥b>0、初始 overlap=(1+B_R)/c_R，无 H/IP-H 或亏损塌缩假设。FVR 无条件正探针/GKS 前驱归属 A1 已修；唯一完整 root 非作者 PASS，数学修订0/未决0。保留 v1/v2 及审查共六原件；[报告](output/continuation-selected-initial-excess-margin-2026-10-09.md)、[来源账](input/selected-initial-excess-margin/source-identities.json)、[清单](output/continuation-selected-initial-excess-margin-publication-2026-10-09.json)、[第125批真实回执](input/publication-batch125.json)。未付全实尺度 B 下界、指定子列交集、完整似然 UI、晚期历史费用或 Binder 正幅度；原目标 OPEN。\n\n",
+      "base_blob": "5e0b7ae437ad1737c4211052aca3495fd51043dc",
+      "base_identity": {
+        "bytes": 146037,
+        "LF": 382,
+        "sha256": "187743d108ac7a4278eac35e88f4ab185f9ba8d322d6132906234d1dbb14a709"
+      },
+      "offset": 18566,
+      "whole_inverse_exact": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/README.md",
+      "anchor": "## 第125批：分离源窗口与原查询初段的无条件消失",
+      "inserted_exact": "## 第126批：原 Gaussian 初始重叠的正密度尺度余量\n\n[SIE主稿](work/selected-original-gaussian-scales-and-positive-initial-overlap.md)及[完整非作者审查](work/review-selected-original-gaussian-scales-and-positive-initial-overlap.md)在真实临界自由零场模型保留原完整 Gaussian、V_R 和全部有序重复物理标记：全实 R≥2 有 c_R−1=Var(X_R²)/V_R²≥κ>0；在已有 SD E_(1/2)（对数下密度≥1/5）上，六对全分离小核心满足 E_PU[(ξ−1)1_Ω]≥d、1≤ξ≤K，从而原 B_R≥b>0、overlap=(1+B_R)/c_R。无需 H/IP-H 或 δ 塌缩。c−1 下界只给 δ 的上界；不证明非 Gaussian。\n\nTGT sole author，root 首次证明接触在双件冻结之后，全文重建 SIE1–38。唯一必改 A1 是 FVR 无条件正探针/GKS 前驱归属，v2 五项可逆文字修订保留 §§1–9 全447LF及全部公式原样；完整 PASS，数学修订0、未决0、祖先新票0。作者已完整读回并接受。六原件保持历史状态，SD selector 与 TV overlap 身份保留既有信用，NMS 另一负四阶归一化概率不混用。\n\n[报告](output/continuation-selected-initial-excess-margin-2026-10-09.md)、[来源账](input/selected-initial-excess-margin/source-identities.json)、[清单](output/continuation-selected-initial-excess-margin-publication-2026-10-09.json)、[第125批真实回执](input/publication-batch125.json)。未付全实 B 下界、任意指定高斯化子列相交、整个 ξ 的 UI、晚期完成 χ/源倒数/原生正捕获/Binder floor。新 FKM/GN 此时仅导航接入，其他同 unit 与 peer 未声明叶完整保留；原固定纯幂全实网格非高斯共形目标 OPEN。\n\n",
+      "base_blob": "367af6852010f8cbb5a1c78e087d7aedb2ac0364",
+      "base_identity": {
+        "bytes": 378971,
+        "LF": 3172,
+        "sha256": "0bc368dc29fe2ef41f55ddbb05c85d56d0137b62e72cc69ab8009b12e09baf8c"
+      },
+      "offset": 29613,
+      "whole_inverse_exact": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md",
+      "anchor": "## 第125批：分离源窗口与原查询初段的无条件消失",
+      "inserted_exact": "## 第126批：原 Gaussian 初始重叠的正密度尺度余量\n\n[SIE主稿](../work/selected-original-gaussian-scales-and-positive-initial-overlap.md)及[完整非作者审查](../work/review-selected-original-gaussian-scales-and-positive-initial-overlap.md)在真实临界自由零场模型保留原完整 Gaussian、V_R 和全部有序重复物理标记：全实 R≥2 有 c_R−1=Var(X_R²)/V_R²≥κ>0；在已有 SD E_(1/2)（对数下密度≥1/5）上，六对全分离小核心满足 E_PU[(ξ−1)1_Ω]≥d、1≤ξ≤K，从而原 B_R≥b>0、overlap=(1+B_R)/c_R。无需 H/IP-H 或 δ 塌缩。c−1 下界只给 δ 的上界；不证明非 Gaussian。\n\nTGT sole author，root 首次证明接触在双件冻结之后，全文重建 SIE1–38。唯一必改 A1 是 FVR 无条件正探针/GKS 前驱归属，v2 五项可逆文字修订保留 §§1–9 全447LF及全部公式原样；完整 PASS，数学修订0、未决0、祖先新票0。作者已完整读回并接受。六原件保持历史状态，SD selector 与 TV overlap 身份保留既有信用，NMS 另一负四阶归一化概率不混用。\n\n[报告](continuation-selected-initial-excess-margin-2026-10-09.md)、[来源账](../input/selected-initial-excess-margin/source-identities.json)、[清单](continuation-selected-initial-excess-margin-publication-2026-10-09.json)、[第125批真实回执](../input/publication-batch125.json)。未付全实 B 下界、任意指定高斯化子列相交、整个 ξ 的 UI、晚期完成 χ/源倒数/原生正捕获/Binder floor。新 FKM/GN 此时仅导航接入，其他同 unit 与 peer 未声明叶完整保留；原固定纯幂全实网格非高斯共形目标 OPEN。\n\n",
+      "base_blob": "9a7b2464886cb28fef3db0465e4e1e40aa0c0a26",
+      "base_identity": {
+        "bytes": 515534,
+        "LF": 5828,
+        "sha256": "72f0e802db719d17a9a103aa1f085c830a6d10d255eb39cf7514efe453f2c571"
+      },
+      "offset": 29448,
+      "whole_inverse_exact": true
+    }
+  ],
+  "all_other_same_unit_and_peer_leaves": "Every undeclared leaf must equal the fresh base in complete actual tree. No deletion or undeclared change is permitted.",
+  "files": [
+    {
+      "key": "SIE126_main",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer-audits/selected-initial-excess-margin-2026-10-09/author-main-v1.md",
+      "blob_sha": "7f77374f741d9d3d3fefb09df776b5c28209d470",
+      "bytes": 30554,
+      "LF": 487,
+      "sha256": "3abf7ff1881f937489afbff07d8778d9ec39b82ea9ea3060bafdd06baf39800c",
+      "role": "immutable author v1 main"
+    },
+    {
+      "key": "SIE126_metadata",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer-audits/selected-initial-excess-margin-2026-10-09/author-metadata-v1.json",
+      "blob_sha": "a6d853951a02ac2991ab0a89e3cfcb7031f9309d",
+      "bytes": 43223,
+      "LF": 757,
+      "sha256": "de403712a0ca4adcb51adf7355917b2d9d5bb347a720cabd9fed6b0fb02f252b",
+      "role": "immutable author v1 source/freezing history"
+    },
+    {
+      "key": "SIE126_v2_main",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer-audits/selected-initial-excess-margin-2026-10-09/author-main-v2.md",
+      "blob_sha": "46622a1acf6be71d0b5254219edbff829ea23896",
+      "bytes": 33545,
+      "LF": 497,
+      "sha256": "8f044f3000d49b739320f4b14a195b8f6c2b1155247857f1c412f682faa3e412",
+      "role": "immutable attribution-only author v2 main"
+    },
+    {
+      "key": "SIE126_v2_metadata",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer-audits/selected-initial-excess-margin-2026-10-09/author-metadata-v2.json",
+      "blob_sha": "f259c2277b99163fa3d64b3e392853240ea24d4b",
+      "bytes": 42158,
+      "LF": 562,
+      "sha256": "020afe84bcba6c49cb4a13976e3fd2bbaf2bae49e1b55a4d6280d4b3593c8ad2",
+      "role": "immutable v2 patch/source ledger"
+    },
+    {
+      "key": "SIE126_review",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer-audits/selected-initial-excess-margin-2026-10-09/review-main.md",
+      "blob_sha": "2b35a6d561155d347dff5e9b0901052268bd48f2",
+      "bytes": 21883,
+      "LF": 188,
+      "sha256": "9e943be8c71b7d61fd2546b21fd0f5016b3b55f92f539d3088aabb233098dc9a",
+      "role": "complete independent root review"
+    },
+    {
+      "key": "SIE126_review_metadata",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer-audits/selected-initial-excess-margin-2026-10-09/review-metadata.json",
+      "blob_sha": "a2a0b08371e1add23faccc406fad167f4bd38067",
+      "bytes": 24528,
+      "LF": 498,
+      "sha256": "c18b03d41967e5af4e9b851de40f10611ad5467a55e1e4146926096b33cbb04c",
+      "role": "complete review companion"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/selected-original-gaussian-scales-and-positive-initial-overlap.md",
+      "bytes": 33886,
+      "LF": 499,
+      "sha256": "3136ec2d478b6c505302ba248d2155c1c9e6a17a13fc4ca183043e4bef2511da",
+      "role": "canonical exact status prefix plus frozen author v2",
+      "blob_sha": "cda7221b3a09f35cf785af12faf4fa9e2b39a30b"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-selected-original-gaussian-scales-and-positive-initial-overlap.md",
+      "blob_sha": "2b35a6d561155d347dff5e9b0901052268bd48f2",
+      "bytes": 21883,
+      "LF": 188,
+      "sha256": "9e943be8c71b7d61fd2546b21fd0f5016b3b55f92f539d3088aabb233098dc9a",
+      "role": "canonical exact complete independent root review"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-selected-initial-excess-margin-2026-10-09.md",
+      "bytes": 7242,
+      "LF": 73,
+      "sha256": "f0d9ade07ed2b1ee1250806f5c854318142142e522fdec508ed6e1b53f5f7757",
+      "role": "research result and continuation report",
+      "blob_sha": "1699f2991aafab5bf484f0227a9fb057567822a8"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/publication-batch125.json",
+      "bytes": 12011,
+      "LF": 233,
+      "sha256": "7db4cd32c9db3035d1a826a95bb9f13cf921be423821ce321a850f9a682c18de",
+      "role": "actual previous publication receipt",
+      "blob_sha": "5671e695c2ee3769f6f75b0c966420d69357490a"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/ENTRY.md",
+      "bytes": 147111,
+      "LF": 384,
+      "sha256": "190c40f44bccb3b34f43bbe46f7d0c616cf944d1cd26339308fb2ed87db48ee7",
+      "role": "pure insertion-only index",
+      "blob_sha": "8366bec215f23df2b1532d2f257ade8641cd7963"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/README.md",
+      "bytes": 380663,
+      "LF": 3180,
+      "sha256": "d0a05506a915b759ff01ca068a98fd289bc45b28b77fc2dbf6d62cd97f4359c1",
+      "role": "pure insertion-only index",
+      "blob_sha": "b2841dfccaa1102d92240ade0aab052586267997"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md",
+      "bytes": 517224,
+      "LF": 5836,
+      "sha256": "677febe17fbae4452ba09efd7306f5a83266de76c37e973a8a23b5e031903a42",
+      "role": "pure insertion-only index",
+      "blob_sha": "1b7ba529d55ead839789b826e4719c45caeead21"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/selected-initial-excess-margin/source-identities.json",
+      "blob_sha": "a82740466ceae4d06fa4da7c42b878220ac7de27",
+      "bytes": 31289,
+      "LF": 612,
+      "sha256": "1941446e51403b3a0f2158a4b1c316628727aea10e7c65d92a4cddb124cc63a1",
+      "role": "complete source/role/result adoption ledger"
+    }
+  ],
+  "self": {
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-selected-initial-excess-margin-publication-2026-10-09.json",
+    "hash_policy": "No circular self hash; actual identity recorded after create/readback and later receipt."
+  },
+  "all_orphan_full_readbacks": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer-audits/selected-initial-excess-margin-2026-10-09/author-main-v1.md",
+      "blob_sha": "7f77374f741d9d3d3fefb09df776b5c28209d470",
+      "bytes": 30554,
+      "LF": 487,
+      "sha256": "3abf7ff1881f937489afbff07d8778d9ec39b82ea9ea3060bafdd06baf39800c",
+      "complete_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer-audits/selected-initial-excess-margin-2026-10-09/author-metadata-v1.json",
+      "blob_sha": "a6d853951a02ac2991ab0a89e3cfcb7031f9309d",
+      "bytes": 43223,
+      "LF": 757,
+      "sha256": "de403712a0ca4adcb51adf7355917b2d9d5bb347a720cabd9fed6b0fb02f252b",
+      "complete_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer-audits/selected-initial-excess-margin-2026-10-09/author-main-v2.md",
+      "blob_sha": "46622a1acf6be71d0b5254219edbff829ea23896",
+      "bytes": 33545,
+      "LF": 497,
+      "sha256": "8f044f3000d49b739320f4b14a195b8f6c2b1155247857f1c412f682faa3e412",
+      "complete_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer-audits/selected-initial-excess-margin-2026-10-09/author-metadata-v2.json",
+      "blob_sha": "f259c2277b99163fa3d64b3e392853240ea24d4b",
+      "bytes": 42158,
+      "LF": 562,
+      "sha256": "020afe84bcba6c49cb4a13976e3fd2bbaf2bae49e1b55a4d6280d4b3593c8ad2",
+      "complete_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer-audits/selected-initial-excess-margin-2026-10-09/review-main.md",
+      "blob_sha": "2b35a6d561155d347dff5e9b0901052268bd48f2",
+      "bytes": 21883,
+      "LF": 188,
+      "sha256": "9e943be8c71b7d61fd2546b21fd0f5016b3b55f92f539d3088aabb233098dc9a",
+      "complete_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer-audits/selected-initial-excess-margin-2026-10-09/review-metadata.json",
+      "blob_sha": "a2a0b08371e1add23faccc406fad167f4bd38067",
+      "bytes": 24528,
+      "LF": 498,
+      "sha256": "c18b03d41967e5af4e9b851de40f10611ad5467a55e1e4146926096b33cbb04c",
+      "complete_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/selected-original-gaussian-scales-and-positive-initial-overlap.md",
+      "blob_sha": "cda7221b3a09f35cf785af12faf4fa9e2b39a30b",
+      "bytes": 33886,
+      "LF": 499,
+      "sha256": "3136ec2d478b6c505302ba248d2155c1c9e6a17a13fc4ca183043e4bef2511da",
+      "complete_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-selected-original-gaussian-scales-and-positive-initial-overlap.md",
+      "blob_sha": "2b35a6d561155d347dff5e9b0901052268bd48f2",
+      "bytes": 21883,
+      "LF": 188,
+      "sha256": "9e943be8c71b7d61fd2546b21fd0f5016b3b55f92f539d3088aabb233098dc9a",
+      "complete_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-selected-initial-excess-margin-2026-10-09.md",
+      "blob_sha": "1699f2991aafab5bf484f0227a9fb057567822a8",
+      "bytes": 7242,
+      "LF": 73,
+      "sha256": "f0d9ade07ed2b1ee1250806f5c854318142142e522fdec508ed6e1b53f5f7757",
+      "complete_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/publication-batch125.json",
+      "blob_sha": "5671e695c2ee3769f6f75b0c966420d69357490a",
+      "bytes": 12011,
+      "LF": 233,
+      "sha256": "7db4cd32c9db3035d1a826a95bb9f13cf921be423821ce321a850f9a682c18de",
+      "complete_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/ENTRY.md",
+      "blob_sha": "8366bec215f23df2b1532d2f257ade8641cd7963",
+      "bytes": 147111,
+      "LF": 384,
+      "sha256": "190c40f44bccb3b34f43bbe46f7d0c616cf944d1cd26339308fb2ed87db48ee7",
+      "complete_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/README.md",
+      "blob_sha": "b2841dfccaa1102d92240ade0aab052586267997",
+      "bytes": 380663,
+      "LF": 3180,
+      "sha256": "d0a05506a915b759ff01ca068a98fd289bc45b28b77fc2dbf6d62cd97f4359c1",
+      "complete_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md",
+      "blob_sha": "1b7ba529d55ead839789b826e4719c45caeead21",
+      "bytes": 517224,
+      "LF": 5836,
+      "sha256": "677febe17fbae4452ba09efd7306f5a83266de76c37e973a8a23b5e031903a42",
+      "complete_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/selected-initial-excess-margin/source-identities.json",
+      "blob_sha": "a82740466ceae4d06fa4da7c42b878220ac7de27",
+      "bytes": 31289,
+      "LF": 612,
+      "sha256": "1941446e51403b3a0f2158a4b1c316628727aea10e7c65d92a4cddb124cc63a1",
+      "complete_body_equal": true
+    }
+  ],
+  "source_scope": {
+    "ledger": "input/selected-initial-excess-margin/source-identities.json",
+    "root_content_reading": {
+      "author_v1_full_LF": 1244,
+      "author_v2_full_LF": 1059,
+      "review_pair_full_LF": 686,
+      "direct_sources_full_LF": 3280,
+      "dedup_sources_full_LF": 768,
+      "v2_exact_full_inverse": {
+        "actual_utc": "2026-10-09 13:25:40 UTC",
+        "whole_v2_semantic_read_LF": 1059,
+        "main_blob": "46622a1acf6be71d0b5254219edbff829ea23896",
+        "metadata_blob": "f259c2277b99163fa3d64b3e392853240ea24d4b",
+        "forward_entire_string_exact": true,
+        "inverse_entire_string_exact": true,
+        "five_unique_substitutions": [
+          {
+            "id": "V2-header",
+            "original_code_unit_offset": 83,
+            "original_UTF8_byte_offset": 83,
+            "old_sha256": "4a8ac0e414eb3a5aa9ce89639de146ee71307ea98c692dff3a5d48b499a7a73e",
+            "new_sha256": "bd402a8d46aa2e05370eb40fae5e9aa87fa7a0a78b0032de3f5fb568152ea4e3"
+          },
+          {
+            "id": "A1-prior-credit-and-law-scope",
+            "original_code_unit_offset": 24490,
+            "original_UTF8_byte_offset": 24492,
+            "old_sha256": "8e8804e467014a778d2273b09ee3919bedfa020936a69e208b41e87e1b83b154",
+            "new_sha256": "cbfe34ffeb79495169116d19a34d359d64e0c7b6791f0ee88c56c1820150df02"
+          },
+          {
+            "id": "A1-actual-reading-and-review-history",
+            "original_code_unit_offset": 25861,
+            "original_UTF8_byte_offset": 25863,
+            "old_sha256": "bec9c0c4b4890e4873c4f2a7c28a9ee2958eaad7337ce95814f043ea187b8896",
+            "new_sha256": "18c353a36ff8ca9054808da49e24c1abb0a1ad60b4ab6a80574ef1b598114705"
+          },
+          {
+            "id": "A1-ledger-and-review-status",
+            "original_code_unit_offset": 26882,
+            "original_UTF8_byte_offset": 26884,
+            "old_sha256": "833fda586344d29e70d5a9934aa66f217e1dc1cac07af573c66e47acd0c652bb",
+            "new_sha256": "70093d1a255b2d1ca2b5642687686de15729ba07a27795828db8a3ce1e701536"
+          },
+          {
+            "id": "A1-four-fixed-reference-links",
+            "original_code_unit_offset": 30056,
+            "original_UTF8_byte_offset": 30058,
+            "old_sha256": "10366d4b1bd1ded3f73386b68230b1946cd6c73317d59a97cf8759380495af80",
+            "new_sha256": "d68f71a58ac4e5bef0d6195527f22ca5d1bbe98185935448ca1ccc6cd8500706"
+          }
+        ],
+        "protected_body": {
+          "bytes": 23482,
+          "LF": 447,
+          "sha256": "ddf223b92eba5bdbb2bcc266793ba7a6610f5c6b5ffdc5318d7cd7b2ed19a234",
+          "entire_string_exact": true
+        },
+        "display_blocks": 42,
+        "numbered_tags": 38,
+        "math_corrections": 0,
+        "attribution_A1": "resolved after full source and v2 semantic reading",
+        "independent_review_count_for_complete_SIE": 1
+      },
+      "review_pair_completion": {
+        "actual_completion_utc": "2026-10-09 13:27:33 UTC",
+        "review_main_create": "2026-10-09 13:26:32 UTC",
+        "pair_freeze": "2026-10-09 13:27:23 UTC",
+        "actual_whole_pair_readback": "2026-10-09 13:27:24 UTC",
+        "main_LF": 188,
+        "metadata_LF": 498,
+        "whole_pair_LF": 686,
+        "whole_pair_bytes": 46411,
+        "complete_main_and_metadata_displayed_after_pair": true,
+        "verdict": "PASS; attribution A1 resolved; zero mathematical corrections; zero unresolved; one complete root nonauthor vote"
+      },
+      "author_ack": {
+        "author": "/root/tgt_independent_review",
+        "reported_actual_pair_fetch_utc": "2026-10-09 13:28:03 UTC",
+        "reported_complete_semantic_read_utc": "2026-10-09 13:28:29 UTC",
+        "review_main": "2b35a6d561155d347dff5e9b0901052268bd48f2",
+        "review_metadata": "a2a0b08371e1add23faccc406fad167f4bd38067",
+        "full_LF": 686,
+        "all_author_objects_unchanged": true,
+        "accepted": "PASS; A1 resolved; math corrections0; unresolved0; one complete root nonauthor review; no extra votes"
+      },
+      "new_complete_independent_root_review_votes": 1,
+      "new_ancestor_votes": 0,
+      "canonical_prefix_whole_read": true,
+      "canonical_whole_author_exact_inverse": true,
+      "index_insertions_whole_read": true,
+      "old_index_bodies_preserved_by_exact_inverse": true,
+      "AGENTS_whole_LF": 30,
+      "new_GN_FKM_scope": "Only complete new navigation insertion; not new full proof intake or adopted mathematical premise.",
+      "ledger_full_LF": 612,
+      "report_full_LF": 73
+    },
+    "original_goal": "OPEN"
+  },
+  "actual_prior_events": {
+    "previous_publication": {
+      "commit": "adb560e9319e3dd451c24187cd8e14757efb0d3d",
+      "parent": "dc7add036307a15c3763c9aebf2e491e6cc3dc23",
+      "tree": "b2f5bf945fd63ff03847a0c6a312e7f1be9faea8",
+      "tree_entries": 13763,
+      "truncated": false,
+      "declared_files": 14,
+      "complete_body_bytes": 1272112,
+      "full_readbacks": [
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer-audits/separated-source-windows-original-prefix-2026-10-09/separated-source-windows-and-original-prefix-loss.md",
+          "blob_sha": "7dc7db450fe86f75bd933d565a393209ccf49197",
+          "bytes": 27507,
+          "LF": 289,
+          "sha256": "c4e32808ec703acedc381cb1e7c8d3cf73eed2abf70a0d2af7e3db97ab6cecf6",
+          "complete_body_equal": true
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer-audits/separated-source-windows-original-prefix-2026-10-09/source-and-freeze.json",
+          "blob_sha": "0dad7dffe3626920d6804ef4558597c46febb21d",
+          "bytes": 30994,
+          "LF": 794,
+          "sha256": "0f6f7886b05eba979a190e060adec8624cfaf9fd029314d5a1420303c2a45c8a",
+          "complete_body_equal": true
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer-audits/separated-source-windows-original-prefix-2026-10-09/review.md",
+          "blob_sha": "852163661391ed040331ae8a614edca524c2e068",
+          "bytes": 19351,
+          "LF": 119,
+          "sha256": "14ce58f9b9df9e39cd6782107b36584969d2738fadd926a7f4c71a276628737a",
+          "complete_body_equal": true
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer-audits/separated-source-windows-original-prefix-2026-10-09/review-source-and-freeze.json",
+          "blob_sha": "04267ae9e5c11525b6cba970b629f3cc3746a5f5",
+          "bytes": 22535,
+          "LF": 549,
+          "sha256": "6678a5923ec87a9eff2b5e7b3c393132fe5e739e42bedb65e1cdb5e7d904d3bd",
+          "complete_body_equal": true
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/separated-source-windows-and-original-prefix-loss.md",
+          "blob_sha": "3a866099cf62024fb2ce6cdb4cae122b7dd7f97d",
+          "bytes": 28540,
+          "LF": 293,
+          "sha256": "d1b5bd8070d221b5c2f8b2be2af42dea2f84005d4fd060f7f5457bcfd22b0db2",
+          "complete_body_equal": true
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-separated-source-windows-and-original-prefix-loss.md",
+          "blob_sha": "852163661391ed040331ae8a614edca524c2e068",
+          "bytes": 19351,
+          "LF": 119,
+          "sha256": "14ce58f9b9df9e39cd6782107b36584969d2738fadd926a7f4c71a276628737a",
+          "complete_body_equal": true
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-separated-source-windows-2026-10-09.md",
+          "blob_sha": "17f13e10bff0fdfb7d213cf5bad866b9c414a932",
+          "bytes": 8370,
+          "LF": 81,
+          "sha256": "9fe816ee6245adfea6d891fdf0c9ceedd698de3c95d5c2abb7cded38d25403c0",
+          "complete_body_equal": true
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/separated-source-windows-original-prefix/source-identities.json",
+          "blob_sha": "25ea80816cf05eb9a552244591c01b9377757621",
+          "bytes": 22840,
+          "LF": 453,
+          "sha256": "d453225c026fe68525d7d2a5ab863c1b4d478c912960c2d4b91cc71ed7407744",
+          "complete_body_equal": true
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/publication-batch124.json",
+          "blob_sha": "e4465348e02410000d2f27071ca3192108bedfa1",
+          "bytes": 11252,
+          "LF": 217,
+          "sha256": "12286444503283830fb8aff8b0ed14edd8dd0bb95967312885ac980caf6220ec",
+          "complete_body_equal": true
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/forum-capped-terminal-natural-fk-2026-10-09.json",
+          "blob_sha": "d47d7b23e890b3a2a8a26d0d9622030c18cd002f",
+          "bytes": 8049,
+          "LF": 57,
+          "sha256": "b64ec72bbc7e2d0cced6566e0b1aeb9c68d52aacc1ac7e1f2e1e3702c5c944eb",
+          "complete_body_equal": true
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/ENTRY.md",
+          "blob_sha": "79c424e788cf1fa00d150695275baef3eb6f8471",
+          "bytes": 142882,
+          "LF": 376,
+          "sha256": "8b0e01d3f4599125e92f96a67a30ff18c2fcafabc547aedd11b7f364a2b72d99",
+          "complete_body_equal": true
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/README.md",
+          "blob_sha": "deba9f59f68d18e9a6d25a0cf3f07f1351ae8b45",
+          "bytes": 372627,
+          "LF": 3142,
+          "sha256": "68eaaea87bddb3bf1df9da25cf064379ad2507ec8128b3473c56c3fa5a8660c3",
+          "complete_body_equal": true
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md",
+          "blob_sha": "38f1ccc4376b5db394cda2d90da29e37cd82649c",
+          "bytes": 509136,
+          "LF": 5798,
+          "sha256": "f408568c12ab8f3a23490f80aaa1c296c1655184dea3895a13acba5422a825c6",
+          "complete_body_equal": true
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-separated-source-windows-publication-2026-10-09.json",
+          "blob_sha": "8ce58e79d0c8aa9dfc9bf35b67170cf883db4b89",
+          "bytes": 48678,
+          "LF": 909,
+          "sha256": "8380fff39e366b364f258bf14229216ba79f19abbb6ffd9ee8873091d2694171",
+          "complete_body_equal": true
+        }
+      ],
+      "main_observed": "adb560e9319e3dd451c24187cd8e14757efb0d3d",
+      "actual_CAS_utc": "2026-10-09 12:17:59 UTC",
+      "actual_verification_utc": "2026-10-09 12:18:12 UTC",
+      "all_declared_bodies_equal": true,
+      "sole_parent_verified": true,
+      "complete_tree_exact": true,
+      "actual_tree_completion": {
+        "kind": "Complete assembly of actual SHA-bound subtrees",
+        "single_full_recursive_root_response": false,
+        "root_immediate_children_actually_fetched": true,
+        "all_descendants_covered": true,
+        "complete_entries": 13763,
+        "source_objects": [
+          {
+            "prefix": "",
+            "sha": "b2f5bf945fd63ff03847a0c6a312e7f1be9faea8",
+            "method": "actual complete nonrecursive children",
+            "entry_count": 9,
+            "truncated": false
+          },
+          {
+            "prefix": "lesson",
+            "sha": "af9828721138babe48236b93c04a0db18c87068a",
+            "method": "complete SHA-addressed subtree reuse",
+            "entry_count": 3,
+            "source_root": "283ff39e8690c0d61ec0455054208c90baa3a49b",
+            "source_prefix": "lesson",
+            "source_method": "subtree of actual whole recursive response"
+          },
+          {
+            "prefix": "research",
+            "sha": "9c81c9756c1f7e58553880511ba306d72b0552cb",
+            "method": "complete SHA-addressed subtree reuse",
+            "entry_count": 13746,
+            "source_root": "b2f5bf945fd63ff03847a0c6a312e7f1be9faea8",
+            "source_prefix": "research",
+            "source_method": "subtree of previous complete SHA-bound assembly"
+          },
+          {
+            "prefix": "sidecar",
+            "sha": "5bfad2b3f8e483b6b173d8aaff19597e84626f15",
+            "method": "complete SHA-addressed subtree reuse",
+            "entry_count": 1,
+            "source_root": "283ff39e8690c0d61ec0455054208c90baa3a49b",
+            "source_prefix": "sidecar",
+            "source_method": "subtree of actual whole recursive response"
+          },
+          {
+            "prefix": "template",
+            "sha": "ef28aee7a5a1ff5e5e56daf7fbeec22738258f90",
+            "method": "complete SHA-addressed subtree reuse",
+            "entry_count": 2,
+            "source_root": "283ff39e8690c0d61ec0455054208c90baa3a49b",
+            "source_prefix": "template",
+            "source_method": "subtree of actual whole recursive response"
+          },
+          {
+            "prefix": "workflow",
+            "sha": "0e212356561ecfb66b14cf50bccfa4d00710ebeb",
+            "method": "complete SHA-addressed subtree reuse",
+            "entry_count": 2,
+            "source_root": "283ff39e8690c0d61ec0455054208c90baa3a49b",
+            "source_prefix": "workflow",
+            "source_method": "subtree of actual whole recursive response"
+          }
+        ],
+        "actual_complete_utc": "2026-10-09 12:18:09 UTC",
+        "note": "truncated=false denotes the verified complete assembled tree, not a claim that one root-recursive transport returned successfully. Every reused subtree is bound by its actual Git SHA in a retained complete tree."
+      },
+      "all_undeclared_leaves_preserved": 12591,
+      "leaf_delta": [
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/ENTRY.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/README.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/forum-capped-terminal-natural-fk-2026-10-09.json",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer-audits/separated-source-windows-original-prefix-2026-10-09/review-source-and-freeze.json",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer-audits/separated-source-windows-original-prefix-2026-10-09/review.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer-audits/separated-source-windows-original-prefix-2026-10-09/separated-source-windows-and-original-prefix-loss.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer-audits/separated-source-windows-original-prefix-2026-10-09/source-and-freeze.json",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/publication-batch124.json",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/separated-source-windows-original-prefix/source-identities.json",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-separated-source-windows-2026-10-09.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-separated-source-windows-publication-2026-10-09.json",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-separated-source-windows-and-original-prefix-loss.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/separated-source-windows-and-original-prefix-loss.md"
+      ]
+    },
+    "previous_receipt": {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/publication-batch125.json",
+      "blob_sha": "5671e695c2ee3769f6f75b0c966420d69357490a",
+      "actual_full_readback_utc": "2026-10-09 12:19:40 UTC"
+    }
+  },
+  "concurrent_preservation": {
+    "preparation_base": "943d419ec70e758dc5f242df1253c98b0af39d6c",
+    "fresh_parent": "943d419ec70e758dc5f242df1253c98b0af39d6c",
+    "comparison_status": "identical",
+    "ahead_by": 0,
+    "commits": [],
+    "indices": [],
+    "applicable_instruction_leaves": [
+      {
+        "path": "AGENTS.md",
+        "sha": "a25aef365903faa0f4faed1f8b6255385620b25d",
+        "unchanged": true
+      }
+    ],
+    "full_tree_not_compare_filelist_is_preservation_authority": true,
+    "actual_base_tree_completion": {
+      "kind": "Complete assembly of actual SHA-bound subtrees",
+      "single_full_recursive_root_response": false,
+      "root_immediate_children_actually_fetched": true,
+      "all_descendants_covered": true,
+      "complete_entries": 14506,
+      "source_objects": [
+        {
+          "prefix": "",
+          "sha": "13d6364e4ec88771ff85ded72313ab92acdc1c86",
+          "method": "actual complete nonrecursive children",
+          "entry_count": 9,
+          "truncated": false
+        },
+        {
+          "prefix": "lesson",
+          "sha": "af9828721138babe48236b93c04a0db18c87068a",
+          "method": "complete SHA-addressed subtree reuse",
+          "entry_count": 3,
+          "source_root": "283ff39e8690c0d61ec0455054208c90baa3a49b",
+          "source_prefix": "lesson",
+          "source_method": "subtree of actual whole recursive response"
+        },
+        {
+          "prefix": "research",
+          "sha": "2d195639bf6e830852cc12f5649334168989a4fb",
+          "method": "complete SHA-addressed subtree reuse",
+          "entry_count": 14489,
+          "source_root": "13d6364e4ec88771ff85ded72313ab92acdc1c86",
+          "source_prefix": "research",
+          "source_method": "subtree of previous complete SHA-bound assembly"
+        },
+        {
+          "prefix": "sidecar",
+          "sha": "5bfad2b3f8e483b6b173d8aaff19597e84626f15",
+          "method": "complete SHA-addressed subtree reuse",
+          "entry_count": 1,
+          "source_root": "283ff39e8690c0d61ec0455054208c90baa3a49b",
+          "source_prefix": "sidecar",
+          "source_method": "subtree of actual whole recursive response"
+        },
+        {
+          "prefix": "template",
+          "sha": "ef28aee7a5a1ff5e5e56daf7fbeec22738258f90",
+          "method": "complete SHA-addressed subtree reuse",
+          "entry_count": 2,
+          "source_root": "283ff39e8690c0d61ec0455054208c90baa3a49b",
+          "source_prefix": "template",
+          "source_method": "subtree of actual whole recursive response"
+        },
+        {
+          "prefix": "workflow",
+          "sha": "0e212356561ecfb66b14cf50bccfa4d00710ebeb",
+          "method": "complete SHA-addressed subtree reuse",
+          "entry_count": 2,
+          "source_root": "283ff39e8690c0d61ec0455054208c90baa3a49b",
+          "source_prefix": "workflow",
+          "source_method": "subtree of actual whole recursive response"
+        }
+      ],
+      "actual_complete_utc": "2026-10-09 13:32:57 UTC",
+      "note": "truncated=false denotes the verified complete assembled tree, not a claim that one root-recursive transport returned successfully. Every reused subtree is bound by its actual Git SHA in a retained complete tree."
+    }
+  },
+  "execution": {
+    "root_helper_sha256": "729d993be0f891ca91d88906e95ef36128ec4e4b71d64c399f07ef703fe2fe34",
+    "root_publication_driver_identity": {
+      "bytes": 9600,
+      "LF": 55,
+      "sha256": "1123d2e92c369b84d668b8145983e8538be9f8257b277df3509f7d033a1e9e8b"
+    },
+    "root_complete_tree_reader_identity": {
+      "bytes": 4226,
+      "LF": 26,
+      "sha256": "c8098930d4d288380a1160e3f2cf2bef72d40f3b90a6e76652c55a459ba4d1f1"
+    },
+    "root_tree_reader_calibration": {
+      "actual_utc": "2026-10-09 09:53:24 UTC",
+      "actual_prior_full_tree": "283ff39e8690c0d61ec0455054208c90baa3a49b",
+      "entries": 11940,
+      "each_path_sha_mode_type_size_equal": true,
+      "assembled_complete": true,
+      "root_direct_children_read": true
+    },
+    "identity_text_tree_operations_only": true,
+    "received_helpers_run": false,
+    "mathematical_programs_run": false,
+    "AGENTS2_read": false
+  },
+  "publication_status": "Prepared for nonforce expected-parent CAS. Future ref movement and immutable published-body verification are not claimed in this precommit object."
+}
