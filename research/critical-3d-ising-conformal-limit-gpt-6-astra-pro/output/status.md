@@ -129,7 +129,7 @@ Current obligations, source qualifications, claim dependencies and route decisio
 
 Same original critical full-Gaussian four-mark NS experiment, actual query-deleted graph and original T pre-separation observation. Stop the observation at the first matched projected-source prefix with L2>M, M>1. Proper first/second likelihoods give a small entire first-source censoring mass. The retained response keeps the original mark Lp bound and a newly proved logarithmic history obligation only on exactly IP-H. Fixed M=2 and actual detour D=ceil(1/delta) pay the retained matched/vacuum union by O(1). No uncensored KL-tail estimate or unmatched/long-detour upper bound.
 
-[Proof](../work/ns-matched-likelihood-censoring.md) | [Source record](../input/sources/ns-matched-likelihood-censoring.json). written derivation prepared for publication; complete independent nonauthor review of exact frozen bytes. No mathematical program or original O1-O5 closure.
+[Proof](../work/ns-matched-likelihood-censoring.md) | [Source record](../input/sources/ns-matched-likelihood-censoring.json). published written derivation; complete independent nonauthor review of exact frozen bytes. No mathematical program or original O1-O5 closure.
 
 ### Original NS source-free-side query information payment
 
