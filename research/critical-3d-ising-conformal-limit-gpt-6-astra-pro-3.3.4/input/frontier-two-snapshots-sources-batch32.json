@@ -1,0 +1,808 @@
+{
+  "schema": "ising334-batch32-two-fixed-snapshots-report-intake-v1",
+  "unit": "Ising 3.3.4",
+  "reader": "audit_native",
+  "status": "Complete report-only intake; final freeze separate",
+  "snapshots": [
+    {
+      "ref": "7e6c69c879c6cf048e31eec68dd1c499d5bdc9c4",
+      "tree": "0f520b94ad48dd22af5a2748832fc0ab6e54d806",
+      "leaves": 8544,
+      "truncated": false,
+      "cache": {
+        "path": "/workspace/scratch/8e5a123ef71e/batch31-intake.json",
+        "bytes": 3631117,
+        "LF": 72901,
+        "CR": 0,
+        "git_blob": "2d67c0c723e00655e555597178356449b1c29099",
+        "sha256": "7a760b216598d20793795cb7dfbaf35c87bbc8338a1172ca9a727e8c5c4e8a60"
+      }
+    },
+    {
+      "ref": "f1962cff019115327c5b15b6c66a61e1ec49a50a",
+      "tree": "18d1fdfba8336544ff687f072aed387892798e28",
+      "leaves": 8687,
+      "truncated": false,
+      "cache": {
+        "path": "/workspace/scratch/8e5a123ef71e/batch31-live-observation-0533.json",
+        "bytes": 3687825,
+        "LF": 74066,
+        "CR": 0,
+        "git_blob": "bb6185cdf180dea1aa9755356df3f8101d5dca08",
+        "sha256": "5691002c1bb86d13cdb323f531b74f63e0e90c9469d61a60edc13f303b2c1524"
+      }
+    },
+    {
+      "ref": "d644833256279f9ba6697932b6be90ba5f07629c",
+      "tree": "8db5765a5467eb590fdfb7952cd76c312fb90f82",
+      "leaves": 8991,
+      "truncated": false,
+      "cache": {
+        "path": "/workspace/scratch/8e5a123ef71e/batch31-prepublication-intake.json",
+        "bytes": 3834777,
+        "LF": 76785,
+        "CR": 0,
+        "git_blob": "76d2a3646343812073c2d660aa45fba538421ec0",
+        "sha256": "4f52d79bc5618c3f59b90ace9727f8e3f567ff8ffa79e88311f8ad1f3aa4065a"
+      }
+    }
+  ],
+  "selection_scope": {
+    "all_units_metadata": [
+      "critical-3d-ising-conformal-limit",
+      "critical-3d-ising-conformal-limit-2",
+      "critical-3d-ising-conformal-limit-defect",
+      "critical-3d-ising-conformal-limit-gpt-6-astra-pro",
+      "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10",
+      "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2",
+      "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3",
+      "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4",
+      "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5",
+      "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6",
+      "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7",
+      "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8",
+      "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9"
+    ],
+    "other_units": 12,
+    "rule": "New canonical direct output/*.md research reports only; excludes archives/input mirrors and metadata receipts, probes, manifest and modified cumulative status/navigation. All selected reports read completely.",
+    "first_wave": {
+      "reports": 7,
+      "bytes": 151668,
+      "LF": 2570
+    },
+    "second_wave": {
+      "reports": 1,
+      "bytes": 23967,
+      "LF": 335
+    }
+  },
+  "comparisons": [
+    {
+      "from_ref": "7e6c69c879c6cf048e31eec68dd1c499d5bdc9c4",
+      "to_ref": "f1962cff019115327c5b15b6c66a61e1ec49a50a",
+      "changed": 168,
+      "new": 143,
+      "modified": 25,
+      "deleted": 0,
+      "changed_unit_counts": {
+        "critical-3d-ising-conformal-limit-gpt-6-astra-pro": 16,
+        "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10": 20,
+        "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2": 13,
+        "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3": 14,
+        "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6": 34,
+        "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7": 26,
+        "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8": 21,
+        "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9": 24
+      },
+      "own_614_exact": true,
+      "changed_output_metadata": [
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/output/batch-08.md",
+          "change": "new",
+          "git_blob": "744b87a8332a0f9befa86d440b06c7e4bacba015",
+          "bytes": 15366,
+          "selection": "new canonical report, full read"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/output/publication-batch-08.json",
+          "change": "new",
+          "git_blob": "d8442592289e4415391fdd990bcfa2b06b8edd7f",
+          "bytes": 8975,
+          "selection": "metadata-only exclusion: receipt/manifest/probe or modified cumulative navigation; no body reading claimed"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/output/status.md",
+          "change": "modified",
+          "git_blob": "c15cf37118f4c7c9ec582abc004edd5d27b45269",
+          "bytes": 374365,
+          "selection": "metadata-only exclusion: receipt/manifest/probe or modified cumulative navigation; no body reading claimed"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-squared-source-odd-allocation-2026-10-09.md",
+          "change": "new",
+          "git_blob": "5e32b5e97d36b8b468e34aef3038484944a0c5ae",
+          "bytes": 13788,
+          "selection": "new canonical report, full read"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md",
+          "change": "modified",
+          "git_blob": "7ac37b9a94bd1a95cecde9dc2b91c47705b6a4fc",
+          "bytes": 459339,
+          "selection": "metadata-only exclusion: receipt/manifest/probe or modified cumulative navigation; no body reading claimed"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/output/batch-14.md",
+          "change": "new",
+          "git_blob": "693acf847b103eb7f36d058a1621b24032cc70f5",
+          "bytes": 21513,
+          "selection": "new canonical report, full read"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/output/continuation.md",
+          "change": "modified",
+          "git_blob": "23870bb0d03aca5d477c518d79ee1f3344a16429",
+          "bytes": 44689,
+          "selection": "metadata-only exclusion: receipt/manifest/probe or modified cumulative navigation; no body reading claimed"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/output/publication.md",
+          "change": "modified",
+          "git_blob": "2d4cf7e01749a62b5388682acd4824029135c92e",
+          "bytes": 21580,
+          "selection": "metadata-only exclusion: receipt/manifest/probe or modified cumulative navigation; no body reading claimed"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/output/status.md",
+          "change": "modified",
+          "git_blob": "53b10e63fba141f1b820ea6e3955f76a6b6f6cde",
+          "bytes": 52367,
+          "selection": "metadata-only exclusion: receipt/manifest/probe or modified cumulative navigation; no body reading claimed"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/batch-007.md",
+          "change": "new",
+          "git_blob": "b4aa54822f1c21f377e6ecbb4f63bb2860978b2d",
+          "bytes": 36590,
+          "selection": "new canonical report, full read"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/manifest-007.json",
+          "change": "new",
+          "git_blob": "9df8e1e689699d0915e989e9b530396467a2014c",
+          "bytes": 39226,
+          "selection": "metadata-only exclusion: receipt/manifest/probe or modified cumulative navigation; no body reading claimed"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/output/batch-07.md",
+          "change": "new",
+          "git_blob": "c85f37678a3b7ca8b7026b6ca52a58a336955850",
+          "bytes": 25621,
+          "selection": "new canonical report, full read"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/output/batch-08.md",
+          "change": "new",
+          "git_blob": "6eace70720c482fccd1dfc7bca3132299786da3e",
+          "bytes": 22680,
+          "selection": "new canonical report, full read"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/output/six-source-coefficient-probe.json",
+          "change": "new",
+          "git_blob": "3be02d58f0848c1cbc0f65c221b3bf62cfdcec75",
+          "bytes": 411,
+          "selection": "metadata-only exclusion: receipt/manifest/probe or modified cumulative navigation; no body reading claimed"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-original-trial-and-source-costs-2026-10-09.json",
+          "change": "new",
+          "git_blob": "48e73c01e62e253df43d087ce531a02bf67d6472",
+          "bytes": 10710,
+          "selection": "metadata-only exclusion: receipt/manifest/probe or modified cumulative navigation; no body reading claimed"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-original-trial-and-source-costs-2026-10-09.md",
+          "change": "new",
+          "git_blob": "5ad719891cc98a10da2630500b0375dcac620edf",
+          "bytes": 16110,
+          "selection": "new canonical report, full read"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/status.md",
+          "change": "modified",
+          "git_blob": "4fa72e3defe22f9ce386673b01bce872586635ac",
+          "bytes": 127003,
+          "selection": "metadata-only exclusion: receipt/manifest/probe or modified cumulative navigation; no body reading claimed"
+        }
+      ]
+    },
+    {
+      "from_ref": "f1962cff019115327c5b15b6c66a61e1ec49a50a",
+      "to_ref": "d644833256279f9ba6697932b6be90ba5f07629c",
+      "changed": 308,
+      "new": 304,
+      "modified": 4,
+      "deleted": 0,
+      "changed_unit_counts": {
+        "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2": 2,
+        "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3": 306
+      },
+      "own_614_exact": true,
+      "changed_output_metadata": [
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/output/batch84-publication.json",
+          "change": "new",
+          "git_blob": "a7b5cebcfa84e2560150affd937e5658bda6e1f7",
+          "bytes": 120339,
+          "selection": "metadata-only exclusion: receipt/manifest/probe or modified cumulative navigation; no body reading claimed"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-native-occupation-finite-fault-2026-10-09.md",
+          "change": "new",
+          "git_blob": "76ff5aa0f29514ce923429fcd69ce8af5f6a9e11",
+          "bytes": 23967,
+          "selection": "new canonical report, full read"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md",
+          "change": "modified",
+          "git_blob": "9e930d645b8c543184aadd8d2e4327854c4785fe",
+          "bytes": 461519,
+          "selection": "metadata-only exclusion: receipt/manifest/probe or modified cumulative navigation; no body reading claimed"
+        }
+      ]
+    },
+    {
+      "from_ref": "7e6c69c879c6cf048e31eec68dd1c499d5bdc9c4",
+      "to_ref": "d644833256279f9ba6697932b6be90ba5f07629c",
+      "changed": 472,
+      "new": 447,
+      "modified": 25,
+      "deleted": 0,
+      "changed_unit_counts": {
+        "critical-3d-ising-conformal-limit-gpt-6-astra-pro": 16,
+        "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10": 20,
+        "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2": 14,
+        "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3": 317,
+        "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6": 34,
+        "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7": 26,
+        "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8": 21,
+        "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9": 24
+      },
+      "own_614_exact": true,
+      "changed_output_metadata": [
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/output/batch-08.md",
+          "change": "new",
+          "git_blob": "744b87a8332a0f9befa86d440b06c7e4bacba015",
+          "bytes": 15366,
+          "selection": "new canonical report, full read"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/output/publication-batch-08.json",
+          "change": "new",
+          "git_blob": "d8442592289e4415391fdd990bcfa2b06b8edd7f",
+          "bytes": 8975,
+          "selection": "metadata-only exclusion: receipt/manifest/probe or modified cumulative navigation; no body reading claimed"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/output/batch84-publication.json",
+          "change": "new",
+          "git_blob": "a7b5cebcfa84e2560150affd937e5658bda6e1f7",
+          "bytes": 120339,
+          "selection": "metadata-only exclusion: receipt/manifest/probe or modified cumulative navigation; no body reading claimed"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/output/status.md",
+          "change": "modified",
+          "git_blob": "c15cf37118f4c7c9ec582abc004edd5d27b45269",
+          "bytes": 374365,
+          "selection": "metadata-only exclusion: receipt/manifest/probe or modified cumulative navigation; no body reading claimed"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-native-occupation-finite-fault-2026-10-09.md",
+          "change": "new",
+          "git_blob": "76ff5aa0f29514ce923429fcd69ce8af5f6a9e11",
+          "bytes": 23967,
+          "selection": "new canonical report, full read"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-squared-source-odd-allocation-2026-10-09.md",
+          "change": "new",
+          "git_blob": "5e32b5e97d36b8b468e34aef3038484944a0c5ae",
+          "bytes": 13788,
+          "selection": "new canonical report, full read"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md",
+          "change": "modified",
+          "git_blob": "9e930d645b8c543184aadd8d2e4327854c4785fe",
+          "bytes": 461519,
+          "selection": "metadata-only exclusion: receipt/manifest/probe or modified cumulative navigation; no body reading claimed"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/output/batch-14.md",
+          "change": "new",
+          "git_blob": "693acf847b103eb7f36d058a1621b24032cc70f5",
+          "bytes": 21513,
+          "selection": "new canonical report, full read"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/output/continuation.md",
+          "change": "modified",
+          "git_blob": "23870bb0d03aca5d477c518d79ee1f3344a16429",
+          "bytes": 44689,
+          "selection": "metadata-only exclusion: receipt/manifest/probe or modified cumulative navigation; no body reading claimed"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/output/publication.md",
+          "change": "modified",
+          "git_blob": "2d4cf7e01749a62b5388682acd4824029135c92e",
+          "bytes": 21580,
+          "selection": "metadata-only exclusion: receipt/manifest/probe or modified cumulative navigation; no body reading claimed"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/output/status.md",
+          "change": "modified",
+          "git_blob": "53b10e63fba141f1b820ea6e3955f76a6b6f6cde",
+          "bytes": 52367,
+          "selection": "metadata-only exclusion: receipt/manifest/probe or modified cumulative navigation; no body reading claimed"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/batch-007.md",
+          "change": "new",
+          "git_blob": "b4aa54822f1c21f377e6ecbb4f63bb2860978b2d",
+          "bytes": 36590,
+          "selection": "new canonical report, full read"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/manifest-007.json",
+          "change": "new",
+          "git_blob": "9df8e1e689699d0915e989e9b530396467a2014c",
+          "bytes": 39226,
+          "selection": "metadata-only exclusion: receipt/manifest/probe or modified cumulative navigation; no body reading claimed"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/output/batch-07.md",
+          "change": "new",
+          "git_blob": "c85f37678a3b7ca8b7026b6ca52a58a336955850",
+          "bytes": 25621,
+          "selection": "new canonical report, full read"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/output/batch-08.md",
+          "change": "new",
+          "git_blob": "6eace70720c482fccd1dfc7bca3132299786da3e",
+          "bytes": 22680,
+          "selection": "new canonical report, full read"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/output/six-source-coefficient-probe.json",
+          "change": "new",
+          "git_blob": "3be02d58f0848c1cbc0f65c221b3bf62cfdcec75",
+          "bytes": 411,
+          "selection": "metadata-only exclusion: receipt/manifest/probe or modified cumulative navigation; no body reading claimed"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-original-trial-and-source-costs-2026-10-09.json",
+          "change": "new",
+          "git_blob": "48e73c01e62e253df43d087ce531a02bf67d6472",
+          "bytes": 10710,
+          "selection": "metadata-only exclusion: receipt/manifest/probe or modified cumulative navigation; no body reading claimed"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-original-trial-and-source-costs-2026-10-09.md",
+          "change": "new",
+          "git_blob": "5ad719891cc98a10da2630500b0375dcac620edf",
+          "bytes": 16110,
+          "selection": "new canonical report, full read"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/status.md",
+          "change": "modified",
+          "git_blob": "4fa72e3defe22f9ce386673b01bce872586635ac",
+          "bytes": 127003,
+          "selection": "metadata-only exclusion: receipt/manifest/probe or modified cumulative navigation; no body reading claimed"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "key": "F331",
+      "unit": "Ising 3.3.1",
+      "repository": "ACACIA0047/ising-model",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-original-trial-and-source-costs-2026-10-09.md",
+      "ref": "f1962cff019115327c5b15b6c66a61e1ec49a50a",
+      "tree": "18d1fdfba8336544ff687f072aed387892798e28",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/f1962cff019115327c5b15b6c66a61e1ec49a50a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-original-trial-and-source-costs-2026-10-09.md",
+      "local_path": "/workspace/scratch/8e5a123ef71e/batch32-frontier-native-331-f196.md",
+      "bytes": 16110,
+      "LF": 241,
+      "CR": 0,
+      "git_blob": "5ad719891cc98a10da2630500b0375dcac620edf",
+      "sha256": "588474d1c3f2da2779c349a87e22e5df87f6c8f8f48a063a02c3278552d096d9",
+      "tree_match": true,
+      "acquisition": "GitHub plugin fetch_blob, exact immutable SHA; complete structuredContent.content saved and independently Git-blob checked",
+      "actual_reading": "Fresh complete canonical report body, including final source/role/publication sections; no linked proof/review/primary paper adopted",
+      "read_range": "LF 1-241",
+      "bounded_displays": [
+        [
+          1,
+          241
+        ]
+      ],
+      "reading_actor": "audit_native",
+      "adoption_depth": "report-only",
+      "mathematical_review_vote": 0,
+      "reported_scope": "P40: OT/ST/SG original terminal trial costs and source-hit normalization; actual cost upper remains unpaid.",
+      "same_blob_paths_at_second_snapshot": [
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-original-trial-and-source-costs-2026-10-09.md"
+      ],
+      "formal_B32_intake_same_blob": true
+    },
+    {
+      "key": "F333",
+      "unit": "Ising 3.3.3",
+      "repository": "ACACIA0047/ising-model",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-squared-source-odd-allocation-2026-10-09.md",
+      "ref": "f1962cff019115327c5b15b6c66a61e1ec49a50a",
+      "tree": "18d1fdfba8336544ff687f072aed387892798e28",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/f1962cff019115327c5b15b6c66a61e1ec49a50a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-squared-source-odd-allocation-2026-10-09.md",
+      "local_path": "/workspace/scratch/8e5a123ef71e/batch32-frontier-native-333-f196.md",
+      "bytes": 13788,
+      "LF": 183,
+      "CR": 0,
+      "git_blob": "5e32b5e97d36b8b468e34aef3038484944a0c5ae",
+      "sha256": "5aae13b8c350669101322ea6a96bb54c63abbcf95b475d797f20fe050d3ac5e8",
+      "tree_match": true,
+      "acquisition": "GitHub plugin fetch_blob, exact immutable SHA; complete structuredContent.content saved and independently Git-blob checked",
+      "actual_reading": "Fresh complete canonical report body, including final source/role/publication sections; no linked proof/review/primary paper adopted",
+      "read_range": "LF 1-183",
+      "bounded_displays": [
+        [
+          1,
+          183
+        ]
+      ],
+      "reading_actor": "audit_native",
+      "adoption_depth": "report-only",
+      "mathematical_review_vote": 0,
+      "reported_scope": "SOA: complete nonlinear odd posterior in strict spin-operator and explicit finite-trace dose domain; not arbitrary hard/native observations or Binder.",
+      "same_blob_paths_at_second_snapshot": [
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-squared-source-odd-allocation-2026-10-09.md"
+      ],
+      "formal_B32_intake_same_blob": true
+    },
+    {
+      "key": "F336",
+      "unit": "Ising 3.3.6",
+      "repository": "ACACIA0047/ising-model",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/output/batch-14.md",
+      "ref": "f1962cff019115327c5b15b6c66a61e1ec49a50a",
+      "tree": "18d1fdfba8336544ff687f072aed387892798e28",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/f1962cff019115327c5b15b6c66a61e1ec49a50a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/output/batch-14.md",
+      "local_path": "/workspace/scratch/8e5a123ef71e/batch32-frontier-native-336-f196.md",
+      "bytes": 21513,
+      "LF": 342,
+      "CR": 0,
+      "git_blob": "693acf847b103eb7f36d058a1621b24032cc70f5",
+      "sha256": "cd811720faa682a2df2fb785be23839c9ecad12b8055f014609e87bab61605e7",
+      "tree_match": true,
+      "acquisition": "GitHub plugin fetch_blob, exact immutable SHA; complete structuredContent.content saved and independently Git-blob checked",
+      "actual_reading": "Fresh complete canonical report body, including final source/role/publication sections; no linked proof/review/primary paper adopted",
+      "read_range": "LF 1-342",
+      "bounded_displays": [
+        [
+          1,
+          190
+        ],
+        [
+          191,
+          342
+        ]
+      ],
+      "reading_actor": "audit_native",
+      "adoption_depth": "report-only",
+      "mathematical_review_vote": 0,
+      "reported_scope": "SF same-current-domain field/moment transport; LR same-site pooling ceiling; CM mean-field calibration; CC compensated forest and unresolved cycle residual.",
+      "same_blob_paths_at_second_snapshot": [
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/output/batch-14.md"
+      ],
+      "formal_B32_intake_same_blob": true
+    },
+    {
+      "key": "F337",
+      "unit": "Ising 3.3.7",
+      "repository": "ACACIA0047/ising-model",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/batch-007.md",
+      "ref": "f1962cff019115327c5b15b6c66a61e1ec49a50a",
+      "tree": "18d1fdfba8336544ff687f072aed387892798e28",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/f1962cff019115327c5b15b6c66a61e1ec49a50a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/batch-007.md",
+      "local_path": "/workspace/scratch/8e5a123ef71e/batch32-frontier-native-337-f196.md",
+      "bytes": 36590,
+      "LF": 543,
+      "CR": 0,
+      "git_blob": "b4aa54822f1c21f377e6ecbb4f63bb2860978b2d",
+      "sha256": "997c907881b46cf3154ff9ae492f960d6287531274967067d86ca363ec6c20c0",
+      "tree_match": true,
+      "acquisition": "GitHub plugin fetch_blob, exact immutable SHA; complete structuredContent.content saved and independently Git-blob checked",
+      "actual_reading": "Fresh complete canonical report body, including final source/role/publication sections; no linked proof/review/primary paper adopted",
+      "read_range": "LF 1-543",
+      "bounded_displays": [
+        [
+          1,
+          210
+        ],
+        [
+          211,
+          400
+        ],
+        [
+          401,
+          543
+        ]
+      ],
+      "reading_actor": "audit_native",
+      "adoption_depth": "report-only",
+      "mathematical_review_vote": 0,
+      "reported_scope": "RC radial curvature, RE fixed-cylinder hard endpoint, radial matching concentration gap, RZ scalar Lee-Yang classification; no critical path/field.",
+      "same_blob_paths_at_second_snapshot": [
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/batch-007.md"
+      ],
+      "formal_B32_intake_same_blob": true
+    },
+    {
+      "key": "F338",
+      "unit": "Ising 3.3.8",
+      "repository": "ACACIA0047/ising-model",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/output/batch-07.md",
+      "ref": "f1962cff019115327c5b15b6c66a61e1ec49a50a",
+      "tree": "18d1fdfba8336544ff687f072aed387892798e28",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/f1962cff019115327c5b15b6c66a61e1ec49a50a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/output/batch-07.md",
+      "local_path": "/workspace/scratch/8e5a123ef71e/batch32-frontier-native-338-f196.md",
+      "bytes": 25621,
+      "LF": 424,
+      "CR": 0,
+      "git_blob": "c85f37678a3b7ca8b7026b6ca52a58a336955850",
+      "sha256": "946abc053015e06d4ca2468bd114501c86dcad1ed6e9cec288bc6226d49bb8aa",
+      "tree_match": true,
+      "acquisition": "GitHub plugin fetch_blob, exact immutable SHA; complete structuredContent.content saved and independently Git-blob checked",
+      "actual_reading": "Fresh complete canonical report body, including final source/role/publication sections; no linked proof/review/primary paper adopted",
+      "read_range": "LF 1-424",
+      "bounded_displays": [
+        [
+          1,
+          220
+        ],
+        [
+          221,
+          424
+        ]
+      ],
+      "reading_actor": "audit_native",
+      "adoption_depth": "report-only",
+      "mathematical_review_vote": 0,
+      "reported_scope": "HG/SP real-record reconstruction; RE bounded magnetic experiment; MR complete bare root measure; moving critical tail and physical drift unpaid.",
+      "same_blob_paths_at_second_snapshot": [
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/native-occupation-finite-fault/frontier-report-scan/peer338-batch07.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/output/batch-07.md"
+      ],
+      "formal_B32_intake_same_blob": true
+    },
+    {
+      "key": "F339",
+      "unit": "Ising 3.3.9",
+      "repository": "ACACIA0047/ising-model",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/output/batch-08.md",
+      "ref": "f1962cff019115327c5b15b6c66a61e1ec49a50a",
+      "tree": "18d1fdfba8336544ff687f072aed387892798e28",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/f1962cff019115327c5b15b6c66a61e1ec49a50a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/output/batch-08.md",
+      "local_path": "/workspace/scratch/8e5a123ef71e/batch32-frontier-native-339-f196.md",
+      "bytes": 22680,
+      "LF": 486,
+      "CR": 0,
+      "git_blob": "6eace70720c482fccd1dfc7bca3132299786da3e",
+      "sha256": "7b8bd6a45061ffb35228bccf9efc3ffd3517656ef83240f66263f9af57441d0a",
+      "tree_match": true,
+      "acquisition": "GitHub plugin fetch_blob, exact immutable SHA; complete structuredContent.content saved and independently Git-blob checked",
+      "actual_reading": "Fresh complete canonical report body, including final source/role/publication sections; no linked proof/review/primary paper adopted",
+      "read_range": "LF 1-486",
+      "bounded_displays": [
+        [
+          1,
+          250
+        ],
+        [
+          251,
+          486
+        ]
+      ],
+      "reading_actor": "audit_native",
+      "adoption_depth": "report-only",
+      "mathematical_review_vote": 0,
+      "reported_scope": "CS source-local volume-order cycle necessity; MT decaying explicit squared gains; PR growing field window; EF at most five field sites and limited arbitrary-even subclasses.",
+      "same_blob_paths_at_second_snapshot": [
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/output/batch-08.md"
+      ],
+      "formal_B32_intake_same_blob": true
+    },
+    {
+      "key": "F3310",
+      "unit": "Ising 3.3.10",
+      "repository": "ACACIA0047/ising-model",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/output/batch-08.md",
+      "ref": "f1962cff019115327c5b15b6c66a61e1ec49a50a",
+      "tree": "18d1fdfba8336544ff687f072aed387892798e28",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/f1962cff019115327c5b15b6c66a61e1ec49a50a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/output/batch-08.md",
+      "local_path": "/workspace/scratch/8e5a123ef71e/batch32-frontier-native-3310-f196.md",
+      "bytes": 15366,
+      "LF": 351,
+      "CR": 0,
+      "git_blob": "744b87a8332a0f9befa86d440b06c7e4bacba015",
+      "sha256": "f4475e6b746e8bfcc74929ff23a50d0af0a54e110e5c2f0ab9c7f847582abb3c",
+      "tree_match": true,
+      "acquisition": "GitHub plugin fetch_blob, exact immutable SHA; complete structuredContent.content saved and independently Git-blob checked",
+      "actual_reading": "Fresh complete canonical report body, including final source/role/publication sections; no linked proof/review/primary paper adopted",
+      "read_range": "LF 1-351",
+      "bounded_displays": [
+        [
+          1,
+          351
+        ]
+      ],
+      "reading_actor": "audit_native",
+      "adoption_depth": "report-only",
+      "mathematical_review_vote": 0,
+      "reported_scope": "CG/GC complete high-order auxiliary Gaussian weak remainder; SS initial real positive-rate response; SH actual full shell comparison; Ward/SCT main terms unpaid.",
+      "same_blob_paths_at_second_snapshot": [
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/output/batch-08.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/native-occupation-finite-fault/frontier-report-scan/peer3310-batch08.md"
+      ],
+      "formal_B32_intake_same_blob": true
+    },
+    {
+      "key": "D333",
+      "unit": "Ising 3.3.3",
+      "repository": "ACACIA0047/ising-model",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-native-occupation-finite-fault-2026-10-09.md",
+      "ref": "d644833256279f9ba6697932b6be90ba5f07629c",
+      "tree": "8db5765a5467eb590fdfb7952cd76c312fb90f82",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/d644833256279f9ba6697932b6be90ba5f07629c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-native-occupation-finite-fault-2026-10-09.md",
+      "local_path": "/workspace/scratch/8e5a123ef71e/batch32-frontier-native-333-finite-fault-d644.md",
+      "bytes": 23967,
+      "LF": 335,
+      "CR": 0,
+      "git_blob": "76ff5aa0f29514ce923429fcd69ce8af5f6a9e11",
+      "sha256": "abd70475c8fc5b031aa255cf7bedf020df5c68022377715a3ad3af901f10b3a5",
+      "tree_match": true,
+      "acquisition": "GitHub plugin fetch_blob, exact immutable SHA; complete structuredContent.content saved and independently Git-blob checked",
+      "actual_reading": "Fresh complete canonical report body, including final source/role/publication sections; no linked proof/review/primary paper adopted",
+      "read_range": "LF 1-335",
+      "bounded_displays": [
+        [
+          1,
+          220
+        ],
+        [
+          221,
+          335
+        ]
+      ],
+      "reading_actor": "audit_native",
+      "adoption_depth": "report-only",
+      "mathematical_review_vote": 0,
+      "reported_scope": "SD spatial deweighting; FF finite-fault relative correlations and polynomial KL; OQ actual proper-Q target-conditional weighted clock; no unweighted defect-sensitive occupation.",
+      "same_blob_paths_at_second_snapshot": [
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-native-occupation-finite-fault-2026-10-09.md"
+      ],
+      "formal_B32_intake_same_blob": true
+    }
+  ],
+  "source_count": 8,
+  "total_bytes": 175635,
+  "total_LF": 2905,
+  "old_eight_reports_not_recounted": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-all-strength-even-2026-10-09.md",
+      "git_blob": "25c1531eb51fe97cd9f8434be4a86041f89a431d",
+      "unchanged_at_both_new_snapshots": true,
+      "fresh_reading_in_this_intake": false,
+      "new_count": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-dual-post-source-information-2026-10-09.md",
+      "git_blob": "f94353aa491d058c73e685479beac3f8ba82eecb",
+      "unchanged_at_both_new_snapshots": true,
+      "fresh_reading_in_this_intake": false,
+      "new_count": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-28.md",
+      "git_blob": "482c0c6dda02579b782add7cc741510c6f45bae6",
+      "unchanged_at_both_new_snapshots": true,
+      "fresh_reading_in_this_intake": false,
+      "new_count": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-fixed-horizon-disagreement-2026-10-09.md",
+      "git_blob": "efdb028ea3eea8d99524676f6bf76fed1c1b6684",
+      "unchanged_at_both_new_snapshots": true,
+      "fresh_reading_in_this_intake": false,
+      "new_count": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-local-source-mixing-and-second-query-2026-10-09.md",
+      "git_blob": "f33e02d88c76fcaf4fb555a79dc176b69ae590b3",
+      "unchanged_at_both_new_snapshots": true,
+      "fresh_reading_in_this_intake": false,
+      "new_count": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-noninitial-disagreement-and-terminal-energy-2026-10-09.md",
+      "git_blob": "6dbefcb0ec4b67bd8057b11882edaade3c184d22",
+      "unchanged_at_both_new_snapshots": true,
+      "fresh_reading_in_this_intake": false,
+      "new_count": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-all-strength-source-tails-and-variance-2026-10-09.md",
+      "git_blob": "f9851a52d3e57a6cc8a0b8b3266dc2fe186318ef",
+      "unchanged_at_both_new_snapshots": true,
+      "fresh_reading_in_this_intake": false,
+      "new_count": 0
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-spin-operator-and-pin-response-2026-10-09.md",
+      "git_blob": "98be73b64563901df55659790dafaabb529ff906",
+      "unchanged_at_both_new_snapshots": true,
+      "fresh_reading_in_this_intake": false,
+      "new_count": 0
+    }
+  ],
+  "roles": {
+    "audit_native": "New report reader and memo/ledger author only; existing author/reviewer roles on DRC/PV and other own objects remain historical, no new mathematical vote.",
+    "report_authors_and_reviewers": "Their reported PASS claims and reading counts are not this reader's fresh proof review or source count.",
+    "root": "Requested fixed-snapshot frontier intake; publication baseline and CAS remain separate."
+  },
+  "adoption_boundary": "No linked main/review or primary source has been newly fetched/read for proof adoption. New reported interfaces may update frontier wording; using them as mathematical premises needs their actual proof/review and compatible law, weights, source, stop, domain and limits. Frozen BK/PV/B31 are unchanged.",
+  "execution": {
+    "mathematical_programs": 0,
+    "enumeration": 0,
+    "simulation": 0,
+    "symbolic_tests": 0,
+    "checker_replays": 0,
+    "python": "Only JSON/tree counts, identity checks, exact-source metadata and freeze packaging",
+    "repository_writes": false,
+    "frozen_original_edits": false,
+    "external_person_messages": 0,
+    "fetch_failures": 0,
+    "truncated_body_reads": 0
+  },
+  "chronology": "First seven pin f196; parent subsequently supplied d644 snapshot adding one report. Neither is called a future live head or eventual B32 baseline. Metadata aliases at d644 do not rewrite original fetch pins. Later supplied 612508 formal B32 intake verified metadata-only; eight fetched blobs unchanged and peer delta zero. Original fetch refs and body reading counts preserved.",
+  "later_formal_B32_baseline": {
+    "ref": "6125082d7e829cd1faccd38b4f67b3a95eccb8d2",
+    "tree": "5de5c1ad9fa2d741022d627a8d89c5c261655e9a",
+    "leaves": 9019,
+    "own_leaves": 642,
+    "truncated": false,
+    "cache": {
+      "path": "/workspace/scratch/8e5a123ef71e/batch32-intake.json",
+      "bytes": 3845986,
+      "LF": 77009,
+      "CR": 0,
+      "git_blob": "464e3073b38593985c3829b36d21598c4d610e18",
+      "sha256": "f884f32a471a89c8a16c99cbbfe07b7a559c4ac19ebf65d782c0f380e5af9042"
+    },
+    "comparison_to_d644": {
+      "changed": 34,
+      "new": 28,
+      "modified": 6,
+      "deleted": 0,
+      "all_changes_own_unit": true,
+      "all_eight_report_blobs_unchanged": true
+    },
+    "scope": "Metadata-only later supplied formal intake; not original fetch ref, no new report semantic read, no live-head claim"
+  }
+}

@@ -7,7 +7,23 @@
 - [output/status.md](output/status.md)：当前证据、缺口与接续目标。
 - [work/research-log.md](work/research-log.md)：按自然批次记录发现、失败与决策。
 
-## 第三十一批当前入口
+## 第三十二批当前入口
+
+[完整报告](output/batch-32.md)接续第31研究bae798f309b56403f8fbdd27db9fb68f01830757及独立回执6125082d7e829cd1faccd38b4f67b3a95eccb8d2。33份原始完整研究正文1896697B与39967B回执已完整raw相等。本批固定intake为612508/tree5de5，9019叶、13平等unit、own642；639本地旧件匹配，三remote-only保留。提交时另取真实fresh父并保护所有未选mode/type/blob。
+
+[RM v2](work/routed-source-matching-payment-batch32.md)由scale形成，[native完整非作者审查](work/review-routed-source-matching-payment-batch32.md)PASS。实际单根附件先强制同根合并，再投影两色源并保留物理target插入比；投影源相同只推出两查询核/Hellinger相同，response之比仍是routing ratio。原RA mask下第一色平方根加权支付2sqrt(3M/rho)l，rho=1/2时并入旧最大系数账户不重复计费。定向target-leaf给不需RA截断的2t l；反向为2l/t。24次合法cubic回答实现严格正的局部响应，但没有宏观频率下界。RM v1、v2及唯一+24B强制合并修订全保留。
+
+[PN](work/positive-pin-native-root-law-batch32.md)由response形成，[scale完整非作者审查](work/review-positive-pin-native-root-law-batch32.md)PASS。在原第一色current上加Bernoulli(1-exp(-J)) coins得到普通FK；不改原整数流边际。Root条件密度T_x/F_x、整体密度Vcal/V，真正正pin反向密度F_x/T_x，均限相应FK/root/spin保留记录。不是第二色vacuum的换源密度，也不是原NS历史或q-only核的比较。
+
+[GHS/source-star范围](work/positive-pin-ghs-existing-scope-batch32.md)明确旧ST已给D_x>=2F_x^3，所以Y_x=E_Qx Z_x>=0；外部正部可删，但Z_x并非点态非负。原平均为2delta-2sum(w_x F_x^3)/V^2。单边例中Jensen正部确实增大期望，不能用它制造下界。两方向chi-square和TV公式各保留自己的法则；reverse全root chi-square可能无穷，fixedR有限正向界不代表尺度一致小信息预算。
+
+临界采用普通FK单调盒、有限路径连接与有限自旋cluster分割，再对固定完整Gaussian源恢复marks。PN不需要假定普通FK簇有限，也不声称outer-box完整current-law TV；RM在实际fixed prefix有限片后用proper-law/Tonelli完成，不假设平均寿命有限。
+
+[来源](input/batch32-source.json)保留25冻结原件634834B：RM/PN十六件219480B、GHS三件28659B、来源准备三件313658B、前沿三件73037B。五原账61source occurrence可结构重建，34原blob加八report=42身份，当前41已发表身份127路径，原57binding occurrence/34绑定三元组（3个原ref）及两外部primary读域分别保留。Primary阅读属于原读取者，不转给root。八报告175635B2905LF由native全文读，root全文memo/ledger/freeze，不借linked proofs深度。
+
+[范围](input/adoption-scope-batch32.md)、[整组转录](work/check-batch32-report-transcription.md)、[manifest](check/batch32-manifest.json)分列。后到OQ已付真实proper Q的目标条件原w查询时钟；P40报告OT已有完整审查，覆盖旧author-only状态。它们各自保留source cost、law、stop和scale，不能自动付RM宏观频率、PN正均值或原无权occupation。POS/删除损失后继另行审查，不作为本批前提。数学程序与旧checker0，其他unit零写入；完整原题继续OPEN。
+
+## 第三十一批历史入口
 
 [完整报告](output/batch-31.md)接续第30研究c99219c653ec59e334c35ac9db049fac6d330264及独立回执7e6c69c879c6cf048e31eec68dd1c499d5bdc9c4，两者全部改变正文及回执已完整raw验证。本批7e6c/tree0f520完整8544叶、own614，611物化原件匹配三远端保留，13unit平等。
 

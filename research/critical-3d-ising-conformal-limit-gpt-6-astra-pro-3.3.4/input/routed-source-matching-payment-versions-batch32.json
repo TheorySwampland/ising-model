@@ -1,0 +1,67 @@
+{
+  "schema": "ising334-rm-v2-reversible-revision",
+  "author": "audit_scale",
+  "requested_by": "audit_native as complete independent reviewer; root accepted",
+  "change_scope": "Exactly one main-body sentence replaced. The roots must be unique indices before RM3; multiple pieces meeting at one root are merged, so their parities combine modulo two. No equation, estimate, example, or source claim changed.",
+  "main_v1": {
+    "local_path": "/workspace/scratch/8e5a123ef71e/next-batch-routed-source-matching-payment.md",
+    "bytes": 24890,
+    "LF": 293,
+    "CR": 0,
+    "git_blob": "9471ad12131040bf2f08ed54b0639c8ec5518545",
+    "sha256": "76e999a0e3526ee242ff44087a096d89863cf2e3821673b1f721a444a487919b"
+  },
+  "main_v2": {
+    "local_path": "/workspace/scratch/8e5a123ef71e/next-batch-routed-source-matching-payment-v2.md",
+    "bytes": 24914,
+    "LF": 293,
+    "CR": 0,
+    "git_blob": "89f3f5a7e52809f8ed07bd6a8340d55311bc8469",
+    "sha256": "103d38a4c5bb51583583f729eec8c9c0de2fa81961fe60bca8a8b1ea1cef13af"
+  },
+  "replacement": {
+    "byte_offset": 3773,
+    "old_utf8": "Several pieces at the same root may be merged.",
+    "new_utf8": "Several pieces at the same root must first be merged into one \\(H_z\\).",
+    "old_bytes": 46,
+    "new_bytes": 70,
+    "occurrences": 1
+  },
+  "verification": {
+    "forward_byte_equality": true,
+    "reverse_byte_equality": true,
+    "all_other_bytes_unchanged": true
+  },
+  "ledger_v1": {
+    "local_path": "/workspace/scratch/8e5a123ef71e/next-batch-routed-source-matching-payment-sources.json",
+    "bytes": 17113,
+    "LF": 317,
+    "CR": 0,
+    "git_blob": "d79549cb30ee64fa2d05fa1096ef90d783fc0782",
+    "sha256": "ebddc7de1990fd2c2c511c2d499361b1ac14107ebcd3bea98e08581b3748ed71"
+  },
+  "ledger_v2": {
+    "local_path": "/workspace/scratch/8e5a123ef71e/next-batch-routed-source-matching-payment-sources-v2.json",
+    "bytes": 18312,
+    "LF": 338,
+    "CR": 0,
+    "git_blob": "b6b5be73556eb774a7bfd2a424fb9166b130794b",
+    "sha256": "66423da15b193a28f846514a8e82d01f1c9cc2b6b71f9d290a51390afcab51a9"
+  },
+  "ledger_structural_changes": [
+    "schema",
+    "candidate",
+    "new version_note"
+  ],
+  "source_rows_and_all_other_fields_equal": true,
+  "original_author_freeze": {
+    "local_path": "/workspace/scratch/8e5a123ef71e/next-batch-routed-source-matching-payment-freeze.json",
+    "bytes": 2245,
+    "LF": 41,
+    "CR": 0,
+    "git_blob": "2bc250882ae7d195abd3f41b787e63d1f7b25fc2",
+    "sha256": "4e41062eaa86071c85685f5cb10006818eaed975779dabbc649e4ea9072c7ad9"
+  },
+  "original_objects_preserved": true,
+  "mathematical_execution": 0
+}

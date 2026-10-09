@@ -754,3 +754,18 @@ Response原70993完整两report24604B361LF；native当前7e6c完整六report8701
 一次root PV metadata核对误预期author freeze24LF而在写前停止，实际20LF，修正核准后独立留记录；数学原稿零改。Scope表格在提交冻结前修正一处未转义竖线的排版，不改变数学句意。数学程序/模拟/枚举/old checker0，只有完整性metadata与publication操作。
 
 六导航九操作精确可逆恢复7e6c旧串；其他608own旧叶和全部外部叶保护。新RM/PN后继各自作者/完整审稿中，不采用其未审结论。原未折扣/幸存长历史、宏观正pin/active/geometry见证、同H与任意坏尺度连接和完整共形联合目标仍OPEN。实际fresh-parent expected_sha/force false、研究正文全raw及独立回执另记。
+
+
+## 第三十二自然研究批次（2026-10-09 UTC）
+
+第31研究bae798f309b56403f8fbdd27db9fb68f01830757实际父d644833256279f9ba6697932b6be90ba5f07629c，33改动=27新6导航，8985未选叶mode/type/blob全保留，33原始完整正文1896697B逐字节/五身份通过。独立回执6125082d7e829cd1faccd38b4f67b3a95eccb8d2父bae798，39967B800LF full raw相等，9018旧叶保留；最终核准05:42:43 UTC。B32 fixed intake612508/tree5de5有9019叶、13平等unit、own642，639物化匹配三remote-only保留。7e6c→当前506变化475新31改零删，own34、peer472。06:00前只读main已前移至ac6059ab/treef3f619b、9044叶，own642与AGENTS.md全同；内容source pin不回写。
+
+Scale形成RM，native完整非作者审核要求同根附件先合并，作者新v2只增加24B的一句修订，293LF不变；v1三件、v2四件、final review三件原样归档。投影matching只等同query kernels，不等同response；物理routing factors保留。原RA mask下2sqrt(3M/rho)l并入旧HG账户，定向target-leaf另给2t l；实际cubic24回答证明局部可达和strict response，微观频率不提升为宏观RA。Root只方向和整合，不增数学审票。
+
+Response形成PN235LF，scale完整154LF独审PASS。第一色current+独立coins的ordinaryFK增广保μ，root T/F与true-pin F/T密度、source-mixture原marked关系、signed cumulant/Jensen/information各方向逐项证明；proper Q、P2和PN Q_x不混。补充GHS三件只归功旧ST/EH符号，采用Y=E Z>=0而保留Z点态负例；不把旧source-star seed作为新定理。临界普通FK cylinder/有限路径/ES pin限序及固定完整Gaussian恢复明确，不用整current law TV或平均寿命。
+
+原五账61source occurrence、34原blob、两外部primary、57历史binding/34唯一绑定（3个原ref）可结构重建，196嵌套metadata逐项核准。原19数学/review/scope对象248139B加3来源准备313658B，再加3frontier73037B，共25原件634834B。主source42身份、当前41published127路径；PN主稿另绑定本批新路径。Root完整重读原题、RM v2、最终review、PN及review、GHS、五账1607LF和六freeze294LF；source-prep6920LF按结构重建非新增全文proof阅读，所有截断显式补足。外部primary阅读属于response。
+
+Native在f196全文七canonical report151668B2570LF，在d644补完整FF报告23967B335LF，合8份175635B2905LF；root完整memo136LF/账808LF/freeze158LF并补截断。报告层更新OQ原proper-Q w查询时钟、OT完整审查后的采用状态、SOA严格spin-operator域等已付结论；linked main/review/primary未新读，不上升成RM/PN前提，也不按unit编号排优先级。
+
+六导航九操作精确可逆；其余636本unit旧叶与全部peer/root叶保留。提交冻结前修正远端地图一句计数的排版残留，报告明确S_j限query component；这些不改RM/PN冻结原件或数学结论。POS与删除损失后继独立审查中，未作为本批前提。数学程序/枚举/模拟/旧checker0，仅metadata完整性与publication工作。实际fresh-parent expected_sha/force false、全部37研究原正文读回及独立回执另记；原完整共形联合问题继续OPEN。

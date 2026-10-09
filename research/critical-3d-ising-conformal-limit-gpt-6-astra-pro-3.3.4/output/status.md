@@ -1,6 +1,8 @@
 # 当前状态
 
-日期：2026-10-09 UTC。当前第三十一自然研究批次：[完整报告](batch-31.md)、[远端地图](../input/remote-main-intake-batch31.md)。BK带源总根核／核心弱筛选／折扣占用与PV枢轴振幅／非最大共同核／幸存支付均获完整非作者PASS。原无权长历史、宏观正响应、同H交会和原共形联合目标仍OPEN；新增§152—158。P39固定早期最大失配、AE完整bulk偶平方、TP一般适配树相对预算等已付前沿已更新。
+日期：2026-10-09 UTC。当前第三十二自然研究批次：[完整报告](batch-32.md)、[远端地图](../input/remote-main-intake-batch32.md)。RM真实路由源匹配／定向leaf Hellinger支付和PN原标记增广／真正正pin密度及临界完成均获完整非作者PASS。旧GHS给条件均值非负，不给pointwise正性或宏观下界。新增§159—165；更新OQ原Q查询质量与OT完整审查后的已付范围。原无权长历史、宏观正响应和原共形联合目标仍OPEN。
+
+第三十一批历史入口（2026-10-09 UTC）：[完整报告](batch-31.md)、[远端地图](../input/remote-main-intake-batch31.md)。BK带源总根核／核心弱筛选／折扣占用与PV枢轴振幅／非最大共同核／幸存支付均获完整非作者PASS。原无权长历史、宏观正响应、同H交会和原共形联合目标仍OPEN；新增§152—158。P39固定早期最大失配、AE完整bulk偶平方、TP一般适配树相对预算等已付前沿已更新。
 
 第三十批历史入口（2026-10-09 UTC）：[完整报告](batch-30.md)、[只读地图](../input/remote-main-intake-batch30.md)。BAC完成真实支路下完整非负根振幅推前、核心命中平方预算和双强命中一次最大值支付；scale形成／native完整独审PASS。原双弱占据、固定H交会与原共形联合极限仍OPEN。新增§146—151。
 
@@ -2428,3 +2430,36 @@ P37原真实terminal continuation已证，必须保留实际L下降而非predict
 十二数学原件196979B、六frontier73099B、三来源准备263810B，共21对象533888B。四账87source行/89occurrence按原角色读域保留，42旧source/scope加八report=50身份，当前49published共171路径，BK角色披露另绑本批稿。数学程序和old checker0，元数据不加审票。
 
 RM/PN另行完整审稿，不倒作B31前提。无权长历史、宏观positive-pin/active或几何频率、同H与任意坏实尺度交集，以及固定纯幂全mesh唯一S'场、全部Schwartz矩、同场非Gaussian、完整OS/欧氏/聚类、分离光滑及全部允许Möbius/SCT仍OPEN。
+
+
+## 159. 第32批：真实附件的源投影与物理目标路由
+
+[RM v2](../work/routed-source-matching-payment-batch32.md)由scale形成，[native完整独审](../work/review-routed-source-matching-payment-batch32.md)PASS。同根附件先强制合并，根原source只计一次；各色带源branch factor保留。实际targets经附件投影后，S1^B=S2^B给p1=p2、q1=q2、h1²=h2²，但r1/r2=R1xy/R2xy。Targets同fiber时联合插入不改core查询核，h=0；不把两个同根branch比独立相乘。v1唯一一句46→70B纠正，全十件历史保留。
+
+## 160. 同一HG账户下的route与定向leaf支付
+
+已有HG完整proper P2终端给E_P sum sqrt(r2/b0)h2²<=2l。原RA pre-query r1/(cb0)<M、G_C(x,y)/b0>=rho下，新route mask支付2sqrt(3M/rho)l；rho=1/2、M>=1并入旧max(4t^-3,3M)系数，用once-counted并集而不重复完整预算。TC仍限原0<b*<=1。定向target-leaf r1=t²r2给2t l，无RA截断；色反向为2l/t。所有物理marks、共同停止、最后允许答案和sqrt权重保留，线性KL/unsigned费用未付。
+
+## 161. 实际cubic可达局部响应与其尺度边界
+
+RM指定先固定query policy，14-cycle的11、四条旁边00、bq的01、四步11及au的11，共24次合法答案，实际源到(au,qu)，q只剩qa，下一uv非桥且尚未完成/target-separate。有限整数46单位证书给条件于固定generating pair的J^46 exp(-264J)>0；未删au路径避开v令switching严格，从而局部Hellinger>0。四marks不同但距离固定微观，不能据此领取宏观RA频率。实际BT正锥两向量校准只排除指定共同非负矩阵表示，不反驳一般几何/源依赖势能。
+
+## 162. PN普通FK增广与真正正pin密度
+
+[PN](../work/positive-pin-native-root-law-batch32.md)由response形成，[scale完整独审](../work/review-positive-pin-native-root-law-batch32.md)PASS。原(ab,0)电流只给第一色加独立1-exp(-J)coins，pushforward为ordinary FK p=1-exp(-2J)，保留原两色current边际。Q_x对FK密度T_x/F_x、整体为Vcal/V；正pin只固定root簇符号，FK仍原phi，反向密度F_x/T_x。所有密度限完整保留root/FK/spin投影，不能移给异源整数记录、原NS揭示或q-only law。
+
+## 163. 既有GHS符号、Jensen间隙与信息方向
+
+[GHS范围](../work/positive-pin-ghs-existing-scope-batch32.md)归功旧ST source-star和已有EH pin GHS；D_x>=2F_x³给Y_x=E_Qx Z_x>=0，因此采用时去外部正部，原PN冻结历史不重写。原平均2delta-2sum wx Fx³/V²，旧seed delta>=sum wx Fx³/V²>=V/W²不算新结果。Z点态可负；单边t=1/3、w=(2,1)给E Z=16/399而E Z+=40/399，不能用Jensen upper作lower。Forward chi-square有限fixed-source，reverse全root可无限；TV等式不成为尺度一致entropy预算。
+
+## 164. 临界限序及八报告当前前沿
+
+RM先实际fixed prefix/有限片完成，再proper-law/Tonelli；不假设有限平均寿命。PN普通FK单调盒与有限路径连接、局部coins识别全概率法则，有限自旋cluster分割稳定后给critical free ES/pin；不假定FK簇有限、不说outer-box全current TV。固定w可和，T<=W、Vcal<=W²；固定背景恢复完整Gaussian marks有精确截断TV，之后才变R。
+
+八报告由native完整175635B2905LF，root全文memo/ledger/freeze只作报告层接入。P40报告OT/ST/SG完整审查，旧OT author-only状态已被覆盖；正odd active overlap与source cost保留。FF/OQ已给真实proper Q、条件于target pair的原w查询时钟<=2degree lambda_R，及保留1/(1+C)的KL账户；不删该权也不自动给δ小。SOA完整非线性odd只在严格spin-operator域；SF同六流条件转移、各field/variance/score接口保持自己的law和定标。已付项不再误列空白，未读linked proofs不成为本批前提。
+
+## 165. 原始目标、来源与下一步未付项
+
+第31研究33正文1896697B与39967B回执全部完整raw一致。本批612508/tree5de5有9019叶own642；六导航可逆九操作，其他636旧own叶含三remote-only和全部外部叶保护。25原件634834B，五账61occurrences/34原blob，加8report共42身份；当前41published127路径、57原bindings/34绑定三元组（3个原ref）及2primary分别保留。Root读域与原review票分开。
+
+RM还需宏观route/leaf覆盖或未匹配支付；PN还需E_pi Y的尺度一致正下界和原law历史桥梁；BK/CO/PV的source/discount/survivor权重不能自行取消。任意坏实尺度与同H交会、固定纯幂全mesh唯一S'场、全部Schwartz矩、同场非Gaussian、完整OS/欧氏/clustering、分离光滑与所有允许Möbius/SCT仍OPEN。POS/删除损失另审不倒作本批前提；数学程序与旧checker0，其他unit零写入。

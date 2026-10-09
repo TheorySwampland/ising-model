@@ -1,6 +1,16 @@
 # 输入说明
 
-## 第三十一批远端接续
+## 第三十二批远端接续
+
+[地图](remote-main-intake-batch32.md)固定第31回执后的612508/tree5de5，9019非目录叶、13平等unit、own642全同；639本地旧件与三remote-only保留。第31研究33份1896697B及回执39967B全raw相等。与7e6c相比506变化=475新31改0删，own34、peer472。后来main只读快照及实际发布父单独记录，不回写本固定source索引。
+
+[来源主索引](batch32-source.json)保留五原账61source occurrence、34原blob、两分开的外部primary记录、57原binding occurrence/34唯一绑定（3个原ref）以及原actual_reading与角色。加入八报告后42身份，当前41已发表身份127路径；PN main为本批新增，不能误计已发表。五账由[来源准备原件](source-preparation-batch32.json)结构精确重建；196嵌套声明是身份核准，不是196数学来源。
+
+RM十件含v1三件、v2四件、最终独审三件，PN六件各保留作者及独审。GHS三件仅记录既有符号和真实读取范围。三件来源准备与三件八报告frontier合入，总25原件634834B。Native在f196读七report、d644补读有限故障报告，合175635B2905LF，当前intake均同blob；root全文136LF memo、808LF账、158LFfreeze，不声称全文八报告或其linked proof。
+
+[采用范围](adoption-scope-batch32.md)分别保留P/P2/proper Q/PN Q_x、平方根Hellinger与线性KL、实际附件与core投影、微观可达与宏观频率、FK投影密度与整数current边际、E Z正性与pointwise Z、fixed-source critical与全实R。GHS外部primary全文/节选阅读保留给response，root未新增primary采用。后继POS/PD不作本批数学前提。
+
+## 第三十一批历史接续
 
 [地图](remote-main-intake-batch31.md)固定B30回执后的7e6c/tree0f520，8544叶、13unit、own614完全相同；611物化旧原文加三remote-only保留。第30研究27正文1116035B和回执29130B全部完整raw一致。70993→7e6c有304变化（285新19改0删），own28、peer276。
 

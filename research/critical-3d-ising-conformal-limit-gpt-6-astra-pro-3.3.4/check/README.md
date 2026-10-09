@@ -2,7 +2,15 @@
 
 本目录保存与证明中具体代数风险对应的精确检查。所有脚本只使用 Python 标准库；使用仓库规定的 `uv run` 执行。
 
-## 第三十一批：切换根核、枢轴振幅与两种权重
+## 第三十二批：物理路由源匹配与正pin原law接口
+
+[RM](../work/routed-source-matching-payment-batch32.md)及[native完整独审](../work/review-routed-source-matching-payment-batch32.md)、[PN](../work/positive-pin-native-root-law-batch32.md)及[scale完整独审](../work/review-positive-pin-native-root-law-batch32.md)均PASS。RM唯一v2强制同根合并修订、原v1和final review分开保留；[GHS范围](../work/positive-pin-ghs-existing-scope-batch32.md)记录旧定理、历史读取者和两primary域，非新增独立review票。[报告](../output/batch-32.md)、[范围](../input/adoption-scope-batch32.md)、[整组转录](../work/check-batch32-report-transcription.md)、[manifest](batch32-manifest.json)各自绑定。
+
+核对重点：真实附件先同根合并、projected source和physical routing不丢；matching只等同query kernels，HG平方根权重、once-counted最大账户、原RA stop/flags和leaf色方向保留；24-query整数证书仅微观可达。PN coins只增广first current、ordinaryFK参数及原current边际保持，T/F与F/T法则方向正确；外部正部与点态正部分开，GHS仅既有条件均值非负；χ²两方向和full-root无限性、critical有限路径/marked-source限序不越界。
+
+25冻结原件634834B，五账61occurrences/34原身份加八报告42身份，当前41published127路径，57原bindings/34绑定三元组（3个原ref）与两primary分列；native8report175635B2905LF全文读，root只按完整memo/metadata接入。OQ和OT已付状态更新，原law/stop/source costs不自动转移。本批六导航九操作可逆、三remote-only及全部未选叶保护；数学程序/旧checker0，其他unit零写入，完整原题OPEN。
+
+## 第三十一批历史：切换根核、枢轴振幅与两种权重
 
 [BK](../work/switched-branch-root-occupation-batch31.md)与[response完整非作者审查](../work/review-switched-branch-root-occupation-batch31.md)、[PV](../work/pivotal-amplitude-and-survivor-payment-batch31.md)与[scale完整非作者审查](../work/review-pivotal-amplitude-and-survivor-payment-batch31.md)各为完整PASS，原主稿零改。平行switching重叠、上游作者/审稿角色明确；[报告](../output/batch-31.md)、[采用范围](../input/adoption-scope-batch31.md)、[整组转录](../work/check-batch31-report-transcription.md)和[manifest](batch31-manifest.json)分开。
 
