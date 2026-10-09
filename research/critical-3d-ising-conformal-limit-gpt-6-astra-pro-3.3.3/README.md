@@ -8,6 +8,16 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## NK 接续：自然输入的整段记录可达域与全Gaussian近似
+
+[FKM主稿](work/whole-record-natural-input-deficiency.md)/[完整全审](work/review-whole-record-natural-input-deficiency.md)刻画固定重复标记完整proper-T记录的自然colored-FK可达域Q*≥gP*、精确加权误差与minimax，保留有限horizon至完整记录的UI通过；spin预处理仅保留必要条件，固定plaquette严格缺额不升格为统一远标记下界。
+
+[GN主稿](work/general-mark-overlap-and-gaussian-record-approximation.md)/[完整全审](work/review-general-mark-overlap-and-gaussian-record-approximation.md)对一般四标记给出加权overlap≥实际输入交集h的充要条件与精确误差区域。实际完整FK可见输入上存在同一个原prior共同统计核：Q端精确，P端全Gaussian whole-record TV≤C(λ_R^(-1/2)+λ_R/R³)≤CR^(-2/3)，全部实R≥1、全部标记及D^c。它是任意统计采样核的未加权绝对近似；没有支付spin-only、完成密度、o(δ_R)、在线生成或原selected-spin。
+
+Foundation唯一作者；FKM由new_unit_intake、GN由transport在各自候选前独立旧准备冻结后完整非作者全审，两票PASS/必改0。root全文接收479LF主/审和64LF有界接入、请求/账本另读，无新增证明或额外票。215原生文件、四canonical原串不加前缀；数学/received helper0。
+
+[peer335 b36接入](input/whole-record-natural-input-kernels/peer335-b36-intake/intake.md)保留实际Brownian观察下特定非孤立root补偿幅度的均值平方预算、相对漂移和固定R完整Gaussian通过，未付NS晚期χ/native正幅度；0新票，不是GN证明前提。[报告](output/continuation-whole-record-natural-input-kernels-2026-10-09.md)、[审计](input/whole-record-natural-input-kernels-source-audit.md)、[清单](input/whole-record-natural-input-kernels-source-manifest.json)、[原件](input/whole-record-natural-input-kernels/README.md)、[上一NA真实回执](input/whole-record-natural-input-kernels/natural-prefix-errors-and-deficit-scale-publication-receipt.json)。NA两个空文件返回及blob恢复历史原串保留。原纯幂全实网格非Gaussian共形目标OPEN，旧后台全停仍未知。
+
 ## NA 接续：局部自然误差与原亏损尺度
 
 [NA主稿](work/local-natural-prefix-error-and-deficit-scale.md)/[完整全审](work/review-local-natural-prefix-error-and-deficit-scale.md)保留实际自然 colored-FK 输入、原 proper-T P/Q、全部实 R 的完整 Gaussian 权重与物理重标记。任意固定边序下平铺四边形给出原不相容的精确局部量级 R³/V_R²；共同忽略输入核给出匹配的该扇区上界。全四点负核中实际重复项提供 δ_R≥D_rep≈R³b_R/V_R²，因此固定直径及 (1+L_R)^9=o(b_R) 的近标记扇区对任意共同核的未加权 restricted TV 均为 o(δ_R)。这不支付远标记、全局好核、完成密度或原 selected-spin。

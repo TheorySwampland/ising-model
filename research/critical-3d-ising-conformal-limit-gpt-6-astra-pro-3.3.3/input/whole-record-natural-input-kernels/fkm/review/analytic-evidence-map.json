@@ -1,0 +1,100 @@
+{
+  "verdict": "PASS",
+  "mandatory_corrections": 0,
+  "numbered_displays_covered": "FKM1-FKM16 inclusive",
+  "all_unnumbered_prose_and_limits_covered": true,
+  "requests": [
+    {
+      "request": 1,
+      "claims": "FKM1; sections 1 and 5",
+      "check": "Proper finite terminal record probabilities, conditional r/r0 with r0=1/g, actual nominal policy, source-independent magnitudes and final-answer priority.",
+      "result": "PASS; UI and finite lifetime used from actual IH/PCC/NFK contracts, not inferred from local martingale."
+    },
+    {
+      "request": 2,
+      "claims": "FKM2-3",
+      "check": "Visible complete FK connection partitions beta into g alpha and its complement; explicit piecewise constant kernel.",
+      "result": "PASS; sufficiency only with the declared connection bit retained, not arbitrary preprocessing."
+    },
+    {
+      "request": 3,
+      "claims": "FKM4-6",
+      "check": "Hahn masses h=1-g+d, nu-minus<=gP, both probability normalizers and disjoint signed corrections.",
+      "result": "PASS; g in (0,1), d=0 and onsite g=1 branch separately handled; exact TV convention preserved."
+    },
+    {
+      "request": 4,
+      "claims": "FKM7-9",
+      "check": "Piecewise output kernel gives exact error segment; intersect intervals for budgets and optimize weighted/minimax objectives.",
+      "result": "PASS; minima attained including zero weights, budgets are upper bounds rather than arbitrary exact coordinates."
+    },
+    {
+      "request": 5,
+      "claims": "FKM4 finite-horizon statement",
+      "check": "Conditional Jensen monotonicity, actual terminal measurability, L1 martingale convergence and Lipschitz positive part.",
+      "result": "PASS; complete record limit occurs after proper terminal-law construction."
+    },
+    {
+      "request": 6,
+      "claims": "FKM10-12",
+      "check": "Six conditional independent eligible-edge coins, local closed-star lower event, s=g/zeta, strict minimax separation algebra.",
+      "result": "PASS; actual spin projection gets lower bound only, strict when d_g>0, no exact spin optimum or scale-uniform claim."
+    },
+    {
+      "request": 7,
+      "claims": "FKM13-14",
+      "check": "Original p_ab and q_ab, g_ab kept inside sum, endpoint threshold g_ab=1/c, countable measurable optimizer and zero onsite cost.",
+      "result": "PASS; no normalization onto D and no control of D complement."
+    },
+    {
+      "request": 8,
+      "claims": "FKM15-16",
+      "check": "Input-ignoring desired proper Q record; all-label fourth sign and exact repeated cumulant; square completion, shifted sums and WS variance.",
+      "result": "PASS; restricted error<=delta and <=C/R^3; inherited NA repeated-defect input credited."
+    },
+    {
+      "request": 9,
+      "claims": "section 5 and all limiting prose",
+      "check": "Fixed marks/free critical construction before complete summable Gaussian mixing and scale limit; Borel complete connection and countable kernel family.",
+      "result": "PASS; no causal algorithm, mean lifetime, selected spin, common arbitrary support ordering or simultaneous moving-box limit claimed."
+    },
+    {
+      "request": 10,
+      "claims": "provenance, role, source and execution ledgers",
+      "check": "Original31 plus independentprep22 identities; reviewer ordering; late NA adoption; thread-specific roles.",
+      "result": "PASS; zero corrections, zero ancestor votes, no received helpers or mathematical programs."
+    }
+  ],
+  "evidence_type": "independent analytic reconstruction; no numerical or symbolic test",
+  "mathematical_programs": 0,
+  "original_packet_checks": [
+    {
+      "key": "author",
+      "files": 31,
+      "all_originals_unchanged_from_initial_archive": true,
+      "all_original_freeze_rows_match": true,
+      "freeze": {
+        "path": "archive/author/freeze.json",
+        "bytes": 8056,
+        "LF": 251,
+        "CR": 0,
+        "sha256": "999c43b7cbf92158c93628a539b4978dff0f3fb96c748b3bf267a106a4ae20ab",
+        "git_blob": "46acbb29076dbbce26c87653958ce2989fd522c2"
+      }
+    },
+    {
+      "key": "independent-preparation",
+      "files": 22,
+      "all_originals_unchanged_from_initial_archive": true,
+      "all_original_freeze_rows_match": true,
+      "freeze": {
+        "path": "archive/independent-preparation/freeze.json",
+        "bytes": 5468,
+        "LF": 175,
+        "CR": 0,
+        "sha256": "8d71cecb947a21b49f2ba8c4d738034a4e1583fbd405350cbcdd07d683d0b558",
+        "git_blob": "b35e3c6f9bf12e06721a28e7699754ec15f6440f"
+      }
+    }
+  ]
+}
