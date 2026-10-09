@@ -1,6 +1,16 @@
 # 输入说明
 
-## 第二十七批远端接续
+## 第二十八批远端接续
+
+[地图](remote-main-intake-batch28.md)以已完成B27回执c709为当前intake：完整tree c1c89942、7487叶、本unit536；第27研究实际父54c00422、35正文1269758字节全文一致，回执实际并发父ed22ecde、33005字节全文一致。准备父、内容采用pin和实际发表父分别记录。
+
+[HS/JPA来源索引](batch28-source.json)有40个不同内容身份，记录HS18条、JPA14条作者来源以及独审的不同真实读域。HS原16源行和原v1不变，v2补DS与完整review及精确版本记录。Root完整两新稿/两独审，IF281LF和review149LF新全文；GW/DC/DS等来源保留作者及reviewer完整读域，不冒称root全部重新通读。
+
+[cce9前沿备忘](frontier-cce9-batch28.md)及[原来源账](frontier-cce9-sources-batch28.json)由response完整读七份报告，native另完整331/333；root完整读备忘，链接新底稿仅身份不作为B28证明前提。cce9到c709又有319路径差异，其中own36是第27批加回执，其他283依当时新树保全。相同unit归属与原题量词不变。
+
+[采用边界](adoption-scope-batch28.md)明确HS最大H必要条件例不是Ising反例，JPA原联合振幅不是参考概率律，finite auxiliary事件不自动升级infinite事件，固定R affinity有限不是Oδ付款。下一DRC和命中集候选另审，不补写当前前提。
+
+## 第二十七批历史接续
 
 [只读接续](remote-main-intake-batch27.md)固定第26批研究6626acc及实际收据7f26；收据实际并发父为e2c3948，准备父6626不替代它。研究26个改变正文897994字节、收据24111字节均完整raw回读。7f26完整tree6952叶、本unit506叶；写前1234c931 tree6961叶、506旧叶全同，503已物化正文逐blob一致，3远端旧叶保留。
 

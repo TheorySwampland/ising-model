@@ -2,7 +2,17 @@
 
 本目录保存与证明中具体代数风险对应的精确检查。所有脚本只使用 Python 标准库；使用仓库规定的 `uv run` 执行。
 
-## 第二十七批：四组完整审查、域修订与必要范围补记
+## 第二十八批：两份完整新证明的适用域与转录核对
+
+[HS v2](../work/h-family-scale-interface-batch28.md)经[response完整独审](../work/review-h-family-scale-interface-batch28.md)，[JPA](../work/joint-prefix-affinity-amplitude-batch28.md)经[native完整独审](../work/review-joint-prefix-affinity-amplitude-batch28.md)。[报告](../output/batch-28.md)、[采用边界](../input/adoption-scope-batch28.md)、[manifest](batch28-manifest.json)和[汇总转录检查](../work/check-batch28-report-transcription.md)分别记录，转录检查不是第三份新证明票。
+
+HS原v1与v2、十六/十八源ledger、真实完整diff和原freeze保留，补DS强条件分支优先不改HS1—14公式。JPA单一冻结主稿完整PASS无修订，review与source/identity记录分开。Root仅方向/整合，native上游作者身份不另算独审。
+
+重点域：一个固定H常数、GW既有增长窗口、最大H校准的非Ising标量与按A选mask；原marked-prefix P/cQ及相同nominal stop、R_ω非概率、第二色/外分量/√G_xy不丢弃、finite auxiliary事件与critical多项式通过、proper平方根UI及全部时域非负求和。JPA20和HS实际坏尺度接口均未认证为已付。
+
+40内容source及独立前沿记录按真实阅读列账；report-only不升级底稿，下载或hash不是数学全审。所有数学程序/旧checker运行零。Byte/tree/version/relative-link与全部改变raw正文回读只服务于材料完整性，发表实际父与回执另在成功后记录。
+
+## 第二十七批历史：四组完整审查、域修订与必要范围补记
 
 [完整报告](../output/batch-27.md)、[manifest](batch27-manifest.json)、[采用边界](../input/adoption-scope-batch27.md)和[报告核对](../work/check-batch27-report-transcription.md)绑定BT/TC/RT/NC+NCS。BT root全审；TC/RT response全审；NC+NCS scale完整联合审。Root有TC窗口形成贡献，不计其独审。TC域补审和汇总核对均不另增加完整数学票。
 

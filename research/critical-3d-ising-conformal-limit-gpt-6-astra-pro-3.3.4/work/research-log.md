@@ -686,3 +686,18 @@ NC给原记录source normalizer/reference compensation、entropy与first-smallso
 新source ledger在送审前发现B26 intake全读记录行数误写79，真实57LF；唯一两数字替换，旧source原串及前后身份保留。与TC/RT参数域及NCS数学范围修正分别列账。BT首次review写入JS parse失败发生在工具执行之前，NC首次patch格式校验未写文件；没有数学程序或隐瞒重跑。全部数学程序/模拟/枚举/旧checker为零，身份/tree/raw回读只是发表核验。
 
 当前实际必要正占用集中在同一H、宏观/似然/clock/retention全部保留，且无明列证书、局部第一色源很小的历史。RT支付整个全component TC线性类不等于该余区上界。固定H覆盖任意坏尺度和完整原始非Gaussian共形极限均未付。六旧导航更新之外只增本unit新路径；最终发布另核最新完整父树及同unit并发身份，非强制expected-head成功并全body回读后才写收据。
+
+
+## 第二十八自然研究批次（2026-10-09 UTC）
+
+第27批35原文1269758字节已于不可变研究c70b7574完整回读，全部bytes/blob/SHA256相同；独立回执c7096116的33005字节也完全匹配。研究实际父54c00422，回执实际并发父ed22ecde。用户继续消息中断的是第一次尚未写父记录的发布尝试；已完成35blob上传不重做，重新取最新完整树且核同unit subtree后成功非强制提交，原先准备父不冒充实际父。
+
+B28 intake c709完整7487叶，本unit536旧叶，533本地旧文件身份一致、三件远端保全。HS/JPA十九件原始证明/版本/来源/review及前沿记录合278995字节先逐字组装；十五件数学包原件和四件前沿原记录分开。Source40个不同内容身份，作者18/14来源行、reviewer/source/报告/root深度另记。所有其他unit只读，后续实际发表再取最新父树。
+
+Native的HS独立比较最大固定H_A、给固定比增厚，并把旧GW七次幂与增长Hölder窗口、RC记录、DS强有界分支准确接到本unit。Peer335 revisedDC的协方差+另行标量例扩展到整个最大H_A，只有所列必要条件的不足，不是Ising反例。DS优先说明在v1后补入v2，原十六来源不改，另加DS及完整review，全部HS1—14公式不变，response完整审v2与全部实际diff，PASS。
+
+Scale形成JPA联合marked-prefix身份，native完整非作者重构原P/cQ初始质量、奇偶partition、同nominal共同stop、第一色sqrt分母消去、第二色/外分量/目标权重、SFN labelled-fibre minor与critical限序。完全PASS无修改。Native既有N/AF/NC/NCS作者角色另列，不算旧结果独审。Root完整两新主稿/两完整review/所列ledgers及版本；IF主281LF与review149LF新全文读入，没有把初始moments或参考subprobability质量当历史逆权支付。
+
+Response对cce9下7变化unit报告/resumption全文读，native另全文331/333；root完整206LFmemo而非七个底稿全审。报告地图修正初始M4与guarded固定R完整KL的过时缺口措辞，保留weighted core/clock、新跨尺度Γ比和实际Ward消失等范围。前沿元数据枚举一次未排除research根叶导致13unit断言失败，写前中止并修复，非数学运行。
+
+本批真正未付项为固定H上原实际history消失upper、任意坏尺度的固定H交会/替代初始律，以及完整原题其余联合义务。DRC auxiliary双根簇和后继命中集只在另批形成复核，不插入当前前提。数学程序、枚举、模拟和旧checker零，身份/版本/tree/原文读回不算数学测试。六旧导航以可逆增补维护，实际发表后单独保存回执。

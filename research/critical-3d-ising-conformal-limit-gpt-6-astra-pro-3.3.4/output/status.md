@@ -1,6 +1,8 @@
 # 当前状态
 
-日期：2026-10-09 UTC。当前第二十七自然研究批次：[完整报告](batch-27.md)、[只读接续](../input/remote-main-intake-batch27.md)。BT/TC扩大同一第二色预算；RT在新径向law支付整个目标补集线性占用；NC精确源补偿有效，但NCS证明其scalar cap组合最终只有零退出下界。原证书外小源实际历史、全尺度接口及原联合极限仍开放。新增§127—133。
+日期：2026-10-09 UTC。当前第二十八自然研究批次：[完整报告](batch-28.md)、[只读地图](../input/remote-main-intake-batch28.md)。HS固定包络族增厚和最大族必要条件校准完成；JPA原源—目标—前缀联合affinity振幅与源偏差身份完成。任意坏尺度的固定H交会与总历史消失上界仍缺，原联合极限OPEN。新增§134—139。
+
+第二十七批历史入口（2026-10-09 UTC）：[完整报告](batch-27.md)、[只读接续](../input/remote-main-intake-batch27.md)。BT/TC扩大同一第二色预算；RT在新径向law支付整个目标补集线性占用；NC精确源补偿有效，但NCS证明其scalar cap组合最终只有零退出下界。原证书外小源实际历史、全尺度接口及原联合极限仍开放。新增§127—133。
 
 第二十六批历史入口（2026-10-09 UTC）：[完整报告](batch-26.md)、[只读接续](../input/remote-main-intake-batch26.md)。AF/RA确定原same-H保留查询的必要正占用；EA支付匹配与端点互补并集；UC排除任意有限图上的仅依赖固定t、小δ的完整占用趋零界。原critical cubic余区上界与原联合极限命题仍开放。新增§121—126。
 
@@ -2242,3 +2244,42 @@ RT16在新radial law中扣除BT/SFN和全TC有限线性budget，得到UrestBT,sm
 45项来源区分主证明、review、历史ledger、完整/选读前沿；SFN/TK新全文或完整相关审段不等同所有祖先新审核。六新报告全文、332 ENTRY仅1–100；后继HS/IF读域不预支B27。源账送审前B26 intake行数79→57的小元数据误记已修并留原备份，不改冻结主稿。数学程序/旧checker零，字节与树核验不算数学测试。
 
 原实际余区总费、任意坏尺度与固定H交会、固定正幅度、纯幂/正归一化、全mesh唯一law/全部矩、同最终场非Gaussian与完整OS/聚类、光滑规范相关/Möbius/SCT仍开放。仅指定unit声明新路径及六旧导航可变；最新完整父树、expected-head非强制更新和所有raw正文回读后才记录发布成功。
+
+
+## 134. 第28批：最大固定H族及已证有界分支
+
+[HS v2](../work/h-family-scale-interface-batch28.md)与[完整独审](../work/review-h-family-scale-interface-batch28.md)使用原完整Gaussian源和一个固定A的SL-H包络。所有满足包络的半径构成最大H_A；任意固定B的尺度增厚只将A改成2^(3/2)AB³。常数A随R无界增长时不能继续使用旧统一初始矩、affinity和RA flags。
+
+旧RC的J_n/√n有界分支已给全部大整数H；新显式增厚接到全部大实半径。Peer335 DS同一有界轴振幅分支已有更强G(z)≈(1+|z|)^(-3/2)、全实归一化和log^-3条件Binder下界，保留其优先。这既不证明实际模型处于有界分支，也不支付NS occupation。
+
+## 135. 全实亏损传播已付，坏尺度交会仍缺
+
+旧GW已有δ_r≤C(R/r)^7δ_R及δ_(bR)≤64δ_R^(1/(2b²−1))，b可增长。给坏R_n及L_n=log(1/δ_Rn)，前侧同固定H半径需L_n−7log(R_n/s_n)→∞，后侧需L_n(R_n/s_n)²→∞；s_n→∞保留。报告给同一充分窗口，不把它称必要条件。
+
+积分、轴振幅SQ与易感度记录是不同列表；无界记录不自动满足窗口交会。有界分支之外，实际固定H交会或全实初始律替代仍未证明，也未被实际Ising反驳。
+
+## 136. 最大H族的空窗校准严格是非Ising对象
+
+HS扩展已审DC修订谱混合：T_n=3^n、M_n=exp(2T_n)、a_n=exp(−T_n/2)。每固定A的整个最大H_A在2T_n+B_A<logR<4T_n−B_A为空，A足够大时M_n仍给无界族。不是只对某一个旧SQ列表构造空窗。
+
+协方差先固定，随后固定A再选标量mask。真实协方差normalizer下另造d(R)，它在整个H_A有正下界，在R_n=exp(5T_n/2)却约exp(−3T_n/2)，两条GW充分接口均不触发。没有一个同时适配全部A的同一标量断言。d不是该协方差Gaussian实现的κ4；未提供NN Ising/DLR/多点张量/current或近临界族，只排除所列必要条件推论。
+
+## 137. 原联合前缀的affinity振幅与辅助minor
+
+[JPA](../work/joint-prefix-affinity-amplitude-batch28.md)及[native完整独审](../work/review-joint-prefix-affinity-amplitude-batch28.md)在固定共同t、真实P/Q和正常/预分离stop下先乘初始四标记与prefix概率。得到P√a h₁²=(2/V²)w_aw_bw_xw_y√b₀·R_ω N₂/d²·F。R_ω是前缀振幅而非概率；第一色归一化分母仅在此联合affinity式中相消，NC的线性TV式并未因此改变。
+
+源外分量留下u₁u₂，第二色N₂和原目标√G_xy不丢弃。局部辅助源uv△xy双current上，E={u不连v}给hP(E)=h−γg=C，minor=C(θ_+−θ_−)，θ_++θ_−≤1。零C不用条件化。辅助law不是原NS prefix law；JPA这里只用finite事件和固定源多项式critical极限。
+
+## 138. 原proper律的限序与真正未付总和
+
+JPA先固定marks和有限prefix，再固定R/n控制完整Gaussian标记尾，最后n→∞。额外不连续flags在critical prefix tree定义，不要求盒indicator收敛。Proper P/Q的E a=c给sqrt(a)尾≤c/K，AF telescope令所有0≤mask≤1的完整affinity成本≤2sqrt(c)。不用有限平均查询寿命，也不证明NC被杀reference终点质量一。
+
+待证JPA20是原联合Gram振幅总和≤(C/2)V²l，等价于对应H₁≤Cl。固定R有限上界不是δ→0时的消失上界。IF初始负矩/低正矩/first-query付款与cost-biased history概率分开，不能用初始可积性替代实际历史逆权。
+
+## 139. 当前来源层级、已闭合旧缺口与原题
+
+HS由native形成、response完整独审；JPA由scale形成、native完整独审。Root提出方向/范围并完整整合，不供应这两稿证明步骤；native上游N/AF/NC/NCS作者身份不加旧独审票。HS保留v1/v2/完整diff/源账，JPA单一原件无修改；所有原串与原pending字样按历史保存。
+
+七份cce9前沿报告保留一般有限初始M4的Defect先行闭合、guarded CR固定R完整KL可积性、RCF/HC带权core/history付款、全实磁源比较含Γ比、OS第三法向前置修正。其链接新底稿未作为本批数学前提。40内容source索引和独立intake记录说明每位读者实际深度。
+
+第27研究c70b7574及回执c7096116全部raw读回。B28数学程序/旧checker重跑0；本unit536旧叶中533本地原文精确核准、三件远端由base保留。新的DRC及命中集预算后批独审。原纯幂/固定正幅度/全mesh唯一场和全部矩、同最终场非Gaussian、完整OS/聚类、光滑规范相关及全部Mobius/SCT继续OPEN。

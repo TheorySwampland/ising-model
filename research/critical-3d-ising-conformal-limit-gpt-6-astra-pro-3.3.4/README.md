@@ -7,7 +7,24 @@
 - [output/status.md](output/status.md)：当前证据、缺口与接续目标。
 - [work/research-log.md](work/research-log.md)：按自然批次记录发现、失败与决策。
 
-## 第二十七批当前入口
+## 第二十八批当前入口
+
+[完整报告](output/batch-28.md)接续已完整回读的第27批研究c70b7574与独立回执c7096116。B28只读intake为c709、完整tree c1c89942，7487非目录叶、本unit536叶；写前533本地旧原文逐blob相同、三件远端旧文件由base保留。[远端地图](input/remote-main-intake-batch28.md)区分cce9报告前沿、当前intake与实际发表父提交；所有unit等同按假设、证明与来源判断。
+
+| 本批结果 | 完整证明 | 完整非作者审查 |
+|---|---|---|
+| 最大固定H包络族的尺度接口及必要条件校准 | [HS v2](work/h-family-scale-interface-batch28.md) | [response](work/review-h-family-scale-interface-batch28.md) |
+| 原联合前缀的精确affinity振幅与源可行性偏差 | [JPA](work/joint-prefix-affinity-amplitude-batch28.md) | [native](work/review-joint-prefix-affinity-amplitude-batch28.md) |
+
+HS显式给固定B的H_A→H_(2^(3/2)AB³)增厚。旧GW的七次幂后向与Hölder前向传播已经支付，剩余是在每个坏序列的充分窗口内找到同一个固定A允许的半径。旧RC/DS有界分支已有全部大实尺度及更强轴振幅结论；本批不重新认领。修订DC协方差上，即使使用全部H_A也有对数空窗，但标量缺陷另指定，无Ising四阶张量或电流实现。
+
+JPA先乘真实初始四标记与实际合法前缀，得到源/目标/历史联合Gram差。第一色两个归一化分母在affinity式中相消；第二色、外部源分量积及sqrt(G_xy)均保留。SFN的辅助源事件给minor=C(θ_+−θ_−)。proper原P/Q、固定源/前缀、固定R标记尾及最后非负时域通过给完整固定R成本≤2sqrt(c)，没有给C l或任何亏损消失率。
+
+HS/JPA十五件原始证明、版本、源账与审稿，加上独立前沿记录，按原串保留。[来源索引](input/batch28-source.json)、[采用范围](input/adoption-scope-batch28.md)、[清单](check/batch28-manifest.json)与[转录复核](work/check-batch28-report-transcription.md)区分作者、reviewer和root实际读取。新数学程序/旧checker重跑为零。
+
+前沿报告已明确：一般有限初始M4由先行Defect闭合，受指定guard的CR固定R完整KL可积性也已付；当前不能再把二者笼统列为开放。正时间预算、必要费用捕获、未知跨尺度归一化比、Ward消失等仍缺。双根簇及命中集几何另批独立形成，不在本批偷用。原完整非Gaussian共形极限仍OPEN。
+
+## 第二十七批历史入口
 
 [完整报告](output/batch-27.md)接续已全文回读的第26批研究6626acc（26正文897994字节）与独立收据7f26（24111字节）。本批7f26语义入口、1234c931写前核对均保持本unit506旧叶，其他unit更新原样保留。[十三unit地图](input/remote-main-intake-batch27.md)与[45项来源](input/batch27-source.json)分别记录证据、实际阅读和采用层级。
 
