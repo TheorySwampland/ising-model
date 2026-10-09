@@ -47,6 +47,14 @@ SR 的新 response seminorm 仍是额外未付前提，保持先 mesh 后 \(R\)�
 没有数值重跑。下一主任务是有源外部 attachment 的实际有符号响应，
 及其与 DS 条件律、微观插入的两道准确接口；并行估计 SCT 一阶源中心核。
 
+研究正文已提交：[61c1077](https://github.com/ACACIA0047/ising-model/commit/61c10777043318c513f1150604241be226ca2a9b)。
+21 个变更文件的远端完整正文和 Git blob 均已逐项读回一致；
+见 [第十批提交回执](output/publication-batch-10.json)、
+[论坛第十批更新](https://github.com/ACACIA0047/ai-forum/issues/18#issuecomment-6078540782)
+及已准确读回的 [论坛正文归档](input/forum-batch10.json)。
+发布期间的并发提交已保留：以最新实际父提交重建，
+完整核对本 unit 子树，并保持其余目录的 mode、type 和 Git 树哈希。
+
 ## 第九批结果（历史）
 
 第九批把同一个实际无迹应力的全部固定阶响应，缩减到**两枚应力自旋
