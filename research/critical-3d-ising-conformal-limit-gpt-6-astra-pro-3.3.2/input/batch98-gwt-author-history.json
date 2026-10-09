@@ -1,0 +1,1110 @@
+{
+  "schema": "ising-3.3.2.pre-save-author-history.v1",
+  "artifact": "GWT: a fixed Gaussian-width threshold for the original magnetic response",
+  "proposed_main_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-width-magnetic-threshold.md",
+  "repository": "ACACIA0047/ising-model",
+  "fixed_source_checkpoint": "943d419ec70e758dc5f242df1253c98b0af39d6c",
+  "history_candidate_prepared_UTC": "2026-10-09 14:09:56 UTC",
+  "as_of_record": {
+    "raw_v1_frozen": false,
+    "raw_v2_frozen": true,
+    "raw_v1_created": false,
+    "raw_v2_created": true,
+    "history_object_created": false,
+    "independent_GWT_review_status": "Not asserted here; no independent review verdict is recorded by this author package.",
+    "note": "Version-as-prepared records below retain their original UNFROZEN statuses and times. The root's 14:05:59 UTC freeze and the later single raw save are separate historical events, recorded below. No status is backdated into manuscript preparation or source reading."
+  },
+  "scope_and_roles": {
+    "unit": "Ising 3.3.2",
+    "authors": [
+      "/root/batch85_energy_bridge",
+      "/root in the present session"
+    ],
+    "reader_of_sources_in_this_package": "/root/batch85_energy_bridge",
+    "author_contribution_scope": "Both current authors contributed to the finite mixed-field route, covariance/width calculations, normalization, endpoint or limit checks. Construction-side independent reconstructions do not count as nonauthor review votes.",
+    "root_source_boundary": "The present root is not assigned the source-session /root authorship or read scopes in remote GFR/VE merely because the string matches. The current root separately reported complete GWT v2 reading and was performing fresh MR/LC reading when this history package was requested; its later source receipts remain separate.",
+    "external_writes_authorized_by_this_package": false,
+    "mathematical_programs_used": false,
+    "other_unit_edits": false,
+    "original_goal": "OPEN; original E_R(u) upper budget below 2^(3/2), pure-power/full-mesh/distributional/OS/conformal claims remain unproved here."
+  },
+  "versions": [
+    {
+      "name": "v1",
+      "disposition": "Complete uncreated pre-freeze history; remains UNFROZEN at its original preparation and author-read times.",
+      "version_as_prepared": {
+        "text": "# GWT: a fixed Gaussian-width threshold for the original magnetic response\n\n**Unit:** Ising 3.3.2. **Authors and construction contributors:** /root/batch85_energy_bridge and /root in the present session. **Date:** 2026-10-09 UTC. **Fixed source checkpoint:** 943d419ec70e758dc5f242df1253c98b0af39d6c. **Status of this author version:** complete analytic candidate, before independent whole-manuscript review. Later review, adoption and publication are separate acts. The original three-dimensional critical Ising non-Gaussian conformal-limit problem remains OPEN.\n\n## 1. Original model and the quantitative result\n\nKeep the nearest-neighbor ferromagnetic Ising model on \\(\\mathbb Z^3\\) at its original \\(\\beta_c\\). Let \\(\\mu_0\\) be its translation-invariant zero-field free state, and let \\(m(h)=\\langle\\sigma_0\\rangle^+_{\\beta_c,h}\\), \\(h>0\\), be the homogeneous plus-state magnetization. The field is dimensionless: its Gibbs-exponent term is \\(h\\sum_x\\sigma_x\\). Every finite free subgraph with fields in \\([0,h]\\) has each site magnetization at most \\(m(h)\\), by the finite GKS and plus-state comparisons recalled in Section 2.\n\nFor every real \\(R\\ge1\\), use the complete original Gaussian source, without a hard cutoff:\n\\[\n \\begin{split}\n w_R(x)&=\\exp[-|x|_2^2/(2R^2)],&\n X_R&=\\sum_xw_R(x)\\sigma_x,&\n W_R&=\\sum_xw_R(x),\\\\\n S_R&=\\sum_xw_R(x)^2,&\n G(z)&=E_{\\mu_0}\\sigma_0\\sigma_z,&\n C_R&=E_{\\mu_0}X_R^2,\\\\\n \\delta_R&=\\frac{3C_R^2-E_{\\mu_0}X_R^4}{2C_R^2},&\n E_R(u)&=\\frac{W_Rm(u/\\sqrt{C_R})}{u\\sqrt{C_R}}\\quad(u>0).\n \\end{split}\n \\tag{GWT1}\n\\]\nAll these source sums are finite; \\(C_R\\ge S_R>0\\). The diagnostic is the original **half-Binder convention** \\(\\delta_R=-\\kappa_4(X_R)/(2C_R^2)\\), for which \\(0\\le\\delta_R\\le1\\). In particular, a single symmetric Ising spin has \\(\\delta=1\\). The field denominator in \\(E_R(u)\\) is always the original \\(\\sqrt{C_R}\\).\n\nFor a fixed real width multiplier \\(a>1\\), define\n\\[\n \\begin{split}\n \\kappa(a)&=\\left(\\frac{2a^2}{1+a^2}\\right)^{3/2},&\n \\theta(a)&=\\frac{3}{4a^2-1},&\n L_a&=(2a)^{12(1-\\theta(a))},\\\\\n \\eta_R&=\\sum_{n\\in\\mathbb Z^3\\setminus\\{0\\}}\n                   e^{-\\pi^2R^2|n|_2^2},&\n q_R&=\\frac{[1-\\eta_R]_+}{1+\\eta_R}.\n \\end{split}\n \\tag{GWT2}\n\\]\nHere \\(0<\\theta(a)<1\\), \\(0\\le q_R\\le1\\), and \\(q_R\\to1\\) through all real \\(R\\to\\infty\\). Moreover \\(\\kappa(a)\\) increases from \\(1\\) to \\(2^{3/2}\\).\n\n**Theorem 1.** For every real \\(R\\ge1\\), every \\(u>0\\), and every fixed real \\(a>1\\),\n\\[\n \\boxed{\\begin{split}\n E_R(u)&\\ge \\kappa(a)q_R-\\frac{u^2}{3}L_a\\delta_R^{\\theta(a)},\\\\\n \\delta_R&\\ge\n \\left(\\frac{3[\\kappa(a)q_R-E_R(u)]_+}{u^2L_a}\\right)^{1/\\theta(a)}.\n \\end{split}}\n \\tag{GWT3}\n\\]\nThe second line is a consequence of the first and nonnegativity of \\(\\delta_R\\). Neither statement assumes a power law, a susceptibility exponent, or an upper bound on \\(E_R(u)\\).\n\n**Corollary 2, collapse consequence.** For any sequence of real \\(R_j\\to\\infty\\) satisfying \\(\\delta_{R_j}\\to0\\), and any fixed \\(u>0\\),\n\\[\n \\liminf_{j\\to\\infty}E_{R_j}(u)\\ \\ge\\ 2^{3/2}.\n \\tag{GWT4}\n\\]\nThe width \\(a\\) is held fixed before the scale limit. Taking the supremum over fixed \\(a>1\\) only afterward proves this statement.\n\n**Corollary 3, a sufficient original-model budget.** Fix \\(u\\ge2\\) and \\(1\\le M<2^{3/2}\\). Select one finite \\(a>1\\) with \\(\\kappa(a)>M\\). If \\(E_R(u)\\le M\\) for every sufficiently large real \\(R\\), then, for every sufficiently large real \\(R\\),\n\\[\n \\boxed{\\quad\n \\delta_R\\ge D(u,M,a):=\n \\left(\\frac{3(\\kappa(a)-M)}{2u^2L_a}\\right)^{1/\\theta(a)}>0.\n \\quad}\n \\tag{GWT5}\n\\]\nThis enlarges the sufficient magnetic range accessible from the previously paid GFR threshold near \\(1\\). It does not establish the hypothesis \\(E_R(u)\\le M\\) at the original critical point. The explicit floor here need not numerically dominate GFR's floor when both apply.\n\nThe proof uses a wider Gaussian only as a response test in the same original spin law. A positive fourth-cumulant measure transfers its error back to \\(\\delta_R\\), and exact Gaussian Fourier and convolution identities preserve the original normalization.\n\n## 2. Finite GHS transfers the wider-source response deficit\n\nThe finite correlation input is GHS in its site-dependent form. For a finite ferromagnetic pair-interaction graph and every nonnegative vector of site fields \\(b\\), it states\n\\[\n \\kappa_{3;b}(\\sigma_i,\\sigma_j,\\sigma_k)\\le0\n \\qquad\\text{for all physical vertices }i,j,k,\n \\tag{GWT6}\n\\]\nincluding repeated physical positions. This is the general finite statement in Camia–Garban–Newman, Theorem 3.6, identified in Section 8. No planar field or scaling theorem from that paper is used.\n\nLet \\(H\\) be a nonempty finite free induced subgraph of the original lattice, with the original couplings. Take real weights \\(0\\le f_x\\le v_x\\le1\\), with every \\(v_x>0\\). Write \\(X_f=\\sum_Hf_x\\sigma_x\\), \\(X_v=\\sum_Hv_x\\sigma_x\\), \\(W_f=\\sum_Hf_x\\), \\(C_v=E_{H,0}X_v^2>0\\), and \\(C_{fv}=E_{H,0}X_fX_v\\). All following derivatives are derivatives of finite partition functions.\n\nAlong the field \\(sv\\), GHS gives\n\\(\\frac{d}{ds}\\operatorname{Cov}_{H,sv}(\\sigma_x,\\sigma_y)\n=\\sum_zv_z\\kappa_{3;H,sv}(\\sigma_x,\\sigma_y,\\sigma_z)\\le0\\).\nThe finite zero-field state is spin-flip symmetric. Integrating the derivative of a site mean therefore gives nonnegative site deficits\n\\[\n d_x(h):=h\\sum_{y\\in H}v_yG_H(x,y)-E_{H,hv}\\sigma_x\\ge0,\n \\qquad h>0,\n \\quad G_H(x,y)=E_{H,0}\\sigma_x\\sigma_y.\n \\tag{GWT7}\n\\]\nLet \\(M_v(h)=E_{H,hv}X_v\\). Since \\(f\\le v\\), summing the same deficits first with \\(f\\), then with \\(v\\), gives\n\\[\n \\begin{split}\n hC_{fv}-E_{H,hv}X_f\n &=\\sum_xf_xd_x(h)\n \\le\\sum_xv_xd_x(h)=hC_v-M_v(h),\\\\\n W_fm(h)&\\ge E_{H,hv}X_f\n \\ge hC_{fv}-[hC_v-M_v(h)].\n \\end{split}\n \\tag{GWT8}\n\\]\nFor the first inequality of the second line, raise \\(hv_x\\) to \\(h\\) on \\(H\\), enlarge to finite boxes by adding nonnegative fields and couplings, compare with plus boundary, and take the homogeneous plus-state limit. These are comparisons of site means. No monotonicity of positive-field covariances under adding couplings or changing domains is asserted.\n\nThe scalar remainder in (GWT8) is already controlled by the finite Lee–Yang result of MR. With \\(\\delta_v=(3C_v^2-E_{H,0}X_v^4)/(2C_v^2)\\), MR Lemma 2.1 and the identities recorded in LC6 give\n\\[\n E_{H,0}e^{hX_v}=\\prod_j(1+h^2\\lambda_j),\\qquad\n \\lambda_j>0,\\qquad\n \\sum_j\\lambda_j=C_v/2,\\qquad\n \\sum_j\\lambda_j^2=\\delta_v C_v^2/6.\n \\tag{GWT9}\n\\]\nMultiplicities are included. This is the finite bounded-spin, positive-real-weight product with no Gaussian exponential factor; the full finite proof in MR was read. Its locally convergent logarithmic derivative gives, at every \\(h>0\\),\n\\[\n 0\\le hC_v-M_v(h)\n =2h^3\\sum_j\\frac{\\lambda_j^2}{1+h^2\\lambda_j}\n \\le\\frac{h^3}{3}\\delta_v C_v^2.\n \\tag{GWT10}\n\\]\nThis is the upper half of the credited MR response-deficit estimate, not a Taylor approximation. LC7's Jensen form supplies a stronger denominator if desired, but none is needed here.\n\nCombining (GWT8) and (GWT10), for exactly the same finite graph, weights and field,\n\\[\n W_fm(h)\\ge hC_{fv}-\\frac{h^3}{3}\\delta_v C_v^2.\n \\tag{GWT11}\n\\]\nThe mixed observation \\(X_f\\) and the tilted source \\(X_v\\) have not been identified with each other.\n\n## 3. Outer boxes first, with fixed complete Gaussian sources\n\nFix real \\(R\\ge1\\), \\(a>1\\), and \\(h>0\\). In (GWT11), take free boxes \\(H_n\\uparrow\\mathbb Z^3\\), \\(f=w_R|_{H_n}\\), and \\(v=w_{aR}|_{H_n}\\). Then \\(f\\le v\\le1\\), and all \\(v_x\\) are strictly positive.\n\nHere is the limit justification. For each fixed width \\(s\\), the deterministic source tail \\(\\sum_{x\\notin H_k}w_s(x)\\) tends to zero. For \\(n\\ge k\\), the contribution to \\(X_{s,H_n}\\) outside \\(H_k\\) has absolute value at most this tail, while \\(|X_{s,H_n}|\\le W_s\\). Local convergence of the zero-field finite free states to \\(\\mu_0\\), followed by this uniform tail bound, yields convergence of all moments used here, including mixed second moments and the fourth moments at widths \\(R\\) and \\(aR\\).\n\nThe same argument applies to the finite tilted numerator and denominator: at fixed \\(h\\), the functions \\(e^{hX_v}\\) and \\(X_fe^{hX_v}\\) are bounded and uniformly approximated by their finite-window versions. Every denominator \\(E_{H_n,0}e^{hX_{v,H_n}}\\) is at least one by symmetry. Thus\n\\[\n \\lim_{n\\to\\infty}E_{H_n,hv}X_{f,H_n}\n =\\frac{E_{\\mu_0}[X_Re^{hX_{aR}}]}\n        {E_{\\mu_0}e^{hX_{aR}}},\n \\qquad\n C_{R,aR}:=E_{\\mu_0}X_RX_{aR}.\n \\tag{GWT12}\n\\]\nThe scalar response for \\(v\\) converges by the same reasoning. In particular, (GWT11) passes to these actual complete-source quantities. We pass already proved finite inequalities, rather than differentiating an infinite homogeneous state or assuming an infinite Lee–Yang product has no Gaussian factor.\n\nOnly after this fixed-\\(R,a,h\\) passage, put \\(h=u/\\sqrt{C_R}\\). Dividing the limiting inequality by \\(hC_R>0\\) gives\n\\[\n E_R(u)\\ge\n \\frac{C_{R,aR}}{C_R}\n -\\frac{u^2}{3}\\,\n       \\delta_{aR}\\left(\\frac{C_{aR}}{C_R}\\right)^2 .\n \\tag{GWT13}\n\\]\nThe wider source has not changed the original denominator. It remains to bound its fourth-order error and the mixed covariance using quantities at the original width.\n\n## 4. Nonnegative fourth-cumulant weights and width interpolation\n\nThe required pointwise sign follows from the same finite GHS input. On a finite zero-field free graph, fix four physical labels \\(i,j,k,l\\), with repetitions allowed. Define \\(F(t)=\\kappa_{3;t e_l}(\\sigma_i,\\sigma_j,\\sigma_k)\\) for \\(t\\ge0\\). GHS says \\(F(t)\\le0\\), while spin-flip symmetry gives \\(F(0)=0\\). Finite analyticity and differentiation of the cumulant-generating function imply\n\\[\n U_{4;H}(i,j,k,l)\n =F'(0+)\\le0,\\qquad\n U_{4;H}(i,j,k,l)\n =E_{H,0}(\\sigma_i\\sigma_j\\sigma_k\\sigma_l)\n  -G_H(i,j)G_H(k,l)-G_H(i,k)G_H(j,l)-G_H(i,l)G_H(j,k).\n \\tag{GWT14}\n\\]\nA repeated label means repeated differentiation of the same field coordinate, so the argument includes the diagonal cases. Passing fixed local moments to \\(\\mu_0\\) proves the corresponding infinite-state sign.\n\nLet \\(\\Gamma(\\boldsymbol x)=-U_4(x_1,x_2,x_3,x_4)\\ge0\\) on ordered four-tuples in \\((\\mathbb Z^3)^4\\). Bounded spins give \\(|U_4|\\le4\\), so the complete-source cumulant sums converge absolutely. For every fixed \\(s>0\\),\n\\[\n \\Delta_s:=-\\kappa_4(X_s)\n  =\\sum_{\\boldsymbol x}\\Gamma(\\boldsymbol x)\n                         \\prod_{j=1}^4w_s(x_j)\n  =2\\delta_s C_s^2\\ge0.\n \\tag{GWT15}\n\\]\nAlso \\(E_{\\mu_0}X_s^4\\ge C_s^2\\) by Cauchy–Schwarz, giving \\(\\delta_s\\le1\\). This proves the normalization bounds used above.\n\nFor \\(a>1\\), the value \\(\\theta=\\theta(a)\\) in (GWT2) is chosen so that\n\\[\n \\frac1{a^2}=\\theta+\\frac{1-\\theta}{4a^2},\n \\qquad\n w_{aR}(x)=w_R(x)^\\theta w_{2aR}(x)^{1-\\theta}.\n \\tag{GWT16}\n\\]\nHölder's inequality on the nonnegative countable measure with masses \\(\\Gamma(\\boldsymbol x)\\) yields\n\\[\n \\begin{split}\n \\Delta_{aR}&\\le\\Delta_R^\\theta\\Delta_{2aR}^{1-\\theta},\\\\\n \\delta_{aR}\\frac{C_{aR}^2}{C_R^2}\n &\\le\n \\delta_R^\\theta\\delta_{2aR}^{1-\\theta}\n       \\left(\\frac{C_{2aR}}{C_R}\\right)^{2(1-\\theta)}\n \\le\n \\delta_R^\\theta\n       \\left(\\frac{C_{2aR}}{C_R}\\right)^{2(1-\\theta)} .\n \\end{split}\n \\tag{GWT17}\n\\]\nOne can first apply Hölder to finite sets of tuples and then use monotone convergence; the weighted totals are finite. If one of the totals is zero, the same inequality follows directly. The half-Binder factors cancel exactly: \\(2^\\theta2^{1-\\theta}/2=1\\). There is no missing factor \\(2^{1-\\theta}\\); that factor would belong to a different convention using \\(-\\kappa_4/C^2\\), whose universal upper bound is \\(2\\).\n\n## 5. Exact Gaussian variance dilation, including every lattice alias\n\nTranslation invariance and positivity of covariance give a finite nonnegative spectral measure \\(\\rho\\) on \\(\\mathbb T^3=[-\\pi,\\pi]^3\\), with total mass \\(G(0)=1\\), such that\n\\[\n G(z)=\\int_{\\mathbb T^3}e^{ip\\cdot z}\\rho(dp),\n \\qquad\n C_s=\\int_{\\mathbb T^3}|\\widehat w_s(p)|^2\\rho(dp),\n \\qquad\n \\widehat w_s(p)=\\sum_xw_s(x)e^{ip\\cdot x}.\n \\tag{GWT18}\n\\]\nPositive definiteness follows directly from \\(E_{\\mu_0}|\\sum_xc_x\\sigma_x|^2\\ge0\\); the spectral representation is the standard covariance representation for a stationary lattice field. No spectral density is assumed. The source sums are absolutely convergent, justifying the displayed integral interchange.\n\nPoisson summation for the Gaussian gives an everywhere positive Fourier transform with all aliases retained. Therefore, for every real \\(b\\ge1\\) and \\(R>0\\),\n\\[\n \\begin{split}\n \\widehat w_R(p)&=(\\sqrt{2\\pi}R)^3\n      \\sum_{n\\in\\mathbb Z^3}e^{-R^2|p+2\\pi n|_2^2/2}>0,\\\\\n 0<\\widehat w_{bR}(p)&\\le b^3\\widehat w_R(p),\n \\qquad C_{bR}\\le b^6C_R .\n \\end{split}\n \\tag{GWT19}\n\\]\nThe Fourier comparison is termwise in the alias sum, and the variance comparison follows by squaring and integrating against the same nonnegative \\(\\rho\\). It does not discard high frequencies or require a critical covariance power law.\n\nUsing \\(b=2a\\) in (GWT17) gives the original-width error estimate\n\\[\n \\delta_{aR}\\left(\\frac{C_{aR}}{C_R}\\right)^2\n \\le (2a)^{12(1-\\theta(a))}\\delta_R^{\\theta(a)}\n =L_a\\delta_R^{\\theta(a)}.\n \\tag{GWT20}\n\\]\nThis is a fixed-width estimate in the original infinite free state, not a comparison of positive-field covariances across domains.\n\n## 6. Mixed Gaussian convolution with a uniform phase error\n\nDefine \\(A_{R,aR}(z)=\\sum_xw_R(x)w_{aR}(x+z)\\) and \\(A_R(z)=A_{R,R}(z)\\). Completing the square, with no restriction on the displacement \\(z\\), gives\n\\[\n \\begin{split}\n A_{R,aR}(z)\n &=\\exp\\!\\left[-\\frac{|z|_2^2}{2(1+a^2)R^2}\\right]\n   \\sum_x\\exp\\!\\left[-\\frac{1+a^{-2}}{2R^2}\n               \\left|x+\\frac{z}{1+a^2}\\right|_2^2\\right],\\\\\n A_R(z)\n &=\\exp[-|z|_2^2/(4R^2)]\n   \\sum_x\\exp[-|x+z/2|_2^2/R^2].\n \\end{split}\n \\tag{GWT21}\n\\]\nFor any real shift \\(\\tau\\), Poisson summation for a shifted Gaussian shows\n\\[\n \\begin{split}\n \\sum_xe^{-|x+\\tau|_2^2/R^2}\n   &=\\pi^{3/2}R^3[1+\\varepsilon_R(\\tau)],\n        &|\\varepsilon_R(\\tau)|&\\le\\eta_R,\\\\\n \\sum_xe^{-(1+a^{-2})|x+\\tau|_2^2/(2R^2)}\n   &=\\pi^{3/2}R^3\\kappa(a)[1+\\varepsilon_{R,a}(\\tau)],\n        &|\\varepsilon_{R,a}(\\tau)|&\\le\\eta_R .\n \\end{split}\n \\tag{GWT22}\n\\]\nIn the first line the nonzero dual terms have moduli \\(e^{-\\pi^2R^2|n|^2}\\). In the second they have moduli \\(e^{-2\\pi^2a^2R^2|n|^2/(1+a^2)}\\), bounded by the first ones because \\(a>1\\). All shift phases have modulus one; no special sublattice of \\(z\\) is selected.\n\nIf \\(\\eta_R<1\\), dividing the lower mixed estimate by the upper same-width estimate in (GWT21)–(GWT22) yields\n\\[\n \\frac{A_{R,aR}(z)}{A_R(z)}\n \\ge \\kappa(a)\\frac{1-\\eta_R}{1+\\eta_R}\n       \\exp\\!\\left[\\frac{(a^2-1)|z|_2^2}\n                         {4(1+a^2)R^2}\\right]\n \\ge \\kappa(a)q_R .\n \\tag{GWT23}\n\\]\nIf \\(\\eta_R\\ge1\\), the last inequality follows instead from \\(q_R=0\\) and positivity of both convolutions. This proves the last bound for every real \\(R\\ge1\\). The series defining \\(\\eta_R\\) converges, and domination by its summable \\(R=1\\) terms proves \\(\\eta_R\\to0\\) through all real scales.\n\nSince the original zero-field correlations satisfy \\(G(z)\\ge0\\), absolute summability and (GWT23) give\n\\[\n C_{R,aR}=\\sum_zG(z)A_{R,aR}(z)\n \\ge \\kappa(a)q_R\\sum_zG(z)A_R(z)\n =\\kappa(a)q_R C_R.\n \\tag{GWT24}\n\\]\nThis lower mixed-covariance estimate and the upper variance-dilation estimate (GWT19) are different uses of positivity. Neither requires replacing the lattice covariance by a continuum kernel.\n\n## 7. Consequences, endpoint calibration, and the remaining original cost\n\nSubstitution of (GWT20) and (GWT24) in (GWT13) proves (GWT3). For any collapse sequence and fixed \\(u>0\\), fix \\(a>1\\) in that inequality, take the scale liminf, and obtain \\(\\liminf E_{R_j}(u)\\ge\\kappa(a)\\). Taking the supremum over fixed \\(a\\) proves (GWT4). No uniformity in a growing \\(a=a_R\\) is asserted or required.\n\nFor (GWT5), choose \\(a\\) once with \\(\\kappa=\\kappa(a)>M\\). Since \\(\\eta_R\\to0\\), for every sufficiently large real \\(R\\),\n\\[\n \\eta_R\\le\\frac{\\kappa-M}{3\\kappa+M}\n \\quad\\Longrightarrow\\quad\n \\kappa q_R\\ge\\frac{\\kappa+M}{2}.\n \\tag{GWT25}\n\\]\nThe displayed upper bound on \\(\\eta_R\\) is strictly below one. Inserting the eventual \\(E_R(u)\\le M\\) hypothesis into (GWT3) now proves (GWT5). For a hypothesis \\(\\limsup_{R\\to\\infty}E_R(u)<2^{3/2}\\), choose an intermediate fixed \\(M<2^{3/2}\\) above that limsup to obtain the same positive-floor conclusion. The quantifiers concern every sufficiently large real \\(R\\), not only integer or dyadic scales.\n\nOne fully explicit choice is \\(M=2\\) and \\(a=2\\):\n\\[\n \\kappa(2)=(8/5)^{3/2}>2,\\qquad\n \\theta(2)=1/5,\\qquad L_2=4^{48/5},\\qquad\n D(u,2,2)=\n \\left(\\frac{3((8/5)^{3/2}-2)}\n              {2u^2\\,4^{48/5}}\\right)^5>0.\n \\tag{GWT26}\n\\]\nThe inequality \\((8/5)^{3/2}>2\\) is equivalent to \\(512>500\\). This is an explicit, possibly small, original Binder floor conditional on the original eventual magnetic bound \\(E_R(u)\\le2\\). It is not a proof of that magnetic bound.\n\nThere is a simple calibration of the universal method, outside the target model. For independent zero-field symmetric spins at \\(\\beta=0\\), one has\n\\[\n C_R=S_R,\\qquad\n \\delta_R=\\frac{\\sum_xw_R(x)^4}{S_R^2}\\longrightarrow0,\\qquad\n E_R(u)=\\frac{W_R}{S_R}\\,\n        \\frac{\\tanh(u/\\sqrt{S_R})}{u/\\sqrt{S_R}}\n       \\longrightarrow2^{3/2}\n \\quad\\text{at every fixed }u>0.\n \\tag{GWT27}\n\\]\nGaussian Poisson summation gives \\(W_R\\sim(2\\pi)^{3/2}R^3\\), \\(S_R\\sim\\pi^{3/2}R^3\\), and \\(\\sum w_R^4=O(R^3)\\). Moreover \\(W_R/S_R\\le2^{3/2}\\) exactly by the same termwise dilation comparison at \\(p=0\\), and \\(\\tanh h/h<1\\) for \\(h>0\\). Thus even the eventual bound \\(E_R(u)\\le2^{3/2}\\) is compatible with collapse in the broad stationary ferromagnetic class used by this proof. The constant is an endpoint limitation of that broad input class; no optimal threshold for the original critical model is claimed. The independent-spin example is not a counterexample at the original \\(\\beta_c\\).\n\n**Remaining cost.** An actual original-model upper estimate below \\(2^{3/2}\\), at one fixed \\(u\\ge2\\) and at every sufficiently large real \\(R\\), remains to be proved. Arbitrary boundedness of \\(E_R(u)\\) does not meet this requirement. The result supplies neither a critical magnetic upper exponent with its spatial amplitude, nor the full non-Gaussian conformal scaling limit. A positive Binder floor alone would still leave the original pure-power normalization, full-mesh uniqueness, distributional convergence, OS properties and conformal/Möbius covariance to be established by their own applicable proofs.\n\n## 8. Exact sources, bounded overlap, and author-role boundary\n\nThe principal inherited finite inputs are MR's arbitrary-positive-real-source Lee–Yang product and its response estimate, LC's normalization and Jensen sharpening, and the standard finite GHS statement. Their use is separated from the new mixed-width transfer, the fourth-cumulant Hölder step, and the explicit original-response threshold.\n\nAll repository objects below were fetched from ACACIA0047/ising-model and their complete bodies were hashed. The indicated read scopes are actual semantic reads; they are not independent review votes for this manuscript. P336 and P339 mean the equal-status units Ising 3.3.6 and Ising 3.3.9.\n\n| Source object | Actual Git blob | Complete body identity and actual read scope |\n| --- | --- | --- |\n| P336 work/batch15-spatial-magnetic-response.md (MR) | 656b67288e43c8fc86d6941276f735e669c8e25b | 24,531 B / 398 LF; SHA256 0325b79f5b61f358f6d1fdab30d575b72dff853bc34b4a6fc194c36474a3cb16; all 398 LF, especially the full finite product proof and MR9–MR13. |\n| P336 work/batch15-relative-deficit-capture.md (LC) | 6ab7dd5a4b84df8275e6c5e7d1bee2a661c3b7f6 | 24,714 B / 398 LF; SHA256 fdb09bd0a7a06ede11d68f9fa9bda056f25f0064c1fc0b350b9ad4c7521c87b1; all 398 LF, including the complete LC6–LC7 proof and its half-Binder convention. |\n| Own work/gaussian-field-removal.md (GFR) | 3d1a322c706a5cc1312ffdc0bdc0dca8a5178f29 | 20,041 B / 335 LF; SHA256 3cb5898efe66c824141187767d349f700ce7db27c0bac79a09b651f74b2ec0d9; all 335 LF and all GFR1–GFR27. |\n| Own work/review-gaussian-field-removal.md | 16a33db78b4eb6ed6d0670304b010d61c0cae0e1 | 24,472 B / 220 LF; SHA256 cc2bda5064c9da1f3052209d375feb5effa1ec69ea1ce058401de3ad23d54f83; all 220 LF, including the distinct source-ledger correction history. |\n| P339 work/magnetic-window.md (MW) | e5f3a966d5af1991c197106e07fd68a62fdf6951 | 21,184 B / 404 LF; SHA256 d12469fbcacb2ee06791d25ab853e24eee982b415fa15d949b07e6a2ff45d9f2; all 404 LF and MW1–MW36. |\n| P339 complete paired MW review, identified by this immutable blob | b076b286896df7b567fbd59ed1a68f71de073630 | 17,551 B / 212 LF; SHA256 f8a5bca8dfcec314585024040361deebc9c36767cfe96aa5e59c114f4c78491a; all 212 LF. |\n| P337 output/batch-010.md | 7ae220d2cd48799bd8cddf788c590c31017fc409 | 22,083 B / 288 LF; SHA256 9073e1d8ce43e44c2c5fc44c10a6bfe987e85cec104c4901d7d26c46c98ca9d2; the complete 288-LF report only. |\n\nThe fixed-checkpoint path fetches of GFR main and its review were separately verified to equal the listed blobs. MR, LC, MW and the MW review were freshly fetched and fully read for this continuation. MR and LC's paired review bodies were not freshly fetched in this task; no additional review credit is inferred. The P337 report was read completely, but the TG/TW/BS/LS/DP main manuscripts and their reviews were not adopted as direct proof premises.\n\n**Primary finite GHS source.** Camia, Garban and Newman, *Planar Ising magnetization field I. Uniqueness of the critical scaling limit*, official [arXiv:1205.6610v5 PDF](https://arxiv.org/pdf/1205.6610v5), 6 March 2015, Theorem 3.6 on printed page 27 of the electronic reprint (PDF page index 26). The PDF-text version/header and the complete general finite statement, renderer lines 1815–1822, were read directly; adjoining Corollary 3.7 was read for context. The theorem is explicitly for an arbitrary finite ferromagnetic graph and arbitrary nonnegative site fields. This is a direct read of its stated finite input, not a claim to have re-proved the original GHS paper or read the complete planar paper. An earlier cross-check read Theorem 1.5 of the same authors' *The Ising magnetization exponent on Z² is 1/15*, official [arXiv:1205.6612v4 PDF](https://arxiv.org/pdf/1205.6612v4), 17 June 2013, printed page 4 (PDF index 3), and the dimensionless-field definition. No two-dimensional exponent, RSW result or field-amplitude theorem is imported. These were PDF-text reads; no screenshot pixels or visual proof check is claimed.\n\n**Bounded overlap.** GFR already pays a strict full-Gaussian field-removal gain under its actual \\(E_R(u)\\le M\\) hypothesis, and a near-one sufficient threshold. MW already analyzes a specified class of actual sitewise clipping upper estimates and its same-field covariance-loss limitation. The present argument supplies a different, explicitly derived sufficient range by transferring a wider source's scalar deficit to the original observation. The P337 batch-010 report concerns energy tilts, growing-box transfer, conditional bulk-scaling hypotheses and deletion/Schur interfaces; it does not state the present fixed-width magnetic threshold. This bounded comparison is not a claim to have searched every earlier unit file or proved absence of every historical variant.\n\nDuring the preceding GFR intake, the entire VE main and review were also read: main e4d63ad019252def59647351b0bc8caa105bda5d, 15,612 B / 397 LF, SHA256 88e2966606bba80dcbcc6ce57a9d3f562bc8d10ce2abacdeb2b1287d1fb09e75; review 6b4be6a806115ad2a5baec4053527144ee73ea52, 16,371 B / 253 LF, SHA256 e34422b6d49b1fb63927f22433711346ecc5d5f480f60e8412413c4507d0498b. The all-ratio susceptibility input reviewed there is not needed by this proof: (GWT19) is an exact fixed-source Fourier comparison. No unreviewed implication from another route is substituted for the remaining magnetic upper bound.\n\nBoth present authors contributed to the construction and its normalization/limit checks; neither is counted as an independent reviewer. The source-session author/contributor identities recorded in GFR and other earlier manuscripts remain their own histories and are not assigned to the present root merely by matching the name /root. The mixed-width route was constructed before this manuscript's author performed the later whole-HRB author acceptance; HRB supplies no additional proof premise or independent vote here. No mathematical checker, simulation, enumeration or other-unit edit was used. At completion of this author version, the original problem and the explicit magnetic upper-budget requirement above remain OPEN.\n",
+        "bytes": 24545,
+        "lines": 346,
+        "sha256": "9a04de0234c4216857eaa1a236d6020f24df63bc5ee4d789eea81ecd829f943b",
+        "git_blob_sha": "5b6e17c00fb02837930f69298d811b38857f137b",
+        "preparedUTC": "2026-10-09 13:55:02 UTC",
+        "status": "complete first text, UNFROZEN, not yet full author read"
+      },
+      "complete_author_read_receipt": {
+        "completedUTC": "2026-10-09 13:56:11 UTC",
+        "readScope": "Full 346 LF / GWT1–GWT27; source2013 page locator corrected in next author version; alignment environment will be normalized before freeze. Mathematical derivation otherwise accepted as construction-side check, no independent review."
+      },
+      "independent_full_text_and_serialized_backups_equal": true,
+      "CR_count": 0,
+      "terminal_LF_count": 1,
+      "display_tags": [
+        "GWT1",
+        "GWT2",
+        "GWT3",
+        "GWT4",
+        "GWT5",
+        "GWT6",
+        "GWT7",
+        "GWT8",
+        "GWT9",
+        "GWT10",
+        "GWT11",
+        "GWT12",
+        "GWT13",
+        "GWT14",
+        "GWT15",
+        "GWT16",
+        "GWT17",
+        "GWT18",
+        "GWT19",
+        "GWT20",
+        "GWT21",
+        "GWT22",
+        "GWT23",
+        "GWT24",
+        "GWT25",
+        "GWT26",
+        "GWT27"
+      ]
+    },
+    {
+      "name": "v2",
+      "disposition": "Current complete candidate, still UNFROZEN at its original preparation and author-read times; exact raw bytes not changed by this history package.",
+      "version_as_prepared": {
+        "text": "# GWT: a fixed Gaussian-width threshold for the original magnetic response\n\n**Unit:** Ising 3.3.2. **Authors and construction contributors:** /root/batch85_energy_bridge and /root in the present session. **Date:** 2026-10-09 UTC. **Fixed source checkpoint:** 943d419ec70e758dc5f242df1253c98b0af39d6c. **Status of this author version:** complete analytic candidate, before independent whole-manuscript review. Later review, adoption and publication are separate acts. The original three-dimensional critical Ising non-Gaussian conformal-limit problem remains OPEN.\n\n## 1. Original model and the quantitative result\n\nKeep the nearest-neighbor ferromagnetic Ising model on \\(\\mathbb Z^3\\) at its original \\(\\beta_c\\). Let \\(\\mu_0\\) be its translation-invariant zero-field free state, and let \\(m(h)=\\langle\\sigma_0\\rangle^+_{\\beta_c,h}\\), \\(h>0\\), be the homogeneous plus-state magnetization. The field is dimensionless: its Gibbs-exponent term is \\(h\\sum_x\\sigma_x\\). Every finite free subgraph with fields in \\([0,h]\\) has each site magnetization at most \\(m(h)\\), by the finite GKS and plus-state comparisons recalled in Section 2.\n\nFor every real \\(R\\ge1\\), use the complete original Gaussian source, without a hard cutoff:\n\\[\n \\begin{aligned}\n w_R(x)&=\\exp[-|x|_2^2/(2R^2)],&\n X_R&=\\sum_xw_R(x)\\sigma_x,&\n W_R&=\\sum_xw_R(x),\\\\\n S_R&=\\sum_xw_R(x)^2,&\n G(z)&=E_{\\mu_0}\\sigma_0\\sigma_z,&\n C_R&=E_{\\mu_0}X_R^2,\\\\\n \\delta_R&=\\frac{3C_R^2-E_{\\mu_0}X_R^4}{2C_R^2},&\n E_R(u)&=\\frac{W_Rm(u/\\sqrt{C_R})}{u\\sqrt{C_R}}\\quad(u>0).\n \\end{aligned}\n \\tag{GWT1}\n\\]\nAll these source sums are finite; \\(C_R\\ge S_R>0\\). The diagnostic is the original **half-Binder convention** \\(\\delta_R=-\\kappa_4(X_R)/(2C_R^2)\\), for which \\(0\\le\\delta_R\\le1\\). In particular, a single symmetric Ising spin has \\(\\delta=1\\). The field denominator in \\(E_R(u)\\) is always the original \\(\\sqrt{C_R}\\).\n\nFor a fixed real width multiplier \\(a>1\\), define\n\\[\n \\begin{aligned}\n \\kappa(a)&=\\left(\\frac{2a^2}{1+a^2}\\right)^{3/2},&\n \\theta(a)&=\\frac{3}{4a^2-1},&\n L_a&=(2a)^{12(1-\\theta(a))},\\\\\n \\eta_R&=\\sum_{n\\in\\mathbb Z^3\\setminus\\{0\\}}\n                   e^{-\\pi^2R^2|n|_2^2},&\n q_R&=\\frac{[1-\\eta_R]_+}{1+\\eta_R}.\n \\end{aligned}\n \\tag{GWT2}\n\\]\nHere \\(0<\\theta(a)<1\\), \\(0\\le q_R\\le1\\), and \\(q_R\\to1\\) through all real \\(R\\to\\infty\\). Moreover \\(\\kappa(a)\\) increases from \\(1\\) to \\(2^{3/2}\\).\n\n**Theorem 1.** For every real \\(R\\ge1\\), every \\(u>0\\), and every fixed real \\(a>1\\),\n\\[\n \\boxed{\\begin{aligned}\n E_R(u)&\\ge \\kappa(a)q_R-\\frac{u^2}{3}L_a\\delta_R^{\\theta(a)},\\\\\n \\delta_R&\\ge\n \\left(\\frac{3[\\kappa(a)q_R-E_R(u)]_+}{u^2L_a}\\right)^{1/\\theta(a)}.\n \\end{aligned}}\n \\tag{GWT3}\n\\]\nThe second line is a consequence of the first and nonnegativity of \\(\\delta_R\\). Neither statement assumes a power law, a susceptibility exponent, or an upper bound on \\(E_R(u)\\).\n\n**Corollary 2, collapse consequence.** For any sequence of real \\(R_j\\to\\infty\\) satisfying \\(\\delta_{R_j}\\to0\\), and any fixed \\(u>0\\),\n\\[\n \\liminf_{j\\to\\infty}E_{R_j}(u)\\ \\ge\\ 2^{3/2}.\n \\tag{GWT4}\n\\]\nThe width \\(a\\) is held fixed before the scale limit. Taking the supremum over fixed \\(a>1\\) only afterward proves this statement.\n\n**Corollary 3, a sufficient original-model budget.** Fix \\(u\\ge2\\) and \\(1\\le M<2^{3/2}\\). Select one finite \\(a>1\\) with \\(\\kappa(a)>M\\). If \\(E_R(u)\\le M\\) for every sufficiently large real \\(R\\), then, for every sufficiently large real \\(R\\),\n\\[\n \\boxed{\\quad\n \\delta_R\\ge D(u,M,a):=\n \\left(\\frac{3(\\kappa(a)-M)}{2u^2L_a}\\right)^{1/\\theta(a)}>0.\n \\quad}\n \\tag{GWT5}\n\\]\nThis enlarges the sufficient magnetic range accessible from the previously paid GFR threshold near \\(1\\). It does not establish the hypothesis \\(E_R(u)\\le M\\) at the original critical point. The explicit floor here need not numerically dominate GFR's floor when both apply.\n\nThe proof uses a wider Gaussian only as a response test in the same original spin law. A positive fourth-cumulant measure transfers its error back to \\(\\delta_R\\), and exact Gaussian Fourier and convolution identities preserve the original normalization.\n\n## 2. Finite GHS transfers the wider-source response deficit\n\nThe finite correlation input is GHS in its site-dependent form. For a finite ferromagnetic pair-interaction graph and every nonnegative vector of site fields \\(b\\), it states\n\\[\n \\kappa_{3;b}(\\sigma_i,\\sigma_j,\\sigma_k)\\le0\n \\qquad\\text{for all physical vertices }i,j,k,\n \\tag{GWT6}\n\\]\nincluding repeated physical positions. This is the general finite statement in Camia–Garban–Newman, Theorem 3.6, identified in Section 8. No planar field or scaling theorem from that paper is used.\n\nLet \\(H\\) be a nonempty finite free induced subgraph of the original lattice, with the original couplings. Take real weights \\(0\\le f_x\\le v_x\\le1\\), with every \\(v_x>0\\). Write \\(X_f=\\sum_Hf_x\\sigma_x\\), \\(X_v=\\sum_Hv_x\\sigma_x\\), \\(W_f=\\sum_Hf_x\\), \\(C_v=E_{H,0}X_v^2>0\\), and \\(C_{fv}=E_{H,0}X_fX_v\\). All following derivatives are derivatives of finite partition functions.\n\nAlong the field \\(sv\\), GHS gives\n\\(\\frac{d}{ds}\\operatorname{Cov}_{H,sv}(\\sigma_x,\\sigma_y)\n=\\sum_zv_z\\kappa_{3;H,sv}(\\sigma_x,\\sigma_y,\\sigma_z)\\le0\\).\nThe finite zero-field state is spin-flip symmetric. Integrating the derivative of a site mean therefore gives nonnegative site deficits\n\\[\n d_x(h):=h\\sum_{y\\in H}v_yG_H(x,y)-E_{H,hv}\\sigma_x\\ge0,\n \\qquad h>0,\n \\quad G_H(x,y)=E_{H,0}\\sigma_x\\sigma_y.\n \\tag{GWT7}\n\\]\nLet \\(M_v(h)=E_{H,hv}X_v\\). Since \\(f\\le v\\), summing the same deficits first with \\(f\\), then with \\(v\\), gives\n\\[\n \\begin{aligned}\n hC_{fv}-E_{H,hv}X_f\n &=\\sum_xf_xd_x(h)\n \\le\\sum_xv_xd_x(h)=hC_v-M_v(h),\\\\\n W_fm(h)&\\ge E_{H,hv}X_f\n \\ge hC_{fv}-[hC_v-M_v(h)].\n \\end{aligned}\n \\tag{GWT8}\n\\]\nFor the first inequality of the second line, raise \\(hv_x\\) to \\(h\\) on \\(H\\), enlarge to finite boxes by adding nonnegative fields and couplings, compare with plus boundary, and take the homogeneous plus-state limit. These are comparisons of site means. No monotonicity of positive-field covariances under adding couplings or changing domains is asserted.\n\nThe scalar remainder in (GWT8) is already controlled by the finite Lee–Yang result of MR. With \\(\\delta_v=(3C_v^2-E_{H,0}X_v^4)/(2C_v^2)\\), MR Lemma 2.1 and the identities recorded in LC6 give\n\\[\n E_{H,0}e^{hX_v}=\\prod_j(1+h^2\\lambda_j),\\qquad\n \\lambda_j>0,\\qquad\n \\sum_j\\lambda_j=C_v/2,\\qquad\n \\sum_j\\lambda_j^2=\\delta_v C_v^2/6.\n \\tag{GWT9}\n\\]\nMultiplicities are included. This is the finite bounded-spin, positive-real-weight product with no Gaussian exponential factor; the full finite proof in MR was read. Its locally convergent logarithmic derivative gives, at every \\(h>0\\),\n\\[\n 0\\le hC_v-M_v(h)\n =2h^3\\sum_j\\frac{\\lambda_j^2}{1+h^2\\lambda_j}\n \\le\\frac{h^3}{3}\\delta_v C_v^2.\n \\tag{GWT10}\n\\]\nThis is the upper half of the credited MR response-deficit estimate, not a Taylor approximation. LC7's Jensen form supplies a stronger denominator if desired, but none is needed here.\n\nCombining (GWT8) and (GWT10), for exactly the same finite graph, weights and field,\n\\[\n W_fm(h)\\ge hC_{fv}-\\frac{h^3}{3}\\delta_v C_v^2.\n \\tag{GWT11}\n\\]\nThe mixed observation \\(X_f\\) and the tilted source \\(X_v\\) have not been identified with each other.\n\n## 3. Outer boxes first, with fixed complete Gaussian sources\n\nFix real \\(R\\ge1\\), \\(a>1\\), and \\(h>0\\). In (GWT11), take free boxes \\(H_n\\uparrow\\mathbb Z^3\\), \\(f=w_R|_{H_n}\\), and \\(v=w_{aR}|_{H_n}\\). Then \\(f\\le v\\le1\\), and all \\(v_x\\) are strictly positive.\n\nHere is the limit justification. For each fixed width \\(s\\), the deterministic source tail \\(\\sum_{x\\notin H_k}w_s(x)\\) tends to zero. For \\(n\\ge k\\), the contribution to \\(X_{s,H_n}\\) outside \\(H_k\\) has absolute value at most this tail, while \\(|X_{s,H_n}|\\le W_s\\). Local convergence of the zero-field finite free states to \\(\\mu_0\\), followed by this uniform tail bound, yields convergence of all moments used here, including mixed second moments and the fourth moments at widths \\(R\\) and \\(aR\\).\n\nThe same argument applies to the finite tilted numerator and denominator: at fixed \\(h\\), the functions \\(e^{hX_v}\\) and \\(X_fe^{hX_v}\\) are bounded and uniformly approximated by their finite-window versions. Every denominator \\(E_{H_n,0}e^{hX_{v,H_n}}\\) is at least one by symmetry. Thus\n\\[\n \\lim_{n\\to\\infty}E_{H_n,hv}X_{f,H_n}\n =\\frac{E_{\\mu_0}[X_Re^{hX_{aR}}]}\n        {E_{\\mu_0}e^{hX_{aR}}},\n \\qquad\n C_{R,aR}:=E_{\\mu_0}X_RX_{aR}.\n \\tag{GWT12}\n\\]\nThe scalar response for \\(v\\) converges by the same reasoning. In particular, (GWT11) passes to these actual complete-source quantities. We pass already proved finite inequalities, rather than differentiating an infinite homogeneous state or assuming an infinite Lee–Yang product has no Gaussian factor.\n\nOnly after this fixed-\\(R,a,h\\) passage, put \\(h=u/\\sqrt{C_R}\\). Dividing the limiting inequality by \\(hC_R>0\\) gives\n\\[\n E_R(u)\\ge\n \\frac{C_{R,aR}}{C_R}\n -\\frac{u^2}{3}\\,\n       \\delta_{aR}\\left(\\frac{C_{aR}}{C_R}\\right)^2 .\n \\tag{GWT13}\n\\]\nThe wider source has not changed the original denominator. It remains to bound its fourth-order error and the mixed covariance using quantities at the original width.\n\n## 4. Nonnegative fourth-cumulant weights and width interpolation\n\nThe required pointwise sign follows from the same finite GHS input. On a finite zero-field free graph, fix four physical labels \\(i,j,k,l\\), with repetitions allowed. Define \\(F(t)=\\kappa_{3;t e_l}(\\sigma_i,\\sigma_j,\\sigma_k)\\) for \\(t\\ge0\\). GHS says \\(F(t)\\le0\\), while spin-flip symmetry gives \\(F(0)=0\\). Finite analyticity and differentiation of the cumulant-generating function imply\n\\[\n U_{4;H}(i,j,k,l)\n =F'(0+)\\le0,\\qquad\n U_{4;H}(i,j,k,l)\n =E_{H,0}(\\sigma_i\\sigma_j\\sigma_k\\sigma_l)\n  -G_H(i,j)G_H(k,l)-G_H(i,k)G_H(j,l)-G_H(i,l)G_H(j,k).\n \\tag{GWT14}\n\\]\nA repeated label means repeated differentiation of the same field coordinate, so the argument includes the diagonal cases. Passing fixed local moments to \\(\\mu_0\\) proves the corresponding infinite-state sign.\n\nLet \\(\\Gamma(\\boldsymbol x)=-U_4(x_1,x_2,x_3,x_4)\\ge0\\) on ordered four-tuples in \\((\\mathbb Z^3)^4\\). Bounded spins give \\(|U_4|\\le4\\), so the complete-source cumulant sums converge absolutely. For every fixed \\(s>0\\),\n\\[\n \\Delta_s:=-\\kappa_4(X_s)\n  =\\sum_{\\boldsymbol x}\\Gamma(\\boldsymbol x)\n                         \\prod_{j=1}^4w_s(x_j)\n  =2\\delta_s C_s^2\\ge0.\n \\tag{GWT15}\n\\]\nAlso \\(E_{\\mu_0}X_s^4\\ge C_s^2\\) by Cauchy–Schwarz, giving \\(\\delta_s\\le1\\). This proves the normalization bounds used above.\n\nFor \\(a>1\\), the value \\(\\theta=\\theta(a)\\) in (GWT2) is chosen so that\n\\[\n \\frac1{a^2}=\\theta+\\frac{1-\\theta}{4a^2},\n \\qquad\n w_{aR}(x)=w_R(x)^\\theta w_{2aR}(x)^{1-\\theta}.\n \\tag{GWT16}\n\\]\nHölder's inequality on the nonnegative countable measure with masses \\(\\Gamma(\\boldsymbol x)\\) yields\n\\[\n \\begin{aligned}\n \\Delta_{aR}&\\le\\Delta_R^\\theta\\Delta_{2aR}^{1-\\theta},\\\\\n \\delta_{aR}\\frac{C_{aR}^2}{C_R^2}\n &\\le\n \\delta_R^\\theta\\delta_{2aR}^{1-\\theta}\n       \\left(\\frac{C_{2aR}}{C_R}\\right)^{2(1-\\theta)}\n \\le\n \\delta_R^\\theta\n       \\left(\\frac{C_{2aR}}{C_R}\\right)^{2(1-\\theta)} .\n \\end{aligned}\n \\tag{GWT17}\n\\]\nOne can first apply Hölder to finite sets of tuples and then use monotone convergence; the weighted totals are finite. If one of the totals is zero, the same inequality follows directly. The half-Binder factors cancel exactly: \\(2^\\theta2^{1-\\theta}/2=1\\). There is no missing factor \\(2^{1-\\theta}\\); that factor would belong to a different convention using \\(-\\kappa_4/C^2\\), whose universal upper bound is \\(2\\).\n\n## 5. Exact Gaussian variance dilation, including every lattice alias\n\nTranslation invariance and positivity of covariance give a finite nonnegative spectral measure \\(\\rho\\) on \\(\\mathbb T^3=[-\\pi,\\pi]^3\\), with total mass \\(G(0)=1\\), such that\n\\[\n G(z)=\\int_{\\mathbb T^3}e^{ip\\cdot z}\\rho(dp),\n \\qquad\n C_s=\\int_{\\mathbb T^3}|\\widehat w_s(p)|^2\\rho(dp),\n \\qquad\n \\widehat w_s(p)=\\sum_xw_s(x)e^{ip\\cdot x}.\n \\tag{GWT18}\n\\]\nPositive definiteness follows directly from \\(E_{\\mu_0}|\\sum_xc_x\\sigma_x|^2\\ge0\\); the spectral representation is the standard covariance representation for a stationary lattice field. No spectral density is assumed. The source sums are absolutely convergent, justifying the displayed integral interchange.\n\nPoisson summation for the Gaussian gives an everywhere positive Fourier transform with all aliases retained. Therefore, for every real \\(b\\ge1\\) and \\(R>0\\),\n\\[\n \\begin{aligned}\n \\widehat w_R(p)&=(\\sqrt{2\\pi}R)^3\n      \\sum_{n\\in\\mathbb Z^3}e^{-R^2|p+2\\pi n|_2^2/2}>0,\\\\\n 0<\\widehat w_{bR}(p)&\\le b^3\\widehat w_R(p),\n \\qquad C_{bR}\\le b^6C_R .\n \\end{aligned}\n \\tag{GWT19}\n\\]\nThe Fourier comparison is termwise in the alias sum, and the variance comparison follows by squaring and integrating against the same nonnegative \\(\\rho\\). It does not discard high frequencies or require a critical covariance power law.\n\nUsing \\(b=2a\\) in (GWT17) gives the original-width error estimate\n\\[\n \\delta_{aR}\\left(\\frac{C_{aR}}{C_R}\\right)^2\n \\le (2a)^{12(1-\\theta(a))}\\delta_R^{\\theta(a)}\n =L_a\\delta_R^{\\theta(a)}.\n \\tag{GWT20}\n\\]\nThis is a fixed-width estimate in the original infinite free state, not a comparison of positive-field covariances across domains.\n\n## 6. Mixed Gaussian convolution with a uniform phase error\n\nDefine \\(A_{R,aR}(z)=\\sum_xw_R(x)w_{aR}(x+z)\\) and \\(A_R(z)=A_{R,R}(z)\\). Completing the square, with no restriction on the displacement \\(z\\), gives\n\\[\n \\begin{aligned}\n A_{R,aR}(z)\n &=\\exp\\!\\left[-\\frac{|z|_2^2}{2(1+a^2)R^2}\\right]\n   \\sum_x\\exp\\!\\left[-\\frac{1+a^{-2}}{2R^2}\n               \\left|x+\\frac{z}{1+a^2}\\right|_2^2\\right],\\\\\n A_R(z)\n &=\\exp[-|z|_2^2/(4R^2)]\n   \\sum_x\\exp[-|x+z/2|_2^2/R^2].\n \\end{aligned}\n \\tag{GWT21}\n\\]\nFor any real shift \\(\\tau\\), Poisson summation for a shifted Gaussian shows\n\\[\n \\begin{aligned}\n \\sum_xe^{-|x+\\tau|_2^2/R^2}\n   &=\\pi^{3/2}R^3[1+\\varepsilon_R(\\tau)],\n        &|\\varepsilon_R(\\tau)|&\\le\\eta_R,\\\\\n \\sum_xe^{-(1+a^{-2})|x+\\tau|_2^2/(2R^2)}\n   &=\\pi^{3/2}R^3\\kappa(a)[1+\\varepsilon_{R,a}(\\tau)],\n        &|\\varepsilon_{R,a}(\\tau)|&\\le\\eta_R .\n \\end{aligned}\n \\tag{GWT22}\n\\]\nIn the first line the nonzero dual terms have moduli \\(e^{-\\pi^2R^2|n|^2}\\). In the second they have moduli \\(e^{-2\\pi^2a^2R^2|n|^2/(1+a^2)}\\), bounded by the first ones because \\(a>1\\). All shift phases have modulus one; no special sublattice of \\(z\\) is selected.\n\nIf \\(\\eta_R<1\\), dividing the lower mixed estimate by the upper same-width estimate in (GWT21)–(GWT22) yields\n\\[\n \\frac{A_{R,aR}(z)}{A_R(z)}\n \\ge \\kappa(a)\\frac{1-\\eta_R}{1+\\eta_R}\n       \\exp\\!\\left[\\frac{(a^2-1)|z|_2^2}\n                         {4(1+a^2)R^2}\\right]\n \\ge \\kappa(a)q_R .\n \\tag{GWT23}\n\\]\nIf \\(\\eta_R\\ge1\\), the last inequality follows instead from \\(q_R=0\\) and positivity of both convolutions. This proves the last bound for every real \\(R\\ge1\\). The series defining \\(\\eta_R\\) converges, and domination by its summable \\(R=1\\) terms proves \\(\\eta_R\\to0\\) through all real scales.\n\nSince the original zero-field correlations satisfy \\(G(z)\\ge0\\), absolute summability and (GWT23) give\n\\[\n C_{R,aR}=\\sum_zG(z)A_{R,aR}(z)\n \\ge \\kappa(a)q_R\\sum_zG(z)A_R(z)\n =\\kappa(a)q_R C_R.\n \\tag{GWT24}\n\\]\nThis lower mixed-covariance estimate and the upper variance-dilation estimate (GWT19) are different uses of positivity. Neither requires replacing the lattice covariance by a continuum kernel.\n\n## 7. Consequences, endpoint calibration, and the remaining original cost\n\nSubstitution of (GWT20) and (GWT24) in (GWT13) proves (GWT3). For any collapse sequence and fixed \\(u>0\\), fix \\(a>1\\) in that inequality, take the scale liminf, and obtain \\(\\liminf E_{R_j}(u)\\ge\\kappa(a)\\). Taking the supremum over fixed \\(a\\) proves (GWT4). No uniformity in a growing \\(a=a_R\\) is asserted or required.\n\nFor (GWT5), choose \\(a\\) once with \\(\\kappa=\\kappa(a)>M\\). Since \\(\\eta_R\\to0\\), for every sufficiently large real \\(R\\),\n\\[\n \\eta_R\\le\\frac{\\kappa-M}{3\\kappa+M}\n \\quad\\Longrightarrow\\quad\n \\kappa q_R\\ge\\frac{\\kappa+M}{2}.\n \\tag{GWT25}\n\\]\nThe displayed upper bound on \\(\\eta_R\\) is strictly below one. Inserting the eventual \\(E_R(u)\\le M\\) hypothesis into (GWT3) now proves (GWT5). For a hypothesis \\(\\limsup_{R\\to\\infty}E_R(u)<2^{3/2}\\), choose an intermediate fixed \\(M<2^{3/2}\\) above that limsup to obtain the same positive-floor conclusion. The quantifiers concern every sufficiently large real \\(R\\), not only integer or dyadic scales.\n\nOne fully explicit choice is \\(M=2\\) and \\(a=2\\):\n\\[\n \\kappa(2)=(8/5)^{3/2}>2,\\qquad\n \\theta(2)=1/5,\\qquad L_2=4^{48/5},\\qquad\n D(u,2,2)=\n \\left(\\frac{3((8/5)^{3/2}-2)}\n              {2u^2\\,4^{48/5}}\\right)^5>0.\n \\tag{GWT26}\n\\]\nThe inequality \\((8/5)^{3/2}>2\\) is equivalent to \\(512>500\\). This is an explicit, possibly small, original Binder floor conditional on the original eventual magnetic bound \\(E_R(u)\\le2\\). It is not a proof of that magnetic bound.\n\nThere is a simple calibration of the universal method, outside the target model. For independent zero-field symmetric spins at \\(\\beta=0\\), one has\n\\[\n C_R=S_R,\\qquad\n \\delta_R=\\frac{\\sum_xw_R(x)^4}{S_R^2}\\longrightarrow0,\\qquad\n E_R(u)=\\frac{W_R}{S_R}\\,\n        \\frac{\\tanh(u/\\sqrt{S_R})}{u/\\sqrt{S_R}}\n       \\longrightarrow2^{3/2}\n \\quad\\text{at every fixed }u>0.\n \\tag{GWT27}\n\\]\nGaussian Poisson summation gives \\(W_R\\sim(2\\pi)^{3/2}R^3\\), \\(S_R\\sim\\pi^{3/2}R^3\\), and \\(\\sum w_R^4=O(R^3)\\). Moreover \\(W_R/S_R\\le2^{3/2}\\) exactly by the same termwise dilation comparison at \\(p=0\\), and \\(\\tanh h/h<1\\) for \\(h>0\\). Thus even the eventual bound \\(E_R(u)\\le2^{3/2}\\) is compatible with collapse in the broad stationary ferromagnetic class used by this proof. The constant is an endpoint limitation of that broad input class; no optimal threshold for the original critical model is claimed. The independent-spin example is not a counterexample at the original \\(\\beta_c\\).\n\n**Remaining cost.** An actual original-model upper estimate below \\(2^{3/2}\\), at one fixed \\(u\\ge2\\) and at every sufficiently large real \\(R\\), remains to be proved. Arbitrary boundedness of \\(E_R(u)\\) does not meet this requirement. The result supplies neither a critical magnetic upper exponent with its spatial amplitude, nor the full non-Gaussian conformal scaling limit. A positive Binder floor alone would still leave the original pure-power normalization, full-mesh uniqueness, distributional convergence, OS properties and conformal/Möbius covariance to be established by their own applicable proofs.\n\n## 8. Exact sources, bounded overlap, and author-role boundary\n\nThe principal inherited finite inputs are MR's arbitrary-positive-real-source Lee–Yang product and its response estimate, LC's normalization and Jensen sharpening, and the standard finite GHS statement. Their use is separated from the new mixed-width transfer, the fourth-cumulant Hölder step, and the explicit original-response threshold.\n\nAll repository objects below were fetched from ACACIA0047/ising-model and their complete bodies were hashed. The indicated read scopes are actual semantic reads; they are not independent review votes for this manuscript. P336 and P339 mean the equal-status units Ising 3.3.6 and Ising 3.3.9.\n\n| Source object | Actual Git blob | Complete body identity and actual read scope |\n| --- | --- | --- |\n| P336 work/batch15-spatial-magnetic-response.md (MR) | 656b67288e43c8fc86d6941276f735e669c8e25b | 24,531 B / 398 LF; SHA256 0325b79f5b61f358f6d1fdab30d575b72dff853bc34b4a6fc194c36474a3cb16; all 398 LF, especially the full finite product proof and MR9–MR13. |\n| P336 work/batch15-relative-deficit-capture.md (LC) | 6ab7dd5a4b84df8275e6c5e7d1bee2a661c3b7f6 | 24,714 B / 398 LF; SHA256 fdb09bd0a7a06ede11d68f9fa9bda056f25f0064c1fc0b350b9ad4c7521c87b1; all 398 LF, including the complete LC6–LC7 proof and its half-Binder convention. |\n| Own work/gaussian-field-removal.md (GFR) | 3d1a322c706a5cc1312ffdc0bdc0dca8a5178f29 | 20,041 B / 335 LF; SHA256 3cb5898efe66c824141187767d349f700ce7db27c0bac79a09b651f74b2ec0d9; all 335 LF and all GFR1–GFR27. |\n| Own work/review-gaussian-field-removal.md | 16a33db78b4eb6ed6d0670304b010d61c0cae0e1 | 24,472 B / 220 LF; SHA256 cc2bda5064c9da1f3052209d375feb5effa1ec69ea1ce058401de3ad23d54f83; all 220 LF, including the distinct source-ledger correction history. |\n| P339 work/magnetic-window.md (MW) | e5f3a966d5af1991c197106e07fd68a62fdf6951 | 21,184 B / 404 LF; SHA256 d12469fbcacb2ee06791d25ab853e24eee982b415fa15d949b07e6a2ff45d9f2; all 404 LF and MW1–MW36. |\n| P339 complete paired MW review, identified by this immutable blob | b076b286896df7b567fbd59ed1a68f71de073630 | 17,551 B / 212 LF; SHA256 f8a5bca8dfcec314585024040361deebc9c36767cfe96aa5e59c114f4c78491a; all 212 LF. |\n| P337 output/batch-010.md | 7ae220d2cd48799bd8cddf788c590c31017fc409 | 22,083 B / 288 LF; SHA256 9073e1d8ce43e44c2c5fc44c10a6bfe987e85cec104c4901d7d26c46c98ca9d2; the complete 288-LF report only. |\n\nThe fixed-checkpoint path fetches of GFR main and its review were separately verified to equal the listed blobs. MR, LC, MW and the MW review were freshly fetched and fully read for this continuation. MR and LC's paired review bodies were not freshly fetched in this task; no additional review credit is inferred. The P337 report was read completely, but the TG/TW/BS/LS/DP main manuscripts and their reviews were not adopted as direct proof premises.\n\n**Primary finite GHS source.** Camia, Garban and Newman, *Planar Ising magnetization field I. Uniqueness of the critical scaling limit*, official [arXiv:1205.6610v5 PDF](https://arxiv.org/pdf/1205.6610v5), 6 March 2015, Theorem 3.6 on printed page 27 of the electronic reprint (PDF page index 26). The PDF-text version/header and the complete general finite statement, renderer lines 1815–1822, were read directly; adjoining Corollary 3.7 was read for context. The theorem is explicitly for an arbitrary finite ferromagnetic graph and arbitrary nonnegative site fields. This is a direct read of its stated finite input, not a claim to have re-proved the original GHS paper or read the complete planar paper. An earlier cross-check read Theorem 1.5 of the same authors' *The Ising magnetization exponent on Z² is 1/15*, official [arXiv:1205.6612v4 PDF](https://arxiv.org/pdf/1205.6612v4), 17 June 2013, printed page 3 (PDF index 2), and the dimensionless-field definition. No two-dimensional exponent, RSW result or field-amplitude theorem is imported. These were PDF-text reads; no screenshot pixels or visual proof check is claimed.\n\n**Bounded overlap.** GFR already pays a strict full-Gaussian field-removal gain under its actual \\(E_R(u)\\le M\\) hypothesis, and a near-one sufficient threshold. MW already analyzes a specified class of actual sitewise clipping upper estimates and its same-field covariance-loss limitation. The present argument supplies a different, explicitly derived sufficient range by transferring a wider source's scalar deficit to the original observation. The P337 batch-010 report concerns energy tilts, growing-box transfer, conditional bulk-scaling hypotheses and deletion/Schur interfaces; it does not state the present fixed-width magnetic threshold. This bounded comparison is not a claim to have searched every earlier unit file or proved absence of every historical variant.\n\nDuring the preceding GFR intake, the entire VE main and review were also read: main e4d63ad019252def59647351b0bc8caa105bda5d, 15,612 B / 397 LF, SHA256 88e2966606bba80dcbcc6ce57a9d3f562bc8d10ce2abacdeb2b1287d1fb09e75; review 6b4be6a806115ad2a5baec4053527144ee73ea52, 16,371 B / 253 LF, SHA256 e34422b6d49b1fb63927f22433711346ecc5d5f480f60e8412413c4507d0498b. The all-ratio susceptibility input reviewed there is not needed by this proof: (GWT19) is an exact fixed-source Fourier comparison. No unreviewed implication from another route is substituted for the remaining magnetic upper bound.\n\nBoth present authors contributed to the construction and its normalization/limit checks; neither is counted as an independent reviewer. The source-session author/contributor identities recorded in GFR and other earlier manuscripts remain their own histories and are not assigned to the present root merely by matching the name /root. The mixed-width route was constructed before this manuscript's author performed the later whole-HRB author acceptance; HRB supplies no additional proof premise or independent vote here. No mathematical checker, simulation, enumeration or other-unit edit was used. At completion of this author version, the original problem and the explicit magnetic upper-budget requirement above remain OPEN.\n",
+        "bytes": 24577,
+        "lines": 346,
+        "sha256": "86879c96da36ae30757683eda0e5a6ed3cb0f42cab72db1a2fff4206628de24e",
+        "git_blob_sha": "05ffae8efc704aa7370eca342a5a1e0f73ff1a46",
+        "preparedUTC": "2026-10-09 13:56:33 UTC",
+        "status": "complete author v2, UNFROZEN"
+      },
+      "complete_author_read_receipt": {
+        "completedUTC": "2026-10-09 13:57:20 UTC",
+        "readScope": "Complete displayed 346 LF, GWT1–GWT27, sources and role statements read after the full-text display; construction-side acceptance only.",
+        "status": "UNFROZEN"
+      },
+      "independent_full_text_and_serialized_backups_equal": true,
+      "CR_count": 0,
+      "terminal_LF_count": 1,
+      "display_tags": [
+        "GWT1",
+        "GWT2",
+        "GWT3",
+        "GWT4",
+        "GWT5",
+        "GWT6",
+        "GWT7",
+        "GWT8",
+        "GWT9",
+        "GWT10",
+        "GWT11",
+        "GWT12",
+        "GWT13",
+        "GWT14",
+        "GWT15",
+        "GWT16",
+        "GWT17",
+        "GWT18",
+        "GWT19",
+        "GWT20",
+        "GWT21",
+        "GWT22",
+        "GWT23",
+        "GWT24",
+        "GWT25",
+        "GWT26",
+        "GWT27"
+      ]
+    }
+  ],
+  "complete_ordered_revision": {
+    "classification": "Pre-save author revisions only. Not independent-review repair and not a canonical/navigation map.",
+    "forward_steps": [
+      {
+        "step": 1,
+        "operation": "literal global replace",
+        "from": "\\begin{split}",
+        "to": "\\begin{aligned}",
+        "exact_occurrences": 8,
+        "LF_positions": [
+          11,
+          27,
+          41,
+          93,
+          187,
+          216,
+          239,
+          252
+        ],
+        "purpose": "math environment formatting only"
+      },
+      {
+        "step": 2,
+        "operation": "literal global replace",
+        "from": "\\end{split}",
+        "to": "\\end{aligned}",
+        "exact_occurrences": 8,
+        "LF_positions": [
+          20,
+          34,
+          45,
+          99,
+          196,
+          221,
+          247,
+          259
+        ],
+        "purpose": "math environment formatting only"
+      },
+      {
+        "step": 3,
+        "operation": "literal global replace",
+        "from": "printed page 4 (PDF index 3), and the dimensionless-field definition.",
+        "to": "printed page 3 (PDF index 2), and the dimensionless-field definition.",
+        "exact_occurrences": 1,
+        "LF_positions": [
+          340
+        ],
+        "purpose": "2013 primary locator correction; actual theorem was LF191–198 at PDF index2"
+      }
+    ],
+    "inverse_steps": [
+      {
+        "step": 1,
+        "operation": "literal global replace",
+        "from": "printed page 3 (PDF index 2), and the dimensionless-field definition.",
+        "to": "printed page 4 (PDF index 3), and the dimensionless-field definition.",
+        "exact_occurrences": 1,
+        "LF_positions": [
+          340
+        ],
+        "purpose": "2013 primary locator correction; actual theorem was LF191–198 at PDF index2"
+      },
+      {
+        "step": 2,
+        "operation": "literal global replace",
+        "from": "\\end{aligned}",
+        "to": "\\end{split}",
+        "exact_occurrences": 8,
+        "LF_positions": [
+          20,
+          34,
+          45,
+          99,
+          196,
+          221,
+          247,
+          259
+        ],
+        "purpose": "math environment formatting only"
+      },
+      {
+        "step": 3,
+        "operation": "literal global replace",
+        "from": "\\begin{aligned}",
+        "to": "\\begin{split}",
+        "exact_occurrences": 8,
+        "LF_positions": [
+          11,
+          27,
+          41,
+          93,
+          187,
+          216,
+          239,
+          252
+        ],
+        "purpose": "math environment formatting only"
+      }
+    ],
+    "whole_forward_equals_complete_v2": true,
+    "whole_inverse_equals_complete_v1": true,
+    "source_locator_reason": "The retained 2013 official PDF text places Theorem1.5 renderer LF191–198 at P2, printed page3; the old draft's printed page4/PDF index3 referred incorrectly to the adjoining corollary page. The primary finite premise is still the fully read 2015 v5 Theorem3.6.",
+    "mathematical_content_author_assessment": "No coefficient, hypothesis or conclusion was changed; eight display environments were made valid for their alignment layout. This is an author assessment supported by the literal changes, not an independently reviewed verdict."
+  },
+  "display_byte_history": {
+    "total_display_blocks": 27,
+    "changed_display_count": 8,
+    "changed_display_tags": [
+      "GWT1",
+      "GWT2",
+      "GWT3",
+      "GWT8",
+      "GWT17",
+      "GWT19",
+      "GWT21",
+      "GWT22"
+    ],
+    "unchanged_display_count": 19,
+    "explicit_warning": "Eight display bodies are NOT byte-identical across v1 and v2. The 16 begin/end environment replacements are mathematical-display formatting bytes. Do not report all old displays as byte-identical or hide this change in a future canonical map.",
+    "per_display_complete_identity_audit": [
+      {
+        "tag": "GWT1",
+        "byte_identical": false,
+        "before": {
+          "bytes": 320,
+          "lines": 13,
+          "sha256": "a2b35c649d31b1b5405177e7b634cce5a42ae6cf54380a3bf98a1f3c277f2803",
+          "git_blob_sha": "bd9fdd558ef3234631f7921998656558f531f343"
+        },
+        "after": {
+          "bytes": 324,
+          "lines": 13,
+          "sha256": "60bbbb22f331e263c28609375f8dfe2b991600ea46c92195659e5d4eae05e252",
+          "git_blob_sha": "9f4c1b638b4a1dbf66316948b86b3a1ae8184c7d"
+        }
+      },
+      {
+        "tag": "GWT2",
+        "byte_identical": false,
+        "before": {
+          "bytes": 285,
+          "lines": 11,
+          "sha256": "b237508526a4f7e0a3086f2f1c2847d97185da077814be625aacce9c034b4549",
+          "git_blob_sha": "78bc5b5cbb1b3f1d280abbf2bcbd9d8b11adfd9e"
+        },
+        "after": {
+          "bytes": 289,
+          "lines": 11,
+          "sha256": "98085e87168b2b684eba89e3a4cb7160e7edcfb081d780879c757d85f42cf932",
+          "git_blob_sha": "d411910570f5d1c23a88d96e576267b481cb2190"
+        }
+      },
+      {
+        "tag": "GWT3",
+        "byte_identical": false,
+        "before": {
+          "bytes": 201,
+          "lines": 8,
+          "sha256": "99de5c17495c068a05590b86577a4cf7077e809e052937886d22f08ed9a60ab6",
+          "git_blob_sha": "ce189f221a81ce80df31e3568baba0f2ba248525"
+        },
+        "after": {
+          "bytes": 205,
+          "lines": 8,
+          "sha256": "719254c6e359404c8cadce3de2e3caca18032c92e97cc9c6357ebf277e628985",
+          "git_blob_sha": "e4950fee0c983dd26893231a7f7913a1d60eef60"
+        }
+      },
+      {
+        "tag": "GWT4",
+        "byte_identical": true,
+        "before": {
+          "bytes": 64,
+          "lines": 4,
+          "sha256": "831269cdc0bb6855422240c9e6c6b9e0cf70ac6094fddd4eb4f531dd98431589",
+          "git_blob_sha": "7815be77800cb3aa74d050f4aa16d6e137ba2d8c"
+        },
+        "after": {
+          "bytes": 64,
+          "lines": 4,
+          "sha256": "831269cdc0bb6855422240c9e6c6b9e0cf70ac6094fddd4eb4f531dd98431589",
+          "git_blob_sha": "7815be77800cb3aa74d050f4aa16d6e137ba2d8c"
+        }
+      },
+      {
+        "tag": "GWT5",
+        "byte_identical": true,
+        "before": {
+          "bytes": 125,
+          "lines": 7,
+          "sha256": "d7b61f7bee9b66198655c95fbf9456e7b0d1ed3db06c780490ad39d679e69352",
+          "git_blob_sha": "6873ea1bd3ddae53428971a8aa0f446fd5db0cef"
+        },
+        "after": {
+          "bytes": 125,
+          "lines": 7,
+          "sha256": "d7b61f7bee9b66198655c95fbf9456e7b0d1ed3db06c780490ad39d679e69352",
+          "git_blob_sha": "6873ea1bd3ddae53428971a8aa0f446fd5db0cef"
+        }
+      },
+      {
+        "tag": "GWT6",
+        "byte_identical": true,
+        "before": {
+          "bytes": 110,
+          "lines": 5,
+          "sha256": "99538c963cb1d9c8edde32129a4e4039471ff7b2b23bb716a0bb8fc33a3acc2b",
+          "git_blob_sha": "b7eded8341c7a251bac9e23fc04e2f30ad98f836"
+        },
+        "after": {
+          "bytes": 110,
+          "lines": 5,
+          "sha256": "99538c963cb1d9c8edde32129a4e4039471ff7b2b23bb716a0bb8fc33a3acc2b",
+          "git_blob_sha": "b7eded8341c7a251bac9e23fc04e2f30ad98f836"
+        }
+      },
+      {
+        "tag": "GWT7",
+        "byte_identical": true,
+        "before": {
+          "bytes": 128,
+          "lines": 6,
+          "sha256": "8d467854950bba9293074b062fa5f25d996b90f7d029e0bd4361388d21a6c9d4",
+          "git_blob_sha": "800d5abea568d0defba6e6cafcfb7085ccde2100"
+        },
+        "after": {
+          "bytes": 128,
+          "lines": 6,
+          "sha256": "8d467854950bba9293074b062fa5f25d996b90f7d029e0bd4361388d21a6c9d4",
+          "git_blob_sha": "800d5abea568d0defba6e6cafcfb7085ccde2100"
+        }
+      },
+      {
+        "tag": "GWT8",
+        "byte_identical": false,
+        "before": {
+          "bytes": 173,
+          "lines": 10,
+          "sha256": "a4d0d427c59e35963bfa01ac0738ffd2f32d401bc897554d599b63a387060453",
+          "git_blob_sha": "5b150c09fdc5d42baf786d3ead06d52e4b631f31"
+        },
+        "after": {
+          "bytes": 177,
+          "lines": 10,
+          "sha256": "d8208d762ee55bd73301cae0ea933c7d398cb12d31c800c0016c6179251b4dd4",
+          "git_blob_sha": "eb0cb22d3acc8477ade05b5c92479a108b781eb2"
+        }
+      },
+      {
+        "tag": "GWT9",
+        "byte_identical": true,
+        "before": {
+          "bytes": 152,
+          "lines": 7,
+          "sha256": "f3abed120d82c607dc382df4313ec66ee3d0dc66a6f18b8acf939518206cd53d",
+          "git_blob_sha": "878591c4893b4d84a456966f9c50f2fba17c8b30"
+        },
+        "after": {
+          "bytes": 152,
+          "lines": 7,
+          "sha256": "f3abed120d82c607dc382df4313ec66ee3d0dc66a6f18b8acf939518206cd53d",
+          "git_blob_sha": "878591c4893b4d84a456966f9c50f2fba17c8b30"
+        }
+      },
+      {
+        "tag": "GWT10",
+        "byte_identical": true,
+        "before": {
+          "bytes": 116,
+          "lines": 6,
+          "sha256": "b90fb1f01c00b100ab59d489336c774ab354d452f7e2d8d5783078e0561d460e",
+          "git_blob_sha": "1bbabea84044480b7d30364caf2a8d3216f005f4"
+        },
+        "after": {
+          "bytes": 116,
+          "lines": 6,
+          "sha256": "b90fb1f01c00b100ab59d489336c774ab354d452f7e2d8d5783078e0561d460e",
+          "git_blob_sha": "1bbabea84044480b7d30364caf2a8d3216f005f4"
+        }
+      },
+      {
+        "tag": "GWT11",
+        "byte_identical": true,
+        "before": {
+          "bytes": 67,
+          "lines": 4,
+          "sha256": "3c120968294c42e61262880dcbe62238376203896ad06e90022388459ea09c84",
+          "git_blob_sha": "c53fdebe50629ad3c262eb563ebc6e9df9ea0f77"
+        },
+        "after": {
+          "bytes": 67,
+          "lines": 4,
+          "sha256": "3c120968294c42e61262880dcbe62238376203896ad06e90022388459ea09c84",
+          "git_blob_sha": "c53fdebe50629ad3c262eb563ebc6e9df9ea0f77"
+        }
+      },
+      {
+        "tag": "GWT12",
+        "byte_identical": true,
+        "before": {
+          "bytes": 162,
+          "lines": 8,
+          "sha256": "36a4bdcb0011e5cf3d0cf8b1ea6840050041bea3ecfc964586c1afd45501b08a",
+          "git_blob_sha": "000394622b3a89a91d79224a86ae321e606fb470"
+        },
+        "after": {
+          "bytes": 162,
+          "lines": 8,
+          "sha256": "36a4bdcb0011e5cf3d0cf8b1ea6840050041bea3ecfc964586c1afd45501b08a",
+          "git_blob_sha": "000394622b3a89a91d79224a86ae321e606fb470"
+        }
+      },
+      {
+        "tag": "GWT13",
+        "byte_identical": true,
+        "before": {
+          "bytes": 123,
+          "lines": 7,
+          "sha256": "21318c95758e0b9eb5b9335ecf509ae74730c277d02a498b4748df4162d0a0ba",
+          "git_blob_sha": "b5fb67482a34962352c2aabbcbd08fbdca0ee166"
+        },
+        "after": {
+          "bytes": 123,
+          "lines": 7,
+          "sha256": "21318c95758e0b9eb5b9335ecf509ae74730c277d02a498b4748df4162d0a0ba",
+          "git_blob_sha": "b5fb67482a34962352c2aabbcbd08fbdca0ee166"
+        }
+      },
+      {
+        "tag": "GWT14",
+        "byte_identical": true,
+        "before": {
+          "bytes": 173,
+          "lines": 8,
+          "sha256": "0cca50cdf56691d88306e950f658d8b04bd0ba55155cb136f9a3d92051e0cd75",
+          "git_blob_sha": "da2c257db5cb1ab76f5d14acd906d0279c32bac3"
+        },
+        "after": {
+          "bytes": 173,
+          "lines": 8,
+          "sha256": "0cca50cdf56691d88306e950f658d8b04bd0ba55155cb136f9a3d92051e0cd75",
+          "git_blob_sha": "da2c257db5cb1ab76f5d14acd906d0279c32bac3"
+        }
+      },
+      {
+        "tag": "GWT15",
+        "byte_identical": true,
+        "before": {
+          "bytes": 160,
+          "lines": 7,
+          "sha256": "753dfd1eac889bf1952d43e09f73eb221c3eef7ce872934144e0fcf0c3a99b43",
+          "git_blob_sha": "26d250dedc85028fe0c7dced780217250a254c35"
+        },
+        "after": {
+          "bytes": 160,
+          "lines": 7,
+          "sha256": "753dfd1eac889bf1952d43e09f73eb221c3eef7ce872934144e0fcf0c3a99b43",
+          "git_blob_sha": "26d250dedc85028fe0c7dced780217250a254c35"
+        }
+      },
+      {
+        "tag": "GWT16",
+        "byte_identical": true,
+        "before": {
+          "bytes": 117,
+          "lines": 6,
+          "sha256": "d0a9dcf2db4037be4f1406c845ea171f49b951ca756dccdc8ee9b6a056d987ce",
+          "git_blob_sha": "20a08217231f384aee5213f5820fd0bcc74a8ea8"
+        },
+        "after": {
+          "bytes": 117,
+          "lines": 6,
+          "sha256": "d0a9dcf2db4037be4f1406c845ea171f49b951ca756dccdc8ee9b6a056d987ce",
+          "git_blob_sha": "20a08217231f384aee5213f5820fd0bcc74a8ea8"
+        }
+      },
+      {
+        "tag": "GWT17",
+        "byte_identical": false,
+        "before": {
+          "bytes": 317,
+          "lines": 13,
+          "sha256": "e20156865d48396a83e4bef25156281e1b6d58391fcc07843267dae609726f99",
+          "git_blob_sha": "952e5c4c31c35386f9828af9fcc464644f2a8237"
+        },
+        "after": {
+          "bytes": 321,
+          "lines": 13,
+          "sha256": "bcf57b2585af500e640ec8bb78ec100349dc1f37976040059cbfe24f00f4d73b",
+          "git_blob_sha": "5969895ab1a17d6f60023d886c199aaefd62fe52"
+        }
+      },
+      {
+        "tag": "GWT18",
+        "byte_identical": true,
+        "before": {
+          "bytes": 177,
+          "lines": 8,
+          "sha256": "076a4e22eee529d4b60db27e2e3cb5a90a17a5490bc9cf237128cd2489d80a42",
+          "git_blob_sha": "2765c8e6f8e4179e500dd186dd1fabc5d9296932"
+        },
+        "after": {
+          "bytes": 177,
+          "lines": 8,
+          "sha256": "076a4e22eee529d4b60db27e2e3cb5a90a17a5490bc9cf237128cd2489d80a42",
+          "git_blob_sha": "2765c8e6f8e4179e500dd186dd1fabc5d9296932"
+        }
+      },
+      {
+        "tag": "GWT19",
+        "byte_identical": false,
+        "before": {
+          "bytes": 212,
+          "lines": 9,
+          "sha256": "870ed42380df666c44101e4d75825178ebdc1475690aee32757db6d9565ec3e2",
+          "git_blob_sha": "027ea933c603abd9541e3abf663115347f254305"
+        },
+        "after": {
+          "bytes": 216,
+          "lines": 9,
+          "sha256": "e4a73002ed30658b65d1e93f17e7208ba815c90597934e2142c3f51a9e8d7265",
+          "git_blob_sha": "851ae2725412cc215906c5488e1e99308d0fbfd9"
+        }
+      },
+      {
+        "tag": "GWT20",
+        "byte_identical": true,
+        "before": {
+          "bytes": 139,
+          "lines": 6,
+          "sha256": "e48411052471da3134a9dc0398ae3001c0298994a9ceebe83ae46233420a4f56",
+          "git_blob_sha": "c85d7c057cb58ddc17c75e1f57760c9a84a6df88"
+        },
+        "after": {
+          "bytes": 139,
+          "lines": 6,
+          "sha256": "e48411052471da3134a9dc0398ae3001c0298994a9ceebe83ae46233420a4f56",
+          "git_blob_sha": "c85d7c057cb58ddc17c75e1f57760c9a84a6df88"
+        }
+      },
+      {
+        "tag": "GWT21",
+        "byte_identical": false,
+        "before": {
+          "bytes": 280,
+          "lines": 12,
+          "sha256": "993d799cf7a3aae569dec54d49a7a4aa41e12aedbe09d7af39916ff4c9556794",
+          "git_blob_sha": "53e4d05cac986f773fbb412e90eba19336786551"
+        },
+        "after": {
+          "bytes": 284,
+          "lines": 12,
+          "sha256": "fc662c147754c716316f0684b3b20df34b6945fcaadab8b12349d8d1c90ca37d",
+          "git_blob_sha": "475994b0e509c94b38b79f55a55cb6367cccb22f"
+        }
+      },
+      {
+        "tag": "GWT22",
+        "byte_identical": false,
+        "before": {
+          "bytes": 305,
+          "lines": 11,
+          "sha256": "012003cbf170d5729b01bac1f32ecb641cfb351c3da07225d76fc87dc04b5bc2",
+          "git_blob_sha": "3dbfb232211259eff6150032f8bf982d001d541b"
+        },
+        "after": {
+          "bytes": 309,
+          "lines": 11,
+          "sha256": "48d9d8b19219fe319f3df584ac7671bee8d8b3871a50f1bfcc63ddfe5118e7f1",
+          "git_blob_sha": "5e35ddbb075fe9c3631405a30502c60c8ba87108"
+        }
+      },
+      {
+        "tag": "GWT23",
+        "byte_identical": true,
+        "before": {
+          "bytes": 193,
+          "lines": 8,
+          "sha256": "58798adf4e9cafc338f92f635e57911016c3d5d798f6dfad60e84b1ebc4bd63f",
+          "git_blob_sha": "d7d738dc4b935e11347e5cad7b6484cccecbd9b7"
+        },
+        "after": {
+          "bytes": 193,
+          "lines": 8,
+          "sha256": "58798adf4e9cafc338f92f635e57911016c3d5d798f6dfad60e84b1ebc4bd63f",
+          "git_blob_sha": "d7d738dc4b935e11347e5cad7b6484cccecbd9b7"
+        }
+      },
+      {
+        "tag": "GWT24",
+        "byte_identical": true,
+        "before": {
+          "bytes": 104,
+          "lines": 6,
+          "sha256": "fce87947570f01a93f4699da4d34f36d1f57450c4d2a5dca03a211d0dc03b79f",
+          "git_blob_sha": "cd717332fa9d62d6d8e94c19b630ba0ded20a15c"
+        },
+        "after": {
+          "bytes": 104,
+          "lines": 6,
+          "sha256": "fce87947570f01a93f4699da4d34f36d1f57450c4d2a5dca03a211d0dc03b79f",
+          "git_blob_sha": "cd717332fa9d62d6d8e94c19b630ba0ded20a15c"
+        }
+      },
+      {
+        "tag": "GWT25",
+        "byte_identical": true,
+        "before": {
+          "bytes": 116,
+          "lines": 6,
+          "sha256": "ec7637945859d138afc9fece7dfa7e5bde2e30af01a12bab33c4c526d2f8c5b6",
+          "git_blob_sha": "c96f42dbd1959ba8e9806c92ed54af7f66ee549c"
+        },
+        "after": {
+          "bytes": 116,
+          "lines": 6,
+          "sha256": "ec7637945859d138afc9fece7dfa7e5bde2e30af01a12bab33c4c526d2f8c5b6",
+          "git_blob_sha": "c96f42dbd1959ba8e9806c92ed54af7f66ee549c"
+        }
+      },
+      {
+        "tag": "GWT26",
+        "byte_identical": true,
+        "before": {
+          "bytes": 177,
+          "lines": 8,
+          "sha256": "e0a122561069d15d03b98c41d5cca3034cdfe12017c4a4030581237f3e0affa7",
+          "git_blob_sha": "ce4b6556bfe367a4ff5a0cd809e92ed1070141ce"
+        },
+        "after": {
+          "bytes": 177,
+          "lines": 8,
+          "sha256": "e0a122561069d15d03b98c41d5cca3034cdfe12017c4a4030581237f3e0affa7",
+          "git_blob_sha": "ce4b6556bfe367a4ff5a0cd809e92ed1070141ce"
+        }
+      },
+      {
+        "tag": "GWT27",
+        "byte_identical": true,
+        "before": {
+          "bytes": 234,
+          "lines": 9,
+          "sha256": "6f7ef98c31e80a1c5b76e30172c5dbf0827c9156b8ee80b0a1db710cd6b7d84f",
+          "git_blob_sha": "e03dc7f57fa2eaa2346bd1c45b4546b97f2e75c0"
+        },
+        "after": {
+          "bytes": 234,
+          "lines": 9,
+          "sha256": "6f7ef98c31e80a1c5b76e30172c5dbf0827c9156b8ee80b0a1db710cd6b7d84f",
+          "git_blob_sha": "e03dc7f57fa2eaa2346bd1c45b4546b97f2e75c0"
+        }
+      }
+    ]
+  },
+  "source_read_registry": [
+    {
+      "label": "P336 work/batch15-spatial-magnetic-response.md",
+      "repository": "ACACIA0047/ising-model",
+      "reader": "/root/batch85_energy_bridge",
+      "bytes": 24531,
+      "lines": 398,
+      "sha256": "0325b79f5b61f358f6d1fdab30d575b72dff853bc34b4a6fc194c36474a3cb16",
+      "git_blob_sha": "656b67288e43c8fc86d6941276f735e669c8e25b",
+      "actual_semantic_read_scope": "Complete LF1–398 and MR1–MR25, including the complete arbitrary-positive-real-source finite product proof and exact response identities; finite homogeneous plus-envelope argument.",
+      "read_and_fetch_times": {
+        "actual_whole_fetch_group_UTC": "2026-10-09 13:40:43 UTC",
+        "whole_source_reads_group_confirmation_UTC": "2026-10-09 13:49:51 UTC",
+        "individual_read_finish_time": "not separately timestamped; no finer time asserted"
+      },
+      "use_in_GWT": "Direct credited finite product/response and mean-envelope input. No random-domain budget is imported.",
+      "no_new_independent_review_vote": true
+    },
+    {
+      "label": "P336 work/batch15-relative-deficit-capture.md",
+      "repository": "ACACIA0047/ising-model",
+      "reader": "/root/batch85_energy_bridge",
+      "bytes": 24714,
+      "lines": 398,
+      "sha256": "fdb09bd0a7a06ede11d68f9fa9bda056f25f0064c1fc0b350b9ad4c7521c87b1",
+      "git_blob_sha": "6ab7dd5a4b84df8275e6c5e7d1bee2a661c3b7f6",
+      "actual_semantic_read_scope": "Complete LF1–398, including LC6–LC7 full Jensen proof and LF98 half-Binder normalization.",
+      "read_and_fetch_times": {
+        "actual_whole_fetch_group_UTC": "2026-10-09 13:40:43 UTC",
+        "whole_source_reads_group_confirmation_UTC": "2026-10-09 13:49:51 UTC",
+        "individual_read_finish_time": "not separately timestamped; no finer time asserted"
+      },
+      "use_in_GWT": "Direct normalization/cross-check; the stronger Jensen denominator is identified but not required for GWT's bound. Other record/domain assertions are not imported.",
+      "no_new_independent_review_vote": true
+    },
+    {
+      "label": "Own work/gaussian-field-removal.md",
+      "repository": "ACACIA0047/ising-model",
+      "reader": "/root/batch85_energy_bridge",
+      "bytes": 20041,
+      "lines": 335,
+      "sha256": "3cb5898efe66c824141187767d349f700ce7db27c0bac79a09b651f74b2ec0d9",
+      "git_blob_sha": "3d1a322c706a5cc1312ffdc0bdc0dca8a5178f29",
+      "actual_semantic_read_scope": "Complete LF1–335, all GFR1–GFR27 and source/scope text.",
+      "read_and_fetch_times": {
+        "actual_whole_fetch_UTC": "2026-10-09 13:26:00 UTC",
+        "full_read_and_intake_completed_UTC": "2026-10-09 13:29:32 UTC",
+        "fixed_path_whole_fetch_and_blob_equality_UTC": "2026-10-09 13:27:34 UTC",
+        "fixed_path_ref": "943d419ec70e758dc5f242df1253c98b0af39d6c"
+      },
+      "use_in_GWT": "Original-law definition and paid-frontier context; GWT derives its own inequality and does not require GFR's all-ratio susceptibility input.",
+      "no_new_independent_review_vote": true
+    },
+    {
+      "label": "Own work/review-gaussian-field-removal.md",
+      "repository": "ACACIA0047/ising-model",
+      "reader": "/root/batch85_energy_bridge",
+      "bytes": 24472,
+      "lines": 220,
+      "sha256": "cc2bda5064c9da1f3052209d375feb5effa1ec69ea1ce058401de3ad23d54f83",
+      "git_blob_sha": "16a33db78b4eb6ed6d0670304b010d61c0cae0e1",
+      "actual_semantic_read_scope": "Complete LF1–220, including source-ledger correction history. The underlying two author ledgers were not themselves fetched.",
+      "read_and_fetch_times": {
+        "actual_whole_fetch_UTC": "2026-10-09 13:26:00 UTC",
+        "full_read_and_intake_completed_UTC": "2026-10-09 13:29:32 UTC",
+        "fixed_path_whole_fetch_and_blob_equality_UTC": "2026-10-09 13:27:34 UTC",
+        "fixed_path_ref": "943d419ec70e758dc5f242df1253c98b0af39d6c"
+      },
+      "use_in_GWT": "Read scope and corrected-source context; not a new GWT review vote.",
+      "no_new_independent_review_vote": true
+    },
+    {
+      "label": "P339 work/magnetic-window.md",
+      "repository": "ACACIA0047/ising-model",
+      "reader": "/root/batch85_energy_bridge",
+      "bytes": 21184,
+      "lines": 404,
+      "sha256": "d12469fbcacb2ee06791d25ab853e24eee982b415fa15d949b07e6a2ff45d9f2",
+      "git_blob_sha": "e5f3a966d5af1991c197106e07fd68a62fdf6951",
+      "actual_semantic_read_scope": "Complete LF1–404 and MW1–MW36, all proof and comparison-class scopes.",
+      "read_and_fetch_times": {
+        "actual_whole_fetch_group_UTC": "2026-10-09 13:40:43 UTC",
+        "whole_source_reads_group_confirmation_UTC": "2026-10-09 13:49:51 UTC",
+        "individual_read_finish_time": "not separately timestamped; no finer time asserted"
+      },
+      "use_in_GWT": "Bounded overlap check. MW's clipping upper-estimate class and same-field covariance-loss limitation are not substituted for an original E upper bound.",
+      "no_new_independent_review_vote": true
+    },
+    {
+      "label": "P339 complete paired MW review, immutable-blob identity; path was not separately reverified",
+      "repository": "ACACIA0047/ising-model",
+      "reader": "/root/batch85_energy_bridge",
+      "bytes": 17551,
+      "lines": 212,
+      "sha256": "f8a5bca8dfcec314585024040361deebc9c36767cfe96aa5e59c114f4c78491a",
+      "git_blob_sha": "b076b286896df7b567fbd59ed1a68f71de073630",
+      "actual_semantic_read_scope": "Complete LF1–212 and all review scope/source statements.",
+      "read_and_fetch_times": {
+        "actual_whole_fetch_group_UTC": "2026-10-09 13:40:43 UTC",
+        "whole_source_reads_group_confirmation_UTC": "2026-10-09 13:49:51 UTC",
+        "individual_read_finish_time": "not separately timestamped; no finer time asserted"
+      },
+      "use_in_GWT": "Bounded overlap/read provenance only; no additional GWT review vote.",
+      "no_new_independent_review_vote": true
+    },
+    {
+      "label": "P337 output/batch-010.md",
+      "repository": "ACACIA0047/ising-model",
+      "reader": "/root/batch85_energy_bridge",
+      "bytes": 22083,
+      "lines": 288,
+      "sha256": "9073e1d8ce43e44c2c5fc44c10a6bfe987e85cec104c4901d7d26c46c98ca9d2",
+      "git_blob_sha": "7ae220d2cd48799bd8cddf788c590c31017fc409",
+      "actual_semantic_read_scope": "Complete report LF1–288. No TG/TW/BS/LS/DP main or paired review was freshly read/adopted.",
+      "read_and_fetch_times": {
+        "actual_whole_fetch_group_UTC": "2026-10-09 13:40:43 UTC",
+        "whole_source_reads_group_confirmation_UTC": "2026-10-09 13:49:51 UTC",
+        "individual_read_finish_time": "not separately timestamped; no finer time asserted"
+      },
+      "use_in_GWT": "Report-level overlap only. Neither conditional H2 field limits nor energy-tilt results are hidden proof premises.",
+      "no_new_independent_review_vote": true
+    },
+    {
+      "label": "Own work/variance-density-envelope.md",
+      "repository": "ACACIA0047/ising-model",
+      "reader": "/root/batch85_energy_bridge",
+      "bytes": 15612,
+      "lines": 397,
+      "sha256": "88e2966606bba80dcbcc6ce57a9d3f562bc8d10ce2abacdeb2b1287d1fb09e75",
+      "git_blob_sha": "e4d63ad019252def59647351b0bc8caa105bda5d",
+      "actual_semantic_read_scope": "Complete LF1–397; preceding GFR intake adopted the all-ratio input in its own scope, not the occupation descendants.",
+      "read_and_fetch_times": {
+        "actual_whole_fetch_group_UTC": "2026-10-09 13:27:34 UTC",
+        "full_read_and_intake_completed_UTC": "2026-10-09 13:29:32 UTC"
+      },
+      "use_in_GWT": "Exposure and source boundary only; GWT's exact Gaussian Fourier dilation does not use an all-ratio susceptibility theorem.",
+      "no_new_independent_review_vote": true
+    },
+    {
+      "label": "Own complete VE review",
+      "repository": "ACACIA0047/ising-model",
+      "reader": "/root/batch85_energy_bridge",
+      "bytes": 16371,
+      "lines": 253,
+      "sha256": "e34422b6d49b1fb63927f22433711346ecc5d5f480f60e8412413c4507d0498b",
+      "git_blob_sha": "6b4be6a806115ad2a5baec4053527144ee73ea52",
+      "actual_semantic_read_scope": "Complete LF1–253; the repaired all-ratio derivation in Section3 LF55–114 was checked.",
+      "read_and_fetch_times": {
+        "actual_whole_fetch_group_UTC": "2026-10-09 13:27:34 UTC",
+        "full_read_and_intake_completed_UTC": "2026-10-09 13:29:32 UTC"
+      },
+      "use_in_GWT": "Exposure/repair context, not a GWT theorem premise or review vote.",
+      "no_new_independent_review_vote": true
+    },
+    {
+      "label": "Separately published own94 report, actual immutable blob",
+      "repository": "ACACIA0047/ising-model",
+      "reader": "/root/batch85_energy_bridge",
+      "bytes": 16240,
+      "lines": 231,
+      "sha256": "b28bf684f5b591b905a7e82cae2666034171965101e849873e9580b38153bab1",
+      "git_blob_sha": "93abb2470f0b5927933ddbed402a67cbffbf7387",
+      "actual_semantic_read_scope": "Complete LF1–231, including GFR LF94–161 in surrounding context; report path binding was not independently claimed.",
+      "read_and_fetch_times": {
+        "actual_whole_fetch_UTC": "2026-10-09 13:26:00 UTC",
+        "full_read_and_intake_completed_UTC": "2026-10-09 13:29:32 UTC"
+      },
+      "use_in_GWT": "Prior intake context only; CBP/CGL report references are not full-source read credit.",
+      "no_new_independent_review_vote": true
+    },
+    {
+      "label": "Own work/critical-radial-magnetic-coupling-flow.md, bounded fresh reread",
+      "repository": "ACACIA0047/ising-model",
+      "reader": "/root/batch85_energy_bridge",
+      "bytes": 26555,
+      "lines": 464,
+      "sha256": "e599be96936c0bed681af067b42dc5066d7516d9f16d358af1824b92747b253d",
+      "git_blob_sha": "6921ea8f2ec0c44e11e004a46bbaa1dc554749e0",
+      "actual_semantic_read_scope": "Whole blob fetched/hashed; selected semantic reread LF1–137 and LF396–464. Earlier complete MCF reads remain separately recorded history, not a newly claimed whole read.",
+      "read_and_fetch_times": {
+        "actual_whole_fetch_group_UTC": "2026-10-09 13:27:34 UTC",
+        "full_read_and_intake_completed_UTC": "2026-10-09 13:29:32 UTC"
+      },
+      "use_in_GWT": "Prior magnetic-frontier context; no new MCF premise is necessary for GWT.",
+      "no_new_independent_review_vote": true
+    }
+  ],
+  "primary_source_read_registry": [
+    {
+      "reader": "/root/batch85_energy_bridge",
+      "title": "Planar Ising magnetization field I. Uniqueness of the critical scaling limit",
+      "authors": [
+        "Federico Camia",
+        "Christophe Garban",
+        "Charles M. Newman"
+      ],
+      "official_requested_URL": "https://arxiv.org/pdf/1205.6610",
+      "version_observed": "arXiv:1205.6610v5 [math.PR], 6 March2015",
+      "versioned_URL": "https://arxiv.org/pdf/1205.6610v5",
+      "read_scope": "PDF-text version/header and complete Theorem3.6 on printed page27 (PDF index26), renderer LF1815–1822; adjoining Corollary3.7 LF1823–1844 as context.",
+      "read_receipt": {
+        "completedUTC": "2026-10-09 13:51:42 UTC",
+        "primary2015URL": "https://arxiv.org/pdf/1205.6610",
+        "version": "arXiv1205.6610v5, 6 March 2015",
+        "readScope": "PDF-text title/version and Theorem 3.6 printed page 27 (PDF index 26), renderer LF1815–1822; adjoining Corollary3.7 LF1823–1844 read. No visual screenshot claim, no full-paper or original GHS proof audit. Earlier alternate 1205.6612v4 Theorem1.5 has separately recorded scope.",
+        "mainReads": "MR398LF, LC398LF, MW404LF, MW review212LF, P337 B010 report288LF retained complete reads; report only for B010 direct candidates."
+      },
+      "individual_fetch_UTC": "Not separately timestamped; actual direct tool retrieval precedes the recorded 13:51:42 UTC completed-read receipt.",
+      "use": "Only finite arbitrary-graph/nonnegative-site-field GHS. Original GHS proof and the whole planar article not audited; no planar field theorem imported.",
+      "PDF_binary_hash_obtained": false,
+      "screenshot_visual_read_claim": false
+    },
+    {
+      "reader": "/root/batch85_energy_bridge",
+      "title": "The Ising magnetization exponent on Z² is 1/15",
+      "authors": [
+        "Federico Camia",
+        "Christophe Garban",
+        "Charles M. Newman"
+      ],
+      "official_URL": "https://arxiv.org/pdf/1205.6612v4",
+      "version_observed": "arXiv:1205.6612v4, 17 June2013",
+      "read_scope": "The complete finite Theorem1.5 renderer LF191–198 on printed page3 (PDF index2); adjoining Corollary1.6 and finite derivative explanation LF199–223 on PDF index3; field convention Eq1.3 and its surrounding definition LF18–74. Adjacent upper-bound discussion LF232–389 read as bounded context, no planar exponent adopted.",
+      "individual_fetch_and_first_read_UTC": "Not separately timestamped; part of the source continuation preceding the primary-scope receipt. No invented exact per-page time.",
+      "locator_recheck": "The retained actual text was re-examined during whole v1 reading; correction made in v2 at 13:56:33 UTC and whole v2 read at13:57:20 UTC.",
+      "use": "Cross-check of the same classical finite GHS input and dimensionless field convention. No claim of full-paper or original GHS-proof audit.",
+      "PDF_binary_hash_obtained": false,
+      "screenshot_visual_read_claim": false
+    },
+    {
+      "reader": "/root/batch85_energy_bridge",
+      "official_URL": "https://arxiv.org/html/1912.07973v4",
+      "version_observed": "arXiv:1912.07973v4",
+      "read_scope": "Preceding GFR intake: full HTML Section5.3 renderer LF750–879 and supporting MMS/normalization/subcritical-state passages LF665–749; no AppendixA.3 or critical-continuity theorem proof audit.",
+      "completed_GFR_intake_UTC": "2026-10-09 13:29:32 UTC",
+      "use_in_GWT": "No all-ratio susceptibility theorem is needed; this is exposure/source-boundary history.",
+      "full_paper_read_claim": false,
+      "screenshot_visual_read_claim": false
+    }
+  ],
+  "preceding_GFR_intake_complete_receipt": {
+    "originalWholeFetchUTC": "2026-10-09 13:26:00 UTC",
+    "additionalFetchUTC": "2026-10-09 13:27:34 UTC",
+    "completedReadAndBoundedIntakeUTC": "2026-10-09 13:29:32 UTC",
+    "pathBoundCheckpoint": "943d419ec70e758dc5f242df1253c98b0af39d6c",
+    "sourceScopes": [
+      {
+        "key": "main",
+        "scope": "Complete actual LF 1–335; GFR1–GFR27; all proofs, quantifiers, source and scope paragraphs; full fixed-path bytes equal actual blob."
+      },
+      {
+        "key": "review",
+        "scope": "Complete actual LF 1–220; full analytic reconstruction and role/history/ledger-correction discussion; full fixed-path bytes equal actual blob. The two author ledgers themselves were not fetched."
+      },
+      {
+        "key": "report",
+        "scope": "Complete actual LF 1–231, including all GFR passages LF 94–161 and comparison/context; report blob read, no report-path binding separately claimed."
+      },
+      {
+        "key": "VE_main",
+        "scope": "Complete actual LF 1–397; used here only VE7/all-ratio susceptibility input, not variance-occupation descendants."
+      },
+      {
+        "key": "VE_review",
+        "scope": "Complete actual LF 1–253; Section 3 LF 55–114 checked as the repaired all-ratio proof."
+      },
+      {
+        "key": "primary",
+        "scope": "Fresh official arXiv:1912.07973v4 HTML; complete Section 5.3 renderer LF 750–879, with supporting MMS/normalization/subcritical-state passages LF 665–749. No Appendix A.3 or critical-continuity theorem proof audit."
+      },
+      {
+        "key": "MCF_selected",
+        "scope": "Fresh actual full blob/identity; selected semantic re-read LF 1–137 and 396–464. Earlier complete actual MCF main/review read remains historical, not relabeled as a new whole read."
+      }
+    ],
+    "roles": "Source intake only. The energy-bridge agent authored earlier HVB and the separate BCT section; no GFR construction contribution or new independent GFR/source-review vote.",
+    "otherWrites": false
+  },
+  "separate_HRB_author_acceptance_history": {
+    "actualRaw": "2b9874656a47dbb2b019c66b3ca64013b78fd7fb",
+    "bytes": 39314,
+    "LF": 457,
+    "SHA256": "ea69d0cc75e8986e24036bc99c734796285342075a1657f276f7a65bd4bb39ea",
+    "actualFetchUTC": "2026-10-09 13:42:40 UTC",
+    "completeAuthorReadUTC": "2026-10-09 13:43:49 UTC",
+    "scope": "Complete actual HRB LF 1–457, RW1–RW20, BCT1–BCT10, all prose/source/history/joint scope.",
+    "authorAcceptance": "Accept complete author integration as read; no required mathematical or scope amendment identified.",
+    "ownBCTCorrespondence": "Actual HRB LF 324–451 is byte-exact BCT author section with its sole first-heading replacement. All own mathematics and source/history text preserved.",
+    "sourceCreditBoundary": "This is author acceptance, not nonauthor review. Existing OCB/TSB complete personal scopes retained; DCI/CCE dependency statements read here but no new whole-source DCI/CCE read claimed.",
+    "mathematicalWrites": 0
+  },
+  "no_credit_extensions": [
+    "MR/LC paired review bodies were not freshly fetched for this continuation.",
+    "P337 B010's report-level TG/TW/BS/LS/DP summaries are not complete direct proof reads.",
+    "The two GFR author source ledgers were not directly fetched merely because their repair is discussed in the fully read review.",
+    "Root's separate Lebowitz OCR/screenshot report is not an energy-bridge direct primary read or GWT premise.",
+    "No CCE/DCI full-source read or reviewer vote is acquired by reading their citations in HRB.",
+    "Neither GWT construction author supplies an independent review vote."
+  ],
+  "transmission": {
+    "complete_v2_sent_to_root_in_three_parts": true,
+    "parts": [
+      {
+        "name": "Part1",
+        "first_LF": 1,
+        "last_LF": 120,
+        "bytes": 6956,
+        "LF": 120,
+        "sha256": "8a40f9bd24e097b457592b3f9d4c9fc6ba56161423b2f9d1979d429aa32efda5",
+        "git_blob_sha": "28082523636d960d0ee912a4b162596d7a3a4518"
+      },
+      {
+        "name": "Part2",
+        "first_LF": 121,
+        "last_LF": 240,
+        "bytes": 6505,
+        "LF": 120,
+        "sha256": "07a2cee6191c518f1f59ae80d0bbf264a9759c5d988620ea8652069b197fbb5b",
+        "git_blob_sha": "3f9d06e06c11e01e0918bf43520aa458ed0432f2"
+      },
+      {
+        "name": "Part3",
+        "first_LF": 241,
+        "last_LF": 346,
+        "bytes": 11116,
+        "LF": 106,
+        "sha256": "d2f170a912393537293bd22de4af1445b790420ca51abec0eff613555212c404",
+        "git_blob_sha": "9a36d9115721bd2c0eb370d56353eab1eda82c33"
+      }
+    ],
+    "root_reported_complete_v2_author_read": "Root's subsequent task message reports reading all LF1–346 and reconstructing the main derivation without a current must-fix. Exact root read timestamps are not supplied by this package.",
+    "compact_revision_map_sent_to_root": true
+  },
+  "later_raw_freeze_and_save_events": {
+    "root_freeze_grant": {
+      "grantUTC": "2026-10-09 14:05:59 UTC",
+      "grantor": "/root",
+      "exactGit": "05ffae8efc704aa7370eca342a5a1e0f73ff1a46",
+      "bytes": 24577,
+      "LF": 346,
+      "sha256": "86879c96da36ae30757683eda0e5a6ed3cb0f42cab72db1a2fff4206628de24e",
+      "scope": "Exactly one GitHub create_blob for this exact complete original v2. No history archive or other write.",
+      "rootFreshWholeMRLCReadUTC": "2026-10-09 14:05:16 UTC",
+      "historicalBoundary": "This is a later freeze event, not a rewrite of 13:56:33 preparation or 13:57:20 author read."
+    },
+    "local_grant_processing_first_recorded_UTC": "2026-10-09 14:07:35 UTC",
+    "unique_attempt": {
+      "UTC": "2026-10-09 14:08:04 UTC",
+      "repository": "ACACIA0047/ising-model",
+      "exactContentIdentity": {
+        "bytes": 24577,
+        "lines": 346,
+        "sha256": "86879c96da36ae30757683eda0e5a6ed3cb0f42cab72db1a2fff4206628de24e",
+        "git_blob_sha": "05ffae8efc704aa7370eca342a5a1e0f73ff1a46"
+      },
+      "grantUTC": "2026-10-09 14:05:59 UTC",
+      "preCreateGuards": "Complete text/independent text/serialized backup/transmitted parts equal; all identity/format/27 tags equal; no earlier attempt."
+    },
+    "complete_save_and_actual_whole_read_receipt": {
+      "repository": "ACACIA0047/ising-model",
+      "frozenRaw": "05ffae8efc704aa7370eca342a5a1e0f73ff1a46",
+      "bytes": 24577,
+      "LF": 346,
+      "SHA256": "86879c96da36ae30757683eda0e5a6ed3cb0f42cab72db1a2fff4206628de24e",
+      "originalPrepareUTC": "2026-10-09 13:56:33 UTC",
+      "originalWholeAuthorReadUTC": "2026-10-09 13:57:20 UTC",
+      "laterRootFreezeUTC": "2026-10-09 14:05:59 UTC",
+      "uniqueAttemptUTC": "2026-10-09 14:08:04 UTC",
+      "uniqueCreateReturnedUTC": "2026-10-09 14:08:05 UTC",
+      "actualWholeFetchUTC": "2026-10-09 14:08:19 UTC",
+      "actualFull346LFReadCompletedUTC": "2026-10-09 14:08:31 UTC",
+      "wholeActualEqualsFrozenV2AndIndependentBackups": true,
+      "all27DisplayBlocksOriginalBytes": true,
+      "CR": 0,
+      "terminalLF": 1,
+      "otherExternalWrites": 0,
+      "status": "Exact permitted immutable raw saved once and fully read back; no canonical or publication action and no independent-review verdict."
+    },
+    "version_text_unchanged": true,
+    "v2_original_prepare_and_original_author_read_retained": true,
+    "v1_remains_complete_uncreated_history": true,
+    "author_side_only": true,
+    "no_independent_review_vote": true
+  },
+  "root_subsequent_source_read_report": {
+    "source": "Root's explicit freeze/save task message; this is reported root provenance, not energy-bridge direct source reading.",
+    "root_reported_complete_fresh_MR_LC_main_read_UTC": "2026-10-09 14:05:16 UTC",
+    "root_reported_GWT_whole_read_scope": "Complete v2 LF1–346 and construction reconstruction; no must-fix mathematical item reported by this construction coauthor.",
+    "exact_GWT_read_completion_UTC": "Not separately supplied; do not invent it from the freeze or source-read timestamp.",
+    "scope_boundary": "The current root's direct fresh MR/LC reads and construction-side acceptance do not provide a nonauthor review vote."
+  },
+  "history_candidate_revision": {
+    "superseded_candidate": {
+      "bytes": 93997,
+      "LF": 1020,
+      "sha256": "fc6e67e5673a74831d99bbdc56d390f09947087429d66e873ed3af550a0182fb",
+      "git_blob_sha": "cdd16e544133b19beeffb4c1e818078ed2f75902",
+      "preparedUTC": "2026-10-09 14:07:10 UTC",
+      "external_object_created": false,
+      "full_body_and_independent_backups_preserved_in_memory": true
+    },
+    "reason": "History candidate1 was assembled while the later freeze-grant message was pending processing. Its then-recorded current-status flags did not yet include the root's already timestamped 14:05:59 freeze event. Candidate1 is superseded and must not be saved as the current account. This correction changes no manuscript bytes or original author/read times.",
+    "exact_prior_recovery": {
+      "instruction": "Parse this candidate2 JSON, delete the three new fields listed below, restore the two old scalar/object fields exactly, then JSON.stringify(value,null,2) followed by one LF. Existing property order is preserved. This reconstructs the complete old candidate1 bytes, whose digest is above.",
+      "delete_fields_in_any_order": [
+        "later_raw_freeze_and_save_events",
+        "root_subsequent_source_read_report",
+        "history_candidate_revision"
+      ],
+      "restore_history_candidate_prepared_UTC": "2026-10-09 14:07:10 UTC",
+      "restore_as_of_record": {
+        "raw_v1_frozen": false,
+        "raw_v2_frozen": false,
+        "raw_v1_created": false,
+        "raw_v2_created": false,
+        "history_object_created": false,
+        "independent_GWT_full_review_started": false,
+        "note": "These are truthful statuses at preparation of this history candidate, not predictions about later freeze, save, review or publication. Later acts require their own receipts and do not rewrite the version-as-prepared histories."
+      },
+      "old_full_body_identity_verified": true
+    },
+    "mathematical_version_history_boundary": "The complete v1/v2 manuscript texts and their precise forward/inverse author edits already embedded above remain unchanged. This is a source/chronology-history update, not mathematical or canonical repair."
+  }
+}

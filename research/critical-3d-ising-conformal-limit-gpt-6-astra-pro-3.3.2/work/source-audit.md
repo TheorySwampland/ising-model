@@ -2,6 +2,14 @@
 
 Audit date: 2026-10-06. Repository snapshot: **f0b3f4bdf6165b10c6b543626709258e0f2dc13d**. Existing research units were read only. This report is an input audit, not a certification of every inherited proof or a solution of the original problem.
 
+## Batch 98 source and actor boundary
+
+The [source index](../input/batch98-source-index.json) binds complete actual GWT/SAG raws, saved full review prefixes, final reviews, canonical maps and exact author acceptances. GWT is by energy_bridge and root; current_core is its sole whole nonauthor reviewer. SAG is independently constructed by energy_bridge; root reviewed its complete frozen manuscript with prior GWT coauthorship and received synopsis disclosed, without pre-freeze SAG construction or corrections. Ancestor readings and author acceptances are not extra votes.
+
+GWT retains MR/LC, GFR and the finite site-dependent GHS input. SAG retains the actual equal-standing P333 SQ/H2 covariance packet, including the constant-form positive-quadratic spectral repair. Primary and repository whole/selected/report depths remain actor-specific. All-real width transfer is distinct from SQ annular mass and from the geometric-grid high-point argument.
+
+The other continuation's FIR/PFN97 and actual handoff were received after formation of these frozen texts; its root is not automatically this root. Current report/resumption/receipt and overview fronts were read here, while wider proof reads remain agent-attributed. All earlier files and their histories are preserved. The complete unadopted [PTH checkpoint](../input/batch98-pth-pending.json) includes its raw and reversible author history, not a mathematical review. No later result is inserted into an old freeze. No mathematical program ran; only authorized own-unit paths may be published, all twelve peers and guides stay read-only, and AGENTS2 is not read.
+
 ## Batch 97 source and actor boundary
 
 The [source index](../input/batch97-source-index.json) preserves eighteen complete formation/adoption JSON records, the separate late own96 receipt and four exact frozen canonical math bodies. Formation95, later formation96, actual concurrent HRB publication96 and this new publication97 preparation are distinct acts. No late source or completed status is written into a historical raw.

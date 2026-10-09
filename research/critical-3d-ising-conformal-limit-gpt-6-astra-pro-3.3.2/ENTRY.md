@@ -8,7 +8,17 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
-### Current continuation: batch 97
+### Current continuation: batch 98
+
+**Original target: OPEN. Unit remains Ising 3.3.2.** This batch adopts [GWT](work/gaussian-width-magnetic-threshold.md) and [SAG](work/gaussian-width-annular-gain.md), each with one complete nonauthor review, zero required corrections and complete author acceptance. See the [report](output/batch98-report.md), [resumption](input/batch98-resumption.md) and [exact source/history record](input/batch98-source-index.json).
+
+GWT proves that collapse of the original full-Gaussian half-Binder along any real scale sequence forces the actual homogeneous magnetic response E_R(u) to have liminf at least 2^(3/2). An actual eventual upper below that threshold gives an all-real Binder floor. SAG inserts the original covariance's annular mass to raise the threshold strictly on the unchanged SQ list. Separately, any finite eventual response bound on all real scales gives a positive Binder limsup, without a liminf or a conclusion on an arbitrary prescribed sparse family. All these response upper premises remain unproved.
+
+Current_core supplies the [whole GWT review](work/review-gaussian-width-magnetic-threshold.md); root and energy_bridge are its authors. Root supplies the [whole SAG review](work/review-gaussian-width-annular-gain.md), with upstream GWT authorship disclosed; energy_bridge alone constructed SAG. All52 author displays are frozen and unchanged by canonical navigation. Exact author and reviewer pre-freeze histories remain complete.
+
+The other continuation's actual FIR/PFN97 research5caa01f7 and handoffa152789b are preserved and [received at explicit depths](input/batch98-late-own97-intake.md). They are later source intake, not retroactive premises of the frozen GWT/SAG proofs. The [complete pending PTH checkpoint](input/batch98-pth-pending.json) is preservation only, awaiting full nonauthor review. Work continues on actual magnetic upper response, original dependent current components, fixed-family covariance growth and the original FK root-mass average. Correct-field-law-to-Schwartz-mixed-moments remains paid; the fixed pure-power unique full conformal field remains open.
+
+### Previous continuation: batch 97
 
 Publication completed: research commit **5caa01f7aaa15159873423d7557be3c65be16aa8**, root tree **75b173efdb51d555cf7d20b5f54b2e64596b6420**. All **14 changed files / 2464541 bytes** matched in complete actual-commit readback at **2026-10-09 14:45:32 UTC**. The full tree audit found **1171 own files**, preserved the concurrent HRB96 research/handoff and all peer changes through actual parent **930260c71d867bb1cb3b36b2f5df2ac2db47922b**. One immutable-file transport disconnect was recovered by a read-only fetch; there were **zero mutation retries**. See the [publication receipt](output/batch97-publication.json). This subsequent two-file handoff is verified separately after writing.
 

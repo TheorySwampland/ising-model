@@ -2,7 +2,13 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: 97 — a finite original remainder and local magnetic activity
+## Latest research batch: 98 — magnetic width and critical annular gain
+
+The [batch98 report](output/batch98-report.md) adopts [GWT](work/gaussian-width-magnetic-threshold.md) and [SAG](work/gaussian-width-annular-gain.md). Exact finite GHS/Lee–Yang transfer and complete Gaussian identities raise the sufficient original magnetic-response threshold to2^(3/2) on all real scales; actual critical annular mass raises it strictly on the unchanged SQ list. A separate finite all-real response bound of arbitrary size yields only a positive Binder limsup.
+
+Each entire manuscript and final canonical binding has one complete nonauthor PASS and full author acceptance: [GWT review](work/review-gaussian-width-magnetic-threshold.md), [SAG review](work/review-gaussian-width-annular-gain.md). Sources, roles, all histories and52 preserved subject displays are in the [source index](input/batch98-source-index.json). The actual magnetic upper estimate remains unpaid, as do the original pure-power full field and conformal conclusions. Batch97 and all prior files remain preserved; [PTH](input/batch98-pth-pending.json) is an unadopted complete checkpoint.
+
+## Previous research batch: 97 — a finite original remainder and local magnetic activity
 
 The [batch97 report](output/batch97-report.md) adopts two exact frozen main/review pairs. [FIR](work/full-original-response-post-answer-remainder.md) carries the entire original chi mean into a finite actual heavy-post-answer remainder, with a paid early/polynomial-near/ordinary-loss difference and the unchanged conditional positive lower scope. Its [complete review](work/review-full-original-response-post-answer-remainder.md) keeps both ordered signed target coefficients, actual second source and exterior. The [positive-field checkpoint](work/positive-field-nonlinearity-checkpoint.md) proves actual deterministic regional odd activity with its activity premise paid on the original all-real tail; its [complete review](work/review-positive-field-nonlinearity-checkpoint.md) does not turn a lower response into the missing upper or a deterministic region into a dependent response component.
 

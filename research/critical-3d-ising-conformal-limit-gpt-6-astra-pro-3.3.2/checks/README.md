@@ -1,5 +1,13 @@
 # Reproducible finite mathematical checks
 
+## Batch 98 verification boundary
+
+[The GWT review](../work/review-gaussian-width-magnetic-threshold.md) covers the entire346LF subject, all27 displays and every unnumbered claim. Current_core is its sole complete nonauthor reviewer; root and energy_bridge supply author acceptance. [The SAG review](../work/review-gaussian-width-annular-gain.md) covers330LF/all25 displays; root is the sole complete nonauthor reviewer with upstream GWT coauthorship disclosed, and energy_bridge supplies author acceptance. Both PASS with zero required changes.
+
+Same-reviewer final bindings freshly compare actual raw, separately actual complete prefix, canonical and whole reversible map. Only raw LF3 and the final LF receive appended history/navigation. All52 subject displays and every frozen review-prefix byte are preserved. All pre-freeze author/reviewer versions and actual acceptance scopes are in the [source record](../input/batch98-source-index.json) and [reviewer history](../input/batch98-reviewer-histories.json).
+
+No mathematical computation or theorem checker ran. Whole UTF-8/hash/LF/CR, exact inverse maps, links, complete-tree preservation and nonforce expected-parent publication checks are distinct from analytic proof review. [Preparation artifacts](batch98-artifact-report.json) do not pre-certify publication or actual changed-body readback. Pending PTH is not an independently accepted theorem.
+
 ## Batch 97 verification boundary
 
 Four unchanged frozen canonical bodies are adopted: the entire181LF FIR and155LF independent boundary review, and the entire322LF magnetic checkpoint and157LF independent root review. Each complete review covers all numbered and unnumbered mathematical/law/source/limit claims, PASS with zero required author changes and complete author acceptance. Root adds no second FIR vote and no independent ancestor GFR vote.

@@ -2,6 +2,18 @@
 
 Updated: 2026-10-09. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch 98 status — enlarged magnetic thresholds with exact scale quantifiers
+
+**The original proposition remains OPEN.** [GWT](../work/gaussian-width-magnetic-threshold.md) and [SAG](../work/gaussian-width-annular-gain.md) are completely reviewed and author-accepted; the [report](batch98-report.md) states the full hypotheses.
+
+| Scope | Paid implication | Missing original input |
+|---|---|---|
+| Every real scale | Full-Gaussian Binder collapse forces liminf E_R(u)>=2^(3/2); a genuine eventual upper below it pays a Binder floor. | Actual homogeneous magnetic-response upper estimate. |
+| The unchanged SQ family | Original covariance annular mass raises the collapse threshold strictly above2^(3/2); a below-threshold upper gives a floor on that same list. | Actual upper on that list; estimates between its radii. |
+| All-real finite response of arbitrary size | Monotone Gaussian susceptibility and critical high points force positive Binder limsup on some geometric-grid radii. | A positive liminf, or exclusion on an arbitrary preassigned sparse collapse family. |
+
+The later FIR/PFN97 is preserved at its stated laws and source depths. Deterministic regional odd activity does not yet control the dependent full response component, and the finite original response remainder still needs an o(1) upper. The protected-terminal PTH manuscript is fully preserved but not adopted pending independent review. The exact source-law pressure-kernel and fixed-family growth investigations remain ongoing. No new uniform covariance power, full field uniqueness, OS/clustering or conformal identity follows. The already paid correct-field-law-to-required-mixed-moments implication stays paid.
+
 ## Batch 97 status — finite full response and deterministic odd activity
 
 **The original proposition remains OPEN.** The [report](batch97-report.md) and [source record](../input/batch97-source-index.json) adopt two whole reviewed, author-accepted formation95 subjects with no frozen mathematical edits.
