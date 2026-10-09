@@ -1,5 +1,13 @@
 # Input
 
+## 第二十六批来源与核验
+
+[batch26-source.json](batch26-source.json) 绑定第25批实际eeeeef26595647ea2fd6322d13f3ef4658443740收据，记录较早2bf150d5候选未尝试ref更新及实际新父重建。两次只读取样均为cce9f458cf4749f9f6a5b2d727e9d521c6702ce5，本unit完整489-blob基线不变；7个同行提交和192路径只作元数据核验。
+
+ST与SW的作者及root贡献、scale_review24的两份完整独审分开列明；root新报告推论B26.10–11另由batch22_report_review核算。SW历史draft27映射到自然第26批，未重复记批或改unit。两个主稿各三处实际CR恢复TeX反斜杠r；原冻结稿、六处byte delta与v2身份完整保存，review的root出版说明不改变原独审正文。
+
+本轮固定1234c931的peer3.3.3 PFT主稿及review完整读取但仅为第26批范围背景；固定009526ef的peer3.3.6第12批只有报告级完整读取，其三份缓存主稿不冒称已读或采用。没有新primary定理前提。数学程序零执行。[资料审计](batch26-source-binding-audit.json)单向绑定source、十个直接对象及最终报告复核，不预写发布成功。
+
 ## 第二十五批来源与核验
 
 [batch25-source.json](batch25-source.json) 绑定上批e2c394801d58df79670d49906fce31910e08e8f9的实际完成收据，完整483-blob基线及本批两次只读并发取样。main后来推进到1234c931550c853691e306f335d25ef4360f3d4b，本unit树仍为cc8ce52f5907bec4feda50fe4aa05508840b6601；新增peer批次的路径元数据不等于其证明已被阅读或采用。

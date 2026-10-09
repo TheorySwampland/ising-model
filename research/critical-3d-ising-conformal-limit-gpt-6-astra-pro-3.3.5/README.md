@@ -4,6 +4,15 @@
 
 ## Result
 
+[第二十六批结果](output/batch-26.md) 闭合有限铁磁星图的完整正时间后验四阶平方预算：共同叶率1030，任意非负率（包括观测中心）4024，常数独立于图规模、耦合、源、速率和外场。零场源顺序还支付有限适配星图的PM移动源与累计预算。原格点相对预算和原题仍OPEN。
+
+| 第二十六批入口 | 内容 |
+| --- | --- |
+| [共同叶率星图](work/posterior-star-budget.md) / [独审](work/review-posterior-star-budget.md) | 三类重合指标、全部源项、1030逐场完整支付 |
+| [任意率与观测中心](work/posterior-weighted-star-budget.md) / [独审](work/review-posterior-weighted-star-budget.md) | 同一物理中心、不等速率三个源费用、4024实际输出预算 |
+| [报告复核](work/review-batch-26.md) | 新B26.10–11独立核算、模型范围、编码与来源 |
+| [来源](input/batch26-source.json) / [资料审计](input/batch26-source-binding-audit.json) | 第25批实际收据、完整基线、v1/v2身份及484旧正文保护 |
+
 [第二十五批结果](output/batch-25.md) 证明真实终点余项的后验鞅与累计预算接口，并以奇偶Poisson论证把原PF转换因子从6改为1。完整能量演化给固定有限窗的初始非正相对斜率；适配速率下的真实两自旋例说明逐项支付失败而完整张量仍可共同支付。PF18、移动源PM22、CV28的无条件相对上界及原题均仍OPEN。
 
 | 第二十五批入口 | 内容 |

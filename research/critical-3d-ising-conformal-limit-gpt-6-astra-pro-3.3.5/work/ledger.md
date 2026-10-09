@@ -4,7 +4,38 @@
 
 The complete proposition in [input/problem.md](../input/problem.md) remains the target. No weakening to a subsequential, Gaussian, similarity-only, or already-assumed CFT limit is accepted as completion. Other units remain read only and equal in status.
 
-## Current continuation: batch 25
+## Current continuation: batch 26
+
+[Batch 26](../output/batch-26.md), 2026-10-09 UTC, follows the actual
+eeeeef26595647ea2fd6322d13f3ef4658443740 publication and full eleven-file
+readback. Two observations at 02:31:01 and 02:33:32 UTC found head
+cce9f458cf4749f9f6a5b2d727e9d521c6702ce5. All 495 owned entries and all
+489 local baseline blobs match. Seven foreign commits and 192 paths
+are metadata-only intake; they are protected from the fresh parent.
+Old backend termination and unpublished-work recovery remain unknown.
+
+ST and SW close an actual positive-time complete tensor budget on finite
+ferromagnetic stars. ST retains constant 1030 for common leaf rates.
+SW permits arbitrary nonnegative rates and the same physical observed
+center with constant 4024, pointwise at every real field. All collisions
+and source legs are included. Root and posterior_budget25 are authors;
+scale_review24 independently reviewed each complete proof.
+
+The independently checked new report consequence uses SW for the
+deterministic nonnegative PM effective source and orders only the
+zero-field tensor against the original source. The original 6V remains
+the denominator. This closes the finite adapted star cumulative budget,
+without a posterior source-order assumption. It is not a new full SW
+review vote.
+
+The two proofs form one natural batch 26; SW's historical draft27 header
+remains. Exact three-CR TeX repairs in each main are recorded with v1/v2
+identities. Root publication notes precede unchanged full review bodies.
+All 484 old nonnavigation bodies and all foreign/root entries are protected.
+Original-lattice PF18, PM22, CV28 upper, fixed positive amplitude, and
+the unique non-Gaussian conformal full-real-mesh limit remain OPEN.
+
+## Previous continuation: batch 25
 
 See [batch 25](../output/batch-25.md), 2026-10-09 UTC. Batch 24 was
 published as e2c394801d58df79670d49906fce31910e08e8f9; all 13 changed
