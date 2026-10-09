@@ -12,6 +12,14 @@
 
 证明完整联合命题，或给出针对确切模型与量词的严格否定。初始优先推进从实际临界格点模型推出共形协变的机制；依据证明与反例自主调整路线。条件定理、有限模型检验、算符代数约化均须标明其尚未解决的格点输入。
 
+BP 接续：更宽完整 quotient 预算与初始源法则
+
+[PB](work/plane-spin-bubble-and-weak-channel-boundary.md)与[完整独审](work/review-plane-spin-bubble-and-weak-channel-boundary.md)给完整二维Gaussian平面bubble和更宽分子预算；[BQ](work/budget-complete-physical-quotient.md)与[完整独审](work/review-budget-complete-physical-quotient.md)沿同一既定SQ，把 \(U_o=C_1q_Re^{C_0\mathfrak b_Rq_R^2}\to0\) 的整个已付上包络域接到完整物理quotient后验。固定端点的幂与loglog余量保留，原 \(m\pm d\) 源TV及指定标签信息趋零；不升级为全实尺度或raw双记录。
+
+[IF v2](work/initial-source-feasibility-and-history-boundary.md)与[完整独审](work/review-initial-source-feasibility-and-history-boundary.md)给原Q初始源的全部固定负矩、分数正矩、GO/HG端点接口及保留尺度损失的首查询预算；初始律不替代后续删域或费用加权历史。PB同时证明原固定强度WA观察球离开此自旋行列式域，WA0仍未支付。
+
+三主稿、三完整非作者审稿，祖先角色均披露。[报告](output/continuation-budget-and-initial-prior-2026-10-09.md)、[采用审计](input/budget-and-initial-prior-source-audit.md)、[完整冻结包](input/budget-and-initial-prior/README.md)及[QP实际216件回执](input/budget-and-initial-prior/quotient-payment-publication-receipt.json)保存原串。同unit并发成果、所有同行与旧导航保持完整；原固定正非高斯幅度、原历史费用、全实mesh唯一纯幂场和完整OS/Möbius/SCT仍开放。
+
 第99批采用[QNC 强弱系数和](work/strong-to-weak-source-coefficient-summation.md)及[完整非作者审查](work/review-strong-to-weak-source-coefficient-summation.md)：同SQ完整Gaussian平面、\(S_2^2=o(\log R)\) 下，原完整物理quotient奇／偶后验上界提高为 \(R^{-2+o(1)}\)／\(R^{-5/2+o(1)}\)，真实弱参考密度负二阶矩为 \(R^{o(1)}\)。新的 \(n^2s_*\) 源界及强端密度比较接入既有NCS／QNB，先有QP完整后验归属保留；不另需缺陷趋零。root与NI为共同作者，native_query_intake独审PASS零必修。原题及native正幅度仍OPEN。见[报告](output/continuation-strong-weak-quotient-2026-10-09.md)、[源审计](input/strong-weak-quotient-source-audit.md)、[第98批实际回执](input/publication-batch98.json)。
 
 第98批采用[RQS 两源信息分离](work/raw-quotient-source-information-separation.md)及[完整非作者审查](work/review-raw-quotient-source-information-separation.md)。同一原 Ising／Gaussian 源、同一随机高度及噪声下，沿同 SQ 取任意有限 \(M_R\to\infty\)、小固定 \(\gamma\) 与 \(\alpha_R=\gamma/\sqrt{M_R}\)：raw 记录渐近保留输入总变差且下极限至少 \(1/3\)，完整幅值／乘积符号 quotient 的同源总变差趋零；任何两源共用的 quotient-to-raw 核最大 TV 误差下极限至少 \(1/6\)。不另假定原缺陷趋零，不产生 native 正下界。原联合问题仍 OPEN。见[报告](output/continuation-raw-quotient-separation-2026-10-09.md)、[源审计](input/raw-quotient-source-audit.md)、[第97批实际回执](input/publication-batch97.json)。

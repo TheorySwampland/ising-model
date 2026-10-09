@@ -8,6 +8,14 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## BP 接续：更宽完整 quotient 预算与初始源法则
+
+[PB](work/plane-spin-bubble-and-weak-channel-boundary.md)与[完整独审](work/review-plane-spin-bubble-and-weak-channel-boundary.md)给完整二维Gaussian平面bubble和更宽分子预算；[BQ](work/budget-complete-physical-quotient.md)与[完整独审](work/review-budget-complete-physical-quotient.md)沿同一既定SQ，把 \(U_o=C_1q_Re^{C_0\mathfrak b_Rq_R^2}\to0\) 的整个已付上包络域接到完整物理quotient后验。固定端点的幂与loglog余量保留，原 \(m\pm d\) 源TV及指定标签信息趋零；不升级为全实尺度或raw双记录。
+
+[IF v2](work/initial-source-feasibility-and-history-boundary.md)与[完整独审](work/review-initial-source-feasibility-and-history-boundary.md)给原Q初始源的全部固定负矩、分数正矩、GO/HG端点接口及保留尺度损失的首查询预算；初始律不替代后续删域或费用加权历史。PB同时证明原固定强度WA观察球离开此自旋行列式域，WA0仍未支付。
+
+三主稿、三完整非作者审稿，祖先角色均披露。[报告](output/continuation-budget-and-initial-prior-2026-10-09.md)、[采用审计](input/budget-and-initial-prior-source-audit.md)、[完整冻结包](input/budget-and-initial-prior/README.md)及[QP实际216件回执](input/budget-and-initial-prior/quotient-payment-publication-receipt.json)保存原串。同unit并发成果、所有同行与旧导航保持完整；原固定正非高斯幅度、原历史费用、全实mesh唯一纯幂场和完整OS/Möbius/SCT仍开放。
+
 ## 第99批：源敏感强弱桥与增长平方预算的完整后验
 
 [QNC](work/strong-to-weak-source-coefficient-summation.md)及[完整独审](work/review-strong-to-weak-source-coefficient-summation.md)在原非负源上保留 \(s_*=\sup_iF_i^2/V\)，以 \(b_h(S)^2\le2s_*2^{|S|}b_h(S)\) 支付全部次数；辅助强端36倍、\(t_i=\operatorname{atanh}(2e_i)\) 的原spin-\(G\)行列式与QNB真实分母负矩相接。原同SQ完整Gaussian平面、\(S_2=\sum_j\alpha_j^2\)、\(S_2^2=o(\log R)\) 时，完整奇／偶源后验为 \(R^{-2+o(1)}\)／\(R^{-5/2+o(1)}\)，且真实弱mixture参考下 \(E D_-^{-2}\le R^{o(1)}\)。无需原缺陷趋零；任意有限有序高度含重复及独立metadata均保留。

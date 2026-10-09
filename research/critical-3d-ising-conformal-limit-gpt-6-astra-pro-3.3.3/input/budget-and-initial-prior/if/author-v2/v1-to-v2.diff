@@ -1,0 +1,12 @@
+--- v1/initial-source-feasibility-and-history-boundary.md
++++ v2/initial-source-feasibility-and-history-boundary.md
+@@ -256,8 +256,7 @@
+ For the original Q common-stop experiment let D_k be its actual conditional Bernoulli KL, and let s_k be the *local* source correlation in the actual queried component, as in SFN5. Write f_k=s_k²/C(p_k)>0 at each feasible nonbridge prefix. For a deterministic finite horizon n define the nonnegative cost measure on marked prefixes by
+ 
+ \[
+-\mathcal J_n(\varphi)=E_Q\sum_{k<T\wedge n,\ e_k\ {
+-m nonbridge}}
++\mathcal J_n(\varphi)=E_Q\sum_{k<T\wedge n,\ e_k\text{ nonbridge}}
+ \varphi_kD_k.
+ \tag{IF22}
+ \]

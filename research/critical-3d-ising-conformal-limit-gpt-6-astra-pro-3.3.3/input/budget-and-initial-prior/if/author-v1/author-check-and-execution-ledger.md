@@ -1,0 +1,17 @@
+# Author check and execution boundary
+
+Author: foundation_audit. Date: 2026-10-09 UTC. This record is an author check, not independent review. Root supplied the research request after receiving the initial formula announcement; no root mathematical derivation was used. The Batch 11 intake is a separate frozen source/frontier object and adds no review vote here.
+
+I reconstructed the N22 marginal directly by summing both retained target labels before any current/history conditioning. Its mass is exactly one because c=EX⁴/V², and ν=πZ/c keeps that c. IM11 and πT=ρ² give the measure comparison with upper mass 3/c, not a substitute probability prior. For a=b, Z=1 and ν(a,a)=w_a²/(cV), fixing the repeated-label factor.
+
+For IF9–12 I retained the half-lattice Gaussian center z/2 and both powers of R. The source autocorrelation is R³ times the wider Gaussian; its cubic-correlation shell sum is logarithmic, its squared-correlation sum is O(R), and division by V is R^-3 λ^-1. For ν the latter is weighted by two endpoint marginals, giving R^-2. Decay of IF12 is asserted only with the H lower λ bound, not inferred on every real scale from an infrared upper bound alone.
+
+For IF15, positive p≥1 is handled before concavity handles 0<p<1. The original π factor cancels one inverse covariance and leaves g_R/V times a double full-Gaussian exponential sum. The lower bound uses an actual original π macro event, then ν≥π/c; it does not use Jensen in the wrong direction for p<1. The same family and same H constant supply IM13 throughout.
+
+For IF16 the shell exponent is 2−3(p+1)/2 under π; hence p<1 is the uniform range proved by this route. Under independent ρ coordinates the power is p rather than p+1, giving p<2. No endpoint upgrade is claimed. For IF17 a fixed bubble doubling constant is iterated and is absorbed by the Gaussian dyadic tail. IF18 includes the prefactor R³/(λV); the final answer is R³B(R)/λ². The additive independent-ρ term in the ν comparison is paid using ΣwwG=V, and is absorbed using Cauchy–Schwarz and the exact IF14 reciprocal moment. The all-scale GO/HG equivalence is not inferred from a selected-scale bound.
+
+For IF20 I checked both sides of the odds interval: the lower odd probability is at least tγ/(1+tγ), and its complement is at least γ/(γ+t), both at least t⁴/(1+t⁴) when γ≥t³. The first edge is nonseparating on the undeleted infinite cubic lattice; a=b is assigned cost zero by the actual nominal stopping rule. No such detour is assumed after deletions. In IF21 θ=p/(p+2) cancels the two source powers in Hölder; its scale penalty is g_R^-2θ, not g_R^-p or a uniform constant. Fixed-p constants are retained.
+
+IF22–23 are only an exact description of the missing cost-biased reciprocal account. They allow extended entropy, keep the stopping flag and use monotone horizons. Positivity of f handles zero weighted mass. No claim of an adapted inverse moment, entropy uniform integrability, or a paid total-history cost appears.
+
+No mathematical program, simulation, symbolic checker, graph scan or regression was run for this proof. Programs only copied exact sources, parsed metadata, and computed byte/LF/CR/SHA256/Git-blob identities. No new numerical evidence is offered. The complete frozen manuscript and all inherited assumptions require nonauthor review before adoption; author reconstruction and previous source reviews do not add independent votes.

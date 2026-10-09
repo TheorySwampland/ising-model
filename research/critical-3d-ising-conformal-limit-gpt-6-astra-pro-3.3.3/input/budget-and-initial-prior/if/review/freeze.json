@@ -1,0 +1,88 @@
+{
+  "title": "IF v2 complete nonauthor review freeze",
+  "created_utc": "2026-10-09T00:43:48.749039+00:00",
+  "unit": "Ising 3.3.3",
+  "reviewer": "new_unit_intake",
+  "author": "foundation_audit",
+  "verdict": "PASS",
+  "mathematical_corrections": 0,
+  "v1_display_corrections": 1,
+  "outstanding_v2_corrections": 0,
+  "candidate_v2": {
+    "path": "/workspace/scratch/028fc82c1e64/initial-source-feasibility-diagnostic-v2/initial-source-feasibility-and-history-boundary.md",
+    "bytes": 16844,
+    "LF": 281,
+    "CR": 0,
+    "sha256": "83f35d6eb69a6cc07b009e03cac6c00a82f35edf77718fcd3f10abba2ae26944",
+    "git_blob": "81ee2fc29a4ceab6c3c259f23f110892dd474e8c"
+  },
+  "retained_v1": {
+    "path": "/workspace/scratch/028fc82c1e64/initial-source-feasibility-diagnostic/initial-source-feasibility-and-history-boundary.md",
+    "bytes": 16843,
+    "LF": 282,
+    "CR": 0,
+    "sha256": "b1f0b3acdb449971484a1b47502a32f2adf945e74b218611c3c46d0151e55eb5",
+    "git_blob": "2c6a4e744103e27fbf0012eac7e73655d23b25a8"
+  },
+  "v2_author_freeze": {
+    "bytes": 1004,
+    "LF": 32,
+    "CR": 0,
+    "sha256": "c19b1d5493aef02314b7e92484161baffced150bdf994f668fba0fbcd5ee5657",
+    "git_blob": "e55fd8926ed40b7fa7ad72a7ea4933a672b013e8"
+  },
+  "v1_author_freeze": {
+    "bytes": 4258,
+    "LF": 125,
+    "CR": 0,
+    "sha256": "8fc3224354c5a9d2db1b7e41e035434da9db4ee9886eba2883e144ab714b695c",
+    "git_blob": "e4a690569ba41d8234f3fc0d1383b91f9177f548"
+  },
+  "v1_bound_objects_verified": 14,
+  "v2_bound_objects_verified": 3,
+  "unique_source_read_LF": 2019,
+  "direct_source_LF": 1410,
+  "source_review_LF": 609,
+  "role_disclosure": "Reviewer shares established Gaussian inputs through own PB work but contributed no IF mathematical derivation. Requested only postfreeze IF22 label repair, made by author in separate v2. PB not a proof input.",
+  "scope": "Entire IF1–23, all limits and provenance. Initial Q moments/GO-HG endpoint/first-query estimate accepted; no later history inverse-weight upper bound or original-goal completion.",
+  "mathematical_program_runs": 0,
+  "symbolic_checker_runs": 0,
+  "numerical_scans": 0,
+  "test_replays": 0,
+  "metadata_boundary": "Identity and exact-diff checks are not mathematical tests; no source packets or repository files changed",
+  "bound_object_count": 4,
+  "objects": [
+    {
+      "path": "identity-evidence.json",
+      "bytes": 6739,
+      "LF": 181,
+      "CR": 0,
+      "sha256": "9e6da4dff974b1a94d9e648f9cf10a41921e5973d2b95f552b8606c285ec416e",
+      "git_blob": "3504c67dd13fbb5634cb36c95476e4af303b336a"
+    },
+    {
+      "path": "read-scope.json",
+      "bytes": 7033,
+      "LF": 217,
+      "CR": 0,
+      "sha256": "8bcd9246261b8f8b7fc6900e435d6cd54c42f215b789376362fe15e01acb45c3",
+      "git_blob": "369cea15c33e96ae795ba91b86a54917610f7314"
+    },
+    {
+      "path": "review-initial-source-feasibility-and-history-boundary.md",
+      "bytes": 15932,
+      "LF": 149,
+      "CR": 0,
+      "sha256": "96132235a47ee8b713fe918fe1261020b3ad4ae2a9aea1aaa6ac8f9269fb36fa",
+      "git_blob": "509f3f60c71562bcd4dcb44951d38362ad6267de"
+    },
+    {
+      "path": "reviewer-role-and-execution-ledger.md",
+      "bytes": 2658,
+      "LF": 15,
+      "CR": 0,
+      "sha256": "6a147215dadd8d370afefece21850dff330a75684bacd44a2e1673842e85963a",
+      "git_blob": "1307bf9bd75f04501af762cb5752fe7f92db06b1"
+    }
+  ]
+}

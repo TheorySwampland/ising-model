@@ -1,0 +1,17 @@
+# PB author execution, reading and role ledger
+
+Author: new_unit_intake. Root selected the subject and supplied source navigation; root received candidate progress formulas but supplied no proof step for this manuscript. The intended future nonauthor reviewer is foundation_audit; no mathematical contribution or review has yet been received from that agent. Earlier author roles are preserved: I authored GP/MQ/PTA and independently reviewed NCS before starting this successor. That NCS review is not a review vote for this new manuscript.
+
+The first new line of work was to retain the actual λ/R^{3/2} in NCS. That substitution is a direct inherited corollary and is not presented as a substantive new theorem. The resulting proof instead combines the actual infrared and SQ pointwise envelopes to bound the two-dimensional Gaussian-weighted plane G² sum, then inserts that bound in the already reviewed NCS theorem. A bounded source check found the explicit min-envelope/crossover mechanism in peer335 IB, which was then read completely and credited. No priority claim is made for that mechanism. The actual addition is its complete-plane application and the associated determinant/source-signal interface.
+
+A tentative inference from H=o(log R) to all S2=o(R) in the L≈√R parameter case was rejected during the derivation before this manuscript was written. PB13–18 retain the shrinking prefactor and exponential together; the claimed sufficient budget in that case is o(R sqrt(loglog R/log R)). This is a bound on the comparison's sufficient range, not sharpness of actual Ising behavior.
+
+PB19–23 concern the original WA BSC channel and its source coefficient A. They neither estimate the full posterior via PTA nor contradict WA0. In particular θA≤C/R is not written as an upper bound on E d_θ². No combined PTA/NCS theorem was read, authored, reviewed or modified in this task.
+
+New direct semantic source reading: WA all377LF; WS1–175; IB all239LF; QT1–48, totaling839LF. The previously completed NCS review provides exact retained NCS185LF, QT1–112, PC1–116 and PAI25–95/145–182 scope. The own critical-bubble-Hardy file was separately read completely264LF as context only, with no fresh commit pin or adoption of its bulk lower theorem/primary chain. Search snippets, truncated output and duplicate reads are not inflated into complete new source reads. The copied source ledger gives the exact boundaries and identities.
+
+Mathematical program executions: 0. Symbolic checker executions: 0. Numerical fits/scans: 0. Finite-graph enumeration: 0. Mathematical test replays: 0. The proof uses Gaussian completion of squares, lattice shell sums, spectral/Rayleigh bounds and fixed-source limits, all reconstructed analytically. No computation was necessary for a concrete mathematical uncertainty.
+
+Program operations are restricted to metadata: source copies, JSON parsing, byte/LF/CR checks, SHA256/Git blob computation and new-manuscript serialization. All Python operations use uv run --no-project python. These metadata operations are not mathematical tests or independent reviews.
+
+The author has read the complete new manuscript back and checked its displayed parameters, edge cases, constants' roles, law, attribution and limits before freezing. No frozen NCS/PTA/GP/MQ object, review packet, repository unit or remote object was modified. The author freeze records a candidate awaiting full nonauthor review; it does not itself establish adoption.
