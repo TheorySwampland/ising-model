@@ -1,0 +1,14 @@
+# Complete nonauthor review request: SQE-v1
+
+Please first freeze an independent old-source preparation without reading this candidate or its proof summaries; only then read this complete packet. Review all SQE1–12 and all unnumbered prose, source/limit qualifications and attribution. Do not treat author checking or ancestor PASS as an independent review of this composition. Do not modify any frozen author object; necessary corrections require a separate version.
+
+1. Verify that the original SMC SQ list with fixed amplitude and past-envelope constants, its floor(n/16), and the existing SD E_(1/2) are retained exactly. Check Xi(R)=lambda_(sqrt(2)R) throughout.
+2. Reconstruct SQE6 from the old bound only on |z|<=4R and MMS beyond it. Check m=floor(4R), the all-position Gaussian sums, repeated/diagonal position, and that no compact-source truncation silently replaces the full source.
+3. Reconstruct both Gaussian shell sums and SQE5's power 3/2; establish every constant independent of the original SQ radius and the subordinate real t>=1.
+4. Check all three cases in the fixed-corridor estimate SQE7, including the exact Lambda^(3/2) constant and that the anchor cutoff is uniform in u.
+5. Rebuild the dyadic inequality for h_i-h_k, the definition of B,L,A, strict inequality at k-L, first attainment of the running maximum, possible ties, the j=0 exception, half-open endpoints, and the actual deterministic map s(u).
+6. Check SQE11's two directions and the distinct roles of the old all-real logarithmic derivative estimate and GW14. Positive finite-radius delta and all thresholds must be retained.
+7. Verify no original input sequence is thinned or assumed to lie near SQ without a stated premise; the image diverges even if some images repeat. Fixed Lambda is essential. No uniform-in-growing-Lambda assertion is made.
+8. Verify the precise SNC17 application only at the image radius with its own original full source/prior/kernel/stopping and all-real horizon. Neither a same-record transfer nor a positive native trial nor a selected-spin law may be inferred. Preserve the original deficit factor two and SUI p<6/5.
+9. Assess attribution and overlap: old H pointwise/moment mechanisms, SD selection, GW gap criteria, GHSC/PRF scale comparison and SNC conclusions are not new. Inspect whether the fixed-factor actual SQ-to-selector deduction itself is valid and distinct at the bounded source scope. The artificial GW example must not be used against extra actual-model identities it does not realize.
+10. Check all fixed-scale free/source limits and the explicit outstanding arbitrary-family scale-distance gap. A PASS must concern only this narrow comparison, not a uniform defect floor or resolution of the original problem. Record exact independent source scopes and role history. Default mathematics is analytic; no received helper or numerical scan is requested.

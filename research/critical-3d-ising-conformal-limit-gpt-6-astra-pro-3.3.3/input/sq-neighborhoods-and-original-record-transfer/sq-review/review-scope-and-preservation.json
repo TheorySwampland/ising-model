@@ -1,0 +1,96 @@
+{
+  "verdict": "PASS",
+  "candidate": "SQE-v1",
+  "new_candidate_review_votes": 1,
+  "ancestor_votes": 0,
+  "mandatory_corrections": 0,
+  "unresolved_mandatory": 0,
+  "read_scope": {
+    "candidate_full_LF": [
+      1,
+      145
+    ],
+    "all_numbered": "SQE1-SQE12",
+    "all_prose_and_limits": true,
+    "review_request_all_ten": true,
+    "role_and_execution_ledger": "full",
+    "source_scope_summary": "full",
+    "author_old_preparation_and_supplement": "full",
+    "independent_preparation": {
+      "old_bodies": 18,
+      "fresh_LF": 3790,
+      "retained_disjoint_LF": 727,
+      "GW_not_read_ranges": [
+        [
+          521,
+          649
+        ]
+      ],
+      "freeze_sha256": "7838ca01650a69dcf9b308264c75bd500d9d60f324a973135572b70072524b9a"
+    },
+    "review_phase_old_selected_rereads": {
+      "SNC": [
+        [
+          132,
+          177
+        ]
+      ],
+      "SMC": [
+        [
+          1,
+          125
+        ]
+      ],
+      "PRF": [
+        [
+          78,
+          153
+        ]
+      ],
+      "note": "all ranges overlap prior covered old bodies; no extra distinct ancestor coverage claimed"
+    },
+    "rg_excerpts": "navigation and exact-contract checks only, not additional full reading",
+    "primary_new_reads": 0,
+    "SRP_read": false
+  },
+  "roles": {
+    "reviewer": "new_unit_intake",
+    "candidate_author": "transport_review",
+    "reviewer_prior_roles": [
+      "RF author",
+      "LH author",
+      "NPF author",
+      "PRF reviewer",
+      "SNC reviewer"
+    ],
+    "reviewer_candidate_proof_contribution": false,
+    "root_candidate_proof_contribution": "none recorded; root saw author announcement and is not counted as candidate-before-exposure reviewer"
+  },
+  "execution": {
+    "math_programs": 0,
+    "received_helpers": 0,
+    "new_GET": 0,
+    "new_primary_requests": 0,
+    "review_uv_metadata_successes": 2,
+    "review_uv_metadata_failures": 0,
+    "review_failed_shell_path_lookups": 1,
+    "failed_lookup": "author-source-and-execution-ledger.md absent; actual separate author-roles-and-sequence.json and execution-ledger.json then located and fully read",
+    "prep_uv_metadata_successes_separate": 1,
+    "prep_failed_shell_path_lookups_separate": 1
+  },
+  "original_preservation": [
+    {
+      "original": "/workspace/scratch/028fc82c1e64/sq-selected-scale-interface-followup",
+      "copy": "author-v1",
+      "objects": 44,
+      "original_inventory_and_all_bytes_unchanged": true
+    },
+    {
+      "original": "/workspace/scratch/028fc82c1e64/sq-selected-scale-interface-review/source-preparation",
+      "copy": "independent-source-preparation",
+      "objects": 38,
+      "original_inventory_and_all_bytes_unchanged": true
+    }
+  ],
+  "original_goal": "OPEN"
+}

@@ -1,0 +1,56 @@
+# Own-unit batch 132 CET: bounded completed-clock intake
+
+Ising 3.3.3. Read-only source intake by `transport_review`, dated 2026-10-09. This records zero new mathematical review votes. The original critical three-dimensional non-Gaussian conformal-limit objective remains OPEN. No older checkpoint, source preparation, review, repository path or remote reference was changed.
+
+The actual report identifies the result as **batch 132, CET-v1**. The fixed reference is `c25e2dd9b59b8a53287fd802adf69c496131ef8d`, whose true commit tree is `2d1bbabb4da6b61c744f12258e194afc3d7c546a`. I used root's existing `physical-spin-resampling-and-terminal-prediction-upload1-parent.json` for the exact commit/tree and nine leaf bindings; I did not make a fresh whole-tree GET. Nine bounded fixed-reference `fetch_file` GETs succeeded. Every returned complete UTF-8 body was independently hashed and matched to its actual leaf blob and byte size. The exact returns are preserved in `acquisition/github-responses.json`; selected snapshot fields and file identities are in `source-bindings.json`.
+
+## Read and identity scope
+
+I freshly read the complete canonical main 377 LF, complete nonauthor review 115 LF, and complete report 95 LF, totaling **587 distinct LF**. The main was displayed in contiguous 1–150, 151–280 and 281–377 blocks; the review in 1–62 and 63–115. The report was fully visible in its original fetch. No outstanding display truncation affected these readings. Raw main 375 LF is a byte-verified duplicate of the canonical mathematical content, not another 375 fresh LF; raw review is exactly identical to canonical review.
+
+The four JSON metadata bodies were preserved completely but semantically read only through the explicit field projections recorded in `reading-and-scope.json`. Those projections cover raw/canonical identities, author/reviewer roles, timing, accepted and excluded conclusions, source-contract descriptions, execution, and prepublication status. Their entire 793/805/753/787 LF are not claimed as new full reading. The listed deeper source bodies, including CMT, LC-v2 and NWA, were not newly fetched or fully read here. Their source metadata and the CET reconstruction do not create fresh source-reading claims or new reviews for this agent.
+
+The canonical main is exactly a **321-byte, two-LF publication prefix plus the immutable raw author main**. Removing precisely that prefix recovers raw blob `fef9943d2f828fe6548cfde64ea40a41921308d0`, SHA256 `a2e1ccf24c95fcfcac5e2ef0cb581a8b515418841c93d9187212dd111d7111db`, 26060 B / 375 LF / 0 CR. Canonical blob is `97cee89bcb97c1668cca465a5c94ca2bf2885645`, SHA256 `3085d7a607112d80b5cd2bd04db69e03d39d5dbab12567540059f2d866b9e410`, 26381 B / 377 LF. The exact difference is saved in `canonical-main.diff` and independently checked against both publication metadata mappings. No mathematical v2 or hidden repair appears in this mapping. The old pending-review header is retained as historical text.
+
+The complete review is blob `b6e2aa33d51c11755f2e0edc9944b5eb047bd890`, SHA256 `ac1cc9814a01b3baddab92191cec1d1b6d02b6db581efbec5d547b848e4f75c3`, 22546 B / 115 LF / 0 CR in both locations. Four raw author/review objects match the publication ledger and review subject identities. The manifest is explicitly a pre-CAS object; the present fixed committed tree and exact fetched files establish that these nine bodies are published there, without pretending that its future-tense manifest itself is a later receipt.
+
+## What is actually paid
+
+CET1–7 use the prescribed infinite homogeneous critical free state, the full Gaussian source at each real R, initial V and c=EX^4/V^2, and the proper-Q ordered four-physical-mark prior `w_a w_b w_x w_y g(abxy)/(cV^2)`. The currents have sources `(abxy,empty)`. Physical repeats, canceled labels, positive even edges and singleton components remain; `M_a+M_b` counts a shared root component twice. This is not the independent two-pair P law or a fresh-spin/FK probability.
+
+CET3 fixes A0 and `3/2<gamma<3` before varying R. Its near envelope is `A0 lambda R^-3 [R/(1+|d|_infinity)]^gamma`, including zero displacement, and its outside-R envelope is `A0 lambda R^-3`. The family may be empty. On that family CET5–6 give root-square tails and each fixed moment `1<=p<p_*(gamma)=2gamma/(2gamma-3)`. No endpoint, uniform-in-order constant or all-real envelope is claimed. CMT's distinct gamma=3/2 logarithmic endpoint is credited as an older theorem, not obtained by a singular limiting constant.
+
+The explicit new calculation preserves the true RM two-visit bound and its all-real second moment. Distinct close observers cost `C lambda^2 epsilon^(3-gamma)`; exact repetitions are absorbed sample by sample. Odd separated observers yield two formal open paths and at most `(n-1)/2` alternating even cycles. The separation-masked matrix is symmetric and entrywise nonnegative, not asserted positive semidefinite; the weighted Schur bound and even powers suffice. The truncated bubble costs `C lambda^2 epsilon^-(2gamma-3)`, including epsilon R<1. This produces `alpha_n=(n-2)(3-gamma)/[(2gamma-3)(n-1)/2+3-gamma]`; Tonelli integrates a strictly smaller moment exponent. These are the actual mechanisms in the fully read CET body, not a new proof or independent review supplied by this intake.
+
+CET21–22 place every radius in the **same original SUI E_eta** inside the envelope with gamma=3-eta, for fixed `0<eta<1`. Under the independent-pair initial prior p_R, SUI supplies `1<p0<3/(3-eta)` moments of xi. Under proper Q, CET supplies `1<=q<2+2eta/(3-2eta)`. These distinct probability laws retain their separate jobs. The set has the original lower logarithmic density at least `(1-eta)/(3-eta)`; it is not an intersection of two newly selected sets.
+
+CET23–27 retain NWA's explicit unrestricted statistical natural-input sampler, original P complete currents, proper stop, allowed final answer and ordinary completion. The full-current error parts nu_P and nu_Q are singular, each of mass epsilon, with `xi nu_Q=c f Q` and xi-weighted mass epsilon_xi. Applying the same actual answered-decrement kernel d_j gives completed error measures e_P and e_Q, whose masses need not agree and are each at most m=epsilon_xi (or the minimum with an already valid cap times epsilon). There is no complete-current assertion Q absolutely continuous with respect to P.
+
+The clock is strictly pre-answer: `a_j=lambda^-1 sum_{i<j,i<T} w(z_i)`. CET28 changes probability only on the disjoint common-prefix first-hit events `{sigma_L=k<nu}`. There `L_k<=R_k` and the integrable stopped density give cQ. OQ's original origin/incidence containment bounds the actual clock by `6 Z_w`. This pays a q-tail for the original P-completed loss measure. It does **not** replace the P ordinary future by a Q future or transfer an arbitrary future score through the prefix density.
+
+For `2<q<p_*(eta)` (or the corresponding fixed-envelope range), `0<=r<q`, and `D=3*6^q*K` with `E_Q Z_w^q<=K`, CET31 gives
+
+\[
+\int a^r\,d|\widehat{\mathfrak L}-\mathfrak L|
+\le \left(1+\frac{q}{q-r}\right)D^{r/q}m^{1-r/q}.
+\]
+
+The r=0 convention gives 2m; m=0 is separately zero-safe. A score bounded by `1+a^r` adds 2m, and a P-only future functional requires a specified measurable extension with the same bound on the singular Q support. The original completed measure has only the claimed q-tail; a q moment is not inferred from that tail.
+
+GN's all-real epsilon bound and SUI's initial p0 moment give `m<=C R^-beta0`, `beta0=(2/3)(1-1/p0)`, on the same E_eta. The exact square-clock example on E_(1/2) takes p0=7/6, q=12/5 and odd n=9, yielding R^-1/63. On E_(7/8), p0=4/3, q=3 and n=9 give R^-1/18. For each fixed `0<=r<4` and `0<kappa<(4-r)/18`, fixed parameters can be chosen on one corresponding E_eta. That family can depend on r and kappa; r=4, limiting rates and a universal family for all limiting choices remain excluded.
+
+## Limits and relation to the current contrast question
+
+The root estimates first pass fixed finite marks/observers and complete component records to the prescribed critical free law through the cited FE/CQT contract; then restore full Gaussian sums at fixed R. The envelope belongs to the resulting homogeneous covariance, not an adaptive hole. The completed comparison is defined directly on the genuine critical full count laws and their common prefix; no strict stopping decision is passed through an unspecified weak limit. No finite mean lifetime or uniform-in-R outer-box convergence is asserted.
+
+This is a genuine later strengthening of the selected-scale completed-clock comparison beyond the earlier all-real second-moment input. It does not contradict the earlier caution that a proper-Q root moment cannot directly identify a P ordinary future. The new valid bridge is the observed first-hit argument plus the exact two-error decomposition, with the two measures treated differently.
+
+For the separate conditional-variance contrast research, CET31 is potentially applicable as a **comparison bound** for a bounded completed score once its exact NWA sampler/extension contracts are adopted. This observation does not claim such a complete application has been proved here: NWA itself was not freshly fully read. More importantly, the sampler output retains NWA21's original P-completed score. A small difference between original and simulated expectations does not make either expectation small. CET supplies no small positive-contrast mean, no LH hit-to-native inequality, and no selected-physical-spin identification.
+
+Nor does the same-E_eta compatibility put an arbitrary deficit-collapse family or the original prescribed SQ inside E_eta. The previously reviewed SQE corridor/image-scale results retain their own quantifiers and do not transfer whole records between scales. This intake does not alter any earlier frozen frontier description retroactively.
+
+## Roles and execution
+
+The concurrent packet names its sole CET author `/root` and its reviewer `/root/review_native_initial_cost`. Its history records a complete PASS with zero mandatory, unresolved or mathematical repairs, and full sole-author acceptance. Those role strings belong to that documented stream: equal shorthand such as root or NI does not identify them with agents in this continuation or transfer source-reading credit. CET's author declares CMT/SUI/CQT authorship and NWA review; its reviewer declares QOM/QBT/CD authorship and SUI/CQT review. This intake records their stated and byte-bound history, not personal observation of their past reading actions.
+
+My own upstream OQ authorship and GN review, other source roles and current diagnostic authorship remain disclosed; this is no new CET review and gives no ancestor vote. The fixed report and metadata preserve all old roles without elevating unit priority. The author/reviewer report zero mathematical programs, simulations, symbolic tools and received helpers. Their administration differs from this local intake: here there were nine read-only file GETs, shell read commands, and two self-written UV metadata invocations (acquisition and final sealing), both successful. There were zero mathematical programs, zero received helpers, zero new primary imports, zero Forum/AGENTS2 body reads, and zero old-packet/repository/remote mutations.

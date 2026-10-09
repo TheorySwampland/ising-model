@@ -1,0 +1,805 @@
+{
+  "schema": "ising333.complete-independent-review.two-orphan.v1",
+  "repository": "ACACIA0047/ising-model",
+  "logical_review_main": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-separated-cycle-moments-and-completed-clock-transfer.md",
+  "logical_metadata": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer-audits/separated-cycle-clock-transfer/reviewer/source-role-and-freeze.json",
+  "reviewer": "/root/review_native_initial_cost",
+  "subject_author": "/root",
+  "subject": "CET-v1",
+  "verdict": {
+    "status": "PASS",
+    "coverage": "All CET1–34 and every unnumbered proof, example, limit, scope and attribution statement",
+    "mandatory_count": 0,
+    "unresolved_count": 0,
+    "mathematical_repair_count": 0,
+    "new_complete_CET_nonauthor_reviews": 1,
+    "new_ancestor_votes": 0,
+    "original_goal": "OPEN"
+  },
+  "prepared_actual_utc": "2026-10-09 15:36:56 UTC",
+  "review_main": {
+    "bytes": 22546,
+    "LF": 115,
+    "CR": 0,
+    "finalLF": true,
+    "sha256": "ac1cc9814a01b3baddab92191cec1d1b6d02b6db581efbec5d547b848e4f75c3",
+    "git_blob": "b6e2aa33d51c11755f2e0edc9944b5eb047bd890"
+  },
+  "author_pair": [
+    {
+      "role": "immutable author main",
+      "bytes": 26060,
+      "LF": 375,
+      "CR": 0,
+      "finalLF": true,
+      "sha256": "a2e1ccf24c95fcfcac5e2ef0cb581a8b515418841c93d9187212dd111d7111db",
+      "git_blob": "fef9943d2f828fe6548cfde64ea40a41921308d0"
+    },
+    {
+      "role": "immutable author metadata, fully read and not executed",
+      "bytes": 53001,
+      "LF": 793,
+      "CR": 0,
+      "finalLF": true,
+      "sha256": "5c82670e6e34d8becab52942a4dc2ad665587e0f4a661ca4f327408f6ace21c8",
+      "git_blob": "a1d7b05c7672dcdbd87d814dcc32b13793fb7efd"
+    }
+  ],
+  "exposure_and_reading": {
+    "first_actual_CET_fetch_utc": "2026-10-09 15:26:24 UTC",
+    "first_entire_author_pair_semantic_read_complete_utc": "2026-10-09 15:26:37 UTC",
+    "author_main_full_ranges": "LF1–190 and191–375, with later complete375LF reread",
+    "author_metadata_full_ranges": "LF1–210,211–420,421–630,631–793",
+    "prefreeze": "Only existing frozen/published source pairs and navigation. No new CET formulas/proof/draft/repair seen or supplied before actual frozen handoff.",
+    "reported_author_chronology": {
+      "main_create": "2026-10-09 15:23:59 UTC",
+      "metadata_pair_compare": "2026-10-09 15:25:18 UTC",
+      "author_complete_remote_semantic_read": "2026-10-09 15:25:55 UTC",
+      "status": "Reported by sole author; not substituted for reviewer times"
+    },
+    "source_binding_complete_utc": "2026-10-09 15:27:09 UTC",
+    "fresh_key_source_semantic_read_complete_utc": "2026-10-09 15:31:30 UTC",
+    "source_preparation_1": {
+      "actual_first_fetch_utc": "2026-10-09 14:30:56 UTC",
+      "actual_complete_read_utc": "2026-10-09 14:32:10 UTC",
+      "objects": "CMT raw271/meta312/review134/reviewmeta502; LC-v2 197/review108; SUI raw250",
+      "total_LF": 1774,
+      "role": "Source-only preparation; no CET proof exposure or new review vote"
+    },
+    "source_preparation_2": {
+      "actual_first_fetch_utc": "2026-10-09 15:09:33 UTC",
+      "actual_complete_read_utc": "2026-10-09 15:11:21 UTC",
+      "objects": "NWA254/meta700/review138/reviewmeta466 plus GN170/review63",
+      "total_LF": 1791,
+      "role": "Source-only preparation; no CET proof exposure or new review vote"
+    },
+    "fresh_complete_source_LF": 1465,
+    "fresh_selected_source_LF": 269,
+    "fresh_scopes": [
+      {
+        "id": "RM",
+        "scope": "LF1–267 complete; new full reading in CET phase",
+        "LF": 267
+      },
+      {
+        "id": "RM-review",
+        "scope": "LF1–126 complete; first aggregate included all 126 LF, truncation began in the following OQ object",
+        "LF": 126
+      },
+      {
+        "id": "OQ",
+        "scope": "LF1–192 complete; aggregate truncation recovered by separate LF1–100 and LF101–192 displays",
+        "LF": 192
+      },
+      {
+        "id": "OQ-review",
+        "scope": "LF1–165 complete in two bounded displays LF1–90 and LF91–165",
+        "LF": 165
+      },
+      {
+        "id": "FE",
+        "scope": "LF1–215 complete in LF1–120 and LF121–215",
+        "LF": 215
+      },
+      {
+        "id": "FE-review",
+        "scope": "LF1–139 complete",
+        "LF": 139
+      },
+      {
+        "id": "CQT-v2",
+        "scope": "LF1–164 complete renewed reading; also prior full NI review",
+        "LF": 164
+      },
+      {
+        "id": "LC-v2",
+        "scope": "LF1–197 complete renewed reading; pre-CET preparation was full also",
+        "LF": 197
+      },
+      {
+        "id": "CMTraw",
+        "scope": "LF51–210 selected renewed reading; full raw271 and complete review134 personally read in source-only preparation",
+        "LF": 160
+      },
+      {
+        "id": "NWA",
+        "scope": "LF146–254 selected renewed reading; full254 plus review138/meta700/reviewmeta466 personally read in source-only preparation",
+        "LF": 109
+      }
+    ],
+    "counting": "Preparation and renewed readings overlap; these counts are phase scopes, not a deduplicated union or inherited author source count. Identity-only refresh is not a semantic reading.",
+    "truncation": "One aggregate RM-review/OQ display was truncated after all RM review126 and inside OQ. Entire OQ was recovered in complete LF1–100 and101–192 displays; no unresolved reading truncation.",
+    "external_primary": "No fresh external-primary retrieval in CET phase. Finite switching and critical records are adopted through actual read published proof chains; no claim of new full-paper reading of deeper primary citations."
+  },
+  "independence": {
+    "NI_old_roles": [
+      "QOM sole author",
+      "QBT sole author including resolved A1 credit/range v2",
+      "CD sole author including v1-to-v2 measurability scope clarification",
+      "SUI prior complete independent reviewer",
+      "CQT prior complete independent reviewer including normalization clarification"
+    ],
+    "root_roles": [
+      "Sole new CET author",
+      "CMT/SUI/CQT author",
+      "NWA complete nonauthor reviewer"
+    ],
+    "TGT_role": "NWA sole author; no CET contribution or review attributed",
+    "new_proof_feedback": "None before CET freeze; no author repair requested during this review.",
+    "votes": "This pair provides exactly one CET independent review. Reading or rebinding an ancestor does not grant another vote."
+  },
+  "actual_snapshot": {
+    "commit": "69b8293d480c7e244e7192c78c9b6473f58db18f",
+    "returned_tree": "01d18744dfb89b8b3301a86748562f5701748ac6",
+    "actual_commit_GET_utc": "2026-10-09 15:30:05 UTC",
+    "method": "Actual Git commit GET plus 24 fixed-path full fetch_file bodies; no independent recursive whole-tree assembly claimed."
+  },
+  "sources": [
+    {
+      "id": "GN",
+      "repository": "ACACIA0047/ising-model",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/general-mark-overlap-and-gaussian-record-approximation.md",
+      "actual_fetched_ref": "69b8293d480c7e244e7192c78c9b6473f58db18f",
+      "identity": {
+        "bytes": 17335,
+        "LF": 170,
+        "CR": 0,
+        "finalLF": true,
+        "sha256": "6c047eac36a18cfd46f8fc20f2ab8b20be943a94ce21ac9459904b2b34babca5",
+        "git_blob": "dc3a98708ea7f1369a3f2319fa6f1cc19c704a67"
+      },
+      "identity_check": "Actual full fetch_file string, independently computed; all fields matched",
+      "reading_category": "retained complete personal preparation",
+      "actual_personal_reading_scope": "Full main170 read 15:09:33–15:11:21 together with GN review and NWA preparation; current-phase whole identity rebind only.",
+      "use": "Natural input overlap and explicit sampler; unweighted full-Gaussian epsilon bound.",
+      "new_ancestor_votes": 0
+    },
+    {
+      "id": "GN-review",
+      "repository": "ACACIA0047/ising-model",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-general-mark-overlap-and-gaussian-record-approximation.md",
+      "actual_fetched_ref": "69b8293d480c7e244e7192c78c9b6473f58db18f",
+      "identity": {
+        "bytes": 11328,
+        "LF": 63,
+        "CR": 0,
+        "finalLF": true,
+        "sha256": "62814a0a38c31f4f73160fbd5d324c4d5d66d936a1399fa967e966a20e02bbf8",
+        "git_blob": "5e35b07a530413422b14bbb6539f8995dcb2110a"
+      },
+      "identity_check": "Actual full fetch_file string, independently computed; all fields matched",
+      "reading_category": "retained complete personal preparation",
+      "actual_personal_reading_scope": "Full63 in same pre-CET preparation; fresh identity rebind only.",
+      "use": "Existing complete review scope; no new review vote.",
+      "new_ancestor_votes": 0
+    },
+    {
+      "id": "SUI",
+      "repository": "ACACIA0047/ising-model",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/initial-gaussian-likelihood-moments-on-positive-density-scales.md",
+      "actual_fetched_ref": "69b8293d480c7e244e7192c78c9b6473f58db18f",
+      "identity": {
+        "bytes": 19246,
+        "LF": 252,
+        "CR": 0,
+        "finalLF": true,
+        "sha256": "6ee2e150c6dbb83ab6ddc729c8e2969b94e0b638d9f75fb9e12fbd859a966a0e",
+        "git_blob": "b64e3371ef83896c6851a32e173510df3d264090"
+      },
+      "identity_check": "Actual full fetch_file string, independently computed; all fields matched",
+      "reading_category": "retained complete personal reading and own earlier review",
+      "actual_personal_reading_scope": "Raw250 personally reread 14:30:56–14:32:10; current canonical252 verified by removal of exactly two publication lines.",
+      "use": "Original E_eta, global envelope and original p_R initial likelihood moment.",
+      "new_ancestor_votes": 0
+    },
+    {
+      "id": "SUI-review",
+      "repository": "ACACIA0047/ising-model",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-initial-gaussian-likelihood-moments-on-positive-density-scales.md",
+      "actual_fetched_ref": "69b8293d480c7e244e7192c78c9b6473f58db18f",
+      "identity": {
+        "bytes": 18872,
+        "LF": 107,
+        "CR": 0,
+        "finalLF": true,
+        "sha256": "44f4370711b15e4c340d9f0988e381765dffc13960764c5bd73626f553307110",
+        "git_blob": "c63a98630ed87d276df251c6701fa2b5856da75b"
+      },
+      "identity_check": "Actual full fetch_file string, independently computed; all fields matched",
+      "reading_category": "own prior complete review",
+      "actual_personal_reading_scope": "Own full107 review retained; fresh whole-string identity rebind, not a new vote.",
+      "use": "SUI proof boundary and disclosed prior NI role.",
+      "new_ancestor_votes": 0
+    },
+    {
+      "id": "LC-v2",
+      "repository": "ACACIA0047/ising-model",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/common-loss-late-clock-payment-v2-batch43.md",
+      "actual_fetched_ref": "69b8293d480c7e244e7192c78c9b6473f58db18f",
+      "identity": {
+        "bytes": 15923,
+        "LF": 197,
+        "CR": 0,
+        "finalLF": true,
+        "sha256": "904ffc6100cebcc358e80a29aa9a39251ca27727aaa4ef061e6044b1f7683d78",
+        "git_blob": "2d07f11cd00e83175838285793609b2d17a27f97"
+      },
+      "identity_check": "Actual full fetch_file string, independently computed; all fields matched",
+      "reading_category": "fresh complete renewed reading",
+      "actual_personal_reading_scope": "All197 LF newly displayed/read after CET first fetch, as well as full pre-CET preparation.",
+      "use": "Original integrable stopped density, live first-hit cylinder argument and old second-moment tail.",
+      "new_ancestor_votes": 0
+    },
+    {
+      "id": "LC-review",
+      "repository": "ACACIA0047/ising-model",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-common-loss-late-clock-payment-batch43.md",
+      "actual_fetched_ref": "69b8293d480c7e244e7192c78c9b6473f58db18f",
+      "identity": {
+        "bytes": 18149,
+        "LF": 108,
+        "CR": 0,
+        "finalLF": true,
+        "sha256": "cc373141729b7dc2fec3518f22936feeef3a53a1f9ae199d983de54718e8504c",
+        "git_blob": "1e2b7a1123f26bb536ce6ad297f2fab19ada2cde"
+      },
+      "identity_check": "Actual full fetch_file string, independently computed; all fields matched",
+      "reading_category": "retained complete personal preparation",
+      "actual_personal_reading_scope": "Full108 read 14:30:56–14:32:10; current identity rebind only.",
+      "use": "Existing LC-v2 stopped-index correction and strict scope.",
+      "new_ancestor_votes": 0
+    },
+    {
+      "id": "OQ",
+      "repository": "ACACIA0047/ising-model",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/original-query-occupation-and-polynomial-core-cost.md",
+      "actual_fetched_ref": "69b8293d480c7e244e7192c78c9b6473f58db18f",
+      "identity": {
+        "bytes": 25496,
+        "LF": 192,
+        "CR": 0,
+        "finalLF": true,
+        "sha256": "9635c93c3c9b855ee8ef9eb42ad56d8fd0046ffec8933602226b1cce67744d6e",
+        "git_blob": "56bf5f8c5b2856e5e1f6776a33db1997c4bbb518"
+      },
+      "identity_check": "Actual full fetch_file string, independently computed; all fields matched",
+      "reading_category": "fresh complete",
+      "actual_personal_reading_scope": "LF1–192; aggregate truncation recovered by complete LF1–100 and101–192.",
+      "use": "Proper four-source law, nominal NS, physical rooted-origin containment including zero answers and repeated marks; fixed-R passage.",
+      "new_ancestor_votes": 0
+    },
+    {
+      "id": "OQ-review",
+      "repository": "ACACIA0047/ising-model",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-original-query-occupation-and-polynomial-core-cost.md",
+      "actual_fetched_ref": "69b8293d480c7e244e7192c78c9b6473f58db18f",
+      "identity": {
+        "bytes": 22126,
+        "LF": 165,
+        "CR": 0,
+        "finalLF": true,
+        "sha256": "a190b1dfb4bcb4c0cf1f3733f400d9a9667a66a8417b8d4d6dc1b528fe0b4e5c",
+        "git_blob": "e6f700717ca7f793891cab7418c7b00c7c366310"
+      },
+      "identity_check": "Actual full fetch_file string, independently computed; all fields matched",
+      "reading_category": "fresh complete",
+      "actual_personal_reading_scope": "LF1–165 in ranges1–90 and91–165.",
+      "use": "Independent old proof and scope fully read; zero new ancestor votes.",
+      "new_ancestor_votes": 0
+    },
+    {
+      "id": "RM",
+      "repository": "ACACIA0047/ising-model",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/proper-q-root-mass-second-moment.md",
+      "actual_fetched_ref": "69b8293d480c7e244e7192c78c9b6473f58db18f",
+      "identity": {
+        "bytes": 25996,
+        "LF": 267,
+        "CR": 0,
+        "finalLF": true,
+        "sha256": "152a10a98c0687b4d6c574cc85c0c031ebe3b23e2df31206dd8c6a5977007b92",
+        "git_blob": "252cbc95d8e63be2d4be6e1d1d18e6759c90f2d8"
+      },
+      "identity_check": "Actual full fetch_file string, independently computed; all fields matched",
+      "reading_category": "fresh complete",
+      "actual_personal_reading_scope": "All267 LF.",
+      "use": "Actual proper-Q two-visit bound, 9/6 contractions, 15/60 second moments and source limits; later high-core results read but not CET premises.",
+      "new_ancestor_votes": 0
+    },
+    {
+      "id": "RM-review",
+      "repository": "ACACIA0047/ising-model",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-proper-q-root-mass-second-moment.md",
+      "actual_fetched_ref": "69b8293d480c7e244e7192c78c9b6473f58db18f",
+      "identity": {
+        "bytes": 19488,
+        "LF": 126,
+        "CR": 0,
+        "finalLF": true,
+        "sha256": "ab3632aea9930ee06e36fe0acf2be6696e03246937e3e5193c5e9c5cbaed60ce",
+        "git_blob": "b491323a33e07a5aa1f893777f17b5e90b81b1d9"
+      },
+      "identity_check": "Actual full fetch_file string, independently computed; all fields matched",
+      "reading_category": "fresh complete",
+      "actual_personal_reading_scope": "All126 LF before truncation entered next OQ object in aggregate display.",
+      "use": "Old complete review including resolved deficit convention; not a new RM review.",
+      "new_ancestor_votes": 0
+    },
+    {
+      "id": "CD",
+      "repository": "ACACIA0047/ising-model",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/capped-original-completion-and-terminal-variance.md",
+      "actual_fetched_ref": "69b8293d480c7e244e7192c78c9b6473f58db18f",
+      "identity": {
+        "bytes": 20451,
+        "LF": 209,
+        "CR": 0,
+        "finalLF": true,
+        "sha256": "d4e9ebfbd482d8fae981d06dffa63c232d0d6ea79257bd75b6c8eecc2cabeb2b",
+        "git_blob": "2571f1fd42ba0e35835edc1f96a17e1487b91c5d"
+      },
+      "identity_check": "Actual full fetch_file string, independently computed; all fields matched",
+      "reading_category": "own prior authorship retained",
+      "actual_personal_reading_scope": "Authored corrected-v2 body; current canonical209 full identity rebind only.",
+      "use": "Only existing actual pathwise completion cap; no future multiplier density extension.",
+      "new_ancestor_votes": 0
+    },
+    {
+      "id": "CD-review",
+      "repository": "ACACIA0047/ising-model",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-capped-original-completion-and-terminal-variance.md",
+      "actual_fetched_ref": "69b8293d480c7e244e7192c78c9b6473f58db18f",
+      "identity": {
+        "bytes": 18496,
+        "LF": 87,
+        "CR": 0,
+        "finalLF": true,
+        "sha256": "14dd723f66f377314198832bf790e8863d5f4736ae00028310367074c6446c11",
+        "git_blob": "cd85b100634c7d3da64d4bbf90bf03ea2cd4c2da"
+      },
+      "identity_check": "Actual full fetch_file string, independently computed; all fields matched",
+      "reading_category": "retained complete author acceptance",
+      "actual_personal_reading_scope": "Full87 main plus502 metadata personally read/accepted historically; current main identity rebind only.",
+      "use": "Root's prior independent CD review; no added ancestor vote.",
+      "new_ancestor_votes": 0
+    },
+    {
+      "id": "FE",
+      "repository": "ACACIA0047/ising-model",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-source-current-exhaustion.md",
+      "actual_fetched_ref": "69b8293d480c7e244e7192c78c9b6473f58db18f",
+      "identity": {
+        "bytes": 17033,
+        "LF": 215,
+        "CR": 0,
+        "finalLF": true,
+        "sha256": "58dd809a96a399b0f42c1581ae5a33bbbb29ddf428dbc32ada47bc0e35c550c3",
+        "git_blob": "ad7106aa37f4f4c93936551281544bfd02c55d45"
+      },
+      "identity_check": "Actual full fetch_file string, independently computed; all fields matched",
+      "reading_category": "fresh complete",
+      "actual_personal_reading_scope": "All215 LF in ranges1–120 and121–215, including publication text.",
+      "use": "Exactly two fixed-source complete marked integer-record TV and finite marked partition.",
+      "new_ancestor_votes": 0
+    },
+    {
+      "id": "FE-review",
+      "repository": "ACACIA0047/ising-model",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-fixed-source-current-exhaustion.md",
+      "actual_fetched_ref": "69b8293d480c7e244e7192c78c9b6473f58db18f",
+      "identity": {
+        "bytes": 16874,
+        "LF": 139,
+        "CR": 0,
+        "finalLF": true,
+        "sha256": "c578f6ea7ba6eb49937ee5b1c35568532aa22ca370e9cfe1dd2ca9a7d45c4cd8",
+        "git_blob": "785fc45babbcec0e1648d93e2621050436a40b68"
+      },
+      "identity_check": "Actual full fetch_file string, independently computed; all fields matched",
+      "reading_category": "fresh complete",
+      "actual_personal_reading_scope": "All139 LF.",
+      "use": "Old complete proof/scope including fixed-path constants; deeper primary not newly fetched.",
+      "new_ancestor_votes": 0
+    },
+    {
+      "id": "CQT-v2",
+      "repository": "ACACIA0047/ising-model",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer-audits/complete-proper-q-critical-records-2026-10-09/author/v2/complete-proper-q-critical-records-and-terminal-transport.md",
+      "actual_fetched_ref": "69b8293d480c7e244e7192c78c9b6473f58db18f",
+      "identity": {
+        "bytes": 18706,
+        "LF": 164,
+        "CR": 0,
+        "finalLF": true,
+        "sha256": "feb4cbc5ee510e551b0721f98042ba9feb66e14268ad811cc5cb97239f3ee5ec",
+        "git_blob": "d43842809ada02736780ca11bd7bfb99a2581187"
+      },
+      "identity_check": "Actual full fetch_file string, independently computed; all fields matched",
+      "reading_category": "fresh complete renewed reading and own prior review",
+      "actual_personal_reading_scope": "All164 LF in ranges1–90 and91–164; prior complete v2 review role retained.",
+      "use": "Complete proper-Q marked/terminal records, fixed ell1 source passage, no all-array TV.",
+      "new_ancestor_votes": 0
+    },
+    {
+      "id": "CQT-review",
+      "repository": "ACACIA0047/ising-model",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-complete-proper-q-critical-records-and-terminal-transport.md",
+      "actual_fetched_ref": "69b8293d480c7e244e7192c78c9b6473f58db18f",
+      "identity": {
+        "bytes": 22851,
+        "LF": 112,
+        "CR": 0,
+        "finalLF": true,
+        "sha256": "d716033a8d6e82f78704e978015853c56a286dbcc09334c8e1c769f9a153c02f",
+        "git_blob": "94cf5bc6fa001c6a6a04c1c1144aa0628c848732"
+      },
+      "identity_check": "Actual full fetch_file string, independently computed; all fields matched",
+      "reading_category": "own prior complete review",
+      "actual_personal_reading_scope": "Own112 LF retained; current full identity rebind only.",
+      "use": "Resolved v1 normalization clarification retained; not another CQT vote.",
+      "new_ancestor_votes": 0
+    },
+    {
+      "id": "CRB",
+      "repository": "ACACIA0047/ising-model",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/colored-root-bubble-third-moment-batch42.md",
+      "actual_fetched_ref": "69b8293d480c7e244e7192c78c9b6473f58db18f",
+      "identity": {
+        "bytes": 18921,
+        "LF": 224,
+        "CR": 0,
+        "finalLF": true,
+        "sha256": "0e1424f9150c7c8ceb9f6a8329329d28e916562f05b8273a8efca8850156b2fc",
+        "git_blob": "c0fef609e7f2159b1a5b83e183e11b78c0201e52"
+      },
+      "identity_check": "Actual full fetch_file string, independently computed; all fields matched",
+      "reading_category": "retained complete prior personal reading",
+      "actual_personal_reading_scope": "Full224 read during QBT A1 repair; current whole identity rebind only.",
+      "use": "Colored-root/formal matching ancestry, not a new hypothesis or independent vote.",
+      "new_ancestor_votes": 0
+    },
+    {
+      "id": "CRB review",
+      "repository": "ACACIA0047/ising-model",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-colored-root-bubble-third-moment-batch42.md",
+      "actual_fetched_ref": "69b8293d480c7e244e7192c78c9b6473f58db18f",
+      "identity": {
+        "bytes": 15237,
+        "LF": 119,
+        "CR": 0,
+        "finalLF": true,
+        "sha256": "09087dcd9b3518a25e49c70b4ab8db17e371d63ac5c108b1fd4a311268b829fd",
+        "git_blob": "e432b341831037d3dc8dccb27dc1af72d6bd2073"
+      },
+      "identity_check": "Actual full fetch_file string, independently computed; all fields matched",
+      "reading_category": "retained complete prior personal reading",
+      "actual_personal_reading_scope": "Full119 in same QBT A1 preparation; current identity rebind only.",
+      "use": "Existing complete review and antecedent scope.",
+      "new_ancestor_votes": 0
+    },
+    {
+      "id": "RUI",
+      "repository": "ACACIA0047/ising-model",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/subcubic-proper-root-moments-batch42.md",
+      "actual_fetched_ref": "69b8293d480c7e244e7192c78c9b6473f58db18f",
+      "identity": {
+        "bytes": 16317,
+        "LF": 244,
+        "CR": 0,
+        "finalLF": true,
+        "sha256": "2f9b33e7749cf5a3b0146c23d077033a4320195c8c85820e1e05e60668d555b2",
+        "git_blob": "268d71ea2043ba1082109563a7bb1bc948ee27d8"
+      },
+      "identity_check": "Actual full fetch_file string, independently computed; all fields matched",
+      "reading_category": "retained complete prior personal reading",
+      "actual_personal_reading_scope": "Full244 read during QBT A1 repair; current whole identity rebind only.",
+      "use": "Previously paid fixed-H square UI and subcubic moment credit.",
+      "new_ancestor_votes": 0
+    },
+    {
+      "id": "RUI review",
+      "repository": "ACACIA0047/ising-model",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-subcubic-proper-root-moments-batch42.md",
+      "actual_fetched_ref": "69b8293d480c7e244e7192c78c9b6473f58db18f",
+      "identity": {
+        "bytes": 13659,
+        "LF": 99,
+        "CR": 0,
+        "finalLF": true,
+        "sha256": "13a0fddcec601ff76ce82ad5b53afc6b2d083fa005ca150051c385c9525d078b",
+        "git_blob": "969ba280c757afa9e48c42dd2dfbd55416386664"
+      },
+      "identity_check": "Actual full fetch_file string, independently computed; all fields matched",
+      "reading_category": "retained complete prior personal reading",
+      "actual_personal_reading_scope": "Full99 in same QBT A1 preparation; current identity rebind only.",
+      "use": "Existing complete review; no new vote.",
+      "new_ancestor_votes": 0
+    },
+    {
+      "id": "QOM",
+      "repository": "ACACIA0047/ising-model",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer-audits/proper-q-overlap-moments-2026-10-09/author-main.md",
+      "actual_fetched_ref": "69b8293d480c7e244e7192c78c9b6473f58db18f",
+      "identity": {
+        "bytes": 16281,
+        "LF": 190,
+        "CR": 0,
+        "finalLF": true,
+        "sha256": "f8a52b3cac66c90488bbcbecdb6197b620cec85066c057df5f0748874a850490",
+        "git_blob": "32134d085b28584984f1b945fc4e36097daa043b"
+      },
+      "identity_check": "Actual full fetch_file string, independently computed; all fields matched",
+      "reading_category": "own prior authorship retained",
+      "actual_personal_reading_scope": "Authored full mathematical proof; current published archived raw190 identity rebind only.",
+      "use": "Ordinary all-even repeated-label Wick domination and colored-root bookkeeping.",
+      "new_ancestor_votes": 0
+    },
+    {
+      "id": "QOM review",
+      "repository": "ACACIA0047/ising-model",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-proper-q-root-moments-through-replica-overlap.md",
+      "actual_fetched_ref": "69b8293d480c7e244e7192c78c9b6473f58db18f",
+      "identity": {
+        "bytes": 23571,
+        "LF": 174,
+        "CR": 0,
+        "finalLF": true,
+        "sha256": "1aa172fb03fa010f7703e045e9ebabfb4ddeaa79c08c0a5a3f99a3f24b0139f8",
+        "git_blob": "a29fe58c0a114dfd03b295cf6f1b65347094a153"
+      },
+      "identity_check": "Actual full fetch_file string, independently computed; all fields matched",
+      "reading_category": "retained complete author acceptance",
+      "actual_personal_reading_scope": "Full174 review and549 metadata read/accepted previously; current main identity rebind only.",
+      "use": "TGT's complete QOM review, not a CET proof substitute.",
+      "new_ancestor_votes": 0
+    },
+    {
+      "id": "CMT",
+      "repository": "ACACIA0047/ising-model",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-order-proper-q-root-moments-from-separated-cycles.md",
+      "actual_fetched_ref": "69b8293d480c7e244e7192c78c9b6473f58db18f",
+      "identity": {
+        "bytes": 20859,
+        "LF": 273,
+        "CR": 0,
+        "finalLF": true,
+        "sha256": "c9fe8d40542b45653fbb87d56e0c9be0a18302086e7f2b3a00c964f3b7d6e01d",
+        "git_blob": "3a7c1b81a05ca8a25c6e31e3af71d2bc53df47f4"
+      },
+      "identity_check": "Actual full fetch_file string, independently computed; all fields matched",
+      "reading_category": "retained complete preparation plus fresh selected reread",
+      "actual_personal_reading_scope": "Raw271 plusmeta312,review134,reviewmeta502 fully read14:30:56–14:32:10; current raw LF51–210 renewed. Canonical273 prefix removal exactly recovers raw271.",
+      "use": "Odd observers, masked even-cycle norm/traces, open paths, pathwise diagonal absorption; endpoint gamma=3/2 distinct.",
+      "new_ancestor_votes": 0
+    },
+    {
+      "id": "CMT-review",
+      "repository": "ACACIA0047/ising-model",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-all-order-proper-q-root-moments-from-separated-cycles.md",
+      "actual_fetched_ref": "69b8293d480c7e244e7192c78c9b6473f58db18f",
+      "identity": {
+        "bytes": 26954,
+        "LF": 134,
+        "CR": 0,
+        "finalLF": true,
+        "sha256": "137d331f5ec70f32788dc8ff34702d3080c1d0bdd3abfc193a4a5fed8877babd",
+        "git_blob": "ecbf4e09cf8d3a83b51566c2a02246e2e17dd353"
+      },
+      "identity_check": "Actual full fetch_file string, independently computed; all fields matched",
+      "reading_category": "retained complete personal preparation",
+      "actual_personal_reading_scope": "Full134 plus502 metadata read before first CET exposure; fresh main identity rebind only.",
+      "use": "Existing nonauthor review, disclosed QBT formation context; no new ancestor vote.",
+      "new_ancestor_votes": 0
+    }
+  ],
+  "frozen_NWA_preparation": [
+    {
+      "id": "NWA",
+      "identity": {
+        "key": "NWA",
+        "bytes": 24509,
+        "LF": 254,
+        "CR": 0,
+        "finalLF": true,
+        "sha256": "ea1281bef3f2705616399c8b3a761c086603a676bf516157786824975868c7d7",
+        "git_blob": "38b1a8b52794390f04aeac4bbe5f74d8667c8cad"
+      },
+      "actual_scope": "Complete personal source-only reading before first CET proof exposure, 15:09:33–15:11:21 UTC; exact full string retained",
+      "fresh_selected_reread": "LF146–254 after CET fetch; all other LF retained complete"
+    },
+    {
+      "id": "NWAmeta",
+      "identity": {
+        "key": "NWAmeta",
+        "bytes": 37880,
+        "LF": 700,
+        "CR": 0,
+        "finalLF": true,
+        "sha256": "b753d349e71af39aa20b19412531188acc55e220bc205bae1dfb79f75e1876e1",
+        "git_blob": "35a0a01e9bf826345c0c4ec387ef529f77a58854"
+      },
+      "actual_scope": "Complete personal source-only reading before first CET proof exposure, 15:09:33–15:11:21 UTC; exact full string retained",
+      "fresh_selected_reread": "No fresh whole reread claimed in CET phase"
+    },
+    {
+      "id": "NWAr",
+      "identity": {
+        "key": "NWAr",
+        "bytes": 19630,
+        "LF": 138,
+        "CR": 0,
+        "finalLF": true,
+        "sha256": "bad96e528135818b0a8311ba2da740ce89f4053d890976efcd8500f7f0615780",
+        "git_blob": "57c570a167594e0176d4d0a2d1d4ae31bb32dd43"
+      },
+      "actual_scope": "Complete personal source-only reading before first CET proof exposure, 15:09:33–15:11:21 UTC; exact full string retained",
+      "fresh_selected_reread": "No fresh whole reread claimed in CET phase"
+    },
+    {
+      "id": "NWArmeta",
+      "identity": {
+        "key": "NWArmeta",
+        "bytes": 27767,
+        "LF": 466,
+        "CR": 0,
+        "finalLF": true,
+        "sha256": "71c0d9cd1481edafb910855d91a3f3597289f7d36788b397bcc7b7c301c224a1",
+        "git_blob": "9d1bea192cea90566deeb6858df7b98695ab945e"
+      },
+      "actual_scope": "Complete personal source-only reading before first CET proof exposure, 15:09:33–15:11:21 UTC; exact full string retained",
+      "fresh_selected_reread": "No fresh whole reread claimed in CET phase"
+    }
+  ],
+  "CMT_raw_identity": {
+    "bytes": 20481,
+    "LF": 271,
+    "CR": 0,
+    "finalLF": true,
+    "sha256": "66f51e75be21e1e0f9d8ae724483b642d2730f43683219c7954b5498a4b38072",
+    "git_blob": "70b93fad665d03f0e48bba7741bff361ec311486",
+    "read_scope": "Entire271 in preparation; renewed LF51–210 in CET phase",
+    "wrapper_check": "Canonical273 after exactly its first two LF equals this complete raw271 string"
+  },
+  "SUI_raw_identity": {
+    "bytes": 18859,
+    "LF": 250,
+    "CR": 0,
+    "finalLF": true,
+    "sha256": "81d136da0475ebafe88b26b8bbd295252b6eba0b967bea6612b82e99d000261d",
+    "git_blob": "4799efb01bfae7358963d76dbc23d8c866fe4149",
+    "read_scope": "Entire250 reread in preparation and prior full independent review",
+    "wrapper_check": "Canonical252 after exactly two publication LF computed to known raw250 blob4799efb01bfae7358963d76dbc23d8c866fe4149"
+  },
+  "retained_preparation_metadata": [
+    {
+      "id": "CMT author metadata",
+      "git_blob": "90d9c2a48f217b2aa0a63cf07f638cf16875fb0c",
+      "bytes": 20547,
+      "LF": 312,
+      "sha256": "0a2001b88767f88bbee624fe848fa387bbe7bf122c5c2fb5e268dcc0cc03bde3",
+      "scope": "Full personal preparation14:30:56–14:32:10; not freshly fetched in CET phase"
+    },
+    {
+      "id": "CMT review metadata",
+      "git_blob": "fef87b761302a3091b360e2bae9bec4f10707d70",
+      "bytes": 30782,
+      "LF": 502,
+      "sha256": "86edae6878864e0e68e172301b9aa0d4ca6335ea9fc1d723bef7c403d0aa0fe2",
+      "scope": "Full personal preparation14:30:56–14:32:10; not freshly fetched in CET phase"
+    }
+  ],
+  "coverage_map": [
+    {
+      "subject": "CET1–7",
+      "review": "§2; actual full Gaussian proper four-source current probability, exact cV², fixed gamma family, prior second moments"
+    },
+    {
+      "subject": "CET8–11",
+      "review": "§3; diagonal, both shifted Gaussian bounds, near-pair and bubble shells, epsilon R<1"
+    },
+    {
+      "subject": "CET12–16",
+      "review": "§4; physical repeats, undivided switching, formal paths/even cycles, non-PSD mask and Schur/even trace"
+    },
+    {
+      "subject": "CET17–20",
+      "review": "§5; pathwise diagonal absorption, optimized cutoff, double root and strict moment endpoint"
+    },
+    {
+      "subject": "CET21–22",
+      "review": "§6; same actual E_eta, no selector intersection, separate p/Q measures"
+    },
+    {
+      "subject": "CET23–27",
+      "review": "§7; NWA actual sampler, singular full current supports, exact finite error measures, stopped loss and optional cap"
+    },
+    {
+      "subject": "CET28–31",
+      "review": "§8; live observed first-hit density, source-root containment, layercake and finite-measure Holder constants"
+    },
+    {
+      "subject": "CET32–34",
+      "review": "§9; same-prior Holder, cap-independent rates, fixed parameters and examples"
+    },
+    {
+      "subject": "Unnumbered second example and r<4 rate family",
+      "review": "§9; 1/18 example and strictly subendpoint kappa, different families"
+    },
+    {
+      "subject": "All limits/edge cases/credit/open scope",
+      "review": "§§10–11; source cutoff after fixed-source critical records, actual complete loss law, no future-law substitution"
+    }
+  ],
+  "accepted_scope": [
+    "Fixed finite A0 and 3/2<gamma<3, root square tails and each fixed moment p<p*(gamma) in exact proper Q",
+    "Same SUI E_eta carries initial p-prior xi moment and proper-Q root moment; no intersections assumed",
+    "Actual completed-loss error variation with clock powers strictly below a paid q, including square clock on every fixed E_eta",
+    "Explicit examples and strict r<4/kappa range with parameters fixed before R"
+  ],
+  "not_proved": [
+    "Endpoint p=p*, q moment from a q-tail of original completed measure, or r=4",
+    "Uniformity over all gamma/moment orders, all-real xi moments, or any prescribed collapse-family intersection",
+    "Vanishing original current-event score or its simulated counterpart; NWA21 retains P-completed term",
+    "Selected-spin/native odd capture, inverse residual source bound, early lambda-window mixing",
+    "Positive Binder floor, fixed power/all-real field uniqueness, full non-Gaussian conformal/OS goal"
+  ],
+  "postfreeze_administrative_notice": {
+    "received_during_review": "Root reported NWA publication c1ecca5bb95e9095b6492eb96020f989ca8e3f83, CAS15:32:30 and full verification15:32:40 UTC",
+    "canonical_main_reported_blob": "e49476f6fe04576be84a97f0b298def2f5f0441d",
+    "status": "Reported only; not freshly fetched or treated as a new proof input. Original NWA four exact frozen inputs remain the reviewed premises; CET original history unchanged."
+  },
+  "identity_protocol": {
+    "implementation": "NI self-written metadata-only pure JavaScript UTF-8, SHA256 and SHA1/Git-blob implementation retained in functions memory; no received helper executed",
+    "helper_source_identity": {
+      "bytes": 2764,
+      "LF": 8,
+      "CR": 0,
+      "finalLF": false,
+      "sha256": "ed761b67651761b985d8b3ea084e709288ae382c277de480d3c3bf28ecc95bee",
+      "git_blob": "de394300b6ee03e11abee48492dfce32613c8904"
+    },
+    "git_rule": "SHA1 over ASCII blob plus space plus decimal UTF-8 byte length plus NUL plus UTF-8 content",
+    "text_rules": "UTF-8 B, count LF and CR, final LF test; no newline or Unicode normalization",
+    "calibration": "Previously independently calibrated to SHA256 empty and abc, SHA1 abc and empty Git blob standard values; all 26 author/source whole strings matched their independently supplied actual identities",
+    "scope": "Text identities only; no mathematical calculation program or proof test"
+  },
+  "execution": {
+    "shell": 0,
+    "filesystem": 0,
+    "mathematical_programs": 0,
+    "enumerations": 0,
+    "simulations": 0,
+    "symbolic_tools": 0,
+    "received_helper_executions": 0,
+    "AGENTS2_reads": 0,
+    "permitted_mutations": "Exactly this review main and this source/role metadata as new own-unit Git orphan blobs, no ref/path/tree/commit write",
+    "unchanged": "All author pairs, old reviews, peer files and existing repository references"
+  },
+  "freeze_plan": {
+    "before_creation": "Store both exact complete UTF-8 strings, self-read both in full, compute identities",
+    "create": "Two new GitHub create_blob calls only",
+    "after_creation": "Actually fetch both complete blobs, compare exact strings and all identities, display/read every LF; refetch author pair and verify unchanged",
+    "truthfulness": "Actual creation, comparison and semantic readback finish times will be recorded in the final handoff receipt after they occur; this immutable metadata does not predeclare future success",
+    "metadata_self_identity": "Not included recursively; exact identity supplied in final actual readback receipt"
+  }
+}

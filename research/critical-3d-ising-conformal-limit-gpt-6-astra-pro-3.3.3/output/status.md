@@ -2,6 +2,16 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
+## QI 接续：原 SQ 邻域、原输入完整记录与后到完成时钟
+
+[SQE](../work/original-sq-neighborhoods-and-existing-record-scales.md)/[NI完整独审](../work/review-original-sq-neighborhoods-and-existing-record-scales.md)在原SQ的固定倍率邻域对每个大输入u给确定性s∈原E_(1/2)、u/A_D<s≤u及双向标量δ比较，不重选输入族。[IRI](../work/whole-record-gaussian-scale-transfer.md)/[foundation完整独审](../work/review-whole-record-gaussian-scale-transfer.md)以同物理tuple下radius-independent conditional kernel证明dP_s=a dP_u、dN_s=a dN_u、dQ_s=(c_u/c_s)a dQ_u。保留同numeric cap/guard、同A_s事件、真实回答/ordinary future；先比较全寿命再仅扣input m_u/e_u，得到input late liminf至少A_D^(−12)b*，whole-prior至少A_D^(−12)(2−log3)。LH重求和与SP/CD终端预算均用input w_u/V_u；IRI16的input FD mark费未在该稿支付，后继候选不倒写前提。
+
+[CET132限定接入](../input/sq-neighborhoods-and-original-record-transfer/own132-intake/intake.md)固定c25e2dd9/true2d1bbabb，9GET和587来源全文LF，root完整读56LF intake，不继承更深源读数。固定γ>3/2协方差族的proper-Q根矩及同E_eta的ξ矩，通过共同prefix首次pre-answer clock命中cQ，支付原P completed误差r<q的clock权；原E_(1/2)固定参数已含r=2、R^(−1/63)。它保留原ordinary future与NWA显式核的原P目标score；不由IRI的单向下界比较扩大为所有输入上的上界，不识别selected physical spin。
+
+SQE 12式、IRI16式与各十请求完整审查，0必改/各一票；root接收主审/intake556LF及两请求、角色/执行史，采用新增证明/票0。263冻结原件、4逐字canonical和上一LN真实230-body回执先于导航stage；实际preparation16:09:26 UTC为3ba6a794/trueb68345b4、15007叶，LN后2其他unit变化/0本unit变化。完整旧后台停机UNKNOWN，每一未声明叶按fresh真父树保留。
+
+见[报告](continuation-sq-neighborhoods-and-original-record-transfer-2026-10-09.md)、[审计](../input/sq-neighborhoods-and-original-record-transfer-source-audit.md)、[清单](../input/sq-neighborhoods-and-original-record-transfer-source-manifest.json)、[原件目录](../input/sq-neighborhoods-and-original-record-transfer/README.md)。原非Gaussian纯幂唯一共形标度极限目标OPEN。
+
 ## LN 接续：可见双自旋重采样与原完成终端预测
 
 [L完整似然checkpoint](../work/likelihood-resampling-and-unpaid-small-probability-tail.md)/[transport完整独审](../work/review-likelihood-resampling-and-unpaid-small-probability-tail.md)保留正输入h_Aη/h_Cη及whole proper-T目标，给精确双边误差、B_coin≤CR^(−2/3)和仍未付的小r_C尾。M_RZ_R≥c只限制两条自动majorant共同趋零，不证明实际或最优physical-spin误差有正下界。[NPF](../work/terminal-full-pool-contact-and-prediction.md)/[foundation完整独审](../work/review-terminal-full-pool-contact-and-prediction.md)将真实padding全池覆盖代入旧SP/HP，在原ordinary完成下支付fresh终端预测和原target测试的min(m,Bδ/p)预算；LH字面终端重采样的binary flag界不识别selected physical spin。
