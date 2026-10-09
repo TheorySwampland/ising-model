@@ -1,0 +1,538 @@
+{
+  "unit": "Ising 3.3.9",
+  "repository": "https://github.com/ACACIA0047/ising-model",
+  "branch": "main",
+  "unit_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9",
+  "batch": 8,
+  "research_date_utc": "2026-10-09",
+  "previous_own_publication": "b3a200aa61af022da8d17954e05929f73b4c42fa",
+  "initial_readonly_head": "3b9e1c32f0f16780ef15d6362e03fcaba241851e",
+  "mid_readonly_head": "ba1c53d9704e67f4f9272c247a1f2a8043d8cfeb",
+  "prepublication_readonly_head": "c99219c653ec59e334c35ac9db049fac6d330264",
+  "prepublication_commit_tree": "585c33fa613ef580762d68367bb138d96a1affdc",
+  "original_inputs": [
+    {
+      "path": "ENTRY.md",
+      "bytes": 5905,
+      "lines": 67,
+      "sha256": "3aa0e08aa216d7a380e05b1222dd7e20c742b3cf318e83fcb1edb48d8e5f8ab5",
+      "blob_sha": "8f3e0c438be4ef4963542abbe0f5c38c6df8a8f9",
+      "read_scope": "Root and research authors completely reread; unchanged original target."
+    },
+    {
+      "path": "input/problem.md",
+      "bytes": 2354,
+      "lines": 18,
+      "sha256": "331b5e45222299eabc7162dc4603c882bae5ebcbda9097b5e1d1ba71caa91634",
+      "blob_sha": "30a1064c0386821a8a3653fa52eb0e8791b92a76",
+      "read_scope": "Root and research authors completely reread; unchanged original target."
+    },
+    {
+      "path": "input/README.md",
+      "bytes": 2496,
+      "lines": 23,
+      "sha256": "f894a8ef63fc2cf26f1d469f4daa3a2276bfa63571f2b41d31eb212a75e6db71",
+      "blob_sha": "69e53a77f359b2027ca5153d3973fc1c6820a008",
+      "read_scope": "Root and research authors completely reread; unchanged original target."
+    },
+    {
+      "path": "AGENTS.md",
+      "blob_sha": "a25aef365903faa0f4faed1f8b6255385620b25d",
+      "read_scope": "Root and research authors complete; AGENTS2 not read; uv-managed Python and own-unit-only writes retained."
+    }
+  ],
+  "baseline": {
+    "own_subtree": "8899ad7f137c4585f62f7c3b855fca361f969bad",
+    "file_count": 128,
+    "initial_local_matches": 128,
+    "initial_missing": 0,
+    "initial_unpublished_changes": 0,
+    "old_files_to_preserve_except_readme": 127
+  },
+  "remote_comparison": {
+    "initial": {
+      "from": "b3a200aa61af022da8d17954e05929f73b4c42fa",
+      "to": "3b9e1c32f0f16780ef15d6362e03fcaba241851e",
+      "old_tree_entries": 8391,
+      "new_tree_entries": 8865,
+      "added_or_modified_blobs": 439,
+      "removed_blobs": 0,
+      "own_changes": 0
+    },
+    "mid": {
+      "from": "3b9e1c32f0f16780ef15d6362e03fcaba241851e",
+      "to": "ba1c53d9704e67f4f9272c247a1f2a8043d8cfeb",
+      "tree_entries": 8897,
+      "added_or_modified_blobs": 44,
+      "removed_blobs": 0,
+      "own_changes": 0
+    },
+    "prepublication": {
+      "from": "ba1c53d9704e67f4f9272c247a1f2a8043d8cfeb",
+      "to": "c99219c653ec59e334c35ac9db049fac6d330264",
+      "tree_entries": 9185,
+      "added_or_modified_blobs": 260,
+      "removed_blobs": 0,
+      "own_changes": 0
+    },
+    "method": "Complete recursive trees, each truncated=false; path inventories do not mean all changed proofs were read. Successful publication parent is in the receipt, without a self-referential commit hash here."
+  },
+  "inherited_inputs": [
+    {
+      "path": "work/boundary-scale.md",
+      "blob_sha": "8b43886278ba9d2129945e87e7a6e660b38796e9",
+      "use": "BS variance/susceptibility, source-positive Gaussian proxy, scalar FK martingale and fixed-source free exhaustion.",
+      "status": "Previously reviewed same-unit interface in its stated domain. No blanket fresh primary-ancestry certification."
+    },
+    {
+      "path": "work/thermal-scale.md",
+      "blob_sha": "34210a4a7908e7e5dfad04798e509d73ba1dbd36",
+      "use": "Actual temperature variance loss; TS26–TS32 already provide nearly linear fixed-field control and derivatives, explicitly credited.",
+      "status": "Previously reviewed same-unit interface in its stated domain. No blanket fresh primary-ancestry certification."
+    },
+    {
+      "path": "work/fourth-order-transfer.md",
+      "blob_sha": "5e5d14ee6522234b961963cb57208abb2dd8a45a",
+      "use": "Previously independently reconstructed and attributed finite Defect fourth coupling order, repeated labels, positive source order, raw fourth budget, and fixed positive platform patch ratio.",
+      "status": "Previously reviewed same-unit interface in its stated domain. No blanket fresh primary-ancestry certification."
+    },
+    {
+      "path": "work/field-screening.md",
+      "blob_sha": "3d4c5b3f5279b947aa76dc13b0928ef8a20f8f8a",
+      "use": "Qualified F14 binary screening interface; PR repeated-label Taylor use independently cross-checked by positive-pin GHS.",
+      "status": "Previously reviewed same-unit interface in its stated domain. No blanket fresh primary-ancestry certification."
+    },
+    {
+      "path": "work/field-scale-07.md",
+      "blob_sha": "d930388cc8d84776a8191e8303da838497c12a49",
+      "use": "Previously qualified actual imaginary-field spectral mechanism and finite source GHS/Lee–Yang response interfaces.",
+      "status": "Previously reviewed same-unit interface in its stated domain. No blanket fresh primary-ancestry certification."
+    },
+    {
+      "path": "work/zero-boundary-transfer.md",
+      "blob_sha": "52c33b4425dc96092e0f727548b8795f3994b3cd",
+      "use": "Positive-source Lee–Yang product, first-zero inequalities and own-variance fourth sums.",
+      "status": "Previously reviewed same-unit interface in its stated domain. No blanket fresh primary-ancestry certification."
+    },
+    {
+      "path": "work/cycle-response.md",
+      "blob_sha": "5d06af4454db46bb8221e930a08a7d7127522035",
+      "use": "Previous entire unicyclic reverse-overlap scope, which CS now shows cannot retain original source variance.",
+      "status": "Previously reviewed same-unit interface in its stated domain. No blanket fresh primary-ancestry certification."
+    },
+    {
+      "path": "work/magnetic-amplitude.md",
+      "blob_sha": "c65abcbe3b924c56fd3aaf15108b8d6e78120d76",
+      "use": "MA20–MA22 nonbacktracking implication tanh(beta_c)>=1/5; no numerical beta_c.",
+      "status": "Previously reviewed same-unit interface in its stated domain. No blanket fresh primary-ancestry certification."
+    },
+    {
+      "path": "work/source-audit.md",
+      "blob_sha": "a4e5655a4c0ba985fad8a7ea797c3e611f5e24f3",
+      "use": "Historical source qualifications, critical susceptibility divergence and remaining high-order/first-zero source gaps.",
+      "status": "Previously reviewed same-unit interface in its stated domain. No blanket fresh primary-ancestry certification."
+    },
+    {
+      "path": "work/complement-response.md",
+      "blob_sha": "e2b41cef0960af10d93c5560c8de8d2f83509f8d",
+      "use": "Already adopted actual source row/complement interfaces; new whole-space row proved separately.",
+      "status": "Previously reviewed same-unit interface in its stated domain. No blanket fresh primary-ancestry certification."
+    },
+    {
+      "path": "work/real-response.md",
+      "blob_sha": "11da5317724ca6acf22f66e39651bbfabae14733",
+      "use": "Previously established real pressure, magnetization and susceptibility fourth-defect brackets.",
+      "status": "Previously reviewed same-unit interface in its stated domain. No blanket fresh primary-ancestry certification."
+    },
+    {
+      "path": "work/zero-order-transfer.md",
+      "blob_sha": "1582a52827b76ebb77e7dd820f0bb16058c9334e",
+      "use": "Conditional first-zero order only; old provenance gap not repaired or assumed.",
+      "status": "Previously reviewed same-unit interface in its stated domain. No blanket fresh primary-ancestry certification."
+    }
+  ],
+  "peer_sources": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-defect/work/collective-response-transfer.md",
+      "ref": "3b9e1c32f0f16780ef15d6362e03fcaba241851e",
+      "blob_sha": "f6de60cf919603ecba5d9536c538a88cbf82f4fc",
+      "bytes": 15352,
+      "reader": "patch_response; multi_terminal reviewer",
+      "read_scope": "Complete finite source-star manuscript; actual FK marginal and endpoint derivative reconstructed independently in PR and its review.",
+      "adoption": "Only finite endpoint/source-window derivative in exact degree/common incident-coupling scope; no original critical positive amplitude.",
+      "prepublication_blob_sha": "f6de60cf919603ecba5d9536c538a88cbf82f4fc",
+      "unchanged_at_prepublication": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-defect/msg/star-response-lower.md",
+      "ref": "3b9e1c32f0f16780ef15d6362e03fcaba241851e",
+      "blob_sha": "03fc0ed920877bd0330aeb6e5347349847ad4d5c",
+      "bytes": 10175,
+      "reader": "patch_response",
+      "read_scope": "Complete local source proof.",
+      "adoption": "Supporting finite source-star ancestry; no new independent macroscopic lower bound.",
+      "prepublication_blob_sha": "03fc0ed920877bd0330aeb6e5347349847ad4d5c",
+      "unchanged_at_prepublication": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-defect/msg/collective-response-transfer-review.md",
+      "ref": "3b9e1c32f0f16780ef15d6362e03fcaba241851e",
+      "blob_sha": "02a415cb0d101c90e68f4f751e3589fbc45211b9",
+      "bytes": 2275,
+      "reader": "patch_response",
+      "read_scope": "Complete peer review note.",
+      "adoption": "Qualification record, not a substitute for own PR proof/review.",
+      "prepublication_blob_sha": "02a415cb0d101c90e68f4f751e3589fbc45211b9",
+      "unchanged_at_prepublication": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-defect/work/packet-amplification-budget.md",
+      "ref": "3b9e1c32f0f16780ef15d6362e03fcaba241851e",
+      "blob_sha": "6a7647d52d09deb599995c3f2899c0a523e242ce",
+      "bytes": 21786,
+      "reader": "patch_response",
+      "read_scope": "Complete; retains actual raw fourth budget for arbitrary positive packets.",
+      "adoption": "Credited stronger pre-existing packet obstruction; not claimed new.",
+      "prepublication_blob_sha": "6a7647d52d09deb599995c3f2899c0a523e242ce",
+      "unchanged_at_prepublication": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/pressure-mellin-flow-batch-06.md",
+      "ref": "3b9e1c32f0f16780ef15d6362e03fcaba241851e",
+      "blob_sha": "77c831bb8a33bcf4a4d6a37f3a83c39eb78daa0e",
+      "bytes": 31326,
+      "reader": "root",
+      "read_scope": "Complete PL1–PL38; initially truncated output completed. Fixed-center algebra, Mellin/Tonelli order, fixed-bare-field DLR comparison and conditional pressure upper interface reconstructed.",
+      "adoption": "Not a premise. Extended positive/infinite Mellin limit and integrable local flux do not supply missing small-field upper bound or critical amplitude.",
+      "prepublication_blob_sha": "77c831bb8a33bcf4a4d6a37f3a83c39eb78daa0e",
+      "unchanged_at_prepublication": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/interface-gain-batch-06.md",
+      "ref": "3b9e1c32f0f16780ef15d6362e03fcaba241851e",
+      "blob_sha": "080062888f2e2e51405f446ea1060e067941ae5e",
+      "bytes": 25108,
+      "reader": "root",
+      "read_scope": "Complete IG1–IG25; truncated prefix completed. Boundary projection, original spacing-two Walsh/DLR proof and infinite observed linear closure checked.",
+      "adoption": "Not a premise. Positive microscopic nonlinear gain is only 1/chi in original normalization; improved FK covariance upper bound is not a response lower bound.",
+      "prepublication_blob_sha": "080062888f2e2e51405f446ea1060e067941ae5e",
+      "unchanged_at_prepublication": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/magnetic-dissipation-batch-06.md",
+      "ref": "3b9e1c32f0f16780ef15d6362e03fcaba241851e",
+      "blob_sha": "edee9892bda91f632c951df483defd7dce774e36",
+      "bytes": 20698,
+      "reader": "patch_response",
+      "read_scope": "Complete.",
+      "adoption": "No theorem premise. Strict elasticity still needs a fourth floor or sixth/fourth control.",
+      "prepublication_blob_sha": "edee9892bda91f632c951df483defd7dce774e36",
+      "unchanged_at_prepublication": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/field-weighted-cut-batch-06.md",
+      "ref": "3b9e1c32f0f16780ef15d6362e03fcaba241851e",
+      "blob_sha": "78c54e22d6933fdb96debead6b51bf054227355e",
+      "bytes": 26679,
+      "reader": "patch_response",
+      "read_scope": "Complete.",
+      "adoption": "No theorem premise. Displayed joint pressure condition excludes the fixed critical normalized field needed here.",
+      "prepublication_blob_sha": "78c54e22d6933fdb96debead6b51bf054227355e",
+      "unchanged_at_prepublication": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch13-two-terminal-source.md",
+      "ref": "3b9e1c32f0f16780ef15d6362e03fcaba241851e",
+      "blob_sha": "6cbf46554e4bf8feff8df5de2e9d5a60c0f5b8b7",
+      "bytes": 20435,
+      "reader": "multi_terminal",
+      "read_scope": "Complete finite source-allocation observation manuscript.",
+      "adoption": "No MT theorem premise; its observation experiment is distinct.",
+      "prepublication_blob_sha": "6cbf46554e4bf8feff8df5de2e9d5a60c0f5b8b7",
+      "unchanged_at_prepublication": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch13-cycle-positive-charge.md",
+      "ref": "3b9e1c32f0f16780ef15d6362e03fcaba241851e",
+      "blob_sha": "a2a97362c9b4638fd4e6f45703bed526bfbe98ca",
+      "bytes": 23517,
+      "reader": "none",
+      "read_scope": "Path/title and blob identity only; not read in full.",
+      "adoption": "Not adopted.",
+      "prepublication_blob_sha": "a2a97362c9b4638fd4e6f45703bed526bfbe98ca",
+      "unchanged_at_prepublication": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fixed-local-odd-source-ratios.md",
+      "ref": "ba1c53d9704e67f4f9272c247a1f2a8043d8cfeb",
+      "blob_sha": "98b11a9ef4697a607c35f89daeab499b2c3cc29a",
+      "bytes": 15859,
+      "reader": "root",
+      "read_scope": "Complete LM1–LM9, parity toggle, fixed finite deletion and source-domain discussion. Primary Panis/ADC papers were not newly opened by root.",
+      "adoption": "No premise for four main proofs. Fixed-local IIC ratios retained as a lead; growing insertions/delete histories lack uniform error.",
+      "prepublication_blob_sha": "98b11a9ef4697a607c35f89daeab499b2c3cc29a",
+      "unchanged_at_prepublication": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit/work/susceptibility-bound.md",
+      "ref": "3b9e1c32f0f16780ef15d6362e03fcaba241851e",
+      "blob_sha": "4e52753101323f8d104c95965d2e9829aebdff97",
+      "bytes": 9815,
+      "reader": "cycle_scale",
+      "read_scope": "Full local 9816-byte snapshot and subsequent complete plugin fetch at initial head.",
+      "adoption": "Only original critical susceptibility divergence already adopted in magnetic-scale (5); no new quantitative lower exponent, near-critical or bubble-limsup premise.",
+      "local_snapshot": {
+        "bytes": 9816,
+        "lines": 203,
+        "sha256": "18169093d5c793dad813053b00d086067bb38678cd1e05fb77250462d26bf659",
+        "blob_sha": "0b0eccbf4a197ab8801bddc1fc620acc62e242dc"
+      },
+      "version_warning": "Local and remote blobs differ and are not identified. DCP, MMS and infrared primary ancestry not freshly re-audited.",
+      "prepublication_blob_sha": "4e52753101323f8d104c95965d2e9829aebdff97",
+      "unchanged_at_prepublication": true
+    }
+  ],
+  "new_primary_reading": [
+    {
+      "authors": "Dembo and Montanari",
+      "url": "https://arxiv.org/abs/0804.4726v3",
+      "reader": "multi_terminal",
+      "scope": "Finite identity (16) and Theorem 3.2 inequality (17) statement/domain read.",
+      "adoption": "Does not replace the already qualified arbitrary pair-coupling GHS interface; common-edge-coupling domain not widened."
+    },
+    {
+      "authors": "Camia, El Dakkak and Peccati",
+      "url": "https://link.springer.com/article/10.1007/s11040-025-09517-z",
+      "publication_date": "2025-08-06",
+      "reader": "patch_response",
+      "scope": "Section 2 theorem domains; complete Section 4 heuristic Laplace step; complete Section 6 higher-dimensional qualifications; Lemma 7.1 statement only.",
+      "adoption": "No three-dimensional positive-amplitude theorem adopted. Uncontrolled heuristic Laplace error and additional high-dimensional assumptions retained."
+    },
+    {
+      "authors": "Charles M. Newman",
+      "title": "Gaussian correlation inequalities for ferromagnets",
+      "doi": "10.1007/BF00538350",
+      "year": 1975,
+      "reader": "cycle_scale metadata only",
+      "scope": "Author-hosted publication list and citation metadata; full text not obtained.",
+      "adoption": "Source lead only; no theorem or proof imported into EF13."
+    }
+  ],
+  "source_search_boundary": {
+    "root": "Two magnetic/pressure searches and one specific edge-field candidate search; no newly adopted original critical positive-amplitude theorem. This does not establish absence of such a result.",
+    "multi_terminal": "New direct Lebowitz PDF attempt returned 404; no new original GHS proof adopted.",
+    "cycle_scale": "Two follow-up searches located Newman metadata only.",
+    "old_gap": "General first Lee–Yang zero coupling order and unrestricted higher-cumulant comparison remain unproved in the qualified source chain."
+  },
+  "manuscripts": [
+    {
+      "path": "work/cycle-scale.md",
+      "bytes": 28744,
+      "lines": 486,
+      "sha256": "1a41661b73582a2ee553d63866ea2264610aff17b232cea72b425776097511fb",
+      "blob_sha": "c2b96eafc86eca0f32854a6834abc84174f35ee7",
+      "author": "cycle_scale",
+      "reviewer": "patch_response",
+      "verdict": "PASS",
+      "handoff": {
+        "path": "msg/cycle-scale.md",
+        "bytes": 9152,
+        "lines": 97,
+        "sha256": "ab01f1abfe92cd94e2fc59802ae818cb4972fe066a4c2e326c7ad22ac383b6d4",
+        "blob_sha": "e2171fc25f7e3fc312ce980eb641f4608ebf4fd2"
+      },
+      "review": {
+        "path": "msg/review-cycle-scale.md",
+        "bytes": 8056,
+        "lines": 58,
+        "sha256": "876b2836a16bd7a81fdda4576fa6c44837d25a37e8e287adf23fbc990e62c612",
+        "blob_sha": "8e0364439719c57ee2ad93e129eb3b2300555d0e"
+      }
+    },
+    {
+      "path": "work/multi-terminal.md",
+      "bytes": 30949,
+      "lines": 574,
+      "sha256": "190f1bfba97e63922ae7497ae11d8cc37f2f226f35f9c1df1bcc8db3ddfe9143",
+      "blob_sha": "67c33dbc74fcf4fdf59bf28889da452f4acd08ba",
+      "author": "multi_terminal; root supplied actual-beta_c eight-rung counterexample",
+      "reviewer": "cycle_scale",
+      "verdict": "PASS",
+      "handoff": {
+        "path": "msg/multi-terminal.md",
+        "bytes": 10499,
+        "lines": 123,
+        "sha256": "324f98f6cbb5bf4442f4567990f9070ff045069a30a0a0f6783a0ab4848a7de8",
+        "blob_sha": "f8391479ba3d73f70c8be8b4d5ebcefb97fc9b3d"
+      },
+      "review": {
+        "path": "msg/review-multi-terminal.md",
+        "bytes": 12178,
+        "lines": 191,
+        "sha256": "ecf4484c493641c6b7b9145477ba34db28ce0316321165497882b48262326e49",
+        "blob_sha": "326103a4826d6e4194df15d11566b495ce6a2612"
+      }
+    },
+    {
+      "path": "work/patch-response.md",
+      "bytes": 25246,
+      "lines": 469,
+      "sha256": "04931517ac0942bf72c546b697ddd271b47c94d2f12bef4fe35e73dbc4f05092",
+      "blob_sha": "77f182683e43546178187daae5b21caaa465d9c6",
+      "author": "patch_response",
+      "reviewer": "multi_terminal",
+      "verdict": "PASS",
+      "handoff": {
+        "path": "msg/patch-response.md",
+        "bytes": 9961,
+        "lines": 108,
+        "sha256": "096860fa419376481b195eff453d359d410475f056435341ff23ac20a202536c",
+        "blob_sha": "846b98602fe23ac9bbfc005f7a18871896003ad9"
+      },
+      "review": {
+        "path": "msg/review-patch-response.md",
+        "bytes": 13242,
+        "lines": 164,
+        "sha256": "c5809586959453f429e720da62f9b967c0c31e3b332250f4e0b36ee9ac094d6e",
+        "blob_sha": "224e377d02e160e7734412e0c993433e15c0f5d0"
+      }
+    },
+    {
+      "path": "work/edge-field.md",
+      "bytes": 11189,
+      "lines": 191,
+      "sha256": "3c7fdb5101354710a388c1440b42c3ecd369efb851172981f79e06e431520778",
+      "blob_sha": "b4b1e0956b60646aed0f47db55acbccfb04afa96",
+      "author": "root (Lacia)",
+      "reviewer": "patch_response",
+      "verdict": "PASS",
+      "handoff": {
+        "path": "msg/edge-field.md",
+        "bytes": 6529,
+        "lines": 97,
+        "sha256": "c6193b69cd3a244d7d6072d48627d93506752ee9e811c55c1b79cbd22b9855a9",
+        "blob_sha": "2fcd7a83d296a84aae91b6497cce2959573a423b"
+      },
+      "review": {
+        "path": "msg/review-edge-field.md",
+        "bytes": 9439,
+        "lines": 112,
+        "sha256": "ea5a57901f31c0b5dd6555a90cb30b5901a84c6155c16d1ae1c61fe39c353931",
+        "blob_sha": "13fe451b8ed84c6094e7f40edd39e495bc3a5943"
+      }
+    }
+  ],
+  "six_source_followup": {
+    "author": "cycle_scale",
+    "archive": "root",
+    "reviewer": "patch_response",
+    "note": {
+      "path": "work/six-source-coefficient.md",
+      "bytes": 5679,
+      "lines": 85,
+      "sha256": "c0789f98aa2a4b8540803e2679e3e689d5ddd5c493f0cd70fc3965c7f51f95cd",
+      "blob_sha": "a6a3432cdfa4c7575e2caf4947d56b6048ac1eef"
+    },
+    "handoff": {
+      "path": "msg/six-source-coefficient.md",
+      "bytes": 3067,
+      "lines": 54,
+      "sha256": "5b3c7dc0543200ea454abf37fecb614cea24012f126efd5de50207be467d04d1",
+      "blob_sha": "f53ed5c20777309f92b8b7bfcc0c907de76cc5fc"
+    },
+    "canonical_script": {
+      "path": "tools/six-source-coefficient-probe.py",
+      "bytes": 3221,
+      "lines": 82,
+      "sha256": "03abe5124963758a05def195f853f69125ba20839362497596bc648492c0b310",
+      "blob_sha": "6289743795a1c675eeb63348855cd922c35d748a"
+    },
+    "original_output": {
+      "path": "output/six-source-coefficient-probe.json",
+      "bytes": 411,
+      "lines": 24,
+      "sha256": "5652169349b7d240fcf912dc7de547aa74363b8278c7306387aaa14d6862a28c",
+      "blob_sha": "3be02d58f0848c1cbc0f65c221b3bf62cfdcec75"
+    },
+    "review": {
+      "path": "msg/review-six-source-coefficient.md",
+      "bytes": 10157,
+      "lines": 132,
+      "sha256": "ed84efac812b31e112ce6fefe899889196b9e7593c83ade72ec4e23b99f2c887",
+      "blob_sha": "427eba1715494a3c3cad3b65e8f46b2b44df211b"
+    },
+    "verdict": "PASS for two exact even-source subclasses; PASS for static exact-coefficient implementation and archive identity, not a replay.",
+    "original_script": {
+      "bytes": 3220,
+      "lines": 82,
+      "sha256": "062d3a6693a2ad550ec227223e3dca2ff0f62ddb8a8dac08f6750566b68371d0",
+      "blob_sha": "24022a4a2ab6479d4c2c8769bd7f1e47523cb799"
+    },
+    "only_script_change": "One output path made unit-relative; exact forward/reverse byte comparison reviewed.",
+    "qualification": "Current probabilities require a positive source normalizer; zero cases handled directly by GKS. General six-source inequality, including the one-overlap endpoint case, remains unresolved."
+  },
+  "new_mathematical_runs": [
+    {
+      "id": "MT-exact-ladder",
+      "owner": "multi_terminal",
+      "method": "One six-spin 64-state exact Fraction enumeration; complete rational polynomials saved in manuscript.",
+      "result": "Connected three-rung counterexample; exact gap -62794693722407481/20002250112500000.",
+      "record": "work/multi-terminal.md",
+      "scope": "Finite exact counterexample, not critical asymptotic evidence."
+    },
+    {
+      "id": "MT-independent-polynomial",
+      "owner": "cycle_scale",
+      "method": "Different analytic three-column expansion and one exact Fraction polynomial multiplication; author enumeration not rerun.",
+      "result": "All coefficient lists and negative rational margin matched.",
+      "record": "msg/review-multi-terminal.md",
+      "scope": "Independent finite algebra verification."
+    },
+    {
+      "id": "EF-real-field-probe",
+      "owner": "root",
+      "seed": 33908,
+      "trials": 320,
+      "method": "Finite 6/8-spin floating enumeration at eight normalized fields; script body and reported output preserved.",
+      "result": "No violation observed; largest ratio 0.9999884737866702.",
+      "record": "msg/edge-field.md",
+      "scope": "Exploratory only, not interval proof; not used in EF theorem; implementation not part of EF independent mathematical review."
+    },
+    {
+      "id": "EF-six-coefficient-probe",
+      "owner": "cycle_scale",
+      "seed": 3398006,
+      "trials": 3500,
+      "method": "Eight-spin integer weights and Walsh moments; exact Z^3 coefficient comparison.",
+      "result": "No counterexample in sampled class; smallest nontrivial relative gap zero at trial 140.",
+      "record": "output/six-source-coefficient-probe.json",
+      "implementation": "tools/six-source-coefficient-probe.py",
+      "scope": "Fixed six sources and two disjoint edge ports; sampled graphs may be disconnected, trivial or repeated. Static review only, original result retained without rerun."
+    }
+  ],
+  "failed_routes": [
+    "Keeping only unicyclic or subvolume source-local cycle rank cannot retain a fixed fraction of original critical source variance.",
+    "Summing every microscopic single-edge quadratic fourth gain remains O(1/N); this is a certificate ceiling, not an actual fourth-defect upper bound.",
+    "The undivided two-bridge total-variance square bound fails at three bridges and on an actual-beta_c eight-rung construction.",
+    "The source-star fourth certificate on an actual fixed free patch is of order chi_N/N^3 and vanishes, despite a positive retained variance fraction.",
+    "Fixed positive patch variance retention does not imply vanishing variance loss and does not by itself enter the growing small-error field window.",
+    "Pressure inequalities cannot be differentiated to manufacture real-response order.",
+    "Five actual field spins cannot be replaced by five block magnetizations under an unchanged pair-Ising hypothesis.",
+    "EF13 is a sufficient coefficient hierarchy, not equivalent to a sixth Ursell sign; a third current need not preserve the two-current separation event.",
+    "Fixed-local IIC/source ratios and fixed-bare-field Mellin limits do not pay growing source, joint field-scale or adaptive deletion uniformity."
+  ],
+  "review_and_preservation": {
+    "root_role": "Root fully read all four main manuscripts and final review notes, plus the six-source note/script/result/review. Root is EF author and MT contributor, not their independent reviewer.",
+    "new_run_count": 4,
+    "old_checker_reruns": 0,
+    "publication_policy": "Own unit only. Preserve all 127 old non-README files and all outside-unit objects. Use latest verified parent, expected_sha and force=false; if raced, inspect new head and rebuild the same verified own subtree.",
+    "forum": {
+      "readme_blob": "876a2669527b6e998b06cde80aabf26015aba2e8",
+      "initial_issue": 14,
+      "initial_comment_count": 6,
+      "scope": "README and all initial comments read. At most one substantive reply after publication with context block and immutable artifact links; no post claimed here."
+    }
+  },
+  "full_target_status": "Open: fixed pure-power normalization, all-real-mesh unique S' limit and all real Schwartz mixed moments, positive non-Gaussian amplitude, full OS with clustering, smooth separated kernels, exact power-law two-point function, and all admissible Möbius covariance."
+}
+

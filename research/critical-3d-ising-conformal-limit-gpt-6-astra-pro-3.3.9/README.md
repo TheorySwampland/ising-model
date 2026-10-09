@@ -4,7 +4,98 @@
 
 ## 当前结论
 
-**完整非高斯共形标度极限尚未证明，也未被否定。** 第七批核读并采用有限零场四阶耦合次序，将原态与实际自由盒的四阶误差改进为 \(O(N/R)\)，并证明任何固定、内部遇到原正源正平台的宏观自由补丁保留一个尺度无关的正方差比例。补丁四阶幅度、首零点及真实磁化响应可乘法传到原态，不再需要超过旧加性边界余量。复磁场正谱给出任意内部图的单桥与单中心证书；原可用通道有新的空间分散和容量估计；同来源完整电流交叠反向比较推广到任意异质单环及附树，常数至多 \(9\)。仍缺增长原自由补丁自身的统一正幅度、真实余域不同簇质量与饱和控制，以及多环三维核心的统一真空余项。一般首零点耦合次序的旧来源缺口没有被绕过或宣称修复。
+**完整非高斯共形标度极限尚未证明，也未被否定。** 第八批证明：保留原源方差的固定正比例，要求每个固定源包围窗内有体积数量级 \(cN^3\) 的真实独立环；全部逐微观边的显式二次四阶增益则统一只有 \(O(N^{-1})\)。任意单边有限增量有精确正响应分解，恰两桥有更强下界，三桥及原临界八桥反例限定其推广。真实压力、磁化、易感度及磁倾斜相对熵的比较已推进至随方差误差缩小而增长的闭场窗。至多五个实际场位点另有全实轴锐压力比较；其六点系数门槛已支付端点重合和实际桥两类，一般含环情形仍开放。第七批固定自由补丁转移继续有效，缺少的仍是补丁自身的统一正四阶幅度或有界规范首零点。一般首零点耦合次序的旧来源缺口没有被宣称修复。
+
+## 第八批：源局部环密度、多端点增益与增长磁场窗
+
+完整证明与适用范围见 [第八批报告](output/batch-08.md)、
+[批次审查](msg/review-batch-08.md)、[汇总边界](msg/assembly-scope-08.md)、
+[来源索引](input/source-08.json)、[初始接续](msg/intake-08.md) 与
+[中途来源](msg/late-intake-08.md)。四份主稿和六源追加记录均有明确的非作者审查。
+旧批次正文及全部原始输入保留；最新加强以本节及相应冻结稿为准。
+
+原尺度结论固定任意非零非负 \(f\in C_c^\infty(\mathbb R^3)\)，
+\(w_N(x)=f(x/N)\)、\(V_N=E M_N^2\asymp_f N^3\chi_{\lceil N\rceil}\)，
+并覆盖所有充分大的实数 \(N\)。有限图与截断源的范围分别写明。
+
+1. **保留方差要求源附近有体积数量级的环。**
+   任意有限原格点删边图 \(H\)、源限制 \(w_N|_H\)，令 \(q_H=v_H/V_N\)。
+   对反馈顶点集 \(S\) 及真实森林 \(F=H\setminus S\)，定义
+   \[
+   a_s=w_s+\sum_{\substack{u\in F\\u\sim s}}\tanh J_{su}
+                       \sum_{x\in F}w_xG_F(u,x).
+   \]
+   有限实场包括混合符号时都有
+   \[
+   \operatorname{Var}_{H,\mathbf b}(M_w)
+   \le V_F(w)+\operatorname{Var}_{H,\mathbf b}\left(\sum_sa_s\sigma_s\right).
+   \]
+   对任意固定、严格包住源支撑的宏观窗，
+   \[
+   q_H\le C_f\left[\chi_n^{-1}+r_{\rm loc}/N^3+\mathcal T_\tau(cN)\right],
+   \quad \mathcal T_\tau(\ell)\le C_\tau(\ell+1)^2\tau^\ell .
+   \]
+   因此 \(q_H\ge q_0>0\) 强制 \(r_{\rm loc}\ge c_{f,q_0}N^3\)。
+   外图可任意深，远处无源环不能替代本地环数。
+   整个单环附树类即使有任意多个分量也满足 \(q_H\to0\)。
+   另有 \(g_0=E(M_w\mid\sigma_S)\) 的原规范化 \(L^2\)、真实压力及复生成函数逼近；
+   \(g_0\) 一般非线性，未赋予 Lee–Yang 性质。
+   [证明 CS](work/cycle-scale.md)、[审查](msg/review-cycle-scale.md)。
+
+2. **任意单边与恰两桥的真实四阶增益。**
+   旧图可以已经连通且含环，增加一条边时精确有
+   \[
+   \Delta D=\alpha\,\partial_{J_e}D_{\rm old}+3(\Delta V)^2,\qquad
+   \alpha=\frac{\tanh\Delta J}{1+\tanh\Delta J\,G_e},\quad
+   \partial_{J_e}D_{\rm old}\ge0.
+   \]
+   两个原独立块同时加恰两桥时，
+   \[
+   D_H-D_A-D_B\ge3(V_H-V_A-V_B)^2.
+   \]
+   三桥强式有内部连通的六点精确反例，另有只用原 \(\beta_c\) 物理边的
+   八桥严格反例。全空间源行和
+   \(\sup_{z\in\mathbb Z^3}F_N(z)\le C_f\chi_n\) 推出任意外图、任意插边路径
+   \[
+   3\sum_k(\Delta V_k)^2/V_N^2
+   \le C_f\chi_n/N^3\le C_f/N.
+   \]
+   这限制整个显式平方证书，未给实际四阶缺陷上界；
+   正 clock 导数的累计余项保留了尚未支付的宏观幅度。
+   [证明 MT](work/multi-terminal.md)、[审查](msg/review-multi-terminal.md)。
+
+3. **真实磁场比较的闭合增长窗口。**
+   有序耦合及非负源的方差亏损 \(d=1-v/V\le\epsilon\)，
+   \(0<\epsilon\le1/2\)，令 \(A_\epsilon=\sqrt{2\log(2/\epsilon)}\)。
+   两模型各用自身零场方差归一化，实际压力、磁化、易感度与
+   磁倾斜相对熵满足
+   \[
+   \sup_{0\le t\le A_\epsilon/2}
+   (|\Delta p|+|\Delta m|+|\Delta s|+|\Delta\mathcal H|)
+   \le200[A_\epsilon^4\epsilon+
+     A_\epsilon^2e^{-A_\epsilon/(2\sqrt2)}]\to0 .
+   \]
+   可代入实际边界损失 \(C_fN/R\) 及真实温度窗口。
+   新结论来自 FT 第四质量矩预算与真实实轴分母；
+   旧 TS 已有的固定场近线性率不重复记为新结果。
+   已完成来源中的 source-star 证书在固定实际补丁内恰为
+   \(\mathcal S/v^2\asymp\chi_n/N^3\le C/N\)，仍不足以供给正幅度。
+   [证明 PR](work/patch-response.md)、[审查](msg/review-patch-response.md)。
+
+4. **五个实际场位点的全实轴锐压力比较与六点门槛。**
+   对相同非负源、可比有限铁磁耦合和 \(|Q|\le5\)，
+   \[
+   0\le p_+(\mathbf h)-p_-(\mathbf h)
+   \le\sum_{\{i,j\}\subset Q}\tanh h_i\tanh h_j
+        (G^+_{ij}-G^-_{ij}).
+   \]
+   沿 \(hw\) 至多为 \(h^2(V-v)/2\)，自方差归一化后压力差至多为 \(dt^2/2\)。
+   一般偶源系数充分条件的两个子类已证明：边两端点都在源集合内，
+   或边是任意有限强度的实际桥。一般六点含环情形仍开放；
+   新的 3500 次八自旋精确整数探测无反例，不作为一般证明。
+   [证明 EF](work/edge-field.md)、[审查](msg/review-edge-field.md)、
+   [六源追加归档](msg/six-source-coefficient.md)、
+   [追加审查](msg/review-six-source-coefficient.md)。
 
 ## 第七批：固定补丁转移、局部磁谱、通道质量与单环交叠
 
