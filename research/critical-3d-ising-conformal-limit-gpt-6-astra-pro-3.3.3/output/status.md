@@ -120,6 +120,10 @@ foundation_audit 作者、transport_review 完整非作者审稿，CK1–18 PASS
 
 CP/KR/CO 作者分别为 new_unit_intake / transport_review / foundation_audit，完整非作者审稿分别为 foundation_audit / new_unit_intake / transport_review，均 PASS、零必改。八冻结包194件、六规范正文保持原字节；[报告](continuation-core-occupation-2026-10-09.md)、[采用审计](../input/core-occupation-source-audit.md)、[清单](../input/core-occupation-source-manifest.json)、[来源包](../input/core-occupation/README.md)和[Gaussian 实际成功回执](../input/core-occupation/gaussian-interface-publication-receipt.json)列明全部范围。P32 guarded fixed-R KL 可积性已经付清，但其所需率与本批无权逆折扣仍未付；原全实唯一非高斯共形极限仍 OPEN。
 
+## 第120批：后验估计与实际物理响应的接续
+
+[本批报告](continuation-posterior-and-physical-response-frontiers-2026-10-09.md)和[来源账](../input/posterior-and-physical-response-frontiers/source-identities.json)接入五组已完成来源／范围记录，并保存十一冻结原件。旧 CV/PF/PM/PFT 的完整后验小强度下界及 SWQ/GF 的指定终端能量尾保持已付；历史 GM 卡与后续下界补充配套阅读。P43 更新原记录的绝对可积性与 source-square 支付，QS 标量核与实际 NS 历史仍分开。DS/UC 的真实普通场／删图核结论保留同 mesh、固定局部和 fresh-spin 范围；正原生幅度、实际通道和微观 stress 响应继续研究。新增定理和祖先审票均0，原目标 OPEN；第119批实际回执原样归档，全部并发内容保留。
+
 ## 第119批：有限强度范围与外部来源审计
 
 [本批报告](continuation-fixed-strength-and-source-audit-2026-10-09.md) 与[范围补充](../input/peer-audits/fixed-strength-window-scope-2026-10-09/source-and-scope.md) 明确旧 LI 的强度量词：确定性有限／可数窗口 r→0 在每个固定 T 内已有四阶控制；一般不受约束强度与实际原生法则的比较仍须另证。五件 PZ/MR/SUP 原始来源／停止记录保持未作为新定理采纳的状态，三种法则与其剩余输入不混用。四件 Stroh-v1 来源审计／全稿独审原件原样保存，完整非作者 PASS0 只适用于该字面公式核查，不是原三维 Ising 反例。无新增原 Ising 定理或祖先审票，原目标 OPEN。实际第118批回执和本批[来源表](../input/fixed-strength-and-source-audit/source-identities.json) 一并保存；其他 unit 与本 unit 未声明内容保持原样。
