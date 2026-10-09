@@ -130,13 +130,13 @@ Current obligations, source qualifications, claim dependencies and route decisio
 
 Same original full-Gaussian critical NS law, actual finite-deletion graph and unchanged MC stop. Arbitrary feasible first source; exact nonnegative local KL split and ordinary-deletion payment, combined detour/parity coefficient with long AND extreme tail, exact query-endpoint two-vertex zero-residual certificate, and necessary transverse-plus-tail information lower obligation only on original IP-H. No transverse occupation upper bound, tail upper bound or positive amplitude.
 
-[Proof](../work/ns-transverse-query-information.md) | [Source record](../input/sources/ns-transverse-query-information.json). written derivation prepared for publication; complete independent nonauthor review of exact corrected final TK bytes. No mathematical program or O1-O5 closure.
+[Proof](../work/ns-transverse-query-information.md) | [Source record](../input/sources/ns-transverse-query-information.json). published written derivation; complete independent nonauthor review of exact corrected final TK bytes. No mathematical program or O1-O5 closure. Content ddeaa1d4e58e4f43676a6be3272ab8557f7742b1 and every changed path were read back exactly; observed receipt is recorded separately.
 
 ### Original NS information payment for finite-many-side source projections
 
 Same original full-Gaussian NS law and unchanged MC matching/stop. Actual finite-many-single-attachment decomposition with targets/query in the root and projected first source empty or uv; exact parity factorization, two opposite Bernoulli chords and t^-2-weighted original deletion payment. Enlarged paid union under the same observation. General root sources, outside-target amplification, long-detour average and certificate frequency remain unpaid.
 
-[Proof](../work/ns-multiside-source-information.md) | [Source record](../input/sources/ns-multiside-source-information.json). written derivation prepared for publication; complete independent nonauthor review of unchanged final MV bytes. No mathematical program or O1-O5 closure.
+[Proof](../work/ns-multiside-source-information.md) | [Source record](../input/sources/ns-multiside-source-information.json). published written derivation; complete independent nonauthor review of unchanged final MV bytes. No mathematical program or O1-O5 closure. Content ddeaa1d4e58e4f43676a6be3272ab8557f7742b1 and every changed path were read back exactly; observed receipt is recorded separately.
 
 ### Original NS first-high-matched-likelihood censoring and retained query information
 
