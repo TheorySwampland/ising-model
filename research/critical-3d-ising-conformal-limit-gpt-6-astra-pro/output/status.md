@@ -139,13 +139,13 @@ Current obligations, source qualifications, claim dependencies and route decisio
 
 One or two fixed source-free windows, exact shared support and both local normalizers; full parity TV bound before any scale limit.
 
-[Proof](../work/fixed-window-vacuum-source-comparison.md) | [Source record](../input/sources/fixed-window-vacuum-source-comparison.json). written derivation prepared for publication; complete independent nonauthor PASS on VW213/ledger145, no mathematical revision. No Panis premise or growing-window/capture theorem; all O1–O5 remain open.
+[Proof](../work/fixed-window-vacuum-source-comparison.md) | [Source record](../input/sources/fixed-window-vacuum-source-comparison.json). published written derivation; complete independent nonauthor PASS on VW213/ledger145, no mathematical revision. No Panis premise or growing-window/capture theorem; all O1–O5 remain open. Content 20e432588bdfcd03337df8811f3a6988c774e23c was published with expected-head force:false; all14 changed files have exact immutable text/blob readbacks and full parent-child tree SHA/type/mode scope verification. The containing receipt is separately observed.
 
 ### Every fixed original NS horizon and a qualitative growing residual horizon
 
 Finite color transport plus posted Panis fixed-local pair mixing, unchanged original H/IP-H laws, Gamma and CR flags; qualitative late-index residual mass.
 
-[Proof](../work/ns-fixed-horizon-source-disagreement.md) | [Source record](../input/sources/ns-fixed-horizon-source-disagreement.json). written derivation prepared for publication; complete independent nonauthor PASS on original FW366/ledger288 plus exact two-CR typography-only v2 binding and corrected-region/ledger353 reading. Root fully read final v2. No explicit growth rate, spatial delay, actual capture or O1–O5 closure.
+[Proof](../work/ns-fixed-horizon-source-disagreement.md) | [Source record](../input/sources/ns-fixed-horizon-source-disagreement.json). published written derivation; complete independent nonauthor PASS on original FW366/ledger288 plus exact two-CR typography-only v2 binding and corrected-region/ledger353 reading. Root fully read final v2. No explicit growth rate, spatial delay, actual capture or O1–O5 closure. Content 20e432588bdfcd03337df8811f3a6988c774e23c was published with expected-head force:false; all14 changed files have exact immutable text/blob readbacks and full parent-child tree SHA/type/mode scope verification. The containing receipt is separately observed.
 
 ### Fixed local odd-source ratios and bounded outer-insertion mixing
 

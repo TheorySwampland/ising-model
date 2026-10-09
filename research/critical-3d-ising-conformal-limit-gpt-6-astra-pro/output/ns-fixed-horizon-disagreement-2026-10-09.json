@@ -1,7 +1,7 @@
 {
   "unit": "Ising 3.3.1",
   "batch": "P39",
-  "status": "reviewed_content_prepared_not_yet_published",
+  "status": "published_content_all_changed_files_verified",
   "baseline": "38b7a938c55f3cd52e3fec15000e1f5353f9d705",
   "baseline_tree": "67e6332de0eb315357ba8e50333cd8714aaae2e6",
   "previous_receipt": "38b7a938c55f3cd52e3fec15000e1f5353f9d705",
@@ -156,7 +156,138 @@
       "members": 46
     }
   },
-  "publication": null,
-  "readbacks": null,
-  "validation_note": "The first full structural check passed. This is distinct from the completed independent analytic review and does not certify proofs or completeness of declared dependencies."
+  "publication": {
+    "unit": "Ising 3.3.1",
+    "batch": "P39",
+    "stage": "content",
+    "verified_at_utc": "2026-10-09 04:59:46 UTC",
+    "commit": "20e432588bdfcd03337df8811f3a6988c774e23c",
+    "commit_time_utc": "2026-10-09T04:59:19Z",
+    "parent": "ba1c53d9704e67f4f9272c247a1f2a8043d8cfeb",
+    "tree": "79af47f2c49422c23c2f591962e708ec860c7eb2",
+    "own_tree": "3b5fce2bd52d3c365ba60e390e55a3680979f83d",
+    "expected_head_update_success": true,
+    "force": false,
+    "changed_files": 14,
+    "new_files": 9,
+    "own_canonical_files": 1329,
+    "preserved_peer_changes_since_previous_receipt": 13,
+    "scope": {
+      "all_parent_child_entries_checked": true,
+      "sha_type_mode_checked": true,
+      "changed_leaves": 14,
+      "outside_own_leaves": 0,
+      "deletions": 0,
+      "ancestor_tree_changes": 7
+    },
+    "original_obligations": {
+      "O1": "open",
+      "O2": "open",
+      "O3": "open",
+      "O4": "open",
+      "O5": "open"
+    }
+  },
+  "readbacks": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/CATALOG.md",
+      "sha": "32f448f65b5616856daacd6dc50f3f96dd765f02",
+      "bytes": 128794,
+      "sha256": "fa1c90d8067728d6a35535bc58529bd202e5266ecfe7e0c399cb0aab76cf958b",
+      "exact_content": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/ENTRY.md",
+      "sha": "5d85c5ac5c0e46e2bfaa4c6102e29dcdfd8eccac",
+      "bytes": 37553,
+      "sha256": "f7b2fb26558b04427b6510226366bbb035e56ef1e21f2a7039a4dca7866b4626",
+      "exact_content": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/README.md",
+      "sha": "632d74da6bf845434021e6565f02ad640eb9685d",
+      "bytes": 3337,
+      "sha256": "2afa0ea64a9d099e34838b02f93fd34d15de48824b97c247b9bdb301db6a155e",
+      "exact_content": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/p39-proof-review.json",
+      "sha": "20209d35d16878276b30a80e55e79cb344f5bd8c",
+      "bytes": 30130,
+      "sha256": "d2814d43977a760428bbb299353602932e49e856121097b87355b655e696a2e9",
+      "exact_content": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/research-plan.json",
+      "sha": "e09ca0412591691cf280017e2f2dd260b1d5059a",
+      "bytes": 425851,
+      "sha256": "cf6ca5878488815a49bc4a7cc3455cc212d50a6e3884d1dc8b5489243e7e7d92",
+      "exact_content": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/fixed-window-vacuum-source-comparison.json",
+      "sha": "b9713010e13e3b9c49d02e4025f0ea89297e9604",
+      "bytes": 17285,
+      "sha256": "2441434dbc076570b5a3eca2a72f98362335c27f711f0d7c7fc02a940dcde1b8",
+      "exact_content": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/ns-fixed-horizon-source-disagreement.json",
+      "sha": "2c370a360c6063c0d119f523705ff2822da9db2e",
+      "bytes": 105751,
+      "sha256": "3a3e1de866c4638f85927b0b2a1dcfc3a8442d0a818c72aaf28985c5650a867e",
+      "exact_content": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/p39-fixed-window-disagreement.json",
+      "sha": "2f6d4fdb7a9940fb14ac52edbc7e4341ff67dab8",
+      "bytes": 121186,
+      "sha256": "a2f8a5a32d8d18bd8d139ef043dcc858e2a20b80f7c6b435f4ff8ab65e0e7632",
+      "exact_content": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-fixed-horizon-disagreement-2026-10-09.json",
+      "sha": "a52326a6a44f2e92b9a97958d4c5014a702d5f67",
+      "bytes": 6041,
+      "sha256": "a5803630b8fbef9ef87051158caa96e86d6e4b7c1f76721b9c129847969d863f",
+      "exact_content": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-fixed-horizon-disagreement-2026-10-09.md",
+      "sha": "c76659eadc840d802d08c9b52c15b43ae7fdd8f0",
+      "bytes": 15372,
+      "sha256": "120f257ed2a453eb6b5bbe93e5fa1dfadc9ac8b9051264e082abc93ea0dde2b1",
+      "exact_content": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/status.md",
+      "sha": "8b47ab794e1ea87f7556d3a3a83e98aa74a8af80",
+      "bytes": 122704,
+      "sha256": "61408a035657c87bba187d2bdfb696385f6ea5dc32d66d1dc4fa0870c4b4700e",
+      "exact_content": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fixed-window-vacuum-source-comparison.md",
+      "sha": "70a34c7a999346ad862dbaee7b529f97461aa1b8",
+      "bytes": 16332,
+      "sha256": "210458079b6baa551657bfab94349dbb883ac604ba8de23dac73b4407cc5f374",
+      "exact_content": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-fixed-horizon-source-disagreement.md",
+      "sha": "2f3fb34573774fcd2ba2656b312c946bdf6c307c",
+      "bytes": 31347,
+      "sha256": "253a31f8ca67c97b133b860354368e5b8ade473d269b1067cf442b3590bb2d8c",
+      "exact_content": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p39-fixed-window-disagreement.md",
+      "sha": "08948a315567c4e818008316ed02f784570cfc5f",
+      "bytes": 24107,
+      "sha256": "5fbf982e0d9cc56d1481427a8c35639c374aa9cb13dc2abb343f3fe5afa389a3",
+      "exact_content": true
+    }
+  ],
+  "validation_note": "The first full structural check passed. This is distinct from the completed independent analytic review and does not certify proofs or completeness of declared dependencies.",
+  "receipt_scope": "Only completed P39 content expected-head force:false publication and all immutable text/blob/full-tree scope checks are recorded. The containing receipt and its readback are identified only after they occur."
 }
