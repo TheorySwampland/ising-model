@@ -32,6 +32,14 @@ foundation_audit 作者、transport_review 完整非作者审稿，CK1–18 PASS
 
 CP/KR/CO 作者分别为 new_unit_intake / transport_review / foundation_audit，完整非作者审稿分别为 foundation_audit / new_unit_intake / transport_review，均 PASS、零必改。八冻结包194件、六规范正文保持原字节；[报告](continuation-core-occupation-2026-10-09.md)、[采用审计](../input/core-occupation-source-audit.md)、[清单](../input/core-occupation-source-manifest.json)、[来源包](../input/core-occupation/README.md)和[Gaussian 实际成功回执](../input/core-occupation/gaussian-interface-publication-receipt.json)列明全部范围。P32 guarded fixed-R KL 可积性已经付清，但其所需率与本批无权逆折扣仍未付；原全实唯一非高斯共形极限仍 OPEN。
 
+## 第106批：全强度源尾窗口与中心化条件方差
+
+[WTC](../work/source-tail-posterior-tensors-in-partial-windows.md)和[完整独审](../work/review-source-tail-posterior-tensors-in-partial-windows.md)给同记录源分裂界：\(\sqrt{Q_4(t;I)}\le\sqrt{864}\{\sqrt{\lambda_R\sum_Iw/[V_R(t+1/2)]}+\sqrt{r_R(I)}\}\)。与 PAT 的任意固定时间紧区间控制相接，同 SQ 原 \(\delta_R\to0\) 时，任意确定且 \(r_R(I)\le\varepsilon_R\to0\) 的窗口均全强度消失；高斯源任意预定 \(L_R/R\to\infty\) 充分，不需已知 \(\delta_R\) 速率。
+
+[IFP](../work/innovation-flow-poincare-and-centered-source-variance.md)和[完整独审](../work/review-innovation-flow-poincare-and-centered-source-variance.md)从实际 innovation 流证明 \(C_\rho(t)=(e^{2\rho t}-1)/(2\rho t)\) 的 Poincaré 界，再以 RH 的第二源收缩与完整 bulk 实际线性估计器取得 \(\operatorname{Var}(H_{\rm all})/V_R^2\le\min\{6t^2C_1(t)^2(\lambda_RW_R/V_R)Q_4(t),\,\lambda_RW_R/(tV_R),\,1\}\)。因此同 SQ 原 \(\delta_R\to0\) 得全部有限强度的中心化 \(H_{\rm all}+P_{\rm all}\) 消失；不把指数常数当统一常数，不删 \(EH=-P\)。
+
+两项主稿及全部未编号证明完整非作者审查均 PASS、零必修；八原件保持逐字。自然微观平面 \(r_R(I)\ge1-C/R\) 不在 WTC 结论内；未获 path-sup、PF18 线性 \(J_3\)、native/core 正捕获或非高斯幅度。[报告](continuation-all-strength-source-tails-and-variance-2026-10-09.md)、[来源审计](../input/all-strength-tail-source-audit.md)、[精确来源账本](../input/all-strength-tail-intake/source-identities.json)、[八原件](../input/all-strength-tail-intake/frozen-manuscripts.json)。原题仍 OPEN；所有未声明旧文件保持只读。
+
 ## 第105批：给定原 native 硬记录后的适应性平面查询
 
 [PQC](../work/native-informed-plane-queries-under-intensity-ceilings.md)与[完整非作者独审](../work/review-native-informed-plane-queries-under-intensity-ceilings.md)全部PASS、零必修。完整初始原native hard record、全部策略答案/位置/时间/决策保留；真实条件于full spins仍history-only的单点强度 \(\gamma_i\le a(t)q_i\)，允许独立Poisson proposals完整模拟。对该独立支配记录应用EGC，再用MNP等质量测度和NDT的具体Laplace模量，把MPC原微观hard-linear余量转为全posterior MSE正下界。
