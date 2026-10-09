@@ -32,6 +32,12 @@ foundation_audit 作者、transport_review 完整非作者审稿，CK1–18 PASS
 
 CP/KR/CO 作者分别为 new_unit_intake / transport_review / foundation_audit，完整非作者审稿分别为 foundation_audit / new_unit_intake / transport_review，均 PASS、零必改。八冻结包194件、六规范正文保持原字节；[报告](continuation-core-occupation-2026-10-09.md)、[采用审计](../input/core-occupation-source-audit.md)、[清单](../input/core-occupation-source-manifest.json)、[来源包](../input/core-occupation/README.md)和[Gaussian 实际成功回执](../input/core-occupation/gaussian-interface-publication-receipt.json)列明全部范围。P32 guarded fixed-R KL 可积性已经付清，但其所需率与本批无权逆折扣仍未付；原全实唯一非高斯共形极限仍 OPEN。
 
+## 第107批：spin operator 线性证书上限与原正 pin 响应
+
+[SOC 主稿](../work/spin-operator-ceiling-for-direct-allocation-certificates.md)及[完整非作者审稿](../work/review-spin-operator-ceiling-for-direct-allocation-certificates.md)全部 PASS、零必修。原 source/spin 协方差块给 \(A_a\le s_I\rho_a\)，精确 direct allocation 线性投影 \(L_a\le A_a\)。PS23 全部允许时间给 \(L\le s_I/36\)；PS6 精确 direct strong/weak 域给 \(L\le s_I/3\)。原 full-Gaussian \(s_*(R)\le C/R\) 对全实尺度成立，不需 SQ 或 \(\delta_R\to0\)。结论只限制线性 odd 下界减真实 even 上界的证书，保留 nonlinear odd、超出 operator 域的控制及其他原-law实验。
+
+此前冻结的[固定 patch / 单正 pin 接入卡](../input/peer-audits/fixed-patch-pin-response-2026-10-09/fixed-patch-and-single-pin-response-interface.md)原样保存：真实原源 \(K-E_\pi Y\in[0,O(N^{-1})]\)、\(0\le Y\le2\)，FT已付固定patch variance比例并能乘法转回原模型，但 \(E_\pi Y\) 的正下界尚未证明。该卡不是新独审或正幅度定理。SOC审稿的冻结前概要接触与无证明反馈完整披露。[报告](continuation-spin-operator-and-pin-response-2026-10-09.md)、[审计](../input/spin-operator-ceiling-source-audit.md)、[精确账本](../input/spin-operator-ceiling-intake/source-identities.json)、[四原件](../input/spin-operator-ceiling-intake/frozen-manuscripts.json)。原题仍 OPEN。
+
 ## 第106批：全强度源尾窗口与中心化条件方差
 
 [WTC](../work/source-tail-posterior-tensors-in-partial-windows.md)和[完整独审](../work/review-source-tail-posterior-tensors-in-partial-windows.md)给同记录源分裂界：\(\sqrt{Q_4(t;I)}\le\sqrt{864}\{\sqrt{\lambda_R\sum_Iw/[V_R(t+1/2)]}+\sqrt{r_R(I)}\}\)。与 PAT 的任意固定时间紧区间控制相接，同 SQ 原 \(\delta_R\to0\) 时，任意确定且 \(r_R(I)\le\varepsilon_R\to0\) 的窗口均全强度消失；高斯源任意预定 \(L_R/R\to\infty\) 充分，不需已知 \(\delta_R\) 速率。
