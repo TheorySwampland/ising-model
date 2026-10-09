@@ -1,0 +1,312 @@
+{
+  "schema": "Ising-3.3.3/CMT-author-source-freeze-v1",
+  "title": "All-order proper-Q root moments from separated cycles",
+  "repository": "ACACIA0047/ising-model",
+  "unit": "Ising 3.3.3",
+  "logical_directory": "separated-cycle-root-moments/",
+  "status": "Author candidate; complete independent nonauthor review still required; original problem OPEN.",
+  "prepared_utc": "2026-10-09 14:09:34 UTC",
+  "author": "/root, sole new-proof author",
+  "main": {
+    "logical_filename": "all-order-proper-q-root-moments-from-separated-cycles.md",
+    "blob_sha": "70b93fad665d03f0e48bba7741bff361ec311486",
+    "bytes": 20481,
+    "LF": 271,
+    "sha256": "66f51e75be21e1e0f9d8ae724483b642d2730f43683219c7954b5498a4b38072",
+    "CR": 0,
+    "final_LF": true,
+    "actual_create_utc": "2026-10-09 14:08:17 UTC",
+    "numbered_displays": "CMT1–CMT25; all unnumbered proof paragraphs included"
+  },
+  "formation": {
+    "checkpoint": {
+      "actual_recorded_utc": "2026-10-09 14:02:38 UTC",
+      "author": "/root",
+      "candidate": "All-order proper-Q root moments on one fixed H_A family",
+      "state": "Independent root derivation formed after reading frozen QBT and the complete published CRB/RUI pairs; not yet a frozen manuscript or accepted result.",
+      "first_new_proof_disclosure_to_any_other_agent": false,
+      "upstream_credit": "CRB general color switching and formal two-open-path/cycle decomposition; RUI same-root close-pair/separated-observer method and two-visit bound; QBT operator-scale motivation/classical Schur estimate, read frozen; CQT complete-record/fresh-spin kernel.",
+      "unpublished": "Own analytical draft only. No new theorem yet adopted."
+    },
+    "draft_full_display_utc": "2026-10-09 14:05:18 UTC",
+    "last_prefreeze_changes": "Two self-contained definitions were inserted: g(B) and delta_R. The complete prior draft and both exact changed sentences were personally read before main creation. No proof was transmitted to another agent.",
+    "new_steps": "General odd-observer separation; retain each even cycle's adjacent separation and bound its finite masked matrix by a Schur operator estimate and the truncated squared trace; absorb exactly repeated observers pathwise before the tail estimate; infer all fixed finite moments and stronger same-Q consequences.",
+    "not_a_new_step": "CRB switching and cubic pairing structure, RUI same-root separation and already paid subcubic UI, RM two visits, QOM ordinary all-order Wick, CQT terminal fresh spins, and SB/IM calibration remain attributed."
+  },
+  "roles": {
+    "root": "Sole author of this new derivation. Earlier CQT author, SIE complete nonauthor reviewer, and current QBT nonauthor reviewer after its separate freeze; those roles neither review CMT nor add ancestor votes.",
+    "NI": "QOM author and frozen QBT author, earlier CQT reviewer. Frozen QBT operator-scale reading influenced formation; NI received no CMT draft or new steps before this pair freeze and supplied none.",
+    "TGT": "QOM reviewer and SIE author; currently independent continuation. No CMT new proof exposure or contribution before freeze.",
+    "possible_reviewer": "/root/read_published_clock_frontiers has only read published sources and supplied navigation. It disclosed inherited broad background about possible root-color cancellation and scale selection in its initial root summary. Do not call its later review completely blind. It has received no current CMT formula or proof step and supplied no current CMT suggestion before pair freeze; eligibility must be checked against the actual candidate.",
+    "new_independent_CMT_reviews": 0,
+    "new_ancestor_reviews": 0
+  },
+  "source_binding": {
+    "actual_ref": "08753d5a57d1e92311360a254564a8b954fa8340",
+    "actual_commit": "08753d5a57d1e92311360a254564a8b954fa8340",
+    "actual_tree": "875ea5f9eaa8e2f9f6661410318adf44b2b24e24",
+    "complete_tree_entries": 15018,
+    "complete_assembly": true,
+    "single_recursive_root_claim": false,
+    "actual_binding_checkpoint_utc": "2026-10-09 14:06:38 UTC",
+    "binding_method": "Actual ref/commit and complete SHA-bound subtree assembly by root's retained self-written tree reader. Each of the 12 exact source paths and blob identities below was checked in this complete current tree.",
+    "instructions": {
+      "path": "AGENTS.md",
+      "blob_sha": "a25aef365903faa0f4faed1f8b6255385620b25d",
+      "bytes": 997,
+      "LF": 30,
+      "sha256": "afe333ebbc3f829b825e8687cf14fe4281a03f577c9cb0444e46990ce3ec6a92",
+      "scope": "Previously completely read by root and unchanged in this actual tree. AGENTS2 not read."
+    }
+  },
+  "complete_direct_sources": [
+    {
+      "name": "RM",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/proper-q-root-mass-second-moment.md",
+      "blob_sha": "252cbc95d8e63be2d4be6e1d1d18e6759c90f2d8",
+      "bytes": 25996,
+      "LF": 267,
+      "sha256": "152a10a98c0687b4d6c574cc85c0c031ebe3b23e2df31206dd8c6a5977007b92",
+      "complete_semantic_read": "Root actually read the complete source body; fresh/retained scope and completion checkpoints listed separately.",
+      "use": "Original proper-Q two-visit estimate RM10 and second moment; no new review of RM."
+    },
+    {
+      "name": "RM review",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-proper-q-root-mass-second-moment.md",
+      "blob_sha": "b491323a33e07a5aa1f893777f17b5e90b81b1d9",
+      "bytes": 19488,
+      "LF": 126,
+      "sha256": "ab3632aea9930ee06e36fe0acf2be6696e03246937e3e5193c5e9c5cbaed60ce",
+      "complete_semantic_read": "Root actually read the complete source body; fresh/retained scope and completion checkpoints listed separately.",
+      "use": "Complete existing review, including exact law/source contraction and limits."
+    },
+    {
+      "name": "CRB",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/colored-root-bubble-third-moment-batch42.md",
+      "blob_sha": "c0fef609e7f2159b1a5b83e183e11b78c0201e52",
+      "bytes": 18921,
+      "LF": 224,
+      "sha256": "0e1424f9150c7c8ceb9f6a8329329d28e916562f05b8273a8efca8850156b2fc",
+      "complete_semantic_read": "Root actually read the complete source body; fresh/retained scope and completion checkpoints listed separately.",
+      "use": "General undivided color switching, original four-mark/root contraction, ordinary Wick and two-open-path/even-cycle structure in the cubic case; source, limits and credit."
+    },
+    {
+      "name": "CRB review",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-colored-root-bubble-third-moment-batch42.md",
+      "blob_sha": "e432b341831037d3dc8dccb27dc1af72d6bd2073",
+      "bytes": 15237,
+      "LF": 119,
+      "sha256": "09087dcd9b3518a25e49c70b4ab8db17e371d63ac5c108b1fd4a311268b829fd",
+      "complete_semantic_read": "Root actually read the complete source body; fresh/retained scope and completion checkpoints listed separately.",
+      "use": "Complete existing review of all CRB1–22, source scope and finite/critical passage."
+    },
+    {
+      "name": "RUI",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/subcubic-proper-root-moments-batch42.md",
+      "blob_sha": "268d71ea2043ba1082109563a7bb1bc948ee27d8",
+      "bytes": 16317,
+      "LF": 244,
+      "sha256": "2f9b33e7749cf5a3b0146c23d077033a4320195c8c85820e1e05e60668d555b2",
+      "complete_semantic_read": "Root actually read the complete source body; fresh/retained scope and completion checkpoints listed separately.",
+      "use": "Original fixed H_A definition, same-root close-pair/separated-triple method, truncated bubble, already paid square UI and 2<p<3; no assertion those are new."
+    },
+    {
+      "name": "RUI review",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-subcubic-proper-root-moments-batch42.md",
+      "blob_sha": "969ba280c757afa9e48c42dd2dfbd55416386664",
+      "bytes": 13659,
+      "LF": 99,
+      "sha256": "13a0fddcec601ff76ce82ad5b53afc6b2d083fa005ca150051c385c9525d078b",
+      "complete_semantic_read": "Root actually read the complete source body; fresh/retained scope and completion checkpoints listed separately.",
+      "use": "Complete existing review, including the retained lattice diagonal and exact small-R treatment."
+    },
+    {
+      "name": "QOM",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer-audits/proper-q-overlap-moments-2026-10-09/author-main.md",
+      "blob_sha": "32134d085b28584984f1b945fc4e36097daa043b",
+      "bytes": 16281,
+      "LF": 190,
+      "sha256": "f8a52b3cac66c90488bbcbecdb6197b620cec85066c057df5f0748874a850490",
+      "complete_semantic_read": "Root actually read the complete source body; fresh/retained scope and completion checkpoints listed separately.",
+      "use": "Ordinary repeated-label Wick at every fixed finite order, four-mark component color law and fixed full-source passage."
+    },
+    {
+      "name": "QOM review",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-proper-q-root-moments-through-replica-overlap.md",
+      "blob_sha": "a29fe58c0a114dfd03b295cf6f1b65347094a153",
+      "bytes": 23571,
+      "LF": 174,
+      "sha256": "1aa172fb03fa010f7703e045e9ebabfb4ddeaa79c08c0a5a3f99a3f24b0139f8",
+      "complete_semantic_read": "Root actually read the complete source body; fresh/retained scope and completion checkpoints listed separately.",
+      "use": "Existing complete review, not an independent review of CMT."
+    },
+    {
+      "name": "CQT v2",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer-audits/complete-proper-q-critical-records-2026-10-09/author/v2/complete-proper-q-critical-records-and-terminal-transport.md",
+      "blob_sha": "d43842809ada02736780ca11bd7bfb99a2581187",
+      "bytes": 18706,
+      "LF": 164,
+      "sha256": "feb4cbc5ee510e551b0721f98042ba9feb66e14268ad811cc5cb97239f3ee5ec",
+      "complete_semantic_read": "Root actually read the complete source body; fresh/retained scope and completion checkpoints listed separately.",
+      "use": "Actual complete integer-current/terminal record, original source mixture cutoff, true finite deletions and source-adapted fresh-spin kernel. Root's earlier authorship disclosed."
+    },
+    {
+      "name": "CQT review",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-complete-proper-q-critical-records-and-terminal-transport.md",
+      "blob_sha": "94cf5bc6fa001c6a6a04c1c1144aa0628c848732",
+      "bytes": 22851,
+      "LF": 112,
+      "sha256": "d716033a8d6e82f78704e978015853c56a286dbcc09334c8e1c769f9a153c02f",
+      "complete_semantic_read": "Root actually read the complete source body; fresh/retained scope and completion checkpoints listed separately.",
+      "use": "Existing complete nonauthor review and its resolved v1 normalization wording history."
+    },
+    {
+      "name": "SB",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-scale-binder-cubic.md",
+      "blob_sha": "b8d267416c47a9aa9f248b79839e96772333d1fd",
+      "bytes": 24761,
+      "LF": 380,
+      "sha256": "e23bb590476602c9f656b9aeaf8c5a309a06536a4839b2d01203e6120028b826",
+      "complete_semantic_read": "Root actually read the complete source body; fresh/retained scope and completion checkpoints listed separately.",
+      "use": "Original SQ envelope, fixed quasirecord constant, Gaussian row/source calibration; later cubic contact result not a CMT premise."
+    },
+    {
+      "name": "IM",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/initial-gaussian-source-response.md",
+      "blob_sha": "dcce50b03e3d44554820b73cd6cbe53f2b8e82dd",
+      "bytes": 20775,
+      "LF": 303,
+      "sha256": "64d693ccc44777172d3e1449c64e7a8e40a3f5ad7730210f38c0495f3666316c",
+      "complete_semantic_read": "Root actually read the complete source body; fresh/retained scope and completion checkpoints listed separately.",
+      "use": "Same H/SQ envelope and original Gaussian F<=lambda/source comparison, especially IM-H and IM4. Deleted-graph or initial-density conclusions are not a CMT premise."
+    }
+  ],
+  "root_source_reading": {
+    "total_distinct_complete_bodies": 12,
+    "total_LF": 2402,
+    "total_bytes": 236563,
+    "new_complete_this_continuation": [
+      {
+        "names": [
+          "CRB",
+          "CRB review",
+          "RUI",
+          "RUI review"
+        ],
+        "actual_four_blob_fetch_utc": "2026-10-09 13:56:50 UTC",
+        "actual_full_read_end_utc": "2026-10-09 13:57:38 UTC",
+        "LF": 686,
+        "bytes": 64134
+      }
+    ],
+    "new_complete_rereads": [
+      {
+        "names": [
+          "CQT v2",
+          "CQT review"
+        ],
+        "actual_fetch_utc": "2026-10-09 13:56:20 UTC",
+        "actual_complete_reread_utc": "2026-10-09 13:56:34 UTC",
+        "LF": 276,
+        "display_recovery": "A combined display lost 725 tokens near the file join. Main LF151–164 and review LF1–24 were re-returned in full and personally read, recovering the entire boundary."
+      }
+    ],
+    "retained_complete_reads": [
+      {
+        "names": [
+          "QOM",
+          "QOM review"
+        ],
+        "LF": 364,
+        "actual_previous_complete_packet_read_utc": "2026-10-09 13:12:11 UTC",
+        "fresh_immutable_refetch_utc": "2026-10-09 13:56:20 UTC",
+        "scope": "Full original main and full review were read in the earlier complete QOM packet; the fresh refetch confirms exact retained bodies but is not another semantic full read."
+      },
+      {
+        "names": [
+          "RM",
+          "RM review"
+        ],
+        "LF": 393,
+        "scope": "Both exact complete bodies were personally read before this continuation and retained in root's source intake from the B125 history. Their original identity-bound full strings are retained and rebound here. No new precise historical clock or fresh full reread is invented."
+      },
+      {
+        "name": "SB",
+        "LF": 380,
+        "actual_previous_whole_source_read_utc": "2026-10-09 13:10:24 UTC",
+        "fresh_selected_scope": "LF1–145 re-read completely at 13:57:38, including the entire SQ/Gaussian calibration Section2; fresh full blob identity checked at13:56:20."
+      },
+      {
+        "name": "IM",
+        "LF": 303,
+        "actual_previous_whole_source_read_utc": "2026-10-09 12:58:59 UTC",
+        "fresh_selected_scope": "LF1–92 re-read completely at13:57:38, including IM-H and the complete Gaussian row proof IM4; fresh full blob identity checked at13:56:20."
+      }
+    ],
+    "reading_limit": "Root does not inherit any source author/reviewer's broader ancestor or primary reading. No new external primary paper is a CMT input; the classical finite Schur/spectral arguments are reproduced, and fixed critical construction is adopted through the specified complete source proofs."
+  },
+  "frozen_formation_context": {
+    "title": "NI QBT v1, not a required unreviewed mathematical premise",
+    "main": {
+      "blob_sha": "ca614a631e32eec655a2ce7489c341edfc49a31d",
+      "bytes": 16716,
+      "LF": 201,
+      "sha256": "9d2951c3acc5738ba9610b3e129eaa54f9f8d35c0e09a324bb920f114a38ba48"
+    },
+    "metadata": {
+      "blob_sha": "3ef416110900771e27032e259b6ee4d2c312b6a5",
+      "bytes": 16377,
+      "LF": 229,
+      "sha256": "9e9ddb04a1ec4329eb15288307550fce4fe2108e0a9a642824a95239878ea25e"
+    },
+    "actual_root_fetch_utc": "2026-10-09 13:54:26 UTC",
+    "actual_full_pair_read_checkpoint_utc": "2026-10-09 13:56:20 UTC",
+    "status": "Frozen author candidate. Root reconstructed all QBT mathematics and identified a required RUI/CRB credit/scope clarification; its author is handling that separately. CMT does not rely on a future PASS or revision.",
+    "influence": "The operator scale alongside a squared trace was made salient by reading the already frozen QBT. The separation-masked Schur inequality, non-PSD even-cycle bound and diagonal absorption are proved directly in CMT.",
+    "publication": "No assumption that these orphan bodies were already linked in main at CMT formation. Preserve their actual frozen identity and state."
+  },
+  "written_checks": [
+    "CMT1–6: same original full Gaussian and ordered four physical source law; one fixed H_A, no arbitrary-sequence intersection; existing subcubic RUI result credited; RM two visits including all collisions.",
+    "CMT7–10: exact repeated positions separated with D_a<=M_a; off-diagonal near sum is zero when epsilon R<1 and otherwise has no lattice additive error; full original Gaussian tails and truncated bubble retained.",
+    "CMT11–12: n odd makes n+1 color parity even; all-source switching occurs undivided before normalizing; original mark a's physical weight remains after XOR; n+3 and n+1 ordinary repeated Wick only.",
+    "CMT13–16: formal union has two open paths and even alternating cycles; masked matrix entrywise nonnegative and symmetric but not assumed PSD; direct weighted Schur proves op<=lambda, real even spectral powers pay each truncated cycle; all dropped restrictions add only nonnegative terms; total observer count pays lambda^n and at most (n-1)/2 logarithms.",
+    "CMT17–19: same-current deterministic n-tuple union bound with binom(n,2); exact diagonal absorbs on M>Llambda with lambda>=1 and fixed L>=2 binom(n,2); zero mass and r<1 handled; epsilon chosen without any R/L relation.",
+    "CMT20–21: double-root overlap counted twice, tail inequality remains pathwise; nonnegative Tonelli first, choose fixed odd n>p; bounded L and p<=2 covered by old second moment; constants may diverge with p.",
+    "CMT22: actual proper-Q original nominal policy and common stop only; root-origin containment and six incident queried edges pay Gaussian weighted clock, not unweighted lifetime.",
+    "CMT23–25: any genuine same-law bounded record variable U; fixed high moment Holder with exponent below one; true CQT ordinary terminal loss and original denominators; source-adapted fresh spins preserve original upper marginal conditional on record; no current-conditioned-spin identification or probe supremum.",
+    "Limits: fixed physical labels and finite source, true free outer boxes using complete rooted integer records, then fixed full Gaussian source/observer sums dominated by W_R^(n+4); only afterwards vary R in fixed H_A."
+  ],
+  "bounded_dedup": {
+    "actual_current_filename_scan_utc": "2026-10-09 14:06:38 UTC",
+    "terms": "all-order root, separated cycle, subcubic, root moment, root tail in actual /work/ paths",
+    "scope": "The exact current tree returned existing RM/QOM/CRB/RUI and earlier root-tail sources, with no filename matching this candidate's all-order separated-cycle title. This is a bounded filename/navigation check, not a repository-wide or literature novelty certification.",
+    "acknowledged_overlap": "RUI already pays all fixed 2<p<3 and square UI on H_A. This note's n=3 reproduces that range; only general odd n and the explicitly derived consequences are claimed new."
+  },
+  "freeze_protocol": {
+    "state": "Main orphan actually created; metadata prepared and personally read. Pair freeze/readback still pending.",
+    "expected_next_steps": [
+      "Create this exact metadata as a second orphan.",
+      "Fetch both full actual immutable bodies and compare entire strings plus bytes/LF/SHA256 and returned Git blob identities.",
+      "Display and semantically read both complete final strings, recovering any truncation.",
+      "Record actual pair completion separately, then first disclose to the complete nonauthor reviewer."
+    ],
+    "no_future_events_claimed": true
+  },
+  "execution": {
+    "root_own_text_hash_and_git_administration_only": true,
+    "mathematical_programs": 0,
+    "enumeration_or_simulation": 0,
+    "received_helpers_executed": 0,
+    "shell_or_filesystem": 0,
+    "AGENTS2_read": false,
+    "repo_paths_or_refs_modified_by_freeze": false,
+    "identity_helper": {
+      "name": "root97_helper",
+      "bytes": 1898,
+      "LF": 8,
+      "sha256": "729d993be0f891ca91d88906e95ef36128ec4e4b71d64c399f07ef703fe2fe34",
+      "ownership": "Root's own previously written/read text SHA256 helper; not received code.",
+      "Git_blob_identity": "Actual GitHub create/fetch identity; no independent Git SHA1 recalculation claimed."
+    }
+  }
+}

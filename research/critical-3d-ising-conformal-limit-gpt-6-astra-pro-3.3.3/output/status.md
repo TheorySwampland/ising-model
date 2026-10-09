@@ -238,6 +238,16 @@ foundation_audit 作者、transport_review 完整非作者审稿，CK1–18 PASS
 
 CP/KR/CO 作者分别为 new_unit_intake / transport_review / foundation_audit，完整非作者审稿分别为 foundation_audit / new_unit_intake / transport_review，均 PASS、零必改。八冻结包194件、六规范正文保持原字节；[报告](continuation-core-occupation-2026-10-09.md)、[采用审计](../input/core-occupation-source-audit.md)、[清单](../input/core-occupation-source-manifest.json)、[来源包](../input/core-occupation/README.md)和[Gaussian 实际成功回执](../input/core-occupation/gaussian-interface-publication-receipt.json)列明全部范围。P32 guarded fixed-R KL 可积性已经付清，但其所需率与本批无权逆折扣仍未付；原全实唯一非高斯共形极限仍 OPEN。
 
+## 第130批：同一固定尺度族上的任意固定阶 proper-Q 根矩
+
+[CMT](../work/all-order-proper-q-root-moments-from-separated-cycles.md)与[完整非作者审查](../work/review-all-order-proper-q-root-moments-from-separated-cycles.md)按原稿采纳。固定一个 \(A\)，保持 CMT3 的同一 \(\mathcal H_A\)、完整高斯源和原四有序物理标记 \((abxy,\varnothing)\) 电流；每个固定奇数 \(n\ge3\) 有平方尾 \(C_{A,n}\log(eL)^{(n-1)/2}/L^{n-2}\)，因而每个固定实数 \(p\ge1\) 的 \(E_Q[((M_a+M_b)/\lambda_R)^p]\) 一致有界，常数可依赖阶数。
+
+3.3.4 RUI 的二次一致可积性与所有 \(2<p<3\) 是已付前提；本批新增任意奇数观测点的分离偶环算子收缩与路径上精确重复点吸收。分离矩阵可以不是半正定，证明仅用实特征值偶次幂。原高斯加权查询时钟继承所有固定阶矩；每个固定根幂 \(s>0\) 与 \(\alpha\in(0,1)\) 的原 Q 有界终端损失满足 \(E_Q[Z_w^s\ell_J]\le C\delta_R^{1-\alpha}\)，并接到 CQT 的源适配新抽样自旋费用。
+
+唯一新证明作者 root；一名完整非作者审查 PASS，必要修改0/未解决0，作者实际全文接受14:33:19 UTC。审查者的具体先前背景暴露与来源选读范围保留；不增加祖先审查票。四冻结原件完整保留，规范正文仅加精确两行状态说明。原完成 P/Q 历史、逆剩余源、\(\lambda_R\) 级窗口与正原生捕获仍未付款；同一固定族不等于全实尺度，任意塌缩族交集未得。原始非高斯共形极限目标 **OPEN**。
+
+见[第130批报告](continuation-all-order-proper-q-root-moments-2026-10-09.md)、[来源账](../input/all-order-proper-q-root-moments/source-identities.json)及[第129批实际发布收据](../input/publication-batch129.json)。
+
 ## 第129批：保留算子尺度的 proper-Q 谱尾与终端费用
 
 [QBT-v2](../work/operator-sensitive-proper-q-root-tails-and-terminal-transport.md)及[完整非作者审查](../work/review-operator-sensitive-proper-q-root-tails-and-terminal-transport.md)沿用原Q四标记、完整整数根分量和原源。由真实X⁴倾斜着色律中的 ||K||op≤f、Tr K²=B 得两尺度尾 Q(M_a≥u)≤min(1,21exp[−min(u²/B,u/f)/8])；任意同一Q扩展上的0≤U≤1有 E[M_a²U]≤512q[B log(21/q)+f²log²(21/q)]，q=EU。双根平方乘四，物理重复不删。
