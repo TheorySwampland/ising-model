@@ -62,6 +62,12 @@ foundation_audit 作者、transport_review 完整非作者审稿，CK1–18 PASS
 
 CP/KR/CO 作者分别为 new_unit_intake / transport_review / foundation_audit，完整非作者审稿分别为 foundation_audit / new_unit_intake / transport_review，均 PASS、零必改。八冻结包194件、六规范正文保持原字节；[报告](output/continuation-core-occupation-2026-10-09.md)、[采用审计](input/core-occupation-source-audit.md)、[清单](input/core-occupation-source-manifest.json)、[来源包](input/core-occupation/README.md)和[Gaussian 实际成功回执](input/core-occupation/gaussian-interface-publication-receipt.json)列明全部范围。P32 guarded fixed-R KL 可积性已经付清，但其所需率与本批无权逆折扣仍未付；原全实唯一非高斯共形极限仍 OPEN。
 
+## 第111批：完成轨迹几何、单射线费用与真实 pin 混合
+
+[CGP-v2](work/completed-geometry-and-pinned-response-interface.md)与[完整非作者审稿](work/review-completed-geometry-and-pinned-response-interface.md)覆盖 CGP1–15 及全部未编号证明；v1 仅一项有限图支撑定义需明确，v2 已解决，未结必修 0。原终末回答差测度在初始 Lp 与既有正质量条件下保留整条轨迹的固定宏观盒和 O(λ_R) 查询数。ST 指定单射线上界的真实均值至少 c_M R²λ_R，不能支付其充分费用条件；这不是实际协方差费用的下界。
+
+[第111批报告](output/continuation-completed-geometry-2026-10-09.md)保留有限 plus-pin 响应的全部源扇区权、混合协方差及临界限序边界；正自旋终末捕获、Binder 正缺口与完整原始目标仍 OPEN。[来源审计](input/completed-geometry-source-audit.md)、[身份账](input/completed-geometry-intake/source-identities.json)、[六件原稿](input/completed-geometry-intake/frozen-manuscripts.json)和[第110批已发生收据](input/publication-batch110.json)完整保留作者、非作者与 root 的实际范围。
+
 ## 第110批：原 NS 的局部核响应与完整源时钟
 
 [PCC](work/common-prefix-core-response-capture.md)及[完整非作者审稿](work/review-common-prefix-core-response-capture.md)逐式覆盖 PCC1–33，必修 0。完整四源测度包括所有碰撞部分，一阶 Gaussian 查询时钟至多 6d_*λ_R；同一实际 core 中的弱源与 transverse parity 响应在原 P 下共同命中，正概率保留统一初始 Lp 和原缺口趋零条件。晚 h_R 沿用 P39 的原 H/IP-H 与定性 diagonal，未产生显式增长率。
