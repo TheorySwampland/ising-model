@@ -1,0 +1,470 @@
+{
+  "kind": "independent_exact_CR10_CR13_review",
+  "status": "PASS",
+  "inputs": {
+    "work/core-response.md": {
+      "bytes": 28301,
+      "LF": 493,
+      "sha256": "fda0ad7328c485a1cf83a5da4e3b390032f27a3126ad953741fee6b03919262e",
+      "git_blob": "813296a116fce7d68d949466156f074b23bd8854"
+    },
+    "msg/core-response.md": {
+      "bytes": 7704,
+      "LF": 131,
+      "sha256": "357e9ab6c3a8e1b7e07e1bf97313b682d5a19ca685e5ab758337bdb4d74720e0",
+      "git_blob": "684474d7278b7f119eeafb683f48b63cfc1f18ac"
+    },
+    "tools/core-response-crosslink.py": {
+      "bytes": 10237,
+      "LF": 273,
+      "sha256": "b92404019a717f89cee35321bee6a8934f3599f4444378f9afce817d2c90218a",
+      "git_blob": "732edf13c59cf214a6953dc97c739f1a2ea55d9f"
+    },
+    "output/core-response-crosslink.json": {
+      "bytes": 139919,
+      "LF": 8881,
+      "sha256": "9468a57e0147482fc91219a55bb96eb8e7f757118a4fdee778dd3da693e797a3",
+      "git_blob": "36fd8af47d223ad29cebf9b9a9eb4e0fdb471ba7"
+    }
+  },
+  "reviewer_script": {
+    "bytes": 15056,
+    "LF": 374,
+    "sha256": "3bd47c3e541eb7a0ee0a531b4210f39f1174207a7c522093596a9d0c08091a7a",
+    "git_blob": "6187429c3ef4128c0e3c05cf79fc534be2098a60"
+  },
+  "method": {
+    "graph_source_formula": "CR10 complete four-term parity closed form",
+    "arithmetic": "dense formal-t coefficient arrays over integers and Fractions",
+    "s_nodes": [
+      -1,
+      0,
+      1,
+      2
+    ],
+    "s_degree_bound": 3,
+    "identity_argument": "A polynomial in Q[t][s] of degree at most 3 vanishing at four distinct rational s is identically zero.",
+    "author_script_imported_or_executed": false,
+    "edge_subsets_enumerated": 0,
+    "spin_configurations_enumerated": 0,
+    "floating_point_or_parameter_grid_sign_tests": 0
+  },
+  "checks": {
+    "physical_nearest_neighbor_edges": 10,
+    "deleted_cube_edges": [
+      [
+        2,
+        5
+      ],
+      [
+        4,
+        7
+      ]
+    ],
+    "bipartite_and_chord_exchange_reflection": true,
+    "nontrivial_six_source_cases": 13,
+    "printed_CR13_formal_t_identities": 52,
+    "raw_JSON_formal_t_identities": 52,
+    "reduced_JSON_formal_t_identities": 52,
+    "factor_reconstructions": 52,
+    "positive_power_JSON_formal_t_identities": 52,
+    "Bernstein_formal_t_identities": 52,
+    "auxiliary_specialization_factor_identities": 39,
+    "all_printed_P_and_D_coefficients_nonnegative_integers": true,
+    "all_Bernstein_coefficients_nonnegative_exact_rationals": true,
+    "scope": "CR10-CR13 polynomial and geometric certificate only; analytic lifting, tilt, common-edge factor and original-scale arguments reviewed separately in prose.",
+    "not_machine_checked": "Redundant human-readable expression strings in author JSON; coefficient lists and all numeric certificate structures were checked."
+  },
+  "cases": [
+    {
+      "omitted": [
+        3,
+        7
+      ],
+      "source": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6
+      ],
+      "response_endpoint_overlap": 1,
+      "factor": {
+        "content": 2,
+        "power_t": 4,
+        "power_s": 0,
+        "power_1_minus_t": 2,
+        "power_1_plus_t": 2
+      },
+      "reduced_degree_t": 12,
+      "maximum_observed_formal_t_degree": 20,
+      "bernstein_degrees": [
+        12,
+        3
+      ],
+      "minimum_bernstein_coefficient": "0",
+      "status": "exact_identity_and_both_positive_certificates_PASS"
+    },
+    {
+      "omitted": [
+        3,
+        6
+      ],
+      "source": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        7
+      ],
+      "response_endpoint_overlap": 1,
+      "factor": {
+        "content": 2,
+        "power_t": 4,
+        "power_s": 0,
+        "power_1_minus_t": 2,
+        "power_1_plus_t": 2
+      },
+      "reduced_degree_t": 12,
+      "maximum_observed_formal_t_degree": 20,
+      "bernstein_degrees": [
+        12,
+        3
+      ],
+      "minimum_bernstein_coefficient": "1",
+      "status": "exact_identity_and_both_positive_certificates_PASS"
+    },
+    {
+      "omitted": [
+        3,
+        5
+      ],
+      "source": [
+        0,
+        1,
+        2,
+        4,
+        6,
+        7
+      ],
+      "response_endpoint_overlap": 1,
+      "factor": {
+        "content": 4,
+        "power_t": 4,
+        "power_s": 0,
+        "power_1_minus_t": 2,
+        "power_1_plus_t": 2
+      },
+      "reduced_degree_t": 12,
+      "maximum_observed_formal_t_degree": 20,
+      "bernstein_degrees": [
+        12,
+        3
+      ],
+      "minimum_bernstein_coefficient": "0",
+      "status": "exact_identity_and_both_positive_certificates_PASS"
+    },
+    {
+      "omitted": [
+        3,
+        4
+      ],
+      "source": [
+        0,
+        1,
+        2,
+        5,
+        6,
+        7
+      ],
+      "response_endpoint_overlap": 1,
+      "factor": {
+        "content": 2,
+        "power_t": 4,
+        "power_s": 0,
+        "power_1_minus_t": 2,
+        "power_1_plus_t": 2
+      },
+      "reduced_degree_t": 12,
+      "maximum_observed_formal_t_degree": 20,
+      "bernstein_degrees": [
+        12,
+        3
+      ],
+      "minimum_bernstein_coefficient": "1",
+      "status": "exact_identity_and_both_positive_certificates_PASS"
+    },
+    {
+      "omitted": [
+        2,
+        3
+      ],
+      "source": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "response_endpoint_overlap": 1,
+      "factor": {
+        "content": 2,
+        "power_t": 4,
+        "power_s": 0,
+        "power_1_minus_t": 2,
+        "power_1_plus_t": 2
+      },
+      "reduced_degree_t": 12,
+      "maximum_observed_formal_t_degree": 20,
+      "bernstein_degrees": [
+        12,
+        3
+      ],
+      "minimum_bernstein_coefficient": "1",
+      "status": "exact_identity_and_both_positive_certificates_PASS"
+    },
+    {
+      "omitted": [
+        1,
+        3
+      ],
+      "source": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "response_endpoint_overlap": 1,
+      "factor": {
+        "content": 2,
+        "power_t": 4,
+        "power_s": 0,
+        "power_1_minus_t": 2,
+        "power_1_plus_t": 2
+      },
+      "reduced_degree_t": 12,
+      "maximum_observed_formal_t_degree": 20,
+      "bernstein_degrees": [
+        12,
+        3
+      ],
+      "minimum_bernstein_coefficient": "0",
+      "status": "exact_identity_and_both_positive_certificates_PASS"
+    },
+    {
+      "omitted": [
+        0,
+        7
+      ],
+      "source": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "response_endpoint_overlap": 1,
+      "factor": {
+        "content": 2,
+        "power_t": 3,
+        "power_s": 0,
+        "power_1_minus_t": 2,
+        "power_1_plus_t": 2
+      },
+      "reduced_degree_t": 14,
+      "maximum_observed_formal_t_degree": 21,
+      "bernstein_degrees": [
+        14,
+        2
+      ],
+      "minimum_bernstein_coefficient": "0",
+      "status": "exact_identity_and_both_positive_certificates_PASS"
+    },
+    {
+      "omitted": [
+        0,
+        6
+      ],
+      "source": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "response_endpoint_overlap": 1,
+      "factor": {
+        "content": 4,
+        "power_t": 4,
+        "power_s": 0,
+        "power_1_minus_t": 2,
+        "power_1_plus_t": 2
+      },
+      "reduced_degree_t": 12,
+      "maximum_observed_formal_t_degree": 20,
+      "bernstein_degrees": [
+        12,
+        2
+      ],
+      "minimum_bernstein_coefficient": "0",
+      "status": "exact_identity_and_both_positive_certificates_PASS"
+    },
+    {
+      "omitted": [
+        0,
+        5
+      ],
+      "source": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "response_endpoint_overlap": 1,
+      "factor": {
+        "content": 2,
+        "power_t": 3,
+        "power_s": 0,
+        "power_1_minus_t": 2,
+        "power_1_plus_t": 2
+      },
+      "reduced_degree_t": 14,
+      "maximum_observed_formal_t_degree": 21,
+      "bernstein_degrees": [
+        14,
+        3
+      ],
+      "minimum_bernstein_coefficient": "0",
+      "status": "exact_identity_and_both_positive_certificates_PASS"
+    },
+    {
+      "omitted": [
+        0,
+        4
+      ],
+      "source": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      "response_endpoint_overlap": 1,
+      "factor": {
+        "content": 2,
+        "power_t": 4,
+        "power_s": 0,
+        "power_1_minus_t": 2,
+        "power_1_plus_t": 2
+      },
+      "reduced_degree_t": 12,
+      "maximum_observed_formal_t_degree": 20,
+      "bernstein_degrees": [
+        12,
+        3
+      ],
+      "minimum_bernstein_coefficient": "0",
+      "status": "exact_identity_and_both_positive_certificates_PASS"
+    },
+    {
+      "omitted": [
+        0,
+        3
+      ],
+      "source": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "response_endpoint_overlap": 0,
+      "factor": {
+        "content": 2,
+        "power_t": 4,
+        "power_s": 0,
+        "power_1_minus_t": 2,
+        "power_1_plus_t": 2
+      },
+      "reduced_degree_t": 12,
+      "maximum_observed_formal_t_degree": 20,
+      "bernstein_degrees": [
+        12,
+        3
+      ],
+      "minimum_bernstein_coefficient": "0",
+      "status": "exact_identity_and_both_positive_certificates_PASS"
+    },
+    {
+      "omitted": [
+        0,
+        2
+      ],
+      "source": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "response_endpoint_overlap": 1,
+      "factor": {
+        "content": 2,
+        "power_t": 3,
+        "power_s": 0,
+        "power_1_minus_t": 2,
+        "power_1_plus_t": 2
+      },
+      "reduced_degree_t": 14,
+      "maximum_observed_formal_t_degree": 21,
+      "bernstein_degrees": [
+        14,
+        3
+      ],
+      "minimum_bernstein_coefficient": "0",
+      "status": "exact_identity_and_both_positive_certificates_PASS"
+    },
+    {
+      "omitted": [
+        0,
+        1
+      ],
+      "source": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "response_endpoint_overlap": 1,
+      "factor": {
+        "content": 2,
+        "power_t": 4,
+        "power_s": 0,
+        "power_1_minus_t": 2,
+        "power_1_plus_t": 2
+      },
+      "reduced_degree_t": 12,
+      "maximum_observed_formal_t_degree": 20,
+      "bernstein_degrees": [
+        12,
+        3
+      ],
+      "minimum_bernstein_coefficient": "1",
+      "status": "exact_identity_and_both_positive_certificates_PASS"
+    }
+  ]
+}

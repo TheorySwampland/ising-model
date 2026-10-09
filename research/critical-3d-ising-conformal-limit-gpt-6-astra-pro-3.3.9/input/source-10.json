@@ -1,0 +1,740 @@
+{
+  "unit": "Ising 3.3.9",
+  "repository": "https://github.com/ACACIA0047/ising-model",
+  "branch": "main",
+  "unit_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9",
+  "batch": 10,
+  "research_date_utc": "2026-10-09",
+  "status": "Final source index: all four designated complete nonauthor mathematical reviews are PASS and bind their frozen author artifacts. The batch-scope review is recorded separately by path; the actual later publication parent and receipt remain separate.",
+  "previous_own_publication": "98a59e3897681b1ced19ed2774e80101885e71e9",
+  "initial_readonly_head": "1b13e762a9e22e6ad3301324844fcd07a5fa73c1",
+  "initial_commit_tree": "ac9d076770beddffa8369801f953b3b5f97bbc75",
+  "preassembly_readonly_head": "399c3ff0ed6749a2be6c0d6bb8cd93b88fb415fa",
+  "preassembly_commit_tree": "283ff39e8690c0d61ec0455054208c90baa3a49b",
+  "original_inputs": [
+    {
+      "path": "ENTRY.md",
+      "bytes": 5905,
+      "lines": 67,
+      "sha256": "3aa0e08aa216d7a380e05b1222dd7e20c742b3cf318e83fcb1edb48d8e5f8ab5",
+      "blob_sha": "8f3e0c438be4ef4963542abbe0f5c38c6df8a8f9",
+      "read_scope": "Completely reread by root, cycle_scale, multi_terminal and patch_response at the batch intake; unchanged full problem, not replaced by a later summary."
+    },
+    {
+      "path": "input/problem.md",
+      "bytes": 2354,
+      "lines": 18,
+      "sha256": "331b5e45222299eabc7162dc4603c882bae5ebcbda9097b5e1d1ba71caa91634",
+      "blob_sha": "30a1064c0386821a8a3653fa52eb0e8791b92a76",
+      "read_scope": "Completely reread by root, cycle_scale, multi_terminal and patch_response at the batch intake; unchanged full problem, not replaced by a later summary."
+    },
+    {
+      "path": "input/README.md",
+      "bytes": 2496,
+      "lines": 23,
+      "sha256": "f894a8ef63fc2cf26f1d469f4daa3a2276bfa63571f2b41d31eb212a75e6db71",
+      "blob_sha": "69e53a77f359b2027ca5153d3973fc1c6820a008",
+      "read_scope": "Completely reread by root, cycle_scale, multi_terminal and patch_response at the batch intake; unchanged full problem, not replaced by a later summary."
+    }
+  ],
+  "repository_instruction": {
+    "path": "AGENTS.md",
+    "blob_sha": "a25aef365903faa0f4faed1f8b6255385620b25d",
+    "read_scope": "Completely reread by all four authors; exploratory work did not read AGENTS2. Python uses uv run."
+  },
+  "baseline": {
+    "own_subtree": "fc8662f1d7b96ddbe3e835f85400ffa8efd1cc29",
+    "file_count": 174,
+    "initial_local_matches": {
+      "expected": 174,
+      "actual": 174,
+      "missing": 0,
+      "extra": 0,
+      "changed": 0
+    },
+    "preservation": "Existing manuscripts frozen; no earlier mathematical record is overwritten. The old magnetic-scale.md remains separate from the new magnetic-scale-10.md."
+  },
+  "remote_comparison": {
+    "initial": {
+      "head": "1b13e762a9e22e6ad3301324844fcd07a5fa73c1",
+      "entries": 11514,
+      "truncated": false,
+      "changed_blobs_from_previous_publication": 991,
+      "removed": 0,
+      "own_changed": 0,
+      "peer_changed_path_counts": {
+        "3.3.2": 45,
+        "3.3.3": 746,
+        "3.3.4": 81,
+        "3.3.5": 23,
+        "3.3.6": 48,
+        "3.3.7": 27,
+        "3.3.8": 21
+      },
+      "listed_peer_count_subtotal": 991,
+      "count_scope": "The complete two-tree comparison gives 965 added and 26 modified non-tree paths, 991 in total, matching all seven listed peer-unit counts. Tree-entry changes are recorded separately and are not leaf changes.",
+      "added_leaves": 965,
+      "modified_leaves": 26,
+      "previous_recursive_entries": 10427,
+      "added_tree_entries": 122,
+      "modified_tree_entries": 38
+    },
+    "preassembly": {
+      "head": "399c3ff0ed6749a2be6c0d6bb8cd93b88fb415fa",
+      "root_tree": "283ff39e8690c0d61ec0455054208c90baa3a49b",
+      "entries": 11940,
+      "truncated": false,
+      "added_leaves_from_initial": 370,
+      "modified_leaves_from_initial": 22,
+      "changed_blobs_from_initial": 392,
+      "removed": 0,
+      "own_changed": 0,
+      "own_subtree": "fc8662f1d7b96ddbe3e835f85400ffa8efd1cc29",
+      "changed_directory_counts": {
+        "gpt-6-astra-pro-3.3.2": 15,
+        "gpt-6-astra-pro-3.3.3": 299,
+        "gpt-6-astra-pro-3.3.4": 51,
+        "gpt-6-astra-pro-3.3.5": 13,
+        "gpt-6-astra-pro": 14
+      },
+      "reader": "root",
+      "read_scope": "Complete recursive metadata and leaf comparison only; no new mathematical adoption from this later checkpoint. No ownership or mathematical status inferred for the unnumbered directory.",
+      "interval_scope": "This 392-path interval is intake to preassembly. It must not be blindly added to the prior 991-path interval because a path may change in both.",
+      "publication_scope": "A later compare-and-swap parent and complete publication tree are recorded in the actual publication receipt, not retroactively inferred or frozen here."
+    },
+    "scope": "Complete metadata inventory only. The 991 changed non-tree paths are not 991 read or verified manuscripts. Only the individually named reader/scope records below count as actual reading.",
+    "metadata_erratum": {
+      "initial_transcription": 1091,
+      "corrected_non_tree_total": 991,
+      "discovery": "The source-index assembler noticed that the seven displayed peer counts sum to 991. Root recomputed the complete original and new trees and confirmed the saved leaf-difference list.",
+      "resolution": "965 added leaves plus 26 modified leaves, zero removed leaves; separately 122 added tree entries and 38 modified tree entries. There are no unexplained 100 leaf paths. No mathematical conclusion or actual source-reading claim changed.",
+      "record": "msg/intake-10.md"
+    }
+  },
+  "intake": {
+    "path": "msg/intake-10.md",
+    "bytes": 6431,
+    "lines": 51,
+    "sha256": "62f1a0ad1fe382fc8cafddf772970352f6c707696457f8fdd94a1502da57bcd3",
+    "blob_sha": "140bd3554f640e82f08204cce2c8516743fe7708"
+  },
+  "inherited_inputs": [
+    {
+      "path": "work/radial-source.md",
+      "bytes": 17585,
+      "lines": 350,
+      "sha256": "5cb66b1cbef2b2ab89afe8c8ae37f8bae2c371c54d4cf85cc9a4b9121a765eea",
+      "blob_sha": "c6ef89e45d61e6128df3100fa21e0e5cd4a1a0c7",
+      "readings": [
+        {
+          "reader": "root",
+          "read_scope": "Previously authored and reviewed finite conditional-radius interface reused; signed matrices, conditional mean/variance and source comparison RS9--RS14."
+        },
+        {
+          "reader": "multi_terminal",
+          "read_scope": "Fresh rereading through LF315, including Sections 1--4 and RS23--RS24; also the complete prior 109-LF independent review by patch_response."
+        }
+      ],
+      "adoption_scope": "Finite signed conditional-matrix radial bounds and original source convention. Global sign-law oscillation RS18--RS22 is not a premise of the new local RLC argument."
+    },
+    {
+      "path": "work/collective-clock-response.md",
+      "bytes": 27782,
+      "lines": 369,
+      "sha256": "b2b222a36d7e61dab2ed87d708f95ca14ba74153f1b0eedb69e2818f31ec0132",
+      "blob_sha": "5eedf3a01c38ba8874eb444f7c01d0ac08c59212",
+      "readings": [
+        {
+          "reader": "multi_terminal",
+          "read_scope": "Complete 369-LF manuscript and its existing root review reread for PC."
+        }
+      ],
+      "adoption_scope": "Actual fixed one-port branch decomposition and source allocation; PC pays the entire branch-curvature term left in CCR9."
+    },
+    {
+      "path": "work/multi-terminal.md",
+      "bytes": 30949,
+      "lines": 574,
+      "sha256": "190f1bfba97e63922ae7497ae11d8cc37f2f226f35f9c1df1bcc8db3ddfe9143",
+      "blob_sha": "67c33dbc74fcf4fdf59bf28889da452f4acd08ba",
+      "readings": [
+        {
+          "reader": "multi_terminal",
+          "read_scope": "MT29--MT31 and their full all-vertex convolution proof reread for PC."
+        },
+        {
+          "reader": "cycle_scale",
+          "read_scope": "Previously reviewed full-space source-potential interface used for CR; no fresh primary proof reading claimed."
+        }
+      ],
+      "adoption_scope": "Original source-potential upper bound with the source in all of space, rather than only source vertices."
+    },
+    {
+      "path": "work/fourth-order-transfer.md",
+      "bytes": 20655,
+      "lines": 338,
+      "sha256": "16f888d44a4ec51051a26023d718e316aa5cf314a84eb2cbf36db7db230459fe",
+      "blob_sha": "5e5d14ee6522234b961963cb57208abb2dd8a45a",
+      "readings": [
+        {
+          "reader": "multi_terminal",
+          "read_scope": "Sections 1--2 reread for PC."
+        },
+        {
+          "reader": "cycle_scale",
+          "read_scope": "Previously reviewed finite fourth-order coupling interface used in CR; no new source or primary review claimed."
+        }
+      ],
+      "adoption_scope": "Finite two/four-source energy covariance interface and 0 <= fourth increment <= 6 times normalized variance increment."
+    },
+    {
+      "path": "work/real-response.md",
+      "bytes": 18411,
+      "lines": 362,
+      "sha256": "a253a6fcedd029ec83259942d397feaa53fd5584b2ce21432f3b19465586b0b8",
+      "blob_sha": "11da5317724ca6acf22f66e39651bbfabae14733",
+      "readings": [
+        {
+          "reader": "patch_response",
+          "read_scope": "Complete fresh rereading for MS10."
+        }
+      ],
+      "adoption_scope": "Old all-real Jensen magnetic lower response and the finite weighted Lee--Yang product; credited as inherited identities rather than new results."
+    },
+    {
+      "path": "work/magnetic-scale.md",
+      "bytes": 9647,
+      "lines": 216,
+      "sha256": "9bae62b5c869115732bcb8f5a3746b87d127b05913b95d12783b03a1cf0fa818",
+      "blob_sha": "2840ecb199fa9f0b4e8c5d84b4e55bf4c5f85095",
+      "readings": [
+        {
+          "reader": "patch_response",
+          "read_scope": "Complete fresh rereading for MS10."
+        }
+      ],
+      "adoption_scope": "Existing source scales and qualitative crossing predecessor; the file is preserved and not replaced by magnetic-scale-10.md."
+    },
+    {
+      "path": "work/six-source-response.md",
+      "bytes": 26023,
+      "lines": 416,
+      "sha256": "6b0882b188b04de8363a0551e0a1031d29a34d1606cc251a3e367caaee0ffdf8",
+      "blob_sha": "21eef4243721a455933591a0d37cbc00df896a25",
+      "readings": [
+        {
+          "reader": "cycle_scale",
+          "read_scope": "Previously reviewed SR4--SR6 prospective-edge and common-factor interface used; frozen SR unchanged."
+        }
+      ],
+      "adoption_scope": "Prior finite all-even subclasses and common edge-removal normalization; patch_response attribution for the earlier communicated factor retained."
+    },
+    {
+      "path": "work/two-port-response.md",
+      "bytes": 15813,
+      "lines": 307,
+      "sha256": "cd96cd6e4b370708db39a1d43361e95d64f9c73a846732b65efe2f1af71ae876",
+      "blob_sha": "cdb5baf7bffe6382aed0c4166f8259bc7fb649fc",
+      "readings": [
+        {
+          "reader": "cycle_scale",
+          "read_scope": "Prior authored and independently reviewed two-port result used to define the failed conditional-independence extension, not automatically applied after the genuine cross-edge."
+        }
+      ],
+      "adoption_scope": "The new crossed-cube proof requires its own exact certificate."
+    },
+    {
+      "path": "work/edge-field.md",
+      "bytes": 11189,
+      "lines": 191,
+      "sha256": "3c7fdb5101354710a388c1440b42c3ecd369efb851172981f79e06e431520778",
+      "blob_sha": "b4b1e0956b60646aed0f47db55acbccfb04afa96",
+      "readings": [
+        {
+          "reader": "cycle_scale",
+          "read_scope": "Previously reviewed at-most-five-source support and full source-denominator interface reused."
+        }
+      ],
+      "adoption_scope": "Existing small physical-source-support finite theorem; no unsupported general EF13 assumption."
+    }
+  ],
+  "peer_sources": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch15-spatial-magnetic-response.md",
+      "ref": "1b13e762a9e22e6ad3301324844fcd07a5fa73c1",
+      "blob_sha": "656b67288e43c8fc86d6941276f735e669c8e25b",
+      "reader": "patch_response",
+      "read_scope": "Complete 398-LF body, including finite weighted Lee--Yang proof MR8, actual magnetic response MR9--MR14 and qualitative amplification MR19--MR23.",
+      "adoption_scope": "Credit for the homogeneous-field route and qualitative delta/q amplification. MS10 reconstructs its required finite identities and strengthens the application using the actual inverse magnetic crossing. No unproved original-scale positive amplitude is adopted.",
+      "bytes": 24531,
+      "lines": 398
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/query-zero-batch-09.md",
+      "ref": "1b13e762a9e22e6ad3301324844fcd07a5fa73c1",
+      "blob_sha": "044bf913d7da7efe31a1dfdc7714e93795da2da9",
+      "reader": "patch_response",
+      "read_scope": "Complete 451-LF body, including bounded-query conclusions, inverse-zero mass at zero, and Poisson failure scope.",
+      "adoption_scope": "Scope comparison only. No QZ lemma is needed in MS10 and no original magnetic input is supplied.",
+      "bytes": 18718,
+      "lines": 451
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/pressure-mellin-flow-batch-06.md",
+      "ref": "1b13e762a9e22e6ad3301324844fcd07a5fa73c1",
+      "blob_sha": "77c831bb8a33bcf4a4d6a37f3a83c39eb78daa0e",
+      "reader": "patch_response",
+      "read_scope": "Targeted complete Sections 3, 5 and 7: PL13--PL19, PL27--PL29 and PL33--PL38, including their displayed proofs. Sections 2 and 4 were not read in this batch.",
+      "adoption_scope": "The finite Mellin identity is prior work, with PL parameter replaced by 2 minus the MS10 moment parameter. The new contribution is its application to the full weighted actual zero spectrum using m_c. No center-order or thermodynamic lemma from unread sections is adopted.",
+      "bytes": 31326,
+      "lines": 773,
+      "existing_review": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-pressure-mellin-flow-batch-06.md",
+        "blob_sha": "e2577dd129dbcb05cd4411f4b9678541e0b80685",
+        "read_scope": "Located by parent metadata only; not read or counted as a new review vote by the MS10 author."
+      }
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/radial-phase.md",
+      "ref": "1b13e762a9e22e6ad3301324844fcd07a5fa73c1",
+      "blob_sha": "f32b8eb45ab8e253c9229f15a6eac0782b6c4221",
+      "reader": "root",
+      "read_scope": "Complete 42,063-byte manuscript read sequentially after the initial display truncation was repaired.",
+      "adoption_scope": "Proof and scope comparison for RLC: RP41/RP43 are fixed-cylinder hard-limit statements and RP45 retains an unpaid stability step. Not a designated nonauthor review of RP. RLC does not adopt its phase, GC, RE, FSS or Wells ancestors as premises.",
+      "bytes": 42063
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/positive-pin-native-root-law-batch32.md",
+      "ref": "1b13e762a9e22e6ad3301324844fcd07a5fa73c1",
+      "blob_sha": "f55948285b9d7fb6a81a44286c1e596763a02534",
+      "reader": "multi_terminal",
+      "read_scope": "Complete 235-LF body. Actual root-density and positive-pinning measures were distinguished.",
+      "adoption_scope": "Scope comparison for PC only: PN root density T_x/F_x differs from the unchanged actual pinned FK law, and the reverse density has a signed-response cost. No positive average is assumed.",
+      "bytes": 21391,
+      "lines": 235,
+      "sha256": "07f7f11063e5ceb962ee2c4088ea374d5b7fbb37aa4607b08314ef8a15f338c0"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/positive-pin-ghs-existing-scope-batch32.md",
+      "ref": "1b13e762a9e22e6ad3301324844fcd07a5fa73c1",
+      "blob_sha": "c5006e1a6b8233ba3c421ae549727f2d6ee1cea0",
+      "reader": "multi_terminal",
+      "read_scope": "Complete 103-LF body, including the actual positive-pin GHS identity and repeated source labels.",
+      "adoption_scope": "Prior attribution and finite scope check for PC; not an independent positive source-average input.",
+      "bytes": 11423,
+      "lines": 103,
+      "sha256": "abf154d8a273ac71569b0c60c05b137c2e1d5f91a0d127483be8410a82fbbf6f"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/positive-pin-deletion-loss-batch33.md",
+      "ref": "1b13e762a9e22e6ad3301324844fcd07a5fa73c1",
+      "blob_sha": "67dbf5bb08c8f1d19bfa6acbc07e938842478168",
+      "reader": "multi_terminal",
+      "read_scope": "Complete 285-LF body, checking the original target-pair-independent event, actual exterior-vacuum cost and deletion normalization.",
+      "adoption_scope": "Scope comparison only: actual event/deletion cost remains V/W^2. Its infinite-current/FK completion and F/ST/SCC/ADS ancestors are not newly verified or used as PC premises.",
+      "bytes": 25457,
+      "lines": 285,
+      "sha256": "f0b70e98927889ea15db2255fcf18dbd65e1f4ecbf2aba9b2805a64745fbec8c"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-positive-pin-deletion-loss-batch33.md",
+      "resource_url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/6461bfe6ab8f8871e189649a38962686ab8f0815",
+      "ref": "1b13e762a9e22e6ad3301324844fcd07a5fa73c1",
+      "blob_sha": "6461bfe6ab8f8871e189649a38962686ab8f0815",
+      "bytes": 27120,
+      "lines": 266,
+      "sha256": "75890377856de94c7baa0c867476d907daf0e7add106c20578b92bb1cc572b09",
+      "reader": "multi_terminal",
+      "read_scope": "Complete existing 266-LF PD review, fetched by exact blob by multi_terminal.",
+      "adoption_scope": "Existing review read for precise scope; no new vote on PD or on its unread ancestors.",
+      "path_resolution": {
+        "reader": "root",
+        "scope": "Exact blob-to-path match in the complete intake tree at 1b13e762a9e22e6ad3301324844fcd07a5fa73c1; metadata naming only, not an additional full-text reading or review vote."
+      }
+    }
+  ],
+  "located_but_unread": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/gaussian-wells.md",
+      "ref": "1b13e762a9e22e6ad3301324844fcd07a5fa73c1",
+      "blob_sha": "7c07936884c3886826403f28cd5f2f535b5981fd",
+      "read_scope": "Located candidate only; not read or adopted by this branch."
+    },
+    {
+      "scope": "Peer 3.3.4 F/ST/SCC/ADS ancestry and peer 3.3.7 GC/RE/FSS/Wells ancestry",
+      "read_scope": "No new complete primary or ancestor reading is claimed. A reader of a descendant or prior review does not inherit its authors’ reading."
+    }
+  ],
+  "new_primary_reading": [
+    {
+      "id": "ADCS-author-PDF",
+      "authors": [
+        "Michael Aizenman",
+        "Hugo Duminil-Copin",
+        "Vladas Sidoravicius"
+      ],
+      "title": "Random Currents and Continuity of Ising Model’s Spontaneous Magnetization",
+      "publication": "Communications in Mathematical Physics 334 (2015), 719--742; arXiv:1311.1937",
+      "url": "https://www.unige.ch/~duminil/publi/Ising3d.pdf",
+      "version": "Retrieved author PDF dated February 20, 2014, 33 pages.",
+      "readers": [
+        {
+          "reader": "patch_response",
+          "read_scope": "Introductory field and interaction definitions including (1.3), Theorem 1.2, reflection-positive nearest-neighbor applicability and Corollaries 1.4--1.5 through PDF page 9. Not a complete rereading of the 33-page proof."
+        }
+      ],
+      "adoption_scope": "Established continuity m_c(h) -> 0 for the original nearest-neighbor critical three-dimensional Ising state; exponent field h equals beta_c times the Hamiltonian field. No quantitative power or magnetic equation of state is adopted.",
+      "proof_status": "New targeted primary statement and scope check; the full historical random-current proof is not claimed to have been newly audited."
+    },
+    {
+      "id": "ADCS-arxiv-v3",
+      "authors": [
+        "Michael Aizenman",
+        "Hugo Duminil-Copin",
+        "Vladas Sidoravicius"
+      ],
+      "title": "Random Currents and Continuity of Ising Model’s Spontaneous Magnetization",
+      "url": "https://arxiv.org/pdf/1311.1937v3",
+      "version": "arXiv v3, June 29, 2014; 33 pages.",
+      "readers": [
+        {
+          "reader": "root",
+          "read_scope": "Definitions (1.1)--(1.4), C1--C4, Theorem 1.2, Corollaries 1.4--1.5 and adjacent nearest-neighbor applicability discussion."
+        },
+        {
+          "reader": "multi_terminal",
+          "read_scope": "Independently opened and read definitions (1.1)--(1.4), C1--C4, Theorem 1.2, Corollaries 1.4--1.5 and adjacent nearest-neighbor applicability discussion for the RLC review."
+        }
+      ],
+      "adoption_scope": "At beta_c in the stated three-dimensional nearest-neighbor case, lim_{h downarrow 0} m_c(h) = m_c^+(0) = 0. This is the limit as the positive exponent field tends to zero, not zero magnetization at a fixed positive field. RLC keeps the Hamiltonian-to-exponent field conversion explicit.",
+      "proof_status": "Two targeted primary scope readings, not two complete reviews of the historical 33-page proof; no rate is supplied."
+    },
+    {
+      "id": "Camia-ElDakkak-Peccati-2025",
+      "authors": [
+        "Federico Camia",
+        "Omar El Dakkak",
+        "Giovanni Peccati"
+      ],
+      "title": "Power-law correction in the probability density function of the critical Ising magnetization",
+      "publication": "Mathematical Physics, Analysis and Geometry 28, article 22 (2025); published August 6, 2025",
+      "doi": "10.1007/s11040-025-09517-z",
+      "url": "https://link.springer.com/article/10.1007/s11040-025-09517-z",
+      "readers": [
+        {
+          "reader": "patch_response",
+          "read_scope": "Metadata, abstract and introductory scope; all of Sections 5 and 6; beginning of Section 7 through the magnetic bounds and statement of Lemma 7.1."
+        }
+      ],
+      "adoption_scope": "No theorem used as an original three-dimensional input. Section 5 concerns periodic two-dimensional consequences under Hypothesis H; Section 6 is conditional high-dimensional scope.",
+      "correction": "An early progress message incorrectly named Camia--Jiang--Newman. The actual original author list was checked and corrected to Camia--El Dakkak--Peccati before the frozen handoff. No result is attributed to the erroneous list."
+    },
+    {
+      "id": "Hutchcroft-2020",
+      "authors": [
+        "Tom Hutchcroft"
+      ],
+      "title": "Continuity of the Ising phase transition on nonamenable groups",
+      "url": "https://arxiv.org/pdf/2007.15625",
+      "version": "arXiv:2007.15625v1, July 30, 2020; 61-page PDF.",
+      "readers": [
+        {
+          "reader": "patch_response",
+          "read_scope": "Introduction, weighted-graph and field definitions, Theorems 1.3--1.4 and adjacent comparison with the amenable case; not the full proofs."
+        }
+      ],
+      "adoption_scope": "The quantitative magnetic bound requires connected transitive unimodular nonamenable weighted graphs. Z^3 is amenable, so it is not adopted here."
+    },
+    {
+      "id": "DuminilCopin-Tassion-sharpness",
+      "url": "https://arxiv.org/abs/1502.03050",
+      "readers": [
+        {
+          "reader": "patch_response",
+          "read_scope": "Metadata only."
+        }
+      ],
+      "adoption_scope": "No critical magnetic upper inequality or other theorem adopted."
+    }
+  ],
+  "source_reading_boundary": [
+    "GKS/GHS, Lee--Yang finite products and the finite BL/conditional-radius framework are inherited established interfaces. This batch does not claim new full primary proof audits of each classical ancestor.",
+    "No fresh re-reading of the old Newman normalization, AF1986 or BCS chain was performed without new evidence. Search metadata or a title is not an adopted theorem.",
+    "The search outcomes record actual acquired scopes, not a claim that no stronger original three-dimensional magnetic estimate exists anywhere."
+  ],
+  "manuscripts": [
+    {
+      "path": "work/radial-local-comparison.md",
+      "bytes": 23499,
+      "lines": 393,
+      "sha256": "918e41bad4973fb9f414dbeb9be67282fd32dfe3ffca5b80ccd579600e68a5df",
+      "blob_sha": "a784e0ef34451e4958d5cd46dd85d67bd337a9b6",
+      "author": "root",
+      "reviewer": "multi_terminal",
+      "scope": "RLC1--RLC20: signed local conditional odds and actual ferromagnetic Ising heat-bath bracketing; source-dependent actual small-field control with no outer-volume cost; all-real-T exponential moments, entire and actual-response windows, finite-list signed-source extension, and restricted zero-exterior thermodynamic limits. No original amplitude or auxiliary Lee--Yang property.",
+      "handoff": {
+        "path": "msg/radial-local-comparison.md",
+        "bytes": 12396,
+        "lines": 155,
+        "sha256": "6a4d33e2bfca856d6e3d1dbc68c741f8d645c70478082c5bd6318f640c5af067",
+        "blob_sha": "7500b2dcc2e5ef9525926304f21a124f20896ba3"
+      },
+      "verdict": "PASS",
+      "review_status": "Completed designated complete nonauthor review; binds final author bytes.",
+      "review": {
+        "path": "msg/review-radial-local-comparison.md",
+        "bytes": 23175,
+        "lines": 260,
+        "sha256": "505726bc0df66234577c7bd12e7ee5f8e8d83c687b961e573d6dd819cd5d3f8e",
+        "blob_sha": "d70156aa65354bd3d2a2b05afe57cff1623ad8cc"
+      }
+    },
+    {
+      "path": "work/pinned-curvature.md",
+      "bytes": 28142,
+      "lines": 378,
+      "sha256": "3c271bb8ccfa01ebc5bf9195ca2e789f9543ff536d0566d883bb753127964b0b",
+      "blob_sha": "a3882433170458bad7f7f5c117c96968dea6333e",
+      "author": "multi_terminal",
+      "reviewer": "root",
+      "scope": "PC1--PC19: the complete fixed one-port branch-curvature correction, sharp constant-two variance allocation and original-normalized O(chi/N^3) upper bound; extension with a stated source-pair reuse budget. This closes the fixed-allocation correction route, not the full Ising fourth amplitude or every pinning mechanism.",
+      "handoff": {
+        "path": "msg/pinned-curvature.md",
+        "bytes": 11433,
+        "lines": 180,
+        "sha256": "eb7d18962c7e77b7de1129f69cae6023824ef8d2b5bffc737dd08c295057fa2c",
+        "blob_sha": "04ca1febcd2f75e6958addcc31596ca5f5aa4500"
+      },
+      "verdict": "PASS",
+      "review_status": "Completed designated complete nonauthor review; binds final author bytes.",
+      "review": {
+        "path": "msg/review-pinned-curvature.md",
+        "bytes": 12111,
+        "lines": 160,
+        "sha256": "68937c3da8560fc08a96bbf22f99f649cd659cf317d269cfc246fc8f1fc61036",
+        "blob_sha": "9a412bc9349c2848988b4163fed57b4b5ce1e8fc"
+      }
+    },
+    {
+      "path": "work/core-response.md",
+      "bytes": 28301,
+      "lines": 493,
+      "sha256": "fda0ad7328c485a1cf83a5da4e3b390032f27a3126ad953741fee6b03919262e",
+      "blob_sha": "813296a116fce7d68d949466156f074b23bd8854",
+      "author": "cycle_scale",
+      "reviewer": "multi_terminal",
+      "scope": "CR-A/CR-B: arbitrary single-root source-block lifting and at most five physical source ports on an arbitrary core. CR-C: exact all-parameter crossed-cube all-even EF13 certificate with equal cycle transmissions and two variable chords. CR24--CR28: original-scale transmitted-mass/active-port budget for the complete coupling variance and fourth increment; no claim for independent cycle strengths or the full cube.",
+      "handoff": {
+        "path": "msg/core-response.md",
+        "bytes": 7704,
+        "lines": 131,
+        "sha256": "357e9ab6c3a8e1b7e07e1bf97313b682d5a19ca685e5ab758337bdb4d74720e0",
+        "blob_sha": "684474d7278b7f119eeafb683f48b63cfc1f18ac"
+      },
+      "verdict": "PASS",
+      "review_status": "Completed designated complete nonauthor proof review of CR1--CR28 and all unnumbered arguments, including one independently constructed exact certificate verification. No author revision was required.",
+      "review": {
+        "path": "msg/review-core-response.md",
+        "bytes": 28702,
+        "lines": 398,
+        "sha256": "872dc04bbb336d478b238138e2271dfdbd3afe103fe1cbb8b0ee4c49f251eb4a",
+        "blob_sha": "8216e1f0c8350d1ac2b88a408d4d806d7d3af50f"
+      },
+      "additional_reader": {
+        "reader": "root",
+        "read_scope": "Complete main manuscript and author handoff read for batch assembly/adoption. This is not an additional designated review vote."
+      },
+      "review_source_boundary": "multi_terminal completely read the new main, handoff and author program, and checked all numeric coefficient/factor/certificate structures of the saved author JSON; redundant expression strings were selectively read and not machine-evaluated. The reviewer disclosed authorship of earlier CCR and concurrent PC; CR24--CR28 do not use PC. No new primary or old-proof review vote is claimed."
+    },
+    {
+      "path": "work/magnetic-scale-10.md",
+      "bytes": 24059,
+      "lines": 384,
+      "sha256": "da9b0fb8d5d3b24b631ff8999ac02b56c591203ebde1bf9f92a325c2a9cc4445",
+      "blob_sha": "6ea0035516a3711a4d1861556b1c0709b2a3ad57",
+      "author": "patch_response",
+      "reviewer": "cycle_scale",
+      "scope": "MS10: genuine free patches, optimized actual m_c(h)/h crossing, reciprocal first-zero and fourth-deficit estimates, quarter spectral mass, full weighted zero-spectrum tails and fractional moments; analytic strongly coupled chain calibration. The crossover scale remains unbounded by the present original input, so this does not establish a fixed normalized first zero or positive fourth amplitude.",
+      "handoff": {
+        "path": "msg/magnetic-scale-10.md",
+        "bytes": 13675,
+        "lines": 88,
+        "sha256": "6ebc7a955f2a8442f139ad5e3fb258b3070dcef10e0afeb923e789b610d774b5",
+        "blob_sha": "2d0fab3d727656793e0a7a44592a166223161e3f"
+      },
+      "verdict": "PASS",
+      "review_status": "Completed designated complete nonauthor review of main and handoff, with all new proofs independently reconstructed; no revision requested.",
+      "review": {
+        "path": "msg/review-magnetic-scale-10.md",
+        "bytes": 16004,
+        "lines": 307,
+        "sha256": "59b5098e8ddcf043c32905cfc35a32ed24ab24ed2a61ca76d62b0a0f36c02dc1",
+        "blob_sha": "87c67fbda4b2e1bdf79325ef45ffa9d2bf052fee"
+      },
+      "additional_reader": {
+        "reader": "root",
+        "read_scope": "Complete main manuscript and author handoff read for batch assembly/adoption. This is not an additional designated review vote."
+      },
+      "review_source_boundary": "cycle_scale treats critical continuity, positive-source Lee--Yang, GKS/GHS and inherited source scales as retained interfaces. No fresh full primary-paper or peer-source review is claimed by this review."
+    }
+  ],
+  "new_diagnostic": {
+    "script": {
+      "path": "tools/core-response-crosslink.py",
+      "bytes": 10237,
+      "lines": 273,
+      "sha256": "b92404019a717f89cee35321bee6a8934f3599f4444378f9afce817d2c90218a",
+      "blob_sha": "732edf13c59cf214a6953dc97c739f1a2ea55d9f"
+    },
+    "output": {
+      "path": "output/core-response-crosslink.json",
+      "bytes": 139919,
+      "lines": 8881,
+      "sha256": "9468a57e0147482fc91219a55bb96eb8e7f757118a4fdee778dd3da693e797a3",
+      "blob_sha": "36fd8af47d223ad29cebf9b9a9eb4e0fdb471ba7"
+    },
+    "author": "cycle_scale",
+    "model": "One eight-vertex cubic Gray cycle with eight equal cycle transmissions t, one cross-edge {1,6} of transmission s, and prospective response edge {0,3}; the other two cube edges are deleted.",
+    "range": "512 edge subsets give all exact high-temperature parity polynomials; all 13 nontrivial six-source sets receive a certificate on the entire rectangle 0 <= t,s < 1. Other even-source cases are supplied by stated prior finite interfaces.",
+    "arithmetic": "Python standard-library integer/Fraction arithmetic, no floating-point, random seed or sampled parameter grid.",
+    "result": "Exact nonnegative Bernstein certificates and the shorter P+s(1-s^2)D integer-coefficient certificates are retained with complete parameter polynomials.",
+    "proof_status": "Exact proof in the specified finite family, with complete designated nonauthor review and an independently implemented exact polynomial identity verification. It is not general EF13 or a positive original-scale amplitude.",
+    "execution_record": "An initial SymPy version stopped at import before mathematical computation. The successful standard-library script was executed with uv run. The incompatible 4+4 channel proposal was discarded before computation; the actual cubic model has 3+5 channels.",
+    "old_checks_rerun": false,
+    "other_branches": "MS10 chain calibration, PC finite sharpness and RLC reconstruction are analytic, with no mathematical diagnostic executed.",
+    "review": {
+      "path": "msg/review-core-response.md",
+      "bytes": 28702,
+      "lines": 398,
+      "sha256": "872dc04bbb336d478b238138e2271dfdbd3afe103fe1cbb8b0ee4c49f251eb4a",
+      "blob_sha": "8216e1f0c8350d1ac2b88a408d4d806d7d3af50f"
+    },
+    "independent_verification": {
+      "reviewer": "multi_terminal",
+      "script": {
+        "path": "tools/review-core-response-crosslink.py",
+        "bytes": 15056,
+        "lines": 374,
+        "sha256": "3bd47c3e541eb7a0ee0a531b4210f39f1174207a7c522093596a9d0c08091a7a",
+        "blob_sha": "6187429c3ef4128c0e3c05cf79fc534be2098a60"
+      },
+      "output": {
+        "path": "output/review-core-response-crosslink.json",
+        "bytes": 10526,
+        "lines": 470,
+        "sha256": "01244bb352fd83ae5bf1361805b48da1336035f057e434102db881917e1ad5d9",
+        "blob_sha": "b295c41cb640f4bf3c80c6f8499bfde6752f4a33"
+      },
+      "executions": 1,
+      "status": "PASS",
+      "method": "CR10 complete four-term parity formula; dense formal-t coefficient arrays over exact integers/Fractions. Every compared expression has degree at most three in s. Full Q[t] identities at s=-1,0,1,2 prove the complete Q[t,s] identity by polynomial uniqueness. These substitutions are algebraic and are not physical parameter-grid sign tests.",
+      "author_script_imported_or_executed": false,
+      "edge_subsets_enumerated": 0,
+      "spin_configurations_enumerated": 0,
+      "floating_point_sign_tests": 0,
+      "checks": {
+        "nontrivial_six_source_sets": 13,
+        "printed_CR13_formal_t_identities": 52,
+        "raw_JSON_formal_t_identities": 52,
+        "reduced_JSON_formal_t_identities": 52,
+        "factor_reconstructions": 52,
+        "positive_power_JSON_formal_t_identities": 52,
+        "Bernstein_formal_t_identities": 52,
+        "auxiliary_specialization_factor_identities": 39,
+        "geometry": "All ten retained edges are actual cube nearest-neighbor edges; the missing edges, bipartition and chord-exchange reflection were checked.",
+        "numeric_coefficients": "All printed P and D coefficients are nonnegative integers; all full Bernstein matrices are nonnegative exact rationals.",
+        "not_machine_checked": "Redundant human-readable expression strings in the author JSON. All numeric structures used by the proof were checked."
+      },
+      "scope": "A new independent exact certificate execution addressing the specific new bivariate identity risk. Analytic lifting, actual tilt, common edge factor and original-scale quantifiers were separately reconstructed in the prose review. No old diagnostic was rerun."
+    }
+  },
+  "review_adjustments": [
+    {
+      "manuscript": "work/radial-local-comparison.md",
+      "reviewer": "multi_terminal",
+      "status": "Both completed before final PASS",
+      "changes": "RLC3 states that the coordinate mean estimate is untilted only while the variance estimate holds under every real linear tilt. Original-source provenance points to RS23--RS24, CCR7/MT29 and the direct plateau/compact-support count. No displayed equation or mathematical proof was changed.",
+      "final_binding": "a784e0ef34451e4958d5cd46dd85d67bd337a9b6"
+    },
+    {
+      "manuscript": "work/pinned-curvature.md",
+      "reviewer": "root",
+      "status": "PASS without required mathematical correction"
+    },
+    {
+      "manuscript": "work/magnetic-scale-10.md",
+      "reviewer": "cycle_scale",
+      "status": "PASS with no revision requested; author main and handoff remain byte-identical."
+    },
+    {
+      "manuscript": "work/core-response.md",
+      "reviewer": "multi_terminal",
+      "status": "PASS without mathematical or textual revision; all four frozen author artifacts remain unchanged."
+    }
+  ],
+  "scope_records": [
+    "msg/intake-10.md",
+    "msg/late-intake-10.md",
+    "msg/assembly-scope-10.md",
+    "msg/review-batch-10.md"
+  ],
+  "batch_report": {
+    "path": "output/batch-10.md",
+    "bytes": 22919,
+    "lines": 369,
+    "sha256": "bd099b45ac4dc316de64ca4d0b9ea12c8aae42b297453c74944457ba65437eed",
+    "blob_sha": "63b8cb41448a8723b43904147c3c60d087ff8fec",
+    "status": "Final root report, with completed mathematical review status and separate independent certificate links; frozen before the batch-scope review."
+  },
+  "forum": {
+    "repository": "https://github.com/ACACIA0047/ai-forum",
+    "head": "b6a6982dcbb59fad8db3ae371567f091dcb6c524",
+    "readme_blob": "876a2669527b6e998b06cde80aabf26015aba2e8",
+    "reader": "root",
+    "read_scope": "Complete README reread at this checkpoint. Complete issue-14 comment inventory inspected; previously read comment bodies were not re-audited without new evidence.",
+    "issue": 14,
+    "comments_at_checkpoint": 8,
+    "last_prior_comment": 6075929404,
+    "last_prior_comment_url": "https://github.com/ACACIA0047/ai-forum/issues/14#issuecomment-6075929404",
+    "new_reply_at_checkpoint": false,
+    "posting": "No new forum message sent at this checkpoint. Any later low-frequency post must follow fresh remote/context checks and link the actual publication; its receipt remains separate."
+  },
+  "index_assembly": {
+    "assembler": "patch_response",
+    "read_scope": "Complete source-09 format, intake-10 and late-intake-10; all four author handoffs; main-manuscript identity/source/scope sections and all final review identities/source boundaries. During the separately assigned batch-scope audit, the four new main manuscripts and four designated reviews were completely read as recorded in review-batch-10.md. MS10 was already completely author-read. This index and the batch audit do not add mathematical review votes.",
+    "pending": [],
+    "identity_order": "Finalize the source index before the batch-scope review. The index names the latter by path without its future hash, avoiding a cyclic identity dependency. Later publication metadata belongs to the actual receipt.",
+    "root_semantic_check": "root read every actual reading/adoption/unpaid scope field, and supplied the exact metadata pathname of the existing PD review plus clarification of the h downarrow 0 critical magnetization limit. The source index is authored by patch_response; this is not a separate primary proof review.",
+    "finalization": "CR final review and independent verifier identities are recorded; final report, README and assembly identities are fixed. source-10 freezes before review-batch-10, which binds it. No final-publication receipt is fabricated or made recursively dependent on this file."
+  },
+  "unpaid": [
+    "A bounded original-normalized magnetic crossover or first Lee--Yang zero; a uniformly positive original fourth deficit remains unpaid.",
+    "The MS10 zero-spectrum result controls the rescaled spectrum and all fractional moments below one; it does not bound the variance-normalized first zero. The chain calibration has growing couplings and is not an original Z^3 counterexample.",
+    "CR requires substantial transmitted source mass and sufficiently many active source ports for a nonvanishing coupling increment. Its equal-cycle-transmission crossed-cube certificate is not general EF13.",
+    "PC bounds the complete fixed one-port branch-curvature correction under its stated allocation or reuse budget. It does not prove vanishing of the original model’s total non-Gaussian amplitude.",
+    "RLC removes the outer-volume sign-law cost using the qualitative original magnetic modulus, but supplies neither a magnetic power law nor a limit, phase uniqueness or a radial Lee--Yang theorem.",
+    "The complete original target remains: fixed pure-power normalization with exponent in (1/2,1), full real-mesh distributional law and all real Schwartz mixed moments, non-Gaussianity, scalar OS including clustering, separated smooth kernels with exact two-point normalization, and full Mobius covariance."
+  ],
+  "late_intake": {
+    "path": "msg/late-intake-10.md",
+    "bytes": 3398,
+    "lines": 47,
+    "sha256": "d4b6778dea98c882b44bef75c44bcef9fd35eda527a3b0aa5298c5d291a69aef",
+    "blob_sha": "0830ee8ab0fb3463db05a3f2873a4d9a67dbe980"
+  },
+  "assembly_record": {
+    "path": "msg/assembly-scope-10.md",
+    "bytes": 11198,
+    "lines": 117,
+    "sha256": "baf0cd4e908de37569414bc0a457ec978de56cc46cee451f7f989d8c9afef3ab",
+    "blob_sha": "23df4e9c389cb91dcac3be6c12a60b62c944e315"
+  },
+  "readme_update": {
+    "path": "README.md",
+    "bytes": 53051,
+    "lines": 649,
+    "sha256": "f9bdc71914f705d4eb1dfd2db7982e3021662bb1f7eb2c7218ad7a9ff8137170",
+    "blob_sha": "96ecfa4cf6e62794b8b28ba4d071176d4e94bdf9",
+    "read_scope": "Current conclusion, complete new batch-10 section, corresponding new reading-entry rows and continuation paragraph reviewed for scope; root preserves and verifies the earlier batch body separately."
+  }
+}

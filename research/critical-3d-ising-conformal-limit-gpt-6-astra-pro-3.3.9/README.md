@@ -4,7 +4,74 @@
 
 ## 当前结论
 
-**完整非高斯共形标度极限尚未证明，也未被否定。** 第九批把全偶源耦合响应先推进到唯一简单环，再推进到两个通道并联后的多环响应边；任意正源的真实压力均可在这些明确结构上比较。独立原尺度定理要求保留方差的删边图中出现环秩增长的双连通块，任意多串接小环仍不够。同一法则下改变正源的四种实际响应有 \(T=o(d^{-1/2})\) 的统一窗口，并有精确端点障碍。径向连续场与其真实符号边缘另有不依赖外图体积的源范数比较；返回原 Ising 法则的成本单独保留。Newman 1975 原文线索已解决，其归一化限制仍在。缺少的仍是原增长自由补丁自身的统一正四阶幅度或有界规范首零点，固定纯幂、全实网格及完整共形目标均未被替换。
+**完整非高斯共形标度极限尚未证明，也未被否定。** 第十批用真实磁化曲线的交叉场控制所有保留固定方差比例补丁的完整加权 Lee–Yang 零谱；收缩坐标仍允许原规范首零点发散。独立曲率预算证明第九批 CCR9 的固定一端口候选必然归零；固定源块分解中核心耦合变化的总响应也必须支付体积阶传输源质量。全偶源响应已推进到任意少源端口核心及一个含真实跨边的立方子图，后者有完整精确多项式证书。径向场返回原 Ising 法则的新比较用实际小场磁化支付符号误差，去掉外图总体积成本，并允许先取热力学极限。原增长自由补丁自身的统一正四阶幅度或有界规范首零点仍缺少独立输入；固定纯幂、全实网格及完整共形目标均未改变。
+
+## 第十批：磁化交叉、完整零谱与一端口机制边界
+
+完整证明及量词见 [第十批报告](output/batch-10.md)、[批次范围审查](msg/review-batch-10.md)、[汇总边界](msg/assembly-scope-10.md) 和 [来源索引](input/source-10.json)。四份主稿均有指定非作者审查；旧批次正文保留当时的记录，本节与相应冻结稿给出最新范围。
+
+1. **真实磁化的交叉场控制完整零谱。** 对原正源令 \(A=\|w\|_\infty\)、\(W=\sum w\)、\(V=EM^2\)、\(a=AW/V\)、\(q=V/W^2\)。实际有限自由补丁保留 \(r=v_S/V\ge\eta>0\)，其自身规范零点为 \(\rho_j\)，\(\delta_S=-\kappa_4(M_S)/(2v_S^2)\)。保留真实函数
+   \[
+   E(h)=a\,m_c(h)/h,\qquad u(h)=h\sqrt V/A
+   \]
+   后，每个 \(E(h)<\eta\) 同时给
+   \[
+   \rho_{1,S}^2\le\frac{\eta E(h)u(h)^2}{\eta-E(h)},\qquad
+   \delta_S\ge\frac{3[\eta-E(h)]}{\eta E(h)u(h)^2}.
+   \]
+   可对裸场 h 直接优化。完整概率测度 \(\mu_S=2\sum_j\rho_j^{-2}\delta_{\rho_j}\) 满足
+   \[
+   \mu_S\{\sqrt q\,\rho>s\}
+   \le\min\{1,\,2m_c(as/\sqrt\eta)/(s\sqrt\eta)\}.
+   \]
+   因而原 \(a_N\asymp\chi_n^{-1}\to0\) 上，整个加权谱在 \(\sqrt{q_N}\rho\) 坐标中统一收缩，所有固定 \(0<p<1\) 分数矩也趋零，并有显式 \(m_c(a_N)\) 误差。有限强链加独立自旋的真实铁磁族同时满足该收缩、\(\delta_L\asymp L^{-2}\)、首零 \(\sim\pi L/2\) 与高斯整个极限；该校准耦合随 L 增长，不属于原模型。旧 Jensen 下响应、MR 定性放大与 PL Mellin 身份均保留原归属。
+   [MS10 证明](work/magnetic-scale-10.md)、[交接与来源](msg/magnetic-scale-10.md)、[独立审查](msg/review-magnetic-scale-10.md)。
+
+2. **第九批 CCR9 的完整一端口曲率归零。** 对真实单点正钉的非负源，
+   \[
+   0\le-\kappa_3(M\mid\sigma_u=+)
+   \le2E(\sigma_uM)\operatorname{Var}(M\mid\sigma_u=+).
+   \]
+   固定一端口分支及物理源，仅增加核心耦合时，完整非线性修正
+   \[
+   \mathfrak B_H=\Delta D_H-\Delta D_\Gamma(a)
+   \le2\sum_j\mathsf F_+(r_j)^2c_j,\qquad
+   \sum_jc_j\le V_H.
+   \]
+   因此在原删边图、\(0\le J_e\le\beta_c\)、\(0\le u_N\le f(x/N)\) 上，全部大实数 N 一致有
+   \[
+   0\le\mathfrak B_H/V_N^2
+   \le C_f\chi_{\lceil N\rceil}/N^3\le C_f/N.
+   \]
+   这覆盖任意核心、分支数、内部环数与外图深度；桥分支的 CCR9 剩余量也随之趋零。旧 \(K_N\ge\mathcal A_N\) 仍真，没有得到 \(K_N\) 上界。核心自身四阶响应、重复分配完整源给不同根的方案及多端口分支均未被该定理排除。另有可量化的源重用必要成本。
+   [PC 证明](work/pinned-curvature.md)、[交接](msg/pinned-curvature.md)、[独立审查](msg/review-pinned-curvature.md)。
+
+3. **共享核心和真实跨边有新的全偶源证书，但少端口总响应仍消失。** 核心已有的偶源系数不等式可经任意单点附着铁磁源块提升。因此至多五个源入口足以覆盖任意大的、含任意跨边的核心。另在真实单位立方体的八环上加入两条指定弦边，八条环边传输统一且固定时，全部偶源在两条弦边均满足 EF13；十三种非平凡六源摆放有完整非负整数多项式分解，覆盖整个参数矩形。没有补齐另两条立方边或放开八条环边各自变强度。
+   
+   独立于 EF13，若 \(a_s=E_{B_s}(\sigma_sM_s)\)、\(A_{\Gamma,N}=\sum_sa_s\)、\(m_{\Gamma,N}=\#\{a_s>0\}\)，任意核心的固定源块插值满足
+   \[
+   0\le d_N=\Delta V/V_N
+   \le\min\{1,C_fA_{\Gamma,N}/N^3,C_fm_{\Gamma,N}\chi_n/N^3\},
+   \qquad0\le\Delta D_H/V_N^2\le6d_N.
+   \]
+   宏观响应要求 \(A_{\Gamma,N}\gtrsim N^3\)、\(m_{\Gamma,N}\gtrsim N^3/\chi_n\)；固定少数源端口即使配任意大核心也不足。这只限制变化量，不排除未变的大分支携带自身四阶量。合法结构另有实际全场压力上界及固定端口 \(T_N=o(\sqrt N)\) 窗口。
+   [CR 证明](work/core-response.md)、[精确脚本](tools/core-response-crosslink.py)、[完整证书](output/core-response-crosslink.json)、[独立审查](msg/review-core-response.md)。
+
+4. **径向返回原 Ising 的误差不再按总体积支付。** 对旧 RS 的实际连续场，令 \(S=\operatorname{sign}\phi\)、\(P_T\propto e^R\mu_J\)。径向带符号估计给
+   \[
+   |R(\sigma^x)-R(\sigma)|\le2B\delta_T,\qquad
+   \delta_T=O(T^{-1}).
+   \]
+   两侧真实 Ising 小场的共同热浴同时夹住 S 与原零场自旋，不需要假定 \(P_T\) 有吸引性。原正源的三个充分误差为
+   \[
+   a_N^{\rm rad}\le C_fT_N^{-1}\sqrt{N^3/\chi_n},\quad
+   b_N^{\rm rad}\le C_f/(T_N\chi_n),\quad
+   \alpha_N\le C_f\sqrt{N^3/\chi_n}\,m_c(C_{\beta_c}/T_N).
+   \]
+   界对外图体积一致，并给任意大实数 T 的实际连续场指数矩、复变换和有限有符号混合源比较。定性连续性允许依源尺度选择 T，但未证明所需 T 有多项式上界。固定 T 的无零原子及 DLR 传递亦已证明，可先取零外界热力学极限。Rouché 仍需实际轮廓余量；这些逼近估计未产生原正幅度。
+   [RLC 证明](work/radial-local-comparison.md)、[交接](msg/radial-local-comparison.md)、[独立审查](msg/review-radial-local-comparison.md)。
+
+本批重新核对 ADCS 的实际磁场规范及最近邻连续性适用范围；没有从它导出定量临界磁化幂律。2025 磁化密度论文的高维假设和非 amenable 图的定量磁化定理均未支付原三维输入。所有来源读域、作者口误更正及失败范围均在交接和索引中记录。旧程序未因无新证据而重跑。
 
 ## 第九批：双端口响应、双连通块尺度与真实磁化
 
@@ -475,6 +542,12 @@ K_N=-\kappa_4(M_N)/V_N^2.
 
 | 文件 | 内容与地位 |
 | --- | --- |
+| [batch-10.md](output/batch-10.md) | 第十批完整结论、量词、尺度边界、来源归属与下一步输入。 |
+| [magnetic-scale-10.md](work/magnetic-scale-10.md) | 真实磁化交叉优化、保留方差补丁的完整加权零谱与强链高斯化校准。 |
+| [pinned-curvature.md](work/pinned-curvature.md) | 完整固定一端口曲率的尖锐有限预算、原尺度归零、CCR9 排除与源重用成本。 |
+| [core-response.md](work/core-response.md) | 任意核心源块提升、真实跨边立方精确证书、活跃源端口的原尺度预算。 |
+| [radial-local-comparison.md](work/radial-local-comparison.md) | 实际符号局部条件概率比较、真实磁化误差、任意大实 T 的整个源返回与热力学次序。 |
+| [review-batch-10.md](msg/review-batch-10.md) | 四份指定非作者审查、精确证书复核、来源/量词与发布保留范围。 |
 | [fourth-order-transfer.md](work/fourth-order-transfer.md) | 新采用有限四阶次序的自含重构、线性边界预算、固定正补丁方差比例与零点/真实响应转移。 |
 | [field-scale-07.md](work/field-scale-07.md) | 局部 Herglotz 正磁谱、任意块的桥与单中心证书、真实磁压增益、原三维单接点预算限制。 |
 | [channel-mass.md](work/channel-mass.md) | 原可用接触子集的分散和容量，完整图源势尺度与实际余域不同簇质量两矩接口。 |
@@ -532,6 +605,8 @@ K_N=-\kappa_4(M_N)/V_N^2.
 | [zero-mechanism.md](msg/zero-mechanism.md) | 零点方向的试探、无结论记录、优化与复核过程。 |
 
 ## 可接续问题
+
+第十批优先保留真实磁化的交叉尺度：在裸场 \(h\) 使 \(a_Nm_c(h)/h\) 降到固定水平时，独立控制 \(h\sqrt{V_N}/A_N\)。这个规范场若一致有界，即可支付补丁的正四阶幅度。仅有 \(m_c(h)\to0\)、\(m_c(a_N)\) 或完整加权零谱在 \(\sqrt{q_N}\rho\) 中收缩还不够。第九批 CCR9 的固定一端口正钉曲率输入已由 PC14–PC16 排除，不再把它列为未付但可直接争取的正幅度目标。核心路线须保留体积阶实际传输源质量，或者建立不受该固定一端口预算约束的新分配；多端口分支的边缘及条件方差变化需要单独证明。RLC 可提供不依外图体积的模型返回接口，但仍须另有真实正证书。
 
 第七批允许直接在任何固定、遇到原正源正平台的真实宏观自由补丁上寻找统一正幅度。该补丁已独立保留 \(q_{f,L}>0\) 的方差比例；不必再让其证书超过加性边界误差，也不必使同一个 \(L\) 与未知 \(T(L)^4\log T(L)\) 同时相容。以下任一输入都会以明确常数传到原态：
 
