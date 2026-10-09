@@ -2,6 +2,14 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
+## NC/NQ 接续：近完整确定窗口的实际中心化二次响应
+
+[NC](../work/near-complete-windows-and-centered-hessian.md)与[完整审稿](../work/review-near-complete-windows-and-centered-hessian.md)保留原完整 \(X,V\) 和同一实际 \({\cal O}_I(t)\)。支持源第二槽、同记录条件方差区间 \(0\le v-v^I\le V\beta_I\) 与完整目标的部分记录MMSE给：原指定SQ、\(\delta_R\to0\)、确定 \(r_I\le\epsilon_R\to0\) 下，\(\sup_{I,t<\infty}E|(H_{t,I}+P_{t,I})/V|^2\to0\)。WTC的tensor与IFP/AH的端点输入保留原归属，实际 \(\mu^2-P\) 未消去。
+
+[NQ](../work/supported-source-quadratics-in-near-complete-records.md)与[完整审稿](../work/review-supported-source-quadratics-in-near-complete-records.md)用窗内源 \(X_I\) 的实际最佳线性 \({\cal L}^{\rm in}\)，经真正统一六阶矩与正遗漏源四阶成本，支付完整raw \(Q_{t,I}\) 对 \(({\cal L}^{\rm in})^2-p^{\rm in}\) 的同窗口、全有限强度 \(L^2/V\) 近似及能量校准。标量 \(p^{\rm full}\) 亦可用；完整目标最优预测器的随机平方替换仍有明确四阶/UI余量，不能从odd均方小性直接平方。
+
+NC作者root+foundation_audit，NQ作者foundation_audit；transport_review各完整非作者PASS、零必改，旧AH/RH/OQ作者角色披露，root0额外独审。四主审713 LF、MF158及own109接入146，共1017 LF完整接收；六冻结包213件原样。[报告](continuation-near-complete-posterior-2026-10-09.md)、[来源审计](../input/near-complete-posterior-source-audit.md)、[manifest](../input/near-complete-posterior-source-manifest.json)、[来源包](../input/near-complete-posterior-continuation/README.md)、[SD/FF/OQ实际回执](../input/near-complete-posterior-continuation/native-occupation-publication-receipt.json)列明身份与scope。MF为旧FO/VF/MT/GD静态桥汇总；并发109 SOA给strict spin radius与trace成本下完整odd上界，direct与physical quotient分开，均不新增本批祖先审票。原native正响应、纯幂全实mesh唯一非Gaussian共形场仍OPEN，其他unit与同unit并发内容全部保留。
+
 ## SD/FF/OQ 接续：相对删边相关与原律查询占据
 
 [SD](../work/spatial-deweighting-of-native-core-information.md)与[完整审稿](../work/review-spatial-deweighting-of-native-core-information.md)给原全Gaussian的球内 \(A_R(1_{B_{LR}})\le C L^2\) 与缓慢衰减权界。[FF](../work/relative-finite-fault-correlations-and-core-kl.md)与[完整审稿](../work/review-relative-finite-fault-correlations-and-core-kl.md)在完整矩形自由盒及其固定删边临界极限上给 \(g_G(A)\le K_t^{|F|}g_{G\setminus F}(A)\)，再以真实原target熵支付 \(D/(1+C)\) 的对数代价；与SD结合得到球内 \(R^2L^{4/3}\) 粗阶及明确loss对数，CO认证、似然上界和 \(e^{-2C/3}\) 保留。

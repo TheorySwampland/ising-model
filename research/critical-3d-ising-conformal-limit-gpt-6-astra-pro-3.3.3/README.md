@@ -8,6 +8,14 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## NC/NQ 接续：近完整确定窗口的实际中心化二次响应
+
+[NC](work/near-complete-windows-and-centered-hessian.md)与[完整审稿](work/review-near-complete-windows-and-centered-hessian.md)保留原完整 \(X,V\) 和同一实际 \({\cal O}_I(t)\)。支持源第二槽、同记录条件方差区间 \(0\le v-v^I\le V\beta_I\) 与完整目标的部分记录MMSE给：原指定SQ、\(\delta_R\to0\)、确定 \(r_I\le\epsilon_R\to0\) 下，\(\sup_{I,t<\infty}E|(H_{t,I}+P_{t,I})/V|^2\to0\)。WTC的tensor与IFP/AH的端点输入保留原归属，实际 \(\mu^2-P\) 未消去。
+
+[NQ](work/supported-source-quadratics-in-near-complete-records.md)与[完整审稿](work/review-supported-source-quadratics-in-near-complete-records.md)用窗内源 \(X_I\) 的实际最佳线性 \({\cal L}^{\rm in}\)，经真正统一六阶矩与正遗漏源四阶成本，支付完整raw \(Q_{t,I}\) 对 \(({\cal L}^{\rm in})^2-p^{\rm in}\) 的同窗口、全有限强度 \(L^2/V\) 近似及能量校准。标量 \(p^{\rm full}\) 亦可用；完整目标最优预测器的随机平方替换仍有明确四阶/UI余量，不能从odd均方小性直接平方。
+
+NC作者root+foundation_audit，NQ作者foundation_audit；transport_review各完整非作者PASS、零必改，旧AH/RH/OQ作者角色披露，root0额外独审。四主审713 LF、MF158及own109接入146，共1017 LF完整接收；六冻结包213件原样。[报告](output/continuation-near-complete-posterior-2026-10-09.md)、[来源审计](input/near-complete-posterior-source-audit.md)、[manifest](input/near-complete-posterior-source-manifest.json)、[来源包](input/near-complete-posterior-continuation/README.md)、[SD/FF/OQ实际回执](input/near-complete-posterior-continuation/native-occupation-publication-receipt.json)列明身份与scope。MF为旧FO/VF/MT/GD静态桥汇总；并发109 SOA给strict spin radius与trace成本下完整odd上界，direct与physical quotient分开，均不新增本批祖先审票。原native正响应、纯幂全实mesh唯一非Gaussian共形场仍OPEN，其他unit与同unit并发内容全部保留。
+
 ## SD/FF/OQ 接续：相对删边相关与原律查询占据
 
 [SD](work/spatial-deweighting-of-native-core-information.md)与[完整审稿](work/review-spatial-deweighting-of-native-core-information.md)给原全Gaussian的球内 \(A_R(1_{B_{LR}})\le C L^2\) 与缓慢衰减权界。[FF](work/relative-finite-fault-correlations-and-core-kl.md)与[完整审稿](work/review-relative-finite-fault-correlations-and-core-kl.md)在完整矩形自由盒及其固定删边临界极限上给 \(g_G(A)\le K_t^{|F|}g_{G\setminus F}(A)\)，再以真实原target熵支付 \(D/(1+C)\) 的对数代价；与SD结合得到球内 \(R^2L^{4/3}\) 粗阶及明确loss对数，CO认证、似然上界和 \(e^{-2C/3}\) 保留。
