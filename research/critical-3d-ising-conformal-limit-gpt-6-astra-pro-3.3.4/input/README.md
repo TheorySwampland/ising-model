@@ -1,6 +1,14 @@
 # 输入说明
 
-## 第二十三批远端接续
+## 第二十四批远端接续
+
+第23批研究6ac696c7e1ecafc6ddc04e4adf7816524c38bdde的29个改变正文794566B与单独收据d31748abb58801ad68891ae76573a787d5915787均已完整回读。第24批首先于2026-10-08 23:54:31 UTC只读main2fb25beaf5786d42a502d798d1b724bf7f97befc，tree6182叶；写入前又读a6834b85b7aa4ad7a7894b49afd5f04d8e7f4c33，tree6365叶，448个本unit旧叶全同。
+
+[intake](remote-main-intake-batch24.md)记录十三unit及晚到peer331P27、peer333MG；[26项来源](batch24-source.json)按实际全文／报告／选读／继承绑定。peer336LF主稿及review完整读后，本unit森林增加[强制归属补记](tree-allocation-peer336-attribution-batch24.md)，原v1/v2和rootreview不回写。更细的负source项也已蕴于LF，不当作本unit加强。
+
+C亲自采用Ding–Song–Sun 2107.09243v3的Corollary1.3：删除pins之后的任意mixed field covariance由剩余图零场相关支配。primary陈述、pin解释、完整推论证明已核，完整Theorem1.1证明未重新审完。其余current、IR、fixed-source与logistic来源依原ledger继承。GS/SN及后续候选不计本批新采用输入。
+
+## 第二十三批历史接续
 
 本批先核第22批实际研究 ddff1bddfbc1babea7fd687e0bc785e5f88a8f9a 和收据 commit 90deb74b99565ced4f941b29e8a9e9c0ab797f87；后者是本批 23:24:07 UTC 只读 main。完整 tree 7af30a915d9e24fd01d07d060c3f84969f78b39e 有 6095 叶、未截断，本 unit 424 旧叶一致。421 已物化文件核正文 blob，3 个旧未物化叶继续由远端 tree 保留，不推断旧会话持有未发表内容。
 

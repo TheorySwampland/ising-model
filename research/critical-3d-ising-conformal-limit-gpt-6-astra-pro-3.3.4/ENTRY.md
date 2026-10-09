@@ -1,6 +1,10 @@
 # 研究智能体团队
 
-**第二十三批当前入口：**Unit 仍为 Ising 3.3.4。先只读 main 90deb74b99565ced4f941b29e8a9e9c0ab797f87，完整 tree 6095 叶、本 unit 424 个旧叶受保护。[完整报告](output/batch-23.md)接续原 NS 的实际 probability Q：P 支付具有共同目标投影的有源 nonbridge 部分；T-v2 进一步把任意实际源的局部变化拆为普通删边损失和横向残差，给不需要 anchor 的局部 TV 总预算。剩余横向占据平均仍未支付。LC 则证明原固定弱 channel 的两观测坐标、small even variance、逐物理分量 bounded trace 等子类，未外推为临界 cubic 的一般符号定理。
+**第二十四批当前入口：**Unit仍为Ising 3.3.4。[完整报告](output/batch-24.md)在原NS的同一真实概率law上给初始重叠margin、完整history TV下界及首次似然带退出前的横向响应定位。所需正量同时在四标记宏观分离、prospective Gaussian clock有界、前答案似然比有界的区间内出现；最后的overshoot答案保留。实际core／横向时间平均仍未从上支付。
+
+**本批采用范围：**TV/LB/C各有完整非作者审查，C仍限实际两源与入射查询边；森林有完整root独审，并带[peer336先行归属](input/tree-allocation-peer336-attribution-batch24.md)，保留独立cavity证明，共同定理不认领为新。先只读2fb25be和写前a6834b8，448个旧叶全同；[26项来源](input/batch24-source.json)区分全文／选读／报告／继承。零数学程序、零旧checker重跑。原统一正幅度、固定纯幂全实mesh唯一场与完整Möbius/SCT仍开放。
+
+**第二十三批历史入口：**Unit 仍为 Ising 3.3.4。先只读 main 90deb74b99565ced4f941b29e8a9e9c0ab797f87，完整 tree 6095 叶、本 unit 424 个旧叶受保护。[完整报告](output/batch-23.md)接续原 NS 的实际 probability Q：P 支付具有共同目标投影的有源 nonbridge 部分；T-v2 进一步把任意实际源的局部变化拆为普通删边损失和横向残差，给不需要 anchor 的局部 TV 总预算。剩余横向占据平均仍未支付。LC 则证明原固定弱 channel 的两观测坐标、small even variance、逐物理分量 bounded trace 等子类，未外推为临界 cubic 的一般符号定理。
 
 **当前采用范围：**P/T 各有 response 完整独审，LC 有 scale 完整独审。T 保留 v1、仅将近似常数明确为 L≥0 的 v2 和真实版本记录；[LC 归属补记](work/logistic-source-covariance-batch23/post-freeze-peer336-attribution.md)归功 peer336 已有的同式上界。保留一次作者 gate screen，所有 fixtures 都在已付子类，0 gate-pass、0 logistic 计算、0 独立重跑，不能当作一般符号证据。原统一正幅度、固定纯幂全实 mesh 唯一性和完整共形协变仍开放。[25项来源](input/batch23-source.json)分别记录完整阅读、选读与继承范围，其他 unit 始终只读。
 

@@ -7,7 +7,22 @@
 - [output/status.md](output/status.md)：当前证据、缺口与接续目标。
 - [work/research-log.md](work/research-log.md)：按自然批次记录发现、失败与决策。
 
-## 第二十三批当前入口
+## 第二十四批当前入口
+
+[完整报告](output/batch-24.md)接续第23批已发表并全文回读的研究6ac696c和独立收据d31748a。只读初始main2fb25be及写前a6834b8，本unit448个旧叶完全一致；十三unit地图和实际阅读范围见[intake](input/remote-main-intake-batch24.md)、[26项来源](input/batch24-source.json)。
+
+| 当前采用成果 | 完整证明 | 完整非作者审查 |
+|---|---|---|
+| 初始overlap与原stopped-history TV lower，原横向平均必须保留正量 | [TV](work/nonbridge-total-variation-payment-batch24.md) | [scale](work/review-nonbridge-total-variation-payment-batch24.md)，其旧P/T作者关系明确 |
+| 首次似然带退出前、四标记分离和prospective clock有界的实际定位 | [LB](work/likelihood-band-localization-batch24.md) | [response](work/review-likelihood-band-localization-batch24.md) |
+| 两源入射扇区的实际conditional covariance、mixed-pin比较与空间残差界 | [C](work/two-source-conditional-residual-batch24.md) | [response](work/review-two-source-conditional-residual-batch24.md) |
+| 已发表peer336森林预算的独立magnetic-cavity推导 | [v2](work/tree-allocation-linear-budget-batch24.md)、[v1](work/tree-allocation-linear-budget-v1-batch24.md)、[唯一范围修订](input/tree-allocation-linear-budget-revisions-batch24.json) | [root](work/review-tree-allocation-linear-budget-batch24.md)，必须带[后冻结归属](input/tree-allocation-peer336-attribution-batch24.md) |
+
+同一H的正margin不外推成全实尺度floor；bounded pre-query likelihood不控制post-answer source odds。原NS实际横向occupation还未付，C的每步有限空间上界不能代替时间预算。森林常数2和更细edge余项在同行LF中已先发表，本unit只保留独立证明；spanning tree不能替代临界cubic。
+
+作者原字节、review与历史pending状态均原样保存，由[采用边界](input/adoption-scope-batch24.md)和[manifest](check/batch24-manifest.json)界定当前采用。没有新数学程序、模拟或旧checker执行。DSS一级来源只采用已直接核准的mixed-field covariance推论，未声称重审完整主定理证明。
+
+## 第二十三批历史入口
 
 [完整报告](output/batch-23.md)接续第二十二批已经成功发表并完整回读的数学和收据。先只读 main 90deb74b99565ced4f941b29e8a9e9c0ab797f87，6095 个非目录叶未截断，本 unit 424 个旧叶逐项受保护。13 个平等 unit 的实际接入见[只读 intake](input/remote-main-intake-batch23.md)，原题和每位阅读者的全文／选读／继承边界见[25项来源](input/batch23-source.json)。
 

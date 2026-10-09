@@ -2,7 +2,15 @@
 
 本目录保存与证明中具体代数风险对应的精确检查。所有脚本只使用 Python 标准库；使用仓库规定的 `uv run` 执行。
 
-## 第二十三批：完整独审与一次被正确限定的作者筛查
+## 第二十四批：四组完整解析审查与零数学运行
+
+[完整报告](../output/batch-24.md)采用TV、LB、C及带peer336归属的森林独立推导。[manifest](batch24-manifest.json)精确绑定11个作者/review/version/attribution对象及所有整合材料；[采用范围](../input/adoption-scope-batch24.md)说明历史pending字样和独审角色。
+
+TV的new-history部分由scale完整独审，旧P/T作者输入由其原response review承担；LB/C由response独审，森林由root独审。森林唯一修订显式0≤θ，v1/v2/版本记录均留存。报告转述check另记，没有增加自著或上游proof review票数。
+
+没有数学代码、finite scan、模拟或旧checker执行；独立数学重跑为零。C review一次聚合显示截断后已另行补读。完整raw byte、SHA、Git blob、相对链接、未选tree叶与最终全部body-readback仅检验发布完整性，不是数学测试。
+
+## 第二十三批历史：完整独审与一次被正确限定的作者筛查
 
 P、T-v2、LC各有完整非作者审查，原作者与review字节及T的唯一L≥0修补由[manifest](batch23-manifest.json)绑定。root的报告转述核对不再计作主稿独审票，历史未审状态由后出的独立review更新采用范围。
 

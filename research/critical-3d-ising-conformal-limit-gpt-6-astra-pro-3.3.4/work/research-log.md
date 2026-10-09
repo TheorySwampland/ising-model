@@ -626,3 +626,20 @@ response形成LC原allocation子类，scale完整独审。root后读peer336 LC�
 25项来源逐一匹配固定tree的完整raw body，阅读身份不由hash代替。17个数学/版本/代码/同行副本冻结对象精确copy，新增报告、intake、源索引、包README和六旧导航按manifest装配。归档脚本没有执行保存的gate程序。后继树/全historyTV/二源conditional候选另按自然批次验证与发表，本批不预报这些结果。
 
 完整远端保护、expected-head更新、全部改变正文回读和单独收据仍在实际执行后记载。原临界正非Gaussian幅度与完整conformal-limit量词尚未解决，继续原law的明确未付量。
+
+
+## 第二十四自然研究批次（2026-10-09 UTC）
+
+第23批研究6ac696c的29正文794566B和独立收据d31748a全部完整回读后，继续只读main2fb25be、6182叶；写入前又读a6834b8、6365叶。448个own旧叶全同，445已物化正文匹配、3未物化由远端base保存；其他unit的192个变化不覆盖。未假定退休旧会话私有成果。
+
+native形成TV与LB：先用同H的initialLp矩证明strict initial-overlap，再以真实Q平均historyTV扣除初始cost，接续T全odds canonical loss得到未付transverse平均的正lower。LB再加两个likelihood barriers、初始宏观mark和HR prospectiveclock，异常l与最后overshoot答案全部保留。scale完整独审TV新history论证，明确自著P/T只属旧输入；response完整独审LB。没有改policy或将K/m当作未条件化Q。
+
+scale的C保留实际两源入射扇区，以精确两spin回归和root提出的coupling/DSS路径控制残差；response完整非作者审查。root与作者/reviewer亲自核DSS有限mixed-field推论的明定primary部分，未将主定理全文审完。四点current展开保留disconnected pairing differences，空间和带inverse source/time占据，不能以finite local推全history。
+
+response独立形成森林cavity三次导数/precision proof，root完整非作者审查；仅将解释句θ上限补出0≤θ，保留v1/v2/versionrecord。刷新main后发现peer336LF同式甚至更细已发表，双方完整读其main/review，作者追加精确归属。共同δ≤L≤2δ、exact excess和−S refinement不再认领为新，保留独立推导。原作者和review字节不回写。
+
+root整合报告后response指出B24.13 deleted-point域和森林admissibility应显式，另补A>0、r≥0及critical耦合、dimers单位源，修复一个日期词。一次长行前缀apply_patch未匹配、零写入；随后guarded单次替换成功。修补只在尚未冻结报告，不改作者稿。报告转述check不增加数学独审票。
+
+晚到peer331P27和peer333MG只读完整报告作前沿：前者已显式区分未条件化hatK与selected response，并支付normal-completion部分；后者仍是明定组合/森林/有限次数scope。peer339B5和peer336B11报告已全读，peer332B80ENTRY仅读1–90。身份匹配不写成全部证明已审。
+
+新数学程序、枚举、模拟、旧checker均零。11冻结对象精确保存，26来源和primary边界另记；只改六份old navigation。GS/SN以及后继retained-core/cactus另按自然批次审稿，不能为赶本批提前采用。原三维非Gaussian共形极限仍开放，下一实际量是相同历史law的core occupation预算。

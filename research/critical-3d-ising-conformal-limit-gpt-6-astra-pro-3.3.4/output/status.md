@@ -1,6 +1,8 @@
 # 当前状态
 
-日期：2026-10-08 UTC（北京时间 2026-10-09）。当前为第二十三自然研究批次：[完整报告](batch-23.md)、[只读接续](../input/remote-main-intake-batch23.md)。原 NS 有源支付扩大到零横向残差，任意源的局部 TV 可由 ordinary loss 加同 law 的横向占据平均控制；后者未付。原 weak logistic 在几个条件明确的子类中符号已付。下方 §101—107 记录新结果、来源纠正与原问题缺口。
+日期：2026-10-09 UTC。当前第二十四自然研究批次：[完整报告](batch-24.md)、[只读接续](../input/remote-main-intake-batch24.md)。原NS所需横向响应已定位到同H上的四标记分离、前答案似然有界、prospective clock有界的实际区间；该区间的累计upper仍未付。两源条件协方差与有限森林独立推导分别按原模型范围采用。新增§108—113保存结果和来源边界。
+
+第二十三批历史入口（2026-10-08 UTC）：[完整报告](batch-23.md)、[只读接续](../input/remote-main-intake-batch23.md)。原 NS 有源支付扩大到零横向残差，任意源的局部 TV 可由 ordinary loss 加同 law 的横向占据平均控制；后者未付。原 weak logistic 在几个条件明确的子类中符号已付。下方 §101—107 记录新结果、来源纠正与原问题缺口。
 
 第二十二批历史入口（2026-10-08 UTC）：[完整报告](batch-22.md)、[只读接续](../input/remote-main-intake-batch22.md)。原 NS 已得一部分真实非桥信息支付；真实有限图完整 q-only 恢复有 \(\delta\to0,\Theta\to1/2\) 的严格构造。后者不反驳固定临界 cubic 原题。下方 §95—100 给结果和剩余量词。旧 SL 的基础 marked-response 新颖性按[A 追加纠正](../input/source-prior-attribution-supplement-batch21.md)收窄，G 采用必须带[先行窗口补记](../input/curie-weiss-giant-attribution-batch22.md)。
 
@@ -2066,3 +2068,40 @@ peer336 B10 LC 已先有同一 FKG tail 上界 0≤bθ≤θ√A，[后冻结补�
 直接剩余项是原NS横向占据平均，或原临界固定弱channel／linear gain的专属预算及非消失A。原c=G²的gain和marked B输出gain不同，四dimers分别1/5与4/21，不能互换校准。下一批树／历史TV候选必须完整冻结独审后才采用。
 
 已证方差规范非零子序列、全矩、OS/聚类与分离点结构保留；统一正临界第四幅度、固定纯幂全实mesh唯一非Gaussian场和完整允许Möbius/SCT仍开放。本批没有原确切模型与完整量词的严格否定。
+
+
+## 108. 第二十四批：初始重叠逼出原横向响应
+
+[TV](../work/nonbridge-total-variation-payment-batch24.md)和[完整review](../work/review-nonbridge-total-variation-payment-batch24.md)保持P和chi4/c的真正Q，在normal或首次分离答案前停止。a0≥1、EP0 a0=c，B*=EP0 min(c−1,a0−1)，初始TV=(c−1−B*)/c；同一N5-H且δ≤1/2时B*≥βH>0。Q平均一步TV和J由真history telescope给cJ≥B*+l−c d_cut，d_cut≤l≤δ。
+
+T的全source-odds canonical payment接续为U≤cJ≤U+t⁻²l，U/W均按原μ、原target权重及1/V归一化。故W≥U≥βH−(t⁻²+2)δ。W是未支付的实际横向occupation，不是其上界已为Oδ；whole-history TV与局部TV和也不等同。
+
+## 109. 原首次似然带、标记与clock局部化
+
+[LB](../work/likelihood-band-localization-batch24.md)及[独审](../work/review-likelihood-band-localization-batch24.md)用真正UI likelihood按明确flag priority停于首次退出。HR22只在eventual-separation响应中给l+min(24/s,576/s²)的clock tail，异常l保留；从未声称全Q clock moment。
+
+固定M=16/βH、η=βH/24及足够大s，SL先固定宏观窗口/分离参数再取R0，得到Ureg≥βH/2−[t⁻²+3(M−1)]δ。所有计入查询的四初始标记分离、η<Zk<M、下一查询原点计入的clock≤sλR同时成立。最后一个overshoot答案必须计入；此前退出后返回者不重纳。不控制after-answer denominator、source parity odds或源基数。
+
+## 110. 两源真实conditional covariance与删点比较
+
+[C](../work/two-source-conditional-residual-batch24.md)及[独审](../work/review-two-source-conditional-residual-batch24.md)仅用实际S=u△z、query uv。Kzx=ECov(σz,σx|u,v)=Gzx−A Gux−B Gvx≥0，mixed pins下的monotone coupling给|Wxy|≤(a+b)(Kzx+Kzy)。DSS Cor1.3施于删除u,v后的真实mixed-field图；z,x都未删除时Kzx≤G_Dminusuv(z,x)，端点另以K=0处理。
+
+目标在z的删点分量之外是E=F=0的实际充分证书，未给沿历史positive capture。C的four-point展开仍有不连接pair-current质量差，不能全写成positive U4。空间上界保留N⁻²及全部query时间和；在ambient r≥0的原critical耦合子图才用原IR。该扇区不由旧NS或LB自动保证。
+
+## 111. 森林有限预算：独立证明并尊重已发表来源
+
+[森林v2](../work/tree-allocation-linear-budget-batch24.md)与[root完整独审](../work/review-tree-allocation-linear-budget-batch24.md)在有限自由铁磁森林任意非负源/观察window给A≤Lorig≤2δ，采用u≥0、D_u c_I D_u≤Id。cavity三次导数和precision根向telescope给exact positive edge excess。A>0的规范aligned弱bit在0≤θ≤1/√2有nonpositive covariance，θ1/3时≤−7δ/9。
+
+peer336LF已先发表这些共同结论、exact excess和更强非负optimal charge；负S/C² refinement也直接在其LF16中。必须带[后冻结归属](../input/tree-allocation-peer336-attribution-batch24.md)，不认领共同定理新颖性。仅保留不同magnetic-cavity证明、既有original-c/marked-B校准。v1、仅澄清θ非负的v2与真实版本记录都不改。此处不证明cubic有环预算。
+
+## 112. 完整审查和晚到读取各有边界
+
+TV新history部分由scale独审，其先前自著P/T只是输入转述，已有response的独审不重复计票。LB/C由response完整独审，C有root形成贡献；森林由root完整非作者审查。11冻结对象原字节保存，root整合与作者review-disposition不是额外独审。
+
+26来源分别记root及作者/reviewer的完整/选读/继承；peer336B11、peer339B5、peer333FRA/MG、peer331P27报告全文读，未全读的链接正文不列已审核前提。peer332ENTRY仅1–90行。C primary只核明定范围。零数学程序/旧checker执行，identity/link/tree/body-readback不作数学测试。
+
+## 113. 继续任务仍是原模型未付量
+
+先支付同H上Ureg或Wreg的真实core/横向时间平均；或建立实际critical的nonnegative linear/weak channel专属预算和非消失source信号。任意源GS、细分图SN、retained-core及cactus候选另作自然批次完整审核，不混进本批已采结论。
+
+即使H witness为正，固定纯幂、all-real mesh唯一场及全部Schwartz矩、同最终场OS/聚类、完整Möbius/SCT仍须各自证明。第24批没有完成也没有否定原固定三维临界联合命题。

@@ -1,0 +1,32 @@
+{
+  "scope": "Tree/forest original-allocation theorem T1–17; no repository or frozen batch23 file changed",
+  "status": "Version 2 prepared after root complete nonauthor proof review; reviewer will bind exact version separately",
+  "versions": [
+    {
+      "file": "next-batch-tree-allocation-linear-budget.md",
+      "bytes": 15813,
+      "git_blob": "05fb6c4987be433b340a868ed06fc9ec2fd381d6",
+      "sha256": "ef91495bab31ff22157e6db367151e3cdd6ae239144ed2f2c8da67f1c48aece4",
+      "LF": 256,
+      "CR": 0
+    },
+    {
+      "file": "next-batch-tree-allocation-linear-budget-v2.md",
+      "bytes": 15817,
+      "git_blob": "197df823834990cc90d20703f63bbbeaee7a9a03",
+      "sha256": "025ed3928d2f0cbad3a8b99aa973af5df619c8e51403bbc2119f2747a7a8c6c5",
+      "LF": 256,
+      "CR": 0
+    }
+  ],
+  "only_change": {
+    "location": "Section 5 immediately following T15",
+    "old": "Every \\(\\theta\\le1/\\sqrt2\\) is paid.",
+    "new": "Every \\(0\\le\\theta\\le1/\\sqrt2\\) is paid.",
+    "byte_delta": 4,
+    "machine_checked_exact_single_replacement": true
+  },
+  "reason": "Root nonauthor review noted that Every theta<=1/sqrt(2) should explicitly retain theta>=0 from the logistic-strength convention. The permitted interval is now 0<=theta<=1/sqrt(2). No formula or other proof text changed.",
+  "verification": "File identity and exact replacement checks only; no mathematical program, symbolic-algebra program, model enumeration or checker executed.",
+  "preservation": "Version 1 remains at its original path with unchanged bytes; v2 is a new file. No self-hash is included."
+}
