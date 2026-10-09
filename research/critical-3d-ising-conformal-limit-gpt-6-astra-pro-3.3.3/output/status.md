@@ -16,6 +16,12 @@
 
 CP/KR/CO 作者分别为 new_unit_intake / transport_review / foundation_audit，完整非作者审稿分别为 foundation_audit / new_unit_intake / transport_review，均 PASS、零必改。八冻结包194件、六规范正文保持原字节；[报告](continuation-core-occupation-2026-10-09.md)、[采用审计](../input/core-occupation-source-audit.md)、[清单](../input/core-occupation-source-manifest.json)、[来源包](../input/core-occupation/README.md)和[Gaussian 实际成功回执](../input/core-occupation/gaussian-interface-publication-receipt.json)列明全部范围。P32 guarded fixed-R KL 可积性已经付清，但其所需率与本批无权逆折扣仍未付；原全实唯一非高斯共形极限仍 OPEN。
 
+## 第103批：同一 TIP 观察上的长源信息定位
+
+[TSD](../work/tip-crossing-long-source-information-localization.md)和[完整非作者审稿](../work/review-tip-crossing-long-source-information-localization.md)全部 PASS、零必修。取整查询分量作为核心，branch 精确为一；RCF/SFN 的原 TIP source-square 预算给短源、低系数类的整个实际 KL \(\le Kt^{-2L}l/c\)。在同 H/SQ、原δ趋零分支，\(\Lambda=\delta^{-\theta}\)、\(K=\delta^{-(1-\theta)}\)、\(L=\lfloor a\log(1/\delta)\rfloor\)、\(0<a<\theta/[2\log(1/t)]\) 使该类与长源 canonical 部分均趋零，长源真实 core 加完整高系数 tail 仍承担 \((2\theta\eta_A/3)\log(1/\delta)-O(1)\)。
+
+距离为实际查询前剩余图的 nominal source 距离，全部费用保持真正Q、原c/V与最后crossing回答。它不是欧氏距离或发生频率下界；原幅度和完整共形极限仍OPEN。SFN/RCF/TPC旧机制保持归属，NI作者、native_query_intake完整非作者审查，root不增加独审票。[报告](continuation-tip-source-distance-2026-10-09.md)、[来源记录](../input/tip-source-distance-intake/source-identities.json)、[采用审计](../input/tip-source-distance-source-audit.md)、[第102批实际回执](../input/publication-batch102.json)区分历史extended-value范围、NI作者侧GI/TIP兼容、已发表P33/33427以及后出P34/CP-KR-CO，旧原串全部保留。
+
 ## 第102批：全有限强度的实际后验四阶张量
 
 [PAT](../work/posterior-appell-transfer-and-all-strength-tensors.md)与[完整非作者审查](../work/review-posterior-appell-transfer-and-all-strength-tensors.md)已 PASS、零必修。保留原单副本、原q=w/λ、V、实际输出分母和全部重复有序指标，反向核曲率、Appell对偶及确定性源校正给无维数损失的真实预测增益比较；固定次数多项式逼近真正落在UT已付目标类。
