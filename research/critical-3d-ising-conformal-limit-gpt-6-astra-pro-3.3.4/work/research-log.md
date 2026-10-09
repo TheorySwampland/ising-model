@@ -918,3 +918,10 @@ Root完整读六数学主/审稿和freeze、TCMv2/格式核查、48数学来源�
 完成LC-v2、early-clock-v2两份冻结成果的分别完整非作者审查及最小停时下标修订，保留两个v1和全部原来源／修订／审稿记录。原P晚Gaussian时钟整段损失经可观测首命中cQ支付，全实界2160/L²，固定H族界C_A log(eL)/L³；补入FW条件下固定绝对h、原首次空间退出与严格floor/索引尾归约，λ级早首项保持未付。
 
 [报告](../output/batch-43.md)、[地图](../input/remote-main-intake-batch43.md)、[来源](../input/batch43-source.json)、[采用](../input/adoption-scope-batch43.md)。实际B43 intake8992315c的own936与B42回执一致；21原样副本1357914 B／19919 LF，66来源／49去版本actor／21blob，历史与旁绑定分离。Root／来源／转录0新增数学票；所有数学程序0、收到helper执行0、其他unit写入0。完整原题OPEN；实际提交与完整raw核验在执行后另记。
+
+
+## 2026-10-09：第44批，原共同损失的无H绝对Gaussian时钟
+
+AC-v2经完整非作者审查，采用SSW原固定查询窗和SFC上边际：原Γ坏生成根尾6τ_M＋好根实际origin权重下界，付固定绝对clock及h_R=o(特定慢m_R)，全部实R、无H/IP-H或δ坍缩。严格mα_M>h、Γ不归一、原P未来score先丢及原两色规则保持。原lambda定义一项必修已修，v1和全部冻结源／审稿保留，root／版本／祖先不加数学票。
+
+[报告](../output/batch-44.md)、[地图](../input/remote-main-intake-batch44.md)、[来源](../input/batch44-source.json)、[采用](../input/adoption-scope-batch44.md)。cf505f3d intake own964与B43实际回执相同；14副本1233175 B／20880 LF，39声明／26actor／13blob，历史与当前旁表分开。数学程序0、收到helper0、其他unit写入0。Lλ及完整原题OPEN；实际发布与完整raw在完成后另记。

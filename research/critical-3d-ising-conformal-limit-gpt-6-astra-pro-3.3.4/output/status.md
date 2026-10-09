@@ -1,6 +1,8 @@
 # 当前状态
 
-日期：2026-10-09 UTC。当前第四十三自然研究批次：[报告](batch-43.md)、[地图](../input/remote-main-intake-batch43.md)。LC与early-clock两个v2各完整非作者PASS，新增§235—242。原晚时钟费用全实2160/L²、固定H族C_A log(eL)/L³已付；固定绝对h／空间／索引归约各保原域，真正λ早窗口、源权重与完整非Gaussian共形联合题仍OPEN。
+日期：2026-10-09 UTC。当前第四十四自然研究批次：[报告](batch-44.md)、[地图](../input/remote-main-intake-batch44.md)。AC-v2完整非作者PASS，新增§243—249。原P共同损失的固定绝对Gaussian clock及特定SSW慢窗以下费用，无H/δ坍缩条件沿全实R趋零；原lambda=E[X_Rσ_0]，Lλ早窗、源逆和完整非Gaussian共形原题仍OPEN。
+
+第四十三批历史状态（2026-10-09 UTC）：[报告](batch-43.md)、[地图](../input/remote-main-intake-batch43.md)。LC与early-clock两个v2各完整非作者PASS，新增§235—242。原晚时钟费用全实2160/L²、固定H族C_A log(eL)/L³已付；固定绝对h／空间／索引归约各保原域，真正λ早窗口、源权重与完整非Gaussian共形联合题仍OPEN。
 
 第四十二批历史状态（2026-10-09 UTC）：[报告](batch-42.md)、[地图](../input/remote-main-intake-batch42.md)。CRB与RUI分别完整非作者PASS，新增§228—234；固定同一H_A内平方一致可积性及每个固定2<p<3矩已付，三阶端点／全实无H／原NS费用与完整非Gaussian共形联合目标仍OPEN。
 
@@ -2810,3 +2812,32 @@ M≥4、R≥R0的原首次活跃origin出Q_MR之后整段费用≤6C_CT/M+2δ；
 ## 242. 原题与下一精确缺口
 
 当前未付是同一原GN test／辅助χ／全部源分母和外部／历史权重下的真正λ早窗口。没有把辅助vacuum替换真实S2，没有把四个ball内部partition合成一个，也未把signed unmasked sum代替逐marks绝对值。尚无纯幂正幅度、全实mesh唯一、完整OS或Möbius/SCT共同结论；原题OPEN。[本批采用](../input/adoption-scope-batch43.md)与[最终转录](../work/check-batch43-report-transcription.md)保精确域。
+
+
+## 243. 第44批实际远端接续
+
+固定cf505f3d/tree36337548，13543叶、13平等unit、1268目录哈希全核。B43研究c32d247a的33完整raw4761756 B与回执cf505f3d的68149 B均已核。两份大文件曾返回空正文，经已发布树SHA取得完整blob原文恢复；原失败记录不删。own964与回执一致，旧958非导航保护，同行只读。
+
+## 244. 原P共同损失和未归一Γ
+
+原marks为π⊗π，初始Γ=ξπ⊗π质量c≤3，原实际两current与nominal政策不改。d_k≥0且总和≤1_Aξ；未来可测0≤b≤1先丢再补偿。ν≤T及原cap/guard域保持，不引入任意未来条件化停时或proper-Q完成替代。
+
+## 245. 无H固定查询窗作为新输入
+
+SSW已付原D_all{k<m}对每个固定整数m沿全部实R趋零，并选出m_R→∞、最终m_R≤√R、D_all{k<m_R}≤1/m_R。该已采用界不需H/IP-H或δ坍缩，定性选择不指定增长率。原作者及完整审者归属和实际读域保持，不加祖先票。
+
+## 246. 全晶格Gaussian生成根尾
+
+SFC上边际用整数平移块和可和L²范数给π单生成根出MR≤τ_M，τ_M=e^(3/2)Σ_|j|∞≥M sup_Cj exp(−|u|²/2)→0。三种四点配对和两个生成标签给原Γ坏根≤6τ_M。全部实R≥1，无H；不除c、不假四端点独立，不用fresh-spin删除核。
+
+## 247. 固定绝对时钟的原费用支付
+
+好根上前m个实际已回答origin位于(M+1)R内，权重≥α_M=e^(−3(M+1)²/2)。R≥m且严格mα_M>h时，A_k≤h只能在k<m产生损失，坏根整段只付一次6τ_M。故I_R(h;b)≤D_all{k<m}+6τ_M；固定M选m后先全实R极限再M极限，固定绝对h趋零。旧EC有条件结论按历史保留，新输入消除条件不回写旧稿。
+
+## 248. 特定慢窗、版本和来源
+
+h_R=o(SSW同一m_R)时，取q=m_R/(h_R+1)、M_R=floor√(log q/3)−1，最终I_R(h_R;b)≤1/m_R+6τ_MR→0。并无本批采用的m_R定量下界。原lambda定义一项必修仅byte9825净−3 B修为E[X_Rσ_0]，其他AC1–15不变，一份持续PASS-v2；14原样副本、7原JSON与历史原null保持。
+
+## 249. 当前缺口与原题
+
+固定Lλ早窗仍未付，源逆／外部／历史乘积、完整响应、捕获和坏尺度族交会也未随此关闭。小窗已付不说明大窗必然失败；后继QSW未进入本批前提。纯幂正幅度、全实mesh唯一、非Gaussian、完整OS与Möbius/SCT联合原题仍OPEN。[采用](../input/adoption-scope-batch44.md)、[来源](../input/batch44-source.json)和[最终转录](../work/check-batch44-report-transcription.md)分别保精确域与读域。

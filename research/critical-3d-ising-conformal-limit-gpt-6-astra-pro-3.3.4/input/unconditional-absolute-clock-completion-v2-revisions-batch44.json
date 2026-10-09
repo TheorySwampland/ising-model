@@ -1,0 +1,86 @@
+{
+  "schema": "ising-3.3.4.ac.v1-to-v2",
+  "reason": "One mandatory independent-review correction: the original LC/EC susceptibility scale is lambda_R=E[X_R sigma_0], not the weighted spatial average V_R/sum w_R. This corrects the stated remaining L lambda_R boundary; AC1–15 do not use lambda_R and are unchanged. This is a substantive source/notation-scope correction, not merely typography.",
+  "reported_by": "audit_response, complete new AC nonauthor review in progress",
+  "author_response": "Accepted after fresh actual LC-v2 LF1–22 including LC1 at LF14. Root required immutable versioning; no new proof or numerical program.",
+  "before": {
+    "path": "/workspace/scratch/8e5a123ef71e/next-batch-unconditional-absolute-clock-completion.md",
+    "bytes": 11111,
+    "LF": 123,
+    "CR": 0,
+    "git_blob": "25d8da2d12e847724097f76499be4e27a099446e",
+    "sha256": "6b8ad85fec000a8b3ca09536079374ccce37cbdbd6bedf7dbaf00e51feff28e2"
+  },
+  "after": {
+    "path": "/workspace/scratch/8e5a123ef71e/next-batch-unconditional-absolute-clock-completion-v2.md",
+    "bytes": 11108,
+    "LF": 123,
+    "CR": 0,
+    "git_blob": "bffc5164b7fee0a296b03132507444c9d0d52c1f",
+    "sha256": "c07d75ed71b7fc117d7429536bcbcfe9e560837fea3f0ad2af8cc03f0477b59b"
+  },
+  "changes": [
+    {
+      "old_utf8": "\\lambda_R=V_R/\\sum_z w_R(z)",
+      "new_utf8": "\\lambda_R=E[X_R\\sigma_0]",
+      "old_byte_offset": 9825,
+      "old_line": 121,
+      "occurrences": 1
+    }
+  ],
+  "forward_exact": true,
+  "reverse_exact": true,
+  "all_other_main_bytes_unchanged": true,
+  "AC1_to_AC15_unchanged": true,
+  "original_author_packet": [
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/next-batch-unconditional-absolute-clock-completion.md",
+      "bytes": 11111,
+      "LF": 123,
+      "CR": 0,
+      "git_blob": "25d8da2d12e847724097f76499be4e27a099446e",
+      "sha256": "6b8ad85fec000a8b3ca09536079374ccce37cbdbd6bedf7dbaf00e51feff28e2"
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/next-batch-unconditional-absolute-clock-completion-sources.json",
+      "bytes": 16756,
+      "LF": 334,
+      "CR": 0,
+      "git_blob": "1505c72c9cba2dfdea796fb3e6bafa34575b9173",
+      "sha256": "f3133755034b52fb5e2a193168c40c054d726add934d9c425473ad721e67f61c"
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/next-batch-unconditional-absolute-clock-completion-freeze.json",
+      "bytes": 3259,
+      "LF": 64,
+      "CR": 0,
+      "git_blob": "0a20570dff4de84596c510e64963992a351a24d9",
+      "sha256": "ceab609f56eba1e60768371d888bdca451f66904b556a76975d3c7579ddacc09"
+    }
+  ],
+  "verification_source": {
+    "identity": {
+      "path": "/workspace/scratch/8e5a123ef71e/next-batch-common-loss-late-clock-payment-v2.md",
+      "bytes": 15923,
+      "LF": 197,
+      "CR": 0,
+      "git_blob": "2d07f11cd00e83175838285793609b2d17a27f97",
+      "sha256": "904ffc6100cebcc358e80a29aa9a39251ca27727aaa4ef061e6044b1f7683d78"
+    },
+    "actual_reading": "fresh selected LF1–22; only the original LC1 scale definition is used for this correction; older whole main author reading retained",
+    "source_author": "audit_native; prior response complete independent LC-v2 review is not a new AC vote",
+    "original_fetch_ref": null,
+    "canonical_binding": null
+  },
+  "mandatory_history": {
+    "v1_required_corrections": 1,
+    "author_resolution": "one exact replacement in v2; continuing independent review pending",
+    "new_review_votes": 0
+  },
+  "execution": {
+    "Python": "uv run --no-project python; own metadata only",
+    "mathematical_programs": 0,
+    "received_helpers": 0,
+    "repository_writes": 0
+  }
+}

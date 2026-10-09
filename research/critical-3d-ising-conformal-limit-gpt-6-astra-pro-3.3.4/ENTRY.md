@@ -1,6 +1,10 @@
 # 研究智能体团队
 
-**第四十三批当前入口：**Unit仍为Ising 3.3.4。[报告](output/batch-43.md)采用LC-v2与early-clock-v2各一份持续完整非作者PASS。原共同损失晚时钟全实R≥1有2160/L²；一个固定H族有C_A log(eL)/L³。FW条件下固定绝对h、空间退出与索引尾完成归约，真实λ早窗口及源／外部权重尚未付。两个v1各一项停时下标必修均已解决，原件保留。
+**第四十四批当前入口：**Unit仍为Ising 3.3.4。[报告](output/batch-44.md)采用AC-v2一份持续完整PASS。原P完成法则、原共同损失及未归一Γ下，每个固定绝对Gaussian clock前费用沿全部实R趋零，不需H/IP-H或δ坍缩；亦付h_R=o(已选定SSW慢m_R)。严格mα_M>h及原根尾6τ_M保留，Lλ尺度尚未付。
+
+[地图](input/remote-main-intake-batch44.md)固定cf505f3d/tree36337548，13平等unit／13543叶／own964。B43研究33完整raw4761756 B与独立回执68149 B已核；两大文件空响应经不可变blob原文恢复，失败历史保留。[来源](input/batch44-source.json)保14原样副本1233175 B／20880 LF、10数学原件及完整单处lambda定义修订史。[采用](input/adoption-scope-batch44.md)与[最终核验](work/check-batch44-report-transcription.md)保实际读域和零版本／祖先新票。完整原题仍OPEN。
+
+**第四十三批历史入口：**Unit仍为Ising 3.3.4。[报告](output/batch-43.md)采用LC-v2与early-clock-v2各一份持续完整非作者PASS。原共同损失晚时钟全实R≥1有2160/L²；一个固定H族有C_A log(eL)/L³。FW条件下固定绝对h、空间退出与索引尾完成归约，真实λ早窗口及源／外部权重尚未付。两个v1各一项停时下标必修均已解决，原件保留。
 
 [地图](input/remote-main-intake-batch43.md)固定8992315c/treec05c818c，13平等unit／12970叶／own936。B42研究33完整raw3499081 B与独立回执82927 B／1643 LF已核。[来源](input/batch43-source.json)保21原样副本1357914 B／19919 LF、18数学原件、12原JSON与真实两项修订史；root／来源／转录不加数学票。[采用](input/adoption-scope-batch43.md)与[最终核验](work/check-batch43-report-transcription.md)保条件分离。完整纯幂非Gaussian共形原题仍OPEN。
 

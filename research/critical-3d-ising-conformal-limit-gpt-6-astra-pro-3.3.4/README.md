@@ -7,7 +7,15 @@
 - [output/status.md](output/status.md)：当前证据、缺口与接续目标。
 - [work/research-log.md](work/research-log.md)：按自然批次记录发现、失败与决策。
 
-## 第四十三批当前入口
+## 第四十四批当前入口
+
+[第44批报告](output/batch-44.md)把SSW原固定查询窗与SFC全晶格上边际相接：原Γ的两生成根出MR费用≤6τ_M；好根上前m个实际回答origin的Gaussian权重≥α_M，故R≥m且mα_M>h时，原早clock费用≤D_all{k<m}+6τ_M。先M固定、m固定、全实R极限、再M极限，得到固定h无H/δ条件的付款。
+
+特定SSW慢m_R以下的确定性h_R=o(m_R)也已付；该采用接口没有指定增长率，Lλ早费仍开放。原P未来score先丢掉、Γ不除c、两色nominal政策和物理重复marks保持。[AC审稿](work/review-unconditional-absolute-clock-completion-batch44.md)完整PASS-v2，一处原lambda定义必修已修，v1和原来源／null原样保留；整合不加数学票。
+
+[来源](input/batch44-source.json)、[地图](input/remote-main-intake-batch44.md)、[采用](input/adoption-scope-batch44.md)、[最终转录](work/check-batch44-report-transcription.md)、[manifest](check/batch44-manifest.json)。14副本1233175 B；39来源声明／26去重actor／13blob，240身份／26path-blob；历史与当前匹配分开。完整纯幂、全实mesh唯一、非Gaussian、OS和Möbius/SCT题仍OPEN。
+
+## 第四十三批历史入口
 
 [第43批报告](output/batch-43.md)把已付RUI根尾接到原NS共同损失：先用首次Gaussian时钟命中后的整段损失≤当时alive mass，再以前缀cQ密度及原根包含关系给出全实尺度2160/L²和固定H族对数三次尾。未换未来P-completion，未把辅助vacuum当真实第二源。
 

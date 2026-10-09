@@ -2,7 +2,13 @@
 
 本目录保存与证明中具体代数风险对应的精确检查。所有脚本只使用 Python 标准库；使用仓库规定的 `uv run` 执行。
 
-## 第四十三批：原共同损失晚时钟与早尺度归约
+## 第四十四批：无H绝对Gaussian时钟
+
+[最终转录核验](../work/check-batch44-report-transcription.md)对应[报告](../output/batch-44.md)、[来源](../input/batch44-source.json)、[地图](../input/remote-main-intake-batch44.md)、[采用](../input/adoption-scope-batch44.md)及六导航；[manifest](batch44-manifest.json)按实际完成记录。AC-v2唯一持续完整PASS，原lambda定义mandatory1已修；Γ质量、未来score、两色政策、≥M尾、严格mα_M>h与全实限序保留。
+
+14原样副本1233175 B／20880 LF，10数学原件、7原JSON、11内嵌raw；240身份／26path-blob、39声明／26actor／13blob、110历史绑定／10三元组，当前45路径／135匹配。旧958非导航及六导航可逆性保护。只作字节／树／JSON／转录核验，数学程序0、收到helper0、其他unit只读。发布前fresh parent保护、实际CAS和完整原raw分别核准；原题OPEN。
+
+## 第四十三批历史：原共同损失晚时钟与早尺度归约
 
 [完整转录核验](../work/check-batch43-report-transcription.md)核[报告](../output/batch-43.md)、[来源](../input/batch43-source.json)、[地图](../input/remote-main-intake-batch43.md)、[采用](../input/adoption-scope-batch43.md)和六导航；[manifest](batch43-manifest.json)据实际完成的检查冻结。两个v2各一处mandatory已修、各一持续完整审稿，固定H／FW／空间／整数索引域与c、6、2160、floor+1逐项保持。
 
