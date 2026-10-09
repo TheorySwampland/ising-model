@@ -1,0 +1,70 @@
+{
+  "agent": "/root/b18_vacuum",
+  "current_repo_ref": "21ef5526a928359cec59b66170d99004c56966b8",
+  "complete_peer_reads": [
+    "VCB main and full review at ccb6a77cd94dba5393e76b87ba249555248974ea",
+    "CCE main and full review at frozen current ref",
+    "TSB main and full review at frozen current ref"
+  ],
+  "peer_navigation_scope": "Only initial current-status/README routing paragraphs were read; full bodies preserved in followup intake without full-read claim.",
+  "routing_only_overlap_queries": [
+    {
+      "status": "fulfilled",
+      "value": {
+        "content": [
+          {
+            "type": "text",
+            "text": "Action completed."
+          }
+        ],
+        "structuredContent": {
+          "results": []
+        },
+        "isError": false
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "content": [
+          {
+            "type": "text",
+            "text": "Action completed."
+          }
+        ],
+        "structuredContent": {
+          "results": []
+        },
+        "isError": false
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "content": [
+          {
+            "type": "text",
+            "text": "Action completed."
+          }
+        ],
+        "structuredContent": {
+          "results": []
+        },
+        "isError": false
+      }
+    }
+  ],
+  "sharpness_primary": {
+    "scope": "Only Definition 1.1, (1.9)-(1.10), and L(beta_c)=infinity at HTML LF82-95 used as the already retained sharpness input; later returned snippets not adopted.",
+    "retrieval": {
+      "content": [
+        {
+          "type": "text",
+          "text": "New lower bounds for the (near) critical Ising and 𝜑^4 models’ two-point functions (https://arxiv.org/html/2404.05700v2)\n【turn313view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"turn312view0\",\"lineno\":82}); Total lines: 696\nL70: These two results show that (if it exists) the critical exponent $\\eta$ satisfies $0\\leq\\eta\\leq 1$. We now survey existing results regarding the computation of $\\eta$.\nL71: In dimension $d=2$, the transfer matrix formalism leads to exact solutions of the Ising model [【53†Ons44】, 【54†KO49】, 【55†Yan52】]. This formalism was later used by Wu [【56†Wu66】, 【57†MW73】] to demonstrate that $\\eta=1/4$. Much more information was obtained on the two-point function through the proof of conformal invariance of Smirnov [【58†Smi10】], see for instance [【59†CHI15】] for a proof of conformal invariance of the spin correlations.\nL72: When $d=3$, the results are confined to the bounds $0\\leq\\eta\\leq 1$. However, the conformal bootstrap method provides precise predictions [【60†KPSDV16】] on the value of $\\eta$, with the most accurate numerical estimate being $\\eta\\approx 0.0362978(20)$.\nL73: When $d\\geq 4$, the mean-field regime can be derived. Lace expansion methods [【35†Sak07】, 【36†Sak15】, 【37†Sak22】] were applied in very large dimensions to obtain, not only that for both models $\\eta=0$, but also exact asymptotics for the critical two-point function, showing that it is equivalent (at large scales) to $A/|x|_{2}^{d-2}$ (where $A>0$ is a model-dependent constant).\nL74: For the case of the weakly-coupled $\\varphi^{4}$ model (i.e. with small coupling $g$), lace expansion was successfully implemented for $d\\geq 5$ in [【61†BHH21】]. The renormalisation group method was applied up to dimension $d=4$ to obtain exact asymptotics in this setup. More precisely, it was shown in [【33†ST16】] that for the weakly-coupled $\\varphi^{4}$ model in dimension $4$,\nL75:  | $$\\langle\\varphi_{0}\\varphi_{x}\\rangle_{\\beta_{c}}=\\frac{A}{|x|_{2}^{2}}(1+o(1)),$$  |  | (1.8)\nL76: \nL77: where $A>0$ and $o(1)$ tends to $0$ as $|x|_{2}$ tends to infinity. Away from these perturbative regimes, the best bounds on $\\eta$ are the ones given by (【62†1.6】) and (【63†1.7】).\nL78: In this paper, we obtain new (near) critical lower bounds on the two-point functions of these models when $d\\geq 3$. In particular, we establish a sharp lower bound when $d\\geq 5$, and an almost sharp lower bound (with a logarithmic error^{2}^{2} 2 Following the universality hypothesis, we expect the critical two-point functions of the four-dimensional models of interest to behave as in (【64†1.8】).) when $d=4$, showing that $\\eta=0$ in these dimensions.\nL79: We also obtain a new bound on $\\eta$ when $d=3$: if it exists, $\\eta\\leq 1/2$. When $d\\geq 4$, these results allow us to compute the critical exponent $\\nu$ associated with the blow-up near criticality of the correlation lengths $L(\\beta),\\>\\xi(\\beta)$, and $\\xi_{p}(\\beta)$ for $p>0$ (see (【65†1.10】), (【66†1.25】), and (【67†1.26】) below). To the best of our knowledge, this result is new in our setup.\nL80: Let us mention that the exponents $\\eta$ and $\\nu$ are usually more complicated to derive than the exponents $\\alpha,\\beta,\\delta,\\gamma$ (for the second derivative of the free energy, the magnetisation, and the susceptibility, see [【40†Aiz82】, 【68†AG83】, 【23†AF86】, 【32†BBS14】]) as they depend on the graph metric rather than intrinsic distances.\nL81: Although only stated in the case of the Ising and the $\\varphi^{4}$ models, we will show that these results extend for measures $\\rho$ that belong to the Griffiths–Simon class of measures, see Section 【16†3.1】.\nL82: ### 1.1 The main theorem: a new inequality for two-point functions\nL83: \nL84: Before stating the main results of this work, we introduce the distance below which, for $\\beta<\\beta_{c}$, the model recovers critical features. The following distance, called the sharp length, was introduced in [【69†DCT16】, 【43†Pan23】].\nL85: ###### Definition 1.1 (Sharp length).\nL86: \nL87: Let $\\rho$ correspond to either the Ising or the $\\varphi^{4}$ model. Let $\\beta>0$. Let $S$ be a finite subset of $\\mathbb{Z}^{d}$ containing $0$ and set\nL88: \nL89:  | $$\\varphi_{\\rho,\\beta}(S):=\\beta\\sum_{\\begin{subarray}{c}x\\in S\\\\\nL90: y\\notin S,\\>y\\sim x\\end{subarray}}\\langle\\tau_{0}\\tau_{x}\\rangle_{S,\\rho,\\beta}.$$  |  | (1.9)\nL91: \nL92: Define the sharp length by\nL93:  | $$L(\\beta)=L(\\rho,\\beta):=\\inf\\left\\{k\\geq 1:\\>\\exists S\\subset\\mathbb{Z}^{d},\\>0\\in S,\\>\\textup{diam}(S)\\leq 2k,\\>\\varphi_{\\rho,\\beta}(S)<1/2\\right\\},$$  |  | (1.10)\nL94: \nL95: where $\\textup{diam}(S):=\\max\\{|x-y|,\\>x,y\\in S\\}$. Note that $L(\\beta_{c})=\\infty$ (see [【43†Pan23】, Section 3.6]).\nL96: With this definition at hand, the Simon–Lieb inequality together with the infrared bound (【62†1.6】) yield the following result^{3}^{3} 3 For sake a completeness, here is a proof. Let $\\beta\\leq\\beta_{c}$ and $S\\subset\\mathbb{Z}^{d}$, finite, containing $0$, of diameter smaller than $2L(\\beta)$, and such that $\\varphi_{\\rho,\\beta}(S)<\\tfrac{1}{2}$. By (【62†1.6】), we may restrict ourselves to the case $|x|>2L(\\beta)$.\nL97: Iterating the Simon–Lieb inequality $k:=\\lfloor|x|/2L(\\beta)\\rfloor-1$ times with translates of $S$ gives $$\\langle\\tau_{0}\\tau_{x}\\rangle_{\\beta}\\leq\\varphi_{\\rho,\\beta}(S)^{k}\\max\\{\\langle\\sigma_{y}\\sigma_{x}\\rangle_{\\beta}:y\\notin\\Lambda_{L(\\beta)}(x)\\}\\leq 2^{-k}\\frac{C}{L(\\beta)^{d-2}},$$ where we used (【62†1.6】) in the second inequality. Equation (【70†1.11】) follows from choosing $c$ appropriately.: there exist $c,C>0$ such that, if $\\beta\\leq\\beta_{c}$ and $x\\in\\mathbb{Z}^{d}\\setminus\\{0\\}$,\nL98:  | $$\\langle\\tau_{0}\\tau_{x}\\rangle_{\\beta}\\leq C\\Big(\\frac{1}{|x|\\wedge L(\\beta)}\\Big)^{d-2}\\exp\\Big(-c\\frac{|x|}{L(\\beta)}\\Big).$$  |  | (1.11)\nL99: \nL100: Our main result is the following inequality. If $n\\geq 1$, introduce the hyperplane $\\mathbb{H}_{n}:=\\{x\\in\\mathbb{Z}^{d}:\\>x_{1}=n\\}$ and denote by $\\mathcal{R}_{n}$ the orthogonal reflection with respect to $\\mathbb{H}_{n}$. Also introduce the box $\\Lambda_{n}:=[-n,n]^{d}\\cap\\mathbb{Z}^{d}$.\nL101: ###### Theorem 1.2.\nL102: \nL103: Let $d\\geq 3$. There exist $c_{0},N_{0}>0$ such that for all $\\beta\\leq\\beta_{c}$ and for all $N_{0}\\leq n\\leq L(\\beta)$,\nL104: \nL105:  | $$\\beta\\sum_{\\begin{subarray}{c}x,y\\in\\Lambda_{n}\\\\\nL106: y\\sim x\\end{subarray}}\\left(\\langle\\tau_{0}\\tau_{x}\\rangle_{\\beta}-\\langle\\tau_{0}\\tau_{\\mathcal{R}_{n}(x)}\\rangle_{\\beta}\\right)\\langle\\tau_{y}\\tau_{\\mathcal{R}_{n}(y)}\\rangle_{\\beta}\\geq c_{0}.$$  |  | (1.12)\nL107: We briefly explain the strategy of proof of the above inequality and stress that it does not use reflection positivity. We prove the result for the Ising model first and then extend it to the $\\varphi^{4}$ model (and in fact, to all models in the Griffiths–Simon class of measures) using the Griffiths–Simon approximation (see Proposition 【71†3.2】).\nL108: Focusing now on the Ising model, one may obtain a lower bound on the model’s two-point function at criticality by noticing that $\\varphi_{\\beta_{c}}(\\Lambda_{n})\\geq 1$, and additionally using Griffiths’ inequality together with the MMS inequalities (see for instance [【43†Pan23】, Section 3.6]). Our method is a refinement of this inequality which consists in using the above observation for a well-chosen— random— set $S$ instead of $\\Lambda_{n}$.\nL109: The randomness of this set is obtained through the use of the random current representation of the Ising model, see Section 【13†2.1】. The result will follow from an appropriate application of the switching principle to a reflected current, see Section 【14†2.2】. Such reflected currents have been used in [【72†ADCTW19】] to derive a Messager–Miracle-Solé inequality without using reflection positivity.\nL110: The regularity properties provided by reflection positivity (see [【42†ADC21】, Section 5] or [【43†Pan23】, Section 3]) allow one to turn the inequality of Theorem 【73†1.2】 into a pointwise lower bound on the two-point function that is valid for all dimensions $d\\geq 3$. Let $\\mathbf{e}_{i}$ be the unit vector of $i$-th coordinate equal to $1$.\nL111: ###### Theorem 1.3.\nL112: \nL113: Let $d\\geq 3$. There exist $c_{1},N_{1}>0$ such that for all $\\beta\\leq\\beta_{c}$ and for all $N_{1}\\leq n\\leq L(\\beta)$,\nL114: \nL115:  | $$\\langle\\tau_{0}\\tau_{n\\mathbf{e}_{1}}\\rangle_{\\beta}\\geq\\frac{c_{1}/\\beta}{\\displaystyle\\chi_{4n}(\\beta)+n^{d-2}\\sum_{0\\leq k\\leq 4n}(k+2)\\langle\\tau_{0}\\tau_{k\\mathbf{e}_{1}}\\rangle_{\\beta}}.$$  |  | (1.13)\nL116: ###### Proof.\nL117: \nL118: Let $c_{0},N_{0}>0$ be given by Theorem 【73†1.2】. Let $\\beta\\leq\\beta_{c}$ and $n\\geq N_{0}$. The constants $C_{i}>0$ below only depend on the dimension. Divide the sum on the left-hand side of (【74†1.12】) according to whether $-n\\leq x_{1}\\leq\\lfloor n/2\\rfloor$ or $\\lfloor n/2\\rfloor<x_{1}\\leq n$. By the MMS inequalities,\nL119:  | $\\displaystyle\\sum_{\\begin{subarray}{c}x,y\\in\\Lambda_{n}\\\\\nL120: x_{1}\\leq\\lfloor n/2\\rfloor\\\\\nL121: y\\sim x\\end{subarray}}\\left(\\langle\\tau_{0}\\tau_{x}\\rangle_{\\beta}-\\langle\\tau_{0}\\tau_{\\mathcal{R}_{n}(x)}\\rangle_{\\beta}\\right)\\langle\\tau_{y}\\tau_{\\mathcal{R}_{n}(y)}\\rangle_{\\beta}$  | $\\displaystyle\\leq\\sum_{\\begin{subarray}{c}x,y\\in\\Lambda_{n}\\\\\nL122: \\>x_{1}\\leq\\lfloor n/2\\rfloor\\\\\nL123: y\\sim x\\end{subarray}}\\langle\\tau_{0}\\tau_{x}\\rangle_{\\beta}\\langle\\tau_{y}\\tau_{\\mathcal{R}_{n}(y)}\\rangle_{\\beta}$  |  | (1.14)\nL124:  |  | $\\displaystyle\\leq 2d\\chi_{n}(\\beta)\\langle\\tau_{0}\\tau_{(n-2)\\mathbf{e}_{1}}\\rangle_{\\beta}$  |  | (1.15)\nL125:  |  | $\\displaystyle\\leq 2d\\chi_{n}(\\beta)\\langle\\tau_{0}\\tau_{\\lfloor n/4\\rfloor}\\rangle_{\\beta},$  |  | (1.16)\nL126: where we used that if $y$ contributes to the above sum, $|y-\\mathcal{R}_{n}(y)|\\geq 2[n-(\\tfrac{n}{2}+1)]=n-2$.\nL127: If $\\lfloor n/2\\rfloor<x_{1}\\leq n$, using the spectral representation of these models and the MMS inequalities, we obtain the following gradient estimate^{4}^{4} 4 The gradient estimate is obtained similarly as in [【42†ADC21】, Proposition 5.9]: using the spectral representation of the Ising model, for all $x_{\\bot}\\in\\mathbb{Z}^{d-1}$, there exists a measure $\\mu=\\mu(x_{\\bot},\\beta)$ on $[0,1]$ such that for all $k\\geq 1$, $$\\langle\\tau_{0}\\tau_{(k,x_{\\bot})}\\rangle_{\\beta}=\\int_{0}^{1}\\lambda^{k}\\text{d}\\mu(\\lambda).$$ The above display implies that $$\\langle\\tau_{0}\\tau_{(k,x_{\\bot})}\\rangle_{\\beta}-\\langle\\tau_{0}\\tau_{(k+1,x_{\\bot})}\\rangle_{\\beta}=\\dfrac{1}{k}\\int_{0}^{1}k\\lambda^{k}(1-\\lambda)\\text{d}\\mu(\\lambda).$$ The estimate (【75†1.17】) follows by telescoping and replacing $k\\lambda^{k}(1-\\lambda)$ by $C\\lambda^{\\lfloor k/2\\rfloor}$ for some constant $C>0$.\nL128:  | $$\\langle\\tau_{0}\\tau_{x}\\rangle_{\\beta}-\\langle\\tau_{0}\\tau_{\\mathcal{R}_{n}(x)}\\rangle_{\\beta}\\leq C_{1}\\frac{|x-\\mathcal{R}_{n}(x)|}{n}\\langle\\tau_{0}\\tau_{\\lfloor n/4\\rfloor\\mathbf{e}_{1}}\\rangle_{\\beta}.$$  |  | (1.17)\nL129: \nL130: Using (【75†1.17】) and the MMS inequalities one more time, we get\nL131:  | $\\displaystyle\\sum_{\\begin{subarray}{c}x,y\\in\\Lambda_{n}\\\\\nL132: x_{1}>\\lfloor n/2\\rfloor\\\\\nL133: y\\sim x\\end{subarray}}\\left(\\langle\\tau_{0}\\tau_{x}\\rangle_{\\beta}-\\langle\\tau_{0}\\tau_{\\mathcal{R}_{n}(x)}\\rangle_{\\beta}\\right)\\langle\\tau_{y}\\tau_{\\mathcal{R}_{n}(y)}\\rangle_{\\beta}$  | $\\displaystyle\\leq C_{1}\\frac{\\langle\\tau_{0}\\tau_{\\lfloor n/4\\rfloor\\mathbf{e}_{1}}\\rangle_{\\beta}}{n}\\sum_{\\begin{subarray}{c}x,y\\in\\Lambda_{n}\\\\\nL134: \\>x_{1}>\\lfloor n/2\\rfloor\\\\\n"
+        }
+      ],
+      "isError": false
+    }
+  },
+  "new_theorems": "In development, not frozen; source complete-read receipts are not independent reviews of these new theorems."
+}

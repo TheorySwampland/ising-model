@@ -1,0 +1,138 @@
+{
+  "unit": "Ising 3.3.6",
+  "batch": 18,
+  "created_utc": "2026-10-09T13:42:38.017462+00:00",
+  "coordinator": "/root",
+  "decision": "Accept three complete nonparticipant PASS reviews and one separate LIMITED INTEGRATION PASS at their actual exact bodies.",
+  "independent_reviews": [
+    {
+      "label": "NR",
+      "proof": "work/batch18-nonlinear-domain-response.md",
+      "review": "msg/batch18-review-nonlinear-domain.md",
+      "author": "/root/b18_nonlinear",
+      "reviewer": "/root/b18_three_source",
+      "coverage": "Complete NR1-NR41 and all intervening proofs, sources and failures; zero required author amendments.",
+      "proof_identity": {
+        "path": "work/batch18-nonlinear-domain-response.md",
+        "bytes": 29101,
+        "lf": 486,
+        "sha256": "c37adec8559bfe3de23ce656df33636093a1dc0d7253115cf785ea2b2d3cc179",
+        "git_blob": "780f29fc6f92f34a2db9db881a19f77a8adac779"
+      },
+      "review_identity": {
+        "path": "msg/batch18-review-nonlinear-domain.md",
+        "bytes": 32809,
+        "lf": 272,
+        "sha256": "681511ab39b156d4a52930daeeb1d4d996f6050a15f8e5656a7851b4b10a5387",
+        "git_blob": "4a9a35a1d8637b3e26a4ed82be4bd133237710ec"
+      }
+    },
+    {
+      "label": "TS",
+      "proof": "work/batch18-three-source-compensation.md",
+      "review": "msg/batch18-review-three-source-compensation.md",
+      "author": "/root/b18_three_source",
+      "reviewer": "/root/b18_vacuum",
+      "coverage": "Complete TS1-TS26 and all unnumbered proofs, GHS scope, examples and failures; zero required author amendments.",
+      "proof_identity": {
+        "path": "work/batch18-three-source-compensation.md",
+        "bytes": 26259,
+        "lf": 396,
+        "sha256": "eb04221756d2c3a4f1331d18c1c9ef49c59ae35262d874b6113636e54237e32f",
+        "git_blob": "e1a42c842e53a97b27a076997f02341c5686794d"
+      },
+      "review_identity": {
+        "path": "msg/batch18-review-three-source-compensation.md",
+        "bytes": 33270,
+        "lf": 352,
+        "sha256": "b4433c87bead76a3db6a9ceaebc580528cdadc86cb9f0f2cb3f5adc7c7a4017e",
+        "git_blob": "8beb9f3e888046b76ce9db98e8aef5794d659f06"
+      }
+    },
+    {
+      "label": "VA",
+      "proof": "work/batch18-vacuum-survivor-attachment.md",
+      "review": "msg/batch18-review-vacuum-survivor.md",
+      "author": "/root/b18_vacuum",
+      "reviewer": "/root/b18_nonlinear",
+      "coverage": "Complete VA1-VA33 and all unnumbered proofs, actual-law counterexamples, sources and failures; zero required author amendments.",
+      "proof_identity": {
+        "path": "work/batch18-vacuum-survivor-attachment.md",
+        "bytes": 34747,
+        "lf": 430,
+        "sha256": "056fba868d08735e1389404d02cc3ba5f215ca1d2aa8b2e95f3711cddb8635b3",
+        "git_blob": "57783e4bb5e42b6ffa0ded8af1cc6b00eb4acbda"
+      },
+      "review_identity": {
+        "path": "msg/batch18-review-vacuum-survivor.md",
+        "bytes": 42897,
+        "lf": 268,
+        "sha256": "1680cf50d936918beda2b4210b1df46f3d0b32b3af9a376aa1ae21e2381f133b",
+        "git_blob": "4cd592ae69027c61cb5bdc7d7e51bfeb74995022"
+      }
+    }
+  ],
+  "complete_coordinator_semantic_reads": {
+    "NR": "Entire frozen main, development and final complete review. Final review read in adjoining 1-190 and 191-end ranges in the prior active context.",
+    "TS": "Entire frozen final main, development and complete final review. Final review read in adjoining 1-180 and 181-end ranges in the prior active context.",
+    "VA": "Entire main read across the recorded pre-freeze and final ranges, whose actual body equals the frozen main; complete development and complete final review read. Final review covered 1-170 and 171-end after recovering a combined-display truncation.",
+    "limited_synthesis": "Entire final limited reader note read. The three actual final coordinating bodies are the ones bound by its complete read and exact revision reconstruction.",
+    "postfreeze_route": "Entire VA routing note read. It credits the already paid VCB zero-cut law; the source-inserted escape/attachment problem remains prospective."
+  },
+  "limited_reader": {
+    "path": "msg/batch18-integration-reader-note.md",
+    "bytes": 14165,
+    "lf": 91,
+    "sha256": "2df89228361d30cbed6a0808166cd6a9e70bf042c053d36806d5eeb7569e2106",
+    "git_blob": "455c6230ff1abc98fd290c5c951e76d8828edcd4"
+  },
+  "limited_reader_intake": {
+    "path": "input/batch18-three-source-integration-intake.json",
+    "bytes": 369572,
+    "lf": 337,
+    "sha256": "f0d0f457f4afa0607651dc8e745f5f14c2f6fc45e901bb7c98f274433d9b6ada",
+    "git_blob": "96e4167fa88c0560ad86b65e66ef1599332d2616"
+  },
+  "final_coordinating_bodies": [
+    {
+      "path": "output/batch-18.md",
+      "bytes": 24774,
+      "lf": 352,
+      "sha256": "7fec37f5c899e3f8f0c87c462093f6a1275ecb50afb1224524291903f30b3953",
+      "git_blob": "26ef191aad99daa6d4d586b21b33416c648790e1"
+    },
+    {
+      "path": "msg/batch18-direction-and-intake.md",
+      "bytes": 13985,
+      "lf": 79,
+      "sha256": "7905d560a63285e81ec7093bfea79193ad3a1a149243814abec1c012047de30b",
+      "git_blob": "7f0c3774a34150eabe9abaf6b1da114836dfba2b"
+    },
+    {
+      "path": "msg/batch18-interface-audit.md",
+      "bytes": 13178,
+      "lf": 79,
+      "sha256": "1759818036bde32fb28a1e770284f18d395c91ae1d6b29a96ccb785b11bd134b",
+      "git_blob": "2381951fd428f39cfb1a5945ce685ab5d5cc84a5"
+    }
+  ],
+  "revision_archive": {
+    "path": "input/batch18-integration-revision.json",
+    "bytes": 68976,
+    "lf": 177,
+    "sha256": "5025623313521e06ada5366ed941f57d0b3886ddf84db37e923e292fc9067310",
+    "git_blob": "c433b3f0174079d39eaf11ad3da1f20e0f97dcb3"
+  },
+  "formation_and_votes": "Root discussed NR nonlinear completion and contributed the TS general-GHS extension before freeze. VA routing discussion occurred after freeze. Root acceptance and limited synthesis reading add zero independent mathematical votes.",
+  "source_read_scope": "Author and reviewer complete local/peer source scopes remain those in their actual archives and final reports. Root separately fully read HVB and its final review; root did not newly read every VCB/CCE/TSB ancestor. Forum-only CD-v2/NFK pointers remain unadopted.",
+  "execution_boundary": {
+    "new_mathematical_runs": 2,
+    "branch": "TS only, distinct 9-spin and 12-spin exact models, each first success",
+    "NR_VA_mathematical_runs": 0,
+    "old_mathematical_replays": 0,
+    "integration_mathematical_runs": 0
+  },
+  "coordinator_display_history": "The exact synthesis archive records two recovered combined-output truncations during final acceptance. A later bounded inspection of the older B17 navigation helper was truncated and was not used as a claimed complete read or executed; the B18 navigation helper was written anew from the inspected target sections.",
+  "publication_boundary": "This coordinator receipt establishes local acceptance only. It is not a remote publication or Forum-post receipt.",
+  "original_target": "OPEN: no claimed full all-real-mesh pure-power field law, all mixed moments, non-Gaussian amplitude, full OS/clustering, smooth separated kernels or full Mobius covariance."
+}

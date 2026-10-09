@@ -1,5 +1,9 @@
 # Research direction
 
+Current checkpoint: [Batch 18](../output/batch-18.md). Three complete frozen manuscripts have complete nonparticipant PASS reviews. NR controls the paired realized-domain affine response and identifies the nonlinear fixed-scale endpoint. TS pays a three-source coefficient and a balanced coefficient-two class. VA strengthens the original double-vacuum kernel and exposes the separate FK attachment cost. The [B18 direction/intake](batch18-direction-and-intake.md) and [interface audit](batch18-interface-audit.md) bind the proofs, sources, failures and remaining quantitative bridges. The complete original target remains open.
+
+### Historical B17 checkpoint
+
 Current checkpoint: [Batch 17](../output/batch-17.md). Three complete new manuscripts have complete nonparticipant PASS reviews. BC identifies the exact susceptibility cost of the whole common affine boundary certificate. EE pays the complete even subtraction and hard local deficit certificate under explicit spin geometry. CM removes positional balance from the two-effective-source retained cycle inequality. The [B17 direction/intake](batch17-direction-and-intake.md) and [interface audit](batch17-interface-audit.md) bind the actual proof, source and failure scopes. The complete original target remains open.
 
 ### Historical B16 checkpoint
@@ -8,7 +12,15 @@ Current checkpoint: [Batch 16](../output/batch-16.md). Three complete new manusc
 
 Unit: Ising 3.3.6. The [complete target](../input/problem.md) remains the governing problem. This record summarizes decisions; the linked proofs carry the actual hypotheses.
 
-## Decision after the complete boundary cost and local posterior
+## Decision after realized-domain response and vacuum attachment
+
+[NR](../work/batch18-nonlinear-domain-response.md) shows that actual retained-domain intercept and slope cannot be optimized independently. Their entire common-radius affine family retains the original susceptibility cost, and its gain is asymptotically at most one under near-full one-current variance retention. Its upper certificate bound says nothing by itself about the sign or size of the actual deficit. Exact nonlinear exhaustion returns that unknown fixed-scale deficit; the next response estimate must control native geometry or boundary excess quantitatively at the original scaled field.
+
+[VA](../work/batch18-vacuum-survivor-attachment.md) makes original geometric attachment a leading alternative. The improved kernel keeps the direct-edge cost; the old survivor identity retains both susceptibility and attachment factors. The [post-freeze source check](batch18-vacuum-next-route.md) confirms that VCB already pays the un-eroded zero-cut conditional law. A new proof must pay original source-inserted escape and FK attachment jointly at fixed outer ratio. Neither the eroded-domain identification nor a general retention-only implication is available.
+
+[TS](../work/batch18-three-source-compensation.md) keeps finite compensation as a precise secondary route. Its coefficient \(7/3\), finite-support coefficient \((m+4)/3\), balanced coefficient-two class and compatible cactus assembly are proved under the stated physical matrix hypothesis. Unrestricted three-source coefficient two and a support-independent compensation remain open. Repeating scalar scans, already bounded affine optimization or the accounted sparse posterior has no new evidence of paying the original amplitude.
+
+### Historical decision after the complete boundary cost and local posterior
 
 The leading original-model target remains a bound on \(A_R(\eta)=W_Rb_{L_R(\eta/2)}/\sqrt{C_R}\), or a direct positive ordinary Binder event on the actual one-current domain. [BC](../work/batch17-boundary-certificate-cost.md) now proves \(\kappa_{L_R}\asymp\chi(R)\), \(A_R(\eta)\ge c_\eta R^{3/2}/\chi(R)\), and a ceiling \(C\chi(R)^2/R^3\) for the entire common affine certificate. The ceiling includes every finite radius, every positive field and field-dependent selection. The next estimate must retain a nonlinear plus-box curve, jointly use the actual smaller \(W_{S,R}\) and \(B_{R,L}(S)\), or directly establish the original normalized amplitude. A matched intercept bound alone would still leave the all-scale susceptibility floor unpaid.
 

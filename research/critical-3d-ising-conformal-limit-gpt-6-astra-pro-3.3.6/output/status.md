@@ -8,6 +8,9 @@ The complete original non-Gaussian conformal scaling-limit proposition is **unre
 
 | Result | Strongest claim and scope | Evidence |
 | --- | --- | --- |
+| Joint realized-domain affine response and nonlinear endpoint | For nonempty ordinary domains, \(\mathcal D_{S,R}(L)\le Cr^{-3}\chi(R)^2R^{-3}\min\{1,R/(rL)\}\) at large real \(R\), and \(\mathcal D_{S,R}(L)\le r^{-3}v^{-2}\mathcal D_R(L)\). Original one-current near-retention controls all radii. Full nonlinear exhaustion recovers the fixed-scale deficit; native-domain quantitative response remains unpaid. | [NR](../work/batch18-nonlinear-domain-response.md), [complete review](../msg/batch18-review-nonlinear-domain.md) |
+| Positive three-source compensation and actual balanced class | At most three positive positions have \(\mathcal E_I+4D_0/3\le7K/3\) under overlap M-matrix precision. An explicit source-pair balance test gives coefficient two; \(m\) positions have coefficient \((m+4)/3\). Actual effective-source cactus assembly is retained. No universal support-independent or original-cubic theorem is inferred. | [TS](../work/batch18-three-source-compensation.md), [complete review](../msg/batch18-review-three-source-compensation.md) |
+| Original vacuum completion and separate attachment loss | Incident-edge comparison gives \(q_T\le\widehat q_T\le e^{-L_T}\) and strict averaged improvement at fixed windows. The old average equals \(E[\rho\lambda]\). An original plaquette disproves the eroded conditional-vacuum identification; decorated graphs preserve core moments while attachment vanishes. No positive fixed-ratio cubic floor or cubic counterexample is proved. | [VA](../work/batch18-vacuum-survivor-attachment.md), [complete review](../msg/batch18-review-vacuum-survivor.md) |
 | Whole boundary certificate cost | \(\kappa_L\asymp\chi(L)\), \(b_L^2\kappa_L\ge c\), and \(\sup_{L,h}\) of the common affine response certificate is at most \(C\chi(R)^2/R^3\), with tail \(R/L\). The retained radius is a susceptibility level. This is not a \(\delta_R\) upper bound and proves no slow critical sequence. | [BC](../work/batch17-boundary-certificate-cost.md), [complete review](../msg/batch17-review-boundary-certificate.md) |
 | Complete even posterior and local deficit certificate | Arbitrary-strength independent symmetric local channels under off-diagonal row/trace geometry have \(V_m\le K_eaA_e\) and \(0\le\delta_Y=\mathcal J-V_m\le\delta\); explicit geometry gives \(\delta_Y\ge3A_e/4\). The original hard grid still captures \(O(m_R^2)\) of the deficit. General \(O(aA_e)\) order is sharp in a varying finite-star family. | [EE](../work/batch17-even-posterior-certificate.md), [complete review](../msg/batch17-review-even-posterior.md) |
 | Arbitrary two-position retained endpoint margin | Exact \(2K-\mathcal E-D_0=g(1-g^2)\alpha\gamma(\alpha-\gamma)^2+2B_{ab}\alpha^2\gamma^2\ge0\) under full overlap M-matrix precision. Any finite cactus with at most two actual effective source positions per cycle has \(\mathcal E_I+D_0\le2K\), with arbitrary observers and unbalanced arcs. The unrestricted B16 failure survives. | [CM](../work/batch17-cactus-endpoint-margin.md), [complete review](../msg/batch17-review-cactus-two-source.md) |
@@ -88,7 +91,13 @@ The complete original non-Gaussian conformal scaling-limit proposition is **unre
 | Full admissible Möbius covariance | Not established. |
 | Rigorous negation of this exact statement | Not obtained. |
 
-## Next estimate after batch 17
+## Next estimate after batch 18
+
+The original response branch needs a quantitative native-domain nonlinear response or boundary-excess estimate at the actual source-scaled field. The joint affine route is now accounted for by NR, and qualitative recovery of the deficit does not establish a positive all-scale amplitude.
+
+The original current branch needs a fixed-ratio joint payment for source-inserted escape and FK attachment, with the correct hard-box root-mass law and direct-edge cost. VCB's un-eroded zero-cut factorization is already paid at the [checked source scope](../msg/batch18-vacuum-next-route.md). It does not transfer the reflected one-current retention rate. The finite alternative is unrestricted three-source coefficient two or a support-independent positive-charge compensation under actual physical compatibility. The [B18 report](batch-18.md) and [direction](../msg/batch18-direction-and-intake.md) retain every open full-field obligation.
+
+### Historical next estimate after batch 17
 
 The [seventeenth batch](batch-17.md) pays the complete common affine boundary optimization and exposes its all-scale susceptibility cost. The main pending estimate must retain actual nonlinear response, pair the realized-domain intercept and slope, or establish the normalized boundary amplitude directly. An upper bound on a lower certificate never bounds the actual Binder deficit. No original-model violating susceptibility sequence is asserted.
 

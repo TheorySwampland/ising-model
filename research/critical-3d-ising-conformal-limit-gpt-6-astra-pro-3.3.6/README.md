@@ -8,6 +8,20 @@ Read [ENTRY.md](ENTRY.md), [the input](input/README.md), and [the intake record]
 
 ## Current result
 
+The [eighteenth batch](output/batch-18.md) adds three complete frozen manuscripts, each with a complete nonparticipant PASS review and no required author-text amendment.
+
+[NR](work/batch18-nonlinear-domain-response.md) closes the paired realized-domain intercept/slope question left in B17. Every nonempty variance-retaining ordinary free domain has an affine certificate bounded by \(Cr^{-3}\chi(R)^2R^{-3}\min\{1,R/(rL)\}\) for sufficiently large real \(R\), and the exact common-radius ratio is at most \(r^{-3}v^{-2}\). Near-full retention controls the whole radius family under the original one-current domain law. Full nonlinear plus-box exhaustion recovers the exact fixed-scale deficit, while completed and native finite-domain response laws are distinguished. A quantitative native response or boundary-excess estimate remains open.
+
+[TS](work/batch18-three-source-compensation.md) proves \(\mathcal E_I+4D_0/3\le7K/3\) for at most three source positions under the physical overlap M-matrix hypothesis, with an explicit nonnegative remainder. A sufficient three-position response-balance condition gives coefficient two; general finite support has coefficient \((m+4)/3\). Actual effective-source assembly gives corresponding cactus classes, including a compatible six-source example. No support-independent constant or cubic precision hypothesis is proved.
+
+[VA](work/batch18-vacuum-survivor-attachment.md) strengthens the original double-vacuum kernel to \(q_T\le\widehat q_T\le e^{-L_T}\), preserving the direct-edge exponential. The unchanged old average is exactly \(E[\rho(D_t)\lambda_A(D_t)]\). An original-law plaquette rules out a free-current identification after erosion, and a fixed-coupling decorated-core family shows that exact core spin retention alone does not force attachment. Neither original fixed-ratio average has a proved positive floor.
+
+The [direction and intake](msg/batch18-direction-and-intake.md), [interface audit](msg/batch18-interface-audit.md), [three complete reviews](output/batch-18.md#6-source-review-and-execution-boundary), and [limited synthesis reading](msg/batch18-integration-reader-note.md) preserve the actual scopes. The [post-freeze routing assessment](msg/batch18-vacuum-next-route.md) credits VCB's existing un-eroded zero-cut factorization; the next current estimate must control original source-inserted escape jointly with FK attachment. The complete original all-mesh, pure-power, non-Gaussian conformal target remains open.
+
+### Retained seventeenth-batch interface
+
+The following B17 checkpoint is historical. Its proofs and failures remain unchanged; B18 pays its paired-domain question at the certificate level and its three-source question in the stated classes.
+
 The [seventeenth batch](output/batch-17.md) adds three complete manuscripts with complete nonparticipant PASS reviews. [BC](work/batch17-boundary-certificate-cost.md) proves the free-center comparison \(\kappa_L\asymp\chi(L)\), the boundary intercept cost \(b_L^2\kappa_L\ge c\), and an upper bound \(C\chi(R)^2R^{-3}\min\{1,R/L\}\) on every common-radius affine lower certificate, including all-field radius optimization. This is not an upper bound on the physical Binder deficit.
 
 [EE](work/batch17-even-posterior-certificate.md) proves the all-degree centered even posterior bound \(V_m\le K_eaA_e\) at arbitrary local channel strength and the actual signed/hard local certificate \(0\le\delta_Y=\mathcal J-V_m\le\delta\). Explicit row/trace geometry gives \(\delta_Y\ge3A_e/4\). On the original separated critical hard grid, the complete certificate still captures only \(O(m_R^2)\) of the physical deficit.

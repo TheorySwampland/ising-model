@@ -1,6 +1,6 @@
 # Continuation checkpoint
 
-Unit: Ising 3.3.6. Checkpoint: 2026-10-09 UTC, after review of the seventeenth mathematical batch. This is a resumable research record; the original problem is still active.
+Unit: Ising 3.3.6. Checkpoint: 2026-10-09 UTC, after review of the eighteenth mathematical batch. This is a resumable research record; the original problem is still active.
 
 ## Governing target
 
@@ -9,6 +9,18 @@ Read the unchanged [ENTRY](../ENTRY.md), [complete problem](../input/problem.md)
 The frozen predecessor is the Defect unit at commit 11f4cb071a9f4fc96087f31676fd34b64c152979, in research/critical-3d-ising-conformal-limit-defect/. All predecessor and peer paths are read-only. The [intake](../input/intake.md) fixes the original source provenance. The [status](status.md) records every original completion obligation separately.
 
 ## Strongest accepted interface
+
+The [eighteenth batch](batch-18.md) has three complete frozen manuscript/review pairs, all PASS with no required author-text amendment. The [interface audit](../msg/batch18-interface-audit.md) and [limited synthesis reader](../msg/batch18-integration-reader-note.md) keep mathematical review separate from coordinating integration.
+
+* [NR](../work/batch18-nonlinear-domain-response.md) controls actual source mass and actual local slope jointly on nonempty ordinary domains. Its large-real-scale certificate ceiling is \(Cr^{-3}\chi(R)^2R^{-3}\min\{1,R/(rL)\}\), and its exact radiuswise comparison is \(r^{-3}v^{-2}\). Near-full one-current variance retention controls all radii at once. Full nonlinear plus-box exhaustion recovers the original fixed-scale deficit; completed finite-domain boxes and native boxes have different limiting response laws.
+* [TS](../work/batch18-three-source-compensation.md) supplies the full positive-charge remainder for coefficient \(7/3\) at three source positions, coefficient \((m+4)/3\) at general finite support, and coefficient two under an explicit three-position balance condition. Actual effective weights and articulation counterterms yield corresponding cactus classes. The cubic M-matrix hypothesis and any support-independent constant remain unpaid.
+* [VA](../work/batch18-vacuum-survivor-attachment.md) supplies a stronger original separation kernel with its direct-edge cost and an exact old-kernel product \(E[\rho\lambda]\). Erosion can create internal current sources under the original law. A decorated graph family keeps all core moments while its actual mass-biased attachment and separation vanish; this is not a counterexample to a moving cubic annulus.
+
+The next priority is quantitative native nonlinear response or original source-inserted escape jointly with FK attachment. The separate [post-freeze routing assessment](../msg/batch18-vacuum-next-route.md) credits the un-eroded two-vacuum zero-cut law already in VCB. No abstract factorization transfers the reflected one-current estimate or pays the missing fixed-ratio floor. The two exact TS model executions were both first-success runs; NR, VA and integration replay no mathematical program.
+
+### Retained seventeenth-batch interface
+
+The following B17 record is historical; B18 addresses its paired-domain and three-source follow-ups at the precise scopes just stated.
 
 The [seventeenth batch](batch-17.md), [direction/intake](../msg/batch17-direction-and-intake.md) and [interface audit](../msg/batch17-interface-audit.md) are the current starting point. BC, EE and CM each have a complete nonparticipant PASS review of the unchanged author freeze.
 
@@ -323,6 +335,12 @@ The coupling ancestry is credited to the primary current/Edwards–Sokal literat
 The sixth-batch strengthening was developed by the endpoint contributor, with root development of the conditional edge-information part. Its FI1–FI12 proof was reviewed in full by the nonparticipant query contributor. The [separate review](../msg/fk-source-information-sharpening-review.md) freezes the mathematical text and final canonical hash. The reviewer of the earlier weaker FK theorem is not counted as an independent reviewer of the strengthening developed afterward.
 
 ## Active continuation
+
+The active mathematical checkpoint is B18. Its three author freezes, three complete nonparticipant reviews, complete source archives, development/failure records and exact synthesis revisions are preserved. The [B18 navigation record](../input/batch18-navigation-integration.json) preserves all five prior navigation bodies and the precise current changes. The original ENTRY, problem, frozen-start README, predecessor and all older mathematical files remain unchanged.
+
+The actual preceding B17 commit is 21277f0b6d197d5035ccc7b6703dc06f89cfd48e, with its [publication receipt](../msg/publication-batch17.json) and [Forum readback](../msg/forum-publication-batch17.json) copied byte for byte. B18 began at actual main 21ef5526a928359cec59b66170d99004c56966b8, after 28 further commits. All 360 published own-unit leaves matched the 363-file local baseline, including preservation of three unpublished cache files. The comparison's 300 changed-path list was capped; full root/research and own-unit tree identities establish the actual boundary. Publication must use a newly refreshed actual parent, retain all concurrent subtrees and unselected local work, and verify every selected body at the resulting commit.
+
+### Historical B15 active-continuation record
 
 The mathematical checkpoint is B15, with five complete frozen main/review pairs. Its [integration revision](../input/batch15-integration-revision.json) preserves the original report drafts and corrections distinguishing absolute decay from fractional capture and distinguishing the repeated test site from the hard-observation site. The original FI body and one-paragraph source/scope amendment remain separately bound.
 
