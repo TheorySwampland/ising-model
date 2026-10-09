@@ -2,11 +2,21 @@
 
 This existing unit studies the unchanged [full critical 3D Ising conformal-limit problem](input/problem.md). Its identity is **Ising 3.3.1** and its directory remains `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro`. Every other unit is equal-status evidence and read-only from this task. **All original O1–O5 remain open.**
 
-Start with the [current research plan](input/research-plan.json), [P47 handoff](output/ns-capped-localization-and-source-hit-2026-10-09.md) and [P26 frontier](work/continuation-frontier-p26-2026-10-08.md). The [generated status](output/status.md) contains the complete current proof map; the [catalogue](CATALOG.md) indexes all retained files. Historical proofs, corrections and publication receipts remain available there and in Git history.
+Start with the [current research plan](input/research-plan.json), [P48 handoff](output/ns-polynomial-balls-and-post-source-2026-10-09.md) and [P26 frontier](work/continuation-frontier-p26-2026-10-08.md). The [generated status](output/status.md) contains the complete current proof map; the [catalogue](CATALOG.md) indexes all retained files. Historical proofs, corrections and publication receipts remain available there and in Git history.
 
 ## The original proposition
 
 The model is the infinite-volume free zero-field nearest-neighbor Ising state at beta_c on Z^3, with unit coupling. It requires one fixed exponent 1/2 < Delta_sigma < 1 and one fixed positive amplitude, convergence along every real mesh to a real tempered field with all Schwartz mixed moments, non-Gaussianity, the full scalar OS/clustering conjunction, and a smooth separated correlation hierarchy with normalized two-point function and every permitted Möbius map, including special conformal transformations. Variance normalization, a selected sequence, an auxiliary finite graph or a conditional field theorem does not close that conjunction.
+
+## P48: polynomial target balls and a finite actual post-source remainder
+
+[PGN](work/ns-polynomial-target-balls.md) and [SHR](work/ns-signed-post-answer-source-hit.md) have a [new complete independent nonauthor review](work/review-p48-polynomial-balls-and-post-source.md): exactly PGN346/v2-ledger773 and SHR322/ledger412 LF,33 analytic groups. Root and both contributors are authors. The bibliographic name-only correction preserves PGN v1; the final review binds v2. Historical pending statements remain, with actual P47 publication bound separately. All O1-O5 remain open.
+
+The original low-G0 test and the classical full-space Simon-Lieb bound allow Lpoly=floor(delta^(-eta)), eta=min(gamma/4,(1-theta)/6). The same actual h near cost is at most2000 delta^((1-theta)/2), with no H/IP-H for this upper alone. Every target-ball incident edge remains intact; the four normalized interior currents, true exterior law, source ratios and original conditional PQ lower assumptions are retained. QP is explicitly reapplied with both ordered coefficients; X_poly may be infinite and no delta-versus-R rate is supplied.
+
+SHR uses the true heavy first answer to orient SG's source parity. The no-post-source-hit term pays by t^-2 ell, and its predictable clipped fraction gives J0=P_paid+R_post with0<=P_paid<=t^-2 ell and0<=R_post<=J0<=3. The positive part follows the auxiliary expectation. Both ordered signed Gaussian coefficients, G0 L r0/s-prime, s2, g_out squared and actual D remain; the expanded unsigned/current variation is unpaid. R_post is finite, not proved o(1).
+
+Neither J0 positive mass nor payment of I_ball follows. SHR keeps its frozen old radius; its unwritten composition with PGN is not an adopted theorem. Continue the actual through-event and finite post-source means with exact source-allocation/complete-current kernels. Separate P49 author work is not pre-adopted. The fixed-L unchanged-reference original-plane fine-count KL remains the sole challenger.
 
 ## P47: capped original neighbourhood error and full Gaussian source-hit resummation
 

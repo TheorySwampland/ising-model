@@ -1,0 +1,116 @@
+{
+  "unit": "Ising 3.3.1",
+  "batch": "P48",
+  "status": "reviewed_content_prepared_not_yet_published",
+  "baseline": "83877126f8de8b283520e3e2e9f27d7e87497406",
+  "baseline_tree": "e5556d9ca902c39f33bdfa3602640d6ee5a71917",
+  "preintegration_remote_check": {
+    "head": "21ef5526a928359cec59b66170d99004c56966b8",
+    "tree": "fbd382ef1b307e9108f73951f5c272a597d2e691",
+    "commit_time_utc": "2026-10-09T12:52:31Z",
+    "own_tree": "b9fcabee8b38a0ea19850f0abd9d92bcdb4056fb",
+    "own_unchanged": true,
+    "canonical_files": 1399,
+    "whole_tree_entries": 14143,
+    "preserved_peer_leaf_changes_since_previous_receipt": 203,
+    "root_AGENTS_blob": "a25aef365903faa0f4faed1f8b6255385620b25d",
+    "scope": "Complete remote metadata only; no fresh semantic review of newly changed peer proofs."
+  },
+  "previous_receipt": "83877126f8de8b283520e3e2e9f27d7e87497406",
+  "own_canonical_files_verified_before_edit": 1399,
+  "proofs": {
+    "PGN": {
+      "path": "work/ns-polynomial-target-balls.md",
+      "bytes": 22842,
+      "LF": 346,
+      "CR_bytes": 0,
+      "sha256": "746c7e8d0885e1aecf2217ccfbd682e5f40c9d8009d46cea02e493e3c22eab6c",
+      "git_blob": "0db20ecbd0b4cec593bac2ca49a2cad054bdafb6"
+    },
+    "SHR": {
+      "path": "work/ns-signed-post-answer-source-hit.md",
+      "bytes": 21976,
+      "LF": 322,
+      "CR_bytes": 0,
+      "sha256": "4f3b5d2b732f2dde202ec39f67cbe1ec6d27886a8de5e2c3c8b877d0173a17d0",
+      "git_blob": "ca478f4a25da407df7b7176eed08f55fbb4b8b24"
+    }
+  },
+  "proof_review": "work/review-p48-polynomial-balls-and-post-source.md",
+  "proof_review_record": "input/peer-audits/p48-proof-review.json",
+  "original_obligations": {
+    "O1": "open",
+    "O2": "open",
+    "O3": "open",
+    "O4": "open",
+    "O5": "open"
+  },
+  "mathematical_programs": "None; complete new independent analytic review.",
+  "validation": {
+    "current_source": {
+      "blob_pins_checked": 954,
+      "dependency_paths_checked": 959,
+      "records_read": 140
+    },
+    "indexed_files": 1408,
+    "local_markdown_links_checked": 3374,
+    "materialized_markdown_files_checked": 554,
+    "mode": "full_checkout",
+    "negative_controls": [
+      "direct promotion through CJN7",
+      "transitive promotion through raw monotonicity",
+      "dependency cycle",
+      "unknown dependency",
+      "missing proof path",
+      "duplicate identifier",
+      "empty active route",
+      "empty challenger",
+      "missing current proof",
+      "unqualified current record",
+      "unknown supplemental dependency",
+      "duplicate supplemental identifier",
+      "supplemental dependency cycle"
+    ],
+    "passed": true,
+    "registry": {
+      "claims": 285,
+      "claims_requiring_flagged_source": [
+        "DENSE_COUNT_ENTROPY_CONDITIONAL_RECOVERY",
+        "ENTROPY_CONDITIONAL_REFLECTED_RECOVERY",
+        "ORDINARY_FOLD_POSITIVITY_CONDITIONAL_AMPLITUDE"
+      ],
+      "current_records": 140,
+      "declared_dependency_edges": 848,
+      "declared_path_references": 997,
+      "obligations": 5,
+      "sources": 67,
+      "supplemental_claims": 44,
+      "supplemental_sources": 3,
+      "unresolved_supplemental_dependencies": [
+        "COLORED_REPRESENTATION",
+        "CRITICAL_BUBBLE",
+        "GHS_POSITIVE_FIELD",
+        "GKS_FINITE",
+        "MMS"
+      ]
+    },
+    "scope": "Declared metadata, materialized links, source pins and exact recovery bytes only. No analytic-proof certification or completeness of declared dependencies is claimed.",
+    "verified_recovery": {
+      "groups": 10,
+      "members": 46
+    }
+  },
+  "publication": null,
+  "readbacks": null,
+  "validation_note": "Declared metadata, local links, source pins and recovery bytes only; not an analytic-proof or dependency-completeness certificate.",
+  "frozen_byte_preservation": "Current four frozen author objects and final independent review/ledger are preserved exactly. PGN v1 and its name-only correction are archived separately; historical pending statements remain.",
+  "root_report_assembly_readback": {
+    "LF_ranges": [
+      [
+        1,
+        206
+      ]
+    ],
+    "scope": "Root complete final assembled report read; later structural/publication status-only replacements are read separately."
+  }
+}

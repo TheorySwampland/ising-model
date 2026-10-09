@@ -1,0 +1,2077 @@
+{
+  "schema": "ising-3.3.1-p48-complete-nonauthor-review-v1",
+  "status": "final_frozen_nonauthor_review",
+  "created_utc": "2026-10-09T12:47:43.982662+00:00",
+  "unit": "Ising 3.3.1",
+  "batch": "P48",
+  "reviewer": "/root/p42_nonauthor_review",
+  "verdict": "PASS",
+  "verdict_scope": "Exactly four frozen P48 subjects: PGN manuscript and separately frozen v2 ledger, plus SHR manuscript and ledger, within their declared mathematical scope. The earlier bibliographic error was corrected before this final review binding. No unwritten combined extension or O1-O5 closure is adopted.",
+  "subject_count": 4,
+  "subjects": [
+    {
+      "label": "PGN-main",
+      "path": "/workspace/scratch/f437ce306642/p48-polynomial-original-target-balls.md",
+      "bytes": 22842,
+      "raw_LF": 346,
+      "CR_bytes": 0,
+      "sha256": "746c7e8d0885e1aecf2217ccfbd682e5f40c9d8009d46cea02e493e3c22eab6c",
+      "git_blob_sha1": "0db20ecbd0b4cec593bac2ca49a2cad054bdafb6",
+      "complete_new_personal_P48_read": true,
+      "personally_read_raw_LF_ranges": [
+        [
+          1,
+          175
+        ],
+        [
+          176,
+          346
+        ]
+      ],
+      "all_displays_untruncated": true,
+      "matches_author_freeze": true
+    },
+    {
+      "label": "PGN-ledger-v2",
+      "path": "/workspace/scratch/f437ce306642/p48-polynomial-original-target-balls-v2.json",
+      "bytes": 42674,
+      "raw_LF": 773,
+      "CR_bytes": 0,
+      "sha256": "2e24b3de69c23f957bdf0129aadf4c1e4095fa58d3713fec69fd3e391b47dc39",
+      "git_blob_sha1": "59bbfcc63c131fd84f897dc0bff7087e9f20a13e",
+      "complete_new_personal_P48_read": true,
+      "personally_read_raw_LF_ranges": [
+        [
+          1,
+          250
+        ],
+        [
+          251,
+          510
+        ],
+        [
+          511,
+          773
+        ]
+      ],
+      "all_displays_untruncated": true,
+      "matches_author_freeze": true
+    },
+    {
+      "label": "SHR-main",
+      "path": "/workspace/scratch/f437ce306642/p48-signed-post-answer-source-hit.md",
+      "bytes": 21976,
+      "raw_LF": 322,
+      "CR_bytes": 0,
+      "sha256": "4f3b5d2b732f2dde202ec39f67cbe1ec6d27886a8de5e2c3c8b877d0173a17d0",
+      "git_blob_sha1": "ca478f4a25da407df7b7176eed08f55fbb4b8b24",
+      "complete_new_personal_P48_read": true,
+      "personally_read_raw_LF_ranges": [
+        [
+          1,
+          165
+        ],
+        [
+          166,
+          322
+        ]
+      ],
+      "all_displays_untruncated": true,
+      "matches_author_freeze": true
+    },
+    {
+      "label": "SHR-ledger",
+      "path": "/workspace/scratch/f437ce306642/p48-signed-post-answer-source-hit.json",
+      "bytes": 22581,
+      "raw_LF": 412,
+      "CR_bytes": 0,
+      "sha256": "fc2c83c6fd55150817aab11f3eeb2598689a8ad8b30be9ec51d29430bf2632b3",
+      "git_blob_sha1": "ab305920128e7e01cea4758b7956431d0b6d217f",
+      "complete_new_personal_P48_read": true,
+      "personally_read_raw_LF_ranges": [
+        [
+          1,
+          210
+        ],
+        [
+          211,
+          412
+        ]
+      ],
+      "all_displays_untruncated": true,
+      "matches_author_freeze": true
+    }
+  ],
+  "complete_new_personal_read_of_all_subjects": true,
+  "both_author_ledgers_completely_read_and_strictly_parsed": true,
+  "all_four_subjects_rechecked_unchanged": true,
+  "all_subjects_rechecked_unchanged": true,
+  "required_mathematical_changes": [],
+  "open_mathematical_blockers": [],
+  "nonmathematical_provenance_findings": [
+    {
+      "id": "P48-META-01",
+      "kind": "nonmathematical_bibliographic_erratum",
+      "subject_path": "/workspace/scratch/f437ce306642/p48-polynomial-original-target-balls.json",
+      "json_pointer": "/primary_read/authors",
+      "frozen_literal": "Hugo Duminil-Copin and Christoforos Panis",
+      "official_author_names": [
+        "Hugo Duminil-Copin",
+        "Romain Panis"
+      ],
+      "evidence_url": "https://arxiv.org/html/2404.05700v2",
+      "evidence_rendered_line": 36,
+      "reviewer_personal_source_ref": "turn146view0",
+      "mathematical_impact": "None on PGN8: the exact official version, equation, model and inequality are correctly identified. The incorrect second-author name is not endorsed.",
+      "disposition": "Root corrected the sole name field in a new v2 ledger, preserving original v1. I completely newly read v2 LF1-773 and the 36-LF correction record, strictly parsed both and independently verified the exact name-only byte replacement. The final four-subject vote binds v2; v1 is retained history, not a fifth subject.",
+      "reviewer_modified_author_bytes": false,
+      "is_mathematical_repair": false,
+      "status": "resolved_in_separately_frozen_v2_ledger_before_final_review",
+      "current_subject_path": "/workspace/scratch/f437ce306642/p48-polynomial-original-target-balls-v2.json",
+      "correction_record_identity": {
+        "path": "/workspace/scratch/f437ce306642/p48-pgn-author-name-correction.json",
+        "bytes": 1407,
+        "raw_LF": 36,
+        "CR_bytes": 0,
+        "sha256": "aef24e83678bbba4c2554132818eac9e3f237300832da0ef1fc382dbc171e729",
+        "git_blob_sha1": "583c5e0b03762afcf1cb485525fe8d9a5134cfc9"
+      },
+      "root_correction_record_personal_read_ranges": [
+        [
+          1,
+          36
+        ]
+      ]
+    }
+  ],
+  "required_nonmathematical_adoption_annotations": [],
+  "reviewer_contributed_candidate": false,
+  "reviewer_contributed_mathematical_repair": false,
+  "prior_review_vote_reused": false,
+  "mathematical_author_side": [
+    "/root",
+    "/root/p42_active_response",
+    "/root/p42_signed_bridge"
+  ],
+  "analytical_group_count": 33,
+  "analytical_group_breakdown": {
+    "PGN": 14,
+    "SHR": 16,
+    "COMMON": 3
+  },
+  "analytical_groups": [
+    {
+      "id": "PGN-A01",
+      "title": "The same critical full-Gaussian experiment and supported test remain",
+      "subject_scope": "PGN1-PGN7",
+      "verdict": "PASS within stated mathematical scope",
+      "independent_analytic_checks": [
+        "At fixed real R the generating marks retain w_a w_b G_G(a,b)/V and the independent ordered target pair retains its joint covariance-weighted pi. Only the pair is independent of the generating sample; x and y are not sampled independently.",
+        "The actual h includes the original-heavy answered loss before nu<=T and the original continuation. Common L, xi, proper R, the two original residual sources, rho and the original event A are unchanged. Source ratios are only used on supported prefixes.",
+        "The old exponents satisfy theta in (0,1), alpha>=0, alpha<1-theta/2, sigma in (0,1/2), and gamma=alpha+theta/2>0. PGN6 is exactly the strict complement of FD17 together with the old feasible-post-source maximum test."
+      ],
+      "scope_boundary": "The analytic ball radius changes no kernel, source law, likelihood observation, initial event, retained FD test or physical scale."
+    },
+    {
+      "id": "PGN-A02",
+      "title": "The classical lower bound is an identified full-space input",
+      "subject_scope": "PGN8 and DCP primary source",
+      "verdict": "PASS within stated mathematical scope",
+      "independent_analytic_checks": [
+        "The personally opened DCP v2 source uses the free zero-field nearest-neighbour model and the infinity norm. Its (1.7) supplies c/|x|^(d-1) at criticality away from zero. At d=3 translation invariance and a decreased c0<=1 give c0/(1+||x-y||_infinity)^2, including G0(x,x)=1.",
+        "The estimate is applied only to the original undeleted lattice correlation G0. No deleted-graph, finite-ball or outer-boundary lower bound is used.",
+        "Equation (1.7) is an attributed classical input. The new theorems later in that paper, the existence of a critical exponent, and a pure-power asymptotic are unnecessary for PGN."
+      ],
+      "scope_boundary": "The initially supplied v1 ledger's second-author error was corrected in separately frozen v2. I newly read all 773 v2 lines as the current target. The official version and mathematical input are unchanged."
+    },
+    {
+      "id": "PGN-A03",
+      "title": "The fixed analytic exponent and explicit threshold preserve strict separation",
+      "subject_scope": "PGN9-PGN10",
+      "verdict": "PASS within stated mathematical scope",
+      "independent_analytic_checks": [
+        "eta_*=min(gamma/4,(1-theta)/6) is positive and gamma/2-eta_* is positive. eta_* is an analytic radius exponent, not the physical critical exponent eta.",
+        "For delta<=delta0 the definition of delta0 gives sqrt(c0) delta^(-gamma/2)>=6 delta^(-eta_*). The original strict G0<delta^gamma makes 1+distance strictly greater than that quantity.",
+        "Since delta<=1/2, delta^(-eta_*)>=1 and floor(delta^(-eta_*))>=1. Thus distance>6 delta^(-eta_*)-1>=5 delta^(-eta_*)>4 floor(delta^(-eta_*)). The strict original threshold has not been weakened or reselected."
+      ],
+      "scope_boundary": "The theorem is restricted to its explicit positive small-deficit range. It assumes no relation between R and delta_R and constructs no collapse family."
+    },
+    {
+      "id": "PGN-A04",
+      "title": "The completed cap is multiplied by the future event on the same sample",
+      "subject_scope": "PGN11-PGN12",
+      "verdict": "PASS within stated mathematical scope",
+      "independent_analytic_checks": [
+        "CGN gives the pathwise selected loss cap sum h<=1_A min(xi,Lambda). On every counted pre-answer index R<=Lambda and L<=R; later L decrements telescope even if the last R overshoots. The cap is a statement about actual answered losses.",
+        "The original record is a measurable function of the generating full-current sample. Pulling this cap back first permits multiplication by Bad_L, although that event need not be terminal-record measurable.",
+        "The rooted queried genealogy lies inside the same complete K. Therefore failure of Far_k,L implies this same-sample Bad_L. The whole lost sum is bounded by Lambda times its indicator before expectation."
+      ],
+      "scope_boundary": "No proper-Q completed density or original Lv compensator is applied after conditioning on the future Bad event."
+    },
+    {
+      "id": "PGN-A05",
+      "title": "The polynomial neighbourhood error has the displayed positive power",
+      "subject_scope": "PGN11-PGN13",
+      "verdict": "PASS within stated mathematical scope",
+      "independent_analytic_checks": [
+        "GN supplies q_*<=8 delta with the full Gaussian and the actual target marginal. Its arbitrary integer-L union bound gives b(L)<=min(1,16(2L+3)^3 delta). No additional IP-H or neighbourhood-law change is needed.",
+        "The actual lost mean is bounded both by M_R and by Lambda b(L), giving the minimum in PGN12. All means involved are finite and nonnegative, so their difference is legitimate.",
+        "For L=floor(delta^(-eta_*)), 2L+3<=5 delta^(-eta_*). The coefficient is 16 times 125=2000 and the exponent 1-theta-3 eta_* is at least (1-theta)/2>0. Since delta<1, this gives the final inequality in PGN13."
+      ],
+      "scope_boundary": "This pays the larger-radius neighbourhood loss, without claiming its error is better than the logarithmic error. No IP-H is needed for this upper bound alone."
+    },
+    {
+      "id": "PGN-A06",
+      "title": "The entire incident layers survive, including the prospective query",
+      "subject_scope": "PGN7 and section4 geometry",
+      "verdict": "PASS within stated mathematical scope",
+      "independent_analytic_checks": [
+        "Induction on the nominal source rule puts every old query and the prospective edge at a vertex of the queried genealogy. This remains true for a query driven by the second colour.",
+        "If such an edge touched a target ball, its genealogical endpoint would be at infinity-distance at most L+1 from the target, contradicting Far. Thus no queried or prospective edge touches either ball.",
+        "The distance>4L and L>=1 give disjoint complete lattice balls with no nearest-neighbour edge between them. Their full incident layers survive in both H and D=H-e. Both original sources lie outside, while the test first source has exactly one target in each ball."
+      ],
+      "scope_boundary": "Deleted genealogical edges are not surviving connecting paths. Repeated targets and target/genealogy incidences retain their original probability mass and the stated test/near treatment."
+    },
+    {
+      "id": "PGN-A07",
+      "title": "The disjoint target arms follow from complete-component source parity",
+      "subject_scope": "PGN14",
+      "verdict": "PASS within stated mathematical scope",
+      "independent_analytic_checks": [
+        "On the test disconnection event, K_x and K_y are different complete support components. The fixed finite-source critical construction makes these components finite almost surely, so their source parity is even.",
+        "Each component contains one physical target and not the other. Consequently each has odd S-parity and at least one S vertex. All S vertices lie outside the corresponding ball.",
+        "Support connectivity supplies a path from each target out of its ball to an external S vertex, and the paths cannot meet because their complete components differ."
+      ],
+      "scope_boundary": "This is a property in the stated auxiliary test law. It is not a small-probability arm estimate, a source reset or independence of two IICs."
+    },
+    {
+      "id": "PGN-A08",
+      "title": "Four finite current factors retain all boundary sources and normalizers",
+      "subject_scope": "PGN15-PGN17",
+      "verdict": "PASS within stated mathematical scope",
+      "independent_analytic_checks": [
+        "Every crossing edge is placed in E_out. Given both entire exterior integer currents, the source equation inside each ball is A_i,j=(B_i intersect Q_j) triangle T_i,j. The handshake parity forces T_1,j odd and T_2,j even on supported exteriors.",
+        "The intact finite ball is connected, so every resulting even source set is feasible. T_1,j can contain many vertices and T_2,j can be nonempty.",
+        "Factoring the finite factorial-current weight over the four disjoint interior edge sets gives four separately normalized factors. Their partition factors remain in the exterior marginal, together with its exterior source constraints and global Z_H^(S triangle X) Z_H^empty."
+      ],
+      "scope_boundary": "The actual proper N1 remaining pair has second source S2. Sharing a finite interior specification cannot identify its exterior law with this vacuum-second test."
+    },
+    {
+      "id": "PGN-A09",
+      "title": "The critical exterior kernel is justified before the global connectivity test",
+      "subject_scope": "PGN16-PGN18 and critical paragraph",
+      "verdict": "PASS within stated mathematical scope",
+      "independent_analytic_checks": [
+        "At fixed R and prefix the chosen ball radius and crossing cut are finite. The interior conditional kernel depends only on finitely many exterior parity bits.",
+        "The source-independent factorial decorations turn local parity convergence into total-variation convergence of finite integer vectors. Bounded interior/exterior cylinder identities therefore pass; a monotone-class argument gives the conditional kernel for almost every whole exterior.",
+        "Only then does disintegration insert the measurable global disconnection indicator and yield chi=integral Theta dPi_out. Pi_out is an actual critical pushforward probability, not a ratio of infinite partition sums."
+      ],
+      "scope_boundary": "No global connection event is inferred from cylinder convergence, no whole exterior atom is assumed positive, and no estimate uniform in the growing radius or boundary-source cardinality is used."
+    },
+    {
+      "id": "PGN-A10",
+      "title": "The localized original coefficient preserves the late shifted source",
+      "subject_scope": "PGN19",
+      "verdict": "PASS within stated mathematical scope",
+      "independent_analytic_checks": [
+        "The new Far mask is predictable and can be included in the entire OC11 score. Original generating and target weights give the same four-mark coefficient as CE17/GN18.",
+        "The parity-prefix mass is taken after integrating the common integer magnitude kernels. Using zeta_F=d zeta_(F+e), the exact TV t|det|/(NN-prime), and s=N/d, s-prime=N-prime/d yields W4 G0 t^(n+1) zeta_(F+e)^2 L(s2/s-prime)|det|.",
+        "Replacing chi by its actual exterior disintegration changes none of these factors. Nonseparating bridges have zero disagreement; no fictitious determinant is evaluated at an unanswered separating query."
+      ],
+      "scope_boundary": "The radius and source parity do not cancel s2/s-prime or give a vanishing upper bound for this long-arm mean."
+    },
+    {
+      "id": "PGN-A11",
+      "title": "Only the neighbourhood term changes in the old conditional lower comparison",
+      "subject_scope": "PGN20-PGN21",
+      "verdict": "PASS within stated mathematical scope",
+      "independent_analytic_checks": [
+        "The unlocalized actual chi mean dominates the old bounded response because 0<=f<=chi. PQ19 contributes its exact psi term, actual discarded mass and the common-survival error containing n_A/Lambda, ell/(1-rho), and d_A.",
+        "Subtracting PGN13 changes only the neighbourhood error. n_A remains the proper N1 crossing mass, d_A remains the original P separation-sector mass, and ell is the ordinary original covariance loss.",
+        "Under precisely PQ23 H/IP-H family conditions and the eventual old n_A>=n0, the original discard/survival terms and the new polynomial error vanish. Monotonicity and continuity of psi give the claimed positive liminf."
+      ],
+      "scope_boundary": "The new upper is no-IP-H; the whole positive lower theorem still has its original assumptions. No n_A positivity for every event or scale is asserted."
+    },
+    {
+      "id": "PGN-A12",
+      "title": "The new no-through probability defines only a subcost",
+      "subject_scope": "PGN22-PGN23",
+      "verdict": "PASS within stated mathematical scope",
+      "independent_analytic_checks": [
+        "The new-radius exterior no-through probability is a fixed-prefix scalar in the genuine H-test exterior marginal. It is predictable and is set to zero off the selected supported region.",
+        "Any support path between the two balls has an exterior segment touching both. Absence of such an exterior component therefore prevents every interior completion from connecting the targets.",
+        "Thus 0<=r0_poly<=chi and 0<=J0_poly<=I_poly. The latter ordering supplies no positive lower bound for J0_poly and no ordering between old and new radius values."
+      ],
+      "scope_boundary": "The H-test scalar is not a sampled event in the separate D-current mixtures used in the query-root identity."
+    },
+    {
+      "id": "PGN-A13",
+      "title": "Every radius-dependent QP hypothesis is re-established",
+      "subject_scope": "PGN24-PGN25 and section7 table",
+      "verdict": "PASS within stated mathematical scope",
+      "independent_analytic_checks": [
+        "The two target balls are separated and intact; Far excludes both actual query endpoints from target coincidences. The supported nonbridge source feasibility and allocation argument therefore retain four distinct counted physical endpoints.",
+        "The new scalar c_poly is the same original masks times G0 L r0_poly/s-prime. Since L<=R=s-prime/(G0 s), it is bounded by 1/s at a fixed prefix.",
+        "QP14 applies to the same bounded total-current function of complete query-root components and their exterior correlation. Its two cross-pair laws have coefficient one each. Reindexing the second Gaussian target sum yields both ordered c_poly(X1,X2) and c_poly(X2,X1).",
+        "The no-hit ordinary-loss argument needs only the predictable score (L/R) Far r0 in [0,1], so its ell payment remains valid. The actual s2 and all other displayed source factors remain in the positive source-hit term."
+      ],
+      "scope_boundary": "No frozen QP wording is edited. This is a proved new-radius application of the old QP argument, not an extension of SHR to this radius."
+    },
+    {
+      "id": "PGN-A14",
+      "title": "The positive resummation and fixed-scale limit order do not pay the remainder",
+      "subject_scope": "PGN25 and section8",
+      "verdict": "PASS within stated mathematical scope",
+      "independent_analytic_checks": [
+        "At one prefix s>0 and the full Gaussian is summable, so c_poly<=1/s makes the complete two-target sum finite before reindexing. Each rooted single-current mixture has its actual F_D,w normalizer and adds no vacuum.",
+        "The complete-root TV passage is used only at fixed finite deletions and fixed sources. Full marks are restored with fixed-R test and source parameters; the outer positive prefix sum is defined directly in the critical law by Tonelli.",
+        "The outer X_poly sum may be infinite. The delta-family limit is subsequent and introduces no equality with unproved infinite-horizon finite-volume expectations or relation between delta and R."
+      ],
+      "scope_boundary": "PGN19 remains unpaid, and PGN25 supplies neither a finite/vanishing X_poly bound nor independent-IIC transport."
+    },
+    {
+      "id": "SHR-A01",
+      "title": "The objective is the original J0 with its actual answered loss",
+      "subject_scope": "SHR1-SHR4",
+      "verdict": "PASS within stated mathematical scope",
+      "independent_analytic_checks": [
+        "The generating and independent joint target priors remain the original full Gaussian law. Common L and the observation nu<=T retain their CR/FD definitions and the original continuation.",
+        "The score Far*r0 is the same bounded predictable QP scalar, with the original radius. It is not a future event in the SG auxiliary currents. Hence OC11 applies to this whole score.",
+        "The pathwise loss sum is bounded by 1_A xi, whose original mean is at most three. Therefore the unchanged J0 is finite before any auxiliary signed decomposition."
+      ],
+      "scope_boundary": "The polynomial-radius manuscript is not a premise for SHR, and a future combined application is not included in this review."
+    },
+    {
+      "id": "SHR-A02",
+      "title": "All supported source factors and the original prefix coefficient remain",
+      "subject_scope": "SHR3-SHR4",
+      "verdict": "PASS within stated mathematical scope",
+      "independent_analytic_checks": [
+        "A nonbridge deletion preserves deterministic graph components, and T keeps x and y connected before the query. Both original and shifted post-answer first sources are feasible, so N=ds and N-prime=d s-prime are positive. The auxiliary E triangle X source is also feasible.",
+        "The second-colour source factor s2 is generally nontrivial. It is the original before-answer factor; integrating the unchanged second-colour answer does not reset that source.",
+        "The original parity-prefix mass, zeta_F=d zeta_(F+e), target G0 weight and exact TV yield the stated W_lambda times |det|. The formula describes the parity prefix after common magnitude integration, not a full integer-cylinder probability."
+      ],
+      "scope_boundary": "Zero masks are applied before division, zero-disagreement bridges are assigned zero, and an unanswered separating edge is not treated by a nonbridge kernel."
+    },
+    {
+      "id": "SHR-A03",
+      "title": "The determinant sign selects exactly the original-heavy first answer",
+      "subject_scope": "SHR5-SHR6",
+      "verdict": "PASS within stated mathematical scope",
+      "independent_analytic_checks": [
+        "Subtracting ta1/N from tb1/N-prime gives t(a0 b1-a1 b0)/(NN-prime). If this is positive, the original excess is on the even first answer; if negative, it is on the odd answer.",
+        "The common second-colour kernel multiplies both first-colour laws and leaves this orientation unchanged. Thus eta_*=1_{det<0} is the genuine heavy first answer at a mismatch.",
+        "The first residual source after that answer is S_hat=S triangle eta_* E on D. At det=0 the analytic even convention does not request a residual law or create a mismatch contribution."
+      ],
+      "scope_boundary": "This orientation needs no assumption that the selected query vertex belongs to the first source; second-colour-driven queries are included."
+    },
+    {
+      "id": "SHR-A04",
+      "title": "The heavy post-source changes the root sign, not the auxiliary law",
+      "subject_scope": "SHR7",
+      "verdict": "PASS within stated mathematical scope",
+      "independent_analytic_checks": [
+        "Under the actual fixed-prefix auxiliary (E triangle X,empty) law, on u not connected v the two physical query roots lie in different complete components, E is contained in U, and exactly one endpoint is in K_u.",
+        "Consequently S_hat outside U equals S outside U, while its K_u parity is multiplied by (-1)^eta_*. The signed SG11 allocation identity therefore gives the displayed |det| identity with unchanged H_aux and g_out squared.",
+        "The finite allocation cancellation occurs on connected roots; on disconnected roots the even/odd feasibility difference leaves exactly the exterior feasibility factor. The full positive H_aux normalizer is retained."
+      ],
+      "scope_boundary": "The post-answer source enters the signed test only. No original or proper remaining-current law is replaced by the auxiliary source law."
+    },
+    {
+      "id": "SHR-A05",
+      "title": "The post-source no-hit term is nonnegative and the hit is signed",
+      "subject_scope": "SHR8-SHR9",
+      "verdict": "PASS within stated mathematical scope",
+      "independent_analytic_checks": [
+        "On S_hat intersect U empty the root sign is +1, so A0 is nonnegative. The complementary hit expectation retains its sign and satisfies Y=|det|-A0 exactly.",
+        "A nonzero exterior correlation requires an even feasible exterior source. Since S_hat is even, a nonempty S_hat intersect U then contains at least two points; its equality to a two-or-more indicator is legitimate under that weight.",
+        "At one supported prefix these kernels are bounded expectations with H_aux<=1. Neither Y itself nor the expanded hit integrand is assumed nonnegative."
+      ],
+      "scope_boundary": "No exchange of positive part or absolute value with the auxiliary expectation is made."
+    },
+    {
+      "id": "SHR-A06",
+      "title": "The GKS bound uses the actual post-answer source on D",
+      "subject_scope": "SHR10",
+      "verdict": "PASS within stated mathematical scope",
+      "independent_analytic_checks": [
+        "On the no-hit event, S_hat is outside U. Vertex-deletion monotonicity gives g_out<=g_D(S_hat)=a_eta, hence A0<=a_eta squared times C_EX.",
+        "For the even branch, a0<=s by deleting e. For the odd branch, a1<=g_H(S triangle E), while GKS gives g_H(S triangle E) G_H(E)<=s.",
+        "The actual edge e is present in H, so G_H(E)>=t>0. Thus a1<=s/t. This estimate holds regardless of source size or which colour selected u."
+      ],
+      "scope_boundary": "There is no lower bound for an arbitrary deleted-graph long-distance correlation and no restoration of e in the auxiliary D law."
+    },
+    {
+      "id": "SHR-A07",
+      "title": "Every original factor cancels in the claimed no-hit payment",
+      "subject_scope": "SHR10-SHR11",
+      "verdict": "PASS within stated mathematical scope",
+      "independent_analytic_checks": [
+        "The exact ordinary covariance decrement is Delta=t C_EX/d. Multiplying its ordinary target weight by the original prefix mass gives dL_R=W4 t^(n+1) d zeta_(F+e)^2 s s2 C_EX.",
+        "The no-hit W_lambda A0 bound divided against that positive measure has factor c a_eta squared/(d s)=(z/d)(a_eta squared/s squared), with z=c s=(L/R) masks r0 in [0,1].",
+        "Using d>=1 and a_eta<=s/t gives the bound t^(-2). Zero C_EX entails zero terms and requires no division. Summing the nonnegative ordinary loss over the original full Gaussian gives N0<=t^(-2) ell<=t^(-2) delta."
+      ],
+      "scope_boundary": "No lifetime, initial Lp or late inverse-source moment enters. The surviving factors are retained until the displayed equalities, not silently dropped."
+    },
+    {
+      "id": "SHR-A08",
+      "title": "Clipping is a predictable analytic fraction with a correct zero case",
+      "subject_scope": "SHR12",
+      "verdict": "PASS within stated mathematical scope",
+      "independent_analytic_checks": [
+        "At a fixed original pre-answer prefix, D,S,X, the two first-answer probabilities and their heavy orientation are determined. The auxiliary no-hit expectation is a number determined by these same fixed data.",
+        "Therefore alpha_pay=min(1,A0/|det|) on nonzero determinant is measurable in that pre-answer sigma-field and lies in [0,1]. It uses no future original answer or sampled auxiliary current.",
+        "The zero-determinant convention alpha_pay=0 is harmless: there is no actual disagreement mass. Off the supported selected mask it is also zero. This alpha is distinct from the old FD exponent."
+      ],
+      "scope_boundary": "The clipping is a weight on the unchanged original completed measure, not a new experiment or a new stop."
+    },
+    {
+      "id": "SHR-A09",
+      "title": "The finite residual is an actual original-completion submeasure",
+      "subject_scope": "SHR13",
+      "verdict": "PASS within stated mathematical scope",
+      "independent_analytic_checks": [
+        "Apply OC11 separately to the two entire predictable scores Far*r0*alpha_pay and Far*r0*(1-alpha_pay). Both retain the genuine heavy original answer and original continuation.",
+        "The paid contribution is W min(|det|,A0). Its complement is W(|det|-A0)_+=W[Y]_+, including the zero-determinant case where Y=-A0<=0.",
+        "Consequently J0=P_paid+R_post, 0<=P_paid<=t^(-2) ell, and 0<=R_post<=J0<=3. The difference J0-R_post is controlled by the same ordinary budget."
+      ],
+      "scope_boundary": "The positive part is after the fixed-prefix auxiliary expectation. This does not bound the positive part or absolute value inside the current expectation."
+    },
+    {
+      "id": "SHR-A10",
+      "title": "The optional cap applies only to the same actual loss sum",
+      "subject_scope": "Unnumbered cap after SHR13",
+      "verdict": "PASS within stated mathematical scope",
+      "independent_analytic_checks": [
+        "Under the actual CR priority, xi>Lambda triggers a time-zero crossing and contributes no counted loss. If xi<=Lambda, the decreasing common L loses at most 1_A xi.",
+        "Thus the original answered sum, and hence J0 with its bounded scores, is at most 1_A min(xi,Lambda). Taking the original expectation gives the optional min(3,Lambda) upper.",
+        "This is consistent with the credited CD completed pathwise cap and does not require a post-answer likelihood cap or a new proper-Q terminal argument."
+      ],
+      "scope_boundary": "The cap says nothing about an auxiliary occupation sum without the mismatch decrement."
+    },
+    {
+      "id": "SHR-A11",
+      "title": "The signed resummation retains the actual ordered scalar coefficients",
+      "subject_scope": "SHR14-SHR15",
+      "verdict": "PASS within stated mathematical scope",
+      "independent_analytic_checks": [
+        "The coefficient c_tilde=c(1-alpha_pay)epsilon obeys |c_tilde|<=c<=1/s at fixed prefix. The root sign is left in the total-current function; all target-dependent orientation, clipping and observation data stay in the ordered scalar.",
+        "QP14 applies to the bounded signed total-current function by applying its positive identity to the positive and negative parts separately. On counted Far terms u,v,x,y are distinct, and one of the two cross pairings is feasible on separated roots.",
+        "The original Far mask makes omitted repeated sectors have zero counted coefficients. The two feasible cross-pair terms keep coefficient one each; reindexing the second gives both c_tilde(X1,X2) and c_tilde(X2,X1), rather than twice one value."
+      ],
+      "scope_boundary": "The mixture consists of two independent single sourced currents on the actual D. There is no added vacuum, IIC replacement or source-normalizer cancellation beyond the stated identity."
+    },
+    {
+      "id": "SHR-A12",
+      "title": "Only the proved inner and outer summation order is used",
+      "subject_scope": "SHR15 and its summation proof",
+      "verdict": "PASS within stated mathematical scope",
+      "independent_analytic_checks": [
+        "For a fixed generating prefix, s>0, |c_tilde|<=1/s, |g_out|<=1 and F_D,w(q)<=sum w<infinity. The full two-target sum is absolutely finite before reindexing.",
+        "Each whole resummed conditional expectation, with its positive outside prefix factor, equals the target sum of W[Y]_+, hence is nonnegative after the auxiliary average.",
+        "These already averaged prefix contributions sum finitely by SHR13. No total absolute-integrability statement over the expanded prefix/current product space is inferred from this fact."
+      ],
+      "scope_boundary": "Inserting absolute values before the auxiliary average or applying Fubini across the expanded signed space is not justified by the manuscript and is not endorsed."
+    },
+    {
+      "id": "SHR-A13",
+      "title": "The critical construction precedes sign selection and clipping",
+      "subject_scope": "Section7 critical passage; SHR7-SHR15",
+      "verdict": "PASS within stated mathematical scope",
+      "independent_analytic_checks": [
+        "For fixed sources and finite deleted edges, SG supplies the genuine critical auxiliary law with finite complete query-root components. Their finite incident integer records form a countable space with cylinder atom convergence and total limiting mass one, giving TV convergence.",
+        "At fixed finite U the exterior source is unchanged and the corresponding finite-deletion correlation converges, bounded by one. Finite truncation of complete root data passes the bounded signs and no-hit/hit indicators. QP supplies the same passage for both feasible cross pairings.",
+        "The heavy sign, the zero-determinant convention and alpha_pay are defined from the resulting critical fixed-prefix expectations. One may use the two fixed-source identities there before selecting the actual sign; no discontinuous sign or ratio is passed through weak convergence."
+      ],
+      "scope_boundary": "The entire Gaussian is restored at fixed real R and original thresholds. No uniform source-distance, inverse-normalizer or lifetime estimate is assumed."
+    },
+    {
+      "id": "SHR-A14",
+      "title": "The signed hit numbers have finite averaged variation",
+      "subject_scope": "SHR16",
+      "verdict": "PASS within stated mathematical scope",
+      "independent_analytic_checks": [
+        "Pointwise Y=|det|-A0 implies |Y|<=|det|+A0 and [Y]_-<=(A0). Multiply by nonnegative W and sum the two already proved finite budgets.",
+        "This yields sum W|Y|<=J0+N0<=3+t^(-2) ell and sum W[Y]_-<=t^(-2) ell.",
+        "The absolute values here apply to fixed-prefix averaged numbers. This is compatible with an infinite sum of expectations of the absolute underlying current integrand."
+      ],
+      "scope_boundary": "The statement does not supply total variation of the expanded auxiliary signed measure."
+    },
+    {
+      "id": "SHR-A15",
+      "title": "The unpaid opposing-parity sector is stated as an extended positive equality",
+      "subject_scope": "SHR17 and pre-source comparison",
+      "verdict": "PASS within stated mathematical scope",
+      "independent_analytic_checks": [
+        "Partition the post-source hit into its even-root and odd-root sectors Aplus and Aminus, both nonnegative. Then |det|=A0+Aplus-Aminus and A0+Aplus+Aminus=|det|+2 Aminus pointwise.",
+        "Summing the latter equality uses only nonnegative extended sums. Since J0 and N0 are finite, unsigned hit finiteness is equivalent to opposing-sector finiteness, without subtracting two infinite terms.",
+        "The pre-source signed split has positive side Apre0+Apreplus and negative side Apreminus. Its absolute majorant excess is twice their minimum, consistent with the limited comparison to QP13."
+      ],
+      "scope_boundary": "Neither opposing post-source sector nor the pre-source excess is paid by the original completed cap alone."
+    },
+    {
+      "id": "SHR-A16",
+      "title": "Root incidence and the surviving goal are delimited correctly",
+      "subject_scope": "Section6 root cases and final scope",
+      "verdict": "PASS within stated mathematical scope",
+      "independent_analytic_checks": [
+        "If u is in S, an even heavy answer leaves that hit. An odd answer with v not in S moves the charge to v and still gives a hit; an odd answer with v in S removes both root charges and is the only listed case that can create a no-post-hit contribution.",
+        "With exactly one query endpoint in S_hat, nonzero exterior correlation forces at least one additional source in U outside E by even total source parity. It forces no distance. With both endpoints present, they already account for two hits.",
+        "Second-colour-driven queries require no first-source root-membership assumption. The finite R_post remains within t^(-2) ell of the same J0, but has no proved o(1) upper, and J0 has no positive lower or reverse comparison to I_ball here."
+      ],
+      "scope_boundary": "No rare distant-hit interpretation, odd terminal capture or original TV/KL payment is proved."
+    },
+    {
+      "id": "COMMON-A01",
+      "title": "Four complete new targets are reviewed by a nonauthor",
+      "subject_scope": "Both manuscripts and complete ledgers",
+      "verdict": "PASS within stated mathematical scope",
+      "independent_analytic_checks": [
+        "Every raw line of the four exact frozen subjects was personally newly read in the recorded untruncated ranges; both ledgers were strictly parsed and their target bindings checked.",
+        "Root, A and B remain author-side participants. I supplied no candidate or mathematical repair and reuse no earlier review verdict. Complete P47 personal source reading remains a source scope, not a P48 independent vote.",
+        "Author pending text, source histories and historical remote declarations remain frozen. Bookkeeping identities, tag inventories and navigation are separate from these analytical checks."
+      ],
+      "scope_boundary": "The P48 preparation record had zero targets and no verdict; it has not been retroactively changed."
+    },
+    {
+      "id": "COMMON-A02",
+      "title": "The two new manuscripts have no circular premise or unwritten combined adoption",
+      "subject_scope": "Dependency and claim scope",
+      "verdict": "PASS within stated mathematical scope",
+      "independent_analytic_checks": [
+        "PGN uses the already frozen CGN/QP interfaces and the classical full-space lower bound. SHR uses SG/OC/QP and the optional credited CD cap. Neither new manuscript requires the other.",
+        "PGN explicitly reconstructs its QP application at the new polynomial radius. SHR expressly retains the old QP radius and does not claim the composition of its split with the new PGN geometry.",
+        "SG late FW lower claims, additional primary theorems, peer navigation-only work, NT, SSW, UI/IT and later author investigations are not new premises or extra targets in this vote."
+      ],
+      "scope_boundary": "The adoption process must keep the actual P47 acceptance/publication evidence separate from historically pending wording in these frozen ledgers."
+    },
+    {
+      "id": "COMMON-A03",
+      "title": "The advance and all remaining original obligations are separated",
+      "subject_scope": "Final scopes of both manuscripts",
+      "verdict": "PASS within stated mathematical scope",
+      "independent_analytic_checks": [
+        "PGN pays a larger-radius neighbourhood error in the original h mean and retains the full source-sensitive exterior kernel and conditional lower comparison.",
+        "SHR gives an O(ell) paid fraction and an exact finite positive original submean close to J0. It controls averaged signed variation, while the opposing current-parity sector and vanishing residual bound remain unpaid.",
+        "Neither result proves a collapse family impossible, a positive J0 lower, a vanishing upper for I_ball, original information payment/capture, or any of the full field/conformal conclusions O1-O5."
+      ],
+      "scope_boundary": "All O1-O5 remain OPEN. Mathematical PASS is restricted to these frozen claims; P48-META-01 is a resolved bibliographic history item."
+    }
+  ],
+  "nonmathematical_identity_check_count": 19,
+  "identity_check_breakdown": {
+    "unique_local_source_identities": 15,
+    "P48_author_ledger_to_manuscript_bindings": 2,
+    "PGN_v1_to_v2_exact_name_only_byte_binding": 1,
+    "PGN_correction_record_identity": 1
+  },
+  "identity_count_boundary": "The four author-freeze checks, preserved P47 artifacts and two P48 preparation guards are separate. DCP has version/URL/range provenance rather than a raw whole-document byte identity. The two correction metadata checks do not replace the complete new v2 semantic reading. All identities, version bindings and tag inventories are nonmathematical bookkeeping.",
+  "source_and_binding_checks": [
+    {
+      "source_id": "CGN",
+      "path": "/workspace/scratch/f437ce306642/p47-capped-original-target-neighbourhood.md",
+      "bytes": 14861,
+      "raw_LF": 193,
+      "CR_bytes": 0,
+      "sha256": "e1f9319f2c4d8fa8f5e7308321b36ae65b14b46610bf06b21c197a08acfb35a9",
+      "git_blob_sha1": "4e6934acc869258f221bc9c9e3b3313378217c04",
+      "binding": "Matches PGN frozen source ledger; reused immutable identity is not a new remote audit."
+    },
+    {
+      "source_id": "CGN-ledger",
+      "path": "/workspace/scratch/f437ce306642/p47-capped-original-target-neighbourhood.json",
+      "bytes": 20547,
+      "raw_LF": 419,
+      "CR_bytes": 0,
+      "sha256": "afe6f796bafb9ddcf79ba56c498a3a8e0c49bdc656a609f42f12c9193781fc3c",
+      "git_blob_sha1": "e66786b31a95f1e06ea37d593400778c3331a42d",
+      "binding": "Matches PGN frozen source ledger; reused immutable identity is not a new remote audit."
+    },
+    {
+      "source_id": "QP",
+      "path": "/workspace/scratch/f437ce306642/p47-gaussian-query-root-source-hit-resummation.md",
+      "bytes": 24253,
+      "raw_LF": 301,
+      "CR_bytes": 0,
+      "sha256": "102084434ad18d1595cecf78be54c543500bdbd3a9aa9b58e89131540696e622",
+      "git_blob_sha1": "b7b8275f14a27592db61d4ab9756834444fbb947",
+      "binding": "Matches PGN frozen source ledger; reused immutable identity is not a new remote audit."
+    },
+    {
+      "source_id": "QP-ledger",
+      "path": "/workspace/scratch/f437ce306642/p47-gaussian-query-root-source-hit-resummation.json",
+      "bytes": 23254,
+      "raw_LF": 436,
+      "CR_bytes": 0,
+      "sha256": "863183cff2f0164a72de7f18aa3638fc22d467a0bbf5bb7a84c07959d86d741b",
+      "git_blob_sha1": "21d0757694f307a0490ce5ccf25503cef52579b2",
+      "binding": "Matches PGN frozen source ledger; reused immutable identity is not a new remote audit."
+    },
+    {
+      "source_id": "GN",
+      "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-current-event-target-balls.md",
+      "bytes": 28080,
+      "raw_LF": 468,
+      "CR_bytes": 0,
+      "sha256": "daa06b8ee132dd113f193e2045102ecdfdc6f9a0d6c63bc5821f76382a9e8deb",
+      "git_blob_sha1": "b25a381f08b384dc9a663890d1250539ff45ea0a",
+      "binding": "Matches PGN frozen source ledger; reused immutable identity is not a new remote audit."
+    },
+    {
+      "source_id": "SG",
+      "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-source-hit-genealogy-and-prefix-cost.md",
+      "bytes": 23624,
+      "raw_LF": 326,
+      "CR_bytes": 0,
+      "sha256": "0ff716549343c585956bed5b0035483c454b472e42e08cda125fee1a51adf7d1",
+      "git_blob_sha1": "590a3900de59e1e2682b98e6918afaaf5648c1ff",
+      "binding": "Matches PGN frozen source ledger; reused immutable identity is not a new remote audit."
+    },
+    {
+      "source_id": "OC",
+      "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-original-completion-energy-audit.md",
+      "bytes": 16855,
+      "raw_LF": 245,
+      "CR_bytes": 0,
+      "sha256": "e365c67dcc2ae7a7300d78b09122a8e4a8ffd68db2948c72299356fda8bf4a2e",
+      "git_blob_sha1": "79f2f14400cfec18b23600f6f494dfbbf6b2b015",
+      "binding": "Matches PGN frozen source ledger; reused immutable identity is not a new remote audit."
+    },
+    {
+      "source_id": "KS",
+      "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md",
+      "bytes": 17637,
+      "raw_LF": 146,
+      "CR_bytes": 0,
+      "sha256": "02442e4616a29df4418a4bb0e3f8c465c247ae44a659abf51932d4240da0e6eb",
+      "git_blob_sha1": "4a6364627a0be2342d4c55373f211c8c0470926e",
+      "binding": "Matches PGN frozen source ledger; reused immutable identity is not a new remote audit."
+    },
+    {
+      "source_id": "CRE",
+      "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-rooted-exhaustion.md",
+      "bytes": 19603,
+      "raw_LF": 188,
+      "CR_bytes": 0,
+      "sha256": "cb155da3998c6a3e50f5e17fbcbfa2f643a273e580240ce64a0e8b829ecbb8fe",
+      "git_blob_sha1": "80f1efb1dfe6736699dc7748a88baeee593bdf58",
+      "binding": "Matches PGN frozen source ledger; reused immutable identity is not a new remote audit."
+    },
+    {
+      "source_id": "CE",
+      "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-bounded-response-current-event.md",
+      "bytes": 27373,
+      "raw_LF": 350,
+      "CR_bytes": 0,
+      "sha256": "3384ab0d9ac68ed0190a42fb631da7722853a1da3de7dca09718a3bbb4842210",
+      "git_blob_sha1": "6a2fa624bb439879c99a224837abe566b779cc5c",
+      "binding": "Matches PGN frozen source ledger; reused immutable identity is not a new remote audit."
+    },
+    {
+      "source_id": "PQ",
+      "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-bounded-prefix-response-comparison.md",
+      "bytes": 23178,
+      "raw_LF": 344,
+      "CR_bytes": 0,
+      "sha256": "7e02325b9fb52d54d14ff3f331b05850755a8c4beafbf3b45395f589f19e5a06",
+      "git_blob_sha1": "7a76d3fc509bd189691b52dfcafc95068150f138",
+      "binding": "Matches PGN frozen source ledger; reused immutable identity is not a new remote audit."
+    },
+    {
+      "source_id": "FD",
+      "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-common-prefix-source-disagreement.md",
+      "bytes": 21911,
+      "raw_LF": 333,
+      "CR_bytes": 0,
+      "sha256": "13ded3d6fbaca035766c2a851257122d5b02a95e42c60407fe79a427639ed28a",
+      "git_blob_sha1": "67162bafa166810951aa1843934fef8871031039",
+      "binding": "Matches PGN frozen source ledger; reused immutable identity is not a new remote audit."
+    },
+    {
+      "source_id": "CR",
+      "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-likelihood-crossing-information.md",
+      "bytes": 24158,
+      "raw_LF": 323,
+      "CR_bytes": 0,
+      "sha256": "44600a8e3c4ad24a9244f6006e6d233cbbbfd5aad317dfb9e3053f2b4d1486d8",
+      "git_blob_sha1": "1d0474096ce27079b33dad2f3cb36385c39ef168",
+      "binding": "Matches PGN frozen source ledger; reused immutable identity is not a new remote audit."
+    },
+    {
+      "source_id": "CD",
+      "path": "/workspace/scratch/f437ce306642/p47-review-source-cd-v2.md",
+      "bytes": 20451,
+      "raw_LF": 209,
+      "CR_bytes": 0,
+      "sha256": "d4e9ebfbd482d8fae981d06dffa63c232d0d6ea79257bd75b6c8eecc2cabeb2b",
+      "git_blob_sha1": "2571f1fd42ba0e35835edc1f96a17e1487b91c5d",
+      "binding": "Matches reviewer P47 personal immutable fetch at bc175f5bff3d515466877fba44e8a886c1953bf3; no fresh P48 remote retrieval."
+    },
+    {
+      "source_id": "CD-review",
+      "path": "/workspace/scratch/f437ce306642/p47-review-source-cd-review.md",
+      "bytes": 18496,
+      "raw_LF": 87,
+      "CR_bytes": 0,
+      "sha256": "14dd723f66f377314198832bf790e8863d5f4736ae00028310367074c6446c11",
+      "git_blob_sha1": "cd85b100634c7d3da64d4bbf90bf03ea2cd4c2da",
+      "binding": "Matches reviewer P47 personal immutable fetch at bc175f5bff3d515466877fba44e8a886c1953bf3; no fresh P48 remote retrieval."
+    }
+  ],
+  "SHR_source_records_match_same_bound_local_sources": true,
+  "P48_author_proof_bindings_checked": true,
+  "personal_source_reading": [
+    {
+      "source_id": "CGN",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/p47-capped-original-target-neighbourhood.md",
+        "bytes": 14861,
+        "raw_LF": 193,
+        "CR_bytes": 0,
+        "sha256": "e1f9319f2c4d8fa8f5e7308321b36ae65b14b46610bf06b21c197a08acfb35a9",
+        "git_blob_sha1": "4e6934acc869258f221bc9c9e3b3313378217c04"
+      },
+      "fresh_P48_personally_read_raw_LF_ranges": [],
+      "fresh_P48_complete_body": false,
+      "reused_personal_scope": "Complete P47 personal manuscript LF1-97,98-193; no fresh P48 semantic reread.",
+      "scope_boundary": "No other agent reading or review vote is counted as this reviewer reading; exact byte verification is not proof."
+    },
+    {
+      "source_id": "CGN-ledger",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/p47-capped-original-target-neighbourhood.json",
+        "bytes": 20547,
+        "raw_LF": 419,
+        "CR_bytes": 0,
+        "sha256": "afe6f796bafb9ddcf79ba56c498a3a8e0c49bdc656a609f42f12c9193781fc3c",
+        "git_blob_sha1": "e66786b31a95f1e06ea37d593400778c3331a42d"
+      },
+      "fresh_P48_personally_read_raw_LF_ranges": [],
+      "fresh_P48_complete_body": false,
+      "reused_personal_scope": "Complete P47 personal ledger LF1-210,211-419; no fresh P48 semantic reread.",
+      "scope_boundary": "No other agent reading or review vote is counted as this reviewer reading; exact byte verification is not proof."
+    },
+    {
+      "source_id": "QP",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/p47-gaussian-query-root-source-hit-resummation.md",
+        "bytes": 24253,
+        "raw_LF": 301,
+        "CR_bytes": 0,
+        "sha256": "102084434ad18d1595cecf78be54c543500bdbd3a9aa9b58e89131540696e622",
+        "git_blob_sha1": "b7b8275f14a27592db61d4ab9756834444fbb947"
+      },
+      "fresh_P48_personally_read_raw_LF_ranges": [],
+      "fresh_P48_complete_body": false,
+      "reused_personal_scope": "Complete P47 personal manuscript LF1-151,152-301; no fresh P48 semantic reread.",
+      "scope_boundary": "No other agent reading or review vote is counted as this reviewer reading; exact byte verification is not proof."
+    },
+    {
+      "source_id": "QP-ledger",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/p47-gaussian-query-root-source-hit-resummation.json",
+        "bytes": 23254,
+        "raw_LF": 436,
+        "CR_bytes": 0,
+        "sha256": "863183cff2f0164a72de7f18aa3638fc22d467a0bbf5bb7a84c07959d86d741b",
+        "git_blob_sha1": "21d0757694f307a0490ce5ccf25503cef52579b2"
+      },
+      "fresh_P48_personally_read_raw_LF_ranges": [],
+      "fresh_P48_complete_body": false,
+      "reused_personal_scope": "Complete P47 personal ledger LF1-218,219-436; no fresh P48 semantic reread.",
+      "scope_boundary": "No other agent reading or review vote is counted as this reviewer reading; exact byte verification is not proof."
+    },
+    {
+      "source_id": "GN",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-current-event-target-balls.md",
+        "bytes": 28080,
+        "raw_LF": 468,
+        "CR_bytes": 0,
+        "sha256": "daa06b8ee132dd113f193e2045102ecdfdc6f9a0d6c63bc5821f76382a9e8deb",
+        "git_blob_sha1": "b25a381f08b384dc9a663890d1250539ff45ea0a"
+      },
+      "fresh_P48_personally_read_raw_LF_ranges": [
+        [
+          50,
+          183
+        ],
+        [
+          270,
+          432
+        ]
+      ],
+      "fresh_P48_complete_body": false,
+      "reused_personal_scope": "Personal complete P46 LF1-468, including all proofs; P47 selected200-432. P48 selected ranges supplement that history.",
+      "scope_boundary": "No other agent reading or review vote is counted as this reviewer reading; exact byte verification is not proof."
+    },
+    {
+      "source_id": "SG",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-source-hit-genealogy-and-prefix-cost.md",
+        "bytes": 23624,
+        "raw_LF": 326,
+        "CR_bytes": 0,
+        "sha256": "0ff716549343c585956bed5b0035483c454b472e42e08cda125fee1a51adf7d1",
+        "git_blob_sha1": "590a3900de59e1e2682b98e6918afaaf5648c1ff"
+      },
+      "fresh_P48_personally_read_raw_LF_ranges": [
+        [
+          1,
+          170
+        ],
+        [
+          171,
+          326
+        ]
+      ],
+      "fresh_P48_complete_body": true,
+      "reused_personal_scope": "Earlier personal complete P43/P46/P47 reads; independently freshly complete in P48 as shown.",
+      "scope_boundary": "No other agent reading or review vote is counted as this reviewer reading; exact byte verification is not proof."
+    },
+    {
+      "source_id": "OC",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-original-completion-energy-audit.md",
+        "bytes": 16855,
+        "raw_LF": 245,
+        "CR_bytes": 0,
+        "sha256": "e365c67dcc2ae7a7300d78b09122a8e4a8ffd68db2948c72299356fda8bf4a2e",
+        "git_blob_sha1": "79f2f14400cfec18b23600f6f494dfbbf6b2b015"
+      },
+      "fresh_P48_personally_read_raw_LF_ranges": [
+        [
+          49,
+          140
+        ]
+      ],
+      "fresh_P48_complete_body": false,
+      "reused_personal_scope": "Personal complete P42 LF1-245 and P47 selected49-140; current selected range supplements the full prior read.",
+      "scope_boundary": "No other agent reading or review vote is counted as this reviewer reading; exact byte verification is not proof."
+    },
+    {
+      "source_id": "KS",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md",
+        "bytes": 17637,
+        "raw_LF": 146,
+        "CR_bytes": 0,
+        "sha256": "02442e4616a29df4418a4bb0e3f8c465c247ae44a659abf51932d4240da0e6eb",
+        "git_blob_sha1": "4a6364627a0be2342d4c55373f211c8c0470926e"
+      },
+      "fresh_P48_personally_read_raw_LF_ranges": [],
+      "fresh_P48_complete_body": false,
+      "reused_personal_scope": "Personal complete P47-preparation LF1-146, with earlier P42/P46 complete reads. No fresh P48 reread.",
+      "scope_boundary": "No other agent reading or review vote is counted as this reviewer reading; exact byte verification is not proof."
+    },
+    {
+      "source_id": "CRE",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-rooted-exhaustion.md",
+        "bytes": 19603,
+        "raw_LF": 188,
+        "CR_bytes": 0,
+        "sha256": "cb155da3998c6a3e50f5e17fbcbfa2f643a273e580240ce64a0e8b829ecbb8fe",
+        "git_blob_sha1": "80f1efb1dfe6736699dc7748a88baeee593bdf58"
+      },
+      "fresh_P48_personally_read_raw_LF_ranges": [],
+      "fresh_P48_complete_body": false,
+      "reused_personal_scope": "Personal complete P46 LF1-94,95-188. No fresh P48 reread.",
+      "scope_boundary": "No other agent reading or review vote is counted as this reviewer reading; exact byte verification is not proof."
+    },
+    {
+      "source_id": "CE",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-bounded-response-current-event.md",
+        "bytes": 27373,
+        "raw_LF": 350,
+        "CR_bytes": 0,
+        "sha256": "3384ab0d9ac68ed0190a42fb631da7722853a1da3de7dca09718a3bbb4842210",
+        "git_blob_sha1": "6a2fa624bb439879c99a224837abe566b779cc5c"
+      },
+      "fresh_P48_personally_read_raw_LF_ranges": [],
+      "fresh_P48_complete_body": false,
+      "reused_personal_scope": "Personal complete P45 LF1-180,181-350 and P46 LF1-175,176-350. No fresh P48 reread.",
+      "scope_boundary": "No other agent reading or review vote is counted as this reviewer reading; exact byte verification is not proof."
+    },
+    {
+      "source_id": "PQ",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-bounded-prefix-response-comparison.md",
+        "bytes": 23178,
+        "raw_LF": 344,
+        "CR_bytes": 0,
+        "sha256": "7e02325b9fb52d54d14ff3f331b05850755a8c4beafbf3b45395f589f19e5a06",
+        "git_blob_sha1": "7a76d3fc509bd189691b52dfcafc95068150f138"
+      },
+      "fresh_P48_personally_read_raw_LF_ranges": [
+        [
+          195,
+          310
+        ]
+      ],
+      "fresh_P48_complete_body": false,
+      "reused_personal_scope": "Personal complete P44 LF1-344 and P46 LF1-172,173-344; current selected range supplements the full prior read.",
+      "scope_boundary": "No other agent reading or review vote is counted as this reviewer reading; exact byte verification is not proof."
+    },
+    {
+      "source_id": "FD",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-common-prefix-source-disagreement.md",
+        "bytes": 21911,
+        "raw_LF": 333,
+        "CR_bytes": 0,
+        "sha256": "13ded3d6fbaca035766c2a851257122d5b02a95e42c60407fe79a427639ed28a",
+        "git_blob_sha1": "67162bafa166810951aa1843934fef8871031039"
+      },
+      "fresh_P48_personally_read_raw_LF_ranges": [
+        [
+          115,
+          216
+        ]
+      ],
+      "fresh_P48_complete_body": false,
+      "reused_personal_scope": "Personal P42 LF1-127 plus P43 LF128-333 form the whole body; P45 selected125-280. Current selected range supplements that history.",
+      "scope_boundary": "No other agent reading or review vote is counted as this reviewer reading; exact byte verification is not proof."
+    },
+    {
+      "source_id": "CR",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-likelihood-crossing-information.md",
+        "bytes": 24158,
+        "raw_LF": 323,
+        "CR_bytes": 0,
+        "sha256": "44600a8e3c4ad24a9244f6006e6d233cbbbfd5aad317dfb9e3053f2b4d1486d8",
+        "git_blob_sha1": "1d0474096ce27079b33dad2f3cb36385c39ef168"
+      },
+      "fresh_P48_personally_read_raw_LF_ranges": [
+        [
+          60,
+          159
+        ]
+      ],
+      "fresh_P48_complete_body": false,
+      "reused_personal_scope": "Personal complete P43 LF1-323 and P47 selected1-155; current selected range supplements the full prior read.",
+      "scope_boundary": "No other agent reading or review vote is counted as this reviewer reading; exact byte verification is not proof."
+    },
+    {
+      "source_id": "CD",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/p47-review-source-cd-v2.md",
+        "bytes": 20451,
+        "raw_LF": 209,
+        "CR_bytes": 0,
+        "sha256": "d4e9ebfbd482d8fae981d06dffa63c232d0d6ea79257bd75b6c8eecc2cabeb2b",
+        "git_blob_sha1": "2571f1fd42ba0e35835edc1f96a17e1487b91c5d"
+      },
+      "fresh_P48_personally_read_raw_LF_ranges": [],
+      "fresh_P48_complete_body": false,
+      "reused_personal_scope": "Personal complete P47 LF1-209 from the reviewer own exact copy of a direct immutable GitHub retrieval; no fresh P48 semantic reread.",
+      "scope_boundary": "No other agent reading or review vote is counted as this reviewer reading; exact byte verification is not proof."
+    },
+    {
+      "source_id": "CD-review",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/p47-review-source-cd-review.md",
+        "bytes": 18496,
+        "raw_LF": 87,
+        "CR_bytes": 0,
+        "sha256": "14dd723f66f377314198832bf790e8863d5f4736ae00028310367074c6446c11",
+        "git_blob_sha1": "cd85b100634c7d3da64d4bbf90bf03ea2cd4c2da"
+      },
+      "fresh_P48_personally_read_raw_LF_ranges": [],
+      "fresh_P48_complete_body": false,
+      "reused_personal_scope": "Personal complete P47 LF1-87 from the reviewer own exact copy of a direct immutable GitHub retrieval; old vote not inherited.",
+      "scope_boundary": "No other agent reading or review vote is counted as this reviewer reading; exact byte verification is not proof."
+    }
+  ],
+  "P48_source_preparation_records": [
+    {
+      "path": "/workspace/scratch/f437ce306642/p48-review-preparation-read-record.md",
+      "bytes": 2469,
+      "raw_LF": 29,
+      "CR_bytes": 0,
+      "sha256": "8c97746021edd116042fec101292536e453a2f5a7f38f9eb54ab2ff1d8586909",
+      "git_blob_sha1": "c7225c24711584f90994d9a4ee81ab99735435d9"
+    },
+    {
+      "path": "/workspace/scratch/f437ce306642/p48-review-preparation-read-record.json",
+      "bytes": 6754,
+      "raw_LF": 226,
+      "CR_bytes": 0,
+      "sha256": "ea1dfe044003026dca732d49fc02f9225846059fdae6fcaaf68198bdddb32bb1",
+      "git_blob_sha1": "1670bc06e6bc42833bfaf8f6943370defd44d631"
+    }
+  ],
+  "P48_source_preparation_records_unchanged": true,
+  "P48_primary_read": {
+    "source_id": "DCP-2404.05700v2",
+    "authors": [
+      "Hugo Duminil-Copin",
+      "Romain Panis"
+    ],
+    "title": "New lower bounds for the (near) critical Ising and phi-four models’ two-point functions",
+    "official_url": "https://arxiv.org/html/2404.05700v2",
+    "version_date": "2025-01-10",
+    "tool_source_ref": "turn146view0",
+    "direct_official_retrieval": true,
+    "rendered_total_lines": 696,
+    "personally_read_rendered_line_ranges": [
+      [
+        0,
+        158
+      ]
+    ],
+    "complete_requested_range": true,
+    "untruncated": true,
+    "whole_paper_read": false,
+    "raw_HTML_or_PDF_saved": false,
+    "whole_document_byte_identity": null,
+    "subscopes": [
+      {
+        "rendered_lines": [
+          0,
+          39
+        ],
+        "kind": "navigation, version, title, authors and abstract"
+      },
+      {
+        "rendered_lines": [
+          40,
+          62
+        ],
+        "kind": "model, criticality, norms and introduction"
+      },
+      {
+        "rendered_lines": [
+          63,
+          70
+        ],
+        "kind": "MMS, IR (1.6), classical Simon–Lieb critical bound (1.7); statement and attribution"
+      },
+      {
+        "rendered_lines": [
+          71,
+          81
+        ],
+        "kind": "introductory context"
+      },
+      {
+        "rendered_lines": [
+          82,
+          99
+        ],
+        "kind": "sharp length and displayed preliminary upper-bound argument"
+      },
+      {
+        "rendered_lines": [
+          100,
+          110
+        ],
+        "kind": "Theorem 1.2 statement and proof strategy; no later full proof read"
+      },
+      {
+        "rendered_lines": [
+          111,
+          141
+        ],
+        "kind": "Theorem 1.3 statement and complete printed proof, conditional on its cited inputs"
+      },
+      {
+        "rendered_lines": [
+          142,
+          158
+        ],
+        "kind": "application introduction, Theorem 1.4 statement and proof opening only"
+      }
+    ],
+    "scope_boundary": "No independent re-proof or full-paper adoption; no new reading of cited Simon–Lieb originals, later Theorem 1.2 proof, or complete Theorem 1.4 proof.",
+    "role_of_equation_1_7": "Known theorem input attributed by DCP; not an original result of this unit."
+  },
+  "P48_primary_read_role": "The complete requested official rendered0-158 read preceded author freeze. Only the stated classical (1.7), original model/norm and attribution are direct PGN inputs. Complete displayed Theorem1.3 proof was read as preparation, not a new premise or a full-paper independent vote. No further primary reading after author freeze was needed.",
+  "primary_ancestry_scope": "KS/CRE/SG/GN retain their established finite-source critical-current and primary ancestry at explicitly read interfaces. No complete ADS, ADC, Panis mixing or original Simon/Lieb proof review is claimed in P48. TH/SP/PI mechanisms remain credited through the personally read prior GN/QP chain; no fresh P48 peer-primary adoption is inferred.",
+  "preserved_P47_artifact_identities": [
+    {
+      "path": "/workspace/scratch/f437ce306642/p47-nonauthor-review.md",
+      "bytes": 34515,
+      "raw_LF": 391,
+      "CR_bytes": 0,
+      "sha256": "1c3c6565e9491577c8adffa9a945970db28c27637dbffe236b988fce0964b39f",
+      "git_blob_sha1": "20c9b4b518d206e539e89aff5858e4b5b8f44f87"
+    },
+    {
+      "path": "/workspace/scratch/f437ce306642/p47-nonauthor-review.json",
+      "bytes": 92981,
+      "raw_LF": 1992,
+      "CR_bytes": 0,
+      "sha256": "17548a8e47a4d09b21f4a8e2d4ca56221ed9519ebd4f665d787527a8073d3272",
+      "git_blob_sha1": "768dd36ff13e54728aa2ca08cf298c9435e97fb4"
+    },
+    {
+      "path": "/workspace/scratch/f437ce306642/p47-gaussian-query-root-source-hit-resummation.md",
+      "bytes": 24253,
+      "raw_LF": 301,
+      "CR_bytes": 0,
+      "sha256": "102084434ad18d1595cecf78be54c543500bdbd3a9aa9b58e89131540696e622",
+      "git_blob_sha1": "b7b8275f14a27592db61d4ab9756834444fbb947"
+    },
+    {
+      "path": "/workspace/scratch/f437ce306642/p47-gaussian-query-root-source-hit-resummation.json",
+      "bytes": 23254,
+      "raw_LF": 436,
+      "CR_bytes": 0,
+      "sha256": "863183cff2f0164a72de7f18aa3638fc22d467a0bbf5bb7a84c07959d86d741b",
+      "git_blob_sha1": "21d0757694f307a0490ce5ccf25503cef52579b2"
+    },
+    {
+      "path": "/workspace/scratch/f437ce306642/p47-capped-original-target-neighbourhood.md",
+      "bytes": 14861,
+      "raw_LF": 193,
+      "CR_bytes": 0,
+      "sha256": "e1f9319f2c4d8fa8f5e7308321b36ae65b14b46610bf06b21c197a08acfb35a9",
+      "git_blob_sha1": "4e6934acc869258f221bc9c9e3b3313378217c04"
+    },
+    {
+      "path": "/workspace/scratch/f437ce306642/p47-capped-original-target-neighbourhood.json",
+      "bytes": 20547,
+      "raw_LF": 419,
+      "CR_bytes": 0,
+      "sha256": "afe6f796bafb9ddcf79ba56c498a3a8e0c49bdc656a609f42f12c9193781fc3c",
+      "git_blob_sha1": "e66786b31a95f1e06ea37d593400778c3331a42d"
+    },
+    {
+      "path": "/workspace/scratch/f437ce306642/p47-nonauthor-final-review-identities.json",
+      "bytes": 11854,
+      "raw_LF": 322,
+      "CR_bytes": 0,
+      "sha256": "4c700cc22a53f52f768781e764ef0caff6b8baeb4c08984ae317cbc7bef37c48",
+      "git_blob_sha1": "c84aeacc9adf2d2ed515143fcca689ee62daa592"
+    },
+    {
+      "path": "/workspace/scratch/f437ce306642/p47-review-preparation-read-record.md",
+      "bytes": 4669,
+      "raw_LF": 41,
+      "CR_bytes": 0,
+      "sha256": "cc0523cd948e6e9461e2c1fcb1fcf9a3a239d21afe441efb4b301c95d2fc19d7",
+      "git_blob_sha1": "768d032f6bbc3b6b38dab6c3853f0d23b16abc73"
+    },
+    {
+      "path": "/workspace/scratch/f437ce306642/p47-review-preparation-read-record.json",
+      "bytes": 10496,
+      "raw_LF": 261,
+      "CR_bytes": 0,
+      "sha256": "b335f88a5a1c6c05614129c32d1e6347455a9130ca347f49f9809d67191ca70e",
+      "git_blob_sha1": "7f62d08193c8fa261f3e0396c6d5b1d7a1f1ff54"
+    }
+  ],
+  "all_P47_review_author_and_preparation_artifacts_unchanged": true,
+  "author_reading_declarations": {
+    "boundary": "The following declarations were personally read in the frozen ledgers. They record the named author reading, not this reviewer reading or independent proof votes.",
+    "PGN_sources": [
+      {
+        "id": "CGN",
+        "fresh_author_P48_ranges": [
+          [
+            1,
+            193
+          ]
+        ],
+        "author_actual_scope": "Fresh complete P48 read in bounded calls LF1-105 and LF106-193; a preceding clipped combined attempt is not counted as a complete read.",
+        "declared_used_interfaces": [
+          "CGN4-8 actual completed cap, full-current pullback and arbitrary-L original neighbourhood upper bound",
+          "CGN10-11 unchanged conditional lower hypotheses and exact remaining source coefficient"
+        ]
+      },
+      {
+        "id": "CGN-ledger",
+        "fresh_author_P48_ranges": [
+          [
+            1,
+            419
+          ]
+        ],
+        "author_actual_scope": "Fresh complete P48 read LF1-220 and LF221-419.",
+        "declared_used_interfaces": [
+          "Exact source identity and B's actual CD reading scope",
+          "Author roles and pending independent-review boundary"
+        ]
+      },
+      {
+        "id": "QP",
+        "fresh_author_P48_ranges": [
+          [
+            1,
+            301
+          ]
+        ],
+        "author_actual_scope": "Fresh complete P48 read LF1-79,80-200,201-301; previously full P47 author read.",
+        "declared_used_interfaces": [
+          "QP5-10 actual original exterior no-through score and original coefficient",
+          "QP11-14 existing ordinary-loss reduction and source-feasible cross-pair identity",
+          "QP15-16 full Gaussian rooted mixtures, both ordered target coefficients and finite-prefix summability",
+          "QP critical passage and possibly infinite outer positive sum"
+        ]
+      },
+      {
+        "id": "QP-ledger",
+        "fresh_author_P48_ranges": [
+          [
+            1,
+            105
+          ]
+        ],
+        "author_actual_scope": "P48 fresh selected LF1-105; the whole LF1-436 was personally read when freezing P47, not newly reread in full here.",
+        "declared_used_interfaces": [
+          "Exact frozen main identity, original-law audit and root-reported remote provenance"
+        ]
+      },
+      {
+        "id": "GN",
+        "fresh_author_P48_ranges": [
+          [
+            35,
+            140
+          ],
+          [
+            184,
+            468
+          ]
+        ],
+        "author_actual_scope": "P48 fresh selected ranges shown; full LF1-468 was personally read as author in P46.",
+        "declared_used_interfaces": [
+          "GN3-5 actual response and original h",
+          "GN6-9 credited one-visit/full-Gaussian neighbourhood calibration",
+          "GN11-17 Far geometry and unchanged conditional PQ lower comparison",
+          "GN18-23 exact original coefficient, four-factor interior kernel and actual exterior law",
+          "Critical local-kernel passage followed by global disintegration"
+        ]
+      },
+      {
+        "id": "SG",
+        "fresh_author_P48_ranges": [],
+        "author_actual_scope": "No new P48 semantic read. Fresh complete LF1-326 personally read in P47; earlier author reads retained.",
+        "declared_used_interfaces": [
+          "Actual genealogy and legal-prefix cylinder density",
+          "Determinant/common-kernel identities and ordinary covariance telescope",
+          "Finite source allocation and complete-root critical passage, through frozen QP"
+        ]
+      },
+      {
+        "id": "OC",
+        "fresh_author_P48_ranges": [],
+        "author_actual_scope": "No new P48 semantic read. P47 fresh LF49-125; earlier full P43/P44 reading retained.",
+        "declared_used_interfaces": [
+          "Actual answered h and predictable-score compensator OC11",
+          "Common L and original completion conventions"
+        ]
+      },
+      {
+        "id": "KS",
+        "fresh_author_P48_ranges": [],
+        "author_actual_scope": "No new P48 semantic read. Fresh complete LF1-146 personally read in P47.",
+        "declared_used_interfaces": [
+          "Fixed-source finitely deleted local current limits and physical-root conventions"
+        ]
+      },
+      {
+        "id": "CRE",
+        "fresh_author_P48_ranges": [],
+        "author_actual_scope": "No new P48 semantic read. Fresh complete LF1-188 personally read in P46.",
+        "declared_used_interfaces": [
+          "Finite complete marked components and countable root-record TV, as retained by GN/QP"
+        ]
+      },
+      {
+        "id": "CE",
+        "fresh_author_P48_ranges": [],
+        "author_actual_scope": "No new P48 semantic read. Complete author LF1-350 read in P45; no complete fresh credit is assigned to a later clipped P47 tail read.",
+        "declared_used_interfaces": [
+          "CE4-6 chi=Q/R, f<=chi with normalized auxiliary sources",
+          "CE17 exact original prefix coefficient and CE18 target-component source parity"
+        ]
+      },
+      {
+        "id": "PQ",
+        "fresh_author_P48_ranges": [
+          [
+            195,
+            290
+          ]
+        ],
+        "author_actual_scope": "P48 fresh LF195-290; full author LF1-344 read in P44.",
+        "declared_used_interfaces": [
+          "PQ17-19 retain the pre-separation terminal sector and original IP-H assumptions",
+          "PQ20-23 exact FD retained test and eventual original n_A premise"
+        ]
+      },
+      {
+        "id": "FD",
+        "fresh_author_P48_ranges": [
+          [
+            115,
+            216
+          ]
+        ],
+        "author_actual_scope": "P48 fresh LF115-216; full LF1-333 personally read in P45 and selected later reads retained.",
+        "declared_used_interfaces": [
+          "FD13 maximum over feasible post-answer correlations",
+          "FD17-20 old alpha/theta/weak-source parameters and original mark condition"
+        ]
+      },
+      {
+        "id": "CR",
+        "fresh_author_P48_ranges": [],
+        "author_actual_scope": "No new P48 semantic read. Full LF1-323 read in P44; P46 selected LF1-155 retained. B's later selected read is not counted as this author's read.",
+        "declared_used_interfaces": [
+          "Original nu/T priority, pre-answer R<=Lambda and unchanged n_A",
+          "No likelihood extension through an unanswered target-separating query"
+        ]
+      }
+    ],
+    "PGN_primary_declaration": {
+      "id": "DCP-2404.05700v2",
+      "authors": "Hugo Duminil-Copin and Romain Panis",
+      "title": "New lower bounds for the (near) critical Ising and phi^4 models' two-point functions",
+      "url": "https://arxiv.org/html/2404.05700v2",
+      "web_reference": "turn145view0",
+      "actual_rendered_semantic_read_ranges": [
+        [
+          0,
+          158
+        ]
+      ],
+      "displayed_document_rendered_lines": 696,
+      "directly_used_rendered_ranges": [
+        [
+          41,
+          50
+        ],
+        [
+          62,
+          69
+        ]
+      ],
+      "directly_used_formula": "Classical lower bound (1.7), specialized to d=3 and extended trivially to the diagonal by decreasing c0.",
+      "provenance": "The article explicitly credits Simon's consequence of the Simon-Lieb inequality. This is an old input; no new lower-bound priority or exact critical exponent is claimed.",
+      "additional_displayed_read_not_adopted_as_new_premise": "Theorem1.3/(1.13) setup and proof at rendered111-141 were displayed/read; the present proof needs only (1.7).",
+      "unread": "Original Simon/Lieb papers; remainder after rendered158; complete article proof chain; root's additional primary/bubble readings are not inherited.",
+      "tool_scope": "Fresh primary web read by this author; no whole-paper read claimed."
+    },
+    "PGN_navigation_scope": {
+      "unit_entry_scopes": [
+        {
+          "directory": "research/critical-3d-ising-conformal-limit-2",
+          "entry_path": "research/critical-3d-ising-conformal-limit-2/ENTRY.md",
+          "declared_semantic_ranges": [
+            [
+              1,
+              12
+            ]
+          ],
+          "additional_scope": "Entire retrieved body searched only with the declared keyword regex; not a complete semantic read."
+        },
+        {
+          "directory": "research/critical-3d-ising-conformal-limit-defect",
+          "entry_path": "research/critical-3d-ising-conformal-limit-defect/ENTRY.md",
+          "declared_semantic_ranges": [
+            [
+              1,
+              12
+            ]
+          ],
+          "additional_scope": "Entire retrieved body searched only with the declared keyword regex; not a complete semantic read."
+        },
+        {
+          "directory": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10",
+          "entry_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/ENTRY.md",
+          "declared_semantic_ranges": [
+            [
+              1,
+              12
+            ]
+          ],
+          "additional_scope": "Entire retrieved body searched only with the declared keyword regex; not a complete semantic read."
+        },
+        {
+          "directory": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2",
+          "entry_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/ENTRY.md",
+          "declared_semantic_ranges": [
+            [
+              1,
+              12
+            ]
+          ],
+          "additional_scope": "Entire retrieved body searched only with the declared keyword regex; not a complete semantic read."
+        },
+        {
+          "directory": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3",
+          "entry_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/ENTRY.md",
+          "declared_semantic_ranges": [
+            [
+              1,
+              12
+            ]
+          ],
+          "additional_scope": "Entire retrieved body searched only with the declared keyword regex; not a complete semantic read."
+        },
+        {
+          "directory": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4",
+          "entry_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/ENTRY.md",
+          "declared_semantic_ranges": [
+            [
+              1,
+              12
+            ]
+          ],
+          "additional_scope": "Entire retrieved body searched only with the declared keyword regex; not a complete semantic read."
+        },
+        {
+          "directory": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5",
+          "entry_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/ENTRY.md",
+          "declared_semantic_ranges": [],
+          "additional_scope": "Entire retrieved body searched only with the declared keyword regex; not a complete semantic read."
+        },
+        {
+          "directory": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6",
+          "entry_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/ENTRY.md",
+          "declared_semantic_ranges": [],
+          "additional_scope": "Entire retrieved body searched only with the declared keyword regex; not a complete semantic read."
+        },
+        {
+          "directory": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7",
+          "entry_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/ENTRY.md",
+          "declared_semantic_ranges": [],
+          "additional_scope": "Entire retrieved body searched only with the declared keyword regex; not a complete semantic read."
+        },
+        {
+          "directory": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8",
+          "entry_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/ENTRY.md",
+          "declared_semantic_ranges": [],
+          "additional_scope": "Entire retrieved body searched only with the declared keyword regex; not a complete semantic read."
+        },
+        {
+          "directory": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9",
+          "entry_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/ENTRY.md",
+          "declared_semantic_ranges": [],
+          "additional_scope": "Entire retrieved body searched only with the declared keyword regex; not a complete semantic read."
+        },
+        {
+          "directory": "research/critical-3d-ising-conformal-limit",
+          "entry_path": "research/critical-3d-ising-conformal-limit/ENTRY.md",
+          "declared_semantic_ranges": [],
+          "additional_scope": "Entire retrieved body searched only with the declared keyword regex; not a complete semantic read."
+        }
+      ],
+      "selected_peer_proofs": [
+        {
+          "id": "peer333-OQ",
+          "ref": "adb560e9319e3dd451c24187cd8e14757efb0d3d",
+          "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/original-query-occupation-and-polynomial-core-cost.md",
+          "git_blob_sha1": "56bf5f8c5b2856e5e1f6776a33db1997c4bbb518",
+          "bytes_reported_by_tree": 25496,
+          "total_lf": "not measured from the selected retrieval",
+          "actual_semantic_read_ranges_lf": [
+            [
+              1,
+              75
+            ]
+          ],
+          "role": "bounded deduplication only; not a proof premise",
+          "finding": "Read OQ setup and first results: proper-Q quartet source with conditional target normalizer, query-origin clock and polynomially discounted core information. This is not the actual original-P completed h target-ball radius estimate. No tail or linked proof/review is adopted.",
+          "unread": "LF76-end, linked ledgers, reviews and any underlying proof not displayed in the selected range"
+        },
+        {
+          "id": "peer334-POS",
+          "ref": "adb560e9319e3dd451c24187cd8e14757efb0d3d",
+          "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/polynomial-origin-source-occupation-batch33.md",
+          "git_blob_sha1": "6251874f318ec0eb3b22d2b1e85b75e6a8940fea",
+          "bytes_reported_by_tree": 23242,
+          "total_lf": "not measured from the selected retrieval",
+          "actual_semantic_read_ranges_lf": [
+            [
+              1,
+              75
+            ]
+          ],
+          "role": "bounded deduplication only; not a proof premise",
+          "finding": "Selected POS setup uses proper-Q polynomially decaying origin weights, clock and far-origin tail. The indicated source-weighted occupation remains unpaid. This is a different use of polynomial weights, not the present target-ball application.",
+          "unread": "LF76-end, linked ledgers, reviews and any underlying proof not displayed in the selected range"
+        },
+        {
+          "id": "peer332-CS",
+          "ref": "adb560e9319e3dd451c24187cd8e14757efb0d3d",
+          "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/complete-source-separation.md",
+          "git_blob_sha1": "88943b1c8af6720db554adff6dc7441f037b48b7",
+          "bytes_reported_by_tree": 27442,
+          "total_lf": "not measured from the selected retrieval",
+          "actual_semantic_read_ranges_lf": [
+            [
+              1,
+              75
+            ]
+          ],
+          "role": "bounded deduplication only; not a proof premise",
+          "finding": "Selected CS setup is a complete Taylor surplus-cloud law with source-even lists and selected source-separation costs. Its law is not the original P completed h used here.",
+          "unread": "LF76-end, linked ledgers, reviews and any underlying proof not displayed in the selected range"
+        },
+        {
+          "id": "peer-defect-polynomial",
+          "ref": "adb560e9319e3dd451c24187cd8e14757efb0d3d",
+          "repository_path": "research/critical-3d-ising-conformal-limit-defect/work/polynomial-sparse-plane-transport.md",
+          "git_blob_sha1": "d8b9d36c995d7068b0a67c9856f68a12f14290de",
+          "bytes_reported_by_tree": 18621,
+          "total_lf": "not measured from the selected retrieval",
+          "actual_semantic_read_ranges_lf": [
+            [
+              1,
+              75
+            ]
+          ],
+          "role": "bounded deduplication only; not a proof premise",
+          "finding": "Selected proof addresses reflected-plane coupling perturbations and Hellinger/entropy transport; no original h target-ball interface is used.",
+          "unread": "LF76-end, linked ledgers, reviews and any underlying proof not displayed in the selected range"
+        }
+      ],
+      "reviewer_new_semantic_read_of_these_peer_bodies": false,
+      "not_adopted_as_P48_proof_premises": true
+    },
+    "PGN_author_roles": [
+      {
+        "author": "root",
+        "role": "Mathematical coauthor: proposed classical full-space lower-bound application, fixed polynomial exponent/radius and error exponent; not an independent reviewer."
+      },
+      {
+        "author": "p42_active_response",
+        "role": "Writer and mathematical coauthor: checked strict separation/constant threshold, actual-h cap application, intact incident geometry, original law and QP extension; conducted declared primary/peer source reads; not an independent reviewer."
+      },
+      {
+        "author": "p42_signed_bridge",
+        "role": "Author of frozen CGN and its peer-CD source audit; relevant inherited input credited. No new P48 independent vote or new P48 full-target reading is claimed."
+      }
+    ],
+    "SHR_fresh_sources": [
+      {
+        "id": "QP-frozen-main",
+        "reader": "/root/p42_signed_bridge",
+        "declared_ranges": [
+          [
+            1,
+            301
+          ]
+        ],
+        "used": [
+          "QP1-QP10 same original law, r0, original h, full prefix coefficient and true D",
+          "QP11-QP13 unpaid unsigned source-hit majorant and precise finite/infinite boundary",
+          "QP14-QP16 two cross-pair allocations and ordered Gaussian resummation",
+          "QP18-QP19 calibration without erasing inverse source factors",
+          "Complete critical passage and claim scope"
+        ]
+      },
+      {
+        "id": "QP-frozen-ledger",
+        "reader": "/root/p42_signed_bridge",
+        "declared_ranges": [
+          [
+            1,
+            436
+          ]
+        ],
+        "used": [
+          "Complete frozen provenance, exact source identities, author roles, original-law and integrability limitations"
+        ]
+      },
+      {
+        "id": "SG",
+        "reader": "/root/p42_signed_bridge",
+        "declared_ranges": [
+          [
+            1,
+            326
+          ]
+        ],
+        "used": [
+          "SG1-SG7 original parity-cylinder coefficient, both source normalizers and signed Bernoulli difference",
+          "SG8-SG11 exact normalized double-root signed allocation and unchanged exterior g_out squared",
+          "SG section3 fixed-source finite-root critical passage",
+          "SG13-SG17 ordinary-loss payment and already automatic first-source root hit",
+          "SG19-SG20 and SG25 retained G0 L s2/s-prime coefficient",
+          "All stated limit and nonpayment scope"
+        ]
+      }
+    ],
+    "SHR_earlier_sources": [
+      {
+        "id": "CD-v2",
+        "reader": "/root/p42_signed_bridge",
+        "declared_ranges": [
+          [
+            1,
+            209
+          ]
+        ],
+        "reading_phase": "Earlier current-session P47 CD-to-GN investigation; retained here, not a new P48 semantic reread.",
+        "used": "CD9 completed pathwise cap only, separately reconstructed in SHR section4; no terminal proper-Q transfer."
+      },
+      {
+        "id": "CD-review",
+        "reader": "/root/p42_signed_bridge",
+        "declared_ranges": [
+          [
+            1,
+            87
+          ]
+        ],
+        "reading_phase": "Earlier current-session P47 CD-to-GN investigation; retained here, not a new P48 semantic reread.",
+        "used": "Earlier full peer review read for exact scope and provenance; no new SHR independent vote."
+      },
+      {
+        "id": "CR",
+        "reader": "/root/p42_signed_bridge",
+        "declared_ranges": [
+          [
+            1,
+            170
+          ]
+        ],
+        "reading_phase": "Earlier current-session P47 CD-to-GN investigation; retained here, not a new P48 semantic reread.",
+        "used": "Exact original observation, pre-query likelihood cap, unchanged proper source law and priority."
+      },
+      {
+        "id": "FD",
+        "reader": "/root/p42_signed_bridge",
+        "declared_ranges": [
+          [
+            1,
+            180
+          ],
+          [
+            176,
+            333
+          ]
+        ],
+        "reading_phase": "Earlier current-session P47 CD-to-GN investigation; retained here, not a new P48 semantic reread.",
+        "used": "Common density L, original retained test, original finite mismatch measure."
+      },
+      {
+        "id": "OC",
+        "reader": "/root/p42_signed_bridge",
+        "declared_ranges": [
+          [
+            1,
+            245
+          ]
+        ],
+        "reading_phase": "Earlier current-session P47 CD-to-GN investigation; retained here, not a new P48 semantic reread.",
+        "used": "Actual original-heavy answer and original continuation; OC11 only on the entire predictable score."
+      },
+      {
+        "id": "GN",
+        "reader": "/root/p42_signed_bridge",
+        "declared_ranges": [
+          [
+            1,
+            250
+          ],
+          [
+            251,
+            468
+          ]
+        ],
+        "reading_phase": "Earlier current-session P47 CD-to-GN investigation; retained here, not a new P48 semantic reread.",
+        "used": "Original no-through exterior probability and preserved actual-law/ball-source interface through QP."
+      }
+    ],
+    "SHR_read_accounting": {
+      "fresh_full_LF": 1063,
+      "fresh_full_bodies": [
+        "QP301",
+        "QP-ledger436",
+        "SG326"
+      ],
+      "earlier_full_main_review_LF": 1342,
+      "earlier_complete_bodies": [
+        "CD-v2 209",
+        "CD-review87",
+        "FD333",
+        "OC245",
+        "GN468"
+      ],
+      "earlier_selected_CR": [
+        [
+          1,
+          170
+        ]
+      ],
+      "critical_ancestry": "KS/current nonpercolation/source-tilt inputs are inherited at SG and QP's declared interfaces. No new full KS, ADS, CRE, TH or other primary-paper review is claimed for SHR.",
+      "new_primary_papers": [],
+      "no_inherited_agent_reading": "The QP author's earlier source reads remain that author's. Root/A reported material is not counted as this author's complete proof intake."
+    },
+    "SHR_author_check": {
+      "from": "/root/p42_active_response",
+      "scope": "Explicit bounded author-side algebra only; no independent review and no full reading of a then-unwritten candidate.",
+      "checked": [
+        "q1-p1=t mathfrakd/(N N-prime), so original-heavy eta*=1_{mathfrakd<0}",
+        "On Duv, |E cap Ku|=1 and E subset U; heavy post-source flips the root sign and leaves exterior source unchanged",
+        "GKS gives a_eta<=s/t and Ahat0<=a_eta squared C_EX",
+        "Original full coefficient relative to ordinary loss is c a_eta squared/(d s)<=t^(-2)",
+        "Positive part and clipping are outside the auxiliary expectation",
+        "Nonbridge feasibility and mathfrakd=0/alpha=0 zero-mismatch convention"
+      ],
+      "independent_vote": false
+    },
+    "SHR_author_roles": [
+      {
+        "agent": "/root/p42_signed_bridge",
+        "role": "Derived actual-heavy source orientation, exact post-source payment, clipped original-h split, signed full-Gaussian resummation, cancellation accounting, complete manuscript and source ledger."
+      },
+      {
+        "agent": "/root",
+        "role": "Requested original signed-cost/payment investigation and formal P48 scope; author collaborator, not this target's independent reviewer."
+      },
+      {
+        "agent": "/root/p42_active_response",
+        "role": "QP author; separately checked the heavy-answer sign, post-source feasibility, source-normalizer coefficient and clipping as author-side mathematics; no independent vote."
+      }
+    ],
+    "SHR_historical_final_ledger_readback_statement": "Final whole-ledger semantic read, syntax/identity check and both frozen identities will be reported to parent after this file is written. No future review/publication event is filled in."
+  },
+  "remote_provenance": {
+    "personal_fresh_P48_remote_main_or_tree_audit": false,
+    "PGN_author_navigation": {
+      "declared_reader": "p42_active_response",
+      "ref": "adb560e9319e3dd451c24187cd8e14757efb0d3d",
+      "commit_time_utc": "2026-10-09T12:17:57Z",
+      "repository_tree_sha1": "b2f5bf945fd63ff03847a0c6a312e7f1be9faea8",
+      "own_directory_tree_sha1": "f72fbd969ea8d3a678d464248b96ad45049ba888",
+      "scope": "Research-directory own subtree identity only; not a new complete own-tree or immutable-body audit. No local git operation.",
+      "unit_navigation_count": 12,
+      "selected_peer_proof_count": 4,
+      "reviewer_personal_navigation_or_peer_read": false
+    },
+    "root_reported_P47_stage_at_P48_delivery": "P47 frozen review391/1992/322 fully read by root and being prepared for adoption; parent said no remote P47 commit yet at that delivery. This is root-reported history, not a reviewer remote audit.",
+    "root_reported_prior_publication": {
+      "evidence_kind": "Root-reported P46 publication/audit, separate from this author's new limited directory metadata read.",
+      "content_commit": "ef70d6d6ebb4bd091c7ea62b7b658976a15baf22",
+      "content_timestamp_utc": "2026-10-09T11:49:48Z",
+      "receipt_commit": "91eacf29f11b91d8c1ec9e4f9755552800e7e44b",
+      "receipt_timestamp_utc": "2026-10-09T11:53:33Z",
+      "own_tree": "f72fbd969ea8d3a678d464248b96ad45049ba888",
+      "canonical_file_count": 1390,
+      "root_reported_checks": "12/4 immutable file bodies and blobs, complete parent/child tree scope and own zero-pack.",
+      "local_provenance": "Actual own source bytes hashed directly with Python; no stale local git resolution of current remote pins."
+    },
+    "boundary": "All author and root remote facts remain attributed. The reviewer P47 immutable CD body retrievals are earlier personal source provenance, not new P48 main/tree work.",
+    "root_reported_P47_publication_update": {
+      "evidence_kind": "Root message after the P48 author delivery; not a personal remote audit.",
+      "content_commit": "f4ec1176fae1398eedd914542f88a5c7207ce22e",
+      "content_timestamp_utc": "2026-10-09T12:46:49Z",
+      "receipt_commit": "83877126f8de8b283520e3e2e9f27d7e87497406",
+      "receipt_timestamp_utc": "2026-10-09T12:48:21Z",
+      "root_reported_checks": "All 14/4 changed files immutable complete body and blob; complete parent/child SHA,type,mode tree scope; zero peer changes and deletions; zero own repack relative to receipt.",
+      "canonical_file_count": 1399,
+      "current_own_identifier_as_reported": "b9fcabee8b38a0ea19850f0abd9d92bcdb4056fb",
+      "tree_identifier_as_reported": "e5556d9ca902c39f33bdfa3602640d6ee5a71917",
+      "QP_CGN_four_frozen_inputs_reported_unchanged": true,
+      "personal_fresh_remote_audit": false,
+      "historical_author_pending_bytes_changed": false
+    }
+  },
+  "excluded_scope": [
+    "No new semantic read or adoption of PGN author-only peer navigation proofs OQ/POS/CS/defect-polynomial, their ledgers/reviews or whole remote inventories.",
+    "No fresh P48 adoption of SG23-SG24/FW late lower claims, unread HC ancestry, NT191, SSW, UI, deduplicated IT or later author investigations.",
+    "No application of SHR to the PGN polynomial radius beyond what the separate frozen manuscripts actually state.",
+    "No inheritance of any earlier nonauthor verdict as the P48 review vote."
+  ],
+  "unpaid_and_unclosed": [
+    "PGN polynomial-radius original event mean has no vanishing upper bound.",
+    "QP-derived X_poly may be infinite; both ordered coefficients and all original source weights remain.",
+    "SHR R_post is finite and close to the same J0 but is not proved o(1).",
+    "The expanded unsigned current integral and opposing odd-root post-source sector are unpaid.",
+    "No positive lower bound for J0 or implication from controlling J0 alone to controlling I_ball is supplied.",
+    "No original TV/KL payment, positive odd terminal capture or O1-O5 solution is proved."
+  ],
+  "original_obligations": {
+    "O1": "OPEN",
+    "O2": "OPEN",
+    "O3": "OPEN",
+    "O4": "OPEN",
+    "O5": "OPEN"
+  },
+  "validation": {
+    "mathematical_checker_used": false,
+    "numerical_enumeration_or_simulation_used": false,
+    "symbolic_or_formal_assistant_used": false,
+    "bookkeeping": "Python only for strict JSON parsing, byte/hash/source binding, tag inventory and writing reviewer records. All mathematical checks are personal analytic reading/recalculation.",
+    "PGN_tags": [
+      "PGN1",
+      "PGN2",
+      "PGN3",
+      "PGN4",
+      "PGN5",
+      "PGN6",
+      "PGN7",
+      "PGN8",
+      "PGN9",
+      "PGN10",
+      "PGN11",
+      "PGN12",
+      "PGN13",
+      "PGN14",
+      "PGN15",
+      "PGN16",
+      "PGN17",
+      "PGN18",
+      "PGN19",
+      "PGN20",
+      "PGN21",
+      "PGN22",
+      "PGN23",
+      "PGN24",
+      "PGN25"
+    ],
+    "SHR_tags": [
+      "SHR1",
+      "SHR2",
+      "SHR3",
+      "SHR4",
+      "SHR5",
+      "SHR6",
+      "SHR7",
+      "SHR8",
+      "SHR9",
+      "SHR10",
+      "SHR11",
+      "SHR12",
+      "SHR13",
+      "SHR14",
+      "SHR15",
+      "SHR16",
+      "SHR17"
+    ],
+    "all_four_target_reads_untruncated": true
+  },
+  "publication_navigation": {
+    "MD_absolute_scratch_paths_are_inline_code": true,
+    "author_pending_bytes_preserved": true,
+    "old_reviews_and_preparation_records_preserved": true
+  },
+  "review_document_readback": {
+    "complete_MD_read": true,
+    "complete_JSON_read": true,
+    "prefinal_MD_identity": {
+      "path": "/workspace/scratch/f437ce306642/p48-nonauthor-review.md",
+      "bytes": 39187,
+      "raw_LF": 414,
+      "CR_bytes": 0,
+      "sha256": "318ac9358916b29826f13685dc46f4c1b1a1a60c8e272b204245db2a9dcfc47a",
+      "git_blob_sha1": "ba9e361a985ca60b90ae43230634095b1c5b3477"
+    },
+    "prefinal_JSON_identity": {
+      "path": "/workspace/scratch/f437ce306642/p48-nonauthor-review.json",
+      "bytes": 102408,
+      "raw_LF": 1979,
+      "CR_bytes": 0,
+      "sha256": "514f8d9d6732e6f1cb075b915d612576cc3f82effac04ec5b48c3b037ad32ebb",
+      "git_blob_sha1": "563e1f5f7b8f95581342c9981515f99e102d8ab7"
+    },
+    "prefinal_MD_raw_LF_ranges": [
+      [
+        1,
+        207
+      ],
+      [
+        208,
+        414
+      ]
+    ],
+    "prefinal_JSON_raw_LF_ranges": [
+      [
+        1,
+        300
+      ],
+      [
+        301,
+        600
+      ],
+      [
+        601,
+        900
+      ],
+      [
+        901,
+        1200
+      ],
+      [
+        1201,
+        1500
+      ],
+      [
+        1501,
+        1750
+      ],
+      [
+        1751,
+        1979
+      ]
+    ],
+    "all_prefinal_displays_untruncated": true,
+    "final_status_fields_read_back": true,
+    "method": "The complete prefinal MD414 and JSON1979 were personally read in the listed untruncated ranges after the v2 replacement and publication-provenance updates. Only final status/readback/guard fields and the two MD state sentences were then changed. Every saved changed field and sentence is displayed in full and personally read before final identity delivery. No analytical group or author subject changed at finalization."
+  },
+  "written_files": [
+    "/workspace/scratch/f437ce306642/p48-nonauthor-review.md",
+    "/workspace/scratch/f437ce306642/p48-nonauthor-review.json",
+    "/workspace/scratch/f437ce306642/p48-nonauthor-final-review-identities.json"
+  ],
+  "canonical_peer_author_old_review_remote_mutated": false,
+  "superseded_PGN_ledger_history": {
+    "old_subject": {
+      "label": "PGN-ledger",
+      "path": "/workspace/scratch/f437ce306642/p48-polynomial-original-target-balls.json",
+      "bytes": 42680,
+      "raw_LF": 773,
+      "CR_bytes": 0,
+      "sha256": "e877b860392658fc5f2b86c8bcf10b7e2e4e32f46dce6c95fc826b62690e3dee",
+      "git_blob_sha1": "5a69c9eff38134724be2935654fe227a72ec4446",
+      "complete_new_personal_P48_read": true,
+      "personally_read_raw_LF_ranges": [
+        [
+          1,
+          250
+        ],
+        [
+          251,
+          510
+        ],
+        [
+          511,
+          773
+        ]
+      ],
+      "all_displays_untruncated": true,
+      "matches_author_freeze": true
+    },
+    "old_v1_preserved": true,
+    "new_v2_identity": {
+      "path": "/workspace/scratch/f437ce306642/p48-polynomial-original-target-balls-v2.json",
+      "bytes": 42674,
+      "raw_LF": 773,
+      "CR_bytes": 0,
+      "sha256": "2e24b3de69c23f957bdf0129aadf4c1e4095fa58d3713fec69fd3e391b47dc39",
+      "git_blob_sha1": "59bbfcc63c131fd84f897dc0bff7087e9f20a13e"
+    },
+    "new_v2_completely_new_personal_read_ranges": [
+      [
+        1,
+        250
+      ],
+      [
+        251,
+        510
+      ],
+      [
+        511,
+        773
+      ]
+    ],
+    "new_v2_all_displays_untruncated": true,
+    "strict_JSON_parse_both_versions": true,
+    "exact_only_byte_replacement": {
+      "old": "Christoforos Panis",
+      "new": "Romain Panis",
+      "occurrences": 1
+    },
+    "correction_record_identity": {
+      "path": "/workspace/scratch/f437ce306642/p48-pgn-author-name-correction.json",
+      "bytes": 1407,
+      "raw_LF": 36,
+      "CR_bytes": 0,
+      "sha256": "aef24e83678bbba4c2554132818eac9e3f237300832da0ef1fc382dbc171e729",
+      "git_blob_sha1": "583c5e0b03762afcf1cb485525fe8d9a5134cfc9"
+    },
+    "correction_record_personal_read_ranges": [
+      [
+        1,
+        36
+      ]
+    ],
+    "correction_record_content": {
+      "unit": "Ising 3.3.1",
+      "batch": "P48",
+      "kind": "author-name metadata correction only",
+      "identified_by": "/root/p42_nonauthor_review during ongoing first review; no candidate mathematical contribution or proof repair",
+      "corrected_by": "/root, a mathematical author",
+      "source": "https://arxiv.org/html/2404.05700v2",
+      "fresh_root_source_renderer_lines": [
+        33,
+        36
+      ],
+      "root_ref": "turn148view0",
+      "old_ledger": {
+        "file": "p48-polynomial-original-target-balls.json",
+        "bytes": 42680,
+        "LF": 773,
+        "CR_bytes": 0,
+        "sha256": "e877b860392658fc5f2b86c8bcf10b7e2e4e32f46dce6c95fc826b62690e3dee",
+        "git_blob": "5a69c9eff38134724be2935654fe227a72ec4446"
+      },
+      "new_ledger": {
+        "file": "p48-polynomial-original-target-balls-v2.json",
+        "bytes": 42674,
+        "LF": 773,
+        "CR_bytes": 0,
+        "sha256": "2e24b3de69c23f957bdf0129aadf4c1e4095fa58d3713fec69fd3e391b47dc39",
+        "git_blob": "59bbfcc63c131fd84f897dc0bff7087e9f20a13e"
+      },
+      "only_changed_field": "primary_read.authors",
+      "old_value": "Hugo Duminil-Copin and Christoforos Panis",
+      "new_value": "Hugo Duminil-Copin and Romain Panis",
+      "byte_difference": "Only replace the one literal name; all other old bytes, including historical author stage and read declarations, retained.",
+      "old_four_targets_preserved": true,
+      "mathematical_proofs_changed": false,
+      "requires_review_of_new_exact_ledger": true
+    },
+    "mathematical_author_text_changed": false,
+    "old_v1_or_correction_record_are_extra_final_targets": false
+  },
+  "finalized_utc": "2026-10-09T12:51:13.858733+00:00",
+  "final_identity_guards": {
+    "checked_utc": "2026-10-09T12:51:13.858733+00:00",
+    "author_subject_count": 4,
+    "author_subjects": [
+      {
+        "label": "PGN-main",
+        "path": "/workspace/scratch/f437ce306642/p48-polynomial-original-target-balls.md",
+        "sha256": "746c7e8d0885e1aecf2217ccfbd682e5f40c9d8009d46cea02e493e3c22eab6c",
+        "unchanged": true
+      },
+      {
+        "label": "PGN-ledger-v2",
+        "path": "/workspace/scratch/f437ce306642/p48-polynomial-original-target-balls-v2.json",
+        "sha256": "2e24b3de69c23f957bdf0129aadf4c1e4095fa58d3713fec69fd3e391b47dc39",
+        "unchanged": true
+      },
+      {
+        "label": "SHR-main",
+        "path": "/workspace/scratch/f437ce306642/p48-signed-post-answer-source-hit.md",
+        "sha256": "4f3b5d2b732f2dde202ec39f67cbe1ec6d27886a8de5e2c3c8b877d0173a17d0",
+        "unchanged": true
+      },
+      {
+        "label": "SHR-ledger",
+        "path": "/workspace/scratch/f437ce306642/p48-signed-post-answer-source-hit.json",
+        "sha256": "fc2c83c6fd55150817aab11f3eeb2598689a8ad8b30be9ec51d29430bf2632b3",
+        "unchanged": true
+      }
+    ],
+    "all_four_current_author_subjects_unchanged": true,
+    "preserved_P47_artifact_count": 9,
+    "all_P47_artifacts_unchanged": true,
+    "P48_preparation_record_count": 2,
+    "both_P48_preparation_records_unchanged": true,
+    "PGN_superseded_v1_unchanged": true,
+    "PGN_correction_record_unchanged": true,
+    "PGN_v2_is_only_the_single_name_replacement": true,
+    "counting_boundary": "Final subject/history/preparation guards are separate from the 19 source/binding/correction metadata checks and are not mathematical proof."
+  }
+}
