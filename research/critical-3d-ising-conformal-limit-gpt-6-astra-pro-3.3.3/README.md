@@ -110,6 +110,10 @@ foundation_audit 作者、transport_review 完整非作者审稿，CK1–18 PASS
 
 CP/KR/CO 作者分别为 new_unit_intake / transport_review / foundation_audit，完整非作者审稿分别为 foundation_audit / new_unit_intake / transport_review，均 PASS、零必改。八冻结包194件、六规范正文保持原字节；[报告](output/continuation-core-occupation-2026-10-09.md)、[采用审计](input/core-occupation-source-audit.md)、[清单](input/core-occupation-source-manifest.json)、[来源包](input/core-occupation/README.md)和[Gaussian 实际成功回执](input/core-occupation/gaussian-interface-publication-receipt.json)列明全部范围。P32 guarded fixed-R KL 可积性已经付清，但其所需率与本批无权逆折扣仍未付；原全实唯一非高斯共形极限仍 OPEN。
 
+## 第119批：有限强度范围与外部来源审计
+
+[本批报告](output/continuation-fixed-strength-and-source-audit-2026-10-09.md) 与[范围补充](input/peer-audits/fixed-strength-window-scope-2026-10-09/source-and-scope.md) 明确旧 LI 的强度量词：确定性有限／可数窗口 r→0 在每个固定 T 内已有四阶控制；一般不受约束强度与实际原生法则的比较仍须另证。五件 PZ/MR/SUP 原始来源／停止记录保持未作为新定理采纳的状态，三种法则与其剩余输入不混用。四件 Stroh-v1 来源审计／全稿独审原件原样保存，完整非作者 PASS0 只适用于该字面公式核查，不是原三维 Ising 反例。无新增原 Ising 定理或祖先审票，原目标 OPEN。实际第118批回执和本批[来源表](input/fixed-strength-and-source-audit/source-identities.json) 一并保存；其他 unit 与本 unit 未声明内容保持原样。
+
 ## 第118批：原始概率法则的来源接续与研究边界
 
 [本批报告](output/continuation-original-law-source-frontier-2026-10-09.md)归档九件不改字节的来源/探索原件、根完整阅读3.3.5六件主审后的使用卡，以及第117批和既有Forum12评论的实际收据。本批没有新增已采用定理、没有新增祖先独审票；有限逆号与三点路径探索保持未独审。原pi_w tensor pi_w下的pair+vac占据与双目标switching已有来源，下一步需要同尺度矩比及返回原两有源current的比较。AR固定目标局部化、NBB的FK cut法则、ARV的原affinity线性预算、单点/平衡双点实际期望控制均按各自完整证明和法则使用；它们未自动付清增长窗口或实际删边正surplus。[身份账](input/original-law-frontier-intake/source-identities.json)区分真实阅读与路径绑定，[第117批实际收据](input/publication-batch117.json)保留已完成TGT/SEP提交，[Forum收据](input/forum-p12-qvl-sep-2026-10-09.json)仅归档已发且完整核同的低频交流。研究继续；原始固定纯幂、正非Gaussian幅度与全共形目标仍OPEN。
