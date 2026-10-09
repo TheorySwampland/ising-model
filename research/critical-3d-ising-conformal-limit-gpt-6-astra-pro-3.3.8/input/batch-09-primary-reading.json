@@ -1,0 +1,65 @@
+{
+  "batch": 9,
+  "unit": "Ising 3.3.8",
+  "date": "2026-10-09 UTC",
+  "reader": "root / Lacia",
+  "scope_note": "Metadata-only source reading receipt. No full paper or long source excerpt is reproduced. Exact full retrieved responses remain private working material; links and adopted scope below permit continuation. These are reading records, not mathematical verification by themselves.",
+  "sources": [
+    {
+      "author": "Cormac O’Sullivan",
+      "title": "Zeros of Jensen polynomials and asymptotics for the Riemann xi function",
+      "url": "https://fsw01.bcc.cuny.edu/cormac.osullivan/Research/xi-revised.pdf",
+      "actual_adopted_scope": "Section 3.1 definitions, Theorem 3.1 and its complete proof; retrieval zero-based PDF pages 4–5, text lines 464–570",
+      "adoption": "Classical Jensen hyperbolicity and differential-operator argument, specialized and explicitly proved in QZ09",
+      "not_adopted": "Riemann-xi asymptotic theorems and other sections"
+    },
+    {
+      "author": "Dimitar K. Dimitrov",
+      "title": "Lee–Yang measures and wave functions",
+      "url": "https://arxiv.org/pdf/1311.0596",
+      "version": "arXiv:1311.0596v1, 4 November 2013, visible in retrieved primary PDF",
+      "actual_adopted_scope": "Section 3.1 definitions and Lemma 1 (text 561–633); Section 3.3 Jensen moment identities (737–812). Introduction and main-result hypotheses also read for scope.",
+      "adoption": "Jensen/Lee–Yang antecedent and moment-polynomial identity",
+      "not_adopted": "Wronskian, multiaffine lift or infinite-support orthogonal-polynomial theorem"
+    }
+  ],
+  "retrieval_receipts": [
+    {
+      "id": "primary_open",
+      "response_sha256": "66da22c74cd9a3f8f8b1ee6702286735773adcd72f932bd60ef31c3842802654",
+      "response_serialization": "JSON ensure_ascii=False, sort_keys=True, separators comma/colon, UTF-8",
+      "response_bytes": 21791,
+      "source_refs": [
+        "turn212view0",
+        "turn212view1"
+      ],
+      "isError": false
+    },
+    {
+      "id": "primary_tail_and_find",
+      "response_sha256": "e4998bd9ba28c945817f24c605c64f78b07a6001ee823876b839f2fe5cdceb27",
+      "response_serialization": "JSON ensure_ascii=False, sort_keys=True, separators comma/colon, UTF-8",
+      "response_bytes": 19202,
+      "source_refs": [
+        "turn213view0",
+        "turn213view1",
+        "turn213view2"
+      ],
+      "isError": false
+    },
+    {
+      "id": "primary_adopted_scope",
+      "response_sha256": "b6c044f56947d3256ef58e007331cd2c0d1b73b1123574875be439d4b4168ded",
+      "response_serialization": "JSON ensure_ascii=False, sort_keys=True, separators comma/colon, UTF-8",
+      "response_bytes": 18931,
+      "source_refs": [
+        "turn214view0",
+        "turn214view1"
+      ],
+      "isError": false
+    }
+  ],
+  "private_raw_packet_sha256": "57f9a49c1812300da15adb10e1f8a164974e33819c681bcfee040ea28f7015f0",
+  "private_raw_packet_bytes": 60853,
+  "full_pdf_download_or_hash_claimed": false
+}
