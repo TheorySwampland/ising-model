@@ -4,7 +4,47 @@
 
 The complete proposition in [input/problem.md](../input/problem.md) remains the target. No weakening to a subsequential, Gaussian, similarity-only, or already-assumed CFT limit is accepted as completion. Other units remain read only and equal in status.
 
-## Current continuation: batch 23
+## Current continuation: batch 24
+
+See [batch 24](../output/batch-24.md), 2026-10-09 UTC. Batch 23 was
+actually published as 4c5ab3950fe35f0e3679c61fe2e936183966ab2c and
+all 13 changed raw files and the entire 475-blob, six-directory tree
+were read back. At 01:27:23 UTC main still matched that commit.
+The complete 481-entry owned tree and all local baseline blobs match.
+This is visible write-safety evidence, not proof that an old backend
+terminated or that unpublished old work was recovered.
+
+DS (dcp_scale23, with root's bounded-branch contribution; nonauthor
+review scale_review24) proves the actual critical axial history
+inequality H Q >= kappa. Under the explicit global bounded-H
+hypothesis BH, it obtains two-sided r^(-3/2), lambda~R^(3/2),
+V~R^(9/2), logarithmic bubbles, the individually checked complete-C
+and single-current positive-T capacity conclusions, and nonzero
+Delta=3/4 subsequential fields as a_j->0. The source-T capacity
+bound keeps R>=R0. It does not alter the old SQ set or prove BH,
+a fixed positive Binder floor, uniqueness, non-Gaussianity or conformality.
+
+DC (response_frontier22 with root's new weights/record contributions;
+nonauthor review spectral_review24) pays two explicit critical DCP
+inequality shapes and a stronger bubble lower bound for a fixed
+lattice-resolvent covariance. Genuine axial quasirecords can still
+miss both existing GW sufficient windows for a separately chosen
+positive scalar defect. The covariance is fixed first; the scalar K
+is chosen after each fixed finite record constant. No joint Ising
+fourth-cumulant realization or exhaustive two-point no-go is claimed.
+
+The old SF base is archived in full only as the source JSON field
+spectral_base_archive.content. SF6--18 and specifically delimited
+supporting mechanisms are adopted; the old scope at LF77--79 and
+LF841--847 is rejected. Its old profile is retained for the explicit
+DCP/bubble failure computation, not as the new accepted profile.
+The four published mathematical bodies preserve reviewed bytes.
+Source checks and the independent report review are not extra math
+votes. All 470 old nonnavigation blobs and every peer remain protected.
+Actual posterior budget work continues separately; no pending batch25
+result is certified here. The complete original goal remains OPEN.
+
+## Previous continuation: batch 23
 
 See [batch 23](../output/batch-23.md), 2026-10-09 UTC. The published and
 fully read-back baseline is 076dc7125d129100a4a32d8e0ea3400a5c3e0c6c,

@@ -1,6 +1,20 @@
 # 接续所需的具体估计与原题缺口
 
-更新：2026-10-09，第二十三批；各历史段保留其当时假设。完整目标仍是 [原题](../input/problem.md)。本文件记录可以继续攻击的命题及其逻辑位置；没有把这些命题写成已经得到的 Ising 性质。
+更新：2026-10-09，第二十四批；各历史段保留其当时假设。完整目标仍是 [原题](../input/problem.md)。本文件记录可以继续攻击的命题及其逻辑位置；没有把这些命题写成已经得到的 Ising 性质。
+
+## 第二十四批：有界分支已刻画，无界分支仍需原缺陷与记录的联合机制
+
+[DS](bounded-axial-amplitude-branch.md) / [独审](review-bounded-axial-amplitude-branch.md) 对原临界二点函数给
+\[
+ H(n)Q(n)\ge\kappa,\qquad \tfrac12H(n)\le Q(n)\le2M(n).
+\]
+全局有界假设BH：sup H<∞，推出全部实尺度的r^(−3/2)双边比较和端点非零子极限；BH是否成立仍OPEN。实际原单current正分量T的容量仅对R≥R0得到c/log³下界，因此Binder仍可趋零。结合第23批CV得到条件性的J_3≥c/log⁶和每个固定0<t<1的同阶归一化后验下界，未给固定正幅度。
+
+BH内不再需要把坏尺度与旧SQ相交：对任意δ_Rj→0、任意t_j↓0，原N/(t_j³V)→0。固定正强度的加法2t仍未消失。BH内全部mesh端点紧性和a_j→0的非零子极限没有全序列唯一性、精确Riesz幅度或非Gaussian结论。
+
+无BH时，整个区间H≤η只能控制绝对低幅度段的长度，保留起始M(m)。[DC](spectral-dcp-scale-obstruction.md) / [独审](review-spectral-dcp-scale-obstruction.md) 的增强固定协方差满足明列DCP临界必要式、MMS／谱／RP和定量bubble，真正轴向record仍留下GW两个充分窗口的缺口。其K按固定record常数后另选，非Ising四阶累积量，也不排除所有纯二点新输入。
+
+下一步仍须实际后验四阶平方相对预算、原联合二／四点的坏尺度-记录命中、或原native正幅度机制。谱模型兼容性和带BH的完整空间推论均不替代这些输入。旧SF完整原文只归档于[来源](../input/batch24-source.json)，旧穷尽性范围不采用。
 
 ## 第二十三批：三次方差乘法闭合，实际后验相对预算仍缺
 

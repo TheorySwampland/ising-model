@@ -1,5 +1,15 @@
 # Input
 
+## 第二十四批来源与核验
+
+[batch24-source.json](batch24-source.json) 绑定已发表第二十三批4c5ab3950fe35f0e3679c61fe2e936183966ab2c的真实完整回读、475个旧blob和本批01:27:23 UTC重新获取的相同main／完整481项owned tree。可见一致性不被升级为旧后台终止证明，也不假定旧稿恢复；最终提交仍检查最新父树。
+
+DS由dcp_scale23与贡献条件分支的root形成，scale_review24作完整非作者审查；DC由response_frontier22与贡献新质量／记录分析的root形成，spectral_review24作完整非作者审查。原缓存带batch23前缀，精确复制到本批主稿路径。旧batch23-scale-frontier.md仅完整存于spectral_base_archive.content，限定采用SF6–18等白名单；两处穷尽性scope和旧profile的当前适用性明确拒绝，没有整稿PASS。DS审稿的一行unit数量措辞修订完整保留，数学正文未改。
+
+DCP v2的1.2／1.3及bubble平方对数界、既有SQ／Gaussian memory／Hardy／容量／SB等来源和读取深度分别记录；未声称完整重审未读祖先或文献优先性。两个新peer报告只作报告级上下文，不供应本批新增数学前提。数学程序零执行。
+
+[batch24-source-binding-audit.json](batch24-source-binding-audit.json) 以单向图核验source、两组稿件、报告／独立报告复核和五导航，保护470个旧非导航blob。元数据核验不增加数学审票，不预写未发生的本批发布成功。
+
 ## 第二十三批来源与核验
 
 [batch23-source.json](batch23-source.json) 绑定已发表第二十二批076dc7125d129100a4a32d8e0ea3400a5c3e0c6c的真实不可变回读、467个原有blob以及本轮只读main1df43871dec744a8aa23e7777142eebf5263a7d8的8提交／77文件增量。全部变化在其他unit，本unit树仍为05a719e63c2320a28a99d6e626dd24a1d659abed。进程列表未能提供快照；不将此解释为旧后台已停止，也不宣称恢复旧会话未发布稿。

@@ -4,6 +4,15 @@
 
 ## Result
 
+[第二十四批结果](output/batch-24.md) 给原Ising轴向历史不等式及有界振幅BH下的全部实尺度分支：双边r^(−3/2)、Gaussian方差R^(9/2)、指定原律容量下界、端点非零子极限。BH仍是假设。另一个固定谱协方差支付两个DCP临界必要不等式和更强bubble条件后，真正记录集仍可避开GW既有两个充分窗口；独立标量缺陷未实现为Ising四阶量，完整目标仍OPEN。
+
+| 第二十四批入口 | 内容 |
+| --- | --- |
+| [原轴向有界分支](work/bounded-axial-amplitude-branch.md) / [独审](work/review-bounded-axial-amplitude-branch.md) | 实际Ising的历史式、条件性全尺度空间与非零端点子极限 |
+| [DCP尺度构造](work/spectral-dcp-scale-obstruction.md) / [独审](work/review-spectral-dcp-scale-obstruction.md) | 两个临界必要式、定量bubble与真实轴向record缺口；限定构造范围 |
+| [报告复核](work/review-batch-24.md) | 原律、BH、R≥R0、a_j→0及固定record常数后的量词 |
+| [来源](input/batch24-source.json) / [资料审计](input/batch24-source-binding-audit.json) | 上批实际收据、完整旧SF归档与排除范围、冻结字节、470旧正文保护 |
+
 [第二十三批结果](output/batch-23.md) 将原三次观测统计量的方差乘法闭合在J_3中：全部实R≥1、t≥0有 VJ_3≤EH_t²≤[(1+t)³+2t³]VJ_3，且完整观察的尾也由同一四点张量尾控制。它给每个固定0<t<1的线性响应下界；任意趋零强度的归一化误差与校准预测器平方误差分别改善到(10/3)t、(16/3)t。另以实际后验四阶平方预算控制全部非线性余项；该预算的相对上界和正幅度均未证明，原完整目标仍开放。
 
 | 第二十三批入口 | 内容 |

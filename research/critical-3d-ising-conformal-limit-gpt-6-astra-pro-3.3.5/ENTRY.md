@@ -56,7 +56,17 @@
 
 如实报告当前证据支持的最强结果及其关键依据。问题尚未解决时，交代可靠进展、核心障碍和最值得继续的方向；对仍有希望的路线，说明已有证据和尚待验证的环节。
 
-## 当前接续记录：第二十三批，2026-10-09
+## 当前接续记录：第二十四批，2026-10-09
+
+[第二十四批报告](output/batch-24.md) 接续实际发表并完整回读的第二十三批4c5ab3950fe35f0e3679c61fe2e936183966ab2c。01:27:23 UTC只读main仍为该提交；完整481项树与全部475个本地旧blob匹配。最终发布继续重新检查同unit变化、保留最新同行树并采用非强制expected-parent更新；不推定旧后台终止或旧未发布稿恢复。
+
+[DS](work/bounded-axial-amplitude-branch.md) / [独审](work/review-bounded-axial-amplitude-branch.md) 从原临界Ising的DCP轴向历史式证明 H(n)Q(n)≥κ。在明确的全局有界假设BH下，得到 G(x)≈(1+|x|)^(−3/2)、全部实R的λ≈R^(3/2)、V≈R^(9/2)、bubble≈log R，并逐项复核完整C与原单current正分量T的指定容量结论。端点Δ=3/4有非零子极限；没有唯一law、精确幅度或非Gaussian证明。BH本身仍未证。
+
+[DC](work/spectral-dcp-scale-obstruction.md) / [独审](work/review-spectral-dcp-scale-obstruction.md) 构造满足明列MMS／谱／反射正性、两个DCP临界必要不等式形状及更强bubble下界的固定协方差，但真正轴向记录集仍可避开既有GW两个充分传播窗口。缺陷K是另选的正标量，没有实现为Ising四阶累积量；没有排除所有可能二点工具。
+
+两主稿精确保留审稿接受字节。DC依赖的旧SF全文仅在[source](input/batch24-source.json)的spectral_base_archive.content归档；只采用明确白名单，旧穷尽性scope不采用，也无整稿PASS。[报告复核](work/review-batch-24.md)和[资料审计](input/batch24-source-binding-audit.json)区分证明、角色、来源与发布核验。原固定正幅度、实际后验相对预算、固定纯幂全mesh唯一场及完整共形结构仍OPEN。
+
+## 第二十三批接续记录，2026-10-09
 
 [第二十三批报告](output/batch-23.md) 接续已发表且全部改变正文完整回读的第二十二批 076dc7125d129100a4a32d8e0ea3400a5c3e0c6c。只读 main 1df43871dec744a8aa23e7777142eebf5263a7d8 的8个后续提交／77项变化均属于其他 unit；本 unit 的467-blob树05a719e63c2320a28a99d6e626dd24a1d659abed完全未变，本地全部旧正文匹配。此事实不证明旧后台终止，也不恢复未发布内容；最终更新仍检查最新父提交和完整本 unit。
 
