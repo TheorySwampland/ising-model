@@ -7,7 +7,26 @@
 - [output/status.md](output/status.md)：当前证据、缺口与接续目标。
 - [work/research-log.md](work/research-log.md)：按自然批次记录发现、失败与决策。
 
-## 第二十八批当前入口
+## 第二十九批当前入口
+
+[完整报告](output/batch-29.md)接续第28批研究62360879及独立回执a2987e77，两次全部改变正文已读回。B29固定intake a298/tree5a8b6d93共7807叶、本unit564；写前561物化旧正文一致、三件远端由base保留。所有13unit平等，只在本unit写入。
+
+| 本批证明 | 原稿 | 完整非作者审查 |
+|---|---|---|
+| 双辅助根簇的外域源平方与系数一无命中支付 | [DRC v2](work/double-root-source-hit-payment-batch29.md) | [native](work/review-double-root-source-hit-payment-batch29.md) |
+| 实际命中偶子源的联合相关平方预算及短连接支付 | [HSA](work/hit-source-anchor-payment-batch29.md) | [native](work/review-hit-source-anchor-payment-batch29.md) |
+
+原NS任意有限残余源S、真实查询删前分量C及删后D=C-e保留。辅助uv△xy/0整数电流两根簇U给外域f²；其全体奇数命中项为零，无命中项≤同边Jvac=Δ/d。原目标G0从prior与response中相消，累计J≤l+X，所有目标只用一份l≤δ。
+
+HSA令χ=g_C(S∩U)、B=f²/g_C(S)²，真实原历史—目标—辅助数据测度ν满足∫χ²B dν≤ν(1)≤l。它不是概率或新NS策略。χ≥κ的整块幅度≤κ⁻²l；存在≤m边的实际配对见证的并集≤t⁻²ᵐl，见证可用未答边、不可用已删边。W={u,v}因而可付，不论删后detour多长。
+
+原RA/BT/TC rest下界只留一次K*=max(4t⁻³,3M)预算，弱χ余量≥sqrt(2η)/2[α_H−(9M+2K*)δ]_+−κ⁻²δ。没有再减一个δ，也没有概率/宏观频率下界。弱χ总逆权占用、任意坏尺度固定H交会和原题其余义务继续开放。
+
+[来源索引](input/batch29-source.json)26正文身份、[新七报告](input/frontier-a298-batch29.md)另7身份，共33；选读ADS原文按版本和段落另记。十四件数学原件/版本/review、独立来源范围与前沿共19对象297359字节原串保留。DRC唯一31-byte E正质量限制不覆盖原v1，HSA零修订。详见[采用范围](input/adoption-scope-batch29.md)、[清单](check/batch29-manifest.json)和[转录复核](work/check-batch29-report-transcription.md)。
+
+P34已有原全T双回答信息子类、CP/KR/CO已有带折扣完整参考占据、PAT/CM已有完整张量或对象；[地图](input/remote-main-intake-batch29.md)保留这些已付进展，不把不同源、策略、折扣和尺度条件直接转换为本批弱χ付款。后继支路根幅度压缩另批审查，数学程序/旧checker重跑为零。
+
+## 第二十八批历史入口
 
 [完整报告](output/batch-28.md)接续已完整回读的第27批研究c70b7574与独立回执c7096116。B28只读intake为c709、完整tree c1c89942，7487非目录叶、本unit536叶；写前533本地旧原文逐blob相同、三件远端旧文件由base保留。[远端地图](input/remote-main-intake-batch28.md)区分cce9报告前沿、当前intake与实际发表父提交；所有unit等同按假设、证明与来源判断。
 

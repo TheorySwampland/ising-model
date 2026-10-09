@@ -1,6 +1,16 @@
 # 输入说明
 
-## 第二十八批远端接续
+## 第二十九批远端接续
+
+[地图](remote-main-intake-batch29.md)绑定a298/tree5a8b6d93，7807叶、本unit564；第28研究62360879及回执a2987e77全部raw已一致。研究实际父193c6549，回执实际父0afe8224，历史准备父不冒作实际父。
+
+[主来源索引](batch29-source.json)去重26对象，DRC19/HSA10作者行及两独审/memo共74行原scope保留；22已有源匹配a298的68路径，4为本批内部对象。[七报告备忘](frontier-a298-batch29.md)及[原ledger](frontier-a298-sources-batch29.json)由response全文1310LF读取、root完整164LFmemo，另增7身份。链接新底稿未作为本批证明前提。
+
+[临界来源备忘](critical-source-scope-batch29.md)区分正事件整数真空条件化、有限源parity tilt后toggle、节点辅助律和有限完整根数据TV。Root全文KS146LF/rooted188LF、两主稿及两独审；[ADS选读](primary-ads-reading-batch29.json)只有所列定理与证明，非整篇审计。RCF作者/审者部分读域仅用于归属比较，不倒填后继稿更宽读取。
+
+[采用边界](adoption-scope-batch29.md)保留DRC原v1与唯一31字节E正质量修订、HSA原件及所有源账；未来投稿/发布文字不倒写历史。原NS停时、末答案、同H量词不换，辅助阈值不能作NS新预测mask。Weak-χ总幅度和任意坏尺度交会仍缺。
+
+## 第二十八批历史接续
 
 [地图](remote-main-intake-batch28.md)以已完成B27回执c709为当前intake：完整tree c1c89942、7487叶、本unit536；第27研究实际父54c00422、35正文1269758字节全文一致，回执实际并发父ed22ecde、33005字节全文一致。准备父、内容采用pin和实际发表父分别记录。
 

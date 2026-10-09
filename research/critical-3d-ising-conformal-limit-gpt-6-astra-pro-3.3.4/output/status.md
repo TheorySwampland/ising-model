@@ -1,6 +1,8 @@
 # 当前状态
 
-日期：2026-10-09 UTC。当前第二十八自然研究批次：[完整报告](batch-28.md)、[只读地图](../input/remote-main-intake-batch28.md)。HS固定包络族增厚和最大族必要条件校准完成；JPA原源—目标—前缀联合affinity振幅与源偏差身份完成。任意坏尺度的固定H交会与总历史消失上界仍缺，原联合极限OPEN。新增§134—139。
+日期：2026-10-09 UTC。当前第二十九自然研究批次：[完整报告](batch-29.md)、[只读地图](../input/remote-main-intake-batch29.md)。DRC v2的双根簇／外域平方／系数一无命中支付与HSA原命中集联合预算完成，两个完整非作者PASS。真实弱χ放大占用、任意坏尺度同H交会及原共形联合极限仍OPEN。新增§140—145。
+
+第二十八批历史入口（2026-10-09 UTC）：[完整报告](batch-28.md)、[只读地图](../input/remote-main-intake-batch28.md)。HS固定包络族增厚和最大族必要条件校准完成；JPA原源—目标—前缀联合affinity振幅与源偏差身份完成。任意坏尺度的固定H交会与总历史消失上界仍缺，原联合极限OPEN。新增§134—139。
 
 第二十七批历史入口（2026-10-09 UTC）：[完整报告](batch-27.md)、[只读接续](../input/remote-main-intake-batch27.md)。BT/TC扩大同一第二色预算；RT在新径向law支付整个目标补集线性占用；NC精确源补偿有效，但NCS证明其scalar cap组合最终只有零退出下界。原证书外小源实际历史、全尺度接口及原联合极限仍开放。新增§127—133。
 
@@ -2283,3 +2285,44 @@ HS由native形成、response完整独审；JPA由scale形成、native完整独�
 七份cce9前沿报告保留一般有限初始M4的Defect先行闭合、guarded CR固定R完整KL可积性、RCF/HC带权core/history付款、全实磁源比较含Γ比、OS第三法向前置修正。其链接新底稿未作为本批数学前提。40内容source索引和独立intake记录说明每位读者实际深度。
 
 第27研究c70b7574及回执c7096116全部raw读回。B28数学程序/旧checker重跑0；本unit536旧叶中533本地原文精确核准、三件远端由base保留。新的DRC及命中集预算后批独审。原纯幂/固定正幅度/全mesh唯一场和全部矩、同最终场非Gaussian、完整OS/聚类、光滑规范相关及全部Mobius/SCT继续OPEN。
+
+
+## 140. 第29批：双根簇与外域平方
+
+[DRC v2](../work/double-root-source-hit-payment-batch29.md)及[native完整独审](../work/review-double-root-source-hit-payment-batch29.md)在真实C、D=C-e、任意有限偶第一源S上，另构造uv△xy/0辅助整数电流。E={u不连v}上两完整根簇各含一个形式目标，重合标签保留，外部双真空条件律给f²=g_(D\U)(S\U)²。所有奇数总命中使f=0；双根各奇保留负符号。
+
+无命中minor≤g_D(S)²Ccov，除真实N²后≤Jvac=Δ/d≤Δ，系数一。至少两次命中的Xi保留th/N²和f²。原μ/原目标/原stop之和J≤l+X；目标G0已相消，所有数据共用一份普通l≤δ。没有辅助命中概率上界替代放大占用。
+
+## 141. DRC唯一修订与真实临界律
+
+独审指出root datum为TV在E外也定义，但E外目标可能仍在根簇外，不能都声称外部double vacuum。V2只加31 ASCII字节，把外部条件律限为E上正极限质量数据；所有integrand在E外为零，公式与常数不变。原v1、原19源行和初期pending身份记录保留，canonical v2 PASS。
+
+固定finite deletion双真空通过两色整数F全零的正事件条件化，概率≥exp(−2J|F|)。固定源是有界parity tilt后有限toggle推前，不是不同boundary法则直接绝对连续。完整整数根数据有限几乎处处，可数空间逐原子收敛加总质量一给TV；不是whole infinite law TV，不统一源尺寸/删边数/R。
+
+Root完整KS146LF、rooted188LF与来源memo116LF，ADS选读独立列界。固定节点局部身份先成立，每固定实R的全Gaussian源和原历史直接Tonelli；不需有限平均寿命或未证UI，不声称无界整段幅度有限盒极限。
+
+## 142. 命中源集的联合有限测度
+
+[HSA](../work/hit-source-anchor-payment-batch29.md)及[native完整独审](../work/review-hit-source-anchor-payment-batch29.md)取W=S∩U偶、χ=g_C(W)、B=f²/s²，GKS给s≥χf。χ在删前C，尚未回答边仍在；不用随机U的独立性或支路假设。
+
+实际μ历史/原目标/辅助根数据有限正测度ν保留th/d²系数，ν(1)≤l，∫χ²B dν≤l≤δ。不是概率或新NS法则；χ随同一前缀内不同auxdatum变化，不能抽作可预测scalarχ_k²J_k。原X=∫1_(W非空)B dν，J≤∫B dν通常仅为不等式，局部符号可抵消。
+
+## 143. 短连接类与原同H必要余量
+
+χ≥κ整块幅度≤κ⁻²l。实际C内存在有限边集boundary W、长度≤m的整个并集付t⁻²ᵐl，不逐见证重复计费；边集可离开U，可用未答e，不可用已删边。W={u,v}这一整块辅助幅度≤t⁻²l。沿δ→0的分支，m=floor(a log1/δ)、0<a<[2log1/t]⁻¹时该上界趋零。长总连接不推出一对宏观源。
+
+原RA全部宏观、likelihood、covariance、前瞻clock、priority及最后允许overshoot不改。BT/TC并集一次支付K*=max(4t⁻³,3M)，TC仍须0<b*≤1；同原H且0<δ≤1/2时weakχ rest下界≥sqrt(2η)/2[α_H−(9M+2K*)δ]_+−κ⁻²δ。不额外再减δ，也不是μ几何概率下界。
+
+## 144. 同行完整已付接口与读取边界
+
+固定a298七报告由response全文84074B/1310LF读入，root完整164LFmemo，不读链接新证明充票。P34已付原NS全T双可行原post-source≥ε信息；HSAχ则是删前C目标依赖命中子源，不能互换。CP/KR/CO已有认证erasure完整内部参考占据/FK支配，但保留折扣与逆补偿；不能直接支付weakχ。
+
+TIP的源对不变量仅其法则。PAT完整bulk全有限强度、DP扩大平面商、有限星图4024张量及原格点CM完整移动源/显式cube近似均按报告条件保留；对象存在和近似不等于相对预算大小已证。初始一般M4已由Defect关闭，guarded固定R KL等旧已付项不再笼统列缺。
+
+## 145. 第29批身份、原题与下一步
+
+两数学稿scale形成、native完整非作者审查；root整合不增票。14数学版本/review对象、两来源范围、一个primary选读和两前沿记录共19原件297359B。主26源身份中22已有远端68路径、4内部，加七报告共33身份。SFN/GKS/RCF先行机制与作者/审者精确部分读域保留，HSA不宣称包含全部RCF类。
+
+第28研究62360879的33原始raw1172113B及回执a2987e77的30032B全部一致。B29本unit564旧叶中561物化原文匹配，三件远端base保留；六旧导航可逆增补，其他558旧叶完整保护。数学程序与旧checker重跑零。后继支路根幅度压缩另批审查，不是当前前提。
+
+仍缺原rest下δ/κ²→0且∫_(χ<κ)B dν=o(1)，或更强逆χ矩。总mass≤δ不支付该矩，初始prior不能替代cost-biased history。任意坏尺度与固定H交会、实际正非Gaussian幅度、固定纯幂全实mesh唯一场/全部矩、同最终场非Gaussian、完整OS/聚类和全部Möbius/SCT继续OPEN。

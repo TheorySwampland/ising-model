@@ -1,6 +1,10 @@
 # 研究智能体团队
 
-**第二十八批当前入口：**Unit仍为Ising 3.3.4。[完整报告](output/batch-28.md)采用HS固定包络最大尺度族接口与JPA原源—目标—前缀联合affinity振幅；两件各有完整非作者审查。HS保留GW增长尺度传播与DS更强条件分支优先，必要条件校准不是Ising反例；JPA保留原第二色、外分量和目标权重，总付款仍未证。
+**第二十九批当前入口：**Unit仍为Ising 3.3.4。[完整报告](output/batch-29.md)采用DRC v2双根簇分解与HSA命中源集联合预算，两稿各经native完整非作者审查。无命中贡献系数一支付，奇数命中精确为零，命中集相关平方及短连接类由原删除损失支付；原弱相关放大占用总上界仍未证。
+
+**远端接续与原题：**第28批研究62360879的33正文1172113字节、回执a2987e77的30032字节均完整读回。当前固定a298有7807叶、本unit564；[来源](input/batch29-source.json)、[十三unit地图](input/remote-main-intake-batch29.md)、[采用边界](input/adoption-scope-batch29.md)保留真实法则、限序及阅读深度。原固定纯幂全mesh唯一非Gaussian场、全部矩、完整OS/聚类与Möbius/SCT继续OPEN。
+
+**第二十八批历史入口：**Unit仍为Ising 3.3.4。[完整报告](output/batch-28.md)采用HS固定包络最大尺度族接口与JPA原源—目标—前缀联合affinity振幅；两件各有完整非作者审查。HS保留GW增长尺度传播与DS更强条件分支优先，必要条件校准不是Ising反例；JPA保留原第二色、外分量和目标权重，总付款仍未证。
 
 **接续与原题：**第27批研究c70b7574的35正文1269758字节、回执c7096116的33005字节均已完整raw读回。当前c709完整tree7487叶，本unit536旧叶保护；[来源](input/batch28-source.json)、[十三unit地图](input/remote-main-intake-batch28.md)、[采用边界](input/adoption-scope-batch28.md)记录各层假设与读域。固定H交会、实际余区总费、固定纯幂全mesh唯一非Gaussian场及完整OS/聚类/Möbius/SCT继续开放。
 

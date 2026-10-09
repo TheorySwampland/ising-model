@@ -2,7 +2,17 @@
 
 本目录保存与证明中具体代数风险对应的精确检查。所有脚本只使用 Python 标准库；使用仓库规定的 `uv run` 执行。
 
-## 第二十八批：两份完整新证明的适用域与转录核对
+## 第二十九批：真实根数据、命中源集与限序审查
+
+[DRC v2](../work/double-root-source-hit-payment-batch29.md)经[native完整独审](../work/review-double-root-source-hit-payment-batch29.md)，[HSA](../work/hit-source-anchor-payment-batch29.md)经[native完整独审](../work/review-hit-source-anchor-payment-batch29.md)。[报告](../output/batch-29.md)、[采用边界](../input/adoption-scope-batch29.md)、[manifest](batch29-manifest.json)及[完整转录核对](../work/check-batch29-report-transcription.md)分开。转录不增加两稿或祖先的数学票。
+
+DRC原v1与原19源ledger、canonical v2唯一31字节E正质量域修订、review初期pending身份与最终PASS都原串保留；HSA零修订原件和双方源账完整保留。Source26对象/68路径/4内部，加七前沿报告共33身份；ADS只按所读版次和段落，无整篇hash或全文审查虚称。
+
+重点：query前C与后D、实际任意有限偶S、aux integer full root law、formal repeats、signed minor与unsigned X、odd hits=0、no-hit系数一、目标G0相消、ν不是概率、χ不能抽为原预测scalar、短边集并集一次预算、原RA/TC参数及末答案、弱χ下界不多减δ。Critical finite deletion条件化、source tilt后toggle、finite complete root TV和固定R直接Tonelli各按真实域核，不加未证UI或whole infinite TV。
+
+已有P34/CP/KR/CO/PAT/CM等报告前沿准确保留，链接新proof/review不自动采用。所有新数学程序/旧checker运行0；bytes/tree/version/navigation/link与每件原始raw全文回读仅为材料完整性核验。后继支路压缩另审，未认证weakχ总付款、任意坏尺度固定H交会或原共形极限。
+
+## 第二十八批历史：两份完整新证明的适用域与转录核对
 
 [HS v2](../work/h-family-scale-interface-batch28.md)经[response完整独审](../work/review-h-family-scale-interface-batch28.md)，[JPA](../work/joint-prefix-affinity-amplitude-batch28.md)经[native完整独审](../work/review-joint-prefix-affinity-amplitude-batch28.md)。[报告](../output/batch-28.md)、[采用边界](../input/adoption-scope-batch28.md)、[manifest](batch28-manifest.json)和[汇总转录检查](../work/check-batch28-report-transcription.md)分别记录，转录检查不是第三份新证明票。
 

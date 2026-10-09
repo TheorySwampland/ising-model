@@ -1,0 +1,253 @@
+{
+  "unit": "Ising 3.3.4",
+  "batch": 29,
+  "created_at_utc": "2026-10-09T03:55:32.906954+00:00",
+  "status": "Three wording-only replacements requested by the complete report transcription reviewer; no manuscript, mathematical formula, source index or adopted hypotheses changed.",
+  "readonly_main": "1339be86bcfcfd7ab66ad27e6317414d9e514379",
+  "readonly_tree": "3d57c5cce70ae0e0de7e7df6e103ce5e9017a7d1",
+  "own_564_leaves_unchanged": true,
+  "before": {
+    "output/batch-29.md": {
+      "bytes": 21632,
+      "LF": 284,
+      "CR": 0,
+      "git_blob": "53141900cc55a6f328210035fbaacc37ccd06716",
+      "sha256": "d43089d83a80ade4e735b1ed05ca6cb2db8652b0c026ba281db5d7d7ac6c5f41"
+    },
+    "output/status.md": {
+      "bytes": 217589,
+      "LF": 2328,
+      "CR": 0,
+      "git_blob": "9d25dc382810a56e94447897a0ca4ab56c386f89",
+      "sha256": "5c3c92f42a5684fb43482ce5299df237a5fbdc01b2f2615699bd60cfa5d48ccc"
+    }
+  },
+  "after": {
+    "output/batch-29.md": {
+      "bytes": 21761,
+      "LF": 284,
+      "CR": 0,
+      "git_blob": "38f1ed3ab8ca7dd6fe66cec77e985291fe900001",
+      "sha256": "98f4e3ce85ed629acfd85a2efc82a7456f074b9a7effbc444502ab7ff3d858ff"
+    },
+    "output/status.md": {
+      "bytes": 217610,
+      "LF": 2328,
+      "CR": 0,
+      "git_blob": "d6c4ee84b59fb4b2c4e9a5a01c941fd381feade5",
+      "sha256": "71cd4e78e221c35291f00d1803d24f7b727d77c037ef35fe4dc32ec956e82a9e"
+    }
+  },
+  "reversible_replacements": [
+    {
+      "path": "output/batch-29.md",
+      "old": "有限且偶。此处其他分量因子",
+      "new": "有限且偶。以下局部公式取 \\(x,y\\in C\\)；其他目标 sector 在第 5 节按零局部贡献处理。此处其他分量因子",
+      "reason": "The local auxiliary law and g_D(S triangle xy) require both target vertices in the query component."
+    },
+    {
+      "path": "output/batch-29.md",
+      "old": "若\n\\[\nm_R=",
+      "new": "沿 \\(\\delta_R\\to0\\) 的分支，若\n\\[\nm_R=",
+      "reason": "State the vanishing-deficit quantifier explicitly for the logarithmic joining cutoff."
+    },
+    {
+      "path": "output/status.md",
+      "old": "m=floor(a log1/δ)、0<a<[2log1/t]⁻¹时该上界趋零。",
+      "new": "沿δ→0的分支，m=floor(a log1/δ)、0<a<[2log1/t]⁻¹时该上界趋零。",
+      "reason": "The status excerpt must retain the vanishing-deficit quantifier."
+    }
+  ],
+  "both_directions_exact": true,
+  "original_report_scratch": "batch29-report-submitted-v1.md",
+  "original_status_scratch": "batch29-status-submitted-v1.md",
+  "original_navigation_record": {
+    "readonly_head": "a2987e7758971981e5e54d410fc81885e17b1cd6",
+    "before": {
+      "ENTRY.md": {
+        "bytes": 17670,
+        "LF": 105,
+        "CR": 0,
+        "git_blob": "1ee9f2fcd04c3565c0fcf06068ad271ce99fd51b",
+        "sha256": "f5afdc260009030c73237533877a5037e36facfdb5fd9b7bd3a9faa333f32e96"
+      },
+      "README.md": {
+        "bytes": 72297,
+        "LF": 557,
+        "CR": 0,
+        "git_blob": "0394c75d71f275cf30e632682813314dbb17f142",
+        "sha256": "b0c8f6d1d41c08d242df31c66fb0dbfb7255e01b5ce77cff5a217524cb83c93c"
+      },
+      "input/README.md": {
+        "bytes": 33504,
+        "LF": 209,
+        "CR": 0,
+        "git_blob": "e460b56a88af55ebbf7bd2f1a5cc9a5b5b88071f",
+        "sha256": "58fe225ec8b406bddb968bcc30b0863dd24f9c117d9c2134860e05853861326d"
+      },
+      "output/status.md": {
+        "bytes": 212394,
+        "LF": 2285,
+        "CR": 0,
+        "git_blob": "6a1d3c1c9deffe2b56202e50334797f76837ecee",
+        "sha256": "fdbdd33451a4ed07fad8af97e3e4bcbb2250d173e419c3999be28e58b757fbfa"
+      },
+      "work/research-log.md": {
+        "bytes": 142614,
+        "LF": 703,
+        "CR": 0,
+        "git_blob": "3cbe3790b371ac2ac45e32f8914de00afcf3c2ab",
+        "sha256": "dbba42f335ab2649d95c2701da0c368d44d8f8c8f7d0efe36543c6934115617f"
+      },
+      "check/README.md": {
+        "bytes": 54046,
+        "LF": 379,
+        "CR": 0,
+        "git_blob": "7bb32ef18eb66d4e4efd5679e29a29df5dea15a0",
+        "sha256": "efcc1f97abb44ae177e08259aa464be0cdf97ff94a8ddd5f35e4d5485a59de68"
+      }
+    },
+    "after": {
+      "ENTRY.md": {
+        "bytes": 18488,
+        "LF": 109,
+        "CR": 0,
+        "git_blob": "54fcfd17730887d7f102a1f8a5dd563f0fb663c7",
+        "sha256": "29871f292618e4b889c94fafec49922dd9347f66632e0758c6f5b68e21456e22"
+      },
+      "README.md": {
+        "bytes": 74809,
+        "LF": 576,
+        "CR": 0,
+        "git_blob": "3cd93bd18cc07abef08a5a49de873e5a6ce9dd8a",
+        "sha256": "8e6ba44693f066c17377ad727ef11b31dc777e7d4fa281e0b5e5b0677a50bdb3"
+      },
+      "input/README.md": {
+        "bytes": 34859,
+        "LF": 219,
+        "CR": 0,
+        "git_blob": "976794ac40c3ffcc3e1656cb27422d6e73a90988",
+        "sha256": "ff64c6451a374f53c8753004172748b2595e74d5313e86b89cfa757d8663ad80"
+      },
+      "output/status.md": {
+        "bytes": 217589,
+        "LF": 2328,
+        "CR": 0,
+        "git_blob": "9d25dc382810a56e94447897a0ca4ab56c386f89",
+        "sha256": "5c3c92f42a5684fb43482ce5299df237a5fbdc01b2f2615699bd60cfa5d48ccc"
+      },
+      "work/research-log.md": {
+        "bytes": 145067,
+        "LF": 718,
+        "CR": 0,
+        "git_blob": "2e963bb01c82fd812d522004880299cb80139860",
+        "sha256": "81f1479cef2ea120c0cf1d9cbd0205032c58fdbc6754743a18e2a7f9f17987de"
+      },
+      "check/README.md": {
+        "bytes": 55764,
+        "LF": 389,
+        "CR": 0,
+        "git_blob": "47523c06b89f1fb9c12da2af7435f7405a4316b7",
+        "sha256": "f761cea2276f50c15715d9728f85cb7dc20ae97b93c0a573eb336a33266c5608"
+      }
+    },
+    "operations": [
+      {
+        "path": "ENTRY.md",
+        "kind": "unique_replace",
+        "old": "# 研究智能体团队\n\n",
+        "new": "# 研究智能体团队\n\n**第二十九批当前入口：**Unit仍为Ising 3.3.4。[完整报告](output/batch-29.md)采用DRC v2双根簇分解与HSA命中源集联合预算，两稿各经native完整非作者审查。无命中贡献系数一支付，奇数命中精确为零，命中集相关平方及短连接类由原删除损失支付；原弱相关放大占用总上界仍未证。\n\n**远端接续与原题：**第28批研究62360879的33正文1172113字节、回执a2987e77的30032字节均完整读回。当前固定a298有7807叶、本unit564；[来源](input/batch29-source.json)、[十三unit地图](input/remote-main-intake-batch29.md)、[采用边界](input/adoption-scope-batch29.md)保留真实法则、限序及阅读深度。原固定纯幂全mesh唯一非Gaussian场、全部矩、完整OS/聚类与Möbius/SCT继续OPEN。\n\n"
+      },
+      {
+        "path": "ENTRY.md",
+        "kind": "unique_replace",
+        "old": "**第二十八批当前入口：**",
+        "new": "**第二十八批历史入口：**"
+      },
+      {
+        "path": "README.md",
+        "kind": "unique_replace",
+        "old": "## 第二十八批当前入口\n",
+        "new": "## 第二十九批当前入口\n\n[完整报告](output/batch-29.md)接续第28批研究62360879及独立回执a2987e77，两次全部改变正文已读回。B29固定intake a298/tree5a8b6d93共7807叶、本unit564；写前561物化旧正文一致、三件远端由base保留。所有13unit平等，只在本unit写入。\n\n| 本批证明 | 原稿 | 完整非作者审查 |\n|---|---|---|\n| 双辅助根簇的外域源平方与系数一无命中支付 | [DRC v2](work/double-root-source-hit-payment-batch29.md) | [native](work/review-double-root-source-hit-payment-batch29.md) |\n| 实际命中偶子源的联合相关平方预算及短连接支付 | [HSA](work/hit-source-anchor-payment-batch29.md) | [native](work/review-hit-source-anchor-payment-batch29.md) |\n\n原NS任意有限残余源S、真实查询删前分量C及删后D=C-e保留。辅助uv△xy/0整数电流两根簇U给外域f²；其全体奇数命中项为零，无命中项≤同边Jvac=Δ/d。原目标G0从prior与response中相消，累计J≤l+X，所有目标只用一份l≤δ。\n\nHSA令χ=g_C(S∩U)、B=f²/g_C(S)²，真实原历史—目标—辅助数据测度ν满足∫χ²B dν≤ν(1)≤l。它不是概率或新NS策略。χ≥κ的整块幅度≤κ⁻²l；存在≤m边的实际配对见证的并集≤t⁻²ᵐl，见证可用未答边、不可用已删边。W={u,v}因而可付，不论删后detour多长。\n\n原RA/BT/TC rest下界只留一次K*=max(4t⁻³,3M)预算，弱χ余量≥sqrt(2η)/2[α_H−(9M+2K*)δ]_+−κ⁻²δ。没有再减一个δ，也没有概率/宏观频率下界。弱χ总逆权占用、任意坏尺度固定H交会和原题其余义务继续开放。\n\n[来源索引](input/batch29-source.json)26正文身份、[新七报告](input/frontier-a298-batch29.md)另7身份，共33；选读ADS原文按版本和段落另记。十四件数学原件/版本/review、独立来源范围与前沿共19对象297359字节原串保留。DRC唯一31-byte E正质量限制不覆盖原v1，HSA零修订。详见[采用范围](input/adoption-scope-batch29.md)、[清单](check/batch29-manifest.json)和[转录复核](work/check-batch29-report-transcription.md)。\n\nP34已有原全T双回答信息子类、CP/KR/CO已有带折扣完整参考占据、PAT/CM已有完整张量或对象；[地图](input/remote-main-intake-batch29.md)保留这些已付进展，不把不同源、策略、折扣和尺度条件直接转换为本批弱χ付款。后继支路根幅度压缩另批审查，数学程序/旧checker重跑为零。\n\n## 第二十八批历史入口\n"
+      },
+      {
+        "path": "input/README.md",
+        "kind": "unique_replace",
+        "old": "## 第二十八批远端接续\n",
+        "new": "## 第二十九批远端接续\n\n[地图](remote-main-intake-batch29.md)绑定a298/tree5a8b6d93，7807叶、本unit564；第28研究62360879及回执a2987e77全部raw已一致。研究实际父193c6549，回执实际父0afe8224，历史准备父不冒作实际父。\n\n[主来源索引](batch29-source.json)去重26对象，DRC19/HSA10作者行及两独审/memo共74行原scope保留；22已有源匹配a298的68路径，4为本批内部对象。[七报告备忘](frontier-a298-batch29.md)及[原ledger](frontier-a298-sources-batch29.json)由response全文1310LF读取、root完整164LFmemo，另增7身份。链接新底稿未作为本批证明前提。\n\n[临界来源备忘](critical-source-scope-batch29.md)区分正事件整数真空条件化、有限源parity tilt后toggle、节点辅助律和有限完整根数据TV。Root全文KS146LF/rooted188LF、两主稿及两独审；[ADS选读](primary-ads-reading-batch29.json)只有所列定理与证明，非整篇审计。RCF作者/审者部分读域仅用于归属比较，不倒填后继稿更宽读取。\n\n[采用边界](adoption-scope-batch29.md)保留DRC原v1与唯一31字节E正质量修订、HSA原件及所有源账；未来投稿/发布文字不倒写历史。原NS停时、末答案、同H量词不换，辅助阈值不能作NS新预测mask。Weak-χ总幅度和任意坏尺度交会仍缺。\n\n## 第二十八批历史接续\n"
+      },
+      {
+        "path": "output/status.md",
+        "kind": "unique_replace",
+        "old": "# 当前状态\n\n",
+        "new": "# 当前状态\n\n日期：2026-10-09 UTC。当前第二十九自然研究批次：[完整报告](batch-29.md)、[只读地图](../input/remote-main-intake-batch29.md)。DRC v2的双根簇／外域平方／系数一无命中支付与HSA原命中集联合预算完成，两个完整非作者PASS。真实弱χ放大占用、任意坏尺度同H交会及原共形联合极限仍OPEN。新增§140—145。\n\n"
+      },
+      {
+        "path": "output/status.md",
+        "kind": "unique_replace",
+        "old": "日期：2026-10-09 UTC。当前第二十八自然研究批次：",
+        "new": "第二十八批历史入口（2026-10-09 UTC）："
+      },
+      {
+        "path": "output/status.md",
+        "kind": "append",
+        "text": "\n\n## 140. 第29批：双根簇与外域平方\n\n[DRC v2](../work/double-root-source-hit-payment-batch29.md)及[native完整独审](../work/review-double-root-source-hit-payment-batch29.md)在真实C、D=C-e、任意有限偶第一源S上，另构造uv△xy/0辅助整数电流。E={u不连v}上两完整根簇各含一个形式目标，重合标签保留，外部双真空条件律给f²=g_(D\\U)(S\\U)²。所有奇数总命中使f=0；双根各奇保留负符号。\n\n无命中minor≤g_D(S)²Ccov，除真实N²后≤Jvac=Δ/d≤Δ，系数一。至少两次命中的Xi保留th/N²和f²。原μ/原目标/原stop之和J≤l+X；目标G0已相消，所有数据共用一份普通l≤δ。没有辅助命中概率上界替代放大占用。\n\n## 141. DRC唯一修订与真实临界律\n\n独审指出root datum为TV在E外也定义，但E外目标可能仍在根簇外，不能都声称外部double vacuum。V2只加31 ASCII字节，把外部条件律限为E上正极限质量数据；所有integrand在E外为零，公式与常数不变。原v1、原19源行和初期pending身份记录保留，canonical v2 PASS。\n\n固定finite deletion双真空通过两色整数F全零的正事件条件化，概率≥exp(−2J|F|)。固定源是有界parity tilt后有限toggle推前，不是不同boundary法则直接绝对连续。完整整数根数据有限几乎处处，可数空间逐原子收敛加总质量一给TV；不是whole infinite law TV，不统一源尺寸/删边数/R。\n\nRoot完整KS146LF、rooted188LF与来源memo116LF，ADS选读独立列界。固定节点局部身份先成立，每固定实R的全Gaussian源和原历史直接Tonelli；不需有限平均寿命或未证UI，不声称无界整段幅度有限盒极限。\n\n## 142. 命中源集的联合有限测度\n\n[HSA](../work/hit-source-anchor-payment-batch29.md)及[native完整独审](../work/review-hit-source-anchor-payment-batch29.md)取W=S∩U偶、χ=g_C(W)、B=f²/s²，GKS给s≥χf。χ在删前C，尚未回答边仍在；不用随机U的独立性或支路假设。\n\n实际μ历史/原目标/辅助根数据有限正测度ν保留th/d²系数，ν(1)≤l，∫χ²B dν≤l≤δ。不是概率或新NS法则；χ随同一前缀内不同auxdatum变化，不能抽作可预测scalarχ_k²J_k。原X=∫1_(W非空)B dν，J≤∫B dν通常仅为不等式，局部符号可抵消。\n\n## 143. 短连接类与原同H必要余量\n\nχ≥κ整块幅度≤κ⁻²l。实际C内存在有限边集boundary W、长度≤m的整个并集付t⁻²ᵐl，不逐见证重复计费；边集可离开U，可用未答e，不可用已删边。W={u,v}这一整块辅助幅度≤t⁻²l。m=floor(a log1/δ)、0<a<[2log1/t]⁻¹时该上界趋零。长总连接不推出一对宏观源。\n\n原RA全部宏观、likelihood、covariance、前瞻clock、priority及最后允许overshoot不改。BT/TC并集一次支付K*=max(4t⁻³,3M)，TC仍须0<b*≤1；同原H且0<δ≤1/2时weakχ rest下界≥sqrt(2η)/2[α_H−(9M+2K*)δ]_+−κ⁻²δ。不额外再减δ，也不是μ几何概率下界。\n\n## 144. 同行完整已付接口与读取边界\n\n固定a298七报告由response全文84074B/1310LF读入，root完整164LFmemo，不读链接新证明充票。P34已付原NS全T双可行原post-source≥ε信息；HSAχ则是删前C目标依赖命中子源，不能互换。CP/KR/CO已有认证erasure完整内部参考占据/FK支配，但保留折扣与逆补偿；不能直接支付weakχ。\n\nTIP的源对不变量仅其法则。PAT完整bulk全有限强度、DP扩大平面商、有限星图4024张量及原格点CM完整移动源/显式cube近似均按报告条件保留；对象存在和近似不等于相对预算大小已证。初始一般M4已由Defect关闭，guarded固定R KL等旧已付项不再笼统列缺。\n\n## 145. 第29批身份、原题与下一步\n\n两数学稿scale形成、native完整非作者审查；root整合不增票。14数学版本/review对象、两来源范围、一个primary选读和两前沿记录共19原件297359B。主26源身份中22已有远端68路径、4内部，加七报告共33身份。SFN/GKS/RCF先行机制与作者/审者精确部分读域保留，HSA不宣称包含全部RCF类。\n\n第28研究62360879的33原始raw1172113B及回执a2987e77的30032B全部一致。B29本unit564旧叶中561物化原文匹配，三件远端base保留；六旧导航可逆增补，其他558旧叶完整保护。数学程序与旧checker重跑零。后继支路根幅度压缩另批审查，不是当前前提。\n\n仍缺原rest下δ/κ²→0且∫_(χ<κ)B dν=o(1)，或更强逆χ矩。总mass≤δ不支付该矩，初始prior不能替代cost-biased history。任意坏尺度与固定H交会、实际正非Gaussian幅度、固定纯幂全实mesh唯一场/全部矩、同最终场非Gaussian、完整OS/聚类和全部Möbius/SCT继续OPEN。\n"
+      },
+      {
+        "path": "work/research-log.md",
+        "kind": "append",
+        "text": "\n\n## 第二十九自然研究批次（2026-10-09 UTC）\n\nB28研究623608795e7525dbb01cbb314119e248f7d548cd于新父193c6549非强制发表，33正文1172113B全raw一致；回执a2987e7758971981e5e54d410fc81885e17b1cd6实际父0afe8224，30032B全raw一致。先前准备父另列。第一准备脚本因unit相对路径解析在复制前停止，新v2修正，失败原稿和事实保留；没有数学程序执行或失败ref/强推。\n\nB29固定a298/tree5a8b6d93有7807叶、own564；561物化旧原文逐blob相同，三远端保留。写前另读2b620d5b完整tree，本unit仍全同。首先逐字组装17原对象262519B，随后七报告memo/ledger两件34840B，合19/297359。主源索引26身份、68已发表路径与4内部，七新报告另账共33身份，selected ADS原文另记版本与段落不造整篇hash。\n\nScale形成DRC新完整aux根分解：integer uv△xy/0、E上root allocation、exterior vacuum f²、所有odd hit消失、no-hit系数一、原μ remainder保持th/N²。Native独立全审发现唯一外部law范围需E且正limiting atom；scale保留v1并另作31-byte v2，全部19源行不变，native全差分/关键段核准PASS。双方没有将auxlaw当NS条件law或从finite data TV推出whole current TV。\n\nScale续成HSA，native独立全稿PASS零修订。GKS命中偶子源χ=g_C(W)拆s≥χf，原历史目标aux有限ν给∫χ²B≤l，阈值/short-joining一次付费。RA rest减κ⁻²δ，无额外δ，全部原flags/last answer/H不改。两稿来源与完整原review冻结；root完整两主稿两独审、KS/rooted和scope memo，聚合显示缺段单独补读后才记全读。原有角色不添祖先审票。\n\nResponse固定a298完整读331 P34、333 core/TIP/PAT/plane、335 B26/27七报告共84074B，no linked new proof adoption。Root读完整memo，更新已付whole-T子类、认证erasure完整reference occupation、完整张量/移动源对象，不把不同策略/折扣/尺度换成weakχ上界。全树339变化分unit记录，其余九unit不变，全部他unit只读。\n\nRoot选核ADS v3指定连续性、current局部极限、free-times-plus非贯通与uniqueness语句/证明段，primary范围另记，非整篇独审。后继BAC支路root unsigned amplitude另行形成审查，不是B29前提。原weakχ总占用、固定H交会及原全共形目标仍缺。六导航所有操作可逆恢复旧串，数学程序/旧checker重跑0，实际发表后另记完整回读。\n"
+      },
+      {
+        "path": "check/README.md",
+        "kind": "unique_replace",
+        "old": "## 第二十八批：两份完整新证明的适用域与转录核对\n",
+        "new": "## 第二十九批：真实根数据、命中源集与限序审查\n\n[DRC v2](../work/double-root-source-hit-payment-batch29.md)经[native完整独审](../work/review-double-root-source-hit-payment-batch29.md)，[HSA](../work/hit-source-anchor-payment-batch29.md)经[native完整独审](../work/review-hit-source-anchor-payment-batch29.md)。[报告](../output/batch-29.md)、[采用边界](../input/adoption-scope-batch29.md)、[manifest](batch29-manifest.json)及[完整转录核对](../work/check-batch29-report-transcription.md)分开。转录不增加两稿或祖先的数学票。\n\nDRC原v1与原19源ledger、canonical v2唯一31字节E正质量域修订、review初期pending身份与最终PASS都原串保留；HSA零修订原件和双方源账完整保留。Source26对象/68路径/4内部，加七前沿报告共33身份；ADS只按所读版次和段落，无整篇hash或全文审查虚称。\n\n重点：query前C与后D、实际任意有限偶S、aux integer full root law、formal repeats、signed minor与unsigned X、odd hits=0、no-hit系数一、目标G0相消、ν不是概率、χ不能抽为原预测scalar、短边集并集一次预算、原RA/TC参数及末答案、弱χ下界不多减δ。Critical finite deletion条件化、source tilt后toggle、finite complete root TV和固定R直接Tonelli各按真实域核，不加未证UI或whole infinite TV。\n\n已有P34/CP/KR/CO/PAT/CM等报告前沿准确保留，链接新proof/review不自动采用。所有新数学程序/旧checker运行0；bytes/tree/version/navigation/link与每件原始raw全文回读仅为材料完整性核验。后继支路压缩另审，未认证weakχ总付款、任意坏尺度固定H交会或原共形极限。\n\n## 第二十八批历史：两份完整新证明的适用域与转录核对\n"
+      }
+    ],
+    "old_bytes_recovered_exactly": true
+  },
+  "final_navigation_record_identity": {
+    "bytes": 19311,
+    "LF": 164,
+    "CR": 0,
+    "git_blob": "46092b37caa0d0066a177231fc431158d7bd18f0",
+    "sha256": "9d7be3e2b619b510ee24f9a2149b02b4ca78b0bb9938e11cf344ff7ad833136a"
+  },
+  "submitted_identity_record": [
+    {
+      "path": "output/batch-29.md",
+      "bytes": 21632,
+      "LF": 284,
+      "CR": 0,
+      "git_blob": "53141900cc55a6f328210035fbaacc37ccd06716",
+      "sha256": "d43089d83a80ade4e735b1ed05ca6cb2db8652b0c026ba281db5d7d7ac6c5f41"
+    },
+    {
+      "path": "input/batch29-source.json",
+      "bytes": 106405,
+      "LF": 1888,
+      "CR": 0,
+      "git_blob": "0608a2d836bd7aa29e7b6d949684beb301a1ff72",
+      "sha256": "0869f56e88d4f958a4e618bcaa9919fe5734387fc6ee9f0954924b2a786ee177"
+    },
+    {
+      "path": "input/remote-main-intake-batch29.md",
+      "bytes": 7640,
+      "LF": 62,
+      "CR": 0,
+      "git_blob": "26ec6bf2778ffbaba47e00c51ec717534bb72ed0",
+      "sha256": "c9f4021c9051cb1d1f8d37e2602651e92e4333494fb311cf5c1a853441d111e4"
+    },
+    {
+      "path": "input/adoption-scope-batch29.md",
+      "bytes": 6605,
+      "LF": 47,
+      "CR": 0,
+      "git_blob": "77f4f18cb148b36d9308ea3858ca96db7abc012a",
+      "sha256": "5528fa69d2d4262df4eac968c16763ba7aff3217a23f4a5b0c1bb0141de83856"
+    }
+  ],
+  "mathematical_programs": 0,
+  "ancestor_checker_replays": 0
+}

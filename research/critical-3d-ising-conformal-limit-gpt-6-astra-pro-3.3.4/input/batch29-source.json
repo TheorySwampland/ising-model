@@ -1,0 +1,1888 @@
+{
+  "unit": "Ising 3.3.4",
+  "batch": 29,
+  "intake_main": "a2987e7758971981e5e54d410fc81885e17b1cd6",
+  "intake_tree": "5a8b6d9376fe6e0ec936f057ae774ae08b990cb9",
+  "prepared_utc": "2026-10-09T03:39:55.194570+00:00",
+  "source_count": 26,
+  "sources": [
+    {
+      "labels": [
+        "DRC:SFN",
+        "HSA:SFN"
+      ],
+      "caches": [
+        "/workspace/scratch/8e5a123ef71e/native-next-peer333-SFN.md"
+      ],
+      "bytes": 16782,
+      "LF": 206,
+      "CR": 0,
+      "git_blob": "fe6a21b7b2b3e70f34209037a5b7143f29062bb9",
+      "sha256": "31b96f88c71d974737cef32bf3509e7b1360af7df11cc15fcb826a9044ffaf08",
+      "reading_records": [
+        {
+          "proof": "DRC",
+          "reader_role": "author",
+          "ledger": "next-batch-double-root-source-hit-payment-v2-sources.json",
+          "scope": {
+            "actual_reading": "Complete 206 LF freshly read during immediate JPA continuation; unchanged main reused here. No checker read or executed.",
+            "used_for": "SFN2–3 switching/feasibility identity; SFN5–10 local and original-law normalization."
+          }
+        },
+        {
+          "proof": "DRC",
+          "reader_role": "complete nonauthor reviewer",
+          "ledger": "review-next-batch-double-root-source-hit-payment-sources.json",
+          "scope": {
+            "reviewer_actual_reading": "Fresh complete LF1-206 in DRC review; full labelled-fibre feasibility and local original-law normalization reconstructed. No source checker read/run."
+          }
+        },
+        {
+          "proof": "HSA",
+          "reader_role": "author",
+          "ledger": "next-batch-hit-source-anchor-payment-sources.json",
+          "scope": {
+            "actual_reading": "Complete 206 LF freshly read in JPA continuation and reused unchanged; no checker read or executed.",
+            "used_for": "Prior whole-source feasibility-square bound and GKS finite-source-joining estimate, credited as established mechanisms."
+          }
+        },
+        {
+          "proof": "HSA",
+          "reader_role": "complete nonauthor reviewer",
+          "ledger": "review-next-batch-hit-source-anchor-payment-sources.json",
+          "scope": {
+            "used_for": "Prior whole-source feasibility-square bound and GKS finite-source-joining estimate, credited as established mechanisms.",
+            "author_recorded_reading": "Complete 206 LF freshly read in JPA continuation and reused unchanged; no checker read or executed.",
+            "reviewer_actual_reading": "Complete 206 LF main freshly read and independently reconstructed in preceding DRC review, unchanged source reused here. No checker read or run."
+          }
+        },
+        {
+          "reader_role": "root",
+          "scope": {
+            "current": "No new complete upstream read or mathematical vote in B29. Complete current DRC/HSA proofs and reviews provide the adopted interface.",
+            "unchanged_prior_root_scope": [
+              "Inherited unchanged B27 root scope: Root freshly read complete206-LF main for BT, including all proofs, finite/critical scopes and attribution; not checker code."
+            ]
+          }
+        }
+      ],
+      "declared_source_bindings": [
+        {
+          "verified_ref": "7f26c865cd76dcfa5f9adc560e96e0fbec01cb76",
+          "matched_repository_paths": [
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/if/author-v1/sources/source-feasibility-weighted-nonbridge-payment.md",
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/quotient-and-source-payment/sfn/author/source-feasibility-weighted-nonbridge-payment.md",
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/quotient-and-source-payment/sfn/review/author-packet/source-feasibility-weighted-nonbridge-payment.md",
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-feasibility-weighted-nonbridge-payment.md"
+          ]
+        },
+        {
+          "checked_pinned_paths": [
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/if/author-v1/sources/source-feasibility-weighted-nonbridge-payment.md",
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/quotient-and-source-payment/sfn/author/source-feasibility-weighted-nonbridge-payment.md",
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/quotient-and-source-payment/sfn/review/author-packet/source-feasibility-weighted-nonbridge-payment.md",
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-feasibility-weighted-nonbridge-payment.md"
+          ],
+          "ledger_verified_ref": "7f26c865cd76dcfa5f9adc560e96e0fbec01cb76"
+        },
+        {
+          "verified_ref": "c7096116896b587e2d19d4882a231cc704618627",
+          "matched_repository_paths": [
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/if/author-v1/sources/source-feasibility-weighted-nonbridge-payment.md",
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/history-clock/dh/author/sources/SFN.md",
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/history-clock/dh/review/author-packet/sources/SFN.md",
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/history-clock/hc/author/sources/SFN.md",
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/history-clock/hc/review/author-packet/sources/SFN.md",
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/history-clock/thp/author/sources/source-feasibility-weighted-nonbridge-payment.md",
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/history-clock/thp/review/author-packet/sources/source-feasibility-weighted-nonbridge-payment.md",
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/quotient-and-source-payment/sfn/author/source-feasibility-weighted-nonbridge-payment.md",
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/quotient-and-source-payment/sfn/review/author-packet/source-feasibility-weighted-nonbridge-payment.md",
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-feasibility-weighted-nonbridge-payment.md"
+          ]
+        }
+      ],
+      "at_current_intake": {
+        "ref": "a2987e7758971981e5e54d410fc81885e17b1cd6",
+        "matching_repository_paths": [
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/if/author-v1/sources/source-feasibility-weighted-nonbridge-payment.md",
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/core-occupation/co/author/sources/SFN.md",
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/core-occupation/co/review/author-packet/sources/SFN.md",
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/core-occupation/cp/author/sources/SFN.md",
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/core-occupation/cp/review/author-packet/sources/SFN.md",
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/history-clock/dh/author/sources/SFN.md",
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/history-clock/dh/review/author-packet/sources/SFN.md",
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/history-clock/hc/author/sources/SFN.md",
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/history-clock/hc/review/author-packet/sources/SFN.md",
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/history-clock/thp/author/sources/source-feasibility-weighted-nonbridge-payment.md",
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/history-clock/thp/review/author-packet/sources/source-feasibility-weighted-nonbridge-payment.md",
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/quotient-and-source-payment/sfn/author/source-feasibility-weighted-nonbridge-payment.md",
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/quotient-and-source-payment/sfn/review/author-packet/source-feasibility-weighted-nonbridge-payment.md",
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-feasibility-weighted-nonbridge-payment.md"
+        ],
+        "scope": "Immutable current-tree identity binding only. All historical reading/publication scopes remain unchanged."
+      },
+      "adoption_boundary": "Only stated interfaces in the complete reviewed DRC/HSA mains. Source metadata or a reported PASS is not a fresh whole-source proof review. RCF is attribution/comparison-only at its explicitly partial main scope."
+    },
+    {
+      "labels": [
+        "DRC:SFN-review",
+        "HSA:SFN-review"
+      ],
+      "caches": [
+        "/workspace/scratch/8e5a123ef71e/native-next-peer333-SFN-review.md"
+      ],
+      "bytes": 18934,
+      "LF": 117,
+      "CR": 0,
+      "git_blob": "c3244a3321e102617e3805dbb378ccbcd4872503",
+      "sha256": "703062319261bb27baa301ca3578bab9bc8931ce2d898c09f01cf2c7017446b0",
+      "reading_records": [
+        {
+          "proof": "DRC",
+          "reader_role": "author",
+          "ledger": "next-batch-double-root-source-hit-payment-v2-sources.json",
+          "scope": {
+            "actual_reading": "Complete 117 LF read in preceding NC audit; unchanged existing nonauthor review reused, not an independent vote for DRC.",
+            "used_for": "Existing review context for adopted SFN identity."
+          }
+        },
+        {
+          "proof": "DRC",
+          "reader_role": "complete nonauthor reviewer",
+          "ledger": "review-next-batch-double-root-source-hit-payment-sources.json",
+          "scope": {
+            "reviewer_actual_reading": "Complete LF1-117 freshly read in immediately preceding JPA independent review; unchanged bytes reused here, no additional SFN review vote."
+          }
+        },
+        {
+          "proof": "HSA",
+          "reader_role": "complete nonauthor reviewer",
+          "ledger": "review-next-batch-hit-source-anchor-payment-sources.json",
+          "scope": {
+            "preceding_DRC_reviewer_reading": "Complete LF1-117 freshly read in immediately preceding JPA independent review; unchanged bytes reused here, no additional SFN review vote.",
+            "reviewer_actual_reading": "Unchanged input reused from the preceding complete DRC audit with exactly the reading range recorded below; no fresh full reading or extra review vote claimed in HSA.",
+            "identity_ref_of_inherited_ledger": "7f26c865cd76dcfa5f9adc560e96e0fbec01cb76"
+          }
+        },
+        {
+          "reader_role": "root",
+          "scope": {
+            "current": "No new complete upstream read or mathematical vote in B29. Complete current DRC/HSA proofs and reviews provide the adopted interface.",
+            "unchanged_prior_root_scope": [
+              "Inherited unchanged B27 root scope: Root freshly read complete117-LF independent review. Existing author program and reviewer replay are merely reported; neither read as code nor run here."
+            ]
+          }
+        }
+      ],
+      "declared_source_bindings": [
+        {
+          "verified_ref": "7f26c865cd76dcfa5f9adc560e96e0fbec01cb76",
+          "matched_repository_paths": [
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/if/author-v1/sources/review-source-feasibility-weighted-nonbridge-payment.md",
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/quotient-and-source-payment/sfn/review/review-source-feasibility-weighted-nonbridge-payment.md",
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-source-feasibility-weighted-nonbridge-payment.md"
+          ]
+        },
+        {
+          "checked_pinned_paths": [
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/if/author-v1/sources/review-source-feasibility-weighted-nonbridge-payment.md",
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/quotient-and-source-payment/sfn/review/review-source-feasibility-weighted-nonbridge-payment.md",
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-source-feasibility-weighted-nonbridge-payment.md"
+          ],
+          "ledger_verified_ref": "7f26c865cd76dcfa5f9adc560e96e0fbec01cb76"
+        },
+        {
+          "checked_pinned_paths": [
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/if/author-v1/sources/review-source-feasibility-weighted-nonbridge-payment.md",
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/quotient-and-source-payment/sfn/review/review-source-feasibility-weighted-nonbridge-payment.md",
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-source-feasibility-weighted-nonbridge-payment.md"
+          ]
+        }
+      ],
+      "at_current_intake": {
+        "ref": "a2987e7758971981e5e54d410fc81885e17b1cd6",
+        "matching_repository_paths": [
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/if/author-v1/sources/review-source-feasibility-weighted-nonbridge-payment.md",
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/core-occupation/cp/author/sources/SFN-review.md",
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/core-occupation/cp/review/author-packet/sources/SFN-review.md",
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/history-clock/dh/author/sources/SFN-review.md",
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/history-clock/dh/review/author-packet/sources/SFN-review.md",
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/history-clock/hc/author/sources/SFN-review.md",
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/history-clock/hc/review/author-packet/sources/SFN-review.md",
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/quotient-and-source-payment/sfn/review/review-source-feasibility-weighted-nonbridge-payment.md",
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-source-feasibility-weighted-nonbridge-payment.md"
+        ],
+        "scope": "Immutable current-tree identity binding only. All historical reading/publication scopes remain unchanged."
+      },
+      "adoption_boundary": "Only stated interfaces in the complete reviewed DRC/HSA mains. Source metadata or a reported PASS is not a fresh whole-source proof review. RCF is attribution/comparison-only at its explicitly partial main scope."
+    },
+    {
+      "labels": [
+        "DRC:NS",
+        "HSA:NS"
+      ],
+      "caches": [
+        "/workspace/scratch/8e5a123ef71e/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/native-two-parity-stopping-batch14.md"
+      ],
+      "bytes": 29286,
+      "LF": 266,
+      "CR": 0,
+      "git_blob": "752eb35dc455cb9465d91a05a6bc9d17e31bbd73",
+      "sha256": "495a0d14addd90e8fd753ba8fb365230f3d58aa8a41bf61710e55561298c3911",
+      "reading_records": [
+        {
+          "proof": "DRC",
+          "reader_role": "author",
+          "ledger": "next-batch-double-root-source-hit-payment-v2-sources.json",
+          "scope": {
+            "actual_reading": "Previously complete 266 LF in independent audits; fresh LF1–105 in JPA continuation. No new full reread in DRC.",
+            "used_for": "Fixed synchronous original query policy and exact cylinder construction."
+          }
+        },
+        {
+          "proof": "DRC",
+          "reader_role": "complete nonauthor reviewer",
+          "ledger": "review-next-batch-double-root-source-hit-payment-sources.json",
+          "scope": {
+            "reviewer_actual_reading": "Earlier complete 266 LF reading retained; fresh LF1-120 in preceding JPA review. Original policy/cylinder input only, no new whole-file review claimed in DRC."
+          }
+        },
+        {
+          "proof": "HSA",
+          "reader_role": "author",
+          "ledger": "next-batch-hit-source-anchor-payment-sources.json",
+          "scope": {
+            "actual_reading": "Previously full 266 LF read in independent audits, then LF1–105 read during JPA; fresh LF45–118 in this continuation to verify source updates and original policy.",
+            "used_for": "Actual fixed synchronous query rule, arbitrary-size first source and original prefix law; no charge-priority substitution."
+          }
+        },
+        {
+          "proof": "HSA",
+          "reader_role": "complete nonauthor reviewer",
+          "ledger": "review-next-batch-hit-source-anchor-payment-sources.json",
+          "scope": {
+            "used_for": "Actual fixed synchronous query rule, arbitrary-size first source and original prefix law; no charge-priority substitution.",
+            "author_recorded_reading": "Previously full 266 LF read in independent audits, then LF1–105 read during JPA; fresh LF45–118 in this continuation to verify source updates and original policy.",
+            "reviewer_actual_reading": "Earlier full 266 LF, with fresh LF1-120 in preceding JPA audit, unchanged scope reused through DRC. No new full NS read claimed in HSA."
+          }
+        },
+        {
+          "reader_role": "root",
+          "scope": {
+            "current": "No new complete upstream read or mathematical vote in B29. Complete current DRC/HSA proofs and reviews provide the adopted interface.",
+            "unchanged_prior_root_scope": [
+              "Inherited unchanged B27 root scope: Root prior actual NS reading inherited plus fresh LF1-145 during BT. Scale and response each fresh complete266-LF for RT; scope not relabelled as root full reread."
+            ]
+          }
+        }
+      ],
+      "declared_source_bindings": [
+        {
+          "verified_ref": "7f26c865cd76dcfa5f9adc560e96e0fbec01cb76",
+          "matched_repository_paths": [
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/quotient-and-source-payment/ra/history/sources/native-two-parity-stopping-batch14.md",
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/quotient-and-source-payment/sfn/author/sources/native-two-parity-stopping-batch14.md",
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/quotient-and-source-payment/sfn/review/author-packet/sources/native-two-parity-stopping-batch14.md",
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/native-two-parity-stopping-batch14.md"
+          ]
+        },
+        {
+          "checked_pinned_paths": [
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/quotient-and-source-payment/ra/history/sources/native-two-parity-stopping-batch14.md",
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/quotient-and-source-payment/sfn/author/sources/native-two-parity-stopping-batch14.md",
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/quotient-and-source-payment/sfn/review/author-packet/sources/native-two-parity-stopping-batch14.md",
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/native-two-parity-stopping-batch14.md"
+          ],
+          "ledger_verified_ref": "7f26c865cd76dcfa5f9adc560e96e0fbec01cb76"
+        },
+        {
+          "verified_ref": "c7096116896b587e2d19d4882a231cc704618627",
+          "matched_repository_paths": [
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/history-clock/dh/author/sources/NS.md",
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/history-clock/dh/review/author-packet/sources/NS.md",
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/quotient-and-source-payment/ra/history/sources/native-two-parity-stopping-batch14.md",
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/quotient-and-source-payment/sfn/author/sources/native-two-parity-stopping-batch14.md",
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/quotient-and-source-payment/sfn/review/author-packet/sources/native-two-parity-stopping-batch14.md",
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/native-two-parity-stopping-batch14.md"
+          ]
+        }
+      ],
+      "at_current_intake": {
+        "ref": "a2987e7758971981e5e54d410fc81885e17b1cd6",
+        "matching_repository_paths": [
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/core-occupation/co/author/sources/NS.md",
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/core-occupation/co/review/author-packet/sources/NS.md",
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/core-occupation/cp/author/sources/NS.md",
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/core-occupation/cp/review/author-packet/sources/NS.md",
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/core-occupation/kr/author/sources/NS.md",
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/core-occupation/kr/review/author/sources/NS.md",
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/history-clock/dh/author/sources/NS.md",
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/history-clock/dh/review/author-packet/sources/NS.md",
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/quotient-and-source-payment/ra/history/sources/native-two-parity-stopping-batch14.md",
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/quotient-and-source-payment/sfn/author/sources/native-two-parity-stopping-batch14.md",
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/quotient-and-source-payment/sfn/review/author-packet/sources/native-two-parity-stopping-batch14.md",
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/native-two-parity-stopping-batch14.md"
+        ],
+        "scope": "Immutable current-tree identity binding only. All historical reading/publication scopes remain unchanged."
+      },
+      "adoption_boundary": "Only stated interfaces in the complete reviewed DRC/HSA mains. Source metadata or a reported PASS is not a fresh whole-source proof review. RCF is attribution/comparison-only at its explicitly partial main scope."
+    },
+    {
+      "labels": [
+        "DRC:SP",
+        "HSA:SP"
+      ],
+      "caches": [
+        "/workspace/scratch/8e5a123ef71e/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/single-stop-prediction-budget.md"
+      ],
+      "bytes": 19713,
+      "LF": 278,
+      "CR": 0,
+      "git_blob": "53f06f1a5b5438ac2f6aaa1c2048e9e0642ecbb5",
+      "sha256": "b9022b9495f303ae29723f05b786a289a2e71f83c9c8601c136f0eef0bc9c0d9",
+      "reading_records": [
+        {
+          "proof": "DRC",
+          "reader_role": "author",
+          "ledger": "next-batch-double-root-source-hit-payment-v2-sources.json",
+          "scope": {
+            "actual_reading": "LF1–165 through SP1–11 read in preceding continuation; that actual scope is reused, not claimed a full fresh 278-LF reading.",
+            "used_for": "One-sourced-plus-vacuum original law and ordinary loss l <= delta."
+          }
+        },
+        {
+          "proof": "DRC",
+          "reader_role": "complete nonauthor reviewer",
+          "ledger": "review-next-batch-double-root-source-hit-payment-sources.json",
+          "scope": {
+            "reviewer_actual_reading": "Fresh LF1-170 in preceding JPA review, through SP1-11; unchanged exact ordinary budget input reused. No new reading of later capture sections."
+          }
+        },
+        {
+          "proof": "HSA",
+          "reader_role": "author",
+          "ledger": "next-batch-hit-source-anchor-payment-sources.json",
+          "scope": {
+            "actual_reading": "LF1–165 through SP1–11 read in the preceding continuation; unchanged scope reused. No new full reading claimed.",
+            "used_for": "Original sourced-plus-vacuum loss l<=delta and ordinary variance telescope."
+          }
+        },
+        {
+          "proof": "HSA",
+          "reader_role": "complete nonauthor reviewer",
+          "ledger": "review-next-batch-hit-source-anchor-payment-sources.json",
+          "scope": {
+            "used_for": "Original sourced-plus-vacuum loss l<=delta and ordinary variance telescope.",
+            "author_recorded_reading": "LF1–165 through SP1–11 read in the preceding continuation; unchanged scope reused. No new full reading claimed.",
+            "reviewer_actual_reading": "Fresh LF1-170 through SP1-11 in preceding JPA audit; unchanged precise original-loss scope reused via DRC. No capture section adopted."
+          }
+        },
+        {
+          "reader_role": "root",
+          "scope": {
+            "current": "No new complete upstream read or mathematical vote in B29. Complete current DRC/HSA proofs and reviews provide the adopted interface.",
+            "unchanged_prior_root_scope": [
+              "Inherited unchanged B27 root scope: Root earlier source adoption preserved; RT author and reviewer freshly read LF1-165 through all needed SP1-11. No new root full278-LF read."
+            ]
+          }
+        }
+      ],
+      "declared_source_bindings": [
+        {
+          "verified_ref": "7f26c865cd76dcfa5f9adc560e96e0fbec01cb76",
+          "matched_repository_paths": [
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/quotient-and-source-payment/ra/history/sources/single-stop-prediction-budget.md",
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/quotient-and-source-payment/sfn/author/sources/single-stop-prediction-budget.md",
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/quotient-and-source-payment/sfn/review/author-packet/sources/single-stop-prediction-budget.md",
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/single-stop-prediction-budget.md"
+          ]
+        },
+        {
+          "checked_pinned_paths": [
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/quotient-and-source-payment/ra/history/sources/single-stop-prediction-budget.md",
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/quotient-and-source-payment/sfn/author/sources/single-stop-prediction-budget.md",
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/quotient-and-source-payment/sfn/review/author-packet/sources/single-stop-prediction-budget.md",
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/single-stop-prediction-budget.md"
+          ],
+          "ledger_verified_ref": "7f26c865cd76dcfa5f9adc560e96e0fbec01cb76"
+        },
+        {
+          "verified_ref": "c7096116896b587e2d19d4882a231cc704618627",
+          "matched_repository_paths": [
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/quotient-and-source-payment/ra/history/sources/single-stop-prediction-budget.md",
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/quotient-and-source-payment/sfn/author/sources/single-stop-prediction-budget.md",
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/quotient-and-source-payment/sfn/review/author-packet/sources/single-stop-prediction-budget.md",
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/single-stop-prediction-budget.md"
+          ]
+        }
+      ],
+      "at_current_intake": {
+        "ref": "a2987e7758971981e5e54d410fc81885e17b1cd6",
+        "matching_repository_paths": [
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/quotient-and-source-payment/ra/history/sources/single-stop-prediction-budget.md",
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/quotient-and-source-payment/sfn/author/sources/single-stop-prediction-budget.md",
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/quotient-and-source-payment/sfn/review/author-packet/sources/single-stop-prediction-budget.md",
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/single-stop-prediction-budget.md"
+        ],
+        "scope": "Immutable current-tree identity binding only. All historical reading/publication scopes remain unchanged."
+      },
+      "adoption_boundary": "Only stated interfaces in the complete reviewed DRC/HSA mains. Source metadata or a reported PASS is not a fresh whole-source proof review. RCF is attribution/comparison-only at its explicitly partial main scope."
+    },
+    {
+      "labels": [
+        "DRC:KS",
+        "HSA:KS",
+        "critical scope memo:KS"
+      ],
+      "caches": [
+        "/workspace/scratch/8e5a123ef71e/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md"
+      ],
+      "bytes": 17637,
+      "LF": 146,
+      "CR": 0,
+      "git_blob": "4a6364627a0be2342d4c55373f211c8c0470926e",
+      "sha256": "02442e4616a29df4418a4bb0e3f8c465c247ae44a659abf51932d4240da0e6eb",
+      "reading_records": [
+        {
+          "proof": "DRC",
+          "reader_role": "author",
+          "ledger": "next-batch-double-root-source-hit-payment-v2-sources.json",
+          "scope": {
+            "actual_reading": "Fresh complete 146 LF read for DRC.",
+            "used_for": "Actual critical current construction, bounded finite-source parity tilt, fixed-deletion/source and lifetime scope."
+          }
+        },
+        {
+          "proof": "DRC",
+          "reader_role": "complete nonauthor reviewer",
+          "ledger": "review-next-batch-double-root-source-hit-payment-sources.json",
+          "scope": {
+            "reviewer_actual_reading": "Fresh complete LF1-146 in DRC review, including finite-source tilts, local deletion passage and current lifetime; external primary ancestors retain inherited scope."
+          }
+        },
+        {
+          "proof": "HSA",
+          "reader_role": "complete nonauthor reviewer",
+          "ledger": "review-next-batch-hit-source-anchor-payment-sources.json",
+          "scope": {
+            "preceding_DRC_reviewer_reading": "Fresh complete LF1-146 in DRC review, including finite-source tilts, local deletion passage and current lifetime; external primary ancestors retain inherited scope.",
+            "reviewer_actual_reading": "Unchanged input reused from the preceding complete DRC audit with exactly the reading range recorded below; no fresh full reading or extra review vote claimed in HSA.",
+            "identity_ref_of_inherited_ledger": "7f26c865cd76dcfa5f9adc560e96e0fbec01cb76"
+          }
+        },
+        {
+          "proof": "critical scope memo",
+          "reader_role": "memo author",
+          "ledger": "drc-critical-source-scope-memo-sources.json",
+          "scope": {
+            "actual_reading": "Fresh complete LF1-146; all KS1-11 and prose. Previously full DRC audit scope retained."
+          }
+        },
+        {
+          "reader_role": "root",
+          "scope": "Fresh complete KS main LF1-146 in B29 integration, including fixed-source tilt and actual fixed-scale limits; selected ADS check separately recorded."
+        }
+      ],
+      "declared_source_bindings": [
+        {
+          "verified_ref": "7f26c865cd76dcfa5f9adc560e96e0fbec01cb76",
+          "matched_repository_paths": [
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md"
+          ]
+        },
+        {
+          "checked_pinned_paths": [
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md"
+          ],
+          "ledger_verified_ref": "7f26c865cd76dcfa5f9adc560e96e0fbec01cb76"
+        },
+        {
+          "checked_pinned_paths": [
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md"
+          ]
+        },
+        {
+          "verified_ref": "c7096116896b587e2d19d4882a231cc704618627",
+          "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md"
+        }
+      ],
+      "at_current_intake": {
+        "ref": "a2987e7758971981e5e54d410fc81885e17b1cd6",
+        "matching_repository_paths": [
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md"
+        ],
+        "scope": "Immutable current-tree identity binding only. All historical reading/publication scopes remain unchanged."
+      },
+      "adoption_boundary": "Only stated interfaces in the complete reviewed DRC/HSA mains. Source metadata or a reported PASS is not a fresh whole-source proof review. RCF is attribution/comparison-only at its explicitly partial main scope."
+    },
+    {
+      "labels": [
+        "DRC:N-v2",
+        "HSA:N-v2"
+      ],
+      "caches": [
+        "/workspace/scratch/8e5a123ef71e/next-batch-native-nonbridge-likelihood-v2.md"
+      ],
+      "bytes": 26982,
+      "LF": 369,
+      "CR": 0,
+      "git_blob": "9c0e770c037ee8761b78518038f82f69f725e84b",
+      "sha256": "2baece75353be80b48639350aa0bce9ffe8ee4882510d952ac07ce8cfc2fa8e8",
+      "reading_records": [
+        {
+          "proof": "DRC",
+          "reader_role": "author",
+          "ledger": "next-batch-double-root-source-hit-payment-v2-sources.json",
+          "scope": {
+            "actual_reading": "Complete 369 LF previously read in UC review; LF1–115 freshly read in preceding NC continuation.",
+            "used_for": "Proper marked P/Q laws, target separation/common stop and original response."
+          }
+        },
+        {
+          "proof": "DRC",
+          "reader_role": "complete nonauthor reviewer",
+          "ledger": "review-next-batch-double-root-source-hit-payment-sources.json",
+          "scope": {
+            "reviewer_actual_reading": "Own upstream author manuscript; fresh LF1-115 in preceding JPA review. No new independent vote on N."
+          }
+        },
+        {
+          "proof": "HSA",
+          "reader_role": "complete nonauthor reviewer",
+          "ledger": "review-next-batch-hit-source-anchor-payment-sources.json",
+          "scope": {
+            "preceding_DRC_reviewer_reading": "Own upstream author manuscript; fresh LF1-115 in preceding JPA review. No new independent vote on N.",
+            "reviewer_actual_reading": "Unchanged input reused from the preceding complete DRC audit with exactly the reading range recorded below; no fresh full reading or extra review vote claimed in HSA.",
+            "identity_ref_of_inherited_ledger": "7f26c865cd76dcfa5f9adc560e96e0fbec01cb76"
+          }
+        },
+        {
+          "reader_role": "root",
+          "scope": {
+            "current": "No new complete upstream read or mathematical vote in B29. Complete current DRC/HSA proofs and reviews provide the adopted interface.",
+            "unchanged_prior_root_scope": [
+              "Inherited unchanged B27 root scope: Root prior complete nonauthor review and B26 fresh1-190/270-369. RT author/reviewer independently inspect order quantifiers; no claim every unchanged source fully reread by root now."
+            ]
+          }
+        }
+      ],
+      "declared_source_bindings": [
+        {
+          "verified_ref": "7f26c865cd76dcfa5f9adc560e96e0fbec01cb76",
+          "matched_repository_paths": [
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/if/author-v1/sources/stopped-nonbridge-information-batch22.md",
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/matching-and-growth/peer334-batch22-intake/sources/work/stopped-nonbridge-information-batch22.md",
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/quotient-and-source-payment/ra/history/sources/stopped-nonbridge-information-batch22.md",
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/quotient-and-source-payment/sfn/author/sources/stopped-nonbridge-information-batch22.md",
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/quotient-and-source-payment/sfn/review/author-packet/sources/stopped-nonbridge-information-batch22.md",
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/stopped-nonbridge-information-batch22.md"
+          ]
+        },
+        {
+          "checked_pinned_paths": [
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/if/author-v1/sources/stopped-nonbridge-information-batch22.md",
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/matching-and-growth/peer334-batch22-intake/sources/work/stopped-nonbridge-information-batch22.md",
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/quotient-and-source-payment/ra/history/sources/stopped-nonbridge-information-batch22.md",
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/quotient-and-source-payment/sfn/author/sources/stopped-nonbridge-information-batch22.md",
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/quotient-and-source-payment/sfn/review/author-packet/sources/stopped-nonbridge-information-batch22.md",
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/stopped-nonbridge-information-batch22.md"
+          ],
+          "ledger_verified_ref": "7f26c865cd76dcfa5f9adc560e96e0fbec01cb76"
+        },
+        {
+          "checked_pinned_paths": [
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/if/author-v1/sources/stopped-nonbridge-information-batch22.md",
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/matching-and-growth/peer334-batch22-intake/sources/work/stopped-nonbridge-information-batch22.md",
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/quotient-and-source-payment/ra/history/sources/stopped-nonbridge-information-batch22.md",
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/quotient-and-source-payment/sfn/author/sources/stopped-nonbridge-information-batch22.md",
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/quotient-and-source-payment/sfn/review/author-packet/sources/stopped-nonbridge-information-batch22.md",
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/stopped-nonbridge-information-batch22.md"
+          ]
+        }
+      ],
+      "at_current_intake": {
+        "ref": "a2987e7758971981e5e54d410fc81885e17b1cd6",
+        "matching_repository_paths": [
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/if/author-v1/sources/stopped-nonbridge-information-batch22.md",
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/core-occupation/kr/author/sources/N22.md",
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/core-occupation/kr/review/author/sources/N22.md",
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/history-clock/dh/author/sources/N22.md",
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/history-clock/dh/review/author-packet/sources/N22.md",
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/matching-and-growth/peer334-batch22-intake/sources/work/stopped-nonbridge-information-batch22.md",
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/quotient-and-source-payment/ra/history/sources/stopped-nonbridge-information-batch22.md",
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/quotient-and-source-payment/sfn/author/sources/stopped-nonbridge-information-batch22.md",
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/quotient-and-source-payment/sfn/review/author-packet/sources/stopped-nonbridge-information-batch22.md",
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/stopped-nonbridge-information-batch22.md"
+        ],
+        "scope": "Immutable current-tree identity binding only. All historical reading/publication scopes remain unchanged."
+      },
+      "adoption_boundary": "Only stated interfaces in the complete reviewed DRC/HSA mains. Source metadata or a reported PASS is not a fresh whole-source proof review. RCF is attribution/comparison-only at its explicitly partial main scope."
+    },
+    {
+      "labels": [
+        "DRC:AF-v2",
+        "HSA:AF-v2"
+      ],
+      "caches": [
+        "/workspace/scratch/8e5a123ef71e/next-batch-unmatched-source-affinity-v2.md"
+      ],
+      "bytes": 21698,
+      "LF": 284,
+      "CR": 0,
+      "git_blob": "54e3a1d2726f47e042ea330584c9ddbb4cfefb8c",
+      "sha256": "26736f4b3fcd97dd3253a33253084f508ae6e8b2af442facef16dc61a9f81ce9",
+      "reading_records": [
+        {
+          "proof": "DRC",
+          "reader_role": "author",
+          "ledger": "next-batch-double-root-source-hit-payment-v2-sources.json",
+          "scope": {
+            "actual_reading": "Complete v1 and exact one-byte v2 mapping read in prior RA review; fresh LF1–120 in preceding NC audit. Whole earlier affinity proof reused.",
+            "used_for": "Proper P/Q affinity chain and complete affinity finiteness."
+          }
+        },
+        {
+          "proof": "DRC",
+          "reader_role": "complete nonauthor reviewer",
+          "ledger": "review-next-batch-double-root-source-hit-payment-sources.json",
+          "scope": {
+            "reviewer_actual_reading": "Own upstream author manuscript; fresh LF103-167 in preceding JPA review, including AF10-15; earlier full authorship retained, no new independent AF vote."
+          }
+        },
+        {
+          "proof": "HSA",
+          "reader_role": "complete nonauthor reviewer",
+          "ledger": "review-next-batch-hit-source-anchor-payment-sources.json",
+          "scope": {
+            "preceding_DRC_reviewer_reading": "Own upstream author manuscript; fresh LF103-167 in preceding JPA review, including AF10-15; earlier full authorship retained, no new independent AF vote.",
+            "reviewer_actual_reading": "Unchanged input reused from the preceding complete DRC audit with exactly the reading range recorded below; no fresh full reading or extra review vote claimed in HSA.",
+            "identity_ref_of_inherited_ledger": "7f26c865cd76dcfa5f9adc560e96e0fbec01cb76"
+          }
+        },
+        {
+          "reader_role": "root",
+          "scope": {
+            "current": "No new complete upstream read or mathematical vote in B29. Complete current DRC/HSA proofs and reviews provide the adopted interface.",
+            "unchanged_prior_root_scope": [
+              "Inherited unchanged B27 root scope: Root previous full284-LF v1/v2 and exact one-byte format check, complete nonauthor AF review; inherited unchanged B26 proof."
+            ]
+          }
+        }
+      ],
+      "declared_source_bindings": [
+        {
+          "verified_ref": "7f26c865cd76dcfa5f9adc560e96e0fbec01cb76",
+          "matched_repository_paths": [
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/unmatched-source-affinity-batch26.md"
+          ]
+        },
+        {
+          "checked_pinned_paths": [
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/unmatched-source-affinity-batch26.md"
+          ],
+          "ledger_verified_ref": "7f26c865cd76dcfa5f9adc560e96e0fbec01cb76"
+        },
+        {
+          "checked_pinned_paths": [
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/unmatched-source-affinity-batch26.md"
+          ]
+        }
+      ],
+      "at_current_intake": {
+        "ref": "a2987e7758971981e5e54d410fc81885e17b1cd6",
+        "matching_repository_paths": [
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/core-occupation/peer334-335-intake/sources/peer334/unmatched-source-affinity-batch26.md",
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/unmatched-source-affinity-batch26.md"
+        ],
+        "scope": "Immutable current-tree identity binding only. All historical reading/publication scopes remain unchanged."
+      },
+      "adoption_boundary": "Only stated interfaces in the complete reviewed DRC/HSA mains. Source metadata or a reported PASS is not a fresh whole-source proof review. RCF is attribution/comparison-only at its explicitly partial main scope."
+    },
+    {
+      "labels": [
+        "DRC:critical-rooted-exhaustion",
+        "HSA:critical-rooted-exhaustion",
+        "critical scope memo:critical-rooted"
+      ],
+      "caches": [
+        "/workspace/scratch/8e5a123ef71e/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-rooted-exhaustion.md"
+      ],
+      "bytes": 19603,
+      "LF": 188,
+      "CR": 0,
+      "git_blob": "80f1efb1dfe6736699dc7748a88baeee593bdf58",
+      "sha256": "cb155da3998c6a3e50f5e17fbcbfa2f643a273e580240ce64a0e8b829ecbb8fe",
+      "reading_records": [
+        {
+          "proof": "DRC",
+          "reader_role": "author",
+          "ledger": "next-batch-double-root-source-hit-payment-v2-sources.json",
+          "scope": {
+            "actual_reading": "Fresh complete 188 LF read for DRC, then complete read back before freeze. No whole ADS-paper fresh audit.",
+            "used_for": "Sections 1–4: two-free-vacuum critical nonpercolation through stated ADS input, local parity/multiplicity law, bounded finite-source tilt and countable complete-rooted-data TV."
+          }
+        },
+        {
+          "proof": "DRC",
+          "reader_role": "complete nonauthor reviewer",
+          "ledger": "review-next-batch-double-root-source-hit-payment-sources.json",
+          "scope": {
+            "reviewer_actual_reading": "Fresh complete LF1-188 in DRC review, including critical two-free-current input, local parity/multiplicity laws, finite-source support finiteness and countable rooted-data TV. ADS paper not newly whole-paper reviewed; old checker neither read nor run."
+          }
+        },
+        {
+          "proof": "HSA",
+          "reader_role": "complete nonauthor reviewer",
+          "ledger": "review-next-batch-hit-source-anchor-payment-sources.json",
+          "scope": {
+            "preceding_DRC_reviewer_reading": "Fresh complete LF1-188 in DRC review, including critical two-free-current input, local parity/multiplicity laws, finite-source support finiteness and countable rooted-data TV. ADS paper not newly whole-paper reviewed; old checker neither read nor run.",
+            "reviewer_actual_reading": "Unchanged input reused from the preceding complete DRC audit with exactly the reading range recorded below; no fresh full reading or extra review vote claimed in HSA.",
+            "identity_ref_of_inherited_ledger": "7f26c865cd76dcfa5f9adc560e96e0fbec01cb76"
+          }
+        },
+        {
+          "proof": "critical scope memo",
+          "reader_role": "memo author",
+          "ledger": "drc-critical-source-scope-memo-sources.json",
+          "scope": {
+            "actual_reading": "Fresh complete LF1-188; all sections/formulas and Theorem 1. No checker or unavailable data read/run."
+          }
+        },
+        {
+          "reader_role": "root",
+          "scope": "Fresh complete critical-rooted-exhaustion LF1-188 in B29 integration. Prior checker results read as prose only, not executed or independently certified."
+        }
+      ],
+      "declared_source_bindings": [
+        {
+          "verified_ref": "7f26c865cd76dcfa5f9adc560e96e0fbec01cb76",
+          "matched_repository_paths": [
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-rooted-exhaustion.md"
+          ]
+        },
+        {
+          "checked_pinned_paths": [
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-rooted-exhaustion.md"
+          ],
+          "ledger_verified_ref": "7f26c865cd76dcfa5f9adc560e96e0fbec01cb76"
+        },
+        {
+          "checked_pinned_paths": [
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-rooted-exhaustion.md"
+          ]
+        },
+        {
+          "verified_ref": "c7096116896b587e2d19d4882a231cc704618627",
+          "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-rooted-exhaustion.md"
+        }
+      ],
+      "at_current_intake": {
+        "ref": "a2987e7758971981e5e54d410fc81885e17b1cd6",
+        "matching_repository_paths": [
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-rooted-exhaustion.md"
+        ],
+        "scope": "Immutable current-tree identity binding only. All historical reading/publication scopes remain unchanged."
+      },
+      "adoption_boundary": "Only stated interfaces in the complete reviewed DRC/HSA mains. Source metadata or a reported PASS is not a fresh whole-source proof review. RCF is attribution/comparison-only at its explicitly partial main scope."
+    },
+    {
+      "labels": [
+        "DRC:RA",
+        "HSA:RA"
+      ],
+      "caches": [
+        "/workspace/scratch/8e5a123ef71e/next-batch-retained-unmatched-affinity.md"
+      ],
+      "bytes": 17549,
+      "LF": 272,
+      "CR": 0,
+      "git_blob": "9a6bbbd8666e76a667a86a728da1047ebe5282b5",
+      "sha256": "a81801bd60b66d22b83eceaa02b2fcb5a231a07039878574ccc01299bd215379",
+      "reading_records": [
+        {
+          "proof": "DRC",
+          "reader_role": "author",
+          "ledger": "next-batch-double-root-source-hit-payment-v2-sources.json",
+          "scope": {
+            "actual_reading": "Complete 272 LF read and independently audited previously, then full reread in NC/RT continuation; exact unchanged input reused.",
+            "used_for": "Original retained common stop, all flags/last overshoot, same-H affinity lower and constants."
+          }
+        },
+        {
+          "proof": "DRC",
+          "reader_role": "complete nonauthor reviewer",
+          "ledger": "review-next-batch-double-root-source-hit-payment-sources.json",
+          "scope": {
+            "reviewer_actual_reading": "Own upstream author manuscript; fresh complete LF1-272 in DRC review, all flags, last overshoot, total affinity lower and constants. No independent vote on RA."
+          }
+        },
+        {
+          "proof": "HSA",
+          "reader_role": "complete nonauthor reviewer",
+          "ledger": "review-next-batch-hit-source-anchor-payment-sources.json",
+          "scope": {
+            "preceding_DRC_reviewer_reading": "Own upstream author manuscript; fresh complete LF1-272 in DRC review, all flags, last overshoot, total affinity lower and constants. No independent vote on RA.",
+            "reviewer_actual_reading": "Fresh LF1-90 in HSA; full own author reading and fresh full DRC-audit reread retained. Upstream authorship not counted as independent review.",
+            "identity_ref_of_inherited_ledger": "7f26c865cd76dcfa5f9adc560e96e0fbec01cb76"
+          }
+        },
+        {
+          "reader_role": "root",
+          "scope": {
+            "current": "No new complete upstream read or mathematical vote in B29. Complete current DRC/HSA proofs and reviews provide the adopted interface.",
+            "unchanged_prior_root_scope": [
+              "Inherited unchanged B27 root scope: Root complete272-LF main and266-LF scale review read in B26; inherited in BT/TC/RT/NC integration."
+            ]
+          }
+        }
+      ],
+      "declared_source_bindings": [
+        {
+          "verified_ref": "7f26c865cd76dcfa5f9adc560e96e0fbec01cb76",
+          "matched_repository_paths": [
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/retained-unmatched-affinity-batch26.md"
+          ]
+        },
+        {
+          "checked_pinned_paths": [
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/retained-unmatched-affinity-batch26.md"
+          ],
+          "ledger_verified_ref": "7f26c865cd76dcfa5f9adc560e96e0fbec01cb76"
+        },
+        {
+          "checked_pinned_paths": [
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/retained-unmatched-affinity-batch26.md"
+          ]
+        }
+      ],
+      "at_current_intake": {
+        "ref": "a2987e7758971981e5e54d410fc81885e17b1cd6",
+        "matching_repository_paths": [
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/core-occupation/peer334-335-intake/sources/peer334/retained-unmatched-affinity-batch26.md",
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/retained-unmatched-affinity-batch26.md"
+        ],
+        "scope": "Immutable current-tree identity binding only. All historical reading/publication scopes remain unchanged."
+      },
+      "adoption_boundary": "Only stated interfaces in the complete reviewed DRC/HSA mains. Source metadata or a reported PASS is not a fresh whole-source proof review. RCF is attribution/comparison-only at its explicitly partial main scope."
+    },
+    {
+      "labels": [
+        "DRC:HG",
+        "HSA:HG"
+      ],
+      "caches": [
+        "/workspace/scratch/8e5a123ef71e/native-next-peer331-p28-HG.md"
+      ],
+      "bytes": 22287,
+      "LF": 534,
+      "CR": 0,
+      "git_blob": "e7c8dd1d54f662859b484a0c81d77db00bc7a813",
+      "sha256": "244287ab76a3dd4840fbd7e79225af827cfe029bb85e046d41090518cd7c8f1f",
+      "reading_records": [
+        {
+          "proof": "DRC",
+          "reader_role": "author",
+          "ledger": "next-batch-double-root-source-hit-payment-v2-sources.json",
+          "scope": {
+            "actual_reading": "Complete main previously read; fresh LF1–230 and 470–507 in preceding NC/RT work.",
+            "used_for": "Original proper second-colour likelihood and its single complete 2l affinity account."
+          }
+        },
+        {
+          "proof": "DRC",
+          "reader_role": "complete nonauthor reviewer",
+          "ledger": "review-next-batch-double-root-source-hit-payment-sources.json",
+          "scope": {
+            "reviewer_actual_reading": "Earlier complete 534 LF author-input read for AF/RA; fresh LF1-250 in DRC review, covering proper second-colour law and entire HG14 budget. Unchanged main reused at full earlier scope."
+          }
+        },
+        {
+          "proof": "HSA",
+          "reader_role": "complete nonauthor reviewer",
+          "ledger": "review-next-batch-hit-source-anchor-payment-sources.json",
+          "scope": {
+            "preceding_DRC_reviewer_reading": "Earlier complete 534 LF author-input read for AF/RA; fresh LF1-250 in DRC review, covering proper second-colour law and entire HG14 budget. Unchanged main reused at full earlier scope.",
+            "reviewer_actual_reading": "Unchanged input reused from the preceding complete DRC audit with exactly the reading range recorded below; no fresh full reading or extra review vote claimed in HSA.",
+            "identity_ref_of_inherited_ledger": "7f26c865cd76dcfa5f9adc560e96e0fbec01cb76"
+          }
+        },
+        {
+          "reader_role": "root",
+          "scope": "Current DRC/HSA proofs and complete independent reviews read, with their precise author/reviewer source fields; no new complete upstream main/review read by root is claimed."
+        }
+      ],
+      "declared_source_bindings": [
+        {
+          "verified_ref": "7f26c865cd76dcfa5f9adc560e96e0fbec01cb76",
+          "matched_repository_paths": [
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-second-color-hellinger-budget.md"
+          ]
+        },
+        {
+          "checked_pinned_paths": [
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-second-color-hellinger-budget.md"
+          ],
+          "ledger_verified_ref": "7f26c865cd76dcfa5f9adc560e96e0fbec01cb76"
+        },
+        {
+          "checked_pinned_paths": [
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-second-color-hellinger-budget.md"
+          ]
+        }
+      ],
+      "at_current_intake": {
+        "ref": "a2987e7758971981e5e54d410fc81885e17b1cd6",
+        "matching_repository_paths": [
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-second-color-hellinger-budget.md"
+        ],
+        "scope": "Immutable current-tree identity binding only. All historical reading/publication scopes remain unchanged."
+      },
+      "adoption_boundary": "Only stated interfaces in the complete reviewed DRC/HSA mains. Source metadata or a reported PASS is not a fresh whole-source proof review. RCF is attribution/comparison-only at its explicitly partial main scope."
+    },
+    {
+      "labels": [
+        "DRC:HG-review",
+        "HSA:HG-review"
+      ],
+      "caches": [
+        "/workspace/scratch/8e5a123ef71e/native-next-peer331-p28-review.md"
+      ],
+      "bytes": 47425,
+      "LF": 265,
+      "CR": 0,
+      "git_blob": "6b7ca927b25bf61ca461c37290d848c1c580fe32",
+      "sha256": "e15ba6c00d35fde76708b6352768965e7da6676c74fc8c41958598cb90fba5a0",
+      "reading_records": [
+        {
+          "proof": "DRC",
+          "reader_role": "author",
+          "ledger": "next-batch-double-root-source-hit-payment-v2-sources.json",
+          "scope": {
+            "actual_reading": "Complete HG-related LF180–265 read in previous continuation; unrelated earlier report portions not claimed fully read.",
+            "used_for": "Existing nonauthor review of the adopted HG section only."
+          }
+        },
+        {
+          "proof": "DRC",
+          "reader_role": "complete nonauthor reviewer",
+          "ledger": "review-next-batch-double-root-source-hit-payment-sources.json",
+          "scope": {
+            "reviewer_actual_reading": "Complete relevant LF180-265 read in earlier AF/RA work; reused unchanged. Unrelated earlier sections not claimed read here."
+          }
+        },
+        {
+          "proof": "HSA",
+          "reader_role": "complete nonauthor reviewer",
+          "ledger": "review-next-batch-hit-source-anchor-payment-sources.json",
+          "scope": {
+            "preceding_DRC_reviewer_reading": "Complete relevant LF180-265 read in earlier AF/RA work; reused unchanged. Unrelated earlier sections not claimed read here.",
+            "reviewer_actual_reading": "Unchanged input reused from the preceding complete DRC audit with exactly the reading range recorded below; no fresh full reading or extra review vote claimed in HSA.",
+            "identity_ref_of_inherited_ledger": "7f26c865cd76dcfa5f9adc560e96e0fbec01cb76"
+          }
+        },
+        {
+          "reader_role": "root",
+          "scope": "Current DRC/HSA proofs and complete independent reviews read, with their precise author/reviewer source fields; no new complete upstream main/review read by root is claimed."
+        }
+      ],
+      "declared_source_bindings": [
+        {
+          "verified_ref": "7f26c865cd76dcfa5f9adc560e96e0fbec01cb76",
+          "matched_repository_paths": [
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p28-query-information-payments.md"
+          ]
+        },
+        {
+          "checked_pinned_paths": [
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p28-query-information-payments.md"
+          ],
+          "ledger_verified_ref": "7f26c865cd76dcfa5f9adc560e96e0fbec01cb76"
+        },
+        {
+          "checked_pinned_paths": [
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p28-query-information-payments.md"
+          ]
+        }
+      ],
+      "at_current_intake": {
+        "ref": "a2987e7758971981e5e54d410fc81885e17b1cd6",
+        "matching_repository_paths": [
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p28-query-information-payments.md"
+        ],
+        "scope": "Immutable current-tree identity binding only. All historical reading/publication scopes remain unchanged."
+      },
+      "adoption_boundary": "Only stated interfaces in the complete reviewed DRC/HSA mains. Source metadata or a reported PASS is not a fresh whole-source proof review. RCF is attribution/comparison-only at its explicitly partial main scope."
+    },
+    {
+      "labels": [
+        "DRC:BT",
+        "HSA:BT"
+      ],
+      "caches": [
+        "/workspace/scratch/8e5a123ef71e/next-batch-relative-two-port-affinity.md"
+      ],
+      "bytes": 25080,
+      "LF": 253,
+      "CR": 0,
+      "git_blob": "dd5f7a7b8bbc05138cc5277aae07a08d3b91ca61",
+      "sha256": "a941533088e684dfe554f5c204eb079b42b0dcab2e3acebb769c510c31e472bd",
+      "reading_records": [
+        {
+          "proof": "DRC",
+          "reader_role": "author",
+          "ledger": "next-batch-double-root-source-hit-payment-v2-sources.json",
+          "scope": {
+            "actual_reading": "Complete 253 LF previously read; Section 4 LF120–177 freshly read for DRC, including BT13–18.",
+            "used_for": "Once-counted HG/EA/relative-two-port certificate union and weighted second-colour payment K_t=4t^-3."
+          }
+        },
+        {
+          "proof": "DRC",
+          "reader_role": "complete nonauthor reviewer",
+          "ledger": "review-next-batch-double-root-source-hit-payment-sources.json",
+          "scope": {
+            "reviewer_actual_reading": "Own upstream author manuscript; earlier complete derivation and fresh LF120-180 in DRC review, all BT13-18 union and lower interfaces. No independent vote on BT."
+          }
+        },
+        {
+          "proof": "HSA",
+          "reader_role": "complete nonauthor reviewer",
+          "ledger": "review-next-batch-hit-source-anchor-payment-sources.json",
+          "scope": {
+            "preceding_DRC_reviewer_reading": "Own upstream author manuscript; earlier complete derivation and fresh LF120-180 in DRC review, all BT13-18 union and lower interfaces. No independent vote on BT.",
+            "reviewer_actual_reading": "Unchanged input reused from the preceding complete DRC audit with exactly the reading range recorded below; no fresh full reading or extra review vote claimed in HSA.",
+            "identity_ref_of_inherited_ledger": "7f26c865cd76dcfa5f9adc560e96e0fbec01cb76"
+          }
+        },
+        {
+          "reader_role": "root",
+          "scope": "Current DRC/HSA proofs and complete independent reviews read, with their precise author/reviewer source fields; no new complete upstream main/review read by root is claimed."
+        }
+      ],
+      "declared_source_bindings": [
+        {
+          "publication_scope": "Exact local frozen identity; publication is not inferred from this pinned intake tree."
+        },
+        {
+          "checked_pinned_paths": [],
+          "ledger_verified_ref": "7f26c865cd76dcfa5f9adc560e96e0fbec01cb76"
+        },
+        {
+          "checked_pinned_paths": []
+        }
+      ],
+      "at_current_intake": {
+        "ref": "a2987e7758971981e5e54d410fc81885e17b1cd6",
+        "matching_repository_paths": [
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/relative-two-port-affinity-batch27.md"
+        ],
+        "scope": "Immutable current-tree identity binding only. All historical reading/publication scopes remain unchanged."
+      },
+      "adoption_boundary": "Only stated interfaces in the complete reviewed DRC/HSA mains. Source metadata or a reported PASS is not a fresh whole-source proof review. RCF is attribution/comparison-only at its explicitly partial main scope."
+    },
+    {
+      "labels": [
+        "DRC:BT-review",
+        "HSA:BT-review"
+      ],
+      "caches": [
+        "/workspace/scratch/8e5a123ef71e/review-next-batch-relative-two-port-affinity.md"
+      ],
+      "bytes": 15796,
+      "LF": 122,
+      "CR": 0,
+      "git_blob": "900f05796c9712262d293b728d6401a97b592ab6",
+      "sha256": "6c6d440fd9226d90542fdd3131fd66afe11e8601da69d959589c8e42ccf27b0c",
+      "reading_records": [
+        {
+          "proof": "DRC",
+          "reader_role": "author",
+          "ledger": "next-batch-double-root-source-hit-payment-v2-sources.json",
+          "scope": {
+            "actual_reading": "Identity and root nonauthor PASS received; full review has not been personally read in this continuation.",
+            "used_for": "Review status context only, not substituted for reading BT main or adopted as a new proof premise."
+          }
+        },
+        {
+          "proof": "DRC",
+          "reader_role": "complete nonauthor reviewer",
+          "ledger": "review-next-batch-double-root-source-hit-payment-sources.json",
+          "scope": {
+            "reviewer_actual_reading": "Identity checked only in this DRC review; received existing root independent PASS. Not claimed freshly read in full or counted as a new proof review."
+          }
+        },
+        {
+          "proof": "HSA",
+          "reader_role": "complete nonauthor reviewer",
+          "ledger": "review-next-batch-hit-source-anchor-payment-sources.json",
+          "scope": {
+            "preceding_DRC_reviewer_reading": "Identity checked only in this DRC review; received existing root independent PASS. Not claimed freshly read in full or counted as a new proof review.",
+            "reviewer_actual_reading": "Unchanged input reused from the preceding complete DRC audit with exactly the reading range recorded below; no fresh full reading or extra review vote claimed in HSA.",
+            "identity_ref_of_inherited_ledger": "7f26c865cd76dcfa5f9adc560e96e0fbec01cb76"
+          }
+        },
+        {
+          "reader_role": "root",
+          "scope": "Current DRC/HSA proofs and complete independent reviews read, with their precise author/reviewer source fields; no new complete upstream main/review read by root is claimed."
+        }
+      ],
+      "declared_source_bindings": [
+        {
+          "publication_scope": "Exact local frozen identity; publication is not inferred from this pinned intake tree."
+        },
+        {
+          "checked_pinned_paths": [],
+          "ledger_verified_ref": "7f26c865cd76dcfa5f9adc560e96e0fbec01cb76"
+        },
+        {
+          "checked_pinned_paths": []
+        }
+      ],
+      "at_current_intake": {
+        "ref": "a2987e7758971981e5e54d410fc81885e17b1cd6",
+        "matching_repository_paths": [
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-relative-two-port-affinity-batch27.md"
+        ],
+        "scope": "Immutable current-tree identity binding only. All historical reading/publication scopes remain unchanged."
+      },
+      "adoption_boundary": "Only stated interfaces in the complete reviewed DRC/HSA mains. Source metadata or a reported PASS is not a fresh whole-source proof review. RCF is attribution/comparison-only at its explicitly partial main scope."
+    },
+    {
+      "labels": [
+        "DRC:TC-v2",
+        "HSA:TC-v2"
+      ],
+      "caches": [
+        "/workspace/scratch/8e5a123ef71e/next-batch-target-complement-clock-v2.md"
+      ],
+      "bytes": 23616,
+      "LF": 251,
+      "CR": 0,
+      "git_blob": "e5820c34fc4fc4f50eab9056f426e81c62d638fc",
+      "sha256": "ed7883d6946ffce5532960f76a45f29642fdb9e82c7c84c8c4ce38067a057528",
+      "reading_records": [
+        {
+          "proof": "DRC",
+          "reader_role": "author",
+          "ledger": "next-batch-double-root-source-hit-payment-v2-sources.json",
+          "scope": {
+            "actual_reading": "Own author manuscript, previously full read and minimal domain edit verified. This is an author input, not self-review.",
+            "used_for": "Whole-component/genuine-one-vertex target-complement union, weighted affinity coefficient c M b_* with 0<b_*<=1."
+          }
+        },
+        {
+          "proof": "DRC",
+          "reader_role": "complete nonauthor reviewer",
+          "ledger": "review-next-batch-double-root-source-hit-payment-sources.json",
+          "scope": {
+            "reviewer_actual_reading": "Fresh complete LF1-251 in DRC review. An aggregate display truncated part of the beginning; dedicated LF1-115 reread recovered it. Kernel interchange and union coefficient reconstructed; no new review vote for TC."
+          }
+        },
+        {
+          "proof": "HSA",
+          "reader_role": "complete nonauthor reviewer",
+          "ledger": "review-next-batch-hit-source-anchor-payment-sources.json",
+          "scope": {
+            "preceding_DRC_reviewer_reading": "Fresh complete LF1-251 in DRC review. An aggregate display truncated part of the beginning; dedicated LF1-115 reread recovered it. Kernel interchange and union coefficient reconstructed; no new review vote for TC.",
+            "reviewer_actual_reading": "Unchanged input reused from the preceding complete DRC audit with exactly the reading range recorded below; no fresh full reading or extra review vote claimed in HSA.",
+            "identity_ref_of_inherited_ledger": "7f26c865cd76dcfa5f9adc560e96e0fbec01cb76"
+          }
+        },
+        {
+          "reader_role": "root",
+          "scope": "Current DRC/HSA proofs and complete independent reviews read, with their precise author/reviewer source fields; no new complete upstream main/review read by root is claimed."
+        }
+      ],
+      "declared_source_bindings": [
+        {
+          "publication_scope": "Exact local frozen identity; publication is not inferred from this pinned intake tree."
+        },
+        {
+          "checked_pinned_paths": [],
+          "ledger_verified_ref": "7f26c865cd76dcfa5f9adc560e96e0fbec01cb76"
+        },
+        {
+          "checked_pinned_paths": []
+        }
+      ],
+      "at_current_intake": {
+        "ref": "a2987e7758971981e5e54d410fc81885e17b1cd6",
+        "matching_repository_paths": [
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/target-complement-clock-batch27.md"
+        ],
+        "scope": "Immutable current-tree identity binding only. All historical reading/publication scopes remain unchanged."
+      },
+      "adoption_boundary": "Only stated interfaces in the complete reviewed DRC/HSA mains. Source metadata or a reported PASS is not a fresh whole-source proof review. RCF is attribution/comparison-only at its explicitly partial main scope."
+    },
+    {
+      "labels": [
+        "DRC:TC-full-v1-review",
+        "HSA:TC-full-v1-review"
+      ],
+      "caches": [
+        "/workspace/scratch/8e5a123ef71e/review-next-batch-target-complement-clock-v1.md"
+      ],
+      "bytes": 26614,
+      "LF": 170,
+      "CR": 0,
+      "git_blob": "de80c2f5481dd90e53e9d7079afba6197d1cdaec",
+      "sha256": "7f9f4715ed481f4e2417edc91547b16e89f5cd86dacce3541e7c9a7b60c9a174",
+      "reading_records": [
+        {
+          "proof": "DRC",
+          "reader_role": "author",
+          "ledger": "next-batch-double-root-source-hit-payment-v2-sources.json",
+          "scope": {
+            "actual_reading": "Received exact independent complete PASS; no new full read of that review claimed here.",
+            "used_for": "Independent-review status of own predecessor only."
+          }
+        },
+        {
+          "proof": "DRC",
+          "reader_role": "complete nonauthor reviewer",
+          "ledger": "review-next-batch-double-root-source-hit-payment-sources.json",
+          "scope": {
+            "reviewer_actual_reading": "Fresh complete LF1-170 in DRC review. Existing independent TC proof audit adopted as source status, not duplicated."
+          }
+        },
+        {
+          "proof": "HSA",
+          "reader_role": "complete nonauthor reviewer",
+          "ledger": "review-next-batch-hit-source-anchor-payment-sources.json",
+          "scope": {
+            "preceding_DRC_reviewer_reading": "Fresh complete LF1-170 in DRC review. Existing independent TC proof audit adopted as source status, not duplicated.",
+            "reviewer_actual_reading": "Unchanged input reused from the preceding complete DRC audit with exactly the reading range recorded below; no fresh full reading or extra review vote claimed in HSA.",
+            "identity_ref_of_inherited_ledger": "7f26c865cd76dcfa5f9adc560e96e0fbec01cb76"
+          }
+        },
+        {
+          "reader_role": "root",
+          "scope": "Current DRC/HSA proofs and complete independent reviews read, with their precise author/reviewer source fields; no new complete upstream main/review read by root is claimed."
+        }
+      ],
+      "declared_source_bindings": [
+        {
+          "publication_scope": "Exact local frozen identity; publication is not inferred from this pinned intake tree."
+        },
+        {
+          "checked_pinned_paths": [],
+          "ledger_verified_ref": "7f26c865cd76dcfa5f9adc560e96e0fbec01cb76"
+        },
+        {
+          "checked_pinned_paths": []
+        }
+      ],
+      "at_current_intake": {
+        "ref": "a2987e7758971981e5e54d410fc81885e17b1cd6",
+        "matching_repository_paths": [
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-target-complement-clock-batch27.md"
+        ],
+        "scope": "Immutable current-tree identity binding only. All historical reading/publication scopes remain unchanged."
+      },
+      "adoption_boundary": "Only stated interfaces in the complete reviewed DRC/HSA mains. Source metadata or a reported PASS is not a fresh whole-source proof review. RCF is attribution/comparison-only at its explicitly partial main scope."
+    },
+    {
+      "labels": [
+        "DRC:TC-v2-domain-review",
+        "HSA:TC-v2-domain-review"
+      ],
+      "caches": [
+        "/workspace/scratch/8e5a123ef71e/review-target-complement-clock-v2-domain-addendum.md"
+      ],
+      "bytes": 8838,
+      "LF": 56,
+      "CR": 0,
+      "git_blob": "cfdd96421ffe25270d68e4a07879c7f80546093f",
+      "sha256": "9776ebbbbf006994b375839082a5539457ca02df797b9e617fa7affb33f4eeed",
+      "reading_records": [
+        {
+          "proof": "DRC",
+          "reader_role": "author",
+          "ledger": "next-batch-double-root-source-hit-payment-v2-sources.json",
+          "scope": {
+            "actual_reading": "Received exact independent supplemental PASS and domain scope; no fresh whole-review read claimed here.",
+            "used_for": "Status of corrected positive bounded b_* domain, not a second full review vote."
+          }
+        },
+        {
+          "proof": "DRC",
+          "reader_role": "complete nonauthor reviewer",
+          "ledger": "review-next-batch-double-root-source-hit-payment-sources.json",
+          "scope": {
+            "reviewer_actual_reading": "Fresh complete LF1-56 in DRC review, including precise domain correction and actual v1/v2 reading record."
+          }
+        },
+        {
+          "proof": "HSA",
+          "reader_role": "complete nonauthor reviewer",
+          "ledger": "review-next-batch-hit-source-anchor-payment-sources.json",
+          "scope": {
+            "preceding_DRC_reviewer_reading": "Fresh complete LF1-56 in DRC review, including precise domain correction and actual v1/v2 reading record.",
+            "reviewer_actual_reading": "Unchanged input reused from the preceding complete DRC audit with exactly the reading range recorded below; no fresh full reading or extra review vote claimed in HSA.",
+            "identity_ref_of_inherited_ledger": "7f26c865cd76dcfa5f9adc560e96e0fbec01cb76"
+          }
+        },
+        {
+          "reader_role": "root",
+          "scope": "Current DRC/HSA proofs and complete independent reviews read, with their precise author/reviewer source fields; no new complete upstream main/review read by root is claimed."
+        }
+      ],
+      "declared_source_bindings": [
+        {
+          "publication_scope": "Exact local frozen identity; publication is not inferred from this pinned intake tree."
+        },
+        {
+          "checked_pinned_paths": [],
+          "ledger_verified_ref": "7f26c865cd76dcfa5f9adc560e96e0fbec01cb76"
+        },
+        {
+          "checked_pinned_paths": []
+        }
+      ],
+      "at_current_intake": {
+        "ref": "a2987e7758971981e5e54d410fc81885e17b1cd6",
+        "matching_repository_paths": [
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-target-complement-clock-domain-batch27.md"
+        ],
+        "scope": "Immutable current-tree identity binding only. All historical reading/publication scopes remain unchanged."
+      },
+      "adoption_boundary": "Only stated interfaces in the complete reviewed DRC/HSA mains. Source metadata or a reported PASS is not a fresh whole-source proof review. RCF is attribution/comparison-only at its explicitly partial main scope."
+    },
+    {
+      "labels": [
+        "DRC:JPA"
+      ],
+      "caches": [
+        "/workspace/scratch/8e5a123ef71e/next-batch-joint-prefix-affinity-amplitude.md"
+      ],
+      "bytes": 24325,
+      "LF": 330,
+      "CR": 0,
+      "git_blob": "43d2fbb988a6fea33e01db1363fc5d45d3982687",
+      "sha256": "c6b39e318d59ef324d5057490459b65d07103692eecc9c11d64125a54d919f4f",
+      "reading_records": [
+        {
+          "proof": "DRC",
+          "reader_role": "author",
+          "ledger": "next-batch-double-root-source-hit-payment-v2-sources.json",
+          "scope": {
+            "actual_reading": "Own complete author derivation, frozen and unchanged; whole main read in predecessor.",
+            "used_for": "Exact original marked-prefix law and normalization ancestry; DRC does not change its bytes."
+          }
+        },
+        {
+          "proof": "DRC",
+          "reader_role": "complete nonauthor reviewer",
+          "ledger": "review-next-batch-double-root-source-hit-payment-sources.json",
+          "scope": {
+            "reviewer_actual_reading": "Complete LF1-330 independent review by this reviewer immediately preceding DRC; exact frozen main reused, no new JPA review vote."
+          }
+        },
+        {
+          "reader_role": "root",
+          "scope": "Complete330-LF JPA main read in B28 integration; unchanged published object reused, not newly whole-read here."
+        }
+      ],
+      "declared_source_bindings": [
+        {
+          "publication_scope": "Exact local frozen identity; publication is not inferred from this pinned intake tree."
+        },
+        {
+          "checked_pinned_paths": [],
+          "ledger_verified_ref": "7f26c865cd76dcfa5f9adc560e96e0fbec01cb76"
+        }
+      ],
+      "at_current_intake": {
+        "ref": "a2987e7758971981e5e54d410fc81885e17b1cd6",
+        "matching_repository_paths": [
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/joint-prefix-affinity-amplitude-batch28.md"
+        ],
+        "scope": "Immutable current-tree identity binding only. All historical reading/publication scopes remain unchanged."
+      },
+      "adoption_boundary": "Only stated interfaces in the complete reviewed DRC/HSA mains. Source metadata or a reported PASS is not a fresh whole-source proof review. RCF is attribution/comparison-only at its explicitly partial main scope."
+    },
+    {
+      "labels": [
+        "DRC:JPA-ledger"
+      ],
+      "caches": [
+        "/workspace/scratch/8e5a123ef71e/next-batch-joint-prefix-affinity-amplitude-sources.json"
+      ],
+      "bytes": 15015,
+      "LF": 225,
+      "CR": 0,
+      "git_blob": "5d75698406404b404372260f53a05f3a942ac507",
+      "sha256": "5ab5244ca24cfcbfba355d431b7042b17786fd5d0a4345dbdd92c24cdbf53547",
+      "reading_records": [
+        {
+          "proof": "DRC",
+          "reader_role": "author",
+          "ledger": "next-batch-double-root-source-hit-payment-v2-sources.json",
+          "scope": {
+            "actual_reading": "Complete 225 LF read back during DRC ledger preparation.",
+            "used_for": "Precise prior source reading and immutable predecessor identity."
+          }
+        },
+        {
+          "proof": "DRC",
+          "reader_role": "complete nonauthor reviewer",
+          "ledger": "review-next-batch-double-root-source-hit-payment-sources.json",
+          "scope": {
+            "reviewer_actual_reading": "Complete LF1-225 read in preceding JPA independent review, unchanged identities checked here."
+          }
+        },
+        {
+          "reader_role": "root",
+          "scope": "Complete225-LF JPA author ledger read in B28 integration; unchanged source identity/declared scopes reused."
+        }
+      ],
+      "declared_source_bindings": [
+        {
+          "publication_scope": "Exact local frozen identity; publication is not inferred from this pinned intake tree."
+        },
+        {
+          "checked_pinned_paths": [],
+          "ledger_verified_ref": "7f26c865cd76dcfa5f9adc560e96e0fbec01cb76"
+        }
+      ],
+      "at_current_intake": {
+        "ref": "a2987e7758971981e5e54d410fc81885e17b1cd6",
+        "matching_repository_paths": [
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/joint-prefix-affinity-amplitude-sources-batch28.json"
+        ],
+        "scope": "Immutable current-tree identity binding only. All historical reading/publication scopes remain unchanged."
+      },
+      "adoption_boundary": "Only stated interfaces in the complete reviewed DRC/HSA mains. Source metadata or a reported PASS is not a fresh whole-source proof review. RCF is attribution/comparison-only at its explicitly partial main scope."
+    },
+    {
+      "labels": [
+        "DRC:JPA-review"
+      ],
+      "caches": [
+        "/workspace/scratch/8e5a123ef71e/review-next-batch-joint-prefix-affinity-amplitude.md"
+      ],
+      "bytes": 24858,
+      "LF": 227,
+      "CR": 0,
+      "git_blob": "2f9dca2044a9835a64267b0e43679f58c19e810b",
+      "sha256": "b21fd4a9dcdd9534e8d8acf93c9608759cb1477c243556390bd91b5fc9dbbcd3",
+      "reading_records": [
+        {
+          "proof": "DRC",
+          "reader_role": "author",
+          "ledger": "next-batch-double-root-source-hit-payment-v2-sources.json",
+          "scope": {
+            "actual_reading": "Native complete nonauthor PASS and exact freeze received; review body not personally read in this continuation.",
+            "used_for": "Predecessor review-status context only; native supplied no DRC formation input."
+          }
+        },
+        {
+          "proof": "DRC",
+          "reader_role": "complete nonauthor reviewer",
+          "ledger": "review-next-batch-double-root-source-hit-payment-sources.json",
+          "scope": {
+            "reviewer_actual_reading": "Own frozen complete independent review, identity checked unchanged; not a proof source for DRC new geometry or a second JPA vote."
+          }
+        },
+        {
+          "reader_role": "root",
+          "scope": "Complete227-LF native JPA review read in B28 integration; unchanged published review reused."
+        }
+      ],
+      "declared_source_bindings": [
+        {
+          "publication_scope": "Exact local frozen identity; publication is not inferred from this pinned intake tree."
+        },
+        {
+          "checked_pinned_paths": [],
+          "ledger_verified_ref": "7f26c865cd76dcfa5f9adc560e96e0fbec01cb76"
+        }
+      ],
+      "at_current_intake": {
+        "ref": "a2987e7758971981e5e54d410fc81885e17b1cd6",
+        "matching_repository_paths": [
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-joint-prefix-affinity-amplitude-batch28.md"
+        ],
+        "scope": "Immutable current-tree identity binding only. All historical reading/publication scopes remain unchanged."
+      },
+      "adoption_boundary": "Only stated interfaces in the complete reviewed DRC/HSA mains. Source metadata or a reported PASS is not a fresh whole-source proof review. RCF is attribution/comparison-only at its explicitly partial main scope."
+    },
+    {
+      "labels": [
+        "HSA:DRC-v2",
+        "critical scope memo:DRC-v2"
+      ],
+      "caches": [
+        "/workspace/scratch/8e5a123ef71e/next-batch-double-root-source-hit-payment-v2.md"
+      ],
+      "bytes": 24945,
+      "LF": 301,
+      "CR": 0,
+      "git_blob": "3e6d35c08f430da7f0ed970d241b08812f3c5b3d",
+      "sha256": "67684253f573babb6315969ecce8a8c1e50b1d43d2a9414447c716937eb57779",
+      "reading_records": [
+        {
+          "proof": "HSA",
+          "reader_role": "author",
+          "ledger": "next-batch-hit-source-anchor-payment-sources.json",
+          "scope": {
+            "actual_reading": "Own full author proof and whole v1 read back, followed by complete one-line v2 diff and revised Section 6 read back. No self-review vote.",
+            "used_for": "DRC3–15 root-cluster identity, exact exterior feasibility square, original-law normalization and RA/BT/TC retained interface; Section 6 actual critical auxiliary law."
+          }
+        },
+        {
+          "proof": "HSA",
+          "reader_role": "complete nonauthor reviewer",
+          "ledger": "review-next-batch-hit-source-anchor-payment-sources.json",
+          "scope": {
+            "used_for": "DRC3–15 root-cluster identity, exact exterior feasibility square, original-law normalization and RA/BT/TC retained interface; Section 6 actual critical auxiliary law.",
+            "author_recorded_reading": "Own full author proof and whole v1 read back, followed by complete one-line v2 diff and revised Section 6 read back. No self-review vote.",
+            "reviewer_actual_reading": "Earlier complete nonauthor DRC audit: full v1 301 LF, complete reversible v2 one-line difference and actual corrected critical section. Fresh HSA reread LF115-280. Exact same v2 identity retained; earlier DRC vote not counted again."
+          }
+        },
+        {
+          "proof": "critical scope memo",
+          "reader_role": "memo author",
+          "ledger": "drc-critical-source-scope-memo-sources.json",
+          "scope": {
+            "actual_reading": "Fresh LF239-265 complete Section 6 and surrounding scope; prior full v1 plus exhaustive v2 diff independent audit retained."
+          }
+        },
+        {
+          "reader_role": "root",
+          "scope": "Complete canonical DRC v2 main LF1-301 and complete native review LF1-240 in B29 integration; no new mathematical vote."
+        }
+      ],
+      "declared_source_bindings": [
+        {
+          "publication_scope": "Exact local frozen object only; no publication inferred from this cached intake."
+        }
+      ],
+      "current_packet_path": "work/double-root-source-hit-payment-batch29.md",
+      "publication_boundary": "New exact B29 packet object, not yet present in the intake tree; no prior publication inferred.",
+      "adoption_boundary": "Only stated interfaces in the complete reviewed DRC/HSA mains. Source metadata or a reported PASS is not a fresh whole-source proof review. RCF is attribution/comparison-only at its explicitly partial main scope."
+    },
+    {
+      "labels": [
+        "HSA:DRC-v2-ledger"
+      ],
+      "caches": [
+        "/workspace/scratch/8e5a123ef71e/next-batch-double-root-source-hit-payment-v2-sources.json"
+      ],
+      "bytes": 21009,
+      "LF": 329,
+      "CR": 0,
+      "git_blob": "696f9ef9dadfda4b2750a98be461dd203d3b1e16",
+      "sha256": "54b53493a89ee54e8224cc0c4e883fd796b47e11578a51bf0e270957e79e4ef3",
+      "reading_records": [
+        {
+          "proof": "HSA",
+          "reader_role": "author",
+          "ledger": "next-batch-hit-source-anchor-payment-sources.json",
+          "scope": {
+            "actual_reading": "Full v1 ledger read back; all unchanged 19 source rows and v2 version binding checked. Actual deeper reading scopes are inherited explicitly, not claimed freshly repeated here.",
+            "used_for": "Exact upstream source identities and reading scopes, including NS/SP/N/AF/RA/HG/BT/TC/KS/rooted inputs."
+          }
+        },
+        {
+          "proof": "HSA",
+          "reader_role": "complete nonauthor reviewer",
+          "ledger": "review-next-batch-hit-source-anchor-payment-sources.json",
+          "scope": {
+            "used_for": "Exact upstream source identities and reading scopes, including NS/SP/N/AF/RA/HG/BT/TC/KS/rooted inputs.",
+            "author_recorded_reading": "Full v1 ledger read back; all unchanged 19 source rows and v2 version binding checked. Actual deeper reading scopes are inherited explicitly, not claimed freshly repeated here.",
+            "reviewer_actual_reading": "Complete ledger and v1/v2 source-row comparison read in prior DRC audit. Unchanged exact object reused; this HSA audit hashes all ten direct HSA rows and separately records inherited critical/retained interfaces."
+          }
+        },
+        {
+          "reader_role": "root",
+          "scope": "Structured ledger/version identities and all19 author source-row reading fields inspected; not a new whole329-LF raw-JSON read claim."
+        }
+      ],
+      "declared_source_bindings": [
+        {
+          "publication_scope": "Exact local frozen object only; no publication inferred from this cached intake."
+        }
+      ],
+      "current_packet_path": "input/double-root-source-hit-payment-sources-batch29.json",
+      "publication_boundary": "New exact B29 packet object, not yet present in the intake tree; no prior publication inferred.",
+      "adoption_boundary": "Only stated interfaces in the complete reviewed DRC/HSA mains. Source metadata or a reported PASS is not a fresh whole-source proof review. RCF is attribution/comparison-only at its explicitly partial main scope."
+    },
+    {
+      "labels": [
+        "HSA:DRC-v2-revision"
+      ],
+      "caches": [
+        "/workspace/scratch/8e5a123ef71e/next-batch-double-root-source-hit-payment-v2-revisions.json"
+      ],
+      "bytes": 2100,
+      "LF": 41,
+      "CR": 0,
+      "git_blob": "7aea0c9f892857ff4d866ca70b423187266579c5",
+      "sha256": "6d31de7015765992e44a08ae966268068539536df4f546f02782f739047c8ae4",
+      "reading_records": [
+        {
+          "proof": "HSA",
+          "reader_role": "author",
+          "ledger": "next-batch-hit-source-anchor-payment-sources.json",
+          "scope": {
+            "actual_reading": "Own complete record read back and byte-reversibility verified.",
+            "used_for": "Sole 31-byte exterior-law restriction to data on E of positive limiting mass; preserved v1."
+          }
+        },
+        {
+          "proof": "HSA",
+          "reader_role": "complete nonauthor reviewer",
+          "ledger": "review-next-batch-hit-source-anchor-payment-sources.json",
+          "scope": {
+            "used_for": "Sole 31-byte exterior-law restriction to data on E of positive limiting mass; preserved v1.",
+            "author_recorded_reading": "Own complete record read back and byte-reversibility verified.",
+            "reviewer_actual_reading": "Fresh entire 41 LF; unique 31-byte restriction to positive-mass E-data. Full reversible difference independently verified in prior DRC audit."
+          }
+        },
+        {
+          "reader_role": "root",
+          "scope": "Complete41-LF DRC version record read; unique31-byte correction reconstructed both directions, all19 original source rows retained."
+        }
+      ],
+      "declared_source_bindings": [
+        {
+          "publication_scope": "Exact local frozen object only; no publication inferred from this cached intake."
+        }
+      ],
+      "current_packet_path": "input/double-root-source-hit-payment-versions-batch29.json",
+      "publication_boundary": "New exact B29 packet object, not yet present in the intake tree; no prior publication inferred.",
+      "adoption_boundary": "Only stated interfaces in the complete reviewed DRC/HSA mains. Source metadata or a reported PASS is not a fresh whole-source proof review. RCF is attribution/comparison-only at its explicitly partial main scope."
+    },
+    {
+      "labels": [
+        "HSA:DRC-review"
+      ],
+      "caches": [
+        "/workspace/scratch/8e5a123ef71e/review-next-batch-double-root-source-hit-payment.md"
+      ],
+      "bytes": 28453,
+      "LF": 240,
+      "CR": 0,
+      "git_blob": "80a57fe7c40613c8bc05b5d9f97ff296f4c43c2c",
+      "sha256": "601aeeec83287d783b4181eb51a27d348f79a14dfcd44956717b40575b917509",
+      "reading_records": [
+        {
+          "proof": "HSA",
+          "reader_role": "author",
+          "ledger": "next-batch-hit-source-anchor-payment-sources.json",
+          "scope": {
+            "actual_reading": "Native complete nonauthor PASS and freeze identity received; exact bytes hashed. Review body not personally read for this author continuation.",
+            "used_for": "Independent predecessor-review status only, not a new HSA review vote or substitute for reading the adopted main."
+          }
+        },
+        {
+          "proof": "HSA",
+          "reader_role": "complete nonauthor reviewer",
+          "ledger": "review-next-batch-hit-source-anchor-payment-sources.json",
+          "scope": {
+            "used_for": "Independent predecessor-review status only, not a new HSA review vote or substitute for reading the adopted main.",
+            "author_recorded_reading": "Native complete nonauthor PASS and freeze identity received; exact bytes hashed. Review body not personally read for this author continuation.",
+            "reviewer_actual_reading": "Own complete prior nonauthor review, reused unchanged. No new vote on DRC; its scope/identity do not substitute for checking HSA new steps."
+          }
+        },
+        {
+          "reader_role": "root",
+          "scope": "Fresh complete native DRC review LF1-240; existing complete nonauthor review retained, not an additional vote."
+        }
+      ],
+      "declared_source_bindings": [
+        {
+          "publication_scope": "Exact local frozen object only; no publication inferred from this cached intake."
+        }
+      ],
+      "current_packet_path": "work/review-double-root-source-hit-payment-batch29.md",
+      "publication_boundary": "New exact B29 packet object, not yet present in the intake tree; no prior publication inferred.",
+      "adoption_boundary": "Only stated interfaces in the complete reviewed DRC/HSA mains. Source metadata or a reported PASS is not a fresh whole-source proof review. RCF is attribution/comparison-only at its explicitly partial main scope."
+    },
+    {
+      "labels": [
+        "HSA:RCF-report"
+      ],
+      "caches": [
+        "/workspace/scratch/8e5a123ef71e/batch28-frontier-332.md"
+      ],
+      "bytes": 18067,
+      "LF": 135,
+      "CR": 0,
+      "git_blob": "4a23706ca71f4c27ef765eb3320c99670b35e4cc",
+      "sha256": "723b432961666309bad5cd95b8f9bfee9b09b31fceecd9cd0e35ee42e6effd7e",
+      "reading_records": [
+        {
+          "proof": "HSA",
+          "reader_role": "author",
+          "ledger": "next-batch-hit-source-anchor-payment-sources.json",
+          "scope": {
+            "actual_reading": "Fresh complete 135 LF read in this continuation.",
+            "used_for": "Scope/intake and precise credit for the projected core source-square budget and short-core joining corollary."
+          }
+        },
+        {
+          "proof": "HSA",
+          "reader_role": "complete nonauthor reviewer",
+          "ledger": "review-next-batch-hit-source-anchor-payment-sources.json",
+          "scope": {
+            "used_for": "Scope/intake and precise credit for the projected core source-square budget and short-core joining corollary.",
+            "author_recorded_reading": "Fresh complete 135 LF read in this continuation.",
+            "reviewer_actual_reading": "Fresh complete LF1-135 in HSA audit; report-level comparison only, no independent review of reported proof."
+          }
+        },
+        {
+          "reader_role": "root",
+          "scope": "Individual RCF report not newly full-read by root. Complete frozen cce9 frontier memo and current HSA proof/review read; report-level attribution only."
+        }
+      ],
+      "declared_source_bindings": [
+        {
+          "verified_ref": "c7096116896b587e2d19d4882a231cc704618627",
+          "matched_repository_paths": [
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch83-resumption.md"
+          ]
+        }
+      ],
+      "at_current_intake": {
+        "ref": "a2987e7758971981e5e54d410fc81885e17b1cd6",
+        "matching_repository_paths": [
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch83-resumption.md"
+        ],
+        "scope": "Immutable current-tree identity binding only. All historical reading/publication scopes remain unchanged."
+      },
+      "adoption_boundary": "Only stated interfaces in the complete reviewed DRC/HSA mains. Source metadata or a reported PASS is not a fresh whole-source proof review. RCF is attribution/comparison-only at its explicitly partial main scope."
+    },
+    {
+      "labels": [
+        "HSA:RCF-main"
+      ],
+      "caches": [
+        "/workspace/scratch/8e5a123ef71e/next-hit-source-peer332-RCF.md"
+      ],
+      "bytes": 74184,
+      "LF": 749,
+      "CR": 0,
+      "git_blob": "2f4ef0cd97c9e4cca6ab36150f11518bb51c8d54",
+      "sha256": "684a9864f3cc0a3f6ac13e93286327dbea0dc703548af932a361b6a7a4554194",
+      "reading_records": [
+        {
+          "proof": "HSA",
+          "reader_role": "author",
+          "ledger": "next-batch-hit-source-anchor-payment-sources.json",
+          "scope": {
+            "actual_reading": "Fresh exact GitHub blob fetched, byte identity matched; read LF1–290, LF290–460, and LF457–463, hence complete Sections 0–4 and RCF1–26. LF464–749 and full review not read in this continuation.",
+            "used_for": "Attribution and scope comparison only. Actual projected S_B versus whole S versus current auxiliary hit subset W; GKS and logarithmic joining arithmetic are not claimed new."
+          }
+        },
+        {
+          "proof": "HSA",
+          "reader_role": "complete nonauthor reviewer",
+          "ledger": "review-next-batch-hit-source-anchor-payment-sources.json",
+          "scope": {
+            "used_for": "Attribution and scope comparison only. Actual projected S_B versus whole S versus current auxiliary hit subset W; GKS and logarithmic joining arithmetic are not claimed new.",
+            "author_recorded_reading": "Fresh exact GitHub blob fetched, byte identity matched; read LF1–290, LF290–460, and LF457–463, hence complete Sections 0–4 and RCF1–26. LF464–749 and full review not read in this continuation.",
+            "reviewer_actual_reading": "Fresh LF120-220 and LF285-440 in HSA audit, plus line-search navigation only. Actual projected-source definition, weighted accounts and joining arithmetic for attribution. Remaining body and complete RCF review not read here or adopted as proof premise."
+          }
+        },
+        {
+          "reader_role": "root",
+          "scope": "Root has not newly read the full RCF main or review. Author LF1-463 and reviewer selected ranges are retained for attribution/comparison only; no new RCF proof premise."
+        }
+      ],
+      "declared_source_bindings": [
+        {
+          "verified_ref": "c7096116896b587e2d19d4882a231cc704618627",
+          "matched_repository_paths": [
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/retained-core-source-feasibility-budget.md"
+          ]
+        }
+      ],
+      "at_current_intake": {
+        "ref": "a2987e7758971981e5e54d410fc81885e17b1cd6",
+        "matching_repository_paths": [
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/retained-core-source-feasibility-budget.md"
+        ],
+        "scope": "Immutable current-tree identity binding only. All historical reading/publication scopes remain unchanged."
+      },
+      "adoption_boundary": "Only stated interfaces in the complete reviewed DRC/HSA mains. Source metadata or a reported PASS is not a fresh whole-source proof review. RCF is attribution/comparison-only at its explicitly partial main scope."
+    },
+    {
+      "labels": [
+        "HSA:NCS"
+      ],
+      "caches": [
+        "/workspace/scratch/8e5a123ef71e/next-batch-source-normalizer-scope-supplement.md"
+      ],
+      "bytes": 11269,
+      "LF": 158,
+      "CR": 0,
+      "git_blob": "ca989a409697e624e2797595d16b2c8e1ccca0dc",
+      "sha256": "1d2d6de0d4711bf715ad5c8bf567b1255c71e10d8294ada49fa7a63d1833b38a",
+      "reading_records": [
+        {
+          "proof": "HSA",
+          "reader_role": "author",
+          "ledger": "next-batch-hit-source-anchor-payment-sources.json",
+          "scope": {
+            "actual_reading": "Complete 158 LF previously read in own full nonauthor joint NC/NCS audit; unchanged source reused for scope.",
+            "used_for": "Failure of unconditional initial-prior scalar-cap reduction; no such reduction used to estimate the present joint remainder."
+          }
+        },
+        {
+          "proof": "HSA",
+          "reader_role": "complete nonauthor reviewer",
+          "ledger": "review-next-batch-hit-source-anchor-payment-sources.json",
+          "scope": {
+            "used_for": "Failure of unconditional initial-prior scalar-cap reduction; no such reduction used to estimate the present joint remainder.",
+            "author_recorded_reading": "Complete 158 LF previously read in own full nonauthor joint NC/NCS audit; unchanged source reused for scope.",
+            "reviewer_actual_reading": "Own complete author manuscript/derivation and original scope supplement; same frozen source reused for its initial-prior scalar limitation, not a new independent vote."
+          }
+        },
+        {
+          "reader_role": "root",
+          "scope": {
+            "current": "No new complete upstream read or mathematical vote in B29. Complete current DRC/HSA proofs and reviews provide the adopted interface.",
+            "unchanged_prior_root_scope": [
+              "Root complete NCS supplement LF1-158 and complete joint nonauthor review during B27 integration; actual source-cluster/GKS/switching/Jensen and same-H scope retained, not a new B28 NCS vote."
+            ]
+          }
+        }
+      ],
+      "declared_source_bindings": [
+        {
+          "verified_ref": "c7096116896b587e2d19d4882a231cc704618627",
+          "matched_repository_paths": [
+            "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/source-normalizer-scope-supplement-batch27.md"
+          ]
+        }
+      ],
+      "at_current_intake": {
+        "ref": "a2987e7758971981e5e54d410fc81885e17b1cd6",
+        "matching_repository_paths": [
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/source-normalizer-scope-supplement-batch27.md"
+        ],
+        "scope": "Immutable current-tree identity binding only. All historical reading/publication scopes remain unchanged."
+      },
+      "adoption_boundary": "Only stated interfaces in the complete reviewed DRC/HSA mains. Source metadata or a reported PASS is not a fresh whole-source proof review. RCF is attribution/comparison-only at its explicitly partial main scope."
+    }
+  ],
+  "direct_author_rows": {
+    "DRC": 19,
+    "HSA": 10
+  },
+  "all_author_reviewer_memo_rows": 74,
+  "within_packet_source_objects": 4,
+  "current_matching_published_paths": 68,
+  "primary_source_check": "input/primary-ads-reading-batch29.json is selected versioned ADS statement/proof reading, not a whole-paper body identity. It is separate from the26 hashed repository/local source objects.",
+  "previous_source_ledger": "input/batch28-source.json",
+  "frontier": "The new fixed-a298 seven-report frontier is a separate report-level supplement; it is not a DRC/HSA proof premise.",
+  "source_credit": "SFN switching/feasibility-square identity, NS/SP original policy and loss, N/AF/RA/HG/BT/TC proper laws/retained budgets, KS/rooted critical construction, RCF projected-core source and finite joining attribution remain with their original sources. DRC/HSA new steps are identified by their full proofs/reviews.",
+  "root_reading": "Complete DRC v2 main301LF and its240LF review; complete HSA309LF main and252LF review. Aggregate output omissions at HSA15-16 and review Sections5-7 were repaired with dedicated untruncated reads. Complete41LF DRC version record and both review-freeze records; exact author/reviewer source reading fields inspected, not a new claim of whole source-ledger raw-text reading. Fresh complete KS146LF and rooted188LF plus native116LF source-scope memo. Primary ADS selected statements/proofs only as separately recorded. No new independent mathematical vote by root.",
+  "mathematical_program_executions": 0,
+  "old_checker_replays": 0,
+  "integrity_checks_are_not_mathematical_programs": true,
+  "original_problem": "OPEN",
+  "next_boundary": "Later auxiliary branch/root amplitude compression is not a B29 premise."
+}

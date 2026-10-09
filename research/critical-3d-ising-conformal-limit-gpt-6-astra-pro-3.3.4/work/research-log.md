@@ -701,3 +701,18 @@ Scale形成JPA联合marked-prefix身份，native完整非作者重构原P/cQ初�
 Response对cce9下7变化unit报告/resumption全文读，native另全文331/333；root完整206LFmemo而非七个底稿全审。报告地图修正初始M4与guarded固定R完整KL的过时缺口措辞，保留weighted core/clock、新跨尺度Γ比和实际Ward消失等范围。前沿元数据枚举一次未排除research根叶导致13unit断言失败，写前中止并修复，非数学运行。
 
 本批真正未付项为固定H上原实际history消失upper、任意坏尺度的固定H交会/替代初始律，以及完整原题其余联合义务。DRC auxiliary双根簇和后继命中集只在另批形成复核，不插入当前前提。数学程序、枚举、模拟和旧checker零，身份/版本/tree/原文读回不算数学测试。六旧导航以可逆增补维护，实际发表后单独保存回执。
+
+
+## 第二十九自然研究批次（2026-10-09 UTC）
+
+B28研究623608795e7525dbb01cbb314119e248f7d548cd于新父193c6549非强制发表，33正文1172113B全raw一致；回执a2987e7758971981e5e54d410fc81885e17b1cd6实际父0afe8224，30032B全raw一致。先前准备父另列。第一准备脚本因unit相对路径解析在复制前停止，新v2修正，失败原稿和事实保留；没有数学程序执行或失败ref/强推。
+
+B29固定a298/tree5a8b6d93有7807叶、own564；561物化旧原文逐blob相同，三远端保留。写前另读2b620d5b完整tree，本unit仍全同。首先逐字组装17原对象262519B，随后七报告memo/ledger两件34840B，合19/297359。主源索引26身份、68已发表路径与4内部，七新报告另账共33身份，selected ADS原文另记版本与段落不造整篇hash。
+
+Scale形成DRC新完整aux根分解：integer uv△xy/0、E上root allocation、exterior vacuum f²、所有odd hit消失、no-hit系数一、原μ remainder保持th/N²。Native独立全审发现唯一外部law范围需E且正limiting atom；scale保留v1并另作31-byte v2，全部19源行不变，native全差分/关键段核准PASS。双方没有将auxlaw当NS条件law或从finite data TV推出whole current TV。
+
+Scale续成HSA，native独立全稿PASS零修订。GKS命中偶子源χ=g_C(W)拆s≥χf，原历史目标aux有限ν给∫χ²B≤l，阈值/short-joining一次付费。RA rest减κ⁻²δ，无额外δ，全部原flags/last answer/H不改。两稿来源与完整原review冻结；root完整两主稿两独审、KS/rooted和scope memo，聚合显示缺段单独补读后才记全读。原有角色不添祖先审票。
+
+Response固定a298完整读331 P34、333 core/TIP/PAT/plane、335 B26/27七报告共84074B，no linked new proof adoption。Root读完整memo，更新已付whole-T子类、认证erasure完整reference occupation、完整张量/移动源对象，不把不同策略/折扣/尺度换成weakχ上界。全树339变化分unit记录，其余九unit不变，全部他unit只读。
+
+Root选核ADS v3指定连续性、current局部极限、free-times-plus非贯通与uniqueness语句/证明段，primary范围另记，非整篇独审。后继BAC支路root unsigned amplitude另行形成审查，不是B29前提。原weakχ总占用、固定H交会及原全共形目标仍缺。六导航所有操作可逆恢复旧串，数学程序/旧checker重跑0，实际发表后另记完整回读。

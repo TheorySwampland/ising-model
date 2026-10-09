@@ -1,0 +1,46 @@
+{
+  "unit": "Ising 3.3.4",
+  "batch": 29,
+  "reader": "root",
+  "status": "Selected primary-source verification only; no whole-paper independent audit and no new mathematical review vote.",
+  "accessed_utc": "2026-10-09 03:37:13 UTC",
+  "source": {
+    "title": "Random Currents and Continuity of Ising Model’s Spontaneous Magnetization",
+    "authors": [
+      "Michael Aizenman",
+      "Hugo Duminil-Copin",
+      "Vladas Sidoravicius"
+    ],
+    "version": "arXiv:1311.1937v3, 29 June 2014",
+    "url": "https://arxiv.org/html/1311.1937v3"
+  },
+  "actual_reading": [
+    {
+      "locator": "Proposition1.1",
+      "scope": "Statement and definition context, HTML153-159."
+    },
+    {
+      "locator": "Corollaries1.4-1.5",
+      "scope": "Complete statements and nearest-neighbour application context, HTML215-244; not a fresh full proof of the infrared input."
+    },
+    {
+      "locator": "Theorem2.3 and Section2.2",
+      "scope": "Complete statement and R1/R2/R3 proof, HTML352-429, including parity-conditioned multiplicities and equation2.11. Adjoining switching proof read as context."
+    },
+    {
+      "locator": "Theorem3.1",
+      "scope": "Complete statement and proof, HTML525-556, together with the free-times-plus law definition at435; adjoining Theorem1.2 proof read as context."
+    },
+    {
+      "locator": "PropositionB.1",
+      "scope": "Complete statement HTML678-691 and opening proof694-698 only; the rest of the appendix not claimed read."
+    }
+  ],
+  "verified_paraphrase": "For the specified nearest-neighbour cubic model the stated continuity criterion applies, and zero plus magnetization entails uniqueness. The sourceless current limits follow from local parity probabilities and parity-conditioned multiplicities. The nonpercolation measure is the independent free-times-plus sum. Equality of the critical spin states identifies the two local current laws through equation2.11, permitting the two-free-current application used by KS/rooted. These source statements supply no growing-source radius, inverse-moment or exploration-time bound.",
+  "identity_boundary": "Versioned source URL and precise selected locators only. No complete paper-byte hash or complete-paper read is asserted; no source text is reproduced here.",
+  "execution": {
+    "mathematical_program_executions": 0,
+    "old_checker_replays": 0
+  },
+  "separate_local_reads": "Root freshly read complete KS146LF and critical-rooted188LF, both full DRC/HSA mains and existing complete reviews, and native116LF source-scope memo. Source ledgers retain every other reader's narrower or inherited depth."
+}
