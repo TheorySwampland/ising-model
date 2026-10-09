@@ -1,5 +1,13 @@
 # Input
 
+## 第二十八批来源与核验
+
+[batch28-source.json](batch28-source.json) 绑定第27批实际0e618aac9bc9d9567b46f627d9ea60d309b55c55及其父6fb14be0eb785d12b05c69701c805ce665f4586e、11份不可变原始文件回读收据。03:25:39与04:30:01 UTC两次完整own树相同；后者main虽领先23提交，完整509项树仍与本地503-blob基线一致。compare的300路径上限明确保留。旧后台状态和未发布内容不据此推定。
+
+TM作者posterior_budget25与root贡献、TP作者root、两篇完整非作者scale_review24独审，以及报告第7节非作者batch22_report_review短审，分别记账。TM／TP主稿428／398 LF、独审419／421 LF逐字采用，TP沿用development cache29但自然发表归入本第28批。第7节B28.10–12采用冻结CV16–22有限图接口，其数学内容在phase 1短审后保持不变。最终报告／source／导航另行审阅，不重复计算整稿数学审阅票。
+
+同行3.3.3 PAT在精确6fb14be0版本的主稿262 LF、完整独审289 LF与报告205 LF已完整读取，仅作范围比较：绝对864上界与既定SQ分支趋零未填相对J3上界；本批没有采用PAT或未重读的UT祖先链作树定理前提。其他新同行提交仅元数据核对。无新primary定理或数学程序执行。[资料审计](batch28-source-binding-audit.json)保持单向绑定。
+
 ## 第二十七批来源与核验
 
 [batch27-source.json](batch27-source.json) 绑定第26批真实ba331f4cfc94aa2237281fbc65d2e5bcce6d911d收据及其实际父c7096116896b587e2d19d4882a231cc704618627。两个较早未发布候选和一次GitHub服务错误有精确区分，不把UNKNOWN响应称为自动审批拒绝。03:06:55 UTC再次只读main及完整own树，497-blob基线未变；这不证明旧后台终止。

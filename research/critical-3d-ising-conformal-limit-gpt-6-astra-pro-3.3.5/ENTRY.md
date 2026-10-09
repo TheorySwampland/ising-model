@@ -56,7 +56,15 @@
 
 如实报告当前证据支持的最强结果及其关键依据。问题尚未解决时，交代可靠进展、核心障碍和最值得继续的方向；对仍有希望的路线，说明已有证据和尚待验证的环节。
 
-## 当前接续记录：第二十七批，2026-10-09
+## 当前接续记录：第二十八批，2026-10-09
+
+[第二十八批报告](output/batch-28.md) 接续第27批实际0e618aac9bc9d9567b46f627d9ea60d309b55c55及完整11文件回读。04:30:01 UTC main已前进23个同行提交，本unit完整509项树仍与503-blob基线相同。本批保护498个旧非导航正文；发布仍以新鲜实际父树和非强制expected_sha为准。旧后台终止与未发布工作恢复仍未知。
+
+[TM](work/posterior-tree-median-budget.md) / [独审](work/review-posterior-tree-median-budget.md) 给出精确中位点公式、粗几何支付障碍及其特殊树的实际预算。[TP](work/tree-path-source-payment.md) / [独审](work/review-tree-path-source-payment.md) 通过局部观测平方相关和与不交路径分支的源支付，证明任意有限铁磁树在 \(qF\le w\)、\(V_w>0\) 下、全部有限 \(u\ge0\) 的实际平均预算 \(\mathcal Q_4(a;u\mid w,q)\le(1+6\sqrt u)^2J_3(w,q)\)，适用于确定性 \(0\le a\le w\)，使用原方差归一化。
+
+再要求 \(\rho\le1\)、\(V>0\)、\(J_3>0\)，TP与既有CV给 \(N(t)/(t^3VJ_3)\to1\) 在 \(t\downarrow0\)（\(0<t<1\)）时的模型类一致收敛，以及实际校准立方预测器的相对均方误差趋零，允许模型变化且 \(J_3\to0\)。报告第7节新增推论已另经非作者短审PASS；它不是固定极限分布。树上唯一路径机制尚未迁移到原立方格点；原相对预算、正幅度和完整非高斯共形全标度极限仍OPEN。[来源](input/batch28-source.json) / [报告复核](work/review-batch-28.md) / [资料审计](input/batch28-source-binding-audit.json)。
+
+## 第二十七批接续记录，2026-10-09
 
 [第二十七批报告](output/batch-27.md) 接续第26批实际ba331f4cfc94aa2237281fbc65d2e5bcce6d911d及完整13文件回读。03:06:55 UTC只读main仍为该提交；完整503项owned树、497个本地基线blob均一致。本批保护492个旧非导航正文，发布前仍重查最新父树；旧后台终止与旧未发布工作恢复仍未知。
 

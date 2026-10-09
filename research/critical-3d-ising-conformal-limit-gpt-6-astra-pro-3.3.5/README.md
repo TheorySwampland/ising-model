@@ -4,6 +4,15 @@
 
 ## Result
 
+[第二十八批结果](output/batch-28.md) 证明一般适配有限树的实际后验四阶相对预算；在谱条件下得到对整个有限模型类一致的三阶响应和校准立方预测器相对误差。常数不依赖树的规模、深度或初始预算大小。原三维有环格点的同类上界仍待证明。
+
+| 第二十八批入口 | 内容 |
+| --- | --- |
+| [中位点与粗费用障碍](work/posterior-tree-median-budget.md) / [独审](work/review-posterior-tree-median-budget.md) | 精确张量与源腿；粗几何比值发散不等于实际预算反例 |
+| [路径源支付](work/tree-path-source-payment.md) / [独审](work/review-tree-path-source-payment.md) | \(E_B\le Z\)；全有限时间实际预算及移动源、PM／PP转换 |
+| [响应与相对立方估计器](output/batch-28.md) / [报告复核](work/review-batch-28.md) | 双边响应趋于同一常数1；第7节新增短推论另行独审 |
+| [来源](input/batch28-source.json) / [资料审计](input/batch28-source-binding-audit.json) | 四份冻结正文、27批真实收据、PAT范围及498份旧正文保护 |
+
 [第二十七批结果](output/batch-27.md) 回到原无限格点，闭合完整移动源后验张量及累计预算的观测补全，并把相对预算缺口化为显式 \(R\sqrt{\log(2+R)}\) 观测cube族。近似误差是相对 \(\sqrt{J_3(R)}\) 的平方根预算误差；尚未证明预算自身的线性相对上界。
 
 | 第二十七批入口 | 内容 |

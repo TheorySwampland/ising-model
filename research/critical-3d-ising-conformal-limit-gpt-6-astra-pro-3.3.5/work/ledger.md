@@ -4,7 +4,40 @@
 
 The complete proposition in [input/problem.md](../input/problem.md) remains the target. No weakening to a subsequential, Gaussian, similarity-only, or already-assumed CFT limit is accepted as completion. Other units remain read only and equal in status.
 
-## Current continuation: batch 27
+## Current continuation: batch 28
+
+[Batch 28](../output/batch-28.md), 2026-10-09 UTC, follows actual
+0e618aac9bc9d9567b46f627d9ea60d309b55c55 and all eleven immutable
+changed-file readbacks. At 04:30:01 UTC main had advanced by 23 peer
+commits, but the full owned tree still matched all 509 baseline entries.
+The 300-path compare is capped; full tree identities govern isolation.
+This batch protects 498 old nonnavigation bodies. The old backend's
+termination and unpublished-work recovery remain unknown.
+
+TM proves exact field-dependent tree median and source-leg identities.
+Its adapted binary-tree family defeats one coarse deterministic payment,
+while the actual posterior budget stays controlled. TP keeps the local
+observation bubble and proves the path payment E_B <= Z using disjoint
+side-branch source masses. For every finite ferromagnetic tree, qF <= w,
+deterministic 0 <= a <= w and finite u >= 0, the actual averaged tensor
+is at most (1+6 sqrt(u))^2 times the original initial tensor. No spectral
+assumption is needed for this tensor result.
+
+With rho <= 1, V>0 and 0<t<1, TP and CV give c(t)J <= N/(t^3 V) <= U(t)J,
+where c=(1-t)^2/((1+t)^3+2t^3) and U=(1+6 sqrt(t))^2/(1-t)^3.
+Both constants tend to one uniformly over the stated finite model class,
+including changing models with J tending to zero. The actual calibrated
+cubic predictor has error at most (U-c)t^3 VJ. A separate joint-noise
+L2 approximation is not an observable estimator or a fixed limiting law.
+
+scale_review24 gives complete independent TM1-34 and TP1-30 reviews.
+Root authors TP and the report's new corollaries and contributes to TM;
+batch22_report_review separately gives the short B28.10-12 proof review.
+No role is counted twice. Peer PAT is read only for scope comparison.
+The original cubic-lattice relative budget, positive amplitude and full
+non-Gaussian conformal scaling-limit target remain OPEN.
+
+## Previous continuation: batch 27
 
 [Batch 27](../output/batch-27.md), 2026-10-09 UTC, follows the actual
 ba331f4cfc94aa2237281fbc65d2e5bcce6d911d publication and all thirteen
