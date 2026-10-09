@@ -1,0 +1,155 @@
+{
+  "schema": "ising-3.3.3-bounded-primary-intake-and-exploration/v1",
+  "title": "Actual positive-tail regression: inverse-sign literature scope and the at-most-three-observation subclass",
+  "status": "Frozen unreviewed exploration/source card; not a new adopted theorem, independent-review ticket, or proposed mathematical batch",
+  "prepared_utc": "2026-10-09 08:21:42 UTC",
+  "repository": "ACACIA0047/ising-model",
+  "logical_path": "input/peer-audits/positive-tail-inverse-sign-2026-10-09/source-and-exploration.json",
+  "author": "native_query_intake",
+  "roles": {
+    "current": "Sole author of this bounded literature intake and the written finite-dimensional derivation below.",
+    "root": "Task assignment and already-published source navigation only; no proof contribution to the derivation below.",
+    "checkpoint_author": "retained_profile_continuation; the 73 LF checkpoint is an upstream unreviewed exploration, not an adopted theorem or this author's manuscript.",
+    "LFR": "Current author previously performed the complete independent nonauthor review of LFR; no new ancestor review vote is claimed here.",
+    "exposure": "No unfrozen derivation in this card was sent to NI or a TGT reviewer. The separate earlier passive TGT exposure does not enter this proof."
+  },
+  "snapshot": {
+    "first_retrieved_utc": "2026-10-09 08:11:58 UTC",
+    "commit": "632d3f605c360a20b414d7b67dc3151c57e766d4",
+    "parent": "63307cc9e30dc2cd49854d19ecb8934f53028236",
+    "actual_returned_tree_sha": "360e87d085e0b42a38bc40d5496a8d487b38c7d8",
+    "recursive_entries": 11264,
+    "truncated": false,
+    "binding": "Actual commit response to its returned tree SHA, then full recursive untruncated tree to the checkpoint leaf; no use of commit SHA as a tree SHA."
+  },
+  "repository_sources": [
+    {
+      "id": "PTNE",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer-audits/post-lfr-regression-2026-10-09/positive-tail-normal-equations.md",
+      "blob": "c384eafa687262d95402595c1d23973e8ba4839e",
+      "bytes": 7308,
+      "LF": 73,
+      "CR": 0,
+      "trailingLF": true,
+      "SHA256": "417d0a5395cdeffc889f7590c0343b997af8d7d5358fb473dc40b466e1ddd067",
+      "reading": "Complete actual 73 LF in this round, including a complete untruncated repeat and identity check.",
+      "role": "Defines the actual coefficient split and isolates J. Its abstract Gram example is not adopted as an Ising realization."
+    },
+    {
+      "id": "LFR",
+      "blob": "3b6395192e8c877e6a3e83313a63315b73099158",
+      "bytes": 16934,
+      "LF": 241,
+      "CR": 0,
+      "trailingLF": true,
+      "SHA256": "b4b515caffe2a3f4b8f232dad357d86d490b33dc361b178a736655272d350580",
+      "metadata_blob": "08d29093c7d8a5739606337d03c8a97be914ebd3",
+      "reading": "Retained complete main 241 LF and metadata 332 LF from this author's earlier full nonauthor review. This round deliberately records selected main LF25-132 and185-225 as fresh untruncated focused rereading; no new whole-source review vote.",
+      "role": "Actual original spin-plus-independent-Gaussian projection law, signed fourth moment LFR4-6, covariance floor, and fixed-radius/source completion.",
+      "prior_review_blobs": [
+        "757263167b4568f16c82ddbcf43f766b099cf28a",
+        "8ff58926c5050ee2a56f0d188e161dcfbff8ab4c"
+      ]
+    }
+  ],
+  "primary_literature": [
+    {
+      "id": "LUZ2020",
+      "authors": "Steffen Lauritzen, Caroline Uhler, Piotr Zwiernik",
+      "title": "Total positivity in exponential families with application to binary variables",
+      "version": "arXiv:1905.00516v3, 26 July 2020",
+      "url": "https://arxiv.org/html/1905.00516v3",
+      "reading": "Selected rendered lines38-262,884-900,1074-1089; other displayed search/find neighborhoods were navigation and are not a full-paper read.",
+      "finding": "Gaussian MTP2 is an inverse-covariance M-matrix condition. For pairwise binary Ising, MTP2 is nonnegativity of the pair couplings. The actual no-field section does not establish a general inverse-covariance sign theorem. No such theorem is imported from the Gaussian comparison."
+    },
+    {
+      "id": "LUZ2019authorupload",
+      "authors": "Steffen Lauritzen, Caroline Uhler, Piotr Zwiernik",
+      "title": "Total positivity in structured binary distributions",
+      "version": "Document dated1 May2019; page identifies author content uploaded by Piotr Zwiernik4 June2019; historical preprint version, not the later v3 text.",
+      "url": "https://www.researchgate.net/publication/332832393_Total_positivity_in_structured_binary_distributions",
+      "reading": "Author/version provenance rendered0-54 and introduction/preliminaries54-296; focused complete no-field section2088-2202, including Proposition5.3 and all its proof. Other displayed neighborhoods were navigation.",
+      "finding": "The cycle proposition uses two separating spins and linearity of an odd function of two binary variables. Its general-failure sentence supplies no explicit Ising counterexample in the read section. The corresponding paragraph is absent from the actual v3 section. Neither deletion nor the historical sentence is treated as proof of failure or as a statement of the current literature frontier.",
+      "adopted_scope": "Cycle proof only as historical primary comparison, independently reconstructed at the covariance level; no unrestricted inverse-sign claim."
+    },
+    {
+      "id": "MW2016",
+      "authors": "Giovanni M. Marchetti, Nanny Wermuth",
+      "title": "Palindromic Bernoulli distributions",
+      "version": "arXiv:1510.09072v2,5 May2016",
+      "url": "https://arxiv.org/pdf/1510.09072",
+      "reading": "Selected rendered242-306,394-438,745-826, covering marginal spin-flip symmetry, the trivariate discussion, and the complete short palindromic-Ising section. Not the whole25-page paper or its full appendices.",
+      "finding": "Marginal symmetry survives. Conditional/partial identities have stated low-dimensional hypotheses. Proposition5.4's effect-reversal statement relies on MTP2 marginalization; it is not read as a general linear-residual association theorem. Examples with negative pair couplings do not constitute ferromagnetic counterexamples."
+    },
+    {
+      "id": "FL2017",
+      "authors": "Shaun Fallat, Steffen Lauritzen, Kayvan Sadeghi, Caroline Uhler, Nanny Wermuth, Piotr Zwiernik",
+      "title": "Total positivity in Markov structures",
+      "version": "Annals of Statistics45(3),2017,1152-1184, DOI10.1214/16-AOS1478",
+      "url": "https://web.math.ku.dk/~lauritzen/papers/AOS1478.pdf",
+      "reading": "Selected rendered0-90 and208-292; includes Proposition3.4 and its short proof, association statement, and Gaussian comparison. Not a full33-page read.",
+      "finding": "MTP2 survives marginalization/conditioning and implies association. This validates the actual conditional covariance sign used below; it does not alone identify linear projection residuals with conditional residuals."
+    },
+    {
+      "id": "Sokal1982",
+      "authors": "Alan D. Sokal",
+      "title": "An alternate constructive approach to the phi^4_3 quantum field theory, and a possible destructive approach to phi^4_4",
+      "version": "Annales de l'IHP A37(4),1982,317-398",
+      "url": "https://www.numdam.org/item/AIHPA_1982__37_4_317_0.pdf",
+      "reading": "Selected rendered1455-1481 (printed pp373-374, question1a) and bibliographic navigation2231-2236. Introductory returned text was navigation; not an83-page read.",
+      "finding": "Question1a records the inverse-propagator off-diagonal sign as a historical question, mentioning Gaussian and small-spin cases. This gives context only; it is not evidence that the question remains open today."
+    }
+  ],
+  "search_boundary": {
+    "performed": "Bounded independent searches in two search systems for zero-field/palindromic ferromagnetic Ising inverse covariance, inverse-M matrices, partial correlations and regularized linear regression; only actual primary passages above enter conclusions.",
+    "failed_fetches": [
+      "arxiv1905.00516v1 HTML/PDF",
+      "arxiv1510.09072v2 HTML (the primary PDF succeeded)",
+      "ScienceDirect Willoughby1977 PDF/landing page"
+    ],
+    "not_adopted": [
+      "Search snippets alone",
+      "Gaussian MTP2 estimation theorems as Ising theorems",
+      "Mean-field inverse-Ising approximations",
+      "Planar boundary total-positivity results as full lattice precision signs",
+      "Abstract Gram matrices as realizable Ising counterexamples"
+    ],
+    "conclusion": "No applicable general zero-field inverse-sign or source-specific absolute-coefficient theorem was obtained in this bounded read. This is not an exhaustive literature-absence claim."
+  },
+  "actual_target": {
+    "law": "Exactly LFR's original infinite-volume critical free nearest-neighbor cubic Ising state and independent standard Gaussian observation noises.",
+    "source": "w_x=exp(-|x|^2/(2R^2)), X=sum w_x sigma_x, V=E X^2, lambda=(G*w)_0, q=w/lambda; original full w,lambda,V remain fixed.",
+    "output": "Z_i=sqrt(t q_i)sigma_i+N_i; D=P_lin(Z_I) X_o=sum gamma_i Z_i, X_o=sum_{j notin I}w_j sigma_j.",
+    "split": "P=sum gamma_i^+ Z_i, M=sum gamma_i^- Z_i, v=E D^2, U=E P^2, J=E M^2, C=E PM.",
+    "inherited_paid": "U-C=f_+, C-J=f_-, v=f_+-f_-, f_-^2<=vJ; LFR gives E D^4<=6v(U+J). These do not by themselves upper-bound J.",
+    "remaining": "Uniform J/V control (or rJ/V->0) for arbitrary near-complete growing observers is not established."
+  },
+  "independent_finite_subclass": {
+    "classification": "Self-contained author-checked exploration; no novelty claim, no independent review, and not proposed for adoption as a general near-complete theorem.",
+    "statement": "For any finite full-support spin-flip-symmetric MTP2 binary law, and also for the original critical free state through its finite marginals, if the deterministic observed set I has at most3 sites, then the actual linear regression of every nonnegative summable omitted spin source on Z_I has gamma_i>=0 for every0<t<infinity. Thus J=0. At t=0 or empty I the projection is0.",
+    "proof": [
+      "Let W be any at-most4-site marginal. Marginalization preserves MTP2 and spin-flip symmetry. In a finite positive-temperature Ising law it has full support. For the original critical free state these finite marginal properties pass from finite free boxes, and finite-energy bounds retain positive probabilities. Its correlation matrix G_W is positive definite; alternatively the original LFR covariance floor supplies this directly.",
+      "Fix two coordinates A=(sigma_i,sigma_j) of W and put S=W\\{i,j}, so |S|<=2. Each component of E[A|sigma_S=s] is odd under s->-s. An odd function of two +/-1 variables is exactly b_1 s_1+b_2 s_2; for one variable it is b_1 s_1, and for no variables it is0. Hence the true conditional mean is exactly the ordinary linear L2 projection on sigma_S. This is the extra fact beyond conditional association.",
+      "The two-by-two Schur complement G_AA-G_AS G_SS^{-1}G_SA equals E Cov(A|sigma_S). Conditional MTP2 and FKG make its off-diagonal entry nonnegative. It is positive definite. The off-diagonal entry of its inverse is minus that covariance divided by its positive determinant. The block-inverse identity therefore gives (G_W^{-1})_ij<=0. Since the pair was arbitrary, G_W^{-1} is a symmetric positive-definite M-matrix.",
+      "Diagonal observation noise preserves this matrix property. If P=G_W^{-1} has nonpositive off-diagonals and D is strictly positive diagonal, then (G_W+D)^{-1}=D^{-1}-D^{-1}(P+D^{-1})^{-1}D^{-1}. The middle inverse is entrywise nonnegative. A short justification: for any z>=0, the unique minimizer of x^T(P+D^{-1})x/2-z^Tx can be replaced by |x| without increasing the value, so its minimizer is nonnegative. Thus every off-diagonal entry of (G_W+D)^{-1} is nonpositive. A nonnegative diagonal D follows by adding epsilon I and taking epsilon down to0, since G_W is positive definite.",
+      "For each omitted site j, take W=I union {j}. Rescale the observations to Y_i=Z_i/sqrt(t q_i)=sigma_i+N_i/sqrt(t q_i). The joint covariance of (sigma_j,Y_I) is G_W plus the nonnegative diagonal that is0 at j and1/(t q_i) at i. Its precision is an M-matrix by the previous step. The actual regression coefficient of Y_i in the projection of sigma_j equals minus the (j,i) precision entry divided by the positive (j,j) entry, so is nonnegative. Conversion from Y to Z divides by a positive sqrt(t q_i). This uses only covariance algebra under the actual binary-plus-Gaussian law; no Gaussian replacement of spins occurs.",
+      "Linearity of the same finite-dimensional projection gives nonnegative coefficients for every finite nonnegative omitted source. For a nonnegative summable omitted source, its spin tail converges uniformly at fixed R, hence its covariance vector and regression coefficients converge; nonnegativity persists. The original Gaussian source is summable. No source reweighting or normalization is changed.",
+      "Consequently M=0 and P=D. The actual positive-source specialization of LFR4 gives E D^4<=3v^2<=3r_I^2 V^2 (the weaker LFR5 bound with6 also holds). This is uniform over all finite strengths. No scale conclusion is inferred for a growing number of observations."
+    ],
+    "precise_break": "With4 observed sites, a pair test in the target-plus-observer marginal leaves3 conditioning spins. Spin-flip symmetry now allows a cubic term b_123 s_1 s_2 s_3. The preceding equality of conditional and linear residuals is no longer automatic. This explains a failure of this proof beyond3 observations; it does not exhibit a negative coefficient or prove failure of an inverse-sign theorem.",
+    "optional_old_subclass": "For finite zero-field trees the path-product correlation matrix has the familiar tree Gaussian precision with nonpositive off-diagonals; for finite zero-field cycles the actual historical LUZ proof applies. The same diagonal-noise algebra extends those old covariance properties to noisy positive-source regression. These are old structural subclasses, not an original cubic-model solution, and no new mathematical batch is requested."
+  },
+  "final_boundary": [
+    "No general zero-field pair-Ising counterexample was constructed.",
+    "No uniform J/V bound was proved for original growing near-complete I.",
+    "No claim that conditional association implies linear-residual association in general.",
+    "No general MTP2 or abstract Gram construction is identified with a pairwise ferromagnetic Ising realization.",
+    "The finite-dimensional subclass is retained as an explicitly unreviewed derivation; all general near-complete and original amplitude obligations remain."
+  ],
+  "protocol": {
+    "mutation": "One new orphan blob only; no existing blob/path/tree/ref/index/Forum mutation.",
+    "execution": "No shell, filesystem, mathematical program, enumeration, simulation, source helper or repository checker was run.",
+    "identity": "Only a self-authored administrative UTF8/LF/SHA256/Git-SHA1 helper, recalibrated on empty/abc/a-newline-CJK-newline known values, is executed.",
+    "readback": "After create, fetch the entire remote UTF8 content, compare its exact string and every identity field, and display/read the complete JSON. Actual receipt is reported outside this immutable card."
+  }
+}

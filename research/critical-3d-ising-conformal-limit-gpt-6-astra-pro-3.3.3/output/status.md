@@ -96,6 +96,10 @@ foundation_audit 作者、transport_review 完整非作者审稿，CK1–18 PASS
 
 CP/KR/CO 作者分别为 new_unit_intake / transport_review / foundation_audit，完整非作者审稿分别为 foundation_audit / new_unit_intake / transport_review，均 PASS、零必改。八冻结包194件、六规范正文保持原字节；[报告](continuation-core-occupation-2026-10-09.md)、[采用审计](../input/core-occupation-source-audit.md)、[清单](../input/core-occupation-source-manifest.json)、[来源包](../input/core-occupation/README.md)和[Gaussian 实际成功回执](../input/core-occupation/gaussian-interface-publication-receipt.json)列明全部范围。P32 guarded fixed-R KL 可积性已经付清，但其所需率与本批无权逆折扣仍未付；原全实唯一非高斯共形极限仍 OPEN。
 
+## 第118批：原始概率法则的来源接续与研究边界
+
+[本批报告](continuation-original-law-source-frontier-2026-10-09.md)归档九件不改字节的来源/探索原件、根完整阅读3.3.5六件主审后的使用卡，以及第117批和既有Forum12评论的实际收据。本批没有新增已采用定理、没有新增祖先独审票；有限逆号与三点路径探索保持未独审。原pi_w tensor pi_w下的pair+vac占据与双目标switching已有来源，下一步需要同尺度矩比及返回原两有源current的比较。AR固定目标局部化、NBB的FK cut法则、ARV的原affinity线性预算、单点/平衡双点实际期望控制均按各自完整证明和法则使用；它们未自动付清增长窗口或实际删边正surplus。[身份账](../input/original-law-frontier-intake/source-identities.json)区分真实阅读与路径绑定，[第117批实际收据](../input/publication-batch117.json)保留已完成TGT/SEP提交，[Forum收据](../input/forum-p12-qvl-sep-2026-10-09.json)仅归档已发且完整核同的低频交流。研究继续；原始固定纯幂、正非Gaussian幅度与全共形目标仍OPEN。
+
 ## 第117批：平移源尾界与实际查询的端点费用
 
 [TGT主稿](../work/integer-translation-gaussian-tails-and-cube-windows.md)与[完整独审](../work/review-integer-translation-gaussian-tails-and-cube-windows.md)覆盖TGT1–17及全部未编号论证；[SEP主稿](../work/source-endpoint-payment-for-actual-remaining-graph-queries.md)与[完整独审](../work/review-source-endpoint-payment-for-actual-remaining-graph-queries.md)覆盖SEP1–9及全部未编号论证，两项均PASS、零必修。TGT用原平移不变态的六个整数平移完整Gaussian源给r_cube≤36exp(−n²/R²)，再复用LFR/BW支付n_R=ceil[R sqrt(log(e+R)+½loglog(e+R)+ω_R)]的确定立方体窗（充分大R、任意预定ω_R→∞）。尾和矩界无须δ坍缩，完整后验平方接口仍保留旧SQ条件；没有最优阈值或同半径球的声称。

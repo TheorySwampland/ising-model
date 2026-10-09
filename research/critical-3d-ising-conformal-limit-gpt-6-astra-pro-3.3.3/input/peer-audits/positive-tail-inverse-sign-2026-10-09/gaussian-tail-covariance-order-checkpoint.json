@@ -1,0 +1,100 @@
+{
+  "schema": "ising-3.3.3-unclosed-exploration/v1",
+  "title": "Gaussian tail covariance comparison does not pass through the actual noisy regression inverse",
+  "status": "Unreviewed route-audit checkpoint; no original growing-window payment, no new independent-review vote, and no proposed research batch",
+  "prepared_utc": "2026-10-09 08:38:40 UTC",
+  "repository": "ACACIA0047/ising-model",
+  "logical_path": "input/peer-audits/positive-tail-inverse-sign-2026-10-09/gaussian-tail-covariance-order-checkpoint.json",
+  "author": "native_query_intake",
+  "roles": {
+    "proof": "All finite-path calculations and the interpretation below are this author's independent analytic work after the previous card froze. No future nonauthor reviewer received unfrozen steps.",
+    "root": "Assigned the original positive-tail J/V direction and source/role boundaries only; no proof contribution.",
+    "prior": "This author previously independently reviewed LFR. PTNE was written by retained_profile_continuation. These are source roles, not new review tickets."
+  },
+  "original_problem": {
+    "model": "Original infinite-volume critical free nearest-neighbor Ising state on Z^3.",
+    "source": "At real R>=1 keep w_x=exp(-|x|^2/(2R^2)), X=sum w_x sigma_x, V=EX^2, lambda=(G*w)_0, q=w/lambda.",
+    "observer": "Deterministic growing I; Z_i=sqrt(tq_i)sigma_i+N_i with independent standard Gaussian noises; X_o=sum_{outside I}w_j sigma_j.",
+    "actual_regression": "D=P_lin(Z_I)X_o=sum gamma_i Z_i; negative coefficient energy J=E(sum gamma_i^- Z_i)^2; r=E X_o^2/V.",
+    "goal": "Control J/V or rJ/V as r tends to0, uniformly over all finite strengths, beyond the already-paid row/dose bounds.",
+    "outcome": "No such general control is proved here. The work instead pinpoints a false intermediate order-transfer step using a real finite pair-Ising law."
+  },
+  "inspected_route": {
+    "attempted_step": "Use Gaussian translation or GKS to dominate the omitted-source observation covariance vector by that of a supported positive comparator, then pass this componentwise comparison through the regression inverse.",
+    "exact_equation": "For finite I and t>0, put Y_i=Z_i/sqrt(tq_i), Delta_t=diag(1/(tq_i)), B_I=G_II+Delta_t, and b_i=Cov(sigma_i,X_o). The coefficients in Y coordinates are a=B_I^{-1}b; gamma_i=a_i/sqrt(tq_i).",
+    "gap": "Even if b and its comparator are covariance vectors of genuine nonnegative spin sources under the same ferromagnetic law, b<=b' need not imply B_I^{-1}b<=B_I^{-1}b'. Additive positive diagonal noise does not repair this.",
+    "importance": "Covariance comparison remains useful but supplies no coefficient-order maximum principle by itself. This is narrower than denying an energy comparison or a source-cone theorem."
+  },
+  "actual_finite_path": {
+    "scope": "A finite positive-temperature zero-field pair-ferromagnetic model on the induced three-vertex lattice path {-e_1,0,+e_1}. Any beta>0 is allowed, in particular beta equal to the original beta_c. This is a finite-law test of an intermediate lemma, not the full infinite critical law.",
+    "law": "P_H(sigma)=exp(beta sigma_0(sigma_-+sigma_+))/(8 cosh(beta)^2). Put rho=tanh(beta), so0<rho<1. The exact correlations are G_-0=G_0+=rho and G_-+=rho^2.",
+    "correlation_proof": "Conditional on sigma_0, the two endpoint spins are independent and each has conditional mean rho sigma_0. Thus G_-+=E[(rho sigma_0)^2]=rho^2; the edge correlations follow in the same way. No state enumeration or computational calculation is used.",
+    "fixed_Gaussian_source": "Fix R>=1 and u=exp(-1/(2R^2)). The restriction of the same centered Gaussian weights to H is (u,1,u). Set X_H=u sigma_-+sigma_0+u sigma_+, lambda_H=Cov(sigma_0,X_H)=1+2u rho and q_i=w_i/lambda_H. These finite-H normalizers are fixed throughout both regressions and are not identified with the infinite-lattice normalizers.",
+    "actual_window": "Observe I={-,0}. Its genuine omitted Gaussian source is X_out=u sigma_+. The comparator is the equally weighted translated positive source X_left=u sigma_- supported in I. It changes only the target, never the prior, noise, observation set, q,lambda_H, or strength t.",
+    "covariance_comparison": "In (-,0) coordinates, b_out=u(rho^2,rho)^T <= b_left=u(1,rho)^T. After multiplication by diag(sqrt(tq_i)), the same componentwise order holds for the actual Z covariance vectors.",
+    "noise": "For any0<t<infinity, define d_-=1/(tq_-)>0 and d_0=1/(tq_0)>0. Then B=[[1+d_-,rho],[rho,1+d_0]] and detB=(1+d_-)(1+d_0)-rho^2>0.",
+    "actual_coefficients": [
+      "a_left=B^{-1}b_left=(u/detB)*(1+d_0-rho^2, rho d_-)^T.",
+      "a_out=B^{-1}b_out=(u/detB)*(rho^2 d_0, rho(1+d_- -rho^2))^T.",
+      "Consequently (a_out)_0-(a_left)_0=u rho(1-rho^2)/detB>0 for every finite t>0.",
+      "Because gamma_i=a_i/sqrt(tq_i), the coefficient of the actual observation Z_0 is also strictly larger for X_out than for X_left."
+    ],
+    "equivalent_one_line_check": "b_left-b_out=u(1-rho^2)e_-. The second entry of B^{-1}e_- is -rho/detB<0, so the coefficient difference has the opposite sign in the center coordinate.",
+    "positive_coefficient_check": "All four displayed coefficients are positive at finite t>0. Hence both negative-coefficient energies are0. This is intentionally not a negative-regression example or a failure of the desired J bound.",
+    "strength_and_limits": "The strict order reversal holds at each finite positive t with the same Gaussian noise experiment. No t=infinity interchange is needed. The t=0 projections are both0 and the strict assertion excludes that endpoint."
+  },
+  "consequence_for_original_route": [
+    "The finite example rules out a general ferromagnetic finite-graph lemma asserting componentwise order preservation of B_I^{-1} on covariance-dominated positive-source vectors. It therefore cannot be a justified black-box step in a finite-volume proof.",
+    "It does not show that the original infinite critical covariance matrix or the particular growing-window tail regression has negative coefficients. It also does not show that J/V is unbounded.",
+    "Pointwise domination of physical source coefficients and domination of their covariance vectors are distinct statements. The two sources in the example occupy opposite endpoints and are not componentwise ordered as source vectors.",
+    "An approach using pointwise Gaussian-source domination still needs an additional genuine mapping property of the projection for that source cone, or a direct bound on negative-part energy. MTP2 conditional association alone does not supply it.",
+    "A spatial Markov argument would have to control the actual nonlinear conditional mean on the separator when relating outside sources to the inside linear span. Replacing it by a linear boundary source without proof recreates the same gap.",
+    "No covariance vector is replaced by an arbitrary abstract Gram example, and no actual binary spin law is replaced by a Gaussian law. Gaussian variables are only the original independent observation noises.",
+    "The previous at-most-three-observation positivity result, the finite-dose1+t bound and the row-cost Theta*r^2 bound are not being reproved or promoted here as a solution."
+  ],
+  "source_scope": {
+    "previous_frozen_card": {
+      "blob": "37e7da766a2fb0eb9b2eb0dc65bfcd7d3bc3598f",
+      "bytes": 15397,
+      "LF": 155,
+      "CR": 0,
+      "trailingLF": true,
+      "SHA256": "d53876439c0ddfb35f0e180360201c9ad639c61350112c172a36d8fdf077df2c",
+      "role": "Retained whole primary-intake record, frozen08:23:35 and fully read back08:23:41-53. It is unreviewed and unchanged; its5 primary selected scopes are not relabeled full reads or repeated here."
+    },
+    "PTNE": {
+      "blob": "c384eafa687262d95402595c1d23973e8ba4839e",
+      "bytes": 7308,
+      "LF": 73,
+      "SHA256": "417d0a5395cdeffc889f7590c0343b997af8d7d5358fb473dc40b466e1ddd067",
+      "fixed_commit": "632d3f605c360a20b414d7b67dc3151c57e766d4",
+      "actual_tree": "360e87d085e0b42a38bc40d5496a8d487b38c7d8",
+      "recursive_entries": 11264,
+      "truncated": false,
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer-audits/post-lfr-regression-2026-10-09/positive-tail-normal-equations.md",
+      "reading": "Retained complete73LF from the immediately preceding task; original exact string and identity rechecked during this continuation.",
+      "use": "Actual output coefficient split and original J/r normalization only."
+    },
+    "LFR": {
+      "author_main_blob": "3b6395192e8c877e6a3e83313a63315b73099158",
+      "bytes": 16934,
+      "LF": 241,
+      "SHA256": "b4b515caffe2a3f4b8f232dad357d86d490b33dc361b178a736655272d350580",
+      "reading": "Retained prior whole nonauthor review; immediate preceding task re-read main25-132 and185-225. No additional full read or new ancestor vote is claimed.",
+      "use": "Actual finite observation normal equations and infinite-volume source/normalization boundary. The present finite-path identity needs no new DSS or fourth-moment lemma."
+    },
+    "new_primary_search": "None required for the finite-path calculation; earlier bounded primary literature is referenced only through its precise previous scope record. No literature claim of general absence is made."
+  },
+  "authors_check": [
+    "Exact positive normalization8 cosh(beta)^2 and conditional endpoint law checked analytically.",
+    "Gaussian weights, same positive q, both covariance vectors and both2x2 inverse products checked analytically.",
+    "Strict difference sign uses only0<rho<1, u>0 and detB>0; no special numerical beta or enumerated configuration is used.",
+    "The original target gap, finite-model boundary, zero negative-energy examples and the t=0 exception are all explicit."
+  ],
+  "protocol": {
+    "mutation": "One new immutable orphan only. No path/ref/tree/index/Forum or old object changes.",
+    "execution": "No shell/FS, simulation, numerical or symbolic math program, enumeration, repository checker or received helper. Only the preexisting self-authored administrative identity helper is used.",
+    "review": "No independent review is requested or claimed by this checkpoint. Any future adoption of a new theorem requires a separate complete nonauthor review.",
+    "readback": "After create, fetch and display the entire remote JSON, compare exact UTF8 strings and identity fields, and report actual receipt time externally."
+  }
+}
