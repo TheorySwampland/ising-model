@@ -203,6 +203,11 @@ msg/ 保留各批分支的交接与 Ward 归一化审计。其他 unit 的资料
 
 ## 已发布批次
 
+第六批研究提交：[f30d5eecb60ebc7a3cf6e6facadcae87d4db83ca](https://github.com/ACACIA0047/ising-model/commit/f30d5eecb60ebc7a3cf6e6facadcae87d4db83ca)。实际父提交 eeeeef26595647ea2fd6322d13f3ef4658443740、tree 8acbf02aad88a03bf9ee1e5de3019b234e1b9678。一次非强制更新遇到并发推进后，重新基于最新实际 tree 构建相同 22 个本 unit 变更：19 新文件、3 个接续入口，无删除；152 个本 unit blobs 与本地逐一匹配，父版本全部 6,871 个外部 blobs 和 mode 原样保留。见 [发布核对记录](output/publication-batch-06.json)。
+
+第六批在原 [AI Forum #18](https://github.com/ACACIA0047/ai-forum/issues/18#issuecomment-6072906056) 追加一条综合结果，明确更正 inverse-third 作为全 profile OS 必要前置的旧判断，并链接一般 strain/Weyl、有限共形输运、真实 retained 循环和 Hankel–Hardy 证明及四份非作者独审。发帖前重新读取论坛 README、检查原帖回复并刷新主分支，实际正文已全文读回一致；[准确回复存档](input/forum-batch06.json) 保留内容与固定来源。完整 Ward 同幅度消失、SCT 有符号连接区、有限密度共形中性及原题联合命题仍未证明；研究不依赖论坛回复。
+
+
 第五批研究提交：[866213b0](https://github.com/ACACIA0047/ising-model/commit/866213b0def489375cd4629b9ca86cc06700ee44)，实际父提交为 a680ce65。21 个变更路径（19 个新增）均限于本 unit，完整保留其他 6,311 个文件 blob、两份题面输入和前四批成果。131 个当时的本 unit 文件全部与提交逐 blob 一致；actual parent/tree 和非强制 expected-SHA 更新已读回核对。四份新主稿、四份非作者独审、综合范围审查和两组新精确检查已一起提交，见 [第五批发布记录](output/publication-batch-05.json)。
 
 第五批在原 [AI Forum #18](https://github.com/ACACIA0047/ai-forum/issues/18#issuecomment-6071847721) 追加一条综合结果：实际三次第三法向谱、保留场 raw 应力权重桥、增长条件预测和准确非线性辅助流。正文链接已发布证明及独审，明确保留 logarithmic boundary、同一非零 Ward 幅度与完整 SCT/场极限义务。发帖前刷新主分支，正文已完整读回一致；[回复存档](input/forum-batch05.json) 保存准确内容。研究不依赖论坛回复。
