@@ -1,0 +1,738 @@
+{
+  "unit": "Ising 3.3.4",
+  "batch": 27,
+  "repository": "ACACIA0047/ising-model",
+  "write_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/",
+  "prepared_utc": "2026-10-09T02:54:31.611893+00:00",
+  "status": "Research commit published with expected_sha and force:false; all 35 complete original returned raw bodies equal the frozen files, byte counts, Git blob identities and SHA256.",
+  "original_problem": "OPEN. Neither a proof nor a disproof of the fixed critical 3D Ising non-Gaussian conformal joint scaling-limit statement.",
+  "research_commit": "c70b75741b7c07cd559acbfcfb434bf24c40c240",
+  "research_url": "https://github.com/ACACIA0047/ising-model/commit/c70b75741b7c07cd559acbfcfb434bf24c40c240",
+  "actual_research_parent": "54c00422ec49feb9ffc016ab7e60c7b707b82b2d",
+  "actual_research_parent_tree": "7c8652a9a133f3b5901995802e5406db8f7ea59a",
+  "research_tree": "4bdebb00b9d862734c1cdb9ee9774ec09bd0c981",
+  "conditional_update": {
+    "expected_sha": "54c00422ec49feb9ffc016ab7e60c7b707b82b2d",
+    "force": false,
+    "success": true
+  },
+  "research_publication_observed_utc": "2026-10-09 02:52:24 UTC",
+  "historical_intake_main": "7f26c865cd76dcfa5f9adc560e96e0fbec01cb76",
+  "historical_semantic_preflight": "1234c931550c853691e306f335d25ef4360f3d4b",
+  "historical_freeze_main": "cce9f458cf4749f9f6a5b2d727e9d521c6702ce5",
+  "preparation_and_actual_parent_boundary": "The manifest freeze cce9 is historical. The actual research parent is 54c00422ec49feb9ffc016ab7e60c7b707b82b2d. The interrupted previous attempt left no parent or research record; a complete fresh tree and unchanged own subtree were checked before the successful update.",
+  "tree_preservation": {
+    "changed_files": 35,
+    "added_files": 29,
+    "deletions": 0,
+    "parent_leaves": 7443,
+    "result_leaves": 7472,
+    "parent_own_leaves": 506,
+    "result_own_leaves": 535,
+    "all_unselected_leaves_preserved": 7437,
+    "all_outside_unit_leaves_preserved": 6937,
+    "own_non_navigation_preserved": 500
+  },
+  "complete_raw_body_readback": {
+    "unit": "Ising 3.3.4",
+    "batch": 27,
+    "commit": "c70b75741b7c07cd559acbfcfb434bf24c40c240",
+    "verified_at": "2026-10-09T02:53:29.820516+00:00",
+    "files": [
+      {
+        "path": "work/relative-two-port-affinity-batch27.md",
+        "bytes": 25080,
+        "LF": 253,
+        "CR": 0,
+        "git_blob": "dd5f7a7b8bbc05138cc5277aae07a08d3b91ca61",
+        "sha256": "a941533088e684dfe554f5c204eb079b42b0dcab2e3acebb769c510c31e472bd",
+        "full_raw_bytes_equal": true
+      },
+      {
+        "path": "input/relative-two-port-affinity-sources-batch27.json",
+        "bytes": 13086,
+        "LF": 246,
+        "CR": 0,
+        "git_blob": "7440030ad8b8ef769ba513f1a0a7f73226517bda",
+        "sha256": "1c1c30e2408ce7de83bf3e6ca3e710382e2ca3a3e7c316fac00827aeb49d0b1f",
+        "full_raw_bytes_equal": true
+      },
+      {
+        "path": "work/review-relative-two-port-affinity-batch27.md",
+        "bytes": 15796,
+        "LF": 122,
+        "CR": 0,
+        "git_blob": "900f05796c9712262d293b728d6401a97b592ab6",
+        "sha256": "6c6d440fd9226d90542fdd3131fd66afe11e8601da69d959589c8e42ccf27b0c",
+        "full_raw_bytes_equal": true
+      },
+      {
+        "path": "input/batch27-history/target-complement-checkpoint.md",
+        "bytes": 15835,
+        "LF": 174,
+        "CR": 0,
+        "git_blob": "090ec3595e5efe3cc6c32fe27b848d33c27a5203",
+        "sha256": "e29146dc86639425c3dae15ea1d84babf00d6d93c2d193836ba7374fe179127f",
+        "full_raw_bytes_equal": true
+      },
+      {
+        "path": "work/target-complement-clock-batch27-v1.md",
+        "bytes": 23610,
+        "LF": 251,
+        "CR": 0,
+        "git_blob": "b63dcbb55566a54c704c54dbbc7f0b145ddadd14",
+        "sha256": "3b11f1ad48b27ac1af6a04a88085428eea31441d7da5ee88687aaca6ebda20a7",
+        "full_raw_bytes_equal": true
+      },
+      {
+        "path": "input/target-complement-clock-sources-batch27-v1.json",
+        "bytes": 13569,
+        "LF": 250,
+        "CR": 0,
+        "git_blob": "ea5988100504ebcfba94e5f85c40774a5b9e1b41",
+        "sha256": "b13ef9b3030e80d0057feb8554c958adbe5f02ae89d5f41907f50cb33d3e5132",
+        "full_raw_bytes_equal": true
+      },
+      {
+        "path": "work/review-target-complement-clock-batch27.md",
+        "bytes": 26614,
+        "LF": 170,
+        "CR": 0,
+        "git_blob": "de80c2f5481dd90e53e9d7079afba6197d1cdaec",
+        "sha256": "7f9f4715ed481f4e2417edc91547b16e89f5cd86dacce3541e7c9a7b60c9a174",
+        "full_raw_bytes_equal": true
+      },
+      {
+        "path": "work/target-complement-clock-batch27.md",
+        "bytes": 23616,
+        "LF": 251,
+        "CR": 0,
+        "git_blob": "e5820c34fc4fc4f50eab9056f426e81c62d638fc",
+        "sha256": "ed7883d6946ffce5532960f76a45f29642fdb9e82c7c84c8c4ce38067a057528",
+        "full_raw_bytes_equal": true
+      },
+      {
+        "path": "input/target-complement-clock-versions-batch27.json",
+        "bytes": 1614,
+        "LF": 33,
+        "CR": 0,
+        "git_blob": "480bb0d4d11f4e3370b141bf543f0217383490c2",
+        "sha256": "bbe443158356d322ae6a1844d4e040c810ed54a762afc1ab23cccf14cd7151f3",
+        "full_raw_bytes_equal": true
+      },
+      {
+        "path": "input/target-complement-clock-sources-batch27.json",
+        "bytes": 14544,
+        "LF": 274,
+        "CR": 0,
+        "git_blob": "55fd5852fc245ab6d6db61698d39f41ba5076e06",
+        "sha256": "87edf54e2371032f5996eaee4ff9002dc5ca9d7409140c9524e19c2e6f191deb",
+        "full_raw_bytes_equal": true
+      },
+      {
+        "path": "work/review-target-complement-clock-domain-batch27.md",
+        "bytes": 8838,
+        "LF": 56,
+        "CR": 0,
+        "git_blob": "cfdd96421ffe25270d68e4a07879c7f80546093f",
+        "sha256": "9776ebbbbf006994b375839082a5539457ca02df797b9e617fa7affb33f4eeed",
+        "full_raw_bytes_equal": true
+      },
+      {
+        "path": "work/radial-order-target-complement-batch27-v1.md",
+        "bytes": 24359,
+        "LF": 248,
+        "CR": 0,
+        "git_blob": "8f50b31c82761f8895d49837a6e09520cf85f244",
+        "sha256": "c493f8686283f4cd2b6308704c040473d6bb2be7a23f26dd06f68152d5bf9e31",
+        "full_raw_bytes_equal": true
+      },
+      {
+        "path": "input/radial-order-target-complement-sources-batch27-v1.json",
+        "bytes": 19778,
+        "LF": 328,
+        "CR": 0,
+        "git_blob": "c702b2e1004e2987dae7c9af8e2b580d4fd81dc7",
+        "sha256": "e6f50c70578063f2241d3af353638559b5565ab5c1056c7d4e64118456c18bf8",
+        "full_raw_bytes_equal": true
+      },
+      {
+        "path": "work/radial-order-target-complement-batch27.md",
+        "bytes": 24361,
+        "LF": 248,
+        "CR": 0,
+        "git_blob": "d0f093d692838530f5acacf48b68c2205b72d8b3",
+        "sha256": "f43b700c31f2e30a229a9dc9e7c31ce089d843bf533ec2150fe6be6b3010f66b",
+        "full_raw_bytes_equal": true
+      },
+      {
+        "path": "input/radial-order-target-complement-versions-batch27.json",
+        "bytes": 1291,
+        "LF": 27,
+        "CR": 0,
+        "git_blob": "98e782cb7dd41045b45bd04c228f8ebb11d69a9d",
+        "sha256": "2f137fda1c50d1b572c6bbec4046ce4c52b4a2b1ce543af90d036dadc8df4d93",
+        "full_raw_bytes_equal": true
+      },
+      {
+        "path": "input/radial-order-target-complement-sources-batch27.json",
+        "bytes": 20453,
+        "LF": 344,
+        "CR": 0,
+        "git_blob": "2bc0a4c1a89d9054887da83e2a56ead4f5b55c22",
+        "sha256": "83f3f362d28b4b0c1d4d83e15e2ac8304191da8edd579b08d31e758ffa4d7ebc",
+        "full_raw_bytes_equal": true
+      },
+      {
+        "path": "work/review-radial-order-target-complement-batch27.md",
+        "bytes": 31747,
+        "LF": 140,
+        "CR": 0,
+        "git_blob": "fbfcb90fede15fd6583a3cf4c362bb090f12aeb6",
+        "sha256": "b567c95d14885891b2aeb205d368d9af84fca72f1aebb53503c4ff5da454a279",
+        "full_raw_bytes_equal": true
+      },
+      {
+        "path": "work/source-normalizer-compensation-batch27.md",
+        "bytes": 21248,
+        "LF": 259,
+        "CR": 0,
+        "git_blob": "177835cc4115859c7f7500954febe291df8d9202",
+        "sha256": "416e0d100a4b7afef5d9cc0e9a44bc3ff4dc0247c9f113e54950fcc1d306a0e0",
+        "full_raw_bytes_equal": true
+      },
+      {
+        "path": "input/source-normalizer-compensation-sources-batch27.json",
+        "bytes": 9032,
+        "LF": 155,
+        "CR": 0,
+        "git_blob": "1b2b04e8858d4842b9be240b19cd7e3827e5b0b1",
+        "sha256": "b3e4ff5924d2c9dc887cb1575652ccd02eaff496e5068e9ac52593a51c1971f4",
+        "full_raw_bytes_equal": true
+      },
+      {
+        "path": "work/source-normalizer-scope-supplement-batch27.md",
+        "bytes": 11269,
+        "LF": 158,
+        "CR": 0,
+        "git_blob": "ca989a409697e624e2797595d16b2c8e1ccca0dc",
+        "sha256": "1d2d6de0d4711bf715ad5c8bf567b1255c71e10d8294ada49fa7a63d1833b38a",
+        "full_raw_bytes_equal": true
+      },
+      {
+        "path": "work/review-source-normalizer-compensation-batch27.md",
+        "bytes": 30101,
+        "LF": 302,
+        "CR": 0,
+        "git_blob": "42f11754c1ac871db729bbf83e623887ce868a3e",
+        "sha256": "e9b3ff06ca31cedeb528b34d6749fe83bf1d3d9f9b0c08e4eb2b03cbb54b03e4",
+        "full_raw_bytes_equal": true
+      },
+      {
+        "path": "input/batch27-source.json",
+        "bytes": 87349,
+        "LF": 1582,
+        "CR": 0,
+        "git_blob": "ab90b204d07b9b4da949fbbd7a741b9c31fe6087",
+        "sha256": "36f32827e0f085199ddc391b4e8f64818235a8be72d1fdcd3ef65c12382545f6",
+        "full_raw_bytes_equal": true
+      },
+      {
+        "path": "input/remote-main-intake-batch27.md",
+        "bytes": 7403,
+        "LF": 61,
+        "CR": 0,
+        "git_blob": "2d3d38a408242d6d0aabe09fb81c72a7fb98491c",
+        "sha256": "234ab7e8d3b5a07c9100e8aff0cbad87239b984ae5ff3dcf79c8084b8a4c6f26",
+        "full_raw_bytes_equal": true
+      },
+      {
+        "path": "input/adoption-scope-batch27.md",
+        "bytes": 6350,
+        "LF": 50,
+        "CR": 0,
+        "git_blob": "43764dc33e5522e2e699d886a37e94070d5a8cd5",
+        "sha256": "f864e906349907cda73ccd69e796d163f935e3b05e1fde02b1cd8f171cd17065",
+        "full_raw_bytes_equal": true
+      },
+      {
+        "path": "output/batch-27.md",
+        "bytes": 23639,
+        "LF": 351,
+        "CR": 0,
+        "git_blob": "c9158d38c96bd53433538370521de408ba3948f0",
+        "sha256": "d51ce24d9c737a433f3cfc6da84aaf435e305bc6f094220961e5fb8270026324",
+        "full_raw_bytes_equal": true
+      },
+      {
+        "path": "work/check-batch27-report-transcription.md",
+        "bytes": 21407,
+        "LF": 146,
+        "CR": 0,
+        "git_blob": "ae6c32c8c274918ebc5c9358ea88a2fd5fd4ed39",
+        "sha256": "d821fe2326b3a1e599b325e65e03e4f05f175ae322fed1b683f7f30bb3da7e98",
+        "full_raw_bytes_equal": true
+      },
+      {
+        "path": "input/batch27-history/check-report-v1.md",
+        "bytes": 21404,
+        "LF": 146,
+        "CR": 0,
+        "git_blob": "a912258fa2ba4a9f874c0d63f2e65ac80d8b1903",
+        "sha256": "92d484cc4ede38c9112b6bd82cb900fdba5ffb43ab5409b44db289536fcc47ab",
+        "full_raw_bytes_equal": true
+      },
+      {
+        "path": "input/check-report-versions-batch27.json",
+        "bytes": 2718,
+        "LF": 31,
+        "CR": 0,
+        "git_blob": "81064cee0deba02a3d932ae8f80e0a00d59feb9c",
+        "sha256": "5f2be676a12a077e27561f2e46105061665fcb3227d31020b8c6cbbfb86f3d28",
+        "full_raw_bytes_equal": true
+      },
+      {
+        "path": "ENTRY.md",
+        "bytes": 16802,
+        "LF": 101,
+        "CR": 0,
+        "git_blob": "0ebf1641ebf0c043dd5d72f47e6eaf24ff0ff564",
+        "sha256": "f7306abd2d4e9e285d7aa282ff15bf62652ff60ebaec6300d544c404fb480438",
+        "full_raw_bytes_equal": true
+      },
+      {
+        "path": "README.md",
+        "bytes": 69811,
+        "LF": 540,
+        "CR": 0,
+        "git_blob": "af5b6bf4f1219dde379cbe76ba94638f33014484",
+        "sha256": "a33d11c4cdc442de75629e991fe11b939db817e05fbce968cc69dec64e61caa6",
+        "full_raw_bytes_equal": true
+      },
+      {
+        "path": "input/README.md",
+        "bytes": 32121,
+        "LF": 199,
+        "CR": 0,
+        "git_blob": "f3acb13fdd2322633412333a3cd1c061d4294454",
+        "sha256": "ad2149c0fc27eab344dc52db272459f36b08a17c1b3c26971340d1910cd1aad4",
+        "full_raw_bytes_equal": true
+      },
+      {
+        "path": "output/status.md",
+        "bytes": 207503,
+        "LF": 2244,
+        "CR": 0,
+        "git_blob": "9d197136c90f5a26dc7752f99e9a8edbbbb63eb9",
+        "sha256": "40acf889dac413d7b78f1f7d82f63a1bc71fb2307a513ba9a3e0d9dcd98e1e00",
+        "full_raw_bytes_equal": true
+      },
+      {
+        "path": "work/research-log.md",
+        "bytes": 139926,
+        "LF": 688,
+        "CR": 0,
+        "git_blob": "3d740e38894edb6f3b60751249dee1f9ec03c79a",
+        "sha256": "17a813898655cbb62d951fc882d998b4f957ea67595c4553e7570c58461d7961",
+        "full_raw_bytes_equal": true
+      },
+      {
+        "path": "check/README.md",
+        "bytes": 52508,
+        "LF": 369,
+        "CR": 0,
+        "git_blob": "7fff8942513f8a9f6e2e17e8c17ae027383a33a2",
+        "sha256": "42181ada995a6fdd6eaf0d0c083deff62101fd28a24e04fa25f21e0d321d0263",
+        "full_raw_bytes_equal": true
+      },
+      {
+        "path": "check/batch27-manifest.json",
+        "bytes": 204976,
+        "LF": 4131,
+        "CR": 0,
+        "git_blob": "3bd1ddfaac145d368d19c44ea4e22033d9d490bd",
+        "sha256": "6270fc76f32717abdb3e840e7965fdded3d95dda8763580eeaa1f7f2d59cfcf6",
+        "full_raw_bytes_equal": true
+      }
+    ],
+    "complete_raw_bodies": 35,
+    "total_bytes": 1269758,
+    "all_equal": true,
+    "mathematical_program_executions": 0
+  },
+  "raw_readback_method": "GitHub fetch_file returned each complete UTF-8 body at the immutable research commit. Each original returned raw string was persisted, encoded and compared byte-for-byte with its frozen local file, full byte count, LF/CR counts, Git blob and SHA256. No body was replaced by metadata, a prefix or a sample.",
+  "research_roles": [
+    {
+      "proof": "BT1-23",
+      "author": "audit_native",
+      "complete_independent_reviewer": "root",
+      "scope": "Exact four-deformation two-port cone, singular matrices allowed, one paid union, actual finite calibration and SFN combination. Root chose the topic but supplied no BT proof step."
+    },
+    {
+      "proof": "TC1-14 and canonical v2 domain",
+      "author": "audit_scale with root formation contribution to the source-query window",
+      "complete_independent_reviewer": "audit_response",
+      "scope": "Original complete v1 review plus exact v2 domain addendum. Original review missed the generic upper-domain condition, which root found; both records preserved. Root is not a TC review vote."
+    },
+    {
+      "proof": "RT1-17",
+      "author": "audit_scale",
+      "complete_independent_reviewer": "audit_response",
+      "scope": "Complete canonical v2, exact radial pushforward and dependent source/stop/likelihood proofs, whole-component target count and all-real upper costs. Old arbitrary-order witnesses not transported."
+    },
+    {
+      "proof": "NC1-24 with mandatory NCS1-8",
+      "author": "audit_native",
+      "complete_independent_reviewer": "audit_scale",
+      "scope": "Full joint review of exact reference compensation, stopping and infinite-mass boundaries, actual C_R delta_R inequality and failure of the specified scalar optimization. No positive-exit adoption."
+    },
+    {
+      "proof": "Report transcription, source and integration boundaries",
+      "author": "root",
+      "checker": "audit_response",
+      "scope": "Full 351-LF report v2, source/intake/scope and six new navigation sections with bytewise reversal. Four explicit scope replacements requested; no additional mathematical review vote. Check v2 adds one missing Chinese negation and preserves original v1."
+    }
+  ],
+  "frozen_objects": {
+    "core_count": 21,
+    "core_bytes": 375841,
+    "all_original_bytes_preserved": true,
+    "proof_review_material": [
+      {
+        "path": "work/relative-two-port-affinity-batch27.md",
+        "source_scratch": "next-batch-relative-two-port-affinity.md",
+        "role": "BT author native; complete BT1-23",
+        "bytes": 25080,
+        "LF": 253,
+        "CR": 0,
+        "git_blob": "dd5f7a7b8bbc05138cc5277aae07a08d3b91ca61",
+        "sha256": "a941533088e684dfe554f5c204eb079b42b0dcab2e3acebb769c510c31e472bd"
+      },
+      {
+        "path": "input/relative-two-port-affinity-sources-batch27.json",
+        "source_scratch": "next-batch-relative-two-port-affinity-sources.json",
+        "role": "BT original 17-input author ledger",
+        "bytes": 13086,
+        "LF": 246,
+        "CR": 0,
+        "git_blob": "7440030ad8b8ef769ba513f1a0a7f73226517bda",
+        "sha256": "1c1c30e2408ce7de83bf3e6ca3e710382e2ca3a3e7c316fac00827aeb49d0b1f"
+      },
+      {
+        "path": "work/review-relative-two-port-affinity-batch27.md",
+        "source_scratch": "review-next-batch-relative-two-port-affinity.md",
+        "role": "BT complete nonauthor root review; no root formation contribution",
+        "bytes": 15796,
+        "LF": 122,
+        "CR": 0,
+        "git_blob": "900f05796c9712262d293b728d6401a97b592ab6",
+        "sha256": "6c6d440fd9226d90542fdd3131fd66afe11e8601da69d959589c8e42ccf27b0c"
+      },
+      {
+        "path": "input/batch27-history/target-complement-checkpoint.md",
+        "source_scratch": "next-candidate-target-complement-clock.md",
+        "role": "TC preserved pre-freeze checkpoint; history only, not separately adopted",
+        "bytes": 15835,
+        "LF": 174,
+        "CR": 0,
+        "git_blob": "090ec3595e5efe3cc6c32fe27b848d33c27a5203",
+        "sha256": "e29146dc86639425c3dae15ea1d84babf00d6d93c2d193836ba7374fe179127f"
+      },
+      {
+        "path": "work/target-complement-clock-batch27-v1.md",
+        "source_scratch": "next-batch-target-complement-clock-v1.md",
+        "role": "TC original v1; original review and RT input retained",
+        "bytes": 23610,
+        "LF": 251,
+        "CR": 0,
+        "git_blob": "b63dcbb55566a54c704c54dbbc7f0b145ddadd14",
+        "sha256": "3b11f1ad48b27ac1af6a04a88085428eea31441d7da5ee88687aaca6ebda20a7"
+      },
+      {
+        "path": "input/target-complement-clock-sources-batch27-v1.json",
+        "source_scratch": "next-batch-target-complement-clock-v1-sources.json",
+        "role": "TC original 17-input ledger unchanged",
+        "bytes": 13569,
+        "LF": 250,
+        "CR": 0,
+        "git_blob": "ea5988100504ebcfba94e5f85c40774a5b9e1b41",
+        "sha256": "b13ef9b3030e80d0057feb8554c958adbe5f02ae89d5f41907f50cb33d3e5132"
+      },
+      {
+        "path": "work/review-target-complement-clock-batch27.md",
+        "source_scratch": "review-next-batch-target-complement-clock-v1.md",
+        "role": "TC complete response review; missed generic domain explicitly recorded in separate addendum",
+        "bytes": 26614,
+        "LF": 170,
+        "CR": 0,
+        "git_blob": "de80c2f5481dd90e53e9d7079afba6197d1cdaec",
+        "sha256": "7f9f4715ed481f4e2417edc91547b16e89f5cd86dacce3541e7c9a7b60c9a174"
+      },
+      {
+        "path": "work/target-complement-clock-batch27.md",
+        "source_scratch": "next-batch-target-complement-clock-v2.md",
+        "role": "TC canonical v2; one six-byte domain clarification, root TC window formation role retained",
+        "bytes": 23616,
+        "LF": 251,
+        "CR": 0,
+        "git_blob": "e5820c34fc4fc4f50eab9056f426e81c62d638fc",
+        "sha256": "ed7883d6946ffce5532960f76a45f29642fdb9e82c7c84c8c4ce38067a057528"
+      },
+      {
+        "path": "input/target-complement-clock-versions-batch27.json",
+        "source_scratch": "next-batch-target-complement-clock-v2-revisions.json",
+        "role": "Exact reversible TC v1-v2 author record",
+        "bytes": 1614,
+        "LF": 33,
+        "CR": 0,
+        "git_blob": "480bb0d4d11f4e3370b141bf543f0217383490c2",
+        "sha256": "bbe443158356d322ae6a1844d4e040c810ed54a762afc1ab23cccf14cd7151f3"
+      },
+      {
+        "path": "input/target-complement-clock-sources-batch27.json",
+        "source_scratch": "next-batch-target-complement-clock-v2-sources.json",
+        "role": "TC v2 ledger; same 17 input rows plus version provenance",
+        "bytes": 14544,
+        "LF": 274,
+        "CR": 0,
+        "git_blob": "55fd5852fc245ab6d6db61698d39f41ba5076e06",
+        "sha256": "87edf54e2371032f5996eaee4ff9002dc5ca9d7409140c9524e19c2e6f191deb"
+      },
+      {
+        "path": "work/review-target-complement-clock-domain-batch27.md",
+        "source_scratch": "review-target-complement-clock-v2-domain-addendum.md",
+        "role": "TC bounded nonauthor response domain supplement; no new whole review vote",
+        "bytes": 8838,
+        "LF": 56,
+        "CR": 0,
+        "git_blob": "cfdd96421ffe25270d68e4a07879c7f80546093f",
+        "sha256": "9776ebbbbf006994b375839082a5539457ca02df797b9e617fa7affb33f4eeed"
+      },
+      {
+        "path": "work/radial-order-target-complement-batch27-v1.md",
+        "source_scratch": "next-batch-radial-order-target-complement-payment.md",
+        "role": "RT preserved original v1",
+        "bytes": 24359,
+        "LF": 248,
+        "CR": 0,
+        "git_blob": "8f50b31c82761f8895d49837a6e09520cf85f244",
+        "sha256": "c493f8686283f4cd2b6308704c040473d6bb2be7a23f26dd06f68152d5bf9e31"
+      },
+      {
+        "path": "input/radial-order-target-complement-sources-batch27-v1.json",
+        "source_scratch": "next-batch-radial-order-target-complement-payment-sources.json",
+        "role": "RT original 21-input ledger",
+        "bytes": 19778,
+        "LF": 328,
+        "CR": 0,
+        "git_blob": "c702b2e1004e2987dae7c9af8e2b580d4fd81dc7",
+        "sha256": "e6f50c70578063f2241d3af353638559b5565ab5c1056c7d4e64118456c18bf8"
+      },
+      {
+        "path": "work/radial-order-target-complement-batch27.md",
+        "source_scratch": "next-batch-radial-order-target-complement-payment-v2.md",
+        "role": "RT canonical v2; two-byte positive-domain clarification",
+        "bytes": 24361,
+        "LF": 248,
+        "CR": 0,
+        "git_blob": "d0f093d692838530f5acacf48b68c2205b72d8b3",
+        "sha256": "f43b700c31f2e30a229a9dc9e7c31ce089d843bf533ec2150fe6be6b3010f66b"
+      },
+      {
+        "path": "input/radial-order-target-complement-versions-batch27.json",
+        "source_scratch": "next-batch-radial-order-target-complement-payment-v2-revisions.json",
+        "role": "RT exact reversible v1-v2 version record",
+        "bytes": 1291,
+        "LF": 27,
+        "CR": 0,
+        "git_blob": "98e782cb7dd41045b45bd04c228f8ebb11d69a9d",
+        "sha256": "2f137fda1c50d1b572c6bbec4046ce4c52b4a2b1ce543af90d036dadc8df4d93"
+      },
+      {
+        "path": "input/radial-order-target-complement-sources-batch27.json",
+        "source_scratch": "next-batch-radial-order-target-complement-payment-v2-sources.json",
+        "role": "RT v2 ledger; unchanged 21 sources",
+        "bytes": 20453,
+        "LF": 344,
+        "CR": 0,
+        "git_blob": "2bc0a4c1a89d9054887da83e2a56ead4f5b55c22",
+        "sha256": "83f3f362d28b4b0c1d4d83e15e2ac8304191da8edd579b08d31e758ffa4d7ebc"
+      },
+      {
+        "path": "work/review-radial-order-target-complement-batch27.md",
+        "source_scratch": "review-next-batch-radial-order-target-complement-payment.md",
+        "role": "RT complete response nonauthor review, new radial pushforward independently re-proved",
+        "bytes": 31747,
+        "LF": 140,
+        "CR": 0,
+        "git_blob": "fbfcb90fede15fd6583a3cf4c362bb090f12aeb6",
+        "sha256": "b567c95d14885891b2aeb205d368d9af84fca72f1aebb53503c4ff5da454a279"
+      },
+      {
+        "path": "work/source-normalizer-compensation-batch27.md",
+        "source_scratch": "next-batch-source-normalizer-compensation.md",
+        "role": "NC author native; must adopt with scope supplement",
+        "bytes": 21248,
+        "LF": 259,
+        "CR": 0,
+        "git_blob": "177835cc4115859c7f7500954febe291df8d9202",
+        "sha256": "416e0d100a4b7afef5d9cc0e9a44bc3ff4dc0247c9f113e54950fcc1d306a0e0"
+      },
+      {
+        "path": "input/source-normalizer-compensation-sources-batch27.json",
+        "source_scratch": "next-batch-source-normalizer-compensation-sources.json",
+        "role": "NC original 10-input ledger; pre-supplement pending wording historical",
+        "bytes": 9032,
+        "LF": 155,
+        "CR": 0,
+        "git_blob": "1b2b04e8858d4842b9be240b19cd7e3827e5b0b1",
+        "sha256": "b3e4ff5924d2c9dc887cb1575652ccd02eaff496e5068e9ac52593a51c1971f4"
+      },
+      {
+        "path": "work/source-normalizer-scope-supplement-batch27.md",
+        "source_scratch": "next-batch-source-normalizer-scope-supplement.md",
+        "role": "NCS mandatory supplement: all-real impossible coarse rate, same-H exact scalar obstruction",
+        "bytes": 11269,
+        "LF": 158,
+        "CR": 0,
+        "git_blob": "ca989a409697e624e2797595d16b2c8e1ccca0dc",
+        "sha256": "1d2d6de0d4711bf715ad5c8bf567b1255c71e10d8294ada49fa7a63d1833b38a"
+      },
+      {
+        "path": "work/review-source-normalizer-compensation-batch27.md",
+        "source_scratch": "review-next-batch-source-normalizer-compensation.md",
+        "role": "NC+NCS complete joint nonauthor scale review; not a positive-exit theorem",
+        "bytes": 30101,
+        "LF": 302,
+        "CR": 0,
+        "git_blob": "42f11754c1ac871db729bbf83e623887ce868a3e",
+        "sha256": "e9b3ff06ca31cedeb528b34d6749fe83bf1d3d9f9b0c08e4eb2b03cbb54b03e4"
+      }
+    ],
+    "additional_check_version_objects": [
+      {
+        "source_scratch": "check-batch27-report-transcription-v2.md",
+        "role": "Canonical v2 report transcription check; one missing negation corrected, no new mathematical vote",
+        "path": "work/check-batch27-report-transcription.md",
+        "bytes": 21407,
+        "LF": 146,
+        "CR": 0,
+        "git_blob": "ae6c32c8c274918ebc5c9358ea88a2fd5fd4ed39",
+        "sha256": "d821fe2326b3a1e599b325e65e03e4f05f175ae322fed1b683f7f30bb3da7e98",
+        "mode": "100644"
+      },
+      {
+        "source_scratch": "check-batch27-report-transcription.md",
+        "role": "Original frozen check v1 preserved in full; superseded only for the missing negation",
+        "path": "input/batch27-history/check-report-v1.md",
+        "bytes": 21404,
+        "LF": 146,
+        "CR": 0,
+        "git_blob": "a912258fa2ba4a9f874c0d63f2e65ac80d8b1903",
+        "sha256": "92d484cc4ede38c9112b6bd82cb900fdba5ffb43ab5409b44db289536fcc47ab",
+        "mode": "100644"
+      },
+      {
+        "source_scratch": "check-batch27-report-transcription-v2-revisions.json",
+        "role": "Exact reversible single-character report-check version record",
+        "path": "input/check-report-versions-batch27.json",
+        "bytes": 2718,
+        "LF": 31,
+        "CR": 0,
+        "git_blob": "81064cee0deba02a3d932ae8f80e0a00d59feb9c",
+        "sha256": "5f2be676a12a077e27561f2e46105061665fcb3227d31020b8c6cbbfb86f3d28",
+        "mode": "100644"
+      }
+    ],
+    "author_versions": "TC and RT original v1 and canonical domain-clarified v2, unchanged input arrays and exact reversible records are preserved. NC must be adopted together with NCS; original pending phrases remain historical.",
+    "report": "Four explicit scope clarifications yielded the fully checked 23639B/351LF report v2. The report check itself has original v1 plus v2 with exactly one missing Chinese negation restored; no extra whole-proof vote."
+  },
+  "source_scope": {
+    "source_count": 45,
+    "listed_published_paths": 68,
+    "matching_path_tree_pairs": 136,
+    "internal_inputs": 4,
+    "source_index": {
+      "bytes": 87349,
+      "LF": 1582,
+      "CR": 0,
+      "git_blob": "ab90b204d07b9b4da949fbbd7a741b9c31fe6087",
+      "sha256": "36f32827e0f085199ddc391b4e8f64818235a8be72d1fdcd3ef65c12382545f6"
+    },
+    "source_ledger_path": "input/batch27-source.json",
+    "frontier": "Six complete peer reports at 7f26 plus peer332 ENTRY LF1-100; later changed peers are preserved without automatic proof adoption. Next-batch frontiers and HS/JPA/DRC are not B27 premises.",
+    "adoption": "HG/KS/NS/SP/SR/SL/AF/RA and older exact input boundaries remain; SFN and TK adopted only at declared whole/range review depth. Priority two-port A+B sigma_u sigma_v belongs to SRB/TK; the new BT result is the four-deformation relative comparison and actual budget.",
+    "cross_unit_policy": "All 13 units have equal status. Claims are judged by actual assumptions, proof and source depth; no other unit path was changed."
+  },
+  "integrity": {
+    "new_mathematical_programs": 0,
+    "mathematical_program_executions": 0,
+    "ancestor_checker_replays": 0,
+    "independent_mathematical_replays": 0,
+    "metadata_repair_history": "Full report check records a read-only metadata assertion using the wrong historical snapshot name; corrected before any write. Truncated displays were reopened before full-reading claims. Source length 79->57, four report scope clarifications and one check negation have exact retained records; no mathematical program ran. The first publication-preparation attempt used 68 unique listed paths as the expected count for two separate tree comparisons; it failed at its guard before any copy or write. Read-only diagnosis confirmed 68 paths and 136 tree matches, corrected in a new preparation script. The second preparation attempt copied the three exact new review-history objects, then its generic Markdown scanner mistook the NC TeX product for a file link; no manifest or payload was frozen. The third script keeps those three copies byte-identical and excludes backslash-bearing TeX targets from file-link parsing.",
+    "failed_ref_updates": 0,
+    "forced_updates": 0,
+    "deletions": 0,
+    "other_unit_writes": 0,
+    "identity_boundary": "Byte hashing, copying, source/tree/version checks, link parsing and raw-body comparison are material-integrity operations, not mathematical tests."
+  },
+  "preserved_navigation": {
+    "ENTRY.md": {
+      "bytes": 15846,
+      "LF": 97,
+      "CR": 0,
+      "git_blob": "b4a4733cd4e3cdda4f8b83548b7509b39abc19be",
+      "sha256": "999666079208096beec1eef549bd60c256b4329a23377a3ad00aee783c16400b"
+    },
+    "README.md": {
+      "bytes": 66913,
+      "LF": 521,
+      "CR": 0,
+      "git_blob": "5f10adb020bb54027b9a5f8de70e6192246f4292",
+      "sha256": "5b3b3107d418c85196ab2c04aad12a15a6f82c9048273d3ddc744e6b267783ea"
+    },
+    "input/README.md": {
+      "bytes": 30980,
+      "LF": 191,
+      "CR": 0,
+      "git_blob": "df0b8a31b3f93bfeec2e7d733e5fdd804aba784c",
+      "sha256": "5550ec1756223151789fa051578f9abbfed3ae8fc0dcc3adfc99a576d8fefd87"
+    },
+    "output/status.md": {
+      "bytes": 200979,
+      "LF": 2195,
+      "CR": 0,
+      "git_blob": "64eed12ebc62dfbe7cebf089ccfbe0c9d05edb86",
+      "sha256": "4962bd946ac5601618ae72b642ce3bd6a6cbbd717e3562f39a21dd62b670979a"
+    },
+    "work/research-log.md": {
+      "bytes": 137190,
+      "LF": 673,
+      "CR": 0,
+      "git_blob": "1a638dfbc37a18ea0e04a6e89c713318cdeeef5a",
+      "sha256": "b8a21ed484485e9bee4e59d2cf68748268bedbf2202ea9e907c456501be512fa"
+    },
+    "check/README.md": {
+      "bytes": 50992,
+      "LF": 359,
+      "CR": 0,
+      "git_blob": "04e2aa5f975864b21bfbe8b1e6729b9623e119ea",
+      "sha256": "d5d975cbf1850f646cc4e19163c480dfd7cadb8fe81db3771ff50cbd137d9a83"
+    }
+  },
+  "remaining_inputs": [
+    "Original retained small-source histories outside the once-paid HG/EA/BT/TC union still need a vanishing upper bound; NC/NCS rule out only the specified scalar cutoff combination.",
+    "Uniform coverage of every bad scale by one fixed-constant H family and the actual cubic non-Gaussian amplitude remain unpaid.",
+    "Fixed pure-power normalization, all-real-mesh unique S-prime law and all Schwartz mixed moments, same final-field non-Gaussianity, full OS/clustering, smooth separated correlations and all finite-admissible Mobius/SCT remain open."
+  ],
+  "next_batch_boundary": "HS fixed-H scale-interface and maximal-family scalar obstruction, and JPA joint-prefix amplitude with exact auxiliary minor, are separately reviewed work for B28. Later DRC geometry requires its own completed independent review.",
+  "receipt_preparation": {
+    "observed_main": "2b2f02e2ebb0c7ef913926a6fa0612bdb2e4d53d",
+    "observed_tree": "418cb97095b205693c6495b08133397c172021fa",
+    "non_directory_leaves": 7472,
+    "own_leaves": 535,
+    "all_own_entries_match_published_research": true,
+    "scope": "Preparation observation only. If main advances, rebuild this receipt on a fresh actual parent preserving every old leaf. This record does not assert its own future successful publication."
+  },
+  "self_reference_policy": "This receipt records completed research operations and excludes its own future commit/hash. Its eventual actual parent, commit and complete raw-body equality are separately verified after execution."
+}
