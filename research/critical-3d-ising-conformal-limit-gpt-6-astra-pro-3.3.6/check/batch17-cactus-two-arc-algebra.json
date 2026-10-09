@@ -1,0 +1,16 @@
+{
+  "formal_variables": [
+    "p",
+    "r",
+    "x",
+    "y"
+  ],
+  "physical_restriction": "0<p,r<1; x=-log(p); y=-log(r)",
+  "coefficient": {
+    "(1, 1)": "-4*p*r*(p - r)**2*(p*r - 1)**2",
+    "(1, 0)": "-2*p*(r - 1)*(r + 1)*(p*r - 1)*(p**3*r - p**2*r**3 + p**2*r**2 - 3*p**2*r + 3*p*r**2 - p*r + p - r**2)",
+    "(0, 1)": "2*r*(p - 1)*(p + 1)*(p*r - 1)*(p**3*r**2 - p**2*r**2 - 3*p**2*r + p**2 - p*r**3 + 3*p*r**2 + p*r - r)",
+    "(0, 0)": "(p - 1)*(p + 1)*(r - 1)*(r + 1)*(p*r - 1)**2*(p**2*r + p*r**2 - 4*p*r + p + r)"
+  },
+  "assertion": "PASS: polynomial expansion, negative mixed-length coefficient, positive constant factor, and absence of pure squared-length terms."
+}

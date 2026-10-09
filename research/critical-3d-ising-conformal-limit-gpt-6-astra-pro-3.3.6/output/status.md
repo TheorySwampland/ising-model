@@ -8,6 +8,9 @@ The complete original non-Gaussian conformal scaling-limit proposition is **unre
 
 | Result | Strongest claim and scope | Evidence |
 | --- | --- | --- |
+| Whole boundary certificate cost | \(\kappa_L\asymp\chi(L)\), \(b_L^2\kappa_L\ge c\), and \(\sup_{L,h}\) of the common affine response certificate is at most \(C\chi(R)^2/R^3\), with tail \(R/L\). The retained radius is a susceptibility level. This is not a \(\delta_R\) upper bound and proves no slow critical sequence. | [BC](../work/batch17-boundary-certificate-cost.md), [complete review](../msg/batch17-review-boundary-certificate.md) |
+| Complete even posterior and local deficit certificate | Arbitrary-strength independent symmetric local channels under off-diagonal row/trace geometry have \(V_m\le K_eaA_e\) and \(0\le\delta_Y=\mathcal J-V_m\le\delta\); explicit geometry gives \(\delta_Y\ge3A_e/4\). The original hard grid still captures \(O(m_R^2)\) of the deficit. General \(O(aA_e)\) order is sharp in a varying finite-star family. | [EE](../work/batch17-even-posterior-certificate.md), [complete review](../msg/batch17-review-even-posterior.md) |
+| Arbitrary two-position retained endpoint margin | Exact \(2K-\mathcal E-D_0=g(1-g^2)\alpha\gamma(\alpha-\gamma)^2+2B_{ab}\alpha^2\gamma^2\ge0\) under full overlap M-matrix precision. Any finite cactus with at most two actual effective source positions per cycle has \(\mathcal E_I+D_0\le2K\), with arbitrary observers and unbalanced arcs. The unrestricted B16 failure survives. | [CM](../work/batch17-cactus-endpoint-margin.md), [complete review](../msg/batch17-review-cactus-two-source.md) |
 | Physical retained-source coefficient two fails | Positive homogeneous 256-cycle with unit source and all observers has \(2.0007<(\mathcal E+D_0)/K<2.0008\); genuine physical cone, stable long-circle family and necessary compensated \(\alpha>2.002\). Bare-cycle and unicycle results survive; no original-cubic negation. | [CF](../work/batch16-cycle-retained-margin-counterexample.md), [complete review](../msg/batch16-review-cycle-retained-margin.md) |
 | Exact magnetic crossover and natural boundary radius | Bounded \(u_R(\theta)\) is equivalent to MR23's fixed-amplitude comparison and requires all-scale \(\chi(R)\ge cR^{3/2}\). The radius has \(c\sqrt{\chi(R)}\le L_R\le CR\); \(\delta_{S,R}\ge\eta(C_R/W_R^2)/(16b_{L_R(\eta/2)}^2)\) at retained variance. The boundary amplitude has no proved uniform bound. | [MC](../work/batch16-magnetic-crossover-boundary.md), [complete review](../msg/batch16-review-magnetic-crossover.md) |
 | Complete hard-observation posterior under geometric control | Uniform off-diagonal spin row and trace-square bounds give the exact-denominator full-posterior bound and \(L^2\) approximation by \(\sum_i s_iT_i\). Countable records need no reliability budget. An actual \(N_R\asymp R\) hard window has \(\mathcal J_R/\delta_R=O(m_R^2)\to0\) through all real scales and on the same retained domains. | [HO](../work/batch16-posterior-off-diagonal.md), [complete review](../msg/batch16-review-posterior-off-diagonal.md) |
@@ -85,7 +88,15 @@ The complete original non-Gaussian conformal scaling-limit proposition is **unre
 | Full admissible Möbius covariance | Not established. |
 | Rigorous negation of this exact statement | Not obtained. |
 
-## Next estimate after batch 16
+## Next estimate after batch 17
+
+The [seventeenth batch](batch-17.md) pays the complete common affine boundary optimization and exposes its all-scale susceptibility cost. The main pending estimate must retain actual nonlinear response, pair the realized-domain intercept and slope, or establish the normalized boundary amplitude directly. An upper bound on a lower certificate never bounds the actual Binder deficit. No original-model violating susceptibility sequence is asserted.
+
+The complete local posterior now includes its even subtraction and a positive hard-record certificate. The separated critical grid still captures a vanishing fraction of the actual deficit. Any further posterior route needs new physical structure outside that geometry, with its original normalization and channel law proved.
+
+The retained cycle coefficient two is valid on the larger arbitrary-two-effective-position class. The remaining finite question concerns three or more actual effective positions and compensation between monomials. No arbitrary-source sufficient constant or exact three-position counterexample has been obtained. All original field-limit, moment, OS and Möbius obligations in the table above remain unresolved.
+
+### Historical next estimate after batch 16
 
 The [sixteenth batch](batch-16.md) identifies the boundary amplitude \(W_Rb_{L_R(\eta/2)}/\sqrt{C_R}\) as the next precise original-model estimate. The covariance-defined radius is bracketed at all real scales; a uniform amplitude bound or a different positive ordinary Binder event on the same current domain is still missing. The homogeneous crossover criterion is equivalent to the earlier response comparison, and its necessary all-scale susceptibility floor is strictly more than a limsup exponent statement.
 

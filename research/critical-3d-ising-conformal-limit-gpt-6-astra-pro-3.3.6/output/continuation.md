@@ -1,6 +1,6 @@
 # Continuation checkpoint
 
-Unit: Ising 3.3.6. Checkpoint: 2026-10-09 UTC, after review of the sixteenth mathematical batch. This is a resumable research record; the original problem is still active.
+Unit: Ising 3.3.6. Checkpoint: 2026-10-09 UTC, after review of the seventeenth mathematical batch. This is a resumable research record; the original problem is still active.
 
 ## Governing target
 
@@ -9,6 +9,20 @@ Read the unchanged [ENTRY](../ENTRY.md), [complete problem](../input/problem.md)
 The frozen predecessor is the Defect unit at commit 11f4cb071a9f4fc96087f31676fd34b64c152979, in research/critical-3d-ising-conformal-limit-defect/. All predecessor and peer paths are read-only. The [intake](../input/intake.md) fixes the original source provenance. The [status](status.md) records every original completion obligation separately.
 
 ## Strongest accepted interface
+
+The [seventeenth batch](batch-17.md), [direction/intake](../msg/batch17-direction-and-intake.md) and [interface audit](../msg/batch17-interface-audit.md) are the current starting point. BC, EE and CM each have a complete nonparticipant PASS review of the unchanged author freeze.
+
+* [BC](../work/batch17-boundary-certificate-cost.md) proves \(\kappa_L\asymp\chi(L)\), \(b_L^2\kappa_L\ge c\), \(\kappa_{L_R(\gamma)}\asymp_\gamma\chi(R)\), and \(A_R(\eta)\ge c_\eta R^{3/2}/\chi(R)\). The entire common affine certificate, optimized over every radius and positive field, is bounded by \(C\chi(R)^2/R^3\), with \(R/L\) decay beyond source scale. This is a ceiling on that lower-certificate family, not on \(\delta_R\). Actual nonlinear or paired realized-domain coefficients remain possible new inputs.
+* [EE](../work/batch17-even-posterior-certificate.md) proves \(V_m\le K_eaA_e\) for every degree of the centered original source-square posterior under the explicit distinct-site row/trace geometry, with arbitrary strength, hard records and fixed-scale countable completion. The complete local deficit obeys \(0\le\delta_Y=\mathcal J-V_m\le\delta\), and \(\delta_Y\ge3A_e/4\) at the displayed constants. The enlarged \(\rho<1\) domain is for energy; the earlier HO function estimate keeps its own domain. On the original separated grid, \(\delta_Y=A_e[1+O(R^{-2/3})]\) and \(\delta_Y/\delta_R=O(m_R^2)\to0\).
+* [CM](../work/batch17-cactus-endpoint-margin.md) proves an exact nonnegative endpoint remainder for arbitrary two-position nonnegative sources when the full physical overlap precision is an M-matrix. Positional balance is removed. The actual CC effective-source and articulation identities give \(\mathcal E_I+D_0\le2K\) on every finite cactus with at most two positive effective positions per cycle, with arbitrary observers. A violating cactus must have a cycle with at least three effective positions; no three-position counterexample is asserted. B16's unrestricted physical failure remains unchanged.
+
+The next original-model effort should retain the nonlinear plus-box response, compare the actual \(W_{S,R}\) and \(B_{R,L}(S)\) together on the variance-retention event, or bound the normalized amplitude directly. A matching estimate \(b_{L_R}\asymp\chi(R)^{-1/2}\) would still need all-scale \(\chi(R)\ge cR^{3/2}\) before it supplies that amplitude. The finite follow-up is a paid many-source cycle compensation. Repeating common-radius optimization or sparse local-posterior expansion has no new evidence of helping.
+
+The exact initial and later Forum routing scopes are preserved. The new VCB and MDS links are not adopted proofs in this batch and remain candidates for a future complete source intake. Only three new successful mathematical program executions occurred, all in CM; its upgraded certificate reads saved original rational moments and does not re-enumerate spins. No previous-batch checker was replayed.
+
+### Retained sixteenth-batch interface
+
+The following B16 checkpoint is historical; its proofs and counterexample remain unchanged.
 
 The [sixteenth batch](batch-16.md), [direction/intake](../msg/batch16-direction-and-intake.md) and [interface audit](../msg/batch16-interface-audit.md) are the current starting point. All three author manuscripts have complete nonparticipant PASS reviews and unchanged author freezes.
 

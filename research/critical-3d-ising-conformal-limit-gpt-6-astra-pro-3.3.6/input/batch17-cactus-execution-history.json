@@ -1,0 +1,77 @@
+{
+  "unit": "Ising 3.3.6",
+  "batch": 17,
+  "branch": "/root/b17_cactus",
+  "recorded_utc": "2026-10-09 10:53:47 UTC",
+  "successful_mathematical_executions": 3,
+  "precomputation_import_failures": 1,
+  "mathematical_program_invocations": 4,
+  "records": [
+    {
+      "sequence": 1,
+      "kind": "successful exact original-spin computation",
+      "command": "uv run --no-project python research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/check/batch17-cactus-two-source.py",
+      "program": "check/batch17-cactus-two-source.py",
+      "result": {
+        "chunk_id": "e07da1",
+        "wall_time_seconds": 0.000022314,
+        "exit_code": 0,
+        "original_token_count": 97,
+        "output": "{\"status\": \"PASS\", \"output\": \"/workspace/scratch/5886dd6d978d/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/check/batch17-cactus-two-source.json\", \"whole_coefficient\": 2.238095238095238, \"whole_residual_ratio\": 1.6377750653358067, \"blocks\": [{\"block\": \"left\", \"residual_ratio\": 1.402274067051702}, {\"block\": \"right\", \"residual_ratio\": 1.7916796806955497}]}\n"
+      },
+      "scope": "128 original spin states, two 16-state blocks, positive effective sources, full and source-omitting windows, initially weaker coefficient 1+2/(1+g)."
+    },
+    {
+      "sequence": 2,
+      "kind": "environment failure before mathematical computation",
+      "command": "uv run --no-project python research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/check/batch17-cactus-two-arc-algebra.py",
+      "program": "check/batch17-cactus-two-arc-algebra.py",
+      "result": {
+        "chunk_id": "5d3ca9",
+        "wall_time_seconds": 0.000027752,
+        "exit_code": 1,
+        "original_token_count": 71,
+        "output": "Traceback (most recent call last):\n  File \"/workspace/scratch/5886dd6d978d/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/check/batch17-cactus-two-arc-algebra.py\", line 9, in <module>\n    import sympy as s\nModuleNotFoundError: No module named 'sympy'\n"
+      },
+      "scope": "ImportError for absent SymPy; no symbolic expression was evaluated and no result JSON was written."
+    },
+    {
+      "sequence": 3,
+      "kind": "successful exact symbolic computation",
+      "command": "uv run --no-project --with sympy python research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/check/batch17-cactus-two-arc-algebra.py",
+      "program": "check/batch17-cactus-two-arc-algebra.py",
+      "result": {
+        "chunk_id": "f8db7f",
+        "wall_time_seconds": 10.001649051,
+        "session_id": 30103,
+        "original_token_count": 0,
+        "output": ""
+      },
+      "completion": {
+        "chunk_id": "c073d1",
+        "wall_time_seconds": 0.000022865,
+        "exit_code": 0,
+        "original_token_count": 189,
+        "output": "Downloading sympy (6.0MiB)\n Downloaded sympy\nInstalled 2 packages in 20ms\n{\n  \"formal_variables\": [\n    \"p\",\n    \"r\",\n    \"x\",\n    \"y\"\n  ],\n  \"physical_restriction\": \"0<p,r<1; x=-log(p); y=-log(r)\",\n  \"coefficient\": {\n    \"(1, 1)\": \"-4*p*r*(p - r)**2*(p*r - 1)**2\",\n    \"(1, 0)\": \"-2*p*(r - 1)*(r + 1)*(p*r - 1)*(p**3*r - p**2*r**3 + p**2*r**2 - 3*p**2*r + 3*p*r**2 - p*r + p - r**2)\",\n    \"(0, 1)\": \"2*r*(p - 1)*(p + 1)*(p*r - 1)*(p**3*r**2 - p**2*r**2 - 3*p**2*r + p**2 - p*r**3 + 3*p*r**2 + p*r - r)\",\n    \"(0, 0)\": \"(p - 1)*(p + 1)*(r - 1)*(r + 1)*(p*r - 1)**2*(p**2*r + p*r**2 - 4*p*r + p + r)\"\n  },\n  \"assertion\": \"PASS: polynomial expansion, negative mixed-length coefficient, positive constant factor, and absence of pure squared-length terms.\"\n}\n"
+      },
+      "scope": "The unchanged fixed expression was expanded after uv installed SymPy; no parameter sample, graph enumeration, optimizer, or sign inference from unphysical free length variables."
+    },
+    {
+      "sequence": 4,
+      "kind": "successful exact consequence calculation from saved B17 spin data",
+      "command": "uv run --no-project python research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/check/batch17-cactus-margin-certificate.py",
+      "program": "check/batch17-cactus-margin-certificate.py",
+      "result": {
+        "chunk_id": "63511d",
+        "wall_time_seconds": 0.000022063,
+        "exit_code": 0,
+        "original_token_count": 70,
+        "output": "{\"status\": \"PASS\", \"whole_retained_margin\": 28.212719748591358, \"window_retained_margin\": 224.50146085650704, \"output\": \"/workspace/scratch/5886dd6d978d/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/check/batch17-cactus-margin-certificate.json\"}\n"
+      },
+      "scope": "New coefficient-two and exact remainder equalities checked using existing raw rational E,K,D0,V,g from the first execution; no spin model rerun."
+    }
+  ],
+  "no_old_checker_execution": true,
+  "no_scan_or_optimization": true,
+  "no_model_simulation": true
+}

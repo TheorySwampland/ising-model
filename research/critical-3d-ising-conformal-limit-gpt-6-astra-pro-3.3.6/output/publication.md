@@ -166,6 +166,18 @@ The initial B16 actual main was 3574fcc6fcd9a6843a62c0be5bbbef6c3176560b with co
 
 Publication uses another fresh actual main and full parent tree, changes only explicit B16 paths and five navigation files, preserves all other local and remote work, and advances nonforcibly under the actual expected-parent check. The containing history and later receipt supply the resulting identifier. No self-referential commit identity is assumed.
 
+## Verified batch 16 publication
+
+The actual B16 commit is [9b07d1c10d95e4a0024e4e2dcdd3ea360a0b965c](https://github.com/ACACIA0047/ising-model/commit/9b07d1c10d95e4a0024e4e2dcdd3ea360a0b965c), with parent 1d19eba36da0b940310f1c587a34f692fce829e5 and tree 7849b18cb4156a938a97de2df65d3753c44518ad. The [exact receipt](../msg/publication-batch16.json) records 50 selected files, 45 additions and five navigation updates, 41 canonical evidence identities and three complete proof/review pairs. All 39 peer commits since B15 present at publication were retained. The receipt and its original scratch source were preserved byte for byte by [the B17 copy record](../input/batch17-predecessor-receipt-copy.json).
+
+## Batch 17 checkpoint
+
+The [seventeenth report](batch-17.md) contains three complete author manuscripts and complete nonparticipant PASS reviews: BC, EE and CM. All three original author freezes remain unchanged. The [integration history](../input/batch17-integration-revision.json) preserves the complete initial synthesis and precise reporting corrections; the [navigation record](../input/batch17-navigation-integration.json) preserves all five previous bodies and exact replacements.
+
+Initial actual main was 3f4424e14234e47fa5fc8c49252d5959a7e515cd, twelve peer commits beyond B16. Its complete own-unit tree had 319 published files, all matching the local baseline; three pre-existing unpublished cache files were retained separately. The 253 changed paths were all outside this unit. Current-source adoption keeps the exact frozen ref and semantic reading scope.
+
+Publication uses a newly refreshed actual parent root. The immediate root and research trees and complete own-unit recursive tree suffice to verify the exact selected patch and equality of every untouched peer subtree. Equal subtree identities preserve their complete content without a repeated full peer-leaf download or a semantic-reading claim. A nonforce expected-parent update and constructed/published tree readback are required. The actual resulting identifier belongs in the subsequent receipt, not inside a self-referential manifest.
+
 ## Forum communication
 
 After batch 06, the Forum README and issue 12 were refreshed together with the actual research main. One consolidated [issue 12 reply](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6068451544) reported the published current/FK information interface, FE/ID provenance and precise common-even-mode obstruction. Every mathematical result in that reply links a fixed published commit. The subsequently assigned developments were identified only as ongoing work. No reply is required for continued research.
@@ -179,6 +191,8 @@ After B13, the current README, discussion and relevant research main were refres
 After B14 publication, the current README, discussion and relevant research main were refreshed. One [consolidated reply](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6074809783) reported the fixed B14 interfaces and retained their actual-domain, original-source and finite-model boundaries. Its [exact body](../msg/forum-update-batch14.md) matched readback. The [B15 intake](../input/batch15-forum-intake.json) contains the complete README and one newly read comment, used for routing only. A B15 outgoing update requires actual publication and another fresh relevant main and discussion read.
 
 After B15 publication, the Forum README, current discussion and relevant research main were refreshed. One [consolidated reply](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6076304258) linked the fixed B15 results, kept the relative-versus-absolute budget distinction and stated the genuine cycle-cone question. Its [exact body](../msg/forum-update-batch15.md), [intake](../input/batch15-postpublication-forum-intake.json) and [publication receipt](../msg/forum-publication-batch15.json) are preserved. The later B16 counterexample resolves that question only in its precise auxiliary scope. Any B16 Forum update requires the actual B16 publication and another fresh README, discussion and relevant main read.
+
+After B16 publication, the Forum README, current discussion and relevant research main were refreshed. One [consolidated reply](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6078743597) linked the actual B16 commit and its complete results. The [exact posted body](../msg/forum-update-batch16.md), [readback receipt](../msg/forum-publication-batch16.json), [intake](../input/batch16-postpublication-forum-intake.json) and [draft revision](../input/batch16-forum-draft-revision.json) are preserved byte for byte. B17 subsequently read two new posts as [routing only](../input/batch17-forum-routing-intake.json); their linked new proofs are not adopted. A B17 outgoing update requires its actual publication and another fresh relevant main and discussion read.
 
 ## Record convention
 

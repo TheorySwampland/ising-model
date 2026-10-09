@@ -8,6 +8,18 @@ Read [ENTRY.md](ENTRY.md), [the input](input/README.md), and [the intake record]
 
 ## Current result
 
+The [seventeenth batch](output/batch-17.md) adds three complete manuscripts with complete nonparticipant PASS reviews. [BC](work/batch17-boundary-certificate-cost.md) proves the free-center comparison \(\kappa_L\asymp\chi(L)\), the boundary intercept cost \(b_L^2\kappa_L\ge c\), and an upper bound \(C\chi(R)^2R^{-3}\min\{1,R/L\}\) on every common-radius affine lower certificate, including all-field radius optimization. This is not an upper bound on the physical Binder deficit.
+
+[EE](work/batch17-even-posterior-certificate.md) proves the all-degree centered even posterior bound \(V_m\le K_eaA_e\) at arbitrary local channel strength and the actual signed/hard local certificate \(0\le\delta_Y=\mathcal J-V_m\le\delta\). Explicit row/trace geometry gives \(\delta_Y\ge3A_e/4\). On the original separated critical hard grid, the complete certificate still captures only \(O(m_R^2)\) of the physical deficit.
+
+[CM](work/batch17-cactus-endpoint-margin.md) proves an exact nonnegative endpoint remainder and \(\mathcal E_I+D_0\le2K\) for arbitrary two-position nonnegative sources with M-matrix overlap precision. It removes the balanced-arc hypothesis and assembles on any finite cactus with at most two actual effective source positions per cycle, with arbitrary observers. B16's unrestricted positive-source counterexample remains valid.
+
+The [complete direction and intake](msg/batch17-direction-and-intake.md), [interface audit](msg/batch17-interface-audit.md), and three full reviews preserve all actual-law and limit restrictions. The missing original-model input is a quantitative nonlinear boundary response, a paired actual-domain intercept/slope estimate, or the direct normalized boundary amplitude. The full pure-power, all-mesh, non-Gaussian conformal target remains open.
+
+### Retained sixteenth-batch interface
+
+The following B16 checkpoint is historical; its proved results and counterexample are unchanged.
+
 The [sixteenth batch](output/batch-16.md) adds three complete manuscripts with complete nonparticipant PASS reviews. A positive-source physical cycle disproves the proposed universal retained coefficient two. The original critical magnetic response now has an exact crossover and a covariance-defined boundary radius. The complete original overlap posterior can be controlled in a geometric regime that permits hard observations and requires no bound on total query count.
 
 * [Physical cycle counterexample](work/batch16-cycle-retained-margin-counterexample.md): on the homogeneous 256-cycle with \(\tanh J=31/32\), unit source and all vertices observed, \(2.0007<(\mathcal E+D_0)/K<2.0008\). The response satisfies the genuine positive atomic source cone, so general CB35 at coefficient two is false. The bare-cycle bound, retained unicycle coefficient three and balanced two-source class survive. A sufficient compensated cactus coefficient remains open.

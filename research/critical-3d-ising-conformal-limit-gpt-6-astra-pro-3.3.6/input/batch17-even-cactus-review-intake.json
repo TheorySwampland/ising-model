@@ -1,0 +1,406 @@
+{
+  "unit": "Ising 3.3.6",
+  "batch": 17,
+  "reviewer": "/root/b17_even",
+  "author": "/root/b17_cactus",
+  "recorded_utc": "2026-10-09T11:06:03.110950+00:00",
+  "verdict": "PASS for the complete exact frozen CM1-CM26 manuscript within its stated finite, conditional, and failure scope; no author amendment requested.",
+  "parent_supplied_current_ref": "3f4424e14234e47fa5fc8c49252d5959a7e515cd",
+  "published_B16_snapshot_supplied_by_parent": "9b07d1c10d95e4a0024e4e2dcdd3ea360a0b965c",
+  "new_remote_fetch_by_reviewer": false,
+  "reviewed_main": {
+    "path": "work/batch17-cactus-endpoint-margin.md",
+    "bytes": 26387,
+    "literal_lf": 411,
+    "sha256": "58178ae7a8f115464cc1e6f943dc83c85858ca26ae20a8a3aba89ebd66f9d125",
+    "git_blob": "6e4bae6b2294b9061327964db3800d3d4dbb0846",
+    "content": "# B17: the endpoint charge margin for an arbitrary two-position source\n\nUnit: **Ising 3.3.6**. Author: **/root/b17_cactus**. Date: **2026-10-09 UTC**. Status: complete author manuscript, to be frozen with its source and execution record before a complete nonauthor review. Earlier mathematical manuscripts remain unchanged.\n\nThe coefficient-two retained margin is valid for every nonnegative source supported at at most two positions on an arbitrary finite positive cycle, with every vertex allowed to be observed:\n\\[\n \\boxed{\\mathcal E_I+D_0\\le 2K.}\n \\tag{CM1}\n\\]\nThe two complementary arc transmissions need not agree. This removes the positional balance hypothesis in B15 CB36–CB43. The new proof uses the endpoint charges of a geometric-mean potential for the actual overlap covariance. It does not require a sign estimate for the two-arc integral formula.\n\nMore generally, the same conclusion holds in any finite free zero-field pair ferromagnet whose full overlap precision is an M-matrix, provided the original source has at most two support positions. On a cactus, the accepted exact source compensation then gives CM1 whenever the **actual effective source on each cycle block** has at most two support positions. The number, arrangement, and length of those cycles are unrestricted. Observers have no port restriction.\n\nThe arbitrary-source compensated coefficient remains open. B16's positive physical counterexample has more than two source positions and is consistent with the result here. A retained-margin counterexample must have at least three effective source positions in some cycle block. No three-position counterexample is constructed or asserted.\n\n## 1. Original model and normalization\n\nLet \\(H\\) be a finite free zero-field Ising model with finite nonnegative pair couplings. Combine parallel pair interactions and delete zero-coupling edges when discussing its blocks. For a nonnegative source, retain\n\\[\n X=\\sum_xw_x\\sigma_x,\\qquad C=EX^2,\\qquad\n F_i=E(X\\sigma_i),\\qquad p_i=F_i^2,\n\\]\n\\[\n G_{ij}=E(\\sigma_i\\sigma_j),\\qquad\n c_{ij}=G_{ij}^2,\\qquad Q=c^{-1},\n\\]\n\\[\n K=\\frac{3C^2-EX^4}{2},\\qquad\n D_0=\\sum_iw_iF_i^3,\\qquad\n \\mathcal E=p^TQp,\n\\]\n\\[\n \\mathcal D=\\mathcal E-D_0,\\qquad\n \\mathcal H=K-D_0.\n \\tag{CM2}\n\\]\nFor a window \\(I\\), use \\(\\mathcal E_I=p_I^Tc_I^{-1}p_I\\), with value zero for the empty window. Every \\(F_i\\), including those at observed sites, uses the complete original source. Finite couplings give full spin and overlap support, so each nonempty overlap covariance is SPD. All raw formulas include the zero source. Normalization is used only when \\(C>0\\), with \\(\\delta=K/C^2\\).\n\nThe structural hypothesis for the matrix part is\n\\[\n Q_{ij}\\le0\\quad(i\\ne j).\n \\tag{CM3}\n\\]\nThe complete B13 CQ proof and its complete review establish this for every finite cactus. CM3 is an explicit assumption for a different finite graph; no such sign is claimed for the original critical cubic lattice.\n\nThe two source positions in Sections 2–3 are distinct vertices \\(a,b\\), and\n\\[\n X=\\alpha\\sigma_a+\\gamma\\sigma_b,\n \\qquad \\alpha,\\gamma\\ge0,\\qquad g=G_{ab}\\in[0,1).\n \\tag{CM4}\n\\]\nDistinct spins have correlation strictly below one because the original law has full support. If the two vertices lie in the same positive-edge component, \\(g>0\\). The zero-correlation case is handled below without dividing by \\(g\\).\n\n## 2. Geometric mean and endpoint charge\n\nPut\n\\[\n u_i=G_{ia},\\qquad v_i=G_{ib},\\qquad\n z_i=u_iv_i,\\qquad h=Qz,\\qquad\n \\mathcal V=z^TQz.\n \\tag{CM5}\n\\]\nHere \\(u^2=c_{\\cdot a}\\), \\(v^2=c_{\\cdot b}\\), and the squares are componentwise. The letter \\(v\\) in this section denotes one response column; effective block weights in Section 4 carry a superscript.\n\nThe nonnegative charge of this geometric mean is the two-label case of CQ19. The stronger endpoint contribution is also present in CQ4 after polarization. The following argument reconstructs exactly the needed statement from \\(Qc=I\\).\n\nWrite \\(A_{ij}=-Q_{ij}\\ge0\\) for \\(j\\ne i\\). The two relevant columns of \\(Qc=I\\) give\n\\[\n \\sum_{j\\ne i}A_{ij}u_j^2=Q_{ii}u_i^2-\\mathbf1_{\\{i=a\\}},\n \\qquad\n \\sum_{j\\ne i}A_{ij}v_j^2=Q_{ii}v_i^2-\\mathbf1_{\\{i=b\\}}.\n \\tag{CM6}\n\\]\nBoth right sides are nonnegative. Weighted Cauchy–Schwarz, followed by dropping the nonnegative Kronecker subtractions, proves\n\\[\n \\sum_{j\\ne i}A_{ij}u_jv_j\n \\le\n \\sqrt{(Q_{ii}u_i^2-\\mathbf1_{\\{i=a\\}})\n        (Q_{ii}v_i^2-\\mathbf1_{\\{i=b\\}})}\n \\le Q_{ii}u_iv_i.\n\\]\nConsequently \\(h_i\\ge0\\) for every \\(i\\).\n\nAt \\(i=a\\), the same bound keeps its Kronecker term:\n\\[\n h_a\\ge g\\bigl[Q_{aa}-\\sqrt{Q_{aa}(Q_{aa}-1)}\\bigr]\\ge\\frac g2.\n \\tag{CM7}\n\\]\nIndeed CM6 implies \\(Q_{aa}\\ge1\\), and for every finite \\(x\\ge1\\),\n\\[\n x-\\sqrt{x(x-1)}\n =\\frac{1}{1+\\sqrt{1-1/x}}>\\frac12.\n\\]\nThe analogous estimate holds at \\(b\\). Thus\n\\[\n \\boxed{h\\ge0,\\qquad h_a\\ge g/2,\\qquad h_b\\ge g/2.}\n \\tag{CM8}\n\\]\nBoth endpoint inequalities are strict if \\(g>0\\). This uses finite matrix entries, not a uniform lower eigenvalue or a bound on the number of observed vertices.\n\nThe pointwise arithmetic–geometric mean cap is\n\\[\n z_i\\le m_i:=\\frac{u_i^2+v_i^2}{2},\n \\qquad m_i-z_i=\\frac{(u_i-v_i)^2}{2}.\n\\]\nSince \\(Qc_{\\cdot a}=e_a\\) and \\(Qc_{\\cdot b}=e_b\\),\n\\[\n h^Tm=\\frac{z_a+z_b}{2}=g.\n\\]\nIt follows that the geometric-mean energy has the exact identity\n\\[\n \\boxed{\n \\mathcal V=g-\\frac12\\sum_i h_i(u_i-v_i)^2.}\n \\tag{CM9}\n\\]\nThe two endpoint differences have squared value \\((1-g)^2\\). Keeping them and using CM8 gives\n\\[\n \\mathcal V\n \\le g-\\frac g2(1-g)^2\n =g^2+\\frac12g(1-g^2).\n \\tag{CM10}\n\\]\nAlso \\(\\mathcal V\\ge g^2\\): the \\(Q\\)-norm of \\(c_{\\cdot a}\\) is one and its \\(Q\\)-inner product with \\(z\\) is \\(z_a=g\\), so ordinary Cauchy–Schwarz gives this lower bound.\n\nFor an explicit remainder, set\n\\[\n \\begin{aligned}\n B_{ab}:={}&(1-g)^2(h_a+h_b-g)\\\\\n &+\\sum_{i\\notin\\{a,b\\}}h_i(G_{ia}-G_{ib})^2\\ge0.\n \\end{aligned}\n \\tag{CM11}\n\\]\nThen CM9 is precisely\n\\[\n \\boxed{\\mathcal V-g^2\n   =\\frac12g(1-g^2)-\\frac12B_{ab}.}\n \\tag{CM12}\n\\]\nFor \\(0<g<1\\), CM7 gives \\(B_{ab}>0\\). If \\(g=0\\), CM9 and \\(h\\ge0\\) imply \\(\\mathcal V\\le0\\); SPD forces \\(z=0\\), hence \\(h=0\\), \\(B_{ab}=0\\). This treats a disconnected source pair and any other zero-correlation case compatible with the stated matrix hypotheses.\n\nThe intermediate bound obtained by discarding the whole sum in CM9 is only \\(\\mathcal V\\le g\\). Retaining the two endpoint charges is the step that improves the later source coefficient from three to two.\n\n## 3. Exact two-source compensation\n\nBecause the original source contains only the two signs in CM4, their actual zero-field law gives\n\\[\n \\begin{aligned}\n K={}&\\alpha^4+\\gamma^4\n  +4g(\\alpha^3\\gamma+\\alpha\\gamma^3)\n  +6g^2\\alpha^2\\gamma^2,\\\\\n D_0={}&\\alpha^4+\\gamma^4\n  +(3g+g^3)(\\alpha^3\\gamma+\\alpha\\gamma^3)\n  +6g^2\\alpha^2\\gamma^2.\n \\end{aligned}\n \\tag{CM13}\n\\]\nFor example \\(C=\\alpha^2+\\gamma^2+2g\\alpha\\gamma\\), while \\(EX^4=\\alpha^4+\\gamma^4+4g(\\alpha^3\\gamma+\\alpha\\gamma^3)+6\\alpha^2\\gamma^2\\); substitution proves the first line. The second follows by expanding \\(\\alpha(\\alpha+g\\gamma)^3+\\gamma(g\\alpha+\\gamma)^3\\). No information about an ambient fourth moment with four distinct source positions is substituted.\n\nThe complete response square is\n\\[\n p=\\alpha^2c_{\\cdot a}+2\\alpha\\gamma z+\\gamma^2c_{\\cdot b}.\n\\]\nThe column inner products are\n\\[\n \\|c_{\\cdot a}\\|_Q^2=\\|c_{\\cdot b}\\|_Q^2=1,\n \\quad \\langle c_{\\cdot a},c_{\\cdot b}\\rangle_Q=g^2,\n \\quad \\langle c_{\\cdot a},z\\rangle_Q\n       =\\langle c_{\\cdot b},z\\rangle_Q=g.\n\\]\nThus\n\\[\n \\mathcal E=\\alpha^4+\\gamma^4\n   +4g(\\alpha^3\\gamma+\\alpha\\gamma^3)\n   +(2g^2+4\\mathcal V)\\alpha^2\\gamma^2.\n \\tag{CM14}\n\\]\nIn particular,\n\\[\n \\mathcal H=g(1-g^2)(\\alpha^3\\gamma+\\alpha\\gamma^3),\n \\qquad\n \\mathcal D=\\mathcal H+4(\\mathcal V-g^2)\\alpha^2\\gamma^2.\n \\tag{CM15}\n\\]\nCombining CM12 and CM15 gives the complete retained remainder\n\\[\n \\boxed{\n 2K-\\mathcal E-D_0\n =g(1-g^2)\\alpha\\gamma(\\alpha-\\gamma)^2\n       +2B_{ab}\\alpha^2\\gamma^2\\ge0.}\n \\tag{CM16}\n\\]\nThis is the advertised coefficient two. The inequality is strict when both source weights are positive and \\(0<g<1\\). If one weight is zero, the full energy, insertion, and deficit are all the fourth power of the remaining weight. If both weights are zero, every raw quantity vanishes. When \\(g=0\\), CM13–CM15 show that the two residuals vanish. No zero denominator is used in any of these cases.\n\nFor every window, its actual precision energy is at most the full energy. To see this, partition \\(c\\) according to the window and its complement and complete the inverse quadratic form. The omitted term is the nonnegative SPD Schur residual evaluated at the actual omitted response. Therefore\n\\[\n \\boxed{\\mathcal E_I+D_0\\le2K,\\qquad\n              \\mathcal D\\le2\\mathcal H.}\n \\tag{CM17}\n\\]\nSource sites may be outside the window. In particular the result applies to every finite heterogeneous positive cycle, since CQ proves CM3 for its full physical overlap covariance. The pair need not be antipodal in log length, and the two complementary arc products may be arbitrarily unequal.\n\nThe matrix proof itself needs only the stated covariance hypotheses and the actual two-sign source expansions. It does not use a continuum-circle approximation, a replacement variance, a magnetic field, or an enlarged observation law.\n\n## 4. Actual cactus assembly\n\nLet the positive-edge components of the original finite graph be cacti. For a cycle block \\(B\\), remove its cycle edges. The components attached to its vertices are \\(T_i\\), with \\(i\\in B\\) and \\(i\\in T_i\\). Define its actual effective source by\n\\[\n v_i^B=\\sum_{x\\in T_i}w_xG_H(i,x)\\ge0.\n \\tag{CM18}\n\\]\nThis is exactly CC4, including every exterior source. Each exterior component attaches at one sign; its zero-field partition factor is independent of that sign. Its conditional source mean is its response to that sign times the sign. Consequently the marginal on \\(B\\) is its isolated free zero-field cycle law, and the source in CM18 has the same response \\(F_i\\) on every \\(i\\in B\\). Its full source law and variance need not equal those of \\(X\\).\n\nAssume that\n\\[\n \\boxed{\\#\\{i\\in B:v_i^B>0\\}\\le2\n                   \\quad\\text{for each cycle block }B.}\n \\tag{CM19}\n\\]\nThere is no restriction on the observation set. A zero or one-position effective cycle source has zero full residual. A two-position effective source obeys CM16, for the actual correlation between those two positions in that cycle, with no balance condition.\n\nThe complete CC proof and complete review establish the exact raw identities\n\\[\n \\mathcal D=\\sum_B(\\mathcal E_B-D_{0,B}),\n \\qquad\n \\mathcal H=\\sum_B(K_B-D_{0,B}).\n \\tag{CM20}\n\\]\nThe sum includes bridge edges. For clarity, \\(\\mathcal E,K,D_0\\) each have the same articulation subtraction \\(\\sum_i(d_i-1)F_i^4\\), because the actual block weights obey \\(\\sum_{B\\ni i}v_i^B=w_i+(d_i-1)F_i\\). Subtracting \\(D_0\\) cancels that term in both residuals. No independently chosen block responses or sources are glued here.\n\nBridge edges obey the accepted CC16 coefficient-two remainder. Thus CM16 and CM20 give\n\\[\n \\boxed{\n \\mathcal E_I+D_0\\le2K\n \\quad\\text{on every finite cactus satisfying CM19}.}\n \\tag{CM21}\n\\]\nDisconnected components add before normalization. An isolated vertex has \\(K=\\mathcal E=D_0=w_i^4\\), so its residual is zero. A source-free component also contributes zero. These observations include every degeneracy after zero edges are deleted.\n\nFor a nonzero original source, divide by its one original \\(C^2\\). The accepted CQ window charge theorem identifies the energy with the signed linear, nonnegative linear, admissible diagonal, and obstacle optima. Hence\n\\[\n \\boxed{\n \\mathcal O(c_I,p_I/C)=\\frac{\\mathcal E_I}{C^2}\n      \\le2\\delta-\\frac{D_0}{C^2}.}\n \\tag{CM22}\n\\]\nThe equality of optima retains CQ's attribution; the new content is the unbalanced two-position retained margin and its larger valid block class.\n\nFor example, take a chain of arbitrarily many long cycles and put the original source on their articulation vertices, with any additional source at at most one outer terminal in each end cycle. For each cycle, exterior sources project to its two attachment or terminal positions, so CM19 holds. All vertices of all cycles can be observed. Couplings and the two arc transmissions can be heterogeneous and unbalanced. The source-plus-observer three-port representation does not cover a long cycle when every vertex is observed; CM21 does cover this class. An arbitrary source throughout a cycle, or three source-bearing attached branches at three different cycle vertices, need not satisfy CM19.\n\n## 5. One fixed physical check\n\nThe new exact enumeration uses the seven vertices \\(0,1,\\ldots,6\\) and two four-cycles sharing vertex zero. Their ordered edge tangents are\n\\[\n (0,1,2,3,0):\\quad(1/2,2/3,3/4,1/3),\n\\]\n\\[\n (0,4,5,6,0):\\quad(2/5,1/2,3/5,4/5).\n\\]\nThe complete original source has \\(w_0=3,w_1=1,w_5=2\\), and all other weights zero. Every finite coupling is \\(\\operatorname{atanh}t_e>0\\). This is a finite diagnostic model, not the original critical cubic graph.\n\nThe actual source-pair correlations and effective sources are\n\\[\n G_{01}=8/13,\\qquad G_{05}=85/137,\n\\]\n\\[\n v^{\\rm left}_0=581/137,\\quad v^{\\rm left}_1=1,\n \\qquad\n v^{\\rm right}_0=47/13,\\quad v^{\\rm right}_5=2.\n \\tag{CM23}\n\\]\nThe two arc products are \\(1/2\\) and \\(1/6\\) for the left pair, and \\(1/5\\) and \\(12/25\\) for the right pair. Both pairs are unbalanced. The original articulation source remains positive; the construction does not prescribe incompatible constant block responses.\n\nThe [new original-spin checker](../check/batch17-cactus-two-source.py) enumerated all 128 original states and each 16-state block, using exact fractions. It checked the full overlap inverses, the effective responses, all three matching articulation subtractions, residual additivity, and a window \\(I=\\{1,2,4,6\\}\\) that omits original source positions zero and five. At its execution time the development had only established the weaker coefficient \\(1+2/(1+g)\\), so that is the budget tested by that program. Its [unchanged saved output](../check/batch17-cactus-two-source.json) preserves those original assertions and all raw rational values.\n\nAfter CM16 was proved, a [separate exact certificate](../check/batch17-cactus-margin-certificate.py) read those saved original rational values without rerunning enumeration. It verified CM12's endpoint margin, the exact CM16 remainder on both blocks, their sum, and the full-source window inequality with coefficient two. Its [saved result](../check/batch17-cactus-margin-certificate.json) gives positive exact fractions whose decimal displays are\n\\[\n 2K-\\mathcal E-D_0\\simeq28.2127197486,\n \\qquad\n 2K-\\mathcal E_I-D_0\\simeq224.501460857.\n\\]\nEvery sign and equality was decided in rational arithmetic. The separate certificate is a consequence check on one saved model, not an independent proof of the theorem or a second spin enumeration.\n\n## 6. The arbitrary-source boundary\n\nCM21 does not establish a fixed sufficient compensated coefficient on every positive-source cycle. It proves that any violation of the coefficient-two retained inequality must use at least three positive source positions on the offending isolated cycle. On a cactus, CM20 shows that a negative total retained remainder requires a negative cycle-block remainder because bridge-edge remainders are nonnegative. Therefore at least one such block must have at least three positive **effective** source positions. This is a necessary condition, not a construction with exactly three positions.\n\nThe fully read B16 CF counterexample remains valid. Its unit source at all 256 vertices lies outside CM19. Its strict negative remainder and necessary coefficient greater than \\(2.002\\) are not altered by the two-position theorem. The balanced B15 source class and represented CT classes retain their stronger or equivalent earlier statements and their original source and observer hypotheses.\n\n### 6.1 A positive pinned three-source kernel\n\nThe following exact finite identity was derived while seeking an arbitrary-source comparison. It provides a positive representation of \\(\\mathcal H\\), but the needed comparison with \\(\\mathcal D\\) has not been obtained.\n\nFix a cycle vertex \\(i\\), pin it to \\(+1\\), and place three formal source occurrences \\(a,b,c\\) in cyclic order after \\(i\\). Write \\(A,B,C',D\\) for the consecutive arc products from \\(i\\) to \\(a\\), to \\(b\\), to \\(c\\), and back to \\(i\\), and \\(Z=1+ABC'D\\). Empty arcs have product one. This convention permits repeated occurrences. The conditional means are\n\\[\n m_a=\\frac{A+BC'D}{Z},\\qquad\n m_b=\\frac{AB+C'D}{Z},\\qquad\n m_c=\\frac{ABC'+D}{Z}.\n\\]\nThe conditional pair moments equal their zero-field pair moments:\n\\[\n E^{i+}(\\sigma_a\\sigma_b)=\\frac{B+AC'D}{Z},\\quad\n E^{i+}(\\sigma_a\\sigma_c)=\\frac{BC'+AD}{Z},\\quad\n E^{i+}(\\sigma_b\\sigma_c)=\\frac{C'+ABD}{Z},\n\\]\nand the conditional triple moment is \\((AC'+BD)/Z\\). These follow directly from the two-arc high-temperature expansion and zero-field spin flip. Substituting into the definition of the third cumulant gives\n\\[\n \\boxed{\n -\\kappa^{i+}_3(\\sigma_a,\\sigma_b,\\sigma_c)\n =\\frac{2BC'(AB+C'D)(1-A^2)(1-D^2)}{Z^3}\\ge0.}\n \\tag{CM24}\n\\]\nAn explicit factorization check can be made before the final simplification. Half of the common numerator is\n\\[\n Z(A^2BD+B(C')^2D+AB^2C'+AC'D^2)\n -(A+BC'D)(AB+C'D)(ABC'+D).\n\\]\nIts expansion is exactly \\(BC'(AB+C'D)(1-A^2)(1-D^2)\\). If a source occurrence is the pinned vertex, an adjacent empty arc makes the appropriate factor zero, as required for a cumulant containing a constant.\n\nThe original spin-flip identities give the full source relation\n\\[\n \\boxed{\n \\mathcal H=-\\frac12\\sum_i w_i\\,\n                 \\kappa^{i+}_3(X,X,X).}\n \\tag{CM25}\n\\]\nIndeed \\(E^{i+}X=F_i\\), \\(E^{i+}X^2=C\\), and \\(E^{i+}X^3=E(X^3\\sigma_i)\\). Multiplication by \\(w_i\\), summation, and \\(\\sum_iw_iF_i=C\\) give exactly CM25. Expanding its three remaining source occurrences and applying CM24 gives an explicit nonnegative four-source sum for a cycle. This is a finite cycle calculation; no new general GHS theorem is imported.\n\n### 6.2 Why coefficientwise comparison is insufficient\n\nThe positive representation of \\(\\mathcal H\\) cannot simply be compared coefficient by coefficient with \\(\\mathcal D\\). In the two-position expansion CM15, the coefficient of \\(\\alpha^2\\gamma^2\\) in \\(\\mathcal H\\) is zero, while its coefficient in \\(\\mathcal D\\) is \\(4(\\mathcal V-g^2)\\). For \\(0<g<1\\), projection onto the two source coordinates gives\n\\[\n \\mathcal V\\ge\\frac{2g^2}{1+g^2}>g^2.\n\\]\nThus even on one fixed positive edge or cycle, a coefficientwise inequality \\(\\mathcal D\\le\\lambda\\mathcal H\\) is impossible for every finite \\(\\lambda\\). The physical polynomial inequality remains possible because the nonnegative source weights allow cross-monomial compensation. CM16 retains precisely that compensation through \\(\\alpha^2+\\gamma^2\\ge2\\alpha\\gamma\\). This failure concerns the coefficientwise proof route, not the already proved physical two-source inequality.\n\n## 7. Development and the discarded two-arc sign route\n\nThe branch first sought a useful uniform compensated constant for arbitrary cycle sources. The pinned kernel CM24 and the coefficientwise obstruction were derived before a successful source-class extension was found. Applying the arithmetic–geometric mean cap only as \\(\\mathcal V\\le g\\) gave\n\\[\n \\mathcal D\\le\\left(1+\\frac{2}{1+g}\\right)\\mathcal H\\le3\\mathcal H\n\\]\nfor two-position sources. That intermediate result prompted the fixed enumeration described in Section 5. It is retained as development history, not as the final theorem.\n\nThe root coordinator then supplied a possible two-arc envelope formula and proposed checking whether the stronger coefficient two could hold without balance. The author had independently derived the same integrals before that message. The two descriptions agreed, but no source-cone sign proof had been found. The root's proposal is acknowledged as an input to the subsequent direction choice; the endpoint-charge argument CM7–CM16 was derived in this branch afterward. Root subsequently checked its central algebra and will not be counted as a nonparticipant reviewer of this manuscript.\n\nFor a reproducible record of the abandoned algebra, let the two positive log lengths be \\(x,y\\), let \\(p=e^{-x},r=e^{-y}\\), and set\n\\[\n P=pr,\\quad S=1+P,\\quad T=1-P,\\quad d=p+r,\n \\quad Z=(1-p^2)(1-r^2),\n\\]\n\\[\n a_0=p(1+r^2),\\quad b_0=r(1+p^2),\\quad\n W=T S+2P(x+y).\n\\]\nWrite \\(L=x+y\\), \\(k=T/S\\), \\(q=4P/S^2\\), and \\(g=d/S\\). The accepted CB circle kernel gives, on the first arc with coordinate \\(0<s<x\\),\n\\[\n z(s)=G(s,a)G(s,b)\n =\\frac q2\\{\\cosh y+\\cosh(x-2s)\\}.\n\\]\nThe second arc exchanges \\(x,y\\). If \\(h_0=G(s,a)G(s,b)-\\partial_sG(s,a)\\partial_sG(s,b)\\), its values on the two open arcs are \\(q\\cosh y\\) and \\(q\\cosh x\\). Direct integration gives\n\\[\n I:=\\int z=\\frac{a_0x+b_0y+dT}{S^2},\\qquad\n N:=\\int h_0z=\\frac{2a_0^2x+2b_0^2y+4PTS}{S^4},\n\\]\n\\[\n M_0:=k+qL/2=\\frac{W}{S^2}.\n\\]\nThe product has derivative jump \\(-2kg\\) at each source position, so\n\\[\n (-\\partial_s^2+4)z=2h_0+2kg(\\delta_a+\\delta_b).\n\\]\nInsert this identity into the accepted CB37 bilinear form. The Riemann-sum derivation of that form uses only the total length and finite source-free refinement, so it applies to this unbalanced pair as well. Since \\(z(a)=z(b)=g\\), its complete-observer refinement envelope is\n\\[\n \\mathcal V_\\infty=g^2+\\frac{N}{2k}\n                          -\\frac{qI^2}{2kM_0}.\n\\]\nAll jump terms are included. Therefore the sign of \\(g^2+g(1-g^2)/2-\\mathcal V_\\infty\\) is the sign of the following expression: multiplication of \\(kg(1-g^2)-N+qI^2/M_0\\) by its positive denominator \\(S^4W\\) gives\n\\[\n \\begin{aligned}\n \\mathfrak R={}&T d Z W\n -(2a_0^2x+2b_0^2y+4PT S)W\\\\\n &+4P(a_0x+b_0y+dT)^2.\n \\end{aligned}\n \\tag{CM26}\n\\]\nThe [new symbolic script](../check/batch17-cactus-two-arc-algebra.py) expanded this one fixed expression. Its [saved output](../check/batch17-cactus-two-arc-algebra.json) records no pure \\(x^2\\) or \\(y^2\\) term and mixed-length coefficient\n\\[\n -4pr(p-r)^2(1-pr)^2.\n\\]\nThe constant coefficient is\n\\[\n T^2 Z\\{(1+pr)(p+r)-4pr\\}\n =T^2 Z\\{p(1-r)^2+r(1-p)^2\\}\\ge0.\n\\]\nThese algebraic signs alone do not prove the physical inequality: \\(x,y,p,r\\) cannot be varied independently because \\(x=-\\log p\\), \\(y=-\\log r\\). No scan or optimization of that expression was performed. CM10 applies to every actual finite source-free refinement, keeps the same two-source correlation \\(g\\), and passes to the displayed CB envelope. It therefore proves \\(\\mathfrak R\\ge0\\) for every physical \\(x,y>0\\) by the finite-matrix mechanism. No further symbolic or numerical sign campaign is required. The scalar circle represents finite source-free refinements and is not a critical continuum limit.\n\nThere were three successful new mathematical program executions: the fixed original-spin enumeration, the one symbolic expansion of CM26, and the exact coefficient-two certificate reading the saved original data. The symbolic program first failed at importing SymPy before any symbolic calculation. A subsequent invocation through `uv run --no-project --with sympy python` installed the dependency and executed the unchanged script successfully. The pre-computation failure, commands, complete outputs, and program identities are retained in [the execution record](../input/batch17-cactus-execution-history.json). No author enumeration, old counterexample program, old graph scan, or previous-batch checker was rerun.\n\n## 8. Source and adoption boundary\n\nThe complete root AGENTS.md and own ENTRY.md, input/problem.md, and input/README.md were read. AGENTS2.md was not read. The original objective retains the prescribed critical free state, fixed pure-power normalization, all-mesh field law, all Schwartz mixed moments, non-Gaussianity, the full OS package, and full admissible Möbius covariance.\n\nThe complete CQ main and complete review, complete CC main and complete review, complete CB main and complete review, and complete CF main and complete review were read. Their actual local byte strings and identities, precise uses, and inherited attribution are retained in [the source index](../input/batch17-cactus-source-index.json). An initially truncated aggregate display was not treated as a complete reading; separate complete displays and the missing CF tail supplied the actual full bodies.\n\nCQ supplies the already proved cactus precision sign, source charge, and window optimum. CC supplies the exact effective source, matching articulation counterterm, and bridge remainder. CB supplies the earlier balanced two-position theorem and finite source-free refinement/envelope for comparison. CF supplies the strict physical failure on the unrestricted source cone. The new theorem is the endpoint energy margin, arbitrary two-position compensation, and its valid unbalanced cactus extension. No original GHS proof or peer CT manuscript is newly imported as a quantitative premise. CT's earlier represented class is discussed only through the fully read local CB/CC proof and review.\n\nA bounded literature search returned GHS and correlation-inequality references. The Lebowitz 1974 PDF text was inspected for routing, with several formulas absent from its OCR; the Ellis–Monroe PDF URL returned an iframe. No quantitative lower bound or new theorem was adopted from either retrieval, and no complete new primary-proof reading is claimed. The new endpoint argument and CM24 are proved directly above.\n\nThe author wrote only new `batch17-cactus-` files in the assigned unit and temporary scratch records. No governing file, earlier mathematical proof, other unit, navigation file, or remote publication was changed by this branch. A complete nonauthor review must cover CM1–CM26 and every unnumbered finite and conditional statement before final adoption.\n\nThe field-theory meaning is a retained local source insertion in the connected fourth response, now paid uniformly when every effective loop source has at most two positions. It permits arbitrary linear overlap observation geometry within that finite class. It does not prove a positive critical fourth amplitude, a budget on the full many-loop cubic graph, a fixed-power full-mesh limiting field, or conformal covariance. A uniform compensated constant for arbitrary effective cycle sources remains an open bridge question.\n",
+    "read_scope": "Complete actual frozen body, CM1-CM26 and all unnumbered sections, in one nontruncated display after the parent supplied the final hash."
+  },
+  "author_freeze": {
+    "path": "input/batch17-cactus-author-freeze.json",
+    "bytes": 31921,
+    "literal_lf": 90,
+    "sha256": "591e56098e8bac19cf1c9da977d10f36bde49af4dca94d482739c1d03f4dfa30",
+    "git_blob": "9fa6721483eff044293f1eccb4e4f806b0904ba4",
+    "read_scope": "Complete metadata; embedded main verified byte-identical to the fully read standalone actual main. An initial duplicate-body aggregate was truncated and not counted as a full display.",
+    "author_frozen_utc": "2026-10-09T10:57:16.518726+00:00"
+  },
+  "review": {
+    "path": "msg/batch17-review-cactus-two-source.md",
+    "bytes": 28962,
+    "literal_lf": 314,
+    "sha256": "6ce7b42b1f645c2569aba754ddf3bfedb7db81af678ed9569133b00899eae37f",
+    "git_blob": "b535cb27a7279868ea4007e1e49187d7a231fe72"
+  },
+  "author_artifact": [
+    {
+      "path": "msg/batch17-cactus-development.md",
+      "bytes": 9309,
+      "literal_lf": 69,
+      "sha256": "92be37788e382fbc5aa0bbec1465e66569770f7364ecaf46db389ba188a96c6a",
+      "git_blob": "5c79d15ed510d418850fd7e20b81a236dcc5013d",
+      "read_scope": "Complete actual file, including review entrance, failed arbitrary-source route, parent participation, and execution order.",
+      "freeze_binding_verified": true
+    },
+    {
+      "path": "input/batch17-cactus-source-index.json",
+      "bytes": 234635,
+      "literal_lf": 194,
+      "sha256": "f87aed1389c2cae8cc7b3cdb18bdd447911dd75227e1a98ab9dae5a1256301e8",
+      "git_blob": "6b5f850ab6dcef225934e265d50b260bef4fa499",
+      "read_scope": "Complete metadata and saved external routing response; all eight archived mathematical bodies fully read in their actual local files and verified byte-identical to the archive.",
+      "freeze_binding_verified": true
+    },
+    {
+      "path": "input/batch17-cactus-execution-history.json",
+      "bytes": 4975,
+      "literal_lf": 77,
+      "sha256": "568b0c00eb2ea5383ae08a945014c7e1b1e7926da3d3f73f8bef39d30c0dd983",
+      "git_blob": "11fd14558eacc8972526a157aa71236ba4509ccc",
+      "read_scope": "Complete structured record of four invocations, including all successful outputs and the pre-computation import failure.",
+      "freeze_binding_verified": true
+    },
+    {
+      "path": "check/batch17-cactus-two-source.py",
+      "bytes": 8065,
+      "literal_lf": 146,
+      "sha256": "bd3b26c8bc418d0d61841549b90cc196114e795f02df5626f9e5fdbef51a6ad7",
+      "git_blob": "c0d2a7d875ac5f4d9dc3145a90abbea0b51bbb8e",
+      "read_scope": "Complete exact original-spin program; source read only, not executed by reviewer.",
+      "freeze_binding_verified": true
+    },
+    {
+      "path": "check/batch17-cactus-two-source.json",
+      "bytes": 5000,
+      "literal_lf": 175,
+      "sha256": "39811521f68695d550faf7ab6ebb113fa567f1edc2831692e63d8a405015a2f6",
+      "git_blob": "e3b9a565a94b4d176db59728411036911663d999",
+      "read_scope": "Complete exact structured output and all rational values; read only, no model rerun.",
+      "freeze_binding_verified": true
+    },
+    {
+      "path": "check/batch17-cactus-two-arc-algebra.py",
+      "bytes": 1345,
+      "literal_lf": 32,
+      "sha256": "217bb206982f119439837769da20fe9ba0f55c8dda1b563227fda4d24b1a1583",
+      "git_blob": "1193f357cde0686665d185eaff559255d8258203",
+      "read_scope": "Complete fixed symbolic expansion program; source read only, not executed by reviewer.",
+      "freeze_binding_verified": true
+    },
+    {
+      "path": "check/batch17-cactus-two-arc-algebra.json",
+      "bytes": 681,
+      "literal_lf": 16,
+      "sha256": "4326e267bcabcb2d1ac994e3dcb06ac732f491ce8d91a348a41dcca8d45617f7",
+      "git_blob": "5cfd343be99d8e61862e2ce6288061a39447431b",
+      "read_scope": "Complete saved polynomial expansion and sign-domain qualification.",
+      "freeze_binding_verified": true
+    },
+    {
+      "path": "check/batch17-cactus-margin-certificate.py",
+      "bytes": 2585,
+      "literal_lf": 51,
+      "sha256": "4e7ef3f3788d7c7b93e0731da68ea7d14396e8564260ebdc7a08754a40eab334",
+      "git_blob": "8ba47d15bd3de19207e536e92258dc8c7123e279",
+      "read_scope": "Complete saved-data consequence program; no enumeration function or original covariance recomputation; source read only.",
+      "freeze_binding_verified": true
+    },
+    {
+      "path": "check/batch17-cactus-margin-certificate.json",
+      "bytes": 1637,
+      "literal_lf": 47,
+      "sha256": "f6b09d93a97c3fb22df42d89a0d04a212d3a7ac90719cf0718d1ed4a431eba0a",
+      "git_blob": "2832473f993bca806d8e785a6d7372c3b5047333",
+      "read_scope": "Complete saved exact block, full-source, and source-omitting-window remainder record; source SHA matches unchanged initial output.",
+      "freeze_binding_verified": true
+    }
+  ],
+  "mathematical_source": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch13-cycle-positive-charge.md",
+      "bytes": 23517,
+      "literal_lf": 354,
+      "sha256": "9687cbca1ecfeb94950f7ca9310142e03aaa285d9a0e4d661144d3a17dd8489e",
+      "git_blob": "a2a97362c9b4638fd4e6f45703bed526bfbe98ca",
+      "reviewer_read_scope": "Complete actual local main or complete actual designated review, including all sections and all numbered and unnumbered claims.",
+      "use": "Adopted cactus M-matrix sign, inherited source-charge and window optimum; geometric-mean charge is reconstructed in the new use.",
+      "author_archive": "input/batch17-cactus-source-index.json",
+      "archive_body_equality": true,
+      "attribution": "Existing result and existing complete review retain their original attribution; no extra ancestor review vote is claimed.",
+      "published_snapshot_supplied_by_parent": "9b07d1c10d95e4a0024e4e2dcdd3ea360a0b965c",
+      "fresh_remote_fetch_by_this_reviewer": false
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch13-cycle-positive-charge-review.md",
+      "bytes": 21520,
+      "literal_lf": 216,
+      "sha256": "e209faff53b35d4d0680428254e7327f92ed6b9f6e3b6e90e37cb020f2055583",
+      "git_blob": "d53505fb4bd1c3972703aa7bf07c5ca207a0bc04",
+      "reviewer_read_scope": "Complete actual local main or complete actual designated review, including all sections and all numbered and unnumbered claims.",
+      "use": "Review scope and exact source/observer/graph restrictions, not a new ancestor review vote.",
+      "author_archive": "input/batch17-cactus-source-index.json",
+      "archive_body_equality": true,
+      "attribution": "Existing result and existing complete review retain their original attribution; no extra ancestor review vote is claimed.",
+      "published_snapshot_supplied_by_parent": "9b07d1c10d95e4a0024e4e2dcdd3ea360a0b965c",
+      "fresh_remote_fetch_by_this_reviewer": false
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch14-cycle-source-compensation.md",
+      "bytes": 26026,
+      "literal_lf": 430,
+      "sha256": "5ab03b12c53fa79d04282f6b18854ff1e8be890e8f21969bb086e0f47216b511",
+      "git_blob": "95f140c4d91008e335dafa7ab60396e7eef1ce1f",
+      "reviewer_read_scope": "Complete actual local main or complete actual designated review, including all sections and all numbered and unnumbered claims.",
+      "use": "Adopted actual effective sources, exact residual assembly, and nonnegative bridge remainder; no new primary GHS proof premise.",
+      "author_archive": "input/batch17-cactus-source-index.json",
+      "archive_body_equality": true,
+      "attribution": "Existing result and existing complete review retain their original attribution; no extra ancestor review vote is claimed.",
+      "published_snapshot_supplied_by_parent": "9b07d1c10d95e4a0024e4e2dcdd3ea360a0b965c",
+      "fresh_remote_fetch_by_this_reviewer": false
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch14-cycle-source-compensation-review.md",
+      "bytes": 28173,
+      "literal_lf": 384,
+      "sha256": "9bf6cdd31eb047e51961d37991f84e6a4bceaca23fe9937010538c4e696d91f1",
+      "git_blob": "1eff8808fa478a07b949255a7803c5383dc2a007",
+      "reviewer_read_scope": "Complete actual local main or complete actual designated review, including all sections and all numbered and unnumbered claims.",
+      "use": "Checked actual effective source, matching three counterterms, normalization, bridge coefficient, and conditional transfer scope.",
+      "author_archive": "input/batch17-cactus-source-index.json",
+      "archive_body_equality": true,
+      "attribution": "Existing result and existing complete review retain their original attribution; no extra ancestor review vote is claimed.",
+      "published_snapshot_supplied_by_parent": "9b07d1c10d95e4a0024e4e2dcdd3ea360a0b965c",
+      "fresh_remote_fetch_by_this_reviewer": false
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch15-cycle-source-cone-budget.md",
+      "bytes": 32646,
+      "literal_lf": 636,
+      "sha256": "0b16ee6d39b69abed6b90df6455ffedcebb8822dfe48cf1f5c3b5dd6f6f33ad3",
+      "git_blob": "fcab6aadb4101f71b8360b6945bae5976f253471",
+      "reviewer_read_scope": "Complete actual local main or complete actual designated review, including all sections and all numbered and unnumbered claims.",
+      "use": "Prior balanced two-position theorem and finite source-free circle refinement/envelope; arbitrary-source margin was later refuted by CF.",
+      "author_archive": "input/batch17-cactus-source-index.json",
+      "archive_body_equality": true,
+      "attribution": "Existing result and existing complete review retain their original attribution; no extra ancestor review vote is claimed.",
+      "published_snapshot_supplied_by_parent": "9b07d1c10d95e4a0024e4e2dcdd3ea360a0b965c",
+      "fresh_remote_fetch_by_this_reviewer": false
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch15-cycle-source-cone-budget-review.md",
+      "bytes": 19406,
+      "literal_lf": 190,
+      "sha256": "9f1a8d7f7d5c847c3c3cb5058e64f9bd2e16f81edd58ce4542e6cdd8e3113559",
+      "git_blob": "842b03c68b533125611b9e2131f0663ea2b5ce88",
+      "reviewer_read_scope": "Complete actual local main or complete actual designated review, including all sections and all numbered and unnumbered claims.",
+      "use": "Checked balanced source versus observer distinction and actual finite-envelope limit scope.",
+      "author_archive": "input/batch17-cactus-source-index.json",
+      "archive_body_equality": true,
+      "attribution": "Existing result and existing complete review retain their original attribution; no extra ancestor review vote is claimed.",
+      "published_snapshot_supplied_by_parent": "9b07d1c10d95e4a0024e4e2dcdd3ea360a0b965c",
+      "fresh_remote_fetch_by_this_reviewer": false
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch16-cycle-retained-margin-counterexample.md",
+      "bytes": 23164,
+      "literal_lf": 438,
+      "sha256": "98111d27e882778e97aaf72c5a9929b7f36f3e2c89e658ec6f803130f5efb337",
+      "git_blob": "477564ffdcf2c7bec3574ac93a51dd503ac5ac8f",
+      "reviewer_read_scope": "Complete actual local main or complete actual designated review, including all sections and all numbered and unnumbered claims.",
+      "use": "Adopted exact physical counterexample and necessary arbitrary-source coefficient; no counterexample checker rerun.",
+      "author_archive": "input/batch17-cactus-source-index.json",
+      "archive_body_equality": true,
+      "attribution": "Existing result and existing complete review retain their original attribution; no extra ancestor review vote is claimed.",
+      "published_snapshot_supplied_by_parent": "9b07d1c10d95e4a0024e4e2dcdd3ea360a0b965c",
+      "fresh_remote_fetch_by_this_reviewer": false
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch16-review-cycle-retained-margin.md",
+      "bytes": 16876,
+      "literal_lf": 196,
+      "sha256": "a858d4646e05f3b48327c86f5600d3662b21649e84a6a58e5070dc92c02c2dce",
+      "git_blob": "886702ada4bc37a1fc6d36f216571f4240b70095",
+      "reviewer_read_scope": "Complete actual local main or complete actual designated review, including all sections and all numbered and unnumbered claims.",
+      "use": "Checked the exact finite counterexample, physical positive source cone, scope, and failed negative-articulation construction.",
+      "author_archive": "input/batch17-cactus-source-index.json",
+      "archive_body_equality": true,
+      "attribution": "Existing result and existing complete review retain their original attribution; no extra ancestor review vote is claimed.",
+      "published_snapshot_supplied_by_parent": "9b07d1c10d95e4a0024e4e2dcdd3ea360a0b965c",
+      "fresh_remote_fetch_by_this_reviewer": false
+    }
+  ],
+  "governing_read": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 997,
+      "literal_lf": 30,
+      "sha256": "afe333ebbc3f829b825e8687cf14fe4281a03f577c9cb0444e46990ce3ec6a92",
+      "git_blob": "a25aef365903faa0f4faed1f8b6255385620b25d",
+      "read_scope": "Complete actual body already read in this reviewer branch during B17; AGENTS2.md not read."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/ENTRY.md",
+      "bytes": 6119,
+      "literal_lf": 67,
+      "sha256": "c455d4fa5a967af4a35c30647055fffba6d5b01034b787bbab0b251ed811380c",
+      "git_blob": "65f2d2b305d4a224114d4f7c773b742b21bfe6e0",
+      "read_scope": "Complete actual body already read in this reviewer branch during B17; AGENTS2.md not read."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/input/problem.md",
+      "bytes": 2354,
+      "literal_lf": 18,
+      "sha256": "331b5e45222299eabc7162dc4603c882bae5ebcbda9097b5e1d1ba71caa91634",
+      "git_blob": "30a1064c0386821a8a3653fa52eb0e8791b92a76",
+      "read_scope": "Complete actual body already read in this reviewer branch during B17; AGENTS2.md not read."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/input/README.md",
+      "bytes": 3044,
+      "literal_lf": 26,
+      "sha256": "cc1cafcaf7b260e51163289a948358914a7a27df7de0bf6ca011fcf94c50757f",
+      "git_blob": "06378325bd203d79ddb4f1a9e604e2b93bb2a2a1",
+      "read_scope": "Complete actual body already read in this reviewer branch during B17; AGENTS2.md not read."
+    }
+  ],
+  "participation": {
+    "before_freeze": "Read CQ/CC/CB ancestors and independently recovered the two-source quartic reduction from the disclosed statement. No live CM draft was opened and no derivation or repair was sent to the author.",
+    "after_freeze": "Read complete actual frozen CM body, companions, CF source/review, and completed an analytic nonauthor audit.",
+    "root": "Parent provided the statement and final hash; author discloses parent direction proposal, candidate two-arc formula, and subsequent central-proof check. Root is not counted as nonparticipant reviewer of CM.",
+    "independence_scope": "Nonauthor review of a disclosed proposition, not blind rediscovery and not an additional independent vote on every accepted ancestor.",
+    "own_even_unchanged": [
+      {
+        "path": "work/batch17-even-posterior-certificate.md",
+        "bytes": 35650,
+        "literal_lf": 573,
+        "sha256": "bf9b6b3be7891ae73d424225c43df354ea45920546a667b3ce53a6021ecee84d",
+        "git_blob": "5eb6efae1d4572fb8c5757635bd5ad022b4e39af",
+        "unchanged_from_own_freeze": true
+      },
+      {
+        "path": "input/batch17-even-freeze.json",
+        "bytes": 39781,
+        "literal_lf": 51,
+        "sha256": "71af02a143e0dc3a16bca30bafd711dae612856cb7e1b94d1eecd408a60a8846",
+        "git_blob": "91b53de3ac635f7bd2a7ad34e9540e9042eb543a",
+        "unchanged_from_own_freeze": true
+      },
+      {
+        "path": "msg/batch17-even-development.md",
+        "bytes": 8654,
+        "literal_lf": 51,
+        "sha256": "c89cd49a11be3c0779778dfde9025862f41065030cd151f720276d383d5fa86a",
+        "git_blob": "9c797842a2c72ddee709e59bf2d880a6b1265eb2",
+        "unchanged_from_own_freeze": true
+      },
+      {
+        "path": "input/batch17-even-source.json",
+        "bytes": 22110,
+        "literal_lf": 174,
+        "sha256": "aba29822a8f0b3bb8a4907d92e2e92f24ea949c30e1e3fa458c3de9d9d5ea49d",
+        "git_blob": "4a2723db91c3e34bb121328fcdef2ff91c7783f5",
+        "unchanged_from_own_freeze": true
+      },
+      {
+        "path": "input/batch17-even-draft-revision.json",
+        "bytes": 38569,
+        "literal_lf": 23,
+        "sha256": "f07394df002d05c15e35b57a4910935f39fc0bc750168f2e4a439e2b20ea66db",
+        "git_blob": "bfab23759537815db610c57c6a629bf66c8ec7d8",
+        "unchanged_from_own_freeze": true
+      }
+    ]
+  },
+  "mathematical_audit": [
+    {
+      "scope": "CM1-CM4",
+      "result": "PASS",
+      "content": "Original free zero-field finite law, nonnegative source, complete original covariance and normalizer, full M-matrix assumption, strict g<1 and g=0 degeneracy."
+    },
+    {
+      "scope": "CM5-CM12",
+      "result": "PASS",
+      "content": "Weighted Cauchy-Schwarz with retained endpoint Kronecker terms; nonnegative h; finite strict h_a,h_b>g/2 for g>0; exact AM-GM energy loss and B_ab; zero-correlation case without division."
+    },
+    {
+      "scope": "CM13-CM17",
+      "result": "PASS",
+      "content": "Every two-spin quartic coefficient, cross-monomial compensation, strict and one-position cases, actual Schur response residual for every window."
+    },
+    {
+      "scope": "CM18-CM22",
+      "result": "PASS",
+      "content": "Actual effective source, original block marginal, common three quartic counterterms, D/H residual addition, bridge margin, isolated/disconnected raw addition, one original C^2 and credited CQ optima."
+    },
+    {
+      "scope": "CM23",
+      "result": "PASS",
+      "content": "Exact original source and two unbalanced arc pairs, compatible articulation source, initial weaker computation versus later coefficient-two certificate."
+    },
+    {
+      "scope": "CM24-CM25",
+      "result": "PASS",
+      "content": "Original finite cycle pin moments, explicit third-cumulant numerator factorization including repeated labels and pin occurrences, and exact source insertion identity."
+    },
+    {
+      "scope": "Section 6.2",
+      "result": "PASS",
+      "content": "Strict two-coordinate projection lower bound and failure of coefficientwise comparison; actual nonnegative-source polynomial compensation preserved."
+    },
+    {
+      "scope": "CM26 and Section 7",
+      "result": "PASS",
+      "content": "Unbalanced exponent product, both integrals, jump terms, rank-one denominator, polynomial coefficients and sign, physical log restriction, uniform finite bound passed to actual refinement envelope."
+    },
+    {
+      "scope": "All boundary and source statements",
+      "result": "PASS",
+      "content": "At least three effective positions necessary for a cycle/cactus failure; no exactly-three witness or sufficient arbitrary-source coefficient; CF witness survives; no critical cubic M-matrix or conformal-limit assertion."
+    }
+  ],
+  "execution_boundary": {
+    "reviewer_mathematical_program_executions": 0,
+    "reviewer_original_model_enumerations": 0,
+    "reviewer_old_or_author_checker_reruns": 0,
+    "reviewer_administrative_use": "JSON parsing, file hashes, exact byte identity, creation of new review/intake; no graph or scalar sign computation.",
+    "author_successful_mathematical_executions": 3,
+    "author_mathematical_program_invocations": 4,
+    "author_precomputation_import_failures": 1,
+    "upgrade_certificate": "Reads unchanged exact saved g,V,H,D,E,K,D0 and effective weights; reconstructs B_ab through the proved energy identity; checks exact coefficient-two remainders and their sum; no second spin enumeration, covariance recomputation, or independent per-endpoint h check.",
+    "saved_original_output_sha256": "39811521f68695d550faf7ab6ebb113fa567f1edc2831692e63d8a405015a2f6",
+    "new_check_needed": false
+  },
+  "external_source_boundary": "Saved author OCR/iframe routing was read; no fresh primary-paper theorem or quantitative lower bound adopted; no new complete primary-proof audit claimed.",
+  "pre_freeze_review_cleanup": {
+    "prior_bytes": 28967,
+    "prior_literal_lf": 314,
+    "prior_sha256": "19f318b9b81f9e5ce73f0dea5524b1701dff32f0e9149fe83c2393dc6699974e",
+    "prior_git_blob": "14406b03c761639a3542a8a246be1b245a12531e",
+    "literal_edit": [
+      {
+        "old": "\\binom gg",
+        "new": "\\binom{g}{g}",
+        "reason": "Explicit braces for the two-entry binomial notation."
+      },
+      {
+        "old": "## 8. Exact computation and the preserved execution history",
+        "new": "## 7. Exact computation and the preserved execution history",
+        "reason": "Sequential heading number."
+      },
+      {
+        "old": "The later certificate reads that saved JSON, checks its hash in the reported output, and reconstructs",
+        "new": "The later certificate reads that saved JSON, records its hash in the output, and reconstructs",
+        "reason": "The certificate records the source digest; the reviewer compares it against the immutable source digest."
+      },
+      {
+        "old": "## 9. Complete scope and adoption decision",
+        "new": "## 8. Complete scope and adoption decision",
+        "reason": "Sequential heading number."
+      }
+    ],
+    "inverse_reconstruction_sha_verified": true,
+    "self_read": "Complete pre-cleanup review body read, followed by the four exact edited spans; no mathematical verdict or author manuscript changed."
+  },
+  "write_boundary": "Only new msg/batch17-review-cactus-two-source.md and input/batch17-even-cactus-review-intake.json written for this review. Author files, earlier results, other units, governing files, and the five own frozen even-sector files remain unchanged."
+}

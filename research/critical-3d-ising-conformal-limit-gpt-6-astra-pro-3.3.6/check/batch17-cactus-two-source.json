@@ -1,0 +1,175 @@
+{
+  "design": "One fixed seven-vertex cactus with two heterogeneous unbalanced four-cycles, three original nonnegative source sites, all-vertex and source-omitting windows.",
+  "arithmetic": "fractions.Fraction throughout every mathematical assertion; decimals are display only",
+  "original_state_count": 128,
+  "block_state_count_each": 16,
+  "original_source": {
+    "0": {
+      "numerator": "3",
+      "denominator": "1",
+      "decimal_display_only": 3.0
+    },
+    "1": {
+      "numerator": "1",
+      "denominator": "1",
+      "decimal_display_only": 1.0
+    },
+    "5": {
+      "numerator": "2",
+      "denominator": "1",
+      "decimal_display_only": 2.0
+    }
+  },
+  "left_effective_source": {
+    "0": {
+      "numerator": "581",
+      "denominator": "137",
+      "decimal_display_only": 4.240875912408759
+    },
+    "1": {
+      "numerator": "1",
+      "denominator": "1",
+      "decimal_display_only": 1.0
+    }
+  },
+  "right_effective_source": {
+    "0": {
+      "numerator": "47",
+      "denominator": "13",
+      "decimal_display_only": 3.6153846153846154
+    },
+    "5": {
+      "numerator": "2",
+      "denominator": "1",
+      "decimal_display_only": 2.0
+    }
+  },
+  "block_checks": [
+    {
+      "block": "left",
+      "pair_correlation": {
+        "numerator": "8",
+        "denominator": "13",
+        "decimal_display_only": 0.6153846153846154
+      },
+      "mixed_energy": {
+        "numerator": "2647964",
+        "denominator": "4807205",
+        "decimal_display_only": 0.550832344366425
+      },
+      "H": {
+        "numerator": "13377176400",
+        "denominator": "434558657",
+        "decimal_display_only": 30.7833618880132
+      },
+      "D": {
+        "numerator": "533584609633152",
+        "denominator": "12361020998365",
+        "decimal_display_only": 43.166710072228625
+      },
+      "coefficient": {
+        "numerator": "47",
+        "denominator": "21",
+        "decimal_display_only": 2.238095238095238
+      },
+      "residual_ratio": {
+        "numerator": "2733303672",
+        "denominator": "1949193625",
+        "decimal_display_only": 1.402274067051702
+      }
+    },
+    {
+      "block": "right",
+      "pair_correlation": {
+        "numerator": "85",
+        "denominator": "137",
+        "decimal_display_only": 0.6204379562043796
+      },
+      "mixed_energy": {
+        "numerator": "630106623606565",
+        "denominator": "1118689886838109",
+        "decimal_display_only": 0.5632540626495811
+      },
+      "H": {
+        "numerator": "20469421200",
+        "denominator": "434558657",
+        "decimal_display_only": 47.103931472247716
+      },
+      "D": {
+        "numerator": "15955629440186212560",
+        "denominator": "189058590875640421",
+        "decimal_display_only": 84.39515689970185
+      },
+      "coefficient": {
+        "numerator": "248",
+        "denominator": "111",
+        "decimal_display_only": 2.234234234234234
+      },
+      "residual_ratio": {
+        "numerator": "38229896109321",
+        "denominator": "21337461445385",
+        "decimal_display_only": 1.7916796806955497
+      }
+    }
+  ],
+  "whole": {
+    "C": {
+      "numerator": "47490",
+      "denominator": "1781",
+      "decimal_display_only": 26.664795058955644
+    },
+    "K": {
+      "numerator": "1970709762",
+      "denominator": "3171961",
+      "decimal_display_only": 621.2906659318951
+    },
+    "D0": {
+      "numerator": "236140639794",
+      "denominator": "434558657",
+      "decimal_display_only": 543.4033725716342
+    },
+    "E": {
+      "numerator": "277561370886001258569642",
+      "denominator": "413674739804430136565",
+      "decimal_display_only": 670.9652395435647
+    },
+    "D": {
+      "numerator": "685998587671548676163856",
+      "denominator": "5377771617457591775345",
+      "decimal_display_only": 127.56186697193047
+    },
+    "H": {
+      "numerator": "33846597600",
+      "denominator": "434558657",
+      "decimal_display_only": 77.88729336026091
+    }
+  },
+  "whole_residual_ratio": {
+    "numerator": "14291637243157264086747",
+    "denominator": "8726251574862589258250",
+    "decimal_display_only": 1.6377750653358067
+  },
+  "whole_coefficient": {
+    "numerator": "47",
+    "denominator": "21",
+    "decimal_display_only": 2.238095238095238
+  },
+  "window": [
+    1,
+    2,
+    4,
+    6
+  ],
+  "window_energy": {
+    "numerator": "53855209188998056381875226911",
+    "denominator": "113456658095532624985284263",
+    "decimal_display_only": 474.676498435649
+  },
+  "pinned_third_negative": {
+    "numerator": "672",
+    "denominator": "2197",
+    "decimal_display_only": 0.3058716431497497
+  },
+  "assertions": "PASS: M-matrix and charge signs; geometric-mean cap; both exact two-source expansions; both response-preserving effective sources; E/K/D0 articulation subtractions; D/H additivity; refined coefficient and retained window budget; pinned-third factorization.",
+  "nonclaims": "No all-source cycle theorem, no continuum simulation, no parameter scan, no prior checker import or execution."
+}

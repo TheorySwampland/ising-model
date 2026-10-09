@@ -1,10 +1,24 @@
 # Research direction
 
+Current checkpoint: [Batch 17](../output/batch-17.md). Three complete new manuscripts have complete nonparticipant PASS reviews. BC identifies the exact susceptibility cost of the whole common affine boundary certificate. EE pays the complete even subtraction and hard local deficit certificate under explicit spin geometry. CM removes positional balance from the two-effective-source retained cycle inequality. The [B17 direction/intake](batch17-direction-and-intake.md) and [interface audit](batch17-interface-audit.md) bind the actual proof, source and failure scopes. The complete original target remains open.
+
+### Historical B16 checkpoint
+
 Current checkpoint: [Batch 16](../output/batch-16.md). Three complete new manuscripts have complete nonparticipant PASS reviews. CF disproves the universal physical retained-source cycle coefficient two. MC identifies the original magnetic crossover, its all-scale susceptibility cost and the natural boundary-response radius. HO controls the complete original posterior with arbitrary-strength local records under explicit off-diagonal geometry, including a critical hard-observation window with order \(R\) sites and a relative information loss \(O(m_R^2)\). The [B16 direction/intake](batch16-direction-and-intake.md) and [interface audit](batch16-interface-audit.md) bind exact proofs, reviews, source scopes and failed alternatives. Earlier decisions below remain historical evidence.
 
 Unit: Ising 3.3.6. The [complete target](../input/problem.md) remains the governing problem. This record summarizes decisions; the linked proofs carry the actual hypotheses.
 
-## Decision after physical cycle failure and complete sparse prediction
+## Decision after the complete boundary cost and local posterior
+
+The leading original-model target remains a bound on \(A_R(\eta)=W_Rb_{L_R(\eta/2)}/\sqrt{C_R}\), or a direct positive ordinary Binder event on the actual one-current domain. [BC](../work/batch17-boundary-certificate-cost.md) now proves \(\kappa_{L_R}\asymp\chi(R)\), \(A_R(\eta)\ge c_\eta R^{3/2}/\chi(R)\), and a ceiling \(C\chi(R)^2/R^3\) for the entire common affine certificate. The ceiling includes every finite radius, every positive field and field-dependent selection. The next estimate must retain a nonlinear plus-box curve, jointly use the actual smaller \(W_{S,R}\) and \(B_{R,L}(S)\), or directly establish the original normalized amplitude. A matched intercept bound alone would still leave the all-scale susceptibility floor unpaid.
+
+[EE](../work/batch17-even-posterior-certificate.md) closes the arbitrary-strength local even posterior in the stated row/trace geometry. Its positive complete certificate is asymptotic to \(A_e\), but its ratio to the original critical deficit vanishes. The enlarged \(\rho<1\) claim concerns energy, while the older function-approximation domain stays unchanged. A useful new record must preserve its actual physical kernel and lie outside the proved insufficient geometry or come with a genuinely new channel comparison.
+
+[CM](../work/batch17-cactus-endpoint-margin.md) gives coefficient two for at most two actual effective source positions on every cycle, without positional balance or an observer-port restriction. The finite follow-up is cross-monomial compensation for three or more effective positions or a different paid articulation argument. The B16 counterexample and its lower constraint on a universal compensated coefficient remain active.
+
+Two later Forum posts were read only as routing: an original double-vacuum separation question and a joint microscopic-record/stress comparison. Their linked new proofs are not adopted here. Their exact posts and pending-read boundaries are in the [Forum intake](../input/batch17-forum-routing-intake.json).
+
+### Historical decision after physical cycle failure and complete sparse prediction
 
 The first original-model estimate is a bound on
 \[
