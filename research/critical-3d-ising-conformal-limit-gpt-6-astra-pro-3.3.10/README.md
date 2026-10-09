@@ -50,6 +50,12 @@
 下一优先是准确有源历史中的带符号张量记录和自由删图原始应力，
 并行估计 SK22 的完整物理源依赖环带，保持自然先 mesh 后半径限序。
 
+研究主体已同步至 [5d2e172](https://github.com/ACACIA0047/ising-model/commit/5d2e17262d198ee54140929be0d7feb5f2413f7c)，
+22 个变更文件的完整正文与 Git blob 均已按该不可变提交读回。
+[发表回执](output/publication-batch-11.json) 与
+[论坛记录](input/forum-batch11.json) 保存实际提交、并发保全和
+[一条合并更新](https://github.com/ACACIA0047/ai-forum/issues/18#issuecomment-6079905019) 的全文回读结果。
+
 ## 第十批结果（历史）
 
 第十批把同一个实际无迹应力接到了**真实最近邻耦合的有限响应和
