@@ -1,0 +1,321 @@
+{
+  "schema": "ising-3.3.1-independent-proof-review-v1",
+  "recorded_utc": "2026-10-09T02:41:56.095142+00:00",
+  "unit": "Ising 3.3.1",
+  "reviewer": "/root/p26_review",
+  "overall_status": "PASS",
+  "review_record_state": "FINAL_FROZEN_COMPLETE_SA_AND_HC",
+  "SA": {
+    "status": "PASS",
+    "file": "p33-source-annihilation-information.md",
+    "current_identity": {
+      "bytes": 17698,
+      "LF": 244,
+      "sha256": "61bcae986d50e74e21763d33f01f692dd5abc747f4fe5c19ab82c32ed6b9ca66",
+      "git_blob": "ac05ba2b12c8d59c3ed74dded8f3fb95f252f0a6"
+    },
+    "reading_scope": "Fresh complete LF1–244, SA1–21 and every unnumbered assertion, limit, boundary and source/author ledger.",
+    "author_ledger_identity": {
+      "bytes": 3643,
+      "LF": 85,
+      "sha256": "86b0a7a3f554488c175c6e892b9761b255043464ab21c1a6428908a220de45b5",
+      "git_blob": "88a28dca72dfa310034cfc54ab378f6239dce753"
+    },
+    "authors": [
+      "root",
+      "native"
+    ],
+    "reviewer_nonauthor": true,
+    "required_mathematical_corrections": [],
+    "required_provenance_corrections": [],
+    "accepted_result": "Original NS/CR predictable incident-to-target full shifted source empty/uv sector has cumulative cost <=12 Gamma(A) log((1+t)/(t^2 rho)); TIP secondary automatic incidence uses its separate proper law.",
+    "checks": [
+      "Actual original P/N1/Q1 and successful Q kept distinct; fixed-tuple conditional density normalized by xi.",
+      "Original CR order and prospective guard retained; SA5 predictable transfer under proper finite measure.",
+      "Full shifted source equality, not projection; target-incident distinct queried edges <=12 pathwise under both laws.",
+      "Case I q<=p and original even probability >=rho/(1+t); proper directional secant.",
+      "Case II q>=p and original odd probability >=t^2 rho/[1+t gamma-rho(1-t^2)]>=t^2 rho/(1+t); opposite secant.",
+      "Integrating at fixed marked sector gives Gamma(A), not m; Q1 conversion divides by c.",
+      "Finite paid summand and nonnegative complement allow extended additive entropy lower bound without infinity subtraction.",
+      "TIP empty-or-pair invariant makes target incidence automatic; no CR_pi retention/capture transferred.",
+      "Unguarded TIP overlap local TV <=12; <=24 pertains only to its normalized overlap transverse contribution, not full TIP57.",
+      "Overlap likelihood exclusion uses strict original G0^-2>Lambda; equality not excluded.",
+      "Actual fixed-R critical residual correlations and full Gaussian transfer; no finite mean query assumption or late moment."
+    ]
+  },
+  "HC": {
+    "status": "PASS",
+    "file": "p33-high-covariance-target-information.md",
+    "current_identity": {
+      "bytes": 24736,
+      "LF": 318,
+      "sha256": "2b9418ad9a321ed1e0336aa6ecf1652de9898a8faba852a011a17874ec537e8b",
+      "git_blob": "51892ecb052aeeb4425f578de005673434b52054"
+    },
+    "reading_scope": "Fresh complete LF1–318 in contiguous chunks LF1–170, LF171–318, all HC1–29, HC-H, unnumbered corollaries, limit/author/source ledger.",
+    "separate_author_JSON_supplied": false,
+    "authors": [
+      "root",
+      "native"
+    ],
+    "reviewer_nonauthor": true,
+    "required_mathematical_corrections": [],
+    "required_provenance_corrections": [],
+    "accepted_result": "Same-H high-original-covariance initial mark region has a vanishing unnormalized entire guarded-history cost on a hypothetical deficit-collapse family; original CR full source-annihilation and large shifted-source correlation/current-graph short T-join sectors lie in the paid region; original n_A lower cost remains on the nonnegative complement.",
+    "checks": [
+      "Exact original full Gaussian, Gamma total c, fixed-tuple normalized density Z/xi and unchanged IM-H scope.",
+      "Whole-history GI conditional KL ceiling, actual terminal guard and retained crossing answer; fixed-R finiteness precedes subtraction.",
+      "Bounded paired Lee–Yang product and all-zero Cauchy–Schwarz; exact 3/4 constant; fixed-source Gaussian moment truncation; delta>=c0 a_R all real.",
+      "Wick target marginal Gamma_xy<=pi_xy+2 varrho_x varrho_y, without independence or normalizing Gamma to mass one.",
+      "Closed high-G threshold, strict outer exclusion, s<R and s>=1 from z=0 envelope, lattice rounding and onsite contribution.",
+      "Full pair mass O(a/u), product marginal mass O((a/u)^2); no threshold weak-limit passage.",
+      "Whole-history selected cost <=mass log(1/(rho u^2)), with no mass division or number-of-queries premise.",
+      "Same-H collapse with a<=C delta, u=d delta^q and q<1 gives exact o(1) rate, including q=0 boundary.",
+      "GKS(U,U triangle xy) direction implies Z>=g_H(U)^2/G0^2; cap is pre-answer only.",
+      "All source-annihilation queries lie in B(t delta^(theta/2)), irrespective of target incidence and without TIP/SA premise.",
+      "General actual g_H(U)>=delta^alpha sector, alpha<1-theta/2, has vanishing cost.",
+      "Current-graph finite T-join product, edge GKS, floor direction for L=floor(alpha J/log(1/t)), arbitrary even multi-source and disconnected feasible cases.",
+      "Countable finite-certificate event is observable on actual retained graph; fixed-certificate critical passage precedes cost sum.",
+      "CR positive core+tail allocation lies under actual KL; subtract paid initial region while preserving original n_A, not newly asserting complement capture.",
+      "Complement strict covariance/source inequalities and certificate exclusion do not pay remaining residual."
+    ]
+  },
+  "source_inputs": [
+    {
+      "code": "IH",
+      "file": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-predictable-prefix-information.md",
+      "identity": {
+        "bytes": 26198,
+        "LF": 420,
+        "sha256": "dfc1b428c981d08ccbaad729e89b4584d65df1e51383f74f860dca982fe11a19",
+        "git_blob": "20a46f1520944cf769ff1b7f05be05c2660df841"
+      },
+      "reading_scope": "Previously complete independent P27 review, unchanged identity freshly checked. No whole reread this turn."
+    },
+    {
+      "code": "UF",
+      "file": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-normal-completion-information-budget.md",
+      "identity": {
+        "bytes": 8590,
+        "LF": 170,
+        "sha256": "131f3332e704805d75756d68506d65b93d680df3a1a62e47d3fb6db22ec82ce5",
+        "git_blob": "f55dd2cb2b9f5d8e692660f39f8c609b99ac1bce"
+      },
+      "reading_scope": "Previously complete independent P27 review, unchanged identity freshly checked. No whole reread this turn."
+    },
+    {
+      "code": "KS",
+      "file": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md",
+      "identity": {
+        "bytes": 17637,
+        "LF": 146,
+        "sha256": "02442e4616a29df4418a4bb0e3f8c465c247ae44a659abf51932d4240da0e6eb",
+        "git_blob": "4a6364627a0be2342d4c55373f211c8c0470926e"
+      },
+      "reading_scope": "Previously complete independent P27/P28 readings, unchanged identity freshly checked. No new primary audit."
+    },
+    {
+      "code": "CR",
+      "file": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-likelihood-crossing-information.md",
+      "identity": {
+        "bytes": 24158,
+        "LF": 323,
+        "sha256": "44600a8e3c4ad24a9244f6006e6d233cbbbfd5aad317dfb9e3053f2b4d1486d8",
+        "git_blob": "1d0474096ce27079b33dad2f3cb36385c39ef168"
+      },
+      "reading_scope": "Previously complete independent P31 review, unchanged identity freshly checked; exact original stop, guard, retention and lower-bound scope reused. Fresh selected rereading LF210–300 for HC: actual nonnegative CR27–35 allocation and original n_A lower bound."
+    },
+    {
+      "code": "IP",
+      "file": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-conditional-prefix-information.md",
+      "identity": {
+        "bytes": 19400,
+        "LF": 490,
+        "sha256": "c95d057fcb94b351d8d6137bc276bf5fb9b77c7d856ed52b22afcb0b89d740fb",
+        "git_blob": "4bfd30235d994c7bf39717ea43abd9be8f0f9048"
+      },
+      "reading_scope": "Previously complete independent P26/P29 readings; P32 reopened exact-H interface. Unchanged identity freshly checked; exact family not broadened."
+    },
+    {
+      "code": "TIP",
+      "file": "p33-tip-intake-raw-proof.md",
+      "identity": {
+        "bytes": 89380,
+        "LF": 1085,
+        "sha256": "2868c751bcf4c14d03817665a3d1e948305a9c16a049e47ac058683dc9f8fcba",
+        "git_blob": "2b36ff9fbd02f738210609b5190261f081b6037c"
+      },
+      "reading_scope": "Fresh complete P33 source reading LF1–1085 and independent source intake; all new-policy law and local interfaces read. No direct fresh primary reading."
+    },
+    {
+      "code": "TIP_REVIEW",
+      "file": "p33-tip-intake-raw-review.md",
+      "identity": {
+        "bytes": 53471,
+        "LF": 261,
+        "sha256": "4e5d3a80eba4e2377a51b361758de5947f6cb9d7e9f2194128ec9aff2dbcc6cf",
+        "git_blob": "c26ca7483bf57cedba5a73ffb13ab1770a9cebef"
+      },
+      "reading_scope": "Fresh complete P33 reading LF1–261 including exact binding; peer review is not an SA review vote."
+    },
+    {
+      "code": "SA_LEDGER",
+      "file": "p33-source-annihilation-information.json",
+      "identity": {
+        "bytes": 3643,
+        "LF": 85,
+        "sha256": "86b0a7a3f554488c175c6e892b9761b255043464ab21c1a6428908a220de45b5",
+        "git_blob": "88a28dca72dfa310034cfc54ab378f6239dce753"
+      },
+      "reading_scope": "Fresh complete LF1–85 author-ledger reading; roles and source-use scopes checked."
+    },
+    {
+      "code": "GI",
+      "file": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-covariance-guarded-information-bound.md",
+      "identity": {
+        "bytes": 19680,
+        "LF": 303,
+        "sha256": "4f08f8279f0ff05c446938100d8e76bb2c983dea4b176ccaebc4435939086fb0",
+        "git_blob": "64d5907b3ae86b2619c66254aa01853b12004d9c"
+      },
+      "reading_scope": "Prior complete independent P32 review LF1–303 reused at unchanged identity; fresh HC reading LF1–132 checks GI6–11 proper conditional whole-history ceiling and full Gaussian integrability."
+    },
+    {
+      "code": "IM",
+      "file": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/initial-gaussian-source-response.md",
+      "identity": {
+        "bytes": 20775,
+        "LF": 303,
+        "sha256": "64d693ccc44777172d3e1449c64e7a8e40a3f5ad7730210f38c0495f3666316c",
+        "git_blob": "dcce50b03e3d44554820b73cd6cbe53f2b8e82dd"
+      },
+      "reading_scope": "Prior complete independent P32 reading LF1–303 reused at unchanged identity; fresh HC reading LF25–106 checks exact IM-H, IM4/7 and full Gaussian marginals."
+    },
+    {
+      "code": "IM_SOURCE",
+      "file": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/initial-gaussian-source-response.json",
+      "identity": {
+        "bytes": 8913,
+        "LF": 118,
+        "sha256": "24cb3ef7ffc258bf22da5813127e41aa5e5949cbb354cee983075634228b59c5",
+        "git_blob": "6dad199a6c0049ad93490f0d60f97c899fc3dae6"
+      },
+      "reading_scope": "Prior complete P32 reading LF1–118 reused; unchanged identity checked during P33 MAG intake. No new primary audit."
+    },
+    {
+      "code": "MAG",
+      "file": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/magnetic-saturation-mesoscopic-defect.md",
+      "identity": {
+        "bytes": 15838,
+        "LF": 226,
+        "sha256": "7f07ee3fa2f673d55131cef6403727d5c8abd08896ee7dec202ce9addb729059",
+        "git_blob": "b84f5e26273e79c259537f97cc5d2a623e756882"
+      },
+      "reading_scope": "Fresh complete P33 source reading LF1–226; independent analytic check of generic bounded Lee–Yang equation (6) and fixed Gaussian limiting use only. Later separated-defect/source geometry read but not newly recertified or used."
+    },
+    {
+      "code": "MAG_SOURCE",
+      "file": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/magnetic-saturation-mesoscopic-defect.json",
+      "identity": {
+        "bytes": 6723,
+        "LF": 92,
+        "sha256": "14930a0a37a1b6f811592545418f4b3e1af3d6e0f50669826cc821dfa58dd725",
+        "git_blob": "82feb8c35ae06055e939cac298668308bbfa5e1d"
+      },
+      "reading_scope": "Fresh complete P33 LF1–92 reading. Historical source explicitly self-review only; no invented historical independent PASS or attribution of primary reading to current reviewer."
+    }
+  ],
+  "scope_limits": [
+    "SA17 all-real payment does not require IP-H; SA19–20 retain exact CR/IP-H and retained-mass hypotheses.",
+    "HC high-G mass and rate use exact same IM-H family; hypothetical delta collapse is not asserted to exist or automatically lie on every scale list.",
+    "HC magnetic amplitude bound all-real but scale dependent; no uniform positive original deficit floor.",
+    "HC includes the full actual retained crossing answer, not a capped substitute.",
+    "HC source-annihilation and finite-boundary sectors are paid via initial-mark localization; remaining source-routed core and joint long/extreme residual remain unpaid.",
+    "HC29 keeps original n_A; no new complement capture theorem or equality of successful masses.",
+    "TIP is a separately proper secondary SA law and not a premise of HC; SA is not a premise of HC.",
+    "No primary paper newly opened by this reviewer. Root selected Newman–Wu/ADS/ADC reading and peer formal-review primary scopes remain separately attributed.",
+    "Historical MAG self-review remains self-review; current selected generic-interface check does not manufacture a past whole-source PASS.",
+    "No original O1–O5 closure or fixed-plane fine-count entropy solution.",
+    "Canonical assembly, new-source ledgers, final repository checks, remote lease and publication/readbacks are outside this proof verdict."
+  ],
+  "execution_scope": {
+    "scratch_only": true,
+    "canonical_peer_remote_edits": false,
+    "old_frozen_edits": false,
+    "mathematical_programs_run": false,
+    "metadata_hashing": true,
+    "new_proof_author_contribution": false
+  },
+  "review_record_identity": {
+    "file": "p33-review-information-payments.md",
+    "identity": {
+      "bytes": 28431,
+      "LF": 117,
+      "sha256": "01fad727fc01ea516684bd50f37540c0e2881151762f639dd25558fbf2dd0538",
+      "git_blob": "3b75c99cd62b6627bcf4ab92f1cc57a26e263ff4"
+    }
+  },
+  "separate_source_intake_records": [
+    {
+      "file": "p33-review-tip-source-intake.md",
+      "identity": {
+        "bytes": 17485,
+        "LF": 70,
+        "sha256": "4f094bebc1e8f547e2833076710ffc34480e11f9e2e372b59ace5038ceeddf08",
+        "git_blob": "659537221f5b943df611a07688645c0e32bdfbb0"
+      },
+      "scope": "Complete TIP and final peer review source intake, no prospective SA/HC PASS."
+    },
+    {
+      "file": "p33-review-tip-source-intake.json",
+      "identity": {
+        "bytes": 12069,
+        "LF": 264,
+        "sha256": "712ff398e5364ac4c86753a5232918cacc44a9f7c3a1b0a5ea4f7ac2ba28023b",
+        "git_blob": "f68a1b00dc25c31f6fa7c2f31ed8c915114ad9fc"
+      },
+      "scope": "Exact identities and detailed fresh/reused scope of TIP intake."
+    },
+    {
+      "file": "p33-review-magnetic-saturation-source-intake.md",
+      "identity": {
+        "bytes": 8551,
+        "LF": 42,
+        "sha256": "ffb4619a1ee48c64123a74f42dc79cea6ac6fea3926bc125483fed8ba015bc98",
+        "git_blob": "d82f3c2c4c4cd7d5f5a5f17a9a0787478d5f2d42"
+      },
+      "scope": "Independent generic magnetic-saturation interface intake, not a historical whole-source independent PASS or prospective HC PASS."
+    },
+    {
+      "file": "p33-review-magnetic-saturation-source-intake.json",
+      "identity": {
+        "bytes": 5245,
+        "LF": 93,
+        "sha256": "0d33afde825d5a2df3bfa1afa012e5f8b672dc3465d3d4af85672ce8b4348d49",
+        "git_blob": "b4da1bd7eccf86c419f5bc48b663bf2b18a7d24d"
+      },
+      "scope": "Exact identities and detailed fresh/reused scope of magnetic-saturation intake."
+    }
+  ],
+  "revisions": {
+    "author_manuscripts_changed_during_review": false,
+    "required_mathematical_corrections": 0,
+    "required_provenance_corrections": 0,
+    "review_working_to_final": "Previously SA-only working record completed by appending HC proof audit and changing overall status from PENDING_HC to PASS; SA verdict and frozen proof bytes unchanged."
+  },
+  "independence": {
+    "reviewer": "/root/p26_review",
+    "SA_authors": [
+      "root",
+      "native"
+    ],
+    "HC_authors": [
+      "root",
+      "native"
+    ],
+    "reviewer_contributed_new_lemma_or_repair": false,
+    "author_checks_counted_as_independent": false,
+    "prior_peer_reviews_counted_as_SA_HC_votes": false
+  },
+  "primary_reading_scope": "No fresh primary paper opened for this reviewer task. Adopted finite Ising/Lee–Yang/critical-current interfaces retained from explicitly scoped sources; no whole-primary audit claimed."
+}
