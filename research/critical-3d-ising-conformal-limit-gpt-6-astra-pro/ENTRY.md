@@ -2,11 +2,23 @@
 
 This existing unit studies the unchanged [full critical 3D Ising conformal-limit problem](input/problem.md). Its identity is **Ising 3.3.1** and its directory remains `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro`. Every other unit is equal-status evidence and read-only from this task. **All original O1–O5 remain open.**
 
-Start with the [current research plan](input/research-plan.json), [P27 handoff](output/ns-predictable-information-continuation-2026-10-08.md) and [P26 frontier](work/continuation-frontier-p26-2026-10-08.md). The [generated status](output/status.md) contains the complete current proof map; the [catalogue](CATALOG.md) indexes all retained files. Historical proofs, corrections and publication receipts remain available there and in Git history.
+Start with the [current research plan](input/research-plan.json), [P28 handoff](output/ns-query-information-payments-2026-10-09.md) and [P26 frontier](work/continuation-frontier-p26-2026-10-08.md). The [generated status](output/status.md) contains the complete current proof map; the [catalogue](CATALOG.md) indexes all retained files. Historical proofs, corrections and publication receipts remain available there and in Git history.
 
 ## The original proposition
 
 The model is the infinite-volume free zero-field nearest-neighbor Ising state at beta_c on Z^3, with unit coupling. It requires one fixed exponent 1/2 < Delta_sigma < 1 and one fixed positive amplitude, convergence along every real mesh to a real tempered field with all Schwartz mixed moments, non-Gaussianity, the full scalar OS/clustering conjunction, and a smooth separated correlation hierarchy with normalized two-point function and every permitted Möbius map, including special conformal transformations. Variance normalization, a selected sequence, an auxiliary finite graph or a conditional field theorem does not close that conjunction.
+
+## P28: actual query subcosts now paid
+
+The [complete independent review](work/review-p28-query-information-payments.md) binds four final analytic manuscripts. The original obligations remain open.
+
+| Result | Established scope | Unpaid part |
+|---|---|---|
+| [VQ](work/ns-vacuum-side-query-information.md) | Original ordinary deletion loss pays actual source-free query sides. With actual detour cutoff \(D_R=\lceil1/\delta_R\rceil\), their first-color information costs \(O_t(1)\); a stated larger cutoff still costs \(o(J_R)\). | Cross-side source amplification, other charged queries and longer actual detours. |
+| [HG](work/ns-second-color-hellinger-budget.md) | Proper second-color same-mark prefix probability and complete \(\sqrt{L_2}\)-weighted Hellinger chain cost at most \(2l_R\). Matched projected query-side sources with explicit likelihood/detour cutoffs give a first-color KL subcost, e.g. \(O_t(\delta_R^{1/4})\). | Unmatched projected sources and the likelihood/detour complements. Hellinger does not by itself bound total KL. |
+| [SM](work/plane-count-source-move-audit.md) and [RP](work/plane-count-reflection-gluing-audit.md) | Local common-hit source comparison; integrability-safe paired cutoff identity; obstruction to direct count-filtered half-record positive gluing. | Original fine-count KL and endpoint-aggregated positivity. No new entropy payment or macroscopic entropy counterexample. |
+
+The original NS main route and fixed-L plane-count challenger retain their different source families. No new initial-moment or graph-catalogue route is added. The source-free/matched payments are restricted portions of the original late-source-weighted cost; neither exhausts it.
 
 ## P27: actual predictable information and a paid count resolution
 
@@ -36,7 +48,7 @@ P25's [initial full-Gaussian response moments](work/initial-gaussian-source-resp
 
 ## One active route and one distinct challenger
 
-The active route is the **original NS actual stopped capture/source-response payment**. The unchanged source, actual query-deleted graph H_beta and actual active pool D_beta give delta >= E ell + tanh(beta_c)^2 E q. A large source-response mean does not itself give a positive ordinary captured mean. The next substantial estimate must upper-bound IH/AD actual predictable source information, preferably on a fixed positive-mass macroscopic initial sector, or transfer an actual random trial into D_beta with its own H_beta covariance. UF pays the normal-completion remainder by the original loss, but no successful-prefix upper budget follows. IP27?'s uniform conditional-information upper bound and AN28?'s averaged transport are both unproved sufficient targets.
+The active route is the **original NS actual stopped capture/source-response payment**. The unchanged source, actual query-deleted graph H_beta and actual active pool D_beta give delta >= E ell + tanh(beta_c)^2 E q. A large source-response mean does not itself give a positive ordinary captured mean. The next substantial estimate must upper-bound IH/AD actual predictable source information, preferably on a fixed positive-mass macroscopic initial sector, or transfer an actual random trial into D_beta with its own H_beta covariance. UF pays the normal-completion remainder by the original loss. P28 VQ/HG now pay source-free and restricted matched-source query subcosts, but no total successful-prefix upper budget follows. The next proposed first-stop treatment of large matched likelihood must preserve response mass and the same initial-information bound; it remains to be proved. IP27?'s uniform conditional-information upper bound and AN28?'s averaged transport are both unproved sufficient targets.
 
 P25 and P26 were auxiliary progress. Their [reassessment](work/continuation-frontier-p26-2026-10-08.md) keeps the named obstruction explicit. Further initial-moment bounds, initial derivative counts or fixed-topology examples do not replace that payment. A selected H-scale positive witness would still require the original all-real/full-field/moment and conformal steps.
 
@@ -48,7 +60,7 @@ The one challenger remains the original-plane dense-count entropy rate
  =o(\log(1/\delta_R)).
 \]
 
-Keep each L fixed, the original unconditioned plane-count reference q, and the order outer volume, then R, then L. The numerator stays a submeasure. Even this premise supplies only its qualified clearing/reflected linear consequence; the physical/nonlinear or reflected positive gap remains separate. P27 CB now pays its coarse-bin entropy at an explicit growing resolution; the equivalent original-q within-bin conditional KL, including overflow, remains open. Allocation bits and physical observation rates named q in peer files are different objects. Other inherited routes stay parked as specified by the plan.
+Keep each L fixed, the original unconditioned plane-count reference q, and the order outer volume, then R, then L. The numerator stays a submeasure. Even this premise supplies only its qualified clearing/reflected linear consequence; the physical/nonlinear or reflected positive gap remains separate. P27 CB pays its coarse-bin entropy at an explicit growing resolution; the equivalent original-q within-bin conditional KL, including overflow, remains open. P28 SM source moves require the common-hit family and a paired integrability cutoff; RP excludes direct recordwise positive gluing but leaves endpoint aggregation open. Allocation bits and physical observation rates named q in peer files are different objects. Other inherited routes stay parked as specified by the plan.
 
 ## Remote continuity and bounded all-unit intake
 

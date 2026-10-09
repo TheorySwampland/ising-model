@@ -3975,11 +3975,137 @@
         "work/review-p27-predictable-information.md"
       ],
       "note": "CB1-21 original-q compact-bin lower bounds via plane-source resolvent and paid Bernstein coefficient cost. N~log(1/delta)^(1/4), H_coarse<=one-quarter loglog(1/delta)+C_L; all weighted within-bin and overflow KL remains unpaid, equivalent to the original dense entropy rate."
+    },
+    {
+      "id": "ORIGINAL_NS_VACUUM_SIDE_QUERY_INFORMATION_PAYMENT",
+      "title": "Ordinary deletion loss pays actual source-free-side query information",
+      "status": "rechecked",
+      "targets": [
+        "O3"
+      ],
+      "requires": [
+        "ORIGINAL_NS_STOPPED_PREFIX_INFORMATION_CHAIN",
+        "ORIGINAL_NS_ARTICULATION_DETOUR_INFORMATION_BOUND",
+        "ORIGINAL_SINGLE_STOP_EXACT_PREDICTION_BUDGET",
+        "ORIGINAL_NS_KILLED_SOURCE_CRITICAL_PASSAGE",
+        "ORIGINAL_NS_CONDITIONAL_PREFIX_INFORMATION",
+        "CURRENT"
+      ],
+      "proofs": [
+        "work/ns-vacuum-side-query-information.md",
+        "work/review-p28-query-information-payments.md"
+      ],
+      "note": "VQ1-24: actual whole vacuum component or one-vertex source-free side. C_vac<=l log(1+t^(-D-1)); D=ceil(1/delta) costs O(1), and D=ceil(J^alpha/delta), alpha<1, costs o(J). Cross-side source amplification and longer-detour log moment remain unpaid. Only the necessary complementary lower bound assumes exact IP-H."
+    },
+    {
+      "id": "ORIGINAL_NS_SECOND_COLOR_HELLINGER_BUDGET",
+      "title": "The actual second-color prefix probability has a paid full Hellinger chain",
+      "status": "rechecked",
+      "targets": [
+        "O3"
+      ],
+      "requires": [
+        "ORIGINAL_NS_KILLED_SOURCE_CRITICAL_PASSAGE",
+        "ORIGINAL_NS_NORMAL_COMPLETION_INFORMATION_PAYMENT",
+        "ORIGINAL_SINGLE_STOP_EXACT_PREDICTION_BUDGET",
+        "CURRENT"
+      ],
+      "proofs": [
+        "work/ns-second-color-hellinger-budget.md",
+        "work/review-p28-query-information-payments.md"
+      ],
+      "note": "HG1-14: same initial four-mark law, original nominal rule and pre-separation stop; proper likelihood L2=r2/Gxy and common normal-completion submeasure imply TV<=l and E sum sqrt(L2_k)h2_k^2=H^2<=2l<=2delta. Not a total KL bound."
+    },
+    {
+      "id": "ORIGINAL_NS_MATCHED_SOURCE_QUERY_INFORMATION_PAYMENT",
+      "title": "Matched projected-source queries convert the Hellinger budget into first-color information",
+      "status": "rechecked",
+      "targets": [
+        "O3"
+      ],
+      "requires": [
+        "ORIGINAL_NS_SECOND_COLOR_HELLINGER_BUDGET",
+        "ORIGINAL_NS_ARTICULATION_DETOUR_INFORMATION_BOUND",
+        "ORIGINAL_NS_STOPPED_PREFIX_INFORMATION_CHAIN",
+        "ORIGINAL_NS_CONDITIONAL_PREFIX_INFORMATION"
+      ],
+      "proofs": [
+        "work/ns-second-color-hellinger-budget.md",
+        "work/review-p28-query-information-payments.md"
+      ],
+      "note": "HG15-26 including HG20a: actual equal projected query-side sources, L2<=M and actual detour<=D yield C_match<=2sqrt(M)(4+log(1+t^(-D-1)))l. M=delta^-1,D=ceil(delta^-1/4) costs O_t(delta^1/4). Restrictions cannot be removed; only the complementary H lower bound uses IP-H."
+    },
+    {
+      "id": "CONNECTED_SUPPORT_LOCAL_SOURCE_MOVE",
+      "title": "Adjacent source conversion is controlled only on a common complete-support family",
+      "status": "rechecked",
+      "targets": [
+        "O3"
+      ],
+      "requires": [
+        "CURRENT",
+        "CONNECTED_SPANNING_CURRENT_COLOR_IDENTITY",
+        "ORIGINAL_CONTACT_COUNT_ENTROPY_REDUCTION",
+        "FIXED_COUNT_SOURCE_COVARIANCE_OBSTRUCTION",
+        "FIXED_ENLARGED_PLANE_GROWING_WINDOW"
+      ],
+      "proofs": [
+        "work/plane-count-source-move-audit.md",
+        "work/review-p28-query-information-payments.md"
+      ],
+      "note": "SM1-12: internal activities compare by [t,t^-1], and common-family normalized count laws have KL<=2log(1/t). Original complementary records, order-R allowance and critical mixed-product integrability remain unpaid. Finite support cutoffs and paired limits prevent undefined infinity subtraction; no original fine-count entropy payment."
+    },
+    {
+      "id": "ORIGINAL_COUNT_FILTER_HALF_RECORD_GRAM_OBSTRUCTION",
+      "title": "Actual count/dense filters obstruct direct half-current-record positive gluing",
+      "status": "rechecked",
+      "targets": [
+        "O3"
+      ],
+      "requires": [
+        "CURRENT",
+        "ORIGINAL_PLANE_COUNT_COARSE_ENTROPY_PAYMENT",
+        "CRITICAL_LOW_BRANCH_DENSITY_BUDGET",
+        "FIXED_ENLARGED_PLANE_GROWING_WINDOW"
+      ],
+      "proofs": [
+        "work/plane-count-reflection-gluing-audit.md",
+        "work/review-p28-query-information-payments.md"
+      ],
+      "note": "RG1-6: fixed-box critical positive cylinders with genuine parity and dense decoration give negative two/three-record filtered forms. This excludes direct half-record Gram positivity only; endpoint-aggregated positivity and original weighted fine-count KL remain open."
     }
   ],
-  "coverage": "Current P27 coverage: IH identifies the actual original pre-separation source likelihood with a mass-one stopped law and an exact nonnegative Bernoulli information chain. Empty-source normal completion pays the additive equivalence with selected conditional-prefix entropy; UF strengthens its failed-history remainder to actual l<=delta and proves joint domination/TV/forward-KL bounds. AD removes irrelevant articulation and nonseparating-bridge queries and bounds each remaining information cost through actual alternate paths and four residual-source normalizers. CB pays coarse entropy of the original plane count at N~log(1/delta)^(1/4) resolution. The critical successful-prefix total-cost upper bound and the original-q weighted fine-count entropy remain open. All four exact analytic proofs have complete independent nonauthor review; all previous qualified proofs, failed attempts and receipts remain in their records and Git history. No positive original amplitude or O1-O5 is closed.",
+  "coverage": "Current P28 coverage: VQ pays original source-free query-side information by ordinary deletion loss, allowing actual detours through D=ceil(1/delta) at O(1). HG constructs the proper second-color same-mark prefix probability and pays its full square-root-likelihood Hellinger chain by 2l<=2delta; matched projected-source queries with explicit late-likelihood/detour cutoffs then have a paid first-color subcost. SM proves only a local common-hit source comparison and repairs the critical product split with finite cutoffs/paired limits. RP excludes direct count-filtered half-record Gram gluing, while endpoint aggregation remains open. The successful first-color total upper cost and original weighted fine-count entropy remain unproved. All four exact proofs have complete independent nonauthor review. All prior qualified results and receipts remain available. No original O1-O5 closure.",
   "review_date": "2026-10-08",
   "records": [
+    {
+      "title": "Original NS source-free-side query information payment",
+      "proof": "work/ns-vacuum-side-query-information.md",
+      "source": "input/sources/ns-vacuum-side-query-information.json",
+      "scope": "Original full-Gaussian four-mark NS reference, ordinary deletion loss l<=delta, actual query-deleted graph and pre-separation observation. Source-free query component or actual one-vertex source-free query side with both targets there. Probability/actual-detour cutoffs and arbitrary initial sectors; fixed real critical R before deterministic cutoff choices. No H premise for the payment; exact IP-H only for the necessary complementary logarithmic cost.",
+      "evidence_status": "written derivation prepared for publication; complete independent nonauthor review of exact frozen bytes. No mathematical program or original O1-O5 closure."
+    },
+    {
+      "title": "Second-color Hellinger chain and matched-source information payment",
+      "proof": "work/ns-second-color-hellinger-budget.md",
+      "source": "input/sources/ns-second-color-hellinger-budget.json",
+      "scope": "Same original four-mark NS reference. Actual second-current boundary changes from empty to x triangle y, with unchanged original nominal charges, query rule and early stop. Proper same-mark probability and full square-root-likelihood Hellinger budget need no H premise. First-color information payment requires matched component or matched projected query-side sources, a late L2 cutoff and actual detour cutoff. Exact IP-H only for the stated complementary lower bound.",
+      "evidence_status": "written derivation prepared for publication; complete independent nonauthor review of exact frozen bytes. No mathematical program or original O1-O5 closure."
+    },
+    {
+      "title": "Original plane-count local source-move and critical integrability audit",
+      "proof": "work/plane-count-source-move-audit.md",
+      "source": "input/sources/plane-count-source-move-audit.json",
+      "scope": "Original HE bulk and plane sources, unchanged unconditioned plane count q, unrenormalized dense positive-contact submeasure and full within-bin/overflow KL. Local source moves compare only the same complete-support family containing both neighboring candidate roots and the other endpoint. The critical product/remainder split is finite-cutoff or paired-limit only. No original fine-count entropy rate is proved.",
+      "evidence_status": "written derivation prepared for publication; complete independent nonauthor review of exact frozen bytes. No mathematical program or original O1-O5 closure."
+    },
+    {
+      "title": "Count-filtered half-record reflection gluing audit",
+      "proof": "work/plane-count-reflection-gluing-audit.md",
+      "source": "input/sources/plane-count-reflection-gluing-audit.json",
+      "scope": "Original fixed-coupling critical cubic current law with reflected bulk profiles, fixed plane L, original dense/count filters and fixed-R positive finite cylinders. The counterexample tests the compatible half-current-record gluing kernel only. It does not test the fully endpoint-aggregated kernel or refute the original macroscopic fine-count entropy target.",
+      "evidence_status": "written derivation prepared for publication; complete independent nonauthor review of exact frozen bytes. No mathematical program or original O1-O5 closure."
+    },
     {
       "title": "Original NS predictable prefix information",
       "proof": "work/ns-predictable-prefix-information.md",
@@ -4690,8 +4816,8 @@
   ],
   "current_route": {
     "active": "Original NS single-stop actual-active-pool positive capture in the prescribed critical Gaussian sourced-plus-vacuum experiment",
-    "next": "Pay the actual successful-prefix cost C_R(B)=E_P 1_B sum_(k<T) (r_k/Gxy)dBer(phat_k||p_k) under the unchanged original Gaussian NS law, preferably on a fixed positive-response-mass macroscopic initial sector. IH proves mass-one stopped likelihood and C_R(B)<=m eta_B I_R(B)<=C_R(B)+Gamma(B)log2; UF pays the retained normal-completion remainder by actual l<=delta. On the same exact IP-H hypothetical small-deficit family the cost must grow at least m eta_B log(1/delta)-C. AD gives a concrete actual-H influence/detour upper functional with articulation cancellations; a sublogarithmic upper estimate would contradict that branch, but is unproved. Do not replace the four evolving source normalizers or late r/G weight by an ordinary query count, vacuum reset or initial moment. A correctly averaged actual D_beta,H_beta energy transport remains another estimate within the same NS route. P25 finite-terminal error and P26 possibly vanishing native capacity retain their stated conditions. A selected-scale witness would still need all-real normalization, full field/moment and conformal transfers.",
-    "challenger": "Original-plane high-branch-density count entropy at the unchanged growing horizon, keeping fixed L, original unconditioned q, unrenormalized mu_dense and outer-volume-before-R-before-L order. P27 CB pays original-q coarse-bin entropy by one-quarter loglog(1/delta)+C_L for N~log(1/delta)^(1/4) bins plus overflow. The original H_dense=o(log(1/delta)) target is now equivalent to the unproved weighted within-bin conditional KL rate; this includes every integer count and the full overflow-bin entropy. No allocation or accepted-history reference replaces q. Even the original entropy premise gives only its qualified clearing/reflected linear recovery and still needs the appropriate independent physical/nonlinear or reflected positive gap.",
+    "next": "Continue the original full-Gaussian NS successful-prefix cost. IH gives the exact original late-source-weighted Bernoulli KL chain; UF pays normal-completion information. VQ now pays source-free query sides, including D=ceil(1/delta) actual detours, by O(1). HG pays the whole second-color Hellinger chain and matched projected-source first-color information only with its explicit L2 and actual-detour restrictions. Next test a legitimate first-stop treatment of large matched L2 that preserves a positive selected-response mass and its exact initial Lp/H information lower bound; such a censoring theorem is not asserted here. Do not discard a KL tail from a small probability, replace evolving source ratios by initial moments, or identify censored records with ordinary completion. Unmatched projected-source and long-detour contributions still need an actual-model upper bound, or the alternative actual D_beta,H_beta stopped-energy transport. Any selected-scale positive witness would still require all-real fixed normalization, full field/moments, OS and conformal transfers.",
+    "challenger": "Original-plane high-branch count entropy at fixed L, original unconditioned q, unrenormalized mu_dense and outer-volume-before-R-before-L order. P27 CB pays coarse entropy and reduces the rate to weighted within-bin KL, including all overflow. P28 SM local source conversion is common-hit only and its order-R worst-case allowance is insufficient; its product split is integrability-safe only with finite support cutoffs or paired limits. RP excludes direct half-record count-filtered positive Gram gluing but leaves fully endpoint-aggregated positivity unresolved. Do not start more graph catalogues or assume conditional reflection positivity. The original fine-count sublogarithmic rate and the distinct required physical/nonlinear or reflected positive gap remain open.",
     "parked": "The ordinary-fold Gamma interface and its separated/all-pair/resampling refinements are preserved as available background, not a second active route. CR19 common-past loss and the complete critical-box transport remainder remain open; delta>=4 b_beta Gamma is one-sided. The global same-source A_w<=2delta_w and accepted-history entropy candidate also remain open. Generic coefficient-one group/root inverse conjectures and optional topology enumeration are not the active task. Native, augmented, collision, NS and allocation laws stay distinct. All O1/O2/O4/O5 retain their separate obligations."
   },
   "warnings": [
@@ -4786,7 +4912,8 @@
     "Historical P16 inventory proposals, original read dates and frozen pending-review labels remain visible. Current source records resolve actual adopted paths and separately completed reviews; no new own archive is assigned an invented prior commit.",
     "More recent charged-skeleton, native nonlinear/accepted-domain, Gaussian-channel and vacuum-square publications are separate follow-up readings, not hidden premises of this completed bounded batch.",
     "P26: AN28? averaged native-to-actual-NS transport and IP27? uniform conditional-prefix information upper bound are unproved. IP is a lower information cost on exactly IP-H; SG/RG refute only their specified absolute-rung majorant, not the actual posterior or critical cubic model. All five original obligations remain open.",
-    "P27: IH/UF derive information on the original pre-separation prefix and pay only the normal-completion remainder. They do not upper-bound the successful predictable cost. AD uses actual deleted-graph alternate paths and keeps the source ratio. CB pays coarse original-count entropy only; its fine-count/overflow conditional KL and the original entropy premise remain unproved. The current conditional-recovery flag is the unproved entropy premise, not a newly asserted CJN defect. All O1-O5 remain open."
+    "P27: IH/UF derive information on the original pre-separation prefix and pay only the normal-completion remainder. They do not upper-bound the successful predictable cost. AD uses actual deleted-graph alternate paths and keeps the source ratio. CB pays coarse original-count entropy only; its fine-count/overflow conditional KL and the original entropy premise remain unproved. The current conditional-recovery flag is the unproved entropy premise, not a newly asserted CJN defect. All O1-O5 remain open.",
+    "P28: The actual source-free-side and matched projected-source payments are restricted portions of first-color information. HG controls a square-root-likelihood Hellinger chain, not total KL; its late L2/source/detour restrictions remain essential. SM cannot separately integrate an unproved mixed product and a signed cyclic remainder at criticality; only finite-cutoff or paired identities are adopted. RP refutes direct half-record gluing only, not the endpoint-aggregated kernel or original entropy target. O1-O5 remain open."
   ],
   "recovery_manifest": "input/recovery/manifest.json",
   "schema_version": 3,
@@ -5437,8 +5564,8 @@
       "MMS"
     ]
   },
-  "continuation_report": "output/ns-predictable-information-continuation-2026-10-08.md",
-  "continuation_sources": "input/sources/p27-predictable-information-continuation.json",
-  "continuation_publication": "output/ns-predictable-information-continuation-2026-10-08.md",
-  "continuation_publication_record": "output/ns-predictable-information-continuation-2026-10-08.json"
+  "continuation_report": "output/ns-query-information-payments-2026-10-09.md",
+  "continuation_sources": "input/sources/p28-query-information-payments.json",
+  "continuation_publication": "output/ns-query-information-payments-2026-10-09.md",
+  "continuation_publication_record": "output/ns-query-information-payments-2026-10-09.json"
 }

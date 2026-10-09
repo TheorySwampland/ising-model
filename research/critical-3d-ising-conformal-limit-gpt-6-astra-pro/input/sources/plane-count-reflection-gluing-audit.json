@@ -1,0 +1,96 @@
+{
+  "unit": "Ising 3.3.1",
+  "batch": "P28",
+  "date_utc": "2026-10-09",
+  "obligations": [
+    "O3"
+  ],
+  "scope": "Original fixed-coupling critical cubic current law with reflected bulk profiles, fixed plane L, original dense/count filters and fixed-R positive finite cylinders. The counterexample tests the compatible half-current-record gluing kernel only. It does not test the fully endpoint-aggregated kernel or refute the original macroscopic fine-count entropy target.",
+  "results": [
+    "RG1-6: actual compatible half-currents have plane footprint union A union B. A fixed enclosing box gives a common positive exterior factor; a common dense even-current decoration preserves footprints and parity.",
+    "Exact/later/overflow filters give a two-record matrix of determinant -1, and the first compact count bin gives a three-record matrix of determinant -1. Positive half weights preserve the negative form. Only direct half-record positive-Gram gluing is excluded; endpoint aggregation and fine-count KL remain open."
+  ],
+  "roles": "p26_native authors VQ; root contributes its actual one-vertex source-free extension and deterministic growing-detour corollary. Root authors HG; p26_native contributes the equal projected-source extension HG20a. p26_allocation authors SM and RP; root supplies SM critical finite-cutoff/paired-limit integrability correction. These author checks are not independent review. p26_review independently reads all four final complete manuscripts and contributes no theorem or proof extension. Root reads the four manuscripts and their amendments and the complete final independent review. Frozen author-stage scratch/pending wording records writing history; the exact review and source records determine adoption.",
+  "author_scratch_name": "p28-challenger-count-reflection-gluing-audit.md",
+  "internal_inputs": [
+    {
+      "path": "work/plane-count-coarse-entropy.md",
+      "bytes": 14517,
+      "LF": 347,
+      "sha256": "c81f482c22314b4728070f47b05f03593a5fdf427b6a12c8249fb15e935740de",
+      "git_blob": "5df5d635a87cad91d9dbedce4cf4addc964fd15b",
+      "commit": "a8597ad04857ea135b394d574afd3aea50d1b4d9",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/a8597ad04857ea135b394d574afd3aea50d1b4d9/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/plane-count-coarse-entropy.md",
+      "reading_scope": "Complete independent P27 reading; unchanged identity rechecked for P28, not a second fresh whole-file reading."
+    },
+    {
+      "path": "work/component-likelihood-low-moment-budget.md",
+      "bytes": 12944,
+      "LF": 292,
+      "sha256": "6a658e8b6f2cfc53ad39d115ee8dbe072f2d6bcbbb7eefa1921a2b4aac388b54",
+      "git_blob": "3d4e3dcbf6a0bd1e507e9678f8302e38a5b86555",
+      "commit": "a8597ad04857ea135b394d574afd3aea50d1b4d9",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/a8597ad04857ea135b394d574afd3aea50d1b4d9/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/component-likelihood-low-moment-budget.md",
+      "reading_scope": "Fresh complete reading of all 292 LF, LM1–LM18 and all source/limitation text; activity/exterior/normalizer convention directly checked."
+    },
+    {
+      "path": "work/fixed-count-source-comparison-audit.md",
+      "bytes": 13037,
+      "LF": 307,
+      "sha256": "f54b1d519be51f01e8209388729d4c641a7024ddb8e3f778704c7ed044317bb8",
+      "git_blob": "c42ebd41a1fe0e0219a8b6a8e17d7b65f0e01020",
+      "commit": "a8597ad04857ea135b394d574afd3aea50d1b4d9",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/a8597ad04857ea135b394d574afd3aea50d1b4d9/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fixed-count-source-comparison-audit.md",
+      "reading_scope": "Fresh complete reading of all 307 LF, FC1–FC16 and all text; source normalizers, finite covariance obstruction, finite-state split scope checked."
+    },
+    {
+      "path": "work/horizon-entropy-clearing-criterion.md",
+      "bytes": 22490,
+      "LF": 496,
+      "sha256": "64257b47f744204d96c1f057ea8bc0cbebb5589f135a998bf77fcd3e6fcabe8a",
+      "git_blob": "fdd4af53822352f0f48a36c21ba772cb2671ea10",
+      "commit": "a8597ad04857ea135b394d574afd3aea50d1b4d9",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/a8597ad04857ea135b394d574afd3aea50d1b4d9/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/horizon-entropy-clearing-criterion.md",
+      "reading_scope": "Complete independent P27 reading; unchanged identity rechecked for P28, not a second fresh whole-file reading."
+    },
+    {
+      "path": "work/low-branching-support-budget.md",
+      "bytes": 21351,
+      "LF": 531,
+      "sha256": "0400ba6c94e097961e3ebb8eee61d737e16b59c94549b90291429cff7f7683bc",
+      "git_blob": "8450dac03f86b39b0cc15fcb72c76109187a8665",
+      "commit": "a8597ad04857ea135b394d574afd3aea50d1b4d9",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/a8597ad04857ea135b394d574afd3aea50d1b4d9/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/low-branching-support-budget.md",
+      "reading_scope": "Complete independent P27 reading; unchanged identity rechecked for P28, not a second fresh whole-file reading."
+    }
+  ],
+  "primary_sources": [],
+  "primary_scope": "No new external primary-paper theorem or whole-paper audit. Exact inherited critical/current/source qualifications remain as declared. New local algebra, probability and finite-cylinder steps have complete written proofs.",
+  "verification": {
+    "proof": "work/plane-count-reflection-gluing-audit.md",
+    "whole_nonauthor_review": "work/review-p28-query-information-payments.md",
+    "review_record": "input/peer-audits/p28-proof-review.json",
+    "files": {
+      "work/plane-count-reflection-gluing-audit.md": {
+        "bytes": 11933,
+        "LF": 253,
+        "sha256": "10fbc445c7303a91c872f2681918b1cdca2b924da9470d89f0f02a0358acb835",
+        "git_blob": "916283e4beed07088c9536724978c9113acb26e7"
+      },
+      "work/review-p28-query-information-payments.md": {
+        "bytes": 47425,
+        "LF": 265,
+        "sha256": "e15ba6c00d35fde76708b6352768965e7da6676c74fc8c41958598cb90fba5a0",
+        "git_blob": "6b7ca927b25bf61ca461c37290d848c1c580fe32"
+      },
+      "input/peer-audits/p28-proof-review.json": {
+        "bytes": 16578,
+        "LF": 259,
+        "sha256": "4fa75e8dd8f782868b9c6ddd2c097ea2dc6c73e41b080b0620a174907d22c340",
+        "git_blob": "740d5a315c40d49cec87d44fdb9e4c112debb764"
+      }
+    },
+    "mathematical_program": "None. Complete analytic nonauthor review; metadata and byte checks are separate."
+  },
+  "remaining": "No total successful first-color information upper budget, no original fine-count entropy rate, no positive original amplitude, and no O1-O5 closure."
+}
