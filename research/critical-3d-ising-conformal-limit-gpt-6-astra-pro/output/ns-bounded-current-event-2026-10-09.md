@@ -234,4 +234,13 @@ Root 完整读过本批 350 LF 正文与 551 LF 台账，并本轮完整新读 K
 
 ## 9. 发布状态
 
-当前：新完整独立非作者审阅与结构检查均已通过，内容尚待提交；提交身份与完整回读只在实际发生后登记。原始O1–O5全部开放。
+### 已发生的内容提交与完整回读
+
+内容提交 [adb706e99cd24fa11ac8ffee959a43441fe2e1f1](https://github.com/ACACIA0047/ising-model/commit/adb706e99cd24fa11ac8ffee959a43441fe2e1f1) 已于 2026-10-09T10:39:54Z 使用最新实际parent 23ebfad9d4f0cf1bc7babb37ff8dfbb05dc7ce2f、expected-head及force:false成功更新远端main；tree为 4c80fd2a48498abce93f4966d8a6019cd4bfeafe。随后于 2026-10-09 10:40:53 UTC 完成不可变回读。
+
+12个变更文件的全部正文与blob均精确匹配；新增7个，零删除、零范围外变化。完整父子tree的SHA／type／mode逐项核对，差异精确限于本unit及必要祖先tree。内容parent保留P44回执之后其他unit的199项叶变化。新own subtree为 6c045051e2ba54f74c920278d4e4ec84cf2fe9cd，1,383个canonical文件相对该提交重打包差异为零。
+
+冻结作者正文、原始作者台账与本轮最终独立审稿／台账均按原字节保留；作者的历史pending与远端观察范围没有改写。采用仅限本批25组新独审所核定的明确结论，原事件均值、正捕获与原始O1–O5仍未闭合。
+
+当前回执只记录已经发生的内容发布和核验，自身承载提交与后续回读在实际发生后另记，不预填未来hash。见[机器回执](ns-bounded-current-event-2026-10-09.json)。原始O1–O5全部开放。
+
