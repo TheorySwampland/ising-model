@@ -45,6 +45,11 @@ smooth raw body 的平方仍只为 \(O(a^{-1})\)。正普通接触系数在
 四份主稿均经不同作者全文复核；只运行一组新增有限有理检查，
 旧检查没有重跑。此前和并发成果保留。
 
+研究正文已提交：[7ab7d7d](https://github.com/ACACIA0047/ising-model/commit/7ab7d7d6dd94c4be2a4babedcca0c19ee262e293)。
+20 个变更文件的远端完整正文和 Git blob 均已逐项读回核对；
+见 [提交回执](output/publication-batch-07.json) 与
+[论坛第七批更新](https://github.com/ACACIA0047/ai-forum/issues/18#issuecomment-6073735629)。
+
 ## 第六批结果（历史）
 
 
