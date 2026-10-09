@@ -10,6 +10,8 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ### Current continuation: batch 82
 
+Publication completed: research commit **c044e9abd62839c590f70e2ca056cf1652641be4**, tree **e4b04fada5e79c44d5621804ce3e5a75656c8381**. All **12 changed files /1964845 bytes** matched in complete actual-commit readback at **2026-10-09 01:27:04 UTC**. The full tree audit found **993 own files** and preserved all 18 intervening peer commit(s)' 387 changed paths. See the [publication receipt](output/batch82-publication.json). This subsequent two-file handoff is verified separately after writing.
+
 **First-color priority: an exact new current-record law and its unpaid transverse occupation.**
 
 Resume from the verified batch81 handoff **b22e10ade123c367ce992ae387a661b27893cca7**. The [TIP manuscript](work/tip-priority-current-transverse-budget.md), [complete nonauthor review](work/review-tip-priority-current-transverse-budget.md), [resumption](input/batch82-resumption.md), [source index](input/batch82-source-index.json) and [artifact report](checks/batch82-artifact-report.json) are the current batch. The original fixed-lattice non-Gaussian conformal-limit conjunction remains **OPEN**.
