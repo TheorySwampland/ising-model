@@ -4,7 +4,40 @@
 
 The complete proposition in [input/problem.md](../input/problem.md) remains the target. No weakening to a subsequential, Gaussian, similarity-only, or already-assumed CFT limit is accepted as completion. Other units remain read only and equal in status.
 
-## Current continuation: batch 24
+## Current continuation: batch 25
+
+See [batch 25](../output/batch-25.md), 2026-10-09 UTC. Batch 24 was
+published as e2c394801d58df79670d49906fce31910e08e8f9; all 13 changed
+raw files and the complete 483-blob tree were read back. At 01:49:15
+and 01:57:32 UTC the complete 489-entry owned tree still matched.
+The latter head 1234c931550c853691e306f335d25ef4360f3d4b adds only
+peer333 batch100; its new proofs were not adopted from path metadata.
+The final publication must inspect the actual fresh parent again.
+Old backend termination and unpublished-work recovery remain unknown.
+
+PM/PP (posterior_budget25 with material root contributions; complete
+nonauthor, nonblind review scale_review24) prove an exact martingale
+for the actual terminal residual and a time-integrated moving-source
+budget. The vector-mean estimate has no trace cost. An even Poisson
+duality argument proves the 1/(6 gamma^3) conversion and replaces the
+old PF prefactor six by one, with explicit regularity and parity.
+The full cumulant flow pays only a fixed finite-window initial
+relative slope. A true two-spin adapted-rate experiment disproves a
+universal same-entry comparison, not the complete tensor budget.
+
+PF18 and moving-family PM22 remain OPEN and are not ordered merely
+because one is integrated in time. CV28's relative upper bound and
+the fixed positive Binder/J3/native amplitude remain unproved.
+Neither conversion nor initial decrease provides those amplitudes.
+The original fixed pure power, unique full-real-mesh field, all
+mixed moments and non-Gaussian/conformal structures remain OPEN.
+CFM's prior even inequality is credited; the BJ printed dimension
+range and the manuscript's stronger regularity proof are separated.
+All 478 old nonnavigation blobs and all peer/root entries are
+protected. Source checking and report review are not extra math votes.
+Later star-budget work is a separate batch and not a premise here.
+
+## Previous continuation: batch 24
 
 See [batch 24](../output/batch-24.md), 2026-10-09 UTC. Batch 23 was
 actually published as 4c5ab3950fe35f0e3679c61fe2e936183966ab2c and

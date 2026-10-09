@@ -4,6 +4,14 @@
 
 ## Result
 
+[第二十五批结果](output/batch-25.md) 证明真实终点余项的后验鞅与累计预算接口，并以奇偶Poisson论证把原PF转换因子从6改为1。完整能量演化给固定有限窗的初始非正相对斜率；适配速率下的真实两自旋例说明逐项支付失败而完整张量仍可共同支付。PF18、移动源PM22、CV28的无条件相对上界及原题均仍OPEN。
+
+| 第二十五批入口 | 内容 |
+| --- | --- |
+| [后验鞅与奇偶转换](work/posterior-martingale-budget.md) / [独审](work/review-posterior-martingale-budget.md) | 实际原律、累计移动源、精确能量流、逐项阻碍和1/6奇偶对偶常数 |
+| [报告复核](work/review-batch-25.md) | 固定窗初始斜率、预算与转换的区别、原题完整量词 |
+| [来源](input/batch25-source.json) / [资料审计](input/batch25-source-binding-audit.json) | 第24批实际收据、数学正文冻结、primary与peer读取范围、478旧正文保护 |
+
 [第二十四批结果](output/batch-24.md) 给原Ising轴向历史不等式及有界振幅BH下的全部实尺度分支：双边r^(−3/2)、Gaussian方差R^(9/2)、指定原律容量下界、端点非零子极限。BH仍是假设。另一个固定谱协方差支付两个DCP临界必要不等式和更强bubble条件后，真正记录集仍可避开GW既有两个充分窗口；独立标量缺陷未实现为Ising四阶量，完整目标仍OPEN。
 
 | 第二十四批入口 | 内容 |

@@ -1,5 +1,13 @@
 # Input
 
+## 第二十五批来源与核验
+
+[batch25-source.json](batch25-source.json) 绑定上批e2c394801d58df79670d49906fce31910e08e8f9的实际完成收据，完整483-blob基线及本批两次只读并发取样。main后来推进到1234c931550c853691e306f335d25ef4360f3d4b，本unit树仍为cc8ce52f5907bec4feda50fe4aa05508840b6601；新增peer批次的路径元数据不等于其证明已被阅读或采用。
+
+PM／PP由posterior_budget25和贡献关键推导的root形成；scale_review24作完整非作者、非盲数学审稿。两份正文精确复制审阅字节，审稿仅有一行相对链接重定位，v1、v2身份及完整diff保留。CFM偶Poincare先行结果、BJ的算子背景和书面d≥2范围、Montanari观察框架、DSS真实混合场协方差分别归属；root与各审者的全文／局部读取清楚区分。
+
+固定a6834b85的peer3.3.3主稿及review仅作不同实验的范围比较：双副本偶allocation与本稿单副本奇源的初始导数并不相同。数学程序零执行；逐字节、JSON和树检查不增加数学审票。[资料审计](batch25-source-binding-audit.json)单向绑定source、八个直接对象与报告复核，避免自引用，不预写本批发布成功。
+
 ## 第二十四批来源与核验
 
 [batch24-source.json](batch24-source.json) 绑定已发表第二十三批4c5ab3950fe35f0e3679c61fe2e936183966ab2c的真实完整回读、475个旧blob和本批01:27:23 UTC重新获取的相同main／完整481项owned tree。可见一致性不被升级为旧后台终止证明，也不假定旧稿恢复；最终提交仍检查最新父树。
