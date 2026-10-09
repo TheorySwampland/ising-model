@@ -1,0 +1,102 @@
+{
+  "unit": "Ising 3.3.1",
+  "batch": "P41",
+  "status": "reviewed_content_prepared_not_yet_published",
+  "baseline": "c453b9ea08b3dc3d18f73d3d2fb1251e45fee5ff",
+  "baseline_tree": "8ffb74194b19ba8d5d46834d9f339b4b093f2926",
+  "preintegration_remote_check": {
+    "head": "96ba7624f113684ccb593facf70e3261f019304d",
+    "tree": "743b01c59f3ebd6e8afaf8e2a4290a8a8230c401",
+    "own_tree": "027d508dbcd0bbf329804e0c673eb2b7f9e92537",
+    "canonical_files": 1340,
+    "own_unchanged": true,
+    "previous_own_receipt": "72b759828be678e115314498042e6359e613b995",
+    "peer_leaf_changes_since_previous_receipt": 431,
+    "checked_utc": "2026-10-09 05:53:58 UTC"
+  },
+  "previous_receipt": "72b759828be678e115314498042e6359e613b995",
+  "own_canonical_files_verified_before_edit": 1340,
+  "proofs": {
+    "FT": {
+      "path": "work/ns-first-arrival-response-transport.md",
+      "bytes": 17573,
+      "LF": 247,
+      "sha256": "0f2a8d38a812dd494841edc762bf21bb332b35c6519a425da07940e3fbd5f589",
+      "git_blob": "47c3140f2f245d65fc52f734e40f4c79902a053f"
+    },
+    "RI": {
+      "path": "work/ns-original-current-reinsertion.md",
+      "bytes": 18117,
+      "LF": 246,
+      "sha256": "6b9c5a01793dea85b579abd4b7a9ddb7dc2100d85c9723dbbd847d5e0035d44a",
+      "git_blob": "325ed098f4a826fdc8781f794325f5224ea56b4d"
+    }
+  },
+  "proof_review": "work/review-p41-first-arrival-and-source-flow.md",
+  "proof_review_record": "input/peer-audits/p41-proof-review.json",
+  "original_obligations": {
+    "O1": "open",
+    "O2": "open",
+    "O3": "open",
+    "O4": "open",
+    "O5": "open"
+  },
+  "mathematical_programs": "None; complete new independent analytic review.",
+  "validation": {
+    "current_source": {
+      "blob_pins_checked": 858,
+      "dependency_paths_checked": 863,
+      "records_read": 128
+    },
+    "indexed_files": 1349,
+    "local_markdown_links_checked": 3202,
+    "materialized_markdown_files_checked": 528,
+    "mode": "full_checkout",
+    "negative_controls": [
+      "direct promotion through CJN7",
+      "transitive promotion through raw monotonicity",
+      "dependency cycle",
+      "unknown dependency",
+      "missing proof path",
+      "duplicate identifier",
+      "empty active route",
+      "empty challenger",
+      "missing current proof",
+      "unqualified current record",
+      "unknown supplemental dependency",
+      "duplicate supplemental identifier",
+      "supplemental dependency cycle"
+    ],
+    "passed": true,
+    "registry": {
+      "claims": 266,
+      "claims_requiring_flagged_source": [
+        "DENSE_COUNT_ENTROPY_CONDITIONAL_RECOVERY",
+        "ENTROPY_CONDITIONAL_REFLECTED_RECOVERY",
+        "ORDINARY_FOLD_POSITIVITY_CONDITIONAL_AMPLITUDE"
+      ],
+      "current_records": 128,
+      "declared_dependency_edges": 763,
+      "declared_path_references": 933,
+      "obligations": 5,
+      "sources": 66,
+      "supplemental_claims": 44,
+      "supplemental_sources": 3,
+      "unresolved_supplemental_dependencies": [
+        "COLORED_REPRESENTATION",
+        "CRITICAL_BUBBLE",
+        "GHS_POSITIVE_FIELD",
+        "GKS_FINITE",
+        "MMS"
+      ]
+    },
+    "scope": "Declared metadata, materialized links, source pins and exact recovery bytes only. No analytic-proof certification or completeness of declared dependencies is claimed.",
+    "verified_recovery": {
+      "groups": 10,
+      "members": 46
+    }
+  },
+  "publication": null,
+  "readbacks": null,
+  "validation_note": "Structural check of declared metadata, links, pins and recovery bytes. Distinct from the complete new independent analytic review; no proof or dependency-completeness certification."
+}

@@ -19,7 +19,7 @@
       "id": "O3",
       "goal": "Non-Gaussianity of the specified limiting field",
       "status": "open",
-      "gap": "Final prescribed-field non-Gaussianity remains open. P39 retains n_A-o1 beyond a qualitative diverging horizon on the same H/IP-H collapse family. P40 supplies exact actual trial/cost and source-hit remainder formulas, but neither pays a uniform original completed covariance mean nor the last original or shifted inverse-source factor and target log. No scale-uniform positive active-energy capture, actual total source-information upper budget, all-real-scale transfer or final-field conclusion follows."
+      "gap": "Final prescribed-field non-Gaussianity remains open. P41 gives a full active-pool first-arrival trial with exact nonnegative covariance defect and a normalized original-current bridge/matching representation. The original completed s/r mean, weighted pre-kill bridge expectation and last shifted inverse-source factor remain unpaid; net-loss UI does not bound gross growth. No actual total source-information upper budget, positive capture, all-real-scale transfer or final-field conclusion follows."
     },
     {
       "id": "O4",
@@ -4993,11 +4993,114 @@
         "work/review-p40-original-trial-and-source-costs.md"
       ],
       "note": "SG22-24: use exactly z=(L/R)1{k>=m_R,E_res} on original nonzero-cost queries, with all original stops and old n_A. J_R(z) equals the FD late residual mass. Exact P39 FW, at its original H/IP-H and posted-Panis/fixed-C_M qualification, yields X_R(z)>=n_A-o1. This is a necessary conditional lower bound, not the missing X_R=o1 upper bound, no changed experiment, source-law domination, spatial capacity or capture."
+    },
+    {
+      "id": "FINITE_ISING_FIRST_ARRIVAL_RESPONSE_TRANSPORT",
+      "title": "Exact Ising first-arrival response transport to the full actual active pool",
+      "status": "rechecked",
+      "targets": [
+        "O3"
+      ],
+      "requires": [
+        "CURRENT",
+        "ORIGINAL_SINGLE_STOP_EXACT_PREDICTION_BUDGET",
+        "ORIGINAL_NS_KILLED_SOURCE_CRITICAL_PASSAGE"
+      ],
+      "proofs": [
+        "work/ns-first-arrival-response-transport.md",
+        "work/review-p41-first-arrival-and-source-flow.md"
+      ],
+      "note": "FT1-14,20: every nontrivial actual residual component meets D if F is nonempty. A target-independent odd-head parity exploration gives G_H(x,y)=sum_gamma c_H(gamma)G_(H-Fgamma)(zgamma,y), with nonnegative HT partition coefficients, not a probability row. The y=z identity proves a(x,z)<=G_H(x,z). Full l1 sources yield alpha<=m_D<=G_DD alpha and exact nonnegative defect d; edge insertion expresses it using four-spin covariance on deeper auxiliary-deleted graphs. Fixed-source critical passage and finite-cylinder coefficients retain all arrival mass. No Gaussian Markov or inverse-M premise."
+    },
+    {
+      "id": "ORIGINAL_NS_FULL_ACTIVE_POOL_FIRST_ARRIVAL_COST",
+      "title": "Original completed-law trial with full-pool response and exact covariance defect",
+      "status": "rechecked",
+      "targets": [
+        "O3"
+      ],
+      "requires": [
+        "FINITE_ISING_FIRST_ARRIVAL_RESPONSE_TRANSPORT",
+        "ORIGINAL_NS_COMPLETED_LABEL_ODD_TRIAL_COST",
+        "ORIGINAL_NS_DISAGREEMENT_TERMINAL_ENERGY_AUDIT"
+      ],
+      "proofs": [
+        "work/ns-first-arrival-response-transport.md",
+        "work/review-p41-first-arrival-and-source-flow.md"
+      ],
+      "note": "FT15-20: s=alpha dot m and r=alpha dot d give overlap s, energy s+r and score s^2/[V(s+r)]<=q. The exact original completion mean retains j and the actual answered h labels; only a label-independent inner factor cancels its conditional1/j. The real cost and defect are not original NS query-loss kernels. No uniform arithmetic cost, positive harmonic mean or actual energy capture is proved."
+    },
+    {
+      "id": "ORIGINAL_NS_REINSERTED_SOURCE_PAIR_BRIDGE_IDENTITY",
+      "title": "Normalized original-current reinsertion and exact signed bridge hit remainder",
+      "status": "rechecked",
+      "targets": [
+        "O3"
+      ],
+      "requires": [
+        "ORIGINAL_NS_FIXED_PREFIX_DOUBLE_ROOT_SOURCE_IDENTITY",
+        "ORIGINAL_NS_ANNEALED_SOURCE_HIT_REMAINDER_BOUND",
+        "ORIGINAL_NS_KILLED_SOURCE_CRITICAL_PASSAGE"
+      ],
+      "proofs": [
+        "work/ns-original-current-reinsertion.md",
+        "work/review-p41-first-arrival-and-source-flow.md"
+      ],
+      "note": "RI1-6: a normalized added ab-triangle-xy current preserves the original P marginal. Conditional on previous actual first-color matches, all three residual source normalizers remain. Fixed-copy cycle involution cancels nonbridge signed parity differences; v=abs(bplus-bminus) prefixwise. The transformed total-current law retains source-feasibility conditioning with probability s s_prime/G_Hxy. The exact two bridge directions reproduce Xi=r_source b_hit and an additive extended cancellation identity. This is not an unconditioned SP terminal-flow law or an upper payment."
+    },
+    {
+      "id": "ORIGINAL_NS_EXACT_COMMON_MATCHING_EVENT_REPRESENTATION",
+      "title": "Exact original common-mask source remainder as one weighted mismatch bridge event",
+      "status": "rechecked",
+      "targets": [
+        "O3"
+      ],
+      "requires": [
+        "ORIGINAL_NS_REINSERTED_SOURCE_PAIR_BRIDGE_IDENTITY",
+        "ORIGINAL_NS_FINITE_COMMON_PREFIX_DISAGREEMENT_MASS",
+        "ORIGINAL_NS_DISAGREEMENT_TERMINAL_ENERGY_AUDIT"
+      ],
+      "proofs": [
+        "work/ns-original-current-reinsertion.md",
+        "work/review-p41-first-arrival-and-source-flow.md"
+      ],
+      "note": "RI7-10: actual independent match probability Q and W=product1/max(p_eta,q_eta) give L=1_A xi Q W with original shared second color and full label weights. The source-hit remainder for z=(L/R)f equals E_Pstar[1_A xi W_kappa f_kappa 1_{kappa<nu}1_bridge1_hit]. It is at most one first mismatch event but keeps its jump-before-killing weight; it may have infinite nonnegative mean. No altered original stopping rule or domination by the unweighted event."
+    },
+    {
+      "id": "ORIGINAL_NS_MATCHING_POTENTIAL_NET_AND_GROSS_LOSS",
+      "title": "UI common-matching potential with exact net loss and unbounded possible growth fee",
+      "status": "rechecked",
+      "targets": [
+        "O3"
+      ],
+      "requires": [
+        "ORIGINAL_NS_EXACT_COMMON_MATCHING_EVENT_REPRESENTATION",
+        "ORIGINAL_NS_STOPPED_PREFIX_INFORMATION_CHAIN"
+      ],
+      "proofs": [
+        "work/ns-original-current-reinsertion.md",
+        "work/review-p41-first-arrival-and-source-flow.md"
+      ],
+      "note": "RI11-14: under the past-parity joint filtration, the stopped matching potential is a nonnegative supermartingale. UI is separately proved using the complete original record including labels, almost-sure finite nu, and equality of terminal conditional mean with L_nu. Its drift reconstructs only FD net loss. The full first-mismatch pre-kill mean K_f=D_A(f)+E sum L f 2min(p0q1,p1q0); the latter is total upward variation when f=1 and is unpaid. RI14 identifies the surviving shifted inverse source inside W. Optional stopping after killing cannot pay the pre-kill value; no vanishing TV/KL upper budget follows."
     }
   ],
-  "coverage": "Current P40: complete new independent review adopts the bounded OT/ST/SG original-law calculations. Actual completed labels give a legal nonnegative odd trial with an exact same-record covariance cost; slice extrema give surviving rays and a valid cost upper envelope, whose original mean is unpaid. A whole-graph signed double-root identity is constructed at fixed critical prefixes, and actual annealing pays one inverse-source factor but leaves s2/s or G0 L s2/s_prime. The exact late common mask retains n_A-o1 in this remainder. The original total source-information upper mean and actual positive terminal active-energy capture remain unproved; all O1-O5 and the fixed-L original-plane fine-count entropy remain open.",
+  "coverage": "Current P41: complete new independent review adopts bounded FT/RI original-law formulas. First-arrival parity transport reaches the full actual active pool and retains the exact deeper-graph covariance defect and completed mean. Reinserting the original first current gives a normalized extension, signed bridge identity and one weighted first-mismatch representation of the SG hit remainder. The UI matching potential controls net loss and explicitly leaves nonnegative total upward variation; the shifted inverse-source factor survives in W. Neither pays the original total source-information upper mean or a positive terminal active-energy score. All O1-O5 and the fixed-L original-plane fine-count entropy remain open.",
   "review_date": "2026-10-09",
   "records": [
+    {
+      "title": "Actual full-pool first-arrival response and completed trial cost",
+      "proof": "work/ns-first-arrival-response-transport.md",
+      "source": "input/sources/ns-first-arrival-response-transport.json",
+      "scope": "FT1-20: every actual nontrivial residual component meets the actual active pool; exact target-independent first-arrival parity expansion with deeper deleted-graph continuation, nonnegative full-source transport and its exact covariance defect; legal original-completion trial and actual mean costs; fixed-source critical passage. No uniform cost payment or positive score.",
+      "evidence_status": "written derivation prepared for publication; complete new independent nonauthor PASS on FT247/ledger238. Actual original s/r cost remains unpaid; no inverse-M or Gaussian Markov input. All O1-O5 open."
+    },
+    {
+      "title": "Original-current reinsertion, bridge event and common-matching cost",
+      "proof": "work/ns-original-current-reinsertion.md",
+      "source": "input/sources/ns-original-current-reinsertion.json",
+      "scope": "RI1-14: normalized three-current extension with original P marginal, signed target-bridge identity and source-feasibility total-current law; exact SG hit remainder and first independent mismatch event with its jump-before-killing weight; UI common-matching supermartingale, exact net/gross decomposition and surviving shifted inverse-source factor. No vanishing upper bound or full KL/capture payment.",
+      "evidence_status": "written derivation prepared for publication; complete new independent nonauthor PASS on RI246/ledger316. Exact original marginal, source-feasibility normalizers and UI/net-gross proof checked. Weighted bridge expectation and growth term remain unpaid; all O1-O5 open."
+    },
     {
       "title": "Actual completed-label odd trial and terminal covariance cost",
       "proof": "work/ns-completed-label-odd-trial.md",
@@ -5883,7 +5986,7 @@
   ],
   "current_route": {
     "active": "Original NS single-stop actual-active-pool positive capture in the prescribed critical Gaussian sourced-plus-vacuum experiment",
-    "next": "Keep the original NS actual-cost route. Directly test whether putting the original remaining first-color flow into the exact SG annealed remainder can pay its last inverse source factor; retain signed/absolute operations, original mask and all target weights. For actual capture, use the full actual active pool or a proved Ising first-hit response decomposition to preserve the true m_H scale, and pay the resulting original completed-law error. Do not substitute Gaussian Markov identities, a prefix compensator inside a terminal observable, or auxiliary root-flow laws for original terminal spin information. Further attempts remain outside P40 PASS. No more local-prefix subclass catalogue. Fixed-L unchanged-reference plane fine-count KL remains the sole challenger.",
+    "next": "After P40 and P41 direct-cost attempts, the original target is still the actual RI10 weighted bridge/cancellation mean or the FT completed s/r mean. A bounded path-switching test was performed and stopped: correct full marginals leave an unpaid conditional survival tilt and do not identify the original online common kernel. A bounded check of the sole plane-count challenger also stopped at the actual dense within-count mixed mean. Both are archived author investigations outside the FT/RI PASS, not new sufficient-hypothesis menus. Any next adopted estimate must improve one of those actual means under the unchanged original P/N1, masks, full weights and normalizers. Reachability, valid marginal coupling and UI already exist but do not pay them. No further local-prefix subclass catalogue, Gaussian Markov/inverse-M shortcut or third route. Keep the unchanged fixed-L original-plane fine-count KL as the sole challenger.",
     "challenger": "Original-plane high-branch count entropy at fixed L, original unconditioned q, unrenormalized mu_dense and outer-volume-before-R-before-L order. P27 CB pays coarse entropy and reduces the rate to weighted within-bin KL, including all overflow. P28 SM local source conversion is common-hit only and its order-R worst-case allowance is insufficient; its product split is integrability-safe only with finite support cutoffs or paired limits. RP excludes direct half-record count-filtered positive Gram gluing but leaves fully endpoint-aggregated positivity unresolved. Do not start more graph catalogues or assume conditional reflection positivity. The original fine-count sublogarithmic rate and the distinct required physical/nonlinear or reflected positive gap remain open. P32 PI is a bounded author-scoped audit only: original-q one-site insertion leaves a singleton-normalizer and factorial allowance; it supplies no adopted fine-KL rate and is outside the GI/TP independent PASS. P37 PL is another bounded author-only attempt, archived with exact odd-path completion weights and the cubic plaquette normalizer obstruction. It has no independent-review adoption or new fine-count rate; no new route or conditional association premise is introduced.",
     "parked": "The ordinary-fold Gamma interface and its separated/all-pair/resampling refinements are preserved as available background, not a second active route. CR19 common-past loss and the complete critical-box transport remainder remain open; delta>=4 b_beta Gamma is one-sided. The global same-source A_w<=2delta_w and accepted-history entropy candidate also remain open. Generic coefficient-one group/root inverse conjectures and optional topology enumeration are not the active task. Native, augmented, collision, NS and allocation laws stay distinct. All O1/O2/O4/O5 retain their separate obligations."
   },
@@ -5992,7 +6095,8 @@
     "P37: initial region hit and first-query mismatch mass differ; the former tends to1 and the latter to0 on explicit same-H collapse. Exact first-edge restoration uses original additive spectral/MMS gradient and full-Gaussian U4 only; it does not extend to later random deleted graphs/multisources. k>=1 is not every fixed m. Original terminal completion uses L_k-L_{k+1}, while L_k TV is its predictable compensator only. Terminal density<=xi and SP yield an upper energy budget, not a positive witness; even parity/source observables cannot be declared odd residual-spin signals. OC23 is conditional on an unpaid legal positive overlap. Whole nonauthor OC/ID PASS excludes PL/IN bounded author attempts and any later Panis/mixing research. Frozen author pending-review wording is historical. No O1–O5 closure.",
     "P38: Panis is verified only as posted arXiv2406.15243v2, not a journal publication. Its Theorems2.5/3.1 have1<=t<=s, one near/far pair per nonempty color, additive fixed-local error and no d3 rate. Printed5.23 uses Lambda_m incorrectly for the intermediate-source range; root finite C_M over Lambda_M fixes that local step after M is fixed, independently checked, with no recursive literal-primary PASS. LM fixed deletion requires a in the infinite component and feasible local parity; zero cases and conditioning denominator retained. Fixed odd ratio need not have Wick value; outer insertion costs epsilon(t^-2j-1). SQ ordinary U4 deletion comparison does not erase color constraints. The distant second-query subclass can be empty; the alternative positive common-prefix exposure is not positive mismatch. Future fixed-window arguments are outside this PASS. All original obligations remain open.",
     "P39: only fixed-window constants and qualitative Panis mixing are used; posted-v2/C_M correction qualification remains, with no journal/literal-primary/recursive proof certification. Both bad total-current component classes are required; only zero integer multiplicities are set to2. Critical passage uses local atoms, not infinite h or nonlocal swaps. Whole-history optimal coupling is not substituted for online minimum kernels: factor2m is retained. The deterministic diagonal m_R has no explicit rate and asserts only a later cutoff residual hit, not a spatial or first-hit claim. FW originals and two typography-only CR repairs are separately archived. OT and bounded peer intake are outside the VW/FW PASS and not adopted theorems. O1–O5 all remain open.",
-    "P40: OT/ST use actual answered completed losses, same-beta double labels and1/j. Covariance C has both true residual response denominators. Finite arithmetic cost is sufficient, not necessary for positive harmonic capture. The ray upper envelope loses response scale; its divergence is not a true-cost lower bound. SG keeps the whole residual graph and constructs its fixed-prefix auxiliary law explicitly through KS; root source incidence does not pay inverses and charged roots force the nonzero multi-hit case. Actual annealing leaves s2/s or G0 L s2/s_prime; original KL retains its target log. Exact FW inheritance is conditional and posted-Panis/fixed-C_M qualified, not recursive primary certification. P39 unadopted OT and all frozen author stages remain unchanged. Only bounded new claims pass; all O1-O5 remain open."
+    "P40: OT/ST use actual answered completed losses, same-beta double labels and1/j. Covariance C has both true residual response denominators. Finite arithmetic cost is sufficient, not necessary for positive harmonic capture. The ray upper envelope loses response scale; its divergence is not a true-cost lower bound. SG keeps the whole residual graph and constructs its fixed-prefix auxiliary law explicitly through KS; root source incidence does not pay inverses and charged roots force the nonzero multi-hit case. Actual annealing leaves s2/s or G0 L s2/s_prime; original KL retains its target log. Exact FW inheritance is conditional and posted-Panis/fixed-C_M qualified, not recursive primary certification. P39 unadopted OT and all frozen author stages remain unchanged. Only bounded new claims pass; all O1-O5 remain open.",
+    "P41: target-independent Ising first arrival retains continuation on H-Fgamma, not H; coefficients are nonnegative and bounded by G but are not probability rows. The actual score retains r and original completed j. RI source reallocation is a conditioned total-current identity, with all normalizers present. Prefixwise signed bridge cancellation cannot be moved across an absolute value or the outer mean. One mismatch event still carries xi W before killing. UI uses a separate terminal conditional-mean proof and controls net loss only; T_f and the weighted bridge mean remain unpaid. Critical passage does not assert three-current union finiteness. Frozen P40-pending author-stage text is preserved with an explicit later adoption overlay. Bounded inverse-M literature screening is not a proof input. All original obligations remain open."
   ],
   "recovery_manifest": "input/recovery/manifest.json",
   "schema_version": 3,
@@ -6643,8 +6747,8 @@
       "MMS"
     ]
   },
-  "continuation_report": "output/ns-original-trial-and-source-costs-2026-10-09.md",
-  "continuation_sources": "input/sources/p40-original-trial-and-source-costs.json",
-  "continuation_publication": "output/ns-original-trial-and-source-costs-2026-10-09.md",
-  "continuation_publication_record": "output/ns-original-trial-and-source-costs-2026-10-09.json"
+  "continuation_report": "output/ns-first-arrival-and-source-flow-2026-10-09.md",
+  "continuation_sources": "input/sources/p41-first-arrival-and-source-flow.json",
+  "continuation_publication": "output/ns-first-arrival-and-source-flow-2026-10-09.md",
+  "continuation_publication_record": "output/ns-first-arrival-and-source-flow-2026-10-09.json"
 }
