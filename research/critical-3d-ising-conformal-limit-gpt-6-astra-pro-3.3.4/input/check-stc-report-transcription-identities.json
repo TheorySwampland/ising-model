@@ -1,0 +1,415 @@
+{
+  "schema": "ising3.3.4.stc-report-transcription.identities.v1",
+  "status": "FINAL_REPORT_TRANSCRIPTION_PASS_ONLY",
+  "actor": "/root/audit_scale",
+  "new_mathematical_votes": 0,
+  "new_ancestor_votes": 0,
+  "mandatory_report_amendments": 0,
+  "unresolved_report_objections": 0,
+  "original_problem": "OPEN",
+  "check": {
+    "proposed_name": "check-stc-report-transcription.md",
+    "bytes": 5680,
+    "lf": 35,
+    "cr": 0,
+    "git_blob": "6e3fce607712622a82d5be451c5b9d7e9d99ab35",
+    "sha256": "c4ccb8bf24bf5f982edc0e1b4864e1ed9ecd3c1b4226f2d800de4a3cb7e8e219"
+  },
+  "subjects": [
+    {
+      "key": "report",
+      "bytes": 9338,
+      "lf": 140,
+      "cr": 0,
+      "git_blob": "49de7904f76b6c02272363e6a2eda03d0377e821",
+      "sha256": "284d45d70a604c2d0120c33e20d6935b5c9ce64fc9a4ed0ac557f1b8cb3dab01"
+    }
+  ],
+  "supporting_metadata": [
+    {
+      "key": "author_main",
+      "bytes": 14228,
+      "lf": 168,
+      "cr": 0,
+      "git_blob": "e0089cf4ffd526cbdac6583c4e20f5c6c637312d",
+      "sha256": "6e3d5e7a57e5eee758fa9a05174bf05462516623148c5ab2eea349e0eeabf0a9"
+    },
+    {
+      "key": "author_sources",
+      "bytes": 13072,
+      "lf": 207,
+      "cr": 0,
+      "git_blob": "d71f17eb7230c2a469469e96201dfe144893c3af",
+      "sha256": "c04906820f0561e9c7242344472327a8a1c4f7dece149a577b67f856f7874d2e"
+    },
+    {
+      "key": "author_freeze",
+      "bytes": 4146,
+      "lf": 88,
+      "cr": 0,
+      "git_blob": "d2cebd71c5e0e1aed65f8f0e9894e8590eed09b3",
+      "sha256": "5074ce882359e1d892ed9864edd15d4f404aa14ee093fd941588e301a63024af"
+    },
+    {
+      "key": "review",
+      "bytes": 16758,
+      "lf": 97,
+      "cr": 0,
+      "git_blob": "7464f8f34e86c1e6a5603af9f4fdf3b6baca239f",
+      "sha256": "652f6f2f35eaf22955e84d6206224ca4b56048dfdccfc8663f2b4c67f074b233"
+    },
+    {
+      "key": "review_sources",
+      "bytes": 59942,
+      "lf": 754,
+      "cr": 0,
+      "git_blob": "4785d5c34d58c61335373b8d8d005d897800155f",
+      "sha256": "298318aa7830f9cc0c415e912d1f8e528cfa4130def94d1a867d87effd7dbd52"
+    },
+    {
+      "key": "review_freeze",
+      "bytes": 6161,
+      "lf": 127,
+      "cr": 0,
+      "git_blob": "3aa1809147f1b6230a6e8d8d93f46460787cef57",
+      "sha256": "2701f25c72d13994ac021423ac9958cc7e25fd3f4a430502fc0467694f6c97e3"
+    },
+    {
+      "key": "review_prep",
+      "bytes": 5108,
+      "lf": 111,
+      "cr": 0,
+      "git_blob": "9ca24e8792f13876a77b5f39b81ab19df9ec5f54",
+      "sha256": "bc563ceb0407573b5b46bea2bba930321d12d870d2043b0002568cb58f20bc5e"
+    }
+  ],
+  "actual_reading": {
+    "author_trio": "Complete168/207/88 LF in preparation; retained unchanged, every role/use/status examined; not independent mathematical review.",
+    "report": "Complete140LF current final formal report",
+    "review": "Complete97LF in1–48/49–97",
+    "review_freeze": "Complete127LF",
+    "review_preparation": "Complete111LF, including frozen scope-summary-before-body record",
+    "review_ledger": "All754LF nonembedded semantic fields and8 original rows/reviewer fields read. Two exact source/freeze UTF8 and their parsed structures independently compared with author originals already completely read.",
+    "ancestor_source_body_retrieval": 0,
+    "primary_reading": 0
+  },
+  "roles": {
+    "native": "STC sole new stopping combination author; CE owns local mechanism.",
+    "response": "One post-freeze complete nonauthor STC PASS, no required author change, no STC development participation; prior HC/LC review roles retained.",
+    "root": "Direction/scope/source navigation/adoption/report, no STC mathematical independent vote.",
+    "scale": "Only report/source/status transcription, no new mathematical/ancestor vote. Prior HC transcription does not become an STC review."
+  },
+  "formula_blocks": [
+    {
+      "number": 1,
+      "start_lf": 12,
+      "end_lf": 17,
+      "text": "\\[\nw_R(z)=e^{-|z|_2^2/(2R^2)},\\quad\nX_R=\\sum_z w_R(z)\\sigma_z,\\quad V_R=E X_R^2,\\quad\n\\lambda_R=E(X_R\\sigma_0),\\quad\nc_R=E X_R^4/V_R^2=3-2\\delta_R\\in[1,3].\n\\]",
+      "sha256": "290a3fd4ef599619556b93b0b9672fe620fca55a29a3aa5ba0b07477d14881b8",
+      "anchor": "STC §1",
+      "source_ranges": "main LF9–11; review LF25–29",
+      "transcription_check": "Exact full Gaussian, lambda=E(X sigma0), c=EX4/V2=3−2delta in[1,3]; same P/Q nominal policy.",
+      "verdict": "PASS_TRANSCRIPTION"
+    },
+    {
+      "number": 2,
+      "start_lf": 22,
+      "end_lf": 28,
+      "text": "\\[\n\\mathcal R_k=\n\\frac{g_{H_k}(S_{1,k}\\triangle xy)}\n     {G(x,y)\\,g_{H_k}(S_{1,k})},\\qquad\n\\kappa_k=\\frac{G_{H_k}(x,y)}{G(x,y)},\\qquad\n\\chi_k=1-\\frac{\\kappa_k}{\\mathcal R_k}\\in[0,1].\n\\]",
+      "sha256": "74a2b7f88988a428aa5b2fda5d32a161ae413c6c1691528a80f008333558f276",
+      "anchor": "STC1",
+      "source_ranges": "main LF13–22; review LF27–29",
+      "transcription_check": "Actual likelihood, ordinary kappa and chi; positive supported prefixes, actual S2 preserved.",
+      "verdict": "PASS_TRANSCRIPTION"
+    },
+    {
+      "number": 3,
+      "start_lf": 30,
+      "end_lf": 33,
+      "text": "\\[\nL_0=1_A\\xi,\\quad \\xi=\\mathcal R_0,\\qquad\n\\theta_k=L_k/\\mathcal R_{k\\wedge\\nu}\\in[0,1].\n\\]",
+      "sha256": "534ef31c6d53dc10b986f88c9cfe6b67ccd4aeea3368d47a44294a33ea82e7b7",
+      "anchor": "Common L / theta",
+      "source_ranges": "main LF24–35; review LF29",
+      "transcription_check": "Initial mark event and simultaneously stopped denominator at nu; no post-nu likelihood.",
+      "verdict": "PASS_TRANSCRIPTION"
+    },
+    {
+      "number": 4,
+      "start_lf": 39,
+      "end_lf": 47,
+      "text": "\\[\n\\begin{aligned}\nJ_\\sigma&=E_P\\sum_{\\sigma\\le k<\\nu}d_k\\chi_k,\\\\\nD_\\sigma&=E_P\\sum_{\\sigma\\le k<\\nu}\n       (L_k/\\mathcal R_k)(\\kappa_k-\\kappa_{k+1}),\\\\\nG_\\sigma&=E_P\\sum_{\\sigma\\le k<\\nu}\n       L_kv_k(\\chi_{k,+}-\\chi_k).\n\\end{aligned}\n\\]",
+      "sha256": "6e97ce318f38b81dc99cee123295591e8402f2126adc881ad56fe0d413b359ce",
+      "anchor": "STC2",
+      "source_ranges": "main LF39–53; review LF33–47",
+      "transcription_check": "Actual d chi cost, nonnegative ordinary injection and predictable shifted-heavy gap; G_sigma is not covariance.",
+      "verdict": "PASS_TRANSCRIPTION"
+    },
+    {
+      "number": 5,
+      "start_lf": 51,
+      "end_lf": 57,
+      "text": "\\[\n\\boxed{\nJ_\\sigma+G_\\sigma+E_P[1_{H_\\sigma}L_\\nu\\chi_\\nu]\n=E_P[1_{H_\\sigma}L_\\sigma\\chi_\\sigma]+D_\\sigma,\n\\qquad 0\\le D_\\sigma\\le\\ell_R\\le\\delta_R.\n}\n\\]",
+      "sha256": "bcd1525797b709feef281c827eab368693f18ddbeadf220c833e9259c60288c6",
+      "anchor": "STC3",
+      "source_ranges": "main LF55–81; review LF43–47",
+      "transcription_check": "Exact interval identity retains terminal potential and G_sigma; D<=ell<=delta, no mean-lifetime assumption.",
+      "verdict": "PASS_TRANSCRIPTION"
+    },
+    {
+      "number": 6,
+      "start_lf": 61,
+      "end_lf": 64,
+      "text": "\\[\nJ_\\sigma\n\\le c_R E_Q[\\theta_\\sigma\\chi_\\sigma;\\sigma<\\nu]+\\ell_R.\n\\]",
+      "sha256": "4cf759b9651b8e361a5c42ecc76cd6914da575d8b9e3a823f84a094f3caaf709",
+      "anchor": "STC4",
+      "source_ranges": "main LF63–68,91; review LF51–55",
+      "transcription_check": "Observed first-hit proper density cQ; replacing D by ell weakens bound correctly.",
+      "verdict": "PASS_TRANSCRIPTION"
+    },
+    {
+      "number": 7,
+      "start_lf": 68,
+      "end_lf": 70,
+      "text": "\\[\nE_P\\sum_{\\sigma\\le k<\\nu}d_ke_k\\chi_k B_k\\le J_\\sigma .\n\\]",
+      "sha256": "611583a07e62793b40850315ab6810812a5fd64ef9c8317d8c6b5ac03f509cc0",
+      "anchor": "Original completion domination",
+      "source_ranges": "main LF93–95; review LF55",
+      "transcription_check": "Future B is dropped pathwise under P; not compensated or transported to Q.",
+      "verdict": "PASS_TRANSCRIPTION"
+    },
+    {
+      "number": 8,
+      "start_lf": 76,
+      "end_lf": 78,
+      "text": "\\[\n\\sigma_\\eta=\\inf\\{k<\\nu:\\chi_k\\le\\eta\\},\\qquad 0\\le\\eta\\le1.\n\\]",
+      "sha256": "ecde84b842efd7328a923a8eda2d119edabef077698b9119f20c2cab6f917b91",
+      "anchor": "STC7 stopping event",
+      "source_ranges": "main LF124–127; review LF69–75",
+      "transcription_check": "First live chi<=eta, eta in[0,1], empty-hit infinity and k<nu.",
+      "verdict": "PASS_TRANSCRIPTION"
+    },
+    {
+      "number": 9,
+      "start_lf": 80,
+      "end_lf": 87,
+      "text": "\\[\n\\boxed{\nE_P\\sum_{\\sigma_\\eta\\le k<\\nu}d_ke_k\\chi_k B_k\n\\le J_{\\sigma_\\eta}\n\\le c_R\\eta+\\ell_R\n\\le3\\eta+\\delta_R.\n}\n\\]",
+      "sha256": "3081ded2ab9f280a3017c8d6f84b42fb6330619c284d6ef8917bdf887a11bd70",
+      "anchor": "STC7",
+      "source_ranges": "main LF128–142; review LF69–75",
+      "transcription_check": "Full subsequent pre-nu tail <=c eta+ell<=3eta+delta; source reappearance allowed; sigma−1 remains unpaid.",
+      "verdict": "PASS_TRANSCRIPTION"
+    },
+    {
+      "number": 10,
+      "start_lf": 98,
+      "end_lf": 101,
+      "text": "\\[\n\\sigma=\\inf\\{k<\\nu:\\mathcal A_k\\le h,\\ \n                 \\lambda_Rv_kb_k/w_R(z_k)>\\epsilon\\},\n\\]",
+      "sha256": "9f5822e1384874465e1f25852f403b3d0791db69d17483290fb506247abb22fa",
+      "anchor": "STC6 first hit",
+      "source_ranges": "main LF99–105; review LF59–61",
+      "transcription_check": "b=e chi predictable, strict hazard, preclock equality included.",
+      "verdict": "PASS_TRANSCRIPTION"
+    },
+    {
+      "number": 11,
+      "start_lf": 103,
+      "end_lf": 109,
+      "text": "\\[\n\\boxed{\nE_P\\sum_{k<\\nu}d_kb_k1_{\\{\\mathcal A_k\\le h\\}}\n\\le \\frac{c_R\\epsilon(h+1)}{\\lambda_R}\n+c_R E_Q[\\theta_\\sigma\\chi_\\sigma;\\sigma<\\nu]+\\ell_R .\n}\n\\]",
+      "sha256": "ab3697baa9e2c5293714e8809214aaf678211e5e14fa15d91e98943318a17d3a",
+      "anchor": "STC6",
+      "source_ranges": "main LF107–120; review LF61–65",
+      "transcription_check": "Low c epsilon(h+1)/lambda plus c E_Q theta_sigma chi_sigma+ell. Sufficient vanishing needs same-sequence ell->0 and fixedL,limsup_n,epsilon->0,then L->infinity using LC.",
+      "verdict": "PASS_TRANSCRIPTION"
+    },
+    {
+      "number": 12,
+      "start_lf": 119,
+      "end_lf": 125,
+      "text": "\\[\n\\boxed{\nc_R E_Q\\chi_0=c_R-1,\\qquad\ne_A=c_R E_Q[1_A\\chi_0]=\\Gamma_R(A)-P_U(A),\\qquad\n0\\le(c_R-1)-e_A\\le\\Gamma_R(A^c).\n}\n\\]",
+      "sha256": "54eb2dde1585c2f8cfdaff3b10ac38330c9844f50019b51b6a0021ba2db3e368",
+      "anchor": "STC8",
+      "source_ranges": "main LF146–156; review LF79–81",
+      "transcription_check": "Original Gamma=cQ mark mass; repeated labels allowed; initial excess/complement bound not later-hit or actual-cost lower bound.",
+      "verdict": "PASS_TRANSCRIPTION"
+    }
+  ],
+  "source_integrity": {
+    "author_source_utf8_exact": true,
+    "author_freeze_utf8_exact": true,
+    "author_source_parsed_exact": true,
+    "author_freeze_parsed_exact": true,
+    "source_rows": [
+      {
+        "id": "CE",
+        "index": 0,
+        "all_original_keys_values_order_equal": true
+      },
+      {
+        "id": "CE_review",
+        "index": 1,
+        "all_original_keys_values_order_equal": true
+      },
+      {
+        "id": "HC",
+        "index": 2,
+        "all_original_keys_values_order_equal": true
+      },
+      {
+        "id": "HC_review",
+        "index": 3,
+        "all_original_keys_values_order_equal": true
+      },
+      {
+        "id": "FD",
+        "index": 4,
+        "all_original_keys_values_order_equal": true
+      },
+      {
+        "id": "LC_v2",
+        "index": 5,
+        "all_original_keys_values_order_equal": true
+      },
+      {
+        "id": "UF",
+        "index": 6,
+        "all_original_keys_values_order_equal": true
+      },
+      {
+        "id": "P44_review_navigation_mismatch",
+        "index": 7,
+        "all_original_keys_values_order_equal": true
+      }
+    ],
+    "actor_source_count": 8,
+    "unique_source_blobs": 8,
+    "canonical": 6,
+    "object_only_historical": 2,
+    "refs": [
+      "e55394c4b27958fbcb929ebb9896a42913bc5fd9",
+      "930260c71d867bb1cb3b36b2f5df2ac2db47922b",
+      "dc7add036307a15c3763c9aebf2e491e6cc3dc23"
+    ],
+    "full_reconstruction_pointers": {
+      "review_ledger_blob": "4785d5c34d58c61335373b8d8d005d897800155f",
+      "author_raw": "/preserved_author/source_utf8",
+      "author_parsed": "/preserved_author/source_parsed",
+      "freeze_raw": "/preserved_author/freeze_utf8",
+      "freeze_parsed": "/preserved_author/freeze_parsed",
+      "original_rows": "/sources/{i}/original_record",
+      "reviewer_roles_readings": "/sources/{i}/reviewer_actual_reading"
+    },
+    "compact_design": "Reference complete immutable original JSON rather than repeating59KB source ledger. All original key order/null/pending/source actors remain original.",
+    "no_reading_inheritance": "Author2031LF and reviewer833fresh-full+331fresh-selected are actor-specific; not counted as scale ancestor reading. P44 metadata-only for response remains distinct from native full331LF.",
+    "HC_original_null": "Then-object-only HC/ref/path null remains; later root actual publication separately reported."
+  },
+  "limit_order": {
+    "same_sequence_assumption": "ell_{R_n}->0 along the same specified sequence on which weighted first-hit condition is required.",
+    "order": [
+      "Fix one L>0",
+      "Take limsup as n->infinity",
+      "Then epsilon decreases to zero",
+      "Require the resulting conclusion for every fixed L",
+      "Combine existing LC late bound and finally send L->infinity"
+    ],
+    "condition_status": "Unproved sufficient only; no necessity/equivalence or new H/collapse sequence."
+  },
+  "scope_checks": [
+    "Original P/completed-tau versus proper-Q/stopped-nu law not merged.",
+    "Actual second source S2 unchanged; shifted-heavy next-answer table predictable.",
+    "Exact balance retains both gap and terminal subtractions.",
+    "Post-entrance cost runs sigma<=k<nu; sigma−1 excluded; B_tau dropped under P.",
+    "Source reappearance is permitted without restart; no entrance-clock/frequency bound.",
+    "c eta+ell and c epsilon(h+1)/lambda retain all constants and allowed overshoot.",
+    "Initial c−1 stock and omitted-Gamma mass do not lower-bound subsequent cost.",
+    "Critical equality tests direct, no E nu or weak-threshold passage asserted.",
+    "UF dedup/P44 navigation only; P45 is matching CE independent review.",
+    "Original nonGaussian/full-limit/Mobius obligations remain OPEN."
+  ],
+  "links": {
+    "targets": [
+      "../work/stopped-current-response-tail.md",
+      "../work/review-stopped-current-response-tail.md",
+      "https://github.com/ACACIA0047/ising-model/blob/e55394c4b27958fbcb929ebb9896a42913bc5fd9/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-bounded-response-current-event.md",
+      "https://github.com/ACACIA0047/ising-model/blob/930260c71d867bb1cb3b36b2f5df2ac2db47922b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p45-bounded-current-event.md",
+      "../work/weighted-first-hit-and-window-coverage.md",
+      "../work/common-loss-late-clock-payment-v2-batch43.md",
+      "../input/continuation-stopped-current-response-tail-2026-10-09.json",
+      "../input/local-execution-interruption-2026-10-09.json"
+    ],
+    "count": 8,
+    "historical_CE_https": 2,
+    "own_preexisting_or_root_reported_published": 3,
+    "proposed_new_STC_paths": 3,
+    "scope": "Semantic target comparison only; no proposed path existence, fresh publication parent or commit asserted."
+  },
+  "state_comparison": {
+    "HC_completed_publication_source": "Root reported actual completion at15:41:57 UTC,2026-10-09; not fresh scale raw/tree replay.",
+    "HC_research": "f40a96d2e8ed86a63cc9374f7c8b7a405cbae7f2",
+    "HC_receipt": "1fb99908b04c69c68ff083776abdfa4c26db736d",
+    "retained_interruption_journal": {
+      "bytes": 5771,
+      "lf": 131,
+      "cr": 0,
+      "git_blob": "113502c47432e06a95a3d45383d687c01a4788cc",
+      "sha256": "1b91cd2472e682a17f92fa6a7a9829a6aa68a8c518c7192ae2b27260aa0c8485",
+      "reading": "Complete131LF personally read in HC transcription; unchanged inherited status reference, not newly fetched here."
+    },
+    "B45": "Underlying cell783 execution UNKNOWN; final root verification/readback/transcription/publication remain incomplete.",
+    "B46": "Previously frozen APC/preparation/stage1 retained; formal continuation/publication incomplete.",
+    "root_adoption": "15:48:52 UTC complete adoption and34metadata assertions parent-reported; not counted as scale-executed assertions."
+  },
+  "execution": {
+    "own_metadata": "Only self-written pure JS UTF8/SHA1/SHA256/JSON/string comparisons and formula extraction.",
+    "current_input_objects": 8,
+    "current_input_total_bytes": 128753,
+    "control_scan": [
+      {
+        "key": "author_main",
+        "unexpected_C0": 0
+      },
+      {
+        "key": "author_sources",
+        "unexpected_C0": 0
+      },
+      {
+        "key": "author_freeze",
+        "unexpected_C0": 0
+      },
+      {
+        "key": "report",
+        "unexpected_C0": 0
+      },
+      {
+        "key": "review",
+        "unexpected_C0": 0
+      },
+      {
+        "key": "review_sources",
+        "unexpected_C0": 0
+      },
+      {
+        "key": "review_freeze",
+        "unexpected_C0": 0
+      },
+      {
+        "key": "review_prep",
+        "unexpected_C0": 0
+      }
+    ],
+    "mathematical_programs": 0,
+    "received_helpers": 0,
+    "offline_executor_probes": 0,
+    "python": 0,
+    "local_writes": 0,
+    "repository_path_tree_commit_ref_writes": 0,
+    "input_changes": 0,
+    "failures": [],
+    "display_caps": 0,
+    "allowed_storage": "Exactly3 new immutable blobs, check/metadata/freeze; creation and complete actual raw readback receipts outside immutable payload."
+  },
+  "current_intake": null,
+  "publication_parent": null,
+  "publication_commit": null,
+  "path_adoption": null,
+  "self_identity": "Provided in final handoff, not embedded."
+}
