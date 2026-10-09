@@ -258,6 +258,14 @@ foundation_audit 作者、transport_review 完整非作者审稿，CK1–18 PASS
 
 CP/KR/CO 作者分别为 new_unit_intake / transport_review / foundation_audit，完整非作者审稿分别为 foundation_audit / new_unit_intake / transport_review，均 PASS、零必改。八冻结包194件、六规范正文保持原字节；[报告](continuation-core-occupation-2026-10-09.md)、[采用审计](../input/core-occupation-source-audit.md)、[清单](../input/core-occupation-source-manifest.json)、[来源包](../input/core-occupation/README.md)和[Gaussian 实际成功回执](../input/core-occupation/gaussian-interface-publication-receipt.json)列明全部范围。P32 guarded fixed-R KL 可积性已经付清，但其所需率与本批无权逆折扣仍未付；原全实唯一非高斯共形极限仍 OPEN。
 
+## 第131批：自然输入在原完成损失下的加权近似
+
+[NWA正文](../work/natural-input-approximation-and-original-completed-loss.md)与[完整非作者审稿](../work/review-natural-input-approximation-and-original-completed-loss.md)保留完整有序物理标记、真实两条整数current、原nominal policy/proper-T与合法最后答案。GN既有自然输入核的完整计数误差由不交支持的nuP、nuQ精确描述；xi nuQ=cfQ，而完整Q不对P绝对连续。原actual answered decreases所定义完成测度的full variation为eP+eQ，每部分质量≤epsilon_xi；若原CD cap可用，还可取与Lambda epsilon的最小值。
+
+旧LC14 first-clock-hit尾与RM二阶矩给NWA17：每个固定0≤r<2，pre-answer clock权重误差≤(1+2/(2-r))2160^(r/2)m^(1-r/2)。SUI的既有原E_eta与xi矩使m≤C R^[-(2/3)(1-1/p0)]，1<p0<3/(3-eta)，因此同集收敛不依赖数值cap。E_half密度≥1/5取p0=7/6，变差R^-2/21、一次clock R^-1/21。二次端点本稿未证；未来函数在Q奇异支持上须固定受控延拓，原P未来没有改为Q未来。
+
+NWA21精确保留模拟输出中的原P completed-score项；误差小未支付I_hat=o(1)，target-current统计采样未成为selected-spin构造。完整主稿254LF与元数据700LF、root完整审稿138LF与元数据466LF原串保留，一票PASS必要0/未解决0，作者15:09:46全文接受。来源各角色分列，0祖先新票。见[报告](continuation-natural-input-completed-loss-2026-10-09.md)、[完整来源](../input/natural-input-completed-loss/source-identities.json)、[B130实际回执](../input/publication-batch130.json)、[既有Forum真实回执](../input/forum-all-order-proper-q-moments-2026-10-09.json)。原非高斯共形联合目标OPEN。
+
 ## 第130批：同一固定尺度族上的任意固定阶 proper-Q 根矩
 
 [CMT](../work/all-order-proper-q-root-moments-from-separated-cycles.md)与[完整非作者审查](../work/review-all-order-proper-q-root-moments-from-separated-cycles.md)按原稿采纳。固定一个 \(A\)，保持 CMT3 的同一 \(\mathcal H_A\)、完整高斯源和原四有序物理标记 \((abxy,\varnothing)\) 电流；每个固定奇数 \(n\ge3\) 有平方尾 \(C_{A,n}\log(eL)^{(n-1)/2}/L^{n-2}\)，因而每个固定实数 \(p\ge1\) 的 \(E_Q[((M_a+M_b)/\lambda_R)^p]\) 一致有界，常数可依赖阶数。
