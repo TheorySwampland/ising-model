@@ -2,11 +2,21 @@
 
 This existing unit studies the unchanged [full critical 3D Ising conformal-limit problem](input/problem.md). Its identity is **Ising 3.3.1** and its directory remains `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro`. Every other unit is equal-status evidence and read-only from this task. **All original O1–O5 remain open.**
 
-Start with the [current research plan](input/research-plan.json), [P50 handoff](output/ns-through-allocation-and-signed-gap-2026-10-09.md) and [P26 frontier](work/continuation-frontier-p26-2026-10-08.md). The [generated status](output/status.md) contains the complete current proof map; the [catalogue](CATALOG.md) indexes all retained files. Historical proofs, corrections and publication receipts remain available there and in Git history.
+Start with the [current research plan](input/research-plan.json), [P51 handoff](output/ns-path-retention-and-projected-attachment-2026-10-09.md) and [P26 frontier](work/continuation-frontier-p26-2026-10-08.md). The [generated status](output/status.md) contains the complete current proof map; the [catalogue](CATALOG.md) indexes all retained files. Historical proofs, corrections and publication receipts remain available there and in Git history.
 
 ## The original proposition
 
 The model is the infinite-volume free zero-field nearest-neighbor Ising state at beta_c on Z^3, with unit coupling. It requires one fixed exponent 1/2 < Delta_sigma < 1 and one fixed positive amplitude, convergence along every real mesh to a real tempered field with all Schwartz mixed moments, non-Gaussianity, the full scalar OS/clustering conjunction, and a smooth separated correlation hierarchy with normalized two-point function and every permitted Möbius map, including special conformal transformations. Variance normalization, a selected sequence, an auxiliary finite graph or a conditional field theorem does not close that conjunction.
+
+## P51: retained first-source paths and physical projected attachment
+
+[FPC](work/ns-first-source-path-colour-retention.md) and [PRJ](work/ns-original-first-current-projected-attachment.md) have a [new complete nonauthor review](work/review-p51-path-retention-and-projected-attachment.md): exactly440/626 and477/704 LF,53 analytic groups. Root and contributors remain authors; frozen historical pending text is preserved and actual P50 publication is separately recorded. O1-O5 remain open.
+
+FPC first selects a physical source path and its copies in the input first current. Exact cycle-space allocation gives joint path/heavy retention psi=2^-d*vartheta, vartheta in{0,1/2,1}. Retaining the true second current and all queried counts gives H_Far(c*a_path)<=Lambda*delta from the original ordered target-point hit budget. The full source-bearing fee still contains zero joint-kernel mass and the input-dependent p_star/c inverse-colour score. Neither is paid.
+
+PRJ integrates only the auxiliary test onto the same fully completed original current space. Exact C/U/K densities are omega*t_hit/varpi, omega*(1-varpi)*t_hit/varpi and c*t_hit/varpi. Their fixed-measure maximal common submeasures min(1,d_X)M pay by Lambda*b_R(L). The old paid C measure is included; the paid and excess U/K L1 differences together cost at most one t^-2 ell, with no radius term or factor two. Projected E_K and earlier nonattachment remain unpaid.
+
+The pre-answer FPC c and post-answer PRJ c are different source/current probabilities. Continue actual first-count aggregation and genuine connection-excess estimates in separately reviewed P52 work; no positive capture or original-field conclusion is pre-adopted. The fixed-L unchanged-reference original-plane fine-count KL remains the sole challenger.
 
 ## P50: source-bearing allocation and a paid signed gap
 

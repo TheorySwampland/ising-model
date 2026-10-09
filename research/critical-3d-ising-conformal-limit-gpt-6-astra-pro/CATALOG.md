@@ -1,12 +1,12 @@
 # Artifact catalogue
 
-Generated from the actual unit tree: 1426 files. Inclusion indicates availability, not proof certification.
+Generated from the actual unit tree: 1435 files. Inclusion indicates availability, not proof certification.
 
 [Research entry](ENTRY.md) | [Current status](output/status.md) | [Research registry](input/research-plan.json)
 
 Pending bundle members are described in the [recovery guide](input/recovery/README.md); they are not installed proof bodies.
 
-## Derivation and working note (309)
+## Derivation and working note (311)
 
 * [work/absolute-rung-clock-majorant.md](work/absolute-rung-clock-majorant.md)
 * [work/adaptive-overlap-defect-certificates.md](work/adaptive-overlap-defect-certificates.md)
@@ -186,6 +186,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/ns-finite-island-retention.md](work/ns-finite-island-retention.md)
 * [work/ns-finite-terminal-localization.md](work/ns-finite-terminal-localization.md)
 * [work/ns-first-arrival-response-transport.md](work/ns-first-arrival-response-transport.md)
+* [work/ns-first-source-path-colour-retention.md](work/ns-first-source-path-colour-retention.md)
 * [work/ns-fixed-horizon-source-disagreement.md](work/ns-fixed-horizon-source-disagreement.md)
 * [work/ns-future-edge-mixed-response.md](work/ns-future-edge-mixed-response.md)
 * [work/ns-gaussian-query-root-source-hit-resummation.md](work/ns-gaussian-query-root-source-hit-resummation.md)
@@ -198,6 +199,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/ns-normal-completion-information-budget.md](work/ns-normal-completion-information-budget.md)
 * [work/ns-original-completion-energy-audit.md](work/ns-original-completion-energy-audit.md)
 * [work/ns-original-current-reinsertion.md](work/ns-original-current-reinsertion.md)
+* [work/ns-original-first-current-projected-attachment.md](work/ns-original-first-current-projected-attachment.md)
 * [work/ns-original-source-free-through-budget.md](work/ns-original-source-free-through-budget.md)
 * [work/ns-original-source-normalizer-terminal-feasibility.md](work/ns-original-source-normalizer-terminal-feasibility.md)
 * [work/ns-parity-activity-tilt.md](work/ns-parity-activity-tilt.md)
@@ -476,7 +478,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [checks/restore_handoff_sources.py](checks/restore_handoff_sources.py)
 * [checks/single-stop-prediction-budget-exact.json](checks/single-stop-prediction-budget-exact.json)
 
-## Input and decision registry (245)
+## Input and decision registry (246)
 
 * [input/certificate/cube-star-margin-recipe.json](input/certificate/cube-star-margin-recipe.json)
 * [input/certificates/overlapping-square-separator.json](input/certificates/overlapping-square-separator.json)
@@ -690,6 +692,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/peer-audits/p48-proof-review.json](input/peer-audits/p48-proof-review.json)
 * [input/peer-audits/p49-proof-review.json](input/peer-audits/p49-proof-review.json)
 * [input/peer-audits/p50-proof-review.json](input/peer-audits/p50-proof-review.json)
+* [input/peer-audits/p51-proof-review.json](input/peer-audits/p51-proof-review.json)
 * [input/peer-audits/replica-localization-047b-source.txt](input/peer-audits/replica-localization-047b-source.txt)
 * [input/peer-audits/review-eighth-occupation-publication.json](input/peer-audits/review-eighth-occupation-publication.json)
 * [input/peer-audits/review-eighth-occupation-publication.md](input/peer-audits/review-eighth-occupation-publication.md)
@@ -747,7 +750,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/recovery/payload-17.b64](input/recovery/payload-17.b64)
 * [input/recovery/unavailable-rooted-contact.json](input/recovery/unavailable-rooted-contact.json)
 
-## Proof review (158)
+## Proof review (159)
 
 * [work/review-all-degree-schur-intake-and-budget.md](work/review-all-degree-schur-intake-and-budget.md)
 * [work/review-all-strength-original-target-cubic-budget.md](work/review-all-strength-original-target-cubic-budget.md)
@@ -867,6 +870,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/review-p48-polynomial-balls-and-post-source.md](work/review-p48-polynomial-balls-and-post-source.md)
 * [work/review-p49-source-free-through-and-completion.md](work/review-p49-source-free-through-and-completion.md)
 * [work/review-p50-through-allocation-and-signed-gap.md](work/review-p50-through-allocation-and-signed-gap.md)
+* [work/review-p51-path-retention-and-projected-attachment.md](work/review-p51-path-retention-and-projected-attachment.md)
 * [work/review-parallel-augmentation-modulus.md](work/review-parallel-augmentation-modulus.md)
 * [work/review-parity-core-min-cuts.md](work/review-parity-core-min-cuts.md)
 * [work/review-partition-dilation.md](work/review-partition-dilation.md)
@@ -948,7 +952,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/thermal-window-ledger.md](work/thermal-window-ledger.md)
 * [work/transitive-thermal-ledger.md](work/transitive-thermal-ledger.md)
 
-## Result and check report (240)
+## Result and check report (242)
 
 * [output/adaptive-overlap-defect-checks.json](output/adaptive-overlap-defect-checks.json)
 * [output/all-strength-gaussian-checks.json](output/all-strength-gaussian-checks.json)
@@ -1088,6 +1092,8 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [output/ns-original-trial-and-source-costs-2026-10-09.md](output/ns-original-trial-and-source-costs-2026-10-09.md)
 * [output/ns-parity-frontier-2026-10-08.json](output/ns-parity-frontier-2026-10-08.json)
 * [output/ns-parity-frontier-2026-10-08.md](output/ns-parity-frontier-2026-10-08.md)
+* [output/ns-path-retention-and-projected-attachment-2026-10-09.json](output/ns-path-retention-and-projected-attachment-2026-10-09.json)
+* [output/ns-path-retention-and-projected-attachment-2026-10-09.md](output/ns-path-retention-and-projected-attachment-2026-10-09.md)
 * [output/ns-polynomial-balls-and-post-source-2026-10-09.json](output/ns-polynomial-balls-and-post-source-2026-10-09.json)
 * [output/ns-polynomial-balls-and-post-source-2026-10-09.md](output/ns-polynomial-balls-and-post-source-2026-10-09.md)
 * [output/ns-predictable-information-continuation-2026-10-08.json](output/ns-predictable-information-continuation-2026-10-08.json)
@@ -1191,7 +1197,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [output/wire-transport-invariance-checks.json](output/wire-transport-invariance-checks.json)
 * [output/wired-source-bracket-checks.json](output/wired-source-bracket-checks.json)
 
-## Source record (265)
+## Source record (268)
 
 * [input/sources/absolute-rung-clock-majorant.json](input/sources/absolute-rung-clock-majorant.json)
 * [input/sources/adaptive-overlap-defect-certificates.json](input/sources/adaptive-overlap-defect-certificates.json)
@@ -1325,6 +1331,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/sources/ns-finite-island-retention.json](input/sources/ns-finite-island-retention.json)
 * [input/sources/ns-finite-terminal-localization.json](input/sources/ns-finite-terminal-localization.json)
 * [input/sources/ns-first-arrival-response-transport.json](input/sources/ns-first-arrival-response-transport.json)
+* [input/sources/ns-first-source-path-colour-retention.json](input/sources/ns-first-source-path-colour-retention.json)
 * [input/sources/ns-fixed-horizon-source-disagreement.json](input/sources/ns-fixed-horizon-source-disagreement.json)
 * [input/sources/ns-future-edge-mixed-response.json](input/sources/ns-future-edge-mixed-response.json)
 * [input/sources/ns-gaussian-query-root-source-hit-resummation.json](input/sources/ns-gaussian-query-root-source-hit-resummation.json)
@@ -1337,6 +1344,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/sources/ns-normal-completion-information-budget.json](input/sources/ns-normal-completion-information-budget.json)
 * [input/sources/ns-original-completion-energy-audit.json](input/sources/ns-original-completion-energy-audit.json)
 * [input/sources/ns-original-current-reinsertion.json](input/sources/ns-original-current-reinsertion.json)
+* [input/sources/ns-original-first-current-projected-attachment.json](input/sources/ns-original-first-current-projected-attachment.json)
 * [input/sources/ns-original-source-free-through-budget.json](input/sources/ns-original-source-free-through-budget.json)
 * [input/sources/ns-original-source-normalizer-terminal-feasibility.json](input/sources/ns-original-source-normalizer-terminal-feasibility.json)
 * [input/sources/ns-parity-activity-tilt.json](input/sources/ns-parity-activity-tilt.json)
@@ -1398,6 +1406,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/sources/p48-polynomial-balls-and-post-source.json](input/sources/p48-polynomial-balls-and-post-source.json)
 * [input/sources/p49-source-free-through-and-completion.json](input/sources/p49-source-free-through-and-completion.json)
 * [input/sources/p50-through-allocation-and-signed-gap.json](input/sources/p50-through-allocation-and-signed-gap.json)
+* [input/sources/p51-path-retention-and-projected-attachment.json](input/sources/p51-path-retention-and-projected-attachment.json)
 * [input/sources/parallel-augmentation-modulus.json](input/sources/parallel-augmentation-modulus.json)
 * [input/sources/parity-core-min-cuts.json](input/sources/parity-core-min-cuts.json)
 * [input/sources/partition-ratio-second-moment.json](input/sources/partition-ratio-second-moment.json)

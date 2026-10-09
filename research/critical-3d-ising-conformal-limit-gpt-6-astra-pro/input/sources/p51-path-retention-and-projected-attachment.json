@@ -1,0 +1,999 @@
+{
+  "unit": "Ising 3.3.1",
+  "batch": "P51",
+  "date_utc": "2026-10-09",
+  "readonly_baseline": "b883edded72866a889c6f40cf63433a7aad4c704",
+  "tree": "cc37b1491d36c986501890c0989f8b8a84fa5482",
+  "own_tree": "89a8bd712ff508cf9dc85e9cffdfc6c61fdda3e1",
+  "previous_own_receipt": "b883edded72866a889c6f40cf63433a7aad4c704",
+  "preintegration_remote_check": {
+    "head": "43f69628b15d5e23785ce4ef426c386e139695ca",
+    "head_time_utc": "2026-10-09T14:22:10Z",
+    "tree": "5de985b335c9b876f2882aac0e05cef2f4cc8c54",
+    "own_tree": "89a8bd712ff508cf9dc85e9cffdfc6c61fdda3e1",
+    "previous_own_receipt": "b883edded72866a889c6f40cf63433a7aad4c704",
+    "own_unchanged": true,
+    "canonical_files": 1426,
+    "whole_tree_entries": 15051,
+    "peer_changes_since_previous_receipt": 44,
+    "peer_leaf_changes": [
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/ENTRY.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/README.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/checks/README.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/output/status.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/source-audit.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/ENTRY.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/README.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/check/README.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/README.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/output/status.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/research-log.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/checks/batch96-artifact-report.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch96-forum93-record.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch96-frontier-intake.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch96-hrb-author-history.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch96-late-own94-intake.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch96-late-own95-intake.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch96-resumption.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch96-source-index.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch96-sq-iic-source-manifest.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch96-unit-navigation.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/output/batch96-report.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/head-response-and-boundary-calibration.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-head-response-and-boundary-calibration.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/check/batch44-manifest.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/adoption-scope-batch44.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/batch44-source.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/current-source-bindings-batch44.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/remote-main-intake-batch44.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/review-unconditional-absolute-clock-completion-freeze-batch44.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/review-unconditional-absolute-clock-completion-sources-batch44.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/source-structure-absolute-clock-batch44.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/source-structure-absolute-clock-freeze-batch44.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/unconditional-absolute-clock-completion-v1-freeze-batch44.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/unconditional-absolute-clock-completion-v1-sources-batch44.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/unconditional-absolute-clock-completion-v2-freeze-batch44.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/unconditional-absolute-clock-completion-v2-revisions-batch44.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/unconditional-absolute-clock-completion-v2-sources-batch44.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/output/batch-44.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/check-batch44-report-transcription.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-unconditional-absolute-clock-completion-batch44.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/source-structure-absolute-clock-batch44.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/unconditional-absolute-clock-completion-v1-batch44.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/unconditional-absolute-clock-completion-v2-batch44.md"
+    ],
+    "root_AGENTS_blob": "a25aef365903faa0f4faed1f8b6255385620b25d",
+    "unit_count": 13,
+    "method": "Fresh immutable root/research and complete recursive changed subtrees; cached complete descendants reused only under identical SHA."
+  },
+  "own_canonical_files_verified_before_edit": 1426,
+  "proof_sources": {
+    "FPC": "input/sources/ns-first-source-path-colour-retention.json",
+    "PRJ": "input/sources/ns-original-first-current-projected-attachment.json"
+  },
+  "proof_identities": {
+    "FPC": {
+      "path": "work/ns-first-source-path-colour-retention.md",
+      "bytes": 33679,
+      "LF": 440,
+      "CR_bytes": 0,
+      "sha256": "bc381dbd3fa42addd84a305a2c5bbbacea33fb25be682badcf0ae3f8e40e0240",
+      "git_blob": "d16a943dd1635362e1e7177829627fd30b10fa9b"
+    },
+    "PRJ": {
+      "path": "work/ns-original-first-current-projected-attachment.md",
+      "bytes": 31701,
+      "LF": 477,
+      "CR_bytes": 0,
+      "sha256": "1bbc080cc404ea6de12a7988307e4540d6f65143d64bfb3f782af89e2a1c0800",
+      "git_blob": "9427411c9211771026d3b8f34aa7d31183aa92af"
+    }
+  },
+  "complete_independent_review": {
+    "path": "work/review-p51-path-retention-and-projected-attachment.md",
+    "bytes": 34944,
+    "LF": 397,
+    "CR_bytes": 0,
+    "sha256": "c624bd949cc27360eca148f8b3ad31a3bbe2d3e3991cb7e51d873a621bfd87e2",
+    "git_blob": "df4fbe3204139f8665a91136c084cca20a692bd6"
+  },
+  "review_record": {
+    "path": "input/peer-audits/p51-proof-review.json",
+    "bytes": 85596,
+    "LF": 1633,
+    "CR_bytes": 0,
+    "sha256": "4636a8fbad17ec23975f89948bdae21c238f3ff7db2e469f3bf0e9fb753e7fdd",
+    "git_blob": "31ce2158f7a03b5ab3121d645128aad46b624987"
+  },
+  "roles": {
+    "authors": [
+      "/root",
+      "/root/p42_active_response",
+      "/root/p42_signed_bridge"
+    ],
+    "independent_reviewer": "/root/p42_nonauthor_review",
+    "complete_new_review_subjects": 4,
+    "analytic_groups": 53,
+    "breakdown": {
+      "FPC": 25,
+      "PRJ": 25,
+      "COMMON": 3
+    },
+    "root_read_record": "input/sources/p51-path-retention-and-projected-attachment.json",
+    "author_stage_history": "Four exact FPC/PRJ author files retain their frozen exploration/pending and earlier-provenance wording. The new complete53-group P51 final review binds all four and supplies only the stated retention/subfee and physical-projection scopes. Completed P50 publication is separately recorded without rewriting frozen history. Root and both contributors are mathematical authors, including B calibration credited by FPC. Earlier votes, source identities and reading/metadata checks are not extra independent votes."
+  },
+  "root_read_record": {
+    "unit": "Ising 3.3.1",
+    "batch": "P51",
+    "recorded_utc": "2026-10-09T14:27:11.415448+00:00",
+    "root_is_author_not_independent_vote": true,
+    "root_reading": {
+      "FPC": {
+        "manuscript_file": "p51-first-source-path-colour-retention.md",
+        "ledger_file": "p51-first-source-path-colour-retention.json",
+        "manuscript_identity": {
+          "bytes": 33679,
+          "LF": 440,
+          "CR_bytes": 0,
+          "sha256": "bc381dbd3fa42addd84a305a2c5bbbacea33fb25be682badcf0ae3f8e40e0240",
+          "git_blob": "d16a943dd1635362e1e7177829627fd30b10fa9b"
+        },
+        "ledger_identity": {
+          "bytes": 38551,
+          "LF": 626,
+          "CR_bytes": 0,
+          "sha256": "4646190f80cef946ae3c13159e82d6abd472b75d37c0186d3295f3c9afa94905",
+          "git_blob": "2b58b64acdfafa02efc21fd47971455fc2dc8917"
+        },
+        "root_actual_MD_LF": [
+          [
+            1,
+            150
+          ],
+          [
+            151,
+            300
+          ],
+          [
+            301,
+            440
+          ]
+        ],
+        "root_actual_JSON_LF": [
+          [
+            1,
+            210
+          ],
+          [
+            211,
+            420
+          ],
+          [
+            421,
+            626
+          ]
+        ],
+        "complete": true,
+        "untruncated": true,
+        "role": "Root personally read every exact frozen target range. Root is a mathematical author; this is not an independent vote."
+      },
+      "PRJ": {
+        "manuscript_file": "p51-original-first-current-projected-attachment.md",
+        "ledger_file": "p51-original-first-current-projected-attachment.json",
+        "manuscript_identity": {
+          "bytes": 31701,
+          "LF": 477,
+          "CR_bytes": 0,
+          "sha256": "1bbc080cc404ea6de12a7988307e4540d6f65143d64bfb3f782af89e2a1c0800",
+          "git_blob": "9427411c9211771026d3b8f34aa7d31183aa92af"
+        },
+        "ledger_identity": {
+          "bytes": 37701,
+          "LF": 704,
+          "CR_bytes": 0,
+          "sha256": "0fe18a8f8f5ffd10ae9ae2dc77e2768fc2725ca81be349dbeb86d9d4100d9316",
+          "git_blob": "3008421a3a87acfb74c61ff01b63fe837aee9652"
+        },
+        "root_actual_MD_LF": [
+          [
+            1,
+            160
+          ],
+          [
+            161,
+            320
+          ],
+          [
+            321,
+            477
+          ]
+        ],
+        "root_actual_JSON_LF": [
+          [
+            1,
+            235
+          ],
+          [
+            236,
+            470
+          ],
+          [
+            471,
+            704
+          ]
+        ],
+        "complete": true,
+        "untruncated": true,
+        "role": "Root personally read every exact frozen target range. Root is a mathematical author; this is not an independent vote."
+      },
+      "review": {
+        "complete": true,
+        "untruncated": true,
+        "manuscript_identity": {
+          "bytes": 34944,
+          "LF": 397,
+          "CR_bytes": 0,
+          "sha256": "c624bd949cc27360eca148f8b3ad31a3bbe2d3e3991cb7e51d873a621bfd87e2",
+          "git_blob": "df4fbe3204139f8665a91136c084cca20a692bd6"
+        },
+        "ledger_identity": {
+          "bytes": 85596,
+          "LF": 1633,
+          "CR_bytes": 0,
+          "sha256": "4636a8fbad17ec23975f89948bdae21c238f3ff7db2e469f3bf0e9fb753e7fdd",
+          "git_blob": "31ce2158f7a03b5ab3121d645128aad46b624987"
+        },
+        "root_actual_MD_LF": [
+          [
+            1,
+            200
+          ],
+          [
+            201,
+            397
+          ]
+        ],
+        "root_actual_JSON_LF": [
+          [
+            1,
+            260
+          ],
+          [
+            261,
+            520
+          ],
+          [
+            521,
+            780
+          ],
+          [
+            781,
+            1040
+          ],
+          [
+            1041,
+            1300
+          ],
+          [
+            1301,
+            1510
+          ],
+          [
+            1511,
+            1633
+          ]
+        ],
+        "final_delivery_identity": {
+          "bytes": 17994,
+          "LF": 472,
+          "CR_bytes": 0,
+          "sha256": "9110dc372448b468e70a7e23b65cd09240d0a64ed725e9b955b4b4cd4e8d8c09",
+          "git_blob": "ae66f5bf8eeec3433baeb27dd71cb2474be996e5"
+        },
+        "final_delivery_root_actual_LF": [
+          [
+            1,
+            240
+          ],
+          [
+            241,
+            472
+          ]
+        ],
+        "repair": "Every listed final review and delivery range was complete and untruncated. Root final-file reading is distinct from the reviewer recorded prefinal reading plus final metadata deltas."
+      },
+      "report": {
+        "file": "p51-report-draft.md",
+        "identity": {
+          "bytes": 12564,
+          "LF": 194,
+          "CR_bytes": 0,
+          "sha256": "e8696c4f2f925366d2344fd86034575c6afcb25a39f9371a64451813df236f5f",
+          "git_blob": "bffb4623da70ac4d032c56dc0ac82912783f15ff"
+        },
+        "root_actual_LF": [
+          [
+            1,
+            100
+          ],
+          [
+            101,
+            194
+          ]
+        ],
+        "complete_final_draft_read": true,
+        "scope": "Root read all194 LF after actual review and preintegration facts. Later structural/publication status-only replacements are read separately."
+      }
+    },
+    "root_context_record": {
+      "file": "p51-root-context-readings.json",
+      "identity": {
+        "bytes": 34400,
+        "LF": 692,
+        "CR_bytes": 0,
+        "sha256": "faa0a6ee5bf0492b25f8b27b9d54a3ff58dba159abb7e121cdb9f42d3c28a2ab",
+        "git_blob": "70ab2fbbc3993be84c07eb1f57fa9ceff1abb1f4"
+      },
+      "role": "Exact actor-specific reading/provenance record archived once in master wrapper; no extra independent vote."
+    },
+    "current_review_status": "Final new complete four-subject P51 review received and wholly read by root. All frozen author, earlier review and preparation bytes preserved. Completed P50 publication facts are separately recorded.",
+    "source_identity_checks": [
+      {
+        "source_id": "SG",
+        "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-source-hit-genealogy-and-prefix-cost.md",
+        "identity": {
+          "bytes": 23624,
+          "LF": 326,
+          "CR_bytes": 0,
+          "sha256": "0ff716549343c585956bed5b0035483c454b472e42e08cda125fee1a51adf7d1",
+          "git_blob": "590a3900de59e1e2682b98e6918afaaf5648c1ff"
+        },
+        "scope": "Actual identity only; semantic read scopes remain actor-specific."
+      },
+      {
+        "source_id": "OC",
+        "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-original-completion-energy-audit.md",
+        "identity": {
+          "bytes": 16855,
+          "LF": 245,
+          "CR_bytes": 0,
+          "sha256": "e365c67dcc2ae7a7300d78b09122a8e4a8ffd68db2948c72299356fda8bf4a2e",
+          "git_blob": "79f2f14400cfec18b23600f6f494dfbbf6b2b015"
+        },
+        "scope": "Actual identity only; semantic read scopes remain actor-specific."
+      },
+      {
+        "source_id": "SP",
+        "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/single-stop-prediction-budget.md",
+        "identity": {
+          "bytes": 19713,
+          "LF": 278,
+          "CR_bytes": 0,
+          "sha256": "b9022b9495f303ae29723f05b786a289a2e71f83c9c8601c136f0eef0bc9c0d9",
+          "git_blob": "53f06f1a5b5438ac2f6aaa1c2048e9e0642ecbb5"
+        },
+        "scope": "Actual identity only; semantic read scopes remain actor-specific."
+      },
+      {
+        "source_id": "CGN",
+        "path": "/workspace/scratch/f437ce306642/p47-capped-original-target-neighbourhood.md",
+        "identity": {
+          "bytes": 14861,
+          "LF": 193,
+          "CR_bytes": 0,
+          "sha256": "e1f9319f2c4d8fa8f5e7308321b36ae65b14b46610bf06b21c197a08acfb35a9",
+          "git_blob": "4e6934acc869258f221bc9c9e3b3313378217c04"
+        },
+        "scope": "Actual identity only; semantic read scopes remain actor-specific."
+      },
+      {
+        "source_id": "RI",
+        "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-original-current-reinsertion.md",
+        "identity": {
+          "bytes": 18117,
+          "LF": 246,
+          "CR_bytes": 0,
+          "sha256": "6b9c5a01793dea85b579abd4b7a9ddb7dc2100d85c9723dbbd847d5e0035d44a",
+          "git_blob": "325ed098f4a826fdc8781f794325f5224ea56b4d"
+        },
+        "scope": "Actual identity only; semantic read scopes remain actor-specific."
+      },
+      {
+        "source_id": "SFT",
+        "path": "/workspace/scratch/f437ce306642/p49-original-source-free-through-budget.md",
+        "identity": {
+          "bytes": 18473,
+          "LF": 263,
+          "CR_bytes": 0,
+          "sha256": "47a10f8865fa4bb55ac5842ca313266a1b04962fb96e4ba68efc6492bc6b9e26",
+          "git_blob": "21a5232f75e84973856b6ea90d4a3a938603b694"
+        },
+        "scope": "Actual identity only; semantic read scopes remain actor-specific."
+      },
+      {
+        "source_id": "GN",
+        "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-current-event-target-balls.md",
+        "identity": {
+          "bytes": 28080,
+          "LF": 468,
+          "CR_bytes": 0,
+          "sha256": "daa06b8ee132dd113f193e2045102ecdfdc6f9a0d6c63bc5821f76382a9e8deb",
+          "git_blob": "b25a381f08b384dc9a663890d1250539ff45ea0a"
+        },
+        "scope": "Actual identity only; semantic read scopes remain actor-specific."
+      },
+      {
+        "source_id": "KS",
+        "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md",
+        "identity": {
+          "bytes": 17637,
+          "LF": 146,
+          "CR_bytes": 0,
+          "sha256": "02442e4616a29df4418a4bb0e3f8c465c247ae44a659abf51932d4240da0e6eb",
+          "git_blob": "4a6364627a0be2342d4c55373f211c8c0470926e"
+        },
+        "scope": "Actual identity only; semantic read scopes remain actor-specific."
+      },
+      {
+        "source_id": "SBA",
+        "path": "/workspace/scratch/f437ce306642/p49-source-bearing-through-allocation-exploration.md",
+        "identity": {
+          "bytes": 17158,
+          "LF": 223,
+          "CR_bytes": 0,
+          "sha256": "143e4f9e7163c30d3e0f81c0ff1f1f39550301350a335f510c7d7bb748e37140",
+          "git_blob": "38dfc8483048211fa26122000076aae68d463a25"
+        },
+        "scope": "Actual identity only; semantic read scopes remain actor-specific."
+      },
+      {
+        "source_id": "SBA_LEDGER",
+        "path": "/workspace/scratch/f437ce306642/p49-source-bearing-through-allocation-exploration.json",
+        "identity": {
+          "bytes": 17605,
+          "LF": 257,
+          "CR_bytes": 0,
+          "sha256": "fdf1c38142e72f2156a3ab6b5b8bc3677392fe39024a0c0575428122efd58686",
+          "git_blob": "51bcc28f4d81fc63a12897b143a2f2ae03f5dba9"
+        },
+        "scope": "Actual identity only; semantic read scopes remain actor-specific."
+      },
+      {
+        "source_id": "SFT_LEDGER",
+        "path": "/workspace/scratch/f437ce306642/p49-original-source-free-through-budget.json",
+        "identity": {
+          "bytes": 26647,
+          "LF": 392,
+          "CR_bytes": 0,
+          "sha256": "a9b720e27f753dae04aea45ac26ca63879f6c4b104f3ea863001485ae9c39bbe",
+          "git_blob": "5aac94561e03eda5a666bb71be92730333517b87"
+        },
+        "scope": "Actual identity only; semantic read scopes remain actor-specific."
+      },
+      {
+        "source_id": "QP",
+        "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-gaussian-query-root-source-hit-resummation.md",
+        "identity": {
+          "bytes": 24253,
+          "LF": 301,
+          "CR_bytes": 0,
+          "sha256": "102084434ad18d1595cecf78be54c543500bdbd3a9aa9b58e89131540696e622",
+          "git_blob": "b7b8275f14a27592db61d4ab9756834444fbb947"
+        },
+        "scope": "Actual identity only; semantic read scopes remain actor-specific."
+      },
+      {
+        "source_id": "SAG",
+        "path": "/workspace/scratch/f437ce306642/p49-successor-signed-allocation-gap.md",
+        "identity": {
+          "bytes": 30233,
+          "LF": 429,
+          "CR_bytes": 0,
+          "sha256": "d62c0c7f3245f20d6236c66a4830213259e4fe2698c3d625544e8b3841709665",
+          "git_blob": "781396767a8bb205e049081cbbf9a78954cad003"
+        },
+        "scope": "Actual identity only; semantic read scopes remain actor-specific."
+      },
+      {
+        "source_id": "PAK",
+        "path": "/workspace/scratch/f437ce306642/p49-post-answer-allocation-original-completion.md",
+        "identity": {
+          "bytes": 28275,
+          "LF": 306,
+          "CR_bytes": 0,
+          "sha256": "97719f2cf355dfbc50407d382cc0f6b18bfb36c15bf498e625f010aa07e261e8",
+          "git_blob": "0d61dc4531128255c0ea20e5c87cb46593c2f1cd"
+        },
+        "scope": "Actual identity only; semantic read scopes remain actor-specific."
+      },
+      {
+        "source_id": "SAG_LEDGER",
+        "path": "/workspace/scratch/f437ce306642/p49-successor-signed-allocation-gap.json",
+        "identity": {
+          "bytes": 32000,
+          "LF": 617,
+          "CR_bytes": 0,
+          "sha256": "9b40360476052a2f83bb798fc1c5f559c7dd4eb21ec372792ef64adf8b98a426",
+          "git_blob": "b20f4719309186a03a199723857b76a4507c6dee"
+        },
+        "scope": "Actual identity only; semantic read scopes remain actor-specific."
+      },
+      {
+        "source_id": "PAK_LEDGER",
+        "path": "/workspace/scratch/f437ce306642/p49-post-answer-allocation-original-completion.json",
+        "identity": {
+          "bytes": 28557,
+          "LF": 408,
+          "CR_bytes": 0,
+          "sha256": "a881975667b708b71031675c5ca9f70fe38188d36e563f97dc0b77b9bb6bc9d4",
+          "git_blob": "69581a4adebe55118a663727a3ddffc2674fde63"
+        },
+        "scope": "Actual identity only; semantic read scopes remain actor-specific."
+      },
+      {
+        "source_id": "CGN_LEDGER",
+        "path": "/workspace/scratch/f437ce306642/p47-capped-original-target-neighbourhood.json",
+        "identity": {
+          "bytes": 20547,
+          "LF": 419,
+          "CR_bytes": 0,
+          "sha256": "afe6f796bafb9ddcf79ba56c498a3a8e0c49bdc656a609f42f12c9193781fc3c",
+          "git_blob": "e66786b31a95f1e06ea37d593400778c3331a42d"
+        },
+        "scope": "Actual identity only; semantic read scopes remain actor-specific."
+      },
+      {
+        "source_id": "FPC author-ledger/manuscript binding",
+        "path": "/workspace/scratch/f437ce306642/p51-first-source-path-colour-retention.md",
+        "identity": {
+          "bytes": 33679,
+          "LF": 440,
+          "CR_bytes": 0,
+          "sha256": "bc381dbd3fa42addd84a305a2c5bbbacea33fb25be682badcf0ae3f8e40e0240",
+          "git_blob": "d16a943dd1635362e1e7177829627fd30b10fa9b"
+        },
+        "scope": "Identity only, not proof."
+      },
+      {
+        "source_id": "PRJ author-ledger/manuscript binding",
+        "path": "/workspace/scratch/f437ce306642/p51-original-first-current-projected-attachment.md",
+        "identity": {
+          "bytes": 31701,
+          "LF": 477,
+          "CR_bytes": 0,
+          "sha256": "1bbc080cc404ea6de12a7988307e4540d6f65143d64bfb3f782af89e2a1c0800",
+          "git_blob": "9427411c9211771026d3b8f34aa7d31183aa92af"
+        },
+        "scope": "Identity only, not proof."
+      },
+      {
+        "source_id": "SFT exact canonical same-byte copy",
+        "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-original-source-free-through-budget.md",
+        "identity": {
+          "bytes": 18473,
+          "LF": 263,
+          "CR_bytes": 0,
+          "sha256": "47a10f8865fa4bb55ac5842ca313266a1b04962fb96e4ba68efc6492bc6b9e26",
+          "git_blob": "21a5232f75e84973856b6ea90d4a3a938603b694"
+        },
+        "scope": "Additional identity only; no additional source theorem or reading."
+      }
+    ],
+    "preserved_history_identity_guards": [
+      {
+        "path": "/workspace/scratch/f437ce306642/p49-nonauthor-review.md",
+        "bytes": 40479,
+        "LF": 403,
+        "CR_bytes": 0,
+        "sha256": "2843f09b1cbd204e48814c1e1fefebec993e915b671ee4f06331e72bba6d98bf",
+        "git_blob": "ba2ed694153ee0d05437515d1978abbcf06fe839"
+      },
+      {
+        "path": "/workspace/scratch/f437ce306642/p49-nonauthor-review.json",
+        "bytes": 92810,
+        "LF": 1586,
+        "CR_bytes": 0,
+        "sha256": "0c240f73991b45b79009afaddd09bda128234cafb31e9baebde9f6363ed80019",
+        "git_blob": "92414730d0d0b2509caae8340ea62eea1c21435f"
+      },
+      {
+        "path": "/workspace/scratch/f437ce306642/p49-nonauthor-final-review-identities.json",
+        "bytes": 22238,
+        "LF": 527,
+        "CR_bytes": 0,
+        "sha256": "3cc4a790eaa4dd225e7078c8c3ff9e9d19ea620f86481ae424045d637bc6fe75",
+        "git_blob": "fd063b9e9d52b916e134c338068640e47b93083a"
+      },
+      {
+        "path": "/workspace/scratch/f437ce306642/p50-nonauthor-review.md",
+        "bytes": 41133,
+        "LF": 346,
+        "CR_bytes": 0,
+        "sha256": "62eb5250cfc6ecac388fc8756d59f893f7fd9c54cc2a162034a27ea50af21a89",
+        "git_blob": "96d182ceef7d7fdc9c266c3e3096f4160b044377"
+      },
+      {
+        "path": "/workspace/scratch/f437ce306642/p50-nonauthor-review.json",
+        "bytes": 76850,
+        "LF": 1439,
+        "CR_bytes": 0,
+        "sha256": "b16016416d7e15f0a5d37b5e0a2f236d4629ec636255e8118306b15ada3fed86",
+        "git_blob": "1d577a67eb6f0705ee21243d65b26681d733bab9"
+      },
+      {
+        "path": "/workspace/scratch/f437ce306642/p50-nonauthor-final-review-identities.json",
+        "bytes": 21976,
+        "LF": 523,
+        "CR_bytes": 0,
+        "sha256": "75d522029fb11d225f8a0cb1e60c5c5f068526fc58f1e403784a636553d69a35",
+        "git_blob": "e288e84abc87b70e80ff3df3dabeee779ec12963"
+      },
+      {
+        "path": "/workspace/scratch/f437ce306642/p51-review-fpc-preparation.md",
+        "bytes": 16739,
+        "LF": 187,
+        "CR_bytes": 0,
+        "sha256": "b4b03d73d45c6a42a7f1b63b68d5a04c1fce0da0877f6977393b4ca663b2589a",
+        "git_blob": "26c146637933ec93877a95fb003888ea5d5bba3b"
+      },
+      {
+        "path": "/workspace/scratch/f437ce306642/p51-review-fpc-preparation.json",
+        "bytes": 36981,
+        "LF": 674,
+        "CR_bytes": 0,
+        "sha256": "263b51bbb2721dbb304299c0409f9e5b610b9aabbdf4371fc3c51b10e4dd7044",
+        "git_blob": "408e0bedd92a2544c5a2394fb14fb88cdfb02fce"
+      },
+      {
+        "path": "/workspace/scratch/f437ce306642/p50-review-source-bearing-preparation.md",
+        "bytes": 15024,
+        "LF": 139,
+        "CR_bytes": 0,
+        "sha256": "cd321d13f6d2081f7b1d352ee4c2e26703399159093ede494671013b748625cf",
+        "git_blob": "ae4131ebc874c30a24f07f2659654aae71d1407d"
+      },
+      {
+        "path": "/workspace/scratch/f437ce306642/p50-review-source-bearing-preparation.json",
+        "bytes": 32266,
+        "LF": 542,
+        "CR_bytes": 0,
+        "sha256": "94e2e93b78092b70a921bdfd16999207eb5e27f973d75f45e95004331f8e46ab",
+        "git_blob": "f25f3e09396ab6cf173d0f8744bc7899bdb063c3"
+      },
+      {
+        "path": "/workspace/scratch/f437ce306642/p49-original-source-free-through-budget.md",
+        "bytes": 18473,
+        "LF": 263,
+        "CR_bytes": 0,
+        "sha256": "47a10f8865fa4bb55ac5842ca313266a1b04962fb96e4ba68efc6492bc6b9e26",
+        "git_blob": "21a5232f75e84973856b6ea90d4a3a938603b694"
+      },
+      {
+        "path": "/workspace/scratch/f437ce306642/p49-source-bearing-through-allocation-exploration.md",
+        "bytes": 17158,
+        "LF": 223,
+        "CR_bytes": 0,
+        "sha256": "143e4f9e7163c30d3e0f81c0ff1f1f39550301350a335f510c7d7bb748e37140",
+        "git_blob": "38dfc8483048211fa26122000076aae68d463a25"
+      },
+      {
+        "path": "/workspace/scratch/f437ce306642/p49-source-bearing-through-allocation-exploration.json",
+        "bytes": 17605,
+        "LF": 257,
+        "CR_bytes": 0,
+        "sha256": "fdf1c38142e72f2156a3ab6b5b8bc3677392fe39024a0c0575428122efd58686",
+        "git_blob": "51bcc28f4d81fc63a12897b143a2f2ae03f5dba9"
+      },
+      {
+        "path": "/workspace/scratch/f437ce306642/p49-original-source-free-through-budget.json",
+        "bytes": 26647,
+        "LF": 392,
+        "CR_bytes": 0,
+        "sha256": "a9b720e27f753dae04aea45ac26ca63879f6c4b104f3ea863001485ae9c39bbe",
+        "git_blob": "5aac94561e03eda5a666bb71be92730333517b87"
+      },
+      {
+        "path": "/workspace/scratch/f437ce306642/p49-successor-signed-allocation-gap.md",
+        "bytes": 30233,
+        "LF": 429,
+        "CR_bytes": 0,
+        "sha256": "d62c0c7f3245f20d6236c66a4830213259e4fe2698c3d625544e8b3841709665",
+        "git_blob": "781396767a8bb205e049081cbbf9a78954cad003"
+      },
+      {
+        "path": "/workspace/scratch/f437ce306642/p49-post-answer-allocation-original-completion.md",
+        "bytes": 28275,
+        "LF": 306,
+        "CR_bytes": 0,
+        "sha256": "97719f2cf355dfbc50407d382cc0f6b18bfb36c15bf498e625f010aa07e261e8",
+        "git_blob": "0d61dc4531128255c0ea20e5c87cb46593c2f1cd"
+      },
+      {
+        "path": "/workspace/scratch/f437ce306642/p49-successor-signed-allocation-gap.json",
+        "bytes": 32000,
+        "LF": 617,
+        "CR_bytes": 0,
+        "sha256": "9b40360476052a2f83bb798fc1c5f559c7dd4eb21ec372792ef64adf8b98a426",
+        "git_blob": "b20f4719309186a03a199723857b76a4507c6dee"
+      },
+      {
+        "path": "/workspace/scratch/f437ce306642/p49-post-answer-allocation-original-completion.json",
+        "bytes": 28557,
+        "LF": 408,
+        "CR_bytes": 0,
+        "sha256": "a881975667b708b71031675c5ca9f70fe38188d36e563f97dc0b77b9bb6bc9d4",
+        "git_blob": "69581a4adebe55118a663727a3ddffc2674fde63"
+      }
+    ],
+    "reviewer_delivery_binding": {
+      "file": "p51-nonauthor-final-review-identities.json",
+      "identity": {
+        "bytes": 17994,
+        "LF": 472,
+        "CR_bytes": 0,
+        "sha256": "9110dc372448b468e70a7e23b65cd09240d0a64ed725e9b955b4b4cd4e8d8c09",
+        "git_blob": "ae66f5bf8eeec3433baeb27dd71cb2474be996e5"
+      },
+      "role": "Exact final reviewer delivery archived once; personal acts remain attributed."
+    },
+    "program_scope": "Strict JSON and identity checking only; personal reading and analytic proof are separate."
+  },
+  "source_reading": [
+    {
+      "label": "SFT",
+      "path": "work/ns-original-source-free-through-budget.md",
+      "bytes": 18473,
+      "LF": 263,
+      "CR_bytes": 0,
+      "sha256": "47a10f8865fa4bb55ac5842ca313266a1b04962fb96e4ba68efc6492bc6b9e26",
+      "git_blob": "21a5232f75e84973856b6ea90d4a3a938603b694",
+      "commit": "b883edded72866a889c6f40cf63433a7aad4c704",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/b883edded72866a889c6f40cf63433a7aad4c704/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-original-source-free-through-budget.md",
+      "reading_scope_record": "input/sources/p51-path-retention-and-projected-attachment.json",
+      "scope_note": "Exact byte binding only; personal semantic scopes and author roles remain separately attributed. SBA/QP give credited antecedents; FPC reconstructs required allocations. RI global matching is not a new FPC premise; SFT source-free payment is not a premise of the FPC point-hit bound."
+    },
+    {
+      "label": "PAK",
+      "path": "work/ns-post-answer-allocation-original-completion.md",
+      "bytes": 28275,
+      "LF": 306,
+      "CR_bytes": 0,
+      "sha256": "97719f2cf355dfbc50407d382cc0f6b18bfb36c15bf498e625f010aa07e261e8",
+      "git_blob": "0d61dc4531128255c0ea20e5c87cb46593c2f1cd",
+      "commit": "b883edded72866a889c6f40cf63433a7aad4c704",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/b883edded72866a889c6f40cf63433a7aad4c704/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-post-answer-allocation-original-completion.md",
+      "reading_scope_record": "input/sources/p51-path-retention-and-projected-attachment.json",
+      "scope_note": "Exact byte binding only; personal semantic scopes and author roles remain separately attributed. SBA/QP give credited antecedents; FPC reconstructs required allocations. RI global matching is not a new FPC premise; SFT source-free payment is not a premise of the FPC point-hit bound."
+    },
+    {
+      "label": "SBA",
+      "path": "work/ns-source-bearing-through-allocation.md",
+      "bytes": 17158,
+      "LF": 223,
+      "CR_bytes": 0,
+      "sha256": "143e4f9e7163c30d3e0f81c0ff1f1f39550301350a335f510c7d7bb748e37140",
+      "git_blob": "38dfc8483048211fa26122000076aae68d463a25",
+      "commit": "b883edded72866a889c6f40cf63433a7aad4c704",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/b883edded72866a889c6f40cf63433a7aad4c704/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-source-bearing-through-allocation.md",
+      "reading_scope_record": "input/sources/p51-path-retention-and-projected-attachment.json",
+      "scope_note": "Exact byte binding only; personal semantic scopes and author roles remain separately attributed. SBA/QP give credited antecedents; FPC reconstructs required allocations. RI global matching is not a new FPC premise; SFT source-free payment is not a premise of the FPC point-hit bound."
+    },
+    {
+      "label": "SAG",
+      "path": "work/ns-signed-allocation-gap.md",
+      "bytes": 30233,
+      "LF": 429,
+      "CR_bytes": 0,
+      "sha256": "d62c0c7f3245f20d6236c66a4830213259e4fe2698c3d625544e8b3841709665",
+      "git_blob": "781396767a8bb205e049081cbbf9a78954cad003",
+      "commit": "b883edded72866a889c6f40cf63433a7aad4c704",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/b883edded72866a889c6f40cf63433a7aad4c704/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-signed-allocation-gap.md",
+      "reading_scope_record": "input/sources/p51-path-retention-and-projected-attachment.json",
+      "scope_note": "Exact byte binding only; personal semantic scopes and author roles remain separately attributed. SBA/QP give credited antecedents; FPC reconstructs required allocations. RI global matching is not a new FPC premise; SFT source-free payment is not a premise of the FPC point-hit bound."
+    },
+    {
+      "label": "CGN",
+      "path": "work/ns-capped-target-neighbourhood-error.md",
+      "bytes": 14861,
+      "LF": 193,
+      "CR_bytes": 0,
+      "sha256": "e1f9319f2c4d8fa8f5e7308321b36ae65b14b46610bf06b21c197a08acfb35a9",
+      "git_blob": "4e6934acc869258f221bc9c9e3b3313378217c04",
+      "commit": "b883edded72866a889c6f40cf63433a7aad4c704",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/b883edded72866a889c6f40cf63433a7aad4c704/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-capped-target-neighbourhood-error.md",
+      "reading_scope_record": "input/sources/p51-path-retention-and-projected-attachment.json",
+      "scope_note": "Exact byte binding only; personal semantic scopes and author roles remain separately attributed. SBA/QP give credited antecedents; FPC reconstructs required allocations. RI global matching is not a new FPC premise; SFT source-free payment is not a premise of the FPC point-hit bound."
+    },
+    {
+      "label": "GN",
+      "path": "work/ns-current-event-target-balls.md",
+      "bytes": 28080,
+      "LF": 468,
+      "CR_bytes": 0,
+      "sha256": "daa06b8ee132dd113f193e2045102ecdfdc6f9a0d6c63bc5821f76382a9e8deb",
+      "git_blob": "b25a381f08b384dc9a663890d1250539ff45ea0a",
+      "commit": "b883edded72866a889c6f40cf63433a7aad4c704",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/b883edded72866a889c6f40cf63433a7aad4c704/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-current-event-target-balls.md",
+      "reading_scope_record": "input/sources/p51-path-retention-and-projected-attachment.json",
+      "scope_note": "Exact byte binding only; personal semantic scopes and author roles remain separately attributed. SBA/QP give credited antecedents; FPC reconstructs required allocations. RI global matching is not a new FPC premise; SFT source-free payment is not a premise of the FPC point-hit bound."
+    },
+    {
+      "label": "SG",
+      "path": "work/ns-source-hit-genealogy-and-prefix-cost.md",
+      "bytes": 23624,
+      "LF": 326,
+      "CR_bytes": 0,
+      "sha256": "0ff716549343c585956bed5b0035483c454b472e42e08cda125fee1a51adf7d1",
+      "git_blob": "590a3900de59e1e2682b98e6918afaaf5648c1ff",
+      "commit": "b883edded72866a889c6f40cf63433a7aad4c704",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/b883edded72866a889c6f40cf63433a7aad4c704/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-source-hit-genealogy-and-prefix-cost.md",
+      "reading_scope_record": "input/sources/p51-path-retention-and-projected-attachment.json",
+      "scope_note": "Exact byte binding only; personal semantic scopes and author roles remain separately attributed. SBA/QP give credited antecedents; FPC reconstructs required allocations. RI global matching is not a new FPC premise; SFT source-free payment is not a premise of the FPC point-hit bound."
+    },
+    {
+      "label": "OC",
+      "path": "work/ns-original-completion-energy-audit.md",
+      "bytes": 16855,
+      "LF": 245,
+      "CR_bytes": 0,
+      "sha256": "e365c67dcc2ae7a7300d78b09122a8e4a8ffd68db2948c72299356fda8bf4a2e",
+      "git_blob": "79f2f14400cfec18b23600f6f494dfbbf6b2b015",
+      "commit": "b883edded72866a889c6f40cf63433a7aad4c704",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/b883edded72866a889c6f40cf63433a7aad4c704/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-original-completion-energy-audit.md",
+      "reading_scope_record": "input/sources/p51-path-retention-and-projected-attachment.json",
+      "scope_note": "Exact byte binding only; personal semantic scopes and author roles remain separately attributed. SBA/QP give credited antecedents; FPC reconstructs required allocations. RI global matching is not a new FPC premise; SFT source-free payment is not a premise of the FPC point-hit bound."
+    },
+    {
+      "label": "KS",
+      "path": "work/killed-source-critical-passage.md",
+      "bytes": 17637,
+      "LF": 146,
+      "CR_bytes": 0,
+      "sha256": "02442e4616a29df4418a4bb0e3f8c465c247ae44a659abf51932d4240da0e6eb",
+      "git_blob": "4a6364627a0be2342d4c55373f211c8c0470926e",
+      "commit": "b883edded72866a889c6f40cf63433a7aad4c704",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/b883edded72866a889c6f40cf63433a7aad4c704/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md",
+      "reading_scope_record": "input/sources/p51-path-retention-and-projected-attachment.json",
+      "scope_note": "Exact byte binding only; personal semantic scopes and author roles remain separately attributed. SBA/QP give credited antecedents; FPC reconstructs required allocations. RI global matching is not a new FPC premise; SFT source-free payment is not a premise of the FPC point-hit bound."
+    },
+    {
+      "label": "SP",
+      "path": "work/single-stop-prediction-budget.md",
+      "bytes": 19713,
+      "LF": 278,
+      "CR_bytes": 0,
+      "sha256": "b9022b9495f303ae29723f05b786a289a2e71f83c9c8601c136f0eef0bc9c0d9",
+      "git_blob": "53f06f1a5b5438ac2f6aaa1c2048e9e0642ecbb5",
+      "commit": "b883edded72866a889c6f40cf63433a7aad4c704",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/b883edded72866a889c6f40cf63433a7aad4c704/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/single-stop-prediction-budget.md",
+      "reading_scope_record": "input/sources/p51-path-retention-and-projected-attachment.json",
+      "scope_note": "Exact byte binding only; personal semantic scopes and author roles remain separately attributed. SBA/QP give credited antecedents; FPC reconstructs required allocations. RI global matching is not a new FPC premise; SFT source-free payment is not a premise of the FPC point-hit bound."
+    },
+    {
+      "label": "RI",
+      "path": "work/ns-original-current-reinsertion.md",
+      "bytes": 18117,
+      "LF": 246,
+      "CR_bytes": 0,
+      "sha256": "6b9c5a01793dea85b579abd4b7a9ddb7dc2100d85c9723dbbd847d5e0035d44a",
+      "git_blob": "325ed098f4a826fdc8781f794325f5224ea56b4d",
+      "commit": "b883edded72866a889c6f40cf63433a7aad4c704",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/b883edded72866a889c6f40cf63433a7aad4c704/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-original-current-reinsertion.md",
+      "reading_scope_record": "input/sources/p51-path-retention-and-projected-attachment.json",
+      "scope_note": "Exact byte binding only; personal semantic scopes and author roles remain separately attributed. SBA/QP give credited antecedents; FPC reconstructs required allocations. RI global matching is not a new FPC premise; SFT source-free payment is not a premise of the FPC point-hit bound."
+    },
+    {
+      "label": "QP",
+      "path": "work/ns-gaussian-query-root-source-hit-resummation.md",
+      "bytes": 24253,
+      "LF": 301,
+      "CR_bytes": 0,
+      "sha256": "102084434ad18d1595cecf78be54c543500bdbd3a9aa9b58e89131540696e622",
+      "git_blob": "b7b8275f14a27592db61d4ab9756834444fbb947",
+      "commit": "b883edded72866a889c6f40cf63433a7aad4c704",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/b883edded72866a889c6f40cf63433a7aad4c704/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-gaussian-query-root-source-hit-resummation.md",
+      "reading_scope_record": "input/sources/p51-path-retention-and-projected-attachment.json",
+      "scope_note": "Exact byte binding only; personal semantic scopes and author roles remain separately attributed. SBA/QP give credited antecedents; FPC reconstructs required allocations. RI global matching is not a new FPC premise; SFT source-free payment is not a premise of the FPC point-hit bound."
+    }
+  ],
+  "classical_current_scope": {
+    "source_id": "CURRENT",
+    "authors": "Michael Aizenman and Hugo Duminil-Copin",
+    "url": "https://arxiv.org/html/1912.07973v4",
+    "used": "Existing finite factorial-current/source-product and switching scope; required fixed-copy allocations are reconstructed. No new external source or paper result.",
+    "root_reading": "P49 rendered286-341 and1404-1425 retained, not a fresh P51 whole-paper reading. P50 relative-IR statement822-832 and proof context833-872 remain separate SIE intake, not FPC/PRJ premises.",
+    "critical_scope": "Own KS/SG fixed-source complete-component construction at actor-specific recorded scopes; no direct nonlocal weak-convergence shortcut."
+  },
+  "adoption_stage_history": "Four exact FPC/PRJ author files retain their frozen exploration/pending and earlier-provenance wording. The new complete53-group P51 final review binds all four and supplies only the stated retention/subfee and physical-projection scopes. Completed P50 publication is separately recorded without rewriting frozen history. Root and both contributors are mathematical authors, including B calibration credited by FPC. Earlier votes, source identities and reading/metadata checks are not extra independent votes.",
+  "frozen_source_navigation_and_reading_archives": {
+    "p51-nonauthor-final-review-identities.json": {
+      "original_file": "p51-nonauthor-final-review-identities.json",
+      "original_identity": {
+        "bytes": 17994,
+        "LF": 472,
+        "CR_bytes": 0,
+        "sha256": "9110dc372448b468e70a7e23b65cd09240d0a64ed725e9b955b4b4cd4e8d8c09",
+        "git_blob": "ae66f5bf8eeec3433baeb27dd71cb2474be996e5"
+      },
+      "raw_text": "{\n  \"schema\": \"ising-3.3.1.nonauthor-final-delivery.v1\",\n  \"status\": \"final_frozen_nonauthor_review\",\n  \"created_utc\": \"2026-10-09T14:14:29.759813+00:00\",\n  \"review_finalized_utc\": \"2026-10-09T14:13:50.588293+00:00\",\n  \"unit\": \"Ising 3.3.1\",\n  \"batch\": \"P51\",\n  \"reviewer\": \"/root/p42_nonauthor_review\",\n  \"verdict\": \"PASS in stated frozen scope\",\n  \"verdict_scope\": \"FPC25 + PRJ25 + COMMON3, based on four exact whole author targets personally freshly read and independently analyzed; no original obligation closed and no old vote reused.\",\n  \"subject_count\": 4,\n  \"MD\": {\n    \"path\": \"/workspace/scratch/f437ce306642/p51-nonauthor-review.md\",\n    \"bytes\": 34944,\n    \"raw_LF\": 397,\n    \"CR_bytes\": 0,\n    \"sha256\": \"c624bd949cc27360eca148f8b3ad31a3bbe2d3e3991cb7e51d873a621bfd87e2\",\n    \"git_blob_sha1\": \"df4fbe3204139f8665a91136c084cca20a692bd6\"\n  },\n  \"JSON\": {\n    \"path\": \"/workspace/scratch/f437ce306642/p51-nonauthor-review.json\",\n    \"bytes\": 85596,\n    \"raw_LF\": 1633,\n    \"CR_bytes\": 0,\n    \"sha256\": \"4636a8fbad17ec23975f89948bdae21c238f3ff7db2e469f3bf0e9fb753e7fdd\",\n    \"git_blob_sha1\": \"31ce2158f7a03b5ab3121d645128aad46b624987\"\n  },\n  \"author_subjects\": [\n    {\n      \"subject_id\": \"FPC_MD\",\n      \"identity\": {\n        \"path\": \"/workspace/scratch/f437ce306642/p51-first-source-path-colour-retention.md\",\n        \"bytes\": 33679,\n        \"raw_LF\": 440,\n        \"CR_bytes\": 0,\n        \"sha256\": \"bc381dbd3fa42addd84a305a2c5bbbacea33fb25be682badcf0ae3f8e40e0240\",\n        \"git_blob_sha1\": \"d16a943dd1635362e1e7177829627fd30b10fa9b\"\n      },\n      \"personal_fresh_complete_read_raw_LF_ranges\": [\n        [\n          1,\n          150\n        ],\n        [\n          151,\n          300\n        ],\n        [\n          301,\n          440\n        ]\n      ],\n      \"complete_new_body_read\": true,\n      \"all_displays_untruncated\": true,\n      \"strict_JSON_parse\": null,\n      \"scope\": \"Exact whole frozen author target; author pending/provenance wording preserved.\"\n    },\n    {\n      \"subject_id\": \"FPC_LEDGER\",\n      \"identity\": {\n        \"path\": \"/workspace/scratch/f437ce306642/p51-first-source-path-colour-retention.json\",\n        \"bytes\": 38551,\n        \"raw_LF\": 626,\n        \"CR_bytes\": 0,\n        \"sha256\": \"4646190f80cef946ae3c13159e82d6abd472b75d37c0186d3295f3c9afa94905\",\n        \"git_blob_sha1\": \"2b58b64acdfafa02efc21fd47971455fc2dc8917\"\n      },\n      \"personal_fresh_complete_read_raw_LF_ranges\": [\n        [\n          1,\n          210\n        ],\n        [\n          211,\n          420\n        ],\n        [\n          421,\n          626\n        ]\n      ],\n      \"complete_new_body_read\": true,\n      \"all_displays_untruncated\": true,\n      \"strict_JSON_parse\": true,\n      \"scope\": \"Exact whole frozen author target; author pending/provenance wording preserved.\"\n    },\n    {\n      \"subject_id\": \"PRJ_MD\",\n      \"identity\": {\n        \"path\": \"/workspace/scratch/f437ce306642/p51-original-first-current-projected-attachment.md\",\n        \"bytes\": 31701,\n        \"raw_LF\": 477,\n        \"CR_bytes\": 0,\n        \"sha256\": \"1bbc080cc404ea6de12a7988307e4540d6f65143d64bfb3f782af89e2a1c0800\",\n        \"git_blob_sha1\": \"9427411c9211771026d3b8f34aa7d31183aa92af\"\n      },\n      \"personal_fresh_complete_read_raw_LF_ranges\": [\n        [\n          1,\n          160\n        ],\n        [\n          161,\n          320\n        ],\n        [\n          321,\n          477\n        ]\n      ],\n      \"complete_new_body_read\": true,\n      \"all_displays_untruncated\": true,\n      \"strict_JSON_parse\": null,\n      \"scope\": \"Exact whole frozen author target; author pending/provenance wording preserved.\"\n    },\n    {\n      \"subject_id\": \"PRJ_LEDGER\",\n      \"identity\": {\n        \"path\": \"/workspace/scratch/f437ce306642/p51-original-first-current-projected-attachment.json\",\n        \"bytes\": 37701,\n        \"raw_LF\": 704,\n        \"CR_bytes\": 0,\n        \"sha256\": \"0fe18a8f8f5ffd10ae9ae2dc77e2768fc2725ca81be349dbeb86d9d4100d9316\",\n        \"git_blob_sha1\": \"3008421a3a87acfb74c61ff01b63fe837aee9652\"\n      },\n      \"personal_fresh_complete_read_raw_LF_ranges\": [\n        [\n          1,\n          235\n        ],\n        [\n          236,\n          470\n        ],\n        [\n          471,\n          704\n        ]\n      ],\n      \"complete_new_body_read\": true,\n      \"all_displays_untruncated\": true,\n      \"strict_JSON_parse\": true,\n      \"scope\": \"Exact whole frozen author target; author pending/provenance wording preserved.\"\n    }\n  ],\n  \"complete_new_personal_read_of_all_subjects\": true,\n  \"all_subjects_rechecked_unchanged\": true,\n  \"all_four_subjects_rechecked_unchanged\": true,\n  \"both_author_ledgers_completely_read_and_strictly_parsed\": true,\n  \"original_author_pending_review_and_exploration_bytes_preserved\": true,\n  \"required_mathematical_changes\": [],\n  \"open_mathematical_blockers\": [],\n  \"required_nonmathematical_adoption_annotations\": [],\n  \"nonmathematical_provenance_findings\": [\n    \"Frozen author pending labels are historical; later root-reported P49/P50 publication facts remain separately attributed.\",\n    \"Author/source identities and old reading records are not independent mathematical votes.\"\n  ],\n  \"reviewer_contributed_candidate\": false,\n  \"reviewer_contributed_mathematical_repair\": false,\n  \"prior_review_vote_reused\": false,\n  \"mathematical_authors_not_counted_as_review_votes\": {\n    \"FPC\": [\n      \"/root\",\n      \"/root/p42_active_response\"\n    ],\n    \"FPC_author_side_calibration\": [\n      \"/root/p42_signed_bridge\"\n    ],\n    \"PRJ\": [\n      \"/root\",\n      \"/root/p42_signed_bridge\"\n    ]\n  },\n  \"analytical_group_count\": 53,\n  \"analytical_group_breakdown\": {\n    \"FPC\": 25,\n    \"PRJ\": 25,\n    \"COMMON\": 3\n  },\n  \"nonmathematical_identity_check_count\": 20,\n  \"identity_check_breakdown\": {\n    \"distinct_declared_source_identities\": 17,\n    \"author_main_bindings\": 2,\n    \"extra_canonical_SFT_same_byte_copy\": 1\n  },\n  \"identity_check_scope\": \"Metadata only. Four-target external freeze checks and eighteen-history preservation guards are separate, not extra mathematical groups.\",\n  \"review_document_readback\": {\n    \"status\": \"Complete personal saved-file readback, followed only by separately read final-state/identity metadata changes. No mathematical or source-reading claim changed.\",\n    \"complete_prefinal_MD_raw_LF_ranges\": [\n      [\n        1,\n        397\n      ]\n    ],\n    \"complete_prefinal_JSON_raw_LF_ranges\": [\n      [\n        1,\n        270\n      ],\n      [\n        271,\n        540\n      ],\n      [\n        541,\n        800\n      ],\n      [\n        801,\n        1060\n      ],\n      [\n        1061,\n        1320\n      ],\n      [\n        1321,\n        1570\n      ]\n    ],\n    \"all_displays_untruncated\": true,\n    \"prefinal_MD_identity\": {\n      \"path\": \"/workspace/scratch/f437ce306642/p51-nonauthor-review.md\",\n      \"bytes\": 34840,\n      \"raw_LF\": 397,\n      \"CR_bytes\": 0,\n      \"sha256\": \"78c458cb2fce2f41591acc64ad1ca3002a0a6f68fd030d2e7edb72264836cacd\",\n      \"git_blob_sha1\": \"3234e33400e209fe2238aad4eaec83c729871059\"\n    },\n    \"prefinal_JSON_identity\": {\n      \"path\": \"/workspace/scratch/f437ce306642/p51-nonauthor-review.json\",\n      \"bytes\": 83582,\n      \"raw_LF\": 1570,\n      \"CR_bytes\": 0,\n      \"sha256\": \"ffbe2a153b5e22b2bb1164b7a89efff1bc9fcbc8983328f24840de6988d74fed\",\n      \"git_blob_sha1\": \"539c92646c25fcae573138c9eebc0051d1482c4f\"\n    },\n    \"MD_identity\": {\n      \"path\": \"/workspace/scratch/f437ce306642/p51-nonauthor-review.md\",\n      \"bytes\": 34944,\n      \"raw_LF\": 397,\n      \"CR_bytes\": 0,\n      \"sha256\": \"c624bd949cc27360eca148f8b3ad31a3bbe2d3e3991cb7e51d873a621bfd87e2\",\n      \"git_blob_sha1\": \"df4fbe3204139f8665a91136c084cca20a692bd6\"\n    },\n    \"changed_after_readback\": \"Only MD prepared/finalized and delivery-state sentences, JSON status/verdict-scope/finalized/readback/guard fields. Every such changed field is separately displayed and personally read. No analytical group, actual reading range, source identity, mathematical verdict or scope changed.\",\n    \"JSON_self_hash\": \"External final-identity receipt; no circular self-hash.\"\n  },\n  \"final_metadata_delta_personally_read_from_saved_files\": true,\n  \"final_metadata_delta_personal_read_scope\": \"All three changed final MD status/header sentences, JSON final status/verdict_scope/finalized_utc/readback/final_identity_guards objects were displayed from the saved files in full after the complete prefinal readback. No mathematics changed.\",\n  \"fresh_source_body_ranges\": [\n    {\n      \"source_id\": \"SG\",\n      \"identity\": {\n        \"path\": \"/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-source-hit-genealogy-and-prefix-cost.md\",\n        \"bytes\": 23624,\n        \"raw_LF\": 326,\n        \"CR_bytes\": 0,\n        \"sha256\": \"0ff716549343c585956bed5b0035483c454b472e42e08cda125fee1a51adf7d1\",\n        \"git_blob_sha1\": \"590a3900de59e1e2682b98e6918afaaf5648c1ff\"\n      },\n      \"actual_fresh_P51_personal_raw_LF_ranges\": [\n        [\n          1,\n          170\n        ]\n      ]\n    },\n    {\n      \"source_id\": \"OC\",\n      \"identity\": {\n        \"path\": \"/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-original-completion-energy-audit.md\",\n        \"bytes\": 16855,\n        \"raw_LF\": 245,\n        \"CR_bytes\": 0,\n        \"sha256\": \"e365c67dcc2ae7a7300d78b09122a8e4a8ffd68db2948c72299356fda8bf4a2e\",\n        \"git_blob_sha1\": \"79f2f14400cfec18b23600f6f494dfbbf6b2b015\"\n      },\n      \"actual_fresh_P51_personal_raw_LF_ranges\": [\n        [\n          49,\n          140\n        ]\n      ]\n    },\n    {\n      \"source_id\": \"SP\",\n      \"identity\": {\n        \"path\": \"/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/single-stop-prediction-budget.md\",\n        \"bytes\": 19713,\n        \"raw_LF\": 278,\n        \"CR_bytes\": 0,\n        \"sha256\": \"b9022b9495f303ae29723f05b786a289a2e71f83c9c8601c136f0eef0bc9c0d9\",\n        \"git_blob_sha1\": \"53f06f1a5b5438ac2f6aaa1c2048e9e0642ecbb5\"\n      },\n      \"actual_fresh_P51_personal_raw_LF_ranges\": [\n        [\n          1,\n          165\n        ],\n        [\n          228,\n          278\n        ]\n      ]\n    },\n    {\n      \"source_id\": \"CGN\",\n      \"identity\": {\n        \"path\": \"/workspace/scratch/f437ce306642/p47-capped-original-target-neighbourhood.md\",\n        \"bytes\": 14861,\n        \"raw_LF\": 193,\n        \"CR_bytes\": 0,\n        \"sha256\": \"e1f9319f2c4d8fa8f5e7308321b36ae65b14b46610bf06b21c197a08acfb35a9\",\n        \"git_blob_sha1\": \"4e6934acc869258f221bc9c9e3b3313378217c04\"\n      },\n      \"actual_fresh_P51_personal_raw_LF_ranges\": [\n        [\n          26,\n          143\n        ]\n      ]\n    },\n    {\n      \"source_id\": \"RI\",\n      \"identity\": {\n        \"path\": \"/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-original-current-reinsertion.md\",\n        \"bytes\": 18117,\n        \"raw_LF\": 246,\n        \"CR_bytes\": 0,\n        \"sha256\": \"6b9c5a01793dea85b579abd4b7a9ddb7dc2100d85c9723dbbd847d5e0035d44a\",\n        \"git_blob_sha1\": \"325ed098f4a826fdc8781f794325f5224ea56b4d\"\n      },\n      \"actual_fresh_P51_personal_raw_LF_ranges\": [\n        [\n          184,\n          246\n        ]\n      ]\n    },\n    {\n      \"source_id\": \"SAG\",\n      \"identity\": {\n        \"path\": \"/workspace/scratch/f437ce306642/p49-successor-signed-allocation-gap.md\",\n        \"bytes\": 30233,\n        \"raw_LF\": 429,\n        \"CR_bytes\": 0,\n        \"sha256\": \"d62c0c7f3245f20d6236c66a4830213259e4fe2698c3d625544e8b3841709665\",\n        \"git_blob_sha1\": \"781396767a8bb205e049081cbbf9a78954cad003\"\n      },\n      \"actual_fresh_P51_personal_raw_LF_ranges\": [\n        [\n          158,\n          429\n        ]\n      ]\n    },\n    {\n      \"source_id\": \"PAK\",\n      \"identity\": {\n        \"path\": \"/workspace/scratch/f437ce306642/p49-post-answer-allocation-original-completion.md\",\n        \"bytes\": 28275,\n        \"raw_LF\": 306,\n        \"CR_bytes\": 0,\n        \"sha256\": \"97719f2cf355dfbc50407d382cc0f6b18bfb36c15bf498e625f010aa07e261e8\",\n        \"git_blob_sha1\": \"0d61dc4531128255c0ea20e5c87cb46593c2f1cd\"\n      },\n      \"actual_fresh_P51_personal_raw_LF_ranges\": [\n        [\n          123,\n          306\n        ]\n      ]\n    }\n  ],\n  \"fresh_P51_source_body_unique_LF\": 1115,\n  \"fresh_source_count_boundary\": \"Seven selected body sources, including the FPC preparation's 659 LF once and the later SAG272/PAK184 LF. No fresh complete source body falsely asserted. Complete earlier personal ranges are separately reused.\",\n  \"inherited_personal_source_scope\": {\n    \"location\": \"p51-nonauthor-review.json personal_source_reading, seventeen separately identified sources\",\n    \"rule\": \"Each personal reused range is my earlier actual reading. Fresh author ranges are separate testimony. No old mathematical vote is reused.\"\n  },\n  \"primary_source_personal_read_scope\": {\n    \"fresh_P51_reads\": [],\n    \"reused_P49_primary\": \"Official ADC arXiv:1912.07973v4 personal finite-current/switching rendered LF286-341 and Appendix A.1 LF1404-1425, including complete displayed proof1413-1425; metadata78-82. No complete-paper or new external-theorem review. For FPC, SFT source-free payment is not a premise.\",\n    \"no_read_inherited_from_other_person\": true\n  },\n  \"fresh_P51_peer_body_fetch_read_or_identity_audit\": false,\n  \"inherited_peer_ancestry_reading\": {\n    \"fresh_P51_peer_semantic_reads\": [],\n    \"own_earlier_scope\": \"Personal P47 immutable peer CD main209 and review87 at bc175f5bff3d515466877fba44e8a886c1953bf3, via saved p47-review-source-cd-v2.md and p47-review-source-cd-review.md. Ancestry through CGN only; no old peer vote reused and no P51 remote inventory.\"\n  },\n  \"first_pair_preparation\": {\n    \"MD\": {\n      \"path\": \"/workspace/scratch/f437ce306642/p51-review-fpc-preparation.md\",\n      \"bytes\": 16739,\n      \"raw_LF\": 187,\n      \"CR_bytes\": 0,\n      \"sha256\": \"b4b03d73d45c6a42a7f1b63b68d5a04c1fce0da0877f6977393b4ca663b2589a\",\n      \"git_blob_sha1\": \"26c146637933ec93877a95fb003888ea5d5bba3b\"\n    },\n    \"JSON\": {\n      \"path\": \"/workspace/scratch/f437ce306642/p51-review-fpc-preparation.json\",\n      \"bytes\": 36981,\n      \"raw_LF\": 674,\n      \"CR_bytes\": 0,\n      \"sha256\": \"263b51bbb2721dbb304299c0409f9e5b610b9aabbdf4371fc3c51b10e4dd7044\",\n      \"git_blob_sha1\": \"408e0bedd92a2544c5a2394fb14fb88cdfb02fce\"\n    },\n    \"role\": \"Frozen P51 first-pair complete reading/25-check preparation, with no batch vote at that stage. Current final review freshly includes PRJ and the common checks; no old batch vote substituted.\",\n    \"raw_text_not_reembedded\": true\n  },\n  \"all_P49_P50_author_review_and_preparation_and_P51_first_pair_artifacts_unchanged\": true,\n  \"preserved_artifact_count\": 18,\n  \"preserved_identity_location\": \"p51-nonauthor-review.json preserved_artifact_identities: six earlier final reviewer files, eight earlier author targets, two P50 preparation files and two P51 first-pair preparation files.\",\n  \"last_author_and_preserved_history_identity_guard_utc\": \"2026-10-09T14:14:29.759813+00:00\",\n  \"personally_fresh_remote_main_audit\": false,\n  \"remote_provenance\": {\n    \"personal_fresh_remote_audit\": false,\n    \"P49_root_report\": {\n      \"content\": \"858d631248beab3d95d620b7bd8f63a357fa3aaa\",\n      \"receipt\": \"1a44e7cb07fd52bd2a182731f8d1e244a7c3cda9\",\n      \"own_tree\": \"4599085cf71ac1068c51fbf48c4471ab5a03330a\",\n      \"canonical_files\": 1417,\n      \"receipt_verification_time\": \"2026-10-09T13:41:20Z\"\n    },\n    \"P50_root_report\": {\n      \"content\": \"b205c07d5dbcd9fff75e1f5be864ad7c9b9f17b2\",\n      \"content_time\": \"2026-10-09T14:03:26Z\",\n      \"content_verification_time\": \"2026-10-09T14:04:39Z\",\n      \"receipt\": \"b883edded72866a889c6f40cf63433a7aad4c704\",\n      \"receipt_time\": \"2026-10-09T14:07:32Z\",\n      \"receipt_parent\": \"08753d5a57d1e92311360a254564a8b954fa8340\",\n      \"whole_tree\": \"cc37b1491d36c986501890c0989f8b8a84fa5482\",\n      \"own_tree\": \"89a8bd712ff508cf9dc85e9cffdfc6c61fdda3e1\",\n      \"canonical_files\": 1426,\n      \"receipt_verification_time\": \"2026-10-09T14:08:46Z\",\n      \"peer_leaf_changes_after_content_preserved\": 145,\n      \"reported_verification\": \"Four whole UTF8/blob receipt files, all parent-child SHA/type/mode scope and own zero repack; earlier fourteen content whole-byte/blob and complete-tree audit. Parent report only.\"\n    },\n    \"historical_frozen_statuses\": \"Preserved verbatim; later root reports are not backfilled into older author or preparation bytes.\"\n  },\n  \"unpaid_and_unclosed\": [\n    \"FPC22 zero joint-heavy-support term\",\n    \"FPC22 actual p*/c reverse mean with input-dependent inverse rank/heavy factor\",\n    \"PRJ positive projected excess E_K and corresponding C/U excesses\",\n    \"Earlier nonattachment carrier\",\n    \"Uniform positive retention or c/varpi lower bound\",\n    \"Positive original captured mass or paid gain\",\n    \"Whole R^S, J0, I_R and original TV/KL payment\",\n    \"Original n_A comparison or O3 equivalence\"\n  ],\n  \"original_obligations\": {\n    \"O1\": \"OPEN\",\n    \"O2\": \"OPEN\",\n    \"O3\": \"OPEN\",\n    \"O4\": \"OPEN\",\n    \"O5\": \"OPEN\"\n  },\n  \"mathematical_checker_used\": false,\n  \"numerical_enumeration_or_simulation_used\": false,\n  \"metadata_program_scope\": \"Strict JSON/UTF8/text handling, counts, exact SHA256/Git blob identities, bindings, local preservation. No mathematical program was run.\",\n  \"only_new_scratch_review_artifacts_written\": true,\n  \"written_files\": [\n    \"/workspace/scratch/f437ce306642/p51-nonauthor-review.md\",\n    \"/workspace/scratch/f437ce306642/p51-nonauthor-review.json\",\n    \"/workspace/scratch/f437ce306642/p51-nonauthor-final-review-identities.json\"\n  ],\n  \"P51_earlier_preparation_files_also_written_and_preserved\": true,\n  \"canonical_peer_author_old_review_remote_mutated\": false,\n  \"MD_uses_inline_code_for_absolute_scratch_source_paths\": true,\n  \"receipt_self_identity_and_complete_personal_readback\": \"The self-identity and completed whole-receipt readback are supplied externally after this receipt is written and read. No circular self-hash or unread future result is prefilled.\"\n}\n",
+      "live_scratch_dependency": false,
+      "reading_boundary": "Exact historical record. Semantic reading and authorship remain attributed, no new vote. Earlier preparation is preserved, not reclassified as a final full-batch verdict."
+    },
+    "p51-root-context-readings.json": {
+      "original_file": "p51-root-context-readings.json",
+      "original_identity": {
+        "bytes": 34400,
+        "LF": 692,
+        "CR_bytes": 0,
+        "sha256": "faa0a6ee5bf0492b25f8b27b9d54a3ff58dba159abb7e121cdb9f42d3c28a2ab",
+        "git_blob": "70ab2fbbc3993be84c07eb1f57fa9ceff1abb1f4"
+      },
+      "raw_text": "{\n  \"unit\": \"Ising 3.3.1\",\n  \"batch\": \"P51\",\n  \"recorded_utc\": \"2026-10-09T14:24:48.382758+00:00\",\n  \"root_is_author_not_independent_vote\": true,\n  \"root_reading\": {\n    \"FPC\": {\n      \"manuscript_file\": \"p51-first-source-path-colour-retention.md\",\n      \"ledger_file\": \"p51-first-source-path-colour-retention.json\",\n      \"manuscript_identity\": {\n        \"bytes\": 33679,\n        \"LF\": 440,\n        \"CR_bytes\": 0,\n        \"sha256\": \"bc381dbd3fa42addd84a305a2c5bbbacea33fb25be682badcf0ae3f8e40e0240\",\n        \"git_blob\": \"d16a943dd1635362e1e7177829627fd30b10fa9b\"\n      },\n      \"ledger_identity\": {\n        \"bytes\": 38551,\n        \"LF\": 626,\n        \"CR_bytes\": 0,\n        \"sha256\": \"4646190f80cef946ae3c13159e82d6abd472b75d37c0186d3295f3c9afa94905\",\n        \"git_blob\": \"2b58b64acdfafa02efc21fd47971455fc2dc8917\"\n      },\n      \"root_actual_MD_LF\": [\n        [\n          1,\n          150\n        ],\n        [\n          151,\n          300\n        ],\n        [\n          301,\n          440\n        ]\n      ],\n      \"root_actual_JSON_LF\": [\n        [\n          1,\n          210\n        ],\n        [\n          211,\n          420\n        ],\n        [\n          421,\n          626\n        ]\n      ],\n      \"complete\": true,\n      \"untruncated\": true,\n      \"role\": \"Root personally read every exact frozen target range. Root is a mathematical author; this is not an independent vote.\"\n    },\n    \"PRJ\": {\n      \"manuscript_file\": \"p51-original-first-current-projected-attachment.md\",\n      \"ledger_file\": \"p51-original-first-current-projected-attachment.json\",\n      \"manuscript_identity\": {\n        \"bytes\": 31701,\n        \"LF\": 477,\n        \"CR_bytes\": 0,\n        \"sha256\": \"1bbc080cc404ea6de12a7988307e4540d6f65143d64bfb3f782af89e2a1c0800\",\n        \"git_blob\": \"9427411c9211771026d3b8f34aa7d31183aa92af\"\n      },\n      \"ledger_identity\": {\n        \"bytes\": 37701,\n        \"LF\": 704,\n        \"CR_bytes\": 0,\n        \"sha256\": \"0fe18a8f8f5ffd10ae9ae2dc77e2768fc2725ca81be349dbeb86d9d4100d9316\",\n        \"git_blob\": \"3008421a3a87acfb74c61ff01b63fe837aee9652\"\n      },\n      \"root_actual_MD_LF\": [\n        [\n          1,\n          160\n        ],\n        [\n          161,\n          320\n        ],\n        [\n          321,\n          477\n        ]\n      ],\n      \"root_actual_JSON_LF\": [\n        [\n          1,\n          235\n        ],\n        [\n          236,\n          470\n        ],\n        [\n          471,\n          704\n        ]\n      ],\n      \"complete\": true,\n      \"untruncated\": true,\n      \"role\": \"Root personally read every exact frozen target range. Root is a mathematical author; this is not an independent vote.\"\n    }\n  },\n  \"fresh_own_source_read\": {\n    \"SP\": {\n      \"path\": \"work/single-stop-prediction-budget.md\",\n      \"identity\": {\n        \"bytes\": 19713,\n        \"LF\": 278,\n        \"CR_bytes\": 0,\n        \"sha256\": \"b9022b9495f303ae29723f05b786a289a2e71f83c9c8601c136f0eef0bc9c0d9\",\n        \"git_blob\": \"53f06f1a5b5438ac2f6aaa1c2048e9e0642ecbb5\"\n      },\n      \"root_actual_LF\": [\n        [\n          1,\n          140\n        ],\n        [\n          141,\n          278\n        ]\n      ],\n      \"complete_body\": true,\n      \"all_listed_ranges_untruncated\": true,\n      \"used_scope\": \"SP8 exact complete-K deficit, original ordered target-point hit consequence and critical/full fixed-R Gaussian scope; other cone-prediction material read but not a new premise.\"\n    },\n    \"CGN\": {\n      \"path\": \"work/ns-capped-target-neighbourhood-error.md\",\n      \"identity\": {\n        \"bytes\": 14861,\n        \"LF\": 193,\n        \"CR_bytes\": 0,\n        \"sha256\": \"e1f9319f2c4d8fa8f5e7308321b36ae65b14b46610bf06b21c197a08acfb35a9\",\n        \"git_blob\": \"4e6934acc869258f221bc9c9e3b3313378217c04\"\n      },\n      \"root_actual_LF\": [\n        [\n          26,\n          82\n        ]\n      ],\n      \"complete_body\": false,\n      \"all_listed_ranges_untruncated\": true,\n      \"used_scope\": \"CGN3-5 exact original full-current cap, including g=1 and the unmasked h sum, before any future-score averaging.\"\n    },\n    \"SAG\": {\n      \"path\": \"work/ns-signed-allocation-gap.md\",\n      \"identity\": {\n        \"bytes\": 30233,\n        \"LF\": 429,\n        \"CR_bytes\": 0,\n        \"sha256\": \"d62c0c7f3245f20d6236c66a4830213259e4fe2698c3d625544e8b3841709665\",\n        \"git_blob\": \"781396767a8bb205e049081cbbf9a78954cad003\"\n      },\n      \"root_actual_LF\": [\n        [\n          1,\n          78\n        ]\n      ],\n      \"complete_body\": false,\n      \"all_listed_ranges_untruncated\": true,\n      \"used_scope\": \"The precise actual h, Far/r0 score and positive-mismatch source/weight definitions. Full429-LF root P50 reading is retained, not newly counted.\"\n    },\n    \"CR\": {\n      \"path\": \"work/ns-likelihood-crossing-information.md\",\n      \"identity\": {\n        \"bytes\": 24158,\n        \"LF\": 323,\n        \"CR_bytes\": 0,\n        \"sha256\": \"44600a8e3c4ad24a9244f6006e6d233cbbbfd5aad317dfb9e3053f2b4d1486d8\",\n        \"git_blob\": \"1d0474096ce27079b33dad2f3cb36385c39ef168\"\n      },\n      \"root_actual_LF\": [\n        [\n          1,\n          132\n        ],\n        [\n          133,\n          210\n        ]\n      ],\n      \"complete_body\": false,\n      \"all_listed_ranges_untruncated\": true,\n      \"used_scope\": \"Separate initial-side exploration only, outside FPC/PRJ premises. An earlier truncated navigation output is not a complete source read; these explicit bounded ranges were freshly and fully displayed. No new SIE/n_A theorem is adopted.\"\n    }\n  },\n  \"retained_personal_source_reads\": {\n    \"P50_SBA_SAG\": \"Root complete exact SBA223/257 and SAG429/617 and final review346/1439/delivery523 before actual P50 adoption; unchanged proofs retained, not freshly complete P51 rereads.\",\n    \"P49_SFT_PAK\": \"Root complete SFT263/392 and PAK306/408, final review403/1586/delivery527; exact existing interfaces retained.\",\n    \"RI\": \"Root complete246 in P50 after correcting a truncated combined display with full124-246; not freshly reread in P51.\",\n    \"SG_KS\": \"Root complete SG326 in P48 and KS146 in P49 retained; exact fixed-source/current critical passage.\",\n    \"GN_OC_SHR_CGN\": \"Earlier actual root complete/selected ranges recorded in the P47-P50 contexts; identity checks do not inflate fresh reads.\",\n    \"peer_CD\": \"Root complete CD209/review87 in P47, inherited through the precise original cap contract only.\"\n  },\n  \"primary_source_read\": {\n    \"fresh_P51_reads\": [],\n    \"ADC_current_and_A1\": {\n      \"url\": \"https://arxiv.org/html/1912.07973v4\",\n      \"root_previous_refs\": [\n        \"turn153view0\",\n        \"turn154view0\"\n      ],\n      \"retained_P49_rendered_ranges\": [\n        [\n          286,\n          341\n        ],\n        [\n          1404,\n          1425\n        ]\n      ],\n      \"used\": \"Existing CURRENT factorial/switching and complete-component scope. No new external theorem, complete-paper reading or new critical theorem.\"\n    },\n    \"ADC_relative_IR\": {\n      \"url\": \"https://arxiv.org/html/1912.07973v4\",\n      \"root_previous_ref\": \"turn155view0\",\n      \"retained_P50_statement_range\": [\n        [\n          822,\n          832\n        ]\n      ],\n      \"additional_P50_printed_context\": [\n        [\n          833,\n          872\n        ]\n      ],\n      \"used\": \"Separate SIE readonly intake only, not FPC/PRJ premise or a new P51 source read.\"\n    }\n  },\n  \"readonly_remote_start\": {\n    \"main\": \"b883edded72866a889c6f40cf63433a7aad4c704\",\n    \"tree\": \"cc37b1491d36c986501890c0989f8b8a84fa5482\",\n    \"own_tree\": \"89a8bd712ff508cf9dc85e9cffdfc6c61fdda3e1\",\n    \"own_files\": 1426,\n    \"complete_tree_entries\": 15018,\n    \"all_own_local_bytes_match\": true,\n    \"unit_count\": 13,\n    \"peer_leaf_changes_since_P50_receipt\": 0,\n    \"scope\": \"Fresh main ref exactly equalled the just fully verified P50 receipt. Its exact immutable complete15018-entry tree reused under the same SHA; no stale working-tree assumption.\"\n  },\n  \"preintegration_remote_check\": {\n    \"head\": \"43f69628b15d5e23785ce4ef426c386e139695ca\",\n    \"head_time_utc\": \"2026-10-09T14:22:10Z\",\n    \"tree\": \"5de985b335c9b876f2882aac0e05cef2f4cc8c54\",\n    \"own_tree\": \"89a8bd712ff508cf9dc85e9cffdfc6c61fdda3e1\",\n    \"previous_own_receipt\": \"b883edded72866a889c6f40cf63433a7aad4c704\",\n    \"own_unchanged\": true,\n    \"canonical_files\": 1426,\n    \"whole_tree_entries\": 15051,\n    \"peer_changes_since_previous_receipt\": 44,\n    \"peer_leaf_changes\": [\n      \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/ENTRY.md\",\n      \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/README.md\",\n      \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/checks/README.md\",\n      \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/output/status.md\",\n      \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/source-audit.md\",\n      \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/ENTRY.md\",\n      \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/README.md\",\n      \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/check/README.md\",\n      \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/README.md\",\n      \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/output/status.md\",\n      \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/research-log.md\",\n      \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/checks/batch96-artifact-report.json\",\n      \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch96-forum93-record.json\",\n      \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch96-frontier-intake.md\",\n      \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch96-hrb-author-history.json\",\n      \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch96-late-own94-intake.md\",\n      \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch96-late-own95-intake.md\",\n      \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch96-resumption.md\",\n      \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch96-source-index.json\",\n      \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch96-sq-iic-source-manifest.json\",\n      \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch96-unit-navigation.json\",\n      \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/output/batch96-report.md\",\n      \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/head-response-and-boundary-calibration.md\",\n      \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-head-response-and-boundary-calibration.md\",\n      \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/check/batch44-manifest.json\",\n      \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/adoption-scope-batch44.md\",\n      \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/batch44-source.json\",\n      \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/current-source-bindings-batch44.json\",\n      \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/remote-main-intake-batch44.md\",\n      \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/review-unconditional-absolute-clock-completion-freeze-batch44.json\",\n      \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/review-unconditional-absolute-clock-completion-sources-batch44.json\",\n      \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/source-structure-absolute-clock-batch44.json\",\n      \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/source-structure-absolute-clock-freeze-batch44.json\",\n      \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/unconditional-absolute-clock-completion-v1-freeze-batch44.json\",\n      \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/unconditional-absolute-clock-completion-v1-sources-batch44.json\",\n      \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/unconditional-absolute-clock-completion-v2-freeze-batch44.json\",\n      \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/unconditional-absolute-clock-completion-v2-revisions-batch44.json\",\n      \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/unconditional-absolute-clock-completion-v2-sources-batch44.json\",\n      \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/output/batch-44.md\",\n      \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/check-batch44-report-transcription.md\",\n      \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-unconditional-absolute-clock-completion-batch44.md\",\n      \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/source-structure-absolute-clock-batch44.md\",\n      \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/unconditional-absolute-clock-completion-v1-batch44.md\",\n      \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/unconditional-absolute-clock-completion-v2-batch44.md\"\n    ],\n    \"root_AGENTS_blob\": \"a25aef365903faa0f4faed1f8b6255385620b25d\",\n    \"unit_count\": 13,\n    \"method\": \"Fresh immutable root/research and complete recursive changed subtrees; cached complete descendants reused only under identical SHA.\"\n  },\n  \"previous_publication\": {\n    \"content\": {\n      \"unit\": \"Ising 3.3.1\",\n      \"batch\": \"P50\",\n      \"commit\": \"b205c07d5dbcd9fff75e1f5be864ad7c9b9f17b2\",\n      \"commit_time_utc\": \"2026-10-09T14:03:26Z\",\n      \"parent\": \"1c3a6cbe255be6c3823fcbd6295b958ee398ffc3\",\n      \"tree\": \"6f932075249c2d78f08595c01e2a68d9315f1041\",\n      \"own_tree\": \"53fedac4679e5476d4ff54a85a116ff2c9a39a41\",\n      \"previous_own_receipt\": \"1a44e7cb07fd52bd2a182731f8d1e244a7c3cda9\",\n      \"expected_head_update_success\": true,\n      \"force\": false,\n      \"changed_files\": 14,\n      \"new_files\": 9,\n      \"canonical_files\": 1426,\n      \"verified_at_utc\": \"2026-10-09 14:04:39 UTC\",\n      \"preserved_peer_changes_since_previous_receipt\": 140,\n      \"scope\": {\n        \"parent_entries\": 14842,\n        \"child_entries\": 14851,\n        \"all_parent_child_entries_checked\": true,\n        \"sha_type_mode_checked\": true,\n        \"changed_leaf_paths\": [\n          \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/CATALOG.md\",\n          \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/ENTRY.md\",\n          \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/README.md\",\n          \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/p50-proof-review.json\",\n          \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/research-plan.json\",\n          \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/ns-signed-allocation-gap.json\",\n          \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/ns-source-bearing-through-allocation.json\",\n          \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/p50-through-allocation-and-signed-gap.json\",\n          \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-through-allocation-and-signed-gap-2026-10-09.json\",\n          \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-through-allocation-and-signed-gap-2026-10-09.md\",\n          \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/status.md\",\n          \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-signed-allocation-gap.md\",\n          \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-source-bearing-through-allocation.md\",\n          \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p50-through-allocation-and-signed-gap.md\"\n        ],\n        \"changed_tree_paths\": [\n          \"research\",\n          \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro\",\n          \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input\",\n          \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits\",\n          \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources\",\n          \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output\",\n          \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work\"\n        ],\n        \"outside_own_leaves\": 0,\n        \"deletions\": 0,\n        \"only_expected_own_paths_and_necessary_ancestors\": true\n      },\n      \"readbacks\": [\n        {\n          \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/CATALOG.md\",\n          \"expected_blob\": \"86a48145726df5653a4d2e77e95a6067f698f97b\",\n          \"returned_blob\": \"86a48145726df5653a4d2e77e95a6067f698f97b\",\n          \"expected_bytes\": 139205,\n          \"expected_sha256\": \"75802061b5b50c4e778790e7d362a8f2628026d57db68c0b9424204782518847\",\n          \"whole_body_utf8_exact\": true,\n          \"blob_exact\": true,\n          \"method\": \"fetch_file at immutable content commit; complete UTF8 content compared to packed local body\",\n          \"exact_content\": true,\n          \"exact_blob\": true\n        },\n        {\n          \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/ENTRY.md\",\n          \"expected_blob\": \"0f087d5312d3b2f65a35e5710a179bfa86841885\",\n          \"returned_blob\": \"0f087d5312d3b2f65a35e5710a179bfa86841885\",\n          \"expected_bytes\": 62982,\n          \"expected_sha256\": \"de7d5c0108ed304ab3000206b06727555665e47a8fab40bd201e2fa3efffa808\",\n          \"whole_body_utf8_exact\": true,\n          \"blob_exact\": true,\n          \"method\": \"fetch_file at immutable content commit; complete UTF8 content compared to packed local body\",\n          \"exact_content\": true,\n          \"exact_blob\": true\n        },\n        {\n          \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/README.md\",\n          \"expected_blob\": \"a7ab31d6dac26f249f7d0490b1177f1dd8b635db\",\n          \"returned_blob\": \"a7ab31d6dac26f249f7d0490b1177f1dd8b635db\",\n          \"expected_bytes\": 3344,\n          \"expected_sha256\": \"6883d32c3bcf933ec329de1c87da1816d53b933bca2b0be285bd9373753c1a1c\",\n          \"whole_body_utf8_exact\": true,\n          \"blob_exact\": true,\n          \"method\": \"fetch_file at immutable content commit; complete UTF8 content compared to packed local body\",\n          \"exact_content\": true,\n          \"exact_blob\": true\n        },\n        {\n          \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/p50-proof-review.json\",\n          \"expected_blob\": \"1d577a67eb6f0705ee21243d65b26681d733bab9\",\n          \"returned_blob\": \"1d577a67eb6f0705ee21243d65b26681d733bab9\",\n          \"expected_bytes\": 76850,\n          \"expected_sha256\": \"b16016416d7e15f0a5d37b5e0a2f236d4629ec636255e8118306b15ada3fed86\",\n          \"whole_body_utf8_exact\": true,\n          \"blob_exact\": true,\n          \"method\": \"fetch_file at immutable content commit; complete UTF8 content compared to packed local body\",\n          \"exact_content\": true,\n          \"exact_blob\": true\n        },\n        {\n          \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/research-plan.json\",\n          \"expected_blob\": \"9ecf66178b3dd346d14e7f76837391d3fb43ac00\",\n          \"returned_blob\": \"9ecf66178b3dd346d14e7f76837391d3fb43ac00\",\n          \"expected_bytes\": 499823,\n          \"expected_sha256\": \"fc08f12afe5d302656d5d7026ccd1ef41bc86837bd727dc49a451cea6856c33f\",\n          \"whole_body_utf8_exact\": true,\n          \"blob_exact\": true,\n          \"method\": \"fetch_file at immutable content commit; complete UTF8 content compared to packed local body\",\n          \"exact_content\": true,\n          \"exact_blob\": true\n        },\n        {\n          \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/ns-signed-allocation-gap.json\",\n          \"expected_blob\": \"45052f97ef130762c079e78dccd56a47e97574ed\",\n          \"returned_blob\": \"45052f97ef130762c079e78dccd56a47e97574ed\",\n          \"expected_bytes\": 46997,\n          \"expected_sha256\": \"004b34210a2ac1d474b468224a158a06a5822ba545b48cb54b4714446691d452\",\n          \"whole_body_utf8_exact\": true,\n          \"blob_exact\": true,\n          \"method\": \"fetch_file at immutable content commit; complete UTF8 content compared to packed local body\",\n          \"exact_content\": true,\n          \"exact_blob\": true\n        },\n        {\n          \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/ns-source-bearing-through-allocation.json\",\n          \"expected_blob\": \"d679be6a75f03a2214d6eaf70aa51916fe66628f\",\n          \"returned_blob\": \"d679be6a75f03a2214d6eaf70aa51916fe66628f\",\n          \"expected_bytes\": 31496,\n          \"expected_sha256\": \"b24fe34188d8ebf1c7d18545034be4675d642b1ce171668636e829bafc831345\",\n          \"whole_body_utf8_exact\": true,\n          \"blob_exact\": true,\n          \"method\": \"fetch_file at immutable content commit; complete UTF8 content compared to packed local body\",\n          \"exact_content\": true,\n          \"exact_blob\": true\n        },\n        {\n          \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/p50-through-allocation-and-signed-gap.json\",\n          \"expected_blob\": \"fe8499334a1f4a764fe005f9c4dc013c7811fff0\",\n          \"returned_blob\": \"fe8499334a1f4a764fe005f9c4dc013c7811fff0\",\n          \"expected_bytes\": 244538,\n          \"expected_sha256\": \"9287338185946ae6f2a863dde9d9892cda622bb111c8b0c7501956d75873fe44\",\n          \"whole_body_utf8_exact\": true,\n          \"blob_exact\": true,\n          \"method\": \"fetch_file at immutable content commit; complete UTF8 content compared to packed local body\",\n          \"exact_content\": true,\n          \"exact_blob\": true\n        },\n        {\n          \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-through-allocation-and-signed-gap-2026-10-09.json\",\n          \"expected_blob\": \"05c2ba7f08a71958fa2ca1360266062c6231d990\",\n          \"returned_blob\": \"05c2ba7f08a71958fa2ca1360266062c6231d990\",\n          \"expected_bytes\": 16510,\n          \"expected_sha256\": \"1234f0a71a173b03fbaec0c7f1ad77911f61a3b8e1c2ccff4b20a2b7eb44ed99\",\n          \"whole_body_utf8_exact\": true,\n          \"blob_exact\": true,\n          \"method\": \"fetch_file at immutable content commit; complete UTF8 content compared to packed local body\",\n          \"exact_content\": true,\n          \"exact_blob\": true\n        },\n        {\n          \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-through-allocation-and-signed-gap-2026-10-09.md\",\n          \"expected_blob\": \"4ad2f148fdfb5ce1923c7aff04f32207921f0a7d\",\n          \"returned_blob\": \"4ad2f148fdfb5ce1923c7aff04f32207921f0a7d\",\n          \"expected_bytes\": 13222,\n          \"expected_sha256\": \"dbfb21790c7c4844ec9838999687bedb495e615c06379b8c22593a78749de78b\",\n          \"whole_body_utf8_exact\": true,\n          \"blob_exact\": true,\n          \"method\": \"fetch_file at immutable content commit; complete UTF8 content compared to packed local body\",\n          \"exact_content\": true,\n          \"exact_blob\": true\n        },\n        {\n          \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/status.md\",\n          \"expected_blob\": \"bd46307e627e4e7441ec08e7d5f5c4a6e4b3b6d7\",\n          \"returned_blob\": \"bd46307e627e4e7441ec08e7d5f5c4a6e4b3b6d7\",\n          \"expected_bytes\": 153690,\n          \"expected_sha256\": \"d7980719d52632514428a6da25e296ea34b546b084a99f6ded8bc82bd5b463d4\",\n          \"whole_body_utf8_exact\": true,\n          \"blob_exact\": true,\n          \"method\": \"fetch_file at immutable content commit; complete UTF8 content compared to packed local body\",\n          \"exact_content\": true,\n          \"exact_blob\": true\n        },\n        {\n          \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-signed-allocation-gap.md\",\n          \"expected_blob\": \"781396767a8bb205e049081cbbf9a78954cad003\",\n          \"returned_blob\": \"781396767a8bb205e049081cbbf9a78954cad003\",\n          \"expected_bytes\": 30233,\n          \"expected_sha256\": \"d62c0c7f3245f20d6236c66a4830213259e4fe2698c3d625544e8b3841709665\",\n          \"whole_body_utf8_exact\": true,\n          \"blob_exact\": true,\n          \"method\": \"fetch_file at immutable content commit; complete UTF8 content compared to packed local body\",\n          \"exact_content\": true,\n          \"exact_blob\": true\n        },\n        {\n          \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-source-bearing-through-allocation.md\",\n          \"expected_blob\": \"38dfc8483048211fa26122000076aae68d463a25\",\n          \"returned_blob\": \"38dfc8483048211fa26122000076aae68d463a25\",\n          \"expected_bytes\": 17158,\n          \"expected_sha256\": \"143e4f9e7163c30d3e0f81c0ff1f1f39550301350a335f510c7d7bb748e37140\",\n          \"whole_body_utf8_exact\": true,\n          \"blob_exact\": true,\n          \"method\": \"fetch_file at immutable content commit; complete UTF8 content compared to packed local body\",\n          \"exact_content\": true,\n          \"exact_blob\": true\n        },\n        {\n          \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p50-through-allocation-and-signed-gap.md\",\n          \"expected_blob\": \"96d182ceef7d7fdc9c266c3e3096f4160b044377\",\n          \"returned_blob\": \"96d182ceef7d7fdc9c266c3e3096f4160b044377\",\n          \"expected_bytes\": 41133,\n          \"expected_sha256\": \"62eb5250cfc6ecac388fc8756d59f893f7fd9c54cc2a162034a27ea50af21a89\",\n          \"whole_body_utf8_exact\": true,\n          \"blob_exact\": true,\n          \"method\": \"fetch_file at immutable content commit; complete UTF8 content compared to packed local body\",\n          \"exact_content\": true,\n          \"exact_blob\": true\n        }\n      ],\n      \"own_zero_repack\": {\n        \"file\": \"p50-post-content-zero.json\",\n        \"files\": 0,\n        \"new\": 0\n      },\n      \"refresh_history\": [],\n      \"semantic_boundary\": \"Actual conditional GitHub update, complete immutable changed-file UTF8/blob readbacks and complete tree SHA/type/mode scope verified; these are publication/byte facts, not an analytic proof or O1-O5 closure.\"\n    },\n    \"receipt\": {\n      \"unit\": \"Ising 3.3.1\",\n      \"batch\": \"P50\",\n      \"content_commit\": \"b205c07d5dbcd9fff75e1f5be864ad7c9b9f17b2\",\n      \"commit\": \"b883edded72866a889c6f40cf63433a7aad4c704\",\n      \"commit_time_utc\": \"2026-10-09T14:07:32Z\",\n      \"parent\": \"08753d5a57d1e92311360a254564a8b954fa8340\",\n      \"tree\": \"cc37b1491d36c986501890c0989f8b8a84fa5482\",\n      \"own_tree\": \"89a8bd712ff508cf9dc85e9cffdfc6c61fdda3e1\",\n      \"expected_head_update_success\": true,\n      \"force\": false,\n      \"changed_files\": 4,\n      \"new_files\": 0,\n      \"canonical_files\": 1426,\n      \"verified_at_utc\": \"2026-10-09 14:08:46 UTC\",\n      \"preserved_peer_changes_since_content\": 145,\n      \"scope\": {\n        \"parent_entries\": 15018,\n        \"child_entries\": 15018,\n        \"all_parent_child_entries_checked\": true,\n        \"sha_type_mode_checked\": true,\n        \"changed_leaf_paths\": [\n          \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/research-plan.json\",\n          \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-through-allocation-and-signed-gap-2026-10-09.json\",\n          \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-through-allocation-and-signed-gap-2026-10-09.md\",\n          \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/status.md\"\n        ],\n        \"changed_tree_paths\": [\n          \"research\",\n          \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro\",\n          \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input\",\n          \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output\"\n        ],\n        \"outside_own_leaves\": 0,\n        \"deletions\": 0,\n        \"only_expected_own_paths_and_necessary_ancestors\": true\n      },\n      \"readbacks\": [\n        {\n          \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/research-plan.json\",\n          \"expected_blob\": \"17efa27b5b75b89c8fc0211d4c5db15b70b1887f\",\n          \"returned_blob\": \"17efa27b5b75b89c8fc0211d4c5db15b70b1887f\",\n          \"expected_bytes\": 500315,\n          \"expected_sha256\": \"b7c49764534dca4afa5ed54484490cb4d8fdf09ee054ca9abf92e4ba076634a8\",\n          \"exact_content\": true,\n          \"exact_blob\": true,\n          \"method\": \"fetch_file immutable receipt commit, full UTF8 exact against packed local body\"\n        },\n        {\n          \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-through-allocation-and-signed-gap-2026-10-09.json\",\n          \"expected_blob\": \"bbda9d9270893c4596edfcc6bdd885f962b3fc46\",\n          \"returned_blob\": \"bbda9d9270893c4596edfcc6bdd885f962b3fc46\",\n          \"expected_bytes\": 28656,\n          \"expected_sha256\": \"bbdd8434c5655f8d2495be3e5c6f8ae50e06c282e52a678e11d54b6a48a0a7aa\",\n          \"exact_content\": true,\n          \"exact_blob\": true,\n          \"method\": \"fetch_file immutable receipt commit, full UTF8 exact against packed local body\"\n        },\n        {\n          \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-through-allocation-and-signed-gap-2026-10-09.md\",\n          \"expected_blob\": \"c91c83190672dac9d6266a16dd7c890ef1d6f4f2\",\n          \"returned_blob\": \"c91c83190672dac9d6266a16dd7c890ef1d6f4f2\",\n          \"expected_bytes\": 14533,\n          \"expected_sha256\": \"5292d2f51ac672358f04c02521292d7082fdc37b410484908d94737e0276301c\",\n          \"exact_content\": true,\n          \"exact_blob\": true,\n          \"method\": \"fetch_file immutable receipt commit, full UTF8 exact against packed local body\"\n        },\n        {\n          \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/status.md\",\n          \"expected_blob\": \"0d302b3c37ae9263dd9faba0e6594afbec4c4768\",\n          \"returned_blob\": \"0d302b3c37ae9263dd9faba0e6594afbec4c4768\",\n          \"expected_bytes\": 154182,\n          \"expected_sha256\": \"1aee3c3b9623c7a90848b56bb7af01a2fbf957571ed1798379d21ac1b2a2885e\",\n          \"exact_content\": true,\n          \"exact_blob\": true,\n          \"method\": \"fetch_file immutable receipt commit, full UTF8 exact against packed local body\"\n        }\n      ],\n      \"own_zero_repack\": {\n        \"file\": \"p50-post-receipt-zero.json\",\n        \"files\": 0,\n        \"new\": 0\n      },\n      \"refresh_history\": [],\n      \"semantic_boundary\": \"Actual completed receipt publication and exact whole-body/blob/full tree scope; no future/self-verification was prefilled and no mathematical theorem is certified by byte checks.\"\n    },\n    \"zero_pack_after_receipt\": []\n  },\n  \"AGENTS\": {\n    \"git_blob\": \"a25aef365903faa0f4faed1f8b6255385620b25d\",\n    \"reading_scope\": \"Root complete997B/30LF in P47; unchanged blob verified on the fresh P51 root. No AGENTS2 body read.\",\n    \"uses_uv\": true,\n    \"only_own_canonical_changes_authorized\": true\n  },\n  \"new_peer_semantic_reads\": {\n    \"LH\": {\n      \"file\": \"p51-peer333-minimal-source-hit-lift.md\",\n      \"repository_path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/minimal-source-hit-lift-of-the-original-late-chi.md\",\n      \"commit\": \"08753d5a57d1e92311360a254564a8b954fa8340\",\n      \"identity\": {\n        \"bytes\": 19570,\n        \"LF\": 209,\n        \"CR_bytes\": 0,\n        \"sha256\": \"7f5aa4cad7514247a639e9a115b52d815f6116ecf4bdfe5e6b74196db0f8e0b2\",\n        \"git_blob\": \"a82ad117c5d20a3dd7e4aaff9365257bf3a0803e\"\n      },\n      \"root_actual_LF\": [\n        [\n          1,\n          110\n        ],\n        [\n          111,\n          209\n        ]\n      ],\n      \"complete\": true,\n      \"untruncated\": true,\n      \"role\": \"New complete readonly intake at an immutable commit; not an FPC/PRJ theorem premise, not a new own review vote.\"\n    },\n    \"LH-review\": {\n      \"file\": \"p51-peer333-minimal-source-hit-lift-review.md\",\n      \"repository_path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-minimal-source-hit-lift-of-the-original-late-chi.md\",\n      \"commit\": \"08753d5a57d1e92311360a254564a8b954fa8340\",\n      \"identity\": {\n        \"bytes\": 13131,\n        \"LF\": 83,\n        \"CR_bytes\": 0,\n        \"sha256\": \"223bef74362fefc7bc02c81c5b911936c15eaf7d3ad009018fddff90da1434d7\",\n        \"git_blob\": \"268a4775f35d1b76b5d43fd26186b14bd72ecd79\"\n      },\n      \"root_actual_LF\": [\n        [\n          1,\n          83\n        ]\n      ],\n      \"complete\": true,\n      \"untruncated\": true,\n      \"role\": \"New complete readonly intake at an immutable commit; not an FPC/PRJ theorem premise, not a new own review vote.\"\n    }\n  },\n  \"peer_intake_conclusion\": \"Peer333 LH lifts the full original masked chi fee to a normalized minimal-source-hit auxiliary kernel, pays its no-hit part by ell, and leaves the minimal hit part, including the same late-clock mask, unpaid. Its ordered partner resummation keeps both orders and source factors. This whole-chi object differs from our post-source/no-through SAG/PRJ fee. LH and its peer review are fully read readonly intake, not an FPC/PRJ input or an additional own vote. P50 SIE and B43 readings remain at their earlier recorded depth; CR bounded-range initial-side work creates no new adopted theorem.\",\n  \"current_review_status\": \"Final complete P51 nonauthor PASS received. Root personally read all final MD397, JSON1633 and delivery472 in complete untruncated ranges; exact binding/role guards are recorded separately before adoption. Reviewer personally read the complete prefinal JSON and all final status/identity deltas; that actor-specific scope is preserved rather than rewritten as a full final JSON reread.\",\n  \"postfreeze_boundary\": \"P52 aggregate colour density and connection-excess localization are outside the four P51 targets. Their new author drafts, preliminary statements and upcoming independent review are not P51 premises or adopted claims. Root bounded-sector/CR exploration is also excluded.\",\n  \"original_obligations\": {\n    \"O1\": \"open\",\n    \"O2\": \"open\",\n    \"O3\": \"open\",\n    \"O4\": \"open\",\n    \"O5\": \"open\"\n  },\n  \"program_scope\": \"Strict JSON, exact bytes/source identities and unchanged canonical inventory only. Analytic proof/read scopes are separate; no mathematical program.\"\n}\n",
+      "live_scratch_dependency": false,
+      "reading_boundary": "Exact historical record. Semantic reading and authorship remain attributed, no new vote. Earlier preparation is preserved, not reclassified as a final full-batch verdict."
+    },
+    "p51-review-fpc-preparation.md": {
+      "original_file": "p51-review-fpc-preparation.md",
+      "original_identity": {
+        "bytes": 16739,
+        "LF": 187,
+        "CR_bytes": 0,
+        "sha256": "b4b03d73d45c6a42a7f1b63b68d5a04c1fce0da0877f6977393b4ca663b2589a",
+        "git_blob": "26c146637933ec93877a95fb003888ea5d5bba3b"
+      },
+      "raw_text": "# P51 first-pair preparation: complete FPC reading and independent analysis\n\nCreated 2026-10-09T14:02:59.415605+00:00. Reviewer: `/root/p42_nonauthor_review`. Unit Ising 3.3.1. Scratch reviewer record only.\n\n## Status and scope\n\nThe two frozen FPC targets have been personally read in full and independently checked in the 25 groups below. No concrete mathematical blocker has been found in this first pair as written. This is a first-pair preparation record, not a final P51 batch verdict or adoption vote. B's second pair has not been formally delivered at the time this record is written and has not been opened. The final P51 review must freshly cover all four frozen targets. No P49 or P50 vote is reused.\n\nThe reviewer has supplied no candidate mathematics or mathematical repair and has not changed any author, canonical, peer, old review or remote file. Root/A are FPC authors; B's finite-calibration messages are author-side checks. Their reads and computations are not counted as mine. O1–O5 remain OPEN.\n\n## Exact subjects and personal new reading\n\n- `/workspace/scratch/f437ce306642/p51-first-source-path-colour-retention.md` — 33679 bytes / 440 raw LF / 0 CR; SHA256 `bc381dbd3fa42addd84a305a2c5bbbacea33fb25be682badcf0ae3f8e40e0240`; Git blob `d16a943dd1635362e1e7177829627fd30b10fa9b`. Personal complete new ranges: 1-150, 151-300, 301-440.\n\n- `/workspace/scratch/f437ce306642/p51-first-source-path-colour-retention.json` — 38551 bytes / 626 raw LF / 0 CR; SHA256 `4646190f80cef946ae3c13159e82d6abd472b75d37c0186d3295f3c9afa94905`; Git blob `2b58b64acdfafa02efc21fd47971455fc2dc8917`. Personal complete new ranges: 1-210, 211-420, 421-626.\n\nBoth complete displays were untruncated. The complete ledger was strictly parsed, rejecting duplicate keys and nonfinite constants. Its manuscript binding, all 12 declared source identities and the extra SFT canonical-copy identity matched local bytes. These are metadata checks, not mathematical proof.\n\n## Independent analytic checks\n\n### FPC-R01: Original experiment, masks and parameter family\n\nScope: FPC1-3; sections 1 and 10.\n\nThe independent generating pair and ordered joint target pair remain the two original G-weighted priors. All statements keep the same ordinary P, proper N1 comparison, common L, nu<=T, strict original E_R and old logarithmic L. The exponent 1-theta is positive under the stated theta range. The candidate constructs no delta-to-zero family and does not remove hypotheses used in other lower claims.\n\n### FPC-R02: Actual queried counts and unchanged filtration\n\nScope: FPC1-3; SG1-7.\n\nBoth colours retain every genuine queried integer count and the residual sources S and S2 on H=G minus F. Conditional factorial magnitudes given their parities are source independent, so exposing those past magnitudes does not change the old likelihood, next query or heavy bit. Returning to parity-prefix sums is legitimate only for the displayed scores, whose fixed-prefix dependence uses those parities.\n\n### FPC-R03: The same source-bearing SFT fee\n\nScope: FPC4; GN/SFT event scope.\n\nE_S is the original disconnection intersect exterior-through intersect no complete crossing component avoiding B=S triangle X. The vacuum b0 and the complete exterior/four-kernel marginal are kept. Far puts both targets and their balls outside C_k and hence outside S,S2; no postquery graph or reset conditional exterior is substituted.\n\n### FPC-R04: First-current paths from finite component parity\n\nScope: FPC5.\n\nOn disconnection in widehat n+b0, the two target components of widehat n itself are distinct. Every such finite first-current component has even B count. The x component contains x and not y, with x outside S, so it has an odd positive number of S vertices; the same holds for y. Thus the claimed two disjoint input first-current paths follow, with no bound on their length.\n\n### FPC-R05: Input-first measurable path and copy selection\n\nScope: After FPC5; FPC8.\n\nThe shortest simple x-to-S path is chosen from the input first current with a fixed tie order, ending at its first S vertex; one input-first copy is then chosen uniformly on each physical path edge. This finite selection kernel is retained in both directions. It is never optimized after output allocation or after seeing a favourable original answer. The dummy extension lies outside the charged event.\n\n### FPC-R06: Supplementary source and exact total-current density\n\nScope: FPC6-7.\n\nAdding an independent prefix-local X current gives partial N=S. Given N, feasibility of B=S triangle X is exactly target connection, because each N component has even S boundary and toggling X changes only the two target components. The source-independent feasible-copy count and partition products give dLaw_(B,X)=(s/(s-prime*g))*1_connection*dLaw_(S,0), hence c=s-prime*g/s in (0,1]. This is a connection-conditioned law, not the unconditioned original remaining pair.\n\n### FPC-R07: Homogeneous output cycle law and special feasibility\n\nScope: FPC8-9.\n\nBecause output first boundary is S=partial N, output second copies form the homogeneous binary cycle space. All-first is a legal output. Pinning the selected path to first is therefore feasible: S triangle partial Gamma=partial(N minus Gamma). This justification is specific to the present source assignment and does not assert feasibility for arbitrary requested first sources.\n\n### FPC-R08: Exact retention rank with isolated vertices kept\n\nScope: FPC8-9.\n\nOn the union W of complete relevant total-current components, the pinning subspace is Z1(W minus Gamma). Its codimension is d=b1(W)-b1(W minus Gamma), giving survival 2^-d. Vertex sets and isolated vertices are retained in both ranks. Query endpoints and their total-current components are included even when the physical query count is zero. Finiteness is for the needed pair components, not an augmented four-current union.\n\n### FPC-R09: Physical heavy parity gives precisely 0, one half, or one\n\nScope: FPC10.\n\nAfter retention, original-first parity on the physical query is total query parity xor the sum of second-copy query bits. This is one linear functional on the remaining cycle space. A nonzero functional is balanced; a zero functional either agrees with the required bit or is impossible. These cases give vartheta=1/2,1,0 and the joint factor psi=2^-d*vartheta, including N_e=0.\n\n### FPC-R10: Joint heavy success versus conditioning on heavy\n\nScope: FPC10 and its explanation.\n\nJoint success cannot exceed retention. A later conditional probability on a balanced fixed-N heavy bit can instead have ratio 0,1,2 relative to unconditional retention; this does not identify that bit probability with p*, the actual original Ising answer probability. Positive original p* does not eliminate the vartheta=0 class after pinning.\n\n### FPC-R11: Whole auxiliary prefix scores\n\nScope: FPC11-12.\n\na_path is the entire auxiliary input, vacuum, supplementary-current and path-kernel expectation of 1_E_S*psi, hence 0<=a_path<=a_S<=1. A general nonnegative f stays inside this expectation. The candidate heavy event is part of the allocation calculation, not an observed original NS answer or a compensator applied to a future event.\n\n### FPC-R12: Reverse input kernel and true second colour\n\nScope: FPC13-14.\n\nStart with the genuine P_H^S tensor P_H^S2 remaining pair; add distinct vacua m0 and b0. On total connection, reverse-allocate the input B copies and then choose the same input path. Conditional on N, input and output allocations can be independent. Fubini of these nonnegative copy kernels with the exact total density gives c*a_f=E_original[1_heavy*j_f]. The actual n2 is never replaced by b0 or m0; its unused conditional integral is one, while its source and queried counts remain genuine.\n\n### FPC-R13: Retained copies really imply original x in K\n\nScope: FPC15.\n\nThe event Gamma subset I1 puts every physical edge of that input-selected path into actual remaining first current n1. Its endpoint is in S, whose queried-odd genealogy attaches to an original root. Appending all actual queried counts restores the original currents; their two generating roots belong to the same complete K. Thus j_1<=1_{x in K}. An auxiliary source hit without the retained first path would not justify this domination.\n\n### FPC-R14: The p* factor in actual answered completion\n\nScope: FPC16; OC10-11.\n\nAt supported positive disagreement, h=1_selected*(L*v/p*)*1_heavy. Applying OC11 only to a whole predictable score and then FPC14 gives H_Far(c*a_f)=E sum h Far p* j_f and H_Far(a_f)=E sum h Far (p*/c)j_f. The p* is needed in both expressions; L*v is never inserted directly inside an original future K test.\n\n### FPC-R15: Original ordered target-point budget\n\nScope: FPC17; SP8 and section 7.\n\nFor a fixed original complete K, zero extension after vertex deletion and GKS give G0(x,y)*1_{x or y in K}<=G0(x,y)-G_(G minus K)(x,y). The original ordered target prior is independent of the generating currents. Summing with that prior and using SP8 therefore gives P_full(x or y in K)<=delta. No single-site w/W prior or independent x,y replacement is used.\n\n### FPC-R16: Paid bounded subfee and exact asymptotic scope\n\nScope: FPC18; CGN4-5.\n\nUse p*<=1 and j_1<=1_{x in K} in the actual h representation, then apply the original full-sample pathwise cap sum h<=Lambda before averaging the target-hit event. This proves H_Far(c*a_path)<=Lambda*delta=delta^(1-theta)=o(1). It needs no IP-H and no neighbourhood-volume factor, but retains c and only controls the bounded retention score. It gives no positive capture or unweighted R^S bound.\n\n### FPC-R17: Every source and Gaussian factor in the prefix coefficient\n\nScope: FPC19; SG3/7.\n\nCombining SG3 with v=t*|det|/(N*N-prime) and zeta_(F+e)=zeta_F/d yields W4*G0*t^(n+1)*zeta_(F+e)^2*L*(s2/s-prime)*|det|, with the genuine selected/Far mask. The reverse identity contributes s/(s-prime*g), leaving correlation coefficient G0*s*s2/((s-prime)^2*g). Both target orders, all generating marks, L, actual S2 and the critical cylinder meaning of zeta remain.\n\n### FPC-R18: Zero joint support and positive-support inverse score\n\nScope: FPC20-22.\n\nThe zero class vartheta=0 contributes a_S,0 and is not divided or discarded. On positive support f_inv=2^d/vartheta gives psi*f_inv=1, so a_S=a_S,0+a_finv exactly. The resulting unweighted R^S is the zero-support fee plus E sum h Far (p*/c)j_finv. The inverse stays inside the input-dependent reverse path kernel; it is not a prefix constant.\n\n### FPC-R19: Inverse-score integrability does not become a small bound\n\nScope: FPC21-22; section 10.\n\nAt each supported prefix, a_finv<=1 after the whole auxiliary integral. The nonnegative reverse identity gives finite true-heavy integrals, and Tonelli with E sum h<=3 gives the completed identity without any expected rank or path-length assumption. The reverse score may remain unbounded on x in K; neither its support there nor the bounded-score cap proves either FPC22 term small. Zero heavy mass is handled before products with extended integrals.\n\n### FPC-R20: Rank-one loss inventory and no claimed NS debit\n\nScope: FPC23.\n\nDeleting one copy reduces cycle rank by 0 or 1. The telescoping geometric inventory for 1-2^-d follows from those rank increments. Copy-cycle flips preserve N, H and source normalizers and may avoid the physical query. Restoring the factor 2^d only restores the finite allocation count. No covariance decrement or source-mismatch identity per auxiliary pin has been asserted, and the input path dependence stays in the kernel.\n\n### FPC-R21: Finite double-rail count and survival\n\nScope: FPC24.\n\nThe finite graph has 2m+4 vertices and 4m+3 copies, so cycle dimension is 2m. The two physical rail bits at each level agree; r1=1 and each pair of free rung bits gives r_(j+1)=r_j xor u_j xor v_j. A left source reaches a target exactly when all m updates preserve r=1, giving 2^-m. Removing the top path leaves cycle dimension m and agrees with the rank formula. These are analytic parity checks, not numerical enumeration.\n\n### FPC-R22: Finite factorial weight and calibration boundary\n\nScope: Section 9.\n\nThe input rails have total count 2m+2 and unit factorials; the m double rungs plus final single rung have total count 2m+1 and factorial denominator 2^m. Their unnormalized product is beta^(4m+3)*2^-m. Cancelling that factor by an inverse-retention factor leaves source normalizers and original coefficients untouched. The example is only a finite colour-inference calibration, with no claim of critical cubic/Gaussian retained mass.\n\n### FPC-R23: Critical allocation first, global events afterwards\n\nScope: Section 10; SG section 3; RI section 5; KS.\n\nFor every fixed finite prefix/source tuple, finite-source parity tilts preserve pair-component finiteness. Countable complete target records plus a fixed cylinder test pass the finite total-law equality to an equality of critical measures. Componentwise finite feasible-copy kernels then define the conditional allocations. The independent b0 and actual n2 are sampled in this already constructed coupling before evaluating nonlocal E_S or K. Bare cylinder convergence is not used for those global events, and no union-of-four finiteness is needed.\n\n### FPC-R24: Completed sums and full Gaussian order of limits\n\nScope: Section 10.\n\nThe same actual stopping rule completes almost surely. Nonnegative whole scores bounded by one and sum h<=xi suffice for completed sums. For fixed real R, P_marks*xi=W4*g_G(a triangle b triangle X)<=W4 and w_R in l1 bound every full four-mark tail while retaining the same kernels and strict masks. No cutoff-dependent experiment is rerun. The positive-deficit limit is taken only after the actual critical coupling, completion and full fixed-R sums.\n\n### FPC-R25: Empty sources, repetitions, bridges and infeasible sectors\n\nScope: Section 10; FPC9-10,20.\n\nThe original strict test removes target diagonals and Far removes target/genealogy coincidences. If S is empty, input first source X forces target connection and the disconnection score is zero. Repeated generating roots have no charged nominal trace. Common nonseparating bridge answers have no disagreement and target-separating answers are not read. Infeasible reverse classes are not normalized, and zero-disagreement scores are set before p* is used. No arbitrary supported source tuple is silently dropped.\n\n## Actual source reading and inherited scope\n\nThe new source-body displays in this P51 first-pair review cover five files and 659 distinct LF in total: SG 1–170; OC 49–140; SP 1–165 and 228–278; CGN 26–143; RI 184–246. All were untruncated. None is falsely described as a fresh whole-file read. Exact local identities and my source-by-source reused scopes are in the companion JSON.\n\nI retain my personally complete SFT/P49, SBA/P50, GN/P46, KS/P49, QP/P47 and earlier complete SG/OC/SP/CGN/RI reads at the exact scopes recorded there. Author fresh ranges remain author testimony, not reviewer reads. Source metadata inspection is separate from source semantic use. No fresh primary-paper or peer body read occurred in this step; the SG/KS and SP ancestry is used at its previously declared fixed-source, finite-deletion and complete-K scope. There is no whole-paper or new peer adoption claim.\n\n## Remaining obligations and support boundary\n\nThe paid result is only H_Far(c*a_path) <= Lambda*delta. Neither the zero-joint-support term nor the positive-support inverse-rank/heavy/connection term in FPC22 is proved small. There is no lower retention or capture fraction, no uniform lower c, and no positive original mass claim for the rail calibration. The old logarithmic radius and original four-mark law stay fixed. The result does not bound the whole R^S, J0, I_R or original TV/KL, and it does not remove hypotheses of unrelated lower claims.\n\nO1 normalization; O2 unique all-real-mesh field and full mixed moments; O3 final-field non-Gaussianity; O4 full OS/Euclidean/clustering; and O5 smooth separated hierarchy and conformal covariance are all OPEN.\n\n## Frozen history, remote attribution and next action\n\nThe three P49 final reviewer files and three P50 final reviewer files were rehashed unchanged; their exact identities are retained in the companion record. P49 remote publication and receipt, and root's report that P50 final files were fully read, are root-reported provenance. I performed no fresh remote audit or publication action. FPC's historical pending statements stay unchanged.\n\nAwait the formally frozen second manuscript and ledger. After their own complete new reading and independent checks, issue a separate final four-target P51 review with final identities. This first-pair record itself supplies no advance whole-batch PASS.\n",
+      "live_scratch_dependency": false,
+      "reading_boundary": "Exact historical record. Semantic reading and authorship remain attributed, no new vote. Earlier preparation is preserved, not reclassified as a final full-batch verdict."
+    },
+    "p51-review-fpc-preparation.json": {
+      "original_file": "p51-review-fpc-preparation.json",
+      "original_identity": {
+        "bytes": 36981,
+        "LF": 674,
+        "CR_bytes": 0,
+        "sha256": "263b51bbb2721dbb304299c0409f9e5b610b9aabbdf4371fc3c51b10e4dd7044",
+        "git_blob": "408e0bedd92a2544c5a2394fb14fb88cdfb02fce"
+      },
+      "raw_text": "{\n  \"schema\": \"ising-3.3.1.nonauthor-first-pair-preparation.v1\",\n  \"status\": \"first_pair_read_and_analysis_complete_batch_pending_second_pair\",\n  \"created_utc\": \"2026-10-09T14:02:59.415605+00:00\",\n  \"unit\": \"Ising 3.3.1\",\n  \"batch\": \"P51\",\n  \"reviewer\": \"/root/p42_nonauthor_review\",\n  \"final_batch_verdict\": null,\n  \"independent_adoption_vote_issued\": false,\n  \"planned_batch_subject_count\": 4,\n  \"formally_received_subject_count\": 2,\n  \"subjects\": [\n    {\n      \"subject\": \"FPC_MD\",\n      \"identity\": {\n        \"path\": \"/workspace/scratch/f437ce306642/p51-first-source-path-colour-retention.md\",\n        \"bytes\": 33679,\n        \"raw_LF\": 440,\n        \"CR_bytes\": 0,\n        \"sha256\": \"bc381dbd3fa42addd84a305a2c5bbbacea33fb25be682badcf0ae3f8e40e0240\",\n        \"git_blob_sha1\": \"d16a943dd1635362e1e7177829627fd30b10fa9b\"\n      },\n      \"complete_fresh_personal_read_ranges\": [\n        [\n          1,\n          150\n        ],\n        [\n          151,\n          300\n        ],\n        [\n          301,\n          440\n        ]\n      ],\n      \"fully_read\": true\n    },\n    {\n      \"subject\": \"FPC_LEDGER\",\n      \"identity\": {\n        \"path\": \"/workspace/scratch/f437ce306642/p51-first-source-path-colour-retention.json\",\n        \"bytes\": 38551,\n        \"raw_LF\": 626,\n        \"CR_bytes\": 0,\n        \"sha256\": \"4646190f80cef946ae3c13159e82d6abd472b75d37c0186d3295f3c9afa94905\",\n        \"git_blob_sha1\": \"2b58b64acdfafa02efc21fd47971455fc2dc8917\"\n      },\n      \"complete_fresh_personal_read_ranges\": [\n        [\n          1,\n          210\n        ],\n        [\n          211,\n          420\n        ],\n        [\n          421,\n          626\n        ]\n      ],\n      \"fully_read\": true,\n      \"strictly_parsed\": true\n    }\n  ],\n  \"both_received_subjects_completely_freshly_read\": true,\n  \"second_pair_formally_received\": false,\n  \"unfrozen_second_pair_opened\": false,\n  \"reviewer_contributed_candidate\": false,\n  \"reviewer_contributed_mathematical_repair\": false,\n  \"old_review_vote_reused\": false,\n  \"mathematical_author_side\": [\n    \"/root\",\n    \"/root/p42_active_response\",\n    \"/root/p42_signed_bridge\"\n  ],\n  \"analytic_check_group_count\": 25,\n  \"analytic_checks\": [\n    {\n      \"id\": \"FPC-R01\",\n      \"topic\": \"Original experiment, masks and parameter family\",\n      \"scope\": \"FPC1-3; sections 1 and 10\",\n      \"independent_check\": \"The independent generating pair and ordered joint target pair remain the two original G-weighted priors. All statements keep the same ordinary P, proper N1 comparison, common L, nu<=T, strict original E_R and old logarithmic L. The exponent 1-theta is positive under the stated theta range. The candidate constructs no delta-to-zero family and does not remove hypotheses used in other lower claims.\",\n      \"result\": \"checked_no_blocker_in_this_frozen_scope\"\n    },\n    {\n      \"id\": \"FPC-R02\",\n      \"topic\": \"Actual queried counts and unchanged filtration\",\n      \"scope\": \"FPC1-3; SG1-7\",\n      \"independent_check\": \"Both colours retain every genuine queried integer count and the residual sources S and S2 on H=G minus F. Conditional factorial magnitudes given their parities are source independent, so exposing those past magnitudes does not change the old likelihood, next query or heavy bit. Returning to parity-prefix sums is legitimate only for the displayed scores, whose fixed-prefix dependence uses those parities.\",\n      \"result\": \"checked_no_blocker_in_this_frozen_scope\"\n    },\n    {\n      \"id\": \"FPC-R03\",\n      \"topic\": \"The same source-bearing SFT fee\",\n      \"scope\": \"FPC4; GN/SFT event scope\",\n      \"independent_check\": \"E_S is the original disconnection intersect exterior-through intersect no complete crossing component avoiding B=S triangle X. The vacuum b0 and the complete exterior/four-kernel marginal are kept. Far puts both targets and their balls outside C_k and hence outside S,S2; no postquery graph or reset conditional exterior is substituted.\",\n      \"result\": \"checked_no_blocker_in_this_frozen_scope\"\n    },\n    {\n      \"id\": \"FPC-R04\",\n      \"topic\": \"First-current paths from finite component parity\",\n      \"scope\": \"FPC5\",\n      \"independent_check\": \"On disconnection in widehat n+b0, the two target components of widehat n itself are distinct. Every such finite first-current component has even B count. The x component contains x and not y, with x outside S, so it has an odd positive number of S vertices; the same holds for y. Thus the claimed two disjoint input first-current paths follow, with no bound on their length.\",\n      \"result\": \"checked_no_blocker_in_this_frozen_scope\"\n    },\n    {\n      \"id\": \"FPC-R05\",\n      \"topic\": \"Input-first measurable path and copy selection\",\n      \"scope\": \"After FPC5; FPC8\",\n      \"independent_check\": \"The shortest simple x-to-S path is chosen from the input first current with a fixed tie order, ending at its first S vertex; one input-first copy is then chosen uniformly on each physical path edge. This finite selection kernel is retained in both directions. It is never optimized after output allocation or after seeing a favourable original answer. The dummy extension lies outside the charged event.\",\n      \"result\": \"checked_no_blocker_in_this_frozen_scope\"\n    },\n    {\n      \"id\": \"FPC-R06\",\n      \"topic\": \"Supplementary source and exact total-current density\",\n      \"scope\": \"FPC6-7\",\n      \"independent_check\": \"Adding an independent prefix-local X current gives partial N=S. Given N, feasibility of B=S triangle X is exactly target connection, because each N component has even S boundary and toggling X changes only the two target components. The source-independent feasible-copy count and partition products give dLaw_(B,X)=(s/(s-prime*g))*1_connection*dLaw_(S,0), hence c=s-prime*g/s in (0,1]. This is a connection-conditioned law, not the unconditioned original remaining pair.\",\n      \"result\": \"checked_no_blocker_in_this_frozen_scope\"\n    },\n    {\n      \"id\": \"FPC-R07\",\n      \"topic\": \"Homogeneous output cycle law and special feasibility\",\n      \"scope\": \"FPC8-9\",\n      \"independent_check\": \"Because output first boundary is S=partial N, output second copies form the homogeneous binary cycle space. All-first is a legal output. Pinning the selected path to first is therefore feasible: S triangle partial Gamma=partial(N minus Gamma). This justification is specific to the present source assignment and does not assert feasibility for arbitrary requested first sources.\",\n      \"result\": \"checked_no_blocker_in_this_frozen_scope\"\n    },\n    {\n      \"id\": \"FPC-R08\",\n      \"topic\": \"Exact retention rank with isolated vertices kept\",\n      \"scope\": \"FPC8-9\",\n      \"independent_check\": \"On the union W of complete relevant total-current components, the pinning subspace is Z1(W minus Gamma). Its codimension is d=b1(W)-b1(W minus Gamma), giving survival 2^-d. Vertex sets and isolated vertices are retained in both ranks. Query endpoints and their total-current components are included even when the physical query count is zero. Finiteness is for the needed pair components, not an augmented four-current union.\",\n      \"result\": \"checked_no_blocker_in_this_frozen_scope\"\n    },\n    {\n      \"id\": \"FPC-R09\",\n      \"topic\": \"Physical heavy parity gives precisely 0, one half, or one\",\n      \"scope\": \"FPC10\",\n      \"independent_check\": \"After retention, original-first parity on the physical query is total query parity xor the sum of second-copy query bits. This is one linear functional on the remaining cycle space. A nonzero functional is balanced; a zero functional either agrees with the required bit or is impossible. These cases give vartheta=1/2,1,0 and the joint factor psi=2^-d*vartheta, including N_e=0.\",\n      \"result\": \"checked_no_blocker_in_this_frozen_scope\"\n    },\n    {\n      \"id\": \"FPC-R10\",\n      \"topic\": \"Joint heavy success versus conditioning on heavy\",\n      \"scope\": \"FPC10 and its explanation\",\n      \"independent_check\": \"Joint success cannot exceed retention. A later conditional probability on a balanced fixed-N heavy bit can instead have ratio 0,1,2 relative to unconditional retention; this does not identify that bit probability with p*, the actual original Ising answer probability. Positive original p* does not eliminate the vartheta=0 class after pinning.\",\n      \"result\": \"checked_no_blocker_in_this_frozen_scope\"\n    },\n    {\n      \"id\": \"FPC-R11\",\n      \"topic\": \"Whole auxiliary prefix scores\",\n      \"scope\": \"FPC11-12\",\n      \"independent_check\": \"a_path is the entire auxiliary input, vacuum, supplementary-current and path-kernel expectation of 1_E_S*psi, hence 0<=a_path<=a_S<=1. A general nonnegative f stays inside this expectation. The candidate heavy event is part of the allocation calculation, not an observed original NS answer or a compensator applied to a future event.\",\n      \"result\": \"checked_no_blocker_in_this_frozen_scope\"\n    },\n    {\n      \"id\": \"FPC-R12\",\n      \"topic\": \"Reverse input kernel and true second colour\",\n      \"scope\": \"FPC13-14\",\n      \"independent_check\": \"Start with the genuine P_H^S tensor P_H^S2 remaining pair; add distinct vacua m0 and b0. On total connection, reverse-allocate the input B copies and then choose the same input path. Conditional on N, input and output allocations can be independent. Fubini of these nonnegative copy kernels with the exact total density gives c*a_f=E_original[1_heavy*j_f]. The actual n2 is never replaced by b0 or m0; its unused conditional integral is one, while its source and queried counts remain genuine.\",\n      \"result\": \"checked_no_blocker_in_this_frozen_scope\"\n    },\n    {\n      \"id\": \"FPC-R13\",\n      \"topic\": \"Retained copies really imply original x in K\",\n      \"scope\": \"FPC15\",\n      \"independent_check\": \"The event Gamma subset I1 puts every physical edge of that input-selected path into actual remaining first current n1. Its endpoint is in S, whose queried-odd genealogy attaches to an original root. Appending all actual queried counts restores the original currents; their two generating roots belong to the same complete K. Thus j_1<=1_{x in K}. An auxiliary source hit without the retained first path would not justify this domination.\",\n      \"result\": \"checked_no_blocker_in_this_frozen_scope\"\n    },\n    {\n      \"id\": \"FPC-R14\",\n      \"topic\": \"The p* factor in actual answered completion\",\n      \"scope\": \"FPC16; OC10-11\",\n      \"independent_check\": \"At supported positive disagreement, h=1_selected*(L*v/p*)*1_heavy. Applying OC11 only to a whole predictable score and then FPC14 gives H_Far(c*a_f)=E sum h Far p* j_f and H_Far(a_f)=E sum h Far (p*/c)j_f. The p* is needed in both expressions; L*v is never inserted directly inside an original future K test.\",\n      \"result\": \"checked_no_blocker_in_this_frozen_scope\"\n    },\n    {\n      \"id\": \"FPC-R15\",\n      \"topic\": \"Original ordered target-point budget\",\n      \"scope\": \"FPC17; SP8 and section 7\",\n      \"independent_check\": \"For a fixed original complete K, zero extension after vertex deletion and GKS give G0(x,y)*1_{x or y in K}<=G0(x,y)-G_(G minus K)(x,y). The original ordered target prior is independent of the generating currents. Summing with that prior and using SP8 therefore gives P_full(x or y in K)<=delta. No single-site w/W prior or independent x,y replacement is used.\",\n      \"result\": \"checked_no_blocker_in_this_frozen_scope\"\n    },\n    {\n      \"id\": \"FPC-R16\",\n      \"topic\": \"Paid bounded subfee and exact asymptotic scope\",\n      \"scope\": \"FPC18; CGN4-5\",\n      \"independent_check\": \"Use p*<=1 and j_1<=1_{x in K} in the actual h representation, then apply the original full-sample pathwise cap sum h<=Lambda before averaging the target-hit event. This proves H_Far(c*a_path)<=Lambda*delta=delta^(1-theta)=o(1). It needs no IP-H and no neighbourhood-volume factor, but retains c and only controls the bounded retention score. It gives no positive capture or unweighted R^S bound.\",\n      \"result\": \"checked_no_blocker_in_this_frozen_scope\"\n    },\n    {\n      \"id\": \"FPC-R17\",\n      \"topic\": \"Every source and Gaussian factor in the prefix coefficient\",\n      \"scope\": \"FPC19; SG3/7\",\n      \"independent_check\": \"Combining SG3 with v=t*|det|/(N*N-prime) and zeta_(F+e)=zeta_F/d yields W4*G0*t^(n+1)*zeta_(F+e)^2*L*(s2/s-prime)*|det|, with the genuine selected/Far mask. The reverse identity contributes s/(s-prime*g), leaving correlation coefficient G0*s*s2/((s-prime)^2*g). Both target orders, all generating marks, L, actual S2 and the critical cylinder meaning of zeta remain.\",\n      \"result\": \"checked_no_blocker_in_this_frozen_scope\"\n    },\n    {\n      \"id\": \"FPC-R18\",\n      \"topic\": \"Zero joint support and positive-support inverse score\",\n      \"scope\": \"FPC20-22\",\n      \"independent_check\": \"The zero class vartheta=0 contributes a_S,0 and is not divided or discarded. On positive support f_inv=2^d/vartheta gives psi*f_inv=1, so a_S=a_S,0+a_finv exactly. The resulting unweighted R^S is the zero-support fee plus E sum h Far (p*/c)j_finv. The inverse stays inside the input-dependent reverse path kernel; it is not a prefix constant.\",\n      \"result\": \"checked_no_blocker_in_this_frozen_scope\"\n    },\n    {\n      \"id\": \"FPC-R19\",\n      \"topic\": \"Inverse-score integrability does not become a small bound\",\n      \"scope\": \"FPC21-22; section 10\",\n      \"independent_check\": \"At each supported prefix, a_finv<=1 after the whole auxiliary integral. The nonnegative reverse identity gives finite true-heavy integrals, and Tonelli with E sum h<=3 gives the completed identity without any expected rank or path-length assumption. The reverse score may remain unbounded on x in K; neither its support there nor the bounded-score cap proves either FPC22 term small. Zero heavy mass is handled before products with extended integrals.\",\n      \"result\": \"checked_no_blocker_in_this_frozen_scope\"\n    },\n    {\n      \"id\": \"FPC-R20\",\n      \"topic\": \"Rank-one loss inventory and no claimed NS debit\",\n      \"scope\": \"FPC23\",\n      \"independent_check\": \"Deleting one copy reduces cycle rank by 0 or 1. The telescoping geometric inventory for 1-2^-d follows from those rank increments. Copy-cycle flips preserve N, H and source normalizers and may avoid the physical query. Restoring the factor 2^d only restores the finite allocation count. No covariance decrement or source-mismatch identity per auxiliary pin has been asserted, and the input path dependence stays in the kernel.\",\n      \"result\": \"checked_no_blocker_in_this_frozen_scope\"\n    },\n    {\n      \"id\": \"FPC-R21\",\n      \"topic\": \"Finite double-rail count and survival\",\n      \"scope\": \"FPC24\",\n      \"independent_check\": \"The finite graph has 2m+4 vertices and 4m+3 copies, so cycle dimension is 2m. The two physical rail bits at each level agree; r1=1 and each pair of free rung bits gives r_(j+1)=r_j xor u_j xor v_j. A left source reaches a target exactly when all m updates preserve r=1, giving 2^-m. Removing the top path leaves cycle dimension m and agrees with the rank formula. These are analytic parity checks, not numerical enumeration.\",\n      \"result\": \"checked_no_blocker_in_this_frozen_scope\"\n    },\n    {\n      \"id\": \"FPC-R22\",\n      \"topic\": \"Finite factorial weight and calibration boundary\",\n      \"scope\": \"Section 9\",\n      \"independent_check\": \"The input rails have total count 2m+2 and unit factorials; the m double rungs plus final single rung have total count 2m+1 and factorial denominator 2^m. Their unnormalized product is beta^(4m+3)*2^-m. Cancelling that factor by an inverse-retention factor leaves source normalizers and original coefficients untouched. The example is only a finite colour-inference calibration, with no claim of critical cubic/Gaussian retained mass.\",\n      \"result\": \"checked_no_blocker_in_this_frozen_scope\"\n    },\n    {\n      \"id\": \"FPC-R23\",\n      \"topic\": \"Critical allocation first, global events afterwards\",\n      \"scope\": \"Section 10; SG section 3; RI section 5; KS\",\n      \"independent_check\": \"For every fixed finite prefix/source tuple, finite-source parity tilts preserve pair-component finiteness. Countable complete target records plus a fixed cylinder test pass the finite total-law equality to an equality of critical measures. Componentwise finite feasible-copy kernels then define the conditional allocations. The independent b0 and actual n2 are sampled in this already constructed coupling before evaluating nonlocal E_S or K. Bare cylinder convergence is not used for those global events, and no union-of-four finiteness is needed.\",\n      \"result\": \"checked_no_blocker_in_this_frozen_scope\"\n    },\n    {\n      \"id\": \"FPC-R24\",\n      \"topic\": \"Completed sums and full Gaussian order of limits\",\n      \"scope\": \"Section 10\",\n      \"independent_check\": \"The same actual stopping rule completes almost surely. Nonnegative whole scores bounded by one and sum h<=xi suffice for completed sums. For fixed real R, P_marks*xi=W4*g_G(a triangle b triangle X)<=W4 and w_R in l1 bound every full four-mark tail while retaining the same kernels and strict masks. No cutoff-dependent experiment is rerun. The positive-deficit limit is taken only after the actual critical coupling, completion and full fixed-R sums.\",\n      \"result\": \"checked_no_blocker_in_this_frozen_scope\"\n    },\n    {\n      \"id\": \"FPC-R25\",\n      \"topic\": \"Empty sources, repetitions, bridges and infeasible sectors\",\n      \"scope\": \"Section 10; FPC9-10,20\",\n      \"independent_check\": \"The original strict test removes target diagonals and Far removes target/genealogy coincidences. If S is empty, input first source X forces target connection and the disconnection score is zero. Repeated generating roots have no charged nominal trace. Common nonseparating bridge answers have no disagreement and target-separating answers are not read. Infeasible reverse classes are not normalized, and zero-disagreement scores are set before p* is used. No arbitrary supported source tuple is silently dropped.\",\n      \"result\": \"checked_no_blocker_in_this_frozen_scope\"\n    }\n  ],\n  \"mathematical_blockers_found_in_first_pair\": [],\n  \"mathematical_repairs_supplied\": [],\n  \"personal_source_reading\": [\n    {\n      \"source_id\": \"SG\",\n      \"identity\": {\n        \"path\": \"/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-source-hit-genealogy-and-prefix-cost.md\",\n        \"bytes\": 23624,\n        \"raw_LF\": 326,\n        \"CR_bytes\": 0,\n        \"sha256\": \"0ff716549343c585956bed5b0035483c454b472e42e08cda125fee1a51adf7d1\",\n        \"git_blob_sha1\": \"590a3900de59e1e2682b98e6918afaaf5648c1ff\"\n      },\n      \"fresh_P51_personal_body_ranges\": [\n        [\n          1,\n          170\n        ]\n      ],\n      \"fresh_P51_full_body\": false,\n      \"my_reused_scope\": \"Personal complete P48 LF1-170,171-326; fresh selected P49 LF1-170. Reuse of my own reading, not any old vote.\",\n      \"author_reading_not_counted_as_mine\": true,\n      \"used_role\": \"Published own direct input: real source genealogy, full prefix mass, query kernels and critical fixed-source component construction.\",\n      \"declared_used_scope\": [\n        \"SG1-7\",\n        \"SG9 feasible-copy argument\",\n        \"SG section 3 LF132-136\"\n      ],\n      \"scope_exclusion\": \"The unpaid SG amplified source-hit estimate is not assumed paid.\"\n    },\n    {\n      \"source_id\": \"OC\",\n      \"identity\": {\n        \"path\": \"/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-original-completion-energy-audit.md\",\n        \"bytes\": 16855,\n        \"raw_LF\": 245,\n        \"CR_bytes\": 0,\n        \"sha256\": \"e365c67dcc2ae7a7300d78b09122a8e4a8ffd68db2948c72299356fda8bf4a2e\",\n        \"git_blob_sha1\": \"79f2f14400cfec18b23600f6f494dfbbf6b2b015\"\n      },\n      \"fresh_P51_personal_body_ranges\": [\n        [\n          49,\n          140\n        ]\n      ],\n      \"fresh_P51_full_body\": false,\n      \"my_reused_scope\": \"Personal complete P42 LF1-245; selected P48/P49 LF49-140. No other participant reading counted.\",\n      \"author_reading_not_counted_as_mine\": true,\n      \"used_role\": \"Published own exact true-answer completion.\",\n      \"declared_used_scope\": [\n        \"OC6-13, especially OC10-11\"\n      ],\n      \"scope_exclusion\": \"OC14 initial Lp estimate is not used for FPC18.\"\n    },\n    {\n      \"source_id\": \"SP\",\n      \"identity\": {\n        \"path\": \"/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/single-stop-prediction-budget.md\",\n        \"bytes\": 19713,\n        \"raw_LF\": 278,\n        \"CR_bytes\": 0,\n        \"sha256\": \"b9022b9495f303ae29723f05b786a289a2e71f83c9c8601c136f0eef0bc9c0d9\",\n        \"git_blob_sha1\": \"53f06f1a5b5438ac2f6aaa1c2048e9e0642ecbb5\"\n      },\n      \"fresh_P51_personal_body_ranges\": [\n        [\n          1,\n          165\n        ],\n        [\n          228,\n          278\n        ]\n      ],\n      \"fresh_P51_full_body\": false,\n      \"my_reused_scope\": \"Personal complete P42 LF1-278; selected P49 LF1-90,91-165. The present fresh ranges cover SP8 and section 7.\",\n      \"author_reading_not_counted_as_mine\": true,\n      \"used_role\": \"Published own exact original complete-K deficit identity and fixed-R full-Gaussian passage.\",\n      \"declared_used_scope\": [\n        \"SP8 LF99-104\",\n        \"SP section 7 LF260-268\",\n        \"Zero-extension/GKS point-hit consequence reconstructed\"\n      ],\n      \"scope_exclusion\": \"Nonlinear-to-positive-linear prediction comparisons and cone capture are not used.\"\n    },\n    {\n      \"source_id\": \"CGN\",\n      \"identity\": {\n        \"path\": \"/workspace/scratch/f437ce306642/p47-capped-original-target-neighbourhood.md\",\n        \"bytes\": 14861,\n        \"raw_LF\": 193,\n        \"CR_bytes\": 0,\n        \"sha256\": \"e1f9319f2c4d8fa8f5e7308321b36ae65b14b46610bf06b21c197a08acfb35a9\",\n        \"git_blob_sha1\": \"4e6934acc869258f221bc9c9e3b3313378217c04\"\n      },\n      \"fresh_P51_personal_body_ranges\": [\n        [\n          26,\n          143\n        ]\n      ],\n      \"fresh_P51_full_body\": false,\n      \"my_reused_scope\": \"Personal complete P47 and fresh complete P50 LF1-100,101-193, plus selected P50 LF26-143. Its old vote is not a P51 vote.\",\n      \"author_reading_not_counted_as_mine\": true,\n      \"used_role\": \"Exact P47 frozen source bytes, reported published by root; original full-current cap.\",\n      \"declared_used_scope\": [\n        \"CGN3-5, especially pointwise cap pulled back before multiplying full K\",\n        \"Original parameter context\"\n      ],\n      \"scope_exclusion\": \"No peer CD14 terminal-record formula is used for the full K event; no new CD read or independent vote is claimed.\"\n    },\n    {\n      \"source_id\": \"RI\",\n      \"identity\": {\n        \"path\": \"/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-original-current-reinsertion.md\",\n        \"bytes\": 18117,\n        \"raw_LF\": 246,\n        \"CR_bytes\": 0,\n        \"sha256\": \"6b9c5a01793dea85b579abd4b7a9ddb7dc2100d85c9723dbbd847d5e0035d44a\",\n        \"git_blob_sha1\": \"325ed098f4a826fdc8781f794325f5224ea56b4d\"\n      },\n      \"fresh_P51_personal_body_ranges\": [\n        [\n          184,\n          246\n        ]\n      ],\n      \"fresh_P51_full_body\": false,\n      \"my_reused_scope\": \"Personal fresh complete P50 LF1-125,126-246. Only the present listed section is freshly reopened in P51.\",\n      \"author_reading_not_counted_as_mine\": true,\n      \"used_role\": \"Published own fixed-prefix allocation-measure passage and scope comparison.\",\n      \"declared_used_scope\": [\n        \"RI section 5 LF238-242 for complete finite-root TV/cylinder-to-measure passage\"\n      ],\n      \"scope_exclusion\": \"No RI global extra current, first mismatch stopping, matching correction or unpaid upward-variation bound is imported.\"\n    },\n    {\n      \"source_id\": \"SFT\",\n      \"identity\": {\n        \"path\": \"/workspace/scratch/f437ce306642/p49-original-source-free-through-budget.md\",\n        \"bytes\": 18473,\n        \"raw_LF\": 263,\n        \"CR_bytes\": 0,\n        \"sha256\": \"47a10f8865fa4bb55ac5842ca313266a1b04962fb96e4ba68efc6492bc6b9e26\",\n        \"git_blob_sha1\": \"21a5232f75e84973856b6ea90d4a3a938603b694\"\n      },\n      \"fresh_P51_personal_body_ranges\": [],\n      \"fresh_P51_full_body\": false,\n      \"my_reused_scope\": \"Personal complete P49 manuscript LF1-140,141-263; no fresh P51 body reread. Canonical copy identity only is checked against those same bytes.\",\n      \"author_reading_not_counted_as_mine\": true,\n      \"used_role\": \"Exact original remaining event, radius, exterior/four-kernel definition and original coefficient. Root now reports P49 published.\",\n      \"declared_used_scope\": [\n        \"SFT1-8 unchanged experiment and exact aS event\",\n        \"SFT14/16 source-bearing completed coefficient\",\n        \"SFT section 6 full Gaussian and boundary scope\"\n      ],\n      \"scope_exclusion\": \"The source-free comparison/payment SFT9-15 is not a premise for FPC18. Part of that material was displayed incidentally; no new source-free claim is registered.\"\n    },\n    {\n      \"source_id\": \"GN\",\n      \"identity\": {\n        \"path\": \"/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-current-event-target-balls.md\",\n        \"bytes\": 28080,\n        \"raw_LF\": 468,\n        \"CR_bytes\": 0,\n        \"sha256\": \"daa06b8ee132dd113f193e2045102ecdfdc6f9a0d6c63bc5821f76382a9e8deb\",\n        \"git_blob_sha1\": \"b25a381f08b384dc9a663890d1250539ff45ea0a\"\n      },\n      \"fresh_P51_personal_body_ranges\": [],\n      \"fresh_P51_full_body\": false,\n      \"my_reused_scope\": \"Personal complete P46 LF1-468; selected P49 LF184-342,343-432 and P48 LF50-183,270-432. No fresh P51 body display.\",\n      \"author_reading_not_counted_as_mine\": true,\n      \"used_role\": \"Published own actual untouched-ball geometry and full exterior-kernel ancestry, through SFT.\",\n      \"declared_used_scope\": [\n        \"GN original Far geometry and source support\",\n        \"GN19-23 actual full exterior marginal/four factors, retained via SFT\"\n      ],\n      \"scope_exclusion\": \"No new GN q-star estimate, polynomial-radius result or terminal prediction input is added.\"\n    },\n    {\n      \"source_id\": \"KS\",\n      \"identity\": {\n        \"path\": \"/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md\",\n        \"bytes\": 17637,\n        \"raw_LF\": 146,\n        \"CR_bytes\": 0,\n        \"sha256\": \"02442e4616a29df4418a4bb0e3f8c465c247ae44a659abf51932d4240da0e6eb\",\n        \"git_blob_sha1\": \"4a6364627a0be2342d4c55373f211c8c0470926e\"\n      },\n      \"fresh_P51_personal_body_ranges\": [],\n      \"fresh_P51_full_body\": false,\n      \"my_reused_scope\": \"Personal complete fresh P49 LF1-75,76-146 and earlier complete reads. No fresh P51 body display, new primary adoption or entire-paper review.\",\n      \"author_reading_not_counted_as_mine\": true,\n      \"used_role\": \"Declared critical-current ancestry through SG/RI; the existing construction is not reproved as a new theorem.\",\n      \"declared_used_scope\": [\n        \"Fixed finite-source and finite-deletion local/current construction through SG section 3\"\n      ],\n      \"scope_exclusion\": \"No new primary-source or whole-paper proof read, uniform size bound or multi-current-union claim.\"\n    },\n    {\n      \"source_id\": \"SBA\",\n      \"identity\": {\n        \"path\": \"/workspace/scratch/f437ce306642/p49-source-bearing-through-allocation-exploration.md\",\n        \"bytes\": 17158,\n        \"raw_LF\": 223,\n        \"CR_bytes\": 0,\n        \"sha256\": \"143e4f9e7163c30d3e0f81c0ff1f1f39550301350a335f510c7d7bb748e37140\",\n        \"git_blob_sha1\": \"38dfc8483048211fa26122000076aae68d463a25\"\n      },\n      \"fresh_P51_personal_body_ranges\": [],\n      \"fresh_P51_full_body\": false,\n      \"my_reused_scope\": \"Personal complete P50 LF1-120,121-223 as its distinct frozen target. Credit/scope is reused; FPC reconstructs its required identities. No P50 vote is reused.\",\n      \"author_reading_not_counted_as_mine\": true,\n      \"used_role\": \"Frozen 223-line supplementary-X antecedent; credit and bounded deduplication only. The FPC author ledger's review-in-progress wording is historical. My separate P50 review is now frozen and root reports having fully read it; its vote is not reused for P51.\",\n      \"declared_used_scope\": [\n        \"Credit for earlier c=s-prime*g/s and true-heavy p*/c identities\",\n        \"Scope separation from the old selected-port attachment\"\n      ],\n      \"scope_exclusion\": \"No unreviewed theorem is assumed. FPC6/14/16 are reconstructed in the new proof, and no old byte is changed.\"\n    },\n    {\n      \"source_id\": \"SBA_LEDGER\",\n      \"identity\": {\n        \"path\": \"/workspace/scratch/f437ce306642/p49-source-bearing-through-allocation-exploration.json\",\n        \"bytes\": 17605,\n        \"raw_LF\": 257,\n        \"CR_bytes\": 0,\n        \"sha256\": \"fdf1c38142e72f2156a3ab6b5b8bc3677392fe39024a0c0575428122efd58686\",\n        \"git_blob_sha1\": \"51bcc28f4d81fc63a12897b143a2f2ae03f5dba9\"\n      },\n      \"fresh_P51_personal_body_ranges\": [],\n      \"fresh_P51_full_body\": false,\n      \"my_reused_scope\": \"Personal complete P50 LF1-140,141-257 and strict JSON parse; historical role/reading record only. No fresh P51 body reread.\",\n      \"author_reading_not_counted_as_mine\": true,\n      \"used_role\": \"Exact earlier author read-scope and role record, not a mathematical premise or independent vote.\",\n      \"declared_used_scope\": [\n        \"Verify prior SG/OC/CGN/RI/GN read ranges and source attribution\"\n      ],\n      \"scope_exclusion\": \"No historical pending label is rewritten when parent later reports P50 review activity.\"\n    },\n    {\n      \"source_id\": \"SFT_LEDGER\",\n      \"identity\": {\n        \"path\": \"/workspace/scratch/f437ce306642/p49-original-source-free-through-budget.json\",\n        \"bytes\": 26647,\n        \"raw_LF\": 392,\n        \"CR_bytes\": 0,\n        \"sha256\": \"a9b720e27f753dae04aea45ac26ca63879f6c4b104f3ea863001485ae9c39bbe\",\n        \"git_blob_sha1\": \"5aac94561e03eda5a666bb71be92730333517b87\"\n      },\n      \"fresh_P51_personal_body_ranges\": [],\n      \"fresh_P51_full_body\": false,\n      \"my_reused_scope\": \"Personal complete P49 LF1-196,197-392 and strict parse; inherited historical record only, not a new mathematical premise.\",\n      \"author_reading_not_counted_as_mine\": true,\n      \"used_role\": \"Inherited original SFT source/author-scope record, not an additional theorem premise.\",\n      \"declared_used_scope\": [\n        \"Historical source/author identity\"\n      ],\n      \"scope_exclusion\": \"No new independent review vote.\"\n    },\n    {\n      \"source_id\": \"QP\",\n      \"identity\": {\n        \"path\": \"/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-gaussian-query-root-source-hit-resummation.md\",\n        \"bytes\": 24253,\n        \"raw_LF\": 301,\n        \"CR_bytes\": 0,\n        \"sha256\": \"102084434ad18d1595cecf78be54c543500bdbd3a9aa9b58e89131540696e622\",\n        \"git_blob_sha1\": \"b7b8275f14a27592db61d4ab9756834444fbb947\"\n      },\n      \"fresh_P51_personal_body_ranges\": [],\n      \"fresh_P51_full_body\": false,\n      \"my_reused_scope\": \"Personal complete P47 LF1-151,152-301; no fresh P51 display. Used only for bounded affine-cycle mechanism credit, not its resummation theorem.\",\n      \"author_reading_not_counted_as_mine\": true,\n      \"used_role\": \"Bounded own-file deduplication for existing affine cycle-space mechanism; not a new proof premise.\",\n      \"declared_used_scope\": [\n        \"Credit: feasible incidence classes are affine translates of the same cycle space\"\n      ],\n      \"scope_exclusion\": \"QP whole resummation and its pending/then-published review are not silently newly adopted.\"\n    }\n  ],\n  \"fresh_source_body_unique_LF\": 659,\n  \"source_identity_checks\": {\n    \"unique_declared_sources\": 12,\n    \"extra_canonical_SFT_copy\": 1,\n    \"author_manuscript_binding\": 1,\n    \"all_matching\": true,\n    \"not_mathematical_proof\": true\n  },\n  \"strict_JSON_parse\": {\n    \"duplicate_keys_rejected\": true,\n    \"nonfinite_constants_rejected\": true,\n    \"complete_ledger_read_not_inferred_from_parse\": true\n  },\n  \"source_scope_boundary\": \"Fresh author reading does not count as my reading. Complete earlier personal semantic scopes are reused only as sources; old votes are never reused. No fresh primary or peer semantic read and no whole-paper review in this step.\",\n  \"preserved_old_final_review_files\": [\n    {\n      \"path\": \"/workspace/scratch/f437ce306642/p49-nonauthor-review.md\",\n      \"bytes\": 40479,\n      \"raw_LF\": 403,\n      \"CR_bytes\": 0,\n      \"sha256\": \"2843f09b1cbd204e48814c1e1fefebec993e915b671ee4f06331e72bba6d98bf\",\n      \"git_blob_sha1\": \"ba2ed694153ee0d05437515d1978abbcf06fe839\"\n    },\n    {\n      \"path\": \"/workspace/scratch/f437ce306642/p49-nonauthor-review.json\",\n      \"bytes\": 92810,\n      \"raw_LF\": 1586,\n      \"CR_bytes\": 0,\n      \"sha256\": \"0c240f73991b45b79009afaddd09bda128234cafb31e9baebde9f6363ed80019\",\n      \"git_blob_sha1\": \"92414730d0d0b2509caae8340ea62eea1c21435f\"\n    },\n    {\n      \"path\": \"/workspace/scratch/f437ce306642/p49-nonauthor-final-review-identities.json\",\n      \"bytes\": 22238,\n      \"raw_LF\": 527,\n      \"CR_bytes\": 0,\n      \"sha256\": \"3cc4a790eaa4dd225e7078c8c3ff9e9d19ea620f86481ae424045d637bc6fe75\",\n      \"git_blob_sha1\": \"fd063b9e9d52b916e134c338068640e47b93083a\"\n    },\n    {\n      \"path\": \"/workspace/scratch/f437ce306642/p50-nonauthor-review.md\",\n      \"bytes\": 41133,\n      \"raw_LF\": 346,\n      \"CR_bytes\": 0,\n      \"sha256\": \"62eb5250cfc6ecac388fc8756d59f893f7fd9c54cc2a162034a27ea50af21a89\",\n      \"git_blob_sha1\": \"96d182ceef7d7fdc9c266c3e3096f4160b044377\"\n    },\n    {\n      \"path\": \"/workspace/scratch/f437ce306642/p50-nonauthor-review.json\",\n      \"bytes\": 76850,\n      \"raw_LF\": 1439,\n      \"CR_bytes\": 0,\n      \"sha256\": \"b16016416d7e15f0a5d37b5e0a2f236d4629ec636255e8118306b15ada3fed86\",\n      \"git_blob_sha1\": \"1d577a67eb6f0705ee21243d65b26681d733bab9\"\n    },\n    {\n      \"path\": \"/workspace/scratch/f437ce306642/p50-nonauthor-final-review-identities.json\",\n      \"bytes\": 21976,\n      \"raw_LF\": 523,\n      \"CR_bytes\": 0,\n      \"sha256\": \"75d522029fb11d225f8a0cb1e60c5c5f068526fc58f1e403784a636553d69a35\",\n      \"git_blob_sha1\": \"e288e84abc87b70e80ff3df3dabeee779ec12963\"\n    }\n  ],\n  \"all_six_old_final_review_files_rechecked_unchanged\": true,\n  \"root_reported_remote_provenance\": {\n    \"personal_fresh_remote_audit\": false,\n    \"P49_content\": \"858d631248beab3d95d620b7bd8f63a357fa3aaa\",\n    \"P49_receipt\": \"1a44e7cb07fd52bd2a182731f8d1e244a7c3cda9\",\n    \"P49_receipt_verification_time\": \"2026-10-09T13:41:20Z\",\n    \"P49_own_tree\": \"4599085cf71ac1068c51fbf48c4471ab5a03330a\",\n    \"P50\": \"Root reports personal complete readback of the P50 frozen final review and four author targets; preparing adoption. Not a remote publication asserted by this preparation.\"\n  },\n  \"original_obligations\": {\n    \"O1\": \"OPEN\",\n    \"O2\": \"OPEN\",\n    \"O3\": \"OPEN\",\n    \"O4\": \"OPEN\",\n    \"O5\": \"OPEN\"\n  },\n  \"excluded_claims\": [\n    \"Uniform positive retention or lower c\",\n    \"Averaged original critical mass from finite rail calibration\",\n    \"Small zero-support fee\",\n    \"Small inverse-colour/heavy/connection weighted remainder\",\n    \"Unweighted source-bearing R^S payment\",\n    \"Whole J0, I_R or TV/KL payment\",\n    \"Removal of hypotheses in unrelated lower claims\",\n    \"A whole-batch P51 verdict before four targets are frozen and fully reviewed\"\n  ],\n  \"review_MD_identity\": {\n    \"path\": \"/workspace/scratch/f437ce306642/p51-review-fpc-preparation.md\",\n    \"bytes\": 16739,\n    \"raw_LF\": 187,\n    \"CR_bytes\": 0,\n    \"sha256\": \"b4b03d73d45c6a42a7f1b63b68d5a04c1fce0da0877f6977393b4ca663b2589a\",\n    \"git_blob_sha1\": \"26c146637933ec93877a95fb003888ea5d5bba3b\"\n  },\n  \"this_JSON_self_hash\": \"Not embedded; external delivery metadata supplies identity.\",\n  \"readback_status\": \"The complete saved MD LF1-187 and JSON LF1-230,231-440,441-643 were personally reread without truncation. Subsequent changes only clarify historical SBA status and record this readback/finalization; those changed fields are separately read. This remains first-pair preparation, not a final P51 batch verdict.\",\n  \"new_writes_only\": [\n    \"/workspace/scratch/f437ce306642/p51-review-fpc-preparation.md\",\n    \"/workspace/scratch/f437ce306642/p51-review-fpc-preparation.json\"\n  ],\n  \"canonical_peer_author_old_review_remote_mutated\": false,\n  \"preparation_finalized_utc\": \"2026-10-09T14:03:53.974031+00:00\",\n  \"reviewer_saved_file_readback\": {\n    \"MD_complete_ranges\": [\n      [\n        1,\n        187\n      ]\n    ],\n    \"JSON_prefinal_complete_ranges\": [\n      [\n        1,\n        230\n      ],\n      [\n        231,\n        440\n      ],\n      [\n        441,\n        643\n      ]\n    ],\n    \"prefinal_JSON_sha256\": \"a73c8c6139c8d64b487715ee57a8bd178424d40067bd5f8a4f97a19be49b2e70\",\n    \"no_mathematical_change_after_complete_readback\": true,\n    \"changed_after_readback_fields\": [\n      \"personal_source_reading.SBA.used_role\",\n      \"readback_status\",\n      \"preparation_finalized_utc\",\n      \"reviewer_saved_file_readback\"\n    ]\n  }\n}\n",
+      "live_scratch_dependency": false,
+      "reading_boundary": "Exact historical record. Semantic reading and authorship remain attributed, no new vote. Earlier preparation is preserved, not reclassified as a final full-batch verdict."
+    },
+    "p51-peer333-minimal-source-hit-lift.md": {
+      "original_file": "p51-peer333-minimal-source-hit-lift.md",
+      "original_identity": {
+        "bytes": 19570,
+        "LF": 209,
+        "CR_bytes": 0,
+        "sha256": "7f5aa4cad7514247a639e9a115b52d815f6116ecf4bdfe5e6b74196db0f8e0b2",
+        "git_blob": "a82ad117c5d20a3dd7e4aaff9365257bf3a0803e"
+      },
+      "raw_text": "# A finite minimal source-hit lift of the original late chi mean\n\nIsing 3.3.3. LH-v1, sole new proof author `/root/new_unit_intake`. Original research objective OPEN. Author candidate, not yet independently reviewed. Root assigned the late-source-hit problem and received scope/progress reports; root supplied no formula, construction or proof step. This manuscript begins after the separately frozen old-source preparation. It does not change TDI or any other frozen object.\n\n## 1. Result, inherited mechanism and remaining question\n\nThe original SSW20 quantity is the late part of the same completed-record chi mean. P47 instead positively resums a smaller no-through subcost, and its source-hit majorant may be infinite even at fixed scale. Merely putting chi into SG18 is already allowed by that old theorem and is not the result claimed here.\n\nWe keep that same chi, original ordered Gaussian priors, proper observation, answered mismatch weight and original completion. At each prefix, the signed current identity is first used to determine how much mass can be assigned to the no-source-hit sector by a bounded auxiliary thinning. The maximal possible assignment leaves an explicit minimal source-hit remainder. This remainder is finite, is represented by P47's same two query-root single-current partner mixtures with an additional bounded cancellation coefficient, and differs from the original chi mean by at most the already paid ordinary loss. The minimization is only over the explicitly stated auxiliary domination class, not over all couplings or arbitrary completions.\n\nThis gives a finite positive source-hit interface for the exact SSW20 mean, with all source denominators preserved. It does **not** show that its late remainder vanishes. On a query whose selected endpoint belongs to the first nominal source, the no-hit sector is exactly absent wherever its exterior weight is nonzero. Thus the result does not turn source hits into rare events. No new scale sequence, H assumption, uniform deleted-domain mixing or prescribed growing clock is used.\n\n## 2. Original law and the unchanged objective\n\nWork first on a finite connected free zero-field ferromagnetic graph with positive common coupling beta, then on the actual critical nearest-neighbor cubic graph by the fixed-prefix limits below. Write g_J(B)=E_J sigma_B and G_J(x,y)=g_J(x symmetric-difference y), with zero for an infeasible source. At a fixed real Gaussian scale R let M_w=sum_z w_z sigma_z and keep\n\\[\nw_z=e^{-|z|_2^2/(2R^2)},\\quad V=\\sum_{a,b}w_aw_bG_G(a,b),\\quad\n\\pi(a,b)=w_aw_bG_G(a,b)/V,\\quad\n\\delta_R=(3V^2-E M_w^4)/(2V^2).\n\\tag{LH1}\n\\]\nFor a finite graph the sums run over its vertices. The original generating experiment mu draws its ordered pair with pi and independent currents with sources (a symmetric-difference b, empty). It follows the original deterministic nominal NS rule to ordinary completion tau. Independently draw the ordered target pair (x,y) with the same pi. Write P=mu times pi, X=x symmetric-difference y and G0=G_G(x,y). All physical labels are retained when their parity sources cancel.\n\nThe proper pre-separation observation is the old nu<=T. The initial density is xi=g_G(a symmetric-difference b symmetric-difference X)/(G_G(a,b)G0)=R0. At supported prefixes the old common density starts at L0=1_A xi, satisfies L<=1_A min(xi,R_k), and decreases by Lnext=L min(1,q/p) on the actual original answer. It is frozen after nu. Put bar-h_k=1_{k<nu}(L_k-L_{k+1}). An original-heavy mismatch answer is followed by the original continuation through tau. The full completed record is not replaced by either shifted currents or an auxiliary sample.\n\nFor any predictable 0<=gamma_k<=1, including the already stipulated retained test and a deterministic late-index restriction, define\n\\[\n I_R(\\gamma)=E_P\\sum_k\\bar h_k\\gamma_k\\chi_k,\n\\qquad 0\\le I_R(\\gamma)\\le E_P(1_A\\xi)\\le3.\n\\tag{LH2}\n\\]\nHere chi is exactly CE5/SSW18. At the actual prefix H=G minus F, S=S1 and S2 are the two residual nominal sources, s=g_H(S), s'=g_H(S symmetric-difference X), and\n\\[\n R_k=\\frac{s'}{G_0s},\\qquad\n \\chi_k=1-\\frac{s\\,g_H(X)}{s'}\n =P_H^{S\\triangle X,\\varnothing}(x\\not\\leftrightarrow y)\\in[0,1].\n\\tag{LH3}\n\\]\nThe auxiliary probability in LH3 is predictable. Its second source is vacuum; the actual original and proper-shifted residual second source is S2. All ratios are formed only on supported k<nu. The complete-record measure in LH2 is OC's actual answered measure. Only because the entire factor gamma chi is predictable may OC11 replace its answered decrement by L TV(p,q) when computing this scalar mean.\n\n## 3. Signed root mass and a sharp bounded-thinning problem\n\nFix an actual nonbridge query e={u,v}. Put D=H minus e, E={u,v}, t=tanh(beta), d=1+t g_D(E), and\n\\[\n a_0=g_D(S),\\quad a_1=g_D(S\\triangle E),\\quad\n b_0=g_D(S\\triangle X),\\quad b_1=g_D(S\\triangle E\\triangle X),\n\\quad N=a_0+ta_1=ds,\\quad N'=b_0+tb_1=ds'.\n\\tag{LH4}\n\\]\nThe physical endpoints u and v are distinct. Nonbridge deletion preserves deterministic components, so E and X are each feasible on D before T. Their symmetric difference is feasible too. Set Haux=g_D(E symmetric-difference X)>0, and draw the genuine two-current auxiliary law A=P_D^{E symmetric-difference X,empty}. In its total positive support let Ku,Kv be the complete physical root components, U=Ku union Kv, and Duv={u not connected to v}. Define\n\\[\n F(\\omega)=1_{\\mathcal D_{uv}}g_{D\\setminus U}(S\\setminus U)^2,\n \\quad \\epsilon(\\omega)=(-1)^{|S\\cap K_u|},\n \\quad F_0=F1_{S\\cap U=\\varnothing},\\quad F_1=F-F_0,\n\\quad M_i=E_{\\mathbb A}F_i,\\quad m=|E_{\\mathbb A}(\\epsilon F)|.\n\\tag{LH5}\n\\]\nOdd or infeasible exterior sources have correlation zero. Thus F1 equals F times 1_{|S intersect U|>=2}; an odd positive intersection contributes zero. The old exact SG11 identity and its companion are\n\\[\n \\mathfrak d=a_0b_1-a_1b_0\n   =H_{\\rm aux}E_{\\mathbb A}(\\epsilon F),\\qquad\n H_{\\rm aux}\\mathbb A(\\mathcal D_{uv})\n   =H_{\\rm aux}-g_D(E)g_D(X),\\qquad\n 0\\le m\\le M_0+M_1\\le1.\n\\tag{LH6}\n\\]\nThese are total-current identities. They do not give association or stochastic domination of supports. They retain all exterior source components. The probability space A is different from the test in LH3 and from both actual residual current laws.\n\nDefine the zero-safe coefficients\n\\[\n \\tau_0=\\begin{cases}\\min(m,M_0)/M_0,&M_0>0,\\\\0,&M_0=0,\\end{cases}\n \\qquad\n \\tau_1=\\begin{cases}(m-M_0)_+/M_1,&M_1>0,\\\\0,&M_1=0.\\end{cases}\n \\tag{LH7}\n\\]\nThen 0<=tau_i<=1 and\n\\[\n E_{\\mathbb A}(\\tau_0F_0+\\tau_1F_1)=m,\n \\qquad E_{\\mathbb A}(\\tau_1F_1)=(m-M_0)_+.\n\\tag{LH8}\n\\]\nIf M1=0, LH6 gives m<=M0, so the zero convention is consistent. If m=0 both coefficients vanish. These coefficients are deterministic functions of the marked prefix and the exact auxiliary law, not functions of a newly sampled future.\n\nThere is a precise minimization assertion. For every measurable auxiliary thinning 0<=psi<=1 satisfying E_A(psi F)=m,\n\\[\n E_{\\mathbb A}(\\psi F_1)\\ge(m-M_0)_+.\n\\tag{LH9}\n\\]\nIndeed its no-hit mass is at most M0 and its hit mass is nonnegative. The function psi=tau0 on the no-hit sector and psi=tau1 on its complement attains equality by LH8. Thus LH7 pays the largest possible no-hit mass among thinnings dominated by F dA with the required total m. This is not an optimization over arbitrary probability kernels: removing the bound psi<=1 would remove the asserted lower bound.\n\n## 4. A lift of the actual completed measure and its finite remainder\n\nIf m>0, append to each actual completed marked mismatch record at this prefix the normalized auxiliary kernel\n\\[\n K_k^{\\min}(d\\omega)=\n \\frac{\\tau_0F_0(\\omega)+\\tau_1F_1(\\omega)}{m}\n \\mathbb A(d\\omega).\n\\tag{LH10}\n\\]\nIt is a probability by LH8. If m=0, use any fixed probability kernel, for example A. In that case the minor and the answer TV vanish, and bar-h_k=0 for original-supported answers at this prefix; the choice has no effect on the lifted measure. A zero gamma or chi likewise contributes no mass. The construction is a kernel appended to the existing completed measure bar-h gamma chi P; hence its entire original completed-record marginal, including the actual mismatch answer, target order and future original continuation, is unchanged. It supplies no common realization of auxiliary currents at different indices.\n\nLet N_R(gamma) and X_R^min(gamma) be respectively the no-hit and hit masses in this lifted measure. They are nonnegative and\n\\[\n I_R(\\gamma)=N_R(\\gamma)+X_R^{\\min}(\\gamma).\n\\tag{LH11}\n\\]\nTo evaluate them put z_k=(L_k/R_k) gamma_k chi_k on supported nonbridge queries and zero elsewhere. Then 0<=z<=1. Use the exact original ordinary-loss measure of SG16,\n\\[\n d\\mathsf L_R(k,\\beta_k,x,y)\n =\\mu_k(\\beta_k)\\frac{w_xw_y}{V}\\Delta_k(x,y),\\qquad\n \\Delta_k=\\frac{t[H_{\\rm aux}-g_D(E)g_D(X)]}{d},\\qquad\n \\mathsf L_R(1)=\\ell_R\\le\\delta_R.\n\\tag{LH12}\n\\]\nThe whole ordinary run defines its mass, using the actual decrement Delta_k=G_H(x,y)-G_D(x,y) at every ordinary query; the displayed edge-restoration expression is used at the present nonbridge prefix. We may restrict its nonnegative terms to nonbridge k<nu. At the single prefix the original target cancellation pi R=(w_x w_y/V)(s'/s) and TV=t Haux m/(N N') give, before any bound, the cost (w_x w_y/V) z t Haux m/N^2. The no-hit and hit terms replace m by min(m,M0) and (m-M0)+ respectively.\n\nOn the no-hit sector, GKS after deletion gives g_out<=a0. Thus M0<=a0^2 A(Duv). Also a1>=a0 g_D(E), so N>=d a0. Consequently\n\\[\n \\frac{tH_{\\rm aux}\\min(m,M_0)}{N^2}\n \\le\\frac{tH_{\\rm aux}M_0}{N^2}\n \\le\\frac{\\Delta_k}{d}.\n \\quad\\text{Therefore}\\quad\n 0\\le N_R(\\gamma)\\le\\ell_R\\le\\delta_R,\n \\qquad\n (I_R(\\gamma)-\\delta_R)_+\\le X_R^{\\min}(\\gamma)\\le I_R(\\gamma)\\le3.\n\\tag{LH13}\n\\]\nThis is the old SG no-hit payment applied to the *clipped* no-hit mass. The new finite remainder is not obtained by claiming that P47's larger positive remainder was finite. At fixed prefix the latter uses M1, whereas this one uses tau1 M1=(m-M0)+<=M1. The actual completed lift proves global finiteness even when the old positive majorant is infinite.\n\nNonseparating bridges have common forced answers and zero disagreement; target-separating queries are not answered at T. Their contributions to LH11–13 are zero. No nonbridge determinant is assigned to them. The kernel LH10 does not condition the original future on a test-current law. A further restriction to its hit event changes the selected future distribution, as any selection may; it remains a positive submeasure of the same original completion, not an unfiltered P or proper-Q probability.\n\n## 5. Full original Gaussian resummation of the finite hit mass\n\nFor a legal original parity prefix write n_k=|O1,k|+|O2,k| and let zeta_F be the vacuum event that all edges of F have even parity. SG3 gives\n\\[\n \\mu_k(\\beta_k)=\\frac{w_aw_b}{V}t^{n_k}\\zeta_{F_k}^{\\,2}s s_2,\n \\qquad \\zeta_{F_k}=d\\zeta_{F_k+e}.\n \\tag{LH14}\n\\]\nAt criticality zeta is a finite cylinder probability, not a ratio of infinite partition functions. Define the supported ordered-target coefficient, zero before division off its indicated mask,\n\\[\n c_k^\\gamma(x,y)=1_{k<\\nu}\\gamma_k(x,y)\n            \\frac{G_0(x,y)L_k(x,y)\\chi_k(x,y)}{s'(x,y)},\n \\qquad \\widehat c_k^\\gamma=c_k^\\gamma\\tau_1.\n \\tag{LH15}\n\\]\nAll target-dependent quantities are evaluated for their displayed order. The original Gaussian prior is not changed. Substitution of LH14 into the exact hit term gives\n\\[\n X_R^{\\min}(\\gamma)=\\frac1{V^2}\\sum_{k,\\beta_k,x,y}\n w_aw_bw_xw_y t^{n_k+1}\\zeta_{F_k+e}^{\\,2}s_2\n \\widehat c_k^\\gamma(x,y)H_{\\rm aux}E_{\\mathbb A}F_1.\n\\tag{LH16}\n\\]\nEvery factor is nonnegative. Only the auxiliary four-source normalizer is removed in the following old P47 switching step. In particular s2 and G0 L chi/s' stay in LH16.\n\nUse QP14, which holds for nonnegative functions of the total integer current, including all physical target coincidences. On Duv, exactly one cross pairing of u,v with distinct targets is feasible; the parallel-copy allocation count gives coefficient one. If x=y all restricted terms vanish. If a target equals a query endpoint, the empty-boundary pairing is allowed and the other restricted pairing is zero. These are the old proved collision conventions, not a new removal of target atoms.\n\nFor the actual D define the same single-current partner probabilities as QP15,\n\\[\n F_{D,w}(q)=\\sum_z w_zG_D(q,z),\\qquad\n \\mathbb Q_{D,q}^{w}(dz,dn)=\\frac{w_zG_D(q,z)}{F_{D,w}(q)}P_D^{q\\triangle z}(dn).\n\\tag{LH17}\n\\]\nHere F>=w_q>0 and F<=sum w. Infeasible partners have zero weight. Each draw contains one single sourced current, without an added vacuum. Independently draw (X1,n1),(X2,n2) from Q_D,u and Q_D,v, and evaluate F1 from their full two-current union, with the same original S and exterior weight. Then\n\\[\n\\boxed{\n\\begin{aligned}\n X_R^{\\min}(\\gamma)=\\frac1{V^2}\\sum_{k,\\beta_k}\n &w_aw_b t^{n_k+1}\\zeta_{F_k+e}^{\\,2}s_2 F_{D,w}(u)F_{D,w}(v)\\\\\n &\\times E_{\\mathbb Q_{D,u}^{w}\\otimes\\mathbb Q_{D,v}^{w}}\n \\left[F_1\\{\\widehat c_k^\\gamma(X_1,X_2)+\\widehat c_k^\\gamma(X_2,X_1)\\}\\right].\n\\end{aligned}}\n\\tag{LH18}\n\\]\nThe second term follows by exchanging the target summation labels, not by changing the query-root order. No symmetry of gamma, A, L or the completed mark experiment is assumed; both ordered evaluations stay. The cancellation coefficient tau1 is recomputed for each original ordered target pair's prefix test, not estimated from the newly sampled pair currents. At each fixed prefix, c<=1/s and tau1<=1, so the full double target sum is finite by sum w<infinity. The outer nonnegative sums agree by Tonelli; LH11–13, not a uniform prefix bound, establish their common finiteness.\n\nLH18 is a representation of a selected completed finite measure's total mass. To retain a terminal test as well, one must attach the original-heavy answer and the original conditional continuation at the same marked prefix, or retain them in LH10. Replacing that conditional continuation by the paired auxiliary current kernel would change the law. No such replacement is part of LH18.\n\n## 6. The same late quantity, and what has actually improved\n\nNow use exactly the old retained test E_R,k and SSW's already constructed full-real horizon m_R, without changing either. Set gamma=1_E 1_{k>=m_R}. Then I_R(gamma) is the left side of SSW20, on its original completion. On any already specified family on which delta_R tends to zero, LH13 gives the equivalence\n\\[\n I_R(1_{\\mathcal E_R}1_{k\\ge m_R})\\longrightarrow0\n \\quad\\Longleftrightarrow\\quad\n X_R^{\\min}(1_{\\mathcal E_R}1_{k\\ge m_R})\\longrightarrow0.\n\\tag{LH19}\n\\]\nThis equivalence assumes no H or initial Lp condition. It proves neither side. SSW19 already pays the early part; accordingly the full same-chi mean differs from this late finite source-hit mass by at most delta_R plus the old o(1). Any separate positive bounded-response theorem still retains every one of its original assumptions. It cannot be invoked here as an unconditional lower theorem or as a native odd-spin capture statement.\n\nThe distinction from the larger P47 majorant is exact. Removing tau1 in LH18 yields the inherited SG18/P47 source-hit upper expression for the same chi mask; that expression may be infinite. The present bounded-thinning step makes the actual source-hit remainder finite and gives it the minimization meaning LH9. It does not bound tau1, inverse source factors, or the weighted paired occupation by a new small quantity. In particular it does not transfer an IIC law to the adjacent physical query roots in a graph missing e and the entire old queried set.\n\nThere is a useful exact obstruction to a naive rarity argument. If the chosen physical endpoint u belongs to S, U contains u. Hence S intersect U is nonempty, and every nonzero exterior weight has even cardinality at least two. Thus\n\\[\n u\\in S\\quad\\Longrightarrow\\quad M_0=0,\n \\quad N_R(\\gamma1_{u\\in S})=0,\n \\quad X_R^{\\min}(\\gamma1_{u\\in S})=I_R(\\gamma1_{u\\in S}).\n\\tag{LH20}\n\\]\nThis is SG15's old parity fact in the new finite lift, not a new rarity obstruction theorem. A source-hit draw can therefore be forced on the entire nonzero first-color-charged contribution. A late upper bound needs an estimate of the exact weighted intensity in LH18 (including its cancellation coefficient), or a different proved comparison of the original completed measure. Small ordinary-loss mass alone supplies none. No finite-graph example is claimed to disprove the actual critical averaged bound.\n\n## 7. Limit order, zero cases and adoption boundary\n\nThe finite identities use genuine integer-current allocation and surviving graphs, not formal infinite partition ratios. For each fixed physical prefix, the graph D is the full lattice with finitely many queried edges deleted, and all source sets are finite. SG Section 3/QP Section 4 supply the established critical construction: complete root data consist of the two finite root components and incident counts including the zero boundary; free-box probabilities converge in total variation on this countable space. Fixed exterior correlations converge and are bounded by one. Consequently M0,M1 and the signed expectation converge. The mass expressions min(m,M0) and (m-M0)+ are continuous even at zero denominators. Individual normalized kernels LH10 need no asserted convergence at a zero-mass prefix; they are defined directly in the final critical law there. At positive m the same bounded-data convergence gives their normalized finite-root kernel. This uses no uniform source/path constant.\n\nAfter construction at fixed marks and fixed prefix, restore only the Gaussian sums at fixed real R, with all full-R V, deficit, thresholds, L and gamma unchanged. Per-prefix domination by summable w_x w_y/s permits the target reindexing. Nonnegative prefix sums and the original completed bound by 1_A xi permit the full countable law and increasing time limits. There is no equality of unproved finite-volume infinite-horizon costs, no source-uniform lifetime estimate, and no threshold weak-limit interchange. For actual full-R late gamma use exactly the existing critical SSW horizon, not a newly selected scale subsequence or arbitrary faster horizon.\n\nIf a=b the original nominal run has no queries. If x=y the test chi and query cost are zero; query endpoints remain physically distinct. If S is empty at a live query chi=0; no claim that the second-color-driven query has zero total answer discrepancy is needed. If the auxiliary restricted event has zero mass, F and m vanish and all cost terms are zero. M0=0 and M1=0 are already covered in LH7. Forced bridges and the last retained crossing answer retain the original rules; nothing is continued as a proper likelihood beyond T. An optional future terminal score must remain inside the actual completed lift and is not silently moved through OC11.\n\nThe new assertion is the prefixwise bounded-thinning optimum, its exact finite completed source-hit lift and the same-chi Gaussian representation LH7–19. The underlying signed allocation, ordinary-loss payment, ordered cross pairing, Gaussian partner measures, completed record and early/late split remain SG/P47/OC/CE/SSW results. This bounded source inspection makes no repository or literature priority claim. Existing independent reviews are inputs at their recorded scopes, not votes for this manuscript. No external primary theorem was newly imported. Mathematical programs, numerical enumeration, symbolic checkers and received helpers: zero. The original non-Gaussian conformal-limit problem and its native positive-amplitude step remain OPEN.\n",
+      "live_scratch_dependency": false,
+      "reading_boundary": "Exact historical record. Semantic reading and authorship remain attributed, no new vote. Earlier preparation is preserved, not reclassified as a final full-batch verdict."
+    },
+    "p51-peer333-minimal-source-hit-lift-review.md": {
+      "original_file": "p51-peer333-minimal-source-hit-lift-review.md",
+      "original_identity": {
+        "bytes": 13131,
+        "LF": 83,
+        "CR_bytes": 0,
+        "sha256": "223bef74362fefc7bc02c81c5b911936c15eaf7d3ad009018fddff90da1434d7",
+        "git_blob": "268a4775f35d1b76b5d43fd26186b14bd72ecd79"
+      },
+      "raw_text": "# LH-v1 完整非作者审查：同一晚期 chi 的有限最小辅助命中提升\n\n2026-10-09 UTC，Ising 3.3.3，transport_review。结论 **PASS；必须修订 0**。完整读取并独立重建主稿全部209 LF、LH1–20、未编号论证与全部十项审查请求。通过的范围是指定 bounded-thinning 类的前缀最优分配、原 completed-record 的有限辅助提升，以及同一 chi 的原 Gaussian 正表示；这不是晚期费用趋零定理，也不支付 native 正幅度或原共形标度目标。\n\n作者主稿 `minimal-source-hit-lift-of-the-original-late-chi.md`，19570 B/209 LF/0 CR，SHA256 `7f5aa4cad7514247a639e9a115b52d815f6116ecf4bdfe5e6b74196db0f8e0b2`，Git blob `a82ad117c5d20a3dd7e4aaff9365257bf3a0803e`。作者21件/20 bound，freeze SHA256 `54a900af7d0f94b591aa8e6b11b217ec579d5b8718ade8923652ca58f6f19a23`，blob `0b939735b515b55de2c960f800025814f93fa7e5`。本人先行独立旧prep22件/21 bound，freeze `c8a71f25585a7aab6133c73b796741392d6b41d8698ec5dbd8d85ce5fa3b9e9f`，保持原串。两完整包逐字节验证并复制，未执行任何收到的 helper。\n\n本稿 sole new author 为 /root/new_unit_intake；root 仅问题及协调，没有新步骤。我的旧prep在候选、公式、request、贡献账接收前已冻结，未给作者证明或修补；PSE 审查先完成后才读 LH，两个新审稿包分开。本人 AR/GM/BI/MI/LM/HR 等作者与 CO/GN/PSK/PSE 等审者身份保留，NI 的 CP/HC/RM 作者等旧角色也保留，不把来源线程中同名标签当作当前代理。此票只属 LH；祖先新增票为零。\n\n## 1. 原法则与 completed 权重没有换掉\n\nLH1 保持原 full Gaussian w、V=E M_w²、delta=(3-E M_w⁴/V²)/2、生成pair pi 与独立target pi。第一 current 为 a triangle b，第二为 vacuum；名义 NS 规则仍依实际已答前缀更新两源并继续至原 tau。proper nu<=T 和 CR/retained family 的旧定义没有被重置，初值 L0=1_A xi，并未改为归一化 proper Q 初始概率。\n\n在 supported k<nu，第一实际残余源为 S、proper-shifted第一源为 S triangle X，两者第二源同为 S2。LH3 的 chi 是另附的 P_H^(S triangle X,empty) 测试不连接概率。这个测试中 vacuum 的存在不许可把实际第二源 S2 改为空；后面 LH16/18 的 s2 因子仍在。固定 chi 原样，既未改用 P47 更小的 no-through r0，也未改成另一测试图上的随机事件。\n\n由实际回答的非负损失 bar-h=1_(k<nu)(L-Lnext) 定义 I，路径求和 <=1_A xi，所以 I<=E1_A xi<=c<=3。对任意 predictable 0<=gamma<=1，gamma chi 可放入 OC11；但实际 completed measure 的密度仍是已答损失，不是 L TV。其 mismatch answer 的条件律为原重回答 (p-q)_+/TV，随后继续原 P 至 tau。新核只附加到这个已存在的、额外带 predictable gamma chi 的有限测度，因而不会声称保留一个未加 chi 权重的不同测度。原 CE 的辅助测试 currents 本身也未被声称与新 SG 辅助 currents 相同。\n\n原 ordinary completion 的最后答案仍保留；目标分离的下一删除不答；原 cap/likelihood crossing 若按旧规则读取则仍读取。不能因另一种目标记录的停止习惯改变本稿 nu 或实际未来。LH 全程未将该 completed submeasure 称作 proper Q 概率。\n\n## 2. signed root identity 与指定最小化类\n\n非桥 e 的删除不改变确定图分量，E={u,v}可行；proper T 前 x,y 在同一分量，所以 X 可行。因此 B=E triangle X 可行且 Haux=g_D(B)>0，实际原和shifted源相关同样正。若图有别的分量，其相关因子不能省掉，LH4–6均保留全 D 的源相关。重复物理槽只在 source boundary 中抵消，u,v仍为两个不同查询端点。\n\n我对照 SG9–11 的固定总整数流 allocation 重建：共同总边界 B 下第一色边界 S 与 S triangle E 的可行数相等，除其分量奇偶指示。两指示差在 u,v 连通时为零；不连通时由两root分量内 S 奇偶给正/负号。暴露完整 U=K_u union K_v 与所有 incident counts，边界counts为零，且 B 的所有物理源occurrences都在 U 中；外部是两个vacuum，从而外部可行概率是 g_(D\\U)(S\\U)²。这给 signed minor=Haux E(epsilon F)，不是电流关联不等式。\n\n当 root两块中的 S 奇偶不同，|S\\U|为奇而外部相关为零，故定义 epsilon=(-1)^|S intersect K_u| 可覆盖全部情况。S自身为偶集；F非零时 |S intersect U|为偶，所以 F1等于F乘“至少两个S命中”指标，不把恰一个命中计入正费用。这里 SG 外部vacuum平方与 CE 自己另一测试曝光后的sourceful exterior不同，未互相替换。\n\n设 M0=E F0、M1=E F1、m=|E epsilon F|。显然0<=m<=M0+M1。任何0<=psi<=1且E psi F=m的可行thinning，no-hit部分<=M0，hit部分非负，因此hit>=max(m-M0,0)。LH7在两个互斥sector取常数tau0、tau1，给总质量min(m,M0)+(m-M0)+=m，达到此下界；两常数均在[0,1]。这是精确的受 F dA 支配类最优值，不是任意lift/coupling最优值。\n\n零例全部成立：M0=0时tau0=0；M1=0时m<=M0且余量零；两者零强制m=0；m=0时两常数全零，不形成0/0。正m时psiF/m是归一化概率，允许其相对A密度大于一；thinning约束是归一化前的psi<=1，而非错误地要求整个概率核被A支配。去掉该约束后的更大优化类不在定理内。\n\n## 3. 真正完成提升、no-hit 支付与全局有限性\n\n在每个原 completed mismatch record 上附加 LH10 的归一化kernel，完整原record的边缘恰保留为bar-h gamma chi dP。系数仅依marked prefix及其准确辅助法则，不依新抽样的未来。前缀与物理标记可数，在完整current空间上逐项定义可测kernel即可；无跨k共同辅助current实现要求。m=0使minor及第一色TV为零，第二色kernel又共同，故原supported答案的L-Lnext为零；任意零成本kernel约定均无影响。\n\nno-hit与hit是新附加变量上的互斥事件，因此I=N+Xmin是实际有限测度分解，不是假定旧正majorant有限后的减法。仅为求两个总质量，它们的条件概率是prefix可预测函数，才可与gamma chi一同用OC11。若再插入终末future score，必须在原lift中保留原重回答及原条件continuation；不能通过L TV或伙伴current重新生成未来。\n\n前缀比例逐项核算如下。令r=s'/s，R=r/G0，z=(L/R)gamma chi。L<=R保证z<=1。原target pi乘L gamma chi等于 (w_xw_y/V) z(s'/s)；TV=t Haux m/(N N')、N=ds、N'=ds'给\n\n\\[\n\\pi(x,y)L\\gamma\\chi\\,\\mathrm{TV}\n=\\frac{w_xw_y}{V}\\,z\\frac{tH_{aux}m}{N^2}.\n\\]\n\n分出的两项只把m换成min(m,M0)与(m-M0)+。在no-hit上S不在U中，删除边/顶点的GKS单调性给g_out<=a0，所以M0<=a0² A(Duv)。又a1>=a0 g_D(E)，N>=d a0。因此t Haux min(m,M0)/N²<=t Haux A(Duv)/d²=Delta/d。若a0=0，M0=0直接给零，不必除a0；实际当前nonbridge支持通常已给可行正a0。\n\n对原 ordinary-loss 非负测度积分，保留z<=1、d>=1及所选prefix是原ordinary run的子集，便得N<=ell_R<=delta_R。不能把只适用于此nonbridge的restoration公式强加给wholeordinarymeasure其他项；LH12已作此区分。于是 (I-delta)+<=Xmin<=I<=3。正majorant中M1被替成(m-M0)+，因而全局有限性由实际lift/路径失质量证明，而非由旧P47正和的界证明。旧正和允许无穷与这里有限没有矛盾。\n\n非目标分离桥上原/shifted强制parity相同，条件整数magnitudes也由共同parity-kernel生成，故整个回答TV零。目标分离查询不读取。桥不套非桥minor，且无漏掉需要支付的bridge disagreement。\n\n## 4. 完整 Gaussian 的两个有序伙伴和\n\nSG3 的真实parity-prefix质量含 (w_aw_b/V)t^n zeta_F² s s2，且zeta_F=d zeta_(F+e)。结合上一式或直接从pi L TV算，hit term恰成为\n\n\\[\n\\frac{W_4}{V^2}t^{n+1}\\zeta_{F+e}^{2}s_2\n\\frac{G_0 L\\gamma\\chi}{s'}\\tau_1 H_{aux}E F_1.\n\\]\n\n这与LH15–16逐因子一致；s2与shifted分母s'并未被源平均取消，G0也未遗漏。zeta只是实际vacuum有限parity-cylinder概率，不是无限partition比值。若记录保留整数magnitudes，源无关的条件count kernel可先积分，policy及相关系数是原parity-prefix的确定函数；没有额外query选择似然。\n\nF1仅依total integer support和固定D、S，故QP14可用。固定total边界B且u,v不连接时，两个cross pairings恰一项可行，系数一而非二。x=y时源E强迫u-v连接，左项和两右项的受限事件均零；x等于u等碰撞时允许空边界pair，恰另一受限pair无质量；x=u,y=v的双抵消也成立。没有借P47原Far mask才能应用collision extension。\n\n将每一项按w_xw_y求和，G_D(u,x)、G_D(v,y)正好形成两个Q_(D,u)^w、Q_(D,v)^w的独立单current伙伴概率及两个F_(D,w)因子。它们没有附加独立vacuum，也不是CE chi测试、原剩余两色或IIC。第二pairing交换target求和标签后，系数必须是hat-c(X2,X1)，而不是另一个相同项或把query端点交换。即使chi/tau1本身由无序X决定，A、nu、gamma、L仍可依有序targets，所以保留两项是必要的。\n\ntau1是每个displayed ordered target对应的原prefix辅助期望所决定，不能由新伙伴current的实测hit估计它。G0L/s'<=1/s，chi、gamma、tau1<=1，所以每个固定prefix的双target和被summable Gaussian及固定正s控制。外层是非负sum，Tonelli成立；其最终有限性来自LH11–13，不是声称sup_prefix1/s有限。旁的未来score若要保留，应回到原completed lift或另附真实原heavy/continuation，LH18仅给总质量。\n\n## 5. critical passage、同一晚期量与未付结论\n\nSG第3节/QP第4节的既有critical合同针对每个固定finite-deletion图和固定偶源：doublevacuum在有限零count条件下定义，有源parity由有限surviving T-join tilt得到，支持只经有限边修改；root分量有限a.s.。完整root数据包含内部/incident两色整数counts和零boundary，属于可数空间。逐datum是cylinder，free-box收敛且极限总质量一，从而root-data TV收敛。该机制不提供uniform源常数，也不提供全无限current配置TV。\n\n在任一固定datum，D\\U的外部相关趋于原fixeddeletion相关且<=1；先截可数datum集，再过极限，后去截，M0、M1及signed期望均收敛。m的绝对值、min(m,M0)和正部连续，零例无需控制tau_i本身的虚假连续性。正m时归一化finite-root kernel可过极限；m=0的完整criticalkernel直接定义在零费用上，无需主张其归一化有限体积极限。没有把完整非local事件仅凭局部收敛传过去。\n\n先固定marks/prefix取得实际criticalkernel，固定real R恢复原fullGaussian和、原V/delta/thresholds，随后增加原时间sum。完整record测度由bar-h总和<=1_Axi控制；没有用未证的uniform lifetime moment或交换finite-volume无限horizon成本。原SSW m_R已先给定，仅使用gamma=1_E1_(k>=m_R)。LH19沿同一已经指定的delta_R→0家族，是I−Xmin<=delta的直接双向推论；不选择新bad subsequence，也不声称任意更快horizon。\n\n若u属于第一源S，则U一定含u，no-hit sector空；F非零又要求偶数命中，所以N=0而Xmin=I在该query class上精确相等。这是旧SG15 parity在新lift上的后果，不能解释为命中稀有。SSW已付early项，加本稿至多delta的no-hit项，仍留下exact LH18带tau1与全部source factors的晚期强度；本稿没有使它变小。现有正response定理的IP-H等假设完全保留，small ordinaryloss、finite source-hit measure或conditional mixing均不足推出native capture。\n\n## 7. 来源/执行/归属结论\n\n本人独立旧prep先冻，8旧文本共2218 LF：当时fresh1968、disjoint retained250。SG/CE/OC各自旧完整审稿未新取得/读取；本稿和本审都明确仅利用已全文读的主稿直接接口及P47完整审稿的相应重建，不虚造递归祖先PASS。本次正式审查又完整读主209 LF、request16 LF、作者history15 LF、sourceledger20 LF；旧源重新实际显示SG1–175、QP175–270、OC65–160，共367 LF，均与先行旧读重叠，不作新distinct源票。其余旧范围按prep保留。\n\n本人没有重新跑任何收到的metadata脚本，没有数学/枚举/symbolic程序、primary或GET，也没有读Forum/AGENTS2。正式审稿0 failed read、0 displayed truncation；只运行1次自写uv身份/复制/冻结metadata成功，不能计数学测试。作者旧prep3个fixedGET成功与合计3次自写metadata属于作者历史，非本审执行；本包复制既有回执而不重新获取。作者和本人旧包全部重新核身份且原样保留。\n\nGN式自然kernel、PSE以及别的后继公式均不是LH证明输入。SG本来允许generic predictable mask；signed allocation、ordinary-loss、two cross-pair Gaussian、原completed law与SSW分割均原样归属。这里的新内容确为有界辅助支配类的代数最优细化及有限exact completed lift，而不是把旧r0换成chi就申报新付款。全部请求通过，原晚期小量、native正幅度与原非高斯共形问题继续 OPEN。\n",
+      "live_scratch_dependency": false,
+      "reading_boundary": "Exact historical record. Semantic reading and authorship remain attributed, no new vote. Earlier preparation is preserved, not reclassified as a final full-batch verdict."
+    }
+  },
+  "archive_scope": "Six exact records: final delivery, root context, two frozen first-pair preparation records and two immutable peer LH intake files. Root did not newly wholly read both preparation bodies; the complete final review and exact guards were read. LH/main review are complete readonly intake, not FPC/PRJ premises or extra votes. Two raw author ledgers are in their separate wrappers. No live scratch dependency.",
+  "reassessment": "FPC pays an actual point-hit c-weighted retained-path fee and leaves the zero/inverse-kernel remainder. PRJ pays the largest common submeasure of specified actual physical measures and aligns paid/excess U/K parts within one ordinary-loss budget; the excess and nonattachment are still unpaid. Exact same-route advances, no original O3 closure.",
+  "postfreeze_work_boundary": "P52 aggregate colour density, connection-excess localization and root bounded initial-sector work are excluded from the four P51 targets and dependency graph.",
+  "challenger": "Fixed-L original-plane fine-count KL with unchanged reference/overflow/order of limits.",
+  "original_obligations": {
+    "O1": "open",
+    "O2": "open",
+    "O3": "open",
+    "O4": "open",
+    "O5": "open"
+  }
+}

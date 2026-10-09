@@ -19,7 +19,7 @@
       "id": "O3",
       "goal": "Non-Gaussianity of the specified limiting field",
       "status": "open",
-      "gap": "Same-final-field non-Gaussianity is open. SFT source-free through is paid; SBA pays only c-weighted true-original attachment while inverse c and unrecovered R^S remain. SAG identifies inverse-varpi attachment excess with a connected carrier up to one t^-2 ell error; that carrier and nonattachment remain unpaid. No positive J0/capture or entire I_ball/R_post payment, and no equivalence of these particular remainders to O3."
+      "gap": "Same-final-field non-Gaussianity is open. FPC pays only the c-weighted bounded retained-first-path subfee; its zero joint support and full inverse-score remainder remain. PRJ pays fixed-measure common parts and aligns U/K paid-plus-excess L1 within t^-2 ell, but E_K and nonattachment are unpaid. No positive J0/capture or complete I_ball/R_post payment, and no equivalence of these specific remainders with O3."
     },
     {
       "id": "O4",
@@ -5546,11 +5546,69 @@
         "work/review-p50-through-allocation-and-signed-gap.md"
       ],
       "note": "SAG1-24: on the actual finite positive-mismatch measure H with H1=J0<=3, connected-sector allocation gives c_conn=r(1-varpi_minus). The exact z=M0/abs(minor), omega=(1-z)+ algebra yields H z=N0_active<=t^-2 ell and a signed integrable comparison, without subtracting infinite full carriers. The canonical true-first-colour attachment B_attach=H(f_L varpi) pays by Lambda b_R(L). C_attach-K_conn lies in[-t^-2 ell,Lambda b_R(L)], and H[f_L abs(omega(1-varpi)-c_conn)]<=t^-2 ell, hence abs(U_RN-K_conn)<=t^-2 ell. K_conn, nonattachment and the full post-answer remainder remain unpaid."
+    },
+    {
+      "id": "ORIGINAL_NS_FIRST_SOURCE_PATH_COLOUR_RETENTION_PAYMENT",
+      "title": "Exact input-first source-path colour retention and paid original target-point subfee",
+      "status": "rechecked",
+      "targets": [
+        "O3"
+      ],
+      "requires": [
+        "ORIGINAL_NS_TARGET_BALL_CONDITIONAL_CURRENT_KERNEL",
+        "ORIGINAL_NS_FIXED_PREFIX_DOUBLE_ROOT_SOURCE_IDENTITY",
+        "ORIGINAL_NS_DISAGREEMENT_ORIGINAL_TERMINAL_COMPLETION",
+        "ORIGINAL_SINGLE_STOP_EXACT_PREDICTION_BUDGET",
+        "ORIGINAL_NS_CAPPED_CURRENT_TARGET_NEIGHBOURHOOD_ERROR",
+        "ORIGINAL_NS_KILLED_SOURCE_CRITICAL_PASSAGE",
+        "CURRENT"
+      ],
+      "proofs": [
+        "work/ns-first-source-path-colour-retention.md",
+        "work/review-p51-path-retention-and-projected-attachment.md"
+      ],
+      "note": "FPC1-24: on the original pre-answer SFT source-bearing event, choose an input-first x-to-S physical path and its input copies. Adding a prefix-local X-current gives exact total density1_Conn/c, c=s-prime*g/s. Cycle-space deletion gives joint retention/heavy factor psi=2^-d*vartheta with vartheta in{0,1/2,1}. Reverse allocation retains actual S2 and all queried counts; H_Far(c*a_path)=E sum h Far p_star*j_1<=Lambda*delta=o(1) by the original ordered target-point hit budget. The original full R^S remains its zero-joint-kernel mass plus the p_star/c weighted reverse input-dependent inverse score, both finite and unpaid. The finite rail example is a colour calibration only, not a critical averaged counterexample."
+    },
+    {
+      "id": "ORIGINAL_NS_PHYSICAL_PROJECTED_ATTACHMENT_PAYMENT",
+      "title": "Exact physical original-current attachment projection, maximal common subfee and single-budget L1 comparison",
+      "status": "rechecked",
+      "targets": [
+        "O3"
+      ],
+      "requires": [
+        "ORIGINAL_NS_SIGNED_ALLOCATION_GAP_PAYMENT",
+        "ORIGINAL_NS_POST_ANSWER_ALLOCATION_COMPLETION",
+        "ORIGINAL_NS_CAPPED_CURRENT_TARGET_NEIGHBOURHOOD_ERROR",
+        "ORIGINAL_NS_FIXED_PREFIX_DOUBLE_ROOT_SOURCE_IDENTITY",
+        "ORIGINAL_NS_DISAGREEMENT_ORIGINAL_TERMINAL_COMPLETION",
+        "ORIGINAL_NS_KILLED_SOURCE_CRITICAL_PASSAGE",
+        "CURRENT"
+      ],
+      "proofs": [
+        "work/ns-original-first-current-projected-attachment.md",
+        "work/review-p51-path-retention-and-projected-attachment.md"
+      ],
+      "note": "PRJ1-32: on the exact indexed physical original-current measure M, retaining every queried integer count and the actual second-answer/source mixture, integrate only the auxiliary test to obtain t_hit. The exact C/U/K densities are omega*t_hit/varpi, omega*(1-varpi)*t_hit/varpi, c*t_hit/varpi with zero-safe normalized test kernels. All carriers are finite<=3. Their fixed-measure maximal common submeasure min(1,d_X)M is paid by Lambda*b_R(L); excess remains. Old PAK paid C measure is included, yielding U_RN-E_C=G>=0 with G<=Lambda*b. The paid and excess U/K L1 differences together equal the full density L1 difference<=t^-2 ell, one ordinary-loss budget with no radius error. E_K and earlier nonattachment remain unpaid."
     }
   ],
-  "coverage": "P50: new complete four-subject review adopts exact SBA source allocation/original completion with c-weighted attachment paid and SAG signed allocation-gap comparison paid by one ordinary-loss budget. Unweighted source-bearing through, inverse-density connected carrier, nonattachment, full I_ball, positive J0/capture and the final field/conformal problem remain open.",
+  "coverage": "P51: new complete four-subject53-group review adopts exact FPC joint path/heavy retention with Lambda*delta point-hit subfee paid, and PRJ exact physical C/U/K projections with maximal common submeasure paid and both paid/excess U/K differences within one ordinary-loss budget. Zero/inverse-colour and projected positive excesses, nonattachment, entire I_ball, positive capture and the original field/conformal limit remain open.",
   "review_date": "2026-10-09",
   "records": [
+    {
+      "title": "FPC original-law continuation",
+      "proof": "work/ns-first-source-path-colour-retention.md",
+      "source": "input/sources/ns-first-source-path-colour-retention.json",
+      "scope": "FPC1-24: on the original pre-answer SFT source-bearing event, choose an input-first x-to-S physical path and its input copies. Adding a prefix-local X-current gives exact total density1_Conn/c, c=s-prime*g/s. Cycle-space deletion gives joint retention/heavy factor psi=2^-d*vartheta with vartheta in{0,1/2,1}. Reverse allocation retains actual S2 and all queried counts; H_Far(c*a_path)=E sum h Far p_star*j_1<=Lambda*delta=o(1) by the original ordered target-point hit budget. The original full R^S remains its zero-joint-kernel mass plus the p_star/c weighted reverse input-dependent inverse score, both finite and unpaid. The finite rail example is a colour calibration only, not a critical averaged counterexample.",
+      "evidence_status": "written derivation prepared for publication; one new complete four-subject nonauthor PASS,53 analytic groups. Root and contributors are authors; no source identity, personal reading or old vote is an extra review. Frozen pending statements retained. No P52 pre-adoption or O1-O5 closure."
+    },
+    {
+      "title": "PRJ original-law continuation",
+      "proof": "work/ns-original-first-current-projected-attachment.md",
+      "source": "input/sources/ns-original-first-current-projected-attachment.json",
+      "scope": "PRJ1-32: on the exact indexed physical original-current measure M, retaining every queried integer count and the actual second-answer/source mixture, integrate only the auxiliary test to obtain t_hit. The exact C/U/K densities are omega*t_hit/varpi, omega*(1-varpi)*t_hit/varpi, c*t_hit/varpi with zero-safe normalized test kernels. All carriers are finite<=3. Their fixed-measure maximal common submeasure min(1,d_X)M is paid by Lambda*b_R(L); excess remains. Old PAK paid C measure is included, yielding U_RN-E_C=G>=0 with G<=Lambda*b. The paid and excess U/K L1 differences together equal the full density L1 difference<=t^-2 ell, one ordinary-loss budget with no radius error. E_K and earlier nonattachment remain unpaid.",
+      "evidence_status": "written derivation prepared for publication; one new complete four-subject nonauthor PASS,53 analytic groups. Root and contributors are authors; no source identity, personal reading or old vote is an extra review. Frozen pending statements retained. No P52 pre-adoption or O1-O5 closure."
+    },
     {
       "title": "SBA original-law continuation",
       "proof": "work/ns-source-bearing-through-allocation.md",
@@ -6562,7 +6620,7 @@
   ],
   "current_route": {
     "active": "Original NS single-stop actual-active-pool positive capture in the prescribed critical Gaussian sourced-plus-vacuum experiment",
-    "next": "Continue the same actual-h stopped source-response route. Resolve the inverse c and colour-retention kernels on true original first-current completions, retaining real zero-success mass and all queried counts/S2. Project the SAG conditional attachment carrier onto the same original physical current law, seek payment of its excess above that law, and keep the one-budget signed comparison. P51 FPC/projected-attachment candidates require a separate complete review. No new hypotheses or third route; fixed-L unchanged-reference original-plane fine-count KL remains the sole challenger.",
+    "next": "Continue the same actual-h stopped source-response route. Aggregate the input-selected inverse-colour kernel onto genuine original first-current integer counts, retaining zero-kernel mass and the true heavy total-current law. Analyze the physical connection excess source coefficients and its actual low/high-connection sectors, retaining the one ordinary-loss budget and full Gaussian occupation. New P52 candidates require their own complete review; initial-side CR/SIE work remains exploratory. No new hypotheses or third route; fixed-L unchanged-reference original-plane fine-count KL remains the sole challenger.",
     "challenger": "Original-plane high-branch count entropy at fixed L, original unconditioned q, unrenormalized mu_dense and outer-volume-before-R-before-L order. P27 CB pays coarse entropy and reduces the rate to weighted within-bin KL, including all overflow. P28 SM local source conversion is common-hit only and its order-R worst-case allowance is insufficient; its product split is integrability-safe only with finite support cutoffs or paired limits. RP excludes direct half-record count-filtered positive Gram gluing but leaves fully endpoint-aggregated positivity unresolved. Do not start more graph catalogues or assume conditional reflection positivity. The original fine-count sublogarithmic rate and the distinct required physical/nonlinear or reflected positive gap remain open. P32 PI is a bounded author-scoped audit only: original-q one-site insertion leaves a singleton-normalizer and factorial allowance; it supplies no adopted fine-KL rate and is outside the GI/TP independent PASS. P37 PL is another bounded author-only attempt, archived with exact odd-path completion weights and the cubic plaquette normalizer obstruction. It has no independent-review adoption or new fine-count rate; no new route or conditional association premise is introduced.",
     "parked": "The ordinary-fold Gamma interface and its separated/all-pair/resampling refinements are preserved as available background, not a second active route. CR19 common-past loss and the complete critical-box transport remainder remain open; delta>=4 b_beta Gamma is one-sided. The global same-source A_w<=2delta_w and accepted-history entropy candidate also remain open. Generic coefficient-one group/root inverse conjectures and optional topology enumeration are not the active task. Native, augmented, collision, NS and allocation laws stay distinct. All O1/O2/O4/O5 retain their separate obligations."
   },
@@ -6681,7 +6739,8 @@
     "P47: four frozen author objects and one complete new nonauthor review,29 analytic groups; no reused vote. CD cap is lifted pathwise to full currents before a future Bad restriction. Only predictable scores use compensation; no CD14 future restriction. CGN removes IP-H only from the neighbourhood upper, not the old lower theorem. QP retains full Gaussian, two ordered c factors, G0 L r0/s-prime, s2 and g_out^2; positive prefix sums may be infinite, no J0 lower bound. IT is already existing and UI/NT unreviewed; SSW/peer334 later intake is not an additional proof premise. O1-O5 open.",
     "P48: exact PGN MD/v2 ledger and SHR MD/ledger, one new complete33-group independent review. Single-name correction preserves original v1. Classical full-space(1.7), not deleted-graph or(1.13), is the PGN input. SHR positive part follows auxiliary averaging; both ordered coefficients and source factors remain. No expanded absolute-current integrability, unproved combined radius extension, source reset, J0 lower or original O1-O5 closure.",
     "P49: exact SFT263/392 and PAK306/408, one new complete35-group nonauthor review. The source-free component comparison is classical, reconstructed and credited within CURRENT. The exact original completed carrier retains queried integer counts, actual second source and1/varpi. Equal prefix marginals do not identify futures; only a true-first-colour canonical attachment is paid. No positive attachment retention, unpaid original mean, J0 lower, polynomial-radius composition or O1-O5 closure.",
-    "P50: exact SBA223/257 and SAG429/617, one new complete41-group nonauthor review. Both actual physical currents and queried integer counts remain. SBA fixed-prefix c=s-prime*g/s and SAG post-answer c_conn are distinct. Active N0 is not all N0 on ties. Signed subtraction occurs only after integrability under actual H; unexpanded carriers may diverge. Neither inverse c nor the connected carrier is paid by identity alone. SIE and B43 are readonly intake at recorded depth; no P51 theorem or O1-O5 closure."
+    "P50: exact SBA223/257 and SAG429/617, one new complete41-group nonauthor review. Both actual physical currents and queried integer counts remain. SBA fixed-prefix c=s-prime*g/s and SAG post-answer c_conn are distinct. Active N0 is not all N0 on ties. Signed subtraction occurs only after integrability under actual H; unexpanded carriers may diverge. Neither inverse c nor the connected carrier is paid by identity alone. SIE and B43 are readonly intake at recorded depth; no P51 theorem or O1-O5 closure.",
+    "P51: exact FPC440/626 and PRJ477/704, one new complete53-group nonauthor review. All actual queried integer counts and true second currents/sources remain. FPC joint heavy survival can be zero despite p_star>0; input selection cannot be optimized on output. PRJ maximality is only for specified physical measures; inverse-varpi densities remain unbounded. The U/K paid and excess L1 differences share one ordinary-loss budget. Distinct pre/post-answer c values are never identified. LH is readonly intake, initial-side CR/SIE and P52 work are not pre-adopted. O1-O5 open."
   ],
   "recovery_manifest": "input/recovery/manifest.json",
   "schema_version": 3,
@@ -7332,8 +7391,8 @@
       "MMS"
     ]
   },
-  "continuation_report": "output/ns-through-allocation-and-signed-gap-2026-10-09.md",
-  "continuation_sources": "input/sources/p50-through-allocation-and-signed-gap.json",
-  "continuation_publication": "output/ns-through-allocation-and-signed-gap-2026-10-09.md",
-  "continuation_publication_record": "output/ns-through-allocation-and-signed-gap-2026-10-09.json"
+  "continuation_report": "output/ns-path-retention-and-projected-attachment-2026-10-09.md",
+  "continuation_sources": "input/sources/p51-path-retention-and-projected-attachment.json",
+  "continuation_publication": "output/ns-path-retention-and-projected-attachment-2026-10-09.md",
+  "continuation_publication_record": "output/ns-path-retention-and-projected-attachment-2026-10-09.json"
 }
