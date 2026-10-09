@@ -1,0 +1,779 @@
+{
+  "schema": "ising-unit-disconnection-recovery-source/v1",
+  "unit": "Ising 3.3.5",
+  "prepared_utc": "2026-10-09 15:26:50 UTC",
+  "purpose": "Durable scoped recovery checkpoint, not natural batch38 canonical publication and not a solution of the original target",
+  "branch_plan": "research/ising-3.3.5-checkpoint-20261009-1443-98b049",
+  "owned_new_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/recovery-2026-10-09-1443/",
+  "parent_snapshot": {
+    "main": "69b8293d480c7e244e7192c78c9b6473f58db18f",
+    "root": "01d18744dfb89b8b3301a86748562f5701748ac6",
+    "research": "b20becd127495930a5ee2959a13ce5bca8824cd8",
+    "own": "43efe4bf946a04bc3f73f2153750742d778fba7f",
+    "observed_utc": "2026-10-09 15:18:19 UTC",
+    "full_own_entries": 591,
+    "old_blobs": 585,
+    "directories": 6,
+    "all591_equal_actual37": true
+  },
+  "original_target_status": "OPEN",
+  "artifacts": [
+    {
+      "path": "exact/batch38-report-draft.md",
+      "kind": "exact recovered frozen bytes",
+      "git_blob": "f7e86ce6f10b861935c3ed23f1817704787b762f",
+      "bytes": 16757,
+      "lf": 261,
+      "cr": 0,
+      "sha256": "13a316d64f07bf8411837dc3a5cbb10fd195a24df95d42032ec9727ccaa922a8",
+      "original_path": "/workspace/scratch/98b049140eaa/batch38-report-draft.md",
+      "recovery_method": "original frozen report string"
+    },
+    {
+      "path": "exact/batch38-navigation-hunks.json",
+      "kind": "exact recovered frozen bytes",
+      "git_blob": "844a6730876773616ef3b96a77530e6d7d62f88a",
+      "bytes": 10303,
+      "lf": 99,
+      "cr": 0,
+      "sha256": "8562089f824ee6d9c87271b6d6ac73e35483a0c80151d3afa0ec9472ff185efd",
+      "original_path": "/workspace/scratch/98b049140eaa/batch38-navigation-hunks.json",
+      "recovery_method": "original parsed JSON reserialized with two spaces and final LF"
+    },
+    {
+      "path": "exact/batch38-report-author-freeze.json",
+      "kind": "exact recovered frozen bytes",
+      "git_blob": "4431465fd9a7fb0220a6b0ee6a8c38e600cbcd4f",
+      "bytes": 26507,
+      "lf": 605,
+      "cr": 0,
+      "sha256": "6887514c4cb5db569b6ac921293c8b96b64abb3114c7ae70f8980b10efca0957",
+      "original_path": "/workspace/scratch/98b049140eaa/batch38-report-author-freeze.json",
+      "recovery_method": "original parsed JSON reserialized"
+    },
+    {
+      "path": "exact/batch38-initial-concurrency.json",
+      "kind": "exact recovered frozen bytes",
+      "git_blob": "5d7f35a55e53995354aadf11377b21a96eacb2ca",
+      "bytes": 201979,
+      "lf": 5046,
+      "cr": 0,
+      "sha256": "acfec23e067e5cb5d568728a6e27affe407b4dafea710f01f5f7eba65128d3ee",
+      "original_path": "/workspace/scratch/98b049140eaa/batch38-initial-concurrency.json",
+      "recovery_method": "original parsed JSON reserialized"
+    },
+    {
+      "path": "exact/batch38-initial-concurrency-projection.json",
+      "kind": "exact recovered frozen bytes",
+      "git_blob": "ab5d583d210542be1c01a7f549d4a38fc7be7350",
+      "bytes": 11913,
+      "lf": 314,
+      "cr": 0,
+      "sha256": "e41c1b83287de9a6eae7edd7853b4edc3ff6caaa41c9b40963329b7d034aa418",
+      "original_path": "/workspace/scratch/98b049140eaa/batch38-initial-concurrency-projection.json",
+      "recovery_method": "original parsed JSON reserialized"
+    },
+    {
+      "path": "exact/batch53-fourth-frame-source-envelope.checkpoint.md",
+      "kind": "exact recovered frozen bytes",
+      "git_blob": "f64bf9326f5f47a91ac07c22cb0d79fd2008fd48",
+      "bytes": 16047,
+      "lf": 255,
+      "cr": 0,
+      "sha256": "c192d2f6d916f5d1ad586643409074ff970e7dd40d24547d2d544f54c0a7ecd7",
+      "original_path": "/workspace/scratch/98b049140eaa/batch53-fourth-frame-source-envelope.checkpoint.md",
+      "recovery_method": "concatenated complete untruncated raw sed ranges 1–128 and 129–255"
+    },
+    {
+      "path": "exact/batch53-fourth-frame-source-envelope.source.json",
+      "kind": "exact recovered frozen bytes",
+      "git_blob": "ca934a5e5261994265b82399cf0b7743a7054ff0",
+      "bytes": 20328,
+      "lf": 324,
+      "cr": 0,
+      "sha256": "3dffa096ed7b114900eaaa3f80f9e990b222d53d75b82c8a5c89928e1c6c332c",
+      "original_path": "/workspace/scratch/98b049140eaa/batch53-fourth-frame-source-envelope.source.json",
+      "recovery_method": "concatenated complete untruncated raw sed ranges 1–165 and 166–324"
+    },
+    {
+      "path": "exact/batch53-fourth-frame-source-envelope.freeze.json",
+      "kind": "exact recovered frozen bytes",
+      "git_blob": "bea8e0d6df743ccccb6c285fc5743ea0c26ba3ee",
+      "bytes": 13033,
+      "lf": 259,
+      "cr": 0,
+      "sha256": "600c5f51f100c48ae169c4239f2bb74bfd07b9f2b8240b50d2fa155cfeb07ab8",
+      "original_path": "/workspace/scratch/98b049140eaa/batch53-fourth-frame-source-envelope.freeze.json",
+      "recovery_method": "original parsed JSON reserialized"
+    },
+    {
+      "path": "exact/batch51-root-review-intake.json",
+      "kind": "exact recovered frozen bytes",
+      "git_blob": "e21934f7779b5c78d718c97c182941e5f1ae9f9c",
+      "bytes": 9045,
+      "lf": 186,
+      "cr": 0,
+      "sha256": "11fc3ed3d95ff84f0b7ff30ea9f0512420f8300cbd3448c856388c283251084a",
+      "original_path": "/workspace/scratch/98b049140eaa/batch51-root-review-intake.json",
+      "recovery_method": "original parsed JSON reserialized"
+    },
+    {
+      "path": "exact/batch52-root-review-intake.json",
+      "kind": "exact recovered frozen bytes",
+      "git_blob": "466a31e4fdf53f08065e98e97f9b48bbcc80389a",
+      "bytes": 10050,
+      "lf": 225,
+      "cr": 0,
+      "sha256": "c0f41677b869db65d1f230f382938e6f318b2bda899519676e7f5df5db49251a",
+      "original_path": "/workspace/scratch/98b049140eaa/batch52-root-review-intake.json",
+      "recovery_method": "original parsed JSON reserialized"
+    },
+    {
+      "path": "exact/batch50-root-review-intake.json",
+      "kind": "exact recovered frozen bytes",
+      "git_blob": "da95c9789cd742d99d0ceb4c0b041f20d5440751",
+      "bytes": 7772,
+      "lf": 148,
+      "cr": 0,
+      "sha256": "baafe016b7f849e71eed5c4d1e04aaa0bb8ff6703e2f2b97ba63518a6a48258e",
+      "original_path": "/workspace/scratch/98b049140eaa/batch50-root-review-intake.json",
+      "recovery_method": "original parsed JSON reserialized"
+    },
+    {
+      "path": "exact/batch52-triple-cumulant-flow-payment.checkpoint.md",
+      "kind": "exact recovered frozen bytes",
+      "git_blob": "a7db06b5e7eedfb20d94a9646af4b50f5e35cef8",
+      "bytes": 10631,
+      "lf": 155,
+      "cr": 0,
+      "sha256": "1e6660fddaabd6da275169a842ae7b095ee18011a98424754af6257806d4221b",
+      "original_path": "/workspace/scratch/98b049140eaa/batch52-triple-cumulant-flow-payment.checkpoint.md",
+      "recovery_method": "Reviewer reconstructed complete numbered readback outputs, checked original SHA256/Git hashes, then root checked server tree blob and size"
+    },
+    {
+      "path": "exact/batch52-triple-cumulant-flow-payment.source.json",
+      "kind": "exact recovered frozen bytes",
+      "git_blob": "ad4de62ac1cffe4d7a7829dd74683f5a6e53f4ef",
+      "bytes": 15323,
+      "lf": 266,
+      "cr": 0,
+      "sha256": "651b8f72fa734e333e89a39a3ecb550411553b1f9bb085da1fff71aaa1daad80",
+      "original_path": "/workspace/scratch/98b049140eaa/batch52-triple-cumulant-flow-payment.source.json",
+      "recovery_method": "Reviewer reconstructed complete numbered readback outputs, checked original SHA256/Git hashes, then root checked server tree blob and size"
+    },
+    {
+      "path": "exact/batch52-triple-cumulant-flow-payment.freeze.json",
+      "kind": "exact recovered frozen bytes",
+      "git_blob": "f726dd441e0544cd4e3c0c084671790efaab4dac",
+      "bytes": 9486,
+      "lf": 202,
+      "cr": 0,
+      "sha256": "7599ad22f44a9062d35abd92fbc0fa8ee1deaed7fab077b8e5519d6546b2c936",
+      "original_path": "/workspace/scratch/98b049140eaa/batch52-triple-cumulant-flow-payment.freeze.json",
+      "recovery_method": "Reviewer reconstructed complete numbered readback outputs, checked original SHA256/Git hashes, then root checked server tree blob and size"
+    },
+    {
+      "path": "exact/batch52-independent-review.md",
+      "kind": "exact recovered frozen bytes",
+      "git_blob": "26924cbd704bf992224a363d5bd2535c794bb5e8",
+      "bytes": 17376,
+      "lf": 176,
+      "cr": 0,
+      "sha256": "690cd5835ddc8835a5b9de8c5cab1e15a1a752d1f09d07e251661150525e5f11",
+      "original_path": "/workspace/scratch/98b049140eaa/batch52-independent-review.md",
+      "recovery_method": "Reviewer reconstructed complete numbered readback outputs, checked original SHA256/Git hashes, then root checked server tree blob and size"
+    },
+    {
+      "path": "exact/batch52-independent-review-source.json",
+      "kind": "exact recovered frozen bytes",
+      "git_blob": "9c7b5896672df039a2d1f80365f0354acdd8e5f4",
+      "bytes": 28473,
+      "lf": 284,
+      "cr": 0,
+      "sha256": "388627a003860d283cb30a00c0dd150d176253f2a8d8d4a6bc6e6d1b91e4dba2",
+      "original_path": "/workspace/scratch/98b049140eaa/batch52-independent-review-source.json",
+      "recovery_method": "Reviewer reconstructed complete numbered readback outputs, checked original SHA256/Git hashes, then root checked server tree blob and size"
+    },
+    {
+      "path": "exact/batch51-binary-gaussian-relative-remainder.source.json",
+      "kind": "exact recovered frozen bytes",
+      "git_blob": "cdf4881e9ec668095f89e77ccf0a49ecd476964f",
+      "bytes": 17603,
+      "lf": 371,
+      "cr": 0,
+      "sha256": "7e9f9f651f7615b6bbe16516d1f9c10ec8ed8da5f588ba8877bc1384a6b516ac",
+      "original_path": "/workspace/scratch/98b049140eaa/batch51-binary-gaussian-relative-remainder.source.json",
+      "recovery_method": "original parsed source object reserialized; author verified exact original Git blob and fetched full raw character equality"
+    },
+    {
+      "path": "drafts/history/batch54-v1-main.md",
+      "kind": "unchanged historical recovery draft v1",
+      "git_blob": "b0ffc1c581e01cb000175bb3eb52dbe2270b0447",
+      "bytes": 20914,
+      "lf": 380,
+      "cr": 0,
+      "version": "v1",
+      "role": "main"
+    },
+    {
+      "path": "drafts/history/batch54-v1-source.json",
+      "kind": "unchanged historical recovery draft v1",
+      "git_blob": "4b59b70f09687eaca2b9b69bc954fdcbeba593ee",
+      "bytes": 12203,
+      "lf": 160,
+      "cr": 0,
+      "version": "v1",
+      "role": "source"
+    },
+    {
+      "path": "drafts/history/batch54-v2-main.md",
+      "kind": "unchanged historical recovery draft v2",
+      "git_blob": "bd9f1fcd84bb279615597dd505da6fc107afd181",
+      "bytes": 21456,
+      "lf": 384,
+      "cr": 0,
+      "version": "v2",
+      "role": "main"
+    },
+    {
+      "path": "drafts/history/batch54-v2-source.json",
+      "kind": "unchanged historical recovery draft v2",
+      "git_blob": "f6ccf6904cdecbf852edbea379d62497c14732d4",
+      "bytes": 14854,
+      "lf": 229,
+      "cr": 0,
+      "version": "v2",
+      "role": "source"
+    },
+    {
+      "path": "drafts/batch54-fifth-energy-window.unfrozen.md",
+      "kind": "new author-frozen recovery v3; independent review incomplete",
+      "git_blob": "b0a83c252c8c760f479dc67d22145a0852dfce70",
+      "bytes": 25514,
+      "lf": 463,
+      "cr": 0,
+      "version": "v3",
+      "role": "main",
+      "sha256": "8525f22457e5d42b4534e8b2097c503ceb11d979a67c50b1e3c0dcba501ba7c6"
+    },
+    {
+      "path": "drafts/batch54-fifth-energy-window.source.unfrozen.json",
+      "kind": "new author-frozen recovery v3; independent review incomplete",
+      "git_blob": "4d1deb946f89dbd7808d3cd30143acff7aa1b04c",
+      "bytes": 18284,
+      "lf": 270,
+      "cr": 0,
+      "version": "v3",
+      "role": "source",
+      "sha256": "0815f52bfbd5e9540486ffdd651d87649d11b6d0447b7eaa24d56189ca4e7769"
+    },
+    {
+      "path": "drafts/batch38-phase1-review.recovery-draft.md",
+      "kind": "new recovery draft; not formal Phase1 delivery",
+      "git_blob": "715da58ac2eab577a55691f304e4fa57eeb5a4e8",
+      "bytes": 24577,
+      "lf": 151,
+      "cr": 0,
+      "sha256": "928c128b904dbb42c707925cb9f52664f19c61ebf60e96219ba962306e8e3984"
+    },
+    {
+      "path": "drafts/batch38-phase1-review.source.recovery-draft.json",
+      "kind": "new recovery metadata draft; not an original formal source",
+      "git_blob": "ff47a4a803b186b67264658f770e406736505200",
+      "bytes": 158571,
+      "lf": 4428,
+      "cr": 0,
+      "sha256": "cd6c98bb133671d781d2bdd4a5ff6c4fb0891035a841038aa23f750036e79738"
+    },
+    {
+      "path": "reviews/batch53-independent-review.md",
+      "bytes": 19498,
+      "lf": 212,
+      "cr": 0,
+      "sha256": "cfd69edad95c371788ffc7f334d53536814ce9de1c6245b73b459105ee0a00c2",
+      "git_blob": "7c87cefbc527707c21d040cd470694ab23ca09bd",
+      "kind": "new completed independent review; root final intake pending"
+    },
+    {
+      "path": "reviews/batch53-independent-review-source.json",
+      "bytes": 41024,
+      "lf": 854,
+      "cr": 0,
+      "sha256": "f37e60e64a7539c573bd7d8fd62b80e1ddf6922cc32458c267c18fdb50ee2d33",
+      "git_blob": "56f7415f137a8e573021eeed129bf78118eddb19",
+      "kind": "new completed independent-review source; root final intake pending"
+    },
+    {
+      "path": "reconstructed/batch37-publication-manifest.parsed-snapshot.json",
+      "kind": "NOT exact original bytes; serialization candidate failed the original Git blob identity check",
+      "git_blob": "079c7c33066f752409ee22ae4511c91eed793443",
+      "bytes": 114034,
+      "lf": 4240,
+      "cr": 0,
+      "expected_original_blob": "babb445225ec2dc300c6aa03f332b06772c5365e",
+      "verified_scope": "All 591 owned entries in this parsed snapshot equal the freshly read main owned tree; this does not establish identity of the other original manifest fields or its original bytes"
+    }
+  ],
+  "exact_recovery_count": 17,
+  "unrecovered_exact_inputs": [
+    {
+      "key": "se_main",
+      "path": "/workspace/scratch/98b049140eaa/batch50-sixth-cumulant-relative-energy.checkpoint.md",
+      "bytes": 27784,
+      "lf": 421,
+      "cr": 0,
+      "sha256": "12753c27b9f22bc7df2e6e9d67b168b7e577b4d9ef99e2597b9a068e72ec13e2",
+      "git_blob_sha1": "cc88f5fc2e3c7735e21bd2e7becb4bf5c491356a",
+      "recovery_status": "Not recovered as exact bytes from currently accessible caches; original local existence/bytes during executor disconnection are UNKNOWN"
+    },
+    {
+      "key": "se_author_source",
+      "path": "/workspace/scratch/98b049140eaa/batch50-sixth-cumulant-relative-energy.source.json",
+      "bytes": 15480,
+      "lf": 252,
+      "cr": 0,
+      "sha256": "dfe08b0d4f55a51482e8a9899239dae4344f94c5f7203da6a28f81fa34892900",
+      "git_blob_sha1": "94111c25506426d9d001ab10d4b33d57047b7345",
+      "recovery_status": "Not recovered as exact bytes from currently accessible caches; original local existence/bytes during executor disconnection are UNKNOWN"
+    },
+    {
+      "key": "se_author_freeze",
+      "path": "/workspace/scratch/98b049140eaa/batch50-sixth-cumulant-relative-energy.freeze.json",
+      "bytes": 11444,
+      "lf": 226,
+      "cr": 0,
+      "sha256": "f0f533583137ce497e9541ca0778a25ef9c2461b43457b0093a91a0981d6be43",
+      "git_blob_sha1": "e29e8e502d56f7ee0fe95c8faba9b45fc094ce40",
+      "recovery_status": "Not recovered as exact bytes from currently accessible caches; original local existence/bytes during executor disconnection are UNKNOWN"
+    },
+    {
+      "key": "se_review",
+      "path": "/workspace/scratch/98b049140eaa/batch50-independent-review.md",
+      "bytes": 16903,
+      "lf": 189,
+      "cr": 0,
+      "sha256": "f0218b26fdc281ce510419ecf83c23d3782210082ec8eb932bf9aca2c8181c10",
+      "git_blob_sha1": "a3e0730ce1ec578af93de04f7464f434c64448b1",
+      "recovery_status": "Not recovered as exact bytes from currently accessible caches; original local existence/bytes during executor disconnection are UNKNOWN"
+    },
+    {
+      "key": "se_review_source",
+      "path": "/workspace/scratch/98b049140eaa/batch50-independent-review-source.json",
+      "bytes": 28643,
+      "lf": 683,
+      "cr": 0,
+      "sha256": "a563f5103d1170e039a25fac7634d1806aedee0a960f33f06b968923c062bd2f",
+      "git_blob_sha1": "e0c83299e02ebd290df6a160cd57d57c091f49f3",
+      "recovery_status": "Not recovered as exact bytes from currently accessible caches; original local existence/bytes during executor disconnection are UNKNOWN"
+    },
+    {
+      "key": "bu_main",
+      "path": "/workspace/scratch/98b049140eaa/batch51-binary-gaussian-relative-remainder.checkpoint.md",
+      "bytes": 23688,
+      "lf": 374,
+      "cr": 0,
+      "sha256": "412b0802dafd964544bb78e77651bd0071c09852393661bf8dd5188525c96f12",
+      "git_blob_sha1": "5de9d366c29d116e1214f97dec0259e471948654",
+      "recovery_status": "Not recovered as exact bytes from currently accessible caches; original local existence/bytes during executor disconnection are UNKNOWN"
+    },
+    {
+      "key": "bu_author_freeze",
+      "path": "/workspace/scratch/98b049140eaa/batch51-binary-gaussian-relative-remainder.freeze.json",
+      "bytes": 14116,
+      "lf": 290,
+      "cr": 0,
+      "sha256": "b065ccb47704ca9910e3830bedd3bda2a0cb260d455738ba2891950d1b216223",
+      "git_blob_sha1": "94076bd97af654a366bae26250228178af2a7b95",
+      "recovery_status": "Not recovered as exact bytes from currently accessible caches; original local existence/bytes during executor disconnection are UNKNOWN"
+    },
+    {
+      "key": "bu_review",
+      "path": "/workspace/scratch/98b049140eaa/batch51-independent-review.md",
+      "bytes": 17484,
+      "lf": 215,
+      "cr": 0,
+      "sha256": "4ba10d10cd58c68694094e4bef45a65e919e9d53afe72963f5e452c54b432b11",
+      "git_blob_sha1": "16c69443e2fa5c741847017f7ce36576834b1e47",
+      "recovery_status": "Not recovered as exact bytes from currently accessible caches; original local existence/bytes during executor disconnection are UNKNOWN"
+    },
+    {
+      "key": "bu_review_source",
+      "path": "/workspace/scratch/98b049140eaa/batch51-independent-review-source.json",
+      "bytes": 32229,
+      "lf": 305,
+      "cr": 0,
+      "sha256": "da591bd16cfe4d9fc818ebbd282fef21b4ed1d37aebeabdd2f5cd80d5d733bc2",
+      "git_blob_sha1": "5783d128f31e133f046fec732ac2d416b9d37f2d",
+      "recovery_status": "Not recovered as exact bytes from currently accessible caches; original local existence/bytes during executor disconnection are UNKNOWN"
+    },
+    {
+      "key": "previous37_receipt",
+      "path": "/workspace/scratch/98b049140eaa/batch37-final-readback.json",
+      "bytes": 19231,
+      "lf": 370,
+      "cr": 0,
+      "sha256": "0864f2470c96f582256f949139385fe60e02dec592a64a3136fdf8d78197108e",
+      "git_blob_sha1": "a0f94a9bdfdfd1110802ed497af890af3a0c1e78",
+      "recovery_status": "Not recovered as exact bytes from currently accessible caches; original local existence/bytes during executor disconnection are UNKNOWN"
+    },
+    {
+      "key": "previous37_manifest",
+      "path": "/workspace/scratch/98b049140eaa/batch37-publication-manifest.json",
+      "bytes": 114034,
+      "lf": 4240,
+      "cr": 0,
+      "sha256": "e7af126092dcc9daa880c2433576c45cbaa0b4f393ba25120b589bd6521388c0",
+      "git_blob_sha1": "babb445225ec2dc300c6aa03f332b06772c5365e",
+      "recovery_status": "Not recovered as exact bytes from currently accessible caches; original local existence/bytes during executor disconnection are UNKNOWN"
+    }
+  ],
+  "source_restoration_boundary": "Git blob equality against known frozen identities establishes the 17 exact recoveries. New drafts/reviews and the unmatched parsed manifest are separately identified. No claim about all old-session unpublished content or current disconnected-local bytes.",
+  "report38_status": {
+    "canonical_assembly": false,
+    "remote_main_publication": false,
+    "original_report_draft_exact": true,
+    "formal_phase1_delivery_complete": false,
+    "phase1_prepared_assessment": "PASS",
+    "phase1_recovery_text_only": true,
+    "phase2_complete": false,
+    "development53_and54_excluded": true
+  },
+  "FF53_review": {
+    "actor": "/root/gram_pair_review40",
+    "reported_verdict": "PASS",
+    "formal_handoff_complete": true,
+    "independent_mathematical_votes": 1,
+    "root_final_intake_complete": false,
+    "confirmed_utc_by_reviewers_v8_Date": "2026-10-09 15:15:15.876 UTC",
+    "main": {
+      "path": "reviews/batch53-independent-review.md",
+      "bytes": 19498,
+      "lf": 212,
+      "cr": 0,
+      "sha256": "cfd69edad95c371788ffc7f334d53536814ce9de1c6245b73b459105ee0a00c2",
+      "git_blob": "7c87cefbc527707c21d040cd470694ab23ca09bd"
+    },
+    "source": {
+      "path": "reviews/batch53-independent-review-source.json",
+      "bytes": 41024,
+      "lf": 854,
+      "cr": 0,
+      "sha256": "f37e60e64a7539c573bd7d8fd62b80e1ddf6922cc32458c267c18fdb50ee2d33",
+      "git_blob": "56f7415f137a8e573021eeed129bf78118eddb19"
+    },
+    "reviewer_final_full_reads": {
+      "main": [
+        [
+          1,
+          110
+        ],
+        [
+          111,
+          212
+        ]
+      ],
+      "source": [
+        [
+          1,
+          240
+        ],
+        [
+          241,
+          480
+        ],
+        [
+          481,
+          700
+        ],
+        [
+          701,
+          854
+        ]
+      ],
+      "all_untruncated": true
+    },
+    "reviewer_bindings": {
+      "occurrences": 35,
+      "targets": 21,
+      "all_applicable_metadata_match": true,
+      "old_only_targets": 5
+    },
+    "root_tree": "b86759c0f9356ec5dc0d6d4b053011f63c9747f6",
+    "status": "new complete independent review; not an exact recovered older file, and not natural38 adoption"
+  },
+  "development54": {
+    "version": 3,
+    "author_freeze_path": "drafts/batch54-author-freeze-v3.json",
+    "main_git_blob": "b0a83c252c8c760f479dc67d22145a0852dfce70",
+    "source_git_blob": "4d1deb946f89dbd7808d3cd30143acff7aa1b04c",
+    "independent_completed_votes_at_source_preparation": 0,
+    "review_in_progress": true,
+    "root_role": "coauthor; no independent mathematical vote",
+    "root_full_reads": {
+      "actor": "/root",
+      "role": "coauthor; no independent vote",
+      "main": {
+        "git_blob": "b0a83c252c8c760f479dc67d22145a0852dfce70",
+        "ranges": [
+          [
+            1,
+            155
+          ],
+          [
+            156,
+            310
+          ],
+          [
+            311,
+            463
+          ]
+        ],
+        "all_untruncated": true
+      },
+      "source": {
+        "git_blob": "4d1deb946f89dbd7808d3cd30143acff7aa1b04c",
+        "ranges": [
+          [
+            1,
+            140
+          ],
+          [
+            141,
+            270
+          ]
+        ],
+        "all_untruncated": true
+      },
+      "new_math_check": "FW1–36, including C7/B6/A7, one-new-slot commutator, actual parity, two Ito decompositions, final F4/PM constants, limits and remaining fixed-T deficit",
+      "old_draft_reading": {
+        "v1_main_fresh_bounded": [
+          251,
+          380
+        ],
+        "v2_full_read_claimed": false
+      },
+      "not_formal_canonical_adoption": true
+    },
+    "original_source_pending_wording_preserved_as_history": true
+  },
+  "root_recovery_reading": {
+    "new_complete_review_draft": {
+      "blob": "715da58ac2eab577a55691f304e4fa57eeb5a4e8",
+      "range": [
+        1,
+        151
+      ],
+      "kind": "new recovery draft, no formal intake"
+    },
+    "new_complete_v3": {
+      "actor": "/root",
+      "role": "coauthor; no independent vote",
+      "main": {
+        "git_blob": "b0a83c252c8c760f479dc67d22145a0852dfce70",
+        "ranges": [
+          [
+            1,
+            155
+          ],
+          [
+            156,
+            310
+          ],
+          [
+            311,
+            463
+          ]
+        ],
+        "all_untruncated": true
+      },
+      "source": {
+        "git_blob": "4d1deb946f89dbd7808d3cd30143acff7aa1b04c",
+        "ranges": [
+          [
+            1,
+            140
+          ],
+          [
+            141,
+            270
+          ]
+        ],
+        "all_untruncated": true
+      },
+      "new_math_check": "FW1–36, including C7/B6/A7, one-new-slot commutator, actual parity, two Ito decompositions, final F4/PM constants, limits and remaining fixed-T deficit",
+      "old_draft_reading": {
+        "v1_main_fresh_bounded": [
+          251,
+          380
+        ],
+        "v2_full_read_claimed": false
+      },
+      "not_formal_canonical_adoption": true
+    },
+    "FF53_new_review_pair": "Complete byte fetch and metadata only so far; full root final intake pending",
+    "phase1_recovery_source": "Full JSON parsed; no fresh full 4428-LF proof/source reading claimed",
+    "new_bounded_old_sources": {
+      "PM": [
+        [
+          231,
+          330
+        ]
+      ],
+      "RV": [
+        [
+          135,
+          210
+        ]
+      ],
+      "CV": []
+    },
+    "new_primary_adoption": false
+  },
+  "root_history": {
+    "earlier_report_routing_failures": [
+      {
+        "stage": "read-only architecture routing",
+        "chunk_id": "e76330",
+        "exit_code": 1,
+        "actual_output": "cat: batch37-navigation-spec.json: No such file or directory\n",
+        "attempted_path": "/workspace/scratch/98b049140eaa/batch37-navigation-spec.json",
+        "effect": "No file read or written; filename had been guessed. Locate actual existing navigation file with rg --files before further reading."
+      },
+      {
+        "stage": "read-only source-projection helper routing after author freeze",
+        "chunk_id": "70b165",
+        "exit_code": 1,
+        "actual_error_line": "cat: batch37-project-source.py: No such file or directory",
+        "attempted_path": "/workspace/scratch/98b049140eaa/batch37-project-source.py",
+        "preceding_output": "Same command's sed114–224 of existing batch37-finalize-readback.py completed in full without truncation before the failed final cat. That111LF reading is real; absent guessed helper was not read or written.",
+        "effect": "No mutation; locate actual helper name with rg --files. Later event goes in root Phase1 intake/final audit, not a rewrite of already frozen author report."
+      }
+    ],
+    "environment_failure": {
+      "diagnostic": "One read-only presence/hash command failed before process creation",
+      "actual_error": "exec_command failed: CreateProcess { message: \"Io(Custom { kind: Other, error: \\\"failed to query exec-server capabilities: exec-server connection attempt failed: environment registry request failed (409 Conflict, environment_offline): Environment is not connected.\\\" })\" }",
+      "exit_code_available": false,
+      "files_observed": false,
+      "pending_root_cell": "880",
+      "no_replay": true
+    },
+    "pending_finalizer_resolution": {
+      "cell_id": "880",
+      "action": "terminate requested once after repeated noncompletion",
+      "reported_result": "Script failed\nScript error:\nExit code: 1\nWall time: 845.7 seconds\nOutput:\nFailed to write file /workspace/scratch/98b049140eaa/batch38-finalize-readback.py",
+      "file_presence_or_partial_contents_observed": false,
+      "b38_finalizer_script_written_store_set": false,
+      "successful_script_replayed": false,
+      "canonical_mutation_performed": false,
+      "underlying_request_cancellation_certified": false
+    },
+    "fresh_readonly_probe": {
+      "result": {
+        "status": "rejected",
+        "reason": "exec_command failed: CreateProcess { message: \"Io(Custom { kind: Other, error: \\\"failed to query exec-server capabilities: exec-server connection attempt failed: environment registry request failed (409 Conflict, environment_offline): Environment is not connected.\\\" })\" }"
+      },
+      "reported_completion_clock": "2026-10-09 15:08:00 UTC",
+      "termination_of_waiter_requested": true,
+      "new_read_only_command": "pwd",
+      "process_created": false,
+      "files_read": false,
+      "canonical_write": false,
+      "restoration_confirmed": false
+    },
+    "exact_restoration_check_failure": {
+      "stage": "staging tree only; no commit/ref",
+      "mismatches": [
+        {
+          "basename": "batch37-publication-manifest.json",
+          "expected": "babb445225ec2dc300c6aa03f332b06772c5365e",
+          "actual": "079c7c33066f752409ee22ae4511c91eed793443",
+          "size": 114034,
+          "expectedSize": 114034
+        }
+      ],
+      "old_blob_differences": [],
+      "truncated": false,
+      "message": "exact recovery identity check failed",
+      "diagnostic_pre_call_syntax_failure": "Unexpected identifier 'exact'; no tool or store operation executed in the failed diagnostic isolate",
+      "no_text_rewrite_or_replay": true
+    },
+    "recovered_manifest_disposition": {
+      "path": "reconstructed/batch37-publication-manifest.parsed-snapshot.json",
+      "expected_original_blob": "babb445225ec2dc300c6aa03f332b06772c5365e",
+      "recovered_candidate_blob": "079c7c33066f752409ee22ae4511c91eed793443",
+      "status": "NOT exact original bytes; serialization candidate failed the original Git blob identity check",
+      "verified_scope": "All 591 owned entries in this parsed snapshot equal the freshly read main owned tree; this does not establish identity of the other original manifest fields or its original bytes"
+    },
+    "bounded_cache_search": "No complete prior37 receipt/raw manifest found among the explicitly probed named stores; this was not an exhaustive search of nonenumerable store state.",
+    "this_source_preparation_failure": "First V8 source-object construction referenced main54 from a previous isolate and failed before storing this source object or any Git write; README/missing-list metadata had already been stored. Corrected by explicitly loading main54/source54/bu/recon in the new isolate; no remote operation replay."
+  },
+  "contributor_history": {
+    "reviewer_phase1_source": "Its full preserved history is in drafts/batch38-phase1-review.source.recovery-draft.json",
+    "reviewer_BU_source_candidate_rejected": {
+      "method": "single JSON.stringify(final semantic object,null,2)+LF candidate",
+      "bytes": 38164,
+      "lf": 956,
+      "cr": 0,
+      "sha256": "70f74dd23cf65fa6c4a84a7342ff82d1f5edd6325e825f0fc852d64d4ddd2373",
+      "git_blob": "a1daf742ee4cfd3ebd5beda7f96c96f9515fd9c3",
+      "expected_bytes": 32229,
+      "expected_lf": 305,
+      "expected_git_blob": "5783d128f31e133f046fec732ac2d416b9d37f2d",
+      "matched": false,
+      "remote_submitted": false,
+      "not_exact": true
+    },
+    "author54_pre_call_failure": "structuredClone unavailable before Git call; corrected to JSON copy; no call or ref mutation occurred in that failed isolate",
+    "author51_tree_422": "One tree call rejected 422 due to undefined sha read from normalized raw-content response; then actual create_blob SHA was used in unique successful append; no commit/ref update",
+    "reviewer_SE_BU_blob_reads": "Each known SE50 main and BU51 main Git blob fetch returned 404, no proof body read and no write; prior personal complete reading explicitly reused.",
+    "author_SE_blob_read": "One known SE50 main Git blob fetch returned 404, no new proof body read; no repeated executor call.",
+    "author54_versions": "All v1/v2 blobs separately retained unchanged; four clarifications in v2 and the stronger T^4/J proof in v3 are not presented as the original local bytes."
+  },
+  "helper_status": {
+    "natural37": "All previously successful batch37 scripts must not be rerun",
+    "batch38_assemble": {
+      "created_before_disconnect": true,
+      "root_code_full_read_lf": 151,
+      "executed": false
+    },
+    "batch38_build_source": {
+      "created_before_disconnect": true,
+      "root_code_full_read_lf": 208,
+      "executed": false
+    },
+    "batch38_project_source": {
+      "created_before_disconnect": true,
+      "root_code_full_read_complete": false,
+      "executed": false
+    },
+    "batch38_prepare_publication": {
+      "created_before_disconnect": true,
+      "root_code_full_read_complete": false,
+      "executed": false
+    },
+    "batch38_finalize_readback": {
+      "single_creation_reported_failed": true,
+      "partial_local_bytes_observed": false,
+      "executed": false
+    }
+  },
+  "concurrency_boundary": {
+    "old_backend_termination": "UNKNOWN",
+    "old_unpublished_recovery": "UNKNOWN",
+    "earlier_process_pid_comm_count": 19,
+    "no_new_process_audit_possible": true,
+    "new_branch_and_new_paths_only": true,
+    "main_ref_update_planned": false,
+    "other_unit_mutation_planned": false,
+    "root_guide_and_human_STATUS_mutation_planned": false
+  },
+  "method": {
+    "mathematics": "Hand derivations and actual full/bounded reading only",
+    "programming": "Text, UTF-8, line/hash, JSON, path/link and complete Git tree metadata only",
+    "mathematical_programs": false,
+    "old_tests": false,
+    "AGENTS2_body_read": false
+  },
+  "publication_phase": "Prepared before candidate-tree/commit/branch/readback; no future success or observation time claimed here",
+  "no_self_hash": true
+}

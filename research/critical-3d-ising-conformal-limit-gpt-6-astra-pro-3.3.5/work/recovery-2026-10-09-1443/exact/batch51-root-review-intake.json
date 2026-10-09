@@ -1,0 +1,186 @@
+{
+  "schema": "ising-3.3.5-development51-root-review-intake-v1",
+  "unit": "Ising 3.3.5",
+  "development": 51,
+  "label": "BU",
+  "accepted_utc": "2026-10-09 14:06:39 UTC",
+  "verdict": "PASS",
+  "actual_reviewer": "/root/gram_pair_review40",
+  "root_role": "mathematical coauthor and integration owner, zero independent mathematical votes",
+  "exact_five_originals": [
+    {
+      "path": "/workspace/scratch/98b049140eaa/batch51-binary-gaussian-relative-remainder.checkpoint.md",
+      "bytes": 23688,
+      "lf": 374,
+      "cr": 0,
+      "sha256": "412b0802dafd964544bb78e77651bd0071c09852393661bf8dd5188525c96f12",
+      "git_blob": "5de9d366c29d116e1214f97dec0259e471948654"
+    },
+    {
+      "path": "/workspace/scratch/98b049140eaa/batch51-binary-gaussian-relative-remainder.source.json",
+      "bytes": 17603,
+      "lf": 371,
+      "cr": 0,
+      "sha256": "7e9f9f651f7615b6bbe16516d1f9c10ec8ed8da5f588ba8877bc1384a6b516ac",
+      "git_blob": "cdf4881e9ec668095f89e77ccf0a49ecd476964f"
+    },
+    {
+      "path": "/workspace/scratch/98b049140eaa/batch51-binary-gaussian-relative-remainder.freeze.json",
+      "bytes": 14116,
+      "lf": 290,
+      "cr": 0,
+      "sha256": "b065ccb47704ca9910e3830bedd3bda2a0cb260d455738ba2891950d1b216223",
+      "git_blob": "94076bd97af654a366bae26250228178af2a7b95"
+    },
+    {
+      "path": "/workspace/scratch/98b049140eaa/batch51-independent-review.md",
+      "bytes": 17484,
+      "lf": 215,
+      "cr": 0,
+      "sha256": "4ba10d10cd58c68694094e4bef45a65e919e9d53afe72963f5e452c54b432b11",
+      "git_blob": "16c69443e2fa5c741847017f7ce36576834b1e47"
+    },
+    {
+      "path": "/workspace/scratch/98b049140eaa/batch51-independent-review-source.json",
+      "bytes": 32229,
+      "lf": 305,
+      "cr": 0,
+      "sha256": "da591bd16cfe4d9fc818ebbd282fef21b4ed1d37aebeabdd2f5cd80d5d733bc2",
+      "git_blob": "5783d128f31e133f046fec732ac2d416b9d37f2d"
+    }
+  ],
+  "root_complete_reading": {
+    "main": {
+      "lf": 374,
+      "ranges": [
+        "1–125",
+        "126–250",
+        "251–374"
+      ],
+      "scope": "Prior complete final-identity hand read during author intake; reused accurately"
+    },
+    "author_source": {
+      "lf": 371,
+      "ranges": [
+        "1–185",
+        "186–371"
+      ],
+      "scope": "Prior complete final-identity hand read"
+    },
+    "author_freeze": {
+      "lf": 290,
+      "ranges": [
+        "1–190",
+        "191–290"
+      ],
+      "scope": "Prior complete final-identity hand read after one freeze"
+    },
+    "review": {
+      "lf": 215,
+      "ranges": [
+        "1–86",
+        "87–198",
+        "199–215"
+      ],
+      "scope": "New complete final review reading after formal handoff"
+    },
+    "review_source": {
+      "lf": 305,
+      "ranges": [
+        "1–133",
+        "134–185",
+        "186–223",
+        "224–274",
+        "275–305"
+      ],
+      "scope": "New complete final review-source reading after formal handoff"
+    },
+    "all_untruncated": true,
+    "total_five_original_lf": 1555,
+    "no_old361LF_main_read_claim": true
+  },
+  "reviewer_final_handoff": {
+    "review_ranges": [
+      "1–110",
+      "111–215"
+    ],
+    "source_ranges": [
+      "1–155",
+      "156–305"
+    ],
+    "all_untruncated": true,
+    "final_source_clock": "2026-10-09 13:59:57 UTC",
+    "complete_BU1_to_29_math_scope": true,
+    "one_new_nonauthor_math_vote": true
+  },
+  "metadata_validation": {
+    "checked_utc": "2026-10-09T14:05:49.726139+00:00",
+    "tool_chunk": "beb8dd",
+    "exit_code": 0,
+    "current_binding_counts_source_freeze_review": [
+      [
+        10,
+        10
+      ],
+      [
+        12,
+        11
+      ],
+      [
+        23,
+        21
+      ]
+    ],
+    "review_indexed_bindings": 22,
+    "source_indexed_pointers": 10,
+    "all_exact": true,
+    "history_exception": "Only the explicitly historical intermediate_version object in author source; not recovered or current-file checked."
+  },
+  "manual_acceptance": {
+    "setup": "Original full nonnegative X,w,F,q,V and actual shared spin-plus-Gaussian law retained. Adaptation q_iF_i≤alpha w_i applies to original source. Source-free blocks factorize; zero slots vanish while original records remain. Af≤alpha f gives rho≤alpha only on original active block; no Cov_h≼A claim.",
+    "normalized_jets": "Root-current positive numerator divided by Z_i+Z_i− cancels v with no extra4. Two hard-pin covariances and log-sum convexity give log-Hessian lower bound−2rho I. The capped-log argument pays derivative-square2rho/e. Exact repeated-root jets retain−2m terms, c=2+sqrt(2/e), and signed matrix rows.",
+    "frames": "Pathwise arbitrary different real fields; tensor p≥1 Gram bound and signed matrix row/Bessel estimate give rho^(p+1) and c²rho³ operator squares. Field/column/coefficients may be dependent; no observation-count cost or false common-past replacement.",
+    "binary_update": "Folded shifted-Gaussian magnitude law is independent of all spins and past. Reveal past,magnitude,sign in that order; use moment estimates before current magnitude and innovation mean0 after magnitude. Four labelled derivatives give exact partition coefficients1,−1,2,−6. Q1,Q2,D,L and full conditional energy terms retained.",
+    "relative_remainders": "Initial old averaged rank-one floor gives S0≤T0/4. Genuine summed Q3/Q4 drift uses three frame types and coefficient moments1680/6720; norms give(6c+2)sqrt420 rho²t²sqrtT0. Cross-step innovation orthogonality gives8640c²rho³t³T0 and136080rho5t5T0. All-finite-time P(rho t)sqrtT0 controls exactly R34.",
+    "same_experiment_partition": "Original Brownian experiment split into integerL intervals with tau=t/L and true intermediate posteriors. Frames apply within each interval; across-step martingale orthogonality plus drift triangle give L^-1,L^-1,L^-2 norm terms. This is an exact telescope, not an approximate posterior or countable SDE.",
+    "two_plus_two": "BU28 keeps coefficient gamma_i Z_i/q_i and source-third vectors at distinct actual pasts; its27c²rho³t² sum E||Z_i||² is unpaid. BU29 controls only2+2 innovation by135c4 rho³t³T0/4, with squared L^-2 partition rate.",
+    "subsources": "Specified remainder bounds hold for every deterministic0≤b≤w using original caps,rho,q,V,T0(w); no second adaptation and no full source-order conclusion.",
+    "unpaid": "One-block fifth-cumulant innovation, all1+3 two-block partitions,2+2 drift and full mixed energy terms; no complete original T0-relative positive-time budget or conformal-limit result."
+  },
+  "attribution": {
+    "old_inputs": "RV1–11,PM1–6,RM30–31,NH20 remain their prior results; root's full or bounded scopes are in author freeze, not inflated by this metadata check.",
+    "overlap": "SB37 scalar Fourier/complete-monotonicity result is old; ET34 norm/payment warning and own GW22 peer description remain bounded context only. No newly read peer proof is adopted.",
+    "SE50": "Not a premise of BU positive-time proof; its separately reviewed initial64/148 bounds stay separate.",
+    "independent_votes": {
+      "BU": 1,
+      "authors": 0,
+      "ancestors_new": 0,
+      "report_votes_here": 0
+    }
+  },
+  "history": {
+    "author_frozen_history": "All three frozen author originals retained, including old361LF identity, two guessed paths, one routing truncation, later374LF main, source handoff and root freeze chronology.",
+    "root_original_routing": "Original rg -F literal no-match exit1 and actual RV1–150 repair remain in the frozen author-intake record; no mathematical body read was claimed from no-match output.",
+    "reviewer_prehandoff": "Reviewer clarified square-before-sum in matrix frame and exact sum(D3+D4), preserving Q2 drift unpaid, then fully reread final215LF. Source clock was corrected before first full read to actual13:59:57 finalization observation. No frozen input changed.",
+    "current_root_BU_review_intake_failures": [],
+    "reviewer_BU_tool_failures": [],
+    "reviewer_BU_truncations": [],
+    "other_session_failures": "Natural37 source display/route issues, reviewer parse/KeyError incidents and actual37 receipt schema repair remain in their separate exact records; no session-wide zero-failure claim."
+  },
+  "boundaries": {
+    "canonical_copies": "Future work/binary-gaussian-relative-remainder.md and work/review-binary-gaussian-relative-remainder.md must copy exact main/review bytes.",
+    "natural37": "Explicitly excluded; already published immutable batch37 remains unchanged.",
+    "next_natural_batch": "May adopt after separate complete report/source/assembly review; report batch number is independently frozen by root.",
+    "original_goal": "OPEN",
+    "old_backend_termination": "UNKNOWN",
+    "old_unpublished_recovery": "UNKNOWN"
+  },
+  "execution": {
+    "python": "uv run python only for text/JSON/UTF-8 byte/LF/CR/hash/path metadata",
+    "mathematical_programs": 0,
+    "simulations": 0,
+    "old_tests": 0,
+    "AGENTS2_body_read": false,
+    "other_unit_writes": false
+  }
+}

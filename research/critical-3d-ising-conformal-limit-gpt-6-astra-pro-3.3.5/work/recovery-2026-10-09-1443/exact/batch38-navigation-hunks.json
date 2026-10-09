@@ -1,0 +1,99 @@
+{
+  "schema": "ising335-natural38-navigation-hunks-v1",
+  "unit": "Ising 3.3.5",
+  "status": "Scratch specification only; apply after report Phase1 PASS and fresh complete-own-tree prewrite check.",
+  "navigation": [
+    {
+      "path": "ENTRY.md",
+      "hunks": [
+        {
+          "old": "## 当前接续记录：第三十七批，2026-10-09",
+          "new": "## 当前接续记录：第三十八批，2026-10-09\n\n[报告](output/batch-38.md) · [报告审查](work/review-batch-38.md) · [来源](input/batch38-source.json) · [绑定审计](input/batch38-source-binding-audit.json)。\n\n本批原样采用 [SE 零场六阶能量](work/sixth-cumulant-relative-energy.md)／[独审](work/review-sixth-cumulant-relative-energy.md)、[BU Gaussian 分块余项](work/binary-gaussian-relative-remainder.md)／[独审](work/review-binary-gaussian-relative-remainder.md)、[TF 三阶流控制](work/triple-cumulant-flow-payment.md)／[独审](work/review-triple-cumulant-flow-payment.md)。三包各有一票完整非作者数学 PASS；报告采纳不增加数学票。\n\nSE 给 \\(\\|\\kappa_{6,0}(X,s^5)\\|^2\\le64\\alpha^2T_0\\) 和 \\(\\mathcal E_4''(0)\\le148\\alpha^2T_0\\)，只后者是初始导数；前者另有原固定实尺度传递。BU 将三块、四块完整余项控制为 \\(P_*(\\rho t)\\sqrt{T_0}\\)，细分原 Gaussian 观察后趋零。TF 给所有有限时间的实际 Poincaré 常数 \\(K_\\rho(t)=(e^{2\\rho t}-1)/(2\\rho)\\)，支付同场三阶交叉为当前四阶能量的倍数。\n\n正时间第五阶能量、源腿及低分块漂移仍须控制，尚无完整 \\(T_0=6VJ_3\\) 相对预算。后续发展53不在本批采用范围。原题的正非高斯幅度、固定纯幂、全网格及全部矩极限、OS 和完整 Möbius 共形性仍 OPEN；各 unit 平等、只读，旧后台终止及未发布恢复 UNKNOWN。\n\n## 历史接续记录：第三十七批，2026-10-09"
+        }
+      ],
+      "before": {
+        "path": "/workspace/scratch/98b049140eaa/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/ENTRY.md",
+        "bytes": 39576,
+        "lf": 253,
+        "cr": 0,
+        "sha256": "c49a8bb2dcfd48688f002451f09c67a11010549348828c21f87c9556e32eb899",
+        "git_blob_sha1": "919847a0cdbb1739ca1933ac102c9e65aaa4d99f"
+      }
+    },
+    {
+      "path": "README.md",
+      "hunks": [
+        {
+          "old": "## Result\n\n",
+          "new": "## Result\n\n### 第三十八批：六阶初值、Gaussian 余项与三阶流（2026-10-09）\n\n[报告](output/batch-38.md) · [报告审查](work/review-batch-38.md) · [来源](input/batch38-source.json) · [绑定审计](input/batch38-source-binding-audit.json)。原始完整目标仍开放。\n\n- [SE](work/sixth-cumulant-relative-energy.md)／[独审](work/review-sixth-cumulant-relative-energy.md)：零场六阶能量相对于原 \\(T_0\\) 的常数64界，以及初始四阶曲率常数148界；不把初始导数升级为正时间余项。\n- [BU](work/binary-gaussian-relative-remainder.md)／[独审](work/review-binary-gaussian-relative-remainder.md)：原实际 Gaussian 逐点揭示中的高分块总余项获得相对控制和细分衰减，低分块仍保留。\n- [TF](work/triple-cumulant-flow-payment.md)／[独审](work/review-triple-cumulant-flow-payment.md)：全有限时间的实际扩散方差界支付同场三阶交叉；第五阶及源腿残差继续留在积分因子公式中。\n- 三包各一票完整非作者数学审查。未取得完整正时间相对预算或原共形极限；后续发展53排除。\n\n"
+        }
+      ],
+      "before": {
+        "path": "/workspace/scratch/98b049140eaa/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/README.md",
+        "bytes": 62453,
+        "lf": 340,
+        "cr": 0,
+        "sha256": "af1c13020bb632e7f3a5ff08807eee4e9ba86437a5227e9bd4af36dec6d508f2",
+        "git_blob_sha1": "187efe74149841593b33f3bebb1996b4bad30c4e"
+      }
+    },
+    {
+      "path": "input/README.md",
+      "hunks": [
+        {
+          "old": "# Input\n\n",
+          "new": "# Input\n\n## 第三十八批来源与采用边界（2026-10-09）\n\n[batch38-source.json](batch38-source.json)保留 SE50、BU51、TF52 的九份作者 source／freeze／完整独审 source 原始 UTF-8 文本，以及各自 root 接收记录、报告冻结和已实际发布第37批完整回读。[报告审查](../work/review-batch-38.md)与[绑定审计](batch38-source-binding-audit.json)核定六份逐字复制、两处报告状态、五份导航和完整来源。\n\nSE 仅用已核读的 CJN 四阶单调性 \\(k=2\\) 及既有完整根展开；BU、TF 保留原适配、混合实场、实际过滤和全部出现标签。每位参与者的完整、有界及复用读取独立记录，历史 pending 与旧稿身份不改写。各包各一票完整非作者数学审查，作者和报告审查不增加数学票。发展53完全排除。\n\n第37批实际提交 1c3a6cbe255be6c3823fcbd6295b958ee398ffc3 的13件改变 raw 已回读；收据键缺失及已有时刻别名修复按真实发生保留。本批14:02:06 UTC 初始自有树591项相等，14:09:46 UTC 本地585个 blob 相等，目录及 PID/comm 仅属并发元数据。本批一次旧导航文件名猜测读取失败及文件清单定位修复保留。旧后台终止与未发布恢复 UNKNOWN；每次发布仍按最新父提交检查。\n\n"
+        }
+      ],
+      "before": {
+        "path": "/workspace/scratch/98b049140eaa/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/README.md",
+        "bytes": 40283,
+        "lf": 292,
+        "cr": 0,
+        "sha256": "1b947283b4dd2450d7cb886dad79425a62bf0ce378ee94339c4910790dde7713",
+        "git_blob_sha1": "ed3b5eed8e501f384e08d5aab53957e43de1d375"
+      }
+    },
+    {
+      "path": "work/ledger.md",
+      "hunks": [
+        {
+          "old": "## Current continuation: batch 37",
+          "new": "## Current continuation: batch 38\n\n2026-10-09 UTC. Adopt exact [SE](sixth-cumulant-relative-energy.md)/[review](review-sixth-cumulant-relative-energy.md), [BU](binary-gaussian-relative-remainder.md)/[review](review-binary-gaussian-relative-remainder.md), and [TF](triple-cumulant-flow-payment.md)/[review](review-triple-cumulant-flow-payment.md). [Report](../output/batch-38.md), [report review](review-batch-38.md), [source](../input/batch38-source.json), [binding audit](../input/batch38-source-binding-audit.json).\n\nSE pays the complete zero-field sixth energy by \\(64\\alpha^2T_0\\), including the original fixed-scale passage, and the finite initial fourth-energy curvature by \\(148\\alpha^2T_0\\). These initial derivative statements do not furnish a uniform positive-time Taylor remainder. BU pays the full three-/four-block Gaussian remainder by \\(P_*(\\rho t)\\sqrt{T_0}\\) and proves its decay under subdivision of the same actual experiment.\n\nTF proves \\(K_\\rho(t)=(e^{2\\rho t}-1)/(2\\rho)\\) for the finite actual diffusion and pays the same-time triple contraction by \\(b_\\rho(t)\\mathcal E_4(t)\\). The fifth energy and unsigned source leg remain in the exact residual integral. BU's different-past low-block drift is not identified with TF's common-field tensor.\n\nOne complete nonauthor mathematical vote per package; author and report checks add none. Development53 is excluded. The original \\(T_0=6VJ_3\\) positive-time budget and full non-Gaussian conformal limit remain OPEN. Other units stay equal and read only; old backend termination and unpublished recovery stay UNKNOWN.\n\n## Previous continuation: batch 37"
+        }
+      ],
+      "before": {
+        "path": "/workspace/scratch/98b049140eaa/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/ledger.md",
+        "bytes": 150143,
+        "lf": 1118,
+        "cr": 0,
+        "sha256": "b9e319fa192ac2d3dbc9596a75b134747eea98671cdd2c4be4628eeeaadebb15",
+        "git_blob_sha1": "3de690704445df7b44b04aff0c20ba703aff68f4"
+      }
+    },
+    {
+      "path": "work/open-estimates.md",
+      "hunks": [
+        {
+          "old": "更新：2026-10-09，第三十七批；",
+          "new": "更新：2026-10-09，第三十八批；"
+        },
+        {
+          "old": "## 第三十七批：已付移动 Hessian 的绝对积分，仍需原初始能量相对界",
+          "new": "## 第三十八批：初值与高分块已有相对控制，仍需正时间完整能量\n\n[SE](sixth-cumulant-relative-energy.md)／[独审](review-sixth-cumulant-relative-energy.md)、[BU](binary-gaussian-relative-remainder.md)／[独审](review-binary-gaussian-relative-remainder.md)、[TF](triple-cumulant-flow-payment.md)／[独审](review-triple-cumulant-flow-payment.md)按冻结原文采用。详见[报告](../output/batch-38.md)、[报告审查](review-batch-38.md)、[source](../input/batch38-source.json)和[绑定审计](../input/batch38-source-binding-audit.json)。\n\n零场六阶平方能量 \\(\\le64\\alpha^2T_0\\)，实际四阶初始曲率 \\(\\le148\\alpha^2T_0\\)；Gaussian 三块、四块余项 \\(\\le P_*(\\rho t)\\sqrt{T_0}\\) 并随真实区间细分衰减。原实际扩散的全有限时间 Poincaré 界将同场三阶交叉归入当前四阶能量。\n\n剩余必须支付正时间第五阶能量、源腿及低分块漂移，保住原全源、\\(q,V,T_0\\) 和输出法。时间零导数、另一绝对预算、不同过去张量的替换或无条件全时间源序都不能补上这一步。发展53不在本批采用范围；原题的全部量词和共形要求不变。\n\n## 第三十七批：已付移动 Hessian 的绝对积分，仍需原初始能量相对界"
+        }
+      ],
+      "before": {
+        "path": "/workspace/scratch/98b049140eaa/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/open-estimates.md",
+        "bytes": 114098,
+        "lf": 1385,
+        "cr": 0,
+        "sha256": "9459bbf18a7cf4e711621d4b5e9c11e3b72b662d18088311c6d15a79057c4955",
+        "git_blob_sha1": "12aa33574c7a0ee04a8721c6f4695b551fe1ab9c"
+      }
+    }
+  ],
+  "scope": "Exactly five navigation files and six literal hunks; whole forward/inverse equality required. All remaining old bytes unchanged.",
+  "development53": "excluded",
+  "mathematical_programs": 0
+}
