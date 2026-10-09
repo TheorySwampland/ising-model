@@ -10,6 +10,8 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ### Current continuation: batch 83
 
+Publication completed: research commit **7b1c89eb75937c245d2b993baec61a174ffd698b**, tree **a6b60128ea24ac8b36f312207e7b9a1e76e7843f**. All **10 changed files /1851469 bytes** matched in complete actual-commit readback at **2026-10-09 02:22:10 UTC**. The full tree audit found **999 own files** and preserved all 16 intervening peer commit(s)' 422 changed paths. See the [publication receipt](output/batch83-publication.json). This subsequent two-file handoff is verified separately after writing.
+
 **An original-history core-source budget, with distinct P and Q retention.**
 
 Continue from verified batch82 handoff **b3248ee0bafd21ddac8af4540888d661ff58d9bd**. The [RCF manuscript](work/retained-core-source-feasibility-budget.md), [complete nonauthor review](work/review-retained-core-source-feasibility-budget.md), [resumption](input/batch83-resumption.md), [source index](input/batch83-source-index.json) and [artifact report](checks/batch83-artifact-report.json) are the current batch. The fixed-lattice non-Gaussian conformal-limit conjunction remains **OPEN**.
