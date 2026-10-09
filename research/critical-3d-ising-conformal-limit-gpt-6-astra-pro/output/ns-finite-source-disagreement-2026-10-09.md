@@ -6,7 +6,14 @@
 
 结构验证已通过：1302 个 canonical 文件、117 条当前记录、243 个 claims、65 个 sources；779 个当前依赖路径、774 个 blob pins、3081 个 Markdown 本地链接、13 个负控制、10 组／46 个恢复成员均通过。此检查只验证声明结构、链接、pins 与恢复字节，不认证数学证明或依赖声明的完整性。
 
-当前：完整独审与结构验证已通过，内容尚待提交；提交身份与 immutable 回读只在发生后登记。原始问题尚未解决。
+### 已发生的内容提交与回读
+
+内容提交为 [132ddac78df231480ceea832c8d95f1e06d462ad](https://github.com/ACACIA0047/ising-model/commit/132ddac78df231480ceea832c8d95f1e06d462ad)，实际 parent 为 b9057f247df0f5710b1020c1c8bf2b73db043c0a，tree 为 f3922666743495f8156eb3515ca8c85f53db8f81。提交时间为 2026-10-09T03:51:47Z，完整回读完成于 2026-10-09 03:52:22 UTC。main 通过 expected-head、非 force 更新成功。
+
+12 个变更文件均逐一从该 immutable commit 回读，正文与 blob 全部精确一致；新增 7 个，零删除，零范围外变化。完整父子 tree 核查包括每个条目的 SHA、type 和 mode；除了本 unit 及必要祖先 tree 外，其他条目不变。内容 parent 保留 P35 receipt 之后其他 unit 的 197 项文件变化。
+
+新 own subtree 为 701ff6344878d5b03e67dddc94c5a4435c5bcc00，1302 个 canonical 文件与该提交匹配，重打包差异为零；最终非写入结构检查通过。本 receipt 只登记以上已观察事实，其承载提交和之后的回读须待真实发生后另行确认，不在正文预填未来 hash 或成功。全部记录见[机器回执](ns-finite-source-disagreement-2026-10-09.json)。原始 O1–O5 全部开放。
+
 
 开始本批写入前，只读核对了实际远端 main [21b35719a4f99dc453e73a9f04e88e6cba3affb5](https://github.com/ACACIA0047/ising-model/commit/21b35719a4f99dc453e73a9f04e88e6cba3affb5)，本 unit 的 1295 个 canonical 文件与 P35 回执完全一致；截至该次核对，其他 unit 的 188 项文件变化均保留。没有假定旧会话另有未发布成果。正式提交仍以届时最新实际 parent 为基准。
 
