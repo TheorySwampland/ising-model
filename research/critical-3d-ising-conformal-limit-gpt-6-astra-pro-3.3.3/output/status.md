@@ -174,6 +174,12 @@ foundation_audit 作者、transport_review 完整非作者审稿，CK1–18 PASS
 
 CP/KR/CO 作者分别为 new_unit_intake / transport_review / foundation_audit，完整非作者审稿分别为 foundation_audit / new_unit_intake / transport_review，均 PASS、零必改。八冻结包194件、六规范正文保持原字节；[报告](continuation-core-occupation-2026-10-09.md)、[采用审计](../input/core-occupation-source-audit.md)、[清单](../input/core-occupation-source-manifest.json)、[来源包](../input/core-occupation/README.md)和[Gaussian 实际成功回执](../input/core-occupation/gaussian-interface-publication-receipt.json)列明全部范围。P32 guarded fixed-R KL 可积性已经付清，但其所需率与本批无权逆折扣仍未付；原全实唯一非高斯共形极限仍 OPEN。
 
+## 第125批：分离源窗口与原查询初段的无条件消失
+
+[本批报告](continuation-separated-source-windows-2026-10-09.md) 采用 [SSW](../work/separated-source-windows-and-original-prefix-loss.md) 与 [完整非作者审查](../work/review-separated-source-windows-and-original-prefix-loss.md)。同一有限多源 current 的彼此远离固定根窗口，在完整整数计数 TV 中趋于独立局部 IIC；LOC 的原奇簇分解保留来源。原 Γ=ξ(π⊗π) 的相近/重复标记费用 ≤6N_L A_R/V_R+12N_L/√V_R，结合旧在线 2m 比较支付每个固定原 NS 查询段的首次分歧质量，无 H/IP-H、无 deficit-collapse 假设。
+
+存在全实参数确定性 m_R→∞ 的初段消失，未给增长率。实际原 answered completion 中任何 [0,1] 未来分数及 P45 χ 的 k<m_R 部分均消失；SSW20 晚期源响应、BFA 未来源费用与原非高斯共形目标仍 OPEN。TGT 唯一作者，NI 完整非作者审查 PASS/必改0/未决0；root 完整接收0新票，祖先票0。四份冻结对象、[来源台账](../input/separated-source-windows-original-prefix/source-identities.json)、[第124批实际回执](../input/publication-batch124.json)和 [Forum 实际回执](../input/forum-capped-terminal-natural-fk-2026-10-09.json)均保留。
+
 ## 第124批：截断后的原完成测度与终端方差
 
 [本批报告](continuation-capped-terminal-mismatch-2026-10-09.md) 采用 [CD-v2](../work/capped-original-completion-and-terminal-variance.md) 与 [完整非作者审查](../work/review-capped-original-completion-and-terminal-variance.md)。既定 CR 读答案前的似然截断、FD 的非增共同密度与 OC 的真实原侧完成给出 J_g≤Λ；于是整个普通终端的方差损失及 SP 正锥捕获费用之和不超过 min{m_g,Λδ}，无需初始 Lp。精确 proper-Q 加权 T 时刻等式无需逆似然矩，但仅用于 T 可测的完成密度；任意未来筛选只直接继承 P 侧上界与自身质量归一化的 fresh-spin 后果。
