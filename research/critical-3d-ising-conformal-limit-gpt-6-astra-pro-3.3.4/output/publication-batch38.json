@@ -1,0 +1,878 @@
+{
+  "schema": "ising334-executed-research-publication-receipt-v1",
+  "unit": "Ising 3.3.4",
+  "batch": 38,
+  "prepared_at_utc": "2026-10-09T10:42:45.749930+00:00",
+  "status": "The research commit is published and all27 complete original raw bodies have been byte-verified. This separate receipt makes no claim about its own future publication or readback.",
+  "research_publication": {
+    "unit": "Ising 3.3.4",
+    "batch": 38,
+    "phase": "batch38",
+    "attempt": 1,
+    "observed_at_utc": "2026-10-09 10:42:28 UTC",
+    "parent": "d1ee0054e22ef613217c1a03efa3a935720de973",
+    "parent_tree": "4620ea8d6651d97d722fe70cd1af58f9b81f6b2d",
+    "tree": "635a17e9bcc6e9f81dbc3ef5c8decdba28bacc22",
+    "commit": "1f03b04326ade805003edbdf317f21caa71ac083",
+    "commit_response": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "sha": "1f03b04326ade805003edbdf317f21caa71ac083"
+      },
+      "isError": false
+    },
+    "ref_response": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "success": true
+      },
+      "isError": false
+    },
+    "published": true,
+    "expected_sha": "d1ee0054e22ef613217c1a03efa3a935720de973",
+    "force": false
+  },
+  "research_full_raw_readback": {
+    "unit": "Ising 3.3.4",
+    "batch": 38,
+    "commit": "1f03b04326ade805003edbdf317f21caa71ac083",
+    "verified_at_utc": "2026-10-09T10:42:38.990003+00:00",
+    "files": [
+      {
+        "index": 0,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/linear-cubic-source-routing-batch38.md",
+        "ref": "1f03b04326ade805003edbdf317f21caa71ac083",
+        "returned_sha": "9a74ff661ce1be00861a2fec736b6040f28397c3",
+        "bytes": 15991,
+        "LF": 214,
+        "CR": 0,
+        "git_blob": "9a74ff661ce1be00861a2fec736b6040f28397c3",
+        "sha256": "195c41d633941681ed70091b44832bd18fbd945635efe686fa08fb4495cea5bf",
+        "complete_raw_equal": true
+      },
+      {
+        "index": 1,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/linear-cubic-source-routing-sources-batch38.json",
+        "ref": "1f03b04326ade805003edbdf317f21caa71ac083",
+        "returned_sha": "cbfce8081c0cd71b849a5414428b0fe6a4f0701c",
+        "bytes": 42075,
+        "LF": 896,
+        "CR": 0,
+        "git_blob": "cbfce8081c0cd71b849a5414428b0fe6a4f0701c",
+        "sha256": "4b148afd9078c0c095e9973b1e580ce7a40c8a0e41eb108d1a939b9b7ecf780a",
+        "complete_raw_equal": true
+      },
+      {
+        "index": 2,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/linear-cubic-source-routing-freeze-batch38.json",
+        "ref": "1f03b04326ade805003edbdf317f21caa71ac083",
+        "returned_sha": "f6b55f50add9c5589117279eefc5a8222f194e18",
+        "bytes": 6464,
+        "LF": 148,
+        "CR": 0,
+        "git_blob": "f6b55f50add9c5589117279eefc5a8222f194e18",
+        "sha256": "b4db7fc9d5032fb62eaa419b21f2d3f846175f76ba7a7b9ef834c6f95c3ce45e",
+        "complete_raw_equal": true
+      },
+      {
+        "index": 3,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-linear-cubic-source-routing-batch38.md",
+        "ref": "1f03b04326ade805003edbdf317f21caa71ac083",
+        "returned_sha": "c9dbb83a120d293e40d9bd39a9e300505503d98b",
+        "bytes": 17496,
+        "LF": 107,
+        "CR": 0,
+        "git_blob": "c9dbb83a120d293e40d9bd39a9e300505503d98b",
+        "sha256": "bcf303da9077214a5104e558fe9435b86b44c2d430017901b845fbe914372be7",
+        "complete_raw_equal": true
+      },
+      {
+        "index": 4,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/review-linear-cubic-source-routing-sources-batch38.json",
+        "ref": "1f03b04326ade805003edbdf317f21caa71ac083",
+        "returned_sha": "1b167402950676fb4ae3e304aa70c10b25ec6c89",
+        "bytes": 83911,
+        "LF": 1811,
+        "CR": 0,
+        "git_blob": "1b167402950676fb4ae3e304aa70c10b25ec6c89",
+        "sha256": "c15fdc6f7940baa4ad9caa4cf11be5a5b31b68100bad1451fb0e10c2731db086",
+        "complete_raw_equal": true
+      },
+      {
+        "index": 5,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/review-linear-cubic-source-routing-freeze-batch38.json",
+        "ref": "1f03b04326ade805003edbdf317f21caa71ac083",
+        "returned_sha": "28e0fad4ce21e8b756321e33c6ba22de2d98618f",
+        "bytes": 7603,
+        "LF": 183,
+        "CR": 0,
+        "git_blob": "28e0fad4ce21e8b756321e33c6ba22de2d98618f",
+        "sha256": "505ece3303386e3a2e028158dd43b75a16717ff9636c5e2368693e8860af5a69",
+        "complete_raw_equal": true
+      },
+      {
+        "index": 6,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/first-mismatch-variance-transfer-batch38.md",
+        "ref": "1f03b04326ade805003edbdf317f21caa71ac083",
+        "returned_sha": "b4d89725f1e60d902e44ecbca7d4e569b65a0184",
+        "bytes": 17546,
+        "LF": 171,
+        "CR": 0,
+        "git_blob": "b4d89725f1e60d902e44ecbca7d4e569b65a0184",
+        "sha256": "7de8a1d5f34e11d1f184018f3e9e0f5045c79e15ee6dbc876f08e43321a6586c",
+        "complete_raw_equal": true
+      },
+      {
+        "index": 7,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/first-mismatch-variance-transfer-sources-batch38.json",
+        "ref": "1f03b04326ade805003edbdf317f21caa71ac083",
+        "returned_sha": "1ebce2ac2f2d2e1b29c651939150f2d11fde27ec",
+        "bytes": 27948,
+        "LF": 636,
+        "CR": 0,
+        "git_blob": "1ebce2ac2f2d2e1b29c651939150f2d11fde27ec",
+        "sha256": "00733bb834702b86cdaac5736b41cd59c9652d1d33e9eb444abf5c3a7a03e65c",
+        "complete_raw_equal": true
+      },
+      {
+        "index": 8,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/first-mismatch-variance-transfer-freeze-batch38.json",
+        "ref": "1f03b04326ade805003edbdf317f21caa71ac083",
+        "returned_sha": "7956744014de285d843f0f74ad70c3c18888dd7c",
+        "bytes": 7997,
+        "LF": 192,
+        "CR": 0,
+        "git_blob": "7956744014de285d843f0f74ad70c3c18888dd7c",
+        "sha256": "fb2d0196814d27fd297e84f73c38edbc3b29af974bd6b793e8f7633908c7dc47",
+        "complete_raw_equal": true
+      },
+      {
+        "index": 9,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-first-mismatch-variance-transfer-batch38.md",
+        "ref": "1f03b04326ade805003edbdf317f21caa71ac083",
+        "returned_sha": "cd1bf8211b6b4a6c2193fcbb424454a677c892f3",
+        "bytes": 19211,
+        "LF": 111,
+        "CR": 0,
+        "git_blob": "cd1bf8211b6b4a6c2193fcbb424454a677c892f3",
+        "sha256": "a669f0c22257fdf5bf8b45f32c83686069f6c677d829923ca8e1dcd3ecfa3a6c",
+        "complete_raw_equal": true
+      },
+      {
+        "index": 10,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/review-first-mismatch-variance-transfer-sources-batch38.json",
+        "ref": "1f03b04326ade805003edbdf317f21caa71ac083",
+        "returned_sha": "6ae2e2474feb55e8253c0968c8b72bdf22feca2c",
+        "bytes": 70487,
+        "LF": 1638,
+        "CR": 0,
+        "git_blob": "6ae2e2474feb55e8253c0968c8b72bdf22feca2c",
+        "sha256": "aea7751a0df2e69697c3a6be60fffe9cc3f6cd27b103bf5e82b45f9e4bd5f5e2",
+        "complete_raw_equal": true
+      },
+      {
+        "index": 11,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/review-first-mismatch-variance-transfer-freeze-batch38.json",
+        "ref": "1f03b04326ade805003edbdf317f21caa71ac083",
+        "returned_sha": "b65edf2d5f2f1c5aba42096621740406a2112dc7",
+        "bytes": 6502,
+        "LF": 127,
+        "CR": 0,
+        "git_blob": "b65edf2d5f2f1c5aba42096621740406a2112dc7",
+        "sha256": "b4910572454453b540e2c50c192d93ef68664b86bff26e156aa2a6068f088185",
+        "complete_raw_equal": true
+      },
+      {
+        "index": 12,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/source-accounting-batch38.md",
+        "ref": "1f03b04326ade805003edbdf317f21caa71ac083",
+        "returned_sha": "fb380c605cf245c73d5941b162b5ef71b4ff90e4",
+        "bytes": 11049,
+        "LF": 60,
+        "CR": 0,
+        "git_blob": "fb380c605cf245c73d5941b162b5ef71b4ff90e4",
+        "sha256": "3d40d8ab668094761e4a83e145376ffa81d565f0fb505df6a7e24ec4be70db3a",
+        "complete_raw_equal": true
+      },
+      {
+        "index": 13,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/source-accounting-batch38.json",
+        "ref": "1f03b04326ade805003edbdf317f21caa71ac083",
+        "returned_sha": "bf1a7574ef6836a61f3371d2c312befe08a64ba0",
+        "bytes": 452779,
+        "LF": 9600,
+        "CR": 0,
+        "git_blob": "bf1a7574ef6836a61f3371d2c312befe08a64ba0",
+        "sha256": "9a093a75c9b9778c17b865a17e1f4316c9964dbfa44b139ba8e2260ffcb66a31",
+        "complete_raw_equal": true
+      },
+      {
+        "index": 14,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/source-accounting-freeze-batch38.json",
+        "ref": "1f03b04326ade805003edbdf317f21caa71ac083",
+        "returned_sha": "6459ec00cc5c178d8d13c9ab36af4a0ddb50c2d4",
+        "bytes": 9146,
+        "LF": 212,
+        "CR": 0,
+        "git_blob": "6459ec00cc5c178d8d13c9ab36af4a0ddb50c2d4",
+        "sha256": "df4e47ce34924c39abae501f2a3de4d586e8222cf8d9f741450d88c5b0180e99",
+        "complete_raw_equal": true
+      },
+      {
+        "index": 15,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/output/batch-38.md",
+        "ref": "1f03b04326ade805003edbdf317f21caa71ac083",
+        "returned_sha": "ca5124a6f5fd29056eed5702ef6de1bdd584cb95",
+        "bytes": 22689,
+        "LF": 311,
+        "CR": 0,
+        "git_blob": "ca5124a6f5fd29056eed5702ef6de1bdd584cb95",
+        "sha256": "fee43264a0a2718b677cb06a1c847493635bccc2e9c112571d535e6f848c96aa",
+        "complete_raw_equal": true
+      },
+      {
+        "index": 16,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/batch38-source.json",
+        "ref": "1f03b04326ade805003edbdf317f21caa71ac083",
+        "returned_sha": "e999964d0bceebf93ca75e65bbdb1c6b4737b74b",
+        "bytes": 169905,
+        "LF": 4265,
+        "CR": 0,
+        "git_blob": "e999964d0bceebf93ca75e65bbdb1c6b4737b74b",
+        "sha256": "ca0265ceb4bbff2e6ba82d04c19f93ec2979cd43bebc074731dd99ccd3e1f833",
+        "complete_raw_equal": true
+      },
+      {
+        "index": 17,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/remote-main-intake-batch38.md",
+        "ref": "1f03b04326ade805003edbdf317f21caa71ac083",
+        "returned_sha": "1d067b8c5af85ad75fd373ab6216e041b4982e6f",
+        "bytes": 4072,
+        "LF": 41,
+        "CR": 0,
+        "git_blob": "1d067b8c5af85ad75fd373ab6216e041b4982e6f",
+        "sha256": "ed099855f83fd0c0715f30f43abb9aecc29eb837855c3f449c4d0d074770134b",
+        "complete_raw_equal": true
+      },
+      {
+        "index": 18,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/adoption-scope-batch38.md",
+        "ref": "1f03b04326ade805003edbdf317f21caa71ac083",
+        "returned_sha": "35ce73610ed0eead372622717d15018f010afdcd",
+        "bytes": 3782,
+        "LF": 27,
+        "CR": 0,
+        "git_blob": "35ce73610ed0eead372622717d15018f010afdcd",
+        "sha256": "781809a525dcd8c29da9e1a93d72292c35ae0e085500f63a6e435141b147c2d8",
+        "complete_raw_equal": true
+      },
+      {
+        "index": 19,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/ENTRY.md",
+        "ref": "1f03b04326ade805003edbdf317f21caa71ac083",
+        "returned_sha": "88bb6690a02746a990de386efb7870d490c825d0",
+        "bytes": 26369,
+        "LF": 145,
+        "CR": 0,
+        "git_blob": "88bb6690a02746a990de386efb7870d490c825d0",
+        "sha256": "1484e12add09905485e35cd1f4fd7b825632c4c4caad20ade0d2bf8f5b4196e6",
+        "complete_raw_equal": true
+      },
+      {
+        "index": 20,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/README.md",
+        "ref": "1f03b04326ade805003edbdf317f21caa71ac083",
+        "returned_sha": "2df27726a2143acc6e34f2ab1e5839a36367cb53",
+        "bytes": 97910,
+        "LF": 700,
+        "CR": 0,
+        "git_blob": "2df27726a2143acc6e34f2ab1e5839a36367cb53",
+        "sha256": "6d505163aa726a687889126a7b779c18bd069d95fdda18ea9b5f731816df0fcc",
+        "complete_raw_equal": true
+      },
+      {
+        "index": 21,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/README.md",
+        "ref": "1f03b04326ade805003edbdf317f21caa71ac083",
+        "returned_sha": "3985386a45775c040d02cd7998fcb226f89369c5",
+        "bytes": 47830,
+        "LF": 307,
+        "CR": 0,
+        "git_blob": "3985386a45775c040d02cd7998fcb226f89369c5",
+        "sha256": "d7d0da3114a6f262c9a6c8e52dbd912935eab01b291ba9d73c9a9af0da5338e8",
+        "complete_raw_equal": true
+      },
+      {
+        "index": 22,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/output/status.md",
+        "ref": "1f03b04326ade805003edbdf317f21caa71ac083",
+        "returned_sha": "0b2926dc176bf16bfd3d85128078e5d2e1bbbb7e",
+        "bytes": 258366,
+        "LF": 2657,
+        "CR": 0,
+        "git_blob": "0b2926dc176bf16bfd3d85128078e5d2e1bbbb7e",
+        "sha256": "32baccc7b1d4a560d06721cc06f38c3fcbc619665e8e96494caa4639915b1362",
+        "complete_raw_equal": true
+      },
+      {
+        "index": 23,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/research-log.md",
+        "ref": "1f03b04326ade805003edbdf317f21caa71ac083",
+        "returned_sha": "3a3cfd21862f2fa5dfeeb5ed4b763aaf1c95dc06",
+        "bytes": 173283,
+        "LF": 867,
+        "CR": 0,
+        "git_blob": "3a3cfd21862f2fa5dfeeb5ed4b763aaf1c95dc06",
+        "sha256": "2d4e1a44877a277c338c326c4b980e1434e3af36cb312438bd5039ed18b7aa6d",
+        "complete_raw_equal": true
+      },
+      {
+        "index": 24,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/check/README.md",
+        "ref": "1f03b04326ade805003edbdf317f21caa71ac083",
+        "returned_sha": "27e0048dfaa225d99428cd9dc63e5fe6586119c7",
+        "bytes": 69365,
+        "LF": 467,
+        "CR": 0,
+        "git_blob": "27e0048dfaa225d99428cd9dc63e5fe6586119c7",
+        "sha256": "34795c482d2980b84658bd5345c2132024d5380218a2b8df52a44c9a5d412595",
+        "complete_raw_equal": true
+      },
+      {
+        "index": 25,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/check-batch38-report-transcription.md",
+        "ref": "1f03b04326ade805003edbdf317f21caa71ac083",
+        "returned_sha": "bf993687dd04a9bbcf17689a4fa0e10cbab1476c",
+        "bytes": 15616,
+        "LF": 83,
+        "CR": 0,
+        "git_blob": "bf993687dd04a9bbcf17689a4fa0e10cbab1476c",
+        "sha256": "68ead7ce9e12b0a24cba3841f707f395aaef52d1ffd71eb36f9eba71068c0c89",
+        "complete_raw_equal": true
+      },
+      {
+        "index": 26,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/check/batch38-manifest.json",
+        "ref": "1f03b04326ade805003edbdf317f21caa71ac083",
+        "returned_sha": "886c4fecb535a44d4683886783857a7903578e7a",
+        "bytes": 175578,
+        "LF": 2707,
+        "CR": 0,
+        "git_blob": "886c4fecb535a44d4683886783857a7903578e7a",
+        "sha256": "20b09565783eda51e779ebaa689570d8d9d0484be1a5b5e5e80d23af29e76296",
+        "complete_raw_equal": true
+      }
+    ],
+    "count": 27,
+    "bytes": 1860970,
+    "complete_original_raw_UTF8": true,
+    "no_line_bounds": true,
+    "all_exact_bytes_equal": true,
+    "all_five_identities_equal": true,
+    "raw_index_identity": {
+      "local_path": "/workspace/scratch/8e5a123ef71e/batch38-raw-index.json",
+      "bytes": 548,
+      "LF": 18,
+      "CR": 0,
+      "git_blob": "be98566f8e84c89a87a9f031ffa09600122d063e",
+      "sha256": "e86599b7d6eecda4683003abd499bdaae8fbe129dea769f41fec0ab6f194801b"
+    },
+    "raw_failures": [],
+    "mathematical_programs": 0,
+    "launcher": "uv run --no-project python"
+  },
+  "research_commit_url": "https://github.com/ACACIA0047/ising-model/commit/1f03b04326ade805003edbdf317f21caa71ac083",
+  "report_url": "https://github.com/ACACIA0047/ising-model/blob/1f03b04326ade805003edbdf317f21caa71ac083/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/output/batch-38.md",
+  "manifest": {
+    "path": "check/batch38-manifest.json",
+    "bytes": 175578,
+    "LF": 2707,
+    "CR": 0,
+    "git_blob": "886c4fecb535a44d4683886783857a7903578e7a",
+    "sha256": "20b09565783eda51e779ebaa689570d8d9d0484be1a5b5e5e80d23af29e76296"
+  },
+  "complete_final_check": {
+    "unit": "Ising 3.3.4",
+    "batch": 38,
+    "verified_at_utc": "2026-10-09T10:40:46.998135+00:00",
+    "explicit_final_freeze_received": true,
+    "root_complete_final_check_read": true,
+    "root_read_scope": "Complete final check83LF read; complete companion parsed and all non-inventory fields displayed/read untruncated. All96 bound paths independently rehashed. Root formal311LF/map41LF/scope27LF and all nine navigation new strings read in full as separately recorded; earlier submission pending is preserved, actual formal readback is separately bound. LR214+review107 and FMV171+review111 full603LF, four original freezes650LF, sourceprep memo60/freeze212, frozen draft301 and all40 actor-reading-role-use projections read in recorded phases. No new deep-ancestor proof or mathematical review vote is inferred from metadata.",
+    "check": {
+      "path": "check-batch38-report-transcription.md",
+      "bytes": 15616,
+      "LF": 83,
+      "CR": 0,
+      "git_blob": "bf993687dd04a9bbcf17689a4fa0e10cbab1476c",
+      "sha256": "68ead7ce9e12b0a24cba3841f707f395aaef52d1ffd71eb36f9eba71068c0c89"
+    },
+    "identity_record": {
+      "path": "check-batch38-report-transcription-identities.json",
+      "bytes": 40905,
+      "LF": 949,
+      "CR": 0,
+      "git_blob": "ef58e3b9b4ee7c2deaf4ce7c3424a0f37a90730f",
+      "sha256": "9485b8740f30f6d91052be30917870e0f9ec0b3ddfb512a61382e87892803699"
+    },
+    "direct_distinct_local_paths": 96,
+    "all_distinct_local_paths": 899,
+    "source_counts": {
+      "original_objects": 12,
+      "total_original_bytes": 323231,
+      "original_ledgers": 4,
+      "source_occurrences": 40,
+      "unique_direct_source_blobs": 19,
+      "recursive_identity_claims": 230,
+      "unique_recursive_paths": 43,
+      "historical_binding_occurrences": 67,
+      "unique_historical_triples": 17,
+      "historical_refs": 3,
+      "new_math_review_votes": 0,
+      "all_copied_objects": 15,
+      "all_copied_bytes": 796205,
+      "all_copied_LF": 16106,
+      "primary_objects": 1,
+      "primary_actor_occurrences": 2,
+      "primary_raw_bodies_copied": 0,
+      "external_QVL_originals": 4,
+      "navigation_restorations": 4,
+      "current_source_counts": {
+        "unique_blobs_with_matches": 17,
+        "unique_matching_paths": 66,
+        "bound_occurrences": 36
+      }
+    },
+    "packet_counts": {
+      "originals": 12,
+      "original_bytes": 323231,
+      "original_LF": 6234,
+      "additional_metadata": 3,
+      "additional_metadata_bytes": 472974,
+      "all_copied_objects": 15,
+      "all_copied_bytes": 796205,
+      "all_copied_LF": 16106
+    },
+    "links": {
+      "existing": 51,
+      "https": 3,
+      "anchor": 0,
+      "pending": 9,
+      "total": 63,
+      "subject": 33,
+      "navigation": 30,
+      "table_rows": 25
+    },
+    "formal_readback": {
+      "identity": {
+        "local_path": "/workspace/scratch/8e5a123ef71e/batch38-root-formal-readback.json",
+        "bytes": 4139,
+        "LF": 81,
+        "CR": 0,
+        "git_blob": "9bcc6c1b60a404fc9a39e8b5239ffaa18c554ea6",
+        "sha256": "ce0196b17168b21df381b0d6a403e411a95d61339c5633a190a9d302e26afb2c"
+      },
+      "record": {
+        "unit": "Ising 3.3.4",
+        "batch": 38,
+        "recorded_at_utc": "2026-10-09T10:36:22.920989+00:00",
+        "status": "Complete formal readback actually performed after the earlier submission-verification record; no original record revised.",
+        "submission_identity": {
+          "local_path": "/workspace/scratch/8e5a123ef71e/batch38-report-submitted-identities.json",
+          "bytes": 6682,
+          "LF": 171,
+          "CR": 0,
+          "git_blob": "4d34fb4a98e9c57273f7672c2d660264520ee3ab",
+          "sha256": "061abddea4e5a84bda2f273f43ad41999e63ce3a88daf92c12aacf62f3199a26"
+        },
+        "submission_verification_identity": {
+          "local_path": "/workspace/scratch/8e5a123ef71e/batch38-root-submission-verification.json",
+          "bytes": 21651,
+          "LF": 532,
+          "CR": 0,
+          "git_blob": "894b6766af66f64b7cf0bbdb309b4b32375d250e",
+          "sha256": "ffff765a58f0c2f5df602b86aede7786ea15fb5791190a6dd0e8c49d1c62d91c"
+        },
+        "navigation_identity": {
+          "local_path": "/workspace/scratch/8e5a123ef71e/batch38-navigation-identities.json",
+          "bytes": 14837,
+          "LF": 149,
+          "CR": 0,
+          "git_blob": "21cc37d92ae75c730276e9a4f74e3d64184beae8",
+          "sha256": "32daf1ba266abbc5cf4e9aace5de0dd1788e68ee9f7a20663ffbf78b7a443815"
+        },
+        "subjects": [
+          {
+            "path": "output/batch-38.md",
+            "local_path": "/workspace/scratch/8e5a123ef71e/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/output/batch-38.md",
+            "bytes": 22689,
+            "LF": 311,
+            "CR": 0,
+            "git_blob": "ca5124a6f5fd29056eed5702ef6de1bdd584cb95",
+            "sha256": "fee43264a0a2718b677cb06a1c847493635bccc2e9c112571d535e6f848c96aa"
+          },
+          {
+            "path": "input/batch38-source.json",
+            "local_path": "/workspace/scratch/8e5a123ef71e/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/batch38-source.json",
+            "bytes": 169905,
+            "LF": 4265,
+            "CR": 0,
+            "git_blob": "e999964d0bceebf93ca75e65bbdb1c6b4737b74b",
+            "sha256": "ca0265ceb4bbff2e6ba82d04c19f93ec2979cd43bebc074731dd99ccd3e1f833"
+          },
+          {
+            "path": "input/remote-main-intake-batch38.md",
+            "local_path": "/workspace/scratch/8e5a123ef71e/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/remote-main-intake-batch38.md",
+            "bytes": 4072,
+            "LF": 41,
+            "CR": 0,
+            "git_blob": "1d067b8c5af85ad75fd373ab6216e041b4982e6f",
+            "sha256": "ed099855f83fd0c0715f30f43abb9aecc29eb837855c3f449c4d0d074770134b"
+          },
+          {
+            "path": "input/adoption-scope-batch38.md",
+            "local_path": "/workspace/scratch/8e5a123ef71e/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/adoption-scope-batch38.md",
+            "bytes": 3782,
+            "LF": 27,
+            "CR": 0,
+            "git_blob": "35ce73610ed0eead372622717d15018f010afdcd",
+            "sha256": "781809a525dcd8c29da9e1a93d72292c35ae0e085500f63a6e435141b147c2d8"
+          }
+        ],
+        "root_actual_complete_formal_reading": {
+          "report_LF": 311,
+          "map_LF": 41,
+          "adoption_scope_LF": 27,
+          "navigation_new_strings": 9,
+          "all_untruncated": true,
+          "scope": "The immediately preceding complete tool display of all three Markdown subjects and all nine new navigation strings was read in full. Current identities rechecked unchanged. The large source JSON was previously parsed and independently byte-reconstructed, with all forty actor-reading-role-use projections and all new scope/count/role/execution fields read as recorded in root adoption and material verification. This is not a claim of fresh reading of every embedded ancestor proof or entire metadata inventory."
+        },
+        "root_conclusion": "Formal report faithfully states LR and FMV hypotheses, proofs and genuine nonauthor review status. Exact normalization, actual Q/P distinctions, predictable prequery geometry, actual decrement terminal density, original source/current laws, order of limits, fresh-spin scope and unpaid full target remain explicit. No mandatory transcription correction found.",
+        "metadata_launcher": "uv run --no-project python",
+        "mathematical_programs": 0,
+        "new_mathematical_votes": 0,
+        "original_problem": "OPEN; neither proved nor refuted"
+      }
+    },
+    "table_count_clarification": "Root historical table_rows25 is a lexical count of pipe-leading lines. One is the |Gamma| size formula in B38.4; actual Markdown table rows24 including three headers and three separators, data18. No正文 claim25 and no old record changed.",
+    "metadata_launcher": "uv run --no-project python",
+    "mathematical_programs": 0,
+    "new_mathematical_review_votes": 0,
+    "other_unit_writes": 0,
+    "execution": "Root B38 frozen-material, index/navigation and submission helpers passed first runs. Earlier source/index metadata display truncation was repaired by explicit bounded projections; not counted as unseen proof reading. The root historical pipe-leading count25 remains unchanged and is clarified as24 actual table rows/18data rows. Final checker four schema-only failures before output and fifth PASS, earlier preparation historical-draft identity failure, native sourceprep failures and response prefreeze draft corrections remain in their original frozen records. Current complete final check/companion field displays were untruncated. No root B38 remote-request failure has occurred at this preparation stage.",
+    "publication_parent_tree_check": {
+      "identity": {
+        "local_path": "/workspace/scratch/8e5a123ef71e/batch38-publication-parent-verification.json",
+        "bytes": 219554,
+        "LF": 5063,
+        "CR": 0,
+        "git_blob": "7b730008d61f5258466484f43618dcb136c6c213",
+        "sha256": "92e446397ecaf655a8f6c07157f597df01e97828cac0d1083bb6f11b20f28d6a"
+      },
+      "record": {
+        "PASS": true,
+        "root_tree": "b8b1b4b76a9c86fcca9d7f80329f185710d2e8ed",
+        "total_entries": 12487,
+        "non_directory": 11480,
+        "directory_objects_including_root": 1008,
+        "all_directory_hashes_verified": true,
+        "source_kind": "assembled immutable nontruncated subtrees",
+        "main": "7ca8a68d738704c3f54ce4b2f7c49c2868aa5200",
+        "verified_at_utc": "2026-10-09T10:36:44.631085+00:00",
+        "source": {
+          "local_path": "/workspace/scratch/8e5a123ef71e/batch38-publication-parent.json",
+          "bytes": 5028732,
+          "LF": 99179,
+          "CR": 0,
+          "git_blob": "8505fd9e0f6391e49d6529f8bcea5009d87ed1a5",
+          "sha256": "cc273c29257212c90f7d55be3ba751a28621133023b770d7dd114cea621456e0"
+        },
+        "launcher": "uv run --no-project python",
+        "mathematical_programs": 0
+      }
+    }
+  },
+  "source_and_role_counts": {
+    "original_objects": 12,
+    "total_original_bytes": 323231,
+    "original_ledgers": 4,
+    "source_occurrences": 40,
+    "unique_direct_source_blobs": 19,
+    "recursive_identity_claims": 230,
+    "unique_recursive_paths": 43,
+    "historical_binding_occurrences": 67,
+    "unique_historical_triples": 17,
+    "historical_refs": 3,
+    "new_math_review_votes": 0,
+    "all_copied_objects": 15,
+    "all_copied_bytes": 796205,
+    "all_copied_LF": 16106,
+    "primary_objects": 1,
+    "primary_actor_occurrences": 2,
+    "primary_raw_bodies_copied": 0,
+    "external_QVL_originals": 4,
+    "navigation_restorations": 4,
+    "current_source_counts": {
+      "unique_blobs_with_matches": 17,
+      "unique_matching_paths": 66,
+      "bound_occurrences": 36
+    }
+  },
+  "actual_preservation": {
+    "research_CAS_attempts": 1,
+    "attempt_records": [
+      {
+        "unit": "Ising 3.3.4",
+        "batch": 38,
+        "phase": "batch38",
+        "attempt": 1,
+        "observed_at_utc": "2026-10-09 10:42:28 UTC",
+        "parent": "d1ee0054e22ef613217c1a03efa3a935720de973",
+        "parent_tree": "4620ea8d6651d97d722fe70cd1af58f9b81f6b2d",
+        "tree": "635a17e9bcc6e9f81dbc3ef5c8decdba28bacc22",
+        "commit": "1f03b04326ade805003edbdf317f21caa71ac083",
+        "commit_response": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Action completed."
+            }
+          ],
+          "structuredContent": {
+            "sha": "1f03b04326ade805003edbdf317f21caa71ac083"
+          },
+          "isError": false
+        },
+        "ref_response": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Action completed."
+            }
+          ],
+          "structuredContent": {
+            "success": true
+          },
+          "isError": false
+        },
+        "published": true,
+        "expected_sha": "d1ee0054e22ef613217c1a03efa3a935720de973",
+        "force": false
+      }
+    ],
+    "actual_parent": "d1ee0054e22ef613217c1a03efa3a935720de973",
+    "actual_parent_tree": "4620ea8d6651d97d722fe70cd1af58f9b81f6b2d",
+    "expected_sha": "d1ee0054e22ef613217c1a03efa3a935720de973",
+    "force": false,
+    "candidate_verification": {
+      "schema": "guarded-repository-publication-v1",
+      "mode": "candidate",
+      "unit": "Ising 3.3.4",
+      "batch": 38,
+      "verified_at_utc": "2026-10-09T10:42:23.545525+00:00",
+      "parent_snapshot_identity": {
+        "local_path": "/workspace/scratch/8e5a123ef71e/batch38-actual-publication-parent-01.json",
+        "bytes": 5080910,
+        "LF": 100152,
+        "CR": 0,
+        "git_blob": "d3836093313ee171f53e13db29a0b365d0e2c0ce",
+        "sha256": "894746fb7811fa013888efb8fcfc376cf416b724a734bfb9b60b08da03a361b8"
+      },
+      "payload_identity": {
+        "local_path": "/workspace/scratch/8e5a123ef71e/batch38-publication-payload.json",
+        "bytes": 12293,
+        "LF": 317,
+        "CR": 0,
+        "git_blob": "7d758768fcf9c9c6819cdc574434c47c8d7db79e",
+        "sha256": "61aefe0ed135fafd94f09c2c1b91ef18ad297080badad53ef2e12514ec2c91ea"
+      },
+      "parent": "d1ee0054e22ef613217c1a03efa3a935720de973",
+      "parent_tree": "4620ea8d6651d97d722fe70cd1af58f9b81f6b2d",
+      "parent_leaves": 11585,
+      "parent_git_tree_hashes_verified": 1027,
+      "selected": 27,
+      "selected_bytes": 1860970,
+      "mathematical_programs": 0,
+      "launcher": "uv run --no-project python",
+      "candidate_snapshot_identity": {
+        "local_path": "/workspace/scratch/8e5a123ef71e/batch38-candidate-tree-01.json",
+        "bytes": 5087156,
+        "LF": 100275,
+        "CR": 0,
+        "git_blob": "cdf43200c2889e1d8aad45d9f2e57ea82e69d071",
+        "sha256": "92a3ccb2e8ad40de9f977ea3090b571ace36001cdcd7c52224f9f6f91bf5ede9"
+      },
+      "tree": "635a17e9bcc6e9f81dbc3ef5c8decdba28bacc22",
+      "candidate_leaves": 11606,
+      "candidate_git_tree_hashes_verified": 1027,
+      "candidate_own_leaves": 834,
+      "every_unselected_mode_type_blob_preserved": true,
+      "unselected_preserved": 11579,
+      "changed_paths": [
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/ENTRY.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/README.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/check/README.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/check/batch38-manifest.json",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/README.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/adoption-scope-batch38.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/batch38-source.json",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/first-mismatch-variance-transfer-freeze-batch38.json",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/first-mismatch-variance-transfer-sources-batch38.json",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/linear-cubic-source-routing-freeze-batch38.json",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/linear-cubic-source-routing-sources-batch38.json",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/remote-main-intake-batch38.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/review-first-mismatch-variance-transfer-freeze-batch38.json",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/review-first-mismatch-variance-transfer-sources-batch38.json",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/review-linear-cubic-source-routing-freeze-batch38.json",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/review-linear-cubic-source-routing-sources-batch38.json",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/source-accounting-batch38.json",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/source-accounting-freeze-batch38.json",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/output/batch-38.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/output/status.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/check-batch38-report-transcription.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/first-mismatch-variance-transfer-batch38.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/linear-cubic-source-routing-batch38.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/research-log.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-first-mismatch-variance-transfer-batch38.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-linear-cubic-source-routing-batch38.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/source-accounting-batch38.md"
+      ],
+      "added": 21,
+      "deleted": 0
+    },
+    "all_unselected_mode_type_blob_preserved": true,
+    "unselected_preserved": 11579,
+    "selected_new": 21,
+    "selected_navigation_modified": 6,
+    "deletions": 0,
+    "other_unit_writes": 0,
+    "blind_retries": 0
+  },
+  "receipt_preparation_snapshot": {
+    "identity": {
+      "local_path": "/workspace/scratch/8e5a123ef71e/batch38-receipt-parent.json",
+      "bytes": 5089063,
+      "LF": 100320,
+      "CR": 0,
+      "git_blob": "9f31b985d5c70bc83abd13e4c1ffb93acaf03835",
+      "sha256": "4f88ff0679b81b9811c4179e85772a3422cb845ebae53c891e15632830c2b3f6"
+    },
+    "observed_at_utc": "2026-10-09 10:42:44 UTC",
+    "main": "1f03b04326ade805003edbdf317f21caa71ac083",
+    "tree": "635a17e9bcc6e9f81dbc3ef5c8decdba28bacc22",
+    "leaves": 11606,
+    "own_leaves": 834,
+    "all_git_tree_hashes_verified": 1027,
+    "scope": "Explicitly assembled complete immutable-tree inventory. Preparation candidate only; actual receipt lease, commit, tree and whole raw verification are separate later records."
+  },
+  "receipt_write_scope": {
+    "only_new_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/output/publication-batch38.json",
+    "existing_leaves": "Preserve every existing non-directory mode/type/blob; no research-file rewrite.",
+    "verification": "Complete original raw UTF8 body at actual receipt commit, exact bytes and bytes/LF/CR/Git blob/SHA256."
+  },
+  "original_problem": {
+    "status": "OPEN; neither proved nor refuted",
+    "identity": {
+      "identity": {
+        "local_path": "/workspace/scratch/8e5a123ef71e/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/problem.md",
+        "bytes": 2498,
+        "LF": 18,
+        "CR": 0,
+        "git_blob": "05f5558eacac9fbf8c89bb1f9a1a89151d61dd6c",
+        "sha256": "4e4fdad365832edd608c6d980e585b3edfd988cb9ff686f8f71e085203d7dec8"
+      },
+      "status": "OPEN; neither proved nor refuted"
+    },
+    "scope": "Fixed positive pure-power normalization, all-real-mesh same-field non-Gaussian limit, all fixed real Schwartz mixed moments, full scalar OS and finite-admissible Mobius including SCT remain intact."
+  },
+  "adopted_mathematical_scope": "LR linear cubic source routing and FMV original-heavy first-mismatch selected-query-graph variance/fresh-spin transfer only. Original ledgers, genuine nonauthor reviews, actor reading and source laws remain exact. QST/SFC/CCS/higher-root-moment successors are not premises.",
+  "execution": {
+    "mathematical_programs": 0,
+    "metadata_launcher": "uv run --no-project python",
+    "frozen_events": {
+      "mathematical_programs": 0,
+      "old_checkers": 0,
+      "root_python": "uv run --no-project python; metadata only",
+      "events": "Root B38 frozen-material, index/navigation and submission helpers passed first runs. Earlier source/index metadata display truncation was repaired by explicit bounded projections; not counted as unseen proof reading. The root historical pipe-leading count25 remains unchanged and is clarified as24 actual table rows/18data rows. Final checker four schema-only failures before output and fifth PASS, earlier preparation historical-draft identity failure, native sourceprep failures and response prefreeze draft corrections remain in their original frozen records. Current complete final check/companion field displays were untruncated. No root B38 remote-request failure has occurred at this preparation stage.",
+      "original_checker_execution": {
+        "launcher": "uv run --no-project python",
+        "mathematical_programs": 0,
+        "received_helpers": 0,
+        "old_checkers": 0,
+        "remote_requests": 0,
+        "repo_writes": 0,
+        "frozen_input_writes": 0,
+        "current_script_runs_failed": 4,
+        "current_failures": [
+          {
+            "kind": "AssertionError",
+            "stage": "Direct equality of inherited recursive identity display objects",
+            "reason": "Root verification uppercases LF/CR while some native original declarations retain lowercase lf/cr; identities themselves agree.",
+            "repair": "Compare exact origin/pointer and all five normalized identity values; original ledger keys/bytes continue to be checked unchanged.",
+            "before_output_write": true,
+            "failed_script": "check_batch38_metadata_scale-attempt1.py",
+            "mathematical_failure": false
+          },
+          {
+            "kind": "AssertionError",
+            "stage": "Normalized recursive declarations compared in traversal order",
+            "reason": "Root walks all ledgers then freezes; native interleaves them. Both retain the same origin/pointer identities.",
+            "repair": "Compare sorted declarations by exact origin/pointer, retaining both original arrays untouched.",
+            "before_output_write": true,
+            "failed_script": "check_batch38_metadata_scale-attempt2.py",
+            "mathematical_failure": false
+          },
+          {
+            "kind": "AssertionError",
+            "stage": "Sorted normalized recursive declarations compared as entire display objects",
+            "reason": "Four root verification identity displays also retain the original QVL label field; native identity-only projections omit it.",
+            "repair": "Compare exactly the six identity path/value fields at each origin/pointer; all original freeze labels independently preserved through complete byte reconstruction.",
+            "before_output_write": true,
+            "failed_script": "check_batch38_metadata_scale-attempt3.py",
+            "mathematical_failure": false
+          },
+          {
+            "kind": "AssertionError",
+            "stage": "Source reading-field projection",
+            "reason": "FMV author prior_scope_record is an additional preserved reading scope field.",
+            "repair": "Include all original scope-named fields as well as reading/role/use/vote; complete original keys and bytes remain separately verified.",
+            "before_output_write": true,
+            "failed_script": "check_batch38_metadata_scale-attempt4.py",
+            "mathematical_failure": false
+          }
+        ],
+        "current_script_runs_successful": 1,
+        "earlier_preparation_readback_failure": {
+          "failed_attempts": 1,
+          "failure": {
+            "kind": "AssertionError",
+            "stage": "Generic identity recursion attempted to compare the preserved old_draft_identity with the current draft at the same historical pathname.",
+            "before_any_write": true,
+            "repair": "Exclude only /execution/draft_history_unchanged/old_draft_identity from current-file hashing, while independently restoring and hashing its bytes through the preserved reverse operations.",
+            "mathematical_failure": false
+          },
+          "repaired_current_identity_declarations_checked": 100,
+          "repaired_current_distinct_paths_checked": 63,
+          "all_current_five_identities_match": true,
+          "all_12_archive_bytes_match": true,
+          "old_draft_reverse_restoration_identity_match": true,
+          "reading_readback_complete": true
+        },
+        "other_actor_histories_preserved": true
+      },
+      "received_helpers_executed": 0
+    },
+    "actual_raw_failures": [],
+    "scope": "Only actually successful research publication and whole raw comparison are certified here. Prior failures and repairs remain in original frozen records. No other-unit change or rewrite of frozen mathematical originals."
+  },
+  "receipt_self_hash": "Absent to avoid circular identity; actual independent receipt publication and complete original raw readback follow."
+}
