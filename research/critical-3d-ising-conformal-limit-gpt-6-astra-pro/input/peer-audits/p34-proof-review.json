@@ -1,0 +1,220 @@
+{
+  "schema": "ising-3.3.1-independent-proof-review-v1",
+  "recorded_utc": "2026-10-09T03:01:00.645064+00:00",
+  "unit": "Ising 3.3.1",
+  "reviewer": "/root/p26_review",
+  "overall_status": "PASS",
+  "review_record_state": "FINAL_FROZEN_COMPLETE_P34_TB1_THROUGH_TB12",
+  "TB_MEMO": {
+    "file": "p33-native-two-answer-source-budget-memo.md",
+    "current_identity": {
+      "bytes": 6293,
+      "LF": 106,
+      "sha256": "4ca79ab03bcff4c0b64bd592991d4156c877ec69c973cde2921f5f9602f87e66",
+      "git_blob": "fd6a8b60e11115cf33b128a70753ecbdceec41dd"
+    },
+    "status": "HISTORICAL_FIXED_SCALE_PROOF_VERIFIED_SCOPE_ISSUE_RESOLVED_IN_SEPARATE_FINAL_MANUSCRIPT",
+    "reading_scope": "Fresh complete LF1–106, all TB1–9, full critical/certificate/provenance and limitation text.",
+    "author": "native",
+    "reviewer_nonauthor": true,
+    "author_ledger": {
+      "file": "p33-native-two-answer-source-budget-memo.json",
+      "identity": {
+        "bytes": 1402,
+        "LF": 23,
+        "sha256": "ea2687a2797e095e5bccb7d9dfb68014e9d971e4773994e4a6323fdfa81d1049",
+        "git_blob": "c8637da8d0eb83881649077cc20497aa4df50b2f"
+      },
+      "reading_scope": "Fresh complete LF1–23."
+    },
+    "canonical_adoption_approved": false,
+    "verified_result": "Whole original proper pre-separation stop T, selected both-feasible-answer original post-source correlations >=epsilon, cumulative actual KL <=Gamma(A)(1+2log(1/epsilon)); current-deleted-graph T-join plus detour certificate yields TB9.",
+    "required_scope_clarification": "Both o(J) statements must explicitly assume delta_R ->0, equivalently J_R ->infinity. Positive deficit alone does not absorb the constant 1 in the exact bound.",
+    "author_response": "Root preserved original memorandum and supplied complete 161-LF P34 manuscript with explicit delta_R->0/J_R->infinity in both little-o uses, exact bounds retained, and new TB10–12. Entire new manuscript independently reread and reviewed."
+  },
+  "source_inputs": [
+    {
+      "code": "TP",
+      "file": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-rare-answer-tail-information.md",
+      "identity": {
+        "bytes": 22767,
+        "LF": 321,
+        "sha256": "0061a47d5524fc9a819c328459fa029405b4d47cebbc2268b06930a6b15d4da8",
+        "git_blob": "78ffedfca7b07a3f1cd54fd532e886618cd248ae"
+      },
+      "reading_scope": "Prior complete independent P32 review reused at unchanged identity; fresh rereading LF1–141 for actual two-answer ratios and convex tangent potential."
+    },
+    {
+      "code": "IH",
+      "file": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-predictable-prefix-information.md",
+      "identity": {
+        "bytes": 26198,
+        "LF": 420,
+        "sha256": "dfc1b428c981d08ccbaad729e89b4584d65df1e51383f74f860dca982fe11a19",
+        "git_blob": "20a46f1520944cf769ff1b7f05be05c2660df841"
+      },
+      "reading_scope": "Prior complete independent P27 review reused; unchanged identity freshly checked. Proper original whole-T density and finite mark measure; no whole reread this turn."
+    },
+    {
+      "code": "KS",
+      "file": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md",
+      "identity": {
+        "bytes": 17637,
+        "LF": 146,
+        "sha256": "02442e4616a29df4418a4bb0e3f8c465c247ae44a659abf51932d4240da0e6eb",
+        "git_blob": "4a6364627a0be2342d4c55373f211c8c0470926e"
+      },
+      "reading_scope": "Prior complete independent P27/P28 reading reused; unchanged identity freshly checked. Actual fixed-source finite-prefix and full Gaussian construction; no new primary audit."
+    },
+    {
+      "code": "CR",
+      "file": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-likelihood-crossing-information.md",
+      "identity": {
+        "bytes": 24158,
+        "LF": 323,
+        "sha256": "44600a8e3c4ad24a9244f6006e6d233cbbbfd5aad317dfb9e3053f2b4d1486d8",
+        "git_blob": "1d0474096ce27079b33dad2f3cb36385c39ef168"
+      },
+      "reading_scope": "Prior complete independent P31 review reused; LF210–300 was freshly reread in P33 for actual CR27–35 positive allocation and original n_A lower bound; exact unchanged identity checked again in P34."
+    },
+    {
+      "code": "HC",
+      "file": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-high-covariance-target-information.md",
+      "identity": {
+        "bytes": 24736,
+        "LF": 318,
+        "sha256": "2b9418ad9a321ed1e0336aa6ecf1652de9898a8faba852a011a17874ec537e8b",
+        "git_blob": "51892ecb052aeeb4425f578de005673434b52054"
+      },
+      "reading_scope": "Prior complete independent P33 review LF1–318 reused unchanged; fresh P34 selected rereading LF213–289 for HC23 source localization, finite-boundary certificate and HC29 original n_A complement. Current canonical bytes match exact reviewed proof."
+    }
+  ],
+  "analytic_checks": [
+    "Actual original whole-T proper unnormalized R has mean c; conditional-on-marks normalization is R/xi, Gamma initial mass retained.",
+    "Both first answers are feasible for retained nonbridge; shifted support agrees, second kernel common; forced bridges zero.",
+    "GKS(S_eta,U_eta) and ordinary covariance deletion monotonicity give post-density <=epsilon^-2 for every selected feasible branch.",
+    "Pre-density is conditional mean of both post-densities; no guard is needed for this criterion.",
+    "phi_M convex with lower bound -1/e and linear growth; phi itself not nonnegative but phi(xi)>=0 because xi>=1.",
+    "Proper stopped-density UI implies potential UI; finite telescoping with initial event A and nonnegative drift gives whole-T terminal identity.",
+    "All potential terms integrable at fixed M; no expected lifetime or subtraction of infinite entropy.",
+    "On selected query all post-values and their mean lie below M, so actual weighted Bernoulli KL equals potential drift exactly.",
+    "Unselected drift nonnegative; finite mark measure gives exact TB8 and restriction to earlier observations.",
+    "Current D T-join and detour symmetric difference supplies both post-source certificates; repeated-edge GKS gives t^(L+d).",
+    "Fixed finite-prefix/certificate critical passage and full Gaussian proper law precede actual nonnegative query summation.",
+    "Entire final manuscript reread: both little-o applications now explicitly assume delta_R->0, J_R->infinity and retain general exact inequalities.",
+    "TB10 initial B_R and predictable both-feasible-answer query test use same original law, full marks, kernels and pre-answer sigma-field.",
+    "CR routed-core and undivided tail are nonnegative allocations jointly below actual KL, so selected removal before nu is paid by whole-T TB8.",
+    "TB11 preserves original n_A; no new complement successful law or captured-mass equality.",
+    "Gamma(A)<=3 and J_R->infinity make exact O(sqrt J_R)+O(1)+o(1) removal o(J_R); leading positive coefficient retains CR original uniform-mass assumptions.",
+    "TB12 first strict condition is closed-event complement; second follows from HC23/pre-answer cap; third is existential feasible post-original-source condition only.",
+    "No assertion identifies existential low-correlation branch with actual exposed answer or its probability/contribution.",
+    "Pre-query shifted source is on H_k, possible post-query original source on H_k-e_k; neither graph nor source is conflated.",
+    "HC log-size source-certificate exclusion and TB sufficiently short two-post-source certificate exclusion retain their separate thresholds."
+  ],
+  "limitations": [
+    "TB8 fixed-epsilon whole-T payment requires neither H nor CR/GI covariance guard, and does not prove total whole-T entropy finite.",
+    "No one-branch or pre-source-only generalization, no selected-sector frequency or complementary total information upper bound.",
+    "Existing TP potential mechanism credited; not claimed as new foundational entropy theorem.",
+    "TB10–12 alone use unchanged original CR/IP-H/H collapse family and its retained crossing-mass hypotheses.",
+    "Original n_A retained by cost removal; not renamed to a newly captured complement mass.",
+    "Existential bad feasible branch in TB12 is not the actual answer and does not bound its probability or KL share.",
+    "TB10 failed test excludes certificates only strong enough to reach exp(-sqrt J_R), not every o(J_R)-length certificate.",
+    "No fresh primary paper or all-peer audit; exact local identities do not imply fresh remote receipt readback.",
+    "New hard residual cost, O1–O5 and separate fixed-plane fine-count entropy rate remain open.",
+    "Canonical assembly, repository checks, remote lease and publication/readbacks outside this proof review."
+  ],
+  "execution_scope": {
+    "scratch_files_written": [
+      "p34-review-two-answer-source-information.md",
+      "p34-review-two-answer-source-information.json"
+    ],
+    "P33_freezes_changed": false,
+    "canonical_peer_remote_changed": false,
+    "mathematical_programs_run": false,
+    "metadata_hashing": true,
+    "reviewer_new_proof_contribution": false
+  },
+  "review_record_identity": {
+    "file": "p34-review-two-answer-source-information.md",
+    "identity": {
+      "bytes": 18867,
+      "LF": 79,
+      "sha256": "76fa605500afb5150bd5f7fc7fcea4fb5cedbc651e8bca3150a3124bd8f6552c",
+      "git_blob": "d047bf15e1a7b9b06eb678124be98be5860e7c4b"
+    }
+  },
+  "TB": {
+    "file": "p34-two-answer-source-information.md",
+    "status": "PASS",
+    "current_identity": {
+      "bytes": 13653,
+      "LF": 161,
+      "sha256": "a11d2ab6ad53d5939f3195611acd6aac533226b496537d004afae90566924620",
+      "git_blob": "65d863e52f6dd26ceed10ade88b37bc8b19a2fd2"
+    },
+    "reading_scope": "Fresh complete LF1–161, all TB1–12, every unnumbered argument, limit, limitation, source identity and author-role ledger; not merely review of changes from memo.",
+    "authors": [
+      "native",
+      "root"
+    ],
+    "reviewer_nonauthor": true,
+    "author_ledger": {
+      "file": "p34-two-answer-source-information-author.json",
+      "identity": {
+        "bytes": 955,
+        "LF": 25,
+        "sha256": "fccb94bd50a2d84721358e1e3e80bab60dc995953a24b396d9513f53ad02ab76",
+        "git_blob": "c8613b912357855bdcf2df4bd9dbe4f09b0f5ad9"
+      },
+      "reading_scope": "Fresh complete LF1–25."
+    },
+    "required_further_mathematical_corrections": [],
+    "required_further_provenance_corrections": [],
+    "accepted_result": "Whole original proper-T selected two-feasible-original-post-source cumulative KL bound and current-deleted-graph certificate; on the exact CR/IP-H collapse family, further nonnegative removal from HC29 retains original n_A and leaves the three necessary TB12 conditions."
+  },
+  "revisions": {
+    "original_memo_unchanged": true,
+    "original_TB1_9_complete_display_blocks_byte_identical": true,
+    "number_of_original_display_blocks": 10,
+    "original_TB1_9_proof_prose_changed_only_in_two_asymptotic_paragraphs": true,
+    "resolved_review_issue": "Explicit small-deficit limit delta_R->0/J_R->infinity added to both little-o uses; constant-one term kept in exact bounds.",
+    "new_content_reviewed_in_full": "New title/introduction, TB10–12 root composition, expanded source/review boundary, complete final author ledger.",
+    "reviewer_new_proof_or_estimate_contribution": false
+  },
+  "independence": {
+    "final_authors": [
+      "native",
+      "root"
+    ],
+    "original_memo_author": "native",
+    "reviewer": "/root/p26_review",
+    "reviewer_is_nonauthor": true,
+    "reviewer_contribution": "Identified necessary asymptotic scope clarification only; no new estimate, lemma, extension or proof repair.",
+    "author_readings_counted_as_independent": false,
+    "old_memo_assessment_used_as_substitute_for_full_final_review": false
+  },
+  "remote_provenance_scope": "Final author pins unchanged source bytes to P33 receipt 2b2f02e2ebb0c7ef913926a6fa0612bdb2e4d53d. Reviewer matched local identities and proof scopes; no fresh remote fetch performed.",
+  "primary_reading_scope": "No primary paper freshly opened in P34. Adopted standard finite GKS/monotonicity and existing independently read proper-law interfaces retained with original ancestry scope.",
+  "P33_review_freeze_checks": [
+    {
+      "file": "p33-review-information-payments.md",
+      "identity": {
+        "bytes": 28431,
+        "LF": 117,
+        "sha256": "01fad727fc01ea516684bd50f37540c0e2881151762f639dd25558fbf2dd0538",
+        "git_blob": "3b75c99cd62b6627bcf4ab92f1cc57a26e263ff4"
+      },
+      "unchanged": true
+    },
+    {
+      "file": "p33-review-information-payments.json",
+      "identity": {
+        "bytes": 17159,
+        "LF": 321,
+        "sha256": "299d9fe78a78400b559fc6abf5f21e9ac26f941d3fc3ad9e305a5cd9d570fee2",
+        "git_blob": "c5411a986169a67e2c1eceb277bd4cb0ec2b7777"
+      },
+      "unchanged": true
+    }
+  ]
+}
