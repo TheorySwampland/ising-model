@@ -182,4 +182,13 @@ L_k\,\frac{s_{2,k}}{s'_k}\,|\mathfrak d_k|.
 
 结构检查已通过：1,390个canonical文件、136条当前记录、281个claims、66个sources；930个当前依赖路径、925个blob pins、3,328个Markdown本地链接、13个负控制，以及10组／46个恢复成员通过。它核对声明结构、链接、pins与恢复字节，不认证解析证明或依赖声明完整性。本批作者正文、原始作者账与最终独立审稿／台账均按冻结字节保留，无需导航衍生版。
 
-当前：新完整独立非作者审阅与结构检查均已通过，内容尚待提交；提交身份与完整回读只在实际发生后登记。原始O1–O5全部开放。
+### 已发生的内容提交与完整回读
+
+内容提交 [ef70d6d6ebb4bd091c7ea62b7b658976a15baf22](https://github.com/ACACIA0047/ising-model/commit/ef70d6d6ebb4bd091c7ea62b7b658976a15baf22) 已于 2026-10-09T11:49:48Z 使用最新实际parent e632ef49cece3a9f78ad1ef7002bb90f9c820cd0、expected-head及force:false成功更新远端main；tree为 6ed8c6ca2ebb4ef755224e0f1e6e5dd7a380566e。随后于 2026-10-09 11:52:30 UTC 完成不可变回读。
+
+12个变更文件的全部正文与blob均精确匹配；新增7个，零删除、零范围外变化。完整父子tree的SHA／type／mode逐项核对，差异精确限于本unit及必要祖先tree。内容parent保留P45回执之后其他unit的857项叶变化。新own subtree为 4195f92dfd1471dd6ca2d4729d64932d9ed9ba83，1,390个canonical文件相对该提交重打包差异为零。
+
+冻结作者正文、原始作者台账与本轮最终独立审稿／台账均按原字节保留；作者的历史pending与远端观察范围没有改写。采用仅限本批27组新独审所核定的明确结论，原事件均值、正捕获与原始O1–O5仍未闭合。
+
+当前回执只记录已经发生的内容发布和核验，自身承载提交与后续回读在实际发生后另记，不预填未来hash。见[机器回执](ns-current-event-target-balls-2026-10-09.json)。原始O1–O5全部开放。
+
