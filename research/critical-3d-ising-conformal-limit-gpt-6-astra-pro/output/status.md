@@ -142,13 +142,13 @@ Current obligations, source qualifications, claim dependencies and route decisio
 
 NQ1-24: true core-plus-one-endpoint nonlinear padding maximum, original mu and actual answered-completion j means, complete bounded-test L1 and conditional-square L2 response, actual old source support and odd probe formula, exact future-edge mixed-cumulant/source-normalizer remainder. No positive capture or normalized original prefix mean payment.
 
-[Proof](../work/ns-terminal-nonlinear-square-response.md) | [Source record](../input/sources/ns-terminal-nonlinear-square-response.json). written derivation prepared for publication; complete new independent nonauthor PASS on NQ233/ledger312. Actual terminal upper budgets and future-edge identity only; normalized source/selected-target mean and positive capture remain unpaid.
+[Proof](../work/ns-terminal-nonlinear-square-response.md) | [Source record](../input/sources/ns-terminal-nonlinear-square-response.json). published written derivation; complete new independent nonauthor PASS on NQ233/ledger312. Actual terminal upper budgets and future-edge identity only; normalized source/selected-target mean and positive capture remain unpaid. Content a5e4a5118f81f0ed28e674a1a84bed1549aa22c9 was published with expected-head force:false; all14 changed files have exact immutable text/blob readbacks and full parent-child tree SHA/type/mode scope verification. The containing receipt is separately observed.
 
 ### Observed-core free-deletion transfer guard
 
 DG1?-10: same-source finite H/K observed-core transfers are false at the stated generality. Exact connected fixed-coupling path formulas, strictly positive coefficient limits, connected-core two-deletion family. No actual NS, full Gaussian or original critical-cubic counterexample; prior one-edge guard credited.
 
-[Proof](../work/observed-core-deletion-transfer-guard.md) | [Source record](../input/sources/observed-core-deletion-transfer-guard.json). written derivation prepared for publication; complete new independent nonauthor PASS on DG129/ledger187. Exact finite same-source path counterexamples only; original NS and O1-O5 not refuted.
+[Proof](../work/observed-core-deletion-transfer-guard.md) | [Source record](../input/sources/observed-core-deletion-transfer-guard.json). published written derivation; complete new independent nonauthor PASS on DG129/ledger187. Exact finite same-source path counterexamples only; original NS and O1-O5 not refuted. Content a5e4a5118f81f0ed28e674a1a84bed1549aa22c9 was published with expected-head force:false; all14 changed files have exact immutable text/blob readbacks and full parent-child tree SHA/type/mode scope verification. The containing receipt is separately observed.
 
 ### Actual full-pool first-arrival response and completed trial cost
 

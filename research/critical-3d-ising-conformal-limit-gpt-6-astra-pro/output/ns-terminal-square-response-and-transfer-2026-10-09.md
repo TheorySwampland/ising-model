@@ -233,5 +233,12 @@ Ding–Song–Sun 的 [Corollary 1.3](https://arxiv.org/html/2107.09243v3) 对�
 
 结构检查已通过：1,358 个 canonical 文件、130 条当前记录、270 个 claims、66 个 sources；869 个当前依赖路径、864 个 blob pins、3,224 个 Markdown 本地链接、13 个负控制及10组／46个恢复成员均通过。它验证声明结构、链接、pins 和恢复字节，不认证数学证明或依赖声明完整性。
 
-当前：两份稿件的完整新独立非作者审阅与结构检查已通过，内容尚待提交；提交身份与不可变回读只在实际发生后登记。原始 O1–O5 全部 open。
+### 已发生的内容提交与完整回读
+
+内容提交 [a5e4a5118f81f0ed28e674a1a84bed1549aa22c9](https://github.com/ACACIA0047/ising-model/commit/a5e4a5118f81f0ed28e674a1a84bed1549aa22c9) 已于 2026-10-09T08:52:06Z 使用最新实际 parent 1b13e762a9e22e6ad3301324844fcd07a5fa73c1、expected-head 和 force:false 成功更新远端 main；tree 为 5839ae261a0145f6e57a4cfd29a415bacd349ef5。随后于 2026-10-09 08:53:15 UTC 完成不可变回读。
+
+14 个变更文件的正文与 blob 全部精确匹配；新增9个，零删除，零范围外变化。完整父子 tree 的 SHA、type、mode 已逐项核对，差异精确限于本 unit 与必要祖先 tree。内容 parent 保留 P41 回执之后其他 unit 的 1613 项文件变化。新 own subtree 为 c625aa47444cda3307bfcfb3346d9bcf50b8a6c0，1,358 个 canonical 文件重打包差异为零。
+
+当前回执只登记已经发生的内容发布和核验，其自身承载提交与后续回读在实际发生后另记，不预填未来 hash。见[机器回执](ns-terminal-square-response-and-transfer-2026-10-09.json)。完整独立审阅仅覆盖本批有界结果，原始 O1–O5 仍全部开放。
+
 
