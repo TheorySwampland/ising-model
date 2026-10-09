@@ -2,11 +2,23 @@
 
 This existing unit studies the unchanged [full critical 3D Ising conformal-limit problem](input/problem.md). Its identity is **Ising 3.3.1** and its directory remains `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro`. Every other unit is equal-status evidence and read-only from this task. **All original O1–O5 remain open.**
 
-Start with the [current research plan](input/research-plan.json), [P44 handoff](output/ns-bounded-response-and-common-potential-2026-10-09.md) and [P26 frontier](work/continuation-frontier-p26-2026-10-08.md). The [generated status](output/status.md) contains the complete current proof map; the [catalogue](CATALOG.md) indexes all retained files. Historical proofs, corrections and publication receipts remain available there and in Git history.
+Start with the [current research plan](input/research-plan.json), [P45 handoff](output/ns-bounded-current-event-2026-10-09.md) and [P26 frontier](work/continuation-frontier-p26-2026-10-08.md). The [generated status](output/status.md) contains the complete current proof map; the [catalogue](CATALOG.md) indexes all retained files. Historical proofs, corrections and publication receipts remain available there and in Git history.
 
 ## The original proposition
 
 The model is the infinite-volume free zero-field nearest-neighbor Ising state at beta_c on Z^3, with unit coupling. It requires one fixed exponent 1/2 < Delta_sigma < 1 and one fixed positive amplitude, convergence along every real mesh to a real tempered field with all Schwartz mixed moments, non-Gaussianity, the full scalar OS/clustering conjunction, and a smooth separated correlation hierarchy with normalized two-point function and every permitted Möbius map, including special conformal transformations. Variance normalization, a selected sequence, an auxiliary finite graph or a conditional field theorem does not close that conjunction.
+
+## P45: the original current event and a paid logarithmic comparison error
+
+[CE](work/ns-bounded-response-current-event.md) has a [new complete independent nonauthor review](work/review-p45-bounded-current-event.md): exactly two frozen subjects,350/551 LF,25 analytic groups. Root and both contributors are authors, with no independent votes. All original O1-O5 remain open.
+
+At the same actual prefix, the normalized auxiliary test pair (S triangle X,empty) has disconnection probability chi=C/s-prime=Q/R. Finite distinguishable-copy allocation and fixed-source complete-root-data critical passage preserve physical target repetitions and every normalizer. The auxiliary test differs from the actual proper residual pair (S triangle X,S2) and SP's ordinary-terminal (X,empty) pair.
+
+For the original actual h and old predictable retained test, rho chi<=Q/(1+Q)<=chi. A fixed concave logarithmic potential gives H_E(chi)-H_E(Q/(1+Q))<=ell[1+log(3/ell)], with the zero endpoint defined continuously. This uses only original E xi<=3, without IP-H, Lambda, a query-clock moment or a late likelihood moment. The old IP-H Holder bound remains an optional refinement. Only the difference is paid as a vanishing quantity.
+
+The actual common kernel also satisfies H_all(chi_plus)+E[L_nu chi_nu]=e_A+D_A^ord, with D_A^ord<=ell. The shifted-heavy chi_plus is a predictable hypothetical next-table value. Integrable domination by1_A xi justifies the proper stopped terminal limit. The retained bound H_E(chi)<=min(D_A(E),e_A+ell) is finite; for full A, e_A=2-2delta is generally order one.
+
+The concrete unpaid mean is I_R=H_E_R(chi). Its exact original parity-prefix form retains every four-mark coefficient, G0, actual L, second-source factor and inverse shifted-source factor s2 C/(s-prime)^2. Two-root exposure generally leaves (S outside K,empty), not double vacuum. P44's same-family positive lower passes to chi, but neither that family’s existence nor a vanishing event upper is proved. Continue connecting actual revealed-source genealogy and three-dimensional geometry to this exact mean or the existing odd-spin capture interface. The sole challenger remains fixed-L unchanged-reference original-plane fine-count KL.
 
 ## P44: retained crossing mass forces an actual bounded response
 
