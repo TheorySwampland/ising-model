@@ -1,5 +1,25 @@
 # Reproducible finite mathematical checks
 
+## Batch 87 verification boundary
+
+The [batch87 artifact report](batch87-artifact-report.json) and [complete source/review index](../input/batch87-source-index.json) distinguish mathematical review, source identity, text preservation and later publication.
+
+Three whole-manuscript nonauthor reviews are required before adoption: [RS/RA](../work/review-raw-spin-complete-overlap-budget.md), [SRT](../work/review-relative-binder-random-spin-queries.md), and [NRC](../work/review-balanced-source-radial-curvature.md). Root and the corresponding manuscript branch are authors; their reconstructions are not additional independent votes. SRT's reviewer had only a route synopsis before review and made no construction contribution; the exposure is disclosed.
+
+No new mathematical code, symbolic check, graph enumeration, simulation, numerical quadrature or older-checker rerun was performed. Proofs were checked analytically, including the coefficient-one pinned source bound, the two-replica square, the adaptive common/residual simulation and remaining-budget drift, exact sampler partitions and sharp relative scale, finite-domain normalizations, killed dipole Fourier estimates, absolute summability and the radial row-energy coefficient.
+
+The complete v2 RS defect review remains history: its missing explicit \(0<\eta<1\) is repaired in a separate v3 raw, together with the finite-observer qualification at the reference-density formula. The entire v3 is independently reread. SRT receives the analogous range clarification before its first raw save. NRC's earlier unsaved broad beta opening is corrected to the immediate source's exact critical coupling before review. These author revisions do not enter canonical navigation maps as hidden mathematics.
+
+For each accepted subject, raw, complete raw-review prefix, canonical, exact reversible map and final prefix-preserving review are distinct actual immutable objects. Every whole body has an independent full backup, complete UTF-8/LF/CR/terminal-LF and SHA-256/Git digest checks before its unique create, and actual whole-object readback. Both map directions and every mathematical display are checked. The same complete reviewer then binds all four actual input objects and appends an exact final binding without modifying the review prefix.
+
+Candidate and publication checks preserve every undeclared leaf of the fresh actual parent. A full nontruncated tree audit, single nonforce expected-head update and complete actual changed-path body reads are distinct from proof review. The later two-file publication receipt and ENTRY handoff certify only events already completed, and receive their own readback. No future branch write is pre-certified.
+
+The stopped-current note is a bounded author-method check with precise source identities, not an independent mathematical review or a paid source-denominator estimate. Source/communication intake and navigation-only unit reads never count as full proof reviews.
+
+**Publication numbering and source history.** These three manuscripts were formed and fully reviewed under the local draft label batch85 at source checkpoint **2b63a3ed6ada2947a7ee7d42574695effad34a52**. Before any tree, commit or ref write, the final guard found that different own-unit results had meanwhile been published as remote batches85 and86. Publication batch87 therefore starts from actual main **9f7235e8a95a757cba67f6eb201b43ddcd9e910a**, tree **92c7eab773de2a097fcb8b21e705c2b505315e59**, with **1,037 own leaves**. The raw, canonical and final-review bodies retain their local batch85 formation label and exact immutable identities; they are not the published remote batch85 papers. The five overviews are based on the new remote86 bodies. No remote85/86 work is overwritten.
+
+The local-batch85 candidate check stopped on 31 own changed paths before any tree, commit or ref creation. Already created immutable proof/review bodies are reused read-only. New batch87 intake and overview objects are distinct candidates. The complete initial 1,141-leaf peer delta is stored losslessly as a prefix dictionary and tuples, with exact whole-array reconstruction checked before adoption; this is an encoding change, not a reduced reading scope.
+
 ## Batch84 — complete mathematical reviews and exact artifact checks
 
 The accepted CED raw has 530 LF / 41 display blocks; accepted FQD has 580 LF / 55 display blocks and 46 numbered formula groups. Their [complete CED review](../work/review-scalar-core-envelope-first-disagreement-drawdown.md) and [complete FQD review](../work/review-fixed-query-source-disagreement-delay.md) reconstruct every new proof and distinguish adopted source depth from source status labels. An additional CED/FQD check concerns their exact interface only and is not a second full FQD review.

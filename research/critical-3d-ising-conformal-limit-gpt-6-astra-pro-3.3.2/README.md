@@ -2,7 +2,39 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: 86 — exact FK cuts and retained free variance
+## Latest research batch: 85 — original observation budgets, relative sampler deficit, and balanced radial probes
+
+The original non-Gaussian critical 3D Ising conformal-limit proposition remains **OPEN**. Publication batch87 continues from actual main 9f7235e8a95a757cba67f6eb201b43ddcd9e910a after the new remote86 handoff, with all other units read-only and judged by hypotheses, proofs and sources. See [ENTRY](ENTRY.md), [resumption](input/batch87-resumption.md), and the [complete source and review index](input/batch87-source-index.json).
+
+**Publication numbering and source history.** These three manuscripts were formed and fully reviewed under the local draft label batch85 at source checkpoint **2b63a3ed6ada2947a7ee7d42574695effad34a52**. Before any tree, commit or ref write, the final guard found that different own-unit results had meanwhile been published as remote batches85 and86. Publication batch87 therefore starts from actual main **9f7235e8a95a757cba67f6eb201b43ddcd9e910a**, tree **92c7eab773de2a097fcb8b21e705c2b505315e59**, with **1,037 own leaves**. The raw, canonical and final-review bodies retain their local batch85 formation label and exact immutable identities; they are not the published remote batch85 papers. The five overviews are based on the new remote86 bodies. No remote85/86 work is overwritten.
+
+**Late actual-state intake.** The newly published [HLE](work/late-source-hellinger-energy.md) and [ARV](work/affinity-retained-free-variance.md) pay, under their exact original-record hypotheses, late standardized quadratic current-answer information and affinity-weighted ordinary free-graph variance retention. Neither identifies the current transcript with RS's q-only spin channel or gives active odd-block spin energy. [BMQ](work/fk-boundary-majorant-quantile-obstruction.md) and [NBB](work/fk-cut-edge-response-and-boundary-density.md) rule out bounded positive quantiles for two specified deterministic full-space two-point majorants, including the cut-only version; they do not prove divergence of the actual boundary cost. The remaining FK interface must retain the actual weakened-law covariance and its negative fourth-cumulant cancellation. Full main/direct-review intake scopes are separately recorded; they add no review votes to RS/SRT/NRC.
+
+For the full original two-replica posterior, [RS/RA](work/raw-spin-complete-overlap-budget.md) sharpens the prescribed q-only bound to
+\[
+ {\cal J}\le
+ \left(\sum_x\varepsilon_xs_x\right)^2+
+ \sum_x\varepsilon_x(1-\varepsilon_x)s_x^2
+ \le s_*^2({\cal B}^2+{\cal B}).
+\]
+The coefficient-one pinning input is credited to EGC/DSS. FI supplies the valid prescribed \(L^2\) erasure comparison. Revealing each replica's raw pins squares the one-replica information budget. For adaptive policies the proof uses the kernel's total variation, exact common-part simulation and pathwise remaining budgets, giving \({\cal J}\le a^2+d\). It does not replace adaptive TV by squared reliability or by an expectation-only lifetime. [Complete RS review](work/review-raw-spin-complete-overlap-budget.md).
+
+At the actual critical Gaussian source, LC's \(\delta_Rb_R\ge3/(4m_R^2)\) implies a necessary budget of order \(\sqrt{b_R}/m_R\) for fixed relative deficit capture. This constrains cheap certificates; it does not construct a positive certificate.
+
+The distinct one-replica [SRT](work/relative-binder-random-spin-queries.md) experiment uses RQ's actual independent sampled positions and unchanged physical spins, including repeats. Its exact population identity is
+\[
+ V_N^2\delta(Z_N)=\frac{(N)_4}{N^4}\delta+\frac12P_N(b),
+ \quad
+ P_N(b)=\frac{12}{N}+\frac{8b-30}{N^2}
+                  +\frac{2b^2-8b+18}{N^3}>0.
+\]
+When \(b\to\infty\) and \(\delta b\to\infty\), calibrated relative preservation is equivalent to \(N/(b^2/\delta)^{1/3}\to\infty\); at ratio \(\lambda\in(0,\infty)\) the relative diagnostic tends to \(1+\lambda^{-3}\). LC makes this a statement about the original critical source even if its deficit vanishes. The schedule \(N_R=\lceil b_Rm_R^\gamma\rceil\), \(0<\gamma<2/3\), is \(o(b_R)\) with relative calibrated error \(O(m_R^{2-3\gamma})\). Its normalized Binder ratio is asymptotic to \(m_R^{2\gamma}\), while its quadratic reconstruction risk is asymptotic to \(m_R^{-\gamma}\). [Complete SRT review](work/review-relative-binder-random-spin-queries.md). The result is not a small-cumulant statistical estimation guarantee.
+
+[NRC](work/balanced-source-radial-curvature.md) refines P337 RC for fixed finite lattice sources at the auxiliary Gaussian endpoint. A zero-mass source has a killed dipole potential, a summable curvature kernel and bounded second variance curvature for uniformly bounded second jets. Nonzero total mass retains the positive singleton \(L\log L\) term up to an \(O(\log^2L)\) cross correction. The separate exact row-sum jet has negative \(\Theta(\log L)\) curvature for every nonzero balanced source. [Complete NRC review](work/review-balanced-source-radial-curvature.md). Fixed-source coefficient control does not construct the positive-time critical family required by the original problem.
+
+All finite-domain current-probability statements explicitly fix \(0<\eta<1\) and retain each domain's own source mass, variance and ordinary free-spin law. The RS review's required range repair and density-scope clarification were made as a separate raw author revision, followed by full rereading; old drafts and the earlier defect review remain separately identified. [Stopped current investigation](input/batch87-stopped-original-current.md) explains why signed bridge thinning does not yet pay inverse-source occupation. No other unit was edited.
+
+## Previous research batch: 86 — exact FK cuts and retained free variance
 
 Batch85 was published and completely read back before this continuation. The [new resumption](input/batch86-resumption.md), [report](output/batch86-report.md) and [source index](input/batch86-source-index.json) record two further deductions in the actual specified laws.
 

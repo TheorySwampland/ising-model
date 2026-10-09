@@ -8,7 +8,37 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
-### Current continuation: batch 86
+### Current continuation: batch 87
+
+**Original target: OPEN. Unit remains Ising 3.3.2.** Continue from actual remote main and this entry. The owner has confirmed the older session stopped or failed; unpublished old text is not presumed durable. The only writable prefix remains this unit; all twelve other units are equal-status read-only sources.
+
+**Publication numbering and source history.** These three manuscripts were formed and fully reviewed under the local draft label batch85 at source checkpoint **2b63a3ed6ada2947a7ee7d42574695effad34a52**. Before any tree, commit or ref write, the final guard found that different own-unit results had meanwhile been published as remote batches85 and86. Publication batch87 therefore starts from actual main **9f7235e8a95a757cba67f6eb201b43ddcd9e910a**, tree **92c7eab773de2a097fcb8b21e705c2b505315e59**, with **1,037 own leaves**. The raw, canonical and final-review bodies retain their local batch85 formation label and exact immutable identities; they are not the published remote batch85 papers. The five overviews are based on the new remote86 bodies. No remote85/86 work is overwritten.
+
+[Resumption and all-unit assessment](input/batch87-resumption.md), [research report](output/batch87-report.md), [complete source/review/history index](input/batch87-source-index.json), and [artifact verification](checks/batch87-artifact-report.json) state the exact reading and execution scopes.
+
+**Late actual-state intake.** The newly published [HLE](work/late-source-hellinger-energy.md) and [ARV](work/affinity-retained-free-variance.md) pay, under their exact original-record hypotheses, late standardized quadratic current-answer information and affinity-weighted ordinary free-graph variance retention. Neither identifies the current transcript with RS's q-only spin channel or gives active odd-block spin energy. [BMQ](work/fk-boundary-majorant-quantile-obstruction.md) and [NBB](work/fk-cut-edge-response-and-boundary-density.md) rule out bounded positive quantiles for two specified deterministic full-space two-point majorants, including the cut-only version; they do not prove divergence of the actual boundary cost. The remaining FK interface must retain the actual weakened-law covariance and its negative fourth-cumulant cancellation. Full main/direct-review intake scopes are separately recorded; they add no review votes to RS/SRT/NRC.
+
+Three complete proofs have separate full nonauthor reviews:
+
+| Subject | Paid conclusion | Essential boundary |
+| --- | --- | --- |
+| [RS/RA](work/raw-spin-complete-overlap-budget.md) / [review](work/review-raw-spin-complete-overlap-budget.md) | Full original two-replica q-only posterior satisfies \({\cal J}\le(\sum\varepsilon_xs_x)^2+\sum\varepsilon_x(1-\varepsilon_x)s_x^2\). Adaptive intrinsic-TV budgets give \({\cal J}\le a^2+d\). LC then forces necessary cost of order \(\sqrt{b_R}/m_R\) for fixed relative deficit capture. | Prescribed squared reliability and adaptive TV are different costs. Pathwise budgets are essential. No NS-transcript identification, positive capture certificate or original Binder floor is proved. |
+| [SRT](work/relative-binder-random-spin-queries.md) / [review](work/review-relative-binder-random-spin-queries.md) | Exact physical-spin sampler has sharp uncorrected relative fourth-deficit threshold \(N\gg(b^2/\delta)^{1/3}\) when \(\delta b\to\infty\). The actual critical source admits \(N_R=\lceil b_Rm_R^\gamma\rceil=o(b_R)\), \(0<\gamma<2/3\), with calibrated relative error \(O(m_R^{2-3\gamma})\). | Population-moment calibration does not reconstruct the field; its normalized Binder ratio vanishes and its same-sample quadratic risk diverges on this schedule. |
+| [NRC](work/balanced-source-radial-curvature.md) / [review](work/review-balanced-source-radial-curvature.md) | Fixed balanced lattice sources have bounded auxiliary Gaussian-endpoint curvature under bounded local second jets; nonzero mass retains positive \(L\log L\); exact row subtraction gives negative \(\Theta(\log L)\) for nonzero balanced sources. | Finite derivatives then box limits, fixed finite source and exact \(\beta_c\). No positive-time thermodynamic path or growing-Schwartz estimate. |
+
+The [stopped original-current note](input/batch87-stopped-original-current.md) preserves the signed-bridge attempt: keeping its thinning still leaves the normalized inverse-source factor; dropping thinning adds unpaid gross killing. It is not a fourth theorem.
+
+The RS v2 full review found the missing explicit \(0<\eta<1\) range and requested a finite-observer density qualifier. A separately frozen and saved v3 incorporates exactly those author corrections and receives a complete new review. The parallel SRT range was clarified before first save. Complete old texts and reversible revision histories remain in the index; canonical maps add only review navigation and author-freeze history.
+
+**Next original-model estimate.** Seek a fixed \(u_0\ge2\), \(\theta<1\) with
+\[
+ \frac{W_Rm_c(u_0/\sqrt{C_R})}{u_0\sqrt{C_R}}\le\theta
+\]
+at every sufficiently large real \(R\), or a same-normalization physical lower-energy substitute. Qualitative magnetic continuity gives no such matched amplitude. Pure-power full-law selection, non-Gaussian amplitude, smooth separated kernels and complete OS/Möbius including SCT remain unresolved. The original Schwartz mixed-moment requirement is retained, with the already paid automatic moment-convergence implication once the correct field-law limit exists; it is not reintroduced as an independent uniform-integrability gap.
+
+No new mathematical program or old-checker rerun was used. The reviewer roles are RS: current_core; SRT: global_frontier; NRC: energy_bridge. Root is a coauthor/coordinator and supplies no extra independent vote. Final actual-object binding and publication readback are separate from analytic proof review.
+
+### Previous continuation: batch 86
 
 Publication completed: research commit **a598c608fa8dfa37cb3399fad3b920808b0d165b**, tree **607e79c2a957cb3532b5b0b668c4f2b0e0b9dd4a**. All **14 changed files /1108767 bytes** matched in complete actual-commit readback at **2026-10-09 08:22:39 UTC**. The full non-tree leaf audit found **1036 own files**, no deleted or undeclared path, and preserved four intervening peer commits' **79 changed paths**. See the [publication receipt](output/batch86-publication.json). This subsequent two-file handoff is verified separately after writing.
 
