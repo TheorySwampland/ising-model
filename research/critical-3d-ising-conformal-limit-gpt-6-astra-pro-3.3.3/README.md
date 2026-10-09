@@ -220,6 +220,14 @@ foundation_audit 作者、transport_review 完整非作者审稿，CK1–18 PASS
 
 CP/KR/CO 作者分别为 new_unit_intake / transport_review / foundation_audit，完整非作者审稿分别为 foundation_audit / new_unit_intake / transport_review，均 PASS、零必改。八冻结包194件、六规范正文保持原字节；[报告](output/continuation-core-occupation-2026-10-09.md)、[采用审计](input/core-occupation-source-audit.md)、[清单](input/core-occupation-source-manifest.json)、[来源包](input/core-occupation/README.md)和[Gaussian 实际成功回执](input/core-occupation/gaussian-interface-publication-receipt.json)列明全部范围。P32 guarded fixed-R KL 可积性已经付清，但其所需率与本批无权逆折扣仍未付；原全实唯一非高斯共形极限仍 OPEN。
 
+## 第128批：正密度实尺度上的完整初始似然矩
+
+[SUI主稿](work/initial-gaussian-likelihood-moments-on-positive-density-scales.md)及[完整独立非作者审查](work/review-initial-gaussian-likelihood-moments-on-positive-density-scales.md)保留原全Gaussian先验及全部物理重复标记。固定0<η<1，使用同一SD E_η、下对数密度≥(1−η)/(3−η)：前向T=dν/dπ及Z在π下有所有固定有限阶一致矩；反向r=dπ/dν和整个原四标记ξ在1≤p<3/(3−η)有一致矩，端点仅log/log²上界。η是选择参数、非反常维数；η=1/2的原集合给1<p<6/5。每个预定p<3/2可另选η，不宣称同一集合覆盖全部p。
+
+SD比界、SIE环带校准、IM/PR轴向正谱传播和原Gaussian积分、SL四标记接口保留既有信用。新的完整四标记确定性求和精确抵消原分母和体积幂；原点、交叉对角与外尾都支付。整个ξ的L¹尾统一消失，Q0=(ξ/c)P_U 后使用同一条件核时可作Hölder转移；不把原NS与proper-Q的不同条件核识别，也没有随机删图传播界。
+
+root sole author、NI双件冻结后完整非作者PASS，必改0/未决0；root作者完整读回接受、不增加票。四件原串保留SIE归属修订当时pending历史，B126归属修订与审查另记；祖先新票0。[报告](output/continuation-initial-likelihood-positive-density-2026-10-09.md)、[来源账](input/initial-likelihood-positive-density/source-identities.json)、[清单](output/continuation-initial-likelihood-positive-density-publication-2026-10-09.json)、[第127批真实回执](input/publication-batch127.json)。未付全实尺度矩、指定collapse子列交集、无界完成权/逆剩余源/晚期χ/原生正捕获/Binder floor；原固定纯幂唯一非高斯共形全场目标OPEN。
+
 ## 第127批：原 proper-Q 根簇高阶矩与重叠尺度
 
 [QOM主稿](work/proper-q-root-moments-through-replica-overlap.md)及[完整非作者审查](work/review-proper-q-root-moments-through-replica-overlap.md)保留原 Q(a,b,x,y)=w_aw_bw_xw_yg4/(cV²)、全部重复物理标记与完整整数正支撑。簇公平着色在原四标记求和后恰为两个原自旋副本的 X⁴ 倾斜；Wick 和 Gaussian 双线性型给每个整数 p≥1 的 E_Q M_a^p≤(√105/c)(2p−1)!!𝔅(w)^(p/2)。固定 ℓ¹ 源有真实临界完整根记录通过，任意同 Q 全历史 U∈[0,1] 可用 Hölder。
