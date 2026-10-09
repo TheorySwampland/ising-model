@@ -1,0 +1,59 @@
+# Candidate-before-proof preparation for an IIC scale-meeting continuation
+
+Prepared by /root/new_unit_intake after root's assignment, before receiving any new candidate formula, proof, request or contribution ledger from transport. This packet is old-source preparation only: zero new theorem or ancestor review votes. It is not a review of a scale-meeting candidate, which has not been opened or received. All old originals and their freezes remain unchanged.
+
+The six principal texts were freshly read completely: LM main187/review106, IT main160/review104, MI main171/review130, totaling858 LF. The first complete LM/IT mathematical-body access by this researcher occurred in this preparation; the earlier parallel LM preparation was only an old-source packet and was explicitly not a second LM review. MI had prior complete reading, and is freshly reread here. Further precise fresh selections of AR/BI/DV/EH main/review contracts total525 LF, with605 disjoint LF retained from earlier complete reading. The12-LF AR additive correction was also freshly reread. Thus this preparation records1395 distinct fresh source LF plus605 retained LF, not2000 fresh LF. The exact file identities and interval arithmetic are in sources-and-reading.json.
+
+The current researcher previously reviewed AR, GM, UC, CK, DV and EH and has read BI/MI as old sources. Those roles do not produce new votes here. This researcher authored unrelated RM/MC and other history/posterior work; none is used as a new scale-meeting proof input. Transport authored LM/MI/AR/BI and reviewed IT; foundation authored IT/DV/EH and reviewed LM/MI/BI. Existing author and reviewer identities are kept as actual prior roles. Root's latest message provided the topic and sequencing only, not a mathematical step.
+
+## The laws and fixed normalizations
+
+All source-scale statements in the principal texts use the prescribed homogeneous critical free nearest-neighbor Ising covariance G on Z3, complete Gaussian w_R, F_R=G*w_R, lambda_R=F_R(0), V_R=sum w_R F_R and original ordered pair prior pi_R(a,b)=w_R(a)w_R(b)G(a-b)/V_R. The first marginal is rho_R(a)=w_R(a)F_R(a)/V_R. Two independent pair priors give independent roots across the pairs, not independent endpoints within a pair. All physical repeats are retained.
+
+MI distinguishes the ordinary pair-plus-vacuum law, two-sourced-current physical law, four-current independently augmented law, NS comparison P and proper Q. Its IIC reference keeps the original pi_R squared marks but replaces the two pair-source colors with independent root-to-infinity colors, each with its own independent vacuum. The second endpoints remain labels only in that reference. No proper-Q cost or shared vacuum may be substituted. When a=b, the reference still has the IIC color fixed by its definition, not a finite-source cancellation rule.
+
+## LM's local result and its boundary
+
+LM3 proves an internal two-path meeting lower bound c vartheta_R in Lambda_(MR), with fixed M>=M0 and all sufficiently large real R, where vartheta_R=lambda_R squared/(R cubed b_R), b_R=sum w_R G squared. The common meeting vertex can be restricted to the inner Lambda_R. It does not prove a positive scale-independent lower bound for vartheta_R.
+
+LM4–6 keep the original root marginal and hit intensity: on inner vertices p_R is comparable to lambda_R/R cubed, uniformly bounded above everywhere; the discarded far-root contribution has that same intensity factor times a Gaussian tail. A Gaussian tail of root probability alone would be too coarse.
+
+LM7–10 compare the original root-difference convolution and the SCC source/operator ratio with vartheta_R. These are comparisons at the same scalar ratio and return that parameter to its old source. They do not prove bubble nondegeneracy or identify the IIC reference with augmented finite sources. In particular a fixed-displacement bubble argument is not uniform for separation proportional to R.
+
+LM11–13 retain AR's six reflected terms and evaluate CT's all-scale covariance bound at inner scale R. This gives averaged full-minus-internal one-hit error at most C(lambda_R/R cubed)(M inverse plus exp(-cM squared)), and hence a positive local hit intensity for one fixed sufficiently large M0. This evaluates an already established IIC inequality at each R and does not exchange a moving-window far-source limit.
+
+LM14–16 use a finite count of common internally reachable vertices. Independence is only between the two complete experiments; within-experiment two-hit probabilities are bounded by the BI kernel, not factored. The second moment costs b_R, producing c vartheta_R. LM17 subtracts the same one-sided finite-source discrepancy E_R and augmentation correction Gamma_R from that local contribution. It bypasses a vanishing-Omega proof for a weaker sufficient criterion but does not prove such vanishing.
+
+## IT's qualitative strengthening and exact order
+
+IT1–6 concern the actual pair-plus-vacuum IIC and its exterior currents. CK/EH identify the already sampled exterior law as the canonical two-vacuum kernel on the complement of the complete infinite root component, with EH also permitting both internal count arrays in the conditioning. DV applies pointwise to every deterministic retained graph. Borel integration then makes every exterior component finite. Singleton parity in the actual sourced IIC makes the root component infinite, so that union has exactly one infinite component. This is neither a finite odd-source partition law nor general current-Gibbs uniqueness.
+
+IT7–9 adopt Panis2406.15243v2 Theorem2.5(2.8) at its actual d=3, critical-endpoint, finite-number-of-colors domain. Fix inner event and tolerance, select the outer radius, pass fixed finite exterior cylinders through the IIC local limit, and only then approximate arbitrary exterior events under the limiting law. This gives raw spatial tail triviality. The primary has been accessed through the exact IT main/review contract in this preparation; no new primary request, fresh whole-paper proof audit or visual inspection is claimed here. The reviewer’s source-containing-box caveat is a bounded proof-reading observation, not a new quantitative rate or a declared paper erratum.
+
+IT10–12 remove a finite cube and retain all surviving infinite branches. Their union differs by a finite set from the original unique infinite component, without one-endedness. The liminf of the two outside infinite-branch intersection events is a raw tail representative of infinite original intersection. Its probability is therefore zero or one. BI's strictly positive fixed-root probability selects one. The conditioning consequence is almost sure for any sub-sigma-field of the same law, not uniform on null histories or at a finite meeting radius.
+
+IT15–16 sum that probability-one event against the unchanged countable pi_R squared at each fixed R, giving the old global reference I_R=1. The numerical subtraction becomes delta_R>=1-Omega_R(M)-E_R(M)-Gamma_R. All three costs remain. Fixed-R convergence as M grows is not the R-first uniform limit needed for a scale-meeting claim. No new SQ family, normalization or source selection has been chosen.
+
+## MI and the exact remaining scalar obligations
+
+MI6 has a genuine original conditional Gaussian-endpoint transfer for bounded fixed root displacement, but its source sector has mass O(R inverse cubed). MI9–10 bound the original prior mass of any overlapping pair of the specified small-window comparisons, even with mark-dependent centers. They do not rule out a newly justified multi-window comparison. Data-dependent observation cannot be inserted into a deterministic-window TV theorem without proof.
+
+MI11–12 give lower bounds on marked finite-source versus IIC TV on macroscopic containment windows, including an uncolored local-component test. These do not preclude a one-sided comparison for the particular meeting event. Complete finite-source components are finite and IIC roots are infinite; full-record TV between those global objects is not proposed.
+
+MI13–17 distinguish Omega, the global-minus-internal IIC reference probability; E, the positive internal reference-minus-actual scalar difference; and Gamma, augmented-four-current minus physical-two-current meeting. The finite partition correction is used only before its fixed-source/free-volume/full-Gaussian limit; there is no infinite partition quotient. CT's actual-component escape tail is not an IIC Omega tail. Both LM's local c vartheta criterion and IT's global constant-one criterion preserve these distinctions.
+
+## Supporting old contracts and non-inherited depth
+
+AR's newly selected passages are LF55–92 and126–177. They supply the exact reflected-screen return, separate short-current auxiliary vacuum, fixed-source complete-current passage and actual IIC one-hit identity. Its own old full116-LF review is retained, not newly read in this preparation. The12-LF additive correction is copied and freshly read: the historical screenshot request returned no image, so there was no actual visual inspection; the handoff numbering AR1–19 was corrected to AR1–17. Neither issue changes its mathematical statement.
+
+BI selections are main LF1–51 and155–224, review15–55 and72–87. They fix the two independent IIC-plus-vacuum law, the one-/two-hit kernels, the bubble versus susceptibility distinction and the fixed-root/global versus moving-root/local quantifiers. The remaining body and review sections are retained from the preceding full-source preparation, not claimed fresh. BI's one-quarter infinite-intersection conclusion is an older input that IT later strengthens; its historical statement is not rewritten.
+
+DV selections are main1–28 and99–155, review45–91. They fix arbitrary retained free geometry, actual local-count kernel, qualitative ambient-plus-magnetization escape, all-component finiteness and fixed-mark complete-record TV. They give no rate in moving scales or current support domination. EH selections are main1–29 and95–150, review15–22 and57–88. They fix the actual enlarged internal-count conditioning and predictable complete-component histories, with finite stopping index, an independent tape and no extra peeking. They do not license a source-limit passage through an arbitrary policy depending on the whole infinite component. Their unselected original proofs remain retained from the researcher's own complete reviews; no new ancestor vote is issued.
+
+No fresh independent read of CK, CT, GW, SCC or a primary paper is added to this preparation. Their appearances are limited to the explicit contracts and ancestry of the actually read sources. If a later candidate needs a stronger step, its independent review must read the precise additional input rather than treating this preparation as an unlimited audit.
+
+## Execution and disposition
+
+Zero mathematical programs, received helpers, remote GETs and primary retrievals occurred. Two self-written uv metadata invocations were made: the first copied six valid sources, then rejected AR's redundant matching main entries in its old freeze; the corrected second verifies these existing copies without mutation, accepts the redundant identity bindings, copies the remaining old texts and freezes this preparation. There is one success and one failure, neither mathematical. Three read-only navigation commands encountered guessed nonexistent paths or a literal unmatched glob; actual paths were then located. One combined MI display was truncated around the main/review boundary; exact main155–171 and review1–20 rereads repaired that range before full reading was recorded. No unseen source segment receives credit.
+
+The source contracts are now prepared for a possible future complete nonauthor review. No new candidate has been opened, no new proof supplied and no candidate verdict issued. The original non-Gaussian conformal-limit question remains open.

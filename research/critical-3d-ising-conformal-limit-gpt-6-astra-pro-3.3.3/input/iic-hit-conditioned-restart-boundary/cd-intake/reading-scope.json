@@ -1,0 +1,83 @@
+{
+  "reader": "transport_review",
+  "purpose": "bounded source intake, not a complete new mathematical review",
+  "fresh_full": [
+    {
+      "path": "sources/main.md",
+      "LF": 209,
+      "includes_native_v2_LF": 205,
+      "administrative_prefix_LF": 4
+    },
+    {
+      "path": "sources/review.md",
+      "LF": 87
+    },
+    {
+      "path": "sources/report.md",
+      "LF": 74
+    }
+  ],
+  "unique_full_text_LF": 370,
+  "duplicates_not_double_counted": [
+    "native v2 body inside canonical main",
+    "archived review identical to canonical review"
+  ],
+  "v1": "whole body retained and mechanically mapped; only exact changed prose/diff semantically read, not a separately claimed fresh full reading",
+  "metadata_full_fields": [
+    "sources/v2-freeze.json"
+  ],
+  "metadata_selected_fields": {
+    "sources/source-identities.json": [
+      "frozen_objects",
+      "canonical_maps",
+      "review",
+      "actual_exposure_order",
+      "one_required_v1_clarification",
+      "literal_version_audit",
+      "source_read_boundaries",
+      "claims",
+      "execution",
+      "publication"
+    ],
+    "sources/publication.json": [
+      "expected_parent",
+      "base_tree",
+      "preflight",
+      "proofs",
+      "canonical_maps",
+      "source_scope",
+      "execution",
+      "publication_status"
+    ],
+    "sources/review-freeze.json": [
+      "reviewer",
+      "sole_author",
+      "verdict",
+      "review",
+      "author_objects",
+      "roles",
+      "version_audit",
+      "scope_clarification",
+      "proof_coverage",
+      "source_boundaries",
+      "execution"
+    ],
+    "sources/v1-freeze.json": [
+      "author",
+      "status",
+      "contribution",
+      "checks",
+      "identity_protocol"
+    ]
+  },
+  "additional_whole_read": [
+    "v1-to-v2.diff",
+    "mapping-verification.json",
+    "canonical-prefix.txt"
+  ],
+  "ancestor_proofs": "no new complete ancestor proof reading; do not inherit recorded author/reviewer scopes",
+  "external_primary_reads": 0,
+  "new_review_votes": 0,
+  "new_ancestor_votes": 0,
+  "role_identity": "CD source root/NI labels retain their own stream; not identified with present root/new_unit_intake by name"
+}

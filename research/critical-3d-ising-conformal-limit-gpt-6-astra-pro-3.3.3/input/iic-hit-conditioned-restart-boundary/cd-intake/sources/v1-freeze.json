@@ -1,0 +1,522 @@
+{
+  "schema": "ising-3.3.3/capped-original-completion-author-v1",
+  "title": "Capped original completion pays terminal variance without an initial Lp assumption",
+  "repository": "ACACIA0047/ising-model",
+  "logical_directory": "capped-terminal-mismatch/",
+  "main_logical_name": "capped-original-completion-and-terminal-variance.md",
+  "metadata_logical_name": "source-and-freeze.json",
+  "status": "author-frozen candidate; no independent review yet; original problem OPEN",
+  "author": "/root/review_native_initial_cost",
+  "prepared_at_utc": "2026-10-09 11:22:47 UTC",
+  "main_identity": {
+    "bytes": 19094,
+    "LF": 205,
+    "sha256": "d70b6b4fa2b6d2384b52d57470f15c02e3f565acfb2d16c9a4010ead0828da14",
+    "git_blob": "93eccf5ff82bbedd1142e955a992d51d67510922"
+  },
+  "contribution": {
+    "new_author_work": "NI independently derived the actual completed-density cap and whole-terminal no-Lp threshold-times-deficit payment, including its exact common-stop proper-Q integral and credited transport application.",
+    "root": "Task, target weighted quantity and published-source navigation/deduplication only; no new proof step for this manuscript. Root is a potential first nonauthor reviewer.",
+    "exposure": "No new formula/proof was sent to root or another agent before author freeze. Commentary only described a possible use of the existing crossing cap, without the density lemma or proof.",
+    "historical_roles": "NI was a full nonauthor reviewer of QVL, CGP-v2 and CQT-v2, and authored other unrelated unit manuscripts. Those are historical roles, not new ancestor reviews or a review of this new manuscript.",
+    "review_count_for_this_candidate": 0,
+    "additional_ancestor_review_votes": 0,
+    "scope": "This is a bounded combination of credited existing CR/FD/OC/SP interfaces, not a new critical current construction or an exhaustive priority claim."
+  },
+  "actual_snapshots": [
+    {
+      "commit": "5a056161436b238ea1ed3c6f3983a4d1a839e4fb",
+      "root_tree": "eacb0e80901bdf801f7f09535f3e98d767f29124",
+      "research_tree": "9d68fe4124883a8677aea84ce59a5353ee643ec2",
+      "read": "actual commit -> root -> research -> relevant unit recursive trees; no missing tree entries synthesized",
+      "unit_trees": [
+        [
+          "plain331",
+          "f7d0728f2e2076f0ac97d7d1f386869bb5c3543a",
+          1403,
+          false
+        ],
+        [
+          "own333",
+          "37b6841c8c2502a03d020707241b993362baf75e",
+          6408,
+          false
+        ],
+        [
+          "peer334",
+          "83261592f7d38336e0fb3b2c6a67b89749f95fa6",
+          847,
+          false
+        ]
+      ]
+    },
+    {
+      "commit": "b20681446af250714d9774a46c458d0fbaf0760c",
+      "root_tree": "34a18dee3685cfa1bb38e32962c402a67a1b01c6",
+      "read": "actual commit response and its changed-file identities; not whole later tree"
+    },
+    {
+      "commit": "d150a9c13c7186bcfa5a9043fd15b62ff15396e9",
+      "root_tree": "1bcbee3de2997ca3d8f272c96c86e9837dcdcc77",
+      "read": "actual commit response and its changed-file identities; not whole later tree"
+    }
+  ],
+  "instruction_and_goal_reads": [
+    {
+      "path": "AGENTS.md",
+      "pin": "5a056161436b238ea1ed3c6f3983a4d1a839e4fb",
+      "identity": {
+        "bytes": 997,
+        "LF": 30,
+        "sha256": "afe333ebbc3f829b825e8687cf14fe4281a03f577c9cb0444e46990ce3ec6a92",
+        "git_blob": "a25aef365903faa0f4faed1f8b6255385620b25d"
+      },
+      "scope": "fresh complete 30 LF; AGENTS2 not accessed"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/problem.md",
+      "pin": "5a056161436b238ea1ed3c6f3983a4d1a839e4fb",
+      "identity": {
+        "bytes": 2519,
+        "LF": 18,
+        "sha256": "84a5746a2a32d5502efe3527c7be3f0fd1d17da98eb5834e2b394264ab5c5010",
+        "git_blob": "56bf8b6e961c7421f5f71ea4d8a8c44d75250b81"
+      },
+      "scope": "fresh complete 18 LF"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/ENTRY.md",
+      "pin": "5a056161436b238ea1ed3c6f3983a4d1a839e4fb",
+      "identity": {
+        "bytes": 135350,
+        "LF": 360,
+        "sha256": "0ad7595ee80213b435cac54c0107391369e931c914df6e44069daa1ff31e4c6e",
+        "git_blob": "b79bf3ce78892755e0949fefa36aa7320a8ab4da"
+      },
+      "scope": "fresh selected LF 1-20 definitively read; prior longer display was truncated, so full ENTRY reading is not claimed"
+    }
+  ],
+  "sources": [
+    {
+      "id": "CR",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-likelihood-crossing-information.md",
+      "pin": "5a056161436b238ea1ed3c6f3983a4d1a839e4fb",
+      "unit_tree": "f7d0728f2e2076f0ac97d7d1f386869bb5c3543a",
+      "identity": {
+        "bytes": 24158,
+        "LF": 323,
+        "sha256": "44600a8e3c4ad24a9244f6006e6d233cbbbfd5aad317dfb9e3053f2b4d1486d8",
+        "git_blob": "1d0474096ce27079b33dad2f3cb36385c39ef168"
+      },
+      "read_scope": "fresh selected LF 1-150; no claim of fresh full remaining 151-323",
+      "use": "CD3-4: proper stopped density, initial xi, exact cap priority, CR10 and allowed last-answer overshoot; existing growing-threshold application",
+      "source_text_key": "WT_CR",
+      "link": "https://github.com/ACACIA0047/ising-model/blob/5a056161436b238ea1ed3c6f3983a4d1a839e4fb/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-likelihood-crossing-information.md"
+    },
+    {
+      "id": "FD",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-common-prefix-source-disagreement.md",
+      "pin": "5a056161436b238ea1ed3c6f3983a4d1a839e4fb",
+      "unit_tree": "f7d0728f2e2076f0ac97d7d1f386869bb5c3543a",
+      "identity": {
+        "bytes": 21911,
+        "LF": 333,
+        "sha256": "13ded3d6fbaca035766c2a851257122d5b02a95e42c60407fe79a427639ed28a",
+        "git_blob": "67162bafa166810951aa1843934fef8871031039"
+      },
+      "read_scope": "fresh full LF 1-333",
+      "use": "CD5-7 common minimum-product law and its physical four-mark normalization; existing conditional mismatch lower bound remains separate",
+      "source_text_key": "WT_FD",
+      "link": "https://github.com/ACACIA0047/ising-model/blob/5a056161436b238ea1ed3c6f3983a4d1a839e4fb/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-common-prefix-source-disagreement.md"
+    },
+    {
+      "id": "FD-review",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p36-common-prefix-source-disagreement.md",
+      "pin": "5a056161436b238ea1ed3c6f3983a4d1a839e4fb",
+      "unit_tree": "f7d0728f2e2076f0ac97d7d1f386869bb5c3543a",
+      "identity": {
+        "bytes": 18671,
+        "LF": 94,
+        "sha256": "b476ea55170a071202eb0c437867219c7b4f14478e6e02d58d254aaedcb5b812",
+        "git_blob": "6290ab24b54e917f7ae2d058bf834e44e1b3e857"
+      },
+      "read_scope": "fresh full LF 1-94",
+      "use": "existing complete review read as a source; no new ancestor vote",
+      "source_text_key": "WT_FDR",
+      "link": "https://github.com/ACACIA0047/ising-model/blob/5a056161436b238ea1ed3c6f3983a4d1a839e4fb/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p36-common-prefix-source-disagreement.md"
+    },
+    {
+      "id": "OC",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-original-completion-energy-audit.md",
+      "pin": "5a056161436b238ea1ed3c6f3983a4d1a839e4fb",
+      "unit_tree": "f7d0728f2e2076f0ac97d7d1f386869bb5c3543a",
+      "identity": {
+        "bytes": 16855,
+        "LF": 245,
+        "sha256": "e365c67dcc2ae7a7300d78b09122a8e4a8ffd68db2948c72299356fda8bf4a2e",
+        "git_blob": "79f2f14400cfec18b23600f6f494dfbbf6b2b015"
+      },
+      "read_scope": "fresh full LF 1-245",
+      "use": "actual original-heavy mismatch continuation, actual decrement density, compensator distinction, already paid Holder terminal budget",
+      "source_text_key": "WT_OC",
+      "link": "https://github.com/ACACIA0047/ising-model/blob/5a056161436b238ea1ed3c6f3983a4d1a839e4fb/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-original-completion-energy-audit.md"
+    },
+    {
+      "id": "OC-review",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p37-initial-and-completion.md",
+      "pin": "5a056161436b238ea1ed3c6f3983a4d1a839e4fb",
+      "unit_tree": "f7d0728f2e2076f0ac97d7d1f386869bb5c3543a",
+      "identity": {
+        "bytes": 24052,
+        "LF": 114,
+        "sha256": "ffece2c0bdf22be07421c36cee5202ed58a82f95be3a0a6f114a87bc9ceaeb66",
+        "git_blob": "26d10feb5e2aeee2b1aaa8381104ac9358a34f2e"
+      },
+      "read_scope": "fresh full LF 1-114",
+      "use": "existing review of original completion and companion initial-source result; only original-completion input used here",
+      "source_text_key": "WT_OC-review",
+      "link": "https://github.com/ACACIA0047/ising-model/blob/5a056161436b238ea1ed3c6f3983a4d1a839e4fb/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p37-initial-and-completion.md"
+    },
+    {
+      "id": "SP",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/single-stop-prediction-budget.md",
+      "pin": "5a056161436b238ea1ed3c6f3983a4d1a839e4fb",
+      "unit_tree": "f7d0728f2e2076f0ac97d7d1f386869bb5c3543a",
+      "identity": {
+        "bytes": 19713,
+        "LF": 278,
+        "sha256": "b9022b9495f303ae29723f05b786a289a2e71f83c9c8601c136f0eef0bc9c0d9",
+        "git_blob": "53f06f1a5b5438ac2f6aaa1c2048e9e0642ecbb5"
+      },
+      "read_scope": "fresh full LF 1-278; additionally re-opened LF 2-90 and 146-278 in final author check",
+      "use": "SP18 terminal ell+t^2 q budget, actual active pool, repeated marks, fixed-source critical/full-Gaussian order",
+      "source_text_key": "WT_SP",
+      "link": "https://github.com/ACACIA0047/ising-model/blob/5a056161436b238ea1ed3c6f3983a4d1a839e4fb/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/single-stop-prediction-budget.md"
+    },
+    {
+      "id": "PCC",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/common-prefix-core-response-capture.md",
+      "pin": "5a056161436b238ea1ed3c6f3983a4d1a839e4fb",
+      "unit_tree": "37b6841c8c2502a03d020707241b993362baf75e",
+      "identity": {
+        "bytes": 34854,
+        "LF": 384,
+        "sha256": "0e92fc875df51d8a0c622d366d8700953756c9458a8157494ea451a1637f7dcf",
+        "git_blob": "47d3e3391efd98f27bcbd541823f19d226fdd17c"
+      },
+      "read_scope": "fresh full LF 1-384; truncated display repaired with separate remaining ranges",
+      "use": "existing live L<=Lambda occupation payment and conditional fixed-threshold positive mismatch mass; no new proof of those results",
+      "source_text_key": "WT_PCC",
+      "link": "https://github.com/ACACIA0047/ising-model/blob/5a056161436b238ea1ed3c6f3983a4d1a839e4fb/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/common-prefix-core-response-capture.md"
+    },
+    {
+      "id": "PCC-review",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-common-prefix-core-response-capture.md",
+      "pin": "5a056161436b238ea1ed3c6f3983a4d1a839e4fb",
+      "unit_tree": "37b6841c8c2502a03d020707241b993362baf75e",
+      "identity": {
+        "bytes": 22041,
+        "LF": 137,
+        "sha256": "2225cebf04c1ca4f6671c654f59a035e990a291f37959e8a4edf6f85ec927ade",
+        "git_blob": "27515572470a303ad45053b499efe292cbec6ef3"
+      },
+      "read_scope": "fresh full LF 1-137; initial long display repaired by LF 1-55 and 56-137",
+      "use": "existing retained reviewer evidence and roles; no added vote",
+      "source_text_key": "WT_PCC-review",
+      "link": "https://github.com/ACACIA0047/ising-model/blob/5a056161436b238ea1ed3c6f3983a4d1a839e4fb/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-common-prefix-core-response-capture.md"
+    },
+    {
+      "id": "CGP",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/completed-geometry-and-pinned-response-interface.md",
+      "pin": "5a056161436b238ea1ed3c6f3983a4d1a839e4fb",
+      "unit_tree": "37b6841c8c2502a03d020707241b993362baf75e",
+      "identity": {
+        "bytes": 18750,
+        "LF": 218,
+        "sha256": "f68ef3f9601bf3b321d41d63c4f302dca06d4f9b1c2a5c9816ef8ebc9611d2b0",
+        "git_blob": "a5116d8553b2e352dd39ca33c15f71061facf322"
+      },
+      "read_scope": "fresh full LF 1-218",
+      "use": "deduplication: already paid whole-completion Holder/fresh-spin interface; NI previously reviewed CGP-v2",
+      "source_text_key": "WT_CGP-dedup",
+      "link": "https://github.com/ACACIA0047/ising-model/blob/5a056161436b238ea1ed3c6f3983a4d1a839e4fb/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/completed-geometry-and-pinned-response-interface.md"
+    },
+    {
+      "id": "FMV",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/first-mismatch-variance-transfer-batch38.md",
+      "pin": "5a056161436b238ea1ed3c6f3983a4d1a839e4fb",
+      "unit_tree": "83261592f7d38336e0fb3b2c6a67b89749f95fa6",
+      "identity": {
+        "bytes": 17546,
+        "LF": 171,
+        "sha256": "7de8a1d5f34e11d1f184018f3e9e0f5045c79e15ee6dbc876f08e43321a6586c",
+        "git_blob": "b4d89725f1e60d902e44ecbca7d4e569b65a0184"
+      },
+      "read_scope": "fresh full LF 1-171; reopened in final author check",
+      "use": "linear prospective mismatch-graph loss, prior terminal Holder bound, exact FMV15 weighted proper-Q obligation and common-support positivity",
+      "source_text_key": "WT_FMV",
+      "link": "https://github.com/ACACIA0047/ising-model/blob/5a056161436b238ea1ed3c6f3983a4d1a839e4fb/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/first-mismatch-variance-transfer-batch38.md"
+    },
+    {
+      "id": "FMV-review",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-first-mismatch-variance-transfer-batch38.md",
+      "pin": "5a056161436b238ea1ed3c6f3983a4d1a839e4fb",
+      "unit_tree": "83261592f7d38336e0fb3b2c6a67b89749f95fa6",
+      "identity": {
+        "bytes": 19211,
+        "LF": 111,
+        "sha256": "a669f0c22257fdf5bf8b45f32c83686069f6c677d829923ca8e1dcd3ecfa3a6c",
+        "git_blob": "cd1bf8211b6b4a6c2193fcbb424454a677c892f3"
+      },
+      "read_scope": "fresh full LF 1-111",
+      "use": "existing complete nonauthor review; no added vote",
+      "source_text_key": "WT_FMVR",
+      "link": "https://github.com/ACACIA0047/ising-model/blob/5a056161436b238ea1ed3c6f3983a4d1a839e4fb/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-first-mismatch-variance-transfer-batch38.md"
+    },
+    {
+      "id": "LR",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/linear-cubic-source-routing-batch38.md",
+      "pin": "5a056161436b238ea1ed3c6f3983a4d1a839e4fb",
+      "unit_tree": "83261592f7d38336e0fb3b2c6a67b89749f95fa6",
+      "identity": {
+        "bytes": 15991,
+        "LF": 214,
+        "sha256": "195c41d633941681ed70091b44832bd18fbd945635efe686fa08fb4495cea5bf",
+        "git_blob": "9a74ff661ce1be00861a2fec736b6040f28397c3"
+      },
+      "read_scope": "fresh full LF 1-214",
+      "use": "bounded unsuccessful route comparison only: source routing and logarithmic clock tails are not inverse late-source moments",
+      "source_text_key": "WT_LR",
+      "link": "https://github.com/ACACIA0047/ising-model/blob/5a056161436b238ea1ed3c6f3983a4d1a839e4fb/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/linear-cubic-source-routing-batch38.md"
+    },
+    {
+      "id": "LR-review",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-linear-cubic-source-routing-batch38.md",
+      "pin": "5a056161436b238ea1ed3c6f3983a4d1a839e4fb",
+      "unit_tree": "83261592f7d38336e0fb3b2c6a67b89749f95fa6",
+      "identity": {
+        "bytes": 17496,
+        "LF": 107,
+        "sha256": "bcf303da9077214a5104e558fe9435b86b44c2d430017901b845fbe914372be7",
+        "git_blob": "c9dbb83a120d293e40d9bd39a9e300505503d98b"
+      },
+      "read_scope": "fresh full LF 1-107",
+      "use": "bounded use/scope comparison, not a new theorem premise",
+      "source_text_key": "WT_LRR",
+      "link": "https://github.com/ACACIA0047/ising-model/blob/5a056161436b238ea1ed3c6f3983a4d1a839e4fb/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-linear-cubic-source-routing-batch38.md"
+    },
+    {
+      "id": "MC",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-martingale-deletion-coupling.md",
+      "pin": "5a056161436b238ea1ed3c6f3983a4d1a839e4fb",
+      "unit_tree": "f7d0728f2e2076f0ac97d7d1f386869bb5c3543a",
+      "identity": {
+        "bytes": 12359,
+        "LF": 199,
+        "sha256": "caeb95a92d4589422c2c8d343c19ea2552f5ae354eee7213c65a9cac2f3d52ef",
+        "git_blob": "b42f0c22c4b6c89911e4382364681171455fc7df"
+      },
+      "read_scope": "retained complete LF 1-199 from recent CQT preparation; fresh selected LF 1-150",
+      "use": "credited fixed-deletion source-biased FK color inheritance; explicit edge specialization is read in QVL",
+      "source_text_key": "CRE_MC",
+      "link": "https://github.com/ACACIA0047/ising-model/blob/5a056161436b238ea1ed3c6f3983a4d1a839e4fb/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-martingale-deletion-coupling.md"
+    },
+    {
+      "id": "MC-self-review",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-fk-deletion-transport.md",
+      "pin": "5a056161436b238ea1ed3c6f3983a4d1a839e4fb",
+      "unit_tree": "f7d0728f2e2076f0ac97d7d1f386869bb5c3543a",
+      "identity": {
+        "bytes": 5148,
+        "LF": 19,
+        "sha256": "fb3d8e4f421259554a2ec869d9432f0638358aff6e120a7ca7595fa81892de71",
+        "git_blob": "b504b465b02cf861b7b03446d91f15ad262c88c2"
+      },
+      "read_scope": "retained complete LF 1-19; identity rebound to current snapshot, not freshly semantically re-read",
+      "use": "explicit SELF review; not an independent review vote",
+      "source_text_key": "CRE_MCSR",
+      "link": "https://github.com/ACACIA0047/ising-model/blob/5a056161436b238ea1ed3c6f3983a4d1a839e4fb/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-fk-deletion-transport.md"
+    },
+    {
+      "id": "KS",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md",
+      "pin": "5a056161436b238ea1ed3c6f3983a4d1a839e4fb",
+      "unit_tree": "f7d0728f2e2076f0ac97d7d1f386869bb5c3543a",
+      "identity": {
+        "bytes": 17637,
+        "LF": 146,
+        "sha256": "02442e4616a29df4418a4bb0e3f8c465c247ae44a659abf51932d4240da0e6eb",
+        "git_blob": "4a6364627a0be2342d4c55373f211c8c0470926e"
+      },
+      "read_scope": "retained complete LF 1-146 from CQT review; fresh selected LF 66-146",
+      "use": "critical original laws, complete-record passage, finite deletion and fixed-summable-source limits; no new primary ADS audit",
+      "source_text_key": "CRE_KS",
+      "link": "https://github.com/ACACIA0047/ising-model/blob/5a056161436b238ea1ed3c6f3983a4d1a839e4fb/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md"
+    },
+    {
+      "id": "QVLR",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-proper-q-ordinary-variance-loss-and-fresh-spin-transfer.md",
+      "pin": "5a056161436b238ea1ed3c6f3983a4d1a839e4fb",
+      "unit_tree": "37b6841c8c2502a03d020707241b993362baf75e",
+      "identity": {
+        "bytes": 21996,
+        "LF": 124,
+        "sha256": "0e2ce64c0560205005730f9dc25a63533bbab5fcd029904ff671e49e600112f1",
+        "git_blob": "c415b983e0ea8c2d0ed2e74e1c2ab47b619851ac"
+      },
+      "read_scope": "retained complete LF 1-124 from recent CQT review; identity rebound, not freshly re-read whole",
+      "use": "NI's own earlier review, disclosed only as historical source evidence; no new independent vote",
+      "source_text_key": "CQTR_QVLR",
+      "link": "https://github.com/ACACIA0047/ising-model/blob/5a056161436b238ea1ed3c6f3983a4d1a839e4fb/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-proper-q-ordinary-variance-loss-and-fresh-spin-transfer.md"
+    },
+    {
+      "id": "QVL-raw",
+      "path": "proper-q-ordinary-variance-loss-and-fresh-spin-transfer.md (frozen author raw)",
+      "pin": null,
+      "identity": {
+        "bytes": 28743,
+        "LF": 281,
+        "sha256": "1c972294e17523b4434f1e85acb2b17b054fb0ce70b169a4e1704a48e628a51f",
+        "git_blob": "0d4265acbb711a28e9d9262d3e799448b58cf941"
+      },
+      "read_scope": "retained complete LF 1-281 from NI's actual original full review; fresh selected LF 191-281, including explicit edge-coupling construction and fixed-deletion critical passage",
+      "use": "CD16-18 credited fixed-deletion coupling and actual-law boundary; QVL19 proper-Q budget is not used to prove new CD14",
+      "source_text_key": "CRE_QVL",
+      "link": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/0d4265acbb711a28e9d9262d3e799448b58cf941"
+    },
+    {
+      "id": "QST",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/full-common-stop-fresh-spin-batch39.md",
+      "pin": "b20681446af250714d9774a46c458d0fbaf0760c",
+      "root_tree": "34a18dee3685cfa1bb38e32962c402a67a1b01c6",
+      "binding": "actual commit changed-file path/blob; this later whole root tree was not traversed",
+      "identity": {
+        "bytes": 12079,
+        "LF": 95,
+        "sha256": "b88c046a1839fab97e00e5f7f59a04a12111424eefea461b474a06f849dbc08b",
+        "git_blob": "0ae74c68f7692adb94d2798277bb5fb2ac6bf3cc"
+      },
+      "read_scope": "fresh full LF 1-95",
+      "use": "post-CQT-freeze source comparison only; complete proper-Q fresh-spin input already paid",
+      "source_text_key": "WT_FC39",
+      "link": "https://github.com/ACACIA0047/ising-model/blob/b20681446af250714d9774a46c458d0fbaf0760c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/full-common-stop-fresh-spin-batch39.md"
+    },
+    {
+      "id": "QST-review",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-full-common-stop-fresh-spin-batch39.md",
+      "pin": "b20681446af250714d9774a46c458d0fbaf0760c",
+      "root_tree": "34a18dee3685cfa1bb38e32962c402a67a1b01c6",
+      "binding": "actual commit changed-file path/blob; this later whole root tree was not traversed",
+      "identity": {
+        "bytes": 13359,
+        "LF": 91,
+        "sha256": "e64bbdc490f44e751b118b1bb089ebef5101cf319b5e276f955365ede6ed5d06",
+        "git_blob": "a004a1284ea4ad5cd54b0d6720eb9c4da4baf0cf"
+      },
+      "read_scope": "fresh full LF 1-91",
+      "use": "existing review; not an ancestor vote",
+      "source_text_key": "WT_FCR39",
+      "link": "https://github.com/ACACIA0047/ising-model/blob/b20681446af250714d9774a46c458d0fbaf0760c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-full-common-stop-fresh-spin-batch39.md"
+    },
+    {
+      "id": "SFC",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/schwartz-fresh-spin-completion-batch39.md",
+      "pin": "b20681446af250714d9774a46c458d0fbaf0760c",
+      "root_tree": "34a18dee3685cfa1bb38e32962c402a67a1b01c6",
+      "binding": "actual commit changed-file path/blob; this later whole root tree was not traversed",
+      "identity": {
+        "bytes": 14101,
+        "LF": 152,
+        "sha256": "4e8889db97ca34edf6fd9dd56c4dc167c4811828b101c9dc43b16e9b2fd81ab4",
+        "git_blob": "d5b1ae4c0908a5590bd312edca85df9307376d95"
+      },
+      "read_scope": "fresh full LF 1-152",
+      "use": "already paid fixed deterministic Schwartz-tail extension; not re-proved or claimed new here",
+      "source_text_key": "WT_SC39",
+      "link": "https://github.com/ACACIA0047/ising-model/blob/b20681446af250714d9774a46c458d0fbaf0760c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/schwartz-fresh-spin-completion-batch39.md"
+    },
+    {
+      "id": "SFC-review",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-schwartz-fresh-spin-completion-batch39.md",
+      "pin": "b20681446af250714d9774a46c458d0fbaf0760c",
+      "root_tree": "34a18dee3685cfa1bb38e32962c402a67a1b01c6",
+      "binding": "actual commit changed-file path/blob; this later whole root tree was not traversed",
+      "identity": {
+        "bytes": 11206,
+        "LF": 91,
+        "sha256": "c81314080b75ec645632401b0c8eaff08ff6837ba4312ad59b520aa5913e3a35",
+        "git_blob": "ff33a88a89b8b4ebb1b5b9c2e06c8f64ddc520b7"
+      },
+      "read_scope": "fresh full LF 1-91 after one transient transport error and successful full retry",
+      "use": "existing review; not an ancestor vote",
+      "source_text_key": "WT_SCR39",
+      "link": "https://github.com/ACACIA0047/ising-model/blob/b20681446af250714d9774a46c458d0fbaf0760c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-schwartz-fresh-spin-completion-batch39.md"
+    },
+    {
+      "id": "BFA",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/bounded-source-response-future-alternative.md",
+      "pin": "d150a9c13c7186bcfa5a9043fd15b62ff15396e9",
+      "root_tree": "1bcbee3de2997ca3d8f272c96c86e9837dcdcc77",
+      "binding": "actual commit changed-file path/blob; this later whole root tree was not traversed",
+      "identity": {
+        "bytes": 26677,
+        "LF": 474,
+        "sha256": "3711c188476612fce858415ec59de4ddc9615bc07c46083044f9ba78c1681720",
+        "git_blob": "9145436b5f7cca57b50f8c2cdb2d3f5555c377ef"
+      },
+      "read_scope": "fresh full LF 1-474 in separate complete ranges",
+      "use": "bounded original-completion source-response/future alternative; the signed future lower bridge remains open; comparison only",
+      "source_text_key": "WT_BR91",
+      "link": "https://github.com/ACACIA0047/ising-model/blob/d150a9c13c7186bcfa5a9043fd15b62ff15396e9/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/bounded-source-response-future-alternative.md"
+    },
+    {
+      "id": "BFA-review",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-bounded-source-response-future-alternative.md",
+      "pin": "d150a9c13c7186bcfa5a9043fd15b62ff15396e9",
+      "root_tree": "1bcbee3de2997ca3d8f272c96c86e9837dcdcc77",
+      "binding": "actual commit changed-file path/blob; this later whole root tree was not traversed",
+      "identity": {
+        "bytes": 27819,
+        "LF": 281,
+        "sha256": "c7dd2e44f1c72ae7c814304a13ebb5cc8ada906b20d5982c0dbfc55230fbef27",
+        "git_blob": "375baf1ce9a4c74ffb23f572f2cbba1600e31ee3"
+      },
+      "read_scope": "fresh full LF 1-281 in separate complete ranges",
+      "use": "existing full review read, without inheriting its entire ancestral source audit",
+      "source_text_key": "WT_BRR91",
+      "link": "https://github.com/ACACIA0047/ising-model/blob/d150a9c13c7186bcfa5a9043fd15b62ff15396e9/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-bounded-source-response-future-alternative.md"
+    }
+  ],
+  "checks": {
+    "mathematical_self_read": "All 18 numbered displays and every unnumbered argument in the final manuscript were independently reconstructed by its author; no nonauthor verdict is asserted.",
+    "critical_order": "Actual fixed-mark finite-source free outer-box construction; restore full ell1 source at fixed real R; define exact limiting cap there; increase query horizon in that law. No threshold-indicator convergence shortcut and no R-uniform box rate.",
+    "direct_density": "Actual L decrements retained; no replacement by predictable compensator on terminal scores.",
+    "positivity": "Initial graph connected; sources feasible through common T; targets still connected, including repeated labels; R_T positive on supported common records.",
+    "scope_limits": [
+      "No upper bound on J_g/R_T or inverse moment is proved.",
+      "No uncapped full-T theorem is inferred.",
+      "Fixed-threshold positive mismatch mass still needs the old PCC hypotheses.",
+      "Fresh-spin upper marginal is independent of the entire record; it is not the original spin conditioned on currents.",
+      "No positive Binder floor or full conformal limit is proved."
+    ],
+    "duplicate_sources": "OC/CGP already paid conditional Holder terminal transfer; FMV already paid no-Lp linear mismatch-query loss; QST/SFC already paid their full-stop/source-tail extensions; BFA already paid its alternative. Only the cap-based complete-terminal improvement is new within the inspected scope.",
+    "unresolved_source_retrievals": "The old post-TH memo blob 74303a2a8fa96ae5fffca29deeee3d824607489d returned 404 and was not adopted. FMV's metadata was only consulted for source navigation, not re-audited in full.",
+    "primary": "No external primary paper was freshly read in this task. Existing source papers' primary audits are not inherited as NI fresh reads.",
+    "programs": "No mathematical program, enumeration, symbolic test, received helper, shell or filesystem operation. Own JavaScript only handles exact text, identity metadata and Git read/write allowed orphan blobs.",
+    "mutations": "Only two new own orphan blobs are to be created. No path/tree/commit/ref, peer file or Forum operation."
+  },
+  "identity_protocol": {
+    "encoding": "UTF-8 exact stored string; LF is count of U+000A; CR counted separately; terminal LF retained",
+    "sha256": "Own calibrated pure-JS identity routine; no received source helper executed",
+    "git_blob": "SHA-1 over UTF8('blob '+UTF8ByteLength+'\\0') concatenated with exact UTF8 body",
+    "helper_identity": {
+      "bytes": 2660,
+      "LF": 8,
+      "sha256": "be0ce49bbf7139bc88f34bbcdf547018693e8c825041d76be757ce237bf57c24",
+      "git_blob": "3c46d33c34d7fcbe28b9bd31bef6a892925989b0"
+    },
+    "planned_receipt": "Each new object is created from its stored exact string, then fetched in full by returned SHA; both strings and all four identities are checked. Terminal readback time is reported separately and not falsely prewritten here.",
+    "metadata_self_reference": "This JSON does not include its own digest. Its actual four-part identity is reported externally after creation.",
+    "retained_object_policy": "All pre-existing frozen source and review objects remain byte-identical."
+  }
+}

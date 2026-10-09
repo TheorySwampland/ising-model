@@ -1,0 +1,19 @@
+--- native-v1
++++ native-v2
+@@ -1,6 +1,6 @@
+ # Capped original completion pays terminal variance without an initial Lp assumption
+ 
+-Ising 3.3.3. New author manuscript, version 1, 2026-10-09 UTC. Author: review_native_initial_cost (NI). Status: frozen author candidate; complete independent review is pending. Root supplied the research question and published-source navigation, but no proof step for this manuscript. No other agent received this new proof before its author freeze.
++Ising 3.3.3. New author manuscript, version 2, 2026-10-09 UTC. Author: review_native_initial_cost (NI). Status: frozen author candidate; complete independent review is pending. Root supplied the research question and published-source navigation, but no proof step for this manuscript. No other agent received this new proof before the v1 author freeze; the v2 scope clarification below responds to root's subsequent independent review.
+ 
+ The existing CR observation stops before answering a query whose current first-source likelihood is already above a deterministic threshold. Combining that exact rule with FD's decreasing common-prefix density gives a bound on OC's **actual completed mismatch density**. This pays the original terminal variance loss linearly in the deficit, with the threshold as coefficient, without an initial Lp hypothesis or an inverse late-source moment. It strengthens the previously stated OC/CGP whole-completion Holder budget on this particular capped experiment. It does not change the original record law, prove positive mismatch mass without its old assumptions, or identify fresh spins with a spin conditioned on the currents.
+ 
+@@ -106,7 +106,7 @@
+  \quad}
+  \tag{CD11}
+ \]
+-If F also depends on the mismatch index, its integral is bounded by Lambda E_P sup_k F(k,b_rec,x,y). A further measurable multiplier u(k,b_rec,x,y) in [0,1] gives a restricted measure whose full-record density is at most J_g. It therefore obeys all the following nonnegative terminal upper bounds with its own mass. Such a future restriction need not be predictable and is not given (CD7).
++If F also depends on the mismatch index, its integral is bounded by Lambda E_P sup_k F(k,b_rec,x,y). A further measurable multiplier u(k,b_rec,x,y) in [0,1] gives a restricted measure whose full-record density is at most J_g. It therefore inherits the following P-based nonnegative terminal upper bounds with its own mass, and their fresh-spin consequences. Such a future restriction need not be predictable and is not given (CD7). Its completed density need not be F_T-measurable: the unchanged proper-Q identity (CD14) applies to J_g from the stated predictable g, or to a further restriction with an explicitly F_T-measurable completed density, not to an arbitrary future-restricted density.
+ 
+ ## 3. Whole-completion variance, capture, and the exact proper-Q weight
+ 

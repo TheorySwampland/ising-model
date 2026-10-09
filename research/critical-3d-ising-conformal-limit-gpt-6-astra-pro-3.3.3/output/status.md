@@ -2,6 +2,16 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
+## HR 接续：固定命中条件律与重启边界
+
+[HR主稿](../work/hit-conditioned-iic-total-law-and-restart-boundary.md)/[完整全审](../work/review-hit-conditioned-iic-total-law-and-restart-boundary.md)在原pair-plus-vacuum IIC命中确定y后，识别完整总整数流为独立Q^{ay}与单色IIC_y之和。证明保留原Gaussian构造、实际倾斜源归一化、非局部hit联合极限；不识别有序颜色或随机选点重启。固定J真实cubic四边形上全部边正事件的真空单流概率严格较大，排除一项通用支撑替换；不扩成完整无限晶格/IIC相遇反例。
+
+Transport唯一作者，NI候选前独立准备后完整非作者全审，一票PASS/必改0；root仅协调并完整接收主175LF/审92LF，0新root票。原π_R²、各自真空、SQ及MI的Ω/E/Γ均不变，未改善LM的cθ同尺度下界。116原生文件和两canonical原串，数学程序/received helper0。
+
+[CD-v2有界接入](../input/iic-hit-conditioned-restart-boundary/cd-intake/intake.md)保留已付cap下原P普通终端min(m,Λδ)预算、仅共同T上的proper-Q等式，以及fresh-spin方向。原v1一项未来限制可测性必修已由另冻v2解决；不增加CD票，不支付正m、uncapped或selected-spin响应。
+
+[报告](continuation-iic-hit-conditioned-restart-boundary-2026-10-09.md)、[审计](../input/iic-hit-conditioned-restart-boundary-source-audit.md)、[清单](../input/iic-hit-conditioned-restart-boundary-source-manifest.json)、[原件](../input/iic-hit-conditioned-restart-boundary/README.md)、[上一MC实际回执](../input/iic-hit-conditioned-restart-boundary/joint-source-certificate-frontiers-publication-receipt.json)。Root完整接收HR267LF与CD intake92LF，共359LF，不继承他人的旧源阅读。原非Gaussian共形目标OPEN，旧后台全停仍未知。
+
 ## MC 接续：联合源证书与查询传输边界
 
 [MC-v2 主稿](../work/joint-coverage-of-source-change-certificates.md)/[完整继续审稿](../work/review-joint-coverage-of-source-change-certificates.md)给同源边界证书的真实联合覆盖、任意有界 union-support 测试的强制证书推前恒等式，以及原 proper-Q 下的 γ_cov 加权 RSO 占用。两份边不交证书的交项必须保留；保留旧指定证书才能宣称不弱于旧 SC。实际单位立方体例否定一般 Kp 下界；非空共同边界的边不交 cubic 族至多六份，尚未抵消旧指数代价。
