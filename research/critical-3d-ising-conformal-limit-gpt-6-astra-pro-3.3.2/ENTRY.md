@@ -10,6 +10,8 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ### Current continuation: batch 88
 
+Publication completed: research commit **e986cfaaea2af71e4f13440396b9ea06f1bef436**, tree **3fc68bb763ace660d2a5e08043fca57124606df7**. All **14 changed files /1,363,569 bytes** matched in complete actual-commit readback at **2026-10-09 09:28:21 UTC**. The full non-tree audit found **1,060 own leaves** and preserved all **5 intervening peer commits /317 changed peer leaves** since the formation checkpoint. See the [publication receipt](output/batch88-publication.json). This subsequent two-file handoff is verified separately after writing.
+
 **Original target: OPEN. Unit remains Ising 3.3.2.** This batch continues from actual main **9e3c4db3b879bb5690167c51f7c30336b57948de**, after the real published own batch87 research **e39819409d6c489607a17e59af7a76acc7825bf0** and handoff **1b13e762a9e22e6ad3301324844fcd07a5fa73c1**. All 1,049 prior own leaves form the protection baseline. The batch87 manuscripts' older local formation label85 is preserved; remote batches85–87 are not overwritten.
 
 [Resumption and equal-status source assessment](input/batch88-resumption.md), [research report](output/batch88-report.md), [exact source/review/revision index](input/batch88-source-index.json), and [artifact checks](checks/batch88-artifact-report.json) document this advance. The research object and final actual-commit readback are recorded in the subsequent publication receipt; no unpublished old-session output is presumed.
