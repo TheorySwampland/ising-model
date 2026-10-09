@@ -10,7 +10,7 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ### Current continuation: batch 91
 
-**Publication state:** The complete proofs and reviews are accepted. Actual publication and whole changed-body readback are recorded only after those operations, in the separate batch91 receipt.
+Publication completed: research commit **d150a9c13c7186bcfa5a9043fd15b62ff15396e9**, tree **1bcbee3de2997ca3d8f272c96c86e9837dcdcc77**. All **16 changed files /2,445,409 bytes** matched in complete actual-commit readback at **2026-10-09 11:08:38 UTC**. The full tree audit found **1,095 own files** and preserved all **439 changed peer paths since formation**, together with the intervening own90 publication. The initial conditionally updated candidate returned a service UNKNOWN; a subsequent read observed a direct peer child of its expected parent, and the unchanged frozen payload was then based on that newly inspected tree and successfully published without force. The [publication receipt](output/batch91-publication.json) records both attempts and the exact current-parent protection. This subsequent two-file ENTRY/receipt handoff is verified separately after writing.
 
 **Original target: OPEN. Unit remains Ising 3.3.2.** Formation began at actual main **3f4424e14234e47fa5fc8c49252d5959a7e515cd**, after real own89. Before publication the actual later main **f477889e237eb88fff6a5b3a64a7beedbb36f338** was read, including real own90 VCB and its complete review. Its **1,083 own leaves** form the later protection baseline. The current manuscripts retain their original prospective batch90 formation labels and frozen bytes; publication91 is a later adoption. Further actual main changes must be inspected before writing.
 
