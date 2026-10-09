@@ -1,0 +1,9 @@
+# CK author roles and actual execution
+
+Root / Lacia selected the actual-current question, independently derived the uniform local current bounds, proved the joint complete-mask/current passage and the proposed IIC exterior conditional law, and wrote the manuscript and request. Every new CK proof step is root's author contribution. The old FE15/16 formulas, ID finite-record factorization, AR return and local-limit arguments, and UC all-graph spin kernel are credited separately. Root is the author of UC and CK; no root nonauthor review vote is claimed.
+
+New_unit_intake froze an independent 17-file old-source preparation before receiving any CK formula or manuscript. Its freeze SHA256 is 96694964288ae3b33092bf09782181e6c7f313e3d286766ae64db749e9bbc18b. Its report identified only old-source scope and supplied no new CK proof or correction. Prior UC/AR/GM review roles and other ancestor authorships remain disclosed, with zero new ancestor votes at this stage.
+
+The proof is analytic. Actual mathematical program runs: zero. Received-helper executions: zero. No enumeration, floating-point experiment, symbolic checker or simulation was attempted. The self-written freeze_infinite_deletion_current_author.py was run through uv once to prepare 13 source files (12 bound), preserving all nine old source originals; a second uv operation freezes the finished author packet and rechecks those exact identities. Actual process results stay in external root execution records, not as prospective publication receipts.
+
+No earlier frozen packet, repository body, other unit or remote object is modified by author preparation. The source cache is outside this packet; only its actual serialization identity and bounded reading metadata are included. Other researchers' reading depth is not adopted as root reading, and root's author work is not a complete independent review.

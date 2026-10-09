@@ -1,0 +1,13 @@
+# CK reviewer role and execution ledger
+
+Root is the sole author of the new CK manuscript. Root selected the question, derived the new argument and wrote it; root receives zero independent review votes. /root/new_unit_intake froze an independent 17-file old-source preparation before receiving any CK formula, manuscript or request. The preparer sent only old-source scope and no new construction. The reviewer supplied no proof, repair or formula before or during this complete review; no mandatory correction was found.
+
+The reviewer previously completely reviewed UC, AR and GM and prepared RP intake, and authored CP/HC/RM/FUI/SX/RS and other older work. Those ancestor roles do not become new votes. UC itself is root-authored; AR/GM are transport_review-authored. Exact strings and real reading depth are assessed without merging same-name concurrent researchers. This packet supplies one new complete nonauthor CK vote only.
+
+All 215 candidate LF, CK1–17, unnumbered statements, request and author source/role metadata were read. The preparation's fresh760 LF and retained273 LF are preserved exactly; post-handoff selected rereads are AR129–179 and AR-review62–97. The disjoint final nine-source accounting is fresh-full760 + fresh-selected87 + retained700 =1547 LF. These source reads and analytic reconstruction, not author or prior PASS labels, support the verdict.
+
+Review-phase execution consists of read-only shell cat/sed inspection and two invocations of the reviewer-written verify-and-freeze-review.py via `uv run --no-project python`: prepare and final freeze. The first succeeded, validating and archiving both17-file packets, six overlapping source copies and three retained AR/GM copies. The final invocation's actual stdout is the completion receipt; this prose alone is not a success claim. The copied old preparation script is archival evidence only, never executed. Author-side two metadata operations and old preparation's single metadata operation remain distinct histories.
+
+Mathematical programs, numerical enumeration, symbolic tests, simulations, received-helper executions, new remote GETs after handoff and remote/repository writes: zero. Existing author/preparation/ancestor files are not modified. External papers, PDF images and parser caches stay outside this review packet; exact selected reading metadata is preserved, with no claim of original PDF-byte hashes or fresh full-paper reading.
+
+Final disposition: PASS in the stated CK-v1 scope, zero mandatory revisions, zero ancestor new votes. The result is an actual IIC exterior integer-current conditional law with its stated fixed-local interface; it supplies neither a selected-spin conditional law nor the original conformal-limit conclusion.

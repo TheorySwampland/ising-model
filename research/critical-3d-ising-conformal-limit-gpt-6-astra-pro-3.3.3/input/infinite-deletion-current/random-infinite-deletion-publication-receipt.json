@@ -1,0 +1,2751 @@
+{
+  "unit": "Ising 3.3.3",
+  "batch": "UC: uniform critical spin kernels on all deletions and actual random infinite-complement square",
+  "status": "Actually committed and all immutable complete bodies verified; not a planned receipt",
+  "original_goal": "OPEN",
+  "commit": "f3c718c0ae26d8282fe3049ae5a03b7ff0a7ce92",
+  "parent": "4fa21bc6236587d7ff827fc69f88ecc6699d7330",
+  "parent_true_tree": "5387cef7cc4ba3d545244392841e6255b0fdb8ac",
+  "new_true_tree": "e8b4b8d88b81b727c635f408c44276a97141d626",
+  "successful_conditional_update": {
+    "attempt": 2,
+    "expected_sha": "4fa21bc6236587d7ff827fc69f88ecc6699d7330",
+    "new_commit": "f3c718c0ae26d8282fe3049ae5a03b7ff0a7ce92",
+    "new_tree": "e8b4b8d88b81b727c635f408c44276a97141d626",
+    "force": false,
+    "actual_result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "success": true
+      },
+      "isError": false
+    },
+    "parent": "4fa21bc6236587d7ff827fc69f88ecc6699d7330",
+    "commit": "f3c718c0ae26d8282fe3049ae5a03b7ff0a7ce92",
+    "tree": "e8b4b8d88b81b727c635f408c44276a97141d626",
+    "tool_result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "success": true
+      },
+      "isError": false
+    },
+    "field_alias_adapter": {
+      "kind": "root metadata field aliases only; actual response unchanged",
+      "original_record": "random-infinite-deletion-original-cas-record-2.json"
+    }
+  },
+  "tree_verification": {
+    "parent": "4fa21bc6236587d7ff827fc69f88ecc6699d7330",
+    "parent_tree": "5387cef7cc4ba3d545244392841e6255b0fdb8ac",
+    "new_tree": "e8b4b8d88b81b727c635f408c44276a97141d626",
+    "planned_files": 74,
+    "new_paths": 71,
+    "untouched_old_leaves": 11267,
+    "old_leaves": 11270,
+    "new_leaves": 11341,
+    "removed_leaves": 0,
+    "other_unit_changes": 0,
+    "all_untouched_mode_type_sha_exact": true
+  },
+  "final_commit_identity_and_postpublication": {
+    "published_commit": {
+      "sha": "f3c718c0ae26d8282fe3049ae5a03b7ff0a7ce92",
+      "node_id": "C_kwDOUxwH_toAKGYzYzcxOGMwYWUyNmQ4MjgyZmUzMDQ5YWU1YTAzYjdmZjBhN2NlOTI",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/commits/f3c718c0ae26d8282fe3049ae5a03b7ff0a7ce92",
+      "html_url": "https://github.com/ACACIA0047/ising-model/commit/f3c718c0ae26d8282fe3049ae5a03b7ff0a7ce92",
+      "author": {
+        "name": "yuriever",
+        "email": "104705457+yuriever@users.noreply.github.com",
+        "date": "2026-10-09T10:06:23Z"
+      },
+      "committer": {
+        "name": "yuriever",
+        "email": "104705457+yuriever@users.noreply.github.com",
+        "date": "2026-10-09T10:06:23Z"
+      },
+      "tree": {
+        "sha": "e8b4b8d88b81b727c635f408c44276a97141d626",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/e8b4b8d88b81b727c635f408c44276a97141d626"
+      },
+      "message": "Ising 3.3.3: uniform critical spin kernels and random infinite deletion\n\nConstruct the critical zero-field spin kernel continuously over every retained nearest-neighbor graph. Use the original Gaussian-source component limit to identify the random infinite-deletion defect, with its exact positive-weight and Gaussian identities.\n\nPreserve the complete author and nonauthor review, source identities, prior actual publication receipt, and the pre-upload navigation reconciliation. The original non-Gaussian conformal-limit problem remains open; no macroscopic rate or selected-spin conditional law is asserted.\n\nAdd 71 unit paths and update the three unit navigation files. Preserve every undeclared path, mode, type and blob from the actual parent tree.",
+      "parents": [
+        {
+          "sha": "4fa21bc6236587d7ff827fc69f88ecc6699d7330",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/commits/4fa21bc6236587d7ff827fc69f88ecc6699d7330",
+          "html_url": "https://github.com/ACACIA0047/ising-model/commit/4fa21bc6236587d7ff827fc69f88ecc6699d7330"
+        }
+      ],
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "current_main": "f3c718c0ae26d8282fe3049ae5a03b7ff0a7ce92",
+    "observed_at": "2026-10-09 10:07:35 UTC",
+    "unique_expected_parent_and_true_tree_verified": true,
+    "current_main_is_published_commit": true,
+    "actual_commit_response": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "content": "{\"sha\":\"f3c718c0ae26d8282fe3049ae5a03b7ff0a7ce92\",\"node_id\":\"C_kwDOUxwH_toAKGYzYzcxOGMwYWUyNmQ4MjgyZmUzMDQ5YWU1YTAzYjdmZjBhN2NlOTI\",\"url\":\"https://api.github.com/repos/ACACIA0047/ising-model/git/commits/f3c718c0ae26d8282fe3049ae5a03b7ff0a7ce92\",\"html_url\":\"https://github.com/ACACIA0047/ising-model/commit/f3c718c0ae26d8282fe3049ae5a03b7ff0a7ce92\",\"author\":{\"name\":\"yuriever\",\"email\":\"104705457+yuriever@users.noreply.github.com\",\"date\":\"2026-10-09T10:06:23Z\"},\"committer\":{\"name\":\"yuriever\",\"email\":\"104705457+yuriever@users.noreply.github.com\",\"date\":\"2026-10-09T10:06:23Z\"},\"tree\":{\"sha\":\"e8b4b8d88b81b727c635f408c44276a97141d626\",\"url\":\"https://api.github.com/repos/ACACIA0047/ising-model/git/trees/e8b4b8d88b81b727c635f408c44276a97141d626\"},\"message\":\"Ising 3.3.3: uniform critical spin kernels and random infinite deletion\\n\\nConstruct the critical zero-field spin kernel continuously over every retained nearest-neighbor graph. Use the original Gaussian-source component limit to identify the random infinite-deletion defect, with its exact positive-weight and Gaussian identities.\\n\\nPreserve the complete author and nonauthor review, source identities, prior actual publication receipt, and the pre-upload navigation reconciliation. The original non-Gaussian conformal-limit problem remains open; no macroscopic rate or selected-spin conditional law is asserted.\\n\\nAdd 71 unit paths and update the three unit navigation files. Preserve every undeclared path, mode, type and blob from the actual parent tree.\",\"parents\":[{\"sha\":\"4fa21bc6236587d7ff827fc69f88ecc6699d7330\",\"url\":\"https://api.github.com/repos/ACACIA0047/ising-model/git/commits/4fa21bc6236587d7ff827fc69f88ecc6699d7330\",\"html_url\":\"https://github.com/ACACIA0047/ising-model/commit/4fa21bc6236587d7ff827fc69f88ecc6699d7330\"}],\"verification\":{\"verified\":false,\"reason\":\"unsigned\",\"signature\":null,\"payload\":null,\"verified_at\":null}}",
+        "title": "f3c718c0ae26d8282fe3049ae5a03b7ff0a7ce92",
+        "modified_date": null,
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/commits/f3c718c0ae26d8282fe3049ae5a03b7ff0a7ce92",
+        "display_url": "https://api.github.com/repos/ACACIA0047/ising-model/git/commits/f3c718c0ae26d8282fe3049ae5a03b7ff0a7ce92",
+        "display_title": "f3c718c0ae26d8282fe3049ae5a03b7ff0a7ce92",
+        "structuredContent": {
+          "title": "f3c718c0ae26d8282fe3049ae5a03b7ff0a7ce92",
+          "content": "{\"sha\":\"f3c718c0ae26d8282fe3049ae5a03b7ff0a7ce92\",\"node_id\":\"C_kwDOUxwH_toAKGYzYzcxOGMwYWUyNmQ4MjgyZmUzMDQ5YWU1YTAzYjdmZjBhN2NlOTI\",\"url\":\"https://api.github.com/repos/ACACIA0047/ising-model/git/commits/f3c718c0ae26d8282fe3049ae5a03b7ff0a7ce92\",\"html_url\":\"https://github.com/ACACIA0047/ising-model/commit/f3c718c0ae26d8282fe3049ae5a03b7ff0a7ce92\",\"author\":{\"name\":\"yuriever\",\"email\":\"104705457+yuriever@users.noreply.github.com\",\"date\":\"2026-10-09T10:06:23Z\"},\"committer\":{\"name\":\"yuriever\",\"email\":\"104705457+yuriever@users.noreply.github.com\",\"date\":\"2026-10-09T10:06:23Z\"},\"tree\":{\"sha\":\"e8b4b8d88b81b727c635f408c44276a97141d626\",\"url\":\"https://api.github.com/repos/ACACIA0047/ising-model/git/trees/e8b4b8d88b81b727c635f408c44276a97141d626\"},\"message\":\"Ising 3.3.3: uniform critical spin kernels and random infinite deletion\\n\\nConstruct the critical zero-field spin kernel continuously over every retained nearest-neighbor graph. Use the original Gaussian-source component limit to identify the random infinite-deletion defect, with its exact positive-weight and Gaussian identities.\\n\\nPreserve the complete author and nonauthor review, source identities, prior actual publication receipt, and the pre-upload navigation reconciliation. The original non-Gaussian conformal-limit problem remains open; no macroscopic rate or selected-spin conditional law is asserted.\\n\\nAdd 71 unit paths and update the three unit navigation files. Preserve every undeclared path, mode, type and blob from the actual parent tree.\",\"parents\":[{\"sha\":\"4fa21bc6236587d7ff827fc69f88ecc6699d7330\",\"url\":\"https://api.github.com/repos/ACACIA0047/ising-model/git/commits/4fa21bc6236587d7ff827fc69f88ecc6699d7330\",\"html_url\":\"https://github.com/ACACIA0047/ising-model/commit/4fa21bc6236587d7ff827fc69f88ecc6699d7330\"}],\"verification\":{\"verified\":false,\"reason\":\"unsigned\",\"signature\":null,\"payload\":null,\"verified_at\":null}}",
+          "display_url": "https://api.github.com/repos/ACACIA0047/ising-model/git/commits/f3c718c0ae26d8282fe3049ae5a03b7ff0a7ce92"
+        }
+      },
+      "isError": false
+    },
+    "actual_reference_response": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "content": "{\"ref\":\"refs/heads/main\",\"node_id\":\"REF_kwDOUxwH_q9yZWZzL2hlYWRzL21haW4\",\"url\":\"https://api.github.com/repos/ACACIA0047/ising-model/git/refs/heads/main\",\"object\":{\"sha\":\"f3c718c0ae26d8282fe3049ae5a03b7ff0a7ce92\",\"type\":\"commit\",\"url\":\"https://api.github.com/repos/ACACIA0047/ising-model/git/commits/f3c718c0ae26d8282fe3049ae5a03b7ff0a7ce92\"}}",
+        "title": "main",
+        "modified_date": null,
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/ref/heads/main",
+        "display_url": "https://api.github.com/repos/ACACIA0047/ising-model/git/ref/heads/main",
+        "display_title": "main",
+        "structuredContent": {
+          "title": "main",
+          "content": "{\"ref\":\"refs/heads/main\",\"node_id\":\"REF_kwDOUxwH_q9yZWZzL2hlYWRzL21haW4\",\"url\":\"https://api.github.com/repos/ACACIA0047/ising-model/git/refs/heads/main\",\"object\":{\"sha\":\"f3c718c0ae26d8282fe3049ae5a03b7ff0a7ce92\",\"type\":\"commit\",\"url\":\"https://api.github.com/repos/ACACIA0047/ising-model/git/commits/f3c718c0ae26d8282fe3049ae5a03b7ff0a7ce92\"}}",
+          "display_url": "https://api.github.com/repos/ACACIA0047/ising-model/git/ref/heads/main"
+        }
+      },
+      "isError": false
+    }
+  },
+  "content": {
+    "files": 74,
+    "new_paths": 71,
+    "navigation_insertions": 3,
+    "canonical_proofs_and_reviews": 2,
+    "frozen_packages": 2,
+    "frozen_files": 63,
+    "unique_final_blobs": 50,
+    "final_blobs_absent_from_parent": 36,
+    "actual_blob_creations": 36,
+    "created_unique_blobs": 36,
+    "created_blobs_not_used_by_final_paths": [],
+    "total_full_readback_bytes": 2009931
+  },
+  "complete_new_proof_reviews": [
+    {
+      "work": "UC",
+      "authors": [
+        "root"
+      ],
+      "reviewer": "new_unit_intake",
+      "verdict": "PASS",
+      "mandatory_mathematical_corrections": 0,
+      "mandatory_scope_or_limit_or_attribution_corrections": 0,
+      "upstream_roles_disclosed": true,
+      "full_candidate_LF": 188,
+      "full_review_LF": 85,
+      "independent_old_preparation_files": 24
+    }
+  ],
+  "distinct_complete_nonauthor_reviewers": 1,
+  "root_reception": {
+    "new_root_review_votes": 0,
+    "root_sole_new_author": true,
+    "author_main_LF": 188,
+    "complete_nonauthor_review_received_LF": 85,
+    "total_authored_or_completely_received_LF": 273,
+    "root_old_source_fresh_complete_LF": 721,
+    "root_old_source_retained_complete_LF": 667,
+    "root_primary_selected_renderer_lines": 195,
+    "root_primary_ranges": [
+      [
+        54,
+        105
+      ],
+      [
+        120,
+        153
+      ],
+      [
+        417,
+        450
+      ],
+      [
+        1745,
+        1753
+      ],
+      [
+        1870,
+        1935
+      ]
+    ],
+    "other_readers_reading_inherited": false,
+    "whole_primary_reading": false
+  },
+  "mathematical_programs": 0,
+  "test_replays": 0,
+  "external_messages_sent": 0,
+  "readback": {
+    "summary": {
+      "commit": "f3c718c0ae26d8282fe3049ae5a03b7ff0a7ce92",
+      "files": 74,
+      "batches": 5,
+      "logical_batch_sizes": [
+        18,
+        18,
+        18,
+        18,
+        2
+      ],
+      "actual_GETs": 74,
+      "errors": 0,
+      "retries": 0,
+      "all_full_body_identities_and_local_bytes_exact": true,
+      "batch_records": [
+        {
+          "batch": 0,
+          "files": 18,
+          "actual_GETs": 18,
+          "all_exact": true
+        },
+        {
+          "batch": 1,
+          "files": 18,
+          "actual_GETs": 18,
+          "all_exact": true
+        },
+        {
+          "batch": 2,
+          "files": 18,
+          "actual_GETs": 18,
+          "all_exact": true
+        },
+        {
+          "batch": 3,
+          "files": 18,
+          "actual_GETs": 18,
+          "all_exact": true
+        },
+        {
+          "batch": 4,
+          "files": 2,
+          "actual_GETs": 2,
+          "all_exact": true
+        }
+      ]
+    },
+    "full_immutable_body_matches": 74,
+    "verified_objects": [
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/author/contribution-and-execution.md",
+        "bytes": 1714,
+        "LF": 9,
+        "CR": 0,
+        "sha256": "1afdc49f3aa7531b37eb08571afedf36ec4e7480aef73b606844fc8e153130b3",
+        "git_blob": "5bb539806ba6daac3cad590ea7a50faf56250e9d",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/author/freeze.json",
+        "bytes": 4106,
+        "LF": 127,
+        "CR": 0,
+        "sha256": "1171d2a47960f61d8d5547658e95224e9e24379dfe84c0a6a72cfa9c0b92f763",
+        "git_blob": "1c67c7b517278936aa42b732afc45f9a522cc5f6",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/author/review-request.md",
+        "bytes": 2509,
+        "LF": 17,
+        "CR": 0,
+        "sha256": "ee6b2b8ead5495e12cadff3fc66a87623de0af46a22dbd32ca25742e318f99ba",
+        "git_blob": "da61afc10a0252cb26dd3e81b4fee3b56bd36982",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/author/source-preparation/freeze.json",
+        "bytes": 2847,
+        "LF": 95,
+        "CR": 0,
+        "sha256": "c5c3d29503ad28bd535422ac4295f578ad0b01400556237c4e7c1957b785bb01",
+        "git_blob": "3a91fe67d06e5500362ca74341f46176a89414b5",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/author/source-preparation/primary-scope.json",
+        "bytes": 1230,
+        "LF": 53,
+        "CR": 0,
+        "sha256": "0f032a9f80d7d1f94ebf562d22a15018a57dcba281de05edd9fa8b5c5384ce49",
+        "git_blob": "b18a98766d146b8f0f9dbd0a7cd8be5a5cbc068c",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/author/source-preparation/source-preparation.md",
+        "bytes": 4389,
+        "LF": 29,
+        "CR": 0,
+        "sha256": "9a8a22cc15c88290a4d6ccd2c85218549888fa95c66c387e4ae5fc1e82d1edeb",
+        "git_blob": "74f24adc02d946b684d2e7bef201f6bdcfbdc40b",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/author/source-preparation/source-reading.json",
+        "bytes": 3430,
+        "LF": 91,
+        "CR": 0,
+        "sha256": "1c7b08492d3751be7662c842a26efed39760bf58f1296d3f23aa4099b414819d",
+        "git_blob": "45873302a4f68a0e2b19cd8cdd15e86f2fc1ed44",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/author/source-preparation/sources/AR-review.md",
+        "bytes": 19293,
+        "LF": 116,
+        "CR": 0,
+        "sha256": "d68be8eba93252372ea3044214759e40ac590792e47d08425095336d404c431a",
+        "git_blob": "11119708e6e7a1fe94b92e4fb471a5176be1e412",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/author/source-preparation/sources/AR.md",
+        "bytes": 16698,
+        "LF": 197,
+        "CR": 0,
+        "sha256": "4bc147439dd2156c94c8ab8127ba003992215674924ab32c3617e0108fbfa1cf",
+        "git_blob": "c83d3accddd439d086126f9445d7285366a66b03",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/author/source-preparation/sources/FE-review.md",
+        "bytes": 16874,
+        "LF": 139,
+        "CR": 0,
+        "sha256": "c578f6ea7ba6eb49937ee5b1c35568532aa22ca370e9cfe1dd2ca9a7d45c4cd8",
+        "git_blob": "785fc45babbcec0e1648d93e2621050436a40b68",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/author/source-preparation/sources/FE.md",
+        "bytes": 17033,
+        "LF": 215,
+        "CR": 0,
+        "sha256": "58dd809a96a399b0f42c1581ae5a33bbbb29ddf428dbc32ada47bc0e35c550c3",
+        "git_blob": "ad7106aa37f4f4c93936551281544bfd02c55d45",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/author/source-preparation/sources/GM-review.md",
+        "bytes": 18212,
+        "LF": 114,
+        "CR": 0,
+        "sha256": "6e42e23f22367fd1d088e56fc25f2bd38ac19e47baed7baebf5e4b36fb001493",
+        "git_blob": "ceb78ce7dd4c5d6444e8fcf3f187f56ae5095edb",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/author/source-preparation/sources/GM.md",
+        "bytes": 15140,
+        "LF": 201,
+        "CR": 0,
+        "sha256": "5e7706540675a77c3a7ebb157c943d22cadf7fc04ff8a1060f62268e34814d75",
+        "git_blob": "6f15078051f2ec33aea6da8f1c5ada7d7790233f",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/author/source-preparation/sources/ID-review.md",
+        "bytes": 18843,
+        "LF": 146,
+        "CR": 0,
+        "sha256": "b5eba7b8fe5e8dad591a5fac7e0521d398b1eb6f1060d44e23c3156ced5c8acb",
+        "git_blob": "154320098c54344ce949308baef3799e9e567b7e",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/author/source-preparation/sources/ID.md",
+        "bytes": 25646,
+        "LF": 260,
+        "CR": 0,
+        "sha256": "596390e313dfd385e400fd9347f2f2d52f005b02e6d2b34d7a4739b959383ede",
+        "git_blob": "51b5f5bd5bd6abdff94a53ffdcde40e1b77c54e3",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/author/uniform-critical-spin-kernels-and-random-infinite-deletion.md",
+        "bytes": 16083,
+        "LF": 188,
+        "CR": 0,
+        "sha256": "b04e456b2983a3642d6a649c422e39475ac69cf707eacf005d5bb0e6996bf69d",
+        "git_blob": "8b6a578e0e6900d54739d293d8f5ae418f88095c",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/analytic-evidence.md",
+        "bytes": 3867,
+        "LF": 28,
+        "CR": 0,
+        "sha256": "55dc45ca0a8a3a8c27e25dab61430998fe3d91d89363ec8dd14037371a031174",
+        "git_blob": "ecf0a8a147eef600dea40dc4cee7d53ce3322703",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/author-packet/contribution-and-execution.md",
+        "bytes": 1714,
+        "LF": 9,
+        "CR": 0,
+        "sha256": "1afdc49f3aa7531b37eb08571afedf36ec4e7480aef73b606844fc8e153130b3",
+        "git_blob": "5bb539806ba6daac3cad590ea7a50faf56250e9d",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/author-packet/freeze.json",
+        "bytes": 4106,
+        "LF": 127,
+        "CR": 0,
+        "sha256": "1171d2a47960f61d8d5547658e95224e9e24379dfe84c0a6a72cfa9c0b92f763",
+        "git_blob": "1c67c7b517278936aa42b732afc45f9a522cc5f6",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/author-packet/review-request.md",
+        "bytes": 2509,
+        "LF": 17,
+        "CR": 0,
+        "sha256": "ee6b2b8ead5495e12cadff3fc66a87623de0af46a22dbd32ca25742e318f99ba",
+        "git_blob": "da61afc10a0252cb26dd3e81b4fee3b56bd36982",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/author-packet/source-preparation/freeze.json",
+        "bytes": 2847,
+        "LF": 95,
+        "CR": 0,
+        "sha256": "c5c3d29503ad28bd535422ac4295f578ad0b01400556237c4e7c1957b785bb01",
+        "git_blob": "3a91fe67d06e5500362ca74341f46176a89414b5",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/author-packet/source-preparation/primary-scope.json",
+        "bytes": 1230,
+        "LF": 53,
+        "CR": 0,
+        "sha256": "0f032a9f80d7d1f94ebf562d22a15018a57dcba281de05edd9fa8b5c5384ce49",
+        "git_blob": "b18a98766d146b8f0f9dbd0a7cd8be5a5cbc068c",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/author-packet/source-preparation/source-preparation.md",
+        "bytes": 4389,
+        "LF": 29,
+        "CR": 0,
+        "sha256": "9a8a22cc15c88290a4d6ccd2c85218549888fa95c66c387e4ae5fc1e82d1edeb",
+        "git_blob": "74f24adc02d946b684d2e7bef201f6bdcfbdc40b",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/author-packet/source-preparation/source-reading.json",
+        "bytes": 3430,
+        "LF": 91,
+        "CR": 0,
+        "sha256": "1c7b08492d3751be7662c842a26efed39760bf58f1296d3f23aa4099b414819d",
+        "git_blob": "45873302a4f68a0e2b19cd8cdd15e86f2fc1ed44",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/author-packet/source-preparation/sources/AR-review.md",
+        "bytes": 19293,
+        "LF": 116,
+        "CR": 0,
+        "sha256": "d68be8eba93252372ea3044214759e40ac590792e47d08425095336d404c431a",
+        "git_blob": "11119708e6e7a1fe94b92e4fb471a5176be1e412",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/author-packet/source-preparation/sources/AR.md",
+        "bytes": 16698,
+        "LF": 197,
+        "CR": 0,
+        "sha256": "4bc147439dd2156c94c8ab8127ba003992215674924ab32c3617e0108fbfa1cf",
+        "git_blob": "c83d3accddd439d086126f9445d7285366a66b03",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/author-packet/source-preparation/sources/FE-review.md",
+        "bytes": 16874,
+        "LF": 139,
+        "CR": 0,
+        "sha256": "c578f6ea7ba6eb49937ee5b1c35568532aa22ca370e9cfe1dd2ca9a7d45c4cd8",
+        "git_blob": "785fc45babbcec0e1648d93e2621050436a40b68",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/author-packet/source-preparation/sources/FE.md",
+        "bytes": 17033,
+        "LF": 215,
+        "CR": 0,
+        "sha256": "58dd809a96a399b0f42c1581ae5a33bbbb29ddf428dbc32ada47bc0e35c550c3",
+        "git_blob": "ad7106aa37f4f4c93936551281544bfd02c55d45",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/author-packet/source-preparation/sources/GM-review.md",
+        "bytes": 18212,
+        "LF": 114,
+        "CR": 0,
+        "sha256": "6e42e23f22367fd1d088e56fc25f2bd38ac19e47baed7baebf5e4b36fb001493",
+        "git_blob": "ceb78ce7dd4c5d6444e8fcf3f187f56ae5095edb",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/author-packet/source-preparation/sources/GM.md",
+        "bytes": 15140,
+        "LF": 201,
+        "CR": 0,
+        "sha256": "5e7706540675a77c3a7ebb157c943d22cadf7fc04ff8a1060f62268e34814d75",
+        "git_blob": "6f15078051f2ec33aea6da8f1c5ada7d7790233f",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/author-packet/source-preparation/sources/ID-review.md",
+        "bytes": 18843,
+        "LF": 146,
+        "CR": 0,
+        "sha256": "b5eba7b8fe5e8dad591a5fac7e0521d398b1eb6f1060d44e23c3156ced5c8acb",
+        "git_blob": "154320098c54344ce949308baef3799e9e567b7e",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/author-packet/source-preparation/sources/ID.md",
+        "bytes": 25646,
+        "LF": 260,
+        "CR": 0,
+        "sha256": "596390e313dfd385e400fd9347f2f2d52f005b02e6d2b34d7a4739b959383ede",
+        "git_blob": "51b5f5bd5bd6abdff94a53ffdcde40e1b77c54e3",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/author-packet/uniform-critical-spin-kernels-and-random-infinite-deletion.md",
+        "bytes": 16083,
+        "LF": 188,
+        "CR": 0,
+        "sha256": "b04e456b2983a3642d6a649c422e39475ac69cf707eacf005d5bb0e6996bf69d",
+        "git_blob": "8b6a578e0e6900d54739d293d8f5ae418f88095c",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/freeze.json",
+        "bytes": 13471,
+        "LF": 389,
+        "CR": 0,
+        "sha256": "e1c1473cb3ef15876c1f43d05ff74d1dc6a7e706c45f2c32119b47b316ec03c4",
+        "git_blob": "8e75c207941589dbbea241053161eca5eb9f1ee1",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/identity-verification.json",
+        "bytes": 13984,
+        "LF": 406,
+        "CR": 0,
+        "sha256": "79d7a88b9ae171d613cf62a297a89191e967910bdf6c870b354b84cc0e8c3b57",
+        "git_blob": "2e4d28809c5a0d6c087d881a6b5240339ef2f25b",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/independent-source-preparation/acquisition/FT.json",
+        "bytes": 14603,
+        "LF": 16,
+        "CR": 0,
+        "sha256": "51cf537b8ae565766fc7eb7561ea866238a432af06373e0d3af92788315672b7",
+        "git_blob": "36e74f7c3e9c8ab5b44a42f39852808e9906c1f3",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/independent-source-preparation/acquisition/MC-self-review.json",
+        "bytes": 5668,
+        "LF": 16,
+        "CR": 0,
+        "sha256": "3394f76dd7d47b451e3df9b960e5369692edc3ef9ae2cc11baaaa158523fa923",
+        "git_blob": "d8e7a7b5e147438a6d39d7c63d23af1c3816bfb9",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/independent-source-preparation/acquisition/MC.json",
+        "bytes": 13249,
+        "LF": 16,
+        "CR": 0,
+        "sha256": "c0fdaed4123f7c46504992d9f2b5281e37e1594da5d3ff04844f7f242b9f0250",
+        "git_blob": "56ecfe392b148e90953a85a3cae89fc23e9317ee",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/independent-source-preparation/acquisition/attempted-FT-review-404.json",
+        "bytes": 668,
+        "LF": 18,
+        "CR": 0,
+        "sha256": "541962a04b1743a860cec249747b9ed93465c096bb802b5305968775ae7577df",
+        "git_blob": "938ecab54978bb07a24477ef7fdec1ba86621690",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/independent-source-preparation/acquisition/old-commit.json",
+        "bytes": 4652,
+        "LF": 22,
+        "CR": 0,
+        "sha256": "eca4b407e5a789040ae85d4701d8aa314f0f544cf93c04bf051a983e510bba83",
+        "git_blob": "e3adabd609fbaa2dc0d41db62d393b5c2af34cb0",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/independent-source-preparation/bindings/FE-ID-retained-binding-projection.json",
+        "bytes": 2540,
+        "LF": 73,
+        "CR": 0,
+        "sha256": "756369b2ea91cfd56b5bf748a43af7026f92d09e4eded07f1f8d9afd606b99a6",
+        "git_blob": "ef85cfc1e1c657d79abeee4fb68ebb4e2537f81d",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/independent-source-preparation/bindings/GM-author-freeze.json",
+        "bytes": 6058,
+        "LF": 184,
+        "CR": 0,
+        "sha256": "0fff299cd63be34adb39c9f212f8e75b10830a082efa458a99cf0d3b248c343b",
+        "git_blob": "707f305a940dd5004f0a3930b54373bcf8f505c6",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/independent-source-preparation/bindings/GM-independent-source-preparation-freeze.json",
+        "bytes": 8974,
+        "LF": 285,
+        "CR": 0,
+        "sha256": "e34cfb1747370f861fc95dc54ac95aa2d631db67eb97f600499820f4bd474d83",
+        "git_blob": "1ae96ff4b3274caf68cd82ad9a45dd63e50c0973",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/independent-source-preparation/bindings/GM-review-freeze.json",
+        "bytes": 18586,
+        "LF": 542,
+        "CR": 0,
+        "sha256": "28a6fca0bbb7edf1a0d86db488f576d2d7f6338d8de3b94c28947bf6c0be900c",
+        "git_blob": "9dff3bc41709b6343066c102f02a5ff88dc17f9b",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/independent-source-preparation/freeze.json",
+        "bytes": 6443,
+        "LF": 204,
+        "CR": 0,
+        "sha256": "6698e227710ae7d5192ffe316fc1780ce47d37f155cfd980d9e612d38232db15",
+        "git_blob": "fbec4023fa9c6b90292749ae75bcd7a114f87178",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/independent-source-preparation/prepare-and-freeze.py",
+        "bytes": 8493,
+        "LF": 82,
+        "CR": 0,
+        "sha256": "e9a6708366d9338cfc892841774b19fe34acd65e0a0a831490c1f7a7eb6afcf3",
+        "git_blob": "d8bd383afd709804d80a13263adfd47c0d44ba37",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/independent-source-preparation/primary-scope-and-hashes.json",
+        "bytes": 4360,
+        "LF": 115,
+        "CR": 0,
+        "sha256": "ea8959648dce6d5579b3879c78407afdcdf012fd7168a1ec665d476aafbb8600",
+        "git_blob": "fe348ae094977b2f7fdd9c42f27f31c3bf9ec019",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/independent-source-preparation/read-scope.json",
+        "bytes": 2999,
+        "LF": 158,
+        "CR": 0,
+        "sha256": "93b1054c28eba4512c015c372e488a136c774dcfd845ed47b9aba1e7a13714c9",
+        "git_blob": "5d1a37d3e6b552a15501f9942e61031438d8ee5b",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/independent-source-preparation/source-identities.json",
+        "bytes": 6982,
+        "LF": 198,
+        "CR": 0,
+        "sha256": "474f782aa08560cdfde7b459ec60ca6d7505c62041e356226760b377f3153cbf",
+        "git_blob": "c65574628d1d3e74a9e6a20b6ece846262966501",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/independent-source-preparation/source-preparation.md",
+        "bytes": 8697,
+        "LF": 54,
+        "CR": 0,
+        "sha256": "ad877e609e3ef4e06d2c1d8ba462c82d64b22e790947c51e003a73f51b3ff5b9",
+        "git_blob": "0015400e7ce48d7ea7d1170cea826b10733b342c",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/independent-source-preparation/sources/FE-review.md",
+        "bytes": 16874,
+        "LF": 139,
+        "CR": 0,
+        "sha256": "c578f6ea7ba6eb49937ee5b1c35568532aa22ca370e9cfe1dd2ca9a7d45c4cd8",
+        "git_blob": "785fc45babbcec0e1648d93e2621050436a40b68",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/independent-source-preparation/sources/FE.md",
+        "bytes": 17033,
+        "LF": 215,
+        "CR": 0,
+        "sha256": "58dd809a96a399b0f42c1581ae5a33bbbb29ddf428dbc32ada47bc0e35c550c3",
+        "git_blob": "ad7106aa37f4f4c93936551281544bfd02c55d45",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/independent-source-preparation/sources/FT.md",
+        "bytes": 13753,
+        "LF": 172,
+        "CR": 0,
+        "sha256": "156b92d49139865155dd838de688078d6c690898ab31bd7be6473d9fc5a3eca9",
+        "git_blob": "a7321cc4a1cb7562aead0779d5f9ba0e0737c156",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/independent-source-preparation/sources/GM-review.md",
+        "bytes": 18212,
+        "LF": 114,
+        "CR": 0,
+        "sha256": "6e42e23f22367fd1d088e56fc25f2bd38ac19e47baed7baebf5e4b36fb001493",
+        "git_blob": "ceb78ce7dd4c5d6444e8fcf3f187f56ae5095edb",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/independent-source-preparation/sources/GM.md",
+        "bytes": 15140,
+        "LF": 201,
+        "CR": 0,
+        "sha256": "5e7706540675a77c3a7ebb157c943d22cadf7fc04ff8a1060f62268e34814d75",
+        "git_blob": "6f15078051f2ec33aea6da8f1c5ada7d7790233f",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/independent-source-preparation/sources/ID-review.md",
+        "bytes": 18843,
+        "LF": 146,
+        "CR": 0,
+        "sha256": "b5eba7b8fe5e8dad591a5fac7e0521d398b1eb6f1060d44e23c3156ced5c8acb",
+        "git_blob": "154320098c54344ce949308baef3799e9e567b7e",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/independent-source-preparation/sources/ID.md",
+        "bytes": 25646,
+        "LF": 260,
+        "CR": 0,
+        "sha256": "596390e313dfd385e400fd9347f2f2d52f005b02e6d2b34d7a4739b959383ede",
+        "git_blob": "51b5f5bd5bd6abdff94a53ffdcde40e1b77c54e3",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/independent-source-preparation/sources/MC-self-review.md",
+        "bytes": 5148,
+        "LF": 19,
+        "CR": 0,
+        "sha256": "fb3d8e4f421259554a2ec869d9432f0638358aff6e120a7ca7595fa81892de71",
+        "git_blob": "b504b465b02cf861b7b03446d91f15ad262c88c2",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/independent-source-preparation/sources/MC.md",
+        "bytes": 12359,
+        "LF": 199,
+        "CR": 0,
+        "sha256": "caeb95a92d4589422c2c8d343c19ea2552f5ae354eee7213c65a9cac2f3d52ef",
+        "git_blob": "b42f0c22c4b6c89911e4382364681171455fc7df",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/read-scope.json",
+        "bytes": 2394,
+        "LF": 36,
+        "CR": 0,
+        "sha256": "661c43ec99aa2b50242acbb00f6e07ade5eb06d5ca447e12e20516daa8321096",
+        "git_blob": "9bf477cd6c1e8c8c0bcaf1b5f22070618b849a0c",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/review-uniform-critical-spin-kernels-and-random-infinite-deletion.md",
+        "bytes": 18943,
+        "LF": 85,
+        "CR": 0,
+        "sha256": "ae774d5070524bb2541978e37afef0dce572e86d89eb82e7c84575a0608623ff",
+        "git_blob": "53dcc85ff54bd0b0fccebfc2c1e9546be5872b3b",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/roles-and-execution.md",
+        "bytes": 2871,
+        "LF": 13,
+        "CR": 0,
+        "sha256": "ef4953f472690d204b0d3e3f1ca13c420d478c064ac8d860db1512856e302970",
+        "git_blob": "f3ceb7140b018025f1184461b0ef98fbd8aae3b1",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/verify-and-freeze-review.py",
+        "bytes": 4832,
+        "LF": 87,
+        "CR": 0,
+        "sha256": "09b5612ae8f98f35e5f6205d71d9361781350d84db33b86d869b6eb87305020a",
+        "git_blob": "d2aa398414bdee85caa2edca6ed6c5f6c0759342",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/uniform-critical-spin-kernels-and-random-infinite-deletion.md",
+        "bytes": 16083,
+        "LF": 188,
+        "CR": 0,
+        "sha256": "b04e456b2983a3642d6a649c422e39475ac69cf707eacf005d5bb0e6996bf69d",
+        "git_blob": "8b6a578e0e6900d54739d293d8f5ae418f88095c",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-uniform-critical-spin-kernels-and-random-infinite-deletion.md",
+        "bytes": 18943,
+        "LF": 85,
+        "CR": 0,
+        "sha256": "ae774d5070524bb2541978e37afef0dce572e86d89eb82e7c84575a0608623ff",
+        "git_blob": "53dcc85ff54bd0b0fccebfc2c1e9546be5872b3b",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/iic-mass-and-bubble-publication-receipt.json",
+        "bytes": 203527,
+        "LF": 4438,
+        "CR": 0,
+        "sha256": "e03f5f5b44e9c5df07656d2e39a71457075ea75c2ef7ae0d8ed584dfc96a5adc",
+        "git_blob": "e105419a9b37d3d617c1c1b9004b9e1b5c671053",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/ENTRY.md",
+        "bytes": 130826,
+        "LF": 350,
+        "CR": 0,
+        "sha256": "08f64c6fceba1b575c403600c2e90d512ae7d5a2b1e8277508670a03c459d632",
+        "git_blob": "f980471137a20a31410a709b83ab17ccb8eff2cf",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/README.md",
+        "bytes": 353273,
+        "LF": 3044,
+        "CR": 0,
+        "sha256": "3a6cb5f6e207aed066e1e597feafadede97fb62ab30298d12d503fed7f965904",
+        "git_blob": "70008e10e350e7fac7b9b568fff9dfd496cbbfd0",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md",
+        "bytes": 489651,
+        "LF": 5700,
+        "CR": 0,
+        "sha256": "fe0a879d29190f31b5a27d056baaca99e7cbdb1a9bda860b5cb90e4cbc89c2e4",
+        "git_blob": "8e8614d987cdb5cdc62be4935eb6f33ab94e09dc",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-random-infinite-deletion-2026-10-09.md",
+        "bytes": 7821,
+        "LF": 102,
+        "CR": 0,
+        "sha256": "7284d546afa1cea8966e49f712ce114a25003bdf62ba5bbfeaa42481b05c05b3",
+        "git_blob": "daca523c7580ea23e910bfe6475ee8573bb4db7d",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion-source-audit.md",
+        "bytes": 3301,
+        "LF": 21,
+        "CR": 0,
+        "sha256": "b0326d119c2f541d98983e430ae4cda8b2c68604629d53c06b058e0c7b687237",
+        "git_blob": "8e8dc7261db55c58b9a4b51de93e5a87853072c2",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/README.md",
+        "bytes": 940,
+        "LF": 12,
+        "CR": 0,
+        "sha256": "1d0c09c1ac4b199234bad15cdb28e31527108eb115bd2ee8273e29e5f10b9039",
+        "git_blob": "f3d4ae5c9a5e6e3286c1c077c2044b5345999a60",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/remote-observation.json",
+        "bytes": 53288,
+        "LF": 1173,
+        "CR": 0,
+        "sha256": "c212db04190982e086703c1c8d3eb14d40f70ea63f984f983268f5feb4005c96",
+        "git_blob": "20af2a419cf57159b57474393db8163d4dbff677",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion-source-manifest.json",
+        "bytes": 47842,
+        "LF": 936,
+        "CR": 0,
+        "sha256": "9f466159df3e50bb06bb5b6917a79978b9e3db8fdead9fcafae3b2d9208406a8",
+        "git_blob": "f82980051d1794deecd919970d7f5f2658a38fa6",
+        "exact_full_body_match": true
+      }
+    ],
+    "actual_incidents": []
+  },
+  "frozen_packages": [
+    {
+      "package": "UC author",
+      "source": "random-infinite-deletion-followup",
+      "target": "uc/author",
+      "files": 16,
+      "bound_objects": 15,
+      "native_object_list_key": "objects",
+      "freeze": {
+        "bytes": 4106,
+        "LF": 127,
+        "CR": 0,
+        "sha256": "1171d2a47960f61d8d5547658e95224e9e24379dfe84c0a6a72cfa9c0b92f763",
+        "git_blob": "1c67c7b517278936aa42b732afc45f9a522cc5f6"
+      },
+      "all_bound_identities_matched": true
+    },
+    {
+      "package": "UC complete nonauthor review",
+      "source": "random-infinite-deletion-continuation-review",
+      "target": "uc/review",
+      "files": 47,
+      "bound_objects": 46,
+      "native_object_list_key": "objects",
+      "freeze": {
+        "bytes": 13471,
+        "LF": 389,
+        "CR": 0,
+        "sha256": "e1c1473cb3ef15876c1f43d05ff74d1dc6a7e706c45f2c32119b47b316ec03c4",
+        "git_blob": "8e75c207941589dbbea241053161eca5eb9f1ee1"
+      },
+      "all_bound_identities_matched": true
+    }
+  ],
+  "final_file_identities": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/author/contribution-and-execution.md",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-followup/contribution-and-execution.md",
+      "role": "exact frozen UC author",
+      "baseline_blob": null,
+      "bytes": 1714,
+      "LF": 9,
+      "CR": 0,
+      "sha256": "1afdc49f3aa7531b37eb08571afedf36ec4e7480aef73b606844fc8e153130b3",
+      "git_blob": "5bb539806ba6daac3cad590ea7a50faf56250e9d"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/author/freeze.json",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-followup/freeze.json",
+      "role": "exact frozen UC author",
+      "baseline_blob": null,
+      "bytes": 4106,
+      "LF": 127,
+      "CR": 0,
+      "sha256": "1171d2a47960f61d8d5547658e95224e9e24379dfe84c0a6a72cfa9c0b92f763",
+      "git_blob": "1c67c7b517278936aa42b732afc45f9a522cc5f6"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/author/review-request.md",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-followup/review-request.md",
+      "role": "exact frozen UC author",
+      "baseline_blob": null,
+      "bytes": 2509,
+      "LF": 17,
+      "CR": 0,
+      "sha256": "ee6b2b8ead5495e12cadff3fc66a87623de0af46a22dbd32ca25742e318f99ba",
+      "git_blob": "da61afc10a0252cb26dd3e81b4fee3b56bd36982"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/author/source-preparation/freeze.json",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-followup/source-preparation/freeze.json",
+      "role": "exact frozen UC author",
+      "baseline_blob": null,
+      "bytes": 2847,
+      "LF": 95,
+      "CR": 0,
+      "sha256": "c5c3d29503ad28bd535422ac4295f578ad0b01400556237c4e7c1957b785bb01",
+      "git_blob": "3a91fe67d06e5500362ca74341f46176a89414b5"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/author/source-preparation/primary-scope.json",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-followup/source-preparation/primary-scope.json",
+      "role": "exact frozen UC author",
+      "baseline_blob": null,
+      "bytes": 1230,
+      "LF": 53,
+      "CR": 0,
+      "sha256": "0f032a9f80d7d1f94ebf562d22a15018a57dcba281de05edd9fa8b5c5384ce49",
+      "git_blob": "b18a98766d146b8f0f9dbd0a7cd8be5a5cbc068c"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/author/source-preparation/source-preparation.md",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-followup/source-preparation/source-preparation.md",
+      "role": "exact frozen UC author",
+      "baseline_blob": null,
+      "bytes": 4389,
+      "LF": 29,
+      "CR": 0,
+      "sha256": "9a8a22cc15c88290a4d6ccd2c85218549888fa95c66c387e4ae5fc1e82d1edeb",
+      "git_blob": "74f24adc02d946b684d2e7bef201f6bdcfbdc40b"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/author/source-preparation/source-reading.json",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-followup/source-preparation/source-reading.json",
+      "role": "exact frozen UC author",
+      "baseline_blob": null,
+      "bytes": 3430,
+      "LF": 91,
+      "CR": 0,
+      "sha256": "1c7b08492d3751be7662c842a26efed39760bf58f1296d3f23aa4099b414819d",
+      "git_blob": "45873302a4f68a0e2b19cd8cdd15e86f2fc1ed44"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/author/source-preparation/sources/AR-review.md",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-followup/source-preparation/sources/AR-review.md",
+      "role": "exact frozen UC author",
+      "baseline_blob": null,
+      "bytes": 19293,
+      "LF": 116,
+      "CR": 0,
+      "sha256": "d68be8eba93252372ea3044214759e40ac590792e47d08425095336d404c431a",
+      "git_blob": "11119708e6e7a1fe94b92e4fb471a5176be1e412"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/author/source-preparation/sources/AR.md",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-followup/source-preparation/sources/AR.md",
+      "role": "exact frozen UC author",
+      "baseline_blob": null,
+      "bytes": 16698,
+      "LF": 197,
+      "CR": 0,
+      "sha256": "4bc147439dd2156c94c8ab8127ba003992215674924ab32c3617e0108fbfa1cf",
+      "git_blob": "c83d3accddd439d086126f9445d7285366a66b03"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/author/source-preparation/sources/FE-review.md",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-followup/source-preparation/sources/FE-review.md",
+      "role": "exact frozen UC author",
+      "baseline_blob": null,
+      "bytes": 16874,
+      "LF": 139,
+      "CR": 0,
+      "sha256": "c578f6ea7ba6eb49937ee5b1c35568532aa22ca370e9cfe1dd2ca9a7d45c4cd8",
+      "git_blob": "785fc45babbcec0e1648d93e2621050436a40b68"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/author/source-preparation/sources/FE.md",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-followup/source-preparation/sources/FE.md",
+      "role": "exact frozen UC author",
+      "baseline_blob": null,
+      "bytes": 17033,
+      "LF": 215,
+      "CR": 0,
+      "sha256": "58dd809a96a399b0f42c1581ae5a33bbbb29ddf428dbc32ada47bc0e35c550c3",
+      "git_blob": "ad7106aa37f4f4c93936551281544bfd02c55d45"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/author/source-preparation/sources/GM-review.md",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-followup/source-preparation/sources/GM-review.md",
+      "role": "exact frozen UC author",
+      "baseline_blob": null,
+      "bytes": 18212,
+      "LF": 114,
+      "CR": 0,
+      "sha256": "6e42e23f22367fd1d088e56fc25f2bd38ac19e47baed7baebf5e4b36fb001493",
+      "git_blob": "ceb78ce7dd4c5d6444e8fcf3f187f56ae5095edb"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/author/source-preparation/sources/GM.md",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-followup/source-preparation/sources/GM.md",
+      "role": "exact frozen UC author",
+      "baseline_blob": null,
+      "bytes": 15140,
+      "LF": 201,
+      "CR": 0,
+      "sha256": "5e7706540675a77c3a7ebb157c943d22cadf7fc04ff8a1060f62268e34814d75",
+      "git_blob": "6f15078051f2ec33aea6da8f1c5ada7d7790233f"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/author/source-preparation/sources/ID-review.md",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-followup/source-preparation/sources/ID-review.md",
+      "role": "exact frozen UC author",
+      "baseline_blob": null,
+      "bytes": 18843,
+      "LF": 146,
+      "CR": 0,
+      "sha256": "b5eba7b8fe5e8dad591a5fac7e0521d398b1eb6f1060d44e23c3156ced5c8acb",
+      "git_blob": "154320098c54344ce949308baef3799e9e567b7e"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/author/source-preparation/sources/ID.md",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-followup/source-preparation/sources/ID.md",
+      "role": "exact frozen UC author",
+      "baseline_blob": null,
+      "bytes": 25646,
+      "LF": 260,
+      "CR": 0,
+      "sha256": "596390e313dfd385e400fd9347f2f2d52f005b02e6d2b34d7a4739b959383ede",
+      "git_blob": "51b5f5bd5bd6abdff94a53ffdcde40e1b77c54e3"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/author/uniform-critical-spin-kernels-and-random-infinite-deletion.md",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-followup/uniform-critical-spin-kernels-and-random-infinite-deletion.md",
+      "role": "exact frozen UC author",
+      "baseline_blob": null,
+      "bytes": 16083,
+      "LF": 188,
+      "CR": 0,
+      "sha256": "b04e456b2983a3642d6a649c422e39475ac69cf707eacf005d5bb0e6996bf69d",
+      "git_blob": "8b6a578e0e6900d54739d293d8f5ae418f88095c"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/analytic-evidence.md",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-continuation-review/analytic-evidence.md",
+      "role": "exact frozen UC complete nonauthor review",
+      "baseline_blob": null,
+      "bytes": 3867,
+      "LF": 28,
+      "CR": 0,
+      "sha256": "55dc45ca0a8a3a8c27e25dab61430998fe3d91d89363ec8dd14037371a031174",
+      "git_blob": "ecf0a8a147eef600dea40dc4cee7d53ce3322703"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/author-packet/contribution-and-execution.md",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-continuation-review/author-packet/contribution-and-execution.md",
+      "role": "exact frozen UC complete nonauthor review",
+      "baseline_blob": null,
+      "bytes": 1714,
+      "LF": 9,
+      "CR": 0,
+      "sha256": "1afdc49f3aa7531b37eb08571afedf36ec4e7480aef73b606844fc8e153130b3",
+      "git_blob": "5bb539806ba6daac3cad590ea7a50faf56250e9d"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/author-packet/freeze.json",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-continuation-review/author-packet/freeze.json",
+      "role": "exact frozen UC complete nonauthor review",
+      "baseline_blob": null,
+      "bytes": 4106,
+      "LF": 127,
+      "CR": 0,
+      "sha256": "1171d2a47960f61d8d5547658e95224e9e24379dfe84c0a6a72cfa9c0b92f763",
+      "git_blob": "1c67c7b517278936aa42b732afc45f9a522cc5f6"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/author-packet/review-request.md",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-continuation-review/author-packet/review-request.md",
+      "role": "exact frozen UC complete nonauthor review",
+      "baseline_blob": null,
+      "bytes": 2509,
+      "LF": 17,
+      "CR": 0,
+      "sha256": "ee6b2b8ead5495e12cadff3fc66a87623de0af46a22dbd32ca25742e318f99ba",
+      "git_blob": "da61afc10a0252cb26dd3e81b4fee3b56bd36982"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/author-packet/source-preparation/freeze.json",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-continuation-review/author-packet/source-preparation/freeze.json",
+      "role": "exact frozen UC complete nonauthor review",
+      "baseline_blob": null,
+      "bytes": 2847,
+      "LF": 95,
+      "CR": 0,
+      "sha256": "c5c3d29503ad28bd535422ac4295f578ad0b01400556237c4e7c1957b785bb01",
+      "git_blob": "3a91fe67d06e5500362ca74341f46176a89414b5"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/author-packet/source-preparation/primary-scope.json",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-continuation-review/author-packet/source-preparation/primary-scope.json",
+      "role": "exact frozen UC complete nonauthor review",
+      "baseline_blob": null,
+      "bytes": 1230,
+      "LF": 53,
+      "CR": 0,
+      "sha256": "0f032a9f80d7d1f94ebf562d22a15018a57dcba281de05edd9fa8b5c5384ce49",
+      "git_blob": "b18a98766d146b8f0f9dbd0a7cd8be5a5cbc068c"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/author-packet/source-preparation/source-preparation.md",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-continuation-review/author-packet/source-preparation/source-preparation.md",
+      "role": "exact frozen UC complete nonauthor review",
+      "baseline_blob": null,
+      "bytes": 4389,
+      "LF": 29,
+      "CR": 0,
+      "sha256": "9a8a22cc15c88290a4d6ccd2c85218549888fa95c66c387e4ae5fc1e82d1edeb",
+      "git_blob": "74f24adc02d946b684d2e7bef201f6bdcfbdc40b"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/author-packet/source-preparation/source-reading.json",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-continuation-review/author-packet/source-preparation/source-reading.json",
+      "role": "exact frozen UC complete nonauthor review",
+      "baseline_blob": null,
+      "bytes": 3430,
+      "LF": 91,
+      "CR": 0,
+      "sha256": "1c7b08492d3751be7662c842a26efed39760bf58f1296d3f23aa4099b414819d",
+      "git_blob": "45873302a4f68a0e2b19cd8cdd15e86f2fc1ed44"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/author-packet/source-preparation/sources/AR-review.md",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-continuation-review/author-packet/source-preparation/sources/AR-review.md",
+      "role": "exact frozen UC complete nonauthor review",
+      "baseline_blob": null,
+      "bytes": 19293,
+      "LF": 116,
+      "CR": 0,
+      "sha256": "d68be8eba93252372ea3044214759e40ac590792e47d08425095336d404c431a",
+      "git_blob": "11119708e6e7a1fe94b92e4fb471a5176be1e412"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/author-packet/source-preparation/sources/AR.md",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-continuation-review/author-packet/source-preparation/sources/AR.md",
+      "role": "exact frozen UC complete nonauthor review",
+      "baseline_blob": null,
+      "bytes": 16698,
+      "LF": 197,
+      "CR": 0,
+      "sha256": "4bc147439dd2156c94c8ab8127ba003992215674924ab32c3617e0108fbfa1cf",
+      "git_blob": "c83d3accddd439d086126f9445d7285366a66b03"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/author-packet/source-preparation/sources/FE-review.md",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-continuation-review/author-packet/source-preparation/sources/FE-review.md",
+      "role": "exact frozen UC complete nonauthor review",
+      "baseline_blob": null,
+      "bytes": 16874,
+      "LF": 139,
+      "CR": 0,
+      "sha256": "c578f6ea7ba6eb49937ee5b1c35568532aa22ca370e9cfe1dd2ca9a7d45c4cd8",
+      "git_blob": "785fc45babbcec0e1648d93e2621050436a40b68"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/author-packet/source-preparation/sources/FE.md",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-continuation-review/author-packet/source-preparation/sources/FE.md",
+      "role": "exact frozen UC complete nonauthor review",
+      "baseline_blob": null,
+      "bytes": 17033,
+      "LF": 215,
+      "CR": 0,
+      "sha256": "58dd809a96a399b0f42c1581ae5a33bbbb29ddf428dbc32ada47bc0e35c550c3",
+      "git_blob": "ad7106aa37f4f4c93936551281544bfd02c55d45"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/author-packet/source-preparation/sources/GM-review.md",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-continuation-review/author-packet/source-preparation/sources/GM-review.md",
+      "role": "exact frozen UC complete nonauthor review",
+      "baseline_blob": null,
+      "bytes": 18212,
+      "LF": 114,
+      "CR": 0,
+      "sha256": "6e42e23f22367fd1d088e56fc25f2bd38ac19e47baed7baebf5e4b36fb001493",
+      "git_blob": "ceb78ce7dd4c5d6444e8fcf3f187f56ae5095edb"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/author-packet/source-preparation/sources/GM.md",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-continuation-review/author-packet/source-preparation/sources/GM.md",
+      "role": "exact frozen UC complete nonauthor review",
+      "baseline_blob": null,
+      "bytes": 15140,
+      "LF": 201,
+      "CR": 0,
+      "sha256": "5e7706540675a77c3a7ebb157c943d22cadf7fc04ff8a1060f62268e34814d75",
+      "git_blob": "6f15078051f2ec33aea6da8f1c5ada7d7790233f"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/author-packet/source-preparation/sources/ID-review.md",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-continuation-review/author-packet/source-preparation/sources/ID-review.md",
+      "role": "exact frozen UC complete nonauthor review",
+      "baseline_blob": null,
+      "bytes": 18843,
+      "LF": 146,
+      "CR": 0,
+      "sha256": "b5eba7b8fe5e8dad591a5fac7e0521d398b1eb6f1060d44e23c3156ced5c8acb",
+      "git_blob": "154320098c54344ce949308baef3799e9e567b7e"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/author-packet/source-preparation/sources/ID.md",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-continuation-review/author-packet/source-preparation/sources/ID.md",
+      "role": "exact frozen UC complete nonauthor review",
+      "baseline_blob": null,
+      "bytes": 25646,
+      "LF": 260,
+      "CR": 0,
+      "sha256": "596390e313dfd385e400fd9347f2f2d52f005b02e6d2b34d7a4739b959383ede",
+      "git_blob": "51b5f5bd5bd6abdff94a53ffdcde40e1b77c54e3"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/author-packet/uniform-critical-spin-kernels-and-random-infinite-deletion.md",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-continuation-review/author-packet/uniform-critical-spin-kernels-and-random-infinite-deletion.md",
+      "role": "exact frozen UC complete nonauthor review",
+      "baseline_blob": null,
+      "bytes": 16083,
+      "LF": 188,
+      "CR": 0,
+      "sha256": "b04e456b2983a3642d6a649c422e39475ac69cf707eacf005d5bb0e6996bf69d",
+      "git_blob": "8b6a578e0e6900d54739d293d8f5ae418f88095c"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/freeze.json",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-continuation-review/freeze.json",
+      "role": "exact frozen UC complete nonauthor review",
+      "baseline_blob": null,
+      "bytes": 13471,
+      "LF": 389,
+      "CR": 0,
+      "sha256": "e1c1473cb3ef15876c1f43d05ff74d1dc6a7e706c45f2c32119b47b316ec03c4",
+      "git_blob": "8e75c207941589dbbea241053161eca5eb9f1ee1"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/identity-verification.json",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-continuation-review/identity-verification.json",
+      "role": "exact frozen UC complete nonauthor review",
+      "baseline_blob": null,
+      "bytes": 13984,
+      "LF": 406,
+      "CR": 0,
+      "sha256": "79d7a88b9ae171d613cf62a297a89191e967910bdf6c870b354b84cc0e8c3b57",
+      "git_blob": "2e4d28809c5a0d6c087d881a6b5240339ef2f25b"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/independent-source-preparation/acquisition/FT.json",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-continuation-review/independent-source-preparation/acquisition/FT.json",
+      "role": "exact frozen UC complete nonauthor review",
+      "baseline_blob": null,
+      "bytes": 14603,
+      "LF": 16,
+      "CR": 0,
+      "sha256": "51cf537b8ae565766fc7eb7561ea866238a432af06373e0d3af92788315672b7",
+      "git_blob": "36e74f7c3e9c8ab5b44a42f39852808e9906c1f3"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/independent-source-preparation/acquisition/MC-self-review.json",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-continuation-review/independent-source-preparation/acquisition/MC-self-review.json",
+      "role": "exact frozen UC complete nonauthor review",
+      "baseline_blob": null,
+      "bytes": 5668,
+      "LF": 16,
+      "CR": 0,
+      "sha256": "3394f76dd7d47b451e3df9b960e5369692edc3ef9ae2cc11baaaa158523fa923",
+      "git_blob": "d8e7a7b5e147438a6d39d7c63d23af1c3816bfb9"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/independent-source-preparation/acquisition/MC.json",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-continuation-review/independent-source-preparation/acquisition/MC.json",
+      "role": "exact frozen UC complete nonauthor review",
+      "baseline_blob": null,
+      "bytes": 13249,
+      "LF": 16,
+      "CR": 0,
+      "sha256": "c0fdaed4123f7c46504992d9f2b5281e37e1594da5d3ff04844f7f242b9f0250",
+      "git_blob": "56ecfe392b148e90953a85a3cae89fc23e9317ee"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/independent-source-preparation/acquisition/attempted-FT-review-404.json",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-continuation-review/independent-source-preparation/acquisition/attempted-FT-review-404.json",
+      "role": "exact frozen UC complete nonauthor review",
+      "baseline_blob": null,
+      "bytes": 668,
+      "LF": 18,
+      "CR": 0,
+      "sha256": "541962a04b1743a860cec249747b9ed93465c096bb802b5305968775ae7577df",
+      "git_blob": "938ecab54978bb07a24477ef7fdec1ba86621690"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/independent-source-preparation/acquisition/old-commit.json",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-continuation-review/independent-source-preparation/acquisition/old-commit.json",
+      "role": "exact frozen UC complete nonauthor review",
+      "baseline_blob": null,
+      "bytes": 4652,
+      "LF": 22,
+      "CR": 0,
+      "sha256": "eca4b407e5a789040ae85d4701d8aa314f0f544cf93c04bf051a983e510bba83",
+      "git_blob": "e3adabd609fbaa2dc0d41db62d393b5c2af34cb0"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/independent-source-preparation/bindings/FE-ID-retained-binding-projection.json",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-continuation-review/independent-source-preparation/bindings/FE-ID-retained-binding-projection.json",
+      "role": "exact frozen UC complete nonauthor review",
+      "baseline_blob": null,
+      "bytes": 2540,
+      "LF": 73,
+      "CR": 0,
+      "sha256": "756369b2ea91cfd56b5bf748a43af7026f92d09e4eded07f1f8d9afd606b99a6",
+      "git_blob": "ef85cfc1e1c657d79abeee4fb68ebb4e2537f81d"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/independent-source-preparation/bindings/GM-author-freeze.json",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-continuation-review/independent-source-preparation/bindings/GM-author-freeze.json",
+      "role": "exact frozen UC complete nonauthor review",
+      "baseline_blob": null,
+      "bytes": 6058,
+      "LF": 184,
+      "CR": 0,
+      "sha256": "0fff299cd63be34adb39c9f212f8e75b10830a082efa458a99cf0d3b248c343b",
+      "git_blob": "707f305a940dd5004f0a3930b54373bcf8f505c6"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/independent-source-preparation/bindings/GM-independent-source-preparation-freeze.json",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-continuation-review/independent-source-preparation/bindings/GM-independent-source-preparation-freeze.json",
+      "role": "exact frozen UC complete nonauthor review",
+      "baseline_blob": null,
+      "bytes": 8974,
+      "LF": 285,
+      "CR": 0,
+      "sha256": "e34cfb1747370f861fc95dc54ac95aa2d631db67eb97f600499820f4bd474d83",
+      "git_blob": "1ae96ff4b3274caf68cd82ad9a45dd63e50c0973"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/independent-source-preparation/bindings/GM-review-freeze.json",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-continuation-review/independent-source-preparation/bindings/GM-review-freeze.json",
+      "role": "exact frozen UC complete nonauthor review",
+      "baseline_blob": null,
+      "bytes": 18586,
+      "LF": 542,
+      "CR": 0,
+      "sha256": "28a6fca0bbb7edf1a0d86db488f576d2d7f6338d8de3b94c28947bf6c0be900c",
+      "git_blob": "9dff3bc41709b6343066c102f02a5ff88dc17f9b"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/independent-source-preparation/freeze.json",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-continuation-review/independent-source-preparation/freeze.json",
+      "role": "exact frozen UC complete nonauthor review",
+      "baseline_blob": null,
+      "bytes": 6443,
+      "LF": 204,
+      "CR": 0,
+      "sha256": "6698e227710ae7d5192ffe316fc1780ce47d37f155cfd980d9e612d38232db15",
+      "git_blob": "fbec4023fa9c6b90292749ae75bcd7a114f87178"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/independent-source-preparation/prepare-and-freeze.py",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-continuation-review/independent-source-preparation/prepare-and-freeze.py",
+      "role": "exact frozen UC complete nonauthor review",
+      "baseline_blob": null,
+      "bytes": 8493,
+      "LF": 82,
+      "CR": 0,
+      "sha256": "e9a6708366d9338cfc892841774b19fe34acd65e0a0a831490c1f7a7eb6afcf3",
+      "git_blob": "d8bd383afd709804d80a13263adfd47c0d44ba37"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/independent-source-preparation/primary-scope-and-hashes.json",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-continuation-review/independent-source-preparation/primary-scope-and-hashes.json",
+      "role": "exact frozen UC complete nonauthor review",
+      "baseline_blob": null,
+      "bytes": 4360,
+      "LF": 115,
+      "CR": 0,
+      "sha256": "ea8959648dce6d5579b3879c78407afdcdf012fd7168a1ec665d476aafbb8600",
+      "git_blob": "fe348ae094977b2f7fdd9c42f27f31c3bf9ec019"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/independent-source-preparation/read-scope.json",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-continuation-review/independent-source-preparation/read-scope.json",
+      "role": "exact frozen UC complete nonauthor review",
+      "baseline_blob": null,
+      "bytes": 2999,
+      "LF": 158,
+      "CR": 0,
+      "sha256": "93b1054c28eba4512c015c372e488a136c774dcfd845ed47b9aba1e7a13714c9",
+      "git_blob": "5d1a37d3e6b552a15501f9942e61031438d8ee5b"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/independent-source-preparation/source-identities.json",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-continuation-review/independent-source-preparation/source-identities.json",
+      "role": "exact frozen UC complete nonauthor review",
+      "baseline_blob": null,
+      "bytes": 6982,
+      "LF": 198,
+      "CR": 0,
+      "sha256": "474f782aa08560cdfde7b459ec60ca6d7505c62041e356226760b377f3153cbf",
+      "git_blob": "c65574628d1d3e74a9e6a20b6ece846262966501"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/independent-source-preparation/source-preparation.md",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-continuation-review/independent-source-preparation/source-preparation.md",
+      "role": "exact frozen UC complete nonauthor review",
+      "baseline_blob": null,
+      "bytes": 8697,
+      "LF": 54,
+      "CR": 0,
+      "sha256": "ad877e609e3ef4e06d2c1d8ba462c82d64b22e790947c51e003a73f51b3ff5b9",
+      "git_blob": "0015400e7ce48d7ea7d1170cea826b10733b342c"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/independent-source-preparation/sources/FE-review.md",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-continuation-review/independent-source-preparation/sources/FE-review.md",
+      "role": "exact frozen UC complete nonauthor review",
+      "baseline_blob": null,
+      "bytes": 16874,
+      "LF": 139,
+      "CR": 0,
+      "sha256": "c578f6ea7ba6eb49937ee5b1c35568532aa22ca370e9cfe1dd2ca9a7d45c4cd8",
+      "git_blob": "785fc45babbcec0e1648d93e2621050436a40b68"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/independent-source-preparation/sources/FE.md",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-continuation-review/independent-source-preparation/sources/FE.md",
+      "role": "exact frozen UC complete nonauthor review",
+      "baseline_blob": null,
+      "bytes": 17033,
+      "LF": 215,
+      "CR": 0,
+      "sha256": "58dd809a96a399b0f42c1581ae5a33bbbb29ddf428dbc32ada47bc0e35c550c3",
+      "git_blob": "ad7106aa37f4f4c93936551281544bfd02c55d45"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/independent-source-preparation/sources/FT.md",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-continuation-review/independent-source-preparation/sources/FT.md",
+      "role": "exact frozen UC complete nonauthor review",
+      "baseline_blob": null,
+      "bytes": 13753,
+      "LF": 172,
+      "CR": 0,
+      "sha256": "156b92d49139865155dd838de688078d6c690898ab31bd7be6473d9fc5a3eca9",
+      "git_blob": "a7321cc4a1cb7562aead0779d5f9ba0e0737c156"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/independent-source-preparation/sources/GM-review.md",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-continuation-review/independent-source-preparation/sources/GM-review.md",
+      "role": "exact frozen UC complete nonauthor review",
+      "baseline_blob": null,
+      "bytes": 18212,
+      "LF": 114,
+      "CR": 0,
+      "sha256": "6e42e23f22367fd1d088e56fc25f2bd38ac19e47baed7baebf5e4b36fb001493",
+      "git_blob": "ceb78ce7dd4c5d6444e8fcf3f187f56ae5095edb"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/independent-source-preparation/sources/GM.md",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-continuation-review/independent-source-preparation/sources/GM.md",
+      "role": "exact frozen UC complete nonauthor review",
+      "baseline_blob": null,
+      "bytes": 15140,
+      "LF": 201,
+      "CR": 0,
+      "sha256": "5e7706540675a77c3a7ebb157c943d22cadf7fc04ff8a1060f62268e34814d75",
+      "git_blob": "6f15078051f2ec33aea6da8f1c5ada7d7790233f"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/independent-source-preparation/sources/ID-review.md",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-continuation-review/independent-source-preparation/sources/ID-review.md",
+      "role": "exact frozen UC complete nonauthor review",
+      "baseline_blob": null,
+      "bytes": 18843,
+      "LF": 146,
+      "CR": 0,
+      "sha256": "b5eba7b8fe5e8dad591a5fac7e0521d398b1eb6f1060d44e23c3156ced5c8acb",
+      "git_blob": "154320098c54344ce949308baef3799e9e567b7e"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/independent-source-preparation/sources/ID.md",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-continuation-review/independent-source-preparation/sources/ID.md",
+      "role": "exact frozen UC complete nonauthor review",
+      "baseline_blob": null,
+      "bytes": 25646,
+      "LF": 260,
+      "CR": 0,
+      "sha256": "596390e313dfd385e400fd9347f2f2d52f005b02e6d2b34d7a4739b959383ede",
+      "git_blob": "51b5f5bd5bd6abdff94a53ffdcde40e1b77c54e3"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/independent-source-preparation/sources/MC-self-review.md",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-continuation-review/independent-source-preparation/sources/MC-self-review.md",
+      "role": "exact frozen UC complete nonauthor review",
+      "baseline_blob": null,
+      "bytes": 5148,
+      "LF": 19,
+      "CR": 0,
+      "sha256": "fb3d8e4f421259554a2ec869d9432f0638358aff6e120a7ca7595fa81892de71",
+      "git_blob": "b504b465b02cf861b7b03446d91f15ad262c88c2"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/independent-source-preparation/sources/MC.md",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-continuation-review/independent-source-preparation/sources/MC.md",
+      "role": "exact frozen UC complete nonauthor review",
+      "baseline_blob": null,
+      "bytes": 12359,
+      "LF": 199,
+      "CR": 0,
+      "sha256": "caeb95a92d4589422c2c8d343c19ea2552f5ae354eee7213c65a9cac2f3d52ef",
+      "git_blob": "b42f0c22c4b6c89911e4382364681171455fc7df"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/read-scope.json",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-continuation-review/read-scope.json",
+      "role": "exact frozen UC complete nonauthor review",
+      "baseline_blob": null,
+      "bytes": 2394,
+      "LF": 36,
+      "CR": 0,
+      "sha256": "661c43ec99aa2b50242acbb00f6e07ade5eb06d5ca447e12e20516daa8321096",
+      "git_blob": "9bf477cd6c1e8c8c0bcaf1b5f22070618b849a0c"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/review-uniform-critical-spin-kernels-and-random-infinite-deletion.md",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-continuation-review/review-uniform-critical-spin-kernels-and-random-infinite-deletion.md",
+      "role": "exact frozen UC complete nonauthor review",
+      "baseline_blob": null,
+      "bytes": 18943,
+      "LF": 85,
+      "CR": 0,
+      "sha256": "ae774d5070524bb2541978e37afef0dce572e86d89eb82e7c84575a0608623ff",
+      "git_blob": "53dcc85ff54bd0b0fccebfc2c1e9546be5872b3b"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/roles-and-execution.md",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-continuation-review/roles-and-execution.md",
+      "role": "exact frozen UC complete nonauthor review",
+      "baseline_blob": null,
+      "bytes": 2871,
+      "LF": 13,
+      "CR": 0,
+      "sha256": "ef4953f472690d204b0d3e3f1ca13c420d478c064ac8d860db1512856e302970",
+      "git_blob": "f3ceb7140b018025f1184461b0ef98fbd8aae3b1"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/verify-and-freeze-review.py",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-continuation-review/verify-and-freeze-review.py",
+      "role": "exact frozen UC complete nonauthor review",
+      "baseline_blob": null,
+      "bytes": 4832,
+      "LF": 87,
+      "CR": 0,
+      "sha256": "09b5612ae8f98f35e5f6205d71d9361781350d84db33b86d869b6eb87305020a",
+      "git_blob": "d2aa398414bdee85caa2edca6ed6c5f6c0759342"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/uniform-critical-spin-kernels-and-random-infinite-deletion.md",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-followup/uniform-critical-spin-kernels-and-random-infinite-deletion.md",
+      "role": "exact adopted main or complete nonauthor review; no canonical rewrite",
+      "baseline_blob": null,
+      "bytes": 16083,
+      "LF": 188,
+      "CR": 0,
+      "sha256": "b04e456b2983a3642d6a649c422e39475ac69cf707eacf005d5bb0e6996bf69d",
+      "git_blob": "8b6a578e0e6900d54739d293d8f5ae418f88095c"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-uniform-critical-spin-kernels-and-random-infinite-deletion.md",
+      "source": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-continuation-review/review-uniform-critical-spin-kernels-and-random-infinite-deletion.md",
+      "role": "exact adopted main or complete nonauthor review; no canonical rewrite",
+      "baseline_blob": null,
+      "bytes": 18943,
+      "LF": 85,
+      "CR": 0,
+      "sha256": "ae774d5070524bb2541978e37afef0dce572e86d89eb82e7c84575a0608623ff",
+      "git_blob": "53dcc85ff54bd0b0fccebfc2c1e9546be5872b3b"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/iic-mass-and-bubble-publication-receipt.json",
+      "source": "/workspace/scratch/028fc82c1e64/iic-mass-and-bubble-publication-receipt.json",
+      "role": "actual GM/BI publication receipt, one successful conditional CAS, complete actual subtree closure and all 146 immutable body readbacks",
+      "baseline_blob": null,
+      "bytes": 203527,
+      "LF": 4438,
+      "CR": 0,
+      "sha256": "e03f5f5b44e9c5df07656d2e39a71457075ea75c2ef7ae0d8ed584dfc96a5adc",
+      "git_blob": "e105419a9b37d3d617c1c1b9004b9e1b5c671053"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/ENTRY.md",
+      "source": "pure insertion into exact current remote navigation",
+      "role": "navigation pure insertion",
+      "baseline_blob": "89c2712ce8126eadc600d67f9fdfb771568a0400",
+      "bytes": 130826,
+      "LF": 350,
+      "CR": 0,
+      "sha256": "08f64c6fceba1b575c403600c2e90d512ae7d5a2b1e8277508670a03c459d632",
+      "git_blob": "f980471137a20a31410a709b83ab17ccb8eff2cf"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/README.md",
+      "source": "pure insertion into exact current remote navigation",
+      "role": "navigation pure insertion",
+      "baseline_blob": "da46c29e4fc1cbf62c6f1328adec018cac06958e",
+      "bytes": 353273,
+      "LF": 3044,
+      "CR": 0,
+      "sha256": "3a6cb5f6e207aed066e1e597feafadede97fb62ab30298d12d503fed7f965904",
+      "git_blob": "70008e10e350e7fac7b9b568fff9dfd496cbbfd0"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md",
+      "source": "pure insertion into exact current remote navigation",
+      "role": "navigation pure insertion",
+      "baseline_blob": "d39a04d4d21fc5ca4682fdc6f3d5485ac248e2bd",
+      "bytes": 489651,
+      "LF": 5700,
+      "CR": 0,
+      "sha256": "fe0a879d29190f31b5a27d056baaca99e7cbdb1a9bda860b5cb90e4cbc89c2e4",
+      "git_blob": "8e8614d987cdb5cdc62be4935eb6f33ab94e09dc"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-random-infinite-deletion-2026-10-09.md",
+      "source": "root adoption and bounded source/publication evidence",
+      "role": "editorial adoption or exact read-only evidence",
+      "baseline_blob": null,
+      "bytes": 7821,
+      "LF": 102,
+      "CR": 0,
+      "sha256": "7284d546afa1cea8966e49f712ce114a25003bdf62ba5bbfeaa42481b05c05b3",
+      "git_blob": "daca523c7580ea23e910bfe6475ee8573bb4db7d"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion-source-audit.md",
+      "source": "root adoption and bounded source/publication evidence",
+      "role": "editorial adoption or exact read-only evidence",
+      "baseline_blob": null,
+      "bytes": 3301,
+      "LF": 21,
+      "CR": 0,
+      "sha256": "b0326d119c2f541d98983e430ae4cda8b2c68604629d53c06b058e0c7b687237",
+      "git_blob": "8e8dc7261db55c58b9a4b51de93e5a87853072c2"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/README.md",
+      "source": "root adoption and bounded source/publication evidence",
+      "role": "editorial adoption or exact read-only evidence",
+      "baseline_blob": null,
+      "bytes": 940,
+      "LF": 12,
+      "CR": 0,
+      "sha256": "1d0c09c1ac4b199234bad15cdb28e31527108eb115bd2ee8273e29e5f10b9039",
+      "git_blob": "f3d4ae5c9a5e6e3286c1c077c2044b5345999a60"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/remote-observation.json",
+      "source": "root adoption and bounded source/publication evidence",
+      "role": "editorial adoption or exact read-only evidence",
+      "baseline_blob": null,
+      "bytes": 53288,
+      "LF": 1173,
+      "CR": 0,
+      "sha256": "c212db04190982e086703c1c8d3eb14d40f70ea63f984f983268f5feb4005c96",
+      "git_blob": "20af2a419cf57159b57474393db8163d4dbff677"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion-source-manifest.json",
+      "source": "root complete adoption manifest",
+      "role": "source and scope manifest",
+      "baseline_blob": null,
+      "bytes": 47842,
+      "LF": 936,
+      "CR": 0,
+      "sha256": "9f466159df3e50bb06bb5b6917a79978b9e3db8fdead9fcafae3b2d9208406a8",
+      "git_blob": "f82980051d1794deecd919970d7f5f2658a38fa6"
+    }
+  ],
+  "navigation_insertions": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/ENTRY.md",
+      "insertion": "UC 接续采用[任意删图临界自旋核](work/uniform-critical-spin-kernels-and-random-infinite-deletion.md)及[完整全审](work/review-uniform-critical-spin-kernels-and-random-infinite-deletion.md)：plus磁化零给全部删图统一固定局部TV；结合AR完整mask收敛，支付GM11真实IIC随机无限补域平方识别。确定性质量精确平衡给2b_R−1≤EΣwwB²≤λ²、λ²≤EM²≤2λ²−2b_R+1，保留逐元素square及重复点。fresh自旋核不代替既有current-selected spin条件律，宏观速率和正幅度仍未付。[报告](output/continuation-random-infinite-deletion-2026-10-09.md)、[审计](input/random-infinite-deletion-source-audit.md)、[清单](input/random-infinite-deletion-source-manifest.json)、[上一GM/BI实际回执](input/random-infinite-deletion/iic-mass-and-bubble-publication-receipt.json)。两原包63件/两规范原串，一份全审PASS/必改0；root sole author/0独审票，原固定纯幂全实网格唯一非Gaussian共形场仍OPEN。\n\n",
+      "index": 344,
+      "actual_parent": "1d19eba36da0b940310f1c587a34f692fce829e5",
+      "before": {
+        "bytes": 129811,
+        "LF": 348,
+        "CR": 0,
+        "sha256": "f50feabbac3e9be03733313aaabb14b34fea3f5c01b874526c81e510506ca1fb",
+        "git_blob": "89c2712ce8126eadc600d67f9fdfb771568a0400"
+      },
+      "after": {
+        "bytes": 130826,
+        "LF": 350,
+        "CR": 0,
+        "sha256": "08f64c6fceba1b575c403600c2e90d512ae7d5a2b1e8277508670a03c459d632",
+        "git_blob": "f980471137a20a31410a709b83ab17ccb8eff2cf"
+      },
+      "inverse_exact": true,
+      "local_matches_last_verified_published_body": false,
+      "local_matches_previous_prepared_identity": true,
+      "previous_prepared_identity": {
+        "bytes": 129943,
+        "LF": 348,
+        "CR": 0,
+        "sha256": "64c8c1114efbc71370af6334fe1ff7f76fecadccce77e45e1d5353bc17c827d5",
+        "git_blob": "7ab530bf44f4a957cbb078153d5b504822f5773e"
+      },
+      "all_current_remote_bytes_preserved": true,
+      "preupload_navigation_rebase": 1
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/README.md",
+      "insertion": "## UC 接续：真实随机无限补域平方\n\n[UC主稿](work/uniform-critical-spin-kernels-and-random-infinite-deletion.md)/[完整全审](work/review-uniform-critical-spin-kernels-and-random-infinite-deletion.md)用实际临界plus磁化零和四有限热浴链，证明所有删点/删边图的固定局部自旋TV统一逼近、任意H唯一自由态及整张mask空间的连续核。AR完整membership收敛遂合法通过GM11的非局部删图平方，识别真实IIC无限补域协方差泛函。确定性Gaussian observer所有实R满足质量平衡及2b_R−1根行列修正；square逐元素，非Loewner差序。\n\nRoot唯一作者，新独审0票；new_unit_intake先冻24件独立旧准备后完整审查188LF/UC1–18/prose，85LF全审PASS/必改0，root全文接收。63件原包和两规范原串不改，0数学程序；旧AR/GM角色不增票。外部全文/解析缓存包外，仅URL/版本/范围/hash入包。[报告](output/continuation-random-infinite-deletion-2026-10-09.md)、[审计](input/random-infinite-deletion-source-audit.md)、[清单](input/random-infinite-deletion-source-manifest.json)、[原件](input/random-infinite-deletion/README.md)、[上一GM/BI实际回执](input/random-infinite-deletion/iic-mass-and-bubble-publication-receipt.json)。\n\n该核描述几何给定后的fresh自旋，不识别既有spin条件律，也不支付宏观current比较、Binder或native正幅度。格点唯一性与固定纯幂全实网格标度场唯一性不同，原非Gaussian完整共形目标仍OPEN。所有并发原文/其他unit保留，后台完全停止仍未确认。\n\n",
+      "index": 855,
+      "actual_parent": "1d19eba36da0b940310f1c587a34f692fce829e5",
+      "before": {
+        "bytes": 351667,
+        "LF": 3036,
+        "CR": 0,
+        "sha256": "a7774f2b84316b594012c2db7caad11647dc53a3db4ad45ea7fcab5ddadb83af",
+        "git_blob": "da46c29e4fc1cbf62c6f1328adec018cac06958e"
+      },
+      "after": {
+        "bytes": 353273,
+        "LF": 3044,
+        "CR": 0,
+        "sha256": "3a6cb5f6e207aed066e1e597feafadede97fb62ab30298d12d503fed7f965904",
+        "git_blob": "70008e10e350e7fac7b9b568fff9dfd496cbbfd0"
+      },
+      "inverse_exact": true,
+      "local_matches_last_verified_published_body": false,
+      "local_matches_previous_prepared_identity": true,
+      "previous_prepared_identity": {
+        "bytes": 352344,
+        "LF": 3040,
+        "CR": 0,
+        "sha256": "adc915b97a8029f8d1577ea4c78499b166087b073e0a35127ed0bdde26068797",
+        "git_blob": "019ee10b2dad7c892871f6a2136b1c484a1b3cc1"
+      },
+      "all_current_remote_bytes_preserved": true,
+      "preupload_navigation_rebase": 1
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md",
+      "insertion": "## UC 接续：真实随机无限补域平方\n\n[UC主稿](../work/uniform-critical-spin-kernels-and-random-infinite-deletion.md)/[完整全审](../work/review-uniform-critical-spin-kernels-and-random-infinite-deletion.md)用实际临界plus磁化零和四有限热浴链，证明所有删点/删边图的固定局部自旋TV统一逼近、任意H唯一自由态及整张mask空间的连续核。AR完整membership收敛遂合法通过GM11的非局部删图平方，识别真实IIC无限补域协方差泛函。确定性Gaussian observer所有实R满足质量平衡及2b_R−1根行列修正；square逐元素，非Loewner差序。\n\nRoot唯一作者，新独审0票；new_unit_intake先冻24件独立旧准备后完整审查188LF/UC1–18/prose，85LF全审PASS/必改0，root全文接收。63件原包和两规范原串不改，0数学程序；旧AR/GM角色不增票。外部全文/解析缓存包外，仅URL/版本/范围/hash入包。[报告](continuation-random-infinite-deletion-2026-10-09.md)、[审计](../input/random-infinite-deletion-source-audit.md)、[清单](../input/random-infinite-deletion-source-manifest.json)、[原件](../input/random-infinite-deletion/README.md)、[上一GM/BI实际回执](../input/random-infinite-deletion/iic-mass-and-bubble-publication-receipt.json)。\n\n该核描述几何给定后的fresh自旋，不识别既有spin条件律，也不支付宏观current比较、Binder或native正幅度。格点唯一性与固定纯幂全实网格标度场唯一性不同，原非Gaussian完整共形目标仍OPEN。所有并发原文/其他unit保留，后台完全停止仍未确认。\n\n",
+      "index": 294,
+      "actual_parent": "1d19eba36da0b940310f1c587a34f692fce829e5",
+      "before": {
+        "bytes": 488034,
+        "LF": 5692,
+        "CR": 0,
+        "sha256": "d4daf0bf1f4878108c4984587f96c1dcbd0d5b323b569147e1fed3673cdf84fb",
+        "git_blob": "d39a04d4d21fc5ca4682fdc6f3d5485ac248e2bd"
+      },
+      "after": {
+        "bytes": 489651,
+        "LF": 5700,
+        "CR": 0,
+        "sha256": "fe0a879d29190f31b5a27d056baaca99e7cbdb1a9bda860b5cb90e4cbc89c2e4",
+        "git_blob": "8e8614d987cdb5cdc62be4935eb6f33ab94e09dc"
+      },
+      "inverse_exact": true,
+      "local_matches_last_verified_published_body": false,
+      "local_matches_previous_prepared_identity": true,
+      "previous_prepared_identity": {
+        "bytes": 488723,
+        "LF": 5696,
+        "CR": 0,
+        "sha256": "6c7fbbc25e65c7554d959516608bdb28f20be55544f0745ca8f445bc4baaa8ba",
+        "git_blob": "d5242978afba829482935e83ee215d7d10de4aef"
+      },
+      "all_current_remote_bytes_preserved": true,
+      "preupload_navigation_rebase": 1
+    }
+  ],
+  "actual_blob_creation_log": {
+    "path": "random-infinite-deletion-blob-upload-0.json",
+    "identity": {
+      "bytes": 21915,
+      "LF": 722,
+      "CR": 0,
+      "sha256": "1c365e887d9f5f0583aadc812bc5e41a799af2cb5b5a44822351425a8becb02c",
+      "git_blob": "afbf66ebcc8c42e010448ecb1508b0850b93ed13"
+    },
+    "records": [
+      {
+        "index": 0,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/author/contribution-and-execution.md",
+        "expected_sha": "5bb539806ba6daac3cad590ea7a50faf56250e9d",
+        "returned_sha": "5bb539806ba6daac3cad590ea7a50faf56250e9d",
+        "encoding": "utf-8",
+        "exact": true,
+        "tool_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Action completed."
+            }
+          ],
+          "structuredContent": {
+            "sha": "5bb539806ba6daac3cad590ea7a50faf56250e9d"
+          },
+          "isError": false
+        }
+      },
+      {
+        "index": 1,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/author/freeze.json",
+        "expected_sha": "1c67c7b517278936aa42b732afc45f9a522cc5f6",
+        "returned_sha": "1c67c7b517278936aa42b732afc45f9a522cc5f6",
+        "encoding": "utf-8",
+        "exact": true,
+        "tool_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Action completed."
+            }
+          ],
+          "structuredContent": {
+            "sha": "1c67c7b517278936aa42b732afc45f9a522cc5f6"
+          },
+          "isError": false
+        }
+      },
+      {
+        "index": 2,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/author/review-request.md",
+        "expected_sha": "da61afc10a0252cb26dd3e81b4fee3b56bd36982",
+        "returned_sha": "da61afc10a0252cb26dd3e81b4fee3b56bd36982",
+        "encoding": "utf-8",
+        "exact": true,
+        "tool_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Action completed."
+            }
+          ],
+          "structuredContent": {
+            "sha": "da61afc10a0252cb26dd3e81b4fee3b56bd36982"
+          },
+          "isError": false
+        }
+      },
+      {
+        "index": 3,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/author/source-preparation/freeze.json",
+        "expected_sha": "3a91fe67d06e5500362ca74341f46176a89414b5",
+        "returned_sha": "3a91fe67d06e5500362ca74341f46176a89414b5",
+        "encoding": "utf-8",
+        "exact": true,
+        "tool_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Action completed."
+            }
+          ],
+          "structuredContent": {
+            "sha": "3a91fe67d06e5500362ca74341f46176a89414b5"
+          },
+          "isError": false
+        }
+      },
+      {
+        "index": 4,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/author/source-preparation/primary-scope.json",
+        "expected_sha": "b18a98766d146b8f0f9dbd0a7cd8be5a5cbc068c",
+        "returned_sha": "b18a98766d146b8f0f9dbd0a7cd8be5a5cbc068c",
+        "encoding": "utf-8",
+        "exact": true,
+        "tool_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Action completed."
+            }
+          ],
+          "structuredContent": {
+            "sha": "b18a98766d146b8f0f9dbd0a7cd8be5a5cbc068c"
+          },
+          "isError": false
+        }
+      },
+      {
+        "index": 5,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/author/source-preparation/source-preparation.md",
+        "expected_sha": "74f24adc02d946b684d2e7bef201f6bdcfbdc40b",
+        "returned_sha": "74f24adc02d946b684d2e7bef201f6bdcfbdc40b",
+        "encoding": "utf-8",
+        "exact": true,
+        "tool_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Action completed."
+            }
+          ],
+          "structuredContent": {
+            "sha": "74f24adc02d946b684d2e7bef201f6bdcfbdc40b"
+          },
+          "isError": false
+        }
+      },
+      {
+        "index": 6,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/author/source-preparation/source-reading.json",
+        "expected_sha": "45873302a4f68a0e2b19cd8cdd15e86f2fc1ed44",
+        "returned_sha": "45873302a4f68a0e2b19cd8cdd15e86f2fc1ed44",
+        "encoding": "utf-8",
+        "exact": true,
+        "tool_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Action completed."
+            }
+          ],
+          "structuredContent": {
+            "sha": "45873302a4f68a0e2b19cd8cdd15e86f2fc1ed44"
+          },
+          "isError": false
+        }
+      },
+      {
+        "index": 7,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/author/uniform-critical-spin-kernels-and-random-infinite-deletion.md",
+        "expected_sha": "8b6a578e0e6900d54739d293d8f5ae418f88095c",
+        "returned_sha": "8b6a578e0e6900d54739d293d8f5ae418f88095c",
+        "encoding": "utf-8",
+        "exact": true,
+        "tool_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Action completed."
+            }
+          ],
+          "structuredContent": {
+            "sha": "8b6a578e0e6900d54739d293d8f5ae418f88095c"
+          },
+          "isError": false
+        }
+      },
+      {
+        "index": 8,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/analytic-evidence.md",
+        "expected_sha": "ecf0a8a147eef600dea40dc4cee7d53ce3322703",
+        "returned_sha": "ecf0a8a147eef600dea40dc4cee7d53ce3322703",
+        "encoding": "utf-8",
+        "exact": true,
+        "tool_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Action completed."
+            }
+          ],
+          "structuredContent": {
+            "sha": "ecf0a8a147eef600dea40dc4cee7d53ce3322703"
+          },
+          "isError": false
+        }
+      },
+      {
+        "index": 9,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/freeze.json",
+        "expected_sha": "8e75c207941589dbbea241053161eca5eb9f1ee1",
+        "returned_sha": "8e75c207941589dbbea241053161eca5eb9f1ee1",
+        "encoding": "utf-8",
+        "exact": true,
+        "tool_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Action completed."
+            }
+          ],
+          "structuredContent": {
+            "sha": "8e75c207941589dbbea241053161eca5eb9f1ee1"
+          },
+          "isError": false
+        }
+      },
+      {
+        "index": 10,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/identity-verification.json",
+        "expected_sha": "2e4d28809c5a0d6c087d881a6b5240339ef2f25b",
+        "returned_sha": "2e4d28809c5a0d6c087d881a6b5240339ef2f25b",
+        "encoding": "utf-8",
+        "exact": true,
+        "tool_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Action completed."
+            }
+          ],
+          "structuredContent": {
+            "sha": "2e4d28809c5a0d6c087d881a6b5240339ef2f25b"
+          },
+          "isError": false
+        }
+      },
+      {
+        "index": 11,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/independent-source-preparation/acquisition/FT.json",
+        "expected_sha": "36e74f7c3e9c8ab5b44a42f39852808e9906c1f3",
+        "returned_sha": "36e74f7c3e9c8ab5b44a42f39852808e9906c1f3",
+        "encoding": "utf-8",
+        "exact": true,
+        "tool_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Action completed."
+            }
+          ],
+          "structuredContent": {
+            "sha": "36e74f7c3e9c8ab5b44a42f39852808e9906c1f3"
+          },
+          "isError": false
+        }
+      },
+      {
+        "index": 12,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/independent-source-preparation/acquisition/MC-self-review.json",
+        "expected_sha": "d8e7a7b5e147438a6d39d7c63d23af1c3816bfb9",
+        "returned_sha": "d8e7a7b5e147438a6d39d7c63d23af1c3816bfb9",
+        "encoding": "utf-8",
+        "exact": true,
+        "tool_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Action completed."
+            }
+          ],
+          "structuredContent": {
+            "sha": "d8e7a7b5e147438a6d39d7c63d23af1c3816bfb9"
+          },
+          "isError": false
+        }
+      },
+      {
+        "index": 13,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/independent-source-preparation/acquisition/MC.json",
+        "expected_sha": "56ecfe392b148e90953a85a3cae89fc23e9317ee",
+        "returned_sha": "56ecfe392b148e90953a85a3cae89fc23e9317ee",
+        "encoding": "utf-8",
+        "exact": true,
+        "tool_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Action completed."
+            }
+          ],
+          "structuredContent": {
+            "sha": "56ecfe392b148e90953a85a3cae89fc23e9317ee"
+          },
+          "isError": false
+        }
+      },
+      {
+        "index": 14,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/independent-source-preparation/acquisition/attempted-FT-review-404.json",
+        "expected_sha": "938ecab54978bb07a24477ef7fdec1ba86621690",
+        "returned_sha": "938ecab54978bb07a24477ef7fdec1ba86621690",
+        "encoding": "utf-8",
+        "exact": true,
+        "tool_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Action completed."
+            }
+          ],
+          "structuredContent": {
+            "sha": "938ecab54978bb07a24477ef7fdec1ba86621690"
+          },
+          "isError": false
+        }
+      },
+      {
+        "index": 15,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/independent-source-preparation/acquisition/old-commit.json",
+        "expected_sha": "e3adabd609fbaa2dc0d41db62d393b5c2af34cb0",
+        "returned_sha": "e3adabd609fbaa2dc0d41db62d393b5c2af34cb0",
+        "encoding": "utf-8",
+        "exact": true,
+        "tool_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Action completed."
+            }
+          ],
+          "structuredContent": {
+            "sha": "e3adabd609fbaa2dc0d41db62d393b5c2af34cb0"
+          },
+          "isError": false
+        }
+      },
+      {
+        "index": 16,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/independent-source-preparation/bindings/FE-ID-retained-binding-projection.json",
+        "expected_sha": "ef85cfc1e1c657d79abeee4fb68ebb4e2537f81d",
+        "returned_sha": "ef85cfc1e1c657d79abeee4fb68ebb4e2537f81d",
+        "encoding": "utf-8",
+        "exact": true,
+        "tool_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Action completed."
+            }
+          ],
+          "structuredContent": {
+            "sha": "ef85cfc1e1c657d79abeee4fb68ebb4e2537f81d"
+          },
+          "isError": false
+        }
+      },
+      {
+        "index": 17,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/independent-source-preparation/freeze.json",
+        "expected_sha": "fbec4023fa9c6b90292749ae75bcd7a114f87178",
+        "returned_sha": "fbec4023fa9c6b90292749ae75bcd7a114f87178",
+        "encoding": "utf-8",
+        "exact": true,
+        "tool_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Action completed."
+            }
+          ],
+          "structuredContent": {
+            "sha": "fbec4023fa9c6b90292749ae75bcd7a114f87178"
+          },
+          "isError": false
+        }
+      },
+      {
+        "index": 18,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/independent-source-preparation/prepare-and-freeze.py",
+        "expected_sha": "d8bd383afd709804d80a13263adfd47c0d44ba37",
+        "returned_sha": "d8bd383afd709804d80a13263adfd47c0d44ba37",
+        "encoding": "utf-8",
+        "exact": true,
+        "tool_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Action completed."
+            }
+          ],
+          "structuredContent": {
+            "sha": "d8bd383afd709804d80a13263adfd47c0d44ba37"
+          },
+          "isError": false
+        }
+      },
+      {
+        "index": 19,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/independent-source-preparation/primary-scope-and-hashes.json",
+        "expected_sha": "fe348ae094977b2f7fdd9c42f27f31c3bf9ec019",
+        "returned_sha": "fe348ae094977b2f7fdd9c42f27f31c3bf9ec019",
+        "encoding": "utf-8",
+        "exact": true,
+        "tool_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Action completed."
+            }
+          ],
+          "structuredContent": {
+            "sha": "fe348ae094977b2f7fdd9c42f27f31c3bf9ec019"
+          },
+          "isError": false
+        }
+      },
+      {
+        "index": 20,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/independent-source-preparation/read-scope.json",
+        "expected_sha": "5d1a37d3e6b552a15501f9942e61031438d8ee5b",
+        "returned_sha": "5d1a37d3e6b552a15501f9942e61031438d8ee5b",
+        "encoding": "utf-8",
+        "exact": true,
+        "tool_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Action completed."
+            }
+          ],
+          "structuredContent": {
+            "sha": "5d1a37d3e6b552a15501f9942e61031438d8ee5b"
+          },
+          "isError": false
+        }
+      },
+      {
+        "index": 21,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/independent-source-preparation/source-identities.json",
+        "expected_sha": "c65574628d1d3e74a9e6a20b6ece846262966501",
+        "returned_sha": "c65574628d1d3e74a9e6a20b6ece846262966501",
+        "encoding": "utf-8",
+        "exact": true,
+        "tool_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Action completed."
+            }
+          ],
+          "structuredContent": {
+            "sha": "c65574628d1d3e74a9e6a20b6ece846262966501"
+          },
+          "isError": false
+        }
+      },
+      {
+        "index": 22,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/independent-source-preparation/source-preparation.md",
+        "expected_sha": "0015400e7ce48d7ea7d1170cea826b10733b342c",
+        "returned_sha": "0015400e7ce48d7ea7d1170cea826b10733b342c",
+        "encoding": "utf-8",
+        "exact": true,
+        "tool_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Action completed."
+            }
+          ],
+          "structuredContent": {
+            "sha": "0015400e7ce48d7ea7d1170cea826b10733b342c"
+          },
+          "isError": false
+        }
+      },
+      {
+        "index": 23,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/read-scope.json",
+        "expected_sha": "9bf477cd6c1e8c8c0bcaf1b5f22070618b849a0c",
+        "returned_sha": "9bf477cd6c1e8c8c0bcaf1b5f22070618b849a0c",
+        "encoding": "utf-8",
+        "exact": true,
+        "tool_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Action completed."
+            }
+          ],
+          "structuredContent": {
+            "sha": "9bf477cd6c1e8c8c0bcaf1b5f22070618b849a0c"
+          },
+          "isError": false
+        }
+      },
+      {
+        "index": 24,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/review-uniform-critical-spin-kernels-and-random-infinite-deletion.md",
+        "expected_sha": "53dcc85ff54bd0b0fccebfc2c1e9546be5872b3b",
+        "returned_sha": "53dcc85ff54bd0b0fccebfc2c1e9546be5872b3b",
+        "encoding": "utf-8",
+        "exact": true,
+        "tool_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Action completed."
+            }
+          ],
+          "structuredContent": {
+            "sha": "53dcc85ff54bd0b0fccebfc2c1e9546be5872b3b"
+          },
+          "isError": false
+        }
+      },
+      {
+        "index": 25,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/roles-and-execution.md",
+        "expected_sha": "f3ceb7140b018025f1184461b0ef98fbd8aae3b1",
+        "returned_sha": "f3ceb7140b018025f1184461b0ef98fbd8aae3b1",
+        "encoding": "utf-8",
+        "exact": true,
+        "tool_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Action completed."
+            }
+          ],
+          "structuredContent": {
+            "sha": "f3ceb7140b018025f1184461b0ef98fbd8aae3b1"
+          },
+          "isError": false
+        }
+      },
+      {
+        "index": 26,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/uc/review/verify-and-freeze-review.py",
+        "expected_sha": "d2aa398414bdee85caa2edca6ed6c5f6c0759342",
+        "returned_sha": "d2aa398414bdee85caa2edca6ed6c5f6c0759342",
+        "encoding": "utf-8",
+        "exact": true,
+        "tool_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Action completed."
+            }
+          ],
+          "structuredContent": {
+            "sha": "d2aa398414bdee85caa2edca6ed6c5f6c0759342"
+          },
+          "isError": false
+        }
+      },
+      {
+        "index": 27,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/iic-mass-and-bubble-publication-receipt.json",
+        "expected_sha": "e105419a9b37d3d617c1c1b9004b9e1b5c671053",
+        "returned_sha": "e105419a9b37d3d617c1c1b9004b9e1b5c671053",
+        "encoding": "utf-8",
+        "exact": true,
+        "tool_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Action completed."
+            }
+          ],
+          "structuredContent": {
+            "sha": "e105419a9b37d3d617c1c1b9004b9e1b5c671053"
+          },
+          "isError": false
+        }
+      },
+      {
+        "index": 28,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/ENTRY.md",
+        "expected_sha": "f980471137a20a31410a709b83ab17ccb8eff2cf",
+        "returned_sha": "f980471137a20a31410a709b83ab17ccb8eff2cf",
+        "encoding": "utf-8",
+        "exact": true,
+        "tool_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Action completed."
+            }
+          ],
+          "structuredContent": {
+            "sha": "f980471137a20a31410a709b83ab17ccb8eff2cf"
+          },
+          "isError": false
+        }
+      },
+      {
+        "index": 29,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/README.md",
+        "expected_sha": "70008e10e350e7fac7b9b568fff9dfd496cbbfd0",
+        "returned_sha": "70008e10e350e7fac7b9b568fff9dfd496cbbfd0",
+        "encoding": "utf-8",
+        "exact": true,
+        "tool_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Action completed."
+            }
+          ],
+          "structuredContent": {
+            "sha": "70008e10e350e7fac7b9b568fff9dfd496cbbfd0"
+          },
+          "isError": false
+        }
+      },
+      {
+        "index": 30,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md",
+        "expected_sha": "8e8614d987cdb5cdc62be4935eb6f33ab94e09dc",
+        "returned_sha": "8e8614d987cdb5cdc62be4935eb6f33ab94e09dc",
+        "encoding": "utf-8",
+        "exact": true,
+        "tool_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Action completed."
+            }
+          ],
+          "structuredContent": {
+            "sha": "8e8614d987cdb5cdc62be4935eb6f33ab94e09dc"
+          },
+          "isError": false
+        }
+      },
+      {
+        "index": 31,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-random-infinite-deletion-2026-10-09.md",
+        "expected_sha": "daca523c7580ea23e910bfe6475ee8573bb4db7d",
+        "returned_sha": "daca523c7580ea23e910bfe6475ee8573bb4db7d",
+        "encoding": "utf-8",
+        "exact": true,
+        "tool_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Action completed."
+            }
+          ],
+          "structuredContent": {
+            "sha": "daca523c7580ea23e910bfe6475ee8573bb4db7d"
+          },
+          "isError": false
+        }
+      },
+      {
+        "index": 32,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion-source-audit.md",
+        "expected_sha": "8e8dc7261db55c58b9a4b51de93e5a87853072c2",
+        "returned_sha": "8e8dc7261db55c58b9a4b51de93e5a87853072c2",
+        "encoding": "utf-8",
+        "exact": true,
+        "tool_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Action completed."
+            }
+          ],
+          "structuredContent": {
+            "sha": "8e8dc7261db55c58b9a4b51de93e5a87853072c2"
+          },
+          "isError": false
+        }
+      },
+      {
+        "index": 33,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/README.md",
+        "expected_sha": "f3d4ae5c9a5e6e3286c1c077c2044b5345999a60",
+        "returned_sha": "f3d4ae5c9a5e6e3286c1c077c2044b5345999a60",
+        "encoding": "utf-8",
+        "exact": true,
+        "tool_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Action completed."
+            }
+          ],
+          "structuredContent": {
+            "sha": "f3d4ae5c9a5e6e3286c1c077c2044b5345999a60"
+          },
+          "isError": false
+        }
+      },
+      {
+        "index": 34,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion/remote-observation.json",
+        "expected_sha": "20af2a419cf57159b57474393db8163d4dbff677",
+        "returned_sha": "20af2a419cf57159b57474393db8163d4dbff677",
+        "encoding": "utf-8",
+        "exact": true,
+        "tool_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Action completed."
+            }
+          ],
+          "structuredContent": {
+            "sha": "20af2a419cf57159b57474393db8163d4dbff677"
+          },
+          "isError": false
+        }
+      },
+      {
+        "index": 35,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion-source-manifest.json",
+        "expected_sha": "f82980051d1794deecd919970d7f5f2658a38fa6",
+        "returned_sha": "f82980051d1794deecd919970d7f5f2658a38fa6",
+        "encoding": "utf-8",
+        "exact": true,
+        "tool_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Action completed."
+            }
+          ],
+          "structuredContent": {
+            "sha": "f82980051d1794deecd919970d7f5f2658a38fa6"
+          },
+          "isError": false
+        }
+      }
+    ]
+  },
+  "actual_ref_update_calls": [
+    {
+      "attempt": 1,
+      "expected_sha": "ef5a180ba073b5acfea3b8acfe3cb65e88d3256d",
+      "new_commit": "45f394fa01d40920ea5595094ba702425113ee08",
+      "new_tree": "f11b7ecff038a0bd6efeaf974a69ccc06a8010ff",
+      "force": false,
+      "actual_result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "GithubGraphQLAPIError: [{'message': 'Something went wrong while executing your query on 2026-10-09T10:05:06Z. Please include `2D12:35DF3B:175B853:4D04E81:6AC8BC51` when reporting this issue.'}]"
+          }
+        ],
+        "structuredContent": {
+          "error": "GithubGraphQLAPIError: [{'message': 'Something went wrong while executing your query on 2026-10-09T10:05:06Z. Please include `2D12:35DF3B:175B853:4D04E81:6AC8BC51` when reporting this issue.'}]",
+          "error_code": "UNKNOWN"
+        },
+        "isError": true
+      },
+      "parent": "ef5a180ba073b5acfea3b8acfe3cb65e88d3256d",
+      "commit": "45f394fa01d40920ea5595094ba702425113ee08",
+      "tree": "f11b7ecff038a0bd6efeaf974a69ccc06a8010ff",
+      "tool_result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "GithubGraphQLAPIError: [{'message': 'Something went wrong while executing your query on 2026-10-09T10:05:06Z. Please include `2D12:35DF3B:175B853:4D04E81:6AC8BC51` when reporting this issue.'}]"
+          }
+        ],
+        "structuredContent": {
+          "error": "GithubGraphQLAPIError: [{'message': 'Something went wrong while executing your query on 2026-10-09T10:05:06Z. Please include `2D12:35DF3B:175B853:4D04E81:6AC8BC51` when reporting this issue.'}]",
+          "error_code": "UNKNOWN"
+        },
+        "isError": true
+      },
+      "field_alias_adapter": {
+        "kind": "root metadata field aliases only; actual response unchanged",
+        "original_record": "random-infinite-deletion-original-cas-record-1.json"
+      }
+    },
+    {
+      "attempt": 2,
+      "expected_sha": "4fa21bc6236587d7ff827fc69f88ecc6699d7330",
+      "new_commit": "f3c718c0ae26d8282fe3049ae5a03b7ff0a7ce92",
+      "new_tree": "e8b4b8d88b81b727c635f408c44276a97141d626",
+      "force": false,
+      "actual_result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "Action completed."
+          }
+        ],
+        "structuredContent": {
+          "success": true
+        },
+        "isError": false
+      },
+      "parent": "4fa21bc6236587d7ff827fc69f88ecc6699d7330",
+      "commit": "f3c718c0ae26d8282fe3049ae5a03b7ff0a7ce92",
+      "tree": "e8b4b8d88b81b727c635f408c44276a97141d626",
+      "tool_result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "Action completed."
+          }
+        ],
+        "structuredContent": {
+          "success": true
+        },
+        "isError": false
+      },
+      "field_alias_adapter": {
+        "kind": "root metadata field aliases only; actual response unchanged",
+        "original_record": "random-infinite-deletion-original-cas-record-2.json"
+      }
+    }
+  ],
+  "preparations": {
+    "initial_parent": "5ac53aebf3c90b6ba6973d3c3f2c3cb29d985ec9",
+    "initial_true_tree": "5695524874fe0dde3f45848885fa5d0545cd067e",
+    "native_original_frozen_files_locally_verified_and_unchanged": 63,
+    "published_frozen_original_files": 63,
+    "reference_only_external_returns": 0,
+    "external_full_text_caches_outside_all_published_packages": true,
+    "local_preparation_incidents": [
+      {
+        "kind": "observed same-unit navigation race before upload",
+        "changed_planned_baselines": [
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/ENTRY.md",
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/README.md",
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md"
+        ],
+        "changed_new_path_baselines": [],
+        "first_conflict_snapshot_saved": "random-infinite-deletion-upload-baseline-check.json",
+        "observed_head": "1d19eba36da0b940310f1c587a34f692fce829e5",
+        "true_tree": "512357f1401665b0066b0e0f582d7847f054c8bf",
+        "batch_notice_scope": "Same-unit navigation change observed with newer current remote leaves; no new mathematical body adopted, no Forum-body read. Rebase before any blob creation.",
+        "rebases": 1,
+        "remote_mutations_before_rebase": 0,
+        "new_path_or_frozen_body_changes": 0,
+        "all_current_remote_navigation_bytes_preserved": true,
+        "prior_preparation_snapshot": "/workspace/scratch/028fc82c1e64/random-infinite-deletion-before-navigation-rebase"
+      }
+    ],
+    "preupload_same_unit_navigation_rebases": 1,
+    "preupload_rebase_actual_record": "random-infinite-deletion-navigation-rebase-actual-run.json",
+    "rebased_parent": "1d19eba36da0b940310f1c587a34f692fce829e5",
+    "rebased_true_tree": "512357f1401665b0066b0e0f582d7847f054c8bf",
+    "unchanged_root_or_research_subtrees_reused_only_after_exact_mode_type_sha": true,
+    "whole_root_recursive_GET_claimed": false,
+    "actual_tree_acquisition_records": [
+      "random-infinite-deletion-upload-tree-acquisition-actual.json",
+      "random-infinite-deletion-cas-parent-1.json",
+      "random-infinite-deletion-cas-parent-2.json",
+      "random-infinite-deletion-created-tree-1-full.json",
+      "random-infinite-deletion-created-tree-2-full.json"
+    ],
+    "actual_conditional_update_calls": 2,
+    "actual_conditional_update_successes": 1,
+    "first_update_error_code": "UNKNOWN",
+    "first_update_error_cause_established": false,
+    "first_update_followed_by_actual_new_reference": "4fa21bc6236587d7ff827fc69f88ecc6699d7330",
+    "actual_navigation_rebases": 1,
+    "post_blob_body_changes": 0,
+    "frozen_or_canonical_body_changes": 0,
+    "foreign_unit_changes": 0,
+    "received_helpers_executed": 0,
+    "cas_protocol_adapter": "Added explicit receipt-schema aliases while preserving native records and actual tool responses exactly",
+    "actual_source_record_files": [
+      "random-infinite-deletion-original-cas-record-1.json",
+      "random-infinite-deletion-original-cas-record-2.json"
+    ]
+  },
+  "next_work": "CK-v1 complete nonauthor review received PASS/zero revisions; root read its complete 97-LF review. Publish canonical critical current kernels and actual IIC exterior disintegration in the next natural batch. Continue deterministic deleted-domain vacuum component and original proper-Q certificate research. PP, MI and bounded intakes remain for complete reception/adoption. Original fixed-power, all-real-mesh non-Gaussian conformal field remains OPEN."
+}

@@ -1,0 +1,17 @@
+# CK author preparation: actual current kernels after infinite deletion
+
+Unit Ising 3.3.3. Root / Lacia is the sole prospective CK author. Original problem OPEN.
+
+Root has internally derived the proposed local-current-kernel argument and a proposed IIC exterior disintegration. This records old inputs before writing the candidate, not a blind-author reading. The independent reviewer preparation infinite-deletion-current-review/source-preparation was already frozen, 17 files, SHA256 96694964288ae3b33092bf09782181e6c7f313e3d286766ae64db749e9bbc18b; no CK formula, candidate or request had been sent to that preparer, and no new proof was received.
+
+Nine exact old mathematical sources accompany this preparation: UC main and complete review; FE main and complete review; ID main and complete review; AR main and complete review; GM main. UC is root-authored and independently reviewed PASS, with the full 85-LF review received by root. It remains an ancestor, not another root review vote.
+
+For this preparation root freshly reread the whole FE main in two contiguous ranges 1–160 and 161–215, and the whole ID main in 1–180 and 181–260: 475 LF. A selected fresh AR reread covers 130–197, 68 LF, overlapping its retained complete 197-LF reading. FE/ID complete reviews and both AR texts were previously fully received; GM201 and UC188/85 are retained complete or author/review reception. These distinct scopes are recorded per object, not added as if all were newly independently audited.
+
+FE15 is already the exact finite-edge integer-current marginal formula, and FE16 its count-moment bound. Neither formula is new. FE constructs the full-lattice fixed-even-source free limit and finite two-current components; its complete-record TV is not automatically uniform in moving sources. ID §3 proves actual exterior vacuum-current factorization after finite component records, on finite-hole states. Its proof is the finite weight factorization plus local-count passage, not conditioning spins on a current. AR13–14 gives the original source mixture's local current convergence; AR11 controls complete-membership returns. UC gives the uniform local spin kernel on every subgraph and complete-mask convergence.
+
+The new candidate must distinguish a unique free-current limit from uniqueness of all conceivable infinite current Gibbs states; empty-source normalization from an even finite source whose actual spin denominator may vanish; and finite-edge TV from full-record TV. The claimed IIC conclusion, if proved, will concern actual exterior integer currents only. No conditional law for a pre-existing spin replica will be identified.
+
+The bounded earlier root primary reading of ADC1912.07973v4, renderer286–346, is retained as convention/provenance support; FE's exact formulas are independently reconstructed from the finite expansion. No fresh paper search or full-paper reading was performed in this preparation. The actual prior tool-return serialization is stored only in a separate temporary cache; package metadata gives its identity and selected ranges, not external parsed content.
+
+All source packets and repository bodies remain unchanged. No mathematical program, enumeration, simulation, or received helper is run. A self-written uv metadata operation copies sources and records exact byte/LF/CR/SHA256/Git identities. Candidate freezing is a later second self-written uv metadata operation. Root supplies every new CK proof step and receives no nonauthor vote.

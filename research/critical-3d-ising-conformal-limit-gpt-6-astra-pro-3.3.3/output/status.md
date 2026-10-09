@@ -2,6 +2,14 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
+## CK 接续：实际 IIC 外部电流条件律
+
+[CK主稿](../work/critical-current-kernels-and-iic-exterior-disintegration.md)/[完整全审](../work/review-critical-current-kernels-and-iic-exterior-disintegration.md)从旧FE精确count公式与UC全删图spin核构造自由电流Borel核：vacuum在全部mask上固定边TV连续；非空偶源仅在实际d_H(A)>0上连续。原Gaussian混合下完整mask与局部counts联合收敛，再经连续外部擦除，识别CK17实际IIC外部两色电流给定完整组件顶点集的free-vacuum条件乘积律。
+
+Root/Lacia为唯一新作者；new_unit_intake先冻17件独立旧准备，再全审215LF/CK1–17/prose/10项request，97LF全审PASS/必改0，root全文接收。58件原包、两规范原串保持不变，0数学程序；旧UC/AR/GM角色不增票。[报告](continuation-infinite-deletion-current-2026-10-09.md)、[审计](../input/infinite-deletion-current-source-audit.md)、[清单](../input/infinite-deletion-current-source-manifest.json)、[原件](../input/infinite-deletion-current/README.md)、[上一UC实际回执](../input/infinite-deletion-current/random-infinite-deletion-publication-receipt.json)。
+
+局部常数K_F随边数指数增长且无宏观ε速率。CK不识别既有spin条件律，不宣称全记录TV、所有current Gibbs态唯一性、任意删图组件有限性或额外适应性历史定律。原源、原SQ与δ约定不变；Binder/native正幅度及原非Gaussian完整共形目标仍OPEN。并发原文和其他unit全部保留，旧后台全停仍未确认。
+
 ## UC 接续：真实随机无限补域平方
 
 [UC主稿](../work/uniform-critical-spin-kernels-and-random-infinite-deletion.md)/[完整全审](../work/review-uniform-critical-spin-kernels-and-random-infinite-deletion.md)用实际临界plus磁化零和四有限热浴链，证明所有删点/删边图的固定局部自旋TV统一逼近、任意H唯一自由态及整张mask空间的连续核。AR完整membership收敛遂合法通过GM11的非局部删图平方，识别真实IIC无限补域协方差泛函。确定性Gaussian observer所有实R满足质量平衡及2b_R−1根行列修正；square逐元素，非Loewner差序。
