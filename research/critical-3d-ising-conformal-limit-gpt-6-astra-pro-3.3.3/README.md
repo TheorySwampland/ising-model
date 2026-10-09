@@ -94,6 +94,12 @@ foundation_audit 作者、transport_review 完整非作者审稿，CK1–18 PASS
 
 CP/KR/CO 作者分别为 new_unit_intake / transport_review / foundation_audit，完整非作者审稿分别为 foundation_audit / new_unit_intake / transport_review，均 PASS、零必改。八冻结包194件、六规范正文保持原字节；[报告](output/continuation-core-occupation-2026-10-09.md)、[采用审计](input/core-occupation-source-audit.md)、[清单](input/core-occupation-source-manifest.json)、[来源包](input/core-occupation/README.md)和[Gaussian 实际成功回执](input/core-occupation/gaussian-interface-publication-receipt.json)列明全部范围。P32 guarded fixed-R KL 可积性已经付清，但其所需率与本批无权逆折扣仍未付；原全实唯一非高斯共形极限仍 OPEN。
 
+## 第117批：平移源尾界与实际查询的端点费用
+
+[TGT主稿](work/integer-translation-gaussian-tails-and-cube-windows.md)与[完整独审](work/review-integer-translation-gaussian-tails-and-cube-windows.md)覆盖TGT1–17及全部未编号论证；[SEP主稿](work/source-endpoint-payment-for-actual-remaining-graph-queries.md)与[完整独审](work/review-source-endpoint-payment-for-actual-remaining-graph-queries.md)覆盖SEP1–9及全部未编号论证，两项均PASS、零必修。TGT用原平移不变态的六个整数平移完整Gaussian源给r_cube≤36exp(−n²/R²)，再复用LFR/BW支付n_R=ceil[R sqrt(log(e+R)+½loglog(e+R)+ω_R)]的确定立方体窗（充分大R、任意预定ω_R→∞）。尾和矩界无须δ坍缩，完整后验平方接口仍保留旧SQ条件；没有最优阈值或同半径球的声称。
+
+SEP给实际剩余自由图的单边普通方差损失下界c_edge min(w_i,w_j)(F_H(i)+F_H(j))，由同一proper-Q、原NS、同一w及V下的QVL预算，支付该端点费用的累计期望≤B(δ)/c_edge。中央平方势转换仍为lambda_R B(δ_R)上界，不能消失的证书不构成实际费用下界，也不支付正odd响应。[第117批报告](output/continuation-source-tails-and-endpoint-query-payment-2026-10-09.md)、[来源审计](input/source-tail-endpoint-source-audit.md)、[身份账](input/source-tail-endpoint-intake/source-identities.json)、[八原件](input/source-tail-endpoint-intake/frozen-manuscripts.json)与[第116批实际收据](input/publication-batch116.json)保留实际角色和限序。B15两件213 LF来源/使用卡原样安装，其中前缀组合仍未独审且非本批前提。一般近完整窗口的回归负系数能量、正native幅度、固定纯幂归一化和原始非Gaussian共形目标仍OPEN。
+
 ## 第116批：原四源查询的普通方差损失预算
 
 [QVL主稿](work/proper-q-ordinary-variance-loss-and-fresh-spin-transfer.md)与[完整NI非作者审稿](work/review-proper-q-ordinary-variance-loss-and-fresh-spin-transfer.md)覆盖QVL1–24和全部未编号论证，PASS、零必修。完整四个物理根分量的ordinary loss具有精确身份cEℓ(K*)=4δ−3s₂+2e₁；原proper-Q、原nominal NS和target-separation前共同停止的实际删边损失，期望≤B(δ)=min{1,3(2δ−δ²)/(3−2δ)}。重复物理根、原V与cV²分母、两色实际答案均保留。
