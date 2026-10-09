@@ -127,25 +127,25 @@ Current obligations, source qualifications, claim dependencies and route decisio
 
 Original single sourced-plus-vacuum NS law and the independent original target pair; fixed finite connected ferromagnets and every fixed real critical full-Gaussian scale. Proper pre-separation likelihood, exact nonnegative Bernoulli entropy chain and additive equivalence use no H envelope. Necessary logarithmic growth and a sufficient sublog criterion use exactly IP-H and retain positive-mass initial sectors.
 
-[Proof](../work/ns-predictable-prefix-information.md) | [Source record](../input/sources/ns-predictable-prefix-information.json). written derivation prepared for publication; complete independent nonauthor review of exact frozen bytes. No mathematical program or original O1-O5 closure.
+[Proof](../work/ns-predictable-prefix-information.md) | [Source record](../input/sources/ns-predictable-prefix-information.json). published written derivation; complete independent nonauthor review of exact frozen bytes. No mathematical program or original O1-O5 closure.
 
 ### Original NS normal-completion information budget
 
 Same original marked pre-separation prefix law as IH, with 0<delta<=1/2. Normal completion has joint density z=1_Ec G_Htau(x,y)/Gxy<=1, mass1-l, and a conditional-history remainder paid by actual ordinary deletion loss l<=delta. No success-cost upper bound or reverse-KL estimate.
 
-[Proof](../work/ns-normal-completion-information-budget.md) | [Source record](../input/sources/ns-normal-completion-information-budget.json). written derivation prepared for publication; complete independent nonauthor review of exact frozen bytes. No mathematical program or original O1-O5 closure.
+[Proof](../work/ns-normal-completion-information-budget.md) | [Source record](../input/sources/ns-normal-completion-information-budget.json). published written derivation; complete independent nonauthor review of exact frozen bytes. No mathematical program or original O1-O5 closure.
 
 ### Actual NS articulation and detour information bounds
 
 Actual feasible residual source and actual query-deleted H. Finite homogeneous positive-coupling graphs and fixed-prefix critical Z3 passage. Nonseparating bridges and articulation-separated off-route queries have zero local cost; actual alternate-path length controls the displayed Bernoulli information. The integrated upper functional retains the late r/Gxy weight and can be infinite.
 
-[Proof](../work/ns-articulation-detour-information.md) | [Source record](../input/sources/ns-articulation-detour-information.json). written derivation prepared for publication; complete independent nonauthor review of exact frozen bytes. No mathematical program or original O1-O5 closure.
+[Proof](../work/ns-articulation-detour-information.md) | [Source record](../input/sources/ns-articulation-detour-information.json). published written derivation; complete independent nonauthor review of exact frozen bytes. No mathematical program or original O1-O5 closure.
 
 ### Original plane-count coarse entropy payment
 
 Original critical opposite bulk profiles w=u+v, original unconditioned plane count q, and the unrenormalized high-branch positive-contact submeasure. Fixed L on precisely the HE selected vanishing-deficit branch; outer volume before R before L. Coarse-bin entropy is paid by a quantitative original-q probability lower bound; all within-bin and overflow conditional count entropy remains unpaid.
 
-[Proof](../work/plane-count-coarse-entropy.md) | [Source record](../input/sources/plane-count-coarse-entropy.json). written derivation prepared for publication; complete independent nonauthor review of exact frozen bytes. No mathematical program or original O1-O5 closure.
+[Proof](../work/plane-count-coarse-entropy.md) | [Source record](../input/sources/plane-count-coarse-entropy.json). published written derivation; complete independent nonauthor review of exact frozen bytes. No mathematical program or original O1-O5 closure.
 
 ### Original NS conditional prefix information
 
