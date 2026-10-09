@@ -1,5 +1,27 @@
 # Reproducible finite mathematical checks
 
+## Batch 83 — complete core-budget review and actual-object binding
+
+The [complete nonauthor review](../work/review-retained-core-source-feasibility-budget.md) reviews the actual author raw. The [source index](../input/batch83-source-index.json) preserves that raw, its separately actual complete raw-review prefix and the reversible map; the [artifact report](batch83-artifact-report.json) records the distinct identity and link checks.
+
+| Actual immutable object | Git blob | UTF-8 B / LF | SHA-256 |
+| --- | --- | --- | --- |
+| Author raw | 6c90a49c1b13bbf4c66990070fb5e970ce49d7d2 | 73213 / 749 | 79381a06a01a8987e017a41637331a17f48962cfde5e8757d3d49d855f5dec49 |
+| Canonical work | 2f4ef0cd97c9e4cca6ab36150f11518bb51c8d54 | 74184 / 749 | 684a9864f3cc0a3f6ac13e93286327dbea0dc703548af932a361b6a7a4554194 |
+| Complete raw-review prefix | d0bb18320891ee16cea9651363ef244179a2c48b | 42119 / 201 | 1a3be1f697bd5812c88b116fab13ecb5a6c9182543dc376a9ee77adfd86d5d52 |
+| Complete final review | 474b7be3d4ad2611f1d9b1e6ba1963f8d251e048 | 52499 / 246 | 58cd1032db28fbffbc88309f5c237b88b3dcde92e9c3d2b94072b632a94cae16 |
+| Reversible map | b24186d85f93f9a70baa14ebf6c39957c9330887 | 13668 / 258 | a0b42aab1dafc18b8004e6a57d08f31a90f28888a55a6dfadd82df56a15944d6 |
+
+The sole complete nonauthor review covers all 749 raw LF, 36 tagged formulas including RCF18a, 53 full displays and every unnumbered proof. It finds 0 required mathematical corrections and 0 required source corrections. The same reviewer completed the exact canonical/map binding. Only raw LF3 and LF739 receive history/navigation appends; all original proof/source text and reference definitions remain byte-identical.
+
+Root completed its full author-side raw read at **2026-10-09 02:04:12 UTC** and read the entire actual raw-review prefix before preparing the canonical. The final review preserves that prefix byte-for-byte and appends only its later binding record. Root's complete final verification is recorded at **2026-10-09 02:21:02 UTC**. A binding check is not a second independent theorem-review vote.
+
+The analytic audit includes both actual probability laws, prefix support, original target factors, source/branch projection, all zero sectors, the stronger branch-only Q account, predictable retention and overshoot, source joining, Bernoulli secants, fixed-source critical/free-box passage, and both finite examples with actual tuple probabilities.
+
+The raw ends with reference definitions at LF741–749. Preservation history is appended to its actual freeze paragraph LF739. A minimal explicit-history-line option handles that structure and preserves every original display; this is an operational binding adjustment, not a mathematical correction. A draft renderer compilation failed before storage or external action; direct text templates replaced it. No numerical simulation, symbolic computation or mathematical checker was run.
+
+Only completed immutable-object checks are certified here. Candidate preservation, guarded tree/commit/ref publication and whole changed-file readback are separate later actions.
+
 ## Batch 82 — full TIP audit, exact history binding and source-scope verification
 
 The [complete nonauthor TIP review](../work/review-tip-priority-current-transverse-budget.md) covers the entire actual 1085-LF raw, its 68 TIP tags, all 90 complete displays and the unnumbered arguments. The [source index](../input/batch82-source-index.json) preserves the complete raw, separately actual review prefix and reversible map; the [artifact report](batch82-artifact-report.json) records the separate identity checks.

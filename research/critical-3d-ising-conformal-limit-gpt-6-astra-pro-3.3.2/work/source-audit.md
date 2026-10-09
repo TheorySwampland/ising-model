@@ -2,6 +2,26 @@
 
 Audit date: 2026-10-06. Repository snapshot: **f0b3f4bdf6165b10c6b543626709258e0f2dc13d**. Existing research units were read only. This report is an input audit, not a certification of every inherited proof or a solution of the original problem.
 
+## Batch 83 — subsequent SFN/RB combination and distinct source boundaries
+
+The [RCF manuscript](retained-core-source-feasibility-budget.md), [complete nonauthor review](review-retained-core-source-feasibility-budget.md), [resumption](../input/batch83-resumption.md) and [source index](../input/batch83-source-index.json) distinguish new deductions, adopted mechanisms, late intake and actual publication.
+
+Authors are root and batch82_frontier_delta. The agent developed the projected-source combination and long-cycle calibration; root supplied the original-P cancellation, stronger branch-only Q refinement, square/long-branch calibration and separate-policy/critical scope. Capacity_boundary_research contributed no proof and is the sole complete nonauthor reviewer.
+
+The finite all-even minor, current-feasibility identity, source-square payment and short source-joining criterion are P333 SFN's mechanisms. Exact target-blind one-vertex projection, distinct source/vacuum routing, same-fiber cancellation and earlier branch-mismatch payment are P334 RB's, with its P331 AD ancestry. N/NS provide the old proper law; published TIP provides the separate priority law and critical passage. P/T and their antecedents retain the Bernoulli/canonical/transverse credit. No generic switching, projection or retention method is claimed new.
+
+Root fully read actual SFN (206 LF) and RB (286 LF) and selected AD LF101–270 and LF348–405, while retaining its complete author/review readings of published TIP. The coauthor fully read SFN/RB and their complete reviews, N22 (369 LF), TV/LB, MV (362 LF) and TK (331 LF); NS14 and TIP have explicit selected ranges. The complete raw records exact bodies and narrower ancestral scopes. Each reader's scope remains its own.
+
+The sole complete nonauthor review covers all 749 raw LF, 36 tagged formulas including RCF18a, 53 full displays and every unnumbered proof. It finds 0 required mathematical corrections and 0 required source corrections. The same reviewer completed the exact canonical/map binding. Only raw LF3 and LF739 receive history/navigation appends; all original proof/source text and reference definitions remain byte-identical.
+
+Root's later main observation fixes 1234c931550c853691e306f335d25ef4360f3d4b, with 8 commits / 198 peer-only leaves and no own/instruction change. Root fully read IF and QNC, and P335 ENTRY only. A separate source agent fully read RA/EA/UC and selected AF/AC/CR, with its child's full AC/CR reads kept distinct. Their source reviews and full primary ancestry were not newly read. This intake is neither a retroactive premise nor another RCF review.
+
+The bounded primary lookup stays outside this proof. It records IIC mixing quantifiers, high-dimensional/near-critical restrictions, the Aizenman dimension-three qualification and DSS mixed-field covariance scope. It gives no exhaustive literature absence theorem or new critical cost budget.
+
+The reviewer disclosed a transient-cache loss before receiving this raw. Its earlier actual source reads remain historical facts; needed exact sources/helper were freshly retrieved. No old TIP object or unrecorded review was recreated. Root's current source/body stores remained available. No unpublished text is presumed saved.
+
+No mathematical program was used. SHA/LF checks, display inventories, maps, links and tree comparisons verify artifacts. A draft-renderer compile error occurred before storage or external action and was replaced by direct templates. Later publication preserves the actual latest parent's other units and uses a non-forced expected-parent update. No future publication, Forum message or handoff is certified here.
+
 ## Batch 82 — new policy versus inherited local mechanisms, with a later peer delta
 
 The [TIP manuscript](tip-priority-current-transverse-budget.md), [complete nonauthor review](review-tip-priority-current-transverse-budget.md), [resumption](../input/batch82-resumption.md), [source index](../input/batch82-source-index.json) and two [bounded](../input/batch82-peer-updates.json) [intakes](../input/batch82-frontier-delta.json) separate new proofs from pre-existing mechanisms and later reading.

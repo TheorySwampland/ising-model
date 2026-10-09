@@ -1,0 +1,151 @@
+{
+  "schema": "ising-3.3.2/batch83-artifact-report/v2",
+  "prepared_utc": "2026-10-09 02:21:03 UTC",
+  "files_excluding_this_report": [
+    {
+      "path": "ENTRY.md",
+      "kind": "modified",
+      "bytes": 226760,
+      "lines": 1470,
+      "sha256": "9fb56a6772db1ea422a85f5434a52c93cd47801ef6a413d9ff48a9bb644fe898",
+      "git_blob_sha": "955441b6bff64be2214cc63f6d6c35ed1a33131e"
+    },
+    {
+      "path": "README.md",
+      "kind": "modified",
+      "bytes": 289036,
+      "lines": 2564,
+      "sha256": "44335b00311dbf2efb7735c02c05ecbd20719052e0c5e8864270515507068c14",
+      "git_blob_sha": "5ede370cb517c9a4f91fad73f1a95379c7661f58"
+    },
+    {
+      "path": "checks/README.md",
+      "kind": "modified",
+      "bytes": 156820,
+      "lines": 897,
+      "sha256": "bbbab2f447a00f88ce582d839c012ffe4eb677415b751d997c09df9ffcfa3291",
+      "git_blob_sha": "362317c279a978385c680d30baaf8e10caed8481"
+    },
+    {
+      "path": "output/status.md",
+      "kind": "modified",
+      "bytes": 371353,
+      "lines": 3907,
+      "sha256": "fbccb840ec16428ad49f4bbb5371b598d30997dbbd62480cec80f679ab976a49",
+      "git_blob_sha": "a2c95759330942b80922af5ee5262a283b93a9b0"
+    },
+    {
+      "path": "work/source-audit.md",
+      "kind": "modified",
+      "bytes": 312730,
+      "lines": 1562,
+      "sha256": "f9fd22fc206e463a9a93f1b8dee89fae62bd0052a17564936fba69925df2d7b6",
+      "git_blob_sha": "d44ab32b8792c29b10df4d76b4e48291bba4d4d8"
+    },
+    {
+      "path": "work/retained-core-source-feasibility-budget.md",
+      "kind": "new",
+      "bytes": 74184,
+      "lines": 749,
+      "sha256": "684a9864f3cc0a3f6ac13e93286327dbea0dc703548af932a361b6a7a4554194",
+      "git_blob_sha": "2f4ef0cd97c9e4cca6ab36150f11518bb51c8d54"
+    },
+    {
+      "path": "work/review-retained-core-source-feasibility-budget.md",
+      "kind": "new",
+      "bytes": 52499,
+      "lines": 246,
+      "sha256": "58cd1032db28fbffbc88309f5c237b88b3dcde92e9c3d2b94072b632a94cae16",
+      "git_blob_sha": "474b7be3d4ad2611f1d9b1e6ba1963f8d251e048"
+    },
+    {
+      "path": "input/batch83-resumption.md",
+      "kind": "new",
+      "bytes": 18067,
+      "lines": 135,
+      "sha256": "723b432961666309bad5cd95b8f9bfee9b09b31fceecd9cd0e35ee42e6effd7e",
+      "git_blob_sha": "4a23706ca71f4c27ef765eb3320c99670b35e4cc"
+    },
+    {
+      "path": "input/batch83-source-index.json",
+      "kind": "new",
+      "bytes": 336598,
+      "lines": 3131,
+      "sha256": "a52af83d6458f0993e0aebddc360113b536b255fe328473aa5bc15402b3937c6",
+      "git_blob_sha": "75bc43c629753b35e118eb8aec7a2133e7b16682"
+    }
+  ],
+  "verification": {
+    "required_mathematical_or_scope_corrections": 0,
+    "all_raw_reviews_separately_actual": true,
+    "all_final_review_prefixes_preserved": true,
+    "independent_final_bindings": {
+      "RCF": {
+        "reviewer": "capacity_boundary_research",
+        "complete_mathematical_reviewer": "capacity_boundary_research",
+        "final_binding_scope": "Same complete mathematical reviewer performs final exact binding.",
+        "verdict": "PASS",
+        "actual_final_review": "474b7be3d4ad2611f1d9b1e6ba1963f8d251e048"
+      }
+    },
+    "history_navigation_changes_only": true,
+    "declared_source_attribution_additions": {
+      "RCF": null
+    },
+    "no_new_numerical_execution": true,
+    "execution_validation": {
+      "new_mathematical_computation": false,
+      "scope": "All finite graph and probability calculations are analytic. Executed checks cover exact actual bodies, source identities, displays, maps, links and full-tree scope.",
+      "preparation_failure": {
+        "kind": "In-memory renderer compilation SyntaxError",
+        "action_boundary": "Failure occurred at new Function before any store of the renderer or external write; no manuscript changed.",
+        "resolution": "Replaced nested renderer-source assembly with direct complete structured text templates."
+      },
+      "canonical_structure": {
+        "found_utc": "2026-10-09 02:04:12 UTC",
+        "raw_freeze_paragraph": 739,
+        "raw_last_reference_definition": 749,
+        "scope": "Operational preparation only. The future reversible map must append review navigation at rawLF3 and later actual preservation history at rawLF739, leaving all reference definitions intact. No author raw alteration or mathematical correction."
+      },
+      "canonical_workflow_adaptation": {
+        "prepared_utc": "2026-10-09 02:04:43 UTC",
+        "base_digest": {
+          "bytes": 6312,
+          "lines": 20,
+          "sha256": "f2597329ee47ebd6d55c7aa4711fc2848f2596fc54dc7f0486f94d7c70e27dd0",
+          "git_blob_sha": "1724273a64724e7c9c6ce9b645f57e764410aab1"
+        },
+        "executed_source": "return async function(code,sourceBoundary){\n const options=load(code+\".canonicalOptions\")||{},fixes=options.sourceCorrections||[];const h=new Function(load(\"b32.helper\").text)(),r=load(code+\".raw\"),pre=load(code+\".reviewPrefix\"),now=(await tools.clock__curr_time({})).current_time,meta=x=>Object.fromEntries(Object.entries(x).filter(([k])=>k!==\"text\"));\n if(load(code+\".canonical\")||load(code+\".canonicalSaveAttempt\")||!r?.actual||!pre?.actual||!load(code+\".rootPrefixRead\")?.complete||!load(code+\".rootRawRead\"))throw Error(\"Unfinished or duplicate canonical preparation \"+code);\n const a=r.text.split(\"\\n\");let last=options.historyLine===undefined?a.length-1:options.historyLine-1;if(!Number.isInteger(last)||last>=a.length)throw Error(\"Invalid explicit history line\");if(options.historyLine===undefined)while(last>=0&&!a[last])last--;if(last<3||!a[2]||!a[last]||/^\\\\[[^\\\\]]+\\\\]:\\\\s/.test(a[last]))throw Error(\"Missing or reference-definition history paragraph\");\n const reviewBase=load(code+\".reviewPath\").split(\"/\").pop();\n const verdict=fixes.length?\"found no required mathematical, normalization or scope correction and requested \"+fixes.length+\" precisely stated source-provenance wording correction, incorporated below\":\"found no required mathematical, normalization, source-attribution or scope correction\";const navigation=\" The canonical links the [complete nonauthor review](\"+reviewBase+\"), which \"+verdict+\". Statements above about a pending review describe the author freeze; the completed review and subsequent immutable-object preservation are separate later acts.\";\n const history=(options.historyIntroduction||\" This final paragraph records the original author freeze and its then-current source/execution scope.\")+\" The exact raw was subsequently saved as \"+r.git_blob_sha+\" and fully read back at \"+r.actual_single_object_readback_utc+\". Its separately actual complete raw-review prefix is \"+pre.git_blob_sha+\", \"+pre.bytes+\" B /\"+(pre.text.match(/\\n/g)||[]).length+\" literal LF, SHA-256 \"+pre.sha256+\", read back at \"+pre.actual_single_object_readback_utc+\". Canonical binding and repository path/tree/commit/ref publication are distinct later operations. No later theorem is inserted as a premise of the frozen proof.\";\n const replacements=[{raw_line:3,from:a[2],to:a[2]+navigation},{raw_line:last+1,from:a[last],to:a[last]+history}];for(const f of fixes){const before=a[f.raw_line-1];if(typeof before!==\"string\"||before.split(f.from).length!==2)throw Error(\"Source correction does not match\");replacements.push({raw_line:f.raw_line,from:before,to:before.replace(f.from,f.to),kind:\"explicit source-provenance wording correction\",reason:f.reason});}replacements.sort((a,b)=>a.raw_line-b.raw_line);let text=r.text;\n for(const q of replacements){if(text.split(q.from).length!==2)throw Error(\"Nonunique replacement\");text=text.replace(q.from,q.to);}\n let inverse=text;for(const q of[...replacements].reverse()){if(inverse.split(q.to).length!==2)throw Error(\"Nonunique inverse\");inverse=inverse.replace(q.to,q.from);}\n const blocks=t=>t.match(/\\\\\\[[\\s\\S]*?\\\\\\]/g)||[];if(inverse!==r.text||JSON.stringify(blocks(text))!==JSON.stringify(blocks(r.text)))throw Error(\"Map changed mathematics\");\n const can={text,...h.digest(text)},map={schema:\"ising-3.3.2/\"+code+\"-canonical-binding/v1\",prepared_utc:now,raw:meta(r),canonical:meta(can),path:load(code+\".path\"),review_path:load(code+\".reviewPath\"),replacements,verification:{full_forward_equal:true,full_inverse_equal:true,display_blocks:blocks(r.text).length,all_math_blocks_equal:true,changed_raw_lines:replacements.map(x=>x.raw_line),required_mathematical_corrections:0,required_source_provenance_corrections:fixes.length,explicit_source_provenance_corrections:fixes},scope:fixes.length?\"Two author-freeze history/navigation appends and the explicitly recorded source-provenance wording correction only. All original mathematical statements and displays are byte-identical. The raw remains preserved unchanged.\":\"Only explicit author-freeze history, actual later preservation and complete-review navigation are appended. Every original statement and mathematical display remains byte-identical; no required repair.\",raw_review_prefix:meta(pre),root_raw_read:load(code+\".rootRawRead\"),root_review_prefix_read:load(code+\".rootPrefixRead\"),roles:load(code+\".roles\"),source_boundary:sourceBoundary,publication_boundary:\"Preparation and prior actual raw-object identities only. Canonical/map storage, independent final binding and research publication/readback are later separate acts.\"};\n const mt=JSON.stringify(map,null,2)+\"\\n\";store(code+\".canonical\",can);store(code+\".binding\",{text:mt,...h.digest(mt)});\n store(code+\".canonicalSaveAttempt\",{started_utc:now,objects:[meta(can),meta(load(code+\".binding\"))],scope:\"Only these two exact immutable objects, once each. No path/tree/commit/ref.\"});\n const events=[];\n for(const key of[code+\".canonical\",code+\".binding\"]){const o=load(key),start=(await tools.clock__curr_time({})).current_time,result=await tools.mcp__codex_apps__github_create_blob({repository_full_name:\"ACACIA0047/ising-model\",content:o.text,encoding:\"utf-8\"});store(key+\".create_result\",result);const sc=result.structuredContent;let s=sc;if(typeof s?.content===\"string\"){try{s=JSON.parse(s.content);}catch{}}const actual=s?.sha||s?.blob?.sha;if(result.isError||actual!==o.git_blob_sha)throw Error(\"Create identity \"+key+\" \"+JSON.stringify(result));events.push({key,started_utc:start,completed_utc:(await tools.clock__curr_time({})).current_time,sha:actual});}\n const results=await Promise.allSettled([code+\".canonical\",code+\".binding\"].map(async key=>{const expected=load(key),result=await tools.mcp__codex_apps__github_fetch_blob({repository_full_name:\"ACACIA0047/ising-model\",blob_sha:expected.git_blob_sha});store(key+\".actual_fetch_result\",result);const body=result.structuredContent?.content;if(result.isError||typeof body!==\"string\")throw Error(\"Fetch result \"+key);const d=h.digest(body);if(body!==expected.text||d.git_blob_sha!==expected.git_blob_sha||d.sha256!==expected.sha256||d.bytes!==expected.bytes)throw Error(\"Readback \"+key);store(key,{...expected,text:body,actual:true,actual_sha:d.git_blob_sha});return{key,...d,whole_text_equal:true};}));\n for(const x of results)if(x.status!==\"fulfilled\")throw Error(String(x.reason));\n const readback={all_equal:true,objects:results.map(x=>x.value),completed_utc:(await tools.clock__curr_time({})).current_time};store(code+\".canonicalSaveEvents\",events);store(code+\".canonicalMapActualReadback\",readback);return readback;\n};",
+        "executed_source_digest": {
+          "bytes": 6558,
+          "lines": 20,
+          "sha256": "134c27b5188d8a80cf308ce5915ee3c1df3c12d026bd460625733b2471472498",
+          "git_blob_sha": "c9197506b299f6438b1d06cee03b46bc1164473a"
+        },
+        "from": "const a=r.text.split(\"\\n\");let last=a.length-1;while(last>=0&&!a[last])last--;if(last<3||!a[2])throw Error(\"Missing history paragraphs\");",
+        "to": "const a=r.text.split(\"\\n\");let last=options.historyLine===undefined?a.length-1:options.historyLine-1;if(!Number.isInteger(last)||last>=a.length)throw Error(\"Invalid explicit history line\");if(options.historyLine===undefined)while(last>=0&&!a[last])last--;if(last<3||!a[2]||!a[last]||/^\\\\[[^\\\\]]+\\\\]:\\\\s/.test(a[last]))throw Error(\"Missing or reference-definition history paragraph\");",
+        "scope": "Adds an optional explicit raw history-line selector and rejects a reference definition as history. For RCF use rawLF739. Future canonical/map creation remains the same guarded single-create workflow, exact forward/inverse checks and complete actual readback. This changes no manuscript mathematics and has not yet executed any write."
+      }
+    },
+    "original_target": "OPEN",
+    "required_source_provenance_corrections": 0,
+    "declared_source_provenance_corrections": {
+      "RCF": []
+    },
+    "RCF": {
+      "full_forward_equal": true,
+      "full_inverse_equal": true,
+      "display_blocks": 53,
+      "all_math_blocks_equal": true,
+      "changed_raw_lines": [
+        3,
+        739
+      ],
+      "required_mathematical_corrections": 0,
+      "required_source_provenance_corrections": 0,
+      "explicit_source_provenance_corrections": []
+    },
+    "all_display_blocks_preserved": 53
+  },
+  "scope": "Identity/link/reversible-map checks are distinct from complete manuscript reviews. Mathematical computations, if used, are separately documented in execution_validation; no future publication certified."
+}

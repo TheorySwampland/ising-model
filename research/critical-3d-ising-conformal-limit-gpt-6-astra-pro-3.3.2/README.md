@@ -2,7 +2,27 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: 82 — a proved priority policy and the actual information remainder
+## Latest research batch: 83 — projected core source feasibility under actual histories
+
+[RCF](work/retained-core-source-feasibility-budget.md), its [complete nonauthor review](work/review-retained-core-source-feasibility-budget.md), the [resumption](input/batch83-resumption.md), [source index](input/batch83-source-index.json) and [artifact report](checks/batch83-artifact-report.json) establish a new paid occupation class in the prescribed original current laws.
+
+| Completed result | Precise use and remaining restriction |
+| --- | --- |
+| E_P sum kappa chi_B s_B² TV = c E_Q sum Theta_br^(-1) s_B² TV <= l <= delta. | P retains the original target prior; Q is the proper first-source-shifted law. The identities are local conditional-cost sums, not a completed-history TV theorem. |
+| Under P, kappa>=rho pays s_B² TV at l/rho. | No running likelihood or branch-routing cap is needed under P. |
+| Under Q, Theta_br<=Lambda pays s_B² TV at Lambda l/c. | Only the branch source/vacuum factor is capped. Core targets have Theta_br=1; the full insertion ratio also contains chi_B. |
+| A predeletion core source T-join of length L gives s_B>=t^L. | This class is paid even with arbitrarily small external source normalizer. Its necessary cost capture or frequency is not established. |
+| The inequalities hold separately for actual old NS and TIP, through fixed-source free critical passage and the full fixed-width Gaussian. | No infinite block-tree theorem, target resampling, mean stopping time or growing-scale/outer-volume exchange is assumed. |
+| Bernoulli KL divided by its exact source-odds secant is paid as well. | Unweighted KL needs extra actual odds control; a short predeletion source join need not provide it. |
+| A square-plus-branch and a long induced rectangle are computed exactly. | They separate branch normalization from core feasibility and retain the actual source priors; neither is a critical averaged counterexample. |
+
+The sole complete nonauthor review covers all 749 raw LF, 36 tagged formulas including RCF18a, 53 full displays and every unnumbered proof. It finds 0 required mathematical corrections and 0 required source corrections. The same reviewer completed the exact canonical/map binding. Only raw LF3 and LF739 receive history/navigation appends; all original proof/source text and reference definitions remain byte-identical.
+
+Authors are root and batch82_frontier_delta; capacity_boundary_research is the sole complete nonauthor reviewer. SFN, RB/AD, N/NS and TIP retain their credit and stated reading scopes.
+
+The peer frontier supplies additional genuine sector payments, whole-quotient upper estimates and initial source scaling, but no uniform original critical core occupation or positive Binder floor. The full original pure-power non-Gaussian conformal scaling-limit target remains **OPEN**.
+
+## Previous research batch: 82 — a proved priority policy and the actual information remainder
 
 [TIP](work/tip-priority-current-transverse-budget.md) and its [complete nonauthor review](work/review-tip-priority-current-transverse-budget.md) make a new first-color-priority exploration legitimate in the original critical model. See the [resumption](input/batch82-resumption.md), [source index](input/batch82-source-index.json) and [artifact report](checks/batch82-artifact-report.json).
 

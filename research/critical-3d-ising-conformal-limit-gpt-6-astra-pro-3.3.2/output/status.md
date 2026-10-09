@@ -2,6 +2,24 @@
 
 Updated: 2026-10-08. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch 83 status — 2026-10-09: projected source weight paid; full critical occupation still open
+
+The [RCF proof](../work/retained-core-source-feasibility-budget.md), [complete review](../work/review-retained-core-source-feasibility-budget.md), [resumption](../input/batch83-resumption.md) and [source index](../input/batch83-source-index.json) are complete. **The original fixed critical non-Gaussian conformal-limit target remains OPEN.**
+
+For either separately constructed old NS or TIP law, with its own loss l<=delta and the same original V and c=3-2delta,
+\[
+ E_P\sum I\,\kappa\chi_Bs_B^2|q-p|
+ =cE_Q\sum I\,\Theta_{\rm br}^{-1}s_B^2|q-p|
+ \le l .
+\]
+The target-blind core has projected predeletion source correlation s_B. Its insertion chi_B and the branch source/vacuum factor Theta_br are distinct. Original-P covariance retention kappa>=rho pays s_B² TV at l/rho; shifted-Q branch retention Theta_br<=Lambda pays it at Lambda l/c.
+
+A core source T-join of at most L actual edges gives unweighted costs at most t^(-2L)l/rho and Lambda t^(-2L)l/c. Taking L=floor(a log(1/delta)), a<1/[2log(1/t)], gives decay on that class. No proof places a necessary amount of the critical history cost in it. The external branch factor can be arbitrarily small; the core weight is not removed globally.
+
+The sole complete nonauthor review covers all 749 raw LF, 36 tagged formulas including RCF18a, 53 full displays and every unnumbered proof. It finds 0 required mathematical corrections and 0 required source corrections. The same reviewer completed the exact canonical/map binding. Only raw LF3 and LF739 receive history/navigation appends; all original proof/source text and reference definitions remain byte-identical.
+
+Late intake distinguishes actual P331 branch/canonical mean bounds and P334 certified affinity payment from the remaining routed-core and joint long/extreme tail. P333 initial source moments do not become adapted cost-bias moments; complete quotient control does not supply a native positive floor. P335's axial branch is conditional on BH. Uniform Binder, pure normalization, full-field uniqueness, the scalar OS conjunction and full Möbius covariance remain open.
+
 ## Batch 82 status — 2026-10-09: priority transfer proved; annealed occupation still open
 
 The [TIP proof](../work/tip-priority-current-transverse-budget.md), [complete review](../work/review-tip-priority-current-transverse-budget.md), [resumption](../input/batch82-resumption.md) and [source index](../input/batch82-source-index.json) establish a new nominal query policy on the original critical free current law. **The original non-Gaussian conformal-limit target remains OPEN.**

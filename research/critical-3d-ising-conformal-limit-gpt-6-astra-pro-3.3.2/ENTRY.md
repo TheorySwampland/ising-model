@@ -8,7 +8,31 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
-### Current continuation: batch 82
+### Current continuation: batch 83
+
+**An original-history core-source budget, with distinct P and Q retention.**
+
+Continue from verified batch82 handoff **b3248ee0bafd21ddac8af4540888d661ff58d9bd**. The [RCF manuscript](work/retained-core-source-feasibility-budget.md), [complete nonauthor review](work/review-retained-core-source-feasibility-budget.md), [resumption](input/batch83-resumption.md), [source index](input/batch83-source-index.json) and [artifact report](checks/batch83-artifact-report.json) are the current batch. The fixed-lattice non-Gaussian conformal-limit conjunction remains **OPEN**.
+
+Fix either actual policy, old NS or TIP, with its own original record law mu, original target-augmented P, proper first-source-shifted Q, and loss l<=delta. At a target-blind actual core, write s_B=g_B(S_B), kappa=G_H/G_0, chi_B=r_B/G_B, and Theta_br=R_xy/v_xy for the distinct source/vacuum factors through genuine one-vertex attachments. The stronger exact account is
+\[
+ E_P\sum I\,\kappa\chi_Bs_B^2|q-p|
+ =cE_Q\sum I\,\Theta_{\rm br}^{-1}s_B^2|q-p|
+ \le l\le\delta .
+\]
+The full insertion ratio is Theta_br chi_B. Retaining kappa>=rho under P or only Theta_br<=Lambda under Q pays the source-square occupation. A predeletion core T-join of length<=L removes that source weight at cost t^(-2L), even when the omitted branch source factor is arbitrarily small.
+
+The finite minor, source-square weight and T-join mechanism are credited to P333 SFN; exact core projection and distinct routing to P334 RB and its P331 AD antecedent. RCF adds their particular original-P/core combination, stronger branch-only Q account, critical application to both separately established policies, and finite calibrations. It does not import old-policy history lower bounds into TIP.
+
+A square with a long source-bearing branch demonstrates the enlarged paid class. A long induced rectangular cycle has kappa=1 and bounded full insertion ratio but exponentially divergent unweighted local cost/loss; its actual four-mark prior is small. This is a local calibration, not a critical annealed counterexample.
+
+The sole complete nonauthor review covers all 749 raw LF, 36 tagged formulas including RCF18a, 53 full displays and every unnumbered proof. It finds 0 required mathematical corrections and 0 required source corrections. The same reviewer completed the exact canonical/map binding. Only raw LF3 and LF739 receive history/navigation appends; all original proof/source text and reference definitions remain byte-identical.
+
+Late peer intake fixes 1234c931550c853691e306f335d25ef4360f3d4b and 198 peer-only changed leaves. IF quantifies the typical initial small-source scale; QNC pays its complete physical quotient; RA/EA and AC/CR have genuine retained-sector or branch payments and explicit remaining core/tail terms. UC supplies an averaged obstruction on unbounded-degree finite graphs. Their law and source restrictions remain in force. Reading scopes are recorded individually; no later arrival becomes a premise of the frozen RCF proof.
+
+**Next concrete task:** pay the actual inverse core-source weight or capture the necessary history cost in a paid core subclass. Initial mark moments are insufficient for a later cost-biased history. The alternative FBR boundary-completion Laplace factor also remains open. Actual publication and changed-body readback are separate later operations recorded in the handoff.
+
+### Previous continuation: batch 82
 
 Publication completed: research commit **c044e9abd62839c590f70e2ca056cf1652641be4**, tree **e4b04fada5e79c44d5621804ce3e5a75656c8381**. All **12 changed files /1964845 bytes** matched in complete actual-commit readback at **2026-10-09 01:27:04 UTC**. The full tree audit found **993 own files** and preserved all 18 intervening peer commit(s)' 387 changed paths. See the [publication receipt](output/batch82-publication.json). This subsequent two-file handoff is verified separately after writing.
 
