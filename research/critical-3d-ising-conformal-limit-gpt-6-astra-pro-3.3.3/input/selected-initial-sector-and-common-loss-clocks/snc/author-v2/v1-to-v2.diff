@@ -1,0 +1,19 @@
+--- SNC-v1/selected-initial-excess-and-original-late-cost.md
++++ SNC-v2/selected-initial-excess-and-original-late-cost.md
+@@ -1,6 +1,6 @@
+ # Selected initial excess and the original late source-hit cost
+ 
+-Ising 3.3.3. SNC-v1, 2026-10-09 UTC. Sole new proof author: foundation_audit. Frozen author candidate; full nonauthor review is separate. Root supplied the question and existing-source navigation, not a proof step. The original non-Gaussian conformal-limit problem remains OPEN.
++Ising 3.3.3. SNC-v2, 2026-10-09 UTC. Sole new proof author: foundation_audit. Frozen author candidate; full nonauthor review is separate. Root supplied the question and existing-source navigation, not a proof step. The original non-Gaussian conformal-limit problem remains OPEN.
+ 
+ ## 1. Addition and precise scale domain
+ 
+@@ -35,7 +35,7 @@
+ \xi\le K\quad\hbox{on }A,\qquad K\ge1.
+ \tag{SNC3}
+ \]
+-This is an initial restriction of a finite comparison measure, not conditioning or replacing \(P\), \(Q\), their priors, or their currents. Start FD's mask at \(L_0=1_A\xi\), update \(L_{k+1}=L_k\min(1,q_k/p_k)\) on the actual answer for \(k<\nu\), and freeze afterward. Thus \(0\le L_{k+1}\le L_k\le1_A\min(\xi,R_k)\le K\). Let \(\bar h_k=1_{k<\nu}(L_k-L_{k+1})\). An original-heavy mismatch answer is followed by the unchanged original continuation through \(\tau\).
++This is an initial restriction of a finite comparison measure, not conditioning or replacing \(P\), \(Q\), their priors, or their currents. Start FD's mask at \(L_0=1_A\xi\), update \(L_{k+1}=L_k\min(1,q_k/p_k)\) on the actual answer for \(k<\nu\), and freeze afterward. Thus \(0\le L_{k+1}\le L_k\le1_A\min(\xi,R_{k\wedge\nu})\le K\). Let \(\bar h_k=1_{k<\nu}(L_k-L_{k+1})\). An original-heavy mismatch answer is followed by the unchanged original continuation through \(\tau\).
+ 
+ For a predictable \(0\le\gamma_k\le1\) put
+ \[

@@ -8,6 +8,16 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## SC 接续：原初始扇区与 common-loss 时钟
+
+[SNC-v2](work/selected-initial-excess-and-original-late-cost.md)/[完整同票续审](work/review-selected-initial-excess-and-original-late-cost.md)保留原NS/CR priors、proper-T与ordinary completion、末次crossing answer。在SD原E_(1/2)上，SIE有界初始超额接旧PQ/SSW给正all-late f响应和LH最小source-hit质量；原bounded-K完成测度保留Kδ预算。SUI的whole-prior Lp已先发表，同集更强potential组合归旧，其系数不得换成bounded-K。SNC14的原FD高G标记费在该稿仍未付，不能把all-late直接改名为更窄residual；正质量仍非native能量下界。
+
+[peer334 b43限定接入](input/selected-initial-sector-and-common-loss-clocks/peer334-clock-intake/intake.md)固定c32d247a，完整主审/报告/范围773LF、版本JSON身份语义单列，13固定GET。LC14只将实际first-clock-hit prefix改测度，支付全实2160/L²尾；log(eL)/L³另需固定H，未证与SD集合相交。Early的空间退出界保持6C_CT/M+2δ；λ级growing early window仍未付。future P completion和实际second source不换成辅助或proper-Q未来。
+
+SNC作者foundation，NI先冻43件独立旧准备后全文重建v1/v2各177LF和全部17公式；v1 padding后索引scope必改1由独立v2解决，同一票。peer LC/Early也各保留自身一次+11B/+7B索引修订，接入0新票。root完整接收main177、review79、intake67共323LF并独立双向版本核验，0额外SNC票/新proof。176原生件、两个canonical原串和上一PS真实回执先归档；2026-10-09 15:03:05 UTC实际远端2b1af5fd相对PS新增/改变55叶，其中本unit26叶，179预备目标0冲突，在首次导航插入前使用这次新远端正文，全部并发原串保留。
+
+见[报告](output/continuation-selected-initial-sector-and-common-loss-clocks-2026-10-09.md)、[审计](input/selected-initial-sector-and-common-loss-clocks-source-audit.md)、[清单](input/selected-initial-sector-and-common-loss-clocks-source-manifest.json)、[原件目录](input/selected-initial-sector-and-common-loss-clocks/README.md)。原固定纯幂、全实网格唯一非Gaussian共形目标OPEN。
+
 ## PS 接续：实际物理双自旋核与可见区域几何
 
 [PSK](work/physical-spin-parity-and-whole-record-approximation.md)/[完整全审](work/review-physical-spin-parity-and-whole-record-approximation.md)在原正h_Aη/h_Cη输入和全Gaussian有序priors上，以两自旋积证书产生Q-exact whole proper-T核。证书质量趋1/4，实际误差仍含逐mark TV，不能记为error或最优误差下界。GN已付Z_R上界归旧。

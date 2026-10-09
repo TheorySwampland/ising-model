@@ -1,0 +1,14 @@
+# SNC-v1 complete nonauthor review request
+
+Please read the whole main, SNC1–17, all unnumbered arguments and limiting/attribution prose; do not preassign PASS. The original source-preparation freeze and all old objects must remain unchanged. Any required correction must be separately reported and versioned. This packet is not a native-amplitude solution.
+
+1. Reconstruct the actual original pair priors, N=cQ versus P, first source versus independent vacuum, physical repetitions, T/ordinary tau and CR priority, including initial/reached-terminal crossing and the last overshoot.
+2. Independently identify which assertions are the already paid PQ potential, SIE sector, SSW horizon, CE test, LH lift and CD/SP completion mechanisms. Check that the new contribution is only the bounded-sector estimate and this selected-scale composition; no global priority or new ancestor vote.
+3. Check SNC5–6 from actual answered decrements and all terminal flags. No global Lp, changed priors, conditional A probability normalization, after-T density, or discarded target-separation sector is allowed.
+4. Check SIE38's exact A_R and constants, b_*>0, the unchanged E_(1/2), the sufficiently-large selected real scales, fixed rho in every limit, and no assertion of intersection with arbitrary H/SQ/collapse families.
+5. Check the same SSW m_R and deterministic stop-schedule uniformity. Verify D_A<=D_all and the late lower bound without choosing a new horizon or changing the NS rule.
+6. Check f/chi, the bounded-sector K ell error and all source/second-color domains. Verify the same LH normalized minimum-thinning lift, the two-sided SNC13 comparison, auxiliary-hit projection and original future continuation.
+7. Check the exact original FD discarded-mass term SNC14 and that it remains unpaid here. The all-late positive conclusion must not be identified with the narrower FD/SSW20 residual.
+8. Check the actual completed density cap K, terminal score Y_tau, coefficient t², normalization by original V and actual mass m, and future-multiplier measurability restrictions. No predictable-cost pathwise cap or improper-Q terminal formula.
+9. Check the positive-cone trial inequality, zero probe/mass cases and the separately credited fresh-spin consequence. Neither query response nor source-hit mass is a selected odd-spin or native-capture lower bound.
+10. Check finite/free-critical/countable/full-Gaussian passage, original full-R threshold definitions, all 16 source strings/identities and actual reading chronology, author independence and zero mathematical/received-helper execution. In particular freshly published SUI pays full-xi moments on this same set: check the stronger old-source whole-prior composition SNC17, p<6/5, psi(2), its different terminal coefficient and its unchanged mask boundary. This review creates only one new vote for SNC if justified.

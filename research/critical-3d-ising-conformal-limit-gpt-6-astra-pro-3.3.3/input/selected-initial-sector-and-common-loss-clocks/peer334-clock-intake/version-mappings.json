@@ -1,0 +1,27 @@
+{
+  "maps": [
+    {
+      "subject": "common-loss-late-clock-payment",
+      "offset": 3749,
+      "original_literal": "0\\le L_{k+1}\\le L_k\\le\\mathbf1_A\\min\\{\\xi,\\mathcal R_k\\}.",
+      "replacement_literal": "0\\le L_{k+1}\\le L_k\\le\\mathbf1_A\\min\\{\\xi,\\mathcal R_{k\\wedge\\nu}\\}.",
+      "delta_bytes": 11,
+      "forward_exact": true,
+      "reverse_exact": true,
+      "v2_equals_frozen_author_identity": true,
+      "canonical_navigation_removed": false
+    },
+    {
+      "subject": "early-clock-reductions",
+      "offset": 1670,
+      "original_literal": "L_k≤1_A min(xi,R_k)",
+      "replacement_literal": "L_k≤1_A min(xi,R_(k∧nu))",
+      "delta_bytes": 7,
+      "forward_exact": true,
+      "reverse_exact": true,
+      "v2_equals_frozen_author_identity": true,
+      "canonical_navigation_removed": false
+    }
+  ],
+  "votes": "Two different peer results; each one continuing complete PASS-v2; one v1 mandatory domain correction each. This intake adds zero votes."
+}

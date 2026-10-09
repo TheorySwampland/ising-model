@@ -1,0 +1,87 @@
+{
+  "verdict": "PASS SNC-v2",
+  "v1_mandatory_scope_findings": 1,
+  "resolved": 1,
+  "outstanding": 0,
+  "continuous_new_reviews": 1,
+  "new_ancestor_votes": 0,
+  "original_packet_checks": [
+    {
+      "original": "/workspace/scratch/028fc82c1e64/selected-scale-native-capture-frontier",
+      "copy": "author-packet",
+      "packet_count": 42,
+      "bound_count": 41,
+      "freeze": {
+        "bytes": 11366,
+        "LF": 336,
+        "CR": 0,
+        "sha256": "96f40bc0b7c2a162d3fa4802e575c2b62689a5a232ced7aa43a61f27c9d6248a",
+        "git_blob": "30048160877d9f826dadf6ac0365e03889ffda8d"
+      },
+      "all_equal": true
+    },
+    {
+      "original": "/workspace/scratch/028fc82c1e64/selected-scale-native-capture-frontier-v2",
+      "copy": "author-v2-packet",
+      "packet_count": 5,
+      "bound_count": 4,
+      "freeze": {
+        "bytes": 1161,
+        "LF": 38,
+        "CR": 0,
+        "sha256": "ee8e539c5fe6d38a682e25f0b55087bc699843f08d269cdc90ea64bcfea7196c",
+        "git_blob": "862684f2d33c6cf88fa963162ffb705cab0dbd8c"
+      },
+      "all_equal": true
+    },
+    {
+      "original": "/workspace/scratch/028fc82c1e64/selected-scale-native-capture-review/source-preparation",
+      "copy": "independent-source-preparation",
+      "packet_count": 43,
+      "bound_count": 42,
+      "freeze": {
+        "bytes": 10909,
+        "LF": 347,
+        "CR": 0,
+        "sha256": "804e6aaa5213a82c70a62d6bc27f5213ac563b1647b4eaabac25e7b458343354",
+        "git_blob": "204f7da2538e8ccf0cb81b5aee89716cfc593ae8"
+      },
+      "all_equal": true
+    }
+  ],
+  "version_map": {
+    "changes": [
+      {
+        "old_literal": "SNC-v1, 2026-10-09 UTC.",
+        "new_literal": "SNC-v2, 2026-10-09 UTC.",
+        "original_zero_based_byte_offset": 78
+      },
+      {
+        "old_literal": "\\min(\\xi,R_k)",
+        "new_literal": "\\min(\\xi,R_{k\\wedge\\nu})",
+        "original_zero_based_byte_offset": 4264
+      }
+    ],
+    "forward_exact": true,
+    "reverse_exact": true,
+    "byte_delta": 11,
+    "numbered_displays_unchanged": 17,
+    "all_other_bytes_unchanged": true
+  },
+  "analytic_coverage": {
+    "main_v1_complete_LF": 177,
+    "main_v2_complete_LF": 177,
+    "numbered_statements": 17,
+    "review_requests": 10,
+    "unumbered_scope": "all prose including coupling, fixed-rho, fixed-cap, positive-deficit schedules, zero cases and source limits",
+    "proof_method": "analytic reconstruction in complete review, no numerical/program test"
+  },
+  "correction_origin": "Author proactive postfreeze discovery; reviewer independent confirmation after provisional unsealed reconstruction. Peer334 batch43 not opened or used as a mathematical premise by reviewer.",
+  "not_paid": [
+    "original narrower FD high-G mark discarded mass",
+    "late vanishing",
+    "positive native odd capture",
+    "arbitrary collapse-family intersection",
+    "original non-Gaussian conformal limit"
+  ]
+}
