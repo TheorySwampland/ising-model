@@ -1,0 +1,342 @@
+{
+  "schema": "ising333-complete-nonauthor-review-source-freeze-v1",
+  "unit": "Ising 3.3.3",
+  "repository": "ACACIA0047/ising-model",
+  "logical_directory": "review-complete-proper-q-critical-records/",
+  "review_filename": "review-complete-proper-q-critical-records-and-terminal-transport.md",
+  "metadata_filename": "source-and-freeze.json",
+  "prepared_utc": "2026-10-09 10:55:36 UTC",
+  "reviewer": "/root/review_native_initial_cost",
+  "author": "/root",
+  "verdict": {
+    "version": "CQT-v2",
+    "decision": "PASS",
+    "required_v1_wording_clarifications": 1,
+    "resolved_in_v2": 1,
+    "mandatory_count_remaining": 0,
+    "unresolved_count": 0,
+    "new_complete_reviews": 1,
+    "new_ancestor_votes": 0
+  },
+  "review": {
+    "bytes": 22851,
+    "LF": 112,
+    "sha256": "d716033a8d6e82f78704e978015853c56a286dbcc09334c8e1c769f9a153c02f",
+    "git_blob": "94cf5bc6fa001c6a6a04c1c1144aa0628c848732",
+    "complete_draft_semantic_read": true
+  },
+  "author_objects": [
+    {
+      "version": "v1 main",
+      "bytes": 18617,
+      "LF": 164,
+      "sha256": "eef9e99e51837d34ed4caf1b602adce30db614d2f55f3906320ee09625deff87",
+      "git_blob": "2419f76eeb9a76803b8508585a9329e8c6928a9b",
+      "read": "fresh complete164",
+      "first_retrieval_start_utc": "2026-10-09 10:49:28 UTC"
+    },
+    {
+      "version": "v1 full source ledger",
+      "bytes": 12544,
+      "LF": 188,
+      "sha256": "fc6509ad644e2c62087eb891c04bf57f7e8922f984297e2f17db386a4899dd04",
+      "git_blob": "7b65d64036fe02855aabe8e2b3a6ed30435ed8bb",
+      "read": "fresh complete188"
+    },
+    {
+      "version": "v2 main",
+      "bytes": 18706,
+      "LF": 164,
+      "sha256": "feb4cbc5ee510e551b0721f98042ba9feb66e14268ad811cc5cb97239f3ee5ec",
+      "git_blob": "d43842809ada02736780ca11bd7bfb99a2581187",
+      "read": "fresh complete164, not diff-only",
+      "first_retrieval_start_utc": "2026-10-09 10:54:04 UTC"
+    },
+    {
+      "version": "v2 amendment ledger",
+      "bytes": 5132,
+      "LF": 90,
+      "sha256": "f45b45f4738828d3ca921ad51f30edf763585d2b0d90398909577b83f684af61",
+      "git_blob": "09a2867c5ddd1aedd193dfb8e9f8b21c88c7b597",
+      "read": "fresh complete90"
+    }
+  ],
+  "version_history": {
+    "v1_author_terminal_reported": "2026-10-09 10:49:03 UTC",
+    "v2_author_terminal_reported": "2026-10-09 10:53:49 UTC",
+    "reviewer_finding": "Unnumbered text after CQT12 must explicitly say normalized error /V <= A^2 B(delta), unnormalized error <= A^2 V B(delta).",
+    "author_resolution": "Author alone froze v2 and amendment; v1 preserved.",
+    "literal_edits": [
+      {
+        "before": "**Status:** CQT-v1 author candidate",
+        "after": "**Status:** CQT-v2 author candidate"
+      },
+      {
+        "before": "Both expected dominated-probe costs are at most A² B(delta).",
+        "after": "For either deletion, the normalized dominated-probe cost satisfies E|M_f(sigma)-M_f(tau)|²/V<=A² B(delta); the unnormalized bound is A² V B(delta)."
+      }
+    ],
+    "inverse_whole_string_matches_v1": true,
+    "displayed_equations_changed": 0,
+    "new_proof_steps_or_estimates": 0
+  },
+  "roles": {
+    "prefreeze": "NI supplied only already-published source locations and exact paid-scope intake; no CQT new proof/estimate/repair/formula before v1 freeze.",
+    "postfreeze": "One required wording/units clarification identified in this review; author froze v2. This does not add a second review vote or new proof authorship.",
+    "historical": "NI previously independently reviewed QVL; older author/reviewer roles including MPC, IFP, FWQ, NG, DO and MDS remain separate. Root sole new CQT author with old XC coauthorship. MC companion is SELF-review.",
+    "source_intake": "CRE_complete_source_scope_card prepared10:36:19 UTC is a preceding source/use intake, not CQT new-proof feedback or an additional ancestor review."
+  },
+  "binding": {
+    "commit": "faa57656eda46bc5cfb8c83dff459ec7f34f545d",
+    "root_tree": "7456916e394713f09b6c079642079dd2972162d7",
+    "research_tree": "33b236d331b29b7e715b85b1640c67fc63ac650c",
+    "unit_own_tree": "e68f0dc67660d475245d558ac39f19fe739c7787",
+    "unit_plain_tree": "6c045051e2ba54f74c920278d4e4ec84cf2fe9cd",
+    "own_work": {
+      "sha": "23e9f609cf9c28de4775358ebc95800e66fb310f",
+      "entries": 578,
+      "truncated": false
+    },
+    "plain_work": {
+      "sha": "d5bc44c12a18ae5b2559ff26ad198f2d8ddf186c",
+      "entries": 471,
+      "truncated": false
+    },
+    "method": "Actual git commit -> root -> research -> both unit -> work trees; all used published leaves independently matched by exact blob and bytes. No assertion that I rebuilt root's12611-entry full repository certificate."
+  },
+  "sources": [
+    {
+      "key": "FE",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-source-current-exhaustion.md",
+      "identity": {
+        "bytes": 17033,
+        "LF": 215,
+        "sha256": "58dd809a96a399b0f42c1581ae5a33bbbb29ddf428dbc32ada47bc0e35c550c3",
+        "git_blob": "ad7106aa37f4f4c93936551281544bfd02c55d45"
+      },
+      "current_CQT_read": "fresh complete LF1–215",
+      "retained_scope": null,
+      "actual_leaf": {
+        "mode": "100644",
+        "type": "blob",
+        "sha": "ad7106aa37f4f4c93936551281544bfd02c55d45",
+        "size": 17033
+      }
+    },
+    {
+      "key": "FER",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-fixed-source-current-exhaustion.md",
+      "identity": {
+        "bytes": 16874,
+        "LF": 139,
+        "sha256": "c578f6ea7ba6eb49937ee5b1c35568532aa22ca370e9cfe1dd2ca9a7d45c4cd8",
+        "git_blob": "785fc45babbcec0e1648d93e2621050436a40b68"
+      },
+      "current_CQT_read": "fresh complete LF1–139; existing other reviewer, not a new ancestor vote",
+      "retained_scope": null,
+      "actual_leaf": {
+        "mode": "100644",
+        "type": "blob",
+        "sha": "785fc45babbcec0e1648d93e2621050436a40b68",
+        "size": 16874
+      }
+    },
+    {
+      "key": "QVL-raw",
+      "path": null,
+      "identity": {
+        "bytes": 28743,
+        "LF": 281,
+        "sha256": "1c972294e17523b4434f1e85acb2b17b054fb0ce70b169a4e1704a48e628a51f",
+        "git_blob": "0d4265acbb711a28e9d9262d3e799448b58cf941"
+      },
+      "current_CQT_read": "fresh complete LF1–281; initial long display was truncated after its early body, LF209–281 explicitly reread separately",
+      "retained_scope": "historical complete QVL review by this reviewer; immediately preceding scope intake also complete281",
+      "actual_leaf": null
+    },
+    {
+      "key": "QVL-canonical",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/proper-q-ordinary-variance-loss-and-fresh-spin-transfer.md",
+      "identity": {
+        "bytes": 29130,
+        "LF": 283,
+        "sha256": "2691a54a647b27c509f655b0e3c7ba09ae4fd132b442549bb5582ef9a3465089",
+        "git_blob": "92af75752b294649c1f3054d5feccca2a93c0e18"
+      },
+      "current_CQT_read": "identity and actual source-tree binding; exact raw-plus-two-navigation relation retained, not a separate fresh283 read",
+      "retained_scope": "preceding scope intake read navigation and verified exact raw equivalence",
+      "actual_leaf": {
+        "mode": "100644",
+        "type": "blob",
+        "sha": "92af75752b294649c1f3054d5feccca2a93c0e18",
+        "size": 29130
+      }
+    },
+    {
+      "key": "QVLR",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-proper-q-ordinary-variance-loss-and-fresh-spin-transfer.md",
+      "identity": {
+        "bytes": 21996,
+        "LF": 124,
+        "sha256": "0e2ce64c0560205005730f9dc25a63533bbab5fcd029904ff671e49e600112f1",
+        "git_blob": "c415b983e0ea8c2d0ed2e74e1c2ab47b619851ac"
+      },
+      "current_CQT_read": "fresh complete LF1–124; my own historical review, no added vote",
+      "retained_scope": null,
+      "actual_leaf": {
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c415b983e0ea8c2d0ed2e74e1c2ab47b619851ac",
+        "size": 21996
+      }
+    },
+    {
+      "key": "OQ",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/original-query-occupation-and-polynomial-core-cost.md",
+      "identity": {
+        "bytes": 25496,
+        "LF": 192,
+        "sha256": "9635c93c3c9b855ee8ef9eb42ad56d8fd0046ffec8933602226b1cce67744d6e",
+        "git_blob": "56bf5f8c5b2856e5e1f6776a33db1997c4bbb518"
+      },
+      "current_CQT_read": "fresh selected LF1–58",
+      "retained_scope": "preceding complete source intake LF1–192",
+      "actual_leaf": {
+        "mode": "100644",
+        "type": "blob",
+        "sha": "56bf5f8c5b2856e5e1f6776a33db1997c4bbb518",
+        "size": 25496
+      }
+    },
+    {
+      "key": "OQR",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-original-query-occupation-and-polynomial-core-cost.md",
+      "identity": {
+        "bytes": 22126,
+        "LF": 165,
+        "sha256": "a190b1dfb4bcb4c0cf1f3733f400d9a9667a66a8417b8d4d6dc1b528fe0b4e5c",
+        "git_blob": "e6f700717ca7f793891cab7418c7b00c7c366310"
+      },
+      "current_CQT_read": "no new CQT full read; retained use/scope context",
+      "retained_scope": "preceding complete source intake LF1–165",
+      "actual_leaf": {
+        "mode": "100644",
+        "type": "blob",
+        "sha": "e6f700717ca7f793891cab7418c7b00c7c366310",
+        "size": 22126
+      }
+    },
+    {
+      "key": "KS",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md",
+      "identity": {
+        "bytes": 17637,
+        "LF": 146,
+        "sha256": "02442e4616a29df4418a4bb0e3f8c465c247ae44a659abf51932d4240da0e6eb",
+        "git_blob": "4a6364627a0be2342d4c55373f211c8c0470926e"
+      },
+      "current_CQT_read": "fresh selected LF1–82",
+      "retained_scope": "preceding complete source intake LF1–146; historical QVL source also full",
+      "actual_leaf": {
+        "mode": "100644",
+        "type": "blob",
+        "sha": "4a6364627a0be2342d4c55373f211c8c0470926e",
+        "size": 17637
+      }
+    },
+    {
+      "key": "CRE",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-rooted-exhaustion.md",
+      "identity": {
+        "bytes": 19603,
+        "LF": 188,
+        "sha256": "cb155da3998c6a3e50f5e17fbcbfa2f643a273e580240ce64a0e8b829ecbb8fe",
+        "git_blob": "80f1efb1dfe6736699dc7748a88baeee593bdf58"
+      },
+      "current_CQT_read": "retained complete only; no new CQT body reread",
+      "retained_scope": "preceding complete intake LF1–188",
+      "actual_leaf": {
+        "mode": "100644",
+        "type": "blob",
+        "sha": "80f1efb1dfe6736699dc7748a88baeee593bdf58",
+        "size": 19603
+      }
+    },
+    {
+      "key": "MC",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-martingale-deletion-coupling.md",
+      "identity": {
+        "bytes": 12359,
+        "LF": 199,
+        "sha256": "caeb95a92d4589422c2c8d343c19ea2552f5ae354eee7213c65a9cac2f3d52ef",
+        "git_blob": "b42f0c22c4b6c89911e4382364681171455fc7df"
+      },
+      "current_CQT_read": "fresh complete LF1–199",
+      "retained_scope": "preceding complete intake and historical QVL source full",
+      "actual_leaf": {
+        "mode": "100644",
+        "type": "blob",
+        "sha": "b42f0c22c4b6c89911e4382364681171455fc7df",
+        "size": 12359
+      }
+    },
+    {
+      "key": "MC-self-review",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-fk-deletion-transport.md",
+      "identity": {
+        "bytes": 5148,
+        "LF": 19,
+        "sha256": "fb3d8e4f421259554a2ec869d9432f0638358aff6e120a7ca7595fa81892de71",
+        "git_blob": "b504b465b02cf861b7b03446d91f15ad262c88c2"
+      },
+      "current_CQT_read": "retained complete only; explicitly SELF-review",
+      "retained_scope": "preceding complete intake LF1–19; no independent ancestor vote",
+      "actual_leaf": {
+        "mode": "100644",
+        "type": "blob",
+        "sha": "b504b465b02cf861b7b03446d91f15ad262c88c2",
+        "size": 5148
+      }
+    }
+  ],
+  "reading_totals": {
+    "author_v1_full_LF": 352,
+    "author_v2_full_LF": 254,
+    "new_full_source_LF": 958,
+    "new_explicit_selected_source_LF": 140,
+    "external_primary_fresh": 0,
+    "scope": "958=FE215+FER139+QVLraw281+QVLR124+MC199. Selected OQ1–58 and KS1–82. Other full reads retained exactly as above; no hash-only expansion of scope. OQ other displayed portions are not added to conservative selected count."
+  },
+  "primary_boundary": "FE, KS and CRE's critical-state, current-existence, diagonal-screen and infrared hypotheses are inherited at their reviewed repository theorem scope. No new official primary paper retrieval in this CQT review; no claim to review complete ADS/ADC/FSS/MMS proofs.",
+  "repository_instructions": {
+    "AGENTS_blob": "a25aef365903faa0f4faed1f8b6255385620b25d",
+    "actual_full_read": true,
+    "AGENTS2_read": false
+  },
+  "coverage": {
+    "CQT1_3": "Every source normalization, physical repeated mark, exactly two currents, zero remaining source and original V checked.",
+    "CQT4_6": "Finite QVL algebra rechecked; complete-record TV, fixed-hole bounded functional passage and scalar moment inequalities checked.",
+    "CQT7_9": "Exact conditional source overlaps; both numerator and denominator terms; uniform finite-box mark tails, no averaged FE constants.",
+    "CQT5_10": "Actual proper-Q feasibility and rooted origins; finite incident-edge count; prospective target deletion and eventual finite witness paths; whole combinatorial record only.",
+    "CQT11_12": "Same source-biased FK inheritance coupling; genuine finite-hole marginal limits; simultaneous dominated probes and countable kernels; exact complete cost versus query upper cost, corrected normalization.",
+    "CQT13_14": "Actual normalized vector coupling and L2 whole-record test; constant upper marginal yields independence; all integrability justified at fixed ell1 source.",
+    "unnumbered": "All prose, limits and boundary statements in complete164-LF v2 independently reconstructed."
+  },
+  "accepted_limits": "Fixed marks/finite source -> free outer boxes -> fixed nonzero full ell1 source -> only afterward varying source scale. Every fixed real Gaussian R>0 included. No SQ or collapse existence, no rate uniform over R, no current-conditional spin identification, no query lower bound or Binder floor.",
+  "execution": {
+    "filesystem": false,
+    "mathematical_programs": false,
+    "received_helpers": false,
+    "only_own_text_identity": true,
+    "identity_helper": {
+      "bytes": 2660,
+      "LF": 8,
+      "sha256": "be0ce49bbf7139bc88f34bbcdf547018693e8c825041d76be757ce237bf57c24",
+      "git_blob": "3c46d33c34d7fcbe28b9bd31bef6a892925989b0"
+    },
+    "other_unit_or_author_objects_modified": false,
+    "path_tree_ref_forum_mutation": false
+  },
+  "freeze_protocol": "Both complete strings are stored before creation. Create only review and this metadata as new orphan blobs; retrieve full strings, independently recompute bytes/LF/SHA256/Git blob and check equality. Actual final object identities/readback times are reported after creation, not self-hashed into this metadata.",
+  "original_goal": "OPEN"
+}

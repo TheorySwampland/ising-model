@@ -1,0 +1,90 @@
+{
+  "schema": "ising333-author-proof-amendment-v1",
+  "unit": "Ising 3.3.3",
+  "manuscript": "CQT",
+  "adoption_candidate": "CQT-v2",
+  "author": "/root",
+  "prepared_utc": "2026-10-09 10:53:37 UTC",
+  "main_filename": "complete-proper-q-critical-records-and-terminal-transport.md",
+  "amendment_filename": "source-and-freeze-v2.json",
+  "v1": {
+    "main": {
+      "blob_sha": "2419f76eeb9a76803b8508585a9329e8c6928a9b",
+      "bytes": 18617,
+      "LF": 164,
+      "sha256": "eef9e99e51837d34ed4caf1b602adce30db614d2f55f3906320ee09625deff87"
+    },
+    "full_source_ledger": {
+      "blob_sha": "7b65d64036fe02855aabe8e2b3a6ed30435ed8bb",
+      "bytes": 12544,
+      "LF": 188,
+      "sha256": "fc6509ad644e2c62087eb891c04bf57f7e8922f984297e2f17db386a4899dd04"
+    },
+    "actual_author_freeze": {
+      "main_blob": "2419f76eeb9a76803b8508585a9329e8c6928a9b",
+      "metadata_blob": "7b65d64036fe02855aabe8e2b3a6ed30435ed8bb",
+      "both_full_body_readback_equal": true,
+      "author_main_full_semantic_LF": 164,
+      "author_metadata_full_semantic_LF": 188,
+      "completed_utc": "2026-10-09 10:49:03 UTC",
+      "review_status": "pending"
+    },
+    "status": "Preserved unchanged as the historical reviewed starting object. Do not report v1 as having zero required clarifications."
+  },
+  "v2": {
+    "main": {
+      "blob_sha": "d43842809ada02736780ca11bd7bfb99a2581187",
+      "bytes": 18706,
+      "LF": 164,
+      "sha256": "feb4cbc5ee510e551b0721f98042ba9feb66e14268ad811cc5cb97239f3ee5ec"
+    },
+    "complete_actual_main_readback_equal": true,
+    "complete_actual_main_semantic_read_LF": 164,
+    "status": "Pending final complete nonauthor review of this exact v2."
+  },
+  "review_trigger": {
+    "reviewer": "/root/review_native_initial_cost (NI)",
+    "finding": "The unnumbered sentence after CQT12 should explicitly distinguish a normalized dominated-probe error from its unnormalized value.",
+    "author_decision": "Treat as one necessary wording/units clarification, preserve v1, and freeze v2 for full review. Do not disguise this as an unqualified zero-correction verdict on v1.",
+    "number_of_required_wording_clarifications": 1,
+    "displayed_equations_changed": 0,
+    "new_proof_steps_or_estimates": 0
+  },
+  "exact_literal_edits": [
+    {
+      "before": "**Status:** CQT-v1 author candidate",
+      "after": "**Status:** CQT-v2 author candidate"
+    },
+    {
+      "before": "Both expected dominated-probe costs are at most A² B(delta).",
+      "after": "For either deletion, the normalized dominated-probe cost satisfies E|M_f(sigma)-M_f(tau)|²/V<=A² B(delta); the unnormalized bound is A² V B(delta)."
+    }
+  ],
+  "whole_body_inverse_exact": true,
+  "source_and_role_inheritance": {
+    "unchanged_source_ledger_blob": "7b65d64036fe02855aabe8e2b3a6ed30435ed8bb",
+    "all_seven_source_bodies_and_guards_unchanged": true,
+    "all_1287_LF_root_source_reading_scopes_unchanged": true,
+    "role_time_boundary": "The prefreeze contribution paragraph retained in the manuscript describes the original v1 author freeze. It is not a claim that no review feedback occurred afterward. NI subsequently identified the wording/units clarification recorded here; no new mathematical proof or estimate was supplied.",
+    "author": "Root authors v1, this explicit clarification, and v2; root has no independent reviewer vote.",
+    "reviewer": "NI was unexposed to new CQT steps before v1 freeze. Its old QVL review/source investigation stays disclosed. The continued v1-to-v2 review is one complete nonauthor review, not two votes and not an added ancestor vote."
+  },
+  "accepted_normalization": "For either actual terminal deletion and |f|<=Aw, E|M_f(sigma)-M_f(tau)|²/V<=A² B(delta); equivalently the unnormalized error is at most A² V B(delta). This is already consistent with CQT11 and CQT12.",
+  "unchanged_boundaries": [
+    "Actual critical proper Q with all four physical marks and exactly two currents.",
+    "Complete marked/count/query combinatorial-record TV only; finite terminal deleted-edge set, no full ambient-mask or numerical-kernel TV claim.",
+    "Finite original source, free outer-box limit, full fixed ell1 source, only then any width limit.",
+    "Fresh spin kernel does not identify a pre-existing spin conditioned on currents.",
+    "No original-goal solution, positive Binder floor, query lower bound or scale-uniform lifetime estimate."
+  ],
+  "execution": {
+    "own_text_identity_only": true,
+    "received_helpers_run": false,
+    "mathematical_programs_run": false,
+    "old_objects_modified": false,
+    "repo_path_tree_ref_or_forum_mutations_by_this_amendment": false
+  },
+  "review_request": "Read all164 LF of actual v2, this entire amendment, retained unchanged188-LF source ledger and required old sources. Verify the two literal edits/inverse and retain the one-wording-clarification history in a single complete review. Bind v2 for the final adoption verdict; no preassigned PASS.",
+  "original_goal": "OPEN",
+  "actual_amendment_readback_event": "Recorded externally after this object's creation and complete identity readback; no circular self hash."
+}

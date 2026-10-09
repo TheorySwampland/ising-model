@@ -144,6 +144,12 @@ foundation_audit 作者、transport_review 完整非作者审稿，CK1–18 PASS
 
 CP/KR/CO 作者分别为 new_unit_intake / transport_review / foundation_audit，完整非作者审稿分别为 foundation_audit / new_unit_intake / transport_review，均 PASS、零必改。八冻结包194件、六规范正文保持原字节；[报告](continuation-core-occupation-2026-10-09.md)、[采用审计](../input/core-occupation-source-audit.md)、[清单](../input/core-occupation-source-manifest.json)、[来源包](../input/core-occupation/README.md)和[Gaussian 实际成功回执](../input/core-occupation/gaussian-interface-publication-receipt.json)列明全部范围。P32 guarded fixed-R KL 可积性已经付清，但其所需率与本批无权逆折扣仍未付；原全实唯一非高斯共形极限仍 OPEN。
 
+## 第122批：完整 proper-Q 临界记录与实际终端传递
+
+[本批报告](continuation-complete-proper-q-critical-records-2026-10-09.md) 采用 [CQT-v2](../work/complete-proper-q-critical-records-and-terminal-transport.md) 和 [完整非作者审查](../work/review-complete-proper-q-critical-records-and-terminal-transport.md)。每个固定非零非负 ell1 源下，完整 marked integer-record TV 与变化删域函数通过使 QVL 分量等式成立于真实无限临界法则；原 proper-Q nominal NS 有真实有限终点，并保留四物理标、两色 parity 与有限删边列。
+
+共同 fresh-spin 核给完整分量／真实 query 图的原方差归一化 cost，以及有限探针向量和 L² 完整记录测试。原 current-selected spin 条件律、随 R 一致的寿命／外盒速率、query-loss 下界和 Binder 正幅度均未由此给出。root 唯一新作者，NI 完整非作者审查 v2 PASS；v1 一项必要量纲文字澄清已解决，剩余必改0，新审查1、祖先票0。FE／CRE／KS／QVL／OQ／MC 已付范围保留，原目标 **OPEN**。[第121批实际回执](../input/publication-batch121.json) 与 [实际 Forum 记录](../input/forum/batch121-comment-6079413880.json) 按事件顺序接入。 后冻[来源补记](../input/complete-proper-q-critical-records/postfreeze-terminal-source-scope.md)保留IH有限stop与B39 QST重合计一次、SFC固定Schwartz尾已付。
+
 ## 第121批：缺陷下的真实微观记录与应力边界
 
 [本批报告](continuation-microscopic-record-defects-2026-10-09.md) 接入 [MDS](../work/microscopic-record-defects-and-stress-boundary.md) 与 [完整非作者审查](../work/review-microscopic-record-defects-and-stress-boundary.md)：原自由律的联合场＋有限物理自旋记录代价包含不可省略的交叉项；同 M0 与原纯幂假设下，固定物理距离处的有限 D_x/R_ij 插入对曲线量级向下缺陷稳定。
