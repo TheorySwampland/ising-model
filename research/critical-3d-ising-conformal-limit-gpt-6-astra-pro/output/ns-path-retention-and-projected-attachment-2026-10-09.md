@@ -238,3 +238,89 @@ AGG 对真实第一色全部计数的精确汇总保留正确 heavy 总电流律
 先重新只读当前远端 main，核对本 unit 及其他 unit 的新变动。离线前本地报告和回执不包含此后通过 GitHub 保存的接续字段，不得直接覆盖当前远端。只有重新核实 P52 四件作者稿及准备记录仍存在且符合精确身份，才继续缺少的本人阅读、最终审稿保存／回读／冻结、结构核验及自然研究批次提交；不假定任何未发布字节仍可读取。
 
 本次只补充现有报告与机器回执，不改数学原稿、旧审稿、注册表、依赖关系或文件清单。原 uv 检查仍是其注明时间的 P51 检查；环境离线期间没有声称重新运行本地 checker 或零差异打包。新接续提交自身的完整正文、blob和整棵父子树将在实际更新后另行核验，不预填未来结果。原始 O1–O5 全部开放。
+
+## 8. P53：有界初始扇区的原始 crossing 信息费用（新审已完成）
+
+本节是在第7节实际检查点之后形成的新记录。P53 的一个完整作者目标（含来源账，共360 LF）已经取得新的完整非作者审稿：**36个分析组全部 PASS，无必改项或未决稿内数学问题**。Root 已全文阅读作者稿及320、1208、158 LF三件冻结审阅记录，并在2026-10-09 15:27:17 UTC接受其下述限定数学范围。作者不提供独立票；他 unit 的旧审稿也不计作本次新票。
+
+完整作者原文仍保存在本报告 JSON 的第7节原始档案中；本次新增三件审阅全文、逐件字节身份、root 实际阅读范围和来源比较。冻结稿中的历史“待审”“仅缓存”措辞保留，其后发生的审阅和传输由后来的记录说明。**P52 的未保存终审仍未完成，不能从 P53 的通过推得 P52 通过。**
+
+执行环境仍离线，本批只更新原有这两件 output 文件。计划、文件集合和生成索引的正式整合仍等待 ENTRY.md 所要求的实际文件物化与维护检查；这里没有把远端树清单当作该检查，也没有声称运行了本地数学程序。
+
+### 8.1 已证明的原始测度比较
+
+模型、源和归一化保持原样：临界自由、零场、最近邻三维 Ising；完整 Gaussian 权重 \(w_R(z)=e^{-|z|^2/(2R^2)}\)，\(V_R=E M_R^2\)，\(\delta_R=(3V_R^2-E M_R^4)/(2V_R^2)\)。四个物理标记仍按原来的两个独立有序对先验取样，重复标记保留。初始有限源测度是 \(\Gamma_R=\xi_R P_{U,R}\)，总质量 \(3-2\delta_R\)，没有重新归一化成概率。
+
+对实际初始事件 \(A\)，若其上 \(\xi_R\le K_A<\infty\)，记
+\[
+ e_A=E_{P_{U,R}}[(\xi_R-1)1_A].
+\]
+使用旧 CR 的同一观察规则：先判 crossing（包括初始和到达终止时），再判原终止，随后在下一次回答前判 prospective covariance guard；造成 crossing 的回答及 overshoot 都保留。若 crossing 的实际第一源质量为 \(n_A\)，则
+\[
+ n_A\ge e_A-\Lambda\delta_R
+       \left(1+\frac1{1-\rho}\right).
+\]
+只要 \(n_A>0\)，其初始标记熵由 \(K_A/n_A\) 控制。减去的只是有限的初始熵；历史条件熵可以为无穷，证明没有作无穷减无穷。
+
+在同一原始 \(P\)、同一完整记录上，实际 predictable Bernoulli KL 费用满足
+\[
+ \mathcal C_A^\nu
+ =E_P\!\left[1_A\sum_{k<\nu}R_{1,k}
+              d_{\rm Ber}(\widehat p_k\Vert p_k)\right]
+ \ge n_A\log(\Lambda/K_A)-\Gamma_R(A)\log2.
+\]
+cross/failure 分解只付有限的二元标记熵，零质量分支不归一化。此式没有把另一个 current 实验的费用代入原始费用。
+
+### 8.2 同一个 SIE 尺度集上的具体后果
+
+沿用 SD/SIE 已建立的同一个实际尺度集 \(\mathscr E=\mathcal E_{1/2}\)，其下对数密度至少 \(1/5\)。SIE 的固定宏观初始事件
+\[
+ A_R=\Omega_R\cap\{\xi_R-1\ge d/2\}
+\]
+满足 \(\xi_R\le K_\xi\) 及 \(e_{A_R}\ge d/2\)，其中 \(d,K_\xi\) 固定。于是旧参数 \(\Lambda_R=\delta_R^{-\theta}\)、\(0<\theta<1\)，在该尺度集上的充分小正缺陷处给出
+\[
+ n_{A_R}\ge d/4,\qquad
+ \mathcal C_{A_R}^\nu
+ \ge\theta n_{A_R}\log(1/\delta_R)-3\log(2K_\xi).
+\]
+这是一个有明确尺度域的原始信息费用下界，并未证明该尺度集内存在缺陷趋零序列。
+
+另一个实际初始比较使用已有 GN9 的全实数结论
+\[
+ q_*(R)=\lambda_R^2/V_R\le8\delta_R,\qquad
+ \lambda_R=\sum_z w_R(z)G(z).
+\]
+由 MMS 及完整 Gaussian 求和，在固定宏观间距 \(|x-y|_\infty>\vartheta R\) 上，
+\[
+ G(x-y)\le C_\vartheta q_*(R)\le C_\vartheta\delta_R.
+\]
+因此对旧 FD 的每个固定允许指数
+\(\gamma=\alpha+\theta/2<1\)，充分小缺陷时都满足其严格初始标记测试
+\(G(x-y)<\delta_R^\gamma\)。后续 prefix source 测试仍须按其自身证明处理，初始比较不代替后续测试。
+
+### 8.3 归属与后来只读核对
+
+本批不把已有机制重新申报为本 unit 独有贡献。来源、假设和证明决定采用范围：
+
+| 已有成果 | 实际作用与范围 |
+|---|---|
+| SD / SIE | 同一严格记录尺度集、宏观初始事件和有界正 excess；来源事件未改名为 crossing 质量。 |
+| GN9 / MMS | 原始完整 Gaussian 的 \(q_*\le8\delta\) 与宏观两点控制所需比较。GN9 不是 P53 的新机制。 |
+| CR / IH / UF / KS | 原始 proper stopped density、原始 crossing/guard、正常终止及 entropy chain；保留各自临界极限与来源范围。 |
+| SUI（3.3.3，已发表） | 同一 \(\mathcal E_{1/2}\) 上整个初始先验的每个固定 \(1<p<6/5\) 矩界，是已有的更强全先验初始控制替代。P53 不声称首次或唯一去掉 H 型初始假设。 |
+| SNC-v2（3.3.3，后来只读核对） | 已给有界初始扇区的原始 late bounded-response/LH 下界；其 SNC14 明确保留 FD 高 \(G_0\) 标记丢弃项。与本稿初始界的组合属于后续单独工作。 |
+
+Root 在发布前全文读了 SUI 252 LF及其107 LF审稿、SNC-v2 177 LF及其79 LF审稿。SUI 的两行发布 wrapper 剥离后与其审稿所绑定的250 LF冻结作者稿逐字同身份。另直接读了 ADC v4 Appendix A.3 的轴向谱表示及其所展示的有限管证明，只取单点 transverse test。新读来源用于明确归属和后续接口，没有改写 P53 冻结稿或把这些旧审稿增加为 P53 的独立票。
+
+- [SUI 主稿及明确的尺度、矩范围](https://github.com/ACACIA0047/ising-model/blob/1c3a6cbe255be6c3823fcbd6295b958ee398ffc3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/initial-gaussian-likelihood-moments-on-positive-density-scales.md)
+- [SNC-v2 及其原始有界响应接口](https://github.com/ACACIA0047/ising-model/blob/2468e9062e999a97f9db1f9009a05db08338ca61/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/selected-initial-excess-and-original-late-cost.md)
+- [ADC v4 的所用原始输入](https://arxiv.org/html/1912.07973v4)
+- [DCT v3 的临界有限集输入](https://arxiv.org/pdf/1502.03050v3)
+
+### 8.4 剩余原始缺口与本次保存范围
+
+正的下对数密度不保证任意实际缺陷趋零序列进入 \(\mathscr E\)。本批也没有付掉原始晚期 KL、完整 bounded-response、物理 projected density excess 或 source-bearing exterior 费用；它更没有构造固定纯幂、全部实数网格的唯一非高斯共形场。**O1、O2、O3、O4、O5 全部保持 OPEN。**
+
+原始 NS stopped capture/source-response 继续作为唯一主路，固定 \(L\)、不变参照的原平面 fine-count KL 继续作为唯一不同 challenger。P54 的尺度转移和 P55 的有限查询费用在各自新审通过前均不在本节提前采用。
+
+此前实际检查点已发布为 [13f43115](https://github.com/ACACIA0047/ising-model/commit/13f43115dbbd07afcdcc68eaa1a04f1192674067)，其两件全文、blob及完整父子树于15:05:24 UTC核准。该真实回执已经纳入本次 JSON。当前预发布只读核对以c1ecca5b为父状态：本 unit 的1435件正式文件仍与该检查点相同，之后472项 peer 叶变化保持在新父树中。此次拟写范围仍恰为本 output 的 MD/JSON 两件；新提交的实际回读结果只在操作发生并核验后记录。

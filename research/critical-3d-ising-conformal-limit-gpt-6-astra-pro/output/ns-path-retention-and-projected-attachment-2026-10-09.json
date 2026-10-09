@@ -859,5 +859,668 @@
     },
     "P52_claims_adopted": false,
     "P53_claims_adopted": false
+  },
+  "p53_reviewed_research_delivery": {
+    "unit": "Ising 3.3.1",
+    "batch": "P53",
+    "status": "COMPLETE_NEW_NONAUTHOR_REVIEW_PASS_AND_ROOT_SCOPE_ACCEPTANCE;_CANONICAL_REGISTRY_INTEGRATION_PENDING",
+    "recorded_utc": "2026-10-09 15:32:43 UTC",
+    "relation_to_historical_section_7": "The prior author-stage pending record remains unchanged. This later record supplies the completed P53 review and root assessment; it does not backdate them or complete P52.",
+    "previous_actual_publication": {
+      "commit": "13f43115dbbd07afcdcc68eaa1a04f1192674067",
+      "commit_time_utc": "2026-10-09T15:04:39Z",
+      "parent": "2b1af5fde9312997a3d5032061f80518014943d8",
+      "tree": "457095dc4e95f4fe3c39589c79903639157e63c0",
+      "own_tree": "4676fb34f494e59bc48e1231ce13d7478425b1ac",
+      "changed_files": [
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-path-retention-and-projected-attachment-2026-10-09.json",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-path-retention-and-projected-attachment-2026-10-09.md"
+      ],
+      "changed_file_count": 2,
+      "new_files": 0,
+      "deletions": 0,
+      "outside_unit_changes": 0,
+      "necessary_changed_trees": [
+        "research",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output"
+      ],
+      "complete_parent_entries": 15479,
+      "complete_child_entries": 15479,
+      "canonical_files": 1435,
+      "other_1433_own_leaf_identities_unchanged": true,
+      "peer_leaf_changes_since_P51_receipt_preserved": 41,
+      "whole_body_blob_readbacks": [
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-path-retention-and-projected-attachment-2026-10-09.json",
+          "bytes": 71659,
+          "LF": 863,
+          "CR_bytes": 0,
+          "sha256": "882dba7fb7508b875942be1c49278e6f58316d407d68d41c83326e3807e8e4b9",
+          "git_blob_sha1": "d115b3b53a3fbcf1bb357ae5fdf157dc79172230",
+          "whole_UTF8_equal": true,
+          "blob_equal": true
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-path-retention-and-projected-attachment-2026-10-09.md",
+          "bytes": 18603,
+          "LF": 240,
+          "CR_bytes": 0,
+          "sha256": "079024e1ff5137aefb5bd18d48417db47bbedd495ab01960ec8dd35e5c777d00",
+          "git_blob_sha1": "304b78b642ac6de2ce577021e77bfc6186b7f1d4",
+          "whole_UTF8_equal": true,
+          "blob_equal": true
+        }
+      ],
+      "ref_update": {
+        "expected_sha": "2b1af5fde9312997a3d5032061f80518014943d8",
+        "force": false,
+        "success": true,
+        "attempts": 1
+      },
+      "local_checker_run": false,
+      "local_zero_repack_performed": false,
+      "local_limitation": "Execution environment remains offline; remote whole-unit identities verified directly against complete parent and exact replacement payloads.",
+      "verified_utc": "2026-10-09 15:05:24 UTC"
+    },
+    "parent_readonly_audit": {
+      "head": "c1ecca5bb95e9095b6492eb96020f989ca8e3f83",
+      "tree": "2724b9a95a7d974824f96b35d153511cee882c05",
+      "own_tree": "4676fb34f494e59bc48e1231ce13d7478425b1ac",
+      "whole_tree_entries": 16009,
+      "canonical_files": 1435,
+      "baseline": "13f43115dbbd07afcdcc68eaa1a04f1192674067",
+      "own_leaf_changes": 0,
+      "peer_leaf_changes": 472,
+      "root_AGENTS_blob": "a25aef365903faa0f4faed1f8b6255385620b25d",
+      "root_AGENTS2_body_read": false,
+      "unit_count": 13,
+      "method": "Complete immutable tree reconstructed by full reads of changed branches and same-SHA/type/mode reuse of every unchanged cached branch."
+    },
+    "author_target": {
+      "logical_artifact": "p53-selected-initial-crossing-unreviewed-draft.md",
+      "identity": {
+        "bytes": 25099,
+        "LF": 360,
+        "CR_bytes": 0,
+        "sha256": "e29adeede8101d6e13d760b5b7e6715191fb98d0e713db721ca33a2f1e757309",
+        "git_blob_sha1": "ece6c0daaefea9a6fe8baeb1cc433bf931bf21fd"
+      },
+      "complete_raw_text_location": "post_receipt_continuation.P53_source_side_exploration.preserved_author_draft.raw_text",
+      "raw_text_in_this_same_JSON_verified_exact": true,
+      "subject_count": 1,
+      "inline_source_record_included": true
+    },
+    "frozen_review_archives": [
+      {
+        "logical_artifact": "p53-nonauthor-review.md",
+        "identity": {
+          "bytes": 26386,
+          "LF": 320,
+          "CR_bytes": 0,
+          "sha256": "975596e1b50d3579665e31e5a26eae39ed548e1f1f098120ee915c12f46bee8e",
+          "git_blob_sha1": "90e2f0ea3704560ba6e418e72b9ee47ef0c1dbe0"
+        },
+        "raw_text": "# P53 independent review: selected original initial crossing\n\n**Unit:** Ising 3.3.1.  \n**Reviewer:** /root/p42_nonauthor_review.  \n**Verdict:** PASS within the exact single-target scope below.  \n**Required mathematical changes:** none.  \n**Open mathematical blockers to this target:** none identified.  \n**Independent analytic groups:** 36.\n\nThis is a new complete nonauthor review of one frozen manuscript, including its embedded source record. Root and the P53 author A are mathematical authors; their checks are not independent votes. I supplied neither candidate mathematics nor a mathematical repair. No old review vote is reused, and P52's unsaved, unfrozen final-review attempt is not a vote in this review.\n\nThe manuscript proves an original-law initial-sector crossing and information lower bound on SIE's actual selected scales, and a full-space Gaussian comparison that supplies the original strict target-mark test. It does not pay the late original information cost or close any of O1–O5. The verdict does not assert that an arbitrary small-deficit sequence intersects the selected scale set.\n\n## 1. Exact subject and preservation boundary\n\nThere is exactly **one** subject; its source record is part of that subject. There is no separately saved P53 author ledger and no second or fourth target.\n\n- Repository: `ACACIA0047/ising-model`.\n- Intended repository path: `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/p53-selected-initial-crossing-unreviewed-draft.md`.\n- Immutable Git blob: `ece6c0daaefea9a6fe8baeb1cc433bf931bf21fd`.\n- UTF-8 bytes: 25,099; raw LF: 360; CR bytes: 0.\n- SHA256: `e29adeede8101d6e13d760b5b7e6715191fb98d0e713db721ca33a2f1e757309`.\n- Personal complete fresh reading: LF 1–180 and 181–360, including the entire source record at LF 323–360. The displays were complete and untruncated.\n- Personal final immutable re-fetch at 2026-10-09 15:09:48 UTC returned the identical complete raw string and all the same identity fields.\n\nThe full mathematical review is independent of identity calculations. Pure JavaScript UTF-8, SHA256, Git-blob SHA1 and exact-string comparisons verified bytes and provenance only. They were not a mathematical proof checker, enumeration or simulation.\n\nAt reviewer-text freeze this delivery exists as complete raw strings and a parsed JSON object in `functions.store`. No local file save or recovery is asserted; the workspace service remains offline. This reviewer has not created a review blob/tree, committed, or updated a ref. The author-stage and historical status sentences in the subject remain unchanged. Later transport or adoption needs its own factual record.\n\nRoot reported checkpoint `13f43115dbbd07afcdcc68eaa1a04f1192674067` and preservation of the complete P53 source inside a P51 output record. That report is not my fresh head/tree audit and does not change the single immutable subject of this review.\n\n## 2. Principal conclusions checked\n\nWrite \\(A=A_R\\) for SIE's actual bounded initial sector, \\(K=K_\\xi\\), and \\(\\mathcal C_A^\\nu\\) for the original predictable first-source KL fee. The same original finite measure \\(N_1\\), mark probability \\(P_U\\), observation \\(\\nu_{\\Lambda,\\rho}\\), and old CR14 mass \\(n_A=N_1^\\nu(C,A)\\) occur throughout. The manuscript proves\n\n\\[\nn_A\\ge e_A-\\Lambda\\delta_R\\left(1+\\frac{1}{1-\\rho}\\right),\n\\qquad\nI_A^C\\ge\\log(\\Lambda/K)\\quad(n_A>0),\n\\]\n\\[\n\\mathcal C_A^\\nu\\ge n_A\\log(\\Lambda/K)-\\Gamma_R(A)\\log2.\n\\]\n\nThe bounded initial density on \\(A\\) pays the initial relative entropy directly. The overshooting terminal density is not bounded in a higher norm. With SIE's \\(e_{A_R}\\ge d/2\\), fixed \\(0<\\theta<1\\) and \\(\\Lambda_R=\\delta_R^{-\\theta}\\), the retained mass is at least \\(d/4\\) at sufficiently small positive deficits on selected scales, and the original predictable fee has the stated logarithmic lower bound.\n\nThe separate original Gaussian calculation proves, for every real \\(R>0\\),\n\n\\[\nq_*(R)=\\frac{\\lambda_R^2}{V_R}\\le 8\\delta_R.\n\\]\n\nFor fixed separation \\(\\vartheta\\) and \\(R\\ge 6/\\vartheta\\), the integer-safe MMS comparison then gives \\(G(x-y)\\le C_\\vartheta\\delta_R\\) when \\(|x-y|_\\infty>\\vartheta R\\). This yields the strict original \\(G_0(x,y)<\\delta_R^\\gamma\\) test for every unchanged FD exponent \\(\\gamma=\\alpha+\\theta/2<1\\), at sufficiently small positive deficit. It concerns the initial marks; the later retained-prefix source tests are not automatically satisfied.\n\n## A. Original source law, crossing and entropy\n\n### P53-NR01 — Original finite and probability measures\n\nTarget scope: 1–42; equation (1).\n\nP_U is the normalized product of the two original ordered Gaussian pair laws. Gamma=xi P_U has total mass c=3−2 delta, without division by c. GKS gives xi≥1 and the pairing bound gives c≤3. Physical repeated labels remain in all sums; only spin/current source sets use symmetric difference.\n\n### P53-NR02 — Proper stopped source density\n\nTarget scope: 29–53; equation (2).\n\nThe first-source law is a finite measure whose fixed-mark conditional probability has density R_1/xi. The IH/KS integrable terminal density, rather than a nonnegative local-martingale assertion, justifies restriction to nu and the unchanged initial marginal Gamma.\n\n### P53-NR03 — The actual CR observation\n\nTarget scope: 44–53.\n\nThe priority C, old F, prospective B, next actual answer is exactly CR's rule. It is predictable where required, keeps a crossing at time zero or T and the last overshooting answer, and does not observe the target-separating answer. Equality R_1=Lambda or kappa_next=rho is not a stop by the corresponding strict test.\n\n### P53-NR04 — Normal completion supplies initial excess mass\n\nTarget scope: 55–74; equation (3).\n\nThe proper UF normal-completion restriction is zP, z=1_{E^c} kappa_tau∈[0,1]. Its initial projection yields N_1(E,A)=E[(xi−f_0)1_A]≥e_A. This identity is finite-measure algebra and uses neither normalization by N_1(E) nor the later UF small-deficit entropy bound.\n\n### P53-NR05 — Entire guard mass is paid\n\nTarget scope: 76–81.\n\nThe full original continuation implies kappa_tau≤kappa_{nu+1}<rho on the already determined guard. Thus P(B)≤ell/(1−rho). Because C had priority, R_{1,nu}≤Lambda on B, so its entire first-source mass is at most Lambda ell/(1−rho). The future is used only for this probability comparison.\n\n### P53-NR06 — The retained quantity is exactly old n_A\n\nTarget scope: 82–91; equation (4).\n\nOn E outside C and B, nu=T and the terminal density is ≤Lambda. Decomposing N_1(E,A), and bounding the C and B pieces by their full restricted masses, gives n_A≥e_A−Lambda P(E,A)−Lambda ell/(1−rho). P(E,A)≤ell≤delta gives the second inequality. No new conditioned experiment replaces CR14.\n\n### P53-NR07 — Finite initial crossing entropy\n\nTarget scope: 93–112; equation (5).\n\nFor n_A>0, restriction and projection give g_A^C≤1_A xi/n_A≤K_A/n_A and n_A≤Gamma(A)≤K_A. Integrating the pointwise logarithmic bound gives D((Q_A^C)_U||P_U)≤log(K_A/n_A). The negative part of g log g is integrable. No terminal or overshoot L^p moment is used.\n\n### P53-NR08 — Joint crossing entropy\n\nTarget scope: 114–118.\n\nThe genuine joint density R_{1,nu}/n_A is greater than Lambda/n_A on the observed crossing event. Equivalently P^nu(C,A)≤n_A/Lambda. The entropy of this event supplies D(Q_A^C||P^nu)≥log(Lambda/n_A), including an infinite joint-entropy branch.\n\n### P53-NR09 — Conditional-history reference and subtraction\n\nTarget scope: 119–127; equation (6).\n\nDisintegration is against the original unconditioned K^{u,nu}; subtracting only the finite initial entropy in (5) gives I_A^C≥log(Lambda/K_A). The argument does not compare conditionals formed from different success events or reverse data processing.\n\n### P53-NR10 — Exact original predictable KL fee\n\nTarget scope: 129–141; equation (7).\n\nThe proper conditional density R_1/xi, followed by the original initial mixing xi P_U, gives precisely E_P 1_A sum_{k<nu} R_{1,k} d_Ber(phat_{1,k}||p_{1,k}). The second-colour and integer-count conditional kernels are common to the two laws, and deterministic decisions add no kernel KL. Finite padded chains and increasing entropy sigma-fields give the full extended identity without a finite mean lifetime.\n\n### P53-NR11 — Binary crossing/failure split\n\nTarget scope: 143–155; equation (8).\n\nAt fixed marks, split the same first-source conditional probability into C and its complement. The integrated binary entropy H_A lies in [0,Gamma(A) log 2], and the failure information is nonnegative. This proves C_A^nu≥n_A log(Lambda/K_A)−Gamma(A) log 2. The failure includes the guard and is not assigned UF's smaller normal-completion entropy.\n\n### P53-NR12 — Null and infinite branches\n\nTarget scope: 95–157; 289–308.\n\nA zero crossing mass does not define Q_A^C or I_A^C; zero failure mass omits its normalized term. Nonnegative extended history costs and finite initial/binary entropies avoid infinity minus infinity. Initial crossings cause no difficulty: when they can lie in A, log(Lambda/K_A) is not forced positive.\n\n## B. The actual selected initial sector and its source chain\n\n### P53-NR13 — SIE is an actual-model input\n\nTarget scope: 159–192; equations (9)–(10).\n\nThe fully read pinned SIE body supplies the same free critical state, original full Gaussian normalizer, ordered P_U and finite Gamma, with fixed u, vartheta, d, K_xi and R_0 on a deterministic set of lower logarithmic density at least 1/5. It supplies a sector of the actual mark space, rather than a hypothetical bounded density or a distinct-label replacement law.\n\n### P53-NR14 — Static kernel estimates in the SIE source\n\nTarget scope: 194–214; SIE preliminary proof.\n\nThe MMS axis bounds and shell counting control translated cubes and cubic susceptibility growth; Gaussian convolution comparisons give Xi(R) comparable to chi_R, V_R comparable to R^3 Xi(R), a marginal bound, and a fixed-ratio variance lower comparison. The required integer cutoffs and small-radius constants are retained. These are static statements and do not call a dynamical theorem.\n\n### P53-NR15 — Unconditional translated-probe variance gap\n\nTarget scope: 194–212; SIE probe proof; FVR unconditional scope.\n\nThe relative-IR theorem makes an averaged translated narrow-Gaussian covariance small. The exact Gaussian weight domination and the entrywise nonnegative pair-product covariance tensor compare Var(X_0 X_h) with Var(M_{w_R}^2); GKS bounds the mixed square from below. This yields a positive c_R−1 gap, not a positive Binder-deficit lower floor. The non-Gaussian anchor required later in FVR is not imported.\n\n### P53-NR16 — Positive excess survives Gaussian truncation\n\nTarget scope: 194–214; SIE fixed-core truncation.\n\nThe fixed Gaussian tail domination, variance estimate and fourth-moment bound control the difference of quadratic-product variances. The comparison uses the nonnegative covariance tensor and keeps the original V_R^2 normalization. Choosing a fixed tail cutoff before the smaller fixed core scale preserves a positive excess on four marks in that core.\n\n### P53-NR17 — Exact scalar Gaussian doubling\n\nTarget scope: 199–203; SD scalar SD9–20.\n\nHerglotz positivity and the Poisson formula give Xi(2r)≤8 Xi(r) in dimension three; termwise positivity gives Xi(2r)≥Xi(r). This requires no summability of G and no transfer from the heat-bath or quantum parts of SD.\n\n### P53-NR18 — Critical finite-set shell lower bound\n\nTarget scope: 204–209; RS11–12.\n\nThe directly checked Duminil-Copin–Tassion finite-set criterion has the finite free correlation in phi. At beta_c it is at least one. For a cubic set, at most six exiting edges per boundary vertex and finite-free GKS comparison give shell mass at least 1/(6 tanh beta_c), hence chi_floor(r)≥c r. A susceptibility exponent or periodic-box replacement is unnecessary.\n\n### P53-NR19 — Selected real scales and density\n\nTarget scope: 199–203; SD strict-record argument.\n\nWriting s_j=log_2 Xi(2^j), the inequalities 0≤s_{j+1}−s_j≤3 and s_j≥j+O(1) make strict records of s_j−j/2 have lower density at least 1/5. Their half-open dyadic intervals give the stated real-scale set and Xi(t)/Xi(R)≤2 sqrt(t/R) for all 1≤t≤R. No bounded gap between records is inferred.\n\n### P53-NR20 — Selected scales give a macroscopic axis lower comparison\n\nTarget scope: 167–175; SIE selected-scale separation proof.\n\nThe selected ratio first makes a fixed inner susceptibility a strict fraction of the outer one. Bounding the exterior by an axis correlation, then using MMS and the fixed small core, gives the lower comparison needed for every pair in that core. Integer floors and the order of choosing the fixed geometric constants are sufficient.\n\n### P53-NR21 — All physical near-pair costs are included\n\nTarget scope: 214; SIE all-pairing near-pair removal.\n\nLebowitz bounds Gamma by the three physical pairing measures. Within a given pairing the near-pair cost is controlled by the susceptibility ratio; for cross-pairs the marginal estimate gives the volume-ratio cost. Summing all six physical pairs under all three pairings bounds the loss before choosing vartheta. This pays collisions under the original measure.\n\n### P53-NR22 — Uniform bounded xi on Omega\n\nTarget scope: 167–178; SIE bounded-ratio sector.\n\nThe MMS upper estimate at the fixed separation and the selected-scale lower estimate for pairs in the fixed core make each of the three pairing ratios uniformly bounded on Omega. Thus the same actual xi is between 1 and a fixed K_xi; no uniform bound outside Omega is asserted.\n\n### P53-NR23 — Retained excess on A_R\n\nTarget scope: 180–192; equation (10).\n\nDeleting from Omega the part with xi−1<d/2 costs at most d/2 because P_U is a probability. Therefore e_A≥d/2, P_U(A)≥d/(2 K_xi), and 1+d/2≤xi≤K_xi on A. The stronger retained excess, rather than a weaker product of two lower bounds, is what enters the original crossing mass inequality.\n\n## C. Full-space Gaussian mark comparison\n\n### P53-NR24 — Original component one-visit identity\n\nTarget scope: 220–232; GN6–9.\n\nThe switching identity G(a−b) P^{a triangle b,0}(z in K)=G(a−z)G(b−z) uses the original complete generating component. Mixing its two ordered generating marks gives mu_R(z in K)=F_R(z)^2/V_R, including physical collisions and empty symmetric-difference sources. Combining with the independent original target marginal gives the displayed cubic sum for q_0.\n\n### P53-NR25 — The original hit probability is bounded by delta\n\nTarget scope: 226–232; SP8.\n\nThe SP complete-component deletion identity is in the original generating law. Zero extension after deleting K removes every covariance with a target endpoint in K, and GKS makes the other covariance loss nonnegative. Hence P_R(x in K)=q_0≤delta. This is not an inequality for a replacement current experiment.\n\n### P53-NR26 — Both Gaussian convolution inequalities\n\nTarget scope: 233–235.\n\nThe positive spectral measure of G and the nonnegative Fourier transform of the lattice Gaussian imply F_R(z)≤lambda_R, without requiring G to be summable. Pairing v and −v in sum_v w_R(z−v)G(v) gives F_R(z)≥w_R(z)lambda_R. Consequently V_R≤lambda_R W_R.\n\n### P53-NR27 — Poisson ratio and q_*≤8 delta\n\nTarget scope: 236–248; equation (11).\n\nSubstituting the lower convolution bound into q_0/q_* yields at least lambda sum w^4/V, then sum w^4/W. Since w_R^4=w_{R/2}, the three-dimensional Poisson formula gives Z(R/2)/Z(R)≥1/8 for every real R>0. This proves q_*≤8 delta, and q_*>0 excludes a zero deficit at a finite scale.\n\n### P53-NR28 — Integer-safe MMS lower estimate for lambda\n\nTarget scope: 250–260.\n\nFor R≥6/vartheta, k=floor(vartheta R)≥3 and ≥vartheta R/2, and m=floor(k/3). On Q_m, |z|_1≤k and w_R(z)≥exp(−3/2). MMS therefore gives lambda≥c k^3 q(k); the site-count lower bound remains valid at the stated smallest integer k.\n\n### P53-NR29 — Macroscopic two-point upper estimate\n\nTarget scope: 261–271; equation (12).\n\nIf |x−y|_infty>vartheta R, MMS and integer monotonicity give G(x−y)≤q(k). Combining the previous bound with W_R≤C R^3 and V_R≤lambda_R W_R gives lambda_R/R^3≤C q_*, in the required direction. Thus G(x−y)≤C_vartheta delta. This is exclusively a full-space statement.\n\n### P53-NR30 — The full original FD mark exponent\n\nTarget scope: 273–285; equation (13).\n\nThe unchanged FD parameters give gamma=alpha+theta/2 strictly between zero and one. On A_R the actual target separation permits (12); C_vartheta delta^(1−gamma)<1 then gives the strict G_0<delta^gamma test. No alpha, theta, rho, source threshold or observation rule is altered. Later prefix source tests remain separate.\n\n## D. Quantifiers, passage and remaining scope\n\n### P53-NR31 — Quantified selected-scale crossing and information\n\nTarget scope: 287–308; equation (14).\n\nUsing Lambda=delta^(−theta) in the original inequalities yields the three lines of (14), and n_A≥d/4 for sufficiently small positive deficits on selected scales. SIE's positive excess ensures delta<1 there, and (11) ensures delta>0, so Lambda>1. The final constant follows from n_A≤Gamma(A)≤3 and K_xi≥2; it does not reverse an estimate involving n_A.\n\n### P53-NR32 — The prescribed critical free state\n\nTarget scope: 204–214; 311.\n\nThe official MMS and relative-IR hypotheses include nearest-neighbour Ising in d=3. Commuting increasing free-box limits with beta increasing to beta_c is justified for the finite spin correlations by finite-volume continuity and GKS. No different critical Gibbs state and no MMS estimate on a random deleted domain is inserted.\n\n### P53-NR33 — Critical currents and all Gaussian sums\n\nTarget scope: 29–53; 248; 311–313.\n\nThe freshly read IH/KS/UF/GN/SP interfaces supply proper fixed-source critical stopped laws and complete-component identities. At each fixed real R, bounded spins and the Gaussian l1 norm justify degree-four finite-source truncations by dominated convergence; nonnegative mark/current and query sums use Tonelli. Thresholds are defined on the already constructed critical law, not passed through a weak limit.\n\n### P53-NR34 — Precisely the initial IP-H use is removed\n\nTarget scope: 129–157; 309–313.\n\nThe new bounded-sector estimate replaces CR's initial entropy step for this actual A_R. Every history, queried count, second-source kernel and original weight of C_A^nu remains present. It proves neither a whole-initial-density L^p bound nor a stopped-likelihood L^p bound, and imports no P52 conclusion.\n\n### P53-NR35 — The selected-set quantifier cannot be strengthened\n\nTarget scope: 167; 289–315.\n\nPositive lower logarithmic density is compatible with an arbitrary collapse sequence avoiding the set. The conclusions apply to selected small-deficit scales if present; they do not prove such a sequence exists or that every small-deficit sequence intersects the set. Removing the fixed lower cutoff preserves the stated density.\n\n### P53-NR36 — Remaining costs and goals stay open\n\nTarget scope: 315–360.\n\nNo upper bound for the late original predictable KL, completed bounded-response I_R, source-sensitive exterior remainder or projected-density excess has been proved. The new lower bound cannot be paid by a fee from another experiment. O1–O5 remain open. The embedded ledger's author/source histories and old peer votes are not new independent evidence on this target.\n\n## 3. Actual source reading and attribution\n\nI freshly read the 14 immutable source bodies below at the exact listed ranges: 11 complete bodies and three selected bodies, totalling 3,302 distinct source LF within those ranges. Source LF counts do not count as analytic groups. The three complete old peer reviews establish provenance and scope; none supplies the new P53 vote. Each source was fetched directly by blob, and a later repository-path fetch at its stated immutable pin returned exactly the same raw body and blob identity.\n\nFor CR/IH/UF/KS/FD/GN/SP, the pin is `c689fbf6fd52e248f6957b743cfca9bd8c42d070`. SIE and its review use `bbb7ea189681fdb36349a6b4aed39fe477c414f6`. SD, its review, FVR, its review and RS use `bc175f5bff3d515466877fba44e8a886c1953bf3`.\n\n| Source | Exact repository path | Personal fresh inclusive LF | Git blob |\n|---|---|---|---|\n| CR | `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-likelihood-crossing-information.md` | 1–165, 166–323 of 323 | `1d0474096ce27079b33dad2f3cb36385c39ef168` |\n| IH | `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-predictable-prefix-information.md` | 1–210, 211–420 of 420 | `20a46f1520944cf769ff1b7f05be05c2660df841` |\n| UF | `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-normal-completion-information-budget.md` | 1–170 of 170 | `f55dd2cb2b9f5d8e692660f39f8c609b99ac1bce` |\n| KS | `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md` | 1–75, 76–146 of 146 | `4a6364627a0be2342d4c55373f211c8c0470926e` |\n| FD | `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-common-prefix-source-disagreement.md` | 1–112, 113–222 of 333 | `67162bafa166810951aa1843934fef8871031039` |\n| GN | `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-current-event-target-balls.md` | 1–180 of 468 | `b25a381f08b384dc9a663890d1250539ff45ea0a` |\n| SP | `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/single-stop-prediction-budget.md` | 1–118, 228–278 of 278 | `53f06f1a5b5438ac2f6aaa1c2048e9e0642ecbb5` |\n| SIE | `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/selected-original-gaussian-scales-and-positive-initial-overlap.md` | 1–250, 251–499 of 499 | `cda7221b3a09f35cf785af12faf4fa9e2b39a30b` |\n| SIE_REVIEW | `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-selected-original-gaussian-scales-and-positive-initial-overlap.md` | 1–94, 95–188 of 188 | `2b35a6d561155d347dff5e9b0901052268bd48f2` |\n| SD | `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/scale-density.md` | 1–180, 181–358 of 358 | `b0354a4e162e9373efef280f10a35c5fbd24708a` |\n| SD_REVIEW | `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/scale-density-review.md` | 1–65 of 65 | `95a45b2d19e1e59ba26402b8b6fd2397b54253e8` |\n| FVR | `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-moment-variance-reconstruction.md` | 1–130, 131–260 of 260 | `f3d4960550d39e14c59c6864d57cd9a33fd62dad` |\n| FVR_REVIEW | `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-fourth-moment-variance-independent.md` | 1–82 of 82 | `775b7bf7b2b5d184791615e21a7f5a59f988a506` |\n| RS | `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/response-scales.md` | 1–110, 111–220 of 220 | `034fb46044e175d1402120f592871a060bcfe86d` |\n\nThe companion JSON supplies complete source UTF-8/SHA256/Git-blob identities, the use made of each selected range, and the individual pin/path comparison results. The later bulk pin/path metadata request printed a truncated aggregate display; it is not claimed as additional semantic reading. All semantic ranges above had already been personally displayed without truncation, and all 14 metadata results were separately inspected in compact form.\n\nMy fresh source scope differs from the author's source history. In particular, I did not read RA in this P53 review. Its navigational role is unnecessary here because I checked the needed MMS and relative-IR inputs directly in the official primary. I do not claim a new whole-proof audit of TV/NMS/SBS/GPS/IM/SL, the quantum or dynamic ancestry, or KS's ADS/rooted-exhaustion primary ancestry. The already adopted critical interfaces are used with the restrictions stated above. Earlier personal reads and other agents' reads are not relabelled as fresh P53 reading.\n\n### Direct primary reading\n\nFor [Aizenman–Duminil-Copin, arXiv:1912.07973v4](https://arxiv.org/html/1912.07973v4), I personally saw the rendered windows 603–689, 802–878, 184–239, 289–339, 221–307 and 315–393. The ranges used are 265–275 for Ising/GS growth, 289–344 for current identities through (3.11), 621–679 for the model scope and MMS, and 822–872 for the relative-IR statement and adjoining proof display. These are published theorem inputs with their local hypotheses checked. No four-dimensional Gaussian theorem or complete reflection-positivity proof is adopted. The manuscript correctly avoids the inconsistent rendered intermediate exponent in (5.35).\n\nFor [Duminil-Copin–Tassion, arXiv:1502.03050v3](https://arxiv.org/pdf/1502.03050v3), the displayed window was 443–741. The used ranges are 565–630 for the finite free state/critical parameter and finite-set threshold, and 682–706 for the critical criterion and adjoining shell comparison. I checked the cubic shell application. I do not claim a complete fresh sharpness proof or a personal P53 read of lines 742–773.\n\nThe source record inside the author target is preserved as the author's reading history. The separate ranges in this review are my own reading testimony; another agent's reading is not substituted for it.\n\n## 4. Final disposition\n\nThe 36 analytic groups cover the full subject, its actual source dependencies and its stated limiting scope. No author-target change is required, and no open mathematical blocker was found for equations (1)–(14) under their stated model and selected-scale qualifications.\n\nThe accepted result removes the initial-side IP-H use for this actual bounded sector. It leaves the original late KL upper bound, completed bounded-response cost, source-sensitive exterior term and projected-density excess unpaid. It supplies no argument that a chosen collapse sequence visits the selected scale set. It does not prove a final-field non-Gaussian limit, all-real-mesh uniqueness, a pure-power normalization, the complete OS/Euclidean conclusions, or conformal covariance. **O1–O5 remain OPEN.**\n\nThis verdict is bound to the single exact blob above. Any mathematical revision is a new target requiring a new review; the current author's frozen pending-status bytes are not rewritten.\n"
+      },
+      {
+        "logical_artifact": "p53-nonauthor-review.json",
+        "identity": {
+          "bytes": 56523,
+          "LF": 1208,
+          "CR_bytes": 0,
+          "sha256": "46fdcdf7478518d287abdf4bce2270c1366527e64204edd06885fb20db417d66",
+          "git_blob_sha1": "effc4b1a63de03349c0515add3acf997ecdfdbe8"
+        },
+        "raw_text": "{\n  \"schema\": \"ising-3.3.1.p53.single-target-independent-review.v1\",\n  \"status\": \"complete_nonauthor_review\",\n  \"unit\": \"Ising 3.3.1\",\n  \"reviewer\": \"/root/p42_nonauthor_review\",\n  \"verdict\": \"PASS\",\n  \"verdict_scope\": \"The exact one frozen P53 manuscript including its embedded source record; original-law equations (1)–(14), with selected-scale and unpaid-late-cost limitations.\",\n  \"subject_count\": 1,\n  \"inline_author_source_record_is_part_of_the_one_subject\": true,\n  \"independence\": {\n    \"mathematical_authors\": [\n      \"/root\",\n      \"/root/p42_active_response\"\n    ],\n    \"reviewer_contributed_candidate\": false,\n    \"reviewer_contributed_mathematical_repair\": false,\n    \"author_checks_count_as_independent_votes\": false,\n    \"old_review_votes_inherited\": false,\n    \"P52_unsaved_unfrozen_final_attempt_counted_as_vote\": false,\n    \"peer_units_equal_status\": true\n  },\n  \"subjects\": [\n    {\n      \"id\": \"P53_SELECTED_INITIAL_CROSSING\",\n      \"repository\": \"ACACIA0047/ising-model\",\n      \"intended_repository_path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/p53-selected-initial-crossing-unreviewed-draft.md\",\n      \"identity\": {\n        \"bytes\": 25099,\n        \"raw_LF\": 360,\n        \"CR_bytes\": 0,\n        \"sha256\": \"e29adeede8101d6e13d760b5b7e6715191fb98d0e713db721ca33a2f1e757309\",\n        \"git_blob_sha1\": \"ece6c0daaefea9a6fe8baeb1cc433bf931bf21fd\"\n      },\n      \"personally_fresh_complete_read_inclusive_LF\": [\n        [\n          1,\n          180\n        ],\n        [\n          181,\n          360\n        ]\n      ],\n      \"embedded_source_record_inclusive_LF\": [\n        323,\n        360\n      ],\n      \"semantic_displays_untruncated\": true,\n      \"whole_body_read\": true,\n      \"whole_embedded_source_record_read\": true,\n      \"author_frozen_bytes_unchanged\": true,\n      \"final_immutable_refetch\": {\n        \"requested_blob\": \"ece6c0daaefea9a6fe8baeb1cc433bf931bf21fd\",\n        \"rechecked_at\": \"2026-10-09 15:09:48 UTC\",\n        \"isError\": false,\n        \"whole_raw_string_equals_first_fetch\": true,\n        \"identity\": {\n          \"bytes\": 25099,\n          \"raw_LF\": 360,\n          \"CR_bytes\": 0,\n          \"sha256\": \"e29adeede8101d6e13d760b5b7e6715191fb98d0e713db721ca33a2f1e757309\",\n          \"git_blob_sha1\": \"ece6c0daaefea9a6fe8baeb1cc433bf931bf21fd\"\n        },\n        \"all_one_subject_rechecked_unchanged\": true\n      }\n    }\n  ],\n  \"analytic_group_count\": 36,\n  \"analytic_method\": \"Personal mathematical examination of the complete target and stated source scopes; no candidate or repair contribution; no mathematical simulation, enumeration, formal checker or symbolic checker.\",\n  \"analytic_groups\": [\n    {\n      \"id\": \"P53-NR01\",\n      \"subject_range\": \"1–42; equation (1)\",\n      \"topic\": \"Original finite and probability measures\",\n      \"finding\": \"P_U is the normalized product of the two original ordered Gaussian pair laws. Gamma=xi P_U has total mass c=3−2 delta, without division by c. GKS gives xi≥1 and the pairing bound gives c≤3. Physical repeated labels remain in all sums; only spin/current source sets use symmetric difference.\",\n      \"result\": \"PASS\",\n      \"required_mathematical_change\": null,\n      \"open_mathematical_blocker\": null\n    },\n    {\n      \"id\": \"P53-NR02\",\n      \"subject_range\": \"29–53; equation (2)\",\n      \"topic\": \"Proper stopped source density\",\n      \"finding\": \"The first-source law is a finite measure whose fixed-mark conditional probability has density R_1/xi. The IH/KS integrable terminal density, rather than a nonnegative local-martingale assertion, justifies restriction to nu and the unchanged initial marginal Gamma.\",\n      \"result\": \"PASS\",\n      \"required_mathematical_change\": null,\n      \"open_mathematical_blocker\": null\n    },\n    {\n      \"id\": \"P53-NR03\",\n      \"subject_range\": \"44–53\",\n      \"topic\": \"The actual CR observation\",\n      \"finding\": \"The priority C, old F, prospective B, next actual answer is exactly CR's rule. It is predictable where required, keeps a crossing at time zero or T and the last overshooting answer, and does not observe the target-separating answer. Equality R_1=Lambda or kappa_next=rho is not a stop by the corresponding strict test.\",\n      \"result\": \"PASS\",\n      \"required_mathematical_change\": null,\n      \"open_mathematical_blocker\": null\n    },\n    {\n      \"id\": \"P53-NR04\",\n      \"subject_range\": \"55–74; equation (3)\",\n      \"topic\": \"Normal completion supplies initial excess mass\",\n      \"finding\": \"The proper UF normal-completion restriction is zP, z=1_{E^c} kappa_tau∈[0,1]. Its initial projection yields N_1(E,A)=E[(xi−f_0)1_A]≥e_A. This identity is finite-measure algebra and uses neither normalization by N_1(E) nor the later UF small-deficit entropy bound.\",\n      \"result\": \"PASS\",\n      \"required_mathematical_change\": null,\n      \"open_mathematical_blocker\": null\n    },\n    {\n      \"id\": \"P53-NR05\",\n      \"subject_range\": \"76–81\",\n      \"topic\": \"Entire guard mass is paid\",\n      \"finding\": \"The full original continuation implies kappa_tau≤kappa_{nu+1}<rho on the already determined guard. Thus P(B)≤ell/(1−rho). Because C had priority, R_{1,nu}≤Lambda on B, so its entire first-source mass is at most Lambda ell/(1−rho). The future is used only for this probability comparison.\",\n      \"result\": \"PASS\",\n      \"required_mathematical_change\": null,\n      \"open_mathematical_blocker\": null\n    },\n    {\n      \"id\": \"P53-NR06\",\n      \"subject_range\": \"82–91; equation (4)\",\n      \"topic\": \"The retained quantity is exactly old n_A\",\n      \"finding\": \"On E outside C and B, nu=T and the terminal density is ≤Lambda. Decomposing N_1(E,A), and bounding the C and B pieces by their full restricted masses, gives n_A≥e_A−Lambda P(E,A)−Lambda ell/(1−rho). P(E,A)≤ell≤delta gives the second inequality. No new conditioned experiment replaces CR14.\",\n      \"result\": \"PASS\",\n      \"required_mathematical_change\": null,\n      \"open_mathematical_blocker\": null\n    },\n    {\n      \"id\": \"P53-NR07\",\n      \"subject_range\": \"93–112; equation (5)\",\n      \"topic\": \"Finite initial crossing entropy\",\n      \"finding\": \"For n_A>0, restriction and projection give g_A^C≤1_A xi/n_A≤K_A/n_A and n_A≤Gamma(A)≤K_A. Integrating the pointwise logarithmic bound gives D((Q_A^C)_U||P_U)≤log(K_A/n_A). The negative part of g log g is integrable. No terminal or overshoot L^p moment is used.\",\n      \"result\": \"PASS\",\n      \"required_mathematical_change\": null,\n      \"open_mathematical_blocker\": null\n    },\n    {\n      \"id\": \"P53-NR08\",\n      \"subject_range\": \"114–118\",\n      \"topic\": \"Joint crossing entropy\",\n      \"finding\": \"The genuine joint density R_{1,nu}/n_A is greater than Lambda/n_A on the observed crossing event. Equivalently P^nu(C,A)≤n_A/Lambda. The entropy of this event supplies D(Q_A^C||P^nu)≥log(Lambda/n_A), including an infinite joint-entropy branch.\",\n      \"result\": \"PASS\",\n      \"required_mathematical_change\": null,\n      \"open_mathematical_blocker\": null\n    },\n    {\n      \"id\": \"P53-NR09\",\n      \"subject_range\": \"119–127; equation (6)\",\n      \"topic\": \"Conditional-history reference and subtraction\",\n      \"finding\": \"Disintegration is against the original unconditioned K^{u,nu}; subtracting only the finite initial entropy in (5) gives I_A^C≥log(Lambda/K_A). The argument does not compare conditionals formed from different success events or reverse data processing.\",\n      \"result\": \"PASS\",\n      \"required_mathematical_change\": null,\n      \"open_mathematical_blocker\": null\n    },\n    {\n      \"id\": \"P53-NR10\",\n      \"subject_range\": \"129–141; equation (7)\",\n      \"topic\": \"Exact original predictable KL fee\",\n      \"finding\": \"The proper conditional density R_1/xi, followed by the original initial mixing xi P_U, gives precisely E_P 1_A sum_{k<nu} R_{1,k} d_Ber(phat_{1,k}||p_{1,k}). The second-colour and integer-count conditional kernels are common to the two laws, and deterministic decisions add no kernel KL. Finite padded chains and increasing entropy sigma-fields give the full extended identity without a finite mean lifetime.\",\n      \"result\": \"PASS\",\n      \"required_mathematical_change\": null,\n      \"open_mathematical_blocker\": null\n    },\n    {\n      \"id\": \"P53-NR11\",\n      \"subject_range\": \"143–155; equation (8)\",\n      \"topic\": \"Binary crossing/failure split\",\n      \"finding\": \"At fixed marks, split the same first-source conditional probability into C and its complement. The integrated binary entropy H_A lies in [0,Gamma(A) log 2], and the failure information is nonnegative. This proves C_A^nu≥n_A log(Lambda/K_A)−Gamma(A) log 2. The failure includes the guard and is not assigned UF's smaller normal-completion entropy.\",\n      \"result\": \"PASS\",\n      \"required_mathematical_change\": null,\n      \"open_mathematical_blocker\": null\n    },\n    {\n      \"id\": \"P53-NR12\",\n      \"subject_range\": \"95–157; 289–308\",\n      \"topic\": \"Null and infinite branches\",\n      \"finding\": \"A zero crossing mass does not define Q_A^C or I_A^C; zero failure mass omits its normalized term. Nonnegative extended history costs and finite initial/binary entropies avoid infinity minus infinity. Initial crossings cause no difficulty: when they can lie in A, log(Lambda/K_A) is not forced positive.\",\n      \"result\": \"PASS\",\n      \"required_mathematical_change\": null,\n      \"open_mathematical_blocker\": null\n    },\n    {\n      \"id\": \"P53-NR13\",\n      \"subject_range\": \"159–192; equations (9)–(10)\",\n      \"topic\": \"SIE is an actual-model input\",\n      \"finding\": \"The fully read pinned SIE body supplies the same free critical state, original full Gaussian normalizer, ordered P_U and finite Gamma, with fixed u, vartheta, d, K_xi and R_0 on a deterministic set of lower logarithmic density at least 1/5. It supplies a sector of the actual mark space, rather than a hypothetical bounded density or a distinct-label replacement law.\",\n      \"result\": \"PASS\",\n      \"required_mathematical_change\": null,\n      \"open_mathematical_blocker\": null\n    },\n    {\n      \"id\": \"P53-NR14\",\n      \"subject_range\": \"194–214; SIE preliminary proof\",\n      \"topic\": \"Static kernel estimates in the SIE source\",\n      \"finding\": \"The MMS axis bounds and shell counting control translated cubes and cubic susceptibility growth; Gaussian convolution comparisons give Xi(R) comparable to chi_R, V_R comparable to R^3 Xi(R), a marginal bound, and a fixed-ratio variance lower comparison. The required integer cutoffs and small-radius constants are retained. These are static statements and do not call a dynamical theorem.\",\n      \"result\": \"PASS\",\n      \"required_mathematical_change\": null,\n      \"open_mathematical_blocker\": null\n    },\n    {\n      \"id\": \"P53-NR15\",\n      \"subject_range\": \"194–212; SIE probe proof; FVR unconditional scope\",\n      \"topic\": \"Unconditional translated-probe variance gap\",\n      \"finding\": \"The relative-IR theorem makes an averaged translated narrow-Gaussian covariance small. The exact Gaussian weight domination and the entrywise nonnegative pair-product covariance tensor compare Var(X_0 X_h) with Var(M_{w_R}^2); GKS bounds the mixed square from below. This yields a positive c_R−1 gap, not a positive Binder-deficit lower floor. The non-Gaussian anchor required later in FVR is not imported.\",\n      \"result\": \"PASS\",\n      \"required_mathematical_change\": null,\n      \"open_mathematical_blocker\": null\n    },\n    {\n      \"id\": \"P53-NR16\",\n      \"subject_range\": \"194–214; SIE fixed-core truncation\",\n      \"topic\": \"Positive excess survives Gaussian truncation\",\n      \"finding\": \"The fixed Gaussian tail domination, variance estimate and fourth-moment bound control the difference of quadratic-product variances. The comparison uses the nonnegative covariance tensor and keeps the original V_R^2 normalization. Choosing a fixed tail cutoff before the smaller fixed core scale preserves a positive excess on four marks in that core.\",\n      \"result\": \"PASS\",\n      \"required_mathematical_change\": null,\n      \"open_mathematical_blocker\": null\n    },\n    {\n      \"id\": \"P53-NR17\",\n      \"subject_range\": \"199–203; SD scalar SD9–20\",\n      \"topic\": \"Exact scalar Gaussian doubling\",\n      \"finding\": \"Herglotz positivity and the Poisson formula give Xi(2r)≤8 Xi(r) in dimension three; termwise positivity gives Xi(2r)≥Xi(r). This requires no summability of G and no transfer from the heat-bath or quantum parts of SD.\",\n      \"result\": \"PASS\",\n      \"required_mathematical_change\": null,\n      \"open_mathematical_blocker\": null\n    },\n    {\n      \"id\": \"P53-NR18\",\n      \"subject_range\": \"204–209; RS11–12\",\n      \"topic\": \"Critical finite-set shell lower bound\",\n      \"finding\": \"The directly checked Duminil-Copin–Tassion finite-set criterion has the finite free correlation in phi. At beta_c it is at least one. For a cubic set, at most six exiting edges per boundary vertex and finite-free GKS comparison give shell mass at least 1/(6 tanh beta_c), hence chi_floor(r)≥c r. A susceptibility exponent or periodic-box replacement is unnecessary.\",\n      \"result\": \"PASS\",\n      \"required_mathematical_change\": null,\n      \"open_mathematical_blocker\": null\n    },\n    {\n      \"id\": \"P53-NR19\",\n      \"subject_range\": \"199–203; SD strict-record argument\",\n      \"topic\": \"Selected real scales and density\",\n      \"finding\": \"Writing s_j=log_2 Xi(2^j), the inequalities 0≤s_{j+1}−s_j≤3 and s_j≥j+O(1) make strict records of s_j−j/2 have lower density at least 1/5. Their half-open dyadic intervals give the stated real-scale set and Xi(t)/Xi(R)≤2 sqrt(t/R) for all 1≤t≤R. No bounded gap between records is inferred.\",\n      \"result\": \"PASS\",\n      \"required_mathematical_change\": null,\n      \"open_mathematical_blocker\": null\n    },\n    {\n      \"id\": \"P53-NR20\",\n      \"subject_range\": \"167–175; SIE selected-scale separation proof\",\n      \"topic\": \"Selected scales give a macroscopic axis lower comparison\",\n      \"finding\": \"The selected ratio first makes a fixed inner susceptibility a strict fraction of the outer one. Bounding the exterior by an axis correlation, then using MMS and the fixed small core, gives the lower comparison needed for every pair in that core. Integer floors and the order of choosing the fixed geometric constants are sufficient.\",\n      \"result\": \"PASS\",\n      \"required_mathematical_change\": null,\n      \"open_mathematical_blocker\": null\n    },\n    {\n      \"id\": \"P53-NR21\",\n      \"subject_range\": \"214; SIE all-pairing near-pair removal\",\n      \"topic\": \"All physical near-pair costs are included\",\n      \"finding\": \"Lebowitz bounds Gamma by the three physical pairing measures. Within a given pairing the near-pair cost is controlled by the susceptibility ratio; for cross-pairs the marginal estimate gives the volume-ratio cost. Summing all six physical pairs under all three pairings bounds the loss before choosing vartheta. This pays collisions under the original measure.\",\n      \"result\": \"PASS\",\n      \"required_mathematical_change\": null,\n      \"open_mathematical_blocker\": null\n    },\n    {\n      \"id\": \"P53-NR22\",\n      \"subject_range\": \"167–178; SIE bounded-ratio sector\",\n      \"topic\": \"Uniform bounded xi on Omega\",\n      \"finding\": \"The MMS upper estimate at the fixed separation and the selected-scale lower estimate for pairs in the fixed core make each of the three pairing ratios uniformly bounded on Omega. Thus the same actual xi is between 1 and a fixed K_xi; no uniform bound outside Omega is asserted.\",\n      \"result\": \"PASS\",\n      \"required_mathematical_change\": null,\n      \"open_mathematical_blocker\": null\n    },\n    {\n      \"id\": \"P53-NR23\",\n      \"subject_range\": \"180–192; equation (10)\",\n      \"topic\": \"Retained excess on A_R\",\n      \"finding\": \"Deleting from Omega the part with xi−1<d/2 costs at most d/2 because P_U is a probability. Therefore e_A≥d/2, P_U(A)≥d/(2 K_xi), and 1+d/2≤xi≤K_xi on A. The stronger retained excess, rather than a weaker product of two lower bounds, is what enters the original crossing mass inequality.\",\n      \"result\": \"PASS\",\n      \"required_mathematical_change\": null,\n      \"open_mathematical_blocker\": null\n    },\n    {\n      \"id\": \"P53-NR24\",\n      \"subject_range\": \"220–232; GN6–9\",\n      \"topic\": \"Original component one-visit identity\",\n      \"finding\": \"The switching identity G(a−b) P^{a triangle b,0}(z in K)=G(a−z)G(b−z) uses the original complete generating component. Mixing its two ordered generating marks gives mu_R(z in K)=F_R(z)^2/V_R, including physical collisions and empty symmetric-difference sources. Combining with the independent original target marginal gives the displayed cubic sum for q_0.\",\n      \"result\": \"PASS\",\n      \"required_mathematical_change\": null,\n      \"open_mathematical_blocker\": null\n    },\n    {\n      \"id\": \"P53-NR25\",\n      \"subject_range\": \"226–232; SP8\",\n      \"topic\": \"The original hit probability is bounded by delta\",\n      \"finding\": \"The SP complete-component deletion identity is in the original generating law. Zero extension after deleting K removes every covariance with a target endpoint in K, and GKS makes the other covariance loss nonnegative. Hence P_R(x in K)=q_0≤delta. This is not an inequality for a replacement current experiment.\",\n      \"result\": \"PASS\",\n      \"required_mathematical_change\": null,\n      \"open_mathematical_blocker\": null\n    },\n    {\n      \"id\": \"P53-NR26\",\n      \"subject_range\": \"233–235\",\n      \"topic\": \"Both Gaussian convolution inequalities\",\n      \"finding\": \"The positive spectral measure of G and the nonnegative Fourier transform of the lattice Gaussian imply F_R(z)≤lambda_R, without requiring G to be summable. Pairing v and −v in sum_v w_R(z−v)G(v) gives F_R(z)≥w_R(z)lambda_R. Consequently V_R≤lambda_R W_R.\",\n      \"result\": \"PASS\",\n      \"required_mathematical_change\": null,\n      \"open_mathematical_blocker\": null\n    },\n    {\n      \"id\": \"P53-NR27\",\n      \"subject_range\": \"236–248; equation (11)\",\n      \"topic\": \"Poisson ratio and q_*≤8 delta\",\n      \"finding\": \"Substituting the lower convolution bound into q_0/q_* yields at least lambda sum w^4/V, then sum w^4/W. Since w_R^4=w_{R/2}, the three-dimensional Poisson formula gives Z(R/2)/Z(R)≥1/8 for every real R>0. This proves q_*≤8 delta, and q_*>0 excludes a zero deficit at a finite scale.\",\n      \"result\": \"PASS\",\n      \"required_mathematical_change\": null,\n      \"open_mathematical_blocker\": null\n    },\n    {\n      \"id\": \"P53-NR28\",\n      \"subject_range\": \"250–260\",\n      \"topic\": \"Integer-safe MMS lower estimate for lambda\",\n      \"finding\": \"For R≥6/vartheta, k=floor(vartheta R)≥3 and ≥vartheta R/2, and m=floor(k/3). On Q_m, |z|_1≤k and w_R(z)≥exp(−3/2). MMS therefore gives lambda≥c k^3 q(k); the site-count lower bound remains valid at the stated smallest integer k.\",\n      \"result\": \"PASS\",\n      \"required_mathematical_change\": null,\n      \"open_mathematical_blocker\": null\n    },\n    {\n      \"id\": \"P53-NR29\",\n      \"subject_range\": \"261–271; equation (12)\",\n      \"topic\": \"Macroscopic two-point upper estimate\",\n      \"finding\": \"If |x−y|_infty>vartheta R, MMS and integer monotonicity give G(x−y)≤q(k). Combining the previous bound with W_R≤C R^3 and V_R≤lambda_R W_R gives lambda_R/R^3≤C q_*, in the required direction. Thus G(x−y)≤C_vartheta delta. This is exclusively a full-space statement.\",\n      \"result\": \"PASS\",\n      \"required_mathematical_change\": null,\n      \"open_mathematical_blocker\": null\n    },\n    {\n      \"id\": \"P53-NR30\",\n      \"subject_range\": \"273–285; equation (13)\",\n      \"topic\": \"The full original FD mark exponent\",\n      \"finding\": \"The unchanged FD parameters give gamma=alpha+theta/2 strictly between zero and one. On A_R the actual target separation permits (12); C_vartheta delta^(1−gamma)<1 then gives the strict G_0<delta^gamma test. No alpha, theta, rho, source threshold or observation rule is altered. Later prefix source tests remain separate.\",\n      \"result\": \"PASS\",\n      \"required_mathematical_change\": null,\n      \"open_mathematical_blocker\": null\n    },\n    {\n      \"id\": \"P53-NR31\",\n      \"subject_range\": \"287–308; equation (14)\",\n      \"topic\": \"Quantified selected-scale crossing and information\",\n      \"finding\": \"Using Lambda=delta^(−theta) in the original inequalities yields the three lines of (14), and n_A≥d/4 for sufficiently small positive deficits on selected scales. SIE's positive excess ensures delta<1 there, and (11) ensures delta>0, so Lambda>1. The final constant follows from n_A≤Gamma(A)≤3 and K_xi≥2; it does not reverse an estimate involving n_A.\",\n      \"result\": \"PASS\",\n      \"required_mathematical_change\": null,\n      \"open_mathematical_blocker\": null\n    },\n    {\n      \"id\": \"P53-NR32\",\n      \"subject_range\": \"204–214; 311\",\n      \"topic\": \"The prescribed critical free state\",\n      \"finding\": \"The official MMS and relative-IR hypotheses include nearest-neighbour Ising in d=3. Commuting increasing free-box limits with beta increasing to beta_c is justified for the finite spin correlations by finite-volume continuity and GKS. No different critical Gibbs state and no MMS estimate on a random deleted domain is inserted.\",\n      \"result\": \"PASS\",\n      \"required_mathematical_change\": null,\n      \"open_mathematical_blocker\": null\n    },\n    {\n      \"id\": \"P53-NR33\",\n      \"subject_range\": \"29–53; 248; 311–313\",\n      \"topic\": \"Critical currents and all Gaussian sums\",\n      \"finding\": \"The freshly read IH/KS/UF/GN/SP interfaces supply proper fixed-source critical stopped laws and complete-component identities. At each fixed real R, bounded spins and the Gaussian l1 norm justify degree-four finite-source truncations by dominated convergence; nonnegative mark/current and query sums use Tonelli. Thresholds are defined on the already constructed critical law, not passed through a weak limit.\",\n      \"result\": \"PASS\",\n      \"required_mathematical_change\": null,\n      \"open_mathematical_blocker\": null\n    },\n    {\n      \"id\": \"P53-NR34\",\n      \"subject_range\": \"129–157; 309–313\",\n      \"topic\": \"Precisely the initial IP-H use is removed\",\n      \"finding\": \"The new bounded-sector estimate replaces CR's initial entropy step for this actual A_R. Every history, queried count, second-source kernel and original weight of C_A^nu remains present. It proves neither a whole-initial-density L^p bound nor a stopped-likelihood L^p bound, and imports no P52 conclusion.\",\n      \"result\": \"PASS\",\n      \"required_mathematical_change\": null,\n      \"open_mathematical_blocker\": null\n    },\n    {\n      \"id\": \"P53-NR35\",\n      \"subject_range\": \"167; 289–315\",\n      \"topic\": \"The selected-set quantifier cannot be strengthened\",\n      \"finding\": \"Positive lower logarithmic density is compatible with an arbitrary collapse sequence avoiding the set. The conclusions apply to selected small-deficit scales if present; they do not prove such a sequence exists or that every small-deficit sequence intersects the set. Removing the fixed lower cutoff preserves the stated density.\",\n      \"result\": \"PASS\",\n      \"required_mathematical_change\": null,\n      \"open_mathematical_blocker\": null\n    },\n    {\n      \"id\": \"P53-NR36\",\n      \"subject_range\": \"315–360\",\n      \"topic\": \"Remaining costs and goals stay open\",\n      \"finding\": \"No upper bound for the late original predictable KL, completed bounded-response I_R, source-sensitive exterior remainder or projected-density excess has been proved. The new lower bound cannot be paid by a fee from another experiment. O1–O5 remain open. The embedded ledger's author/source histories and old peer votes are not new independent evidence on this target.\",\n      \"result\": \"PASS\",\n      \"required_mathematical_change\": null,\n      \"open_mathematical_blocker\": null\n    }\n  ],\n  \"required_mathematical_changes\": [],\n  \"open_mathematical_blockers\": [],\n  \"accepted_conclusions\": [\n    \"Original bounded initial sector gives n_A≥e_A−Lambda delta (1+1/(1−rho)) for the unchanged CR crossing observation.\",\n    \"For n_A>0, finite initial crossing entropy gives I_A^C≥log(Lambda/K_A), without an initial IP-H or stopped L^p premise.\",\n    \"The exact original predictable KL fee obeys C_A^nu≥n_A log(Lambda/K_A)−Gamma(A) log 2, allowing infinite history information.\",\n    \"SIE's same-model selected-scale event A_R has retained original excess at least d/2 and uniformly bounded xi.\",\n    \"The actual full Gaussian component comparison gives q_*(R)≤8 delta_R for every R>0.\",\n    \"At fixed macroscopic separation and the stated integer cutoff, full-space G(x−y)≤C_vartheta delta_R.\",\n    \"The unchanged entire FD range gamma=alpha+theta/2<1 passes the strict initial mark test on A_R at small positive deficits.\",\n    \"At selected small-deficit scales, n_A≥d/4 and the original predictable fee has the explicit logarithmic lower bound of (14).\"\n  ],\n  \"limitations\": [\n    \"The selected real scale set has lower logarithmic density at least 1/5 but need not intersect an arbitrary deficit-collapse sequence.\",\n    \"The manuscript does not establish existence of a small-deficit sequence inside the selected set.\",\n    \"No whole-initial-density or stopped-density L^p bound is proved.\",\n    \"Later prefix source tests do not follow solely from the initial target-mark bound.\",\n    \"No late original KL upper bound, completed bounded-response I_R payment, source-sensitive exterior payment or projected-density-excess payment is proved.\",\n    \"No fee under another current experiment can be substituted for the original predictable fee.\",\n    \"No P52 mathematical conclusion or unfinalized P52 vote is a premise.\",\n    \"All O1–O5 remain OPEN.\"\n  ],\n  \"source_reading_summary\": {\n    \"direct_immutable_source_body_count\": 14,\n    \"complete_source_body_count\": 11,\n    \"selected_source_body_count\": 3,\n    \"personally_fresh_source_LF\": 3302,\n    \"target_LF_separate\": 360,\n    \"complete_old_peer_review_count\": 3,\n    \"old_peer_reviews_used_as_new_votes\": 0,\n    \"RA_personally_read_in_P53\": false,\n    \"RA_used_as_premise\": false,\n    \"reused_fresh_reading_from_other_agents\": false,\n    \"older_personal_reading_used_in_place_of_any_stated_fresh_range\": false,\n    \"retained_established_ancestry\": \"IH/KS/UF/GN/SP fixed-source critical and full-Gaussian interfaces at freshly read own ranges; no fresh whole ADS/rooted-exhaustion or unrelated ancestry audit claimed.\"\n  },\n  \"sources\": [\n    {\n      \"id\": \"CR\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-likelihood-crossing-information.md\",\n      \"pin\": \"c689fbf6fd52e248f6957b743cfca9bd8c42d070\",\n      \"identity\": {\n        \"bytes\": 24158,\n        \"raw_LF\": 323,\n        \"CR_bytes\": 0,\n        \"sha256\": \"44600a8e3c4ad24a9244f6006e6d233cbbbfd5aad317dfb9e3053f2b4d1486d8\",\n        \"git_blob_sha1\": \"1d0474096ce27079b33dad2f3cb36385c39ef168\"\n      },\n      \"source_role\": \"mathematical_source_at_stated_scope\",\n      \"personally_fresh_read_inclusive_LF\": [\n        [\n          1,\n          165\n        ],\n        [\n          166,\n          323\n        ]\n      ],\n      \"fresh_read_unique_LF\": 323,\n      \"complete_body_personally_read\": true,\n      \"semantic_displays_untruncated\": true,\n      \"used_scope\": \"Original observation, proper density restriction, CR14 n_A, CR15 guard/crossing mass, CR18–26 conditional entropy and original predictable fee. Later core/exterior upper allocations are not used as a new P53 payment.\",\n      \"old_review_vote_inherited\": false,\n      \"pin_path_metadata_check\": {\n        \"id\": \"CR\",\n        \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-likelihood-crossing-information.md\",\n        \"ref\": \"c689fbf6fd52e248f6957b743cfca9bd8c42d070\",\n        \"isError\": false,\n        \"returned_blob\": \"1d0474096ce27079b33dad2f3cb36385c39ef168\",\n        \"body_exactly_equals_previously_personally_read_blob\": true,\n        \"metadata\": {\n          \"bytes\": 24158,\n          \"raw_LF\": 323,\n          \"CR_bytes\": 0,\n          \"sha256\": \"44600a8e3c4ad24a9244f6006e6d233cbbbfd5aad317dfb9e3053f2b4d1486d8\",\n          \"git_blob_sha1\": \"1d0474096ce27079b33dad2f3cb36385c39ef168\"\n        },\n        \"pin_path_identity_pass\": true\n      }\n    },\n    {\n      \"id\": \"IH\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-predictable-prefix-information.md\",\n      \"pin\": \"c689fbf6fd52e248f6957b743cfca9bd8c42d070\",\n      \"identity\": {\n        \"bytes\": 26198,\n        \"raw_LF\": 420,\n        \"CR_bytes\": 0,\n        \"sha256\": \"dfc1b428c981d08ccbaad729e89b4584d65df1e51383f74f860dca982fe11a19\",\n        \"git_blob_sha1\": \"20a46f1520944cf769ff1b7f05be05c2660df841\"\n      },\n      \"source_role\": \"mathematical_source_at_stated_scope\",\n      \"personally_fresh_read_inclusive_LF\": [\n        [\n          1,\n          210\n        ],\n        [\n          211,\n          420\n        ]\n      ],\n      \"fresh_read_unique_LF\": 420,\n      \"complete_body_personally_read\": true,\n      \"semantic_displays_untruncated\": true,\n      \"used_scope\": \"Original full-Gaussian mark/current laws, proper finite first-source disintegration and stopped density, common second-colour/ancillary kernels and the actual predictable KL chain.\",\n      \"old_review_vote_inherited\": false,\n      \"pin_path_metadata_check\": {\n        \"id\": \"IH\",\n        \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-predictable-prefix-information.md\",\n        \"ref\": \"c689fbf6fd52e248f6957b743cfca9bd8c42d070\",\n        \"isError\": false,\n        \"returned_blob\": \"20a46f1520944cf769ff1b7f05be05c2660df841\",\n        \"body_exactly_equals_previously_personally_read_blob\": true,\n        \"metadata\": {\n          \"bytes\": 26198,\n          \"raw_LF\": 420,\n          \"CR_bytes\": 0,\n          \"sha256\": \"dfc1b428c981d08ccbaad729e89b4584d65df1e51383f74f860dca982fe11a19\",\n          \"git_blob_sha1\": \"20a46f1520944cf769ff1b7f05be05c2660df841\"\n        },\n        \"pin_path_identity_pass\": true\n      }\n    },\n    {\n      \"id\": \"UF\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-normal-completion-information-budget.md\",\n      \"pin\": \"c689fbf6fd52e248f6957b743cfca9bd8c42d070\",\n      \"identity\": {\n        \"bytes\": 8590,\n        \"raw_LF\": 170,\n        \"CR_bytes\": 0,\n        \"sha256\": \"131f3332e704805d75756d68506d65b93d680df3a1a62e47d3fb6db22ec82ce5\",\n        \"git_blob_sha1\": \"f55dd2cb2b9f5d8e692660f39f8c609b99ac1bce\"\n      },\n      \"source_role\": \"mathematical_source_at_stated_scope\",\n      \"personally_fresh_read_inclusive_LF\": [\n        [\n          1,\n          170\n        ]\n      ],\n      \"fresh_read_unique_LF\": 170,\n      \"complete_body_personally_read\": true,\n      \"semantic_displays_untruncated\": true,\n      \"used_scope\": \"Proper normal-completion finite-measure density and its initial projection. Later small-deficit normalized entropy estimates are not premises.\",\n      \"old_review_vote_inherited\": false,\n      \"pin_path_metadata_check\": {\n        \"id\": \"UF\",\n        \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-normal-completion-information-budget.md\",\n        \"ref\": \"c689fbf6fd52e248f6957b743cfca9bd8c42d070\",\n        \"isError\": false,\n        \"returned_blob\": \"f55dd2cb2b9f5d8e692660f39f8c609b99ac1bce\",\n        \"body_exactly_equals_previously_personally_read_blob\": true,\n        \"metadata\": {\n          \"bytes\": 8590,\n          \"raw_LF\": 170,\n          \"CR_bytes\": 0,\n          \"sha256\": \"131f3332e704805d75756d68506d65b93d680df3a1a62e47d3fb6db22ec82ce5\",\n          \"git_blob_sha1\": \"f55dd2cb2b9f5d8e692660f39f8c609b99ac1bce\"\n        },\n        \"pin_path_identity_pass\": true\n      }\n    },\n    {\n      \"id\": \"KS\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md\",\n      \"pin\": \"c689fbf6fd52e248f6957b743cfca9bd8c42d070\",\n      \"identity\": {\n        \"bytes\": 17637,\n        \"raw_LF\": 146,\n        \"CR_bytes\": 0,\n        \"sha256\": \"02442e4616a29df4418a4bb0e3f8c465c247ae44a659abf51932d4240da0e6eb\",\n        \"git_blob_sha1\": \"4a6364627a0be2342d4c55373f211c8c0470926e\"\n      },\n      \"source_role\": \"mathematical_source_at_stated_scope\",\n      \"personally_fresh_read_inclusive_LF\": [\n        [\n          1,\n          75\n        ],\n        [\n          76,\n          146\n        ]\n      ],\n      \"fresh_read_unique_LF\": 146,\n      \"complete_body_personally_read\": true,\n      \"semantic_displays_untruncated\": true,\n      \"used_scope\": \"Fixed finite-source critical/free exhaustion, proper killed lifetime and stopped source laws, complete-component and fixed full-Gaussian passage; earlier primary ancestry remains an established interface, not a fresh whole-primary audit.\",\n      \"old_review_vote_inherited\": false,\n      \"pin_path_metadata_check\": {\n        \"id\": \"KS\",\n        \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md\",\n        \"ref\": \"c689fbf6fd52e248f6957b743cfca9bd8c42d070\",\n        \"isError\": false,\n        \"returned_blob\": \"4a6364627a0be2342d4c55373f211c8c0470926e\",\n        \"body_exactly_equals_previously_personally_read_blob\": true,\n        \"metadata\": {\n          \"bytes\": 17637,\n          \"raw_LF\": 146,\n          \"CR_bytes\": 0,\n          \"sha256\": \"02442e4616a29df4418a4bb0e3f8c465c247ae44a659abf51932d4240da0e6eb\",\n          \"git_blob_sha1\": \"4a6364627a0be2342d4c55373f211c8c0470926e\"\n        },\n        \"pin_path_identity_pass\": true\n      }\n    },\n    {\n      \"id\": \"FD\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-common-prefix-source-disagreement.md\",\n      \"pin\": \"c689fbf6fd52e248f6957b743cfca9bd8c42d070\",\n      \"identity\": {\n        \"bytes\": 21911,\n        \"raw_LF\": 333,\n        \"CR_bytes\": 0,\n        \"sha256\": \"13ded3d6fbaca035766c2a851257122d5b02a95e42c60407fe79a427639ed28a\",\n        \"git_blob_sha1\": \"67162bafa166810951aa1843934fef8871031039\"\n      },\n      \"source_role\": \"mathematical_source_at_stated_scope\",\n      \"personally_fresh_read_inclusive_LF\": [\n        [\n          1,\n          112\n        ],\n        [\n          113,\n          222\n        ]\n      ],\n      \"fresh_read_unique_LF\": 222,\n      \"complete_body_personally_read\": false,\n      \"semantic_displays_untruncated\": true,\n      \"used_scope\": \"Original retained mark test and exact FD17 parameter range; selected reading only, no new adoption of later FD history estimates.\",\n      \"old_review_vote_inherited\": false,\n      \"pin_path_metadata_check\": {\n        \"id\": \"FD\",\n        \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-common-prefix-source-disagreement.md\",\n        \"ref\": \"c689fbf6fd52e248f6957b743cfca9bd8c42d070\",\n        \"isError\": false,\n        \"returned_blob\": \"67162bafa166810951aa1843934fef8871031039\",\n        \"body_exactly_equals_previously_personally_read_blob\": true,\n        \"metadata\": {\n          \"bytes\": 21911,\n          \"raw_LF\": 333,\n          \"CR_bytes\": 0,\n          \"sha256\": \"13ded3d6fbaca035766c2a851257122d5b02a95e42c60407fe79a427639ed28a\",\n          \"git_blob_sha1\": \"67162bafa166810951aa1843934fef8871031039\"\n        },\n        \"pin_path_identity_pass\": true\n      }\n    },\n    {\n      \"id\": \"GN\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-current-event-target-balls.md\",\n      \"pin\": \"c689fbf6fd52e248f6957b743cfca9bd8c42d070\",\n      \"identity\": {\n        \"bytes\": 28080,\n        \"raw_LF\": 468,\n        \"CR_bytes\": 0,\n        \"sha256\": \"daa06b8ee132dd113f193e2045102ecdfdc6f9a0d6c63bc5821f76382a9e8deb\",\n        \"git_blob_sha1\": \"b25a381f08b384dc9a663890d1250539ff45ea0a\"\n      },\n      \"source_role\": \"mathematical_source_at_stated_scope\",\n      \"personally_fresh_read_inclusive_LF\": [\n        [\n          1,\n          180\n        ]\n      ],\n      \"fresh_read_unique_LF\": 180,\n      \"complete_body_personally_read\": false,\n      \"semantic_displays_untruncated\": true,\n      \"used_scope\": \"GN6–9 original complete generating-component one-visit/mixture identity and its fixed critical/full-Gaussian meaning; no use of the later IP-H completed-history bound.\",\n      \"old_review_vote_inherited\": false,\n      \"pin_path_metadata_check\": {\n        \"id\": \"GN\",\n        \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-current-event-target-balls.md\",\n        \"ref\": \"c689fbf6fd52e248f6957b743cfca9bd8c42d070\",\n        \"isError\": false,\n        \"returned_blob\": \"b25a381f08b384dc9a663890d1250539ff45ea0a\",\n        \"body_exactly_equals_previously_personally_read_blob\": true,\n        \"metadata\": {\n          \"bytes\": 28080,\n          \"raw_LF\": 468,\n          \"CR_bytes\": 0,\n          \"sha256\": \"daa06b8ee132dd113f193e2045102ecdfdc6f9a0d6c63bc5821f76382a9e8deb\",\n          \"git_blob_sha1\": \"b25a381f08b384dc9a663890d1250539ff45ea0a\"\n        },\n        \"pin_path_identity_pass\": true\n      }\n    },\n    {\n      \"id\": \"SP\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/single-stop-prediction-budget.md\",\n      \"pin\": \"c689fbf6fd52e248f6957b743cfca9bd8c42d070\",\n      \"identity\": {\n        \"bytes\": 19713,\n        \"raw_LF\": 278,\n        \"CR_bytes\": 0,\n        \"sha256\": \"b9022b9495f303ae29723f05b786a289a2e71f83c9c8601c136f0eef0bc9c0d9\",\n        \"git_blob_sha1\": \"53f06f1a5b5438ac2f6aaa1c2048e9e0642ecbb5\"\n      },\n      \"source_role\": \"mathematical_source_at_stated_scope\",\n      \"personally_fresh_read_inclusive_LF\": [\n        [\n          1,\n          118\n        ],\n        [\n          228,\n          278\n        ]\n      ],\n      \"fresh_read_unique_LF\": 169,\n      \"complete_body_personally_read\": false,\n      \"semantic_displays_untruncated\": true,\n      \"used_scope\": \"Original complete-component deletion/variance identity including SP8, target cancellation and its full-Gaussian/critical scope.\",\n      \"old_review_vote_inherited\": false,\n      \"pin_path_metadata_check\": {\n        \"id\": \"SP\",\n        \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/single-stop-prediction-budget.md\",\n        \"ref\": \"c689fbf6fd52e248f6957b743cfca9bd8c42d070\",\n        \"isError\": false,\n        \"returned_blob\": \"53f06f1a5b5438ac2f6aaa1c2048e9e0642ecbb5\",\n        \"body_exactly_equals_previously_personally_read_blob\": true,\n        \"metadata\": {\n          \"bytes\": 19713,\n          \"raw_LF\": 278,\n          \"CR_bytes\": 0,\n          \"sha256\": \"b9022b9495f303ae29723f05b786a289a2e71f83c9c8601c136f0eef0bc9c0d9\",\n          \"git_blob_sha1\": \"53f06f1a5b5438ac2f6aaa1c2048e9e0642ecbb5\"\n        },\n        \"pin_path_identity_pass\": true\n      }\n    },\n    {\n      \"id\": \"SIE\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/selected-original-gaussian-scales-and-positive-initial-overlap.md\",\n      \"pin\": \"bbb7ea189681fdb36349a6b4aed39fe477c414f6\",\n      \"identity\": {\n        \"bytes\": 33886,\n        \"raw_LF\": 499,\n        \"CR_bytes\": 0,\n        \"sha256\": \"3136ec2d478b6c505302ba248d2155c1c9e6a17a13fc4ca183043e4bef2511da\",\n        \"git_blob_sha1\": \"cda7221b3a09f35cf785af12faf4fa9e2b39a30b\"\n      },\n      \"source_role\": \"mathematical_source_at_stated_scope\",\n      \"personally_fresh_read_inclusive_LF\": [\n        [\n          1,\n          250\n        ],\n        [\n          251,\n          499\n        ]\n      ],\n      \"fresh_read_unique_LF\": 499,\n      \"complete_body_personally_read\": true,\n      \"semantic_displays_untruncated\": true,\n      \"used_scope\": \"Actual full-Gaussian selected scales, positive excess, bounded xi sector and SIE38 event, with the entire source proof independently examined for these uses.\",\n      \"old_review_vote_inherited\": false,\n      \"pin_path_metadata_check\": {\n        \"id\": \"SIE\",\n        \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/selected-original-gaussian-scales-and-positive-initial-overlap.md\",\n        \"ref\": \"bbb7ea189681fdb36349a6b4aed39fe477c414f6\",\n        \"isError\": false,\n        \"returned_blob\": \"cda7221b3a09f35cf785af12faf4fa9e2b39a30b\",\n        \"body_exactly_equals_previously_personally_read_blob\": true,\n        \"metadata\": {\n          \"bytes\": 33886,\n          \"raw_LF\": 499,\n          \"CR_bytes\": 0,\n          \"sha256\": \"3136ec2d478b6c505302ba248d2155c1c9e6a17a13fc4ca183043e4bef2511da\",\n          \"git_blob_sha1\": \"cda7221b3a09f35cf785af12faf4fa9e2b39a30b\"\n        },\n        \"pin_path_identity_pass\": true\n      }\n    },\n    {\n      \"id\": \"SIE_REVIEW\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-selected-original-gaussian-scales-and-positive-initial-overlap.md\",\n      \"pin\": \"bbb7ea189681fdb36349a6b4aed39fe477c414f6\",\n      \"identity\": {\n        \"bytes\": 21883,\n        \"raw_LF\": 188,\n        \"CR_bytes\": 0,\n        \"sha256\": \"9e943be8c71b7d61fd2546b21fd0f5016b3b55f92f539d3088aabb233098dc9a\",\n        \"git_blob_sha1\": \"2b35a6d561155d347dff5e9b0901052268bd48f2\"\n      },\n      \"source_role\": \"old_review_provenance_not_new_vote\",\n      \"personally_fresh_read_inclusive_LF\": [\n        [\n          1,\n          94\n        ],\n        [\n          95,\n          188\n        ]\n      ],\n      \"fresh_read_unique_LF\": 188,\n      \"complete_body_personally_read\": true,\n      \"semantic_displays_untruncated\": true,\n      \"used_scope\": \"Full provenance and corrected FVR attribution; not an inherited new vote.\",\n      \"old_review_vote_inherited\": false,\n      \"pin_path_metadata_check\": {\n        \"id\": \"SIE_REVIEW\",\n        \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-selected-original-gaussian-scales-and-positive-initial-overlap.md\",\n        \"ref\": \"bbb7ea189681fdb36349a6b4aed39fe477c414f6\",\n        \"isError\": false,\n        \"returned_blob\": \"2b35a6d561155d347dff5e9b0901052268bd48f2\",\n        \"body_exactly_equals_previously_personally_read_blob\": true,\n        \"metadata\": {\n          \"bytes\": 21883,\n          \"raw_LF\": 188,\n          \"CR_bytes\": 0,\n          \"sha256\": \"9e943be8c71b7d61fd2546b21fd0f5016b3b55f92f539d3088aabb233098dc9a\",\n          \"git_blob_sha1\": \"2b35a6d561155d347dff5e9b0901052268bd48f2\"\n        },\n        \"pin_path_identity_pass\": true\n      }\n    },\n    {\n      \"id\": \"SD\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/scale-density.md\",\n      \"pin\": \"bc175f5bff3d515466877fba44e8a886c1953bf3\",\n      \"identity\": {\n        \"bytes\": 15092,\n        \"raw_LF\": 358,\n        \"CR_bytes\": 0,\n        \"sha256\": \"09edb7eedf675c58345d5af7d7517c31c1c6c40858647bfaafeb15703f4b40d1\",\n        \"git_blob_sha1\": \"b0354a4e162e9373efef280f10a35c5fbd24708a\"\n      },\n      \"source_role\": \"mathematical_source_at_stated_scope\",\n      \"personally_fresh_read_inclusive_LF\": [\n        [\n          1,\n          180\n        ],\n        [\n          181,\n          358\n        ]\n      ],\n      \"fresh_read_unique_LF\": 358,\n      \"complete_body_personally_read\": true,\n      \"semantic_displays_untruncated\": true,\n      \"used_scope\": \"Only scalar SD9–20 Gaussian doubling, strict records, logarithmic density and all-real intermediate-scale ratio; dynamic consequences are not premises.\",\n      \"old_review_vote_inherited\": false,\n      \"pin_path_metadata_check\": {\n        \"id\": \"SD\",\n        \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/scale-density.md\",\n        \"ref\": \"bc175f5bff3d515466877fba44e8a886c1953bf3\",\n        \"isError\": false,\n        \"returned_blob\": \"b0354a4e162e9373efef280f10a35c5fbd24708a\",\n        \"body_exactly_equals_previously_personally_read_blob\": true,\n        \"metadata\": {\n          \"bytes\": 15092,\n          \"raw_LF\": 358,\n          \"CR_bytes\": 0,\n          \"sha256\": \"09edb7eedf675c58345d5af7d7517c31c1c6c40858647bfaafeb15703f4b40d1\",\n          \"git_blob_sha1\": \"b0354a4e162e9373efef280f10a35c5fbd24708a\"\n        },\n        \"pin_path_identity_pass\": true\n      }\n    },\n    {\n      \"id\": \"SD_REVIEW\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/scale-density-review.md\",\n      \"pin\": \"bc175f5bff3d515466877fba44e8a886c1953bf3\",\n      \"identity\": {\n        \"bytes\": 8518,\n        \"raw_LF\": 65,\n        \"CR_bytes\": 0,\n        \"sha256\": \"0f1cbc2d1c8cb2cb91d6ddf0777d8986a8e385ea60832d0e6f14b78f98166f43\",\n        \"git_blob_sha1\": \"95a45b2d19e1e59ba26402b8b6fd2397b54253e8\"\n      },\n      \"source_role\": \"old_review_provenance_not_new_vote\",\n      \"personally_fresh_read_inclusive_LF\": [\n        [\n          1,\n          65\n        ]\n      ],\n      \"fresh_read_unique_LF\": 65,\n      \"complete_body_personally_read\": true,\n      \"semantic_displays_untruncated\": true,\n      \"used_scope\": \"Full provenance/source-scope reading; not an inherited new vote.\",\n      \"old_review_vote_inherited\": false,\n      \"pin_path_metadata_check\": {\n        \"id\": \"SD_REVIEW\",\n        \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/scale-density-review.md\",\n        \"ref\": \"bc175f5bff3d515466877fba44e8a886c1953bf3\",\n        \"isError\": false,\n        \"returned_blob\": \"95a45b2d19e1e59ba26402b8b6fd2397b54253e8\",\n        \"body_exactly_equals_previously_personally_read_blob\": true,\n        \"metadata\": {\n          \"bytes\": 8518,\n          \"raw_LF\": 65,\n          \"CR_bytes\": 0,\n          \"sha256\": \"0f1cbc2d1c8cb2cb91d6ddf0777d8986a8e385ea60832d0e6f14b78f98166f43\",\n          \"git_blob_sha1\": \"95a45b2d19e1e59ba26402b8b6fd2397b54253e8\"\n        },\n        \"pin_path_identity_pass\": true\n      }\n    },\n    {\n      \"id\": \"FVR\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-moment-variance-reconstruction.md\",\n      \"pin\": \"bc175f5bff3d515466877fba44e8a886c1953bf3\",\n      \"identity\": {\n        \"bytes\": 13567,\n        \"raw_LF\": 260,\n        \"CR_bytes\": 0,\n        \"sha256\": \"a7ff46eeeab0dc094fd9249a2638ba2c1304b432cde712146f51e2171e03211a\",\n        \"git_blob_sha1\": \"f3d4960550d39e14c59c6864d57cd9a33fd62dad\"\n      },\n      \"source_role\": \"mathematical_source_at_stated_scope\",\n      \"personally_fresh_read_inclusive_LF\": [\n        [\n          1,\n          130\n        ],\n        [\n          131,\n          260\n        ]\n      ],\n      \"fresh_read_unique_LF\": 260,\n      \"complete_body_personally_read\": true,\n      \"semantic_displays_untruncated\": true,\n      \"used_scope\": \"Only unconditional Section 2 translated positive-probe and covariance comparisons, plus the GKS mixed-square input of Section 3. Later anchor inversion/full-sequence hypotheses are not premises.\",\n      \"old_review_vote_inherited\": false,\n      \"pin_path_metadata_check\": {\n        \"id\": \"FVR\",\n        \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-moment-variance-reconstruction.md\",\n        \"ref\": \"bc175f5bff3d515466877fba44e8a886c1953bf3\",\n        \"isError\": false,\n        \"returned_blob\": \"f3d4960550d39e14c59c6864d57cd9a33fd62dad\",\n        \"body_exactly_equals_previously_personally_read_blob\": true,\n        \"metadata\": {\n          \"bytes\": 13567,\n          \"raw_LF\": 260,\n          \"CR_bytes\": 0,\n          \"sha256\": \"a7ff46eeeab0dc094fd9249a2638ba2c1304b432cde712146f51e2171e03211a\",\n          \"git_blob_sha1\": \"f3d4960550d39e14c59c6864d57cd9a33fd62dad\"\n        },\n        \"pin_path_identity_pass\": true\n      }\n    },\n    {\n      \"id\": \"FVR_REVIEW\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-fourth-moment-variance-independent.md\",\n      \"pin\": \"bc175f5bff3d515466877fba44e8a886c1953bf3\",\n      \"identity\": {\n        \"bytes\": 7713,\n        \"raw_LF\": 82,\n        \"CR_bytes\": 0,\n        \"sha256\": \"ac09bddc2b3f1640bfcf545f653e2c1f11a356e2f52a492f2e58b27fc866ee72\",\n        \"git_blob_sha1\": \"775b7bf7b2b5d184791615e21a7f5a59f988a506\"\n      },\n      \"source_role\": \"old_review_provenance_not_new_vote\",\n      \"personally_fresh_read_inclusive_LF\": [\n        [\n          1,\n          82\n        ]\n      ],\n      \"fresh_read_unique_LF\": 82,\n      \"complete_body_personally_read\": true,\n      \"semantic_displays_untruncated\": true,\n      \"used_scope\": \"Full provenance and conditional-versus-unconditional scope; not an inherited new vote.\",\n      \"old_review_vote_inherited\": false,\n      \"pin_path_metadata_check\": {\n        \"id\": \"FVR_REVIEW\",\n        \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-fourth-moment-variance-independent.md\",\n        \"ref\": \"bc175f5bff3d515466877fba44e8a886c1953bf3\",\n        \"isError\": false,\n        \"returned_blob\": \"775b7bf7b2b5d184791615e21a7f5a59f988a506\",\n        \"body_exactly_equals_previously_personally_read_blob\": true,\n        \"metadata\": {\n          \"bytes\": 7713,\n          \"raw_LF\": 82,\n          \"CR_bytes\": 0,\n          \"sha256\": \"ac09bddc2b3f1640bfcf545f653e2c1f11a356e2f52a492f2e58b27fc866ee72\",\n          \"git_blob_sha1\": \"775b7bf7b2b5d184791615e21a7f5a59f988a506\"\n        },\n        \"pin_path_identity_pass\": true\n      }\n    },\n    {\n      \"id\": \"RS\",\n      \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/response-scales.md\",\n      \"pin\": \"bc175f5bff3d515466877fba44e8a886c1953bf3\",\n      \"identity\": {\n        \"bytes\": 14087,\n        \"raw_LF\": 220,\n        \"CR_bytes\": 0,\n        \"sha256\": \"30f667d266670bafc7350e785a65fd49686421c8bc5a1502dc3f0d0e2497808f\",\n        \"git_blob_sha1\": \"034fb46044e175d1402120f592871a060bcfe86d\"\n      },\n      \"source_role\": \"mathematical_source_at_stated_scope\",\n      \"personally_fresh_read_inclusive_LF\": [\n        [\n          1,\n          110\n        ],\n        [\n          111,\n          220\n        ]\n      ],\n      \"fresh_read_unique_LF\": 220,\n      \"complete_body_personally_read\": true,\n      \"semantic_displays_untruncated\": true,\n      \"used_scope\": \"Only RS11–12 finite-set critical shell/susceptibility argument; dynamics and response estimates are not premises.\",\n      \"old_review_vote_inherited\": false,\n      \"pin_path_metadata_check\": {\n        \"id\": \"RS\",\n        \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/response-scales.md\",\n        \"ref\": \"bc175f5bff3d515466877fba44e8a886c1953bf3\",\n        \"isError\": false,\n        \"returned_blob\": \"034fb46044e175d1402120f592871a060bcfe86d\",\n        \"body_exactly_equals_previously_personally_read_blob\": true,\n        \"metadata\": {\n          \"bytes\": 14087,\n          \"raw_LF\": 220,\n          \"CR_bytes\": 0,\n          \"sha256\": \"30f667d266670bafc7350e785a65fd49686421c8bc5a1502dc3f0d0e2497808f\",\n          \"git_blob_sha1\": \"034fb46044e175d1402120f592871a060bcfe86d\"\n        },\n        \"pin_path_identity_pass\": true\n      }\n    }\n  ],\n  \"primary_sources\": [\n    {\n      \"id\": \"ADC_1912_07973_v4\",\n      \"url\": \"https://arxiv.org/html/1912.07973v4\",\n      \"personally_fresh_displayed_windows\": [\n        {\n          \"ref\": \"turn163view0\",\n          \"inclusive_rendered_lines\": [\n            603,\n            689\n          ]\n        },\n        {\n          \"ref\": \"turn164view0\",\n          \"inclusive_rendered_lines\": [\n            802,\n            878\n          ]\n        },\n        {\n          \"ref\": \"turn164view1\",\n          \"inclusive_rendered_lines\": [\n            184,\n            239\n          ],\n          \"role\": \"surrounding navigation; no four-dimensional theorem adopted\"\n        },\n        {\n          \"ref\": \"turn164view2\",\n          \"inclusive_rendered_lines\": [\n            289,\n            339\n          ]\n        },\n        {\n          \"ref\": \"turn168view0\",\n          \"inclusive_rendered_lines\": [\n            221,\n            307\n          ]\n        },\n        {\n          \"ref\": \"turn168view1\",\n          \"inclusive_rendered_lines\": [\n            315,\n            393\n          ]\n        }\n      ],\n      \"used_ranges\": [\n        [\n          265,\n          275\n        ],\n        [\n          289,\n          344\n        ],\n        [\n          621,\n          679\n        ],\n        [\n          822,\n          872\n        ]\n      ],\n      \"used_items\": [\n        \"Ising inclusion and single-spin growth condition (2.2)\",\n        \"current definitions, switching, GKS ratio (3.7) and four-point formula (3.11)\",\n        \"nearest-neighbour Section 5 model scope and Proposition 5.1 MMS\",\n        \"Theorem 5.6 relative-IR statement and adjoining displayed proof context\"\n      ],\n      \"proof_scope\": \"Published theorem inputs and the displayed local identities/hypotheses were checked. This is not a whole-paper or complete reflection-positivity ancestry audit.\",\n      \"excluded\": [\n        \"The four-dimensional main Gaussian theorem and its strengthened tree bound\",\n        \"the inconsistent rendered intermediate exponent in (5.35) as a proof premise\",\n        \"unread full nonpercolation/ADS ancestry\"\n      ]\n    },\n    {\n      \"id\": \"DCT_1502_03050_v3\",\n      \"url\": \"https://arxiv.org/pdf/1502.03050v3\",\n      \"personally_fresh_displayed_windows\": [\n        {\n          \"ref\": \"turn163view1\",\n          \"inclusive_rendered_lines\": [\n            443,\n            741\n          ]\n        }\n      ],\n      \"used_ranges\": [\n        [\n          565,\n          630\n        ],\n        [\n          682,\n          706\n        ]\n      ],\n      \"used_items\": [\n        \"finite free Ising state and critical-parameter/finite-set threshold definitions\",\n        \"critical phi_beta_c(S)≥1 and adjoining shell comparison\"\n      ],\n      \"proof_scope\": \"The exact finite-set input, hypotheses and critical comment were checked directly; the elementary cubic shell application was independently checked. No whole sharpness proof was freshly audited.\",\n      \"excluded\": [\n        \"a claim of reading displayed lines 742–773 in this P53 review\",\n        \"dynamic conclusions in RS\",\n        \"replacement by periodic or plus-only correlations\"\n      ]\n    }\n  ],\n  \"unread_or_unadopted_scope\": [\n    \"RA body in this review\",\n    \"unseen TV/NMS/SBS/GPS/IM/SL ancestry\",\n    \"whole dynamic or quantum theorem chains of SD/RS\",\n    \"FVR's later anchor inversion/full-sequence theorem as an unconditional input\",\n    \"whole reflection-positivity proof ancestry\",\n    \"whole DCT sharpness proof\",\n    \"fresh whole ADS/rooted-exhaustion primary ancestry\"\n  ],\n  \"metadata_verification\": {\n    \"method\": \"Pure-JavaScript UTF-8 encoding, SHA256, Git-blob SHA1 and exact-string comparisons. Helpers self-authored and checked on known abc digest vectors; not a mathematical checker.\",\n    \"metadata_is_not_mathematical_proof\": true,\n    \"subject_count\": 1,\n    \"subject_rechecked_unchanged\": true,\n    \"source_pin_path_checks_count\": 14,\n    \"all_source_pin_path_body_and_blob_comparisons_pass\": true,\n    \"bulk_pin_fetch_display_truncated\": true,\n    \"bulk_pin_fetch_display_counted_as_new_semantic_read\": false,\n    \"compact_result_of_every_pin_fetch_inspected\": true,\n    \"complete_main_or_repository_tree_audit_performed_by_reviewer\": false,\n    \"local_filesystem_read_or_write_claimed_in_P53\": false\n  },\n  \"root_reported_remote_context\": [\n    {\n      \"commit\": \"13f43115dbbd07afcdcc68eaa1a04f1192674067\",\n      \"report\": \"Root reported a factual checkpoint with two-file whole-body/blob and complete-parent/child-tree checks, and preservation of the raw P53 source in the existing P51 output record. No P52 final vote or P53 mathematical adoption was asserted by that preservation.\",\n      \"personally_fresh_head_or_tree_audited_by_reviewer\": false\n    }\n  ],\n  \"storage_at_text_freeze\": {\n    \"medium\": \"functions.store complete raw strings and parsed JSON object\",\n    \"local_file_save_succeeded\": false,\n    \"local_file_save_claimed\": false,\n    \"filesystem_offline\": true,\n    \"reviewer_GitHub_review_blob_or_tree_created\": false,\n    \"reviewer_commit_created\": false,\n    \"reviewer_ref_updated\": false,\n    \"remote_review_transport\": \"Requires a later explicit parent authorization and a separate factual transport receipt; not part of this text freeze.\"\n  },\n  \"mathematical_analysis_completed_at\": \"2026-10-09 15:09:48 UTC\",\n  \"logical_artifacts\": {\n    \"markdown\": \"p53-nonauthor-review.md\",\n    \"json\": \"p53-nonauthor-review.json\",\n    \"identity_receipt\": \"p53-nonauthor-final-review-identities.json\"\n  },\n  \"review_md_identity\": {\n    \"bytes\": 26386,\n    \"raw_LF\": 320,\n    \"CR_bytes\": 0,\n    \"sha256\": \"975596e1b50d3579665e31e5a26eae39ed548e1f1f098120ee915c12f46bee8e\",\n    \"git_blob_sha1\": \"90e2f0ea3704560ba6e418e72b9ee47ef0c1dbe0\"\n  },\n  \"final_review_text_readback_status\": \"The separate final identity receipt records the actual whole-text readback gate; this JSON does not certify its own future readback.\",\n  \"original_goals\": {\n    \"O1\": \"OPEN\",\n    \"O2\": \"OPEN\",\n    \"O3\": \"OPEN\",\n    \"O4\": \"OPEN\",\n    \"O5\": \"OPEN\"\n  }\n}\n"
+      },
+      {
+        "logical_artifact": "p53-nonauthor-final-review-identities.json",
+        "identity": {
+          "bytes": 4822,
+          "LF": 158,
+          "CR_bytes": 0,
+          "sha256": "9889eda0d702159fe4ae27259fa377949de8abe369a96655a7693a6c2ec00abb",
+          "git_blob_sha1": "8b558df8bf0643d70401516a7bc55cc25e082b14"
+        },
+        "raw_text": "{\n  \"status\": \"final_frozen_nonauthor_review\",\n  \"unit\": \"Ising 3.3.1\",\n  \"batch\": \"P53\",\n  \"reviewer\": \"/root/p42_nonauthor_review\",\n  \"verdict\": \"PASS\",\n  \"subject_count\": 1,\n  \"scope\": \"One complete immutable P53 manuscript including its inline source record; equations (1)–(14) with actual selected-scale and unpaid-cost limits.\",\n  \"analytic_group_count\": 36,\n  \"required_mathematical_changes\": [],\n  \"open_mathematical_blockers\": [],\n  \"reviewer_contributed_candidate\": false,\n  \"reviewer_contributed_mathematical_repair\": false,\n  \"author_checks_or_old_votes_used_as_new_vote\": false,\n  \"P52_unsaved_unfrozen_review_attempt_is_a_vote\": false,\n  \"frozen_at_UTC\": \"2026-10-09 15:16:15 UTC\",\n  \"storage\": \"In-memory functions.store. These are logical artifact names, not existing filesystem paths.\",\n  \"artifacts\": {\n    \"markdown\": {\n      \"logical_name\": \"p53-nonauthor-review.md\",\n      \"store_key\": \"p53_nonauthor_review_md_frozen_raw\",\n      \"bytes\": 26386,\n      \"raw_LF\": 320,\n      \"CR_bytes\": 0,\n      \"sha256\": \"975596e1b50d3579665e31e5a26eae39ed548e1f1f098120ee915c12f46bee8e\",\n      \"git_blob_sha1\": \"90e2f0ea3704560ba6e418e72b9ee47ef0c1dbe0\"\n    },\n    \"json\": {\n      \"logical_name\": \"p53-nonauthor-review.json\",\n      \"store_key\": \"p53_nonauthor_review_json_frozen_raw\",\n      \"bytes\": 56523,\n      \"raw_LF\": 1208,\n      \"CR_bytes\": 0,\n      \"sha256\": \"46fdcdf7478518d287abdf4bce2270c1366527e64204edd06885fb20db417d66\",\n      \"git_blob_sha1\": \"effc4b1a63de03349c0515add3acf997ecdfdbe8\"\n    }\n  },\n  \"complete_personal_final_review_text_readback\": {\n    \"markdown_inclusive_LF\": [\n      [\n        1,\n        160\n      ],\n      [\n        161,\n        320\n      ]\n    ],\n    \"json_inclusive_LF\": [\n      [\n        1,\n        240\n      ],\n      [\n        241,\n        480\n      ],\n      [\n        481,\n        720\n      ],\n      [\n        721,\n        960\n      ],\n      [\n        961,\n        1208\n      ]\n    ],\n    \"all_displays_untruncated\": true,\n    \"complete_original_target_read_inclusive_LF\": [\n      [\n        1,\n        180\n      ],\n      [\n        181,\n        360\n      ]\n    ],\n    \"embedded_author_source_record_inclusive_LF\": [\n      323,\n      360\n    ],\n    \"complete_mathematical_read_is_not_inferred_from_hashes\": true\n  },\n  \"subject_identity\": {\n    \"bytes\": 25099,\n    \"raw_LF\": 360,\n    \"CR_bytes\": 0,\n    \"sha256\": \"e29adeede8101d6e13d760b5b7e6715191fb98d0e713db721ca33a2f1e757309\",\n    \"git_blob_sha1\": \"ece6c0daaefea9a6fe8baeb1cc433bf931bf21fd\"\n  },\n  \"all_one_subject_rechecked_unchanged\": true,\n  \"last_subject_refetch\": {\n    \"requested_blob\": \"ece6c0daaefea9a6fe8baeb1cc433bf931bf21fd\",\n    \"rechecked_at\": \"2026-10-09 15:09:48 UTC\",\n    \"isError\": false,\n    \"whole_raw_string_equals_first_fetch\": true,\n    \"identity\": {\n      \"bytes\": 25099,\n      \"raw_LF\": 360,\n      \"CR_bytes\": 0,\n      \"sha256\": \"e29adeede8101d6e13d760b5b7e6715191fb98d0e713db721ca33a2f1e757309\",\n      \"git_blob_sha1\": \"ece6c0daaefea9a6fe8baeb1cc433bf931bf21fd\"\n    },\n    \"all_one_subject_rechecked_unchanged\": true\n  },\n  \"source_scope_summary\": {\n    \"fresh_immutable_body_count\": 14,\n    \"full_body_count\": 11,\n    \"selected_body_count\": 3,\n    \"fresh_personal_source_LF\": 3302,\n    \"old_review_votes_reused\": 0,\n    \"pin_path_checks\": 14,\n    \"primary_ranges\": \"Exact personally displayed/used ADC and DCT ranges in companion JSON; no whole-paper or whole-unseen-ancestry assertion.\"\n  },\n  \"metadata_structural_gates\": {\n    \"strict_JSON_roundtrip\": true,\n    \"exact_subject_count_one\": true,\n    \"analytic_group_count_36\": true,\n    \"all_analytic_groups_pass\": true,\n    \"no_required_changes\": true,\n    \"no_open_target_blockers\": true,\n    \"no_four_target_template_assertion\": true,\n    \"metadata_gates_separate\": true,\n    \"all_source_pins_checked\": true,\n    \"source_fresh_LF_count\": true,\n    \"MD_identity_matches_ledger\": true,\n    \"all_one_subject_rechecked_unchanged\": true,\n    \"independence\": true\n  },\n  \"preservation_boundary\": {\n    \"local_file_created\": false,\n    \"local_file_save_succeeded\": false,\n    \"GitHub_review_blob_or_tree_created_before_this_text_freeze\": false,\n    \"commit_created\": false,\n    \"ref_updated\": false,\n    \"author_target_modified\": false,\n    \"old_review_or_peer_modified\": false,\n    \"root_reported_checkpoint_is_reviewer_fresh_tree_audit\": false,\n    \"future_transport_requires_separate_authorization\": true\n  },\n  \"remaining_limits\": [\n    \"No proof that an arbitrary collapse sequence meets SIE's selected set.\",\n    \"No proof of a selected small-deficit sequence's existence.\",\n    \"No late original KL, completed bounded-response, exterior, or projected-density-excess upper payment.\",\n    \"No P52 mathematical dependence.\"\n  ],\n  \"original_goals\": {\n    \"O1\": \"OPEN\",\n    \"O2\": \"OPEN\",\n    \"O3\": \"OPEN\",\n    \"O4\": \"OPEN\",\n    \"O5\": \"OPEN\"\n  }\n}\n"
+      }
+    ],
+    "review_transport": {
+      "kind": "unattached_object_transport_before_root_delivery",
+      "base_tree": "457095dc4e95f4fe3c39589c79903639157e63c0",
+      "tree": "07e424dc25c8eb213c9ec28b2c49fd80bacb0f99",
+      "actor": "/root/p42_nonauthor_review",
+      "actor_reported_complete_scope_check": "Exactly three new own-unit review leaves and necessary tree ancestors; all prior entry SHA/type/mode identities retained.",
+      "root_full_raw_blob_fetch_and_identity_comparison": true,
+      "actor_verified_utc": "2026-10-09 15:18:23 UTC",
+      "commit_created": false,
+      "ref_updated": false,
+      "historical_cache_only_freeze_wording_preserved": true
+    },
+    "root_acceptance": {
+      "unit": "Ising 3.3.1",
+      "batch": "P53",
+      "recorded_utc": "2026-10-09 15:27:17 UTC",
+      "status": "ROOT_ACCEPTS_NARROW_REVIEWED_MATHEMATICAL_SCOPE; CANONICAL_PLAN_AND_FILE_SET_INTEGRATION_PENDING",
+      "root_role": "Mathematical author and adopting investigator; no independent review vote.",
+      "independent_reviewer": "/root/p42_nonauthor_review",
+      "independent_review_verdict": "PASS",
+      "independent_review_subject_count": 1,
+      "analytic_group_count": 36,
+      "all_analytic_groups_pass": true,
+      "required_mathematical_changes": [],
+      "open_target_mathematical_blockers": [],
+      "root_whole_reads": [
+        {
+          "logical_artifact": "p53-selected-initial-crossing-unreviewed-draft.md",
+          "identity": {
+            "bytes": 25099,
+            "LF": 360,
+            "CR_bytes": 0,
+            "sha256": "e29adeede8101d6e13d760b5b7e6715191fb98d0e713db721ca33a2f1e757309",
+            "git_blob_sha1": "ece6c0daaefea9a6fe8baeb1cc433bf931bf21fd"
+          },
+          "ranges": [
+            [
+              1,
+              180
+            ],
+            [
+              181,
+              360
+            ]
+          ],
+          "embedded_source_record_reread": [
+            [
+              323,
+              360
+            ]
+          ],
+          "whole": true
+        },
+        {
+          "logical_artifact": "p53-nonauthor-review.md",
+          "identity": {
+            "bytes": 26386,
+            "LF": 320,
+            "CR_bytes": 0,
+            "sha256": "975596e1b50d3579665e31e5a26eae39ed548e1f1f098120ee915c12f46bee8e",
+            "git_blob_sha1": "90e2f0ea3704560ba6e418e72b9ee47ef0c1dbe0"
+          },
+          "ranges": [
+            [
+              1,
+              160
+            ],
+            [
+              161,
+              320
+            ]
+          ],
+          "whole": true
+        },
+        {
+          "logical_artifact": "p53-nonauthor-review.json",
+          "identity": {
+            "bytes": 56523,
+            "LF": 1208,
+            "CR_bytes": 0,
+            "sha256": "46fdcdf7478518d287abdf4bce2270c1366527e64204edd06885fb20db417d66",
+            "git_blob_sha1": "effc4b1a63de03349c0515add3acf997ecdfdbe8"
+          },
+          "ranges": [
+            [
+              1,
+              260
+            ],
+            [
+              261,
+              520
+            ],
+            [
+              521,
+              800
+            ],
+            [
+              801,
+              1040
+            ],
+            [
+              1041,
+              1208
+            ]
+          ],
+          "whole": true
+        },
+        {
+          "logical_artifact": "p53-nonauthor-final-review-identities.json",
+          "identity": {
+            "bytes": 4822,
+            "LF": 158,
+            "CR_bytes": 0,
+            "sha256": "9889eda0d702159fe4ae27259fa377949de8abe369a96655a7693a6c2ec00abb",
+            "git_blob_sha1": "8b558df8bf0643d70401516a7bc55cc25e082b14"
+          },
+          "ranges": [
+            [
+              1,
+              158
+            ]
+          ],
+          "whole": true
+        }
+      ],
+      "all_listed_semantic_displays_untruncated": true,
+      "root_new_peer_source_reading": {
+        "recorded_utc": "2026-10-09 15:06:58 UTC",
+        "read_type": "root full personal reading of immutable peer mathematical sources; selective adoption is narrower than the read scope",
+        "entries": [
+          {
+            "key": "FVR",
+            "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-moment-variance-reconstruction.md",
+            "ref": "bc175f5bff3d515466877fba44e8a886c1953bf3",
+            "bytes": 13567,
+            "LF": 260,
+            "CR_bytes": 0,
+            "sha256": "a7ff46eeeab0dc094fd9249a2638ba2c1304b432cde712146f51e2171e03211a",
+            "git_blob_sha1": "f3d4960550d39e14c59c6864d57cd9a33fd62dad",
+            "ranges": [
+              [
+                1,
+                140
+              ],
+              [
+                141,
+                260
+              ]
+            ],
+            "untruncated": true,
+            "adoption_scope": "Only unconditional translated-probe comparison and mixed-square inequalities; no anchor/full-field convergence or pure-power assertion."
+          },
+          {
+            "key": "FVRReview",
+            "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-fourth-moment-variance-independent.md",
+            "ref": "bc175f5bff3d515466877fba44e8a886c1953bf3",
+            "bytes": 7713,
+            "LF": 82,
+            "CR_bytes": 0,
+            "sha256": "ac09bddc2b3f1640bfcf545f653e2c1f11a356e2f52a492f2e58b27fc866ee72",
+            "git_blob_sha1": "775b7bf7b2b5d184791615e21a7f5a59f988a506",
+            "ranges": [
+              [
+                1,
+                82
+              ]
+            ],
+            "untruncated": true,
+            "adoption_scope": "Source reviewer scope and conditional theorem boundary."
+          },
+          {
+            "key": "SD",
+            "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/scale-density.md",
+            "ref": "bc175f5bff3d515466877fba44e8a886c1953bf3",
+            "bytes": 15092,
+            "LF": 358,
+            "CR_bytes": 0,
+            "sha256": "09edb7eedf675c58345d5af7d7517c31c1c6c40858647bfaafeb15703f4b40d1",
+            "git_blob_sha1": "b0354a4e162e9373efef280f10a35c5fbd24708a",
+            "ranges": [
+              [
+                1,
+                150
+              ],
+              [
+                151,
+                245
+              ],
+              [
+                246,
+                358
+              ]
+            ],
+            "untruncated": true,
+            "adoption_scope": "Only SD9–SD20 scalar Gaussian susceptibility and actual strict-record selection, not the heat-bath response conclusions."
+          },
+          {
+            "key": "SDReview",
+            "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/scale-density-review.md",
+            "ref": "bc175f5bff3d515466877fba44e8a886c1953bf3",
+            "bytes": 8518,
+            "LF": 65,
+            "CR_bytes": 0,
+            "sha256": "0f1cbc2d1c8cb2cb91d6ddf0777d8986a8e385ea60832d0e6f14b78f98166f43",
+            "git_blob_sha1": "95a45b2d19e1e59ba26402b8b6fd2397b54253e8",
+            "ranges": [
+              [
+                1,
+                65
+              ]
+            ],
+            "untruncated": true,
+            "adoption_scope": "Reviewed scalar source and strict-record quantifiers."
+          },
+          {
+            "key": "RS",
+            "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/response-scales.md",
+            "ref": "bc175f5bff3d515466877fba44e8a886c1953bf3",
+            "bytes": 14087,
+            "LF": 220,
+            "CR_bytes": 0,
+            "sha256": "30f667d266670bafc7350e785a65fd49686421c8bc5a1502dc3f0d0e2497808f",
+            "git_blob_sha1": "034fb46044e175d1402120f592871a060bcfe86d",
+            "ranges": [
+              [
+                1,
+                125
+              ],
+              [
+                126,
+                220
+              ]
+            ],
+            "untruncated": true,
+            "adoption_scope": "Only critical finite-set shell bound RS11–RS12; no dynamic response result."
+          }
+        ]
+      },
+      "root_new_primary_source_reading": {
+        "recorded_utc": "2026-10-09 15:08:36 UTC",
+        "entries": [
+          {
+            "id": "ADC1912.07973v4",
+            "url": "https://arxiv.org/html/1912.07973v4",
+            "fresh_relevant_ranges": [
+              [
+                621,
+                679
+              ]
+            ],
+            "source_ref": "turn167view2",
+            "scope": "Section 5 n.n.f./Ising infinite-state scope and Proposition 5.1 MMS (5.3)–(5.4).",
+            "whole_paper_read": false
+          },
+          {
+            "id": "ADC1912.07973v4-PDF",
+            "url": "https://arxiv.org/pdf/1912.07973v4",
+            "fresh_relevant_ranges": [
+              [
+                1501,
+                1578
+              ],
+              [
+                1901,
+                1937
+              ],
+              [
+                1938,
+                2068
+              ],
+              [
+                605,
+                621
+              ],
+              [
+                627,
+                691
+              ]
+            ],
+            "source_refs": [
+              "turn165view0",
+              "turn167view0",
+              "turn167view1"
+            ],
+            "scope": "Displayed finite switching and infinite four-point identities; full MMS statement; Theorem 5.6 (5.24), critical continuity extension and adjoining proof displays inspected. The (5.35) prefactor as rendered is not used; no complete independent reflection-positivity ancestry or four-dimensional main-theorem adoption.",
+            "whole_paper_read": false
+          },
+          {
+            "id": "DCT1502.03050v3",
+            "url": "https://arxiv.org/pdf/1502.03050v3",
+            "fresh_relevant_ranges": [
+              [
+                565,
+                630
+              ],
+              [
+                682,
+                706
+              ]
+            ],
+            "source_ref": "turn165view1",
+            "scope": "Free-state definitions, finite-set threshold equality and critical finite-set inequality and shell-comparison display. No whole sharpness proof claimed.",
+            "whole_paper_read": false
+          }
+        ]
+      },
+      "root_retained_personal_reading": "Own CR/IH/UF/GN/SP/FD/KS proof scopes and SIE 499 LF plus its 188 LF review were previously personally read. This record does not relabel prior reads as fresh or borrow another agent's source reading.",
+      "root_proof_assessment": [
+        "The unchanged CR stop keeps the crossing answer and its overshoot; normal-completion and prospective-guard losses yield the bounded-sector crossing mass estimate under the original finite first-source measure.",
+        "For positive retained mass, the crossing initial density is bounded by K_A/n_A. Only its finite entropy is subtracted; possibly infinite conditional history information is retained. The joint cross/failure chain gives the original predictable fee lower bound with Gamma(A) log 2 and zero-safe null sectors.",
+        "SIE's actual selected initial sector retains at least d/2 excess, with bounded xi. Its logarithmic-density statement is preserved exactly; it does not locate an arbitrary deficit-collapse sequence.",
+        "The all-real q_* <= 8 delta estimate is existing GN9, reconstructed with original full Gaussian normalization. MMS at macroscopic separation gives G <= C delta, which passes every fixed unchanged FD exponent gamma < 1 initially.",
+        "No late information upper, actual bounded-response payment, all-scale selected-sequence interception or original field/conformal conclusion is obtained."
+      ],
+      "source_priority": "All units are equal-status. The source statements and proof scopes, not unit identity or old review votes, govern reuse.",
+      "accepted_conclusions": [
+        "Original bounded initial sector gives n_A≥e_A−Lambda delta (1+1/(1−rho)) for the unchanged CR crossing observation.",
+        "For n_A>0, finite initial crossing entropy gives I_A^C≥log(Lambda/K_A), without an initial IP-H or stopped L^p premise.",
+        "The exact original predictable KL fee obeys C_A^nu≥n_A log(Lambda/K_A)−Gamma(A) log 2, allowing infinite history information.",
+        "SIE's same-model selected-scale event A_R has retained original excess at least d/2 and uniformly bounded xi.",
+        "The actual full Gaussian component comparison gives q_*(R)≤8 delta_R for every R>0.",
+        "At fixed macroscopic separation and the stated integer cutoff, full-space G(x−y)≤C_vartheta delta_R.",
+        "The unchanged entire FD range gamma=alpha+theta/2<1 passes the strict initial mark test on A_R at small positive deficits.",
+        "At selected small-deficit scales, n_A≥d/4 and the original predictable fee has the explicit logarithmic lower bound of (14)."
+      ],
+      "limitations": [
+        "The selected real scale set has lower logarithmic density at least 1/5 but need not intersect an arbitrary deficit-collapse sequence.",
+        "The manuscript does not establish existence of a small-deficit sequence inside the selected set.",
+        "No whole-initial-density or stopped-density L^p bound is proved.",
+        "Later prefix source tests do not follow solely from the initial target-mark bound.",
+        "No late original KL upper bound, completed bounded-response I_R payment, source-sensitive exterior payment or projected-density-excess payment is proved.",
+        "No fee under another current experiment can be substituted for the original predictable fee.",
+        "No P52 mathematical conclusion or unfinalized P52 vote is a premise.",
+        "All O1–O5 remain OPEN."
+      ],
+      "metadata_gate": {
+        "exact_author_binding": true,
+        "review_MD_bound_in_JSON": true,
+        "delivery_subject_binding": true,
+        "strict_JSON_parse": true,
+        "source_count": 14,
+        "reviewer_fresh_source_LF": 3302,
+        "method": "Pure-JavaScript exact UTF-8/SHA256/Git-blob SHA1 and structural comparisons, separate from manual proof reading.",
+        "mathematical_checker_claimed": false
+      },
+      "maintenance": {
+        "filesystem_status": "Execution environment offline; no restoration observed.",
+        "local_materialization_and_checker_run": false,
+        "plan_or_file_set_changed": false,
+        "scope": "Existing two output files only. The ENTRY.md requirement to materialize all own files and referenced peer paths and run the maintenance checker before plan/file-set integration remains pending. A remote tree manifest is not represented as that gate.",
+        "canonical_registry_integration": "PENDING_ENVIRONMENT_RESTORATION"
+      },
+      "P52": {
+        "final_saved_review_vote": false,
+        "adopted": false,
+        "pending_scope_preserved": true
+      },
+      "original_obligations": {
+        "O1": "OPEN",
+        "O2": "OPEN",
+        "O3": "OPEN",
+        "O4": "OPEN",
+        "O5": "OPEN"
+      },
+      "late_prepublication_source_comparison": {
+        "recorded_utc": "2026-10-09 15:32:43 UTC",
+        "kind": "Root late prepublication source comparison; not a new P53 proof premise or independent vote",
+        "entries": [
+          {
+            "id": "SNC",
+            "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/selected-initial-excess-and-original-late-cost.md",
+            "ref": "2468e9062e999a97f9db1f9009a05db08338ca61",
+            "identity": {
+              "bytes": 19241,
+              "LF": 177,
+              "CR_bytes": 0,
+              "sha256": "8cb955c06248708bd3fcbf000100d9ec1b5732b16238cb17f83481e1768b1a8e",
+              "git_blob_sha1": "b2fbd1b01b487a8e1149c408028d436be9583088"
+            },
+            "whole_read_ranges": [
+              [
+                1,
+                130
+              ],
+              [
+                131,
+                177
+              ]
+            ],
+            "scope": "SNC3–13 bounded-sector potential/terminal estimate and original late bounded-response/lift lower comparison; SNC14 keeps the original FD high-G mark discard. These are concurrent/source results, not new P53 conclusions."
+          },
+          {
+            "id": "SNC_review",
+            "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-selected-initial-excess-and-original-late-cost.md",
+            "ref": "2468e9062e999a97f9db1f9009a05db08338ca61",
+            "identity": {
+              "bytes": 19959,
+              "LF": 79,
+              "CR_bytes": 0,
+              "sha256": "0fc8b441842ef4b7b50c692a96df95f9153f1d52c30268fde8708f4dee30b2e9",
+              "git_blob_sha1": "88246f78aaf73c05592ac58ce3569c808554c89b"
+            },
+            "whole_read_ranges": [
+              [
+                1,
+                40
+              ],
+              [
+                41,
+                79
+              ]
+            ],
+            "scope": "Complete source review and corrected stopped-density boundary. Its PASS is not a vote for P53."
+          },
+          {
+            "id": "SUI",
+            "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/initial-gaussian-likelihood-moments-on-positive-density-scales.md",
+            "ref": "1c3a6cbe255be6c3823fcbd6295b958ee398ffc3",
+            "identity": {
+              "bytes": 19246,
+              "LF": 252,
+              "CR_bytes": 0,
+              "sha256": "6ee2e150c6dbb83ab6ddc729c8e2969b94e0b638d9f75fb9e12fbd859a966a0e",
+              "git_blob_sha1": "b64e3371ef83896c6851a32e173510df3d264090"
+            },
+            "whole_read_ranges": [
+              [
+                1,
+                126
+              ],
+              [
+                127,
+                252
+              ]
+            ],
+            "scope": "SUI5 already gives full original xi moments for each fixed 1<p<6/5 on the same E_(1/2); this is a stronger whole-prior initial-control alternative. It is not adopted as a needed premise of the frozen P53 proof.",
+            "canonical_wrapper_removed_identity": {
+              "bytes": 18859,
+              "LF": 250,
+              "CR_bytes": 0,
+              "sha256": "81d136da0475ebafe88b26b8bbd295252b6eba0b967bea6612b82e99d000261d",
+              "git_blob_sha1": "4799efb01bfae7358963d76dbc23d8c866fe4149"
+            },
+            "canonical_frozen_main_binding_exact": true
+          },
+          {
+            "id": "SUI_review",
+            "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-initial-gaussian-likelihood-moments-on-positive-density-scales.md",
+            "ref": "1c3a6cbe255be6c3823fcbd6295b958ee398ffc3",
+            "identity": {
+              "bytes": 18872,
+              "LF": 107,
+              "CR_bytes": 0,
+              "sha256": "44f4370711b15e4c340d9f0988e381765dffc13960764c5bd73626f553307110",
+              "git_blob_sha1": "c63a98630ed87d276df251c6701fa2b5856da75b"
+            },
+            "whole_read_ranges": [
+              [
+                1,
+                54
+              ],
+              [
+                55,
+                107
+              ]
+            ],
+            "scope": "Complete source review and whole-prior/common-identical-kernel limitations. No inherited P53 vote."
+          }
+        ],
+        "all_semantic_displays_untruncated": true,
+        "primary": {
+          "url": "https://arxiv.org/html/1912.07973v4",
+          "source_ref": "turn169view0",
+          "fresh_relevant_ranges": [
+            [
+              1487,
+              1560
+            ]
+          ],
+          "scope": "Appendix A.3 Proposition A.6 and complete displayed finite-tube proof, restricted to the delta transverse test and positive axial moment measure. No general transverse or whole-paper adoption."
+        },
+        "assessment": "P53 does not own SIE/SD selection, GN9 q_* <=8 delta, or the first removal of an H-type initial-control assumption on selected scales. SUI supplies an existing stronger whole-prior initial moment route; SNC supplies the existing bounded-sector late-response comparison. The frozen P53 direct crossing-entropy and macroscopic G0<=C delta derivations remain correct on their declared scope. No exclusive priority is asserted, and no unread SUI/PR ancestry is imported as a premise.",
+        "future_interface": "Testing the exact SNC14 FD mark charge against the independently reviewed P53 initial bound is separate new work. It is not silently included in P53's 36-group vote."
+      }
+    },
+    "new_mathematical_scope": [
+      "Original bounded initial sector gives n_A≥e_A−Lambda delta (1+1/(1−rho)) for the unchanged CR crossing observation.",
+      "For n_A>0, finite initial crossing entropy gives I_A^C≥log(Lambda/K_A), without an initial IP-H or stopped L^p premise.",
+      "The exact original predictable KL fee obeys C_A^nu≥n_A log(Lambda/K_A)−Gamma(A) log 2, allowing infinite history information.",
+      "SIE's same-model selected-scale event A_R has retained original excess at least d/2 and uniformly bounded xi.",
+      "The actual full Gaussian component comparison gives q_*(R)≤8 delta_R for every R>0.",
+      "At fixed macroscopic separation and the stated integer cutoff, full-space G(x−y)≤C_vartheta delta_R.",
+      "The unchanged entire FD range gamma=alpha+theta/2<1 passes the strict initial mark test on A_R at small positive deficits.",
+      "At selected small-deficit scales, n_A≥d/4 and the original predictable fee has the explicit logarithmic lower bound of (14)."
+    ],
+    "remaining_limits": [
+      "The selected real scale set has lower logarithmic density at least 1/5 but need not intersect an arbitrary deficit-collapse sequence.",
+      "The manuscript does not establish existence of a small-deficit sequence inside the selected set.",
+      "No whole-initial-density or stopped-density L^p bound is proved.",
+      "Later prefix source tests do not follow solely from the initial target-mark bound.",
+      "No late original KL upper bound, completed bounded-response I_R payment, source-sensitive exterior payment or projected-density-excess payment is proved.",
+      "No fee under another current experiment can be substituted for the original predictable fee.",
+      "No P52 mathematical conclusion or unfinalized P52 vote is a premise.",
+      "All O1–O5 remain OPEN."
+    ],
+    "current_route": "Original NS stopped capture/source-response payment; fixed-L unchanged-reference original-plane fine-count KL remains the sole challenger.",
+    "maintenance": {
+      "existing_output_paths_only": true,
+      "plan_changed": false,
+      "file_set_changed": false,
+      "canonical_file_count": 1435,
+      "local_materialization_completed": false,
+      "local_checker_run": false,
+      "local_zero_repack_run": false,
+      "reason": "Execution environment remains offline. ENTRY.md's actual-file materialization and maintenance gate for plan/file-set integration is pending; a remote tree inventory is not used as its substitute.",
+      "frozen_raw_bodies_archived_without_rewriting": true
+    },
+    "publication_at_assembly": {
+      "status": "NOT_YET_CREATED_OR_VERIFIED",
+      "scope": "A later actual commit/ref/body/tree observation will be recorded after it occurs; no future child hash is prefilled."
+    },
+    "P52_adopted": false,
+    "P54_or_P55_adopted_in_this_record": false,
+    "original_obligations": {
+      "O1": "OPEN",
+      "O2": "OPEN",
+      "O3": "OPEN",
+      "O4": "OPEN",
+      "O5": "OPEN"
+    },
+    "prewrite_refresh": {
+      "previous_head": "2468e9062e999a97f9db1f9009a05db08338ca61",
+      "actual_new_parent": "c1ecca5bb95e9095b6492eb96020f989ca8e3f83",
+      "own_unchanged": true,
+      "peer_leaf_changes_from_original_checkpoint": 472
+    }
   }
 }
