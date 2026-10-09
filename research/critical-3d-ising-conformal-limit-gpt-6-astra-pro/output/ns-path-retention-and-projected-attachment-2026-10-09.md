@@ -324,3 +324,52 @@ Root 在发布前全文读了 SUI 252 LF及其107 LF审稿、SNC-v2 177 LF及其
 原始 NS stopped capture/source-response 继续作为唯一主路，固定 \(L\)、不变参照的原平面 fine-count KL 继续作为唯一不同 challenger。P54 的尺度转移和 P55 的有限查询费用在各自新审通过前均不在本节提前采用。
 
 此前实际检查点已发布为 [13f43115](https://github.com/ACACIA0047/ising-model/commit/13f43115dbbd07afcdcc68eaa1a04f1192674067)，其两件全文、blob及完整父子树于15:05:24 UTC核准。该真实回执已经纳入本次 JSON。当前预发布只读核对以c1ecca5b为父状态：本 unit 的1435件正式文件仍与该检查点相同，之后472项 peer 叶变化保持在新父树中。此次拟写范围仍恰为本 output 的 MD/JSON 两件；新提交的实际回读结果只在操作发生并核验后记录。
+
+## 9. P54：同一实际末次记录区间的四次幂缺陷比较
+
+P54 最终 v3（276 LF，含来源账）已完成**一个完整非作者新审、28个分析组全部 PASS**。Root 已全文读最终作者稿、268 LF审稿、822 LF审阅账和186 LF最终身份记录，在2026-10-09 15:42:10 UTC接受其限定标量范围。本 JSON 保存两版作者原文及全部三件新审原文；先前 v2 与所有冻结历史措辞保持原样。
+
+### 9.1 实际记录结构给出的比较
+
+继续使用同一个 \(\mathscr E=\mathcal E_{1/2}\)。令
+\[
+ h_j=\log_2\Xi(2^j)-j/2,\qquad
+ \Xi(r)=\sum_z e^{-|z|^2/(4r^2)}G(z).
+\]
+若充分大的 \(R\notin\mathscr E\)，取 \(j=\lfloor\log_2R\rfloor\)，令 \(i=i(R)\) 为不超过 \(j\) 的最后一个**严格**记录。则对整个实际上一记录区间 \(s\in[2^i,2^{i+1})\)，
+\[
+ V_s\ge c(s/R)^{7/2}V_R,\qquad
+ \boxed{\ \delta_s\le C(R/s)^4\delta_R.\ }
+\]
+证明保留真实记录索引与半开端点：\(h_i\ge h_j\) 给出 \(\Xi\) 的 \(1/2\) 次幂比较；原始方差另带体积三次幂。方差比较平方后是七次幂，再由完整四点共同平移求和扣回分子三次幂，得到四。后来与最大值相等的点没有被提升成新的严格记录。已经属于 \(\mathscr E\) 的 \(R\) 无需作这次反向转移。
+
+### 9.2 已有结果的归属与未付尺度缺口
+
+常数一的全正实数方差六次幂、缺陷十二次幂、四点共同平移分子三次幂以及一般反向九/七次幂，均已由 **3.3.5 的 GW4、GW10–14** 给出；P54 v3 明确按已有机制重证。其一般窗口/记录缺口问题也已有 GW15–19 的表述。Root 直接读了所用短证明、归一化和对应审稿范围；最终新审另完成了 GW 主稿1018 LF及旧审稿189 LF全读。各自阅读范围分别记账，旧 GW 的 PASS 不计作 P54 新票。
+
+- [GW 原证明与明确的原始尺度域](https://github.com/ACACIA0047/ising-model/blob/2b1af5fde9312997a3d5032061f80518014943d8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/growing-scale-defect-propagation.md)
+- [GW 原审稿及所绑定的 v2](https://github.com/ACACIA0047/ising-model/blob/2b1af5fde9312997a3d5032061f80518014943d8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-growing-scale-defect-propagation.md)
+
+由本稿使用的线性下增长与二次上增长，目前只得到
+\[
+ 2^{i(R)}\ge cR^{1/3}.
+\]
+它保证上一记录尺度最终也趋于无穷，却只把缺陷上界变成 \(CR^{8/3}\delta_R\)，不能由 \(\delta_R\to0\) 推出该上界趋零。
+
+更精确地，对固定诊断窗口，
+\[
+ \mathscr E\cap[R\delta_R^{1/8},R]\ne\varnothing
+ \quad\Longleftrightarrow\quad
+ R\delta_R^{1/8}<2^{i(R)+1}.
+\]
+等号不够，因为记录区间右端不包含在内。若该交集实际非空，同一上一记录区间可取到 \(\delta_s\le C\sqrt{\delta_R}\)。仍未付掉的量是
+\[
+ \delta_R\left(\frac{R}{2^{i(R)}}\right)^4.
+\]
+本稿没有证明它沿任意实际缺陷趋零序列趋零，也没有把它增加为原问题的新假设。不同尺度的条件 current 历史、第二源、查询整数 counts 与完成核始终没有相互替换。
+
+### 9.3 主路回到原始费用
+
+P53/P54 所得是选定尺度上的初始信息比较和标量转移界。接下来的工作继续针对原始 \(P/\mathsf H\) 的物理 attachment 与 retained-response 费用，尤其查询索引已大、Gaussian 加权时钟仍小的中段；进一步初始矩、标量构造或另选尺度集不能代替这个付款。P55、P56 在本节仍未提前采用。
+
+P53 的实际提交 [ab0810cb](https://github.com/ACACIA0047/ising-model/commit/ab0810cb7fc809063e09eac4687c1f383a82cbab) 已于15:38:16 UTC完成两文件全文和完整父子树核验，472项并发 peer 叶改动全部保留；其真实回执现在已纳入 JSON。本批仍仅使用原有两件 output，正式索引整合等待实际文件维护门恢复。**O1–O5 全部保持 OPEN。**
