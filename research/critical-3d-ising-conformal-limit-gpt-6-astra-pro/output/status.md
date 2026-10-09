@@ -135,7 +135,7 @@ Current obligations, source qualifications, claim dependencies and route decisio
 
 Finite arbitrary-source determinant domination; all-real original weighted-TV payment for at least one good post-original-source; dominated common-answer mass comparison and H=zlog(1+z) lower bound on original complementary KL; same-H power threshold 0<s<1/2 leaves both post-original-sources weak with original n_A retained and stated pre-source corollaries.
 
-[Proof](../work/ns-source-determinant-retention.md) | [Source record](../input/sources/ns-source-determinant-retention.json). written derivation prepared for publication; complete independent nonauthor PASS covers final316LF/SD1–25 and author84LF ledger. No proof revision required. Old280LF identity and pending author stages remain history; no mathematical program or original O1–O5 closure.
+[Proof](../work/ns-source-determinant-retention.md) | [Source record](../input/sources/ns-source-determinant-retention.json). published written derivation; complete independent nonauthor PASS covers final316LF/SD1–25 and author84LF ledger. No proof revision required. Old280LF identity and pending author stages remain history; no mathematical program or original O1–O5 closure. Content 09afbf398b3634aa15335feadfd08aae871c1be5 and all12 changed files were read back exactly; full tree SHA/type/mode scope verified. The containing receipt is separately observed.
 
 ### Original whole-history two-answer source information budget
 
