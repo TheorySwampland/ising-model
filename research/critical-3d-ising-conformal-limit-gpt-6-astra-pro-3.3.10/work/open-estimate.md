@@ -1151,4 +1151,170 @@ scalar OS 含 clustering、smooth separated kernels、规范 \(S_2\)
 旧正文与所有并发成果保留，不重跑无新证据的旧 checker。
 
 
+## 14. 第八批：完整高阶噪声与包围壳比较已付，保留有符号主项
+
+以[第八批报告](../output/batch-08.md)、
+[来源账本](../input/batch08-source.json)和
+[综合范围审查](../msg/review-batch08-scope.md)为当前接续。
+§13 保留历史状态；其中“只支付一个 Gaussian 投影”与“包围壳不能套分离相位”
+已由本节明确扩展。完整题面及共同非零 Ward 幅度仍未证明。
+
+### 14.1 完整条件 Gaussian degree ≥2 已有消失的弱测试
+
+在原精确 lift 中固定 \(\lambda>6\beta_c\)，条件于全部原自旋：
+\[
+ \mathcal J=Z_a\mathcal Q_{\rm tf}-\mathcal A_K
+ =\mathcal J_0(\sigma)+\ell_J(\sigma)^T\xi+\mathcal R_{\ge2}.
+ \tag{14.1}
+\]
+[CG1–CG27](conditional-gaussian-ward.md)及其
+[全文独审](review-conditional-gaussian-ward.md)给
+\[
+ \left|e^{q_a(f)/2}E[H_a\mathcal R_{\ge2}e^{iY_a(f)}]\right|
+ \le C b_a^2a^{-4}=O(a^{2-2\Delta})\to0,
+ \tag{14.2}
+\]
+\[
+ e^{q_a/2}E[H_a\mathcal J e^{iY_a(f)}]
+ =\mu[H_a\{\mathcal J_0+i b_a\mathcal J_1(f)\}e^{i\Phi_a(f)}]
+                                     +O(b_a^2a^{-4}).
+ \tag{14.3}
+\]
+这里 \(H_a\) 可为任意原自旋记录且 \(|H_a|\le1\)，\(v\) 固定紧支光滑、\(f\) Schwartz，
+\(Z_a\) 一致有界、实且确定。特征式无 (M)，所有实网格成立。
+全部固定 Gaussian normal products 的同阶结论显式保留 (M)。
+
+[GC1–GC26](gaussian-cylinder-response.md)及其
+[独审](review-gaussian-cylinder-response.md)将 (14.2) 扩为任意固定
+\(C_b^2\) 柱函数；两条真实源腿直接收缩到完整实际 Hessian，
+不用总源方差乘普通得分范数。对每个固定非零 \(v\)，同一完整余项仍有
+\[
+ c_va^{-5}\le E_\xi[\mathcal R_{\ge2}^2\mid\sigma]\le C_va^{-5}
+ \quad\text{统一于 }\sigma.
+ \tag{14.4}
+\]
+此强涨落不阻断 (14.2)。一般柱函数必须保留
+\(\mathcal J_0\mathsf P_QF+b_a\sum\mathcal J_1(f_p)\mathsf P_QF_p\)
+中的准确 Gaussian 热平滑；小 \(Q\) 不能乘未控原始系数后直接删除。
+
+下一项辅助路线的真正对象现在是 (14.3) 的**完整零阶加一阶**原自旋配对。
+投影不是 \(\phi\)-only 物理反项；第一 Gaussian 项不能扔掉，
+\(\lambda\) 不随网格取极限。GC/CG 不证明物理场 Gaussian 或 Ward 消失。
+
+### 14.2 局部原自旋得分、三阶源误差与正过程
+
+[SS1–SS38、SS32a–b](spin-score-response.md)及其
+[全文独审](review-spin-score-response.md)对
+\(A_0=E_\xi[\mathcal A_K\mid\sigma]=\sum_xa_x\)给实际半径二因式
+\[
+ a_x=q_x(\sigma_x-t_x),\quad t_x=\tanh h_x,\quad
+ h_x=\beta_c\sum_{y\sim x}\sigma_y,\quad
+ q_x=\eta_\lambda(h_x)u_x+
+           d_x\{\eta_\lambda'(h_x)-\eta_\lambda(h_x)t_x\},
+ \tag{14.5}
+\]
+其中 \(u_x=\sum_{z\ne x}(KB)_{xz}\sigma_z\)、\(d_x=(KB)_{xx}\)，
+\(q_x\) 不含 \(\sigma_x\)。
+\(\eta_\lambda>0\) 是精确一站 Gaussian 通道系数，不是应力幅度。
+原 DLR 给 \(E[a_x\mid\sigma_{\ne x}]=0\) 和
+\[
+ \mu[A_0G]=\tfrac12\sum_x\mu[a_x(G-G^x)].
+\]
+充分小的 \(a\) 使 \(\sup_x|b_af(ax)|<\pi/2\) 时，完整未删点特征相位还满足
+\[
+ \mu[A_0e^{i\Phi_a(f)}]
+ =i\sum_x\tan(b_af(ax))\mu[\sigma_xa_xe^{i\Phi_a(f)}],
+ \tag{14.6}
+\]
+故其一阶误差 \(O(|b_a|^3a^{-4})=O(a^{5-3\Delta})\to0\)。
+一般 \(H\) 必须保留 SS23 的 \(H-H^x\) 项，不能沿用 CG 的任意记录许可。
+原 score 的格点图距离大于二协方差准确为零；它不是物理 stress 的协方差。
+
+非负速率
+\[
+ c_x=\tfrac12(|q_x|-\sigma_xq_x)(1-\sigma_xt_x)
+\]
+在有限活动集定义真实原自旋过程，满足
+\[
+ \mathscr L_\mu^*1=A_0,\quad
+ E\sup_{s\le T}|\mathcal M_s(f)|^2\le CTb_a^2a^{-4}\to0.
+ \tag{14.7}
+\]
+任意初态、固定时间、无 (M)；可预测二次变差的速率积分逐路径有确定上界，
+没有对实际随机跳跃平方和断言同一确定上界。
+一般 \(C_b^2\) 柱函数的链式余项也逐配置为 \(O(b_a^2a^{-4})\)。
+因此鞅噪声及二阶 Leibniz/chain-rule 缺陷已付。
+
+但完整漂移
+\[
+ \mathscr L\Phi_a(f)
+ =b_a\sum_x f(ax)\sigma_xa_x
+   -b_a\sum_x f(ax)|q_x|(\sigma_x-t_x)
+ \tag{14.8}
+\]
+未证明实现 \(L_v^\Delta\) 或任意有限共形作用。
+该过程只匹配 \(A_0\) 的初始密度切向量，不是完整辅助 \(\mathcal A_K\)，
+正时间法则未必有原 DLR，负 \(K\) 给另一个正过程而非逆群。
+SS35–SS37 的零/一阶接触重组恢复的是既有 CW 输运，
+不能循环地用来证明尚未付的 \(Z_T\) 应力匹配。
+
+### 14.3 完整 SCT 包围壳与线性奇场的等价义务
+
+[SH1–SH24](conformal-shell-phase.md)及其
+[独审](review-conformal-shell-phase.md)把 \(v_R=\chi(|z|/R)K_p(z)\)
+的实际无迹应变 \(F_R^a\) 分成六个光滑坐标帽。
+分割的是原系数而不是先分割 \(v_R\) 再微分；
+各帽对角仍每点 trace 零，真实 plaquette centers 不动。
+每帽有
+\[
+ \mathscr D(F_R^{a,\alpha})\le C|p|^2a^{-1}R^3.
+\]
+各自坐标 OS 中分别支付全部端点和 predictor collar 的严格间隙后求和，
+原场与奇场比较为
+\[
+ \begin{split}
+ &\left|\mu[T_a^0(\mathcal C(v_R))H_ae^{i\Phi_a(f)}]
+ -\nu[(\Pi T_a^0(F_R^a))H_ae^{i\Xi_a(f)}]\right|\\
+ &\hspace{12mm}\le C|p|\{|b_a|a^{-2}R^{3/2}+\sqrt{aR}\}.
+ \end{split}
+ \tag{14.9}
+\]
+全部探针和记录必须位于同一个固定紧球 \(B_{r_0}\)，
+\(R\ge R_0(r_0)\)、\(a\) 充分小；
+\(H_a\) 在显示的投影式中为奇子格可测记录且 \(|H_a|\le1\)。
+特征式无 (M)；固定乘积保留 (M)。\(\Psi\to\Xi\) 同样已付。
+一般 Schwartz 跨壳尾部和壳侧记录不在此结论内。
+
+(14.9) 对每个固定 \(R\) 趋零，所以 WF18a 的自然限序
+\[
+ \lim_{R\to\infty}\limsup_{a\to0}
+ |\mu[T_a^0(\mathcal C(v_R))\mathcal P(\Phi_a)]|=0
+ \tag{14.10}
+\]
+等价于实际 \(\Pi T_a^0(F_R^a),\Xi_a\) 的同一条件。
+**两边主项都未证明消失。**
+\(R(a)=a^{-\gamma}\)、\(0<\gamma<2(1-\Delta)/3\) 只支付已证比较误差，
+不许可交换未知 full Ward/shell 的极限。
+原 scalar trace error 另由确定性 \(O(|p|a)\) 支付；没有 scalar OS 推广。
+
+### 14.4 后续投入的证据门槛
+
+继续优先研究一个有限非零 \(Z_T\) 的完整原态有符号 Ward：
+\[
+ \mu[\{Z_TT_a^0(\mathcal C(v))
+      +i\Phi_a(L_v^\Delta f)\}e^{i\Phi_a(f)}]\to0.
+ \tag{14.11}
+\]
+高阶辅助噪声、六帽相位比较和源接触重组已经支付，不应无新证据地重复它们。
+值得新增的证据是：真正的有符号应力—源匹配；
+(14.10) 转到线性奇场之后的主项抵消；
+或 (14.8) 在正确改变律下的几何漂移估计。
+普通接触、正通道系数、正速率或 RN 归一化都不足以给 \(Z_T\ne0\)。
+
+(M)、固定一次纯幂 \(c,\Delta\)、全实网格 \(\mathcal S'\) law 与全部
+Schwartz mixed moments、非零非 Gaussian、scalar OS 含 clustering、
+光滑分离核、规范 \(S_2\) 与全部 finite-admissible Möbius 仍是完整题面的义务。
+没有构造针对该确切临界模型的严格反例。旧稿、失败和并发结果全部保留。
+
+
 

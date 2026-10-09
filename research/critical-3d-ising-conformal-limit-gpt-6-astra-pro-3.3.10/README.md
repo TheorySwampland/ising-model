@@ -4,7 +4,48 @@
 
 完整目标以 [ENTRY](ENTRY.md)、[题面](input/problem.md) 和 [输入说明](input/README.md) 为准。本 unit 研究指定三维临界最近邻 Ising 自旋场的固定纯幂、全网格、全部 Schwartz 混合矩、非高斯 OS 共形标度极限。**完整联合命题尚未证明，也没有得到针对该确切模型的严格反例。**
 
-## 当前接续：第七批
+## 当前接续：第八批
+
+第八批已支付**完整条件 Gaussian 二阶以上余项**的弱测试，
+并把包围紧支探针的整个实际 SCT 应力壳转到原奇子格线性场。
+原自旋的零阶得分还获得精确 flip divergence、三阶源误差，
+以及具有相同初始密度响应的正速率局部过程。
+完整题面和同一非零应力幅度仍未证明。
+
+| 新结果 | 已经支付 | 继续需要的输入 |
+|---|---|---|
+| [完整条件高斯余项](work/conditional-gaussian-ward.md)；[独审](work/review-conditional-gaussian-ward.md) | 全部 degree ≥2 的去卷积相位误差 \(O(b_a^2a^{-4})\)；准确零阶、一阶原自旋系数；固定 normal products 保留 (M) | 完整零阶加一阶有符号响应，不能删第一 Gaussian 项 |
+| [一般柱函数响应](work/gaussian-cylinder-response.md)；[独审](work/review-gaussian-cylinder-response.md) | 同一完整余项对 \(C_b^2\) 测试趋零，同时条件方差仍 \(\asymp a^{-5}\) | 低阶热平滑必须保留；分析投影不是物理应力反项 |
+| [原自旋局部形变](work/spin-score-response.md)；[独审](work/review-spin-score-response.md) | 原 DLR 单点居中得分；精确 tan 恒等式和 \(O(|b_a|^3a^{-4})\)；正 rates、消失的鞅和链式余项 | 实际漂移及改变后律；只匹配初始 \(A_0\)，未实现完整几何流 |
+| [完整 SCT 包围壳](work/conformal-shell-phase.md)；[独审](work/review-conformal-shell-phase.md) | 六个光滑坐标帽；实际完整端点；\(\Phi,\Psi\to\Xi\) 的整个壳比较与自然限序 | signed 壳主项；任意 Schwartz 跨壳尾部；重叠源仍有其因子 |
+
+对固定紧支 \(v\)、Schwartz \(f\)、固定 \(\lambda>6\beta_c\)，
+任意有界原自旋记录 \(H_a\) 满足
+\[
+ \left|e^{q_a(f)/2}E[H_a\mathcal R_{\ge2}e^{iY_a(f)}]\right|
+ \le C b_a^2a^{-4}=O(a^{2-2\Delta})\to0 .
+\]
+特征式与一般有界二阶导数的柱函数版本无需 (M)。
+剩余的是 \(\mathcal J_0+i b_a\mathcal J_1(f)\) 的完整原态配对；
+原自旋 flip 约化对一般记录另有明确的 \(H-H^x\) 项。
+
+若所有探针及奇子格可测记录在同一固定紧球，完整 SCT 壳比较误差为
+\[
+ C|p|\{|b_a|a^{-2}R^{3/2}+\sqrt{aR}\}.
+\]
+每个固定 \(R\) 内极限为零，因此 signed shell 的原场与
+\(\Pi T^0,\Xi\) 条件等价。壳主项的消失本身仍未证明。
+下一项主任务保持为同一个有限非零 \(Z_T\) 的完整原态 Ward，
+以及该同一张量的 signed SCT 连接区；固定纯幂与非高斯场构造也仍开放。
+
+先读 [第八批完整报告](output/batch-08.md)、
+[未闭合估计第 14 节](work/open-estimate.md)、
+[固定来源与实际读范围](input/batch08-source.json)、
+[综合量词审查](msg/review-batch08-scope.md)。
+四份主稿均经完整非作者解析复核，协作提示与审查身份如实披露；
+本批没有新增数值试验或重跑旧 checker。
+
+## 第七批结果（历史）
 
 第七批已经关闭**同一实际候选 \(Q^0\) 的全部逐点无迹分量**
 在坐标反射下的 OS Dirichlet 缺口，同时把固定宏观保体积形变
@@ -130,7 +171,7 @@ U_{s,\Delta}f
 \]
 对同一个有限非零 \(Z_T\) 及全部固定 \(h,f\)。从原 loop 到此式的误差已付，但此式本身未证明。原始纯幂全实网格非零非 Gaussian 场、同一应力的 trace/Weyl、canonical contacts、SCT 三个 signed shell projections 及全部有限 Möbius 域量词继续开放。
 
-以下历史批次保留当时的证明与未闭合状态；最新结论以第七批和接续第 13 节为准。第五批关于逆三次矩的 OS 必要前置已在第六批明确更正；第六批所留对角 OS 缺口已在第七批关闭。
+以下历史批次保留当时的证明与未闭合状态；最新结论以第八批和接续第 14 节为准。第五批关于逆三次矩的 OS 必要前置已在第六批明确更正；第六批所留对角 OS 缺口已在第七批关闭。第七批所留的完整高阶辅助噪声和包围壳相位比较已在第八批支付，其物理有符号主项仍未消失。
 
 ## 第四批结果
 

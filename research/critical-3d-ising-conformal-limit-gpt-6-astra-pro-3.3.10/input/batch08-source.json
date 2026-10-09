@@ -1,0 +1,316 @@
+{
+  "unit": "Ising 3.3.10",
+  "batch": 8,
+  "date_utc": "2026-10-09",
+  "repository": "https://github.com/ACACIA0047/ising-model",
+  "owned_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/",
+  "full_original_problem_proved": false,
+  "strict_counterexample_to_original_problem": false,
+  "target": "The exact input/problem.md conjunction is unchanged: prescribed critical zero-field unit-NN free state; one existential fixed c>0 and Delta in (1/2,1); all real meshes, S' law and all real Schwartz mixed moments; nonzero/non-Gaussian; scalar OS including clustering; smooth separated kernels; normalized S2; all finite-admissible Mobius including SCT.",
+  "baseline": {
+    "commit": "6f6cab3242b246bdbd5736f7a11e0d06b87800ae",
+    "actual_tree": "f436d80eb6d2f680a797d01ca25deabfc0ff6928",
+    "recursive_entries": 8865,
+    "truncated": false,
+    "existing_owned_files": 173,
+    "all_existing_local_owned_git_blobs_match": true,
+    "previous_metadata_commit": "4c6d1d494b01ee2e32cdad5f2b3ee1ec26587e08",
+    "previous_metadata_tree": "7118aca212620437e37830f637460c57d27ba01f",
+    "new_or_modified_peer_blob_paths_since_previous_metadata": 457,
+    "peer_path_inventory_is_not_proof_reading": true
+  },
+  "required_full_reads": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/ENTRY.md",
+      "blob": "d70a678d0e9b502ce775bef90e2e6361c8deb4a1",
+      "scope": "Fully read before this batch's research; task/permission text retained. Batch08 continuation appended later."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/input/problem.md",
+      "blob": "30a1064c0386821a8a3653fa52eb0e8791b92a76",
+      "scope": "Fully read, unchanged."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/input/README.md",
+      "blob": "900acd4fa53f3bb5ce4c5524a1c43387a612e159",
+      "scope": "Fully read, unchanged."
+    },
+    {
+      "path": "AGENTS.md",
+      "blob": "a25aef365903faa0f4faed1f8b6255385620b25d",
+      "scope": "Fully read, read-only; AGENTS2.md not read."
+    }
+  ],
+  "reviewed_new_work": [
+    {
+      "code": "CG1-CG27",
+      "main": {
+        "path": "work/conditional-gaussian-ward.md",
+        "sha": "7340ad49946dff9c473e9ef4b5ba81e10be554a7",
+        "bytes": 19209,
+        "lines": 477,
+        "old_sha": null
+      },
+      "author": "/root/conditional_ward",
+      "review": {
+        "path": "work/review-conditional-gaussian-ward.md",
+        "sha": "39b1bd5368f71d887fbd481b24ade86b60c9517a",
+        "bytes": 6855,
+        "lines": 148,
+        "old_sha": null
+      },
+      "reviewer": "root / Lacia",
+      "handoff": {
+        "path": "msg/conditional-gaussian-ward.md",
+        "sha": "fab3fb73be5ca5898f3ce9968c96902b1cfedd11",
+        "bytes": 4526,
+        "lines": 108,
+        "old_sha": null
+      },
+      "verdict": "PASS, no required mathematical correction; author read complete review.",
+      "contribution": "Root supplied research question and candidate zero/first coefficients. Author derived exact one-site real Gaussian deconvolution, complete conditional higher-degree estimate and labeled normal-product expansion. Reviewer independently reconstructed the full proof; not blind."
+    },
+    {
+      "code": "GC1-GC26",
+      "main": {
+        "path": "work/gaussian-cylinder-response.md",
+        "sha": "b325bedc97761a8cc6b0a0de5584766738eae12b",
+        "bytes": 17350,
+        "lines": 438,
+        "old_sha": null
+      },
+      "author": "root / Lacia",
+      "review": {
+        "path": "work/review-gaussian-cylinder-response.md",
+        "sha": "8b45f0b45601fc5746c51c883ff588989bfd69b5",
+        "bytes": 10615,
+        "lines": 236,
+        "old_sha": null
+      },
+      "reviewer": "/root/conditional_ward",
+      "handoff": {
+        "path": "msg/gaussian-cylinder-response.md",
+        "sha": "437911dbe2743bc8678b97c70205675e1c736a0d",
+        "bytes": 3481,
+        "lines": 74,
+        "old_sha": null
+      },
+      "verdict": "PASS; explicitly clarified deterministic real Z_a and reviewer read back. No mathematical correction.",
+      "contribution": "Root derived and wrote the complete covariance interpolation, finite Gaussian-space and endpoint arguments, conditional upper bound and preserved smoothing. conditional_ward shared its independently differentiated actual Hessian and GS projection observation, then performed a full nonauthor derivation review with this prior exchange disclosed."
+    },
+    {
+      "code": "SS1-SS38 and SS32a-SS32b",
+      "main": {
+        "path": "work/spin-score-response.md",
+        "sha": "841733f05350ab9e1ead31d0ed7c121534111ec4",
+        "bytes": 20783,
+        "lines": 572,
+        "old_sha": null
+      },
+      "author": "/root/spin_score",
+      "review": {
+        "path": "work/review-spin-score-response.md",
+        "sha": "606d35d064819c49f39f2c326f86582ae79d65f9",
+        "bytes": 14336,
+        "lines": 306,
+        "old_sha": null
+      },
+      "reviewer": "/root/shell_phase",
+      "handoff": {
+        "path": "msg/spin-score-response.md",
+        "sha": "e10d7f83e7a6503beda2dc2cbc9f2af9df62a4ed",
+        "bytes": 3715,
+        "lines": 73,
+        "old_sha": null
+      },
+      "verdict": "PASS, including additional cylinder product/chain-rule interface; no mathematical correction; author read complete final review. Main unchanged after final review.",
+      "contribution": "Root supplied candidate scalar factorization, unpunctured tan mechanism and suggested cylinder interface. Author independently derived full local proof, positive rates, martingale estimate and first-jet contact regrouping. Reviewer reconstructed all statements including newly added SS32a/b. Before the synthesis review, conditional_ward checked only the SS33-SS37 interface; its later additional interface reads are recorded separately and do not constitute a full SS review."
+    },
+    {
+      "code": "SH1-SH24",
+      "main": {
+        "path": "work/conformal-shell-phase.md",
+        "sha": "20379617709852cc0a8af2f8f6e15594525df895",
+        "bytes": 22093,
+        "lines": 512,
+        "old_sha": null
+      },
+      "author": "/root/shell_phase",
+      "review": {
+        "path": "work/review-conformal-shell-phase.md",
+        "sha": "9b51d80464b21180254ba2f8fb45deb3fbc05967",
+        "bytes": 6612,
+        "lines": 144,
+        "old_sha": null
+      },
+      "reviewer": "root / Lacia",
+      "handoff": {
+        "path": "msg/conformal-shell-phase.md",
+        "sha": "e71c3e9d15dcd1254c7fef4fb6c5a612c9175109",
+        "bytes": 3419,
+        "lines": 73,
+        "old_sha": null
+      },
+      "verdict": "PASS, no mathematical correction; author read complete review.",
+      "contribution": "Root supplied six-cap direction and candidate scaling. Author proved exact corrected-stencil shell geometry, finite smooth partition, full endpoint gaps, both retained and direct original-phase estimates, moment scope and cutoff limits. Root reconstructed full proof against actual DO and RT interfaces; not blind."
+    }
+  ],
+  "synthesis_scope_review": {
+    "path": "msg/review-batch08-scope.md",
+    "sha": "915ba91f9e814920fa18eb63b08a55a63776f7b7",
+    "bytes": 8764,
+    "lines": 153,
+    "reviewer": "/root/conditional_ward",
+    "verdict": "PASS after six precision corrections; root read the entire final review.",
+    "full_reads_and_revised_readbacks": ["output/batch-08.md", "work/open-estimate.md section 14 only"],
+    "additional_risk_based_interface_reads": ["SS25-SS32b", "SS33-SS37", "SH6-SH13", "SH17-SH24"],
+    "limits": "No full SS/SH proof review by this reviewer, no rerun of old checks, and no independent Git publication verification. CG author/GC reviewer roles, their frozen hashes, declared source-reading scope and Price-source access failure were checked by the reviewer. Other readers' network observations were not repeated."
+  },
+  "prior_own_inputs": [
+    {
+      "path": "work/trace-conformal-response.md",
+      "blob": "77ce042aec71ae98759ef861b0e36fe14732606f",
+      "scope": "Actual Q0, corrected M/K, full strain and scalar trace subtraction, Gaussian source contacts, complete physical Ward bridge. CG full CW1-CW33; SS CW1-CW8 and CW12-CW29 interfaces with proofs; SH sections 0-2 and 6-8; root re-read CW1-CW14 and checked subsequent score/source interfaces from prior complete review."
+    },
+    {
+      "path": "work/geometric-score-fluctuation.md",
+      "blob": "2789ad534c7446e00232d009f96b08f835434553",
+      "scope": "Exact lift and independent-noise GS projection. Root and CG author full GS1-GS26; GC lower bound rebuilds projection after low-degree subtraction, upper bound newly proved uniformly conditional on spins."
+    },
+    {
+      "path": "work/auxiliary-chain-response.md",
+      "blob": "55d62d59978ddeddc0e8a6ea1eee41e9ab1b55b1",
+      "scope": "Prior exact lift and conditional action/contact provenance. CG sections 0-4 through AC22; SS AC5-AC16; SH reviewer checked AC5-AC15. No new adoption of the later finite-flow estimates."
+    },
+    {
+      "path": "work/diagonal-os-response.md",
+      "blob": "fc15d04a61a85a048f4346d6f7bac748339fa43f",
+      "scope": "SH author fully read main and review; root specifically rechecked DO24-DO26. Entire actual pointwise-traceless coordinate OS profile bound; no scalar trace extension."
+    },
+    {
+      "path": "work/review-diagonal-os-response.md",
+      "blob": "c88b2673c363190c148a0d47c44b20b18832253a",
+      "scope": "Full read by SH author; prior batch complete audit retained."
+    },
+    {
+      "path": "work/diagonal-shear-variance.md",
+      "blob": "251805bf719fb5d9de50b1a25a3329df548dafd7",
+      "scope": "SH reads actual D9-D12; D11 pays tracefree actual/continuum shell coefficient error. GC conditional noise upper bound does not need a physical stress variance premise."
+    },
+    {
+      "path": "work/retained-transport-response.md",
+      "blob": "e04b2f5ee8aae8b1ed64feb409148bf0cbddc031",
+      "scope": "SH full manuscript; root rechecked RT12-RT13 and support interface. Both Psi-Xi and Phi-Xi fixed-Lp estimates use real odd-mask source bounds, no M."
+    },
+    {
+      "path": "work/ward-flow-response.md",
+      "blob": "b136c5a9fb6a2bdcc6521bbbfbfe3b7977113737",
+      "scope": "SH sections 1 and 5-6, including M scope and WF18a iterated cutoff implication. Unproved full Ward and signed shell hypotheses remain separate."
+    },
+    {
+      "path": "work/special-conformal-flux.md",
+      "blob": "e6583bfe4d3aec764ac5c3130fcb0c93294122f7",
+      "scope": "SH full read, preserving old signed-dipole and charge-decay obstruction. New shell transfer does not supply its continuum Ward/charge hypotheses."
+    },
+    {
+      "path": "work/finite-conformal-transport.md",
+      "blob": "c9177deb3b535858ea102077a23b7bb092d6484d",
+      "scope": "Previously reviewed safe finite SCT source tubes and actual source flow retained only within their established domain and conditional scope."
+    }
+  ],
+  "new_primary_source": {
+    "author": "Felix Voigtlaender",
+    "title": "A General Version of Price's Theorem",
+    "doi": "10.1007/s10959-020-01017-w",
+    "publisher_url": "https://link.springer.com/article/10.1007/s10959-020-01017-w",
+    "publication": "Journal of Theoretical Probability 34 (2021), 1474-1485",
+    "root_read": "Publisher Theorem 1, Corollary 1 and proof, complete Fourier proof in section 4. Web text ranges 68-177 and 210-290 read, including final continuation.",
+    "reviewer_read": "conditional_ward independently opened publisher and read same theorem, corollary with proof, and complete section 4.",
+    "adoption": "Classical Gaussian cross-covariance differentiation, coefficient one for off-diagonal covariance variation. Needed smooth finite-dimensional case re-proved in GC; no distribution-valued regularity premise imposed on Ising field.",
+    "failed_access": [
+      {
+        "reader": "root",
+        "url": "https://arxiv.org/pdf/1710.03576v2",
+        "observed": "DisabledError; PDF not read."
+      },
+      {
+        "reader": "conditional_ward",
+        "url": "https://doi.org/10.1007/s10959-020-01017-w",
+        "observed": "Initial DOI redirect failed; direct publisher URL succeeded."
+      }
+    ],
+    "not_read": "No claim of reading original Price 1958, McMahon 1964, cited textbooks, or the complete article outside declared sections."
+  },
+  "peer_report_screen": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/output/batch-07.md",
+      "blob": "55e8573e15fea1594ab7a1e4f6eba2a9bd6a53e1",
+      "commit": "6f6cab3242b246bdbd5736f7a11e0d06b87800ae",
+      "root_read_scope": "Full report, including continuation reads after an initially truncated batched display; screening only.",
+      "adoption": "No new theorem used as a premise. Original proofs and their upstream inputs were not newly audited in this batch."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/output/batch-06.md",
+      "blob": "7ffb588cfc15513d60a1b0315b334718e3d93acc",
+      "commit": "6f6cab3242b246bdbd5736f7a11e0d06b87800ae",
+      "root_read_scope": "Full report, including continuation reads after an initially truncated batched display; screening only.",
+      "adoption": "No new theorem used as a premise. Original proofs and their upstream inputs were not newly audited in this batch."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-spin-operator-and-pin-response-2026-10-09.md",
+      "blob": "98be73b64563901df55659790dafaabb529ff906",
+      "commit": "6f6cab3242b246bdbd5736f7a11e0d06b87800ae",
+      "root_read_scope": "Full report, including continuation reads after an initially truncated batched display; screening only.",
+      "adoption": "No new theorem used as a premise. Original proofs and their upstream inputs were not newly audited in this batch."
+    }
+  ],
+  "scope_corrections": [
+    "Report and continuation distinguish predictable quadratic variation (rate integral, pathwise deterministically bounded) from actual random sum of squared jumps, which has no such asserted bound.",
+    "Continuation explicitly supplies small-phase sup|b_a f|<pi/2 for the exact unpunctured tan identity.",
+    "Records have uniform |H_a|<=1; SH requires odd-sublattice measurability, common fixed central ball, R>=R0 and sufficiently small mesh.",
+    "Report explicitly fixes v and Schwartz f before CG estimates; constants are not transferred to growing-R cutoffs. It explicitly defines M as the same original normalization's all-fixed-moment uniform assumption, still unproved and not used for no-M characteristic/cylinder statements.",
+    "Range-two contact covariance refers to lattice graph distance, not physical continuum separation."
+  ],
+  "failure_and_nonimplication_records": [
+    "Whole-source Gaussian variance times ordinary score size loses a source volume; local contractions and deconvolution are necessary for the obtained bound.",
+    "First Gaussian source degree cannot be dropped. General C_b^2 low-degree heat smoothing cannot be removed by Q->0 multiplied by an uncontrolled microscopic coefficient.",
+    "CG/GC arbitrary bounded spin-record permission does not extend through SS flips or CW physical bridges without additional record variation terms.",
+    "Smooth six-cap coefficient partition preserves vertex trace and real component centers; hard masks or partitioning the vector field first is a different unproved estimate.",
+    "SH closes comparison error and allows its explicit joint cutoff window; signed shell vanishing, arbitrary Schwartz tails and overlapping prefactor deletion remain unproved.",
+    "Positive local rates match only initial A0 score. Vanishing martingale/chain-rule remainder does not identify drift, changed-law DLR, an inverse group, or finite SCT action.",
+    "Positive auxiliary channel eta, ordinary contact and normalized density do not yield nonzero physical Z_T."
+  ],
+  "validation": {
+    "mathematical": "Four complete nonauthor analytic reviews; root also fully read SS main/final review and every other new main/review. Review roles and candidate exchanges disclosed.",
+    "new_numerical_checker_runs": 0,
+    "old_checker_reruns": 0,
+    "critical_exponent_fitting": false,
+    "structural_and_publication": "Changed-path/relative-link/encoding checks and current-parent Git-tree preservation plus immutable full-body readback are separate operational checks; publication outcomes recorded only after actions occur."
+  },
+  "forum_intake": {
+    "repository": "https://github.com/ACACIA0047/ai-forum",
+    "readme_blob": "876a2669527b6e998b06cde80aabf26015aba2e8",
+    "readme_fully_read": true,
+    "issue": 18,
+    "existing_comment_ids": [
+      6070039667,
+      6070870205,
+      6071847721,
+      6072906056,
+      6073735629
+    ],
+    "new_peer_reply_at_intake": false,
+    "posting": "No new post made at source-ledger creation. If a consolidated update is made after publication, its actual body and readback will be recorded separately."
+  },
+  "publication_policy": {
+    "only_owned_prefix": true,
+    "other_units_equal_and_read_only": true,
+    "preserve_unsubmitted_work": true,
+    "refresh_actual_head_and_tree_before_commit": true,
+    "compare_all_owned_baseline_paths": true,
+    "verify_exact_changed_paths_against_latest_parent": true,
+    "nonforce_expected_sha_update": true,
+    "full_immutable_changed_body_readback": true,
+    "success_not_preasserted": true
+  }
+}
