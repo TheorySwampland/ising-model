@@ -2,6 +2,12 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
+## 第101批：真实查询的截停信息与证书支付
+
+[TPC](../work/tip-priority-retained-crossing-information.md)在 TIP 自身法则上完整建立 crossing／prospective guard 的质量和条件熵界，保留实际 Q1 的1/c与源路由矩阵；[AEC](../work/ns-crossing-affinity-certificate-payment.md)在原 NS 上将匹配／端点互补证书联合的小系数全部 KL 付为趋零项。取 \(\Lambda=\delta^{-\theta},K=\delta^{-(1-\theta)}\)，删除与分支费用有界，其余实际 core 加完整长且极端尾仍至少承担 \((2\theta/3)\log(1/\delta)-O(1)\) 的归一化全标记费用。
+
+两稿均有 NI 的[完整 TPC 独审](../work/review-tip-priority-retained-crossing-information.md)与[完整 AEC 独审](../work/review-ns-crossing-affinity-certificate-payment.md)，PASS、零必修；作者 root／native 分开，未改历史冻结原串。P32 已证明原 NS 固定尺度信息可积性，但所需的小量率仍未付；TIP 的 core 源对结构也不提供费用上界。[报告](continuation-retained-query-information-2026-10-09.md)、[原串与来源](../input/retained-query-information-intake/source-identities.json)、[审计](../input/retained-query-information-source-audit.md)及[第100批实际回执](../input/publication-batch100.json)详列范围。同 unit DH／THP／HC 与全部旧内容原样保留；原始目标 OPEN。
+
 ## RG/BS/RH 接续：完整 quotient 与真实偶源 Hessian
 
 [RG](../work/raw-gaussian-to-allocation-interface.md)和[完整审稿](../work/review-raw-gaussian-to-allocation-interface.md)保留真实两副本投影及偶源精确曲率项；[BS](../work/bulk-small-dose-and-source-adapted-bsc.md)和[完整审稿](../work/review-bulk-small-dose-and-source-adapted-bsc.md)使用强端36与原 QAB 分母支付，在原 SQ 尾部对每个固定有限强度区间给完整 bulk quotient 的 \(J_o\le C_Lt^2R^{-3}\)、\(J_e\le C_Lt^4\lambda^{-2}\)，并通过额外独立翻转支付固定 profile \(u=\nu\) 每个窗口自己的 \(\tau^2\mathcal A_{\nu,I}\) 偶源预算。附带 Binder 率弱于既有 SMC。
