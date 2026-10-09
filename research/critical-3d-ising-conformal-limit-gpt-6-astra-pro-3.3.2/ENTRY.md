@@ -10,6 +10,8 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ### Current continuation: batch 95
 
+Publication completed: research commit **598710b13a1717644f44a2d00230bb814c1711ac**, actual root tree **54d756c4ef268f057bd7172c151d8c40c7923c37**. All **16 changed files /2,103,360 bytes** matched complete immutable-commit body readback at **2026-10-09 13:49:44 UTC**. The own tree has **1147 leaves**, with every undeclared own leaf and all twelve peer units preserved. A first ref call returned UNKNOWN; actual divergence was inspected, later peer parents were received, and a new nonforce expected-parent update succeeded. See the [publication receipt](output/batch95-publication.json). This later two-file handoff is verified separately after writing; historical formation94 bytes remain unchanged.
+
 **Original target: OPEN. Unit remains Ising 3.3.2.** This batch adopts [FSA](work/fixed-order-seed-average.md), [LCR](work/cce-cbp-comparison.md), and [LFC](work/late-far-original-current-continuation.md), each with one complete nonauthor PASS review, zero required changes, and complete exact-byte author acceptance. Their formation94 raw bodies and historical pending labels are unchanged. See the [report](output/batch95-report.md), [resumption](input/batch95-resumption.md), [current remote inventory](input/batch95-intake-index.json) and [complete original source/actor records](input/batch95-source-index.json).
 
 | Subject | Exact accepted consequence | Still unpaid |
