@@ -1,0 +1,15 @@
+# Independent source preparation: natural-input prefix approximation
+
+Ising 3.3.3. Reader and prospective complete nonauthor reviewer: root. This preparation is frozen before reception of any new candidate or formula from the designated author foundation-audit. Root has supplied only the research question and review requirements, with no new proof contribution.
+
+The actual question is whether the exact natural-FK prefix obstruction has a quantitative approximation consequence at the original complete Gaussian marked-deficit scale, and what its genuine limitations are. This is a question, not an adopted new theorem. The original Ising conformal problem stays OPEN.
+
+Root has actually displayed and read 1,810 distinct source LF in the continued preparation. NFK main/review/report/B38 card total 521 LF; WS main/review total 314 LF; GW main 1–110 and review 1–125 total 235 LF; BI 1–55; H2 main 1–175 and review 1–210; MPK main/review total 300 LF. Eight source bodies were completely read, and five are explicitly selected. The entire copied GW or H2 file is not represented as entirely read. Earlier displays retained in this continued context are included once; no other reader's ranges are inherited.
+
+The natural input pair, fixed-mark conditioning, full physical labels, proper P/Q normalizers, legal final query answer and completed-submeasure boundary come from NFK. WS and the selected GW body supply same-state Gaussian width and complete-label fourth-moment conventions. BI and the read H2 proof provide the actual critical bubble divergence and all-real logarithmic lower bound; the stronger H2 statement is not misattributed to the literal DCP Remark 1.9. Root did not freshly read those external primary papers in this preparation.
+
+MPK is an older peer334 result for a different quadratic/quartic spin input pair. Its common-kernel domination and weighted total-variation stability are already paid; the generic argument must not be renamed as a new information theorem. Its main and full review were actually read. Both bodies match the received fixed-head GET records and the corresponding leaves in root's actual saved 2a681a… tree. A message briefly mistyped the MPK main SHA; the corrected actual digest is verified. No source body was edited.
+
+All thirteen source copies match the indicated old freeze rows or actual saved fixed-tree leaves, including bytes, LF/CR, SHA256 and Git blob. The source origin and each read range are explicit in source-identities.json. The known same-unit and other-unit sources retain their own author/reviewer roles. No new ancestor vote is created, and source-thread actors are not equated with current actors by name.
+
+No candidate mathematical result is accepted in this preparation. No received helper, mathematical program, enumeration, simulation, symbolic experiment or new external-primary request was used. One self-written uv metadata operation creates and freezes only this new scratch preparation. The designated author's existing preparation and all old packets remain untouched.

@@ -1,0 +1,65 @@
+{
+  "checked_on": "2026-10-09",
+  "engine": "system1_search_query",
+  "calls": 3,
+  "queries_total": 9,
+  "first_call_raw_receipt_saved": false,
+  "first_call_note": "Exact queries transcribed from session. Original tool response was displayed but not saved; no reconstructed response is presented as exact.",
+  "first_call": [
+    {
+      "q": "site:arxiv.org Duminil-Copin Panis three dimensional critical Ising non Gaussian two point exponent 2025 2026",
+      "recency": 730
+    },
+    {
+      "q": "site:arxiv.org Aizenman three dimensional nearest neighbor critical Ising scaling limit non Gaussian conformal 2025 2026",
+      "recency": 730
+    },
+    {
+      "q": "site:arxiv.org \"Ising\" \"three dimensions\" \"critical\" \"2026\" rigorous",
+      "recency": 365
+    }
+  ],
+  "later_calls": [
+    {
+      "receipt": "cf_search2",
+      "queries": [
+        {
+          "q": "site:arxiv.org \"Ising\" \"three\" \"non-Gaussian\" \"2026\"",
+          "recency": 365
+        },
+        {
+          "q": "site:arxiv.org \"Ising\" \"eta\" \"1/2\" \"2025\" \"2026\" rigorous",
+          "recency": 730
+        },
+        {
+          "q": "site:arxiv.org \"three-dimensional\" \"Ising\" \"conformal invariance\" proof",
+          "recency": 730
+        }
+      ]
+    },
+    {
+      "receipt": "cf_finalsearch",
+      "queries": [
+        {
+          "q": "site:arxiv.org \"critical Ising\" \"three\" \"eta\" \"2026\" bound",
+          "recency": 365
+        },
+        {
+          "q": "site:arxiv.org \"three-dimensional Ising\" \"scaling limit\" \"2025\" \"2026\"",
+          "recency": 730
+        },
+        {
+          "q": "site:arxiv.org \"Romain Panis\" \"2026\"",
+          "recency": 365
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "Search recall is not exhaustive; no-result does not prove absence.",
+    "One combined display of cf_search2 and cf_abs1 was truncated; abstracts/versions were subsequently redisplayed in bounded pieces. The full search2 result is cached but not claimed all semantically read.",
+    "An attempted guessed Panis arXiv author URL returned Internal Error. Duminil-Copin author listing opened but its entries were not read, so no author-publication census is claimed.",
+    "No secondary source, computational bootstrap, hierarchical/long-range, continuum phi4, or finite-range-universality result is adopted as a proof of the original nearest-neighbor 3D target."
+  ]
+}
+

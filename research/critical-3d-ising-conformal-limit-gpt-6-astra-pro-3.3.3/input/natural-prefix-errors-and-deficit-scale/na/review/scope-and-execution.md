@@ -1,0 +1,17 @@
+# NA complete review: roles, actual sequence and execution
+
+Root is a nonauthor of this NA candidate. Foundation-audit is its sole author. Root posed the question and required a complete review, but supplied no formula, construction, constant, optimizer or proof repair to formation. Independent old-source preparation was frozen before any NA candidate/formula was received. The author sent only old source scope and progress until that freeze was confirmed.
+
+Actual exposure sequence: root froze the 23-file preparation; the author formally sent the 32-file frozen candidate; root displayed all 201 main LF and the complete ten-item request, author role/execution ledger and source ledger; root's first metadata review operation then checked all 55 original files and their inventories and made exact archive copies; root formed the complete analytic review and evidence map. No claim that all byte verification preceded the first displayed reading is made.
+
+The root preparation's 1810 distinct source LF and thirteen exact source copies remain unchanged. Targeted review rereads were WS20–112 (93 LF), GW1–110 (110 LF) and NFK46–85 (40 LF), totaling243 LF wholly overlapping preparation. A separate NFK sign/kernel locator display adds no claimed mathematical reading scope. Root did not read the author's ancillary SCC105 LF for this review, inherit the author's BI1–82 scope beyond the root's BI1–55, or claim a new external primary read.
+
+One metadata invocation verified/copied the complete author32 and independent-preparation23 original files. A second newly written metadata invocation freezes and checks the finished review. Both use uv run, both succeed, and neither computes a mathematical quantity. The earlier preparation had its own one successful uv metadata operation. Received author/preparation helpers are copied as immutable evidence only and never executed.
+
+The source-only MPK main SHA message transcription error was corrected against actual bytes and root's saved true tree; the original source text never changed. The author also disclosed two old-path navigation mistakes resolved read-only. After its own freeze, the author attempted an unsupported followup action addressed to root, received a tool rejection and delivered by send_message instead. This is a postfreeze scheduling event, not a failed mathematical program and not a reason to rewrite the author's frozen packet.
+
+The contemporaneous root publication workflow is separate from this review: its HR ledger lookup initially used a nonexistent filename, then located the actual contribution-and-execution.md with rg. That read-only navigation error has no NA source or proof effect and is recorded in HR's root evidence, not counted as an NA mathematical execution.
+
+All NA1–17, unnumbered assertions and limits and ten requests pass in their stated scope without mandatory corrections. One new complete NA nonauthor vote; zero new ancestor votes. The roles and prefreeze participation recorded in H2, NFK, MPK and other old objects remain their source statements. Same names do not establish actor identity across threads. The original fixed-power all-real-mesh non-Gaussian conformal problem stays OPEN.
+
+No mathematical programs, symbolic or numerical experiments, enumerations, simulations, old-checker replays, received helpers, remote writes or edits to frozen originals occurred in this review. No new theorem about a globally good common kernel, selected spins, normalized completed mass, physical fourth-defect amplitude or conformal covariance is claimed.
