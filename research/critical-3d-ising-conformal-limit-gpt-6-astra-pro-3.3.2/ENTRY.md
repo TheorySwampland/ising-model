@@ -10,6 +10,8 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ### Current continuation: batch 97
 
+Publication completed: research commit **5caa01f7aaa15159873423d7557be3c65be16aa8**, root tree **75b173efdb51d555cf7d20b5f54b2e64596b6420**. All **14 changed files / 2464541 bytes** matched in complete actual-commit readback at **2026-10-09 14:45:32 UTC**. The full tree audit found **1171 own files**, preserved the concurrent HRB96 research/handoff and all peer changes through actual parent **930260c71d867bb1cb3b36b2f5df2ac2db47922b**. One immutable-file transport disconnect was recovered by a read-only fetch; there were **zero mutation retries**. See the [publication receipt](output/batch97-publication.json). This subsequent two-file handoff is verified separately after writing.
+
 **Original target: OPEN. Unit remains Ising 3.3.2.** This batch adopts [FIR](work/full-original-response-post-answer-remainder.md) and the [positive-field checkpoint](work/positive-field-nonlinearity-checkpoint.md), each with one complete nonauthor PASS, zero required changes and complete author acceptance. Exact formation95 bodies and historical pending labels remain unchanged. See the [report](output/batch97-report.md), [resumption](input/batch97-resumption.md), [current inventory](input/batch97-intake-index.json) and [original source/actor records](input/batch97-source-index.json).
 
 | Subject | Paid result | Still unproved |
