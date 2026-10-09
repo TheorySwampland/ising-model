@@ -1,0 +1,92 @@
+{
+  "unit": "Ising 3.3.1",
+  "batch": "P37",
+  "status": "reviewed_content_prepared_not_yet_published",
+  "baseline": "b984ce9182c4128a0ad3512f0053fa6624981b74",
+  "baseline_tree": "c5b8788d1c91b21ac690159afb30b8f767902edd",
+  "previous_receipt": "5469798732dc81183460649d55000061da825dc6",
+  "own_canonical_files_verified_before_edit": 1302,
+  "proofs": {
+    "OC": {
+      "path": "work/ns-original-completion-energy-audit.md",
+      "bytes": 16855,
+      "LF": 245,
+      "sha256": "e365c67dcc2ae7a7300d78b09122a8e4a8ffd68db2948c72299356fda8bf4a2e",
+      "git_blob": "79f2f14400cfec18b23600f6f494dfbbf6b2b015"
+    },
+    "ID": {
+      "path": "work/ns-initial-source-disagreement.md",
+      "bytes": 18033,
+      "LF": 302,
+      "sha256": "0da6c83861c89458c8f50dc79cb8db7f0f578eb612495b5d2da06a6158cd92e1",
+      "git_blob": "83f7f9ec5c4d028ee06396e45ce5e07b7f630f88"
+    }
+  },
+  "proof_review": "work/review-p37-initial-and-completion.md",
+  "proof_review_record": "input/peer-audits/p37-proof-review.json",
+  "original_obligations": {
+    "O1": "open",
+    "O2": "open",
+    "O3": "open",
+    "O4": "open",
+    "O5": "open"
+  },
+  "mathematical_programs": "None; complete independent analytic review.",
+  "validation": {
+    "current_source": {
+      "blob_pins_checked": 794,
+      "dependency_paths_checked": 799,
+      "records_read": 119
+    },
+    "indexed_files": 1311,
+    "local_markdown_links_checked": 3105,
+    "materialized_markdown_files_checked": 511,
+    "mode": "full_checkout",
+    "negative_controls": [
+      "direct promotion through CJN7",
+      "transitive promotion through raw monotonicity",
+      "dependency cycle",
+      "unknown dependency",
+      "missing proof path",
+      "duplicate identifier",
+      "empty active route",
+      "empty challenger",
+      "missing current proof",
+      "unqualified current record",
+      "unknown supplemental dependency",
+      "duplicate supplemental identifier",
+      "supplemental dependency cycle"
+    ],
+    "passed": true,
+    "registry": {
+      "claims": 247,
+      "claims_requiring_flagged_source": [
+        "DENSE_COUNT_ENTROPY_CONDITIONAL_RECOVERY",
+        "ENTROPY_CONDITIONAL_REFLECTED_RECOVERY",
+        "ORDINARY_FOLD_POSITIVITY_CONDITIONAL_AMPLITUDE"
+      ],
+      "current_records": 119,
+      "declared_dependency_edges": 704,
+      "declared_path_references": 875,
+      "obligations": 5,
+      "sources": 65,
+      "supplemental_claims": 44,
+      "supplemental_sources": 3,
+      "unresolved_supplemental_dependencies": [
+        "COLORED_REPRESENTATION",
+        "CRITICAL_BUBBLE",
+        "GHS_POSITIVE_FIELD",
+        "GKS_FINITE",
+        "MMS"
+      ]
+    },
+    "scope": "Declared metadata, materialized links, source pins and exact recovery bytes only. No analytic-proof certification or completeness of declared dependencies is claimed.",
+    "verified_recovery": {
+      "groups": 10,
+      "members": 46
+    }
+  },
+  "publication": null,
+  "readbacks": null,
+  "validation_note": "First structural run rejected the absent required written-derivation publication-status prefix on two new registry rows. The metadata prefixes were corrected; both proof manuscripts and complete independent review freezes were unchanged. The subsequent full check passed. No analytic certification is inferred."
+}
