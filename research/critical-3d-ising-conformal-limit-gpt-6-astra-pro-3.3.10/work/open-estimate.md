@@ -1318,3 +1318,201 @@ Schwartz mixed moments、非零非 Gaussian、scalar OS 含 clustering、
 
 
 
+
+## 15. 第九批：缩减到角向融合，保留同一 Ward 与 SCT 主义务
+
+最新接续为[第九批报告](../output/batch-09.md)、
+[来源账本](../input/batch09-source.json)和
+[综合范围审查](../msg/review-batch09-scope.md)。§14 保留其固定辅助参数历史。
+本节允许重新选择精确 lift 的参数，但原自旋态、物理 \(c,\Delta\) 和
+实际 \(Q^0\) 不变。完整原题和共同非零 Ward 幅度仍未证明。
+
+### 15.1 同 mesh 平移盒与两外腿融合
+
+[WM1–WM31](ward-matching-response.md)及其
+[全文非作者审查](review-ward-matching-response.md)只使用原态二点非负性、
+整数平移和一个固定正 bump 的二矩预算。对单位平台 bump \(\rho\) 的
+预算记为 \(\mathfrak M\)；从任意 M0 bump 传递时，始终限制在原
+\(\mathcal A\) 的充分小部分 \(\mathcal A_1\)，不覆盖可能漏掉 bump 的粗网格。
+两平移盒的 covariance 与位移计数给
+\[
+ \sup_w\sum_{|u-w|_\infty\le\lfloor1/a\rfloor}G(u)
+ \le\mathfrak M a^3/b_a^2,\qquad
+ \|F_{a,f}\|_{C_b^k}\le C_{k,f}\mathfrak M a^3/|b_a|.
+ \tag{15.1}
+\]
+\(F_{a,f}(z)=b_a\sum_uG(u)f(z-au)\) 是源卷积的连续插值，导数不作用于
+微观自旋。无 MMS、额外 mesh、点态幂律或连续旋转前提。
+
+对同一个实际顶点／plaquette 中心的无迹 raw 张量和共同紧支有界系数，
+\[
+ \mu[T_a^0(E^a)\Phi_a(f)\Phi_a(g)]
+ =\langle E^a,\mathfrak C_a(f,g)\rangle_a
+           +O(\mathfrak M^2a^5/b_a^2).
+ \tag{15.2}
+\]
+\(\mathfrak C_a\) 为 WM16 的**原自旋连通四点角差矩阵**。实际中点精确
+消掉全部 Wick 跨腿项的零阶、一阶项，目标幂下误差为 \(a^{2\Delta-1}\)。
+M0 本身、有效 \(c,\Delta\) 和此矩阵的极限都未证明。
+
+若另有规范两点矩极限及同一个有限非零两外腿 Ward 幅度，WM25 中
+一个局部平移源测试给严格 \(\mathcal B_v(f,g)<0\)，迫使
+\[
+ \langle\mathcal C(v),\mathfrak C_a(f,g)\rangle_a
+              \longrightarrow-\mathcal B_v(f,g)/Z_T\ne0,
+ \qquad
+ a^3\sum_K|a^{-2\Delta}\mathfrak C_a|\ge c_0a^{3-2\Delta}.
+ \tag{15.3}
+\]
+探针与应变有固定间隙；这不是接触正数。该结论严格条件化，不构造 \(Z_T\)。
+
+WM31 允许减去任意共同中心的径向 scalar \(S_a(z,|h|)\)，不要求其大小、
+径向正则性或 \(h=0\) 值。对角三个正半距相等、每个 plaquette 的两个
+正半距相等，故它精确消掉。若剩余角向项满足一致
+\(|V_a(z,h)-V_a(z,0)|\le C|h|^\gamma\)、\(\gamma>3-2\Delta\)，则 raw
+响应趋零，不能承担 (15.3)。偶 \(C^2\) 或偶 \(C^{1,\alpha}\)、
+\(\alpha>2-2\Delta\) 是这样的过强闭合。分离点光滑不提供该融合正则性。
+非零微观融合也不自动给固定 Schwartz 极限非 Gaussian；极限交换仍须证明。
+
+### 15.2 固定阶 SCT 只剩同块融合的有限有符号和
+
+[SC1–SC31](shell-cancellation-response.md)及其
+[全文非作者审查](review-shell-cancellation-response.md)证明，每个固定奇数
+外腿集 \(I\) 的一局部 spin cumulant 有
+\(\|\tau_{a,I}\|_{C_b^m}\le C a^3/|b_a|\)。采用已审 WM 同 mesh 引理后，
+核心不需 MMS；原独立 MMS 证明仍保留。全部剩余固定外腿矩由 M0 传递支付。
+
+准确分区给
+\[
+ \mu[T_a^0(E)\prod_{i=1}^n\Phi_a(f_i)]
+ =\sum_{\substack{K\subset[n]\\|K|\ge2\ {\rm even}}}
+ C_{a,K}(E)\,\mu\prod_{i\notin K}\Phi_a(f_i)
+ +O_{n,\mathbf f,M0}(a^8b_a^{-2}\|E\|_{1,a}).
+ \tag{15.4}
+\]
+\(C_{a,K}\) 含两颗应力自旋在同一累积量块；所有两颗 spin 分属不同块的
+贡献已经支付。四外腿保留 fused 六变量项加六个 fused 四变量项乘真实两点矩。
+没有把剩余场矩 Gaussian 化，没有估计同块主项。
+
+对原／corrected SCT 壳 \(E_R\)，在 \(R\ge1\)、\(a\le R/100\) 下误差为
+\[
+ C|p|a^{2\Delta-1}R^4.
+ \tag{15.5}
+\]
+它允许 Schwartz 源，沿原 M0 mesh 集合成立。另有全充分小实 mesh 的 M0、
+固定纯幂和旧 MMS 点态推论时，紧支中心源才有改善
+\(C|p|a^{2\Delta-1}R^{4-4\Delta}\)。没有从稀疏 mesh 推出全半径点态界。
+
+每个固定 \(R\) 的已付误差趋零，故 (14.10) 可等价地估计 (15.4) 中
+同块有限和的 \(\lim_{R\to\infty}\limsup_{a\to0}\)。无需每项单独收敛，
+但该和的消失仍未证明。两个增长的 \(R\) 预算不支付外极限；次数常数
+未统一，不许可直接求和未知 raw stress 的特征级数。
+
+在 \(2c/a\in\mathbb Z^3\) 的原晶格合法中心，SC30 还给无 M0 的精确
+反演奇性及
+\[
+ \mu[S_{a,R,c,p}A]=\tfrac12\mu[S_{a,R,c,p}(A-A\circ I_c)].
+ \tag{15.6}
+\]
+只有反演偶的 \(A\) 自动为零。两 spin 的自身中点依赖这一对，不能改成
+一般源共有中心；同一 retained 子格还要求 \(\sum_i2c_i/a\) 为偶。
+corrected SCT 常数项和真正 plaquette 中心均已核对。
+
+### 15.3 变化辅助参数可去热，但完整源项留下
+
+[AP1–AP29](auxiliary-parameter-response.md)及其
+[全文非作者审查](review-auxiliary-parameter-response.md)重新证明参数一致界。
+设 \(\lambda_*\!>6\beta\)、\(\lambda_*\ge1\)、\(\epsilon_\lambda=\sqrt{\lambda/(2\pi)}e^{-\lambda/2}\)，
+则
+\[
+ \eta_\lambda(h)=\frac{e^{-\lambda/2}\cosh h}{\sqrt{2\pi\lambda}}
+ \int\operatorname{sech}x\,e^{-(x-h)^2/(2\lambda)}dx,
+ \qquad
+ \sup_\sigma E_\xi|\mathcal N_\lambda|\le C\epsilon_\lambda a^{-4}.
+ \tag{15.7}
+\]
+相关 Gaussian 乘积用准确回归处理。完整 score 中的线性 Gaussian 与中心化
+二次项没有删掉；旧固定参数 variance 下界不被假定沿 \(\lambda(a)\) 一致。
+
+取 \(\lambda(a)=\lambda_*+a^{-2}\)，给定目标形式 \(b_a=c a^{3-\Delta}\)，
+固定紧支光滑 \(v\)、有限组实 Schwartz 源、实确定性一致有界 \(Z_a\)，
+任意原自旋 \(|H_a|\le1\) 与 \(F\in C_b^2\)，
+\[
+ \begin{split}
+ E_{\lambda(a)}[H_a\mathcal J_aF(\boldsymbol Y_a)]
+ =\mu\left[H_a\left\{
+ Z_aT_a^0(\mathcal C(v))F(\boldsymbol\Phi_a)
+ +\sum_p\Phi_a(L_v^\Delta f_p)F_p(\boldsymbol\Phi_a)
+ \right\}\right]+o(1).
+ \end{split}
+ \tag{15.8}
+\]
+误差 \(O(\sqrt a+a^{2-2\Delta})\) 加超多项式小项，无 (M)，所有充分小实 mesh。
+与 §14 固定参数不同，此处逐项支付 raw 系数乘热误差，所以物理右侧无
+\(\mathsf P_Q\)。\(C_b^2\) 不暗含第三导数。
+对数 \(\lambda_*+\gamma\log(1/a)\)、\(\gamma>8\)，只已证明支付特征去卷积
+与下面的冻结，不支付显示的一般去热预算。
+
+这两种选择都给最小 SS 过程任意初始律的完整路径冻结：
+\[
+ \Pr(\exists\hbox{ spin flip in }[0,T])
+ \le CT\epsilon_{\lambda(a)}a^{-4}\to0.
+ \tag{15.9}
+\]
+该概率给与初态常数路径的 TV 上界。投影 \(A_0\) 可消失，第一 Gaussian
+源收缩却继续给完整 \(L_v^\Delta\)。不得把 (15.9) 当成 (15.8) 右侧消失、
+共同非零 \(Z_T\) 或一个有限共形流。物理 spin law、\(Q^0\) 与归一化均未改变。
+
+### 15.4 纯可逆场路径已付，改变后律有准确新条件
+
+[SD1–SD37](spin-drift-response.md)及其
+[全文非作者审查](review-spin-drift-response.md)固定辅助参数，分类所有逐点
+同 score 正率 \(c_x^{(k)}=(1-\sigma_xt_x)(k_x-\sigma_xq_x)/2\)，
+\(k_x^x=k_x\ge|q_x|\)。仅指定总散度时不声称该分类。
+
+对单独可逆补偿、共同有限活动集与 halo、确定性可测时间率，从原 \(\mu\)
+出发，正反向鞅在确定／有理时刻抵消，再由 cadlag 取最大值，得到
+\[
+ E_\mu\sup_{s\le T}|\Phi_a(f;X_s)-\Phi_a(f;X_0)|^2
+ \le40b_a^2\int_0^T\sum_x\|k_{a,s,x}\|_\infty f(ax)^2ds.
+ \tag{15.10}
+\]
+总率预算 \(Ca^{-4}\) 时为 \(O(Ta^{2-2\Delta})\)，无 (M) 或谱隙。
+该平稳性不能插入完整非可逆过程或任意改变律后重复使用。
+
+在同一个 \(\sup_{0\le s\le T}\sum_x\|k_{a,s,x}\|_\infty\le Ca^{-4}\)
+预算下，对每个固定 \(T\)，改变律的充分条件是
+\[
+ \mathcal I_k(\nu\mid\mu)=\sum_xE_\nu[k_x
+ (E_\nu[\sigma_x\mid\sigma_{\ne x}]-t_x)^2],\qquad
+ b_a^2a^{-4}\int_0^T\mathcal I_{k_s}(\nu_{a,s}\mid\mu)ds\to0.
+ \tag{15.11}
+\]
+它足以支付可逆算子对固定有界一阶光滑柱函数的时间积分弱贡献，且与
+\(\mathcal D_k(\sqrt{d\nu/d\mu})\) 有显示的双边常数。它未被真实完整过程
+满足的证明所支付，也不直接给随机漂移或任意路径记录估计。
+
+固定非零 \(v\)、固定 \(\lambda\) 的最小完整过程还满足
+\[
+ H(\mathbf P^c_{[0,T]}\mid\mathbf P^r_{[0,T]})
+ \ge c_va^{-3}(1-e^{-C_vT/a}).
+ \tag{15.12}
+\]
+在 \(T=\theta a\) 已有 \(ca^{-3}\)。这阻断小微观路径 KL 迁移，不证明
+归一化场路径不同，不反驳 (15.11)，也不把固定参数常数用于 (15.9)。
+
+### 15.5 下一批的具体证据门槛
+
+优先把 WM16 的角向原连通四点核接到实际 current／键响应表示，证明
+(15.3) 所需的同一幅度匹配。径向共项已经可准确删去；剩余应获得实际
+\(a^{-3}\mathfrak C_a\) 的弱收缩控制，不能假设会令主项消失的过强偶 Taylor 界。
+随后对 SCT 估计 (15.4) 的同块有限有符号和，保持先 mesh 后半径的限序。
+
+只有能在真实改变律下推进 (15.11) 或 signed 几何漂移时，才扩大正过程
+支线投入。无新证据时不重做高阶 Gaussian 删除、不同块 Taylor 取消、
+六帽比较、初始 score、正率构造或已经记录失败的微观小 KL。
+
+固定纯幂、全部实网格 law 和全部 Schwartz 混合矩、非零非 Gaussian、完整
+scalar OS 含 clustering、分离点光滑核、规范二点幂及全部 finite-admissible
+Möbius/SCT 仍须在同一原模型上联合建立。没有该模型的严格反例。
+旧证明、失败、其他 unit 和并发未提交成果全部保留。

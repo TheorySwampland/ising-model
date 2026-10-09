@@ -4,7 +4,39 @@
 
 完整目标以 [ENTRY](ENTRY.md)、[题面](input/problem.md) 和 [输入说明](input/README.md) 为准。本 unit 研究指定三维临界最近邻 Ising 自旋场的固定纯幂、全网格、全部 Schwartz 混合矩、非高斯 OS 共形标度极限。**完整联合命题尚未证明，也没有得到针对该确切模型的严格反例。**
 
-## 当前接续：第八批
+## 当前接续：第九批
+
+第九批把同一个实际无迹应力的全部固定阶响应，缩减到**两枚应力自旋
+处在同一连通块的角向融合**。单正 bump 二矩前提下，不同块贡献为
+\(O(a^{2\Delta-1})\)；任意径向 scalar 融合在实际中心精确取消。
+完整 Ward、同一有限非零幅度及原题非 Gaussian 共形极限仍未证明。
+
+| 新结果 | 已经支付 | 继续需要 |
+|---|---|---|
+| [两外腿融合 WM](work/ward-matching-response.md)；[独审](work/review-ward-matching-response.md) | 同 mesh 平移盒卷积界；全部 Wick 项；明确非零条件 witness；径向 scalar 取消 | M0、共同幅度、角向四点核及融合／场极限交换 |
+| [固定阶 SCT 分区 SC](work/shell-cancellation-response.md)；[独审](work/review-shell-cancellation-response.md) | 全部不同累积量块；真实半格点反演；固定半径误差 \(Ca^{2\Delta-1}R^4\) | 同块有符号有限和；外半径极限；全次数求和 |
+| [变化辅助参数 AP](work/auxiliary-parameter-response.md)；[独审](work/review-auxiliary-parameter-response.md) | 一般 \(C_b^2\) 去热物理响应，无 (M)，任意一致有界原 spin 记录；最小投影过程完整路径冻结 | 完整 source/Ward 仍在；有限非零 \(Z_T\) 与真实共形流 |
+| [可逆漂移与信息 SD](work/spin-drift-response.md)；[独审](work/review-spin-drift-response.md) | 纯可逆补偿整条场路径小；改变律单点信息充分条件；实际微观路径 KL 大的失败证据 | 真实改变律的信息预算与 signed 几何漂移 |
+
+WM/SC 保留原 mesh 集合上单 bump 的二矩前提，任意小 bump 的传递只用于
+充分小原网格；该前提与有效固定纯幂都尚未证明。若题定二点矩极限及共同
+Ward 建立，则显式分离局部平移测试要求连通四点角向融合非零。
+这个微观融合结论不自动给固定 Schwartz 极限非 Gaussian。
+
+辅助参数可以在不变的精确 spin marginal 上选为 \(\lambda_*+a^{-2}\)，
+以新的一致估计支付一般柱函数低阶热平滑，误差
+\(O(\sqrt a+a^{2-2\Delta})\)。投影过程冻结时，完整第一 Gaussian 源项
+仍保留。固定参数的微观路径熵下界与该变化参数选择不冲突。
+
+先读 [第九批完整报告](output/batch-09.md)、
+[未闭合估计第 15 节](work/open-estimate.md)、
+[固定来源与实际读范围](input/batch09-source.json)、
+[综合范围审查](msg/review-batch09-scope.md)。
+四份主稿均经完整非作者重建，修订与作者读回已保留；本批没有新增数值试验
+或重跑旧 checker。下一主任务是 WM16 原连通四点角差的实际 Ward 匹配，
+再估计 SCT 同块有限和，保持先 mesh 后半径的自然限序。
+
+## 第八批结果（历史）
 
 第八批已支付**完整条件 Gaussian 二阶以上余项**的弱测试，
 并把包围紧支探针的整个实际 SCT 应力壳转到原奇子格线性场。
@@ -177,7 +209,7 @@ U_{s,\Delta}f
 \]
 对同一个有限非零 \(Z_T\) 及全部固定 \(h,f\)。从原 loop 到此式的误差已付，但此式本身未证明。原始纯幂全实网格非零非 Gaussian 场、同一应力的 trace/Weyl、canonical contacts、SCT 三个 signed shell projections 及全部有限 Möbius 域量词继续开放。
 
-以下历史批次保留当时的证明与未闭合状态；最新结论以第八批和接续第 14 节为准。第五批关于逆三次矩的 OS 必要前置已在第六批明确更正；第六批所留对角 OS 缺口已在第七批关闭。第七批所留的完整高阶辅助噪声和包围壳相位比较已在第八批支付，其物理有符号主项仍未消失。
+以下历史批次保留当时的证明与未闭合状态；最新结论以第九批和接续第 15 节为准。第五批关于逆三次矩的 OS 必要前置已在第六批明确更正；第六批所留对角 OS 缺口已在第七批关闭。第七批所留的完整高阶辅助噪声和包围壳相位比较已在第八批支付，其物理有符号主项仍未消失。
 
 ## 第四批结果
 

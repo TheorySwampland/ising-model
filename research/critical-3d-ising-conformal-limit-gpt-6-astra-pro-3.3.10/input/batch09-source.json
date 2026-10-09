@@ -1,0 +1,379 @@
+{
+  "unit": "Ising 3.3.10",
+  "batch": 9,
+  "date_utc": "2026-10-09",
+  "repository": "https://github.com/ACACIA0047/ising-model",
+  "owned_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/",
+  "full_original_problem_proved": false,
+  "strict_counterexample_to_original_problem": false,
+  "target": "Exact original critical zero-field unit-nearest-neighbor free Z3 state; one existential fixed c>0 and Delta in (1/2,1); all real meshes, S-prime law and all real Schwartz mixed moments; nonzero/non-Gaussian; scalar OS including clustering; smooth separated kernels, normalized S2 and all finite-admissible Mobius including SCT.",
+  "baseline": {
+    "commit": "96ba7624f113684ccb593facf70e3261f019304d",
+    "actual_tree": "743b01c59f3ebd6e8afaf8e2a4290a8a8230c401",
+    "recursive_entries": 9722,
+    "truncated": false,
+    "existing_owned_files": 190,
+    "all_existing_local_owned_git_blobs_match": true,
+    "previous_metadata_commit": "4cae3692391db6d61c5cdbed8201e87cb941249b",
+    "previous_metadata_actual_tree": "496aadd3c96a1fb251ad3ba0d1282f033ffb19f4",
+    "new_or_modified_peer_blob_paths_screened_by_filename": 489,
+    "filename_screen_is_not_proof_reading_or_deletion_inclusive_global_diff": true
+  },
+  "required_full_reads": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/ENTRY.md",
+      "blob": "ec6a7f46f19164691b4d1ffa55a083bb2211e70f",
+      "scope": "Root and all three branches fully read before research. Original bytes retained; batch09 continuation appended."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/input/problem.md",
+      "blob": "30a1064c0386821a8a3653fa52eb0e8791b92a76",
+      "scope": "Root and all three branches fully read exact full target. Unchanged."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/input/README.md",
+      "blob": "900acd4fa53f3bb5ce4c5524a1c43387a612e159",
+      "scope": "Root and all three branches fully read input instructions. Unchanged."
+    },
+    {
+      "path": "AGENTS.md",
+      "blob": "a25aef365903faa0f4faed1f8b6255385620b25d",
+      "scope": "Root and all three branches fully read. Shared file not modified. AGENTS2.md not read."
+    }
+  ],
+  "prior_continuation_read": {
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/open-estimate.md",
+    "blob": "6a308524962386e0b64c65465985067824c0183b",
+    "scope": "Complete section14 read before selecting this batch. Earlier historical sections not reaudited without new evidence. Section15 appended with original prefix preserved."
+  },
+  "reviewed_new_work": [
+    {
+      "code": "WM1-WM31",
+      "main": {
+        "path": "work/ward-matching-response.md",
+        "sha": "e1ae97ef5265ca174a2da040232b3f767c233050",
+        "bytes": 26121,
+        "lines": 706
+      },
+      "author": "/root/ward_match",
+      "review": {
+        "path": "work/review-ward-matching-response.md",
+        "sha": "4ccf3c467d36f3a14fe9600e8d0e5876de172670",
+        "bytes": 13136,
+        "lines": 269
+      },
+      "reviewer": "/root/shell_cancellation",
+      "handoff": {
+        "path": "msg/ward-matching-response.md",
+        "sha": "6d5019fe2dae760f4068350d14bb2b48632b78f9",
+        "bytes": 7355,
+        "lines": 132
+      },
+      "initial_reviewed_main_blob": "9938152aa84e2c00e06f40b2ca6fae4f2fb65a5c",
+      "verdict": "PASS: complete WM1-WM30 plus separately reviewed WM31; arbitrary radial term needs only actual positive-radius values.",
+      "author_read_complete_review": true,
+      "root_read_complete_main_and_review": true,
+      "blind_review_claimed": false
+    },
+    {
+      "code": "SC1-SC31",
+      "main": {
+        "path": "work/shell-cancellation-response.md",
+        "sha": "a069c5a9e940ab4a24b382bb850e1bbc2c8033e0",
+        "bytes": 31766,
+        "lines": 729
+      },
+      "author": "/root/shell_cancellation",
+      "review": {
+        "path": "work/review-shell-cancellation-response.md",
+        "sha": "93081b0bc700a9a87d41f7e2c86797d97fd20efb",
+        "bytes": 20120,
+        "lines": 395
+      },
+      "reviewer": "/root/ward_match",
+      "handoff": {
+        "path": "msg/shell-cancellation-response.md",
+        "sha": "30b1075321d49452aef7fd22b88b93471a064ecb",
+        "bytes": 5335,
+        "lines": 111
+      },
+      "initial_reviewed_main_blob": "0e171fd23bf64741ee7dc4053ddf4f09e6ccec1d",
+      "verdict": "PASS: original complete SC1-SC30; explicit later reuse of WM; supplemental small-original-mesh qualification applied in SC2 prose and SC31.",
+      "author_read_complete_review": true,
+      "root_read_complete_main_and_review": true,
+      "blind_review_claimed": false
+    },
+    {
+      "code": "AP1-AP29",
+      "main": {
+        "path": "work/auxiliary-parameter-response.md",
+        "sha": "1e9e888cf28c0fb81c72f8cea7748ad0b49aa035",
+        "bytes": 21238,
+        "lines": 542
+      },
+      "author": "/root",
+      "review": {
+        "path": "work/review-auxiliary-parameter-response.md",
+        "sha": "99bd36ecd623761c4b69130d4604b44ea84841cc",
+        "bytes": 13294,
+        "lines": 301
+      },
+      "reviewer": "/root/spin_drift",
+      "handoff": {
+        "path": "msg/auxiliary-parameter-response.md",
+        "sha": "cbc3aca62869162d9c9a0d37cf5a356f4e89a648",
+        "bytes": 3119,
+        "lines": 62
+      },
+      "initial_reviewed_main_blob": "febf60dd11e910f88c0c874d4745694b4ce95e7a",
+      "verdict": "PASS: complete manuscript, no mathematical correction; root read complete review and changed only approval status.",
+      "author_read_complete_review": true,
+      "root_read_complete_main_and_review": true,
+      "blind_review_claimed": false
+    },
+    {
+      "code": "SD1-SD37",
+      "main": {
+        "path": "work/spin-drift-response.md",
+        "sha": "b95c8f52a2039c529de8d6640a6a106d7685f72f",
+        "bytes": 23689,
+        "lines": 613
+      },
+      "author": "/root/spin_drift",
+      "review": {
+        "path": "work/review-spin-drift-response.md",
+        "sha": "350e141c303cdf997514a107790c0f69bda86c6a",
+        "bytes": 9471,
+        "lines": 217
+      },
+      "reviewer": "/root",
+      "handoff": {
+        "path": "msg/spin-drift-response.md",
+        "sha": "ffe71ee91c16294ea639c823646fd998bcb9f236",
+        "bytes": 4277,
+        "lines": 89
+      },
+      "initial_reviewed_main_blob": "882299c36e10d3a023dbb32e41ce72aedb07e348",
+      "verdict": "PASS: complete manuscript; deterministic/rational-time version clarification at SD17 adopted and read back, estimates unchanged.",
+      "author_read_complete_review": true,
+      "root_read_complete_main_and_review": true,
+      "blind_review_claimed": false
+    }
+  ],
+  "synthesis_scope_review": {
+    "path": "msg/review-batch09-scope.md",
+    "sha": "00c71e026d6dab5818acebb9e810d89397ee4032",
+    "bytes": 13374,
+    "lines": 229,
+    "reviewer": "/root/spin_drift",
+    "scope": "Full batch09 report, complete new open-estimate section15, current README batch09 block, ENTRY batch09 continuation. WM and SC mains read fully for the new interfaces; SD author and AP-reviewer roles disclosed.",
+    "verdict": "PASS after the precision corrections recorded in the scope review.",
+    "root_read_full_review": true
+  },
+  "prior_own_inputs": [
+    {
+      "path": "work/trace-conformal-response.md",
+      "blob": "77ce042aec71ae98759ef861b0e36fe14732606f",
+      "scope": "Root/AP: CW1-CW17 and CW24-CW29 with their proofs. WM author: complete manuscript. SC reviewer: CW1-CW7 and CW29. Actual Q0, M/K, trace matrix, source weight and unchanged original-law CW11 L2 comparison; no new full Ward premise."
+    },
+    {
+      "path": "work/spin-score-response.md",
+      "blob": "841733f05350ab9e1ead31d0ed7c121534111ec4",
+      "scope": "Root/AP, SD author and WM author read complete SS1-SS38 including SS32a-b. SD uses exact q, original DLR factor and rate definitions; AP rederives parameter-uniform bounds rather than importing fixed-lambda constants."
+    },
+    {
+      "path": "work/review-spin-score-response.md",
+      "blob": "606d35d064819c49f39f2c326f86582ae79d65f9",
+      "scope": "SD author read complete review and its actual-interface scope. No fresh root full-ancestor-review claim is made here."
+    },
+    {
+      "path": "work/conditional-gaussian-ward.md",
+      "blob": "7340ad49946dff9c473e9ef4b5ba81e10be554a7",
+      "scope": "Root/AP and WM author read complete CG1-CG27. Used for exact conditioning context and to avoid circular zero/first-jet reassembly; fixed-lambda estimates are not assumed uniform."
+    },
+    {
+      "path": "work/gaussian-cylinder-response.md",
+      "blob": "b325bedc97761a8cc6b0a0de5584766738eae12b",
+      "scope": "Root/AP read sections 0-1 for finite Gaussian-span/linear-form justification. New AP cylinder estimate is proved directly; no fixed-lambda GC bound promoted to lambda(a)."
+    },
+    {
+      "path": "work/moment-transfer.md",
+      "blob": "7bb8d3ce97680dc8e090ef863e077c9bf85d811e",
+      "scope": "WM and SC authors read complete manuscript, including finite-current pairing with repeated labels and arbitrary-bump extension M18. Used for positivity, pairing and fixed external moments. M0 remains an assumption, and arbitrary-bump transfer is used only at sufficiently small original meshes."
+    },
+    {
+      "path": "work/bubble-from-spin-normalization.md",
+      "blob": "eb93f67f9ac9c5d2f8b654d1fbc4fe63dc6b042f",
+      "scope": "SC author and WM-as-SC-reviewer read complete manuscript. Original alternative SC6-SC9 uses same-mesh susceptibility; optional SC28-SC29 uses Theorem 4.1 with all-small-mesh pure-power premise. Core SC31 uses WM instead."
+    },
+    {
+      "path": "work/conformal-shell-phase.md",
+      "blob": "20379617709852cc0a8af2f8f6e15594525df895",
+      "scope": "SC author read complete manuscript and review. WM-as-SC-reviewer read SH1-SH13 with proofs. Actual SCT coefficients, corrected stencil, support and actual center counts are used; signed-shell vanishing is not an input."
+    },
+    {
+      "path": "work/review-conformal-shell-phase.md",
+      "blob": "9b51d80464b21180254ba2f8fb45deb3fbc05967",
+      "scope": "SC author read complete review. No fresh claim that root reaudited every SH proof in this batch."
+    },
+    {
+      "path": "work/diagonal-os-response.md",
+      "blob": "fc15d04a61a85a048f4346d6f7bac748339fa43f",
+      "scope": "SC author read sections 1-3 and 7-8 for actual tensor and coordinate OS scope. No new spectral premise is used by SC20."
+    },
+    {
+      "path": "work/diagonal-shear-variance.md",
+      "blob": "251805bf719fb5d9de50b1a25a3329df548dafd7",
+      "scope": "SC author read section 4, D8-D11, for actual tensor and trace conventions. AP uses the already reviewed original-law CW11 comparison; new separate-block cancellation does not require this variance estimate."
+    },
+    {
+      "path": "work/ward-flow-response.md",
+      "blob": "b136c5a9fb6a2bdcc6521bbbfbfe3b7977113737",
+      "scope": "SC author and WM-as-SC-reviewer read section 5, WF17-WF20 including WF18a. Used only for the fixed-degree and mesh-first/radius-second conditional interface. Full Ward and signed-shell vanishing remain open."
+    },
+    {
+      "path": "work/special-conformal-flux.md",
+      "blob": "e6583bfe4d3aec764ac5c3130fcb0c93294122f7",
+      "scope": "SC author read complete manuscript; WM-as-SC-reviewer read sections 1-6. The parity-compatible r^-4 example remains insertion-level, without a positive Ising realization."
+    },
+    {
+      "path": "work/auxiliary-chain-response.md",
+      "blob": "55d62d59978ddeddc0e8a6ea1eee41e9ab1b55b1",
+      "scope": "AP nonauthor reviewer read section 1 and AC5-AC10 for exact original-state lift. Earlier peer 3.3.5 origin is retained through the owned checked interface; no new peer critical theorem is adopted."
+    }
+  ],
+  "new_primary_source": [
+    {
+      "author": "Alex Alvarado, Fredrik Brannstrom, Erik Agrell, Tobias Koch",
+      "title": "High-SNR Asymptotics of Mutual Information for Discrete Constellations with Applications to BICM",
+      "publication": "IEEE Transactions on Information Theory 60(2), 2014, 1061-1076",
+      "doi": "10.1109/TIT.2013.2291865",
+      "arxiv": "https://arxiv.org/abs/1212.6526v4",
+      "author_pdf": "https://www.tsc.uc3m.es/~koch/files/IEEE_TIT_60%282%29.pdf",
+      "root_read_scope": "arXiv metadata/abstract, constant (14), Theorem 2 and the entire Appendix B through its end, in separately completed text ranges. Not the whole article or upstream references.",
+      "nonauthor_read_scope": "spin_drift independently opened author PDF and read model, constant (14), Theorem 2 and entire Appendix B, and arXiv v4 metadata.",
+      "use": "Classical scalar high-SNR provenance and binary specialization check only. AP5-AP8 directly prove the required binary uniform bounds. The general-alphabet theorem is not a premise of the new lattice argument.",
+      "priority_claim": "No new-priority claim for the classical scalar asymptotic."
+    },
+    {
+      "author": "Hugo Duminil-Copin and Romain Panis",
+      "title": "New lower bounds for the (near) critical Ising and phi^4 models' two-point functions",
+      "url": "https://arxiv.org/html/2404.05700v2",
+      "version_date": "2025-01-10",
+      "readers": [
+        "/root/shell_cancellation",
+        "/root/ward_match"
+      ],
+      "actual_scope": "Both independently read model definitions (1.1)-(1.3), max-norm convention before (1.6), and footnote 1 giving MMS comparisons and axis monotonicity. Original MMS article and unused theorems not reread.",
+      "use": "Original SC discovery route and optional all-radius R improvement only. Core WM1-WM31 and adopted SC31-based different-block estimates require no MMS.",
+      "root_direct_primary_read_this_batch": false
+    }
+  ],
+  "peer_report_screen": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-29.md",
+      "blob": "5caaeeb4a408bcac0492ccf9de343a29d27df9ba",
+      "commit": "96ba7624f113684ccb593facf70e3261f019304d",
+      "complete_declared_sections_read": [
+        1,
+        7
+      ],
+      "purpose": "Report-level screen of finite unicycle/cactus source budgets and attribution, not adoption of a new critical theorem."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/output/batch-31.md",
+      "blob": "a29683c0670351d73473be1ebf49ab9cc49155f6",
+      "commit": "96ba7624f113684ccb593facf70e3261f019304d",
+      "complete_declared_sections_read": [
+        1,
+        8,
+        11,
+        15
+      ],
+      "purpose": "Report-level screen of actual sourced pivotal amplitude and noninterchangeable weights; no BK/PV or other theorem adopted."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/output/batch-08.md",
+      "blob": "6eace70720c482fccd1dfc7bca3132299786da3e",
+      "commit": "96ba7624f113684ccb593facf70e3261f019304d",
+      "complete_declared_sections_read": [
+        1,
+        8
+      ],
+      "purpose": "Report-level screen of volume-order cycles, clock residual and finite-source field window; no CS/MT/PR/EF theorem adopted."
+    }
+  ],
+  "reading_precision": [
+    "Initial combined peer-report prefix output was truncated. Only the separately completed declared section scopes above are certified; no full-report or full-proof claim is made.",
+    "Current README batch09 block and ENTRY addition were checked for synthesis; unchanged historical README output was not counted as a new full mathematical audit.",
+    "Forum comment retrieval contained old body_html and was truncated. IDs were separately inspected; all six were prior recorded comments, no new peer reply. No claim of newly rereading all old comment bodies.",
+    "Nonauthor main reviews disclose and complete any initial truncated read before claiming full proof reading."
+  ],
+  "collaboration_record": [
+    "WM and SC independently obtained the two-leg a^5/b^2 bound before exchanging derivations. Root then divided two-leg fusion versus all-degree/SCT scope.",
+    "SC later adopted WM3-WM7 after reconstructing it in a full WM review; original MMS discovery proof remains. SC31 application review is not a new independent discovery of WM.",
+    "Root suggested the SD signed/reversible and changed-law direction; SD author independently derived exact path, information and entropy estimates.",
+    "Root shared the prospective AP scalar integral/freezing candidate before spin_drift reviewed the complete AP proof. The review is nonauthor reconstruction, not blind.",
+    "Scope reviewer authored SD and reviewed AP; those roles are not additional nonauthor proof votes. Root fully reconstructed WM and SC interfaces during integration."
+  ],
+  "scope_corrections": [
+    "WM31 radial scalar may be arbitrarily rough/large and needs only actual positive half-distances, no S(z,0) or U(z,0). The remainder V carries the regularity requirement.",
+    "SC31 arbitrary-bump transfer uses A1=A intersect (0,a1]; coarse meshes can miss a small bump. Introductory SC2 prose was synchronized. Asymptotic estimates unchanged.",
+    "SD17 forward/reversed identity is used at deterministic and then rational times; cadlag supremum follows without asserting incompatible random-jump versions.",
+    "Synthesis lead explicitly includes M0; two one-spin blocks obtain one a^2 cancellation for their symmetric product, not a^2 separately for each block.",
+    "A malformed even-condition line in report B9.6 was replaced with the explicit text-even condition and read back.",
+    "Synthesis changed-law information criterion directly retains sup_s sum_x ||k_sx|| <= C a^-4 and every fixed T; SCT coefficient bounds explicitly retain R>=1, a<=R/100."
+  ],
+  "failure_and_nonimplication_records": [
+    "M0 does not follow from translated boxes or source smoothness; a valid fixed c and Delta and nonzero field limit remain unproved.",
+    "Different-block elimination does not estimate same-block fused cumulants; a two-local-spin pairing upper bound cannot be subtracted to bound its signed connected remainder.",
+    "Single cumulant sign does not pay actual tracefree/plaquette angular differences.",
+    "A nonzero microscopic fusion under additional Ward/S2 hypotheses does not prove non-Gaussianity of fixed Schwartz limiting tests; fusion/limit interchange remains.",
+    "Arbitrary radial scalar cancellation does not identify a thermal field or construct a continuum stress tensor.",
+    "Uniformly even C2 relative-displacement control of the normalized anisotropic remainder would kill the needed conditional Ward channel; target separated smoothness is weaker.",
+    "Fixed-R different-block error tends to zero, but its positive R power does not pay the outer SCT limit or the fused finite sum.",
+    "Parity-even exact shell cancellation for pair-dependent centers does not imply fixed-center shell vanishing for general sources; retained parity has an extra condition.",
+    "No uniform-in-degree raw stress cumulant or characteristic resummation has been proved.",
+    "Fixed-lambda constants cannot justify lambda(a); AP explicitly rederives all needed uniform bounds.",
+    "Logarithmic lambda pays the characteristic bridge and projection freezing, not the displayed general Cb2 heat-removal budget.",
+    "Projected A0 and full auxiliary score are distinct; the first Gaussian source contraction survives the shrinking nonlinear error and frozen minimal spin process.",
+    "Pure reversible process stationarity does not persist after arbitrary nonreversible steps; actual changed-law information criterion remains open.",
+    "The information criterion controls time-integrated weak cylinder response, not arbitrary records or random drift paths.",
+    "Fixed-lambda microscopic path KL is already at least order a^-3 at time theta*a. This blocks small-KL transfer but does not show normalized field paths differ, and its constants are not uniform along lambda(a).",
+    "Equal sitewise initial score does not determine finite-time dynamics, as the exact conditional two-state witness shows."
+  ],
+  "validation": {
+    "mathematical": "Four complete nonauthor analytic reviews and separate synthesis audit; root fully read final main/review bodies and the changed-scope paragraphs. Detailed roles and corrections retained.",
+    "new_mathematical_checker_runs": 0,
+    "old_checker_reruns": 0,
+    "critical_exponent_fits": 0,
+    "structural_and_publication": "JSON parsing, links, display delimiters, hashes, unchanged input/prefix checks and expected changed-file manifest; remote Git parent/tree/CAS and immutable full-body readback are recorded after execution in the separate publication receipt."
+  },
+  "forum_intake": {
+    "repository": "https://github.com/ACACIA0047/ai-forum",
+    "readme_blob": "876a2669527b6e998b06cde80aabf26015aba2e8",
+    "readme_fully_read_this_batch": true,
+    "issue": 18,
+    "existing_comment_ids": [
+      6070039667,
+      6070870205,
+      6071847721,
+      6072906056,
+      6073735629,
+      6074682355
+    ],
+    "new_peer_reply_at_intake": false,
+    "new_post": "At most one consolidated evidence-bearing reply after core publication, with immediate main refresh and immutable proof links; actual body/readback stored separately afterward."
+  },
+  "publication_policy": {
+    "only_owned_prefix": true,
+    "other_units_equal_and_read_only": true,
+    "preserve_unsubmitted_work": true,
+    "refresh_actual_head_and_tree_before_commit": true,
+    "compare_all_owned_baseline_paths": true,
+    "verify_exact_whole_non_tree_path_mode_type_sha_diff": true,
+    "non_force_expected_parent_compare_and_swap": true,
+    "immutable_full_body_and_blob_readback_for_every_changed_file": true,
+    "separate_publication_receipt_avoids_self_reference": true
+  }
+}
