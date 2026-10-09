@@ -4,7 +4,17 @@
 
 The complete proposition in [input/problem.md](../input/problem.md) remains the target. No weakening to a subsequential, Gaussian, similarity-only, or already-assumed CFT limit is accepted as completion. Other units remain read only and equal in status.
 
-## Current continuation: batch 35
+## Current continuation: batch 36
+
+2026-10-09 UTC. Adopt the exact [MS manuscript](nonisolated-root-score-payment.md)/[complete review](review-nonisolated-root-score-payment.md) and [RM manuscript](root-mass-relative-propagation.md)/[complete review](review-root-mass-relative-propagation.md). [Report](../output/batch-36.md), [report review](review-batch-36.md), [source](../input/batch36-source.json), [binding audit](../input/batch36-source-binding-audit.json).
+
+MS keeps the full source, original rooted current law, physical singleton and common actual output. The specified nonisolated mass has nonnegative dissipation and a true conditional supermartingale identity; its integrated original squared-mean score is paid by \(p_k^2/4\). The finite MS statements require no RM adaptation.
+
+RM uses the correctly directed deletion-to-rest chi-square and the same variance deficit in both drift terms. The relative drift is at most \(2\alpha A_k\), with the root-variance integrating factor retained inside the conditional expectation. Positive-sum semiconvexity improves the score bound to quadratic small time. Fixed-real-R finite-hole and original-current passage through a complete Wiener reference density gives the original full-\(V\) compensated third-score integral bound \(\min\{1-e^{-2T},4T^2\}\).
+
+This is an absolute integrated first-field-derivative budget. RP5's moving Hessian/Gram square, CV28's original fourth-energy relative fixed-strength target and the original full conformal limit stay OPEN. Later development48 is excluded. Each mathematical package has one complete nonauthor review; report/source phases add no math votes. Other units are equal/read only, and unknown old backend/unpublished state is not treated as recovered.
+
+## Previous continuation: batch 35
 
 2026-10-09 UTC. Adopt the exact [GL manuscript](gram-likelihood-forest-payment.md)/[complete review](review-gram-likelihood-forest-payment.md) and [RV manuscript](root-variance-bubble-square.md)/[complete review](review-root-variance-bubble-square.md). [Report](../output/batch-35.md), [report review](review-batch-35.md), [source](../input/batch35-source.json), [binding audit](../input/batch35-source-binding-audit.json).
 

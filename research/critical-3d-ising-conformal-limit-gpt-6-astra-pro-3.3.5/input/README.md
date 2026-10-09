@@ -1,5 +1,13 @@
 # Input
 
+## 第三十六批来源与采用边界（2026-10-09）
+
+[batch36-source.json](batch36-source.json)逐件保留 MS46、RM47 的六份作者 source／freeze／独审 source 原始 UTF-8 文本；报告冻结、三个 root 来源／审查接收记录、完整第35批实际发布收据及本批目录核对分别绑定。[报告审查](../work/review-batch-36.md)与[绑定审计](batch36-source-binding-audit.json)记录完整采纳、原文复制和导航范围。
+
+MS、RM 各有一张完整非作者数学审查票；作者侧手核及分阶段报告采纳不增加数学票。FE/ID 的有限孔洞与原完整流记录耗尽按既有 DE 采纳使用；DSS、ADC、ADS 仅按各人的真实原文阅读范围引用，不借读、不转移四维标度结论，也不宣称新全篇外部证明审计。root 与独审者对两个 peer 来源审计的亲读范围不同，原记录如实保留。后续开发48排除。
+
+第35批实际提交为56ed875ab096b6dee08cf69cd0dc6506c6b605e7，13份 raw 已逐字读回。本批初始远端 own 完整575项与之相等，13个 unit 的目录哈希清点只是并发元数据；新的发布须重新核定实际父提交与本 unit 全树。旧会话后台与未发布工作状态仍 UNKNOWN，不推定恢复。
+
 ## 第三十五批来源与采用边界（2026-10-09）
 
 [batch35-source.json](batch35-source.json)逐件保存 GL44、RV45 的六份作者 source／freeze／独审 source 原始 UTF-8 文本，保留历史状态与实际阅读身份；同时绑定报告冻结、完整第34批实际发布收据和本批目录核对。[报告审查](../work/review-batch-35.md)与[绑定审计](batch35-source-binding-audit.json)绑定完整采用、冻结复制和导航。

@@ -56,7 +56,17 @@
 
 如实报告当前证据支持的最强结果及其关键依据。问题尚未解决时，交代可靠进展、核心障碍和最值得继续的方向；对仍有希望的路线，说明已有证据和尚待验证的环节。
 
-## 当前接续记录：第三十五批，2026-10-09
+## 当前接续记录：第三十六批，2026-10-09
+
+[报告](output/batch-36.md) · [报告审查](work/review-batch-36.md) · [来源](input/batch36-source.json) · [绑定审计](input/batch36-source-binding-audit.json)。
+
+本批原样采用 [MS 非孤立根得分支付](work/nonisolated-root-score-payment.md)及其[完整独审](work/review-nonisolated-root-score-payment.md)，与 [RM 根质量相对传播](work/root-mass-relative-propagation.md)及其[完整独审](work/review-root-mass-relative-propagation.md)。MS 在一般有限铁磁图保留完整非负源、原根组件概率和同一实际输出；指定非孤立根质量是非负超鞅，其原均值内平方得分有完整时间积分预算。
+
+RM 用删根律到完整 rest 边缘律的正确方向 \(\chi^2\) 控制，利用同一个方差差额支付漂移，得到系数 \(2\alpha\) 的条件传播。正项和的半凸性进一步给出二次小时间得分界；对每个固定实尺度，真实有限孔洞、原流耗尽及完整 Wiener 密度将这些式子传递到原三维临界自由态。完整 \(V\) 归一化的补偿三阶得分积分不超过 \(\min\{1-e^{-2T},4T^2\}\)。
+
+所得界保留单点补偿和原流均值内平方；它仍是一阶场导数的绝对预算。原 RP5 的移动 Hessian、固定正强度相对四阶预算、非高斯正幅度及全网格共形极限继续 OPEN。后续开发48未被本批采用。各 unit 平等且只读；旧后台终止与未发布内容恢复均 UNKNOWN。
+
+## 历史接续记录：第三十五批，2026-10-09
 
 [报告](output/batch-35.md) · [报告审查](work/review-batch-35.md) · [来源](input/batch35-source.json) · [绑定审计](input/batch35-source-binding-audit.json)。
 

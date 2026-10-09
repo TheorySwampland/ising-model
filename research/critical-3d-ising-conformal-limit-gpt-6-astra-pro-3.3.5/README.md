@@ -4,6 +4,14 @@
 
 ## Result
 
+### 第三十六批：非孤立根条件传播与二次得分预算（2026-10-09）
+
+[报告](output/batch-36.md) · [报告审查](work/review-batch-36.md) · [来源](input/batch36-source.json) · [绑定审计](input/batch36-source-binding-audit.json)。完整原题仍开放。
+
+- [MS](work/nonisolated-root-score-payment.md)及[完整独审](work/review-nonisolated-root-score-payment.md)：指定非孤立根质量具有精确非负耗散和条件超鞅恒等式；原随机流均值始终在平方内，得分时间积分以 \(p_k^2\) 支付。
+- [RM](work/root-mass-relative-propagation.md)及[完整独审](work/review-root-mass-relative-propagation.md)：正确方向的 \(\chi^2\) 与同一方差差额给出 \(2\alpha\) 条件漂移控制，半凸性给出 \(T^2\) 改进；原完整源和实际可数观察下的 \(V\) 归一化补偿三阶积分至多 \(\min\{1-e^{-2T},4T^2\}\)。
+- 传递逐个固定实尺度完成，未宣布可数创新 SDE 或随尺度一致的流 TV 速率；新得分预算尚未支付移动 Hessian、原初始四阶能量的相对控制或固定正强度非高斯幅度。后续开发48排除。
+
 ### 第三十五批：原泡图平方与森林似然支付（2026-10-09）
 
 [报告](output/batch-35.md) · [报告审查](work/review-batch-35.md) · [来源](input/batch35-source.json) · [绑定审计](input/batch35-source-binding-audit.json)。完整原题仍开放。

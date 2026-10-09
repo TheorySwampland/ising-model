@@ -1,6 +1,14 @@
 # 接续所需的具体估计与原题缺口
 
-更新：2026-10-09，第三十五批；各历史段保留其当时假设。完整目标仍是 [原题](../input/problem.md)。本文件记录可以继续攻击的命题及其逻辑位置；没有把这些命题写成已经得到的 Ising 性质。
+更新：2026-10-09，第三十六批；各历史段保留其当时假设。完整目标仍是 [原题](../input/problem.md)。本文件记录可以继续攻击的命题及其逻辑位置；没有把这些命题写成已经得到的 Ising 性质。
+
+## 第三十六批：已付条件漂移与得分积分，下一步需原四阶相对支付
+
+[MS](nonisolated-root-score-payment.md)／[独审](review-nonisolated-root-score-payment.md)与[RM](root-mass-relative-propagation.md)／[独审](review-root-mass-relative-propagation.md)按冻结原文采用；详见[报告](../output/batch-36.md)、[报告审查](review-batch-36.md)、[source](../input/batch36-source.json)及[绑定审计](../input/batch36-source-binding-audit.json)。
+
+原非孤立根质量的非负耗散、条件传播与正确方向的删根 \(\chi^2\) 费用已经付清。原实际观察下，保留单点补偿的三阶得分以完整 \(V\) 归一化后，其时间积分不超过 \(\min\{1-e^{-2T},4T^2\}\)。固定每个实尺度后的可数记录传递已证明；没有以 countable SDE 或尺度一致 TV 速度代替所需论证。
+
+接下来要支付同一原流均值再次求导产生的 Hessian，或证明原预测残差的相对近似；必须保留同一源、实际共同输出、原概率权重、均值内平方与原初始四阶能量分母。当前 \(T^2\) 界不能直接降阶 CV 的不同加性余项，不能删除 singleton 补偿，也不自动推广到任意 marks。后续开发48未在本批采纳。固定指数、全实网格极限、全部矩、OS 条件、非高斯正幅度与完整 Möbius 协变均按原量词保留。
 
 ## 第三十五批：已付泡图平方与指定标记，仍需完整移动核
 
