@@ -2,6 +2,12 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
+## 第99批：源敏感强弱桥与增长平方预算的完整后验
+
+[QNC](../work/strong-to-weak-source-coefficient-summation.md)及[完整独审](../work/review-strong-to-weak-source-coefficient-summation.md)在原非负源上保留 \(s_*=\sup_iF_i^2/V\)，以 \(b_h(S)^2\le2s_*2^{|S|}b_h(S)\) 支付全部次数；辅助强端36倍、\(t_i=\operatorname{atanh}(2e_i)\) 的原spin-\(G\)行列式与QNB真实分母负矩相接。原同SQ完整Gaussian平面、\(S_2=\sum_j\alpha_j^2\)、\(S_2^2=o(\log R)\) 时，完整奇／偶源后验为 \(R^{-2+o(1)}\)／\(R^{-5/2+o(1)}\)，且真实弱mixture参考下 \(E D_-^{-2}\le R^{o(1)}\)。无需原缺陷趋零；任意有限有序高度含重复及独立metadata均保留。
+
+同期NCS／FQP先有增长预算完整支付，QAB更细小预算 \(A\) 与本批 \(s_*a\) 分开保留；不宣称一般 \(A e^{C\operatorname{Tr}K^2}\) 或raw/native下界。作者为review_native_initial_cost与root，native_query_intake完整独审PASS零必修；root不计独立票。原联合共形极限目标仍OPEN。[报告](../output/continuation-strong-weak-quotient-2026-10-09.md)、[审计](../input/strong-weak-quotient-source-audit.md)、[四原串](../input/strong-weak-quotient-intake/frozen-manuscripts.json)、[精确来源](../input/strong-weak-quotient-intake/source-identities.json)、[第98批实际回执](../input/publication-batch98.json)。
+
 ## 第98批：原始记录与完整 quotient 的两源信息分离
 
 [RQS](../work/raw-quotient-source-information-separation.md)及[完整非作者审查](../work/review-raw-quotient-source-information-separation.md)在同一原临界双副本、完整 Gaussian 源、共同随机高度和 Gaussian 噪声上比较 \(h_\pm=(x\pm x')^2/2\) 两源。沿同 SQ，以任意有限 \(M_R\to\infty\) 和小固定 \(\gamma>0\) 取 \(\alpha_R=\gamma/\sqrt{M_R}\)，RLS 精确风险趋零；有界符号测试给 raw 总变差逼近输入 \((E|x|)^2\ge1/3\)。QAB 已支付完整分母和全次数，给同源 quotient 总变差 \(O(\gamma/R)\to0\)、正确混合信息 \(\Theta_{\mathcal Z}\to0\)，而 \(\liminf\Theta_{\mathcal Y}\ge1/9\)。一个两源共用的 quotient-to-raw 重建核最大 TV 误差下极限至少 \(1/6\)。

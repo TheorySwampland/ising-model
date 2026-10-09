@@ -1,0 +1,391 @@
+{
+  "schema": "ising-3.3.3-research-batch-manifest-v1",
+  "unit": "Ising 3.3.3",
+  "batch": 99,
+  "status": "Preparation manifest: ten listed blobs actually created and completely read back; no future branch update or publication success asserted.",
+  "prepared_utc": "2026-10-09 01:33:11 UTC",
+  "original_goal": "OPEN",
+  "publication_intent": {
+    "sole_parent": "b30254c00b4bf9e5e6e52951ba0e11b69f0fa8d9",
+    "real_base_tree": "9e6564fb10e018b73b90f17b88705840a6631f0d",
+    "base_tree_entries": 7207,
+    "truncated": false,
+    "expected_sha": "b30254c00b4bf9e5e6e52951ba0e11b69f0fa8d9",
+    "force": false,
+    "write_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/",
+    "total_changed_paths": 11,
+    "new_paths": 8,
+    "pure_index_insertions": 3
+  },
+  "raw_frozen": [
+    {
+      "kind": "QNC",
+      "role": "main",
+      "blob_sha": "14a0df88856a0cd747fde2e496121d5ad2fef694",
+      "bytes": 21078,
+      "LF": 273,
+      "sha256": "364b226e44350fd63316724510e1f69b4fca81075f757804cd1554578c4811df"
+    },
+    {
+      "kind": "QNC",
+      "role": "author_meta",
+      "blob_sha": "e0bce366f2881d236a185eb84063db8e4a5e5f0a",
+      "bytes": 25133,
+      "LF": 345,
+      "sha256": "103d2898ab461b23aaaa62a7956b3c59825dd9a6e4adc53d624eae13eb72b4b9"
+    },
+    {
+      "kind": "QNC",
+      "role": "review",
+      "blob_sha": "84ef9a1229e25644cfaf8c343a0eb5a47f755e5b",
+      "bytes": 24082,
+      "LF": 171,
+      "sha256": "2fbf6e71cb080f131201b45ae08c747368e4624d61726092e881c018f0a0d3b6"
+    },
+    {
+      "kind": "QNC",
+      "role": "review_meta",
+      "blob_sha": "e7bd0d9eccd196be82eaea693361e6a2e029d611",
+      "bytes": 24355,
+      "LF": 464,
+      "sha256": "8c0adf23acfbb65548da412fd80938736505803985c3ee6b6caee47d3e242f69"
+    }
+  ],
+  "review": {
+    "name": "native_query_intake",
+    "verdict": "PASS",
+    "mandatory_corrections": 0,
+    "scope": "All QNC1–24 and all unnumbered arguments, source/record/limit hypotheses",
+    "authors": [
+      "review_native_initial_cost",
+      "root"
+    ],
+    "root_independent_vote": false,
+    "author_final_two_readback": "2026-10-09 01:11:32 UTC",
+    "review_final_two_readback": "2026-10-09 01:24:15 UTC",
+    "root_all_four_read_complete": "2026-10-09 01:28:10 UTC"
+  },
+  "canonical_maps": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/strong-to-weak-source-coefficient-summation.md",
+      "raw_blob": "14a0df88856a0cd747fde2e496121d5ad2fef694",
+      "raw_sha256": "364b226e44350fd63316724510e1f69b4fca81075f757804cd1554578c4811df",
+      "insert_offset": 74,
+      "insert": "\nAdopted in Ising 3.3.3 batch99 after the [complete independent nonauthor review](review-strong-to-weak-source-coefficient-summation.md), PASS with zero mandatory changes. Both original authors remain coauthors; root supplies no independent vote. Historical pending statements and every proof byte are retained. See the [report](../output/continuation-strong-weak-quotient-2026-10-09.md), [source audit](../input/strong-weak-quotient-source-audit.md) and [exact originals](../input/strong-weak-quotient-intake/frozen-manuscripts.json).\n",
+      "added": {
+        "bytes": 536,
+        "LF": 2,
+        "sha256": "fcf427d2142d114d7be727d39ac14bf8450436460d65073fde8593192eb7df90"
+      },
+      "canonical": {
+        "bytes": 21614,
+        "LF": 275,
+        "sha256": "c4c86e8562762582e4e76a31d4a8fe3ccdd13d068065d8f1bcf986239a14c3d4"
+      },
+      "whole_inverse_exact": true,
+      "all_display_blocks_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-strong-to-weak-source-coefficient-summation.md",
+      "raw_blob": "84ef9a1229e25644cfaf8c343a0eb5a47f755e5b",
+      "raw_sha256": "2fbf6e71cb080f131201b45ae08c747368e4624d61726092e881c018f0a0d3b6",
+      "insert_offset": 68,
+      "insert": "\nAdopted in Ising 3.3.3 batch99 for the [QNC manuscript](strong-to-weak-source-coefficient-summation.md). This is native_query_intake's complete new nonauthor review; all ancestor roles and reading limits remain intact. Only this two-line navigation was added. See the [report](../output/continuation-strong-weak-quotient-2026-10-09.md), [source audit](../input/strong-weak-quotient-source-audit.md) and [exact originals](../input/strong-weak-quotient-intake/frozen-manuscripts.json).\n",
+      "added": {
+        "bytes": 485,
+        "LF": 2,
+        "sha256": "bd3e062a1ddc71b55ad23abcca9f202667ae53100eca86855d5ad3c244475e4b"
+      },
+      "canonical": {
+        "bytes": 24567,
+        "LF": 173,
+        "sha256": "4b6d3c004c8cb69fa4cdfc571d16533c824bf6b55b8f45b8399945c400fc7ded"
+      },
+      "whole_inverse_exact": true,
+      "all_display_blocks_equal": true
+    }
+  ],
+  "index_maps": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/ENTRY.md",
+      "base_blob": "fcd894a9c20c19e9f155d67172dc2af32efa3d75",
+      "base_identity": {
+        "bytes": 92331,
+        "LF": 268,
+        "sha256": "e0962fcd8cd559a47186eb9c6bf8e9963d51c45630bbc3b8801e101b24881966"
+      },
+      "insert_offset": 344,
+      "insert": "第99批采用[QNC 强弱系数和](work/strong-to-weak-source-coefficient-summation.md)及[完整非作者审查](work/review-strong-to-weak-source-coefficient-summation.md)：同SQ完整Gaussian平面、\\(S_2^2=o(\\log R)\\) 下，原完整物理quotient奇／偶后验上界提高为 \\(R^{-2+o(1)}\\)／\\(R^{-5/2+o(1)}\\)，真实弱参考密度负二阶矩为 \\(R^{o(1)}\\)。新的 \\(n^2s_*\\) 源界及强端密度比较接入既有NCS／QNB，先有QP完整后验归属保留；不另需缺陷趋零。root与NI为共同作者，native_query_intake独审PASS零必修。原题及native正幅度仍OPEN。见[报告](output/continuation-strong-weak-quotient-2026-10-09.md)、[源审计](input/strong-weak-quotient-source-audit.md)、[第98批实际回执](input/publication-batch98.json)。\n\n",
+      "insert_identity": {
+        "bytes": 792,
+        "LF": 2,
+        "sha256": "8812a95222d4bfe7dd1161d7436954505c1b9b586abf9e76f9626ef12f9a8a13"
+      },
+      "candidate": {
+        "bytes": 93123,
+        "LF": 270,
+        "sha256": "b7641cdf080efe4c4a73092a8d1e5e182976282e88350e5b4bcb6082f0899db3"
+      },
+      "whole_inverse_exact": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/README.md",
+      "base_blob": "023672a92b6a0e3db9a49b9df9c4c64f47c8a1b1",
+      "base_identity": {
+        "bytes": 293523,
+        "LF": 2784,
+        "sha256": "fb4d7bac70736c167ad4e9c97da2dbba5d9f27affe05f0a7c610637d40a42006"
+      },
+      "insert_offset": 855,
+      "insert": "## 第99批：源敏感强弱桥与增长平方预算的完整后验\n\n[QNC](work/strong-to-weak-source-coefficient-summation.md)及[完整独审](work/review-strong-to-weak-source-coefficient-summation.md)在原非负源上保留 \\(s_*=\\sup_iF_i^2/V\\)，以 \\(b_h(S)^2\\le2s_*2^{|S|}b_h(S)\\) 支付全部次数；辅助强端36倍、\\(t_i=\\operatorname{atanh}(2e_i)\\) 的原spin-\\(G\\)行列式与QNB真实分母负矩相接。原同SQ完整Gaussian平面、\\(S_2=\\sum_j\\alpha_j^2\\)、\\(S_2^2=o(\\log R)\\) 时，完整奇／偶源后验为 \\(R^{-2+o(1)}\\)／\\(R^{-5/2+o(1)}\\)，且真实弱mixture参考下 \\(E D_-^{-2}\\le R^{o(1)}\\)。无需原缺陷趋零；任意有限有序高度含重复及独立metadata均保留。\n\n同期NCS／FQP先有增长预算完整支付，QAB更细小预算 \\(A\\) 与本批 \\(s_*a\\) 分开保留；不宣称一般 \\(A e^{C\\operatorname{Tr}K^2}\\) 或raw/native下界。作者为review_native_initial_cost与root，native_query_intake完整独审PASS零必修；root不计独立票。原联合共形极限目标仍OPEN。[报告](output/continuation-strong-weak-quotient-2026-10-09.md)、[审计](input/strong-weak-quotient-source-audit.md)、[四原串](input/strong-weak-quotient-intake/frozen-manuscripts.json)、[精确来源](input/strong-weak-quotient-intake/source-identities.json)、[第98批实际回执](input/publication-batch98.json)。\n\n",
+      "insert_identity": {
+        "bytes": 1378,
+        "LF": 6,
+        "sha256": "162f7a73e3b31a4f777c1ea92dae53fc8ca685b692cc0a14facabc770a42e818"
+      },
+      "candidate": {
+        "bytes": 294901,
+        "LF": 2790,
+        "sha256": "fc7d557ea2b0d9a5f827418aa3a27602d48c4d81dc4283614f865130377aa098"
+      },
+      "whole_inverse_exact": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md",
+      "base_blob": "cb9325fb9ab33fd6ea01a2377e310ee3f02bb592",
+      "base_identity": {
+        "bytes": 429060,
+        "LF": 5440,
+        "sha256": "5cf729bb50c31dfadd6a07bcc4d5ce834a915a2225217b3ae58097007b2bf6df"
+      },
+      "insert_offset": 294,
+      "insert": "## 第99批：源敏感强弱桥与增长平方预算的完整后验\n\n[QNC](../work/strong-to-weak-source-coefficient-summation.md)及[完整独审](../work/review-strong-to-weak-source-coefficient-summation.md)在原非负源上保留 \\(s_*=\\sup_iF_i^2/V\\)，以 \\(b_h(S)^2\\le2s_*2^{|S|}b_h(S)\\) 支付全部次数；辅助强端36倍、\\(t_i=\\operatorname{atanh}(2e_i)\\) 的原spin-\\(G\\)行列式与QNB真实分母负矩相接。原同SQ完整Gaussian平面、\\(S_2=\\sum_j\\alpha_j^2\\)、\\(S_2^2=o(\\log R)\\) 时，完整奇／偶源后验为 \\(R^{-2+o(1)}\\)／\\(R^{-5/2+o(1)}\\)，且真实弱mixture参考下 \\(E D_-^{-2}\\le R^{o(1)}\\)。无需原缺陷趋零；任意有限有序高度含重复及独立metadata均保留。\n\n同期NCS／FQP先有增长预算完整支付，QAB更细小预算 \\(A\\) 与本批 \\(s_*a\\) 分开保留；不宣称一般 \\(A e^{C\\operatorname{Tr}K^2}\\) 或raw/native下界。作者为review_native_initial_cost与root，native_query_intake完整独审PASS零必修；root不计独立票。原联合共形极限目标仍OPEN。[报告](../output/continuation-strong-weak-quotient-2026-10-09.md)、[审计](../input/strong-weak-quotient-source-audit.md)、[四原串](../input/strong-weak-quotient-intake/frozen-manuscripts.json)、[精确来源](../input/strong-weak-quotient-intake/source-identities.json)、[第98批实际回执](../input/publication-batch98.json)。\n\n",
+      "insert_identity": {
+        "bytes": 1399,
+        "LF": 6,
+        "sha256": "a9d78b6d59d3f6cdf46cf43b91884be9eb799a28cb687aef8183d7bae3a14bd7"
+      },
+      "candidate": {
+        "bytes": 430459,
+        "LF": 5446,
+        "sha256": "43ff19adf7e3e48d686f040df68eadef2edf4870fd6e9120a699622a6be330fb"
+      },
+      "whole_inverse_exact": true
+    }
+  ],
+  "files": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/strong-to-weak-source-coefficient-summation.md",
+      "bytes": 21614,
+      "LF": 275,
+      "sha256": "c4c86e8562762582e4e76a31d4a8fe3ccdd13d068065d8f1bcf986239a14c3d4",
+      "role": "Canonical main; two-LF navigation only",
+      "blob_sha": "9b207e2d90bd55c8f1f0a96c383dadfa5dcbf265"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-strong-to-weak-source-coefficient-summation.md",
+      "bytes": 24567,
+      "LF": 173,
+      "sha256": "4b6d3c004c8cb69fa4cdfc571d16533c824bf6b55b8f45b8399945c400fc7ded",
+      "role": "Canonical review; two-LF navigation only",
+      "blob_sha": "e9cbd6c4ec0f45df432363e1755dbe56c4c8773b"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/strong-weak-quotient-intake/frozen-manuscripts.json",
+      "bytes": 102343,
+      "LF": 62,
+      "sha256": "f20a8b3d54b433498c21dc854f2c34f46928a8d57512aa6064833b42b0601f24",
+      "role": "All four exact QNC author/review strings and root identity protocol",
+      "blob_sha": "f5cc8ce1f1f4c880248a5f2f99077ea542781d2a"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/strong-weak-quotient-intake/source-identities.json",
+      "bytes": 39658,
+      "LF": 753,
+      "sha256": "9eff9d9c51bd4f352106061868981d271fe3e2dd47961da17ebdc85a174082b6",
+      "role": "Exact source roles, canonical map and all complete/selected reading scopes",
+      "blob_sha": "122b8b7bb232c69bda325178b3028bdd00a989f6"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-strong-weak-quotient-2026-10-09.md",
+      "bytes": 9142,
+      "LF": 186,
+      "sha256": "3ef9baa1997e4d18c88c22871ba9bb0207cc4d6756367e1d14e386779f78fdc7",
+      "role": "Adopted QNC report after actual independent review",
+      "blob_sha": "eed905a06411e6f3b15c2ce493e764645a2ec1c4"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/strong-weak-quotient-source-audit.md",
+      "bytes": 8576,
+      "LF": 56,
+      "sha256": "0f287167e41267d07b7f23f7076144b6249af8120bd1783ba0ba82411143e9ad",
+      "role": "Precise source, authorship and scope audit",
+      "blob_sha": "783c49d00c3b2e21cd36392bc0718a81ce09e304"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/publication-batch98.json",
+      "bytes": 11857,
+      "LF": 291,
+      "sha256": "b3053d829c4ee583e67e312cab97da4009064dfb15c9699a39ef09a8efb0fb41",
+      "role": "Actual batch98 success receipt, for subsequent natural batch installation",
+      "blob_sha": "069799588c1d384f6bd90fdcef8b062ba22d7b3f",
+      "actual_orphan_full_readback_utc": "2026-10-09 01:20:10 UTC"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/ENTRY.md",
+      "bytes": 93123,
+      "LF": 270,
+      "sha256": "b7641cdf080efe4c4a73092a8d1e5e182976282e88350e5b4bcb6082f0899db3",
+      "role": "Pure batch99 index insertion",
+      "blob_sha": "3d29058b8a982c2d2167c9ed7f5ec9909f099743"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/README.md",
+      "bytes": 294901,
+      "LF": 2790,
+      "sha256": "fc7d557ea2b0d9a5f827418aa3a27602d48c4d81dc4283614f865130377aa098",
+      "role": "Pure batch99 index insertion",
+      "blob_sha": "60d1e3c56f4d283c3050100e1001d6e702f65c50"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md",
+      "bytes": 430459,
+      "LF": 5446,
+      "sha256": "43ff19adf7e3e48d686f040df68eadef2edf4870fd6e9120a699622a6be330fb",
+      "role": "Pure batch99 index insertion",
+      "blob_sha": "2de5f5d5489a317a4769b3acbed1bd255b45ce1c"
+    }
+  ],
+  "actual_blob_readbacks": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/strong-to-weak-source-coefficient-summation.md",
+      "blob_sha": "9b207e2d90bd55c8f1f0a96c383dadfa5dcbf265",
+      "bytes": 21614,
+      "LF": 275,
+      "sha256": "c4c86e8562762582e4e76a31d4a8fe3ccdd13d068065d8f1bcf986239a14c3d4",
+      "whole_string_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-strong-to-weak-source-coefficient-summation.md",
+      "blob_sha": "e9cbd6c4ec0f45df432363e1755dbe56c4c8773b",
+      "bytes": 24567,
+      "LF": 173,
+      "sha256": "4b6d3c004c8cb69fa4cdfc571d16533c824bf6b55b8f45b8399945c400fc7ded",
+      "whole_string_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/strong-weak-quotient-intake/frozen-manuscripts.json",
+      "blob_sha": "f5cc8ce1f1f4c880248a5f2f99077ea542781d2a",
+      "bytes": 102343,
+      "LF": 62,
+      "sha256": "f20a8b3d54b433498c21dc854f2c34f46928a8d57512aa6064833b42b0601f24",
+      "whole_string_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/strong-weak-quotient-intake/source-identities.json",
+      "blob_sha": "122b8b7bb232c69bda325178b3028bdd00a989f6",
+      "bytes": 39658,
+      "LF": 753,
+      "sha256": "9eff9d9c51bd4f352106061868981d271fe3e2dd47961da17ebdc85a174082b6",
+      "whole_string_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-strong-weak-quotient-2026-10-09.md",
+      "blob_sha": "eed905a06411e6f3b15c2ce493e764645a2ec1c4",
+      "bytes": 9142,
+      "LF": 186,
+      "sha256": "3ef9baa1997e4d18c88c22871ba9bb0207cc4d6756367e1d14e386779f78fdc7",
+      "whole_string_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/strong-weak-quotient-source-audit.md",
+      "blob_sha": "783c49d00c3b2e21cd36392bc0718a81ce09e304",
+      "bytes": 8576,
+      "LF": 56,
+      "sha256": "0f287167e41267d07b7f23f7076144b6249af8120bd1783ba0ba82411143e9ad",
+      "whole_string_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/publication-batch98.json",
+      "blob_sha": "069799588c1d384f6bd90fdcef8b062ba22d7b3f",
+      "bytes": 11857,
+      "LF": 291,
+      "sha256": "b3053d829c4ee583e67e312cab97da4009064dfb15c9699a39ef09a8efb0fb41",
+      "whole_string_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/ENTRY.md",
+      "blob_sha": "3d29058b8a982c2d2167c9ed7f5ec9909f099743",
+      "bytes": 93123,
+      "LF": 270,
+      "sha256": "b7641cdf080efe4c4a73092a8d1e5e182976282e88350e5b4bcb6082f0899db3",
+      "whole_string_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/README.md",
+      "blob_sha": "60d1e3c56f4d283c3050100e1001d6e702f65c50",
+      "bytes": 294901,
+      "LF": 2790,
+      "sha256": "fc7d557ea2b0d9a5f827418aa3a27602d48c4d81dc4283614f865130377aa098",
+      "whole_string_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md",
+      "blob_sha": "2de5f5d5489a317a4769b3acbed1bd255b45ce1c",
+      "bytes": 430459,
+      "LF": 5446,
+      "sha256": "43ff19adf7e3e48d686f040df68eadef2edf4870fd6e9120a699622a6be330fb",
+      "whole_string_equal": true
+    }
+  ],
+  "actual_full_readback_utc": "2026-10-09 01:32:26 UTC",
+  "preflight": {
+    "premanifest_files": 10,
+    "total_changed": 11,
+    "new_paths": 8,
+    "pure_index_paths": 3,
+    "canonical_inverse_all": true,
+    "display_equality_all": true,
+    "index_whole_inverse_all": true,
+    "errors": []
+  },
+  "concurrent_preservation": {
+    "initial_preparation_parent": "c044e9abd62839c590f70e2ca056cf1652641be4",
+    "final_parent": "b30254c00b4bf9e5e6e52951ba0e11b69f0fa8d9",
+    "initial_compare": [
+      {
+        "sha": "4c5ab3950fe35f0e3679c61fe2e936183966ab2c",
+        "message": "Ising 3.3.5 batch23: close cubic variance and expose the actual posterior budget\n\nCancel nine crossing sixth-order contractions and pay the six internal terms by the original source. Prove the full-record cubic variance bound and fixed-strength response lower bound linear in J3, with all real Gaussian widths retained.\n\nUse actual mixed-field output curvature and three Poincare steps to reduce the entire nonlinear posterior excess to a finite-window fourth-cumulant square budget. Preserve the correct liminf passage; the relative budget and positive non-Gaussian amplitude remain open.\n\nInclude two complete nonauthor mathematical reviews, an independent report/source review and acyclic identity audit. Change only thirteen declared unit paths, preserving all 462 other old blobs and every peer/root entry from the freshly checked parent. The original full conformal-limit problem remains open."
+      },
+      {
+        "sha": "c044e9abd62839c590f70e2ca056cf1652641be4",
+        "message": "Ising 3.3.2 batch82: prove priority-current transfer and transverse budget"
+      }
+    ],
+    "later_compare": [
+      {
+        "sha": "b3248ee0bafd21ddac8af4540888d661ff58d9bd",
+        "message": "Ising 3.3.2 batch82: record verified publication and continuation"
+      },
+      {
+        "sha": "b30254c00b4bf9e5e6e52951ba0e11b69f0fa8d9",
+        "message": "Ising 3.3.1 P31: pay retained amplification and prove a crossing information phase\n\nTransfer a relative-covariance path clock through the proper first-source measure. Construct a new first-likelihood crossing observation with a paid prospective covariance guard, retained source mass and a newly proved logarithmic history-information obligation.\n\nAn exact common-coefficient allocation pays canonical and exterior branch cost by t^-2/rho. Actual core occupation and the long-and-extreme parity tail remain unpaid. Preserve complete independent nonauthor reviews, exact peer precursor credit and all original O1-O5 gaps. Change only 18 own-unit paths."
+      }
+    ],
+    "old_index_blobs_identical": true,
+    "policy": "All old leaves except exact three index insertions preserved. Later peer331 P31 and peer332 receipt seen only as commit/path metadata; no QNC mathematical premise. Preparation documents retain their actual earlier snapshot, final parent is explicitly bound here."
+  },
+  "previous_receipt": {
+    "batch": 98,
+    "blob": "069799588c1d384f6bd90fdcef8b062ba22d7b3f",
+    "commit": "10b21c220c07a037728789eaf237574a5673293b",
+    "actual_publication_readback": "2026-10-09 01:19:36 UTC"
+  },
+  "identity": {
+    "helper_sha256": "729d993be0f891ca91d88906e95ef36128ec4e4b71d64c399f07ef703fe2fe34",
+    "root_git_sha1_computed": false,
+    "received_helper_executed": false,
+    "new_mathematical_program": false
+  },
+  "future_receipt": "Generated only after observed success and complete immutable path/tree/sole-parent verification; this preparation manifest has no self hash or future receipt claim."
+}

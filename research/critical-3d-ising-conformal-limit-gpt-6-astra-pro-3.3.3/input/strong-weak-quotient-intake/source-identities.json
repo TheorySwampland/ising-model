@@ -1,0 +1,753 @@
+{
+  "schema": "ising-3.3.3-qnc-source-identities-v1",
+  "unit": "Ising 3.3.3",
+  "original_goal": "OPEN",
+  "raw": [
+    {
+      "kind": "QNC",
+      "role": "main",
+      "blob_sha": "14a0df88856a0cd747fde2e496121d5ad2fef694",
+      "bytes": 21078,
+      "LF": 273,
+      "sha256": "364b226e44350fd63316724510e1f69b4fca81075f757804cd1554578c4811df"
+    },
+    {
+      "kind": "QNC",
+      "role": "author_meta",
+      "blob_sha": "e0bce366f2881d236a185eb84063db8e4a5e5f0a",
+      "bytes": 25133,
+      "LF": 345,
+      "sha256": "103d2898ab461b23aaaa62a7956b3c59825dd9a6e4adc53d624eae13eb72b4b9"
+    },
+    {
+      "kind": "QNC",
+      "role": "review",
+      "blob_sha": "84ef9a1229e25644cfaf8c343a0eb5a47f755e5b",
+      "bytes": 24082,
+      "LF": 171,
+      "sha256": "2fbf6e71cb080f131201b45ae08c747368e4624d61726092e881c018f0a0d3b6"
+    },
+    {
+      "kind": "QNC",
+      "role": "review_meta",
+      "blob_sha": "e7bd0d9eccd196be82eaea693361e6a2e029d611",
+      "bytes": 24355,
+      "LF": 464,
+      "sha256": "8c0adf23acfbb65548da412fd80938736505803985c3ee6b6caee47d3e242f69"
+    }
+  ],
+  "canonical_maps": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/strong-to-weak-source-coefficient-summation.md",
+      "raw_blob": "14a0df88856a0cd747fde2e496121d5ad2fef694",
+      "raw_sha256": "364b226e44350fd63316724510e1f69b4fca81075f757804cd1554578c4811df",
+      "insert_offset": 74,
+      "insert": "\nAdopted in Ising 3.3.3 batch99 after the [complete independent nonauthor review](review-strong-to-weak-source-coefficient-summation.md), PASS with zero mandatory changes. Both original authors remain coauthors; root supplies no independent vote. Historical pending statements and every proof byte are retained. See the [report](../output/continuation-strong-weak-quotient-2026-10-09.md), [source audit](../input/strong-weak-quotient-source-audit.md) and [exact originals](../input/strong-weak-quotient-intake/frozen-manuscripts.json).\n",
+      "added": {
+        "bytes": 536,
+        "LF": 2,
+        "sha256": "fcf427d2142d114d7be727d39ac14bf8450436460d65073fde8593192eb7df90"
+      },
+      "canonical": {
+        "bytes": 21614,
+        "LF": 275,
+        "sha256": "c4c86e8562762582e4e76a31d4a8fe3ccdd13d068065d8f1bcf986239a14c3d4"
+      },
+      "whole_inverse_exact": true,
+      "all_display_blocks_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-strong-to-weak-source-coefficient-summation.md",
+      "raw_blob": "84ef9a1229e25644cfaf8c343a0eb5a47f755e5b",
+      "raw_sha256": "2fbf6e71cb080f131201b45ae08c747368e4624d61726092e881c018f0a0d3b6",
+      "insert_offset": 68,
+      "insert": "\nAdopted in Ising 3.3.3 batch99 for the [QNC manuscript](strong-to-weak-source-coefficient-summation.md). This is native_query_intake's complete new nonauthor review; all ancestor roles and reading limits remain intact. Only this two-line navigation was added. See the [report](../output/continuation-strong-weak-quotient-2026-10-09.md), [source audit](../input/strong-weak-quotient-source-audit.md) and [exact originals](../input/strong-weak-quotient-intake/frozen-manuscripts.json).\n",
+      "added": {
+        "bytes": 485,
+        "LF": 2,
+        "sha256": "bd3e062a1ddc71b55ad23abcca9f202667ae53100eca86855d5ad3c244475e4b"
+      },
+      "canonical": {
+        "bytes": 24567,
+        "LF": 173,
+        "sha256": "4b6d3c004c8cb69fa4cdfc571d16533c824bf6b55b8f45b8399945c400fc7ded"
+      },
+      "whole_inverse_exact": true,
+      "all_display_blocks_equal": true
+    }
+  ],
+  "actual_freeze": {
+    "author_prepared": "2026-10-09 01:11:02 UTC",
+    "author_final_two": "2026-10-09 01:11:32 UTC",
+    "review": {
+      "final_two_full_readback": "2026-10-09 01:24:15 UTC",
+      "earlier_main_readback": "2026-10-09 01:22:31 UTC",
+      "reviewer": "native_query_intake",
+      "verdict": "PASS",
+      "mandatory_corrections": 0,
+      "root_review_pair_access": "2026-10-09 01:26:46 UTC"
+    },
+    "root_first_author_pair": "2026-10-09 01:20:25 UTC"
+  },
+  "roles": {
+    "author": {
+      "authors": [
+        "review_native_initial_cost",
+        "root"
+      ],
+      "root_contribution": "Strong-end NCS times QNB proposal, density-sum comparison G_S^4<=G_S^2, then new degree-sensitive n^2s_* coefficient cap and doubled coefficient weights, with resulting sharper rate.",
+      "NI_contribution": "Actual QP seven-object use/scope intake; independent author-side verification; copied-label, signed expectation, exact strong/weak precision and complete-density martingale handling; manuscript and source ledger.",
+      "prior_roles": "NI independently reviewed QNB/QAB before this new joint proof. Their historical reviews are preserved; NI is a QNC author and cannot review QNC independently.",
+      "other_workstream": "QP's author named root is the other coordinating root in that published workstream; its role is stated from the exact QP source, not assigned to the current QNC root as an independent vote.",
+      "new_independent_review_votes": 0
+    },
+    "reviewer": {
+      "authors": [
+        "review_native_initial_cost",
+        "root"
+      ],
+      "root_is_substantive_author": true,
+      "root_cannot_supply_independent_QNC_vote": true,
+      "other_author_prior_QNB_review": "Historical independent QNB review does not make its author an independent QNC reviewer.",
+      "reviewer_prior_contact": "Separate completed P28/P29/FRA/RBC source intake only; no QNC proof contribution, cap proposal, composition suggestion, repair or new source-family choice before or after author freeze.",
+      "reviewer_contributions_to_author_proof": 0,
+      "reviewer_mandatory_corrections": 0,
+      "new_independent_QNC_review_votes": 1,
+      "new_ancestor_independent_review_votes": 0,
+      "old_QP_root_identity": "Earlier QP root attribution retained as author/coordinator historical record; not reassigned as an independent QNC vote."
+    },
+    "reviewer_name": "native_query_intake",
+    "accepted": {
+      "status": "PASS",
+      "mandatory_changes": [],
+      "accepted_finite": "QNC1--6 under original finite free zero-field ferromagnetic pair-Ising law, nonnegative source and same V; copied quotient kernels; rho+<=rho0<1, rho-<=6^(-1/(1-rho0))rho+, e<=1/4, spin-G operator at t=atanh(2e) with r<1. H may be large.",
+      "accepted_countable": "QNC16--17 under uniform finite-observer r,H,a bounds and the actual source s_* bound; complete strong/weak densities, inverse second moment and complete actual posterior.",
+      "accepted_spatial": "QNC18--24 on the exact existing QT/PC SQ, original full Gaussian source and complete Gaussian plane normalizer, arbitrary finite ordered height lists with repetitions, nonnegative strengths S2^2=o(log R), rho+=36rho-. Independent metadata may be retained.",
+      "rates": {
+        "odd": "R^(-2+o(1))",
+        "even": "R^(-5/2+o(1))",
+        "inverse_second_moment_under_weak_reference": "R^o(1)"
+      },
+      "excluded": [
+        "Raw paired physical record",
+        "Adaptive spin/noise-chosen heights",
+        "General A exp(C Tr K^2) budget",
+        "Arbitrary latent GKS or signed original source",
+        "Uniform WA0 for every normalized BSC",
+        "Native positive informative floor",
+        "Positive original fourth-deficit amplitude",
+        "All-real-scale or original non-Gaussian conformal-limit resolution"
+      ],
+      "metadata_scope": "Author-ledger mathematical premise compatibility, exact reviewed identities, scope and disclosed roles checked. Historical author reading/time claims retained as provenance, not independently recreated past events."
+    },
+    "root": "Substantive coauthor of composition, density comparison and degree cap; complete author-side reconstruction, no independent vote",
+    "new_independent_reviews": 1,
+    "ancestor_votes": 0
+  },
+  "root_reading": {
+    "main": {
+      "scope": "All273 LF including QNC1–24 and unnumbered arguments, reconstructed author-side; root coauthor, no independent vote",
+      "completed_utc": "2026-10-09 01:21:07 UTC"
+    },
+    "author_metadata": {
+      "scope": "All345 LF semantically read; initial truncated output repaired by complete1–121 print,122–345 already complete, received helper only read as metadata and never executed",
+      "completed_utc": "2026-10-09 01:22:34 UTC"
+    },
+    "review": {
+      "scope": "Full171 LF complete independent review semantically read, all QNC1–24 and unnumbered argument; root coauthor/integrator, no independent vote",
+      "completed_utc": "2026-10-09 01:27:38 UTC"
+    },
+    "review_metadata": {
+      "scope": "All464 LF complete semantic reading in235+229 contiguous LF blocks; received helper read as text only",
+      "completed_utc": "2026-10-09 01:28:10 UTC"
+    },
+    "all_four_LF": 1253,
+    "completed_utc": "2026-10-09 01:28:10 UTC",
+    "earlier_sources": "QNB/QAB exact main/reviews/metadata fully read as recorded in batch97; NCS185 and NCSR143 full new source reading before QNCfreeze; QT only1–85 this round. Full QP report89 previously read, not full root PTA/FQP proof/review."
+  },
+  "author_source_reading": {
+    "sources": [
+      {
+        "key": "NCS",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/nonnegative-source-coefficient-summation.md",
+        "bytes": 14474,
+        "LF": 185,
+        "sha256": "ca8ddd605454a565ff883176b49c4357541924ada983478bc26912279ed34eb4",
+        "git_blob": "ee6d5812a75ac0996553cd04578f272aa238256e",
+        "retrieval": {
+          "method": "Actual fixed-ref fetch_file during QP intake, then fetch_blob exact recovery",
+          "ref": "0448e0c6327f240855879ed7fb41f534425bc933"
+        },
+        "actual_read_scope": "Entire185 LF freshly read in QP intake before this new proof; all NCS1-16 and unnumbered sign/source/limit arguments reconstructed for use. Exact body re-fetched after store loss.",
+        "roles": "transport_review author; new_unit_intake historical complete nonauthor reviewer.",
+        "use": "Principal theorem: positive cap contraction, actual spin-G determinant/source resolvents and same-SQ plane estimates.",
+        "new_independent_review_vote": false
+      },
+      {
+        "key": "NCSR",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-nonnegative-source-coefficient-summation.md",
+        "bytes": 17113,
+        "LF": 143,
+        "sha256": "0ce40569de75b5e07bdb0e32fef62df47c7f19d4fe3852a1a4919fb65f73062c",
+        "git_blob": "d16793dbb2f04f2fa0ae0b344fc884cc1cb3b5af",
+        "retrieval": {
+          "method": "Actual fixed-ref fetch_file during QP intake, then fetch_blob exact recovery",
+          "ref": "0448e0c6327f240855879ed7fb41f534425bc933"
+        },
+        "actual_read_scope": "Entire143 LF freshly read in QP intake; historical review, not another review vote.",
+        "roles": "new_unit_intake reviewer; own GP/MQ/PTA author roles disclosed in the source.",
+        "use": "Existing full review scope for exact NCS.",
+        "new_independent_review_vote": false
+      },
+      {
+        "key": "PTA",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/posterior-source-numerator-and-high-degree-tail.md",
+        "bytes": 12911,
+        "LF": 228,
+        "sha256": "75427e8158a10cf95be10ccfd7cc9381c4b6fbda306d90c79a2d3cf34ac0a57d",
+        "git_blob": "f30c26375674d026f9815bd8753dc5814c7c77bf",
+        "retrieval": {
+          "method": "Actual fixed-ref fetch_file during QP intake, then fetch_blob exact recovery",
+          "ref": "0448e0c6327f240855879ed7fb41f534425bc933"
+        },
+        "actual_read_scope": "Entire228 LF freshly read in QP intake, including historical open-tail wording; that historical frontier is not treated as still unpaid.",
+        "roles": "new_unit_intake author; other coordinating root historical reviewer.",
+        "use": "Credit and exact prior/reference/Parseval interface; the QNC denominator bound uses QNB instead.",
+        "new_independent_review_vote": false
+      },
+      {
+        "key": "PTAR",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-posterior-source-numerator-and-high-degree-tail.md",
+        "bytes": 15188,
+        "LF": 83,
+        "sha256": "b04d374b151e2b917a47519a9a1ad2e44d95248e47394f45dac80c2cad5e8c50",
+        "git_blob": "ab87a3291e8818e33fd97dd6bec8a8dec1211881",
+        "retrieval": {
+          "method": "Actual fixed-ref fetch_file during QP intake, then fetch_blob exact recovery",
+          "ref": "0448e0c6327f240855879ed7fb41f534425bc933"
+        },
+        "actual_read_scope": "Entire83 LF freshly read in QP intake.",
+        "roles": "Other coordinating root reviewer; no new vote here.",
+        "use": "Existing review and original-law scope for PTA.",
+        "new_independent_review_vote": false
+      },
+      {
+        "key": "FQP",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/full-quotient-posterior-and-source-laws.md",
+        "bytes": 12722,
+        "LF": 127,
+        "sha256": "2ee74b8e86f2f19a9fe025d85b14202d61c0c9b95db9865e90b78078292ab7f1",
+        "git_blob": "b4faaacb50f7cdc212b3b3733be7888ac5a82e9e",
+        "retrieval": {
+          "method": "Actual fixed-ref fetch_file during QP intake, then fetch_blob exact recovery",
+          "ref": "0448e0c6327f240855879ed7fb41f534425bc933"
+        },
+        "actual_read_scope": "Entire127 LF freshly read in QP intake, all FQP1-14 and unnumbered source laws/limits.",
+        "roles": "Other coordinating root author; transport_review historical reviewer.",
+        "use": "Prior whole-posterior payment and exact rate comparison; not falsely treated as first established here.",
+        "new_independent_review_vote": false
+      },
+      {
+        "key": "FQPR",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-full-quotient-posterior-and-source-laws.md",
+        "bytes": 17239,
+        "LF": 112,
+        "sha256": "702cba214093eb9ac15d91b7a89da3261ba903ab944060a2d570c269a1df9184",
+        "git_blob": "4f45f94b3bdf226ad83e299bdd3a5d628408699b",
+        "retrieval": {
+          "method": "Actual fixed-ref fetch_file during QP intake, then fetch_blob exact recovery",
+          "ref": "0448e0c6327f240855879ed7fb41f534425bc933"
+        },
+        "actual_read_scope": "Entire112 LF freshly read. Initial combined long output truncated the middle; the full review was subsequently printed in two slices and actually read, covering every line.",
+        "roles": "transport_review reviewer and NCS ancestor author, as disclosed there.",
+        "use": "Existing full review, not a new ancestor vote.",
+        "new_independent_review_vote": false
+      },
+      {
+        "key": "QP_report",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-quotient-and-source-payment-2026-10-09.md",
+        "bytes": 12035,
+        "LF": 89,
+        "sha256": "898c85cc6659b2db75eccb5dc4726823d315e839ed8b6756d90f5305fe4ed0e3",
+        "git_blob": "208bbd8094d00abf84ca82e368006848262ff867",
+        "retrieval": {
+          "method": "Actual fixed-ref fetch_file during QP intake, then fetch_blob exact recovery",
+          "ref": "0448e0c6327f240855879ed7fb41f534425bc933"
+        },
+        "actual_read_scope": "Entire89 LF freshly read. Its unlisted SFN/MQ/peer packages were not thereby read or adopted.",
+        "roles": "Other same-unit QP workstream.",
+        "use": "Publication scope and prior credit; report is not a substitute for the six complete proof/review reads.",
+        "new_independent_review_vote": false
+      },
+      {
+        "key": "QNB",
+        "path": "physical-quotient-negative-moment/physical-quotient-negative-moment-bridge.md",
+        "bytes": 15572,
+        "LF": 190,
+        "sha256": "9a43b837c2760508745d79a7cdb6e74a9bacf8f4665716ffd69b9fb81fed2118",
+        "git_blob": "e9cc60a80873fbba2a250d8478eb77cb731a07a3",
+        "retrieval": {
+          "method": "Actual full GitHub fetch_blob; exact requested Git blob independently reproduced; path is a logical/source label, not a claimed fresh path/tree lookup."
+        },
+        "actual_read_scope": "Entire190 LF originally reviewed independently in the preceding QNB task; entire190 freshly read again for this author composition after exact remote recovery.",
+        "roles": "retained_profile_continuation author; this author was its historical independent reviewer, now QNC coauthor.",
+        "use": "Principal theorem QNB13-16: true weak inverse moment, signed posterior bridge, common OU and countable completion.",
+        "new_independent_review_vote": false
+      },
+      {
+        "key": "QNBR",
+        "path": "review-physical-quotient-negative-moment/review-physical-quotient-negative-moment-bridge.md",
+        "bytes": 21374,
+        "LF": 150,
+        "sha256": "971bea80af4afadddd088d8948faaddb53e1933637754752204f394431695175",
+        "git_blob": "8800e68e7cabf399a13353e7234abfb8e087c296",
+        "retrieval": {
+          "method": "Actual full GitHub fetch_blob; exact requested Git blob independently reproduced; path is a logical/source label, not a claimed fresh path/tree lookup."
+        },
+        "actual_read_scope": "Entire150 LF written and completely self-read in the earlier independent QNB task. Here exact body re-fetched and identity matched; not claimed freshly re-reviewed line by line.",
+        "roles": "review_native_initial_cost historical reviewer; own ancestor review is not a QNC review.",
+        "use": "Retained independent status of QNB; no extra vote.",
+        "new_independent_review_vote": false
+      },
+      {
+        "key": "DL",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/allocation-directional-laplace.md",
+        "bytes": 15735,
+        "LF": 260,
+        "sha256": "8e8690fa3dfc5496ce5eb97654b798e385b3c59b439d2e2f49170484f985ef36",
+        "git_blob": "cf9f9bd99ef60932fd6b06c664d91444eefe5314",
+        "retrieval": {
+          "method": "Actual full GitHub fetch_blob; exact requested Git blob independently reproduced; path is a logical/source label, not a claimed fresh path/tree lookup."
+        },
+        "actual_read_scope": "Entire260 LF read in prior QAB task and freshly reread here as lines1-196 and197-260. Direct first-root, connected source coefficients, Gaussian determinant and fixed-source passage actually checked.",
+        "roles": "Peer3.3.6 coordinator author.",
+        "use": "DL7-10 all-repeated-label coefficient bounds and DL15/17 Gaussian formulas. No directional norm simplification used outside its domain.",
+        "new_independent_review_vote": false
+      },
+      {
+        "key": "DLR",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/allocation-directional-laplace-review.md",
+        "bytes": 15662,
+        "LF": 160,
+        "sha256": "39792bc9b3b96169fd72a58be966c8920224d5ccfc31e8c79f005bc775f80074",
+        "git_blob": "5a2f8c83c893ecc4b27e4798f6192a680409cd9a",
+        "retrieval": {
+          "method": "Actual full GitHub fetch_blob; exact requested Git blob independently reproduced; path is a logical/source label, not a claimed fresh path/tree lookup."
+        },
+        "actual_read_scope": "Entire160 LF actually read in the preceding QAB review. Exact object freshly recovered and rehashed here; no new full semantic reread claimed.",
+        "roles": "Peer3.3.6 energy contributor historical independent reviewer.",
+        "use": "Retained review of DL, not a new vote.",
+        "new_independent_review_vote": false
+      },
+      {
+        "key": "QT",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/sq-plane-trace-and-profile-height.md",
+        "bytes": 24214,
+        "LF": 374,
+        "sha256": "79a987113f69385d415e1429f2cf3e8f1be4fb0be5badd9f907be342e1a8e088",
+        "git_blob": "edeec517af62002f83b4e71ca8fd41cb6abe7e49",
+        "retrieval": {
+          "method": "Actual full GitHub fetch_blob; exact requested Git blob independently reproduced; path is a logical/source label, not a claimed fresh path/tree lookup."
+        },
+        "actual_read_scope": "Fresh selected reading lines1-112 of complete374 LF fetched object: exact original SQ, full Gaussian normalization, spatial and far-tail envelopes. No fresh full374 LF claim.",
+        "roles": "Peer3.3.4 source root author.",
+        "use": "QT2-3 and their actual scope used through NCS; trace theorem remainder not re-audited.",
+        "new_independent_review_vote": false
+      },
+      {
+        "key": "PC",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/plane-channel-trace-recovery-batch15.md",
+        "bytes": 30510,
+        "LF": 361,
+        "sha256": "aa9061946e9218df7a695f12be6becd991dee6e328336cd09d0404ab87d994e6",
+        "git_blob": "976edf3ed315f4355ad877cbfa6b2fbf8605a3aa",
+        "retrieval": {
+          "method": "Actual full GitHub fetch_blob; exact requested Git blob independently reproduced; path is a logical/source label, not a claimed fresh path/tree lookup."
+        },
+        "actual_read_scope": "Fresh selected reading lines1-107 of complete361 LF fetched object: actual complete-Gaussian plane norm and PC6/9 proof. No fresh full361 LF claim; an earlier overly long tool return is not counted as a complete read.",
+        "roles": "Peer3.3.4 boundary15 author.",
+        "use": "Same-SQ complete-Gaussian Lambda calibration, used through NCS.",
+        "new_independent_review_vote": false
+      },
+      {
+        "key": "PAI",
+        "path": "work/physical-plane-allocation-coarsening.md",
+        "bytes": 17383,
+        "LF": 206,
+        "sha256": "79451daeb3bb2fe56cf77b640f36b645ab5b271efb1535b7c24ece0bc88486ff",
+        "git_blob": "72bbf7de08cab724b94e54a0f10aad18d11edd46",
+        "retrieval": {
+          "method": "Actual full GitHub fetch_blob; exact requested Git blob independently reproduced; path is a logical/source label, not a claimed fresh path/tree lookup."
+        },
+        "actual_read_scope": "Canonical206 LF object freshly fetched; selected actual reading1-100 and145-184. Earlier raw204 LF object2c4dab90aaa9f4d809e6d78e52a909418804ee5e was fully read in QNB task. These scopes remain separate; no fresh full206 LF claim.",
+        "roles": "current_six_degree_continuation author; retained historical independent reviewer.",
+        "use": "Actual quotient kernel, independent copied noises/magnitudes and b(rho)<=rho; source/SQ normalization context.",
+        "new_independent_review_vote": false
+      },
+      {
+        "key": "QAB",
+        "path": "quotient-all-degree-budget/complete-physical-quotient-small-squared-dose.md",
+        "bytes": 14658,
+        "LF": 235,
+        "sha256": "eac083a4d6573214913cac18d9dba2e0dbb6dbe0c8223cfb5e2453699e4d5cbf",
+        "git_blob": "1dfa08e2001a1624fa9828b3ee7f9ff97ec8f232",
+        "retrieval": {
+          "method": "Actual full GitHub fetch_blob; exact requested Git blob independently reproduced; path is a logical/source label, not a claimed fresh path/tree lookup."
+        },
+        "actual_read_scope": "Entire235 LF reviewed in prior QAB task. Exact original freshly recovered here; present use is comparison of its previously checked small-J scope, not a fresh full reread.",
+        "roles": "retained_profile_continuation author; this author historical independent reviewer.",
+        "use": "Finer A source budget at small J, retained distinct from s_*a and H.",
+        "new_independent_review_vote": false
+      },
+      {
+        "key": "QABR",
+        "path": "review-quotient-all-degree-budget/review-complete-physical-quotient-small-squared-dose.md",
+        "bytes": 19390,
+        "LF": 160,
+        "sha256": "ffeb9620786700320f3e888c97e4c983017264ea48cbdc2717924d6c74f9fa4c",
+        "git_blob": "354e4cc379b8995ce587023ae24c902dd29548d7",
+        "retrieval": {
+          "method": "Actual full GitHub fetch_blob; exact requested Git blob independently reproduced; path is a logical/source label, not a claimed fresh path/tree lookup."
+        },
+        "actual_read_scope": "Entire160 LF written and self-read in prior independent QAB task. Exact freshly fetched body and identity retained; no extra semantic scope claimed.",
+        "roles": "review_native_initial_cost historical reviewer.",
+        "use": "Prior scope and role; not an independent review of QNC.",
+        "new_independent_review_vote": false
+      }
+    ],
+    "totals": {
+      "QP_fresh_complete_bodies": 7,
+      "QP_fresh_complete_LF": 967,
+      "additional_fresh_complete": "QNB190 and DL260, separately from repeated identity recovery.",
+      "additional_fresh_partial": "QT1-112; PC1-107; canonical PAI1-100,145-184.",
+      "retained_complete_not_fresh": "Own historical QNB review150, prior DL review160, prior QAB235 and own QAB review160. Earlier rawPAI204 full scope remains in the old review ledger.",
+      "metadata": "NCS authorfreeze162 and FQP authorfreeze156 actually read during intake. No claim to audit every packet field/source ancestor. Current complete old QNB review metadata250 recovered for own helper/reading history.",
+      "primary": "No new external-primary theorem imported or fresh full-paper reading claimed for QNC. QNB/DL proofs and repository source scopes above are the actual inputs. Unrelated forest literature searches supplied no adopted result."
+    }
+  },
+  "reviewer_source_reading": {
+    "sources": [
+      {
+        "key": "NCS",
+        "logical_or_canonical_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/nonnegative-source-coefficient-summation.md",
+        "actual_identity": {
+          "bytes": 14474,
+          "LF": 185,
+          "CR": 0,
+          "trailing_LF": true,
+          "sha256": "ca8ddd605454a565ff883176b49c4357541924ada983478bc26912279ed34eb4",
+          "git_blob": "ee6d5812a75ac0996553cd04578f272aa238256e"
+        },
+        "fetch_scope": "Entire actual immutable blob; exact UTF-8 bytes and Git blob SHA-1 independently reproduced.",
+        "actual_semantic_reading": {
+          "ranges": [
+            [
+              1,
+              185
+            ]
+          ],
+          "kind": "complete",
+          "use": "QNC's actual nonnegative source caps, coefficient contraction, spin-G determinant/resolvents and plane estimates."
+        },
+        "tree_binding": {
+          "commit": "0448e0c6327f240855879ed7fb41f534425bc933",
+          "tree": "5e5e7ef5988b040f69f1aa7e5bea61c37456f8ba",
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/nonnegative-source-coefficient-summation.md",
+          "blob": "ee6d5812a75ac0996553cd04578f272aa238256e",
+          "size": 14474
+        },
+        "provenance_limit": "Canonical path bound by actual untruncated recursive tree.",
+        "new_ancestor_review_vote": false
+      },
+      {
+        "key": "QNB",
+        "logical_or_canonical_path": "physical-quotient-negative-moment/physical-quotient-negative-moment-bridge.md",
+        "actual_identity": {
+          "bytes": 15572,
+          "LF": 190,
+          "CR": 0,
+          "trailing_LF": true,
+          "sha256": "9a43b837c2760508745d79a7cdb6e74a9bacf8f4665716ffd69b9fb81fed2118",
+          "git_blob": "e9cc60a80873fbba2a250d8478eb77cb731a07a3"
+        },
+        "fetch_scope": "Entire actual immutable blob; exact UTF-8 bytes and Git blob SHA-1 independently reproduced.",
+        "actual_semantic_reading": {
+          "ranges": [
+            [
+              1,
+              190
+            ]
+          ],
+          "kind": "complete",
+          "use": "Actual moving-reference OU, reverse norms through zero, signed majorant, exact negative moment/true posterior bridge and countable density passage."
+        },
+        "tree_binding": null,
+        "provenance_limit": "Direct immutable orphan/source blob; no newly verified canonical path or adoption receipt claimed.",
+        "new_ancestor_review_vote": false
+      },
+      {
+        "key": "DL",
+        "logical_or_canonical_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/allocation-directional-laplace.md",
+        "actual_identity": {
+          "bytes": 15735,
+          "LF": 260,
+          "CR": 0,
+          "trailing_LF": true,
+          "sha256": "8e8690fa3dfc5496ce5eb97654b798e385b3c59b439d2e2f49170484f985ef36",
+          "git_blob": "cf9f9bd99ef60932fd6b06c664d91444eefe5314"
+        },
+        "fetch_scope": "Entire actual immutable blob; exact UTF-8 bytes and Git blob SHA-1 independently reproduced.",
+        "actual_semantic_reading": {
+          "ranges": [
+            [
+              1,
+              260
+            ]
+          ],
+          "kind": "complete",
+          "use": "DL7--10 formal repeated-label base/first-root/connected source comparisons, DL15/17 exact Gaussian formulas and fixed-source passage."
+        },
+        "tree_binding": {
+          "commit": "0448e0c6327f240855879ed7fb41f534425bc933",
+          "tree": "5e5e7ef5988b040f69f1aa7e5bea61c37456f8ba",
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/allocation-directional-laplace.md",
+          "blob": "cf9f9bd99ef60932fd6b06c664d91444eefe5314",
+          "size": 15735
+        },
+        "provenance_limit": "Canonical path bound by actual untruncated recursive tree.",
+        "new_ancestor_review_vote": false
+      },
+      {
+        "key": "PAI",
+        "logical_or_canonical_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/physical-plane-allocation-coarsening.md",
+        "actual_identity": {
+          "bytes": 17383,
+          "LF": 206,
+          "CR": 0,
+          "trailing_LF": true,
+          "sha256": "79451daeb3bb2fe56cf77b640f36b645ab5b271efb1535b7c24ece0bc88486ff",
+          "git_blob": "72bbf7de08cab724b94e54a0f10aad18d11edd46"
+        },
+        "fetch_scope": "Entire actual immutable blob; exact UTF-8 bytes and Git blob SHA-1 independently reproduced.",
+        "actual_semantic_reading": {
+          "ranges": [
+            [
+              1,
+              206
+            ]
+          ],
+          "kind": "complete canonical",
+          "use": "Actual physical quotient, copied kernel independence, source insertion and one-spin reliability b(rho)<=rho. Historical additive-only frontier kept as historical."
+        },
+        "tree_binding": {
+          "commit": "0448e0c6327f240855879ed7fb41f534425bc933",
+          "tree": "5e5e7ef5988b040f69f1aa7e5bea61c37456f8ba",
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/physical-plane-allocation-coarsening.md",
+          "blob": "72bbf7de08cab724b94e54a0f10aad18d11edd46",
+          "size": 17383
+        },
+        "provenance_limit": "Canonical path bound by actual untruncated recursive tree.",
+        "new_ancestor_review_vote": false
+      },
+      {
+        "key": "FQP",
+        "logical_or_canonical_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/full-quotient-posterior-and-source-laws.md",
+        "actual_identity": {
+          "bytes": 12722,
+          "LF": 127,
+          "CR": 0,
+          "trailing_LF": true,
+          "sha256": "2ee74b8e86f2f19a9fe025d85b14202d61c0c9b95db9865e90b78078292ab7f1",
+          "git_blob": "b4faaacb50f7cdc212b3b3733be7888ac5a82e9e"
+        },
+        "fetch_scope": "Entire actual immutable blob; exact UTF-8 bytes and Git blob SHA-1 independently reproduced.",
+        "actual_semantic_reading": {
+          "ranges": [
+            [
+              1,
+              127
+            ]
+          ],
+          "kind": "complete",
+          "use": "Direct verification of prior complete quotient payment, rates, original sources, observer completion and attribution. No new FQP review vote."
+        },
+        "tree_binding": {
+          "commit": "0448e0c6327f240855879ed7fb41f534425bc933",
+          "tree": "5e5e7ef5988b040f69f1aa7e5bea61c37456f8ba",
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/full-quotient-posterior-and-source-laws.md",
+          "blob": "b4faaacb50f7cdc212b3b3733be7888ac5a82e9e",
+          "size": 12722
+        },
+        "provenance_limit": "Canonical path bound by actual untruncated recursive tree.",
+        "new_ancestor_review_vote": false
+      },
+      {
+        "key": "QAB",
+        "logical_or_canonical_path": "quotient-all-degree-budget/complete-physical-quotient-small-squared-dose.md",
+        "actual_identity": {
+          "bytes": 14658,
+          "LF": 235,
+          "CR": 0,
+          "trailing_LF": true,
+          "sha256": "eac083a4d6573214913cac18d9dba2e0dbb6dbe0c8223cfb5e2453699e4d5cbf",
+          "git_blob": "1dfa08e2001a1624fa9828b3ee7f9ff97ec8f232"
+        },
+        "fetch_scope": "Entire actual immutable blob; exact UTF-8 bytes and Git blob SHA-1 independently reproduced.",
+        "actual_semantic_reading": {
+          "ranges": [
+            [
+              1,
+              235
+            ]
+          ],
+          "kind": "complete",
+          "use": "Verify separate J<1 scope, finer A source quantity, countable theorem and quoted small-dose rates. No new QAB review vote."
+        },
+        "tree_binding": null,
+        "provenance_limit": "Direct immutable orphan/source blob; no newly verified canonical path or adoption receipt claimed.",
+        "new_ancestor_review_vote": false
+      },
+      {
+        "key": "QT",
+        "logical_or_canonical_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/sq-plane-trace-and-profile-height.md",
+        "actual_identity": {
+          "bytes": 24214,
+          "LF": 374,
+          "CR": 0,
+          "trailing_LF": true,
+          "sha256": "79a987113f69385d415e1429f2cf3e8f1be4fb0be5badd9f907be342e1a8e088",
+          "git_blob": "edeec517af62002f83b4e71ca8fd41cb6abe7e49"
+        },
+        "fetch_scope": "Entire actual immutable blob; exact UTF-8 bytes and Git blob SHA-1 independently reproduced.",
+        "actual_semantic_reading": {
+          "ranges": [
+            [
+              1,
+              112
+            ],
+            [
+              263,
+              306
+            ]
+          ],
+          "kind": "selected",
+          "use": "Actual existing SQ R=floor(n/16), QT1--3 original full Gaussian normalization and all-space envelope; actual QT29--33 plane lower comparison, including positive-patch proof."
+        },
+        "tree_binding": {
+          "commit": "0448e0c6327f240855879ed7fb41f534425bc933",
+          "tree": "5e5e7ef5988b040f69f1aa7e5bea61c37456f8ba",
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/sq-plane-trace-and-profile-height.md",
+          "blob": "edeec517af62002f83b4e71ca8fd41cb6abe7e49",
+          "size": 24214
+        },
+        "provenance_limit": "Canonical path bound by actual untruncated recursive tree.",
+        "new_ancestor_review_vote": false
+      },
+      {
+        "key": "PC",
+        "logical_or_canonical_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/plane-channel-trace-recovery-batch15.md",
+        "actual_identity": {
+          "bytes": 30510,
+          "LF": 361,
+          "CR": 0,
+          "trailing_LF": true,
+          "sha256": "aa9061946e9218df7a695f12be6becd991dee6e328336cd09d0404ab87d994e6",
+          "git_blob": "976edf3ed315f4355ad877cbfa6b2fbf8605a3aa"
+        },
+        "fetch_scope": "Entire actual immutable blob; exact UTF-8 bytes and Git blob SHA-1 independently reproduced.",
+        "actual_semantic_reading": {
+          "ranges": [
+            [
+              1,
+              107
+            ]
+          ],
+          "kind": "selected",
+          "use": "Actual full-Gaussian plane covariance and PC6/9 calibration/proof; no fresh reading of later experiment or hard-record arguments."
+        },
+        "tree_binding": {
+          "commit": "0448e0c6327f240855879ed7fb41f534425bc933",
+          "tree": "5e5e7ef5988b040f69f1aa7e5bea61c37456f8ba",
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/plane-channel-trace-recovery-batch15.md",
+          "blob": "976edf3ed315f4355ad877cbfa6b2fbf8605a3aa",
+          "size": 30510
+        },
+        "provenance_limit": "Canonical path bound by actual untruncated recursive tree.",
+        "new_ancestor_review_vote": false
+      }
+    ],
+    "totals": {
+      "fresh_complete_bodies": 6,
+      "fresh_complete_LF": 1203,
+      "fresh_selected_ranges_LF": 263,
+      "whole_fetched_bodies": 8,
+      "old_review_bodies_newly_read": 0,
+      "new_primary_whole_paper_audits": 0
+    },
+    "actual_tree_binding": {
+      "commit": "0448e0c6327f240855879ed7fb41f534425bc933",
+      "actual_tree_sha": "5e5e7ef5988b040f69f1aa7e5bea61c37456f8ba",
+      "recursive_truncated": false,
+      "recursive_entries": 7073,
+      "canonical_leaves_verified": [
+        "NCS",
+        "FQP",
+        "DL",
+        "PAI",
+        "QT",
+        "PC"
+      ],
+      "commit_not_used_as_tree": true
+    }
+  },
+  "late_source_context": {
+    "prepared_main": "c044e9abd62839c590f70e2ca056cf1652641be4",
+    "real_tree": "e4b04fada5e79c44d5621804ce3e5a75656c8381",
+    "entries": 7193,
+    "peer335": {
+      "commit": "4c5ab3950fe35f0e3679c61fe2e936183966ab2c",
+      "root_scope": "Report264 and PF251 full read for a separate task; PFR221 whole fetched but root semantic reading pending. Not QNC input."
+    },
+    "peer339": {
+      "commit": "9578f5ebf070e509b5f342ae6c006d981c38bd15",
+      "scope": "NI separately completed ten-object intake plus selected ancestor and RBC/FRA reads; not root full reading, not QNC input or new ancestor vote."
+    },
+    "peer331": {
+      "scope": "Native's earlier full P28/P29/FRA/RBC intake is separate; newP30 intake ongoing, not QNC premise."
+    },
+    "peer332": {
+      "commit": "c044e9abd62839c590f70e2ca056cf1652641be4",
+      "scope": "Only commit/path metadata inspected; no new mathematical claim adopted from title."
+    }
+  },
+  "root_identity_protocol": {
+    "encoding": "Exact UTF-8, no normalization; LF=U+000A; SHA256 exact content",
+    "helper_origin": "Root-authored identity-only pure JavaScript, recovered from its own surviving store; standard empty/abc and eight established originals calibrated in batch97",
+    "helper_identity": {
+      "bytes": 1898,
+      "LF": 8,
+      "sha256": "729d993be0f891ca91d88906e95ef36128ec4e4b71d64c399f07ef703fe2fe34"
+    },
+    "immutable_helper_archive": {
+      "commit": "9f82b1f85c40bbdb83d7dada9b50c45f6144fde2",
+      "blob": "6572a46673a69cbcbd4221477d5887f8cde8e897",
+      "field": "root_identity_protocol.root_helper_source"
+    },
+    "git_identity": "Actual immutable GitHub requested blob and later tree/path binding; root does not compute Git SHA1",
+    "received_code_executed": false,
+    "mathematical_programs": false,
+    "filesystem_used": false
+  },
+  "prior_actual_publication": {
+    "batch": 98,
+    "commit": "10b21c220c07a037728789eaf237574a5673293b",
+    "full_readback_utc": "2026-10-09 01:19:36 UTC",
+    "receipt_blob": "069799588c1d384f6bd90fdcef8b062ba22d7b3f"
+  },
+  "publication": {
+    "write_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/",
+    "other_units": "read-only",
+    "old_indices": "whole old strings preserved by inverse-checked insertions",
+    "future_success_asserted": false
+  }
+}

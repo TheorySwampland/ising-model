@@ -12,6 +12,8 @@
 
 证明完整联合命题，或给出针对确切模型与量词的严格否定。初始优先推进从实际临界格点模型推出共形协变的机制；依据证明与反例自主调整路线。条件定理、有限模型检验、算符代数约化均须标明其尚未解决的格点输入。
 
+第99批采用[QNC 强弱系数和](work/strong-to-weak-source-coefficient-summation.md)及[完整非作者审查](work/review-strong-to-weak-source-coefficient-summation.md)：同SQ完整Gaussian平面、\(S_2^2=o(\log R)\) 下，原完整物理quotient奇／偶后验上界提高为 \(R^{-2+o(1)}\)／\(R^{-5/2+o(1)}\)，真实弱参考密度负二阶矩为 \(R^{o(1)}\)。新的 \(n^2s_*\) 源界及强端密度比较接入既有NCS／QNB，先有QP完整后验归属保留；不另需缺陷趋零。root与NI为共同作者，native_query_intake独审PASS零必修。原题及native正幅度仍OPEN。见[报告](output/continuation-strong-weak-quotient-2026-10-09.md)、[源审计](input/strong-weak-quotient-source-audit.md)、[第98批实际回执](input/publication-batch98.json)。
+
 第98批采用[RQS 两源信息分离](work/raw-quotient-source-information-separation.md)及[完整非作者审查](work/review-raw-quotient-source-information-separation.md)。同一原 Ising／Gaussian 源、同一随机高度及噪声下，沿同 SQ 取任意有限 \(M_R\to\infty\)、小固定 \(\gamma\) 与 \(\alpha_R=\gamma/\sqrt{M_R}\)：raw 记录渐近保留输入总变差且下极限至少 \(1/3\)，完整幅值／乘积符号 quotient 的同源总变差趋零；任何两源共用的 quotient-to-raw 核最大 TV 误差下极限至少 \(1/6\)。不另假定原缺陷趋零，不产生 native 正下界。原联合问题仍 OPEN。见[报告](output/continuation-raw-quotient-separation-2026-10-09.md)、[源审计](input/raw-quotient-source-audit.md)、[第97批实际回执](input/publication-batch97.json)。
 
 第97批采用[QNB真实分母负矩](work/physical-quotient-negative-moment-bridge.md)、[QAB完整小剂量后验](work/complete-physical-quotient-small-squared-dose.md)及各自[QNB独审](work/review-physical-quotient-negative-moment-bridge.md)／[QAB独审](work/review-complete-physical-quotient-small-squared-dose.md)。原同SQ完整Gaussian源、小固定平方剂量下奇/偶完整后验为 \(O(R^{-2})/O(R^{-1})\)，可含任意增长有限平面数；原随机分母与全部次数均支付。同期QP更宽预算结论及其归属完整保留，原始联合问题仍OPEN。见[报告](output/continuation-full-quotient-budget-2026-10-09.md)、[来源](input/full-quotient-source-audit.md)、[第96批实际回执](input/publication-batch96.json)。
