@@ -1,0 +1,430 @@
+{
+  "schema": "complete-nonauthor-p5-review-v1",
+  "verdict": "PASS; zero mandatory corrections",
+  "reviewer": "new_unit_intake",
+  "date_utc": "2026-10-09",
+  "main": "review-five-vertex-pairwise-ising-inverse-m.md",
+  "packet_count": 49,
+  "bound_count": 48,
+  "new_P5_review_votes": 1,
+  "ancestor_new_review_votes": 0,
+  "mathematical_programs": 0,
+  "received_helpers_executed": 0,
+  "reviewer_metadata_invocations": 2,
+  "original_packets": [
+    {
+      "original": "/workspace/scratch/028fc82c1e64/pairwise-five-spin-inverse-followup",
+      "copy": "author-packet",
+      "files": 22,
+      "bound": 21,
+      "freeze": {
+        "bytes": 5673,
+        "LF": 178,
+        "CR": 0,
+        "sha256": "0b14d0de65f0ad79759c2d71179b804b3d2330b016b9546d2696e63564af24ad",
+        "git_blob": "c625187d241a28d28d44caab325d000d96921d05"
+      },
+      "all_unchanged": true
+    },
+    {
+      "original": "/workspace/scratch/028fc82c1e64/finite-ising-sign-review/source-preparation",
+      "copy": "pre-candidate-source-preparation",
+      "files": 19,
+      "bound": 18,
+      "freeze": {
+        "bytes": 4758,
+        "LF": 152,
+        "CR": 0,
+        "sha256": "55bbc8c4d770d8b47395f266ca98eea635ceac743f18bcbbac9bc8ba1289b8ef",
+        "git_blob": "15a7af2e5d504e616e146ad080238f65804afd1e"
+      },
+      "all_unchanged": true
+    }
+  ],
+  "objects": [
+    {
+      "path": "analytic-evidence.json",
+      "bytes": 5456,
+      "LF": 175,
+      "CR": 0,
+      "sha256": "4f9421fc8718a946b7595f1215c227a639860748847f309edc15652136c824b7",
+      "git_blob": "288b4e4eff0d8075c468587cd667e7915fed178f"
+    },
+    {
+      "path": "author-packet/acquisition/pairising_matrixopen.json",
+      "bytes": 18815,
+      "LF": 9,
+      "CR": 0,
+      "sha256": "bb36acab1814ff2a74593632cb6d572252b1d07f2fd4d12b8ef5132368b95b9f",
+      "git_blob": "825e738063b146b3b074650faf050c839a187d1a"
+    },
+    {
+      "path": "author-packet/acquisition/pairising_search2.json",
+      "bytes": 31847,
+      "LF": 9,
+      "CR": 0,
+      "sha256": "522ec61a67ee670aece1e3d21d5f0ec84466c379f4fda5ed073a647e137a1d80",
+      "git_blob": "2d2e2798f68599616073848723a757b7939bdac6"
+    },
+    {
+      "path": "author-packet/acquisition/pairising_search3.json",
+      "bytes": 25761,
+      "LF": 9,
+      "CR": 0,
+      "sha256": "30b8a7944eb96521e1523a94cd45c698dd9a59a98bb170ae32227e72129e5315",
+      "git_blob": "46911e531a4e977ffde409b4e1f5bc0f6a646b91"
+    },
+    {
+      "path": "author-packet/acquisition/pairising_search4.json",
+      "bytes": 34605,
+      "LF": 9,
+      "CR": 0,
+      "sha256": "ba60da21822bbf5f2eb8275f7b2f5d2b9c48d5d5529b2fbadd3cbee25decd65d",
+      "git_blob": "ebc29aaeb7e35d8183a564d9db14b7d4b4813d23"
+    },
+    {
+      "path": "author-packet/acquisition/pairising_starliterature.json",
+      "bytes": 33670,
+      "LF": 9,
+      "CR": 0,
+      "sha256": "efce62a9a17c62486486bcb1dd0c618acb9004fde2102432435efcb68667330b",
+      "git_blob": "a18898fb3fae74b9bd9245ec09f2662ca4b03e3b"
+    },
+    {
+      "path": "author-packet/acquisition/pairising_starprimary.json",
+      "bytes": 30499,
+      "LF": 9,
+      "CR": 0,
+      "sha256": "c0ff6e7b7d97db4822220589c6f11ead21583c6b6cb87483da6d95d6251b1863",
+      "git_blob": "7df543b3b58d4cd3dc5fa59c27a19888caa0356a"
+    },
+    {
+      "path": "author-packet/acquisition/pairising_starsearch.json",
+      "bytes": 33549,
+      "LF": 9,
+      "CR": 0,
+      "sha256": "c0f64a3afe9819da7e0d4642c088399dd937b3891de1e39d70e4dedd2c87b273",
+      "git_blob": "40af064941cfc7b18c2d26601a00df141af3d2fc"
+    },
+    {
+      "path": "author-packet/bindings/IM-freeze.json",
+      "bytes": 6741,
+      "LF": 194,
+      "CR": 0,
+      "sha256": "668ddfbb8e8d9494035170cd096f8452352578e8507ff6726f29faa0c45a8b1c",
+      "git_blob": "8f97d95b9e9bb379c9f110bcf02c28a8b8b815ad"
+    },
+    {
+      "path": "author-packet/bindings/RS-freeze.json",
+      "bytes": 5828,
+      "LF": 186,
+      "CR": 0,
+      "sha256": "4d86f4f94cdccb71c06429b7aafa39d8267a18c7ac1622af379525474c8d2bf0",
+      "git_blob": "c0a4f115d58c3b062481db5408db0f596b22548c"
+    },
+    {
+      "path": "author-packet/bindings/RS-review-freeze.json",
+      "bytes": 15469,
+      "LF": 444,
+      "CR": 0,
+      "sha256": "7e1f2097faea98dce8817d01da051b7cc18305a6305ece6e467df6b775a9363f",
+      "git_blob": "9f6e584fdb1f61820ff877daf1e282b2408f8c4f"
+    },
+    {
+      "path": "author-packet/execution-and-contribution-ledger.md",
+      "bytes": 3241,
+      "LF": 17,
+      "CR": 0,
+      "sha256": "e802c7eadb0445c93cc1f23c641b22568e85a39cd7c1852fc9a01eb065a91fc8",
+      "git_blob": "13b9e4e3f1a6efc0920d5a09ef055b1a703947f9"
+    },
+    {
+      "path": "author-packet/five-vertex-pairwise-ising-inverse-m.md",
+      "bytes": 13503,
+      "LF": 201,
+      "CR": 0,
+      "sha256": "e8d1d25bb0fa67ed7748dd74d390cdfeda1012b963050ddd23f30cbf5b135dd8",
+      "git_blob": "aa86951496758a15df4f69ec7300334d51eaa7e0"
+    },
+    {
+      "path": "author-packet/freeze.json",
+      "bytes": 5673,
+      "LF": 178,
+      "CR": 0,
+      "sha256": "0b14d0de65f0ad79759c2d71179b804b3d2330b016b9546d2696e63564af24ad",
+      "git_blob": "c625187d241a28d28d44caab325d000d96921d05"
+    },
+    {
+      "path": "author-packet/freeze_metadata.py",
+      "bytes": 4119,
+      "LF": 94,
+      "CR": 0,
+      "sha256": "21e7f4d8aedc3103eed1d4e23d89f408731c6b112921f4c844ab93d1b80bbb4a",
+      "git_blob": "ce5f71c320d4fffc26563fd43f0f83ce37217227"
+    },
+    {
+      "path": "author-packet/metadata-evidence.json",
+      "bytes": 1443,
+      "LF": 43,
+      "CR": 0,
+      "sha256": "d3ad58df37e0c28a2fe1974e08fce3b64c42824781f39b8b3088483012653d92",
+      "git_blob": "9b4aa17ad326219c31a4bd0c6310d54edb01edd3"
+    },
+    {
+      "path": "author-packet/review-request.md",
+      "bytes": 2637,
+      "LF": 14,
+      "CR": 0,
+      "sha256": "c6b240b19d7ca0c3671cc81b993f85c894e8b5bb60dffc680aa5a354afc17e44",
+      "git_blob": "145a6046ce90bc1986c7dd4431fa6562c6d3d738"
+    },
+    {
+      "path": "author-packet/source-identities.json",
+      "bytes": 2688,
+      "LF": 68,
+      "CR": 0,
+      "sha256": "5826b71ecc09cd4aa7f946e08b5066b772bc8a48aeed176cb04c823a7b7372e3",
+      "git_blob": "ad4312e5a1b64620e35570ce15b116075ad9c9ac"
+    },
+    {
+      "path": "author-packet/sources/IM-primary-scope.json",
+      "bytes": 4284,
+      "LF": 60,
+      "CR": 0,
+      "sha256": "728473ee0808cabf0841e314e88da79ed78959a0b2bffdae7dfd788576434bd1",
+      "git_blob": "7328a47ed336a0d313b9ef88b5cb775b1d54f100"
+    },
+    {
+      "path": "author-packet/sources/IM.md",
+      "bytes": 11687,
+      "LF": 116,
+      "CR": 0,
+      "sha256": "b647f89416f051328fe07663c0eb7ed2b9ff3a8bb726ea59c6ce9e9db24e74ff",
+      "git_blob": "f0ff6462cbaac0cf8106c31dd49253fe59c72108"
+    },
+    {
+      "path": "author-packet/sources/RS-review.md",
+      "bytes": 17642,
+      "LF": 95,
+      "CR": 0,
+      "sha256": "d3127b9eb398dd134ffaa643cf8ffaf5f21f7a1c06c84897889b2e5fecf77bea",
+      "git_blob": "17d058568a706c09e707acd975ffb68f1c243ca2"
+    },
+    {
+      "path": "author-packet/sources/RS.md",
+      "bytes": 12645,
+      "LF": 113,
+      "CR": 0,
+      "sha256": "47b544367eec2027d9d4d747f214834852b6f8429385c3379e08ca01a6e363ff",
+      "git_blob": "a8c0f2ec4ebd82efe02dba04a694507cf746b510"
+    },
+    {
+      "path": "author-packet/sources-and-reading-scope.json",
+      "bytes": 4769,
+      "LF": 59,
+      "CR": 0,
+      "sha256": "924a6adae4254026b3dbdd9fb3690767a3dba7252f17a7bffedee97e356108eb",
+      "git_blob": "c97757dd5b933a5354fbfb45803092304c0d3079"
+    },
+    {
+      "path": "execution-and-role-ledger.md",
+      "bytes": 2364,
+      "LF": 12,
+      "CR": 0,
+      "sha256": "918c70090a1180cb5bc56f431f1fd5a7629ec423be4202c85816720e396ff852",
+      "git_blob": "9d1820b47fc41bf178c8aac2626d7fd5caf42c7f"
+    },
+    {
+      "path": "final_metadata.py",
+      "bytes": 2651,
+      "LF": 33,
+      "CR": 0,
+      "sha256": "fdbd2e62716aea6d469540d44e2b70f2ae6804dcc5e86e1ea496d2aa97b5e8cc",
+      "git_blob": "c1dce5f14f5a0bddf3679b37afdaffbd047bdc91"
+    },
+    {
+      "path": "identity-verification.json",
+      "bytes": 6756,
+      "LF": 223,
+      "CR": 0,
+      "sha256": "f0aaa113c8aa6767cdc3fd394296029fa9da50a81024b577765fa976738a398a",
+      "git_blob": "e4bd7de94874d5acffd4e4cf496af04c6850537c"
+    },
+    {
+      "path": "pre-candidate-source-preparation/acquisition/imPrepAOSPrecise.json",
+      "bytes": 25862,
+      "LF": 9,
+      "CR": 0,
+      "sha256": "7f840116fa8ab801408e01029b5ffa8dc12f01656049ed1ee42f511acffd0881",
+      "git_blob": "32f7e921ec05ae3a4d4a78375fd7dc1572a3eaed"
+    },
+    {
+      "path": "pre-candidate-source-preparation/acquisition/imPrepBodies.json",
+      "bytes": 24949,
+      "LF": 9,
+      "CR": 0,
+      "sha256": "1d6cfe76b2d663e5e7cd95f31b935f24c4fd5c71b2651552bec122520a661351",
+      "git_blob": "72a58973e9c2036144bef43aa7fee2a64fc6ae39"
+    },
+    {
+      "path": "pre-candidate-source-preparation/acquisition/imPrepDefinitions.json",
+      "bytes": 27451,
+      "LF": 9,
+      "CR": 0,
+      "sha256": "7c5da881835a0c5bbfed2993cbee09da1a2a861152f143c69f4d904bfa6346c8",
+      "git_blob": "6d3f2d4e94b184b327e22914aed4a83a8db74503"
+    },
+    {
+      "path": "pre-candidate-source-preparation/acquisition/imPrepFind.json",
+      "bytes": 26933,
+      "LF": 9,
+      "CR": 0,
+      "sha256": "cff4197919d60043e9ae3f474512fc0bc619392436bb7750dd55199d9b6a0bd0",
+      "git_blob": "356e1cd0b3db3705f93542a500180e904d36b35a"
+    },
+    {
+      "path": "pre-candidate-source-preparation/acquisition/imPrepPrimaryOpen.json",
+      "bytes": 25254,
+      "LF": 9,
+      "CR": 0,
+      "sha256": "8f98d9d2f278c987cc8a5373464a8ecfe2d2f6d0b13c99cd5b95b63ba20c3526",
+      "git_blob": "b9bc298fb389a2e4816d53cda77c1f47659596e4"
+    },
+    {
+      "path": "pre-candidate-source-preparation/bindings/IM-freeze.json",
+      "bytes": 6741,
+      "LF": 194,
+      "CR": 0,
+      "sha256": "668ddfbb8e8d9494035170cd096f8452352578e8507ff6726f29faa0c45a8b1c",
+      "git_blob": "8f97d95b9e9bb379c9f110bcf02c28a8b8b815ad"
+    },
+    {
+      "path": "pre-candidate-source-preparation/bindings/RS-freeze.json",
+      "bytes": 5828,
+      "LF": 186,
+      "CR": 0,
+      "sha256": "4d86f4f94cdccb71c06429b7aafa39d8267a18c7ac1622af379525474c8d2bf0",
+      "git_blob": "c0a4f115d58c3b062481db5408db0f596b22548c"
+    },
+    {
+      "path": "pre-candidate-source-preparation/bindings/RS-review-freeze.json",
+      "bytes": 15469,
+      "LF": 444,
+      "CR": 0,
+      "sha256": "7e1f2097faea98dce8817d01da051b7cc18305a6305ece6e467df6b775a9363f",
+      "git_blob": "9f6e584fdb1f61820ff877daf1e282b2408f8c4f"
+    },
+    {
+      "path": "pre-candidate-source-preparation/execution-and-roles.json",
+      "bytes": 1187,
+      "LF": 33,
+      "CR": 0,
+      "sha256": "b27df7c3d536ffa6572f26434f305f4b9c70db6a4bc91ad8759899bfcdd1ddb0",
+      "git_blob": "bec5c65bb5a754ea5a99f80ea21dc72d27e0fc73"
+    },
+    {
+      "path": "pre-candidate-source-preparation/freeze.json",
+      "bytes": 4758,
+      "LF": 152,
+      "CR": 0,
+      "sha256": "55bbc8c4d770d8b47395f266ca98eea635ceac743f18bcbbac9bc8ba1289b8ef",
+      "git_blob": "15a7af2e5d504e616e146ad080238f65804afd1e"
+    },
+    {
+      "path": "pre-candidate-source-preparation/read-scope.json",
+      "bytes": 1957,
+      "LF": 94,
+      "CR": 0,
+      "sha256": "dae1c04efb1c7023bcec93aa267f1b6800a19f3c4fb638a00ad3273dab5136b6",
+      "git_blob": "636bca808a8005ba3021cb03d701550d4f4f13c5"
+    },
+    {
+      "path": "pre-candidate-source-preparation/source-identities.json",
+      "bytes": 4763,
+      "LF": 126,
+      "CR": 0,
+      "sha256": "445c23de1e1f7bf1a57a4da9f2df8f39d463c58a861270e052f41bbc3061cf4c",
+      "git_blob": "d05d3398b723759caa6bcf79d2941cd616624594"
+    },
+    {
+      "path": "pre-candidate-source-preparation/source-preparation.md",
+      "bytes": 9477,
+      "LF": 59,
+      "CR": 0,
+      "sha256": "22446820e168e392d3969825a14a43ffd93332112bf073c321d33e44fae067b3",
+      "git_blob": "93f709426a16827d30d360d24deafe7fce9c95f0"
+    },
+    {
+      "path": "pre-candidate-source-preparation/sources/IM-sources-and-reading-scope.json",
+      "bytes": 4284,
+      "LF": 60,
+      "CR": 0,
+      "sha256": "728473ee0808cabf0841e314e88da79ed78959a0b2bffdae7dfd788576434bd1",
+      "git_blob": "7328a47ed336a0d313b9ef88b5cb775b1d54f100"
+    },
+    {
+      "path": "pre-candidate-source-preparation/sources/IM.md",
+      "bytes": 11687,
+      "LF": 116,
+      "CR": 0,
+      "sha256": "b647f89416f051328fe07663c0eb7ed2b9ff3a8bb726ea59c6ce9e9db24e74ff",
+      "git_blob": "f0ff6462cbaac0cf8106c31dd49253fe59c72108"
+    },
+    {
+      "path": "pre-candidate-source-preparation/sources/RS-primary-query-log.json",
+      "bytes": 4786,
+      "LF": 193,
+      "CR": 0,
+      "sha256": "0ae39e78b14a8477a9248d161d8b2a0755f455ada1f231f5f0b3aff10060c4ba",
+      "git_blob": "15508ac23772aaf4ce53fa32533ea60bb107a9b0"
+    },
+    {
+      "path": "pre-candidate-source-preparation/sources/RS-primary-read-scope.md",
+      "bytes": 3402,
+      "LF": 15,
+      "CR": 0,
+      "sha256": "827c18d3b4b48be12ef7019f8659d7df7ebfba9fcb3295f64934dc03d24b00e8",
+      "git_blob": "40f26e7b6456f292a576e2d9411e07e22d1983c8"
+    },
+    {
+      "path": "pre-candidate-source-preparation/sources/RS-review.md",
+      "bytes": 17642,
+      "LF": 95,
+      "CR": 0,
+      "sha256": "d3127b9eb398dd134ffaa643cf8ffaf5f21f7a1c06c84897889b2e5fecf77bea",
+      "git_blob": "17d058568a706c09e707acd975ffb68f1c243ca2"
+    },
+    {
+      "path": "pre-candidate-source-preparation/sources/RS.md",
+      "bytes": 12645,
+      "LF": 113,
+      "CR": 0,
+      "sha256": "47b544367eec2027d9d4d747f214834852b6f8429385c3379e08ca01a6e363ff",
+      "git_blob": "a8c0f2ec4ebd82efe02dba04a694507cf746b510"
+    },
+    {
+      "path": "primary/strecka-v1-open.json",
+      "bytes": 26693,
+      "LF": 9,
+      "CR": 0,
+      "sha256": "42080e93ead3a01a563d3dd59188615a2eb16dd6bcb0fe7dfeb6122dee935065",
+      "git_blob": "50e52ee4a96d3aaadce8eb5f5041a1d16ca52ef8"
+    },
+    {
+      "path": "read-scope.json",
+      "bytes": 2493,
+      "LF": 78,
+      "CR": 0,
+      "sha256": "37e0435fe28c931f65a446a25509b32b0cd63842e4d818b6e815bb0fc4bcbc41",
+      "git_blob": "0b691a63d2a1b9af31b17355e118547f2b616e0e"
+    },
+    {
+      "path": "review-five-vertex-pairwise-ising-inverse-m.md",
+      "bytes": 14642,
+      "LF": 84,
+      "CR": 0,
+      "sha256": "b2823d800428abbed19e0560328bb38160a0e5aa36e6b3f7ac17f93c8a5ee232",
+      "git_blob": "cb93fcc65a5af94e7fb8c3ceaf98941ea0c6b183"
+    }
+  ]
+}

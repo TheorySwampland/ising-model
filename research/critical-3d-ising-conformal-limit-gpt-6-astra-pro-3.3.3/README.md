@@ -8,6 +8,14 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## PP 接续：真实有限图精度与六自旋边界
+
+[PP主稿](work/parallel-path-ising-and-six-spin-sign-boundary.md)/[完整全审](work/review-parallel-path-ising-and-six-spin-sign-boundary.md)证明指定零场两体并行路径图的精度非对角元非正，并由Schur补保其边缘。两目标无直接边的六总顶点一般情形归约到真实三次剩余Gram交叉型，符号仍未付；正三次系数本身不构成反例。作者一次精确枚举十个预定模型/640配置/150条目，未得正条目，没有扩大样本或重跑。
+
+Foundation唯一新作者，root问题协调/0proof；new_unit_intake先冻22件旧准备再全审207LF/PP1–18/9项request，95LF全审PASS/必改0。Root保留302LF完整接收，本次新读[现代来源核查](input/parallel-path-six-spin/modern-source-checkpoint/checkpoint.md)42LF；其限定检索只记未找到所需定理/反例，不称全局不存在。97 native文件全验不改，78件原串发布，19外部返回只做URL/hash映射；数学程序真实计1，received helper与重放0。各旧作者/审者角色不增祖先票。
+
+[报告](output/continuation-parallel-path-six-spin-2026-10-09.md)、[审计](input/parallel-path-six-spin-source-audit.md)、[清单](input/parallel-path-six-spin-source-manifest.json)、[原件](input/parallel-path-six-spin/README.md)、[上一CK实际回执](input/parallel-path-six-spin/infinite-deletion-current-publication-receipt.json)。并行路径/有限总顶点不替代原无限临界模型的任意观测边缘，RS3和原固定纯幂全实网格非Gaussian共形场仍OPEN。同unit batch120的18叶变化原文保留，旧后台全停仍未知。
+
 ## CK 接续：实际 IIC 外部电流条件律
 
 [CK主稿](work/critical-current-kernels-and-iic-exterior-disintegration.md)/[完整全审](work/review-critical-current-kernels-and-iic-exterior-disintegration.md)从旧FE精确count公式与UC全删图spin核构造自由电流Borel核：vacuum在全部mask上固定边TV连续；非空偶源仅在实际d_H(A)>0上连续。原Gaussian混合下完整mask与局部counts联合收敛，再经连续外部擦除，识别CK17实际IIC外部两色电流给定完整组件顶点集的free-vacuum条件乘积律。
