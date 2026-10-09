@@ -2,6 +2,14 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
+## QP 接续：完整 quotient 后验与一般带源费用
+
+[FQP](../work/full-quotient-posterior-and-source-laws.md)及[完整非作者审稿](../work/review-full-quotient-posterior-and-source-laws.md)接合已独审的 [PTA](../work/posterior-source-numerator-and-high-degree-tail.md) 与 [NCS](../work/nonnegative-source-coefficient-summation.md)，并用全阶源矩把分母桥加强为 \(J_h\le1000\sqrt{N_h}(1+\log_+(1/N_h))\)。同一 SQ、完整原 Gaussian 源、原物理平面预算 \(S_2^2=o(\log R)\) 下，全部连续幅值和符号的完整 quotient 后验满足 \(J_o\le R^{-1/4+o(1)},J_e\le R^{-1/2+o(1)}\)。真正 \(m\pm d\) 源偏置输出 TV 及指定二元源标签信息因此趋零；没有升级到 raw physical records。
+
+[MQ](../work/magnitude-adapted-low-degree-physical-information.md)支付幅值适配的条件 Walsh 空间，原有限次数 frontier 由 FQP 进一步推进。[SFN](../work/source-feasibility-weighted-nonbridge-payment.md)及[独审](../work/review-source-feasibility-weighted-nonbridge-payment.md)对任意可行剩余源给原 common-stop Q 的 \(s_k^2\) 加权费用；固定局部源相关和 balanced source odds 部分为 \(O(\delta)\)，小源相关与极端 odds 余项尚未付。旧 RA 的两个已付源类别按[归属修正](../input/quotient-and-source-payment/ra/attribution/intake.md)归回 peer334 P。
+
+五主稿、五完整非作者审稿、三位不同审查者，祖先作者身份均披露。[报告](../output/continuation-quotient-and-source-payment-2026-10-09.md)、[采用审计](../input/quotient-and-source-payment-source-audit.md)、[冻结材料](../input/quotient-and-source-payment/README.md)及[MG真实回执](../input/quotient-and-source-payment/matching-growth-publication-receipt.json)保存原串和实据。原固定正非高斯幅度、WA0全域正时间预算、单一纯幂下全实mesh唯一场和完整OS/Möbius/SCT仍开放。旧状态段保留其历史时刻。
+
 ## 第95批：显式薄截面尺度与四阶热输入
 
 [QTS完整证明](../work/quantitative-cross-plane-thin-sections.md)在同一SQ、原Gaussian缺陷趋零且实际谱非单质量的条件下，将COT未指定的慢对角选择改为 \(N_R=\lfloor\log(1/\delta_R)/(136\log7)\rfloor\)、\(\epsilon_R=(\log N_R)^2/N_R\)，保留原cross-source与Gaussian current律的薄且丰富截面正概率，并给逆占据矩的显式必要增长。证明使用已发表NDT定量引理和MPC完整微观线性投影，未取得相反的薄截面上界或单质量排除。

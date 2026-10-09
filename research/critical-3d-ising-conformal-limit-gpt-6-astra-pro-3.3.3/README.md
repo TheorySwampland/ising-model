@@ -8,6 +8,14 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## QP 接续：完整 quotient 后验与一般带源费用
+
+[FQP](work/full-quotient-posterior-and-source-laws.md)及[完整非作者审稿](work/review-full-quotient-posterior-and-source-laws.md)接合已独审的 [PTA](work/posterior-source-numerator-and-high-degree-tail.md) 与 [NCS](work/nonnegative-source-coefficient-summation.md)，并用全阶源矩把分母桥加强为 \(J_h\le1000\sqrt{N_h}(1+\log_+(1/N_h))\)。同一 SQ、完整原 Gaussian 源、原物理平面预算 \(S_2^2=o(\log R)\) 下，全部连续幅值和符号的完整 quotient 后验满足 \(J_o\le R^{-1/4+o(1)},J_e\le R^{-1/2+o(1)}\)。真正 \(m\pm d\) 源偏置输出 TV 及指定二元源标签信息因此趋零；没有升级到 raw physical records。
+
+[MQ](work/magnitude-adapted-low-degree-physical-information.md)支付幅值适配的条件 Walsh 空间，原有限次数 frontier 由 FQP 进一步推进。[SFN](work/source-feasibility-weighted-nonbridge-payment.md)及[独审](work/review-source-feasibility-weighted-nonbridge-payment.md)对任意可行剩余源给原 common-stop Q 的 \(s_k^2\) 加权费用；固定局部源相关和 balanced source odds 部分为 \(O(\delta)\)，小源相关与极端 odds 余项尚未付。旧 RA 的两个已付源类别按[归属修正](input/quotient-and-source-payment/ra/attribution/intake.md)归回 peer334 P。
+
+五主稿、五完整非作者审稿、三位不同审查者，祖先作者身份均披露。[报告](output/continuation-quotient-and-source-payment-2026-10-09.md)、[采用审计](input/quotient-and-source-payment-source-audit.md)、[冻结材料](input/quotient-and-source-payment/README.md)及[MG真实回执](input/quotient-and-source-payment/matching-growth-publication-receipt.json)保存原串和实据。原固定正非高斯幅度、WA0全域正时间预算、单一纯幂下全实mesh唯一场和完整OS/Möbius/SCT仍开放。旧状态段保留其历史时刻。
+
 ## 第95批：显式薄截面尺度与四阶热输入
 
 [QTS完整证明](work/quantitative-cross-plane-thin-sections.md)在同一SQ、原Gaussian缺陷趋零且实际谱非单质量的条件下，将COT未指定的慢对角选择改为 \(N_R=\lfloor\log(1/\delta_R)/(136\log7)\rfloor\)、\(\epsilon_R=(\log N_R)^2/N_R\)，保留原cross-source与Gaussian current律的薄且丰富截面正概率，并给逆占据矩的显式必要增长。证明使用已发表NDT定量引理和MPC完整微观线性投影，未取得相反的薄截面上界或单质量排除。
