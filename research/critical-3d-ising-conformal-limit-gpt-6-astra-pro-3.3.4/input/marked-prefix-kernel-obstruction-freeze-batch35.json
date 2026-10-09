@@ -1,0 +1,65 @@
+{
+  "schema": "ising-3.3.4-joint-author-freeze-v1",
+  "status": "FROZEN AUTHOR CANDIDATE; independent nonauthor review pending",
+  "frozen_at_utc": "2026-10-09T07:27:00.455339+00:00",
+  "proof_contributors": [
+    "coordinating root",
+    "audit_scale"
+  ],
+  "main": {
+    "path": "/workspace/scratch/8e5a123ef71e/next-batch-marked-prefix-kernel-obstruction.md",
+    "bytes": 15527,
+    "lf": 154,
+    "cr": 0,
+    "git_blob": "61a1b66cc9d27697a206a0b410f155bedbfa8d6c",
+    "sha256": "c1bde88dae3457f80aa75c020301c5c16fb6ed35e8506f3da631d5262c16e11b"
+  },
+  "source_ledger": {
+    "path": "/workspace/scratch/8e5a123ef71e/next-batch-marked-prefix-kernel-obstruction-sources.json",
+    "bytes": 23077,
+    "lf": 452,
+    "cr": 0,
+    "git_blob": "8db585ba7175e4d4961b364ccdc2ab60f925ddee",
+    "sha256": "75c3436b83d65680c55273d06670034973ee77237052b249b76e30be112ba7ee"
+  },
+  "reading": {
+    "author_main_and_ledger_full_readback": true,
+    "fresh_source_body_lf": 1400,
+    "retained_prior_personal_reading_lf": 185,
+    "canonical_path_blob_bindings": 10,
+    "local_prior_checkpoint": 1,
+    "source_scopes": "Complete PCC main/review; selected LL/F4/dedup bodies; retained prior full LL review. Details in source ledger; no ancestor review vote."
+  },
+  "source_blobs": {
+    "PCC": "47d3e3391efd98f27bcbd541823f19d226fdd17c",
+    "PCC-review": "27515572470a303ad45053b499efe292cbec6ef3",
+    "LL": "38bd2833d7c73464b29fa5d781a334158da68918",
+    "LL-review": "3c003d9d914d22edbe0939009f69a89ed93de372",
+    "F4": "bcbf5e6f78a4c0690b70fbdae0c89cd13d2d329a",
+    "F4-review": "07bd84d90ebf07038b6f313ba83ec99fc6174f55",
+    "NCU": "e5c4b8a0991cc983745c01313228d998f54c84d2",
+    "SRC": "42dd344a39532d1f5cb119144c2668ef9a4df2e4",
+    "LSO": "a1c552c7f098ade4e4c5a774a7b7d4431112d277",
+    "TP-navigation": "6664464961c1a768dc82634ccb0080502720060a",
+    "prior-checkpoint": "c0868fda81fd84447604c8475c7dfedfffb06772"
+  },
+  "self_check": {
+    "scope": "MPK1--11 independently checked by a joint contributor, not independently reviewed. True spin normalization, mark normalizer 1/c, repeated physical g4=1, decay plus full support, domination direction, proper stopped marks, countable TV excess, direct fixed-R critical proof and exceptions reconstructed.",
+    "mandatory_issue_found_by_author": 0,
+    "mathematical_programs": 0
+  },
+  "guards": {
+    "all_source_identities_unchanged": true,
+    "saved_complete_tree_path_bindings_match": true,
+    "prior_checkpoint_unchanged": true,
+    "all_previous_frozen_objects_left_unchanged": true,
+    "new_main_ledger_control_bytes_valid": true,
+    "python_runtime": "uv run --no-project python; metadata only",
+    "repository_edits": 0,
+    "remote_mutations": 0
+  },
+  "review_boundary": "audit_response has not participated in formation and has received only task/topic notice before this freeze; root will assign complete nonauthor review. Neither proof contributor may serve as that review.",
+  "scope_boundary": "Exact obstruction only for the two stated full-spin tilts and all-four-mark-preserving original PCC probabilities at fixed complete Gaussian R; no positive-capture or original-model counterexample; approximate lower bound not uniform in R.",
+  "original_problem": "OPEN",
+  "self_hash_policy": "Nonrecursive; this completed freeze identity is separately reported."
+}

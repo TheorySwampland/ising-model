@@ -805,3 +805,18 @@ Native98a5全文6报告105421B1828LF；response bf47新读336 B15 287LF，保原
 原30冻结件462514B；8账64occ/31blobs、32历史三元组6ref、当前31身份48路径。TH源码结构按原键顺序无损重建、FPW旧prep只保历史两账不回填FWQ。Root核299nested/72path；scale额外来源复算包括两root adoption records故320/73，三件metadata证书单列不加入30/数学票。完整原字节、原null/pending、actor read/role/use都保留。Root完整主审/补记/memo与有界来源字段投影，不冒称新读全部旧源数学。
 
 数学程序、模拟、符号/枚举、旧checker0，本批新Python metadata均uv run --no-project python。Root只读display因late账字段reports触发KeyError与两次截断，均重新完整分块，不当完整读取或修改冻结稿；scale另有只读结构display KeyError依原记录保留。六导航九操作可逆，703旧非导航own叶及全部其他叶保护。整组转录、fresh-parent CAS、研究所有完整raw及独立收据按真实状态另记。原联合题面继续OPEN。
+
+
+## 第三十五自然研究批次（2026-10-09 UTC）
+
+实际接续第34研究b164e266d392246fd218569641383471a3b31665：45完整原文2543563B逐字节／五身份同；独立收据0f69e1252499d10e4ca9a07afd793b5ed85b4745的24852B562LF全raw同。两次CAS无重试，旧未选叶全保。08:15:14只读fresh main0f69/treef4f41f54，10435叶13unit，own749精确等于此前749叶；743非导航旧件中740本地核同3remote-only保留，AGENTS同，未读AGENTS2。
+
+MPK由root提供有界spin似然／真实重复marks反证，scale核原法则发展近似并成稿，response完整146LF非作者PASS。真正M²／M⁴ spin probabilities有界RN；原四物理mark P／proper Q在(0,z,0,z)上RN无界，排保mark共同核，含common stopped prefix；固定R加权TV excess>0，无宏观uniform floor。旧checkpoint12595B仅历史未审comparison，原字节另存，不作MPK证明前提。自旋tilt与原currentμ清楚区分。
+
+RSO由native成211LF稿，scale完整120LF非作者PASS。原两色prefix／实际CP核心上的连接E⇒s≥t^U，配原root pathwise clock得到ζ加权小源占用；A₂空／targetpair在原Z/cov条件下可除ζ付1/η。先行RM-v2 60λ²/c及全实U尾给λ量级exp(−const Lλ)极小源控制，RM δ为本δ两倍；未付一般A₂低ζ、inverse源、原无权BAC或KLtarget/core成本。真有限整数root TV过连接等式，所有目标自身stop/mask/c/V与限序保留，RA同H不变。
+
+Response固定2b63后到报告LG/FUI/BW与ET/RP全文325LF；不采用linked主审。已报告明确raw完整预测器子类得到承认，先行FWQ不被重认领；原确定Gaussian与随机NS/完成measure迁移仍缺。LG λlogR仍有权/折扣，RP另一个根对law不能替原Q。更晚报告和SC下一批候选都不作B35前提。
+
+15原件282477B4417LF＋3sourceprep299828B＋历史12595B=19件594900B。原五账58occ／30blobs、27历史triples／3refs、6原未绑定occ，136完整身份声明／51路径；root仅数学12件121／42。Scale可逆pack原五账逐字节恢复；2b63旁表29／83，本批0f69为29／88，旧POS status-only及checkpointnull不倒填。所有已冻结角色／read／use／pending保持。
+
+Root完整读两主审、全部freeze与角色投影；本批Python只uv、数学/枚举/模拟/旧checker/其他unit写0。初次root数学采用将status-only pin当有ref触发写前KeyError，按真实schema修正后成功，原件不变。一次memo路径漏-memo只读未找到，rg修正；大旧root helper展示截断不计全读，源新字段完整有界核准。B32/B33历史偏离和B34两项显式报告归一化修订仍保原记录。六导航九操作可逆；整组转录后fresh树/全未选保护/CAS/每份whole raw/独立receipt按真实完成顺序办理。原联合题面OPEN。

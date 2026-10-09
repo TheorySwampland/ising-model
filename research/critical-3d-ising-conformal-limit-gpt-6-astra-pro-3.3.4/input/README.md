@@ -1,6 +1,14 @@
 # 输入说明
 
-## 第三十四批远端接续
+## 第三十五批远端接续
+
+[地图](remote-main-intake-batch35.md)固定08:15:14 UTC的0f69e125/treef4f41f54完整树：10435叶，13平等unit，own749。第34研究45完整raw2543563B及收据24852B已精确核同；六导航与已发表版本一致。实际出版父另取fresh，全未选mode/type/blob保护。
+
+[来源主索引](batch35-source.json)保MPK6＋RSO6＋固定0735frontier3共15原件282477B；[额外来源复算](../work/source-accounting-batch35.md)及[可逆JSON](source-accounting-batch35.json)／[freeze](source-accounting-freeze-batch35.json)另3件299828B。五原账58occ／30blobs，27历史triples／3refs，6原未绑定occ；原header／source／key order逐字节恢复，136声明／51实际路径。Root数学12件核121／42，属另一口径。
+
+[旧positive-FK checkpoint](prior-positive-fk-direction-checkpoint-batch35.md)12595B是单独未审comparison复制，不作MPK前提或新审票，且不回写其原未绑定2occ。2b63旧旁表29blobs／83paths与本批0f69的29／88区分。来源角色及null／pending／status-only全部保留。两后到报告325LF不升级linked主审阅读；[采用边界](adoption-scope-batch35.md)保原spin／current实验与所有未付量，SC不作本批前提。
+
+## 第三十四批历史接续
 
 [地图](remote-main-intake-batch34.md)固定bf4742/tree346e31，9753非目录叶、13平等unit、own709；706本地旧件一致，3remote-only保持。第33研究40正文2856014B及独立收据27037B全raw相等；收据在并发B15后的真实父8779上成功发布，不把旧失败候选dbe6当已发表。
 

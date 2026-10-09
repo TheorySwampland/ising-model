@@ -7,7 +7,19 @@
 - [output/status.md](output/status.md)：当前证据、缺口与接续目标。
 - [work/research-log.md](work/research-log.md)：按自然批次记录发现、失败与决策。
 
-## 第三十四批当前入口
+## 第三十五批当前入口
+
+[第35报告](output/batch-35.md)接续已全raw核同的第34研究b164e266（45正文2543563B）及收据0f69e125（24852B）。本批0f69/treef4f41f54完整快照有10435叶／own749，六导航与此前发表版本一致，743旧own非导航保护；真正发表另取fresh父。
+
+[MPK主稿](work/marked-prefix-kernel-obstruction-batch35.md)由root／scale共同贡献，[response完整非作者审查](work/review-marked-prefix-kernel-obstruction-batch35.md)PASS。固定完整Gaussian源的真实M²／M⁴ spin倾斜有界密度，原四物理mark先验在(0,z,0,z)上密度无界，故任何保四标记的原P／proper Q probability record都无共同spin-to-record核，包含common stopped prefix。固定R加权TV excess为正，未证明尺度一致正下界，也不否定原bulk捕获。
+
+[RSO主稿](work/retained-source-root-occupation-batch35.md)由native形成，[scale完整非作者审查](work/review-retained-source-root-occupation-batch35.md)PASS。原两色prefix、实际CP核心内连接E给投影s≥t^U；配原proper Q根矩60λ²/c及全实U尾，得到λ归一、s<exp(−log(1/t)Lλ)的实际连接加权占用界。A₂空／目标pair在原Z／cov guards下给ζ≥η后可去连接权；一般A₂、inverse s、origin权及完整BAC/KL费用仍未付，RA同H条件不丢。
+
+[两份后到报告](work/frontier-fixed-0735-batch35.md)由response在固定2b63全文325LF读取，linked主审不新采用。LG改进原有权／core折扣费用到λlogR；FUI/BW已报告确定Gaussian窗口／强度条件下更多完整raw四阶子类，保先行FWQ归属。ET/RP另用有限图解析及根对后验法则，不免费转成原NS、共同mark核或正bulk试探。
+
+[来源](input/batch35-source.json)、[采用边界](input/adoption-scope-batch35.md)、[远端地图](input/remote-main-intake-batch35.md)、[整组转录检查](work/check-batch35-report-transcription.md)、[manifest](check/batch35-manifest.json)。15原件282477B＋3元数据299828B＋1历史未审checkpoint12595B，共19件594900B；58occ／30source blobs、27历史triples／3refs，6未绑定occ保历史。2b63旁绑定29／83，0f69旁绑定29／88。数学0，新Python只uv。原固定纯幂全mesh同场与全部矩、非Gaussian性、OS聚类／光滑核／完整Möbius-SCT仍OPEN；SC等后继候选不作本批前提。
+
+## 第三十四批历史入口
 
 [完整报告](output/batch-34.md)接续已全raw核同的第33研究c66e916523bddd8c21e84721883055095037d78f与独立收据bf4742c6d7a807d73aaed7d50d36f2e3db1b3a91。40正文2856014B、收据27037B均逐字节／五身份一致；收据并发B15之后按真实父重整，保全部9752旧叶。本批内容基线bf47/tree346e有9753非目录叶、13平等unit、own709；07:33:59后到2b63/tree84d8有10103叶，own与AGENTS不变。实际发表另取fresh父。
 

@@ -1,0 +1,107 @@
+{
+  "schema": "ising334-fixed0735-frontier-freeze-v1",
+  "status": "FROZEN report-level intake; no new linked-proof adoption",
+  "actor": "audit_response",
+  "roles": "Read-only frontier reader; own prior author/reviewer roles retained, no new independent mathematical vote.",
+  "fixed_ref": "2b63a3ed6ada2947a7ee7d42574695effad34a52",
+  "fixed_tree": "84d89f9b36e9ae0ede0fcbf7d26d4c336d692e8d",
+  "fixed_observation_utc": "2026-10-09 07:33:59 UTC",
+  "baseline_ref": "bf4742c6d7a807d73aaed7d50d36f2e3db1b3a91",
+  "objects": [
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/batch34-frontier-response-0735-memo.md",
+      "bytes": 10173,
+      "lf": 70,
+      "cr": 0,
+      "git_blob": "77704eccbb2887dff937fe2d90e0cf2f96ab3028",
+      "sha256": "558e21b228fda77db8203d9ce10e9716e03143329a1bc0f8e8439b4460b521c7"
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/batch34-frontier-response-0735-sources.json",
+      "bytes": 11158,
+      "lf": 266,
+      "cr": 0,
+      "git_blob": "492741cfcd26ab621b38823ea23dcbbcfbd70436",
+      "sha256": "f0ce3e073452841b9a8f427dcc70a35abc2368748f18e54f68977172fc9e8179"
+    }
+  ],
+  "report_caches": [
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/batch34-frontier-response-0735-peer333.md",
+      "bytes": 14057,
+      "lf": 153,
+      "cr": 0,
+      "git_blob": "46ab8c76c09e7d6dcbe9e5d0422510fee41a5192",
+      "sha256": "0951b8a6956652247a86914b2b2767a0ad0f6f8816dca4d3681cd6fc6f9e044c"
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/batch34-frontier-response-0735-peer335.md",
+      "bytes": 16627,
+      "lf": 172,
+      "cr": 0,
+      "git_blob": "158d9a6a78444d13b810c1f66913cec21405f3e3",
+      "sha256": "baff6105d8b6436256520a4ff7a91b843e738798002f427a3e0fb807ca281dc0"
+    }
+  ],
+  "verification": {
+    "recursive_local_identity_claims": 11,
+    "unique_local_identity_paths": 10,
+    "complete_tree_bindings": 2,
+    "selected_report_tree_bindings": 2,
+    "changed_paths": 358,
+    "new_paths": 350,
+    "modified_paths": 8,
+    "deleted_paths": 0,
+    "own709_unchanged": true,
+    "no_later_head": true
+  },
+  "actual_reading": {
+    "fresh_reports": [
+      {
+        "id": "LG/FUI/BW",
+        "ranges": [
+          [
+            1,
+            153
+          ]
+        ]
+      },
+      {
+        "id": "B31 ET/RP",
+        "ranges": [
+          [
+            1,
+            172
+          ]
+        ]
+      }
+    ],
+    "fresh_report_lf": 325,
+    "fresh_report_bytes": 30684,
+    "RSO_context_only": [
+      [
+        1,
+        105
+      ]
+    ],
+    "final_memo_readback_lf": 70,
+    "final_ledger_readback_lf": 266,
+    "linked_main_review_primary_new_reads": 0,
+    "old_reports_identity_only_not_recounted": true
+  },
+  "execution": {
+    "mathematical_programs": 0,
+    "enumerations": 0,
+    "simulations": 0,
+    "old_checkers": 0,
+    "received_helper_execution": 0,
+    "repo_writes": 0,
+    "frozen_original_writes": 0,
+    "primary_retrievals": 0,
+    "later_head_requests": 0,
+    "immutable_blob_reads": 2,
+    "python": "uv run --no-project python metadata only"
+  },
+  "scope": "Report claims only: LG log-cost still weighted/discounted; FUI/BW explicit full-predictor raw-square paid subclasses, not arbitrary adaptive-window UI; ET/RP finite-graph laws do not provide MPK common kernel or native bulk lower bound. Original joint goal remains open.",
+  "unchanged_originals": "All candidate and repository files untouched; new scratch memo, source ledger, exact report caches and this freeze only."
+}

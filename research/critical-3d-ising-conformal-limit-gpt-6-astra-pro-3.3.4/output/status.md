@@ -1,6 +1,8 @@
 # 当前状态
 
-日期：2026-10-09 UTC。当前第三十四自然研究批次：[完整报告](batch-34.md)、[地图](../input/remote-main-intake-batch34.md)。TH原完成目标空洞／非线性端点预测上界与FPW完整预测器截断平方均获完整非作者PASS；raw有限窗口部分明确归先发表FWQ覆盖。新增§173—179。八份报告按实际读取层级更新；原bulk正捕获、逆源时间费用与原非Gaussian共形联合目标继续OPEN。
+日期：2026-10-09 UTC。当前第三十五自然研究批次：[报告](batch-35.md)、[地图](../input/remote-main-intake-batch35.md)。MPK固定R四标记共同核障碍、RSO原两流极小源占用均经完整非作者PASS。新增§180—186，承认后到FUI/BW明确raw子类；原bulk正能量／inverse-source代价与非Gaussian共形联合目标仍OPEN。
+
+第三十四批历史状态（2026-10-09 UTC）：[完整报告](batch-34.md)、[地图](../input/remote-main-intake-batch34.md)。TH原完成目标空洞／非线性端点预测上界与FPW完整预测器截断平方均获完整非作者PASS；raw有限窗口部分明确归先发表FWQ覆盖。新增§173—179。八份报告按实际读取层级更新；原bulk正捕获、逆源时间费用与原非Gaussian共形联合目标继续OPEN。
 
 第三十三批历史状态（2026-10-09 UTC）：[完整报告](batch-33.md)、[远端地图](../input/remote-main-intake-batch33.md)。POS原properQ多项式clock／源幂占据与PD保原记录删除事件均获完整非作者PASS；PDS完成all-real Gaussian种子s≈λ/R³≤C/R与δ−P(Eout)∈[s,2s]。新增§166—172，六份frontier报告按真实层级更新。原逆源联合费、宏观存活目标正概率及原共形联合目标仍OPEN。
 
@@ -2531,3 +2533,32 @@ NLC给真有限等耦合两副本非局部q-only粗化单调性反例，不否�
 ## 179. 接续、来源与未闭合目标
 
 第33研究40份完整raw2856014B、收据27037B均精确核同；收据失败候选后在并发B15真实父重新CAS，旧叶9752全保。本批bf47有9753叶own709，后到2b63有10103叶own同。30原件462514B，8原账64occ/31blob、32历史三元组6ref、当前31身份48路径，额外metadata三件单列。八报告139431B2250LF：fresh2115LF与FWQ retained135LF分开。六导航可逆、703非导航旧own及全部外部叶保持，数学0、新metadata均uv。Root299/72与独立证书含两adoption320/73分口径；原pending/null/角色不回写。原宏观存活删除、逆源/活动bulk预算、固定H交会与固定纯幂全mesh唯一非Gaussian场／全部Schwartz矩／完整OS聚类／光滑核／全部Möbius-SCT仍OPEN。
+
+
+## 180. 已执行第34接续与fresh基线
+
+第34研究b164e266：45完整raw正文2543563B全核同；独立收据0f69e125：24852B562LF全核同。研究父632d3f60、收据父b164，CAS均无重试，未选mode/type/blob全保。B35 fresh0f69/treef4f41f54有10435叶own749；六导航与已发表版本一致，743旧own非导航保持。
+
+## 181. 原四标记已排共同spin-to-record核
+
+MPK固定完整GaussianR，真正alpha=M²μ_spin/V、beta=M⁴μ_spin/(cV²)满足beta≤k_R alpha，k_R=W²/(cV)。原P／proper Q的重复物理atom(0,z,0,z)给Q_U/P_U=1/(cG(0,z)²)无界。故任何保全部初始marks的共同概率核不可能生成原记录，含合法common stopped prefix或初始即停；不必观察完整current边界。
+
+## 182. 固定R误差与允许改实验的界线
+
+d_R=Σ_U(Q_U−k_RP_U)_+>0；TV按sup事件，TV(Qrec,betaK)+k_RTV(Prec,alphaK)≥d_R，无factor2。未得d_R尺度一致下界或δ比例，不否定宏观capture。忘mark、条件化重归一、固定mark另归一、完成有限测度和不同输入法则须另证，不被当作本定理的同一实验。
+
+## 183. 实际两色prefix的连接—小源桥梁
+
+RSO保原proper Q第一色比较、四物理marks、分别两色parity历史、名义NS与每target common stop。原Q完整roots K_a/K_b含重复／singleton；U=|K_a|+|K_b|，Mw双根加权质量，Σprequery w(z)≤Δdeg Mw。实际CP投影A₁⊂K，条件剩余源(A₁△xy,A₂)。ζ=Q(actual B内xy连接|prefix)可预测，未揭示E，非B−e辅助根事件。E⇒s=gB(A₁)≥t^U。
+
+## 184. 原加权占用及明确A₂扇区
+
+对原predictable0≤d=m bF≤1内部非桥代价，EQΣw d ζ1{s<t^n}≤Δdeg EQ[Mw1{U>n}]。A₂空时ζ=G_B/r；A₂=xy时ζ=1。原Z≤M₀／G_H≥ρb0给η=min(1,ρ/(cM₀))，扇区内移除ζ付1/η，targetpair扇区单独无需guards。原μ_cur／target求和保c/V、每target stop／core／mask、w(z)及真实辅助law。
+
+## 185. RM-v2尾的精确门槛与余项
+
+先行原Q EMw²≤60λ²/c和Q(U≥Lλ)≤min(1,(2δ+C L^-1/2)/c)给λ归一极小源s<exp(−log(1/t)Lλ)占用上界。RM的δ_RM=2δ，不能漏factor2。固定M₀ρ，沿实际δ_j→0取limsup再L→∞；不构造collapse族，RA同H不丢。固定source完整整数root数据TV后过连接事件，先prefix/horizon，固定R全Gaussianmarks，后R。一般A₂仍带ζ，inverse-source积分、无权BAC、KL target／core费用未付，未证真实发散。
+
+## 186. 后到报告、来源与原目标
+
+固定2b63两报告30684B325LF只作response报告接入：LG改善仍有权／折扣的原Q费用到λlogR；FUI/BW付确定Gaussian的明确raw四阶子类，FWQ归属维持，不转随机NS/hard。ET/RP的finite图解析／另一rootpair律不付common mark核或RSO inverse。15原件282477B＋3metadata299828B＋历史未审12595B=19件594900B；58occ／30blobs，27历史triples／3refs，6原未绑定occ保持。2b63旁表29／83，0f69为29／88；五账逐字节可逆。数学0，新Python只uv；旧执行偏离／新写前schema错误如实保留。原纯幂全mesh唯一场／全部Schwartz矩／同场非Gaussian性／OS聚类／光滑核／全部Möbius-SCT继续OPEN。

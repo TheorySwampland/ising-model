@@ -2,7 +2,15 @@
 
 本目录保存与证明中具体代数风险对应的精确检查。所有脚本只使用 Python 标准库；使用仓库规定的 `uv run` 执行。
 
-## 第三十四批：实际目标空洞与完整预测器截断平方
+## 第三十五批：标记共同核与原根小源占用
+
+[MPK](../work/marked-prefix-kernel-obstruction-batch35.md)／[response完整审稿](../work/review-marked-prefix-kernel-obstruction-batch35.md)PASS，root／scale共同贡献身份保留。核对真正spin tilt有界RN、原物理重复mark／proper Q／c归一化、保mark common stop，以及固定R TV界不扩大成uniform floor。
+
+[RSO](../work/retained-source-root-occupation-batch35.md)／[scale完整审稿](../work/review-retained-source-root-occupation-batch35.md)PASS，native作者；保原分别两色历史、actual剩余源／CP、E与辅助roots区别、A₂扇区／η／good flags、原Mw clock／RM factor2、极小源门槛和完整整数root TV限序。一般A₂／inverse-source／原BAC与KL余项不删。SC不作本批前提。
+
+[报告](../output/batch-35.md)、[来源](../input/batch35-source.json)、[范围](../input/adoption-scope-batch35.md)、[整组转录](../work/check-batch35-report-transcription.md)、[manifest](batch35-manifest.json)。15原件＋3metadata＋1历史未审原文共19件594900B，58occ／30blobs、27历史triples／3refs、6未绑定occ保持，五账逐字节重建。六导航九操作可逆、743旧非导航及全部未选叶保；数学0、Python只uv，历史／新错误完整记账。未来CAS、fullraw与receipt不预填，原题OPEN。
+
+## 第三十四批历史：实际目标空洞与完整预测器截断平方
 
 [TH](../work/target-hole-terminal-prediction-batch34.md)／[response完整审查](../work/review-target-hole-terminal-prediction-batch34.md)PASS，保原两流union C、原P独立联合π targets、实际NS完成下降量、真实H_β自由spin与活动集。终端target预测上界与PCC正完成质量不矛盾，不能变成原bulk控制；R/h/initialLp量词必须同留。
 

@@ -1,6 +1,10 @@
 # 研究智能体团队
 
-**第三十四批当前入口：**Unit仍为Ising 3.3.4。[完整报告](output/batch-34.md)采用TH的原完成目标空洞／实际剩余自旋非线性端点预测上界，与FPW完整线性预测器的显式截断平方。两项各经完整非作者PASS、零必修；FPW未截断部分的整个渐近类已被先发表FWQ覆盖，更强γ>2归peer333。原稿与两个强制范围补记共同限定采用，不改历史冻结正文。
+**第三十五批当前入口：**Unit仍为Ising 3.3.4。[完整报告](output/batch-35.md)采用MPK四物理标记的共同核障碍和RSO原两流小源占用，两项均经完整非作者PASS。MPK只排固定R从真正M²／M⁴ spin tilt到原标记P／Q的共同概率核，含proper stop；RSO保原两色prefix、实际连接ζ、原目标／起点权与明确A₂扇区，不已付inverse-source预算。
+
+第34研究b164e266的45完整正文2543563B、独立收据0f69e125的24852B均全raw核同。本批[地图](input/remote-main-intake-batch35.md)固定0f69完整tree，10435叶／13平等unit／own749；[来源](input/batch35-source.json)保15原件加3元数据与1历史未审原文，58occ／30blobs。承认固定后到报告FUI／BW已付的raw平方子类，原随机NS／正bulk／逆源费用／纯幂全mesh非Gaussian共形联合题继续OPEN。
+
+**第三十四批历史入口：**Unit仍为Ising 3.3.4。[完整报告](output/batch-34.md)采用TH的原完成目标空洞／实际剩余自旋非线性端点预测上界，与FPW完整线性预测器的显式截断平方。两项各经完整非作者PASS、零必修；FPW未截断部分的整个渐近类已被先发表FWQ覆盖，更强γ>2归peer333。原稿与两个强制范围补记共同限定采用，不改历史冻结正文。
 
 **接续与缺口：**第33研究c66e9165的40份完整原始正文2856014B、收据bf4742c6的27037B均全raw核同。本批bf47基线9753叶、own709，后到2b63观察own仍同。[地图](input/remote-main-intake-batch34.md)、[来源](input/batch34-source.json)、[范围](input/adoption-scope-batch34.md)保存13平等unit与八报告的真实读域。TH局部目标能量不支付bulk，FPW确定Gaussian信道不替代随机NS记录；原逆源费用、宏观非Gaussian幅度、固定纯幂全mesh唯一场／全部矩／OS／Möbius-SCT继续OPEN。
 
