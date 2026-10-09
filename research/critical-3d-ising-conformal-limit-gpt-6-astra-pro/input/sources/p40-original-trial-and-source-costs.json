@@ -1,0 +1,366 @@
+{
+  "unit": "Ising 3.3.1",
+  "batch": "P40",
+  "date_utc": "2026-10-09",
+  "readonly_baseline": "7e6c69c879c6cf048e31eec68dd1c499d5bdc9c4",
+  "tree": "0f520b94ad48dd22af5a2748832fc0ab6e54d806",
+  "own_tree": "474d519ca93e896282d3d51a269aefc7bb612e36",
+  "preintegration_remote_check": {
+    "head": "0c683707cc4ddedc252f4b73759ff85fe62d47ea",
+    "tree": "342757e594dde964e718c40c7554448fdde22eb5",
+    "own_tree": "474d519ca93e896282d3d51a269aefc7bb612e36",
+    "previous_own_receipt": "e7df5b313cedea40b88b5ac5bb30072cbbf20b1d",
+    "canonical_files": 1329,
+    "peer_leaf_changes_since_previous_receipt": 127,
+    "readonly_checked_at_utc": "2026-10-09 05:19:56 UTC",
+    "own_unchanged": true,
+    "full_remote_tree_not_truncated": true,
+    "prior_readonly_checks": [
+      {
+        "head": "f9c68afedf7071bc7c718cbdfdea2b9ce52cad5d",
+        "tree": "c98c709abaf382b77f0947838db821a25728b1bd",
+        "own_tree": "474d519ca93e896282d3d51a269aefc7bb612e36",
+        "previous_own_receipt": "e7df5b313cedea40b88b5ac5bb30072cbbf20b1d",
+        "canonical_files": 1329,
+        "peer_leaf_changes_since_previous_receipt": 93,
+        "readonly_checked_at_utc": "2026-10-09 05:13:51 UTC",
+        "own_unchanged": true,
+        "full_remote_tree_not_truncated": true
+      }
+    ]
+  },
+  "previous_own_receipt": "e7df5b313cedea40b88b5ac5bb30072cbbf20b1d",
+  "own_canonical_files_verified_before_edit": 1329,
+  "proof_sources": {
+    "OT": "input/sources/ns-completed-label-odd-trial.json",
+    "ST": "input/sources/ns-sliced-active-ray-cost.json",
+    "SG": "input/sources/ns-source-hit-genealogy-and-prefix-cost.json"
+  },
+  "proof_identities": {
+    "OT": {
+      "path": "work/ns-completed-label-odd-trial.md",
+      "bytes": 12147,
+      "LF": 154,
+      "sha256": "190e7449b508b6af70329397a0f9f8b49c41c9158db08ec9a51792bb17ae867d",
+      "git_blob": "837f4845787215ccf215f75197dcba62cf430355"
+    },
+    "ST": {
+      "path": "work/ns-sliced-active-ray-cost.md",
+      "bytes": 14376,
+      "LF": 251,
+      "sha256": "1aa3a611379a2e4d3c5e2a5ebd479e657da8017ab47c79b506bccdfb35b4e9b0",
+      "git_blob": "b15119d78cae0bbdbe9e83a4c6b9d266a834f306"
+    },
+    "SG": {
+      "path": "work/ns-source-hit-genealogy-and-prefix-cost.md",
+      "bytes": 23624,
+      "LF": 326,
+      "sha256": "0ff716549343c585956bed5b0035483c454b472e42e08cda125fee1a51adf7d1",
+      "git_blob": "590a3900de59e1e2682b98e6918afaaf5648c1ff"
+    }
+  },
+  "complete_independent_review": {
+    "path": "work/review-p40-original-trial-and-source-costs.md",
+    "bytes": 30753,
+    "LF": 200,
+    "sha256": "86668a463f611b7ff673547bf1823a76df0d1410fc0dd5e35bafef928f72d001",
+    "git_blob": "b3299a9dcd0beb3d72abb0cb6234b8e9eb8892f3"
+  },
+  "review_record": {
+    "path": "input/peer-audits/p40-proof-review.json",
+    "bytes": 43288,
+    "LF": 1040,
+    "sha256": "c63beab32a0182fb83db2a8c662d3ea24cf688e14263f5bfe2487db644a5bb6d",
+    "git_blob": "b9018f67e07c7ded017d74ffbe1a477248eae22f"
+  },
+  "roles": {
+    "authors": "OT: /root/p26_allocation, already exactly archived in P39; ST: /root/p39_fixed_window; SG: /root/p39_vacuum_window. Root posed the concrete original-cost tasks and remains on the author side. No unpublished retired-session result is presumed.",
+    "independent_reviewer": "/root/p38_nonauthor_review",
+    "complete_new_review_scope": "OT1-16 and ledger154/175 LF; ST1-20 and ledger251/192 LF; SG1-25 and ledger326/340 LF, all freshly fully read and analytically reviewed. Only bounded stated claims pass; all actual payment targets remain unpaid.",
+    "root_actual_reading": {
+      "unit": "Ising 3.3.1",
+      "batch": "P40",
+      "root_is_author_not_independent_vote": true,
+      "root_reading": {
+        "OT": {
+          "proof_LF": [
+            [
+              1,
+              154
+            ]
+          ],
+          "ledger_LF": [
+            [
+              1,
+              175
+            ]
+          ],
+          "scope": "Full root author-side reading in P39 and again P40; exact P39 unadopted archive preserved."
+        },
+        "ST": {
+          "proof_LF": [
+            [
+              1,
+              251
+            ]
+          ],
+          "ledger_LF": [
+            [
+              1,
+              192
+            ]
+          ],
+          "scope": "Full root author-side reading before integration."
+        },
+        "SG": {
+          "proof_LF": [
+            [
+              1,
+              326
+            ]
+          ],
+          "ledger_LF": [
+            [
+              1,
+              340
+            ]
+          ],
+          "scope": "Full root author-side reading before integration; reconstructed original prefix annealing, root-flow distinction, retained normalizers and conditional late mask."
+        },
+        "review": {
+          "complete": true,
+          "proof_LF": [
+            [
+              1,
+              200
+            ]
+          ],
+          "ledger_LF": [
+            [
+              1,
+              1040
+            ]
+          ],
+          "manuscript_identity": {
+            "bytes": 30753,
+            "LF": 200,
+            "sha256": "86668a463f611b7ff673547bf1823a76df0d1410fc0dd5e35bafef928f72d001",
+            "git_blob": "b3299a9dcd0beb3d72abb0cb6234b8e9eb8892f3"
+          },
+          "ledger_identity": {
+            "bytes": 43288,
+            "LF": 1040,
+            "sha256": "c63beab32a0182fb83db2a8c662d3ea24cf688e14263f5bfe2487db644a5bb6d",
+            "git_blob": "b9018f67e07c7ded017d74ffbe1a477248eae22f"
+          },
+          "reading_outputs_untruncated": true,
+          "scope": "Full new review manuscript and full ledger personally read by root. Final MD identity exactly matches the previously read 200-LF body. Root remains author side, not an independent vote."
+        },
+        "peer_DRC": {
+          "scope": "P39 root full intake and embedded DRC read, immutable text/blob matched at 9d7a97e419f894315d7f5bdb63cc441cda47dfc8; exact evidence retained in P39 source master and p39-root-read-record. Finite-calculation motivation is credited; peer critical and payment ancestry are not adopted.",
+          "new_P40_whole_peer_audit": false
+        },
+        "primary": {
+          "scope": "No fresh whole primary proof reading in P40 by root. P39 exact FW and posted Panis qualification, including checked finite C_M correction, are retained for SG23–24 only. Reviewer actual fresh and reused primary scopes are separately recorded."
+        }
+      },
+      "checked_at_utc": "2026-10-09T05:19:46.216683+00:00"
+    },
+    "review_scope_record": "input/peer-audits/p40-proof-review.json",
+    "author_stage_history": "Exact OT earlier UNADOPTED stage and every frozen pending author-stage wording are retained. This separate new review adopts only their bounded formulas. The p39 stem of the SG scratch file does not change its P40 role.",
+    "source_credit": "Original current allocation, GKS, Ising covariance positivity, ADC lattice inequalities, own OC/SP/ID/FD/IH/KS/CR/IM/SD/HC and exact P39 FW keep their source attributions. No literature-wide novelty claim.",
+    "critical_and_primary_boundary": "Fixed-source/deletion critical current input is inherited through freshly read KS, not recursively re-proved primary ancestry. ADC Proposition5.1 fresh reviewer ranges contain the original-lattice MMS and monotonicity used in ST; no need for a fresh appendix proof. Panis enters only via exact FW in SG23-24, retaining posted-v2 status and the checked fixed C_M correction, no quantitative growing-window rate or recursive whole-paper PASS."
+  },
+  "source_reading": [
+    {
+      "label": "OC",
+      "path": "work/ns-original-completion-energy-audit.md",
+      "bytes": 16855,
+      "LF": 245,
+      "sha256": "e365c67dcc2ae7a7300d78b09122a8e4a8ffd68db2948c72299356fda8bf4a2e",
+      "git_blob": "79f2f14400cfec18b23600f6f494dfbbf6b2b015",
+      "commit": "e7df5b313cedea40b88b5ac5bb30072cbbf20b1d",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/e7df5b313cedea40b88b5ac5bb30072cbbf20b1d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-original-completion-energy-audit.md",
+      "reading_scope_record": "input/peer-audits/p40-proof-review.json",
+      "scope_note": "Identity pin is not a whole-file reading claim. Fresh, reused and partial author/reviewer scopes are explicitly retained in the frozen ledgers and full review."
+    },
+    {
+      "label": "SP",
+      "path": "work/single-stop-prediction-budget.md",
+      "bytes": 19713,
+      "LF": 278,
+      "sha256": "b9022b9495f303ae29723f05b786a289a2e71f83c9c8601c136f0eef0bc9c0d9",
+      "git_blob": "53f06f1a5b5438ac2f6aaa1c2048e9e0642ecbb5",
+      "commit": "e7df5b313cedea40b88b5ac5bb30072cbbf20b1d",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/e7df5b313cedea40b88b5ac5bb30072cbbf20b1d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/single-stop-prediction-budget.md",
+      "reading_scope_record": "input/peer-audits/p40-proof-review.json",
+      "scope_note": "Identity pin is not a whole-file reading claim. Fresh, reused and partial author/reviewer scopes are explicitly retained in the frozen ledgers and full review."
+    },
+    {
+      "label": "ID",
+      "path": "work/ns-initial-source-disagreement.md",
+      "bytes": 18033,
+      "LF": 302,
+      "sha256": "0da6c83861c89458c8f50dc79cb8db7f0f578eb612495b5d2da06a6158cd92e1",
+      "git_blob": "83f7f9ec5c4d028ee06396e45ce5e07b7f630f88",
+      "commit": "e7df5b313cedea40b88b5ac5bb30072cbbf20b1d",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/e7df5b313cedea40b88b5ac5bb30072cbbf20b1d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-initial-source-disagreement.md",
+      "reading_scope_record": "input/peer-audits/p40-proof-review.json",
+      "scope_note": "Identity pin is not a whole-file reading claim. Fresh, reused and partial author/reviewer scopes are explicitly retained in the frozen ledgers and full review."
+    },
+    {
+      "label": "FD",
+      "path": "work/ns-common-prefix-source-disagreement.md",
+      "bytes": 21911,
+      "LF": 333,
+      "sha256": "13ded3d6fbaca035766c2a851257122d5b02a95e42c60407fe79a427639ed28a",
+      "git_blob": "67162bafa166810951aa1843934fef8871031039",
+      "commit": "e7df5b313cedea40b88b5ac5bb30072cbbf20b1d",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/e7df5b313cedea40b88b5ac5bb30072cbbf20b1d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-common-prefix-source-disagreement.md",
+      "reading_scope_record": "input/peer-audits/p40-proof-review.json",
+      "scope_note": "Identity pin is not a whole-file reading claim. Fresh, reused and partial author/reviewer scopes are explicitly retained in the frozen ledgers and full review."
+    },
+    {
+      "label": "IH",
+      "path": "work/ns-predictable-prefix-information.md",
+      "bytes": 26198,
+      "LF": 420,
+      "sha256": "dfc1b428c981d08ccbaad729e89b4584d65df1e51383f74f860dca982fe11a19",
+      "git_blob": "20a46f1520944cf769ff1b7f05be05c2660df841",
+      "commit": "e7df5b313cedea40b88b5ac5bb30072cbbf20b1d",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/e7df5b313cedea40b88b5ac5bb30072cbbf20b1d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-predictable-prefix-information.md",
+      "reading_scope_record": "input/peer-audits/p40-proof-review.json",
+      "scope_note": "Identity pin is not a whole-file reading claim. Fresh, reused and partial author/reviewer scopes are explicitly retained in the frozen ledgers and full review."
+    },
+    {
+      "label": "KS",
+      "path": "work/killed-source-critical-passage.md",
+      "bytes": 17637,
+      "LF": 146,
+      "sha256": "02442e4616a29df4418a4bb0e3f8c465c247ae44a659abf51932d4240da0e6eb",
+      "git_blob": "4a6364627a0be2342d4c55373f211c8c0470926e",
+      "commit": "e7df5b313cedea40b88b5ac5bb30072cbbf20b1d",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/e7df5b313cedea40b88b5ac5bb30072cbbf20b1d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md",
+      "reading_scope_record": "input/peer-audits/p40-proof-review.json",
+      "scope_note": "Identity pin is not a whole-file reading claim. Fresh, reused and partial author/reviewer scopes are explicitly retained in the frozen ledgers and full review."
+    },
+    {
+      "label": "CR",
+      "path": "work/ns-likelihood-crossing-information.md",
+      "bytes": 24158,
+      "LF": 323,
+      "sha256": "44600a8e3c4ad24a9244f6006e6d233cbbbfd5aad317dfb9e3053f2b4d1486d8",
+      "git_blob": "1d0474096ce27079b33dad2f3cb36385c39ef168",
+      "commit": "e7df5b313cedea40b88b5ac5bb30072cbbf20b1d",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/e7df5b313cedea40b88b5ac5bb30072cbbf20b1d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-likelihood-crossing-information.md",
+      "reading_scope_record": "input/peer-audits/p40-proof-review.json",
+      "scope_note": "Identity pin is not a whole-file reading claim. Fresh, reused and partial author/reviewer scopes are explicitly retained in the frozen ledgers and full review."
+    },
+    {
+      "label": "IM",
+      "path": "work/initial-gaussian-source-response.md",
+      "bytes": 20775,
+      "LF": 303,
+      "sha256": "64d693ccc44777172d3e1449c64e7a8e40a3f5ad7730210f38c0495f3666316c",
+      "git_blob": "dcce50b03e3d44554820b73cd6cbe53f2b8e82dd",
+      "commit": "e7df5b313cedea40b88b5ac5bb30072cbbf20b1d",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/e7df5b313cedea40b88b5ac5bb30072cbbf20b1d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/initial-gaussian-source-response.md",
+      "reading_scope_record": "input/peer-audits/p40-proof-review.json",
+      "scope_note": "Identity pin is not a whole-file reading claim. Fresh, reused and partial author/reviewer scopes are explicitly retained in the frozen ledgers and full review."
+    },
+    {
+      "label": "SD",
+      "path": "work/ns-source-determinant-retention.md",
+      "bytes": 19760,
+      "LF": 316,
+      "sha256": "9a73c6def4c45762af5547ca90b7f61d107bad0f8a096b8f73f509970270c6ff",
+      "git_blob": "4248598c0ce3b894f7a76a7e7ed284d4680b6de5",
+      "commit": "e7df5b313cedea40b88b5ac5bb30072cbbf20b1d",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/e7df5b313cedea40b88b5ac5bb30072cbbf20b1d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-source-determinant-retention.md",
+      "reading_scope_record": "input/peer-audits/p40-proof-review.json",
+      "scope_note": "Identity pin is not a whole-file reading claim. Fresh, reused and partial author/reviewer scopes are explicitly retained in the frozen ledgers and full review."
+    },
+    {
+      "label": "HC",
+      "path": "work/ns-high-covariance-target-information.md",
+      "bytes": 24736,
+      "LF": 318,
+      "sha256": "2b9418ad9a321ed1e0336aa6ecf1652de9898a8faba852a011a17874ec537e8b",
+      "git_blob": "51892ecb052aeeb4425f578de005673434b52054",
+      "commit": "e7df5b313cedea40b88b5ac5bb30072cbbf20b1d",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/e7df5b313cedea40b88b5ac5bb30072cbbf20b1d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-high-covariance-target-information.md",
+      "reading_scope_record": "input/peer-audits/p40-proof-review.json",
+      "scope_note": "Identity pin is not a whole-file reading claim. Fresh, reused and partial author/reviewer scopes are explicitly retained in the frozen ledgers and full review."
+    },
+    {
+      "label": "FW-v2",
+      "path": "work/ns-fixed-horizon-source-disagreement.md",
+      "bytes": 31347,
+      "LF": 366,
+      "sha256": "253a31f8ca67c97b133b860354368e5b8ade473d269b1067cf442b3590bb2d8c",
+      "git_blob": "2f3fb34573774fcd2ba2656b312c946bdf6c307c",
+      "commit": "e7df5b313cedea40b88b5ac5bb30072cbbf20b1d",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/e7df5b313cedea40b88b5ac5bb30072cbbf20b1d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-fixed-horizon-source-disagreement.md",
+      "reading_scope_record": "input/peer-audits/p40-proof-review.json",
+      "scope_note": "Identity pin is not a whole-file reading claim. Fresh, reused and partial author/reviewer scopes are explicitly retained in the frozen ledgers and full review."
+    },
+    {
+      "label": "P39-review",
+      "path": "work/review-p39-fixed-window-disagreement.md",
+      "bytes": 24107,
+      "LF": 183,
+      "sha256": "5fbf982e0d9cc56d1481427a8c35639c374aa9cb13dc2abb343f3fe5afa389a3",
+      "git_blob": "08948a315567c4e818008316ed02f784570cfc5f",
+      "commit": "e7df5b313cedea40b88b5ac5bb30072cbbf20b1d",
+      "scope_note": "Exact previous own evidence and archived stages; no generic old vote substitutes for the new P40 analytic review."
+    },
+    {
+      "label": "P39-review-ledger",
+      "path": "input/peer-audits/p39-proof-review.json",
+      "bytes": 30130,
+      "LF": 735,
+      "sha256": "d2814d43977a760428bbb299353602932e49e856121097b87355b655e696a2e9",
+      "git_blob": "20209d35d16878276b30a80e55e79cb344f5bd8c",
+      "commit": "e7df5b313cedea40b88b5ac5bb30072cbbf20b1d",
+      "scope_note": "Exact previous own evidence and archived stages; no generic old vote substitutes for the new P40 analytic review."
+    },
+    {
+      "label": "P39-source-archive",
+      "path": "input/sources/p39-fixed-window-disagreement.json",
+      "bytes": 121186,
+      "LF": 751,
+      "sha256": "a2f8a5a32d8d18bd8d139ef043dcc858e2a20b80f7c6b435f4ff8ab65e0e7632",
+      "git_blob": "2f6d4fdb7a9940fb14ac52edbc7e4341ff67dab8",
+      "commit": "e7df5b313cedea40b88b5ac5bb30072cbbf20b1d",
+      "scope_note": "Exact previous own evidence and archived stages; no generic old vote substitutes for the new P40 analytic review."
+    }
+  ],
+  "peer_credit": {
+    "unit": "Ising 3.3.4",
+    "commit": "9d7a97e419f894315d7f5bdb63cc441cda47dfc8",
+    "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/double-root-source-hit-payment-batch29.md",
+    "identity": {
+      "bytes": 24945,
+      "LF": 301,
+      "sha256": "67684253f573babb6315969ecce8a8c1e50b1d43d2a9414447c716937eb57779",
+      "git_blob": "3e6d35c08f430da7f0ed970d241b08812f3c5b3d"
+    },
+    "archive_path": "input/sources/p39-fixed-window-disagreement.json",
+    "archive_record": "historical_author_attempts.records.p39-current-peer-frontier-intake.json",
+    "contribution": "Finite double-root source-hit split motivated SG; SG reconstructs the whole-H identity from own SD and constructs its fixed-prefix critical auxiliary law from own KS. Prior credit retained.",
+    "root_and_author_reading": "Root and SG author read complete DRC at the pinned version in the preceding bounded P39 intake; root immutable text/blob match is archived. Not a new whole-peer review.",
+    "independent_reviewer_scope": "P40 reviewer did not read or adopt peer DRC or its critical/RA/BT/TC/HSA/payment chain; the reviewer checked the complete own SG reconstruction.",
+    "peer_theorem_adopted": false,
+    "all_units_equal_evidentiary_status": true
+  },
+  "adoption_stage_history": "OT is newly adopted only at its bounded scope after a complete independent P40 review. P39 archive remains unchanged. ST/SG frozen author-stage text and SG scratch stem remain unchanged.",
+  "reassessment": "Direct original-law computations give a legal finite trial and a genuine covariance upper envelope, plus an exact original-prefix source-hit comparison. The ray envelope loses the response scale; actual annealing removes one inverse-source factor but leaves another, and source-charged queries force the two-hit case whenever exterior weight is nonzero. None pays a uniform actual mean. Continue the same route through a concrete actual full-active-pool response calculation or by putting the original remaining flow into the last annealed source quotient, with all weights and signed/absolute operations explicit; no new early-query catalogue.",
+  "challenger": "Unchanged fixed-L original unconditioned plane q, unnormalized dense submeasure, within-bin fine-count KL including overflow, outer-volume then R then L. No new challenger result.",
+  "original_obligations": {
+    "O1": "open",
+    "O2": "open",
+    "O3": "open",
+    "O4": "open",
+    "O5": "open"
+  }
+}
