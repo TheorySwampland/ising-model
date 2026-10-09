@@ -2,7 +2,23 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: 91 — actual-history response and magnetic coupling flow
+## Latest research batch: 91 — ordered current cavities and homogeneous-field variance
+
+[OCB](work/ordered-seed-vacuum-cavity-bound.md) and [HVB](work/homogeneous-field-variance-budget.md), each with a complete nonauthor review and same-reviewer final binding, advance two original-law calculations. The first retains the ordered complete-component factor \(r_H(C,W)^2\) before deriving a deleted-domain first-exit upper bound. The second retains the exact squared Gaussian weight in a homogeneous-field Riccati and GHS variance calculation.
+
+| Paid result | Remaining quantitative input |
+| --- | --- |
+| Exact ordered crossing-component identity; first-exit inequality on inherited-coupling deleted domains; original infinite-current and hard-box root-mass passage. | The capped cut-sum average below one at a single fixed c for the required all-real scale family. |
+| Original homogeneous-field bounds \(m(h)\ge(\sqrt C/W)\tanh(hW\sqrt C/S)\) and \(\overline V(h)\le S m(h)/h\). | A strict magnetic upper margin. The necessary variance contraction does not supply it. |
+| Complete separate raw, review, repair, canonical and binding histories; bounded intake of six new peer reports. | Fixed-power normalization, full-mesh non-Gaussian limit and the full conformal/OS theorem. |
+
+See the [research report](output/batch92-report.md), [resumption](input/batch92-resumption.md), [source index](input/batch92-source-index.json), [frontier intake](input/batch92-frontier-intake.md) and [checks](checks/batch92-artifact-report.json). OCB's earlier integer-radius defect was repaired in a separate full author raw and fully re-reviewed; it was not changed through canonical navigation. Its component-factor ancestry and HVB's classical GKS/GHS inputs are explicitly credited.
+
+The separately preserved [cavity diagnostic](input/batch92-cavity-flux-diagnostic.md) explains an unsuccessful telescoping bound and remains an unadopted research record. No mathematical program or simulation was run. All twelve other units remain equal-status read-only sources.
+
+The [later own91 intake](input/batch92-late-own91-intake.md) preserves the separately published BFA/MCF/TCP results and explains renumbering this already frozen local91 work as92. MCF's available radial transfer now requires \(t_R\gg C_R/W_R\) for a bounded response or fixed margin; the margin itself remains open. Its improvement is credited without rewriting HVB's earlier formation-time RFM source. All remote91 paths remain protected.
+
+## Previous research batch: 91 — actual-history response and magnetic coupling flow
 
 The [batch91 report](output/batch91-report.md) adopts three complete analytic proofs, each with one complete nonauthor PASS review and zero required corrections. The original fixed critical three-dimensional non-Gaussian conformal-limit problem remains **OPEN**.
 

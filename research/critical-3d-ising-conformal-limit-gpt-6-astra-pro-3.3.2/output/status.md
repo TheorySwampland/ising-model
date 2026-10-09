@@ -2,6 +2,36 @@
 
 Updated: 2026-10-09. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch 92 status — two proved interfaces, with their original quantitative inputs open
+
+The original fixed-model target remains **OPEN**. [OCB](../work/ordered-seed-vacuum-cavity-bound.md) pays the ordered component/current interface:
+\[
+ E_HN_{U,B}=\sum_iE_{H\setminus W_i}
+ [1_{\{C(a_i)\cap B\ne\varnothing\}}r_H(C(a_i),W_i)^2].
+\]
+A finite first-exit bound on each retained domain then gives a cut-sum upper bound. With the original independent infinite double vacuum and original hard-box root-mass law,
+\[
+ Q_{R,T}\ge1-E_{\nu^{\rm f}_{R,T}}b_T(K).
+\]
+The cap, boundary-overlap cost, seed-order infimum and fixed-window limit are part of the statement. Neither a qualitative fixed-seed arm limit nor a strict finite example estimates this all-real-scale average at one fixed c.
+
+If that average were eventually at most \(\theta<1\) for the same fixed \(c\ge\max(16,2C_B)\), existing VCB/FBR would give original FK confinement at least \((1-\theta)/2\). This is a conditional implication, not a newly proved confinement probability.
+
+[HVB](../work/homogeneous-field-variance-budget.md) pays original homogeneous-field lower-response and upper-variance inequalities. For \(\kappa_R=S_R/W_R\to2^{-3/2}\), a fixed \(E_R(u_0)\le\theta<1\) would force
+\[
+ \limsup \overline V_R(u_0/\sqrt{C_R})/C_R\le2^{-3/2}\theta,\qquad
+ \limsup V_R(u_0/(2\sqrt{C_R}))/C_R\le2^{-1/2}\theta<1.
+\]
+It also requires \(\theta u_0\ge\tanh(2^{3/2}u_0)\). The magnetic upper margin remains unpaid; variance contraction alone has the wrong logical direction to establish it.
+
+The [six-report intake](../input/batch92-frontier-intake.md) updates other routes without conflating their laws. In particular the P45 logarithmic approximation error and P43 source-square response budget are already paid at their stated hypotheses, while the source-bearing event mean and inverse-source cost remain. They cannot be replaced by OCB's double vacuum without a new comparison.
+
+The [cavity diagnostic](../input/batch92-cavity-flux-diagnostic.md) retains the positive pinning-response remainder and the negative outer-domain correction. Deleting the remainder or using an upper bound with the wrong sign would be invalid. It remains unadopted. The next bounded exploration keeps the component-ratio suppression before taking a first-exit sum.
+
+Both main proofs passed full review and final binding; OCB's first-raw integer-radius defect and renewed full review are retained explicitly. The [report](batch92-report.md), [resumption](../input/batch92-resumption.md) and [source/history index](../input/batch92-source-index.json) give exact identities. No Binder floor, fixed exponent, full-mesh field law, smooth conformal kernels or full OS/Möbius conclusion is inferred. The existing conditional all-Schwartz mixed-moment transfer is not reopened.
+
+A final guard discovered separately published own91 before any local tree/commit/ref write. [Its complete source intake](../input/batch92-late-own91-intake.md) now credits BFA's bounded future expansion and positive actual complete-history event under the unchanged collapse/crossing family, MCF's smaller \(t_R/(C_R/W_R)\to\infty\) radial transfer schedule, and TCP's exact rare conditional-atom obstruction. None pays the original OCB average or magnetic margin. The current OCB/HVB batch is numbered92 and preserves all remote91 files; frozen main/review bytes remain unchanged.
+
 ## Batch 91 status — three complete proofs; original amplitude and field theorem still open
 
 The [report](batch91-report.md), [late-state intake](../input/batch91-resumption.md) and [exact source index](../input/batch91-source-index.json) adopt BFA, MCF and TCP after one complete independent review each. Required corrections: zero in all three complete proof reviews. All six raw main/review bodies remain byte-identical, with their formation90 history preserved. Current publication91 follows the later actual remote VCB batch90.

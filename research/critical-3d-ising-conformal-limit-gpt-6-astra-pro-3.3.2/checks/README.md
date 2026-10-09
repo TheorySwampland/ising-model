@@ -1,5 +1,21 @@
 # Reproducible finite mathematical checks
 
+## Batch 92 verification boundary
+
+The [OCB review](../work/review-ordered-seed-vacuum-cavity-bound.md) covers its entire revised 321-LF raw, all 24 displayed formulas, the unequal-domain switch, cut-first backbone, actual complete-component count, fixed-window limit, root-mass denominator and all-real fixed-c condition. The first full review found one required integer-radius scope repair. The complete old raw and defect review are preserved; the author produced a separate full revised raw with an exact six-line map, then the same reviewer repeated the complete review. Current PASS has zero further required corrections.
+
+The [HVB review](../work/review-homogeneous-field-variance-budget.md) covers its entire 256-LF raw, all 26 displays, finite periodization of the complete Gaussian, the Riccati integrating factor, repeated-index GHS, fixed-R/field dominated thermodynamic passage, exact Gaussian constants, original magnetic comparator and every source boundary. It required no mathematical, normalization, attribution or scope repair.
+
+Each complete nonauthor reviewer then fetched the actual raw, complete review prefix, canonical and whole reversible map, read both final objects completely and checked both whole restoration directions. The entire separately actual prefix is preserved in each final review. Canonical changes append history/navigation only at raw LF3 and the final LF. Text hashes, maps and display checks identify the proof text; they are not independent mathematical review votes.
+
+OCB author: batch85_global_frontier; complete reviewer: batch85_energy_bridge. HVB author: batch85_energy_bridge; complete reviewer: batch85_current_core. Root's source/scope checks and coordination are disclosed and are not extra independent votes. The earlier synopsis check and bounded cavity diagnostic are not complete OCB reviews.
+
+The [source index](../input/batch92-source-index.json) preserves full current raws/prefixes/maps, OCB's complete prior defect review and mathematical repair map, and the exact full [author history](../input/batch92-ocb-author-history.json). Full independent backups, UTF-8, zero CR, terminal LF, byte/LF counts, SHA256 and Git identities precede each unique create; actual whole-body readbacks follow. The bounded [diagnostic](../input/batch92-cavity-flux-diagnostic.md) has no separate complete adoption review.
+
+No simulation, numerical fit, symbolic or formal proof checker, current/spin enumeration or inherited mathematical program rerun was used. Reading another unit's report of a computation is not execution or complete program review here. The full latest-parent guard, preservation of undeclared leaves and nonforce expected-parent update remain required; actual publication and subsequent handoff are certified separately only after their completed reads.
+
+The original local91 candidate was fully saved/read back, but the latest-parent guard found new own-unit91 paths before any tree/commit/ref attempt. [The reconciliation](../input/batch92-late-own91-intake.md) records complete later-source intake and renumbering as92. [The exact local91 source index](../input/batch92-unpublished-local91-source-index.json), complete original root-authored prose and overview restoration from the published7ca baseline are retained. Existing remote91 six main/review bodies stay unchanged; current intake adds no independent votes.
+
 ## Batch 90 verification boundary
 
 [VCB's complete nonauthor review](../work/review-vacuum-set-connection-completion-bound.md) covers the full 378-LF author raw: the vacuum normalizations, complete touched-component expansion, GKS derivative, internal endpoint-edge completion, direct-edge and endpoint-overlap cases, finite-coordinate infinite-volume passage, original root-mass denominators and the exact conditional quantile constants.
