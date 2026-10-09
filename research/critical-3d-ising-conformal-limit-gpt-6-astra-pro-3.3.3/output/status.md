@@ -2,6 +2,14 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
+## CP/KR/CO 接续：核心补偿与完整内部占据
+
+[CP](../work/target-core-partition-and-reciprocal-history.md)和[完整审稿](../work/review-target-core-partition-and-reciprocal-history.md)构造一致嵌套目标核心的原 P/Q 源倒数超鞅，保留 common erasure killing，并支付原 \(E_Q\sum s_B^2d\le l/c\)。[KR](../work/fk-domination-of-compensated-native-occupation.md)和[完整审稿](../work/review-fk-domination-of-compensated-native-occupation.md)以真正第二真空流和奇桥 killing 接到物理 FK，给全局补偿占据 \(E_Q\sum K'w(z)\le2\Delta W\) 及 \(\sqrt V\) 时钟尾。
+
+[CO](../work/certified-core-reference-occupation.md)和[完整审稿](../work/review-certified-core-reference-occupation.md)只在历史内部正边认证的连接点擦除附件，保留原 exterior kernels 与两答案后的 theta，从而支付 CP 的完整内部占据 \(E_Q\sum I L'w(z)\le2\Delta W\)，以及 \(E_Q\sum(we^{-C_B})^{2/3}d\le(l/c)^{1/3}(2\Delta MW)^{2/3}\)。无需确定性总时钟预算；源、核心折扣、查询前 band 和允许末次答案仍在。
+
+CP/KR/CO 作者分别为 new_unit_intake / transport_review / foundation_audit，完整非作者审稿分别为 foundation_audit / new_unit_intake / transport_review，均 PASS、零必改。八冻结包194件、六规范正文保持原字节；[报告](continuation-core-occupation-2026-10-09.md)、[采用审计](../input/core-occupation-source-audit.md)、[清单](../input/core-occupation-source-manifest.json)、[来源包](../input/core-occupation/README.md)和[Gaussian 实际成功回执](../input/core-occupation/gaussian-interface-publication-receipt.json)列明全部范围。P32 guarded fixed-R KL 可积性已经付清，但其所需率与本批无权逆折扣仍未付；原全实唯一非高斯共形极限仍 OPEN。
+
 ## 第101批：真实查询的截停信息与证书支付
 
 [TPC](../work/tip-priority-retained-crossing-information.md)在 TIP 自身法则上完整建立 crossing／prospective guard 的质量和条件熵界，保留实际 Q1 的1/c与源路由矩阵；[AEC](../work/ns-crossing-affinity-certificate-payment.md)在原 NS 上将匹配／端点互补证书联合的小系数全部 KL 付为趋零项。取 \(\Lambda=\delta^{-\theta},K=\delta^{-(1-\theta)}\)，删除与分支费用有界，其余实际 core 加完整长且极端尾仍至少承担 \((2\theta/3)\log(1/\delta)-O(1)\) 的归一化全标记费用。

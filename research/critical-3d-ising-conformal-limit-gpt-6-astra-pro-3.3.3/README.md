@@ -8,6 +8,14 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## CP/KR/CO 接续：核心补偿与完整内部占据
+
+[CP](work/target-core-partition-and-reciprocal-history.md)和[完整审稿](work/review-target-core-partition-and-reciprocal-history.md)构造一致嵌套目标核心的原 P/Q 源倒数超鞅，保留 common erasure killing，并支付原 \(E_Q\sum s_B^2d\le l/c\)。[KR](work/fk-domination-of-compensated-native-occupation.md)和[完整审稿](work/review-fk-domination-of-compensated-native-occupation.md)以真正第二真空流和奇桥 killing 接到物理 FK，给全局补偿占据 \(E_Q\sum K'w(z)\le2\Delta W\) 及 \(\sqrt V\) 时钟尾。
+
+[CO](work/certified-core-reference-occupation.md)和[完整审稿](work/review-certified-core-reference-occupation.md)只在历史内部正边认证的连接点擦除附件，保留原 exterior kernels 与两答案后的 theta，从而支付 CP 的完整内部占据 \(E_Q\sum I L'w(z)\le2\Delta W\)，以及 \(E_Q\sum(we^{-C_B})^{2/3}d\le(l/c)^{1/3}(2\Delta MW)^{2/3}\)。无需确定性总时钟预算；源、核心折扣、查询前 band 和允许末次答案仍在。
+
+CP/KR/CO 作者分别为 new_unit_intake / transport_review / foundation_audit，完整非作者审稿分别为 foundation_audit / new_unit_intake / transport_review，均 PASS、零必改。八冻结包194件、六规范正文保持原字节；[报告](output/continuation-core-occupation-2026-10-09.md)、[采用审计](input/core-occupation-source-audit.md)、[清单](input/core-occupation-source-manifest.json)、[来源包](input/core-occupation/README.md)和[Gaussian 实际成功回执](input/core-occupation/gaussian-interface-publication-receipt.json)列明全部范围。P32 guarded fixed-R KL 可积性已经付清，但其所需率与本批无权逆折扣仍未付；原全实唯一非高斯共形极限仍 OPEN。
+
 ## 第101批：真实查询的截停信息与证书支付
 
 [TPC](work/tip-priority-retained-crossing-information.md)在 TIP 自身法则上完整建立 crossing／prospective guard 的质量和条件熵界，保留实际 Q1 的1/c与源路由矩阵；[AEC](work/ns-crossing-affinity-certificate-payment.md)在原 NS 上将匹配／端点互补证书联合的小系数全部 KL 付为趋零项。取 \(\Lambda=\delta^{-\theta},K=\delta^{-(1-\theta)}\)，删除与分支费用有界，其余实际 core 加完整长且极端尾仍至少承担 \((2\theta/3)\log(1/\delta)-O(1)\) 的归一化全标记费用。

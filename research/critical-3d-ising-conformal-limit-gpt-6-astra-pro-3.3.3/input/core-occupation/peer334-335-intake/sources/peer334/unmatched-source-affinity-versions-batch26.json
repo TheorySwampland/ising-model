@@ -1,0 +1,32 @@
+{
+  "status": "Format-only author v2, frozen for independent review; v1 retained unchanged",
+  "v1": {
+    "path": "/workspace/scratch/8e5a123ef71e/next-batch-unmatched-source-affinity.md",
+    "bytes": 21697,
+    "LF": 284,
+    "CR": 0,
+    "git_blob": "77adfc5fbc86d6c21275cb6b69f57b45f510bf70",
+    "sha256": "8199f06a2d15cd5d88a5047b213bd6747ae0ef437a62af9d29fc921fa2c28971"
+  },
+  "v2": {
+    "path": "/workspace/scratch/8e5a123ef71e/next-batch-unmatched-source-affinity-v2.md",
+    "bytes": 21698,
+    "LF": 284,
+    "CR": 0,
+    "git_blob": "54e3a1d2726f47e042ea330584c9ddbb4cfefb8c",
+    "sha256": "26736f4b3fcd97dd3253a33253084f508ae6e8b2af442facef16dc61a9f81ce9"
+  },
+  "changes": [
+    {
+      "line": 22,
+      "old_literal": ",qquad",
+      "new_literal": ",\\qquad",
+      "effect": "Insert missing TeX backslash before qquad in AF2. No formula, prose, assumption, conclusion or reading-scope change."
+    }
+  ],
+  "reversible": true,
+  "byte_length_delta": 1,
+  "restoration": "Replace the sole ,\\qquad occurrence at AF2 with ,qquad to reconstruct v1 exactly.",
+  "source_ledger": "next-batch-unmatched-source-affinity-sources.json remains bound to v1; all source bytes and mathematical content are the same in v2.",
+  "RA_dependency": "Frozen RA ledger binds the original v1 mathematical input. This format-only v2 is equivalent and does not edit RA or its ledger."
+}

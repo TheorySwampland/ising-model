@@ -1,0 +1,18 @@
+# Request for complete nonauthor review of KR
+
+Please review the entire frozen `fk-domination-of-compensated-native-occupation.md`, KR1–14 and every unnumbered argument, scope, limit and attribution paragraph. The source copies and exact reading ranges are in `sources-and-scope.json`; `freeze.json` binds all author objects. Do not edit these objects or a repository. Write an independent review package in a separate scratch directory.
+
+Author: `/root/transport_review`. Root requested this route, sent navigation/scope checks, and received candidate formulas, but supplied no coupling, occupation or tail derivation. Assigned reviewer `/root/new_unit_intake` authored HC and previously reviewed DH; those are declared ancestor roles, not KR authorship or additional ancestor votes. The reviewer has not supplied a KR proof step. Foundation's DH/SFN authorship is retained. This is not an independent re-review of the ancestors.
+
+The main risks requiring full reconstruction are:
+
+1. The original ordered/repeated generating and target marks, Q normalization, and exact prefix density `K′ = c b0 exp(−C)/v′`. Reconstruct the initial cancellation to independent generating roots `w/W` and the retained target prior π.
+2. The adaptive-cylinder realization using a pre-sampled **whole original vacuum parity** in color two and independent uniforms. The residual second source must update normally; it is not reset to vacuum on the deleted graph. Keep the common pre-separation stop and both answer records.
+3. First-color Bernoulli `t/(1+t)` on nonbridges, survival `t` for forced-odd bridges, no loss for forced-even bridges. Killing before a post-answer prefix must still count its pre-query origin. Show that this is precisely the DH subprobability kernel, not a new original law.
+4. The cycle-space normalization of `ζ₂ ∪ Bernoulli(t)` to physical free FK and its independence from initial marks. Check the rooted-origin induction applies also to reference trajectories without a pre-sampled valid first current and includes double-zero queries.
+5. KR8–11 constants and measures: sum over all live prefixes with K′ under actual Q; root mixture factors; repeated roots; positive integer degree bound; deterministic `ΔW` comparison. Rebuild the FRA moment tail, the fact that a late-clock event is predictable, and the `√V` rather than λ scale.
+6. KR13 with HC3/7: genuine cost measure, all masks, no prospective clock assumption needed for the local source-core bound, and the last permitted overshoot answer counted. Distinguish a discount from an unweighted TV payment, and keep the exact inverse `1/K′ = Z Ξ s_B`.
+7. Fixed physical marks and bounded horizons before free-box passage; actual graph bridge classification; then full fixed-R Gaussian and nonnegative occupation limits. No infinite-field conditioning shortcut, whole-current TV assertion, or UI of the terminal killed process.
+8. Precise novelty relative to own94 FRA and HC: no new general FK coupling, no first possible finite lifetime bound. HC already gives `Δ α W`; the new geometry gives `2 Δ W` and a compensated tail. No claim of canceling `e^C χ`, closing KL/native mean obligations, or proving the critical continuum objective.
+
+The proof is analytic. Author mathematical program executions, symbolic checkers, finite enumerations, simulations and numerical replays are all zero. Identity metadata is not a mathematical test. A mathematical replay is not required unless a specific unresolved risk makes one necessary; do not increase counts by generic scans. Please report any correction before treating the frozen version as passed and retain exact pins for reviewed objects.
