@@ -8,6 +8,17 @@ Read [ENTRY.md](ENTRY.md), [the input](input/README.md), and [the intake record]
 
 ## Current result
 
+The [fourteenth batch](output/batch-14.md) adds four complete manuscripts with distinct full nonparticipant PASS reviews:
+
+* [Same-domain whole-field transport](work/batch14-spatial-field-transport.md): one source-mass coupling compares the original critical field with ordinary free Ising on B13's actual reflected-current domain. It controls every Schwartz probe and all fixed mixed moments at the original amplitude. The conditional Binder estimate is \(\delta_R-3d\le E\delta_{S_n}\le\delta_R+2d\), with \(d\le CR/n\). The original full law-and-moments target transfers at the same fixed pure power. Positive conditional Binder probability and boundary payment remain open.
+* [All same-site record processing](work/batch14-local-record-ceiling.md): after arbitrary joint processing of all copies at each physical site, the additive odd projection is at most \(s_*/5\) for direct allocation and \(s_*/35\) for the physical quotient in the stated PS strong/weak domain. Since the actual original Gaussian source has \(s_*(R)\le C/R\), this entire class has a vanishing certificate. The genuinely multisite remainder and original deficit are not bounded above. SOC and PAI retain their prior attribution.
+* [Actual critical-mixture posterior](work/batch14-posterior-critical-mixture.md): a connected critical Curie–Weiss family with every spin in the original source has a uniform actual observation-density floor and a complete even estimate \(V_m\le K\bar e^2\). It gives a useful fixed-positive-time source bound while the old spin norm and trace diverge. This calibration is not a cubic-lattice theorem.
+* [Cycle source compensation](work/batch14-cycle-source-compensation.md): \(D_0=\sum_iw_iF_i^3\) has the same articulation counterterm as raw fourth deficit and precision energy. The strengthened forest and represented-class bound is \(\mathcal E_I+D_0\le2K\). An exact arbitrary-cycle transfer identity isolates the still-open coupled residual; a saved rational four-cycle disproves the isolated loop-bracket sign.
+
+The [interface audit](msg/batch14-interface-audit.md) and [direction/intake record](msg/batch14-direction-and-intake.md) fix the compatible laws, sources, review identities and failed routes. SF's original and its one-sentence scope amendment are both preserved. The next primary estimates concern non-Gaussianity or boundary response on the same actual random domain, and genuinely multisite or beyond-PS source posterior control.
+
+### Retained thirteenth-batch interfaces
+
 The [thirteenth batch](output/batch-13.md) adds five complete manuscripts, each with a distinct complete nonparticipant review. Its strongest new interfaces are:
 
 * [Actual reflected-domain retention](work/batch13-spatial-current-domain.md): the same six-direction vacuum-current domain preserves two-source normalization, loses at most a relative \(Cr/n\) of the inner susceptibility and bubble, and loses at most \(CR/n\) of the complete original Gaussian variance. A high-probability fixed fraction of \(B(n)\) survives. The domain's boundary response still has to pay that mass; SD33 and SD34 are unproved.

@@ -1,0 +1,135 @@
+{
+  "unit": "Ising 3.3.6",
+  "batch": 14,
+  "author": "b14_cycle",
+  "root_reported_initial_main": "6f6cab3242b246bdbd5736f7a11e0d06b87800ae",
+  "local_frozen_dependency": [
+    {
+      "label": "CQ",
+      "main": {
+        "path": "work/batch13-cycle-positive-charge.md",
+        "bytes": 23517,
+        "sha256": "9687cbca1ecfeb94950f7ca9310142e03aaa285d9a0e4d661144d3a17dd8489e",
+        "git_blob": "a2a97362c9b4638fd4e6f45703bed526bfbe98ca"
+      },
+      "review": {
+        "path": "msg/batch13-cycle-positive-charge-review.md",
+        "bytes": 21520,
+        "sha256": "e209faff53b35d4d0680428254e7327f92ed6b9f6e3b6e90e37cb020f2055583",
+        "git_blob": "d53505fb4bd1c3972703aa7bf07c5ca207a0bc04"
+      },
+      "read_scope": "Full main and full review; adopted exact inverse, charge sign and window optimum."
+    },
+    {
+      "label": "AO",
+      "main": {
+        "path": "work/batch12-linear-articulation-obstruction.md",
+        "bytes": 11509,
+        "sha256": "7bdc4aa81ff59431ab80a430fb168da7325311b5997d66d708e1d8e7b12745f0",
+        "git_blob": "ab7529156d08893401735807851789e2f08796fc"
+      },
+      "review": {
+        "path": "msg/batch12-linear-articulation-review.md",
+        "bytes": 5720,
+        "sha256": "055653f7c92cdc94967c988862d13dc3c96e440b9e37b8c9dbf3d10ac58c0baa",
+        "git_blob": "db21089db198aeee0a1fc2d6b055b158edb46e0a"
+      },
+      "read_scope": "Full main and full review; adopted exact raw K and precision articulation identities."
+    },
+    {
+      "label": "LF",
+      "main": {
+        "path": "work/batch11-linear-forest-budget.md",
+        "bytes": 17909,
+        "sha256": "109a26e0f3912989f2551167100f9eae3453a712ba91c834b52401774d028fd3",
+        "git_blob": "aa34e2babbc770081080795091f773d5276263af"
+      },
+      "review": {
+        "path": "msg/batch11-linear-forest-review.md",
+        "bytes": 15869,
+        "sha256": "067ea99afee7c7930be34da912999d3b887a02ad5a2815390edae5a195b75844",
+        "git_blob": "e8f501dc2c2f2175d5278c5c03fd02f4bd9cd21f"
+      },
+      "read_scope": "Full main and full review; adopted exact finite-path identity and retained positive edge remainder."
+    },
+    {
+      "label": "TP",
+      "main": {
+        "path": "work/batch13-two-terminal-source.md",
+        "bytes": 20435,
+        "sha256": "22b5fe857aa35153d000355507bd58bf3945f6fbe0bdbc0f9dc368a71aa7873b",
+        "git_blob": "6cbf46554e4bf8feff8df5de2e9d5a60c0f5b8b7"
+      },
+      "review": {
+        "path": "msg/batch13-two-terminal-source-review.md",
+        "bytes": 17677,
+        "sha256": "e0f84401b1f3a54df24f3a6b8c82c1ee90a49ceda602b3123d57baf0e5d29fd0",
+        "git_blob": "f5e85ece1cbdb7b75f124d4f1fa1c7a3f5faaf9d"
+      },
+      "read_scope": "Full main and full review; GHS finite heterogeneous extension and source-pinning scope only. No TP posterior comparison adopted."
+    },
+    {
+      "label": "UC",
+      "main": {
+        "path": "work/batch12-linear-unicyclic-budget.md",
+        "bytes": 18189,
+        "sha256": "39c6a7c5241220fefe7a78fd5077d1fd41f9b95214368ea569cae6dc8b7d34d5",
+        "git_blob": "0b4aa752c342d406f7fbbfcd3b9e545324a1389d"
+      },
+      "read_scope": "Full main for route and scope; full UC review not newly read, constant 32 not a premise of CC."
+    }
+  ],
+  "peer_archive": {
+    "path": "input/batch13-cycle-peer-intake.json",
+    "bytes": 86720,
+    "sha256": "6a3ad26350ba863e734e206125009321d445e6879586bc019a1cc115b6cced88",
+    "git_blob": "3adad13a0f9cb3a906bc25e193c09279d0619b86"
+  },
+  "peer_entries": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/cactus-linear-source-budget-batch25.md",
+      "ref": "ed22ecdeca7b5bc0ad36ad5cde4c2b12efe612e0",
+      "git_blob": "8fc34f1b84cbc09f872e705f877611a3e28d4d90",
+      "bytes": 21487,
+      "sha256": "0c5fed8bbe45428b93bb50a33cd1f5ecef2cd2e3e2fd9412583cebd3d98d2d93",
+      "read_scope": "Complete main or complete review, freshly read from the existing byte-exact B13 archive; adopted only exact forest representation with full source and observed spins preserved."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-cactus-linear-source-budget-batch25.md",
+      "ref": "ed22ecdeca7b5bc0ad36ad5cde4c2b12efe612e0",
+      "git_blob": "6efccc0fe92c6f2b2fee877c9b0c9f0d4fc44eae",
+      "bytes": 16439,
+      "sha256": "88f0d4ffb33a2bb6d455061752a89a3fa3931b6e7dccd7616f472809f4936485",
+      "read_scope": "Complete main or complete review, freshly read from the existing byte-exact B13 archive; adopted only exact forest representation with full source and observed spins preserved."
+    }
+  ],
+  "primary": [
+    {
+      "url": "https://arxiv.org/html/0804.4726v3#S3",
+      "title": "Dembo and Montanari, Ising models on locally tree-like graphs",
+      "read_scope": "Finite model (16), complete Theorem 3.2 and equation (17), surrounding positive-pin convention. The original GHS publisher proof and this paper's tree-limit proofs were not read or adopted.",
+      "use": "Classical nonpositivity of third cumulants at nonnegative fields, including repeated labels; finite heterogeneous extension supplied by the fully read TP proof."
+    }
+  ],
+  "instructions": {
+    "ENTRY.md": {
+      "path": "ENTRY.md",
+      "bytes": 6119,
+      "sha256": "c455d4fa5a967af4a35c30647055fffba6d5b01034b787bbab0b251ed811380c",
+      "git_blob": "65f2d2b305d4a224114d4f7c773b742b21bfe6e0"
+    },
+    "input/problem.md": {
+      "path": "input/problem.md",
+      "bytes": 2354,
+      "sha256": "331b5e45222299eabc7162dc4603c882bae5ebcbda9097b5e1d1ba71caa91634",
+      "git_blob": "30a1064c0386821a8a3653fa52eb0e8791b92a76"
+    },
+    "input/README.md": {
+      "path": "input/README.md",
+      "bytes": 3044,
+      "sha256": "cc1cafcaf7b260e51163289a948358914a7a27df7de0bf6ca011fcf94c50757f",
+      "git_blob": "06378325bd203d79ddb4f1a9e604e2b93bb2a2a1"
+    }
+  },
+  "numerical_scope": "Two new mathematical executions only: 800-case floating discovery of CC13; one exact rational four-cycle check of CC21/27/29 and the failed separate CC31 sign. No old mathematical checker rerun."
+}

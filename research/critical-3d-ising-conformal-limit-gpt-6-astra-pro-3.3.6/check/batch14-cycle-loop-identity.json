@@ -1,0 +1,28 @@
+{
+  "graph": "four-cycle",
+  "arithmetic": "fractions.Fraction; direct enumeration of all 16 spin configurations",
+  "value": {
+    "t": "4/5",
+    "kappa": "369/881",
+    "source_weight_each": "881/3321",
+    "response_each": "1",
+    "C": "3524/3321",
+    "K": "1647451396804/1501725251601",
+    "E": "3104644/2760961",
+    "D0": "3524/3321",
+    "E0": "36/41",
+    "T": "160/369",
+    "Q": "6400/29889",
+    "edge_remainder": "160/29889",
+    "loop_bracket": "-157811264/27507454443",
+    "full_residual": "35129358060352160/4146204852385548561"
+  },
+  "identities": {
+    "cycle_energy": true,
+    "cycle_deficit": true,
+    "full_residual": true
+  },
+  "failed_candidate": "loop_bracket >= 0",
+  "failure": "strictly negative exact value; the separate loop correction cannot be dropped",
+  "full_compensation_candidate": "strictly positive on this example; this is not a general proof"
+}
