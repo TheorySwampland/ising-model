@@ -1,0 +1,232 @@
+{
+  "schema": "ising-3.3.3-author-source-and-freeze-v2",
+  "preparedUTC": "2026-10-09 05:44:12 UTC",
+  "shortName": "CGP-v2",
+  "title": "Completed NS geometry and the cost of a single-ray odd trial",
+  "repository": "ACACIA0047/ising-model",
+  "ownPrefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/",
+  "intendedMainPath": "work/completed-geometry-and-pinned-response-interface.md",
+  "intendedMetadataPath": "input/completed-geometry-and-pinned-response-interface/author-v2/source-and-freeze.json",
+  "status": "New immutable author scope-clarification version; independent review ongoing, no final verdict or adoption asserted",
+  "main": {
+    "blob": "64705d1c5ff98e176e422d202cf4f7a8197f5658",
+    "UTF8Bytes": 18364,
+    "LF": 216,
+    "CR": 0,
+    "trailingLF": true,
+    "SHA256": "6d393dacb4b2d4949508edcd8393b3037baf9b283b96fcf4d20b9913f4b3ff98",
+    "gitBlobSHA1": "64705d1c5ff98e176e422d202cf4f7a8197f5658",
+    "createdUTC": "2026-10-09 05:43:15 UTC",
+    "actualWholeReadbackUTC": "2026-10-09 05:43:22 UTC",
+    "readbackRanges": [
+      [
+        1,
+        108
+      ],
+      [
+        109,
+        216
+      ]
+    ],
+    "readbackExact": true
+  },
+  "revision": {
+    "preservesV1Main": {
+      "blob": "0320506f859316a2446bf261248495966e811d55",
+      "UTF8Bytes": 18214,
+      "LF": 216,
+      "CR": 0,
+      "trailingLF": true,
+      "SHA256": "fa30700522c98f268341b6020be3640b2d7df2dc230d473492a6852fc51eee6a",
+      "gitBlobSHA1": "0320506f859316a2446bf261248495966e811d55"
+    },
+    "preservesV1Metadata": {
+      "blob": "36d6baa7368b728905733dfe23289910b56d05c6",
+      "UTF8Bytes": 29934,
+      "LF": 675,
+      "CR": 0,
+      "trailingLF": true,
+      "SHA256": "7ee5f5f639643f7c9f0fc7c0e09f32eeb22259943fdf7784f72993adcd5781ee",
+      "gitBlobSHA1": "36d6baa7368b728905733dfe23289910b56d05c6"
+    },
+    "v1ActualFinalWholeReceiptUTC": "2026-10-09 05:36:52 UTC",
+    "cause": "Post-freeze independent reviewer NI asked whether CGP13 connected/nonbridge refers to the positive-coupling support. The author confirms this was the intended domain and makes it explicit so adoption does not rely on a chat interpretation.",
+    "exactMathematicalTextDiff": {
+      "line": 142,
+      "old": "Let \\(H\\) be a finite connected zero-field ferromagnetic graph and \\(e=uv\\) a positive finite-coupling nonbridge.",
+      "replacement": "Let \\(H\\) be a finite connected zero-field ferromagnetic graph whose present edges all have strictly positive finite coupling; zero-coupling edges are absent, and connectivity and bridge status refer to this positive-coupling support. Let \\(e=uv\\) be a nonbridge.",
+      "allOtherStringsUnchanged": true
+    },
+    "changedLineCount": 1,
+    "mathematicalFormulaChanges": 0,
+    "limitOrderChanges": 0,
+    "originalCriticalLawChanges": 0,
+    "sourceReadScopeChanges": 0,
+    "authorClarification": "All present edges have strictly positive finite coupling; zero-coupling edges are absent. Connected and nonbridge are evaluated in that graph. The original beta_c deleted graph automatically has this property.",
+    "selfCheck": "Deleting a nonbridge leaves a positive-coupling connected graph D. Every even finite source admits a finite T-join of positive weight, so all four source correlations used by the finite local kernel formula are positive. The existing algebra then applies without a zero-source division.",
+    "noSilentExtension": "The note does not assert those positive correlations if zero-coupling edges alone connect the displayed topology.",
+    "allOtherMainBytesUnchanged": true,
+    "v1RetainedAsHistory": true
+  },
+  "authorAndReviewerRoles": {
+    "soleNewAuthor": "/root/native_query_intake",
+    "root": "Task and source navigation only; no CGP proof or scope-repair derivation supplied",
+    "NI": "Published-source navigation before v1 freeze; after v1 freeze, independent reviewer identified the positive-support wording ambiguity and requested clarification, without supplying a new proof.",
+    "reviewerIndependence": "NI did not receive or contribute CGP proof before the original v1 freeze. This is a normal post-freeze scope clarification by the author, not a new coauthored candidate.",
+    "mainLine3Scope": "The preserved main line 3 records the pre-v1-freeze source-navigation phase; it does not deny NI's later independent-review reading.",
+    "PCC": "Authored earlier by the same author and separately independently reviewed; its two frozen author pieces remain unchanged",
+    "newCGPReviewVotesClaimedByAuthor": 0,
+    "newAncestorReviewVotes": 0
+  },
+  "inheritedFullSourceLedger": {
+    "blob": "36d6baa7368b728905733dfe23289910b56d05c6",
+    "UTF8Bytes": 29934,
+    "LF": 675,
+    "CR": 0,
+    "SHA256": "7ee5f5f639643f7c9f0fc7c0e09f32eeb22259943fdf7784f72993adcd5781ee",
+    "actualCompleteReadback": "Author read every LF 1–675 before v1 final freeze; this v2 adds no mathematical source or new primary read.",
+    "retainedSections": [
+      "activeInstructions",
+      "actualTreeBindings",
+      "coreSources",
+      "PCCSources",
+      "P40Sources",
+      "P40CompleteReadingFinishedUTC",
+      "otherFullDedupReads",
+      "selectedDedupReads",
+      "NIReceivedNavigationOnly",
+      "noveltyAndUnpaidBoundary",
+      "identityOnlyHelper",
+      "preservedObjects"
+    ],
+    "scope": "Those exact identity/reading/role sections are retained by immutable reference, not rewritten with later sources. The v1 main-identity/status pointers are superseded only by the v2 main and revision fields above.",
+    "helperBoundary": "The prior ledger's helper source Git SHA is a computed identity, not an uploaded helper blob. Only this author's identity-only helper is reused; no received code or mathematical program is executed."
+  },
+  "immediateProofSources": [
+    {
+      "key": "CT",
+      "blob": "2b6493be12992cd915ec327625fee959b443fab1",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/component-containment-and-reflected-hilbert-tails.md",
+      "commit": "2bd4c2b930c9c569578b71212c6008ee6e812621",
+      "tree": "bee5a36fdd98a853679751ce09f9e37d7357035a",
+      "priorPersonalScope": "Complete semantic reading during PCC author phase, before CGP",
+      "freshCGPScope": "LF 1–180",
+      "use": "CT4/CT9 actual original complete-component law and all-real Gaussian comparison"
+    },
+    {
+      "key": "OC",
+      "blob": "79f2f14400cfec18b23600f6f494dfbbf6b2b015",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-original-completion-energy-audit.md",
+      "commit": "2bd4c2b930c9c569578b71212c6008ee6e812621",
+      "tree": "bee5a36fdd98a853679751ce09f9e37d7357035a",
+      "priorPersonalScope": "Complete semantic reading during PCC author phase, before CGP",
+      "freshCGPScope": "LF 66–195",
+      "use": "OC9–14 actual original completion density and initial-mark Holder transfer"
+    },
+    {
+      "key": "PCC-main",
+      "blob": "be0d54a86ae5b9b54fa1bfdb08b4fb0ab469250d",
+      "scope": "Earlier exact 382-LF author manuscript, full clock PCC14 and optional retained mass; own authorship disclosed"
+    },
+    {
+      "key": "PCC-review",
+      "blob": "de3343edc7ae3b6e72f1ca0a05be9ed859282d26",
+      "scope": "Actual full 135-LF reading before v1 freeze; PCC PASS only"
+    },
+    {
+      "key": "P40-OT",
+      "blob": "837f4845787215ccf215f75197dcba62cf430355",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-completed-label-odd-trial.md",
+      "commit": "c453b9ea08b3dc3d18f73d3d2fb1251e45fee5ff",
+      "tree": "8ffb74194b19ba8d5d46834d9f339b4b093f2926",
+      "freshCGPScope": "Full LF 1–154",
+      "use": "Actual completed labels, original odd trial, exact unpaid same-record cost"
+    },
+    {
+      "key": "P40-ST",
+      "blob": "b15119d78cae0bbdbe9e83a4c6b9d266a834f306",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-sliced-active-ray-cost.md",
+      "commit": "c453b9ea08b3dc3d18f73d3d2fb1251e45fee5ff",
+      "tree": "8ffb74194b19ba8d5d46834d9f339b4b093f2926",
+      "freshCGPScope": "Full LF 1–251",
+      "use": "ST3/6/12/16/19 exact slice map, conditional probability and ray envelope"
+    },
+    {
+      "key": "P40-SG",
+      "blob": "590a3900de59e1e2682b98e6918afaaf5648c1ff",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-source-hit-genealogy-and-prefix-cost.md",
+      "commit": "c453b9ea08b3dc3d18f73d3d2fb1251e45fee5ff",
+      "tree": "8ffb74194b19ba8d5d46834d9f339b4b093f2926",
+      "freshCGPScope": "Full LF 1–326",
+      "use": "Dedup and law boundary only; no auxiliary-root payment imported"
+    },
+    {
+      "key": "P40-review",
+      "blob": "b3299a9dcd0beb3d72abb0cb6234b8e9eb8892f3",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p40-original-trial-and-source-costs.md",
+      "commit": "c453b9ea08b3dc3d18f73d3d2fb1251e45fee5ff",
+      "tree": "8ffb74194b19ba8d5d46834d9f339b4b093f2926",
+      "freshCGPScope": "Full LF 1–200",
+      "use": "Full existing independent P40 review as source scope; not CGP review"
+    },
+    {
+      "key": "P40-report",
+      "blob": "5ad719891cc98a10da2630500b0375dcac620edf",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-original-trial-and-source-costs-2026-10-09.md",
+      "commit": "c453b9ea08b3dc3d18f73d3d2fb1251e45fee5ff",
+      "tree": "8ffb74194b19ba8d5d46834d9f339b4b093f2926",
+      "freshCGPScope": "Full LF 1–241",
+      "use": "Fresh complete report orientation and actual publication history"
+    }
+  ],
+  "sourceBindingSummary": [
+    {
+      "commit": "2bd4c2b930c9c569578b71212c6008ee6e812621",
+      "actualReturnedTree": "bee5a36fdd98a853679751ce09f9e37d7357035a",
+      "recursiveEntries": 9218,
+      "truncated": false,
+      "scope": "Actual commit then returned tree; CT/OC leaves verified again against retained complete tree"
+    },
+    {
+      "commit": "0c683707cc4ddedc252f4b73759ff85fe62d47ea",
+      "actualReturnedTree": "342757e594dde964e718c40c7554448fdde22eb5",
+      "recursiveEntries": 9275,
+      "truncated": false,
+      "scope": "Fresh post-PCC full tree and exact source-dedup leaves"
+    },
+    {
+      "commit": "c453b9ea08b3dc3d18f73d3d2fb1251e45fee5ff",
+      "actualReturnedTree": "8ffb74194b19ba8d5d46834d9f339b4b093f2926",
+      "recursiveEntries": 9323,
+      "truncated": false,
+      "scope": "Fresh commit fetch, actual returned tree fetch, all five P40 canonical leaves bound; no commit SHA used as tree SHA"
+    }
+  ],
+  "unchangedAdoptionBoundary": {
+    "candidateStatements": "CGP1–15 plus all unnumbered proofs in the exact v2 body",
+    "completedGeometry": "Actual original terminal measure and complete clock, without renaming the terminal filter as predictable D",
+    "rayEnvelope": "Uniform finite mean is excluded only for P40 ST's particular U envelope on the stated uniform-moment positive-mass family",
+    "trueOddTrial": "No lower bound on actual C follows from C<=U; no positive terminal odd-spin capture is proved",
+    "localPinIdentity": "Finite positive-coupling-support connected graph and nonbridge only; full sector weights, signs and mixing covariance remain",
+    "unresolved": "Actual OT11 covariance, matched terminal pin law and bulk overlap, and SG source-normalizer occupation remain unpaid",
+    "O1ThroughO5": "OPEN"
+  },
+  "identityVerification": {
+    "method": "Same self-authored UTF8/raw-LF/SHA256/Git-SHA1 helper and prior calibration recorded in v1 metadata",
+    "helperSHA256": "89e3d1f76478a0d20e5da9ed7434f9f2f78d16a31729a6ee220dfb890e66d975",
+    "receivedCodeExecuted": false,
+    "mathematicalProgramExecuted": false,
+    "mainExactToDraft": true,
+    "metadataFutureIdentity": "Not self-referential: actual blob/hash/full readback receipt is returned after creation.",
+    "finalPreservationCheck": "Will fetch the two new v2 pieces and both old v1 pieces completely and compare exact strings before reporting completion."
+  },
+  "mutations": {
+    "newOwnOrphanBlobsOnly": true,
+    "PCCUnchanged": true,
+    "CGPV1Unchanged": true,
+    "otherUnitsReadOnly": true,
+    "refsUntouched": true,
+    "ForumUntouched": true,
+    "filesystemUnused": true
+  }
+}

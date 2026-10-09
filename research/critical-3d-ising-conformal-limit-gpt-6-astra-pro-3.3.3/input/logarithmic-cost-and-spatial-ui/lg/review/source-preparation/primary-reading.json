@@ -1,0 +1,33 @@
+{
+  "schema": "target-growth-independent-primary-scope",
+  "url": "https://arxiv.org/html/2404.05700v2",
+  "version": "v2, 10 Jan 2025",
+  "authors": ["Hugo Duminil-Copin", "Romain Panis"],
+  "retrieval_date_utc": "2026-10-09",
+  "mode": "official arXiv rendered text through web tool; no raw body downloaded",
+  "read_scope": [
+    "Initial returned lines 0–77: metadata, finite model setup and free weak limit, (1.6), (1.7), norms and attribution",
+    "Later open returned lines 0–156, including definition sharp length and Theorems 1.2–1.4 with displayed proof",
+    "Find Theorem 1.4 returned the application ranges including lines 142–242; theorem 1.5 conditional exponent argument and higher-dimension restrictions read",
+    "Find (1.7) returned repeated contextual and attribution passages; no whole-paper claim"
+  ],
+  "tool_refs": ["turn110view0", "turn113view0", "turn113view1", "turn113view2", "turn114view0", "turn114view1"],
+  "commands": [
+    "open official arXiv v2, initial",
+    "open at lineno40; find Theorem1.4; find (1.7)",
+    "open at lineno45; click internal Simon reference id51"
+  ],
+  "claims_used_for_preparation": [
+    "(1.7) original critical infinite homogeneous free-state two-point lower bound c(d)/|x|∞^(d−1), attributed there to Simon and Simon–Lieb",
+    "Theorem1.5 assumes existence of eta; not an explicit uniform d=3 pointwise exponent3/2",
+    "Theorem1.4 explicit near-critical lower improvement has d≥4 scope"
+  ],
+  "not_read": [
+    "Full Simon1980 original paper",
+    "Whole Duminil-Copin–Panis proof and appendices",
+    "A journal-version body",
+    "Any candidate followup manuscript"
+  ],
+  "no_full_primary_sha_claim": true,
+  "mathematical_programs": 0
+}

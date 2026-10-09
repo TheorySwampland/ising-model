@@ -2,6 +2,14 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
+## LG/FUI/BW 接续：对数目标费用与空间四阶矩预算
+
+[LG](../work/logarithmic-target-cost-and-joint-root-tails.md)及[完整审稿](../work/review-logarithmic-target-cost-and-joint-root-tails.md)在原proper Q上将FF/SO/RM目标代价二矩与目标加权根二矩改进为ℓ_R²和λ_R²ℓ_R²，付保留w/(1+C)的空间/core/clock联合有限费用尾；原临界Simon下界与GW Gaussian倾斜保留旧属。λ量级core、λℓ费用及原δ_RM=3−c条件均在。
+
+[FUI](../work/full-target-predictor-fourth-moment-budget.md)及[完整审稿](../work/review-full-target-predictor-fourth-moment-budget.md)对真实完整/支持目标预测差D给ED⁴/V²≤16r²(1+t)log(e(1+t))；[BW](../work/spatial-budget-for-full-target-predictor.md)及[完整审稿](../work/review-spatial-budget-for-full-target-predictor.md)以旧LP covariance gap、DSS signed MGF和实际signal/noise方差给全有限强度16r²q_Ilog(eq_I)，再付固定A>1的R√logR窗口。原完整X/V、同一Gaussian记录及原SQ δ_PCC→0不变；任意无限I和无预算UI未自动支付。
+
+LG root作者、FUI new_unit_intake作者、BW foundation作者；三稿transport/foundation/transport完整非作者PASS，零必改、root零独审票。root主审970LF与own111/112/113接入289LF分别记录。九冻结包330件、六规范原字节；[报告](continuation-logarithmic-cost-and-spatial-ui-2026-10-09.md)、[审计](../input/logarithmic-cost-and-spatial-ui-source-audit.md)、[manifest](../input/logarithmic-cost-and-spatial-ui-source-manifest.json)、[来源索引](../input/logarithmic-cost-and-spatial-ui/README.md)、[SO/RM实际回执](../input/logarithmic-cost-and-spatial-ui/space-root-moments-publication-receipt.json)保留全部证据。三份限定接入不加祖先票，完成F/初始Q/辅助幅度、signed支撑源/完整源、合法坐标/非局部压缩分开。正native odd响应、纯幂全实mesh唯一非Gaussian共形场仍OPEN，全部并发内容保留。
+
 ## SO/RM 接续：原查询空间占据与完整根质量二阶矩
 
 [SO](../work/gaussian-spatial-tails-of-original-query-occupation.md)和[完整审稿](../work/review-gaussian-spatial-tails-of-original-query-occupation.md)保留原 proper Q、实际目标条件与原两色NS停止，给Gaussian加权占据的远空间尾及原核心折扣KL空间尾。该加权尾不反推单次逃逸概率，target仍是实际q_tar。

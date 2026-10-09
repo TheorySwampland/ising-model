@@ -1,0 +1,675 @@
+{
+  "schema": "ising-3.3.3-author-source-and-freeze-v1",
+  "preparedUTC": "2026-10-09 05:36:20 UTC",
+  "title": "Completed NS geometry and the cost of a single-ray odd trial",
+  "shortName": "CGP-v1",
+  "repository": "ACACIA0047/ising-model",
+  "ownPrefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/",
+  "intendedMainPath": "work/completed-geometry-and-pinned-response-interface.md",
+  "intendedMetadataPath": "input/completed-geometry-and-pinned-response-interface/author-v1/source-and-freeze.json",
+  "artifactStatus": "NEW author candidate, immutable orphan only; no CGP independent review or publication yet",
+  "main": {
+    "blob": "0320506f859316a2446bf261248495966e811d55",
+    "UTF8Bytes": 18214,
+    "LF": 216,
+    "CR": 0,
+    "trailingLF": true,
+    "SHA256": "fa30700522c98f268341b6020be3640b2d7df2dc230d473492a6852fc51eee6a",
+    "gitBlobSHA1": "0320506f859316a2446bf261248495966e811d55",
+    "createdUTC": "2026-10-09 05:34:26 UTC",
+    "actualWholeReadbackUTC": "2026-10-09 05:34:33 UTC",
+    "readbackRanges": [
+      [
+        1,
+        108
+      ],
+      [
+        109,
+        216
+      ]
+    ],
+    "readbackExact": true
+  },
+  "metadataReceiptBoundary": "This metadata does not self-report its future blob, final readback or hash; those are supplied after actual creation and complete retrieval.",
+  "authorship": {
+    "soleNewAuthor": "/root/native_query_intake",
+    "root": "Task, scope and exact-source navigation only; received author results but supplied no CGP derivation or repair",
+    "NI": "Published-source navigation only, without receiving CGP new formulas, candidate or repair request; own received ranges not inherited as this author's reading",
+    "PCC": "This author also wrote PCC-v1; its proof is an explicit author ancestor, not this author's independent vote",
+    "PCCReviewer": "/root/retained_profile_continuation; reviewed exact PCC only after freeze and supplied no CGP derivation",
+    "newCGPIndependentReviewVotes": 0,
+    "newAncestorIndependentReviewVotes": 0
+  },
+  "activeInstructions": {
+    "AGENTS": {
+      "path": "AGENTS.md",
+      "blob": "a25aef365903faa0f4faed1f8b6255385620b25d",
+      "UTF8Bytes": 997,
+      "LF": 30,
+      "CR": 0,
+      "trailingLF": true,
+      "SHA256": "afe333ebbc3f829b825e8687cf14fe4281a03f577c9cb0444e46990ce3ec6a92",
+      "gitBlobSHA1": "a25aef365903faa0f4faed1f8b6255385620b25d",
+      "scope": "Actual full 30 LF read in preceding PCC phase; retained for CGP; AGENTS2 not read"
+    },
+    "noFilesystem": true,
+    "noShell": true,
+    "noReceivedHelperExecution": true,
+    "noRepositoryMathProgramExecution": true,
+    "noNumericalMathChecker": true,
+    "noPeerMutation": true,
+    "noRefTreeOrForumMutation": true,
+    "onlyNewOrphanBlobs": true
+  },
+  "actualTreeBindings": [
+    {
+      "commit": "2bd4c2b930c9c569578b71212c6008ee6e812621",
+      "actualReturnedTree": "bee5a36fdd98a853679751ce09f9e37d7357035a",
+      "recursiveEntries": 9218,
+      "truncated": false,
+      "scope": "Actual commit then returned tree; CT/OC leaves verified again against retained complete tree"
+    },
+    {
+      "commit": "0c683707cc4ddedc252f4b73759ff85fe62d47ea",
+      "actualReturnedTree": "342757e594dde964e718c40c7554448fdde22eb5",
+      "recursiveEntries": 9275,
+      "truncated": false,
+      "scope": "Fresh post-PCC full tree and exact source-dedup leaves"
+    },
+    {
+      "commit": "c453b9ea08b3dc3d18f73d3d2fb1251e45fee5ff",
+      "actualReturnedTree": "8ffb74194b19ba8d5d46834d9f339b4b093f2926",
+      "recursiveEntries": 9323,
+      "truncated": false,
+      "scope": "Fresh commit fetch, actual returned tree fetch, all five P40 canonical leaves bound; no commit SHA used as tree SHA"
+    }
+  ],
+  "coreSources": [
+    {
+      "key": "CT",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/component-containment-and-reflected-hilbert-tails.md",
+      "blob": "2b6493be12992cd915ec327625fee959b443fab1",
+      "identity": {
+        "UTF8Bytes": 20968,
+        "LF": 243,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "af683cb597eceaf8fd0f9831100f8cd7b74166b2605d811bdd69bd948ba1336c",
+        "gitBlobSHA1": "2b6493be12992cd915ec327625fee959b443fab1"
+      },
+      "commit": "2bd4c2b930c9c569578b71212c6008ee6e812621",
+      "tree": "bee5a36fdd98a853679751ce09f9e37d7357035a",
+      "actualLeafBound": true,
+      "priorPersonalScope": "Complete semantic reading during PCC author phase, before CGP",
+      "freshCGPScope": "LF 1–180",
+      "use": "CT4/CT9 actual original complete-component law and all-real Gaussian comparison"
+    },
+    {
+      "key": "CTr",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-component-containment-and-reflected-hilbert-tails.md",
+      "blob": "6e9002d5d4fcde6cc5ec0131b3ea6185c7448fc2",
+      "identity": {
+        "UTF8Bytes": 32853,
+        "LF": 296,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "2b4700ef53b23f7350392178c01fcad697ed5434e224d39924759f26ed3a6b14",
+        "gitBlobSHA1": "6e9002d5d4fcde6cc5ec0131b3ea6185c7448fc2"
+      },
+      "commit": "2bd4c2b930c9c569578b71212c6008ee6e812621",
+      "tree": "bee5a36fdd98a853679751ce09f9e37d7357035a",
+      "actualLeafBound": true,
+      "priorPersonalScope": "Complete semantic reading during PCC author phase, before CGP",
+      "freshCGPScope": "No fresh semantic reread; retained prior complete 296 LF",
+      "use": "Existing source review, not a new vote"
+    },
+    {
+      "key": "OC",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-original-completion-energy-audit.md",
+      "blob": "79f2f14400cfec18b23600f6f494dfbbf6b2b015",
+      "identity": {
+        "UTF8Bytes": 16855,
+        "LF": 245,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "e365c67dcc2ae7a7300d78b09122a8e4a8ffd68db2948c72299356fda8bf4a2e",
+        "gitBlobSHA1": "79f2f14400cfec18b23600f6f494dfbbf6b2b015"
+      },
+      "commit": "2bd4c2b930c9c569578b71212c6008ee6e812621",
+      "tree": "bee5a36fdd98a853679751ce09f9e37d7357035a",
+      "actualLeafBound": true,
+      "priorPersonalScope": "Complete semantic reading during PCC author phase, before CGP",
+      "freshCGPScope": "LF 66–195",
+      "use": "OC9–14 actual original completion density and initial-mark Holder transfer"
+    }
+  ],
+  "PCCSources": [
+    {
+      "key": "PCC-v1-main",
+      "blob": "be0d54a86ae5b9b54fa1bfdb08b4fb0ab469250d",
+      "UTF8Bytes": 34472,
+      "LF": 382,
+      "CR": 0,
+      "trailingLF": true,
+      "SHA256": "ec701829e131a2736557b91cc12f170f2bcd27cd535d93ea43e49501a10a8265",
+      "gitBlobSHA1": "be0d54a86ae5b9b54fa1bfdb08b4fb0ab469250d",
+      "scope": "Own exact earlier frozen author manuscript; all 382 LF authored/self-read; fresh CGP selected PCC14–19 reopened, all CGP uses checked against frozen text",
+      "use": "CGP3 original P full weighted clock; optional positive mass M_R>=1 for original good set",
+      "immutableOrphan": true
+    },
+    {
+      "key": "PCC-v1-source-and-freeze",
+      "blob": "090ec0ac228ea1633c59bfc589c71bdd155eea46",
+      "UTF8Bytes": 40107,
+      "LF": 958,
+      "CR": 0,
+      "trailingLF": true,
+      "SHA256": "95ab7b966ab65a2fdb5f23f13dc6728a10204974166ddbe6237b898592e05b44",
+      "gitBlobSHA1": "090ec0ac228ea1633c59bfc589c71bdd155eea46",
+      "scope": "Own exact earlier frozen 958-LF metadata; source identities and original role records retained; not a new CGP review",
+      "immutableOrphan": true
+    },
+    {
+      "key": "PCC-independent-review",
+      "blob": "de3343edc7ae3b6e72f1ca0a05be9ed859282d26",
+      "UTF8Bytes": 21678,
+      "LF": 135,
+      "CR": 0,
+      "trailingLF": true,
+      "SHA256": "0844efaf6a724ad66ee7d7ae91e522e9a6b7293e14c053fa0f707e09999eda45",
+      "gitBlobSHA1": "de3343edc7ae3b6e72f1ca0a05be9ed859282d26",
+      "scope": "Fresh complete actual 135-LF read during CGP after reviewer final receipt; confirms PCC only",
+      "immutableOrphan": true,
+      "verdict": "PASS PCC1–33 with zero required revisions; this is not a CGP vote"
+    },
+    {
+      "key": "PCC-independent-review-metadata",
+      "blob": "41b5f2632e827d9153b3f3bd51202157f6da1eb4",
+      "scope": "Receipt-only identity from reviewer; NOT fetched or semantically read by this author during CGP; not an extra proof premise"
+    }
+  ],
+  "P40Sources": [
+    {
+      "key": "P40-OT",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-completed-label-odd-trial.md",
+      "blob": "837f4845787215ccf215f75197dcba62cf430355",
+      "identity": {
+        "UTF8Bytes": 12147,
+        "LF": 154,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "190e7449b508b6af70329397a0f9f8b49c41c9158db08ec9a51792bb17ae867d",
+        "gitBlobSHA1": "837f4845787215ccf215f75197dcba62cf430355"
+      },
+      "commit": "c453b9ea08b3dc3d18f73d3d2fb1251e45fee5ff",
+      "tree": "8ffb74194b19ba8d5d46834d9f339b4b093f2926",
+      "actualLeafBound": true,
+      "freshCGPScope": "Full LF 1–154",
+      "use": "Actual completed labels, original odd trial, exact unpaid same-record cost",
+      "companionSourceLedgersFreshlyRead": false
+    },
+    {
+      "key": "P40-ST",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-sliced-active-ray-cost.md",
+      "blob": "b15119d78cae0bbdbe9e83a4c6b9d266a834f306",
+      "identity": {
+        "UTF8Bytes": 14376,
+        "LF": 251,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "1aa3a611379a2e4d3c5e2a5ebd479e657da8017ab47c79b506bccdfb35b4e9b0",
+        "gitBlobSHA1": "b15119d78cae0bbdbe9e83a4c6b9d266a834f306"
+      },
+      "commit": "c453b9ea08b3dc3d18f73d3d2fb1251e45fee5ff",
+      "tree": "8ffb74194b19ba8d5d46834d9f339b4b093f2926",
+      "actualLeafBound": true,
+      "freshCGPScope": "Full LF 1–251",
+      "use": "ST3/6/12/16/19 exact slice map, conditional probability and ray envelope",
+      "companionSourceLedgersFreshlyRead": false
+    },
+    {
+      "key": "P40-SG",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-source-hit-genealogy-and-prefix-cost.md",
+      "blob": "590a3900de59e1e2682b98e6918afaaf5648c1ff",
+      "identity": {
+        "UTF8Bytes": 23624,
+        "LF": 326,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "0ff716549343c585956bed5b0035483c454b472e42e08cda125fee1a51adf7d1",
+        "gitBlobSHA1": "590a3900de59e1e2682b98e6918afaaf5648c1ff"
+      },
+      "commit": "c453b9ea08b3dc3d18f73d3d2fb1251e45fee5ff",
+      "tree": "8ffb74194b19ba8d5d46834d9f339b4b093f2926",
+      "actualLeafBound": true,
+      "freshCGPScope": "Full LF 1–326",
+      "use": "Dedup and law boundary only; no auxiliary-root payment imported",
+      "companionSourceLedgersFreshlyRead": false
+    },
+    {
+      "key": "P40-review",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p40-original-trial-and-source-costs.md",
+      "blob": "b3299a9dcd0beb3d72abb0cb6234b8e9eb8892f3",
+      "identity": {
+        "UTF8Bytes": 30753,
+        "LF": 200,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "86668a463f611b7ff673547bf1823a76df0d1410fc0dd5e35bafef928f72d001",
+        "gitBlobSHA1": "b3299a9dcd0beb3d72abb0cb6234b8e9eb8892f3"
+      },
+      "commit": "c453b9ea08b3dc3d18f73d3d2fb1251e45fee5ff",
+      "tree": "8ffb74194b19ba8d5d46834d9f339b4b093f2926",
+      "actualLeafBound": true,
+      "freshCGPScope": "Full LF 1–200",
+      "use": "Full existing independent P40 review as source scope; not CGP review",
+      "companionSourceLedgersFreshlyRead": false
+    },
+    {
+      "key": "P40-report",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-original-trial-and-source-costs-2026-10-09.md",
+      "blob": "5ad719891cc98a10da2630500b0375dcac620edf",
+      "identity": {
+        "UTF8Bytes": 16110,
+        "LF": 241,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "588474d1c3f2da2779c349a87e22e5df87f6c8f8f48a063a02c3278552d096d9",
+        "gitBlobSHA1": "5ad719891cc98a10da2630500b0375dcac620edf"
+      },
+      "commit": "c453b9ea08b3dc3d18f73d3d2fb1251e45fee5ff",
+      "tree": "8ffb74194b19ba8d5d46834d9f339b4b093f2926",
+      "actualLeafBound": true,
+      "freshCGPScope": "Full LF 1–241",
+      "use": "Fresh complete report orientation and actual publication history",
+      "companionSourceLedgersFreshlyRead": false
+    }
+  ],
+  "P40CompleteReadingFinishedUTC": "2026-10-09 05:26:32 UTC",
+  "otherFullDedupReads": [
+    {
+      "key": "TP",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch13-two-terminal-source.md",
+      "blob": "6cbf46554e4bf8feff8df5de2e9d5a60c0f5b8b7",
+      "identity": {
+        "UTF8Bytes": 20435,
+        "LF": 327,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "22b5fe857aa35153d000355507bd58bf3945f6fbe0bdbc0f9dc368a71aa7873b",
+        "gitBlobSHA1": "6cbf46554e4bf8feff8df5de2e9d5a60c0f5b8b7"
+      },
+      "commit": "0c683707cc4ddedc252f4b73759ff85fe62d47ea",
+      "tree": "342757e594dde964e718c40c7554448fdde22eb5",
+      "actualLeafBound": true,
+      "freshCGPScope": "Full LF 1–327",
+      "use": "Source dedup / boundary only, not an additional CGP theorem premise",
+      "reviewScopeNote": "This named object itself read whole"
+    },
+    {
+      "key": "TPr",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch13-two-terminal-source-review.md",
+      "blob": "f5e85ece1cbdb7b75f124d4f1fa1c7a3f5faaf9d",
+      "identity": {
+        "UTF8Bytes": 17677,
+        "LF": 167,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "e0f84401b1f3a54df24f3a6b8c82c1ee90a49ceda602b3123d57baf0e5d29fd0",
+        "gitBlobSHA1": "f5e85ece1cbdb7b75f124d4f1fa1c7a3f5faaf9d"
+      },
+      "commit": "0c683707cc4ddedc252f4b73759ff85fe62d47ea",
+      "tree": "342757e594dde964e718c40c7554448fdde22eb5",
+      "actualLeafBound": true,
+      "freshCGPScope": "Full LF 1–167",
+      "use": "Source dedup / boundary only, not an additional CGP theorem premise",
+      "reviewScopeNote": "This named object itself read whole"
+    },
+    {
+      "key": "AP",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch12-thermal-articulation-reduction.md",
+      "blob": "3164c01256292ee12819ca2c267659a7ba82f288",
+      "identity": {
+        "UTF8Bytes": 18060,
+        "LF": 265,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "5d2b3efb82dc659bc4df19c637c3b1fa03275abae60af03b68bb9f812c3744ac",
+        "gitBlobSHA1": "3164c01256292ee12819ca2c267659a7ba82f288"
+      },
+      "commit": "0c683707cc4ddedc252f4b73759ff85fe62d47ea",
+      "tree": "342757e594dde964e718c40c7554448fdde22eb5",
+      "actualLeafBound": true,
+      "freshCGPScope": "Full LF 1–265",
+      "use": "Source dedup / boundary only, not an additional CGP theorem premise",
+      "reviewScopeNote": "This named object itself read whole"
+    },
+    {
+      "key": "APr",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch12-thermal-articulation-review.md",
+      "blob": "2e99f68d8bef67a1c93673645a15178d3adea9f1",
+      "identity": {
+        "UTF8Bytes": 8312,
+        "LF": 49,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "7b2537bc497c814d2959d35d6da4405f1b7a92bc43229cff386afe64105ae821",
+        "gitBlobSHA1": "2e99f68d8bef67a1c93673645a15178d3adea9f1"
+      },
+      "commit": "0c683707cc4ddedc252f4b73759ff85fe62d47ea",
+      "tree": "342757e594dde964e718c40c7554448fdde22eb5",
+      "actualLeafBound": true,
+      "freshCGPScope": "Full LF 1–49",
+      "use": "Source dedup / boundary only, not an additional CGP theorem premise",
+      "reviewScopeNote": "This named object itself read whole"
+    },
+    {
+      "key": "RHC",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-response-height-and-cycle-obstruction.md",
+      "blob": "5ec7d83fb4d4006a296903558e04a773675be2ee",
+      "identity": {
+        "UTF8Bytes": 24743,
+        "LF": 327,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "85c5eb239c1a1d11aecd01e0a8d70e36659e0e2856800cb7a1d03524ebee8f07",
+        "gitBlobSHA1": "5ec7d83fb4d4006a296903558e04a773675be2ee"
+      },
+      "commit": "0c683707cc4ddedc252f4b73759ff85fe62d47ea",
+      "tree": "342757e594dde964e718c40c7554448fdde22eb5",
+      "actualLeafBound": true,
+      "freshCGPScope": "Full LF 1–327",
+      "use": "Source dedup / boundary only, not an additional CGP theorem premise",
+      "reviewScopeNote": "Companion review not freshly read during CGP"
+    },
+    {
+      "key": "SPC",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/stopped-core-capacity-and-odd-union-remainder.md",
+      "blob": "a637eb6992cb0c380ac1edc4a5c1e38517e2d18a",
+      "identity": {
+        "UTF8Bytes": 21956,
+        "LF": 244,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "c92ccbd9edc7c24f586d41582ecdd974b4e8f93ab73ea963f7c42f3ba01bb9e2",
+        "gitBlobSHA1": "a637eb6992cb0c380ac1edc4a5c1e38517e2d18a"
+      },
+      "commit": "0c683707cc4ddedc252f4b73759ff85fe62d47ea",
+      "tree": "342757e594dde964e718c40c7554448fdde22eb5",
+      "actualLeafBound": true,
+      "freshCGPScope": "Full LF 1–244",
+      "use": "Source dedup / boundary only, not an additional CGP theorem premise",
+      "reviewScopeNote": "Companion review not freshly read during CGP"
+    },
+    {
+      "key": "AB",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-active-boundary-padding-interface.md",
+      "blob": "8bae8ab5597e92c8f744fd895df9dbc31930e053",
+      "identity": {
+        "UTF8Bytes": 23498,
+        "LF": 329,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "6b56cdf259e2988d473d0bbc686895bbc18734183407439c5e9dff74f86bc06c",
+        "gitBlobSHA1": "8bae8ab5597e92c8f744fd895df9dbc31930e053"
+      },
+      "commit": "0c683707cc4ddedc252f4b73759ff85fe62d47ea",
+      "tree": "342757e594dde964e718c40c7554448fdde22eb5",
+      "actualLeafBound": true,
+      "freshCGPScope": "Full LF 1–329",
+      "use": "Source dedup / boundary only, not an additional CGP theorem premise",
+      "reviewScopeNote": "Companion review not freshly read during CGP"
+    },
+    {
+      "key": "EP",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/retained-boundary-trial-memo.md",
+      "blob": "3f613283827d2ca6fde54197caef8c2266edbd60",
+      "identity": {
+        "UTF8Bytes": 14425,
+        "LF": 234,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "66e37e5456f62c424f54c405dd4b0dbd01e67db3b01063268c5e1942a5c585dd",
+        "gitBlobSHA1": "3f613283827d2ca6fde54197caef8c2266edbd60"
+      },
+      "commit": "0c683707cc4ddedc252f4b73759ff85fe62d47ea",
+      "tree": "342757e594dde964e718c40c7554448fdde22eb5",
+      "actualLeafBound": true,
+      "freshCGPScope": "Full LF 1–234",
+      "use": "Source dedup / boundary only, not an additional CGP theorem premise",
+      "reviewScopeNote": "Companion review not freshly read during CGP"
+    },
+    {
+      "key": "OSN",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/one-spin-current-normalizer-audit.md",
+      "blob": "400c861c3246fc6ecd22f2e91e9339f74aff1c01",
+      "identity": {
+        "UTF8Bytes": 12207,
+        "LF": 159,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "452fb511d63b24519b581b5a7fcc7a96ba498211a9549aabeb9bf0c1552528d2",
+        "gitBlobSHA1": "400c861c3246fc6ecd22f2e91e9339f74aff1c01"
+      },
+      "commit": "0c683707cc4ddedc252f4b73759ff85fe62d47ea",
+      "tree": "342757e594dde964e718c40c7554448fdde22eb5",
+      "actualLeafBound": true,
+      "freshCGPScope": "Full LF 1–159",
+      "use": "Source dedup / boundary only, not an additional CGP theorem premise",
+      "reviewScopeNote": "This named object itself read whole"
+    },
+    {
+      "key": "OSNr",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-one-spin-current-normalizer-audit.md",
+      "blob": "8093b91088718c81fa9cf7099764a8b289a39171",
+      "identity": {
+        "UTF8Bytes": 12110,
+        "LF": 121,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "c62967c31cd7890b03aa393df51b267682e984060ecd8eeb0619af4df6d7f2ba",
+        "gitBlobSHA1": "8093b91088718c81fa9cf7099764a8b289a39171"
+      },
+      "commit": "0c683707cc4ddedc252f4b73759ff85fe62d47ea",
+      "tree": "342757e594dde964e718c40c7554448fdde22eb5",
+      "actualLeafBound": true,
+      "freshCGPScope": "Full LF 1–121",
+      "use": "Source dedup / boundary only, not an additional CGP theorem premise",
+      "reviewScopeNote": "This named object itself read whole"
+    }
+  ],
+  "selectedDedupReads": [
+    {
+      "key": "PF",
+      "path": "work/positive-field-singleton-response.md",
+      "blob": "2c61d53de3ea2c0a06a18781978b7428a251ef20",
+      "identity": {
+        "UTF8Bytes": 26050,
+        "LF": 476,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "b07b6957d484dbb5411e8167183afa05b7eb0a5965aabdeed6bcdc293deef5ac",
+        "gitBlobSHA1": "2c61d53de3ea2c0a06a18781978b7428a251ef20"
+      },
+      "freshScope": "LF1–90 only; full fetch identity is not full semantic reading",
+      "use": "Orientation only; not a CGP theorem premise"
+    },
+    {
+      "key": "Sparse-pin trimming",
+      "path": "work/sparse-pin-trimming.md",
+      "blob": "9b38c9a8b9902a2459a49119e4b7baef57425d16",
+      "identity": {
+        "UTF8Bytes": 25458,
+        "LF": 451,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "7c3a64ecd22c4d7a164553d15be4166ec696259083f9db459cbf1021885fa42c",
+        "gitBlobSHA1": "9b38c9a8b9902a2459a49119e4b7baef57425d16"
+      },
+      "freshScope": "LF1–110 only",
+      "use": "Orientation only; not a CGP theorem premise"
+    },
+    {
+      "key": "336 ENTRY/README",
+      "freshScope": "Full 67/91 LF as navigation only",
+      "use": "Navigation, no proof premise"
+    }
+  ],
+  "NIReceivedNavigationOnly": {
+    "receivedUTC": "2026-10-09 05:30:18 UTC or earlier as recorded in collaboration messages",
+    "scope": "NI reported 9 whole old sources, 1953 LF, plus local LOC navigation. This author did not fetch/read these through that message and adopts none as an additional CGP premise.",
+    "highlightedSources": [
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/pinned-ghs-macroscopic-defect.md",
+        "blob": "1f87808f431124106d803016a70bf63693fd09af",
+        "receivedBoundary": "Physical single-pin plus field; no reported completed query bridge"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit/work/overlap-pin-current.md",
+        "blob": "89a3fb476262a63db33bb27919d60326abfa9396",
+        "receivedBoundary": "Overlap pins rho=sigma sigma', not physical plus pins"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/positive-tilt-source-multiplicity.md",
+        "blob": "61db9d730820f9b51ea61623ea0a2c796170acb7",
+        "receivedBoundary": "Positive-field Taylor source law with its own normalizer, not hard-pin sector mixture"
+      }
+    ],
+    "independentReviewEligibility": "NI has received no CGP proof from this author before freeze and supplied no new mathematical input."
+  },
+  "authorSelfReconstruction": [
+    {
+      "range": "CGP1–3 and unnumbered setup",
+      "check": "Original one-generating-pair plus vacuum and independent target law; complete integer-current and physical-label conventions; no cQ substitution. Original complete clock and CT scope correctly cited."
+    },
+    {
+      "range": "CGP4",
+      "check": "Pointwise actual OC answer loss J<=xi, followed by Holder on the original product mark/history law. No conditional independence used."
+    },
+    {
+      "range": "CGP5–7",
+      "check": "Terminal measurable event of all origins in Q_MR and actual full Gaussian clock; component escape bounds its complement in original P; Markov and Holder. Query endpoints need one lattice-step buffer. Number bound uses w>=exp(-3M^2/2). Terminal filter is not called predictable."
+    },
+    {
+      "range": "CGP8–10",
+      "check": "Same original completed labels and 1/j; ST ray map and exact cost credited. Slice count <=2MR+3 from all actual endpoints in Q_(MR+1). Probability collision sum >=1/N with zero j excluded."
+    },
+    {
+      "range": "CGP11–12",
+      "check": "Actual completed spatial tail via CT/Holder supplies retained mass; nonnegative U mean lower bound keeps original j and original V. Fix M after m0,Bp then let R grow. V>=cR^3lambda and lambda>=1. Lower U does not lower true C<=U."
+    },
+    {
+      "range": "CGP13 and plus-pin expansion",
+      "check": "Finite connected H and nonbridge e ensure D connected and all even-source correlations positive. Plus indicator expansion uses even denominator and odd numerator; toggle y in pin set gives exact source-sector mixture."
+    },
+    {
+      "range": "CGP14",
+      "check": "Four total source sums give exact finite deletion difference; algebra checked directly without derivative/integration approximation. Covariance term retained. Plus-pin GKS provides nonnegative physical response and b/a in [0,1], no sign assigned to individual sectors."
+    },
+    {
+      "range": "CGP15",
+      "check": "Z_B>=1; weak two prospective original sources imply g_H(A)<=(1+t)epsilon; r<=Lambda Gstar; 1/(1-pbar)<=1+t. Absolute value bound applies to one full mixed-sector term, not the whole response."
+    },
+    {
+      "range": "Zero branches and limits",
+      "check": "No query means zero mismatch mass; j=0 costs have zero weighted convention. Underlying complete component is not declared terminal-measurable. Extended costs remain allowed infinite. Local pin lemma has no critical/adaptive passage claim. No new entropy or terminal-energy lower bound."
+    }
+  ],
+  "noveltyAndUnpaidBoundary": {
+    "newClaimed": "Actual-completion whole-trace geometry from PCC/CT/OC and actual-measure divergence of P40 ST's specific single-ray dominating envelope; exact elementary finite plus-pin sector accounting.",
+    "credited": "PCC full P clock; CT complete-component spatial tail and Gaussian comparison; OC true completion domination; P40 OT legal odd trial; P40 ST slice geometry, ray envelope and diagonal calculation.",
+    "notClaimed": [
+      "positive odd-spin terminal capture",
+      "positive plus-pin bulk floor",
+      "uniform bound on actual OT11 covariance",
+      "vanishing remaining source occupation",
+      "TIP law transfer",
+      "strong kernel response is a residual spin measurement",
+      "source-sector reweighting without its normalizer",
+      "a general impossibility theorem",
+      "a new independent ancestor review"
+    ],
+    "exactRemainingQuantities": [
+      "actual same-beta two-label G_H/(m_H m_H) cost with 1/j",
+      "full weighted signed sum and covariance in CGP14 under a matched terminal spin law",
+      "target bulk overlap in the allowed actual active pool",
+      "P40 SG original-history inverse-source remainder and target logarithm"
+    ],
+    "originalO1ThroughO5": "OPEN"
+  },
+  "identityOnlyHelper": {
+    "author": "/root/native_query_intake",
+    "provenance": "Self-written pure JavaScript UTF-8/SHA256/Git-SHA1 routine from preceding PCC phase, reused; no received helper executed",
+    "sourceIdentity": {
+      "UTF8Bytes": 3137,
+      "LF": 15,
+      "CR": 0,
+      "trailingLF": false,
+      "SHA256": "89e3d1f76478a0d20e5da9ed7434f9f2f78d16a31729a6ee220dfb890e66d975",
+      "gitBlobSHA1": "c5e84fc49fd3392da03f9758849f24b3e80c20c5"
+    },
+    "calibration": [
+      {
+        "text": "",
+        "identity": {
+          "UTF8Bytes": 0,
+          "LF": 0,
+          "CR": 0,
+          "trailingLF": false,
+          "SHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "gitBlobSHA1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+        }
+      },
+      {
+        "text": "abc",
+        "identity": {
+          "UTF8Bytes": 3,
+          "LF": 0,
+          "CR": 0,
+          "trailingLF": false,
+          "SHA256": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+          "gitBlobSHA1": "f2ba8f84ab5c1bce84a7b441cb1959cfc7093b7f"
+        }
+      },
+      {
+        "text": "a\n",
+        "identity": {
+          "UTF8Bytes": 2,
+          "LF": 1,
+          "CR": 0,
+          "trailingLF": true,
+          "SHA256": "87428fc522803d31065e7bce3cf03fe475096631e5e07bbd7a0fde60c4cf25c7",
+          "gitBlobSHA1": "78981922613b2afb6025042ff6bd878ac1994e85"
+        }
+      },
+      {
+        "text": "😀\n",
+        "identity": {
+          "UTF8Bytes": 5,
+          "LF": 1,
+          "CR": 0,
+          "trailingLF": true,
+          "SHA256": "d744e0ee836148320d73e0d69631b60cc9eb4ec732cf9d78afd0d70661fcff31",
+          "gitBlobSHA1": "b41d3dbc54bd11bd42b47123dd20d9527191493d"
+        }
+      }
+    ],
+    "role": "Exact strings, bytes, raw LF/CR counts and cryptographic identities only; no mathematical verification"
+  },
+  "preservedObjects": {
+    "PCCMain": "be0d54a86ae5b9b54fa1bfdb08b4fb0ab469250d",
+    "PCCMetadata": "090ec0ac228ea1633c59bfc589c71bdd155eea46",
+    "P40": "All original canonical source blobs unchanged",
+    "allOtherUnits": "Read-only",
+    "refs": "No update",
+    "Forum": "No external communication"
+  },
+  "freezeProcedure": {
+    "mainAlreadyCreatedAndReadWhole": true,
+    "metadataCreatedOnlyAfterThisPreparation": true,
+    "willFetchMetadataWholeAndCompareExact": true,
+    "willPrintAndReadAllReturnedMetadataLines": true,
+    "finalTwoObjectReceipt": "Reported only after actual final whole fetches",
+    "noFutureFinalTimePrefilled": true
+  }
+}

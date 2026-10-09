@@ -1,0 +1,13 @@
+# Author role and actual execution: FUI-v1
+
+New mathematical author: /root/new_unit_intake. Root assigned the original near-complete full-target fourth-moment/UI problem and received provisional estimates, but supplied no new proof step or repair. Foundation is the designated nonauthor reviewer and separately froze its old-source preparation before candidate access. It has provided only existing source navigation and no FUI derivation.
+
+The author previously independently reviewed AE. Foundation authored NQ and AE and coauthored NC; transport independently reviewed NQ. Those antecedent roles and review votes remain their actual history and are not multiplied by this application. The old supported-predictor, full-target odd L2 and scalar full-energy results remain NQ's. The new result is an explicit additional variance/strength budget paying the full-target random-square replacement.
+
+The analytic path was: actual covariance Cauchy–Schwarz; a dimension-free Riesz factorization; signed-signal subGaussian control of the true linear projection; retain the separate smaller real variance in a tail integral; apply the resulting fourth moment to the exact NQ26 square difference. An earlier provisional bound using only the subGaussian proxy was improved before freeze by retaining its actual variance. No earlier frozen manuscript was revised for that improvement.
+
+Source preparation was frozen before writing the new main. Actual local source reading is fresh full NQ241 and review138, fresh selected AE55–145 and review32–50, and retained complete AE273/review112 at the same identities. Thus fresh full is379 LF, fresh selected110 LF, retained disjoint275 LF. Source copies and metadata are not mathematical tests. The bounded external-search scope is separately recorded and supplies no premise asserting cubic inverse-covariance signs.
+
+Zero mathematical programs, enumerations, numeric scans, symbolic packages, simulations and received helpers were run. Python metadata operations are exclusively uv run --no-project python. The source-preparation operation verifies/copies identities; the final author freeze verifies that preparation and binds this complete packet. Successful actual execution counts are in metadata-execution.json. All writes remain in this new scratch directory; repository, remote, other units and all old frozen packets are unchanged.
+
+The main is author-frozen pending complete nonauthor review. The joint moment budget is not the unrestricted all-strength theorem; it pays a growth regime. There is no claim of a positive critical non-Gaussian amplitude, physical quotient even-information disappearance, or solution of the original conformal-limit problem.

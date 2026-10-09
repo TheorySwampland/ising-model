@@ -1,0 +1,693 @@
+{
+  "schema": "ising-3.3.3-independent-review-source-and-freeze-v1",
+  "logicalDirectory": "review-nonlocal-allocation-compression",
+  "mainName": "review-nonlocal-compression-and-odd-even-deficit.md",
+  "metadataName": "source-and-freeze.json",
+  "repository": "ACACIA0047/ising-model",
+  "ownPrefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/",
+  "preparedUTC": "2026-10-09 06:13:54 UTC",
+  "reviewer": "/root/native_query_intake",
+  "subjectAuthor": "retained_profile_continuation",
+  "verdict": {
+    "status": "PASS",
+    "mandatoryMathematicalCorrections": 0,
+    "mandatoryScopeCorrections": 0,
+    "mandatorySourceOrRoleCorrections": 0,
+    "outstandingDefects": [],
+    "authorClarificationsRequested": 0,
+    "newCompleteReviewVotes": 1,
+    "newAncestorReviewVotes": 0
+  },
+  "independence": {
+    "firstNewProofExposure": {
+      "start": {
+        "current_time": "2026-10-09 06:06:48 UTC"
+      },
+      "finish": {
+        "current_time": "2026-10-09 06:06:49 UTC"
+      },
+      "authorFreeze": "2026-10-09 06:04:50 UTC",
+      "preExposureProofContribution": false
+    },
+    "preFreezeProofContribution": false,
+    "postFreezeRepairContribution": false,
+    "rootRole": "Task and old-source navigation only; no new proof contribution reported or received",
+    "reviewerOlderRoles": [
+      "Author of TPC, DPS, PCC and CGP",
+      "Complete reviewer of PAT and TSD",
+      "Current OC author was the separate nonauthor PCC reviewer"
+    ],
+    "oldRolesDoNotBecomeVotes": true,
+    "oldNSOriginalCompletionOC": "Different manuscript and experiment; not a proof premise of this finite coarsening theorem",
+    "authorOnlyNewMathematicalAuthor": true
+  },
+  "subject": {
+    "logicalDirectory": "nonlocal-allocation-compression",
+    "mainName": "nonlocal-compression-and-odd-even-deficit.md",
+    "authorReportedFinalFreezeUTC": "2026-10-09 06:04:50 UTC",
+    "main": {
+      "identity": {
+        "UTF8Bytes": 17803,
+        "LF": 237,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "740ae1d0b49afaee1b8c39b4577c962ff58f1d9d79be5528fc5d97553261fb4c",
+        "gitBlobSHA1": "9ad43d6e5f2f9d5dd952c7f9fa20a56300ac9f9f"
+      },
+      "actualCompleteFetched": true,
+      "semanticRanges": [
+        [
+          1,
+          120
+        ],
+        [
+          121,
+          237
+        ]
+      ],
+      "unchanged": true
+    },
+    "metadata": {
+      "identity": {
+        "UTF8Bytes": 16519,
+        "LF": 328,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "8c1a6589228204cc3e82e8913a1191db7a6b77bff3cbd6b64755b89ce62636fb",
+        "gitBlobSHA1": "26575d966cb73bda579ff6bdf568b3d3baaeed9f"
+      },
+      "actualCompleteFetched": true,
+      "semanticRanges": [
+        [
+          1,
+          170
+        ],
+        [
+          171,
+          328
+        ]
+      ],
+      "unchanged": true
+    }
+  },
+  "reviewMain": {
+    "identity": {
+      "UTF8Bytes": 20231,
+      "LF": 137,
+      "CR": 0,
+      "trailingLF": true,
+      "SHA256": "47904de23bd4c5f1aca73379180b985c3a6bd854bf83b6721f531de41140e29e",
+      "gitBlobSHA1": "8490bd93e7172645b86872f113661a83f8f227ed"
+    },
+    "remoteCreateResult": {
+      "sha": "8490bd93e7172645b86872f113661a83f8f227ed"
+    },
+    "createdUTC": "2026-10-09 06:12:32 UTC",
+    "fullStringReadbackUTC": "2026-10-09 06:12:33 UTC",
+    "wholeReadbackDisplayedRanges": [
+      [
+        1,
+        70
+      ],
+      [
+        71,
+        137
+      ]
+    ],
+    "fullReadbackReadingFinishedUTC": "2026-10-09 06:12:36 UTC",
+    "exactWholeStringEqual": true
+  },
+  "coverage": {
+    "numbered": "All OC1–OC25",
+    "unnumbered": "Every argument, graph statement, conditional law, symmetry, finite-noise approximation, source/denominator comparison, attribution and scope paragraph",
+    "proofGroups": [
+      {
+        "labels": "OC1–OC6",
+        "reconstruction": "Original centered targets; replica-interchange cross-term cancellation; exact two-energy difference; covariance tower identity; at most three hard source sites."
+      },
+      {
+        "labels": "OC7–OC12",
+        "reconstruction": "All induced edges by coordinate distances; square/bridge partition and six pair terms in C; bijective replica-to-allocation weight; original Z_beta squared event mass."
+      },
+      {
+        "labels": "OC13–OC17",
+        "reconstruction": "Actual doubled-square/chain source correlations; independent BSC parity likelihood; exact 1+theta^2 m^2 posterior denominator, covariance, and two-point posterior variance."
+      },
+      {
+        "labels": "OC18",
+        "reconstruction": "Odd predictor increment identically zero on gate; even increment strictly positive; both complementary color events and exact gamma."
+      },
+      {
+        "labels": "OC19–OC21",
+        "reconstruction": "Every hard core history, exact source-free vertex trace, color-factorized normalized core spin law, complete original replica fourth moment."
+      },
+      {
+        "labels": "OC22–OC24",
+        "reconstruction": "Six-channel common coupling; same record label spaces; bounded variational continuity with 4 K^2 epsilon; both target bounds; strict finite margin at unchanged C and delta."
+      },
+      {
+        "labels": "OC25 and final scope",
+        "reconstruction": "Actual product-sign Gaussian channel with squared reliability; independent coordinate errors; quotient measurability; nested q-only statistics; distinct replica and color involutions; finite induced-graph boundary."
+      }
+    ],
+    "mathematicalProgramsUsed": false
+  },
+  "sourceBinding": {
+    "actualCommit": "0c683707cc4ddedc252f4b73759ff85fe62d47ea",
+    "actualCommitTreeSHA": "342757e594dde964e718c40c7554448fdde22eb5",
+    "actualRecursiveTreeFetched": true,
+    "entries": 9275,
+    "truncated": false,
+    "commitSHAWasNotUsedAsTreeSHA": true,
+    "eightActualBodiesBound": true,
+    "allAuthorReportedPathBindings": [
+      {
+        "id": "QB",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/query-bridge.md",
+        "sha": "a80f73033dfcb39047a21e33364d5980e2d33ef0",
+        "size": 27755,
+        "semanticRead": true
+      },
+      {
+        "id": "QBR",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/query-bridge-review.md",
+        "sha": "4b58093aaeaaa0c65595b6faa0eab02ea66794fb",
+        "size": 12509,
+        "semanticRead": true
+      },
+      {
+        "id": "SCO",
+        "path": "research/critical-3d-ising-conformal-limit-defect/msg/source-conditioned-color-obstruction.md",
+        "sha": "99c7dc244f7b3934dce432284b8474bde1190596",
+        "size": 10243,
+        "semanticRead": true
+      },
+      {
+        "id": "SCOR",
+        "path": "research/critical-3d-ising-conformal-limit-defect/msg/source-conditioned-color-obstruction-review.md",
+        "sha": "4e02a535e51e239a78cb0621b96ac5f7ee41acfc",
+        "size": 6476,
+        "semanticRead": true
+      },
+      {
+        "id": "TP",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch13-two-terminal-source.md",
+        "sha": "6cbf46554e4bf8feff8df5de2e9d5a60c0f5b8b7",
+        "size": 20435,
+        "semanticRead": true
+      },
+      {
+        "id": "TPR",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch13-two-terminal-source-review.md",
+        "sha": "f5e85ece1cbdb7b75f124d4f1fa1c7a3f5faaf9d",
+        "size": 17677,
+        "semanticRead": true
+      },
+      {
+        "id": "AP",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch12-thermal-articulation-reduction.md",
+        "sha": "3164c01256292ee12819ca2c267659a7ba82f288",
+        "size": 18060,
+        "semanticRead": true
+      },
+      {
+        "id": "APR",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch12-thermal-articulation-review.md",
+        "sha": "2e99f68d8bef67a1c93673645a15178d3adea9f1",
+        "size": 8312,
+        "semanticRead": true
+      },
+      {
+        "id": "ACO",
+        "path": "research/critical-3d-ising-conformal-limit-defect/msg/allocation-covariance-obstruction.md",
+        "sha": "b206c55a09dcc95d51aaa59eda51e938ec8292c4",
+        "size": 9112,
+        "semanticRead": false
+      },
+      {
+        "id": "AD",
+        "path": "research/critical-3d-ising-conformal-limit-defect/msg/allocation-deficit.md",
+        "sha": "d4c85cc95b6ae0b86461bc33b24c3f620074e542",
+        "size": 8910,
+        "semanticRead": false
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/output/batch-14.md",
+        "sha": "693acf847b103eb7f36d058a1621b24032cc70f5",
+        "size": 21513,
+        "semanticRead": false
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch14-posterior-critical-mixture.md",
+        "sha": "bd70f6eafabb212d359a8ad6861fd4a989fd7ed0",
+        "size": 21265,
+        "semanticRead": false
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch14-posterior-critical-mixture-review.md",
+        "sha": "7453e8c4809eb79117ab896c1133e45b771682b9",
+        "size": 16841,
+        "semanticRead": false
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch14-cycle-source-compensation.md",
+        "sha": "95f140c4d91008e335dafa7ab60396e7eef1ce1f",
+        "size": 26026,
+        "semanticRead": false
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch14-cycle-source-compensation-review.md",
+        "sha": "1eff8808fa478a07b949255a7803c5383dc2a007",
+        "size": 28173,
+        "semanticRead": false
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch14-local-record-ceiling.md",
+        "sha": "3222e22f718896c7d98004a484f2092836ded743",
+        "size": 19696,
+        "semanticRead": false
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch14-local-record-ceiling-review.md",
+        "sha": "625887d19e6eabc3b418426fef814b14983b59c4",
+        "size": 22660,
+        "semanticRead": false
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch14-spatial-field-transport.md",
+        "sha": "482ff835cd2e7797c3915607cb17c721c40e0c6b",
+        "size": 27991,
+        "semanticRead": false
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch14-spatial-field-transport-review.md",
+        "sha": "f0862612ed2d1eb80bdfe5ab331faaa80a84b0ad",
+        "size": 36738,
+        "semanticRead": false
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "QB",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/query-bridge.md",
+      "commit": "0c683707cc4ddedc252f4b73759ff85fe62d47ea",
+      "tree": "342757e594dde964e718c40c7554448fdde22eb5",
+      "actualBlobFetched": true,
+      "identity": {
+        "UTF8Bytes": 27755,
+        "LF": 574,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "a9f3af045f852f2c87d4365bc8604020bc201e51a20cce74cce7cc3c7be43bca",
+        "gitBlobSHA1": "a80f73033dfcb39047a21e33364d5980e2d33ef0"
+      },
+      "actualLeaf": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/query-bridge.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "a80f73033dfcb39047a21e33364d5980e2d33ef0",
+        "size": 27755,
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/a80f73033dfcb39047a21e33364d5980e2d33ef0"
+      },
+      "reviewerReading": {
+        "fresh": "complete",
+        "ranges": [
+          [
+            1,
+            145
+          ],
+          [
+            146,
+            300
+          ],
+          [
+            301,
+            440
+          ],
+          [
+            441,
+            574
+          ]
+        ],
+        "prior": "No prior complete reading relied on",
+        "use": "Existing physical allocation definitions, odd/even decomposition and exact legal coordinate-certificate scope; finite current construction is separately proved."
+      }
+    },
+    {
+      "id": "QBR",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/query-bridge-review.md",
+      "commit": "0c683707cc4ddedc252f4b73759ff85fe62d47ea",
+      "tree": "342757e594dde964e718c40c7554448fdde22eb5",
+      "actualBlobFetched": true,
+      "identity": {
+        "UTF8Bytes": 12509,
+        "LF": 129,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "ff6e740f0e55fec159e6952788b403c64527aed47cf908656fa28a9f3a9f03f2",
+        "gitBlobSHA1": "4b58093aaeaaa0c65595b6faa0eab02ea66794fb"
+      },
+      "actualLeaf": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/query-bridge-review.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "4b58093aaeaaa0c65595b6faa0eab02ea66794fb",
+        "size": 12509,
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/4b58093aaeaaa0c65595b6faa0eab02ea66794fb"
+      },
+      "reviewerReading": {
+        "fresh": "complete",
+        "ranges": [
+          [
+            1,
+            70
+          ],
+          [
+            71,
+            129
+          ]
+        ],
+        "prior": "No prior complete reading relied on",
+        "use": "Existing complete query-bridge review; no new ancestor vote."
+      }
+    },
+    {
+      "id": "SCO",
+      "path": "research/critical-3d-ising-conformal-limit-defect/msg/source-conditioned-color-obstruction.md",
+      "commit": "0c683707cc4ddedc252f4b73759ff85fe62d47ea",
+      "tree": "342757e594dde964e718c40c7554448fdde22eb5",
+      "actualBlobFetched": true,
+      "identity": {
+        "UTF8Bytes": 10243,
+        "LF": 203,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "c1c4940071368aebc72cba579aae6629788bf6fc830efa80549e29796e3611a8",
+        "gitBlobSHA1": "99c7dc244f7b3934dce432284b8474bde1190596"
+      },
+      "actualLeaf": {
+        "path": "research/critical-3d-ising-conformal-limit-defect/msg/source-conditioned-color-obstruction.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "99c7dc244f7b3934dce432284b8474bde1190596",
+        "size": 10243,
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/99c7dc244f7b3934dce432284b8474bde1190596"
+      },
+      "reviewerReading": {
+        "fresh": "complete",
+        "ranges": [
+          [
+            1,
+            111
+          ],
+          [
+            112,
+            203
+          ]
+        ],
+        "prior": "Prior NI navigation is not my reading",
+        "use": "Distinguish old source-conditioned FK allocation tilt from the new original-law output conditioning."
+      }
+    },
+    {
+      "id": "SCOR",
+      "path": "research/critical-3d-ising-conformal-limit-defect/msg/source-conditioned-color-obstruction-review.md",
+      "commit": "0c683707cc4ddedc252f4b73759ff85fe62d47ea",
+      "tree": "342757e594dde964e718c40c7554448fdde22eb5",
+      "actualBlobFetched": true,
+      "identity": {
+        "UTF8Bytes": 6476,
+        "LF": 43,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "215095f5208f925fc6235fda8020f372dda74f8dabc966a01e6245525da6228a",
+        "gitBlobSHA1": "4e02a535e51e239a78cb0621b96ac5f7ee41acfc"
+      },
+      "actualLeaf": {
+        "path": "research/critical-3d-ising-conformal-limit-defect/msg/source-conditioned-color-obstruction-review.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "4e02a535e51e239a78cb0621b96ac5f7ee41acfc",
+        "size": 6476,
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/4e02a535e51e239a78cb0621b96ac5f7ee41acfc"
+      },
+      "reviewerReading": {
+        "fresh": "complete",
+        "ranges": [
+          [
+            1,
+            43
+          ]
+        ],
+        "prior": "Prior NI navigation is not my reading",
+        "use": "Existing complete source-conditioned obstruction review; no new ancestor vote."
+      }
+    },
+    {
+      "id": "TP",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch13-two-terminal-source.md",
+      "commit": "0c683707cc4ddedc252f4b73759ff85fe62d47ea",
+      "tree": "342757e594dde964e718c40c7554448fdde22eb5",
+      "actualBlobFetched": true,
+      "identity": {
+        "UTF8Bytes": 20435,
+        "LF": 327,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "22b5fe857aa35153d000355507bd58bf3945f6fbe0bdbc0f9dc368a71aa7873b",
+        "gitBlobSHA1": "6cbf46554e4bf8feff8df5de2e9d5a60c0f5b8b7"
+      },
+      "actualLeaf": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch13-two-terminal-source.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "6cbf46554e4bf8feff8df5de2e9d5a60c0f5b8b7",
+        "size": 20435,
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/6cbf46554e4bf8feff8df5de2e9d5a60c0f5b8b7"
+      },
+      "reviewerReading": {
+        "fresh": "selected",
+        "ranges": [
+          [
+            9,
+            86
+          ]
+        ],
+        "prior": "Retained complete 327 LF personal reading in CGP source intake at same blob",
+        "use": "Two-terminal trace and effective-law provenance; new OC20 evaluated directly with its observed likelihood."
+      }
+    },
+    {
+      "id": "TPR",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch13-two-terminal-source-review.md",
+      "commit": "0c683707cc4ddedc252f4b73759ff85fe62d47ea",
+      "tree": "342757e594dde964e718c40c7554448fdde22eb5",
+      "actualBlobFetched": true,
+      "identity": {
+        "UTF8Bytes": 17677,
+        "LF": 167,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "e0f84401b1f3a54df24f3a6b8c82c1ee90a49ceda602b3123d57baf0e5d29fd0",
+        "gitBlobSHA1": "f5e85ece1cbdb7b75f124d4f1fa1c7a3f5faaf9d"
+      },
+      "actualLeaf": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch13-two-terminal-source-review.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "f5e85ece1cbdb7b75f124d4f1fa1c7a3f5faaf9d",
+        "size": 17677,
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/f5e85ece1cbdb7b75f124d4f1fa1c7a3f5faaf9d"
+      },
+      "reviewerReading": {
+        "fresh": "selected",
+        "ranges": [
+          [
+            1,
+            41
+          ]
+        ],
+        "prior": "Retained complete 167 LF personal reading in CGP source intake at same blob",
+        "use": "Existing review of branch trace and finite terminal normalizers."
+      }
+    },
+    {
+      "id": "AP",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch12-thermal-articulation-reduction.md",
+      "commit": "0c683707cc4ddedc252f4b73759ff85fe62d47ea",
+      "tree": "342757e594dde964e718c40c7554448fdde22eb5",
+      "actualBlobFetched": true,
+      "identity": {
+        "UTF8Bytes": 18060,
+        "LF": 265,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "5d2b3efb82dc659bc4df19c637c3b1fa03275abae60af03b68bb9f812c3744ac",
+        "gitBlobSHA1": "3164c01256292ee12819ca2c267659a7ba82f288"
+      },
+      "actualLeaf": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch12-thermal-articulation-reduction.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "3164c01256292ee12819ca2c267659a7ba82f288",
+        "size": 18060,
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/3164c01256292ee12819ca2c267659a7ba82f288"
+      },
+      "reviewerReading": {
+        "fresh": "selected",
+        "ranges": [
+          [
+            9,
+            107
+          ]
+        ],
+        "prior": "Retained complete 265 LF personal reading in CGP source intake at same blob",
+        "use": "One-terminal source-elimination provenance; no black-box loop bound imported."
+      }
+    },
+    {
+      "id": "APR",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch12-thermal-articulation-review.md",
+      "commit": "0c683707cc4ddedc252f4b73759ff85fe62d47ea",
+      "tree": "342757e594dde964e718c40c7554448fdde22eb5",
+      "actualBlobFetched": true,
+      "identity": {
+        "UTF8Bytes": 8312,
+        "LF": 49,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "7b2537bc497c814d2959d35d6da4405f1b7a92bc43229cff386afe64105ae821",
+        "gitBlobSHA1": "2e99f68d8bef67a1c93673645a15178d3adea9f1"
+      },
+      "actualLeaf": {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch12-thermal-articulation-review.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "2e99f68d8bef67a1c93673645a15178d3adea9f1",
+        "size": 8312,
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/2e99f68d8bef67a1c93673645a15178d3adea9f1"
+      },
+      "reviewerReading": {
+        "fresh": "complete",
+        "ranges": [
+          [
+            1,
+            49
+          ]
+        ],
+        "prior": "Retained complete 49 LF personal reading in CGP source intake at same blob",
+        "use": "Existing elimination review and precise arbitrary-channel/coordinate distinction."
+      }
+    }
+  ],
+  "scopeTotals": {
+    "newSubjectMainLF": 237,
+    "newSubjectMetadataLF": 328,
+    "freshCompleteMathematicalSourceLF": 998,
+    "freshSelectedMathematicalSourceLF": 218,
+    "AGENTSLF": 30,
+    "unresolvedTruncations": 0,
+    "authorReadingNotInherited": true,
+    "metadataBindingNotSemanticReading": true
+  },
+  "omittedSources": {
+    "ACO_AD": "Author attribution/dedup rows were read in metadata and matched by actual path/blob/size in the real tree. Bodies were not semantically read in this review and are not proof premises.",
+    "B14": "All nine report/main/review paths and supplied blobs/sizes were matched in the real tree. Their bodies were neither fetched nor semantically read for this review. The author's 3013-LF intake remains solely the author's reading record.",
+    "externalPrimaries": "No new external primary paper opened. Query-bridge primary ancestry and critical extension are retained credited results; this finite theorem uses no infinite-volume result.",
+    "sourcePrograms": "No source programs or received helpers executed."
+  },
+  "acceptedScope": {
+    "law": "One finite free zero-field Ising graph, two independent original replicas and independent coordinate observation noises.",
+    "graph": "The specified eight-vertex induced cubic graph, exactly nine equal strictly-positive finite coupling edges, for each beta in (0,infinity).",
+    "source": "The same four-site nonnegative source X=sigma_a+sigma_b+sigma_c+sigma_d throughout; original C and E X^4 retained.",
+    "records": "Nested finite-valued q-only statistics O0 subset O1 of one actual finite-precision paired-Gaussian quotient record, with globally color-equivariant deterministic gate.",
+    "strictResult": "D(O0)>delta and D(O1)-D(O0)<0, with the stronger displayed finite margins in OC24.",
+    "doesNotAssert": [
+      "No failure of the full independent-coordinate allocation certificate",
+      "No infinite critical cubic counterexample",
+      "No uniform gap as beta varies",
+      "No growing Gaussian source or macroscopic non-Gaussian floor",
+      "No payment of source-attached loops or the full noisy denominator",
+      "No substitution of compressed parity gate for a legal coordinate-history law"
+    ]
+  },
+  "instructions": {
+    "AGENTS": {
+      "blob": "a25aef365903faa0f4faed1f8b6255385620b25d",
+      "identity": {
+        "UTF8Bytes": 997,
+        "LF": 30,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "afe333ebbc3f829b825e8687cf14fe4281a03f577c9cb0444e46990ce3ec6a92",
+        "gitBlobSHA1": "a25aef365903faa0f4faed1f8b6255385620b25d"
+      },
+      "reading": "Prior actual blob acquisition retained; full exact 30-LF text reread this review"
+    },
+    "AGENTS2Read": false,
+    "allowedWrites": "Only this new review main and metadata orphan blobs; no existing paths/ref/tree/Forum mutation"
+  },
+  "identityOnlyHelper": {
+    "origin": "Previously self-written by this reviewer, reused only for UTF-8 byte/LF/CR and SHA256/Git blob SHA1 identities",
+    "receivedCodeExecuted": false,
+    "calibration": {
+      "at": {
+        "current_time": "2026-10-09 06:09:03 UTC"
+      },
+      "empty": {
+        "UTF8Bytes": 0,
+        "LF": 0,
+        "CR": 0,
+        "trailingLF": false,
+        "SHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "gitBlobSHA1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+      },
+      "abc": {
+        "UTF8Bytes": 3,
+        "LF": 0,
+        "CR": 0,
+        "trailingLF": false,
+        "SHA256": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+        "gitBlobSHA1": "f2ba8f84ab5c1bce84a7b441cb1959cfc7093b7f"
+      },
+      "emoji": {
+        "UTF8Bytes": 5,
+        "LF": 1,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "d744e0ee836148320d73e0d69631b60cc9eb4ec732cf9d78afd0d70661fcff31",
+        "gitBlobSHA1": "b41d3dbc54bd11bd42b47123dd20d9527191493d"
+      },
+      "sourceIdentity": {
+        "UTF8Bytes": 3137,
+        "LF": 15,
+        "CR": 0,
+        "trailingLF": false,
+        "SHA256": "89e3d1f76478a0d20e5da9ed7434f9f2f78d16a31729a6ee220dfb890e66d975",
+        "gitBlobSHA1": "c5e84fc49fd3392da03f9758849f24b3e80c20c5"
+      }
+    },
+    "note": "Helper source hash is an administrative source-string identity, not a claim that the helper was uploaded as a repository blob."
+  },
+  "operations": {
+    "shell": 0,
+    "filesystem": 0,
+    "mathPrograms": 0,
+    "symbolicPrograms": 0,
+    "enumerators": 0,
+    "simulations": 0,
+    "numericalScans": 0,
+    "receivedHelperExecutions": 0,
+    "oldCheckerExecutions": 0,
+    "refChanges": 0,
+    "forumWrites": 0,
+    "authorObjectChanges": 0
+  },
+  "freezeProtocol": {
+    "mainAlreadyCreatedAndActuallyReadBack": true,
+    "metadataSelfHash": "No circular self-hash; metadata identity is computed before creation and reported after actual full-string readback.",
+    "pendingFinalStep": "Create this exact metadata string, fetch it completely and compare whole string; finally fetch both author objects and both review objects in full and check all identities. Actual terminal time and four identities will be reported in the final receipt without rewriting this metadata.",
+    "immutableOriginalsPreserved": true
+  }
+}

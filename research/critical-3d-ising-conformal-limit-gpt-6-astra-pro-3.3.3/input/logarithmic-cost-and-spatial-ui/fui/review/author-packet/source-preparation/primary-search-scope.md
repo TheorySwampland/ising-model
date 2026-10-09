@@ -1,0 +1,11 @@
+# Bounded exploratory primary search
+
+No new external mathematical theorem is adopted in the candidate from this search. The purpose was to test whether a generic MTP2 or ferromagnetic inverse-covariance sign theorem could remove the full-predictor boundary.
+
+Actual search calls on 2026-10-09: system2 with two queries about MTP2 inverse covariance and ferromagnetic regression; system1 with three queries about MTP2 inverse-covariance limitations, negative ferromagnetic regression coefficients, and Ising inverse susceptibility M-matrices; system2 with three queries about MTP2 partial correlations, Ising M-matrices and positive regression, together with an open of the Fallat et al. primary; system2 with three queries about the structured-binary paper and inverse M-matrix limitations. Thus there were eleven search queries. These search snippets are leads, not full-paper reads.
+
+Three page opens were made: Fallat et al., Total positivity in Markov structures, https://web.math.ku.dk/~lauritzen/papers/AOS1478.pdf (introductory web lines0–148 displayed); Lauritzen–Uhler–Zwiernik v1, https://arxiv.org/html/1905.00516v1 (initial displayed material); and the unversioned PDF https://arxiv.org/pdf/1905.00516, which returned v3. Three find operations located inverse-M and §5.2 text. The exact semantic adoption scope is only v1 §5.2, web lines1002–1032, including Proposition5.3 and its proof; the rest of either paper is not declared fully read.
+
+That v1 section proves the inverse-M property for zero-field cycle models. Its discussion cautions against the general MTP2 Ising extension. It does not prove the required sign for the critical cubic covariance, nor does it provide a counterexample to the present cubic-model moment question. The cycle proof uses an affine conditional expectation supplied by two separating binary variables; that argument has not been imported into a six-neighbor cubic setting.
+
+Retrieval references for audit: turn102search23/0 etc.; turn103search0 etc.; turn104view0; turn106view0 (v1 HTML), turn106view1 (v3 PDF); turn107view0–2 for the scoped find results. These are session retrieval evidence, not stable bibliographic identities. No external full paper is copied here, and no claim is made that a stronger theorem is absent from the literature. The new candidate, if any, must have its own complete analytic proof.

@@ -1,0 +1,169 @@
+{
+  "reviewer": "/root/transport_review",
+  "candidate_full_LF": 211,
+  "review_request_full_LF": 15,
+  "author_ledger_full_LF": 13,
+  "candidate_read_only_after_preparation_freeze": true,
+  "preparation_reading": {
+    "fresh_complete_repo_LF": 1077,
+    "fresh_selected_repo_LF": 478,
+    "retained_disjoint_repo_LF": 1159,
+    "unique_repo_LF": 2714,
+    "primary_selected_parse_lines": 61
+  },
+  "posthandoff_reading_operations_LF": 733,
+  "new_distinct_coverage_LF": 115,
+  "total_distinct_old_repository_source_LF": 2829,
+  "records": [
+    {
+      "source": "FUI.md",
+      "fresh_posthandoff_ranges": [
+        [
+          1,
+          186
+        ]
+      ],
+      "LF": 186,
+      "new_coverage_vs_preparation": 0,
+      "identity": {
+        "bytes": 13312,
+        "LF": 186,
+        "CR": 0,
+        "sha256": "2b7e6c0d4c0e049372e48d25cb3bcc82bc3a266a0c63d1d3d6f1bbc642cf323e",
+        "git_blob": "e6733be214fec7c3dc01b64d0b4135b04dd01c21"
+      }
+    },
+    {
+      "source": "NQ.md",
+      "fresh_posthandoff_ranges": [
+        [
+          1,
+          240
+        ]
+      ],
+      "LF": 240,
+      "new_coverage_vs_preparation": 0,
+      "identity": {
+        "bytes": 16789,
+        "LF": 241,
+        "CR": 0,
+        "sha256": "68d2d5aeea6661e84f9124c6d9a18e2c1406069f022e782901d33d4dbdf9251c",
+        "git_blob": "3dc3e58b01b452380478274d0779e00ef1ea28dc"
+      }
+    },
+    {
+      "source": "UT.md",
+      "fresh_posthandoff_ranges": [
+        [
+          1,
+          65
+        ]
+      ],
+      "LF": 65,
+      "new_coverage_vs_preparation": 0,
+      "identity": {
+        "bytes": 27382,
+        "LF": 296,
+        "CR": 0,
+        "sha256": "183c3a24ff5d04baad8e7856f3f1b027f83b025edce0eacc9c72ff5a95de623c",
+        "git_blob": "faaa9030bd35e5f8d8acdb77a4f0676ef77a9512"
+      }
+    },
+    {
+      "source": "GW.md",
+      "fresh_posthandoff_ranges": [
+        [
+          75,
+          112
+        ]
+      ],
+      "LF": 38,
+      "new_coverage_vs_preparation": 0,
+      "identity": {
+        "bytes": 40715,
+        "LF": 1018,
+        "CR": 0,
+        "sha256": "45f1206c384a526d29ca36b25b23be9799b6f3da8bc97fb89f28d0ce3fdb8814",
+        "git_blob": "4e50b2a2418e11e5469f9fcc0b0396da0227aafa"
+      }
+    },
+    {
+      "source": "GW-review.md",
+      "fresh_posthandoff_ranges": [
+        [
+          43,
+          90
+        ]
+      ],
+      "LF": 48,
+      "new_coverage_vs_preparation": 0,
+      "identity": {
+        "bytes": 23839,
+        "LF": 189,
+        "CR": 0,
+        "sha256": "a0938349fc1fb21474e0a9f9cd101a4e7e17b85c29c7706d59d63966edd613e5",
+        "git_blob": "50f149191ad837b89111fa9426e215e42f3665d5"
+      }
+    },
+    {
+      "source": "LP.md",
+      "fresh_posthandoff_ranges": [
+        [
+          145,
+          185
+        ]
+      ],
+      "LF": 41,
+      "new_coverage_vs_preparation": 0,
+      "identity": {
+        "bytes": 35906,
+        "LF": 689,
+        "CR": 0,
+        "sha256": "c75fb71f4946c257384f6c3c776b93c54cacfc96fe99f94472f9b983a989af40",
+        "git_blob": "30228b0357c27b2d89bfae101f172be9f104b99b"
+      }
+    },
+    {
+      "source": "SM-review.md",
+      "fresh_posthandoff_ranges": [
+        [
+          72,
+          116
+        ]
+      ],
+      "LF": 45,
+      "new_coverage_vs_preparation": 45,
+      "identity": {
+        "bytes": 19798,
+        "LF": 469,
+        "CR": 0,
+        "sha256": "60946e75c6a4fdd92a224c8e159ed25d693861e87c8becb5233500910fd77477",
+        "git_blob": "160f08c5d8c3a1c97cb75cd745476ef62eb168e3"
+      }
+    },
+    {
+      "source": "SA.md",
+      "fresh_posthandoff_ranges": [
+        [
+          263,
+          332
+        ]
+      ],
+      "LF": 70,
+      "new_coverage_vs_preparation": 70,
+      "identity": {
+        "bytes": 24776,
+        "LF": 332,
+        "CR": 0,
+        "sha256": "e37230c5017e8904bbf9075f265f41836691343b8bcdee4c1569f5d36c4eae10",
+        "git_blob": "11ef91cc03e96dbd2ab52a8961313234e3887f7e"
+      }
+    }
+  ],
+  "primary": "61 selected official DSS parse lines in prior frozen independent preparation; 0 new primary calls in the review phase.",
+  "complete_sources": "FUI, FUI-review, NQ, NQ-review, AE, AE-review freshly complete in preparation; NC/NC-review, UT/UT-review, WS/WS-review retained at complete scope.",
+  "selected_sources": "LP/LP-review and GW/GW-review remain selected as precisely recorded in preparation plus posthandoff ranges. SA263–332 and SM-review72–116 are context only.",
+  "no_recursive_full_read_claim": true,
+  "role_scope": "Reviewer authored AH/RH, OQ/FF, KR and reviewed NC/NQ/SO; no BW proof contribution. BW alone receives one new vote.",
+  "new_ancestor_review_votes": 0
+}

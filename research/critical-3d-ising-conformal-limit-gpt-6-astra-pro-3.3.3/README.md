@@ -8,6 +8,14 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## LG/FUI/BW 接续：对数目标费用与空间四阶矩预算
+
+[LG](work/logarithmic-target-cost-and-joint-root-tails.md)及[完整审稿](work/review-logarithmic-target-cost-and-joint-root-tails.md)在原proper Q上将FF/SO/RM目标代价二矩与目标加权根二矩改进为ℓ_R²和λ_R²ℓ_R²，付保留w/(1+C)的空间/core/clock联合有限费用尾；原临界Simon下界与GW Gaussian倾斜保留旧属。λ量级core、λℓ费用及原δ_RM=3−c条件均在。
+
+[FUI](work/full-target-predictor-fourth-moment-budget.md)及[完整审稿](work/review-full-target-predictor-fourth-moment-budget.md)对真实完整/支持目标预测差D给ED⁴/V²≤16r²(1+t)log(e(1+t))；[BW](work/spatial-budget-for-full-target-predictor.md)及[完整审稿](work/review-spatial-budget-for-full-target-predictor.md)以旧LP covariance gap、DSS signed MGF和实际signal/noise方差给全有限强度16r²q_Ilog(eq_I)，再付固定A>1的R√logR窗口。原完整X/V、同一Gaussian记录及原SQ δ_PCC→0不变；任意无限I和无预算UI未自动支付。
+
+LG root作者、FUI new_unit_intake作者、BW foundation作者；三稿transport/foundation/transport完整非作者PASS，零必改、root零独审票。root主审970LF与own111/112/113接入289LF分别记录。九冻结包330件、六规范原字节；[报告](output/continuation-logarithmic-cost-and-spatial-ui-2026-10-09.md)、[审计](input/logarithmic-cost-and-spatial-ui-source-audit.md)、[manifest](input/logarithmic-cost-and-spatial-ui-source-manifest.json)、[来源索引](input/logarithmic-cost-and-spatial-ui/README.md)、[SO/RM实际回执](input/logarithmic-cost-and-spatial-ui/space-root-moments-publication-receipt.json)保留全部证据。三份限定接入不加祖先票，完成F/初始Q/辅助幅度、signed支撑源/完整源、合法坐标/非局部压缩分开。正native odd响应、纯幂全实mesh唯一非Gaussian共形场仍OPEN，全部并发内容保留。
+
 ## SO/RM 接续：原查询空间占据与完整根质量二阶矩
 
 [SO](work/gaussian-spatial-tails-of-original-query-occupation.md)和[完整审稿](work/review-gaussian-spatial-tails-of-original-query-occupation.md)保留原 proper Q、实际目标条件与原两色NS停止，给Gaussian加权占据的远空间尾及原核心折扣KL空间尾。该加权尾不反推单次逃逸概率，target仍是实际q_tar。
