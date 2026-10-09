@@ -1,6 +1,8 @@
 # 当前状态
 
-日期：2026-10-09 UTC。当前第三十六自然研究批次：[报告](batch-36.md)、[地图](../input/remote-main-intake-batch36.md)。SC实际第二源有限证书及指定源扇区占据已完整非作者PASS；新增§187—193。保原P/Q／CP／stops、source normalizer、固定epsilon及inverse缺口；原非Gaussian共形联合题OPEN。
+日期：2026-10-09 UTC。当前第三十七自然研究批次：[报告](batch-37.md)、[地图](../input/remote-main-intake-batch37.md)。CDT全第二源极小源占用已完整非作者PASS，QVL原properQ普通损失／有限horizon freshspin按原完整审稿接入；新增§194—200。原source inverse／同H正odd捕获与完整非Gaussian共形题OPEN。
+
+第三十六批历史状态（2026-10-09 UTC）：[报告](batch-36.md)、[地图](../input/remote-main-intake-batch36.md)。SC实际第二源有限证书及指定源扇区占据已完整非作者PASS；新增§187—193。保原P/Q／CP／stops、source normalizer、固定epsilon及inverse缺口；原非Gaussian共形联合题OPEN。
 
 第三十五批历史状态（2026-10-09 UTC）：[报告](batch-35.md)、[地图](../input/remote-main-intake-batch35.md)。MPK固定R四标记共同核障碍、RSO原两流极小源占用均经完整非作者PASS。新增§180—186，承认后到FUI/BW明确raw子类；原bulk正能量／inverse-source代价与非Gaussian共形联合目标仍OPEN。
 
@@ -2593,3 +2595,32 @@ M>0、0<rho≤1且原Z≤M,GH≥rho b0时eta=min(1,rho/(cM))，gamma=max(eta kap
 ## 193. 固定前沿与来源
 
 2b63→0f69五报告58549B747LF为scale报告层读取；18linked proofs仅metadata。HLE/BMQ、LFR/QVL/SX/STA、SB/EQ保原law/预算/同族/观测域，既有BW窗口及self-review归属不抹。后继QVL全文、CDT、线性路由、first-mismatch不倒填。9原件165890B＋3metadata203547B=12副本369437B；26occ17blobs，25原行pins/18triple，加外置2合20；原4unbound保持，旧旁15/40与新17/42分开。数学0、Python仅uv，原固定纯幂全mesh／全部Schwartz矩／同场非Gaussian／完整光滑OS-Möbius-SCT仍OPEN。
+
+
+## 194. 第36已执行接续与第37基线
+
+第36研究c1812026／父f78c4535：24完整raw1407235B核同；回执399c／父c181：27229B594LF核同。首次更新UNKNOWN错误后只读新父，own775不变，原24blob重新整合；不盲重试。研究保10972未选叶，回执保10996既有叶。B37基线399c／tree283ff39e共10997叶own794，788旧非导航785local+3remote保护。
+
+## 195. 实际第二源短join
+
+CDT实际A2⊂K，未读第二流有限分量给一组Tjoin总ell2≤U；按prefix可预测最短选择，kappa0=t^ell2/g(A2)≥t^U。原guard M>0,0<rho_cov≤1，Z≤M,GH≥rho_cov b0，eta=min(1,rho_cov/(cM))时gamma≥eta kappa0。gamma<eta t^n的原w(origin)m bF占用≤6EQ[Mw1U>n]；不付固定epsilon全部低gamma。
+
+## 196. 真实三维损坏路由
+
+所有查询删边起点在原K、端点N1K；以a为中心q=U+D+2的盒表面最近邻连通且未损坏。替换盒外路径、去环，真实CP单附件保证B端点的简单H路径仍在B。全偶第一源一次spanning-tree Tjoin得s≥t^Phi(U,D)，Phi=(2U+2D+5)^3，任意A2；不是任意图结果，不逐源对重复支付整个盒。
+
+## 197. 原占用与宏观标记
+
+原predictable d=m bF∈[0,1]，EQΣw d1{s<t^Phi(n,D)}≤6EQ[Mw1U>n]。完整c/V取消保每target自己的core/source/stop/filter。四distinct原marks、D≤AR且a到其他三点≥rho_sep R时，实际first-source分量给U≥rho_sep R、D≤AU/rho_sep；门槛可写exp(−log(1/t)[2(1+A/rho_sep)Llambda+5]^3)，不保证该事件频率。
+
+## 198. 原RM接口和限序
+
+EQMw²≤60lambda²/c，Q(U≥Llambda)≤min(1,(2delta+C L^-1/2)/c)。占用除lambda后≤6sqrt(60/c)sqrt(p_R(L))，R≥R0,L≥16，原factor2不改。固定源/join、finitehorizon、Tonelli、fixedR完整Gaussian在先；实际delta_j→0族上先limsup再L∞。固定R直径尾不升级为R统一；inverse源及同H交会未付。
+
+## 199. QVL普通损失与有限截断freshspin
+
+有限colorblind全根并恒等式cEQell(K*)=4delta−3s2+2e1，delta/c≤EQell≤B(delta)=min(1,3(2delta−delta²)/c)。有限下界不是query或delta下界。actualcritical properQ原物理query非负损失series≤B(delta)≤6delta/c，每固定非零summable源／每实GaussianR；不需塌缩假设才能成立。Fresh free H_(T∧n)上有限确定|f_j|≤A_jw有同coupling，upper独立wholeQrecord，W2²≤ΣA_j²B及boundedZ因子化。MC原机制/SELF、Pphys与本P不同、无Loewner／current-conditioned spin／额外CP预算都保留。
+
+## 200. 原账、角色与未付缺口
+
+CDT native作者/response完整非作者PASS；root问题与路线选择，不提供其证明。QVL peer333作者native_query_intake、原独审NI；scale合同/root完整读取不加票。12原样副本522784B，28occ16blobs，126声明35路径；历史17bound11unbound／38含镜像triples／22显式行，当前16blobs45paths分开。外置QVL4原文/32ledger metadata、8SC/RSO支持/6chain叶不加来源或primary读取。原fixedepsilon低gamma、inverse权重、fullunsignedO(delta)、同law正odd捕获和固定纯幂全mesh/全Schwartz/完整OS光滑Möbius-SCT仍OPEN。LR/FMV/fullT组合单独接续；数学0，新Python只uv。

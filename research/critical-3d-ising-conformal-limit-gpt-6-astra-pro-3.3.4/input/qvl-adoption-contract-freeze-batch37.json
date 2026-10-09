@@ -1,0 +1,97 @@
+{
+  "schema": "ising334-B37-QVL-adoption-contract-freeze-v1",
+  "frozen_at_utc": "2026-10-09T08:50:26.895594+00:00",
+  "status": "Frozen bounded source-adoption checkpoint; no mandatory QVL correction found within declared reading; no independent review votes added; original problem OPEN",
+  "reader": "audit_scale",
+  "objects": [
+    {
+      "local_path": "/workspace/scratch/8e5a123ef71e/batch37-qvl-adoption-contract-scale.md",
+      "bytes": 17504,
+      "lf": 116,
+      "cr": 0,
+      "git_blob": "90efee8887985b0ddd866c2cb1857b32ef5c5811",
+      "sha256": "46bfeede733e5a3dafd143d246c2c65408942bce7fd3d13cf1c0b5efe97a530e"
+    },
+    {
+      "local_path": "/workspace/scratch/8e5a123ef71e/batch37-qvl-adoption-contract-scale-sources.json",
+      "bytes": 34271,
+      "lf": 821,
+      "cr": 0,
+      "git_blob": "4db564231137c4086a87cd115752fb4d6dd51711",
+      "sha256": "6b0a9eb8f117f8ea45e44613b89a31ca466e51dec899e31470b83f0721a812db"
+    }
+  ],
+  "fixed_snapshot": {
+    "identity": {
+      "local_path": "/workspace/scratch/8e5a123ef71e/batch35-intake.json",
+      "bytes": 4522191,
+      "lf": 89618,
+      "cr": 0,
+      "git_blob": "67fe732a8f7677e549448e68dd9dbefd53982c9c",
+      "sha256": "5d075a22cb89cd59640822e37e9427fdec1c779a7150816098980e43d3b034f7"
+    },
+    "ref": "0f69e1252499d10e4ca9a07afd793b5ed85b4745",
+    "tree": "f4f41f54cf39ab71b17a23f7c8e017c63272106b",
+    "blob_leaves": 10435,
+    "truncated": false,
+    "later_main_requested": false
+  },
+  "readback": {
+    "checkpoint": "Complete final 116 LF read back in two bounded outputs, with the one directional-phrasing clarification read in its final replacement before freeze.",
+    "ledger": "Complete final 821 LF read in three bounded outputs without truncation; all fields and role boundaries checked.",
+    "fresh_full_source_bodies": 8,
+    "fresh_full_source_lf": 1499,
+    "selected_role_excerpt_lf": 20,
+    "prior_report_lf_retained_only": 158,
+    "scope": "Full QVL main plus full existing nonauthor review and explicit MC/KS/local inputs; not complete ancestor-chain independent review."
+  },
+  "checks": {
+    "top_source_rows_five_identities": 12,
+    "fixed_tree_top_source_bindings": 9,
+    "additional_inherited_chain_leaf_bindings_metadata_only": 6,
+    "frozen_embedded_originals_five_identities": 4,
+    "canonical_navigation_only_byte_restorations": 2,
+    "all_rebound_at_freeze": true,
+    "source_mutations": 0,
+    "remote_mutations": 0,
+    "repository_mutations": 0,
+    "root_helper_executions": 0,
+    "mathematical_programs": 0,
+    "Python": "metadata only via uv run --no-project python"
+  },
+  "raw_QVL_cache_objects": [
+    {
+      "local_path": "/workspace/scratch/8e5a123ef71e/batch37-qvl-scale-0f69-main.md",
+      "bytes": 29130,
+      "lf": 283,
+      "cr": 0,
+      "git_blob": "92af75752b294649c1f3054d5feccca2a93c0e18",
+      "sha256": "2691a54a647b27c509f655b0e3c7ba09ae4fd132b442549bb5582ef9a3465089"
+    },
+    {
+      "local_path": "/workspace/scratch/8e5a123ef71e/batch37-qvl-scale-0f69-review.md",
+      "bytes": 21996,
+      "lf": 124,
+      "cr": 0,
+      "git_blob": "c415b983e0ea8c2d0ed2e74e1c2ab47b619851ac",
+      "sha256": "0e2ce64c0560205005730f9dc25a63533bbab5fcd029904ff671e49e600112f1"
+    },
+    {
+      "local_path": "/workspace/scratch/8e5a123ef71e/batch37-qvl-scale-0f69-frozen-manuscripts.json",
+      "bytes": 111940,
+      "lf": 52,
+      "cr": 0,
+      "git_blob": "7551b74c2a56e1c44b366c64369b83c95503c8a5",
+      "sha256": "d76a7ec64dfea9bf3f7d5f72af1059df9a5218b5d84f598868915cddfc3426ab"
+    }
+  ],
+  "preserved_boundaries": [
+    "Actual proper Q and physical query H only; no original-P completion substitution",
+    "Original c,V,delta and target-dependent common stop retained",
+    "Fresh finite-horizon free spin, not spin conditioned on generating current",
+    "No automatic CP full-source variance payment or inverse-source/weak-certificate occupation payment",
+    "No arbitrary infinite-terminal Gibbs coupling",
+    "MC self-review is not an independent vote; old author/reviewer roles preserved"
+  ],
+  "self_hash_policy": "This freeze binds checkpoint, ledger and raw source caches. It has no self-hash; its own exact identity is supplied in the handoff."
+}

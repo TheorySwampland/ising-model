@@ -1,6 +1,14 @@
 # 输入说明
 
-## 第三十六批远端接续
+## 第三十七批远端接续
+
+[地图](remote-main-intake-batch37.md)固定09:36:19 UTC main399c／tree283ff39e完整树10997叶、13unit、own794。第36研究24完整raw1407235B及回执27229B594LF已核同；788旧非导航785local+3remote保护，其他unit只读。
+
+[来源](batch37-source.json)保CDT作者3、完整审稿3、QVL合同3共210339B3775LF；[来源核算](../work/source-accounting-batch37.md)、[原账可逆结构](source-accounting-batch37.json)、[freeze](source-accounting-freeze-batch37.json)另312445B。12副本522784B／10123LF。28occ16blobs；126完整声明35路径；原17bound11unbound，38含镜像triples与22显式行分开。当前399c旁16blobs45paths不改旧null。
+
+[采用范围](adoption-scope-batch37.md)保CDT全A2但三次极小源阈值、QVL同properQ普通损失及finite-horizon freshspin；原inverse费用、positiveodd捕获和全共形题仍OPEN。QVL外置4原文／2账32metadata和8SC/RSO支持／6chain叶另计，不增加读取或审票。
+
+## 第三十六批历史接续
 
 [地图](remote-main-intake-batch36.md)固定2026-10-09 09:01:03 UTC的bff9／treeed92f34f完整树：10662叶／13unit／own775，六导航匹配第35真实发表版。第35研究31完整raw1703890B及收据41425B已核同；769旧非导航保护，其他unit只读。
 

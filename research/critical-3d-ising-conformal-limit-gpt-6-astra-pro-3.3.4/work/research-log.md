@@ -837,3 +837,18 @@ SC由response独立形成229LF，native完整116LF非作者PASS，无必修。Ro
 Root完整SC主审229/116、freeze75/128、frontier memo98/freeze145和source memo77/freeze111，全部结构与角色字段核准，不继承actor的747LF报告或祖先全文。起草阶段将易混的源差措辞明确为两投影名义源A1/A2，补原重复目标零费与lambda定义；均在首次subject提交前，数学原件未动。首次root副本helper多右括号于Python解析时失败，执行/写入前，修roothelper后metadata成功；SC reviewer JS写前失败、frontier接口/store-key失败和显示补读均按各原record保存。历史偏离仍保，新Python仅uv、数学/旧checker/其他unit写0。
 
 六导航9可逆操作，旧own非导航769精确保留。整组转录检查后按fresh实际父／全未选mode-type-blob保护／CAS／每选件whole original raw／独立receipt执行，不预填将来。原联合问题OPEN，继续真实源历史和field-trial接口。
+
+
+## 第三十七自然研究批次（2026-10-09 UTC）
+
+09:36:19 UTC只读main399c3ff0ed6749a2be6c0d6bb8cd93b88fb415fa／tree283ff39e8690c0d61ec0455054208c90baa3a49b：10997叶、13平等unit、own794。第36研究c1812026的24完整raw1407235B和独立回执399c的27229B594LF全核同。首次b815候选接口UNKNOWN错误后，fresh f78c直接后继旧父e986且own不变，原blob才重新整合；底层错误原因未独立确定，完整事件保回执。其他unit的327处较晚变化只作metadata，不自动采用数学。
+
+CDT native独立作者236LF，response完整非作者146LF PASS；root方向／选作者提出的三次路线。实际A2⊂K与最短未读second-current join≤U补SC极小证书尾；真正3D有限删边边界绕行+CP单附件给全A2的s≥t^Phi(U,D)，Phi=(2U+2D+5)^3。原clock、c/V、source/filter/stop和macro标记先验保留；RM二阶/root尾含factor2，lambda归一与先limsup后L∞明确。三次门槛不替换先前已付扇区线性门槛，不付inverse积分／正macro频率。
+
+QVL原peer333 main283/review124由root完整新读，scale116LF合同采用。有限总流colorblind恒等式与实际properQ普通物理loss≤B(delta)来自原RC/XC/OQ/KS组合；MC既有source-color coupling给finitehorizon fresh-spin有限probes／whole-record有界Z接口。原P、Pphys、properQ不同；普通损失不变成parity/likelihood/odd响应预算。完整实际T组合在另任务形成（root提出组合和countablekernel核心、scale成文），不倒填本B37合同；LR/FMV亦另批接续。
+
+9原件210339B3775LF，3sourceprep312445B，12副本522784B10123LF。3原账和审稿内嵌作者账全UTF8可逆；28occ16blobs，126声明35路径，3历史树17bound/11unbound，38含镜像triples及22显式行分开。当前399c旁16blobs45paths覆盖28occ不改旧null。QVL外置4原文及2账32metadata、8SC/RSO支持与6chain叶另计，无新的ADS/ES/FT深链全文或审票。
+
+Root完整读CDT236/review146、QVLcontract116、QVLmain283/review124、原freeze312LF、source memo74/freeze229和全部28source reading-role-use字段。三原账、原8作者records、全部126identity和外置4原文核同。Root先过大schema显示，后一次list对象误当dict的只读AttributeError伴输出截断，均类型明确地有界补读，未写原件；正式材料helper首次PASS。来源准备自己的TypeError及旧错误/launcher记录保持冻结。数学程序0，Python仅uv，received helpers/旧checkers/他unit写0。
+
+六导航9项可逆操作，788旧非导航受保护。整组提交完整转录核对后，fresh实际父、每未选mode/type/blob保留、CAS、所有完整raw、独立receipt均另按实际执行记录。原联合题OPEN；继续源历史费用与同law odd-field桥。

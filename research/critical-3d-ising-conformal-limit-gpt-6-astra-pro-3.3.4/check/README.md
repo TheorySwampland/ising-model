@@ -2,7 +2,15 @@
 
 本目录保存与证明中具体代数风险对应的精确检查。所有脚本只使用 Python 标准库；使用仓库规定的 `uv run` 执行。
 
-## 第三十六批：真实第二源连接证书
+## 第三十七批：三维源项尾与QVL采用接口
+
+[CDT主稿](../work/cubic-damage-source-tail-batch37.md)及[完整非作者审稿](../work/review-cubic-damage-source-tail-batch37.md)PASS；native作者，response原SC作者身份不影响其非参与CDT审查。检验真实A2、可预测最短join、CP单附件、三维未损坏表面路由、单次全Tjoin、原c/V/clock/marks和临界全Gaussian限序，未把后继LR倒填。
+
+[QVL合同](../work/qvl-adoption-contract-batch37.md)沿原peer333完整非作者PASS采用，root/scale不加票。原properQ实际物理loss和finitehorizon freshspin界保其law/normalizer/stop/probes/record域，MC SELF不升格。FullT接口为另批组合，普通variance budget不付P completion／inverse源或odd响应。
+
+[报告](../output/batch-37.md)、[来源](../input/batch37-source.json)、[采用范围](../input/adoption-scope-batch37.md)、[最终转录](../work/check-batch37-report-transcription.md)、[manifest](batch37-manifest.json)。12副本522784B／28occ16blobs／126声明35路径；原38含镜像triples与22显式行分开，current旁16/45不回写。788旧非导航与其他unit保护，六导航9操作可逆；数学0、全uv，未来publication/raw/receipt不预填。原联合题OPEN。
+
+## 第三十六批历史：真实第二源连接证书
 
 [SC主稿](../work/second-source-connection-transfer-batch36.md)及[native完整非作者审查](../work/review-second-source-connection-transfer-batch36.md)PASS，response独立作者。检查支持递增域、two-even decoration因子、source normalizer、原两色prefix／CP、三个anchors和fixed certificate/epsilon、原unsigned c/V取消及critical限序。不是给RSO或其他祖先新增票。
 

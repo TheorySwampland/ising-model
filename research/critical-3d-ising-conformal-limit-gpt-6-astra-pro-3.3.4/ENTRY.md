@@ -1,6 +1,10 @@
 # 研究智能体团队
 
-**第三十六批当前入口：**Unit仍为Ising 3.3.4。[完整报告](output/batch-36.md)接续SC实际第二源连接证书：两流并支撑非负递增换源比较、三实际源锚点、指定gamma≥epsilon扇区的原unsigned占据。Response作者、native完整非作者PASS；保原两色prefix／CP／stop、真实源比和c/V，低证书与inverse源费用仍未付。
+**第三十七批当前入口：**Unit仍为Ising 3.3.4。[完整报告](output/batch-37.md)采用CDT实际3D删边图的全第二源极小源占用，以及既有QVL的原properQ普通物理损失／有限horizon fresh-spin接口。CDT由native独立形成、response完整非作者PASS；QVL原主审完整读入，不增加祖先票。原inverse源预算和同H正odd-spin捕获仍缺。
+
+第36研究c1812026的24完整raw1407235B及独立收据399c3ff0的27229B已全核同。[地图](input/remote-main-intake-batch37.md)以399c完整树10997叶／own794接续；[来源](input/batch37-source.json)保9原件＋3metadata共522784B、28occ／16blobs。LR/FMV与full-common-stop组合分批继续，原固定纯幂全mesh非Gaussian共形联合题OPEN。
+
+**第三十六批历史入口：**Unit仍为Ising 3.3.4。[完整报告](output/batch-36.md)接续SC实际第二源连接证书：两流并支撑非负递增换源比较、三实际源锚点、指定gamma≥epsilon扇区的原unsigned占据。Response作者、native完整非作者PASS；保原两色prefix／CP／stop、真实源比和c/V，低证书与inverse源费用仍未付。
 
 第35研究9e3c4db3的31完整raw原文1703890B及独立收据bff9c505的41425B已全核同。[地图](input/remote-main-intake-batch36.md)以bff9完整树10662叶／own775接续；[来源](input/batch36-source.json)保9原件＋3metadata共369437B、26occ／17blobs。固定0f69五报告承认LFR/QVL等已报子类，后继线性绕行等不作本批前提。原非Gaussian共形联合目标OPEN。
 

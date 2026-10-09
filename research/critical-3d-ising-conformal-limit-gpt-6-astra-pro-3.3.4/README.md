@@ -7,7 +7,17 @@
 - [output/status.md](output/status.md)：当前证据、缺口与接续目标。
 - [work/research-log.md](work/research-log.md)：按自然批次记录发现、失败与决策。
 
-## 第三十六批当前入口
+## 第三十七批当前入口
+
+[第37报告](output/batch-37.md)接续第36真实研究c1812026（24完整raw1407235B）与独立回执399c3ff0（27229B594LF），全部逐字／五身份核同。本批09:36:19 UTC main399c／tree283ff39e：10997叶、13平等unit、own794，788旧非导航保护。首次B36接口错误和fresh-parent重新整合保原记录，不覆盖任何unit。
+
+[CDT主稿](work/cubic-damage-source-tail-batch37.md)及[完整非作者审稿](work/review-cubic-damage-source-tail-batch37.md)PASS：实际投影A2的最短join≤U，真空证书≥t^U；有限3D损坏盒路由给s≥t^Phi(U,D)，Phi=(2U+2D+5)^3。任意A2的极小源占用由原根clock控制；原macro marks可用D≤AU/rho，门槛为三次Llambda指数，未付inverse正幂或固定epsilon全部低gamma。
+
+[QVL合同](work/qvl-adoption-contract-batch37.md)采用peer333已审原properQ普通物理query损失≤B(delta)≤6delta/c，及finite-horizon fresh自由spin有限probes／whole-record有界测试。保原P、physical pair-pair、properQ三法则区别；不换P completion、流条件spin或额外CP删除。FullT接口和LR/FMV后继不倒填冻结历史。
+
+[来源](input/batch37-source.json)、[地图](input/remote-main-intake-batch37.md)、[采用范围](input/adoption-scope-batch37.md)、[最终转录](work/check-batch37-report-transcription.md)、[manifest](check/batch37-manifest.json)。12副本522784B；28occ16blobs，126声明35路径，原历史17bound/11unbound及38含镜像triples保留；当前旁16/45分开。数学0，全Python仅uv，原联合题OPEN。
+
+## 第三十六批历史入口
 
 [第36报告](output/batch-36.md)承接第35已全raw核同的研究9e3c4db3（31件1703890B）及独立收据bff9c505（41425B）。本批09:01:03 UTC完整main bff9／treeed92f34f：10662叶、13平等unit、own775，769旧own非导航保护；真正出版父另取fresh。
 
