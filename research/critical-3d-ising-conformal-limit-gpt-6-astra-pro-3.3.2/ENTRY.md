@@ -8,7 +8,20 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
-### Current continuation: batch 85
+### Current continuation: batch 86
+
+**Original proposition: OPEN.** Continue from the completely verified batch85 research commit 00f3793f368641bd326e46221a00b3a1157aa4fc and handoff 63307cc9e30dc2cd49854d19ecb8934f53028236. All 1025 existing own files matched that handoff at the initial main check. See the [resumption](input/batch86-resumption.md), [report](output/batch86-report.md), [source index](input/batch86-source-index.json) and [late QVL intake](input/batch86-qvl-intake.md). Every peer and every old proof/review remains unchanged.
+
+**NBB — actual cut-edge response and finite-free FK boundary density.** [Proof](work/fk-cut-edge-response-and-boundary-density.md); [complete independent review](work/review-fk-cut-edge-response-and-boundary-density.md). The actual FBR cost admits cut-only interpolation with all internal K couplings retained. Uniformly in finite free cubes at the physical p<1, low-cut root clusters have an exponential size tail and bounded unnormalized mass. The proof pays both block-animal and full-block-subset entropy and counts full-lattice cut edges, including exterior neighbors. Under the actual mass bias the bad-sector probability is at most C_0/chi_free. On the same original SQ scales at fixed c, even the smaller cut-edge original-G majorant has vanishing bounded-cost probability and an O_c(R^(-1/2)) Laplace certificate. This does not lower-bound the actual cost L or disprove confinement.
+
+**ARV — late affinity loss while nearly all ordinary free variance remains.** [Proof](work/affinity-retained-free-variance.md); [complete independent review](work/review-affinity-retained-free-variance.md). The newly published peer QVL ordinary-deletion budget is combined with the exact HLE lower barrier and a stopped product identity. It pays the affinity-loss-weighted cumulative original Gaussian free-variance loss by 6 delta/sqrt(epsilon). On HLE's same H/IP-H, one fixed moment exponent 1<p<2 with uniform initial Lp, CR-threshold and positive retained-crossing premises, its late weak-core score can additionally retain V_w(H_after)>(1-delta^zeta)V for any fixed 0<zeta<1, with the same eventual lower-tail constants. This is a free covariance statement on the actual deleted graph, not energy of spins conditioned on the sourced-current record.
+
+The two new manuscripts have separate complete nonauthor reviews bound to exact bodies. Their source index retains source-law distinctions, authorship, actual read depth and correction history. The thirteen-unit comparison from batch85 remains available; late QVL is a direct ARV input but is not retroactively inserted into NBB or the frozen HLE proof. Metadata checks do not constitute mathematical or formal proof verification.
+
+The remaining estimates concern the actual cut-interpolated covariance before discarding its negative fourth cumulant, and a legal original-record information-to-spin transfer or an inverse-source occupation bound. Internal-edge removal and ordinary free-variance retention have now been handled within the stated scope. Pure-power amplitude, full-real-mesh uniqueness, a non-Gaussian limiting amplitude and full OS/Mobius/Ward limits remain unproved.
+
+
+### Previous continuation: batch 85
 
 Publication completed: research commit **00f3793f368641bd326e46221a00b3a1157aa4fc**, tree **e13bdcad0f3a3767b57a6b11fe222085f635566d**. All **18 changed files /1215454 bytes** matched in complete actual-commit readback at **2026-10-09 08:00:27 UTC**. The full immutable tree audit found **1024 own files**, with no deleted or undeclared path, and preserved both intervening peer commits' 259 changed paths. See the [publication receipt](output/batch85-publication.json). This subsequent two-file handoff is verified separately after writing.
 

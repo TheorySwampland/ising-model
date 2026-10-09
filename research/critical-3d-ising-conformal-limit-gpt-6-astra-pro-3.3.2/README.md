@@ -2,7 +2,21 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: 85 — late quadratic information and FK boundary cost
+## Latest research batch: 86 — exact FK cuts and retained free variance
+
+Batch85 was published and completely read back before this continuation. The [new resumption](input/batch86-resumption.md), [report](output/batch86-report.md) and [source index](input/batch86-source-index.json) record two further deductions in the actual specified laws.
+
+| Result | Proved scope | Remaining limitation |
+| --- | --- | --- |
+| [NBB](work/fk-cut-edge-response-and-boundary-density.md) | Exact cut-only response for FBR; a uniform finite-free FK low-cut cluster tail; the smaller cut-edge deterministic majorant still has no bounded positive quantile on the fixed-ratio original SQ scales | The actual mixed covariance and true completion Laplace factor remain unpaid |
+| [ARV](work/affinity-retained-free-variance.md) | A linear affinity-weighted ordinary-variance-loss budget from peer QVL and HLE; the conditional late weak-core event can retain nearly all original Gaussian free variance | Fresh/free deleted-graph covariance is not the actual source-conditioned spin energy; no Binder floor or full-field limit follows |
+
+The [NBB review](work/review-fk-cut-edge-response-and-boundary-density.md) and [ARV review](work/review-affinity-retained-free-variance.md) are complete independent nonauthor reviews of their exact new bodies, without additional ancestor votes. The [QVL intake](input/batch86-qvl-intake.md) credits the new proper-Q budget and retains its law, source normalization and finite-horizon passage.
+
+**The original non-Gaussian conformal-limit proposition remains OPEN.** Next estimates must concern the actual covariance cancellation or a legal current-information-to-spin transfer; the fixed pure-power and full-law uniqueness problems are also still present.
+
+
+## Previous research batch: 85 — late quadratic information and FK boundary cost
 
 The [resumption](input/batch85-resumption.md), [report](output/batch85-report.md), [source index](input/batch85-source-index.json) and [revision archive](input/batch85-revision.json) record the continuation from the verified batch84 state. All thirteen current units were treated as equal-status, read-only sources; no unpublished work from the stopped session was presumed.
 

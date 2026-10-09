@@ -2,6 +2,19 @@
 
 Updated: 2026-10-09. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch86 — cut-edge response and near-full free variance at late information loss
+
+**Original target remains OPEN.** The [resumption](../input/batch86-resumption.md), [report](batch86-report.md), [source index](../input/batch86-source-index.json) and [late QVL intake](../input/batch86-qvl-intake.md) follow the fully verified batch85 publication. No prior proof, review or peer unit is modified.
+
+[NBB](../work/fk-cut-edge-response-and-boundary-density.md) replaces the exact FBR incident-edge interpolation by cut-edge interpolation while retaining all internal K couplings. A new actual finite-free FK estimate gives phi(|K|>=n,b(K)<=epsilon|K|)<=C exp(-gamma n), including the full-lattice exterior cut edges. Its unnormalized first moment is uniformly bounded, so the actual root-mass law gives a bad-sector probability at most C_0/chi_free. At fixed T=cR on the original SQ list, the smaller original-G cut majorant still has small-cost bound C/lambda_R+C_cMR^4/lambda_R^3 and Laplace certificate O_c(R^(-1/2)). These estimates supply neither divergence of the actual cost L nor a positive lower bound for its completion Laplace factor.
+
+[ARV](../work/affinity-retained-free-variance.md) combines peer QVL's original proper-Q ordinary-variance budget with the HLE lower barrier. The stopped product identity pays the affinity measure's post-query cumulative variance loss at 6 delta/sqrt(epsilon). Under the full HLE sequence, initial-moment, threshold and positive-crossing assumptions, the selected late weak-source class may additionally impose surviving original free variance greater than (1-delta^zeta)V, 0<zeta<1, with the same eventual original-P occupation tail. This is an ordinary free-field statement on H_k, not a claim about actual spins conditioned on the current source record.
+
+Both [NBB](../work/review-fk-cut-edge-response-and-boundary-density.md) and [ARV](../work/review-affinity-retained-free-variance.md) have complete independent nonauthor reviews. Source and freeze histories remain exact. No mathematical simulation or formal checker was used.
+
+The remaining original-model step is actual cut-covariance control before the cumulant cancellation is lost, or a legal transfer from current-answer information to positive spin energy. Fixed pure-power normalization, full-mesh uniqueness, non-Gaussianity and the full Ward/OS/Mobius conjunction remain open.
+
+
 ## Batch85 — late quadratic information and an exact boundary-majorant obstruction
 
 **Original target remains OPEN.** The [resumption](../input/batch85-resumption.md), [report](batch85-report.md), [source index](../input/batch85-source-index.json) and [revision archive](../input/batch85-revision.json) preserve the exact fixed critical-free cubic model, all-real-mesh quantifiers and equal-status source survey.
