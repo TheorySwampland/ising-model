@@ -2,6 +2,14 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
+## AH/AE 接续：全部有限强度的中心化 Hessian 与实际二次响应
+
+[AH](../work/all-strength-raw-hessian-via-innovations.md)与[完整审稿](../work/review-all-strength-raw-hessian-via-innovations.md)在真实有限-copy创新扩散上证明端点 Poincaré 常数 \((e^{2\rho t}-1)/(2\rho t)\)，再经两次不等式、原 tensor 强完成与完整 bulk 的实际 MMSE 尾，支付原 SQ、\(\delta_R\to0\) 分支上 \(\sup_{t<\infty}\operatorname{Var}H_t/V^2\to0\)。并发第106批 IFP 的 Euler 证明给同一常数和合同，两者并列承认，不算两个不同数学结论。
+
+[AE](../work/all-strength-even-quadratic-prediction.md)与[完整审稿](../work/review-all-strength-even-quadratic-prediction.md)以实际最佳线性预测 \(\mathcal L_t\)、真实统一六阶矩、PAT 多项式及完整 bulk 强度尾，支付 \(\sup_tE|Q_t-(\mathcal L_t^2-p_t)|^2/V^2\to0\) 和 \(\sup_t|EQ_t^2/V^2-2(p_t/V)^2|\to0\)。原 raw even 通常非零，真实 allocation quotient 上的条件二次投影仍在；一般 WA0 未付。
+
+AH 作者 transport_review、审者 foundation_audit；AE 作者 foundation_audit、审者 new_unit_intake，各完整 PASS、零必改。root 全文接收主审831 LF及两个接入290 LF，不追加独审票。六冻结包206件、四规范主审原字节；[报告](continuation-all-strength-even-2026-10-09.md)、[审计](../input/all-strength-even-source-audit.md)、[清单](../input/all-strength-even-source-manifest.json)、[完整来源包](../input/all-strength-even-continuation/README.md)、[UG/DG 实际回执](../input/all-strength-even-continuation/unguarded-geometry-publication-receipt.json)列明实际身份。WTC 的 near-complete 确定窗口 tensor 增量与 SOC 的 direct 线性证书限制保持各自原域；其他 unit 和本 unit 至少第108批的并发正文保留。正幅度、固定纯幂归一化、全实 mesh 唯一场、无权 history 与完整共形目标仍 OPEN。
+
 ## UG/DG 接续：无保护停时、线性绕路与多项式 KL 补偿
 
 [UG](../work/ambient-core-restoration-and-discounted-kl.md)与[完整审稿](../work/review-ambient-core-restoration-and-discounted-kl.md)以一致一门附件恢复原背景格点，支付无 prospective covariance guard 的真正 core KL；外部原条件律、第二色、源与最后允许回答均保留。初版以固定正 extra exponential 折扣支付立方绕路，粗 Gaussian 系数为 R⁵。

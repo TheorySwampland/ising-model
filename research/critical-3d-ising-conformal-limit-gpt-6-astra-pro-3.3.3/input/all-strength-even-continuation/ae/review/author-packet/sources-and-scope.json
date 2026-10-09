@@ -1,0 +1,354 @@
+{
+  "unit": "Ising 3.3.3",
+  "version": "AE-v1",
+  "author": "foundation_audit",
+  "source_objects": 19,
+  "sources": [
+    {
+      "label": "AH",
+      "path": "sources/AH.md",
+      "origin_local": "/workspace/scratch/028fc82c1e64/posterior-hessian-continuation/all-strength-raw-hessian-via-innovations.md",
+      "bytes": 18821,
+      "LF": 257,
+      "CR": 0,
+      "sha256": "477b8c99a1fd291dcf8ce47311d298c621587ac685204bcb4b134bfce04e231e",
+      "git_blob": "27abea27cef30988eb1aad055a1e213b0ea0e4af",
+      "fixed_ref": null,
+      "fresh_read_ranges_inclusive": [],
+      "retained_complete_read": true,
+      "use": "AH18 centered-Hessian all-strength theorem; old paid input"
+    },
+    {
+      "label": "AH-review",
+      "path": "sources/AH-review.md",
+      "origin_local": "/workspace/scratch/028fc82c1e64/posterior-hessian-continuation-review/review-all-strength-raw-hessian-via-innovations.md",
+      "bytes": 20782,
+      "LF": 189,
+      "CR": 0,
+      "sha256": "17d1319623eb1c9c2302475b8b2c3fcb1cca3737cdd4edd491dc9bdd8b073e7b",
+      "git_blob": "44334c24b904a23fc7616b42be14d53d897ca93a",
+      "fixed_ref": null,
+      "fresh_read_ranges_inclusive": [],
+      "retained_complete_read": true,
+      "use": "Existing complete PASS, authored by this AE author in independent ancestor role"
+    },
+    {
+      "label": "PAT",
+      "path": "sources/PAT.md",
+      "origin_local": "/workspace/scratch/028fc82c1e64/posterior-hessian-continuation/sources/PAT.md",
+      "bytes": 17657,
+      "LF": 262,
+      "CR": 0,
+      "sha256": "2bcef9e5eb2b63e111bb9baa602de86ac69db05c0c228ab5c81aa9ea6a9fc535",
+      "git_blob": "f9fbe9c109948217e0c4f4755c395df936dd4904",
+      "fixed_ref": "6fb14be0eb785d12b05c69701c805ce665f4586e",
+      "fresh_read_ranges_inclusive": [
+        [
+          1,
+          262
+        ]
+      ],
+      "retained_complete_read": true,
+      "use": "PAT20--21 polynomial and positive Gaussian envelope; precise same-SQ scope"
+    },
+    {
+      "label": "PAT-review",
+      "path": "sources/PAT-review.md",
+      "origin_local": "/workspace/scratch/028fc82c1e64/posterior-hessian-continuation/sources/PAT-review.md",
+      "bytes": 29772,
+      "LF": 289,
+      "CR": 0,
+      "sha256": "bbf0a0690e3534f1b88ce795af2a633c10c83ca46e0198e185c3a1856bdec969",
+      "git_blob": "61645029c4505ad7fee2df4b70460e66e04b79ed",
+      "fixed_ref": "6fb14be0eb785d12b05c69701c805ce665f4586e",
+      "fresh_read_ranges_inclusive": [],
+      "retained_complete_read": true,
+      "use": "Existing complete independent review, retained reading"
+    },
+    {
+      "label": "WS",
+      "path": "sources/WS.md",
+      "origin_local": "/workspace/scratch/028fc82c1e64/finite-deletion-geometry-followup/sources/WS.md",
+      "bytes": 11962,
+      "LF": 210,
+      "CR": 0,
+      "sha256": "0fbd8b4b89148c296f70a4780185a1bfe14edff27be1926a6e76e501030b7939",
+      "git_blob": "fe3991afd1fad7ddba8c4eff7e912d1d83a79382",
+      "fixed_ref": "ef6a2f7b264e1d87250f3a842d6bcb09d12ab6f2",
+      "fresh_read_ranges_inclusive": [
+        [
+          1,
+          115
+        ]
+      ],
+      "retained_complete_read": true,
+      "use": "WS4--5 all-real full Gaussian convolution and variance calibration"
+    },
+    {
+      "label": "WS-review",
+      "path": "sources/WS-review.md",
+      "origin_local": "/workspace/scratch/028fc82c1e64/finite-deletion-geometry-followup/sources/WS-review.md",
+      "bytes": 9978,
+      "LF": 104,
+      "CR": 0,
+      "sha256": "9f716f2aa443b06befd520da0cdf11da5aa355d69c7453b791b64223445186e8",
+      "git_blob": "5d5f26b4888198b33ea606084bac9029806ce942",
+      "fixed_ref": "ef6a2f7b264e1d87250f3a842d6bcb09d12ab6f2",
+      "fresh_read_ranges_inclusive": [],
+      "retained_complete_read": true,
+      "use": "Existing independent review, retained full reading"
+    },
+    {
+      "label": "RH",
+      "path": "sources/RH.md",
+      "origin_local": "/workspace/scratch/028fc82c1e64/raw-even-source-hessian-followup/raw-even-posterior-and-source-hessian.md",
+      "bytes": 22076,
+      "LF": 232,
+      "CR": 0,
+      "sha256": "cd3480a9d26bcb4026e481e3059ac2d5970ea770862f945265e86d3d4365fa8b",
+      "git_blob": "b1727c462076352366998f8f3faee89e91c62a55",
+      "fixed_ref": null,
+      "fresh_read_ranges_inclusive": [
+        [
+          1,
+          155
+        ]
+      ],
+      "retained_complete_read": true,
+      "use": "RH6--7 exact arbitrary-real-field DSS scope and subGaussian derivation"
+    },
+    {
+      "label": "RH-review",
+      "path": "sources/RH-review.md",
+      "origin_local": "/workspace/scratch/028fc82c1e64/raw-even-source-hessian-review/review-raw-even-posterior-and-source-hessian.md",
+      "bytes": 23788,
+      "LF": 205,
+      "CR": 0,
+      "sha256": "a5182d5b8936c34a3670c082b04527c303893e17ee95936c845948fad74ed799",
+      "git_blob": "f063b0ad47b6fb71898e33b0260765e0a2ad0e77",
+      "fixed_ref": null,
+      "fresh_read_ranges_inclusive": [],
+      "retained_complete_read": true,
+      "use": "Existing full independent review by this author in ancestor role"
+    },
+    {
+      "label": "RG",
+      "path": "sources/RG.md",
+      "origin_local": "/workspace/scratch/028fc82c1e64/raw-gaussian-positive-time-interface/raw-gaussian-to-allocation-interface.md",
+      "bytes": 20420,
+      "LF": 232,
+      "CR": 0,
+      "sha256": "8f07a125400679900b448954d45a9934a7ccc542e7552b73dfd66e1f1c0f9dbf",
+      "git_blob": "c1781da74ea8dbe592f95668553c9a8b5ae1adb0",
+      "fixed_ref": null,
+      "fresh_read_ranges_inclusive": [
+        [
+          1,
+          232
+        ]
+      ],
+      "retained_complete_read": true,
+      "use": "Raw even/odd quotient identities and original L2-squaring boundary"
+    },
+    {
+      "label": "RG-review",
+      "path": "sources/RG-review.md",
+      "origin_local": "/workspace/scratch/028fc82c1e64/raw-gaussian-positive-time-interface-review/review-raw-gaussian-to-allocation-interface.md",
+      "bytes": 21050,
+      "LF": 163,
+      "CR": 0,
+      "sha256": "dd3a24ff3a7e4be8871b8df030c10fbb76cde5a5af411a004e051c781493a2d9",
+      "git_blob": "00bb875fa8e2f6d446c40580ed26c2d91d2100e6",
+      "fixed_ref": null,
+      "fresh_read_ranges_inclusive": [],
+      "retained_complete_read": true,
+      "use": "Existing full independent review by this author in ancestor role"
+    },
+    {
+      "label": "PAI",
+      "path": "sources/PAI.md",
+      "origin_local": "/workspace/scratch/028fc82c1e64/raw-gaussian-positive-time-interface/interface-sources/PAI.md",
+      "bytes": 17383,
+      "LF": 206,
+      "CR": 0,
+      "sha256": "79451daeb3bb2fe56cf77b640f36b645ab5b271efb1535b7c24ece0bc88486ff",
+      "git_blob": "72bbf7de08cab724b94e54a0f10aad18d11edd46",
+      "fixed_ref": null,
+      "fresh_read_ranges_inclusive": [
+        [
+          1,
+          206
+        ]
+      ],
+      "retained_complete_read": true,
+      "use": "PAI3--4 allocation-only kernel including source insertions; PAI12 old sign use"
+    },
+    {
+      "label": "BS",
+      "path": "sources/BS.md",
+      "origin_local": "/workspace/scratch/028fc82c1e64/bulk-small-dose-quotient/bulk-small-dose-and-source-adapted-bsc.md",
+      "bytes": 19906,
+      "LF": 217,
+      "CR": 0,
+      "sha256": "46e11e401897919fad37aa85278dd2a5a3ce6534b5f1419b3f26249e8998ba3b",
+      "git_blob": "69430fbf86802b279653f7b8484d3c30771ecacf",
+      "fixed_ref": null,
+      "fresh_read_ranges_inclusive": [
+        [
+          1,
+          217
+        ]
+      ],
+      "retained_complete_read": true,
+      "use": "Existing stronger restricted fixed-profile BSC budget; overlap only"
+    },
+    {
+      "label": "BS-review",
+      "path": "sources/BS-review.md",
+      "origin_local": "/workspace/scratch/028fc82c1e64/bulk-small-dose-quotient-review/review-bulk-small-dose-and-source-adapted-bsc.md",
+      "bytes": 19347,
+      "LF": 144,
+      "CR": 0,
+      "sha256": "34f59aa1ae32b6da61ebdee8cf914a6a7001113ac8be70ab62b72b802590d13d",
+      "git_blob": "534c2d5a89cbd51987628ae631e3ef83e53905ed",
+      "fixed_ref": null,
+      "fresh_read_ranges_inclusive": [],
+      "retained_complete_read": true,
+      "use": "Existing full independent review by this author in ancestor role"
+    },
+    {
+      "label": "UT",
+      "path": "sources/UT.md",
+      "bytes": 27382,
+      "LF": 296,
+      "CR": 0,
+      "sha256": "183c3a24ff5d04baad8e7856f3f1b027f83b025edce0eacc9c72ff5a95de623c",
+      "git_blob": "faaa9030bd35e5f8d8acdb77a4f0676ef77a9512",
+      "fixed_ref": "e6205feaafadb7c1d413eeb272c39476653912e0",
+      "true_tree": "9f8453d273aed09dd39620b72e4d8da7e8e83892",
+      "display_url": "https://github.com/ACACIA0047/ising-model/blob/e6205feaafadb7c1d413eeb272c39476653912e0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-enveloped-target-prediction.md",
+      "acquisition": "ut-acquisition.json",
+      "fresh_read_ranges_inclusive": [
+        [
+          1,
+          296
+        ]
+      ],
+      "retained_complete_read": false,
+      "use": "UT5 paid odd input and full review"
+    },
+    {
+      "label": "UT-review",
+      "path": "sources/UT-review.md",
+      "bytes": 31022,
+      "LF": 356,
+      "CR": 0,
+      "sha256": "d9a9a1c530977dd5adbaba0306e4546f3b0c521960e789b23d5eb7614679fabc",
+      "git_blob": "736b4d1514715b4bb585951900618777447b1d92",
+      "fixed_ref": "e6205feaafadb7c1d413eeb272c39476653912e0",
+      "true_tree": "9f8453d273aed09dd39620b72e4d8da7e8e83892",
+      "display_url": "https://github.com/ACACIA0047/ising-model/blob/e6205feaafadb7c1d413eeb272c39476653912e0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-gaussian-enveloped-target-prediction.md",
+      "acquisition": "ut-acquisition.json",
+      "fresh_read_ranges_inclusive": [
+        [
+          1,
+          356
+        ]
+      ],
+      "retained_complete_read": false,
+      "use": "UT5 paid odd input and full review"
+    },
+    {
+      "label": "actual-erasure-gaussian-energy-and-native-comparison",
+      "path": "sources/own104-105/actual-erasure-gaussian-energy-and-native-comparison.md",
+      "bytes": 21011,
+      "LF": 295,
+      "CR": 0,
+      "sha256": "5a4a43f56031fef32a5134f170a811bf22b1256fa139a53250181df56cae4a3d",
+      "git_blob": "1c580900428b088547a732aa80c187d01fb04509",
+      "fixed_ref": "1339be86bcfcfd7ab66ad27e6317414d9e514379",
+      "true_tree": "3d57c5cce70ae0e0de7e7df6e103ce5e9017a7d1",
+      "display_url": "https://github.com/ACACIA0047/ising-model/blob/1339be86bcfcfd7ab66ad27e6317414d9e514379/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/actual-erasure-gaussian-energy-and-native-comparison.md",
+      "acquisition": "own104-105-acquisition.json",
+      "fresh_read_ranges_inclusive": [
+        [
+          1,
+          295
+        ]
+      ],
+      "retained_complete_read": false,
+      "use": "Full bounded own104/105 overlap intake; PQC18 original all-label Lebowitz use"
+    },
+    {
+      "label": "review-actual-erasure-gaussian-energy-and-native-comparison",
+      "path": "sources/own104-105/review-actual-erasure-gaussian-energy-and-native-comparison.md",
+      "bytes": 18956,
+      "LF": 95,
+      "CR": 0,
+      "sha256": "cac97802411a19a540b16d9334c95462f25e58933d02a931b0edbe7ea0338ab7",
+      "git_blob": "62f609bb420ee88af096fabe870c4df393b36a84",
+      "fixed_ref": "1339be86bcfcfd7ab66ad27e6317414d9e514379",
+      "true_tree": "3d57c5cce70ae0e0de7e7df6e103ce5e9017a7d1",
+      "display_url": "https://github.com/ACACIA0047/ising-model/blob/1339be86bcfcfd7ab66ad27e6317414d9e514379/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-actual-erasure-gaussian-energy-and-native-comparison.md",
+      "acquisition": "own104-105-acquisition.json",
+      "fresh_read_ranges_inclusive": [
+        [
+          1,
+          95
+        ]
+      ],
+      "retained_complete_read": false,
+      "use": "Full bounded own104/105 overlap intake; PQC18 original all-label Lebowitz use"
+    },
+    {
+      "label": "native-informed-plane-queries-under-intensity-ceilings",
+      "path": "sources/own104-105/native-informed-plane-queries-under-intensity-ceilings.md",
+      "bytes": 21029,
+      "LF": 224,
+      "CR": 0,
+      "sha256": "208db67982384027878c334a9e0730aa427dc0ee049449379eed86745dbf1806",
+      "git_blob": "5c523f7924783dc679127f8c08ce3bfd4095375f",
+      "fixed_ref": "1339be86bcfcfd7ab66ad27e6317414d9e514379",
+      "true_tree": "3d57c5cce70ae0e0de7e7df6e103ce5e9017a7d1",
+      "display_url": "https://github.com/ACACIA0047/ising-model/blob/1339be86bcfcfd7ab66ad27e6317414d9e514379/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/native-informed-plane-queries-under-intensity-ceilings.md",
+      "acquisition": "own104-105-acquisition.json",
+      "fresh_read_ranges_inclusive": [
+        [
+          1,
+          224
+        ]
+      ],
+      "retained_complete_read": false,
+      "use": "Full bounded own104/105 overlap intake; PQC18 original all-label Lebowitz use"
+    },
+    {
+      "label": "review-native-informed-plane-queries-under-intensity-ceilings",
+      "path": "sources/own104-105/review-native-informed-plane-queries-under-intensity-ceilings.md",
+      "bytes": 20587,
+      "LF": 87,
+      "CR": 0,
+      "sha256": "2df2643ce0b6a5a87b87244cec691a4362e2d3fa2762c62476352a13bd45c896",
+      "git_blob": "a542ba40cedb13831efe2b3bc16a62f89af6eb57",
+      "fixed_ref": "1339be86bcfcfd7ab66ad27e6317414d9e514379",
+      "true_tree": "3d57c5cce70ae0e0de7e7df6e103ce5e9017a7d1",
+      "display_url": "https://github.com/ACACIA0047/ising-model/blob/1339be86bcfcfd7ab66ad27e6317414d9e514379/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-native-informed-plane-queries-under-intensity-ceilings.md",
+      "acquisition": "own104-105-acquisition.json",
+      "fresh_read_ranges_inclusive": [
+        [
+          1,
+          87
+        ]
+      ],
+      "retained_complete_read": false,
+      "use": "Full bounded own104/105 overlap intake; PQC18 original all-label Lebowitz use"
+    }
+  ],
+  "fresh_full_source_LF": 2270,
+  "fresh_selected_source_LF": 270,
+  "reading_note": "Retained complete scopes are not counted again as fresh. Current complete read total excludes selected RH/WS. No new primary/deep-ancestor audit.",
+  "mathematical_program_runs": 0,
+  "new_independent_review_votes": 0,
+  "remote_mutations": 0,
+  "current_remote_file_reads": 6,
+  "source_tree_status": "Tree IDs for immutable API sources retained from existing validated fixed snapshots; exact source content matched supplied Git blob locally."
+}

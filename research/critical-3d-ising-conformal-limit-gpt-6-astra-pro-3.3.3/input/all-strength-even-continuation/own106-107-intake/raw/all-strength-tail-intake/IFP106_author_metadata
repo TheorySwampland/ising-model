@@ -1,0 +1,263 @@
+{
+  "schema": "IFP-author-source-and-freeze-v1",
+  "repository": "ACACIA0047/ising-model",
+  "logical_directory": "innovation-flow-centered-variance/",
+  "prepared_at_utc": "2026-10-09 03:41:40 UTC",
+  "status": "Author-frozen candidate; independent nonauthor review pending. This is not an independent review or claimed solution of the original theorem.",
+  "main": {
+    "logical_filename": "innovation-flow-poincare-and-centered-source-variance.md",
+    "bytes": 20044,
+    "LF": 247,
+    "sha256": "6c731fb197be2a1693a53f7d81c677ac36031f6d8891bf3e1590cbff82cdeed6",
+    "git_blob": "15df06920a56080733cf4f8795a956e8c239808a",
+    "full_self_read": "All247 LF, in complete bounded ranges1–128 and129–247, with final local wording edit explicitly read. All20 tags and every unnumbered proof reconstructed analytically."
+  },
+  "metadata_logical_filename": "source-and-freeze.json",
+  "authorship": {
+    "new_proof_author": "review_native_initial_cost (NI)",
+    "root": "Research question, source navigation and scope checks only; no new innovation-flow, Euler Poincare, two-use or scalar-tail proof input. Root is not this manuscript's independent reviewer.",
+    "contribution": "Actual finite innovation diffusion with Lipschitz posterior drift; dimension-free finite-time Poincare bound by analytic Gaussian Euler map; use on the even conditional variance, paid strong completion, compact tensor control and scalar complete-bulk high-strength tail.",
+    "earlier_theorems": "RH retains twice-Poincare/two-source contraction and small-strength centered-Hessian priority; PAT retains compact/all-strength tensor theorem; PFT retains complete-tensor theorem. Standard diffusion/Poincare/filtering mechanisms are not claimed as novel general theorems.",
+    "NI_old_roles": "PFT/EGC/PQC independent reviewer; DO/NG/MPC author. Those roles do not become new independent reviews of any ancestor or of IFP.",
+    "excluded_work": "PQC/adaptive-query proof, TSD/TPC/AEC source intakes and every old freeze remain unchanged and are not premises. No other agent received IFP proof for independent review before this freeze."
+  },
+  "theorem_scope": {
+    "finite": "Original finite free zero-field ferromagnetic pair-Ising, arbitrary finite nonnegative couplings; finite copied observation family with arbitrary nonnegative deterministic rates and original covariance norm rho. Copies may repeat physical vertices, including zero-rate pure-noise coordinates.",
+    "Poincare": "Actual normalized channel sqrt(t)S+N has C_rho(t)=(exp(2rho t)-1)/(2rho t), with value1 at rho*t=0, for every finite t. It is proved on the actual prior/output, without output log-concavity, inverse moments or a trace cost.",
+    "complete_all_real": "For each original realR>=1 and every finite t>0, Var(H_all)/V² <= min(6t² C_1(t)² (lambdaW/V)Q4all(t),lambdaW/(tV),1). Original full Gaussian source and all-site bulk q=w/lambda.",
+    "asymptotic": "On the already specified SQ and a stipulated branch with original delta_R->0, sup_(finite t>=0) E|(H_all+P_all)/V|²->0, equivalently the same L² error for A_all−(mu_all²−P_all). Neither existence of the branch nor original non-Gaussian conformal limit is proved.",
+    "limit_order": "Finite observers/finite source and genuine free spin boxes; original finite-field covariance; full summable source with q,lambda,V unchanged; countable observations and strong tensor completion at fixedR,t; scale limit on compact[0,T]; lastly T->infinity using the separate scalar full-bulk tail.",
+    "excluded": "No expectation of a path supremum; no new infinite-dimensional SDE; no all-strength partial-window, natural-plane, arbitrary-profile, signed-source variance-envelope, hard-pin, adaptive-query or native-record theorem. No absolute EH² disappearance, J3-relative budget, fixed all-time defect rate, WA0 spatial coefficient/extra time order, quotient replacement or positive native floor."
+  },
+  "proof_checks": [
+    {
+      "range": "IFP1–9",
+      "check": "Original normalizers, finite/summable source and copied physical coordinates. Arbitrary-real-field DSS+FKG only gives entrywise bound, converted by absolute-vector quadratic form to rho Id; no false Loewner comparison with K."
+    },
+    {
+      "range": "IFP10–11",
+      "check": "|S|²=sumq is deterministic even with physical repeats. Actual Brownian path likelihood implies sufficient endpoint and time-independent posterior drift m. Innovation has zero conditional drift and quadratic covariation t Id; bounded signals justify Brownian characterization. Smooth globally Lipschitz m gives wellposed actual SDE."
+    },
+    {
+      "range": "IFP12–15",
+      "check": "Analytic Euler map Jacobian has sqrt(Delta)(1+rhoDelta)^(n−k) bound. Gaussian PI gives geometric coefficient. Direct coupled L² Euler convergence uses only bounded Lipschitz drift; its intermediate dimension dependence does not enter limiting PI. Normalize U_t by sqrt(t), handle rho0 and Gaussian-mixture cutoffs."
+    },
+    {
+      "range": "IFP16–17",
+      "check": "Spinflip makes H even and each first derivative odd/centered. Twice PI, derivative=t*kappa4(X,X,s_i,s_j), exact second-source contraction with norm²=lambdaW and the explicit 26WWtail QI error. All repetitions and absent-source tails retained."
+    },
+    {
+      "range": "Completion",
+      "check": "No infinite formal field or diffusion. Genuine free boxes/fixed real fields, full source tails with original parameters, conditional-projection L² convergence of H and independently paid PFT tensor convergence. Then each t inequality holds before uniform compact-time use."
+    },
+    {
+      "range": "IFP18–20",
+      "check": "Actual conditional variance in[0,V] by DSS and nonnegative source. Complete-bulk L² estimator t^-1/2 sum u_iY_i has error lambdaW/t. Compact PAT5 and fixedT tail give supremum-of-moments convergence. Exact EH=−P and A=mu²+H retain nonzero mean."
+    }
+  ],
+  "sources": [
+    {
+      "label": "RH",
+      "bytes": 22076,
+      "LF": 232,
+      "sha256": "cd3480a9d26bcb4026e481e3059ac2d5970ea770862f945265e86d3d4365fa8b",
+      "git_blob": "b1727c462076352366998f8f3faee89e91c62a55",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/raw-even-posterior-and-source-hessian.md",
+      "pin": "483e944cbb64f1b2b912c506ec8faacc7e53479d",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/483e944cbb64f1b2b912c506ec8faacc7e53479d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/raw-even-posterior-and-source-hessian.md",
+      "actual_read": "Complete232 LF freshly read during the immediately preceding RH/PAT source intake; initial joined output truncation repaired by full bounded ranges1–110,111–232. This author draft additionally re-read LF1–52 and123–232. Full source and canonical path identity rebound before author freeze.",
+      "use": "RH10–13 finite filtering, RH17 even twice-Poincare, RH18 exact second-source contraction and26 missing-source tail, RH19–21 existing small-strength centered-Hessian result. Retain RH's earlier scope and priority.",
+      "roles": "transport_review sole new RH author; coordinating root supplied direction/scope, not proof. NI is not RH author or its independent reviewer."
+    },
+    {
+      "label": "RHR",
+      "bytes": 23788,
+      "LF": 205,
+      "sha256": "a5182d5b8936c34a3670c082b04527c303893e17ee95936c845948fad74ed799",
+      "git_blob": "f063b0ad47b6fb71898e33b0260765e0a2ad0e77",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-raw-even-posterior-and-source-hessian.md",
+      "pin": "483e944cbb64f1b2b912c506ec8faacc7e53479d",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/483e944cbb64f1b2b912c506ec8faacc7e53479d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-raw-even-posterior-and-source-hessian.md",
+      "actual_read": "Complete205 LF freshly read during the same preceding intake, repaired as1–110,111–205. Retained complete reading here; whole source freshly rebound, not claimed newly re-read205 again.",
+      "use": "Existing complete RH nonauthor audit of signs, original output, variance-loss bounds and source/observer completion.",
+      "roles": "foundation_audit existing RH reviewer; no added ancestral independent vote."
+    },
+    {
+      "label": "PAT",
+      "bytes": 17657,
+      "LF": 262,
+      "sha256": "2bcef9e5eb2b63e111bb9baa602de86ac69db05c0c228ab5c81aa9ea6a9fc535",
+      "git_blob": "f9fbe9c109948217e0c4f4755c395df936dd4904",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/posterior-appell-transfer-and-all-strength-tensors.md",
+      "pin": "6fb14be0eb785d12b05c69701c805ce665f4586e",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/6fb14be0eb785d12b05c69701c805ce665f4586e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/posterior-appell-transfer-and-all-strength-tensors.md",
+      "actual_read": "Complete262 LF canonical freshly read in the same intake, ranges1–140,141–262; fresh proof-specific refresh here LF1–112 and195–262. Whole canonical path and string rebound.",
+      "use": "PAT5 compact-strength actual complete tensor convergence under the original SQ/defect-zero hypothesis; PAT8–9 all-real covariance normalization; PAT7/23 all-strength tensor conclusion and source estimator credited but not silently used to pay the growing Poincare constant.",
+      "roles": "retained_profile_continuation sole new PAT author; root direction/navigation only for PAT, with separate old UT/PFT author roles."
+    },
+    {
+      "label": "PATR",
+      "bytes": 29772,
+      "LF": 289,
+      "sha256": "bbf0a0690e3534f1b88ce795af2a633c10c83ca46e0198e185c3a1856bdec969",
+      "git_blob": "61645029c4505ad7fee2df4b70460e66e04b79ed",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-posterior-appell-transfer-and-all-strength-tensors.md",
+      "pin": "6fb14be0eb785d12b05c69701c805ce665f4586e",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/6fb14be0eb785d12b05c69701c805ce665f4586e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-posterior-appell-transfer-and-all-strength-tensors.md",
+      "actual_read": "Complete289 LF canonical freshly read in intake, ranges1–100,101–210,211–289. Fresh refresh LF1–58 for exact raw identities, source scopes and roles. Complete retained scope is not relabeled another full review.",
+      "use": "Existing complete PAT1–23 independent audit, all-strength versus partial-window scopes and precise source dependence.",
+      "roles": "native_query_intake independent PAT reviewer; no additional ancestral review vote."
+    },
+    {
+      "label": "GLM",
+      "bytes": 14786,
+      "LF": 248,
+      "sha256": "f61b9ceac750fe78fc0fae82010efebdfc5629c2ce5460e5cc8b55be4d601c38",
+      "git_blob": "711bf6e6c0d8a34be51cda78d0d000bd2599c0d1",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/711bf6e6c0d8a34be51cda78d0d000bd2599c0d1",
+      "actual_read": "Complete248 LF freshly read in RH/PAT intake from exact immutable blob. Whole object terminally rebound. No independent canonical path/pin claimed for this retrieval.",
+      "use": "Bounded source deduplication: old actual-output strong-convexity/Poincare argument in its subcritical precision range. Not a proof input to the new innovation estimate.",
+      "roles": "Old unit result with its existing review history; no new independent assessment of its ancestry."
+    },
+    {
+      "label": "PFT",
+      "bytes": 18822,
+      "LF": 286,
+      "sha256": "fec5ba067eccdeebd29da8b74ef8792067a5ceb74aa188cb2414c67cf4a06155",
+      "git_blob": "710c3d3e3bbcb253cc3f4a8af47d464f972c5017",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/710c3d3e3bbcb253cc3f4a8af47d464f972c5017",
+      "actual_read": "Retained earlier full286-LF author-version reading and full independent review by NI. Fresh selected LF1–147 read in this draft task: statements1–6, full conditional increment7–8, complete tensor proof3–4/9–10, and start of the next section. Remaining148–286 not newly re-read here.",
+      "use": "Actual countable fourth tensor and strong completion, ordered repeated triples, genuine original q/V, finite innovation formula and constants26/75. The later small-strength matched-density proof is not a new premise needed for this draft's PAT5 route.",
+      "roles": "retained_profile_continuation+root PFT authors. NI old complete PFT independent reviewer; IFP is a later NI-authored theorem, not another PFT vote."
+    },
+    {
+      "label": "PFTR",
+      "bytes": 23029,
+      "LF": 217,
+      "sha256": "b92a2aeae12c6e13271a5d35dcdd7363a279d4d5d15ffc57c7406d2eea53f227",
+      "git_blob": "b693be36b69fc7444a02ec0e6e6ba3907887a732",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/b693be36b69fc7444a02ec0e6e6ba3907887a732",
+      "actual_read": "Own complete217-LF frozen independent review retained. Fresh selected LF1–112 read here, covering source roles, full completion/partition proof and analytic mechanism, then beginning strong-input section. No fresh whole217 read claimed.",
+      "use": "Precise retained PFT proof and primary scopes; no proof imported merely from PASS.",
+      "roles": "NI old independent reviewer, with own old DO author role already disclosed; unchanged."
+    },
+    {
+      "label": "EGCR-metadata",
+      "bytes": 22115,
+      "LF": 421,
+      "sha256": "f4bb4cab993e0dd84f01648701cb8773e2f2970e5b3c8ed540e60fc8ce04494f",
+      "git_blob": "30c1377aee3e0e801305c8779066c605bda41d69",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/30c1377aee3e0e801305c8779066c605bda41d69",
+      "actual_read": "Own complete421-LF frozen metadata retained from preceding full EGC review. Fresh extracted entire primary_sources array read here and exact whole object rebound. No fresh full421 semantic re-read claimed.",
+      "use": "Exact historical primary DSS reading/refs and own identity-protocol provenance only, not an EGC/PQC mathematical input.",
+      "roles": "NI previous EGC independent reviewer; no new EGC review or author role."
+    }
+  ],
+  "source_binding_receipt": {
+    "terminal_blob_rebind_at_utc": "2026-10-09 03:39:58 UTC",
+    "objects": 8,
+    "result": "All8 actual complete UTF-8 strings re-fetched from immutable Git blobs and matched stored originals and computed bytes/LF/SHA256/Git blob. These checks do not enlarge semantic scopes.",
+    "canonical_bindings": "RH/RHR independently fetched at483e944cbb64f1b2b912c506ec8faacc7e53479d; PAT/PATR at6fb14be0eb785d12b05c69701c805ce665f4586e. All four returned path SHA and complete blob strings agreed at03:23:26 UTC during the source intake.",
+    "no_tree_claim": "No new full repository/tree census in this task. Fixed canonical path/ref fetches and immutable blob identities are the actual bindings."
+  },
+  "primary_scope": {
+    "new_external_read": "None after this draft task began.",
+    "retained_DSS": {
+      "label": "DSS",
+      "title": "A New Correlation Inequality for Ising models with external fields",
+      "authors": [
+        "Jian Ding",
+        "Jian Song",
+        "Rongfeng Sun"
+      ],
+      "version": "arXiv:2107.09243v3, 2022-03-28",
+      "url": "https://arxiv.org/html/2107.09243v3",
+      "actual_fresh_read": {
+        "renderer_ranges": [
+          [
+            45,
+            84
+          ],
+          [
+            115,
+            286
+          ]
+        ],
+        "detail": "Finite hypotheses/statements45–84; complete Theorem1.1/Lemma2.1 proof115–262; both Corollary1.3 arguments263–286. Not the whole paper."
+      },
+      "retrieval_refs": [
+        {
+          "ref": "turn771view0",
+          "requested_line": 45,
+          "returned_lines": [
+            0,
+            87
+          ],
+          "semantic_used": [
+            45,
+            84
+          ]
+        },
+        {
+          "ref": "turn771view1",
+          "requested_line": 115,
+          "returned_lines": [
+            97,
+            168
+          ],
+          "semantic_used": [
+            115,
+            168
+          ]
+        },
+        {
+          "ref": "turn772view0",
+          "requested_line": 169,
+          "returned_lines": [
+            156,
+            205
+          ],
+          "semantic_used": [
+            169,
+            205
+          ]
+        },
+        {
+          "ref": "turn772view1",
+          "requested_line": 237,
+          "returned_lines": [
+            201,
+            287
+          ],
+          "semantic_used": [
+            206,
+            286
+          ]
+        }
+      ],
+      "use": "Independently check normalized pin response with arbitrary signed external fields and limiting infinite pin fields. Remaining graph zero-field comparison followed by GKS domain monotonicity.",
+      "history": "This fresh reviewer read includes the complete finite proof, exceeding the author's selected scope. It does not overwrite the author's truthful historical source scope.",
+      "archive": "Bibliographic/range/tool-reference record only; no long primary text, raw HTML/PDF or raw web return is embedded; no HTML/PDF checksum is claimed; renderer template date is not a new version."
+    },
+    "clarification": "The DSS ranges above are the actual earlier full finite proof read during EGC and retained here, not a new IFP full-paper reading. No long primary text, raw HTML/PDF or web response is embedded.",
+    "standard_analytic_inputs": "Finite Gaussian PI is recalled with its Ornstein–Uhlenbeck variance proof. Finite Brownian innovation and L² Euler convergence are reconstructed in the manuscript. No new external stochastic-analysis paper theorem is asserted or copied.",
+    "deeper_ancestry": "PAT5 and RH18 adopted at their exact actual proofs. UT/PF/DO/SHF/HC deeper objects were not newly reopened for IFP; PFT strong completion was freshly re-read at its precise range. No additional ancestry review vote."
+  },
+  "deduplication": {
+    "paid_before": "RH20–21 explicit small-strength centered-Hessian/raw-square approximation; PAT5/7 actual tensor convergence; PFT3–4 strong completion.",
+    "new_use": "Actual finite-channel finite-time Poincare beyond the old positive-curvature range, then complete centered source-variance all-strength consequence with separate scalar tail.",
+    "navigation_scope": "Earlier ENTRY return was truncated and used for navigation only, not a full ENTRY reading. Two narrow GitHub term searches returned no hits; no repository-wide novelty claim. GLM complete248 read supplies only the recorded bounded deduplication check."
+  },
+  "identity_protocol": {
+    "method": "Own calibrated pure-JavaScript identity-only routine: UTF-8 bytes, literal LF, SHA256, Git SHA1 over blob header+UTF-8 bytes.",
+    "own_helper": {
+      "bytes": 2599,
+      "LF": 3,
+      "sha256": "4ea5774f5b6c43267eb0a104bae73360f4238f7f89606352bd791cbe6e164335",
+      "git_blob": "c0f49cd25082c74f8683ae59c1a1ac8470d8953e"
+    },
+    "execution": "No mathematical program, simulation, symbolic checker, Euler numerical run, received helper, shell or filesystem. The Euler scheme in the manuscript is a mathematical proof only.",
+    "freeze": "Complete exact main and metadata strings saved in memory before create. Self-read complete main and metadata, create only two new orphan Git blobs, compare create SHA, fetch both complete remote strings and independently check all four identity fields. Metadata's own identity and actual terminal readback time are reported separately to avoid self-reference.",
+    "forbidden_mutations": "No author/peer file, path, tree, commit, ref, Forum or old frozen object modification."
+  }
+}
