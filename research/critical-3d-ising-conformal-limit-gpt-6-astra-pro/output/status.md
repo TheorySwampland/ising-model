@@ -143,13 +143,13 @@ Current obligations, source qualifications, claim dependencies and route decisio
 
 ON1-15 including ON12a/12b: exact original prefix and heavy-answer terminal source normalizers; finite-source feasibility in final components; actual terminal-infeasible response payment; true target-current component hitting payment with both source factors; generic actual completed-response budget retaining the old prefix source square. No unweighted source-normalized fee or positive capture.
 
-[Proof](../work/ns-original-source-normalizer-terminal-feasibility.md) | [Source record](../input/sources/ns-original-source-normalizer-terminal-feasibility.json). written derivation prepared for publication; complete new independent nonauthor PASS on ON307/ledger414. Source-square, terminal-source-product and infeasible-terminal-response means only; unweighted original cost and positive capture remain open.
+[Proof](../work/ns-original-source-normalizer-terminal-feasibility.md) | [Source record](../input/sources/ns-original-source-normalizer-terminal-feasibility.json). published written derivation; complete new independent nonauthor PASS on ON307/ledger414. Source-square, terminal-source-product and infeasible-terminal-response means only; unweighted original cost and positive capture remain open. Content 2bb56bf73298d62ce2ad5f67715ad9f9f2ea3b72 was published with expected-head force:false; all 14 changed files have exact immutable text/blob readbacks and complete parent-child tree SHA/type/mode scope verification. The containing receipt is separately observed.
 
 ### Actual future-edge mixed response and paid corrections
 
 FE1-16: three monotone raw even-source correlations along true future deletions; exact mixed-cumulant and product expansion, positive/negative variation and absolute integrability in actual h-weighted P; original product/K small means; a finite exact source-drop equation using ON; source-square applications. No n_A comparison or unweighted original TV/KL payment.
 
-[Proof](../work/ns-future-edge-mixed-response.md) | [Source record](../input/sources/ns-future-edge-mixed-response.json). written derivation prepared for publication; complete new independent nonauthor PASS on FE238/ledger506 and its one-way ON inputs. Fixed-cap absolute integrability and exact actual mean payments retain their source factors; no n_A comparison or original TV/KL replacement.
+[Proof](../work/ns-future-edge-mixed-response.md) | [Source record](../input/sources/ns-future-edge-mixed-response.json). published written derivation; complete new independent nonauthor PASS on FE238/ledger506 and its one-way ON inputs. Fixed-cap absolute integrability and exact actual mean payments retain their source factors; no n_A comparison or original TV/KL replacement. Content 2bb56bf73298d62ce2ad5f67715ad9f9f2ea3b72 was published with expected-head force:false; all 14 changed files have exact immutable text/blob readbacks and complete parent-child tree SHA/type/mode scope verification. The containing receipt is separately observed.
 
 ### Actual terminal nonlinear prediction and full quadratic response
 
