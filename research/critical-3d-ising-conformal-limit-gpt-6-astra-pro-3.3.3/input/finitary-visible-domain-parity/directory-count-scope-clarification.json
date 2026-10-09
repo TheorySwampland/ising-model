@@ -1,0 +1,225 @@
+{
+  "schema": "ising333-source-inventory-scope-clarification-v1",
+  "unit": "Ising 3.3.3",
+  "batch": 134,
+  "original_goal": "OPEN",
+  "prepared_utc": "2026-10-09 16:34:54 UTC",
+  "purpose": "Resolve a temporary prepublication concern about directory-entry counts. This is an administrative source-scope clarification, not a new mathematical proof or review vote.",
+  "original_author_objects": [
+    {
+      "task": "VSE",
+      "main": "fc1fda76a4180c81243fe45cf643ac758e54f151",
+      "metadata": "d97b22523d10b74012842683b3757e6bd9171b8a",
+      "metadata_bytes": 33737,
+      "metadata_LF": 161,
+      "metadata_sha256": "868346c36e172add12d1aeb4f2f652116d95f80623d9683969b492d881e57764"
+    },
+    {
+      "task": "FVP",
+      "main": "fc34bc3e9c6318b4a1d765680edfce602d6663eb",
+      "metadata": "4f24061782c0db49d9f6e5439a41adfe04357f94",
+      "metadata_bytes": 38682,
+      "metadata_LF": 174,
+      "metadata_sha256": "7b26b2b01870bb0a74f444e5bcb2ad1fa2ea2b7478802f6a6d8274371eec5fe1"
+    }
+  ],
+  "history": [
+    {
+      "utc": "2026-10-09 16:25:54 UTC",
+      "event": "Root temporarily held batch134 after an author disclosure and root's independent verification of thirteen direct inventories. Direct counts were526 and488 for the two trees later clarified below. Root prematurely treated their difference from536 and510 as an error in VSE/FVP metadata. No batch134 tree, commit or ref had been created or moved."
+    },
+    {
+      "utc": "2026-10-09 16:28:28 UTC",
+      "event": "Author reported actual recursive responses and withdrew the expanded error attribution. TGT separately confirmed that VSE explicitly used recursive inventories and FVP inherited that scope. These reports are attributed to those agents, not represented as root's own retrieval."
+    },
+    {
+      "utc": "2026-10-09 16:32:22 UTC",
+      "event": "Root independently obtained complete recursive responses for all fifteen unique exact immutable trees in the two original metadata tables, covering all26 table rows. All counts match. Root reread VSE metadata LF75–108 and FVP LF75–110."
+    },
+    {
+      "utc": "2026-10-09 16:32:42 UTC",
+      "event": "Original FVP reviewer NI completed the same-vote source-scope recheck described below. It confirms that the FVP original metadata needs no change; no new mathematical review vote."
+    }
+  ],
+  "actual_scope": "VSE original metadata LF85 explicitly says every published work subtree recursively; FVP LF79 reuses that completed inventory scope. FVP LF81/96/104 are therefore recursive-entry counts. The exclusion of all nested input archives limits the named subtrees surveyed; it does not change the work inventory to a direct-only inventory.",
+  "root_actual_recursive_verification": {
+    "utc": "2026-10-09 16:32:22 UTC",
+    "requests": 15,
+    "table_rows": 26,
+    "all_exact_SHA": true,
+    "all_truncated_false": true,
+    "full_responses_retained_in_session": true,
+    "rows": [
+      {
+        "sha": "d692655fe46e63711010a1a57931652743a742af",
+        "expected": 1,
+        "actual_recursive": 1,
+        "direct": 1,
+        "nested": 0,
+        "all_original_rows_match": true,
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/d692655fe46e63711010a1a57931652743a742af?recursive=1"
+      },
+      {
+        "sha": "f99076c95423f203feebfa2cb57c33956b273706",
+        "expected": 176,
+        "actual_recursive": 176,
+        "direct": 176,
+        "nested": 0,
+        "all_original_rows_match": true,
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/f99076c95423f203feebfa2cb57c33956b273706?recursive=1"
+      },
+      {
+        "sha": "de40c0f336e7c3e4ed0a39b99aa017d812d5baaa",
+        "expected": 100,
+        "actual_recursive": 100,
+        "direct": 100,
+        "nested": 0,
+        "all_original_rows_match": true,
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/de40c0f336e7c3e4ed0a39b99aa017d812d5baaa?recursive=1"
+      },
+      {
+        "sha": "27799c2d2adfb26fc3a2251bcf40a184c883ae51",
+        "expected": 528,
+        "actual_recursive": 528,
+        "direct": 518,
+        "nested": 10,
+        "all_original_rows_match": true,
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/27799c2d2adfb26fc3a2251bcf40a184c883ae51?recursive=1"
+      },
+      {
+        "sha": "e66ed2864264095c12320e86b0e345b958637b57",
+        "expected": 625,
+        "actual_recursive": 625,
+        "direct": 625,
+        "nested": 0,
+        "all_original_rows_match": true,
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/e66ed2864264095c12320e86b0e345b958637b57?recursive=1"
+      },
+      {
+        "sha": "2a8a5d886a4c1b6bfb3f2909ea28e707b88fa47c",
+        "expected": 413,
+        "actual_recursive": 413,
+        "direct": 401,
+        "nested": 12,
+        "all_original_rows_match": true,
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/2a8a5d886a4c1b6bfb3f2909ea28e707b88fa47c?recursive=1"
+      },
+      {
+        "sha": "15bf587d6ab8d92f561a0f0773af4fd51dce8a72",
+        "expected": 261,
+        "actual_recursive": 261,
+        "direct": 261,
+        "nested": 0,
+        "all_original_rows_match": true,
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/15bf587d6ab8d92f561a0f0773af4fd51dce8a72?recursive=1"
+      },
+      {
+        "sha": "b31a830e981cd36e25f2ee12d3c1f4b67a30a03b",
+        "expected": 68,
+        "actual_recursive": 68,
+        "direct": 68,
+        "nested": 0,
+        "all_original_rows_match": true,
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/b31a830e981cd36e25f2ee12d3c1f4b67a30a03b?recursive=1"
+      },
+      {
+        "sha": "c1bfa7351ac18e3bbafb324de5d159486c9c0721",
+        "expected": 51,
+        "actual_recursive": 51,
+        "direct": 51,
+        "nested": 0,
+        "all_original_rows_match": true,
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/c1bfa7351ac18e3bbafb324de5d159486c9c0721?recursive=1"
+      },
+      {
+        "sha": "669480b47c9145f84ca26fb596aa3281c65c5238",
+        "expected": 50,
+        "actual_recursive": 50,
+        "direct": 50,
+        "nested": 0,
+        "all_original_rows_match": true,
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/669480b47c9145f84ca26fb596aa3281c65c5238?recursive=1"
+      },
+      {
+        "sha": "e91b9efdd32a573eb7b063596170d3f47e51756c",
+        "expected": 52,
+        "actual_recursive": 52,
+        "direct": 52,
+        "nested": 0,
+        "all_original_rows_match": true,
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/e91b9efdd32a573eb7b063596170d3f47e51756c?recursive=1"
+      },
+      {
+        "sha": "8bb55d32d8a99c7064d1d44d50d62b56b2839e9c",
+        "expected": 510,
+        "actual_recursive": 510,
+        "direct": 488,
+        "nested": 22,
+        "all_original_rows_match": true,
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/8bb55d32d8a99c7064d1d44d50d62b56b2839e9c?recursive=1"
+      },
+      {
+        "sha": "1df0df20987a303c3dfdc5160b7ac005089b545a",
+        "expected": 142,
+        "actual_recursive": 142,
+        "direct": 142,
+        "nested": 0,
+        "all_original_rows_match": true,
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/1df0df20987a303c3dfdc5160b7ac005089b545a?recursive=1"
+      },
+      {
+        "sha": "64f03b0a80bfd278542ef69c72fd0791d9e16255",
+        "expected": 536,
+        "actual_recursive": 536,
+        "direct": 526,
+        "nested": 10,
+        "all_original_rows_match": true,
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/64f03b0a80bfd278542ef69c72fd0791d9e16255?recursive=1"
+      },
+      {
+        "sha": "57e446d94edb364de9f70b0200382288d48a16c4",
+        "expected": 635,
+        "actual_recursive": 635,
+        "direct": 635,
+        "nested": 0,
+        "all_original_rows_match": true,
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/57e446d94edb364de9f70b0200382288d48a16c4?recursive=1"
+      }
+    ],
+    "note": "Entries include tree nodes. Direct here is the number of root-level paths in the returned complete recursive response, not a count of files only. Root's earlier separate direct13 check remains a true direct check but did not establish errors in recursive counts."
+  },
+  "NI_same_vote_recheck": {
+    "reviewer": "/root/review_native_initial_cost",
+    "actual_window_utc": "2026-10-09 16:32:03–16:32:42 UTC",
+    "complete_semantic_read": "FVP original metadata all174LF, displayed1–87 and88–174.",
+    "selected_semantic_read": "VSE original metadata LF74–113,40LF; full body independently fetched and identified.",
+    "identity_only_this_recheck": "FVP main entire immutable object re-fetched and checked; mathematics was not rereviewed here.",
+    "actual_tree_scope": [
+      "64f03b0a80bfd278542ef69c72fd0791d9e16255",
+      "8bb55d32d8a99c7064d1d44d50d62b56b2839e9c"
+    ],
+    "actual_tests": "NI separately requested direct and recursive responses for each exact tree, all complete; matched path/mode/type/SHA of direct entries to recursive root-level subsets and checked no duplicate recursive paths. Ten nested entries under archive/ and22 entries in nine work subdirectories account for the differences.",
+    "conclusion": "FVP original metadata counts are correct under their recorded recursive scope. Preserve both FVP author objects and original complete review without revision.",
+    "mathematical_changes": 0,
+    "new_review_votes": 0,
+    "source_scope_not_inherited": "NI did not inherit root's fifteen-tree check and did not read a revised VSR object in this recheck. Root records NI's reported work as NI's, not as root work."
+  },
+  "resolution": {
+    "VSE": "No change to main, original metadata or original review. Withdraw the premature error attribution to VSE.",
+    "FVP": "No change to main, original metadata or original review. Withdraw the premature error attribution to FVP. The original complete PASS and author acceptance remain, with this source-scope clarification.",
+    "VSR": "Separate unpublished review target. Its v1 expressly called the mixed count inventory direct. Its author is correcting that target and retaining its version history. This batch does not adopt or certify the revised VSR metadata or proof.",
+    "batch134": "The specific count-scope concern is resolved by actual evidence. Ordinary fresh-parent, source-path, navigation, full-tree preservation and published-body verification still apply.",
+    "original_goal": "OPEN",
+    "new_mathematical_claims": 0,
+    "new_ancestor_votes": 0,
+    "new_nonauthor_votes": 0
+  },
+  "scope_boundaries": "The original full semantic source-reading claims remain those of each named reader. Inventory retrieval is navigation evidence, not whole-paper reading or a proof of global novelty. No other unit is modified.",
+  "execution": {
+    "tools": "GitHub plugin and clock; root's own text and identity operations",
+    "received_helpers_run": false,
+    "mathematical_programs_run": false,
+    "AGENTS2_read": false
+  },
+  "publication_status": "Drafted after the actual source-scope resolution; this document makes no claim of future branch movement or successful publication."
+}

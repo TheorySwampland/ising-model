@@ -288,6 +288,14 @@ foundation_audit 作者、transport_review 完整非作者审稿，CK1–18 PASS
 
 CP/KR/CO 作者分别为 new_unit_intake / transport_review / foundation_audit，完整非作者审稿分别为 foundation_audit / new_unit_intake / transport_review，均 PASS、零必改。八冻结包194件、六规范正文保持原字节；[报告](continuation-core-occupation-2026-10-09.md)、[采用审计](../input/core-occupation-source-audit.md)、[清单](../input/core-occupation-source-manifest.json)、[来源包](../input/core-occupation/README.md)和[Gaussian 实际成功回执](../input/core-occupation/gaussian-interface-publication-receipt.json)列明全部范围。P32 guarded fixed-R KL 可积性已经付清，但其所需率与本批无权逆折扣仍未付；原全实唯一非高斯共形极限仍 OPEN。
 
+## 第134批：原可见域奇偶的有限检查与Q侧精确核
+
+[FVP正文](../work/finitary-visible-domain-parity.md)与[NI完整审稿](../work/review-finitary-visible-domain-parity.md)在实际D图上同时探索同色两分量：不连通时至少一方有限，可有限检查证伪；连通时发现有限路径。至多四个源顶点、六个两点测试判完整H_C。原alpha_U和beta_U对eta绝对连续，保留两种原输入和whole proper-T输出，内部自旋检查不并入目标记录。
+
+N≥4不同顶点预算下，未决默认Q给H_C⊂H_C,N+1⊂H_C,N⊂L_C⊂J_C，故每个N都Q侧精确。P误差差值≤Xi_R,N−Xi_R≤原偏置检查尾。固定预算的原全Gaussian先验连续性及可和包络支付实尺度紧区间的一致尾收敛；任意正epsilon_n可选确定非减有限N(R)控制两输入尾。epsilon_n→0时仅逼近旧PSE误差，VSE另给证书趋Theta²/4<1/4；不宣称基线误差趋零、有效预算或Theta>0。
+
+四冻结原件235+174+114+476 LF全部保留，唯一完整非作者审票PASS、必修0/未决0、0数学修补，作者15:55:26全文接受，root15:57:56完成自身采用；0额外root票/0祖先新票。selected-spin/native接口、原完成响应与完整共形目标仍未付。见[报告](continuation-finitary-visible-domain-parity-2026-10-09.md)、[完整来源账](../input/finitary-visible-domain-parity/source-identities.json)、[B133真实回执](../input/publication-batch133.json)。原目标OPEN。
+
 ## 第133批：原可见域能量自平均及源偏置精确极限
 
 [VSE正文](../work/self-averaging-visible-domain-energy-and-source-biased-certificate-limit.md)与[TGT完整审稿](../work/review-self-averaging-visible-domain-energy-and-source-biased-certificate-limit.md)证明：实际临界独立双副本图D中，每色至多一个无限簇；原完整Gaussian加权连接能量d_R在所有实尺度按L²趋于b_D=Theta²/4。局部product-FKG只用于有限函数，有限arm逼近及原二阶权重的近点费支付全部四点展开，不要求定量arm尾。
