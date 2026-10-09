@@ -12,6 +12,8 @@
 
 证明完整联合命题，或给出针对确切模型与量词的严格否定。初始优先推进从实际临界格点模型推出共形协变的机制；依据证明与反例自主调整路线。条件定理、有限模型检验、算符代数约化均须标明其尚未解决的格点输入。
 
+第96批采用[RBC 定根块 current](work/fixed-root-block-current-confinement-and-response.md)与[完整非作者审查](work/review-fixed-root-block-current-confinement-and-response.md)：同一个实际单 current 分量满足全实尺度逃逸上界 \(A/c\) 及原 Gaussian 缺陷支付的块删除响应 \(\mathbb E d_R(C)\le D\delta_R\)。它们可在同事件上合并；真实 FK 补域接枝代价仍未控制。原始联合问题仍为 OPEN。见[报告](output/continuation-rooted-block-current-2026-10-09.md)、[源审计](input/rooted-block-current-source-audit.md)、[第95批实际回执](input/publication-batch95.json)与[已发表论坛归档](input/forum-2026-10-09-quantitative-thin-sections-update.json)。本批只有一个新 RBC 非作者审查，旧 CT 作者关系及同期 MG 等来源均保留。
+
 QP 接续：完整 quotient 后验与一般带源费用
 
 [FQP](work/full-quotient-posterior-and-source-laws.md)及[完整非作者审稿](work/review-full-quotient-posterior-and-source-laws.md)接合已独审的 [PTA](work/posterior-source-numerator-and-high-degree-tail.md) 与 [NCS](work/nonnegative-source-coefficient-summation.md)，并用全阶源矩把分母桥加强为 \(J_h\le1000\sqrt{N_h}(1+\log_+(1/N_h))\)。同一 SQ、完整原 Gaussian 源、原物理平面预算 \(S_2^2=o(\log R)\) 下，全部连续幅值和符号的完整 quotient 后验满足 \(J_o\le R^{-1/4+o(1)},J_e\le R^{-1/2+o(1)}\)。真正 \(m\pm d\) 源偏置输出 TV 及指定二元源标签信息因此趋零；没有升级到 raw physical records。

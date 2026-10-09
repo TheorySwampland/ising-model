@@ -2,6 +2,12 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
+## 第96批：定根块 current 的同事件预算
+
+[RBC 主稿](../work/fixed-root-block-current-confinement-and-response.md)及[完整非作者审查](../work/review-fixed-root-block-current-confinement-and-response.md)从原 Gaussian 缺陷 \(\delta_R\) 推出真实定根块标记单 current 的 \(\mathbb E d_R(C)\le D\delta_R\)，并在所有充分大实 \(R\)、\(c\ge5\) 有 \(\mathsf P_R(C\not\subset B_{cR})\le A/c\)。同一个分量因此以至少 \(1-A/c-D\delta_R/\varepsilon\) 的概率同时拘束且块删除响应不超过 \(\varepsilon\)。证明对整个平移根族求和，支付了定根的归一化，保留完整 Gaussian 与 \(z=0\) 项。
+
+FRA 的 FK 拘束仍需要真实补域接枝代价 \(e^{-\beta_cN}\) 的下界；RBC 没有支付该输入。原始非 Gaussian 共形极限联合问题仍为 OPEN。见[第96批报告](../output/continuation-rooted-block-current-2026-10-09.md)、[源审计](../input/rooted-block-current-source-audit.md)、[冻结与读取范围](../input/rooted-block-current-intake/source-identities.json)、[第95批实际回执](../input/publication-batch95.json)及[已发表论坛交流归档](../input/forum-2026-10-09-quantitative-thin-sections-update.json)。root 的旧 CT 作者关系已披露；新 RBC 计一份完整非作者审查，PASS，零项必修修改。同期所有其他 unit 及本 unit MG 等内容原样保留。
+
 ## QP 接续：完整 quotient 后验与一般带源费用
 
 [FQP](../work/full-quotient-posterior-and-source-laws.md)及[完整非作者审稿](../work/review-full-quotient-posterior-and-source-laws.md)接合已独审的 [PTA](../work/posterior-source-numerator-and-high-degree-tail.md) 与 [NCS](../work/nonnegative-source-coefficient-summation.md)，并用全阶源矩把分母桥加强为 \(J_h\le1000\sqrt{N_h}(1+\log_+(1/N_h))\)。同一 SQ、完整原 Gaussian 源、原物理平面预算 \(S_2^2=o(\log R)\) 下，全部连续幅值和符号的完整 quotient 后验满足 \(J_o\le R^{-1/4+o(1)},J_e\le R^{-1/2+o(1)}\)。真正 \(m\pm d\) 源偏置输出 TV 及指定二元源标签信息因此趋零；没有升级到 raw physical records。

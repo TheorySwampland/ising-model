@@ -1,0 +1,275 @@
+{
+  "schema": "ising-3.3.3-rooted-block-current-source-identities-v1",
+  "unit": "Ising 3.3.3",
+  "raw": [
+    {
+      "role": "author_main",
+      "blob_sha": "1954cbab9bd12e3e2b232007c0c729865819d8d4",
+      "bytes": 13654,
+      "LF": 181,
+      "sha256": "94608e6710b8f56a6c67ea81b33f38b9963b9c94b303465a4fe65a021f245328"
+    },
+    {
+      "role": "author_ledger",
+      "blob_sha": "3301c22739c2430e3e6a9a9ae029b1c23475fba6",
+      "bytes": 19804,
+      "LF": 301,
+      "sha256": "b05955762fa954626de76259f1beb8f178a1f5c1b984de858ae5d12b8c9f7c9a"
+    },
+    {
+      "role": "complete_nonauthor_review",
+      "logical_path": "review-rooted-block-current/review-fixed-root-block-current-confinement-and-response.md",
+      "bytes": 14716,
+      "LF": 155,
+      "sha256": "421c66e5e48851223f9c68d7f623913617becf5e2e02a5191eee7a00ccf1d0fd",
+      "blob_sha": "f0552b47b4c0975c88b026bfe224110e5b143a02",
+      "actual_created_full_readback_utc": "2026-10-09 00:26:31 UTC"
+    },
+    {
+      "role": "review_ledger",
+      "logical_path": "review-rooted-block-current/source-and-freeze.json",
+      "bytes": 8367,
+      "LF": 139,
+      "sha256": "2df1a9459dc88198649f726171e19cbb639eba4b7438682f8f161883e0212bb0",
+      "blob_sha": "cae84881fe9a17f3a0f4a02a7aa5eff72ff9117d"
+    }
+  ],
+  "canonical_maps": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-root-block-current-confinement-and-response.md",
+      "raw_blob": "1954cbab9bd12e3e2b232007c0c729865819d8d4",
+      "raw_sha256": "94608e6710b8f56a6c67ea81b33f38b9963b9c94b303465a4fe65a021f245328",
+      "insert_offset": 67,
+      "insert": "\nAdopted in Ising 3.3.3, batch96, with the [complete nonauthor review](review-fixed-root-block-current-confinement-and-response.md). All frozen RBC1–17 and original proof bytes are unchanged. Root's earlier CT authorship and the original-current/FK distinction are retained. [Source audit](../input/rooted-block-current-source-audit.md); [exact originals](../input/rooted-block-current-intake/frozen-manuscripts.json).\n",
+      "added": {
+        "bytes": 421,
+        "LF": 2,
+        "sha256": "e6feb107c0ebb80e3d56cbb0598f268cce08f9109a6bfe36383d2bec93743eeb"
+      },
+      "canonical": {
+        "bytes": 14075,
+        "LF": 183,
+        "sha256": "74c6e15a53d3ce332900163f5b112779d034ce9d8e43f0079a425ee816efd4e1"
+      },
+      "all_original_bytes_retained": true,
+      "whole_inverse_exact": true,
+      "all_display_blocks_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-fixed-root-block-current-confinement-and-response.md",
+      "raw_blob": "f0552b47b4c0975c88b026bfe224110e5b143a02",
+      "raw_sha256": "421c66e5e48851223f9c68d7f623913617becf5e2e02a5191eee7a00ccf1d0fd",
+      "insert_offset": 81,
+      "insert": "\nAdopted in Ising 3.3.3, batch96. This is the single complete new RBC nonauthor review; root's older CT authorship creates no ancestor review vote. Original review bytes are unchanged. [Main](fixed-root-block-current-confinement-and-response.md); [source and freeze ledgers](../input/rooted-block-current-intake/frozen-manuscripts.json); [audit](../input/rooted-block-current-source-audit.md).\n",
+      "added": {
+        "bytes": 394,
+        "LF": 2,
+        "sha256": "3c0ba437c128da64310718f63bd5bcb129fee310ef56253c51384763e56dc028"
+      },
+      "canonical": {
+        "bytes": 15110,
+        "LF": 157,
+        "sha256": "27314fa11eac7a5b2efed24353d3902491389d634a8c6c38f478685149612ea1"
+      },
+      "all_original_bytes_retained": true,
+      "whole_inverse_exact": true,
+      "all_display_blocks_equal": true
+    }
+  ],
+  "review": {
+    "author": "current_six_degree_continuation",
+    "reviewer": "root",
+    "new_complete_votes": 1,
+    "ancestor_votes_added": 0,
+    "verdict": "PASS",
+    "mandatory_corrections": 0,
+    "first_complete_proof_access_utc": "2026-10-09 00:19:42 UTC",
+    "complete_scope": "All RBC1–17 and all unnumbered arguments; author main181LF and metadata301LF completely read",
+    "old_roles": "Root/current coauthored CT, current authored FRA; inherited independent reviewers retained and NI remain credited.",
+    "final_four_full_readback_utc": "2026-10-09 00:26:32 UTC"
+  },
+  "direct_sources": [
+    {
+      "key": "CT",
+      "label": "CT",
+      "bytes": 20968,
+      "LF": 243,
+      "sha256": "af683cb597eceaf8fd0f9831100f8cd7b74166b2605d811bdd69bd948ba1336c",
+      "git_blob": "2b6493be12992cd915ec327625fee959b443fab1",
+      "repository": "ACACIA0047/ising-model",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/component-containment-and-reflected-hilbert-tails.md",
+      "immutable_commit": "cc0e236eb3384b932223e6f150f04412ed4da9d5",
+      "role": "direct adopted mathematical premise",
+      "actual_reading": "Complete 243 LF read in this follow-up; exact same blob rebound after transient store loss; all 243 LF freshly read again during terminal preparation.",
+      "use": "CT2 sliding; CT4 all-real Gaussian variance; CT9 full Gaussian augmented-component containment; CT14 exact source-contracted deletion response. CT15 SQ observer estimate is not used.",
+      "root_actual_full_fetch_utc": "2026-10-09 00:21:48 UTC",
+      "root_fresh_full_read": true,
+      "root_fresh_full_read_completed_utc": "2026-10-09 00:23:37 UTC"
+    },
+    {
+      "key": "CTR",
+      "label": "CTR",
+      "bytes": 32853,
+      "LF": 296,
+      "sha256": "2b4700ef53b23f7350392178c01fcad697ed5434e224d39924759f26ed3a6b14",
+      "git_blob": "6e9002d5d4fcde6cc5ec0131b3ea6185c7448fc2",
+      "repository": "ACACIA0047/ising-model",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-component-containment-and-reflected-hilbert-tails.md",
+      "immutable_commit": "cc0e236eb3384b932223e6f150f04412ed4da9d5",
+      "role": "complete existing independent review, not a new review vote",
+      "actual_reading": "All 296 LF freshly read; an initially truncated combined display was remedied by explicitly displaying LF 151–296 after the initial complete LF 1–150.",
+      "use": "Exact original-law, all-real and source-normalizer scopes; reconstructive support, not a PASS-label substitute.",
+      "root_actual_full_fetch_utc": "2026-10-09 00:21:48 UTC",
+      "root_fresh_full_read": true,
+      "root_fresh_full_read_completed_utc": "2026-10-09 00:23:37 UTC"
+    }
+  ],
+  "prior_full_sources": {
+    "FRA": {
+      "blob_sha": "af86b2154aa82f2ad08d19b68794f02130b36c3c",
+      "bytes": 16509,
+      "LF": 205,
+      "sha256": "1689bf4eb6e2a0d979036e34cae290c0553cf1e0fac0cebb67f04debbcb2f443",
+      "prior": "Full205LF root read and all proof reconstructed in batch94 as integrator; exact unchanged source string retained",
+      "fresh": "LF115–179 (65LF) current/FK attachment and finite-source limit"
+    },
+    "FRAR": {
+      "blob_sha": "401de1cee38cf54e2f717417cdc7933702465ae6",
+      "bytes": 16511,
+      "LF": 121,
+      "sha256": "fd9d5534d0c60ef8f0aee4eb7622c40220e2b570cd8c0c799b81bdfa3074eb2d",
+      "prior": "Full121LF root read in batch94; unchanged exact string retained",
+      "fresh": "LF70–110 (41LF) exact original joint-law and limit review"
+    }
+  },
+  "source_scope": "Only CT2/4/9/14 and the exact FRA law/attachment are direct premises. Other author source readings remain route selection and are not relabeled as root readings.",
+  "frontier": {
+    "head": "608d4b0c7548a225b38057faef6b4ed588ec7d8a",
+    "actual_tree": "45b601ba9862ae50ba3e0cbd6b61662484b2b8b6",
+    "tree_entries": 6783,
+    "truncated": false,
+    "commits": [
+      {
+        "sha": "076dc7125d129100a4a32d8e0ea3400a5c3e0c6c",
+        "subject": "Ising 3.3.5 batch22: uniform cubic response and growing-scale propagation"
+      },
+      {
+        "sha": "f765fc2d8608ebb10daf02ee41620d5db431b3ac",
+        "subject": "Ising 3.3.4 batch24: localize compulsory NS transverse response"
+      },
+      {
+        "sha": "a1786bde87bec23b2e7f0458b58691ff934d54cb",
+        "subject": "Ising 3.3.4: record verified batch24 research publication"
+      },
+      {
+        "sha": "5fbac624ebf92af44612e36a63573a98c22364f4",
+        "subject": "Ising 3.3.2 batch81: isolate the exact FK root-mass boundary remainder"
+      },
+      {
+        "sha": "b22e10ade123c367ce992ae387a661b27893cca7",
+        "subject": "Ising 3.3.2 batch81: record verified publication and continuation"
+      },
+      {
+        "sha": "608d4b0c7548a225b38057faef6b4ed588ec7d8a",
+        "subject": "Ising 3.3.1 P28: pay vacuum and matched-source query information"
+      }
+    ],
+    "changed_leaves": 69,
+    "own_changed_leaves": 0,
+    "root_reading": "Peer335 batch22 report312LF full after truncation repair; peer332 batch81 resumption full. Their proofs/reviews delegated for separate continuation and not RBC premises. Peer334 batch24 and peer331 P28 commit/path metadata only."
+  },
+  "identity_protocol": {
+    "root_helper_source_sha256": "2887bbbbfd77f3e0a7054d13f63012a827c33c145dee3e0727a2dc68f7964cf5",
+    "root_SHA256_UTF8_LF": true,
+    "root_GitSHA1_independent_computation": false,
+    "Git_scope": "Actual tool-return and immutable path/tree identities",
+    "mathematical_programs": 0,
+    "received_helpers_executed": 0
+  },
+  "original_goal": "OPEN",
+  "post_preparation_QP": {
+    "head": "906812314bd65c6f0d025415d69c142402224b29",
+    "real_tree": "ca190bb34218d2112acb327b54ef4b838ffb9a84",
+    "entries": 7073,
+    "truncated": false,
+    "QP_commit": "0448e0c6327f240855879ed7fb41f534425bc933",
+    "new_files": 213,
+    "index_insertions": 3,
+    "report": {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-quotient-and-source-payment-2026-10-09.md",
+      "blob_sha": "208bbd8094d00abf84ca82e368006848262ff867",
+      "bytes": 12035,
+      "LF": 89,
+      "sha256": "898c85cc6659b2db75eccb5dc4726823d315e839ed8b6756d90f5305fe4ed0e3",
+      "root_reading": "All89LF; no new main/review proof adoption here"
+    },
+    "scope": "Postfreeze source context only; old RBC originals unchanged; NI separately reading new QP full proofs/reviews",
+    "index_delta": [
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/ENTRY.md",
+        "old": "6a9144fe31a90fb318ec55f005386a1e37b3f6f1",
+        "new": "ffdab925820e1a173e0b33aa3317083585048624",
+        "at": 344,
+        "removed_length": 0,
+        "insert": "QP 接续：完整 quotient 后验与一般带源费用\n\n[FQP](work/full-quotient-posterior-and-source-laws.md)及[完整非作者审稿](work/review-full-quotient-posterior-and-source-laws.md)接合已独审的 [PTA](work/posterior-source-numerator-and-high-degree-tail.md) 与 [NCS](work/nonnegative-source-coefficient-summation.md)，并用全阶源矩把分母桥加强为 \\(J_h\\le1000\\sqrt{N_h}(1+\\log_+(1/N_h))\\)。同一 SQ、完整原 Gaussian 源、原物理平面预算 \\(S_2^2=o(\\log R)\\) 下，全部连续幅值和符号的完整 quotient 后验满足 \\(J_o\\le R^{-1/4+o(1)},J_e\\le R^{-1/2+o(1)}\\)。真正 \\(m\\pm d\\) 源偏置输出 TV 及指定二元源标签信息因此趋零；没有升级到 raw physical records。\n\n[MQ](work/magnitude-adapted-low-degree-physical-information.md)支付幅值适配的条件 Walsh 空间，原有限次数 frontier 由 FQP 进一步推进。[SFN](work/source-feasibility-weighted-nonbridge-payment.md)及[独审](work/review-source-feasibility-weighted-nonbridge-payment.md)对任意可行剩余源给原 common-stop Q 的 \\(s_k^2\\) 加权费用；固定局部源相关和 balanced source odds 部分为 \\(O(\\delta)\\)，小源相关与极端 odds 余项尚未付。旧 RA 的两个已付源类别按[归属修正](input/quotient-and-source-payment/ra/attribution/intake.md)归回 peer334 P。\n\n五主稿、五完整非作者审稿、三位不同审查者，祖先作者身份均披露。[报告](output/continuation-quotient-and-source-payment-2026-10-09.md)、[采用审计](input/quotient-and-source-payment-source-audit.md)、[冻结材料](input/quotient-and-source-payment/README.md)及[MG真实回执](input/quotient-and-source-payment/matching-growth-publication-receipt.json)保存原串和实据。原固定正非高斯幅度、WA0全域正时间预算、单一纯幂下全实mesh唯一场和完整OS/Möbius/SCT仍开放。旧状态段保留其历史时刻。\n\n",
+        "whole_inverse": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/README.md",
+        "old": "48c3a91aa6a8b0d937e15a7a4bb38c2777542007",
+        "new": "4d0951a86f14c8d900206b556ee0220a390a6d85",
+        "at": 858,
+        "removed_length": 0,
+        "insert": "QP 接续：完整 quotient 后验与一般带源费用\n\n[FQP](work/full-quotient-posterior-and-source-laws.md)及[完整非作者审稿](work/review-full-quotient-posterior-and-source-laws.md)接合已独审的 [PTA](work/posterior-source-numerator-and-high-degree-tail.md) 与 [NCS](work/nonnegative-source-coefficient-summation.md)，并用全阶源矩把分母桥加强为 \\(J_h\\le1000\\sqrt{N_h}(1+\\log_+(1/N_h))\\)。同一 SQ、完整原 Gaussian 源、原物理平面预算 \\(S_2^2=o(\\log R)\\) 下，全部连续幅值和符号的完整 quotient 后验满足 \\(J_o\\le R^{-1/4+o(1)},J_e\\le R^{-1/2+o(1)}\\)。真正 \\(m\\pm d\\) 源偏置输出 TV 及指定二元源标签信息因此趋零；没有升级到 raw physical records。\n\n[MQ](work/magnitude-adapted-low-degree-physical-information.md)支付幅值适配的条件 Walsh 空间，原有限次数 frontier 由 FQP 进一步推进。[SFN](work/source-feasibility-weighted-nonbridge-payment.md)及[独审](work/review-source-feasibility-weighted-nonbridge-payment.md)对任意可行剩余源给原 common-stop Q 的 \\(s_k^2\\) 加权费用；固定局部源相关和 balanced source odds 部分为 \\(O(\\delta)\\)，小源相关与极端 odds 余项尚未付。旧 RA 的两个已付源类别按[归属修正](input/quotient-and-source-payment/ra/attribution/intake.md)归回 peer334 P。\n\n五主稿、五完整非作者审稿、三位不同审查者，祖先作者身份均披露。[报告](output/continuation-quotient-and-source-payment-2026-10-09.md)、[采用审计](input/quotient-and-source-payment-source-audit.md)、[冻结材料](input/quotient-and-source-payment/README.md)及[MG真实回执](input/quotient-and-source-payment/matching-growth-publication-receipt.json)保存原串和实据。原固定正非高斯幅度、WA0全域正时间预算、单一纯幂下全实mesh唯一场和完整OS/Möbius/SCT仍开放。旧状态段保留其历史时刻。\n\n## ",
+        "whole_inverse": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md",
+        "old": "0fa1ba698482432c6b13de52e48d59a92d6c577b",
+        "new": "48dab9ffe42a1a3c62691bc4840a1f2da00e728b",
+        "at": 297,
+        "removed_length": 0,
+        "insert": "QP 接续：完整 quotient 后验与一般带源费用\n\n[FQP](../work/full-quotient-posterior-and-source-laws.md)及[完整非作者审稿](../work/review-full-quotient-posterior-and-source-laws.md)接合已独审的 [PTA](../work/posterior-source-numerator-and-high-degree-tail.md) 与 [NCS](../work/nonnegative-source-coefficient-summation.md)，并用全阶源矩把分母桥加强为 \\(J_h\\le1000\\sqrt{N_h}(1+\\log_+(1/N_h))\\)。同一 SQ、完整原 Gaussian 源、原物理平面预算 \\(S_2^2=o(\\log R)\\) 下，全部连续幅值和符号的完整 quotient 后验满足 \\(J_o\\le R^{-1/4+o(1)},J_e\\le R^{-1/2+o(1)}\\)。真正 \\(m\\pm d\\) 源偏置输出 TV 及指定二元源标签信息因此趋零；没有升级到 raw physical records。\n\n[MQ](../work/magnitude-adapted-low-degree-physical-information.md)支付幅值适配的条件 Walsh 空间，原有限次数 frontier 由 FQP 进一步推进。[SFN](../work/source-feasibility-weighted-nonbridge-payment.md)及[独审](../work/review-source-feasibility-weighted-nonbridge-payment.md)对任意可行剩余源给原 common-stop Q 的 \\(s_k^2\\) 加权费用；固定局部源相关和 balanced source odds 部分为 \\(O(\\delta)\\)，小源相关与极端 odds 余项尚未付。旧 RA 的两个已付源类别按[归属修正](../input/quotient-and-source-payment/ra/attribution/intake.md)归回 peer334 P。\n\n五主稿、五完整非作者审稿、三位不同审查者，祖先作者身份均披露。[报告](../output/continuation-quotient-and-source-payment-2026-10-09.md)、[采用审计](../input/quotient-and-source-payment-source-audit.md)、[冻结材料](../input/quotient-and-source-payment/README.md)及[MG真实回执](../input/quotient-and-source-payment/matching-growth-publication-receipt.json)保存原串和实据。原固定正非高斯幅度、WA0全域正时间预算、单一纯幂下全实mesh唯一场和完整OS/Möbius/SCT仍开放。旧状态段保留其历史时刻。\n\n## ",
+        "whole_inverse": true
+      }
+    ],
+    "superseded_unpublished": [
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/rooted-block-current-intake/source-identities.json",
+        "blob_sha": "43f614cfbe6feaa6b850639642582de0e7920b81",
+        "sha256": "9015d70e53af0c09b50bb19353138ba1b23ab5485de04e8687967a8fdbcf5cba",
+        "reason": "Fresh main contains same-unit QP; pure rebase and late source-context insertion before any batch96 commit/ref."
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-rooted-block-current-2026-10-09.md",
+        "blob_sha": "faa9088f9562c9cc714ba0e39b0a5ed7c27b1537",
+        "sha256": "acdff43df89a9c586d0876cf6f2b09eae79e53f40bb7b9ba869fa863bf4b4063",
+        "reason": "Fresh main contains same-unit QP; pure rebase and late source-context insertion before any batch96 commit/ref."
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/rooted-block-current-source-audit.md",
+        "blob_sha": "1621faa8ecba7aa7e0917d5607d75ddef989cf39",
+        "sha256": "6f9c80b9ac709157fef345b0c6aa474470b33eb726bbba93d107f9c0fe6801d8",
+        "reason": "Fresh main contains same-unit QP; pure rebase and late source-context insertion before any batch96 commit/ref."
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/ENTRY.md",
+        "blob_sha": "1c814ee6ca78941ae2d8c5a76f1e5980bbf3b618",
+        "sha256": "54012e65f4c8ffa01f77a729e2827097ed520144bd2ad99186ff6c282fdbdc66",
+        "reason": "Fresh main contains same-unit QP; pure rebase and late source-context insertion before any batch96 commit/ref."
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/README.md",
+        "blob_sha": "dd7dbb2edaa699f6e591294eac6124c769769b0f",
+        "sha256": "0cec15158e936d6f07cbee16425a018b254af29a28956b34a16ead51a800bb49",
+        "reason": "Fresh main contains same-unit QP; pure rebase and late source-context insertion before any batch96 commit/ref."
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md",
+        "blob_sha": "e08ea977e8f92afcc64cf0ea3f69942b1aba3572",
+        "sha256": "21ebf35b1ab5eb37f2d91bc9f8465ac8f5cea3f8e39029711248d8afa258fcde",
+        "reason": "Fresh main contains same-unit QP; pure rebase and late source-context insertion before any batch96 commit/ref."
+      }
+    ]
+  }
+}
