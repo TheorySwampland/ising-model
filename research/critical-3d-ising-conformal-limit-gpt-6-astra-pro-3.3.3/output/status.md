@@ -300,6 +300,14 @@ foundation_audit 作者、transport_review 完整非作者审稿，CK1–18 PASS
 
 CP/KR/CO 作者分别为 new_unit_intake / transport_review / foundation_audit，完整非作者审稿分别为 foundation_audit / new_unit_intake / transport_review，均 PASS、零必改。八冻结包194件、六规范正文保持原字节；[报告](continuation-core-occupation-2026-10-09.md)、[采用审计](../input/core-occupation-source-audit.md)、[清单](../input/core-occupation-source-manifest.json)、[来源包](../input/core-occupation/README.md)和[Gaussian 实际成功回执](../input/core-occupation/gaussian-interface-publication-receipt.json)列明全部范围。P32 guarded fixed-R KL 可积性已经付清，但其所需率与本批无权逆折扣仍未付；原全实唯一非高斯共形极限仍 OPEN。
 
+## 第136批：磁化率增长与完成误差的固定时钟幂
+
+[GRC正文](../work/susceptibility-growth-and-completed-clock-powers.md)与[TGT完整独审](../work/review-susceptibility-growth-and-completed-clock-powers.md)保留原临界协方差、全Gaussian、有序碰撞、p_R与proper-Q_R归一化及原P后续完成。严格SD记录公式扩到每个固定0<η<3/2，r=1的记录比较支付λ_R≥c_ηR^η原点项。旧全尺度4/3增长给η<4/3正下对数密度，旧bubble-limsup 3/2只给η<3/2正上密度。
+
+同一E_η上，原初始似然矩p0<3/(3−η)，CET一般γ=3−η的完整proper-Q根簇矩q<2+2η/(3−2η)。保持NWA实际answered-loss kernel，只转移首次可观察时钟命中柱事件，得每个固定r和κ<1/3在某正上密度族的(1+a^r)完成近似误差O(R^(−κ))。正下密度可取r<10、κ<4(10−r)/135；固定η5/4,p0=3/2,q6,r2例给密度≥1/21、速率4/27。所有参数先固定，不含端点、任意预设collapse交集或尺度像律替换。
+
+唯一完整非作者票PASS，必改0、未决0、数学及归属修补0；root作为sole author于17:23:37全文接受两审件832LF，0 root自审票/0祖先新增票。四完整冻结原件、双方实际来源/primary阅读范围与旧角色保留；规范正文只加两行采用前缀。NWA21原P完成物理目标、native odd capture、Binder floor和原共形极限仍OPEN。见[报告](continuation-susceptibility-growth-and-completed-clock-powers-2026-10-09.md)、[来源账](../input/susceptibility-growth-and-completed-clock-powers/source-identities.json)、[B135真实回执](../input/publication-batch135.json)。
+
 ## 第135批：原自旋在精确可见臂掩码上的响应
 
 [VSR正文](../work/original-spin-response-on-visible-domain-arms.md)与[TGT完整独审](../work/review-original-spin-response-on-visible-domain-arms.md)固定原eta=mu⊗mu及两个副本分别等色的D图。正整数L的局部臂I_v,L递减到原无限簇事件，a_L↓Θ。固定第二副本后的σ_v I_v,L递增；有限pin后的任意场FKG、固定柱事件比值和全协方差给E_eta[σ_uσ_v I_v,L]≥a_LG(u−v)，不用对非单调事件直接套FKG。
