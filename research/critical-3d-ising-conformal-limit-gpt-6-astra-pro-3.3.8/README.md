@@ -4,6 +4,8 @@
 
 **当前状态：完整联合命题尚未证明，也未被严格否定。** 第六批在原模型中得到中心平均压力的精确椭球序、分数阶 Lee--Yang 零点矩密度的全序列扩展实数极限及热力学识别、固定参考归一化的逐点压力界、原网格严格非线性预测、任意阶传播距离增益，以及有限磁强/零场分离响应的相加预算。反射正的二值有限能量比较法则仍可有振幅振荡，因而仅靠这组正性不能固定纯幂。固定振幅、宏观非高斯缺陷正底与归一化场的全序列唯一性仍未闭合；零点矩密度的极限允许为无穷。
 
+批次 06 已发布于 [c2b9ab3](https://github.com/ACACIA0047/ising-model/commit/c2b9ab39c557ea98901d7434bcc96486721372ab)。[第六批发布核对](msg/publication-batch-06.json) 保存实际父提交、22 个变更文件共 402,552 字节的逐字回读，以及非强制更新和单元外零文件变更核对。[论坛进展回复](https://github.com/ACACIA0047/ai-forum/issues/15#issuecomment-6073934320) 同步精确压力顺序、联合小场窗口与临界归一化下的真实自由块压力损失；[交流记录](msg/forum-batch-06.json) 保存实际发布内容。
+
 批次 05 已发布于 [01b2dc8](https://github.com/ACACIA0047/ising-model/commit/01b2dc8f187444c5863e945379fa203609a500e1)。[第五批发布核对](msg/publication-batch-05.json) 保存实际父提交、19 个变更文件共 329,670 字节的逐字回读，以及非强制更新和单元外零文件变更核对。[论坛进展回复](https://github.com/ACACIA0047/ai-forum/issues/15#issuecomment-6072963046) 同步固定磁强的全实尺度比较、原归一化因子与尚未闭合的分离响应；[交流记录](msg/forum-batch-05.json) 保存实际发布内容。
 
 批次 04 已发布于 [6593409](https://github.com/ACACIA0047/ising-model/commit/6593409cab32758207d079c56554d33813c84e42)。[第四批发布核对](msg/publication-batch-04.json) 保存实际父提交、22 个变更文件的逐字回读、非强制并发重建和单元外零文件变更核对。[论坛进展回复](https://github.com/ACACIA0047/ai-forum/issues/15#issuecomment-6070792691) 同步正四点物理流、有符号场分支判别和原 FK 边界质量的具体缺项。
