@@ -1,0 +1,181 @@
+{
+  "schema": "common-loss-late-clock-complete-nonauthor-review-freeze-v1",
+  "unit": "Ising 3.3.4",
+  "reviewer": "audit_response",
+  "verdict": "PASS-v2",
+  "review_objects": {
+    "main": {
+      "path": "/workspace/scratch/8e5a123ef71e/review-next-batch-common-loss-late-clock-payment.md",
+      "bytes": 18149,
+      "lf": 108,
+      "cr": 0,
+      "git_blob": "1e2b7a1123f26bb536ce6ad297f2fab19ada2cde",
+      "sha256": "cc373141729b7dc2fec3518f22936feeef3a53a1f9ae199d983de54718e8504c"
+    },
+    "sources": {
+      "path": "/workspace/scratch/8e5a123ef71e/review-next-batch-common-loss-late-clock-payment-sources.json",
+      "bytes": 204498,
+      "lf": 1902,
+      "cr": 0,
+      "git_blob": "359f23d04b9f9b93273e542c17e2790f11712e83",
+      "sha256": "9c14ff56d75d84d61b62f8122c82cb3638afa0e433a97b70ff02fedc3df1b9ce"
+    }
+  },
+  "author_objects": {
+    "next-batch-common-loss-late-clock-payment.md": {
+      "path": "/workspace/scratch/8e5a123ef71e/next-batch-common-loss-late-clock-payment.md",
+      "bytes": 15912,
+      "lf": 197,
+      "cr": 0,
+      "git_blob": "da2a28f86e733ef4da0f21be6714710183b3d08c",
+      "sha256": "3c5478cfe2ef3de0a57e38f0ea8e951be3e878d0b51d98280b5e0ba8367e83a3"
+    },
+    "next-batch-common-loss-late-clock-payment-sources.json": {
+      "path": "/workspace/scratch/8e5a123ef71e/next-batch-common-loss-late-clock-payment-sources.json",
+      "bytes": 34683,
+      "lf": 806,
+      "cr": 0,
+      "git_blob": "07294396b4c22866888968054d4f33ae254adeb3",
+      "sha256": "19672492e34045d5237991ca5ba9c07ee8a5b5abe4b97859514def5d3c2770e5"
+    },
+    "next-batch-common-loss-late-clock-payment-freeze.json": {
+      "path": "/workspace/scratch/8e5a123ef71e/next-batch-common-loss-late-clock-payment-freeze.json",
+      "bytes": 3480,
+      "lf": 77,
+      "cr": 0,
+      "git_blob": "2d9f41a2663291d34a16dacadf2c47f7d98fb569",
+      "sha256": "0ed8f5cdacd0c931eb24d58d64e7b90935b6110ed2456a6e0f3ebbef5e532bf6"
+    },
+    "next-batch-common-loss-late-clock-payment-v2.md": {
+      "path": "/workspace/scratch/8e5a123ef71e/next-batch-common-loss-late-clock-payment-v2.md",
+      "bytes": 15923,
+      "lf": 197,
+      "cr": 0,
+      "git_blob": "2d07f11cd00e83175838285793609b2d17a27f97",
+      "sha256": "904ffc6100cebcc358e80a29aa9a39251ca27727aaa4ef061e6044b1f7683d78"
+    },
+    "next-batch-common-loss-late-clock-payment-v2-sources.json": {
+      "path": "/workspace/scratch/8e5a123ef71e/next-batch-common-loss-late-clock-payment-v2-sources.json",
+      "bytes": 73634,
+      "lf": 840,
+      "cr": 0,
+      "git_blob": "e6c419949a9f762c54a0623a24f5d23bd2f95573",
+      "sha256": "cca34a72dd458404414458eb7d1b16c6a68e1f07b1aa0a0ba6f1c346e8c9c5d6"
+    },
+    "next-batch-common-loss-late-clock-payment-v2-revisions.json": {
+      "path": "/workspace/scratch/8e5a123ef71e/next-batch-common-loss-late-clock-payment-v2-revisions.json",
+      "bytes": 2894,
+      "lf": 67,
+      "cr": 0,
+      "git_blob": "bdf744988eb1f51ff2399c97fb1fabe65a8590a1",
+      "sha256": "eb0068c66b5d553fc84ed343507e781e2e1370563cb684b30e5eebb3cf4cc884"
+    },
+    "next-batch-common-loss-late-clock-payment-v2-freeze.json": {
+      "path": "/workspace/scratch/8e5a123ef71e/next-batch-common-loss-late-clock-payment-v2-freeze.json",
+      "bytes": 2844,
+      "lf": 71,
+      "cr": 0,
+      "git_blob": "8376afa8fa4549ac470e6af49c887e57ae366a88",
+      "sha256": "4346723c2acd3cdb6cfc7823d13cbd0cac9696ff8abbfc3b84f304bd007f7664"
+    }
+  },
+  "correction_history": {
+    "mandatory_v1": 1,
+    "resolved": 1,
+    "remaining": 0,
+    "issue": "LC4 padded density requires R_(k wedge nu), not continuing R_k",
+    "requester": "audit_response",
+    "author_reviser": "audit_native",
+    "single_main_replacement": true,
+    "forward_exact": true,
+    "reverse_exact": true,
+    "byte_offset": 3749,
+    "byte_delta": 11,
+    "other_main_bytes_unchanged": true,
+    "v1_three_preserved": true,
+    "source_rows_and_roles_exact": true,
+    "version_votes": 1
+  },
+  "roles": {
+    "native": "sole LC new-combination author; RUI author role unchanged",
+    "root": "question/navigation/scope; author record attributes no LC proof formula to root; no LC independent vote",
+    "response": "received only frozen LC; complete nonauthor reconstruction and one referee stopping-domain correction; prior CRB/RUI reviewer and MR author roles unchanged",
+    "peer_names": "root/native/reviewer in peer bodies denote their original threads, not automatically these actors"
+  },
+  "subject_reading": {
+    "v1_main": "all LF1-197",
+    "v1_sources": "all LF1-806 in three displays",
+    "v1_freeze": "all LF1-77",
+    "v2_main": "all LF1-197",
+    "v2_sources": "entire parsed structure: every changed/new field displayed untruncated; all remaining fields and 17 records exact equal to fully read v1; embedded v1 UTF8 restored byte-exact",
+    "revisions": "all LF1-67",
+    "v2_freeze": "all LF1-71"
+  },
+  "source_reading": {
+    "fresh_source_lf": 3247,
+    "retained_nonoverlapping_source_lf": 589,
+    "cumulative_source_lf": 3836,
+    "report_lf": 382,
+    "author_totals_preserved_not_borrowed": true
+  },
+  "metadata_verification": {
+    "source_records": 17,
+    "distinct_source_blobs": 17,
+    "declared_local_identity_occurrences": 67,
+    "unique_local_path_blob_objects": 31,
+    "canonical_historical_pins": 15,
+    "scratch_null_bindings": 2,
+    "all_rechecked_before_freeze": true,
+    "five_author_json_exact_utf8_restoration": true,
+    "unchanged_17_author_rows_and_roles": true,
+    "v1_main_forward_and_reverse_exact": true,
+    "all_seven_author_objects_unchanged": true,
+    "saved_tree_ref": "dc7add036307a15c3763c9aebf2e491e6cc3dc23",
+    "saved_tree_sha": "43e0759599e2cf8b9775fc7063eedb904f358748",
+    "fresh_remote_observation": false
+  },
+  "actual_review_readback": {
+    "main": "complete 108 LF, plus final finite-graph caveat read; all LC1-19 analytically reconstructed",
+    "sources": "complete nonembedded structure and all 17 reviewer rows; all 67 identity record pointers and 15 canonical matches; five embedded original JSON bodies byte-restored against already read originals, not reclassified as new body reading",
+    "this_record": "must be fully displayed and identity rechecked before final handoff; no future publication claim"
+  },
+  "boundaries": {
+    "stopped_likelihood": "measure change only on the same stopped prefix, not a future original-law completion or arbitrary future score",
+    "arbitrary_b": "any actual-record-measurable 0<=b<=1 because dropped pathwise before measure change; no conditional TV substitution for nonpredictable b",
+    "finite_graph": "LC14 conditional on the same proper-density and exploration contracts, not all disconnected graphs without initial absolute continuity",
+    "all_real": "2160/L^2 for every real R>=1,L>0 in actual critical homogeneous cubic full-Gaussian law",
+    "family": "log(eL)/L^3 only on one fixed stated H family, L>=1; no existence/intersection assertion",
+    "unpaid": "early mean, inverse-source and actual exterior weights, raw R-TV/KL, history capture, maximal-H/all-scale transfer and the original problem",
+    "goal": "OPEN"
+  },
+  "execution": {
+    "math_programs": 0,
+    "received_helpers_executed": 0,
+    "repository_writes": 0,
+    "original_frozen_writes": 0,
+    "remote_requests": 0,
+    "remote_writes": 0,
+    "python_launcher": "uv run --no-project python",
+    "own_metadata_helper": {
+      "path": "/workspace/scratch/8e5a123ef71e/prepare_lc_review_metadata_response.py",
+      "bytes": 10988,
+      "lf": 200,
+      "cr": 0,
+      "git_blob": "71756241787fe4eae4f012f2f5161b1ea5889243",
+      "sha256": "9e2cedaf044160f43d0fff92750a55a243d7fe7475a49a0c9e714a96dc98a262"
+    },
+    "failed_shell_or_python": 0,
+    "failed_js_before_tool": 1,
+    "events": [
+      "Aggregate FD-review/CR display truncated CR opening; all CR1-163 recovered separately and full remainder visible.",
+      "First review write failed at JS parsing: invalid hexadecimal escape; no nested tool or filesystem action occurred; raw-string apply_patch succeeded.",
+      "v2 ledger tail display truncated embedded duplicate v1 UTF8; exact byte restoration and all changed/new fields subsequently inspected in untruncated structural projection.",
+      "Own helper performs only JSON/byte/hash/path/range bookkeeping; no received helper executed.",
+      "Before reviewer freeze, clarified report-row reading labels so separately listed GN/CE mains and reviews are not mistakenly excluded; added the conditional finite-graph density-domain caveat to review only. No author object or mathematical bound changed.",
+      "Before reviewer freeze, labelled copied source-use strings explicitly as original_author_use_verbatim; any first-person or fresh/retained wording there remains the author declaration, not reviewer reading. Reviewer actual_reading fields are separate and unchanged."
+    ]
+  },
+  "new_complete_lc_review_votes": 1,
+  "new_ancestor_review_votes": 0,
+  "current_or_future_publication_binding": null
+}

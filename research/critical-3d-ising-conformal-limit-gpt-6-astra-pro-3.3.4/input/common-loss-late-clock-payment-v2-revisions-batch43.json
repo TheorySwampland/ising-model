@@ -1,0 +1,67 @@
+{
+  "schema": "common-loss-late-clock-v1-to-v2-exact-revision",
+  "reason": "Mandatory scope correction identified by audit_response: padded L after nu must be bounded by the density stopped at nu, as in FD7.",
+  "v1": {
+    "main": {
+      "path": "/workspace/scratch/8e5a123ef71e/next-batch-common-loss-late-clock-payment.md",
+      "bytes": 15912,
+      "lf": 197,
+      "cr": 0,
+      "git_blob": "da2a28f86e733ef4da0f21be6714710183b3d08c",
+      "sha256": "3c5478cfe2ef3de0a57e38f0ea8e951be3e878d0b51d98280b5e0ba8367e83a3"
+    },
+    "sources": {
+      "path": "/workspace/scratch/8e5a123ef71e/next-batch-common-loss-late-clock-payment-sources.json",
+      "bytes": 34683,
+      "lf": 806,
+      "cr": 0,
+      "git_blob": "07294396b4c22866888968054d4f33ae254adeb3",
+      "sha256": "19672492e34045d5237991ca5ba9c07ee8a5b5abe4b97859514def5d3c2770e5"
+    },
+    "freeze": {
+      "path": "/workspace/scratch/8e5a123ef71e/next-batch-common-loss-late-clock-payment-freeze.json",
+      "bytes": 3480,
+      "lf": 77,
+      "cr": 0,
+      "git_blob": "2d9f41a2663291d34a16dacadf2c47f7d98fb569",
+      "sha256": "0ed8f5cdacd0c931eb24d58d64e7b90935b6110ed2456a6e0f3ebbef5e532bf6"
+    }
+  },
+  "v2": {
+    "main": {
+      "path": "/workspace/scratch/8e5a123ef71e/next-batch-common-loss-late-clock-payment-v2.md",
+      "bytes": 15923,
+      "lf": 197,
+      "cr": 0,
+      "git_blob": "2d07f11cd00e83175838285793609b2d17a27f97",
+      "sha256": "904ffc6100cebcc358e80a29aa9a39251ca27727aaa4ef061e6044b1f7683d78"
+    },
+    "sources": {
+      "path": "/workspace/scratch/8e5a123ef71e/next-batch-common-loss-late-clock-payment-v2-sources.json",
+      "bytes": 73634,
+      "lf": 840,
+      "cr": 0,
+      "git_blob": "e6c419949a9f762c54a0623a24f5d23bd2f95573",
+      "sha256": "cca34a72dd458404414458eb7d1b16c6a68e1f07b1aa0a0ba6f1c346e8c9c5d6"
+    }
+  },
+  "changes": [
+    {
+      "file": "main",
+      "zero_based_byte_offset": 3749,
+      "original_literal_utf8": "0\\le L_{k+1}\\le L_k\\le\\mathbf1_A\\min\\{\\xi,\\mathcal R_k\\}.",
+      "replacement_literal_utf8": "0\\le L_{k+1}\\le L_k\\le\\mathbf1_A\\min\\{\\xi,\\mathcal R_{k\\wedge\\nu}\\}.",
+      "original_occurrences": 1,
+      "new_occurrences": 1,
+      "forward_exact": true,
+      "reverse_exact": true
+    }
+  ],
+  "unchanged": "All other main bytes, LC3, live-prefix LC11 and LC10–19 conclusions/constants; v1 three files; 17 source rows and roles.",
+  "ledger_changes": "Subject and schema/status bind v2; add version history with exact complete original sources UTF8; original source rows, identities, read scopes and roles preserved.",
+  "not_a_typography_only_claim": "This clarifies the required stopping domain of the displayed domination. The late-clock proof uses only live k<nu and is unchanged.",
+  "math_programs": 0,
+  "python_launcher": "uv run --no-project python",
+  "received_helpers": 0,
+  "repo_writes": 0
+}

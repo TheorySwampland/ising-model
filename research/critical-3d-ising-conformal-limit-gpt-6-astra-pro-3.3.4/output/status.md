@@ -1,6 +1,8 @@
 # 当前状态
 
-日期：2026-10-09 UTC。当前第四十二自然研究批次：[报告](batch-42.md)、[地图](../input/remote-main-intake-batch42.md)。CRB与RUI分别完整非作者PASS，新增§228—234；固定同一H_A内平方一致可积性及每个固定2<p<3矩已付，三阶端点／全实无H／原NS费用与完整非Gaussian共形联合目标仍OPEN。
+日期：2026-10-09 UTC。当前第四十三自然研究批次：[报告](batch-43.md)、[地图](../input/remote-main-intake-batch43.md)。LC与early-clock两个v2各完整非作者PASS，新增§235—242。原晚时钟费用全实2160/L²、固定H族C_A log(eL)/L³已付；固定绝对h／空间／索引归约各保原域，真正λ早窗口、源权重与完整非Gaussian共形联合题仍OPEN。
+
+第四十二批历史状态（2026-10-09 UTC）：[报告](batch-42.md)、[地图](../input/remote-main-intake-batch42.md)。CRB与RUI分别完整非作者PASS，新增§228—234；固定同一H_A内平方一致可积性及每个固定2<p<3矩已付，三阶端点／全实无H／原NS费用与完整非Gaussian共形联合目标仍OPEN。
 
 第四十一批历史状态（2026-10-09 UTC）：[报告](batch-41.md)、[地图](../input/remote-main-intake-batch41.md)。HM／TCM／DCI三项完整非作者PASS，新增§221—227。原Q三阶90/720仍附Y_R/(c_R V_R²)余项；固定R合同与尺度一致支付分开，完整非Gaussian共形联合目标OPEN。
 
@@ -2775,3 +2777,36 @@ CRB与RUI native作者、response各一完整非作者票，root／scale元数�
 ## 234. 后继与完整原题仍OPEN
 
 固定H_A平方UI现已支付，下一步对原NS同-law费用逐项应用；本批不预先支付晚时钟、早时钟、source inverse、capture或signed容量漂移。三阶端点、全实无H以及H与坏尺度交会仍缺。固定纯幂归一、无子列全mesh同一非Gaussian S'场、全部Schwartz混合矩、完整OS与全Möbius/SCT仍未联合证明。既有条件矩转移／固定Schwartz尾已付，不重新立为独立缺口。
+
+
+## 235. 第43批实际远端接续
+
+固定8992315c/treec05c818c、12970叶、13平等unit、1203目录哈希。B42研究663ea00a的33完整raw3499081 B及回执8992315c的82927 B／1643 LF均已验证。own936与回执树一致，旧930非导航927local＋3remote保留；同行只读。
+
+## 236. 同一原共同损失与可观测首命中
+
+LC-v2使用原P-law、nominal NS、ν≤T与路径非增L。正确全索引界为L_k≤1_A min(ξ,R_(k∧ν))。非负实际d_k整段望远镜；任意全record bounded b在换测度前丢去，predictable b才可补偿。首次Gaussian-clock越h命中时，晚损失≤L_σ，再用同一前缀的cQ密度。
+
+## 237. 全实尺度晚时钟已付
+
+原查询origin在完整正整数支持的K_a∪K_b内，每点至多六次，A_T≤6M_w，重合根双计。RM第二矩的1/c因子保留，故所有实R≥1、L>0，原晚A>Lλ费用≤min(c,2160/L²)。此界不需H、collapse或初始高矩，不是每步界乘query数。
+
+## 238. 固定H族的更强概率尾
+
+B42 RUI平方尾给Q(M_w/λ>u)≤C_A log(eu)/u³；LC据此对同一原晚费用得到L≥1时C_A log(eL)/L³。只限一个固定有限H常数，族的存在／无界性／坏尺度相交不宣称；这不是统一三阶矩。RUI已付平方UI及2<p<3不重开为缺口。
+
+## 239. 固定绝对时钟与增长窗口的区别
+
+Early-clock-v2在同FW H/IP-H collapse合同下，用初始紧致marks、固定前N次origin局域性与原Γ补集，证明每个固定h的早费用消失。h与N先固定再取极限。FW允许的慢对角没有指定速率，不能直接放入Lλ；本范围也不声称其他更专门费用必需FW假设。
+
+## 240. 空间退出与严格索引归约
+
+M≥4、R≥R0的原首次活跃origin出Q_MR之后整段费用≤6C_CT/M+2δ；2来自本unit δ=(3−c)/2。退出前A≤Lλ只能推出k<floor(e^(3M²/2)Lλ)+1，该原历史／源／外部权重首项仍未付。正整数N且N/(6λ)≥16时，原索引尾≤2δ+C_*(N/(6λ))^(−1/2)，没有给小normalized index的费用消失。
+
+## 241. 完整审查、原件与来源角色
+
+两个v1分别一项停时域mandatory，LC+11 B、early+7 B，原字节保留且正逆恢复。各一份持续response完整PASS-v2，不叠加版本或祖先票。21副本／18数学原件／12原JSON；66源记录、49去版本actor、21blob、381身份／46path-blob。作者原pending/null与dc7add历史绑定完整保留，8992315c旁匹配另列。
+
+## 242. 原题与下一精确缺口
+
+当前未付是同一原GN test／辅助χ／全部源分母和外部／历史权重下的真正λ早窗口。没有把辅助vacuum替换真实S2，没有把四个ball内部partition合成一个，也未把signed unmasked sum代替逐marks绝对值。尚无纯幂正幅度、全实mesh唯一、完整OS或Möbius/SCT共同结论；原题OPEN。[本批采用](../input/adoption-scope-batch43.md)与[最终转录](../work/check-batch43-report-transcription.md)保精确域。

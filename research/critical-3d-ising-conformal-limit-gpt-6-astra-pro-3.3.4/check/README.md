@@ -2,7 +2,13 @@
 
 本目录保存与证明中具体代数风险对应的精确检查。所有脚本只使用 Python 标准库；使用仓库规定的 `uv run` 执行。
 
-## 第四十二批：原根平方UI与次三阶矩
+## 第四十三批：原共同损失晚时钟与早尺度归约
+
+[完整转录核验](../work/check-batch43-report-transcription.md)核[报告](../output/batch-43.md)、[来源](../input/batch43-source.json)、[地图](../input/remote-main-intake-batch43.md)、[采用](../input/adoption-scope-batch43.md)和六导航；[manifest](batch43-manifest.json)据实际完成的检查冻结。两个v2各一处mandatory已修、各一持续完整审稿，固定H／FW／空间／整数索引域与c、6、2160、floor+1逐项保持。
+
+21原样副本1357914 B／19919 LF，18数学原件／12原JSON；381身份／46path-blob、66源／49去版本actor／21blob。只做字节、JSON、树、链接、转录核验；数学程序0，收到helper0，其他unit只读。旧930非导航保927local＋3remote；所有导航正逆恢复，发布前fresh main+完整树保护、实际CAS与原raw读回分阶段记录。后继诊断没有变成已付前提。
+
+## 第四十二批历史：原根平方UI与次三阶矩
 
 [CRB](../work/colored-root-bubble-third-moment-batch42.md)／[完整审稿](../work/review-colored-root-bubble-third-moment-batch42.md)及[RUI](../work/subcubic-proper-root-moments-batch42.md)／[完整审稿](../work/review-subcubic-proper-root-moments-batch42.md)各一response完整非作者PASS、零必修。Native作者、root方向／整合、scale来源／转录不混票。
 

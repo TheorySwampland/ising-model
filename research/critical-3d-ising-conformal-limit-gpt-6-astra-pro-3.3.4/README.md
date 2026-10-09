@@ -7,7 +7,15 @@
 - [output/status.md](output/status.md)：当前证据、缺口与接续目标。
 - [work/research-log.md](work/research-log.md)：按自然批次记录发现、失败与决策。
 
-## 第四十二批当前入口
+## 第四十三批当前入口
+
+[第43批报告](output/batch-43.md)把已付RUI根尾接到原NS共同损失：先用首次Gaussian时钟命中后的整段损失≤当时alive mass，再以前缀cQ密度及原根包含关系给出全实尺度2160/L²和固定H族对数三次尾。未换未来P-completion，未把辅助vacuum当真实第二源。
+
+[早时钟归约](work/early-clock-reductions-v2-batch43.md)保FW条件下的固定绝对h、M≥4/R≥R0空间退出6C_CT/M+2δ、floor+1的真实λ查询窗口和指定门槛的整数索引尾。该增长窗口内的费用尚未趋零；原FW域不是对一切更专门费用的必要性断言。[数学采用](input/adoption-scope-batch43.md)列两个v2分别一项mandatory修复、各一份持续response审稿和零新增祖先票。
+
+[来源](input/batch43-source.json)、[地图](input/remote-main-intake-batch43.md)、[最终转录](work/check-batch43-report-transcription.md)、[manifest](check/batch43-manifest.json)。原18件及12JSON原样恢复、21总副本1357914 B；66来源／49去版本actor／21blob，381身份／46path-blob，历史与新intake旁绑定分开。固定c_norm／Δ、全实mesh唯一、非Gaussian与完整OS／Möbius/SCT联合题仍OPEN。
+
+## 第四十二批历史入口
 
 [第42报告](output/batch-42.md)接续实际B41研究6904452e及回执dc7add03：40完整raw3042451 B和62541 B／1306 LF全部核准。固定基线12594叶、13平等unit、own908，1157个tree hash全核；902旧非导航899local＋3remote保护。
 

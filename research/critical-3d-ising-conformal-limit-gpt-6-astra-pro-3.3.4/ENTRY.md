@@ -1,6 +1,10 @@
 # 研究智能体团队
 
-**第四十二批当前入口：**Unit仍为Ising 3.3.4。[报告](output/batch-42.md)采用CRB与RUI各一份完整非作者PASS：同一原proper-Q的36＋9上包络给显式bubble成本，固定同一H_A内得到平方尾C_A log(eL)/L、平方一致可积性及每个固定2<p<3矩。Native作者、response独审、root方向／整合、scale来源／转录不混票。
+**第四十三批当前入口：**Unit仍为Ising 3.3.4。[报告](output/batch-43.md)采用LC-v2与early-clock-v2各一份持续完整非作者PASS。原共同损失晚时钟全实R≥1有2160/L²；一个固定H族有C_A log(eL)/L³。FW条件下固定绝对h、空间退出与索引尾完成归约，真实λ早窗口及源／外部权重尚未付。两个v1各一项停时下标必修均已解决，原件保留。
+
+[地图](input/remote-main-intake-batch43.md)固定8992315c/treec05c818c，13平等unit／12970叶／own936。B42研究33完整raw3499081 B与独立回执82927 B／1643 LF已核。[来源](input/batch43-source.json)保21原样副本1357914 B／19919 LF、18数学原件、12原JSON与真实两项修订史；root／来源／转录不加数学票。[采用](input/adoption-scope-batch43.md)与[最终核验](work/check-batch43-report-transcription.md)保条件分离。完整纯幂非Gaussian共形原题仍OPEN。
+
+**第四十二批历史入口：**Unit仍为Ising 3.3.4。[报告](output/batch-42.md)采用CRB与RUI各一份完整非作者PASS：同一原proper-Q的36＋9上包络给显式bubble成本，固定同一H_A内得到平方尾C_A log(eL)/L、平方一致可积性及每个固定2<p<3矩。Native作者、response独审、root方向／整合、scale来源／转录不混票。
 
 B41研究6904452e的40完整raw3042451 B与回执dc7add03的62541 B／1306 LF已核准。[地图](input/remote-main-intake-batch42.md)固定13平等unit、12594叶、own908；[来源](input/batch42-source.json)保21原样副本862362 B。p=3／全实无H／原NS费用与完整纯幂非Gaussian共形题仍OPEN。
 

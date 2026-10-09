@@ -1,0 +1,157 @@
+{
+  "schema": "early-clock-checkpoint-complete-nonauthor-review-freeze-v1",
+  "unit": "Ising 3.3.4",
+  "reviewer": "audit_response",
+  "verdict": "PASS-v2",
+  "review_objects": {
+    "main": {
+      "path": "/workspace/scratch/8e5a123ef71e/review-lc-early-clock-checkpoint.md",
+      "bytes": 13198,
+      "lf": 105,
+      "cr": 0,
+      "git_blob": "1e64e8648925a1a881251ab1e47f2a89411696f4",
+      "sha256": "fdcaa8959323ec37516a62bd7e7f5743bb9b5b9a07e55db14c24697acc318171"
+    },
+    "sources": {
+      "path": "/workspace/scratch/8e5a123ef71e/review-lc-early-clock-checkpoint-sources.json",
+      "bytes": 41629,
+      "lf": 821,
+      "cr": 0,
+      "git_blob": "1e063a5fc8027b208a6c6a807a3a3671cc2b779d",
+      "sha256": "2742f913415dcd644be6fae065351edf29b9755b78d57f73a801d6f8d45a8850"
+    }
+  },
+  "author_objects": {
+    "lc-early-clock-checkpoint.md": {
+      "path": "/workspace/scratch/8e5a123ef71e/lc-early-clock-checkpoint.md",
+      "bytes": 9886,
+      "lf": 119,
+      "cr": 0,
+      "git_blob": "80a7f049a2208eabfc4e26345089df495e0368ba",
+      "sha256": "cfae7fce60bb85bb46ace7aa100853e54500b722f3670ee3b0e1c781d83083a9"
+    },
+    "lc-early-clock-checkpoint-identities.json": {
+      "path": "/workspace/scratch/8e5a123ef71e/lc-early-clock-checkpoint-identities.json",
+      "bytes": 1952,
+      "lf": 58,
+      "cr": 0,
+      "git_blob": "772f9895ed24653b5746a488fe24d474e4785527",
+      "sha256": "72b9423cae5bab6326049192c5c47fa92ace491fccd24701bc199ddef0a5b3bf"
+    },
+    "lc-early-clock-checkpoint-v2.md": {
+      "path": "/workspace/scratch/8e5a123ef71e/lc-early-clock-checkpoint-v2.md",
+      "bytes": 9893,
+      "lf": 119,
+      "cr": 0,
+      "git_blob": "19ae662b534d12691710d31cb417f699c62dde91",
+      "sha256": "c12fd9cf4f949ff9659e144e7a65b417e1764d305d16a5c8280087012e312871"
+    },
+    "lc-early-clock-checkpoint-v2-revisions.json": {
+      "path": "/workspace/scratch/8e5a123ef71e/lc-early-clock-checkpoint-v2-revisions.json",
+      "bytes": 1641,
+      "lf": 44,
+      "cr": 0,
+      "git_blob": "fac92901021543a9a93afbb5ca971a2fd1a45fa4",
+      "sha256": "e1632c24949a9ba05fa5a8ef4ef3ec9e391d0fc269c25e26aa1ac59b03fd4bfb"
+    },
+    "lc-early-clock-checkpoint-v2-identities.json": {
+      "path": "/workspace/scratch/8e5a123ef71e/lc-early-clock-checkpoint-v2-identities.json",
+      "bytes": 6157,
+      "lf": 108,
+      "cr": 0,
+      "git_blob": "c92738f3e080c9281916c34d13baf2b383875bc3",
+      "sha256": "3048a6971f5e93158a5bb68a3b707a909debf0adba2c32cb802354179d142144"
+    }
+  },
+  "version_history": {
+    "mandatory_v1": 1,
+    "resolved": 1,
+    "unresolved": 0,
+    "issue": "unqualified padded density requires stopping at nu",
+    "offset": 1670,
+    "byte_delta": 7,
+    "only_main_replacement": true,
+    "forward_exact": true,
+    "reverse_exact": true,
+    "original_two_files_unchanged": true,
+    "original_identity_utf8_and_structure_exact": true,
+    "same_continuing_checkpoint_review_vote": 1
+  },
+  "roles": {
+    "native": "checkpoint author; root direction/question only according to final author identity",
+    "response": "received frozen checkpoint, no formation; complete analytic review and required scope correction; earlier LC/RUI reviewer roles retained",
+    "ancestor_votes": "zero; primary Panis reading remains the existing FW reviewer's history, not this reviewer",
+    "root": "review assignment only for this review; no independent vote recorded here"
+  },
+  "author_subject_reading": {
+    "v1_main": "all119LF",
+    "v1_identities": "all58LF",
+    "v2_main": "all119LF",
+    "v2_revisions": "all44LF",
+    "v2_identities": "all108LF; exact embedded original retained"
+  },
+  "source_reading_totals": {
+    "distinct_bodies": 13,
+    "unique_blobs": 13,
+    "fresh_lf": 729,
+    "retained_nonoverlapping_lf": 2527,
+    "cumulative_lf": 3256,
+    "fresh_FW_and_review": 549,
+    "fresh_RM_and_review": 180,
+    "external_primary_fresh": 0
+  },
+  "source_verification": {
+    "original_author_json_exact_utf8": 3,
+    "author_declared_identity_occurrences": 13,
+    "author_declared_unique_objects": 6,
+    "reviewer_source_bodies": 13,
+    "canonical_historical_bindings": 9,
+    "scratch_bindings_null": 4,
+    "all_rechecked": true,
+    "original_five_author_objects_unchanged": true,
+    "original_LC_review_three_unchanged": true,
+    "ref": "dc7add036307a15c3763c9aebf2e491e6cc3dc23",
+    "tree": "43e0759599e2cf8b9775fc7063eedb904f358748"
+  },
+  "actual_readback": {
+    "main": "full105LF plus exact two prefreeze text corrections reread: sector-split plus sign and truthful display-event disclosure",
+    "sources": "all nonembedded fields and all13 source rows; first aggregate metadata display was truncated, omitted first6 rows recovered separately; all3 embedded original JSON strings restore the already fully read originals",
+    "freeze": "must be fully displayed and identities rechecked before final handoff"
+  },
+  "adopted_scope": {
+    "fixed_absolute_clock": "vanishes only on the same FW H/IP-H collapse qualification, h fixed before limit",
+    "spatial_exit": "6 C_CT/M + 2 own delta, M>=4,R>=R0, actual P loss bounded through stopped cQ escape",
+    "finite_floor": "k<=exp(3M^2/2)L lambda implies k<floor(bound)+1; lambda-scale first term unpaid",
+    "index_tail": "positive integer N, R>=R0, N/(6lambda)>=16; exact RM deficit conversion",
+    "remaining": "early susceptibility-scale mean, inverse source/exterior/history factors, same-H intersection and original goal",
+    "original_goal": "OPEN"
+  },
+  "inherited_primary_scope": "Posted Panis v2 only through fully read FW main/review contract: qualitative d=3 fixed-window mixing and the review's explicit finite-box constant correction. No new paper retrieval, full-paper reading or growing-window rate.",
+  "execution": {
+    "mathematical_programs": 0,
+    "received_helpers_executed": 0,
+    "repository_writes": 0,
+    "old_frozen_writes": 0,
+    "remote_reads": 0,
+    "remote_writes": 0,
+    "python_launcher": "uv run --no-project python",
+    "own_metadata_helper": {
+      "path": "/workspace/scratch/8e5a123ef71e/prepare_early_clock_review_metadata_response.py",
+      "bytes": 10946,
+      "lf": 176,
+      "cr": 0,
+      "git_blob": "684738eae522215a8c1719fc5abda0611f1f86ed",
+      "sha256": "5b77b3cf07cfa9378f0bd1163d651ac41f0c7647b21f784c80703a20ca5ac411"
+    },
+    "failed_tool_operations": 0,
+    "truncated_source_displays": 0,
+    "inherited_LC_failures_not_reassigned": true,
+    "prefreeze_readback_events": [
+      "Combined review-main/metadata display exceeded outer cap within reviewer source rows; all rows subsequently displayed separately. No mathematical source body was truncated.",
+      "Before freeze restored a missing plus sign in reviewer sector-split display; author formula unchanged and originally correct."
+    ]
+  },
+  "new_checkpoint_complete_review_votes": 1,
+  "new_ancestor_review_votes": 0,
+  "current_or_future_publication_binding": null
+}

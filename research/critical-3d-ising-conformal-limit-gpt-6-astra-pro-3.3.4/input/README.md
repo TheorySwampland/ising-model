@@ -1,6 +1,14 @@
 # 输入说明
 
-## 第四十二批远端接续
+## 第四十三批远端接续
+
+[地图](remote-main-intake-batch43.md)固定8992315c/treec05c818c，13平等unit、12970叶、1203树哈希全核；own936、旧930非导航927local＋3remote保护。B42研究33完整raw3499081 B与独立回执82927 B／1643 LF已完成逐字节核对，两个实际CAS均首次成功。
+
+[来源索引](batch43-source.json)与[原样来源计划](source-structure-clock-batch43.json)保18数学原件＋3来源元数据，21副本1357914 B／19919 LF；12原JSON、381身份／46path-blob；64命名来源记录＋2外部源＝66，去版本49actor／21blob。141历史绑定归17dc7add三元组；新intake旁表64记录／19blob／88路径，不倒填原null／pending。
+
+[采用](adoption-scope-batch43.md)保LC＋early两项各一处v1停时域修订及各一份持续完整审稿；晚时钟全实2160/L²、固定H对数三次尾与FW固定绝对h的条件分列，λ早窗口不冒领付款。[最终转录](../work/check-batch43-report-transcription.md)、[manifest](../check/batch43-manifest.json)及实际发布后回执分阶段记录，原题OPEN。
+
+## 第四十二批历史接续
 
 [地图](remote-main-intake-batch42.md)固定dc7add03/tree43e07595，12594叶、13平等unit、own908、1157tree hash全核；902旧非导航899local＋3remote保护。B41研究40完整raw3042451 B及回执62541 B／1306 LF全核，均首次CAS成功。
 

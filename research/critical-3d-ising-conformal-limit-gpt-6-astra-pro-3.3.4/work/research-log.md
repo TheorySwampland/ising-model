@@ -911,3 +911,10 @@ Root完整读六数学主/审稿和freeze、TCMv2/格式核查、48数学来源�
 两数学稿native独立作者，response在各自冻结后完整独审PASS、零必修；root方向／范围及整合、scale来源／转录不转独审。[来源](../input/batch42-source.json)保21原样副本862362 B／14470 LF、八JSON／四内嵌原字节、42源／15blob、210身份／38paths、69历史／十triples。旧pending/null和actor阅读史不回写，root实际完整阅读与补读另记。
 
 [地图](../input/remote-main-intake-batch42.md)的dc7add基线含13平等unit、12594叶、own908、1157tree hash；后续fresh e5b463fd只增加peer变化，本unit及AGENTS全同。Root完整只读九份相关报告，所有原题仍OPEN；P46原target-ball与CD-v2原完成权重提示后继原NS同-law支付，不能直接升级成早部费用消失。后继候选不进入B42前提。数学程序／收到helper／旧checker执行0，自写uv仅元数据；本unit之外0写入。
+
+
+## 2026-10-09：第43批，原共同损失晚时钟与早尺度归约
+
+完成LC-v2、early-clock-v2两份冻结成果的分别完整非作者审查及最小停时下标修订，保留两个v1和全部原来源／修订／审稿记录。原P晚Gaussian时钟整段损失经可观测首命中cQ支付，全实界2160/L²，固定H族界C_A log(eL)/L³；补入FW条件下固定绝对h、原首次空间退出与严格floor/索引尾归约，λ级早首项保持未付。
+
+[报告](../output/batch-43.md)、[地图](../input/remote-main-intake-batch43.md)、[来源](../input/batch43-source.json)、[采用](../input/adoption-scope-batch43.md)。实际B43 intake8992315c的own936与B42回执一致；21原样副本1357914 B／19919 LF，66来源／49去版本actor／21blob，历史与旁绑定分离。Root／来源／转录0新增数学票；所有数学程序0、收到helper执行0、其他unit写入0。完整原题OPEN；实际提交与完整raw核验在执行后另记。
