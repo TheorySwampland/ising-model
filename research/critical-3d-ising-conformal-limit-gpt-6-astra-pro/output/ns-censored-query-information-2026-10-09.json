@@ -1,0 +1,75 @@
+{
+  "unit": "Ising 3.3.1",
+  "batch": "P29",
+  "status": "reviewed_content_prepared_not_yet_published",
+  "baseline": "866213b0def489375cd4629b9ca86cc06700ee44",
+  "baseline_tree": "7903f6e53854c4b0b55a464a6aba82618bc79dfa",
+  "previous_receipt": "a680ce65c09730b078d39464c13cab69bb4ab7a8",
+  "own_files_verified_before_edit": 1222,
+  "proof_review": "work/review-p29-matched-likelihood-censoring.md",
+  "proof_review_record": "input/peer-audits/p29-proof-review.json",
+  "original_obligations": {
+    "O1": "open",
+    "O2": "open",
+    "O3": "open",
+    "O4": "open",
+    "O5": "open"
+  },
+  "mathematical_programs": "None: complete independent analytic proof review.",
+  "validation": {
+    "current_source": {
+      "blob_pins_checked": 695,
+      "dependency_paths_checked": 700,
+      "records_read": 106
+    },
+    "indexed_files": 1229,
+    "local_markdown_links_checked": 2854,
+    "materialized_markdown_files_checked": 482,
+    "mode": "full_checkout",
+    "negative_controls": [
+      "direct promotion through CJN7",
+      "transitive promotion through raw monotonicity",
+      "dependency cycle",
+      "unknown dependency",
+      "missing proof path",
+      "duplicate identifier",
+      "empty active route",
+      "empty challenger",
+      "missing current proof",
+      "unqualified current record",
+      "unknown supplemental dependency",
+      "duplicate supplemental identifier",
+      "supplemental dependency cycle"
+    ],
+    "passed": true,
+    "registry": {
+      "claims": 218,
+      "claims_requiring_flagged_source": [
+        "DENSE_COUNT_ENTROPY_CONDITIONAL_RECOVERY",
+        "ENTROPY_CONDITIONAL_REFLECTED_RECOVERY",
+        "ORDINARY_FOLD_POSITIVITY_CONDITIONAL_AMPLITUDE"
+      ],
+      "current_records": 106,
+      "declared_dependency_edges": 590,
+      "declared_path_references": 775,
+      "obligations": 5,
+      "sources": 61,
+      "supplemental_claims": 44,
+      "supplemental_sources": 3,
+      "unresolved_supplemental_dependencies": [
+        "COLORED_REPRESENTATION",
+        "CRITICAL_BUBBLE",
+        "GHS_POSITIVE_FIELD",
+        "GKS_FINITE",
+        "MMS"
+      ]
+    },
+    "scope": "Declared metadata, materialized links, source pins and exact recovery bytes only. No analytic-proof certification or completeness of declared dependencies is claimed.",
+    "verified_recovery": {
+      "groups": 10,
+      "members": 46
+    }
+  },
+  "publication": null,
+  "readbacks": null
+}

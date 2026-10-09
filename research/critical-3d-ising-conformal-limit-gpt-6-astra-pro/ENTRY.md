@@ -2,11 +2,19 @@
 
 This existing unit studies the unchanged [full critical 3D Ising conformal-limit problem](input/problem.md). Its identity is **Ising 3.3.1** and its directory remains `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro`. Every other unit is equal-status evidence and read-only from this task. **All original O1–O5 remain open.**
 
-Start with the [current research plan](input/research-plan.json), [P28 handoff](output/ns-query-information-payments-2026-10-09.md) and [P26 frontier](work/continuation-frontier-p26-2026-10-08.md). The [generated status](output/status.md) contains the complete current proof map; the [catalogue](CATALOG.md) indexes all retained files. Historical proofs, corrections and publication receipts remain available there and in Git history.
+Start with the [current research plan](input/research-plan.json), [P29 handoff](output/ns-censored-query-information-2026-10-09.md) and [P26 frontier](work/continuation-frontier-p26-2026-10-08.md). The [generated status](output/status.md) contains the complete current proof map; the [catalogue](CATALOG.md) indexes all retained files. Historical proofs, corrections and publication receipts remain available there and in Git history.
 
 ## The original proposition
 
 The model is the infinite-volume free zero-field nearest-neighbor Ising state at beta_c on Z^3, with unit coupling. It requires one fixed exponent 1/2 < Delta_sigma < 1 and one fixed positive amplitude, convergence along every real mesh to a real tempered field with all Schwartz mixed moments, non-Gaussianity, the full scalar OS/clustering conjunction, and a smooth separated correlation hierarchy with normalized two-point function and every permitted Möbius map, including special conformal transformations. Variance normalization, a selected sequence, an auxiliary finite graph or a conditional field theorem does not close that conjunction.
+
+## P29: first-high-matched observation censoring
+
+[MC](work/ns-matched-likelihood-censoring.md), with [complete independent review](work/review-p29-matched-likelihood-censoring.md), stops observing the same original NS record before its first matched projected-source query with \(L_2>M\). The entire first-source censoring mass is at most \(Ml/(M-1)\). Fixed \(M=2\) retains successful response mass at least \(2-3\delta\), and original positive-mass initial sectors survive.
+
+The retained mark density inherits the original \(p<2\) bound. Its conditional-history lower bound is proved anew on exactly IP-H. The new failure law includes active censoring, so only its nonnegative entropy is used; UF's normal-completion upper bound is not applied. Before the new stop every matched likelihood is bounded by the fixed M. HG plus VQ therefore pay the matched/vacuum union through actual detour \(D_R=\lceil1/\delta_R\rceil\) by \(O_t(1)\).
+
+The remaining direct nonnegative sum is over unmatched/nonfactorizing source sides or longer actual detours and still requires a logarithmic cost on that same H family. Its upper payment remains open. The old uncensored KL tail may be large or infinite; MC does not declare it negligible. All O1–O5 remain open.
 
 ## P28: actual query subcosts now paid
 
@@ -48,7 +56,7 @@ P25's [initial full-Gaussian response moments](work/initial-gaussian-source-resp
 
 ## One active route and one distinct challenger
 
-The active route is the **original NS actual stopped capture/source-response payment**. The unchanged source, actual query-deleted graph H_beta and actual active pool D_beta give delta >= E ell + tanh(beta_c)^2 E q. A large source-response mean does not itself give a positive ordinary captured mean. The next substantial estimate must upper-bound IH/AD actual predictable source information, preferably on a fixed positive-mass macroscopic initial sector, or transfer an actual random trial into D_beta with its own H_beta covariance. UF pays the normal-completion remainder by the original loss. P28 VQ/HG now pay source-free and restricted matched-source query subcosts, but no total successful-prefix upper budget follows. The next proposed first-stop treatment of large matched likelihood must preserve response mass and the same initial-information bound; it remains to be proved. IP27?'s uniform conditional-information upper bound and AN28?'s averaged transport are both unproved sufficient targets.
+The active route is the **original NS actual stopped capture/source-response payment**. The unchanged source, actual query-deleted graph H_beta and actual active pool D_beta give delta >= E ell + tanh(beta_c)^2 E q. A large source-response mean does not itself give a positive ordinary captured mean. The next substantial estimate must upper-bound IH/AD actual predictable source information, preferably on a fixed positive-mass macroscopic initial sector, or transfer an actual random trial into D_beta with its own H_beta covariance. UF pays the normal-completion remainder by the original loss. P28 VQ/HG now pay source-free and restricted matched-source query subcosts, but no total successful-prefix upper budget follows. P29 MC now proves that first-stop treatment with paid first-source mass and a newly derived retained information lower bound. The current target is its actual unmatched/nonfactorizing or long-detour remainder, not the old uncensored KL tail. IP27?'s uniform conditional-information upper bound and AN28?'s averaged transport are both unproved sufficient targets.
 
 P25 and P26 were auxiliary progress. Their [reassessment](work/continuation-frontier-p26-2026-10-08.md) keeps the named obstruction explicit. Further initial-moment bounds, initial derivative counts or fixed-topology examples do not replace that payment. A selected H-scale positive witness would still require the original all-real/full-field/moment and conformal steps.
 

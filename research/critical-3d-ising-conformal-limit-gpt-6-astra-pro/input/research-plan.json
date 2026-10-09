@@ -4073,11 +4073,76 @@
         "work/review-p28-query-information-payments.md"
       ],
       "note": "RG1-6: fixed-box critical positive cylinders with genuine parity and dense decoration give negative two/three-record filtered forms. This excludes direct half-record Gram positivity only; endpoint-aggregated positivity and original weighted fine-count KL remain open."
+    },
+    {
+      "id": "ORIGINAL_NS_MATCHED_LIKELIHOOD_CENSOR_MASS",
+      "title": "First high matched likelihood loses only paid first-source mass",
+      "status": "rechecked",
+      "targets": [
+        "O3"
+      ],
+      "requires": [
+        "ORIGINAL_NS_STOPPED_PREFIX_INFORMATION_CHAIN",
+        "ORIGINAL_NS_SECOND_COLOR_HELLINGER_BUDGET",
+        "ORIGINAL_NS_MATCHED_SOURCE_QUERY_INFORMATION_PAYMENT",
+        "ORIGINAL_NS_KILLED_SOURCE_CRITICAL_PASSAGE",
+        "CURRENT"
+      ],
+      "proofs": [
+        "work/ns-matched-likelihood-censoring.md",
+        "work/review-p29-matched-likelihood-censoring.md"
+      ],
+      "note": "MC1-16: same actual critical NS observation, strict first matched L2>M, proper density restriction and N1^S(B)=P2^S(B)<=M*l/(M-1). Retained m_prime>=2-2delta-l/(M-1), hence >=2-3delta at M=2. Initial-sector version retains m eta_A up to the same paid loss. No KL-tail claim."
+    },
+    {
+      "id": "ORIGINAL_NS_CENSORED_PREFIX_INFORMATION_LOWER_BOUND",
+      "title": "Retained censored response still has a logarithmic original-history obligation",
+      "status": "rechecked",
+      "targets": [
+        "O3"
+      ],
+      "requires": [
+        "ORIGINAL_NS_MATCHED_LIKELIHOOD_CENSOR_MASS",
+        "ORIGINAL_NS_CONDITIONAL_PREFIX_INFORMATION",
+        "ORIGINAL_NS_STOPPED_PREFIX_INFORMATION_CHAIN"
+      ],
+      "proofs": [
+        "work/ns-matched-likelihood-censoring.md",
+        "work/review-p29-matched-likelihood-censoring.md"
+      ],
+      "note": "MC17-24: original four-mark density domination preserves p<2 moments on exactly IP-H; the new observable retained success has original probability<=delta. The actual censored history lower bound is reproved. New failure includes active censoring and is retained only through nonnegativity; C_prime_A+H_prime_A>=m_prime_A I_prime_A. No UF failure-budget extension."
+    },
+    {
+      "id": "ORIGINAL_NS_CENSORED_MATCHED_VACUUM_PAYMENT",
+      "title": "Fixed-threshold censoring pays a growing-detour query union and localizes the remainder",
+      "status": "rechecked",
+      "targets": [
+        "O3"
+      ],
+      "requires": [
+        "ORIGINAL_NS_MATCHED_LIKELIHOOD_CENSOR_MASS",
+        "ORIGINAL_NS_CENSORED_PREFIX_INFORMATION_LOWER_BOUND",
+        "ORIGINAL_NS_MATCHED_SOURCE_QUERY_INFORMATION_PAYMENT",
+        "ORIGINAL_NS_VACUUM_SIDE_QUERY_INFORMATION_PAYMENT",
+        "ORIGINAL_NS_ARTICULATION_DETOUR_INFORMATION_BOUND"
+      ],
+      "proofs": [
+        "work/ns-matched-likelihood-censoring.md",
+        "work/review-p29-matched-likelihood-censoring.md"
+      ],
+      "note": "MC25-33: before S every matched L2<=M. Original HG plus VQ pay the once-counted union by [8sqrt(M)+(2sqrt(M)+1)log(1+t^(-D-1))]delta. M=2,D=ceil(1/delta) costs O(1); the nonnegative unmatched/nonfactorizing or longer-detour complement has the retained H-family logarithmic lower obligation. Its upper estimate and the old uncensored tail remain open."
     }
   ],
-  "coverage": "Current P28 coverage: VQ pays original source-free query-side information by ordinary deletion loss, allowing actual detours through D=ceil(1/delta) at O(1). HG constructs the proper second-color same-mark prefix probability and pays its full square-root-likelihood Hellinger chain by 2l<=2delta; matched projected-source queries with explicit late-likelihood/detour cutoffs then have a paid first-color subcost. SM proves only a local common-hit source comparison and repairs the critical product split with finite cutoffs/paired limits. RP excludes direct count-filtered half-record Gram gluing, while endpoint aggregation remains open. The successful first-color total upper cost and original weighted fine-count entropy remain unproved. All four exact proofs have complete independent nonauthor review. All prior qualified results and receipts remain available. No original O1-O5 closure.",
+  "coverage": "Current P29 coverage: the actual original NS observation is stopped before its first matched L2>M query. Proper stopped densities and the paid second-color total variation bound give N1^S(B)<=M*l/(M-1); fixed M=2 retains first-source success mass>=2-3delta. The original four-mark Lp bound survives, and the necessary conditional-history log cost is proved anew on exactly IP-H, retaining the nonnegative active-censoring failure term. Fixed-M matched queries and VQ source-free sides up to actual D=ceil(1/delta) have a paid union cost O(1). The residual nonnegative unmatched/nonfactorizing or longer-detour cost still needs an upper bound. P28 query payments and bounded count-interface audits, P27 coarse entropy and all earlier qualified evidence remain retained. Complete independent analytic review does not close any O1-O5.",
   "review_date": "2026-10-08",
   "records": [
+    {
+      "title": "Original NS first-high-matched-likelihood censoring and retained query information",
+      "proof": "work/ns-matched-likelihood-censoring.md",
+      "source": "input/sources/ns-matched-likelihood-censoring.json",
+      "scope": "Same original critical full-Gaussian four-mark NS experiment, actual query-deleted graph and original T pre-separation observation. Stop the observation at the first matched projected-source prefix with L2>M, M>1. Proper first/second likelihoods give a small entire first-source censoring mass. The retained response keeps the original mark Lp bound and a newly proved logarithmic history obligation only on exactly IP-H. Fixed M=2 and actual detour D=ceil(1/delta) pay the retained matched/vacuum union by O(1). No uncensored KL-tail estimate or unmatched/long-detour upper bound.",
+      "evidence_status": "written derivation prepared for publication; complete independent nonauthor review of exact frozen bytes. No mathematical program or original O1-O5 closure."
+    },
     {
       "title": "Original NS source-free-side query information payment",
       "proof": "work/ns-vacuum-side-query-information.md",
@@ -4816,7 +4881,7 @@
   ],
   "current_route": {
     "active": "Original NS single-stop actual-active-pool positive capture in the prescribed critical Gaussian sourced-plus-vacuum experiment",
-    "next": "Continue the original full-Gaussian NS successful-prefix cost. IH gives the exact original late-source-weighted Bernoulli KL chain; UF pays normal-completion information. VQ now pays source-free query sides, including D=ceil(1/delta) actual detours, by O(1). HG pays the whole second-color Hellinger chain and matched projected-source first-color information only with its explicit L2 and actual-detour restrictions. Next test a legitimate first-stop treatment of large matched L2 that preserves a positive selected-response mass and its exact initial Lp/H information lower bound; such a censoring theorem is not asserted here. Do not discard a KL tail from a small probability, replace evolving source ratios by initial moments, or identify censored records with ordinary completion. Unmatched projected-source and long-detour contributions still need an actual-model upper bound, or the alternative actual D_beta,H_beta stopped-energy transport. Any selected-scale positive witness would still require all-real fixed normalization, full field/moments, OS and conformal transfers.",
+    "next": "Pay MC31, the actual original late-source-weighted Bernoulli information before S on unmatched/nonfactorizing query sides or detours longer than the selected D_R. MC now rigorously stops before first matched L2>2 while losing at most2l of first-source mass; its retained initial sectors still require m_prime_A log(1/delta)-O(1) information on exactly IP-H. The matched/vacuum union with D_R=ceil(1/delta), or ceil(J^alpha/delta) for fixed alpha<1, costs O(1) or o(J). Do not call the old uncensored KL tail negligible, apply UF to active censoring failures, or replace actual residual sources/deleted graphs by initial or full-lattice objects. Seek an actual unmatched-source influence or long-detour loss estimate, or the already named actual D_beta,H_beta stopped-energy transport. Even a selected-H positive witness still requires all-real fixed normalization, full field/moments, OS and conformal transfer.",
     "challenger": "Original-plane high-branch count entropy at fixed L, original unconditioned q, unrenormalized mu_dense and outer-volume-before-R-before-L order. P27 CB pays coarse entropy and reduces the rate to weighted within-bin KL, including all overflow. P28 SM local source conversion is common-hit only and its order-R worst-case allowance is insufficient; its product split is integrability-safe only with finite support cutoffs or paired limits. RP excludes direct half-record count-filtered positive Gram gluing but leaves fully endpoint-aggregated positivity unresolved. Do not start more graph catalogues or assume conditional reflection positivity. The original fine-count sublogarithmic rate and the distinct required physical/nonlinear or reflected positive gap remain open.",
     "parked": "The ordinary-fold Gamma interface and its separated/all-pair/resampling refinements are preserved as available background, not a second active route. CR19 common-past loss and the complete critical-box transport remainder remain open; delta>=4 b_beta Gamma is one-sided. The global same-source A_w<=2delta_w and accepted-history entropy candidate also remain open. Generic coefficient-one group/root inverse conjectures and optional topology enumeration are not the active task. Native, augmented, collision, NS and allocation laws stay distinct. All O1/O2/O4/O5 retain their separate obligations."
   },
@@ -4913,7 +4978,8 @@
     "More recent charged-skeleton, native nonlinear/accepted-domain, Gaussian-channel and vacuum-square publications are separate follow-up readings, not hidden premises of this completed bounded batch.",
     "P26: AN28? averaged native-to-actual-NS transport and IP27? uniform conditional-prefix information upper bound are unproved. IP is a lower information cost on exactly IP-H; SG/RG refute only their specified absolute-rung majorant, not the actual posterior or critical cubic model. All five original obligations remain open.",
     "P27: IH/UF derive information on the original pre-separation prefix and pay only the normal-completion remainder. They do not upper-bound the successful predictable cost. AD uses actual deleted-graph alternate paths and keeps the source ratio. CB pays coarse original-count entropy only; its fine-count/overflow conditional KL and the original entropy premise remain unproved. The current conditional-recovery flag is the unproved entropy premise, not a newly asserted CJN defect. All O1-O5 remain open.",
-    "P28: The actual source-free-side and matched projected-source payments are restricted portions of first-color information. HG controls a square-root-likelihood Hellinger chain, not total KL; its late L2/source/detour restrictions remain essential. SM cannot separately integrate an unproved mixed product and a signed cyclic remainder at criticality; only finite-cutoff or paired identities are adopted. RP refutes direct half-record gluing only, not the endpoint-aggregated kernel or original entropy target. O1-O5 remain open."
+    "P28: The actual source-free-side and matched projected-source payments are restricted portions of first-color information. HG controls a square-root-likelihood Hellinger chain, not total KL; its late L2/source/detour restrictions remain essential. SM cannot separately integrate an unproved mixed product and a signed cyclic remainder at criticality; only finite-cutoff or paired identities are adopted. RP refutes direct half-record gluing only, not the endpoint-aggregated kernel or original entropy target. O1-O5 remain open.",
+    "P29: First-high-matched observation censoring pays entire first-source discarded mass and independently reproves the retained history lower bound; it does not estimate the old uncensored KL tail. Censored failure is not UF normal completion. The actual unmatched/nonfactorizing or long-detour upper cost remains unpaid. All necessary logarithmic conclusions retain precisely IP-H and p<2, while the mass/local payment statements are fixed-real-scale original-law facts. O1-O5 remain open."
   ],
   "recovery_manifest": "input/recovery/manifest.json",
   "schema_version": 3,
@@ -5564,8 +5630,8 @@
       "MMS"
     ]
   },
-  "continuation_report": "output/ns-query-information-payments-2026-10-09.md",
-  "continuation_sources": "input/sources/p28-query-information-payments.json",
-  "continuation_publication": "output/ns-query-information-payments-2026-10-09.md",
-  "continuation_publication_record": "output/ns-query-information-payments-2026-10-09.json"
+  "continuation_report": "output/ns-censored-query-information-2026-10-09.md",
+  "continuation_sources": "input/sources/p29-censored-query-information.json",
+  "continuation_publication": "output/ns-censored-query-information-2026-10-09.md",
+  "continuation_publication_record": "output/ns-censored-query-information-2026-10-09.json"
 }
