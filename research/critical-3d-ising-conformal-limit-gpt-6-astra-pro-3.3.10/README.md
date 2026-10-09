@@ -4,7 +4,46 @@
 
 完整目标以 [ENTRY](ENTRY.md)、[题面](input/problem.md) 和 [输入说明](input/README.md) 为准。本 unit 研究指定三维临界最近邻 Ising 自旋场的固定纯幂、全网格、全部 Schwartz 混合矩、非高斯 OS 共形标度极限。**完整联合命题尚未证明，也没有得到针对该确切模型的严格反例。**
 
-## 当前接续：第五批
+## 当前接续：第六批
+
+第六批把实际格点应力、标量输运与特殊共形问题接到了更完整的可估计对象。**新结果仍未证明原题的联合命题。** 四份主稿及各自非作者独审见下表。
+
+| 已证增量 | 可直接采用的范围 | 尚未支付的主估计 |
+|---|---|---|
+| [一般应变、trace 与 Weyl 桥](work/trace-conformal-response.md)；[独审](work/review-trace-conformal-response.md) | 同一 Q⁰ 对任意紧支向量场的完整应变误差为 O(√a)；准确 Gaussian 接触、原 spin-flip Weyl 和 compressible scalar source 全部接通 | 同一个有限非零 Z 的完整 Ward 消失；canonical divergence；SCT 连接区 |
+| [有限共形输运](work/finite-conformal-transport.md)；[独审](work/review-finite-conformal-transport.md) | 真实有限矩阵对全部固定 Schwartz seminorm 二阶一致，完整正 RN 和正确 scalar weight；两段 SCT 路径覆盖 finite-admissible 点组 | 共形轨迹邻域中完整正密度的弱响应趋零 |
+| [原保留态的真实循环](work/retained-transport-response.md)；[独审](work/review-retained-transport-response.md) | Ψ 与线性奇场 Ξ 的全部固定 Lp 小差、严格 L² 阶；二十星 RN；scalar Ward 输运；分离非对角应力的相位替换 | 原 log-cosh 循环得分与同一预测应力的非零幅度匹配 |
+| [第三法向全 profile OS 界](work/shear-spectral-boundary.md)；[独审](work/review-shear-spectral-boundary.md) | 三次轴质量等价于半轴 OS Dirichlet；任意有限 signed/complex 正侧 profile；所有合法 coordinate site/bond 面 | 对角 sector 同级界；raw body O(1) 预算；更强 joint 低能抑制 |
+
+一项明确更正：第五批接续 §11.1 把排除 inverse-third logarithm 列为全 profile 第三法向 OS Dirichlet 的必要前置，要求过强。现有三次谱质量已足以通过 Hankel–Hardy 证明
+\[
+0\le\|q_{ij}(g)\|_\theta^2
+\le C\sum_{\ell=1}^3\sum_x|g_{x+e_\ell}-g_x|^2.
+\]
+这里 g 的完整自旋支撑必须位于反射面的严格一侧，法向、平移面和短距离边界项均已处理。普通 Fourier multiplier 的二次模连续性仍有独立的逆三次矩条件；旧充分链正确，不能把它当作该 OS 界的必要条件。
+
+令 \(\omega=\operatorname{div}v/3\)、\(\mathcal C(v)=e(v)-\omega\delta\)，当前最完整的实际 Ward 目标为
+\[
+\boxed{\quad
+\nu\!\left[\left\{
+Z_T\widehat T_a^0(\mathcal C(v))
++i\Psi_a\bigl(v\!\cdot\!\nabla f+(3-\Delta)\omega f\bigr)
+\right\}e^{i\Psi_a(f)}\right]\longrightarrow0 .
+\quad}
+\]
+需要同一个有限非零 \(Z_T\) 对所有固定 v、f 成立；**整项消失未证明**。本批已将完整辅助得分接到此式，分别保留 Gaussian 与 Bernoulli 的确定接触因子。特征源比较无需 (M)；固定多项式层级仍保留 (M) 及准确 normal products。
+
+有限几何变换已实现
+\[
+U_{s,\Delta}f
+=J_{F_{-s}}^{\,1-\Delta/3}f\circ F_{-s},
+\]
+但一般紧支微分同胚的无补偿不变性不是原题目标。只有在全部探针轨迹邻域实现题面共形作用时，完整 RN 的弱中性才是相应待证条件；一般向量场的 Ward 响应带上上述实际应力。
+
+接续先读 [第六批完整报告](output/batch-06.md)、[未闭合估计第 12 节](work/open-estimate.md)、[固定来源与实际读范围](input/batch06-source.json) 和 [综合范围审查](msg/review-batch06-scope.md)。本批仅运行两组新增有限准确代数检查；无限半轴和有限时间稳定性由解析独审核实，没有重跑旧 checker。
+
+## 第五批结果（历史）
+
 
 第五批已在原临界自由态中证明同一 plaquette shear 的**第三法向三次轴谱界**：
 \[
@@ -30,21 +69,21 @@
 
 ### 第五批阅读入口
 
-1. [第五批完整报告](output/batch-05.md) 与 [最新未闭合估计第 11 节](work/open-estimate.md)。
+1. [第五批完整报告](output/batch-05.md) 与 [第五批未闭合估计第 11 节](work/open-estimate.md)。
 2. 第三法向：[完整证明](work/shear-transverse-response.md)、[root 独审](work/review-shear-transverse-response.md)。
 3. 原保留场：[Ward 桥与全部固定阶接触](work/retained-ward-response.md)、[root 独审及独立 current covariance 证明](work/review-retained-ward-response.md)。
 4. 可增长次数：[同一张量预测](work/tensor-projection-iteration.md)、[非作者独审](work/review-tensor-projection-iteration.md)。
 5. 实际非线性流：[完整作用量及原自旋 kernel](work/auxiliary-chain-response.md)、[独审和最终 kernel 补审](work/review-auxiliary-chain-response.md)。
 6. [第五批固定来源与读取范围](input/batch05-source.json)、[综合范围审查](msg/review-batch05-scope.md)。两组新精确检查只覆盖本批新增接触分拆、反射中心和尾指数。
 
-现在最具体的待证条件是
+第五批当时最具体的待证条件是
 \[
 \nu[(i\Psi_a(v_h\cdot\nabla f)
 +Z_T\widehat T_a^0(e(v_h)))e^{i\Psi_a(f)}]\longrightarrow0
 \]
 对同一个有限非零 \(Z_T\) 及全部固定 \(h,f\)。从原 loop 到此式的误差已付，但此式本身未证明。原始纯幂全实网格非零非 Gaussian 场、同一应力的 trace/Weyl、canonical contacts、SCT 三个 signed shell projections 及全部有限 Möbius 域量词继续开放。
 
-以下历史批次保留当时的证明与未闭合状态；最新结论以第五批和接续第 11 节为准。
+以下历史批次保留当时的证明与未闭合状态；最新结论以第六批和接续第 12 节为准。第五批关于逆三次矩的 OS 必要前置已在第六批明确更正。
 
 ## 第四批结果
 

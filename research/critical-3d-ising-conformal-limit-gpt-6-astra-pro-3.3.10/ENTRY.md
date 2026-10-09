@@ -94,7 +94,7 @@
 
 接续先读 [第三批报告](output/batch-03.md)、[最新估计](work/open-estimate.md) 第 9 节及 [来源清单](input/batch03-source.json)。最高优先级是实际 \(\mathcal N_a(h)\) 的固定场混合估计及同一张量的非零 Ward 幅度；允许检验明确幅度/算符重整化，不先假定裸系数为一。迹/Weyl、SCT 连接区域、变化核心律的统一估计及原题纯幂矩前提继续保持未闭合。前两批与并发成果完整保留，无新疑点时不重复有限核验。
 
-## 当前接续：第四批，2026-10-09
+## 第四批记录，2026-10-09
 
 完整题面及研究任务保持不变。第四批已把同一完整无迹 \(Q^0\) 的条件创新，在正确 raw 应力尺度下与任意固定平滑场配对，控制为
 \(O(|b_a|a^{-3/2}\sqrt{\log(2/a)}+b_a^2a^{-3})\)。
@@ -107,5 +107,18 @@
 接续先读 [第四批报告](output/batch-04.md)、[最新估计](work/open-estimate.md) 第 10 节、[固定来源](input/batch04-source.json) 与 [综合范围审查](msg/review-batch04-scope.md)。首要任务现在是
 \(\langle[\mathcal A_a+Z_T\widehat T_a^0(e(v_h))]F_a\rangle\to0\)，
 其中同一个有限非零 \(Z_T\) 要对全部源统一；从原残差到该明确预测源的差已支付。迹/Weyl、canonical 接触、SCT 连接区域、目标纯幂矩与全网格非零非高斯场继续未闭合。前批及并发成果保留，无新疑点时不重复已审有限检查。
+
+## 当前接续：第六批，2026-10-09
+
+完整题面和原模型继续保持不变。第五批已证明第三法向三次轴质量、同一 raw 应力权重的 retained phase/contact 桥、可增长次数的局部预测预算，以及实际保律但在所控时间窗宏观趋于恒等的非线性辅助流；见 [第五批报告](output/batch-05.md)。
+
+第六批进一步证明：同一 Q⁰ 对任意紧支向量场的完整应变误差为 O(√a)，并把 actual trace、原 spin-flip Weyl、准确辅助 dilation 得分与含正确 \((3-\Delta)\operatorname{div}v/3\) 的 scalar source 接通。有限辅助矩阵流在全部固定 Schwartz seminorm 中二阶逼近正确权重的几何流，完整正 RN 已给出；有限可容许 SCT 可用两段避极点路径实现。一般微分同胚的无补偿不变性不作为目标，共形情况下的弱密度响应消失尚未证明。
+
+原保留态另有真正的二十星、五十三奇自旋 halo 循环。条件均值 Ψ 可在全部固定 Lp 中换成线性奇场 Ξ，非零 source 的差还有严格同阶 L² 下界；重叠 scalar Ward 外腿和分离非对角 raw stress 的相位替换均有原态误差界。循环与同一预测应力的共同有限非零幅度匹配仍未证明。
+
+第三法向全 profile OS Dirichlet 现在由既有三次轴质量加半轴 Hankel–Hardy 机制闭合，覆盖所有合法 coordinate site/bond 面。第五批 §11.1 把 inverse-third logarithm 的排除列为这个 OS 结论的必要前置，确实过强，现已明确更正。普通 Fourier 等价、对角 sector、raw body O(1) 与更强 joint 预算保留各自准确范围。
+
+最新入口为 [第六批报告](output/batch-06.md)、[接续第 12 节](work/open-estimate.md)、[固定来源](input/batch06-source.json) 与 [综合范围审查](msg/review-batch06-scope.md)。四份新证明均经不同作者完整复核；实际 Ward 整项消失、SCT 有符号连接区、同一个固定纯幂、全部实网格的非零非 Gaussian 场、完整 OS 和全部 Schwartz 混合矩仍未联合建立。此前和并发成果全部保留，后续不把已付接触或正确有限换元当作尚待重做的主要卡点。
+
 
 

@@ -600,7 +600,7 @@ B_k^Z=(1-Z)(m_{k-1}-m_{k+1})
 
 ## 11. 第五批：原第三法向已得三次谱界，Ward 权重桥已付
 
-本节取代第 10 节作为最新接续入口。第 10 节保留当时的准确未闭合状态，不回写成当时已经证明。四份新主稿、四份非作者独审与完整条件见 [第五批报告](../output/batch-05.md)。
+本节记录第五批当时取代第 10 节的接续状态；当前最新入口为第 12 节。历史判断保留，其中第 11.1 节的过强 OS 必要前置另作明确更正。四份主稿、四份非作者独审与完整条件见 [第五批报告](../output/batch-05.md)。
 
 ### 11.1 第三法向新增了实际输入
 
@@ -640,6 +640,8 @@ uniform transverse error 为 \(CR^{-2}\)，positive normal kernel 遂给
 \tag{11.4}
 \]
 要获得无对数的任意 profile 第三法向 Dirichlet 界，需要越过这个边界；要获得 raw body \(O(1)\) 平方 OS 范数，仍需更强 joint 六次预算或其他同等有效机制。五次上界不是发散下界。三次 scalar bootstrap 的饱和密度只用于说明当前不等式的限度，不是原 Ising 谱反例。
+
+**第六批更正（保留第五批原句以记录失败）**：上一句关于“任意 profile 第三法向 Dirichlet 界需要越过这个边界”的要求过强，现予撤回。现有三次轴质量已足以通过反射后的半轴 Hankel–Hardy 证明全 profile OS Dirichlet；见第 12.1 节、[SB 主稿](shear-spectral-boundary.md) 与 [独审](review-shear-spectral-boundary.md)。有限逆三次矩仍等价于 ordinary Fourier multiplier 的二次余项，旧 C12–C14 的充分链保持正确；它不是该 OS 结论的必要前置。raw body O(1) 与更强 joint 预算仍未得到。
 
 ### 11.2 准确保留场与应力权重的接续方程
 
@@ -766,4 +768,187 @@ d=E\,\operatorname{sech}^2\phi_0,
 不重复已经支付的 finite projection algebra、Gaussian contact、local pure-divergence no-go 与固定 shell calibration；更深局部预测也不能用来宣布 remaining stress 消失。新的投入以能否给出真实原态混合率、正确幅度或更强低能质量为准。
 
 完整题面的一个固定纯幂 \(b_a=c a^{3-\Delta}\)、全部实 \(a\downarrow0\) 的 S′ law 与全部 Schwartz 混合矩、非零非 Gaussian 性、完整 OS 包括聚类、separated kernels 正则性、规范二点函数与全部有限可容许 Möbius 变换，仍未整体建立。当前没有原题确切模型的严格反例。
+
+## 12. 第六批：完整应变、有限共形输运与全 profile OS 已接通
+
+本节是最新接续入口；第 11 节保留第五批当时的证明与判断，其中 §11.1 的 OS 必要前置已明确纠正。四份新主稿、非作者独审及完整来源见 [第六批报告](../output/batch-06.md)。完整原题的模型、固定纯幂、全实网格及所有混合矩量词保持不变。
+
+### 12.1 第三法向的全 profile OS 不再需要追逐逆三次对数边界
+
+同一个 q₁₂ 的规范正尾由已证三次轴质量给 \(|c_n|\le Cn^{-3}\)；所有有限短 lag 单独用有界 multiplier 支付。合法 site/bond 第三法向的反射距离是 \(n+m-\tau\)，\(\tau\in\{0,1\}\)，所以
+\[
+\left|\sum_{n,m\ge1}\overline{u_n}u_m c_{n+m-\tau}\right|
+\le C\sum_{n\ge1}\frac{|u_n|^2}{n^2}
+\le C'\sum_{n\ge1}|u_n-u_{n-1}|^2 .
+\tag{12.1}
+\]
+零延拓保留边界和最后一跳。普通 transverse cross-form 余项由 D₁+D₂ 支付，得到真实原态
+\[
+\boxed{\quad
+0\le\|q_{12}(g)\|_\theta^2
+\le C\sum_{\ell=1}^3\sum_x|g_{x+e_\ell}-g_x|^2 .
+\quad}
+\tag{12.2}
+\]
+任意有限 signed/complex g 的完整四自旋支撑必须严格在正侧；所有合法 coordinate site/bond 平移面统一。还有
+\[
+\|q_{12}(g)\|_\theta^2
+\le C\left[D_{12}(g)+
+\sum_{x_\perp,n\ge1}\frac{|g(x_\perp,m_\theta+n)|^2}{n^2}\right],
+\tag{12.3}
+\]
+从而深度至少 L 时末项可换为 \(L^{-2}\|g\|_2^2\)。与旧两个法向及 cubic symmetry 合并，可在每个固定 coordinate OS 空间中支付整个非对角 Q⁰ 的同类界，外态保留真实 OS 范数，不需 (M)。
+
+在已有普通 transverse cross-form 和规范正尾结构下，(12.2) 与三次轴质量等价：反向先固定法向长度 R，再送横向宽度到无穷；正尾下界 \(R^2\sigma_0([1-R^{-1},1])\) 与 Dirichlet 成本 \(R^{-1}\) 相比恰给三次。没有构造 sharp p=0 态。见 [SB1–SB26](shear-spectral-boundary.md) 及 [非作者独审](review-shear-spectral-boundary.md)。
+
+旧有限逆三次矩与 ordinary Fourier 二次模连续性的等价仍正确；它是另一项接口。第 11.1 节确实把它作为 (12.2) 的必要前置，要求过强，现予撤回。正 Poisson mixture 可同时有普通 \(t^2\log(1/|t|)\) 与半轴无对数 Dirichlet；这个标量校准不是原 Ising 谱反例。仅为证明 (12.2) 而继续追逐该 logarithm 已无必要。
+
+(12.2) 的 smooth raw body 平方范数仍为 O(R)，没有多出一个消失尺度。对角 E_g、raw O(1)、四次轴质量和 joint 六次仍未得到；不能把扩大 profile 范围写成应力标度极限。
+
+### 12.2 原保留自旋已有真正 scalar transport，非线性接触不能逐循环删除
+
+原 ν=μ|O 中令
+\[
+\Xi_a(f)=2b_a\sum_{x\in O}\sigma_xf(ax),\qquad
+r_x=m_x-H_x/6,\quad x\in E.
+\]
+实际零电荷恒等式 \(r(g)=\Pi[\sigma\cdot(6I-N)g_E/6]\) 给所有 signed ℓ² 系数的 sub-Gaussian 上界。真实三点条件块、108 个偶 cosets 和唯一顶次 Walsh 系数还给
+\[
+\kappa_\beta\|g\|_2^2
+\le\operatorname{Var}_\nu r(g)
+\le(6\beta_c)^{-1}\|g\|_2^2,\qquad \kappa_\beta>0.
+\tag{12.4}
+\]
+这是指定 local residue 的原态协方差预算，不是临界自旋或应力谱隙。
+
+原 source 的 rough-envelope Gaussian domination 明确允许奇子格 mask，故所有固定 p 和 Schwartz f 有
+\[
+\|\Psi_a(f)-\Xi_a(f)\|_p+\|\Phi_a(f)-\Xi_a(f)\|_p
+\le C_{p,f}|b_a|a^{-3/2}.
+\tag{12.5}
+\]
+非零 f 的第一项 L² 范数具有同阶正下界。任意重叠 f、g 与任意 \(|H_a(O)|\le1\) 满足
+\[
+\left|\nu H_a\{
+\Psi_a(g)e^{i\Psi_a(f)}-\Xi_a(g)e^{i\Xi_a(f)}
+\}\right|
+\le C(|b_a|a^{-3/2}+b_a^2a^{-4})\longrightarrow0 .
+\tag{12.6}
+\]
+scalar Ward 外腿的非线性现在已可支付。
+
+对 raw 非对角 S，如果其全部端点与全部外源及其 NN collar 在一个坐标面的两侧有固定正物理间隙，且 H 仅依赖外源正侧的奇记录，则
+\[
+|\nu[\widehat S_aH_a(e^{i\Psi_a(f)}-e^{i\Xi_a(f)})]|
+\le C|b_a|a^{-2}\longrightarrow0.
+\tag{12.7}
+\]
+RT 主稿只用第五批已审 smooth-body OS，避免与本批 SB 相互为前提。整合 (12.2) 后，同一支撑条件下任意有限 off-diagonal coefficient arrays 的一般预算为
+\[
+C|b_a|a^{-3/2}
+\left(\sum_{i<j}D(E^a_{ij})\right)^{1/2}.
+\tag{12.8}
+\]
+这里用原 μ 的 OS 空间，没有假设 Π 在 OS 中收缩。重叠 raw tensor、对角 tensor、任意两侧记录不在 (12.7)–(12.8) 的范围内。
+
+步长二四点奇循环的准确原 retained RN 涉及二十个偶星和五十三个奇 halo 点。真实有符号 score
+\[
+\mathcal A_a^O(h)=\frac1{8a^2}\sum_{x\in O}
+h(a(x+e_i+e_j))(\rho_x^+-\rho_x^-)
+\]
+给
+\[
+\nu[\mathcal A_a^O(h)e^{i\Xi_a(f)}]
+=i\nu[\Xi_a(v_h\cdot\nabla f)e^{i\Xi_a(f)}]
++O(b_a^2a^{-3}+|b_a|a^{-1/2}).
+\tag{12.9}
+\]
+原两色循环与这个真实奇循环的 scalar characteristic transport 因而相同至已付趋零误差，准确 \(e^{\bar q_a/2}\) 保留。任意 H 的有限差分不能从此式删除。特征版本不需 (M)，固定多项式仍需 (M)。
+
+一个真实两缺陷记录在 flat source 上有
+\[
+\Delta_P\Psi_a=b_a[2\tanh4\beta-\tanh2\beta-\tanh6\beta]\ne0
+\]
+且事件概率有固定正下界，虽 \(\Delta_P\Xi_a=0\)。它否定 Ψ 逐循环 \(O(|b|a)\) 的捷径，不否定宏观有符号抵消。见 [RT1–RT32](retained-transport-response.md) 和 [独审](review-retained-transport-response.md)。
+
+下一步应直接估计完整 log-cosh score 与同一 \(\widehat T_a^0\) 的混合及共同非零幅度。不能因为 (12.9) 正确便宣称二者已匹配，也不能把 (12.6) 的标量范围扩大为所有 raw 应力相位。
+
+### 12.3 一般向量场的完整 strain 与 Weyl 桥已经支付
+
+取
+\[
+u_{a,i}=v_i-\frac{a^2}{24}\partial_i^2v_i,\qquad
+M_{x,x+e_i}=\frac{u_{a,i}(a(x+e_i/2))}{2a},
+\quad M_{x+e_i,x}=-M_{x,x+e_i}.
+\]
+M 的行和通常非零。准确 \([M,B]\) 的矩阵对角项与 Q⁰ 的 spin-square 常数匹配；半密度源为
+\(Mf=(v\cdot\nabla f+\tfrac12\operatorname{div}v\,f)_a+O_{\mathcal S}(a^2)\)。
+对角四阶 stencil 修正使完整 strain 的标量误差可直接由 bounded spins 以 O(a) 支付，无迹部分以原 signed variance 付 O(√a)：
+\[
+\|T_a^0(e^a[v])-T_a^0(e(v))\|_2\le C_v\sqrt a.
+\tag{12.10}
+\]
+任意紧支 v 成立，不需 scalar susceptibility 或 (M)。
+
+实际 trace \(\Theta(w)=\frac{\beta_c}{4}\sum w(\sigma_{+i}-\sigma_{-i})^2\) 的 quadratic matrix 对平滑 Cf 有 a² 收益。准确 auxiliary dilation score \(\mathcal A_D\) 与原 spin-flip \(\mathcal W(\omega_a)\) 的响应差也已控制为 \(O(|b|a^{-1/2}+b^2a^{-3})\)。NN thermal、距离二 trace 和 W 不是同一局部函数，不能直接删除其差。
+
+令 \(\omega=\operatorname{div}v/3\)、\(\mathcal C(v)=e(v)-\omega\delta\)、\(\kappa=3/2-\Delta\)、\(K=M-\kappa\operatorname{diag}\omega_a\)。以真实辅助概率得分 \(\mathcal A_K\) 定义
+\[
+\mathcal J_a^{Z,\Delta}(v)
+=Z(\mathcal Q_M-\mathcal Q_\Theta)-\mathcal A_K.
+\]
+其准确 deconvolution 给
+\[
+e^{q_a^G/2}E[\mathcal J_a^{Z,\Delta}(v)e^{iY_a(f)}]
+=\mu[(ZT_a^0(\mathcal C(v))
++i\Phi_a(L_v^\Delta f))e^{i\Phi_a(f)}]
++O(\sqrt a+|b_a|a^{-1/2}+b_a^2a^{-3}),
+\tag{12.11}
+\]
+其中 \(L_v^\Delta=v\cdot\nabla+(3-\Delta)\omega\)。再用前批条件 tensor/noise 桥得到当前最完整的原保留态目标：
+\[
+\boxed{\quad
+\nu[(Z_T\widehat T_a^0(\mathcal C(v))
++i\Psi_a(L_v^\Delta f))e^{i\Psi_a(f)}]\longrightarrow0
+\quad}
+\tag{12.12}
+\]
+对同一个有限非零 Z_T、所有固定 v、f。**(12.12) 消失和非零统一幅度均未证明。** Gaussian \(q_a^G\) 与 Bernoulli \(\bar q_a\) 分开保留；raw response 未知有界时不单独删去确定因子。所有特征桥无需 (M)，小网格 normalization bound \(b_a^2a^{-3}\le C_0\) 由目标纯幂满足。完整固定多项式使用准确 normal-product contacts 并保留 (M)。
+
+SCT 二次生成元的修正仅为常向量 \(-a^2b/12\)；完整 stencil 在准确 SCT 区域内有 \(E^a[v]=0\)。这把应力留在真实连接区，没有支付它的有符号响应。trace 被定义为 −ΔW 的 representative 也不自动具有 canonical divergence。见 [CW1–CW33](trace-conformal-response.md) 与 [root 独审](review-trace-conformal-response.md)。
+
+### 12.4 正确有限共形权重与 RN 已给出，弱中性仍是实际待证条件
+
+令 \(L_{a,s}=e^{sK_a}\)、\(P_{a,s}=BL_{a,s}^{\mathsf T}C\)。真实 finite active set 上 detL=1。全部固定 Schwartz seminorm 与一次时间导数、所有有界时间窗统一有
+\[
+P_{a,s}f_a=(U_{s,\Delta}f)_a+O_{\mathcal S,T}(a^2),\qquad
+U_{s,\Delta}f=J_{F_{-s}}^{1-\Delta/3}f\circ F_{-s}.
+\tag{12.13}
+\]
+proof 使用 skew physical shifts、weighted Sobolev energy 与 Duhamel，没有 \(e^{CT/a}\)。原 μ 源差全部固定 Lp 成本为 \(O(|b|a^{-1/2})\)；同一 HS coupling 的 Y 与 Φ 全时间 sup 差为 \(O(|b|a^{-3/2})\)。
+
+完整 conditional action 使用原无限核 restriction C_II 及外部 linear term，得到正 RN
+\(R_{a,s}=\exp\{S_I(\phi_I)-S_I((L_{a,-s}\phi)_I)\}\)，条件期望准确为一。准确换元后才 Gaussian conditioning，故
+\[
+\begin{split}
+\mu[e^{i\Phi_a(U_{s,\Delta}f)}]-\mu[e^{i\Phi_a(f)}]
+={}&e^{q_{a,s}/2}E[(R_{a,s}-1)e^{iY_a(f)}]\\
+&+O(|b_a|a^{-1/2}+b_a^2a^{-3}),
+\end{split}
+\tag{12.14}
+\]
+其中 \(q_{a,s}=b_a^2(P_{a,s}f_a)^{\mathsf T}C(P_{a,s}f_a)\)，并明确使用 \(b_a^2a^{-3}\le C_0\)。没有证明 R→1、TV 或额外 Lq 密度界。
+
+(12.14) 对一般 compact v 是响应比较。只有 v 或有限复合在全部探针轨迹邻域实现题面的 similarity/SCT 时，右侧主项趋零才是共形不变性目标；一般 diffeomorphism 的 Ward 有 (12.11) 的应力，不要求无补偿中性。
+
+有限 admissible SCT 点组的参数极点是有限集。两段路径避开极点并在每段紧 world tube 上 cutoff，可实现题面允许的终点，即使直线参数路经过无穷点。有限矩阵复合遵循正确转置源顺序。没有从逐固定时刻的 infinitesimal cancellation 自动交换出 finite identity；需要控制实际流动外源与相应密度。见 [FT1–FT29](finite-conformal-transport.md) 与 [非作者独审](review-finite-conformal-transport.md)。
+
+### 12.5 下一批的证据门槛
+
+首选 (12.12) 的原态有符号混合率与共同非零 Z_T，或 (12.14) 在真正共形作用下的弱密度中性。无散度部分可用 (12.9) 的真实奇循环；可压缩部分已有完整 \(\mathcal J^{Z,\Delta}\)。正确权重、完整 strain、Gaussian contacts 和 scalar phase bridge 已支付，不应无新疑点地重做。
+
+SCT 仍需同一张量的三个 first-spherical-harmonic 壳估计，或等效的有符号连接区控制。(12.2) 支持更广半空间 profile 和深度分区，但不能自行控制包围探针的整个 shell，也不涵盖对角应力。进一步 joint 低能收益必须来自新实际证据。
+
+原题全部义务继续未闭合：同一固定 c、Δ 的存在，全部实 a↓0 的 S′ law 与所有 Schwartz mixed moments，非零非 Gaussian、完整 scalar OS 含 clustering、分离点核正则、规范 S₂ 和所有 finite-admissible Möbius。当前不存在针对原题确切模型的严格反例。本批既保留失败记录，也不把有限局部 witness 外推为原题不可能。
+
 
