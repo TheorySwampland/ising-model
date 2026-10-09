@@ -108,7 +108,7 @@
 \(\langle[\mathcal A_a+Z_T\widehat T_a^0(e(v_h))]F_a\rangle\to0\)，
 其中同一个有限非零 \(Z_T\) 要对全部源统一；从原残差到该明确预测源的差已支付。迹/Weyl、canonical 接触、SCT 连接区域、目标纯幂矩与全网格非零非高斯场继续未闭合。前批及并发成果保留，无新疑点时不重复已审有限检查。
 
-## 当前接续：第六批，2026-10-09
+## 第六批记录，2026-10-09（历史）
 
 完整题面和原模型继续保持不变。第五批已证明第三法向三次轴质量、同一 raw 应力权重的 retained phase/contact 桥、可增长次数的局部预测预算，以及实际保律但在所控时间窗宏观趋于恒等的非线性辅助流；见 [第五批报告](output/batch-05.md)。
 
@@ -119,6 +119,43 @@
 第三法向全 profile OS Dirichlet 现在由既有三次轴质量加半轴 Hankel–Hardy 机制闭合，覆盖所有合法 coordinate site/bond 面。第五批 §11.1 把 inverse-third logarithm 的排除列为这个 OS 结论的必要前置，确实过强，现已明确更正。普通 Fourier 等价、对角 sector、raw body O(1) 与更强 joint 预算保留各自准确范围。
 
 最新入口为 [第六批报告](output/batch-06.md)、[接续第 12 节](work/open-estimate.md)、[固定来源](input/batch06-source.json) 与 [综合范围审查](msg/review-batch06-scope.md)。四份新证明均经不同作者完整复核；实际 Ward 整项消失、SCT 有符号连接区、同一个固定纯幂、全部实网格的非零非 Gaussian 场、完整 OS 和全部 Schwartz 混合矩仍未联合建立。此前和并发成果全部保留，后续不把已付接触或正确有限换元当作尚待重做的主要卡点。
+
+## 当前接续：第七批，2026-10-09
+
+完整题面与研究任务保持不变。第七批对同一个实际 \(Q^0\) 证明
+diagonal traceless 的完整矩阵二次接触余项，并与旧 off-diagonal
+结果合并为全部逐点无迹分量的坐标 OS Dirichlet 界。完整端点
+严格半空间、probe 侧记录和正物理间隙下，raw tensor 的
+\(\Psi\to\Xi\) 相位替换现在也包含对角无迹部分。正普通接触不是
+非零 Ward 幅度，smooth raw body 的平方仍为 \(O(a^{-1})\)。
+
+实际原自旋的有限 Hall 匹配对每个实网格实现紧支保体积宏观
+几何作用，误差 \(O(a)\)，全部固定 \(L^p\) 的场比较误差为
+\(O(|b_a|a^{-3/2})\)。完整两色 RN 的奇条件期望准确为 log-cosh
+RN；改变律必须使用正确变形后验 \(\Psi^\pi\)，相关误差已由原律
+拉回支付。等权格点置换一致 \(o(1)\) 逼近必保体积，故这条机制
+不能直接实现一般压缩型 SCT；不作为原题反证。
+
+完整固定次数 Ward 的逐测试消失自动在紧源族上一致；实际原态
+有限密度积分保留 Gaussian 时间导数与端点接触，SCT 可以维持
+先 \(a\to0\) 再 \(R\to\infty\) 的自然有符号 shell 限序。
+(M) 供给特征函数端点求和与测试响应 \(C^2\)，但本身仍未证。
+同批还证明固定非零紧支光滑 \(v\) 的实际几何 score 与完整 Ward 候选的二阶矩为 \(a^{-5}\)
+量级，二次/onsite 调节无法消去；其明确条件辅助噪声投影却有
+\(O(a^{5-3\Delta})\) 的弱源配对。该投影不是物理应力反项，
+完整弱 Ward 消失仍待证。
+
+最新入口：[第七批报告](output/batch-07.md)、
+[接续第 13 节](work/open-estimate.md)、
+[来源及读取范围](input/batch07-source.json)、
+[综合范围审查](msg/review-batch07-scope.md)。
+四份新稿均经不同作者全文独审，作者读回。
+下一批优先估计同一个有限非零 \(Z_T\) 的完整原态混合抵消，
+或同一张量的实际 signed SCT 连接区；不重复已付的几何源权重、
+有限 RN 归一化、普通接触正数和无新证据的旧检查。
+原题固定纯幂、全部实网格、全部 Schwartz 矩、非零非 Gaussian、
+完整 OS 及所有 finite-admissible Möbius 联合目标依旧未完成。
+
 
 
 

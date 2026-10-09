@@ -4,7 +4,49 @@
 
 完整目标以 [ENTRY](ENTRY.md)、[题面](input/problem.md) 和 [输入说明](input/README.md) 为准。本 unit 研究指定三维临界最近邻 Ising 自旋场的固定纯幂、全网格、全部 Schwartz 混合矩、非高斯 OS 共形标度极限。**完整联合命题尚未证明，也没有得到针对该确切模型的严格反例。**
 
-## 当前接续：第六批
+## 当前接续：第七批
+
+第七批已经关闭**同一实际候选 \(Q^0\) 的全部逐点无迹分量**
+在坐标反射下的 OS Dirichlet 缺口，同时把固定宏观保体积形变
+落实到原自旋有限置换。完整题面仍未证明。
+
+| 新结果 | 已经支付 | 尚待估计 |
+|---|---|---|
+| [完整无迹坐标 OS](work/diagonal-os-response.md)；[独审](work/review-diagonal-os-response.md) | 距离二对的全矩阵二次接触余项；全部坐标 site/bond 无迹 profile；严格分离下完整 tensor 的 Ψ→Ξ 相位桥 | scalar trace、一般 SCT 包围壳、raw \(O(1)\)、共同非零 \(Z_T\) |
+| [原自旋有限形变](work/retained-finite-transport.md)；[独审](work/review-retained-finite-transport.md) | 有限 Hall 几何误差 \(O(a)\)；原场全固定 \(L^p\) 误差 \(O(|b_a|a^{-3/2})\)；准确两色/奇 RN 与变形后验 \(\Psi^\pi\) | 密度宏观响应；等权置换不能一致实现压缩型 SCT |
+| [Ward 到有限流](work/ward-flow-response.md)；[独审](work/review-ward-flow-response.md) | 原态准确积分及 Gaussian contacts；完整 fixed-degree 逐测试消失自动紧源族一致；保留 SCT 自然限序 | 完整 Ward 和 signed shell 的逐测试消失；特征求和仍需 (M) |
+| [几何得分涨落](work/geometric-score-fluctuation.md)；[独审](work/review-geometric-score-fluctuation.md) | 非零固定 \(v\) 的实际 score/J 二阶矩 \(\asymp a^{-5}\)；二次/onsite 调节不能消除；一个明确辅助噪声投影的源配对 \(O(a^{5-3\Delta})\to0\) | 其余完整弱 Ward 响应；分析投影不是物理应力修正 |
+
+对每点 trace 为零、完整端点严格半空间的任意有限源，现有
+\[
+ 0\le\|T^0(E)\|_\theta^2
+ \le C\left[\sum_iD(E_{ii})+2\sum_{i<j}D(E_{ij})\right].
+\]
+smooth raw body 的平方仍只为 \(O(a^{-1})\)。正普通接触系数在
+严格分离后准确消失，不能当作正的连续应力归一化。
+原生坐标面之外、scalar trace 和一般包围探针的 shell 保留各自缺口。
+
+下一项主估计仍是同一个有限非零 \(Z_T\) 的
+\[
+ \mu\!\left[
+ \{Z_TT_a^0(\mathcal C(v))+i\Phi_a(L_v^\Delta f)\}
+                                       e^{i\Phi_a(f)}\right]\to0,
+ \qquad L_v^\Delta=v\cdot\nabla+(3-\Delta)\operatorname{div}v/3.
+\]
+本批 GS 已证明 ordinary \(L^2\) 调节不足，并支付一个条件辅助噪声
+分量的弱配对；WF 则证明完整固定次数的逐测试 Ward 消失足以
+给有限安全源流的一致性，无需另加 uniform-\(R\) Ward 率。
+实际 signed SCT 连接区仍须单独证明，(M) 本身和完整非高斯极限未建立。
+
+接续先读 [第七批完整报告](output/batch-07.md)、
+[未闭合估计第 13 节](work/open-estimate.md)、
+[固定来源与实际读范围](input/batch07-source.json)、
+[综合范围审查](msg/review-batch07-scope.md)。
+四份主稿均经不同作者全文复核；只运行一组新增有限有理检查，
+旧检查没有重跑。此前和并发成果保留。
+
+## 第六批结果（历史）
+
 
 第六批把实际格点应力、标量输运与特殊共形问题接到了更完整的可估计对象。**新结果仍未证明原题的联合命题。** 四份主稿及各自非作者独审见下表。
 
@@ -83,7 +125,7 @@ U_{s,\Delta}f
 \]
 对同一个有限非零 \(Z_T\) 及全部固定 \(h,f\)。从原 loop 到此式的误差已付，但此式本身未证明。原始纯幂全实网格非零非 Gaussian 场、同一应力的 trace/Weyl、canonical contacts、SCT 三个 signed shell projections 及全部有限 Möbius 域量词继续开放。
 
-以下历史批次保留当时的证明与未闭合状态；最新结论以第六批和接续第 12 节为准。第五批关于逆三次矩的 OS 必要前置已在第六批明确更正。
+以下历史批次保留当时的证明与未闭合状态；最新结论以第七批和接续第 13 节为准。第五批关于逆三次矩的 OS 必要前置已在第六批明确更正；第六批所留对角 OS 缺口已在第七批关闭。
 
 ## 第四批结果
 

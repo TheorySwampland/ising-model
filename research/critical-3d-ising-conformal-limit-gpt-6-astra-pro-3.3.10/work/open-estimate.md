@@ -952,3 +952,203 @@ SCT 仍需同一张量的三个 first-spherical-harmonic 壳估计，或等效�
 原题全部义务继续未闭合：同一固定 c、Δ 的存在，全部实 a↓0 的 S′ law 与所有 Schwartz mixed moments，非零非 Gaussian、完整 scalar OS 含 clustering、分离点核正则、规范 S₂ 和所有 finite-admissible Möbius。当前不存在针对原题确切模型的严格反例。本批既保留失败记录，也不把有限局部 witness 外推为原题不可能。
 
 
+## 13. 第七批：完整无迹 OS 已付，主估计集中到有符号 Ward 与 SCT 连接区
+
+当前接续以 [第七批完整报告](../output/batch-07.md)、
+[固定来源](../input/batch07-source.json) 和
+[综合范围审查](../msg/review-batch07-scope.md) 为准。
+§12 的历史论证保留；其中 diagonal OS 和分离对角 phase 的
+缺口现由 DO 关闭，有限流统一性由 WF 给出准确的条件性支付。
+完整原题和共同非零 Ward 幅度仍未证明。
+
+### 13.1 同一张量的全部逐点无迹坐标 OS 与分离相位
+
+对 \(R_i=\sigma_{x-e_i}\sigma_{x+e_i}\)、\(P=I-\mathbf1\mathbf1^T/3\)，
+[DO1–DO28](diagonal-os-response.md) 及其
+[完整独审](review-diagonal-os-response.md) 证明
+\[
+ F_R(0)=\kappa_RP,\quad
+ \|F_R(k)-\kappa_RP\|\le C\sum_i(1-\cos k_i),\quad
+ \kappa_R\ge\tfrac12\operatorname{sech}^4(6\beta_c)>0.
+ \tag{13.1}
+\]
+新的对象特异证明包括距离二对的原生 lag 1、完整 endpoint 支撑、
+两个 alias 和双色 quadratic-chaos 下界。方法归属已核读的
+peer 中心对称 NN 键矩阵证明；没有把 NN 键和距离二对认成同一对象。
+
+ordinary 双源余项在严格反射间隙内准确消去 contact，与旧 SB 合并给
+\[
+ 0\le\|T^0(E)\|_\theta^2
+ \le C\left[\sum_iD(E_{ii})+2\sum_{i<j}D(E_{ij})\right].
+ \tag{13.2}
+\]
+任意有限 signed/complex profile、所有合法 coordinate site/bond
+面均可用，但每个顶点 trace 必须为零，且逐分量完整自旋支撑
+严格半空间。scalar trace 与任意连续法向不在结论内。
+smooth raw body 的平方仍为 \(O(a^{-1})\)，不是 \(O(1)\)。
+
+因此在原 §12.2 的同一坐标面、固定正物理间隙、probe 侧
+奇记录 \(|H_a|\le1\) 条件下，
+\[
+ |\nu[(\Pi S_a)H_a(e^{i\Psi_a(f)}-e^{i\Xi_a(f)})]|
+ \le C|b_a|a^{-2}\to0
+ \tag{13.3}
+\]
+现在涵盖**全部逐点无迹** smooth \(S_a=T^0(E(a\cdot))\)。
+原 \(\mu\) 的 OS 空间支付此式，不需要 \(\Pi\) 的 OS contraction
+或 (M)。任意 SCT 包围壳和两侧记录仍不能套用。
+
+Eg 规范零切向轴谱另有有限 inverse-third moment、端点质量
+\(o(\varepsilon^3)\)、尾系数 \(o(n^{-3})\)。这只属于该对象更强
+ordinary modulus 的推论，不是全 profile OS 的必要条件，
+也不自动给予任何 \(3+\eta\) 幂、off-diagonal ordinary modulus
+或 raw \(O(1)\)。
+
+### 13.2 原自旋的有限几何作用已经实现，密度响应未消失
+
+[RF1–RF33](retained-finite-transport.md) 及
+[独审](review-retained-finite-transport.md) 给任意紧集外恒等、
+保体积 smooth \(F\) 的有限两色自旋置换。固定基本胞体积为
+\(2a^3\)，其与活动紧集相交的有限胞并集准确 \(F\)-不变；
+有限双随机交叠与自足 Hall 证明给
+\[
+ \sup_x|a\widetilde\pi_ax-F(ax)|\le C_Fa,\qquad
+ \|\Phi_a(f)\circ P_{\widetilde\pi_a}-\Phi_a(f\circ F)\|_p
+ \le C_{p,F,f}|b_a|a^{-3/2}.
+ \tag{13.4}
+\]
+所有实网格成立；粗源能量已支付，未将匹配当光滑。
+
+完整原 Gibbs RN 与奇 log-cosh RN 准确满足
+\[
+ \Pi R_{\rm full}=R_{\rm odd},\qquad
+ \Psi_a^\pi(f)\circ P_{\pi_O}
+       =\Pi[\Phi_a(f)\circ P_{\widetilde\pi}],
+ \quad
+ \|\Psi_a^\pi(f)-\Xi_a(f)\|_{L^p(\nu')}
+                       \le C|b_a|a^{-3/2}.
+ \tag{13.5}
+\]
+必须使用改变律中的真实 \(\Psi^\pi\)，不能继续套原 \(\Psi\)。
+因此
+\[
+ \mu[e^{i\Phi_a(f\circ F)}]-\mu[e^{i\Phi_a(f)}]
+ =\nu[(R_{\rm odd}-1)e^{i\Xi_a(f)}]+O(|b_a|a^{-3/2}).
+ \tag{13.6}
+\]
+这里主项仍待估计。固定乘积保留 (M)；特征比较无 (M)。
+匹配 \(F_{-s}\) 对齐 FT 的正时间 source 约定；逐时间独立
+Hall 匹配不给可微流或同一个 Ward 幅度。
+
+均匀等权格点置换若以 \(o(1)\) 逼近 \(F\)，计数恒等式强迫
+\(F\) 保体积，且非保体积时可给正误差下界。
+故这条置换路线不能直接实现压缩 SCT；保留作为已证明的机制限制，
+不是完整共形目标的反证。
+
+### 13.3 普通得分范数已证明过大，一个条件噪声分量却可支付
+
+[GS1–GS26](geometric-score-fluctuation.md) 与
+[独审](review-geometric-score-fluctuation.md) 在同一实际 HS lift 中
+对固定非零紧支光滑向量场 \(v\)，把几何得分的混合有向对投到
+\[
+ \mathcal P_M=\sqrt\rho\sum_{x\ne y}M_{xy}R_{A_x}(G_x)G_y.
+\]
+\(R_A\) 为 tanh 对 \(1,G\) 的正交余项。
+有向对包括反向对均正交；任何 deterministic quadratic in
+\(\phi,\psi\) 与任意 onsite 和都没有这项投影。
+对完整原自旋条件化后仍有统一的
+\[
+ \operatorname{Var}(\mathcal A_K\mid\sigma),
+ \ \operatorname{Var}(\mathcal J_a^{Z,\Delta}\mid\sigma)
+ \ge c\|M_a\|_{\rm HS}^2\asymp a^{-5}.
+ \tag{13.7}
+\]
+精确有限作用量 IBP 给匹配上界；\(\operatorname{Tr}(K^2)\)
+有符号，不能换成 HS 平方。D11 加 Gaussian 展开给
+\(\|\mathcal Q_{\rm tf}\|_2=O(a^{-3/2})\)，所以对有界 \(Z_a\)
+\[
+ E\mathcal A_K^2\asymp a^{-5},\qquad
+ E(\mathcal J_a^{Z_a,\Delta})^2\asymp a^{-5}.
+ \tag{13.8}
+\]
+不应继续尝试靠二次/onsite 调整在 ordinary \(L^2\) 消去完整得分。
+
+这没有阻断弱抵消：
+\[
+ E[H(\sigma)\mathcal P_M]=0,\qquad
+ |E[H\mathcal P_Me^{iY_a(f)}]|
+   \le C|b_a|^3a^{-4}=O(a^{5-3\Delta})\to0 .
+ \tag{13.9}
+\]
+后一式允许 bounded \(\mathcal B=(\sigma,\zeta)\) 记录，无 (M)。
+\(\mathcal P_M\) 不是 \(\phi\)-only physical counterterm；
+它只在联合耦合中付掉一个已识别分析分量。
+\(\mathcal J-\mathcal P_M\) 的完整弱配对仍为待证量；
+不从这些信息推断有限时间 TV/KL、Gaussian law 或临界质量隙。
+
+### 13.4 完整固定次数 Ward 逐测试消失自动沿安全有限流一致
+
+[WF1–WF23、WF18a](ward-flow-response.md) 与
+[独审](review-ward-flow-response.md) 保留原 \(\mathcal A_K\) 及
+Gaussian source 因子，证明
+\[
+ \partial_s\chi_a(P_sf)
+ =e^{q_s/2}E[\mathcal A_Ke^{iY_a(P_sf)}]
+                          +\tfrac12q_s'\chi_a(P_sf).
+ \tag{13.10}
+\]
+积分的 Gaussian 导数和端点项均显式保留、合计
+\(O(b_a^2a^{-3})\)；无需改变律 \(L^q\) 或 (M)。
+(M) 则给测试密度响应的一致 \(C^2\) 时间界。
+
+对完整多项式形式
+\(W_{a,n}=Z_TS_{a,n}+G_{a,n}\)，其中
+\[
+ S_{a,n}=\mu[T^0(\mathcal C(v))\prod\Phi_a(f_j)],
+ \qquad G_{a,n}=\sum_r\mu[\Phi_a(L_v^\Delta f_r)
+                                      \prod_{j\ne r}\Phi_a(f_j)],
+\]
+逐固定测试元组的 \(W\to0\) 自动在紧源族上一致；
+这由实际连续多线性及完整 Baire 归纳推出，本步无 (M)。
+Full Ward 仍留下 \(S\)，并不等于 source invariance。
+
+对固定安全 tube 上相同的 SCT 生成元和 cutoff \(v_R\)，
+\(G(v_R;\mathbf f)=G(\xi;\mathbf f)\) 准确与 \(R\) 无关。
+因此以下自然限序已足够：
+\[
+ W_{a,n}(v_R;\mathbf f)\to0\ (R\hbox{ 固定}),\qquad
+ \lim_{R\to\infty}\limsup_{a\to0}|S_{a,n}(v_R;\mathbf f)|=0.
+ \tag{13.11}
+\]
+先固定源并按此顺序得到 \(G\to0\)，再对 scalar source 用 Baire，
+即可积分沿 tube 的所有固定次数，不需新增 uniform-\(R\) 率。
+最后用 (M) 阶乘矩对**端点**特征函数求和。
+两项点态消失、共同非零 \(Z_T\) 及 (M) 都还未证明。
+
+### 13.5 下一批的证据门槛
+
+首选同一个有限非零 \(Z_T\) 的完整原态弱 Ward：
+\[
+ \mu[(Z_TT_a^0(\mathcal C(v))
+              +i\Phi_a(L_v^\Delta f))e^{i\Phi_a(f)}]\to0.
+ \tag{13.12}
+\]
+CW/WF 已付其准确 source、接触及有限积分。
+由 (13.9)，联合辅助路线可改为估计
+\(\mathcal J-\mathcal P_M\) 的相同特征配对。
+这只是减去已付分析噪声，不能宣称物理应力已改进或归一化。
+
+另需同一张量的 signed SCT connecting region。
+有价值的新证据应是保持原符号的实际分区/外源抵消、可和的
+单面分离壳误差，或真正增益的弱 source bound。
+重复 raw \(D=O(R)\)、普通 contact 正数或有限 RN 归一化
+不会支付剩余义务。
+
+完整目标仍包括固定纯幂 \(c,\Delta\) 的存在、全部实网格
+\(\mathcal S'\) law 和全部 Schwartz mixed moments、非零非 Gaussian、
+scalar OS 含 clustering、smooth separated kernels、规范 \(S_2\)
+及所有 finite-admissible Möbius。没有该确切模型的严格反例。
+旧正文与所有并发成果保留，不重跑无新证据的旧 checker。
+
+
+

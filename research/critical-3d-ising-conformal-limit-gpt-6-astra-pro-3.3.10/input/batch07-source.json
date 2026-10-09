@@ -1,0 +1,412 @@
+{
+  "unit": "Ising 3.3.10",
+  "batch": 7,
+  "date_utc": "2026-10-09",
+  "research_lead": "Lacia",
+  "repository": "https://github.com/ACACIA0047/ising-model",
+  "branch": "main",
+  "continuation_received_utc": "2026-10-09 02:51:18 UTC",
+  "read_baseline": {
+    "commit": "c7096116896b587e2d19d4882a231cc704618627",
+    "actual_tree": "c1c89942cf83c679827e43ea863d083e3d840b15",
+    "started_utc": "2026-10-09 02:51:29 UTC",
+    "recursive_tree_entries": 7981,
+    "recursive_tree_truncated": false,
+    "owned_blobs": 154,
+    "outside_blobs": 7333,
+    "local_baseline_matches_remote": true,
+    "local_conflicts": []
+  },
+  "instructions_read_in_full": [
+    {
+      "path": "AGENTS.md",
+      "blob": "a25aef365903faa0f4faed1f8b6255385620b25d"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/ENTRY.md",
+      "blob": "c0e4887b99dd51c74943b4f8bda6be19a821bc1b"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/input/problem.md",
+      "blob": "30a1064c0386821a8a3653fa52eb0e8791b92a76"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/input/README.md",
+      "blob": "900acd4fa53f3bb5ce4c5524a1c43387a612e159"
+    }
+  ],
+  "constraints": {
+    "owned_write_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/",
+    "other_units": "Read-only, equal status. Adopted objects, assumptions, full proofs and provenance checked.",
+    "AGENTS2": "Not read.",
+    "python": "uv run --no-project python",
+    "full_target_unchanged": true,
+    "input_problem_and_input_readme_unchanged": true,
+    "publication_policy": "Refresh main and its actual Git commit tree; compare all preexisting owned baseline blobs; overlay only this unit; preserve outside path/mode/blob entries; expected_sha nonforce compare-and-swap."
+  },
+  "prior_owned_inputs": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/diagonal-shear-variance.md",
+      "blob": "251805bf719fb5d9de50b1a25a3329df548dafd7",
+      "read_scope_this_batch": "DO author and reviewer: full D1-D12; root and GS reviewer: actual D11 interface reread.",
+      "adopted_scope": "Original signed ordinary variance of the same pointwise-traceless Q0; distance-two native negative lag1.",
+      "prior_full_audits": "Original owning-batch manuscript and nonauthor review retained; fresh complete re-audit is claimed only where explicitly stated."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-diagonal-shear-variance.md",
+      "blob": "89b3c9d45e2462666e45810527a94d16bce9aaaa",
+      "read_scope_this_batch": "DO author and reviewer: full.",
+      "adopted_scope": "Audit of native endpoint geometry, same tensor and ordinary scope.",
+      "prior_full_audits": "Original owning-batch manuscript and nonauthor review retained; fresh complete re-audit is claimed only where explicitly stated."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/shear-contact-spectrum.md",
+      "blob": "fabd8bf072be5479eeabdb5d68085a65bdaaa313",
+      "read_scope_this_batch": "DO author/reviewer: C4-C12 including positive coordinate transfer, canonical tails and Poisson difference quotient.",
+      "adopted_scope": "Native OS positive tail at safe lag4 and original source conditions.",
+      "prior_full_audits": "Original owning-batch manuscript and nonauthor review retained; fresh complete re-audit is claimed only where explicitly stated."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/shear-spectral-boundary.md",
+      "blob": "dc840b8bb5332418f015b2573583691568e6ebe9",
+      "read_scope_this_batch": "DO author authored/read the full SB manuscript in batch06; this batch reread source/interface sections and retained exact SB20 scope. DO reviewer: SB19-SB20 reread after prior full nonauthor review.",
+      "adopted_scope": "Previously proved all-coordinate off-diagonal OS Dirichlet; ordinary inverse-third condition not treated as OS necessity.",
+      "prior_full_audits": "Original owning-batch manuscript and nonauthor review retained; fresh complete re-audit is claimed only where explicitly stated."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-shear-spectral-boundary.md",
+      "blob": "daf27c10b8423f6d00197fa6fa1b520bcb14928e",
+      "read_scope_this_batch": "Already fully reviewed/read in batch06; current DO team retained exact scope.",
+      "adopted_scope": "Prior complete audit; no new Hardy recheck.",
+      "prior_full_audits": "Original owning-batch manuscript and nonauthor review retained; fresh complete re-audit is claimed only where explicitly stated."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/retained-transport-response.md",
+      "blob": "e04b2f5ee8aae8b1ed64feb409148bf0cbddc031",
+      "read_scope_this_batch": "RF author and reviewer: RT1-RT19 and required finite-RN/transport interfaces reread; DO author/reviewer: RT12-RT19.",
+      "adopted_scope": "Original odd scalar Lp bridge, no fictitious tilted-law bound or spin chain rule.",
+      "prior_full_audits": "Original owning-batch manuscript and nonauthor review retained; fresh complete re-audit is claimed only where explicitly stated."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/series-decoration.md",
+      "blob": "be3dce2f1442ee4f6cfee069f8ab645d820a5343",
+      "read_scope_this_batch": "RF author/reviewer: full required section2 SD6,SD8,SD11-SD12; SD19-SD22 distribution/product method.",
+      "adopted_scope": "Actual original-law rough signed-source l1/l2 energy and all fixed Lp.",
+      "prior_full_audits": "Original owning-batch manuscript and nonauthor review retained; fresh complete re-audit is claimed only where explicitly stated."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/finite-conformal-transport.md",
+      "blob": "c9177deb3b535858ea102077a23b7bb092d6484d",
+      "read_scope_this_batch": "RF author FT2-FT19 and reviewer FT2-FT20; WF author relevant source/density interfaces after prior full review.",
+      "adopted_scope": "Correct inverse time, source consistency, actual conditional RN and safe finite conformal tube.",
+      "prior_full_audits": "Original owning-batch manuscript and nonauthor review retained; fresh complete re-audit is claimed only where explicitly stated."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/trace-conformal-response.md",
+      "blob": "77ce042aec71ae98759ef861b0e36fe14732606f",
+      "read_scope_this_batch": "WF author and root: actual score/strain/trace/source definitions and CW28/CW29 reread; GS reviewer is CW author and reread interfaces.",
+      "adopted_scope": "Same actual Q0, corrected M/K, complete trace-compensated J, no full cancellation assumed.",
+      "prior_full_audits": "Original owning-batch manuscript and nonauthor review retained; fresh complete re-audit is claimed only where explicitly stated."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/gaussian-loop-bridge.md",
+      "blob": "f500f69c09611e27964a42f1de1ed35d3384a1eb",
+      "read_scope_this_batch": "Root: G1-G14 and actual HS/source definitions reread; WF/GS use prior approved lift and source estimates.",
+      "adopted_scope": "Exact original spin Gaussian mixture, summable inverse C, precise contacts.",
+      "prior_full_audits": "Original owning-batch manuscript and nonauthor review retained; fresh complete re-audit is claimed only where explicitly stated."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/auxiliary-chain-response.md",
+      "blob": "55d62d59978ddeddc0e8a6ea1eee41e9ab1b55b1",
+      "read_scope_this_batch": "Root and GS reviewer: AC section3 residual proof and AC20 conditional-action/disintegration in full.",
+      "adopted_scope": "Onsite residual origin; original infinite-kernel restriction and outside action. Mixed ordered-pair projection is new GS.",
+      "prior_full_audits": "Original owning-batch manuscript and nonauthor review retained; fresh complete re-audit is claimed only where explicitly stated."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/moment-transfer.md",
+      "blob": "7bb8d3ce97680dc8e090ef863e077c9bf85d811e",
+      "read_scope_this_batch": "WF author: complete; root uses original prior reviewed theorem and its WF4 interface.",
+      "adopted_scope": "One positive bump second-moment premise implies fixed Schwartz moments and factorial tails; premise itself remains open.",
+      "prior_full_audits": "Original owning-batch manuscript and nonauthor review retained; fresh complete re-audit is claimed only where explicitly stated."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/open-estimate.md",
+      "blob": "146bdfd78733ed3936cafaa248e36b78640caf9a",
+      "read_scope_this_batch": "Full latest section12 read by team before new research; root integrates section13.",
+      "adopted_scope": "Complete target and concrete prior open estimates, including earlier correction.",
+      "prior_full_audits": "Original owning-batch manuscript and nonauthor review retained; fresh complete re-audit is claimed only where explicitly stated."
+    }
+  ],
+  "peer_intake": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/symmetric-contact.md",
+      "commit": "c7096116896b587e2d19d4882a231cc704618627",
+      "blob": "a9b34f065952dd8a0e3788cee346935586a7cc1f",
+      "readers_full": [
+        "/root/spectral_boundary",
+        "/root/retained_transport",
+        "/root"
+      ],
+      "read_scope": "Full SC1-SC39, provenance and failure paragraphs.",
+      "adopted_scope": "SC9-SC35 positive matrix tails, canonical faces, exact double alias and PSD frame method; SC39 contact-to-OS logic. Actual R endpoint/reflection hypotheses independently rebuilt. Peer NN-contact lower bound not transferred."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-symmetric-contact.md",
+      "commit": "c7096116896b587e2d19d4882a231cc704618627",
+      "blob": "72b6acb8e66ba64ea7a8df18c43340e5f2a8f777",
+      "readers_full": [
+        "/root/spectral_boundary",
+        "/root/retained_transport",
+        "/root"
+      ],
+      "read_scope": "Full review.",
+      "adopted_scope": "Cross-check proof/hypotheses; approved label not a substitute for new R reconstruction."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/ward-bridge.md",
+      "commit": "c7096116896b587e2d19d4882a231cc704618627",
+      "blob": "012ba182ac3aca7fd27f89137657ab0c60225f9a",
+      "reader": "/root/trace_conformal",
+      "read_scope": "Fresh GitHub fetch at this exact ref, lines367-508, entire sections5-6; remainder heading-screened only.",
+      "adopted_scope": "Overlap and attribution check of prior conditional continuous smooth-kernel Ward-to-finite-Mobius bridge. No target field, continuous stress or gluing bound adopted.",
+      "local_materialization_discrepancy": {
+        "local_blob": "b709685d12d5e7b76cb205a994edb0e7bfd1acaa",
+        "difference": "Local materialization ends with two LF bytes; canonical remote ends with one. Normalizing terminal LF reproduces exact remote blob. Relevant fetched section matches.",
+        "peer_file_modified": false
+      }
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/output/batch-27.md",
+      "commit": "c7096116896b587e2d19d4882a231cc704618627",
+      "blob": "c9158d38c96bd53433538370521de408ba3948f0",
+      "reader": "/root",
+      "read_scope": "Full report only.",
+      "adopted_scope": "Screening: random-current two-port affinity/target-complement clock and raw-body publication verification. No underlying theorem adopted without source proof."
+    }
+  ],
+  "prior_external_origin": {
+    "exact_HS_lift": "Peer3.3.5 auxiliary-field.md e6262a97d57b0160c67e64d2c2db599939728941 and auxiliary-ward.md 5c8a4255d7e5fb152973034cb8aaacf39489742a, prior full reads recorded in batch04-batch06 source ledgers. This batch uses them through audited own G/AC/CW and does not claim a fresh full peer read."
+  },
+  "public_sources": [
+    {
+      "author": "P. Hall",
+      "title": "On Representatives of Subsets",
+      "journal": "Journal of the London Mathematical Society",
+      "volume_issue": "s1-10(1)",
+      "year": 1935,
+      "pages": "26-30",
+      "doi": "10.1112/jlms/s1-10.37.26",
+      "url": "https://londmathsoc.onlinelibrary.wiley.com/doi/pdf/10.1112/jlms/s1-10.37.26",
+      "reader": "/root/retained_transport",
+      "web_ref": "turn75view1",
+      "read_scope": "Publisher PDF tool identified 5 pages; full Hall text on journal pages26-30, including Theorem1 p27 and proof pp27-29; extracted Hall portion approximately lines0-139. Unrelated following text not adopted.",
+      "local_pdf_cache": false,
+      "pdf_sha": null,
+      "use": "Classical matching attribution. RF supplies a self-contained augmenting-path proof, so no hidden application of a different theorem."
+    },
+    {
+      "author": "P. D. Lax",
+      "title": "Approximation of measure preserving transformations",
+      "journal": "Communications on Pure and Applied Mathematics",
+      "volume_issue": "24(2)",
+      "year": 1971,
+      "pages": "133-135",
+      "doi": "10.1002/cpa.3160240204",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/cpa.3160240204",
+      "web_ref": "turn76search0",
+      "read_scope": "Official publisher metadata/abstract only; full article unavailable.",
+      "use": "Historical attribution only; no full-paper theorem or proof adopted."
+    },
+    {
+      "reader": "/root",
+      "queries": [
+        "\"Lax\" \"Approximation of measure preserving transformations\" 1971",
+        "\"Gibbs\" \"score\" \"Hermite\" \"Fisher\" lattice"
+      ],
+      "read_scope": "One literature screening call; only relevant primary metadata read. Combined search output had truncation; no complete-results/full-paper read claim.",
+      "new_theorem_adopted": false
+    }
+  ],
+  "new_proofs_and_nonauthor_reviews": [
+    {
+      "labels": "DO1-DO28",
+      "author": "/root/spectral_boundary",
+      "nonauthor_reviewer": "/root/retained_transport",
+      "status": "Full main and scope approved; author read back the full review; all mathematics frozen.",
+      "files": [
+        {
+          "path": "work/diagonal-os-response.md",
+          "git_blob": "fc15d04a61a85a048f4346d6f7bac748339fa43f",
+          "bytes": 22841
+        },
+        {
+          "path": "work/review-diagonal-os-response.md",
+          "git_blob": "c88b2673c363190c148a0d47c44b20b18832253a",
+          "bytes": 16018
+        },
+        {
+          "path": "msg/diagonal-os-response.md",
+          "git_blob": "565c3ead1cd7377622251bf5400260b0d3d629f5",
+          "bytes": 5295
+        }
+      ]
+    },
+    {
+      "labels": "RF1-RF33",
+      "author": "/root/retained_transport",
+      "nonauthor_reviewer": "/root/spectral_boundary",
+      "status": "Full main and scope approved; author read back the full review; all mathematics frozen.",
+      "files": [
+        {
+          "path": "work/retained-finite-transport.md",
+          "git_blob": "ac5e914e44b7326a69ae81ade4258db65093b6ce",
+          "bytes": 19583
+        },
+        {
+          "path": "work/review-retained-finite-transport.md",
+          "git_blob": "ca898057876a48be50d9c74c69eaa11241a9e867",
+          "bytes": 12895
+        },
+        {
+          "path": "msg/retained-finite-transport.md",
+          "git_blob": "2d7389542a6c6f624bf89308138589cb70b240f5",
+          "bytes": 3150
+        }
+      ]
+    },
+    {
+      "labels": "WF1-WF23 including WF18a",
+      "author": "/root/trace_conformal",
+      "nonauthor_reviewer": "/root",
+      "status": "Full main and scope approved; author read back the full review; all mathematics frozen.",
+      "files": [
+        {
+          "path": "work/ward-flow-response.md",
+          "git_blob": "b136c5a9fb6a2bdcc6521bbbfbfe3b7977113737",
+          "bytes": 23235
+        },
+        {
+          "path": "work/review-ward-flow-response.md",
+          "git_blob": "0640c3dd01ffab748335d78b47f10e9a4ad685f4",
+          "bytes": 9014
+        },
+        {
+          "path": "msg/ward-flow-response.md",
+          "git_blob": "25a83046dbd7729229b3f9eeb79e5cb1c5b2bf88",
+          "bytes": 6864
+        }
+      ]
+    },
+    {
+      "labels": "GS1-GS26",
+      "author": "/root",
+      "nonauthor_reviewer": "/root/trace_conformal",
+      "status": "Full main and scope approved; author read back the full review; all mathematics frozen.",
+      "files": [
+        {
+          "path": "work/geometric-score-fluctuation.md",
+          "git_blob": "2789ad534c7446e00232d009f96b08f835434553",
+          "bytes": 19475
+        },
+        {
+          "path": "work/review-geometric-score-fluctuation.md",
+          "git_blob": "5a0b0ad43113868066c23ac6ae7d6d51030334fb",
+          "bytes": 9568
+        },
+        {
+          "path": "msg/geometric-score-fluctuation.md",
+          "git_blob": "3ac85145fb4d225d68b343ccf4b9c4b0622c14c4",
+          "bytes": 1880
+        }
+      ]
+    }
+  ],
+  "review_independence": {
+    "DO_RF": "Different authors cross-reviewed complete new main texts. DO reviewer freshly fetched and fully read both peer source/review at fixed commit.",
+    "WF_GS": "Root and trace_conformal cross-reviewed new proofs; trace_conformal authored prior CW definitions. Shared definitions and nonblind scope are acknowledged, not counted as blind rediscovery.",
+    "integration": "spectral_boundary authors DO; overall scope review is an assembly audit, not a second independent DO proof."
+  },
+  "corrections_and_failure_records": [
+    {
+      "location": "RF23-RF27",
+      "record": "A finite pushforward changes the even conditional law. The proof uses transformed Psi^pi; original Psi original-law error is not moved to the new law."
+    },
+    {
+      "location": "RF30-RF33",
+      "record": "Uniform o(1) equal-weight lattice-permutation approximation forces preservation of Lebesgue volume. Does not refute weighted/auxiliary SCT routes or the original target."
+    },
+    {
+      "location": "GS8-GS20",
+      "record": "For fixed nonzero compact smooth v, ordinary score/J variance is order a^-5 and quadratic/onsite tuning cannot remove it; no weak-cancellation or finite-time TV no-go inferred."
+    },
+    {
+      "location": "GS21-GS26",
+      "record": "Only the conditional joint auxiliary projection has the proved weak phase rate. It is not a phi-only physical counterterm or complete J bound."
+    },
+    {
+      "location": "WF23",
+      "record": "High-variance Gaussian characteristic boundary layer blocks integrating pointwise characteristic derivatives without domination; not an Ising counterexample or failure of the stronger multilinear hypothesis."
+    },
+    {
+      "location": "output/batch-07.md section6; open-estimate section13.3; README/ENTRY/msg",
+      "record": "Overall scope review requested explicit fixed nonzero v in a^-5 two-sided summary. Root added it before publication; full GS main already had this condition."
+    },
+    {
+      "location": "DO section8",
+      "record": "New Eg inverse-third moment follows from proved ordinary quadratic modulus. Previous batch's rejection of inverse-third as an OS necessity remains intact."
+    }
+  ],
+  "new_finite_checks": [
+    {
+      "name": "retained_finite_transport",
+      "new_execution_count": 1,
+      "command": "uv run --no-project python check/retained_finite_transport.py",
+      "cwd": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/",
+      "record": {
+        "status": "PASS",
+        "arithmetic": "exact rational; beta=log(2)",
+        "graph": "3 x 2 x 2 free-boundary NN box",
+        "vertices": 12,
+        "edges": 20,
+        "full_states": 4096,
+        "full_rn_orientation_cocycle_and_moment_checks": 12293,
+        "nonunit_full_rn_states": 3308,
+        "odd_marginal_cosh_cocycle_checks": 192,
+        "deformed_even_conditional_first_and_second_moment_checks": 1344,
+        "deformed_predictor_and_pullback_checks": 128,
+        "records_where_original_predictor_differs": 64,
+        "finite_hall_subsets_checked": 127,
+        "scope": "finite algebra and matching routine only; no critical, geometric-overlap, continuum or density-cancellation inference"
+      },
+      "files": [
+        {
+          "path": "check/retained_finite_transport.py",
+          "git_blob": "be32c6d341d4cbbb44b076c4db06f9584b4450ec",
+          "bytes": 7473
+        },
+        {
+          "path": "check/retained_finite_transport.json",
+          "git_blob": "0755a5d96bb0d4f92b0ca4200eeb6e50cbce652d",
+          "bytes": 643
+        }
+      ],
+      "not_evidence_for": "No critical beta determination, Monte Carlo fit, continuous Hall overlap proof, finite-density cancellation, non-Gaussian limit or conformal covariance."
+    }
+  ],
+  "old_checks_rerun": false,
+  "forum_preparation": {
+    "readme_blob": "876a2669527b6e998b06cde80aabf26015aba2e8",
+    "readme_read_in_full": true,
+    "issue": 18,
+    "read_scope": "Refreshed comment inventory: four preexisting own batch03-batch06 comments, latest6072906056, no new replies. Historical bodies not all re-audited.",
+    "posting": "Only after actual research publication and fresh relevant repository head; post/receipt recorded separately."
+  },
+  "full_original_conformal_scaling_limit_proved": false,
+  "remaining": [
+    "same finite nonzero Z_T and actual complete Ward weak cancellation",
+    "signed SCT connecting region, with natural iterated shell/mesh limits",
+    "scalar trace OS or any stronger tensor budget actually needed by a chosen route; raw body O(1) not obtained",
+    "existence of same fixed c and Delta for all real-mesh S-prime law and all Schwartz mixed moments, nonzero non-Gaussian limit",
+    "complete scalar OS including clustering, smooth separated kernels, normalized S2 and every finite-admissible Mobius map"
+  ]
+}
