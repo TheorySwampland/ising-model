@@ -8,7 +8,29 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
-### Current continuation: batch 90
+### Current continuation: batch 91
+
+**Publication state:** The complete proofs and reviews are accepted. Actual publication and whole changed-body readback are recorded only after those operations, in the separate batch91 receipt.
+
+**Original target: OPEN. Unit remains Ising 3.3.2.** Formation began at actual main **3f4424e14234e47fa5fc8c49252d5959a7e515cd**, after real own89. Before publication the actual later main **f477889e237eb88fff6a5b3a64a7beedbb36f338** was read, including real own90 VCB and its complete review. Its **1,083 own leaves** form the later protection baseline. The current manuscripts retain their original prospective batch90 formation labels and frozen bytes; publication91 is a later adoption. Further actual main changes must be inspected before writing.
+
+The [research report](output/batch91-report.md), [resumption and late-source intake](input/batch91-resumption.md), [original all-unit formation intake](input/batch91-formation-intake.md), and [exact source/review index](input/batch91-source-index.json) distinguish the following results and their remaining hypotheses.
+
+| Subject | New paid result | Remaining original-model estimate |
+| --- | --- | --- |
+| [BFA](work/bounded-source-response-future-alternative.md) / [complete review](work/review-bounded-source-response-future-alternative.md) | Dividing the actual ON/FE future expansion by (1+Q) gives absolute variation at most two per selected prefix and a combined terminal error at most (B_pell_R^{1-1/p}), without the old cap multiplier. On the unchanged H/IP-H collapse and positive crossing family, an actual complete-history event has probability at least ([c_*/(2B_p)]^{p/(p-1)}), (c_*=n_0-log(1+n_0)>0). | BFA33's same-law source-sensitive upper mean remains unproved. The family, initial moment and positive crossing premise are retained; no specific STA cycle occupation or per-query discrepancy floor is asserted. |
+| [MCF](work/critical-radial-magnetic-coupling-flow.md) / [complete review](work/review-critical-radial-magnetic-coupling-flow.md) | A finite GHS coupling-flow barrier pays added interactions through the actual reference magnetization. The actual radial/original bounded response transfers when (t_R/(C_R/W_R)	oinfty), with thermodynamic limits first and original Gaussian normalization. | A fixed-amplitude original or equivalent radial margin below one. The unconditional lower comparison makes reverse boundedness transfer noncircular; it does not establish the margin. |
+| [TCP](work/two-channel-parity-conditioning.md) / [complete review](work/review-two-channel-parity-conditioning.md) | At fixed critical coupling, a genuine induced two-row cycle has conditional successful parity given two middle channels tending to zero; coefficient one in the old failure bound is sharp. | The unconditional full-box root-mass cost sector is neither proved nor refuted: in the example unconditional success tends to one and the conditioning event becomes rare. |
+
+All three complete nonauthor reviews are PASS, with zero required corrections; each author read and accepted the corresponding full review. Root read all six complete bodies and adds no independent vote. Canonical main/review files are byte-identical copies of the frozen originals; candidate-stage and formation90 statements remain historical.
+
+Later [VCB](work/vacuum-set-connection-completion-bound.md) retains its proved actual density bound (e^{-L_T(K)}ge q_T(K)), with (Q_{R,cR}ge q_0>0) still open. Its single-connection comparison is not ordered-support or multichannel monotonicity. Later P45 CE's complete main/review were read: its auxiliary event probability (chi=Q/R) differs from (f=Q/(1+Q)) in actual completed mean by at most (ell_R[1+log(3/ell_R)]), with zero at (ell_R=0). This is a paid comparison error; the CE event mean and BFA33's sufficient future upper estimate are both unpaid, and are not asserted equivalent to each other. The P334 batch38 report's linear routing and prospective mismatch-graph variance budget are report-level context, with their separate laws retained.
+
+The next query proof must control (mathcal H_{E_R}[ar T^++(ar A^{
+m sh}-ar B^{
+m src})_+]) in the original answered completion, or the correctly weighted CE event mean. Boundary and magnetic routes retain their exact (Q)-positivity and fixed-amplitude conditions. The fixed pure power, full-real-mesh non-Gaussian field, complete OS/clustering and Möbius/SCT hierarchy remain OPEN. The already paid Schwartz mixed-moment implication stays conditional on the required field-law limit.
+
+### Previous continuation: batch 90
 
 Publication completed: research commit **ccb6a77cd94dba5393e76b87ba249555248974ea**, tree **145e486e404123ed0969b3d648c9522bffaeada0**. All **11 changed files /1858531 bytes** matched in complete actual-commit readback at **2026-10-09 10:35:54 UTC**. The full tree audit found **1082 own files** and preserved all 2 intervening peer commit(s)' 84 changed paths. See the [publication receipt](output/batch90-publication.json). This subsequent two-file handoff is verified separately after writing.
 

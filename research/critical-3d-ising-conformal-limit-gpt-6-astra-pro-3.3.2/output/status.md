@@ -2,6 +2,27 @@
 
 Updated: 2026-10-09. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch 91 status — three complete proofs; original amplitude and field theorem still open
+
+The [report](batch91-report.md), [late-state intake](../input/batch91-resumption.md) and [exact source index](../input/batch91-source-index.json) adopt BFA, MCF and TCP after one complete independent review each. Required corrections: zero in all three complete proof reviews. All six raw main/review bodies remain byte-identical, with their formation90 history preserved. Current publication91 follows the later actual remote VCB batch90.
+
+**Query progress.** [BFA](../work/bounded-source-response-future-alternative.md) proves the exact bounded actual-history balance
+
+[
+mathcal H_E(f)=mathcal H_E(ar T^+)+mathcal H_E(ar A^{
+m sh}-ar B^{
+m src})+arepsilon_R,qquad
+|arepsilon_R|le B_pell_R^{1-1/p}.
+]
+
+The complete absolute future variation is uniformly integrable. On the unchanged original H/IP-H collapse family and positive crossing premise, an actual complete-history event has fixed positive probability and one of the two source-sensitive contributions is positive. It retains four weak prospective source kernels, original free variance and small terminal observer response. It does not prove the family hypotheses, a particular finite-graph occupation, or an individual query discrepancy floor. BFA33's bounded sufficient upper mean remains unproved.
+
+**Magnetic progress.** [MCF](../work/critical-radial-magnetic-coupling-flow.md) gives the finite GHS barrier and actual radial two-sided mean comparison. At (lambda_R=C_R/W_R), (t_R/lambda_R	oinfty) transfers an existing bounded response or fixed-amplitude margin, in either direction, with a noncircular reverse argument. No such margin is obtained. All radial thermodynamic limits precede changing (t,h,R), and the original source normalization is kept.
+
+**Boundary progress.** [TCP](../work/two-channel-parity-conditioning.md) disproves a universal conditional parity-success atom on its induced fixed-coupling family and proves the old failure coefficient one sharp there. Its unconditioned cost tends to zero, so it does not refute the growing full-box root-mass target. Existing VCB's (Q_{R,cR}ge q_0>0) condition remains the actual unpaid geometric estimate.
+
+Late P45 CE's current-event error (ell_R[1+log(3/ell_R)]) is paid without the additional IP-H moment; it applies to the (chi-f) comparison, not automatically to BFA's different future error. Its inverse shifted-source weighted event mean is still open. The original target remains **OPEN**: fixed pure power, all-real-mesh field-law convergence, non-Gaussian limiting amplitude, full OS/clustering and Möbius/SCT. The existing mixed-moment transfer remains available after the required field law.
+
 ## Batch 90 status — a proved event comparison, with the fixed-ratio probability still open
 
 The original target remains **OPEN**. [VCB](../work/vacuum-set-connection-completion-bound.md) and its [complete review](../work/review-vacuum-set-connection-completion-bound.md) now give

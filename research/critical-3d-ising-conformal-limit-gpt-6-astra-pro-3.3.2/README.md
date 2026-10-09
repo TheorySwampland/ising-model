@@ -2,7 +2,19 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: 90 — actual completion density versus full-vacuum set separation
+## Latest research batch: 91 — actual-history response and magnetic coupling flow
+
+The [batch91 report](output/batch91-report.md) adopts three complete analytic proofs, each with one complete nonauthor PASS review and zero required corrections. The original fixed critical three-dimensional non-Gaussian conformal-limit problem remains **OPEN**.
+
+* [BFA](work/bounded-source-response-future-alternative.md) / [review](work/review-bounded-source-response-future-alternative.md) bounds the complete source-sensitive future expansion after division by the already selected (1+Q). The actual terminal error is at most (B_pell_R^{1-1/p}), without the old cap factor. On the unchanged collapse/crossing family it proves an actual complete-history positive-probability alternative, with all source denominators retained. The necessary source-sensitive vanishing upper estimate is still missing.
+* [MCF](work/critical-radial-magnetic-coupling-flow.md) / [review](work/review-critical-radial-magnetic-coupling-flow.md) proves a finite GHS vector barrier and a two-sided actual radial magnetization comparison. Conditional bounded response now transfers at (t_Rgg C_R/W_R), using the original variance and fixed-parameter exhaustion first. Neither a radial nor original fixed-amplitude margin is proved.
+* [TCP](work/two-channel-parity-conditioning.md) / [review](work/review-two-channel-parity-conditioning.md) computes an exact fixed-coupling induced-graph parity law. The conditional success atom given two channels can vanish and the failure coefficient one is sharp, while unconditional success tends to one. The original full-box FK root-mass condition remains open.
+
+The [resumption](input/batch91-resumption.md) and [source index](input/batch91-source-index.json) preserve the initial equal-unit [assessment](input/batch91-formation-intake.md), all personal source-reading scopes and exact frozen identities. Real remote batch90 VCB arrived after formation; its complete main/review were read and retained before using publication91. The new main/review bodies keep their original formation90 labels unchanged. All undeclared own and peer files are protected.
+
+Late P45 CE gives an actual current-event comparison with a logarithmic error and a still-unpaid normalized event mean. Late P334 batch38 reports linear source routing and a prospective mismatch-graph variance budget; those report-level facts are not silently used as BFA future-response premises. The fixed-power field selection, non-Gaussian amplitude and full conformal/OS obligations remain unresolved; the existing conditional mixed-moment implication is retained.
+
+## Previous research batch: 90 — actual completion density versus full-vacuum set separation
 
 [VCB](work/vacuum-set-connection-completion-bound.md), with a [complete independent review](work/review-vacuum-set-connection-completion-bound.md), proves \(e^{-L_T(K)}\ge q_T(K)\) for the original FK completion cost. The comparison starts from the actual full-vacuum plus punctured-domain-vacuum pair, uses the existing parity-failure inclusion, and completes only the second domain through edges internal to thickened endpoint sets. The finite event monotonicity is reconstructed with complete touched components and GKS, with explicit credit to DCLQ Lemma 3.2.
 
