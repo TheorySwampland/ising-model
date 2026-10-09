@@ -138,13 +138,13 @@ Current obligations, source qualifications, claim dependencies and route decisio
 
 Fixed local data and fixed finite deletions; exact posted Panis theorem scope with independently checked root finite-box correction; no growing rate or unknown-coefficient identification.
 
-[Proof](../work/fixed-local-odd-source-ratios.md) | [Source record](../input/sources/fixed-local-odd-source-ratios.json). written derivation prepared for publication; complete fresh independent nonauthor PASS on LM180/ledger227, with current posted-version and C_M primary qualification. Historical author pending wording retained. No mathematical program or O1–O5 closure.
+[Proof](../work/fixed-local-odd-source-ratios.md) | [Source record](../input/sources/fixed-local-odd-source-ratios.json). published written derivation; complete fresh independent nonauthor PASS on LM180/ledger227, with current posted-version and C_M primary qualification. Historical author pending wording retained. No mathematical program or O1–O5 closure. Content 108d3385d76dc0d59ef731bce770c96f4045f1fd was published with expected-head force:false; all14 changed files have exact immutable text/blob readbacks and full parent-child tree SHA/type/mode scope verification. The containing receipt is separately observed.
 
 ### Finite deletion fourth defect and an actual second-query payment
 
 Ordinary U4 finite-deletion domination plus original distant k=1 subclass o1 on unchanged H/IP-H collapse; genuine alternative exposed prefix retains an exact unpaid multisource determinant.
 
-[Proof](../work/ns-second-query-source-disagreement.md) | [Source record](../input/sources/ns-second-query-source-disagreement.json). written derivation prepared for publication; complete fresh independent nonauthor PASS on SQ257/ledger219, no mathematical revision. Positive exposure is not positive mismatch; no all-fixed-horizon or O1–O5 closure.
+[Proof](../work/ns-second-query-source-disagreement.md) | [Source record](../input/sources/ns-second-query-source-disagreement.json). published written derivation; complete fresh independent nonauthor PASS on SQ257/ledger219, no mathematical revision. Positive exposure is not positive mismatch; no all-fixed-horizon or O1–O5 closure. Content 108d3385d76dc0d59ef731bce770c96f4045f1fd was published with expected-head force:false; all14 changed files have exact immutable text/blob readbacks and full parent-child tree SHA/type/mode scope verification. The containing receipt is separately observed.
 
 ### Initial original source-disagreement payment and a noninitial weak-source hit
 
