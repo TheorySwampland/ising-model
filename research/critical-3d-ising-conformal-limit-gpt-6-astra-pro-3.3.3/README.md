@@ -8,6 +8,14 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## MI 接续：原有限源相遇与 IIC 比较费用
+
+[MI 主稿](work/finite-source-meeting-and-iic-window-boundaries.md)/[完整全审](work/review-finite-source-meeting-and-iic-window-boundaries.md)保留 ordinary pair、原 π² 的物理两流与增广四流、带全部标记的 IIC 参考、NS 与 proper Q 的实际区别。固定有限根位移下增广相遇 liminf≥1/4，但该区域原先验质量 O(R^-3)；指定次线性窗口的内部见证质量消失，宏观窗口法则又有 TV 分离。物理 δ≥1/4−Ω−E−Γ 只给出三项误差尚未支付的充分接口。
+
+Transport 唯一新作者，root 问题协调/0proof；Foundation 先冻32件独立旧准备再完整重建171LF/MI1–17/11请求，130LF全审 PASS/必改0。Root 新完整接收主稿、全审与[增广限定检查点](input/finite-source-meeting/augmented-payment-checkpoint/research-checkpoint.md)共382LF，0新票。检查点的 s≤δ、两向捕获≤2δ 与原 pair 探针界均为 SCC/SAT/CT 旧推论，不支付 Ω/E/Γ。97原生文件原串全验不改；数学程序与 received helper 0，各祖先作者/审者身份不增旧票。
+
+[报告](output/continuation-finite-source-meeting-2026-10-09.md)、[审计](input/finite-source-meeting-source-audit.md)、[清单](input/finite-source-meeting-source-manifest.json)、[原件](input/finite-source-meeting/README.md)、[上一 PP 实际回执](input/finite-source-meeting/parallel-path-six-spin-publication-receipt.json)。固定纯幂全实网格、非 Gaussian、唯一极限及完整共形协变仍 OPEN；并发原件逐路径保留，旧后台全停未知。
+
 ## PP 接续：真实有限图精度与六自旋边界
 
 [PP主稿](work/parallel-path-ising-and-six-spin-sign-boundary.md)/[完整全审](work/review-parallel-path-ising-and-six-spin-sign-boundary.md)证明指定零场两体并行路径图的精度非对角元非正，并由Schur补保其边缘。两目标无直接边的六总顶点一般情形归约到真实三次剩余Gram交叉型，符号仍未付；正三次系数本身不构成反例。作者一次精确枚举十个预定模型/640配置/150条目，未得正条目，没有扩大样本或重跑。
