@@ -191,4 +191,12 @@ P50 的 SIE 选尺度初始 overlap 与 peer334 B43 报告继续按实际读取�
 
 结构检查已通过：1,435 个 canonical 文件、146 条当前记录、291 个 claims、67 个 sources；1008 个当前依赖路径、1003 个 blob pins、3,447 个 Markdown 本地链接、13 个负控制，以及 10 组／46 个恢复成员均通过。它只核声明结构、来源绑定和字节，不认证数学证明或依赖声明完整性。
 
-P51_PUBLICATION_PENDING：尚未写入本批 content 提交。发布时使用当时最新 main 的完整父树，确认本 unit 未被并发改变，再以 expected-head、force=false 提交。content 提交后逐件核对全部变动文件的完整 UTF8 正文与 Git blob，并检查整棵父子树的 SHA/type/mode、零目录外变动、零删除与本 unit 零差异打包；回执只记录已经发生并核验的事实。
+### 已发生的内容提交与完整回读
+
+内容提交 [b4f213f7167015cd4c1fa2ab9bbfd185f052b34a](https://github.com/ACACIA0047/ising-model/commit/b4f213f7167015cd4c1fa2ab9bbfd185f052b34a) 已于 2026-10-09T14:31:18Z 使用实际 parent 09b72d80afc5896c0cdaf5c8d82509468373d1f0、expected-head 与 force:false 一次成功更新远端 main；tree 为 895f8cb6706fe089ba42136ac3ca87518e5678a8。随后于 2026-10-09 14:32:37 UTC 完成不可变回读。
+
+14 个改变文件的全部 UTF8 正文与 blob 均精确匹配；其中 9 个新增，零删除、零目录外叶变化。完整父子树 15,430→15,439 项的 SHA／type／mode 逐项核对，差异精确限于本 unit 的预期文件及7个必要祖先 tree。内容 parent 保留 P50 回执以来其他 unit 的 378 项叶变化。新 own subtree 为 9568e1f4d5df0591a7d0a82210cdddab978d5032，1,435 个 canonical 文件相对该提交再打包为零差异。
+
+四件冻结作者目标与最终非作者审稿／账本均按原字节保留。历史 pending、读取范围和来源归属不改写。采用仅限本批53组新独审核定的 FPC 留色点命中子费用、PRJ 物理共同子测度与单次普通预算 L1 比较。零留色核、完整逆评分、投影超额和 nonattachment 仍未付清；P52 后续工作没有自动采用。
+
+当前回执只记录上述已经发生的内容发布和核验，自身承载提交与回读在实际发生后另记，不预填未来 hash。见[机器回执](ns-path-retention-and-projected-attachment-2026-10-09.json)。原始 O1–O5 全部开放。

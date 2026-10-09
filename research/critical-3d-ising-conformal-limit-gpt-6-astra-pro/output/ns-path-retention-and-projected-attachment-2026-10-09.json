@@ -1,7 +1,7 @@
 {
   "unit": "Ising 3.3.1",
   "batch": "P51",
-  "status": "reviewed_content_prepared_not_yet_published",
+  "status": "published_content_all_changed_files_verified",
   "baseline": "b883edded72866a889c6f40cf63433a7aad4c704",
   "baseline_tree": "cc37b1491d36c986501890c0989f8b8a84fa5482",
   "preintegration_remote_check": {
@@ -148,8 +148,234 @@
       "members": 46
     }
   },
-  "publication": null,
-  "readbacks": null,
+  "publication": {
+    "unit": "Ising 3.3.1",
+    "batch": "P51",
+    "commit": "b4f213f7167015cd4c1fa2ab9bbfd185f052b34a",
+    "commit_time_utc": "2026-10-09T14:31:18Z",
+    "parent": "09b72d80afc5896c0cdaf5c8d82509468373d1f0",
+    "tree": "895f8cb6706fe089ba42136ac3ca87518e5678a8",
+    "own_tree": "9568e1f4d5df0591a7d0a82210cdddab978d5032",
+    "previous_own_receipt": "b883edded72866a889c6f40cf63433a7aad4c704",
+    "expected_head_update_success": true,
+    "force": false,
+    "changed_files": 14,
+    "new_files": 9,
+    "canonical_files": 1435,
+    "verified_at_utc": "2026-10-09 14:32:37 UTC",
+    "preserved_peer_changes_since_previous_receipt": 378,
+    "scope": {
+      "parent_entries": 15430,
+      "child_entries": 15439,
+      "all_parent_child_entries_checked": true,
+      "sha_type_mode_checked": true,
+      "changed_leaf_paths": [
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/CATALOG.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/ENTRY.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/research-plan.json",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/status.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/README.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/p51-proof-review.json",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/ns-first-source-path-colour-retention.json",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/ns-original-first-current-projected-attachment.json",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/p51-path-retention-and-projected-attachment.json",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-path-retention-and-projected-attachment-2026-10-09.json",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-path-retention-and-projected-attachment-2026-10-09.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-first-source-path-colour-retention.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-original-first-current-projected-attachment.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p51-path-retention-and-projected-attachment.md"
+      ],
+      "changed_tree_paths": [
+        "research",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work"
+      ],
+      "outside_own_leaves": 0,
+      "deletions": 0,
+      "only_expected_leaf_changes_and_necessary_ancestor_trees": true
+    },
+    "own_zero_repack": {
+      "file": "p51-post-content-zero.json",
+      "files": 0,
+      "new": 0
+    },
+    "refresh_history": [],
+    "semantic_boundary": "Exact FPC/PRJ four-target53-group independently reviewed local scopes only. Whole bytes and scope verification are not mathematical proof. O1-O5 all open."
+  },
+  "readbacks": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/CATALOG.md",
+      "expected_blob": "1b71a8aae0c014e047abf76fbe27154cc91c37a9",
+      "returned_blob": "1b71a8aae0c014e047abf76fbe27154cc91c37a9",
+      "expected_bytes": 140282,
+      "expected_sha256": "76eec8a81a3c0c45122e71883066e4ad47831aff98f93e0ba42be16157244095",
+      "whole_body_utf8_exact": true,
+      "blob_exact": true,
+      "method": "immutable whole fetch_file",
+      "exact_content": true,
+      "exact_blob": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/ENTRY.md",
+      "expected_blob": "8c88a1808b15e811f107bb63d505c73f8e325b16",
+      "returned_blob": "8c88a1808b15e811f107bb63d505c73f8e325b16",
+      "expected_bytes": 64774,
+      "expected_sha256": "addba95794da80f752e34d583f0e1ab156bbd4c509c0278992bf0b4f1d34e716",
+      "whole_body_utf8_exact": true,
+      "blob_exact": true,
+      "method": "immutable whole fetch_file",
+      "exact_content": true,
+      "exact_blob": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/README.md",
+      "expected_blob": "0b58c749a45e83548d4c0bfa9f5d01eb1ac5bcc1",
+      "returned_blob": "0b58c749a45e83548d4c0bfa9f5d01eb1ac5bcc1",
+      "expected_bytes": 3350,
+      "expected_sha256": "02d082f5f3200efdbb25eb1678edf3a288bf5572fae5a1847440b40d5f3e2ec0",
+      "whole_body_utf8_exact": true,
+      "blob_exact": true,
+      "method": "immutable whole fetch_file",
+      "exact_content": true,
+      "exact_blob": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/p51-proof-review.json",
+      "expected_blob": "31ce2158f7a03b5ab3121d645128aad46b624987",
+      "returned_blob": "31ce2158f7a03b5ab3121d645128aad46b624987",
+      "expected_bytes": 85596,
+      "expected_sha256": "4636a8fbad17ec23975f89948bdae21c238f3ff7db2e469f3bf0e9fb753e7fdd",
+      "whole_body_utf8_exact": true,
+      "blob_exact": true,
+      "method": "immutable whole fetch_file",
+      "exact_content": true,
+      "exact_blob": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/research-plan.json",
+      "expected_blob": "a36f6814589ee9f1675ca31ce30cbc96d158c0bb",
+      "returned_blob": "a36f6814589ee9f1675ca31ce30cbc96d158c0bb",
+      "expected_bytes": 506668,
+      "expected_sha256": "7c6e266aa9d24cfa175eb43c338d8efce957ae6b68658f1a80d11105dd8325e9",
+      "whole_body_utf8_exact": true,
+      "blob_exact": true,
+      "method": "immutable whole fetch_file",
+      "exact_content": true,
+      "exact_blob": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/ns-first-source-path-colour-retention.json",
+      "expected_blob": "f3b03debc97b70f3cd9b78d11e3cb7cc1a6806fc",
+      "returned_blob": "f3b03debc97b70f3cd9b78d11e3cb7cc1a6806fc",
+      "expected_bytes": 58408,
+      "expected_sha256": "76b7f818f34e1c9fddeeeeaeaa767a057883f8266cdb1327c0fe130a85ba3589",
+      "whole_body_utf8_exact": true,
+      "blob_exact": true,
+      "method": "immutable whole fetch_file",
+      "exact_content": true,
+      "exact_blob": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/ns-original-first-current-projected-attachment.json",
+      "expected_blob": "ff5781a0a2842ac08de3090ad5dad5156260e0fa",
+      "returned_blob": "ff5781a0a2842ac08de3090ad5dad5156260e0fa",
+      "expected_bytes": 54762,
+      "expected_sha256": "b54210e0be006a1ae1860dd18d0334efbfd18d0d155aaf153d00206e61706525",
+      "whole_body_utf8_exact": true,
+      "blob_exact": true,
+      "method": "immutable whole fetch_file",
+      "exact_content": true,
+      "exact_blob": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/p51-path-retention-and-projected-attachment.json",
+      "expected_blob": "33e51af686a90458b66da59a5c559d5ef15446ee",
+      "returned_blob": "33e51af686a90458b66da59a5c559d5ef15446ee",
+      "expected_bytes": 194408,
+      "expected_sha256": "91bc238d53f63679a15cea445c7677eb1129c7fdba12f0bbd69807d24954e3dd",
+      "whole_body_utf8_exact": true,
+      "blob_exact": true,
+      "method": "immutable whole fetch_file",
+      "exact_content": true,
+      "exact_blob": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-path-retention-and-projected-attachment-2026-10-09.json",
+      "expected_blob": "ea77d8b4ca2ba71c908918146bcd5e111670d1c2",
+      "returned_blob": "ea77d8b4ca2ba71c908918146bcd5e111670d1c2",
+      "expected_bytes": 9327,
+      "expected_sha256": "43c62101662236a6591f07e1b332d8e3475c47988ebc4636011fc43a6cd8c7e3",
+      "whole_body_utf8_exact": true,
+      "blob_exact": true,
+      "method": "immutable whole fetch_file",
+      "exact_content": true,
+      "exact_blob": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-path-retention-and-projected-attachment-2026-10-09.md",
+      "expected_blob": "db50180eadca589b24011cdefcd3f3d1be81682f",
+      "returned_blob": "db50180eadca589b24011cdefcd3f3d1be81682f",
+      "expected_bytes": 12896,
+      "expected_sha256": "4a21fe1d310585842862241e2301a5f7236963390ae997d74e19bf4523496b71",
+      "whole_body_utf8_exact": true,
+      "blob_exact": true,
+      "method": "immutable whole fetch_file",
+      "exact_content": true,
+      "exact_blob": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/status.md",
+      "expected_blob": "6c0b68f7d222943a92bc9fc3d8b765cd3c82c4a1",
+      "returned_blob": "6c0b68f7d222943a92bc9fc3d8b765cd3c82c4a1",
+      "expected_bytes": 157162,
+      "expected_sha256": "7a0e7c735250239d0edb40e3069545f0e62743f4730948a64178e5b8ab2f8fcf",
+      "whole_body_utf8_exact": true,
+      "blob_exact": true,
+      "method": "immutable whole fetch_file",
+      "exact_content": true,
+      "exact_blob": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-first-source-path-colour-retention.md",
+      "expected_blob": "d16a943dd1635362e1e7177829627fd30b10fa9b",
+      "returned_blob": "d16a943dd1635362e1e7177829627fd30b10fa9b",
+      "expected_bytes": 33679,
+      "expected_sha256": "bc381dbd3fa42addd84a305a2c5bbbacea33fb25be682badcf0ae3f8e40e0240",
+      "whole_body_utf8_exact": true,
+      "blob_exact": true,
+      "method": "immutable whole fetch_file",
+      "exact_content": true,
+      "exact_blob": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-original-first-current-projected-attachment.md",
+      "expected_blob": "9427411c9211771026d3b8f34aa7d31183aa92af",
+      "returned_blob": "9427411c9211771026d3b8f34aa7d31183aa92af",
+      "expected_bytes": 31701,
+      "expected_sha256": "1bbc080cc404ea6de12a7988307e4540d6f65143d64bfb3f782af89e2a1c0800",
+      "whole_body_utf8_exact": true,
+      "blob_exact": true,
+      "method": "immutable whole fetch_file",
+      "exact_content": true,
+      "exact_blob": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p51-path-retention-and-projected-attachment.md",
+      "expected_blob": "df4fbe3204139f8665a91136c084cca20a692bd6",
+      "returned_blob": "df4fbe3204139f8665a91136c084cca20a692bd6",
+      "expected_bytes": 34944,
+      "expected_sha256": "c624bd949cc27360eca148f8b3ad31a3bbe2d3e3991cb7e51d873a621bfd87e2",
+      "whole_body_utf8_exact": true,
+      "blob_exact": true,
+      "method": "immutable whole fetch_file",
+      "exact_content": true,
+      "exact_blob": true
+    }
+  ],
   "validation_note": "Declared metadata, links, source pins and exact recovery bytes only; not analytic-proof or dependency-completeness certification.",
   "frozen_byte_preservation": "All four exact FPC/PRJ targets and final nonauthor review/ledger preserved; historical pending text not rewritten.",
   "root_report_assembly_readback": {
@@ -164,5 +390,6 @@
       ]
     ],
     "scope": "Root complete final194-LF report read. Subsequent structural/publication-only replacements are read separately."
-  }
+  },
+  "receipt_scope": "Only completed P51 content publication and its complete immutable UTF8/blob/full parent-child tree checks. This containing receipt commit and own readback are recorded only after they occur."
 }
