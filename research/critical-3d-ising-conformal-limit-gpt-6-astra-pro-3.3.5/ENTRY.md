@@ -56,7 +56,19 @@
 
 如实报告当前证据支持的最强结果及其关键依据。问题尚未解决时，交代可靠进展、核心障碍和最值得继续的方向；对仍有希望的路线，说明已有证据和尚待验证的环节。
 
-## 当前接续记录：第三十批，2026-10-09
+## 当前接续记录：第三十一批，2026-10-09
+
+**原题仍 OPEN。** 本批采用 [欧氏复管 ET](work/euclidean-tube-source-bounds.md)／[完整独审](work/review-euclidean-tube-source-bounds.md) 与 [原根对 RP](work/root-pair-posterior-budget.md)／[完整独审](work/review-root-pair-posterior-budget.md)。见 [第31批报告](output/batch-31.md)、[报告独审](work/review-batch-31.md)、[来源](input/batch31-source.json)及[绑定审计](input/batch31-source-binding-audit.json)。自然批号31对应开发缓存34/35，冻结正文与历史角色不改。
+
+ET 给出有限模型 \(\rho\|\operatorname{Im}\theta\|_2^2<2\) 无零点管、内管上的算子和源方向 cumulant 界；不主张普遍包含旧 \(\ell^1\) 条带。实际输出参数始终为实数，位移成本不是管外概率。方向范数与 HS 平方、粗标量与原初始能量之间仍有已明确的支付缺口。
+
+RP 保留原 \(Q_k\) 期望在平方内，以零场 Gram 权重定义精确初始概率 \(\Pi_0\)，把实际 \(\mathcal Q_4/J\) 写成一个输出密度下的根对积分。逐根质量矩与实际 \(R_C^2\)-加权 score 抵消已付；联合 \(p_C^2p_D^2/p^3\)、后验 Hessian 收缩和初始 \(g_k^{-1}\) 仍未付。星图只否定指定的逐根 Jensen 损失支付，不否定原三维总预算。
+
+同行 NC/NQ/SWQ 的同一原实验、SQ 条件分支、近完整窗口和受支持有符号源接口均按固定来源采用为比较。没有反转预算估计方向，没有未经第四矩支付替换随机预测器平方，也不把强弱观测反向密度当作删图联合密度。
+
+第30批已在 554c225a37d738fe91c235387fdd20f64f05e7fe 实际非强制发布并完成13份原文读回；本批来源保留真实收据。旧后台终止、旧未发布工作恢复仍 UNKNOWN。完整目录核对不增加所有当前 unit 的全文阅读声明；其他 unit 只读、地位平等。
+
+## 历史接续记录：第三十批，2026-10-09
 
 [第 30 批报告](output/batch-30.md)接续已发布的第 29 批，unit 仍为 Ising 3.3.5。[SL](work/original-repeated-slice-response.md)保留原完整 Gaussian 重复指标切片，证明 \(J_R\ge2/[3\,5^{3/2}\min(\lambda_R^2,W_R)]\)，将已付的相对三阶响应与可观测预测推进到 \(t_R\min(\lambda_R^2,W_R)\to0\)，特别是 \(t_RR^3\to0\)。[CS](work/complex-strip-posterior-budget.md)给任意有限铁磁图实际后验预算，常数 \((441/4)n^2\)，适配时有 \([1+(283/2)n^2\sqrt{u+u^2}]^2\) 的小强度界。完整独审分别见 [SL review](work/review-original-repeated-slice-response.md)、[CS review](work/review-complex-strip-posterior-budget.md)。
 

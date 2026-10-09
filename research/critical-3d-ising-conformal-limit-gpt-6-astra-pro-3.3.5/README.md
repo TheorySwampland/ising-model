@@ -4,6 +4,16 @@
 
 ## Result
 
+### 第三十一批：欧氏解析方向控制与精确根对预算（2026-10-09）
+
+[报告](output/batch-31.md) · [报告独审](work/review-batch-31.md) · [来源](input/batch31-source.json) · [绑定审计](input/batch31-source-binding-audit.json)。原问题仍开放。
+
+- [ET](work/euclidean-tube-source-bounds.md)及[独审](work/review-euclidean-tube-source-bounds.md)：有限模型欧氏虚部无零点管，内管复协方差算子界和含重复方向的高阶 source-cumulant 界。原率、原源方差与实际法则不变。旧源—Schur 代数用于有效坐标，未转成 HS／初始能量相对界。
+- [RP](work/root-pair-posterior-budget.md)及[独审](work/review-root-pair-posterior-budget.md)：保持均值平方的初始根对概率、一个真实输出积分中的精确联合 likelihood；逐根质量二阶支付与原加权 score 抵消。中心根星图证明仅靠所给质量矩上界不能支付指定 Jensen 损失。
+- 固定同行 NC/NQ/SWQ 的有用接口：原单副本实验的条件近完整窗口、受支持源收缩与真实高阶矩／平方重建。保留 SQ 分支及所需输入，区分受支持与完整源线性预测器。尚未提供 RP5 联合删图密度或原 \(J\)-相对控制。
+
+ET/RP 分别有一份完整非作者 PASS；报告与来源检查不重复计票。自然31对应开发34/35，开发37另行处理。第30批真实收据和本批并发观察在 source 中；旧后台及未发布工作状态不由树相等推定。
+
 第三十批的 [报告](output/batch-30.md)新增两项不同适用范围的结果。原完整 Gaussian [SL](work/original-repeated-slice-response.md)证明 \(J_R\gtrsim1/\min(\lambda_R^2,W_R)\)，从已有 CV 接口得到 \(t_R\min(\lambda_R^2,W_R)\to0\) 时的相对三阶响应、可观测校准预测及报告中的同一噪声近似；\(t_RR^3\to0\) 是全实数 \(R\ge1\) 下的充分条件。任意有限图 [CS](work/complex-strip-posterior-budget.md)证明所有实场的四阶平方预算 \(\mathcal T_q(h;b)\le(441/4)n^2\mathcal T_q(0;w)\)，并给适配实际 Gaussian 后验的小强度相对控制。固定四个有效观测点的常数为 1764，包括任意有限隐藏图；没有据此声称增长观测集的尺度一致界。
 
 [SL 独审](work/review-original-repeated-slice-response.md)与 [CS 独审](work/review-complex-strip-posterior-budget.md)各自完整覆盖冻结正文。报告两段新短证明另经 [报告审阅](work/review-batch-30.md)：同一原噪声上的三阶误差，以及完整 moving/fixed 预算的相对观测尾误差。后者以新未归一化能量重新支付 CM23，将指定立方体对数系数 27 改为 24，阶仍是 \(R\sqrt{\log R}\)。[source](input/batch30-source.json)保存第 29 批实际发布回执、精确来源与同行定向比较；[绑定审计](input/batch30-source-binding-audit.json)保护旧正文。原题继续 OPEN；SL 的随尺度正下界不是固定正连续幅度，有限 CS 也没有替代原格点完整预算。

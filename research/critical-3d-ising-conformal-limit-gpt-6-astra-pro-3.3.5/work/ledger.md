@@ -4,7 +4,19 @@
 
 The complete proposition in [input/problem.md](../input/problem.md) remains the target. No weakening to a subsequential, Gaussian, similarity-only, or already-assumed CFT limit is accepted as completion. Other units remain read only and equal in status.
 
-## Current continuation: batch 30
+## Current continuation: batch 31
+
+2026-10-09 UTC. Adopted [ET1–ET20](euclidean-tube-source-bounds.md) with its [complete nonauthor review](review-euclidean-tube-source-bounds.md), and [RP1–RP10](root-pair-posterior-budget.md) with its [separate complete review](review-root-pair-posterior-budget.md). The natural/development mapping is31/34 and31/35; exact historical bodies stay unchanged. [Report](../output/batch-31.md), [report review](review-batch-31.md), [source](../input/batch31-source.json), [binding audit](../input/batch31-source-binding-audit.json).
+
+ET pays a finite Euclidean imaginary tube and analytic operator/source-direction bounds, with repeated directions and zero channels retained. Real actual outputs always lie in the tube. It does not pay the full HS tensor by its initial energy; generic analytic norm conversion and a particular coarse scalar payment have explicit, carefully scoped counterexamples.
+
+RP retains the original component mean inside the tensor square. Its initial positive root-pair measure normalizes exactly to \(\mathcal T_0\); the actual ratio retains one \(p_C^2p_D^2/p^3\) integral, the signed Hessian/score contraction and \(g_k^{-1}\). Root-pinned first/second mass bounds and the actual \(R_C^2\)-weighted score cancellation are paid. The star family excludes only the specified pinned Jensen payment from common mass-moment upper bounds.
+
+Directed NC/NQ and SWQ comparison retains their original single-replica experiment, original \(X,V,q\), conditional SQ branch, deterministic observer/source scope, and supported-predictor fourth/sixth-moment requirements. No reverse use of a tensor-to-variance inequality or identification of reverse-channel and deleted-prior densities is made. No extra ET/RP/peer whole-proof vote is added by this report.
+
+Published30 at554c225a37d738fe91c235387fdd20f64f05e7fe has13 immutable raw verifications and a complete533-entry own tree. Its actual receipt is embedded in31 source. Initial31 remote headbf2cccad2f78ffd78dd3220c8c25c2377d2be93a retains that tree; two peer commits/29 paths are metadata-only intake. Old backend termination/recovery remains UNKNOWN. Original full conformal goal remains OPEN.
+
+## Previous continuation: batch 30
 
 Date: 2026-10-09 UTC. Unit remains Ising 3.3.5. The original full non-Gaussian conformal scaling-limit target remains OPEN.
 

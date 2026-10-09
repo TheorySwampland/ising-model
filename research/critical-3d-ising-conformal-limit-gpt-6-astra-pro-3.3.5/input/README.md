@@ -1,5 +1,15 @@
 # Input
 
+## 第三十一批来源与采用边界（2026-10-09）
+
+[batch31-source.json](batch31-source.json)固定 ET34、RP35 的作者／完整独审记录，NC/NQ36 与 SWQ38 的定向比较、真实 LF 范围和不可变路径身份，以及第30批实际成功收据。[绑定审计](batch31-source-binding-audit.json)与[报告独审](../work/review-batch-31.md)按无环次序绑定来源及十份正文／导航对象。源记录不含自己的 hash，不从候选树推测已发布。
+
+冻结正文按原字节采用。ET 的旧 SL 指 spectral-component-mass-law；RP 独审所含 scratch source 相对链接在本 source 的精确记录中映射。dev36 source 的 “two polarized payments” 只按其实际 RP1–RP7 读取范围解释，不能加算 RP8。
+
+NC/NQ 的两对主稿／指定审稿共713LF由 scale_review24 全读；root 全读其比较、source、freeze。SWQ canonical 主稿327LF与独审153LF由 root 全读，二行导航与早期冻结身份之差逐字节核对；同行祖先 source 标签不是新全文阅读。各 unit 地位平等，不从单位、审稿标签或目录新旧排序证明强弱。
+
+仅本 unit 的五份导航可修改，522个旧非导航 blobs 按第30批完整树保护。原题仍 OPEN；旧后台终止与未发布恢复仍 UNKNOWN。
+
 ## 第三十批来源与核验
 
 [batch30-source.json](batch30-source.json)精确绑定 CS/SL 两份作者冻结、两份各自完整独审、报告两段新短证明独审、导航、已发布第 29 批真实回执与并发完整树。开发缓存 32、33 只映射本批文件，不新增 unit。CS 的外部前提是 Ding–Song–Sun v3 Corollary 1.3 任意实场逐项协方差界；所用陈述已各自核验，未冒充新审整篇论文。SL1–26 只用旧 NL、peer 3.3.4 SR20–21、own RC/FD/CV/CM；其原模型下界不以 CS 或 IR 为前提。SL27–33 单独保留较差候选证书和条件性质。
