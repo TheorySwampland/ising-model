@@ -1,0 +1,70 @@
+{
+  "status": "PASS",
+  "started_utc": "2026-10-09T10:41:12.864802+00:00",
+  "completed_utc": "2026-10-09T10:41:12.971268+00:00",
+  "python": "3.12.14",
+  "source_sha256": "0d338bcfe33881d4c8988ed54e0804dc89e5eb7c326f900026c807445fd0f1d4",
+  "method": "exact Fraction spin sums and full-current zero/even-positive/odd support compression; no integer cutoff",
+  "graphs": [
+    {
+      "graph": "edge",
+      "vertices": 2,
+      "edges": 1,
+      "counts": {
+        "spin_current_partition_equalities": 2,
+        "support_resolved_switch_equalities": 10,
+        "deletion_first_moment_equalities": 9,
+        "squared_remainder_equalities": 9,
+        "two_sided_chain_inequalities": 9,
+        "outside_remainder_equalities": 9
+      },
+      "total": 48
+    },
+    {
+      "graph": "path3",
+      "vertices": 3,
+      "edges": 2,
+      "counts": {
+        "spin_current_partition_equalities": 4,
+        "support_resolved_switch_equalities": 51,
+        "deletion_first_moment_equalities": 36,
+        "squared_remainder_equalities": 36,
+        "two_sided_chain_inequalities": 36,
+        "outside_remainder_equalities": 36
+      },
+      "total": 199
+    },
+    {
+      "graph": "square",
+      "vertices": 4,
+      "edges": 4,
+      "counts": {
+        "spin_current_partition_equalities": 8,
+        "support_resolved_switch_equalities": 456,
+        "deletion_first_moment_equalities": 100,
+        "squared_remainder_equalities": 100,
+        "two_sided_chain_inequalities": 100,
+        "outside_remainder_equalities": 100
+      },
+      "total": 864
+    },
+    {
+      "graph": "square_tail",
+      "vertices": 5,
+      "edges": 5,
+      "counts": {
+        "spin_current_partition_equalities": 16,
+        "support_resolved_switch_equalities": 1505,
+        "deletion_first_moment_equalities": 225,
+        "squared_remainder_equalities": 225,
+        "two_sided_chain_inequalities": 225,
+        "outside_remainder_equalities": 225
+      },
+      "total": 2421
+    }
+  ],
+  "vacuum_removal_spur_equalities": 8,
+  "total_checks": 3540,
+  "scope": "finite identities only; no IIC, critical exponent, macroscopic connection, or infinite-limit test",
+  "execution_history": "first mathematical invocation of this new checker; no old checker run"
+}

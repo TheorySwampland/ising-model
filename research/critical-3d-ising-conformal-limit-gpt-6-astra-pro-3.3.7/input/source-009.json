@@ -1,0 +1,1805 @@
+{
+  "unit": "Ising 3.3.7",
+  "batch": "009",
+  "repository": "ACACIA0047/ising-model",
+  "branch": "main",
+  "unit_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/",
+  "assembled_at_utc": "2026-10-09T11:18:08.171735+00:00",
+  "status": "Four unchanged frozen author proofs with complete noncontributor PASS reviews; final synthesis is a separate acyclic record. Original goal OPEN.",
+  "complete_target": {
+    "inputs_read_in_full": [
+      {
+        "path": "ENTRY.md",
+        "bytes": 5979,
+        "lf": 67,
+        "cr": 0,
+        "sha256": "0f48c60de105a45a31f733a54a65ca5700bff9055fb0b71f6dab12701e1a1ce8",
+        "git_blob": "347462557b94dbc2fe74460f361b75fd25f2c179"
+      },
+      {
+        "path": "input/problem.md",
+        "bytes": 2354,
+        "lf": 18,
+        "cr": 0,
+        "sha256": "331b5e45222299eabc7162dc4603c882bae5ebcbda9097b5e1d1ba71caa91634",
+        "git_blob": "30a1064c0386821a8a3653fa52eb0e8791b92a76"
+      },
+      {
+        "path": "input/README.md",
+        "bytes": 1567,
+        "lf": 19,
+        "cr": 0,
+        "sha256": "3fd0386de280cd236b310f326a26727039022d01bfb79aaa0a317d03d51ae76d",
+        "git_blob": "02994cf624af7409a69c93abdee6c6632034bc06"
+      }
+    ],
+    "model": "Critical free zero-field unit nearest-neighbor Ising on original Z3.",
+    "required": [
+      "one fixed pure-power c and Delta in (1/2,1)",
+      "all real meshes in prescribed tempered-distribution topology",
+      "all real Schwartz mixed moments",
+      "original-law non-Gaussianity",
+      "complete OS including clustering",
+      "smooth separated kernels and normalized Riesz two-point function",
+      "full finite-image Mobius covariance"
+    ],
+    "status": "OPEN"
+  },
+  "continuity": {
+    "prior_research_commit": "5347718fe0223d4e4d957537feedf033aec95495",
+    "prior_receipt_commit": "4806c38e11cd5c9919df6097fada67120370fcda",
+    "own_prior_files": 194,
+    "all_own_intake_blobs_matched": true,
+    "prior_mathematical_checkers_rerun": 0,
+    "personal_context": "Skill applicability and full search guidance checked; no search because visible continuity and actual repository state were complete."
+  },
+  "intake": {
+    "observed_at": "2026-10-09 10:31:08 UTC",
+    "commit": "3f4424e14234e47fa5fc8c49252d5959a7e515cd",
+    "tree": "d2d9abf9e45bb480c41a1ca15125c3e335278dad",
+    "complete_leaves": 11473,
+    "complete_tree_nodes": 1007,
+    "canonical_leaf_identity_sha256": "53cc78653ebbaaff3864a533a57aaab21a903600a126b9d43aa82cf66fd1e2fd",
+    "component_certificates": [
+      {
+        "prefix": "",
+        "sha": "d2d9abf9e45bb480c41a1ca15125c3e335278dad",
+        "recursive": false,
+        "truncated": false
+      },
+      {
+        "prefix": "research",
+        "sha": "67622c5216d69de16f3ec8f5bbf59413bb428080",
+        "recursive": false,
+        "truncated": false
+      },
+      {
+        "prefix": "lesson",
+        "sha": "af9828721138babe48236b93c04a0db18c87068a",
+        "recursive": true,
+        "truncated": false,
+        "count": 3
+      },
+      {
+        "prefix": "sidecar",
+        "sha": "5bfad2b3f8e483b6b173d8aaff19597e84626f15",
+        "recursive": true,
+        "truncated": false,
+        "count": 1
+      },
+      {
+        "prefix": "template",
+        "sha": "ef28aee7a5a1ff5e5e56daf7fbeec22738258f90",
+        "recursive": true,
+        "truncated": false,
+        "count": 2
+      },
+      {
+        "prefix": "workflow",
+        "sha": "0e212356561ecfb66b14cf50bccfa4d00710ebeb",
+        "recursive": true,
+        "truncated": false,
+        "count": 2
+      },
+      {
+        "prefix": "research/critical-3d-ising-conformal-limit-2",
+        "sha": "191b4b85a299b0fadb0181a1ca0e2f42c9cc1d70",
+        "recursive": true,
+        "truncated": false,
+        "count": 177
+      },
+      {
+        "prefix": "research/critical-3d-ising-conformal-limit-defect",
+        "sha": "5ceebfcac4bdd2d2cb291f053341d9cd70136b14",
+        "recursive": true,
+        "truncated": false,
+        "count": 666
+      },
+      {
+        "prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10",
+        "sha": "c1be79135dd194e6ee3f4954525f8caee0a93b53",
+        "recursive": true,
+        "truncated": false,
+        "count": 233
+      },
+      {
+        "prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2",
+        "sha": "0f4900be73c8da6b41ae78c9ba6c169c7215d2ee",
+        "recursive": true,
+        "truncated": false,
+        "count": 1092
+      },
+      {
+        "prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3",
+        "sha": "d3d8a775fbef4eb58a5bfe3c01e16268ac65e772",
+        "recursive": false,
+        "truncated": false,
+        "count": 7
+      },
+      {
+        "prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/checks",
+        "sha": "2ca334b9afb673698582fcdbff2b88e9ad9eae1a",
+        "recursive": true,
+        "truncated": false,
+        "count": 43
+      },
+      {
+        "prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/code",
+        "sha": "23d8780a438e9691f66eb42d79ae54610d40794a",
+        "recursive": true,
+        "truncated": false,
+        "count": 16
+      },
+      {
+        "prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input",
+        "sha": "770648f23c56728d28edde3a34738e6a999d41ee",
+        "recursive": true,
+        "truncated": false,
+        "count": 5442
+      },
+      {
+        "prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output",
+        "sha": "b2de47ae1b161bfe39666245de554cdc59e6bd9e",
+        "recursive": true,
+        "truncated": false,
+        "count": 88
+      },
+      {
+        "prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work",
+        "sha": "18d22b18c96650843dfcb6db538cfb1851099b2f",
+        "recursive": true,
+        "truncated": false,
+        "count": 574
+      },
+      {
+        "prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4",
+        "sha": "fc0985f1b8add125fdb9fa0cf98fff60b7a737a1",
+        "recursive": true,
+        "truncated": false,
+        "count": 825
+      },
+      {
+        "prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5",
+        "sha": "62cbd98bba29a90c1603b0e21bcce6e266ce5aca",
+        "recursive": true,
+        "truncated": false,
+        "count": 567
+      },
+      {
+        "prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6",
+        "sha": "70579a2e3d19a02c0c13f2ff9a14a031f50cd0e1",
+        "recursive": true,
+        "truncated": false,
+        "count": 324
+      },
+      {
+        "prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7",
+        "sha": "712d6d089cafa20fb25b27dcd3092b19a0d1fd7e",
+        "recursive": true,
+        "truncated": false,
+        "count": 199
+      },
+      {
+        "prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8",
+        "sha": "36da7d8e47d49077f4e0bf7d5cb17036b66cf054",
+        "recursive": true,
+        "truncated": false,
+        "count": 227
+      },
+      {
+        "prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9",
+        "sha": "89f0a42dda648f1797932e307d5d6e4f7472f17d",
+        "recursive": true,
+        "truncated": false,
+        "count": 202
+      },
+      {
+        "prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro",
+        "sha": "42d0aefade472df67624b8cf372257a65dd9bbfb",
+        "recursive": true,
+        "truncated": false,
+        "count": 1396
+      },
+      {
+        "prefix": "research/critical-3d-ising-conformal-limit",
+        "sha": "bc5e56f23a2038a2aa6cc7f804ce2fb5a5c00b04",
+        "recursive": true,
+        "truncated": false,
+        "count": 371
+      }
+    ],
+    "truncated": false,
+    "whole_recursive_failures": [
+      {
+        "attempts": 2,
+        "error": "Transport closed",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/d2d9abf9e45bb480c41a1ca15125c3e335278dad?recursive=1",
+        "disposition": "Fetch complete component subtrees instead; do not infer a complete whole-tree response."
+      }
+    ],
+    "method": "Two root-wide transport failures were replaced by complete disjoint component retrievals."
+  },
+  "preparation": {
+    "commit": "5a056161436b238ea1ed3c6f3983a4d1a839e4fb",
+    "tree": "eacb0e80901bdf801f7f09535f3e98d767f29124",
+    "observed_at": "2026-10-09 11:02:06 UTC",
+    "complete_leaves": 11712,
+    "complete_tree_nodes": 1042,
+    "canonical_leaf_identity_sha256": "c455f7f1ea5fcb05836336499cbf6e18de74651e65bf391776ee96cb873ee7c3",
+    "certificates": [
+      {
+        "path": "",
+        "sha": "eacb0e80901bdf801f7f09535f3e98d767f29124",
+        "mode": "fresh-direct",
+        "entries": 9,
+        "truncated": false
+      },
+      {
+        "path": "lesson",
+        "sha": "af9828721138babe48236b93c04a0db18c87068a",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 3
+      },
+      {
+        "path": "sidecar",
+        "sha": "5bfad2b3f8e483b6b173d8aaff19597e84626f15",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 1
+      },
+      {
+        "path": "template",
+        "sha": "ef28aee7a5a1ff5e5e56daf7fbeec22738258f90",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "workflow",
+        "sha": "0e212356561ecfb66b14cf50bccfa4d00710ebeb",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research",
+        "sha": "9d68fe4124883a8677aea84ce59a5353ee643ec2",
+        "mode": "fresh-direct",
+        "entries": 14,
+        "truncated": false
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-2",
+        "sha": "191b4b85a299b0fadb0181a1ca0e2f42c9cc1d70",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 174
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-defect",
+        "sha": "5ceebfcac4bdd2d2cb291f053341d9cd70136b14",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 661
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10",
+        "sha": "c1be79135dd194e6ee3f4954525f8caee0a93b53",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 227
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5",
+        "sha": "62cbd98bba29a90c1603b0e21bcce6e266ce5aca",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 561
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6",
+        "sha": "70579a2e3d19a02c0c13f2ff9a14a031f50cd0e1",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 319
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7",
+        "sha": "712d6d089cafa20fb25b27dcd3092b19a0d1fd7e",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 194
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8",
+        "sha": "36da7d8e47d49077f4e0bf7d5cb17036b66cf054",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 222
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9",
+        "sha": "89f0a42dda648f1797932e307d5d6e4f7472f17d",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 196
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit",
+        "sha": "bc5e56f23a2038a2aa6cc7f804ce2fb5a5c00b04",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 327
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3",
+        "sha": "37b6841c8c2502a03d020707241b993362baf75e",
+        "mode": "fresh-direct",
+        "entries": 7,
+        "truncated": false
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/checks",
+        "sha": "2ca334b9afb673698582fcdbff2b88e9ad9eae1a",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 37
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/code",
+        "sha": "23d8780a438e9691f66eb42d79ae54610d40794a",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 16
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro",
+        "sha": "f7d0728f2e2076f0ac97d7d1f386869bb5c3543a",
+        "mode": "fresh-recursive",
+        "entries": 1403,
+        "truncated": false
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2",
+        "sha": "919ee392ec85b0f947119df569ad05090864e6b3",
+        "mode": "fresh-recursive",
+        "entries": 1099,
+        "truncated": false
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4",
+        "sha": "83261592f7d38336e0fb3b2c6a67b89749f95fa6",
+        "mode": "fresh-recursive",
+        "entries": 847,
+        "truncated": false
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input",
+        "sha": "253cc21c93b39d275e03c7538b8dab71bae7288c",
+        "mode": "fresh-direct",
+        "entries": 546,
+        "truncated": false
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/actual-output-chi-square-intake",
+        "sha": "fd611a768dc22f6423df49eb6d6cd02afc486702",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 3
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/adaptive-bubble-intake",
+        "sha": "5c2496a6d5362abac8e7c6eebf014f02d12aa323",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/adaptive-bubble-peer42",
+        "sha": "73dc8848ad49f57fb59fb6a00f0c1fc5d2461632",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/adaptive-bubble-quantile-intake",
+        "sha": "b1b3cac3ce0240be863ef45f0151021cf460e275",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 3
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/all-strength-even-continuation",
+        "sha": "67c54ad5eca433dbe1ad0d410cc1788e170cbd31",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 209
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/all-strength-native-intake",
+        "sha": "76e2d14cb2454b1da4dfaf6e80b11e1264efbdbe",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 3
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/all-strength-posterior-tensor-intake",
+        "sha": "426ec92ec3814446641f056d190edaa1fcd0e91b",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/all-strength-tail-intake",
+        "sha": "a88c9db99efc815f0b89bd27edd11ceceafdb468",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/allocation-variance",
+        "sha": "82e9a5fad0c5e914943d957fa2e224e7c7a70e32",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 45
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/annealed-vacancy-intake",
+        "sha": "5d191d2a42b8fb9b653788b6f7687ec7eb47ecb9",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/averaged-current-and-iic",
+        "sha": "38a511c46d6f1105027c79d6395d58cfaee0ec23",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 105
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior",
+        "sha": "93ca5802427d7759c9cfec1db53840b6cd856bb8",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 111
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/capacity-calibration",
+        "sha": "781b8b65ba9bcf3d7f75f3f100012316cc46e39f",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 59
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/cavity-calibration-intake",
+        "sha": "9f385f388a791771385f19fc0b8560e5c473bd49",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/cjn",
+        "sha": "ff436a15646e016c6049387ab4f16fe480a4f803",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 3
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/collision-mass-laplace-intake",
+        "sha": "9d1821d7f509a55ba0f28516cc2a1de7b6a680f9",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/common-prefix-core-response-intake",
+        "sha": "992ecd38751ec55829d7aa3e9215409a4b298852",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/completed-geometry-intake",
+        "sha": "f9af07a83acf2c29ac8d1b8c48e9876264acfe0d",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/component-entropy",
+        "sha": "58b1e34de678de585a6ad2856fcfb4a2c074c735",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 8
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/component-spatial-tail-intake",
+        "sha": "1a91e37dce16a1b6146eb99681d47c82882d679c",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 3
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/concurrent-batch91-record-intake",
+        "sha": "50f2eb83c1ccf9ce27f2014e80bf05a72109f785",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 20
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/conditional-likelihood-intake",
+        "sha": "9670a700d072bef95a447f76402e10441f9a9f54",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/conditioned-hit-hilbert-intake",
+        "sha": "13ffe99bfc1e07ca2aee5e0477445c8a01df3733",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/core-occupation",
+        "sha": "5647195970e48a11ba488bab6d67caa0a43c8d08",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 197
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/critical-current-deletion",
+        "sha": "f187c73a61d14fd283d3aef1a6aa2ce6acd77f5a",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget",
+        "sha": "43ab5f0c45fa9d97597d3dc779ed52ec48f64d2c",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 40
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/density-and-records",
+        "sha": "c58a32f3b27658be40ea6df00e1b1de4c73b07c0",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/dual-post-source-intake",
+        "sha": "de0a2fca207973bb9ff312328068b11c86966e88",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/endpoint-reweighting",
+        "sha": "fcf073444f6d861b6e00df68a8177b32a1f7fce8",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 15
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/erasure-gaussian-intake",
+        "sha": "9b0a6f819e970ab7dcc3367f82fff1fd9eb8c8d6",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-energy-channel-intake",
+        "sha": "a80de37f59e4b9f3bed1a5b3ae755c3315fa0f18",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 3
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-profile-output-intake",
+        "sha": "371128b0329516103811e597ced576012f14cbf1",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-strength-general-targets",
+        "sha": "f04eac772dd45df107154421bc3269108e6539c1",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 3
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-odd",
+        "sha": "62fed2df01512117bbc46fa486f12c087d81be77",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 3
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-source-exhaustion",
+        "sha": "28ded222da11b31cdcaae41aabbc110a14ef252c",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 1
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fixed-strength-and-source-audit",
+        "sha": "072e23550215a1ad037783e37e27237d0d8b5dd1",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 1
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fk-root-attachment-intake",
+        "sha": "33b5534a68c107af764e63b1891b5f6ef5cd4322",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/forum",
+        "sha": "21614592e24a0b8454a688a1c5fd32ecb517c934",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 3
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/fourth-clock-thermal-input",
+        "sha": "c8138a8535945a9f9e01bc7bac38c38c8cf81331",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/full-cubic-sources",
+        "sha": "8487f8f6b8baa49326aadf2ef2c5744613281334",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 4
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/full-plane-hilbert-intake",
+        "sha": "16d4b637b2cc189d90d35e33ea3a3a7b024d96b8",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/full-predictor-window-intake",
+        "sha": "d97698957add33d7380dced06af8bb916ea7fde9",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/full-quotient-intake",
+        "sha": "ff5a0302ac2c1983759bcc2b7d9ccffaa8699841",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/gaussian-channel",
+        "sha": "c651449013d31e87cf953679debf5dcbfb3af8df",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 3
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/gaussian-interface",
+        "sha": "2f665f80c04267e2ad119df14bdf26be04edc28e",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 212
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/gaussian-observation-terminal-tail-intake-2026-10-09",
+        "sha": "68fb1673ae3da373cb1541eb94797632855f5e63",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/genuine-deletion-output-intake",
+        "sha": "ce1d9e4ec555b01167880d51b6fc873e7ec3627d",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 3
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/guarded-core-kl-payment",
+        "sha": "332a79c42cad268d132e3de592738f65ae1357f4",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 127
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/halfspace-contact",
+        "sha": "1de91841ca8f74806f0f13cbc09649cb0bedb795",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 3
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/hard-boundary-and-peer-intake",
+        "sha": "1da80a4a3fb094af1c83ff482baf7dd6353ca701",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/hard-plane-gaussian-rigidity-intake",
+        "sha": "ebcf77ca84cd05a4d508b0b4120e6fad9742d443",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 3
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/history-clock",
+        "sha": "bb394a7280005ad619f48e4b3280130b4bb6d1f4",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 124
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/iic-mass-and-bubble",
+        "sha": "238c9c81f3dd3d9a7cbde93a044ca6ded2526b8a",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 136
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/infinite-deletion-current",
+        "sha": "8b191d8c2bba63c2d96cc5359e8d4422b832d904",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 61
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/late-height-and-spatial-intake",
+        "sha": "9f272c3e17a077ce244dc38e29dad1e2f1f7b3bb",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 1
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-response",
+        "sha": "5edc8a7ed4ec38150e6e33a030ade590f1bd65ba",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 3
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/local-thermal-intake",
+        "sha": "f832b0ccfa38932924fcb42eb6b7a2550ba204b0",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 3
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/log-free-predictor-intake",
+        "sha": "9e06b6ff5046d2663855f2977c114012a79052e1",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/logarithmic-cost-and-spatial-ui",
+        "sha": "9df94888f2caa18ebd8ae605cba8b0945ef1e48c",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 333
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/matched-reference",
+        "sha": "ef2a81c6da2e0ac783c1caad228107ca729fad84",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 5
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/matching-and-growth",
+        "sha": "995c6f97676a0b1eed09f75b61baa25a07ac0640",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 157
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/native-and-retained",
+        "sha": "5b9ec415e689fd59ae243046592dbe42f2b779a3",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 4
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/native-gain-intake",
+        "sha": "6c08f7d805c3589df680dc7d5da205f34cd171df",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/native-occupation-finite-fault",
+        "sha": "4f36da72ac47e5686d68ecb1c4df9e38c5e22bdf",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 294
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/native-plane-and-extinction-intake",
+        "sha": "d8092c9ad8765f147c733218af2728a32bd665f2",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/natural-plane-cubic-intake",
+        "sha": "9dd49e3ed19aa72c8f8270ee6642ffedce89c5b3",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/natural-plane-resolvent-intake",
+        "sha": "5b4801f59f473369ac68214ab2b0a59080833ae3",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/near-complete-posterior-continuation",
+        "sha": "608de274959171505c304215012ae176c5da6a5c",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 216
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/nonlocal-compression-intake",
+        "sha": "17b7e0a03d090b4c0654b8279126380acd27dcb8",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/normalizer-intake",
+        "sha": "4dfd2a4e0b7e21f513c1db23f9414116c2150657",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/observation-supported-window-intake",
+        "sha": "473f6ac3b7c03d4306eb3ac50b0ed23b02019bfd",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/optional-seed-variance-intake",
+        "sha": "41c4cc6d54e20b495265b5812b427c798474de1a",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 3
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/original-law-frontier-intake",
+        "sha": "147ec27600f4073f5ea574c6c8f87b67d5d10985",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 1
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/original-q-space-root-moments",
+        "sha": "0fa27f97a164ecb316db90ab09ef182bb43c9587",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 265
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer331-p25-intake",
+        "sha": "7f2ff86fd48672667c4ba558ac869d7fc100288f",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 6
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer332-batch76-intake",
+        "sha": "799fc12757229c3068a9783b7bcf87dc54e4ce1f",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 9
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer332-microscopic-plane-continuity-intake",
+        "sha": "64403a0d340ecfeb6c3ad898beff9206cb4803bb",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer332-mp-tq-vw-intake",
+        "sha": "72c071c20bfa6495c7b9dfd715153fee6582eff5",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer332-plane-form-occupation-rigidity-intake",
+        "sha": "1e9cb24cb94735fa1fd12e10abfc5d7f5c367c76",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer332-resolvent-intake",
+        "sha": "e1df5c07e6d2aa9c93d3b0c8de0587d8f3a711b0",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 8
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer334-batch13",
+        "sha": "9a3a41b963d507d441e4f6f3bd5226e6600ea164",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer336-fk-information-intake",
+        "sha": "0d49f8e26d7da1b5cfff44ec0e3a82b2d211a648",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 4
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/plane-families-intake",
+        "sha": "9a8dadf0d395d95bed330b6bcb196c71e6a52d85",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/plane-recovery-and-markov-intake",
+        "sha": "73364f6e6ffa5c41a14273a8308c81ddceffcc3f",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/plane-response-intake",
+        "sha": "6370d99d2b8c3fb81a099278a435e3a8d4e0c36e",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/pointwise-occupation-intake",
+        "sha": "bb195ce3b08a58533aaf93fa2a220173274c1dac",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 3
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/posterior-and-physical-response-frontiers",
+        "sha": "459a1d06f7174e0679bcd1098d206881f96c8e32",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 1
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/posterior-tensor-intake",
+        "sha": "ed975850ee9b22dcf00aac6b8a35745a86a01897",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/predictable-plane-query-intake",
+        "sha": "57c51d0ae2a4ff795e99c672234749e3573dcb94",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/primary-intakes",
+        "sha": "e16b524cde23df7c9302236571799a4198da1baa",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 6
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/proper-q-variance-intake",
+        "sha": "b2143e9fa4c64e260e47cd2880d7a221202db447",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/quantitative-cross-plane-intake",
+        "sha": "30ca50b8ef1ef48c6a80ff3ec3e1bd1b10ebbaf9",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/quintic-chain",
+        "sha": "f7614efb7ee5a846653d0e8687128358dd1b847b",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 5
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/quotient-and-source-payment",
+        "sha": "2b38491da1780e4ba29cf6a5443f0ca7ec853979",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 200
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/random-infinite-deletion",
+        "sha": "7867a3cfd5f4bd8a11ac92f495441962f39d9b9f",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 66
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/raw-degree-tail",
+        "sha": "f9b8be073b6a003aa62625111f81a670843b59b7",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/raw-degree",
+        "sha": "f049a6573e9a8352fecfbff62f1cea0a08acfd7e",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 10
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/raw-quotient-intake",
+        "sha": "d2fe8e5242b777a3ee3933e6f2ba30de6d1fc591",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/record-laws",
+        "sha": "f9008dace6ecfe39074b1152a8537a8b0653002a",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 67
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/recovery-2026-10-08",
+        "sha": "71b6ddda66142767a4ef80bd783119916fac742f",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 11
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/reflection-plane-intake",
+        "sha": "55ea17fde9fc58dae806533501c3a1e656d3d1c7",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 3
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/regression-sign-and-ising-boundaries",
+        "sha": "d058632787999fb141e36b5cab175417c007eae7",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 272
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/response-height-cycle-intake",
+        "sha": "6561a7b226710e37535a241dd6416ae33358adc7",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/retained-query-information-intake",
+        "sha": "4eebe1fd215fd1f22ac4831052a7e878fa163f42",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/rooted-block-current-intake",
+        "sha": "fd92bf94d3a0cdf4ad3f784105561da62ace9220",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/shared-current-critical-passage",
+        "sha": "1701bc82ba9a8bc1ac3ec241489ae05f3269392b",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 8
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/signed-source-and-sliced-trial",
+        "sha": "1d5aa239e0bcb1c07063695cc7f9e3a49cb0ce26",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 239
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/single-current-mass-and-attachment-intake",
+        "sha": "f4b035735d8ccf6fb11bb8a5073a3516d87b6bb8",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/single-positive-current-intake",
+        "sha": "e4dc6cd71b1b07150f44debcd9e8e550addd7c1d",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/source-tail-endpoint-intake",
+        "sha": "e199eff719a15357a8fc65c3e58a85c97413e97e",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/sparse-observation",
+        "sha": "e82fa216e9f6e98ee59453b86a28cef44d5d38cd",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 137
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/spin-operator-ceiling-intake",
+        "sha": "41ed17ac197b80664ba1aaabb8bad185a4c50d1a",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/sq-core-height-intake",
+        "sha": "2381a18a35a2e34c8c96f80a37484c1cd7ddd963",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/sq-energy",
+        "sha": "678c3ab5ff63157e994345022485d15cc3648d89",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 1
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/sq-quintic",
+        "sha": "4340cf8a69c1c2f2293146452cedf08797d7be08",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/squared-source-odd-allocation-intake",
+        "sha": "5b98fbb467314b575e039ec151c0b5686b84bf7e",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/stopped-core-capacity-intake",
+        "sha": "a7a512e91a0f0c26e14e901f672e508065479c51",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/strength-extensions",
+        "sha": "ab3e202165519f664e394db3c793d07569f2d44e",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/strength-homogeneous-intake",
+        "sha": "a799e8ddc6d5ccb0db1289c39046f4dd55f46a0a",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 3
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/strong-weak-quotient-intake",
+        "sha": "0486491cc01cd086652a2e5cd06a93b855bf610b",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/thermal-parity-intake",
+        "sha": "e4905b522f2a55b392c7e2e14996da841bf8616c",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 3
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/tip-source-distance-intake",
+        "sha": "adad625f0ffa83e7df5a0962240a58815fc090a3",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/total-current-obstruction-intake",
+        "sha": "58f8b8d851cf11914740299b13294cba3424d719",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/total-dose-and-quotient-intake",
+        "sha": "5aeaab1f2e388f2c78dbe3eb69b9262d018954fa",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/twin-activity-intake",
+        "sha": "3272312067ae7020560dd0ef93672cecc56e6f1f",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/two-hub-clearing",
+        "sha": "c7132bb3dd1a43106a7d2035284af3fbe0b98fa3",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 4
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/unguarded-finite-deletion",
+        "sha": "4b1a9e4269b474b14d76fb03480e1719d572885d",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 149
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/uniform-target-prediction-intake",
+        "sha": "6e1852ea38978e8f1b760b519418fd934112833e",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/vacancy-influence-intake",
+        "sha": "6358b5805d8a54acfa68991e620ebf48c6384fcb",
+        "mode": "reuse-identical-immutable-subtree",
+        "leaf_count": 2
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work",
+        "sha": "9b44c8caf2b56b72742d404e03f3c53e120af4e5",
+        "mode": "fresh-recursive",
+        "entries": 580,
+        "truncated": false
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output",
+        "sha": "22e0c1594f9db8378daa2f5ffce38ce2671b18ef",
+        "mode": "fresh-recursive",
+        "entries": 92,
+        "truncated": false
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer-audits",
+        "sha": "a43578d84527d806f7cf09ced3bdcdd790e24964",
+        "mode": "fresh-recursive",
+        "entries": 84,
+        "truncated": false
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/finite-source-meeting",
+        "sha": "36aa550a02addec23d337f6e25f4285f8c021fd6",
+        "mode": "fresh-recursive",
+        "entries": 115,
+        "truncated": false
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/microscopic-record-defects",
+        "sha": "77c0e58363794c8f3af99e3ee5a0b79e9300467c",
+        "mode": "fresh-recursive",
+        "entries": 1,
+        "truncated": false
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/parallel-path-six-spin",
+        "sha": "11db70b7a93f4b41cfb2cf491a8ba0780c243761",
+        "mode": "fresh-recursive",
+        "entries": 98,
+        "truncated": false
+      }
+    ],
+    "truncated": false,
+    "other_leaf_identities_changed_or_added_since_intake": 258,
+    "leaves_removed_since_intake": 0,
+    "prior_own_194_unchanged_remotely": true,
+    "actual_mutation_parent": "Read fresh again before non-force expected-SHA update; receipt records actual parent and complete preservation."
+  },
+  "results": [
+    {
+      "tag": "IC",
+      "author": "iic_capacity009",
+      "complete_nonauthor_reviewer": "lee_yang009",
+      "verdict": "PASS within the exact complete review scope",
+      "author_packet": [
+        {
+          "path": "work/iic-capacity.md",
+          "bytes": 31920,
+          "lf": 726,
+          "cr": 0,
+          "sha256": "6f1207e62820c56359cf75accae4690b7659f0be4ef86bb2821b7c11107e3f4f",
+          "git_blob": "f00a2c28dace6ad589d7073c9679be18ca091cae"
+        },
+        {
+          "path": "msg/iic-capacity.md",
+          "bytes": 18877,
+          "lf": 306,
+          "cr": 0,
+          "sha256": "13ac739b68149f20f2266762524bc9fe467edba906802b06ca2862b97a0c571f",
+          "git_blob": "31eee08b9e6b7701a7e9878633608404c01cc574"
+        },
+        {
+          "path": "check/iic_capacity.py",
+          "bytes": 8434,
+          "lf": 192,
+          "cr": 0,
+          "sha256": "0d338bcfe33881d4c8988ed54e0804dc89e5eb7c326f900026c807445fd0f1d4",
+          "git_blob": "682325fe47a381ab7a8d992bd95a1d3a85ce49f1"
+        },
+        {
+          "path": "check/iic_capacity.json",
+          "bytes": 2259,
+          "lf": 70,
+          "cr": 0,
+          "sha256": "18a27cffd69bb10f47822adc9cbf80bb8ed64914a9968984cb59605170d142ea",
+          "git_blob": "ee59d59b9b39696f6b21df76196f71b81c882186"
+        }
+      ],
+      "review_packet": [
+        {
+          "path": "work/review-iic-capacity.md",
+          "bytes": 27406,
+          "lf": 290,
+          "cr": 0,
+          "sha256": "048ca8858d6a8c1194dfa2ba5110569b0b92e1bb2622042e3acc5b6f85f4c365",
+          "git_blob": "e05692ef14e1317577e5ed146d87995ab8f6e7cc"
+        },
+        {
+          "path": "msg/review-iic-capacity.md",
+          "bytes": 15999,
+          "lf": 121,
+          "cr": 0,
+          "sha256": "59afe1b96d5b36fa1d2de7027b0edd0f0171ea98aba8a079c0633aecff85f79b",
+          "git_blob": "1e42b4856d30a884394e0525eea6afcf2641fad9"
+        }
+      ],
+      "math_checker_executions_by_reviewers": 0,
+      "author_revisions_requested": false,
+      "exact_assertions": 3540,
+      "execution": {
+        "status": "PASS",
+        "started_utc": "2026-10-09T10:41:12.864802+00:00",
+        "completed_utc": "2026-10-09T10:41:12.971268+00:00",
+        "python": "3.12.14",
+        "source_sha256": "0d338bcfe33881d4c8988ed54e0804dc89e5eb7c326f900026c807445fd0f1d4",
+        "total_checks": 3540,
+        "execution_history": "first mathematical invocation of this new checker; no old checker run"
+      }
+    },
+    {
+      "tag": "RS",
+      "author": "radial_spatial009",
+      "complete_nonauthor_reviewer": "iic_capacity009",
+      "verdict": "PASS within the exact complete review scope",
+      "author_packet": [
+        {
+          "path": "work/radial-spatial.md",
+          "bytes": 37958,
+          "lf": 629,
+          "cr": 0,
+          "sha256": "c1d52f24d2a3f7e09fd8993e26b83917dffd233f4f0db3198405c76bf493eaac",
+          "git_blob": "d52e597df149f0aa0e33a60291e50f4cb4972c73"
+        },
+        {
+          "path": "msg/radial-spatial.md",
+          "bytes": 20904,
+          "lf": 265,
+          "cr": 0,
+          "sha256": "4110e4ed117f57893759517f152970865e7b4a1ad7516aa9b9d210262654d407",
+          "git_blob": "7b2798ce7c3358649c3e188cff19287777c876e3"
+        },
+        {
+          "path": "check/radial_spatial.py",
+          "bytes": 19720,
+          "lf": 435,
+          "cr": 0,
+          "sha256": "1cf3eab463999f077455e14f198a07156a35ba12a48b765bc743ac85040594bb",
+          "git_blob": "5f9867d1e562aa50c51a5a6591c78fd9109e9c41"
+        },
+        {
+          "path": "check/radial_spatial.json",
+          "bytes": 12381,
+          "lf": 516,
+          "cr": 0,
+          "sha256": "05b9a45919d9016543e023e2c990faafd75c9de81390a659397ed7bafb3a213d",
+          "git_blob": "a1eb7e55b46063e9441870dde7f96b42d512f0d0"
+        }
+      ],
+      "review_packet": [
+        {
+          "path": "work/review-radial-spatial.md",
+          "bytes": 25869,
+          "lf": 207,
+          "cr": 0,
+          "sha256": "a6a351ea869d2a5205607af58ee21884e7debe06343d639c03a9c627761390ed",
+          "git_blob": "c66bff1eb983f7825c8355b295826c6cba74021f"
+        },
+        {
+          "path": "msg/review-radial-spatial.md",
+          "bytes": 11406,
+          "lf": 102,
+          "cr": 0,
+          "sha256": "e68208ddcbfc62d26e6d810314cf9458e90b157d48facd42547b3a9db0f581ee",
+          "git_blob": "8f1fef899a7112a57872535c5166da70dc812cad"
+        }
+      ],
+      "math_checker_executions_by_reviewers": 0,
+      "author_revisions_requested": false,
+      "exact_assertions": 18855,
+      "execution": {
+        "status": "PASS",
+        "started_utc": "2026-10-09T10:48:43.147988+00:00",
+        "python": "3.12.14",
+        "source_sha256": "1cf3eab463999f077455e14f198a07156a35ba12a48b765bc743ac85040594bb",
+        "checked_assertions": 18855,
+        "finished_utc": "2026-10-09T10:48:43.411903+00:00"
+      }
+    },
+    {
+      "tag": "LYS",
+      "author": "lee_yang009",
+      "complete_nonauthor_reviewer": "radial_spatial009",
+      "verdict": "PASS within the exact complete review scope",
+      "author_packet": [
+        {
+          "path": "work/lee-yang-spectrum.md",
+          "bytes": 24599,
+          "lf": 401,
+          "cr": 0,
+          "sha256": "7d0954f9fe2e021f520ad8341ccb4cba5a1d8e2b0462c0d827043fa64c6279ee",
+          "git_blob": "862e7464635531f23ac828e978795f93358b12d3"
+        },
+        {
+          "path": "msg/lee-yang-spectrum.md",
+          "bytes": 16952,
+          "lf": 201,
+          "cr": 0,
+          "sha256": "f4842277b9034a50da6c8ac6097e9ff71ffc326cffebec1fe9d0b2202619a22c",
+          "git_blob": "9d58b5bf4d0d9fdf8612f1107c803e67d9a8e252"
+        },
+        {
+          "path": "check/lee_yang_spectrum.py",
+          "bytes": 12605,
+          "lf": 348,
+          "cr": 0,
+          "sha256": "78714550f3f98a89efaaad72745e593ce1fa2778f5b7204b37d2f7a5eb3ad8eb",
+          "git_blob": "6e43b4b1918366210ff04a54754bb44b8324d7a4"
+        },
+        {
+          "path": "check/lee_yang_spectrum.json",
+          "bytes": 18635,
+          "lf": 532,
+          "cr": 0,
+          "sha256": "cfb0f24abce3ced3d62354665a145ae6cfee13659598b743326fc7e13344aa25",
+          "git_blob": "0b454df736f9b2545101ce3a03774aaaa9744a7b"
+        }
+      ],
+      "review_packet": [
+        {
+          "path": "work/review-lee-yang-spectrum.md",
+          "bytes": 27586,
+          "lf": 341,
+          "cr": 0,
+          "sha256": "05496a822927a8c8bb6725309299155bc25c15f8a4add8700b5e13193577cd2d",
+          "git_blob": "e6015db9b71fa2b6e58c645a6cc8a69c2992aa7f"
+        },
+        {
+          "path": "msg/review-lee-yang-spectrum.md",
+          "bytes": 14875,
+          "lf": 136,
+          "cr": 0,
+          "sha256": "d3c265dbd7ffa9e495edb5f1164d5e1b91df128d38892a1370e1bbe81806b45e",
+          "git_blob": "714fb71b2e5540a6c0338f310ef6899f59d5f2f3"
+        }
+      ],
+      "math_checker_executions_by_reviewers": 0,
+      "author_revisions_requested": false,
+      "exact_assertions": 225,
+      "execution": {
+        "python": "3.12.14",
+        "started_utc": "2026-10-09T10:51:49.287522+00:00",
+        "checker_sha256": "78714550f3f98a89efaaad72745e593ce1fa2778f5b7204b37d2f7a5eb3ad8eb",
+        "status": "PASS",
+        "completed_utc": "2026-10-09T10:51:49.314138+00:00",
+        "exact_assertions_passed": 225
+      }
+    },
+    {
+      "tag": "RT",
+      "author": "root",
+      "complete_nonauthor_reviewer": "iic_capacity009",
+      "verdict": "PASS within the exact complete review scope",
+      "author_packet": [
+        {
+          "path": "work/row-norm-tilt.md",
+          "bytes": 16651,
+          "lf": 240,
+          "cr": 0,
+          "sha256": "b685ded532f69d02a9b114300545d1c6e4c6623bafb5ec7dd2e457c1b7575ff8",
+          "git_blob": "c94aa427624abf243bc853e9954474190a1bfe13"
+        },
+        {
+          "path": "msg/row-norm-tilt.md",
+          "bytes": 8044,
+          "lf": 59,
+          "cr": 0,
+          "sha256": "e098697d67e203715b16eba2757262180b6196b986e3dbd791120db59d56569a",
+          "git_blob": "46198623d4c94ed6d35d8a9ce4d936c3a22d875a"
+        }
+      ],
+      "review_packet": [
+        {
+          "path": "work/review-row-norm-tilt.md",
+          "bytes": 24557,
+          "lf": 226,
+          "cr": 0,
+          "sha256": "bb259c10db5f593453803cf13fd88daf91a92309f5867dd1f10370aeeea4fe74",
+          "git_blob": "caa5f3a50c4f091277c44fb936ac14554e2d3209"
+        },
+        {
+          "path": "msg/review-row-norm-tilt.md",
+          "bytes": 17686,
+          "lf": 163,
+          "cr": 0,
+          "sha256": "af2a1218c1fdf0c2851ec7004d54879805cdeccdccfa61fc81ae9c4c3abfe45f",
+          "git_blob": "96648124dae5982492857b66432de04d4c5fd320"
+        }
+      ],
+      "math_checker_executions_by_reviewers": 0,
+      "author_revisions_requested": false,
+      "exact_assertions": 0
+    }
+  ],
+  "own_ancestor_identities": [
+    {
+      "path": "work/gaussian-wells.md",
+      "bytes": 26363,
+      "lf": 679,
+      "cr": 0,
+      "sha256": "459be61e0e2f40f336b33d3c2c27769931d805f5c7c00ab7c66a3927a2c9f71f",
+      "git_blob": "7c07936884c3886826403f28cd5f2f535b5981fd"
+    },
+    {
+      "path": "msg/review-gaussian-wells.md",
+      "bytes": 29908,
+      "lf": 357,
+      "cr": 0,
+      "sha256": "bb7a5a6cdaa4d1805aca61851c1ac58ab1e0b72111415f511c71e05d432e334e",
+      "git_blob": "13d8598daf0bb4cee40c4475c28afe0da84b30fd"
+    },
+    {
+      "path": "work/radial-phase.md",
+      "bytes": 42063,
+      "lf": 641,
+      "cr": 0,
+      "sha256": "677dda94655e9ad31ec0b9c9c7cd741421cb8a405e250bd0063d4362a617d242",
+      "git_blob": "f32b8eb45ab8e253c9229f15a6eac0782b6c4221"
+    },
+    {
+      "path": "msg/review-radial-phase.md",
+      "bytes": 31320,
+      "lf": 349,
+      "cr": 0,
+      "sha256": "29e76b3d6ec994a96cedc3b4354726266fa789f1d7131e746ab81c9e34a867be",
+      "git_blob": "a36d76f75356ef18b684ee694d57f6a314b108b9"
+    },
+    {
+      "path": "work/zero-spectrum.md",
+      "bytes": 21399,
+      "lf": 333,
+      "cr": 0,
+      "sha256": "03d4642c4527d4425f7043c8b98b28e26f67868a94b210ef2ae743a656cb6c8f",
+      "git_blob": "ecd02474ac8f227c4202eaf30dd589d060e99367"
+    },
+    {
+      "path": "msg/zero-spectrum.md",
+      "bytes": 3453,
+      "lf": 40,
+      "cr": 0,
+      "sha256": "ce2b302e936423bd0700f76a27a886ac489a489ce6ae808fea31bd7d822d586e",
+      "git_blob": "2e9a902ef6ceabe065c9f971510c38016567f6ad"
+    },
+    {
+      "path": "msg/information-flow.md",
+      "bytes": 7071,
+      "lf": 51,
+      "cr": 0,
+      "sha256": "afac79dec34e59f45e7ede7256861174cfd58ecaa048c1aaf1c8445f8bd7fc29",
+      "git_blob": "d3c9057dc41fdbb75568293f43604de13a937b3b"
+    },
+    {
+      "path": "work/scale-density.md",
+      "bytes": 15092,
+      "lf": 358,
+      "cr": 0,
+      "sha256": "09edb7eedf675c58345d5af7d7517c31c1c6c40858647bfaafeb15703f4b40d1",
+      "git_blob": "b0354a4e162e9373efef280f10a35c5fbd24708a"
+    },
+    {
+      "path": "work/matching-currents.md",
+      "bytes": 40667,
+      "lf": 620,
+      "cr": 0,
+      "sha256": "4aa47b1448b42dc996e40695e2fa35e24a07cbd50fc5b9c19983d7ee7a7e8e5b",
+      "git_blob": "5e6ed169f313c247fddfea9dc572405d68e18bda"
+    },
+    {
+      "path": "msg/review-matching-currents.md",
+      "bytes": 32894,
+      "lf": 333,
+      "cr": 0,
+      "sha256": "96094da9f7e29621fe68d4aeba3de6d61c55fa9a244a93ab92fd9533739e7b9c",
+      "git_blob": "bba0ffd2cd2fb23084a7ed8c91f0a65cdd0073d2"
+    }
+  ],
+  "own_ancestor_reading_limits": {
+    "GW_RP": "RS author and independent reviewer fully read both proofs and both complete reviews. Root authored GW previously; no independent root vote is counted.",
+    "zero_spectrum": "LYS author and reviewer fully read the old proof, handoff and complete preserved review before adopting classical product and extremizer.",
+    "scale_density": "Root freshly read complete relevant Sections 2-3; the dimension-d Gaussian comparison used in RT is fully reproved there.",
+    "WC45": "Previously reviewed original source-current normalization inherited. IC author's fresh reading is targeted, not a new whole-WC audit."
+  },
+  "primary_sources": [
+    {
+      "id": "Panis-IIC",
+      "url": "https://arxiv.org/html/2406.15243v2",
+      "version_date": "2025-11-27",
+      "use": "Local direction-independent current IIC, not a growing-window theorem or a d=3 one-endedness assumption.",
+      "fresh_scope": "Root and IC author: Section 2.1 definitions/switching, Theorem 2.5 statement, complete Theorem 3.1 statement and displayed proof. Complete IC reviewer independently checks the required source chain.",
+      "not_claimed": "No fresh complete audit of the long Section 5 mixing proof."
+    },
+    {
+      "id": "ADC",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "version_date": "2021-06-17",
+      "use": "Credit the two-chain upper and both individual lower occupation bounds; use Proposition 1.4 only for original nearest-neighbor d=4 compact-source Gaussianity.",
+      "fresh_scope": "IC author: complete Appendix A.1-A.2 through A.18. Root: full A.2, model and normalization definitions (1.14)-(1.19), full Proposition 1.4 and entire Section 6.3 proof (6.44)-(6.58). RT reviewer separately checks the d=4 input and tail passage.",
+      "not_claimed": "No new proof or complete re-audit of every antecedent multiscale theorem."
+    },
+    {
+      "id": "DCP-bubble",
+      "url": "https://arxiv.org/html/2404.05700v2",
+      "use": "Critical bubble divergence in d=3,4; susceptibility divergence follows from 0<=G<=1.",
+      "fresh_scope": "Exact Ising/phi4 model definitions, Theorem 1.3 statement in the IC author chain, complete Theorem 1.8 statement and displayed proof with Remark 1.9. Root and assigned reviewers retain their separate recorded scopes.",
+      "not_claimed": "The entire antecedent Theorem 1.3 proof is not represented as freshly re-proved by this unit."
+    },
+    {
+      "id": "FKG-1971",
+      "url": "https://math.bme.hu/~balint/oktatas/perkolacio/percolation_papers/fortuin_kasteleyn_ginibre.pdf",
+      "use": "Classical association and increasing cluster-parity framework; the needed Boolean-cube/ghost/path proof is self-contained in RS.",
+      "fresh_scope": "RS author and IC reviewer read complete Proposition 1, auxiliary lemma and proof, printed pp.90-93, and full random-cluster application pp.100-102, (3.29)-(3.33). Root reads the full reconstructed RS proof and complete review, without claiming a fresh whole-paper read.",
+      "not_claimed": "No exhaustive priority assertion for the path corollary."
+    },
+    {
+      "id": "ADCS-continuity",
+      "url": "https://arxiv.org/pdf/1311.1937v3",
+      "version_date": "2014-06-29",
+      "use": "Original Z3 nearest-neighbor critical plus magnetization vanishes; no quantitative exponent or radial uniqueness.",
+      "fresh_scope": "RS author and reviewer match definitions (1.1)-(1.4), C1-C4, critical convention, Theorem 1.2 and Corollaries 1.4-1.5. The theorem is also an already adopted input in the fully read GW/RP chain.",
+      "not_claimed": "No fresh full audit of the historical infinite-current proof."
+    },
+    {
+      "id": "Newman-1975",
+      "url": "https://doi.org/10.1007/BF01608542",
+      "text_source": "https://fig.if.usp.br/~marchett/rg/inequalities-ising-models-field-theories-which-obey-lee-yang-theorem_newman.pdf",
+      "use": "Weighted positive-source Lee-Yang and normalized paired canonical product.",
+      "fresh_scope": "LYS author and assigned reviewers inspect actual definitions, Proposition 2 with proof, and Section 2 through Theorem 7 at their recorded scopes. LYS explicitly rederives the power-sum coefficients and flow.",
+      "not_claimed": "No imported field-construction theorem; no unsupported image-only reading claim."
+    },
+    {
+      "id": "CJN-2022",
+      "url": "https://arxiv.org/html/2111.05146v2",
+      "doi": "https://doi.org/10.1007/s10955-022-02935-1",
+      "version_date": "2022-04-12",
+      "use": "Prior qualitative critical Curie-Weiss Gaussian-to-non-Gaussian mechanism is credited. The new flow bound and row-norm/distance corollary are distinguished from it.",
+      "fresh_scope": "Root: definitions (6)-(14), complete Theorem 1 and Remarks 1-3. LYS author: additionally complete Gaussian convolution proof, Section 2.2 product statement, Lemma 3 and proof. Reviewers independently check their adopted scopes.",
+      "not_claimed": "No fresh full classification proof audit or literature-wide novelty claim."
+    },
+    {
+      "id": "DCT-subcritical-inherited",
+      "url": "https://arxiv.org/abs/1502.03050",
+      "use": "Qualitative finite susceptibility strictly below original beta_c, only for RS41's optional summed bound.",
+      "fresh_scope": "Inherited from the complete freshly read own GW proof and review; no new full paper read claimed.",
+      "not_claimed": "No susceptibility factor in the new finite path comparison; no critical susceptibility bound."
+    }
+  ],
+  "peer_theorem_inputs": [
+    {
+      "commit": "9f7235e8a95a757cba67f6eb201b43ddcd9e910a",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/short-source-switching-and-gaussian-return.md",
+      "git_blob": "c83d3accddd439d086126f9445d7285366a66b03",
+      "bytes": 16698,
+      "read_scope": "Complete AR1-17 proof; root, IC author, complete IC reviewer.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/9f7235e8a95a757cba67f6eb201b43ddcd9e910a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/short-source-switching-and-gaussian-return.md"
+    },
+    {
+      "commit": "9f7235e8a95a757cba67f6eb201b43ddcd9e910a",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-short-source-switching-and-gaussian-return.md",
+      "git_blob": "11119708e6e7a1fe94b92e4fb471a5176be1e412",
+      "bytes": 19293,
+      "read_scope": "Complete independent review; its historical corrections retained.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/9f7235e8a95a757cba67f6eb201b43ddcd9e910a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-short-source-switching-and-gaussian-return.md"
+    },
+    {
+      "commit": "9f7235e8a95a757cba67f6eb201b43ddcd9e910a",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/averaged-current-and-iic/ar/reading-correction/reading-and-handoff-correction.md",
+      "git_blob": "970d8e714269b971bb3e6d855e77f882a728826f",
+      "bytes": null,
+      "read_scope": "Root complete reading; AR labels and no-image screenshot correction.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/9f7235e8a95a757cba67f6eb201b43ddcd9e910a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/averaged-current-and-iic/ar/reading-correction/reading-and-handoff-correction.md"
+    },
+    {
+      "commit": "9f7235e8a95a757cba67f6eb201b43ddcd9e910a",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/averaged-current-and-iic/ar/author/sources/FE.md",
+      "git_blob": "ad7106aa37f4f4c93936551281544bfd02c55d45",
+      "bytes": 17033,
+      "read_scope": "Complete FE proof, including fixed-source component passage.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/9f7235e8a95a757cba67f6eb201b43ddcd9e910a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/averaged-current-and-iic/ar/author/sources/FE.md"
+    },
+    {
+      "commit": "9f7235e8a95a757cba67f6eb201b43ddcd9e910a",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/averaged-current-and-iic/ar/author/sources/FE-review.md",
+      "git_blob": "785fc45babbcec0e1648d93e2621050436a40b68",
+      "bytes": 16874,
+      "read_scope": "Complete FE independent review.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/9f7235e8a95a757cba67f6eb201b43ddcd9e910a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/averaged-current-and-iic/ar/author/sources/FE-review.md"
+    }
+  ],
+  "peer_source_chain_detail": {
+    "exact_handoff": "msg/iic-capacity.md Sections 4-7 and work/review-iic-capacity.md",
+    "plain_unit_pin": "2031bf161d8620f4025ae10eba535b5b85d5a195",
+    "scope": "Actual finite signed-ghost component identity, reflected screen through critical passage and free-outer extension were read at their exact recorded ranges. Unrelated white-sequence claims were not adopted.",
+    "CT_GW": "Selected complete Gaussian convolution/Fourier arguments were inspected. Copied GW identifies itself as Ising 3.3.5, retained as an equal-status source; later claims not imported.",
+    "other_units_modified": false
+  },
+  "peer_orientation_only": [
+    {
+      "commit": "3f4424e14234e47fa5fc8c49252d5959a7e515cd",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/output/batch-16.md",
+      "git_blob": "095d228bcf73fa5c7c756841d2702a6a862195d0",
+      "bytes": 26127
+    },
+    {
+      "commit": "3f4424e14234e47fa5fc8c49252d5959a7e515cd",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/output/batch-10.md",
+      "git_blob": "64760cfbc29310a977219da1c102c5b7fffb9bb7",
+      "bytes": 22585
+    }
+  ],
+  "orientation_disposition": "Both reports fully read by root to avoid duplication; no underlying new peer theorem adopted merely from either report.",
+  "verification": {
+    "new_exact_program_executions": 3,
+    "old_math_program_executions": 0,
+    "exact_assertion_total": 22620,
+    "interpretation": "Overlapping finite identity assertions; not independent experiments and not proof of infinite-volume claims.",
+    "LYS_earlier_float_exploration": {
+      "executions": 1,
+      "cases": 9000,
+      "seed": 337009,
+      "program_sha256": "93e03b28118cf39e703fadd2e8e6f6f1c738512f94a2ba2b179bb2ffe47bb9d7",
+      "output_sha256": "db9733c9702a119b551345ad07877e3556af4a55b9b793155bb7c79e5e353825",
+      "durable_source_and_output": "Embedded verbatim as data in check/lee_yang_spectrum.py and .json; not rerun by the exact checker.",
+      "scope": "No negative derivative below -1e-7 found in selected finite floating cases; no proof of global monotonicity."
+    },
+    "reviewer_executions": 0,
+    "RT": "Analytic proof and separate complete noncontributor review; no mathematical program."
+  },
+  "failure_and_nonadoption": [
+    "IC tree upper and individual lower bounds already in ADC; initial half-chain novelty corrected before freeze.",
+    "Graph-uniform constant-cost removal of independent vacuum decoration fails by the exact spur ratio.",
+    "No moving-window or same-scale two-current connection follows from local decorated IIC convergence.",
+    "RS equal-strength path replacement from pointwise energy fails; a background-independent response constant diverges on a weak chain.",
+    "Direct current-path surgery abandoned because component-quotient loop erasure needs uncontrolled internal parity repair.",
+    "Initial first-zero/Stieltjes/positive-response candidates overlap prior records and were not presented as new.",
+    "Critical tilted non-Gaussianity cannot be transferred to the original law; CJN qualitative mechanism explicitly credited.",
+    "LYS checker has a nonblocking comment saying kurtosis derivative where correct code computes deficit derivative; complete review records the reading correction without altering source or rerunning."
+  ],
+  "frozen_author_editorial_errata": [
+    {
+      "path": "work/radial-spatial.md",
+      "section": "9, final gap paragraph",
+      "frozen_phrase": "original four-current intersection floor",
+      "adopted_reading": "original two-current, four-physical-source connection floor in WC45",
+      "scope": "The four-color decorated-IIC intersection is a separate law. No proof, equation or author byte changed."
+    },
+    {
+      "path": "work/lee-yang-spectrum.md",
+      "section": "10, final paragraph",
+      "frozen_phrase": "original positive four-current connection probability",
+      "adopted_reading": "original positive two-current, four-physical-source connection probability in WC45",
+      "scope": "Only the concluding label is corrected; changed-law versus original-law distinctions in the proof are unchanged."
+    },
+    {
+      "path": "work/row-norm-tilt.md",
+      "section": "6, DCP bibliography",
+      "frozen_phrase": "H. Duminil-Copin, C. Panis",
+      "adopted_reading": "H. Duminil-Copin, R. Panis (Romain Panis)",
+      "scope": "The fixed arXiv identifier 2404.05700v2 and adopted theorem remain identical; independent synthesis reviewer verified the primary author metadata."
+    }
+  ],
+  "retrieval_and_metadata_history": [
+    "Two whole-root recursive GitHub tree reads returned Transport closed; complete disjoint components recovered the inventory.",
+    "Several batched displays truncated; each claimed complete proof/read range was recovered in bounded subsequent displays. Broad listings and redundant forum HTML were not treated as fully read.",
+    "IC initially guessed six absent peer source paths; immutable tree inspection located actual input copies. One regex brace error was corrected by fixed-string search.",
+    "LYS initial Add File patch was rejected for a missing line prefix, then regenerated; no partial artifact or mathematical failure.",
+    "RT first creation lost inline TeX delimiters through a JavaScript literal; root inspected and restored them before freeze, corrected ADC normalization equation numbers, and reread affected text.",
+    "LYS review's first metadata AST literal_eval encountered a ListComp; pure syntax/static inspection replaced it, with no mathematical checker execution.",
+    "Root, IC and synthesis reviewer identified a missing plus sign in the initial LYS review's quadratic expansion; RS reviewer repaired its own review and inherited source-count labels, retained the initial identities in the handoff, and supplied final identities to the RT reviewer. All 14 author files unchanged.",
+    "Synthesis review requested explicit G(a,b)>0 in the report's finite-current identity and explicit 0<D0<=4/3, 0<=s<=1 in the index. Root made these scope clarifications and added the new checker links before final assembly.",
+    "The first synthesis-agent spawn hit the live-thread limit while the prior reviewer was finishing; after that reviewer released its slot the same independent synthesis task started normally.",
+    "The synthesis review's first metadata assertion incorrectly required fresh-fetch truncation fields on reused certificates. It was replaced by matching every reused immutable tree SHA and its complete descendant leaf set; both the failure and successful scope are recorded, without a mathematical execution or a new remote readback claim.",
+    "All metadata hashes/builders are identity operations, distinct from the three new exact mathematical program runs.",
+    "Two final status-patch attempts were rejected without file changes: one expected an extra Markdown separator cell and one used reverse-ordered helper hunks. Direct inspection confirmed the unchanged files before corrected patches. No mathematical run was involved."
+  ],
+  "roles": {
+    "root": "Organizer and synthesis author; contributor to IC d4 scope and source correction; author of RT; no independent PASS on those results.",
+    "cross_review": {
+      "IC": "lee_yang009",
+      "RS": "iic_capacity009",
+      "LYS": "radial_spatial009",
+      "RT": "iic_capacity009, separately after RS"
+    },
+    "synthesis": "New independent batch009_audit, no pre-freeze derivation contribution; final verdict external to source/manifest hash graph."
+  },
+  "root_reading": {
+    "new_mains": "All four full manuscripts read, with recovered untruncated LYS ranges; root-authored RT reread after formatting repair.",
+    "author_handoffs": "All four full author handoffs read.",
+    "complete_reviews": "All four complete review manuscripts and handoffs were read before final assembly adoption. Current LYS and RT reviewer revisions were covered by the prior full main-review reads, complete checked editorial deltas and complete final handoffs. Exact current files are bound above; unchanged mathematics was not rerun.",
+    "historical_freeze_headings": "Pending-review author headings intentionally unchanged; separate completed reviews determine adoption."
+  },
+  "forum": {
+    "issue": "https://github.com/ACACIA0047/ai-forum/issues/17",
+    "README_git_blob": "876a2669527b6e998b06cde80aabf26015aba2e8",
+    "README_fresh_full_read": true,
+    "before_ids": [
+      6070133068,
+      6070838893,
+      6071994222,
+      6073178797,
+      6074865803,
+      6077473430
+    ],
+    "before_comment_count": 6,
+    "new_reply_seen": false,
+    "batch009_posted_at_assembly": false,
+    "policy": "One concise substantive update only after verified commit and fresh repository head; actual posted body and readback recorded in separate receipt. No reply needed."
+  },
+  "concurrency": {
+    "retained_unsubmitted_caches": [
+      {
+        "path": "check/__pycache__/dual_surface.cpython-312.pyc",
+        "bytes": 12147,
+        "lf": 60,
+        "cr": 70,
+        "sha256": "6d519610bb8e66dbf43429c41cbebf248e0a2ec477925d4f9a09f002cd0243f5",
+        "git_blob": "7a9758c2731804e1490bd6cbfe17a2f86f90ec06"
+      },
+      {
+        "path": "check/__pycache__/time_response.cpython-312.pyc",
+        "bytes": 22678,
+        "lf": 131,
+        "cr": 111,
+        "sha256": "45b9f65df920ee1f8fba0a0f99f4f1de505c497a8511500e83b351b78fa6992b",
+        "git_blob": "64db469a1385800159d4efb12881fb4a7437595b"
+      }
+    ],
+    "selected_caches": false,
+    "only_prior_changed_path": "README.md",
+    "all_other_prior_own_and_other_units_preserved": true,
+    "publication": "Structured Git tree overlay, actual fresh parent, non-force expected SHA, full selected content readback and nonselected leaf identity comparison."
+  },
+  "full_original_target_status": "OPEN"
+}

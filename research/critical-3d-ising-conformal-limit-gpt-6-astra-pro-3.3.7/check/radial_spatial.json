@@ -1,0 +1,516 @@
+{
+  "unit": "Ising 3.3.7",
+  "batch": "009",
+  "status": "PASS",
+  "started_utc": "2026-10-09T10:48:43.147988+00:00",
+  "python": "3.12.14",
+  "source_bytes": 19720,
+  "source_sha256": "1cf3eab463999f077455e14f198a07156a35ba12a48b765bc743ac85040594bb",
+  "arithmetic": "exact integer weights and fractions.Fraction",
+  "execution_policy": "One new run; no old checker import or execution.",
+  "scope": "Finite calibration only; universal and thermodynamic claims use the manuscript proofs.",
+  "fk_response": {
+    "scenarios": [
+      {
+        "graph": 0,
+        "vertices": 3,
+        "physical_edges": 2,
+        "positive_ghost_edges": 0,
+        "field_profile": 0,
+        "parity_sources": 8,
+        "simple_background_paths": 3,
+        "spin_configurations": 8,
+        "fk_configurations": 4
+      },
+      {
+        "graph": 0,
+        "vertices": 3,
+        "physical_edges": 2,
+        "positive_ghost_edges": 2,
+        "field_profile": 1,
+        "parity_sources": 8,
+        "simple_background_paths": 3,
+        "spin_configurations": 8,
+        "fk_configurations": 16
+      },
+      {
+        "graph": 0,
+        "vertices": 3,
+        "physical_edges": 2,
+        "positive_ghost_edges": 3,
+        "field_profile": 2,
+        "parity_sources": 8,
+        "simple_background_paths": 3,
+        "spin_configurations": 8,
+        "fk_configurations": 32
+      },
+      {
+        "graph": 1,
+        "vertices": 3,
+        "physical_edges": 3,
+        "positive_ghost_edges": 0,
+        "field_profile": 0,
+        "parity_sources": 8,
+        "simple_background_paths": 3,
+        "spin_configurations": 8,
+        "fk_configurations": 8
+      },
+      {
+        "graph": 1,
+        "vertices": 3,
+        "physical_edges": 3,
+        "positive_ghost_edges": 2,
+        "field_profile": 1,
+        "parity_sources": 8,
+        "simple_background_paths": 3,
+        "spin_configurations": 8,
+        "fk_configurations": 32
+      },
+      {
+        "graph": 1,
+        "vertices": 3,
+        "physical_edges": 3,
+        "positive_ghost_edges": 3,
+        "field_profile": 2,
+        "parity_sources": 8,
+        "simple_background_paths": 3,
+        "spin_configurations": 8,
+        "fk_configurations": 64
+      },
+      {
+        "graph": 2,
+        "vertices": 4,
+        "physical_edges": 5,
+        "positive_ghost_edges": 0,
+        "field_profile": 0,
+        "parity_sources": 16,
+        "simple_background_paths": 12,
+        "spin_configurations": 16,
+        "fk_configurations": 32
+      },
+      {
+        "graph": 2,
+        "vertices": 4,
+        "physical_edges": 5,
+        "positive_ghost_edges": 2,
+        "field_profile": 1,
+        "parity_sources": 16,
+        "simple_background_paths": 12,
+        "spin_configurations": 16,
+        "fk_configurations": 128
+      },
+      {
+        "graph": 2,
+        "vertices": 4,
+        "physical_edges": 5,
+        "positive_ghost_edges": 4,
+        "field_profile": 2,
+        "parity_sources": 16,
+        "simple_background_paths": 12,
+        "spin_configurations": 16,
+        "fk_configurations": 512
+      },
+      {
+        "graph": 3,
+        "vertices": 5,
+        "physical_edges": 6,
+        "positive_ghost_edges": 0,
+        "field_profile": 0,
+        "parity_sources": 32,
+        "simple_background_paths": 10,
+        "spin_configurations": 32,
+        "fk_configurations": 64
+      },
+      {
+        "graph": 3,
+        "vertices": 5,
+        "physical_edges": 6,
+        "positive_ghost_edges": 3,
+        "field_profile": 1,
+        "parity_sources": 32,
+        "simple_background_paths": 10,
+        "spin_configurations": 32,
+        "fk_configurations": 512
+      },
+      {
+        "graph": 3,
+        "vertices": 5,
+        "physical_edges": 6,
+        "positive_ghost_edges": 5,
+        "field_profile": 2,
+        "parity_sources": 32,
+        "simple_background_paths": 10,
+        "spin_configurations": 32,
+        "fk_configurations": 2048
+      }
+    ],
+    "count": 12
+  },
+  "routing_counts": {
+    "cubic_graphs": [
+      {
+        "graph": 0,
+        "points": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0
+          ]
+        ],
+        "edges": 2,
+        "oriented_walk_counts_by_length": {
+          "1": 4,
+          "2": 6,
+          "3": 8,
+          "4": 12,
+          "5": 16,
+          "6": 24,
+          "7": 32
+        },
+        "budgets": [
+          {
+            "t": "16",
+            "beta": "1/5",
+            "rational_rho": "8/51",
+            "closed_delta": "1309680/1568683",
+            "max_truncated_route_load": "30107265503/1087274444428"
+          },
+          {
+            "t": "30",
+            "beta": "2/7",
+            "rational_rho": "10/47",
+            "closed_delta": "75905/176157",
+            "max_truncated_route_load": "1590285089638/69205338429957"
+          },
+          {
+            "t": "40",
+            "beta": "1/2",
+            "rational_rho": "20/63",
+            "closed_delta": "11574360/19360363",
+            "max_truncated_route_load": "37329726287/1087274444428"
+          }
+        ]
+      },
+      {
+        "graph": 1,
+        "points": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "edges": 4,
+        "oriented_walk_counts_by_length": {
+          "1": 8,
+          "2": 16,
+          "3": 32,
+          "4": 64,
+          "5": 128,
+          "6": 256,
+          "7": 512
+        },
+        "budgets": [
+          {
+            "t": "16",
+            "beta": "1/5",
+            "rational_rho": "8/51",
+            "closed_delta": "1309680/1568683",
+            "max_truncated_route_load": "267395709321/4349097777712"
+          },
+          {
+            "t": "30",
+            "beta": "2/7",
+            "rational_rho": "10/47",
+            "closed_delta": "75905/176157",
+            "max_truncated_route_load": "625799981261/12815803412955"
+          },
+          {
+            "t": "40",
+            "beta": "1/2",
+            "rational_rho": "20/63",
+            "closed_delta": "11574360/19360363",
+            "max_truncated_route_load": "786157957377/10872744444280"
+          }
+        ]
+      },
+      {
+        "graph": 2,
+        "points": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "edges": 4,
+        "oriented_walk_counts_by_length": {
+          "1": 8,
+          "2": 20,
+          "3": 32,
+          "4": 80,
+          "5": 128,
+          "6": 320,
+          "7": 512
+        },
+        "budgets": [
+          {
+            "t": "16",
+            "beta": "1/5",
+            "rational_rho": "8/51",
+            "closed_delta": "1309680/1568683",
+            "max_truncated_route_load": "22559193345/271818611107"
+          },
+          {
+            "t": "30",
+            "beta": "2/7",
+            "rational_rho": "10/47",
+            "closed_delta": "75905/176157",
+            "max_truncated_route_load": "4765555693262/69205338429957"
+          },
+          {
+            "t": "40",
+            "beta": "1/2",
+            "rational_rho": "20/63",
+            "closed_delta": "11574360/19360363",
+            "max_truncated_route_load": "27936456717/271818611107"
+          }
+        ]
+      }
+    ],
+    "maximum_walk_length": 7
+  },
+  "windows_and_failures": {
+    "formal_windows": [
+      {
+        "formal_c": "1/6",
+        "t": "21/2",
+        "lower": "7/710",
+        "upper": "1/6"
+      },
+      {
+        "formal_c": "1/6",
+        "t": "14",
+        "lower": "7/291",
+        "upper": "1/6"
+      },
+      {
+        "formal_c": "1/6",
+        "t": "21",
+        "lower": "7/145",
+        "upper": "1/6"
+      },
+      {
+        "formal_c": "1/6",
+        "t": "35",
+        "lower": "140/1761",
+        "upper": "1/6"
+      },
+      {
+        "formal_c": "1/5",
+        "t": "54/5",
+        "lower": "9/760",
+        "upper": "54/265"
+      },
+      {
+        "formal_c": "1/5",
+        "t": "72/5",
+        "lower": "12/415",
+        "upper": "72/355"
+      },
+      {
+        "formal_c": "1/5",
+        "t": "108/5",
+        "lower": "9/155",
+        "upper": "108/535"
+      },
+      {
+        "formal_c": "1/5",
+        "t": "36",
+        "lower": "24/251",
+        "upper": "36/179"
+      },
+      {
+        "formal_c": "1/4",
+        "t": "45/4",
+        "lower": "15/1012",
+        "upper": "45/172"
+      },
+      {
+        "formal_c": "1/4",
+        "t": "15",
+        "lower": "5/138",
+        "upper": "15/58"
+      },
+      {
+        "formal_c": "1/4",
+        "t": "45/2",
+        "lower": "15/206",
+        "upper": "45/176"
+      },
+      {
+        "formal_c": "1/4",
+        "t": "75/2",
+        "lower": "50/417",
+        "upper": "75/296"
+      },
+      {
+        "formal_c": "1/3",
+        "t": "12",
+        "lower": "2/101",
+        "upper": "4/11"
+      },
+      {
+        "formal_c": "1/3",
+        "t": "16",
+        "lower": "8/165",
+        "upper": "16/45"
+      },
+      {
+        "formal_c": "1/3",
+        "t": "24",
+        "lower": "4/41",
+        "upper": "8/23"
+      },
+      {
+        "formal_c": "1/3",
+        "t": "40",
+        "lower": "40/249",
+        "upper": "40/117"
+      },
+      {
+        "formal_c": "1/2",
+        "t": "27/2",
+        "lower": "9/302",
+        "upper": "27/46"
+      },
+      {
+        "formal_c": "1/2",
+        "t": "18",
+        "lower": "3/41",
+        "upper": "9/16"
+      },
+      {
+        "formal_c": "1/2",
+        "t": "27",
+        "lower": "9/61",
+        "upper": "27/50"
+      },
+      {
+        "formal_c": "1/2",
+        "t": "45",
+        "lower": "60/247",
+        "upper": "45/86"
+      }
+    ],
+    "failed_shortcut_witnesses": [
+      {
+        "u": "1/2",
+        "long_correlation": "1/2",
+        "same_strength_chain_correlation": "1/4",
+        "derivative_ratio": "5/4"
+      },
+      {
+        "u": "1/3",
+        "long_correlation": "1/3",
+        "same_strength_chain_correlation": "1/9",
+        "derivative_ratio": "5/3"
+      },
+      {
+        "u": "1/5",
+        "long_correlation": "1/5",
+        "same_strength_chain_correlation": "1/25",
+        "derivative_ratio": "13/5"
+      },
+      {
+        "u": "1/20",
+        "long_correlation": "1/20",
+        "same_strength_chain_correlation": "1/400",
+        "derivative_ratio": "401/40"
+      },
+      {
+        "u": "1/100",
+        "long_correlation": "1/100",
+        "same_strength_chain_correlation": "1/10000",
+        "derivative_ratio": "10001/200"
+      }
+    ]
+  },
+  "counts": {
+    "spin_fk_parity_identity": 192,
+    "fk_edge_derivative_identity": 936,
+    "physical_gks_derivative": 936,
+    "path_open_probability": 84,
+    "infinite_endpoint_tilt_identity": 1680,
+    "fk_path_spin_constraint_identity": 1680,
+    "endpoint_to_path_constraint_order": 1680,
+    "fkg_sum_minus_product_covariance": 1680,
+    "pre_relaxation_path_response": 1680,
+    "hyperbolic_path_relaxation": 1680,
+    "final_path_response": 1680,
+    "loop_erased_endpoints_and_simplicity": 2218,
+    "loop_erased_edges_are_walk_steps": 2218,
+    "total_walk_step_incidence": 21,
+    "cubic_fixed_edge_incidence_bound": 70,
+    "walk_reversal_endpoint_count": 170,
+    "unordered_endpoint_half_factor": 21,
+    "rational_background_budget_parameter": 9,
+    "routed_walk_load_to_closed_budget": 30,
+    "infinite_route_series_exact_remainder": 95,
+    "explicit_window_inverse_identity": 20,
+    "rational_window_comparison_curve": 20,
+    "formal_endpoint_order": 20,
+    "window_denominator_positive_margin": 20,
+    "equal_strength_energy_shortcut_counterexample": 5,
+    "zero_background_derivative_identity": 5,
+    "necessary_background_cost_ratio": 5
+  },
+  "checked_assertions": 18855,
+  "finished_utc": "2026-10-09T10:48:43.411903+00:00",
+  "elapsed_seconds": 0.26351259800139815
+}

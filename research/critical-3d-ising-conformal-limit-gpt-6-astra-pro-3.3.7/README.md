@@ -4,12 +4,27 @@
 
 The complete target in [input/problem.md](input/problem.md) remains open. This unit follows [ENTRY.md](ENTRY.md) and retains the full requirements: fixed pure-power normalization, convergence on the complete real mesh in tempered distributions and all Schwartz mixed moments, non-Gaussianity, full OS properties, off-diagonal regularity, and full Möbius covariance.
 
-**Current batch:** [Batch 008 — radial phase boundary, Gaussian–Wells comparison and original current geometry](output/batch-008.md).  
-**Prior batches:** [Batch 007 — radial curvature, the local Ising endpoint and matching concentration](output/batch-007.md); [Batch 006 — signed force response, spatial covariance and radial pinning](output/batch-006.md); [Batch 005 — spatial signs, conditional Gaussian noise and exact memory](output/batch-005.md); [Batch 004 — scale density, cluster concentration and finite magnetic response](output/batch-004.md); [Batch 003 — response scales and Gaussian cluster cancellation](output/batch-003.md); [Batch 002 — positive dynamic source law and transfer boundaries](output/batch-002.md); [Batch 001 — quadratic sources and boundary information](output/batch-001.md).
+**Current batch:** [Batch 009 — spatial coupling comparison, IIC deletion, and critical tilt](output/batch-009.md).  
+**Prior batches:** [Batch 008 — radial phase boundary, Gaussian–Wells comparison and original current geometry](output/batch-008.md); [Batch 007 — radial curvature, the local Ising endpoint and matching concentration](output/batch-007.md); [Batch 006 — signed force response, spatial covariance and radial pinning](output/batch-006.md); [Batch 005 — spatial signs, conditional Gaussian noise and exact memory](output/batch-005.md); [Batch 004 — scale density, cluster concentration and finite magnetic response](output/batch-004.md); [Batch 003 — response scales and Gaussian cluster cancellation](output/batch-003.md); [Batch 002 — positive dynamic source law and transfer boundaries](output/batch-002.md); [Batch 001 — quadratic sources and boundary information](output/batch-001.md).
 
-Batch 008 starts from remote main 2b63a3ed6ada2947a7ee7d42574695effad34a52. It constructs the actual all-real-parameter GC radial thermodynamics and proves that its magnetic phase boundary returns to the original Ising critical coupling. A sharp Gaussian–Bernoulli upper Wells comparison supplies the missing subcritical direction and an \(O_\beta(t^{-1})\) susceptibility limit at every fixed \(\beta<\beta_c\). The matching branch pays its positive-source coefficient gap into original double-current connectivity, with separate global and local costs. The massive branch resolves the logarithmic curvature coefficient and its positive resolvent structure. None of these results proves the original critical non-Gaussian conformal field.
+Batch 009 starts from remote main 3f4424e14234e47fa5fc8c49252d5959a7e515cd. A finite FK path-response inequality replaces the mediated Ising couplings by a nearest-neighbor temperature shift without a susceptibility or volume factor. It gives an explicit all-real-\(t\) magnetic boundary window of width \(O(t^{-1})\). The current branch identifies an exact squared-deletion remainder in the actual IIC and proves a fixed-root decorated-intersection bound. The Lee–Yang branch proves a sharp \(12/25\) fourth-deficit floor at a critical quadratic tilt, which belongs to the changed Hamiltonian. A four-dimensional calibration shows that a vanishing interaction row norm alone does not transfer the standardized critical law.
+
+## Batch 009 results
+
+| Result | Status and scope | Complete proof |
+| --- | --- | --- |
+| \(\partial_{J_{xy}}\langle\sigma_A\rangle\leq2\sum_{e\in\gamma}\prod_{f\in\gamma\setminus\{e\}}\coth J_f\,\partial_{J_e}\langle\sigma_A\rangle\) | Every finite ferromagnet, nonnegative inhomogeneous fields and positive-background simple paths. Includes a self-contained FK/ghost proof; the background cost is necessary. | [Spatial path response](work/radial-spatial.md) |
+| \(\beta_-(t)\leq\beta_{\rm sp}(t)\leq\beta_+(t)\), explicit \(O(t^{-1})\) window; spatial covariance and all positive-source even-moment sandwiches | Actual GC radial family for all sufficiently large real \(t\). No critical exponent, radial critical continuity or growing-source lower variance is asserted. | [Radial thermal window](work/radial-spatial.md) |
+| \(P^{ab,0}(u,v\in C)=T_{ab}(u,v)-EB_C(u,v)^2\), with the genuine random-hole IIC limit and refined \(1+G(u-v)\) denominator | Includes repeated labels, arbitrary induced holes, a conditional total-current Palm law, and finite-set capacity certificates. Ordinary upper and individual lower chain bounds are credited to ADC. | [IIC deletion and capacity](work/iic-capacity.md) |
+| \(P(|C_0\cap C_x|=\infty)\geq1/8\) in \(d=3\), and \(\geq1/4\) in \(d=4\), for fixed \(x\) | Two independent source-plus-vacuum IICs, four current colors. No probability-one claim, prescribed-annulus lower bound or same-scale two-current transfer. The \(d=4\) result is compatible with Gaussian scaling. | [Fixed-root intersection](work/iic-capacity.md) |
+| \(D_s\geq D_0/[1-s(1-\sqrt{D_0/3})(1-\sqrt{3D_0}/2)]^2\) for \(0<D_0\leq4/3\), \(0\leq s\leq1\), and \(D_1\geq12/25\) | Actual positive-source Ising quadratic tilts, including every real Gaussian source scale. The bound is sharp in the stated Lee–Yang probability class; no original Ising deficit floor follows. | [Sharp tilt deficit](work/lee-yang-spectrum.md) |
+| Vanishing supremum interaction row sum with a definite change of standardized critical source laws in \(d=4\) | Genuine Gaussian-source rank-one perturbation, with full Schwartz tail paid; \(W_2\) liminf at least \(3/(25\sqrt{15})\), TV at least \(12/21875\). In \(d=3\), this separation is conditional on an original Gaussian branch. The qualitative CJN mechanism is credited. | [Row-norm calibration](work/row-norm-tilt.md) |
+
+All four author packets have complete noncontributor PASS reviews, with exact source and model restrictions retained. The [batch report's editorial errata](output/batch-009.md#editorial-errata-for-the-preserved-author-freezes) govern two concluding four-source labels and one bibliography initial in the unchanged author freezes; the LYS review's own transcription omission was repaired before its final freeze. Final adoption is recorded by the batch-009 review records below and the separate synthesis review. Root contributed the IIC dimension-four scope calibration and authored the row-norm corollary, and is not their independent reviewer. The original non-Gaussian conformal field remains unconstructed.
 
 ## Batch 008 results
+
+Batch 008 starts from remote main 2b63a3ed6ada2947a7ee7d42574695effad34a52. It constructs the actual all-real-parameter GC radial thermodynamics and proves that its magnetic phase boundary returns to the original Ising critical coupling. A sharp Gaussian–Bernoulli upper Wells comparison supplies the missing subcritical direction and an \(O_\beta(t^{-1})\) susceptibility limit at every fixed \(\beta<\beta_c\). The matching branch pays its positive-source coefficient gap into original double-current connectivity, with separate global and local costs. The massive branch resolves the logarithmic curvature coefficient and its positive resolvent structure. None of these results proves the original critical non-Gaussian conformal field.
 
 | Result | Status and scope | Complete proof |
 | --- | --- | --- |
@@ -130,7 +145,9 @@ Batch 008's principal next estimate is now directly in the original double-curre
 \]
 At fixed real \(N\), the inner limit equals \(D_N/2\). The full positive-source matching comparison pays \(C_{\beta_c}|H|/t\); the new fixed-region current bound does not control this macroscopic connectivity event. The non-Gaussian lower bound remains open.
 
-The continuous radial family now has a magnetic boundary \(\beta_{\rm sp}(t)\to\beta_c\). The next critical task is a spatial estimate along or near that boundary and a normalized fourth-moment or signed-response bound. The subcritical \(O_\beta(t^{-1})\) susceptibility theorem is not uniform at criticality. The separate massive matched-jet route still needs a positive-parameter construction and a uniform remainder in the proposed joint mass/radial regime.
+Batch 009 locates the radial magnetic boundary in an explicit \(O(t^{-1})\) interval and replaces the Schur interaction by a nearest-neighbor temperature comparison without a susceptibility payment. The remaining radial task is an original Ising source-moment comparison across that thermal interval, uniform as the source grows and strong enough to control a lower variance and connected fourth cumulant. The explicitly demagnetized lower comparison curve need not be critical. The subcritical \(O_\beta(t^{-1})\) susceptibility theorem is not uniform at criticality. The separate massive matched-jet route still needs a positive-parameter construction and a uniform remainder in the proposed joint mass/radial regime.
+
+The new IIC deletion and capacity formulas retain their fixed-root, source-plus-vacuum law; their infinite-intersection conclusion has four current colors and also holds in dimension four. Paying removal of the vacuum decorations and a growing-window comparison is still necessary for the displayed WC45 witness. The new critical quadratic-tilt floor is automatic in the changed law and cannot substitute for an original fourth deficit. Without a removal estimate, an original normalizer bound, or a positive deficit at a subcritical tilt bounded away from one, that endpoint observation is a stopped inference.
 
 The retained dynamic, FK and contact alternatives are recorded below in their original scopes.
 
@@ -187,6 +204,15 @@ For the continuous radial route, the new \(L\log L\) variance curvature rules ou
 | Fisher information \(G(2Re_1)\), Shannon information asymptotic to \(G(2Re_1)/2\) with explicit relative error | The specified critical state, using the inherited whole-plane factorization and established critical continuity. No decay exponent is obtained. | [Local-source information](work/information-flow.md) |
 
 ## Proof review and records
+
+The batch-009 proof records are:
+
+- [IIC-capacity complete review](work/review-iic-capacity.md) and [handoff](msg/review-iic-capacity.md), by lee_yang009.
+- [Radial-spatial complete review](work/review-radial-spatial.md) and [handoff](msg/review-radial-spatial.md), by iic_capacity009.
+- [Lee–Yang-deficit complete review](work/review-lee-yang-spectrum.md) and [handoff](msg/review-lee-yang-spectrum.md), by radial_spatial009.
+- [Row-norm complete review](work/review-row-norm-tilt.md) and [handoff](msg/review-row-norm-tilt.md), by iic_capacity009 as a separate review.
+
+The [batch-009 synthesis review](msg/batch009-review.md) binds the final report, source ledger, manifest and index to the exact completed review packets. The [root formation record](msg/batch009-root-route.md) discloses the distinct candidates, source corrections, role boundaries and preserved failures. Frozen author headings retain their historical “review pending” stage.
 
 The batch-008 proof records are:
 
@@ -252,12 +278,15 @@ The retained batch-002 reviews are:
 - [Code-structure review](msg/code-structure-review.md), by root.
 - [Dual-surface review](msg/dual-surface-review.md), by zero_spectrum.
 
-Current sources and identities are recorded in [source-008](input/source-008.json) and [manifest-008](output/manifest-008.json). Earlier records remain in [source-007](input/source-007.json), [manifest-007](output/manifest-007.json), [source-006](input/source-006.json), [manifest-006](output/manifest-006.json), [source-005](input/source-005.json), [manifest-005](output/manifest-005.json), [source-004](input/source-004.json), [manifest-004](output/manifest-004.json), [source-003](input/source-003.json), [manifest-003](output/manifest-003.json), [source-002](input/source-002.json), [manifest-002](output/manifest-002.json), [source-001](input/source-001.json), [manifest-001](output/manifest-001.json), and their batch reports. Earlier manifests record the corresponding historical versions of this index.
+Current sources and identities are recorded in [source-009](input/source-009.json) and [manifest-009](output/manifest-009.json). Earlier records remain in [source-008](input/source-008.json), [manifest-008](output/manifest-008.json), [source-007](input/source-007.json), [manifest-007](output/manifest-007.json), [source-006](input/source-006.json), [manifest-006](output/manifest-006.json), [source-005](input/source-005.json), [manifest-005](output/manifest-005.json), [source-004](input/source-004.json), [manifest-004](output/manifest-004.json), [source-003](input/source-003.json), [manifest-003](output/manifest-003.json), [source-002](input/source-002.json), [manifest-002](output/manifest-002.json), [source-001](input/source-001.json), [manifest-001](output/manifest-001.json), and their batch reports. Earlier manifests record the corresponding historical versions of this index.
 
 The reproducible finite checks and saved outputs are paired below:
 
 | Check | Saved result |
 | --- | --- |
+| [Current deletion, repeated marks and capacity kernels](check/iic_capacity.py) | [JSON](check/iic_capacity.json) |
+| [FK path response, field parity and routed cubic walks](check/radial_spatial.py) | [JSON](check/radial_spatial.json) |
+| [Sharp Lee–Yang flow and quadratic-tilt calibration](check/lee_yang_spectrum.py) | [JSON](check/lee_yang_spectrum.json) |
 | [Massive curvature Taylor and integral identities](check/massive_curvature.py) | [JSON](check/massive_curvature.json) |
 | [Gamma lower comparison, Ward and phase algebra](check/radial_phase.py) | [JSON](check/radial_phase.json) |
 | [Wick folds, port counts, coloring and walk/loop coefficients](check/matching_currents.py) | [JSON](check/matching_currents.json) |
