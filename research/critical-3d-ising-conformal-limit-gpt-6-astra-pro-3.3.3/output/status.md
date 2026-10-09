@@ -48,6 +48,12 @@ foundation_audit 作者、transport_review 完整非作者审稿，CK1–18 PASS
 
 CP/KR/CO 作者分别为 new_unit_intake / transport_review / foundation_audit，完整非作者审稿分别为 foundation_audit / new_unit_intake / transport_review，均 PASS、零必改。八冻结包194件、六规范正文保持原字节；[报告](continuation-core-occupation-2026-10-09.md)、[采用审计](../input/core-occupation-source-audit.md)、[清单](../input/core-occupation-source-manifest.json)、[来源包](../input/core-occupation/README.md)和[Gaussian 实际成功回执](../input/core-occupation/gaussian-interface-publication-receipt.json)列明全部范围。P32 guarded fixed-R KL 可积性已经付清，但其所需率与本批无权逆折扣仍未付；原全实唯一非高斯共形极限仍 OPEN。
 
+## 第110批：原 NS 的局部核响应与完整源时钟
+
+[PCC](../work/common-prefix-core-response-capture.md)与[完整非作者审稿](../work/review-common-prefix-core-response-capture.md)全部 PCC1–33 PASS。新完整四源 clock 不遗漏碰撞；projected gate 的实际根连接、源平方与 canonical 比例的有限质量预算给出同一原记录上的空间、时钟、弱源及非零 transverse parity 响应。原 P 命中概率至少 Bp^(-1/rp)；有 P39 原 H/IP-H 时同时位于定性 h_R→∞ 之后、O(λ_R) 之前，固定 horizon/diagonal 信用归属 P39。
+
+真正终末完成使用 L_k−L_{k+1}，OC 仍仅给 ∫(ell+q)dF≤Bp(δ_R/t²)^rp；本批没有得到 odd-spin 正重叠、逆源成本、TIP 命中、固定 Binder 下界或全共形极限。[报告](continuation-common-prefix-core-response-2026-10-09.md)、[来源审计](../input/common-prefix-core-response-source-audit.md)、[身份与范围](../input/common-prefix-core-response-intake/source-identities.json)、[冻结四原件](../input/common-prefix-core-response-intake/frozen-manuscripts.json)、[前批实际收据](../input/publication-batch109.json)给出精确边界。只增本 unit 与三索引纯插入，其他并行条目保持原字节；原始问题 OPEN。
+
 ## 第109批：保留平方源权的完整奇后验
 
 [SOA](../work/squared-source-complete-odd-allocation-budget.md)与[完整非作者审稿](../work/review-squared-source-complete-odd-allocation-budget.md)通过SOA1–21及未编号证明，零必修。真正全奇后验在strict spin-\(G\) radius \(\kappa<1\)、有限 \(J=\operatorname{Tr}K^2\) 下由 \(A_e(1-\kappa^2)^{-1}e^{J/(1-\kappa^2)}\mathcal P(\kappa^2,J)\) 支付，允许 \(J>1\)；真实分母和迹指数未删。原Gaussian源在明确direct精度与trace域给完整nonlinear odd energy \(O(R^{-1})\)／\(R^{-1+o(1)}\)。QNB/PS分母、DL系数、QAB小J、QNC已有plane rate及SOC原source ceiling保留原归属。
