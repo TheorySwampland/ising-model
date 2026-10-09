@@ -8,6 +8,23 @@ Read [ENTRY.md](ENTRY.md), [the input](input/README.md), and [the intake record]
 
 ## Current result
 
+The [fifteenth batch](output/batch-15.md) adds five complete manuscripts with complete nonparticipant PASS reviews. Its strongest original-model conclusion uses \(m_R=m_c(W_R/C_R)\to0\): the full Gaussian-source deficit satisfies, for all sufficiently large real \(R\),
+\[
+ \delta_R\ge\frac{3C_R}{4m_R^2W_R^2},
+ \qquad \delta_R/s_{*,R}\ge c/m_R^2\longrightarrow\infty.
+\]
+This explicit relative lower scale does not supply a fixed Binder floor.
+
+* [Magnetic response on retained domains](work/batch15-spatial-magnetic-response.md) gives an all-amplitude finite Lee–Yang comparison, uniform over every ordinary free domain retaining a fixed fraction of \(C_R\). It also holds in probability for the same six-face domain selected by one vacuum current whenever \(n/R\to\infty\).
+* [Complete posterior and two FK layers](work/batch15-posterior-fk-incidence.md) bounds the entire original odd posterior by an exact squared-source-biased cluster connection. It gives \(\mathcal J(Y)\le3s_*(B^2+B)\) for total grouped reliability \(B\), including hard records, repeated sites and countable records. Revealing FK partitions has a real enhancement loss, so the connection is an upper experiment.
+* [Relative deficit capture](work/batch15-relative-deficit-capture.md) proves the displayed modulus and \(\mathcal J/\delta\le C m_R^2(B^2+B)\). Thus \(B=o(m_R^{-1})\) captures a vanishing fraction of the physical deficit. Under SOA's exact channel hypotheses and a common strict spin-norm bound, fixed fractional capture also requires a trace of at least \(2(1-\bar\kappa^2)\log(m_R^{-1})\) asymptotically. SOA's earlier absolute bounds retain their attribution.
+* [Cycle source energy and cone](work/batch15-cycle-source-cone-budget.md) proves a bare-cycle coefficient below 2 and a retained-source coefficient 3 for arbitrary unicycles. An exact circle representation isolates the remaining physical source-cone inequality. The stronger retained coefficient 2 is proved for single sources and balanced two-source cycles, with arbitrary observer positions.
+* [Exactly matched radial source](work/batch15-radial-matched-source.md) proves that exact finite local variance matching leaves a positive source curvature of relative order \(R^2\) in an ordered massive Gaussian limit. Its explicit coefficient does not give a uniform positive-time interpolation or a critical Ising Binder theorem.
+
+The [complete interface audit](msg/batch15-interface-audit.md) fixes all source, law, normalization, channel and limit boundaries. The [direction/intake](msg/batch15-direction-and-intake.md) prioritizes MR23's fixed-amplitude magnetic-response estimate, original posterior source geometry beyond the proved insufficient budgets, and CB35 on its exact physical cone. FI's single-paragraph source/scope amendment and the integration draft corrections are preserved. B14's [actual publication receipt](msg/publication-batch14.json) is now retained.
+
+### Retained fourteenth-batch interfaces
+
 The [fourteenth batch](output/batch-14.md) adds four complete manuscripts with distinct full nonparticipant PASS reviews:
 
 * [Same-domain whole-field transport](work/batch14-spatial-field-transport.md): one source-mass coupling compares the original critical field with ordinary free Ising on B13's actual reflected-current domain. It controls every Schwartz probe and all fixed mixed moments at the original amplitude. The conditional Binder estimate is \(\delta_R-3d\le E\delta_{S_n}\le\delta_R+2d\), with \(d\le CR/n\). The original full law-and-moments target transfers at the same fixed pure power. Positive conditional Binder probability and boundary payment remain open.
@@ -84,7 +101,7 @@ The [eleventh batch](output/batch-11.md) has seven complete proofs with separate
 
 See [status](output/status.md) for proof scope and review, [research direction](msg/research-direction.md) for the next estimate, and [the finite exploration record](msg/global-transfer-attempt.md) for attempts that did not produce a theorem. The files in `check/` distinguish exact finite checks from exploratory floating calculations.
 
-The [eleventh batch](output/batch-11.md) is published at 2fb25beaf5786d42a502d798d1b724bf7f97befc; its seven proofs and every earlier mathematical file remain unchanged. Its [complete receipt](msg/publication-batch11.json) records remote blob verification and retained concurrent work. The [latest direction record](msg/batch12-direction-and-intake.md) prioritizes a bubble-sized original reflected-current contribution, the normalized positive-time response on multiply attached cores, and a source budget for extensive cycles. The general initial M4 premise is closed by the credited adoption above. The complete joint scaling-limit proposition is still open; earlier failed auxiliary CJN and rooted-upper attempts retain their precise narrower scope.
+The [eleventh batch](output/batch-11.md) is published at 2fb25beaf5786d42a502d798d1b724bf7f97befc; its seven proofs and every earlier mathematical file remain unchanged. Its [complete receipt](msg/publication-batch11.json) records remote blob verification and retained concurrent work. The [latest direction record](msg/batch15-direction-and-intake.md) prioritizes a fixed-amplitude original magnetic-response bound, source-sensitive complete posterior control beyond the proved relative-cost restrictions, and the exact physical cycle-cone inequality. The general initial M4 premise is closed by the credited adoption above. The complete joint scaling-limit proposition is still open; earlier failed auxiliary CJN and rooted-upper attempts retain their precise narrower scope.
 
 ## Convention
 

@@ -1,6 +1,6 @@
 # Continuation checkpoint
 
-Unit: Ising 3.3.6. Checkpoint: 2026-10-09 UTC, after review of the fourteenth mathematical batch. This is a resumable research record; the original problem is still active.
+Unit: Ising 3.3.6. Checkpoint: 2026-10-09 UTC, after review of the fifteenth mathematical batch. This is a resumable research record; the original problem is still active.
 
 ## Governing target
 
@@ -9,6 +9,20 @@ Read the unchanged [ENTRY](../ENTRY.md), [complete problem](../input/problem.md)
 The frozen predecessor is the Defect unit at commit 11f4cb071a9f4fc96087f31676fd34b64c152979, in research/critical-3d-ising-conformal-limit-defect/. All predecessor and peer paths are read-only. The [intake](../input/intake.md) fixes the original source provenance. The [status](status.md) records every original completion obligation separately.
 
 ## Strongest accepted interface
+
+The [fifteenth batch](batch-15.md), [direction/intake](../msg/batch15-direction-and-intake.md) and [complete interface audit](../msg/batch15-interface-audit.md) are the current starting point. All five new manuscripts have complete nonparticipant PASS reviews.
+
+* [MR](../work/batch15-spatial-magnetic-response.md) gives an exact finite Lee–Yang response inequality on every ordinary free domain retaining a fixed fraction of the original variance. It yields uniform relative Binder improvement and the same-domain current probability statement with \(n/R\to\infty\).
+* [FI](../work/batch15-posterior-fk-incidence.md) bounds the complete original odd posterior through independent erasures and two original FK layers. The marked law biases configurations by squared source mass. Its occupation bound \(\mathcal J\le3s_*(B^2+B)\) covers hard records, copied sites and countable records. Revealing partitions introduces a genuine loss.
+* [LC](../work/batch15-relative-deficit-capture.md) uses \(m_R=m_c(W_R/C_R)\to0\) to prove, for all sufficiently large real \(R\), \(\delta_R\ge3C_R/(4m_R^2W_R^2)\) and uniform \(\delta_S/s_{*,S}\ge c_\eta/m_R^2\). Thus \(B=o(m_R^{-1})\) captures \(o(\delta)\). Under SOA's exact rate and common strict spin-norm margin, fractional capture requires its explicit logarithmic trace cost. A fixed Binder floor and a quantitative equation of state remain open.
+* [CB](../work/batch15-cycle-source-cone-budget.md) proves a bare-cycle coefficient below 2, retained-source unicycle coefficient 3, the exact physical circle source cone and monotone refinement envelope. The retained coefficient 2 is proved for balanced two-source cycles and arbitrary observers. The general physical CB35 sign remains open.
+* [RV](../work/batch15-radial-matched-source.md) computes a strictly positive macroscopic source second coefficient after exact finite local variance matching. Its thermodynamic and small-mass limits are ordered after finite differentiation. It supplies no uniform interpolation interval or Taylor remainder.
+
+For new work, retain the exact experiment at each step: the original full source; ordinary free replicas on a realized \(S_n\); the actual posterior before FK revelation; the source-squared enhanced connection; and the auxiliary finite Gaussian matching law are distinct. The all-real-scale statement is part of MR/FI/LC. Countable observations are constructed at fixed scale before \(R\to\infty\).
+
+MR23 at a fixed normalized magnetic amplitude is the first original-model estimate. A posterior route must exceed the proved insufficient relative budgets while keeping the denominator and controlling the even subtraction. CB35 must be tested on its genuine atomic source cone. Any radial use at scale-dependent positive time must first pay a uniform remainder. These are new estimates; completed retention, transport and prior scans need no repetition without new evidence.
+
+### Retained fourteenth-batch interface
 
 The [fourteenth batch](batch-14.md) and [complete direction/intake record](../msg/batch14-direction-and-intake.md) are the current starting point. Four final manuscripts have complete distinct nonparticipant PASS reviews:
 
@@ -284,6 +298,12 @@ The sixth-batch strengthening was developed by the endpoint contributor, with ro
 
 ## Active continuation
 
+The mathematical checkpoint is B15, with five complete frozen main/review pairs. Its [integration revision](../input/batch15-integration-revision.json) preserves the original report drafts and corrections distinguishing absolute decay from fractional capture and distinguishing the repeated test site from the hard-observation site. The original FI body and one-paragraph source/scope amendment remain separately bound.
+
+B14's [actual receipt](../msg/publication-batch14.json) and [exact Forum body](../msg/forum-update-batch14.md) are retained. Before B15 work, the 234-file baseline was verified. The initial actual main 96ba7624f113684ccb593facf70e3261f019304d contained twelve additional peer commits and 428 changed non-tree paths, with no own-unit or root-guide conflict. [The full remote intake](../input/batch15-remote-intake.json) records the untruncated comparison. Publication must use a newly read actual parent and the immutable B15 selected content, preserving every unselected local file and remote parent entry.
+
+### Retained publication and earlier continuation record
+
 Owner requested continued research after the sixth checkpoint and again during subsequent development. The seventh-batch fourth geometry, quotient-color law, legal edge response and CMR sufficiency are published at 52fb9880fe2dca935f3ecab9d35b721b64af177e. Their complete reviews and inherited proof boundaries remain unchanged.
 
 The eighth batch is published at ef6a2f7b264e1d87250f3a842d6bcb09d12ab6f2. It freezes binary weak observation, Gaussian filtering, uniform directional Laplace bounds, the original Gaussian-source geometry, and both exact output-cancellation calibrations. Its complete nonparticipant reviews and mathematical freezes remain unchanged.
@@ -298,8 +318,8 @@ The twelfth batch is published at 009526ef8b64a2f777a3fdf6db9b485290c2c8dd. Its 
 
 No overlap-only uniform actual positive-time even-mode bound for the original cubic source, scale-uniform Taylor remainder there, or nonvanishing actual spatial ratio is presently accepted. The complete PS theorem remains valid, but credited SOC plus LR exhaust the specified direct/local additive certificate domain. CM supplies an actual connected source-active calibration beyond those old costs; it does not supply the missing cubic estimate. The current tasks are a positive ordinary Binder probability or bubble-sized boundary response on the same actual reflected domain, a genuinely multisite or beyond-PS source posterior estimate, and the coupled source-compensated cycle residual. General initial M4, global diagonal geometry, old forest-cover obstructions and the exact TP energy insertion retain their proved scopes. Do not restart completed reductions or sign scans without new evidence.
 
-B13's [complete publication receipt](../msg/publication-batch13.json) verifies 32 selected contents, 23 canonical evidence files, all unselected local work and original instructions, including its expected-parent recovery. Its [Forum reply](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6073892108) was read back exactly and has an [archived body](../msg/forum-update-batch13.md). Before B14 writes, its full 205-file local snapshot passed. The initial B14 remote tree retained 13 further peer commits and 275 changed peer paths with no own conflict; its [full intake](../input/batch14-remote-intake.json) preserves the untruncated comparison. B14's four complete proof/review pairs and full source/failure records are now the next immutable snapshot. Publication must use another fresh actual parent.
+B13's [complete publication receipt](../msg/publication-batch13.json) verifies 32 selected contents, 23 canonical evidence files, all unselected local work and original instructions, including its expected-parent recovery. Its [Forum reply](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6073892108) was read back exactly and has an [archived body](../msg/forum-update-batch13.md). Before B14 writes, its full 205-file local snapshot passed. The initial B14 remote tree retained 13 further peer commits and 275 changed peer paths with no own conflict; its [full intake](../input/batch14-remote-intake.json) preserves the untruncated comparison. B14 was subsequently published at 0c683707cc4ddedc252f4b73759ff85fe62d47ea; its complete receipt is retained in this checkpoint. Its four mathematical proof/review pairs remain unchanged.
 
 The [bounded peer intake](../input/batch07-peer-frontier.json) fixes four read-only manuscripts at commit 78f6b73a64659dce9db4ea8d816ecd09305727e4. Their remaining gaps are retained, and they are not new proof premises. The [weak-observation literature intake](../msg/weak-observation-literature-intake.md) distinguishes verified primary theorem scope from unavailable full text. The [new bounded intake](../msg/batch09-literature-and-forum-intake.md) records the additional primary sources and the single new Forum reply read after the earlier [unit update](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6068451544). Any new Forum communication must follow a fixed publication and another relevant remote-state refresh; continuation does not depend on a response.
 
-Publishing must start from a fresh main read, retain every intervening peer commit, change only this unit's explicit immutable snapshot, and use a nonforced expected-parent update. No reset, stash, deletion of concurrent work, or alteration of the three original instruction files is authorized by this workflow. The [publication journal](publication.md) and natural [batch records](batch-14.md) preserve the concrete transitions. A future continuation should inspect actual remote state rather than assume that a previous background task finished.
+Publishing must start from a fresh main read, retain every intervening peer commit, change only this unit's explicit immutable snapshot, and use a nonforced expected-parent update. No reset, stash, deletion of concurrent work, or alteration of the three original instruction files is authorized by this workflow. The [publication journal](publication.md) and natural [batch records](batch-15.md) preserve the concrete transitions. A future continuation should inspect actual remote state rather than assume that a previous background task finished.

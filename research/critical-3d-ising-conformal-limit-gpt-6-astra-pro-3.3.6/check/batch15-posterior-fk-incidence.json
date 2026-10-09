@@ -1,0 +1,162 @@
+{
+  "purpose": "Fresh exact rational development check; not a proof or scale experiment.",
+  "graph": "connected nearest-neighbor cubic plaquette with four edges",
+  "tanh_couplings": [
+    "1/3",
+    "1/2",
+    "2/5",
+    "1/4"
+  ],
+  "source": [
+    "1",
+    "2",
+    "3",
+    "1/2"
+  ],
+  "copy_sites": [
+    0,
+    1,
+    2,
+    3,
+    0
+  ],
+  "copy_biases": [
+    "1/2",
+    "1/3",
+    "2/3",
+    "1",
+    "2/5"
+  ],
+  "copy_reliabilities": [
+    "1/4",
+    "1/9",
+    "4/9",
+    "1",
+    "4/25"
+  ],
+  "grouped_erasure_probabilities": [
+    "37/100",
+    "1/9",
+    "4/9",
+    "1"
+  ],
+  "original_C": "6295/244",
+  "original_spin_response_s": [
+    "108241/383995",
+    "249001/383995",
+    "244205/307196",
+    "106276/383995"
+  ],
+  "source_squared_cluster_occupation_zeta": [
+    "2933/6295",
+    "4843/6295",
+    "10861/12590",
+    "3089/6295"
+  ],
+  "energies": {
+    "actual_noisy": "353804381007544772862998414161418281560619099980842545417779973781906359953593863701782711/939235334528756482223252715923118876337138758843529408591211836799817469331811411590853125",
+    "actual_erasure": "1486303716538666101105898234284528420737/3857808776427500455795063724199805500000",
+    "fk_enhanced_exact": "2904395371/5349648375",
+    "both_source_roots_hit_exact": "3090031699/5349648375",
+    "root_hit_union_upper": "505289583181/320978902500"
+  },
+  "decimal_display_only": {
+    "actual_noisy": 0.3766940701661947,
+    "actual_erasure": 0.38527148510327364,
+    "fk_enhanced": 0.5429133220367964,
+    "both_roots_hit": 0.5776139817787557
+  },
+  "counts": {
+    "spin_configurations": 16,
+    "overlap_configurations": 16,
+    "noisy_positive_atoms": 32,
+    "positive_copy_masks": 16,
+    "fk_configurations": 16,
+    "cluster_color_posterior_instances": 4096,
+    "incidence_cycle_instances": 6,
+    "local_gain_cases": 9
+  },
+  "singleton_loss": [
+    {
+      "site": 0,
+      "original": "11716114081/147452160025",
+      "enhanced": "8602489/39627025",
+      "strict_enhancement": true
+    },
+    {
+      "site": 1,
+      "original": "62001498001/147452160025",
+      "enhanced": "23454649/39627025",
+      "strict_enhancement": true
+    },
+    {
+      "site": 2,
+      "original": "59636082025/94369382416",
+      "enhanced": "117961321/158508100",
+      "strict_enhancement": true
+    },
+    {
+      "site": 3,
+      "original": "11294588176/147452160025",
+      "enhanced": "9541921/39627025",
+      "strict_enhancement": true
+    }
+  ],
+  "local_gain_cases": [
+    {
+      "mean": "-3/5",
+      "bias": "1/4",
+      "gain": "100/19159",
+      "erasure_upper": "25/3136"
+    },
+    {
+      "mean": "-3/5",
+      "bias": "2/3",
+      "gain": "400/9261",
+      "erasure_upper": "25/441"
+    },
+    {
+      "mean": "-3/5",
+      "bias": "1",
+      "gain": "25/196",
+      "erasure_upper": "25/196"
+    },
+    {
+      "mean": "0",
+      "bias": "1/4",
+      "gain": "1/196",
+      "erasure_upper": "1/196"
+    },
+    {
+      "mean": "0",
+      "bias": "2/3",
+      "gain": "16/441",
+      "erasure_upper": "16/441"
+    },
+    {
+      "mean": "0",
+      "bias": "1",
+      "gain": "4/49",
+      "erasure_upper": "4/49"
+    },
+    {
+      "mean": "2/3",
+      "bias": "1/4",
+      "gain": "9/1715",
+      "erasure_upper": "9/980"
+    },
+    {
+      "mean": "2/3",
+      "bias": "2/3",
+      "gain": "144/3185",
+      "erasure_upper": "16/245"
+    },
+    {
+      "mean": "2/3",
+      "bias": "1",
+      "gain": "36/245",
+      "erasure_upper": "36/245"
+    }
+  ],
+  "all_assertions_pass": true
+}
