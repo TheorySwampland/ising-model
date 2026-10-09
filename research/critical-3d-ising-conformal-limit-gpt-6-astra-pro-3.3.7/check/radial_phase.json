@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "unit": "Ising 3.3.7",
+  "batch": "008",
+  "branch": "radial-phase",
+  "arithmetic": "exact Python fractions.Fraction and integer polynomials",
+  "counts": {
+    "gamma_direct_vs_cumulant_and_nonnegative": 255,
+    "canonical_radius_first_centered_moment_zero": 15,
+    "wells_all_mixed_moments_total_degree_at_most_16": 2295,
+    "wells_odd_odd_subcases": 540,
+    "one_site_mgf_ode_coefficients": 65,
+    "doubled_monomial_difference_coefficients": 16,
+    "higher_ward_edge_polynomial_identities": 12,
+    "exact_temperature_rescaling_and_contraction": 30,
+    "wells_thermal_threshold_equalities": 11
+  },
+  "limits": [
+    "Finite coefficient checks only; all-order Gamma/Wells positivity is analytic.",
+    "No proof by finite checking of Gaussian domination, Gibbs limits, uniqueness, or phase transitions.",
+    "No numerical value of the original critical inverse temperature was used.",
+    "No old checker was imported or executed."
+  ],
+  "executed_at_utc": "2026-10-09T07:51:07.723269+00:00",
+  "python_version": "3.12.14",
+  "checker_sha256": "4bfa9df6e2b40f2b5e038b83be3d024e0230ef038d10fee495229fcefe8fc89d"
+}

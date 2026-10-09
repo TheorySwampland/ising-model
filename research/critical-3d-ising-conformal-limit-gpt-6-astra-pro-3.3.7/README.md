@@ -4,12 +4,27 @@
 
 The complete target in [input/problem.md](input/problem.md) remains open. This unit follows [ENTRY.md](ENTRY.md) and retains the full requirements: fixed pure-power normalization, convergence on the complete real mesh in tempered distributions and all Schwartz mixed moments, non-Gaussianity, full OS properties, off-diagonal regularity, and full Möbius covariance.
 
-**Current batch:** [Batch 007 — radial curvature, the local Ising endpoint and matching concentration](output/batch-007.md).  
-**Prior batches:** [Batch 006 — signed force response, spatial covariance and radial pinning](output/batch-006.md); [Batch 005 — spatial signs, conditional Gaussian noise and exact memory](output/batch-005.md); [Batch 004 — scale density, cluster concentration and finite magnetic response](output/batch-004.md); [Batch 003 — response scales and Gaussian cluster cancellation](output/batch-003.md); [Batch 002 — positive dynamic source law and transfer boundaries](output/batch-002.md); [Batch 001 — quadratic sources and boundary information](output/batch-001.md).
+**Current batch:** [Batch 008 — radial phase boundary, Gaussian–Wells comparison and original current geometry](output/batch-008.md).  
+**Prior batches:** [Batch 007 — radial curvature, the local Ising endpoint and matching concentration](output/batch-007.md); [Batch 006 — signed force response, spatial covariance and radial pinning](output/batch-006.md); [Batch 005 — spatial signs, conditional Gaussian noise and exact memory](output/batch-005.md); [Batch 004 — scale density, cluster concentration and finite magnetic response](output/batch-004.md); [Batch 003 — response scales and Gaussian cluster cancellation](output/batch-003.md); [Batch 002 — positive dynamic source law and transfer boundaries](output/batch-002.md); [Batch 001 — quadratic sources and boundary information](output/batch-001.md).
 
-Batch 007 starts from remote main 3b9e1c32f0f16780ef15d6362e03fcaba241851e. It proves the complete second response of the radial covariance and its original-cubic \(L\log L\) cost, a volume-uniform local hard-endpoint expansion with an unavoidable distance-two correction, an even-integer Wick-matching representation with a uniform original-coupling Gaussian-fraction bound, and a complete scalar Kummer-zero classification with an all-order Hankel obstruction. These mechanisms identify the remaining spatial matching gap and the need for scale-dependent radial tuning. The complete original field problem remains open.
+Batch 008 starts from remote main 2b63a3ed6ada2947a7ee7d42574695effad34a52. It constructs the actual all-real-parameter GC radial thermodynamics and proves that its magnetic phase boundary returns to the original Ising critical coupling. A sharp Gaussian–Bernoulli upper Wells comparison supplies the missing subcritical direction and an \(O_\beta(t^{-1})\) susceptibility limit at every fixed \(\beta<\beta_c\). The matching branch pays its positive-source coefficient gap into original double-current connectivity, with separate global and local costs. The massive branch resolves the logarithmic curvature coefficient and its positive resolvent structure. None of these results proves the original critical non-Gaussian conformal field.
+
+## Batch 008 results
+
+| Result | Status and scope | Complete proof |
+| --- | --- | --- |
+| Actual positive-\(t\) GC exhaustion, DLR kernels, moment bounds, and \(m_{\rm sp}=p'(0+)\) | Zero-exterior family with \(q=t+6\beta\), all real \(t>0\). An upper-interval magnetic phase boundary exists; no general Gibbs uniqueness or radial critical continuity is asserted. | [Radial thermodynamics](work/radial-phase.md) |
+| \(\rho_{t,q}\preceq_{\rm W}\operatorname{Law}(a\varepsilon+q^{-1/2}Z)\) iff \(qa^2\ge t\), with an optimal Bernoulli lower comparison | Complete mixed-moment order including unequal odd indices, with unbounded-tail integrability. The optimal Bernoulli lower law and the least-amplitude Gaussian upper law both have the radial one-site variance \((t+1)/q\). This does not restore Lee–Yang zeros to non-even radial parameters. | [Lower comparison](work/radial-phase.md), [Gaussian–Wells upper comparison](work/gaussian-wells.md) |
+| \(\beta_{\rm sp}(t)\to\beta_c\) through all real \(t\), and \(\chi_{\rm rad}(t,\beta)=\chi_\beta+O_\beta(t^{-1})\) | The upper comparison integrates to an Ising interaction with added row budget \(36\beta^2/(t+6\beta)\). The actual subcritical susceptibility pays this budget; an all-field pressure bound excludes spontaneous magnetization. The susceptibility error is only at fixed \(\beta<\beta_c\). | [Phase closure and susceptibility](work/gaussian-wells.md) |
+| Matching gap \(=(2/3)\mathbf P(\mathcal C_4)+O(|H|/t)\), and \(\lvert D_{t,H}-D^I_H\rvert\le3\min\{1,C_{\beta_c}|H|/t\}\) | Actual original nearest-neighbor current, even \(t\), all nonzero positive sources, with actual variance normalization. The \(2/3\) comes from conditional port pairing plus GF(2) coloring. No positive connectivity floor is proved. | [Matching-to-current proof](work/matching-currents.md) |
+| Exact nearest-neighbor walk plus independent loop lift; local error \(C_{\beta_c}|S|/t\) | Fixed observed edge region, independent of the containing volume. Native radial current has joint fixed-edge TV convergence for arbitrary real \(t\to\infty,H\uparrow\mathbb Z^3\). A macroscopic connection event still needs a separate estimate. | [Physical current lift](work/matching-currents.md) |
+| \(\psi_m(m\xi)=a_\beta I(|\xi|)+O_R(m)\), explicit local finite part, and \(I(\sqrt s)=\int_9^\infty \frac{s}{s+r}\frac{1-3/\sqrt r}{2r}\,dr\) | Finite radial second derivatives, then volume at fixed mass, then mass removal. At fixed nonzero lattice momentum a logarithmic obstruction remains. The matched multiplier and \(\log(4/3)\) difference overlap the already checked 3.3.6 RV result and are credited accordingly. | [Massive curvature](work/massive-curvature.md) |
+
+All four frozen proofs have complete nonauthor PASS records. Root authored GW and disclosed contributions or mechanism discussions in RP, WC and MC; root supplies no independent PASS on these branches. A separate new synthesis reviewer checks the final assembly. The two-character RP formula repair, the initial GW checker dependency failure and its matrix-only resumption, and the exact peer overlap are preserved.
 
 ## Batch 007 results
+
+Batch 007 starts from remote main 3b9e1c32f0f16780ef15d6362e03fcaba241851e. It proves the complete second response of the radial covariance and its original-cubic \(L\log L\) cost, a volume-uniform local hard-endpoint expansion with an unavoidable distance-two correction, an even-integer Wick-matching representation with a uniform original-coupling Gaussian-fraction bound, and a complete scalar Kummer-zero classification with an all-order Hankel obstruction. These mechanisms identify the remaining spatial matching gap and the need for scale-dependent radial tuning. The complete original field problem remains open.
 
 | Result | Status and scope | Complete proof |
 | --- | --- | --- |
@@ -107,6 +122,18 @@ For every real \(N\ge1\), use
  Y_N=\sum_x\frac{w_N(x)}{\sqrt{V_N}}\sigma_x,\quad
  D_N=3-EY_N^4.
 \]
+Batch 008's principal next estimate is now directly in the original double-current law:
+\[
+ \liminf_{N\to\infty}\liminf_{H\uparrow\mathbb Z^3}
+ \mathbf P_{J_H}^{b_{H,N},b_{H,N}}(\mathcal C_4)>0,
+ \qquad b_{H,N}(x)=\mathbf1_H(x)w_N(x).
+\]
+At fixed real \(N\), the inner limit equals \(D_N/2\). The full positive-source matching comparison pays \(C_{\beta_c}|H|/t\); the new fixed-region current bound does not control this macroscopic connectivity event. The non-Gaussian lower bound remains open.
+
+The continuous radial family now has a magnetic boundary \(\beta_{\rm sp}(t)\to\beta_c\). The next critical task is a spatial estimate along or near that boundary and a normalized fourth-moment or signed-response bound. The subcritical \(O_\beta(t^{-1})\) susceptibility theorem is not uniform at criticality. The separate massive matched-jet route still needs a positive-parameter construction and a uniform remainder in the proposed joint mass/radial regime.
+
+The retained dynamic, FK and contact alternatives are recorded below in their original scopes.
+
 Let \(\rho_N(t)=\langle Y_N,P_tY_N\rangle\), and prepare the actual initial source field by \(d\mu_{N,h}/d\mu=e^{hY_N}/Ee^{hY_N}\). Its post-pulse mean is \(m_N(h,t)=E_{\mu_{N,h}}P_tY_N\). Batch 004 proves
 \[
  D_N/9-2\sqrt{1-\rho_N(t)}
@@ -160,6 +187,15 @@ For the continuous radial route, the new \(L\log L\) variance curvature rules ou
 | Fisher information \(G(2Re_1)\), Shannon information asymptotic to \(G(2Re_1)/2\) with explicit relative error | The specified critical state, using the inherited whole-plane factorization and established critical continuity. No decay exponent is obtained. | [Local-source information](work/information-flow.md) |
 
 ## Proof review and records
+
+The batch-008 proof records are:
+
+- [Radial-phase review](msg/review-radial-phase.md), by massive_curvature008, covering RP1–RP45 and its exact two-plus-sign repair.
+- [Gaussian–Wells review](msg/review-gaussian-wells.md), by massive_curvature008, covering GW1–GW38 as a separate new proof, including the actual pressure argument and fixed-subcritical susceptibility squeeze.
+- [Matching-current review](msg/review-matching-currents.md), by radial_phase008, covering WC1–WC45 and both local and global error budgets.
+- [Massive-curvature review](msg/review-massive-curvature.md), by matching_currents008, covering MC1–MC36 and the precise checked overlap with 3.3.6 RV.
+
+The [batch-008 synthesis review](msg/batch008-review.md), by the separately assigned batch008_audit, binds the final report, source ledger, manifest and index to the frozen packages and complete nonauthor reviews. Its concrete report-only corrections are reversibly recorded in the source ledger. Frozen author “awaiting review” headings describe their author-freeze stage; adoption is determined by the separately bound final reviews.
 
 The batch-007 proof records are:
 
@@ -216,12 +252,16 @@ The retained batch-002 reviews are:
 - [Code-structure review](msg/code-structure-review.md), by root.
 - [Dual-surface review](msg/dual-surface-review.md), by zero_spectrum.
 
-Current sources and identities are recorded in [source-007](input/source-007.json) and [manifest-007](output/manifest-007.json). Earlier records remain in [source-006](input/source-006.json), [manifest-006](output/manifest-006.json), [source-005](input/source-005.json), [manifest-005](output/manifest-005.json), [source-004](input/source-004.json), [manifest-004](output/manifest-004.json), [source-003](input/source-003.json), [manifest-003](output/manifest-003.json), [source-002](input/source-002.json), [manifest-002](output/manifest-002.json), [source-001](input/source-001.json), [manifest-001](output/manifest-001.json), and their batch reports. Earlier manifests record the corresponding historical versions of this index.
+Current sources and identities are recorded in [source-008](input/source-008.json) and [manifest-008](output/manifest-008.json). Earlier records remain in [source-007](input/source-007.json), [manifest-007](output/manifest-007.json), [source-006](input/source-006.json), [manifest-006](output/manifest-006.json), [source-005](input/source-005.json), [manifest-005](output/manifest-005.json), [source-004](input/source-004.json), [manifest-004](output/manifest-004.json), [source-003](input/source-003.json), [manifest-003](output/manifest-003.json), [source-002](input/source-002.json), [manifest-002](output/manifest-002.json), [source-001](input/source-001.json), [manifest-001](output/manifest-001.json), and their batch reports. Earlier manifests record the corresponding historical versions of this index.
 
 The reproducible finite checks and saved outputs are paired below:
 
 | Check | Saved result |
 | --- | --- |
+| [Massive curvature Taylor and integral identities](check/massive_curvature.py) | [JSON](check/massive_curvature.json) |
+| [Gamma lower comparison, Ward and phase algebra](check/radial_phase.py) | [JSON](check/radial_phase.json) |
+| [Wick folds, port counts, coloring and walk/loop coefficients](check/matching_currents.py) | [JSON](check/matching_currents.json) |
+| [Noncentral Gamma cone and Gaussian–Ising comparison](check/gaussian_wells.py) | [JSON](check/gaussian_wells.json), [preserved first failure and source](check/gaussian_wells-first-run.json) |
 | [Second radial response and Hermite pairings](check/radial_curvature.py) | [JSON](check/radial_curvature.json) |
 | [Local radial primitive and distance-two response](check/radial_endpoint.py) | [JSON](check/radial_endpoint.json) |
 | [Wick matchings, Gaussian fraction and exact failures](check/radial_matching.py) | [JSON](check/radial_matching.json) |

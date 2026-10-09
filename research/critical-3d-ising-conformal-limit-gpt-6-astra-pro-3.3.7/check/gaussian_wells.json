@@ -1,0 +1,37 @@
+{
+  "unit": "Ising 3.3.7",
+  "batch": "008",
+  "manuscript": "work/gaussian-wells.md",
+  "status": "PASS",
+  "executed_at_utc": "2026-10-09T08:02:11.056611+00:00",
+  "python": "3.12.14",
+  "checker_sha256": "6410d8029c73f671274abf7c7e6194293385c62b8a7bdf714860fb79ee6e835d",
+  "counts": {
+    "budget_scalar_identities": 18,
+    "direct_wells_coefficients": 7200,
+    "exact_schur_and_resolvent_identities": 48,
+    "finite_graph_row_cost_checks": 36,
+    "gaussian_square_vs_nc_cumulants": 1368,
+    "matched_variance_and_fourth_cumulants": 72,
+    "necessary_threshold_violations": 21,
+    "odd_wells_cone_identities": 1800,
+    "positive_derivative_mixture_identities": 2520,
+    "power_tilted_mixed_moment_identities": 3240
+  },
+  "total_asserted_cases": 16323,
+  "scope": "Exact rational algebra only; no thermodynamic inference, numerical beta_c, susceptibility fit, or proof by finite sampling.",
+  "execution_history": [
+    {
+      "stage": "scalar checks completed during first invocation",
+      "first_run_record": "gaussian_wells-first-run.json",
+      "first_run_record_sha256": "bb432bcb16e6179b405dd35c4dbc194ecb75088df5b5cf06f21b3eded743bc94",
+      "scalar_prefix_unchanged": true,
+      "repeated_scalar_checks": false,
+      "counts_provenance": "Reconstructed from the fixed loop lengths in the preserved source. The observed traceback occurs in matrix_checks after scalar_checks returned without assertion failure; no counts file had been written before that import."
+    },
+    {
+      "stage": "matrix checks completed with standard-library exact Fraction arithmetic"
+    }
+  ],
+  "execution_policy": "The saved history identifies a complete run or a resumed matrix stage; independent review does not rerun completed mathematical checks."
+}
