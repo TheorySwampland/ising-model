@@ -1,6 +1,30 @@
 # Reproducible checks and their scope
 
-These checks accompany Ising 3.3.8 batches 01–06. The universal results are proved in the manuscripts and their independent reviews. Finite enumeration verifies algebra and calibrates failure examples; it is not a simulation or proof of the critical three-dimensional scaling limit.
+These checks accompany Ising 3.3.8 batches 01–07. The universal results are proved in the manuscripts and their independent reviews. Finite enumeration verifies algebra and calibrates failure examples; it is not a simulation or proof of the critical three-dimensional scaling limit.
+
+## Batch 07
+
+**New mathematical programs executed: zero. Old checker reruns: zero.**
+The four new manuscripts and the free-block testing contribution are
+analytic proofs, each with a complete nonauthor review. The finite cube
+cosine spectrum and resistance bound, original DLR lower bound,
+Dirichlet harmonic identities, concentration constants, root-measure
+uniqueness and Abel inverses were reconstructed in writing, without
+finite graph scans or numerical exponent estimates.
+
+The full reviews and their actual prerequisite roles are indexed in
+[the batch-07 report](../output/batch-07.md). Root's coauthor checks for
+HG, RE and MR are not independent votes. Root's nonauthor reviews of the
+new SP and FB arguments separately disclose authorship of the HG and
+RE/FW predecessors and use those predecessors' distinct nonauthor
+reviews. No old successful computation was repeated without new evidence.
+
+File hashes, literal line counts, relative links, Git tree identities,
+unchanged-unit checks and immutable publication readbacks are metadata
+checks only. They are not mathematical programs and do not validate a
+critical exponent, a fixed pure-power amplitude, a macro non-Gaussian
+floor, or full-sequence convergence. The conditional magnetic power and
+regular-variation inputs remain explicitly unproved.
 
 ## Batch 06
 
