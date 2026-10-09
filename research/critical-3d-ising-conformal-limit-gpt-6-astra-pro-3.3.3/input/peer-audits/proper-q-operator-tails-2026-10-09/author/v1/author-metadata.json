@@ -1,0 +1,229 @@
+{
+  "schema": "Ising-3.3.3/QBT-author-source-freeze-v1",
+  "title": "Operator-sensitive proper-Q root tails and loss-weighted terminal transport",
+  "repository": "ACACIA0047/ising-model",
+  "logical_directory": "proper-q-operator-tails/",
+  "status": "Author candidate; pending complete independent nonauthor review; original problem OPEN.",
+  "prepared_utc": "2026-10-09 13:52:07 UTC",
+  "author": "/root/review_native_initial_cost (NI), sole new-proof author",
+  "roles": {
+    "root": "Supplied task/direction and published-source navigation only. No new QBT formula, proof step, draft or repair was transmitted to or supplied by root before pair freeze. Root's earlier CQT authorship remains disclosed if root later reviews QBT.",
+    "NI": "QOM sole author and prior complete CQT reviewer. Those earlier roles confer no independent review of QBT. SB/IM and their ancestors retain their source authorships.",
+    "other_agents": "No other agent received the new QBT proof before pair freeze or contributed a new proof step.",
+    "review_count_new": 0,
+    "ancestor_review_votes_added": 0
+  },
+  "main": {
+    "logical_filename": "operator-sensitive-proper-q-root-tails-and-terminal-transport.md",
+    "bytes": 16716,
+    "LF": 201,
+    "sha256": "9d2951c3acc5738ba9610b3e129eaa54f9f8d35c0e09a324bb920f114a38ba48",
+    "git_blob": "ca614a631e32eec655a2ce7489c341edfc49a31d",
+    "CR": 0,
+    "final_LF": true,
+    "numbered_displays": "QBT1–QBT19, each once; all unnumbered proofs included"
+  },
+  "mathematical_scope": {
+    "finite": "Any finite loopless free zero-field ferromagnetic Ising graph with finite nonnegative pair couplings, disconnected or singular covariance allowed; nonzero nonnegative source; all ordered physical mark collisions retained.",
+    "actual_law": "Proper-Q four physical marks with prior w_a w_b w_x w_y g(abxy)/(c V^2), conditional exactly two integer currents (abxy,empty). Positive total support includes positive even edges.",
+    "new_bounds": "Operator-sensitive exponential/two-regime tail of the complete root mass; real-order moments; root-mass-squared against any genuine record variable U in [0,1]; actual CQT terminal deletion and fresh-spin weighted L2 contract.",
+    "critical_passage": "Fixed finite source/marks, free outer boxes via CQT's complete-record theorem, then fixed full ell1 source. No source-scale uniform TV or simultaneous R/volume limit.",
+    "source_scale": "Full Gaussian at every fixed real R>=1 for f=lambda and the scalar bounds. Logarithmic B/lambda^2 control and the sufficient vanishing regime only on the already existing SQ sequence.",
+    "limits_not_paid": [
+      "unconditional squared normalized root-mass uniform integrability",
+      "removal of the SQ logarithm",
+      "DCI positive Y upper bound from a mass moment",
+      "inverse remaining-source moments",
+      "P/Q completion exchange",
+      "identification of fresh free spins with current-conditioned spins",
+      "late original completed chi",
+      "positive native odd or Binder floor",
+      "fixed pure-power normalization or full conformal limit"
+    ]
+  },
+  "written_checks": [
+    "QBT1–4: positive normalizers; physical source prior sums to EX^4; PSD/nonnegative Schur bound on source support gives ||K||op<=f; zero source coordinates and singular covariance cause no division.",
+    "QBT5–7: retain QOM's full-four-mark color identity with genuine nonnegative X^4 tilt; single-character switching includes repeated physical labels; conditional Jensen before full averaging; only nonnegative-source Wick majorant used.",
+    "QBT8–10: finite Gaussian bilinear integration and nonnegative even series; trace logarithm bounded with actual operator scale; Cauchy–Schwarz uses EX^8<=105V^4; 21 is a noncentered prefactor.",
+    "QBT11–12: analytic Markov choice min(u/(4B),1/(4f)), both regimes including the matching point; scalar gamma integrals for all real p>=1.",
+    "QBT13: actual arbitrary record U; layer cake with min(q,tail), threshold sqrt(8B log(21/q))+8f log(21/q), all constants paid; q=0, q=1 and repeated roots included; factors 4 and 16 retained.",
+    "Section4: source cutoff law changes through genuine mark mixture only; masses bounded by W at each fixed source; B converges absolutely; finite-source supremum rows increase to full f; scalar exponential passage avoids event atoms.",
+    "QBT14–16: same Gaussian row f=lambda, genuine CQT T and two different actual deletions, unchanged source and V; ell in [0,1] and its old proper-Q mean cap; monotonicity of q log and q log^2 on (0,1].",
+    "QBT17: condition on the complete actual current record, then use CQT's fresh source-adapted spin kernel; exact conditional source cost V ell, not a conditional spin assertion; same kernel gives dominated signed probes.",
+    "QBT18–19: logarithm only on actual SQ; epsilon comparable with delta near zero; explicit rate sufficient but its existence is not asserted; comparison with fixed-p QOM is a numerical rate contract, not an Ising rate theorem."
+  ],
+  "source_binding": {
+    "actual_navigation_head": "858d631248beab3d95d620b7bd8f63a357fa3aaa",
+    "returned_tree": "92210abaf63a8bc78963c609fcea34706b071764",
+    "method": "Actual GitHub ref and commit objects fetched. No whole recursive tree was fetched for this bounded continuation. Inputs below are exact remote blobs or fixed commit/path responses, with full strings retained and four identities recomputed.",
+    "late_root_publication_not_rebound": "Root later reported QOM B127 c961c0b62aeb260a826e81f3a788861304df91ad and SUI B128 a6ed2a38481997dcbd4820c3a05e4c8ffa6f2a5a. This manuscript continues to bind its actual frozen inputs; those notifications are not new source readings."
+  },
+  "sources": [
+    {
+      "name": "QOM author main",
+      "logical_source": "proper-q-overlap-moments/proper-q-root-moments-through-replica-overlap.md",
+      "identity": {
+        "bytes": 16281,
+        "LF": 190,
+        "sha256": "f8a52b3cac66c90488bbcbecdb6197b620cec85066c057df5f0748874a850490",
+        "git_blob": "32134d085b28584984f1b945fc4e36097daa043b"
+      },
+      "role": "NI earlier author",
+      "actual_reading_scope": "Retained own complete 190-LF authorship/self-read; freshly fetched and all 190 LF actually displayed/read in this continuation, again after draft preparation.",
+      "use": "Exact proper-Q/color identity QOM7–10, repeated Wick/EX8, Gaussian bilinear representation, fixed-source passage, SQ B bound QOM17. New proof does not claim these as new."
+    },
+    {
+      "name": "QOM author source/freeze",
+      "logical_source": "proper-q-overlap-moments/source-and-freeze.json",
+      "identity": {
+        "bytes": 20943,
+        "LF": 341,
+        "sha256": "454424605b848423b03e2fe18cb078562df2aed4f1ef425381254ea92b856457",
+        "git_blob": "db32dbcfc585fd5fe588dc689a69e1effead276d"
+      },
+      "role": "Earlier own metadata",
+      "actual_reading_scope": "Earlier complete authored/read 341 LF retained. Fresh object refetch and identity; current displayed metadata return had a small truncation, so no new complete semantic reread is claimed. Source rows/main/roles explicitly selected again.",
+      "use": "Identity, earlier roles, exact ancestor locations and reading history; not a new mathematical premise."
+    },
+    {
+      "name": "QOM complete nonauthor review",
+      "logical_source": "review-proper-q-overlap-moments/review-proper-q-root-moments-through-replica-overlap.md",
+      "identity": {
+        "bytes": 23571,
+        "LF": 174,
+        "sha256": "1aa172fb03fa010f7703e045e9ebabfb4ddeaa79c08c0a5a3f99a3f24b0139f8",
+        "git_blob": "a29fe58c0a114dfd03b295cf6f1b65347094a153"
+      },
+      "role": "TGT independent reviewer of QOM",
+      "actual_reading_scope": "Complete 174 LF actually read and accepted at 13:11:40 UTC before this new continuation; fresh complete raw refetch and identity at 13:43:35 UTC, without claiming a new full semantic reread.",
+      "use": "Existing QOM review/limitations. This does not review QBT."
+    },
+    {
+      "name": "CQT-v2 main",
+      "logical_source": "complete-proper-q-critical-records-and-terminal-transport.md",
+      "identity": {
+        "bytes": 18706,
+        "LF": 164,
+        "sha256": "feb4cbc5ee510e551b0721f98042ba9feb66e14268ad811cc5cb97239f3ee5ec",
+        "git_blob": "d43842809ada02736780ca11bd7bfb99a2581187"
+      },
+      "role": "Root author; NI earlier complete reviewer",
+      "actual_reading_scope": "Retained prior full review; fresh all 164 LF displayed/read in this continuation, including full terminal rule, ell1/outer-box limits and Section5 coupling.",
+      "use": "Complete actual component/terminal law and CQT5, CQT11–12 source-adapted fresh-spin cost. FE/QVL/OQ/MC/KS dependencies are used through CQT, not relabeled as fresh independent ancestor reviews."
+    },
+    {
+      "name": "CQT complete review",
+      "logical_source": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-complete-proper-q-critical-records-and-terminal-transport.md",
+      "identity": {
+        "bytes": 22851,
+        "LF": 112,
+        "sha256": "d716033a8d6e82f78704e978015853c56a286dbcc09334c8e1c769f9a153c02f",
+        "git_blob": "94cf5bc6fa001c6a6a04c1c1144aa0628c848732"
+      },
+      "role": "NI earlier independent CQT reviewer",
+      "actual_reading_scope": "Complete 112 LF actually read in this continuation at the fixed navigation commit; one later combined redisplay truncates 390 tokens, but the earlier full reading is retained. The subsequent exact response was also fully returned.",
+      "use": "Records v1 one normalization clarification, resolved v2, and correct fresh-spin/kernel/complete-record limits. Zero extra CQT review votes."
+    },
+    {
+      "name": "SB",
+      "logical_source": "work/square-root-scale-binder-cubic.md",
+      "identity": {
+        "bytes": 24761,
+        "LF": 380,
+        "sha256": "e23bb590476602c9f656b9aeaf8c5a309a06536a4839b2d01203e6120028b826",
+        "git_blob": "b8d267416c47a9aa9f248b79839e96772333d1fd"
+      },
+      "role": "Existing unit source; not this new author's theorem",
+      "actual_reading_scope": "Earlier complete 380-LF reading for QOM retained. Fresh full blob identity at 13:43:35; actual fresh reading LF1–180 and second display of Section2. Later sections not newly read.",
+      "use": "Only Section2 SB5–12, existing SQ envelope/calibration and all-real Gaussian row identity. Later contact theorem is not used."
+    },
+    {
+      "name": "IM/P25",
+      "logical_source": "Initial full-Gaussian source-response moments on the same H/SQ scales",
+      "identity": {
+        "bytes": 20775,
+        "LF": 303,
+        "sha256": "64d693ccc44777172d3e1449c64e7a8e40a3f5ad7730210f38c0495f3666316c",
+        "git_blob": "dcce50b03e3d44554820b73cd6cbe53f2b8e82dd"
+      },
+      "role": "Existing old-unit source",
+      "actual_reading_scope": "Earlier full 303-LF preparation reading retained with original exact string. Fresh selected LF1–125 displayed/read at 13:49–13:50, particularly full proof of IM4 at LF64–80.",
+      "use": "Full-Gaussian row f=lambda for every real R>=1. Its lower far-endpoint estimates and density moments are not new QBT inputs."
+    },
+    {
+      "name": "TCM check only",
+      "logical_source": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/two-observer-source-capacity-remainder-v2-batch41.md",
+      "identity": {
+        "bytes": 18748,
+        "LF": 185,
+        "sha256": "b3e81bba6a0d3a69293945804105b5af052de5a371e2111f5f34b4f0d45dfae2",
+        "git_blob": "1abca13ffd03b7cdfe59202efa018445178d7941"
+      },
+      "role": "Prior peer theorem, not new ingredient",
+      "actual_reading_scope": "Earlier full 185-LF reading retained from QOM. Fresh identity-only refetch in this continuation; not newly displayed in full.",
+      "use": "No new mathematical premise. Old second-moment comparison is credited through QOM's stated interface. No backwards Y inference."
+    },
+    {
+      "name": "Own ENTRY navigation only",
+      "logical_source": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/ENTRY.md",
+      "identity": {
+        "bytes": 147111,
+        "LF": 384,
+        "sha256": "190c40f44bccb3b34f43bbe46f7d0c616cf944d1cd26339308fb2ed87db48ee7",
+        "git_blob": "8366bec215f23df2b1532d2f257ade8641cd7963"
+      },
+      "role": "Navigation",
+      "actual_reading_scope": "Full 384-LF string fetched/identity-bound, but its very long combined display was truncated. Actually read selected top/current/IIC and explicitly filtered root-mass/QOM paragraphs only.",
+      "use": "Bounded dedup/navigation, not adoption of other flows or a full-entry reading claim."
+    }
+  ],
+  "primary_boundary_check": {
+    "url": "https://arxiv.org/html/1912.07973v4",
+    "title": "Marginal triviality of the scaling limits of critical 4D Ising and phi^4_4 models",
+    "actual_tool_ref": "turn982view0",
+    "actual_scope": "Fresh official renderer open returned LF1360–1492; read Appendix A.1–A.2 completely, LF1404–1486. Nearby preceding Section7 excerpts are not used. This is a partial-paper read, not a full-paper proof audit.",
+    "consequence": "The conditional-exterior and one/two-visit bounds do not furnish a k>2 path-chain estimate. The new proof avoids assuming that extension.",
+    "not_a_QBT_premise": true,
+    "archived_text": "No long primary paper body is copied into this metadata."
+  },
+  "bounded_dedup": {
+    "searches": [
+      "proper Q root mass Bernstein exponential overlap",
+      "root mass moment determinant Gaussian bilinear"
+    ],
+    "results": "Both bounded repository searches returned no results; not a claim of exhaustive absence or priority.",
+    "already_paid_credit": "QOM's same-law overlap identity and all-order trace moment comparison; CQT's actual terminal variance loss and fresh-spin kernel; SB/IM calibration; classical finite Gaussian bilinear integral.",
+    "independent_attempts_stopped": "A root-character third-moment expansion introduces other-component mass terms requiring unpaid cancellation; global overlap-field loop mass is still B. No k>2 path-chain or backwards DCI bound was adopted."
+  },
+  "execution": {
+    "mathematical_programs": 0,
+    "received_helper_executions": 0,
+    "shell_or_filesystem": 0,
+    "allowed": "Only self-authored UTF8, LF/CR, SHA256 and Git blob SHA1 identity bookkeeping and GitHub read/new-blob operations.",
+    "modifications": "Two new own-unit orphan blobs only; no paths, trees, refs, peer leaves or Forum mutation.",
+    "identity_method": "Own prior JavaScript: UTF8 byte encoding, standard SHA256, Git SHA1 over 'blob '+bytes+NUL+payload, LF/CR count and terminal LF; independently matches returned GitHub blob identities.",
+    "own_helper_identity": {
+      "bytes": 2917,
+      "LF": 7,
+      "sha256": "8f3899a0965be6efa63c0bd0fde9d8c0d11ceb15e948ef2b9247a69f791dafd5",
+      "git_blob": "d7bc549c459be8ddf25f235281003d3f99cbd8fc"
+    },
+    "helper_status": "Own metadata-only code, not a received mathematical program. Its computed Git identity is not represented as a separately created remote blob."
+  },
+  "freeze_protocol": {
+    "first_complete_draft_saved_utc": "2026-10-09 13:46:52 UTC",
+    "final_main_revision": "Before freeze, one explanatory sentence was clarified: only QBT19 uses the explicit rate hypothesis; finite/fixed-source inequalities do not. No object had yet been created.",
+    "prefreeze_read": "The full 201-LF draft was displayed/read after restoration at 13:49 UTC; final sentence revision and this metadata are completely read before creating either blob.",
+    "expected_operations": [
+      "Store exact complete main and metadata strings",
+      "Create main, verify returned Git identity",
+      "Create metadata, verify returned Git identity",
+      "Fetch both by immutable SHA, compare entire strings and all four identities",
+      "Display both entire final strings and semantically read every line",
+      "Record actual final readback time separately without changing frozen objects",
+      "Only then disclose the new proof package to root"
+    ],
+    "state": "Prepared; actual create/readback times will be supplied in the final receipt. No future completion is claimed here.",
+    "original_goal": "OPEN"
+  }
+}

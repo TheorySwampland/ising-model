@@ -238,6 +238,16 @@ foundation_audit 作者、transport_review 完整非作者审稿，CK1–18 PASS
 
 CP/KR/CO 作者分别为 new_unit_intake / transport_review / foundation_audit，完整非作者审稿分别为 foundation_audit / new_unit_intake / transport_review，均 PASS、零必改。八冻结包194件、六规范正文保持原字节；[报告](continuation-core-occupation-2026-10-09.md)、[采用审计](../input/core-occupation-source-audit.md)、[清单](../input/core-occupation-source-manifest.json)、[来源包](../input/core-occupation/README.md)和[Gaussian 实际成功回执](../input/core-occupation/gaussian-interface-publication-receipt.json)列明全部范围。P32 guarded fixed-R KL 可积性已经付清，但其所需率与本批无权逆折扣仍未付；原全实唯一非高斯共形极限仍 OPEN。
 
+## 第129批：保留算子尺度的 proper-Q 谱尾与终端费用
+
+[QBT-v2](../work/operator-sensitive-proper-q-root-tails-and-terminal-transport.md)及[完整非作者审查](../work/review-operator-sensitive-proper-q-root-tails-and-terminal-transport.md)沿用原Q四标记、完整整数根分量和原源。由真实X⁴倾斜着色律中的 ||K||op≤f、Tr K²=B 得两尺度尾 Q(M_a≥u)≤min(1,21exp[−min(u²/B,u/f)/8])；任意同一Q扩展上的0≤U≤1有 E[M_a²U]≤512q[B log(21/q)+f²log²(21/q)]，q=EU。双根平方乘四，物理重复不删。
+
+FE/CQT固定源完整记录、随后固定R的全可和Gaussian恢复保持真实法则。原f=λ_R，取CQT实际终端有界普通方差loss，即得到根平方加权fresh-spin运输界；原upper marginal独立于已抽current record。deterministic dominated signed probes共用一个耦合，没有given current/history原spin的识别。
+
+A1明确承认RUI已在每个固定H_A（包括原SQ）证明平方UI及所有固定2<p<3一致矩、无需delta-collapse。QBT18–19只是本谱方法的显式充分速率；原SQ上的基本终端加权L²消失已有RUI+CQT且不需要额外速率。root完整读取CRB/RUI686LF后提出信用/范围修正，NI实际补读并作七处非数学文字replacement；19显示和13031B证明核心逐字不改，完整正反映射保留v1。
+
+NI唯一作者、root双件冻后完整独审，v1必修1项A1已解、v2未决0/数学修补0；NI全文读审并接受，仍恰一份新独审、祖先票0。六原始对象保留。见[报告](continuation-proper-q-operator-tails-2026-10-09.md)、[来源账](../input/proper-q-operator-tails/source-identities.json)、[清单](continuation-proper-q-operator-tails-publication-manifest-2026-10-09.json)、[第128批真实回执](../input/publication-batch128.json)及[先前Forum回执](../input/forum-initial-density-and-proper-q-moments-2026-10-09.json)。逆剩余源、原P完成、lambda大小时窗及native正捕获仍未付，完整原目标OPEN。
+
 ## 第128批：正密度实尺度上的完整初始似然矩
 
 [SUI主稿](../work/initial-gaussian-likelihood-moments-on-positive-density-scales.md)及[完整独立非作者审查](../work/review-initial-gaussian-likelihood-moments-on-positive-density-scales.md)保留原全Gaussian先验及全部物理重复标记。固定0<η<1，使用同一SD E_η、下对数密度≥(1−η)/(3−η)：前向T=dν/dπ及Z在π下有所有固定有限阶一致矩；反向r=dπ/dν和整个原四标记ξ在1≤p<3/(3−η)有一致矩，端点仅log/log²上界。η是选择参数、非反常维数；η=1/2的原集合给1<p<6/5。每个预定p<3/2可另选η，不宣称同一集合覆盖全部p。
