@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "unit": "Ising 3.3.7",
+  "batch": "007",
+  "script_sha256": "392802f24cee682c7f43640e2c7dc646e1e2ce82dbac3b27acfdc59dba5a1d25",
+  "run_at_utc": "2026-10-09T04:44:37.239454+00:00",
+  "arithmetic": "Python standard-library exact Fraction and polynomial arithmetic",
+  "counts": {
+    "polynomial_determinants": 5,
+    "rank_root_values": 30,
+    "negative_interval_values": 12,
+    "positive_integer_values": 15,
+    "gamma_cumulant_comparisons": 144,
+    "kummer_reflection_coefficients": 78,
+    "explicit_eighth_order_determinants": 16
+  },
+  "hankel_constants_C_m": {
+    "1": "2/3",
+    "2": "16/4725",
+    "3": "512/46414974375",
+    "4": "65536/12714083695698776015625",
+    "5": "33554432/286849911214281324754704976473779296875"
+  },
+  "maximum_determinant_size": 5,
+  "maximum_cumulant_order": 20,
+  "scope": "Finite exact algebra calibration; the all-m theorem is proved by rank multiplicity and degree, not by this finite check.",
+  "not_tested": [
+    "complex zero locations by numerical search",
+    "an original infinite-volume positive-time path",
+    "critical non-Gaussian amplitude or a continuum limit"
+  ]
+}

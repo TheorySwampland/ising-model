@@ -1,0 +1,54 @@
+{
+  "status": "PASS",
+  "unit": "Ising 3.3.7",
+  "batch": "007",
+  "script_sha256": "6f30540f519ce0628d028aaccfd5d250f5d9d71814b0e65b82419eb7f0cb04a9",
+  "arithmetic": "exact fractions and a four-variable polynomial ring",
+  "checks": {
+    "integration_by_parts_polynomial_identities": 6,
+    "distinct_spin_patterns": 410,
+    "changed_edge_primitive_derivatives": 11760,
+    "weighted_laplacian_identities": 2460,
+    "distance_two_vertex_pairs": 30,
+    "distance_two_conditioning_and_retuning_contrasts": 3774
+  },
+  "graphs": {
+    "isolated": {
+      "vertices": 1,
+      "edges": 0,
+      "spin_patterns": 2
+    },
+    "path3": {
+      "vertices": 3,
+      "edges": 2,
+      "spin_patterns": 8
+    },
+    "square": {
+      "vertices": 4,
+      "edges": 4,
+      "spin_patterns": 16
+    },
+    "six_leaf_star": {
+      "vertices": 7,
+      "edges": 6,
+      "spin_patterns": 128
+    },
+    "cube2": {
+      "vertices": 8,
+      "edges": 12,
+      "spin_patterns": 256
+    }
+  },
+  "beta_samples": [
+    "1/5",
+    "2/9",
+    "3/7"
+  ],
+  "scope": [
+    "New finite coefficient identities only; beta samples are not beta_c estimates.",
+    "Both boundary-retained diagonal six and signed local weights are tested.",
+    "The distance-two contrast includes heterogeneous bounded diagonal terms and signed nearest-neighbor retuning.",
+    "The volume-uniform radial estimates and original critical-state limit are analytic proofs, not consequences of these finite checks.",
+    "No old checker is executed."
+  ]
+}

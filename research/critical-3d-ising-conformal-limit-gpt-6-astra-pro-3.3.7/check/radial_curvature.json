@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "unit": "Ising 3.3.7",
+  "batch": "007",
+  "script": "radial_curvature.py",
+  "script_sha256": "ee0c8de92ed3c7173d4352105766da5b1d165072e741cd9bb0e9638ea2bcdc96",
+  "run_utc": "2026-10-09T04:45:33.189527+00:00",
+  "arithmetic": "Python standard-library Fraction; exact integers and rational numbers only",
+  "checks": {
+    "marked_bivariate_pairings": 300,
+    "adjacent_log_hermite_coefficients": 19,
+    "arcsine_kernel_series": 20,
+    "coincident_site_log_cancellation": 4,
+    "two_site_raw_covariance_diagonal": 2,
+    "two_site_raw_covariance_offdiagonal": 2,
+    "two_site_matched_variance": 2,
+    "two_site_surviving_covariance": 2
+  },
+  "total_equalities": 351,
+  "scope": "Finite Hermite-pair multiplicities, logarithmic coefficient recurrence, arcsine power-series coefficients, coincident-site cancellation, and two-site covariance-tuning matrix algebra.",
+  "not_checked": "No numerical beta_c, no thermodynamic estimate, no positive-time critical interpolation, no original-Ising deficit gap, no continuum limit. Analytic proofs carry those stated scopes.",
+  "run_policy": "One author execution of this new checker; no old checker executed."
+}

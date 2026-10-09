@@ -1,0 +1,1268 @@
+{
+  "unit": "Ising 3.3.7",
+  "batch": "007",
+  "status": "four_proofs_reviewed_full_target_open",
+  "assembled_at_utc": "2026-10-09T05:15:54.699960+00:00",
+  "initial_parent_sha": "3b9e1c32f0f16780ef15d6362e03fcaba241851e",
+  "initial_tree_sha": "1a95d13f176e68b42e29f5660b0551a36da7642e",
+  "preparation_parent_sha": "e7df5b313cedea40b88b5ac5bb30072cbbf20b1d",
+  "preparation_tree_sha": "3f7a516a1bae28576a07f3274fe455d812d6286d",
+  "prior_research_commit": "5fa73a7e3079761966bf8a038d6a049b78c35dc0",
+  "prior_receipt_commit": "c09e02d03b9eaff525c1b4a86efbad2700c62493",
+  "repository": "ACACIA0047/ising-model",
+  "branch": "main",
+  "unit_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/",
+  "complete_target": "Original critical free zero-field unit nearest-neighbor Z3 state; fixed c and Delta in (1/2,1); all real mesh S-prime law and all Schwartz mixed moments; non-Gaussianity; full OS including clustering; off-diagonal smoothness; normalized power covariance and all Mobius including SCT.",
+  "input_blobs": {
+    "entry": "347462557b94dbc2fe74460f361b75fd25f2c179",
+    "problem": "30a1064c0386821a8a3653fa52eb0e8791b92a76",
+    "readme": "02994cf624af7409a69c93abdee6c6632034bc06"
+  },
+  "root_guide_remote_blob": "a25aef365903faa0f4faed1f8b6255385620b25d",
+  "expected_changed_paths": [
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/README.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/check/radial_curvature.json",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/check/radial_curvature.py",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/check/radial_endpoint.json",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/check/radial_endpoint.py",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/check/radial_matching.json",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/check/radial_matching.py",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/check/radial_zero_class.json",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/check/radial_zero_class.py",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/input/source-007.json",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/batch007-review.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/radial-curvature-review.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/radial-curvature.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/radial-endpoint-review.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/radial-endpoint.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/radial-matching-review.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/radial-matching.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/radial-zero-class-review.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/radial-zero-class.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/batch-007.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/manifest-007.json",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/radial-curvature.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/radial-endpoint.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/radial-matching.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/radial-zero-class.md"
+  ],
+  "expected_changed_path_count": 25,
+  "new_path_count": 24,
+  "updated_prior_path": "README.md",
+  "updated_prior_identity": {
+    "path": "README.md",
+    "bytes": 29485,
+    "sha256": "1b5a66755bdfe7f0d3dbb3c86e26dc69983afe11fd501ffe880006e42b54f144",
+    "git_blob": "231c5fa0ba076ea897d9527b5cf895b18236c47d"
+  },
+  "expected_own_after_research": 167,
+  "publication_rule": "Refresh actual main and complete recursive tree; require truncated=false. Compare all non-tree path/type/mode/sha entries. Overlay only these exact 25 own files on the current base tree. Do not delete or replace other content. Create a single-parent descendant and update main with expected_sha=current parent and force=false. Inspect ref/ancestry before retrying any uncertain update. Verify full UTF-8 content and Git blobs of every submitted file.",
+  "concurrency": {
+    "initial_non_tree_entries": 8268,
+    "preparation_non_tree_entries": 8522,
+    "original_own_entries": 143,
+    "commits_ahead_since_initial": 8,
+    "changed_non_tree_entries_since_initial": 269,
+    "all_269_changes_outside_unit": true,
+    "own_remote_entries_changed": [],
+    "original_143_local_blob_mismatches": [],
+    "fresh_overlay_rule": "If main advances again, require all 143 own baseline entries unchanged except explicitly approved local README update, and no unexplained collisions at new own paths. Preserve all fresh out-of-scope entries exactly.",
+    "unsubmitted_paths_preserved": [
+      "check/__pycache__/dual_surface.cpython-312.pyc",
+      "check/__pycache__/time_response.cpython-312.pyc"
+    ],
+    "root_guide_local_boundary": "The inherited local AGENTS guide has one extra terminal newline relative to remote; it is retained locally and is not a publication candidate.",
+    "local_environment": "Connector-backed partial snapshot, not a complete Git checkout. No cleanup, reset or overwrite of concurrent or out-of-scope artifacts."
+  },
+  "prior_inventory_git_blobs": [
+    {
+      "path": "ENTRY.md",
+      "bytes": 5979,
+      "git_blob": "347462557b94dbc2fe74460f361b75fd25f2c179",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "README.md",
+      "bytes": 29485,
+      "git_blob": "231c5fa0ba076ea897d9527b5cf895b18236c47d",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "check/cluster_compensation.json",
+      "bytes": 6864,
+      "git_blob": "2db6e697b23a3580a35a63db86b176453d7e3273",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "check/cluster_compensation.py",
+      "bytes": 9355,
+      "git_blob": "a5f4459f0c308a8e203808d3ed2bde26f1358791",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "check/cluster_flow.json",
+      "bytes": 10549,
+      "git_blob": "ac763bf6fa057d27aedd3f152f95b5672463e679",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "check/cluster_flow.py",
+      "bytes": 12360,
+      "git_blob": "0b7a7612c3cb5ebd2f7d550111fd07140aac1f57",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "check/cluster_stein.json",
+      "bytes": 2649,
+      "git_blob": "a7c48264f7373585ad5ed6367ecea127544b77fd",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "check/cluster_stein.py",
+      "bytes": 6855,
+      "git_blob": "7f8ea0d9106c4ecbb3fa7d109e69fec20562eb83",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "check/code_structure.json",
+      "bytes": 8635,
+      "git_blob": "da262f5b5e701c3f49f757ea376d9fce5bfbd41a",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "check/code_structure.py",
+      "bytes": 11455,
+      "git_blob": "55a91fc25d29bd518f2414d5bea81825db213247",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "check/configuration_potential.json",
+      "bytes": 2556,
+      "git_blob": "bc5bdaf0805dd99f291747db25ad6309e0f77475",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "check/configuration_potential.py",
+      "bytes": 9996,
+      "git_blob": "98ebf439e3e1812236d4be074227bc23c2919e32",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "check/cubic_amplitude.json",
+      "bytes": 4514,
+      "git_blob": "e9c25e57d366fbb9cf0e851c8870685fbf6d89a0",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "check/cubic_amplitude.py",
+      "bytes": 6269,
+      "git_blob": "2d6f34c099161a6a0fbcece3b5394547b6199880",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "check/dual_surface.json",
+      "bytes": 1153,
+      "git_blob": "6c907f97b134119b7f073206de6004343ef3559a",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "check/dual_surface.py",
+      "bytes": 7240,
+      "git_blob": "7b96b5493022d47f673a7558684d7ccb61745929",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "check/effective_memory.json",
+      "bytes": 1374,
+      "git_blob": "b5d63854d48c07d59fdadc3761dbd9d3f52948b8",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "check/effective_memory.py",
+      "bytes": 10898,
+      "git_blob": "32607d5e73b4fe5b58096b66dc5a1ba995def2e3",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "check/gaussian_cluster.json",
+      "bytes": 1301,
+      "git_blob": "b477bcc3c93e4ae4cf1836e6fd2650a6fd840cab",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "check/gaussian_cluster.py",
+      "bytes": 11896,
+      "git_blob": "f8a2fb1bdb8377ccc384bbdedb0a65847d1be354",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "check/lattice_ward.json",
+      "bytes": 1711,
+      "git_blob": "e0cc109f5293efce5984a28e7bef744b16d7813f",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "check/lattice_ward.py",
+      "bytes": 6042,
+      "git_blob": "00e605403db4108bc51c2bc832a4ba300a6d5c7c",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "check/mixed_response.json",
+      "bytes": 9290,
+      "git_blob": "e0de545272faf2378d0d0a8a17ed094b40481927",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "check/mixed_response.py",
+      "bytes": 7928,
+      "git_blob": "8822c50cca9594da7220eaf86da64c04ea294662",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "check/mixed_response_local.py",
+      "bytes": 1771,
+      "git_blob": "4809340e4cd49fdaeef8f6b3f6b319c3696499ca",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "check/mixed_response_probe.json",
+      "bytes": 6064,
+      "git_blob": "826b36b985962667d04acb6698c9ab2f08810b6c",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "check/mixed_response_probe.py",
+      "bytes": 2230,
+      "git_blob": "4e0854b205bcb8e5ae123a19d599cb5d0b7a8160",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "check/mixed_response_word.py",
+      "bytes": 1738,
+      "git_blob": "170b9c627b704e55164f0e85447c368d7bf3aef7",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "check/plane_rank.json",
+      "bytes": 7202,
+      "git_blob": "4435f7ba6671e5fcf8db96c6e4ce23b6f2031446",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "check/plane_rank.py",
+      "bytes": 3531,
+      "git_blob": "915450d8458ea044453851c60be22a0b54842b48",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "check/quadratic_tilt.json",
+      "bytes": 3741,
+      "git_blob": "25111b894dc2b5ce8559212ed6d724e20476d036",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "check/quadratic_tilt.py",
+      "bytes": 2939,
+      "git_blob": "4cb6ff822dbebea0353e8d09fe4728af25588958",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "check/quantum_response.json",
+      "bytes": 8372,
+      "git_blob": "85f754182eac34daccf54fe5492b8e231069f7df",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "check/quantum_response.py",
+      "bytes": 8860,
+      "git_blob": "4019dd190910095f73bc27fc8fcda0c65e62477e",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "check/semigroup_stein.json",
+      "bytes": 3890,
+      "git_blob": "6ff5919ce32157582a52819040c66f86f6136783",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "check/semigroup_stein.py",
+      "bytes": 9289,
+      "git_blob": "b195458a36b2a7a76ed20732e603220f9cad8058",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "check/spatial_compensation.json",
+      "bytes": 1466,
+      "git_blob": "cb84977082f33239216a9f76b15d7aed38d7b776",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "check/spatial_compensation.py",
+      "bytes": 6989,
+      "git_blob": "290c321c1e83454627c82c965ed00712d758e2aa",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "check/spectral_bridge.json",
+      "bytes": 3128,
+      "git_blob": "077ed8dab85f37ad397fb2e3d411ac59d43b53dc",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "check/spectral_bridge.py",
+      "bytes": 12699,
+      "git_blob": "c5a2a5d81d6c1d66ecf3684f716e8ea0bfd44bc9",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "check/time_response.json",
+      "bytes": 4718,
+      "git_blob": "927ff56e971745fc25943ccb9e59c7ae1c581db9",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "check/time_response.py",
+      "bytes": 11604,
+      "git_blob": "ddf4ec5dfa0bbc4aedfa28c493384292f5a46c74",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "input/README.md",
+      "bytes": 1567,
+      "git_blob": "02994cf624af7409a69c93abdee6c6632034bc06",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "input/problem.md",
+      "bytes": 2354,
+      "git_blob": "30a1064c0386821a8a3653fa52eb0e8791b92a76",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "input/source-001.json",
+      "bytes": 8226,
+      "git_blob": "e8c11a583173f02262a8322b8c2cccac103e2dd2",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "input/source-002.json",
+      "bytes": 14619,
+      "git_blob": "55d2b5b27a785312931ba8e4f56fc9fd589db2ae",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "input/source-003.json",
+      "bytes": 14801,
+      "git_blob": "df21e5d9e4273c94e5e8981a2882d8a260416bb6",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "input/source-004.json",
+      "bytes": 18223,
+      "git_blob": "326ea837f87ce3ffd8c8dbe5e0c35cca39e0acd7",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "input/source-005.json",
+      "bytes": 28573,
+      "git_blob": "9dd3fddc65c7085e53a578e08e895d058caba9cd",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "input/source-006.json",
+      "bytes": 39681,
+      "git_blob": "1aa6289b87e40f2ad8d12582a1ce5ce9b6aad366",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "msg/amplitude-contact-review.md",
+      "bytes": 14736,
+      "git_blob": "452dde262c92407843b84329d2a52d5df9ae4e68",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "msg/amplitude-contact.md",
+      "bytes": 4927,
+      "git_blob": "126c2d79a4e0ee4799e3b3392370c81e6a9bda83",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "msg/batch-003-review.md",
+      "bytes": 4338,
+      "git_blob": "131388abb02c2adf29db328662583bfa0d30e07b",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "msg/batch-004-review.md",
+      "bytes": 20115,
+      "git_blob": "0b0368fe288990bf14af7514e05777d7aafb6e57",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "msg/batch-005-review.md",
+      "bytes": 17245,
+      "git_blob": "00e03d0e1bf25f35b075a5f3d39b3412b0277d1f",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "msg/batch006-review.md",
+      "bytes": 21460,
+      "git_blob": "08a636860bf09ef3a46749377340395da63f8a9f",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "msg/cluster-compensation-review.md",
+      "bytes": 14282,
+      "git_blob": "5bb1cd5a6d5668310eca997a2fb61020277fc467",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "msg/cluster-compensation.md",
+      "bytes": 9549,
+      "git_blob": "1a23d0401227dc1d6820880dfd438583ae96f98a",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "msg/cluster-flow-review.md",
+      "bytes": 11861,
+      "git_blob": "9c034958ac83ab0abe693ec0f72c5afab22b245f",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "msg/cluster-flow.md",
+      "bytes": 5134,
+      "git_blob": "6096a1440c1038b8932fdd1547b9ccd6bff71fc8",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "msg/cluster-stein-review.md",
+      "bytes": 7502,
+      "git_blob": "ff3a0729cc205dde359e4df7b99775f885c85306",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "msg/cluster-stein.md",
+      "bytes": 7178,
+      "git_blob": "fa3e3b8b4b3d7b217cb76d36b1225aef4919102a",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "msg/code-structure-review.md",
+      "bytes": 8074,
+      "git_blob": "9597343136cb7ce24bccf12f8e8b11b1daa17abc",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "msg/code-structure.md",
+      "bytes": 3567,
+      "git_blob": "101d04dfbf6ec474d203fbca9f847d100701fa75",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "msg/configuration-potential-review.md",
+      "bytes": 13794,
+      "git_blob": "41567a1bed54fa89b08c6ef577d4115d9c3760a9",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "msg/configuration-potential.md",
+      "bytes": 4491,
+      "git_blob": "2ce658ab7fe32d9683a76ae61af2ae2b4dcd7cb3",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "msg/contact-hodge-review.md",
+      "bytes": 11306,
+      "git_blob": "b78dbe6263602205ece2de2aea9a05631737092f",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "msg/contact-hodge.md",
+      "bytes": 5178,
+      "git_blob": "34c7db35b36d46542e031cb255c7dca331cf0e77",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "msg/cubic-amplitude-review.md",
+      "bytes": 18951,
+      "git_blob": "2ec85fcf2832991b67ee3490f484b2e61565cea7",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "msg/cubic-amplitude.md",
+      "bytes": 14348,
+      "git_blob": "4029d45f0a1e6a73da795ad49a77312413478898",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "msg/dual-surface-review.md",
+      "bytes": 13656,
+      "git_blob": "c250afd0d38e3154a9f104af3e3ef7ba501709a8",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "msg/dual-surface.md",
+      "bytes": 3744,
+      "git_blob": "aba0f1667cc541e900304843147c81355f826ad0",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "msg/effective-memory-review.md",
+      "bytes": 24742,
+      "git_blob": "c4d76151ba781c2038cba2eed80e669a7321d9fd",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "msg/effective-memory.md",
+      "bytes": 14860,
+      "git_blob": "54a68efd0495f736d39e0febfb71a2b92e6f82e8",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "msg/gaussian-cluster-review.md",
+      "bytes": 39494,
+      "git_blob": "8bc1c64cdeef991befa27d83e162c1566527ba84",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "msg/gaussian-cluster.md",
+      "bytes": 16661,
+      "git_blob": "22114ecd72917180bd3e4ea1c2c3f83a7ee32cd6",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "msg/information-flow.md",
+      "bytes": 7071,
+      "git_blob": "d3c9057dc41fdbb75568293f43604de13a937b3b",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "msg/lattice-ward-review.md",
+      "bytes": 14843,
+      "git_blob": "3a4e923bbc15cd36227540a0fca6d8e776751cf3",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "msg/lattice-ward.md",
+      "bytes": 8095,
+      "git_blob": "95fae15889a2c53074f347569b93b167bc20491c",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "msg/local-noise-review.md",
+      "bytes": 11003,
+      "git_blob": "2707dbe565a71b4a8907cb267b8f71a677655ed6",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "msg/local-noise.md",
+      "bytes": 5124,
+      "git_blob": "7630185f323bee2fc616fa4860145117c7f2e66e",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "msg/mean-field-cancellation-review.md",
+      "bytes": 5576,
+      "git_blob": "57f90f9367cc94b24ebdeae57e032107fe55d7cc",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "msg/mixed-response-review.md",
+      "bytes": 11201,
+      "git_blob": "cebf7e97f367e7d1423700c7800a4240ef9b5fe8",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "msg/mixed-response.md",
+      "bytes": 8526,
+      "git_blob": "60989171ae2b50c8cc99c55ac2479882f406f8cb",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "msg/pinning-tangent-review.md",
+      "bytes": 17511,
+      "git_blob": "fff144949c8da14c0b360f61018cdd5b43f0ce5e",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "msg/pinning-tangent.md",
+      "bytes": 6564,
+      "git_blob": "efbad213f4b10a94fe4d51d93d38de693ac28f0c",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "msg/plane-projection-review.md",
+      "bytes": 21097,
+      "git_blob": "5086ba8f706a4bd0a88da039ca9d9be0dc91bad3",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "msg/publication-002.md",
+      "bytes": 3521,
+      "git_blob": "99a487c4bbfc50b5c823caab3fa8a0cf85fc13dd",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "msg/publication-003.md",
+      "bytes": 4969,
+      "git_blob": "94d09d3b0003791cebf49a0315e3dfe37e913e24",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "msg/publication-004.md",
+      "bytes": 8358,
+      "git_blob": "b8e342ebadc208ad819961499ea1bad3e0b090e3",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "msg/publication-005.md",
+      "bytes": 11856,
+      "git_blob": "0767c301b30510d2071289f2caee9ee6bac8cb10",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "msg/publication-006.md",
+      "bytes": 16584,
+      "git_blob": "d02dab94897bc3252752f21d7c2617d5718014c7",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "msg/quantum-response-review.md",
+      "bytes": 9857,
+      "git_blob": "66a0aaa4adb12a0ffab5e13fe609dd358ab542f4",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "msg/quantum-response.md",
+      "bytes": 4838,
+      "git_blob": "4004289ebd783751c0e1627edfc0a6ea9c258271",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "msg/response-scales-review.md",
+      "bytes": 13048,
+      "git_blob": "965990d7be02a9d4775d0de15273c9e57ef67d95",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "msg/scale-density-review.md",
+      "bytes": 8518,
+      "git_blob": "95a45b2d19e1e59ba26402b8b6fd2397b54253e8",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "msg/semigroup-stein-review.md",
+      "bytes": 14169,
+      "git_blob": "38533677d54627fdc1169736da072809515431bc",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "msg/spatial-compensation-review.md",
+      "bytes": 17916,
+      "git_blob": "4b36fa3bc4bc1b9222a3acdfb2198b7fb231cebb",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "msg/spatial-compensation.md",
+      "bytes": 9994,
+      "git_blob": "d3415ff10056f5b36027e8209530440547fd366e",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "msg/spectral-bridge-review.md",
+      "bytes": 11049,
+      "git_blob": "4cbb5c38cebc780ae80c76c3e2d438410a3b9067",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "msg/spectral-bridge.md",
+      "bytes": 7550,
+      "git_blob": "16b2eda91fb8c46da86e45fd30a037420259d3ff",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "msg/status-005.md",
+      "bytes": 7646,
+      "git_blob": "7777997388ee205552c71afc5f126375f314480e",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "msg/time-response-review.md",
+      "bytes": 5952,
+      "git_blob": "c1a4138686d493881f963fda25c06419ea6e9f13",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "msg/time-response.md",
+      "bytes": 4903,
+      "git_blob": "6d6df129e428d294b0191da4c39213483fa13fc6",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "msg/zero-spectrum.md",
+      "bytes": 3453,
+      "git_blob": "2e9a902ef6ceabe065c9f971510c38016567f6ad",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "output/batch-001.md",
+      "bytes": 8903,
+      "git_blob": "d24202e96e9dc671d40e43659781dcde04555b36",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "output/batch-002.md",
+      "bytes": 19298,
+      "git_blob": "e1b9c265a876e38ca6fd2d09e1cd0208dd300d92",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "output/batch-003.md",
+      "bytes": 16363,
+      "git_blob": "fda89f6d88e82013ef1f9523cb00449ec5e3b433",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "output/batch-004.md",
+      "bytes": 26348,
+      "git_blob": "acc182c4f3be51a510d76aea4b03581ab1921b7b",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "output/batch-005.md",
+      "bytes": 30421,
+      "git_blob": "af1171ad2374ee382eb04c3c000be4582148ecef",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "output/batch-006.md",
+      "bytes": 34363,
+      "git_blob": "c254a3637fb82e8d33b60934d12b8f72197fd3d2",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "output/manifest-001.json",
+      "bytes": 5079,
+      "git_blob": "c93f3cf6377edbe3ff721273004d8cb5b877b238",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "output/manifest-002.json",
+      "bytes": 14420,
+      "git_blob": "864c4b8d763caa6266e551f8dd258904f34d2756",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "output/manifest-003.json",
+      "bytes": 16811,
+      "git_blob": "765aa32647071f28d6b6c95f2095bed3ce551567",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "output/manifest-004.json",
+      "bytes": 19677,
+      "git_blob": "256972956a980ed767fb432cf848730b28182c30",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "output/manifest-005.json",
+      "bytes": 22424,
+      "git_blob": "ce690b733e7d712ea28dc44b303801c2415fb037",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "output/manifest-006.json",
+      "bytes": 27556,
+      "git_blob": "54f44b5af844503d450af2fb05c4dd3b9ebb457c",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "output/plane-rank.md",
+      "bytes": 20427,
+      "git_blob": "4d54bc88620c9ebbe0c6eba40e25a2620169cbd4",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "work/amplitude-contact.md",
+      "bytes": 21664,
+      "git_blob": "c1b9ab50931f29b7a77005dda6abb386dd967237",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "work/cluster-compensation.md",
+      "bytes": 26330,
+      "git_blob": "533f069123e2a9672cab88ee6a677559beac9a84",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "work/cluster-flow.md",
+      "bytes": 21608,
+      "git_blob": "3bbcf2a7fa8a0cf0cc532bb0f3aebc57521ad987",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "work/cluster-stein.md",
+      "bytes": 25380,
+      "git_blob": "7719d98be73535d7c7c001197adbba883947cdf3",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "work/code-structure.md",
+      "bytes": 22250,
+      "git_blob": "b396b00f1449a730ac54537a6ffd86dfba83a06d",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "work/configuration-potential.md",
+      "bytes": 20732,
+      "git_blob": "694657afe8257c3340d209ee9381c7370a194829",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "work/contact-hodge.md",
+      "bytes": 15924,
+      "git_blob": "85042b135c91179a0997fa9028f2ce5197fa5c1b",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "work/cubic-amplitude.md",
+      "bytes": 39466,
+      "git_blob": "da57e9bb192330b04a005d5d354158bcd190455e",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "work/dual-surface.md",
+      "bytes": 24108,
+      "git_blob": "2946291278a13876d477f8231de3a7a8dbe38508",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "work/effective-memory.md",
+      "bytes": 35167,
+      "git_blob": "b826b2ff92e0d8e4cceae6165bbb358c39385d15",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "work/gaussian-cluster.md",
+      "bytes": 47436,
+      "git_blob": "9756028b25144353a5d0fc1c2e0da6c6c36039cc",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "work/information-flow.md",
+      "bytes": 12473,
+      "git_blob": "aa38b75deb4bfb22ef40f08631ab311bac009acb",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "work/lattice-ward.md",
+      "bytes": 23692,
+      "git_blob": "62aacd9de11f3d3b6297ae90f6bf02cbc30ad3c1",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "work/local-noise.md",
+      "bytes": 17233,
+      "git_blob": "ab708d21611b36cd65fb7225eab78881e35656f3",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "work/mean-field-cancellation.md",
+      "bytes": 9065,
+      "git_blob": "e31e8b8ca5eae064d11e44ce64a80f9ff09e2184",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "work/mixed-response.md",
+      "bytes": 24483,
+      "git_blob": "7723e9a68979a67701f8f6709a8a625aedadab14",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "work/pinning-tangent.md",
+      "bytes": 14055,
+      "git_blob": "0aebed24f4781c728dfd04c6624f2f73cac81c59",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "work/quantum-response.md",
+      "bytes": 23577,
+      "git_blob": "e49cd3d4ec37be6002a952e34b1be82026d21642",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "work/response-scales.md",
+      "bytes": 14087,
+      "git_blob": "034fb46044e175d1402120f592871a060bcfe86d",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "work/scale-density.md",
+      "bytes": 15092,
+      "git_blob": "b0354a4e162e9373efef280f10a35c5fbd24708a",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "work/semigroup-stein.md",
+      "bytes": 21567,
+      "git_blob": "c25fbf2a1b291ab8f9a6d9176e3c3a8a5993e35e",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "work/spatial-compensation.md",
+      "bytes": 25253,
+      "git_blob": "ea5d3140c8e71b1b6b1d58efec5c799d04b5de90",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "work/spectral-bridge.md",
+      "bytes": 21954,
+      "git_blob": "ffd6daaa22b018719a9f019021d060aeddb9902b",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "work/time-response.md",
+      "bytes": 18970,
+      "git_blob": "65cc432384cde02f50873fb02577a2cf6032a698",
+      "mode": "100644",
+      "type": "blob"
+    },
+    {
+      "path": "work/zero-spectrum.md",
+      "bytes": 21399,
+      "git_blob": "ecd02474ac8f227c4202eaf30dd589d060e99367",
+      "mode": "100644",
+      "type": "blob"
+    }
+  ],
+  "results": [
+    {
+      "path": "work/radial-curvature.md",
+      "formulas": "RC1–RC28",
+      "review": "msg/radial-curvature-review.md",
+      "reviewer": "root",
+      "status": "PASS"
+    },
+    {
+      "path": "work/radial-endpoint.md",
+      "formulas": "RE1–RE33",
+      "review": "msg/radial-endpoint-review.md",
+      "reviewer": "radial_matching007",
+      "status": "PASS"
+    },
+    {
+      "path": "work/radial-matching.md",
+      "formulas": "RM1–RM33",
+      "review": "msg/radial-matching-review.md",
+      "reviewer": "radial_endpoint007",
+      "status": "PASS"
+    },
+    {
+      "path": "work/radial-zero-class.md",
+      "formulas": "RZ1–RZ26",
+      "review": "msg/radial-zero-class-review.md",
+      "reviewer": "radial_curvature007",
+      "status": "PASS"
+    }
+  ],
+  "verification": {
+    "new_checkers": 4,
+    "execution_count_each": 1,
+    "old_checker_reruns": 0,
+    "scope": "Exact finite arithmetic only; complete nonauthor analytic/code/output reviews; full original theorem not claimed.",
+    "branch_artifact_count": 20,
+    "all_expected_branch_sha256_matched": true
+  },
+  "changed_file": [
+    {
+      "path": "README.md",
+      "bytes": 36029,
+      "sha256": "9e45e3b666b23323111c177a6d5db0ef22723f9ca6ed81622f479f0f4f7223bf",
+      "git_blob": "b450d537dc028cde5137eeca4951f8e9ccb14c8c"
+    },
+    {
+      "path": "check/radial_curvature.json",
+      "bytes": 1187,
+      "sha256": "bc9e7f67ee89ce4594704922203d3f03758dcec7b0d98cce1447c10a0a3905a8",
+      "git_blob": "f0f118b3d48e2396ff2a89c8886e9b6cf5628749"
+    },
+    {
+      "path": "check/radial_curvature.py",
+      "bytes": 6619,
+      "sha256": "ee0c8de92ed3c7173d4352105766da5b1d165072e741cd9bb0e9638ea2bcdc96",
+      "git_blob": "f3af74bae1e3ff1e2f37bf39364124861612bd13"
+    },
+    {
+      "path": "check/radial_endpoint.json",
+      "bytes": 1518,
+      "sha256": "e4fb3086e6a5870db2ce77e43b1f811979352e30217afaea4b81d445eb708bbb",
+      "git_blob": "76dd6efea6c10a72e1bda865293968f409867929"
+    },
+    {
+      "path": "check/radial_endpoint.py",
+      "bytes": 8422,
+      "sha256": "6f30540f519ce0628d028aaccfd5d250f5d9d71814b0e65b82419eb7f0cb04a9",
+      "git_blob": "dc5907c985fb4ff8b3548592452426e8ce9901d2"
+    },
+    {
+      "path": "check/radial_matching.json",
+      "bytes": 12275,
+      "sha256": "40297a64d1421c9d005e67de044e99744d36c4ec53da91fc3e9222595fe9724b",
+      "git_blob": "363df2eaaab6eea13bda5a18cfd2bd6b4708a181"
+    },
+    {
+      "path": "check/radial_matching.py",
+      "bytes": 12266,
+      "sha256": "122788a80ca50ca1d3bb04c2dd83a71e1f9275589ee682c6afbf3d44f2b795fe",
+      "git_blob": "fccd6cb3536e23a0201a65762af0029448e75dbe"
+    },
+    {
+      "path": "check/radial_zero_class.json",
+      "bytes": 1152,
+      "sha256": "822f642c3a9239fab326e3f0065a032c33b04de1f380e2d7cb1230c041e01203",
+      "git_blob": "7323212aa6ee2a72a7652ebc82e4e8d213ff7710"
+    },
+    {
+      "path": "check/radial_zero_class.py",
+      "bytes": 5592,
+      "sha256": "392802f24cee682c7f43640e2c7dc646e1e2ce82dbac3b27acfdc59dba5a1d25",
+      "git_blob": "5f0e52656ebff2049f3cea81abd3f5793958de85"
+    },
+    {
+      "path": "input/source-007.json",
+      "bytes": 36741,
+      "sha256": "971f6e098c0daa2953accfe8aab353fbae9f50973cc7d07173a4eef0da426ee5",
+      "git_blob": "2c05c76140eb2eebe9a076fd571ee0c2caeb7f6f"
+    },
+    {
+      "path": "msg/radial-curvature-review.md",
+      "bytes": 20312,
+      "sha256": "5cd8bb571aff6572db978362d289c875852e0307cbee0e2b32712419f2e17ccc",
+      "git_blob": "dd4cf469f6120cab4dd5ab89e02a8353851fbee3"
+    },
+    {
+      "path": "msg/radial-curvature.md",
+      "bytes": 11619,
+      "sha256": "8860679f003daf10493ed56edcfa6d9ae9a5de00c548a5e4a57a60b4949286f8",
+      "git_blob": "3dd07aa892fce6fcd260a45a0f1c4cc9ef0fa8a0"
+    },
+    {
+      "path": "msg/radial-endpoint-review.md",
+      "bytes": 22766,
+      "sha256": "9bb376460c039277ad8776c48ef2cab0f7435fcab07f23345b0ba9d4483d31d0",
+      "git_blob": "6ead6526c7ee892e5f198c7cdd93d27742be382f"
+    },
+    {
+      "path": "msg/radial-endpoint.md",
+      "bytes": 11526,
+      "sha256": "8703704e4defb2363ad2259d59adf2894a2e6f06309c0df19946b5d8ec7e5cd2",
+      "git_blob": "3b8e5ea27de85568b7903470aad88f6c2a8e10b8"
+    },
+    {
+      "path": "msg/radial-matching-review.md",
+      "bytes": 23352,
+      "sha256": "11dbdb9de3a07171d380c1fcf807c30d1216ce3dcbe6182f301eba6ddd03b8b9",
+      "git_blob": "ca683c11bfcd36c0dc2ee897de752ffe5172c617"
+    },
+    {
+      "path": "msg/radial-matching.md",
+      "bytes": 12427,
+      "sha256": "5f556065522ed8f049007dfb55b89cf9e5e74fee4d2e16038a53e88cfaf1f3aa",
+      "git_blob": "36efff35e1db6365ff73db908fa80f791c5ad3c9"
+    },
+    {
+      "path": "msg/radial-zero-class-review.md",
+      "bytes": 23955,
+      "sha256": "e0291ef833e5a9620963e018aba328685caa3a241923ea34072e5214e4aa3263",
+      "git_blob": "6edbaf4f8d15210814df854a4739016d1c180749"
+    },
+    {
+      "path": "msg/radial-zero-class.md",
+      "bytes": 10507,
+      "sha256": "0d472761b85df51599b3def111511c77932e16f30eab90c6e4e4a0256b809dbc",
+      "git_blob": "eb7391ee2c543ebc7d672a62ad3500f0c28afe77"
+    },
+    {
+      "path": "output/batch-007.md",
+      "bytes": 36590,
+      "sha256": "997c907881b46cf3154ff9ae492f960d6287531274967067d86ca363ec6c20c0",
+      "git_blob": "b4aa54822f1c21f377e6ecbb4f63bb2860978b2d"
+    },
+    {
+      "path": "work/radial-curvature.md",
+      "bytes": 31664,
+      "sha256": "510c805f430f10b975b62af7fc7baf19c16050ad798ea0483c0d12bac8d5cb40",
+      "git_blob": "37ff7629ee6bbc59519d5ad415e3f85471929c98"
+    },
+    {
+      "path": "work/radial-endpoint.md",
+      "bytes": 28091,
+      "sha256": "1775bb9a0adcc1df2e8309756ff02bc84016bf0fae361734c95df0682d517443",
+      "git_blob": "727d7cbc22b3635d3433705f96e640991fea43c5"
+    },
+    {
+      "path": "work/radial-matching.md",
+      "bytes": 23986,
+      "sha256": "772e0fb3e78e72922dd18bc6b5acc5f015441a81171786049ecdf6dac53f98d5",
+      "git_blob": "5ae5a64cfe2becb8ac182b0165c91289592431b2"
+    },
+    {
+      "path": "work/radial-zero-class.md",
+      "bytes": 24684,
+      "sha256": "3245c3fa29b158ccb03fc552f854d827e75024a1890719c5200348856e25521a",
+      "git_blob": "3bfdd324d9c388ce6ab5cbea14c3f0cc230e78ed"
+    }
+  ],
+  "recorded_file_count": 23,
+  "digest_graph": {
+    "source": "Binds 20 frozen branch artifacts, actual dependency identities and source scopes; does not hash report/index/manifest or later synthesis review.",
+    "manifest": "Binds 23 present changed files: 20 branch artifacts plus report/source/index. Excludes its own hash and the not-yet-written synthesis-review hash.",
+    "synthesis_review": "Reads and binds exact report/source/manifest/index plus branch evidence. It does not cause an edit to its own hashed inputs.",
+    "final_binding": "The immutable final Git tree binds all 25 files. A later one-file publication receipt records the actual commit, every submitted identity, full readbacks and any forum activity.",
+    "no_self_reference_cycle": true
+  },
+  "forum": "README and issue17 intake already checked; any new comment comes only after publication, with actual commit and fresh remote context, and is recorded in later receipt.",
+  "full_original_target_status": "OPEN"
+}

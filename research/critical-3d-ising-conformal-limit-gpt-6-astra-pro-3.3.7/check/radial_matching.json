@@ -1,0 +1,492 @@
+{
+  "status": "PASS",
+  "unit": "Ising 3.3.7",
+  "batch": "007",
+  "author": "radial_matching007",
+  "run_utc": "2026-10-09T04:42:54.596484+00:00",
+  "arithmetic": "fractions.Fraction; no numerical zero finding",
+  "python": "3.12.14",
+  "script_bytes": 12266,
+  "script_sha256": "122788a80ca50ca1d3bb04c2dd83a71e1f9275589ee682c6afbf3d44f2b795fe",
+  "rational_coupling": "1/5, illustrative and not an approximation to beta_c",
+  "counts": {
+    "actual_variance_moment_bounds": 128,
+    "coordinate_radial_lower_bounds": 74,
+    "fourth_coefficient_identities": 32,
+    "independent_site_exact_formulas": 20,
+    "original_shape_gaussian_fraction_bounds": 32,
+    "parity_identities": 32,
+    "perfect_matching_normalizers": 32,
+    "signed_source_exact_failure": 1,
+    "signed_source_moment_identities": 9,
+    "source_moment_identities": 288
+  },
+  "positive_source_cases": 32,
+  "signed_failure": {
+    "mgf": "exp(z^2/8) * (1 + z^4/384)",
+    "variance": "1/4",
+    "fourth_cumulant": "1/16",
+    "normalized_fourth_deficit": "-1"
+  },
+  "cases": [
+    {
+      "graph": "singleton",
+      "path": "GC",
+      "n": 1,
+      "source": [
+        "1"
+      ],
+      "variance": "15/16",
+      "gaussian_fraction": "1/3",
+      "fraction_bound": "8/15",
+      "deficit": "4/3",
+      "matching_subsets_evaluated": 3
+    },
+    {
+      "graph": "singleton",
+      "path": "PT",
+      "n": 1,
+      "source": [
+        "1"
+      ],
+      "variance": "9/10",
+      "gaussian_fraction": "1/3",
+      "fraction_bound": "5/6",
+      "deficit": "4/3",
+      "matching_subsets_evaluated": 3
+    },
+    {
+      "graph": "singleton",
+      "path": "GC",
+      "n": 2,
+      "source": [
+        "1"
+      ],
+      "variance": "25/26",
+      "gaussian_fraction": "1/5",
+      "fraction_bound": "13/50",
+      "deficit": "8/5",
+      "matching_subsets_evaluated": 8
+    },
+    {
+      "graph": "singleton",
+      "path": "PT",
+      "n": 2,
+      "source": [
+        "1"
+      ],
+      "variance": "125/134",
+      "gaussian_fraction": "1/5",
+      "fraction_bound": "67/200",
+      "deficit": "8/5",
+      "matching_subsets_evaluated": 8
+    },
+    {
+      "graph": "singleton",
+      "path": "GC",
+      "n": 3,
+      "source": [
+        "1"
+      ],
+      "variance": "35/36",
+      "gaussian_fraction": "1/7",
+      "fraction_bound": "6/35",
+      "deficit": "12/7",
+      "matching_subsets_evaluated": 21
+    },
+    {
+      "graph": "singleton",
+      "path": "PT",
+      "n": 3,
+      "source": [
+        "1"
+      ],
+      "variance": "245/258",
+      "gaussian_fraction": "1/7",
+      "fraction_bound": "43/210",
+      "deficit": "12/7",
+      "matching_subsets_evaluated": 21
+    },
+    {
+      "graph": "singleton",
+      "path": "GC",
+      "n": 4,
+      "source": [
+        "1"
+      ],
+      "variance": "45/46",
+      "gaussian_fraction": "1/9",
+      "fraction_bound": "23/180",
+      "deficit": "16/9",
+      "matching_subsets_evaluated": 55
+    },
+    {
+      "graph": "singleton",
+      "path": "PT",
+      "n": 4,
+      "source": [
+        "1"
+      ],
+      "variance": "405/422",
+      "gaussian_fraction": "1/9",
+      "fraction_bound": "211/1440",
+      "deficit": "16/9",
+      "matching_subsets_evaluated": 55
+    },
+    {
+      "graph": "edge",
+      "path": "GC",
+      "n": 1,
+      "source": [
+        "1",
+        "1"
+      ],
+      "variance": "290/129",
+      "gaussian_fraction": "43/145",
+      "fraction_bound": "8/15",
+      "deficit": "3757/4205",
+      "matching_subsets_evaluated": 8
+    },
+    {
+      "graph": "edge",
+      "path": "GC",
+      "n": 1,
+      "source": [
+        "1/2",
+        "1"
+      ],
+      "variance": "995/731",
+      "gaussian_fraction": "301/995",
+      "fraction_bound": "8/15",
+      "deficit": "204693/198005",
+      "matching_subsets_evaluated": 8
+    },
+    {
+      "graph": "edge",
+      "path": "GC",
+      "n": 1,
+      "source": [
+        "1",
+        "0"
+      ],
+      "variance": "2080/2193",
+      "gaussian_fraction": "43/130",
+      "fraction_bound": "8/15",
+      "deficit": "4507/3380",
+      "matching_subsets_evaluated": 8
+    },
+    {
+      "graph": "edge",
+      "path": "PT",
+      "n": 1,
+      "source": [
+        "1",
+        "1"
+      ],
+      "variance": "676215/313082",
+      "gaussian_fraction": "22363/75135",
+      "fraction_bound": "5/6",
+      "deficit": "333668824/376351215",
+      "matching_subsets_evaluated": 8
+    },
+    {
+      "graph": "edge",
+      "path": "PT",
+      "n": 1,
+      "source": [
+        "1/2",
+        "1"
+      ],
+      "variance": "517985955/395735648",
+      "gaussian_fraction": "17465503/57553995",
+      "fraction_bound": "5/6",
+      "deficit": "227367234641944/220830822697335",
+      "matching_subsets_evaluated": 8
+    },
+    {
+      "graph": "edge",
+      "path": "PT",
+      "n": 1,
+      "source": [
+        "1",
+        "0"
+      ],
+      "variance": "90618075/98933912",
+      "gaussian_fraction": "22363/67575",
+      "fraction_bound": "5/6",
+      "deficit": "405926744/304425375",
+      "matching_subsets_evaluated": 8
+    },
+    {
+      "graph": "edge",
+      "path": "GC",
+      "n": 2,
+      "source": [
+        "1",
+        "1"
+      ],
+      "variance": "399622/173395",
+      "gaussian_fraction": "34679/199811",
+      "fraction_bound": "13/50",
+      "deficit": "42670758204/39924435721",
+      "matching_subsets_evaluated": 55
+    },
+    {
+      "graph": "edge",
+      "path": "GC",
+      "n": 2,
+      "source": [
+        "1/2",
+        "1"
+      ],
+      "variance": "1450793/1040370",
+      "gaussian_fraction": "2323493/13057137",
+      "fraction_bound": "13/50",
+      "deficit": "23442522450559/18943202959641",
+      "matching_subsets_evaluated": 55
+    },
+    {
+      "graph": "edge",
+      "path": "GC",
+      "n": 2,
+      "source": [
+        "1",
+        "0"
+      ],
+      "variance": "503854/520185",
+      "gaussian_fraction": "34679/174411",
+      "fraction_bound": "13/50",
+      "deficit": "5407990831/3379910769",
+      "matching_subsets_evaluated": 55
+    },
+    {
+      "graph": "edge",
+      "path": "PT",
+      "n": 2,
+      "source": [
+        "1",
+        "1"
+      ],
+      "variance": "127437150/56953897",
+      "gaussian_fraction": "739661/4247905",
+      "fraction_bound": "67/200",
+      "deficit": "3836142226486/3608939377805",
+      "matching_subsets_evaluated": 55
+    },
+    {
+      "graph": "edge",
+      "path": "PT",
+      "n": 2,
+      "source": [
+        "1/2",
+        "1"
+      ],
+      "variance": "6404316225/4727173451",
+      "gaussian_fraction": "76185083/426954415",
+      "fraction_bound": "67/200",
+      "deficit": "44989634914161334/36458014497598445",
+      "matching_subsets_evaluated": 55
+    },
+    {
+      "graph": "edge",
+      "path": "PT",
+      "n": 2,
+      "source": [
+        "1",
+        "0"
+      ],
+      "variance": "4462698000/4727173451",
+      "gaussian_fraction": "739661/3718915",
+      "fraction_bound": "67/200",
+      "deficit": "4425804174053/2766065755445",
+      "matching_subsets_evaluated": 55
+    },
+    {
+      "graph": "three_path",
+      "path": "GC",
+      "n": 1,
+      "source": [
+        "1",
+        "1",
+        "1"
+      ],
+      "variance": "2216577/610108",
+      "gaussian_fraction": "624520/2216577",
+      "fraction_bound": "8/15",
+      "deficit": "12348839886619/18015116522073",
+      "matching_subsets_evaluated": 21
+    },
+    {
+      "graph": "three_path",
+      "path": "GC",
+      "n": 1,
+      "source": [
+        "1/3",
+        "2/3",
+        "1"
+      ],
+      "variance": "73213759/40267128",
+      "gaussian_fraction": "462385/1603221",
+      "fraction_bound": "8/15",
+      "deficit": "13553468752518424/16080763520730243",
+      "matching_subsets_evaluated": 21
+    },
+    {
+      "graph": "three_path",
+      "path": "GC",
+      "n": 1,
+      "source": [
+        "1",
+        "0",
+        "0"
+      ],
+      "variance": "50929899/53689504",
+      "gaussian_fraction": "5614675/16976633",
+      "fraction_bound": "8/15",
+      "deficit": "384303840904692/288206068016689",
+      "matching_subsets_evaluated": 21
+    },
+    {
+      "graph": "three_path",
+      "path": "PT",
+      "n": 1,
+      "source": [
+        "1",
+        "1",
+        "1"
+      ],
+      "variance": "25828037462782064385/7395057013715774953",
+      "gaussian_fraction": "487551167368589203/1721869164185470959",
+      "fraction_bound": "5/6",
+      "deficit": "670350585477613762623441804066343256/988277806190924115424538676210793227",
+      "matching_subsets_evaluated": 21
+    },
+    {
+      "graph": "three_path",
+      "path": "PT",
+      "n": 1,
+      "source": [
+        "1/3",
+        "2/3",
+        "1"
+      ],
+      "variance": "12935806369746287785/7395057013715774953",
+      "gaussian_fraction": "2248049313294900107/7761483821847772671",
+      "fraction_bound": "5/6",
+      "deficit": "16804393903825321547595527597605051096/20080210372268235927141210094564824747",
+      "matching_subsets_evaluated": 21
+    },
+    {
+      "graph": "three_path",
+      "path": "PT",
+      "n": 1,
+      "source": [
+        "1",
+        "0",
+        "0"
+      ],
+      "variance": "27104352923769359175/29580228054863099812",
+      "gaussian_fraction": "17082684410824369/51627338902417827",
+      "fraction_bound": "5/6",
+      "deficit": "1184693620759627913963041765250524/888460707381701719288995495800643",
+      "matching_subsets_evaluated": 21
+    },
+    {
+      "graph": "four_square",
+      "path": "GC",
+      "n": 1,
+      "source": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "variance": "501696050/89609219",
+      "gaussian_fraction": "12801317/50169605",
+      "fraction_bound": "8/15",
+      "deficit": "1601844122688768/2516989265856025",
+      "matching_subsets_evaluated": 55
+    },
+    {
+      "graph": "four_square",
+      "path": "GC",
+      "n": 1,
+      "source": [
+        "1/4",
+        "1/2",
+        "3/4",
+        "1"
+      ],
+      "variance": "14058679195/5734990016",
+      "gaussian_fraction": "6746294059/25305622551",
+      "fraction_bound": "8/15",
+      "deficit": "53842567078823020372/71152725854853305289",
+      "matching_subsets_evaluated": 55
+    },
+    {
+      "graph": "four_square",
+      "path": "GC",
+      "n": 1,
+      "source": [
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      "variance": "2754894475/2867495008",
+      "gaussian_fraction": "1625767259/4958810055",
+      "fraction_bound": "8/15",
+      "deficit": "728715036272805512/546439936923757845",
+      "matching_subsets_evaluated": 55
+    },
+    {
+      "graph": "four_square",
+      "path": "PT",
+      "n": 1,
+      "source": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "variance": "3019403043047285153168355/560080126681096461816344",
+      "gaussian_fraction": "3043913731962480770741/11840796247244255502621",
+      "fraction_bound": "5/6",
+      "deficit": "29306976602283786626157969488552119506278320/46734818589584548095515777225778212445956547",
+      "matching_subsets_evaluated": 55
+    },
+    {
+      "graph": "four_square",
+      "path": "PT",
+      "n": 1,
+      "source": [
+        "1/4",
+        "1/2",
+        "3/4",
+        "1"
+      ],
+      "variance": "1668908793532804960670412054759/705898107822773287843152793088",
+      "gaussian_fraction": "2926866117227327497663696327/10907900611325522618760863103",
+      "fraction_bound": "5/6",
+      "deficit": "89176234373032934138574589430083457826089021060260003216/118982295746555710065257842383527042089035239969506788609",
+      "matching_subsets_evaluated": 55
+    },
+    {
+      "graph": "four_square",
+      "path": "PT",
+      "n": 1,
+      "source": [
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      "variance": "164876192323482685925612412639/176474526955693321960788198272",
+      "gaussian_fraction": "1060867857777295760699424061/3232866516146719331874753189",
+      "fraction_bound": "5/6",
+      "deficit": "4645809379929133724990977082534863504170730250175740848/3483808637074208762185696247770137671708528753221889907",
+      "matching_subsets_evaluated": 55
+    }
+  ],
+  "scope": "Finite exact identity checks only. Analytic proofs establish general half-plane and variance bounds. No critical amplitude or original scaling-limit assertion; no prior checker execution."
+}

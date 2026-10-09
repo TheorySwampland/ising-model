@@ -4,12 +4,26 @@
 
 The complete target in [input/problem.md](input/problem.md) remains open. This unit follows [ENTRY.md](ENTRY.md) and retains the full requirements: fixed pure-power normalization, convergence on the complete real mesh in tempered distributions and all Schwartz mixed moments, non-Gaussianity, full OS properties, off-diagonal regularity, and full Möbius covariance.
 
-**Current batch:** [Batch 006 — signed force response, spatial covariance and radial pinning](output/batch-006.md).  
-**Prior batches:** [Batch 005 — spatial signs, conditional Gaussian noise and exact memory](output/batch-005.md); [Batch 004 — scale density, cluster concentration and finite magnetic response](output/batch-004.md); [Batch 003 — response scales and Gaussian cluster cancellation](output/batch-003.md); [Batch 002 — positive dynamic source law and transfer boundaries](output/batch-002.md); [Batch 001 — quadratic sources and boundary information](output/batch-001.md).
+**Current batch:** [Batch 007 — radial curvature, the local Ising endpoint and matching concentration](output/batch-007.md).  
+**Prior batches:** [Batch 006 — signed force response, spatial covariance and radial pinning](output/batch-006.md); [Batch 005 — spatial signs, conditional Gaussian noise and exact memory](output/batch-005.md); [Batch 004 — scale density, cluster concentration and finite magnetic response](output/batch-004.md); [Batch 003 — response scales and Gaussian cluster cancellation](output/batch-003.md); [Batch 002 — positive dynamic source law and transfer boundaries](output/batch-002.md); [Batch 001 — quadratic sources and boundary information](output/batch-001.md).
 
-Batch 006 starts from remote main 4c5ab3950fe35f0e3679c61fe2e936183966ab2c. It supplies a bounded signed response of the actual magnetically tilted Ising state at the smaller orthogonal-force scale; a realization-wise spatial FK covariance spectrum; an explicit radial path returning to the original couplings; a bounded correction that cancels the complete Gaussian covariance tangent while keeping its four-point response; and the missing amplitude part of the formal conformal contact action. The auxiliary spatial sign model is explicitly distinguished from the original nearest-neighbor Gibbs law. Every new non-Gaussianity criterion still lacks an independent positive gap.
+Batch 007 starts from remote main 3b9e1c32f0f16780ef15d6362e03fcaba241851e. It proves the complete second response of the radial covariance and its original-cubic \(L\log L\) cost, a volume-uniform local hard-endpoint expansion with an unavoidable distance-two correction, an even-integer Wick-matching representation with a uniform original-coupling Gaussian-fraction bound, and a complete scalar Kummer-zero classification with an all-order Hankel obstruction. These mechanisms identify the remaining spatial matching gap and the need for scale-dependent radial tuning. The complete original field problem remains open.
+
+## Batch 007 results
+
+| Result | Status and scope | Complete proof |
+| --- | --- | --- |
+| \(C''(0)=G[M-\operatorname{diag}\eta]G\), with invariant positive off-diagonal \(M_{xy}\) and \(M_{xy}\asymp G_{xy}^3\) on the original cubic boxes | No local second jet removes the full covariance curvature. Every uniformly bounded family of second jets gives \(\partial_t^2E\phi_0^2|_0\asymp L\log L\); even one-site variance matching requires a maximum positive jet of logarithmic size. These are finite derivative estimates, with no positive-time limit interchange. | [Radial curvature](work/radial-curvature.md) |
+| Fixed-cylinder TV error \(C|\Lambda_R|/t+\sum_{x\in K}m^+_{\Lambda_R}(x)\) at the original \(\beta_c\), for both GC and PT | Improves the prior \(t^{-1/2}\) radial error. The boundary sum and growing-source moment costs remain. An explicit range-two effective law has conditional error \(O(|\Lambda|t^{-2})\), with no proved effective criticality. | [Local hard endpoint](work/radial-endpoint.md) |
+| A distance-two conditional log-odds contrast \(2\beta_c^2c_H(x,z)/t+O(t^{-2})\) | Survives bounded diagonal and \(O(t^{-1})\) nearest-neighbor tuning. It gives a uniform conditioned specification obstruction, not an unconditional critical marginal lower bound. Finite-support softening supplies an actual critical-state covariance response. | [Generated interaction and response](work/radial-endpoint.md) |
+| At \(t=2n\), an exact positive-source matching zero product with \(D=3(1-\gamma)^2/\mathcal R\), and \(\gamma=O(t^{-1})\) uniformly at the original couplings | The copy graph uses the dense reference Gaussian covariance. The unproved amplitude is a uniform positive coefficient gap \(a_1^2-2a_0a_2\ge\varepsilon a_1^2\) in the stated ordered limits. A vanishing explicit Gaussian fraction alone permits a Gaussian limit. | [Wick matching concentration](work/radial-matching.md) |
+| Scalar \(\lvert x\rvert^t e^{-qx^2/2}\) has only imaginary MGF zeros exactly when \(t\in2\mathbb N_0\) | Otherwise it has infinitely many off-axis zeros. An exact all-order Hankel determinant locates the first finite-cumulant obstruction on every non-even interval. Applies to one-site GC/PT; no universal large-critical-box or radially averaged sign assertion. | [Kummer zeros and Hankel hierarchy](work/radial-zero-class.md) |
+
+All four new manuscripts have complete nonauthor reviews. Root co-developed RM Section 5 and authored RZ, and is an independent reviewer only of RC among these four. The low-order Hankel diagnostic contribution by radial_matching007 is disclosed. The separate synthesis review binds the report, source ledger, manifest and index to the exact reviewed branch files.
 
 ## Batch 006 results
+
+Batch 006 starts from remote main 4c5ab3950fe35f0e3679c61fe2e936183966ab2c. It supplies a bounded signed response of the actual magnetically tilted Ising state at the smaller orthogonal-force scale; a realization-wise spatial FK covariance spectrum; an explicit radial path returning to the original couplings; a bounded correction that cancels the complete Gaussian covariance tangent while keeping its four-point response; and the missing amplitude part of the formal conformal contact action. The auxiliary spatial sign model is explicitly distinguished from the original nearest-neighbor Gibbs law. Every new non-Gaussianity criterion still lacks an independent positive gap.
 
 Here \(Y_N\) is the original variance-one positive Gaussian source defined below, \(D_N=3-EY_N^4\), \(R_N\) is its variance-one orthogonal zero-field heat-bath force, and \(\alpha_N\asymp\sqrt{d_N}\) is the specified vanishing force coupling.
 
@@ -126,6 +140,17 @@ The response lower bound remains unproved; the estimate can have either finite-s
 
 The new radial alternative supplies a concrete path with the exact original Ising hard endpoint. A bounded correction cancels every Gaussian two-point tangent and preserves the positive fourth tangent. The next estimate must tune a genuinely critical path beyond first order and control the signed fourth-response integral at growing source scale. Fixed-cylinder endpoint convergence and a positive endpoint derivative do not supply that integral. The amplitude-contact branch also confirms that the formal primary weight is freely selectable and need not generate a compatible Gibbs symmetry.
 
+Batch 007 narrows the radial continuation. Write the even-integer matching polynomial for the original Gaussian spatial probe as \(a_0+a_1z^2+a_2z^4+\cdots\). The precise missing lower bound is
+\[
+ \liminf_{N\to\infty}\liminf_{H\uparrow\mathbb Z^3}
+ \liminf_{n\to\infty}
+ \frac{a_1^2-2a_0a_2}{a_1^2}>0.
+\]
+Here \(n\to\infty\) is taken first at fixed \(H,N\); the next limit is the original free Ising volume limit at fixed real \(N\). After those two limits the ratio equals \(D_N/3\). This is an explicit equivalent amplitude interface, not a proved gap. The original-coupling bound on the explicit Gaussian variance fraction does not prevent its zero mass from spreading over increasingly many factors.
+
+For the continuous radial route, the new \(L\log L\) variance curvature rules out a volume-uniform bounded-second-jet construction at the Gaussian endpoint. Finite variance matching is possible but incurs a logarithmic maximum jet. The hard endpoint generates an actual distance-two conditional interaction at order \(t^{-1}\), and its finite-support original-state derivative contains both a temperature insertion and a lattice-Laplacian-square insertion. A scale-dependent positive-parameter construction and a signed normalized response estimate are still needed. The scalar zero classification also prevents assuming continuous-coordinate Lee–Yang preservation at all real radial parameters; the integer matching representation retains its exact parameter and positive-source restrictions.
+
+
 ## Retained batch 001 results
 
 | Result | Scope | Complete proof |
@@ -135,6 +160,15 @@ The new radial alternative supplies a concrete path with the exact original Isin
 | Fisher information \(G(2Re_1)\), Shannon information asymptotic to \(G(2Re_1)/2\) with explicit relative error | The specified critical state, using the inherited whole-plane factorization and established critical continuity. No decay exponent is obtained. | [Local-source information](work/information-flow.md) |
 
 ## Proof review and records
+
+The batch-007 proof records are:
+
+- [Radial-curvature review](msg/radial-curvature-review.md), by root, covering RC1–RC28 and the complete original-cubic derivative estimate.
+- [Local-endpoint review](msg/radial-endpoint-review.md), by radial_matching007, covering RE1–RE33 and the exact original-state response.
+- [Wick-matching review](msg/radial-matching-review.md), by radial_endpoint007, covering RM1–RM33 including root's Gaussian-fraction contribution.
+- [Radial-zero-class review](msg/radial-zero-class-review.md), by radial_curvature007, covering RZ1–RZ26 and the complete all-order determinant proof.
+
+The [batch-007 synthesis review](msg/batch007-review.md), by the separately assigned batch007_audit, checks all four final synthesis files against the complete frozen proof packages and reviews. One final single-character formatting repair in the RE handoff is recorded with a reverse byte identity; its mathematical manuscript, checker and output did not change. Author readback of a received review is not an additional independent vote.
 
 The batch-006 proof records are:
 
@@ -182,12 +216,16 @@ The retained batch-002 reviews are:
 - [Code-structure review](msg/code-structure-review.md), by root.
 - [Dual-surface review](msg/dual-surface-review.md), by zero_spectrum.
 
-Current sources and identities are recorded in [source-006](input/source-006.json) and [manifest-006](output/manifest-006.json). Earlier records remain in [source-005](input/source-005.json), [manifest-005](output/manifest-005.json), [source-004](input/source-004.json), [manifest-004](output/manifest-004.json), [source-003](input/source-003.json), [manifest-003](output/manifest-003.json), [source-002](input/source-002.json), [manifest-002](output/manifest-002.json), [source-001](input/source-001.json), [manifest-001](output/manifest-001.json), and their batch reports. Earlier manifests record the corresponding historical versions of this index.
+Current sources and identities are recorded in [source-007](input/source-007.json) and [manifest-007](output/manifest-007.json). Earlier records remain in [source-006](input/source-006.json), [manifest-006](output/manifest-006.json), [source-005](input/source-005.json), [manifest-005](output/manifest-005.json), [source-004](input/source-004.json), [manifest-004](output/manifest-004.json), [source-003](input/source-003.json), [manifest-003](output/manifest-003.json), [source-002](input/source-002.json), [manifest-002](output/manifest-002.json), [source-001](input/source-001.json), [manifest-001](output/manifest-001.json), and their batch reports. Earlier manifests record the corresponding historical versions of this index.
 
 The reproducible finite checks and saved outputs are paired below:
 
 | Check | Saved result |
 | --- | --- |
+| [Second radial response and Hermite pairings](check/radial_curvature.py) | [JSON](check/radial_curvature.json) |
+| [Local radial primitive and distance-two response](check/radial_endpoint.py) | [JSON](check/radial_endpoint.json) |
+| [Wick matchings, Gaussian fraction and exact failures](check/radial_matching.py) | [JSON](check/radial_matching.json) |
+| [Kummer recurrence and Hankel polynomials](check/radial_zero_class.py) | [JSON](check/radial_zero_class.json) |
 | [Even-source crossing identities and coincidences](check/cubic_amplitude.py) | [JSON](check/cubic_amplitude.json) |
 | [Conditional covariance and collective spatial minors](check/spatial_compensation.py) | [JSON](check/spatial_compensation.json) |
 | [Gaussian/radial dictionary and exact failed shortcuts](check/gaussian_cluster.py) | [JSON](check/gaussian_cluster.json) |

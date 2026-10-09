@@ -1,0 +1,596 @@
+{
+  "unit": "Ising 3.3.7",
+  "batch": "007",
+  "status": "original_target_open",
+  "research_dates_utc": [
+    "2026-10-09"
+  ],
+  "assembled_at_utc": "2026-10-09T05:15:54.699960+00:00",
+  "initial_remote_sha": "3b9e1c32f0f16780ef15d6362e03fcaba241851e",
+  "preparation_remote_sha": "e7df5b313cedea40b88b5ac5bb30072cbbf20b1d",
+  "input_continuity": {
+    "complete_read": true,
+    "entry": {
+      "path": "ENTRY.md",
+      "bytes": 5979,
+      "sha256": "0f48c60de105a45a31f733a54a65ca5700bff9055fb0b71f6dab12701e1a1ce8",
+      "git_blob": "347462557b94dbc2fe74460f361b75fd25f2c179"
+    },
+    "problem": {
+      "path": "input/problem.md",
+      "bytes": 2354,
+      "sha256": "331b5e45222299eabc7162dc4603c882bae5ebcbda9097b5e1d1ba71caa91634",
+      "git_blob": "30a1064c0386821a8a3653fa52eb0e8791b92a76"
+    },
+    "readme": {
+      "path": "input/README.md",
+      "bytes": 1567,
+      "sha256": "3fd0386de280cd236b310f326a26727039022d01bfb79aaa0a317d03d51ae76d",
+      "git_blob": "02994cf624af7409a69c93abdee6c6632034bc06"
+    },
+    "root_guide_remote_git_blob": "a25aef365903faa0f4faed1f8b6255385620b25d",
+    "root_guide_complete_read": true,
+    "AGENTS2_read": false,
+    "scope": "Original critical free zero-field unit nearest-neighbor Z3 state; fixed c and Delta in (1/2,1); all real mesh S-prime law and all Schwartz mixed moments; non-Gaussianity; full OS including clustering; off-diagonal smoothness; normalized power covariance and all Mobius including SCT.",
+    "unchanged_authoritative_unit_inputs": true,
+    "complete_read_in_batch007": true,
+    "read_boundary": "Complete own ENTRY, input/problem, input/README and root AGENTS guide read at fresh intake. AGENTS2 was not read. Remote input blobs unchanged. Root guide local snapshot retains an extra terminal newline and is not uploaded."
+  },
+  "new_result": [
+    {
+      "path": "work/radial-curvature.md",
+      "bytes": 31664,
+      "sha256": "510c805f430f10b975b62af7fc7baf19c16050ad798ea0483c0d12bac8d5cb40",
+      "git_blob": "37ff7629ee6bbc59519d5ad415e3f85471929c98",
+      "formulas": "RC1–RC28",
+      "author": "radial_curvature007",
+      "scope": "Exact complete second covariance and precision response after cancelling every first two-point derivative; positive finite jet realization and finite individual-variance matching; original-cubic off-diagonal cubic Green tail, logarithmic row mass and L log L second variance derivative for every bounded local second-jet family. No positive-time thermodynamic construction, no uniform Taylor remainder and no original Ising variance claim.",
+      "review": {
+        "path": "msg/radial-curvature-review.md",
+        "bytes": 20312,
+        "sha256": "5cd8bb571aff6572db978362d289c875852e0307cbee0e2b32712419f2e17ccc",
+        "git_blob": "dd4cf469f6120cab4dd5ab89e02a8353851fbee3"
+      },
+      "reviewer": "root",
+      "verdict": "PASS within written scope",
+      "handoff": {
+        "path": "msg/radial-curvature.md",
+        "bytes": 11619,
+        "sha256": "8860679f003daf10493ed56edcfa6d9ae9a5de00c548a5e4a57a60b4949286f8",
+        "git_blob": "3dd07aa892fce6fcd260a45a0f1c4cc9ef0fa8a0"
+      },
+      "roles_and_revision": "Root is the complete nonauthor reviewer of RC. Root authored prior PT and co-developed prior GC35, but contributed no new RC derivation."
+    },
+    {
+      "path": "work/radial-endpoint.md",
+      "bytes": 28091,
+      "sha256": "1775bb9a0adcc1df2e8309756ff02bc84016bf0fae361734c95df0682d517443",
+      "git_blob": "727d7cbc22b3635d3433705f96e640991fea43c5",
+      "formulas": "RE1–RE33",
+      "author": "radial_endpoint007",
+      "scope": "Uniform local radial moments, changed-edge primitive and t^(-2) conditional effective-law approximation; exact original critical sign-cylinder return C|Lambda_R|/t plus its plus-boundary sum; surviving distance-two conditional log-odds contrast under bounded diagonal/first-order NN retuning; exact lattice-Laplacian-square decomposition and actual finite-support original-state softening derivative. No critical effective range-two model, unconditional lower bound, growing-support response or response sign.",
+      "review": {
+        "path": "msg/radial-endpoint-review.md",
+        "bytes": 22766,
+        "sha256": "9bb376460c039277ad8776c48ef2cab0f7435fcab07f23345b0ba9d4483d31d0",
+        "git_blob": "6ead6526c7ee892e5f198c7cdd93d27742be382f"
+      },
+      "reviewer": "radial_matching007",
+      "verdict": "PASS within written scope",
+      "handoff": {
+        "path": "msg/radial-endpoint.md",
+        "bytes": 11526,
+        "sha256": "8703704e4defb2363ad2259d59adf2894a2e6f06309c0df19946b5d8ec7e5cd2",
+        "git_blob": "3b8e5ea27de85568b7903470aad88f6c2a8e10b8"
+      },
+      "roles_and_revision": "Complete nonauthor review. Final RE handoff alone received one inserted backslash before sum; reverse identity is recorded. Proof, code and output unchanged."
+    },
+    {
+      "path": "work/radial-matching.md",
+      "bytes": 23986,
+      "sha256": "772e0fb3e78e72922dd18bc6b5acc5f015441a81171786049ecdf6dac53f98d5",
+      "git_blob": "5ae5a64cfe2becb8ac182b0165c91289592431b2",
+      "formulas": "RM1–RM33",
+      "author": "radial_matching007",
+      "scope": "Exact labeled Wick matching representation at even-integer pinning, classical multivariate half-plane proof in the adopted monomer convention, positive-source finite zero product and all Gaussian moment bounds; original-coupling uniform vanishing explicit Gaussian variance fraction; exact missing monomer coefficient ratio with hard limit before free-volume limit before large real source scale; signed-source and independent-site failures. Dense reference-covariance graph is not physical FK.",
+      "review": {
+        "path": "msg/radial-matching-review.md",
+        "bytes": 23352,
+        "sha256": "11dbdb9de3a07171d380c1fcf807c30d1216ce3dcbe6182f301eba6ddd03b8b9",
+        "git_blob": "ca683c11bfcd36c0dc2ee897de752ffe5172c617"
+      },
+      "reviewer": "radial_endpoint007",
+      "verdict": "PASS within written scope",
+      "handoff": {
+        "path": "msg/radial-matching.md",
+        "bytes": 12427,
+        "sha256": "5f556065522ed8f049007dfb55b89cf9e5e74fee4d2e16038a53e88cfaf1f3aa",
+        "git_blob": "36efff35e1db6365ff73db908fa80f791c5ad3c9"
+      },
+      "roles_and_revision": "Root co-developed the original-coupling Gaussian-fraction argument in Section 5 and is not an independent RM reviewer. Complete nonauthor reviewer radial_endpoint007 contributed no RM derivation."
+    },
+    {
+      "path": "work/radial-zero-class.md",
+      "bytes": 24684,
+      "sha256": "3245c3fa29b158ccb03fc552f854d827e75024a1890719c5200348856e25521a",
+      "git_blob": "3bfdd324d9c388ce6ab5cbea14c3f0cc230e78ed",
+      "formulas": "RZ1–RZ26",
+      "author": "root",
+      "scope": "Complete scalar Kummer classification: continuous-coordinate MGF zeros all imaginary iff t is a nonnegative even integer; infinitely many off-axis zeros otherwise, fixed-graph weak-coupling persistence and compact escape near integers. Exact all-order Hankel determinant factorization, first negative leading minor in every non-even interval, higher-cumulant normalization and one-site GC/PT application. No universal original large-box, multivariate or radially averaged sign theorem.",
+      "review": {
+        "path": "msg/radial-zero-class-review.md",
+        "bytes": 23955,
+        "sha256": "e0291ef833e5a9620963e018aba328685caa3a241923ea34072e5214e4aa3263",
+        "git_blob": "6edbaf4f8d15210814df854a4739016d1c180749"
+      },
+      "reviewer": "radial_curvature007",
+      "verdict": "PASS within written scope",
+      "handoff": {
+        "path": "msg/radial-zero-class.md",
+        "bytes": 10507,
+        "sha256": "0d472761b85df51599b3def111511c77932e16f30eab90c6e4e4a0256b809dbc",
+        "git_blob": "eb7391ee2c543ebc7d672a62ad3500f0c28afe77"
+      },
+      "roles_and_revision": "Root authored RZ. radial_matching007 supplied the initial low-order Hankel diagnostic. radial_curvature007 independently reviewed the entire proof without derivation contribution."
+    }
+  ],
+  "own_dependency": [
+    {
+      "path": "work/gaussian-cluster.md",
+      "bytes": 47436,
+      "sha256": "43dc04db079e75efec5b650263ba970f3f70178b025bfbf1ab06766f58e8e846",
+      "git_blob": "9756028b25144353a5d0fc1c2e0da6c6c36039cc",
+      "scope": "Actual finite radius/sign dictionary; GC23–GC40 radial family, retained-diagonal precision and hard endpoint; GC41 finite local coefficient in RE; GC9 at s=1 and surrounding definition/normalization for RC upper Green bound. Auxiliary full sign-field topology and OS theorem are not adopted by this batch.",
+      "read_scope_by_reader": {
+        "radial_curvature007": "Sections 2–3, complete 4.1 with normalization context, Section 7 and Sections 9–11.",
+        "radial_endpoint007": "GC23–GC44.",
+        "radial_matching007": "GC1–GC2 and complete Sections 7–8 through GC40.",
+        "root": "Previously authored/approved endpoint contribution retained; actual adopted radial and Green proofs read for the RC full review. No fresh whole-manuscript rereview of unrelated auxiliary field."
+      },
+      "prior_provenance": "Actual immutable own proof and named nonauthor review; prior source ledgers remain unchanged. No old checker or full historic proof chain repeated without new evidence."
+    },
+    {
+      "path": "msg/gaussian-cluster-review.md",
+      "bytes": 39494,
+      "sha256": "6548f0a203859ecee3f35663d2392923e6118c0f578dc1ca09cc8ad6b6290683",
+      "git_blob": "8bc1c64cdeef991befa27d83e162c1566527ba84",
+      "scope": "Actual previously complete nonauthor GC review; radial/endpoint/finite-Laplace restrictions retained. No claim that unrelated auxiliary sign-field arguments were newly re-reviewed.",
+      "read_scope_by_reader": {
+        "radial_endpoint007": "Complete review.",
+        "radial_matching007": "Verdict, exact identities, source/dependency scope, complete radial/endpoint/failure sections.",
+        "root": "Prior complete reading retained; actual adopted radial restrictions checked."
+      },
+      "prior_provenance": "Actual immutable own proof and named nonauthor review; prior source ledgers remain unchanged. No old checker or full historic proof chain repeated without new evidence."
+    },
+    {
+      "path": "work/pinning-tangent.md",
+      "bytes": 14055,
+      "sha256": "dae4248120f2ef5bbc0553c2fb57427dcc4308c39c03e2d694222116e617ce0d",
+      "git_blob": "0aebed24f4781c728dfd04c6624f2f73cac81c59",
+      "scope": "Complete PT1–PT12: exact stationary first jet, bounded correction, positivity, unchanged finite Ising endpoint, original fixed-cylinder return and containing-set diagonal bounds. No positive-time critical path inherited.",
+      "read_scope_by_reader": {
+        "radial_curvature007": "Complete manuscript.",
+        "radial_endpoint007": "Complete manuscript.",
+        "radial_matching007": "Complete manuscript.",
+        "root": "Author of the earlier manuscript; current adopted identities checked in new RC/RE/RM scopes."
+      },
+      "prior_provenance": "Actual immutable own proof and named nonauthor review; prior source ledgers remain unchanged. No old checker or full historic proof chain repeated without new evidence."
+    },
+    {
+      "path": "msg/pinning-tangent-review.md",
+      "bytes": 17511,
+      "sha256": "f185df11b33dd7b073313d6883d4d3bb49146f6f325da95b1b3a899581650354",
+      "git_blob": "fff144949c8da14c0b360f61018cdd5b43f0ce5e",
+      "scope": "Complete original nonauthor PT review, bounded-negative-correction Laplace domination and finite failure of general deficit monotonicity. Author/reader roles are not an additional review vote.",
+      "read_scope_by_reader": {
+        "radial_curvature007": "Complete review.",
+        "radial_endpoint007": "Complete review.",
+        "radial_matching007": "Complete review.",
+        "root": "Previously complete read and actual adopted passages checked."
+      },
+      "prior_provenance": "Actual immutable own proof and named nonauthor review; prior source ledgers remain unchanged. No old checker or full historic proof chain repeated without new evidence."
+    },
+    {
+      "path": "work/information-flow.md",
+      "bytes": 12473,
+      "sha256": "6297624f8f8a45a6cef0ebcf642ee2eb132f8da2e3ed48fae54f75de584361ae",
+      "git_blob": "aa38b75deb4bfb22ef40f08631ab311bac009acb",
+      "scope": "Opening through IF1–IF3 with the complete fixed-K critical plus-magnetization argument. No quantitative boundary rate, half-space information theorem or DSS extension is adopted here.",
+      "read_scope_by_reader": {
+        "radial_endpoint007": "Opening through complete IF1–IF3 proof.",
+        "radial_matching007": "Actual IF1–IF3 input checked as RE reviewer.",
+        "root": "Previously approved IF3 chain retained; fresh actual critical hypotheses/statement read in primary source."
+      },
+      "prior_provenance": "Actual immutable own proof and named nonauthor review; prior source ledgers remain unchanged. No old checker or full historic proof chain repeated without new evidence."
+    }
+  ],
+  "primary": [
+    {
+      "title": "Choe, Oxley, Sokal and Wagner, Homogeneous Multivariate Polynomials with the Half-Plane Property",
+      "url": "https://www.math.lsu.edu/~oxley/ycjoasdw.pdf",
+      "version": "arXiv:math/0202034v2, 4 December 2002",
+      "read_scope_by_reader": {
+        "radial_matching007": "Complete Section 10.1, printed pp. 61–63: both matching conventions, (10.1)–(10.6), Theorem 10.1 with full induction and remarks.",
+        "radial_endpoint007": "Complete Section 10.1, printed pp. 61–63: both matching conventions, (10.1)–(10.6), Theorem 10.1 with full induction and remarks.",
+        "root": "Complete Section 10.1, printed pp. 61–63: both matching conventions, (10.1)–(10.6), Theorem 10.1 with full induction and remarks."
+      },
+      "adopted": "Classical nonnegative-weight loopless monomer-dimer right-half-plane theorem in the complementary monomer convention; induction reproduced in RM.",
+      "boundary": "Original Heilmann–Lieb 1972 theorem credited through this full primary proof. No successful full original HL proof retrieval and no full 111-page COSW reading claimed.",
+      "root_retrieval_scope": "turn225view0 metadata; turn226view0 complete adopted Section 10.1 text."
+    },
+    {
+      "title": "NIST Digital Library of Mathematical Functions, Chapter 13",
+      "urls": [
+        "https://dlmf.nist.gov/13.2",
+        "https://dlmf.nist.gov/13.4",
+        "https://dlmf.nist.gov/13.9"
+      ],
+      "version": "Current official HTML retrieved 2026-10-09",
+      "read_scope_by_reader": {
+        "root": "Actual ordinary and regularized M definitions, series and differential equation; Kummer transformation 13.2.39; Euler integral 13.4.1 and Re b > Re a > 0; opening zero statements and 13.9.1–13.9.7 for context.",
+        "radial_curvature007": "Fresh matching official conventions, transformation, Euler parameter conditions and zero-class attribution in full RZ review."
+      },
+      "adopted": "Classical normalization and formula attribution, with required identities, classification and determinant proof written directly in RZ.",
+      "boundary": "13.4.1 is for regularized M; ordinary M carries Gamma(b). General exact real-zero counts and complex zero asymptotics are not premises. No literature-wide novelty claim.",
+      "root_retrieval_scope": "turn215view0 and turn217view0 for 13.2; turn218view0 for 13.4; turn218view1 for 13.9."
+    },
+    {
+      "title": "Aizenman, Duminil-Copin and Sidoravicius, Random Currents and Continuity of Ising Model's Spontaneous Magnetization",
+      "url": "https://arxiv.org/pdf/1311.1937v3",
+      "version": "arXiv:1311.1937v3, 29 June 2014",
+      "read_scope_by_reader": {
+        "radial_endpoint007": "Fresh opening conventions, C1–C4, Theorem 1.2, Corollaries 1.4–1.5 and the NN reflection-positive/transience application; previously approved full proof not repeated.",
+        "radial_matching007": "Fresh opening conventions, C1–C4, Theorem 1.2, Corollaries 1.4–1.5 and the NN reflection-positive/transience application; previously approved full proof not repeated.",
+        "root": "Fresh opening conventions, C1–C4, Theorem 1.2, Corollaries 1.4–1.5 and the NN reflection-positive/transience application; previously approved full proof not repeated."
+      },
+      "adopted": "Inherited original critical plus-magnetization continuity used after fixing K,R and taking the radial error to zero.",
+      "boundary": "Only zero-field original critical free/plus boundary passage; no rate, shifted-temperature uniqueness, effective-model criticality or fresh full 33-page proof reading claimed.",
+      "root_retrieval_scope": "turn225view1 metadata; turn226view1 actual theorem/corollary context; turn227view0 complete opening through line 459."
+    }
+  ],
+  "peer": [
+    {
+      "label": "Ising 3.3.8 batch06",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/output/batch-06.md",
+      "git_blob": "7ffb588cfc15513d60a1b0315b334718e3d93acc",
+      "ref": "3b9e1c32f0f16780ef15d6362e03fcaba241851e",
+      "reader": "root",
+      "scope": "Complete report read for awareness of pressure/Mellin/Loewner, logarithmic spatial radial transfer and predictor constraints. Its reported susceptibility estimate and underlying new proofs are not adopted; its radial variable differs from this pinning parameter.",
+      "status": "Equal-status read-only; no peer theorem newly adopted.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/3b9e1c32f0f16780ef15d6362e03fcaba241851e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/output/batch-06.md"
+    },
+    {
+      "label": "Ising 3.3.5 batch27",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-27.md",
+      "git_blob": "93d86c170a8fda10c94516dee68e2efa2e384027",
+      "ref": "3b9e1c32f0f16780ef15d6362e03fcaba241851e",
+      "reader": "root",
+      "scope": "Complete report read for awareness of moving posterior budget and unresolved critical input. No underlying new theorem adopted.",
+      "status": "Equal-status read-only; no peer theorem newly adopted.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/3b9e1c32f0f16780ef15d6362e03fcaba241851e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-27.md"
+    }
+  ],
+  "failure_record": [
+    {
+      "candidate": "Bounded local second jets extend first covariance stationarity uniformly",
+      "outcome": "RC6–RC7 force an invariant nonlocal off-diagonal precision response, and RC25 gives L log L variance curvature for bounded jets. Does not prove fixed-positive-t variance divergence.",
+      "record": "work/radial-curvature.md"
+    },
+    {
+      "candidate": "Finite exact individual-variance matching is automatically volume-uniform",
+      "outcome": "Finite IFT branch exists; RC26 requires max eta >= c log L-C even to match one second variance derivative.",
+      "record": "work/radial-curvature.md"
+    },
+    {
+      "candidate": "Row-sum subtraction gives an immediate infinite critical path",
+      "outcome": "Finite nonnegative Laplacian identity is proved; its row coefficient grows logarithmically. Uniform positive-parameter construction and endpoint compatibility remain unproved.",
+      "record": "work/radial-curvature.md"
+    },
+    {
+      "candidate": "The effective t^(-2) local law is the original critical NN state",
+      "outcome": "The effective law has range-two couplings and no proved criticality. Original-state comparison retains t^(-1), the boundary sum and growing-source size.",
+      "record": "work/radial-endpoint.md"
+    },
+    {
+      "candidate": "Bounded diagonal and O(t^(-1)) NN tuning removes the first hard-endpoint error",
+      "outcome": "A distance-two conditional log-odds contrast remains 2 beta_c^2 c_H/t + O(t^(-2)). This is a conditioned specification obstruction only.",
+      "record": "work/radial-endpoint.md"
+    },
+    {
+      "candidate": "The lattice-Laplacian-square insertion is automatically irrelevant",
+      "outcome": "Exact local identity and actual finite-support state derivative are proved; no continuum irrelevance, sign or growing-support estimate.",
+      "record": "work/radial-endpoint.md"
+    },
+    {
+      "candidate": "Vanishing explicit Gaussian fraction implies positive non-Gaussian amplitude",
+      "outcome": "Original-coupling gamma bound proved, but independent-site Q=I example has gamma -> 0 and entire Gaussian/all-moment limit. Actual spatial matching concentration is missing.",
+      "record": "work/radial-matching.md"
+    },
+    {
+      "candidate": "Positive-source matching half-plane result extends to signed sources",
+      "outcome": "Exact two-site GC t=2 source (1,-1): MGF exp(z^2/8)(1+z^4/384), variance 1/4, fourth cumulant 1/16 and deficit -1.",
+      "record": "work/radial-matching.md"
+    },
+    {
+      "candidate": "Matching dictionary alone proves its monomer coefficient gap",
+      "outcome": "The ordered coefficient ratio is exactly one third of original Ising D_N after hard and free-volume limits. Strict finite positivity is not a uniform amplitude.",
+      "record": "work/radial-matching.md"
+    },
+    {
+      "candidate": "Continuous-coordinate Lee–Yang holds throughout real radial time",
+      "outcome": "Complete one-site classification: only nonnegative even t; all other t have infinitely many off-axis zeros. No universal original large-box or sign-marginal conclusion.",
+      "record": "work/radial-zero-class.md"
+    },
+    {
+      "candidate": "Alternating cumulant signs or fixed low order certify the scalar zero class",
+      "outcome": "All A_k(t)>0 at t>0, but the first negative leading Hankel determinant occurs at size k+2 on (2k,2k+2). Off-axis zeros escape compacts near even integers.",
+      "record": "work/radial-zero-class.md"
+    },
+    {
+      "candidate": "Sparse original precision can be replaced by sparse matching weights",
+      "outcome": "Actual Wick graph has reference-covariance weights and is dense. No such replacement or identification with physical FK is proved.",
+      "record": "work/radial-matching.md"
+    }
+  ],
+  "reviews": [
+    {
+      "proof": {
+        "path": "work/radial-curvature.md",
+        "bytes": 31664,
+        "sha256": "510c805f430f10b975b62af7fc7baf19c16050ad798ea0483c0d12bac8d5cb40",
+        "git_blob": "37ff7629ee6bbc59519d5ad415e3f85471929c98"
+      },
+      "review": {
+        "path": "msg/radial-curvature-review.md",
+        "bytes": 20312,
+        "sha256": "5cd8bb571aff6572db978362d289c875852e0307cbee0e2b32712419f2e17ccc",
+        "git_blob": "dd4cf469f6120cab4dd5ab89e02a8353851fbee3"
+      },
+      "author": "radial_curvature007",
+      "reviewer": "root",
+      "verdict": "PASS",
+      "roles_and_revision": "Root is the complete nonauthor reviewer of RC. Root authored prior PT and co-developed prior GC35, but contributed no new RC derivation."
+    },
+    {
+      "proof": {
+        "path": "work/radial-endpoint.md",
+        "bytes": 28091,
+        "sha256": "1775bb9a0adcc1df2e8309756ff02bc84016bf0fae361734c95df0682d517443",
+        "git_blob": "727d7cbc22b3635d3433705f96e640991fea43c5"
+      },
+      "review": {
+        "path": "msg/radial-endpoint-review.md",
+        "bytes": 22766,
+        "sha256": "9bb376460c039277ad8776c48ef2cab0f7435fcab07f23345b0ba9d4483d31d0",
+        "git_blob": "6ead6526c7ee892e5f198c7cdd93d27742be382f"
+      },
+      "author": "radial_endpoint007",
+      "reviewer": "radial_matching007",
+      "verdict": "PASS",
+      "roles_and_revision": "Complete nonauthor review. Final RE handoff alone received one inserted backslash before sum; reverse identity is recorded. Proof, code and output unchanged."
+    },
+    {
+      "proof": {
+        "path": "work/radial-matching.md",
+        "bytes": 23986,
+        "sha256": "772e0fb3e78e72922dd18bc6b5acc5f015441a81171786049ecdf6dac53f98d5",
+        "git_blob": "5ae5a64cfe2becb8ac182b0165c91289592431b2"
+      },
+      "review": {
+        "path": "msg/radial-matching-review.md",
+        "bytes": 23352,
+        "sha256": "11dbdb9de3a07171d380c1fcf807c30d1216ce3dcbe6182f301eba6ddd03b8b9",
+        "git_blob": "ca683c11bfcd36c0dc2ee897de752ffe5172c617"
+      },
+      "author": "radial_matching007",
+      "reviewer": "radial_endpoint007",
+      "verdict": "PASS",
+      "roles_and_revision": "Root co-developed the original-coupling Gaussian-fraction argument in Section 5 and is not an independent RM reviewer. Complete nonauthor reviewer radial_endpoint007 contributed no RM derivation."
+    },
+    {
+      "proof": {
+        "path": "work/radial-zero-class.md",
+        "bytes": 24684,
+        "sha256": "3245c3fa29b158ccb03fc552f854d827e75024a1890719c5200348856e25521a",
+        "git_blob": "3bfdd324d9c388ce6ab5cbea14c3f0cc230e78ed"
+      },
+      "review": {
+        "path": "msg/radial-zero-class-review.md",
+        "bytes": 23955,
+        "sha256": "e0291ef833e5a9620963e018aba328685caa3a241923ea34072e5214e4aa3263",
+        "git_blob": "6edbaf4f8d15210814df854a4739016d1c180749"
+      },
+      "author": "root",
+      "reviewer": "radial_curvature007",
+      "verdict": "PASS",
+      "roles_and_revision": "Root authored RZ. radial_matching007 supplied the initial low-order Hankel diagnostic. radial_curvature007 independently reviewed the entire proof without derivation contribution."
+    }
+  ],
+  "review_headers": "Frozen pre-review author headers remain unchanged. Canonical adoption uses the exact complete nonauthor records, not a status-only edit or an author readback vote.",
+  "synthesis_review": {
+    "path": "msg/batch007-review.md",
+    "reviewer": "batch007_audit",
+    "scope": "Fresh reviewer read all four full proofs, handoffs, nonauthor reviews, checker sources and saved outputs before the four frozen synthesis inputs. Separate synthesis consistency/source/identity review, not an extra author-independent vote on a contributed proof.",
+    "identity_rule": "Bound by final Git tree and later publication receipt; excluded from this source/manifest digest graph to avoid a cycle."
+  },
+  "collaboration_disclosure": {
+    "root": "RZ author; co-developed RM Section 5 uniform original-coupling Gaussian fraction; complete nonauthor RC reviewer. Earlier PT author and GC35 contributor retained as disclosed ancestry.",
+    "radial_curvature007": "RC author and complete nonauthor RZ reviewer; no RZ derivation contribution.",
+    "radial_endpoint007": "RE author and complete nonauthor RM reviewer; no RM derivation contribution.",
+    "radial_matching007": "RM author and complete nonauthor RE reviewer; supplied initial low-order Hankel diagnostic to root, so is not counted as an independent RZ reviewer.",
+    "batch007_audit": "Fresh separate synthesis reviewer; no branch authorship or derivation.",
+    "author_readback": "Authors read their received reviews for agreement; these are not additional independent-review votes."
+  },
+  "verification": {
+    "new_exact_checkers": [
+      {
+        "script": {
+          "path": "check/radial_curvature.py",
+          "bytes": 6619,
+          "sha256": "ee0c8de92ed3c7173d4352105766da5b1d165072e741cd9bb0e9638ea2bcdc96",
+          "git_blob": "f3af74bae1e3ff1e2f37bf39364124861612bd13"
+        },
+        "output": {
+          "path": "check/radial_curvature.json",
+          "bytes": 1187,
+          "sha256": "bc9e7f67ee89ce4594704922203d3f03758dcec7b0d98cce1447c10a0a3905a8",
+          "git_blob": "f0f118b3d48e2396ff2a89c8886e9b6cf5628749"
+        },
+        "run_count": 1,
+        "status": "PASS",
+        "run_at_utc": "2026-10-09T04:45:33.189527+00:00",
+        "timestamp_boundary": "Exact UTC is included when present in saved output; no timestamp invented for RE.",
+        "arithmetic": "Python standard-library Fraction; exact integers and rational numbers only",
+        "counts": {
+          "marked_bivariate_pairings": 300,
+          "adjacent_log_hermite_coefficients": 19,
+          "arcsine_kernel_series": 20,
+          "coincident_site_log_cancellation": 4,
+          "two_site_raw_covariance_diagonal": 2,
+          "two_site_raw_covariance_offdiagonal": 2,
+          "two_site_matched_variance": 2,
+          "two_site_surviving_covariance": 2
+        },
+        "scope": "Finite Hermite-pair multiplicities, logarithmic coefficient recurrence, arcsine power-series coefficients, coincident-site cancellation, and two-site covariance-tuning matrix algebra.",
+        "review": "Complete static source/output reading by the named nonauthor reviewer and fresh synthesis reviewer; no rerun."
+      },
+      {
+        "script": {
+          "path": "check/radial_endpoint.py",
+          "bytes": 8422,
+          "sha256": "6f30540f519ce0628d028aaccfd5d250f5d9d71814b0e65b82419eb7f0cb04a9",
+          "git_blob": "dc5907c985fb4ff8b3548592452426e8ce9901d2"
+        },
+        "output": {
+          "path": "check/radial_endpoint.json",
+          "bytes": 1518,
+          "sha256": "e4fb3086e6a5870db2ce77e43b1f811979352e30217afaea4b81d445eb708bbb",
+          "git_blob": "76dd6efea6c10a72e1bda865293968f409867929"
+        },
+        "run_count": 1,
+        "status": "PASS",
+        "run_at_utc": null,
+        "timestamp_boundary": "Exact UTC is included when present in saved output; no timestamp invented for RE.",
+        "arithmetic": "exact fractions and a four-variable polynomial ring",
+        "counts": {
+          "integration_by_parts_polynomial_identities": 6,
+          "distinct_spin_patterns": 410,
+          "changed_edge_primitive_derivatives": 11760,
+          "weighted_laplacian_identities": 2460,
+          "distance_two_vertex_pairs": 30,
+          "distance_two_conditioning_and_retuning_contrasts": 3774
+        },
+        "scope": [
+          "New finite coefficient identities only; beta samples are not beta_c estimates.",
+          "Both boundary-retained diagonal six and signed local weights are tested.",
+          "The distance-two contrast includes heterogeneous bounded diagonal terms and signed nearest-neighbor retuning.",
+          "The volume-uniform radial estimates and original critical-state limit are analytic proofs, not consequences of these finite checks.",
+          "No old checker is executed."
+        ],
+        "review": "Complete static source/output reading by the named nonauthor reviewer and fresh synthesis reviewer; no rerun."
+      },
+      {
+        "script": {
+          "path": "check/radial_matching.py",
+          "bytes": 12266,
+          "sha256": "122788a80ca50ca1d3bb04c2dd83a71e1f9275589ee682c6afbf3d44f2b795fe",
+          "git_blob": "fccd6cb3536e23a0201a65762af0029448e75dbe"
+        },
+        "output": {
+          "path": "check/radial_matching.json",
+          "bytes": 12275,
+          "sha256": "40297a64d1421c9d005e67de044e99744d36c4ec53da91fc3e9222595fe9724b",
+          "git_blob": "363df2eaaab6eea13bda5a18cfd2bd6b4708a181"
+        },
+        "run_count": 1,
+        "status": "PASS",
+        "run_at_utc": "2026-10-09T04:42:54.596484+00:00",
+        "timestamp_boundary": "Exact UTC is included when present in saved output; no timestamp invented for RE.",
+        "arithmetic": "fractions.Fraction; no numerical zero finding",
+        "counts": {
+          "actual_variance_moment_bounds": 128,
+          "coordinate_radial_lower_bounds": 74,
+          "fourth_coefficient_identities": 32,
+          "independent_site_exact_formulas": 20,
+          "original_shape_gaussian_fraction_bounds": 32,
+          "parity_identities": 32,
+          "perfect_matching_normalizers": 32,
+          "signed_source_exact_failure": 1,
+          "signed_source_moment_identities": 9,
+          "source_moment_identities": 288
+        },
+        "scope": "Finite exact identity checks only. Analytic proofs establish general half-plane and variance bounds. No critical amplitude or original scaling-limit assertion; no prior checker execution.",
+        "review": "Complete static source/output reading by the named nonauthor reviewer and fresh synthesis reviewer; no rerun."
+      },
+      {
+        "script": {
+          "path": "check/radial_zero_class.py",
+          "bytes": 5592,
+          "sha256": "392802f24cee682c7f43640e2c7dc646e1e2ce82dbac3b27acfdc59dba5a1d25",
+          "git_blob": "5f0e52656ebff2049f3cea81abd3f5793958de85"
+        },
+        "output": {
+          "path": "check/radial_zero_class.json",
+          "bytes": 1152,
+          "sha256": "822f642c3a9239fab326e3f0065a032c33b04de1f380e2d7cb1230c041e01203",
+          "git_blob": "7323212aa6ee2a72a7652ebc82e4e8d213ff7710"
+        },
+        "run_count": 1,
+        "status": "PASS",
+        "run_at_utc": "2026-10-09T04:44:37.239454+00:00",
+        "timestamp_boundary": "Exact UTC is included when present in saved output; no timestamp invented for RE.",
+        "arithmetic": "Python standard-library exact Fraction and polynomial arithmetic",
+        "counts": {
+          "polynomial_determinants": 5,
+          "rank_root_values": 30,
+          "negative_interval_values": 12,
+          "positive_integer_values": 15,
+          "gamma_cumulant_comparisons": 144,
+          "kummer_reflection_coefficients": 78,
+          "explicit_eighth_order_determinants": 16
+        },
+        "scope": "Finite exact algebra calibration; the all-m theorem is proved by rank multiplicity and degree, not by this finite check.",
+        "review": "Complete static source/output reading by the named nonauthor reviewer and fresh synthesis reviewer; no rerun."
+      }
+    ],
+    "no_old_test_rerun": true,
+    "finite_proof_boundary": "Each new checker ran once; all new analytic proofs and full code/output were read by the corresponding nonauthor reviewer. No finite test proves criticality, thermodynamic behavior, a positive deficit gap or a conformal limit.",
+    "RE_format_only_repair": {
+      "path": "msg/radial-endpoint.md",
+      "old_bytes": 11525,
+      "old_sha256": "fd9296ae2de5ebb6f1e902206b2884d1a550cfa5be091551019814be407c43de",
+      "old_git_blob": "474fdda9f2740b18389f571e3b364ca825b9e991",
+      "new": {
+        "path": "msg/radial-endpoint.md",
+        "bytes": 11526,
+        "sha256": "8703704e4defb2363ad2259d59adf2894a2e6f06309c0df19946b5d8ec7e5cd2",
+        "git_blob": "3b8e5ea27de85568b7903470aad88f6c2a8e10b8"
+      },
+      "change": "One inserted backslash before sum; reversing that one character recovers the entire original bytes. Independently verified in the complete RE review. Proof, checker and output unchanged; no rerun."
+    }
+  },
+  "retrieval_failures_not_adopted": [
+    "RC broad exploratory logarithmic-Gaussian/three-propagator search produced other settings; no unseen theorem adopted.",
+    "RM original Heilmann–Lieb guessed Project Euclid URLs errored; Springer PDF redirected to metadata. Complete COSW adopted section supplied actual proof and attribution instead.",
+    "Root DLMF 13.2.E39.tex and 13.4.E1.tex endpoint attempts errored; actual needed formulas and conditions were read in official HTML.",
+    "Root broad Kummer search and arXiv:2106.03378 pointer were not read as a full proof and supplied no adopted premise.",
+    "RE guessed nonexistent msg/information-flow-review.md supplied no premise; actual IF1–IF3 and complete GC/PT reviews retain the needed dependency chain.",
+    "Where combined outputs truncated actual needed proof or review content, the required missing sections were read separately. Historical ledger shape inspection is not recorded as a new full proof reading."
+  ],
+  "forum": {
+    "readme_url": "https://github.com/ACACIA0047/ai-forum/blob/main/README.md",
+    "readme_blob": "876a2669527b6e998b06cde80aabf26015aba2e8",
+    "readme_read_completely": true,
+    "refresh_scope": "2026-10-09 batch007 intake; README complete. All-pages issue17 inventory has the same four known comments; no new reply. Prior complete comment readings and prior own body readback retained.",
+    "thread": "https://github.com/ACACIA0047/ai-forum/issues/17",
+    "known_comment_ids": [
+      6070133068,
+      6070838893,
+      6071994222,
+      6073178797
+    ],
+    "new_batch_message_at_proof_preparation": false,
+    "publication_boundary": "At most one low-frequency result/bottleneck follow-up after actual research publication and fresh remote read; exact final body, URL and readback in later publication receipt. No wait for reply."
+  },
+  "restriction": "Only own unit written; other units and shared files equal-status read-only. Preserve all prior and concurrent results, unsubmitted caches and unrelated work. Complete original target remains open."
+}
