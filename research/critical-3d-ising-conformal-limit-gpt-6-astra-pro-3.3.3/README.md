@@ -38,6 +38,12 @@ foundation_audit 作者、transport_review 完整非作者审稿，CK1–18 PASS
 
 CP/KR/CO 作者分别为 new_unit_intake / transport_review / foundation_audit，完整非作者审稿分别为 foundation_audit / new_unit_intake / transport_review，均 PASS、零必改。八冻结包194件、六规范正文保持原字节；[报告](output/continuation-core-occupation-2026-10-09.md)、[采用审计](input/core-occupation-source-audit.md)、[清单](input/core-occupation-source-manifest.json)、[来源包](input/core-occupation/README.md)和[Gaussian 实际成功回执](input/core-occupation/gaussian-interface-publication-receipt.json)列明全部范围。P32 guarded fixed-R KL 可积性已经付清，但其所需率与本批无权逆折扣仍未付；原全实唯一非高斯共形极限仍 OPEN。
 
+## 第108批：两种后续源对都长的原 TIP 信息定位
+
+[DPS 主稿](work/dual-post-source-tip-information-localization.md)与[完整非作者审稿](work/review-dual-post-source-tip-information-localization.md)全部 PASS、零必修。沿同一原TIP的TPC停止与原full-Gaussian source，P35 common-answer/势机制保留原crossing mass，把必要信息定位到两个prospective nominal correlations同时小的类。TIP pair不变量遂使两种回答及回答前的三条实际删图距离都 \(>\zeta J/b_t\)，其中 \(J=\log(1/\delta)\)、\(\theta/2<\zeta<1/2\)。与TSD已付短源范围相比，这是真实更强的必要几何条件；低secant只剩whole-component true core，高secant保留完整一步KL。给定原retained成功比例，费用仍至少 \((2\theta\eta_A/3)J-O_H(1)\)，精确 \(1/c\) 不变。
+
+固定R的完整guarded TIP KL另由实际GI/HC重建证明有限，但没有尺度统一上界；最终source mask不继承原成功质量或频率。原样保存 [CP/KR/CO/P34](input/peer-audits/cp-kr-co-p34-2026-10-09/core-compensation-and-two-answer-interface.md)及 [peer334 B29](input/peer-audits/peer334-batch29-2026-10-09/double-root-hit-and-pin-law-interface.md)两组历史来源卡，区别原NS/TIP、discounted/放大occupation与pin条件律，不新增祖先审稿票。后来P36/UG/DG全文接入不回填旧冻结范围。[报告](output/continuation-dual-post-source-information-2026-10-09.md)、[四原件](input/dual-post-source-intake/frozen-manuscripts.json)、[账本](input/dual-post-source-intake/source-identities.json)、[审计](input/dual-post-source-source-audit.md)。原题仍 OPEN。
+
 ## 第107批：spin operator 线性证书上限与原正 pin 响应
 
 [SOC 主稿](work/spin-operator-ceiling-for-direct-allocation-certificates.md)及[完整非作者审稿](work/review-spin-operator-ceiling-for-direct-allocation-certificates.md)全部 PASS、零必修。原 source/spin 协方差块给 \(A_a\le s_I\rho_a\)，精确 direct allocation 线性投影 \(L_a\le A_a\)。PS23 全部允许时间给 \(L\le s_I/36\)；PS6 精确 direct strong/weak 域给 \(L\le s_I/3\)。原 full-Gaussian \(s_*(R)\le C/R\) 对全实尺度成立，不需 SQ 或 \(\delta_R\to0\)。结论只限制线性 odd 下界减真实 even 上界的证书，保留 nonlinear odd、超出 operator 域的控制及其他原-law实验。
