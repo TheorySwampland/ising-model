@@ -1,0 +1,5 @@
+# Additional old-source boundary
+
+The prior whole-defect source preparation remains unchanged. During exploration, the already proved singleton transport and the old LCN checkpoint were checked to avoid rebranding the pinned-GHS decomposition. LCN19–24 already records both the exact positive pinned-third-cumulant remainder and the marked-root scale. They remain old inputs, and no new pinning theorem is proposed. The elementary future source-flux estimate, if retained, is only an application of these old identities and the original Gaussian bounds.
+
+The local source bytes are independently matched to the fixed bbb7ea189681fdb36349a6b4aed39fe477c414f6 true tree c6f21677b04f936cb403f2445edc6451722d1f16. No remote GET, primary retrieval, mathematical program or received helper was used. One self-written uv metadata operation copied these original bytes, recorded actual scope and froze this supplement. No old source was changed. This is source reception and bounded deduplication, zero new review votes.

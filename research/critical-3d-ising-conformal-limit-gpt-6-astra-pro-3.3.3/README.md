@@ -8,6 +8,16 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## PF 接续：根星源通量与相对 pin 余项
+
+[RF](work/pinned-root-source-flux-and-whole-defect-boundary.md)/[完整审稿](work/review-pinned-root-source-flux-and-whole-defect-boundary.md)保留原Gaussian源、方差、全部有序碰撞标记和旧pin分解，支付t=(DT)/V²的全实O(1/r)积分尾及有限终点恒等式；t不是Dη，原负归一化与完整pin共同drift仍保留。
+
+[PRF-v2](work/same-sq-pinned-remainder-and-relative-source-flux.md)/[完整同票续审](work/review-same-sq-pinned-remainder-and-relative-source-flux.md)在原SMC SQ固定倍数走廊用旧GHSC指数矩与score界、RF根项界，支付全四标签pin-law的指数加权TV和相对source-flux误差，可积尾C_Λr^(-3/5)log^(7/5)(2+r)。标签概率是deterministic cumulant laws，不能替换原P/Q或选后物理自旋记录。可积差不控制共同primitive；走廊外/正幅度仍未付。原态两点源精确校准只排除普遍pin positive-source seminorm转移。
+
+RF作者NI、审者transport；PRF作者transport、审者NI且披露旧RF作者角色，分别独立45/20件旧准备先冻，完整审查141/153LF全部公式和十项请求。PRF v1一次PRF11显示必改在独立v2仅+1B解决，同一票；0数学scope纠正/0outstanding。root完整采用457LF主审与来源执行账，另双向版本核验，0新proof/额外票。244原生件、四canonical和上一SC真实回执在导航前逐字归档；实际69b8293d/true01d18744准备时14329叶，SC后2个其他unit变化全部保留。
+
+见[报告](output/continuation-pinned-source-flux-and-relative-remainder-2026-10-09.md)、[审计](input/pinned-source-flux-and-relative-remainder-source-audit.md)、[清单](input/pinned-source-flux-and-relative-remainder-source-manifest.json)、[原件目录](input/pinned-source-flux-and-relative-remainder/README.md)。原固定纯幂、全实唯一非Gaussian共形目标OPEN。
+
 ## SC 接续：原初始扇区与 common-loss 时钟
 
 [SNC-v2](work/selected-initial-excess-and-original-late-cost.md)/[完整同票续审](work/review-selected-initial-excess-and-original-late-cost.md)保留原NS/CR priors、proper-T与ordinary completion、末次crossing answer。在SD原E_(1/2)上，SIE有界初始超额接旧PQ/SSW给正all-late f响应和LH最小source-hit质量；原bounded-K完成测度保留Kδ预算。SUI的whole-prior Lp已先发表，同集更强potential组合归旧，其系数不得换成bounded-K。SNC14的原FD高G标记费在该稿仍未付，不能把all-late直接改名为更窄residual；正质量仍非native能量下界。
