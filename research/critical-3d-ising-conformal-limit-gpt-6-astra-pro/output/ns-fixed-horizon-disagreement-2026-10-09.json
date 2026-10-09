@@ -1,0 +1,162 @@
+{
+  "unit": "Ising 3.3.1",
+  "batch": "P39",
+  "status": "reviewed_content_prepared_not_yet_published",
+  "baseline": "38b7a938c55f3cd52e3fec15000e1f5353f9d705",
+  "baseline_tree": "67e6332de0eb315357ba8e50333cd8714aaae2e6",
+  "previous_receipt": "38b7a938c55f3cd52e3fec15000e1f5353f9d705",
+  "own_canonical_files_verified_before_edit": 1320,
+  "proofs": {
+    "VW": {
+      "path": "work/fixed-window-vacuum-source-comparison.md",
+      "bytes": 16332,
+      "LF": 213,
+      "sha256": "210458079b6baa551657bfab94349dbb883ac604ba8de23dac73b4407cc5f374",
+      "git_blob": "70a34c7a999346ad862dbaee7b529f97461aa1b8"
+    },
+    "FW": {
+      "path": "work/ns-fixed-horizon-source-disagreement.md",
+      "bytes": 31347,
+      "LF": 366,
+      "sha256": "253a31f8ca67c97b133b860354368e5b8ade473d269b1067cf442b3590bb2d8c",
+      "git_blob": "2f3fb34573774fcd2ba2656b312c946bdf6c307c"
+    }
+  },
+  "proof_review": "work/review-p39-fixed-window-disagreement.md",
+  "proof_review_record": "input/peer-audits/p39-proof-review.json",
+  "primary_qualification": {
+    "source": "Romain Panis, arXiv:2406.15243v2, posted2025-11-27; journal publication status not verified.",
+    "used": [
+      "Theorem2.5 one local-remote pair per nonempty color,1<=t<=s, additive inner-outer mixing and endpoint replacement",
+      "Theorem3.1 fixed-local direction-independent pair-current limit"
+    ],
+    "derived_in_FW": [
+      "Vacuum mixing through an unused independent pair color with s=2,t=1",
+      "Finite-alphabet atomwise mixing implies local joint-law TV control"
+    ],
+    "root_correction": "Printed(5.23) Lambda_m inverse-connection maximum is replaced by C_M over Lambda_M; both endpoints lie there, C_M finite by a fixed path, N chosen after M via critical FK nonpercolation.",
+    "correction_previously_verified_by_this_reviewer": true,
+    "source_literal_proof_pass": false,
+    "recursive_primary_proof_review": false,
+    "fresh_web_open_in_P39": false,
+    "previous_official_web_refs": [
+      "turn66view0",
+      "turn66view1",
+      "turn69view0",
+      "turn69view1",
+      "turn69view2"
+    ],
+    "previous_actual_primary_scope": "Full Panis cached sections2,3.1,5 and selected4.2 LF1-181; direct official statements/model/(5.23). ADC scopes are recorded in reused reading. No fresh whole-paper reading claimed.",
+    "not_imported": [
+      "d>=4 quantitative mixing rate into d=3",
+      "unrestricted multi-source single-color mixing",
+      "nonlocal IIC one-endedness/connection identity",
+      "high-dimensional susceptibility",
+      "near-critical weighted source mixture replacing original critical marks"
+    ],
+    "VW_primary_dependency": "None from Panis or LM. VW derives its finite-window estimate from SD, GKS/Lebowitz allocation, local geometry and original ID spatial bounds."
+  },
+  "typographic_binding": {
+    "issue_found_by_reviewer": "Two literal CR bytes malformed intended LaTeX rm in raw LF114 and317; prose fixed their intended meanings. No mathematical problem was found.",
+    "author_correction_requested_by": "root",
+    "reviewer_modified_author_files": false,
+    "exact_binary_transform_verified": "v2_bytes == original_bytes.replace(bytes([13]), bytes([92,114])); old exactly2 CR, new0; all other bytes identical.",
+    "old_offsets_zero_based": [
+      8851,
+      26166
+    ],
+    "raw_LF_lines": [
+      114,
+      317
+    ],
+    "fresh_v2_regions_read": [
+      [
+        108,
+        119
+      ],
+      [
+        311,
+        322
+      ]
+    ],
+    "v2_byte_delta": 2,
+    "LF_unchanged": 366,
+    "unchanged_ledger_sections_verified": [
+      "authorship",
+      "main_conclusions",
+      "key_checks",
+      "source_reading",
+      "primary_sources",
+      "limits",
+      "not_claimed",
+      "independent_review"
+    ],
+    "mathematical_derivation_or_repair_supplied_by_reviewer": false,
+    "originals_still_exact": true
+  },
+  "original_obligations": {
+    "O1": "open",
+    "O2": "open",
+    "O3": "open",
+    "O4": "open",
+    "O5": "open"
+  },
+  "mathematical_programs": "None; complete independent analytic review.",
+  "validation": {
+    "current_source": {
+      "blob_pins_checked": 818,
+      "dependency_paths_checked": 823,
+      "records_read": 123
+    },
+    "indexed_files": 1329,
+    "local_markdown_links_checked": 3151,
+    "materialized_markdown_files_checked": 519,
+    "mode": "full_checkout",
+    "negative_controls": [
+      "direct promotion through CJN7",
+      "transitive promotion through raw monotonicity",
+      "dependency cycle",
+      "unknown dependency",
+      "missing proof path",
+      "duplicate identifier",
+      "empty active route",
+      "empty challenger",
+      "missing current proof",
+      "unqualified current record",
+      "unknown supplemental dependency",
+      "duplicate supplemental identifier",
+      "supplemental dependency cycle"
+    ],
+    "passed": true,
+    "registry": {
+      "claims": 255,
+      "claims_requiring_flagged_source": [
+        "DENSE_COUNT_ENTROPY_CONDITIONAL_RECOVERY",
+        "ENTROPY_CONDITIONAL_REFLECTED_RECOVERY",
+        "ORDINARY_FOLD_POSITIVITY_CONDITIONAL_AMPLITUDE"
+      ],
+      "current_records": 123,
+      "declared_dependency_edges": 728,
+      "declared_path_references": 901,
+      "obligations": 5,
+      "sources": 66,
+      "supplemental_claims": 44,
+      "supplemental_sources": 3,
+      "unresolved_supplemental_dependencies": [
+        "COLORED_REPRESENTATION",
+        "CRITICAL_BUBBLE",
+        "GHS_POSITIVE_FIELD",
+        "GKS_FINITE",
+        "MMS"
+      ]
+    },
+    "scope": "Declared metadata, materialized links, source pins and exact recovery bytes only. No analytic-proof certification or completeness of declared dependencies is claimed.",
+    "verified_recovery": {
+      "groups": 10,
+      "members": 46
+    }
+  },
+  "publication": null,
+  "readbacks": null,
+  "validation_note": "The first full structural check passed. This is distinct from the completed independent analytic review and does not certify proofs or completeness of declared dependencies."
+}

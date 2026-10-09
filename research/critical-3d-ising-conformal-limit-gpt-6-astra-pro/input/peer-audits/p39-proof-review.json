@@ -1,0 +1,735 @@
+{
+  "schema_version": 1,
+  "unit": "Ising 3.3.1",
+  "batch": "P39",
+  "reviewer": "/root/p38_nonauthor_review",
+  "review_type": "complete independent nonauthor analytic review, with exact typography-only v2 binding",
+  "completed_utc": "2026-10-09T04:51:59Z",
+  "status": "FINAL FROZEN REVIEW",
+  "verdict": "PASS",
+  "verdict_scope": "VW1-VW16 and FW1-FW28 as stated; adoption binds VW original and FW v2; Panis posted-arXiv and root finite-box correction qualification retained.",
+  "required_author_mathematical_changes": [],
+  "open_blockers_for_stated_claims": [],
+  "subjects": [
+    {
+      "label": "VW",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/p39-vacuum-parity-window.md",
+        "bytes": 16332,
+        "raw_LF": 213,
+        "CR_bytes": 0,
+        "sha256": "210458079b6baa551657bfab94349dbb883ac604ba8de23dac73b4407cc5f374",
+        "git_blob_sha1": "70a34c7a999346ad862dbaee7b529f97461aa1b8"
+      },
+      "review_coverage": "fresh complete LF1-213, all proof and intervening arguments",
+      "verdict": "PASS"
+    },
+    {
+      "label": "VW-ledger",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/p39-vacuum-parity-window.json",
+        "bytes": 8033,
+        "raw_LF": 145,
+        "CR_bytes": 0,
+        "sha256": "5985c0c08b3b2b851590db8137909b0aa33d4d3e93063c0b74a10abc53defe38",
+        "git_blob_sha1": "ada29922235fd8b94bc0c463b02a78523b512f7b"
+      },
+      "review_coverage": "fresh complete LF1-145; frozen pending wording preserved"
+    },
+    {
+      "label": "FW-v2",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/p39-fixed-window-source-disagreement-v2.md",
+        "bytes": 31347,
+        "raw_LF": 366,
+        "CR_bytes": 0,
+        "sha256": "253a31f8ca67c97b133b860354368e5b8ade473d269b1067cf442b3590bb2d8c",
+        "git_blob_sha1": "2f3fb34573774fcd2ba2656b312c946bdf6c307c"
+      },
+      "review_coverage": "complete original LF1-366 read plus verified exact typography-only transformation and fresh v2 LF108-119,311-322",
+      "complete_proof_coverage": true,
+      "fresh_full_v2_read_claimed": false,
+      "verdict": "PASS"
+    },
+    {
+      "label": "FW-v2-ledger",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/p39-fixed-window-source-disagreement-v2.json",
+        "bytes": 21243,
+        "raw_LF": 353,
+        "CR_bytes": 0,
+        "sha256": "4a7b3928a4ccf17ad264948f96e3e402f61dacb2c2beacb2477fe7f578b06937",
+        "git_blob_sha1": "8fc10713c64a3df63b1d16c6407f505f49158b95"
+      },
+      "review_coverage": "fresh complete LF1-353; unchanged mathematical/source sections compared to original"
+    }
+  ],
+  "original_freezes_preserved": [
+    {
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/p39-fixed-window-source-disagreement.md",
+        "bytes": 31345,
+        "raw_LF": 366,
+        "CR_bytes": 2,
+        "sha256": "35f47ca65dcf351b04b5e6b160d600453fb54eea2a9f21c7fdc9aaa809dc584f",
+        "git_blob_sha1": "593f34947ba00813a920c903eea6e640582519d9"
+      },
+      "actual_review_reading": "fresh complete LF1-366 before v2; no missing or truncated read"
+    },
+    {
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/p39-fixed-window-source-disagreement.json",
+        "bytes": 17892,
+        "raw_LF": 288,
+        "CR_bytes": 0,
+        "sha256": "72bb1bb3cd149c133f49171f200d952f56c3b616d459b2464c0771454343b152",
+        "git_blob_sha1": "214b613fae92b411df83b9353c15c41b5c2f9c7c"
+      },
+      "actual_review_reading": "fresh complete LF1-288 before v2"
+    }
+  ],
+  "typographic_change": {
+    "issue_found_by_reviewer": "Two literal CR bytes malformed intended LaTeX rm in raw LF114 and317; prose fixed their intended meanings. No mathematical problem was found.",
+    "author_correction_requested_by": "root",
+    "reviewer_modified_author_files": false,
+    "exact_binary_transform_verified": "v2_bytes == original_bytes.replace(bytes([13]), bytes([92,114])); old exactly2 CR, new0; all other bytes identical.",
+    "old_offsets_zero_based": [
+      8851,
+      26166
+    ],
+    "raw_LF_lines": [
+      114,
+      317
+    ],
+    "fresh_v2_regions_read": [
+      [
+        108,
+        119
+      ],
+      [
+        311,
+        322
+      ]
+    ],
+    "v2_byte_delta": 2,
+    "LF_unchanged": 366,
+    "unchanged_ledger_sections_verified": [
+      "authorship",
+      "main_conclusions",
+      "key_checks",
+      "source_reading",
+      "primary_sources",
+      "limits",
+      "not_claimed",
+      "independent_review"
+    ],
+    "mathematical_derivation_or_repair_supplied_by_reviewer": false,
+    "originals_still_exact": true
+  },
+  "independence": {
+    "reviewer_supplied_candidate_direction_or_math_repair": false,
+    "root": "Author of proposed route, online inequality and supporting interface question; root primary correction retains its own credit; not an independent review vote.",
+    "authors": [
+      "/root/p39_fixed_window",
+      "/root/p39_vacuum_window"
+    ],
+    "retired_agent_unpublished_result_assumed": false,
+    "previous_p26_personal_history_assumed": false,
+    "P38_personal_reading_reused": "Only the exact recorded reading performed by this reviewer in the immediately preceding task.",
+    "author_checks_or_hashes_counted_as_review": false
+  },
+  "analysis_checks": [
+    {
+      "tags": "VW1-VW7",
+      "verdict": "PASS",
+      "reconstruction": "Separate intact shells give one exterior component, finite components inside individual inner cubes, shared source support, separate even window boundaries and bounded feasible local T-joins."
+    },
+    {
+      "tags": "VW8-VW11",
+      "verdict": "PASS",
+      "reconstruction": "Conditional shell refill yields pair parity-event probability >=q_m; exact parity partition ratio gives G_H(x,y)>=q_m G0(x,y), with vacuum denominator positive. Integer-zero events remain distinct."
+    },
+    {
+      "tags": "VW12",
+      "verdict": "PASS",
+      "reconstruction": "GKS/source allocation combines the two separately proved normalizers into t^(2K_m) q_m G0(x,y)."
+    },
+    {
+      "tags": "VW13-VW16",
+      "verdict": "PASS",
+      "reconstruction": "Exact Bernoulli determinant, SD and crossed-pair indicator domination give prefix-uniform bound; forced common branches cost zero."
+    },
+    {
+      "tags": "VW2-VW4 final law",
+      "verdict": "PASS",
+      "reconstruction": "Finite deterministic edge-chain TV, fixed-source critical passage, and original macro upper/lower estimates give fixed-m O(a_R), hence O(delta_R) on stated collapse family."
+    },
+    {
+      "tags": "FW1-FW5",
+      "verdict": "PASS",
+      "reconstruction": "Original pair/vacuum and proper four-source/vacuum laws, Gamma weighting, nominal policy, fixed-sector hypotheses and every repeated mark in complete sums retained."
+    },
+    {
+      "tags": "FW6-FW7",
+      "verdict": "PASS",
+      "reconstruction": "Labeled-copy allocation: one compatible pairing on disconnected totals, three on connected totals, yielding U4 Z0^2=2 H_conn."
+    },
+    {
+      "tags": "FW8-FW9 bad classes",
+      "verdict": "PASS",
+      "reconstruction": "Wrong marked component and cross-pair unmarked component meeting both windows are separately covered by local paths forcing all four marks connected."
+    },
+    {
+      "tags": "FW8-FW9 weights/preimages",
+      "verdict": "PASS",
+      "reconstruction": "Only zeros become2; weight times allocation ratio >=min(1,beta_c^2)^(6m); all preimages bounded by2^(2J_m), independent of arbitrary existing positive multiplicities."
+    },
+    {
+      "tags": "FW10 color transport",
+      "verdict": "PASS",
+      "reconstruction": "Whole-component color swaps are labeled-assignment involutions; both good-total conditions make the induced b-window exchange deterministic and leave a-window unchanged."
+    },
+    {
+      "tags": "FW10 norm/passage",
+      "verdict": "PASS",
+      "reconstruction": "Connected mass cost4H_conn and bad cost2H_bad in full variation; fixed-source limit uses finite local atoms only, not nonlocal connectivity convergence."
+    },
+    {
+      "tags": "FW11-FW15",
+      "verdict": "PASS",
+      "reconstruction": "VW is fully independently checked here; manuscript rederivation has valid looser constant and retains both source normalizers."
+    },
+    {
+      "tags": "FW16-FW18 primary use",
+      "verdict": "PASS with stated primary qualification",
+      "reconstruction": "Only pair currents; finite-alphabet additive mixing and endpoint replacement; vacuum via s=2,t=1 unused pair color; cross-current independence genuine and within-current dependence controlled."
+    },
+    {
+      "tags": "FW19",
+      "verdict": "PASS",
+      "reconstruction": "Unnormalized comparison first, pairing weights retained, final W4-g4=U4 normalization error absorbed without dividing integrated bound by g4."
+    },
+    {
+      "tags": "FW20-FW21",
+      "verdict": "PASS",
+      "reconstruction": "General prefix inequality bounds online common-kernel loss by2m full-history TV, not by an unjustified optimal whole-history coupling identity."
+    },
+    {
+      "tags": "FW22 actual history",
+      "verdict": "PASS",
+      "reconstruction": "First m answered edges lie in two radius-m root windows under actual nominal policy; stopping flags use only fixed correlations/graph identities plus observed local bits, even if prospective edge lies outside sampled window."
+    },
+    {
+      "tags": "FW23-FW24",
+      "verdict": "PASS",
+      "reconstruction": "Exact Gamma cancellation, complete nonnegative Gaussian U4 and three pairing sums, initial-mass sector complement paid once, same-family fixed-m limits then sequential M,r."
+    },
+    {
+      "tags": "FW25-FW26",
+      "verdict": "PASS",
+      "reconstruction": "Exact FD residual exponents and original crossing mass preserved; subtracting all early mass retains n_A-o(1) beyond every fixed m."
+    },
+    {
+      "tags": "FW27",
+      "verdict": "PASS",
+      "reconstruction": "Threshold diagonal uses uniform tail meaning of completed limits on the same given collapse family; no subsequence extraction or rate; R_j>=j^2 ensures m_R<=sqrt R."
+    },
+    {
+      "tags": "FW28",
+      "verdict": "PASS",
+      "reconstruction": "Freshly checked FD conditional future common-mass argument applies to deterministic cutoff test; L<=1_A xi and initial Holder produce stated original-P bound without lifetime or late-source moments."
+    },
+    {
+      "tags": "overall law and limits",
+      "verdict": "PASS",
+      "reconstruction": "No source prior replacement, no future conditioning, no infinite component transformation, no arbitrary growing-window estimate, and no positive active-energy capture claimed."
+    }
+  ],
+  "fresh_dependency_reading": [
+    {
+      "label": "FD tail",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/p36-common-prefix-source-disagreement.md",
+        "bytes": 21911,
+        "raw_LF": 333,
+        "CR_bytes": 0,
+        "sha256": "13ded3d6fbaca035766c2a851257122d5b02a95e42c60407fe79a427639ed28a",
+        "git_blob_sha1": "67162bafa166810951aa1843934fef8871031039"
+      },
+      "reader": "/root/p38_nonauthor_review",
+      "fresh_LF_read": [
+        [
+          216,
+          333
+        ]
+      ],
+      "previous_personal_LF_read": [
+        [
+          1,
+          215
+        ]
+      ],
+      "cumulative_full_file_coverage": true,
+      "fresh_complete_this_task": false,
+      "used_scope": "FD20 residual error terms and exact FD24-25 conditional remaining-common-mass and original-P hitting transfer"
+    }
+  ],
+  "reused_actual_personal_reading": [
+    {
+      "label": "ID",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/p37-initial-source-disagreement.md",
+        "bytes": 18033,
+        "raw_LF": 302,
+        "CR_bytes": 0,
+        "sha256": "0da6c83861c89458c8f50dc79cb8db7f0f578eb612495b5d2da06a6158cd92e1",
+        "git_blob_sha1": "83f7f9ec5c4d028ee06396e45ce5e07b7f630f88"
+      },
+      "reader": "/root/p38_nonauthor_review",
+      "reading_status": "actual personal reading in immediately preceding P38 task, reused at same exact bytes",
+      "previous_LF_read": [
+        [
+          1,
+          302
+        ]
+      ],
+      "fresh_full_reread_in_P39": false,
+      "used_scope": "ID3-4,7,10 only: same H/IP-H branch, macro original two-point bounds, full U4 contraction and initial Gamma sector. No additive gradient input needed."
+    },
+    {
+      "label": "ID-ledger",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/p37-initial-source-disagreement.json",
+        "bytes": 12789,
+        "raw_LF": 226,
+        "CR_bytes": 0,
+        "sha256": "f1e91c84a08b138a14d3f03c05750b4c8d4a39fc2858288d6389e3555dc8f4f2",
+        "git_blob_sha1": "cb0d2a863607278e81a295201ae0bac799c78e64"
+      },
+      "reader": "/root/p38_nonauthor_review",
+      "reading_status": "actual personal reading in immediately preceding P38 task, reused at same exact bytes",
+      "previous_LF_read": [
+        [
+          1,
+          226
+        ]
+      ],
+      "fresh_full_reread_in_P39": false,
+      "used_scope": "Exact source/author scope retained; prior author pending wording not turned into a review vote."
+    },
+    {
+      "label": "SD",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/p35-source-determinant-retention.md",
+        "bytes": 19760,
+        "raw_LF": 316,
+        "CR_bytes": 0,
+        "sha256": "9a73c6def4c45762af5547ca90b7f61d107bad0f8a096b8f73f509970270c6ff",
+        "git_blob_sha1": "4248598c0ce3b894f7a76a7e7ed284d4680b6de5"
+      },
+      "reader": "/root/p38_nonauthor_review",
+      "reading_status": "actual personal reading in immediately preceding P38 task, reused at same exact bytes",
+      "previous_LF_read": [
+        [
+          1,
+          160
+        ]
+      ],
+      "fresh_full_reread_in_P39": false,
+      "used_scope": "SD1-4 labeled-copy incidence allocation and SD2-8 arbitrary-source determinant/edge restoration; no later entropy proof used."
+    },
+    {
+      "label": "FD",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/p36-common-prefix-source-disagreement.md",
+        "bytes": 21911,
+        "raw_LF": 333,
+        "CR_bytes": 0,
+        "sha256": "13ded3d6fbaca035766c2a851257122d5b02a95e42c60407fe79a427639ed28a",
+        "git_blob_sha1": "67162bafa166810951aa1843934fef8871031039"
+      },
+      "reader": "/root/p38_nonauthor_review",
+      "reading_status": "actual personal reading in immediately preceding P38 task, reused at same exact bytes",
+      "previous_LF_read": [
+        [
+          1,
+          215
+        ]
+      ],
+      "fresh_full_reread_in_P39": false,
+      "used_scope": "Original Gamma and all-common construction, L<=R and initial-mass domination from prior read; final residual and hitting argument completed by fresh LF216-333."
+    },
+    {
+      "label": "SP",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/single-stop-prediction-budget.md",
+        "bytes": 19713,
+        "raw_LF": 278,
+        "CR_bytes": 0,
+        "sha256": "b9022b9495f303ae29723f05b786a289a2e71f83c9c8601c136f0eef0bc9c0d9",
+        "git_blob_sha1": "53f06f1a5b5438ac2f6aaa1c2048e9e0642ecbb5"
+      },
+      "reader": "/root/p38_nonauthor_review",
+      "reading_status": "actual personal reading in immediately preceding P38 task, reused at same exact bytes",
+      "previous_LF_read": [
+        [
+          1,
+          200
+        ]
+      ],
+      "fresh_full_reread_in_P39": false,
+      "used_scope": "Actual first-charged-vertex and first-unread-edge policy; synchronous two-color answers."
+    },
+    {
+      "label": "IH",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-predictable-prefix-information.md",
+        "bytes": 26198,
+        "raw_LF": 420,
+        "CR_bytes": 0,
+        "sha256": "dfc1b428c981d08ccbaad729e89b4584d65df1e51383f74f860dca982fe11a19",
+        "git_blob_sha1": "20a46f1520944cf769ff1b7f05be05c2660df841"
+      },
+      "reader": "/root/p38_nonauthor_review",
+      "reading_status": "actual personal reading in immediately preceding P38 task, reused at same exact bytes",
+      "previous_LF_read": [
+        [
+          1,
+          180
+        ]
+      ],
+      "fresh_full_reread_in_P39": false,
+      "used_scope": "Proper original and changed-source conditional laws; original nominal charges, feasibility, common support and parity kernels."
+    },
+    {
+      "label": "KS",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md",
+        "bytes": 17637,
+        "raw_LF": 146,
+        "CR_bytes": 0,
+        "sha256": "02442e4616a29df4418a4bb0e3f8c465c247ae44a659abf51932d4240da0e6eb",
+        "git_blob_sha1": "4a6364627a0be2342d4c55373f211c8c0470926e"
+      },
+      "reader": "/root/p38_nonauthor_review",
+      "reading_status": "actual personal reading in immediately preceding P38 task, reused at same exact bytes",
+      "previous_LF_read": [
+        [
+          1,
+          146
+        ]
+      ],
+      "fresh_full_reread_in_P39": false,
+      "used_scope": "Fixed finite-source and deletion graph critical free passage; local tilt and source feasibility. No fresh ADS recursive audit."
+    },
+    {
+      "label": "CR",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-likelihood-crossing-information.md",
+        "bytes": 24158,
+        "raw_LF": 323,
+        "CR_bytes": 0,
+        "sha256": "44600a8e3c4ad24a9244f6006e6d233cbbbfd5aad317dfb9e3053f2b4d1486d8",
+        "git_blob_sha1": "1d0474096ce27079b33dad2f3cb36385c39ef168"
+      },
+      "reader": "/root/p38_nonauthor_review",
+      "reading_status": "actual personal reading in immediately preceding P38 task, reused at same exact bytes",
+      "previous_LF_read": [
+        [
+          1,
+          170
+        ]
+      ],
+      "fresh_full_reread_in_P39": false,
+      "used_scope": "Exact original crossing, termination, prospective guard ordering and initial source setting."
+    },
+    {
+      "label": "IM",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/initial-gaussian-source-response.md",
+        "bytes": 20775,
+        "raw_LF": 303,
+        "CR_bytes": 0,
+        "sha256": "64d693ccc44777172d3e1449c64e7a8e40a3f5ad7730210f38c0495f3666316c",
+        "git_blob_sha1": "dcce50b03e3d44554820b73cd6cbe53f2b8e82dd"
+      },
+      "reader": "/root/p38_nonauthor_review",
+      "reading_status": "actual personal reading in immediately preceding P38 task, reused at same exact bytes",
+      "previous_LF_read": [
+        [
+          1,
+          105
+        ],
+        [
+          144,
+          204
+        ]
+      ],
+      "fresh_full_reread_in_P39": false,
+      "used_scope": "Exact original H family and full Gaussian/relative macro covariance calibration."
+    },
+    {
+      "label": "HC",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-high-covariance-target-information.md",
+        "bytes": 24736,
+        "raw_LF": 318,
+        "CR_bytes": 0,
+        "sha256": "2b9418ad9a321ed1e0336aa6ecf1652de9898a8faba852a011a17874ec537e8b",
+        "git_blob_sha1": "51892ecb052aeeb4425f578de005673434b52054"
+      },
+      "reader": "/root/p38_nonauthor_review",
+      "reading_status": "actual personal reading in immediately preceding P38 task, reused at same exact bytes",
+      "previous_LF_read": [
+        [
+          1,
+          120
+        ]
+      ],
+      "fresh_full_reread_in_P39": false,
+      "used_scope": "Original amplitude relation a_R<=C delta_R and same H definition."
+    },
+    {
+      "label": "P-S2",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/p37-primary-panis-S2.txt",
+        "bytes": 8527,
+        "raw_LF": 349,
+        "CR_bytes": 0,
+        "sha256": "49cb7b2ef41a48ca4ec726e842f431e00e312202872f43ea8e56cc04a2069e19",
+        "git_blob_sha1": "548ac17f33d5f5e1a279a927f6d6715058062539"
+      },
+      "reader": "/root/p38_nonauthor_review",
+      "reading_status": "actual personal reading in immediately preceding P38 task, reused at same exact bytes",
+      "previous_LF_read": [
+        [
+          1,
+          349
+        ]
+      ],
+      "fresh_full_reread_in_P39": false,
+      "used_scope": "One local-remote pair per nonempty color; 1<=t<=s; additive mixing and endpoint replacement quantifiers."
+    },
+    {
+      "label": "P-S3.1",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/p37-primary-panis-S3.SS1.txt",
+        "bytes": 7178,
+        "raw_LF": 220,
+        "CR_bytes": 0,
+        "sha256": "eec966bab717e7a747636e75658fa8c272975e8f77d6ac6ff3ffdecd63c36a74",
+        "git_blob_sha1": "6c2ee8a31c14e5f16eeadf5ce7ac18658495dbcb"
+      },
+      "reader": "/root/p38_nonauthor_review",
+      "reading_status": "actual personal reading in immediately preceding P38 task, reused at same exact bytes",
+      "previous_LF_read": [
+        [
+          1,
+          220
+        ]
+      ],
+      "fresh_full_reread_in_P39": false,
+      "used_scope": "Direction-independent fixed-local IIC current limit; unused d>=4/nonlocal properties distinguished."
+    },
+    {
+      "label": "P-S5",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/p37-primary-panis-S5.txt",
+        "bytes": 20382,
+        "raw_LF": 740,
+        "CR_bytes": 0,
+        "sha256": "27eafaf3b0ccdb76467b3fa3d6fc5d5a2220030dd1a08c7c761408e720927593",
+        "git_blob_sha1": "4ee3c2398f108813eff68d651ee982056bf366ea"
+      },
+      "reader": "/root/p38_nonauthor_review",
+      "reading_status": "actual personal reading in immediately preceding P38 task, reused at same exact bytes",
+      "previous_LF_read": [
+        [
+          1,
+          740
+        ]
+      ],
+      "fresh_full_reread_in_P39": false,
+      "used_scope": "Actual primary proof scope and verified root correction of displayed (5.23); no recursive source-wide PASS."
+    },
+    {
+      "label": "P-S4.2",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/p37-primary-panis-S4.SS2.txt",
+        "bytes": 19023,
+        "raw_LF": 598,
+        "CR_bytes": 0,
+        "sha256": "f918db27add9235ce2c9ccab52cccedea7f03406bdfecc4fbb6f626a3314464d",
+        "git_blob_sha1": "be51d5d15ee6c119125d48e9c0b0d129dc7702aa"
+      },
+      "reader": "/root/p38_nonauthor_review",
+      "reading_status": "actual personal reading in immediately preceding P38 task, reused at same exact bytes",
+      "previous_LF_read": [
+        [
+          1,
+          181
+        ]
+      ],
+      "fresh_full_reread_in_P39": false,
+      "used_scope": "Previously selected stated backbone interface only; no new reading or adoption of other results."
+    },
+    {
+      "label": "A-v4-text",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/p37-primary-adc-1912.07973v4.txt",
+        "bytes": 204800,
+        "raw_LF": 3082,
+        "CR_bytes": 0,
+        "sha256": "8a6edd9a351f0f6094344c450d1cc56f0e8559bc75cfb43a3286065f6286bde6",
+        "git_blob_sha1": "f88bcec9cc64fde55926c7dc5fcf0fdc467b7481"
+      },
+      "reader": "/root/p38_nonauthor_review",
+      "reading_status": "actual personal reading in immediately preceding P38 task, reused at same exact bytes",
+      "previous_LF_read": [
+        [
+          1261,
+          1299
+        ],
+        [
+          1412,
+          1465
+        ],
+        [
+          1753,
+          1834
+        ],
+        [
+          1943,
+          2001
+        ],
+        [
+          2022,
+          2347
+        ]
+      ],
+      "fresh_full_reread_in_P39": false,
+      "used_scope": "Previously read ancestry scope only; no d>=4 rate imported to d=3."
+    }
+  ],
+  "byte_equivalent_canonical_sources": [
+    {
+      "label": "SD",
+      "canonical_identity": {
+        "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-source-determinant-retention.md",
+        "bytes": 19760,
+        "raw_LF": 316,
+        "CR_bytes": 0,
+        "sha256": "9a73c6def4c45762af5547ca90b7f61d107bad0f8a096b8f73f509970270c6ff",
+        "git_blob_sha1": "4248598c0ce3b894f7a76a7e7ed284d4680b6de5"
+      },
+      "previous_personally_read_path": "/workspace/scratch/f437ce306642/p35-source-determinant-retention.md",
+      "same_bytes_verified": true,
+      "semantic_scope": "prior personal LF1-160; not new full canonical reading"
+    },
+    {
+      "label": "FD",
+      "canonical_identity": {
+        "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-common-prefix-source-disagreement.md",
+        "bytes": 21911,
+        "raw_LF": 333,
+        "CR_bytes": 0,
+        "sha256": "13ded3d6fbaca035766c2a851257122d5b02a95e42c60407fe79a427639ed28a",
+        "git_blob_sha1": "67162bafa166810951aa1843934fef8871031039"
+      },
+      "personally_read_path": "/workspace/scratch/f437ce306642/p36-common-prefix-source-disagreement.md",
+      "same_bytes_verified": true,
+      "semantic_scope": "prior personal LF1-215 plus fresh LF216-333"
+    }
+  ],
+  "primary_qualification": {
+    "source": "Romain Panis, arXiv:2406.15243v2, posted2025-11-27; journal publication status not verified.",
+    "used": [
+      "Theorem2.5 one local-remote pair per nonempty color,1<=t<=s, additive inner-outer mixing and endpoint replacement",
+      "Theorem3.1 fixed-local direction-independent pair-current limit"
+    ],
+    "derived_in_FW": [
+      "Vacuum mixing through an unused independent pair color with s=2,t=1",
+      "Finite-alphabet atomwise mixing implies local joint-law TV control"
+    ],
+    "root_correction": "Printed(5.23) Lambda_m inverse-connection maximum is replaced by C_M over Lambda_M; both endpoints lie there, C_M finite by a fixed path, N chosen after M via critical FK nonpercolation.",
+    "correction_previously_verified_by_this_reviewer": true,
+    "source_literal_proof_pass": false,
+    "recursive_primary_proof_review": false,
+    "fresh_web_open_in_P39": false,
+    "previous_official_web_refs": [
+      "turn66view0",
+      "turn66view1",
+      "turn69view0",
+      "turn69view1",
+      "turn69view2"
+    ],
+    "previous_actual_primary_scope": "Full Panis cached sections2,3.1,5 and selected4.2 LF1-181; direct official statements/model/(5.23). ADC scopes are recorded in reused reading. No fresh whole-paper reading claimed.",
+    "not_imported": [
+      "d>=4 quantitative mixing rate into d=3",
+      "unrestricted multi-source single-color mixing",
+      "nonlocal IIC one-endedness/connection identity",
+      "high-dimensional susceptibility",
+      "near-critical weighted source mixture replacing original critical marks"
+    ],
+    "VW_primary_dependency": "None from Panis or LM. VW derives its finite-window estimate from SD, GKS/Lebowitz allocation, local geometry and original ID spatial bounds."
+  },
+  "previous_personal_review_record": {
+    "md": {
+      "path": "/workspace/scratch/f437ce306642/p38-nonauthor-review-local-mixing-and-second-query.md",
+      "bytes": 21942,
+      "raw_LF": 161,
+      "CR_bytes": 0,
+      "sha256": "0941a5319766884786a3ffa1910cf039ce3a83108c35df0916456325e32bc17d",
+      "git_blob_sha1": "786c1d47d2dd4316fcfb6c1bf3f80e49fbcf61e1"
+    },
+    "json": {
+      "path": "/workspace/scratch/f437ce306642/p38-nonauthor-review-local-mixing-and-second-query.json",
+      "bytes": 23746,
+      "raw_LF": 622,
+      "CR_bytes": 0,
+      "sha256": "cea68109139e944a18fcdf5d0588498923a797ea910628c539c7d10adf2b1fbe",
+      "git_blob_sha1": "7a744c168e2d86138098b66f19b8cf687140f556"
+    },
+    "role": "exact evidence for this same reviewer previous actual read scopes and root primary correction; not a substitute for reviewing new VW/FW proofs"
+  },
+  "limit_order": [
+    "fixed distinct physical marks and fixed windows in finite free graph for total-current maps",
+    "fixed-source critical free limit of local parity atoms and ordinary correlations",
+    "fixed-window pair-current mixing and VW source-free comparison",
+    "complete original Gaussian source sum at fixed real R",
+    "same H/IP-H collapse family at fixed m,M,r, then sequential M increase/r decrease",
+    "deterministic diagonal horizon only after all fixed-m limits have been established"
+  ],
+  "not_established": [
+    "existence of a new collapse family",
+    "arbitrary-scale H envelope or fixed power normalization",
+    "explicit lower growth rate for m_R",
+    "bound for an arbitrary prescribed growing m",
+    "macroscopic spatial delay or late uncut first residual hit",
+    "positive original active-energy capture/capacity",
+    "payment of all disagreement after m_R",
+    "original O1-O5 or non-Gaussian conformal scaling-limit target"
+  ],
+  "integrity": {
+    "author_subject_hashes_match": true,
+    "original_freezes_match": true,
+    "v2_only_typography": true,
+    "review_md": {
+      "path": "/workspace/scratch/f437ce306642/p39-nonauthor-review-fixed-window-disagreement.md",
+      "bytes": 24107,
+      "raw_LF": 183,
+      "CR_bytes": 0,
+      "sha256": "5fbf982e0d9cc56d1481427a8c35639c374aa9cb13dc2abb343f3fe5afa389a3",
+      "git_blob_sha1": "08948a315567c4e818008316ed02f784570cfc5f"
+    },
+    "writes": [
+      "/workspace/scratch/f437ce306642/p39-nonauthor-review-fixed-window-disagreement.md",
+      "/workspace/scratch/f437ce306642/p39-nonauthor-review-fixed-window-disagreement.json"
+    ],
+    "mathematical_checker_simulation_or_enumeration_used": false,
+    "identity_and_diff_checks_are_not_proof": true,
+    "canonical_peer_or_repository_metadata_modified": false,
+    "remote_mutation_or_readback_claimed": false,
+    "previous_review_modified": false
+  }
+}
