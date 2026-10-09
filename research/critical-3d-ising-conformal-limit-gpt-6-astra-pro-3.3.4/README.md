@@ -7,7 +7,15 @@
 - [output/status.md](output/status.md)：当前证据、缺口与接续目标。
 - [work/research-log.md](work/research-log.md)：按自然批次记录发现、失败与决策。
 
-## 第四十一批当前入口
+## 第四十二批当前入口
+
+[第42报告](output/batch-42.md)接续实际B41研究6904452e及回执dc7add03：40完整raw3042451 B和62541 B／1306 LF全部核准。固定基线12594叶、13平等unit、own908，1157个tree hash全核；902旧非导航899local＋3remote保护。
+
+[CRB](work/colored-root-bubble-third-moment-batch42.md)保持原proper-Q、同一完整分量颜色及物理重复，以36open＋9bubble给原根三矩的显式成本；每个实R≥1的Gaussian合同已付。[RUI](work/subcubic-proper-root-moments-batch42.md)在同一固定H_A内用近对／分离三元组和小R空尾得到平方尾C_A log(eL)/L、平方UI和所有固定2<p<3矩，不需要delta-collapse或完整bubble一致界。
+
+[来源](input/batch42-source.json)、[地图](input/remote-main-intake-batch42.md)、[采用](input/adoption-scope-batch42.md)、[最终转录](work/check-batch42-report-transcription.md)、[manifest](check/batch42-manifest.json)。21副本862362 B／14470 LF；42来源／15blob，原角色与pending/null保留。两篇response各一票；整合／来源0新票。三阶端点、无H全实高矩、源逆与完整原题仍OPEN，已付平方UI不再另列条件缺口。
+
+## 第四十一批历史入口
 
 [报告](output/batch-41.md)接续B40研究3866f6dd（21完整raw1909192B）及回执4ee34ccc（44185B928LF）。研究CAS1成功；回执UNKNOWN后核fresh61419直承、own不变、receipt缺失，再新父CAS2成功，原因未推断。基线4ee34/tree5969，12177叶、13平等unit、own873、1106tree hash全核；867旧非导航864local＋3remote保护。
 

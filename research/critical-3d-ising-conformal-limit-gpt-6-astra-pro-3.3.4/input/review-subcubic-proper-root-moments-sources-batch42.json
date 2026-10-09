@@ -1,0 +1,479 @@
+{
+  "schema": "ising334-rui-complete-nonauthor-review-sources-v1",
+  "status": "complete mathematical PASS; zero mandatory revisions; original target OPEN",
+  "unit": "Ising 3.3.4",
+  "reviewer": "/root/audit_response",
+  "review_main_identity": {
+    "path": "/workspace/scratch/8e5a123ef71e/review-next-batch-subcubic-proper-root-moments.md",
+    "bytes": 13659,
+    "lf": 99,
+    "cr": 0,
+    "git_blob": "969ba280c757afa9e48c42dd2dfbd55416386664",
+    "sha256": "13a0fddcec601ff76ce82ad5b53afc6b2d083fa005ca150051c385c9525d078b"
+  },
+  "author_subjects": [
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/next-batch-subcubic-proper-root-moments.md",
+      "bytes": 16317,
+      "lf": 244,
+      "cr": 0,
+      "git_blob": "268d71ea2043ba1082109563a7bb1bc948ee27d8",
+      "sha256": "2f9b33e7749cf5a3b0146c23d077033a4320195c8c85820e1e05e60668d555b2"
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/next-batch-subcubic-proper-root-moments-sources.json",
+      "bytes": 29102,
+      "lf": 559,
+      "cr": 0,
+      "git_blob": "33ee6524a5672b6b2be25611863615627c43998c",
+      "sha256": "7d74db6b0e1025278ed10ce6ccc8ce7aa0feefcccd0c4846a54a78df07397c4a"
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/next-batch-subcubic-proper-root-moments-freeze.json",
+      "bytes": 8731,
+      "lf": 202,
+      "cr": 0,
+      "git_blob": "13f6608de8b01ff280049cdd349b941abf60d63f",
+      "sha256": "fa51c80b320b5430b6d0f2650826f4bba58a26f6343a18bf76d8a95ba5d08a3e"
+    }
+  ],
+  "author_packet_reading": {
+    "main_lf": 244,
+    "sources_lf": 559,
+    "freeze_lf": 202,
+    "complete": true,
+    "display_recovery": "Initial aggregate outer output capped the middle of author ledger only; subsequently all559 LF read in ranges1–285 and286–559. Main244 and freeze202 were completely visible in first aggregate."
+  },
+  "preserved_original_author_ledger_utf8": "{\n  \"schema\": \"ising-3.3.4-subcubic-proper-root-sources-v1\",\n  \"status\": \"author frozen pending complete independent nonauthor review\",\n  \"unit\": \"Ising 3.3.4\",\n  \"reader_author\": \"/root/audit_native\",\n  \"main\": {\n    \"path\": \"/workspace/scratch/8e5a123ef71e/next-batch-subcubic-proper-root-moments.md\",\n    \"bytes\": 16317,\n    \"lf\": 244,\n    \"cr\": 0,\n    \"git_blob\": \"268d71ea2043ba1082109563a7bb1bc948ee27d8\",\n    \"sha256\": \"2f9b33e7749cf5a3b0146c23d077033a4320195c8c85820e1e05e60668d555b2\"\n  },\n  \"sources\": [\n    {\n      \"key\": \"CRB-main\",\n      \"identity\": {\n        \"path\": \"/workspace/scratch/8e5a123ef71e/next-batch-colored-root-bubble-third-moment.md\",\n        \"bytes\": 18921,\n        \"lf\": 224,\n        \"cr\": 0,\n        \"git_blob\": \"c0fef609e7f2159b1a5b83e183e11b78c0201e52\",\n        \"sha256\": \"0e1424f9150c7c8ceb9f6a8329329d28e916562f05b8273a8efca8850156b2fc\"\n      },\n      \"reader\": \"/root/audit_native\",\n      \"fresh_read_intervals_lf_inclusive\": [\n        [\n          1,\n          224\n        ]\n      ],\n      \"fresh_read_lf_count\": 224,\n      \"actual_reading\": \"Fresh complete 224-LF frozen author main in this continuation; native is its original author.\",\n      \"use\": \"CRB7 color switching, the actual four-mark contraction and 36+9 classification, and its reviewed fixed-source/critical passage. RUI retains a deterministic observer-distance restriction before discarding other nonnegative terms.\",\n      \"roles\": \"Original author native; existing complete nonauthor reviewer response. Reading does not create another CRB vote.\",\n      \"canonical_binding\": null,\n      \"retained_reading\": null,\n      \"prior_provenance_record\": null\n    },\n    {\n      \"key\": \"CRB-complete-review\",\n      \"identity\": {\n        \"path\": \"/workspace/scratch/8e5a123ef71e/review-next-batch-colored-root-bubble-third-moment.md\",\n        \"bytes\": 15237,\n        \"lf\": 119,\n        \"cr\": 0,\n        \"git_blob\": \"e432b341831037d3dc8dccb27dc1af72d6bd2073\",\n        \"sha256\": \"09087dcd9b3518a25e49c70b4ab8db17e371d63ac5c108b1fd4a311268b829fd\"\n      },\n      \"reader\": \"/root/audit_native\",\n      \"fresh_read_intervals_lf_inclusive\": [\n        [\n          1,\n          119\n        ]\n      ],\n      \"fresh_read_lf_count\": 119,\n      \"actual_reading\": \"Fresh complete 119-LF review received after CRB freeze; PASS without revision. Fully visible in the aggregate read.\",\n      \"use\": \"Existing review of the precise CRB version and its current, repeated-label and H-family scope.\",\n      \"roles\": \"Original complete nonauthor reviewer response. Native is CRB author and new RUI author, not a CRB reviewer.\",\n      \"canonical_binding\": null,\n      \"retained_reading\": null,\n      \"prior_provenance_record\": null\n    },\n    {\n      \"key\": \"RM-v2\",\n      \"identity\": {\n        \"path\": \"/workspace/scratch/8e5a123ef71e/next-sorm-inverse-peer333-RM.md\",\n        \"bytes\": 25996,\n        \"lf\": 267,\n        \"cr\": 0,\n        \"git_blob\": \"252cbc95d8e63be2d4be6e1d1d18e6759c90f2d8\",\n        \"sha256\": \"152a10a98c0687b4d6c574cc85c0c031ebe3b23e2df31206dd8c6a5977007b92\"\n      },\n      \"reader\": \"/root/audit_native\",\n      \"fresh_read_intervals_lf_inclusive\": [\n        [\n          1,\n          185\n        ]\n      ],\n      \"fresh_read_lf_count\": 185,\n      \"actual_reading\": \"Fresh LF1–185, including complete sections 1–4 and the exact RM10/12 input. No fresh full 267-LF reading is claimed.\",\n      \"use\": \"Actual proper-Q two-visit inequality, root multiplicity, 15/60 second moments and positive Gaussian spectral comparisons.\",\n      \"roles\": \"Peer333 new_unit_intake author; foundation_audit original complete reviewer; native only input reader here.\",\n      \"canonical_binding\": {\n        \"repository\": \"ACACIA0047/ising-model\",\n        \"ref\": \"399c3ff0ed6749a2be6c0d6bb8cd93b88fb415fa\",\n        \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/proper-q-root-mass-second-moment.md\",\n        \"git_blob\": \"252cbc95d8e63be2d4be6e1d1d18e6759c90f2d8\",\n        \"verification\": \"matched against previously saved complete historical tree; no remote fetch in this continuation\"\n      },\n      \"retained_reading\": \"Prior complete 267-LF reading retained from the earlier RSO/HM/DCI source work; original cache fetch ref 98a59e3897681b1ced19ed2774e80101885e71e9 is not rewritten.\",\n      \"prior_provenance_record\": {\n        \"key\": \"RM-v2\",\n        \"kind\": \"local_mathematical_source\",\n        \"identity\": {\n          \"path\": \"/workspace/scratch/8e5a123ef71e/next-sorm-inverse-peer333-RM.md\",\n          \"bytes\": 25996,\n          \"lf\": 267,\n          \"cr\": 0,\n          \"git_blob\": \"252cbc95d8e63be2d4be6e1d1d18e6759c90f2d8\",\n          \"sha256\": \"152a10a98c0687b4d6c574cc85c0c031ebe3b23e2df31206dd8c6a5977007b92\"\n        },\n        \"fresh_read_intervals_lf_inclusive\": [\n          [\n            1,\n            78\n          ],\n          [\n            108,\n            140\n          ]\n        ],\n        \"fresh_read_lf_count\": 111,\n        \"actual_reading\": \"Retained complete 267-LF reading from the earlier RSO/HM/DCI research and source audits. This continuation freshly reread LF 1–78 and 108–140; other rg hits are search-level only.\",\n        \"use\": \"Existing original proper-four-mark Q, physical-root convention, second moment and Gaussian maximum/spectral mechanism. No RM moment is applied to a switched five-mark mixture.\",\n        \"original_roles\": \"Peer333 /root/new_unit_intake is source author; native is input reader and new CRB author, not source reviewer.\",\n        \"this_reader\": \"/root/audit_native\",\n        \"canonical_binding\": {\n          \"repository\": \"ACACIA0047/ising-model\",\n          \"ref\": \"399c3ff0ed6749a2be6c0d6bb8cd93b88fb415fa\",\n          \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/proper-q-root-mass-second-moment.md\",\n          \"git_blob\": \"252cbc95d8e63be2d4be6e1d1d18e6759c90f2d8\",\n          \"verification\": \"matched against previously saved complete historical tree; no remote fetch in this continuation\"\n        },\n        \"original_cache_fetch_ref\": \"98a59e3897681b1ced19ed2774e80101885e71e9\",\n        \"original_fetch_ref_rewritten\": false\n      }\n    },\n    {\n      \"key\": \"RM-complete-review\",\n      \"identity\": {\n        \"path\": \"/workspace/scratch/8e5a123ef71e/next-sorm-inverse-peer333-RM-review.md\",\n        \"bytes\": 19488,\n        \"lf\": 126,\n        \"cr\": 0,\n        \"git_blob\": \"b491323a33e07a5aa1f893777f17b5e90b81b1d9\",\n        \"sha256\": \"ab3632aea9930ee06e36fe0acf2be6696e03246937e3e5193c5e9c5cbaed60ce\"\n      },\n      \"reader\": \"/root/audit_native\",\n      \"fresh_read_intervals_lf_inclusive\": [\n        [\n          1,\n          126\n        ]\n      ],\n      \"fresh_read_lf_count\": 126,\n      \"actual_reading\": \"Fresh complete 126-LF review. The first aggregate output lost a short part through the outer output cap, then a separate complete cat returned all126 LF and was read.\",\n      \"use\": \"The existing independent validation of RM10/12 and its exact proper-Q/repeated-root/critical scope. Later PCC consequences are context, not RUI premises.\",\n      \"roles\": \"Peer333 foundation_audit is the original complete nonauthor reviewer. Native does not claim its source-primary reading or review vote.\",\n      \"canonical_binding\": {\n        \"repository\": \"ACACIA0047/ising-model\",\n        \"ref\": \"399c3ff0ed6749a2be6c0d6bb8cd93b88fb415fa\",\n        \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-proper-q-root-mass-second-moment.md\",\n        \"git_blob\": \"b491323a33e07a5aa1f893777f17b5e90b81b1d9\",\n        \"verification\": \"matched against previously saved complete historical tree; no remote fetch in this continuation\"\n      },\n      \"retained_reading\": \"Earlier complete reading also retained, but not counted twice in fresh LF.\",\n      \"prior_provenance_record\": {\n        \"key\": \"RM-full-review\",\n        \"kind\": \"local_mathematical_source\",\n        \"identity\": {\n          \"path\": \"/workspace/scratch/8e5a123ef71e/next-sorm-inverse-peer333-RM-review.md\",\n          \"bytes\": 19488,\n          \"lf\": 126,\n          \"cr\": 0,\n          \"git_blob\": \"b491323a33e07a5aa1f893777f17b5e90b81b1d9\",\n          \"sha256\": \"ab3632aea9930ee06e36fe0acf2be6696e03246937e3e5193c5e9c5cbaed60ce\"\n        },\n        \"fresh_read_intervals_lf_inclusive\": [],\n        \"fresh_read_lf_count\": 0,\n        \"actual_reading\": \"Retained prior complete 126-LF reading; only byte identity and historical-tree binding checked anew here. No fresh full review-body claim.\",\n        \"use\": \"Existing complete RM review retained for the credited second-moment input; not another CRB review.\",\n        \"original_roles\": \"Peer333 foundation_audit is the existing source reviewer. Native does not claim that vote.\",\n        \"this_reader\": \"/root/audit_native\",\n        \"canonical_binding\": {\n          \"repository\": \"ACACIA0047/ising-model\",\n          \"ref\": \"399c3ff0ed6749a2be6c0d6bb8cd93b88fb415fa\",\n          \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-proper-q-root-mass-second-moment.md\",\n          \"git_blob\": \"b491323a33e07a5aa1f893777f17b5e90b81b1d9\",\n          \"verification\": \"matched against previously saved complete historical tree; no remote fetch in this continuation\"\n        },\n        \"original_cache_fetch_ref\": \"98a59e3897681b1ced19ed2774e80101885e71e9\",\n        \"original_fetch_ref_rewritten\": false\n      }\n    },\n    {\n      \"key\": \"HS-v2\",\n      \"identity\": {\n        \"path\": \"/workspace/scratch/8e5a123ef71e/next-batch-h-family-scale-interface-v2.md\",\n        \"bytes\": 20819,\n        \"lf\": 214,\n        \"cr\": 0,\n        \"git_blob\": \"74b1f8100a2167ac1cc0be1221b9be807fdcdbde\",\n        \"sha256\": \"fe3f2698a6149ac4bd58f8a3b5443745ca4990ef395304322340737e7363a476\"\n      },\n      \"reader\": \"/root/audit_native\",\n      \"fresh_read_intervals_lf_inclusive\": [\n        [\n          1,\n          214\n        ]\n      ],\n      \"fresh_read_lf_count\": 214,\n      \"actual_reading\": \"Fresh complete 214-LF v2 main.\",\n      \"use\": \"Exact fixed-A maximal envelope HS2 and remaining all-real intersection boundary. Its spectral calibration and broader external ancestors are not new proof inputs.\",\n      \"roles\": \"Original author native; original complete nonauthor reviewer response. New work does not independently re-review native's HS.\",\n      \"canonical_binding\": {\n        \"repository\": \"ACACIA0047/ising-model\",\n        \"ref\": \"399c3ff0ed6749a2be6c0d6bb8cd93b88fb415fa\",\n        \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/h-family-scale-interface-batch28.md\",\n        \"git_blob\": \"74b1f8100a2167ac1cc0be1221b9be807fdcdbde\",\n        \"verification\": \"matched against previously saved complete historical tree; no remote fetch in this continuation\"\n      },\n      \"retained_reading\": \"Earlier authorship and source reading retained as historical context only.\",\n      \"prior_provenance_record\": {\n        \"key\": \"HS-v2-envelope\",\n        \"kind\": \"local_mathematical_source\",\n        \"identity\": {\n          \"path\": \"/workspace/scratch/8e5a123ef71e/next-batch-h-family-scale-interface-v2.md\",\n          \"bytes\": 20819,\n          \"lf\": 214,\n          \"cr\": 0,\n          \"git_blob\": \"74b1f8100a2167ac1cc0be1221b9be807fdcdbde\",\n          \"sha256\": \"fe3f2698a6149ac4bd58f8a3b5443745ca4990ef395304322340737e7363a476\"\n        },\n        \"fresh_read_intervals_lf_inclusive\": [\n          [\n            1,\n            62\n          ]\n        ],\n        \"fresh_read_lf_count\": 62,\n        \"actual_reading\": \"Fresh LF 1–62 including exact HS1/HS2 and the start of the spectral comparison. Native is the original HS author; the prior complete reading is retained separately.\",\n        \"use\": \"Only the already defined fixed-A maximal H envelope and its quantifier boundary are adopted. CRB proves its own bubble shell sum; no all-real intersection or bounded-gap theorem is imported.\",\n        \"original_roles\": \"Native is HS author and CRB author, so this is not nonauthor review of HS. The existing response HS review is not recounted here.\",\n        \"this_reader\": \"/root/audit_native\",\n        \"canonical_binding\": {\n          \"repository\": \"ACACIA0047/ising-model\",\n          \"ref\": \"399c3ff0ed6749a2be6c0d6bb8cd93b88fb415fa\",\n          \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/h-family-scale-interface-batch28.md\",\n          \"git_blob\": \"74b1f8100a2167ac1cc0be1221b9be807fdcdbde\",\n          \"verification\": \"matched against previously saved complete historical tree; no remote fetch in this continuation\"\n        }\n      }\n    },\n    {\n      \"key\": \"HS-complete-review\",\n      \"identity\": {\n        \"path\": \"/workspace/scratch/8e5a123ef71e/review-next-batch-h-family-scale-interface.md\",\n        \"bytes\": 25123,\n        \"lf\": 148,\n        \"cr\": 0,\n        \"git_blob\": \"4cd058890ae1cec5ce2213fc4cc21160cfc22dd8\",\n        \"sha256\": \"4dd1a8f2e60a4d6f432c88708b8468b773467aec2fd03415f60b35c5df1a967c\"\n      },\n      \"reader\": \"/root/audit_native\",\n      \"fresh_read_intervals_lf_inclusive\": [\n        [\n          1,\n          148\n        ]\n      ],\n      \"fresh_read_lf_count\": 148,\n      \"actual_reading\": \"Fresh complete 148-LF existing review.\",\n      \"use\": \"Fixed-A quantifiers and exact accepted HS-v2 scope. This does not import its author's full primary/source reading into the present continuation.\",\n      \"roles\": \"Original complete nonauthor reviewer response; native HS author and current input reader.\",\n      \"canonical_binding\": {\n        \"repository\": \"ACACIA0047/ising-model\",\n        \"ref\": \"399c3ff0ed6749a2be6c0d6bb8cd93b88fb415fa\",\n        \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-h-family-scale-interface-batch28.md\",\n        \"git_blob\": \"4cd058890ae1cec5ce2213fc4cc21160cfc22dd8\",\n        \"verification\": \"actual cached bytes matched to saved historical complete tree; no fresh remote fetch\"\n      },\n      \"retained_reading\": null,\n      \"prior_provenance_record\": null\n    },\n    {\n      \"key\": \"KS\",\n      \"identity\": {\n        \"path\": \"/workspace/scratch/8e5a123ef71e/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md\",\n        \"bytes\": 17637,\n        \"lf\": 146,\n        \"cr\": 0,\n        \"git_blob\": \"4a6364627a0be2342d4c55373f211c8c0470926e\",\n        \"sha256\": \"02442e4616a29df4418a4bb0e3f8c465c247ae44a659abf51932d4240da0e6eb\"\n      },\n      \"reader\": \"/root/audit_native\",\n      \"fresh_read_intervals_lf_inclusive\": [],\n      \"fresh_read_lf_count\": 0,\n      \"actual_reading\": \"No fresh body reading in this new RUI continuation. Actual earlier reading is retained exactly in prior_provenance_record, and its identity/pin is checked again.\",\n      \"use\": \"Fixed finite-source critical current construction and finite support components, used through the already reviewed CRB passage.\",\n      \"roles\": \"Peer331 P22 root is author of this source; native is a new-input reader and not its new reviewer.\",\n      \"canonical_binding\": {\n        \"repository\": \"ACACIA0047/ising-model\",\n        \"ref\": \"399c3ff0ed6749a2be6c0d6bb8cd93b88fb415fa\",\n        \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md\",\n        \"git_blob\": \"4a6364627a0be2342d4c55373f211c8c0470926e\",\n        \"verification\": \"matched against previously saved complete historical tree; no remote fetch in this continuation\"\n      },\n      \"retained_reading\": \"Fresh complete 146-LF body. Critical fixed-even-source tilts, support finiteness and fixed-scale source passage are adopted from section 2 and the stated limit order.\",\n      \"prior_provenance_record\": {\n        \"key\": \"KS\",\n        \"kind\": \"local_mathematical_source\",\n        \"identity\": {\n          \"path\": \"/workspace/scratch/8e5a123ef71e/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md\",\n          \"bytes\": 17637,\n          \"lf\": 146,\n          \"cr\": 0,\n          \"git_blob\": \"4a6364627a0be2342d4c55373f211c8c0470926e\",\n          \"sha256\": \"02442e4616a29df4418a4bb0e3f8c465c247ae44a659abf51932d4240da0e6eb\"\n        },\n        \"fresh_read_intervals_lf_inclusive\": [\n          [\n            1,\n            146\n          ]\n        ],\n        \"fresh_read_lf_count\": 146,\n        \"actual_reading\": \"Fresh complete 146-LF body. Critical fixed-even-source tilts, support finiteness and fixed-scale source passage are adopted from section 2 and the stated limit order.\",\n        \"use\": \"Actual fixed-source critical current laws. The external ADS statements remain inherited at KS's reviewed depth; no whole-primary ADS reread here.\",\n        \"original_roles\": \"Peer331 P22 root is author of this source; native is a new-input reader and not its new reviewer.\",\n        \"this_reader\": \"/root/audit_native\",\n        \"canonical_binding\": {\n          \"repository\": \"ACACIA0047/ising-model\",\n          \"ref\": \"399c3ff0ed6749a2be6c0d6bb8cd93b88fb415fa\",\n          \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md\",\n          \"git_blob\": \"4a6364627a0be2342d4c55373f211c8c0470926e\",\n          \"verification\": \"matched against previously saved complete historical tree; no remote fetch in this continuation\"\n        }\n      }\n    },\n    {\n      \"key\": \"critical-rooted\",\n      \"identity\": {\n        \"path\": \"/workspace/scratch/8e5a123ef71e/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-rooted-exhaustion.md\",\n        \"bytes\": 19603,\n        \"lf\": 188,\n        \"cr\": 0,\n        \"git_blob\": \"80f1efb1dfe6736699dc7748a88baeee593bdf58\",\n        \"sha256\": \"cb155da3998c6a3e50f5e17fbcbfa2f643a273e580240ce64a0e8b829ecbb8fe\"\n      },\n      \"reader\": \"/root/audit_native\",\n      \"fresh_read_intervals_lf_inclusive\": [],\n      \"fresh_read_lf_count\": 0,\n      \"actual_reading\": \"No fresh body reading in this new RUI continuation. Actual earlier reading is retained exactly in prior_provenance_record, and its identity/pin is checked again.\",\n      \"use\": \"Countable complete finite-root support-data TV, not whole infinite current-law TV; used through CRB.\",\n      \"roles\": \"Existing peer331 critical-rooted source author/reviewer roles remain unchanged. Native is a selected-section input reader.\",\n      \"canonical_binding\": {\n        \"repository\": \"ACACIA0047/ising-model\",\n        \"ref\": \"399c3ff0ed6749a2be6c0d6bb8cd93b88fb415fa\",\n        \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-rooted-exhaustion.md\",\n        \"git_blob\": \"80f1efb1dfe6736699dc7748a88baeee593bdf58\",\n        \"verification\": \"matched against previously saved complete historical tree; no remote fetch in this continuation\"\n      },\n      \"retained_reading\": \"Fresh LF 35–149, including complete sections 3 and 4 and adjacent section-2/5 context. Retained earlier full 188-LF reading is separate.\",\n      \"prior_provenance_record\": {\n        \"key\": \"critical-rooted\",\n        \"kind\": \"local_mathematical_source\",\n        \"identity\": {\n          \"path\": \"/workspace/scratch/8e5a123ef71e/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-rooted-exhaustion.md\",\n          \"bytes\": 19603,\n          \"lf\": 188,\n          \"cr\": 0,\n          \"git_blob\": \"80f1efb1dfe6736699dc7748a88baeee593bdf58\",\n          \"sha256\": \"cb155da3998c6a3e50f5e17fbcbfa2f643a273e580240ce64a0e8b829ecbb8fe\"\n        },\n        \"fresh_read_intervals_lf_inclusive\": [\n          [\n            35,\n            149\n          ]\n        ],\n        \"fresh_read_lf_count\": 115,\n        \"actual_reading\": \"Fresh LF 35–149, including complete sections 3 and 4 and adjacent section-2/5 context. Retained earlier full 188-LF reading is separate.\",\n        \"use\": \"Actual full-support finite roots and countable rooted-data total-variation limit, followed by an independent conditional sign kernel. Not whole-infinite-current TV or source-uniform tilting.\",\n        \"original_roles\": \"Existing peer331 critical-rooted source author/reviewer roles remain unchanged. Native is a selected-section input reader.\",\n        \"this_reader\": \"/root/audit_native\",\n        \"canonical_binding\": {\n          \"repository\": \"ACACIA0047/ising-model\",\n          \"ref\": \"399c3ff0ed6749a2be6c0d6bb8cd93b88fb415fa\",\n          \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-rooted-exhaustion.md\",\n          \"git_blob\": \"80f1efb1dfe6736699dc7748a88baeee593bdf58\",\n          \"verification\": \"matched against previously saved complete historical tree; no remote fetch in this continuation\"\n        }\n      }\n    },\n    {\n      \"key\": \"P22-KS-review\",\n      \"identity\": {\n        \"path\": \"/workspace/scratch/8e5a123ef71e/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p22-source-extinction.md\",\n        \"bytes\": 19953,\n        \"lf\": 188,\n        \"cr\": 0,\n        \"git_blob\": \"23795c8355781932c98aec06ca78db2b1530dc34\",\n        \"sha256\": \"3469d6ada996e035f8d9f26a7b22cd2776caab9f5f2a985d54b0bad0248a1aa2\"\n      },\n      \"reader\": \"/root/audit_native\",\n      \"fresh_read_intervals_lf_inclusive\": [],\n      \"fresh_read_lf_count\": 0,\n      \"actual_reading\": \"No fresh body reading in this new RUI continuation. Actual earlier reading is retained exactly in prior_provenance_record, and its identity/pin is checked again.\",\n      \"use\": \"Existing review's KS section; no new review or new primary reading.\",\n      \"roles\": \"Existing peer331 independent review retains attribution; native is this selected-section reader.\",\n      \"canonical_binding\": {\n        \"repository\": \"ACACIA0047/ising-model\",\n        \"ref\": \"399c3ff0ed6749a2be6c0d6bb8cd93b88fb415fa\",\n        \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p22-source-extinction.md\",\n        \"git_blob\": \"23795c8355781932c98aec06ca78db2b1530dc34\",\n        \"verification\": \"matched against previously saved complete historical tree; no remote fetch in this continuation\"\n      },\n      \"retained_reading\": \"Fresh complete KS review section at LF 120–149. Other original sections are not freshly audited here.\",\n      \"prior_provenance_record\": {\n        \"key\": \"P22-KS-review\",\n        \"kind\": \"local_mathematical_source\",\n        \"identity\": {\n          \"path\": \"/workspace/scratch/8e5a123ef71e/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p22-source-extinction.md\",\n          \"bytes\": 19953,\n          \"lf\": 188,\n          \"cr\": 0,\n          \"git_blob\": \"23795c8355781932c98aec06ca78db2b1530dc34\",\n          \"sha256\": \"3469d6ada996e035f8d9f26a7b22cd2776caab9f5f2a985d54b0bad0248a1aa2\"\n        },\n        \"fresh_read_intervals_lf_inclusive\": [\n          [\n            120,\n            149\n          ]\n        ],\n        \"fresh_read_lf_count\": 30,\n        \"actual_reading\": \"Fresh complete KS review section at LF 120–149. Other original sections are not freshly audited here.\",\n        \"use\": \"Existing review of fixed-source tilts, complete-root passage and ordered limits. No new independent vote on KS, DCI or CRB.\",\n        \"original_roles\": \"Existing peer331 independent review retains attribution; native is this selected-section reader.\",\n        \"this_reader\": \"/root/audit_native\",\n        \"canonical_binding\": {\n          \"repository\": \"ACACIA0047/ising-model\",\n          \"ref\": \"399c3ff0ed6749a2be6c0d6bb8cd93b88fb415fa\",\n          \"path\": \"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p22-source-extinction.md\",\n          \"git_blob\": \"23795c8355781932c98aec06ca78db2b1530dc34\",\n          \"verification\": \"matched against previously saved complete historical tree; no remote fetch in this continuation\"\n        }\n      }\n    }\n  ],\n  \"source_accounting\": {\n    \"records\": 9,\n    \"fresh_source_lf\": 1016,\n    \"fresh_main_or_review_bodies\": 6,\n    \"retained_critical_sources_without_new_body_read\": 3,\n    \"historical_bindings\": 7,\n    \"historical_refs\": [\n      \"399c3ff0ed6749a2be6c0d6bb8cd93b88fb415fa\"\n    ],\n    \"scratch_sources_without_backfilled_canonical_binding\": 2,\n    \"new_external_primary_readings\": 0,\n    \"scope\": \"No whole repository/literature novelty search or borrowed reviewer source-reading claim.\"\n  },\n  \"source_supporting_metadata\": [\n    {\n      \"path\": \"/workspace/scratch/8e5a123ef71e/next-batch-colored-root-bubble-third-moment-sources.json\",\n      \"bytes\": 25678,\n      \"lf\": 512,\n      \"cr\": 0,\n      \"git_blob\": \"082dc2edb28dfc44310b78a276845976b6bc32e7\",\n      \"sha256\": \"80551da4ae03975e0ff94e2a3c8d158cbd5375e0cfba41b059f460941db79191\"\n    },\n    {\n      \"path\": \"/workspace/scratch/8e5a123ef71e/next-batch-colored-root-bubble-third-moment-freeze.json\",\n      \"bytes\": 7351,\n      \"lf\": 163,\n      \"cr\": 0,\n      \"git_blob\": \"dce44fe5f11c0c7d2154407145d0fe5d53514621\",\n      \"sha256\": \"5dab7425ce228acee17718bddeeef855963bf1a16626f241cfd26436217cbca9\"\n    },\n    {\n      \"path\": \"/workspace/scratch/8e5a123ef71e/review-next-batch-colored-root-bubble-third-moment-sources.json\",\n      \"bytes\": 58272,\n      \"lf\": 587,\n      \"cr\": 0,\n      \"git_blob\": \"617d45b918ad7d8aa1309ecd7e6f2f2a32fe2a4c\",\n      \"sha256\": \"3a7193b3d0a8e01557136eb0fe303af8502a442fca7a843421f210388e90f25e\"\n    },\n    {\n      \"path\": \"/workspace/scratch/8e5a123ef71e/review-next-batch-colored-root-bubble-third-moment-freeze.json\",\n      \"bytes\": 7673,\n      \"lf\": 175,\n      \"cr\": 0,\n      \"git_blob\": \"7de8ccbe7e8d5964cff7e8c3fa62cc004feca25e\",\n      \"sha256\": \"2c37ecc628b3c40471ffa00cef9b597640ebe63065e693e995881a4b4c0a9753\"\n    },\n    {\n      \"path\": \"/workspace/scratch/8e5a123ef71e/next-batch-h-family-scale-interface-v2-sources.json\",\n      \"bytes\": 12566,\n      \"lf\": 224,\n      \"cr\": 0,\n      \"git_blob\": \"9f1021a03754f2cc212933283f58814b5d3ae2b9\",\n      \"sha256\": \"db5a42ef610debe31de39686c6f46f808c5975d3f3a8ba9abd81095c83c49c2d\"\n    },\n    {\n      \"path\": \"/workspace/scratch/8e5a123ef71e/next-batch-h-family-scale-interface-v2-freeze.json\",\n      \"bytes\": 2079,\n      \"lf\": 53,\n      \"cr\": 0,\n      \"git_blob\": \"7b5f8b7afce3df69a77ac46e440b56215996f323\",\n      \"sha256\": \"62e73a568db73c79fac1ef2a7cd56feb8646588a28d76b004114c79eacf839cd\"\n    },\n    {\n      \"path\": \"/workspace/scratch/8e5a123ef71e/review-h-family-scale-interface-identities.json\",\n      \"bytes\": 6752,\n      \"lf\": 222,\n      \"cr\": 0,\n      \"git_blob\": \"780a207fcc8953055e36f5be8f555281a6a0a73f\",\n      \"sha256\": \"83ba4a3ea8e3e27b9970cf16862e9508ce952e7b1daa10d28564a85377458afe\"\n    }\n  ],\n  \"saved_historical_tree\": {\n    \"path\": \"/workspace/scratch/8e5a123ef71e/batch37-intake.json\",\n    \"bytes\": 4791514,\n    \"lf\": 94633,\n    \"cr\": 0,\n    \"git_blob\": \"c3cc6c553555383ba78b7fecf538cf306db3bdf2\",\n    \"sha256\": \"f6d9d3225689ab7ec1c8c5cadfe94796a19d12ce719ad916236776d325c5247d\"\n  },\n  \"roles\": {\n    \"native\": \"Author of RUI and earlier CRB/HS. Independently formed the close-pair/separated-triple proof, small-R tail cutoff and subcubic moment consequence.\",\n    \"root\": \"Research question and scope coordination. Its parallel signed-background-color/bubble-drift suggestions supplied no step of RUI1–23; new RUI formulas were sent after native formed them. No RUI review claimed.\",\n    \"response\": \"Existing CRB and HS complete nonauthor reviewer; not given the RUI development proof before its author freeze. A future RUI review is pending and separate.\",\n    \"peer333\": \"RM-v2 new_unit_intake authorship and foundation_audit complete nonauthor review retain their original attribution.\",\n    \"new_ancestor_review_votes\": 0\n  },\n  \"developmental_not_adopted\": {\n    \"signed_background\": \"Root and native independently reached a delta-suppressed bubble plus joint deletion-bubble loss reduction during parallel development. That candidate remains separate and supplies no formula in RUI.\",\n    \"QVL\": \"Fresh complete own qvl-adoption-contract-batch37 reading and a broad local search were developmental. QVL complete-root variance loss is not used in RUI; no fresh QVL canonical main/review reading is claimed here.\",\n    \"external\": \"No new web/primary retrieval in this continuation.\"\n  },\n  \"execution\": {\n    \"mathematical_programs\": 0,\n    \"enumeration_simulation_symbolic_old_checkers\": 0,\n    \"received_helper_execution\": 0,\n    \"repository_writes\": 0,\n    \"other_unit_writes\": 0,\n    \"python_launcher\": \"uv run --no-project python\",\n    \"own_helper\": {\n      \"path\": \"/workspace/scratch/8e5a123ef71e/prepare_subcubic_root_metadata_native.py\",\n      \"bytes\": 13143,\n      \"lf\": 243,\n      \"cr\": 0,\n      \"git_blob\": \"15546e6410207c6daddc3f8c9b6156ff3ad763fb\",\n      \"sha256\": \"40477f72df96b95dc10b1c687f8bcabd725c8fa8bc4bdeb10066b333a1f6fbec\"\n    },\n    \"display_events\": [\n      \"A multi-source aggregate read exceeded the outer result cap and omitted a short RM review passage. It was recovered by one subsequent complete single-file read, before source freeze.\",\n      \"A broad local rg developmental search had truncated output; it is search-level only and is not counted as complete source reading.\"\n    ],\n    \"execution_or_write_failures\": []\n  },\n  \"current_repository_intake\": null,\n  \"publication_parent\": null\n}\n",
+  "preserved_original_author_freeze_utf8": "{\n  \"schema\": \"ising-3.3.4-subcubic-proper-root-freeze-v1\",\n  \"status\": \"author frozen for separate complete nonauthor review\",\n  \"unit\": \"Ising 3.3.4\",\n  \"author\": \"/root/audit_native\",\n  \"subjects\": {\n    \"main\": {\n      \"path\": \"/workspace/scratch/8e5a123ef71e/next-batch-subcubic-proper-root-moments.md\",\n      \"bytes\": 16317,\n      \"lf\": 244,\n      \"cr\": 0,\n      \"git_blob\": \"268d71ea2043ba1082109563a7bb1bc948ee27d8\",\n      \"sha256\": \"2f9b33e7749cf5a3b0146c23d077033a4320195c8c85820e1e05e60668d555b2\"\n    },\n    \"sources\": {\n      \"path\": \"/workspace/scratch/8e5a123ef71e/next-batch-subcubic-proper-root-moments-sources.json\",\n      \"bytes\": 29102,\n      \"lf\": 559,\n      \"cr\": 0,\n      \"git_blob\": \"33ee6524a5672b6b2be25611863615627c43998c\",\n      \"sha256\": \"7d74db6b0e1025278ed10ce6ccc8ce7aa0feefcccd0c4846a54a78df07397c4a\"\n    }\n  },\n  \"claims\": {\n    \"formula_range\": \"RUI1–23, including all intervening arguments and boundaries\",\n    \"same_law\": \"Original proper four-mark Q_R, complete integer-current union K_a/K_b, M_w=M_a+M_b\",\n    \"scope\": \"Each one fixed H_A, all real R>=1 within that family; no deficit-collapse rate needed\",\n    \"remaining\": \"Endpoint p=3, full static bubble uniformity, all-real H intersection, inverse-source payment and original conformal-limit goal remain unproved\"\n  },\n  \"source_accounting\": {\n    \"records\": 9,\n    \"fresh_source_lf\": 1016,\n    \"fresh_main_or_review_bodies\": 6,\n    \"retained_critical_sources_without_new_body_read\": 3,\n    \"historical_bindings\": 7,\n    \"historical_refs\": [\n      \"399c3ff0ed6749a2be6c0d6bb8cd93b88fb415fa\"\n    ],\n    \"scratch_sources_without_backfilled_canonical_binding\": 2,\n    \"new_external_primary_readings\": 0,\n    \"scope\": \"No whole repository/literature novelty search or borrowed reviewer source-reading claim.\"\n  },\n  \"supporting_metadata\": [\n    {\n      \"path\": \"/workspace/scratch/8e5a123ef71e/next-batch-colored-root-bubble-third-moment-sources.json\",\n      \"bytes\": 25678,\n      \"lf\": 512,\n      \"cr\": 0,\n      \"git_blob\": \"082dc2edb28dfc44310b78a276845976b6bc32e7\",\n      \"sha256\": \"80551da4ae03975e0ff94e2a3c8d158cbd5375e0cfba41b059f460941db79191\"\n    },\n    {\n      \"path\": \"/workspace/scratch/8e5a123ef71e/next-batch-colored-root-bubble-third-moment-freeze.json\",\n      \"bytes\": 7351,\n      \"lf\": 163,\n      \"cr\": 0,\n      \"git_blob\": \"dce44fe5f11c0c7d2154407145d0fe5d53514621\",\n      \"sha256\": \"5dab7425ce228acee17718bddeeef855963bf1a16626f241cfd26436217cbca9\"\n    },\n    {\n      \"path\": \"/workspace/scratch/8e5a123ef71e/review-next-batch-colored-root-bubble-third-moment-sources.json\",\n      \"bytes\": 58272,\n      \"lf\": 587,\n      \"cr\": 0,\n      \"git_blob\": \"617d45b918ad7d8aa1309ecd7e6f2f2a32fe2a4c\",\n      \"sha256\": \"3a7193b3d0a8e01557136eb0fe303af8502a442fca7a843421f210388e90f25e\"\n    },\n    {\n      \"path\": \"/workspace/scratch/8e5a123ef71e/review-next-batch-colored-root-bubble-third-moment-freeze.json\",\n      \"bytes\": 7673,\n      \"lf\": 175,\n      \"cr\": 0,\n      \"git_blob\": \"7de8ccbe7e8d5964cff7e8c3fa62cc004feca25e\",\n      \"sha256\": \"2c37ecc628b3c40471ffa00cef9b597640ebe63065e693e995881a4b4c0a9753\"\n    },\n    {\n      \"path\": \"/workspace/scratch/8e5a123ef71e/next-batch-h-family-scale-interface-v2-sources.json\",\n      \"bytes\": 12566,\n      \"lf\": 224,\n      \"cr\": 0,\n      \"git_blob\": \"9f1021a03754f2cc212933283f58814b5d3ae2b9\",\n      \"sha256\": \"db5a42ef610debe31de39686c6f46f808c5975d3f3a8ba9abd81095c83c49c2d\"\n    },\n    {\n      \"path\": \"/workspace/scratch/8e5a123ef71e/next-batch-h-family-scale-interface-v2-freeze.json\",\n      \"bytes\": 2079,\n      \"lf\": 53,\n      \"cr\": 0,\n      \"git_blob\": \"7b5f8b7afce3df69a77ac46e440b56215996f323\",\n      \"sha256\": \"62e73a568db73c79fac1ef2a7cd56feb8646588a28d76b004114c79eacf839cd\"\n    },\n    {\n      \"path\": \"/workspace/scratch/8e5a123ef71e/review-h-family-scale-interface-identities.json\",\n      \"bytes\": 6752,\n      \"lf\": 222,\n      \"cr\": 0,\n      \"git_blob\": \"780a207fcc8953055e36f5be8f555281a6a0a73f\",\n      \"sha256\": \"83ba4a3ea8e3e27b9970cf16862e9508ce952e7b1daa10d28564a85377458afe\"\n    },\n    {\n      \"path\": \"/workspace/scratch/8e5a123ef71e/batch37-intake.json\",\n      \"bytes\": 4791514,\n      \"lf\": 94633,\n      \"cr\": 0,\n      \"git_blob\": \"c3cc6c553555383ba78b7fecf538cf306db3bdf2\",\n      \"sha256\": \"f6d9d3225689ab7ec1c8c5cadfe94796a19d12ce719ad916236776d325c5247d\"\n    },\n    {\n      \"path\": \"/workspace/scratch/8e5a123ef71e/prepare_subcubic_root_metadata_native.py\",\n      \"bytes\": 13143,\n      \"lf\": 243,\n      \"cr\": 0,\n      \"git_blob\": \"15546e6410207c6daddc3f8c9b6156ff3ad763fb\",\n      \"sha256\": \"40477f72df96b95dc10b1c687f8bcabd725c8fa8bc4bdeb10066b333a1f6fbec\"\n    }\n  ],\n  \"preserved_frozen_predecessors\": [\n    {\n      \"path\": \"/workspace/scratch/8e5a123ef71e/next-batch-colored-root-bubble-third-moment.md\",\n      \"bytes\": 18921,\n      \"lf\": 224,\n      \"cr\": 0,\n      \"git_blob\": \"c0fef609e7f2159b1a5b83e183e11b78c0201e52\",\n      \"sha256\": \"0e1424f9150c7c8ceb9f6a8329329d28e916562f05b8273a8efca8850156b2fc\"\n    },\n    {\n      \"path\": \"/workspace/scratch/8e5a123ef71e/next-batch-colored-root-bubble-third-moment-sources.json\",\n      \"bytes\": 25678,\n      \"lf\": 512,\n      \"cr\": 0,\n      \"git_blob\": \"082dc2edb28dfc44310b78a276845976b6bc32e7\",\n      \"sha256\": \"80551da4ae03975e0ff94e2a3c8d158cbd5375e0cfba41b059f460941db79191\"\n    },\n    {\n      \"path\": \"/workspace/scratch/8e5a123ef71e/next-batch-colored-root-bubble-third-moment-freeze.json\",\n      \"bytes\": 7351,\n      \"lf\": 163,\n      \"cr\": 0,\n      \"git_blob\": \"dce44fe5f11c0c7d2154407145d0fe5d53514621\",\n      \"sha256\": \"5dab7425ce228acee17718bddeeef855963bf1a16626f241cfd26436217cbca9\"\n    },\n    {\n      \"path\": \"/workspace/scratch/8e5a123ef71e/review-next-batch-colored-root-bubble-third-moment.md\",\n      \"bytes\": 15237,\n      \"lf\": 119,\n      \"cr\": 0,\n      \"git_blob\": \"e432b341831037d3dc8dccb27dc1af72d6bd2073\",\n      \"sha256\": \"09087dcd9b3518a25e49c70b4ab8db17e371d63ac5c108b1fd4a311268b829fd\"\n    },\n    {\n      \"path\": \"/workspace/scratch/8e5a123ef71e/review-next-batch-colored-root-bubble-third-moment-sources.json\",\n      \"bytes\": 58272,\n      \"lf\": 587,\n      \"cr\": 0,\n      \"git_blob\": \"617d45b918ad7d8aa1309ecd7e6f2f2a32fe2a4c\",\n      \"sha256\": \"3a7193b3d0a8e01557136eb0fe303af8502a442fca7a843421f210388e90f25e\"\n    },\n    {\n      \"path\": \"/workspace/scratch/8e5a123ef71e/review-next-batch-colored-root-bubble-third-moment-freeze.json\",\n      \"bytes\": 7673,\n      \"lf\": 175,\n      \"cr\": 0,\n      \"git_blob\": \"7de8ccbe7e8d5964cff7e8c3fa62cc004feca25e\",\n      \"sha256\": \"2c37ecc628b3c40471ffa00cef9b597640ebe63065e693e995881a4b4c0a9753\"\n    }\n  ],\n  \"roles\": {\n    \"native\": \"Author of RUI and earlier CRB/HS. Independently formed the close-pair/separated-triple proof, small-R tail cutoff and subcubic moment consequence.\",\n    \"root\": \"Research question and scope coordination. Its parallel signed-background-color/bubble-drift suggestions supplied no step of RUI1–23; new RUI formulas were sent after native formed them. No RUI review claimed.\",\n    \"response\": \"Existing CRB and HS complete nonauthor reviewer; not given the RUI development proof before its author freeze. A future RUI review is pending and separate.\",\n    \"peer333\": \"RM-v2 new_unit_intake authorship and foundation_audit complete nonauthor review retain their original attribution.\",\n    \"new_ancestor_review_votes\": 0\n  },\n  \"execution\": {\n    \"mathematical_programs\": 0,\n    \"enumeration_simulation_symbolic_old_checkers\": 0,\n    \"received_helper_execution\": 0,\n    \"repository_writes\": 0,\n    \"other_unit_writes\": 0,\n    \"python_launcher\": \"uv run --no-project python\",\n    \"own_helper\": {\n      \"path\": \"/workspace/scratch/8e5a123ef71e/prepare_subcubic_root_metadata_native.py\",\n      \"bytes\": 13143,\n      \"lf\": 243,\n      \"cr\": 0,\n      \"git_blob\": \"15546e6410207c6daddc3f8c9b6156ff3ad763fb\",\n      \"sha256\": \"40477f72df96b95dc10b1c687f8bcabd725c8fa8bc4bdeb10066b333a1f6fbec\"\n    },\n    \"display_events\": [\n      \"A multi-source aggregate read exceeded the outer result cap and omitted a short RM review passage. It was recovered by one subsequent complete single-file read, before source freeze.\",\n      \"A broad local rg developmental search had truncated output; it is search-level only and is not counted as complete source reading.\"\n    ],\n    \"execution_or_write_failures\": []\n  },\n  \"readback\": {\n    \"main\": \"Entire final author main read back before this metadata helper.\",\n    \"source_and_freeze\": \"Full final byte-text readback and explicit freeze confirmation are required in the handoff after generation; this immutable record does not preclaim that later operation.\"\n  },\n  \"current_repository_intake\": null,\n  \"publication_parent\": null,\n  \"self_hash\": \"excluded to avoid recursive self-reference\"\n}\n",
+  "restoration": "UTF8 encoding the two exact strings restores original author JSON bytes. Parsing restores all original headers, arrays/order, source records and nested prior provenance, actors, roles, reading, null/pending, developmental scope and execution/display history. Original records are referenced by JSON pointers, not rewritten.",
+  "sources": [
+    {
+      "key": "CRB-main",
+      "identity": {
+        "path": "/workspace/scratch/8e5a123ef71e/next-batch-colored-root-bubble-third-moment.md",
+        "bytes": 18921,
+        "lf": 224,
+        "cr": 0,
+        "git_blob": "c0fef609e7f2159b1a5b83e183e11b78c0201e52",
+        "sha256": "0e1424f9150c7c8ceb9f6a8329329d28e916562f05b8273a8efca8850156b2fc"
+      },
+      "original_author_record_pointer": "/sources/0",
+      "canonical_binding": null,
+      "reviewer_actual_reading": {
+        "actor": "/root/audit_response",
+        "fresh_lf_intervals": [],
+        "retained_disjoint_lf_intervals": [
+          [
+            1,
+            224
+          ]
+        ],
+        "fresh_lf": 0,
+        "retained_disjoint_lf": 224,
+        "reading": "Retained complete 224 LF from preceding CRB full nonauthor review and the completed CRB integration draft reread; not fresh candidate-source reading now.",
+        "role": "Earlier CRB nonauthor reviewer, not CRB/RUI proof author.",
+        "new_ancestor_review_votes": 0
+      },
+      "verification": {
+        "identity_matched": true,
+        "historical_pin_matched": false,
+        "null_or_historical_ref_preserved": true
+      }
+    },
+    {
+      "key": "CRB-complete-review",
+      "identity": {
+        "path": "/workspace/scratch/8e5a123ef71e/review-next-batch-colored-root-bubble-third-moment.md",
+        "bytes": 15237,
+        "lf": 119,
+        "cr": 0,
+        "git_blob": "e432b341831037d3dc8dccb27dc1af72d6bd2073",
+        "sha256": "09087dcd9b3518a25e49c70b4ab8db17e371d63ac5c108b1fd4a311268b829fd"
+      },
+      "original_author_record_pointer": "/sources/1",
+      "canonical_binding": null,
+      "reviewer_actual_reading": {
+        "actor": "/root/audit_response",
+        "fresh_lf_intervals": [],
+        "retained_disjoint_lf_intervals": [
+          [
+            1,
+            119
+          ]
+        ],
+        "fresh_lf": 0,
+        "retained_disjoint_lf": 119,
+        "reading": "Retained complete 119 LF of own original CRB review, already fully read back at its freeze.",
+        "role": "Author of this existing review; no new vote for its ancestor.",
+        "new_ancestor_review_votes": 0
+      },
+      "verification": {
+        "identity_matched": true,
+        "historical_pin_matched": false,
+        "null_or_historical_ref_preserved": true
+      }
+    },
+    {
+      "key": "RM-v2",
+      "identity": {
+        "path": "/workspace/scratch/8e5a123ef71e/next-sorm-inverse-peer333-RM.md",
+        "bytes": 25996,
+        "lf": 267,
+        "cr": 0,
+        "git_blob": "252cbc95d8e63be2d4be6e1d1d18e6759c90f2d8",
+        "sha256": "152a10a98c0687b4d6c574cc85c0c031ebe3b23e2df31206dd8c6a5977007b92"
+      },
+      "original_author_record_pointer": "/sources/2",
+      "canonical_binding": {
+        "repository": "ACACIA0047/ising-model",
+        "ref": "399c3ff0ed6749a2be6c0d6bb8cd93b88fb415fa",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/proper-q-root-mass-second-moment.md",
+        "git_blob": "252cbc95d8e63be2d4be6e1d1d18e6759c90f2d8",
+        "verification": "matched against previously saved complete historical tree; no remote fetch in this continuation"
+      },
+      "reviewer_actual_reading": {
+        "actor": "/root/audit_response",
+        "fresh_lf_intervals": [
+          [
+            1,
+            185
+          ]
+        ],
+        "retained_disjoint_lf_intervals": [
+          [
+            186,
+            267
+          ]
+        ],
+        "fresh_lf": 185,
+        "retained_disjoint_lf": 82,
+        "reading": "Fresh complete selected LF1–185; remaining82 LF retained from earlier complete RM reading. Only RM10/12 and homogeneous Gaussian comparisons adopted.",
+        "role": "Input reader, not RM author/reviewer.",
+        "new_ancestor_review_votes": 0
+      },
+      "verification": {
+        "identity_matched": true,
+        "historical_pin_matched": true,
+        "null_or_historical_ref_preserved": true
+      }
+    },
+    {
+      "key": "RM-complete-review",
+      "identity": {
+        "path": "/workspace/scratch/8e5a123ef71e/next-sorm-inverse-peer333-RM-review.md",
+        "bytes": 19488,
+        "lf": 126,
+        "cr": 0,
+        "git_blob": "b491323a33e07a5aa1f893777f17b5e90b81b1d9",
+        "sha256": "ab3632aea9930ee06e36fe0acf2be6696e03246937e3e5193c5e9c5cbaed60ce"
+      },
+      "original_author_record_pointer": "/sources/3",
+      "canonical_binding": {
+        "repository": "ACACIA0047/ising-model",
+        "ref": "399c3ff0ed6749a2be6c0d6bb8cd93b88fb415fa",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-proper-q-root-mass-second-moment.md",
+        "git_blob": "b491323a33e07a5aa1f893777f17b5e90b81b1d9",
+        "verification": "matched against previously saved complete historical tree; no remote fetch in this continuation"
+      },
+      "reviewer_actual_reading": {
+        "actor": "/root/audit_response",
+        "fresh_lf_intervals": [
+          [
+            1,
+            126
+          ]
+        ],
+        "retained_disjoint_lf_intervals": [],
+        "fresh_lf": 126,
+        "retained_disjoint_lf": 0,
+        "reading": "Fresh complete 126 LF RM review; its external primary and broader source reading belong to its reviewer.",
+        "role": "Input reader of existing foundation_audit review, no extra RM vote.",
+        "new_ancestor_review_votes": 0
+      },
+      "verification": {
+        "identity_matched": true,
+        "historical_pin_matched": true,
+        "null_or_historical_ref_preserved": true
+      }
+    },
+    {
+      "key": "HS-v2",
+      "identity": {
+        "path": "/workspace/scratch/8e5a123ef71e/next-batch-h-family-scale-interface-v2.md",
+        "bytes": 20819,
+        "lf": 214,
+        "cr": 0,
+        "git_blob": "74b1f8100a2167ac1cc0be1221b9be807fdcdbde",
+        "sha256": "fe3f2698a6149ac4bd58f8a3b5443745ca4990ef395304322340737e7363a476"
+      },
+      "original_author_record_pointer": "/sources/4",
+      "canonical_binding": {
+        "repository": "ACACIA0047/ising-model",
+        "ref": "399c3ff0ed6749a2be6c0d6bb8cd93b88fb415fa",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/h-family-scale-interface-batch28.md",
+        "git_blob": "74b1f8100a2167ac1cc0be1221b9be807fdcdbde",
+        "verification": "matched against previously saved complete historical tree; no remote fetch in this continuation"
+      },
+      "reviewer_actual_reading": {
+        "actor": "/root/audit_response",
+        "fresh_lf_intervals": [
+          [
+            1,
+            62
+          ]
+        ],
+        "retained_disjoint_lf_intervals": [
+          [
+            63,
+            214
+          ]
+        ],
+        "fresh_lf": 62,
+        "retained_disjoint_lf": 152,
+        "reading": "Fresh LF1–62 including exact HS2, spectral mechanism and scope; remaining152 LF retained from earlier full HS review.",
+        "role": "Earlier HS complete nonauthor reviewer, no new HS vote.",
+        "new_ancestor_review_votes": 0
+      },
+      "verification": {
+        "identity_matched": true,
+        "historical_pin_matched": true,
+        "null_or_historical_ref_preserved": true
+      }
+    },
+    {
+      "key": "HS-complete-review",
+      "identity": {
+        "path": "/workspace/scratch/8e5a123ef71e/review-next-batch-h-family-scale-interface.md",
+        "bytes": 25123,
+        "lf": 148,
+        "cr": 0,
+        "git_blob": "4cd058890ae1cec5ce2213fc4cc21160cfc22dd8",
+        "sha256": "4dd1a8f2e60a4d6f432c88708b8468b773467aec2fd03415f60b35c5df1a967c"
+      },
+      "original_author_record_pointer": "/sources/5",
+      "canonical_binding": {
+        "repository": "ACACIA0047/ising-model",
+        "ref": "399c3ff0ed6749a2be6c0d6bb8cd93b88fb415fa",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-h-family-scale-interface-batch28.md",
+        "git_blob": "4cd058890ae1cec5ce2213fc4cc21160cfc22dd8",
+        "verification": "actual cached bytes matched to saved historical complete tree; no fresh remote fetch"
+      },
+      "reviewer_actual_reading": {
+        "actor": "/root/audit_response",
+        "fresh_lf_intervals": [],
+        "retained_disjoint_lf_intervals": [
+          [
+            1,
+            148
+          ]
+        ],
+        "fresh_lf": 0,
+        "retained_disjoint_lf": 148,
+        "reading": "Retained own earlier complete HS review148 LF. Identity freshly checked only.",
+        "role": "Author of prior HS review, not HS or RUI author.",
+        "new_ancestor_review_votes": 0
+      },
+      "verification": {
+        "identity_matched": true,
+        "historical_pin_matched": true,
+        "null_or_historical_ref_preserved": true
+      }
+    },
+    {
+      "key": "KS",
+      "identity": {
+        "path": "/workspace/scratch/8e5a123ef71e/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md",
+        "bytes": 17637,
+        "lf": 146,
+        "cr": 0,
+        "git_blob": "4a6364627a0be2342d4c55373f211c8c0470926e",
+        "sha256": "02442e4616a29df4418a4bb0e3f8c465c247ae44a659abf51932d4240da0e6eb"
+      },
+      "original_author_record_pointer": "/sources/6",
+      "canonical_binding": {
+        "repository": "ACACIA0047/ising-model",
+        "ref": "399c3ff0ed6749a2be6c0d6bb8cd93b88fb415fa",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md",
+        "git_blob": "4a6364627a0be2342d4c55373f211c8c0470926e",
+        "verification": "matched against previously saved complete historical tree; no remote fetch in this continuation"
+      },
+      "reviewer_actual_reading": {
+        "actor": "/root/audit_response",
+        "fresh_lf_intervals": [],
+        "retained_disjoint_lf_intervals": [
+          [
+            1,
+            146
+          ]
+        ],
+        "fresh_lf": 0,
+        "retained_disjoint_lf": 146,
+        "reading": "Retained full146 LF, freshly reread during immediately preceding CRB review; no fresh RUI-phase body read.",
+        "role": "Inherited prerequisite reader; primary depth not expanded.",
+        "new_ancestor_review_votes": 0
+      },
+      "verification": {
+        "identity_matched": true,
+        "historical_pin_matched": true,
+        "null_or_historical_ref_preserved": true
+      }
+    },
+    {
+      "key": "critical-rooted",
+      "identity": {
+        "path": "/workspace/scratch/8e5a123ef71e/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-rooted-exhaustion.md",
+        "bytes": 19603,
+        "lf": 188,
+        "cr": 0,
+        "git_blob": "80f1efb1dfe6736699dc7748a88baeee593bdf58",
+        "sha256": "cb155da3998c6a3e50f5e17fbcbfa2f643a273e580240ce64a0e8b829ecbb8fe"
+      },
+      "original_author_record_pointer": "/sources/7",
+      "canonical_binding": {
+        "repository": "ACACIA0047/ising-model",
+        "ref": "399c3ff0ed6749a2be6c0d6bb8cd93b88fb415fa",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-rooted-exhaustion.md",
+        "git_blob": "80f1efb1dfe6736699dc7748a88baeee593bdf58",
+        "verification": "matched against previously saved complete historical tree; no remote fetch in this continuation"
+      },
+      "reviewer_actual_reading": {
+        "actor": "/root/audit_response",
+        "fresh_lf_intervals": [],
+        "retained_disjoint_lf_intervals": [
+          [
+            1,
+            188
+          ]
+        ],
+        "fresh_lf": 0,
+        "retained_disjoint_lf": 188,
+        "reading": "Retained full188 LF from DCI; LF35–149 additionally reread during immediately preceding CRB review; no fresh RUI-phase body read.",
+        "role": "Inherited prerequisite reader, not new source reviewer.",
+        "new_ancestor_review_votes": 0
+      },
+      "verification": {
+        "identity_matched": true,
+        "historical_pin_matched": true,
+        "null_or_historical_ref_preserved": true
+      }
+    },
+    {
+      "key": "P22-KS-review",
+      "identity": {
+        "path": "/workspace/scratch/8e5a123ef71e/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p22-source-extinction.md",
+        "bytes": 19953,
+        "lf": 188,
+        "cr": 0,
+        "git_blob": "23795c8355781932c98aec06ca78db2b1530dc34",
+        "sha256": "3469d6ada996e035f8d9f26a7b22cd2776caab9f5f2a985d54b0bad0248a1aa2"
+      },
+      "original_author_record_pointer": "/sources/8",
+      "canonical_binding": {
+        "repository": "ACACIA0047/ising-model",
+        "ref": "399c3ff0ed6749a2be6c0d6bb8cd93b88fb415fa",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p22-source-extinction.md",
+        "git_blob": "23795c8355781932c98aec06ca78db2b1530dc34",
+        "verification": "matched against previously saved complete historical tree; no remote fetch in this continuation"
+      },
+      "reviewer_actual_reading": {
+        "actor": "/root/audit_response",
+        "fresh_lf_intervals": [],
+        "retained_disjoint_lf_intervals": [
+          [
+            1,
+            8
+          ],
+          [
+            120,
+            149
+          ]
+        ],
+        "fresh_lf": 0,
+        "retained_disjoint_lf": 38,
+        "reading": "Retained role opening1–8 and complete KS review section120–149; all other150 LF not claimed read.",
+        "role": "Selected-section input reader; no new ancestor vote.",
+        "new_ancestor_review_votes": 0
+      },
+      "verification": {
+        "identity_matched": true,
+        "historical_pin_matched": true,
+        "null_or_historical_ref_preserved": true
+      }
+    }
+  ],
+  "source_counts": {
+    "top_source_records": 9,
+    "unique_source_blobs": 9,
+    "top_historical_pins": 7,
+    "top_scratch_nulls": 2,
+    "fresh_reviewer_source_body_lf": 373,
+    "retained_disjoint_reviewer_source_lf": 1097,
+    "original_author_fresh_lf_not_inherited": 1016
+  },
+  "historical_verification": {
+    "ref": "399c3ff0ed6749a2be6c0d6bb8cd93b88fb415fa",
+    "tree": "283ff39e8690c0d61ec0455054208c90baa3a49b",
+    "tree_identity": {
+      "path": "/workspace/scratch/8e5a123ef71e/batch37-intake.json",
+      "bytes": 4791514,
+      "lf": 94633,
+      "cr": 0,
+      "git_blob": "c3cc6c553555383ba78b7fecf538cf306db3bdf2",
+      "sha256": "f6d9d3225689ab7ec1c8c5cadfe94796a19d12ce719ad916236776d325c5247d"
+    },
+    "all_top_pins_checked": true,
+    "recursive_identity_claims_across_original_author_ledger_and_freeze": 43,
+    "unique_path_blob_identities_checked": 20,
+    "recursive_canonical_binding_occurrences": 13,
+    "unique_canonical_bindings_checked": 7,
+    "author_received_helper_only_hashed_not_executed": true,
+    "new_current_intake_inferred": false
+  },
+  "roles": {
+    "native": "Independent RUI author, plus original CRB/HS authorship. All exact formation claims remain in original raw ledger.",
+    "root": "Research question and scope coordination; parallel signed route not an RUI step; no independent RUI vote claimed.",
+    "response": "Genuine new RUI nonauthor review, no prefreeze candidate proof receipt or development contribution. Prior CRB/HS full reviewer, prior MR author and HM/DCI reviewer disclosed; those are not new ancestor votes.",
+    "scale": "Source-structure metadata role only; no RUI formation or mathematical vote assigned here.",
+    "peer333": "RM author/reviewer keep original roles; their primary/source reading is not inherited."
+  },
+  "proof_coverage": {
+    "all_RUI1_23_and_unnumbered": true,
+    "same_original_proper_Q_four_marks": true,
+    "same_root_close_pair_and_separated_triple": true,
+    "RM10_no_changed_law": true,
+    "actual_observer_distance_on_bubble_pair": true,
+    "lattice_diagonal_error_retained_until_small_R_split": true,
+    "all_real_R_in_one_fixed_H_A": true,
+    "fixed_R_critical_full_Gaussian_passage": true,
+    "endpoint_p3_or_full_bubble_uniformity_proved": false,
+    "all_real_without_H_or_arbitrary_collapse_H_intersection_proved": false,
+    "new_signed_drift_or_QVL_premise": false,
+    "new_occupation_or_positive_amplitude_proved": false
+  },
+  "primary_reading": {
+    "new_external_primary_retrievals": 0,
+    "inherited_primary_scope_not_expanded": true
+  },
+  "execution": {
+    "python": "self-written uv run --no-project python metadata only",
+    "mathematical_programs": 0,
+    "enumeration": 0,
+    "simulation": 0,
+    "symbolic_checks": 0,
+    "old_checker_execution": 0,
+    "received_helper_execution": 0,
+    "repository_writes": 0,
+    "frozen_author_changes": 0,
+    "remote_fetches": 0,
+    "display_events": [
+      "First aggregate read of author main/ledger/freeze exceeded outer output cap; only ledger middle was lost; complete source text recovered in two consecutive ranges before mathematical disposition."
+    ],
+    "execution_or_write_failures": [],
+    "prefreeze_review_wording_cleanup": "One new-review typo, unnormalized numerator wording, corrected before review freeze. No author object or prior frozen review/draft changed."
+  },
+  "new_mathematical_review_votes": 1,
+  "new_ancestor_review_votes": 0,
+  "current_repository_intake": null,
+  "publication_parent": null
+}

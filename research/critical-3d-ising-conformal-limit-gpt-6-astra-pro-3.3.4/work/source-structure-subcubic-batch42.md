@@ -1,0 +1,19 @@
+# CRB＋RUI 合并来源结构准备
+
+audit_scale；仅元数据，**PASS，新增数学票0**。本包严格包含CRB作者／response独审六件和RUI作者／response独审六件；不把本包三件、CRB基础整合草稿或同行前沿纳入十二原件。Native保两稿作者身份，response保两份分别完成的非作者审查；本人旧TCM审查和格式核验不转换为本轮数学票。原始联合问题仍OPEN。
+
+十二原件实算267046 B／3490 LF／0 CR，其中八JSON和四Markdown；每件五身份列在plan的直接objects。八原JSON完整保原键序、数组顺序及各actor所有字段，编码可逐byte恢复；四个内嵌原作者UTF8字符串另逐byte恢复。它们只是原作者账／freeze重复，不是新阅读或新source。正文数学与审稿body本轮只读bytes取身份，没有重新全文阅读、检验或投票。
+
+顶层四actor账共42来源occurrence／15不同本地blob，CRB各12、RUI各9；数学顶层primary URL为0。原绑定32条／原null binding10条。每个source row按原record＋pointer定位，完整reader／fresh／retained／use／role／history不归并。作者CRB新读1409 LF、reviewer1046 fresh＋1107 retained-disjoint，RUI各actor口径只依各自原账保留；不能把各人的区间合成一份新全论文阅读。
+
+来源数组分口径：stored JSON四数组42行；两个解码作者账又有21行，只是内嵌重复。RUI的prior_provenance_record在stored原件中6处、解码重复中6处，每处均与对应CRB作者源记录逐byte结构相等，不计新顶层来源。四原ledger／四freeze保历史pending和后到PASS的时间区别。
+
+递归完整身份：stored八JSON有126次；四个decoded原作者记录额外84次，合210次／38路径／38blob，与十二原件合39blob。plan的catalog去重，occurrences不去重；后者注明stored或decoded及真实holder/pointer恢复方式，不把raw字符串中的身份默默遗漏，也不称重复为新对象。
+
+历史canonical pins在stored层47次、decoded层22次，归10个ref/path/blob三元组、1个固定历史ref399c3ff0；已逐叶匹配保存的完整历史树。98a59e原cache-fetch ref只是原上下文字符串，不变造另一canonical pin。Null在stored层32处／decoded层17处，含pending字符串分别8／6处，全部原样；字符串自身作为raw容器不再把内容重计一次pending。
+
+当前B42 intake另置：dc7add036307a15c3763c9aebf2e491e6cc3dc23／tree43e0759599e2cf8b9775fc7063eedb904f358748，12594叶、own908、13unit；本人独立重算1157个Git tree hash。原四账旁匹配38／42 occurrence、13blob／45路径，包含mirror，不能全部叫canonical。它不回填原作者、审者null，也不是未来发布父。整树仅绑定身份和必要叶，不复制大树正文。
+
+B41完成记录和CRB基础草稿两件只是另列support；本包没有新远端CAS/raw调用、没有为B42预填publication。外部arXiv developmental URL原范围保留且不采用；后续signed-background／删除bubble候选及peer前沿不纳入这两已审稿的数学前提。原source中的不同法则、fixed-H与全尺度及endpoint3限制保持原文，本文不另裁定数学强弱。
+
+完整读取两作者ledger／freeze和两审者所有非内嵌元数据、source角色读域及freeze；内嵌raw与这些已读原件精确相同。所有Python为uv自写metadata，数学程序、枚举模拟符号计算、旧checker、收到helper、远端请求、仓库／旧冻结件写入均0。原actor执行史逐字段保留。本helper首跑PASS，零失败、零显示截断；所有验证先于新三件写入。最终读回本memo、plan全部新增语义字段和freeze，再重核原十二件后正式交付。

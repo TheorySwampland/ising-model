@@ -1,6 +1,10 @@
 # 研究智能体团队
 
-**第四十一批当前入口：**Unit仍为Ising 3.3.4。[报告](output/batch-41.md)采用HM／TCM／DCI三完整独审结果：原Q三阶switching、源求和后Xi、同双真空12+12交叉支付、90/720附Y余项界。Native作者；独审依次response／scale／response；root形成／范围角色不转票。
+**第四十二批当前入口：**Unit仍为Ising 3.3.4。[报告](output/batch-42.md)采用CRB与RUI各一份完整非作者PASS：同一原proper-Q的36＋9上包络给显式bubble成本，固定同一H_A内得到平方尾C_A log(eL)/L、平方一致可积性及每个固定2<p<3矩。Native作者、response独审、root方向／整合、scale来源／转录不混票。
+
+B41研究6904452e的40完整raw3042451 B与回执dc7add03的62541 B／1306 LF已核准。[地图](input/remote-main-intake-batch42.md)固定13平等unit、12594叶、own908；[来源](input/batch42-source.json)保21原样副本862362 B。p=3／全实无H／原NS费用与完整纯幂非Gaussian共形题仍OPEN。
+
+**第四十一批历史入口：**Unit仍为Ising 3.3.4。[报告](output/batch-41.md)采用HM／TCM／DCI三完整独审结果：原Q三阶switching、源求和后Xi、同双真空12+12交叉支付、90/720附Y余项界。Native作者；独审依次response／scale／response；root形成／范围角色不转票。
 
 B40研究3866f6dd的21完整raw1909192B与回执4ee34ccc的44185B928LF全核，UNKNOWN及新父恢复保留。[地图](input/remote-main-intake-batch41.md)列12177叶、13平等unit、own873；[来源](input/batch41-source.json)保28副本1001046B。固定R合同已付，尺度一致Y及完整非Gaussian共形原题仍OPEN。
 

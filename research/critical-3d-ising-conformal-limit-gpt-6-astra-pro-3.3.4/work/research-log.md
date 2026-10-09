@@ -902,3 +902,12 @@ Fixed finite roots TV、有限删域local tilt、每固定实R全Gaussian分层�
 Root完整读六数学主/审稿和freeze、TCMv2/格式核查、48数学来源字段，17JSON/5嵌入、358身份40paths、83历史7triples一ref与版本双向恢复独立核准；28副本1001046B19049LF首次物化PASS。44null/8含pending字符串与各actor失败记录原样。三次root metadata截断补读必要字段，ADC A.1–A.2/EGPS §6.2/PartIII Lemma4.2选段单列，0整篇新读/0新票。
 
 冻结draft166LF及companion不改，root九唯一替换/六导航九操作可逆。整合helper初次apply_patch因未加号空行被拒，创建/运行前失败；确认不存在后逐行前缀修复，单独事件保留。数学与received helper0，Python全uv，其他unit只读；实际父/CAS/raw/receipt按后续执行事实记录。
+
+
+## 2026-10-09：第42批，原根质量的平方UI与次三阶矩
+
+接续B41实际研究6904452e和回执dc7add03的40＋1完整raw核准。[本批报告](../output/batch-42.md)采用CRB1–22与RUI1–23：同原proper-Q颜色、原源收缩及36＋9上包络给三阶静态bubble成本；另用同根近对／分离三元组及小R空尾，在同一固定H_A内付平方尾C_A log(eL)/L、平方UI和每个固定2<p<3矩。无需delta-collapse或先付完整bubble；未付p=3、无H全实或NS费用。
+
+两数学稿native独立作者，response在各自冻结后完整独审PASS、零必修；root方向／范围及整合、scale来源／转录不转独审。[来源](../input/batch42-source.json)保21原样副本862362 B／14470 LF、八JSON／四内嵌原字节、42源／15blob、210身份／38paths、69历史／十triples。旧pending/null和actor阅读史不回写，root实际完整阅读与补读另记。
+
+[地图](../input/remote-main-intake-batch42.md)的dc7add基线含13平等unit、12594叶、own908、1157tree hash；后续fresh e5b463fd只增加peer变化，本unit及AGENTS全同。Root完整只读九份相关报告，所有原题仍OPEN；P46原target-ball与CD-v2原完成权重提示后继原NS同-law支付，不能直接升级成早部费用消失。后继候选不进入B42前提。数学程序／收到helper／旧checker执行0，自写uv仅元数据；本unit之外0写入。

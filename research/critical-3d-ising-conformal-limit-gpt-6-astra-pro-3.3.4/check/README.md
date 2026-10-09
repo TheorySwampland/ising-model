@@ -2,7 +2,15 @@
 
 本目录保存与证明中具体代数风险对应的精确检查。所有脚本只使用 Python 标准库；使用仓库规定的 `uv run` 执行。
 
-## 第四十一批：原三阶根矩与删除容量增量
+## 第四十二批：原根平方UI与次三阶矩
+
+[CRB](../work/colored-root-bubble-third-moment-batch42.md)／[完整审稿](../work/review-colored-root-bubble-third-moment-batch42.md)及[RUI](../work/subcubic-proper-root-moments-batch42.md)／[完整审稿](../work/review-subcubic-proper-root-moments-batch42.md)各一response完整非作者PASS、零必修。Native作者、root方向／整合、scale来源／转录不混票。
+
+核同一proper-Q/cV²/物理重复/完整整数支持、颜色平均非负/36＋9上包络、static bubble、fixed-R Gaussian过限；核近对对角项/远三元组/small-R空尾/epsilon选择/同一H_A平方UI和2<p<3。不能升级三阶端点、无H全实高矩、条件history矩、原NS费用或完整共形题。
+
+[报告](../output/batch-42.md)、[来源](../input/batch42-source.json)、[采用](../input/adoption-scope-batch42.md)、[最终转录](../work/check-batch42-report-transcription.md)、[manifest](batch42-manifest.json)。21原副本862362 B；42源／15blob、210身份／38paths、69历史十triples、四内嵌raw exact，原null／pending／读域不改；当前旁匹配与report-only peers另列。六导航可逆、新正文原样显示块，数学0，全uv，其他unit只读。
+
+## 第四十一批历史：原三阶根矩与删除容量增量
 
 [HM](../work/higher-root-moment-closure-checkpoint-batch41.md)／[response审](../work/review-higher-root-moment-closure-checkpoint-batch41.md)、[TCMv2](../work/two-observer-source-capacity-remainder-v2-batch41.md)／[scale原完整审](../work/review-two-observer-source-capacity-remainder-batch41.md)、[DCI](../work/deletion-capacity-increment-payment-batch41.md)／[response审](../work/review-deletion-capacity-increment-payment-batch41.md)三完整PASS零必修；Native作者，root形成/范围不转票，格式/来源/转录0新票。
 

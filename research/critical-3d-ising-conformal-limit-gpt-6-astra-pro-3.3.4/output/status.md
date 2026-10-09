@@ -1,6 +1,8 @@
 # 当前状态
 
-日期：2026-10-09 UTC。当前第四十一自然研究批次：[报告](batch-41.md)、[地图](../input/remote-main-intake-batch41.md)。HM／TCM／DCI三项完整非作者PASS，新增§221—227。原Q三阶90/720仍附Y_R/(c_R V_R²)余项；固定R合同与尺度一致支付分开，完整非Gaussian共形联合目标OPEN。
+日期：2026-10-09 UTC。当前第四十二自然研究批次：[报告](batch-42.md)、[地图](../input/remote-main-intake-batch42.md)。CRB与RUI分别完整非作者PASS，新增§228—234；固定同一H_A内平方一致可积性及每个固定2<p<3矩已付，三阶端点／全实无H／原NS费用与完整非Gaussian共形联合目标仍OPEN。
+
+第四十一批历史状态（2026-10-09 UTC）：[报告](batch-41.md)、[地图](../input/remote-main-intake-batch41.md)。HM／TCM／DCI三项完整非作者PASS，新增§221—227。原Q三阶90/720仍附Y_R/(c_R V_R²)余项；固定R合同与尺度一致支付分开，完整非Gaussian共形联合目标OPEN。
 
 第四十批历史状态（2026-10-09 UTC）：[报告](batch-40.md)、[地图](../input/remote-main-intake-batch40.md)。CCS一个完整记录共同整数中心与原四mark全实tightness完整非作者PASS；新增§215—220。原Q/fullT/同核、相对√V_R及条件亏损族保持，原始非Gaussian共形联合目标OPEN。
 
@@ -2744,3 +2746,32 @@ Native作者，HM/DCI完整审者response、TCM完整审者scale；root形成/�
 ## 227. 后续付款与完整原题
 
 Y_R<=C V_R²lambda_R³、C独立R仍未证；另付后才给原Q三阶质量与平方UI。Signed drift等后继未采用；inverse-source历史、NS旗标、宏观capture仍缺。固定纯幂c_norm/Delta∈(1/2,1)、全实mesh无子列唯一S'极限、同一非Gaussian场、所有Schwartz混合矩、完整OS/Euclidean/反射正性/clustering、光滑异点核与全Möbius-SCT协变仍联合OPEN，数学0，全uv。
+
+
+## 228. 第41实际发布与第42只读基线
+
+B41研究6904452e的40完整raw3042451 B、独立回执dc7add03的62541 B／1306 LF全核，两次CAS均首成。[B42地图](../input/remote-main-intake-batch42.md)固定dc7add03/tree43e07595，12594叶、13平等unit、own908、1157tree hash。902旧非导航899local＋3remote及六导航before全保；同unit新改动从fresh树判断，不猜测旧会话未发布成果。
+
+## 229. CRB：同一proper-Q颜色与源求和
+
+[CRB](../work/colored-root-bubble-third-moment-batch42.md)保四物理marks、源抵消、零质量tuple与同一双流完整整数支持。辅助fair颜色只在平均后给非负根三矩上界；原四源收缩变六点乘四点。不是改变目标law，也不把颜色称作原Ising spin。
+
+## 230. 三矩中的显式bubble成本
+
+36open＋9双边bubble属于普通Wick上包络的精确分类；原M_a三矩≤(36F_*³+9F_*mathfrakB)/c，M_w三矩≤(288F_*³+72F_*mathfrakB)/c。各固定实R的fullGaussian取F_*≤lambda_R，H_A仅给完整bubble/lambda_R²的logR界。p=3一致端点及Xi／Y、signed drift未付。
+
+## 231. RUI：同根近对和分离三元组
+
+[RUI](../work/subcubic-proper-root-moments-batch42.md)保近对对角项(epsilon+R^-1)^(3/2)；真正两两分离的observer只留下log(1/epsilon)。在同一M_a上分解、除以正M_a，不拆独立乘积；取epsilon=L^-2/3并用小R空尾支付格点误差。
+
+## 232. 固定H_A平方UI与次三阶矩已付
+
+同一固定有限正A上，sup E_Q[(M_w/lambda_R)²1_{M_w>Llambda_R}]≤C_A log(eL)/L，L≥1；每个固定2<p<3统一p矩、平方UI及原事件Hölder界已付。无delta-collapse或完整bubble一致性前提，H_A可以为空；不宣称所有尺度或任意坏序列落入此族。不把annealed界改成条件history／target矩。
+
+## 233. 完整阅读、来源与同行范围
+
+CRB与RUI native作者、response各一完整非作者票，root／scale元数据和转录0票。[来源](../input/batch42-source.json)保21副本862362 B／14470 LF，八JSON／四内嵌raw exact；42来源／15blob、210递归身份、69历史十triples一ref、null与pending分层不改。Root九报告143026 B／2125 LF全读、前批同行只继承原actor资格。原文件名误读和显示缺段均记实并补读，不制造更多票。
+
+## 234. 后继与完整原题仍OPEN
+
+固定H_A平方UI现已支付，下一步对原NS同-law费用逐项应用；本批不预先支付晚时钟、早时钟、source inverse、capture或signed容量漂移。三阶端点、全实无H以及H与坏尺度交会仍缺。固定纯幂归一、无子列全mesh同一非Gaussian S'场、全部Schwartz混合矩、完整OS与全Möbius/SCT仍未联合证明。既有条件矩转移／固定Schwartz尾已付，不重新立为独立缺口。

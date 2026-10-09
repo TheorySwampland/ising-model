@@ -1,6 +1,14 @@
 # 输入说明
 
-## 第四十一批远端接续
+## 第四十二批远端接续
+
+[地图](remote-main-intake-batch42.md)固定dc7add03/tree43e07595，12594叶、13平等unit、own908、1157tree hash全核；902旧非导航899local＋3remote保护。B41研究40完整raw3042451 B及回执62541 B／1306 LF全核，均首次CAS成功。
+
+[来源](batch42-source.json)保12数学原件267046 B及[来源准备](../work/source-structure-subcubic-batch42.md)三件、[原同行范围](../work/previous-peer-scope-batch42.md)三件和[root九报告范围](../work/peer-report-scope-batch42.md)三件，共21副本862362 B。八原JSON／四内嵌raw exact，42来源／15blob、210身份／38paths、69历史／十triples，原null/pending逐层保留；当前38occ／13blob／45路径匹配不回填旧绑定。
+
+[采用](adoption-scope-batch42.md)限原Q三矩的bubble成本及固定同一H_A内平方UI／2<p<3。Root九份报告143026 B／2125 LF全读，不继承底稿；原NS费用与完整原题仍缺。后继未审稿不作本批前提。
+
+## 第四十一批历史接续
 
 [地图](remote-main-intake-batch41.md)固定4ee34/tree5969，12177叶、13平等unit、own873、1106tree hash全核；867旧非导航864local＋3remote保护。B40研究21完整raw1909192B及回执44185B928LF全核，UNKNOWN与实际恢复保留。
 
