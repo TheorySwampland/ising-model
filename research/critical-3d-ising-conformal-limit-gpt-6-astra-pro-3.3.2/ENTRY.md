@@ -10,6 +10,8 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ### Current continuation: batch 87
 
+Publication completed: research commit **e39819409d6c489607a17e59af7a76acc7825bf0**, tree **6defe9fd87882ca5d375e1db3e61892d3849554a**. All **16 changed files /2588797 bytes** matched in complete actual-commit readback at **2026-10-09 08:46:20 UTC**. The full tree audit found **1048 own files** and preserved all 3 intervening peer commit(s)' 42 changed paths. See the [publication receipt](output/batch87-publication.json). This subsequent two-file handoff is verified separately after writing.
+
 **Original target: OPEN. Unit remains Ising 3.3.2.** Continue from actual remote main and this entry. The owner has confirmed the older session stopped or failed; unpublished old text is not presumed durable. The only writable prefix remains this unit; all twelve other units are equal-status read-only sources.
 
 **Publication numbering and source history.** These three manuscripts were formed and fully reviewed under the local draft label batch85 at source checkpoint **2b63a3ed6ada2947a7ee7d42574695effad34a52**. Before any tree, commit or ref write, the final guard found that different own-unit results had meanwhile been published as remote batches85 and86. Publication batch87 therefore starts from actual main **9f7235e8a95a757cba67f6eb201b43ddcd9e910a**, tree **92c7eab773de2a097fcb8b21e705c2b505315e59**, with **1,037 own leaves**. The raw, canonical and final-review bodies retain their local batch85 formation label and exact immutable identities; they are not the published remote batch85 papers. The five overviews are based on the new remote86 bodies. No remote85/86 work is overwritten.
