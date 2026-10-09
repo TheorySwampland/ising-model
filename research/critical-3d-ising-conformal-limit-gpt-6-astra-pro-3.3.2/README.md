@@ -2,7 +2,24 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: 91 — ordered current cavities and homogeneous-field variance
+## Latest research batch: 93 — weighted contacts and a removable terminal block
+
+The [CCE manuscript](work/component-contact-weighted-exit.md) carries the actual complete-component ratio into first-exit backbone weights, proves direct-contact suppression, and constructs its finite-window original-law passage. Its singleton version stays within the fixed factor sech-squared(6 beta_c) of the old budget under the same choices, cap and FK averaging; the full path-dependent ratio is still unestimated.
+
+The [TSB manuscript](work/terminal-seed-block-reduction.md) uses the exact terminal component count to remove a slowly growing, root-centered block at uniform error epsilon_t tending to zero. This remains valid after the original hard-box FK root-mass bias and at one fixed outer ratio for all real scales. The surviving rows keep every original later-seed deletion. For floor(T) at least four, the estimate is
+\[
+ Q_{R,T}\ge1-\nu^f_{R,T}(\mathrm{BAD})
+ -E_{\nu^f_{R,T}}[
+ \mathbf1_{\mathrm{GOOD}}\min\{1,h_T(K)\}]
+ -\varepsilon_{\lfloor T\rfloor}.
+\]
+The boundary probability and capped head average still need a combined bound below one. The disappearing terminal error alone does not prove a Q or Binder floor.
+
+Both have complete nonauthor reviews with final exact bindings: [CCE](work/review-component-contact-weighted-exit.md), [TSB](work/review-terminal-seed-block-reduction.md). Zero raw corrections; all 32+16 mathematical displays are unchanged in the canonicals. The [report](output/batch93-report.md) explains proofs, source credit, quantitative limits and exact preserved history. The separate [native-backbone diagnostic](input/batch93-native-backbone-probe.md) records a finite exact change of density and its failed direct transfer to the peer P46 target-ball mixture; it is not a third reviewed theorem.
+
+The actual starting checkpoint is the publication92 handoff 7cd7f66e7a1cc5074b938568f4352ab5e22bbb49. Earlier separately published own91 BFA/MCF/TCP, OCB's preserved raw repair history, and every peer unit retain their scope. MCF's later radial comparison improves the old RFM sufficient regime but has no proved original magnetic margin. The **original full non-Gaussian conformal-limit problem remains OPEN**, including the fixed pure-power and all-real-mesh field-law obligations. Conditional mixed-moment transfer remains available. Use [ENTRY](ENTRY.md) and the [batch93 resumption](input/batch93-resumption.md) for the next continuation.
+
+## Previous research batch: 91 — ordered current cavities and homogeneous-field variance
 
 [OCB](work/ordered-seed-vacuum-cavity-bound.md) and [HVB](work/homogeneous-field-variance-budget.md), each with a complete nonauthor review and same-reviewer final binding, advance two original-law calculations. The first retains the ordered complete-component factor \(r_H(C,W)^2\) before deriving a deleted-domain first-exit upper bound. The second retains the exact squared Gaussian weight in a homogeneous-field Riccati and GHS variance calculation.
 

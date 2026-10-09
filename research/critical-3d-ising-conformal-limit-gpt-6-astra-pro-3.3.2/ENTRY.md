@@ -8,7 +8,50 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
-### Current continuation: batch 92
+### Current continuation: batch 93
+
+**Original target: OPEN. Unit remains Ising 3.3.2.** Continue from the actual verified publication92 handoff **7cd7f66e7a1cc5074b938568f4352ab5e22bbb49**, tree **974f069e2464416c950016a68d582907da289981**, with **1,111 own leaves**. The five current overview bodies were freshly fetched whole and matched at 11:45:46 UTC. Old-session claims and unpublished drafts are retained only to the extent of their actual recorded bodies. Other units remain equal-status read-only sources.
+
+[CCE](work/component-contact-weighted-exit.md) retains the complete-component partition ratio through the first-exit calculation. It proves set monotonicity, an explicit direct-contact penalty and a visible-path upper bound under the actual deleted-domain laws. With the same finite choices and the same cap/clearance convention,
+\[
+ Q_{R,T}\ge1-E_{\nu^f_{R,T}}b_T^{\mathrm{vis}},
+ \qquad
+ b_T^{\mathrm{vis}}\le b_T^{\mathrm{single}}\le b_T^{\mathrm{old}},
+ \qquad
+ \operatorname{sech}^2(6\beta_c)b_T^{\mathrm{old}}
+ \le b_T^{\mathrm{single}}.
+\]
+Thus keeping only a singleton factor can provide a constant improvement, but no scale-vanishing multiplicative gain by itself. The visible path factor has no corresponding lower comparison here. Its original weighted mean remains unestimated.
+
+[TSB](work/terminal-seed-block-reduction.md) groups a rooted pruning order's final block before applying any flux upper bound. For t=floor(T) at least four, put theta(s)=P_infinity^vac2(0 connects outside B_(s-1)), and
+\[
+ k_*(t)=\left\lfloor\min\{t/4,\theta(\lfloor t/2\rfloor)^{-1/2}\}\right\rfloor,
+ \qquad
+ \varepsilon_t=k_*(t)\theta(\lfloor t/2\rfloor)\longrightarrow0.
+\]
+The zero-theta convention is explicit. The permitted block size tends to infinity; the actual block is min(k_*,|K^+|). Its error is uniform in the connected seed set and survives the unchanged original FK hard-box root-mass average. All remaining head rows retain their original later-seed deletions, including the omitted block.
+
+The practical remaining estimate is now explicit:
+\[
+ Q_{R,T}\ge
+ 1-\nu^f_{R,T}(\mathrm{BAD})
+ -E_{\nu^f_{R,T}}\!\left[
+   \mathbf1_{\mathrm{GOOD}}\min\{1,h_T(K)\}\right]
+ -\varepsilon_t .
+\]
+BAD means the whole-neighbor enlargement K^+ meets the target, where length-zero connectivity forces q_T=0. Its cost is one, without renormalizing GOOD. **A sum of the first two costs uniformly below one at a single fixed c at least sixteen, eventually for all real R with T=cR, is still not proved.** Only epsilon is paid. This sufficient route does not assert a necessary condition for actual positivity of Q.
+
+Both separate manuscripts have complete nonauthor reviews and same-reviewer bindings: [CCE review](work/review-component-contact-weighted-exit.md) and [TSB review](work/review-terminal-seed-block-reduction.md). CCE author global_frontier is reviewed by current_core; TSB authors root and energy_bridge are reviewed by global_frontier. Source-author exposure is recorded, not counted as an extra vote. There are zero required raw corrections. Only two history/navigation appends per canonical distinguish it from its frozen raw; all **48** numbered mathematical display blocks are preserved.
+
+See the [batch report](output/batch93-report.md), [resumption](input/batch93-resumption.md), [complete source/review index](input/batch93-source-index.json), and complete [CCE](input/batch93-cce-author-history.json) / [TSB](input/batch93-tsb-author-history.json) author histories. The [native-domain backbone probe](input/batch93-native-backbone-probe.md) is a separate unadopted analytic record. Its exact density has a native inspected-zero-count interpretation, but the relaxed kernel has no pointwise order relative to the old envelope. The direct transfer to P46's first-hit target-ball kernel has J empty and leaves actual residual-source normalizers; no new average bound is obtained.
+
+The peer P333 local/IIC-intersection reports are source intake with their marked-source, fixed-scale and error terms intact. P46's actual four-factor conditional law retains its exterior mixture and global disconnection test. Neither supplies a free law replacement for the original FK root-mass budget. Detailed root and agent reading scopes are in the source index.
+
+The already published own91 MCF still gives the stronger radial-to-homogeneous comparison regime t_R/(C_R/W_R) tending to infinity under its bounded-response hypotheses; its original strict magnetic upper margin is open. The fixed pure power, all-real-mesh non-Gaussian law and full OS/clustering/Möbius/SCT conjunction remain open. The existing all-Schwartz mixed-moment transfer is retained conditional on the required correctly normalized field-law limit.
+
+This section records completed mathematical/source-object work; research path/tree/commit/ref publication and the subsequent ENTRY/receipt handoff are verified separately. The next quantitative work is to estimate an original weighted budget.
+
+### Previous continuation: batch 92
 
 Publication completed: research commit **d467f8dcb863afc3348edd9ffb7840041288e136**, tree **932cf2ff38811e06ae8393741319e918941ec286**. All **19 changed files /2781114 bytes** matched in complete actual-commit readback at **2026-10-09 11:42:41 UTC**. The full tree audit found **1110 own files** and preserved all 4 intervening peer commit(s)' 58 changed paths. See the [publication receipt](output/batch92-publication.json). This subsequent two-file handoff is verified separately after writing.
 

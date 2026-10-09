@@ -2,6 +2,35 @@
 
 Audit date: 2026-10-06. Repository snapshot: **f0b3f4bdf6165b10c6b543626709258e0f2dc13d**. Existing research units were read only. This report is an input audit, not a certification of every inherited proof or a solution of the original problem.
 
+## Batch 93 source audit — CCE / TSB and a separate native-domain diagnostic
+
+**Status: original target OPEN.** The actual starting handoff is 7cd7f66e7a1cc5074b938568f4352ab5e22bbb49. Complete own-state and guide identities are checked again against the eventual latest publication parent; this source checkpoint is not a claim that remote main stayed fixed.
+
+CCE's sole author is global_frontier; current_core supplies the one complete nonauthor raw review and the same-person exact final binding. Root is coordinator, not CCE coauthor or review vote. TSB authors root and energy_bridge are reviewed completely by global_frontier, which had no TSB construction before receiving the frozen actual raw. Its OCB/ABP source authorship and separate CCE authorship are disclosed exposure, not extra TSB votes. Each review independently retains the original law, scale and denominator scope.
+
+| Subject | Actual raw | Actual complete prefix | Actual final review | Full mathematical displays |
+|---|---|---|---|---:|
+| CCE | e9489cd8a9ea81fc7b5c0c9186d58e02ac57a792 | e294c81f53f1e777cf3ae9410d170be19b6d87d2 | b2fe2994d797144324ae8c3b0d54a89d9477f78c | 32 |
+| TSB | 0273f4f7317f34227eb362b402cdef089fa73604 | 173a49eb88d3dccaf7bfd5e77ca71a3ebbab7926 | 0b0583e572b0fe85f2ad062389488ba89e771354 | 16 |
+
+Zero required raw corrections were found. The complete actual reversible maps are e090ed084b9941bf1a657f630e4f27709da10071 for CCE and e34c42ca399f3c9f809c3385d60486e1da1a59f2 for TSB. Only raw LF3/429 and LF3/256 respectively receive history/navigation appends; all original math and other bytes are preserved. The final reviews keep their complete separately actual prefixes and add only the same-reviewer binding sections. Full old reviewer drafts and all their pre-freeze wording maps are retained in the source index.
+
+[OCB](ordered-seed-vacuum-cavity-bound.md), actual canonical 22d9c2ca86489a9ea126eb287dfcda978c2ecca3 and complete review 407bf5f04c561630c8d18dd6d6e8e53cc3da007b, supplies the ordered full-component count and finite last-target/first-exit mechanism. Its earlier integer-radius defect, separate author repair and complete repeat review remain unchanged history. PT's actual complete-component square, SO/ABP's partition comparison/normalization, FBR's exact hard-box root-mass law and VCB's independent full-current experiment retain their credit. No broad novelty claim or new audit of all their ancestors is made.
+
+CCE directly reconstructs the weighted finite extension and the cut-first first-visit point; EGPS supplies the credited finite ancestry. The primary one-arm paper's later quantitative application in dimension at least four is not imported into dimension three. Author and reviewer selected reading scopes and versions differ and remain recorded separately in their full texts.
+
+The qualitative theta(t) input is ADS's critical nonpercolation in the physical free-times-plus current pair, combined with the same source's critical spin-state identification and finite physical-edge generating functions to obtain the prescribed free-times-free law. Ghost/boundary couplings remain unchanged in that local generating-function argument. The result concerns fixed-origin qualitative disappearance; no many-seed rate is imported. Root's fresh selected primary ADS reading, prior complete uniqueness/Appendix B scope, and both reviewers' own direct source ranges are distinguished in the source index. No whole-paper or ancestral-proof claim is inferred from these selected reads.
+
+The two full author archives preserve five CCE versions and four TSB versions, all changed strings and reversible full-body reconstruction. CCE's preparation clarifications and TSB's compression, radius/scope clarifications and permitted-versus-actual block wording are not erased. TSB historical displays number 17/16/16/16, while the final raw-to-canonical preservation count is sixteen. The actual archives are ba2824bdc5072312662b45fde8665c6e64723eeb and ee85afd7113a03c12674f995bc193afa10de2ccf.
+
+At the bounded remote observation 91eacf29f11b91d8c1ec9e4f9755552800e7e44b, root completely compared the tree against the starting handoff: 158 changed peer leaves, zero own changes and zero guide changes. Root fully read the exact P333 and P46 reports ff018243b96969098545541df2e7de07a9c96a0d and dd08764a17d597fcd16cad7a9d50bc5f2d2df85f by 11:57:50 UTC. This was report intake, not fresh complete review of the reported main proofs.
+
+The [native-domain diagnostic](../input/batch93-native-backbone-probe.md) is a separate root/energy construction without an independent review or adopted theorem status. Energy then completely read P46 actual main b25a381f08b384dc9a663890d1250539ff45ea0a, complete review 80fa0829e2a582fa0a8035c6d44ffaedb51394ae and the exact report; full reading ended 12:30:52 UTC. Root freshly fetched the main and completely read selected LF245–468, recorded at 12:33:56. No complete P46 main/review audit is attributed to root, and its unread author ledger/ancestors are not added to anyone's read credit. The target-ball normalizer and empty-J obstruction pay no new weighted budget.
+
+A separate later read-only P333 LM/IT direction check has begun after the CCE/TSB freezes. No result from that still separate check is inserted into either proof. The bounded public literature probe was selected source/context reading only, without an adopted theorem or an exhaustive absence/priority conclusion.
+
+The [complete index](../input/batch93-source-index.json), [report](../output/batch93-report.md) and [resumption](../input/batch93-resumption.md) retain exact actual bodies, histories, object/read scopes and publication guards. All mathematics here is analytic; text hashes, links, JSON and tree checks certify preservation and scope rather than prove mathematical estimates.
+
 ## Batch 92 source, repair and authorship boundary
 
 [OCB](ordered-seed-vacuum-cavity-bound.md) adopts the exact finite component factors with explicit credit to P333's PT formula, the bounded P335 comparison reading and this unit's earlier partition work. Its finite first-exit reconstruction uses van Engelenburg, Garban, Panis and Severo, [arXiv:2510.23423v2](https://arxiv.org/pdf/2510.23423v2), at the source ranges recorded in the raw and complete review. Root additionally read the complete relevant backbone lemma and prefix proposition and their proofs. The subsequent quantitative chosen-domain input requires d at least 4; the source's conditional three-dimensional one-arm lower bound is not an upper bound.

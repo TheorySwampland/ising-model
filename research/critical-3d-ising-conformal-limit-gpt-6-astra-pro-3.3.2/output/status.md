@@ -2,6 +2,42 @@
 
 Updated: 2026-10-09. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch 93 status — contact weights and terminal error separated
+
+**The original target remains OPEN.** [CCE](../work/component-contact-weighted-exit.md) and [TSB](../work/terminal-seed-block-reduction.md) both have complete nonauthor PASS reviews and same-reviewer exact canonical bindings, with zero required raw corrections.
+
+CCE retains
+\[
+ r_H(C,W)=\frac{Z_{H\setminus C}Z_{H\setminus W}}
+ {Z_HZ_{H\setminus(C\cup W)}}
+\]
+in the ordered complete-component identity. It proves a direct-contact product bound, identifies an actual positive loss from discarding this square in finite examples, and carries the ratio of the visible first-exit vertices into a finite-window original-law bound. This gives b_vis at most b_single at most b_old, while sech-squared(6 beta_c) b_old is at most b_single under identical optimization and root-mass averaging. The last comparison applies to singleton retention only. The visible path budget may contain many vertices and still needs an original-law estimate.
+
+TSB uses a root-preserving leaf-pruning order. The final ell seeds lie in B_(ell-1), and their exact weighted component sum is the expected number of full components meeting that suffix and the target. It is at most the sum of their actual full-domain arms. With the floor-defined k_*(t) tending to infinity and ell=min(k_*,N), the tail is at most
+\[
+ \varepsilon_t
+ =k_*(t)\theta(\lfloor t/2\rfloor)
+ \le\sqrt{\theta(\lfloor t/2\rfloor)}\longrightarrow0 .
+\]
+The zero-theta convention and integer suffix cardinality are explicit. No decay rate is assumed. An actually bounded seed set does not acquire a growing number of vertices.
+
+For real R,T with T at least R and t=floor(T) at least four, the unchanged finite-free hard-box FK root-mass law satisfies
+\[
+ Q_{R,T}\ge1-\nu^f_{R,T}(\mathrm{BAD})
+ -E_{\nu^f_{R,T}}[
+ \mathbf1_{\mathrm{GOOD}}\min\{1,h_T(K)\}]
+ -\varepsilon_t .
+\]
+The full K^+ meets the target on BAD, where q is exactly zero. All head rows retain their original later-seed holes. The first-exit cut sum bounds an arm from above, so the small omitted tail does not bound the omitted flux rows. All fixed-window limits precede original FK averaging and the final all-real limit with one fixed c.
+
+The near-boundary probability and remaining capped head mean are still unpaid. Their sum below one would be a sufficient estimate for a Q floor, not a proved necessary condition. TSB also gives nu(|K^+| at most k) at most k/chi; the easy no-head sector has no automatically positive biased mass. No original Q or Binder floor is established.
+
+The [native-domain diagnostic](../input/batch93-native-backbone-probe.md) retains a finite rho_D-to-rho_H exact density and its inspected-zero-count event, but its subsequent relaxation has no universal pointwise gain. For P46's first-hit target-ball transplant, J is empty and the actual multipoint source normalizers remain as a different residual denominator after exterior integration. The direct transfer pays no average estimate. This is unadopted research history.
+
+Peer P333's reported local IIC meeting and almost-sure eventual intersection results retain their different laws and unpaid uniform marked-source errors. Source-ledger intake does not close those errors here. Separately published own91 MCF remains the stronger radial comparison at t_R/(C_R/W_R) tending to infinity under its stated bounded-response hypotheses; the original magnetic upper margin is still absent.
+
+The fixed pure power, full-real-mesh field-law convergence and uniqueness, positive non-Gaussian amplitude and complete OS/clustering/Möbius/SCT conjunction remain open. Conditional all-Schwartz mixed-moment transfer remains paid once the required field-law limit is supplied. See the [report](batch93-report.md) and [resumption](../input/batch93-resumption.md) for exact object/source history and the next quantitative questions.
+
 ## Batch 92 status — two proved interfaces, with their original quantitative inputs open
 
 The original fixed-model target remains **OPEN**. [OCB](../work/ordered-seed-vacuum-cavity-bound.md) pays the ordered component/current interface:

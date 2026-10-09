@@ -1,5 +1,24 @@
 # Reproducible finite mathematical checks
 
+## Batch 93 verification — CCE / TSB
+
+The new manuscripts have **two complete nonauthor mathematical reviews, one per manuscript**, followed by each same reviewer's fresh four-object exact binding. CCE author global_frontier is reviewed by current_core; TSB authors root and energy_bridge are reviewed by global_frontier. CCE's source/earlier diagnostic exposure and TSB reviewer's OCB/ABP/CCE author roles are explicitly disclosed. These roles, coordinator reads, source intakes and immutable saves are not extra votes.
+
+| Subject | Actual raw | Actual canonical | Actual complete final review | Complete raw displays |
+|---|---|---|---|---:|
+| [CCE](../work/component-contact-weighted-exit.md) | e9489cd8a9ea81fc7b5c0c9186d58e02ac57a792 | 30d94285ad566974e39b24de65a5d77a79c405fa | b2fe2994d797144324ae8c3b0d54a89d9477f78c | 32 |
+| [TSB](../work/terminal-seed-block-reduction.md) | 0273f4f7317f34227eb362b402cdef089fa73604 | 4cac21dc77ab45665ce3daaae9d1d378354e9604 | 0b0583e572b0fe85f2ad062389488ba89e771354 | 16 |
+
+Both complete raw reviews conclude PASS with zero required corrections. Actual canonicals preserve every mathematical statement and display. The full reversible maps change only CCE LF3/429 and TSB LF3/256 by explicit history/navigation appends. Entire forward and inverse bodies, all display blocks, independent full backups and all UTF-8/LF/SHA256/Git identities were checked before unique creates and after whole actual fetches.
+
+CCE's complete separately actual review prefix is e294c81f53f1e777cf3ae9410d170be19b6d87d2, 48,403 B /246 LF; its final review preserves every byte and appends 5,098 B /27 LF. TSB's prefix is 173a49eb88d3dccaf7bfd5e77ca71a3ebbab7926, 29,474 B /200 LF; its final review preserves every byte and appends 4,163 B /21 LF. The source index contains the entire raw bodies, complete actual prefixes, exact maps, all review identities, root full-read receipts, and separately restored pre-freeze reviewer histories.
+
+The complete author archives retain five CCE versions and four TSB versions with full reversible maps. TSB's displayed-block counts are 17/16/16/16; historical equality of all displays is not claimed. Every pre-freeze repair remains distinct from the final zero-correction full review. A root local history-transcription correction was made before reconstruction or any external save and is preserved in the TSB archive.
+
+No numerical, symbolic, simulation, enumeration or mathematical proof-checker run supports this batch. Text/hash/map/tree/link operations verify storage and scope only. The [native-domain probe](../input/batch93-native-backbone-probe.md) is constructor-checked research history without a complete nonauthor review, not a third adopted theorem. Peer P46 and P333 reading scopes are source intake, not additional independent votes.
+
+The [artifact report](batch93-artifact-report.json), [source index](../input/batch93-source-index.json) and [research report](../output/batch93-report.md) record preparation and completed immutable work. Fresh latest-main whole-own/guide identity checks, preservation of every undeclared leaf, a nonforce expected-head update, full actual changed-path body comparisons and a later ENTRY/receipt handoff are separate publication acts. Prior publication92's first post-ref read error was recovered by read-only observations and complete body reads; no second write was used.
+
 ## Batch 92 verification boundary
 
 The [OCB review](../work/review-ordered-seed-vacuum-cavity-bound.md) covers its entire revised 321-LF raw, all 24 displayed formulas, the unequal-domain switch, cut-first backbone, actual complete-component count, fixed-window limit, root-mass denominator and all-real fixed-c condition. The first full review found one required integer-radius scope repair. The complete old raw and defect review are preserved; the author produced a separate full revised raw with an exact six-line map, then the same reviewer repeated the complete review. Current PASS has zero further required corrections.
