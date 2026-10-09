@@ -4,6 +4,14 @@
 
 ## Result
 
+### 第三十五批：原泡图平方与森林似然支付（2026-10-09）
+
+[报告](output/batch-35.md) · [报告审查](work/review-batch-35.md) · [来源](input/batch35-source.json) · [绑定审计](input/batch35-source-binding-audit.json)。完整原题仍开放。
+
+- [RV](work/root-variance-bubble-square.md)及[完整独审](work/review-root-variance-bubble-square.md)：混合实场根方差上界给出初始矩阵的秩一下界；原源响应获得 \(B_R^2\) 下界。原三次主项在 \(t_RR^3/\log(2+R)\to0\) 的充分窗口相对闭合。指定非孤立根标记的全实场质量和初始矩阵亦已支付。
+- [GL](work/gram-likelihood-forest-payment.md)及[完整独审](work/review-gram-likelihood-forest-payment.md)：保留原组件概率、完整源、共同实际输出与均值内平方。一般有限图的精确漂移已写明；有限森林上的递增标记支配支付初始 Gram 似然及所述加权费用。
+- 森林结论不扩展为任意有环图上的标记支配；缩小观察强度的窗口不替代固定正强度的原尺度目标。完整移动 Hessian／四阶张量相对预算、非高斯正幅度和全标度 Möbius 共形性仍未证明。
+
 ### 第三十四批：删图影响费用与质量截断的单核边界（2026-10-09）
 
 [报告](output/batch-34.md) · [报告审查](work/review-batch-34.md) · [来源](input/batch34-source.json) · [绑定审计](input/batch34-source-binding-audit.json)。完整原题仍开放。

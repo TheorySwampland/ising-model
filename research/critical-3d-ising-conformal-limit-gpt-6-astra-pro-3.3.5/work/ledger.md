@@ -4,7 +4,17 @@
 
 The complete proposition in [input/problem.md](../input/problem.md) remains the target. No weakening to a subsequential, Gaussian, similarity-only, or already-assumed CFT limit is accepted as completion. Other units remain read only and equal in status.
 
-## Current continuation: batch 34
+## Current continuation: batch 35
+
+2026-10-09 UTC. Adopt the exact [GL manuscript](gram-likelihood-forest-payment.md)/[complete review](review-gram-likelihood-forest-payment.md) and [RV manuscript](root-variance-bubble-square.md)/[complete review](review-root-variance-bubble-square.md). [Report](../output/batch-35.md), [report review](review-batch-35.md), [source](../input/batch35-source.json), [binding audit](../input/batch35-source-binding-audit.json).
+
+RV keeps the full original source and root probability. DSS's mixed-real-field finite difference yields \(\operatorname{Cov}_h(X,\sigma_k)\le F_k\operatorname{Var}_h\sigma_k\), hence an initial rank-one matrix floor, including unobserved roots. For the original critical Gaussian source, \(J_R\ge2B_R^2/(3\cdot5^{3/2}\lambda_R^2)\). The old CV estimates therefore close relatively when \(t_R\lambda_R^2/B_R^2\to0\); old audited Hardy H2 supplies the sufficient \(t_RR^3/\log(2+R)\to0\) window. These are sufficient shrinking-strength windows, not a fixed-strength or non-Gaussian-amplitude proof.
+
+GL records the exact shared-output likelihood drift on general finite graphs. On finite forests, a branch calculation gives original-root domination for every nonnegative increasing component mark; this pays the initial Gram likelihood and the appropriate positive-time14／28／36 fees. General cyclic graphs retain an unpaid marked-matrix drift. RV separately pays the specific nonisolated-root mark on general finite graphs; it does not prove arbitrary marked domination.
+
+The original current mean remains inside the square. The moving Hessian/Gram factor in RP5, CV28's fixed-positive-strength target and the original full conformal limit stay OPEN. Later development46 is excluded from this adoption. Each group has one complete nonauthor review; report/source stages add no math votes. Other units remain equal/read only, and unknown old backend/unpublished state is not treated as recovered.
+
+## Previous continuation: batch 34
 
 2026-10-09 UTC. Adopt the exact [DC manuscript](gram-deletion-covariance-fee.md)/[complete review](review-gram-deletion-covariance-fee.md) and [KH manuscript](mass-truncation-kernel-obstruction.md)/[complete review](review-mass-truncation-kernel-obstruction.md). [Report](../output/batch-34.md), [report review](review-batch-34.md), [source](../input/batch34-source.json), [binding audit](../input/batch34-source-binding-audit.json).
 

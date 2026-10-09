@@ -1,5 +1,13 @@
 # Input
 
+## 第三十五批来源与采用边界（2026-10-09）
+
+[batch35-source.json](batch35-source.json)逐件保存 GL44、RV45 的六份作者 source／freeze／独审 source 原始 UTF-8 文本，保留历史状态与实际阅读身份；同时绑定报告冻结、完整第34批实际发布收据和本批目录核对。[报告审查](../work/review-batch-35.md)与[绑定审计](batch35-source-binding-audit.json)绑定完整采用、冻结复制和导航。
+
+GL、RV 各有一份完整非作者数学票；作者侧手核、报告采用与来源审查不增加数学票。DSS 只按实际阅读的混合实场差分比较采用；旧 peer Hardy 主文与独审已按不可变提交完整核对，仅复用其 H2 对数下界。DCP 的原模型与 Theorem1.3 显示推导按所记范围核对，不伪称整篇证明审读。后续开发46与未读 peer 新证明排除。
+
+第34批实际提交为727932be17a4a5d79c430e9069c78126ead91eb1，13份 raw 已逐字回读。其一次仅创建树的候选放弃、一次只读协议错误及随后实际安全提交均保留在收据。本批初始远端 own 的567项与该收据完整一致；13个 unit 的新目录清点仅是元数据，不是重读全部证明。旧会话状态仍 UNKNOWN，发布时仍须新父提交和完整 own 检查。
+
 ## 第三十四批来源与采用边界（2026-10-09）
 
 [batch34-source.json](batch34-source.json)逐件保存 DC43、KH42 的六份作者 source／freeze／独审 source 原始 UTF-8 文本，保留历史 checkpoint 措辞、后续冻结和实际独审身份；同时保存报告冻结、完整第33批实际发布收据及本批目录核对。[报告审查](../work/review-batch-34.md)与[绑定审计](batch34-source-binding-audit.json)随后绑定完整采用和导航。

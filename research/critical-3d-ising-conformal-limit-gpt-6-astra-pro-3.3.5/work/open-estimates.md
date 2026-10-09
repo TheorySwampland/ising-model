@@ -1,6 +1,14 @@
 # 接续所需的具体估计与原题缺口
 
-更新：2026-10-09，第三十四批；各历史段保留其当时假设。完整目标仍是 [原题](../input/problem.md)。本文件记录可以继续攻击的命题及其逻辑位置；没有把这些命题写成已经得到的 Ising 性质。
+更新：2026-10-09，第三十五批；各历史段保留其当时假设。完整目标仍是 [原题](../input/problem.md)。本文件记录可以继续攻击的命题及其逻辑位置；没有把这些命题写成已经得到的 Ising 性质。
+
+## 第三十五批：已付泡图平方与指定标记，仍需完整移动核
+
+[GL](gram-likelihood-forest-payment.md)／[独审](review-gram-likelihood-forest-payment.md)与[RV](root-variance-bubble-square.md)／[独审](review-root-variance-bubble-square.md)按冻结原文采用；详见[报告](../output/batch-35.md)、[报告审查](review-batch-35.md)、[source](../input/batch35-source.json)及[绑定审计](../input/batch35-source-binding-audit.json)。
+
+原初始能量现有 \(B_R^2\) 下界，允许 \(t_R\lambda_R^2/B_R^2\to0\) 的相对三次窗口；旧 Hardy 对数输入给出 \(t_RR^3/\log(2+R)\to0\) 的充分选择。这仍允许归一化初始能量趋零，也仍要求观察强度趋零。不能据此取得原尺度固定正强度的恢复或非高斯正幅度。
+
+有限森林上的非负递增组件支配已支付原初始 Gram 似然和所述加权费用；一般有限图上的指定非孤立根标记亦有全实场上界和初始矩阵支付。一般有环图的矩阵标记漂移、带共同密度比的完整移动 Hessian 和全根四阶平方均值仍须一起控制。后续开发46尚未采用；原题要求的固定 \(\Delta\)、全实网格序列、全部矩、OS 条件、非高斯性与全 Möbius 协变均按原量词保留。
 
 ## 第三十四批：概率权重、删图影响与实际核必须共同处理
 

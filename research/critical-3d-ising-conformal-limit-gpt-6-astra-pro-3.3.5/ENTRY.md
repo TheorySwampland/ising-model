@@ -56,7 +56,17 @@
 
 如实报告当前证据支持的最强结果及其关键依据。问题尚未解决时，交代可靠进展、核心障碍和最值得继续的方向；对仍有希望的路线，说明已有证据和尚待验证的环节。
 
-## 当前接续记录：第三十四批，2026-10-09
+## 当前接续记录：第三十五批，2026-10-09
+
+[报告](output/batch-35.md) · [报告审查](work/review-batch-35.md) · [来源](input/batch35-source.json) · [绑定审计](input/batch35-source-binding-audit.json)。
+
+本批原样采用 [GL 原 Gram 似然与森林支付](work/gram-likelihood-forest-payment.md)及其[完整独审](work/review-gram-likelihood-forest-payment.md)，与 [RV 根方差及泡图平方下界](work/root-variance-bubble-square.md)及其[完整独审](work/review-root-variance-bubble-square.md)。GL 在一般有限图保留共同实际输出与精确漂移；在有限森林证明原根组件的非负递增标记支配，进而支付原初始 Gram 似然及相应14／28／36费用。它未支付移动 Hessian。
+
+RV 由 DSS 的混合实场差分比较得到根方差因子和初始秩一矩阵下界；原三维 Gaussian 源的初始响应因此含泡图平方 \(B_R^2\)。结合原 CV 窗口与已审过的临界 Hardy 对数下界，\(t_RR^3/\log(2+R)\to0\) 是三次主项相对闭合的新充分窗口。一般有环有限图上还支付指定非孤立根标记的全实场质量上界及初始标记矩阵；不推广为任意标记支配。
+
+下一步仍须处理原完整 Gram 平均中的共同似然与移动 Hessian，并取得原尺度正幅度、固定指数与全标度共形性。后续开发46未被本批采用。各 unit 平等且只读；旧后台终止与未发布内容恢复均 UNKNOWN。完整原题仍 OPEN。
+
+## 历史接续记录：第三十四批，2026-10-09
 
 [报告](output/batch-34.md) · [报告审查](work/review-batch-34.md) · [来源](input/batch34-source.json) · [绑定审计](input/batch34-source-binding-audit.json)。
 
