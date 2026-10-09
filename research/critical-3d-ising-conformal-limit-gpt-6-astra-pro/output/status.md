@@ -128,25 +128,25 @@ Current obligations, source qualifications, claim dependencies and route decisio
 
 Original full-Gaussian four-mark NS reference, ordinary deletion loss l<=delta, actual query-deleted graph and pre-separation observation. Source-free query component or actual one-vertex source-free query side with both targets there. Probability/actual-detour cutoffs and arbitrary initial sectors; fixed real critical R before deterministic cutoff choices. No H premise for the payment; exact IP-H only for the necessary complementary logarithmic cost.
 
-[Proof](../work/ns-vacuum-side-query-information.md) | [Source record](../input/sources/ns-vacuum-side-query-information.json). written derivation prepared for publication; complete independent nonauthor review of exact frozen bytes. No mathematical program or original O1-O5 closure.
+[Proof](../work/ns-vacuum-side-query-information.md) | [Source record](../input/sources/ns-vacuum-side-query-information.json). published written derivation; complete independent nonauthor review of exact frozen bytes. No mathematical program or original O1-O5 closure.
 
 ### Second-color Hellinger chain and matched-source information payment
 
 Same original four-mark NS reference. Actual second-current boundary changes from empty to x triangle y, with unchanged original nominal charges, query rule and early stop. Proper same-mark probability and full square-root-likelihood Hellinger budget need no H premise. First-color information payment requires matched component or matched projected query-side sources, a late L2 cutoff and actual detour cutoff. Exact IP-H only for the stated complementary lower bound.
 
-[Proof](../work/ns-second-color-hellinger-budget.md) | [Source record](../input/sources/ns-second-color-hellinger-budget.json). written derivation prepared for publication; complete independent nonauthor review of exact frozen bytes. No mathematical program or original O1-O5 closure.
+[Proof](../work/ns-second-color-hellinger-budget.md) | [Source record](../input/sources/ns-second-color-hellinger-budget.json). published written derivation; complete independent nonauthor review of exact frozen bytes. No mathematical program or original O1-O5 closure.
 
 ### Original plane-count local source-move and critical integrability audit
 
 Original HE bulk and plane sources, unchanged unconditioned plane count q, unrenormalized dense positive-contact submeasure and full within-bin/overflow KL. Local source moves compare only the same complete-support family containing both neighboring candidate roots and the other endpoint. The critical product/remainder split is finite-cutoff or paired-limit only. No original fine-count entropy rate is proved.
 
-[Proof](../work/plane-count-source-move-audit.md) | [Source record](../input/sources/plane-count-source-move-audit.json). written derivation prepared for publication; complete independent nonauthor review of exact frozen bytes. No mathematical program or original O1-O5 closure.
+[Proof](../work/plane-count-source-move-audit.md) | [Source record](../input/sources/plane-count-source-move-audit.json). published written derivation; complete independent nonauthor review of exact frozen bytes. No mathematical program or original O1-O5 closure.
 
 ### Count-filtered half-record reflection gluing audit
 
 Original fixed-coupling critical cubic current law with reflected bulk profiles, fixed plane L, original dense/count filters and fixed-R positive finite cylinders. The counterexample tests the compatible half-current-record gluing kernel only. It does not test the fully endpoint-aggregated kernel or refute the original macroscopic fine-count entropy target.
 
-[Proof](../work/plane-count-reflection-gluing-audit.md) | [Source record](../input/sources/plane-count-reflection-gluing-audit.json). written derivation prepared for publication; complete independent nonauthor review of exact frozen bytes. No mathematical program or original O1-O5 closure.
+[Proof](../work/plane-count-reflection-gluing-audit.md) | [Source record](../input/sources/plane-count-reflection-gluing-audit.json). published written derivation; complete independent nonauthor review of exact frozen bytes. No mathematical program or original O1-O5 closure.
 
 ### Original NS predictable prefix information
 
