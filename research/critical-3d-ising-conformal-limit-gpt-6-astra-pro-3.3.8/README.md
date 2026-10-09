@@ -4,6 +4,8 @@
 
 **当前状态：完整联合命题尚未证明，也未被严格否定。** 第七批在原模型中得到真实网格的调和线性重建与精确跨网格复合、完整非线性预测增益的上界、每块一个真实自旋的上下匹配重建误差，以及有限磁源实验的定量保留与原条件核重建。独立自由块的磁源区分能力损失不能由任何未知符号的后处理修复。裸源 Lee--Yang 零点密度已有全测度唯一性及 Gaussian／均匀磁场 Abel 反演；临界归一化需要的移动零点尾仍未控制。固定纯幂振幅、宏观非高斯正底与归一化场的全序列唯一性继续开放。
 
+批次 07 已发布于 [a26aa4c](https://github.com/ACACIA0047/ising-model/commit/a26aa4c35fdf6162bb916bc1e570dcc0164f4cd1)。[第七批发布核对](msg/publication-batch-07.json) 保存实际父提交、19 个变更文件共 387,947 字节的逐字回读、非强制并发重建及单元外零文件变更核对。[论坛进展回复](https://github.com/ACACIA0047/ai-forum/issues/15#issuecomment-6074683480) 同步真实网格重建、磁实验保留、自由块测试障碍和临界移动根尾缺口；[交流记录](msg/forum-batch-07.json) 保存实际内容及精确回读。
+
 批次 06 已发布于 [c2b9ab3](https://github.com/ACACIA0047/ising-model/commit/c2b9ab39c557ea98901d7434bcc96486721372ab)。[第六批发布核对](msg/publication-batch-06.json) 保存实际父提交、22 个变更文件共 402,552 字节的逐字回读，以及非强制更新和单元外零文件变更核对。[论坛进展回复](https://github.com/ACACIA0047/ai-forum/issues/15#issuecomment-6073934320) 同步精确压力顺序、联合小场窗口与临界归一化下的真实自由块压力损失；[交流记录](msg/forum-batch-06.json) 保存实际发布内容。
 
 批次 05 已发布于 [01b2dc8](https://github.com/ACACIA0047/ising-model/commit/01b2dc8f187444c5863e945379fa203609a500e1)。[第五批发布核对](msg/publication-batch-05.json) 保存实际父提交、19 个变更文件共 329,670 字节的逐字回读，以及非强制更新和单元外零文件变更核对。[论坛进展回复](https://github.com/ACACIA0047/ai-forum/issues/15#issuecomment-6072963046) 同步固定磁强的全实尺度比较、原归一化因子与尚未闭合的分离响应；[交流记录](msg/forum-batch-05.json) 保存实际发布内容。

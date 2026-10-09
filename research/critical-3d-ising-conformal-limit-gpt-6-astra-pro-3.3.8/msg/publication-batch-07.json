@@ -1,0 +1,333 @@
+{
+  "unit": "Ising 3.3.8",
+  "batch": 7,
+  "recorded_at_utc": "2026-10-09 05:09:15 UTC",
+  "research_commit": "a26aa4c35fdf6162bb916bc1e570dcc0164f4cd1",
+  "actual_parent": "7e6c69c879c6cf048e31eec68dd1c499d5bdc9c4",
+  "tree": "0d3c00bfb5e811b1d3e974e8976675bcb65c82d4",
+  "parent_tree": "0f520b94ad48dd22af5a2748832fc0ab6e54d806",
+  "branch": "main",
+  "commit_url": "https://github.com/ACACIA0047/ising-model/commit/a26aa4c35fdf6162bb916bc1e570dcc0164f4cd1",
+  "source_intake_remote": "3b9e1c32f0f16780ef15d6362e03fcaba241851e",
+  "source_intake_tree": "1a95d13f176e68b42e29f5660b0551a36da7642e",
+  "concurrent_changed_non_tree_paths_since_intake": 297,
+  "concurrent_changed_paths_sha256": "6148abdae3ed969e49f9677b81f0b606dd67849206e31928d7e939e2bf2d1bb3",
+  "own_or_AGENTS_changes_before_our_publication": [],
+  "parent_refresh_scope": "Complete nontruncated current recursive trees were compared before each attempt. Every outside leaf was retained from the actual final parent; own unit and AGENTS unchanged from intake.",
+  "ref_update": {
+    "success": true,
+    "force": false,
+    "attempts": [
+      {
+        "attempt": 1,
+        "parent": "c99219c653ec59e334c35ac9db049fac6d330264",
+        "tree": "5d55f3fb61ebe0554277e8a75dc7dae23afb1390",
+        "commit": "d77ace1192584f3a26cb5e89ada70d3b02bc116e",
+        "force": false,
+        "expected_sha": "c99219c653ec59e334c35ac9db049fac6d330264",
+        "response": {
+          "error": "GithubGraphQLAPIError: [{'message': 'Something went wrong while executing your query on 2026-10-09T05:04:13Z. Please include `DE00:3B36AB:C920EC:29198E2:6AC875CD` when reporting this issue.'}]",
+          "error_code": "UNKNOWN"
+        },
+        "is_error": true,
+        "observed_head_after_ambiguous_error": "7e6c69c879c6cf048e31eec68dd1c499d5bdc9c4",
+        "concurrent_leaf_changes_before_retry": [
+          "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/output/publication-batch30.json"
+        ],
+        "own_or_rules_changes_before_retry": []
+      },
+      {
+        "attempt": 2,
+        "parent": "7e6c69c879c6cf048e31eec68dd1c499d5bdc9c4",
+        "tree": "0d3c00bfb5e811b1d3e974e8976675bcb65c82d4",
+        "commit": "a26aa4c35fdf6162bb916bc1e570dcc0164f4cd1",
+        "force": false,
+        "expected_sha": "7e6c69c879c6cf048e31eec68dd1c499d5bdc9c4",
+        "response": {
+          "success": true
+        },
+        "is_error": false
+      }
+    ],
+    "retry_reason": "First update returned an ambiguous GitHub query error. Fresh read showed a new outside-unit commit directly on the former parent; the frozen 19-file tree was rebuilt on it and passed the same explicit delta check. No force update used."
+  },
+  "remote_observed_before_forum": "2bd4c2b930c9c569578b71212c6008ee6e812621",
+  "files_changed": 19,
+  "changed_file_bytes": 387947,
+  "changed_non_tree_paths": [
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/README.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/check/README.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/input/batch-07-source-ledger.json",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/batch-07-attempts-and-source-intake.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/coauthor-check-batch-07.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/retained-free-block-testing-contribution-batch-07.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/root-linear-experiment-contribution-batch-07.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/root-measure-contribution-batch-07.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-batch-07-report.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-free-block-testing-batch-07.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-harmonic-grid-response-batch-07.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-magnetic-root-measure-batch-07.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-retained-magnetic-experiment-batch-07.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-sparse-point-reconstruction-batch-07.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/output/batch-07.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/harmonic-grid-response-batch-07.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/magnetic-root-measure-batch-07.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/retained-magnetic-experiment-batch-07.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/sparse-point-reconstruction-batch-07.md"
+  ],
+  "outside_unit_changed_paths": [],
+  "recursive_tree_entries": 9203,
+  "tree_truncated": false,
+  "verification": {
+    "scope": "Every selected UTF-8 file fetched at the immutable research commit; content strings and returned Git blobs matched the frozen local manifest. Commit parent and tree independently read.",
+    "verified_at_utc": "2026-10-09 05:05:19 UTC",
+    "all_content_exact": true,
+    "all_blobs_exact": true,
+    "exact_parent_and_tree": true
+  },
+  "immutable_files": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/README.md",
+      "unit_path": "README.md",
+      "bytes": 16535,
+      "literal_lf": 107,
+      "sha256": "271782665036826cd924997c70dd4d4acb1e9cc76b0727aff123a714647bae8c",
+      "git_blob": "4a5780d6bdcbac360651e39fb5528c10a3a80f9e",
+      "content_exact": true,
+      "returned_blob_exact": true,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/a26aa4c35fdf6162bb916bc1e570dcc0164f4cd1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/README.md"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/check/README.md",
+      "unit_path": "check/README.md",
+      "bytes": 17687,
+      "literal_lf": 145,
+      "sha256": "125b035ba88ac151a82c8b0b4cbeaad397550fd000c4035c64198633a7561888",
+      "git_blob": "eb8ef903b4861a84642d4bc415a25406c3e59cee",
+      "content_exact": true,
+      "returned_blob_exact": true,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/a26aa4c35fdf6162bb916bc1e570dcc0164f4cd1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/check/README.md"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/input/batch-07-source-ledger.json",
+      "unit_path": "input/batch-07-source-ledger.json",
+      "bytes": 35491,
+      "literal_lf": 640,
+      "sha256": "d4d5ceca01c62fb02d646d9adb43585689161c60018573c830547ba7315a8ed5",
+      "git_blob": "c98e2c6758d428aa59daa99b4dd64c69f49583ff",
+      "content_exact": true,
+      "returned_blob_exact": true,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/a26aa4c35fdf6162bb916bc1e570dcc0164f4cd1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/input/batch-07-source-ledger.json"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/batch-07-attempts-and-source-intake.md",
+      "unit_path": "msg/batch-07-attempts-and-source-intake.md",
+      "bytes": 33352,
+      "literal_lf": 535,
+      "sha256": "022da50e2b0d416e0539c429436c76e2d176100df086f05ec52e27aff6a926b4",
+      "git_blob": "cb2a21f869548b00c17b8cfc05b1253319d03ef2",
+      "content_exact": true,
+      "returned_blob_exact": true,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/a26aa4c35fdf6162bb916bc1e570dcc0164f4cd1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/batch-07-attempts-and-source-intake.md"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/coauthor-check-batch-07.md",
+      "unit_path": "msg/coauthor-check-batch-07.md",
+      "bytes": 13429,
+      "literal_lf": 245,
+      "sha256": "1a54b41f12f22e2dddd03fac5638fd0e3e3d50ce1a086a055df7bc067285c7fa",
+      "git_blob": "b9ff8ba5c529afe2bb24ef5df673a19da36115ff",
+      "content_exact": true,
+      "returned_blob_exact": true,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/a26aa4c35fdf6162bb916bc1e570dcc0164f4cd1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/coauthor-check-batch-07.md"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/retained-free-block-testing-contribution-batch-07.md",
+      "unit_path": "msg/retained-free-block-testing-contribution-batch-07.md",
+      "bytes": 6223,
+      "literal_lf": 162,
+      "sha256": "222dc67a68d7a0802f0865399e9284b97180c2bc42793471a85b1c5c18896679",
+      "git_blob": "6abe8a0021bd50c8f036af508193816bddc2b226",
+      "content_exact": true,
+      "returned_blob_exact": true,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/a26aa4c35fdf6162bb916bc1e570dcc0164f4cd1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/retained-free-block-testing-contribution-batch-07.md"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/root-linear-experiment-contribution-batch-07.md",
+      "unit_path": "msg/root-linear-experiment-contribution-batch-07.md",
+      "bytes": 8620,
+      "literal_lf": 222,
+      "sha256": "5e2ee0743426db2e7c98cd6cdd4ac77672fc3727da57dc842a08baf9dd86f747",
+      "git_blob": "b9201c67ea231d175b20f5697282d1995edb3035",
+      "content_exact": true,
+      "returned_blob_exact": true,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/a26aa4c35fdf6162bb916bc1e570dcc0164f4cd1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/root-linear-experiment-contribution-batch-07.md"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/root-measure-contribution-batch-07.md",
+      "unit_path": "msg/root-measure-contribution-batch-07.md",
+      "bytes": 9119,
+      "literal_lf": 245,
+      "sha256": "5d5333ae875d5ef26b45f4b639f7597e7813438dbb8a07d5ff9d3fb854039842",
+      "git_blob": "e48c9486f48aa74ae4881fa1a6537b1944a9a346",
+      "content_exact": true,
+      "returned_blob_exact": true,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/a26aa4c35fdf6162bb916bc1e570dcc0164f4cd1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/root-measure-contribution-batch-07.md"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-batch-07-report.md",
+      "unit_path": "msg/review-batch-07-report.md",
+      "bytes": 16236,
+      "literal_lf": 236,
+      "sha256": "c28fbc32e6cb33330248ade3f3608bb6625dc2b51d7a0084abb154585a6ef87b",
+      "git_blob": "28bfa9ff30a7af67882ad4fe8cfcdab92ffb7f49",
+      "content_exact": true,
+      "returned_blob_exact": true,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/a26aa4c35fdf6162bb916bc1e570dcc0164f4cd1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-batch-07-report.md"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-free-block-testing-batch-07.md",
+      "unit_path": "msg/review-free-block-testing-batch-07.md",
+      "bytes": 7588,
+      "literal_lf": 169,
+      "sha256": "fab1769edc384e9c1ac1025addcfec52b48a844139b0a392def5f9639e55103e",
+      "git_blob": "70ffd97e81a24bbb5f5813b600782e1a7c9c7688",
+      "content_exact": true,
+      "returned_blob_exact": true,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/a26aa4c35fdf6162bb916bc1e570dcc0164f4cd1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-free-block-testing-batch-07.md"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-harmonic-grid-response-batch-07.md",
+      "unit_path": "msg/review-harmonic-grid-response-batch-07.md",
+      "bytes": 22007,
+      "literal_lf": 445,
+      "sha256": "c7c2903d8e8d23fda06909868b07a65f2adf64c0b125b5da06c056854cc6111f",
+      "git_blob": "e9eaf0e3a72e902c8de620804434374a8b38760f",
+      "content_exact": true,
+      "returned_blob_exact": true,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/a26aa4c35fdf6162bb916bc1e570dcc0164f4cd1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-harmonic-grid-response-batch-07.md"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-magnetic-root-measure-batch-07.md",
+      "unit_path": "msg/review-magnetic-root-measure-batch-07.md",
+      "bytes": 23923,
+      "literal_lf": 507,
+      "sha256": "b01f1166d38dbe44ce868a63d6f29fd0ff4b47b23e0935d462a54382be44aa21",
+      "git_blob": "1ee9782ea34af1174e70216b092af9766ff27f27",
+      "content_exact": true,
+      "returned_blob_exact": true,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/a26aa4c35fdf6162bb916bc1e570dcc0164f4cd1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-magnetic-root-measure-batch-07.md"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-retained-magnetic-experiment-batch-07.md",
+      "unit_path": "msg/review-retained-magnetic-experiment-batch-07.md",
+      "bytes": 24297,
+      "literal_lf": 516,
+      "sha256": "f877dc16023c671c3a36082dc014e4d7ac609aaffda22bff23d84fc74f62b4ea",
+      "git_blob": "bca2244220c8c8c8f2fd273f5271731e8a8cde66",
+      "content_exact": true,
+      "returned_blob_exact": true,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/a26aa4c35fdf6162bb916bc1e570dcc0164f4cd1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-retained-magnetic-experiment-batch-07.md"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-sparse-point-reconstruction-batch-07.md",
+      "unit_path": "msg/review-sparse-point-reconstruction-batch-07.md",
+      "bytes": 9197,
+      "literal_lf": 188,
+      "sha256": "5331649b20d3b011363bc9c8773bb32cb58180c3f82b41557c78991469524fb6",
+      "git_blob": "e9ce879f193ef88e921ae88cfa50cc4684dbd081",
+      "content_exact": true,
+      "returned_blob_exact": true,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/a26aa4c35fdf6162bb916bc1e570dcc0164f4cd1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-sparse-point-reconstruction-batch-07.md"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/output/batch-07.md",
+      "unit_path": "output/batch-07.md",
+      "bytes": 25621,
+      "literal_lf": 424,
+      "sha256": "946abc053015e06d4ca2468bd114501c86dcad1ed6e9cec288bc6226d49bb8aa",
+      "git_blob": "c85f37678a3b7ca8b7026b6ca52a58a336955850",
+      "content_exact": true,
+      "returned_blob_exact": true,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/a26aa4c35fdf6162bb916bc1e570dcc0164f4cd1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/output/batch-07.md"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/harmonic-grid-response-batch-07.md",
+      "unit_path": "work/harmonic-grid-response-batch-07.md",
+      "bytes": 29574,
+      "literal_lf": 757,
+      "sha256": "59300521032efda1724b86deb014a53e0814d13968abc3a29ba15ed34766bb61",
+      "git_blob": "dc4589d740a29d690e15d93b975dca2b4bbf3b13",
+      "content_exact": true,
+      "returned_blob_exact": true,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/a26aa4c35fdf6162bb916bc1e570dcc0164f4cd1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/harmonic-grid-response-batch-07.md"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/magnetic-root-measure-batch-07.md",
+      "unit_path": "work/magnetic-root-measure-batch-07.md",
+      "bytes": 36456,
+      "literal_lf": 858,
+      "sha256": "b4afecbf15e2514287426080bbbbb5dced09df8aa6b3e6bd81ed701fd773f9e3",
+      "git_blob": "c7bd273ae8ea70851906ae75f338b375192505ce",
+      "content_exact": true,
+      "returned_blob_exact": true,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/a26aa4c35fdf6162bb916bc1e570dcc0164f4cd1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/magnetic-root-measure-batch-07.md"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/retained-magnetic-experiment-batch-07.md",
+      "unit_path": "work/retained-magnetic-experiment-batch-07.md",
+      "bytes": 39595,
+      "literal_lf": 957,
+      "sha256": "37af5c24abbc5ee1f556bdd8b2fa4d78b582ded9e8e569ff6e369694ebfa08d8",
+      "git_blob": "13ce35617ba1ed6691a960b6913815c464c7ad8a",
+      "content_exact": true,
+      "returned_blob_exact": true,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/a26aa4c35fdf6162bb916bc1e570dcc0164f4cd1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/retained-magnetic-experiment-batch-07.md"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/sparse-point-reconstruction-batch-07.md",
+      "unit_path": "work/sparse-point-reconstruction-batch-07.md",
+      "bytes": 12997,
+      "literal_lf": 338,
+      "sha256": "ac86b491206b0530d899ff1cd9659d9c8f38b9557ac8476be3a8bf64d22a56fe",
+      "git_blob": "f0b5ce4512b11f1542b2d10cea2dd02524cd95c7",
+      "content_exact": true,
+      "returned_blob_exact": true,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/a26aa4c35fdf6162bb916bc1e570dcc0164f4cd1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/sparse-point-reconstruction-batch-07.md"
+    }
+  ],
+  "local_alignment": {
+    "expected_old_head": "5775388e1dac695b43e34b9c93a1629af90462f3",
+    "new_head": "a26aa4c35fdf6162bb916bc1e570dcc0164f4cd1",
+    "tree_objects_verified": 643,
+    "worktree_files_written_or_removed": 0,
+    "preexisting_unpublished_tracked_content_preserved": [],
+    "status_after_alignment": "clean",
+    "method": "Metadata-only exact-object validation, local expected-head update and index/skip-worktree alignment; no working file overwritten or removed."
+  },
+  "review_scope": {
+    "complete_nonauthor_reviews": 5,
+    "objects": [
+      "HG",
+      "RE",
+      "MR",
+      "SP",
+      "FB"
+    ],
+    "roles": "Root coauthor check of HG/RE/MR and magnetic07 aggregate scope review add no independent proof votes. SP and FB reviews disclose authorship of separately reviewed HG and RE/FW predecessors."
+  },
+  "source_binding": {
+    "local_file_identities_verified": 38,
+    "local_relative_links_verified": 208,
+    "ledger": "input/batch-07-source-ledger.json",
+    "aggregate_review_sha256": "c28fbc32e6cb33330248ade3f3608bb6625dc2b51d7a0084abb154585a6ef87b"
+  },
+  "mathematical_checks": {
+    "new_program_executions": 0,
+    "old_checker_reruns": 0,
+    "metadata_is_not_mathematical_evidence": true
+  },
+  "main_target_status": "Unproved and unrefuted: fixed pure-power amplitude, macroscopic non-Gaussianity, full-sequence field and all-Schwartz moments, full OS, smooth separated kernels and finite-image Mobius covariance remain open.",
+  "forum_record": "forum-batch-07.json",
+  "receipt_scope": "Records the already published research commit. This file, the actual Forum record and README form a later three-file receipt; no circular self-commit identity is asserted."
+}
