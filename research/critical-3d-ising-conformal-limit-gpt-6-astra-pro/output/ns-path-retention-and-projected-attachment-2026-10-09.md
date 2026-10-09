@@ -373,3 +373,101 @@ P54 最终 v3（276 LF，含来源账）已完成**一个完整非作者新审�
 P53/P54 所得是选定尺度上的初始信息比较和标量转移界。接下来的工作继续针对原始 \(P/\mathsf H\) 的物理 attachment 与 retained-response 费用，尤其查询索引已大、Gaussian 加权时钟仍小的中段；进一步初始矩、标量构造或另选尺度集不能代替这个付款。P55、P56 在本节仍未提前采用。
 
 P53 的实际提交 [ab0810cb](https://github.com/ACACIA0047/ising-model/commit/ab0810cb7fc809063e09eac4687c1f383a82cbab) 已于15:38:16 UTC完成两文件全文和完整父子树核验，472项并发 peer 叶改动全部保留；其真实回执现在已纳入 JSON。本批仍仅使用原有两件 output，正式索引整合等待实际文件维护门恢复。**O1–O5 全部保持 OPEN。**
+
+## 10. P55：实际完整 current 上的有限查询付款
+
+P55 的作者正文423 LF和来源账837 LF，已完成**一次针对两件完整目标的独立新审，42个分析组全部 PASS**，没有本范围内必需的数学修订。Root 全文读完作者两件、353 LF审稿、874 LF审阅账和278 LF最终身份记录，于2026-10-09 16:04:16 UTC接受以下限定结论。配套 JSON 的本节记录保存这五件完整冻结原文；历史“当时待审/未传输”措辞没有回写。
+
+### 10.1 同一个实际完成样本给出的有限段界
+
+保留原始 critical free Ising law、四个有序完整 Gaussian 标记、CR停止规则和实际末次许可答案。写
+\[
+ b_R(L)=\min\{1,16(2L+3)^3\delta_R\},\qquad
+ J_{0,R}\le3,\quad \ell_R\le\delta_R,\quad t=\tanh\beta_c.
+\]
+对同一固定尺度的任意有限 \(\Lambda>1\)、整数 \(L\ge0\)、确定整数 \(J\ge0\)，
+\[
+ \begin{aligned}
+ \mathcal C_{\rm attach}^{<J},\ \mathcal R^{\omega,<J}
+ &\le\min\{J_{0,R},J\Lambda b_R(L)\},\\
+ \mathcal K_{\rm conn}^{<J}
+ &\le\min\{J_{0,R},J\Lambda b_R(L)+t^{-2}\ell_R\}.
+ \end{aligned}
+\]
+这里是三个已经定义的物理费用；\(\mathcal K_{\rm conn}=\mathsf H_R(cf)\) 中的 \(cf\) 仍是两个条件概率的乘积，不能解释为同一 pair 同时连接和不连接。
+
+关键是先在完整原始 current 上使用
+\[
+ h_\lambda=L_kq_{\rm op}(1-r),\qquad
+ \rho=\frac{(1-r)\omega}{\varpi},\qquad
+ h_\lambda\frac{\omega}{\varpi}=L_kq_{\rm op}\rho,\quad0\le\rho\le1,
+\]
+并保留零分支约定。然后才把各合法前缀及实际 heavy 答案还原到同一个完整样本。条件完成核始终是
+\[
+ \Pi_\lambda^{\rm orig}
+ =\sum_{\epsilon=0}^1p_\epsilon^{(2)}
+ Q_{\lambda,\eta,\epsilon}\otimes
+ P_D^A\otimes P_D^{S_2\triangle\epsilon\partial e}.
+\]
+\(Q_{\lambda,\eta,\epsilon}\) 保留全部已查询边的真实奇偶条件整数幅度，包括正的偶数计数；后续记录由这些同一 current 产生。辅助的 \(P_D^C\) 只用于测试，并未取代真正第二色。
+
+每次被测试的第一色路径都已把一个原始 rooted source 接到目标球，故其条件命中核满足
+\[
+ 0\le \mathfrak t_\lambda(n_1)
+ \le1_{\{\operatorname{dist}_\infty(\{x,y\},K)\le L\}} .
+\]
+在完整样本上，\(k<J\) 最多只有 \(J\) 项，且许可查询前 \(L_k\le\Lambda\)。这给出 \(J\Lambda b_R(L)\)。没有把实际损失 \(h_k\) 在未来事件中替换为其可预测补偿量，也没有要求平均查询寿命有限。
+
+连接项另用一次普通损失：保留全部源因子后，
+\[
+ M^0\le g_D(A)^2\,{\rm CEX},\qquad
+ g_D(A)\le s/t,\qquad
+ \mathcal W_\lambda M^0\le t^{-2}\,d{\rm Loss}_\lambda .
+\]
+由 \((c-\omega)_+\le z\) 才得到上面的 \(t^{-2}\ell_R\) 修正。两个彼此独立的上界合成 minimum；并未断言“attachment 加修正”本身小于 \(J_{0,R}\)。
+
+### 10.2 一个明确增长的查询段与既有时钟尾
+
+保持旧的 \(L_\delta=O(\log(1/\delta_R))\)、\(\Lambda_R=\delta_R^{-\theta}\)，其中原参数满足 \(0<\theta<1\)。对任意固定
+\[
+ 0<a<1-\theta,\qquad J_R=\lfloor\delta_R^{-a}\rfloor,
+\]
+上述早段误差为
+\[
+ O\!\left(\delta_R^{1-\theta-a}\log^3(1/\delta_R)\right),
+\]
+连接项再加 \(t^{-2}\delta_R\)。它们沿一条**实际指定**的正缺陷趋零族趋零；本批没有构造这样的族，也没有给旧 SSW 的定性窗口补上一个未证明的速度。
+
+3.3.4 的既有 LC14 在同一个实验上给出晚时钟界。其尺度和时钟准确为
+\[
+ \lambda_R=\sum_z w_R(z)G(0,z),\qquad
+ \mathcal A_k=\sum_{j<k,\ j<T}w_R(z_j).
+\]
+对三个费用，\(\mathcal A_k>B\lambda_R\) 的部分各不超过
+\[
+ \min\{c_R,2160/B^2\}.
+\]
+这里分别应用于有界原始 score \(m\omega f\)、\(mcf\)、\(m e^\omega\)。最后一个是物理正部密度在实际第一色上的精确条件平均，满足 \(0\le e^\omega\le1\)；并非把可能无界的物理密度直接塞入 LC。
+
+所以三个费用均可分成已付的 \(k<J_R\)、已付的大时钟尾，以及仍未付的
+\[
+ \boxed{\quad k\ge J_R,\qquad \mathcal A_k\le B\lambda_R.\quad}
+\]
+等号留在中段。中段继续带完整 \(\mathcal W_\lambda\mathsf P\)、\(s_2/s'\)、\(\rho c\mathfrak t_\lambda\)、真实第二源和删边图。它等于有界损失平均而有限，并不因此趋零；时钟上界也不自动给出所需的查询次数上界。
+
+### 10.3 来源核对与接下来的实际问题
+
+PAK 已有 allocation fraction 和无限累计未付的说明；SAG 已有带源归一化的普通损失修正；PRJ 已有相同物理第一色投影；GN/CGN 已有真实目标邻域和 Gaussian 校准；LC 已有时钟尾机制。P55 的新增范围是把这些系数还原到实际完整样本后所得的确定有限查询付款及其明确增长窗口。旧审阅票均未计入这一次新审。
+
+本批也完成了对并发成果的有界只读核对。Root 亲自全文读了以下四件，共675 LF，逐件绑定1fb99908的不可变版本：
+
+- [3.3.3 SRP-v2：同一选择集的保留前缀](https://github.com/ACACIA0047/ising-model/blob/1fb99908b04c69c68ff083776abdfa4c26db736d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/selected-scale-high-correlation-and-retained-prefixes.md)及其[完整审稿](https://github.com/ACACIA0047/ising-model/blob/1fb99908b04c69c68ff083776abdfa4c26db736d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-selected-scale-high-correlation-and-retained-prefixes.md)。
+- [3.3.4 加权首次命中与窗口覆盖](https://github.com/ACACIA0047/ising-model/blob/1fb99908b04c69c68ff083776abdfa4c26db736d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/weighted-first-hit-and-window-coverage.md)及其[完整审稿](https://github.com/ACACIA0047/ising-model/blob/1fb99908b04c69c68ff083776abdfa4c26db736d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-weighted-first-hit-and-window-coverage.md)。
+
+SRP 已在同一 SD 选择集和同一 SIE 有界初始事件上支付 SNC 留下的 mark-mask 费用，并给出保留响应、辅助最小命中及既有时钟/空间定位。此前 BRM381 候选中的主要保留窗口推论由此已有来源，本 unit 不再把它冻结、送审或提交为新的 P56 定理。SRP 明确保留额外 Far 条件的费用，也没有把辅助 \(I_\chi/LH\) 的正质量识别为这里的物理 attachment 或 native 正下界。
+
+3.3.4 的加权首次命中式保留 \(\theta_k=L_k/\mathcal R_{k\wedge\nu}\)，其关键首次命中输入 HC7 仍未证明。已付源平方项不能直接消去低源相关部分；固定 H 族上的数值障碍只排除一种粗上界证书。其 APC 覆盖结论同样只限已有确定分离窗口，不是否定原始付款问题。
+
+接下来的研究继续控制上框中的实际费用，检验保持原始完成测度的逐查询耦合和 remaining-current 几何。新探索尚未形成被采用的定理。原始 NS stopped capture/source-response 仍为唯一主路，固定 \(L\)、不变参照的原平面 fine-count KL 仍为唯一不同 challenger；**O1–O5 全部保持 OPEN。**
+
+P54 的实际提交 [77453009](https://github.com/ACACIA0047/ising-model/commit/774530093802677e08d492c5ec25f0545c382bdd) 已于15:48:44 UTC核准两文件全文及完整父子树；166项并发 peer 叶变化全部保留。该实际回执现已纳入 JSON。本批继续只更新原有两件 output；执行环境仍离线，实际文件维护门尚未运行，正式文件集/计划索引整合保持待办。P52 未交付的作者目标与旧审查也仍未被采用。
