@@ -1,0 +1,11 @@
+# UG reviewer execution and preservation ledger
+
+Reviewer /root/new_unit_intake; 2026-10-09 UTC. UG authors are root and foundation_audit. The reviewer authored CP and own HC and previously independently reviewed DH and KR; these roles produce no new ancestor votes. Before freeze only a topic-level direction was received; no UG candidate was opened and no proof step was supplied. The preceding source-preparation freeze is retained literally.
+
+All 28 author-bound objects were verified before complete review, and all 29 packet files were copied byte-identically. The 242-LF main, complete request and source/author ledgers were read after freeze; the main was later reread completely. Actual source ranges and the overlap-adjusted 1536 fresh / 1884 retained-only LF are in read-scope.json. Full main scope counts once, separately.
+
+All equations UG1–22, the nine requested risk groups and every scope paragraph were reconstructed analytically. Verdict PASS; mandatory corrections 0. No repairs or new proof inputs were sent to the authors. Mathematical programs, symbolic computations, scans, enumerations, simulations and mathematical replays: 0. No received helper was executed. There was no fresh remote acquisition, external-primary audit, repository edit or remote write.
+
+Metadata-only Python ran through uv run --no-project python to copy and hash exact bytes and write JSON identity/scope/freeze records. The first apply_patch for the review text was rejected because a display line lacked an addition prefix; no file was created by that failed operation. The corrected patch wrote the review. A metadata scope-building attempt then stopped on a count assertion because the full-file LF key shadowed the intended range count, before writing any new metadata file; using a distinct range_LF key corrected it. These document/metadata operations are not mathematical programs or source changes.
+
+Before final freeze all 28 author objects and its freeze were matched again, and the preceding preparation freeze plus 11 bound objects were reverified. The packet is self-contained for source copies and reviewer records. Historical absolute paths describe original scratch provenance, not a requirement to run a helper after migration. The author helper is an archival object only.

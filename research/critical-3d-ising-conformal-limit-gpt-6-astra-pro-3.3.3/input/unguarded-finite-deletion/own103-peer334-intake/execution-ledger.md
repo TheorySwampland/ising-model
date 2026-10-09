@@ -1,0 +1,11 @@
+# Fixed-ref read-only intake execution
+
+Agent /root/new_unit_intake, 2026-10-09 UTC, Ising 3.3.3. The UG nonauthor review was fully completed and frozen first at SHA256 5cd3521c5b57151543e1c62134ecf6ca76c3d7ea9d72d7ebd53be114e9c6d75f. This intake is a later separate source packet, not a UG premise or another review vote. DG was neither read nor used.
+
+One fresh GitHub immutable commit GET confirmed a2987e7758971981e5e54d410fc81885e17b1cd6 maps to the true tree 5a8b6d9376fe6e0ec936f057ae774ae08b990cb9. Full tree membership reuses root's complete 8348-entry nontruncated snapshot; no second tree GET is claimed. Fourteen fixed-ref raw GETs supplied exact UTF-8 bodies. Every downloaded body was independently matched to snapshot size and Git blob. The full response contents and the commit response are preserved in two raw-response JSON files; source-identities.json binds all canonical paths and local copies.
+
+The ten Markdown mathematical/review/report/adoption bodies were actually read completely, totaling 2050 unique LF; the six main/review bodies contribute 1485 LF. The version JSON53 LF and diff22 LF were additionally fully read. Two aggregate output truncations were repaired by the explicit ranges in read-scope.json. Downloading or hashing the older HF v1 and the two TSD metadata bodies is not labeled full mathematical reading.
+
+Four TSD original objects were extracted from the preserved remote archive without changing bytes and matched to each embedded identity. Actual deletion of canonical LF3–4 recovers the original main and review exactly. Actual HF v1/v2 unified diff matches the preserved published diff; this is text comparison, not a mathematical checker. The first unfrozen intake draft transcribed the original review SHA incorrectly; its computed canonical-mapping value was inserted before freeze. No source or frozen object was corrected or rewritten.
+
+All filesystem writes are restricted to this new scratch directory. Metadata Python ran through uv run --no-project python. Mathematical programs, enumerations, simulations, symbolic checkers, old checker replay and received-helper executions are all zero. Repository/remote mutations are zero; no floating-main acquisition was used. All author roles and existing independent verdicts are source attribution, with zero new review votes from this intake.

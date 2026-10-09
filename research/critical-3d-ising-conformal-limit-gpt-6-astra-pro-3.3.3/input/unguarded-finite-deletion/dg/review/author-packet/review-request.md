@@ -1,0 +1,15 @@
+# Complete nonauthor review requested: DG
+
+Please review the complete frozen `linear-finite-deletion-and-core-kl.md`, DG1–19 and all scope/limit/role prose. Author is foundation; root gave the research direction but no new DG proof step. Both were authors of UG, whose restoration ancestry is reused and re-proved, not renamed as a new DG invention. This packet must not supply an extra review of UG, CP, CO or CK.
+
+1. Reconstruct the finite signed-word plaquette-generation proof, including the finite rectangular-box remark. Check that it is valid for every finite closed walk and requires no infinite homology or individually surviving square.
+2. Check the restricted finite-field basis argument: y=(P0 intersect F) belongs to the restricted span, the selected k vectors are independent, q>=k, every y-edge has odd faulty incidence, every other used fault has positive even incidence, and |S|<=D-f0+4k-I<=D+2m. Check that the resulting finite edge chain contains an x-to-y path by odd-degree parity, including when their surviving component is finite.
+3. Check all constants and sharpness boundaries: m=1 uniform coefficient two; connected straight-segment gate example m=4L+5, distance 2L+3 and correlation factor t^(L+1). These are not original NS averaged counterexamples or KL sharpness claims.
+4. Recheck the needed virtual-graph restoration induction, since UG was not assumed independently passed in this new derivation. Current e adds the +1; no source law is reset and finite free exhaustion handles infinite one-gate pieces. Distinguish arbitrary CP rules from the CO restriction used later.
+5. Verify DG10–13, pre-query compensator and kappa>0, exact polynomial factor, true first-color KL and common second conditional kernel. No uniform source/odds lower bound is used.
+6. Check original P/Q, N1=cQ, pi/V cancellation, nu<=pi with mass l<=delta, and whole-T source-square account. Target-dependent rules stay in the original expectation. Exterior and allowed bridge costs are zero; repeated marks and final allowed overshoot are preserved.
+7. Check CO's original initial alpha/root/target/FK law and all theta/exterior factors, only pre-query Z<M, and the Holder cost measure giving w^(2/3)e^(-2C/3)/(1+C). No independence after survival, terminal UI or mean lifetime is assumed.
+8. Check all-real full Gaussian first-moment selection, l=0, monotone l-to-delta replacement, R^3 rather than R^5 total scale and logarithmic exponent 1/6. Check the exact epsilon version and why its coefficient grows at most linearly in epsilon^(-1).
+9. Check actual finite/critical/source limiting order and retained limitations. The original 2/3 core exponential remains; the unweighted history and original research problem remain open. Literature lookup was bounded and no external theorem or global priority claim is adopted.
+
+Please use a new independent review/evidence/freeze directory, disclose all author/ancestor roles and actual source reading, and report mandatory changes explicitly. Do not edit author or earlier frozen objects. No mathematical program is needed unless a precise independent issue warrants it.

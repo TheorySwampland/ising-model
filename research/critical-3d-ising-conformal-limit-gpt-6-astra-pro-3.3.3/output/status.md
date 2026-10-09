@@ -2,6 +2,14 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
+## UG/DG 接续：无保护停时、线性绕路与多项式 KL 补偿
+
+[UG](../work/ambient-core-restoration-and-discounted-kl.md)与[完整审稿](../work/review-ambient-core-restoration-and-discounted-kl.md)以一致一门附件恢复原背景格点，支付无 prospective covariance guard 的真正 core KL；外部原条件律、第二色、源与最后允许回答均保留。初版以固定正 extra exponential 折扣支付立方绕路，粗 Gaussian 系数为 R⁵。
+
+[DG](../work/linear-finite-deletion-and-core-kl.md)与[完整审稿](../work/review-linear-finite-deletion-and-core-kl.md)证明完整格点或矩形盒的有限删除界 \(d_{G\setminus F}(x,y)\le |x-y|_1+2|F|\)。与 \(C_B\ge\kappa_*N_B\) 组合，原损失付 \(E_Q\sum s_B^2\mathcal D/(1+C_B)\le2b_tJ_\nu/c\)；CO 认证、pre-query \(Z<M\) 再付 \(E_Q\sum w^{2/3}e^{-2C_B/3}\mathcal D/(1+C_B)\le2b_t(J_\nu/c)^{1/3}(2\Delta MWJ_\pi)^{2/3}\)。全 Gaussian 实尺度 \(J_\pi=O(R)\)、\(J_\nu=O(Rl\sqrt{\log(e/l)})\)，粗系数改为 R³，无新 H/SQ 或幂律假设。
+
+UG 作者 root/foundation_audit，非作者审稿 new_unit_intake；DG 作者 foundation_audit，非作者审稿 root。两份完整审稿均 PASS、零必改，root 的 UG 作者身份与 DG 非盲审查范围明示。五冻结包146件、四规范主审逐字采用；[报告](continuation-unguarded-finite-deletion-2026-10-09.md)、[审计](../input/unguarded-finite-deletion-source-audit.md)、[清单](../input/unguarded-finite-deletion-source-manifest.json)、[来源包](../input/unguarded-finite-deletion/README.md)、[CK 实际回执](../input/unguarded-finite-deletion/ck-payment-publication-receipt.json)列明实际范围。TSD/HS/JPA 有界接入不给祖先增票；同 unit 104/105 及所有并发正文保留。核心指数与位置权、原无权费用、正幅度与全实唯一非高斯共形极限仍 OPEN。
+
 ## CK 接续：真实目标 secant 与核心 KL 支付
 
 [CK 主稿](../work/guarded-target-secants-and-core-kl-payment.md)及[完整非作者审稿](../work/review-guarded-target-secants-and-core-kl-payment.md)以两种实际 post-answer 源的目标插入比支付 Bernoulli KL：\(\mathcal D\le2\log(1/G_{B-e}(x,y))|q-p|\)。原 prospective target guard 下，实际普通损失子测度 \(\nu\le\pi,\nu(1)=l\le\delta\) 给 \(E_Q\sum s_B^2\mathcal D\le2J_\nu/c\)。全 Gaussian 标记选择及恰同一 IM-H family 的较好系数分别支付；不需要新增 parity odds 平衡。
