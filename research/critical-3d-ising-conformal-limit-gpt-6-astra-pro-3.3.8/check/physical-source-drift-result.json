@@ -1,0 +1,140 @@
+{
+  "status": "pass",
+  "arithmetic": "fractions.Fraction; no floating checks",
+  "assertions": 480,
+  "groups": {
+    "finite_sources": 6,
+    "conditional_total_variance": 6,
+    "conditional_positive_source_budget": 16,
+    "evenness_and_matching_two_point": 54,
+    "fourth_gap_interface": 24,
+    "compensated_weight": 66,
+    "retained_fisher_identity": 54,
+    "fourth_log_partition_derivative": 42,
+    "entropy_fisher_identity": 54,
+    "actual_tilt_entrywise_deficit": 82,
+    "actual_tilt_deficit_measure": 6,
+    "physical_source_tangent_identity": 6,
+    "compensated_physical_identity": 12,
+    "pathwise_cubic_warning": 1,
+    "positive_scalar_kernel": 51
+  },
+  "formal_series_order": 10,
+  "finite_source_fixtures": [
+    {
+      "graph": "path3",
+      "tanh_edge": "1/3",
+      "source": [
+        "1",
+        "2",
+        "1"
+      ],
+      "observed": [
+        1
+      ],
+      "variance": "80/9",
+      "fourth_defect": "3136/27",
+      "retained_fourth_defect": "8192/81",
+      "true_tilt": "theta=log(2)",
+      "true_tilt_fisher_deficit": "91712/12321"
+    },
+    {
+      "graph": "path3",
+      "tanh_edge": "1/3",
+      "source": [
+        "2",
+        "1",
+        "3"
+      ],
+      "observed": [
+        1
+      ],
+      "variance": "56/3",
+      "fourth_defect": "1312/3",
+      "retained_fourth_defect": "8192/81",
+      "true_tilt": "theta=log(2)",
+      "true_tilt_fisher_deficit": "1115535/64009"
+    },
+    {
+      "graph": "cycle4",
+      "tanh_edge": "1/4",
+      "source": [
+        "1",
+        "1",
+        "2",
+        "1"
+      ],
+      "observed": [
+        0,
+        2
+      ],
+      "variance": "2807/257",
+      "fourth_defect": "9308198/66049",
+      "retained_fourth_defect": "2397474722/19088161",
+      "true_tilt": "theta=log(2)",
+      "true_tilt_fisher_deficit": "1780887335267583/197488135788425"
+    },
+    {
+      "graph": "cycle4",
+      "tanh_edge": "1/4",
+      "source": [
+        "2",
+        "3",
+        "1",
+        "2"
+      ],
+      "observed": [
+        0,
+        2
+      ],
+      "variance": "7178/257",
+      "fourth_defect": "58989668/66049",
+      "retained_fourth_defect": "8989406402/19088161",
+      "true_tilt": "theta=log(2)",
+      "true_tilt_fisher_deficit": "15160813642382251050/572342690445472313"
+    },
+    {
+      "graph": "star4",
+      "tanh_edge": "1/2",
+      "source": [
+        "1",
+        "2",
+        "1",
+        "3"
+      ],
+      "observed": [
+        0
+      ],
+      "variance": "53/2",
+      "fourth_defect": "3923/4",
+      "retained_fourth_defect": "512",
+      "true_tilt": "theta=log(2)",
+      "true_tilt_fisher_deficit": "10407174453/409266050"
+    },
+    {
+      "graph": "star4",
+      "tanh_edge": "1/2",
+      "source": [
+        "3",
+        "1",
+        "2",
+        "1"
+      ],
+      "observed": [
+        0
+      ],
+      "variance": "59/2",
+      "fourth_defect": "5627/4",
+      "retained_fourth_defect": "1250",
+      "true_tilt": "theta=log(2)",
+      "true_tilt_fisher_deficit": "16064184612627/563741474450"
+    }
+  ],
+  "scope": [
+    "Finite zero-field ferromagnets with homogeneous rational tanh couplings.",
+    "Actual magnetic tilted laws at theta=log(2) are evaluated as rational spin weights.",
+    "The Gaussianized grid identities are calibrated by independent moment and series constructions.",
+    "Scalar positive lambda arrays calibrate only the product kernels, not claimed probability laws.",
+    "No original critical-temperature estimate, physical asymptotic, simulation, or old test run."
+  ]
+}

@@ -1,6 +1,28 @@
 # Reproducible checks and their scope
 
-These checks accompany Ising 3.3.8 batches 01–04. The universal results are proved in the manuscripts and their independent reviews. Finite enumeration verifies algebra and calibrates failure examples; it is not a simulation or proof of the critical three-dimensional scaling limit.
+These checks accompany Ising 3.3.8 batches 01–05. The universal results are proved in the manuscripts and their independent reviews. Finite enumeration verifies algebra and calibrates failure examples; it is not a simulation or proof of the critical three-dimensional scaling limit.
+
+## Batch 05
+
+| Program | Recorded evidence | Scope |
+| --- | --- | --- |
+| [check_pivotal_precision.py](check_pivotal_precision.py) | [pivotal-precision-result.json](pivotal-precision-result.json): 2,234 exact rational assertions | Four homogeneous/inhomogeneous path, square and ladder graphs with all mixed boundary sign patterns. Checks actual conditional and annealed Gram/regression identities, precision and native-resolvent bounds, the unsigned all-edge interface projection, and 18 cases of strict interior-edge gain over boundary-only energy. The compressed range condition and original outer-boundary Schur-complement corollaries are proved analytically. |
+| [check_physical_source_drift.py](check_physical_source_drift.py) | [physical-source-drift-result.json](physical-source-drift-result.json): 480 exact rational assertions | Genuine finite magnetic-source covariance, independent direct moments and formal rational pressure series, the full fourth-log-partition derivative, retained Fisher/entropy identities, and the stated physical-scale coefficients. |
+
+The two new checks total **2,714 exact rational assertions**, with no floating
+scan. Each author ran the corresponding new checker once using the repository
+convention, for example “uv run python check/check_pivotal_precision.py” from
+the unit directory. Both use the standard library. Their complete code and
+saved outputs were read by the relevant complete nonauthor reviewers; no
+successful run was repeated without a discrepancy.
+
+The two-point center/radius and nonlinear magnetic-center manuscripts are
+analytic proofs. They received complete nonauthor reconstruction, with no
+new checker or old-check rerun. In particular, neither a finite graph nor the
+metadata/hash checks establish the complex-center strip uniformly in the
+critical scale, the pure-power amplitude, a non-Gaussian floor, or full-sequence
+convergence. Those analytic statements and the remaining gaps are separated
+in [the batch-05 report](../output/batch-05.md).
 
 ## Batch 04
 
