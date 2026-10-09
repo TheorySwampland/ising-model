@@ -144,13 +144,13 @@ Current obligations, source qualifications, claim dependencies and route decisio
 
 PQ1-26: original common-mask convex potential and actual loss telescope; exact proper crossing-to-initial-excess comparison, separated-F terminal error and unchanged FD discarded mass; positive bounded-response liminf on exactly the already retained original collapse family, without an extra theta<1-1/p; exact source-normalized actual bounded mean. No vanishing same-score upper or global O3 equivalence.
 
-[Proof](../work/ns-bounded-prefix-response-comparison.md) | [Source record](../input/sources/ns-bounded-prefix-response-comparison.json). written derivation prepared for publication; complete new independent nonauthor PASS on PQ344/ledger560. Conditional positive bounded mean on the unchanged original family; its same-score vanishing upper, positive capture and O3 remain open.
+[Proof](../work/ns-bounded-prefix-response-comparison.md) | [Source record](../input/sources/ns-bounded-prefix-response-comparison.json). published written derivation; complete new independent nonauthor PASS on PQ344/ledger560. Conditional positive bounded mean on the unchanged original family; its same-score vanishing upper, positive capture and O3 remain open. Content 87b9f2b4d2462835f063ddc82849601c3d734563 published with expected-head force:false; all14 changed files have exact immutable whole-text/blob readbacks and full parent-child tree SHA/type/mode scope verification. The containing receipt is separately observed.
 
 ### Original common-mask fractional budget and paired linear response
 
 FP1-14: original full joint support; exact linear paired-potential/downward-square/ordinary-loss account with fixed-cap expectation absolute integrability; original T-terminal conditional-expectation UI and exact fractional dissipation; finite actual fractional budget and common-surviving crossing bound under the old p in (1,2). No vanishing first-power or KL payment.
 
-[Proof](../work/ns-common-mask-potential-budget.md) | [Source record](../input/sources/ns-common-mask-potential-budget.json). written derivation prepared for publication; complete new independent nonauthor PASS on FP246/ledger359. Proper-terminal UI and finite fractional budget, with exact paired linear account; no vanishing first-power or KL payment.
+[Proof](../work/ns-common-mask-potential-budget.md) | [Source record](../input/sources/ns-common-mask-potential-budget.json). published written derivation; complete new independent nonauthor PASS on FP246/ledger359. Proper-terminal UI and finite fractional budget, with exact paired linear account; no vanishing first-power or KL payment. Content 87b9f2b4d2462835f063ddc82849601c3d734563 published with expected-head force:false; all14 changed files have exact immutable whole-text/blob readbacks and full parent-child tree SHA/type/mode scope verification. The containing receipt is separately observed.
 
 ### Original source normalizers and completed response budgets
 
