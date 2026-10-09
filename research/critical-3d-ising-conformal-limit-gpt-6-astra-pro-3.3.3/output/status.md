@@ -10,6 +10,14 @@
 
 CP/KR/CO 作者分别为 new_unit_intake / transport_review / foundation_audit，完整非作者审稿分别为 foundation_audit / new_unit_intake / transport_review，均 PASS、零必改。八冻结包194件、六规范正文保持原字节；[报告](continuation-core-occupation-2026-10-09.md)、[采用审计](../input/core-occupation-source-audit.md)、[清单](../input/core-occupation-source-manifest.json)、[来源包](../input/core-occupation/README.md)和[Gaussian 实际成功回执](../input/core-occupation/gaussian-interface-publication-receipt.json)列明全部范围。P32 guarded fixed-R KL 可积性已经付清，但其所需率与本批无权逆折扣仍未付；原全实唯一非高斯共形极限仍 OPEN。
 
+## 第102批：全有限强度的实际后验四阶张量
+
+[PAT](../work/posterior-appell-transfer-and-all-strength-tensors.md)与[完整非作者审查](../work/review-posterior-appell-transfer-and-all-strength-tensors.md)已 PASS、零必修。保留原单副本、原q=w/λ、V、实际输出分母和全部重复有序指标，反向核曲率、Appell对偶及确定性源校正给无维数损失的真实预测增益比较；固定次数多项式逼近真正落在UT已付目标类。
+
+每个实R、每个有限t和所有有限窗口有 \(\mathcal Q_4\le864\)。在原指定同SQ且δ趋零时，每个固定T内所有有限窗口一致趋零；完整bulk由 \(\mathcal Q_4^{all}(t)\le864\lambda W/[V(t+1/2)]\) 得全有限强度上确界趋零。原PFT的小强度率、UT标量结果和PM校准归属均保留。部分窗口的全强度趋零、PF18线性J3、native正捕获和完整原题仍未证明。
+
+作者retained_profile_continuation，完整独审native_query_intake；root不新增独审票。[报告](continuation-all-strength-posterior-tensor-2026-10-09.md)、[四原串与来源](../input/all-strength-posterior-tensor-intake/source-identities.json)、[采用审计](../input/all-strength-posterior-tensor-source-audit.md)、[第101批实际回执](../input/publication-batch101.json)详列真实范围。所有同unit并发成果、同行和旧字节完整保留，原始目标OPEN。
+
 ## 第101批：真实查询的截停信息与证书支付
 
 [TPC](../work/tip-priority-retained-crossing-information.md)在 TIP 自身法则上完整建立 crossing／prospective guard 的质量和条件熵界，保留实际 Q1 的1/c与源路由矩阵；[AEC](../work/ns-crossing-affinity-certificate-payment.md)在原 NS 上将匹配／端点互补证书联合的小系数全部 KL 付为趋零项。取 \(\Lambda=\delta^{-\theta},K=\delta^{-(1-\theta)}\)，删除与分支费用有界，其余实际 core 加完整长且极端尾仍至少承担 \((2\theta/3)\log(1/\delta)-O(1)\) 的归一化全标记费用。

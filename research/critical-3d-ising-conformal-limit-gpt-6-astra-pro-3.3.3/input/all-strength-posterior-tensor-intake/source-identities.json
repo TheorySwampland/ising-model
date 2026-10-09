@@ -1,0 +1,933 @@
+{
+  "schema": "ising-source-identities-and-reading-v1",
+  "unit": "Ising 3.3.3",
+  "batch": 102,
+  "original_goal": "OPEN",
+  "prepared_utc": "2026-10-09 02:59:46 UTC",
+  "raw_identities": [
+    {
+      "role": "author main",
+      "blob_sha": "ecdef51ef0d4cf92d0947dd36355522aa380ec71",
+      "bytes": 17279,
+      "LF": 260,
+      "sha256": "a123fab6a9c36c743f630cb6fe6a10f7bfdaa08af005c788e14caf3fbbb911b9"
+    },
+    {
+      "role": "author metadata",
+      "blob_sha": "2e08a48b4b73fe965a49a61f988ad2ee4e3b06e7",
+      "bytes": 18691,
+      "LF": 324,
+      "sha256": "c4001eb1342b56aa16bab837eeb0b6c4eb1c9713896c8fffd9fa4da3ff1669b5"
+    },
+    {
+      "role": "complete independent review",
+      "blob_sha": "82646f0d128019652881ebddaadf7cefd14bab2b",
+      "bytes": 29399,
+      "LF": 287,
+      "sha256": "e4bb2954c1dcba9e3d600790db80705fbfcee6e89923884ca090afec8855c323"
+    },
+    {
+      "role": "review metadata",
+      "blob_sha": "6bbdeb12def6733998c20e8c95cfc4330196fcdc",
+      "bytes": 36958,
+      "LF": 971,
+      "sha256": "45761e319c488e2a5d78fcd070e1c39b468a7df00ecc0cd8b7095b08aacd478b"
+    }
+  ],
+  "canonical_maps": [
+    {
+      "role": "main",
+      "raw_blob": "ecdef51ef0d4cf92d0947dd36355522aa380ec71",
+      "raw_identity": {
+        "bytes": 17279,
+        "LF": 260,
+        "sha256": "a123fab6a9c36c743f630cb6fe6a10f7bfdaa08af005c788e14caf3fbbb911b9"
+      },
+      "canonical_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/posterior-appell-transfer-and-all-strength-tensors.md",
+      "offset": 73,
+      "offset_units": "JavaScript UTF-16 string offset",
+      "inserted_exact": "Publication navigation: [batch report](../output/continuation-all-strength-posterior-tensor-2026-10-09.md) · [complete nonauthor review](review-posterior-appell-transfer-and-all-strength-tensors.md) · [exact frozen originals](../input/all-strength-posterior-tensor-intake/frozen-manuscripts.json). Historical author-stage statements below retain their original freeze scope.\n\n",
+      "inserted_identity": {
+        "bytes": 378,
+        "LF": 2,
+        "sha256": "b6c419cdcb98a07ad106c4aa0a4ccf01ed8a0eff8fa7b5b8f8213cf1a9dd96c0"
+      },
+      "whole_inverse_exact": true,
+      "display_blocks_equal": true,
+      "display_count": 33
+    },
+    {
+      "role": "review",
+      "raw_blob": "82646f0d128019652881ebddaadf7cefd14bab2b",
+      "raw_identity": {
+        "bytes": 29399,
+        "LF": 287,
+        "sha256": "e4bb2954c1dcba9e3d600790db80705fbfcee6e89923884ca090afec8855c323"
+      },
+      "canonical_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-posterior-appell-transfer-and-all-strength-tensors.md",
+      "offset": 85,
+      "offset_units": "JavaScript UTF-16 string offset",
+      "inserted_exact": "Publication navigation: [reviewed main](posterior-appell-transfer-and-all-strength-tensors.md) · [batch report](../output/continuation-all-strength-posterior-tensor-2026-10-09.md) · [exact frozen originals](../input/all-strength-posterior-tensor-intake/frozen-manuscripts.json). The complete independent verdict below concerns the exact author freeze named in its text.\n\n",
+      "inserted_identity": {
+        "bytes": 373,
+        "LF": 2,
+        "sha256": "44a37bbaa5692365e2657f06c177b290e4692f7209a061addc2337f4a78aca12"
+      },
+      "whole_inverse_exact": true,
+      "display_blocks_equal": true,
+      "display_count": 20
+    }
+  ],
+  "roles": {
+    "author": {
+      "new_author": "retained_profile_continuation",
+      "root_this_manuscript": "Research question, source navigation and requests to check scope/limits only; no proof construction, repair or new mathematical contribution before this freeze.",
+      "new_proof_contributions": [
+        "Actual reverse-kernel curvature for every finite base strength and a fixed added dose h<1.",
+        "Third Appell tensor with all three successive derivative means zero, and dimension-free conditional cumulant operator bound.",
+        "Exact source correction and source-sensitive norm; corrected-source resolvent polynomial approximation in the paid UT envelope.",
+        "Complete-record moving-source convergence and all-strength full-bulk tensor tail."
+      ],
+      "prior_credit": [
+        "PM7-10 already contains the source-calibration identity. The author independently reconstructed its inverse parametrization before reading those passages; PAT does not claim priority for that identity.",
+        "UT is an earlier joint theorem of the current author and root, with one existing review by review_native_initial_cost.",
+        "PFT is an earlier joint theorem of the current author and root, with one existing review by review_native_initial_cost.",
+        "Peer335 PM's author-side root and reviewer belong to the separate peer team; they are not silently identified with the current task's coordinating root."
+      ],
+      "review_status": "No new independent review has been requested from a reader before this exact author freeze; no ancestral vote is added."
+    },
+    "reviewer": {
+      "PAT_new_author": "/root/retained_profile_continuation",
+      "coordinating_root_in_PAT": "Research question, source navigation and requests to check law/limits only; no new proof contribution according to the task record and author metadata.",
+      "reviewer_prefreeze_proof_contribution": "None. Did not derive, draft, repair or suggest the new reverse-kernel/Appell/approximation/tail proof before freeze.",
+      "review_type": "Complete independent nonauthor, nonblind analytic review after author freeze.",
+      "prior_UT_and_PFT_authors": [
+        "/root/retained_profile_continuation",
+        "coordinating root"
+      ],
+      "prior_UT_and_PFT_complete_reviewer": "/root/review_native_initial_cost; preserved old votes only.",
+      "reviewer_PFT_history": "Prior source/intake work retained as such; no authorship or new ancestral independent-review vote manufactured.",
+      "PM_credit": "Actual PM7-10 contains the terminal-dependent source calibration. PAT's inverse parametrization was checked directly and credited.",
+      "PM_peer_root_distinction": "The root named in peer335 PM belongs to that peer's author team and is not silently identified with the current coordinator.",
+      "author_discovery_chronology": "Author-reported independent reconstruction before reading PM is retained as reported history; this review verifies mathematical overlap, not unobserved mental chronology.",
+      "excluded_cross_manuscript_votes": "The reviewer's QNC review, TPC authorship and P28-P32 source intakes, and NI's AEC/TPC reviews supply no PAT premise or vote."
+    },
+    "root": "Question/navigation/source scope; no new PAT proof contribution, no additional independent vote. Root is a prior UT/PFT coauthor.",
+    "complete_PAT_independent_votes": 1,
+    "new_ancestor_votes": 0
+  },
+  "author_sources": [
+    {
+      "label": "UT",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-enveloped-target-prediction.md",
+      "ref": "e6205feaafadb7c1d413eeb272c39476653912e0",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/e6205feaafadb7c1d413eeb272c39476653912e0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-enveloped-target-prediction.md",
+      "identity": {
+        "bytes": 27382,
+        "LF": 296,
+        "sha256": "183c3a24ff5d04baad8e7856f3f1b027f83b025edce0eacc9c72ff5a95de623c",
+        "git_blob": "faaa9030bd35e5f8d8acdb77a4f0676ef77a9512"
+      },
+      "actual_reading": {
+        "fresh_line_ranges_inclusive": [
+          [
+            1,
+            296
+          ]
+        ],
+        "prior_or_identity_only_scope": "Author coauthored this older theorem.",
+        "use": "Direct UT4: uniform deterministic signed Gaussian-envelope targets and bounded precision ceilings, including zero rates and target/observer arrays varying with scale. UT5 is not needed as a premise for the new full-bulk tensor tail."
+      },
+      "terminal_blob_check": {
+        "time_utc": "2026-10-09 02:23:35 UTC",
+        "complete_utf8_equal": true,
+        "all_four_identities_equal": true
+      }
+    },
+    {
+      "label": "UT complete independent review",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-gaussian-enveloped-target-prediction.md",
+      "ref": "e6205feaafadb7c1d413eeb272c39476653912e0",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/e6205feaafadb7c1d413eeb272c39476653912e0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-gaussian-enveloped-target-prediction.md",
+      "identity": {
+        "bytes": 31022,
+        "LF": 356,
+        "sha256": "d9a9a1c530977dd5adbaba0306e4546f3b0c521960e789b23d5eb7614679fabc",
+        "git_blob": "736b4d1514715b4bb585951900618777447b1d92"
+      },
+      "actual_reading": {
+        "fresh_line_ranges_inclusive": [
+          [
+            1,
+            356
+          ]
+        ],
+        "prior_or_identity_only_scope": "Existing independent reviewer is review_native_initial_cost; fresh reading is not a new review vote.",
+        "use": "Full proof/normalization and complete-record scope of UT, especially signed residual projections and the finite-measure continuation."
+      },
+      "terminal_blob_check": {
+        "time_utc": "2026-10-09 02:23:35 UTC",
+        "complete_utf8_equal": true,
+        "all_four_identities_equal": true
+      }
+    },
+    {
+      "label": "PFT raw author",
+      "blob_url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/710c3d3e3bbcb253cc3f4a8af47d464f972c5017",
+      "identity": {
+        "bytes": 18822,
+        "LF": 286,
+        "sha256": "fec5ba067eccdeebd29da8b74ef8792067a5ceb74aa188cb2414c67cf4a06155",
+        "git_blob": "710c3d3e3bbcb253cc3f4a8af47d464f972c5017"
+      },
+      "actual_reading": {
+        "fresh_line_ranges_inclusive": [],
+        "prior_or_identity_only_scope": "Complete 286LF author writing and self-reading retained from immediately preceding PFT task; not claimed as a new independent reading.",
+        "use": "Direct PFT3-4: strong actual full-record fourth-tensor completion with fixed-R summable-rate tails. New PAT does not use PFT11-21's matched-density smoothing as a premise."
+      },
+      "terminal_blob_check": {
+        "time_utc": "2026-10-09 02:23:35 UTC",
+        "complete_utf8_equal": true,
+        "all_four_identities_equal": true
+      }
+    },
+    {
+      "label": "PFT complete independent review",
+      "blob_url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/b693be36b69fc7444a02ec0e6e6ba3907887a732",
+      "identity": {
+        "bytes": 23029,
+        "LF": 217,
+        "sha256": "b92a2aeae12c6e13271a5d35dcdd7363a279d4d5d15ffc57c7406d2eea53f227",
+        "git_blob": "b693be36b69fc7444a02ec0e6e6ba3907887a732"
+      },
+      "actual_reading": {
+        "fresh_line_ranges_inclusive": [
+          [
+            1,
+            217
+          ]
+        ],
+        "prior_or_identity_only_scope": "Reviewer review_native_initial_cost independently reviewed PFT; author root and current writer are PFT coauthors.",
+        "use": "Complete new read, including actual covariance passage, all-real Gaussian Schur input, strong tensor completion and limits. Its primary reading claims remain the reviewer's, not this author's."
+      },
+      "terminal_blob_check": {
+        "time_utc": "2026-10-09 02:23:35 UTC",
+        "complete_utf8_equal": true,
+        "all_four_identities_equal": true
+      }
+    },
+    {
+      "label": "PF",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-fourth-budget.md",
+      "ref": "4c5ab3950fe35f0e3679c61fe2e936183966ab2c",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/4c5ab3950fe35f0e3679c61fe2e936183966ab2c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-fourth-budget.md",
+      "identity": {
+        "bytes": 16351,
+        "LF": 251,
+        "sha256": "faeb3f00d8b2aead4a1ed4ec728edf70f35e81b3c51af4d7d565d121230f954c",
+        "git_blob": "04bbe331f2c69f5800ebf0832f70e7a6af47d298"
+      },
+      "actual_reading": {
+        "fresh_line_ranges_inclusive": [
+          [
+            1,
+            168
+          ]
+        ],
+        "prior_or_identity_only_scope": "Whole 251LF actually read in immediately preceding PFT task.",
+        "use": "PF2-7 finite actual output mixture, arbitrary-field covariance/operator bound and curvature-to-Poincare proof; PF11-12 physical derivative and ordered tensor convention. The older full reading also supplied the original source and true free-box passage."
+      },
+      "terminal_blob_check": {
+        "time_utc": "2026-10-09 02:23:35 UTC",
+        "complete_utf8_equal": true,
+        "all_four_identities_equal": true
+      }
+    },
+    {
+      "label": "PF complete independent review",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-posterior-fourth-budget.md",
+      "ref": "4c5ab3950fe35f0e3679c61fe2e936183966ab2c",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/4c5ab3950fe35f0e3679c61fe2e936183966ab2c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-posterior-fourth-budget.md",
+      "identity": {
+        "bytes": 19365,
+        "LF": 221,
+        "sha256": "24724d14f2d1d31cd05e12be503eb6dd40b28babe305c56056b63a41ce890eeb",
+        "git_blob": "17a77c088f1771753627ef9f18d31c644d801f71"
+      },
+      "actual_reading": {
+        "fresh_line_ranges_inclusive": [],
+        "prior_or_identity_only_scope": "Whole 221LF actually read in immediately preceding PFT task; no new semantic reading claimed here.",
+        "use": "Retained existing review of finite PF and the open relative-budget statement; not a new vote."
+      },
+      "terminal_blob_check": {
+        "time_utc": "2026-10-09 02:23:35 UTC",
+        "complete_utf8_equal": true,
+        "all_four_identities_equal": true
+      }
+    },
+    {
+      "label": "PM batch25 report",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-25.md",
+      "ref": "eeeeef26595647ea2fd6322d13f3ef4658443740",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/eeeeef26595647ea2fd6322d13f3ef4658443740/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-25.md",
+      "identity": {
+        "bytes": 16143,
+        "LF": 242,
+        "sha256": "5a7bfc644390e4762157a3ae38ce7d0df125bdcee82c19df1d05ac841fc5135c",
+        "git_blob": "ee87e62086ad680a39a7b51364594efa07645185"
+      },
+      "actual_reading": {
+        "fresh_line_ranges_inclusive": [
+          [
+            1,
+            242
+          ]
+        ],
+        "prior_or_identity_only_scope": "Discovered after the Appell/reverse-kernel route was developed; full report read for overlap.",
+        "use": "Post-discovery navigation and scope only; no report assertion substitutes for an unexamined proof."
+      },
+      "terminal_blob_check": {
+        "time_utc": "2026-10-09 02:23:35 UTC",
+        "complete_utf8_equal": true,
+        "all_four_identities_equal": true
+      }
+    },
+    {
+      "label": "PM author, selected overlap",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-martingale-budget.md",
+      "ref": "eeeeef26595647ea2fd6322d13f3ef4658443740",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/eeeeef26595647ea2fd6322d13f3ef4658443740/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-martingale-budget.md",
+      "identity": {
+        "bytes": 44596,
+        "LF": 857,
+        "sha256": "bd585083bc056f8cf1f26aab30feb04fe9c83711c05c093bf406fe323693e84e",
+        "git_blob": "ac18ce1658750fbb4e1071f61c1de743b9381451"
+      },
+      "actual_reading": {
+        "fresh_line_ranges_inclusive": [
+          [
+            1,
+            225
+          ]
+        ],
+        "prior_or_identity_only_scope": "857LF fetched and identity-checked; only stated 225LF semantically read.",
+        "use": "PM7-10 already has terminal source calibration. PAT16 is its inverse-parameter form, independently reconstructed and now credited. Remaining flow, parity theorem, initial slope and finite counterexample are not mathematical premises."
+      },
+      "terminal_blob_check": {
+        "time_utc": "2026-10-09 02:23:35 UTC",
+        "complete_utf8_equal": true,
+        "all_four_identities_equal": true
+      }
+    },
+    {
+      "label": "PM complete review, selected overlap",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-posterior-martingale-budget.md",
+      "ref": "eeeeef26595647ea2fd6322d13f3ef4658443740",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/eeeeef26595647ea2fd6322d13f3ef4658443740/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-posterior-martingale-budget.md",
+      "identity": {
+        "bytes": 32905,
+        "LF": 332,
+        "sha256": "e65b54150a6b8c7d7a25e8a4acd3560c514b01320917ee41457565346b23ae17",
+        "git_blob": "a47768e3e259838e40087695c72d9911b0f09947"
+      },
+      "actual_reading": {
+        "fresh_line_ranges_inclusive": [
+          [
+            1,
+            122
+          ]
+        ],
+        "prior_or_identity_only_scope": "332LF fetched and identity-checked; only stated 122LF semantically read. The source itself is a complete review, but this PAT intake is partial.",
+        "use": "Selected review of the actual observation law and PM7-12 terminal calibration. No full reading of this source is claimed."
+      },
+      "terminal_blob_check": {
+        "time_utc": "2026-10-09 02:23:35 UTC",
+        "complete_utf8_equal": true,
+        "all_four_identities_equal": true
+      }
+    }
+  ],
+  "author_reading_totals": {
+    "fresh_full_objects": 4,
+    "fresh_full_lines": 1111,
+    "fresh_partial_objects": 3,
+    "fresh_partial_lines": 515,
+    "retained_full_readings_without_fresh_full_read": [
+      "PFT author286",
+      "PF251, of which168 reread",
+      "PF review221"
+    ],
+    "all_complete_objects_fetched_and_hashed": 9,
+    "note": "Fresh full reads are UT296+UTR356+PFTR217+PMreport242. Fresh partial reads are PF1-168+PM1-225+PMreview1-122. Retrieval is not semantic reading."
+  },
+  "author_source_verification": {
+    "UT": "Both canonical paths fetched at e6205feaafadb7c1d413eeb272c39476653912e0; raw strings equal the stated blobs.",
+    "PM": "All three paths separately fetched at eeeeef26595647ea2fd6322d13f3ef4658443740 after the overlap read and exactly equal their blobs.",
+    "PFT": "Exact frozen raw author and independent review used; the coordinator separately reported batch100 adoption at1234c931550c853691e306f335d25ef4360f3d4b. No canonical banner is silently substituted.",
+    "commit_intake": "A UT commit response was fetched for path navigation; its very large diff output was truncated. It is not counted as a complete semantic read or incorporated into the companion."
+  },
+  "author_primary_boundary": "No new primary-paper lookup or full-paper proof audit in PAT. DSS and the finite curvature argument enter through the already-read PF/PFT source chain, with a self-contained reverse-kernel Poincare argument. PM's primary readings remain its authors'/reviewer's reading scopes.",
+  "reviewer_sources": [
+    {
+      "label": "UT",
+      "kind": "published immutable commit/path source",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/e6205feaafadb7c1d413eeb272c39476653912e0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-enveloped-target-prediction.md",
+      "fixed_commit": "e6205feaafadb7c1d413eeb272c39476653912e0",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-enveloped-target-prediction.md",
+      "identity": {
+        "utf8_bytes": 27382,
+        "literal_LF": 296,
+        "CR": 0,
+        "trailing_LF": true,
+        "SHA256": "183c3a24ff5d04baad8e7856f3f1b027f83b025edce0eacc9c72ff5a95de623c",
+        "git_blob_SHA1": "faaa9030bd35e5f8d8acdb77a4f0676ef77a9512"
+      },
+      "binding": {
+        "actual_commit_sha": "e6205feaafadb7c1d413eeb272c39476653912e0",
+        "actual_tree_sha": "9f8453d273aed09dd39620b72e4d8da7e8e83892",
+        "recursive_entries": 4747,
+        "truncated": false,
+        "entry": {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-enveloped-target-prediction.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "faaa9030bd35e5f8d8acdb77a4f0676ef77a9512",
+          "size": 27382
+        },
+        "whole_blob_matches_entry": true
+      },
+      "actual_reading": {
+        "mode": "full",
+        "line_ranges_inclusive": [
+          [
+            1,
+            296
+          ]
+        ],
+        "unread_line_ranges_inclusive": [],
+        "complete_body_fetched_and_hashed": true,
+        "proof_or_scope_use": "UT4 exact signed deterministic Gaussian-envelope class; original same-SQ normalization; no fresh ancestor review vote"
+      },
+      "new_ancestral_independent_review_votes": 0
+    },
+    {
+      "label": "UT complete independent review",
+      "kind": "published immutable commit/path source",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/e6205feaafadb7c1d413eeb272c39476653912e0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-gaussian-enveloped-target-prediction.md",
+      "fixed_commit": "e6205feaafadb7c1d413eeb272c39476653912e0",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-gaussian-enveloped-target-prediction.md",
+      "identity": {
+        "utf8_bytes": 31022,
+        "literal_LF": 356,
+        "CR": 0,
+        "trailing_LF": true,
+        "SHA256": "d9a9a1c530977dd5adbaba0306e4546f3b0c521960e789b23d5eb7614679fabc",
+        "git_blob_SHA1": "736b4d1514715b4bb585951900618777447b1d92"
+      },
+      "binding": {
+        "actual_commit_sha": "e6205feaafadb7c1d413eeb272c39476653912e0",
+        "actual_tree_sha": "9f8453d273aed09dd39620b72e4d8da7e8e83892",
+        "recursive_entries": 4747,
+        "truncated": false,
+        "entry": {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-gaussian-enveloped-target-prediction.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "736b4d1514715b4bb585951900618777447b1d92",
+          "size": 31022
+        },
+        "whole_blob_matches_entry": true
+      },
+      "actual_reading": {
+        "mode": "full",
+        "line_ranges_inclusive": [
+          [
+            1,
+            356
+          ]
+        ],
+        "unread_line_ranges_inclusive": [],
+        "complete_body_fetched_and_hashed": true,
+        "proof_or_scope_use": "Existing complete UT review; compared hypotheses and old roles, not adopted as substitute for actual UT proof"
+      },
+      "new_ancestral_independent_review_votes": 0
+    },
+    {
+      "label": "PFT raw author",
+      "kind": "immutable raw orphan source",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/710c3d3e3bbcb253cc3f4a8af47d464f972c5017",
+      "fixed_commit": null,
+      "path": null,
+      "identity": {
+        "utf8_bytes": 18822,
+        "literal_LF": 286,
+        "CR": 0,
+        "trailing_LF": true,
+        "SHA256": "fec5ba067eccdeebd29da8b74ef8792067a5ceb74aa188cb2414c67cf4a06155",
+        "git_blob_SHA1": "710c3d3e3bbcb253cc3f4a8af47d464f972c5017"
+      },
+      "binding": {
+        "type": "actual fetch_blob whole string; no canonical path binding claimed"
+      },
+      "actual_reading": {
+        "mode": "full",
+        "line_ranges_inclusive": [
+          [
+            1,
+            286
+          ]
+        ],
+        "unread_line_ranges_inclusive": [],
+        "complete_body_fetched_and_hashed": true,
+        "proof_or_scope_use": "PFT3–4 and their fixed-R conditional-increment/partition tail proof; remaining smoothing read but not used as a new premise for PAT"
+      },
+      "new_ancestral_independent_review_votes": 0
+    },
+    {
+      "label": "PFT complete independent review",
+      "kind": "immutable raw orphan source",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/b693be36b69fc7444a02ec0e6e6ba3907887a732",
+      "fixed_commit": null,
+      "path": null,
+      "identity": {
+        "utf8_bytes": 23029,
+        "literal_LF": 217,
+        "CR": 0,
+        "trailing_LF": true,
+        "SHA256": "b92a2aeae12c6e13271a5d35dcdd7363a279d4d5d15ffc57c7406d2eea53f227",
+        "git_blob_SHA1": "b693be36b69fc7444a02ec0e6e6ba3907887a732"
+      },
+      "binding": {
+        "type": "actual fetch_blob whole string; no canonical path binding claimed"
+      },
+      "actual_reading": {
+        "mode": "full",
+        "line_ranges_inclusive": [
+          [
+            1,
+            217
+          ]
+        ],
+        "unread_line_ranges_inclusive": [],
+        "complete_body_fetched_and_hashed": true,
+        "proof_or_scope_use": "Existing PFT review and provenance; no new ancestral independent-review vote"
+      },
+      "new_ancestral_independent_review_votes": 0
+    },
+    {
+      "label": "PF",
+      "kind": "published immutable commit/path source",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/4c5ab3950fe35f0e3679c61fe2e936183966ab2c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-fourth-budget.md",
+      "fixed_commit": "4c5ab3950fe35f0e3679c61fe2e936183966ab2c",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-fourth-budget.md",
+      "identity": {
+        "utf8_bytes": 16351,
+        "literal_LF": 251,
+        "CR": 0,
+        "trailing_LF": true,
+        "SHA256": "faeb3f00d8b2aead4a1ed4ec728edf70f35e81b3c51af4d7d565d121230f954c",
+        "git_blob_SHA1": "04bbe331f2c69f5800ebf0832f70e7a6af47d298"
+      },
+      "binding": {
+        "actual_commit_sha": "4c5ab3950fe35f0e3679c61fe2e936183966ab2c",
+        "actual_tree_sha": "25f14cd8ba8f92da285b2601cbc1dcebdaf5ad8a",
+        "recursive_entries": 7186,
+        "truncated": false,
+        "entry": {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-fourth-budget.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "04bbe331f2c69f5800ebf0832f70e7a6af47d298",
+          "size": 16351
+        },
+        "whole_blob_matches_entry": true
+      },
+      "actual_reading": {
+        "mode": "full",
+        "line_ranges_inclusive": [
+          [
+            1,
+            251
+          ]
+        ],
+        "unread_line_ranges_inclusive": [],
+        "complete_body_fetched_and_hashed": true,
+        "proof_or_scope_use": "PF2–7 finite actual posterior, covariance-to-curvature and Poincare; PF11–12 derivative/tensor conventions and fixed-window free-box passage"
+      },
+      "new_ancestral_independent_review_votes": 0
+    },
+    {
+      "label": "PF complete independent review",
+      "kind": "published immutable commit/path source",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/4c5ab3950fe35f0e3679c61fe2e936183966ab2c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-posterior-fourth-budget.md",
+      "fixed_commit": "4c5ab3950fe35f0e3679c61fe2e936183966ab2c",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-posterior-fourth-budget.md",
+      "identity": {
+        "utf8_bytes": 19365,
+        "literal_LF": 221,
+        "CR": 0,
+        "trailing_LF": true,
+        "SHA256": "24724d14f2d1d31cd05e12be503eb6dd40b28babe305c56056b63a41ce890eeb",
+        "git_blob_SHA1": "17a77c088f1771753627ef9f18d31c644d801f71"
+      },
+      "binding": {
+        "actual_commit_sha": "4c5ab3950fe35f0e3679c61fe2e936183966ab2c",
+        "actual_tree_sha": "25f14cd8ba8f92da285b2601cbc1dcebdaf5ad8a",
+        "recursive_entries": 7186,
+        "truncated": false,
+        "entry": {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-posterior-fourth-budget.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "17a77c088f1771753627ef9f18d31c644d801f71",
+          "size": 19365
+        },
+        "whole_blob_matches_entry": true
+      },
+      "actual_reading": {
+        "mode": "full",
+        "line_ranges_inclusive": [
+          [
+            1,
+            221
+          ]
+        ],
+        "unread_line_ranges_inclusive": [],
+        "complete_body_fetched_and_hashed": true,
+        "proof_or_scope_use": "Existing PF review and limits, open PF18 scope"
+      },
+      "new_ancestral_independent_review_votes": 0
+    },
+    {
+      "label": "PM batch25 report",
+      "kind": "published immutable commit/path source",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/eeeeef26595647ea2fd6322d13f3ef4658443740/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-25.md",
+      "fixed_commit": "eeeeef26595647ea2fd6322d13f3ef4658443740",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-25.md",
+      "identity": {
+        "utf8_bytes": 16143,
+        "literal_LF": 242,
+        "CR": 0,
+        "trailing_LF": true,
+        "SHA256": "5a7bfc644390e4762157a3ae38ce7d0df125bdcee82c19df1d05ac841fc5135c",
+        "git_blob_SHA1": "ee87e62086ad680a39a7b51364594efa07645185"
+      },
+      "binding": {
+        "actual_commit_sha": "eeeeef26595647ea2fd6322d13f3ef4658443740",
+        "actual_tree_sha": "7990ae0328413cc3d97e9edb47e17fa23ade4cbc",
+        "recursive_entries": 7438,
+        "truncated": false,
+        "entry": {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-25.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "ee87e62086ad680a39a7b51364594efa07645185",
+          "size": 16143
+        },
+        "whole_blob_matches_entry": true
+      },
+      "actual_reading": {
+        "mode": "full",
+        "line_ranges_inclusive": [
+          [
+            1,
+            242
+          ]
+        ],
+        "unread_line_ranges_inclusive": [],
+        "complete_body_fetched_and_hashed": true,
+        "proof_or_scope_use": "PM batch25 report only for overlap and attribution"
+      },
+      "new_ancestral_independent_review_votes": 0
+    },
+    {
+      "label": "PM author, selected overlap",
+      "kind": "published immutable commit/path source",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/eeeeef26595647ea2fd6322d13f3ef4658443740/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-martingale-budget.md",
+      "fixed_commit": "eeeeef26595647ea2fd6322d13f3ef4658443740",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-martingale-budget.md",
+      "identity": {
+        "utf8_bytes": 44596,
+        "literal_LF": 857,
+        "CR": 0,
+        "trailing_LF": true,
+        "SHA256": "bd585083bc056f8cf1f26aab30feb04fe9c83711c05c093bf406fe323693e84e",
+        "git_blob_SHA1": "ac18ce1658750fbb4e1071f61c1de743b9381451"
+      },
+      "binding": {
+        "actual_commit_sha": "eeeeef26595647ea2fd6322d13f3ef4658443740",
+        "actual_tree_sha": "7990ae0328413cc3d97e9edb47e17fa23ade4cbc",
+        "recursive_entries": 7438,
+        "truncated": false,
+        "entry": {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-martingale-budget.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "ac18ce1658750fbb4e1071f61c1de743b9381451",
+          "size": 44596
+        },
+        "whole_blob_matches_entry": true
+      },
+      "actual_reading": {
+        "mode": "selected",
+        "line_ranges_inclusive": [
+          [
+            1,
+            225
+          ]
+        ],
+        "unread_line_ranges_inclusive": [
+          [
+            226,
+            857
+          ]
+        ],
+        "complete_body_fetched_and_hashed": true,
+        "proof_or_scope_use": "PM7–10 terminal-dependent calibration overlap, independently verified; subsequent PM flow/parity not used"
+      },
+      "new_ancestral_independent_review_votes": 0
+    },
+    {
+      "label": "PM complete review, selected overlap",
+      "kind": "published immutable commit/path source",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/eeeeef26595647ea2fd6322d13f3ef4658443740/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-posterior-martingale-budget.md",
+      "fixed_commit": "eeeeef26595647ea2fd6322d13f3ef4658443740",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-posterior-martingale-budget.md",
+      "identity": {
+        "utf8_bytes": 32905,
+        "literal_LF": 332,
+        "CR": 0,
+        "trailing_LF": true,
+        "SHA256": "e65b54150a6b8c7d7a25e8a4acd3560c514b01320917ee41457565346b23ae17",
+        "git_blob_SHA1": "a47768e3e259838e40087695c72d9911b0f09947"
+      },
+      "binding": {
+        "actual_commit_sha": "eeeeef26595647ea2fd6322d13f3ef4658443740",
+        "actual_tree_sha": "7990ae0328413cc3d97e9edb47e17fa23ade4cbc",
+        "recursive_entries": 7438,
+        "truncated": false,
+        "entry": {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-posterior-martingale-budget.md",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "a47768e3e259838e40087695c72d9911b0f09947",
+          "size": 32905
+        },
+        "whole_blob_matches_entry": true
+      },
+      "actual_reading": {
+        "mode": "selected",
+        "line_ranges_inclusive": [
+          [
+            1,
+            122
+          ]
+        ],
+        "unread_line_ranges_inclusive": [
+          [
+            123,
+            332
+          ]
+        ],
+        "complete_body_fetched_and_hashed": true,
+        "proof_or_scope_use": "Existing review of actual observation and PM7–10 overlap; no full PM-review reading claim"
+      },
+      "new_ancestral_independent_review_votes": 0
+    }
+  ],
+  "reviewer_reading_totals": {
+    "complete_repository_source_objects": 7,
+    "complete_source_LF": 1869,
+    "selected_repository_source_objects": 2,
+    "selected_source_LF": 347,
+    "whole_repository_source_objects_fetched_and_hashed": 9,
+    "author_pair_full_objects": 2,
+    "author_pair_LF": 584,
+    "primary_reading": "One selected primary theorem-level read. No full new DSS proof/paper review.",
+    "source_reading_completed": {
+      "current_time": "2026-10-09 02:35:17 UTC"
+    },
+    "proof_reconstruction_completed": {
+      "current_time": "2026-10-09 02:38:00 UTC"
+    },
+    "no_extra_votes": "Whole source reading is not counted as a new complete independent ancestor review."
+  },
+  "reviewer_primary": {
+    "url": "https://arxiv.org/html/2107.09243v3",
+    "ref": "turn767view0",
+    "version": "arXiv:2107.09243v3, banner 28 March 2022",
+    "semantic_ranges_rendered_inclusive": [
+      [
+        24,
+        81
+      ]
+    ],
+    "use": "The finite setup, Theorem 1.1, Corollary 1.3 and field-ray cautions; adoption of the finite covariance theorem only. The proof beginning at renderer115 and the rest of the paper are not a new complete proof audit.",
+    "regenerated_html_date": "Not treated as a new theorem version",
+    "copyright": "No long source text is copied into review or metadata."
+  },
+  "reviewer_actual_tree_bindings": [
+    {
+      "commit": "e6205feaafadb7c1d413eeb272c39476653912e0",
+      "tree": "9f8453d273aed09dd39620b72e4d8da7e8e83892",
+      "entries": 4747,
+      "truncated": false,
+      "all_declared_paths_match": true,
+      "entry_count_complete": true,
+      "method": "Actual git/commits response -> returned tree.sha -> recursive tree -> path/blob; commit SHA never used as a tree."
+    },
+    {
+      "commit": "4c5ab3950fe35f0e3679c61fe2e936183966ab2c",
+      "tree": "25f14cd8ba8f92da285b2601cbc1dcebdaf5ad8a",
+      "entries": 7186,
+      "truncated": false,
+      "all_declared_paths_match": true,
+      "entry_count_complete": true,
+      "method": "Actual git/commits response -> returned tree.sha -> recursive tree -> path/blob; commit SHA never used as a tree."
+    },
+    {
+      "commit": "eeeeef26595647ea2fd6322d13f3ef4658443740",
+      "tree": "7990ae0328413cc3d97e9edb47e17fa23ade4cbc",
+      "entries": 7438,
+      "truncated": false,
+      "all_declared_paths_match": true,
+      "entry_count_complete": true,
+      "method": "Actual git/commits response -> returned tree.sha -> recursive tree -> path/blob; commit SHA never used as a tree."
+    }
+  ],
+  "root_read": {
+    "new_author_pair": {
+      "main_complete": true,
+      "main_LF": [
+        [
+          1,
+          260
+        ]
+      ],
+      "main_completed_utc": "2026-10-09 02:27:56 UTC",
+      "role": "Assembly/proof understanding; no additional independent vote",
+      "metadata_complete": true,
+      "metadata_LF": [
+        [
+          1,
+          324
+        ]
+      ],
+      "metadata_completed_utc": "2026-10-09 02:32:06 UTC"
+    },
+    "new_review_pair": {
+      "complete": true,
+      "main_LF": 287,
+      "metadata_LF": 971,
+      "scope": "Complete exact new review and metadata; no new independent vote",
+      "completed_utc": "2026-10-09 02:58:01 UTC"
+    },
+    "UT_main": {
+      "LF_ranges": [
+        [
+          1,
+          149
+        ],
+        [
+          150,
+          296
+        ]
+      ],
+      "mode": "fresh full",
+      "no_new_ancestor_vote": true,
+      "completed_utc": "2026-10-09 02:40:52 UTC"
+    },
+    "UT_main_binding": {
+      "label": "UT",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-enveloped-target-prediction.md",
+      "ref": "e6205feaafadb7c1d413eeb272c39476653912e0",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/e6205feaafadb7c1d413eeb272c39476653912e0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-enveloped-target-prediction.md",
+      "identity": {
+        "bytes": 27382,
+        "LF": 296,
+        "sha256": "183c3a24ff5d04baad8e7856f3f1b027f83b025edce0eacc9c72ff5a95de623c",
+        "git_blob": "faaa9030bd35e5f8d8acdb77a4f0676ef77a9512"
+      },
+      "actual_reading": {
+        "fresh_line_ranges_inclusive": [
+          [
+            1,
+            296
+          ]
+        ],
+        "prior_or_identity_only_scope": "Author coauthored this older theorem.",
+        "use": "Direct UT4: uniform deterministic signed Gaussian-envelope targets and bounded precision ceilings, including zero rates and target/observer arrays varying with scale. UT5 is not needed as a premise for the new full-bulk tensor tail."
+      },
+      "terminal_blob_check": {
+        "time_utc": "2026-10-09 02:23:35 UTC",
+        "complete_utf8_equal": true,
+        "all_four_identities_equal": true
+      },
+      "root_full_path_body_identity": true,
+      "root_actual_reading": {
+        "LF_ranges": [
+          [
+            1,
+            149
+          ],
+          [
+            150,
+            296
+          ]
+        ],
+        "mode": "fresh full",
+        "no_new_ancestor_vote": true,
+        "completed_utc": "2026-10-09 02:40:52 UTC"
+      }
+    },
+    "UT_review_current_round": "Complete actual string and identity retrieved/bound; no current full semantic reading claimed. The author and reviewer independent complete scopes are recorded separately.",
+    "prior_PFT": "Root is a PFT coauthor; exact full author/reviewer/companion reading retained from batch100 (1267 LF of four raw objects), not counted again as an independent review.",
+    "PM": "Only full published batch25 report242 LF read by root for context; author/reviewer selected PM calibration proofs are not assigned to root.",
+    "DSS": {
+      "url": "https://arxiv.org/html/2107.09243v3",
+      "source_ref": "turn770view0",
+      "version_banner": "arXiv2107.09243v3,28Mar2022",
+      "scope": "Theorem-level selected reading: version bannerLF24; finite ferromagnetic setup and fields/pinsLF48–52,Theorem1.1 LF56–66, Cor1.3 and nonmonotonicity cautionsLF69–81. No whole induction proof audit.",
+      "recorded_after_actual_open_utc": "2026-10-09 02:58:01 UTC"
+    },
+    "concurrent_same_unit_RG_BS_RH": {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-gaussian-interface-2026-10-09.md",
+      "ref": "483e944cbb64f1b2b912c506ec8faacc7e53479d",
+      "blob_sha": "bd41ace44ad2a68deee24985666a2c17c9f68946",
+      "bytes": 14325,
+      "LF": 202,
+      "sha256": "1954bb1238de052693378f2385b0962d888475a7e743e72e202214d82b9de53c",
+      "root_read": {
+        "mode": "full report only",
+        "full_proof_adoption": false,
+        "utc": "2026-10-09 02:51:54 UTC"
+      }
+    }
+  },
+  "base": {
+    "commit": "ed22ecdeca7b5bc0ad36ad5cde4c2b12efe612e0",
+    "tree": "ecf0cb6b37ad712cd8edd2dc30bb46ec80f3dcc5",
+    "entries": 7980,
+    "truncated": false,
+    "instructions": {
+      "AGENTS": "a25aef365903faa0f4faed1f8b6255385620b25d",
+      "changed": false,
+      "AGENTS2_read": false
+    }
+  },
+  "identity_protocol": {
+    "source": "function rootSha256(text) {\n const b=[]; for(const ch of text){const u=ch.codePointAt(0);if(u<128)b.push(u);else if(u<2048)b.push(192|(u>>6),128|(u&63));else if(u<65536)b.push(224|(u>>12),128|((u>>6)&63),128|(u&63));else b.push(240|(u>>18),128|((u>>12)&63),128|((u>>6)&63),128|(u&63));}\n const bits=b.length*8;b.push(128);while(b.length%64!==56)b.push(0);for(let i=7;i>=0;i--)b.push(Math.floor(bits/2**(i*8))&255);\n const k=[0x428a2f98,0x71374491,0xb5c0fbcf,0xe9b5dba5,0x3956c25b,0x59f111f1,0x923f82a4,0xab1c5ed5,0xd807aa98,0x12835b01,0x243185be,0x550c7dc3,0x72be5d74,0x80deb1fe,0x9bdc06a7,0xc19bf174,0xe49b69c1,0xefbe4786,0x0fc19dc6,0x240ca1cc,0x2de92c6f,0x4a7484aa,0x5cb0a9dc,0x76f988da,0x983e5152,0xa831c66d,0xb00327c8,0xbf597fc7,0xc6e00bf3,0xd5a79147,0x06ca6351,0x14292967,0x27b70a85,0x2e1b2138,0x4d2c6dfc,0x53380d13,0x650a7354,0x766a0abb,0x81c2c92e,0x92722c85,0xa2bfe8a1,0xa81a664b,0xc24b8b70,0xc76c51a3,0xd192e819,0xd6990624,0xf40e3585,0x106aa070,0x19a4c116,0x1e376c08,0x2748774c,0x34b0bcb5,0x391c0cb3,0x4ed8aa4a,0x5b9cca4f,0x682e6ff3,0x748f82ee,0x78a5636f,0x84c87814,0x8cc70208,0x90befffa,0xa4506ceb,0xbef9a3f7,0xc67178f2];\n const h=[0x6a09e667,0xbb67ae85,0x3c6ef372,0xa54ff53a,0x510e527f,0x9b05688c,0x1f83d9ab,0x5be0cd19],rot=(x,n)=>(x>>>n)|(x<<(32-n));\n for(let o=0;o<b.length;o+=64){const w=new Array(64);for(let i=0;i<16;i++)w[i]=((b[o+4*i]<<24)|(b[o+4*i+1]<<16)|(b[o+4*i+2]<<8)|b[o+4*i+3])>>>0;for(let i=16;i<64;i++){const x=w[i-15],y=w[i-2];w[i]=(w[i-16]+(rot(x,7)^rot(x,18)^(x>>>3))+w[i-7]+(rot(y,17)^rot(y,19)^(y>>>10)))>>>0;}\n let [a,c,d,e,f,g,j,l]=h;for(let i=0;i<64;i++){const p=(l+(rot(f,6)^rot(f,11)^rot(f,25))+((f&g)^(~f&j))+k[i]+w[i])>>>0,q=((rot(a,2)^rot(a,13)^rot(a,22))+((a&c)^(a&d)^(c&d)))>>>0;l=j;j=g;g=f;f=(e+p)>>>0;e=d;d=c;c=a;a=(p+q)>>>0;}const v=[a,c,d,e,f,g,j,l];for(let i=0;i<8;i++)h[i]=(h[i]+v[i])>>>0;\n }return h.map(x=>x.toString(16).padStart(8,\"0\")).join(\"\");\n}",
+    "bytes": 1898,
+    "LF": 8,
+    "sha256": "729d993be0f891ca91d88906e95ef36128ec4e4b71d64c399f07ef703fe2fe34",
+    "scope": "Own retained identity-only SHA256 implementation, calibrated empty/abc and prior immutable sources; actual API Git blob identity, no own GitSHA1 computation."
+  },
+  "execution": {
+    "mathematical_programs": false,
+    "numerical_tests": false,
+    "received_helpers": false,
+    "filesystem": false,
+    "external_messages_in_batch": false
+  },
+  "publication": "Prepared source ledger; fresh final parent and actual full published body checks recorded separately."
+}
