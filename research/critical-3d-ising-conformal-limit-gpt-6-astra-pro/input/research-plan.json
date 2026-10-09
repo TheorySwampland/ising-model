@@ -19,7 +19,7 @@
       "id": "O3",
       "goal": "Non-Gaussianity of the specified limiting field",
       "status": "open",
-      "gap": "The prescribed final-field non-Gaussianity remains open. P46 pays only the original target-neighbourhood localization error and retains the old conditional positive lower comparison. The exact long-arm mean GN23 still contains the actual exterior current mixture and s2/s-prime with no vanishing upper. Original positive odd-spin capture, total source-information payment, unconditional same-family completion and final-field transfer remain unproved. No global O3 equivalence is asserted."
+      "gap": "The same prescribed final-field non-Gaussianity remains open. P47 pays the original near-genealogy upper error without an initial moment assumption and rewrites an exact source-hit majorant. The full source-normalized long-arm event is still unpaid; J0 has no positive lower bound and X_hit may be infinite. Old H/IP-H/n_A lower premises, original positive odd capture, information payment and final-field transfer are unproved. No equivalence of O3 to a newly introduced remainder is claimed."
     },
     {
       "id": "O4",
@@ -5371,11 +5371,65 @@
         "work/review-p46-current-event-target-balls.md"
       ],
       "note": "GN18-24: standard factorial factorization is applied to the actual auxiliary (S triangle xy,empty) law given its full exterior. Four finite-ball kernels retain feasible sources {target} triangle T_odd and T_even, and all four partition sums. The critical conditional assertion passes fixed finite parity/integer vectors and exterior cylinders, then monotone class; only afterwards is global disconnection disintegrated. GN23 retains the true exterior marginal and original W4 G0 t^(n+1) zeta^2 L(s2/s-prime)|det| coefficient. Conditional independence is before imposing disconnection. GN24 small unnormalized spin response leaves unpaid inverse-source history occupation; neither a reset, independent-IIC law nor o(1) upper follows."
+    },
+    {
+      "id": "ORIGINAL_NS_CAPPED_CURRENT_TARGET_NEIGHBOURHOOD_ERROR",
+      "title": "Original full-current cap pays the target-neighbourhood error without an initial moment upper",
+      "status": "rechecked",
+      "targets": [
+        "O3"
+      ],
+      "requires": [
+        "ORIGINAL_NS_CURRENT_EVENT_TWO_BALL_LOCALIZATION",
+        "ORIGINAL_NS_DISAGREEMENT_ORIGINAL_TERMINAL_COMPLETION",
+        "ORIGINAL_NS_LIKELIHOOD_CROSSING_GUARD_MASS",
+        "CURRENT"
+      ],
+      "proofs": [
+        "work/ns-capped-target-neighbourhood-error.md",
+        "work/review-p47-capped-localization-and-source-hit.md"
+      ],
+      "note": "CGN1-11: credited CD9 completed cap pulled back to the unchanged original full-current sample; any actual-h near-genealogy error is at most min(M_R,Lambda b_R(L)), with optional old Holder bound only under IP-H. At the original logarithmic radius and Lambda=delta^(-theta), its upper error is O(delta^(1-theta) log^3(1/delta)) without H/IP-H. All old PQ/GN lower assumptions and the full source-normalized long-arm mean remain."
+    },
+    {
+      "id": "ORIGINAL_NS_QUERY_ROOT_SOURCE_HIT_RESUMMATION",
+      "title": "Full original Gaussian query-root resummation of the source-hit remainder",
+      "status": "rechecked",
+      "targets": [
+        "O3"
+      ],
+      "requires": [
+        "ORIGINAL_NS_FIXED_PREFIX_DOUBLE_ROOT_SOURCE_IDENTITY",
+        "ORIGINAL_NS_ANNEALED_SOURCE_HIT_REMAINDER_BOUND",
+        "ORIGINAL_NS_TARGET_BALL_CONDITIONAL_CURRENT_KERNEL",
+        "ORIGINAL_NS_DISAGREEMENT_ORIGINAL_TERMINAL_COMPLETION",
+        "ORIGINAL_NS_KILLED_SOURCE_CRITICAL_PASSAGE",
+        "CURRENT"
+      ],
+      "proofs": [
+        "work/ns-gaussian-query-root-source-hit-resummation.md",
+        "work/review-p47-capped-localization-and-source-hit.md"
+      ],
+      "note": "QP1-19: exact original no-through subcost J0<=ell+X_hit; finite integer-current cross-pair splitting and the full original Gaussian target resummation into two single-current rooted mixtures. Both ordered c evaluations, G0 L r0/s-prime, s2, g_out^2 and the actual deleted graph are retained. Per-prefix target sums are finite; the outer positive sum is extended and may be infinite. No lower bound for J0 or vanishing source-hit upper follows."
     }
   ],
-  "coverage": "Current P46: a complete new two-subject independent review adopts the original I_R localization to two growing intact target balls, a full-Gaussian calibration of the credited TH mechanism, and the exact four-factor interior-current specification given the actual auxiliary exterior. The original FD/CR choices, actual answered h and s2/s-prime weight remain. The existing same-family positive lower comparison survives; its premise is not newly proved. Whole I_R, positive capture, original information upper, final-field transfer and O1-O5 remain open. Fixed-L unchanged-reference original-plane fine-count KL is the sole challenger.",
+  "coverage": "Current P47: new complete four-subject independent review adopts CGN capped full-current neighbourhood error and QP exact full-Gaussian query-root source-hit resummation. Only the near-genealogy upper removes IP-H. QP retains both ordered coefficients, source denominators and actual deleted graph; the positive outer sum may be infinite and J0 has no lower bound. Existing conditional positive mass, full event upper, original capture/information and O1-O5 gaps remain. Peer IT is existing, SSW late-cost gap is separately credited, no additional route.",
   "review_date": "2026-10-09",
   "records": [
+    {
+      "title": "CGN1-11 original-law continuation",
+      "proof": "work/ns-capped-target-neighbourhood-error.md",
+      "source": "input/sources/ns-capped-target-neighbourhood-error.json",
+      "scope": "CGN1-11: credited CD9 completed cap pulled back to the unchanged original full-current sample; any actual-h near-genealogy error is at most min(M_R,Lambda b_R(L)), with optional old Holder bound only under IP-H. At the original logarithmic radius and Lambda=delta^(-theta), its upper error is O(delta^(1-theta) log^3(1/delta)) without H/IP-H. All old PQ/GN lower assumptions and the full source-normalized long-arm mean remain.",
+      "evidence_status": "written derivation prepared for publication; one new complete four-subject independent nonauthor PASS,29 analytic groups. Authors/source readers/hash checks add no votes. Remaining original mean, positive capture and O1-O5 stay open."
+    },
+    {
+      "title": "QP1-19 original-law continuation",
+      "proof": "work/ns-gaussian-query-root-source-hit-resummation.md",
+      "source": "input/sources/ns-gaussian-query-root-source-hit-resummation.json",
+      "scope": "QP1-19: exact original no-through subcost J0<=ell+X_hit; finite integer-current cross-pair splitting and the full original Gaussian target resummation into two single-current rooted mixtures. Both ordered c evaluations, G0 L r0/s-prime, s2, g_out^2 and the actual deleted graph are retained. Per-prefix target sums are finite; the outer positive sum is extended and may be infinite. No lower bound for J0 or vanishing source-hit upper follows.",
+      "evidence_status": "written derivation prepared for publication; one new complete four-subject independent nonauthor PASS,29 analytic groups. Authors/source readers/hash checks add no votes. Remaining original mean, positive capture and O1-O5 stay open."
+    },
     {
       "title": "Original current-event target-ball localization and exact conditional current kernel",
       "proof": "work/ns-current-event-target-balls.md",
@@ -6331,7 +6385,7 @@
   ],
   "current_route": {
     "active": "Original NS single-stop actual-active-pool positive capture in the prescribed critical Gaussian sourced-plus-vacuum experiment",
-    "next": "Continue payment of exactly GN23 = I_R^ball in the actual original answered completion and true exterior mixture. The paid target-neighbourhood error permits two separated intact growing balls, but local kernels and boundary sources do not identify an independent IIC law or remove s2/s-prime. Investigate the actual exterior connection/source-response cost or the existing true odd-spin capture interface; preserve original full Gaussian, CR/FD parameters, proper stops and all source normalizers. No conditional-prefix menu or third route. Fixed-L unchanged-reference original-plane fine-count KL remains the sole challenger.",
+    "next": "Continue payment of the actual GN/CGN I_ball and its source-normalized exterior mixture. QP gives J0<=ell+X_hit with an exact full Gaussian two-single-current sum, but J0 need not carry positive mass and X_hit may be infinite. Use actual completed h and cap to enlarge paid geometric regions, retain signed original-heavy response where possible, and address source-bearing exterior connections without resetting current laws or dropping s2/s-prime. Same parameters/stops/full Gaussian; no third route. Fixed-L unchanged-reference original-plane fine-count KL remains the only challenger.",
     "challenger": "Original-plane high-branch count entropy at fixed L, original unconditioned q, unrenormalized mu_dense and outer-volume-before-R-before-L order. P27 CB pays coarse entropy and reduces the rate to weighted within-bin KL, including all overflow. P28 SM local source conversion is common-hit only and its order-R worst-case allowance is insufficient; its product split is integrability-safe only with finite support cutoffs or paired limits. RP excludes direct half-record count-filtered positive Gram gluing but leaves fully endpoint-aggregated positivity unresolved. Do not start more graph catalogues or assume conditional reflection positivity. The original fine-count sublogarithmic rate and the distinct required physical/nonlinear or reflected positive gap remain open. P32 PI is a bounded author-scoped audit only: original-q one-site insertion leaves a singleton-normalizer and factorial allowance; it supplies no adopted fine-KL rate and is outside the GI/TP independent PASS. P37 PL is another bounded author-only attempt, archived with exact odd-path completion weights and the cubic plaquette normalizer obstruction. It has no independent-review adoption or new fine-count rate; no new route or conditional association premise is introduced.",
     "parked": "The ordinary-fold Gamma interface and its separated/all-pair/resampling refinements are preserved as available background, not a second active route. CR19 common-past loss and the complete critical-box transport remainder remain open; delta>=4 b_beta Gamma is one-sided. The global same-source A_w<=2delta_w and accepted-history entropy candidate also remain open. Generic coefficient-one group/root inverse conjectures and optional topology enumeration are not the active task. Native, augmented, collision, NS and allocation laws stay distinct. All O1/O2/O4/O5 retain their separate obligations."
   },
@@ -6446,7 +6500,8 @@
     "P43: all actual h and original heavy-answer continuations are retained. OC11 is used only on a predictable majorant, never inserted into an arbitrary terminal score. The new response budgets keep s_k^2 or s_k s_beta; no inverse-source cancellation is proved. Exact terminal infeasibility pays its response only, not all future fees on extinction. FE absolute integrability is fixed-cap, not a vanishing bound, and H(R-kappa) is not FD mass or original KL/TV. Original theta is not changed. Frozen author pending wording is preserved under the separate complete new four-target review. Peer334 B35 is report-only navigation, not new proof adoption. O1-O5 remain open.",
     "P44: actual h and all original laws/stops are retained. The positive bounded-response liminf requires the same existing family and already retained eventual n_A>=n0; no new theta restriction is needed for this lower bound. PQ alone does not give a fixed bounded-Q sector theorem. FP uses proper R_T for UI, finite initial C_alpha and old p in(1,2); neither a late R^p bound nor second initial moment is assumed. Linear absolute variation is an expectation bound, and endpoint potentials stay paired. Common-surviving crossing mass is not old n_A. No vanishing same-score upper, first-power/KL payment, source-factor removal or positive capture is established. Historical author pending bytes remain exact under a separate complete new review. Peer333 B118 is report-only navigation. O1-O5 remain open.",
     "P45: exactly two frozen targets newly independently reviewed,25 analytic groups. Source identities and complete root reads are not extra votes. CE9a pays H(chi-f), not H(chi) or H(f). Predictable shifted-heavy table values are not sampled post-answer scores. The proper T stop, crossing overshoot, terminal potential, e_A and all source factors remain. CE17 is a parity-prefix coefficient after ancillary magnitudes are integrated out; CE19 generally leaves a sourceful exterior. Neither SP terminal law, HG second-colour toggle, RI global matching nor FB deterministic separation may be substituted without its actual comparison and weight. Old guards and pending author bytes retain historical scope. All O1-O5 remain open.",
-    "P46: exactly two frozen subjects receive a new complete independent review; authors and hash/source readers add no votes. TH owns the prior neighbourhood mechanism and the q_*<=8delta calibration is not a stronger asymptotic radius result. Future complete-K exclusion is used only under actual h; CE17 receives predictable Far. GN20 is conditional on the actual full exterior before global disconnection, with all four boundary-source partitions retained. The exterior mixture, s2/s-prime, old n_A premise, original stops and full Gaussian remain. GN24 loses the mismatch telescope and does not pay history occupation. Later peer/primary navigation and finite source-comparison explorations are not extra adopted GN conclusions. O1-O5 remain open."
+    "P46: exactly two frozen subjects receive a new complete independent review; authors and hash/source readers add no votes. TH owns the prior neighbourhood mechanism and the q_*<=8delta calibration is not a stronger asymptotic radius result. Future complete-K exclusion is used only under actual h; CE17 receives predictable Far. GN20 is conditional on the actual full exterior before global disconnection, with all four boundary-source partitions retained. The exterior mixture, s2/s-prime, old n_A premise, original stops and full Gaussian remain. GN24 loses the mismatch telescope and does not pay history occupation. Later peer/primary navigation and finite source-comparison explorations are not extra adopted GN conclusions. O1-O5 remain open.",
+    "P47: four frozen author objects and one complete new nonauthor review,29 analytic groups; no reused vote. CD cap is lifted pathwise to full currents before a future Bad restriction. Only predictable scores use compensation; no CD14 future restriction. CGN removes IP-H only from the neighbourhood upper, not the old lower theorem. QP retains full Gaussian, two ordered c factors, G0 L r0/s-prime, s2 and g_out^2; positive prefix sums may be infinite, no J0 lower bound. IT is already existing and UI/NT unreviewed; SSW/peer334 later intake is not an additional proof premise. O1-O5 open."
   ],
   "recovery_manifest": "input/recovery/manifest.json",
   "schema_version": 3,
@@ -7097,8 +7152,8 @@
       "MMS"
     ]
   },
-  "continuation_report": "output/ns-current-event-target-balls-2026-10-09.md",
-  "continuation_sources": "input/sources/p46-current-event-target-balls.json",
-  "continuation_publication": "output/ns-current-event-target-balls-2026-10-09.md",
-  "continuation_publication_record": "output/ns-current-event-target-balls-2026-10-09.json"
+  "continuation_report": "output/ns-capped-localization-and-source-hit-2026-10-09.md",
+  "continuation_sources": "input/sources/p47-capped-localization-and-source-hit.json",
+  "continuation_publication": "output/ns-capped-localization-and-source-hit-2026-10-09.md",
+  "continuation_publication_record": "output/ns-capped-localization-and-source-hit-2026-10-09.json"
 }

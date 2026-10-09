@@ -2,11 +2,21 @@
 
 This existing unit studies the unchanged [full critical 3D Ising conformal-limit problem](input/problem.md). Its identity is **Ising 3.3.1** and its directory remains `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro`. Every other unit is equal-status evidence and read-only from this task. **All original O1–O5 remain open.**
 
-Start with the [current research plan](input/research-plan.json), [P46 handoff](output/ns-current-event-target-balls-2026-10-09.md) and [P26 frontier](work/continuation-frontier-p26-2026-10-08.md). The [generated status](output/status.md) contains the complete current proof map; the [catalogue](CATALOG.md) indexes all retained files. Historical proofs, corrections and publication receipts remain available there and in Git history.
+Start with the [current research plan](input/research-plan.json), [P47 handoff](output/ns-capped-localization-and-source-hit-2026-10-09.md) and [P26 frontier](work/continuation-frontier-p26-2026-10-08.md). The [generated status](output/status.md) contains the complete current proof map; the [catalogue](CATALOG.md) indexes all retained files. Historical proofs, corrections and publication receipts remain available there and in Git history.
 
 ## The original proposition
 
 The model is the infinite-volume free zero-field nearest-neighbor Ising state at beta_c on Z^3, with unit coupling. It requires one fixed exponent 1/2 < Delta_sigma < 1 and one fixed positive amplitude, convergence along every real mesh to a real tempered field with all Schwartz mixed moments, non-Gaussianity, the full scalar OS/clustering conjunction, and a smooth separated correlation hierarchy with normalized two-point function and every permitted Möbius map, including special conformal transformations. Variance normalization, a selected sequence, an auxiliary finite graph or a conditional field theorem does not close that conjunction.
+
+## P47: capped original neighbourhood error and full Gaussian source-hit resummation
+
+[CGN](work/ns-capped-target-neighbourhood-error.md) and [QP](work/ns-gaussian-query-root-source-hit-resummation.md) have one [new complete independent nonauthor review](work/review-p47-capped-localization-and-source-hit.md), exactly four frozen subjects: QP301/436 and CGN193/419 LF,29 analytic groups. Root and both contributors are authors, no extra votes. All original O1-O5 remain open.
+
+The credited CD pathwise cap, lifted to the original complete-current sample, pays the actual h target-neighbourhood restriction by min(M_R,Lambda b_R(L)). At the original logarithmic radius this is O(delta^(1-theta) log^3(1/delta)) without H/IP-H. Future Bad is never put inside a predictable-only compensator or CD14 proper-Q identity. The old PQ/GN lower comparison retains all original initial moment, n_A, discarded-query and common-survival hypotheses.
+
+QP defines the exact predictable no-through probability in the actual target-ball test exterior and its original subcost J0. The ordinary no-hit part is bounded by ell_R<=delta_R. Its positive source-hit remainder is resummed over all original Gaussian targets into two single-current endpoint mixtures on the actual deleted query graph. Both ordered c evaluations, G0 L r0/s-prime, s2 and g_out^2 remain. Per-prefix target sums are finite; the full positive outer prefix sum may still be infinite. J0<=I_ball does not supply J0 positive mass.
+
+The original long-arm mean and source-bearing exterior response remain unpaid. The existing peer IT almost-sure augmented-IIC intersection is credited, with its finite-window/finite-source/vacuum-removal gaps; root alternative UI and NT source mixture remain unreviewed exploration. Later SSW removes hypotheses only from the early original prefix loss and keeps its late response open. P48 author work is separately reviewed, not pre-adopted here. Continue the same actual-response route; fixed-L unchanged-reference original-plane fine-count KL remains the sole challenger.
 
 ## P46: the original current-event mean in two intact target balls
 

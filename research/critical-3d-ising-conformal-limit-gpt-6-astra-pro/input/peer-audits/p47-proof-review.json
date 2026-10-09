@@ -1,0 +1,1992 @@
+{
+  "schema": "ising-3.3.1-p47-complete-nonauthor-review-v1",
+  "status": "final_frozen_nonauthor_review",
+  "created_utc": "2026-10-09T12:26:48.099733+00:00",
+  "unit": "Ising 3.3.1",
+  "batch": "P47",
+  "reviewer": "/root/p42_nonauthor_review",
+  "verdict": "PASS",
+  "verdict_scope": "Exactly the four frozen QP/CGN manuscript and ledger subjects: the original weighted query-root resummation/ordinary-loss reduction and the capped original full-current neighbourhood upper. No vanishing bound for the remaining mean or O1-O5 closure is endorsed.",
+  "subject_count": 4,
+  "subjects": [
+    {
+      "path": "/workspace/scratch/f437ce306642/p47-gaussian-query-root-source-hit-resummation.md",
+      "bytes": 24253,
+      "raw_LF": 301,
+      "CR_bytes": 0,
+      "sha256": "102084434ad18d1595cecf78be54c543500bdbd3a9aa9b58e89131540696e622",
+      "git_blob_sha1": "b7b8275f14a27592db61d4ab9756834444fbb947",
+      "new_complete_personal_P47_read": true,
+      "personally_read_raw_LF_ranges": [
+        [
+          1,
+          151
+        ],
+        [
+          152,
+          301
+        ]
+      ],
+      "untruncated": true,
+      "matches_author_freeze": true
+    },
+    {
+      "path": "/workspace/scratch/f437ce306642/p47-gaussian-query-root-source-hit-resummation.json",
+      "bytes": 23254,
+      "raw_LF": 436,
+      "CR_bytes": 0,
+      "sha256": "863183cff2f0164a72de7f18aa3638fc22d467a0bbf5bb7a84c07959d86d741b",
+      "git_blob_sha1": "21d0757694f307a0490ce5ccf25503cef52579b2",
+      "new_complete_personal_P47_read": true,
+      "personally_read_raw_LF_ranges": [
+        [
+          1,
+          218
+        ],
+        [
+          219,
+          436
+        ]
+      ],
+      "untruncated": true,
+      "matches_author_freeze": true
+    },
+    {
+      "path": "/workspace/scratch/f437ce306642/p47-capped-original-target-neighbourhood.md",
+      "bytes": 14861,
+      "raw_LF": 193,
+      "CR_bytes": 0,
+      "sha256": "e1f9319f2c4d8fa8f5e7308321b36ae65b14b46610bf06b21c197a08acfb35a9",
+      "git_blob_sha1": "4e6934acc869258f221bc9c9e3b3313378217c04",
+      "new_complete_personal_P47_read": true,
+      "personally_read_raw_LF_ranges": [
+        [
+          1,
+          97
+        ],
+        [
+          98,
+          193
+        ]
+      ],
+      "untruncated": true,
+      "matches_author_freeze": true
+    },
+    {
+      "path": "/workspace/scratch/f437ce306642/p47-capped-original-target-neighbourhood.json",
+      "bytes": 20547,
+      "raw_LF": 419,
+      "CR_bytes": 0,
+      "sha256": "afe6f796bafb9ddcf79ba56c498a3a8e0c49bdc656a609f42f12c9193781fc3c",
+      "git_blob_sha1": "e66786b31a95f1e06ea37d593400778c3331a42d",
+      "new_complete_personal_P47_read": true,
+      "personally_read_raw_LF_ranges": [
+        [
+          1,
+          210
+        ],
+        [
+          211,
+          419
+        ]
+      ],
+      "untruncated": true,
+      "matches_author_freeze": true
+    }
+  ],
+  "complete_new_personal_read_of_all_subjects": true,
+  "both_author_ledgers_completely_read_and_strictly_parsed": true,
+  "all_four_subjects_rechecked_unchanged": true,
+  "all_subjects_rechecked_unchanged": true,
+  "required_mathematical_changes": [],
+  "open_mathematical_blockers": [],
+  "reviewer_contributed_candidate": false,
+  "reviewer_contributed_mathematical_repair": false,
+  "prior_review_vote_reused": false,
+  "mathematical_author_side": [
+    "/root",
+    "/root/p42_active_response",
+    "/root/p42_signed_bridge"
+  ],
+  "analytical_group_count": 29,
+  "analytical_group_breakdown": {
+    "QP": 16,
+    "CGN": 10,
+    "COMMON": 3
+  },
+  "analytical_groups": [
+    {
+      "id": "QP-A01",
+      "title": "The fixed-scale physical law and supported masks are unchanged",
+      "subject_scope": "QP1-QP4",
+      "verdict": "PASS within stated scope",
+      "independent_analytic_checks": [
+        "The original generating pair and independent ordered target pair each retain their covariance-weighted full Gaussian prior. Their product has the original four physical marks; only source boundaries cancel repetitions. The initial xi has mean E M_w^4/V^2<=3.",
+        "The source ratios are used only on supported k<nu<=T, with both original residual sources feasible. The old crossing, guard, retained FD test and logarithmic radius are definitions in this already constructed law. No strict threshold is passed through an unproved weak limit.",
+        "The loss h is an actual answered decrement. The bounds L<=1_A min(xi,R) and sum h<=1_A xi do not change the source law or normalize that finite measure to a probability."
+      ],
+      "scope_boundary": "QP12-QP19 require no new initial Lp assumption. Existing lower-comparison hypotheses remain where those separate results use them."
+    },
+    {
+      "id": "QP-A02",
+      "title": "The no-through probability is predictable and bounds only a subcost",
+      "subject_scope": "QP5-QP6",
+      "verdict": "PASS within stated scope",
+      "independent_analytic_checks": [
+        "Fix the prefix and ordered targets. The full exterior marginal is that of P_H^(S triangle X,empty), with all crossing edges outside the two interiors. Its no-through probability is a deterministic number for that prefix, so Far*r0 is predictable.",
+        "Any completed support path between the two balls has an exterior segment joining them: take the last visit to the first ball before its first ensuing visit to the second. Thus absence of an exterior component touching both balls prevents every inside completion from connecting the targets.",
+        "Consequently 0<=r0<=chi<=1 and 0<=J0<=I_ball<=3. The inequality gives no lower bound for J0 from a lower bound for I_ball."
+      ],
+      "scope_boundary": "The r0 test has second source empty; the actual proper N1 remainder has second source S2. No equality or reset of these laws is used."
+    },
+    {
+      "id": "QP-A03",
+      "title": "Both post-answer normalizers and the full graph survive at a nonbridge",
+      "subject_scope": "QP7 and the support before QP11",
+      "verdict": "PASS within stated scope",
+      "independent_analytic_checks": [
+        "Deleting a nonbridge leaves deterministic graph components unchanged. The original feasible sources and their endpoint toggles remain feasible; before T the target pair remains within one component. Hence N=ds and N-prime=ds-prime are positive.",
+        "The original/shifted first-colour Bernoulli difference is t|a0 b1-a1 b0|/(N N-prime); the unchanged second-colour factor does not add TV. The same edge restoration gives Delta=t[H_aux-g_D(E)g_D(X)]/d.",
+        "E triangle X is feasible even if the query and targets belong to different deterministic components. Cross-pair normalizers may then be zero and are handled separately."
+      ],
+      "scope_boundary": "Common forced nonseparating bridges have zero disagreement. A target-separating query is stopped before its answer; no nonbridge determinant is assigned to it."
+    },
+    {
+      "id": "QP-A04",
+      "title": "The actual parity-prefix coefficient has exactly the displayed cancellation",
+      "subject_scope": "QP8-QP10",
+      "verdict": "PASS within stated scope",
+      "independent_analytic_checks": [
+        "For a legal parity prefix the generating G_G(a,b) cancels its initial source partition, leaving w_a w_b t^n zeta_F^2 s s2/V. Deterministic query selection adds no separate probability.",
+        "Multiplying this by the true target prior and L v Far*r0, then using zeta_F=d zeta_(F+e), leaves the QP9 coefficient with c=mask G0 L r0/s-prime. Both factors d cancel, the first original s cancels, and s2/s-prime remains.",
+        "The failed mask is assigned zero before any division. The prefix sum is over the original legal nonbridge queries; target-dependent nu and tests remain inside c."
+      ],
+      "scope_boundary": "This is the parity-prefix coefficient after the common magnitude kernels are integrated out, not the probability of one prescribed integer-magnitude cylinder."
+    },
+    {
+      "id": "QP-A05",
+      "title": "The auxiliary root datum and exterior source weight retain their own law",
+      "subject_scope": "QP11 and the inherited SG11 identity",
+      "verdict": "PASS within stated scope",
+      "independent_analytic_checks": [
+        "The auxiliary law on D has sources (E triangle X,empty), different from both the r0 law on H and the actual original remainder. On u not connected to v its total source marks all lie in the two complete physical root components U.",
+        "The finite allocation identity expresses the minor as H_aux times the signed expectation of 1_Duv (-1)^|S intersect K_u| g_out^2. Resolving the complete root datum leaves two vacuum exterior currents; their S-outside-U feasibility probability is exactly g_out^2.",
+        "If S intersect U is odd, the exterior source is odd and g_out vanishes. Both currents, all disconnected exterior components and all original S marks are retained."
+      ],
+      "scope_boundary": "The set U in this identity is not the exterior sample defining r0. r0 remains a fixed scalar when this auxiliary expectation is taken."
+    },
+    {
+      "id": "QP-A06",
+      "title": "Only the no-hit contribution is paid by the ordinary covariance telescope",
+      "subject_scope": "QP12",
+      "verdict": "PASS within stated scope",
+      "independent_analytic_checks": [
+        "On S intersect U empty, GKS after deleting U gives g_out<=a0. Also a1>=a0 g_D(E), so N>=d a0. The no-hit contribution to (s-prime/s)v is at most t a0^2[H_aux-g_D(E)g_D(X)]/N^2<=Delta/d.",
+        "Set z=(L/R)1_E 1_Far r0 on supported queries and zero otherwise. It is predictable and in [0,1]. The original identity pi R=(w_x w_y/V)(s-prime/s) converts SG18 into the actual compensated J0.",
+        "Integrating the no-hit term against the complete original ordinary-loss measure gives at most ell_R, since d>=1 and z<=1. Its full Gaussian mass is the covariance telescope ell_R<=delta_R."
+      ],
+      "scope_boundary": "No mean query lifetime or new capture theorem is required for this ordinary-loss payment."
+    },
+    {
+      "id": "QP-A07",
+      "title": "The positive hit remainder is exact as a majorant and may be infinite",
+      "subject_scope": "QP13",
+      "verdict": "PASS within stated scope",
+      "independent_analytic_checks": [
+        "The remaining even source-hit part uses the absolute value only after the signed allocation identity. Substitution of the original prefix mass and z produces exactly c s2 H_aux E[1_Duv 1_|S intersect U|>=2 g_out^2].",
+        "The conversion z s2/s=c s2 follows from R=s-prime/(G0 s); it does not omit the shifted source denominator. The two normalizers in the original TV kernel were retained until this algebraic cancellation.",
+        "The resulting sum is nonnegative and extended. Finite J0 does not imply that removing its signed determinant cancellation leaves a finite X_hit."
+      ],
+      "scope_boundary": "The statement J0<=ell_R+X_hit is valid even when X_hit is infinite; the manuscript does not claim a fixed-R or uniform finiteness bound for it."
+    },
+    {
+      "id": "QP-A08",
+      "title": "The distinct-mark four-source split has coefficient one in each pairing",
+      "subject_scope": "QP14 finite proof",
+      "verdict": "PASS within stated scope",
+      "independent_analytic_checks": [
+        "At a fixed total integer current, labelled parallel edge copies identify allocation counts with solutions of the incidence equations over F2. Whenever a first boundary is feasible, its solutions are an affine translate of the same kernel; the count does not depend on that boundary.",
+        "The factorial weight of the total current times the number of labelled allocations accounts for all binomial multiplicities. After division by the squared vacuum partition sum, the left normalization is H_aux and the two right normalizations are the corresponding products of pair correlations.",
+        "On Duv with four distinct marks, even total-boundary parity forces exactly one target into each query-root component. Exactly one cross pairing is feasible, so the two right restricted masses add pointwise to the left mass with no factor two at this stage."
+      ],
+      "scope_boundary": "Only total-current functions are switched. No colour-specific component, current-support association or source monotonicity is asserted."
+    },
+    {
+      "id": "QP-A09",
+      "title": "The unmasked repeated-mark calibration and zero-normalizer cases are valid",
+      "subject_scope": "QP14 repeated cases and QP18",
+      "verdict": "PASS within stated scope",
+      "independent_analytic_checks": [
+        "If x=y, the total boundary is E and the u-v nonconnection event has zero mass. In each paired law the two currents connect through the common target, so the same restricted mass vanishes.",
+        "If x=u and x differs from y, then on Duv the component of v contains y. The allocation with first source u triangle x empty is feasible and the other is not. This includes y=v; exchanges cover the remaining target-query coincidences.",
+        "For a zero pair-normalizer product the corresponding unnormalized mass is zero; no conditional current probability with that source is requested. Physical roots are kept even when their formal sources cancel."
+      ],
+      "scope_boundary": "On the actual counted Far mask the four query/target vertices are distinct. The repeated cases are nevertheless retained for the full unmasked covariance calibration."
+    },
+    {
+      "id": "QP-A10",
+      "title": "The fixed-prefix critical split is justified by complete finite root data",
+      "subject_scope": "Section 4 before QP15",
+      "verdict": "PASS within stated scope",
+      "independent_analytic_checks": [
+        "The positive zero-count conditioning for finitely deleted edges constructs double vacuum on D from the critical base law. Fixed surviving T-join parity tilts have bounded positive densities and modify only finitely many support edges, so both paired source laws have only finite support components.",
+        "The two root components with all integer incident counts, including their zero cut, form a countable set of finite cylinder data. Their pointwise finite-box probabilities converge and the critical total mass is one, giving total variation of this complete rooted datum.",
+        "For a fixed U, the additional finite vertex/edge deletion gives convergence of g_out, bounded by one. Finite truncation of the root-data space then passes the required hit kernel equality. The same argument applies to each feasible cross-pair law."
+      ],
+      "scope_boundary": "No entire infinite-current TV limit, source-uniform radius bound or lifetime moment is claimed. r0 is defined directly in the critical H-law and is not passed through this weak limit."
+    },
+    {
+      "id": "QP-A11",
+      "title": "The rooted Gaussian partner measures are genuine single-current probabilities",
+      "subject_scope": "QP15",
+      "verdict": "PASS within stated scope",
+      "independent_analytic_checks": [
+        "At a fixed D and query root q, F_D,w(q)=sum_z w_z G_D(q,z) is at most W and at least w_q>0. Dividing by it therefore defines a probability.",
+        "Partners outside the root component have zero correlation weight and request no infeasible current law. At z=q the source is empty but the root is still physically marked.",
+        "The two draws in QP16 are independent single sourced currents on the actual D. Each draw does not include an additional vacuum current."
+      ],
+      "scope_boundary": "This auxiliary integration does not replace the physical target prior or the original generating-pair law."
+    },
+    {
+      "id": "QP-A12",
+      "title": "The full target contraction retains both ordered coefficients",
+      "subject_scope": "QP16",
+      "verdict": "PASS within stated scope",
+      "independent_analytic_checks": [
+        "Apply QP14 to the source-hit total-current function and first keep c(x,y) attached to its original ordered target pair. The first pairing produces F(u)F(v) E[H c(X1,X2)].",
+        "In the second pairing exchange the two summation labels, not the current-root labels. It produces the same product measure rooted at u,v with c(X2,X1). Their sum is exactly QP16.",
+        "The original initial event, L, observation, retained tests, s-prime and r0 are evaluated separately for each ordering. The original prefix beta and its generating weights are unchanged."
+      ],
+      "scope_boundary": "Neither symmetry of c nor replacement of the two evaluations by 2c is assumed. The two Gaussian potentials are factored explicitly, not cancelled."
+    },
+    {
+      "id": "QP-A13",
+      "title": "Per-prefix summability and outer Tonelli have different scopes",
+      "subject_scope": "QP16 summation and limit paragraph",
+      "verdict": "PASS within stated scope",
+      "independent_analytic_checks": [
+        "On the supported mask, c=(L/R)r0/s<=1/s. At a fixed prefix s>0, F<=W and the hit function is at most one; each full double target sum is therefore finite and absolutely summable.",
+        "One may cut only that summation while retaining the already constructed full-R V, delta, L, nu, retained tests and r0. The positive Gaussian tail bound at this fixed prefix licenses label exchange and restoration.",
+        "The outer original prefix/generating-mark sum is nonnegative. Tonelli identifies its two representations as extended integrals even if their common value is infinite."
+      ],
+      "scope_boundary": "Per-prefix absolute finiteness is not a uniform prefix estimate. No equality of unproved finite-volume infinite-horizon expectations is used."
+    },
+    {
+      "id": "QP-A14",
+      "title": "The unweighted covariance calibration has its exact factor two",
+      "subject_scope": "QP18",
+      "verdict": "PASS within stated scope",
+      "independent_analytic_checks": [
+        "For F=1, H_aux times the restricted no-connection probability equals H_aux-g_D(E)g_D(X), by the allocation feasibility identity.",
+        "Contracting all ordered targets gives Cov_D(M_w^2,sigma_u sigma_v). The two cross pairings contribute equally after full unweighted reindexing, yielding exactly 2F(u)F(v) times the paired nonconnection probability.",
+        "The sums include repeated targets and endpoint coincidences, for which QP14 was separately justified. Connection is in the full two-current union and may alternate between colours."
+      ],
+      "scope_boundary": "This unweighted symmetry does not remove the asymmetric c or source-hit weights in QP16. The paired mechanism is already credited to PI2 and PI8-10."
+    },
+    {
+      "id": "QP-A15",
+      "title": "The crude bound reproduces the old inverse-source occupation integral",
+      "subject_scope": "QP19",
+      "verdict": "PASS within stated scope",
+      "independent_analytic_checks": [
+        "Dropping the hit factor and using both c<=1/s turns QP16 into the prefactor t^(n+1) zeta_(F+e)^2 s2/s times the unweighted covariance, with the original generating weights and V^-2.",
+        "The full target covariance decrement for deleting e is t Cov_D(M_w^2,sigma_u sigma_v)/d. Multiplying the ordinary-loss measure by 1/(d s^2), then inserting mu_k and zeta_F=d zeta_(F+e), gives precisely the same coefficient.",
+        "The full ordinary-loss mass is ell_R, while its nonbridge restriction is at most ell_R. There is no estimate of the inverse-weighted integral from that total mass alone."
+      ],
+      "scope_boundary": "The weak-source retained conditions are upper source-correlation bounds, not a lower denominator bound. No smallness payment is claimed from QP19."
+    },
+    {
+      "id": "QP-A16",
+      "title": "The stated remaining query-root problem is kept within its actual law",
+      "subject_scope": "QP17 and final scope",
+      "verdict": "PASS within stated scope",
+      "independent_analytic_checks": [
+        "The expression retains s2, G0 L r0/s-prime, both ordered masks, and g_(D minus U)(S outside U)^2. The auxiliary four-source scalar alone cancels under the split.",
+        "The physically adjacent query roots have their edge and all previous queried edges removed in D; the intact balls are around the targets. No whole-lattice or independent augmented-IIC estimate is transferred to this deleted graph.",
+        "When u belongs to S, a nonzero exterior weight forces the positive number of S marks in U to be even, hence at least two. The hit indicator then does not supply an extra rare event."
+      ],
+      "scope_boundary": "No lower bound for J0, finiteness or vanishing of X_hit, or resulting upper bound for I_ball is asserted."
+    },
+    {
+      "id": "CGN-A01",
+      "title": "The full-current pullback preserves the original record experiment",
+      "subject_scope": "CGN1-CGN3",
+      "verdict": "PASS within stated scope",
+      "independent_analytic_checks": [
+        "The full sample already contains the original generating marks and two integer currents with sources (a triangle b,empty). The ordinary parity-record map has exactly the OC/CD original pushforward; the independent target pair remains joint and ordered.",
+        "R and xi are those of the proper original first-shift finite measure, and the unchanged CR observation satisfies nu<=T. The first query whose answer would separate the targets is not observed.",
+        "The common product is initialized at 1_A xi and frozen after nu. The supported-answer convention, common second-colour kernel and original continuation are preserved."
+      ],
+      "scope_boundary": "The new full-current lift adds no current, changes no mark law and creates no common post-T likelihood."
+    },
+    {
+      "id": "CGN-A02",
+      "title": "The completed cap holds pathwise, including overshoots and arbitrary bounded selectors",
+      "subject_scope": "CGN4",
+      "verdict": "PASS within stated scope",
+      "independent_analytic_checks": [
+        "If a selected loss is positive, the first such natural-number index j is before nu. Its L_j is at most the pre-answer R_j<=Lambda. The sum of all later selected decrements is at most the total later decrease L_j-L_nu.",
+        "Independently, the full decrease is at most 1_A xi and vanishes outside A. These two bounds give 1_A min(xi,Lambda). The same reasoning works for any realised selector sequence in [0,1], so no predictability is needed for this inequality.",
+        "Increasing partial sums cover a countable series. Under the exact priority, xi>Lambda already stops at zero; a last retained answer can overshoot in R but cannot increase L."
+      ],
+      "scope_boundary": "This cap is CD9-10, credited and reconstructed. It is not a pathwise bound for sum L v or for J_g/R_T."
+    },
+    {
+      "id": "CGN-A03",
+      "title": "A future cluster score is multiplied only after the pointwise cap is lifted",
+      "subject_scope": "CGN5",
+      "verdict": "PASS within stated scope",
+      "independent_analytic_checks": [
+        "The cap is uniform over bounded selectors on each supported original path. Pulling the record bound to the existing full-current sample and multiplying any nonnegative measurable full-current score F gives E[J_g F]<=Lambda E[F].",
+        "The complete marked union component K need not be determined by the terminal parity record. This is why a direct invocation of the record-score formula CD11 would not suffice; the preceding pathwise lift does.",
+        "A further future-dependent restriction is a smaller P_full-based measure. Its conditioned future law need not be the unchanged unfiltered original continuation."
+      ],
+      "scope_boundary": "No proper-Q identity, inverse moment or compensator inside the future event is used."
+    },
+    {
+      "id": "CGN-A04",
+      "title": "The actual completed kernel remains distinct from the predictable compensator",
+      "subject_scope": "CGN3-CGN5 and the CD-v2 clarification",
+      "verdict": "PASS within stated scope",
+      "independent_analytic_checks": [
+        "On an original-supported answer the decrement equals L(p-q)_+/p. For predictable g this gives the original-heavy answer and the original continuation through ordinary tau, precisely OC9-13.",
+        "Only for a predictable entire score does its conditional mean become L TV(p,q). A future K event or a general full-current restriction is not inserted into that identity.",
+        "CD14 requires the completed density and score to lie in the common T observation. CGN does not apply it to Bad_L. The resolved CD-v2 distinction between P-based future restrictions and a proper-Q integral is retained."
+      ],
+      "scope_boundary": "Reading the complete peer review supplies its historical scope; it does not make that peer vote a new CGN review."
+    },
+    {
+      "id": "CGN-A05",
+      "title": "The probability bound is that of the same complete original cluster",
+      "subject_scope": "CGN6-CGN7",
+      "verdict": "PASS within stated scope",
+      "independent_analytic_checks": [
+        "The original queried genealogy is contained in the same complete marked generating component K. A failed Far condition at a prefix consequently implies the full-sample Bad_L event.",
+        "GN8 uses the actual independent joint target pair and its correct marginal. The two coordinates need not be independent. Its clipped union bound is b_R(L)=min(1,2(2L+3)^3 q_*).",
+        "GN9 is the established all-real Gaussian q_*<=8 delta_R calibration, so the constant sixteen follows without an additional moment assumption or a new source law."
+      ],
+      "scope_boundary": "Chi is a bounded fixed-prefix test probability, not a disconnection indicator in the originally sampled generating currents."
+    },
+    {
+      "id": "CGN-A06",
+      "title": "The near-genealogy loss has the stated two upper bounds and optional old third bound",
+      "subject_scope": "CGN8",
+      "verdict": "PASS within stated scope",
+      "independent_analytic_checks": [
+        "The whole lost answered sum is bounded pathwise by (sum h)1_Bad, then by Lambda 1_Bad through CGN4. Expectation gives Lambda b_R(L) with no independence between xi and Bad.",
+        "The same lost sum is at most sum h, whose actual mean is M_R. Combining gives min(M_R,Lambda b_R(L)). Both I and I_far are finite since their scores lie in [0,1].",
+        "Under the old initial IP-H bound only, Holder additionally gives B_p b_R(L)^(1-1/p). Taking the minimum of these valid upper bounds is legitimate."
+      ],
+      "scope_boundary": "Only this optional third member uses IP-H; no second moment or late-density estimate is introduced."
+    },
+    {
+      "id": "CGN-A07",
+      "title": "The retained logarithmic radius gives the claimed no-IP-H upper error",
+      "subject_scope": "CGN9",
+      "verdict": "PASS within stated scope",
+      "independent_analytic_checks": [
+        "The old parameter range ensures gamma>0 and theta<1. The stated positive-deficit small-scale restriction gives an integer L_delta>=1, with L_delta=O(log(1/delta_R)).",
+        "Multiplying b_R(L_delta)<=16(2L_delta+3)^3 delta_R by the original Lambda_R=delta_R^(-theta) gives the displayed constant and O(delta_R^(1-theta) log^3(1/delta_R)) error tending to zero.",
+        "No CR stop, FD mark test, Gaussian cutoff or parameter family is reselected. The previous target separation and intact incident layers therefore continue to hold."
+      ],
+      "scope_boundary": "The upper estimate does not need H or IP-H. A positive-deficit collapse family is not constructed, and those assumptions are not removed from separate lower results."
+    },
+    {
+      "id": "CGN-A08",
+      "title": "Only the final error term in the existing conditional lower comparison changes",
+      "subject_scope": "CGN10",
+      "verdict": "PASS within stated scope",
+      "independent_analytic_checks": [
+        "The same I>=E sum h f inequality and PQ/GN lower comparison precede the neighbourhood subtraction. Replacing that last subtraction by the minimum of the three established near-error bounds gives CGN10.",
+        "The original n_A, ell_R, d_A, discarded-query mass, terminal common-survival term, initial moment constant and same-family assumptions remain. No n_A is defined after the Far restriction.",
+        "The positive liminf still requires the old family and eventual n_A>=n0>0. Its proof is not converted into an unconditional or no-IP-H lower theorem."
+      ],
+      "scope_boundary": "The new completed cap pays the neighbourhood upper error only; it does not supply the other lower-bound hypotheses."
+    },
+    {
+      "id": "CGN-A09",
+      "title": "The original remaining source-normalized mean is unchanged",
+      "subject_scope": "CGN11",
+      "verdict": "PASS within stated scope",
+      "independent_analytic_checks": [
+        "The displayed prefix coefficient agrees with GN18/23: all four Gaussian marks, G0, t^(n+1), zeta^2, retained/Far masks, L, s2/s-prime, the determinant and actual exterior integral remain.",
+        "The exterior integral is normalized under the true GN test marginal, with all four finite-ball source partitions. The cap does not identify it with an ordinary terminal spin score.",
+        "CD12 bounds original terminal variance, but no comparison from that score to this auxiliary response or to r0 is supplied."
+      ],
+      "scope_boundary": "The source denominator, exterior mixture and the long-arm mean remain unpaid; there is no new original TV/KL or odd-capture theorem."
+    },
+    {
+      "id": "CGN-A10",
+      "title": "The direct critical definition avoids an unproved threshold or future-event limit",
+      "subject_scope": "Section 6 and degenerate cases",
+      "verdict": "PASS within stated scope",
+      "independent_analytic_checks": [
+        "At each fixed real R the existing current law is constructed first; nu and all strict critical thresholds are then evaluated in that law. The cap is algebra on actual finite prefixes and extends by nonnegative sums.",
+        "The full-current event is handled after the record map, rather than as a limit of nonlocal finite-box indicators. The logarithmic radius remains finite at every fixed positive delta_R.",
+        "At a=b the nominal trace has zero queries while K retains its genuine marked current component. At x=y the target source change and cost vanish. Common forced answers and initial or final crossing cases keep their stated zero/contribution conventions."
+      ],
+      "scope_boundary": "No mean lifetime, source-uniform outer-box rate, new current/FK coupling or alternative completion is needed."
+    },
+    {
+      "id": "COMMON-A01",
+      "title": "The four frozen targets received one new independent review",
+      "subject_scope": "Both complete manuscripts and ledgers",
+      "verdict": "PASS within stated scope",
+      "independent_analytic_checks": [
+        "All four author subjects were personally newly read in full at the recorded ranges; both ledgers were strictly parsed with duplicate-key rejection. Every displayed QP1-19 and CGN1-11 claim and the unnumbered arguments were considered.",
+        "Root, p42_active_response and p42_signed_bridge are authors of the mathematical application. No author check or previous P42-P46/CD vote counts as this review. I supplied no candidate mathematics or repair.",
+        "The original author pending status, old remote reports and frozen source-reading histories are preserved verbatim. Metadata identities are counted separately from the analytical groups."
+      ],
+      "scope_boundary": "A full source-body read does not imply a fresh full audit of all its linked primary or peer proofs."
+    },
+    {
+      "id": "COMMON-A02",
+      "title": "The dependency and provenance scopes avoid circular or unused adoption",
+      "subject_scope": "Source ledgers and source ownership",
+      "verdict": "PASS within stated scope",
+      "independent_analytic_checks": [
+        "QP uses SG/OC/CE/GN/KS and reconstructs the cross-pair and Gaussian identities, crediting the earlier PI mechanism. It does not need CGN or CD. CGN uses the existing CD cap and GN probability/lower interfaces; it does not need QP.",
+        "The peer CD body and complete old review were freshly fetched at the specified immutable commit and fully read personally. The published four-line navigation prefix was checked to leave the exact v2 body bound by that review. This remains a source-identity check, not another proof vote.",
+        "The AO/IF/Panis/ADC preparation, UI/IT deduplication, NT191 and later radius exploration are not a fifth target or new adopted premise. Author-only BFA and unused-file navigation declarations remain attributed, without invented personal reads."
+      ],
+      "scope_boundary": "The peer source-body retrieval is a personal immutable-file read, not a fresh branch-head, tree or publication audit. Root remote reports remain separately attributed."
+    },
+    {
+      "id": "COMMON-A03",
+      "title": "The actual progress and all original open obligations are stated accurately",
+      "subject_scope": "Both final scope sections",
+      "verdict": "PASS within stated scope",
+      "independent_analytic_checks": [
+        "QP pays the ordinary no-hit part and exposes an exact full-Gaussian source-hit majorant. CGN pays the near-genealogy restriction by a capped original density with no initial Lp needed for that upper estimate.",
+        "Neither statement bounds the remaining long-arm/source-hit mean by a vanishing quantity. J0 has no lower bound and X_hit may be infinite; the original conditional positive comparison retains its full assumptions.",
+        "There is no pure-power normalization, all-real unique field and full moment limit, non-Gaussian final field, full OS/Euclidean/clustering conjunction or conformal hierarchy proved by this batch."
+      ],
+      "scope_boundary": "O1-O5 remain OPEN. No mathematical program, enumeration, simulation, symbolic checker or formal assistant was used."
+    }
+  ],
+  "nonmathematical_identity_check_count": 17,
+  "identity_check_breakdown": {
+    "source_identities": 13,
+    "GN_canonical_frozen_equivalence": 1,
+    "author_ledger_proof_bindings": 2,
+    "CD_published_body_frozen_v2_binding": 1,
+    "four_subject_rechecks_separate": 4,
+    "two_preparation_guards_separate": 2
+  },
+  "source_and_binding_checks": [
+    {
+      "label": "SG",
+      "kind": "source identity",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-source-hit-genealogy-and-prefix-cost.md",
+        "bytes": 23624,
+        "raw_LF": 326,
+        "CR_bytes": 0,
+        "sha256": "0ff716549343c585956bed5b0035483c454b472e42e08cda125fee1a51adf7d1",
+        "git_blob_sha1": "590a3900de59e1e2682b98e6918afaaf5648c1ff"
+      },
+      "matches": true,
+      "mathematical_proof": false
+    },
+    {
+      "label": "OC",
+      "kind": "source identity",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-original-completion-energy-audit.md",
+        "bytes": 16855,
+        "raw_LF": 245,
+        "CR_bytes": 0,
+        "sha256": "e365c67dcc2ae7a7300d78b09122a8e4a8ffd68db2948c72299356fda8bf4a2e",
+        "git_blob_sha1": "79f2f14400cfec18b23600f6f494dfbbf6b2b015"
+      },
+      "matches": true,
+      "mathematical_proof": false
+    },
+    {
+      "label": "GN",
+      "kind": "source identity",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-current-event-target-balls.md",
+        "bytes": 28080,
+        "raw_LF": 468,
+        "CR_bytes": 0,
+        "sha256": "daa06b8ee132dd113f193e2045102ecdfdc6f9a0d6c63bc5821f76382a9e8deb",
+        "git_blob_sha1": "b25a381f08b384dc9a663890d1250539ff45ea0a"
+      },
+      "matches": true,
+      "mathematical_proof": false
+    },
+    {
+      "label": "CE",
+      "kind": "source identity",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-bounded-response-current-event.md",
+        "bytes": 27373,
+        "raw_LF": 350,
+        "CR_bytes": 0,
+        "sha256": "3384ab0d9ac68ed0190a42fb631da7722853a1da3de7dca09718a3bbb4842210",
+        "git_blob_sha1": "6a2fa624bb439879c99a224837abe566b779cc5c"
+      },
+      "matches": true,
+      "mathematical_proof": false
+    },
+    {
+      "label": "KS",
+      "kind": "source identity",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md",
+        "bytes": 17637,
+        "raw_LF": 146,
+        "CR_bytes": 0,
+        "sha256": "02442e4616a29df4418a4bb0e3f8c465c247ae44a659abf51932d4240da0e6eb",
+        "git_blob_sha1": "4a6364627a0be2342d4c55373f211c8c0470926e"
+      },
+      "matches": true,
+      "mathematical_proof": false
+    },
+    {
+      "label": "CRE",
+      "kind": "source identity",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-rooted-exhaustion.md",
+        "bytes": 19603,
+        "raw_LF": 188,
+        "CR_bytes": 0,
+        "sha256": "cb155da3998c6a3e50f5e17fbcbfa2f643a273e580240ce64a0e8b829ecbb8fe",
+        "git_blob_sha1": "80f1efb1dfe6736699dc7748a88baeee593bdf58"
+      },
+      "matches": true,
+      "mathematical_proof": false
+    },
+    {
+      "label": "PI",
+      "kind": "source identity",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/physical-iic-deficit-interface.md",
+        "bytes": 22382,
+        "raw_LF": 375,
+        "CR_bytes": 0,
+        "sha256": "d425ff3172e94bb45d92f7eaaccb317e4985c7e0c56860e63061055665b5e62d",
+        "git_blob_sha1": "4d2714ab3fabe34025249f972edcc2debc9e6768"
+      },
+      "matches": true,
+      "mathematical_proof": false
+    },
+    {
+      "label": "CR",
+      "kind": "source identity",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-likelihood-crossing-information.md",
+        "bytes": 24158,
+        "raw_LF": 323,
+        "CR_bytes": 0,
+        "sha256": "44600a8e3c4ad24a9244f6006e6d233cbbbfd5aad317dfb9e3053f2b4d1486d8",
+        "git_blob_sha1": "1d0474096ce27079b33dad2f3cb36385c39ef168"
+      },
+      "matches": true,
+      "mathematical_proof": false
+    },
+    {
+      "label": "FD",
+      "kind": "source identity",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-common-prefix-source-disagreement.md",
+        "bytes": 21911,
+        "raw_LF": 333,
+        "CR_bytes": 0,
+        "sha256": "13ded3d6fbaca035766c2a851257122d5b02a95e42c60407fe79a427639ed28a",
+        "git_blob_sha1": "67162bafa166810951aa1843934fef8871031039"
+      },
+      "matches": true,
+      "mathematical_proof": false
+    },
+    {
+      "label": "PQ",
+      "kind": "source identity",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-bounded-prefix-response-comparison.md",
+        "bytes": 23178,
+        "raw_LF": 344,
+        "CR_bytes": 0,
+        "sha256": "7e02325b9fb52d54d14ff3f331b05850755a8c4beafbf3b45395f589f19e5a06",
+        "git_blob_sha1": "7a76d3fc509bd189691b52dfcafc95068150f138"
+      },
+      "matches": true,
+      "mathematical_proof": false
+    },
+    {
+      "label": "IH",
+      "kind": "source identity",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-predictable-prefix-information.md",
+        "bytes": 26198,
+        "raw_LF": 420,
+        "CR_bytes": 0,
+        "sha256": "dfc1b428c981d08ccbaad729e89b4584d65df1e51383f74f860dca982fe11a19",
+        "git_blob_sha1": "20a46f1520944cf769ff1b7f05be05c2660df841"
+      },
+      "matches": true,
+      "mathematical_proof": false
+    },
+    {
+      "label": "CD",
+      "kind": "source identity",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/p47-review-source-cd-v2.md",
+        "bytes": 20451,
+        "raw_LF": 209,
+        "CR_bytes": 0,
+        "sha256": "d4e9ebfbd482d8fae981d06dffa63c232d0d6ea79257bd75b6c8eecc2cabeb2b",
+        "git_blob_sha1": "2571f1fd42ba0e35835edc1f96a17e1487b91c5d"
+      },
+      "matches": true,
+      "mathematical_proof": false
+    },
+    {
+      "label": "CD-review",
+      "kind": "source identity",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/p47-review-source-cd-review.md",
+        "bytes": 18496,
+        "raw_LF": 87,
+        "CR_bytes": 0,
+        "sha256": "14dd723f66f377314198832bf790e8863d5f4736ae00028310367074c6446c11",
+        "git_blob_sha1": "cd85b100634c7d3da64d4bbf90bf03ea2cd4c2da"
+      },
+      "matches": true,
+      "mathematical_proof": false
+    },
+    {
+      "label": "GN canonical/frozen scratch equality",
+      "kind": "unchanged-copy binding",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/p46-original-genealogy-neighbourhood.md",
+        "bytes": 28080,
+        "raw_LF": 468,
+        "CR_bytes": 0,
+        "sha256": "daa06b8ee132dd113f193e2045102ecdfdc6f9a0d6c63bc5821f76382a9e8deb",
+        "git_blob_sha1": "b25a381f08b384dc9a663890d1250539ff45ea0a"
+      },
+      "matches": true,
+      "mathematical_proof": false
+    },
+    {
+      "label": "QP own-proof binding",
+      "kind": "author-ledger proof binding",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/p47-gaussian-query-root-source-hit-resummation.md",
+        "bytes": 24253,
+        "raw_LF": 301,
+        "CR_bytes": 0,
+        "sha256": "102084434ad18d1595cecf78be54c543500bdbd3a9aa9b58e89131540696e622",
+        "git_blob_sha1": "b7b8275f14a27592db61d4ab9756834444fbb947"
+      },
+      "matches": true,
+      "mathematical_proof": false
+    },
+    {
+      "label": "CGN own-proof binding",
+      "kind": "author-ledger proof binding",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/p47-capped-original-target-neighbourhood.md",
+        "bytes": 14861,
+        "raw_LF": 193,
+        "CR_bytes": 0,
+        "sha256": "e1f9319f2c4d8fa8f5e7308321b36ae65b14b46610bf06b21c197a08acfb35a9",
+        "git_blob_sha1": "4e6934acc869258f221bc9c9e3b3313378217c04"
+      },
+      "matches": true,
+      "mathematical_proof": false
+    },
+    {
+      "label": "CD published-body/frozen-v2 identity",
+      "kind": "four navigation lines excluded in memory only",
+      "body_identity": {
+        "bytes": 19485,
+        "raw_LF": 205,
+        "CR_bytes": 0,
+        "sha256": "da6d4d31c0cbc7fa1027017a8a27ea7e9cff95ece946fc8b8636d3755bfb9007",
+        "git_blob_sha1": "c50f99024ca763bb19d40e05875285f0ffab6672"
+      },
+      "bound_review_source": "/workspace/scratch/f437ce306642/p47-review-source-cd-review.md",
+      "matches": true,
+      "mathematical_proof": false
+    }
+  ],
+  "personal_source_reading": [
+    {
+      "label": "SG",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-source-hit-genealogy-and-prefix-cost.md",
+        "bytes": 23624,
+        "raw_LF": 326,
+        "CR_bytes": 0,
+        "sha256": "0ff716549343c585956bed5b0035483c454b472e42e08cda125fee1a51adf7d1",
+        "git_blob_sha1": "590a3900de59e1e2682b98e6918afaaf5648c1ff"
+      },
+      "fresh_P47_personally_read_raw_LF_ranges": [
+        [
+          1,
+          165
+        ],
+        [
+          166,
+          326
+        ]
+      ],
+      "fresh_whole_body_read": true,
+      "prior_same_reviewer_reads": [
+        {
+          "batch": "P43",
+          "ranges": [
+            [
+              1,
+              326
+            ]
+          ]
+        },
+        {
+          "batch": "P46",
+          "ranges": [
+            [
+              1,
+              160
+            ],
+            [
+              161,
+              326
+            ]
+          ]
+        }
+      ],
+      "cumulative_personal_whole_body_read": true,
+      "role": "Direct finite allocation, critical root-data and original weighted loss interface.",
+      "another_agents_reading_credited": false,
+      "old_vote_reused": false
+    },
+    {
+      "label": "OC",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-original-completion-energy-audit.md",
+        "bytes": 16855,
+        "raw_LF": 245,
+        "CR_bytes": 0,
+        "sha256": "e365c67dcc2ae7a7300d78b09122a8e4a8ffd68db2948c72299356fda8bf4a2e",
+        "git_blob_sha1": "79f2f14400cfec18b23600f6f494dfbbf6b2b015"
+      },
+      "fresh_P47_personally_read_raw_LF_ranges": [
+        [
+          49,
+          140
+        ]
+      ],
+      "fresh_whole_body_read": false,
+      "prior_same_reviewer_reads": [
+        {
+          "batch": "P42",
+          "ranges": [
+            [
+              1,
+              245
+            ]
+          ]
+        }
+      ],
+      "cumulative_personal_whole_body_read": true,
+      "role": "Direct actual completion and predictable-only compensation; old complete personal body reused for the remainder.",
+      "another_agents_reading_credited": false,
+      "old_vote_reused": false
+    },
+    {
+      "label": "GN",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-current-event-target-balls.md",
+        "bytes": 28080,
+        "raw_LF": 468,
+        "CR_bytes": 0,
+        "sha256": "daa06b8ee132dd113f193e2045102ecdfdc6f9a0d6c63bc5821f76382a9e8deb",
+        "git_blob_sha1": "b25a381f08b384dc9a663890d1250539ff45ea0a"
+      },
+      "fresh_P47_personally_read_raw_LF_ranges": [
+        [
+          200,
+          432
+        ]
+      ],
+      "fresh_whole_body_read": false,
+      "prior_same_reviewer_reads": [
+        {
+          "batch": "P46",
+          "ranges": [
+            [
+              1,
+              156
+            ],
+            [
+              157,
+              312
+            ],
+            [
+              313,
+              468
+            ]
+          ],
+          "actual_read_path": "/workspace/scratch/f437ce306642/p46-original-genealogy-neighbourhood.md"
+        }
+      ],
+      "cumulative_personal_whole_body_read": true,
+      "role": "Direct neighbourhood probability, exact lower comparison and actual exterior law; canonical bytes equal frozen P46 proof.",
+      "another_agents_reading_credited": false,
+      "old_vote_reused": false
+    },
+    {
+      "label": "CE",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-bounded-response-current-event.md",
+        "bytes": 27373,
+        "raw_LF": 350,
+        "CR_bytes": 0,
+        "sha256": "3384ab0d9ac68ed0190a42fb631da7722853a1da3de7dca09718a3bbb4842210",
+        "git_blob_sha1": "6a2fa624bb439879c99a224837abe566b779cc5c"
+      },
+      "fresh_P47_personally_read_raw_LF_ranges": [],
+      "fresh_whole_body_read": false,
+      "prior_same_reviewer_reads": [
+        {
+          "batch": "P45",
+          "ranges": [
+            [
+              1,
+              180
+            ],
+            [
+              181,
+              350
+            ]
+          ]
+        },
+        {
+          "batch": "P46",
+          "ranges": [
+            [
+              1,
+              175
+            ],
+            [
+              176,
+              350
+            ]
+          ]
+        }
+      ],
+      "cumulative_personal_whole_body_read": true,
+      "role": "Own unchanged complete prior reading reused for actual chi and current-event law.",
+      "another_agents_reading_credited": false,
+      "old_vote_reused": false
+    },
+    {
+      "label": "KS",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md",
+        "bytes": 17637,
+        "raw_LF": 146,
+        "CR_bytes": 0,
+        "sha256": "02442e4616a29df4418a4bb0e3f8c465c247ae44a659abf51932d4240da0e6eb",
+        "git_blob_sha1": "4a6364627a0be2342d4c55373f211c8c0470926e"
+      },
+      "fresh_P47_personally_read_raw_LF_ranges": [
+        [
+          1,
+          146
+        ]
+      ],
+      "fresh_whole_body_read": true,
+      "prior_same_reviewer_reads": [
+        {
+          "batch": "P42",
+          "ranges": [
+            [
+              1,
+              146
+            ]
+          ]
+        },
+        {
+          "batch": "P45",
+          "ranges": [
+            [
+              1,
+              95
+            ]
+          ]
+        },
+        {
+          "batch": "P46",
+          "ranges": [
+            [
+              1,
+              146
+            ]
+          ]
+        }
+      ],
+      "cumulative_personal_whole_body_read": true,
+      "role": "Fresh complete P47 preparation read; fixed source/deletion critical construction directly used.",
+      "another_agents_reading_credited": false,
+      "old_vote_reused": false,
+      "fresh_read_stage": "P47 source preparation before the four targets were received"
+    },
+    {
+      "label": "CRE",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-rooted-exhaustion.md",
+        "bytes": 19603,
+        "raw_LF": 188,
+        "CR_bytes": 0,
+        "sha256": "cb155da3998c6a3e50f5e17fbcbfa2f643a273e580240ce64a0e8b829ecbb8fe",
+        "git_blob_sha1": "80f1efb1dfe6736699dc7748a88baeee593bdf58"
+      },
+      "fresh_P47_personally_read_raw_LF_ranges": [],
+      "fresh_whole_body_read": false,
+      "prior_same_reviewer_reads": [
+        {
+          "batch": "P46",
+          "ranges": [
+            [
+              1,
+              94
+            ],
+            [
+              95,
+              188
+            ]
+          ]
+        }
+      ],
+      "cumulative_personal_whole_body_read": true,
+      "role": "Own unchanged complete prior root-law construction read, through KS/SG.",
+      "another_agents_reading_credited": false,
+      "old_vote_reused": false
+    },
+    {
+      "label": "PI",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/physical-iic-deficit-interface.md",
+        "bytes": 22382,
+        "raw_LF": 375,
+        "CR_bytes": 0,
+        "sha256": "d425ff3172e94bb45d92f7eaaccb317e4985c7e0c56860e63061055665b5e62d",
+        "git_blob_sha1": "4d2714ab3fabe34025249f972edcc2debc9e6768"
+      },
+      "fresh_P47_personally_read_raw_LF_ranges": [
+        [
+          1,
+          116
+        ]
+      ],
+      "fresh_whole_body_read": false,
+      "prior_same_reviewer_reads": [],
+      "cumulative_personal_whole_body_read": false,
+      "role": "Selected prior-mechanism attribution, PI2 and PI8-10; no full PI375 read or IIC hypothesis adoption.",
+      "another_agents_reading_credited": false,
+      "old_vote_reused": false
+    },
+    {
+      "label": "CR",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-likelihood-crossing-information.md",
+        "bytes": 24158,
+        "raw_LF": 323,
+        "CR_bytes": 0,
+        "sha256": "44600a8e3c4ad24a9244f6006e6d233cbbbfd5aad317dfb9e3053f2b4d1486d8",
+        "git_blob_sha1": "1d0474096ce27079b33dad2f3cb36385c39ef168"
+      },
+      "fresh_P47_personally_read_raw_LF_ranges": [
+        [
+          1,
+          155
+        ]
+      ],
+      "fresh_whole_body_read": false,
+      "prior_same_reviewer_reads": [
+        {
+          "batch": "P43",
+          "ranges": [
+            [
+              1,
+              323
+            ]
+          ]
+        }
+      ],
+      "cumulative_personal_whole_body_read": true,
+      "role": "Fresh exact observation/cap/guard scope; old complete personal body retained.",
+      "another_agents_reading_credited": false,
+      "old_vote_reused": false
+    },
+    {
+      "label": "FD",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-common-prefix-source-disagreement.md",
+        "bytes": 21911,
+        "raw_LF": 333,
+        "CR_bytes": 0,
+        "sha256": "13ded3d6fbaca035766c2a851257122d5b02a95e42c60407fe79a427639ed28a",
+        "git_blob_sha1": "67162bafa166810951aa1843934fef8871031039"
+      },
+      "fresh_P47_personally_read_raw_LF_ranges": [],
+      "fresh_whole_body_read": false,
+      "prior_same_reviewer_reads": [
+        {
+          "batch": "P42",
+          "ranges": [
+            [
+              1,
+              127
+            ]
+          ]
+        },
+        {
+          "batch": "P43",
+          "ranges": [
+            [
+              128,
+              333
+            ]
+          ]
+        },
+        {
+          "batch": "P45",
+          "ranges": [
+            [
+              125,
+              280
+            ]
+          ]
+        }
+      ],
+      "cumulative_personal_whole_body_read": true,
+      "role": "Own unchanged cumulative complete reading reused for common density and original tests.",
+      "another_agents_reading_credited": false,
+      "old_vote_reused": false
+    },
+    {
+      "label": "PQ",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-bounded-prefix-response-comparison.md",
+        "bytes": 23178,
+        "raw_LF": 344,
+        "CR_bytes": 0,
+        "sha256": "7e02325b9fb52d54d14ff3f331b05850755a8c4beafbf3b45395f589f19e5a06",
+        "git_blob_sha1": "7a76d3fc509bd189691b52dfcafc95068150f138"
+      },
+      "fresh_P47_personally_read_raw_LF_ranges": [],
+      "fresh_whole_body_read": false,
+      "prior_same_reviewer_reads": [
+        {
+          "batch": "P44",
+          "ranges": [
+            [
+              1,
+              344
+            ]
+          ]
+        },
+        {
+          "batch": "P46",
+          "ranges": [
+            [
+              1,
+              172
+            ],
+            [
+              173,
+              344
+            ]
+          ]
+        }
+      ],
+      "cumulative_personal_whole_body_read": true,
+      "role": "Own unchanged complete lower-comparison body reused; no old P44 vote is reused.",
+      "another_agents_reading_credited": false,
+      "old_vote_reused": false
+    },
+    {
+      "label": "IH",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-predictable-prefix-information.md",
+        "bytes": 26198,
+        "raw_LF": 420,
+        "CR_bytes": 0,
+        "sha256": "dfc1b428c981d08ccbaad729e89b4584d65df1e51383f74f860dca982fe11a19",
+        "git_blob_sha1": "20a46f1520944cf769ff1b7f05be05c2660df841"
+      },
+      "fresh_P47_personally_read_raw_LF_ranges": [],
+      "fresh_whole_body_read": false,
+      "prior_same_reviewer_reads": [
+        {
+          "batch": "P43",
+          "ranges": [
+            [
+              1,
+              420
+            ]
+          ]
+        },
+        {
+          "batch": "P44",
+          "ranges": [
+            [
+              1,
+              125
+            ]
+          ]
+        }
+      ],
+      "cumulative_personal_whole_body_read": true,
+      "role": "Own unchanged proper joint observation/support ancestry read.",
+      "another_agents_reading_credited": false,
+      "old_vote_reused": false
+    },
+    {
+      "label": "CD",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/p47-review-source-cd-v2.md",
+        "bytes": 20451,
+        "raw_LF": 209,
+        "CR_bytes": 0,
+        "sha256": "d4e9ebfbd482d8fae981d06dffa63c232d0d6ea79257bd75b6c8eecc2cabeb2b",
+        "git_blob_sha1": "2571f1fd42ba0e35835edc1f96a17e1487b91c5d"
+      },
+      "fresh_P47_personally_read_raw_LF_ranges": [
+        [
+          1,
+          209
+        ]
+      ],
+      "fresh_whole_body_read": true,
+      "prior_same_reviewer_reads": [],
+      "cumulative_personal_whole_body_read": true,
+      "role": "Fresh complete published peer body; CD9-11 directly used, later terminal/fresh-spin scope read but not newly adopted for GN.",
+      "another_agents_reading_credited": false,
+      "old_vote_reused": false,
+      "personally_fetched_immutable_source": true,
+      "repository": "ACACIA0047/ising-model",
+      "commit": "bc175f5bff3d515466877fba44e8a886c1953bf3",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/capped-original-completion-and-terminal-variance.md",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/bc175f5bff3d515466877fba44e8a886c1953bf3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/capped-original-completion-and-terminal-variance.md",
+      "returned_blob_personally_recomputed": true
+    },
+    {
+      "label": "CD-review",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/p47-review-source-cd-review.md",
+        "bytes": 18496,
+        "raw_LF": 87,
+        "CR_bytes": 0,
+        "sha256": "14dd723f66f377314198832bf790e8863d5f4736ae00028310367074c6446c11",
+        "git_blob_sha1": "cd85b100634c7d3da64d4bbf90bf03ea2cd4c2da"
+      },
+      "fresh_P47_personally_read_raw_LF_ranges": [
+        [
+          1,
+          87
+        ]
+      ],
+      "fresh_whole_body_read": true,
+      "prior_same_reviewer_reads": [],
+      "cumulative_personal_whole_body_read": true,
+      "role": "Fresh complete peer historical review including v1 future-restriction issue; no old vote inherited.",
+      "another_agents_reading_credited": false,
+      "old_vote_reused": false,
+      "personally_fetched_immutable_source": true,
+      "repository": "ACACIA0047/ising-model",
+      "commit": "bc175f5bff3d515466877fba44e8a886c1953bf3",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-capped-original-completion-and-terminal-variance.md",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/bc175f5bff3d515466877fba44e8a886c1953bf3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-capped-original-completion-and-terminal-variance.md",
+      "returned_blob_personally_recomputed": true
+    }
+  ],
+  "preparation_records": [
+    {
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/p47-review-preparation-read-record.md",
+        "bytes": 4669,
+        "raw_LF": 41,
+        "CR_bytes": 0,
+        "sha256": "cc0523cd948e6e9461e2c1fcb1fcf9a3a239d21afe441efb4b301c95d2fc19d7",
+        "git_blob_sha1": "768d032f6bbc3b6b38dab6c3853f0d23b16abc73"
+      },
+      "personally_read_back_complete_ranges": [
+        [
+          1,
+          41
+        ]
+      ],
+      "preserved_unchanged": true,
+      "raw_text_not_duplicated": true
+    },
+    {
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/p47-review-preparation-read-record.json",
+        "bytes": 10496,
+        "raw_LF": 261,
+        "CR_bytes": 0,
+        "sha256": "b335f88a5a1c6c05614129c32d1e6347455a9130ca347f49f9809d67191ca70e",
+        "git_blob_sha1": "7f62d08193c8fa261f3e0396c6d5b1d7a1f1ff54"
+      },
+      "personally_read_back_complete_ranges": [
+        [
+          1,
+          261
+        ]
+      ],
+      "preserved_unchanged": true,
+      "raw_text_not_duplicated": true
+    }
+  ],
+  "preparation_scope": "AO397, AO-review238, IF257 and KS146 were fully freshly read at the earlier recorded stage; selected Panis-v2 306-315/335-369 and ADC-v4 1405-1425 were read then. Except for KS, these belong to the earlier preparation, not direct premises or extra adopted targets of QP/CGN. The historical zero-target/no-verdict fields remain unchanged.",
+  "personal_new_primary_reads_after_four_target_freeze": [],
+  "primary_ancestry_scope": "No new whole primary-paper proof audit is claimed. SG/KS/GN retain their declared established current-law ancestry; the finite pairing needed here is reconstructed in QP. The earlier primary selected preparation is exactly bounded in its frozen record.",
+  "author_reading_declarations": {
+    "QP_principal_author": "p42_active_response",
+    "QP_sources": [
+      {
+        "id": "SG",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-source-hit-genealogy-and-prefix-cost.md",
+        "fresh_declared_ranges": [
+          [
+            1,
+            326
+          ]
+        ],
+        "inherited_declared_scope": "Previously full author reading in P45 and earlier source-hit investigation; fresh full P47 read is separately credited here.",
+        "role": "direct published own proof interface",
+        "used_interface": [
+          "SG1-3 original ordered priors and actual legal-prefix density",
+          "SG5-11 both post-source normalizers, exact determinant and double-root allocation identity",
+          "SG section 3 critical fixed finite-root law and countable-data TV",
+          "SG12-20 no-hit ordinary-loss payment and exact positive source-hit remainder",
+          "SG25 original common-L factor G0 L s2 / s-prime"
+        ],
+        "scope_exclusions": [
+          "SG23-24 conditional FW late mass is not needed or adopted as a new premise",
+          "No source-hit rarity or surviving genealogy path is inferred"
+        ]
+      },
+      {
+        "id": "OC",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-original-completion-energy-audit.md",
+        "fresh_declared_ranges": [
+          [
+            49,
+            125
+          ]
+        ],
+        "inherited_declared_scope": "Full author reads in P43/P44 retained as earlier readings, not relabeled new full P47 reads.",
+        "role": "direct published own common-completion interface",
+        "used_interface": [
+          "OC6-7 actual common L and domination L <= 1_A min(xi,R)",
+          "OC8-10 actual original-heavy residual answer and original continuation",
+          "OC11 compensation only for a predictable entire score",
+          "OC12-13 original complete-record domination"
+        ],
+        "scope_exclusions": [
+          "No substitution of Lv inside a future original-current observable",
+          "No change to original N1 observation or actual completion"
+        ]
+      },
+      {
+        "id": "GN",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-current-event-target-balls.md",
+        "fresh_declared_ranges": [
+          [
+            184,
+            322
+          ]
+        ],
+        "inherited_declared_scope": "This author wrote, froze and completely read the final GN 1-468 in P46. P47 reopened 1-183 and 323-468 in a combined output with a global truncation warning; no additional fresh full-GN credit is claimed from that call.",
+        "role": "direct published own P46 current-event and ball interface",
+        "used_interface": [
+          "GN1-5 original full Gaussian, proper observation, L/h and exact chi law",
+          "GN10-14 existing genealogy/Far, original FD parameters, logarithmic radius and disjoint intact target balls",
+          "GN18 original full prefix coefficient",
+          "GN19-23 actual exterior marginal with its true sources and normalizer; only the definition and conditional kernel are used"
+        ],
+        "scope_exclusions": [
+          "The no-through score uses the GN test exterior marginal; actual proper N1 second source S2 is not identified with its auxiliary vacuum.",
+          "GN16-17 lower comparison for I_ball does not give a lower bound for J0",
+          "No TH proof or P46 primary chain is newly imported by this application"
+        ]
+      },
+      {
+        "id": "CE",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-bounded-response-current-event.md",
+        "fresh_declared_ranges": [],
+        "inherited_declared_scope": "Complete P45 author derivation/read of final CE 1-350; P46 selected rereads are recorded in that batch. A P47 attempted read 240-350 in combined output was truncated in the limit/evidence tail and is not counted as a fresh whole-range reading.",
+        "role": "direct published own actual event-mean interface",
+        "used_interface": [
+          "CE3-8 actual source-normalized chi and predictable test score",
+          "CE17 complete original Gaussian/prefix coefficient",
+          "CE18-20 sourceful exterior and precise remaining I_R",
+          "Original finite measure E xi = E M_w^4 / V^2 <= 3"
+        ],
+        "scope_exclusions": [
+          "CE14-15 finite inventory is not used as a vanishing payment",
+          "No source-current reset, no free reuse of auxiliary currents over indices"
+        ]
+      },
+      {
+        "id": "KS",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md",
+        "fresh_declared_ranges": [
+          [
+            1,
+            146
+          ]
+        ],
+        "inherited_declared_scope": "Earlier full P46 read also exists, but current full P47 reading is separate.",
+        "role": "direct published own critical construction interface",
+        "used_interface": [
+          "KS section 2 fixed feasible sources, finite surviving T-join tilt, fixed finite deletions and support-component finiteness",
+          "Fixed physical-source free-volume current cylinders and feasibility stabilization",
+          "Fixed-R full summable Gaussian limit order"
+        ],
+        "scope_exclusions": [
+          "The killed-response drifts KS9-11 are not newly inserted as a payment of QP16",
+          "No uniform source-distance, current-radius, inverse-normalizer or lifetime moment",
+          "ADS primary ancestry is inherited through KS, not freshly re-reviewed"
+        ]
+      },
+      {
+        "id": "CRE",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-rooted-exhaustion.md",
+        "fresh_declared_ranges": [],
+        "inherited_declared_scope": "Full author read 1-188 during P46; no fresh P47 reread.",
+        "role": "declared ancestry through KS/SG",
+        "used_interface": [
+          "Existing critical double-vacuum no-infinite-component and local current construction as declared through KS"
+        ],
+        "scope_exclusions": [
+          "No new review of the complete ADS paper",
+          "No new uniform IIC passage"
+        ]
+      },
+      {
+        "id": "PI",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/physical-iic-deficit-interface.md",
+        "fresh_declared_ranges": [
+          [
+            1,
+            280
+          ]
+        ],
+        "inherited_declared_scope": "No prior full reading is claimed in this ledger.",
+        "role": "bounded prior-mechanism credit and deduplication",
+        "used_interface": [
+          "PI2 rooted endpoint weights",
+          "PI8-10 two independent single sourced currents and Gaussian partner contraction",
+          "PI12-17 read to delimit the complete-component source-deletion interface; not needed as a premise because QP14/QP18 are reconstructed"
+        ],
+        "scope_exclusions": [
+          "PI281-375 and companion review/source ledger not read in this bounded check",
+          "PI20 and subsequent IIC comparison hypotheses not adopted",
+          "No priority claim for the Gaussian partner mixture or finite four-source allocation"
+        ]
+      },
+      {
+        "id": "CR",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-likelihood-crossing-information.md",
+        "fresh_declared_ranges": [],
+        "inherited_declared_scope": "Earlier P44 full read and this author P46 selected LF1-155 scope retained; no fresh P47 reread. B separately reported LF55-153, not counted as this author reading.",
+        "role": "unchanged observation and parameter context through GN/OC",
+        "used_interface": [
+          "Original CR observation and fixed rho/Lambda parameters are preserved exactly as GN/OC define them"
+        ],
+        "scope_exclusions": [
+          "No source-density continuation through an unanswered target-separating query",
+          "No new cap estimate imported into the QP proof"
+        ]
+      }
+    ],
+    "QP_author_context_only": [
+      {
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/bounded-source-response-future-alternative.md",
+        "ref": "54ba6ad9da23e45df1b5d997a13c3f23c33e0498",
+        "bytes": 26677,
+        "lf": 474,
+        "cr": 0,
+        "sha256": "3711c188476612fce858415ec59de4ddc9615bc07c46083044f9ba78c1681720",
+        "git_blob_sha1": "9145436b5f7cca57b50f8c2cdb2d3f5555c377ef",
+        "actual_read_ranges_lf": [
+          [
+            1,
+            180
+          ],
+          [
+            181,
+            360
+          ],
+          [
+            361,
+            474
+          ]
+        ],
+        "role": "full read in the immediately preceding exterior-budget check; context only, no QP proof premise",
+        "scope": "BFA33 remains a source-sensitive unpaid upper mean; no inverse-source cancellation adopted"
+      },
+      {
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-bounded-source-response-future-alternative.md",
+        "ref": "54ba6ad9da23e45df1b5d997a13c3f23c33e0498",
+        "bytes": 27819,
+        "lf": 281,
+        "cr": 0,
+        "sha256": "c7dd2e44f1c72ae7c814304a13ebb5cc8ada906b20d5982c0dbfc55230fbef27",
+        "git_blob_sha1": "375baf1ce9a4c74ffb23f572f2cbba1600e31ee3",
+        "actual_read_ranges_lf": [
+          [
+            1,
+            145
+          ],
+          [
+            146,
+            281
+          ]
+        ],
+        "role": "read to check the peer claim scope; not an independent vote for this manuscript",
+        "scope": "peer review and linked unread ancestry do not become an adopted QP premise"
+      }
+    ],
+    "QP_preceding_exploration_declaration": {
+      "local_path": "/workspace/scratch/f437ce306642/p46-next-exterior-budget-exploration.md",
+      "bytes": 13606,
+      "lf": 132,
+      "cr": 0,
+      "sha256": "2c1f73a78183bacf60a0ee51039d09675e2b9548a65910c71e42ea413e54b634",
+      "git_blob_sha1": "a3eae26cab509c5b01cfeab45b22ef605f59b5c2",
+      "role": "frozen preceding author exploration; no theorem premise",
+      "actual_read_scope": "full final LF1-132 in preceding P46 post-freeze investigation; not a new P47 full reread",
+      "content_scope": "finite-cycle pointwise test only; original quartet W4 G0^2 suppresses that branch; not a full cubic target-ball or original Gaussian-average counterexample",
+      "status": "archived by root as raw text only; no independent review or registered claim"
+    },
+    "QP_unused_navigation_declarations": [
+      {
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/annealed-current-charge-trace.md",
+        "fresh_selected_ranges_lf": [
+          [
+            1,
+            85
+          ]
+        ],
+        "role": "different independent-current/field pairing with additional premises; not used",
+        "local_path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/annealed-current-charge-trace.md",
+        "bytes": 14796,
+        "lf": 267,
+        "cr": 0,
+        "sha256": "a0c0ab222a0e18b8f7929e6ed272fb843f64520d24f69ad467f7acef0c6f5ae4",
+        "git_blob_sha1": "b6519a95e89c810b9864865e5f8a2ef117901288"
+      },
+      {
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/initial-allocation-source-tensor.md",
+        "fresh_selected_ranges_lf": [
+          [
+            1,
+            115
+          ]
+        ],
+        "role": "initial thermal fourth clock; not the actual J0 completion, not used",
+        "local_path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/initial-allocation-source-tensor.md",
+        "bytes": 11321,
+        "lf": 290,
+        "cr": 0,
+        "sha256": "d671372a08f6c6de46a86ecef0a3c9c0bcf5d93c12dba838b2956a60f71481b0",
+        "git_blob_sha1": "e6617f037356d89b16bc8fe6c332a31706cdd041"
+      },
+      {
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/stopped-source-hit-comparison.md",
+        "fresh_selected_ranges_lf": [],
+        "role": "rg matched lines only; no complete proof read, no adoption",
+        "local_path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/stopped-source-hit-comparison.md",
+        "bytes": 25417,
+        "lf": 369,
+        "cr": 0,
+        "sha256": "6078e419822822fa46c91904306c1a1053c93a7d7b32b39a6590dd7fcb1ae027",
+        "git_blob_sha1": "25a9658fea38390a8e0ce398306cfb6203db97d3"
+      }
+    ],
+    "QP_contributors": [
+      {
+        "name": "p42_active_response",
+        "role": "author",
+        "contribution": "derivation, full original coefficient audit, finite cross-pair proof, Gaussian resummation, repeated/source feasibility checks, critical passage and ledger",
+        "independent_vote": false
+      },
+      {
+        "name": "root",
+        "role": "author/scope contributor",
+        "contribution": "set actual J0/full-mark investigation and adjacent query-root focus; required ordered coefficients, original h/L and all normalizers; root separate author primary/IIC exploration is not a premise here",
+        "independent_vote": false
+      },
+      {
+        "name": "p42_signed_bridge",
+        "role": "author collaborator",
+        "contribution": "related source-normalizer/allocation checks and explicit distinction between local NT decomposition and this four-source pairing; separate NT and CD investigations not imported; has not yet been credited with a complete read of this draft",
+        "independent_vote": false
+      }
+    ],
+    "CGN_sources": [
+      {
+        "id": "CD-v2",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/capped-original-completion-and-terminal-variance.md",
+        "reader": "/root/p42_signed_bridge",
+        "read_kind": "Fresh complete",
+        "declared_ranges": [
+          [
+            1,
+            209
+          ]
+        ],
+        "used": [
+          "CD2-CD7: same original laws and actual completion",
+          "CD9-CD11: credited completed pathwise cap",
+          "CD12-CD15: terminal versus common-T scope",
+          "LF189-209 prose: genuine critical and full Gaussian limits"
+        ]
+      },
+      {
+        "id": "CD-review",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-capped-original-completion-and-terminal-variance.md",
+        "reader": "/root/p42_signed_bridge",
+        "read_kind": "Fresh complete",
+        "declared_ranges": [
+          [
+            1,
+            87
+          ]
+        ],
+        "used": [
+          "Whole peer review read for proof/role scope and the resolved v1 future-restriction clarification",
+          "No peer vote becomes a new review of CGN"
+        ]
+      },
+      {
+        "id": "CR",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-likelihood-crossing-information.md",
+        "reader": "/root/p42_signed_bridge",
+        "read_kind": "Fresh selected",
+        "declared_ranges": [
+          [
+            1,
+            170
+          ]
+        ],
+        "used": [
+          "CR1-7: original full-Gaussian law and initial moment domain",
+          "CR8-11: exact pre-query cap, guard and final-answer priority",
+          "CR12-20 and beginning of history lower bound; no new full-CR read claim"
+        ]
+      },
+      {
+        "id": "FD",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-common-prefix-source-disagreement.md",
+        "reader": "/root/p42_signed_bridge",
+        "read_kind": "Fresh complete with overlapping ranges",
+        "declared_ranges": [
+          [
+            1,
+            180
+          ],
+          [
+            176,
+            333
+          ]
+        ],
+        "used": [
+          "FD1-FD10: common minimum density, two dominations, finite mismatch mass",
+          "FD17-FD22: unchanged original parameters and retained test",
+          "Whole finite/critical scope and lower-bound assumptions"
+        ]
+      },
+      {
+        "id": "OC",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-original-completion-energy-audit.md",
+        "reader": "/root/p42_signed_bridge",
+        "read_kind": "Fresh complete",
+        "declared_ranges": [
+          [
+            1,
+            245
+          ]
+        ],
+        "used": [
+          "OC1-OC2: original full-record pushforward",
+          "OC6-OC13: actual original-heavy answer, ordinary continuation and actual decrements",
+          "OC14-OC17: credited prior initial-Lp upper estimates and lower-mass scope",
+          "Whole critical and full-Gaussian passage"
+        ]
+      },
+      {
+        "id": "GN",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-current-event-target-balls.md",
+        "reader": "/root/p42_signed_bridge",
+        "read_kind": "Fresh complete",
+        "declared_ranges": [
+          [
+            1,
+            250
+          ],
+          [
+            251,
+            468
+          ]
+        ],
+        "used": [
+          "GN1-GN5: original full-current sample and actual h mean",
+          "GN6-GN10: complete component, one-visit, Gaussian q* bound and genealogy",
+          "GN11-GN17: credited neighbourhood estimate, unchanged radius and conditional PQ lower comparison",
+          "GN18-GN23: retained prefix source coefficient and exact exterior kernel",
+          "Whole final limitations and critical law"
+        ]
+      },
+      {
+        "id": "CD-source-ledger",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/capped-terminal-mismatch/source-identities.json",
+        "reader": "/root/p42_signed_bridge",
+        "read_kind": "Fresh selected plus structured navigation",
+        "declared_ranges": [
+          [
+            71,
+            100
+          ],
+          [
+            141,
+            169
+          ],
+          [
+            223,
+            282
+          ],
+          [
+            559,
+            579
+          ]
+        ],
+        "used": [
+          "Published source identities and v2 clarification only",
+          "Not a full 622-LF semantic read"
+        ]
+      },
+      {
+        "id": "peer333-ENTRY",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/ENTRY.md",
+        "reader": "/root/p42_signed_bridge",
+        "read_kind": "Navigation only",
+        "declared_ranges": [
+          [
+            55,
+            55
+          ]
+        ],
+        "used": [
+          "Locate CD-v2 immutable paths; no semantic full-ENTRY claim"
+        ]
+      }
+    ],
+    "CGN_reading_boundaries": {
+      "complete_fresh_main_and_review_LF": 1342,
+      "complete_fresh_bodies": [
+        "CD-v2209",
+        "CD-review87",
+        "FD333",
+        "OC245",
+        "GN468"
+      ],
+      "fresh_selected_CR": [
+        [
+          1,
+          170
+        ]
+      ],
+      "CD_ledger_selected": [
+        [
+          71,
+          100
+        ],
+        [
+          141,
+          169
+        ],
+        [
+          223,
+          282
+        ],
+        [
+          559,
+          579
+        ]
+      ],
+      "CD_ledger_extra_structured_navigation": "Top-level keys and scalar fields; object-key lists; first three frozen-object records; both canonical_maps records; first three source_guard records; all source_guard key/path/blob/LF projections. This is selective navigation, not a whole-ledger semantic read.",
+      "ENTRY": "An initial full retrieval's displayed output was truncated and is not counted as full reading. A later selected CD line55 navigation was read; only that navigation is used.",
+      "retained_ancestry": "The used GN/CR/FD/OC contracts retain their existing deeper current-law, SP, TH, KS, IH and primary sources. No new primary-paper or complete ancestor-review reading is asserted here.",
+      "PQ": "The lower formula is used exactly as GN16-GN17 state and was freshly read there. This companion does not newly prove or independently audit the full PQ/FD lower chain.",
+      "peer_review": "The entire CD-v2 review was read, including the v1 correction. Its peer333 root reviewer is not inherited as this author's reader or as a new CGN review."
+    },
+    "CGN_authors": [
+      {
+        "agent": "/root/p42_signed_bridge",
+        "role": "Fresh complete CD/main-review and own interface reading; full-current pullback proof; cap-to-GN bound, rate, source audit and manuscript."
+      },
+      {
+        "agent": "/root",
+        "role": "Proposed CD-to-GN application and formal companion scope; existing shared GN geometry/source interface. Author, not this target's independent reviewer."
+      },
+      {
+        "agent": "/root/p42_active_response",
+        "role": "Existing shared GN actual-h/current-event interface and source-law boundary. Author contributor, not this target's independent reviewer."
+      }
+    ]
+  },
+  "author_declaration_boundary": "These are declarations personally read in the complete frozen ledgers, not personal reading credit for this reviewer or direct observations of historical reading acts. Neither another agent named root nor a peer old review becomes this review.",
+  "personal_immutable_remote_body_reads": [
+    {
+      "label": "CD",
+      "commit": "bc175f5bff3d515466877fba44e8a886c1953bf3",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/capped-original-completion-and-terminal-variance.md",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/bc175f5bff3d515466877fba44e8a886c1953bf3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/capped-original-completion-and-terminal-variance.md",
+      "local_identity": {
+        "path": "/workspace/scratch/f437ce306642/p47-review-source-cd-v2.md",
+        "bytes": 20451,
+        "raw_LF": 209,
+        "CR_bytes": 0,
+        "sha256": "d4e9ebfbd482d8fae981d06dffa63c232d0d6ea79257bd75b6c8eecc2cabeb2b",
+        "git_blob_sha1": "2571f1fd42ba0e35835edc1f96a17e1487b91c5d"
+      },
+      "full_body_personally_read": true
+    },
+    {
+      "label": "CD-review",
+      "commit": "bc175f5bff3d515466877fba44e8a886c1953bf3",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-capped-original-completion-and-terminal-variance.md",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/bc175f5bff3d515466877fba44e8a886c1953bf3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-capped-original-completion-and-terminal-variance.md",
+      "local_identity": {
+        "path": "/workspace/scratch/f437ce306642/p47-review-source-cd-review.md",
+        "bytes": 18496,
+        "raw_LF": 87,
+        "CR_bytes": 0,
+        "sha256": "14dd723f66f377314198832bf790e8863d5f4736ae00028310367074c6446c11",
+        "git_blob_sha1": "cd85b100634c7d3da64d4bbf90bf03ea2cd4c2da"
+      },
+      "full_body_personally_read": true
+    }
+  ],
+  "personal_fresh_remote_main_or_tree_audit": false,
+  "root_reported_remote_provenance": {
+    "kind": "root report only, not a fresh remote read by this author",
+    "P46_content_commit": "ef70d6d6ebb4bd091c7ea62b7b658976a15baf22",
+    "P46_content_timestamp_utc": "2026-10-09T11:49:48Z",
+    "P46_receipt_commit": "91eacf29f11b91d8c1ec9e4f9755552800e7e44b",
+    "P46_receipt_timestamp_utc": "2026-10-09T11:53:33Z",
+    "own_tree": "f72fbd969ea8d3a678d464248b96ad45049ba888",
+    "canonical_file_count": 1390,
+    "root_reported_checks": "12/4 immutable file bodies and blobs, complete parent/child tree scope, zero own-pack; source notes raw-text only",
+    "local_binding": "actual current local bytes hashed without local git; GN matches its P46 frozen author bytes",
+    "no_git_operation": "no fetch, pull, reset or cat-file by this author"
+  },
+  "remote_provenance_boundary": "The CD and CD-review immutable body retrievals above are personal. Main-head, whole-tree, publication and own-subtree audit facts remain root/author-ledger reports. The preparation receipt prefix is not retroactively rewritten; the full receipt later reported in the QP ledger stays attributed.",
+  "unread_nonpremise_scope": [
+    "Peer CD source ledger and peer333 ENTRY were not personally read in this target review; their author-selected ranges remain attributed declarations.",
+    "Peer BFA body/review and QP unused-navigation files were not personally newly read or adopted.",
+    "UI exploration, NT191, deduplicated IT and later radius investigations were not read as P47 proof targets or given votes.",
+    "PI117-375, its review and source ledger were not freshly read. No full PI theorem or IIC transfer is endorsed."
+  ],
+  "nonblocking_scope_precisions": [
+    "QP8-QP10 use the parity-prefix coefficient after the common magnitude kernels are integrated out; QP14 uses genuine integer-current allocations at a different auxiliary fixed-prefix law.",
+    "r0 is the exact H-test probability and remains a scalar outside the D-paired expectation. Its ordering is retained in both evaluations.",
+    "The CGN cap is uniform over all realised bounded selector sequences; a full-current selector need not be record-measurable to inherit the pathwise upper bound. Only predictable selectors receive the OC completion/compensator identification.",
+    "The cap-to-neighbourhood upper alone is no-IP-H. CGN10 retains all original lower-comparison assumptions."
+  ],
+  "unpaid_and_unclosed": [
+    "QP positive source-hit X_hit may be infinite at fixed R; no vanishing upper bound is proved.",
+    "J0<=I_ball gives no lower bound for J0.",
+    "The original G0 L r0/s-prime, s2, exterior correlation squared, two ordered coefficients and actual deleted graph remain.",
+    "The CGN neighbourhood error is paid but the remaining original source-normalized event mean is not.",
+    "No original TV/KL ceiling, positive odd capture, uniform Binder floor or conformal-limit conclusion follows."
+  ],
+  "original_obligations": {
+    "O1": "OPEN",
+    "O2": "OPEN",
+    "O3": "OPEN",
+    "O4": "OPEN",
+    "O5": "OPEN"
+  },
+  "validation": {
+    "mathematical_checker_used": false,
+    "numerical_enumeration_or_simulation_used": false,
+    "symbolic_or_formal_assistant_used": false,
+    "bookkeeping": "Python only for strict JSON parsing, local identities, unchanged-copy and publication-body bindings, tag inventory and writing review files. No programmatic mathematical verification.",
+    "QP_tags": [
+      "QP1",
+      "QP2",
+      "QP3",
+      "QP4",
+      "QP5",
+      "QP6",
+      "QP7",
+      "QP8",
+      "QP9",
+      "QP10",
+      "QP11",
+      "QP12",
+      "QP13",
+      "QP14",
+      "QP15",
+      "QP16",
+      "QP17",
+      "QP18",
+      "QP19"
+    ],
+    "CGN_tags": [
+      "CGN1",
+      "CGN2",
+      "CGN3",
+      "CGN4",
+      "CGN5",
+      "CGN6",
+      "CGN7",
+      "CGN8",
+      "CGN9",
+      "CGN10",
+      "CGN11"
+    ],
+    "all_four_target_reads_untruncated": true,
+    "peer_CD_and_review_full_reads_untruncated": true
+  },
+  "publication_navigation": {
+    "MD_absolute_scratch_source_paths_are_inline_code": true,
+    "author_pending_bytes_preserved": true,
+    "old_reviews_and_preparation_records_preserved": true
+  },
+  "review_document_readback": {
+    "complete_MD_read": true,
+    "complete_JSON_read": true,
+    "prefinal_MD_identity": {
+      "path": "/workspace/scratch/f437ce306642/p47-nonauthor-review.md",
+      "bytes": 34312,
+      "raw_LF": 391,
+      "CR_bytes": 0,
+      "sha256": "340b7b9fb72b366486f398ee0ad022be9fbbd6237e890ced8463bf2e129b2863",
+      "git_blob_sha1": "3f9180d99c69d2eca1829b8fa0c1ce389a98b9d4"
+    },
+    "prefinal_JSON_identity": {
+      "path": "/workspace/scratch/f437ce306642/p47-nonauthor-review.json",
+      "bytes": 88967,
+      "raw_LF": 1882,
+      "CR_bytes": 0,
+      "sha256": "20ea855361c33563b1b076029f4c6577134981f6af2ca752aa08fe1258e53a83",
+      "git_blob_sha1": "4d98f9cbfa6ed8eadbb07a34113559f4ac24e678"
+    },
+    "prefinal_MD_raw_LF_ranges": [
+      [
+        1,
+        195
+      ],
+      [
+        196,
+        391
+      ]
+    ],
+    "prefinal_JSON_raw_LF_ranges": [
+      [
+        1,
+        200
+      ],
+      [
+        201,
+        400
+      ],
+      [
+        401,
+        700
+      ],
+      [
+        701,
+        1000
+      ],
+      [
+        1001,
+        1300
+      ],
+      [
+        1301,
+        1600
+      ],
+      [
+        1601,
+        1882
+      ]
+    ],
+    "all_prefinal_displays_untruncated": true,
+    "final_status_fields_read_back": true,
+    "method": "Complete prefinal MD and JSON were personally read in the listed untruncated ranges. Only reviewer final-state/readback/provenance fields and the two MD state sentences were then changed. The saved changed fields and sentences are displayed in full and personally read before final identity delivery. No mathematical review group or author subject changed."
+  },
+  "writes_this_target_review": [
+    "/workspace/scratch/f437ce306642/p47-review-source-cd-v2.md",
+    "/workspace/scratch/f437ce306642/p47-review-source-cd-review.md",
+    "/workspace/scratch/f437ce306642/p47-nonauthor-review.md",
+    "/workspace/scratch/f437ce306642/p47-nonauthor-review.json",
+    "/workspace/scratch/f437ce306642/p47-nonauthor-final-review-identities.json"
+  ],
+  "canonical_peer_author_old_review_remote_mutated": false,
+  "finalized_utc": "2026-10-09T12:30:12.401813+00:00",
+  "final_identity_guards": {
+    "checked_utc": "2026-10-09T12:30:12.401813+00:00",
+    "author_subject_count": 4,
+    "author_subjects": [
+      {
+        "path": "/workspace/scratch/f437ce306642/p47-gaussian-query-root-source-hit-resummation.md",
+        "matches_author_freeze": true,
+        "sha256": "102084434ad18d1595cecf78be54c543500bdbd3a9aa9b58e89131540696e622"
+      },
+      {
+        "path": "/workspace/scratch/f437ce306642/p47-gaussian-query-root-source-hit-resummation.json",
+        "matches_author_freeze": true,
+        "sha256": "863183cff2f0164a72de7f18aa3638fc22d467a0bbf5bb7a84c07959d86d741b"
+      },
+      {
+        "path": "/workspace/scratch/f437ce306642/p47-capped-original-target-neighbourhood.md",
+        "matches_author_freeze": true,
+        "sha256": "e1f9319f2c4d8fa8f5e7308321b36ae65b14b46610bf06b21c197a08acfb35a9"
+      },
+      {
+        "path": "/workspace/scratch/f437ce306642/p47-capped-original-target-neighbourhood.json",
+        "matches_author_freeze": true,
+        "sha256": "afe6f796bafb9ddcf79ba56c498a3a8e0c49bdc656a609f42f12c9193781fc3c"
+      }
+    ],
+    "preparation_records": [
+      {
+        "path": "/workspace/scratch/f437ce306642/p47-review-preparation-read-record.md",
+        "unchanged": true,
+        "sha256": "cc0523cd948e6e9461e2c1fcb1fcf9a3a239d21afe441efb4b301c95d2fc19d7"
+      },
+      {
+        "path": "/workspace/scratch/f437ce306642/p47-review-preparation-read-record.json",
+        "unchanged": true,
+        "sha256": "b335f88a5a1c6c05614129c32d1e6347455a9130ca347f49f9809d67191ca70e"
+      }
+    ],
+    "all_author_subjects_unchanged": true,
+    "all_preparation_records_unchanged": true,
+    "counting_boundary": "These final four subject and two preparation guards are separate from the 17 source/binding metadata checks; none is a mathematical proof."
+  },
+  "root_reported_update_received_during_review": {
+    "source": "Parent /root message during final review-document readback; not a personal main/tree audit.",
+    "main": "adb560e9319e3dd451c24187cd8e14757efb0d3d",
+    "whole_tree_entries": 13763,
+    "own_tree": "f72fbd969ea8d3a678d464248b96ad45049ba888",
+    "own_canonical_file_count": 1390,
+    "own_bytes_unchanged": true,
+    "personal_fresh_main_or_tree_audit": false,
+    "scope": "Root also reported complete QP/CGN/CD and review reads. Those are author-side reads and contribute no independent vote here. P48 remains outside these four subjects."
+  }
+}
