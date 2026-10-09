@@ -118,5 +118,12 @@ Native 作者提供全 T 上的双回答支付及删边图证书；root 作者�
 
 结构验证已通过：1288 个 canonical 文件、115 条当前记录、237 个 claims、65 个 sources；核查 769 个当前依赖路径及 764 个 blob pins、3050 个 Markdown 本地链接、13 个负控制、10 组／46 个恢复成员。该检查仅验证声明结构、链接、pins 与恢复字节，不认证数学证明或依赖声明的完整性。最终非写入检查与发布回读继续作为独立事实记录。
 
-当前阶段：完整独审和结构验证已完成，内容尚待提交；远端发布及 immutable 回读按实际结果更新本节与 [机器记录](ns-two-answer-information-budget-2026-10-09.json)。原问题仍未解决。
+### 已发生的内容提交与回读
+
+内容提交为 [c6506b55584d44148c7f97f858cf67b098e45d0b](https://github.com/ACACIA0047/ising-model/commit/c6506b55584d44148c7f97f858cf67b098e45d0b)，实际 parent 为 ba331f4cfc94aa2237281fbc65d2e5bcce6d911d，tree 为 b2bcba993ce768d7cfec937b1b2521ecf66a4cef。提交时间为 2026-10-09T03:10:50Z，逐文件及全树核查完成于 03:11:15 UTC。main 通过 expected-head、非 force 更新成功。
+
+12 个变更文件逐一从该 immutable commit 回读，全部正文与 blob 精确一致；其中新增 7 个，零删除，零范围外变化。内容 parent 保留 P33 receipt 之后其他 unit 的 31 项 blob 变化。新 own subtree 为 c50acf65caf16edfedda087673969c1e02d23e54，1288 个 canonical 文件全部匹配，重打包差异为零。最终非写入结构检查与上述计数一致。
+
+本 receipt 只登记以上已观察事实。承载它的后续提交和其回读，必须在实际发生后由真实 git 对象及会话回执确认，不在自身正文预填未来 hash 或宣称未来成功。完整机器核查结果见 [机器记录](ns-two-answer-information-budget-2026-10-09.json)。原始 O1–O5 全部开放。
+
 

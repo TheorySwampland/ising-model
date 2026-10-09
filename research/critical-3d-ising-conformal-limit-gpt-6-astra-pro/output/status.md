@@ -134,7 +134,7 @@ Current obligations, source qualifications, claim dependencies and route decisio
 
 Whole original proper-T selected two-feasible-original-post-source cumulative KL bound and current-deleted-graph certificate; on the exact CR/IP-H collapse family, further nonnegative removal from HC29 retains original n_A and leaves the three necessary TB12 conditions.
 
-[Proof](../work/ns-two-answer-source-information.md) | [Source record](../input/sources/ns-two-answer-source-information.json). written derivation prepared for publication; final TB161 and all TB1–12 have complete independent nonauthor PASS. Two explicit small-deficit-limit clarifications resolved; original memo retained as history. No mathematical program or O1–O5 closure.
+[Proof](../work/ns-two-answer-source-information.md) | [Source record](../input/sources/ns-two-answer-source-information.json). published written derivation; final TB161 and all TB1–12 have complete independent nonauthor PASS. Two explicit small-deficit-limit clarifications resolved; original memo retained as history. No mathematical program or O1–O5 closure. Content c6506b55584d44148c7f97f858cf67b098e45d0b and all12 changed paths were read back exactly; the containing receipt is separately observed.
 
 ### Original NS incident source-annihilation and distinct TIP cumulative payments
 

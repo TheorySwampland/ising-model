@@ -1,7 +1,7 @@
 {
   "unit": "Ising 3.3.1",
   "batch": "P34",
-  "status": "reviewed_content_prepared_not_yet_published",
+  "status": "published_content_all_changed_files_verified",
   "baseline": "ba331f4cfc94aa2237281fbc65d2e5bcce6d911d",
   "baseline_tree": "dc42a73b5328966c79d36426f5990ca45e2676ad",
   "previous_receipt": "2b2f02e2ebb0c7ef913926a6fa0612bdb2e4d53d",
@@ -77,6 +77,108 @@
       "members": 46
     }
   },
-  "publication": null,
-  "readbacks": null
+  "publication": {
+    "commit": "c6506b55584d44148c7f97f858cf67b098e45d0b",
+    "parent": "ba331f4cfc94aa2237281fbc65d2e5bcce6d911d",
+    "tree": "b2bcba993ce768d7cfec937b1b2521ecf66a4cef",
+    "own_tree": "c50acf65caf16edfedda087673969c1e02d23e54",
+    "commit_time_utc": "2026-10-09T03:10:50Z",
+    "verified_utc": "2026-10-09 03:11:15 UTC",
+    "changed_files": 12,
+    "new_files": 7,
+    "deletions": 0,
+    "outside_unit_changes": 0,
+    "preserved_peer_changes_since_previous_receipt": 31,
+    "canonical_own_files": 1288,
+    "expected_head_nonforced_update": true,
+    "update_success": true,
+    "full_tree_diff_exact": true
+  },
+  "readbacks": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/CATALOG.md",
+      "git_blob": "4243521064490cbda421def2c661b78fd9ffcec1",
+      "text_equal": true,
+      "blob_equal": true,
+      "bytes": 124509
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/ENTRY.md",
+      "git_blob": "2bc1537cb1893a500d6e2477c2946cf2b5e5d8ee",
+      "text_equal": true,
+      "blob_equal": true,
+      "bytes": 26768
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/README.md",
+      "git_blob": "994391921201b6ef9d80db4a32ed2dc4b97ebdc6",
+      "text_equal": true,
+      "blob_equal": true,
+      "bytes": 3340
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/p34-proof-review.json",
+      "git_blob": "b2c038466aceeb12ec0c0e4b32725315ff182e71",
+      "text_equal": true,
+      "blob_equal": true,
+      "bytes": 13026
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/research-plan.json",
+      "git_blob": "a435de638b40a020c0b5da42c730dd5ea62bcd58",
+      "text_equal": true,
+      "blob_equal": true,
+      "bytes": 394302
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/ns-two-answer-source-information.json",
+      "git_blob": "668fe803e93d82179583ba8d3d060f98dd86540a",
+      "text_equal": true,
+      "blob_equal": true,
+      "bytes": 24225
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/p34-two-answer-source-budget.json",
+      "git_blob": "8473b035512b74d6c540fcb63d6bc2e43f2d433e",
+      "text_equal": true,
+      "blob_equal": true,
+      "bytes": 8051
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-two-answer-information-budget-2026-10-09.json",
+      "git_blob": "32b8021af1a162ffc10621dd89d4e7a33e133261",
+      "text_equal": true,
+      "blob_equal": true,
+      "bytes": 2678
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-two-answer-information-budget-2026-10-09.md",
+      "git_blob": "f1566235e105bdb06e247a892503f913bd282d9a",
+      "text_equal": true,
+      "blob_equal": true,
+      "bytes": 8756
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/status.md",
+      "git_blob": "cf0eb65a18db7e52330e9c7d5f3373f95d1883e4",
+      "text_equal": true,
+      "blob_equal": true,
+      "bytes": 111751
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-two-answer-source-information.md",
+      "git_blob": "65d863e52f6dd26ceed10ade88b37bc8b19a2fd2",
+      "text_equal": true,
+      "blob_equal": true,
+      "bytes": 13653
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p34-two-answer-source-information.md",
+      "git_blob": "d047bf15e1a7b9b06eb678124be98be5860e7c4b",
+      "text_equal": true,
+      "blob_equal": true,
+      "bytes": 18867
+    }
+  ],
+  "receipt_scope": "This record reports the already observed P34 content commit and its exact full readbacks. The containing receipt commit and its readbacks are identified only after they actually occur; no future receipt hash or success is asserted in this content."
 }
