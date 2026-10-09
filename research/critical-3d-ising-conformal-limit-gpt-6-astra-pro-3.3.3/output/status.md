@@ -154,6 +154,12 @@ foundation_audit 作者、transport_review 完整非作者审稿，CK1–18 PASS
 
 CP/KR/CO 作者分别为 new_unit_intake / transport_review / foundation_audit，完整非作者审稿分别为 foundation_audit / new_unit_intake / transport_review，均 PASS、零必改。八冻结包194件、六规范正文保持原字节；[报告](continuation-core-occupation-2026-10-09.md)、[采用审计](../input/core-occupation-source-audit.md)、[清单](../input/core-occupation-source-manifest.json)、[来源包](../input/core-occupation/README.md)和[Gaussian 实际成功回执](../input/core-occupation/gaussian-interface-publication-receipt.json)列明全部范围。P32 guarded fixed-R KL 可积性已经付清，但其所需率与本批无权逆折扣仍未付；原全实唯一非高斯共形极限仍 OPEN。
 
+## 第123批：自然 FK 正输入与原查询共同通道障碍
+
+[本批报告](continuation-natural-fk-original-prefix-kernel-2026-10-09.md) 采用 [NFK](../work/natural-fk-input-and-original-prefix-kernel.md) 与 [完整非作者审查](../work/review-natural-fk-input-and-original-prefix-kernel.md)。在固定原四标 U=(a,b,a,b) 的实际 plaquette 前缀事件上，Q^U(E*)=gγP^U(E*) 且 0<γ<1；指定 CFK 自然正输入对若经同一核输出原两种前缀则须 Q^U≥gP^U，故不可能。输入侧共同遗忘和原自旋投影保留此障碍。它不排除其他正输入、隐藏/重抽标或任意更小停止与筛选完成测度；固定 tuple 的正质量没有尺度一致下界。
+
+TGT 唯一新作者，root 在双件冻结后全审 PASS，必改0/未解0；作者完整读取审稿两件并接受。新稿1、新完整审查1、祖先票0。四件原串及 B38 后冻卡不改；既有 FMV/OC/QST/SFC 支付按来源保留。[身份与来源](../input/natural-fk-original-prefix-kernel/source-identities.json)、[第122批实际回执](../input/publication-batch122.json)。原固定纯幂全实网格非高斯共形极限仍 OPEN。
+
 ## 第122批：完整 proper-Q 临界记录与实际终端传递
 
 [本批报告](continuation-complete-proper-q-critical-records-2026-10-09.md) 采用 [CQT-v2](../work/complete-proper-q-critical-records-and-terminal-transport.md) 和 [完整非作者审查](../work/review-complete-proper-q-critical-records-and-terminal-transport.md)。每个固定非零非负 ell1 源下，完整 marked integer-record TV 与变化删域函数通过使 QVL 分量等式成立于真实无限临界法则；原 proper-Q nominal NS 有真实有限终点，并保留四物理标、两色 parity 与有限删边列。
