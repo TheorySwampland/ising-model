@@ -2,7 +2,15 @@
 
 本目录保存与证明中具体代数风险对应的精确检查。所有脚本只使用 Python 标准库；使用仓库规定的 `uv run` 执行。
 
-## 第三十九批：完整共同停止与固定Schwartz补全
+## 第四十批：共同记录中心的Schwartz向量
+
+[CCS主稿](../work/common-center-schwartz-fresh-spin-batch40.md)及[完整非作者审稿](../work/review-common-center-schwartz-fresh-spin-batch40.md)完整PASS；root/native/response形成，scale独审。当前转录/来源核对不新增数学票，QST/MPK形成及MC/FT SELF保持。
+
+核原Q/fullT/同K与先Gamma共同整数中心后fresh spins、条件统一范数、core/tail/bad、共同平移joint参考/完整record因子化、四physical mark全实tight常数12e^{3/2}/c、实际亏损族n/M/K限序。不可升级为不同中心/随机spin依赖probe/无限族/原P或CP完成/完整纯幂共形题。
+
+[报告](../output/batch-40.md)、[来源](../input/batch40-source.json)、[采用](../input/adoption-scope-batch40.md)、[最终转录](../work/check-batch40-report-transcription.md)、[manifest](batch40-manifest.json)。9副本561988B，24occ12blobs/87身份29paths/28历史7triples2refs，当前旁12/24/24独立；原四JSON/两嵌入及六导航九操作可逆。数学0，全uv，其他unit只读，未来发布不预填。
+
+## 第三十九批历史：完整共同停止与固定Schwartz补全
 
 [QST主稿](../work/full-common-stop-fresh-spin-batch39.md)与[独审](../work/review-full-common-stop-fresh-spin-batch39.md)、[SFC主稿](../work/schwartz-fresh-spin-completion-batch39.md)与[独审](../work/review-schwartz-fresh-spin-completion-batch39.md)分别完整PASS。QST root+scale/SFC root+native形成，response审查；当前转录无新数学票，SELF与祖先角色不升格。
 

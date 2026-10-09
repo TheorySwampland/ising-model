@@ -1,0 +1,108 @@
+{
+  "schema": "ising-3.3.4-review-freeze-v1",
+  "review": "review-next-batch-common-center-schwartz-fresh-spin",
+  "reviewer": "audit_scale",
+  "status": "PASS; zero required revisions; final handoff only after actual complete output readback and input recheck.",
+  "objects": [
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/review-next-batch-common-center-schwartz-fresh-spin.md",
+      "bytes": 15947,
+      "LF": 123,
+      "CR": 0,
+      "git_blob": "4e3e9f2bb73ba0ffe7c5ccf0f3d1b5dce39d42f8",
+      "sha256": "c2d71ffda5c89edd67beaf845e314cc64cb8dd03f0993e36906bad605126b611"
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/review-next-batch-common-center-schwartz-fresh-spin-sources.json",
+      "bytes": 76294,
+      "LF": 1655,
+      "CR": 0,
+      "git_blob": "8ea9e195b361d777c97d0306a4ef33a12df77575",
+      "sha256": "c36715d2bfd4dabe9d2765f94a3a46b752695ee1053c0f8d495dfa512f414076"
+    }
+  ],
+  "author_subjects_unchanged": [
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/next-batch-common-center-schwartz-fresh-spin.md",
+      "bytes": 17019,
+      "LF": 199,
+      "CR": 0,
+      "git_blob": "900c440bbf635cb33cd516ff22e14312c1da9354",
+      "sha256": "1d34f4339a0b7b6eb6f687e352763911fc2d1c323a64d786f1311c0b7b942793"
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/next-batch-common-center-schwartz-fresh-spin-sources.json",
+      "bytes": 26221,
+      "LF": 600,
+      "CR": 0,
+      "git_blob": "6827ae1b7c04384d58cd7d34c4018ef6711b0171",
+      "sha256": "b54e7803a9d7d1c38d72594851d2dbe68eb5b6b7a155c26ef77671371e41be5b"
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/next-batch-common-center-schwartz-fresh-spin-freeze.json",
+      "bytes": 4696,
+      "LF": 94,
+      "CR": 0,
+      "git_blob": "3bfa9b68542b30d67a1026271076bf4a6636ea4b",
+      "sha256": "0d76a64e758aaa8d7c747d08142f10202673835bc4bf33ee8b8673614bfac06c"
+    }
+  ],
+  "scope": "CCS1–21 only. No formation contribution by reviewer; one new full nonauthor CCS vote, zero ancestor votes. QST/MPK prior coauthor role disclosed.",
+  "source_reading_and_verification_counts": {
+    "direct_source_occurrences": 12,
+    "unique_direct_source_blobs": 12,
+    "fresh_full_source_objects": 9,
+    "fresh_selected_source_objects": 3,
+    "fresh_source_LF_once": 1446,
+    "source_canonical_bindings": 7,
+    "source_null_bindings_preserved": 5,
+    "supporting_metadata_objects_verified": 8,
+    "historical_snapshot_objects_verified": 2,
+    "author_subject_objects_verified": 3,
+    "author_helper_identity_only": 1,
+    "new_CCS_complete_nonauthor_review_votes": 1,
+    "new_ancestor_mathematical_votes": 0
+  },
+  "final_readback_contract": {
+    "review_main": "Entire final review displayed and read before formal handoff.",
+    "source_ledger": "All newly written reviewer fields and exact original embedded records fully read or machine-compared with the already fully read author records; all keys/roles/readings and original byte roundtrips verified before handoff.",
+    "freeze": "This complete nonrecursive record displayed and read before formal handoff.",
+    "original_inputs": "Subject3, source12, supporting8, saved snapshots2 and author-helper1 identities rechecked before handoff; no mutation."
+  },
+  "execution": {
+    "mathematical_programs": 0,
+    "symbolic_computation": 0,
+    "enumeration": 0,
+    "simulation": 0,
+    "old_checker_replays": 0,
+    "received_helper_executions": 0,
+    "new_remote_fetches": 0,
+    "external_primary_retrievals": 0,
+    "repository_writes": 0,
+    "python_entrypoint": "uv run --no-project python",
+    "own_metadata_program_runs_to_this_freeze": 1,
+    "own_metadata_program_failures": 0,
+    "own_metadata_helper": {
+      "path": "/workspace/scratch/8e5a123ef71e/build_ccs_review_metadata_scale.py",
+      "bytes": 14808,
+      "LF": 232,
+      "CR": 0,
+      "git_blob": "53971105e25770377db3956578e17a21ac62442d",
+      "sha256": "3446737234e16f29f75959b51d64a4d724775c90a53bff90d16a5cc574f111ac"
+    },
+    "read_display_recovery": [
+      {
+        "actor": "audit_scale",
+        "kind": "outer combined display truncation",
+        "detail": "CCS main and source LF311–600 were visible completely, while the middle of a combined first display was truncated. Re-read author source LF1–170 and LF171–310 plus the entire author freeze separately before claiming full original reading."
+      },
+      {
+        "actor": "audit_scale",
+        "kind": "28-token combined display truncation",
+        "detail": "Combined QVL LF205–283 plus full QVL review output clipped a short allocation paragraph. Re-read QVL-review LF23–48 completely; all other text was visible. Count source LF once, not again for repair."
+      }
+    ],
+    "author_history": "The original author's distinct source-navigation failure and display repair remain unchanged inside original_author_sources_record and original_author_freeze_record; neither is claimed as the reviewer's execution."
+  },
+  "freeze_policy": "Do not edit after formal final handoff. Any required revision must use new objects and a reversible record. Freeze does not recursively contain its own identity, future commit, publication parent or receipt."
+}

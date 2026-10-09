@@ -878,3 +878,14 @@ SFC root提出平移Gaussian单位块尾部、native核验成稿、response完�
 Root完整读四主审429LF、四freeze348LF、QST来源memo69/freeze414、draft162及原题18LF，全部42实际actor/reading/role/use投影和新scope/proof/execution字段分段读回。一次metadata组合返回截断后，memo69/freeze414完整重印补齐，未依缺失中段声称已读proof。Root自己metadata程序重建原四账四freeze及3内嵌作者，重枚举162身份45paths、54历史13triples2refs；15原样副本521487B10535LF。当前旁16blobs61paths38occ分开，不倒填18原null。
 
 完整来源结构保原header/键序/role/use/pending，QVL4原件/2导航/32外账source与SFC8metadata另计。QST原来源准备三件不变，合并plan仅提供结构核算不添数学票。冻结draft原字节保留，root整合变更逐一正逆可恢复。六导航九操作、829旧非导航及全部peer受保护；实际新父/CAS/完整raw/独立receipt按后续执行记录。CCS/HM独立后继，原正odd/纯幂唯一非Gaussian共形题继续OPEN；数学0，全uv。
+
+
+## 第四十自然研究批次（2026-10-09 UTC）
+
+第39研究b2068144的27完整raw1893833B与独立回执0caf41b6的43622B932LF均核同，CAS各首轮成功、v2汇总首轮完成，所有未选叶保留。B40只读0caf/tree5c2a833d：11905叶、13平等unit、own857，1070tree hash全核；相对f477新增298改9、外部279只算元数据。
+
+CCS由root条件整数平移/好坏中心/四mark尾纲要，native早期共同mark中心提示，response核验发展写作；scale完整非作者PASS。原Q/fullT/同一source-adapted kernel内，Gamma先决定一个所有coordinates共用整数中心，再抽fresh spins。条件边际统一C_f范数支付坏中心概率平方根，原点core+固定K平移尾+bad给epsilon；条件上joint law恰为未居中mu_G并独立Gamma，finite-vector W2/record因子化同费用。
+
+原chi4先验/重复labels Lebowitz三pairings/SFC Gaussian尾给四物理mark全实R≥1一致tight，常数12e^{3/2}/c，不用H/SQ或两点指数。沿真正delta-collapse族先n、再M、最后K；不造族、不证未删场收敛、归一仍√V_R。不同中心joint参考、spin依赖中心、P完成/CP额外/inverse源/正capture以及全部原始共形联合目标未付。
+
+Root完整读CCS199/review123、原freeze94/108、prep memo52/freeze150、draft124/companion272及24actor源字段，四原JSON和2嵌入作者独立重建。来源helper与9副本物化首轮PASS；一次大review metadata显示后全部必要字段有界重印，另旧root导航helper显示中段轻微截断后独立读操作段，未据此称祖先proof已读。9副本561988B11336LF，87身份29paths/28历史7triples2refs，当前旁12/24/24不改旧null。冻结draft保留，root六唯一替换、六导航九操作可逆；所有其他unit只读，数学0，全uv，实际publication/receipt另按执行记录。

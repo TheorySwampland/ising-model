@@ -7,7 +7,17 @@
 - [output/status.md](output/status.md)：当前证据、缺口与接续目标。
 - [work/research-log.md](work/research-log.md)：按自然批次记录发现、失败与决策。
 
-## 第三十九批当前入口
+## 第四十批当前入口
+
+[报告](output/batch-40.md)接续第39研究b2068144（27完整raw1893833B）与回执0caf41b6（43622B932LF），CAS各首次成功。只读基线0caf/tree5c2a833d，11905叶、13平等unit、own857；1070tree hash全核，848local与3remote旧非导航受保护。
+
+[CCS主稿](work/common-center-schwartz-fresh-spin-batch40.md)及[完整非作者审稿](work/review-common-center-schwartz-fresh-spin-batch40.md)在原proper Q/fullT和同一full-spin kernel内处理一个共同整数中心；中心由完整Gamma先定，随后抽fresh spins。条件上向量联合律等于未居中mu_G参考，独立完整Gamma；下侧W2及有界record/Lipschitz误差由A_*√B_R+2e^{3/2}S_*,K+2C_*√q_R(K)控制。
+
+原四物理marks的尾≤min(1,12e^{3/2}S_g(M)/c_R)，对所有实R≥1一致tight，无H/SQ。固定K,M沿实际delta→0尺度族limsup，再M∞最后K∞；不造族、不证未删场收敛。不同coordinate中心或fresh-spin依赖中心不在此合同内。
+
+[来源](input/batch40-source.json)、[地图](input/remote-main-intake-batch40.md)、[采用](input/adoption-scope-batch40.md)、[最终转录](work/check-batch40-report-transcription.md)、[manifest](check/batch40-manifest.json)。9副本561988B；24occ12blobs，87身份29paths，28历史7triples2refs；当前旁12/24/24另列。Root/native/response形成、scale独审；元数据与转录0新票。相对√V_R不付原P/CP/inverse-source/正捕获或完整纯幂非Gaussian共形题；HM/TCM/Xi独立后继。
+
+## 第三十九批历史入口
 
 [报告](output/batch-39.md)接续第38研究1f03b043（27完整raw1860970B）与独立回执f477889e（42397B878LF）。基线f477889e／tree6b6d9def，11607叶、13平等unit、own835；1027 tree hash全核，829旧非导航826local+3remote保护。
 

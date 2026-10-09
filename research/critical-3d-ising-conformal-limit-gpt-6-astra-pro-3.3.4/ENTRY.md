@@ -1,6 +1,10 @@
 # 研究智能体团队
 
-**第三十九批当前入口：**Unit仍为Ising 3.3.4。[报告](output/batch-39.md)采用完整实际共同停止QST与同一核的固定Schwartz补全SFC。Root分别与scale/native形成，response各自完整非作者PASS；相对√V_R归一、原proper Q和真实物理删图不变。
+**第四十批当前入口：**Unit仍为Ising 3.3.4。[报告](output/batch-40.md)采用共同记录整数中心CCS：原proper Q、完整物理T及同一fresh-spin核不变，固定有限Schwartz向量有条件共同平移与core/tail/bad误差。Root/native/response形成，scale完整非作者PASS。
+
+第39研究b2068144的27完整raw1893833B及独立回执0caf41b6的43622B932LF已核同。[地图](input/remote-main-intake-batch40.md)给11905叶、13平等unit、own857；[来源](input/batch40-source.json)保9副本561988B及24occ12blobs。四原marks在所有实R≥1一致tight；亏损collapse是条件，完整纯幂非Gaussian共形原题仍OPEN。
+
+**第三十九批历史入口：**Unit仍为Ising 3.3.4。[报告](output/batch-39.md)采用完整实际共同停止QST与同一核的固定Schwartz补全SFC。Root分别与scale/native形成，response各自完整非作者PASS；相对√V_R归一、原proper Q和真实物理删图不变。
 
 第38研究1f03b043的27完整raw1860970B及独立回执f477889e的42397B878LF已核同。[地图](input/remote-main-intake-batch39.md)给完整11607叶、13平等unit、own835；[来源](input/batch39-source.json)保15副本521487B、42occ18blobs及全部原角色。正捕获、原P完成、CP额外擦除与完整纯幂非Gaussian共形题仍OPEN。
 

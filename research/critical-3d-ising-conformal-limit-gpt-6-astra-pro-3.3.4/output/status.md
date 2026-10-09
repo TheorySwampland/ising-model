@@ -1,6 +1,8 @@
 # 当前状态
 
-日期：2026-10-09 UTC。当前第三十九自然研究批次：[报告](batch-39.md)、[地图](../input/remote-main-intake-batch39.md)。QST实际完整共同停止与SFC同核固定Schwartz补全分别完整非作者PASS；新增§208—214。相对方差fresh-spin接口不支付原协议正捕获、原P完成或完整纯幂非Gaussian共形目标，原题OPEN。
+日期：2026-10-09 UTC。当前第四十自然研究批次：[报告](batch-40.md)、[地图](../input/remote-main-intake-batch40.md)。CCS一个完整记录共同整数中心与原四mark全实tightness完整非作者PASS；新增§215—220。原Q/fullT/同核、相对√V_R及条件亏损族保持，原始非Gaussian共形联合目标OPEN。
+
+第三十九批历史状态（2026-10-09 UTC）：[报告](batch-39.md)、[地图](../input/remote-main-intake-batch39.md)。QST实际完整共同停止与SFC同核固定Schwartz补全分别完整非作者PASS；新增§208—214。相对方差fresh-spin接口不支付原协议正捕获、原P完成或完整纯幂非Gaussian共形目标，原题OPEN。
 
 第三十八批历史状态（2026-10-09 UTC）：[报告](batch-38.md)、[地图](../input/remote-main-intake-batch38.md)。LR实际全第二源线性源路由、FMV真实首次失配即时图方差支付均已有完整非作者PASS；新增§201—207。原source inverse／完整P终末继续／同law正odd捕获与完整非Gaussian共形题OPEN。
 
@@ -2686,3 +2688,28 @@ LR native作者、FMV scale作者，response分别完整非作者PASS；root本�
 ## 214. 来源、角色与完整原题
 
 QST root+scale形成、SFC root+native形成，response分别独立完整PASS；整合与转录无新增数学票。12数学原件239865B＋3metadata281622B＝15副本521487B10535LF。四账42occ18blobs、原绑定24/null18、162声明45paths、54历史13triples2refs；当前旁16/61/38不回填null/pending。四账四freeze及3内嵌作者raw exact；QVL4外置/2导航/32外账来源、SFC8metadata另计。固定纯幂、全实mesh唯一同场非Gaussian、全部Schwartz混合矩、完整OS/clustering/光滑核/Möbius-SCT仍OPEN；数学0，全uv。
+
+
+## 215. 第39实际发布与第40只读基线
+
+研究b2068144/父71f1569a的27完整raw1893833B及回执0caf41b6的43622B932LF全核，CAS各首轮成功；分别保11877未选叶与11904原叶，v2汇总首轮完成。B40完整11905叶、13平等unit、own857，1070tree hash核同；851旧非导航848local+3remote保护，其他unit只读。
+
+## 216. 共同整数中心与真实抽样顺序
+
+原proper Q四物理marks/实际(abxy,empty)整数流、名义(ab,empty)NS与目标分离前fullT不改；H_T仅真实查询删边。已有同一K_{R,F_T}在完整Gamma之后抽fresh spins。A_R由Gamma先定、a.s.有限Z³且所有固定Schwartz coordinates共用；不依赖随后fresh spins。上条件边际恒mu_G，下为fresh mu_H_T，不假设current-generated spin。
+
+## 217. 条件边际与core/tail/bad误差
+
+同一整数平移及GKS绝对系数比较给每个记录和中心的归一边际L2≤C_f=e^{3/2}Σsup_Cj|f|。原点中央截断A_f(M)=||f||∞exp[3(M+1/2)²/2]，固定K好中心尾S_f,K(M)→0，坏中心付2C_f√q_R(K)。向量同核L2/W2成本epsilon=A_*√B_R+2e^{3/2}S_*,K+2C_*√q_R(K)，不是只凭无条件tightness或covariance差的Loewner比较。
+
+## 218. 条件joint law和限序
+
+同一个整数A_R平移所有profiles，使上向量给定Gamma的joint law恰为未居中mu_G向量，独立完整Gamma；不是两向量逐配置相等。任意有界Z/LipschitzPhi因子化误差≤||Z||∞Lip(Phi)epsilon；相同边际二阶界允许线性增长Phi。每固定R先真实law，实际R_n→∞/delta_n→0且A_Rn/R_n tight后，定K,M取n limsup，再M∞固定K，最后K∞；不制造族或未删场极限，不给expected supremum。
+
+## 219. 原四物理mark的一致尾
+
+原chi4先验和Lebowitz三配对给Q(a∈B)≤(3/c)V(w1_B,w)/V。Gaussian半开块尾和Cauchy–Schwarz给Q(max四mark|v|∞>(M+1/2)R)≤min(1,12e^{3/2}S_g(M)/c_R)，全实R≥1一致趋0，不用H/SQ或两点幂律。可从四物理labels依Gamma任择一个共同中心，不删/重权/条件化marks，也不由此给分离概率或正capture。
+
+## 220. 来源与完整原题缺口
+
+Root/native/response形成、scale完整CCS独审；转录/来源prep0新票。6原件145385B＋3metadata416603B＝9副本561988B11336LF。四原JSON及2内嵌作者raw exact；24occ12blobs，原14binding/10null，87身份29paths，28历史7triples2refs；当前旁12/24/24分开，8supporting与QVL4/2/32另计。不同centers的joint参考、fresh-spin依赖中心、原P完成、CP/inverse源及正odd仍未付；HM/TCM/Xi独立后继。固定纯幂、全实mesh唯一同场非Gaussian、全部Schwartz混合矩、完整OS/clustering/光滑核/Möbius-SCT仍OPEN，数学0，全uv。

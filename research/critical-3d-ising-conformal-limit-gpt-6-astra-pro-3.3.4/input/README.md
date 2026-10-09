@@ -1,6 +1,14 @@
 # 输入说明
 
-## 第三十九批远端接续
+## 第四十批远端接续
+
+[地图](remote-main-intake-batch40.md)固定0caf41b6/tree5c2a833d：11905叶、13unit、own857、1070tree hash全核；851旧非导航848local+3remote保护。第39研究27完整raw1893833B与回执43622B932LF已核同。
+
+[来源](batch40-source.json)保CCS六作者/审稿原件145385B及[sourceprep](../work/source-structure-ccs-batch40.md)、[原结构](source-structure-ccs-batch40.json)、[freeze](source-structure-ccs-freeze-batch40.json)三件416603B，共9副本561988B11336LF。四原JSON/两内嵌作者raw exact；24occ12blobs、87身份29paths、28历史7triples2refs，当前旁12/24/24不回填原10null。
+
+[采用](adoption-scope-batch40.md)限一个Gamma先定共同整数中心、原Q/fullT/同核、相对√V_R及严格collapse/tightness限序。四原marks全实尺度tight已付；不同中心joint参考、current生成spin、原P完成、CP/inverse源和完整共形题仍缺。
+
+## 第三十九批历史接续
 
 [地图](remote-main-intake-batch39.md)固定f477889e／tree6b6d9def：完整11607叶、13unit、own835，1027tree hash核同。第38研究27完整raw1860970B与回执42397B878LF已核；829旧非导航826local+3remote受保护。
 
