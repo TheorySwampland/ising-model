@@ -1,5 +1,15 @@
 # Input
 
+## 第三十三批来源与采用边界（2026-10-09）
+
+[batch33-source.json](batch33-source.json)逐个完整保存 GM40、HM41 的作者来源、冻结记录与完整独审来源；另保留报告冻结、实际第32批收据、本批目录核对与 root 的原始论文定向阅读记录。六件数学 JSON 以原 UTF-8 文本保存并索引，恢复时不以重新序列化的对象替代原字节。[报告独审](../work/review-batch-33.md)与[绑定审计](batch33-source-binding-audit.json)按无环顺序绑定采用正文、source 和导航。
+
+本批唯一新增外部数学前提是 HM 所述 CJN Theorem 1 的 k=2 零场耦合单调性。root 亲读官方正文41–70行的模型与定理；作者、数学 reviewer 与报告 reviewer 的各自实际阅读范围分别登记。旧 PM 参考记录本来未采用该结论，不能倒写为旧证明前提；其他定向搜索没有成为本批数学输入。
+
+GM 与 HM 各有一份完整非作者审查。root 和 complex_strip_author 是实质作者，child 的局部核查及报告两阶段复核均不另计数学票。采用四份冻结正文，不改其历史状态或来源归属。开发42及之后的核与删图影响研究均另批处理。
+
+第32批实际551项本unit树为保护基线：545 blobs、6 directories；本批8新增、5导航更新，540旧非导航文件保护，预期553 blobs、6 directories、559 entries。初始 main 与实际第32批一致；发布仍须重读完整当前 own 与实际父树并执行非强制 CAS。13-unit 最新目录 census 不表示新读全部证明，旧后台终止及未发布恢复仍 UNKNOWN，完整原题仍 OPEN。
+
 ## 第三十二批来源与采用边界（2026-10-09）
 
 [batch32-source.json](batch32-source.json)逐个保存 SB37、B32端点短稿、EQ39 的原作者／冻结／完整独审来源，保留第31批实际成功收据及本批完整本unit树核对。原记录只完整嵌入一次，按准确 JSON 指针索引；历史候选状态与排除批号不重写。[报告独审](../work/review-batch-32.md)与[绑定审计](batch32-source-binding-audit.json)按无环顺序绑定 source、三对原文及导航。

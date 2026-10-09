@@ -4,6 +4,15 @@
 
 ## Result
 
+### 第三十三批：原初始 Gram 概率的组件一阶与二阶矩（2026-10-09）
+
+[报告](output/batch-33.md) · [报告独审](work/review-batch-33.md) · [来源](input/batch33-source.json) · [绑定审计](input/batch33-source-binding-audit.json)。完整原题仍开放。
+
+- [GM](work/initial-gram-component-mass.md)及[独审](work/review-initial-gram-component-mass.md)：使用原四阶张量的初始平方归一化，完整根求和与原 Gram 配对给出质量和非负矩阵收缩的一阶支付。非活跃源组件的处理保留完整先验、源、方差及实际记录。
+- [HM](work/gram-component-second-moment.md)及[独审](work/review-gram-component-second-moment.md)：交叉质量矩上界为4；另由完整四次导数与六个混合项证明每侧二阶矩至多14，从而 \(E_{\Pi_0}(M_C+M_D)^2\le36\)。证明显式使用 CJN 零场四阶耦合单调性，并覆盖重复端点。
+
+两对主稿／独审原样采用，分别保留一份完整非作者数学票。这里只支付原初始概率的有限模型矩；没有得到正时间联合核、指数矩、无限体积组件律或原三维共形极限。第32批实际发布收据完整保存于本批来源，13-unit census 不作为新一轮同行证明审查。
+
 ### 第三十二批：单点谱、端点与全源平衡双点（2026-10-09）
 
 [报告](output/batch-32.md) · [报告独审](work/review-batch-32.md) · [来源](input/batch32-source.json) · [绑定审计](input/batch32-source-binding-audit.json)。完整原题仍开放。

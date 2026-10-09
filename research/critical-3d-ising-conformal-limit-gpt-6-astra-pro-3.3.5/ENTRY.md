@@ -56,7 +56,17 @@
 
 如实报告当前证据支持的最强结果及其关键依据。问题尚未解决时，交代可靠进展、核心障碍和最值得继续的方向；对仍有希望的路线，说明已有证据和尚待验证的环节。
 
-## 当前接续记录：第三十二批，2026-10-09
+## 当前接续记录：第三十三批，2026-10-09
+
+**原题仍 OPEN。** 采用 [初始 Gram 组件质量 GM](work/initial-gram-component-mass.md)／[完整独审](work/review-initial-gram-component-mass.md)与[同组件二阶矩 HM](work/gram-component-second-moment.md)／[完整独审](work/review-gram-component-second-moment.md)。[报告](output/batch-33.md)、[报告独审](work/review-batch-33.md)、[来源](input/batch33-source.json)及[绑定审计](input/batch33-source-binding-audit.json)记录本批采用和来源边界。
+
+在原有限零场铁磁模型、完整源与实际记录、原适配条件 \(qF\le w\) 下，GM 保留原初始平方和完整根求和，支付 Gram 概率下的组件质量一阶矩。HM 进一步区分交叉矩与同组件平方矩，证明 \(E_{\Pi_0}(M_C+M_D)^2\le36\)。两稿没有更换原 \(V,q,Q_k,\Pi_0\)，也没有把固定根的 Jensen 损失重新引入预算。
+
+HM 明确新增 CJN Theorem 1 的零场四阶耦合单调性前提，逐项处理删图与重复端点。GM、HM 各有一份完整非作者数学审查；作者局部手核和本报告来源复核不增加数学票。实际正时间联合似然、共享输出和后验 Hessian 仍须共同控制，二阶初始矩不自动给出所需核预算。
+
+第32批实际提交 632d3f605c360a20b414d7b67dc3151c57e766d4 的完整551项本unit树是保护基线。本批8新增、5份导航更新，540个旧非导航文件不改。13-unit 目录核对只登记元数据，不增加同行证明采用；旧后台终止与未发布恢复仍 UNKNOWN。
+
+## 历史接续记录：第三十二批，2026-10-09
 
 **原题仍 OPEN。** 采用 [单点正谱 SB](work/single-observation-spectral-budget.md)／[完整独审](work/review-single-observation-spectral-budget.md)、[端点短稿](work/single-observation-endpoint-corollaries.md)／[完整独审](work/review-single-observation-endpoint-corollaries.md)、[平衡双点 EQ](work/equal-pair-variance-payment.md)／[完整独审](work/review-equal-pair-variance-payment.md)。[报告](output/batch-32.md)、[报告独审](work/review-batch-32.md)、[来源](input/batch32-source.json)与[绑定审计](input/batch32-source-binding-audit.json)记录自然32采用、原冻结角色与实际来源。
 

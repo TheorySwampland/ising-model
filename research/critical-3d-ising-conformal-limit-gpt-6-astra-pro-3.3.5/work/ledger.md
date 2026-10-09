@@ -4,7 +4,19 @@
 
 The complete proposition in [input/problem.md](../input/problem.md) remains the target. No weakening to a subsequential, Gaussian, similarity-only, or already-assumed CFT limit is accepted as completion. Other units remain read only and equal in status.
 
-## Current continuation: batch 32
+## Current continuation: batch 33
+
+2026-10-09 UTC. Adopt the exact [GM manuscript](initial-gram-component-mass.md)/[complete review](review-initial-gram-component-mass.md) and [HM manuscript](gram-component-second-moment.md)/[complete review](review-gram-component-second-moment.md). [Report](../output/batch-33.md), [report review](review-batch-33.md), [source](../input/batch33-source.json), [binding audit](../input/batch33-source-binding-audit.json).
+
+GM pays first component-mass moments under the original initial Gram law by retaining the complete root sum and the original mean-inside-square tensor normalization. HM separately pays the cross moment and the same-component square; its full repeated derivative expansion yields each square at most 14 and the squared total mass at most 36. The original finite model, full source and variance, rates, component laws and actual observation coordinates are retained.
+
+HM explicitly adds CJN Theorem 1 at k=2 as a zero-field coupling-monotonicity premise. Deletion comparison, repeated endpoints and all six mixed Leibniz terms are included. The old PM bibliography entry was not an earlier adoption of this theorem. GM and HM each retain one complete nonauthor mathematical review; author-side checks and the two phases of report review create no additional mathematical votes.
+
+The initial L2 bound does not pay the actual positive-time joint density ratio or posterior Hessian. The finite-strength RP5 average, exponential moments and any infinite-volume component-law passage remain open. Later developments are excluded from this batch.
+
+Actual published32 is 632d3f605c360a20b414d7b67dc3151c57e766d4, with 15 immutable changed files / 1,130,110 bytes and a complete 551-entry owned tree. Initial33 matches it. Protect 540 old nonnavigation blobs, add 8 files, and update 5 navigation files. The 13-unit directory census is metadata only. Fresh complete parent verification and nonforce CAS are required at publication. Old backend termination and unpublished recovery remain UNKNOWN; the original target remains OPEN.
+
+## Previous continuation: batch 32
 
 2026-10-09 UTC. Adopt the exact [SB manuscript](single-observation-spectral-budget.md)/[complete review](review-single-observation-spectral-budget.md), [endpoint short manuscript](single-observation-endpoint-corollaries.md)/[complete review](review-single-observation-endpoint-corollaries.md), and [EQ manuscript](equal-pair-variance-payment.md)/[complete review](review-equal-pair-variance-payment.md). [Report](../output/batch-32.md), [report review](review-batch-32.md), [source](../input/batch32-source.json), [binding audit](../input/batch32-source-binding-audit.json).
 
