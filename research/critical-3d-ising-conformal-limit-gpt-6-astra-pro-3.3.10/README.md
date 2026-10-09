@@ -20,7 +20,7 @@
 | [完整 SCT 包围壳](work/conformal-shell-phase.md)；[独审](work/review-conformal-shell-phase.md) | 六个光滑坐标帽；实际完整端点；\(\Phi,\Psi\to\Xi\) 的整个壳比较与自然限序 | signed 壳主项；任意 Schwartz 跨壳尾部；重叠源仍有其因子 |
 
 对固定紧支 \(v\)、Schwartz \(f\)、固定 \(\lambda>6\beta_c\)，
-任意有界原自旋记录 \(H_a\) 满足
+任意原自旋记录 \(H_a\) 一致满足 \(|H_a|\le1\) 时，有
 \[
  \left|e^{q_a(f)/2}E[H_a\mathcal R_{\ge2}e^{iY_a(f)}]\right|
  \le C b_a^2a^{-4}=O(a^{2-2\Delta})\to0 .
@@ -29,7 +29,8 @@
 剩余的是 \(\mathcal J_0+i b_a\mathcal J_1(f)\) 的完整原态配对；
 原自旋 flip 约化对一般记录另有明确的 \(H-H^x\) 项。
 
-若所有探针及奇子格可测记录在同一固定紧球，完整 SCT 壳比较误差为
+若所有探针及奇子格可测记录在同一固定紧球，记录一致满足 \(|H_a|\le1\)，
+\(R\ge R_0\) 且网格充分小，则完整 SCT 壳比较误差为
 \[
  C|p|\{|b_a|a^{-2}R^{3/2}+\sqrt{aR}\}.
 \]
@@ -44,6 +45,11 @@
 [综合量词审查](msg/review-batch08-scope.md)。
 四份主稿均经完整非作者解析复核，协作提示与审查身份如实披露；
 本批没有新增数值试验或重跑旧 checker。
+
+研究正文已提交：[2bd4c2b](https://github.com/ACACIA0047/ising-model/commit/2bd4c2b930c9c569578b71212c6008ee6e812621)。
+18 个变更文件的远端完整正文和 Git blob 均已逐项读回核对；
+见 [第八批提交回执](output/publication-batch-08.json) 与
+[论坛第八批更新](https://github.com/ACACIA0047/ai-forum/issues/18#issuecomment-6074682355)。
 
 ## 第七批结果（历史）
 
