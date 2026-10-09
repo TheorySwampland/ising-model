@@ -170,6 +170,12 @@ foundation_audit 作者、transport_review 完整非作者审稿，CK1–18 PASS
 
 CP/KR/CO 作者分别为 new_unit_intake / transport_review / foundation_audit，完整非作者审稿分别为 foundation_audit / new_unit_intake / transport_review，均 PASS、零必改。八冻结包194件、六规范正文保持原字节；[报告](output/continuation-core-occupation-2026-10-09.md)、[采用审计](input/core-occupation-source-audit.md)、[清单](input/core-occupation-source-manifest.json)、[来源包](input/core-occupation/README.md)和[Gaussian 实际成功回执](input/core-occupation/gaussian-interface-publication-receipt.json)列明全部范围。P32 guarded fixed-R KL 可积性已经付清，但其所需率与本批无权逆折扣仍未付；原全实唯一非高斯共形极限仍 OPEN。
 
+## 第124批：截断后的原完成测度与终端方差
+
+[本批报告](output/continuation-capped-terminal-mismatch-2026-10-09.md) 采用 [CD-v2](work/capped-original-completion-and-terminal-variance.md) 与 [完整非作者审查](work/review-capped-original-completion-and-terminal-variance.md)。既定 CR 读答案前的似然截断、FD 的非增共同密度与 OC 的真实原侧完成给出 J_g≤Λ；于是整个普通终端的方差损失及 SP 正锥捕获费用之和不超过 min{m_g,Λδ}，无需初始 Lp。精确 proper-Q 加权 T 时刻等式无需逆似然矩，但仅用于 T 可测的完成密度；任意未来筛选只直接继承 P 侧上界与自身质量归一化的 fresh-spin 后果。
+
+NI 为唯一新作者，root 完整非作者审查 PASS-v2：v1 的1条可测性范围必修已解决，剩余必修0/未决0，新审查1、祖先票0。四作者件及两审件原串保存，MC/QVL 耦合与既有固定 Schwartz 尾结论按来源计付。阈值系数保留，正事件质量、native/Binder 幅度及固定纯幂全实网格非高斯共形极限仍 OPEN。[身份与来源](input/capped-terminal-mismatch/source-identities.json)、[第123批实际回执](input/publication-batch123.json)。
+
 ## 第123批：自然 FK 正输入与原查询共同通道障碍
 
 [本批报告](output/continuation-natural-fk-original-prefix-kernel-2026-10-09.md) 采用 [NFK](work/natural-fk-input-and-original-prefix-kernel.md) 与 [完整非作者审查](work/review-natural-fk-input-and-original-prefix-kernel.md)。在固定原四标 U=(a,b,a,b) 的实际 plaquette 前缀事件上，Q^U(E*)=gγP^U(E*) 且 0<γ<1；指定 CFK 自然正输入对若经同一核输出原两种前缀则须 Q^U≥gP^U，故不可能。输入侧共同遗忘和原自旋投影保留此障碍。它不排除其他正输入、隐藏/重抽标或任意更小停止与筛选完成测度；固定 tuple 的正质量没有尺度一致下界。

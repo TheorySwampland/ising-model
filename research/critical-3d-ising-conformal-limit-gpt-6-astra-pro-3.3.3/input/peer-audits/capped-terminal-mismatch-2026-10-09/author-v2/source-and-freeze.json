@@ -1,0 +1,81 @@
+{
+  "schema": "ising-3.3.3/capped-original-completion-amendment-v2",
+  "repository": "ACACIA0047/ising-model",
+  "logical_directory": "capped-terminal-mismatch/",
+  "main_logical_name": "capped-original-completion-and-terminal-variance.md",
+  "metadata_logical_name": "source-and-freeze-v2.json",
+  "author": "/root/review_native_initial_cost",
+  "status": "author v2 frozen candidate after one necessary wording/scope clarification; independent review still in progress, no final PASS asserted",
+  "prepared_at_utc": "2026-10-09 11:32:43 UTC",
+  "v2_main": {
+    "bytes": 19485,
+    "LF": 205,
+    "sha256": "da6d4d31c0cbc7fa1027017a8a27ea7e9cff95ece946fc8b8636d3755bfb9007",
+    "git_blob": "c50f99024ca763bb19d40e05875285f0ffab6672"
+  },
+  "immutable_v1": {
+    "main": {
+      "bytes": 19094,
+      "LF": 205,
+      "sha256": "d70b6b4fa2b6d2384b52d57470f15c02e3f565acfb2d16c9a4010ead0828da14",
+      "git_blob": "93eccf5ff82bbedd1142e955a992d51d67510922"
+    },
+    "source_and_freeze": {
+      "bytes": 30773,
+      "LF": 522,
+      "sha256": "19c05c110cb60adeab4184777605cb9ee4b476bc025735133a0c896e32b03819",
+      "git_blob": "93ea5df83bd5eca1021f04c6042ed39758452c0e"
+    },
+    "author_prepared": "2026-10-09 11:22:47 UTC",
+    "remote_exact_pair_readback": "2026-10-09 11:23:08 UTC",
+    "author_whole_semantic_readback": "2026-10-09 11:23:17 UTC",
+    "policy": "All v1 bytes remain unchanged and are retained as the source-history ledger for v2."
+  },
+  "amendment": {
+    "reviewer": "/root",
+    "issue": "The sentence after CD11 about all following terminal upper bounds could wrongly be read to substitute an arbitrary tau-future-dependent completed density in CD14's common-T proper-Q integral. Such a density need not be F_T measurable.",
+    "mandatory_scope_clarification_count": 1,
+    "response": "Restrict the inherited statement explicitly to P-based nonnegative terminal upper bounds and their fresh-spin consequences; keep CD14 for the stated predictable g or an explicitly F_T-measurable completed density.",
+    "new_mathematical_bound": false,
+    "new_formula": false,
+    "all_18_numbered_displays_and_other_displayed_formulas_exactly_unchanged": true,
+    "literal_replacements": [
+      {
+        "old": "New author manuscript, version 1,",
+        "new": "New author manuscript, version 2,"
+      },
+      {
+        "old": "No other agent received this new proof before its author freeze.",
+        "new": "No other agent received this new proof before the v1 author freeze; the v2 scope clarification below responds to root's subsequent independent review."
+      },
+      {
+        "old": "It therefore obeys all the following nonnegative terminal upper bounds with its own mass. Such a future restriction need not be predictable and is not given (CD7).",
+        "new": "It therefore inherits the following P-based nonnegative terminal upper bounds with its own mass, and their fresh-spin consequences. Such a future restriction need not be predictable and is not given (CD7). Its completed density need not be F_T-measurable: the unchanged proper-Q identity (CD14) applies to J_g from the stated predictable g, or to a further restriction with an explicitly F_T-measurable completed density, not to an arbitrary future-restricted density."
+      }
+    ],
+    "inverse_replacements_reproduce_v1_entire_string": true,
+    "role": "This is a post-freeze independent reviewer scope clarification, not root supplying the pre-freeze cap proof and not a second review vote."
+  },
+  "source_scope": {
+    "inherited_exact_ledger_blob": "93ea5df83bd5eca1021f04c6042ed39758452c0e",
+    "inherited_scope": "All 24 sources and instruction/goal entries remain exactly as stated in the v1 ledger. No new source is added as a v2 proof premise.",
+    "post_v1_reading": "After v1 delivery, NI separately re-opened BFA/BFA-review and NQ/NQ-review for the next research task. Those later readings do not backdate or expand the frozen v1 ledger and are not new v2 mathematical inputs.",
+    "primary": "No new primary-paper read or ancestor review vote for this wording amendment."
+  },
+  "execution": {
+    "store_recovery": "The functions store was empty upon the next task. V1 main and metadata were restored from their actual immutable remote blobs; no remembered manuscript reconstruction was used.",
+    "identity": "Own newly written pure-JavaScript UTF8/SHA256/Git-SHA1 identity routine, calibrated against empty/abc vectors and both exact v1 identities; no received helper executed.",
+    "identity_helper_identity": {
+      "bytes": 2917,
+      "LF": 7,
+      "sha256": "8f3899a0965be6efa63c0bd0fde9d8c0d11ceb15e948ef2b9247a69f791dafd5",
+      "git_blob": "d7bc549c459be8ddf25f235281003d3f99cbd8fc"
+    },
+    "mathematical_programs": 0,
+    "received_helpers_executed": 0,
+    "filesystem_or_shell_operations": 0,
+    "mutations": "Only this new v2 main and amendment metadata are created as orphan blobs; no existing object/path/tree/commit/ref/peer/Forum changed.",
+    "readback": "Both new objects must be fetched completely after create and compared to stored exact strings and all four identities; actual completion time is reported separately."
+  },
+  "self_read": "The complete final v2 main and complete amendment metadata were read, not just the diff; no independent verdict is asserted by the author."
+}
