@@ -10,6 +10,8 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ### Current continuation: batch 99
 
+Publication completed: research commit **34a52b18a51842d9b1ecde276df4c6f42626d4ab**, root tree **467b5e76797532de973917e1fe945fd80e591cfe**. All **26 changed files / 4195138 bytes** matched in complete actual-commit readback at **2026-10-09 16:20:57 UTC**. The complete audit found **1208 own files**, preserved actual GWT/SAG98 and all peers through parent **275cd8091581d33979283ec4f9c8914fe126da52**, including its 13 late peer changes. See the [publication receipt](output/batch99-publication.json). This subsequent two-file handoff is verified separately after writing.
+
 **Original target: OPEN. Unit remains Ising 3.3.2.** This batch adopts [ROH](work/regional-odd-source-count-and-single-color-hit.md), [ZCC](work/zero-field-complete-component-response.md) and [OIA](work/odd-incidence-aggregation-and-radial-response.md), each with one complete nonauthor PASS, zero required author changes and complete author acceptance. Six canonical mathematical bodies exactly preserve their freezes. See the [report](output/batch99-report.md), [source records](input/batch99-source-index.json), [resumption](input/batch99-resumption.md) and [actual inventory](input/batch99-intake-index.json).
 
 | Subject | Paid result | Remaining original input |
