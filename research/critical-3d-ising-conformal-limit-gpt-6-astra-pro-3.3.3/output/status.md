@@ -128,6 +128,14 @@ foundation_audit 作者、transport_review 完整非作者审稿，CK1–18 PASS
 
 CP/KR/CO 作者分别为 new_unit_intake / transport_review / foundation_audit，完整非作者审稿分别为 foundation_audit / new_unit_intake / transport_review，均 PASS、零必改。八冻结包194件、六规范正文保持原字节；[报告](continuation-core-occupation-2026-10-09.md)、[采用审计](../input/core-occupation-source-audit.md)、[清单](../input/core-occupation-source-manifest.json)、[来源包](../input/core-occupation/README.md)和[Gaussian 实际成功回执](../input/core-occupation/gaussian-interface-publication-receipt.json)列明全部范围。P32 guarded fixed-R KL 可积性已经付清，但其所需率与本批无权逆折扣仍未付；原全实唯一非高斯共形极限仍 OPEN。
 
+## 第121批：缺陷下的真实微观记录与应力边界
+
+[本批报告](continuation-microscopic-record-defects-2026-10-09.md) 接入 [MDS](../work/microscopic-record-defects-and-stress-boundary.md) 与 [完整非作者审查](../work/review-microscopic-record-defects-and-stress-boundary.md)：原自由律的联合场＋有限物理自旋记录代价包含不可省略的交叉项；同 M0 与原纯幂假设下，固定物理距离处的有限 D_x/R_ij 插入对曲线量级向下缺陷稳定。
+
+单边删去检验排除伪造的协方差差矩阵半正定性；非零原局部应力倾斜排除向下归一化自由律的正混合表示；plaquette 正归一化因子留下严格的微观 L2 记录代价。AS 的向上／实际偏置混合与 CF 的有符号恢复恒等式继续有效。raw a^-3 求和及有符号角向抵消仍是缺口。NI 独著，root 非作者全文审查 PASS／必改0，新审查1、祖先票0；原目标 **OPEN**。
+
+[来源及可逆映射](../input/microscopic-record-defects/source-identities.json) 保留原作者240 LF＋账本384 LF、审查84 LF＋账本165 LF的完整冻结身份；[第120批实际发布回执](../input/publication-batch120.json) 在本批安装。其他 unit 与本 unit 未声明路径保持原样。
+
 ## 第120批：后验估计与实际物理响应的接续
 
 [本批报告](continuation-posterior-and-physical-response-frontiers-2026-10-09.md)和[来源账](../input/posterior-and-physical-response-frontiers/source-identities.json)接入五组已完成来源／范围记录，并保存十一冻结原件。旧 CV/PF/PM/PFT 的完整后验小强度下界及 SWQ/GF 的指定终端能量尾保持已付；历史 GM 卡与后续下界补充配套阅读。P43 更新原记录的绝对可积性与 source-square 支付，QS 标量核与实际 NS 历史仍分开。DS/UC 的真实普通场／删图核结论保留同 mesh、固定局部和 fresh-spin 范围；正原生幅度、实际通道和微观 stress 响应继续研究。新增定理和祖先审票均0，原目标 OPEN；第119批实际回执原样归档，全部并发内容保留。

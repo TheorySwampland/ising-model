@@ -1,0 +1,165 @@
+{
+  "schema": "ising333-complete-nonauthor-review-v1",
+  "unit": "Ising 3.3.3",
+  "logical_directory": "input/peer-audits/microscopic-defect-records-2026-10-09/",
+  "reviewer": "/root",
+  "author": "/root/review_native_initial_cost",
+  "prepared_utc": "2026-10-09 10:36:51 UTC",
+  "verdict": "PASS; zero mandatory corrections",
+  "new_complete_reviews": 1,
+  "new_ancestor_votes": 0,
+  "review": {
+    "filename": "review.md",
+    "blob_sha": "f33d447d320fa9022afbee4754c889327a6e8d9f",
+    "bytes": 13968,
+    "LF": 84,
+    "sha256": "8bc97a901ea5950f274bad6e1837d671e09a47ea26227e7646e78a0c48b0a4da"
+  },
+  "frozen_author_objects": [
+    {
+      "sha": "b6aabe2f02ae437d2311eaec8f74ee2a0f01ec47",
+      "bytes": 18741,
+      "LF": 240,
+      "sha256": "56e8e625df92da63040a4cad7201b738ac0c254a1c1f8dd50b96137e7bfe7186"
+    },
+    {
+      "sha": "9fe5521756b1ad246e000824e10a584d4b091d67",
+      "bytes": 22716,
+      "LF": 384,
+      "sha256": "a667cb5cf92c2d942b4379d93ba8e83653266777ef5c6e8e5985261c9d1b4038"
+    }
+  ],
+  "exposure": "Root supplied direction and scope only before author freeze. No MDS proof, repair or constant supplied; object-only progress before actual frozen main handoff. Every MDS step independently reviewed in writing after freeze.",
+  "source_binding": {
+    "commit": "3f4424e14234e47fa5fc8c49252d5959a7e515cd",
+    "tree": "d2d9abf9e45bb480c41a1ca15125c3e335278dad",
+    "complete_entries": 12480,
+    "assembled_complete": true,
+    "completion_certificate_reference": "Batch120 actual published receipt and complete-tree object retained by root",
+    "guards": [
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/deletion-stability-response.md",
+        "blob_sha": "385dd89ce08b8d9b6d0e52e757bdeb5e6dc7e353",
+        "mode": "100644",
+        "type": "blob",
+        "bytes": 26842,
+        "LF": 656,
+        "sha256": "9dc5eda52bcdeb36505f6335328a1eb3de086c31b0f2f473a8d2baef268776ef",
+        "reviewer_read_scope": "retained complete LF1–656"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-deletion-stability-response.md",
+        "blob_sha": "56ace7220567580c0f87800cb0ec7dc7ef57468a",
+        "mode": "100644",
+        "type": "blob",
+        "bytes": 16980,
+        "LF": 370,
+        "sha256": "bdaa0af9afad4d4131c3987ee3dc0791a5c8ba753b6ba6b4085d42f9f1f2616f",
+        "reviewer_read_scope": "retained complete LF1–370"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/ward-matching-response.md",
+        "blob_sha": "e1ae97ef5265ca174a2da040232b3f767c233050",
+        "mode": "100644",
+        "type": "blob",
+        "bytes": 26121,
+        "LF": 706,
+        "sha256": "82802f9c30fcf2a80e0137723f972137576be1737c5a6646643c8c9a3e23241e",
+        "reviewer_read_scope": "fresh selected LF1–210"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/current-fusion-response.md",
+        "blob_sha": "bd902462ce68d91e63f4829f3084a753d159d99c",
+        "mode": "100644",
+        "type": "blob",
+        "bytes": 29554,
+        "LF": 768,
+        "sha256": "d9aad94f24f12ebe6161b4e4881b1c3614659761df05b1be519e3675cc74f92f",
+        "reviewer_read_scope": "fresh selected LF387–496 and580–633"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/annealed-stress-response.md",
+        "blob_sha": "32d10825c6eb17c7a6b4b9961e41f931cad1ffc0",
+        "mode": "100644",
+        "type": "blob",
+        "bytes": 21123,
+        "LF": 534,
+        "sha256": "3048f3199070cfc5ddc4b80cd2389d4455b377f702323f8d0e17fb68491b237f",
+        "reviewer_read_scope": "fresh selected LF221–334"
+      }
+    ]
+  },
+  "reading": {
+    "candidate": {
+      "main": "b6aabe2f02ae437d2311eaec8f74ee2a0f01ec47",
+      "LF": 240,
+      "metadata": "9fe5521756b1ad246e000824e10a584d4b091d67",
+      "metadata_LF": 384
+    },
+    "complete_current_candidate_read_utc": "2026-10-09 10:34:38 UTC",
+    "retained_root_full_sources": [
+      {
+        "key": "ROOT120_DS",
+        "LF": 656
+      },
+      {
+        "key": "ROOT120_DSR",
+        "LF": 370
+      }
+    ],
+    "fresh_selected_sources": [
+      {
+        "key": "ROOT121_WM",
+        "ranges": [
+          [
+            1,
+            210
+          ]
+        ]
+      },
+      {
+        "key": "ROOT121_CF",
+        "ranges": [
+          [
+            387,
+            496
+          ],
+          [
+            580,
+            633
+          ]
+        ]
+      },
+      {
+        "key": "ROOT121_AS",
+        "ranges": [
+          [
+            221,
+            334
+          ]
+        ]
+      }
+    ],
+    "external_primary": {
+      "ref": "turn927view0",
+      "url": "https://arxiv.org/html/2404.05700v2",
+      "scope": "Rendered lines 0–158 returned and read, adopting only model/free convention and Eq.(1.6) at lines 33–65. No whole-paper or original infrared/MMS proof audit."
+    }
+  },
+  "source_scope": "The five reviewer sources above have exactly the displayed retained/full or new/selected scopes. The broader author deduplication inventory is not inherited as reviewer reading. Old source reviews are credited, zero added ancestor votes.",
+  "execution": {
+    "identity_helper_sha256": "729d993be0f891ca91d88906e95ef36128ec4e4b71d64c399f07ef703fe2fe34",
+    "root_own_helper_only": true,
+    "git_sha1_recomputed": false,
+    "actual_blob_ids_fetched": true,
+    "mathematical_programs_run": false,
+    "received_helpers_run": false,
+    "review_draft_complete_semantic_read": true,
+    "review_actual_full_body_readback_equal": true,
+    "no_author_or_peer_modification": true,
+    "repo_paths_tree_ref_or_forum_changed": false
+  },
+  "accepted_boundary": "Conditional-on-M0 joint physical-record transport and inserted-moment budget, plus explicit original-model method obstructions. No M0, exponent, full-mesh convergence, nonGaussian floor, Ward amplitude or signed SCT cancellation is proved.",
+  "original_goal": "OPEN",
+  "identity_protocol": "This ledger is created as a second immutable object; its actual identity and whole-readback event are recorded outside itself. No circular self hash or future publication claim."
+}
