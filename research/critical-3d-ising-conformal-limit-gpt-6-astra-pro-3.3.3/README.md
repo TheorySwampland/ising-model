@@ -46,6 +46,12 @@ foundation_audit 作者、transport_review 完整非作者审稿，CK1–18 PASS
 
 CP/KR/CO 作者分别为 new_unit_intake / transport_review / foundation_audit，完整非作者审稿分别为 foundation_audit / new_unit_intake / transport_review，均 PASS、零必改。八冻结包194件、六规范正文保持原字节；[报告](output/continuation-core-occupation-2026-10-09.md)、[采用审计](input/core-occupation-source-audit.md)、[清单](input/core-occupation-source-manifest.json)、[来源包](input/core-occupation/README.md)和[Gaussian 实际成功回执](input/core-occupation/gaussian-interface-publication-receipt.json)列明全部范围。P32 guarded fixed-R KL 可积性已经付清，但其所需率与本批无权逆折扣仍未付；原全实唯一非高斯共形极限仍 OPEN。
 
+## 第109批：保留平方源权的完整奇后验
+
+[SOA](work/squared-source-complete-odd-allocation-budget.md)与[完整非作者审稿](work/review-squared-source-complete-odd-allocation-budget.md)覆盖全部SOA1–21及未编号证明，PASS、零必修。两标记Wick/resolvent收缩在真正 \(N^2/D\) 下保留 \(A_e=\sum e_i(F_i^2/V)^2\)，要求strict spin-\(G\) radius与显式有限trace，允许 \(J>1\)。原direct完整nonlinear odd energy在明确dose/trace域内为 \(O(R^{-1})\)／\(R^{-1+o(1)}\)；SOC线性证书、QNC旧plane rate均按原归属保留。
+
+[报告](output/continuation-squared-source-odd-allocation-2026-10-09.md)与[精确身份](input/squared-source-odd-allocation-intake/source-identities.json)保留两通道、copied noise、固定源／完整记录限序和真实角色。[纯幂／OS历史卡](input/peer-audits/pure-power-os-closure-intake-2026-10-09/pure-power-full-sequence-os-closure.md)截止其70993固定来源；root额外全读ETF/GES/HPA/QCR，不重报旧Coulomb对数模量或新增祖先独审。后到同unit AH/AE及其他unit正文保留。正native响应、临界非高斯幅度与原完整共形命题仍OPEN。
+
 ## 第108批：两种后续源对都长的原 TIP 信息定位
 
 [DPS 主稿](work/dual-post-source-tip-information-localization.md)与[完整非作者审稿](work/review-dual-post-source-tip-information-localization.md)全部 PASS、零必修。沿同一原TIP的TPC停止与原full-Gaussian source，P35 common-answer/势机制保留原crossing mass，把必要信息定位到两个prospective nominal correlations同时小的类。TIP pair不变量遂使两种回答及回答前的三条实际删图距离都 \(>\zeta J/b_t\)，其中 \(J=\log(1/\delta)\)、\(\theta/2<\zeta<1/2\)。与TSD已付短源范围相比，这是真实更强的必要几何条件；低secant只剩whole-component true core，高secant保留完整一步KL。给定原retained成功比例，费用仍至少 \((2\theta\eta_A/3)J-O_H(1)\)，精确 \(1/c\) 不变。

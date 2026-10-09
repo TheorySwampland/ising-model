@@ -40,6 +40,12 @@ foundation_audit 作者、transport_review 完整非作者审稿，CK1–18 PASS
 
 CP/KR/CO 作者分别为 new_unit_intake / transport_review / foundation_audit，完整非作者审稿分别为 foundation_audit / new_unit_intake / transport_review，均 PASS、零必改。八冻结包194件、六规范正文保持原字节；[报告](continuation-core-occupation-2026-10-09.md)、[采用审计](../input/core-occupation-source-audit.md)、[清单](../input/core-occupation-source-manifest.json)、[来源包](../input/core-occupation/README.md)和[Gaussian 实际成功回执](../input/core-occupation/gaussian-interface-publication-receipt.json)列明全部范围。P32 guarded fixed-R KL 可积性已经付清，但其所需率与本批无权逆折扣仍未付；原全实唯一非高斯共形极限仍 OPEN。
 
+## 第109批：保留平方源权的完整奇后验
+
+[SOA](../work/squared-source-complete-odd-allocation-budget.md)与[完整非作者审稿](../work/review-squared-source-complete-odd-allocation-budget.md)通过SOA1–21及未编号证明，零必修。真正全奇后验在strict spin-\(G\) radius \(\kappa<1\)、有限 \(J=\operatorname{Tr}K^2\) 下由 \(A_e(1-\kappa^2)^{-1}e^{J/(1-\kappa^2)}\mathcal P(\kappa^2,J)\) 支付，允许 \(J>1\)；真实分母和迹指数未删。原Gaussian源在明确direct精度与trace域给完整nonlinear odd energy \(O(R^{-1})\)／\(R^{-1+o(1)}\)。QNB/PS分母、DL系数、QAB小J、QNC已有plane rate及SOC原source ceiling保留原归属。
+
+[报告](continuation-squared-source-odd-allocation-2026-10-09.md)、[审计](../input/squared-source-odd-allocation-source-audit.md)和[原件](../input/squared-source-odd-allocation-intake/frozen-manuscripts.json)记录完整假设、角色、读取与两行导航逆映射。[纯幂／OS历史卡](../input/peer-audits/pure-power-os-closure-intake-2026-10-09/pure-power-full-sequence-os-closure.md)不覆盖后来SH/MR等；root另全读ETF/GES/HPA/QCR1596 LF，不重报QCR或新增祖先票。后到AH/AE、P38/P39等原文完整保留，新原电流候选尚未采用。正spin response、原非高斯正底、固定纯幂、全实mesh唯一场与完整SCT继续OPEN。
+
 ## 第108批：两种后续源对都长的原 TIP 信息定位
 
 [DPS 主稿](../work/dual-post-source-tip-information-localization.md)与[完整非作者审稿](../work/review-dual-post-source-tip-information-localization.md)全部 PASS、零必修。沿同一原TIP的TPC停止与原full-Gaussian source，P35 common-answer/势机制保留原crossing mass，把必要信息定位到两个prospective nominal correlations同时小的类。TIP pair不变量遂使两种回答及回答前的三条实际删图距离都 \(>\zeta J/b_t\)，其中 \(J=\log(1/\delta)\)、\(\theta/2<\zeta<1/2\)。与TSD已付短源范围相比，这是真实更强的必要几何条件；低secant只剩whole-component true core，高secant保留完整一步KL。给定原retained成功比例，费用仍至少 \((2\theta\eta_A/3)J-O_H(1)\)，精确 \(1/c\) 不变。
