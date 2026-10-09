@@ -7,7 +7,26 @@
 - [output/status.md](output/status.md)：当前证据、缺口与接续目标。
 - [work/research-log.md](work/research-log.md)：按自然批次记录发现、失败与决策。
 
-## 第二十六批当前入口
+## 第二十七批当前入口
+
+[完整报告](output/batch-27.md)接续已全文回读的第26批研究6626acc（26正文897994字节）与独立收据7f26（24111字节）。本批7f26语义入口、1234c931写前核对均保持本unit506旧叶，其他unit更新原样保留。[十三unit地图](input/remote-main-intake-batch27.md)与[45项来源](input/batch27-source.json)分别记录证据、实际阅读和采用层级。
+
+| 采用结果 | 完整证明 | 完整非作者审查 |
+|---|---|---|
+| 真实第二色多源根区的相对两端口亲和支付 | [BT](work/relative-two-port-affinity-batch27.md) | [root](work/review-relative-two-port-affinity-batch27.md) |
+| 目标补集亲和类与原顺序稀疏线性预算 | [TC v2](work/target-complement-clock-batch27.md) | [response原完整审](work/review-target-complement-clock-batch27.md)与[域补审](work/review-target-complement-clock-domain-batch27.md) |
+| 新固定径向实例的整个目标补集线性上界 | [RT v2](work/radial-order-target-complement-batch27.md) | [response](work/review-radial-order-target-complement-batch27.md) |
+| 原始源归一化补偿及其标量截断失效 | [NC](work/source-normalizer-compensation-batch27.md)与[必需NCS](work/source-normalizer-scope-supplement-batch27.md) | [scale完整联合审](work/review-source-normalizer-compensation-batch27.md) |
+
+BT、EA与HG证书共用一次第二色预算，系数4t⁻³。TC允许真实两色差等于目标对，带上似然付款；整个分量条件每前缀至多两个有序目标。RT固定按半径选最早带电并集顶点，重新建立记录law，以J_TC≤2cMb_*sλ/V≤2e³cMb_*sR⁻³支付包括共同原点的整个目标补集；不依赖clock的变体为12cMb_*/λ。小源SFN平方权重保留，证书外必要正占用仍未从上控制。
+
+NC的参考law在非桥用独立Bernoulli、桥上用真实强制奇偶，给M=G_ab e⁻ᴸ/(s̄₁s̄₂)=dR/dμ。有限时域均值一，critical终端只证明≤1。NCS用已有源簇/GKS/switching/Jensen种子δ≥1/C排除粗兼容率，再在same-H原π上证明weak tail，使精确cap的全部标量优化也最终只给q_L≥0。它不证明真实退出稀少或所有history-aware方法失败。
+
+[采用边界](input/adoption-scope-batch27.md)、[manifest](check/batch27-manifest.json)和[汇总核对](work/check-batch27-report-transcription.md)保留21原件375841字节。TC v2仅6字节、RT v2仅2字节正参数域修订；原版本和原审不覆盖。root有TC查询窗口形成贡献，TC完整独审由response提供。四组审查之外不添加数学票；新数学程序和旧checker运行零。
+
+原固定正幅度、全实尺度接口、固定纯幂与正归一化、唯一全mesh场及所有矩、同一最终场的非Gaussian、OS/聚类、光滑规范相关和全部Möbius/SCT仍未联合证明。后继H范围及联合历史振幅另批推进。
+
+## 第二十六批历史入口
 
 [完整报告](output/batch-26.md)接续第25批研究a001459的24正文852619字节及独立收据eeee42e的完整回读。先只读3ead7f4c、再读64e28baf；发表预检b56d6dce时本unit485旧叶仍全同。[十三unit地图](input/remote-main-intake-batch26.md)、[32项来源](input/batch26-source.json)与[采用范围](input/adoption-scope-batch26.md)保留各自假设和阅读深度。
 

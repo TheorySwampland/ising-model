@@ -671,3 +671,18 @@ Native形成AF/RA/EA/UC。AF采用HG/KS真正终端通道和初始平方根余�
 Root的未送审汇总draft含一处CR控制字节，定位于B26.16的TeX命令；送审前只以字面反斜线+r替换该字节，19883→19884字节，358 LF，CR由1变0。原draft、首身份记录和exact diff保留于scratch；四证明零数学修改。完整报告转述核对另存，不追加四稿独审票。此类身份程序不是数学测试；全部数学程序、模拟、枚举和旧checker执行零。
 
 本批未付量是原same-H、宏观标记/clock/likelihood/retention全部保留且无匹配或端点互补证书的真实U时间和。UC有限族说明固定t本身不够，不作为固定三维临界反例。后继relative two-port、target-complement与源可行性平方支付的直接组合另批冻结和独审，不借候选预填本批结论。仅六份旧导航与声明的新本unit路径可变，最新head及完整父子叶比较、非强制条件更新与全正文回读后才记发表成功。
+
+
+## 第二十七自然研究批次（2026-10-09 UTC）
+
+第26批研究6626acc实际父375e19dd，26改变正文897994字节全文回读；独立收据7f26实际并发父e2c3948、24111字节亦全文回读。收据准备父另列。7f26 complete tree6952叶，本unit506；1234c931写前6961叶，506旧叶全同，503本地正文逐blob匹配，3远端旧叶保留。相对更早64e2有191其他unit路径变化，相对7f有12条，不能混作一个基线。
+
+Native形成BT与NC/NCS。BT正矩阵将真实第二色多源根区的两端口附件并入HG/EA一个affinity预算；root无数学形成贡献并完整独审。Scale形成TC，root贡献有限query window；response完整审v1后，root整合发现通用b_*域边界，scale作仅6byte v2，response另冻域补审；旧main/ledger/review不改。Scale再形成单一radial instance RT和顺序依赖审计，response完整审全稿并要求显式正b_*，v2仅2byte。新record law绝不与旧任意顺序、peer332 first-colour priority混同。
+
+NC给原记录source normalizer/reference compensation、entropy与first-smallsource cap；native后冻NCS发现粗兼容速率被旧δ≥1/C种子排除，并进一步用same-H原π weak tail证明exact cap scalar optimization也最终只给零。Scale完整联合审NC1–25/NCS1–11，PASS必须合读补记。Root要求公开范围修正但不形成NCS新公式。实际source-history与目标依赖仍可能供应更细估计。
+
+21原件375841字节按原串复制。45项来源保留每位reader实际full/selected/inherited读域。新SFN206LF和117LF独审、TK331LF和review TK1–53/最终86–115完整所需段直接读；六个新peer报告全文，332 ENTRY只1–100。合并输出截断已补齐B24/RQS并单独核B23，不把缓存当阅读。后继HS及联合prefix振幅不进入本批前提。
+
+新source ledger在送审前发现B26 intake全读记录行数误写79，真实57LF；唯一两数字替换，旧source原串及前后身份保留。与TC/RT参数域及NCS数学范围修正分别列账。BT首次review写入JS parse失败发生在工具执行之前，NC首次patch格式校验未写文件；没有数学程序或隐瞒重跑。全部数学程序/模拟/枚举/旧checker为零，身份/tree/raw回读只是发表核验。
+
+当前实际必要正占用集中在同一H、宏观/似然/clock/retention全部保留，且无明列证书、局部第一色源很小的历史。RT支付整个全component TC线性类不等于该余区上界。固定H覆盖任意坏尺度和完整原始非Gaussian共形极限均未付。六旧导航更新之外只增本unit新路径；最终发布另核最新完整父树及同unit并发身份，非强制expected-head成功并全body回读后才写收据。

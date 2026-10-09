@@ -1,6 +1,8 @@
 # 当前状态
 
-日期：2026-10-09 UTC。当前第二十六自然研究批次：[完整报告](batch-26.md)、[只读接续](../input/remote-main-intake-batch26.md)。AF/RA确定原same-H保留查询的必要正占用；EA支付匹配与端点互补并集；UC排除任意有限图上的仅依赖固定t、小δ的完整占用趋零界。原critical cubic余区上界与原联合极限命题仍开放。新增§121—126。
+日期：2026-10-09 UTC。当前第二十七自然研究批次：[完整报告](batch-27.md)、[只读接续](../input/remote-main-intake-batch27.md)。BT/TC扩大同一第二色预算；RT在新径向law支付整个目标补集线性占用；NC精确源补偿有效，但NCS证明其scalar cap组合最终只有零退出下界。原证书外小源实际历史、全尺度接口及原联合极限仍开放。新增§127—133。
+
+第二十六批历史入口（2026-10-09 UTC）：[完整报告](batch-26.md)、[只读接续](../input/remote-main-intake-batch26.md)。AF/RA确定原same-H保留查询的必要正占用；EA支付匹配与端点互补并集；UC排除任意有限图上的仅依赖固定t、小δ的完整占用趋零界。原critical cubic余区上界与原联合极限命题仍开放。新增§121—126。
 
 第二十五批历史入口（2026-10-09 UTC）：[完整报告](batch-25.md)、[只读接续](../input/remote-main-intake-batch25.md)。GS解除局部实际源基数限制，RB把source/vacuum枝路由差由ordinary loss支付，仍缺实际核心时间平均upper。SN、CT、SQ三个有限图定理均有完整独审，原critical cubic联合目标未解。新增§114—120。
 
@@ -2193,3 +2195,50 @@ Root完整读五组主审；报告仅三处量词显式化：原τ与T区别、�
 32项来源分别标明全文、选段、报告和继承。七份新peer报告不冒充新底稿采用；更后relative two-port、target-complement clock与SFN完整接入另批审核。全部unit平等只读，发表采用最新完整tree并保留所有未选择叶。数学程序/旧checker为零，字节和tree核验是材料完整性工作。
 
 即便将来排除同H的δ→0，H覆盖全部坏尺度仍须证明。原固定纯幂幅度与指数、全实mesh唯一S′ law和全部固定Schwartz混合矩、同最终场非Gaussian及完整OS/聚类、光滑规范相关层级与Möbius/SCT仍须联合完成。
+
+
+## 127. 第27批：相对第二色多源根区的两端口支付
+
+[BT](../work/relative-two-port-affinity-batch27.md)及[root完整独审](../work/review-relative-two-port-affinity-batch27.md)在删query边的实际域，对四种空/端点/目标/两者切换源给非负A+B关系。正矩阵[[A,B/t],[tB,A]]先列和倾斜后Markov作用，得到r₁/r₂在[t²,t⁻²]、h₁²≤4t⁻²h₂²及带权Kt=4t⁻³。矩阵可奇异，不求逆。
+
+第二色附件内部无源、query/目标在根区，根区允许共同多源；附件正性保留SRB/TK先行归属。HG/EA/BT一个并集只耗2Kt l。实际立方格有限prefix只证相对明列几何证书的扩大；其重复标记不属于RA宏观Ω，不给宏观频率、横向excess或全旧类别排除。
+
+## 128. 目标补集与全分量两目标计数
+
+[TC v2](../work/target-complement-clock-batch27.md)、[完整原审](../work/review-target-complement-clock-batch27.md)及[域补审](../work/review-target-complement-clock-domain-batch27.md)保留S₁△S₂=xy的整个分量/正确一顶点投影条件。此时r₁r₂=1、两核交换；a<cM给第一色带权affinity至多cMb_*倍第二色，完整费用≤2cMb_*l，0<b_*≤1。
+
+全分量条件每个真实生成prefix至多两有序目标。差源origin费用≤2cMb_*sλ/V；欧氏窗口|z|≤LR费用≤2cMb_*e^(L²/2)sλ/V。完整Gaussian正负位移配对给V≥λΣw²≥e⁻³λR³，全部实R成立。计数不扩张到任意投影侧并集；原任意顺序远方common origin仍缺该线性付款。
+
+## 129. 新径向实例支付整个TC线性类
+
+[RT v2](../work/radial-order-target-complement-batch27.md)及[response完整独审](../work/review-radial-order-target-complement-batch27.md)固定(|z|²,lex)环境序，与R/marks无关，仍在带电并集选择查询。NS/SP/KS/ES/HR/N/HG/AF/RA/SL顺序条件重新核准；μrad、lrad、T、σ及两种切换law重新构造。物理源量不变不意味着记录相同。
+
+整个TC下两目标均带电，所以origin不晚于目标，w_xw_y≤w_z²≤w_z，包括共同带电origin。于是U≤J≤2cMb_*sλ/V≤2e³cMb_*sR⁻³；macroIR再给R⁻⁴。不加clock、lower band、retention时，每顶点≤6query另给J≤12cMb_*/λ，上似然条件仍保留。旧任意顺序的远端common-origin类及旧有限例子的radial频率没有被追溯采用。
+
+## 130. 必要正占用留在证书外的小源历史
+
+将TC与HG/EA/BT并为一个集合，以K*=max(4t⁻³,3M)收费，不叠加完整第二色预算；同RA和same-H上Urest≥sqrt(2η)/2[α−(9M+2K*)δ]₊−t⁻²δ。SFN已完整主稿/独审直接读，实际局部分量源s_k²J≤Δ/(1+tγ)≤Δ，故s_k≥κ部分U≤κ⁻²l。
+
+RT16在新radial law中扣除BT/SFN和全TC有限线性budget，得到UrestBT,smallsource,notTC≥sqrt(2η)/2[α−(9M+2Kt)δ]₊−(t⁻²+κ⁻²)δ−2cMb_*sλ/V。若同H上δ→0，κ=δ^a、0<a<1/2仍有正下极限。它是加权时间占用而非无权事件概率，上界未付。TC早已通过affinity把余项移到其外；RT新的是直接线性预算。
+
+## 131. 原源归一化的精确补偿
+
+[NC](../work/source-normalizer-compensation-batch27.md)及[完整联合审](../work/review-source-normalizer-compensation-batch27.md)构造可行reference record：非桥每色Bernoulli t/(1+t)，桥上保持唯一可行forced parity。记K=Σnonbridge log((1+t)/(1+tγ))、B=Σbridge(ξ₁+ξ₂)、L=2K−log(1/t)B，有M=G_ab e⁻ᴸ/(s̄₁s̄₂)=dR/dμ。全图源因子乘积≤下一query分量第一色s。
+
+有限graph停时EM=1，normal Eexp(b_tB−2K)=1/G_ab；critical有限prefix仍均值一，但reference可能无限运行，terminal只能EM≤1。不把原μ a.s.终止当reference UI。源熵在非桥有Bernoulli KL漂移，桥的有符号卸载必须保留，完整critical终端不相减无穷项。
+
+## 132. NCS必需补记：整个scalar cap组合的严格失效
+
+[必需NCS补记](../work/source-normalizer-scope-supplement-batch27.md)保持NC原稿/ledger不变。停时smallsource且L≤H的原P概率上界是I_R(κe^H)=V⁻¹Σw_aw_b min(G_ab,κe^H)，Q₁另乘M。NC23正确给q_L≥(1/3)[α−9Mδ−3M I_R−sqrt(2/η)δ/κ²]₊，但不能称正退出结论。
+
+已有source-cluster/GKS/switching/Jensen种子δ≥1/C、C=W²/V于全部实际实尺度成立。故H≥0时δC²e2H≥C≥1/δ，原粗兼容率为空。same-H原π的全Gaussian壳和进一步给π(G>u)≤min(1,K/(uC))，所以1−I_R(κe^H)≤Kδ/κ。这个weak tail不假定endpoint第一正矩有界。
+
+对任意固定a,b>0，inf_{0<κ≤1}{aI_R(κe^H)+bδ/κ²}→a，一致于H≥0；分κ<δ^(2/3)与其补集、再取κ=1即证。取a=3M>α，NC23最终对全部scalar thresholds正部为零。这个结论不说明真实退出稀少、小源事件常见或所有保留history依赖的方法失败；只说明这一组合不能支付。scale已完整独审NC1–25/NCS1–11，联合PASS。
+
+## 133. 原串、角色、来源与全题未付项
+
+21原件375841字节精确保留TC checkpoint/v1/v2和17-source原/v2ledger、RT v1/v2与21-source ledgers、两份exact版本记录及4组完整review。TC v2只加6bytes、RT只加2bytes正域；原审漏列TC通用域边界的事实由response补审明确，不回写旧PASS。Root有TC窗口形成贡献，不计TC独审；BT由root、TC/RT由response、NC+NCS由scale完整审。
+
+45项来源区分主证明、review、历史ledger、完整/选读前沿；SFN/TK新全文或完整相关审段不等同所有祖先新审核。六新报告全文、332 ENTRY仅1–100；后继HS/IF读域不预支B27。源账送审前B26 intake行数79→57的小元数据误记已修并留原备份，不改冻结主稿。数学程序/旧checker零，字节与树核验不算数学测试。
+
+原实际余区总费、任意坏尺度与固定H交会、固定正幅度、纯幂/正归一化、全mesh唯一law/全部矩、同最终场非Gaussian与完整OS/聚类、光滑规范相关/Möbius/SCT仍开放。仅指定unit声明新路径及六旧导航可变；最新完整父树、expected-head非强制更新和所有raw正文回读后才记录发布成功。

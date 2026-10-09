@@ -2,7 +2,17 @@
 
 本目录保存与证明中具体代数风险对应的精确检查。所有脚本只使用 Python 标准库；使用仓库规定的 `uv run` 执行。
 
-## 第二十六批：四组完整解析审查与真实保留余区
+## 第二十七批：四组完整审查、域修订与必要范围补记
+
+[完整报告](../output/batch-27.md)、[manifest](batch27-manifest.json)、[采用边界](../input/adoption-scope-batch27.md)和[报告核对](../work/check-batch27-report-transcription.md)绑定BT/TC/RT/NC+NCS。BT root全审；TC/RT response全审；NC+NCS scale完整联合审。Root有TC窗口形成贡献，不计其独审。TC域补审和汇总核对均不另增加完整数学票。
+
+21原件375841字节保持作者和reviewer原串。TC v2通用0<b_*≤1仅6bytes、RT正域仅2bytes，完整reversible record保留；TC原完整审未单列通用域边界的事实在独立补审直述。NCS是必需的实质范围修正：NC23的coarse实际兼容率为空、same-H exact scalar cap优化也最终只能给q_L≥0，不认证正退出。
+
+审查核BT正矩阵/源比/一个HG预算，TC wholecomponent目标计数与原query clock，RT所有order dependencies及新proper终端law，NC reference的桥修正与finitehorizon/critical terminal差异，NCS full Gaussian weak tail与uniform scalar inf。45项source精确区分正文、相关审段、selected ENTRY与继承primary。
+
+本批无数学程序、枚举、模拟或旧checker执行。版本/hash/blob、LF/CR、相对links、完整tree与raw-body回读是材料完整性核验。Source送审前B26 intake行数79→57元数据修正有原备份和exact记录，不改已冻主稿。下一HS与history joint-amplitude自然批次另审，不预填当前结论。
+
+## 第二十六批历史：四组完整解析审查与真实保留余区
 
 [完整报告](../output/batch-26.md)、[manifest](batch26-manifest.json)、[采用边界](../input/adoption-scope-batch26.md)绑定AF/RA/EA/UC及各自完整非作者审稿。AF由root、RA/UC由scale、EA由response审查；UC有root形成贡献。四份作者ledger和AF v1/唯一格式记录一起保存，14原件217214字节保持原串。
 

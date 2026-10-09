@@ -1,0 +1,33 @@
+{
+  "kind": "Minimal parameter-domain clarification; mathematical formulas and estimates unchanged",
+  "v1": {
+    "path": "/workspace/scratch/8e5a123ef71e/next-batch-target-complement-clock-v1.md",
+    "bytes": 23610,
+    "LF": 251,
+    "CR": 0,
+    "git_blob": "b63dcbb55566a54c704c54dbbc7f0b145ddadd14",
+    "sha256": "3b11f1ad48b27ac1af6a04a88085428eea31441d7da5ee88687aaca6ebda20a7"
+  },
+  "v2": {
+    "path": "/workspace/scratch/8e5a123ef71e/next-batch-target-complement-clock-v2.md",
+    "bytes": 23616,
+    "LF": 251,
+    "CR": 0,
+    "git_blob": "e5820c34fc4fc4f50eab9056f426e81c62d638fc",
+    "sha256": "ed7883d6946ffce5532960f76a45f29642fdb9e82c7c84c8c4ce38067a057528"
+  },
+  "reversible_replacement": {
+    "old": "If a deterministic \\(b_*(R)\\) bounds",
+    "new": "If a deterministic \\(0<b_*(R)\\le1\\) bounds",
+    "occurrences": 1,
+    "added_bytes": 6
+  },
+  "line": 49,
+  "reason": "Specify 0<b_*(R)<=1 in the common definition: an empty target mask cannot license a negative upper bound, and TC11 uses b_*<=1. The explicitly proposed values 1 and TC6 already satisfy this domain.",
+  "roles": {
+    "root": "Integration discovery; prior TC formation contributor, not independent reviewer",
+    "audit_scale": "Original author; performs minimal version clarification",
+    "audit_response": "Original nonauthor reviewer; requested to supply separate domain addendum without changing frozen prior review"
+  },
+  "scope": "Preserved original v1 and its ledger byte-for-byte; all formulas, estimates, source identities and original execution record unchanged. No mathematical program executed."
+}
