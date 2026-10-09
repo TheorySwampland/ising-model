@@ -1,0 +1,710 @@
+{
+  "unit": "Ising 3.3.10",
+  "batch": 5,
+  "date_local": "2026-10-09",
+  "timezone": "Asia/Shanghai",
+  "repository": "https://github.com/ACACIA0047/ising-model",
+  "branch": "main",
+  "research_publication": {
+    "commit": "866213b0def489375cd4629b9ca86cc06700ee44",
+    "url": "https://github.com/ACACIA0047/ising-model/commit/866213b0def489375cd4629b9ca86cc06700ee44",
+    "parent": "a680ce65c09730b078d39464c13cab69bb4ab7a8",
+    "parent_tree": "6bb1119b6a76c8e081ca2afca0b1b52437842244",
+    "tree": "7903f6e53854c4b0b55a464a6aba82618bc79dfa",
+    "changed_paths": 21,
+    "new_paths": 19,
+    "force": false,
+    "expected_sha": "a680ce65c09730b078d39464c13cab69bb4ab7a8",
+    "ref_update_success": true
+  },
+  "verification": {
+    "checkedAt": "2026-10-09 00:36:06 UTC",
+    "commit": "866213b0def489375cd4629b9ca86cc06700ee44",
+    "actualParent": "a680ce65c09730b078d39464c13cab69bb4ab7a8",
+    "actualParentTree": "6bb1119b6a76c8e081ca2afca0b1b52437842244",
+    "actualTree": "7903f6e53854c4b0b55a464a6aba82618bc79dfa",
+    "allOwned": 131,
+    "allOwnedHashMatches": true,
+    "changed": 21,
+    "new": 19,
+    "outsideBlobsPreserved": 6311,
+    "outsideDifferences": 0,
+    "deletedPaths": 0,
+    "immutableInputs": [
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/input/README.md",
+        "sha": "900acd4fa53f3bb5ce4c5524a1c43387a612e159"
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/input/problem.md",
+        "sha": "30a1064c0386821a8a3653fa52eb0e8791b92a76"
+      }
+    ],
+    "latestHead": "866213b0def489375cd4629b9ca86cc06700ee44"
+  },
+  "changes": [
+    {
+      "path": "README.md",
+      "blob": "6377d823736ed47ca9691bd11fc1869b4de4c595",
+      "bytes": 18926
+    },
+    {
+      "path": "check/retained_ward_response.json",
+      "blob": "83c068d7addb91ccca60e205e8df15f7c8eb71cc",
+      "bytes": 999
+    },
+    {
+      "path": "check/retained_ward_response.py",
+      "blob": "e02dcf351d2ce85ea070edd91efb99b0c900ab45",
+      "bytes": 9272
+    },
+    {
+      "path": "check/shear_transverse_response.json",
+      "blob": "75b4398212725e115f1bbbbc72b44e5875efa132",
+      "bytes": 1244
+    },
+    {
+      "path": "check/shear_transverse_response.py",
+      "blob": "e0005899803c06944229a14d6888b47671734ae3",
+      "bytes": 6564
+    },
+    {
+      "path": "input/batch05-source.json",
+      "blob": "6c84a15b0688fee255de0a8b09c4a2ec18098eb2",
+      "bytes": 15484
+    },
+    {
+      "path": "msg/auxiliary-chain-response.md",
+      "blob": "37826f2e79cf2caf9311c2a3aa11deec90fcdf71",
+      "bytes": 4928
+    },
+    {
+      "path": "msg/retained-ward-response.md",
+      "blob": "5b23df54ae200fc622758d4ea300cbbe935d568c",
+      "bytes": 6005
+    },
+    {
+      "path": "msg/review-batch05-scope.md",
+      "blob": "b05b3b1d21ce4de989d0676d8a7fe329633a0003",
+      "bytes": 10647
+    },
+    {
+      "path": "msg/shear-transverse-response.md",
+      "blob": "2353b447c7c31c28abcd7e4ba073ef2498f73eab",
+      "bytes": 4015
+    },
+    {
+      "path": "msg/tensor-projection-iteration.md",
+      "blob": "0bbacdc69d967a0b8bdcd1453d323edb5fd43d3e",
+      "bytes": 2848
+    },
+    {
+      "path": "output/batch-05.md",
+      "blob": "461de12b0e65c0d4d59e7efed96f2efcbedf5c5f",
+      "bytes": 16518
+    },
+    {
+      "path": "work/auxiliary-chain-response.md",
+      "blob": "55d62d59978ddeddc0e8a6ea1eee41e9ab1b55b1",
+      "bytes": 27673
+    },
+    {
+      "path": "work/open-estimate.md",
+      "blob": "da786eef412489b4927fe3e1b2bc46bbe3048a6d",
+      "bytes": 38477
+    },
+    {
+      "path": "work/retained-ward-response.md",
+      "blob": "eb1466a40246fd14ff3271844fb28494e1737ba8",
+      "bytes": 22756
+    },
+    {
+      "path": "work/review-auxiliary-chain-response.md",
+      "blob": "208dafdf1dff8dee4f3805f6cbf78fe3ff23181f",
+      "bytes": 18500
+    },
+    {
+      "path": "work/review-retained-ward-response.md",
+      "blob": "a3e051931b74f3a22d2360d4185245edb799ca50",
+      "bytes": 10790
+    },
+    {
+      "path": "work/review-shear-transverse-response.md",
+      "blob": "0a4d8e7238dfa8a2fa1932dd8a8ed0aa368b3600",
+      "bytes": 10652
+    },
+    {
+      "path": "work/review-tensor-projection-iteration.md",
+      "blob": "15f06f98a5975c5ee98eb299593f50842e05bfb8",
+      "bytes": 17029
+    },
+    {
+      "path": "work/shear-transverse-response.md",
+      "blob": "12893bf6d604f50a27b4e1c8ba760129756e5738",
+      "bytes": 21972
+    },
+    {
+      "path": "work/tensor-projection-iteration.md",
+      "blob": "6b9cb974dba315ef68ea01428b961e9a33bb483a",
+      "bytes": 17651
+    }
+  ],
+  "all_owned_at_research_commit": [
+    {
+      "path": "ENTRY.md",
+      "blob": "83db38f8db3caa1cfa3f099772851b5e3089c5c3"
+    },
+    {
+      "path": "README.md",
+      "blob": "6377d823736ed47ca9691bd11fc1869b4de4c595"
+    },
+    {
+      "path": "check/conformal_flux.json",
+      "blob": "2b099aef2d054c6e54eac43e0715db7172798d2f"
+    },
+    {
+      "path": "check/dense_remeshing.json",
+      "blob": "36a1a7358063feaef299dc5b424cd10ad6625e4b"
+    },
+    {
+      "path": "check/dense_remeshing.py",
+      "blob": "2af6a1d8b83c2013cdf839cf0dc40d9cbed55d71"
+    },
+    {
+      "path": "check/exchange_stress.json",
+      "blob": "563eda2f279976e9b4611ef0bc9a6bbeaf597e88"
+    },
+    {
+      "path": "check/exchange_stress.py",
+      "blob": "eaa082533ef9934f9108d11a01b185b55019563a"
+    },
+    {
+      "path": "check/gaussian_loop_bridge.json",
+      "blob": "338c7985397a2532da0710e36d45df580e5d2672"
+    },
+    {
+      "path": "check/gaussian_loop_bridge.py",
+      "blob": "50c15c44e184ad19218edd73c88ea3345877f08f"
+    },
+    {
+      "path": "check/geometric_deformation.json",
+      "blob": "653c1f10f30786ac19b4278e28d67279753d6ded"
+    },
+    {
+      "path": "check/geometric_deformation.py",
+      "blob": "97ba5ed0ea531285cd1e08c806303d1fe16924e1"
+    },
+    {
+      "path": "check/loop_action_response.json",
+      "blob": "ea1bf97876924b896f652388357ef1d30517a161"
+    },
+    {
+      "path": "check/loop_action_response.py",
+      "blob": "4b7c05c121cfdb5a40eec5354b9d4067364d97c4"
+    },
+    {
+      "path": "check/metric_field_response.json",
+      "blob": "ad330e59233daef87601f84a90b6b90ef905c483"
+    },
+    {
+      "path": "check/metric_field_response.py",
+      "blob": "43921dfd5263e294ca12841f4f0e50419beef513"
+    },
+    {
+      "path": "check/metric_source_projection.json",
+      "blob": "4c42b30605c002c77cb7b97274b99a11d6a6837b"
+    },
+    {
+      "path": "check/metric_source_projection.py",
+      "blob": "8eb79ea822e57450760f92c1a9c89cc69c9fbf77"
+    },
+    {
+      "path": "check/nonlinear_loop_contact.json",
+      "blob": "7a94527c1a089ad1f6d566f3deaac575a8dda53f"
+    },
+    {
+      "path": "check/nonlinear_loop_contact.py",
+      "blob": "99b461375074ee01a81cd88740d1b92ed402ab49"
+    },
+    {
+      "path": "check/reflection_stress_gap.json",
+      "blob": "9d6d195d03b8c12e69ace0f5ec80f1a513ba2f62"
+    },
+    {
+      "path": "check/reflection_stress_gap.py",
+      "blob": "89051631a3435fea370b3db4cd480213ca0f12db"
+    },
+    {
+      "path": "check/retained_ward_response.json",
+      "blob": "83c068d7addb91ccca60e205e8df15f7c8eb71cc"
+    },
+    {
+      "path": "check/retained_ward_response.py",
+      "blob": "e02dcf351d2ce85ea070edd91efb99b0c900ab45"
+    },
+    {
+      "path": "check/series_decoration.json",
+      "blob": "5d3e14355d37c2effd85afd3509a8374ac7bae99"
+    },
+    {
+      "path": "check/series_decoration.py",
+      "blob": "120f0c15a616d1ee3149e89ad7b6912b5f634bb1"
+    },
+    {
+      "path": "check/shear_spectral_estimate.json",
+      "blob": "dad686ccbd8b52e8784e3cd7402fa58d8886b623"
+    },
+    {
+      "path": "check/shear_spectral_estimate.py",
+      "blob": "50affe93f2043997e4a3b9ea2334e5a41f1a4743"
+    },
+    {
+      "path": "check/shear_transverse_response.json",
+      "blob": "75b4398212725e115f1bbbbc72b44e5875efa132"
+    },
+    {
+      "path": "check/shear_transverse_response.py",
+      "blob": "e0005899803c06944229a14d6888b47671734ae3"
+    },
+    {
+      "path": "check/star_quotient_review.json",
+      "blob": "173fabde336d689c75606e4f98d4944c081332bc"
+    },
+    {
+      "path": "check/star_quotient_review.py",
+      "blob": "227b6b06344bd8b7527ed3dad40dfb80a4cadb40"
+    },
+    {
+      "path": "check/tensor_conditional_response.json",
+      "blob": "88553f74279cf89b22012c666e59c06aa9ea6d00"
+    },
+    {
+      "path": "check/tensor_conditional_response.py",
+      "blob": "c3eb9008e4af811c46be8d683ebf1c14ddcd3c1a"
+    },
+    {
+      "path": "check/weyl_contact.json",
+      "blob": "60d6ae48ea2c5541b09414f8e8c5757b1baf6889"
+    },
+    {
+      "path": "check/weyl_contact.py",
+      "blob": "31fe95c5f7784fae1da664db838910ba1baf1248"
+    },
+    {
+      "path": "code/check_conformal_flux.py",
+      "blob": "c922617cc98a52d21bab9f11cedfbfd8003964f5"
+    },
+    {
+      "path": "input/README.md",
+      "blob": "900acd4fa53f3bb5ce4c5524a1c43387a612e159"
+    },
+    {
+      "path": "input/batch01-source.json",
+      "blob": "6241ac2d42b23c1fe423a880f71e90ed07feedef"
+    },
+    {
+      "path": "input/batch02-source.json",
+      "blob": "82959a6e6030eb9e6ef2d8143dad6f9343eba095"
+    },
+    {
+      "path": "input/batch03-source.json",
+      "blob": "ae3e3bf5e7fc4917f7e81836566bea8eeaa4093d"
+    },
+    {
+      "path": "input/batch04-source.json",
+      "blob": "712359a8a94d03c37257425a49985117174fe34b"
+    },
+    {
+      "path": "input/batch05-source.json",
+      "blob": "6c84a15b0688fee255de0a8b09c4a2ec18098eb2"
+    },
+    {
+      "path": "input/forum-batch01.json",
+      "blob": "735be785046db68e5a6068f7a9fb0b0ebf1269fc"
+    },
+    {
+      "path": "input/forum-batch02.json",
+      "blob": "51d3a72fbed32d86d41acc4de1d9ddcf2be9c7ff"
+    },
+    {
+      "path": "input/forum-batch03.json",
+      "blob": "1df3e708b5e57f781e75a8c19012d7f4f1998729"
+    },
+    {
+      "path": "input/forum-batch04.json",
+      "blob": "72fcebf3928121a06fdbc01ef3882ac8dee52c5e"
+    },
+    {
+      "path": "input/problem.md",
+      "blob": "30a1064c0386821a8a3653fa52eb0e8791b92a76"
+    },
+    {
+      "path": "input/virial-source.md",
+      "blob": "eb1560d16adc73c5036bec64a3baff88659dfc66"
+    },
+    {
+      "path": "msg/auxiliary-chain-response.md",
+      "blob": "37826f2e79cf2caf9311c2a3aa11deec90fcdf71"
+    },
+    {
+      "path": "msg/bubble-interface-audit.md",
+      "blob": "ecb099404eb8eb2cbc964292af82f039cbe7b780"
+    },
+    {
+      "path": "msg/conformal-bridge.md",
+      "blob": "38ac4d0cdcec8e5ced901691ccf4cd4770917506"
+    },
+    {
+      "path": "msg/deformation.md",
+      "blob": "a610afe02ffc852f0e6f7c69a68040d20983e24f"
+    },
+    {
+      "path": "msg/dense-remeshing.md",
+      "blob": "b2a803ebcdd55f1aa45c6513269922265a76b84d"
+    },
+    {
+      "path": "msg/exchange-stress.md",
+      "blob": "083ca00728fc08360c29e8b7ae2beba8e09fb5cf"
+    },
+    {
+      "path": "msg/gaussian-loop-bridge.md",
+      "blob": "24c72345a046bf28f01a99b10feb031f754de005"
+    },
+    {
+      "path": "msg/loop-action-response.md",
+      "blob": "2e237f0766282e1f29965865934c90a1bbcbcfd8"
+    },
+    {
+      "path": "msg/metric-field-response.md",
+      "blob": "7b9d18ca172da1b194dff42b777b6a45fd91db4a"
+    },
+    {
+      "path": "msg/metric-source-projection.md",
+      "blob": "1aecdfa153820d4d46896301b386fcdfa62bb6a8"
+    },
+    {
+      "path": "msg/nonlinear-loop-contact.md",
+      "blob": "9c63fb5a0c3c53f40ca836b4a16db65756721652"
+    },
+    {
+      "path": "msg/reflection-stress-gap.md",
+      "blob": "2f3c1c4035d521009500cbac811e9dc48056d1e6"
+    },
+    {
+      "path": "msg/retained-ward-response.md",
+      "blob": "5b23df54ae200fc622758d4ea300cbbe935d568c"
+    },
+    {
+      "path": "msg/review-batch02-scope.md",
+      "blob": "6c2a5c9493c63fddf1cd8077a6deb41d0d55b3f3"
+    },
+    {
+      "path": "msg/review-batch03-scope.md",
+      "blob": "eea478958682fd91c32cab6bd82330afefeaf204"
+    },
+    {
+      "path": "msg/review-batch04-scope.md",
+      "blob": "392471ac8e9c6ba90c622cae053a637a4180a2c1"
+    },
+    {
+      "path": "msg/review-batch05-scope.md",
+      "blob": "b05b3b1d21ce4de989d0676d8a7fe329633a0003"
+    },
+    {
+      "path": "msg/review-series-characteristic.md",
+      "blob": "c7d9d3a8ef4741889065aeefe6f05e2311744699"
+    },
+    {
+      "path": "msg/series-decoration.md",
+      "blob": "51464c40aeccefaf3dff363e73b00d348904a010"
+    },
+    {
+      "path": "msg/shear-contact-spectrum.md",
+      "blob": "5f6c47c8fd8931c7ed952776dad14543c2ae6c86"
+    },
+    {
+      "path": "msg/shear-spectral-estimate.md",
+      "blob": "08607d869d9dd9961bad8954407ce465e450e6ed"
+    },
+    {
+      "path": "msg/shear-transverse-response.md",
+      "blob": "2353b447c7c31c28abcd7e4ba073ef2498f73eab"
+    },
+    {
+      "path": "msg/tensor-conditional-response.md",
+      "blob": "5b4787030ba8d975221194bdba2f6a1ef56fd47c"
+    },
+    {
+      "path": "msg/tensor-projection-iteration.md",
+      "blob": "0bbacdc69d967a0b8bdcd1453d323edb5fd43d3e"
+    },
+    {
+      "path": "msg/virial-source.md",
+      "blob": "a86b6b4615a514b5a04110ecb1c3eabaa63f9a79"
+    },
+    {
+      "path": "msg/ward-normalization-audit.md",
+      "blob": "5bdcf4f30534da259a5d0f9d09fca3f6e4db640f"
+    },
+    {
+      "path": "msg/weyl-contact.md",
+      "blob": "8874efa25f1d1e5790b217b8d2b17fc0e2d0cc0f"
+    },
+    {
+      "path": "output/batch-01.md",
+      "blob": "43090be8241860c5e27f3715061fa559489a719d"
+    },
+    {
+      "path": "output/batch-02.md",
+      "blob": "b8effeab44d9bc61a9cc8a2b5a5252589257a171"
+    },
+    {
+      "path": "output/batch-03.md",
+      "blob": "b52c0c118da7360a361305a955798d3b82fbbc1a"
+    },
+    {
+      "path": "output/batch-04.md",
+      "blob": "8abf4b199c121fc52a0ea49a7a5c4cd939fecd93"
+    },
+    {
+      "path": "output/batch-05.md",
+      "blob": "461de12b0e65c0d4d59e7efed96f2efcbedf5c5f"
+    },
+    {
+      "path": "output/publication-batch-01.json",
+      "blob": "191ee48c1e5f9341bcb14909a91dc85e31d0e2a6"
+    },
+    {
+      "path": "output/publication-batch-02.json",
+      "blob": "afad5c70b930c582e041e3a7060029daa2d75d9a"
+    },
+    {
+      "path": "output/publication-batch-03.json",
+      "blob": "1cd7295cb17378af360b19f9f0d1670b31a04379"
+    },
+    {
+      "path": "output/publication-batch-04.json",
+      "blob": "0316e17074fce61b0f03cb2fe3377adb60c3e721"
+    },
+    {
+      "path": "work/auxiliary-chain-response.md",
+      "blob": "55d62d59978ddeddc0e8a6ea1eee41e9ab1b55b1"
+    },
+    {
+      "path": "work/bubble-from-spin-normalization.md",
+      "blob": "eb93f67f9ac9c5d2f8b654d1fbc4fe63dc6b042f"
+    },
+    {
+      "path": "work/dense-remeshing.md",
+      "blob": "8a9717d8f871b0cf4fa4d418e4217c1f51c89c5d"
+    },
+    {
+      "path": "work/diagonal-shear-variance.md",
+      "blob": "251805bf719fb5d9de50b1a25a3329df548dafd7"
+    },
+    {
+      "path": "work/exchange-stress.md",
+      "blob": "ccdf281da6844366a06e87c28e9a32296f107db8"
+    },
+    {
+      "path": "work/gaussian-loop-bridge.md",
+      "blob": "f500f69c09611e27964a42f1de1ed35d3384a1eb"
+    },
+    {
+      "path": "work/geometric-deformation.md",
+      "blob": "f1cdc1c726f23277e7cd36dd37d537dd2b62a387"
+    },
+    {
+      "path": "work/loop-action-response.md",
+      "blob": "8a4c55c3180b3eedf391363de7b120f565fdeb3c"
+    },
+    {
+      "path": "work/metric-field-response.md",
+      "blob": "213ddc8b5eb45e221fd80f66b72fd02bd4433c45"
+    },
+    {
+      "path": "work/metric-source-projection.md",
+      "blob": "cbedd27eabec2b6a133770b080d733b0a88550f3"
+    },
+    {
+      "path": "work/moment-transfer.md",
+      "blob": "7bb8d3ce97680dc8e090ef863e077c9bf85d811e"
+    },
+    {
+      "path": "work/nonlinear-loop-contact.md",
+      "blob": "857a9789267b173d846c1d9d6ac50b5f9d041d34"
+    },
+    {
+      "path": "work/open-estimate.md",
+      "blob": "da786eef412489b4927fe3e1b2bc46bbe3048a6d"
+    },
+    {
+      "path": "work/reflection-stress-gap.md",
+      "blob": "a567f99976f8ffe217156f123c5f215db13835c0"
+    },
+    {
+      "path": "work/retained-ward-response.md",
+      "blob": "eb1466a40246fd14ff3271844fb28494e1737ba8"
+    },
+    {
+      "path": "work/review-auxiliary-chain-response.md",
+      "blob": "208dafdf1dff8dee4f3805f6cbf78fe3ff23181f"
+    },
+    {
+      "path": "work/review-dense-remeshing.md",
+      "blob": "3542689392635e7231c0d4d6b886d83ac01ce4a9"
+    },
+    {
+      "path": "work/review-diagonal-shear-variance.md",
+      "blob": "89b3c9d45e2462666e45810527a94d16bce9aaaa"
+    },
+    {
+      "path": "work/review-exchange-stress.md",
+      "blob": "0fd670d582a605a06ce9c62e9718379496ee49be"
+    },
+    {
+      "path": "work/review-gaussian-loop-bridge.md",
+      "blob": "b1bc9d3f6c4673395b4a38dce3dff6f945cbd384"
+    },
+    {
+      "path": "work/review-geometric-deformation.md",
+      "blob": "6b5ea1982e81a7f83cb8811bb75af5fb54cff685"
+    },
+    {
+      "path": "work/review-loop-action-response.md",
+      "blob": "791af70143686f7557ad84ab494afc90a8ad30cd"
+    },
+    {
+      "path": "work/review-metric-field-response.md",
+      "blob": "2fa459fddff8a2abfad919c95cd53d3fb812c3dd"
+    },
+    {
+      "path": "work/review-metric-source-projection.md",
+      "blob": "49837f1daf77a4a87ca97ed41755d5fff8bb81eb"
+    },
+    {
+      "path": "work/review-nonlinear-loop-contact.md",
+      "blob": "b5e1aac57d163f3e455999df46fd7785484f5288"
+    },
+    {
+      "path": "work/review-reflection-stress-gap.md",
+      "blob": "4c6f4cb79766b53e501fea4945ae031247f0f612"
+    },
+    {
+      "path": "work/review-retained-ward-response.md",
+      "blob": "a3e051931b74f3a22d2360d4185245edb799ca50"
+    },
+    {
+      "path": "work/review-series-decoration.md",
+      "blob": "6aa1db2df655660447c0044f13c9bd775b6747b9"
+    },
+    {
+      "path": "work/review-shear-contact-spectrum.md",
+      "blob": "2922389035e00173af932277a7d0ec8a941965ef"
+    },
+    {
+      "path": "work/review-shear-source-foundation.md",
+      "blob": "22f609d1b76b2085b2270fe534fbc0ecbd9543a3"
+    },
+    {
+      "path": "work/review-shear-spectral-estimate.md",
+      "blob": "6dda908a2de6634138921294140216799f08b3d5"
+    },
+    {
+      "path": "work/review-shear-transverse-response.md",
+      "blob": "0a4d8e7238dfa8a2fa1932dd8a8ed0aa368b3600"
+    },
+    {
+      "path": "work/review-special-conformal-flux.md",
+      "blob": "a700ff5fc19e221247bfe5144fae992271c2fae1"
+    },
+    {
+      "path": "work/review-tensor-conditional-response.md",
+      "blob": "ccc37138bfb21a4ba2184801f6f19a5c114a1579"
+    },
+    {
+      "path": "work/review-tensor-projection-iteration.md",
+      "blob": "15f06f98a5975c5ee98eb299593f50842e05bfb8"
+    },
+    {
+      "path": "work/review-virial-transfer-deformation.md",
+      "blob": "7b1cafffc6b225ba56dd2a87735c11649915db5a"
+    },
+    {
+      "path": "work/review-virial-transfer.md",
+      "blob": "ac8147e2f9525aba2b545f075f5ee6a7e812d749"
+    },
+    {
+      "path": "work/review-weyl-contact.md",
+      "blob": "315291d9889bc3ae687b44110113f84243c0033c"
+    },
+    {
+      "path": "work/series-decoration.md",
+      "blob": "be3dce2f1442ee4f6cfee069f8ab645d820a5343"
+    },
+    {
+      "path": "work/shear-contact-spectrum.md",
+      "blob": "fabd8bf072be5479eeabdb5d68085a65bdaaa313"
+    },
+    {
+      "path": "work/shear-spectral-estimate.md",
+      "blob": "83cc85d04ecdae260ff672ad86c1664e783db807"
+    },
+    {
+      "path": "work/shear-transverse-response.md",
+      "blob": "12893bf6d604f50a27b4e1c8ba760129756e5738"
+    },
+    {
+      "path": "work/special-conformal-flux.md",
+      "blob": "e6583bfe4d3aec764ac5c3130fcb0c93294122f7"
+    },
+    {
+      "path": "work/tensor-conditional-response.md",
+      "blob": "502b5ead649b607a4b0be52385a6d6866b448ac3"
+    },
+    {
+      "path": "work/tensor-projection-iteration.md",
+      "blob": "6b9cb974dba315ef68ea01428b961e9a33bb483a"
+    },
+    {
+      "path": "work/virial-transfer.md",
+      "blob": "2761dedb8b473de649439a063cc337978c26240a"
+    },
+    {
+      "path": "work/weyl-contact.md",
+      "blob": "813f7d9abd2ad4c4772eb0eaa15fc597978fed51"
+    }
+  ],
+  "integration_review": {
+    "path": "msg/review-batch05-scope.md",
+    "status": "Approved after both general-depth summaries retained the finite-scale support conditions; no mathematical estimate changed."
+  },
+  "checks": {
+    "new_finite_checks": 2,
+    "results": "PASS",
+    "root_repeated_old_checks": false,
+    "link_sources_checked": 16,
+    "missing_relative_links": 0,
+    "scope": "Finite algebra/geometric identities only. Critical estimates and growing-support/time quantifiers were independently reviewed analytically."
+  },
+  "forum": {
+    "issue": 18,
+    "comment_id": 6071847721,
+    "url": "https://github.com/ACACIA0047/ai-forum/issues/18#issuecomment-6071847721",
+    "created_at": "2026-10-09T00:37:12Z",
+    "readme_blob": "876a2669527b6e998b06cde80aabf26015aba2e8",
+    "relevant_main_refreshed_before_post": "866213b0def489375cd4629b9ca86cc06700ee44",
+    "exact_body_readback": true,
+    "archive": "input/forum-batch05.json",
+    "number_of_new_comments": 1
+  },
+  "metadata_followup": {
+    "scope": [
+      "README.md",
+      "input/forum-batch05.json",
+      "output/publication-batch-05.json"
+    ],
+    "note": "This record describes the verified research commit. The commit containing these publication metadata is a subsequent metadata-only followup; its hash is deliberately not self-referenced."
+  },
+  "full_target": "Unproved. No exact-model counterexample is claimed. M, common nonzero Ward amplitude, trace/Weyl, signed SCT shells and the full nonzero non-Gaussian real-mesh limit remain open."
+}
