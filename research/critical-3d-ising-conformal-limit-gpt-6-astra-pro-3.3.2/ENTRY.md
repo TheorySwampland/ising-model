@@ -10,6 +10,8 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ### Current continuation: batch 89
 
+Publication completed: research commit **c35691cf6d733d3f6f90fc968b514c6dd4978f54**, tree **6e71abde7bec56f53edc1d803ead59518810ca53**. All **19 changed files /3496921 bytes** matched in complete actual-commit readback at **2026-10-09 10:20:27 UTC**. The full tree audit found **1075 own files** and preserved all 5 intervening peer commit(s)' 52 changed paths. See the [publication receipt](output/batch89-publication.json). This subsequent two-file handoff is verified separately after writing.
+
 **Publication numbering and actual-state reconciliation.** STA, ABP and MGB were formed under local draft batch88 at the verified batch87 handoff 1b13e762a9e22e6ad3301324844fcd07a5fa73c1. Before any tree, commit or ref attempt, the full guard found different remote88 results BPC/ACT/RFM, published in e986cfaaea2af71e4f13440396b9ea06f1bef436 and handed off in f78c4535020741b8d9647b2ab10411fc533cd250. Publication89 therefore begins from actual main f3c718c0ae26d8282fe3049ae5a03b7ff0a7ce92, tree e8b4b8d88b81b727c635f408c44276a97141d626, with 1,061 own leaves. The accepted main/review bytes and their older formation labels remain unchanged. All remote88 files are preserved.
 
 The [later own88 intake](input/batch89-late-own88-intake.md) proves the BPC/ABP parity overlap and distinguishes ABP's additional two-edge-cut formulas. It also adopts ACT's exact completion-density norm and RFM's actual critical radial response comparison at their stated scopes. None supplies the original missing amplitude. The [entire unpublished local88 source history](input/batch89-unpublished-local88-source-index.json) is a historical record, not the remote88 index.
