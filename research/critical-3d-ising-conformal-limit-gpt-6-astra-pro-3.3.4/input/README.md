@@ -1,6 +1,18 @@
 # 输入说明
 
-## 第三十二批远端接续
+## 第三十三批远端接续
+
+[地图](remote-main-intake-batch33.md)固定b235/tree d9a8，9307非目录叶、13平等unit、own674；671本地旧件与三remote-only均保留。第32研究37正文2031553B与回执81050B全raw一致。612508→b235有307改变＝288新19改0删；后来保存03cb观察另8新3改，own仍同，SWQ后到不倒写基线。
+
+[主索引](batch33-source.json)保四原账40source occurrences、20原blob和全部作者／审者读域、角色、9null/4pending历史；原四账四freeze有精确UTF8与parsed重建。86nested身份与38canonical声明分别核准，13不同历史(ref,path,blob)三元组仅2ref。后加PDS四来源与六报告为50顶层records、28不同身份，含报告19三元组/5ref；基线25已发表身份51路径、后到26/52，两个PD新正文另绑本批路径。
+
+28冻结原件1311938B：POS/PD主审12件182645B、来源准备v1/v2七件1015202B、PDS三件46852B、frontier六件67239B。[v1历史](batch33-history/source-preparation-v1.json)保派生摘要错误，[v2当前](source-preparation-batch33.json)与[两处可逆修订](source-preparation-versions-batch33.json)只纠正PD为原n1+n2 union marked组件；所有原数学／review／ledger正确且不改。
+
+Native在d52读四report，在b235读CGP、03cb读SWQ，共91545B1302LF；root完整两memo/ledger/freeze，不称自己全文六report或其linked proof。PDS后继source组合单列实际新读，LL两件属原20、PD两件属本批12，不合并角色或补造primary阅读。后继TH主审来源不回填B33。
+
+[采用范围](adoption-scope-batch33.md)区分properQ/qtar、原μ_sv/ν、实际complete C与辅助core、带源占据与逆源成本、normalized FK与actual-vacuum、fixed-source completion与全实R。六导航可逆、668其他旧own叶与所有peer叶保留；数学程序0，实际历史launcher偏离及后续uv核查如实记录。原完整题面OPEN。
+
+## 第三十二批历史接续
 
 [地图](remote-main-intake-batch32.md)固定第31回执后的612508/tree5de5，9019非目录叶、13平等unit、own642全同；639本地旧件与三remote-only保留。第31研究33份1896697B及回执39967B全raw相等。与7e6c相比506变化=475新31改0删，own34、peer472。后来main只读快照及实际发布父单独记录，不回写本固定source索引。
 

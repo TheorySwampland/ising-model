@@ -1,0 +1,211 @@
+{
+  "schema": "ising334-batch33-two-pin-frontier-supplement-sources-v1",
+  "unit": "Ising3.3.4",
+  "reader": "audit_native",
+  "status": "Complete report-only reading; immutable package to freeze after readback",
+  "snapshots": [
+    {
+      "ref": "b235ff7589a5d13e765cd7f6f474df970b142777",
+      "tree": "d9a8410e61870d317f59bfd36eba7c3ffdfb5700",
+      "truncated": false,
+      "evidence": {
+        "local_path": "/workspace/scratch/8e5a123ef71e/batch33-intake.json",
+        "bytes": 3986102,
+        "LF": 79600,
+        "CR": 0,
+        "git_blob": "84eab6041d5f00a77b6b0a45f051333a6f82d3d8",
+        "sha256": "c5f27adc8436fbd69012af02e79084558017da4934fa2c99f3f1ae635ae6079a"
+      },
+      "observed_at_utc": "2026-10-09T06:20:14.237Z",
+      "leaves": 9307,
+      "own_leaves": 674
+    },
+    {
+      "ref": "03cb5fa5c338000087be87598de93e48d2e1eb98",
+      "tree": "c067ffa50e0be40de616cbb4850a408c672e2563",
+      "truncated": false,
+      "evidence": {
+        "local_path": "/workspace/scratch/8e5a123ef71e/batch33-live-observation-0625.json",
+        "bytes": 3990502,
+        "LF": 79671,
+        "CR": 0,
+        "git_blob": "df68e9df12a514e6f898febaa84c9590457711b2",
+        "sha256": "0fd0284b1ed7feef01d308def37df06d7e287d0c9fefe90bb44e76da16fb4cae"
+      },
+      "observed_at_utc": "2026-10-09T06:25:34.006Z",
+      "leaves": 9315,
+      "own_leaves": 674
+    }
+  ],
+  "sources": [
+    {
+      "key": "CGP-v2",
+      "repository": "ACACIA0047/ising-model",
+      "canonical_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-completed-geometry-2026-10-09.md",
+      "original_fetch_ref": "b235ff7589a5d13e765cd7f6f474df970b142777",
+      "original_fetch_tree": "d9a8410e61870d317f59bfd36eba7c3ffdfb5700",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/b235ff7589a5d13e765cd7f6f474df970b142777/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-completed-geometry-2026-10-09.md",
+      "identity": {
+        "local_path": "/workspace/scratch/8e5a123ef71e/batch33-frontier-native-supplement-completed-geometry.md",
+        "bytes": 8859,
+        "LF": 113,
+        "CR": 0,
+        "git_blob": "0aaa9181e26f69d3a90e4d8b41c6024c0aecf682",
+        "sha256": "e9e0e30560fd10d41ea47fa520f4d9a83b5bbae3d5ffefa63b2758cfebf124e1"
+      },
+      "tree_evidence": {
+        "local_path": "/workspace/scratch/8e5a123ef71e/batch33-intake.json",
+        "bytes": 3986102,
+        "LF": 79600,
+        "CR": 0,
+        "git_blob": "84eab6041d5f00a77b6b0a45f051333a6f82d3d8",
+        "sha256": "c5f27adc8436fbd69012af02e79084558017da4934fa2c99f3f1ae635ae6079a"
+      },
+      "acquisition": "GitHub plugin github_fetch_blob; complete structuredContent.content; exact bytes matched original saved tree SHA and size before prose read.",
+      "reader": "audit_native",
+      "actual_reading": {
+        "depth": "report_only_complete",
+        "LF_ranges": [
+          [
+            1,
+            113
+          ]
+        ],
+        "body_display_truncation": false,
+        "linked_mains_reviews_or_primary_newly_read": false
+      },
+      "saved_snapshot_bindings": [
+        {
+          "snapshot": "batch33-intake.json",
+          "ref": "b235ff7589a5d13e765cd7f6f474df970b142777",
+          "tree": "d9a8410e61870d317f59bfd36eba7c3ffdfb5700",
+          "present": true,
+          "blob": "0aaa9181e26f69d3a90e4d8b41c6024c0aecf682",
+          "matches_original": true
+        },
+        {
+          "snapshot": "batch33-live-observation-0625.json",
+          "ref": "03cb5fa5c338000087be87598de93e48d2e1eb98",
+          "tree": "c067ffa50e0be40de616cbb4850a408c672e2563",
+          "present": true,
+          "blob": "0aaa9181e26f69d3a90e4d8b41c6024c0aecf682",
+          "matches_original": true
+        }
+      ],
+      "new_mathematical_review_votes": 0,
+      "law_contract": "Original NS natural completion mu_R and Fterm=j_beta mu_R; complete Gaussian and independent target prior; actual answer losses, not predictable compensators on terminal tests.",
+      "hypotheses": "Initial ||xi||p<=Bp, fixed 1<p<2 for transfer; separate positive total mass M_R>=m0 required for positive retained mass. Local pin identity only finite positive finite-coupling support with nonbridge connected deletion.",
+      "reported_paid": [
+        "Entire-query spatial box and full Gaussian-clock transfer under original completion measure.",
+        "For P40 specified single-ray upper certificate U_beta, positive-mass average grows at least c R^2 lambda_R.",
+        "Finite true plus-pin sector mixture includes covariance term and small weak-sector weight."
+      ],
+      "reported_unpaid": [
+        "U_beta divergence does not imply actual C_beta divergence because C_beta<=U_beta.",
+        "No positive active-spin capture, full weak-source occupation upper, inverse-source moment or positive Binder bound.",
+        "No growing/adaptive pin or critical pin-limit exchange."
+      ],
+      "reported_roles": "Author native_query_intake; review_native_initial_cost complete nonauthor PASS v2. Native here reads report only, not linked proof/review/version record.",
+      "impact": "Updates complete-record geometry and rejects one sufficient ray certificate; does not pay POS inverse-source cost or PD surviving-target lower bound.",
+      "not_adopted_metadata": {
+        "parent_identified_main_blob": "a5116d8553b2e352dd39ca33c15f71061facf322",
+        "parent_identified_review_blob": "dd4983647069a4d000ce58100656c812ae699a85",
+        "scope": "Only parent-supplied metadata; neither body fetched/read/adopted in this task."
+      }
+    },
+    {
+      "key": "SWQ-v1",
+      "repository": "ACACIA0047/ising-model",
+      "canonical_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-observation-supported-windows-2026-10-09.md",
+      "original_fetch_ref": "03cb5fa5c338000087be87598de93e48d2e1eb98",
+      "original_fetch_tree": "c067ffa50e0be40de616cbb4850a408c672e2563",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/03cb5fa5c338000087be87598de93e48d2e1eb98/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-observation-supported-windows-2026-10-09.md",
+      "identity": {
+        "local_path": "/workspace/scratch/8e5a123ef71e/batch33-frontier-native-supplement-supported-windows.md",
+        "bytes": 11332,
+        "LF": 152,
+        "CR": 0,
+        "git_blob": "5cad996d171d87c0d1ee3b240419543eb0f01857",
+        "sha256": "9b78c371311450ee747d241493c73205d6f3cabbd401d8f9e4cd3921b40d126b"
+      },
+      "tree_evidence": {
+        "local_path": "/workspace/scratch/8e5a123ef71e/batch33-live-observation-0625.json",
+        "bytes": 3990502,
+        "LF": 79671,
+        "CR": 0,
+        "git_blob": "df68e9df12a514e6f898febaa84c9590457711b2",
+        "sha256": "0fd0284b1ed7feef01d308def37df06d7e287d0c9fefe90bb44e76da16fb4cae"
+      },
+      "acquisition": "GitHub plugin github_fetch_blob; complete structuredContent.content; exact bytes matched original saved tree SHA and size before prose read.",
+      "reader": "audit_native",
+      "actual_reading": {
+        "depth": "report_only_complete",
+        "LF_ranges": [
+          [
+            1,
+            152
+          ]
+        ],
+        "body_display_truncation": false,
+        "linked_mains_reviews_or_primary_newly_read": false
+      },
+      "saved_snapshot_bindings": [
+        {
+          "snapshot": "batch33-intake.json",
+          "ref": "b235ff7589a5d13e765cd7f6f474df970b142777",
+          "tree": "d9a8410e61870d317f59bfd36eba7c3ffdfb5700",
+          "present": false,
+          "blob": null,
+          "matches_original": false
+        },
+        {
+          "snapshot": "batch33-live-observation-0625.json",
+          "ref": "03cb5fa5c338000087be87598de93e48d2e1eb98",
+          "tree": "c067ffa50e0be40de616cbb4850a408c672e2563",
+          "present": true,
+          "blob": "5cad996d171d87c0d1ee3b240419543eb0f01857",
+          "matches_original": true
+        }
+      ],
+      "new_mathematical_review_votes": 0,
+      "law_contract": "Actual raw-spin Gaussian observation on deterministic finite/countable I; any deterministic signed |b|<=w supported in I; complete V normalization, no V_b or K_I inverse.",
+      "hypotheses": "Asymptotic uniform expectation-suprema use UT1 prescribed SQ, covariance/infrared inputs and assumed delta_R->0; no branch existence. Separate explicit trial-square bounds hold every real R, deterministic I and finite t>0 without SQ or delta collapse.",
+      "reported_paid": [
+        "Extends support-source all-finite-strength response to arbitrary signed dominated targets, including small/zero V_b.",
+        "Near-complete full-target comparisons with explicit 12r,24r,96r constants; admits NC/NQ overlap and prior freezes.",
+        "Observable trial-square error <=3(4+n)(r+n)V^2 and resulting raw-even energy bounds at all real R."
+      ],
+      "reported_unpaid": [
+        "Full predictor random square still needs L4/UI; scalar p replacement alone does not pay it.",
+        "No adaptive original geometry, positive cross-point odd response, native inverse-source occupation or positive macroscopic deletion loss.",
+        "No all-real bad-scale coverage or positive Binder/conformal closure."
+      ],
+      "reported_roles": "SWQ author peer coordinating root; review_native_initial_cost complete nonauthor PASS with upstream IFP/UT/WTC roles disclosed. Postfreeze NC/NQ comparison and earlier NC/NQ author freezes credited; no fresh source proof vote here.",
+      "impact": "Broader supported signed class and all-real quantitative trial-square interface, while preserving raw quadratic term and fixed SQ asymptotic scope."
+    }
+  ],
+  "counts": {
+    "canonical_reports": 2,
+    "body_bytes": 20191,
+    "body_LF": 265,
+    "new_math_review_votes": 0,
+    "linked_proof_or_review_new_reads": 0,
+    "external_primary_new_reads": 0
+  },
+  "roles": "Native intake reader only. Original report authors/reviewers keep their own roles and provenance; no transferred ancestor reading or review votes.",
+  "current_binding_boundary": "CGP original fetch pin b235ff and unchanged at saved03cb; SWQ absent b235ff and fetched only at saved03cb. No future live-head or publication assertion; no change to d52 package.",
+  "execution": {
+    "github_blob_fetches": 2,
+    "fetch_errors": 0,
+    "body_truncations": 0,
+    "initial_cache_serialization": "apply_patch first added one trailing LF to each new cache; byte/hash guard detected it. Removed precisely one appended LF from each new unbound cache and matched saved-tree blobs before full reading.",
+    "python_launcher": "uv run --no-project python only",
+    "mathematical_programs": 0,
+    "enumerations": 0,
+    "simulations": 0,
+    "old_checkers": 0,
+    "received_helper_execution": 0,
+    "repository_or_prior_frozen_writes": 0
+  },
+  "remaining": "Original non-Gaussian conformal-limit target OPEN; report-level progress is retained without proving linked claims anew."
+}

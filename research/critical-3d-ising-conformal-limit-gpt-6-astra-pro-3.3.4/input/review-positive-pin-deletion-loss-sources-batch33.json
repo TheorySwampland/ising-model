@@ -1,0 +1,271 @@
+{
+  "schema": "ising334-pd-complete-nonauthor-review-sources-v1",
+  "reviewer": "audit_scale",
+  "author": "audit_response",
+  "verdict": "PASS; zero mandatory revisions",
+  "review": {
+    "local_path": "/workspace/scratch/8e5a123ef71e/review-next-batch-positive-pin-deletion-loss.md",
+    "bytes": 27120,
+    "LF": 266,
+    "CR": 0,
+    "git_blob": "6461bfe6ab8f8871e189649a38962686ab8f0815",
+    "sha256": "75890377856de94c7baa0c867476d907daf0e7add106c20578b92bb1cc572b09"
+  },
+  "reviewed_originals": [
+    {
+      "local_path": "/workspace/scratch/8e5a123ef71e/next-batch-positive-pin-deletion-loss.md",
+      "bytes": 25457,
+      "LF": 285,
+      "CR": 0,
+      "git_blob": "67dbf5bb08c8f1d19bfa6acbc07e938842478168",
+      "sha256": "f0b70e98927889ea15db2255fcf18dbd65e1f4ecbf2aba9b2805a64745fbec8c"
+    },
+    {
+      "local_path": "/workspace/scratch/8e5a123ef71e/next-batch-positive-pin-deletion-loss-sources.json",
+      "bytes": 15379,
+      "LF": 277,
+      "CR": 0,
+      "git_blob": "569be8944f2c687ecde0597e7dd0cdb29062f509",
+      "sha256": "8e94685f3bcf0a6a5d41e50508f7e9ee4703dd8d10830373ad1522ce3187cbb3"
+    },
+    {
+      "local_path": "/workspace/scratch/8e5a123ef71e/next-batch-positive-pin-deletion-loss-freeze.json",
+      "bytes": 3165,
+      "LF": 57,
+      "CR": 0,
+      "git_blob": "102b334ad2216de10eb9de8b6c267044ea87a7d1",
+      "sha256": "3480ef9e8fc0bd38ecdbf4198c0f5773c6bfbb00a5e55293207d4ce2d6a17407"
+    }
+  ],
+  "source_snapshot": {
+    "ref": "ba1c53d9704e67f4f9272c247a1f2a8043d8cfeb",
+    "tree_sha": "ceee82f0c31376ce7dd6070805c32bac15b72b73",
+    "truncated": false,
+    "evidence": {
+      "local_path": "/workspace/scratch/8e5a123ef71e/positive-pin-interface-latest-readonly.json",
+      "bytes": 6124541,
+      "LF": 1,
+      "CR": 0,
+      "git_blob": "83f633adb22c5ad12b375e2a8172abc1729a5d2f",
+      "sha256": "4ad8683ecacfe2deb0fe78dffdec4c428526208cf485a2717fb589574b7e6574"
+    },
+    "observation_scope": "Historical cached complete tree, not a fresh live-main lookup."
+  },
+  "roles": {
+    "reviewer": "No PD formation. Earlier independent PN reviewer; author of DRC/HSA/BAC/BK and LL potential, and separate frozen POS. These roles add no ancestor votes.",
+    "author": "PD author, prior PN/GHS author; no self-review credited.",
+    "root": "Assigned frozen PD and risk areas, supplied no PD proof steps or reviewer solution."
+  },
+  "sources": [
+    {
+      "id": "ST",
+      "local_path": "/workspace/scratch/8e5a123ef71e/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/scale-transfer.md",
+      "bytes": 17314,
+      "LF": 328,
+      "CR": 0,
+      "git_blob": "93972c23719bce5dc8696ce1315cd27af403def2",
+      "sha256": "f73bf2500ae87b4bc229df997b49621d6bd8bac145552765ab1f7c4f169d4930",
+      "reviewer_actual_reading": "Fresh complete LF1-328, in LF1-205 and LF206-345 displays.",
+      "reviewer_use": "Adopt only marked conventions and ST section 3 complement/one-visit/source-star mechanism. Unrelated CJN monotonicity and numerical claims not adopted.",
+      "repository": "ACACIA0047/ising-model",
+      "ref": "ba1c53d9704e67f4f9272c247a1f2a8043d8cfeb",
+      "canonical_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/scale-transfer.md",
+      "tree_sha": "ceee82f0c31376ce7dd6070805c32bac15b72b73",
+      "tree_evidence": "/workspace/scratch/8e5a123ef71e/positive-pin-interface-latest-readonly.json",
+      "blob_match": true
+    },
+    {
+      "id": "ST-review",
+      "local_path": "/workspace/scratch/8e5a123ef71e/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-scale-transfer.md",
+      "bytes": 10044,
+      "LF": 140,
+      "CR": 0,
+      "git_blob": "9533d2822267cded75ef90fa0f551a5b7ba17e67",
+      "sha256": "c55283eef07e34539465886d4f0d77f6a21c2d8df879b0dee3b2d01bf2f27d0d",
+      "reviewer_actual_reading": "Fresh complete LF1-140.",
+      "reviewer_use": "Existing independent complement/repetition proof boundary; its primary reading and programs are not reviewer actions.",
+      "repository": "ACACIA0047/ising-model",
+      "ref": "ba1c53d9704e67f4f9272c247a1f2a8043d8cfeb",
+      "canonical_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-scale-transfer.md",
+      "tree_sha": "ceee82f0c31376ce7dd6070805c32bac15b72b73",
+      "tree_evidence": "/workspace/scratch/8e5a123ef71e/positive-pin-interface-latest-readonly.json",
+      "blob_match": true
+    },
+    {
+      "id": "SCC",
+      "local_path": "/workspace/scratch/8e5a123ef71e/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-cluster-collision.md",
+      "bytes": 13963,
+      "LF": 226,
+      "CR": 0,
+      "git_blob": "c7a751dc3f1f1d6d0ebea038ee4ec78cb8d7648a",
+      "sha256": "fc82269109b330b5b5397cbc8716d38c8ce81160a3db650a066e125abeb6f628",
+      "reviewer_actual_reading": "Fresh complete LF1-226, in LF1-125 and LF126-240 displays.",
+      "reviewer_use": "SCC4 and SCC13 and physical-versus-augmented scope. Other conditional collision-scale results read but not premises.",
+      "repository": "ACACIA0047/ising-model",
+      "ref": "ba1c53d9704e67f4f9272c247a1f2a8043d8cfeb",
+      "canonical_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-cluster-collision.md",
+      "tree_sha": "ceee82f0c31376ce7dd6070805c32bac15b72b73",
+      "tree_evidence": "/workspace/scratch/8e5a123ef71e/positive-pin-interface-latest-readonly.json",
+      "blob_match": true
+    },
+    {
+      "id": "PI",
+      "local_path": "/workspace/scratch/8e5a123ef71e/positive-pin-interface-card-70993.md",
+      "bytes": 9053,
+      "LF": 119,
+      "CR": 0,
+      "git_blob": "9d8c719a90914612aa21d3d297951c4f6249e504",
+      "sha256": "d4fa4378d846ab21e1e1675aea76e0ce3c5bdc9cb33f00609c15c880a4d6d15d",
+      "reviewer_actual_reading": "Fresh complete LF1-119.",
+      "reviewer_use": "PI3-7 rootwise pin moment and pi marginal. Linked patch/Defect/peer339 arguments not freshly read or adopted.",
+      "repository": "ACACIA0047/ising-model",
+      "ref": "ba1c53d9704e67f4f9272c247a1f2a8043d8cfeb",
+      "canonical_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer-audits/fixed-patch-pin-response-2026-10-09/fixed-patch-and-single-pin-response-interface.md",
+      "tree_sha": "ceee82f0c31376ce7dd6070805c32bac15b72b73",
+      "tree_evidence": "/workspace/scratch/8e5a123ef71e/positive-pin-interface-latest-readonly.json",
+      "blob_match": true
+    },
+    {
+      "id": "F",
+      "local_path": "/workspace/scratch/8e5a123ef71e/peer-late/78f6b73a64659dce9db4ea8d816ecd09305727e4/3.3.6-current-fk-completion.md",
+      "bytes": 26387,
+      "LF": 350,
+      "CR": 0,
+      "git_blob": "bcbf5e6f78a4c0690b70fbdae0c89cd13d2d329a",
+      "sha256": "7e80d21e1cb076158774b3f9e53ec958c41a4996ec57fb82668508a5b0c8eec5",
+      "reviewer_actual_reading": "Fresh complete LF1-350, in LF1-180 and LF181-370 displays.",
+      "reviewer_use": "F4 augmentation, F15-19 actual current complete records and F21-22 summable sources. Colored-FK input adopted through this main and full existing review, not newly independently audited.",
+      "repository": "ACACIA0047/ising-model",
+      "ref": "ba1c53d9704e67f4f9272c247a1f2a8043d8cfeb",
+      "canonical_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/current-fk-completion.md",
+      "tree_sha": "ceee82f0c31376ce7dd6070805c32bac15b72b73",
+      "tree_evidence": "/workspace/scratch/8e5a123ef71e/positive-pin-interface-latest-readonly.json",
+      "blob_match": true
+    },
+    {
+      "id": "F-review",
+      "local_path": "/workspace/scratch/8e5a123ef71e/peer-late/78f6b73a64659dce9db4ea8d816ecd09305727e4/3.3.6-current-fk-completion-review.md",
+      "bytes": 21413,
+      "LF": 211,
+      "CR": 0,
+      "git_blob": "07bd84d90ebf07038b6f313ba83ec99fc6174f55",
+      "sha256": "8db585f5980d558452b09cb87a3e4a6ac4044bb3dcd4ee67d4eae4a963b87f64",
+      "reviewer_actual_reading": "Fresh complete LF1-211, in LF1-115 and LF116-225 displays.",
+      "reviewer_use": "Existing full independent proof and critical/read-scope boundary; no added ancestor vote or external primary audit.",
+      "repository": "ACACIA0047/ising-model",
+      "ref": "ba1c53d9704e67f4f9272c247a1f2a8043d8cfeb",
+      "canonical_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/current-fk-completion-review.md",
+      "tree_sha": "ceee82f0c31376ce7dd6070805c32bac15b72b73",
+      "tree_evidence": "/workspace/scratch/8e5a123ef71e/positive-pin-interface-latest-readonly.json",
+      "blob_match": true
+    },
+    {
+      "id": "rooted",
+      "local_path": "/workspace/scratch/8e5a123ef71e/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-rooted-exhaustion.md",
+      "bytes": 19603,
+      "LF": 188,
+      "CR": 0,
+      "git_blob": "80f1efb1dfe6736699dc7748a88baeee593bdf58",
+      "sha256": "cb155da3998c6a3e50f5e17fbcbfa2f643a273e580240ce64a0e8b829ecbb8fe",
+      "reviewer_actual_reading": "Fresh complete LF1-188, in LF1-110 and LF111-200 displays.",
+      "reviewer_use": "Adopt established m-plus(beta_c)=0 in section 1 for ordinary-FK finite certificates; remaining text contextual. No new ADS review.",
+      "repository": "ACACIA0047/ising-model",
+      "ref": "ba1c53d9704e67f4f9272c247a1f2a8043d8cfeb",
+      "canonical_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-rooted-exhaustion.md",
+      "tree_sha": "ceee82f0c31376ce7dd6070805c32bac15b72b73",
+      "tree_evidence": "/workspace/scratch/8e5a123ef71e/positive-pin-interface-latest-readonly.json",
+      "blob_match": true
+    },
+    {
+      "id": "PN",
+      "local_path": "/workspace/scratch/8e5a123ef71e/next-batch-positive-pin-native-root-law.md",
+      "bytes": 21391,
+      "LF": 235,
+      "CR": 0,
+      "git_blob": "f55948285b9d7fb6a81a44286c1e596763a02534",
+      "sha256": "07f7f11063e5ceb962ee2c4088ea374d5b7fbb37aa4607b08314ef8a15f338c0",
+      "reviewer_actual_reading": "Fresh complete LF1-235, in LF1-125 and LF126-250 displays; earlier full independent reviewer of PN.",
+      "reviewer_use": "PN20-22 ordinary-FK/current completion, with original single-current versus colored-FK distinction. Prior reviewer role does not make a second PN vote.",
+      "binding_scope": "Exact immutable scratch object; no new remote-publication assertion."
+    },
+    {
+      "id": "PN-review",
+      "local_path": "/workspace/scratch/8e5a123ef71e/review-next-batch-positive-pin-native-root-law.md",
+      "bytes": 22470,
+      "LF": 154,
+      "CR": 0,
+      "git_blob": "f6e1686ed9db3052461ff580ce701d6c7fbf0d9f",
+      "sha256": "80679fc1055a109b00d5542f2f4766e006d1070a57c9c610b14fa26dcd730524",
+      "reviewer_actual_reading": "Retained own prior complete 154-LF independent review; identity checked only this turn.",
+      "reviewer_use": "Existing exact PN PASS and scope; not a fresh source read or a second independent vote.",
+      "binding_scope": "Exact immutable scratch object; no new remote-publication assertion."
+    },
+    {
+      "id": "GHS",
+      "local_path": "/workspace/scratch/8e5a123ef71e/positive-pin-ghs-existing-scope.md",
+      "bytes": 11423,
+      "LF": 103,
+      "CR": 0,
+      "git_blob": "c5006e1a6b8233ba3c421ae549727f2d6ee1cea0",
+      "sha256": "abf154d8a273ac71569b0c60c05b137c2e1d5f91a0d127483be8410a82fbbf6f",
+      "reviewer_actual_reading": "Identity checked only; not freshly semantically read or adopted in this review.",
+      "reviewer_use": "Author-bound provenance only. PD sign is verified through the freshly read complement/GKS input, not by importing this note.",
+      "binding_scope": "Exact immutable scratch object; no new remote-publication assertion."
+    }
+  ],
+  "reading_totals": {
+    "fresh_source_text_LF": 1797,
+    "fresh_complete_source_objects": 8,
+    "retained_PN_review_LF": 154,
+    "GHS_semantic_reading_this_review": false,
+    "candidate_metadata_read": "PD main285, author ledger277 and freeze57 fully read."
+  },
+  "validation": {
+    "author_source_objects_checked": 10,
+    "canonical_pins_checked": 7,
+    "reviewed_original_objects_checked": 3,
+    "review_body_readback": "Entire final body read in LF1-145 and LF146-325 displays.",
+    "mathematical_programs": 0,
+    "enumerations": 0,
+    "symbolic_or_numerical_experiments": 0,
+    "old_checkers": 0,
+    "received_helpers_executed": 0,
+    "new_network_requests": 0,
+    "repository_or_frozen_source_writes": 0,
+    "metadata_only": "uv Python only computed identities, parsed saved-tree JSON and wrote new reviewer metadata. No mathematical data computed."
+  },
+  "protected_POS_originals": [
+    {
+      "local_path": "/workspace/scratch/8e5a123ef71e/next-batch-polynomial-origin-source-occupation.md",
+      "bytes": 23242,
+      "LF": 299,
+      "CR": 0,
+      "git_blob": "6251874f318ec0eb3b22d2b1e85b75e6a8940fea",
+      "sha256": "921da3eebe066893a1e6c9077fb5df80c207bdacb3d5e4affc7094091319fcc3"
+    },
+    {
+      "local_path": "/workspace/scratch/8e5a123ef71e/next-batch-polynomial-origin-source-occupation-sources.json",
+      "bytes": 10688,
+      "LF": 186,
+      "CR": 0,
+      "git_blob": "127ed3afc341e5c73788dad2b1810d206ab64cfc",
+      "sha256": "0f5f6182ca817e1a7d2ce99ed11aaa387020e05beeb54978c3efd43152e40a7a"
+    },
+    {
+      "local_path": "/workspace/scratch/8e5a123ef71e/next-batch-polynomial-origin-source-occupation-freeze.json",
+      "bytes": 1958,
+      "LF": 38,
+      "CR": 0,
+      "git_blob": "6aed1a5170ba1276a4c23e7803c31862c1e566a2",
+      "sha256": "a9b6772701c0dcaabd9880f5550e805914a0acd524d4124b1144619b5ee00ec7"
+    }
+  ],
+  "not_newly_read": [
+    "External primary webpages/PDFs",
+    "Defect colored-cluster nonpercolation main/review",
+    "FE/ID ancestor proofs",
+    "PI linked peer339/Defect proofs",
+    "GHS scope-note prose"
+  ],
+  "scope": "Full PD1-23 review, finite disconnected/zero-coupling marks, complete original mu_sv preservation, true target nu, actual-exterior rho normalization, fixed-source critical component completion and full ell1/Gaussian recovery. No scale-uniform lower probability, NS identification or original conformal-limit conclusion."
+}

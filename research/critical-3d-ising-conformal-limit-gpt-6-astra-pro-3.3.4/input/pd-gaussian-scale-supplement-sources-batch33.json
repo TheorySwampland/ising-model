@@ -1,0 +1,586 @@
+{
+  "schema": "ising334-batch33-pd-gaussian-scale-supplement-sources-v1",
+  "unit": "Ising 3.3.4",
+  "prepared_by": "audit_response",
+  "main": {
+    "local_path": "/workspace/scratch/8e5a123ef71e/batch33-pd-gaussian-scale-supplement.md",
+    "bytes": 11476,
+    "lf": 167,
+    "cr": 0,
+    "git_blob": "cb77d68f73d4dc5a97e19ad31ab128d55246f64c",
+    "sha256": "faff2a52dc5b1c682d432db36beaac42b3002a6c8bb9214ad80a738af7bcd2b6"
+  },
+  "status": "Post-review explicit combination and scale completion of PD plus LL; no new major theorem or independent review vote.",
+  "roles": {
+    "root": "Independently proposed the first seed O(1/R) combination after PD review freeze; suggested the two-sided seed/normalization comparison, additive deficit contract, actual-vacuum bound and all-root subtraction check.",
+    "audit_scale": "Independently proposed the first seed O(1/R) combination after own complete PD review freeze; prior LL potential author and independent PD reviewer.",
+    "audit_response": "Verified direct sources, reconstructed inequalities/constants and actual limit domains; PD author and POS reviewer. Not sole originator of all formulas and not an independent reviewer of own PD.",
+    "audit_native": "Existing independent LL reviewer; no new supplementary review claimed."
+  },
+  "sources": [
+    {
+      "id": "LL",
+      "local_path": "/workspace/scratch/8e5a123ef71e/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/linear-overlap-scale-completion-batch21.md",
+      "bytes": 20610,
+      "lf": 363,
+      "cr": 0,
+      "git_blob": "38bd2833d7c73464b29fa5d781a334158da68918",
+      "sha256": "db06502f10ede22bdc02f384cabb9129e4dd9356d28236c7498ca85955d5aed4",
+      "actual_reading": {
+        "actor": "audit_response",
+        "lf_ranges": [
+          [
+            1,
+            120
+          ]
+        ],
+        "description": "Fresh selected LF1-120 of 363. Adopt only LL2-4 actual-state susceptibility upper, Gaussian potential bounds and variance/mass comparisons; later operator proof and stronger divergence not adopted."
+      },
+      "use": "Existing reviewed source combined only within PDS1-10; zero new ancestor votes.",
+      "prior_B33_ancestor_source_occurrences": [
+        {
+          "occurrence_id": "POS-author/sources/6",
+          "original_record": {
+            "id": "LL",
+            "local_path": "/workspace/scratch/8e5a123ef71e/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/linear-overlap-scale-completion-batch21.md",
+            "bytes": 20610,
+            "lf": 363,
+            "cr": 0,
+            "git_blob": "38bd2833d7c73464b29fa5d781a334158da68918",
+            "sha256": "db06502f10ede22bdc02f384cabb9129e4dd9356d28236c7498ca85955d5aed4",
+            "actual_reading": "Fresh selected LF1-115, including LL1-7 and all LL1-5 spatial inputs; retained author knowledge of full main, not a fresh whole read.",
+            "use": "Actual all-real critical covariance/MMS/sliding, Gaussian lambda and potential tails. Operator completion and susceptibility divergence not adopted.",
+            "repository": "ACACIA0047/ising-model",
+            "ref": "d644833256279f9ba6697932b6be90ba5f07629c",
+            "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/linear-overlap-scale-completion-batch21.md",
+            "tree_evidence": "/workspace/scratch/8e5a123ef71e/batch31-prepublication-intake.json",
+            "blob_match": true
+          }
+        },
+        {
+          "occurrence_id": "POS-review/sources/6",
+          "original_record": {
+            "id": "LL",
+            "local_path": "/workspace/scratch/8e5a123ef71e/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/linear-overlap-scale-completion-batch21.md",
+            "bytes": 20610,
+            "lf": 363,
+            "cr": 0,
+            "git_blob": "38bd2833d7c73464b29fa5d781a334158da68918",
+            "sha256": "db06502f10ede22bdc02f384cabb9129e4dd9356d28236c7498ca85955d5aed4",
+            "original_author_record": {
+              "id": "LL",
+              "local_path": "/workspace/scratch/8e5a123ef71e/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/linear-overlap-scale-completion-batch21.md",
+              "bytes": 20610,
+              "lf": 363,
+              "cr": 0,
+              "git_blob": "38bd2833d7c73464b29fa5d781a334158da68918",
+              "sha256": "db06502f10ede22bdc02f384cabb9129e4dd9356d28236c7498ca85955d5aed4",
+              "actual_reading": "Fresh selected LF1-115, including LL1-7 and all LL1-5 spatial inputs; retained author knowledge of full main, not a fresh whole read.",
+              "use": "Actual all-real critical covariance/MMS/sliding, Gaussian lambda and potential tails. Operator completion and susceptibility divergence not adopted.",
+              "repository": "ACACIA0047/ising-model",
+              "ref": "d644833256279f9ba6697932b6be90ba5f07629c",
+              "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/linear-overlap-scale-completion-batch21.md",
+              "tree_evidence": "/workspace/scratch/8e5a123ef71e/batch31-prepublication-intake.json",
+              "blob_match": true
+            },
+            "reviewer_actual_reading": {
+              "actor": "audit_response",
+              "depth": "selected",
+              "lf_ranges": [
+                [
+                  1,
+                  120
+                ]
+              ],
+              "description": "Fresh selected main LF1-120 of 363 LF, including LL1-5 spatial inputs. Later operator-completion main not freshly read or adopted."
+            },
+            "source_identity_verified": true,
+            "repository": "ACACIA0047/ising-model",
+            "ref": "d644833256279f9ba6697932b6be90ba5f07629c",
+            "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/linear-overlap-scale-completion-batch21.md",
+            "tree_evidence": "/workspace/scratch/8e5a123ef71e/batch31-prepublication-intake.json",
+            "use": "Actual all-real critical covariance/MMS/sliding, Gaussian lambda and potential tails. Operator completion and susceptibility divergence not adopted.",
+            "reviewer_pin_verification": {
+              "ref": "d644833256279f9ba6697932b6be90ba5f07629c",
+              "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/linear-overlap-scale-completion-batch21.md",
+              "git_blob": "38bd2833d7c73464b29fa5d781a334158da68918",
+              "tree_sha": "8db5765a5467eb590fdfb7952cd76c312fb90f82",
+              "evidence": "/workspace/scratch/8e5a123ef71e/batch31-prepublication-intake.json",
+              "kind": "historical complete cached tree, not fresh live-main query"
+            }
+          }
+        }
+      ],
+      "repository": "ACACIA0047/ising-model",
+      "ref": "d644833256279f9ba6697932b6be90ba5f07629c",
+      "canonical_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/linear-overlap-scale-completion-batch21.md",
+      "tree_sha": "8db5765a5467eb590fdfb7952cd76c312fb90f82",
+      "tree_evidence": "/workspace/scratch/8e5a123ef71e/batch31-prepublication-intake.json",
+      "binding_scope": "Historical exact d644 saved-tree check. No current B33 main pin. LL main itself retains its older dcf15 mathematical checkpoint."
+    },
+    {
+      "id": "LL-review",
+      "local_path": "/workspace/scratch/8e5a123ef71e/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-linear-overlap-scale-completion-batch21.md",
+      "bytes": 16951,
+      "lf": 185,
+      "cr": 0,
+      "git_blob": "3c003d9d914d22edbe0939009f69a89ed93de372",
+      "sha256": "b2529cb3f1d1af6c8f54d2e42e662648188717ca78740ad16510dc02d87e3c2c",
+      "actual_reading": {
+        "actor": "audit_response",
+        "lf_ranges": [
+          [
+            1,
+            185
+          ]
+        ],
+        "description": "Fresh entire existing native review, 185 LF. Its spatial section independently checks the adopted LL input; no additional review vote or inherited external-primary reading."
+      },
+      "use": "Existing reviewed source combined only within PDS1-10; zero new ancestor votes.",
+      "prior_B33_ancestor_source_occurrences": [
+        {
+          "occurrence_id": "POS-author/sources/7",
+          "original_record": {
+            "id": "LL-review",
+            "local_path": "/workspace/scratch/8e5a123ef71e/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-linear-overlap-scale-completion-batch21.md",
+            "bytes": 16951,
+            "lf": 185,
+            "cr": 0,
+            "git_blob": "3c003d9d914d22edbe0939009f69a89ed93de372",
+            "sha256": "b2529cb3f1d1af6c8f54d2e42e662648188717ca78740ad16510dc02d87e3c2c",
+            "actual_reading": "Fresh complete review body read through final verdict in LF1-185 display.",
+            "use": "Existing native independent PASS and actual potential proof; no inherited review of LO or external papers.",
+            "repository": "ACACIA0047/ising-model",
+            "ref": "d644833256279f9ba6697932b6be90ba5f07629c",
+            "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-linear-overlap-scale-completion-batch21.md",
+            "tree_evidence": "/workspace/scratch/8e5a123ef71e/batch31-prepublication-intake.json",
+            "blob_match": true
+          }
+        },
+        {
+          "occurrence_id": "POS-review/sources/7",
+          "original_record": {
+            "id": "LL-review",
+            "local_path": "/workspace/scratch/8e5a123ef71e/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-linear-overlap-scale-completion-batch21.md",
+            "bytes": 16951,
+            "lf": 185,
+            "cr": 0,
+            "git_blob": "3c003d9d914d22edbe0939009f69a89ed93de372",
+            "sha256": "b2529cb3f1d1af6c8f54d2e42e662648188717ca78740ad16510dc02d87e3c2c",
+            "original_author_record": {
+              "id": "LL-review",
+              "local_path": "/workspace/scratch/8e5a123ef71e/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-linear-overlap-scale-completion-batch21.md",
+              "bytes": 16951,
+              "lf": 185,
+              "cr": 0,
+              "git_blob": "3c003d9d914d22edbe0939009f69a89ed93de372",
+              "sha256": "b2529cb3f1d1af6c8f54d2e42e662648188717ca78740ad16510dc02d87e3c2c",
+              "actual_reading": "Fresh complete review body read through final verdict in LF1-185 display.",
+              "use": "Existing native independent PASS and actual potential proof; no inherited review of LO or external papers.",
+              "repository": "ACACIA0047/ising-model",
+              "ref": "d644833256279f9ba6697932b6be90ba5f07629c",
+              "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-linear-overlap-scale-completion-batch21.md",
+              "tree_evidence": "/workspace/scratch/8e5a123ef71e/batch31-prepublication-intake.json",
+              "blob_match": true
+            },
+            "reviewer_actual_reading": {
+              "actor": "audit_response",
+              "depth": "complete",
+              "lf_ranges": [
+                [
+                  1,
+                  185
+                ]
+              ],
+              "description": "Fresh entire existing native review. Reading its full text does not claim fresh whole LL-main or external-primary reading."
+            },
+            "source_identity_verified": true,
+            "repository": "ACACIA0047/ising-model",
+            "ref": "d644833256279f9ba6697932b6be90ba5f07629c",
+            "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-linear-overlap-scale-completion-batch21.md",
+            "tree_evidence": "/workspace/scratch/8e5a123ef71e/batch31-prepublication-intake.json",
+            "use": "Existing native independent PASS and actual potential proof; no inherited review of LO or external papers.",
+            "reviewer_pin_verification": {
+              "ref": "d644833256279f9ba6697932b6be90ba5f07629c",
+              "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-linear-overlap-scale-completion-batch21.md",
+              "git_blob": "3c003d9d914d22edbe0939009f69a89ed93de372",
+              "tree_sha": "8db5765a5467eb590fdfb7952cd76c312fb90f82",
+              "evidence": "/workspace/scratch/8e5a123ef71e/batch31-prepublication-intake.json",
+              "kind": "historical complete cached tree, not fresh live-main query"
+            }
+          }
+        }
+      ],
+      "repository": "ACACIA0047/ising-model",
+      "ref": "d644833256279f9ba6697932b6be90ba5f07629c",
+      "canonical_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-linear-overlap-scale-completion-batch21.md",
+      "tree_sha": "8db5765a5467eb590fdfb7952cd76c312fb90f82",
+      "tree_evidence": "/workspace/scratch/8e5a123ef71e/batch31-prepublication-intake.json",
+      "binding_scope": "Historical exact d644 saved-tree check. No current B33 main pin. LL main itself retains its older dcf15 mathematical checkpoint."
+    },
+    {
+      "id": "PD",
+      "local_path": "/workspace/scratch/8e5a123ef71e/next-batch-positive-pin-deletion-loss.md",
+      "bytes": 25457,
+      "lf": 285,
+      "cr": 0,
+      "git_blob": "67dbf5bb08c8f1d19bfa6acbc07e938842478168",
+      "sha256": "f0b70e98927889ea15db2255fcf18dbd65e1f4ecbf2aba9b2805a64745fbec8c",
+      "actual_reading": {
+        "actor": "audit_response",
+        "lf_ranges": [
+          [
+            1,
+            285
+          ]
+        ],
+        "description": "Fresh entire own frozen PD main, 285 LF. Existing PD1/3/6/13-16/20/22-23 and fixed-source law adopted; own authorship disclosed, no self-review."
+      },
+      "use": "Existing reviewed source combined only within PDS1-10; zero new ancestor votes.",
+      "prior_B33_frozen_packet_object": {
+        "packet_id": "PD-author-main",
+        "candidate": "PD",
+        "role": "author",
+        "actor": "audit_response",
+        "kind": "main",
+        "local_path": "/workspace/scratch/8e5a123ef71e/next-batch-positive-pin-deletion-loss.md",
+        "bytes": 25457,
+        "lf": 285,
+        "cr": 0,
+        "git_blob": "67dbf5bb08c8f1d19bfa6acbc07e938842478168",
+        "sha256": "f0b70e98927889ea15db2255fcf18dbd65e1f4ecbf2aba9b2805a64745fbec8c"
+      },
+      "binding_scope": "Exact frozen scratch main/review, one of the original 12 packet objects; not one of the 20 ancestor-source blobs. No current remote binding inferred."
+    },
+    {
+      "id": "PD-review",
+      "local_path": "/workspace/scratch/8e5a123ef71e/review-next-batch-positive-pin-deletion-loss.md",
+      "bytes": 27120,
+      "lf": 266,
+      "cr": 0,
+      "git_blob": "6461bfe6ab8f8871e189649a38962686ab8f0815",
+      "sha256": "75890377856de94c7baa0c867476d907daf0e7add106c20578b92bb1cc572b09",
+      "actual_reading": {
+        "actor": "audit_response",
+        "lf_ranges": [
+          [
+            1,
+            266
+          ]
+        ],
+        "description": "Fresh entire frozen scale nonauthor review, 266 LF, after explicit final handoff. Existing independent PD PASS, not a new vote from its author."
+      },
+      "use": "Existing reviewed source combined only within PDS1-10; zero new ancestor votes.",
+      "prior_B33_frozen_packet_object": {
+        "packet_id": "PD-review-main",
+        "candidate": "PD",
+        "role": "complete_nonauthor_reviewer",
+        "actor": "audit_scale",
+        "kind": "main",
+        "local_path": "/workspace/scratch/8e5a123ef71e/review-next-batch-positive-pin-deletion-loss.md",
+        "bytes": 27120,
+        "lf": 266,
+        "cr": 0,
+        "git_blob": "6461bfe6ab8f8871e189649a38962686ab8f0815",
+        "sha256": "75890377856de94c7baa0c867476d907daf0e7add106c20578b92bb1cc572b09"
+      },
+      "binding_scope": "Exact frozen scratch main/review, one of the original 12 packet objects; not one of the 20 ancestor-source blobs. No current remote binding inferred."
+    }
+  ],
+  "provenance_objects": [
+    {
+      "id": "batch33-source-preparation-response-v2.json",
+      "local_path": "/workspace/scratch/8e5a123ef71e/batch33-source-preparation-response-v2.json",
+      "bytes": 481506,
+      "lf": 7893,
+      "cr": 0,
+      "git_blob": "82c508f7785c39a7d5c7a779f0dd06ec52c7d0a8",
+      "sha256": "dd672df4bd813305bf1c93da89bf6acaf3e72432827251c017a3caa188a0f564",
+      "actual_reading": "Metadata/provenance and identity only for this supplementary ledger; actual prior full metadata readings remain in the frozen preparation. Not an extra mathematical premise."
+    },
+    {
+      "id": "batch33-source-preparation-response-v2-memo.md",
+      "local_path": "/workspace/scratch/8e5a123ef71e/batch33-source-preparation-response-v2-memo.md",
+      "bytes": 13166,
+      "lf": 104,
+      "cr": 0,
+      "git_blob": "65cd7f570841b2ae8606861a13c617dc3f5e0bf5",
+      "sha256": "9bf32b923b5dd73a0373158bebde6827bea1ceece522afb7be0724307583fd96",
+      "actual_reading": "Metadata/provenance and identity only for this supplementary ledger; actual prior full metadata readings remain in the frozen preparation. Not an extra mathematical premise."
+    },
+    {
+      "id": "batch33-source-preparation-response-v2-freeze.json",
+      "local_path": "/workspace/scratch/8e5a123ef71e/batch33-source-preparation-response-v2-freeze.json",
+      "bytes": 11003,
+      "lf": 277,
+      "cr": 0,
+      "git_blob": "0e975165f1742853ba35e8b5e19a9d82c116cc50",
+      "sha256": "bfe885ced0f4edf4ee9b9e28ceb2e4205da27668c9cc3fc335245c415835b507",
+      "actual_reading": "Metadata/provenance and identity only for this supplementary ledger; actual prior full metadata readings remain in the frozen preparation. Not an extra mathematical premise."
+    },
+    {
+      "id": "batch33-source-preparation-response-v1-to-v2-revisions.json",
+      "local_path": "/workspace/scratch/8e5a123ef71e/batch33-source-preparation-response-v1-to-v2-revisions.json",
+      "bytes": 5108,
+      "lf": 99,
+      "cr": 0,
+      "git_blob": "3eecaf1201aa818de4ee7e9cf3dcbb3aa0556d3b",
+      "sha256": "60215be7d7a85f363f14d37d024b2f42eded74a757b6f132cbc2d4442d6b6f1a",
+      "actual_reading": "Metadata/provenance and identity only for this supplementary ledger; actual prior full metadata readings remain in the frozen preparation. Not an extra mathematical premise."
+    },
+    {
+      "id": "next-batch-positive-pin-deletion-loss-sources.json",
+      "local_path": "/workspace/scratch/8e5a123ef71e/next-batch-positive-pin-deletion-loss-sources.json",
+      "bytes": 15379,
+      "lf": 277,
+      "cr": 0,
+      "git_blob": "569be8944f2c687ecde0597e7dd0cdb29062f509",
+      "sha256": "8e94685f3bcf0a6a5d41e50508f7e9ee4703dd8d10830373ad1522ce3187cbb3",
+      "actual_reading": "Metadata/provenance and identity only for this supplementary ledger; actual prior full metadata readings remain in the frozen preparation. Not an extra mathematical premise."
+    },
+    {
+      "id": "next-batch-positive-pin-deletion-loss-freeze.json",
+      "local_path": "/workspace/scratch/8e5a123ef71e/next-batch-positive-pin-deletion-loss-freeze.json",
+      "bytes": 3165,
+      "lf": 57,
+      "cr": 0,
+      "git_blob": "102b334ad2216de10eb9de8b6c267044ea87a7d1",
+      "sha256": "3480ef9e8fc0bd38ecdbf4198c0f5773c6bfbb00a5e55293207d4ce2d6a17407",
+      "actual_reading": "Metadata/provenance and identity only for this supplementary ledger; actual prior full metadata readings remain in the frozen preparation. Not an extra mathematical premise."
+    },
+    {
+      "id": "review-next-batch-positive-pin-deletion-loss-sources.json",
+      "local_path": "/workspace/scratch/8e5a123ef71e/review-next-batch-positive-pin-deletion-loss-sources.json",
+      "bytes": 14249,
+      "lf": 271,
+      "cr": 0,
+      "git_blob": "0eefbda01ae78dff260e5ba80138498faa79cf0f",
+      "sha256": "2e71f66c5418199169ffcd81b37886fa8ba06d39dc7bc6a626d02482ca3deae5",
+      "actual_reading": "Metadata/provenance and identity only for this supplementary ledger; actual prior full metadata readings remain in the frozen preparation. Not an extra mathematical premise."
+    },
+    {
+      "id": "review-next-batch-positive-pin-deletion-loss-freeze.json",
+      "local_path": "/workspace/scratch/8e5a123ef71e/review-next-batch-positive-pin-deletion-loss-freeze.json",
+      "bytes": 3248,
+      "lf": 77,
+      "cr": 0,
+      "git_blob": "385274afcc9eaaf5e25ebc3b8164024221f79c47",
+      "sha256": "95110a40200bd34308ddb7df7d7b6a0329d4421faa216c52e0d8743b6dbe2e82",
+      "actual_reading": "Metadata/provenance and identity only for this supplementary ledger; actual prior full metadata readings remain in the frozen preparation. Not an extra mathematical premise."
+    },
+    {
+      "id": "batch31-prepublication-intake.json",
+      "local_path": "/workspace/scratch/8e5a123ef71e/batch31-prepublication-intake.json",
+      "bytes": 3834777,
+      "lf": 76785,
+      "cr": 0,
+      "git_blob": "76d2a3646343812073c2d660aa45fba538421ec0",
+      "sha256": "4f52d79bc5618c3f59b90ace9727f8e3f567ff8ffa79e88311f8ad1f3aa4065a",
+      "actual_reading": "Metadata/provenance and identity only for this supplementary ledger; actual prior full metadata readings remain in the frozen preparation. Not an extra mathematical premise."
+    }
+  ],
+  "counts": {
+    "direct_mathematical_source_objects": 4,
+    "direct_source_unique_blobs": 4,
+    "fresh_complete_mathematical_source_objects": 3,
+    "fresh_selected_mathematical_source_objects": 1,
+    "fresh_distinct_source_LF": 856,
+    "sources_already_in_B33_20_ancestor_blobs": 2,
+    "sources_already_in_B33_12_frozen_packet": 2,
+    "historical_canonical_bindings_checked": 2,
+    "additional_provenance_objects": 9,
+    "external_primary_objects": 0,
+    "new_mathematical_review_votes": 0
+  },
+  "scope": {
+    "state": "Actual infinite-volume free critical nearest-neighbor Z3 state at fixed homogeneous coupling.",
+    "source": "Unchanged complete Gaussian for every real R>=2, then any real R_n tending to infinity.",
+    "quantitative_contract": "s_R comparable to lambda_R/R^3 and v_R/W_R^2 with fixed model constants, all at most C/R; deficit minus augmented surviving-target loss lies in [s_R,2s_R].",
+    "probabilities": "Original mu_sv has one marked component of the support union of sourced and vacuum currents. True-pair normalized augmentation and actual-exterior-vacuum rho implementation stay distinct.",
+    "collapse": "Additive equivalence of delta and normalized-augmentation surviving-target probability tending to zero along R_n→infinity. No relative quotient limit, NS capture or macro lower bound.",
+    "order": "Use existing PD fixed-support outer-free construction, restore each fixed summable source, then apply actual-state LL estimates and vary R. No uniform finite-box lower bounds or H/SQ hypothesis.",
+    "not_adopted": "LL stronger susceptibility divergence/operator completion; source-primary ancestry beyond existing main/review interfaces; new external papers."
+  },
+  "later_adoption": "This LL-to-PD scale combination occurs after both PD and POS author/reviewer freezes and the original B33 source preparation. No earlier reading record, author role, pending/null statement or source adoption is backfilled.",
+  "preparation_scope_correction": {
+    "record": {
+      "local_path": "/workspace/scratch/8e5a123ef71e/batch33-source-preparation-response-v1-to-v2-revisions.json",
+      "bytes": 5108,
+      "lf": 99,
+      "cr": 0,
+      "git_blob": "3eecaf1201aa818de4ee7e9cf3dcbb3aa0556d3b",
+      "sha256": "60215be7d7a85f363f14d37d024b2f42eded74a757b6f132cbc2d4442d6b6f1a"
+    },
+    "description": "Separate reversible v2 already corrects the own preparation summary from single first-current component to the marked component of the original sourced-plus-vacuum support union. PD/POS original mathematics were correct and unchanged."
+  },
+  "protected_original_packet": [
+    {
+      "packet_id": "POS-author-main",
+      "candidate": "POS",
+      "role": "author",
+      "actor": "audit_scale",
+      "kind": "main",
+      "local_path": "/workspace/scratch/8e5a123ef71e/next-batch-polynomial-origin-source-occupation.md",
+      "bytes": 23242,
+      "lf": 299,
+      "cr": 0,
+      "git_blob": "6251874f318ec0eb3b22d2b1e85b75e6a8940fea",
+      "sha256": "921da3eebe066893a1e6c9077fb5df80c207bdacb3d5e4affc7094091319fcc3"
+    },
+    {
+      "packet_id": "POS-author-source_ledger",
+      "candidate": "POS",
+      "role": "author",
+      "actor": "audit_scale",
+      "kind": "source_ledger",
+      "local_path": "/workspace/scratch/8e5a123ef71e/next-batch-polynomial-origin-source-occupation-sources.json",
+      "bytes": 10688,
+      "lf": 186,
+      "cr": 0,
+      "git_blob": "127ed3afc341e5c73788dad2b1810d206ab64cfc",
+      "sha256": "0f5f6182ca817e1a7d2ce99ed11aaa387020e05beeb54978c3efd43152e40a7a"
+    },
+    {
+      "packet_id": "POS-author-freeze",
+      "candidate": "POS",
+      "role": "author",
+      "actor": "audit_scale",
+      "kind": "freeze",
+      "local_path": "/workspace/scratch/8e5a123ef71e/next-batch-polynomial-origin-source-occupation-freeze.json",
+      "bytes": 1958,
+      "lf": 38,
+      "cr": 0,
+      "git_blob": "6aed1a5170ba1276a4c23e7803c31862c1e566a2",
+      "sha256": "a9b6772701c0dcaabd9880f5550e805914a0acd524d4124b1144619b5ee00ec7"
+    },
+    {
+      "packet_id": "POS-review-main",
+      "candidate": "POS",
+      "role": "complete_nonauthor_reviewer",
+      "actor": "audit_response",
+      "kind": "main",
+      "local_path": "/workspace/scratch/8e5a123ef71e/review-next-batch-polynomial-origin-source-occupation.md",
+      "bytes": 24332,
+      "lf": 173,
+      "cr": 0,
+      "git_blob": "e8bee7f2a46e41e866a94df7bbeda509e471f604",
+      "sha256": "3a8f0d11480f1cca41c4c216e294875f7ff3e1f7f7f04dbb2d36ef07a4d0c9cf"
+    },
+    {
+      "packet_id": "POS-review-source_ledger",
+      "candidate": "POS",
+      "role": "complete_nonauthor_reviewer",
+      "actor": "audit_response",
+      "kind": "source_ledger",
+      "local_path": "/workspace/scratch/8e5a123ef71e/review-next-batch-polynomial-origin-source-occupation-sources.json",
+      "bytes": 30125,
+      "lf": 569,
+      "cr": 0,
+      "git_blob": "fab1952cc6e4ac786b1b5aaffc38106510df70c2",
+      "sha256": "a000f749c4aad11e8410a18daa6ae05d2a8dedb253698318b038a9dd3e371dca"
+    },
+    {
+      "packet_id": "POS-review-freeze",
+      "candidate": "POS",
+      "role": "complete_nonauthor_reviewer",
+      "actor": "audit_response",
+      "kind": "freeze",
+      "local_path": "/workspace/scratch/8e5a123ef71e/review-next-batch-polynomial-origin-source-occupation-freeze.json",
+      "bytes": 3682,
+      "lf": 82,
+      "cr": 0,
+      "git_blob": "eaaee0805b1f419eeff0857c53210280314d80e9",
+      "sha256": "9a42eb8cabdb5194261fc9f413787407bc0ff3d53bc4ac6526f9b697362c65a0"
+    },
+    {
+      "packet_id": "PD-author-main",
+      "candidate": "PD",
+      "role": "author",
+      "actor": "audit_response",
+      "kind": "main",
+      "local_path": "/workspace/scratch/8e5a123ef71e/next-batch-positive-pin-deletion-loss.md",
+      "bytes": 25457,
+      "lf": 285,
+      "cr": 0,
+      "git_blob": "67dbf5bb08c8f1d19bfa6acbc07e938842478168",
+      "sha256": "f0b70e98927889ea15db2255fcf18dbd65e1f4ecbf2aba9b2805a64745fbec8c"
+    },
+    {
+      "packet_id": "PD-author-source_ledger",
+      "candidate": "PD",
+      "role": "author",
+      "actor": "audit_response",
+      "kind": "source_ledger",
+      "local_path": "/workspace/scratch/8e5a123ef71e/next-batch-positive-pin-deletion-loss-sources.json",
+      "bytes": 15379,
+      "lf": 277,
+      "cr": 0,
+      "git_blob": "569be8944f2c687ecde0597e7dd0cdb29062f509",
+      "sha256": "8e94685f3bcf0a6a5d41e50508f7e9ee4703dd8d10830373ad1522ce3187cbb3"
+    },
+    {
+      "packet_id": "PD-author-freeze",
+      "candidate": "PD",
+      "role": "author",
+      "actor": "audit_response",
+      "kind": "freeze",
+      "local_path": "/workspace/scratch/8e5a123ef71e/next-batch-positive-pin-deletion-loss-freeze.json",
+      "bytes": 3165,
+      "lf": 57,
+      "cr": 0,
+      "git_blob": "102b334ad2216de10eb9de8b6c267044ea87a7d1",
+      "sha256": "3480ef9e8fc0bd38ecdbf4198c0f5773c6bfbb00a5e55293207d4ce2d6a17407"
+    },
+    {
+      "packet_id": "PD-review-main",
+      "candidate": "PD",
+      "role": "complete_nonauthor_reviewer",
+      "actor": "audit_scale",
+      "kind": "main",
+      "local_path": "/workspace/scratch/8e5a123ef71e/review-next-batch-positive-pin-deletion-loss.md",
+      "bytes": 27120,
+      "lf": 266,
+      "cr": 0,
+      "git_blob": "6461bfe6ab8f8871e189649a38962686ab8f0815",
+      "sha256": "75890377856de94c7baa0c867476d907daf0e7add106c20578b92bb1cc572b09"
+    },
+    {
+      "packet_id": "PD-review-source_ledger",
+      "candidate": "PD",
+      "role": "complete_nonauthor_reviewer",
+      "actor": "audit_scale",
+      "kind": "source_ledger",
+      "local_path": "/workspace/scratch/8e5a123ef71e/review-next-batch-positive-pin-deletion-loss-sources.json",
+      "bytes": 14249,
+      "lf": 271,
+      "cr": 0,
+      "git_blob": "0eefbda01ae78dff260e5ba80138498faa79cf0f",
+      "sha256": "2e71f66c5418199169ffcd81b37886fa8ba06d39dc7bc6a626d02482ca3deae5"
+    },
+    {
+      "packet_id": "PD-review-freeze",
+      "candidate": "PD",
+      "role": "complete_nonauthor_reviewer",
+      "actor": "audit_scale",
+      "kind": "freeze",
+      "local_path": "/workspace/scratch/8e5a123ef71e/review-next-batch-positive-pin-deletion-loss-freeze.json",
+      "bytes": 3248,
+      "lf": 77,
+      "cr": 0,
+      "git_blob": "385274afcc9eaaf5e25ebc3b8164024221f79c47",
+      "sha256": "95110a40200bd34308ddb7df7d7b6a0329d4421faa216c52e0d8743b6dbe2e82"
+    }
+  ],
+  "execution": {
+    "mathematical_programs": 0,
+    "enumerations": 0,
+    "simulations": 0,
+    "symbolic_or_numerical_experiments": 0,
+    "old_checkers": 0,
+    "received_helpers": 0,
+    "network_requests": 0,
+    "repository_or_frozen_original_writes": 0,
+    "metadata": "Inline uv Python identities, saved-tree checks, reversible preparation-record verification and new JSON writing only. No Ising quantity calculated by code.",
+    "note_readback": "Entire new mathematical memo read back; subsequent one-sentence wording cleanup changed no mathematics and was checked as the displayed exact patch."
+  }
+}

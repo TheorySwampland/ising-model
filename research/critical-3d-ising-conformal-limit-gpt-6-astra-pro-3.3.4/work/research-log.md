@@ -769,3 +769,22 @@ Response形成PN235LF，scale完整154LF独审PASS。第一色current+独立coin
 Native在f196全文七canonical report151668B2570LF，在d644补完整FF报告23967B335LF，合8份175635B2905LF；root完整memo136LF/账808LF/freeze158LF并补截断。报告层更新OQ原proper-Q w查询时钟、OT完整审查后的采用状态、SOA严格spin-operator域等已付结论；linked main/review/primary未新读，不上升成RM/PN前提，也不按unit编号排优先级。
 
 六导航九操作精确可逆；其余636本unit旧叶与全部peer/root叶保留。提交冻结前修正远端地图一句计数的排版残留，报告明确S_j限query component；这些不改RM/PN冻结原件或数学结论。POS与删除损失后继独立审查中，未作为本批前提。数学程序/枚举/模拟/旧checker0，仅metadata完整性与publication工作。实际fresh-parent expected_sha/force false、全部37研究原正文读回及独立回执另记；原完整共形联合问题继续OPEN。
+
+
+## 第三十三自然研究批次（2026-10-09 UTC）
+
+接续第32研究ffd3ac5617399414d6677288c95fb122846bd1f5，真实父53e6c9c0f508a950734a632bd6281966179340a0，37改动31新6导航，9269未选旧叶全保留；37原始完整远端正文2031553B逐字节/五身份核同。回执b235ff7589a5d13e765cd7f6f474df970b142777的81050B1012LF亦全raw核同，9306旧叶保留，最终核准06:20:12 UTC。B33内容基线另取b235/tree d9a8，9307叶、13平等unit、own674；671本地相等3remote-only保持。保存后到03cb/tree c067有9315叶，own与AGENTS同；不回填原fetch pin，不假定旧会话未发布成果。
+
+Scale形成POS299LF，response完整173LF非作者PASS，数学零修订。原properQ、多项式p>1空间clock、初始qtar条件/远尾和保source power的BK Hölder预算都保持原law/T/最后允许答案。无CO指数折扣不等于无逆源费用，原weak source时间段仍缺；fullGaussian各实R的λ增长不能由无速率δ→0压倒。OQ/CP/BK/LL原贡献不认领成新根访问定理。
+
+Response形成PD285LF，scale完整266LF非作者PASS，数学零修订。原μ_sv中C为n1+n2完整union marked组件；规范化FK kernel逐记录质量1，保完整current与独立ν pair，正pin超额成为非负事件；δ=s+Eh+EL、0≤Eh≤s。单图separator充分，普通相交不充分；actual vacuum另一实现保ρ targets及v/W²。原complete root critical过程、新F18–19采用、固定w与完整Gaussian cutoff、增广有限证书/原NS区别均明确。
+
+PDS在两稿独审冻后另形成：root/scale独立指出s≤λ²/v≤C/R，root建议双边s≈λ/R³≈v/W²、δ−P(Eout)同阶、actualvacuum vanishing normalization和suproot减项。Response重新核源并重构，native以已有LL＋PD组合逐式核无必修；不加大定理独审票。R_n→∞时δ collapse等价normalized Eout概率collapse；并无positive下界或ratio1。原LL operator-completion与更强susceptibility下指数不作前提。
+
+原四账40occurrences/20blob，四账四freeze保exactUTF8/parsed顺序、各actor reading/roles、9null和4pending。Source-prep v1的两句派生摘要误叫first-current组件，response发现后原v1三件保留，仅JSON/memo各一字符串作可逆v2纠正；PD/POS原数学/独审/账本均一直正确，十二原件不改。原86nested identity与38canonical声明核同，13三元组/2ref；PDS四源加六报告后50records/28身份，baseline25published51路径、later26/52，含报告19三元组/5ref。新primary对象/阅读0。
+
+Native d52全文四report71354B1037LF，后在b235读CGP8859B113LF、03cb读SWQ11332B152LF，共91545B1302LF。Root全文两包memo/ledger/freeze，不借linked主审阅读。PCC原P正query hit、NC/NQ和SWQ更广确定支撑后验、UR/CA实际允许有环、P41真费用展开、CGP完成几何与单射线证书失效均按合同承认。TH后继独立形成/审查与CGP主审完整对照单列，不倒作本批前提。
+
+本批28冻结原件1311938B；根来源主索引含原完整结构。Root初次apply_patch malformed hunk在写前被拒、首次metadata总字节手填1311936被实际1311938断言挡住，纠正未冻helper后核准，未动原数学。Native初两次B33直接Python metadata偏离uv规则保留原账，随后全部uv重核并遵守；新增report cache初次多1LF也在读前核错修复。数学程序/枚举/模拟/symbolic/旧checker0。
+
+六导航九操作可逆，668其他旧own叶和全部其他unit叶保护。四subject整组转录、真正fresh-parent CAS/force false、40研究完整raw及独立回执另按实际记录；此日志不预先声称未来发布完成。原存活目标正均值、joint inverse-source/bulk捕获、固定H交会及原完整非Gaussian共形联合命题继续OPEN。

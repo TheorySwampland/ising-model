@@ -2,7 +2,15 @@
 
 本目录保存与证明中具体代数风险对应的精确检查。所有脚本只使用 Python 标准库；使用仓库规定的 `uv run` 执行。
 
-## 第三十二批：物理路由源匹配与正pin原law接口
+## 第三十三批：多项式时钟、存活目标损失与全实种子
+
+[POS](../work/polynomial-origin-source-occupation-batch33.md)与[response完整独审](../work/review-polynomial-origin-source-occupation-batch33.md)、[PD](../work/positive-pin-deletion-loss-batch33.md)与[scale完整独审](../work/review-positive-pin-deletion-loss-batch33.md)均PASS，十二原数学／review／来源／freeze零改。[PDS](../work/pd-gaussian-scale-supplement-batch33.md)是已有LL＋PD的披露协作推论，native核其组合，非新增大定理票。[报告](../output/batch-33.md)、[范围](../input/adoption-scope-batch33.md)、[整组转录](../work/check-batch33-report-transcription.md)、[manifest](batch33-manifest.json)分别绑定。
+
+重点：properQ的qtar和原P targets区分；真实root unions／query T／最后允许答案／初始条件与future retention不混；φ远尾p>1及源权s^(2θ)保留，不能免费删inverse-source成本。PD C是原n1+n2 marked union，normalized FK逐记录质量1保全current和独立ν；actualvacuum另用ρ保v/W²。δ=s+Eh+EL与PDS all-real s≈λ/R³≤C/R只给additive collapse equivalence，无正宏观均值或ratio1。Critical完整根、有限路径和增广证书的不同输入逐项保留。
+
+28冻结原件1311938B，source28身份/50顶层records；原四账四freeze可恢复，source-prep v1错误只以保留历史的两处可逆v2纠正。六报告全文阅读属native，root不借主审深度。基线25published51路径、后到26/52，原13三元组/2ref和含report19/5分列。六导航九操作可逆，668其他旧own叶及全部peer/root叶保护，数学程序0。最初两次native metadata Python未经uv及后续纠正保留，不用身份工具代替数学证明。原联合题面OPEN。
+
+## 第三十二批历史：物理路由源匹配与正pin原law接口
 
 [RM](../work/routed-source-matching-payment-batch32.md)及[native完整独审](../work/review-routed-source-matching-payment-batch32.md)、[PN](../work/positive-pin-native-root-law-batch32.md)及[scale完整独审](../work/review-positive-pin-native-root-law-batch32.md)均PASS。RM唯一v2强制同根合并修订、原v1和final review分开保留；[GHS范围](../work/positive-pin-ghs-existing-scope-batch32.md)记录旧定理、历史读取者和两primary域，非新增独立review票。[报告](../output/batch-32.md)、[范围](../input/adoption-scope-batch32.md)、[整组转录](../work/check-batch32-report-transcription.md)、[manifest](batch32-manifest.json)各自绑定。
 

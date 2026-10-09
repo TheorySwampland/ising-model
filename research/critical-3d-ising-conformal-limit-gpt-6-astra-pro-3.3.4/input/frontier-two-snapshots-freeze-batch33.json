@@ -1,0 +1,107 @@
+{
+  "schema": "ising334-batch33-two-pin-frontier-supplement-freeze-v1",
+  "status": "FROZEN after complete memo/source/body readback; report-only, no new mathematics vote",
+  "frozen_at_utc": "2026-10-09T06:29:53.080192+00:00",
+  "reader": "audit_native",
+  "objects": [
+    {
+      "local_path": "/workspace/scratch/8e5a123ef71e/batch33-frontier-native-supplement-memo.md",
+      "bytes": 8824,
+      "LF": 60,
+      "CR": 0,
+      "git_blob": "8e2cb48ce3c3fff620e33362a23a372bbd17d4e8",
+      "sha256": "49aa67542d90a555f1a0fe1f88b624fd33ecfdf1be6c8eedf5ba73bc1907eb50"
+    },
+    {
+      "local_path": "/workspace/scratch/8e5a123ef71e/batch33-frontier-native-supplement-sources.json",
+      "bytes": 11065,
+      "LF": 211,
+      "CR": 0,
+      "git_blob": "2182696400306442c3761f1120096c13814ff627",
+      "sha256": "87c9b376c69dd0314c33d3dc5cf71bb36485b5efbb9a042ccd494d9cad55ad46"
+    }
+  ],
+  "reports": [
+    {
+      "key": "CGP-v2",
+      "identity": {
+        "local_path": "/workspace/scratch/8e5a123ef71e/batch33-frontier-native-supplement-completed-geometry.md",
+        "bytes": 8859,
+        "LF": 113,
+        "CR": 0,
+        "git_blob": "0aaa9181e26f69d3a90e4d8b41c6024c0aecf682",
+        "sha256": "e9e0e30560fd10d41ea47fa520f4d9a83b5bbae3d5ffefa63b2758cfebf124e1"
+      },
+      "canonical_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-completed-geometry-2026-10-09.md",
+      "original_fetch_ref": "b235ff7589a5d13e765cd7f6f474df970b142777",
+      "original_fetch_tree": "d9a8410e61870d317f59bfd36eba7c3ffdfb5700",
+      "actual_reading": {
+        "depth": "report_only_complete",
+        "LF_ranges": [
+          [
+            1,
+            113
+          ]
+        ],
+        "body_display_truncation": false,
+        "linked_mains_reviews_or_primary_newly_read": false
+      }
+    },
+    {
+      "key": "SWQ-v1",
+      "identity": {
+        "local_path": "/workspace/scratch/8e5a123ef71e/batch33-frontier-native-supplement-supported-windows.md",
+        "bytes": 11332,
+        "LF": 152,
+        "CR": 0,
+        "git_blob": "5cad996d171d87c0d1ee3b240419543eb0f01857",
+        "sha256": "9b78c371311450ee747d241493c73205d6f3cabbd401d8f9e4cd3921b40d126b"
+      },
+      "canonical_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-observation-supported-windows-2026-10-09.md",
+      "original_fetch_ref": "03cb5fa5c338000087be87598de93e48d2e1eb98",
+      "original_fetch_tree": "c067ffa50e0be40de616cbb4850a408c672e2563",
+      "actual_reading": {
+        "depth": "report_only_complete",
+        "LF_ranges": [
+          [
+            1,
+            152
+          ]
+        ],
+        "body_display_truncation": false,
+        "linked_mains_reviews_or_primary_newly_read": false
+      }
+    }
+  ],
+  "counts": {
+    "canonical_reports": 2,
+    "body_bytes": 20191,
+    "body_LF": 265,
+    "new_math_review_votes": 0,
+    "linked_proof_or_review_new_reads": 0,
+    "external_primary_new_reads": 0
+  },
+  "binding_boundary": "CGP original fetch pin b235ff and unchanged at saved03cb; SWQ absent b235ff and fetched only at saved03cb. No future live-head or publication assertion; no change to d52 package.",
+  "readback": {
+    "memo": "Full LF1–60 displayed without truncation",
+    "sources": "Full LF1–211 displayed without truncation",
+    "reports": "CGP full LF1–113; SWQ full LF1–152, no truncation",
+    "freeze": "Full readback and unchanged-binding verification required before explicit handoff"
+  },
+  "roles": "Native intake reader only. Original report authors/reviewers keep their own roles and provenance; no transferred ancestor reading or review votes.",
+  "execution": {
+    "github_blob_fetches": 2,
+    "fetch_errors": 0,
+    "body_truncations": 0,
+    "initial_cache_serialization": "apply_patch first added one trailing LF to each new cache; byte/hash guard detected it. Removed precisely one appended LF from each new unbound cache and matched saved-tree blobs before full reading.",
+    "python_launcher": "uv run --no-project python only",
+    "mathematical_programs": 0,
+    "enumerations": 0,
+    "simulations": 0,
+    "old_checkers": 0,
+    "received_helper_execution": 0,
+    "repository_or_prior_frozen_writes": 0
+  },
+  "preserved": "All d52 prior report package and all other prior frozen or repository objects unchanged. Not a live-main receipt or new mathematical review.",
+  "self_identity": "Final file identity will be reported after whole freeze readback; no self hash."
+}

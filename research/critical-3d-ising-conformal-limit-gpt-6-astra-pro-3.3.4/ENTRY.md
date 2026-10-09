@@ -1,6 +1,10 @@
 # 研究智能体团队
 
-**第三十二批当前入口：**Unit仍为Ising 3.3.4。[完整报告](output/batch-32.md)采用RM真实附件中的物理目标路由／源匹配第一色Hellinger支付，以及PN原标记电流增广到真正正pin法则的密度、矩和临界完成。两主稿均经完整非作者PASS；RM v1与唯一+24B的v2修订逐字保留。GHS/source-star只明确已有的条件均值非负，不另算新定理。
+**第三十三批当前入口：**Unit仍为Ising 3.3.4。[完整报告](output/batch-33.md)采用POS原properQ的多项式空间时钟及保留源幂的unsigned occupation，PD保整个原电流记录的正pin删除事件与存活目标损失。两主稿各经完整非作者PASS，原数学零修订；PDS用已有LL把指定完整Gaussian的种子补为s_R≈λ_R/R³≤C/R，δ_R与规范化存活目标事件仅差[s_R,2s_R]。
+
+**接续与真实缺口：**第32研究ffd3ac56的37原始完整正文2031553B与回执b235ff75的81050B均逐字核同。本批b235/tree d9a8有9307叶、13平等unit、own674；后到03cb观察own仍同。[地图](input/remote-main-intake-batch33.md)、[来源](input/batch33-source.json)、[范围](input/adoption-scope-batch33.md)保留六报告实际读域。PCC原概率正query hit、CGP完成几何与SWQ观察支撑等已报告进展明确承认；原逆源联合时间成本、存活目标删除概率的正下界，以及固定纯幂全mesh唯一非Gaussian场／全部矩／OS／Möbius-SCT仍OPEN。
+
+**第三十二批历史入口：**Unit仍为Ising 3.3.4。[完整报告](output/batch-32.md)采用RM真实附件中的物理目标路由／源匹配第一色Hellinger支付，以及PN原标记电流增广到真正正pin法则的密度、矩和临界完成。两主稿均经完整非作者PASS；RM v1与唯一+24B的v2修订逐字保留。GHS/source-star只明确已有的条件均值非负，不另算新定理。
 
 **当前缺口与远端：**第31研究bae798f3的33正文1896697B及回执6125082d的39967B全raw一致。本批固定612508/tree5de5有9019叶、13平等unit、own642。[地图](input/remote-main-intake-batch32.md)、[来源](input/batch32-source.json)、[范围](input/adoption-scope-batch32.md)明确八报告读取层级，更新OQ真实Q查询质量和OT完整审查后的已付接口。宏观路由频率、正pin平均的尺度正下界、原无权长历史及固定纯幂全mesh唯一非Gaussian场／全部矩／OS／Möbius-SCT仍OPEN。
 

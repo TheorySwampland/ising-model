@@ -1,6 +1,8 @@
 # 当前状态
 
-日期：2026-10-09 UTC。当前第三十二自然研究批次：[完整报告](batch-32.md)、[远端地图](../input/remote-main-intake-batch32.md)。RM真实路由源匹配／定向leaf Hellinger支付和PN原标记增广／真正正pin密度及临界完成均获完整非作者PASS。旧GHS给条件均值非负，不给pointwise正性或宏观下界。新增§159—165；更新OQ原Q查询质量与OT完整审查后的已付范围。原无权长历史、宏观正响应和原共形联合目标仍OPEN。
+日期：2026-10-09 UTC。当前第三十三自然研究批次：[完整报告](batch-33.md)、[远端地图](../input/remote-main-intake-batch33.md)。POS原properQ多项式clock／源幂占据与PD保原记录删除事件均获完整非作者PASS；PDS完成all-real Gaussian种子s≈λ/R³≤C/R与δ−P(Eout)∈[s,2s]。新增§166—172，六份frontier报告按真实层级更新。原逆源联合费、宏观存活目标正概率及原共形联合目标仍OPEN。
+
+第三十二批历史状态（2026-10-09 UTC）：[完整报告](batch-32.md)、[远端地图](../input/remote-main-intake-batch32.md)。RM真实路由源匹配／定向leaf Hellinger支付和PN原标记增广／真正正pin密度及临界完成均获完整非作者PASS。旧GHS给条件均值非负，不给pointwise正性或宏观下界。新增§159—165；更新OQ原Q查询质量与OT完整审查后的已付范围。原无权长历史、宏观正响应和原共形联合目标仍OPEN。
 
 第三十一批历史入口（2026-10-09 UTC）：[完整报告](batch-31.md)、[远端地图](../input/remote-main-intake-batch31.md)。BK带源总根核／核心弱筛选／折扣占用与PV枢轴振幅／非最大共同核／幸存支付均获完整非作者PASS。原无权长历史、宏观正响应、同H交会和原共形联合目标仍OPEN；新增§152—158。P39固定早期最大失配、AE完整bulk偶平方、TP一般适配树相对预算等已付前沿已更新。
 
@@ -2463,3 +2465,38 @@ RM先实际fixed prefix/有限片完成，再proper-law/Tonelli；不假设有�
 第31研究33正文1896697B与39967B回执全部完整raw一致。本批612508/tree5de5有9019叶own642；六导航可逆九操作，其他636旧own叶含三remote-only和全部外部叶保护。25原件634834B，五账61occurrences/34原blob，加8report共42身份；当前41published127路径、57原bindings/34绑定三元组（3个原ref）及2primary分别保留。Root读域与原review票分开。
 
 RM还需宏观route/leaf覆盖或未匹配支付；PN还需E_pi Y的尺度一致正下界和原law历史桥梁；BK/CO/PV的source/discount/survivor权重不能自行取消。任意坏实尺度与同H交会、固定纯幂全mesh唯一S'场、全部Schwartz矩、同场非Gaussian、完整OS/欧氏/clustering、分离光滑与所有允许Möbius/SCT仍OPEN。POS/删除损失另审不倒作本批前提；数学程序与旧checker0，其他unit零写入。
+
+
+## 166. 原 proper Q 的多项式 origin clock
+
+POS1–15沿原nominal NS、同T、实际两current根分量，使用已有OQ one-hit和LL all-real potential，支付每个p>1的EQΣ(1+|z|∞/R)^−p≤C_pλ_R，远L盒外尾≤C_pλ_RL^(1−p)，盒内无空间权重≤Cλ_RL。初始targets在KR内有同类条件界，乘的是实际qtar(E)；不换Gxy prior或未来保留条件。所有实R≥2、重复marks和最后允许答案均保留，p≤1未被证明实际发散。
+
+## 167. 与 BK 合并仍保真实 source power
+
+同实际Q、CP target-retaining core上，s=g_B(A)>0、b=A_F/r∈[0,1]，已有EQΣs²b≤l/c。POS17–19以Hölder得EQΣmφ^(1−θ)s^(2θ)b≤(l/c)^θ(Cλ)^(1−θ)；原μ账户另乘c。无需CO指数折扣或late likelihood cap，但不能删除s^(2θ)。无权版本还需s^(−2θ/(1−θ))联合占据；θ=1/3需1/s。δ→0没有速率也不足以抵消增长λ。原长history weak-source支付继续OPEN。
+
+## 168. 正 pin 超额的保原记录事件
+
+PD中C是原μ_sv两电流supp(n1+n2)的marked j完整分量，非first-current-only。原ST/SCC给single-visit与总删除，PD追加质量1的FK核K_C=(w_xw_i/v)1_{x↔i inω}Π_C，保持完整(j,k,n1,n2)边缘和独立真正ν targets。P(E|x)=Y_x/2、P(E)=δ−s，Y=(D_x−2F_x³)/(vF_x)≥0。条件全连通后的η不是未条件φ_C；新增FK不当作原actual vacuum或NS记录。
+
+## 169. 存活目标损失与两个不同实现
+
+δ=s+Eh+EL，0≤Eh≤s，P_normalized(Eout)=EL；因此δ−P(Eout)∈[s,2s]。仅root外而target被C命中的质量≤s；潜在正幅度需两个目标都存活却因删C失连。单图separator充分但普通相交不足。保原两流再添target-sourced第三流及coins可实现separator边缘，无额外vacuum。
+
+真正使用原n2 exterior时targets为ρ⊗ρ，成功概率是(v/W²)(δ−s)或(v/W²)EL；不可删v/W²，不可再condition连通后假定原电流边缘不变。两law分开，不以event exactness声称宏观正probability。
+
+## 170. 指定完整 Gaussian 的全实尺度补记
+
+PDS组合已有LL＋PD：wλ≤F≤λ、v≈R³λ、W≈R³、Σw⁴≈R³，给s≈λ/R³≈v/W²≤C/R，对全部实R≥2一致，无H/SQ或更强susceptibility下指数。每个R_n→∞上δ→0 iff normalized P(Eout)→0，只是additive equivalence，非比值趋1。实际vacuum两未重归一概率一律≤C/R，全root source-star减项sup2F²/v≤C/R、π平均2s。没有新增正EL或pin均值下界。Root/scale/response协作披露，native核组合不增大定理票。
+
+## 171. 临界完成与六份前沿更新
+
+POS用有限路径/实际prefix/Tonelli上界，不假设whole shifted clusters有限或TV。PD明确采用原sourced-plus-vacuum complete root记录及F18–19，先固定源真实free limit、再恢复完整Gaussian；两ν组marks cutoff TV为1−(v_A/v)²。增广有限证书非原NS prefix证书，无uniformR半径。PDS随后变化R，源层级不混。
+
+Native全文六报告91545B1302LF，root全文两包memo/ledger/freeze，报告级接入不新增linked proof采用。PCC在其同δ分支＋initialLp下已有原P正query hit；NC/NQ与SWQ有确定支持源随机平方／signed目标范围；UR/CA真有限有环预算；P41真first-arrival与未付匹配/向上变化；CGP真完成几何及single-ray上包络失败。这些已付部分不再误列空白，合法bulk odd捕获、full predictor随机平方L4/UI、一般cubic多环或正宏观pin仍缺。
+
+## 172. 接续、来源与原始剩余目标
+
+第32研究37完整raw2031553B及回执81050B全部相等。本批b235/tree d9a8有9307叶own674；保存后到03cb有9315叶own仍同。28原件1311938B，四原账40occurrences/20blob，PDS四源加六report后50records/28身份，基线25published51路径、后到26/52；13原三元组/2ref与含report19/5分列。来源v1两句派生摘要误写按保留v1的可逆v2纠正，原十二数学对象未改。
+
+六导航九操作可逆，668其他旧own叶和全部外部叶保留。数学程序0，最初native两次metadata未走uv及后续完整uv纠正保持原记录。后继TH独审与CGP正文对照不回填本批。统一非Gaussian幅度、原逆源／bulk时间支付、任意坏实尺度与固定H交会，以及固定纯幂全部实mesh唯一S'场／所有Schwartz矩／同场非Gaussian／完整OS-聚类／光滑分离核／全部允许Möbius-SCT仍OPEN。

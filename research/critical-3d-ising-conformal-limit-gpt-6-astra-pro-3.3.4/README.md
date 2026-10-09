@@ -7,7 +7,23 @@
 - [output/status.md](output/status.md)：当前证据、缺口与接续目标。
 - [work/research-log.md](work/research-log.md)：按自然批次记录发现、失败与决策。
 
-## 第三十二批当前入口
+## 第三十三批当前入口
+
+[完整报告](output/batch-33.md)接续第32研究ffd3ac5617399414d6677288c95fb122846bd1f5与独立回执b235ff7589a5d13e765cd7f6f474df970b142777。37研究原始完整正文2031553B、回执81050B全raw一致。本批固定b235/tree d9a8有9307非目录叶、13平等unit、own674，671本地旧件匹配与三remote-only保留；实际出版时另取fresh父，不覆盖同unit并发改动。
+
+[POS](work/polynomial-origin-source-occupation-batch33.md)由scale形成，[response完整独审](work/review-polynomial-origin-source-occupation-batch33.md)PASS。原properQ、原nominal NS与同T上，多项式φ=(1+|z|∞/R)^−p，p>1，查询clock≤C_pλ_R，远尾≤C_pλ_RL^(1−p)。初始targets在KR盒内亦有真实qtar条件版本，不换原P target prior或条件未来保留。与BK的源平方账户合并得EQΣmφ^(1−θ)s^(2θ)b≤(l/c)^θ(Cλ)^(1−θ)；不需历史指数折扣，但s^(2θ)不能删，逆源联合成本仍未付。
+
+[PD](work/positive-pin-deletion-loss-batch33.md)由response形成，[scale完整独审](work/review-positive-pin-deletion-loss-batch33.md)PASS。C是原sourced-plus-vacuum两电流support union中的marked j完整分量。每个原记录后追加质量一的FK核，保整个原current边缘和独立真正ν target pair，给P(E)=δ−s以及δ=s+Eh+EL、0≤Eh≤s、P(Eout)=EL。两个目标存活却在删C后失连是精确剩余量；仅命中目标的概率≤s。充分separator比普通交点强，尚无宏观正概率。
+
+[PDS](work/pd-gaussian-scale-supplement-batch33.md)作为已审LL＋PD的披露协作推论给所有实R≥2的s≈λ/R³≈v/W²≤C/R。因此每个R_n→∞上δ→0 iff规范化P(Eout)→0，只是加性等价、不宣称比值趋1。actual exterior-vacuum的ρ目标实现保v/W²因子，其未归一成功概率不论δ是否collapse都≤C/R，不能作常数概率证书。全root source-star减项sup2F_x²/v≤C/R，π均值2s。
+
+POS的critical上界用有限路径/实际prefix/Tonelli，不假定whole shifted-cluster finite或TV；PD则明确采用原source-vacuum完整有限根记录与F18–19，固定源完成后恢复完整Gaussian再变R。增广有限证书不自动成为NS-prefix证书。PDS不需H/SQ或更强susceptibility下指数。
+
+[来源](input/batch33-source.json)保28冻结原件1311938B，原四账40occurrences/20blob及四freeze完整UTF8可恢复；PDS四源和六report后50顶层records/28身份。基线25已发表身份51路径，保存后到观察26/52；原13历史三元组/2ref，含report19/5。来源准备v1两句first-current误写只在派生摘要，原数学正确；v1/v2与两个可逆替换全保留。外部primary新读0。
+
+[前沿地图](input/remote-main-intake-batch33.md)承认PCC原概率正响应命中、NC/NQ近完整后验、UR/CA允许有环预算、P41真实源流、CGP完成几何和SWQ signed观察支撑。Native全文六报告91545B1302LF，root全文memo/ledger/freeze，未借linked proof阅读。本批不采用后继TH未完成审查作为前提。[范围](input/adoption-scope-batch33.md)、[转录检查](work/check-batch33-report-transcription.md)、[manifest](check/batch33-manifest.json)各列实际责任。数学程序0；最初两次native metadata Python未经uv的偏离保留，随后全重核并经uv。原联合题面继续OPEN。
+
+## 第三十二批历史入口
 
 [完整报告](output/batch-32.md)接续第31研究bae798f309b56403f8fbdd27db9fb68f01830757及独立回执6125082d7e829cd1faccd38b4f67b3a95eccb8d2。33份原始完整研究正文1896697B与39967B回执已完整raw相等。本批固定intake为612508/tree5de5，9019叶、13平等unit、own642；639本地旧件匹配，三remote-only保留。提交时另取真实fresh父并保护所有未选mode/type/blob。
 
