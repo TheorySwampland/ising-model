@@ -1,0 +1,341 @@
+{
+  "schema": "ising-3.3.3-author-source-freeze-v1",
+  "title": "Proper-Q root moments through the actual replica-overlap law",
+  "logical_directory": "proper-q-overlap-moments/",
+  "repository": "ACACIA0047/ising-model",
+  "unit": "Ising 3.3.3",
+  "status": "Author-frozen analytic candidate pending complete independent nonauthor review; original problem OPEN",
+  "prepared_utc": "2026-10-09 12:48:26 UTC",
+  "author": "/root/review_native_initial_cost",
+  "roles": {
+    "root": "Requested an actual-Q higher-moment or Y attempt and supplied old-source navigation. No formula, derivation, correction or new proof step for QOM was supplied; root has not received the candidate proof before this pair's freeze.",
+    "NI": "Sole new QOM proof author; old QVL/CQT reviewer and author of earlier unit work. Those historical roles and old reviews supply no independent review of QOM and no new ancestor votes.",
+    "peers": "HM/TCM/DCI, their authors and complete reviewers retain their exact old credit. SQ/SB and CQT retain their own authors. No status hierarchy among units is used.",
+    "new_independent_review_count": 0,
+    "ancestor_new_review_count": 0,
+    "self_check": "Every QOM1–19 and all unnumbered finite, source and critical passages reconstructed analytically and main read in full before creation. This is author checking, not independent review.",
+    "prefreeze_exposure": "No agent was sent the new formulas or proof before freeze. Commentary reported only existence of a candidate overlap-scale bound with SQ logarithmic loss; no mathematical steps."
+  },
+  "main": {
+    "logical_filename": "proper-q-root-moments-through-replica-overlap.md",
+    "bytes": 16281,
+    "LF": 190,
+    "sha256": "f8a52b3cac66c90488bbcbecdb6197b620cec85066c057df5f0748874a850490",
+    "git_blob": "32134d085b28584984f1b945fc4e36097daa043b",
+    "CR": 0,
+    "ends_LF": true,
+    "formula_labels": [
+      "QOM1",
+      "QOM2",
+      "QOM3",
+      "QOM4",
+      "QOM5",
+      "QOM6",
+      "QOM7",
+      "QOM8",
+      "QOM9",
+      "QOM10",
+      "QOM11",
+      "QOM12",
+      "QOM13",
+      "QOM14",
+      "QOM15",
+      "QOM16",
+      "QOM17",
+      "QOM18",
+      "QOM19"
+    ]
+  },
+  "theorem_scope": {
+    "finite": "Any finite loopless zero-field free ferromagnetic graph with finite nonnegative pair couplings; zero edges absent; disconnected graphs allowed; nonzero nonnegative source; all four physical mark repetitions.",
+    "law": "Original ordered four-mark proper Q proportional to w_a w_b w_x w_y g(abxy), normalizer cV^2; exactly two currents (abxy,empty), complete positive integer union.",
+    "new_payment": "All integer-p moments at overlap scale B(w)^(1/2), with sqrt(105)(2p-1)!!/c; actual-Q measurable mass-selected costs by Holder.",
+    "critical": "Original critical free nearest-neighbor Z3, fixed nonnegative ell1 source first. Use already established complete finite-source record convergence, then full source cutoff; no uniform-in-R record rate.",
+    "scale": "Every fixed real R Gaussian source has the generic inequality. Existing SQ radii additionally give B_R <= C lambda_R^2 log(2+R) and stated logarithmic higher-moment bound. The sequence is not replaced by an arbitrary Binder-collapse subsequence.",
+    "not_paid": [
+      "Y_R positive same-double-vacuum increment",
+      "uniform lambda-scale p>2 moment for the original Gaussian source",
+      "uniform integrability of squared normalized mass",
+      "inverse remaining-source denominator",
+      "general history KL or query-count domination by mass",
+      "positive Binder amplitude",
+      "non-Gaussian unique pure-power limit",
+      "conformal Ward/SCT closure"
+    ]
+  },
+  "proof_checks": [
+    "QOM7 proven by the exact coloring character and integer-current allocation count, with normalization before summing all physical marks. X^4 tilt is nonnegative only after the original source summation; no signed fixed-tuple probability.",
+    "Allocation multiplicity 2^(m-|V|+k) retains isolated vertices, arbitrary parallel distinguishable edge copies, factorial weights, infeasible/odd sectors, canceled mark multiplicities and positive even edges.",
+    "Conditional Jensen gives M_a^p <= E_epsilon|sum_C m_C epsilon_C|^p for p>=1, with no equality of the auxiliary spin conditional law and an original field conditioned on the record.",
+    "Repeated-label one-root switching yields the standard Wick majorant; all source coefficients are nonnegative. EX^8 <=105 V^4.",
+    "Overlap even moments are sums of squared Ising correlations; Wick domination gives a Gaussian bilinear form. PSD K=G^(1/2)diag(w)G^(1/2), Tr K^2=B, and conditional Gaussian/Jensen proof covers singular covariance and zero eigenvalues.",
+    "Cauchy–Schwarz under the unweighted original spin product gives explicit proper-Q moments. Holder permits arbitrary actual-history U in [0,1], but makes no unproved cost domination.",
+    "Critical passage retains original fixed-mark currents; first finite source/free outer boxes, then nonnegative ell1 source cutoff. Complete-rooted interface is an adopted source, not a new nonpercolation theorem.",
+    "SQ shell sum includes onsite and full Gaussian tails. It uses only SB's actual 3/2 envelope and W~R^3, not an assumed two-point exponent.",
+    "Moment interpolation uses the prior paid second moment via TCM3 and SB F_*<=lambda. All p and epsilon constants are fixed; no uniform p→infinity claim.",
+    "An upper bound on the third proper-Q mass cannot upper-bound DCI Y through the cited one-way inequality. Its negative same-component contribution and true conditional exterior remain unaltered."
+  ],
+  "source_binding": {
+    "fixed_B41_commit": "adb560e9319e3dd451c24187cd8e14757efb0d3d",
+    "root_tree": "b2f5bf945fd63ff03847a0c6a312e7f1be9faea8",
+    "research_tree": "9c81c9756c1f7e58553880511ba306d72b0552cb",
+    "peer334_tree": "116a4786616702264f37327606c609940a0ee412",
+    "work_tree": "476ffc145286067ad0c0dbe13bf7243092f58f96",
+    "output_tree": "a1718db547290b64fea4114d57be8bf61c3d05fd",
+    "input_tree": "bc8610d0a578a2f251af66a9da018126ac6a68df",
+    "actual_binding": "Fetched commit and each nonrecursive tree, all untruncated; each listed B41 path/blob checked. Fetching a tree does not count as reading every descendant."
+  },
+  "actual_reading_history": {
+    "bounded_B41_preparation_utc": "2026-10-09 12:23:20 through 12:28:58 UTC",
+    "B41_whole": "Six main/review bodies: 975 LF; report174 and SSHM29 additionally whole-read. Exact original strings retained across compaction and all identities recomputed.",
+    "current_attempt": "HM177, TCM185 and DCI264 reread in full; SB380 and CQT-v2 164 freshly read. Source identities rechecked after compaction at 12:44–12:46. Precise first retrieval times of SB/CQT within the pre-compaction author attempt are not reconstructed from memory.",
+    "read_depth": "Whole source read is distinguished from the particular proof interface used; source authors' primary scopes and their full ancestor checks are not inherited as NI's new reading.",
+    "recent_navigation": "Root supplied new 335 RM47 paths after main QOM proof was already written and whole-read; selected dedup only, not a new premise or proof input.",
+    "whole_repository_source_LF": 1722,
+    "selected_recent_source_LF": 131,
+    "no_ancestor_votes": true
+  },
+  "sources": [
+    {
+      "id": "HM",
+      "repository": "ACACIA0047/ising-model",
+      "commit": "adb560e9319e3dd451c24187cd8e14757efb0d3d",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/higher-root-moment-closure-checkpoint-batch41.md",
+      "bytes": 15759,
+      "LF": 177,
+      "sha256": "13e5753695ca44e924db51ba6c4f2304ed99e872b7cc2597d29ac4c6d0f0c91a",
+      "git_blob": "7478bb5201cf95db2e691d0a498c16d997245724",
+      "CR": 0,
+      "ends_LF": true,
+      "reading_class": "whole",
+      "actual_reading": "Full 177 LF in bounded preparation; full author reread in this analytic attempt.",
+      "use": "Proper-Q normalization, higher-moment boundary and prohibition on replacing Q by the switched five-mark Pi."
+    },
+    {
+      "id": "HMR",
+      "repository": "ACACIA0047/ising-model",
+      "commit": "adb560e9319e3dd451c24187cd8e14757efb0d3d",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-higher-root-moment-closure-checkpoint-batch41.md",
+      "bytes": 12676,
+      "LF": 87,
+      "sha256": "1da41d333a3d0c0389a36523116535c4bcf5079f6d7c86cd78fb06531853ad64",
+      "git_blob": "dba09837c459aa5f712a98980c2530034beec524",
+      "CR": 0,
+      "ends_LF": true,
+      "reading_class": "whole",
+      "actual_reading": "Full 87 LF in bounded preparation, retained exact source; no new review of HM.",
+      "use": "Scope/normalization cross-check, not a premise by its PASS label."
+    },
+    {
+      "id": "TCM",
+      "repository": "ACACIA0047/ising-model",
+      "commit": "adb560e9319e3dd451c24187cd8e14757efb0d3d",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/two-observer-source-capacity-remainder-v2-batch41.md",
+      "bytes": 18748,
+      "LF": 185,
+      "sha256": "b3e81bba6a0d3a69293945804105b5af052de5a371e2111f5f34b4f0d45dfae2",
+      "git_blob": "1abca13ffd03b7cdfe59202efa018445178d7941",
+      "CR": 0,
+      "ends_LF": true,
+      "reading_class": "whole",
+      "actual_reading": "Full 185 LF in preparation and full reread in this analytic attempt.",
+      "use": "TCM1–4 original law and already paid second moment; TCM7–15 same-double-vacuum components, paid terms and positive remainder."
+    },
+    {
+      "id": "TCMR",
+      "repository": "ACACIA0047/ising-model",
+      "commit": "adb560e9319e3dd451c24187cd8e14757efb0d3d",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-two-observer-source-capacity-remainder-batch41.md",
+      "bytes": 16006,
+      "LF": 131,
+      "sha256": "9711b16df11f0e0b2d08360a9f522b06e6f8afb7b914dc93389c4363d455266f",
+      "git_blob": "50b09797aa3d8978958a28a101f6ecdad3764215",
+      "CR": 0,
+      "ends_LF": true,
+      "reading_class": "whole",
+      "actual_reading": "Full 131 LF in bounded preparation; exact retained source.",
+      "use": "Complete existing review checked for use/scope; v2 formatting does not create a new ancestor vote."
+    },
+    {
+      "id": "DCI",
+      "repository": "ACACIA0047/ising-model",
+      "commit": "adb560e9319e3dd451c24187cd8e14757efb0d3d",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/deletion-capacity-increment-payment-batch41.md",
+      "bytes": 20441,
+      "LF": 264,
+      "sha256": "cbd98416e55c4533aa142938c5db1579112cfc8eb6aacc83fa3832952a75b472",
+      "git_blob": "3456477f249a0a038d61cafb5e0b6c9478726577",
+      "CR": 0,
+      "ends_LF": true,
+      "reading_class": "whole",
+      "actual_reading": "Full 264 LF in preparation and full reread in this analytic attempt.",
+      "use": "Same dependent vacuum pair, retained negative terms and one-way inequality from positive Y to third mass moment; not asserted controlled here."
+    },
+    {
+      "id": "DCIR",
+      "repository": "ACACIA0047/ising-model",
+      "commit": "adb560e9319e3dd451c24187cd8e14757efb0d3d",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-deletion-capacity-increment-payment-batch41.md",
+      "bytes": 19557,
+      "LF": 131,
+      "sha256": "55e217699d84d750e3968c1eb21197030fc50ed6aa9ea1fa5f82c6b8b7bc2489",
+      "git_blob": "1debcc08a6ee41b0ce038b3ac79e7e0a8af79e66",
+      "CR": 0,
+      "ends_LF": true,
+      "reading_class": "whole",
+      "actual_reading": "Full 131 LF in bounded preparation; exact retained source.",
+      "use": "Existing full review and scope; no new independent-review vote."
+    },
+    {
+      "id": "SSHM",
+      "repository": "ACACIA0047/ising-model",
+      "commit": "adb560e9319e3dd451c24187cd8e14757efb0d3d",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/source-structure-higher-moment-batch41.md",
+      "bytes": 5691,
+      "LF": 29,
+      "sha256": "6756b54f140e68f2b2d057416b0c8b7d3bbe1acc236e8c688f54e3adcaa8a81b",
+      "git_blob": "8fb772fe4e03aef3a7da7f249ad24e2cd29e1eb4",
+      "CR": 0,
+      "ends_LF": true,
+      "reading_class": "whole",
+      "actual_reading": "Full 29 LF in bounded preparation.",
+      "use": "Author source record for existing HM/TCM/DCI; does not imply that every linked ancestor was newly read."
+    },
+    {
+      "id": "report",
+      "repository": "ACACIA0047/ising-model",
+      "commit": "adb560e9319e3dd451c24187cd8e14757efb0d3d",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/output/batch-41.md",
+      "bytes": 18422,
+      "LF": 174,
+      "sha256": "f179e8d9c4b2f96bfa345206463c9f067518e15de8dd0a7885f2a3e63a2d656e",
+      "git_blob": "53d695536a2ac408d3391ac839884d4e92f08747",
+      "CR": 0,
+      "ends_LF": true,
+      "reading_class": "whole",
+      "actual_reading": "Full 174 LF in bounded preparation.",
+      "use": "Navigation and paid/open comparison only; not a substitute for the six full mathematical objects."
+    },
+    {
+      "id": "SB",
+      "repository": "ACACIA0047/ising-model",
+      "binding": "Direct immutable blob actually fetched; no new canonical path-at-commit binding claimed for this object.",
+      "logical_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-scale-binder-cubic.md",
+      "bytes": 24761,
+      "LF": 380,
+      "sha256": "e23bb590476602c9f656b9aeaf8c5a309a06536a4839b2d01203e6120028b826",
+      "git_blob": "b8d267416c47a9aa9f248b79839e96772333d1fd",
+      "CR": 0,
+      "ends_LF": true,
+      "reading_class": "whole with selected mathematical use",
+      "actual_reading": "Fresh whole 380 LF displayed/read; Section 2, especially SB5–12, reconstructed. That section 1–180 excerpt was independently redisplayed after compaction; later cubic/mask sections not proof inputs here.",
+      "use": "Exact existing SQ radii, full-space 3/2 envelope SB10, Gaussian lambda calibration SB9/SB12. No arbitrary collapse sequence substituted."
+    },
+    {
+      "id": "CQT-v2",
+      "repository": "ACACIA0047/ising-model",
+      "binding": "Direct immutable blob actually fetched; no new canonical path-at-commit binding claimed for this object.",
+      "logical_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/complete-proper-q-critical-records-and-terminal-transport.md",
+      "bytes": 18706,
+      "LF": 164,
+      "sha256": "feb4cbc5ee510e551b0721f98042ba9feb66e14268ad811cc5cb97239f3ee5ec",
+      "git_blob": "d43842809ada02736780ca11bd7bfb99a2581187",
+      "CR": 0,
+      "ends_LF": true,
+      "reading_class": "whole with selected mathematical use",
+      "actual_reading": "Fresh whole 164 LF read in this attempt; Sections 1–3 also redisplayed after compaction. Historical NI complete v1→v2 independent review retained, not repeated as an ancestor vote.",
+      "use": "Actual P^(A,0) complete rooted-record convergence and fixed nonnegative ell1 four-mark mixture passage. No terminal fresh-spin estimate used. FE/ID/KS references inside CQT not newly read in this attempt."
+    },
+    {
+      "id": "RM47-postdraft",
+      "repository": "ACACIA0047/ising-model",
+      "commit": "0c7f9cd6f8fe60090d97f31fb9605d104a560dd3",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/root-mass-relative-propagation.md",
+      "bytes": 28000,
+      "LF": 404,
+      "sha256": "3a8e978d8b30230420e7df557880e588be49189640b1b1e2c7ab9f05279523fb",
+      "git_blob": "2eee0da9310d5cfbf6e2e97ec4a24cca905ec3ae",
+      "CR": 0,
+      "ends_LF": true,
+      "reading_class": "selected only; postdraft dedup; not a proof premise",
+      "actual_reading": "Selected numbered LF1–96 freshly displayed without truncation; earlier combined display exceeded output limit, so no full 404 LF claim.",
+      "use": "Original rooted source-plus-vacuum Q_k and field-dependent nonisolated covariance A_k, with current average inside a score square; not the four-mark Q mass moment in QOM. Root's navigation did not supply a QOM proof step."
+    },
+    {
+      "id": "RM47-review-postdraft",
+      "repository": "ACACIA0047/ising-model",
+      "commit": "0c7f9cd6f8fe60090d97f31fb9605d104a560dd3",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-root-mass-relative-propagation.md",
+      "bytes": 19715,
+      "LF": 176,
+      "sha256": "3259e70db948109a38a733aacab3bab757c902d7f0ffb05990990cd2f52f65cc",
+      "git_blob": "9bd91b20fa7488c831049aca378f0545c8e669c4",
+      "CR": 0,
+      "ends_LF": true,
+      "reading_class": "selected only; postdraft dedup; not a proof premise",
+      "actual_reading": "Selected numbered LF1–35 freshly displayed without truncation; earlier combined display was truncated, so no full 176 LF claim.",
+      "use": "Original rooted source-plus-vacuum Q_k and field-dependent nonisolated covariance A_k, with current average inside a score square; not the four-mark Q mass moment in QOM. Root's navigation did not supply a QOM proof step."
+    }
+  ],
+  "prior_primary_intake_not_a_new_QOM_theorem_input": [
+    {
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "scope": "Earlier bounded actual read of complete Appendix A.1–A.2 renderer1404–1486, including proposed k>2 extension boundary. Not whole paper. QOM does not assume that proposed extension."
+    },
+    {
+      "url": "https://arxiv.org/html/2510.23423v1",
+      "scope": "Earlier bounded actual full Section6 renderer1774–1933 plus selected model/Theorem1.13 and FK statement; imported backbone and all ancestors not reread. High-dimensional root law is not substituted for original 3D Q."
+    },
+    {
+      "url": "https://arxiv.org/html/2510.23423v2",
+      "scope": "Earlier selected model/Theorem1.13–1.14 renderer310–363 and Section6 search segments only, not full paper or complete new proof."
+    },
+    {
+      "url": "https://arxiv.org/html/2509.02850v1",
+      "scope": "Earlier complete Section5 renderer274–337 only: backbone partition compatibility; not a complete-component multivisit bound."
+    },
+    {
+      "url": "https://arxiv.org/html/2607.07616v1",
+      "scope": "Earlier abstract and HTML40–74 model/theorem statement only; not full proof. One-endedness is not a quantitative proper-Q moment payment."
+    }
+  ],
+  "dedup": {
+    "search_queries": [
+      "proper-Q overlap cluster coloring higher moments",
+      "root mass overlap squared covariance trace"
+    ],
+    "scope": "Two bounded repository semantic searches returned no matches. This is not proof of absence or priority. Existing replica coloring, switching and Wick mechanisms are credited as standard.",
+    "recent_RM47": "Selected read fixes a different rooted pair-plus-vacuum field-dependent response and is not mistaken for four-mark root-mass moments."
+  },
+  "instruction_and_execution": {
+    "AGENTS": {
+      "commit": "adb560e9319e3dd451c24187cd8e14757efb0d3d",
+      "path": "AGENTS.md",
+      "bytes": 997,
+      "LF": 30,
+      "sha256": "afe333ebbc3f829b825e8687cf14fe4281a03f577c9cb0444e46990ce3ec6a92",
+      "git_blob": "a25aef365903faa0f4faed1f8b6255385620b25d",
+      "scope": "Whole actual read; AGENTS2 not read."
+    },
+    "mathematical_programs": false,
+    "received_helpers_executed": false,
+    "filesystem_or_shell": false,
+    "numerical_testing": false,
+    "allowed_mutation": "Exactly these two new own-unit orphan Git blobs; no path/tree/commit/ref or Forum mutation.",
+    "identity_method": "Own prior NI JavaScript implementation over exact UTF-8 strings: byte length, LF/CR, SHA256, Git SHA1 of blob header plus bytes. Recalibrated against actually returned source blob identities. No source-supplied helper executed.",
+    "own_helper_identity": {
+      "bytes": 2917,
+      "LF": 7,
+      "sha256": "8f3899a0965be6efa63c0bd0fde9d8c0d11ceb15e948ef2b9247a69f791dafd5",
+      "git_blob": "d7bc549c459be8ddf25f235281003d3f99cbd8fc"
+    },
+    "no_artificial_independent_review": true
+  },
+  "freeze_protocol": {
+    "prepared_utc": "2026-10-09 12:48:26 UTC",
+    "pair_policy": "Store both complete final UTF-8 strings in functions memory before create; create main and this metadata separately; verify returned sha against own computed Git blob; actually fetch both complete strings; verify exact equality and all four identities; display/read complete pair.",
+    "self_hash": "This metadata does not embed its own Git blob or future readback timestamp. Its actual identity and completed readback timestamp will be delivered in the handoff after success.",
+    "old_objects": "No old author, peer or review object is edited. Fresh default-main updates are not silently added as premises.",
+    "original_problem": "OPEN"
+  }
+}

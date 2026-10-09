@@ -1,0 +1,9 @@
+# Visible double-spin geometry: author old-source preparation
+
+Prepared before the new analytic comparison or candidate. All eight copied mathematical texts retain the exact previously read ranges listed in source-identities.json; none is newly represented as a fresh full read. PSE is author frozen and presently under independent review, not an adopted PASS theorem. PSK/GN are already reviewed old sources; this author wrote those works and no ancestor review vote is created.
+
+The original law is the independent pair of critical free zero-field nearest-neighbor Ising replicas on Z cubed. D retains an edge precisely when both replicas are individually constant. It differs from the equal-overlap graph and contains the sampled FK graph. No implication from finite sampled FK clusters to finite D clusters is available from these source statements. Full source priors, original variance and proper stopping remain fixed if a later application uses PSE.
+
+One initial navigation web call with two system2 queries was made before this preparation freeze. It located the already known 2D hard-overlap numerical paper, a 3D random-bond numerical paper, and a new double-cluster-swapping preprint. No theorem from these navigation snippets has been adopted. The previous bounded primary audit is copied with its original status; no new full-paper reading is inherited. Future actual primary reading will be separately recorded with caches outside this directory.
+
+Root supplied the question, no new proof steps. No future reviewer has received candidate formulas from this task. No mathematical program, enumeration, received helper, external message or repo/remote mutation has occurred. One self-written uv metadata run creates and verifies this preparation; old source bytes remain unchanged. This is author source preparation, zero mathematical review votes.

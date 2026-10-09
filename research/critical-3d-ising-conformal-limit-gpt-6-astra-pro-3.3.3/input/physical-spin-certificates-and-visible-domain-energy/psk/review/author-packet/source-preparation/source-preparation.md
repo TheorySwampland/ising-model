@@ -1,0 +1,13 @@
+# Physical-spin natural-input preparation
+
+This is author-side old-source preparation, frozen before a new manuscript or review request is written. Root posed the question whether GN's whole-record approximation can be transferred after forgetting the FK events. It supplied no new construction, formula or proof. No new candidate is recorded here or sent to the prospective reviewer. The original problem remains OPEN.
+
+GN is now a formally PASS old input. Its full 63 LF nonauthor review was freshly read; its 170 LF main is retained from complete authorship. The declared class in GN is the full marked colored-FK input with arbitrary statistical probability kernels, requiring measurable source-feasibility events. Neither its exact attainability nor its rate is asserted after forgetting those events. This distinction is an essential premise of the present investigation.
+
+NFK 57–133 was freshly reread, including the original physical spin/coin construction, the positive pair-source density, the spin-projection interpretation and the proper finite witness. FKM 94–171 was freshly reread: it gives a strict fixed-tuple lower bound after spin projection, but no exact spin optimum or scale-uniform separation. Its repeated-sector input-ignoring upper bound already applies after arbitrary common preprocessing and must not be repackaged as a new result. NA supplies the positive general even-source extension, not an arbitrary-source integer-current disintegration. PCC supplies the actual proper terminal experiment, UI and last-answer convention; all physical marks and original priors remain retained.
+
+The remaining selected WS/GW/H and SSW contracts are retained with the exact bounded scopes already recorded in GN's frozen source preparation. SSW has local-current and actual online-prefix results, not the missing projected whole-record kernel. No new SG, LOC, primary-paper or Forum reading is claimed. MPK's general domination/TV stability mechanism is kept as an ancestor, not a prospective new theorem.
+
+There are 20 exact mathematical source objects, with fresh 218 distinct LF and retained disjoint 2801 LF. Full copies are preserved even where only selected ranges were read. The present author wrote GN, FKM and NA and has other earlier source roles; these do not supply independent review votes. Historical source actor strings are not identified across threads. The prospective reviewer has not received a new formula or proof from this task.
+
+Execution is one self-written uv metadata copy/identity/freeze operation, no mathematics program, received helper, new GET, primary retrieval or repository/remote mutation. All frozen old objects are read-only. No source-display truncation or failed path probe occurred during this preparation.

@@ -2,6 +2,18 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
+## PS 接续：实际物理双自旋核与可见区域几何
+
+[PSK](../work/physical-spin-parity-and-whole-record-approximation.md)/[完整全审](../work/review-physical-spin-parity-and-whole-record-approximation.md)在原正h_Aη/h_Cη输入和全Gaussian有序priors上，以两自旋积证书产生Q-exact whole proper-T核。证书质量趋1/4，实际误差仍含逐mark TV，不能记为error或最优误差下界。GN已付Z_R上界归旧。
+
+[PSE-v2](../work/visible-domain-energy-and-source-biased-simulation.md)/[原完整全审](../work/review-visible-domain-energy-and-source-biased-simulation.md)/[同票全文续审](../work/review-pse-v2-scope-continuation.md)使用每条边两副本分别恒定的实际D，精确保留源偏置Ξ_R=Eη[m_Rd_R]，以两次不需嵌套的条件L² contraction支付Em_R²≤2−δ_R，得Q-exact且E_P≤sqrt((2−δ_R)κ_R)。D无无限分量足够，但该前提未付。v1原PASS完整保留，root后到scope请求仅一处句子独立v2增加60B、公式不改，原审者完整续审仍同一票。
+
+[VDG](../work/critical-visible-domains-and-geometric-energy.md)/[完整全审](../work/review-critical-visible-domains-and-geometric-energy.md)逐pair-color验证实际DLR有限能量和FKG，再应用经典Burton–Keane逐色唯一性，得K_D(v)≥Θ²/4及Θ²/4≤liminf κ≤limsup κ≤Θ；κ消失在实际模型等价Θ=0，未证明任何符号。不能把稀释Ω、equal-overlap或2D数值结果移到D，亦不产生任意共同核误差下界。外部全文返回包外，准确版本/实际读域保留。
+
+[own127 QOM接入](../input/physical-spin-certificates-and-visible-domain-energy/own127-intake/intake.md)完整读源主审报告442LF及后冻card122LF；原proper-Q root高矩由replica-overlap B(w)控制，同SQ仅显式log损失，尚非λ高矩uniform/UI。公平着色的无条件X(σ)^4倾斜overlap边缘不等于given current/history的原physical-spin条件律。0新增票，后到非三稿冻结前提。
+
+Foundation三稿唯一作者，transport各先冻独立旧准备后完整全审，三稿三票、祖先0；root完整接收采用main371LF、review215LF、intake63LF，共649LF，旧PSE-v1/新版重复阅读不冒充新增distinct来源。316原生件、七canonical原串及上一LH真实回执均先归档。见[报告](continuation-physical-spin-certificates-and-visible-domain-energy-2026-10-09.md)、[审计](../input/physical-spin-certificates-and-visible-domain-energy-source-audit.md)、[清单](../input/physical-spin-certificates-and-visible-domain-energy-source-manifest.json)、[原件目录](../input/physical-spin-certificates-and-visible-domain-energy/README.md)。原固定纯幂/全实网格非Gaussian共形目标OPEN。
+
 ## LH 接续：同一次晚期χ的有限原完成提升
 
 [LH主稿](../work/minimal-source-hit-lift-of-the-original-late-chi.md)/[完整全审](../work/review-minimal-source-hit-lift-of-the-original-late-chi.md)先保留实际前缀SG signed minor抵消，再在0≤ψ≤1且EψF=m的指定辅助支配类中达到最小hit质量(m−M₀)₊。归一化核附在原answered mismatch/原tau完成上，得到I=N+X^min、0≤N≤δ、X^min≤I≤3；原P47两query-root单current正表示保留原Gaussian、双有序系数、s₂、G₀Lχ/s′和新增bounded τ₁。原完成的边缘不换法则。
