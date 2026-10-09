@@ -1,0 +1,14 @@
+# Complete nonauthor review request: SD
+
+Review the exact frozen main spatial-deweighting-of-native-core-information.md in full, including all unnumbered scope and limit statements. Author is /root/new_unit_intake; root provided the topic and received formulas after derivation, without contributing a proof step. The intended reviewer /root/transport_review has received only a topic announcement and prior-source identities before freeze, and has not contributed to SD. Disclose any actual prior contact and ancestral roles. This packet does not ask for another vote on CO, DG, GW, CT, WS or their ancestors.
+
+1. Check the original P/Q priors, c_R and alpha_R=W_R^2/V_R, the unchanged nominal NS policy, certified-root restriction, actual second residual source and erasure killing. Check that only the initial auxiliary marks/FK independence is used in SD7, before target-dependent survival.
+2. Reconstruct SD7–9 for general deterministic f, retaining (W_R/V_R)sum fF_R, B_xy, the proper prequery likelihood cap, both source powers and the actual time-labelled cost measure. No removed tilt may be smuggled into Q_R.
+3. Read the actual applicable GW4b–c and CT2–4, including their all-real critical qualification. Verify the mixed Gaussian square completion SD11, shift center and width, normalization and explicit C_ball. No sliding estimate for a deleted domain is asserted.
+4. Verify ball indicators, all real R>=R0,L>=1, and L^(4/3) in SD13. Compare honestly with exp(L^2/3) from the old Gaussian weight; the larger Gaussian must remain only a test, never a new source/mark law.
+5. Verify SD14 is a cost restriction in the original law, with its exact (1+A)exp(2A/3), prequery core mask and last allowed overshoot. It is not a conditional-law average or a payment of the complementary high-core sector.
+6. Check every shell of SD15–17, the integral-test constant 5+4/(epsilon log2), spatial power two, arbitrary fixed epsilon>0, and the absence of an asserted endpoint necessity or epsilon=0 uniform bound.
+7. Check l_R=0, f=0, infinite tests/horizons, finite-prefix/free-state/full-source order, target-separating stop, every relevant overshoot, and uniformity. Mere vanishing loss with no rate must not be called an unweighted full-history or conformal-limit solution.
+8. Verify exact adopted source identities and scope, DG final review status, all provenance/role statements, and mathematical-program count zero. Metadata checks are not mathematical tests. No new primary-paper/full-repository priority claim is intended.
+
+Please write only a new independent review directory. Do not edit these frozen objects or execute received metadata helpers. A mathematical correction, if found, should be reported as a mandatory change and handled in a separate author version. No numerical scan, enumeration or symbolic checker is needed.

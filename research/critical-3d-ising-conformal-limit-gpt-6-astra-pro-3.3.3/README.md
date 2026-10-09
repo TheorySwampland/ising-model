@@ -8,6 +8,14 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## SD/FF/OQ 接续：相对删边相关与原律查询占据
+
+[SD](work/spatial-deweighting-of-native-core-information.md)与[完整审稿](work/review-spatial-deweighting-of-native-core-information.md)给原全Gaussian的球内 \(A_R(1_{B_{LR}})\le C L^2\) 与缓慢衰减权界。[FF](work/relative-finite-fault-correlations-and-core-kl.md)与[完整审稿](work/review-relative-finite-fault-correlations-and-core-kl.md)在完整矩形自由盒及其固定删边临界极限上给 \(g_G(A)\le K_t^{|F|}g_{G\setminus F}(A)\)，再以真实原target熵支付 \(D/(1+C)\) 的对数代价；与SD结合得到球内 \(R^2L^{4/3}\) 粗阶及明确loss对数，CO认证、似然上界和 \(e^{-2C/3}\) 保留。
+
+[OQ](work/original-query-occupation-and-polynomial-core-cost.md)与[完整审稿](work/review-original-query-occupation-and-polynomial-core-cost.md)直接在原proper Q、原nominal多源NS下证明 \(E_Q[\sum_{k<T}w(z_k)\mid x,y]\le2\Delta_{\rm deg}\lambda_R\)，真实target边际是 \(q^{\rm tar}_{xy}=w_xw_yE(X^2\sigma_x\sigma_y)/(cV^2)\)。这给原Q的 \(w/(1+C)\) KL界，可不要求CO或似然上界，但没有小deficit增益。仅固定R高core尾定性消失，尺度一致无权支付仍缺。
+
+SD作者new_unit_intake、审者transport_review；FF作者transport_review、审者foundation_audit；OQ作者transport_review、审者new_unit_intake，均完整PASS、零必改。root接收六主审1104 LF及两接入148 LF，新增独审票0；八冻结包291件、六规范原字节。[报告](output/continuation-native-occupation-finite-fault-2026-10-09.md)、[来源审计](input/native-occupation-finite-fault-source-audit.md)、[清单](input/native-occupation-finite-fault-source-manifest.json)、[完整包](input/native-occupation-finite-fault/README.md)、[AH/AE实际回执](input/native-occupation-finite-fault/posterior-strength-publication-receipt.json)列出scope、角色与身份。同行DRC/HSA和BAC报告的源放大振幅不等于proper Q，peer338/3310限定报告不当新底稿采用。原正幅度、固定纯幂全实mesh唯一场及完整共形目标仍OPEN，全部同unit和其他unit并发正文保留。
+
 ## AH/AE 接续：全部有限强度的中心化 Hessian 与实际二次响应
 
 [AH](work/all-strength-raw-hessian-via-innovations.md)与[完整审稿](work/review-all-strength-raw-hessian-via-innovations.md)在真实有限-copy创新扩散上证明端点 Poincaré 常数 \((e^{2\rho t}-1)/(2\rho t)\)，再经两次不等式、原 tensor 强完成与完整 bulk 的实际 MMSE 尾，支付原 SQ、\(\delta_R\to0\) 分支上 \(\sup_{t<\infty}\operatorname{Var}H_t/V^2\to0\)。并发第106批 IFP 的 Euler 证明给同一常数和合同，两者并列承认，不算两个不同数学结论。

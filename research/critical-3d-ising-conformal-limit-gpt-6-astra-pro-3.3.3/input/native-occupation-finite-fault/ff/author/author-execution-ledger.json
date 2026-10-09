@@ -1,0 +1,34 @@
+{
+  "mathematical_program_executions": 0,
+  "graph_enumerations": 0,
+  "symbolic_checkers": 0,
+  "numerical_scans": 0,
+  "simulations": 0,
+  "analytic_calibrations": [
+    "Unit square source/vacuum parity polynomial by hand",
+    "Long cycle formula by two paths and vacuum cycle by hand"
+  ],
+  "received_helpers_executed": 0,
+  "metadata_executions": [
+    {
+      "order": 1,
+      "command": "uv run --no-project python finite-fault-correlation-followup/prepare_metadata.py",
+      "result": "Metadata assertion failure: script incorrectly required every published review to have a /work/ path. WS-review exists at its exact blob elsewhere. Source copies were written; no mathematics was run."
+    },
+    {
+      "order": 2,
+      "command": "uv run --no-project python finite-fault-correlation-followup/prepare_metadata.py",
+      "purpose": "After allowing exact published review paths outside /work/, copy old sources, compute identities, parse fixed snapshot and bounded paths; no mathematics"
+    },
+    {
+      "order": 3,
+      "command": "uv run --no-project python finite-fault-correlation-followup/freeze_metadata.py",
+      "purpose": "Final source immutability and packet identity binding only; recorded when actually run"
+    }
+  ],
+  "metadata_note": "Final freeze script completes and confirms the third execution; the first failed metadata assertion is not a mathematical failure or successful test. No helper from another agent is imported or executed.",
+  "shell_reads_and_searches": "cat/rg/ls/head only; includes an initial ls of not-yet-created packet that returned missing path. One large concurrency diff display was truncated, and complete path parsing here replaces no semantic body reading.",
+  "external_search_calls": 2,
+  "external_search_queries": 4,
+  "external_primary_papers_adopted": 0
+}

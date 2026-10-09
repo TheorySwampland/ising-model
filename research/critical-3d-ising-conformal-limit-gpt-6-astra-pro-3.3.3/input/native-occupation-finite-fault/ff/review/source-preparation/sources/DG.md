@@ -1,0 +1,201 @@
+# Linear finite-deletion geometry and a polynomial core KL discount
+
+Ising 3.3.3; author /root/foundation_audit; 2026-10-09 UTC. New author manuscript requiring complete separate nonauthor review. Root supplied this continuation's research direction, not its plaquette-restriction proof. The earlier joint UG proof is credited at its actual author-freeze status; no earlier freeze or repository object is changed.
+
+A finite set F of deleted edges of the full nearest-neighbor lattice satisfies an additive linear distance bound for every still-connected pair, including pairs in finite components. The proof uses a finite-dimensional parity calculation and does not construct independent local detours that might be blocked. Applied to the restored target core, it replaces UG's cubic distance/count coefficient by a linear one. In particular the additional exponential discount in that manuscript can be replaced by a reciprocal linear compensator. The original Gaussian law and the remaining core exponential discount are retained; the original unweighted KL and the research target remain open.
+
+## 1. An additive distance theorem for every surviving component
+
+Let d>=2, let F be any finite edge subset of the full graph Z^d, and suppose x,y are connected in H=Z^d\F. Then
+\[
+\boxed{\qquad d_H(x,y)\le |x-y|_1+2|F|.\qquad}
+\tag{DG1}
+\]
+Neither the position of F nor the size of the component containing x,y is restricted. The statement is deterministic and does not assume random deletion, an infinite surviving component or an intact original plaquette. When x=y the empty path suffices; below take x distinct from y.
+
+Regard finite edge sets as vectors over the field with two elements, with addition given by symmetric difference. The boundary of an edge vector is the set of its odd-degree vertices. A unit plaquette is a four-edge coordinate square; its boundary as an edge vector has zero vertex boundary.
+
+Every finite closed-walk edge vector in Z^d is a finite sum of unit plaquette vectors. Here is an elementary verification. Record the walk as a finite word of signed coordinate steps. Commute two consecutive steps in different coordinate directions by taking the other two sides of their coordinate square. The old and new walk vectors differ by that square's four edges. Repeat until steps are grouped by coordinate direction. Since the walk is closed, each group has equally many positive and negative steps; adjacent opposite steps can be cancelled until the group is empty. Such backtracking has zero edge vector over the field with two elements. Only finitely many commutations and cancellations are needed, which proves the assertion without an infinite homology statement.
+
+Choose a Manhattan path P0 from x to y, of length D=|x-y|_1, and any finite surviving path Q in H. Their concatenation, reversing Q, is a closed walk, so
+\[
+\mathbf1_{P_0}+\mathbf1_Q=\sum_{j=1}^M \mathbf1_{C_j}
+\quad\text{over }\mathbb F_2,
+\tag{DG2}
+\]
+for finitely many unit plaquettes C_j. Restrict these vectors to the coordinates indexed by F. As Q avoids F, the restriction of the left side is the vector of P0 intersect F. Choose a linearly independent subfamily spanning the restrictions in DG2, and express this last vector in that basis. Keep the k basis plaquettes with nonzero coefficients. Their restrictions are independent and k<=|F|. With these selected plaquettes C_1,...,C_k, the finite edge vector
+\[
+S=P_0\mathbin\triangle C_1\mathbin\triangle\cdots\mathbin\triangle C_k
+\tag{DG3}
+\]
+avoids F and has vertex boundary {x,y}. In a finite graph every connected component has an even number of odd-degree vertices. Hence x and y belong to the same component of S, and S contains an x-to-y path of length at most |S|. This conclusion does not require the selected plaquettes to be open individually.
+
+The following count improves the naive four-edges-per-plaquette bound. Let f0=|P0 intersect F|, let q be the number of distinct F edges appearing in at least one selected plaquette, and let I be their total incidence count, with multiplicity over the k selected plaquettes. Independence of their restricted vectors implies q>=k. Each F edge in P0 has odd incidence, at least one; each other used F edge has even incidence, at least two, because DG3 is zero on F. Thus
+\[
+I\ge f_0+2(q-f_0)=2q-f_0\ge2k-f_0.
+\tag{DG4}
+\]
+Counting only non-F edges in DG3 and using the support triangle inequality gives
+\[
+|S|\le(D-f_0)+4k-I\le D+2k\le D+2|F|.
+\tag{DG5}
+\]
+If f0=0 one may instead take k=0 from the outset. These arguments prove DG1. The initial Q may be arbitrarily long; only its existence enters the finite span argument. The final path-length bound contains none of its length.
+
+The same proof works in a finite rectangular box with free edges, because the signed-step commutations for a closed walk can be performed within its coordinate bounding box: a swapped intermediate vertex uses coordinates of the old two endpoints. Thus the finite cycle space in a box is also generated by its unit plaquettes, and the box's original Manhattan path remains in that box. No claim for an arbitrary finite cubic subgraph with holes is made.
+
+## 2. Sharpness boundaries and what they do not imply
+
+The coefficient 2 in a uniform statement of the form D+C|F| cannot be decreased. For one deleted edge and its two endpoints, D=1, while the shortest surviving path has length 3: it exists along any adjacent plaquette and no shorter path exists in the simple bipartite lattice. Thus C>=2 is necessary. This is a one-fault sharpness statement, not an assertion of equality for every m.
+
+Linear growth in the number of deletions is also necessary with fixed endpoint distance, even while the entire surviving graph is connected. In Z^3 fix an integer L>=1 and let
+\[
+S_L=\{(i,0,0):0\le i\le L\},\quad
+x=(0,0,0),\quad y=(0,1,0),\quad g=(L+1,0,0).
+\]
+Delete every edge from S_L to its complement except the single gate from (L,0,0) to g; keep all internal path edges. The number of deleted edges is
+\[
+m_L=6(L+1)-2L-1=4L+5.
+\tag{DG6}
+\]
+The complement of the finite straight segment is connected in Z^3: points on its coordinate line outside the segment move first to a parallel line, and all other points can be joined using a transverse plane outside that line. The remaining segment attaches through its gate, so the whole graph remains connected. Every path from x to y must traverse the entire segment and its gate, costing L+1 steps, and then go from g to y, costing at least L+2 by coordinate distance. The latter length is attained through the line with second coordinate one. Therefore
+\[
+d_{H_L}(x,y)=2L+3,\qquad |x-y|_1=1.
+\tag{DG7}
+\]
+Consequently a bound D+o(|F|) uniformly over this class is impossible. For homogeneous finite Ising coupling, one-gate factorization also gives
+\[
+G_{H_L}(x,y)=t^{L+1}G_{H_L\setminus S_L}(g,y)\le t^{L+1}.
+\tag{DG8}
+\]
+Thus target covariance cannot be bounded below using only the original endpoint distance uniformly over arbitrary finite deletions. All the edges in this construction can be removed in nonbridge order, since every partially deleted graph contains the final connected graph. No assertion is made that the specified deletion order is generated with a quantitatively useful probability by the original NS policy. DG6–8 are deterministic geometry/covariance calibrations, not an averaged critical-model counterexample and not a proof that a particular KL upper bound is sharp.
+
+## 3. The original restored core and its finite-deletion count
+
+Recall precisely the applicable CP construction. Begin with the full cubic graph and B0=G. The actual marked two-color NS history is unchanged. A consistent target core B_k contains x,y in one connected graph, with actual one-vertex attachments outside it. Exterior queries leave B fixed. Internal queries delete their edge, retain the target component, and may then erase finitely many genuine one-vertex attachments not containing a target away from their gate. The rule is a measurable function of the reached prefix, common under the two original laws. T is nominal completion or the prefix before target separation; its separating answer is not observed.
+
+Let F_k consist exactly of the internal nonbridge edges previously queried, and N_k=|F_k|. The joint root/foundation UG author manuscript supplied the restored graph K_k=G\F_k. Its author freeze was still under independent review when this new derivation began; no UG PASS is presumed. For completeness the needed restoration fact is proved here, with its joint ancestry retained.
+
+K_k is the current B_k plus pieces attached at at most one core vertex. Initially this is equality. An exterior query changes neither K nor B. An internal nonbridge is deleted from both; old one-gate pieces cannot connect two core vertices, so B-e remains connected and the extension persists. At an allowed internal bridge, both targets stay on one side. K retains that bridge; the discarded side and bridge form a one-gate attachment to the retained target side. Every optional one-vertex erasure then composes with the old extensions. Old pieces can join a newly erased piece only at their old gates and cannot create a second connection to the retained core. This is an induction on virtual graphs, not a claim that harmless deletions commute. It keeps every actual source update, exterior kernel and post-answer erasure factor.
+
+Summing a finite zero-field free one-gate piece gives a constant independent of its gate spin. Hence all finite spin insertion correlations on the retained core agree with those on K. For infinite pieces restrict both graphs to the same finite boxes; the restricted pieces still have at most one gate, so the identity passes through free exhaustion. In particular, immediately after a current internal nonbridge e is removed,
+\[
+G_{B_k-e}(x,y)=G_{G\setminus(F_k\cup\{e\})}(x,y).
+\tag{DG9}
+\]
+No sourced-current law on the actual graph is replaced by one on this virtual graph. In DG9 there are N_k+1 deleted edges, including e. Applying DG1 and GKS along the resulting finite path proves the sharper target bound
+\[
+\boxed{\quad
+\log\frac1{G_{B_k-e}(x,y)}
+\le b_t[|x-y|_1+2(N_k+1)],\qquad b_t=\log(1/t).
+\quad}\tag{DG10}
+\]
+The same restoration applies to any consistent CP erasure rule. CO's additional certified-gate restriction will only enter the occupation consequence below.
+
+Write C_k=C_k^B for CP's core compensator. Its reviewed cubic finite-energy bound is
+\[
+C_k=\sum_{\substack{j<k\wedge T\\e_j\text{ internal nonbridge}}}
+\log\frac{1+t}{1+t\gamma_j}\ge\kappa_*N_k,\qquad
+\kappa_*:=\log\frac{1+t}{1+t\tanh(5J)}>0.
+\tag{DG11}
+\]
+Indeed after deleting a queried nearest-neighbor edge, one endpoint has at most five remaining neighbors. Conditioning its spin on the others bounds the absolute conditional mean, and hence its remaining endpoint correlation gamma, by tanh(5J). This is an upper bound on gamma, not a uniform positive lower bound in a deleted domain.
+
+## 4. Reciprocal linear compensation for the genuine KL
+
+All quantities here have their original source normalization. At fixed nonzero summable w>=0 put W=sum w, X=sum w sigma, V=EX^2, F_z=E(X sigma_z), delta=-kappa4(X)/(2V^2), c=3-2delta, and pi_xy=w_xw_yG0(x,y)/V. The ordinary law P draws generating (a,b) and indexing (x,y) independently from pi, uses source (a triangle b,empty), and runs the nominal NS policy. The normalized Q has four-mark density w_aw_bw_xw_y g_G(a triangle b triangle x triangle y)/(cV^2), shifted first source and vacuum second source, under that same nominal policy. Repeated marks are retained. P32's proper finite measure is N1=cQ, not Q itself.
+
+For CP's projected first source A_k let s_k=g_(B_k)(A_k)>0, s'_k=g_(B_k)(A_k triangle xy)>0 and r_k=s'_k/s_k. The actual proper prefix likelihood and Q-reference potential are
+\[
+Z_k=\frac{r_k}{cG_0(x,y)},\qquad
+L'_k=\frac{cG_0(x,y)e^{-C_k}}{s'_k},\qquad
+Z_kL'_k=e^{-C_k}/s_k.
+\tag{DG12}
+\]
+At a current internal nonbridge let p,q be the actual first odd probabilities, v=|q-p|, and D_k=D(Ber(q)||Ber(p)). The second conditional kernel is common. CK5, from the two reverse-GKS bounds on the actual post-answer sources and the Bernoulli Jeffreys identity, states D_k<=2log(1/G_(B-e)(xy))v. Exterior queries and allowed bridges have zero cost. Coincident targets give zero cost as well.
+
+Let h_t=2 max(1,kappa_*^(-1)) and B_xy=|x-y|_1+h_t. DG10–11 now imply
+\[
+\boxed{\quad
+\widetilde D_k:=\frac{D_k}{1+C_k}
+\le2b_t B_{xy}v_k\le2b_tB_{xy}.
+\quad}\tag{DG13}
+\]
+The elementary inequality is (N+1)/(1+C)<=max(1,kappa_*^(-1)). C is the pre-query compensator; the current edge has been paid by N+1. Unlike the coarse UG bound, DG13 introduces no additional positive-epsilon exponential. It still retains a nonconstant compensator weight, and cannot be converted to a bound for D_k by discarding that weight.
+
+Define the same actual ordinary loss submeasure as CK:
+\[
+\nu(x,y)=\frac{w_xw_y}{V}E_\mu\sum_{k<\tau}\Delta_{xy,k},\quad
+\Delta_{xy,k}=G_{H_k}(x,y)-G_{H_k-e_k}(x,y),\quad
+0\le\nu\le\pi,\quad \nu(1)=l\le\delta,
+\qquad J_\nu=\int B\,d\nu,\quad J_\pi=\int B\,d\pi.
+\tag{DG14}
+\]
+Mu and tau are the unchanged full ordinary generating experiment and record. Pairwise telescoping proves nu<=pi, and the adopted original variance-loss theorem gives l<=delta. CP13/SFN's exact local inequality is s_k^2r_kv_k<=Delta_xy,k. Multiplication by DG13 and the prefix density r/(cG0), with the original pi target factor, therefore gives
+\[
+\boxed{\quad
+E_Q\sum_{k<T,\,\mathrm{internal\ nb}}
+\frac{s_k^2}{1+C_k}D_k
+\le\frac{2b_t}{c}J_\nu.
+\quad}\tag{DG15}
+\]
+As in CK, the target-dependent core/mask stays inside the original sum before its nonnegative majorization by the full ordinary target loss. There is no covariance guard, likelihood cap or expected query-count assumption in DG15.
+
+Now additionally use CO's certified-root erasure rule with B0=G, and restrict to any legitimate original observation sigma<=T whose counted pre-query prefixes have Z_k<M. CO's pathwise FK occupation, multiplied by the initial target B_xy, gives E_Q sum I_k L'_k w(z_k) B_xy <=2 Delta W J_pi, with Delta=6. Its exact initial reference mass is W^2/V; root law (w/W)^2, target law pi and original physical FK are independent only before that target-dependent rule and killing are run. The actual exterior kernels and common theta killing remain in CO's statement. Combining this with DG12–13 yields
+\[
+E_Q\sum_{k<\sigma,\,\mathrm{internal\ nb}}
+\frac{w(z_k)e^{-C_k}}{s_k}\widetilde D_k
+\le4\Delta M b_tWJ_\pi.
+\]
+Holder on the genuine time-labelled measure Dtilde_k dQ, with exponents 3 and 3/2, gives
+\[
+\boxed{\quad
+E_Q\sum_{k<\sigma,\,\mathrm{internal\ nb}}
+\frac{w(z_k)^{2/3}e^{-2C_k/3}}{1+C_k}D_k
+\le2b_t(J_\nu/c)^{1/3}(2\Delta MWJ_\pi)^{2/3}.
+\quad}\tag{DG16}
+\]
+The factorization is (s^2)^(1/3)(we^(-C)/s)^(2/3)=(we^(-C))^(2/3). Work first at bounded horizons and finite nonnegative tests, and then pass by monotone convergence. The final counted likelihood or low-covariance overshoot uses its pre-query factors and remains included. T still excludes a target-separating answer. No terminal UI of L' or finite reference lifetime is inferred.
+
+## 5. Full Gaussian scale and the exact improvement
+
+Take the original full Gaussian w_R(z)=exp(-|z|_2^2/(2R^2)) on the actual free critical cubic state, at each fixed real R>=1. WS4–5 gives F_R<=lambda_R and V_R>=lambda_R W_(R/sqrt2), so the original pi endpoint marginal is bounded by C R^(-3)exp(-|z|_2^2/(2R^2)). Thus Y=(|x|_1+|y|_1)/R has a numerical exponential-square moment E_pi exp(aY^2)<=C0. To see this without pair independence, use Y^2<=6(|x|_2^2+|y|_2^2)/R^2 and arithmetic-geometric mean; any a<1/24 leaves Gaussian decay.
+
+For 0<l<=1, nu/l has density at most 1/l with respect to pi. Jensen and Cauchy–Schwarz give integral Y dnu <= l sqrt(a^(-1)log(C0/l)). At l=0 the loss measure is zero. Consequently
+\[
+J_\pi\le h_t+CR,\qquad
+J_\nu\le l[h_t+CR\sqrt{\log(e/l)}].
+\tag{DG17}
+\]
+No H or SQ hypothesis is used. Inserting these bounds into DG16, using fixed J, R>=1 and c>=1, proves
+\[
+\boxed{\quad
+E_{Q_R}\sum_{k<\sigma,\,\mathrm{internal\ nb}}
+\frac{w_R(z_k)^{2/3}e^{-2C_k/3}}{1+C_k}D_k
+\le C_JM^{2/3}W_R^{2/3}R\,
+l_R^{1/3}[\log(e/l_R)]^{1/6}.
+\quad}\tag{DG18}
+\]
+The right side is zero at l=0. Since W_R is comparable to R^3, this has coarse scale R^3 rather than UG22's R^5. The source/loss exponent is unchanged but its logarithmic factor is reduced from exponent 1/2 to 1/6. The function l sqrt(log(e/l)) is increasing on [0,1], so l can be upper-bounded by delta in these displayed small-loss coefficients. This does not establish a scale-uniform estimate or a contradiction for every possible deficit decay rate.
+
+One may also retain an additional exponential discount if desired. For every fixed epsilon>0 let a_epsilon=sup_(n>=0)(n+1)e^(-epsilon kappa_* n)<=1+(e epsilon kappa_*)^(-1). The direct linear bound DG10 gives
+\[
+e^{-\epsilon C_k}D_k
+\le2b_t[|x-y|_1+2a_\epsilon]v_k.
+\tag{DG19}
+\]
+Replacing h_t by 2a_epsilon in DG14–17 yields the exact analogues of UG14/17 with B_xy=|x-y|_1+2a_epsilon. The target factors are bounded by 2a_epsilon+CR and l[2a_epsilon+CR sqrt(log(e/l))]. The additional-discount constant therefore has at most linear, rather than cubic, growth in epsilon^(-1) at fixed J. Formula DG16 also dominates each fixed-epsilon exponential-discount account up to an explicit constant: since (1+C)e^(-epsilon C)<=1+(e epsilon)^(-1), one has e^(-epsilon C)<=[1+(e epsilon)^(-1)]/(1+C). No claim that epsilon can be set to zero in DG19 with a bounded constant is made.
+
+## 6. Actual limits, provenance and the remaining obligation
+
+DG1 is a finite-chain statement in the full lattice; its surviving path and plaquette sum are finite even when the target component is infinite. DG9 is evaluated on each already constructed actual finite marked NS prefix, with finite F_k. One-gate factorization passes through common free restrictions, and GKS uses the finite path from DG1. Hence the local estimates do not require passing a selected core or threshold event through an unproved weak limit. Bounded history/mark sums then use the original prefix identity and nonnegative convergence. At each fixed real R all original Gaussian coefficients, V,F,pi,Q and the loss measure are retained. No source is truncated or replaced in the final law, and no growing-source/outer-volume interchange is used.
+
+The new independent deduction in this continuation is the plaquette-restriction distance proof, its sharpness boundaries, and the linear-compensator consequence DG13–19. The virtual core reconstruction was supplied in the earlier joint UG manuscript and is explicitly re-proved here so that its pending review status is not silently upgraded. CP/CO/CK are already separately reviewed inputs at their unchanged identities; this manuscript adds no independent vote for any of them. WS's unconditional convolution bound and CK's first Gaussian loss-selected moment retain their original credit. The finite-field span argument is elementary and is given in full; no global priority claim in graph theory is made.
+
+A bounded external search examined fault-diameter/cycle-space literature leads. No primary theorem from those searches is used. One attempted primary PDF open failed, and search snippets were not adopted as proofs. The exact search scope is recorded separately. A bounded search in the existing local own-unit checkout found older warnings that original plaquette detours need not survive; no all-unit/current-remote absence claim follows from that search. The current proof never assumes a chosen individual plaquette survives.
+
+The P34 whole-T two-answer source payment and P33 paid sectors remain those already recorded in the UG frontier comparison. They are not additional premises here; no current-remote census or new peer independent review was performed in this continuation. The fixed finite-deletion calibration DG6–8 says nothing about original Gaussian history frequencies. In particular it cannot be used as a counterexample to an unproved averaged critical estimate.
+
+DG16 retains the original e^(-2C/3) core penalty and replaces UG's additional e^(-epsilon C) by (1+C)^(-1). That is a genuine stronger discounted account, not a payment of the inverse reference tilt Z e^C s. It supplies neither unweighted whole-history KL nor positive frequency/capture of the required target sector. The Gaussian scale still grows like R^3, and no full non-Gaussian conformal scaling limit is established.
+
+No mathematical program, enumeration, symbolic checker, scan or simulation was run. Only new-directory metadata/copying may use uv-run Python. The entire manuscript needs a separate complete nonauthor review. All earlier frozen packets, the repository, peer units and the remote remain unchanged.

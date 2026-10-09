@@ -1,0 +1,41 @@
+{
+  "status": "Author-frozen minimal scope clarification after native nonauthor review; original v1 and its ledger preserved exactly.",
+  "v1": {
+    "path": "/workspace/scratch/8e5a123ef71e/next-batch-double-root-source-hit-payment.md",
+    "bytes": 24914,
+    "LF": 301,
+    "CR": 0,
+    "git_blob": "8052380f03d6db33ef32940e38a55d8f86ec8fdc",
+    "sha256": "3c51b6bd4c2e91eca5cbb6bb25eafcebe0dc3207e7ff8c16d3ab2a9708981bbe"
+  },
+  "v2": {
+    "path": "/workspace/scratch/8e5a123ef71e/next-batch-double-root-source-hit-payment-v2.md",
+    "bytes": 24945,
+    "LF": 301,
+    "CR": 0,
+    "git_blob": "3e6d35c08f430da7f0ed970d241b08812f3c5b3d",
+    "sha256": "67684253f573babb6315969ecce8a8c1e50b1d43d2a9414447c716937eb57779"
+  },
+  "changes": [
+    {
+      "line": 257,
+      "old_utf8": "For each fixed datum, conditioning yields exactly the exterior double-vacuum law",
+      "new_utf8": "For each fixed datum on E of positive limiting mass, conditioning yields exactly the exterior double-vacuum law",
+      "byte_delta": 31,
+      "reason": "After defining the root datum off E for total-variation convergence, the exterior double-vacuum assertion is used only on E. Off E some physical target sources may remain outside the shared u/v cluster. All integral contributions there are already zero. Positive limiting mass makes the conditional-law statement well-defined."
+    }
+  ],
+  "reviewer": "audit_native; independent of DRC formation",
+  "author": "audit_scale",
+  "reversibility": "Replace the unique new_utf8 substring in v2 by old_utf8 to recover the exact v1 bytes; verified at creation.",
+  "mathematical_scope": "No formula, constant, law, mask or other proof text changed. Existing E-supported integrands and paid bounds are unchanged.",
+  "v1_ledger": {
+    "path": "/workspace/scratch/8e5a123ef71e/next-batch-double-root-source-hit-payment-sources.json",
+    "bytes": 19805,
+    "LF": 302,
+    "CR": 0,
+    "git_blob": "a75582053d8d2fa3f6ea7e456bed20279b4e7171",
+    "sha256": "4da886c4a3ba985aff86ba4623e87ac5a5312469cc61c36009d07f0a2dfc3e1e"
+  },
+  "mathematical_programs": []
+}

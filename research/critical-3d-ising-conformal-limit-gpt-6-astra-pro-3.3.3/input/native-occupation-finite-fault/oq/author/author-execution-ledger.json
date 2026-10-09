@@ -1,0 +1,33 @@
+{
+  "schema": "OQ-author-execution-v1",
+  "mathematical_programs": 0,
+  "symbolic_or_numeric_runs": 0,
+  "graph_enumerations": 0,
+  "received_helpers_executed": 0,
+  "remote_mutations": 0,
+  "repository_mutations": 0,
+  "external_messages": 0,
+  "new_independent_review_votes_before_handoff": 0,
+  "fixed_ref_file_GETs": 6,
+  "GET_scope": [
+    "own108 DPS canonical main",
+    "own108 complete canonical review",
+    "peer334 NS complete review",
+    "late P39 FW final main",
+    "late P39 complete review",
+    "late P39 report"
+  ],
+  "static_operations": "rg/path searches, cat/sed source reads, file listings and hash inspection; some earlier path probes had no match and some aggregated displays were truncated, followed by stated full/selected reads. No scan-count or exact total shell-operation count is claimed.",
+  "metadata_operations": [
+    "prepare_metadata.py executed twice successfully via uv run --no-project python: first with original own108/NS source scope, then after adding the newly reported P39 comparison and correcting the FRA-review line-count label. Both outputs were metadata_only PASS. No proof was checked by those executions.",
+    "One inline uv run Python command read posterior-strength-cas-parent-1.json and printed the exact fixed P39 paths/blobs. This was snapshot navigation only.",
+    "The final own freeze_metadata.py execution and its outcome are recorded by freeze completion; it does not execute a received helper or test mathematics."
+  ],
+  "source_reading_boundary": "Full, retained-full and selected scopes are separately enumerated in sources-and-scope.json. Quoted tests inside old reviews were not executed here.",
+  "final_freeze_identity_execution": {
+    "command": "uv run --no-project python core-tail-followup/freeze_metadata.py",
+    "execution_number_for_this_script": 1,
+    "source_identity_assertions": "PASS",
+    "mathematical_checks": 0
+  }
+}

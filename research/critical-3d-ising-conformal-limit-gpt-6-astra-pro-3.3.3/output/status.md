@@ -2,6 +2,14 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
+## SD/FF/OQ 接续：相对删边相关与原律查询占据
+
+[SD](../work/spatial-deweighting-of-native-core-information.md)与[完整审稿](../work/review-spatial-deweighting-of-native-core-information.md)给原全Gaussian的球内 \(A_R(1_{B_{LR}})\le C L^2\) 与缓慢衰减权界。[FF](../work/relative-finite-fault-correlations-and-core-kl.md)与[完整审稿](../work/review-relative-finite-fault-correlations-and-core-kl.md)在完整矩形自由盒及其固定删边临界极限上给 \(g_G(A)\le K_t^{|F|}g_{G\setminus F}(A)\)，再以真实原target熵支付 \(D/(1+C)\) 的对数代价；与SD结合得到球内 \(R^2L^{4/3}\) 粗阶及明确loss对数，CO认证、似然上界和 \(e^{-2C/3}\) 保留。
+
+[OQ](../work/original-query-occupation-and-polynomial-core-cost.md)与[完整审稿](../work/review-original-query-occupation-and-polynomial-core-cost.md)直接在原proper Q、原nominal多源NS下证明 \(E_Q[\sum_{k<T}w(z_k)\mid x,y]\le2\Delta_{\rm deg}\lambda_R\)，真实target边际是 \(q^{\rm tar}_{xy}=w_xw_yE(X^2\sigma_x\sigma_y)/(cV^2)\)。这给原Q的 \(w/(1+C)\) KL界，可不要求CO或似然上界，但没有小deficit增益。仅固定R高core尾定性消失，尺度一致无权支付仍缺。
+
+SD作者new_unit_intake、审者transport_review；FF作者transport_review、审者foundation_audit；OQ作者transport_review、审者new_unit_intake，均完整PASS、零必改。root接收六主审1104 LF及两接入148 LF，新增独审票0；八冻结包291件、六规范原字节。[报告](continuation-native-occupation-finite-fault-2026-10-09.md)、[来源审计](../input/native-occupation-finite-fault-source-audit.md)、[清单](../input/native-occupation-finite-fault-source-manifest.json)、[完整包](../input/native-occupation-finite-fault/README.md)、[AH/AE实际回执](../input/native-occupation-finite-fault/posterior-strength-publication-receipt.json)列出scope、角色与身份。同行DRC/HSA和BAC报告的源放大振幅不等于proper Q，peer338/3310限定报告不当新底稿采用。原正幅度、固定纯幂全实mesh唯一场及完整共形目标仍OPEN，全部同unit和其他unit并发正文保留。
+
 ## AH/AE 接续：全部有限强度的中心化 Hessian 与实际二次响应
 
 [AH](../work/all-strength-raw-hessian-via-innovations.md)与[完整审稿](../work/review-all-strength-raw-hessian-via-innovations.md)在真实有限-copy创新扩散上证明端点 Poincaré 常数 \((e^{2\rho t}-1)/(2\rho t)\)，再经两次不等式、原 tensor 强完成与完整 bulk 的实际 MMSE 尾，支付原 SQ、\(\delta_R\to0\) 分支上 \(\sup_{t<\infty}\operatorname{Var}H_t/V^2\to0\)。并发第106批 IFP 的 Euler 证明给同一常数和合同，两者并列承认，不算两个不同数学结论。

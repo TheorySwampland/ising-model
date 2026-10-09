@@ -1,0 +1,19 @@
+{
+  "mathematical_program_runs": 0,
+  "numerical_or_symbolic_checks": 0,
+  "enumerations_scans_simulations_quadrature": 0,
+  "received_helpers_executed": 0,
+  "successful_uv_metadata_invocations_including_source_preparation": 2,
+  "metadata_invocations": [
+    "uv run --no-project python native-unweighted-review/source-preparation/prepare_sources.py",
+    "uv run --no-project python native-unweighted-continuation-review/prepare_review.py"
+  ],
+  "nonmathematical_read_events": [
+    "One bounded filename search returned no matches with exit code 1.",
+    "One cat attempted nonexistent native-unweighted-followup/prepare_and_freeze.py; this was a wrong old helper-name guess, not execution. The actual prepare_packet.py named by the ledger was then fully read statically.",
+    "Source and candidate full-body reads were not truncated."
+  ],
+  "no_new_remote_fetch": true,
+  "writes": "Only independent native-unweighted-review/source-preparation and native-unweighted-continuation-review directories.",
+  "old_author_and_preparation_objects": "Verified unchanged; exact copies preserved."
+}
