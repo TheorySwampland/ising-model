@@ -4,7 +4,56 @@
 
 ## 当前结论
 
-**完整非高斯共形标度极限尚未证明，也未被否定。** 第十一批证明：保留原临界源的固定方差比例，要求源附近有正体积密度的六度结构；删除一个完美匹配后的真实三维连通图，即使保留全部源与体积阶环数，恢复 \(o(N^3)\) 条边仍不足。逐点空间磁场裁剪获得完整最优化预算及确定的小场窗口；用零场 covariance 支付余项的这一类上界在窗口内无法给出固定比例的非线性响应下降。任意实际正场及同时正钉的完整源扰动有独立的二点响应成本，放大根曲率仍可能保留未知四阶信号。显式径向作用量和场补偿将局部漂移及比较磁场提高到 \(T^{-2}\) 阶。原增长自由补丁的统一正四阶幅度或有界规范首零仍未获得；固定纯幂、全实网格、全部 Schwartz、OS/clustering 与完整共形目标保持不变。
+**完整非高斯共形标度极限尚未证明，也未被否定。** 第十二批给出实际磁场奇数源点与双随机流的独立平方和误差：原规范场中，重复插入及正偶 ghost 的成本均为 \(O_f(t^2/\chi_{\lceil N\rceil})\)，对外盒体积一致。奇点半计数的非泊松余量与原四阶缺陷仍定量相连，正幅度尚未取得。密度 \(1/7\) 的周期消元构造了原临界迹律的显式指数可和有效势，并给测试函数无关的有界粗粒化场；在同一候选纯幂下，它与原场的差于固定负阶 Hilbert 范数趋零，覆盖全部实 Schwartz 和所有实网格。精确源条件化的局部漂移另有明确微观噪声障碍，但不构成 Gaussian 距离下界。固定指数与常数、完整极限及混合矩、非高斯见证、OS/clustering 和全部共形要求仍待证明。
+
+## 第十二批：奇数源点、空间磁响应与周期消元
+
+完整量词、证明与来源边界见 [第十二批报告](output/batch-12.md)、[汇总范围](msg/assembly-scope-12.md)、[来源索引](input/source-12.json) 和 [批次范围审查](msg/review-batch-12.md)。四份正文均有指定非作者完整数学审查，全部 PASS；OSG 两项范围修正已落实并保留历史。
+
+1. **实际奇数源点具有独立尺度控制。** 一份真实场 sourceless current 的 ghost 占据 \(n_x\) 满足 \(E(n_x)_2=b_x^2\)。保留完整点记录到奇点集合的自然耦合，失配概率至多 \(\frac12q(b)\)，其中 \(q(b)=\sum_xb_x^2\)。对固定非零非负紧支撑光滑源、\(t\ge0\)、\(b_x=t w_N(x)/\sqrt{V_N}\)，
+   \[
+   q(b)\le C_f t^2/\chi_{\lceil N\rceil}.
+   \]
+   概率窗口为 \(T_N^2=o(\chi_{\lceil N\rceil})\)；固定复圆盘的已支付窗口另为 \(T_N^2=o(\log\chi_{\lceil N\rceil})\)。经典多变量 Lee–Yang 经 Cayley 映射给奇点多项式虚轴零点，奇点半计数在边缘律上是 Bernoulli 变量之和。原归一化 \(v=1\) 下，记 \(D_N=3-EY_N^4\)，完整奇点过程对其同尺度原二点成对参照，以及半计数对 Poisson 的 TV，都有
+   \[
+   \frac{e^{-t^2/2}t^4D_N}{24(1+t^2/2)}
+   \le d_{\rm TV}
+   \le\frac{t^4D_N}{24}+\frac{q(b)}2.
+   \]
+   计数非泊松余量仍须独立证明。固定偶源数扇区则接回原矩加权源列表及原物理 current，有限图完整比较成本为 \(q(b)/P(J=2k)\)；统一正扇区需要固定 \(k,t>0\) 与 \(0<v_-\le v\le v_+<\infty\)。无限极限段只扩展源点/计数边缘律及自旋矩，没有未经证明的无限物理 current 分解。
+   [OSG 证明](work/odd-source-gas.md)、[交接](msg/odd-source-gas.md)、[独立审查](msg/review-odd-source-gas.md)。
+
+2. **双随机流的偶 ghost 消去保留真实空间 covariance。** 令 \(C_x\) 为两份实际物理 current 的并支撑分量，\(\mathcal A_{xy}\) 表示它避开两份强制奇 ghost 集合。保留实际 \(R_b^B\) 及全部配分归一化后，
+   \[
+   \Gamma_b(x,y)=G_b(x,y)
+   E[1_{\mathcal A_{xy}}e^{-2\sum_{z\in C_x}\log\cosh b_z}].
+   \]
+   明确的奇图形核满足相对误差
+   \(0\le\Gamma_b^{\rm odd}-\Gamma_b\le(e^{d_2(b)}-1)\Gamma_b\)，其中 \(d_2(b)\le\sum b_x^2\)。对固定非零非负 Schwartz 源、\(t\ge0\) 及任意原有限自由子图、\(0\le J_e\le\beta_c\)、\(0\le w^H\le w_N\)，在 \(b_x=t w^H(x)/\sqrt{V_N}\) 下同样有 \(O_f(t^2/\chi_n)\) 成本，且与外图和观察距离无关。该核未被宣称为自旋 covariance 或 PSD 矩阵；有号观察只使用绝对值源预算。空间路径界保留总正场 \(G_b\)、路径端点和两个副本的因子 2，真实两自旋例子取等。均匀补丁另须体积条件，真正无限均匀场不能使用有限全局平方和。固定宏观损失仍须在保留的奇约束中出现。
+   [SFR 证明](work/spatial-field-response.md)、[交接](msg/spatial-field-response.md)、[独立审查](msg/review-spatial-field-response.md)。
+
+3. **周期消元保留原候选场并构造实际有效作用量。** 取
+   \[
+   S=\{x:x_1+2x_2+3x_3=0\pmod7\}.
+   \]
+   闭星划分格点，Q 背景最大度五；\(1/7\) 是此删除准则的最小密度。使用前批已审的混合场控制，在原依赖迹律中积分 Q、局部化其条件均值，得到
+   \[
+   E(M_w-g_R)^2\le C_*\sum_Qw_x^2+\epsilon_R^2V_c(W),
+   \qquad \epsilon_R\le C(R+1)^3\rho^R,\quad |w|\le W.
+   \]
+   四条实际 heat-bath 链支付非线性倾斜比较，无需中间律 FKG；显式字典序相互作用有指数绝对可和范数，并识别任意保留外边界下的真实 specification。测试函数无关的 \(|\Psi_{s,R}|\le7\) 给同一候选 \(c,\Delta\) 的粗粒化场，所有实网格、实 Schwartz 和每个固定 \(1\le p<\infty\) 上
+   \[
+   \|\Phi_a(f)-\Theta_{a,R}(f)\|_p
+   \le C_{p,c}q(f)
+   [a^{3-2\Delta}+\epsilon_R^2a^{1-2\Delta}]^{1/2}.
+   \]
+   \(R=\infty\)，或明确的 \(R(a)\asymp\log(1/a)\)，均使耦合差在固定负阶 Hermite 范数中趋零；后一物理作用半径同时趋零。一方若具有题目全部极限和混合矩，另一方得到同一结果。没有证明任何一方收敛、迹律高温性或正四阶幅度。
+   [PD 证明](work/periodic-decimation.md)、[交接](msg/periodic-decimation.md)、[独立审查](msg/review-periodic-decimation.md)。
+
+4. **精确单源条件化的局部漂移保留微观噪声。** 一个固定合法非负紧支撑光滑测试，可任意接近预给测试，使采样权在全部正整数和一个满测度实尺度集上有理独立。精确源值因此编码支撑 spins；未知源外邻居造成的 drift 投影平方误差仅 \(O_f(N^{-1})\)。原自然回归规范下，余项的 \(L^1\) 和 \(L^2\) 范数均为 \(\sqrt{\chi_n}\) 阶，\(L^1\) 有单独第四矩证明。然而固定 Lipschitz 测试的配对仍受 \(\operatorname{Lip}(g)+1\) 控制，所以这不是 Wasserstein 或 Gaussian 极限的障碍。有限观测噪声版本只在明确最小源像间隙条件下成立，没有多项式窗口。旧 DLR score coercivity、white-noise 和平滑结果保持其来源归属。
+   [LSD 证明](work/local-source-drift.md)、[交接](msg/local-source-drift.md)、[独立审查](msg/review-local-source-drift.md)。
+
+本批全部新增证明为解析推导，数学程序与旧 checker 执行均为零。其他 unit 的 IIC meeting、路径熵和查询零点按其真实假设、规范及未付尺度核对；metadata 更新未被当成新数学阅读。旧非 README 文件与全部并发成果保持原字节。
 
 ## 第十一批：体积密度、空间磁场与完整源正钉
 
