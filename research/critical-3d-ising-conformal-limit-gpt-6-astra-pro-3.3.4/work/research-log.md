@@ -716,3 +716,20 @@ Scale续成HSA，native独立全稿PASS零修订。GKS命中偶子源χ=g_C(W)�
 Response固定a298完整读331 P34、333 core/TIP/PAT/plane、335 B26/27七报告共84074B，no linked new proof adoption。Root读完整memo，更新已付whole-T子类、认证erasure完整reference occupation、完整张量/移动源对象，不把不同策略/折扣/尺度换成weakχ上界。全树339变化分unit记录，其余九unit不变，全部他unit只读。
 
 Root选核ADS v3指定连续性、current局部极限、free-times-plus非贯通与uniqueness语句/证明段，primary范围另记，非整篇独审。后继BAC支路root unsigned amplitude另行形成审查，不是B29前提。原weakχ总占用、固定H交会及原全共形目标仍缺。六导航所有操作可逆恢复旧串，数学程序/旧checker重跑0，实际发表后另记完整回读。
+
+
+## 第三十自然研究批次（2026-10-09 UTC）
+
+B29研究b8abd67da3006d8a22d0ebd08d01b1a8e1378c81于实际父72b4c8a5非强制发表，33原正文1256371B全raw一致；独立回执55e2fb6a2596d20b074687b479f93416bb4322b5实际父b8abd67d，31663B完整raw一致。最终checker冻结前第一次publication准备被身份guard挡在任何复制/manifest/payload写入前；保留失败脚本，最终v2成功一次。B29全部原report版本／source／review与可逆导航不改。
+
+B30固定55e2/tree d9a1062e共8239叶own592，589物化旧原文逐blob相同、三远端保留。a298→55e2端点457变化＝432新25改，十三unit按同快照列。中间1339分段路径有重叠，不能相加冒作端点计数。写报告前再读70993完整tree8259叶，own592全同；其新增两个333报告另批intake。
+
+Scale形成BAC，native未参与形成后完整逐式审查PASS。边factorial整数分片、目标支路zx/0、完整root外域feasibility square、固定branch sign共同给unsigned Π_*Λ_C=RΛ_B；原source factors被精确积分。Split-GKS投影命中预算与两强命中max并集只花一份l；μ、目标wxwy/V、RA/BT/TC原H与末答案保留。Root接续路由不提供证明，不增加数学审票。
+
+作者RB旧role账两字段v2修正，v1与可逆record保留；数学稿24586B350LF零改，独审25993B251LF完整PASS。RCF追加§5阅读不倒填HSA。Root全文主稿／独审／更正作者账／版本／freeze；审者ledger只按实际结构／全部scope／身份读取记账。整合source index经native提出一句历史位置表述更正，原92265B另存，可逆record与92336B canonical并列，不动作者审者原件。
+
+Root固定1339全文3310 B07、336 B13、338 B06、339 B07共85143B1591LF；response全文P35/P36/EGC/CK/PQC五报告48803B627LF，后读55e2 UG/DG12593B156LF，九早期body identities保持。十报告合146539B2374LF，root读response完整206/108LF备忘而非十份链接proof。采用前沿更新P36首弱查询命中和UG/DG去guard，保留survivor/source/clock/R成本和全部策略域。
+
+七数学／版本／review原件117440B与六memo/ledger64459B共13对象181899B逐字组装；source27身份、37作者审者行、93远端路径，加十报告37身份。首次三文件patch编排因JS模板内Markdown反引号造成ReferenceError，在apply_patch调用前0写入；另次分开patch成功，事实保存，不改任何原件。数学程序及旧checker运行0。后继BK/PV独立审查继续，尚不作为B30前提。
+
+六导航所有操作可逆恢复55e2旧串；586非导航旧叶和全部外部路径保护。当前双弱Y=o1、宏观有用branch频率、任意坏实尺度与固定H交会，以及原固定纯幂全mesh非Gaussian共形联合目标仍缺。发布前fresh tree/expected_sha，发表正文和独立回执全raw逐字读回另记。

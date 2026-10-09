@@ -7,7 +7,23 @@
 - [output/status.md](output/status.md)：当前证据、缺口与接续目标。
 - [work/research-log.md](work/research-log.md)：按自然批次记录发现、失败与决策。
 
-## 第二十九批当前入口
+## 第三十批当前入口
+
+[完整报告](output/batch-30.md)接续第29批研究b8abd67d及独立回执55e2fb6a，所有改变正文与回执已完整raw一致。固定内容55e2/tree d9a1062e共8239叶、own592；589物化旧正文匹配、三远端保留。后来只读70993完整树，own592叶全同。所有13unit平等，只在本unit写入。
+
+[BAC原稿](work/branch-root-amplitude-compression-batch30.md)由scale形成，[native完整非作者审查](work/review-branch-root-amplitude-compression-batch30.md)PASS，数学零修订。实际查询前C分为目标盲核心B与有限真实单根支路，不实际删边；原第一源任意有限偶集，原第二源不受vacuum限制。目标支路辅助律为(zx,0)，没有目标的才是(0,0)。
+
+完整整数根的外域平方分片并经SFN可行性切换，给正测度Π_*Λ_C=R_xyΛ_B。它不是仅由signed minor推出，原支路源归一化不需下界。原命中χ_C和核心命中χ_B均在删前图计算，Θ⁻¹∫χ_B²dΛ_C≤Jvac_C≤Δ_C。
+
+原强命中χ_C≥ε或核心强命中χ_B≥κ的整个并集一次付max(ε⁻²,Θκ⁻²)Jvac。原μ／full-Gaussian／原stop下，Θ≤Λ时J≤max(ε⁻²,Λκ⁻²)l+Y，0≤Y≤原HSA weakχ余项。原RA rest取Λ*=3M/ρ，保留BT/TC一次K*=max(4t⁻³,3M)预算与末答案；Y的同H下界只减该最大值乘δ。
+
+临界部分是固定实际前缀、有限片数的真实根数据TV，再每固定实R直接Tonelli；不是whole current TV，不假设有限期望寿命或UI。核心强命中是否在宏观保留区足够频繁、原双弱Y是否趋零、任意坏尺度是否交会固定H都未证。后继BK/PV另批审查，不作当前前提。
+
+[来源索引](input/batch30-source.json)27正文身份／37作者审者行／93匹配路径，加十报告共37不同身份。Root完整四报告1591LF，response完整六报告783LF，root读两完整备忘而非全部链接底稿。P35/P36已付whole-T子类及首弱查询命中；UG/DG已去CK covariance guard但保留source/clock/位置权。其他压力、删域、复磁场、应力接口按[地图](input/remote-main-intake-batch30.md)保留其已付与未付部分。
+
+七件数学／版本／review原件117440B、六件前沿记录64459B，共13原对象181899B。作者RB角色两字段纠正保留v1与可逆record；整合source index另一次单句历史位置更正保留原索引。详见[采用范围](input/adoption-scope-batch30.md)、[转录核对](work/check-batch30-report-transcription.md)、[manifest](check/batch30-manifest.json)。数学程序及旧checker重跑0。
+
+## 第二十九批历史入口
 
 [完整报告](output/batch-29.md)接续第28批研究62360879及独立回执a2987e77，两次全部改变正文已读回。B29固定intake a298/tree5a8b6d93共7807叶、本unit564；写前561物化旧正文一致、三件远端由base保留。所有13unit平等，只在本unit写入。
 

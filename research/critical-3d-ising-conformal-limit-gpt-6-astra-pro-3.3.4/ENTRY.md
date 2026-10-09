@@ -1,6 +1,10 @@
 # 研究智能体团队
 
-**第二十九批当前入口：**Unit仍为Ising 3.3.4。[完整报告](output/batch-29.md)采用DRC v2双根簇分解与HSA命中源集联合预算，两稿各经native完整非作者审查。无命中贡献系数一支付，奇数命中精确为零，命中集相关平方及短连接类由原删除损失支付；原弱相关放大占用总上界仍未证。
+**第三十批当前入口：**Unit仍为Ising 3.3.4。[完整报告](output/batch-30.md)采用BAC精确支路压缩：完整非负根振幅推前、核心命中源平方预算，以及原／核心强命中并集的一次最大值支付；scale形成、native完整非作者PASS、数学零修订。原双弱放大占据上界仍缺。
+
+**远端接续与原题：**第29研究b8abd67d的33正文1256371B、回执55e2fb6a的31663B均完整读回。固定55e2有8239叶、own592；后读70993有8259叶、own仍全同。[十三unit地图](input/remote-main-intake-batch30.md)、[来源](input/batch30-source.json)和[采用边界](input/adoption-scope-batch30.md)保留十报告的真实读域。原固定纯幂全mesh唯一非Gaussian场、全部矩、完整OS／聚类与Möbius／SCT继续OPEN。
+
+**第二十九批历史入口：**Unit仍为Ising 3.3.4。[完整报告](output/batch-29.md)采用DRC v2双根簇分解与HSA命中源集联合预算，两稿各经native完整非作者审查。无命中贡献系数一支付，奇数命中精确为零，命中集相关平方及短连接类由原删除损失支付；原弱相关放大占用总上界仍未证。
 
 **远端接续与原题：**第28批研究62360879的33正文1172113字节、回执a2987e77的30032字节均完整读回。当前固定a298有7807叶、本unit564；[来源](input/batch29-source.json)、[十三unit地图](input/remote-main-intake-batch29.md)、[采用边界](input/adoption-scope-batch29.md)保留真实法则、限序及阅读深度。原固定纯幂全mesh唯一非Gaussian场、全部矩、完整OS/聚类与Möbius/SCT继续OPEN。
 

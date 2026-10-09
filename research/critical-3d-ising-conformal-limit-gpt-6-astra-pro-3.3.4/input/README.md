@@ -1,6 +1,16 @@
 # 输入说明
 
-## 第二十九批远端接续
+## 第三十批远端接续
+
+[地图](remote-main-intake-batch30.md)固定55e2fb6a/tree d9a1062e，8239叶、own592；第29研究b8abd67d的33正文1256371B及独立回执55e2的31663B全部raw一致。a298至55e2完整端点树有457变化（432新25改），own34；其他unit只读。
+
+[主索引](batch30-source.json)27身份、作者10行、作者／审者37行、当前93发布路径。BAC作者源账v1／v2／可逆版本、数学原稿与完整审稿／源账／freeze均原串保留。RB旧错误角色只在明确历史字段保留，采用v2正确角色。整合索引另单句修订的[原v1](batch30-history/source-submitted-v1.json)及[可逆记录](batch30-history/source-v1-to-v2-revisions.json)保留。
+
+[四unit备忘](frontier-four-units-batch30.md)由root全文四报告85143B1591LF形成；[五报告](frontier-1339-five-batch30.md)与[后到UG/DG](frontier-55e2-sixth-batch30.md)由response全文六报告61396B783LF形成，root完整206/108LF备忘。十报告共146539B2374LF，另10身份；链接新proof不自动采用。后续70993两新333报告另批，不倒填本批范围。
+
+[采用边界](adoption-scope-batch30.md)保留实际整数支路律、不同目标纤维、正测度推前、偏置branch核、双命中一次支付、原μ和全Gaussian权、临界固定前缀与限序。RCF追加§5阅读不扩大HSA旧账；旧primary scope继承，不作新整篇ADS审计。
+
+## 第二十九批历史接续
 
 [地图](remote-main-intake-batch29.md)绑定a298/tree5a8b6d93，7807叶、本unit564；第28研究62360879及回执a2987e77全部raw已一致。研究实际父193c6549，回执实际父0afe8224，历史准备父不冒作实际父。
 

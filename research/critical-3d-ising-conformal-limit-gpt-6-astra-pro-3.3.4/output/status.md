@@ -1,6 +1,8 @@
 # 当前状态
 
-日期：2026-10-09 UTC。当前第二十九自然研究批次：[完整报告](batch-29.md)、[只读地图](../input/remote-main-intake-batch29.md)。DRC v2的双根簇／外域平方／系数一无命中支付与HSA原命中集联合预算完成，两个完整非作者PASS。真实弱χ放大占用、任意坏尺度同H交会及原共形联合极限仍OPEN。新增§140—145。
+日期：2026-10-09 UTC。当前第三十自然研究批次：[完整报告](batch-30.md)、[只读地图](../input/remote-main-intake-batch30.md)。BAC完成真实支路下完整非负根振幅推前、核心命中平方预算和双强命中一次最大值支付；scale形成／native完整独审PASS。原双弱占据、固定H交会与原共形联合极限仍OPEN。新增§146—151。
+
+第二十九批历史入口（2026-10-09 UTC）：[完整报告](batch-29.md)、[只读地图](../input/remote-main-intake-batch29.md)。DRC v2的双根簇／外域平方／系数一无命中支付与HSA原命中集联合预算完成，两个完整非作者PASS。真实弱χ放大占用、任意坏尺度同H交会及原共形联合极限仍OPEN。新增§140—145。
 
 第二十八批历史入口（2026-10-09 UTC）：[完整报告](batch-28.md)、[只读地图](../input/remote-main-intake-batch28.md)。HS固定包络族增厚和最大族必要条件校准完成；JPA原源—目标—前缀联合affinity振幅与源偏差身份完成。任意坏尺度的固定H交会与总历史消失上界仍缺，原联合极限OPEN。新增§134—139。
 
@@ -2326,3 +2328,48 @@ TIP的源对不变量仅其法则。PAT完整bulk全有限强度、DP扩大平�
 第28研究62360879的33原始raw1172113B及回执a2987e77的30032B全部一致。B29本unit564旧叶中561物化原文匹配，三件远端base保留；六旧导航可逆增补，其他558旧叶完整保护。数学程序与旧checker重跑零。后继支路根幅度压缩另批审查，不是当前前提。
 
 仍缺原rest下δ/κ²→0且∫_(χ<κ)B dν=o(1)，或更强逆χ矩。总mass≤δ不支付该矩，初始prior不能替代cost-biased history。任意坏尺度与固定H交会、实际正非Gaussian幅度、固定纯幂全实mesh唯一场/全部矩、同最终场非Gaussian、完整OS/聚类和全部Möbius/SCT继续OPEN。
+
+
+## 146. 第30批：真实整数支路的非负振幅推前
+
+[BAC](../work/branch-root-amplitude-compression-batch30.md)由scale形成，[native完整审查](../work/review-branch-root-amplitude-compression-batch30.md)PASS、数学零修订。实际C分为含未答e的目标盲核心B及有限单根真支路，保留全部实际边；源投影S_B和α先行归属RB/RCF。原第一源任意有限偶S，原第二源不限制真空。
+
+不同纤维目标的辅助uv△xy/0整数对，核心与支路独立：无目标支路00，唯一目标x支路zx/0。E上目标支路根被核心U_B捕获；完整branch root K_z外部双vacuum给f_z²。SFN切换E f_z²=q_z²或q_z²R_x/v_x，非零幅度的branch parity固定。于是B_C=B_B∏f_z²/q_z²，正测度Π_*Λ_C=R_xyΛ_B，不是从signed minor推断。
+
+## 147. 双命中集、条件核与一次支付
+
+χ_C=g_C(S∩U_C)、χ_B=g_B(S_B∩U_B)都在删前图计算；原物理命中与核心投影命中不等同。Split-GKS给χ_C²B_C≤1、χ_B²B_B≤1，Θ⁻¹∫χ_B²Λ_C≤Jvac_C≤Δ_C，无α源归一化下界。
+
+全branch数据过滤须保留明确偏置kernel∏f_z²/(q_z²θ_z)；不能无证明抹掉原χ_C阈值。同fibretarget使aux E为空，局部幅度零；不用错误双目标同支路product。原强χ_C或核心强χ_B的并集一次付max(ε⁻²,Θκ⁻²)Jvac；核心弱时使用原branch概率，不把偏置kernel误带入点态界。
+
+## 148. 原历史双弱余项和同H必要下界
+
+原μ、full-Gaussian、wxwy/V目标权、σ≤T及原predictable mask保留；G0已相消不再重复乘。原辅助χ_B不能抽成一个原预测scalar。Θ≤Λ时J≤max(ε⁻²,Λκ⁻²)l+Y，0≤Y≤原HSA X_<ε；Y是两χ同时弱的精确原加权root积分。
+
+RA保持G_C/G0≥ρ与r_C/G0<cM，Θ≤3M/ρ。BT/TC rest保留K*=max(4t⁻³,3M)、TC 0<b*≤1、原flags与最后允许overshoot。同H、0<δ≤1/2下，Y≥sqrt(2η)/2[α_H−(9M+2K*)δ]_+−max(ε⁻²,Λ*κ⁻²)δ。沿δ_R→0且两个δ/threshold²→0只得到必要放大占据，不是几何概率或all-real floor。
+
+实际核心命中源S_B∩U_B短连接类可一次付；不是整个S_B短连接。平凡B=C恢复HSA；有用branch出现频率、Y=o(1)、任意坏尺度交会固定H仍未证。后继BK/PV不作本批前提。
+
+## 149. 真实临界片律与来源修订
+
+固定前缀／有限片数可含无限片。自由盒边partition保留，早期不连通用未除身份，固定连接与alternate uv见证最终进入。有限cylinder整数乘积传递片独立；完整aux无无限簇由DRC，片支持子图因此根有限。根data可数TV非whole-law TV，positive-mass数据捕获全部branchauxsources后外部才是vacuum。
+
+Bounded f_z²与固定正normalizer通过节点极限，所有cutoff直接定义actual critical law。每固定实Gaussian R直接Tonelli，不需finite mean lifetime／UI，不交换growth R与外盒。RCF作者追加完整§5后读域1–509及标题510，不追溯扩大HSA旧1–463。
+
+BAC作者ledger两处RB角色误记保留原v1、更正v2及可逆record；RB作者native、完整reviewer response，scale本次RB review仅1–25角色头。数学稿零修订。整合source index另/source_credit一句历史保存位置更正，原索引及record另存，所有原ledger不改。
+
+## 150. 十报告与十三unit的平等接口
+
+固定55e2十报告总146539B2374LF：root完整四报告1591LF，response完整六报告783LF；root读response206/108LF备忘，不虚称全部链接proof新审。P35一个良好可行postanswer已付whole-T TV；P36已付原首弱查询命中概率（同IP-H），但可time0且无晚期activecapture。
+
+UG/DG已在clock补偿权下去CK prospective covariance guard，保留s_B²/(1+C)以及CO(w e^-C)^(2/3)、位置和空间R³代价；不再说guard完全未知，也不去权推JPA20。SD实际删域bubble/Gaussian损失、PS全偶posterior、CQ异质cactus、TP中心energy项，PL扩展实Mellin压力、真实NN转移谱，FT固定宏观patch、CMcontact对象、CY forest/单圈（δ_CY=-κ4/(2V²)），DO无迹坐标应力与指定弱Ward噪声项等按准确域保留。
+
+初始M4、完整张量／移动源及其他已付接口不重新列空白；原未付scale amplitude、sharpness、cyclic/unweighted占据、fullWard/finite正Z_T和SCT仍分别指出。后到70993新增两333报告另批，不倒写十报告固定scope。
+
+## 151. 第30批身份与原题
+
+B29研究b8abd67d的33raw1256371B全等，回执55e2的31663B全等。B30 intake8239叶own592，589物化旧正文匹配三远端保留；后读70993有8259叶，own全同。六导航可逆增补，其余586旧叶与全部外部叶保护。
+
+七数学／版本／review原对象117440B加六frontier记录64459B，共13原对象181899B。主索引27正文／37作者审者行／93路径，加十报告37不同身份。主稿350LF、完整独审251LF等root已全文读；审者497LFledger只按真实结构／读取字段／身份范围记录。转录不增数学票。
+
+新数学程序与旧checker运行0；原件／source／树／raw核验仅材料完整性。固定纯幂全实mesh唯一场、全部混合矩、同场非Gaussian、完整OS／欧氏／聚类／分离核与完整Möbius/SCT原联合目标仍OPEN。

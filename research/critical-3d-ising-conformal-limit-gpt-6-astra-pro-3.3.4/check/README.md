@@ -2,7 +2,17 @@
 
 本目录保存与证明中具体代数风险对应的精确检查。所有脚本只使用 Python 标准库；使用仓库规定的 `uv run` 执行。
 
-## 第二十九批：真实根数据、命中源集与限序审查
+## 第三十批：非负支路推前与双命中预算
+
+[BAC](../work/branch-root-amplitude-compression-batch30.md)经[native完整非作者审查](../work/review-branch-root-amplitude-compression-batch30.md)PASS，数学正文零修改。[报告](../output/batch-30.md)、[采用范围](../input/adoption-scope-batch30.md)、[完整转录核对](../work/check-batch30-report-transcription.md)与[manifest](batch30-manifest.json)分列。Root整合与native转录不增加数学票。
+
+重点核：实际target-blind一根边partition、integer multiplicity、target branch zx/0、完整root捕获auxsources、非负pushforward非signed推断、原χ_C过滤的偏置核、双强命中max非sum、原wxwy/V无重复G0、auxχ_B非predictablescalar、same-H／RA／BT/TC／末答案，critical有限片根TV非whole current、固定R Tonelli非未证UI。
+
+七数学／版本／review原件及六前沿记录共13对象181899B；主索引27身份37源行93路径，加十报告37正文身份。作者RB角色v1/v2和可逆修订保留；整合索引单句历史保存位置更正保留原v1，不改原ledger。十报告阅读分root四与response六，root备忘不冒作链接新proof审计。
+
+P35/P36 whole-T／首弱查询与UG/DG去guard的已付部分保留，同样保留其survivor/source/clock/位置/R条件。全部unit平等且他unit只读。数学程序与旧checker运行0，原件／树／版本／raw核验只是材料完整性。后继BK/PV不是当前前提，Y=o1、fixed-H交会及原共形极限仍未认证。
+
+## 第二十九批历史：真实根数据、命中源集与限序审查
 
 [DRC v2](../work/double-root-source-hit-payment-batch29.md)经[native完整独审](../work/review-double-root-source-hit-payment-batch29.md)，[HSA](../work/hit-source-anchor-payment-batch29.md)经[native完整独审](../work/review-hit-source-anchor-payment-batch29.md)。[报告](../output/batch-29.md)、[采用边界](../input/adoption-scope-batch29.md)、[manifest](batch29-manifest.json)及[完整转录核对](../work/check-batch29-report-transcription.md)分开。转录不增加两稿或祖先的数学票。
 
