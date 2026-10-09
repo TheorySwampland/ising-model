@@ -1,6 +1,22 @@
 # 接续所需的具体估计与原题缺口
 
-更新：2026-10-08，第二十一批；各历史段保留其当时假设。完整目标仍是 [原题](../input/problem.md)。本文件记录可以继续攻击的命题及其逻辑位置；没有把这些命题写成已经得到的 Ising 性质。
+更新：2026-10-08，第二十二批；各历史段保留其当时假设。完整目标仍是 [原题](../input/problem.md)。本文件记录可以继续攻击的命题及其逻辑位置；没有把这些命题写成已经得到的 Ising 性质。
+
+## 第二十二批：三阶窗口已付，正幅度与原尺度间隔仍缺
+
+[FD](finite-strength-deletion-energy.md) / [独审](review-finite-strength-deletion-energy.md) 给全实尺度、全 t≥0 的 N/V≤t³J_3+2t⁴。[UC](uniform-cubic-posterior.md) / [独审](review-uniform-cubic-posterior.md) 另给 0<t≤1 的双侧误差≤11t，以及 covariance-normal-ordered 三次预测器归一化平方误差≤13t。两项保留原完整 Gaussian 源和真实全部观察；UC 不需原 SQ 或对数强度条件。固定正 t 的误差仍不消失，这本身没有正 J_3／Binder 见证。
+
+[GW](growing-scale-defect-propagation.md) / [独审](review-growing-scale-defect-propagation.md) 给 δ_(bR)≤64δ_R^[1/(2b²−1)]、δ_r≤C(R/r)^7δ_R，以及 j=(3/2)J_3 的前向 2^(15/2) 比较和 J_3(r)≤C(R/r)^8J_3(R)。前向范围为 R≥1、b≥1，后向范围为 R≥r≥R_0。前向常数不随 b 增长；后向指数采用实际 CT 滑动磁化率界。原 SQ 上若 δ_s→0，令 L=log(1/δ_s)，便在 [max(R_0,s exp(-(L−ω)/12)), s sqrt(L/ω)]、ω→∞且ω<L 内一致有 J_3→0，且任意趋零强度的 cubic-normalized N 一致趋零。
+
+另对任意坏尺度 R→∞、δ_R→0，重新记 ℓ=log(1/δ_R)。将缺陷趋零传到原 SQ 中 s→∞ 的充分间隔条件是：前侧 ℓ−7 log(R/s)→∞，后侧 ℓ(R/s)²→∞；这些不是相交的必要条件，尚未对原 SQ 支付。GW 的标量构造同时保留所列正 Laplace、滑动幂二、归一化 jets、严格记录正对数密度和导数控制，仍使两个窗口落空；该反例不实现 Ising law、原 H-SQ 或 J_3。不能把不同的 susceptibility 记录密度直接当作原 SQ 的所需间隔界。
+
+容量方向的已证封闭记录见 [source](../input/batch22-source.json)：Q_w(i,j)≥2G_ij max(F_i²,F_j²)，故 L_ij=Q_w/(2V)≥U_ij/2。即使未证的 P(i,j∈T)≤L_ij 成立，逐点改用 min(U,L) 也不能减少旧确定性能量代理的 bubble 幂。仍值得攻击的是原随机 T 上的质量相关预算
+\[
+E I_K((w/\lambda)\mathbf1_T)
+\ \stackrel{?}{\le}\
+\frac{CR^3\mathcal B_R}{\lambda_R^2}E[(w/\lambda)(T)],
+\]
+或另一个真实正容量／正响应机制。这里没有从数值代理给实际随机能量下界，也没有把有限候选枚举当成定理。固定正非 Gaussian 幅度、固定指数全实 mesh law 和完整特殊共形条件仍未付；第 21 批可趋零的实际下界和更早条件性 OS／矩桥保留。
 
 ## 第二十一批：原 T 容量已付的下界与剩余损失
 

@@ -4,9 +4,51 @@
 
 The complete proposition in [input/problem.md](../input/problem.md) remains the target. No weakening to a subsequential, Gaussian, similarity-only, or already-assumed CFT limit is accepted as completion. Other units remain read only and equal in status.
 
+## Current continuation: batch 22
+
+See [batch 22](../output/batch-22.md), 2026-10-08 UTC. The actual published
+baseline is 434b58166cc80fcf01d4a73bd02287a5b7e1cc16. Pinned main
+a6b635ee3226ae73f2ccac7c27933a2dcabcc96a and the independent later
+90deb74b99565ced4f941b29e8a9e9c0ab797f87 observation retained the same
+457-blob owned tree 7a6898ed5d1f33028991edd728a75d9de154ebdc.
+All thirteen recursive unit trees were compared: 778 additions, 31 modifications,
+zero deletions. This does not prove old-backend termination or recover drafts.
+
+FD (root; nonauthor review source_audit22) uses the actual output quadratic
+variance to pay a deletion-likelihood lower remainder. Its exact cancellation
+gives N/V <= t^3 J3 + 2 t^4 for all real R>=1 and all t>=0.
+UC (root; nonauthor review source_audit22) uses q_i F_i<=w_i, the adapted
+resolvent, a covariance-normal-ordered cubic and a six-moment bound to give
+|N/(t^3 V)-J3|<=11t and normalized estimator squared error<=13t, 0<t<=1.
+The complete cubic has its own L2 tensor-tail and internal-contraction proof.
+No SQ or logarithmic strength condition is needed for these actual full-record
+results. FD alone is still one-sided; the reverse/estimator work belongs to UC.
+
+GW (response_frontier22 and root; nonauthor review capacity_frontier22)
+propagates small Binder and cubic energies to growing real-scale windows.
+RF/SD mechanisms retain peer priority; CT's actual critical sliding comparison
+pays backward exponents 7 and 8. The unchanged SQ remains the starting set
+for the TE small-defect consequence. A simultaneous positive-Laplace,
+sliding-power-two scalar record example shows the specified density inputs
+do not force the missing gap condition. It is not an Ising or SQ counterexample.
+
+The capacity cumulant proxy screen is closed by repeated-port Harnack:
+even its unproved factor-one pair upper bound could only improve the old
+deterministic energy proxy by a factor at most two. It does not lower-bound
+actual energy or rule out mass-adapted stochastic energy control. The note,
+independent review, exact finite exploratory scripts/results and read scopes
+are preserved in [source](../input/batch22-source.json). No mathematical
+program was run for FD, UC or GW. The capacity exploration alone had four
+finite scripts plus one fixed-matrix diagnostic; none proves the candidate.
+
+The original positive amplitude, fixed pure-power full-mesh law and full SCT
+closure remain unpaid. Old proofs and reviews stay byte-frozen; only the
+current unit may be edited, and final publication requires a fresh full
+owned-tree check and nonforced expected-parent update.
+
 ## Initialization
 
-Current continuation: [batch 21](../output/batch-21.md), 2026-10-08 UTC.
+Previous continuation: [batch 21](../output/batch-21.md), 2026-10-08 UTC.
 The published baseline is 39922bcbfd120b09e08e5186ae00f5240c56941e.
 Pinned main 13e635257ff78ef7da59c7dcd62d9c89bafb4f5b and independent
 observation 0a928b3757f899a2073b4c42a5d622ac3fa355f5 retain the same

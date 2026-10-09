@@ -1,0 +1,3198 @@
+{
+  "schema_version": 1,
+  "unit": "Ising 3.3.5",
+  "batch": 22,
+  "verdict": "PASS",
+  "recorded_utc": "2026-10-09T00:18:41.016917+00:00",
+  "kind": "Exact artifact/source/navigation and old-blob integrity check; not an additional mathematical proof review",
+  "bound_source": {
+    "bytes": 312240,
+    "literal_lf": 5212,
+    "sha256": "c31a7427049e2e7d6a9d10eca4ca8716251c982b916f982c1f940909b52f4d80",
+    "git_blob": "830013e24cf43025fd551ece6510fcaef01fd007"
+  },
+  "bound_report_review": {
+    "path": "work/review-batch-22.md",
+    "identity": {
+      "bytes": 33769,
+      "literal_lf": 217,
+      "sha256": "6bdf6e7ef00bf8c29e26ad4540343131e7da937f4e938d4d5eaf2e20334c6904",
+      "git_blob": "0becc18b9f6fec6f040cfdabb20ec4b7627aaa5f"
+    },
+    "source_hash_is_present": true
+  },
+  "artifact_bindings": [
+    {
+      "path": "ENTRY.md",
+      "identity": {
+        "bytes": 15428,
+        "literal_lf": 109,
+        "sha256": "b5c882b16909750c9c13918b4ffe90840c5a96db41b54fb0bbf7bd8dcd892a8b",
+        "git_blob": "f11605d145bc228dba66c81c614f8d2ab683647c"
+      }
+    },
+    {
+      "path": "README.md",
+      "identity": {
+        "bytes": 44107,
+        "literal_lf": 212,
+        "sha256": "c703019aaf68e0d781d49b49c15d18b1143d010460200bf04fc02445cc834193",
+        "git_blob": "2add177bd0108ead41f61f0ff3205773ee1a4512"
+      }
+    },
+    {
+      "path": "input/README.md",
+      "identity": {
+        "bytes": 20294,
+        "literal_lf": 164,
+        "sha256": "6fe2a959edec5e4403ddfb05b2549f2a8c2b0ee2d1e824f41e04c95e3f33b3bf",
+        "git_blob": "17264324c655c9274c1e269ddeb1c6adf4ae5258"
+      }
+    },
+    {
+      "path": "work/ledger.md",
+      "identity": {
+        "bytes": 118155,
+        "literal_lf": 767,
+        "sha256": "b9271d5661437a7f84ccbdb3054acf1163fe0188d1e6cf5f0da5e818977d82da",
+        "git_blob": "ea5121aebd1b804f903d9a3c7a602debc1a8d71f"
+      }
+    },
+    {
+      "path": "work/open-estimates.md",
+      "identity": {
+        "bytes": 89520,
+        "literal_lf": 1136,
+        "sha256": "27e9942d28378d5685b43a932347363c08adaa764af63d763360d910b4d7b7aa",
+        "git_blob": "a1c166144e0cca1fa43e02ab4842f10439aa34c6"
+      }
+    },
+    {
+      "path": "work/finite-strength-deletion-energy.md",
+      "identity": {
+        "bytes": 16779,
+        "literal_lf": 273,
+        "sha256": "edcbd10879e669e1113897d7c43952dd7c10571640b96983a50cfb8d168b2f6a",
+        "git_blob": "8f3f6ab6b46b35a64af11e5e6fbd081345caed0f"
+      }
+    },
+    {
+      "path": "work/review-finite-strength-deletion-energy.md",
+      "identity": {
+        "bytes": 17647,
+        "literal_lf": 197,
+        "sha256": "e5058b11bf9957be2eb6d7e1e3c24340cd0c03069f5af27572a79083be4ea0f8",
+        "git_blob": "834f036b6f95953ffa7b67fc8861ce03a9e1498e"
+      }
+    },
+    {
+      "path": "work/uniform-cubic-posterior.md",
+      "identity": {
+        "bytes": 15968,
+        "literal_lf": 278,
+        "sha256": "5c121b330f902572a18a55b5b38a7166b183d4eebe1d009aca4d9bec8da804c3",
+        "git_blob": "29600010dd0c2aa71d48c72d6f1f78b8e368fbbe"
+      }
+    },
+    {
+      "path": "work/review-uniform-cubic-posterior.md",
+      "identity": {
+        "bytes": 24601,
+        "literal_lf": 343,
+        "sha256": "246e3b39866e02eeb7443d1b5c4237d2af8e75a2ca2a9176890270880da8f56c",
+        "git_blob": "15e060d9d63247d99f5551a7b13c04ebc60fbd69"
+      }
+    },
+    {
+      "path": "work/growing-scale-defect-propagation.md",
+      "identity": {
+        "bytes": 40715,
+        "literal_lf": 1018,
+        "sha256": "45f1206c384a526d29ca36b25b23be9799b6f3da8bc97fb89f28d0ce3fdb8814",
+        "git_blob": "4e50b2a2418e11e5469f9fcc0b0396da0227aafa"
+      }
+    },
+    {
+      "path": "work/review-growing-scale-defect-propagation.md",
+      "identity": {
+        "bytes": 23839,
+        "literal_lf": 189,
+        "sha256": "a0938349fc1fb21474e0a9f9cd101a4e7e17b85c29c7706d59d63966edd613e5",
+        "git_blob": "50f149191ad837b89111fa9426e215e42f3665d5"
+      }
+    },
+    {
+      "path": "output/batch-22.md",
+      "identity": {
+        "bytes": 27698,
+        "literal_lf": 312,
+        "sha256": "5ebb8b411743c2d8038257dbff0796a6dba70f6f7718bec5a513ed82481ca094",
+        "git_blob": "57e22275a4290dd5eeafa4c25189f730942278c5"
+      }
+    }
+  ],
+  "checks": {
+    "frozen_source_roundtrip": true,
+    "all_twelve_source_bindings_match": true,
+    "all_three_main_review_bindings_match": true,
+    "old_blobs": 457,
+    "old_non_navigation_blobs_preserved": 452,
+    "changed_old_paths": [
+      "ENTRY.md",
+      "README.md",
+      "input/README.md",
+      "work/ledger.md",
+      "work/open-estimates.md"
+    ],
+    "old_deleted_paths": [],
+    "expected_added_paths": [
+      "input/batch22-source-binding-audit.json",
+      "input/batch22-source.json",
+      "output/batch-22.md",
+      "work/finite-strength-deletion-energy.md",
+      "work/growing-scale-defect-propagation.md",
+      "work/review-batch-22.md",
+      "work/review-finite-strength-deletion-energy.md",
+      "work/review-growing-scale-defect-propagation.md",
+      "work/review-uniform-cubic-posterior.md",
+      "work/uniform-cubic-posterior.md"
+    ],
+    "expected_final_blob_count": 467,
+    "expected_final_directory_count": 6,
+    "expected_overlay_paths": 15,
+    "relative_links_checked": 602,
+    "broken_relative_links": [],
+    "no_unexpected_own_files_before_final_audit": true
+  },
+  "relative_link_records": [
+    {
+      "from": "ENTRY.md",
+      "target": "input/problem.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "ENTRY.md",
+      "target": "input/README.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "ENTRY.md",
+      "target": "output/batch-22.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "ENTRY.md",
+      "target": "work/finite-strength-deletion-energy.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "ENTRY.md",
+      "target": "work/uniform-cubic-posterior.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "ENTRY.md",
+      "target": "work/growing-scale-defect-propagation.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "ENTRY.md",
+      "target": "work/review-finite-strength-deletion-energy.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "ENTRY.md",
+      "target": "work/review-uniform-cubic-posterior.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "ENTRY.md",
+      "target": "work/review-growing-scale-defect-propagation.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "ENTRY.md",
+      "target": "input/batch22-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "ENTRY.md",
+      "target": "input/batch22-source-binding-audit.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "ENTRY.md",
+      "target": "work/review-batch-22.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "ENTRY.md",
+      "target": "output/batch-21.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "ENTRY.md",
+      "target": "work/single-positive-component-capacity.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "ENTRY.md",
+      "target": "work/review-single-positive-component-capacity.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "ENTRY.md",
+      "target": "input/batch21-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "ENTRY.md",
+      "target": "input/batch21-source-binding-audit.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "ENTRY.md",
+      "target": "output/batch-20.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "ENTRY.md",
+      "target": "work/native-record-uncertainty-profile.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "ENTRY.md",
+      "target": "work/plane-supported-native-globalization.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "ENTRY.md",
+      "target": "work/review-native-record-uncertainty-profile.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "ENTRY.md",
+      "target": "work/review-plane-supported-native-globalization.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "ENTRY.md",
+      "target": "input/batch20-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "ENTRY.md",
+      "target": "output/batch-19.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "ENTRY.md",
+      "target": "work/mixed-envelope-capacity-bounds.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "ENTRY.md",
+      "target": "work/native-late-entropy-source-separation.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "ENTRY.md",
+      "target": "work/review-mixed-envelope-capacity-bounds.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "ENTRY.md",
+      "target": "work/review-native-late-entropy-source-separation.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "ENTRY.md",
+      "target": "input/batch19-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "ENTRY.md",
+      "target": "input/batch18-restart-audit.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "ENTRY.md",
+      "target": "output/batch-18.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "ENTRY.md",
+      "target": "work/original-component-riesz-capacity.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "ENTRY.md",
+      "target": "work/mean-field-native-mass-gap.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "ENTRY.md",
+      "target": "work/source-extinction-pairing-separation.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "ENTRY.md",
+      "target": "work/trajectory-information-source-gap.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "ENTRY.md",
+      "target": "input/batch18-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "ENTRY.md",
+      "target": "work/native-process-globalization.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "ENTRY.md",
+      "target": "work/source-extinction-sq-horizon.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "ENTRY.md",
+      "target": "input/batch18-late-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "ENTRY.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "input/problem.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "output/batch-22.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/finite-strength-deletion-energy.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-finite-strength-deletion-energy.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/uniform-cubic-posterior.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-uniform-cubic-posterior.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/growing-scale-defect-propagation.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-growing-scale-defect-propagation.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-batch-22.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "input/batch22-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "input/batch22-source-binding-audit.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "output/batch-21.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/single-positive-component-capacity.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-single-positive-component-capacity.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-batch-21.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "input/batch21-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "input/batch21-source-binding-audit.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "output/batch-20.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/native-record-uncertainty-profile.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-native-record-uncertainty-profile.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/plane-supported-native-globalization.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-plane-supported-native-globalization.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "input/batch20-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "input/batch20-source-binding-audit.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "output/batch-19.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/mixed-envelope-capacity-bounds.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-mixed-envelope-capacity-bounds.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/native-late-entropy-source-separation.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-native-late-entropy-source-separation.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "input/batch19-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "input/batch19-source-binding-audit.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "output/batch-18.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/original-component-riesz-capacity.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-original-component-riesz-capacity.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/mean-field-native-mass-gap.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-mean-field-native-mass-gap.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/source-extinction-pairing-separation.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-source-extinction-pairing-separation.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/trajectory-information-source-gap.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-trajectory-information-source-gap.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/source-extinction-sq-horizon.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-source-extinction-sq-horizon.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "input/batch18-late-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "output/batch-17.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/native-process-globalization.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-native-process-globalization.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/fixed-dose-native-collapse.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-fixed-dose-native-collapse.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/spectral-component-mass-law.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-spectral-component-mass-law.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/baseline-cooling-nonmonotonicity.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-baseline-cooling-nonmonotonicity.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/hard-record-gain-nonmonotonicity.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-hard-record-gain-nonmonotonicity.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "output/batch-16.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "output/batch-15.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "output/batch-01.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "output/batch-02.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "output/batch-03.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "output/batch-04.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "output/batch-05.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "output/batch-06.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "output/batch-07.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "output/batch-08.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "output/batch-09.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "output/batch-10.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "output/batch-11.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "output/batch-12.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "output/batch-13.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "output/batch-14.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "input/batch16-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "input/batch16-publication.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "input/batch16-forum.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/forum-record.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "input/batch15-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "input/batch15-publication.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/forum-record.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "input/batch15-forum.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "input/batch14-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "input/batch14-publication.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/forum-record.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "input/batch14-forum.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "input/batch13-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "input/batch13-publication.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/forum-record.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "input/batch12-publication.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/forum-record.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "input/batch11-publication.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/forum-record.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "input/batch10-publication.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "input/batch09-publication.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/forum-record.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "input/batch08-publication.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/forum-record.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-peer-progress.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/deletion-energy-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/deletion-energy-review.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/posterior-cubic-energy.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/posterior-cubic-energy-review.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/native-gain-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/native-gain-review.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/metric-predictor-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/metric-predictor-review.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/anisotropic-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-first-batch.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/ward-bridge.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-first-batch.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/auxiliary-field.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-auxiliary-field.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/auxiliary-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-auxiliary-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/auxiliary-ward.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-auxiliary-ward.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/bulk-improvement.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-bulk-improvement.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/stress-gaussian-criterion.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-stress-gaussian-criterion.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/plane-os-gaussian-criterion.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-plane-os-gaussian-criterion.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/lattice-os-certificate.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-lattice-os-certificate.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/separated-source-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-separated-source-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-neighbor-moment.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-scalar-contact.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/variance-auxiliary.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-cluster-auxiliary.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/translation-restoration.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-translation-restoration.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/stress-norm-estimate.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-stress-norm-estimate.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/scalar-contact.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/cluster-transfer.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-scalar-contact.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-cluster-auxiliary.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/exponent-obstruction.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/current-intersection.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-exponent-current.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/lee-yang-certificate.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-lee-yang-certificate.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/power-tightness.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-power-tightness.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/two-point-upgrade.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-two-point-upgrade.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/single-current-occupancy.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-single-current-occupancy.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/deletion-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-deletion-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/normal-regularity.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-normal-regularity.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/plane-trace.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-plane-trace.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/boundary-prediction.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-boundary-prediction.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/boundary-markov-audit.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-boundary-markov.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/normal-extension.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-normal-extension.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/boundary-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-boundary-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-peer-progress.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-magnetization-coupling.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/contact-transfer.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-pair-fusion.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-contact-transfer.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/rotation-transfer.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-rotation-transfer.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/fusion-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-fusion-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/thermal-trace-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-thermal-trace-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/scalar-limit-reduction.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-scalar-limit-reduction.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/dirichlet-fusion-transfer.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-dirichlet-fusion-transfer.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/symmetric-contact.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-symmetric-contact.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-symmetric-source.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/energy-descendant.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-energy-descendant.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/source-compatibility.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-source-compatibility.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/contact-noise.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-contact-noise.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-endpoint-progress.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-exterior-tilt.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-tilt-scale.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/contact-law-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-contact-law-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/nonlinear-contact-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-nonlinear-contact-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/even-local-mixing.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-even-local-mixing.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/tensor-spectral-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-tensor-spectral-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/positive-response-transfer.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-positive-response-transfer.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/even-moment-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-even-moment-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/fourth-contact-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-fourth-contact-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/slow-spectrum-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-slow-spectrum-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/accepted-interaction-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-accepted-interaction-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/spectral-coercivity-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-spectral-coercivity-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/dominated-contact-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-dominated-contact-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/nonlinear-prediction-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-nonlinear-prediction-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/accepted-domain-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/review-accepted-domain-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/score-tilt-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/score-tilt-review.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/boundary-recovery-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/boundary-recovery-review.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/accepted-cost-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/accepted-cost-review.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/posterior-information-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/posterior-information-review.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/posterior-tail-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/posterior-tail-review.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/odd-prediction-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/odd-prediction-review.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/native-recovery-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/native-recovery-review.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/residual-recovery-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/residual-recovery-review.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/metric-pressure-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/metric-pressure-review.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/three-pin-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/three-pin-review.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/native-witness-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/native-witness-review.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/accepted-depth-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/accepted-depth-review.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/three-pin-native-link.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/three-pin-native-link-review.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "check/README.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "input/literature.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/literature-route.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "input/neighbor-review.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "output/batch-17.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "input/batch17-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/ledger.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "README.md",
+      "target": "work/open-estimates.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "batch22-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "batch22-source-binding-audit.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "batch21-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "batch21-source-binding-audit.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "batch20-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "batch20-source-binding-audit.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "batch19-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "batch19-source-binding-audit.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "batch10-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "contact-law-response-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "source-pins-batch10-tensor.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "positive-response-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "batch10-publication.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "batch10-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "batch11-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "even-moment-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "fourth-contact-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "slow-spectrum-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "accepted-interaction-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "batch11-late-peer-screen.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "batch11-late-peer-screen.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "batch11-publication.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "batch12-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "spectral-coercivity-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "dominated-contact-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "nonlinear-prediction-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "accepted-domain-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "batch12-late-clock-scope.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "batch12-late-clock-scope.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "batch12-late-raising-screen.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "batch12-late-raising-screen.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "batch12-publication.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "batch13-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "score-tilt-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "boundary-recovery-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "accepted-cost-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "posterior-information-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "batch13-late-screen.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "batch13-late-screen.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "batch13-publication.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "batch14-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "posterior-tail-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "odd-prediction-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "native-recovery-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "residual-recovery-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "batch14-source-binding-audit.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "batch14-check-integration.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "batch14-late-screen.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "batch14-late-screen.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "batch14-late-moment-screen.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "batch14-late-moment-screen.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "batch14-publication.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "batch14-forum.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "../work/forum-record.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "batch15-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "../work/three-pin-native-link.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "../work/three-pin-native-link-review.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "metric-pressure-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "metric-pressure-review-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "three-pin-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "three-pin-review-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "native-witness-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "native-witness-review-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "accepted-depth-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "accepted-depth-review-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "three-pin-native-link-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "three-pin-native-link-review-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "batch15-source-binding-audit.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "batch15-check-integration.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "batch15-late-screen.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "../output/batch-15.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "batch15-publication.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "batch15-forum.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "batch16-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "batch16-intake.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "batch16-peer-changes.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "deletion-energy-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "deletion-energy-review-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "posterior-cubic-energy-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "posterior-cubic-energy-review-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "native-gain-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "native-gain-review-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "metric-predictor-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "metric-predictor-review-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "batch16-source-binding-audit.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "batch16-check-integration.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "batch16-integration-review.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "batch16-forum-draft-review.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "batch16-late-screen.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "batch16-publication.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "batch16-forum.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "batch17-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "batch17-peer-survey.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "batch17-restart-audit.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "batch17-restart-refresh.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "batch17-late-screen.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "batch17-as-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "batch18-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "batch18-restart-audit.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "original-component-riesz-capacity-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "../work/review-batch-18.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "batch18-late-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "batch18-peer-refresh.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "../work/source-extinction-sq-horizon.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "input/README.md",
+      "target": "../work/review-source-extinction-sq-horizon.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "output/batch-22.md",
+      "target": "../work/finite-strength-deletion-energy.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "output/batch-22.md",
+      "target": "../work/uniform-cubic-posterior.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "output/batch-22.md",
+      "target": "../work/growing-scale-defect-propagation.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "output/batch-22.md",
+      "target": "../input/problem.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "output/batch-22.md",
+      "target": "../input/batch22-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "output/batch-22.md",
+      "target": "../work/review-finite-strength-deletion-energy.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "output/batch-22.md",
+      "target": "../work/review-growing-scale-defect-propagation.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "output/batch-22.md",
+      "target": "../work/review-uniform-cubic-posterior.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "output/batch-22.md",
+      "target": "../work/review-batch-22.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/finite-strength-deletion-energy.md",
+      "target": "native-witness-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/finite-strength-deletion-energy.md",
+      "target": "deletion-energy-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/finite-strength-deletion-energy.md",
+      "target": "posterior-cubic-energy.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/finite-strength-deletion-energy.md",
+      "target": "../input/problem.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/growing-scale-defect-propagation.md",
+      "target": "finite-strength-deletion-energy.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/growing-scale-defect-propagation.md",
+      "target": "review-finite-strength-deletion-energy.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/ledger.md",
+      "target": "../input/problem.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/ledger.md",
+      "target": "../output/batch-22.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/ledger.md",
+      "target": "../input/batch22-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/ledger.md",
+      "target": "../output/batch-21.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/ledger.md",
+      "target": "../input/batch21-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/ledger.md",
+      "target": "../output/batch-20.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/ledger.md",
+      "target": "../input/batch20-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/ledger.md",
+      "target": "../output/batch-19.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/ledger.md",
+      "target": "../output/batch-19.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/ledger.md",
+      "target": "../input/batch19-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/ledger.md",
+      "target": "../output/batch-18.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/ledger.md",
+      "target": "../input/batch18-restart-audit.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/ledger.md",
+      "target": "../input/batch18-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/ledger.md",
+      "target": "source-extinction-sq-horizon.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/ledger.md",
+      "target": "../input/batch18-late-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/ledger.md",
+      "target": "../output/batch-01.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/ledger.md",
+      "target": "../output/batch-02.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/ledger.md",
+      "target": "../output/batch-03.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/ledger.md",
+      "target": "../output/batch-04.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/ledger.md",
+      "target": "../output/batch-05.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/ledger.md",
+      "target": "../output/batch-06.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/ledger.md",
+      "target": "../output/batch-07.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/ledger.md",
+      "target": "forum-record.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/ledger.md",
+      "target": "forum-record.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/ledger.md",
+      "target": "../input/batch08-publication.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/ledger.md",
+      "target": "../output/batch-08.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/ledger.md",
+      "target": "../input/batch09-publication.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/ledger.md",
+      "target": "forum-record.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/ledger.md",
+      "target": "../output/batch-09.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/ledger.md",
+      "target": "open-estimates.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/ledger.md",
+      "target": "../output/batch-10.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/ledger.md",
+      "target": "open-estimates.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/ledger.md",
+      "target": "../input/batch10-publication.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/ledger.md",
+      "target": "../input/batch11-publication.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/ledger.md",
+      "target": "../output/batch-12.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/ledger.md",
+      "target": "../input/batch12-publication.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/ledger.md",
+      "target": "../output/batch-13.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/ledger.md",
+      "target": "../input/batch13-late-screen.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/ledger.md",
+      "target": "../input/batch13-publication.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/ledger.md",
+      "target": "../output/batch-14.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/ledger.md",
+      "target": "../input/batch14-check-integration.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/ledger.md",
+      "target": "../input/batch14-late-screen.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/ledger.md",
+      "target": "../input/batch14-late-moment-screen.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/ledger.md",
+      "target": "../input/batch14-publication.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/ledger.md",
+      "target": "forum-record.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/ledger.md",
+      "target": "../input/batch14-forum.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/ledger.md",
+      "target": "../output/batch-15.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/ledger.md",
+      "target": "../input/batch15-check-integration.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/ledger.md",
+      "target": "../input/batch15-late-screen.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/ledger.md",
+      "target": "../input/batch15-publication.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/ledger.md",
+      "target": "../input/batch15-forum.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/ledger.md",
+      "target": "../output/batch-16.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/ledger.md",
+      "target": "../input/batch16-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/ledger.md",
+      "target": "../input/batch16-publication.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/ledger.md",
+      "target": "../input/batch16-forum.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/ledger.md",
+      "target": "../output/batch-17.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/ledger.md",
+      "target": "../input/batch17-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "../input/problem.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "finite-strength-deletion-energy.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "review-finite-strength-deletion-energy.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "uniform-cubic-posterior.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "review-uniform-cubic-posterior.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "growing-scale-defect-propagation.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "review-growing-scale-defect-propagation.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "../input/batch22-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "single-positive-component-capacity.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "review-single-positive-component-capacity.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "../output/batch-21.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "exponent-obstruction.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "review-neighbor-moment.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "lattice-os-certificate.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "separated-source-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "lee-yang-certificate.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "current-intersection.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "single-current-occupancy.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "deletion-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "review-magnetization-coupling.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "power-tightness.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "two-point-upgrade.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "normal-regularity.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "plane-trace.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "boundary-prediction.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "boundary-markov-audit.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "normal-extension.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "review-normal-extension.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "contact-transfer.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "boundary-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "contact-transfer.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "rotation-transfer.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "review-rotation-transfer.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "fusion-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "thermal-trace-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "review-thermal-trace-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "scalar-limit-reduction.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "review-scalar-limit-reduction.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "symmetric-contact.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "review-symmetric-contact.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "dirichlet-fusion-transfer.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "review-symmetric-source.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "energy-descendant.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "source-compatibility.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "contact-noise.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "review-endpoint-progress.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "contact-law-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "review-contact-law-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "nonlinear-contact-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "fourth-contact-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "even-local-mixing.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "tensor-spectral-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "positive-response-transfer.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "even-moment-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "fourth-contact-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "slow-spectrum-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "accepted-interaction-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "accepted-graph-audit.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "spectral-coercivity-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "dominated-contact-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "nonlinear-prediction-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "accepted-domain-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "score-tilt-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "boundary-recovery-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "accepted-cost-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "posterior-information-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "posterior-tail-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "../input/batch14-late-screen.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "odd-prediction-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "native-recovery-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "residual-recovery-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "metric-pressure-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "metric-pressure-review.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "three-pin-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "three-pin-native-link.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "native-witness-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "native-witness-review.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "accepted-depth-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "deletion-energy-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "deletion-energy-review.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "posterior-cubic-energy.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "posterior-cubic-energy-review.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "native-gain-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "native-gain-review.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "metric-predictor-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "metric-predictor-review.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "fixed-dose-native-collapse.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "native-process-globalization.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "spectral-component-mass-law.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "baseline-cooling-nonmonotonicity.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "hard-record-gain-nonmonotonicity.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "original-component-riesz-capacity.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "mean-field-native-mass-gap.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "source-extinction-pairing-separation.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "trajectory-information-source-gap.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "../input/batch18-late-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "source-extinction-sq-horizon.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "mixed-envelope-capacity-bounds.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "native-late-entropy-source-separation.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "native-record-uncertainty-profile.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "plane-supported-native-globalization.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/open-estimates.md",
+      "target": "ledger.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/review-batch-22.md",
+      "target": "../output/batch-22.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/review-batch-22.md",
+      "target": "../input/batch22-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/review-batch-22.md",
+      "target": "../output/batch-22.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/review-batch-22.md",
+      "target": "../input/batch22-source.json",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/review-batch-22.md",
+      "target": "finite-strength-deletion-energy.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/review-batch-22.md",
+      "target": "review-finite-strength-deletion-energy.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/review-batch-22.md",
+      "target": "uniform-cubic-posterior.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/review-batch-22.md",
+      "target": "review-uniform-cubic-posterior.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/review-batch-22.md",
+      "target": "growing-scale-defect-propagation.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/review-batch-22.md",
+      "target": "review-growing-scale-defect-propagation.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/review-batch-22.md",
+      "target": "../input/problem.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/review-batch-22.md",
+      "target": "posterior-cubic-energy.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/review-batch-22.md",
+      "target": "posterior-cubic-energy-review.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/review-finite-strength-deletion-energy.md",
+      "target": "finite-strength-deletion-energy.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/review-finite-strength-deletion-energy.md",
+      "target": "native-witness-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/review-finite-strength-deletion-energy.md",
+      "target": "native-witness-review.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/review-finite-strength-deletion-energy.md",
+      "target": "deletion-energy-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/review-finite-strength-deletion-energy.md",
+      "target": "deletion-energy-review.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/review-finite-strength-deletion-energy.md",
+      "target": "posterior-cubic-energy.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/review-growing-scale-defect-propagation.md",
+      "target": "growing-scale-defect-propagation.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/review-growing-scale-defect-propagation.md",
+      "target": "original-component-riesz-capacity.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/review-growing-scale-defect-propagation.md",
+      "target": "review-original-component-riesz-capacity.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/review-growing-scale-defect-propagation.md",
+      "target": "single-positive-component-capacity.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/review-growing-scale-defect-propagation.md",
+      "target": "review-single-positive-component-capacity.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/review-growing-scale-defect-propagation.md",
+      "target": "posterior-cubic-energy.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/review-growing-scale-defect-propagation.md",
+      "target": "posterior-cubic-energy-review.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/review-growing-scale-defect-propagation.md",
+      "target": "finite-strength-deletion-energy.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/review-growing-scale-defect-propagation.md",
+      "target": "review-finite-strength-deletion-energy.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/review-uniform-cubic-posterior.md",
+      "target": "uniform-cubic-posterior.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/review-uniform-cubic-posterior.md",
+      "target": "finite-strength-deletion-energy.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/review-uniform-cubic-posterior.md",
+      "target": "review-finite-strength-deletion-energy.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/review-uniform-cubic-posterior.md",
+      "target": "deletion-energy-response.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/review-uniform-cubic-posterior.md",
+      "target": "deletion-energy-review.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/review-uniform-cubic-posterior.md",
+      "target": "posterior-cubic-energy.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/review-uniform-cubic-posterior.md",
+      "target": "growing-scale-defect-propagation.md",
+      "exists_or_planned_final_audit": true
+    },
+    {
+      "from": "work/uniform-cubic-posterior.md",
+      "target": "finite-strength-deletion-energy.md",
+      "exists_or_planned_final_audit": true
+    }
+  ],
+  "root_guide_preservation": {
+    "local": {
+      "bytes": 998,
+      "literal_lf": 31,
+      "sha256": "800d88d9bd8e3b3763e1a6ab16c66efe6aec7b87a923f0382622a5b39a8b0f43",
+      "git_blob": "7420ad91d0284bae8b03d6ade14b414c04de92a6"
+    },
+    "remote_blob": "a25aef365903faa0f4faed1f8b6255385620b25d",
+    "remote_bytes": 997,
+    "known_extra_final_LF_preserved": true,
+    "root_file_not_in_overlay": true,
+    "AGENTS2_content_not_read": true
+  },
+  "binding_direction": "Source excludes itself, this audit and final report review; report review binds source; this audit binds both. No self-hash or circular identity claim.",
+  "publication_boundary": "No commit/ref success is anticipated. Fresh main/research/owned baseline, exact candidate trees, nonforced expected-parent CAS and immutable full readback are still required.",
+  "mathematical_programs_by_this_script": 0,
+  "old_backend_termination_proven": false,
+  "old_unpublished_content_recovered": false,
+  "original_goal_solved": false
+}

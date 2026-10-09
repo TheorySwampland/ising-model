@@ -56,7 +56,17 @@
 
 如实报告当前证据支持的最强结果及其关键依据。问题尚未解决时，交代可靠进展、核心障碍和最值得继续的方向；对仍有希望的路线，说明已有证据和尚待验证的环节。
 
-## 当前接续记录：第二十一批，2026-10-08
+## 当前接续记录：第二十二批，2026-10-08
+
+[第二十二批报告](output/batch-22.md) 接续实际发表且完整回读的第二十一批 434b58166cc80fcf01d4a73bd02287a5b7e1cc16。来源 pin 为 a6b635ee3226ae73f2ccac7c27933a2dcabcc96a；十三 unit 的完整递归树显示 778 个新增、31 个修改、零删除，本 unit 的 457-blob 树 7a6898ed5d1f33028991edd728a75d9de154ebdc 完全未变。旧后台终止与未发布恢复仍不作假定，提交前继续重新核对完整本 unit 并使用最新父树和非强制 expected-parent 更新。
+
+[FD](work/finite-strength-deletion-energy.md) 保留实际删域 likelihood 的精确二次方差，抵消占据分解中的二阶及三阶删域费用，给全部实 R≥1、t≥0 的 0≤N_R(t)/V_R≤t³J_3(R)+2t⁴。[UC](work/uniform-cubic-posterior.md) 另用 source-adapted 回归、真实 covariance-normal-ordered 三次多项式和六阶矩，给 0<t≤1 上 |N_R(t)/(t³V_R)−J_3(R)|≤11t 以及实际预测器的归一化平方误差≤13t。两项均保留完整原 Gaussian 源／记录；UC 不需 SQ 或对数强度窗口，旧 PE 的证明与特定表示保留原范围。
+
+[GW](work/growing-scale-defect-propagation.md) 给尺度比可增长的 Binder／J_3 正测度比较，实际 CT 磁化率输入将向小尺度的指数支付为 7／8。原 SQ 缺陷趋零分支可传到明确的增长实尺度邻域，但任意坏尺度与原 SQ 相交所需的间隔估计仍缺。所列滑动幂二、正 Laplace、严格记录正密度条件仍允许窗口落空的标量例子，不是 Ising 反例。
+
+三篇主稿的非作者审查入口：[FD review](work/review-finite-strength-deletion-energy.md)、[UC review](work/review-uniform-cubic-posterior.md)、[GW review](work/review-growing-scale-defect-propagation.md)；[来源](input/batch22-source.json)、[资料审计](input/batch22-source-binding-audit.json) 与 [报告复核](work/review-batch-22.md) 分别记录精确版本和角色。容量 cumulant 逐点代理只能改善旧能量代理一个常数因子的封闭记录另存 source；相关有限探索不作为三个主定理的证明。固定正 Binder／J_3／native 容量幅度、固定纯幂全实 mesh law 与完整特殊共形闭合仍未证明。
+
+## 第二十一批接续记录，2026-10-08
 
 [第二十一批报告](output/batch-21.md) 从已发表且完整回读的第二十批 39922bcbfd120b09e08e5186ae00f5240c56941e 接续，数学来源固定 13e635257ff78ef7da59c7dcd62d9c89bafb4f5b。十三 unit 树已只读核对，本 unit 的 451-blob 基线 fd16104a03501397f3f373e287a03c8d8f30cdb7 与隔离副本逐项一致；独立晚期观察仍未改变该树。旧后台终止与未发布内容恢复均不作假定，发布继续依赖完整本 unit 比对和非强制 expected-parent 更新。
 

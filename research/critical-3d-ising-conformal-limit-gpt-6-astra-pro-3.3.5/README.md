@@ -4,6 +4,16 @@
 
 ## Result
 
+[第二十二批结果](output/batch-22.md) 给实际完整 Gaussian 观察的全实尺度三阶响应：FD 以精确二次方差支付真正删域费用；UC 在 0<t≤1 上证明 |N/(t³V)−J_3|≤11t 和新三次预测器的归一化平方误差≤13t，不需 SQ、缺陷趋零或 t log R→0。GW 将原缺陷／三阶能量小量传到增长物理尺度窗口，并给 Binder／J_3 向小尺度指数 7／8。正记录密度仍不足以支付原 SQ 间隔，容量逐点代理的常数因子封闭记录也保留。固定正非 Gaussian 幅度及完整原题仍未证明。
+
+| 第二十二批入口 | 内容 |
+| --- | --- |
+| [全强度删域费用](work/finite-strength-deletion-energy.md) / [独审](work/review-finite-strength-deletion-energy.md) | 实际输出二次统计量、精确三阶取消、统一单侧上界 |
+| [统一三阶预测器](work/uniform-cubic-posterior.md) / [独审](work/review-uniform-cubic-posterior.md) | 非负有效源、六阶矩、任意趋零强度的双侧近似与完整观察预测器 |
+| [增长尺度窗口](work/growing-scale-defect-propagation.md) / [独审](work/review-growing-scale-defect-propagation.md) | 正测度插值、平移中心、实际临界滑动界与精确间隔条件 |
+| [报告复核](work/review-batch-22.md) | 新旧结论、源律、假设、阅读和执行范围 |
+| [来源](input/batch22-source.json) / [资料审计](input/batch22-source-binding-audit.json) | 十三 unit 盘点、冻结稿、容量封闭记录和仅本 unit 字节保护 |
+
 [第二十一批结果](output/batch-21.md) 为原第一份 sourced current 的完整正分量 T 证明全实尺度的平均源容量下界 cλ_R²/(R³𝓑_R³)。采用 3.3.3 PT 的同原律预测上界，再与第十九批 IB 结合，在 RC/IB 原有同一 SQ 上把统一 Binder 下界改善为 cR^(−2/5)[log(2+R)]^(−7/5)。完整 Gaussian 源、真实电流补域和重复物理根都保留；新下界仍可能趋零，没有证明固定正幅度或完整原题。
 
 | 第二十一批入口 | 内容 |

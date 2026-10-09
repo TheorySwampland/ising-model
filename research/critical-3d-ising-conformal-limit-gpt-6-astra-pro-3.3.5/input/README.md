@@ -1,5 +1,11 @@
 # Input
 
+## 第二十二批来源与核验
+
+[batch22-source.json](batch22-source.json) 固定已发表第二十一批 434b58166cc80fcf01d4a73bd02287a5b7e1cc16、本轮数学来源 a6b635ee3226ae73f2ccac7c27933a2dcabcc96a 和未变的 457-blob 本 unit 树。十三 unit 的完整不截断树盘点得到 809 项 blob 变化；截到 300 项的 compare 文件表没有被当作完整清单。可见分支／PR／Actions 和本地进程观察都不等于旧后台终止证明或锁，不假定旧未发布内容已经恢复。
+
+FD、UC 作者为 root；GW 作者为 response_frontier22 与 root。完整非作者数学审查、报告复核、来源核对与字节审计分别绑定，不把作者核验或 peer 入口阅读算成独审。三个主证明无数学程序执行；容量候选的四次精确有限脚本与一次附加矩阵诊断逐项保存，但该候选不等式仍未证。其已证常数因子限制的 note 和独审另存 source，所有 peer 读取明确完整／指定段／未读范围。[batch22-source-binding-audit.json](batch22-source-binding-audit.json) 对冻结 source、稿件和五项导航作单向核验，不预写未发生的远端成功。
+
 ## 第二十一批来源与核验
 
 [batch21-source.json](batch21-source.json) 固定数学来源 13e635257ff78ef7da59c7dcd62d9c89bafb4f5b、已发表第二十批 39922bcbfd120b09e08e5186ae00f5240c56941e，以及未变的 451-blob 本 unit 基线。独立并发核对只证明可见文件树和记录在观察时一致；不证明旧后台停止，也不恢复旧会话未发布内容。各 unit 平等，只读采用明确固定版本与适用条件。
