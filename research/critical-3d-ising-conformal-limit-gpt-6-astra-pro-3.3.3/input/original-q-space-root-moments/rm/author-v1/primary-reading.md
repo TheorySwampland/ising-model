@@ -1,0 +1,9 @@
+# Bounded primary reading for the proper-Q root moment
+
+2026-10-09 UTC. Read Aizenman–Duminil-Copin, arXiv:1912.07973v4 (17 June 2021), https://arxiv.org/html/1912.07973v4. Relevant direct scope: Appendix A.1 Lemma A.1 and its complete proof (web lines 1404–1425), and Appendix A.2 Proposition A.3, proof and Remarks A.4–A.5 (1451–1486). The page is the paper on four-dimensional triviality; only its finite current identities are used here, not a dimensional scaling theorem.
+
+The selected original statements provide component-conditioned source ratios and a two-point-source/two-query connectivity bound. The paper explicitly limits the latter proof's extension to higher query orders. OE/LCN already apply that two-query result to the ordinary sourced-plus-vacuum endpoint mixture. Their second-moment bound is not automatically the four-source proper-Q statement studied here. No full-paper read or new proof of these primary mechanisms is claimed.
+
+Actual web operations: open immutable version URL; find Proposition A.3; open around line 1380; open around line 1392 and display the required A.1 lines separately. One combined display truncated the first A.1 view; the selected lemma/proof was then fully displayed. The A.2 statement/proof was visible in the complete find output. Tool references: turn91view0, turn92view0, turn93view0, turn95view0. References are retrieval evidence, not stable publication identifiers; use the versioned URL above.
+
+The new finite source-root union argument is written directly from factorial-current component factorization, so no inconsistent dummy variable in the rendered A.14–A.16 typography is silently imported. No primary full text is copied into this packet and no inaccessible proof scope is claimed. No numerical program or received helper was run.

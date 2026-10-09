@@ -8,6 +8,14 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## SO/RM 接续：原查询空间占据与完整根质量二阶矩
+
+[SO](work/gaussian-spatial-tails-of-original-query-occupation.md)和[完整审稿](work/review-gaussian-spatial-tails-of-original-query-occupation.md)保留原 proper Q、实际目标条件与原两色NS停止，给Gaussian加权占据的远空间尾及原核心折扣KL空间尾。该加权尾不反推单次逃逸概率，target仍是实际q_tar。
+
+[RM-v2](work/proper-q-root-mass-second-moment.md)和[完整审稿](work/review-proper-q-root-mass-second-moment.md)证明两外部源因子保留的有限分量比较，给四源原律的9/6两访收缩与60λ_R²/c_R根质量二阶矩。旧CT/GW的局部M³估计和PCC完整分量逃逸共同支付原U/λ_R尾；高core费用仍保留w/(1+C)、λ_R(1+R)归一及lambda量级阈值。δ-collapse只用于最后收敛推论，不新选SQ或假设H。RM旧v1全42件保留，v2仅明示δ_RM=2δ_PCC及有意放松，不改任何编号公式。
+
+两稿作者new_unit_intake，SO由transport_review、RM由foundation_audit完整非作者PASS；RM唯一来源归一化修订已解决。root完整接收707主审LF及221接入LF，共928LF，0额外独审票。七冻结包262件与四规范正文原样，[报告](output/continuation-space-root-moments-2026-10-09.md)、[来源审计](input/original-q-space-root-moments-source-audit.md)、[manifest](input/original-q-space-root-moments-source-manifest.json)、[来源索引](input/original-q-space-root-moments/README.md)、[NC/NQ实际回执](input/original-q-space-root-moments/near-complete-posterior-publication-receipt.json)保存完整范围。PCC初始四源分量与HSA/BAC动态辅助幅度不是同一测度；原终末odd-spin正重叠、无权信息、纯幂全实mesh唯一非Gaussian共形场仍OPEN。第111批及所有其他并发内容完整保留。
+
 ## NC/NQ 接续：近完整确定窗口的实际中心化二次响应
 
 [NC](work/near-complete-windows-and-centered-hessian.md)与[完整审稿](work/review-near-complete-windows-and-centered-hessian.md)保留原完整 \(X,V\) 和同一实际 \({\cal O}_I(t)\)。支持源第二槽、同记录条件方差区间 \(0\le v-v^I\le V\beta_I\) 与完整目标的部分记录MMSE给：原指定SQ、\(\delta_R\to0\)、确定 \(r_I\le\epsilon_R\to0\) 下，\(\sup_{I,t<\infty}E|(H_{t,I}+P_{t,I})/V|^2\to0\)。WTC的tensor与IFP/AH的端点输入保留原归属，实际 \(\mu^2-P\) 未消去。

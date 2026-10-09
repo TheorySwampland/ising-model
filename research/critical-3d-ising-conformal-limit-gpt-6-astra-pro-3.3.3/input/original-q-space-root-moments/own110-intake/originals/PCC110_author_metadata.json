@@ -1,0 +1,958 @@
+{
+  "schema": "ising-3.3.3-author-source-and-freeze-v1",
+  "manuscript": "PCC-v1: Predictable core response capture in the original NS experiment",
+  "prepared_utc": "2026-10-09 05:17:44 UTC",
+  "repository": "ACACIA0047/ising-model",
+  "logical_paths": {
+    "main": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/common-prefix-core-response-capture.md",
+    "metadata": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/common-prefix-core-response-capture/author-v1/source-and-freeze.json"
+  },
+  "status": "author-only complete; not independently reviewed, not adopted or published; new orphan blobs only",
+  "authors": [
+    {
+      "agent": "/root/native_query_intake",
+      "unit": "Ising 3.3.3",
+      "contribution": "All PCC new derivations and proof writing, including complete four-source clock, projected-source rooted localization, finite-D core/canonical payment, and response-amplitude joint capture."
+    }
+  ],
+  "root_role": "Task directions, source navigation, law/limit checks requested, and suggested checking newly published P39 for deduplication; no new PCC mathematical derivation was supplied. Root is not counted as a nonauthor review.",
+  "upstream_credit": "FD owns the common-prefix finite measure and first-hit conversion; CP owns consistent core/factor cancellation; TK owns canonical determinant; CT/XC own spatial component payment; HR owns earlier noncollision clock; OC owns actual residual-answer original completion and terminal upper-energy audit; FW/VW and their declared contributors own fixed-horizon vanishing and qualitative diagonal late-index consequences. Their source-specific authorship remains as stated in the immutable source.",
+  "prior_roles": {
+    "TPC": "author",
+    "DPS": "author",
+    "TSD": "complete independent nonauthor reviewer",
+    "PAT": "complete independent nonauthor reviewer",
+    "source_intakes": "read-only source adoption, not extra ancestor review votes",
+    "PCC": "sole new author, no independent review vote"
+  },
+  "main_freeze": {
+    "blob": "be0d54a86ae5b9b54fa1bfdb08b4fb0ab469250d",
+    "identity": {
+      "UTF8Bytes": 34472,
+      "LF": 382,
+      "CR": 0,
+      "trailingLF": true,
+      "SHA256": "ec701829e131a2736557b91cc12f170f2bcd27cd535d93ea43e49501a10a8265",
+      "gitBlobSHA1": "be0d54a86ae5b9b54fa1bfdb08b4fb0ab469250d"
+    },
+    "create_utc": "2026-10-09 05:15:11 UTC",
+    "actual_fetch_readback_utc": "2026-10-09 05:15:20 UTC",
+    "actual_semantic_readback_ranges": [
+      [
+        1,
+        128
+      ],
+      [
+        129,
+        256
+      ],
+      [
+        257,
+        382
+      ]
+    ],
+    "exact_whole_string_match": true,
+    "all_numbered_claims": "PCC1-PCC33",
+    "all_unnumbered_arguments_reconstructed": true
+  },
+  "metadata_freeze_protocol": "This metadata will be created as one immutable orphan, fetched in full, checked against the exact prepared string, and semantically read in complete numbered chunks. Its own blob/hash and pair-completion UTC belong to the later actual receipt, not a self-referential or prefilled prediction here.",
+  "current_source_binding": {
+    "commit": "2bd4c2b930c9c569578b71212c6008ee6e812621",
+    "commit_fetch": "actual Git commit response, not an assumed tree identity",
+    "returned_tree_sha": "bee5a36fdd98a853679751ce09f9e37d7357035a",
+    "recursive_entries": 9218,
+    "truncated": false,
+    "all_source_leaves_checked": true
+  },
+  "earlier_actual_bindings": [
+    {
+      "commit": "1339be86bcfcfd7ab66ad27e6317414d9e514379",
+      "tree": "3d57c5cce70ae0e0de7e7df6e103ce5e9017a7d1",
+      "entries": 8619,
+      "truncated": false,
+      "scope": "P36 report earlier; P36 main/review full author-phase intake, not backdated into DPS freeze"
+    },
+    {
+      "commit": "b984ce9182c4128a0ad3512f0053fa6624981b74",
+      "tree": "c5b8788d1c91b21ac690159afb30b8f767902edd",
+      "entries": 8844,
+      "truncated": false,
+      "scope": "UG/DG and preceding foundations actually read at this fixed version"
+    },
+    {
+      "commit": "9d7a97e419f894315d7f5bdb63cc441cda47dfc8",
+      "tree": "9658c00a29cbe8fb988defb3e9c86efb1c2a1e2e",
+      "entries": 8880,
+      "truncated": false,
+      "scope": "P37 four actual strings fully read; same blob identities retained at latest source pin"
+    }
+  ],
+  "actual_repository_instruction": {
+    "path": "AGENTS.md",
+    "blob": "a25aef365903faa0f4faed1f8b6255385620b25d",
+    "identity": {
+      "UTF8Bytes": 997,
+      "LF": 30,
+      "CR": 0,
+      "trailingLF": true,
+      "SHA256": "afe333ebbc3f829b825e8687cf14fe4281a03f577c9cb0444e46990ce3ec6a92",
+      "gitBlobSHA1": "a25aef365903faa0f4faed1f8b6255385620b25d"
+    },
+    "actual_full_read_LF": [
+      1,
+      30
+    ],
+    "AGENTS2_read": false,
+    "other_applicable_ancestor_AGENTS_found": false
+  },
+  "sources": [
+    {
+      "key": "FD",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-common-prefix-source-disagreement.md",
+      "blob": "67162bafa166810951aa1843934fef8871031039",
+      "identity": {
+        "UTF8Bytes": 21911,
+        "LF": 333,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "13ded3d6fbaca035766c2a851257122d5b02a95e42c60407fe79a427639ed28a",
+        "gitBlobSHA1": "67162bafa166810951aa1843934fef8871031039"
+      },
+      "freshSemanticRanges": [
+        [
+          1,
+          333
+        ]
+      ],
+      "scope": "fresh whole during this author phase",
+      "currentFetch": "whole identity verification; does not by itself add semantic-read scope",
+      "commit": "2bd4c2b930c9c569578b71212c6008ee6e812621",
+      "tree": "bee5a36fdd98a853679751ce09f9e37d7357035a",
+      "actualLeafBound": true,
+      "ancestorReviewVoteAdded": false
+    },
+    {
+      "key": "FDr",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p36-common-prefix-source-disagreement.md",
+      "blob": "6290ab24b54e917f7ae2d058bf834e44e1b3e857",
+      "identity": {
+        "UTF8Bytes": 18671,
+        "LF": 94,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "b476ea55170a071202eb0c437867219c7b4f14478e6e02d58d254aaedcb5b812",
+        "gitBlobSHA1": "6290ab24b54e917f7ae2d058bf834e44e1b3e857"
+      },
+      "freshSemanticRanges": [
+        [
+          1,
+          94
+        ]
+      ],
+      "scope": "fresh whole during this author phase",
+      "currentFetch": "whole identity verification; does not by itself add semantic-read scope",
+      "commit": "2bd4c2b930c9c569578b71212c6008ee6e812621",
+      "tree": "bee5a36fdd98a853679751ce09f9e37d7357035a",
+      "actualLeafBound": true,
+      "ancestorReviewVoteAdded": false
+    },
+    {
+      "key": "TK",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-transverse-query-information.md",
+      "blob": "1cf5633c80a45ac37050e39e4e4ccd997b9894f3",
+      "identity": {
+        "UTF8Bytes": 25852,
+        "LF": 331,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "d9266ab99ddf29233808ad9044840f4cf7439a865a8c78661af6d39ed351f3d1",
+        "gitBlobSHA1": "1cf5633c80a45ac37050e39e4e4ccd997b9894f3"
+      },
+      "freshSemanticRanges": [
+        [
+          1,
+          331
+        ]
+      ],
+      "scope": "fresh whole during this author phase",
+      "currentFetch": "whole identity verification; does not by itself add semantic-read scope",
+      "commit": "2bd4c2b930c9c569578b71212c6008ee6e812621",
+      "tree": "bee5a36fdd98a853679751ce09f9e37d7357035a",
+      "actualLeafBound": true,
+      "ancestorReviewVoteAdded": false
+    },
+    {
+      "key": "TKr",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p30-source-information.md",
+      "blob": "f1db702c119f6e1ce104fc3bab919d508595a86f",
+      "identity": {
+        "UTF8Bytes": 29235,
+        "LF": 115,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "f351671fd6cc0d9e5fe431e49d8660012aa5ebab6e6774e5e507c25b0c025945",
+        "gitBlobSHA1": "f1db702c119f6e1ce104fc3bab919d508595a86f"
+      },
+      "freshSemanticRanges": [
+        [
+          1,
+          115
+        ]
+      ],
+      "scope": "fresh whole during this author phase; MV proof not freshly read",
+      "currentFetch": "whole identity verification; does not by itself add semantic-read scope",
+      "commit": "2bd4c2b930c9c569578b71212c6008ee6e812621",
+      "tree": "bee5a36fdd98a853679751ce09f9e37d7357035a",
+      "actualLeafBound": true,
+      "ancestorReviewVoteAdded": false
+    },
+    {
+      "key": "CP",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/target-core-partition-and-reciprocal-history.md",
+      "blob": "f8ce1f7e35e1f2bf88570aaaab1e1e0982cf6d43",
+      "identity": {
+        "UTF8Bytes": 25535,
+        "LF": 271,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "43110f1252c5473acc3c7b66c7a876bdb9e036e4ce2a3666a71cd60ce3a4a972",
+        "gitBlobSHA1": "f8ce1f7e35e1f2bf88570aaaab1e1e0982cf6d43"
+      },
+      "freshSemanticRanges": [
+        [
+          99,
+          271
+        ]
+      ],
+      "scope": "fresh selected; earlier personal full 271 LF retained",
+      "currentFetch": "whole identity verification; does not by itself add semantic-read scope",
+      "commit": "2bd4c2b930c9c569578b71212c6008ee6e812621",
+      "tree": "bee5a36fdd98a853679751ce09f9e37d7357035a",
+      "actualLeafBound": true,
+      "ancestorReviewVoteAdded": false
+    },
+    {
+      "key": "CPr",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-target-core-partition-and-reciprocal-history.md",
+      "blob": "edd8538d8ddaf4d5353b609076d5d0c2ef795cbf",
+      "identity": {
+        "UTF8Bytes": 27101,
+        "LF": 182,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "b19a58d5736481acbc6039a0545536e5e3c142b50296a6808dceb6eb0a6ea685",
+        "gitBlobSHA1": "edd8538d8ddaf4d5353b609076d5d0c2ef795cbf"
+      },
+      "freshSemanticRanges": [],
+      "scope": "earlier personal full 182 LF retained; no fresh semantic reread",
+      "currentFetch": "whole identity verification; does not by itself add semantic-read scope",
+      "commit": "2bd4c2b930c9c569578b71212c6008ee6e812621",
+      "tree": "bee5a36fdd98a853679751ce09f9e37d7357035a",
+      "actualLeafBound": true,
+      "ancestorReviewVoteAdded": false
+    },
+    {
+      "key": "KS",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md",
+      "blob": "4a6364627a0be2342d4c55373f211c8c0470926e",
+      "identity": {
+        "UTF8Bytes": 17637,
+        "LF": 146,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "02442e4616a29df4418a4bb0e3f8c465c247ae44a659abf51932d4240da0e6eb",
+        "gitBlobSHA1": "4a6364627a0be2342d4c55373f211c8c0470926e"
+      },
+      "freshSemanticRanges": [
+        [
+          1,
+          146
+        ]
+      ],
+      "scope": "fresh whole during this author phase",
+      "currentFetch": "whole identity verification; does not by itself add semantic-read scope",
+      "commit": "2bd4c2b930c9c569578b71212c6008ee6e812621",
+      "tree": "bee5a36fdd98a853679751ce09f9e37d7357035a",
+      "actualLeafBound": true,
+      "ancestorReviewVoteAdded": false
+    },
+    {
+      "key": "IH",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-predictable-prefix-information.md",
+      "blob": "20a46f1520944cf769ff1b7f05be05c2660df841",
+      "identity": {
+        "UTF8Bytes": 26198,
+        "LF": 420,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "dfc1b428c981d08ccbaad729e89b4584d65df1e51383f74f860dca982fe11a19",
+        "gitBlobSHA1": "20a46f1520944cf769ff1b7f05be05c2660df841"
+      },
+      "freshSemanticRanges": [
+        [
+          66,
+          163
+        ]
+      ],
+      "scope": "fresh selected; prior personal whole retained",
+      "currentFetch": "whole identity verification; does not by itself add semantic-read scope",
+      "commit": "2bd4c2b930c9c569578b71212c6008ee6e812621",
+      "tree": "bee5a36fdd98a853679751ce09f9e37d7357035a",
+      "actualLeafBound": true,
+      "ancestorReviewVoteAdded": false
+    },
+    {
+      "key": "CR",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-likelihood-crossing-information.md",
+      "blob": "1d0474096ce27079b33dad2f3cb36385c39ef168",
+      "identity": {
+        "UTF8Bytes": 24158,
+        "LF": 323,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "44600a8e3c4ad24a9244f6006e6d233cbbbfd5aad317dfb9e3053f2b4d1486d8",
+        "gitBlobSHA1": "1d0474096ce27079b33dad2f3cb36385c39ef168"
+      },
+      "freshSemanticRanges": [
+        [
+          1,
+          135
+        ]
+      ],
+      "scope": "fresh selected; prior personal whole retained",
+      "currentFetch": "whole identity verification; does not by itself add semantic-read scope",
+      "commit": "2bd4c2b930c9c569578b71212c6008ee6e812621",
+      "tree": "bee5a36fdd98a853679751ce09f9e37d7357035a",
+      "actualLeafBound": true,
+      "ancestorReviewVoteAdded": false
+    },
+    {
+      "key": "CT",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/component-containment-and-reflected-hilbert-tails.md",
+      "blob": "2b6493be12992cd915ec327625fee959b443fab1",
+      "identity": {
+        "UTF8Bytes": 20968,
+        "LF": 243,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "af683cb597eceaf8fd0f9831100f8cd7b74166b2605d811bdd69bd948ba1336c",
+        "gitBlobSHA1": "2b6493be12992cd915ec327625fee959b443fab1"
+      },
+      "freshSemanticRanges": [
+        [
+          1,
+          243
+        ]
+      ],
+      "scope": "fresh whole canonical during this author phase",
+      "currentFetch": "whole identity verification; does not by itself add semantic-read scope",
+      "commit": "2bd4c2b930c9c569578b71212c6008ee6e812621",
+      "tree": "bee5a36fdd98a853679751ce09f9e37d7357035a",
+      "actualLeafBound": true,
+      "ancestorReviewVoteAdded": false
+    },
+    {
+      "key": "CTr",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-component-containment-and-reflected-hilbert-tails.md",
+      "blob": "6e9002d5d4fcde6cc5ec0131b3ea6185c7448fc2",
+      "identity": {
+        "UTF8Bytes": 32853,
+        "LF": 296,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "2b4700ef53b23f7350392178c01fcad697ed5434e224d39924759f26ed3a6b14",
+        "gitBlobSHA1": "6e9002d5d4fcde6cc5ec0131b3ea6185c7448fc2"
+      },
+      "freshSemanticRanges": [
+        [
+          1,
+          296
+        ]
+      ],
+      "scope": "fresh whole during this author phase",
+      "currentFetch": "whole identity verification; does not by itself add semantic-read scope",
+      "commit": "2bd4c2b930c9c569578b71212c6008ee6e812621",
+      "tree": "bee5a36fdd98a853679751ce09f9e37d7357035a",
+      "actualLeafBound": true,
+      "ancestorReviewVoteAdded": false
+    },
+    {
+      "key": "XC",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/localized-source-extinction-clock.md",
+      "blob": "0a9aab05b2cf9df2afea8df3e56ef6b8ac41bb39",
+      "identity": {
+        "UTF8Bytes": 25120,
+        "LF": 308,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "7c578cdc0c9738a8bed166206bc14f431ea4c61f28207f65ba2261516920193e",
+        "gitBlobSHA1": "0a9aab05b2cf9df2afea8df3e56ef6b8ac41bb39"
+      },
+      "freshSemanticRanges": [
+        [
+          1,
+          308
+        ]
+      ],
+      "scope": "fresh whole canonical during this author phase",
+      "currentFetch": "whole identity verification; does not by itself add semantic-read scope",
+      "commit": "2bd4c2b930c9c569578b71212c6008ee6e812621",
+      "tree": "bee5a36fdd98a853679751ce09f9e37d7357035a",
+      "actualLeafBound": true,
+      "ancestorReviewVoteAdded": false
+    },
+    {
+      "key": "XCr",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-localized-source-extinction-clock.md",
+      "blob": "618aa821f5dfecbaa516fb14a83902fe0cf3a775",
+      "identity": {
+        "UTF8Bytes": 32655,
+        "LF": 316,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "cea61ac58d4d4ff2d88c4164d3fa39f8a73bb73e30ff7773226d020c82d340fc",
+        "gitBlobSHA1": "618aa821f5dfecbaa516fb14a83902fe0cf3a775"
+      },
+      "freshSemanticRanges": [
+        [
+          1,
+          316
+        ]
+      ],
+      "scope": "fresh whole during this author phase",
+      "currentFetch": "whole identity verification; does not by itself add semantic-read scope",
+      "commit": "2bd4c2b930c9c569578b71212c6008ee6e812621",
+      "tree": "bee5a36fdd98a853679751ce09f9e37d7357035a",
+      "actualLeafBound": true,
+      "ancestorReviewVoteAdded": false
+    },
+    {
+      "key": "HR",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-extinction-component-clock.md",
+      "blob": "5d28d74fb425c7f056fcde63767651c15899e00b",
+      "identity": {
+        "UTF8Bytes": 22002,
+        "LF": 271,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "2398a9fd2c8494251fcaf12338528e18045481334e16302ce5c9f1871d120f99",
+        "gitBlobSHA1": "5d28d74fb425c7f056fcde63767651c15899e00b"
+      },
+      "freshSemanticRanges": [
+        [
+          1,
+          271
+        ]
+      ],
+      "scope": "fresh whole dedup; no new review of its ancestors",
+      "currentFetch": "whole identity verification; does not by itself add semantic-read scope",
+      "commit": "2bd4c2b930c9c569578b71212c6008ee6e812621",
+      "tree": "bee5a36fdd98a853679751ce09f9e37d7357035a",
+      "actualLeafBound": true,
+      "ancestorReviewVoteAdded": false
+    },
+    {
+      "key": "ID",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-initial-source-disagreement.md",
+      "blob": "83f7f9ec5c4d028ee06396e45ce5e07b7f630f88",
+      "identity": {
+        "UTF8Bytes": 18033,
+        "LF": 302,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "0da6c83861c89458c8f50dc79cb8db7f0f578eb612495b5d2da06a6158cd92e1",
+        "gitBlobSHA1": "83f7f9ec5c4d028ee06396e45ce5e07b7f630f88"
+      },
+      "commit": "2bd4c2b930c9c569578b71212c6008ee6e812621",
+      "tree": "bee5a36fdd98a853679751ce09f9e37d7357035a",
+      "actualLeafBound": true,
+      "freshSemanticRanges": [
+        [
+          1,
+          150
+        ],
+        [
+          151,
+          302
+        ]
+      ],
+      "scope": "fresh complete semantic reading of actual canonical string",
+      "use": "Complete P37 initial-mismatch proof; dedup and scope; P39 supersedes its early-index use.",
+      "ancestorReviewVoteAdded": false
+    },
+    {
+      "key": "OC",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-original-completion-energy-audit.md",
+      "blob": "79f2f14400cfec18b23600f6f494dfbbf6b2b015",
+      "identity": {
+        "UTF8Bytes": 16855,
+        "LF": 245,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "e365c67dcc2ae7a7300d78b09122a8e4a8ffd68db2948c72299356fda8bf4a2e",
+        "gitBlobSHA1": "79f2f14400cfec18b23600f6f494dfbbf6b2b015"
+      },
+      "commit": "2bd4c2b930c9c569578b71212c6008ee6e812621",
+      "tree": "bee5a36fdd98a853679751ce09f9e37d7357035a",
+      "actualLeafBound": true,
+      "freshSemanticRanges": [
+        [
+          1,
+          125
+        ],
+        [
+          126,
+          245
+        ]
+      ],
+      "scope": "fresh complete semantic reading of actual canonical string",
+      "use": "PCC32-33 actual residual-answer completion and upper-energy direction.",
+      "ancestorReviewVoteAdded": false
+    },
+    {
+      "key": "P37r",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p37-initial-and-completion.md",
+      "blob": "26d10feb5e2aeee2b1aaa8381104ac9358a34f2e",
+      "identity": {
+        "UTF8Bytes": 24052,
+        "LF": 114,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "ffece2c0bdf22be07421c36cee5202ed58a82f95be3a0a6f114a87bc9ceaeb66",
+        "gitBlobSHA1": "26d10feb5e2aeee2b1aaa8381104ac9358a34f2e"
+      },
+      "commit": "2bd4c2b930c9c569578b71212c6008ee6e812621",
+      "tree": "bee5a36fdd98a853679751ce09f9e37d7357035a",
+      "actualLeafBound": true,
+      "freshSemanticRanges": [
+        [
+          1,
+          57
+        ],
+        [
+          58,
+          114
+        ]
+      ],
+      "scope": "fresh complete semantic reading of actual canonical string",
+      "use": "Complete existing review as source, zero new ancestor vote.",
+      "ancestorReviewVoteAdded": false
+    },
+    {
+      "key": "P37report",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-noninitial-disagreement-and-terminal-energy-2026-10-09.md",
+      "blob": "6dbefcb0ec4b67bd8057b11882edaade3c184d22",
+      "identity": {
+        "UTF8Bytes": 13240,
+        "LF": 154,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "aa27e0616fb1415cb5a67388a61a27647cad185408b2f2911f4e5291dc73b3c2",
+        "gitBlobSHA1": "6dbefcb0ec4b67bd8057b11882edaade3c184d22"
+      },
+      "commit": "2bd4c2b930c9c569578b71212c6008ee6e812621",
+      "tree": "bee5a36fdd98a853679751ce09f9e37d7357035a",
+      "actualLeafBound": true,
+      "freshSemanticRanges": [
+        [
+          1,
+          154
+        ]
+      ],
+      "scope": "fresh complete semantic reading of actual canonical string",
+      "use": "Complete receipt-stage report; version distinguished from research commit.",
+      "ancestorReviewVoteAdded": false
+    },
+    {
+      "key": "FW",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-fixed-horizon-source-disagreement.md",
+      "blob": "2f3fb34573774fcd2ba2656b312c946bdf6c307c",
+      "identity": {
+        "UTF8Bytes": 31347,
+        "LF": 366,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "253a31f8ca67c97b133b860354368e5b8ade473d269b1067cf442b3590bb2d8c",
+        "gitBlobSHA1": "2f3fb34573774fcd2ba2656b312c946bdf6c307c"
+      },
+      "commit": "2bd4c2b930c9c569578b71212c6008ee6e812621",
+      "tree": "bee5a36fdd98a853679751ce09f9e37d7357035a",
+      "actualLeafBound": true,
+      "freshSemanticRanges": [
+        [
+          1,
+          125
+        ],
+        [
+          126,
+          250
+        ],
+        [
+          251,
+          366
+        ]
+      ],
+      "scope": "fresh complete semantic reading of actual canonical string",
+      "use": "PCC29; every fixed original horizon, original-history TV map, and already published diagonal late-index mechanism.",
+      "ancestorReviewVoteAdded": false
+    },
+    {
+      "key": "VW",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fixed-window-vacuum-source-comparison.md",
+      "blob": "70a34c7a999346ad862dbaee7b529f97461aa1b8",
+      "identity": {
+        "UTF8Bytes": 16332,
+        "LF": 213,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "210458079b6baa551657bfab94349dbb883ac604ba8de23dac73b4407cc5f374",
+        "gitBlobSHA1": "70a34c7a999346ad862dbaee7b529f97461aa1b8"
+      },
+      "commit": "2bd4c2b930c9c569578b71212c6008ee6e812621",
+      "tree": "bee5a36fdd98a853679751ce09f9e37d7357035a",
+      "actualLeafBound": true,
+      "freshSemanticRanges": [
+        [
+          1,
+          110
+        ],
+        [
+          111,
+          213
+        ]
+      ],
+      "scope": "fresh complete semantic reading of actual canonical string",
+      "use": "Full actual P39 dependency; fixed-window support, shell refill and denominator controls.",
+      "ancestorReviewVoteAdded": false
+    },
+    {
+      "key": "P39r",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p39-fixed-window-disagreement.md",
+      "blob": "08948a315567c4e818008316ed02f784570cfc5f",
+      "identity": {
+        "UTF8Bytes": 24107,
+        "LF": 183,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "5fbf982e0d9cc56d1481427a8c35639c374aa9cb13dc2abb343f3fe5afa389a3",
+        "gitBlobSHA1": "08948a315567c4e818008316ed02f784570cfc5f"
+      },
+      "commit": "2bd4c2b930c9c569578b71212c6008ee6e812621",
+      "tree": "bee5a36fdd98a853679751ce09f9e37d7357035a",
+      "actualLeafBound": true,
+      "freshSemanticRanges": [
+        [
+          1,
+          95
+        ],
+        [
+          96,
+          183
+        ]
+      ],
+      "scope": "fresh complete semantic reading of actual canonical string",
+      "use": "Complete existing review with exact posted-v2 finite-box qualification; zero new ancestor vote.",
+      "ancestorReviewVoteAdded": false
+    },
+    {
+      "key": "P39report",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-fixed-horizon-disagreement-2026-10-09.md",
+      "blob": "efdb028ea3eea8d99524676f6bf76fed1c1b6684",
+      "identity": {
+        "UTF8Bytes": 16320,
+        "LF": 239,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "9adcd3425564445c0a2c276ee3ed3f5ba2a374fec518ed935b761eb95ec1c140",
+        "gitBlobSHA1": "efdb028ea3eea8d99524676f6bf76fed1c1b6684"
+      },
+      "commit": "2bd4c2b930c9c569578b71212c6008ee6e812621",
+      "tree": "bee5a36fdd98a853679751ce09f9e37d7357035a",
+      "actualLeafBound": true,
+      "freshSemanticRanges": [
+        [
+          1,
+          239
+        ]
+      ],
+      "scope": "fresh complete semantic reading of actual canonical string",
+      "use": "Complete report; late-index source priority and unpublished terminal-trial attempt kept separate.",
+      "ancestorReviewVoteAdded": false
+    }
+  ],
+  "background_dedup_reads": [
+    {
+      "key": "UG",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/ambient-core-restoration-and-discounted-kl.md",
+      "blob": "14be897ab93926f62ad3470e666fe7a1ee3681bc",
+      "Bytes": 24453,
+      "LF": 242,
+      "SHA256": "524e7ac09264c07b1b512c079d6acd658ad20ebb3d91cdb08c3c849bc43ff05b",
+      "range": [
+        1,
+        242
+      ],
+      "semanticScope": "whole read earlier in this same author phase, completed by 04:15:49 UTC",
+      "role": "dedup/background only; no new PCC inequality depends on a UG/DG discounted-KL theorem",
+      "identityOrigin": "retained earlier actual fetch and identity record; not newly computed in this metadata call"
+    },
+    {
+      "key": "UG-review",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-ambient-core-restoration-and-discounted-kl.md",
+      "blob": "b916af904542449c5e0600748b57e8fa26c80938",
+      "Bytes": 21578,
+      "LF": 145,
+      "SHA256": "edae6776fa7e5f4a1314eb55163f09665183c72d6a8aa9a4f4532bcac396bd63",
+      "range": [
+        1,
+        145
+      ],
+      "semanticScope": "whole read earlier in this same author phase, completed by 04:15:49 UTC",
+      "role": "dedup/background only; no new PCC inequality depends on a UG/DG discounted-KL theorem",
+      "identityOrigin": "retained earlier actual fetch and identity record; not newly computed in this metadata call"
+    },
+    {
+      "key": "DG",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/linear-finite-deletion-and-core-kl.md",
+      "blob": "3ffb79bff0b468a282d36d03943bf476d915d9ab",
+      "Bytes": 20822,
+      "LF": 201,
+      "SHA256": "e85e53cc36c14af397580f2f9ea161e209e6402939eaec2e690ff39e416eab36",
+      "range": [
+        1,
+        201
+      ],
+      "semanticScope": "whole read earlier in this same author phase, completed by 04:15:49 UTC",
+      "role": "dedup/background only; no new PCC inequality depends on a UG/DG discounted-KL theorem",
+      "identityOrigin": "retained earlier actual fetch and identity record; not newly computed in this metadata call"
+    },
+    {
+      "key": "DG-review",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-linear-finite-deletion-and-core-kl.md",
+      "blob": "bea19b95386fbb935316d52dce0981c0d3e17168",
+      "Bytes": 18446,
+      "LF": 139,
+      "SHA256": "b5ab4b31697494cc4b446bb95ef96f1f86c2f1f45b128105aac900e2513ca5d7",
+      "range": [
+        1,
+        139
+      ],
+      "semanticScope": "whole read earlier in this same author phase, completed by 04:15:49 UTC",
+      "role": "dedup/background only; no new PCC inequality depends on a UG/DG discounted-KL theorem",
+      "identityOrigin": "retained earlier actual fetch and identity record; not newly computed in this metadata call"
+    },
+    {
+      "key": "UG-DG-report",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-unguarded-finite-deletion-2026-10-09.md",
+      "blob": "2a885b00af70d5364d1f538cbe0460750c81d5e2",
+      "Bytes": 12593,
+      "LF": 156,
+      "SHA256": "ed4ff27a43935b68c4bb7ac8852dc09149789728cc871ad17e768fbbd2d0f1a4",
+      "range": [
+        1,
+        156
+      ],
+      "semanticScope": "whole read earlier in this same author phase, completed by 04:15:49 UTC",
+      "role": "dedup/background only; no new PCC inequality depends on a UG/DG discounted-KL theorem",
+      "identityOrigin": "retained earlier actual fetch and identity record; not newly computed in this metadata call"
+    }
+  ],
+  "retained_source_intake_card": {
+    "main_blob": "7aa33b5678224de7147dbc37d257ddf3df64b2cd",
+    "main_Bytes": 12938,
+    "main_LF": 177,
+    "main_SHA256": "11b59bdcfd98bfe927714f7377e3d826e037cc38a9d33e6fb6d6137f7b77c9b6",
+    "metadata_blob": "470c7964bc96189b719869d01939ff45a2156ce7",
+    "metadata_Bytes": 29736,
+    "metadata_LF": 676,
+    "metadata_SHA256": "a7e3bacd3e6b525f7f9122caa94ac8cf60b235e66ac609065886d2428674dc90",
+    "scope": "Earlier personal complete CP/KR/CO/P34 intake retained unchanged; main card177 LF freshly reread in this author phase. Individual KR/CO bodies/reviews not newly semantically reread for PCC and not new theorem premises.",
+    "new_ancestor_review_vote": false
+  },
+  "bounded_other_dedup_scope": [
+    {
+      "blob": "00033e30d872de8bd93b3873be65ddfb92379d20",
+      "title": "weighted-clock-source-mass",
+      "whole_file_LF": 331,
+      "fresh_semantic_range": [
+        1,
+        55
+      ],
+      "additional_literal_search_lines": [
+        100,
+        157,
+        252,
+        254,
+        306,
+        310,
+        316
+      ],
+      "use": "navigation/dedup only, not premise"
+    },
+    {
+      "blob": "79563a40dd2a9254b457d831afe2876be95129a6",
+      "title": "source-occupation-resolvent",
+      "whole_file_LF": 266,
+      "fresh_semantic_range": [
+        1,
+        50
+      ],
+      "use": "navigation/dedup only, not premise"
+    },
+    {
+      "blob": "c63824888ac55f4063728e43da1e10a592d3295f",
+      "title": "critical-collision-occupation-budget",
+      "whole_file_LF": 382,
+      "fresh_semantic_range": [
+        1,
+        50
+      ],
+      "use": "navigation/dedup only, not premise"
+    },
+    {
+      "blob": "3571a9631fc76917a80bf74ad92fb48e89237c91",
+      "title": "positive-source-clock-and-defect-adoption",
+      "whole_file_LF": 293,
+      "fresh_semantic_range": [
+        1,
+        50
+      ],
+      "use": "navigation/dedup only, not premise"
+    }
+  ],
+  "external_primary_scope": {
+    "fresh_primary_webpage_or_paper_read_in_PCC": false,
+    "CT_XC_KS": "Existing stated ADS/ADC/MMS primary ancestry remains at those completely read source proofs/reviews; no fresh recursive primary audit.",
+    "FW": "Adopted through actual whole FW366, VW213 and review183. Posted Panis v2 Theorems2.5/3.1 fixed-window qualitative input and review's mandatory finite Lambda_M maximum replacing printed Lambda_m in (5.23) are retained. No verified journal status, arbitrary-multisource mixing, d3 rate, d>=4 connection or susceptibility theorem is added.",
+    "P37_ID": "Whole ID302/review114 read, but no new original ADC additive-gradient primary audit. P39 supersedes the initial-only early-horizon input."
+  },
+  "scope_and_quantifiers": {
+    "finite_clock": "Any connected finite free graph of max degree d_*<=6, nonnegative nonzero source, complete nominal killed query record. Source/current labels may coincide.",
+    "critical_clock": "Actual original critical cubic free currents; fixed physical sources first, free outer boxes, full nonnegative l1 Gaussian at fixed real R, then scale limits. Only an upper inequality uses finite-path Fatou; no nonlocal connection convergence assumption.",
+    "capture_family": "R tends to infinity with delta_R>0 tending to zero and uniform original initial ||xi||_p<=B_p, 1<p<2. The h=0 amplitude/space/clock capture does not additionally invoke FW.",
+    "late_capture": "Same original H/IP-H family in PCC7 plus delta collapse. Use completed FW fixed-horizon theorem for the actual fixed-Lambda history map, then its qualitative deterministic diagonal. No new subsequence or rate.",
+    "core": "Any prefix-measurable CP-consistent connected target-retaining core with B0=G, finitely many actual one-vertex erasures at each finite prefix. Both source correlations are taken on B_k-e before optional post-answer erasure.",
+    "observation": "Original NS union-priority record; fixed Lambda crossing first, common T next, prospective covariance guard next, then original answer. Last crossing answer is retained. Equality thresholds are allowed.",
+    "normalization": "Complete finite source law bar N has mass c=3-2delta; its stopped law N is cQ, with proper R=r/G0. Conditional density at fixed marks is R/xi. P initial marks remain pi_ab tensor pi_xy.",
+    "same_law_limits": "No MC matching law, TIP source law, CP killed reciprocal reference or successful conditional Q from CR notation is silently substituted."
+  },
+  "claim_self_review": [
+    {
+      "labels": "PCC1-PCC7",
+      "checks": "Original V, pi, four marks including coincidences; complete finite source measure and its cQ normalization; proper UI terminal density; ordinary loss; exact CR priority; uniform initial Lp; explicit same original H envelope."
+    },
+    {
+      "labels": "PCC8-PCC10",
+      "checks": "Full common recursion, supported branches, UI by xi, finite mass and crossing lower bound; conditional remaining loss at first predictable hit; N and P/Holder directions. Inherited FD credited."
+    },
+    {
+      "labels": "PCC11-PCC16",
+      "checks": "Finite labeled-copy connection identity for arbitrary even S; r=z and coincident marks; full four-mark contraction F_z E(M^3 sigma_z)/V²; four-point sum3VF_z; two-root union factor6; maxdegree origins and killing query; finite-path critical upper passage and nonnegative source restoration; full Gaussian and local cube occupation; actual-N clock first-hit tail."
+    },
+    {
+      "labels": "PCC17-PCC19",
+      "checks": "Actual CP factorization and exterior/forced zero TV; new projected gate connects by unread first-current support to an already rooted nominal source under both source laws; infinite-piece proof uses finite positive components; complete labeled-component escape through finite witnesses; predictable first failure uses proper N."
+    },
+    {
+      "labels": "PCC20-PCC23",
+      "checks": "Projected core actual p,q,r; original target cancellation; pre-erasure max(a,b) square moment; common exterior factor not discarded after erasure; canonical coefficients and determinant; zero-J convention; finite canonical-fraction payment and transverse inequality."
+    },
+    {
+      "labels": "PCC24-PCC28",
+      "checks": "Small kernel difference is paid using original P local occupation and live L<=Lambda; finite union bound with overlapping errors; exact delta coefficient3+3Lambda+2t^-2 at rho=eta=1/2; fixed constants chosen before scale."
+    },
+    {
+      "labels": "PCC29-PCC31",
+      "checks": "FW23's deterministic local-history TV bound independent of CR thresholds applies to fixed Lambda; late index attributed to FW; diagonal only after each fixed horizon; Holder hit remains original P; raw index upper follows past-origin localization and Gaussian clock. No prescribed growth rate."
+    },
+    {
+      "labels": "PCC32-PCC33 and boundary paragraphs",
+      "checks": "Terminal lift uses actual Lk-Lk+1, not predictable compensator with future score; original active energy is only upper-bounded; no odd-spin signal inference; no full KL/inverse-source/cost payment; entire capture theorem restricted to original NS."
+    }
+  ],
+  "new_result_boundaries": [
+    "Clock pays deterministic nonnegative spatial weights under bar N, including collision sector; it does not pay a general history-dependent inverse-source weight.",
+    "Canonical/exterior/covariance paid pieces are finite D masses, not a subtraction from possibly infinite entropy.",
+    "Positive response means genuine conditional parity-kernel difference and projected transverse proportion. It is not a legal positive spin probe.",
+    "FW fixed-horizon and late-index results are upstream, not a PCC novelty claim.",
+    "The one-visit clock argument is policy-independent given charged origins/unread edges; original NS success and FW capture are not automatically transferred to TIP.",
+    "No uniform fourth-deficit floor, all-real field limit, fixed pure-power normalization, or complete non-Gaussian conformal-limit theorem is claimed."
+  ],
+  "identity_protocol": {
+    "author_written_fresh_helper": true,
+    "received_helper_executed": false,
+    "metadata_only": true,
+    "helper_source_identity": {
+      "UTF8Bytes": 3137,
+      "LF": 15,
+      "CR": 0,
+      "trailingLF": false,
+      "SHA256": "89e3d1f76478a0d20e5da9ed7434f9f2f78d16a31729a6ee220dfb890e66d975",
+      "gitBlobSHA1": "c5e84fc49fd3392da03f9758849f24b3e80c20c5"
+    },
+    "helper_source_not_uploaded_as_blob": true,
+    "calibration": [
+      {
+        "text": "",
+        "identity": {
+          "UTF8Bytes": 0,
+          "LF": 0,
+          "CR": 0,
+          "trailingLF": false,
+          "SHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "gitBlobSHA1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+        }
+      },
+      {
+        "text": "abc",
+        "identity": {
+          "UTF8Bytes": 3,
+          "LF": 0,
+          "CR": 0,
+          "trailingLF": false,
+          "SHA256": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+          "gitBlobSHA1": "f2ba8f84ab5c1bce84a7b441cb1959cfc7093b7f"
+        }
+      },
+      {
+        "text": "a\n",
+        "identity": {
+          "UTF8Bytes": 2,
+          "LF": 1,
+          "CR": 0,
+          "trailingLF": true,
+          "SHA256": "87428fc522803d31065e7bce3cf03fe475096631e5e07bbd7a0fde60c4cf25c7",
+          "gitBlobSHA1": "78981922613b2afb6025042ff6bd878ac1994e85"
+        }
+      },
+      {
+        "text": "😀\n",
+        "identity": {
+          "UTF8Bytes": 5,
+          "LF": 1,
+          "CR": 0,
+          "trailingLF": true,
+          "SHA256": "d744e0ee836148320d73e0d69631b60cc9eb4ec732cf9d78afd0d70661fcff31",
+          "gitBlobSHA1": "b41d3dbc54bd11bd42b47123dd20d9527191493d"
+        }
+      }
+    ],
+    "known_reference_checks": "SHA256(empty), SHA256(abc), Git empty blob and Git abc blob match standard vectors. UTF8/LF calibration also includes a newline and astral Unicode. Computed Git blob hashes equal all actual remote source/main blob responses.",
+    "whole_string_readback_required": true,
+    "counts": "UTF8 encoded bytes; literal LF and CR code points; trailingLF boolean; SHA256 raw UTF8; Git SHA1 over blob header plus exact UTF8.",
+    "no_mathematical_program_or_numerics": true
+  },
+  "preservation": {
+    "old_author_or_review_blob_changed": false,
+    "filesystem_used": false,
+    "shell_used": false,
+    "received_code_executed": false,
+    "mathematical_checker_used": false,
+    "peer_file_modified": false,
+    "canonical_path_written": false,
+    "tree_or_ref_mutated": false,
+    "forum_or_external_message_sent": false,
+    "new_artifact_type": "two new own logical immutable orphan blobs",
+    "independent_review": "not yet performed for PCC; author self-review is not an independent vote"
+  }
+}

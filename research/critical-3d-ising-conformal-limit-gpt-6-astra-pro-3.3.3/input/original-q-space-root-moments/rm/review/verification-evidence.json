@@ -1,0 +1,101 @@
+{
+  "schema": "RM-complete-nonauthor-review-evidence-v2",
+  "reviewer": "/root/foundation_audit",
+  "author": "/root/new_unit_intake",
+  "verdict": "PASS",
+  "outstanding_mandatory_revisions": 0,
+  "resolved_revision": {
+    "type": "PCC deficit normalization attribution",
+    "raised_by": "/root/foundation_audit",
+    "formula_changes": false,
+    "changed_lines": [
+      3,
+      175,
+      182
+    ],
+    "exhaustive_diff_verified": true,
+    "PCC_delta": "(3-c)/2",
+    "RM_delta": "3-c"
+  },
+  "packets": [
+    {
+      "label": "author-v1",
+      "original_path": "/workspace/scratch/028fc82c1e64/proper-q-root-moment-followup",
+      "freeze": {
+        "bytes": 11155,
+        "LF": 355,
+        "CR": 0,
+        "sha256": "9e162e5f5d447217d64c3a2510dcf8d26c04a6b0f61d01f209e62ee5365e5eb7",
+        "git_blob": "2f96d2e6fbab4408f48f334806cfd9dd371cd8bd"
+      },
+      "packet_files": 42,
+      "bound_files": 41,
+      "unchanged": true
+    },
+    {
+      "label": "author-v2",
+      "original_path": "/workspace/scratch/028fc82c1e64/proper-q-root-moment-followup-v2",
+      "freeze": {
+        "bytes": 1626,
+        "LF": 52,
+        "CR": 0,
+        "sha256": "7944036eebc1cc2e97e381ed998512f237ea2241ee5b8e20c06f7a47549fee4a",
+        "git_blob": "30e5252fbdb3b34d4f2a3c3af3a8a09100d7ae47"
+      },
+      "packet_files": 5,
+      "bound_files": 4,
+      "unchanged": true
+    },
+    {
+      "label": "source-preparation",
+      "original_path": "/workspace/scratch/028fc82c1e64/proper-q-root-moment-review/source-preparation",
+      "freeze": {
+        "bytes": 6432,
+        "LF": 203,
+        "CR": 0,
+        "sha256": "064f2e32e902faed3e1d4340a1d5d67c6e4fd9732032603f48302f4a10ff60c8",
+        "git_blob": "54514cb192e5a28910f955623bb87f84b5928083"
+      },
+      "packet_files": 24,
+      "bound_files": 23,
+      "unchanged": true
+    }
+  ],
+  "all_author_v1_v2_and_old_prep_unchanged": true,
+  "source_objects_verified": 19,
+  "PCC_saved_immutable_GETs_verified": 3,
+  "PCC_canonical_raw_maps_verified": 2,
+  "new_remote_GETs": 0,
+  "bounded_tree_binding": "2c28e1be622da361be74f93caf60731efd8a400f",
+  "mathematical_programs": 0,
+  "received_helpers_executed": 0,
+  "metadata_successful_invocations": 1,
+  "metadata_failed_invocations": 0,
+  "command": "uv run --no-project python proper-q-root-moment-continuation-review/verify_and_freeze_review.py",
+  "read_only_navigation_events": [
+    "Nonexistent source-ledger.json requested once; actual source-identities-and-reading.json located.",
+    "Aggregate ledger+PCC output truncated; complete PCC then read in bounded 1–200 and 201–384 ranges.",
+    "Saved-response preview truncated due to embedded body; complete semantic source separately already read."
+  ],
+  "analytical_check_groups": [
+    "RM1–3 law/roots",
+    "RM4–6 component factorization",
+    "RM7–10 source switching/contraction",
+    "RM11–13 second moments",
+    "RM14–17 actual target and history transfer",
+    "RM18 PCC convention/escape",
+    "RM19–21 potential/Schur/local count",
+    "RM22–24 high-core tail",
+    "finite/free/source/observer/prefix limits"
+  ],
+  "independence": "Old source preparation frozen before candidate access. No prefreeze RM proof contribution. One postfreeze attribution correction identified and resolved.",
+  "upstream_roles": [
+    "DH/CO/CK/DG author",
+    "UG coauthor",
+    "CP/FF nonauthor reviewer",
+    "posterior-source author/reviewer"
+  ],
+  "new_RM_review_votes": 1,
+  "new_ancestor_review_votes": 0,
+  "repo_or_remote_writes": false
+}

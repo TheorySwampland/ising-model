@@ -1,0 +1,83 @@
+L1404: ## Appendix A Appendix
+L1405: ### A.1 Random currents’s partial monotonicity statements
+L1406: An inconvenient feature of the random current representation is the lack of an FKG-type monotonicity, as the one valid for the Fortuin-Kasteleyn random cluster models (cf. [【228†25】]). The addition of a pair of sources may enhance the configuration, e.g. forcing a long line where such were rare, but in some situations it may facilitate a split in a connecting line, thereby reducing the current’s connectivity properties.
+L1407: Nevertheless, some monotonicity properties can still be found, and are used in our analysis.
+L1408: In this section, we set $\sigma_{A}$ for the product of the spins in $A$ and write ${\bf C}_{\mathbf{n}}(S)=\cup_{x\in S}{\bf C}_{\mathbf{n}}(x)$.
+L1409: ###### Lemma A.1
+L1410: 
+L1411: Let $A,B,S$ be subsets of $\Lambda$ and $F$ a non-negative function defined over pairs of currents, which is determined by just the values of $(\mathbf{n}_{1},\mathbf{n}_{2})$ along the edges touching the connected cluster ${\bf C}_{\mathbf{n}_{1}+\mathbf{n}_{2}}(S)$ and such that $F(\mathbf{n}_{1},\mathbf{n}_{2})=0$ whenever that cluster intersects $B$ and $(\partial\mathbf{n}_{1},\partial\mathbf{n}_{2})=(A,B)$. Then
+L1412:  | $\displaystyle\,{\bf E}^{A,B}_{\Lambda,\beta}[F(\mathbf{n}_{1},\mathbf{n}_{2})]={\bf E}^{A,\emptyset}_{\Lambda,\beta}[F(\mathbf{n}_{1},\mathbf{n}_{2})\frac{\langle\sigma_{B}\rangle_{\Lambda\setminus{\bf C}_{\mathbf{n}_{1}+\mathbf{n}_{2}}(S),\beta}}{\langle\sigma_{B}\rangle_{\Lambda,\beta}}]\leq{\bf E}^{A,\emptyset}_{\Lambda,\beta}[F(\mathbf{n}_{1},\mathbf{n}_{2})].$  |  | (A.1)
+L1413: #### Proof
+L1414: 
+L1415: The second inequality is a trivial application of Griffiths’ inequality [【138†22】]. The first one is proven by a fairly straightforward manipulation involving currents that we now present. We drop $\beta$ from the notation. Fix $T\subset\Lambda$ not intersection $B$ and choose $F$ given by
+L1416: 
+L1417:  | $$F(\mathbf{n}_{1},\mathbf{n}_{2}):=\mathbb{I}[{\bf C}_{\mathbf{n}_{1}+\mathbf{n}_{2}}(S)=T]\,\mathbb{I}[\mathbf{n}_{1}=\mathbf{n}]\,\mathbb{I}[\mathbf{n}_{2}=\mathbf{m}\text{ on }T]$$  |  | (A.2)
+L1418: for $\mathbf{n}$ and $\mathbf{m}$ currents on $\Lambda$ and $T$ respectively. For such a choice of function, we find that
+L1419:  | $\displaystyle\langle\sigma_{A}\rangle_{\Lambda}\langle\sigma_{B}\rangle_{\Lambda}\,{\bf E}^{A,B}_{\Lambda}[F(\mathbf{n}_{1},\mathbf{n}_{2})]$  | $\displaystyle=\frac{4^{|\Lambda|}}{Z(\Lambda,\beta)^{2}}\sum_{\mathbf{n}_{1}:\partial\mathbf{n}_{1}=A}\sum_{\mathbf{n}_{2}:\partial\mathbf{n}_{2}=B}F(\mathbf{n}_{1},\mathbf{n}_{2})w(\mathbf{n}_{1})w(\mathbf{n}_{2})$  |
+L1420:  |  | $\displaystyle=\frac{4^{|\Lambda|}w(\mathbf{n})w(\mathbf{m})}{Z(\Lambda,\beta)^{2}}\sum_{\mathbf{n}_{2}^{\prime}:\partial\mathbf{n}_{2}^{\prime}=B}w(\mathbf{n}_{2})$  |
+L1421:  |  | $\displaystyle=\frac{4^{|\Lambda|}w(\mathbf{n})w(\mathbf{m})}{Z(\Lambda,\beta)^{2}}\langle\sigma_{B}\rangle_{\Lambda\setminus T}\sum_{\mathbf{n}_{2}^{\prime}:\partial\mathbf{n}^{\prime}_{2}=\emptyset}w(\mathbf{n}_{2})$  |
+L1422:  |  | $\displaystyle=\langle\sigma_{A}\rangle_{\Lambda}\langle\sigma_{B}\rangle_{\Lambda\setminus T}\,{\bf E}^{A,\emptyset}_{\Lambda}[F(\mathbf{n}_{1},\mathbf{n}_{2})],$  |  | (A.3)
+L1423: where $\mathbf{n}^{\prime}_{2}$ is referring to a current on $\Lambda\setminus T$. In the second line, we used that for $F(\mathbf{n}_{1},\mathbf{n}_{2})$ to be non-zero, $\mathbf{n}_{1}$ must be equal to $\mathbf{n}$ and $\mathbf{n}_{2}$ be decomposed into the current $\mathbf{m}$ on $T$ and a current $\mathbf{n}^{\prime}_{2}$ outside $T$ (also, $\mathbf{n}_{2}(x,y)$ is equal to zero for every $x\in T$ and $y\notin T$).
+L1424: In the last line, we skipped the steps corresponding to going backward line to line to end up with ${\bf E}^{A,\emptyset}_{\Lambda}[F(\mathbf{n}_{1},\mathbf{n}_{2})]$.
+L1425: The proof follows readily for every function $F$ satisfying the assumptions of the lemma. Also, we obtain the result on $\mathbb{Z}^{d}$ by letting $\Lambda$ tend to $\mathbb{Z}^{d}$. $\square$
+L1426: 
+L1427: An interesting application of the lemma is the following pair of disentangling bounds. The first inequality appeared in [【80†1】, Proposition 5.2], the second is new.
+L1428: ###### Corollary A.2
+L1429: 
+L1430: For every $\beta>0$, every four vertices $x,y,z,t\in\mathbb{Z}^{d}$ and every set $S\subset\mathbb{Z}^{d}$,
+L1431:  | $\displaystyle{\bf P}^{xy,zt}_{\beta}[{\bf C}_{\mathbf{n}_{1}+\mathbf{n}_{2}}(x)\cap{\bf C}_{\mathbf{n}_{1}+\mathbf{n}_{2}}(z)\neq\emptyset]$  | $\displaystyle\leq{\bf P}^{xy,\emptyset,zt}_{\beta}[{\bf C}_{\mathbf{n}_{1}+\mathbf{n}_{2}}(x)\cap{\bf C}_{\mathbf{n}_{3}}(z)\neq\emptyset],$  |  | (A.4)
+L1432:  | $\displaystyle{\bf P}^{0x,0z,\emptyset,\emptyset}_{\beta}[{\bf C}_{\mathbf{n}_{1}+\mathbf{n}_{3}}(0)\cap{\bf C}_{\mathbf{n}_{2}+\mathbf{n}_{4}}(0)\cap S\neq\emptyset]$  | $\displaystyle\leq{\bf P}^{0x,0z,0y,0t}_{\beta}[{\bf C}_{\mathbf{n}_{1}+\mathbf{n}_{3}}(0)\cap{\bf C}_{\mathbf{n}_{2}+\mathbf{n}_{4}}(0)\cap S\neq\emptyset].$  |  | (A.5)
+L1433: #### Proof
+L1434: 
+L1435: Fix $\beta>0$, $\Lambda$ finite (the claim will then follow by letting $\Lambda$ tend to $\mathbb{Z}^{d}$) and drop $\beta$ from the notation. For the first identity, introduce the random variable
+L1436: 
+L1437:  | $${\bf C}={\bf C}(\mathbf{n}_{1},\mathbf{n}_{2},\mathbf{n}_{3}):={\bf C}_{\mathbf{n}_{3}}({\bf C}_{\mathbf{n}_{1}+\mathbf{n}_{2}}(x)).$$  |  | (A.6)
+L1438: Lemma 【229†A.1】 applied in the first and third lines, Griffiths’ inequality [【138†22】], and the trivial inclusion ${\bf C}_{\mathbf{n}_{1}+\mathbf{n}_{2}}(x)\subset{\bf C}$ in the second, give
+L1439:  | $\displaystyle{\bf P}^{xy,zt}_{\Lambda}[{\bf C}_{\mathbf{n}_{1}+\mathbf{n}_{2}}(x)\cap{\bf C}_{\mathbf{n}_{1}+\mathbf{n}_{2}}(z)=\emptyset]$  | $\displaystyle={\bf E}^{xy,\emptyset}_{\Lambda}\Big[\mathbb{I}[z,t\notin{\bf C}_{\mathbf{n}_{1}+\mathbf{n}_{2}}(x)]\frac{\langle\sigma_{z}\sigma_{t}\rangle_{\Lambda\setminus{\bf C}_{\mathbf{n}_{1}+\mathbf{n}_{2}}(x)}}{\langle\sigma_{z}\sigma_{t}\rangle_{\Lambda}}\Big]$  |
+L1440:  |  | $\displaystyle\geq{\bf E}^{xy,\emptyset,\emptyset}_{\Lambda}\Big[\mathbb{I}[z,t\notin{\bf C}]\frac{\langle\sigma_{z}\sigma_{t}\rangle_{\Lambda\setminus{\bf C}}}{\langle\sigma_{z}\sigma_{t}\rangle_{\Lambda}}\Big]$  |
+L1441:  |  | $\displaystyle={\bf P}^{xy,\emptyset,zt}_{\Lambda}[z,t\notin{\bf C}],$  |  | (A.7)
+L1442: which gives the first inequality.
+L1443: 
+L1444: The second identity requires two successive applications of Lemma 【229†A.1】. First, conditioning on $\mathbf{n}_{2}+\mathbf{n}_{4}$, the proposition applied to $\mathbf{S}:={\bf C}_{\mathbf{n}_{2}+\mathbf{n}_{4}}(0)\cap S$ gives
+L1445:  | $${\bf P}^{0x,0z,\emptyset,0t}_{\Lambda}[{\bf C}_{\mathbf{n}_{1}+\mathbf{n}_{3}}(0)\cap{\bf C}_{\mathbf{n}_{2}+\mathbf{n}_{4}}(0)\cap S\neq\emptyset]\leq{\bf P}^{0x,0z,0y,0t}_{\Lambda}[{\bf C}_{\mathbf{n}_{1}+\mathbf{n}_{3}}(0)\cap{\bf C}_{\mathbf{n}_{2}+\mathbf{n}_{4}}(0)\cap S\neq\emptyset].$$  |  | (A.8)
+L1446: 
+L1447: Similarly, conditioning on $\mathbf{n}_{1}+\mathbf{n}_{3}$, the proposition applied to $\mathbf{S}^{\prime}:={\bf C}_{\mathbf{n}_{1}+\mathbf{n}_{3}}(0)\cap S$ gives
+L1448:  | $${\bf P}^{0x,0z,\emptyset,\emptyset}_{\Lambda}[{\bf C}_{\mathbf{n}_{1}+\mathbf{n}_{3}}(0)\cap{\bf C}_{\mathbf{n}_{2}+\mathbf{n}_{4}}(0)\cap S\neq\emptyset]\leq{\bf P}^{0x,0z,\emptyset,0t}_{\Lambda}[{\bf C}_{\mathbf{n}_{1}+\mathbf{n}_{3}}(0)\cap{\bf C}_{\mathbf{n}_{2}+\mathbf{n}_{4}}(0)\cap S\neq\emptyset],$$  |  | (A.9)
+L1449: 
+L1450: thus concluding the proof. $\square$
+L1451: ### A.2 Multi-point connectivity probabilities
+L1452: 
+L1453: The following two relations facilitate the derivation of estimates guided by the random walk analogy.
+L1454: ###### Proposition A.3
+L1455: 
+L1456: For every $x,u,v\in\mathbb{Z}^{d}$, we have that
+L1457:  | $\displaystyle{\bf P}^{0x,\emptyset}_{\beta}[u\stackrel{{\scriptstyle\mathbf{n}_{1}+\mathbf{n}_{2}}}{{\longleftrightarrow}}0]$  | $\displaystyle=\frac{\langle\sigma_{0}\sigma_{u}\rangle_{\beta}\langle\sigma_{u}\sigma_{x}\rangle_{\beta}}{\langle\sigma_{0}\sigma_{x}\rangle_{\beta}},$  |  | (A.10)
+L1458:  | $\displaystyle{\bf P}^{0x,\emptyset}_{\beta}[u,v\stackrel{{\scriptstyle\mathbf{n}_{1}+\mathbf{n}_{2}}}{{\longleftrightarrow}}0]$  | $\displaystyle\leq\frac{\langle\sigma_{0}\sigma_{v}\rangle_{\beta}\langle\sigma_{v}\sigma_{u}\rangle_{\beta}\langle\sigma_{u}\sigma_{x}\rangle_{\beta}}{\langle\sigma_{0}\sigma_{x}\rangle_{\beta}}+\frac{\langle\sigma_{0}\sigma_{u}\rangle_{\beta}\langle\sigma_{u}\sigma_{v}\rangle_{\beta}\langle\sigma_{v}\sigma_{x}\rangle_{\beta}}{\langle\sigma_{0}\sigma_{x}\rangle_{\beta}}.$  |  | (A.11)
+L1459: The equality (【132†A.10】) is a direct consequence of the switching lemma and has been used several times in the past. The inequality (【200†A.11】) is an important new addition, which is proven below. Its structure suggests a more general $k$-step random walk type bound, but the present proof does not extend to $k>2$.
+L1460: In particular, if a $k$-step bound could be proven for every $k$, it would improve the concentration estimate for ${\bf N}$ in the proof of mixing from an inverse logarithmic bound to a small polynomial one, which would translate into a similar bound for the mixing property which may be very useful for the study of the critical regime. Note that this would not improve the log correction in our result since the intersection property also requires the $\ell_{k}$ to grow fast.
+L1461: #### Proof
+L1462: 
+L1463: Fix $\beta>0$ and drop it from the notation. We work with finite $\Lambda$ and then take the limit as $\Lambda$ tends to $\mathbb{Z}^{d}$. In the whole proof, $\longleftrightarrow$ denotes the connection in $\mathbf{n}_{1}+\mathbf{n}_{2}$, and $\not\longleftrightarrow$ denotes the absence of connection. As mentioned above, (【132†A.10】) follows readily from the switching lemma. To prove (【200†A.11】), use the switching lemma to find
+L1464:  | $\displaystyle{\bf P}^{0x,\emptyset}_{\Lambda}[u,v\longleftrightarrow 0]$  | $\displaystyle=\frac{\langle\sigma_{0}\sigma_{u}\rangle_{\Lambda}\langle\sigma_{u}\sigma_{x}\rangle_{\Lambda}}{\langle\sigma_{0}\sigma_{x}\rangle_{\Lambda}}{\bf P}^{0u,ux}_{\Lambda}[v\longleftrightarrow u].$  |  | (A.12)
+L1465: 
+L1466: Then, our goal is to show that
+L1467:  | $\displaystyle{\bf P}^{0u,ux}_{\Lambda}[v\longleftrightarrow u]$  | $\displaystyle\leq{\bf P}^{0u,\emptyset}_{\Lambda}[v\longleftrightarrow u]+{\bf P}^{\emptyset,ux}_{\Lambda}[v\longleftrightarrow u]-{\bf P}^{\emptyset,\emptyset}_{\Lambda}[v\longleftrightarrow u]$  |  | (A.13)
+L1468: which implies (【200†A.11】) readily using (【132†A.10】). In order to show (【230†A.13】), set ${\bf C}={\bf C}_{\mathbf{n}_{1}+\mathbf{n}_{2}}(v)$ and apply Lemma 【229†A.1】 to $F(\mathbf{n}_{1},\mathbf{n}_{2}):=\mathbb{I}[u\not\longleftrightarrow v]$ to obtain
+L1469:  | $\displaystyle{\bf P}^{0u,ux}_{\Lambda}[u\not\longleftrightarrow v]$  | $\displaystyle={\bf E}^{0u,\emptyset}_{\Lambda}\Big[\mathbb{I}[u\not\longleftrightarrow v]\frac{\langle\sigma_{0}\sigma_{y}\rangle_{\Lambda\setminus{\bf C}}}{\langle\sigma_{0}\sigma_{y}\rangle_{\Lambda}}\Big].$  |  | (A.14)
+L1470: 
+L1471: Next, apply Lemma 【229†A.1】 to
+L1472:  | $$F(\mathbf{n}_{1},\mathbf{n}_{2}):=\mathbb{I}[u\not\longleftrightarrow v]\Big(1-\frac{\langle\sigma_{0}\sigma_{x}\rangle_{\Lambda\setminus{\bf C}}}{\langle\sigma_{0}\sigma_{x}\rangle_{\Lambda}}\Big)\geq 0$$  |  | (A.15)
+L1473: 
+L1474: (the inequality is due to Griffiths’ inequality [【138†22】]) to obtain (【230†A.13】) thanks to the following inequalities
+L1475:  | $\displaystyle{\bf P}^{0x,\emptyset}_{\Lambda}[u\not\longleftrightarrow v]-{\bf P}^{0x,0y}_{\Lambda}[u\not\longleftrightarrow v]$  | $\displaystyle={\bf E}^{0x,\emptyset}_{\Lambda}[F(\mathbf{n}_{1},\mathbf{n}_{2})]={\bf E}^{\emptyset,\emptyset}_{\Lambda}\Big[F(\mathbf{n}_{1},\mathbf{n}_{2})\frac{\langle\sigma_{0}\sigma_{x}\rangle_{\Lambda\setminus{\bf C}}}{\langle\sigma_{0}\sigma_{x}\rangle_{\Lambda}}\Big]$  |
+L1476:  |  | $\displaystyle\leq{\bf E}^{\emptyset,\emptyset}_{\Lambda}[F(\mathbf{n}_{1},\mathbf{n}_{2})]={\bf P}^{\emptyset,\emptyset}_{\Lambda}[u\not\longleftrightarrow v]-{\bf P}^{\emptyset,0y}_{\Lambda}[u\not\longleftrightarrow v].$  |  | (A.16)
+L1477: $\square$
+L1478: ###### Remark A.4
+L1479: 
+L1480: Griffiths’ inequality [【138†22】] plugged in (【231†A.14】) gives
+L1481: 
+L1482:  | $${\bf P}^{0u,ux}[v\longleftrightarrow u]\geq{\bf P}^{0u,\emptyset}[v\longleftrightarrow u].$$  |  | (A.17)
+L1483: ###### Remark A.5
+L1484: 
+L1485: The inequalities (【230†A.13】) and (【232†A.17】) can be extended to every set $S\subset\mathbb{Z}^{d}$ and every two vertices $x,y\in\mathbb{Z}^{d}$:
+L1486:  | $${\bf P}^{0x,\emptyset}_{\beta}[0\stackrel{{\scriptstyle\mathbf{n}_{1}+\mathbf{n}_{2}}}{{\longleftrightarrow}}S]\leq{\bf P}^{0x,0y}_{\beta}[0\stackrel{{\scriptstyle\mathbf{n}_{1}+\mathbf{n}_{2}}}{{\longleftrightarrow}}S]\leq{\bf P}^{0x,\emptyset}_{\beta}[0\stackrel{{\scriptstyle\mathbf{n}_{1}+\mathbf{n}_{2}}}{{\longleftrightarrow}}S]+{\bf P}^{\emptyset,0y}_{\beta}[0\stackrel{{\scriptstyle\mathbf{n}_{1}+\mathbf{n}_{2}}}{{\longleftrightarrow}}S]-{\bf P}^{\emptyset,\emptyset}_{\beta}[0\stackrel{{\scriptstyle\mathbf{n}_{1}+\mathbf{n}_{2}}}{{\longleftrightarrow}}S].$$  |  | (A.18)

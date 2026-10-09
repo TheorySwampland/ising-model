@@ -1,0 +1,63 @@
+{
+  "status": "Frozen provenance correction only; mathematical manuscript and v1 ledger preserved exactly.",
+  "main_unchanged": {
+    "path": "/workspace/scratch/8e5a123ef71e/next-batch-branch-root-amplitude-compression.md",
+    "bytes": 24586,
+    "LF": 350,
+    "CR": 0,
+    "git_blob": "fb9fcdaa1711dd06aeb98721925f3cd43fcd18bd",
+    "sha256": "d74bbc178f68ea366212286c32cd4339a3d82c84e4a0a40b08ddb085ad0395f2"
+  },
+  "ledger_v1": {
+    "path": "/workspace/scratch/8e5a123ef71e/next-batch-branch-root-amplitude-compression-sources.json",
+    "bytes": 12406,
+    "LF": 172,
+    "CR": 0,
+    "git_blob": "6b07e43462f2c013bd2104ad11030b9950f34169",
+    "sha256": "71b4a13e341611b4f5ae1e7cc758abb7d53cdda05992751938f91bdf93521e32"
+  },
+  "ledger_v2": {
+    "path": "/workspace/scratch/8e5a123ef71e/next-batch-branch-root-amplitude-compression-sources-v2.json",
+    "bytes": 12592,
+    "LF": 172,
+    "CR": 0,
+    "git_blob": "f7de6a1fc53d801de4c7c99a17d0c7b0d0a94199",
+    "sha256": "91f92cfbff50839d28308a8404f7c3a2b30e05dfbebd7a36441d3d5487f5dde8"
+  },
+  "changes": [
+    {
+      "json_pointer": "/sources/7/actual_reading",
+      "old": "Complete 286 LF personally read and independently reviewed in prior batch25 work; unchanged main reused, not a new fresh whole reading here.",
+      "new": "Fresh complete 286 LF read in the BAC provenance-correction turn. The frozen complete RB nonauthor review is by audit_response; its role/identity header and LF1–25 were read here. No independent RB review by audit_scale is claimed."
+    },
+    {
+      "json_pointer": "/roles/audit_scale",
+      "old": "BAC author; author of DRC/HSA, former independent RB reviewer. None supplies a nonauthor BAC review.",
+      "new": "BAC author; author of DRC/HSA. RB main is a read input, and its existing complete nonauthor reviewer is audit_response. No independent RB review by audit_scale or self-review of BAC is claimed."
+    }
+  ],
+  "reason": "The original ledger incorrectly attributed a prior independent RB review to audit_scale. The actual frozen complete RB review identifies audit_response as reviewer and audit_native as author. No distinct audit_scale full RB review object is available or claimed. The incorrect role claim is withdrawn.",
+  "reviewer_request": "audit_native during the complete independent BAC audit; no BAC mathematical modification requested.",
+  "fresh_reading": {
+    "RB_main": {
+      "path": "/workspace/scratch/8e5a123ef71e/next-batch-retained-articulation-payment.md",
+      "bytes": 20584,
+      "LF": 286,
+      "CR": 0,
+      "git_blob": "f265929cf59a82267ae0a962dfa5ace2b69c097b",
+      "sha256": "dd6297ecd5e01784f56858bead8988e407d52bbc7e004c2a0610cf721bd3ed81"
+    },
+    "scope": "All 286 LF of the RB main freshly read in this correction; only LF1–25 of its existing review read to verify role and identity, not a new full review.",
+    "RB_existing_review": {
+      "path": "/workspace/scratch/8e5a123ef71e/review-next-batch-retained-articulation-payment.md",
+      "bytes": 20763,
+      "LF": 230,
+      "CR": 0,
+      "git_blob": "de92d462dbb15d8ad2b9d0a17d2ab2a1013a2dd6",
+      "sha256": "d440eaca33213957ee8f5b27a25e7a739f51386bf4ecedc00791093352766fdc"
+    }
+  },
+  "reversibility": "Both listed JSON string replacements are unique. Reversing exactly those replacements in ledger v2 recovers the exact v1 bytes; verified. A structural JSON diff finds exactly the two listed fields and no changed source identity.",
+  "mathematical_programs": [],
+  "execution": "uv-run Python used solely for identity and reversible textual/JSON-diff validation and new correction-record writing. No mathematical program or old checker executed."
+}

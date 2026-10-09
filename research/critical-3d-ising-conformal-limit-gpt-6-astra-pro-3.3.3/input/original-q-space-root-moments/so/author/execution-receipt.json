@@ -1,0 +1,20 @@
+{
+  "status": "completed",
+  "actual_uv_metadata_invocations": 2,
+  "successful_uv_metadata_invocations": 2,
+  "failed_uv_metadata_invocations": 0,
+  "commands": [
+    "uv run --no-project python original-q-spatial-occupation-followup/assemble_sources.py",
+    "uv run --no-project python original-q-spatial-occupation-followup/seal_metadata.py"
+  ],
+  "mathematical_programs": 0,
+  "received_helpers_run": 0,
+  "remote_file_GETs": 4,
+  "repository_or_remote_mutations": false,
+  "old_objects_modified": false,
+  "fresh_source_text_LF": 1900,
+  "retained_source_text_LF": 644,
+  "source_objects_revalidated": 14,
+  "failures_or_truncation": "No metadata failure. Some raw-response navigation displays truncated; all declared mathematical/ledger bodies separately read untruncated.",
+  "prefreeze_changes": "Corrected FF upstream role wording and explicitly stated mask range [0,1]; no formula change."
+}

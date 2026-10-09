@@ -1,0 +1,38 @@
+{
+  "schema": "RM-v2-deficit-normalization-correction",
+  "author": "/root/new_unit_intake",
+  "raised_by": "/root/foundation_audit during independent full review",
+  "old_packet": "/workspace/scratch/028fc82c1e64/proper-q-root-moment-followup",
+  "old_freeze": {
+    "bytes": 11155,
+    "LF": 355,
+    "CR": 0,
+    "sha256": "9e162e5f5d447217d64c3a2510dcf8d26c04a6b0f61d01f209e62ee5365e5eb7",
+    "git_blob": "2f96d2e6fbab4408f48f334806cfd9dd371cd8bd"
+  },
+  "old_main": {
+    "bytes": 25709,
+    "LF": 267,
+    "CR": 0,
+    "sha256": "fe1e13094d835d4237dc3ea9716911b522430953c20cd9b0b0bc12e4a90cf337",
+    "git_blob": "ade36bd612ebedb72dad3903bdee52c2af63fb1e"
+  },
+  "new_main": {
+    "bytes": 25996,
+    "LF": 267,
+    "CR": 0,
+    "sha256": "152a10a98c0687b4d6c574cc85c0c031ebe3b23e2df31206dd8c6a5977007b92",
+    "git_blob": "252cbc95d8e63be2d4be6e1d1d18e6759c90f2d8"
+  },
+  "scope": "Header version plus two prose replacements identifying PCC deficit=(3-c_R)/2 and RM deficit=3-c_R. All numbered displays RM1–24 and all other bytes unchanged.",
+  "formulas_changed": false,
+  "mathematical_status": "All displayed inequalities are unchanged, because the RM collision budget was already a valid weaker upper bound. The source-normalization attribution is corrected, not waived.",
+  "historical_intake_clarification": "The retained v1 own110-intake/intake.md uses delta_R for the inherited PCC collision term; there it denotes PCC's (3-c_R)/2. It must not be interpreted as identifying that quantity with the RM main's 3-c_R. This sidecar is the adoption mapping; the historical intake and all 42 v1 objects remain unchanged.",
+  "review_status": "Requires continuation and completion of the whole independent RM review; this correction alone is not PASS.",
+  "old_packet_unchanged": true,
+  "old_packet_files": 42,
+  "old_bound_files_verified": 41,
+  "mathematical_programs": 0,
+  "metadata_successful_invocations": 1,
+  "command": "uv run --no-project python proper-q-root-moment-followup-v2/build-correction.py"
+}

@@ -1,0 +1,19 @@
+# SO author, source and execution ledger
+
+2026-10-09 UTC. Author /root/new_unit_intake; unit Ising 3.3.3. Root assigned an actual-Q high-core followup and later supplied BAC's canonical paths and fixed snapshot. Root did not supply a derivation, inequality, proof repair or source-law substitution. A provisional formula/range update was sent to root before the manuscript. No other agent supplied new mathematical input in this continuation.
+
+This author independently developed the conditional spatial refinement and its Gaussian dilation step using OQ's switched denominator, and the finite occupation-measure entropy tail using OQ/FF/WS. Direct consequences of those ancestors are explicitly credited as applications. This author is an OQ/KR former nonauthor reviewer and CP/HC/SD author; those roles create no independent vote on SO. FF's main and full review are read inputs, not a new FF review by this author.
+
+Fresh reading in this continuation: BAC main350 LF; BAC review251; corrected BAC source ledger172; provenance record63; HSA main309; HSA review252; root batch29 intake101; OQ main192; WS main210. Total fresh source text is 1900 LF. The new SO manuscript and author files are separately read back before freeze, and are not counted as source reading or mathematical testing.
+
+Retained complete reading from the prior OQ review/preparation: OQ review165 LF (own review); WS review104; FF main230 and full review145. These retain their actual prior read scope, rather than being counted as fresh. Original source packets and their freezes are not modified. DRC or RCF proof ancestry was not recursively freshly read for this continuation, and no such proof is required by SO's derivation. The BAC/HSA comparison preserves their own stated scopes.
+
+Four actual immutable GitHub file GETs retrieved BAC main, review, corrected ledger and correction record at the supplied fixed commit. The commit-to-true-tree object is the root's already acquired complete snapshot. Bounded exact-path matching is performed against it; this agent does not claim a new head/commit/tree GET or semantic full-tree read. HSA/OQ/WS/FF bodies are exact local copies checked against already frozen identities. The original BAC v1 ledger is reconstructed by reversing the two unique string changes and matched to its recorded/tree identity, with no additional GET.
+
+No mathematical computation, numerical scan, symbolic algebra, graph enumeration, simulation, old checker or received helper was run. The only Python operations are the two planned self-authored uv-run metadata invocations: one assembling verified source copies/identities, one sealing final author files. Their actual completion/output will be recorded before freeze; this sentence does not declare an unexecuted operation successful.
+
+Some bounded raw JSON navigation commands emitted truncation notices because a body occupied one long JSON line. Those displays are not treated as mathematical reads. The intended BAC/HSA/ledger/WS/OQ bodies were separately read in untruncated displays. No underlying source scope is inferred from a successful hash comparison.
+
+During author self-check, an unfrozen draft role sentence incorrectly grouped FF with old independent reviews; it was corrected before any freeze to state that FF is only a read source. No mathematical formula changed. No old frozen file, unit, repository or remote reference was written.
+
+Strongest result: all-real R-uniform spatial tightness after normalizing the original Q clock by lambda_R and its w/(1+C) information cost by lambda_R(1+R), plus the fixed-target-window conditional version. Remaining gap: near-origin queries with a large inherited core count, the corresponding original-Q unweighted root-size tail, and any transfer to BAC/HSA's amplified auxiliary measure. No original critical non-Gaussian or conformal-limit claim is closed.
