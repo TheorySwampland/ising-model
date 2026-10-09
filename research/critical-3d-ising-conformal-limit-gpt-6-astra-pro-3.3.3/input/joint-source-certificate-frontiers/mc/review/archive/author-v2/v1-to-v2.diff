@@ -1,0 +1,46 @@
+--- MC-v1/joint-coverage-of-source-change-certificates.md
++++ MC-v2/joint-coverage-of-source-change-certificates.md
+@@ -1,6 +1,6 @@
+ # Joint coverage of source-change certificates in the original query law
+ 
+-Author version MC-v1. Unit Ising 3.3.3. This is a finite-law refinement of peer334 SC's parity-decoration construction, followed by a direct application of RSO/CS. It neither changes the original proper-Q prior or policy nor closes the original non-Gaussian conformal-limit problem. The author is the old RM author and CS reviewer; those ancestor roles generate no new review vote. Root supplied the research question and coordination, not the proof below.
++Author version MC-v2. Unit Ising 3.3.3. This is a finite-law refinement of peer334 SC's parity-decoration construction, followed by a direct application of RSO/CS. It neither changes the original proper-Q prior or policy nor closes the original non-Gaussian conformal-limit problem. The author is the old RM author and CS reviewer; those ancestor roles generate no new review vote. Root supplied the research question and coordination, not the proof below.
+ 
+ The new point is to retain the overlap of several certificate events. For a source-forcing anchor, their union is itself a valid connection certificate. For a general increasing union event, one must retain the anchor event in the insertion identity; the union probability alone is not a transferable constant. A homogeneous finite nearest-neighbor theta subgraph below strictly demonstrates this distinction.
+ 
+@@ -102,7 +102,7 @@
+ 
+ Indeed the two positive terms insert Gamma_1 and Gamma_2, and the subtracted intersection is at most its exact probability tau_1 tau_2. This proof keeps the same anchor law for p. It does not multiply p by MC8, which would replace the subtracted term by tau_1 tau_2 p without justification.
+ 
+-One can retain a fully positive version of that correlation information. For disjoint certificates let N=sum_i 1_{E_i} under the anchor D law. The insertion for Gamma_i leaves every other E_j unchanged and sets E_i to true. Splitting the target union indicator by its multiplicity therefore gives exactly
++One can retain a fully positive version of that correlation information. For a nonempty family of m>=1 disjoint certificates let N=sum_i 1_{E_i} under the anchor D law. An empty family has K=0 and requires no multiplicity formula. The insertion for Gamma_i leaves every other E_j unchanged and sets E_i to true. Splitting the target union indicator by its multiplicity therefore gives exactly
+ 
+ \[
+ \mathbb E^{L,A}[\Phi(\Omega)1_{\{N\ge1\}}]
+@@ -113,7 +113,7 @@
+ \tag{MC11}
+ \]
+ 
+-N on the left belongs to the A law and on the right to the D law. The insertion construction proves their stated relation, so these are not identified samples. If all tau_i=tau, increasing Phi gives a lower bound r tau E_D[Phi F_m(N)], where F_m(0)=m and F_m(n)=(m+1)/(n+1) for 1<=n<=m. Thus F_m>=1 and the excess over the single-certificate bound is positive. For m=2 this factor is 2-N/2. The joint expectation, rather than a fictitious independent certificate probability, is what remains for a general anchor event.
++N on the left belongs to the A law and on the right to the D law. The insertion construction proves their stated relation, so these are not identified samples. If all tau_i=tau, increasing Phi gives a lower bound r tau E_D[Phi F_m(N)], where F_m(0)=m and F_m(n)=(m+1)/(n+1) for 1<=n<=m. Thus F_m>=1 and the excess over the single-certificate bound is nonnegative; strict positivity requires additional conditions and is not asserted for m=1 or Phi identically zero. For m=2 this factor is 2-N/2. The joint expectation, rather than a fictitious independent certificate probability, is what remains for a general anchor event.
+ 
+ ## 3. Source-forcing anchors and the actual proper-Q prefix
+ 
+@@ -162,7 +162,7 @@
+ \tag{MC16}
+ \]
+ 
+-If no second disjoint vacuum join is supplied, retain SC's single vacuum term in place of widehat B0. If forcing families contain the formerly chosen certificates, MC16 is at least the corresponding old SC coefficient. Families and joins are functions only of the known remaining graph, marks and projected sources at the prequery record. A deterministic enumeration/tie-breaking rule on finite edge sets suffices; no unread parity, decoration, response or future query is inspected to choose them.
++For comparison with the old SC coefficient, require that one of the two vacuum joins is the formerly chosen Gamma0. If no disjoint extension of that join is supplied, retain SC's old single vacuum term in place of widehat B0. With this retention and forcing families containing the formerly chosen certificates, MC16 is at least the corresponding old SC coefficient. Families and joins are functions only of the known remaining graph, marks and projected sources at the prequery record. A deterministic enumeration/tie-breaking rule on finite edge sets suffices; no unread parity, decoration, response or future query is inspected to choose them.
+ 
+ The original RSO13 consequence is therefore, for its original prequery mask d in [0,1], homogeneous t and n>=0,
+ 
+@@ -199,7 +199,7 @@
+ \tag{MC19}
+ \]
+ 
+-The improvement over a single certificate is tau squared(1-tau squared)/(1+tau squared)>0. This is compatible with an original finite proper-Q initial mark value a=x,b=y, for which nominal A1=xy while the first actual source ab triangle xy is empty. That repeated-physical-mark case has positive weight in the unmodified original finite source sum. No conclusion about its macroscopic average is drawn.
++The improvement over a single certificate is tau squared(1-tau squared)/(1+tau squared)>0. This is compatible with an original finite proper-Q initial mark value a=x,b=y, for which nominal A1=xy while the first actual source ab triangle xy is empty. That repeated-physical-mark case has positive weight in the unmodified original finite source sum provided w_x w_y>0, as for the original strictly positive Gaussian weights. No conclusion about its macroscopic average is drawn.
+ 
+ Second, general vacuum-anchor stochastic domination is false even on a finite nearest-neighbor subgraph. In the unit cube take u=000,v=111 and just these three length-three paths:
+ 

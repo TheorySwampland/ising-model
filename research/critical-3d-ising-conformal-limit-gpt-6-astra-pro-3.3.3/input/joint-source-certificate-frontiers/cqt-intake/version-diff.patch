@@ -1,0 +1,20 @@
+--- historical-v1
++++ frozen-v2
+@@ -1,7 +1,7 @@
+ # Complete proper-Q critical records and terminal fresh-spin transport
+ 
+ **Unit:** Ising 3.3.3. **Author:** /root. **Date:** 2026-10-09 UTC.
+-**Status:** CQT-v1 author candidate, requiring a complete nonauthor review after its immutable freeze. The original conformal-limit problem remains OPEN.
++**Status:** CQT-v2 author candidate, requiring a complete nonauthor review after its immutable freeze. The original conformal-limit problem remains OPEN.
+ 
+ This note completes a specific interface left at finite complete components and finite fresh-spin horizons in QVL. It uses the already paid FE complete marked integer-record convergence, the QVL finite variance identity and source-adapted coupling, and the existing OQ nominal policy. KS already proves original-NS terminal completion and full summable-source drift identities; none of those facts is claimed new. The laws and stopping rules below are not interchanged with KS's killed changed-source experiment.
+ 
+@@ -137,7 +137,7 @@
+  E|X(\sigma)-X(\tau_{H_T})|^2/V\le B(\delta).
+  \tag{CQT12}
+ \]
+-The first equality is for complete vertex deletion, not for the query graph. Both expected dominated-probe costs are at most A² B(delta).
++The first equality is for complete vertex deletion, not for the query graph. For either deletion, the normalized dominated-probe cost satisfies E|M_f(sigma)-M_f(tau)|²/V<=A² B(delta); the unnormalized bound is A² V B(delta).
+ 
+ For a fixed finite family |f_j|<=A_jw, put Y_j=M_fj/sqrt(V) and S_A=sum_j A_j². For either of the two fresh lower fields the same vector coupling gives
+ \[

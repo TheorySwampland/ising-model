@@ -1,0 +1,50 @@
+{
+  "version": "MC-v2",
+  "source": "Three mandatory precision/scope requests from foundation_audit during complete non-author MC-v1 review; v1 is not retrospectively zero-correction.",
+  "old_main_absolute": "/workspace/scratch/028fc82c1e64/multiple-source-certificate-followup/joint-coverage-of-source-change-certificates.md",
+  "old_main_sha256": "1620bf3af62c9f4fc5e16bcb072b5a66b73dd87c7caa49901c30a986c78c18dd",
+  "old_main_git_blob": "7c888c7d693b0e06bac149f93a7d2ecb279d2dd5",
+  "old_freeze_sha256": "d94e15ded3a93a71439cadafa43380f0e7292a35758b8c8b1b558e7867a9f95c",
+  "old_packet_objects_reverified_unchanged": 18,
+  "new_main": {
+    "path": "joint-coverage-of-source-change-certificates.md",
+    "bytes": 21416,
+    "lf": 253,
+    "cr": 0,
+    "sha256": "25fe88a5daec77fe9574f0a45835e9786b0885091fe3913ff9cffc13c15a3dec",
+    "git_blob": "ad05f1ca709f9fb27b7699d9061713cf8ef8d331"
+  },
+  "exact_replacements": [
+    {
+      "reason": "version marker",
+      "before": "Author version MC-v1.",
+      "after": "Author version MC-v2."
+    },
+    {
+      "reason": "nonempty multiplicity domain",
+      "before": "For disjoint certificates let N=sum_i 1_{E_i} under the anchor D law.",
+      "after": "For a nonempty family of m>=1 disjoint certificates let N=sum_i 1_{E_i} under the anchor D law. An empty family has K=0 and requires no multiplicity formula."
+    },
+    {
+      "reason": "universal nonnegative excess",
+      "before": "Thus F_m>=1 and the excess over the single-certificate bound is positive.",
+      "after": "Thus F_m>=1 and the excess over the single-certificate bound is nonnegative; strict positivity requires additional conditions and is not asserted for m=1 or Phi identically zero."
+    },
+    {
+      "reason": "retain old vacuum certificate for comparison",
+      "before": "If no second disjoint vacuum join is supplied, retain SC's single vacuum term in place of widehat B0. If forcing families contain the formerly chosen certificates, MC16 is at least the corresponding old SC coefficient.",
+      "after": "For comparison with the old SC coefficient, require that one of the two vacuum joins is the formerly chosen Gamma0. If no disjoint extension of that join is supplied, retain SC's old single vacuum term in place of widehat B0. With this retention and forcing families containing the formerly chosen certificates, MC16 is at least the corresponding old SC coefficient."
+    },
+    {
+      "reason": "positive source weight at the displayed repeated marks",
+      "before": "That repeated-physical-mark case has positive weight in the unmodified original finite source sum.",
+      "after": "That repeated-physical-mark case has positive weight in the unmodified original finite source sum provided w_x w_y>0, as for the original strictly positive Gaussian weights."
+    }
+  ],
+  "displayed_formula_blocks_unchanged": true,
+  "mathematical_programs": 0,
+  "received_helpers": 0,
+  "this_packet_selfwritten_uv_metadata_runs": 1,
+  "total_MC_task_selfwritten_uv_metadata_runs": 3,
+  "scope": "Only the listed universal-strictness, comparison-retention and source-atom positivity scope changes plus version marker; every other byte is preserved. Original source preparation and author ledger remain historical v1 originals, not rewritten."
+}

@@ -8,6 +8,16 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## MC 接续：联合源证书与查询传输边界
+
+[MC-v2 主稿](work/joint-coverage-of-source-change-certificates.md)/[完整继续审稿](work/review-joint-coverage-of-source-change-certificates.md)给同源边界证书的真实联合覆盖、任意有界 union-support 测试的强制证书推前恒等式，以及原 proper-Q 下的 γ_cov 加权 RSO 占用。两份边不交证书的交项必须保留；保留旧指定证书才能宣称不弱于旧 SC。实际单位立方体例否定一般 Kp 下界；非空共同边界的边不交 cubic 族至多六份，尚未抵消旧指数代价。
+
+New-unit-intake 唯一作者，foundation-audit 完整非作者审查。v1 三项必改经五处文字替换形成另冻 v2，22 显示公式不变，完整继续全审一票 PASS/未决0；原 v1 与纠正史均保留。Root 完整接收主253LF/审91LF及两个intake194LF，共538LF，0新root票。117原生文件逐字复制，数学程序与received helper0。
+
+[CQT有界接入](input/joint-source-certificate-frontiers/cqt-intake/intake.md)保留已付完整有限query record、fixed deterministic Schwartz尾和fresh-spin方向；[NFK有界接入](input/joint-source-certificate-frontiers/nfk-intake/intake.md)保留指定自然输入精确共同核反例及B38预选删边/共同terminal边界。两者均不替代原selected spin或native odd付款，不增加祖先审查票。
+
+[报告](output/continuation-joint-source-certificate-frontiers-2026-10-09.md)、[审计](input/joint-source-certificate-frontiers-source-audit.md)、[清单](input/joint-source-certificate-frontiers-source-manifest.json)、[原件](input/joint-source-certificate-frontiers/README.md)、[上一LM/IT实际回执](input/joint-source-certificate-frontiers/iic-local-infinite-meetings-publication-receipt.json)。自然输入近似误差尺度、原IIC三项费用与原非Gaussian共形目标仍OPEN；旧后台完全停止未知。
+
 ## LM/IT 接续：局部相遇与无限交集
 
 [LM主稿](work/gaussian-mixed-local-iic-meeting.md)/[全审](work/review-gaussian-mixed-local-iic-meeting.md)在原pi_R²标记律及各自独立真空下，把回返误差压到λ_R/R³相对强度，得到某固定M₀内两条内部路径相遇≥cϑ_R。ϑ_R=λ_R²/(R³b_R)与旧SCC比值可比，不是新非退化输入；ϑ正下界仍未付。
