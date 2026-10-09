@@ -1,0 +1,46 @@
+{
+  "version": "SNC-v2",
+  "mandatory_scope_findings_in_v1": 1,
+  "discovery": "Author found the padded-alive-density unstopped-index defect after v1 freeze while freshly reading peer334 batch43 v2 main and complete review. Author proactively notified root and SNC reviewer. Reviewer independently confirmed the required stopping-domain correction; root requested a separate literal successor. No old file was modified.",
+  "reviewer_confirmation": "new_unit_intake: all other reconstruction currently no additional mandatory finding; final PASS not yet frozen",
+  "changes": [
+    {
+      "old_literal": "SNC-v1, 2026-10-09 UTC.",
+      "new_literal": "SNC-v2, 2026-10-09 UTC.",
+      "original_zero_based_byte_offset": 78
+    },
+    {
+      "old_literal": "\\min(\\xi,R_k)",
+      "new_literal": "\\min(\\xi,R_{k\\wedge\\nu})",
+      "original_zero_based_byte_offset": 4264
+    }
+  ],
+  "forward_exact": true,
+  "reverse_exact": true,
+  "v1_main": {
+    "path": "selected-initial-excess-and-original-late-cost.md",
+    "bytes": 19230,
+    "LF": 177,
+    "CR": 0,
+    "sha256": "5e182a90ee8dff554155aba92fee4c4cae2c1c1f1f034a30485cd21d8b23bd81",
+    "git_blob": "33342e3bb315295bd0b283c5e7058543f22c6918"
+  },
+  "v1_freeze": {
+    "path": "freeze.json",
+    "bytes": 11366,
+    "LF": 336,
+    "CR": 0,
+    "sha256": "96f40bc0b7c2a162d3fa4802e575c2b62689a5a232ced7aa43a61f27c9d6248a",
+    "git_blob": "30048160877d9f826dadf6ac0365e03889ffda8d"
+  },
+  "v2_main": {
+    "path": "selected-initial-excess-and-original-late-cost.md",
+    "bytes": 19241,
+    "LF": 177,
+    "CR": 0,
+    "sha256": "8cb955c06248708bd3fcbf000100d9ec1b5732b16238cb17f83481e1768b1a8e",
+    "git_blob": "b2fbd1b01b487a8e1149c408028d436be9583088"
+  },
+  "unchanged": "All numbered SNC1–17 displays, all proof estimates, every other byte except the version marker and one unnumbered stopped-index expression. All42 v1 files verified unchanged.",
+  "attribution": "This is an author post-freeze scope correction, independently confirmed during the same continuing review; not a new theorem, second vote or backdated b43 premise. Root supplied no new proof."
+}

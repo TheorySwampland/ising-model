@@ -1,0 +1,55 @@
+{
+  "verdict": "PASS as unresolved bounded checkpoint",
+  "mandatory": 0,
+  "outstanding": 0,
+  "main": {
+    "bytes": 10046,
+    "LF": 91,
+    "CR": 0,
+    "sha256": "5f5b127e8b9d82972e53cb8f3fa684f20477fc88c52a360e7988698e298be653",
+    "git_blob": "0c50f52dc5a68506c991ce9db7a8ab6b8adbaaa0"
+  },
+  "packets": [
+    {
+      "packet": "minimal-source-hit-native-information-followup",
+      "copy_root": "author",
+      "total_files": 33,
+      "freeze": {
+        "bytes": 8875,
+        "LF": 268,
+        "CR": 0,
+        "sha256": "dd7f49dbf1ee0d972527640ecc207385273931604f66fcc7f809f5ddcf4f3b3e",
+        "git_blob": "4dc2857edd33ae5926630fc52917147b270f6632"
+      },
+      "all_identity_and_inventory_checks_pass": true
+    },
+    {
+      "packet": "native-interface-checkpoint-review-handoff",
+      "copy_root": "handoff",
+      "total_files": 5,
+      "freeze": {
+        "bytes": 1170,
+        "LF": 40,
+        "CR": 0,
+        "sha256": "5e09e946224175067e3b2ece5b99bb2562ddf70663b4264a7294d3b77b85e425",
+        "git_blob": "78b1d91af63e2851cb41cace88d61559e0a722d9"
+      },
+      "all_identity_and_inventory_checks_pass": true
+    },
+    {
+      "packet": "native-interface-checkpoint-review/source-preparation",
+      "copy_root": "independent-preparation",
+      "total_files": 21,
+      "freeze": {
+        "bytes": 5186,
+        "LF": 166,
+        "CR": 0,
+        "sha256": "1c32b65139721853556577d44ec8ffc6c01a845774b0741d7c1d5fdd632c02c8",
+        "git_blob": "e6f3b28faceffb7c6368d2d79dc4ec5b3125db62"
+      },
+      "all_identity_and_inventory_checks_pass": true
+    }
+  ],
+  "original_packets_unchanged": true,
+  "new_ancestor_votes": 0
+}

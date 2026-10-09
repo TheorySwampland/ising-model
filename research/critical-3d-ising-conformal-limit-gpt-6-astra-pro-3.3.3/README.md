@@ -8,6 +8,18 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## IC 接续：原输入保留费与 native 预测差值
+
+[IRM](work/original-input-retention-on-sq-corridors.md)/[完整非作者审查](work/review-original-input-retention-on-sq-corridors.md)保持原 SQ 及固定倍率邻域 U_D、同 image s∈E_(1/2)、原 P ordinary 完成与 proper-Q 源律。SQE 全域包络和 homogeneous GW 比较支付每个邻域输入的 HC-H 常数；Γ_u(G0≥v)≤C_D[(a_u/v)+(a_u/v)²]，a_u≤Cδ_u。对 ζ=α+θ/2∈(0,1)、q∈(0,1/2)，原输入 mark 丢弃费≤C_D δ_u^(1−ζ)，源费≤C_t δ_u^(1−2q)。实际 image 有界事件 A_s 上 G0≤Cδ_u，所以与高 G 坏集严格不交；输入 IRI 全寿命转移后仅扣输入 early 与实际源费，给每条原有 corridor-collapse 族 retained late liminf≥A_D^(−12)b*，whole-prior≥A_D^(−12)(2−log3)。没有证明任意缩放族都能放入该选集。
+
+[CC](work/conditional-completion-and-unpaid-prediction-contrast.md)/[完整非作者审查](work/review-conditional-completion-and-unpaid-prediction-contrast.md)区分 fresh 终端全池预测与较早图预测。原记录下终端 q_τ 的条件均值是有界鞅，E max Z≤Φ(min(1,δ/p))；记录投影≤K 的完成选择因此仍小。较早图的 q_k−q_τ=D+R−A 恒等式留下 (R−A)_+ 的加权均值；固定有限边界重加权的 covariance 积分不具已付符号。CC 是完整审过的未解决检查点，未付此正 contrast 或 LH source-hit→native 正能量。
+
+[后到 VSE133 限定接入](input/input-retention-and-native-prediction-contrast/own133-intake/intake.md)固定 275cd809/true cd51f719，8 GET、498 来源全文 LF，root 接收52 LF intake而不继承来源读数。原两副本分别等色图 D、每色至多一个无穷簇，给全实数 R→∞ 的 d_R→Θ²/4（L²）及原源偏置 Ξ_R 同极限。有限能量给 Θ≤1−ε_c^7，所以证书触发质量严格小于1/4；并未证明 Θ=0、实际 sampler 误差的严格改进、误差下界、完成加权或 selected-spin posterior。
+
+IRM18式/CC8式及两份十项请求完整审查，各一票、0必改；root 实收主审与 intake505 LF、作者/审者账及编辑全文，无新增证明或审票。246 冻结原件、4 逐字工作副本与上一 QI 真实276-body回执先于导航归档。实际 preparation 16:25:36 UTC 为 af980942/true23e8d031、15312叶；QI 后2其他unit变化/0本unit变化。旧后台完全停止仍 UNKNOWN，所有未声明叶由 fresh 真父树原样保留。
+
+见[报告](output/continuation-input-retention-and-native-prediction-contrast-2026-10-09.md)、[审计](input/input-retention-and-native-prediction-contrast-source-audit.md)、[清单](input/input-retention-and-native-prediction-contrast-source-manifest.json)、[原件目录](input/input-retention-and-native-prediction-contrast/README.md)。原三维非 Gaussian 纯幂唯一共形标度极限目标 OPEN。
+
 ## QI 接续：原 SQ 邻域、原输入完整记录与后到完成时钟
 
 [SQE](work/original-sq-neighborhoods-and-existing-record-scales.md)/[NI完整独审](work/review-original-sq-neighborhoods-and-existing-record-scales.md)在原SQ的固定倍率邻域对每个大输入u给确定性s∈原E_(1/2)、u/A_D<s≤u及双向标量δ比较，不重选输入族。[IRI](work/whole-record-gaussian-scale-transfer.md)/[foundation完整独审](work/review-whole-record-gaussian-scale-transfer.md)以同物理tuple下radius-independent conditional kernel证明dP_s=a dP_u、dN_s=a dN_u、dQ_s=(c_u/c_s)a dQ_u。保留同numeric cap/guard、同A_s事件、真实回答/ordinary future；先比较全寿命再仅扣input m_u/e_u，得到input late liminf至少A_D^(−12)b*，whole-prior至少A_D^(−12)(2−log3)。LH重求和与SP/CD终端预算均用input w_u/V_u；IRI16的input FD mark费未在该稿支付，后继候选不倒写前提。
