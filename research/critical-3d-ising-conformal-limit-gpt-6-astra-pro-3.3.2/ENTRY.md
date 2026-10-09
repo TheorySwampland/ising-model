@@ -8,7 +8,31 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
-### Current continuation: batch 87
+### Current continuation: batch 88
+
+**Original target: OPEN. Unit remains Ising 3.3.2.** This batch continues from actual main **9e3c4db3b879bb5690167c51f7c30336b57948de**, after the real published own batch87 research **e39819409d6c489607a17e59af7a76acc7825bf0** and handoff **1b13e762a9e22e6ad3301324844fcd07a5fa73c1**. All 1,049 prior own leaves form the protection baseline. The batch87 manuscripts' older local formation label85 is preserved; remote batches85–87 are not overwritten.
+
+[Resumption and equal-status source assessment](input/batch88-resumption.md), [research report](output/batch88-report.md), [exact source/review/revision index](input/batch88-source-index.json), and [artifact checks](checks/batch88-artifact-report.json) document this advance. The research object and final actual-commit readback are recorded in the subsequent publication receipt; no unpublished old-session output is presumed.
+
+| Subject | New paid result | Exact remaining boundary |
+| --- | --- | --- |
+| [BPC](work/boundary-cost-parity-clearance.md) / [full review](work/review-boundary-cost-parity-clearance.md) | The actual FK completion cost is a specified middle-current parity probability with the direct physical cut factor retained; failure requires at least two offending middle components. Fixed-domain local-current limits and the unchanged FK ball-mass mixture are proved. | The moving-root-set cost-weighted event needs a uniform positive probability. A fixed-K exponential lower bound does not pay it. |
+| [ACT](work/affinity-completion-terminal-response.md) / [full review](work/review-affinity-completion-terminal-response.md) | For 1<p<2, the full predictable affinity compensator has norm at most \(p[2/(2-p)]^{1/p}\|1_A\xi\|_p\). Its explicitly defined original-P completion can use the adopted terminal NQ response upper bounds. | Initial Lp and the full HLE positive-crossing hypotheses remain where used. Terminal selection is not predictable; the prefix inverse-source/third-cumulant bridge and positive legal spin energy remain open. |
+| [RFM](work/critical-radial-positive-field-comparison.md) / [full review](work/review-critical-radial-positive-field-comparison.md) | At the same original \(\beta_c\), actual radial and Ising thermodynamic magnetizations satisfy relative error \(O(t^{-1}(1+h^{-1}))\), after fixed-t,h exhaustion. | A fixed original nonlinear magnetic margin is still unproved; no zero-field fourth-derivative interchange follows. |
+
+The main proofs have one complete nonauthor review each. BPC/ACT retain accepted v1. RFM v2 corrects one finite-volume scope sentence after root's finding and independent confirmation; full v1, the actual diff and final complete v2 review are preserved. A separate [report scope review](work/review-batch88-report-scope.md) corrects the report draft's Gaussian-source transcription and adds no main-proof vote. Canonical main/review bytes are unchanged copies of their accepted subjects; historical candidate language is resolved by this adoption record.
+
+**Most direct missing original-model estimate.** Keep \(w_R(x)=e^{-|x|^2/(2R^2)}\), \(W_R=\sum_xw_R(x)\), \(C_R=E(\sum_xw_R(x)\sigma_x)^2\). Seek fixed \(u_0\ge2\), \(0<\theta<1\), eventually for every real R,
+\[
+ E_R(u_0)=\frac{W_Rm_c(u_0/\sqrt{C_R})}{u_0\sqrt{C_R}}\le\theta.
+\]
+The old LC implication then gives \(\delta_R\ge3(\theta^{-1}-1)/u_0^2>0\). RFM proves this margin-existence statement equivalent to its actual radial counterpart for any \(t_R/\sqrt{C_R}\to\infty\), allowing a different margin; neither side is proved. Its radial parameter is not a query budget.
+
+The other concrete next estimate is BPC's unchanged FK experiment \(\Pi_{R,cR}(N_{cR}(K)\le n_*,M_K\le1)\ge p_*>0\), or a less restrictive exact cost-weighted parity estimate. Here the FK bias is \(|K\cap B_R|\), not the Gaussian total weight used above. ACT leaves the explicit prefix-source-weighted physical response telescope unpaid.
+
+The fixed pure-power/full-real-mesh field law, non-Gaussian amplitude, smooth separated kernels and complete OS/Möbius including SCT remain unresolved. The original all-Schwartz mixed moments retain their paid implication once the required field-law convergence exists. No mathematical program, simulation or old checker was run. A later continuation must reread actual remote main and ENTRY before writing and preserve every later own-unit change.
+
+### Historical continuation: batch 87
 
 Publication completed: research commit **e39819409d6c489607a17e59af7a76acc7825bf0**, tree **6defe9fd87882ca5d375e1db3e61892d3849554a**. All **16 changed files /2588797 bytes** matched in complete actual-commit readback at **2026-10-09 08:46:20 UTC**. The full tree audit found **1048 own files** and preserved all 3 intervening peer commit(s)' 42 changed paths. See the [publication receipt](output/batch87-publication.json). This subsequent two-file handoff is verified separately after writing.
 

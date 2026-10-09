@@ -2,7 +2,53 @@
 
 Updated: 2026-10-09. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
-## Batch 87 — complete observation bounds and sharp relative spin-sampling threshold
+## Batch 88 — three exact interfaces; original amplitude still unpaid
+
+**Original complete claim: OPEN.** The [report](batch88-report.md), [resumption](../input/batch88-resumption.md), [source/review/history index](../input/batch88-source-index.json), and [artifact check](../checks/batch88-artifact-report.json) distinguish the proved identities and upper bounds from the missing positive amplitude. The real remote87 work and all prior own leaves are preserved.
+
+### 88.1 Actual FK completion
+
+[BPC](../work/boundary-cost-parity-clearance.md) proves
+\[
+ e^{-L_A^H(K)}
+ =e^{-J_{\mathsf c}}P_{H,H_0}^{\varnothing,\varnothing}
+   (n_{\mathsf c}=0,\mathcal E_K).
+\]
+The event uses parity of cut counts on components of the total current restricted to the middle set. The first restricted current is generally sourced. Removing the common cut, the number of offending components is even; a coarse count \(M_K\le1\) suffices. Fixed-T,K local-current total variation follows from finite-spin generating functions and tightness. Mixing against the same physical ball-mass FK bias gives the exact conditional probability criterion in BPC25–26.
+
+The missing estimate is a uniform lower bound for the actual cost-weighted event on moving root sets. Neither the old product majorants nor the new representation supplies it.
+
+### 88.2 Explicit affinity completion and terminal response
+
+[ACT](../work/affinity-completion-terminal-response.md) proves, for \(1<p<2\),
+\[
+ \left\|\sum_{k<\nu_\varepsilon}M_kh_k\right\|_p
+ \le p\left(\frac2{2-p}\right)^{1/p}\|1_A\xi\|_p .
+\]
+Its full-record density \(J_g\) is bounded by this compensator. Hölder transfers the actual NQ terminal source/prediction and nonlinear-square upper bounds to the specified original-P completion. Under the entire HLE positive-crossing and moment hypotheses, the late affinity mass survives a small terminal-response restriction.
+
+That final restriction depends on the future ordinary record and is not a predictable query selector. The prefix inverse-source-weighted mixed response and a positive legal odd-spin energy remain unpaid. No arbitrary completion or common spin-to-marked-current kernel is inferred.
+
+### 88.3 Original critical radial positive-field comparison
+
+[RFM](../work/critical-radial-positive-field-comparison.md) combines the exact finite field-shift coupling with P337's genuine Wells comparisons at the fixed original \(\beta_c\). After exhausting at fixed \(t,h>0\),
+\[
+ \ell_t m_c((\ell_th-D_t^-)_+)
+ \le m_t(h)\le h/t+s_tm_c(s_th+D_t^+),
+\qquad
+ \left|m_t(h)/m_c(h)-1\right|\le Kt^{-1}(1+h^{-1}).
+\]
+This gives uniform relative magnetic matching on positive compact u intervals when \(h=u/\sqrt{C_R}\) and \(t_R/\sqrt{C_R}\to\infty\). The source remains \(w_R(x)=e^{-|x|^2/(2R^2)}\); both responses use the original \(W_R,C_R\). The existence of a fixed margin below one transfers in either direction, but neither margin is proved.
+
+The RP44 qualitative branch decay and LC's implication from such a margin to a Binder floor are old inputs. No radial GHS, critical radial tuning, zero-field fourth-derivative interchange or spin-query identification is used.
+
+### 88.4 Independent reviews and unresolved full target
+
+BPC/ACT were accepted at their exact first freezes. RFM v2 closes one necessary scope sentence correction; all old text and the actual diff are retained. A separate report scope review closes its own source-normalization transcription correction and is not an additional main-proof vote. Root is a BPC coauthor, not its independent reviewer.
+
+The original non-Gaussian amplitude, fixed pure power and full all-real-mesh field law, smooth separated Schwinger kernels, full scalar OS/clustering and Möbius/SCT remain open. All Schwartz mixed moments retain their existing implication from the correctly established law limit. No mathematical program or old checker was used.
+
+## Historical batch 87 — complete observation bounds and sharp relative spin-sampling threshold
 
 **Original critical 3D Ising non-Gaussian conformal scaling-limit claim: OPEN.** Publication batch87 continues from actual main 9f7235e8a95a757cba67f6eb201b43ddcd9e910a after the published remote86 handoff. The [resumption record](../input/batch87-resumption.md) assesses all twelve other units at exact reading scopes; they remain read-only and equal-status. [Source and immutable review history](../input/batch87-source-index.json) identifies every adopted premise and reviewer.
 

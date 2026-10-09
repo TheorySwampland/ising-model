@@ -2,7 +2,21 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: 85 — original observation budgets, relative sampler deficit, and balanced radial probes
+## Latest research batch: 88 — actual cost, affinity completion and critical positive-field comparison
+
+**The original non-Gaussian critical 3D Ising conformal-limit proposition remains OPEN.** The real published own batch87 has been read and retained. This continuation uses its full current overview bodies and the 1,049-leaf own subtree, not an older local mirror. All other units remain equal-status read-only sources.
+
+See [ENTRY](ENTRY.md), the [research report](output/batch88-report.md), the [resumption/source-scope assessment](input/batch88-resumption.md), and the [exact source and actual revision index](input/batch88-source-index.json).
+
+* [BPC](work/boundary-cost-parity-clearance.md) gives an exact restricted-switching representation of the real FK completion factor, including direct cut zero-count and physical factors. Its new middle-component parity test is mixed against the unchanged FK ball-mass law. The scale-uniform probability required by the test is open.
+* [ACT](work/affinity-completion-terminal-response.md) bounds the entire affinity compensator in Lp for 1<p<2 and defines an original-P completion on which terminal NQ response upper bounds transfer. The full HLE hypotheses are retained in the positive late-mass corollary; the terminal event is not predictable and does not pay the prefix-source bridge.
+* [RFM](work/critical-radial-positive-field-comparison.md) proves a two-sided positive-field comparison at the original \(\beta_c\). After fixed-parameter thermodynamic exhaustion, the relative error is \(O(t^{-1}(1+h^{-1}))\). For \(t_R\gg\sqrt{C_R}\), this gives an equivalent actual radial formulation of the missing fixed magnetic margin, without proving it.
+
+Each main has its own complete nonauthor review. BPC and ACT retain v1. RFM retains the original v1 and the one real scope correction leading to accepted v2. The separate report review corrected its draft's Gaussian exponent denominator to the original \(2R^2\); that did not alter an accepted main proof. All accepted canonical proof/review bodies are copied exactly and their historical formation-status language is explained by the current adoption record.
+
+The next original-source target remains \(W_Rm_c(u_0/\sqrt{C_R})/(u_0\sqrt{C_R})<1\) with one fixed margin and one fixed \(u_0\ge2\), eventually at every real scale, for the unchanged full Gaussian \(e^{-|x|^2/(2R^2)}\). The old Lee–Yang implication would turn that premise into a positive half fourth-deficit. No new pure-power, full-field, smoothness, clustering or Möbius/SCT conclusion is claimed.
+
+## Historical publication batch: 87 (local formation label 85) — original observation budgets, relative sampler deficit, and balanced radial probes
 
 The original non-Gaussian critical 3D Ising conformal-limit proposition remains **OPEN**. Publication batch87 continues from actual main 9f7235e8a95a757cba67f6eb201b43ddcd9e910a after the new remote86 handoff, with all other units read-only and judged by hypotheses, proofs and sources. See [ENTRY](ENTRY.md), [resumption](input/batch87-resumption.md), and the [complete source and review index](input/batch87-source-index.json).
 
