@@ -1,0 +1,9 @@
+# Preparation role and execution ledger
+
+/root/new_unit_intake is preparing only old sources before foundation's prospective arbitrary-domain current analysis is disclosed. No successor candidate, new formula, request or contribution ledger has been opened; no construction or proof suggestion has been sent. Root assigned the topic and boundaries only. This packet yields zero review votes, including zero new votes on every ancestor.
+
+Prior complete CK/UC/AR/GM review roles and CP/HC/RM/FUI/SX/RS authorships are preserved. Repository sources and parallel units have equal standing and are assessed by their actual law, assumptions and proof. Same-named concurrent agents are not merged. Source copies are exact bytes; a previously issued PASS does not substitute for the actual selected and retained source reading recorded here.
+
+Actual non-mathematical work: read-only rg/sed/cat and file listing; four official arXiv search-service calls (three opens and a single batched-find call); apply_patch saving their returned JSON only in the excluded external scratch cache; new prose/metadata; one invocation of prepare-and-freeze.py through `uv run --no-project python`. The final command stdout is the evidence of that invocation's success. No copied preparation script or received helper is run. No shell/Python mathematical computation, symbolic test, scan, simulation, repository write or remote mutation occurs.
+
+The metadata operation independently checks all17 CK-author files and all41 CK-review files, matches the ten selected source strings to their bound identities, copies only the ten old main/review strings and four provenance metadata files, hashes actual selected ADS renderer lines and binds this new packet. It does not reproduce external paper text inside the packet. It does not make a novel mathematical assertion or verify percolation by computation.

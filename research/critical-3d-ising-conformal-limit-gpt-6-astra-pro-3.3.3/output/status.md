@@ -2,6 +2,16 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
+## DV/EH 接续：删除图分量与原 IIC 历史
+
+[DV主稿](../work/boundary-pinning-and-deleted-domain-vacuum-finiteness.md)/[全审](../work/review-boundary-pinning-and-deleted-domain-vacuum-finiteness.md)用有限boundary-to-ghost比较及强pinning给任意确定保留图的双真空逃逸≤m_L(x)²，故全部分量a.s.有限、固定物理标记完整记录TV收敛。它不假定current支持序，也不提供m_L速率或全current Gibbs唯一。
+
+[EH主稿](../work/actual-iic-interior-conditioning-and-component-histories.md)/[全审](../work/review-actual-iic-interior-conditioning-and-component-histories.md)从原有限源完整内部记录和CK实际联合极限证明：给定原IIC整个根分量及两色内部计数，原外部流是删图的双真空条件核。Borel无除法分量记录恒等式随后支付规定的可预测有限步/有限停止与固定可和Poisson提案历史；不允许任意外部窥视或无限停止，不替换已选自旋条件律。
+
+Foundation分别唯一新作者，root问题协调/0proof；NI分别先冻21/22件独立旧准备，再全审DV155LF与EH150LF，91/95LF完整审稿均PASS/必改0。Root新完整接收491LF，0新root票；两项新审稿由同一个实际非作者完成，祖先票不增。149原生文件全验不改，四份canonical原串，数学程序及received helper0。
+
+[报告](continuation-deleted-domain-iic-histories-2026-10-09.md)、[审计](../input/deleted-domain-iic-histories-source-audit.md)、[清单](../input/deleted-domain-iic-histories-source-manifest.json)、[原件](../input/deleted-domain-iic-histories/README.md)、[上一CS实际回执](../input/deleted-domain-iic-histories/second-source-certificates-publication-receipt.json)。原固定纯幂全实网格非Gaussian共形场、MI三项宏观费用和native奇幅度仍OPEN；旧后台全停未知。
+
 ## CS 接续：第二源证书及当前来源边界
 
 [CS 主稿](../work/original-second-source-certificates-and-logarithmic-tails.md)/[完整全审](../work/review-original-second-source-certificates-and-logarithmic-tails.md)在原 proper Q、原两色前缀和 CP 核心上证明未加目标 shift 的第二源最短 join≤原根大小，并以同一原查询时钟支付证书/第二源联合对数损失在 λ 尺度的带权尾。全实 R 上界和已有 collapse 家族上的限序分别保留；固定 ε 坏证书、正逆幂、unweighting 与 MI 四流费用均未付。
