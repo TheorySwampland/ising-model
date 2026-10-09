@@ -1,0 +1,13 @@
+# Formation, source and execution ledger
+
+Author: transport_review. Root's task was to examine the original proper-Q bad-certificate occupation after the received peer334 B36 source-change theorem. Root supplied no formula or proof step. Progress messages announced the second-current witness and the logarithmic threshold limitation; these messages are not an independent review.
+
+The eleven-file old-source preparation froze before the candidate manuscript. SC229/review116 and RM-v2 267/review126 are complete retained reads; RSO211/review120 were newly fetched at immutable 5ac53aebf3c90b6ba6973d3c3f2c3cb29d985ec9 and freshly read completely. Exact original bytes, scope and the peer334 true-subtree binding appear in that preparation. No deeper ancestor or primary is claimed freshly read. Current RM search output was truncated and is treated only as navigation, not fresh complete reading.
+
+After the preparation froze, the phrase “reviewed RM” in its role paragraph was recognized as imprecise. A separate source-preparation-role-clarification.md records that foundation_audit gave RM's full nonauthor review; transport_review completely read that manuscript and review as source input and receives no RM review ticket. The old preparation was not modified.
+
+The new proof was independently formed by the author: use the unshifted second current to contain its projected source in the original roots, construct a finite T-join inside those roots, compare the prequery minimum, and charge its joint logarithmic loss to the same original root clock. The initial route notice said only that the statement was a candidate. No detached finite-graph numerical test, probabilistic replacement law, or future-success conditioning was used. A hoped-for fixed-ε payment did not follow; CS13 records the precise remaining exponential loss rather than claiming closure.
+
+Self-written uv metadata executions: (1) inventory the saved peer334 tree for exact RSO filenames; (2) extract two immutable GET bodies and verify their Git blobs; (3) copy/identity-check/freeze old-source preparation; (4) final author packet identity verification and freeze. Mathematical programs, enumeration, symbolic/numerical experiments, received helpers and old checker executions: zero. Network requests: exactly two immutable GitHub file GETs for old RSO main/review; no new external primary. No Forum access or outward communication, no repository/remote/other-unit writes, and no reading of root's unhanded current-kernel candidate.
+
+This is an author packet awaiting a separate complete nonauthor review. It changes none of the old hypotheses or statuses, and it does not solve the original non-Gaussian conformal-limit problem.

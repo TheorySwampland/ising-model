@@ -1,0 +1,221 @@
+{
+  "schema": "bounded-readonly-intake-scope-v1",
+  "unit": "Ising 3.3.3",
+  "actual_batch": 117,
+  "initial_task_alias": 116,
+  "ref": "5347718fe0223d4e4d957537feedf033aec95495",
+  "full_fresh": [
+    {
+      "source": "sources/TGT.md",
+      "ranges": [
+        [
+          1,
+          209
+        ]
+      ],
+      "LF": 209
+    },
+    {
+      "source": "sources/TGT-review.md",
+      "ranges": [
+        [
+          1,
+          209
+        ]
+      ],
+      "LF": 209
+    },
+    {
+      "source": "sources/SEP.md",
+      "ranges": [
+        [
+          1,
+          127
+        ]
+      ],
+      "LF": 127
+    },
+    {
+      "source": "sources/SEP-review.md",
+      "ranges": [
+        [
+          1,
+          137
+        ]
+      ],
+      "LF": 137
+    },
+    {
+      "source": "sources/report.md",
+      "ranges": [
+        [
+          1,
+          223
+        ]
+      ],
+      "LF": 223
+    },
+    {
+      "source": "sources/audit.md",
+      "ranges": [
+        [
+          1,
+          31
+        ]
+      ],
+      "LF": 31
+    },
+    {
+      "source": "sources/LFR.md",
+      "ranges": [
+        [
+          1,
+          243
+        ]
+      ],
+      "LF": 243
+    }
+  ],
+  "selected_fresh": [
+    {
+      "source": "sources/LFR-review.md",
+      "ranges": [
+        [
+          1,
+          45
+        ],
+        [
+          126,
+          153
+        ]
+      ],
+      "LF": 73
+    },
+    {
+      "source": "sources/QVL.md",
+      "ranges": [
+        [
+          1,
+          55
+        ],
+        [
+          136,
+          269
+        ]
+      ],
+      "LF": 189
+    },
+    {
+      "source": "sources/QVL-review.md",
+      "ranges": [
+        [
+          1,
+          30
+        ],
+        [
+          90,
+          124
+        ]
+      ],
+      "LF": 65
+    },
+    {
+      "source": "sources/BW.md",
+      "ranges": [
+        [
+          140,
+          211
+        ]
+      ],
+      "LF": 72
+    },
+    {
+      "source": "sources/SX-v2.md",
+      "ranges": [
+        [
+          130,
+          218
+        ]
+      ],
+      "LF": 89
+    },
+    {
+      "source": "sources/LG.md",
+      "ranges": [
+        [
+          1,
+          210
+        ]
+      ],
+      "LF": 210
+    },
+    {
+      "source": "sources/LG-review.md",
+      "ranges": [
+        [
+          1,
+          24
+        ],
+        [
+          95,
+          120
+        ]
+      ],
+      "LF": 50
+    }
+  ],
+  "retained_prior": [
+    {
+      "source": "sources/BW.md",
+      "whole_prior_LF": 211,
+      "fresh_overlap": [
+        [
+          140,
+          211
+        ]
+      ],
+      "disjoint_retained_LF": 139,
+      "role": "Prior complete author-side SX ancestor reading"
+    },
+    {
+      "source": "sources/BW-review.md",
+      "whole_prior_LF": 100,
+      "disjoint_retained_LF": 100,
+      "role": "Prior complete ancestor review reading; no new vote"
+    },
+    {
+      "source": "sources/SX-v2.md",
+      "whole_prior_LF": 228,
+      "fresh_overlap": [
+        [
+          130,
+          218
+        ]
+      ],
+      "disjoint_retained_LF": 139,
+      "role": "This agent's prior authored frozen v2"
+    },
+    {
+      "source": "sources/SX-review.md",
+      "whole_prior_LF": 107,
+      "disjoint_retained_LF": 107,
+      "role": "Prior complete receipt of foundation's independent review; no new vote"
+    }
+  ],
+  "full_fresh_LF": 1179,
+  "selected_fresh_LF": 748,
+  "fresh_total_unique_LF": 1927,
+  "disjoint_retained_LF": 485,
+  "not_full_semantic": [
+    "frozen-manuscripts.json: identity fields and 4 exact main/review mappings; embedded 4 metadata bodies only limited provenance/role/read scope projection",
+    "source-identities.json: batch, raw identity, canonical_maps, roles/theorem_domain, prior receipt/publication, future_publication, raw_metadata_scope; no full 2457-LF reading or downstream source inheritance",
+    "publication.json: batch, expected_parent/base_tree, canonical_maps, index_insertions, publication_status and bounded source-role projection; not a CAS receipt",
+    "root snapshot: selected commit/tree/path/type/mode/size metadata only, no full source read",
+    "No fresh semantic read of unselected LFR-review/QVL/QVL-review/LG-review ranges; no B15 cards; no full ancestor recursion"
+  ],
+  "duplicates_not_counted": "4 raw mathematical strings are exact canonical inverse images minus 2 navigation LF each; preserved but not added again to read totals",
+  "truncation_handling": "Initial combined source output and combined selected ancestor output truncated; all counted intervals subsequently displayed in bounded chunks. Oversized root-snapshot rg locator output is not source reading.",
+  "new_ancestor_review_votes": 0,
+  "mathematical_programs": 0,
+  "received_helpers": 0
+}

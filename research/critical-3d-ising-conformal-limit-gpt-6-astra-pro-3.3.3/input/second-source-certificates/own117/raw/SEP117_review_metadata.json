@@ -1,0 +1,773 @@
+{
+  "schema": "ising-3.3.3.complete-nonauthor-review-source-and-freeze.v1",
+  "repository": "ACACIA0047/ising-model",
+  "logicalDirectory": "review-source-endpoint-query-payment/",
+  "logicalMain": "review-source-endpoint-payment-for-actual-remaining-graph-queries.md",
+  "logicalMetadata": "source-and-freeze.json",
+  "reviewer": "/root/native_query_intake",
+  "author": "/root/review_native_initial_cost",
+  "preparedUTC": "2026-10-09 08:08:07 UTC",
+  "verdict": "PASS",
+  "mandatoryRevisions": 0,
+  "unresolvedMathematicalObjections": 0,
+  "reviewMain": {
+    "UTF8Bytes": 17432,
+    "LF": 135,
+    "CR": 0,
+    "trailingLF": true,
+    "SHA256": "bd29a7c0225345489a6778b8aa2ecbc69761aaa16093cf1807b5a5bb2381cb46",
+    "gitBlobSHA1": "569dcb42488597062a8031c07bedb3756ee70abc"
+  },
+  "reviewedAuthorObjects": [
+    {
+      "role": "SEP-v1 main",
+      "logicalPath": "source-endpoint-query-payment/source-endpoint-payment-for-actual-remaining-graph-queries.md",
+      "identity": {
+        "UTF8Bytes": 10885,
+        "LF": 125,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "0259d69a3b2c4db95f8d286bf0c111a0545b73da64acccc67cd43f7228e58bdf",
+        "gitBlobSHA1": "ec0ea94ae0ea6413ba0e5bcb7232de25ddb3a139"
+      },
+      "readRanges": [
+        [
+          1,
+          125
+        ]
+      ],
+      "scope": "fresh complete"
+    },
+    {
+      "role": "SEP-v1 metadata",
+      "logicalPath": "source-endpoint-query-payment/source-and-freeze.json",
+      "identity": {
+        "UTF8Bytes": 18404,
+        "LF": 404,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "ad5767d3993455da82d8cc0b99bb1087b7e958044c8eeb60bb127b64d01c4302",
+        "gitBlobSHA1": "a09d03fbb2f6ea7c17d9669913486535d91a62f6"
+      },
+      "readRanges": [
+        [
+          1,
+          404
+        ]
+      ],
+      "scope": "fresh complete"
+    }
+  ],
+  "times": {
+    "authorPreparedReported": "2026-10-09 07:53:14 UTC",
+    "authorCompleteReadbackReported": "2026-10-09 07:53:27 UTC",
+    "reviewerFirstActualFetchBeforeUTC": "2026-10-09 07:56:03 UTC",
+    "reviewerFirstActualFetchAfterUTC": "2026-10-09 07:56:03 UTC",
+    "reviewerPreparationUTC": "2026-10-09 08:08:07 UTC",
+    "terminalFourObjectReadback": "To be reported separately after create; no recursive self-identity."
+  },
+  "roles": {
+    "freshSEPIndependence": "No SEP formula, derivation or unfrozen body received before 07:56:03 UTC. Earlier edge-loss topic navigation only. All current SEP1–9 and prose reconstructed independently after freeze.",
+    "root": "Task, sources and role scheduling only; no SEP proof step supplied to this reviewer.",
+    "oldQVL": "Reviewer is the QVL author. QVL is adopted with its separate NI review, not independently reviewed anew by its own author. NI is SEP sole author and old QVL nonauthor reviewer. These cross-task identities are explicit, and there is no new ancestor vote.",
+    "otherOldRoles": "Reviewer authored TPC, DPS, PCC and CGP, retained unreviewed pin checkpoint, and performed earlier new-manuscript reviews. None is counted as a new vote here.",
+    "postfreezeAuthorContact": "Asked NI only for old SQ lower-bound path/blob navigation; independently located and read SQ/SB before NI replied. NI confirmed navigation resolved and supplied no new proof or author amendment. No blocking defect was found.",
+    "unrelatedPassiveExposure": "During this review, list_agents returned retained_profile_continuation's completed TGT six-shift candidate summary. Passive exposure occurred after the 08:04:09 clock and before 08:05:28 UTC; root was immediately informed and excluded reviewer from future fresh TGT review. This has no SEP premise, author role or proof contribution.",
+    "independentReviewVotesAdded": {
+      "SEP": 1,
+      "ancestors": 0
+    }
+  },
+  "proofCoverage": [
+    "SEP1–2: full endpoint and off-endpoint expansion, overlapping GKS products, z=z terms, two unequal endpoint weights and exact equal-weight dimer check.",
+    "SEP3–4: exp(-J sigma_i sigma_j) density, positive 1-t gamma denominator, finite-energy gamma<=tanh(6 beta_c), decreasing coefficient and actual remaining graph.",
+    "SEP5–6: probability cV^2, full ordered marks including collisions, nominal original NS sources, pre-target-separation stop, ordinary QVL loss and pointwise domination.",
+    "Infinite passage: fixed finite source/horizon then genuine outer free boxes, fixed-scale ell1 restoration then horizon MCT; finite-deletion spin tilt and no random terminal infinite-graph identification.",
+    "SEP7–8: real R>=1 fixed L window, exact original Gaussian coefficient ratio, unchanged original V and free remaining potentials, lambda factor; actual same SQ and limitation of an upper certificate only.",
+    "SEP9: repeated-label cumulant identity, strictly positive Gaussian denominator, reciprocal potential inequality and inverse-lambda local bound.",
+    "All unnumbered prose: empty/m=0 source, single endpoint limitation, disconnected remainder, bridge, earlier stops/masks, no random-measure differentiation, no pin/current law identification, bounded novelty and remaining original-limit gap."
+  ],
+  "sourceSnapshot": {
+    "commit": "e5d4fee2e087527010ddbf5d87b80e27eb09c2a1",
+    "actualReturnedTree": "b8a25d19c4517d5c41c16fbe36fac89e18dcacb9",
+    "entries": 10404,
+    "truncated": false,
+    "binding": "Actual GitHub commit response and its recursive tree were retrieved earlier in this continuous session and retained; this task inspected their actual sha/tree relation and matched every listed path to the retained untruncated leaf. No commit SHA was used as a tree SHA. New orphans are bound directly by exact content identities.",
+    "AGENTS": {
+      "blob": "a25aef365903faa0f4faed1f8b6255385620b25d",
+      "UTF8Bytes": 997,
+      "LF": 30,
+      "SHA256": "afe333ebbc3f829b825e8687cf14fe4281a03f577c9cb0444e46990ce3ec6a92",
+      "scope": "Earlier actual full read retained; AGENTS2 never read."
+    }
+  },
+  "sourceReadingTotals": {
+    "authorObjectsFreshLF": 529,
+    "freshFullLF": 1855,
+    "freshSelectedLF": 1537,
+    "retainedMetadataLF": 556,
+    "sourceFreshLFTotal": 3392,
+    "meaning": "Fresh full includes own QVL 281 LF reread and nonadopted selected-bubble 222+17 LF; fresh selected includes explicit nonadopted quintic navigation 65 LF. Totals describe reading, not new ancestor reviews."
+  },
+  "sources": [
+    {
+      "key": "339-DG",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/deletion-geometry.md",
+      "commit": "e5d4fee2e087527010ddbf5d87b80e27eb09c2a1",
+      "tree": "b8a25d19c4517d5c41c16fbe36fac89e18dcacb9",
+      "identity": {
+        "UTF8Bytes": 25881,
+        "LF": 444,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "fe1b25afb57a59fbc2b7762742fbbfd199d15e9a566b7ecc82315dd887cb2c7b",
+        "gitBlobSHA1": "6588e76bc55a0061e3d1ac96c1085ee57b11a698"
+      },
+      "reading": {
+        "ranges": [
+          [
+            1,
+            444
+          ]
+        ],
+        "kind": "fresh full",
+        "use": "Whole one-pair compact-source result and DG26–29 free-deletion subtraction; different law."
+      },
+      "ancestorReviewVotesAdded": 0
+    },
+    {
+      "key": "339-DGr",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/msg/review-deletion-geometry.md",
+      "commit": "e5d4fee2e087527010ddbf5d87b80e27eb09c2a1",
+      "tree": "b8a25d19c4517d5c41c16fbe36fac89e18dcacb9",
+      "identity": {
+        "UTF8Bytes": 8587,
+        "LF": 99,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "745ffd8d5232e1981b15d875f5c6540f62737d743fff7dda380b9bb39be78d58",
+        "gitBlobSHA1": "d860c4ae20b2cf5ca9d0ae37b90eb46ab6397daf"
+      },
+      "reading": {
+        "ranges": [
+          [
+            1,
+            99
+          ]
+        ],
+        "kind": "fresh full",
+        "use": "Whole extant review; finite actual-law and scope check."
+      },
+      "ancestorReviewVotesAdded": 0
+    },
+    {
+      "key": "338-CR",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/capacity-record-batch-08.md",
+      "commit": "e5d4fee2e087527010ddbf5d87b80e27eb09c2a1",
+      "tree": "b8a25d19c4517d5c41c16fbe36fac89e18dcacb9",
+      "identity": {
+        "UTF8Bytes": 29349,
+        "LF": 688,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "489ee1886654132c28f53919cf4f62910284ad4cafa6b84e92da726540746c3b",
+        "gitBlobSHA1": "eac5731fcb202449c40567d92f5c63c61cf6dfb1"
+      },
+      "reading": {
+        "ranges": [
+          [
+            37,
+            250
+          ],
+          [
+            342,
+            419
+          ]
+        ],
+        "kind": "fresh selected",
+        "use": "Actual finite pins, parameter-independent spin-query score/Fisher identity and native cost; deduction comparison only."
+      },
+      "ancestorReviewVotesAdded": 0
+    },
+    {
+      "key": "338-CRr",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-capacity-record-batch-08.md",
+      "commit": "e5d4fee2e087527010ddbf5d87b80e27eb09c2a1",
+      "tree": "b8a25d19c4517d5c41c16fbe36fac89e18dcacb9",
+      "identity": {
+        "UTF8Bytes": 16298,
+        "LF": 289,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "f9df99dc6a8dde20e6e03d1214dbd6ec2167a231178d5db16be709157ba52a7f",
+        "gitBlobSHA1": "7848229f62b5ce264f88ea64b69c49f6167654e7"
+      },
+      "reading": {
+        "ranges": [
+          [
+            53,
+            200
+          ]
+        ],
+        "kind": "fresh selected",
+        "use": "Used pin, transcript martingale and native cost proof audit."
+      },
+      "ancestorReviewVotesAdded": 0
+    },
+    {
+      "key": "338-RQ",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/random-query-reconstruction-batch-08.md",
+      "commit": "e5d4fee2e087527010ddbf5d87b80e27eb09c2a1",
+      "tree": "b8a25d19c4517d5c41c16fbe36fac89e18dcacb9",
+      "identity": {
+        "UTF8Bytes": 24846,
+        "LF": 559,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "9e507ea15a27d93f38fe6fa8dd7bc21e68b4a0a36940c631b5014e71d7036652",
+        "gitBlobSHA1": "121f51176169b4e4bd2b71b1672325723e89450c"
+      },
+      "reading": {
+        "ranges": [
+          [
+            52,
+            123
+          ]
+        ],
+        "kind": "fresh selected",
+        "use": "Independent location samples of actual same spins, exact risk; observation law distinction."
+      },
+      "ancestorReviewVotesAdded": 0
+    },
+    {
+      "key": "338-RQr",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-random-query-reconstruction-batch-08.md",
+      "commit": "e5d4fee2e087527010ddbf5d87b80e27eb09c2a1",
+      "tree": "b8a25d19c4517d5c41c16fbe36fac89e18dcacb9",
+      "identity": {
+        "UTF8Bytes": 16833,
+        "LF": 349,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "42aaaa6404fa50e358439a1640a8bae8f5a94171478858d2863b38d56f283885",
+        "gitBlobSHA1": "89774cf51d97af22068811a20d60e6d1f8289930"
+      },
+      "reading": {
+        "ranges": [
+          [
+            47,
+            88
+          ]
+        ],
+        "kind": "fresh selected",
+        "use": "Used sampling and exact-risk audit."
+      },
+      "ancestorReviewVotesAdded": 0
+    },
+    {
+      "key": "OLD-END",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-weighted-thermal-endpoint-diagnostic.md",
+      "commit": "e5d4fee2e087527010ddbf5d87b80e27eb09c2a1",
+      "tree": "b8a25d19c4517d5c41c16fbe36fac89e18dcacb9",
+      "identity": {
+        "UTF8Bytes": 8501,
+        "LF": 87,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "ab62c9c3eb9eb610241e7a0bb53a34e150564ec1f3e9cc2a2d06021cc3832e46",
+        "gitBlobSHA1": "0f07d1484699760e2d1d839b216c7b898fe19d6f"
+      },
+      "reading": {
+        "ranges": [
+          [
+            1,
+            87
+          ]
+        ],
+        "kind": "fresh full",
+        "use": "Old endpoint checkpoint; comparison only, original Gaussian estimates and CAP TH11 navigation."
+      },
+      "ancestorReviewVotesAdded": 0
+    },
+    {
+      "key": "OLD-CAP",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/thermal-capacity-attempt.md",
+      "commit": "e5d4fee2e087527010ddbf5d87b80e27eb09c2a1",
+      "tree": "b8a25d19c4517d5c41c16fbe36fac89e18dcacb9",
+      "identity": {
+        "UTF8Bytes": 9788,
+        "LF": 200,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "d1581e3cf6f92e0457364ae13ab21ff4f06f12fcdd9a289322541a90c1741056",
+        "gitBlobSHA1": "484a761a044afd7e9fb0a1764993be9e9a323f24"
+      },
+      "reading": {
+        "ranges": [
+          [
+            1,
+            200
+          ]
+        ],
+        "kind": "fresh full",
+        "use": "TH11 endpoint defect lower bound and normalization; all finite proof and failure scope read."
+      },
+      "ancestorReviewVotesAdded": 0
+    },
+    {
+      "key": "OLD-CAPr",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-thermal-capacity-attempt.md",
+      "commit": "e5d4fee2e087527010ddbf5d87b80e27eb09c2a1",
+      "tree": "b8a25d19c4517d5c41c16fbe36fac89e18dcacb9",
+      "identity": {
+        "UTF8Bytes": 12379,
+        "LF": 156,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "adfde42e942552ca3cda95c2c0dee1e75220e8c42e73a4ad51fe163a55498c42",
+        "gitBlobSHA1": "b0dd5367804549059b3159598013165e6193259e"
+      },
+      "reading": {
+        "ranges": [
+          [
+            1,
+            156
+          ]
+        ],
+        "kind": "fresh full",
+        "use": "Complete existing review; actual source marginal and endpoint lower-bound audit, no new ancestor vote."
+      },
+      "ancestorReviewVotesAdded": 0
+    },
+    {
+      "key": "335-DR",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/deletion-response.md",
+      "commit": "e5d4fee2e087527010ddbf5d87b80e27eb09c2a1",
+      "tree": "b8a25d19c4517d5c41c16fbe36fac89e18dcacb9",
+      "identity": {
+        "UTF8Bytes": 25149,
+        "LF": 607,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "21f7f5fd0e45a64b9d93a82e5c127a26c9540311ad9b47c75705060cd7d8a5f5",
+        "gitBlobSHA1": "5c0a13811998aa0c0329b445f475e49b65032946"
+      },
+      "reading": {
+        "ranges": [
+          [
+            1,
+            220
+          ]
+        ],
+        "kind": "fresh selected",
+        "use": "Finite physical single-edge tilt and genuine remaining-graph telescope; dedup."
+      },
+      "ancestorReviewVotesAdded": 0
+    },
+    {
+      "key": "335-DRr",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-deletion-response.md",
+      "commit": "e5d4fee2e087527010ddbf5d87b80e27eb09c2a1",
+      "tree": "b8a25d19c4517d5c41c16fbe36fac89e18dcacb9",
+      "identity": {
+        "UTF8Bytes": 6455,
+        "LF": 81,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "16751e5fdd70a13e7a06d932991c3ee7033a5fea3aa48c6af60c27daed9c262a",
+        "gitBlobSHA1": "134017ba511863c93bfb3ab258af310565561a9f"
+      },
+      "reading": {
+        "ranges": [
+          [
+            1,
+            81
+          ]
+        ],
+        "kind": "fresh full",
+        "use": "Complete extant review; historical code execution is text only, no code fetched or run."
+      },
+      "ancestorReviewVotesAdded": 0
+    },
+    {
+      "key": "QVL-author-main",
+      "path": null,
+      "commit": null,
+      "tree": null,
+      "identity": {
+        "UTF8Bytes": 28743,
+        "LF": 281,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "1c972294e17523b4434f1e85acb2b17b054fb0ce70b169a4e1704a48e628a51f",
+        "gitBlobSHA1": "0d4265acbb711a28e9d9262d3e799448b58cf941"
+      },
+      "reading": {
+        "ranges": [
+          [
+            1,
+            281
+          ]
+        ],
+        "kind": "retained author original; fresh complete reread",
+        "use": "Reviewer is its author; the original proper-Q ordinary-loss theorem is an adopted separately reviewed dependency, never an independent ancestor vote."
+      },
+      "ancestorReviewVotesAdded": 0
+    },
+    {
+      "key": "QVL-author-metadata",
+      "path": null,
+      "commit": null,
+      "tree": null,
+      "identity": {
+        "UTF8Bytes": 29630,
+        "LF": 556,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "403138adee3d3d36d84e5e3bfc5656422de0cd79545b9bbbcd05352183c42b06",
+        "gitBlobSHA1": "f6dbdc4f94296b3d12345e3357fec2f0c6d42697"
+      },
+      "reading": {
+        "ranges": [],
+        "kind": "retained author full record; identity recomputed",
+        "use": "Original 556 LF were fully authored/read previously; no fresh full metadata reread claimed here."
+      },
+      "ancestorReviewVotesAdded": 0
+    },
+    {
+      "key": "QVL-NI-review",
+      "path": null,
+      "commit": null,
+      "tree": null,
+      "identity": {
+        "UTF8Bytes": 21647,
+        "LF": 122,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "18b6622d8a37b906874b2212b1952b5d57411a5cae9bacb19213fd8f23ec715b",
+        "gitBlobSHA1": "aef84c9e38440d3e1784706a8bd4e16786406914"
+      },
+      "reading": {
+        "ranges": [
+          [
+            1,
+            122
+          ]
+        ],
+        "kind": "fresh full",
+        "use": "Fresh whole existing independent review of QVL; does not certify new SEP."
+      },
+      "ancestorReviewVotesAdded": 0
+    },
+    {
+      "key": "KS",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md",
+      "commit": "e5d4fee2e087527010ddbf5d87b80e27eb09c2a1",
+      "tree": "b8a25d19c4517d5c41c16fbe36fac89e18dcacb9",
+      "identity": {
+        "UTF8Bytes": 17637,
+        "LF": 146,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "02442e4616a29df4418a4bb0e3f8c465c247ae44a659abf51932d4240da0e6eb",
+        "gitBlobSHA1": "4a6364627a0be2342d4c55373f211c8c0470926e"
+      },
+      "reading": {
+        "ranges": [
+          [
+            1,
+            146
+          ]
+        ],
+        "kind": "fresh full reread",
+        "use": "Fixed even-source critical current limits and finite-deletion spin tilt; ADS primary retained, not freshly fully audited."
+      },
+      "ancestorReviewVotesAdded": 0
+    },
+    {
+      "key": "WS",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/weak-observation-gaussian-source.md",
+      "commit": "e5d4fee2e087527010ddbf5d87b80e27eb09c2a1",
+      "tree": "b8a25d19c4517d5c41c16fbe36fac89e18dcacb9",
+      "identity": {
+        "UTF8Bytes": 11962,
+        "LF": 210,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "0fbd8b4b89148c296f70a4780185a1bfe14edff27be1926a6e76e501030b7939",
+        "gitBlobSHA1": "fe3991afd1fad7ddba8c4eff7e912d1d83a79382"
+      },
+      "reading": {
+        "ranges": [
+          [
+            49,
+            95
+          ]
+        ],
+        "kind": "retained complete source from LFR review; fresh selected reread",
+        "use": "Exact Gaussian convolution WS4–6; positive spectral measure proof, original lattice only."
+      },
+      "ancestorReviewVotesAdded": 0
+    },
+    {
+      "key": "WS-review",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/weak-observation-gaussian-source-review.md",
+      "commit": "e5d4fee2e087527010ddbf5d87b80e27eb09c2a1",
+      "tree": "b8a25d19c4517d5c41c16fbe36fac89e18dcacb9",
+      "identity": {
+        "UTF8Bytes": 9978,
+        "LF": 104,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "9f716f2aa443b06befd520da0cdf11da5aa355d69c7453b791b64223445186e8",
+        "gitBlobSHA1": "5d5f26b4888198b33ea606084bac9029806ce942"
+      },
+      "reading": {
+        "ranges": [
+          [
+            23,
+            43
+          ]
+        ],
+        "kind": "retained complete source from LFR review; fresh selected reread",
+        "use": "Selected complete convolution proof audit; no new ancestor review."
+      },
+      "ancestorReviewVotesAdded": 0
+    },
+    {
+      "key": "selected-bubble-background",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/selected-bubble-source-scales.md",
+      "commit": "e5d4fee2e087527010ddbf5d87b80e27eb09c2a1",
+      "tree": "b8a25d19c4517d5c41c16fbe36fac89e18dcacb9",
+      "identity": {
+        "UTF8Bytes": 10628,
+        "LF": 222,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "2a75797970130f7a6a7e660059187caf976868b47a54c3b692a1123403628604",
+        "gitBlobSHA1": "52a3cd27eddcf7fa424140b96cbca0f200cf78a4"
+      },
+      "reading": {
+        "ranges": [
+          [
+            1,
+            222
+          ]
+        ],
+        "kind": "fresh full; not adopted",
+        "use": "Read while locating SQ; this is a distinct strict super-marginal conditional family, not used to establish SEP's original SQ lower bound."
+      },
+      "ancestorReviewVotesAdded": 0
+    },
+    {
+      "key": "selected-bubble-self-review",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-selected-bubble-scales.md",
+      "commit": "e5d4fee2e087527010ddbf5d87b80e27eb09c2a1",
+      "tree": "b8a25d19c4517d5c41c16fbe36fac89e18dcacb9",
+      "identity": {
+        "UTF8Bytes": 3853,
+        "LF": 17,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "12727ce5cae6c96f8307fe6f6dae9e4ad70d6ea97d0bebed5c0014823956414c",
+        "gitBlobSHA1": "cc81e23db12fb1c36f432c1c103caad135ce81f8"
+      },
+      "reading": {
+        "ranges": [
+          [
+            1,
+            17
+          ]
+        ],
+        "kind": "fresh full; not adopted",
+        "use": "Explicitly a self-review; never counted as independent vote."
+      },
+      "ancestorReviewVotesAdded": 0
+    },
+    {
+      "key": "quintic-navigation",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-scale-binder-quintic.md",
+      "commit": "e5d4fee2e087527010ddbf5d87b80e27eb09c2a1",
+      "tree": "b8a25d19c4517d5c41c16fbe36fac89e18dcacb9",
+      "identity": {
+        "UTF8Bytes": 24727,
+        "LF": 376,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "deb6fdea588e321fa2ace1ca845984ac4a49d2f0f8c956eca3e7f5b9c2dbcb7f",
+        "gitBlobSHA1": "c42d6d704ae51646afd569fefe961619d957ab4d"
+      },
+      "reading": {
+        "ranges": [
+          [
+            1,
+            65
+          ]
+        ],
+        "kind": "fresh selected; navigation only",
+        "use": "Located SB through BQR5; no quintic theorem adopted."
+      },
+      "ancestorReviewVotesAdded": 0
+    },
+    {
+      "key": "SB",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-scale-binder-cubic.md",
+      "commit": "e5d4fee2e087527010ddbf5d87b80e27eb09c2a1",
+      "tree": "b8a25d19c4517d5c41c16fbe36fac89e18dcacb9",
+      "identity": {
+        "UTF8Bytes": 24761,
+        "LF": 380,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "e23bb590476602c9f656b9aeaf8c5a309a06536a4839b2d01203e6120028b826",
+        "gitBlobSHA1": "b8d267416c47a9aa9f248b79839e96772333d1fd"
+      },
+      "reading": {
+        "ranges": [
+          [
+            1,
+            180
+          ]
+        ],
+        "kind": "fresh selected",
+        "use": "SB5–12 self-contained SQ scale/Gaussian deduction; later complete-cubic theorem not adopted."
+      },
+      "ancestorReviewVotesAdded": 0
+    },
+    {
+      "key": "SB-review",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-square-root-scale-binder-cubic.md",
+      "commit": "e5d4fee2e087527010ddbf5d87b80e27eb09c2a1",
+      "tree": "b8a25d19c4517d5c41c16fbe36fac89e18dcacb9",
+      "identity": {
+        "UTF8Bytes": 21435,
+        "LF": 258,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "d7f06a1b2636e6b1b0363dbd3b86521693f5dceb2dc5ababff955e6863507fb2",
+        "gitBlobSHA1": "388c755ab5a8a3232d035e2b454e1831e78ec679"
+      },
+      "reading": {
+        "ranges": [
+          [
+            1,
+            72
+          ]
+        ],
+        "kind": "fresh selected",
+        "use": "Corresponding SQ/Gaussian proof audit; later cubic review not read this task."
+      },
+      "ancestorReviewVotesAdded": 0
+    },
+    {
+      "key": "SQ-original",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-plane-contacts.md",
+      "commit": "e5d4fee2e087527010ddbf5d87b80e27eb09c2a1",
+      "tree": "b8a25d19c4517d5c41c16fbe36fac89e18dcacb9",
+      "identity": {
+        "UTF8Bytes": 12087,
+        "LF": 245,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "9f6670858ea3e5181897a00895592d17d6bf17068bdbf47c244c61ecf7d1dcc5",
+        "gitBlobSHA1": "77a199ed444beac95363118679e9e1748b455c94"
+      },
+      "reading": {
+        "ranges": [
+          [
+            1,
+            169
+          ]
+        ],
+        "kind": "fresh selected",
+        "use": "Actual SQ5–14 fixed quasi-record construction; not the distinct strict-super-marginal scale family."
+      },
+      "ancestorReviewVotesAdded": 0
+    },
+    {
+      "key": "SQ-review",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-square-root-plane-contacts.md",
+      "commit": "e5d4fee2e087527010ddbf5d87b80e27eb09c2a1",
+      "tree": "b8a25d19c4517d5c41c16fbe36fac89e18dcacb9",
+      "identity": {
+        "UTF8Bytes": 17276,
+        "LF": 274,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "697f66fd08324152515a9fc8899f52ab1498518811db0b3c7193c387ddb8271f",
+        "gitBlobSHA1": "5d845ba5555fd2cf83a6674e034d99c01c8c61fc"
+      },
+      "reading": {
+        "ranges": [
+          [
+            1,
+            209
+          ]
+        ],
+        "kind": "fresh selected",
+        "use": "Actual bubble/Hardy, limsup, both record cases and shell deduction audit; historical disclosure says its author saw the original root proposal before that old review, not claimed blind here."
+      },
+      "ancestorReviewVotesAdded": 0
+    }
+  ],
+  "notImported": {
+    "authorOnlyRanges": "No author reading elsewhere in SEP metadata is inherited. OLD-LT, 336-TP, PL-SD, 339-TS and NI QVL review-metadata are not new theorem inputs or fresh reads here.",
+    "primary": "Finite GKS and standard spin algebra used explicitly. KS ADS, native prediction inputs under CAP, bubble-Hardy/MMS under SQ and arbitrary-field DSS under DG remain attributed established repository inputs; this is not a new whole-paper or independent ancestor audit.",
+    "otherLaws": "No TIP, original P, physical two-pair law, one-pair DG law, independent-site RQ or actual-spin CR conditional law replaces proper Q. No fresh-spin transport substituted for original conditional field.",
+    "scale": "Main SEP6–9 hold at every declared fixed summable source/real Gaussian scale. Nonvanishing of the displayed lambda-cost upper certificate is restricted to original SQ. No arbitrary Gaussianizing-sequence intersection, all-scale lower lambda, positive native floor or conformal-limit claim.",
+    "novelty": "Finite endpoint lower bound and QVL combination distinguished from old tilt/telescope within actual read scopes. No exhaustive repository or literature novelty claim."
+  },
+  "defectRegister": {
+    "mandatoryFound": [],
+    "mandatoryRemaining": [],
+    "authorRevisionRequested": false,
+    "authorOriginalsMustRemainByteIdentical": true,
+    "nonblockingSourceNavigationOnly": "SQ sentence resolved by actual SQ5–14, SB5–9 and corresponding review ranges; no amendment required."
+  },
+  "identityMethod": {
+    "purpose": "Metadata-only UTF8 byte/LF/CR/trailingLF, SHA256 and Git blob SHA1; no mathematical program.",
+    "helperSourceIdentity": {
+      "UTF8Bytes": 3137,
+      "LF": 15,
+      "CR": 0,
+      "trailingLF": false,
+      "SHA256": "89e3d1f76478a0d20e5da9ed7434f9f2f78d16a31729a6ee220dfb890e66d975",
+      "gitBlobSHA1": "c5e84fc49fd3392da03f9758849f24b3e80c20c5"
+    },
+    "calibration": {
+      "empty": {
+        "UTF8Bytes": 0,
+        "LF": 0,
+        "CR": 0,
+        "trailingLF": false,
+        "SHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "gitBlobSHA1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+      },
+      "abc": {
+        "UTF8Bytes": 3,
+        "LF": 0,
+        "CR": 0,
+        "trailingLF": false,
+        "SHA256": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+        "gitBlobSHA1": "f2ba8f84ab5c1bce84a7b441cb1959cfc7093b7f"
+      },
+      "mixedUTF8": {
+        "UTF8Bytes": 6,
+        "LF": 2,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "e83283d76161ff7c842d5e8cc2510547f86f8dcccea498063a55838676f0fea9",
+        "gitBlobSHA1": "b800b9abf66d8135839bb2de87db1521fe956d13"
+      }
+    },
+    "receivedCodeExecuted": false,
+    "filesystemUsed": false,
+    "shellUsed": false,
+    "mathematicalCheckerUsed": false
+  },
+  "freezeProtocol": {
+    "writes": "Only two new immutable orphan blobs. No preexisting blob/path/tree/commit/ref/Forum changes.",
+    "validation": "Read complete review draft and source ledger, create each body, compare returned SHA with own Git hash; fetch both reviewer and both author objects, compare each entire string to expected, independently verify every identity; actually display/read both entire reviewer remote bodies.",
+    "terminalReceipt": "Exact create and four-object final readback times plus metadata identity reported outside these self-referential objects."
+  }
+}

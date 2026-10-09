@@ -1,0 +1,477 @@
+{
+  "schema": "Ising-3.3.3 TGT-v1 complete independent review source-role-freeze ledger v1",
+  "repository": "ACACIA0047/ising-model",
+  "unit": "Ising 3.3.3",
+  "authorized_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/",
+  "logicalDirectory": "integer-translation-source-tails/",
+  "logicalReview": "review-integer-translation-gaussian-tails-and-cube-windows.md",
+  "logicalMetadata": "review-source-role-and-freeze.json",
+  "preparedUTC": "2026-10-09 08:18:06 UTC",
+  "verdict": {
+    "mathematical": "PASS",
+    "mandatory_corrections": 0,
+    "coverage": "Complete TGT1–17, all unnumbered manuscript assertions and every author metadata field.",
+    "new_TGT_review_votes": 1,
+    "new_ancestor_votes": 0,
+    "original_goal": "OPEN",
+    "author_objects_changed": false
+  },
+  "reviewer": {
+    "identity": "/root/tgt_independent_review",
+    "role": "New first-postfreeze-contact independent nonauthor reviewer",
+    "context": "Fresh none-context assignment as specified by the parent; no earlier root research conversation or proof work was available in this review context.",
+    "prior_TGT_roles": [],
+    "prior_source_authorship_or_review_roles": [],
+    "prior_candidate_exposure": "None before this assignment. The assignment itself includes the topic, six-shift bound and scope cautions and is explicitly counted as first proof contact.",
+    "first_clock_observation": "2026-10-09 08:07:40 UTC",
+    "first_assignment_exact_arrival_second": "Not separately clocked; no exact earlier second is invented.",
+    "first_actual_author_blob_retrieval_completed_by": "2026-10-09 08:07:56 UTC",
+    "first_fetch_request_start_second": "Not separately clocked.",
+    "author_initial_whole_read_and_identity_completed_by": "2026-10-09 08:08:49 UTC",
+    "source_four_whole_displays_completed_by": "2026-10-09 08:09:20 UTC",
+    "source_complete_audit_and_raw_inverse_observed": "2026-10-09 08:11:30 UTC",
+    "review_draft_preparation_clock": "2026-10-09 08:15:50 UTC",
+    "new_proof_steps_supplied": 0,
+    "repairs_supplied_or_requested": 0,
+    "received_helpers_executed": 0,
+    "ancestor_reading_inherited_from_parent_or_peers": false
+  },
+  "reported_author_freeze_chronology": {
+    "attribution": "These earlier events are the assigning parent's reported chronology, not observations made by this reviewer.",
+    "main_creation_observed_utc": "2026-10-09 08:06:42 UTC",
+    "both_author_objects_complete_remote_readback_utc": "2026-10-09 08:06:53 UTC",
+    "all_470_author_LF_semantic_reread_completed_utc": "2026-10-09 08:07:01 UTC",
+    "assignment": "Parent reports creation of this fresh review assignment only after the preceding complete author freeze.",
+    "comparison": "Reviewer's first observed contact and first actual retrieval both occur after the reported complete author freeze."
+  },
+  "author_objects": [
+    {
+      "role": "Frozen sole-author TGT-v1 manuscript",
+      "author": "/root",
+      "logicalName": "integer-translation-gaussian-tails-and-cube-windows.md",
+      "identity": {
+        "bytes": 15235,
+        "LF": 207,
+        "CR": 0,
+        "trailingLF": true,
+        "sha256": "2d6cc52e59f385897859856d174562d33b804c2ebe6fe1f065cb099a4be76174",
+        "blob_sha": "bdc8bb33301823221c8627b94fe6f1a5e4b579b2"
+      },
+      "complete_reading": {
+        "ranges": [
+          [
+            1,
+            207
+          ]
+        ],
+        "LF": 207,
+        "semantic": true
+      },
+      "immutable": true
+    },
+    {
+      "role": "Frozen TGT-v1 author source-and-freeze metadata",
+      "author": "/root",
+      "logicalName": "source-and-freeze.json",
+      "identity": {
+        "bytes": 13156,
+        "LF": 263,
+        "CR": 0,
+        "trailingLF": true,
+        "sha256": "59075f151a540e83f525b47777baf8dc292cc146b1cd7fafd4656c2f0b72c939",
+        "blob_sha": "f21e07395ba86c395f741e42631a910ba7ef747f"
+      },
+      "complete_reading": {
+        "ranges": [
+          [
+            1,
+            263
+          ]
+        ],
+        "LF": 263,
+        "semantic": true
+      },
+      "immutable": true
+    }
+  ],
+  "review_object": {
+    "logicalName": "review-integer-translation-gaussian-tails-and-cube-windows.md",
+    "identity": {
+      "bytes": 23924,
+      "LF": 207,
+      "CR": 0,
+      "trailingLF": true,
+      "sha256": "839e6db99bace46e8e9a43b68c29de8430895f14d7ff454721347756e24c4af7",
+      "blob_sha": "d23e52077ff24b29405f9bc33dcad37fe76241f8"
+    },
+    "actual_create_blob_returned_sha": "d23e52077ff24b29405f9bc33dcad37fe76241f8",
+    "creation_observed_utc": "2026-10-09 08:16:27 UTC",
+    "encoding": "utf-8",
+    "mutated_path": false,
+    "full_remote_readback": "Not yet claimed inside this prepared metadata; performed only after both new review objects are created and then reported in the separate actual receipt."
+  },
+  "self_identity": "This metadata's own UTF-8/Git identity and actual creation/readback times are supplied in the later receipt; no circular self-hash or future completion is asserted here.",
+  "repository_binding": {
+    "actual_commit_fetched": "7eda9250d4137e7fb19d04c4a293441e532de9d0",
+    "actual_commit_returned_tree": "1343875a7be24c681f83d498ea751d0811d2cde4",
+    "actual_recursive_tree_fetched": "1343875a7be24c681f83d498ea751d0811d2cde4",
+    "entries": 11253,
+    "truncated": false,
+    "verification": "Commit object was actually fetched first. Its returned tree URL was then fetched with recursive=1. All four canonical source paths were matched as unique mode100644/typeblob leaves with identical SHA and size.",
+    "commit_used_as_tree": false
+  },
+  "sources": [
+    {
+      "label": "LFR",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/log-free-fourth-moments-and-near-critical-windows.md",
+      "commit": "7eda9250d4137e7fb19d04c4a293441e532de9d0",
+      "tree": "1343875a7be24c681f83d498ea751d0811d2cde4",
+      "mode": "100644",
+      "type": "blob",
+      "identity": {
+        "bytes": 17320,
+        "LF": 243,
+        "CR": 0,
+        "trailingLF": true,
+        "sha256": "b891f4530ce918ca1688f1f2f32b23b3f84aa13e18c678b5c01c574a31b359e8",
+        "blob_sha": "b6228d64033604b2784212071e0da7997999467b"
+      },
+      "reading": {
+        "whole": true,
+        "ranges": [
+          [
+            1,
+            243
+          ]
+        ],
+        "method": "Entire canonical content actually displayed and semantically read in this independent review, including every numbered and unnumbered paragraph; fetch/hash alone not counted.",
+        "distinct_LF": 243
+      },
+      "use": "Inherited actual signed spin-plus-independent-Gaussian fourth moment, actual predictor projection, supported fourth moment, centered-square comparison, original conditional SQ supported-square interface and row bound.",
+      "new_ancestor_votes": 0
+    },
+    {
+      "label": "LFR-review",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-log-free-fourth-moments-and-near-critical-windows.md",
+      "commit": "7eda9250d4137e7fb19d04c4a293441e532de9d0",
+      "tree": "1343875a7be24c681f83d498ea751d0811d2cde4",
+      "mode": "100644",
+      "type": "blob",
+      "identity": {
+        "bytes": 20573,
+        "LF": 153,
+        "CR": 0,
+        "trailingLF": true,
+        "sha256": "8ff8dba7defcd3cbf4e8281d58eb668761cecf4ff54a21e22c5e821ba0c7492f",
+        "blob_sha": "bfb389deff5f778426f05d61b2c40d161523b8e0"
+      },
+      "reading": {
+        "whole": true,
+        "ranges": [
+          [
+            1,
+            153
+          ]
+        ],
+        "method": "Entire canonical content actually displayed and semantically read in this independent review, including every numbered and unnumbered paragraph; fetch/hash alone not counted.",
+        "distinct_LF": 153
+      },
+      "use": "Entire existing review read for proof comparison, source scope and provenance; no new ancestor vote.",
+      "new_ancestor_votes": 0
+    },
+    {
+      "label": "BW",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/spatial-budget-for-full-target-predictor.md",
+      "commit": "7eda9250d4137e7fb19d04c4a293441e532de9d0",
+      "tree": "1343875a7be24c681f83d498ea751d0811d2cde4",
+      "mode": "100644",
+      "type": "blob",
+      "identity": {
+        "bytes": 15889,
+        "LF": 211,
+        "CR": 0,
+        "trailingLF": true,
+        "sha256": "ea8598d3d6eec7b267ee85eaac0fc962d99cd0e2b150b1a8b0ea89be7563371f",
+        "blob_sha": "5bf4bd4ac531065f84bae873b93bc69bb27e77ad"
+      },
+      "reading": {
+        "whole": true,
+        "ranges": [
+          [
+            1,
+            211
+          ]
+        ],
+        "method": "Entire canonical content actually displayed and semantically read in this independent review, including every numbered and unnumbered paragraph; fetch/hash alone not counted.",
+        "distinct_LF": 211
+      },
+      "use": "Original infrared row calculation and existing two-slot dilation tail plus fixed A>1 window comparison.",
+      "new_ancestor_votes": 0
+    },
+    {
+      "label": "BW-review",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-spatial-budget-for-full-target-predictor.md",
+      "commit": "7eda9250d4137e7fb19d04c4a293441e532de9d0",
+      "tree": "1343875a7be24c681f83d498ea751d0811d2cde4",
+      "mode": "100644",
+      "type": "blob",
+      "identity": {
+        "bytes": 16027,
+        "LF": 100,
+        "CR": 0,
+        "trailingLF": true,
+        "sha256": "89d4b14a37094c9f81f5ba0dbbaca224b33fc19aa530d905ae73c1c0354df2b6",
+        "blob_sha": "b5a0b06b033a00887dd1eafc1ea584b060267789"
+      },
+      "reading": {
+        "whole": true,
+        "ranges": [
+          [
+            1,
+            100
+          ]
+        ],
+        "method": "Entire canonical content actually displayed and semantically read in this independent review, including every numbered and unnumbered paragraph; fetch/hash alone not counted.",
+        "distinct_LF": 100
+      },
+      "use": "Entire existing review read for proof comparison, source scope and provenance; no new ancestor vote.",
+      "new_ancestor_votes": 0
+    }
+  ],
+  "raw_LFR_correspondence": [
+    {
+      "label": "LFR frozen original main",
+      "identity": {
+        "bytes": 16934,
+        "LF": 241,
+        "CR": 0,
+        "trailingLF": true,
+        "sha256": "b4b515caffe2a3f4b8f232dad357d86d490b33dc361b178a736655272d350580",
+        "blob_sha": "3b6395192e8c877e6a3e83313a63315b73099158"
+      },
+      "remote_fetch_performed": true,
+      "canonical": "b6228d64033604b2784212071e0da7997999467b",
+      "exact_inverse": "Delete exactly canonical LF3–4: the publication-navigation line and following blank line. Result equals the entire raw blob byte for byte.",
+      "semantic_reading": "All241 raw body LF were already actually read as the corresponding constituent of the complete canonical main.",
+      "additional_distinct_source_LF": 0
+    },
+    {
+      "label": "LFR frozen original review",
+      "identity": {
+        "bytes": 20225,
+        "LF": 151,
+        "CR": 0,
+        "trailingLF": true,
+        "sha256": "d056ae56736f6104d1f706aa55428fe613058604f0cf9d76d329020c7bc67814",
+        "blob_sha": "757263167b4568f16c82ddbcf43f766b099cf28a"
+      },
+      "remote_fetch_performed": true,
+      "canonical": "bfb389deff5f778426f05d61b2c40d161523b8e0",
+      "exact_inverse": "Delete exactly canonical LF3–4: the publication-navigation line and following blank line. Result equals the entire raw blob byte for byte.",
+      "semantic_reading": "All151 raw body LF were already actually read as the corresponding constituent of the complete canonical review.",
+      "additional_distinct_source_LF": 0
+    }
+  ],
+  "reading_totals": {
+    "TGT_author_manuscript_LF": 207,
+    "TGT_author_metadata_LF": 263,
+    "complete_new_author_pair_LF": 470,
+    "fresh_complete_canonical_source_LF": 707,
+    "additional_distinct_raw_LFR_LF": 0,
+    "root_AGENTS_LF": 30,
+    "source_author_metadata_freshly_read": false,
+    "no_fetch_only_promoted_to_whole_reading": true,
+    "no_parent_peer_or_source_reviewer_reading_inherited": true,
+    "fresh_external_primary_reading": "None. No new external technical theorem is introduced by TGT's elementary translation proof.",
+    "source_closure": "LFR/BW source bodies and both complete existing reviews were all read. Deeper original inputs are explicitly retained as adopted theorem premises, not silently claimed to have been newly read or re-reviewed."
+  },
+  "inherited_inputs": [
+    {
+      "input": "Original homogeneous critical free nearest-neighbor Ising state, nonnegative covariance and integer translation invariance",
+      "scope": "Original infinite state at fixed R; neither finite free-box translation nor a deleted-graph law is substituted."
+    },
+    {
+      "input": "LFR1–12 signed mixed-fourth mechanism and actual projection fourth-moment bound",
+      "scope": "LFR full body and review read; deeper LOM/DSS theorem remains adopted input, with no new external full-paper audit or ancestor vote."
+    },
+    {
+      "input": "LFR7–8 source calibration, original precision q=w/lambda and ell_*",
+      "scope": "Original complete source and unchanged V_R; deeper WS/GW calibration not newly re-reviewed."
+    },
+    {
+      "input": "LFR13–14 supported predictor moment and centered-square comparison",
+      "scope": "Actual finite record and all finite strengths; no deficit-collapse needed."
+    },
+    {
+      "input": "LFR15–16 / NQ supported-square modulus",
+      "scope": "Only original UT/PAT/NC SQ radius list, including R=floor(n/16), and same hypothetical delta_R=-kappa4(X_R)/(2 V_R^2)->0 branch. Existence is not asserted. Deeper NQ/UT/PAT/NC bodies not newly read."
+    },
+    {
+      "input": "BW16 / LFR17 original critical infrared upper bound",
+      "scope": "H_I<=C(1+L^2) for I in the cube of radius L, via actual original covariance shell sums; no physical two-point power exponent claimed."
+    },
+    {
+      "input": "BW17–20 pre-existing dilation/tail/window comparison",
+      "scope": "Full BW and review read. Old all-real Gaussian dilation remains adopted; fixed A>1, geometry and original conditional posterior scope retained."
+    }
+  ],
+  "coverage": [
+    {
+      "tags": "TGT1",
+      "check": "Absolute ell1 source convergence, all fixed-radius moments, positive V_R>=1 and legitimate full-source denominator.",
+      "result": "PASS"
+    },
+    {
+      "tags": "TGT2",
+      "check": "Both source slots compared with entrywise G>=0; no pointwise signed-spin-sum ordering.",
+      "result": "PASS"
+    },
+    {
+      "tags": "TGT3",
+      "check": "Integer shifts of six complete sources in the same homogeneous state; full variance V_R and ordinary L2 triangle; no independence or correlation summability.",
+      "result": "PASS"
+    },
+    {
+      "tags": "TGT4",
+      "check": "Positive and negative coordinate faces, exact Gaussian ratio, n=0 repeated zero shifts and slack at strict integer faces.",
+      "result": "PASS"
+    },
+    {
+      "tags": "TGT5",
+      "check": "Every outside-cube lattice site covered; nonnegative full-source comparator permits dropping face indicators.",
+      "result": "PASS"
+    },
+    {
+      "tags": "TGT6",
+      "check": "Squared source factor exp(-n^2/R^2), L2 norm factor6 and variance factor36, unchanged V_R.",
+      "result": "PASS"
+    },
+    {
+      "tags": "TGT7",
+      "check": "Any containing deterministic I, minimum with1, arbitrary infinite I only as variance statement, signed omitted source only second moment.",
+      "result": "PASS"
+    },
+    {
+      "tags": "TGT8",
+      "check": "Original q,lambda,V and actual independent Gaussian record; same-span genuine optimal projections.",
+      "result": "PASS"
+    },
+    {
+      "tags": "TGT9",
+      "check": "Inherited actual LFR12 fourth moment6 Theta r^2; original checkerboard constant and signed coefficients retained.",
+      "result": "PASS"
+    },
+    {
+      "tags": "TGT10",
+      "check": "Finite nonempty deterministic cube class for every integer n>=0 and fixed C_0>=1, including arbitrary exterior holes/additions.",
+      "result": "PASS"
+    },
+    {
+      "tags": "TGT11",
+      "check": "IR shell row cost C(1+n^2); direct budget6*36^2 times the common row constant; all finite t, no collapse hypothesis.",
+      "result": "PASS"
+    },
+    {
+      "tags": "TGT12",
+      "check": "All-real arbitrary prescribed eventually divergent omega_R, finite integer ceiling, harmless bounded initial range and distinct h_R versus ell_*.",
+      "result": "PASS"
+    },
+    {
+      "tags": "TGT13",
+      "check": "Exact epsilon_R=36(e+R)^(-1) h_R^(-1/2) exp(-omega_R), uniform class and original variance.",
+      "result": "PASS"
+    },
+    {
+      "tags": "TGT14",
+      "check": "Derivative of (1+R^2z)exp(-2z) negative for R>=1,z>=1; monotone combined product controls ceiling without an upper growth restriction.",
+      "result": "PASS"
+    },
+    {
+      "tags": "TGT15",
+      "check": "Deterministic uniform6 Theta r^2 budget tends to0 as C(1+omega_R)exp(-2omega_R), including arbitrarily fast divergence.",
+      "result": "PASS"
+    },
+    {
+      "tags": "TGT16",
+      "check": "Actual centered-square difference is centered2 L_in D+D^2; constants32 ell_* sqrt(zeta)+2 zeta; unconditional all-real source/record scope.",
+      "result": "PASS"
+    },
+    {
+      "tags": "TGT17",
+      "check": "Supported modulus plus paid centered-square error, constants2/64/4, only unchanged original conditional SQ collapse branch.",
+      "result": "PASS"
+    },
+    {
+      "tags": "All unnumbered mathematical and scope paragraphs",
+      "check": "Cube/ball distinction; finite-box/source completion before homogeneous comparisons; finite deterministic observers; numerical supremum of expectations; no adaptive/pathwise/infinite-strength claim.",
+      "result": "PASS"
+    },
+    {
+      "tags": "All comparison and attribution paragraphs",
+      "check": "BW fixed A>1 range and LFR mechanism credited; no sharp/necessary threshold, no whole-repository priority, no new ancestor votes.",
+      "result": "PASS"
+    },
+    {
+      "tags": "All original-goal limitations",
+      "check": "General merely-r-to-zero full-predictor UI, positive Binder amplitude, fixed positive pure-power all-mesh field/Schwartz moments, non-Gaussianity and missing Mobius/SCT goals remain OPEN.",
+      "result": "PASS"
+    },
+    {
+      "tags": "All author metadata fields",
+      "check": "Identities, paths, role/exposure disclosures, actual-versus-reported chronology, reading distinctions, helper nonexecution and future-readback disclaimer examined.",
+      "result": "PASS"
+    }
+  ],
+  "attribution_and_nonpremises": {
+    "sole_TGT_new_proof_author": "/root",
+    "retained_profile_continuation": "Author-reported prefreeze checker of supplied root proof and bounded source comparison; no new proof step reported; ineligible as fresh TGT reviewer.",
+    "native_query_intake": "Author-reported passive prefreeze proof exposure from a list_agents summary; no repair or proof contribution reported; ineligible as first-postfreeze-contact TGT reviewer.",
+    "historical_events": "Not personally witnessed by this reviewer. Preserved as attributed reports, not converted to independent observations.",
+    "bounded_overlap_report": "Root/retained's BW/SX/FUI/FWQ/WTC/GW reading and limited absence report remain their own scopes. This reviewer newly reads only the explicit707 canonical source LF above and does not claim those broader scopes.",
+    "new_proof_not_dependent_on_absence_claim": true,
+    "ancestor_authors_and_reviews": "Original LFR/BW and deeper source credit retained; existing PASS labels do not replace the current proof reconstruction and do not add votes."
+  },
+  "execution": {
+    "self_authored_admin_helper_identity": {
+      "bytes": 3067,
+      "LF": 8,
+      "CR": 0,
+      "trailingLF": true,
+      "sha256": "0f23936fa5bfd3880df65321e1ccfb8729ba839683e2016d1487af84abe0fe2c",
+      "blob_sha": "f21c2f2164ec568d69212aba36132c5d8bb8e25a"
+    },
+    "permitted_operations": "Own string/UTF-8/LF/SHA256/Git-SHA1 identity operations; Git GET and create_blob only.",
+    "received_or_author_helper_execution": 0,
+    "mathematical_programs": 0,
+    "numerical_computation_or_simulation": 0,
+    "mathematical_enumeration": 0,
+    "source_checker_execution": 0,
+    "shell": 0,
+    "filesystem": 0,
+    "external_primary_search": 0,
+    "existing_path_mutations": 0,
+    "tree_mutations": 0,
+    "commit_mutations": 0,
+    "ref_or_branch_mutations": 0,
+    "peer_mutations": 0,
+    "Forum_actions": 0,
+    "authorized_new_writes": "Exactly two new UTF-8 orphan blobs: review already created; this metadata to be created once. No path/tree/commit/ref construction.",
+    "post_creation_plan": "After both new blobs exist, fetch all four author/reviewer blobs completely; compare exact strings and recomputed identities; display and semantically reread full review+metadata and original author pair; only then report actual complete receipt."
+  },
+  "governance": {
+    "AGENTS_identity": {
+      "bytes": 997,
+      "LF": 30,
+      "CR": 0,
+      "trailingLF": true,
+      "sha256": "afe333ebbc3f829b825e8687cf14fe4281a03f577c9cb0444e46990ce3ec6a92",
+      "blob_sha": "a25aef365903faa0f4faed1f8b6255385620b25d"
+    },
+    "AGENTS_reading": "Fresh complete LF1–30; immutable root guide.",
+    "AGENTS2_read": false,
+    "all_units_equal": true,
+    "authorized_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/",
+    "approval_scope": "Only two new review-related orphan blobs; no publication or repository-path adoption.",
+    "original_goal": "OPEN"
+  }
+}

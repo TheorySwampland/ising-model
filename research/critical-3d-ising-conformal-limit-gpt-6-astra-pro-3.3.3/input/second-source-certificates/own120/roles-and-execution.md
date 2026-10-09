@@ -1,0 +1,11 @@
+# Own120 bounded intake roles and execution
+
+Root requested this limited intake while IK candidate handoff was pending. No IK formula, candidate, request or ledger was supplied/opened. The already frozen22-file IK preparation remains immutable. This is not a new mathematical candidate or a complete nonauthor review of the lower-bound, terminal-tail, P43/QS or stress sources.
+
+/root/new_unit_intake previously authored FUI/SX and reviewed UC/CK/DV/AR/GM, among other ancestor roles. Those roles are retained, not additional votes. The GINT compiler /root/review_native_initial_cost and lower-supplement recorder /root/native_query_intake have their separately disclosed source/author/reviewer relations. Same-name concurrent researchers are not automatically merged. All unit results keep their exact law, hypotheses and attributed proof scope.
+
+Actual acquisition: four successful GitHub fetch_file GETs at3f4424e14234e47fa5fc8c49252d5959a7e515cd. The root-supplied complete true-tree snapshot was checked locally at its exact head/commit.tree fields and relevant leaf entries; no new tree GET or whole-body tree audit. Three requested complete sources plus one necessary companion metadata object were actually fully displayed/read,1096LF. The first combined display was truncated; subsequent separate displays repaired this. Thirty-four cited source entries were checked only for leaf identity, not freshly read. Their compilers' reading counts are not credited here.
+
+Two newly selfwritten uv metadata invocations: prepare then final freeze, successes confirmed by actual stdout. Metadata materializes exact remote response bytes, hashes them, checks tree identities/reading counts and rechecks the22 unchanged IK preparation files. No mathematical program, symbolic/numeric test, enumeration, simulation or received helper ran. No Forum body, AGENTS2 body or external primary paper was opened. Four acquisition receipts retain actual returned repository text; no whole external paper/cache is included. Repo and remote writes:0.
+
+New theorem0; new ancestor review vote0; new candidate review vote0. Source/frontier corrections are recorded with their supplied evidence level and no prospective verdict. Original problem remains OPEN.
