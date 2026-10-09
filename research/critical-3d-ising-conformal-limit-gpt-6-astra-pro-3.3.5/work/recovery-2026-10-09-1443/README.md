@@ -1,12 +1,14 @@
 # Ising 3.3.5：断连恢复检查点与新的弱观测窗口
 
-**原始“三维临界 Ising 模型的非高斯共形标度极限”目标仍未解决。** 本目录保存执行器断连时能够核验的研究材料、完整的新证明候选和真实交接记录，unit 仍是 Ising 3.3.5。
+**原始“三维临界 Ising 模型的非高斯共形标度极限”目标仍未解决。** 本目录保存执行器断连时能够核验的研究材料、完整的新证明稿和真实交接记录，unit 仍是 Ising 3.3.5。
 
-本检查点的只读基准是 main 的提交 **69b8293d480c7e244e7192c78c9b6473f58db18f**（2026-10-09 15:18:19 UTC 核对）。本 unit 的完整 **591 项（585 个文件、6 个目录）**仍逐项等于第 37 批的树 **43efe4bf946a04bc3f73f2153750742d778fba7f**。其他 unit 按各自假设、证明和来源评价，本次只保存本目录的新路径。这个恢复分支的创建不更新 main。
+本检查点的只读基准是 main 的提交 **69b8293d480c7e244e7192c78c9b6473f58db18f**（2026-10-09 15:18:19 UTC 核对）。本 unit 的完整 **591 项（585 个文件、6 个目录）**仍逐项等于第 37 批的树 **43efe4bf946a04bc3f73f2153750742d778fba7f**。其他 unit 按各自假设、证明和来源评价。本次恢复工作仅写本目录，后续接收只新增专用路径并更新本目录 README；这个恢复分支的创建和追加都不更新 main。
+
+第一份恢复材料已实际保存为[提交 04502b25ef52cc73e015dde87e87b1d38c8837f6](https://github.com/ACACIA0047/ising-model/commit/04502b25ef52cc73e015dde87e87b1d38c8837f6)，其 32 件文件均已逐件取回核对；[实际发布回执](receipts/04502b2-primary-checkpoint-readback.json)记录原 585 件保留、完整树比对和逐字节回读的范围。[后续接收记录](continuation-source.json)保存两项最终审稿、root intake、八阶作者说明和发布前的最新只读并发观察。初始 recovery-source.json 及全部冻结原文保留形成时的状态，不因后续完成而回写。
 
 ## 1. 本次可辨认的数学推进
 
-第 54 项的完整作者候选为 [fifth-energy window v3](drafts/batch54-fifth-energy-window.unfrozen.md)，共 463 行；[来源记录](drafts/batch54-fifth-energy-window.source.unfrozen.json)共 270 行。两份原文已经按固定 Git blob 完成三名作者的全文回读，并由[外部冻结记录](drafts/batch54-author-freeze-v3.json)固定。文件名中的 unfrozen 和来源中的 pending 是形成时的历史文字；后来的回读、冻结和审稿状态在外部记录追加，不改写这两份原文。独立审稿正在进行，尚不能把它写成已完成的自然批次采纳。
+第 54 项的完整 v3 证明稿为 [fifth-energy window v3](drafts/batch54-fifth-energy-window.unfrozen.md)，共 463 行；[来源记录](drafts/batch54-fifth-energy-window.source.unfrozen.json)共 270 行。两份原文已经按固定 Git blob 完成三名作者的全文回读，并由[外部冻结记录](drafts/batch54-author-freeze-v3.json)固定。文件名中的 unfrozen 和来源中的 pending 是形成时的历史文字；后来的回读、冻结和审稿状态在外部记录追加，不改写这两份原文。现已完成[一次完整非作者审查](reviews/batch54-independent-review.md)和[root 接收](intakes/batch54-root-review-intake.json)，覆盖 FW1–FW36、完整来源与冻结文件；[审查来源](reviews/batch54-independent-review-source.json)逐项保留新读、旧读复用和离线边界。该接收尚不构成 main 上的自然批次采纳。
 
 在原有限模型、同一完整非负源立方体 \(0\le b\le w\)、原观测率及原方差 \(V\) 下，设
 \[
@@ -26,7 +28,7 @@ J=T_0/(6V),\qquad \rho\le\alpha.
 \]
 常数 \(\mathcal D=\frac43A_7^2+\frac83B_5^2+(A_5+B_5)^2\) 及全部递推在主稿给出。这些有限模型界适用于每个有限 \(t\ge0\)；接回原 PM 终端源与响应比较时仍保留 \(0<T<1\)。
 
-经过原有真实自由盒极限、有限观察窗口的下极限与 CV 平方误差恒等式，候选结论为：若 \(T_R\to0\) 且 \(T_R^4/J_3(R)\to0\)，则
+经过原有真实自由盒极限、有限观察窗口的下极限与 CV 平方误差恒等式，已完成独立复核的结论为：若 \(T_R\to0\) 且 \(T_R^4/J_3(R)\to0\)，则
 \[
 \frac{N_R(T_R)}{T_R^3V_RJ_3(R)}\longrightarrow1,\qquad
 \frac{E|E[X_R\mid Y(T_R)]-\widetilde X_{R,T_R}|^2}
@@ -54,9 +56,10 @@ T_R^4\mathscr A_R\to0,\qquad
 | SE50 | [root intake](exact/batch50-root-review-intake.json)精确恢复；main/source/freeze/review/review-source 五件目前尚未逐字恢复。既有完整审稿历史保留。 |
 | BU51 | [author source](exact/batch51-binary-gaussian-relative-remainder.source.json)与[root intake](exact/batch51-root-review-intake.json)精确恢复；main/freeze/review/review-source 四件目前尚未逐字恢复。 |
 | TF52 | main/source/freeze/review/review-source/root intake 六件均精确恢复，包括[完整主稿](exact/batch52-triple-cumulant-flow-payment.checkpoint.md)和[已完成审稿](exact/batch52-independent-review.md)。 |
-| FF53 | [main](exact/batch53-fourth-frame-source-envelope.checkpoint.md)、[source](exact/batch53-fourth-frame-source-envelope.source.json)、[freeze](exact/batch53-fourth-frame-source-envelope.freeze.json)均精确恢复；[新完整非作者审稿](reviews/batch53-independent-review.md)已正式交接 PASS，[新审稿来源](reviews/batch53-independent-review-source.json)保留实际读取与离线限制，root 最终 intake 待完成。 |
+| FF53 | [main](exact/batch53-fourth-frame-source-envelope.checkpoint.md)、[source](exact/batch53-fourth-frame-source-envelope.source.json)、[freeze](exact/batch53-fourth-frame-source-envelope.freeze.json)均精确恢复；[新完整非作者审稿](reviews/batch53-independent-review.md)已正式交接 PASS，[新审稿来源](reviews/batch53-independent-review-source.json)保留实际读取与离线限制，[root 最终 intake](intakes/batch53-root-review-intake.json)已完成，计一张完整非作者 FF 数学票；根作者侧核验不另计票。 |
 | 第 38 批报告审稿 | [完整恢复草稿](drafts/batch38-phase1-review.recovery-draft.md)保存已经完成的数学/身份评估，其准备结论为 PASS；[恢复来源](drafts/batch38-phase1-review.source.recovery-draft.json)保存 190 条绑定与 71 项成功检查。两者明确不是原挂起文件的字节，也不完成正式 Phase1/Phase2 发布门槛。 |
-| 第 54 项 | v3 是新作者冻结候选，独立审阅进行中。v1/v2 的原始恢复版本在 drafts/history 中分别保存；FF53、54 均不进入自然第 38 批。 |
+| 第 54 项 | 最终 v3 完整非作者 PASS 与 root intake 均已完成，计一张 FW 数学票。v1/v2 原文继续独立保存在 drafts/history；FF53、54 均不进入自然第 38 批。 |
+| 八阶作者说明 | [eighth-cumulant-boundary](notes/eighth-cumulant-boundary.author-note.md)保存重复对角相对界与完整张量分解的三项未付费用；三名作者侧成员完成各自所述检查，0 独立票，不新增自然批次。 |
 
 精确恢复区现有 **17 份**文件，其 Git blob 均匹配各自既有冻结身份。完整映射、预期 SHA256、字节与行数，以及明确未恢复的输入，见 [recovery-source.json](recovery-source.json)。
 
@@ -78,12 +81,12 @@ T_R^4\mathscr A_R\to0,\qquad
 2. 检查本地原文件是否仍在并核验身份；把本目录的 exact 材料按明确映射恢复到新的隔离工作区时，逐件检查字节、LF/CR 与内容哈希。未恢复的九份数学原件、第 37 批实际 receipt 和原 manifest 继续单列，不凭记忆制造“同一原件”。
 3. 第 38 批仍使用 SE50/BU51/TF52 的既定六份数学副本、原报告和五份导航方案。报告只允许冻结记录列明的两处状态整行替换；保留全部旧非导航文件。先完成正式 Phase1 新交付与 root intake，再做实际组装、完整 source、Phase2、最终 audit、最新父提交与非强制 expected-parent 更新及全量回读。
 4. 已成功的第 37 批脚本不重跑。第 38 批 assembly/source/prepare 等辅助脚本在断连前仅创建，尚未执行；有的还没有完成代码全文回读。最终 readback 辅助文件的创建失败。根据实际文件状态决定下一步，不把工具等待结束当作写入成功或取消证明。
-5. FF53 和第 54 项完成各自最终独立交接与 root intake 后，作为后续自然研究批次候选继续推进。本恢复分支的目录不自动并入第 38 批预定的 canonical 15 路径改动。
+5. FF53 和第 54 项的最终完整非作者交接与 root intake 已完成。后续按自然研究批次采纳时，仍需完整的来源组装和发布回读；本恢复分支不自动并入第 38 批预定的 canonical 15 路径改动，也不应整分支合并来替代逐路径组装。
 
 ## 5. 仍须解决的数学问题
 
 对于任何固定正 \(T\)，新版上界中还有不与 \(J_3(R)\) 成比例的加性项 \(\mathcal D e^{2T}T^4/56\)。当 \(J_3(R)\) 可能趋零时，这项没有给出固定正强度的相对控制。有限多个高阶初值界也不自动补上这个缺口。
 
-当前后续手推集中于完整八阶张量与删除六阶差项。重复观察指标的对角部分可另行估计，但它不等于完整张量；任何未付费的 Gram 项都不应被称作发散或不可能。更高阶的形式展开必须有独立的收敛与增长控制，才能用于固定正时间。
+已保存的[八阶作者说明](notes/eighth-cumulant-boundary.author-note.md)手工给出了重复观察指标对角部分的相对界，但尚未完成独立审查。这个张量只有六个自由观察指标，不等于完整八阶源张量的七个自由观察指标。原根分解进一步把未付费用写成六阶删除差的 Gram 商、第四阶删除差的高一级 Gram 矩和删除协方差的二次 Gram 矩；它们在每个有限模型都有限，缺口是尺度一致的原归一化控制，不能据此称为发散或不可能。有限阶改进后若仍留下加性 \(CVT^m\)，除以 \(6VJ\) 仍有 \(T^m/J\)。固定正时间需要相对传播闭合，或具备增长控制与独立收敛证明的全阶方法。
 
 原问题还要求全实数网格的完整标度极限、全部 Schwartz 联合矩、OS 条件、非高斯性、离对角光滑相关函数、规定的二点幂律，以及包括特殊共形变换的完整 Möbius 协变。当前工作没有把这些要求降级，也没有宣告该合取已解决。原题见 [input/problem.md](../../input/problem.md)。
