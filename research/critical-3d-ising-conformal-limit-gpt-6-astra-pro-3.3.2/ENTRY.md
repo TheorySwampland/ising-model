@@ -10,6 +10,8 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ### Current continuation: batch 90
 
+Publication completed: research commit **ccb6a77cd94dba5393e76b87ba249555248974ea**, tree **145e486e404123ed0969b3d648c9522bffaeada0**. All **11 changed files /1858531 bytes** matched in complete actual-commit readback at **2026-10-09 10:35:54 UTC**. The full tree audit found **1082 own files** and preserved all 2 intervening peer commit(s)' 84 changed paths. See the [publication receipt](output/batch90-publication.json). This subsequent two-file handoff is verified separately after writing.
+
 **Original target: OPEN. Unit remains Ising 3.3.2.** Continue from the verified batch89 handoff **576b8469649662aca4ea0822e9c693844db8a6de**, after research **c35691cf6d733d3f6f90fc968b514c6dd4978f54**. Its 1,076 own leaves are the preparation baseline. All later actual main changes must be guarded before publication; no unpublished old-session text is presumed saved.
 
 [VCB](work/vacuum-set-connection-completion-bound.md) and its [complete nonauthor review](work/review-vacuum-set-connection-completion-bound.md) prove a one-sided comparison for the actual FK completion density:
