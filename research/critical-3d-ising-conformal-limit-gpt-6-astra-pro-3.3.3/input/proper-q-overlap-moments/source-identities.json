@@ -1,0 +1,449 @@
+{
+  "schema": "ising333-batch127-source-review-adoption-ledger",
+  "unit": "Ising 3.3.3",
+  "batch": 127,
+  "original_goal": "OPEN",
+  "prepared_utc": "2026-10-09 13:36:42 UTC",
+  "assembly_base": {
+    "commit": "bbb7ea189681fdb36349a6b4aed39fe477c414f6",
+    "tree": "c6f21677b04f936cb403f2445edc6451722d1f16",
+    "complete_entries": 14520,
+    "truncated": false
+  },
+  "proof_status": {
+    "commit_message": "Ising 3.3.3 batch127: proper-Q higher root moments through replica overlap\n\nAdopt the fully independently reviewed QOM result. Keep the original four physical labels, all coincidences and complete integer support. Cluster coloring after the original mark sum gives the X^4-tilted replica-overlap law; Wick bounds yield every fixed integer root-mass moment on the weighted overlap scale.\n\nOn the existing SQ sequence retain the explicit logarithmic loss and interpolate with the original 15/c second moment. No uniform higher moment, squared-mass UI, inverse-source or reversed DCI estimate is claimed. Preserve the postfreeze actual-attempt card and all four frozen author/review objects. One independent TGT review, mandatory0/unresolved0; zero extra root or ancestor votes. All undeclared leaves preserved; original goal OPEN.",
+    "new_adopted_manuscripts": 1,
+    "new_complete_independent_reviews": 1,
+    "new_ancestor_review_votes": 0,
+    "new_root_intake_review_votes": 0,
+    "author": "/root/review_native_initial_cost",
+    "reviewer": "/root/tgt_independent_review",
+    "review_verdict": "PASS mandatory0/unresolved0, sole author full acceptance, no original object revision",
+    "new_results": "All fixed integer proper-Q root mass moments on weighted replica-overlap variance; arbitrary same-Q bounded full-history Holder weight; existing SQ logarithmic normalized high-moment bound.",
+    "original_goal": "OPEN"
+  },
+  "frozen_objects": [
+    {
+      "key": "QOM127_main",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer-audits/proper-q-overlap-moments-2026-10-09/author-main.md",
+      "blob_sha": "32134d085b28584984f1b945fc4e36097daa043b",
+      "bytes": 16281,
+      "LF": 190,
+      "sha256": "f8a52b3cac66c90488bbcbecdb6197b620cec85066c057df5f0748874a850490",
+      "role": "immutable QOM sole-author main"
+    },
+    {
+      "key": "QOM127_metadata",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer-audits/proper-q-overlap-moments-2026-10-09/author-metadata.json",
+      "blob_sha": "db32dbcfc585fd5fe588dc689a69e1effead276d",
+      "bytes": 20943,
+      "LF": 341,
+      "sha256": "454424605b848423b03e2fe18cb078562df2aed4f1ef425381254ea92b856457",
+      "role": "immutable QOM author source/freezing history"
+    },
+    {
+      "key": "QOM127_review",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer-audits/proper-q-overlap-moments-2026-10-09/review-main.md",
+      "blob_sha": "a29fe58c0a114dfd03b295cf6f1b65347094a153",
+      "bytes": 23571,
+      "LF": 174,
+      "sha256": "1aa172fb03fa010f7703e045e9ebabfb4ddeaa79c08c0a5a3f99a3f24b0139f8",
+      "role": "complete independent TGT review"
+    },
+    {
+      "key": "QOM127_review_metadata",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer-audits/proper-q-overlap-moments-2026-10-09/review-metadata.json",
+      "blob_sha": "5dc8a20ab33a89c8ea3e9fc7c65f2e215b590031",
+      "bytes": 32275,
+      "LF": 549,
+      "sha256": "b22c276b0a6a01ed03487d7271f3990ed3aedd88b34d724d89868dd06d5ce580",
+      "role": "immutable TGT source and review history"
+    }
+  ],
+  "canonical_maps": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/proper-q-root-moments-through-replica-overlap.md",
+      "source_blob": "32134d085b28584984f1b945fc4e36097daa043b",
+      "source_identity": {
+        "bytes": 16281,
+        "LF": 190,
+        "sha256": "f8a52b3cac66c90488bbcbecdb6197b620cec85066c057df5f0748874a850490"
+      },
+      "transformation": "prepend exact status then full immutable author main",
+      "prefix_exact": "> Publication status — Ising 3.3.3 batch 127: adopted after one complete independent TGT review, PASS with zero mandatory and unresolved findings; the sole author has fully read and accepted the review. The immutable author text below preserves its historical candidate status. Source/role records retain their original clocks and reading scopes.\n\n",
+      "inverse_exact": true,
+      "target_identity": {
+        "bytes": 16631,
+        "LF": 192,
+        "sha256": "619182df30eedfdbad2fdfb2d8f311a829da86f7854e083eaab45ba8f311497c",
+        "blob_sha": "a589ebce5961f52d3d856de9443937befba93aa9"
+      }
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-proper-q-root-moments-through-replica-overlap.md",
+      "source_blob": "a29fe58c0a114dfd03b295cf6f1b65347094a153",
+      "transformation": "exact complete review copy",
+      "inverse_exact": true,
+      "target_identity": {
+        "bytes": 23571,
+        "LF": 174,
+        "sha256": "1aa172fb03fa010f7703e045e9ebabfb4ddeaa79c08c0a5a3f99a3f24b0139f8",
+        "blob_sha": "a29fe58c0a114dfd03b295cf6f1b65347094a153"
+      }
+    }
+  ],
+  "postfreeze_continuation_card": {
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/proper-q-overlap-moments/postfreeze-continuation-card.json",
+    "blob_sha": "8bba16ff75099afd8c71726c3c3ce083073492eb",
+    "bytes": 8494,
+    "LF": 122,
+    "sha256": "0d2d24e46a99ac1f6a911aa82fbeaf1e4b23a12c21e76930d971df19fc3af468",
+    "root_scope": "Entire actual 122 LF personally read; original historical timestamps unchanged. Methods/source claims belong to NI as explicitly recorded, not automatically to root."
+  },
+  "root_packet_intake": {
+    "main_LF": 190,
+    "author_metadata_LF": 341,
+    "review_LF": 174,
+    "review_metadata_LF": 549,
+    "total_LF": 1254,
+    "continuation_card_LF": 122,
+    "total_main_packet_bytes": 93070,
+    "root_actual_semantic_read_end_utc": "2026-10-09 13:12:11 UTC",
+    "review_count": 1,
+    "reviewer": "/root/tgt_independent_review",
+    "root_intake_new_votes": 0,
+    "ancestor_new_votes": 0,
+    "disposition": "Complete frozen QOM packet accepted after full personal reading; no discrepancy found. Await natural following batch, all original objects preserved."
+  },
+  "root_source_intake": {
+    "whole_direct_source_count": 10,
+    "whole_direct_source_LF": 1722,
+    "HM_DCI_TCM_six_scope": "2026-10-09 12:33:13 UTC",
+    "additional_whole": [
+      "SSHM29",
+      "report174",
+      "SB380",
+      "CQT-v2 164"
+    ],
+    "actual_end_utc": "2026-10-09 13:10:24 UTC",
+    "new_independent_review_votes": 0,
+    "ancestors": "Not inferred from source authors or their reviewers; root earlier CQT authorship disclosed.",
+    "canonical_CQT": {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/complete-proper-q-critical-records-and-terminal-transport.md",
+      "raw_blob": "d43842809ada02736780ca11bd7bfb99a2581187",
+      "canonical_blob": "3051a3b61ff3348cd32b7654a84ed3bd44d57794",
+      "canonical_identity": {
+        "bytes": 19412,
+        "LF": 168,
+        "sha256": "59e7e271b873b7c82ad5e3609e2e7f54289e0d349375196dd517ada5c90f3dc0"
+      },
+      "prefix_exact": "**Publication record, batch122:** CQT-v2 passed the [complete nonauthor review](review-complete-proper-q-critical-records-and-terminal-transport.md). V1 had one required wording/units clarification, resolved in v2; zero mandatory corrections remain. The frozen v2 proof below is unchanged, and both v1 objects remain in the historical archive.\n\n**Post-freeze source scope:** The [later source check](../input/complete-proper-q-critical-records/postfreeze-terminal-source-scope.md) credits IH's existing proper-Q finite stop and the overlapping Ising 3.3.4 QST full-query fresh-spin completion, counted once. CQT's complete-component identity and joint complete-record passage retain their separate scope.\n\n",
+      "exact_prefix_inverse": true,
+      "body_basis": "Retained B122 actual immutable whole published-body readback and freshly fetched raw-v2 body; actual current complete tree binding.",
+      "current_commit": "f5aa2cacc2449ef140ef65afbbece5e847924a1b",
+      "current_tree": "b7d366c134a8aa385bcbf6afb104110936c9581a",
+      "new_independent_review_votes": 0
+    }
+  },
+  "author_ack": {
+    "author": "/root/review_native_initial_cost",
+    "actual_author_report": "Complete review174 + metadata549 LF actually fetched and fully read; all four identities matched; accepts PASS with no mathematical, role, law or scope objection; original two author objects unchanged.",
+    "author_reported_semantic_read_end_utc": "2026-10-09 13:11:40 UTC",
+    "root_recorded_utc": "2026-10-09 13:12:01 UTC",
+    "provenance": "Direct author message, not root observed remote action."
+  },
+  "reviewer_chronology": {
+    "first_actual_new_proof_fetch": {
+      "first_recorded_review_clock": "2026-10-09 12:52:15 UTC",
+      "first_actual_QOM_proof_retrieval_start": "2026-10-09 12:52:15 UTC",
+      "first_actual_QOM_proof_retrieval_completion": "2026-10-09 12:52:16 UTC",
+      "main_and_metadata_whole_LF": 531,
+      "both_complete_strings_actually_read": true,
+      "complete_pair_reread_after_source_check": true,
+      "prefreeze_QOM_proof_access": false,
+      "prefreeze_QOM_derivation_or_repair_contribution": false,
+      "before_actual_fetch_received": "Only candidate identifiers, sizes/hashes, author freeze/readback times, title, and independent-review directions.",
+      "reported_author_chronology": {
+        "provenance": "Root-reported author observations, preserved as reports; not claimed as this reviewer's direct observations.",
+        "main_created": "2026-10-09 12:48:52 UTC",
+        "metadata_created_pair_frozen": "2026-10-09 12:48:57 UTC",
+        "pair_full_remote_equality_identity_check": "2026-10-09 12:49:04 UTC",
+        "complete_author_semantic_readback": "2026-10-09 12:49:12 UTC"
+      }
+    },
+    "review_main_actual_create_reported": "2026-10-09 13:10:00 UTC",
+    "review_metadata_actual_create_reported": "2026-10-09 13:10:01 UTC",
+    "actual_all_four_whole_readback_reported": "2026-10-09 13:10:15 UTC",
+    "review_pair_full_semantic_readback_reported": "2026-10-09 13:10:33 UTC",
+    "qualification": "Reviewer/author actual operations are their reports. Root separately fetched and personally read all four complete bodies; it does not inherit their extra source reads or SHA1 computations."
+  },
+  "source_records": [
+    {
+      "label": "HM",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/higher-root-moment-closure-checkpoint-batch41.md",
+      "blob_sha": "7478bb5201cf95db2e691d0a498c16d997245724",
+      "bytes": 15759,
+      "LF": 177,
+      "sha256": "13e5753695ca44e924db51ba6c4f2304ed99e872b7cc2597d29ac4c6d0f0c91a",
+      "reviewer_full_read_scope": "Full original-Q normalization and exact switched five-mark interface; failed higher-observer comparison and explicit open high-moment boundary. No new ancestor vote.",
+      "reviewer_full_read_by": "2026-10-09 12:59:41 UTC",
+      "assembly_commit": "bbb7ea189681fdb36349a6b4aed39fe477c414f6",
+      "assembly_tree": "c6f21677b04f936cb403f2445edc6451722d1f16",
+      "path_unchanged": true,
+      "root_read_scope": "Entire body personally read in the recorded root intake or retained RM reading; see exact root history"
+    },
+    {
+      "label": "HMR",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-higher-root-moment-closure-checkpoint-batch41.md",
+      "blob_sha": "dba09837c459aa5f712a98980c2530034beec524",
+      "bytes": 12676,
+      "LF": 87,
+      "sha256": "1da41d333a3d0c0389a36523116535c4bcf5079f6d7c86cd78fb06531853ad64",
+      "reviewer_full_read_scope": "Entire preexisting HM nonauthor review; confirms normalization, all repeat cases and bounded primary scope; its PASS is not a proof premise.",
+      "reviewer_full_read_by": "2026-10-09 12:59:41 UTC",
+      "assembly_commit": "bbb7ea189681fdb36349a6b4aed39fe477c414f6",
+      "assembly_tree": "c6f21677b04f936cb403f2445edc6451722d1f16",
+      "path_unchanged": true,
+      "root_read_scope": "Entire body personally read in the recorded root intake or retained RM reading; see exact root history"
+    },
+    {
+      "label": "TCM",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/two-observer-source-capacity-remainder-v2-batch41.md",
+      "blob_sha": "1abca13ffd03b7cdfe59202efa018445178d7941",
+      "bytes": 18748,
+      "LF": 185,
+      "sha256": "b3e81bba6a0d3a69293945804105b5af052de5a371e2111f5f34b4f0d45dfae2",
+      "reviewer_full_read_scope": "Entire adopted formatting v2; TCM1–4 original law and inherited RM second moment; TCM7–20 dependent-vacuum remainder and one-way moment upper bound.",
+      "reviewer_full_read_by": "2026-10-09 13:00:03 UTC",
+      "assembly_commit": "bbb7ea189681fdb36349a6b4aed39fe477c414f6",
+      "assembly_tree": "c6f21677b04f936cb403f2445edc6451722d1f16",
+      "path_unchanged": true,
+      "root_read_scope": "Entire body personally read in the recorded root intake or retained RM reading; see exact root history"
+    },
+    {
+      "label": "TCMR",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-two-observer-source-capacity-remainder-batch41.md",
+      "blob_sha": "50b09797aa3d8978958a28a101f6ecdad3764215",
+      "bytes": 16006,
+      "LF": 131,
+      "sha256": "9711b16df11f0e0b2d08360a9f522b06e6f8afb7b914dc93389c4363d455266f",
+      "reviewer_full_read_scope": "Entire existing review of immutable TCM v1; its relationship to formatting v2 checked by exact forward/inverse string transform, not a new mathematical vote.",
+      "reviewer_full_read_by": "2026-10-09 13:00:03 UTC",
+      "assembly_commit": "bbb7ea189681fdb36349a6b4aed39fe477c414f6",
+      "assembly_tree": "c6f21677b04f936cb403f2445edc6451722d1f16",
+      "path_unchanged": true,
+      "root_read_scope": "Entire body personally read in the recorded root intake or retained RM reading; see exact root history"
+    },
+    {
+      "label": "DCI",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/deletion-capacity-increment-payment-batch41.md",
+      "blob_sha": "3456477f249a0a038d61cafb5e0b6c9478726577",
+      "bytes": 20441,
+      "LF": 264,
+      "sha256": "cbd98416e55c4533aa142938c5db1579112cfc8eb6aacc83fa3832952a75b472",
+      "reviewer_full_read_scope": "Entire DCI1–24; true conditional exterior P^(0,0) on G minus the observed component, positive capacity increment Y, and direction of the Y-to-proper-Q third-moment inequality.",
+      "reviewer_full_read_by": "2026-10-09 13:00:38 UTC",
+      "assembly_commit": "bbb7ea189681fdb36349a6b4aed39fe477c414f6",
+      "assembly_tree": "c6f21677b04f936cb403f2445edc6451722d1f16",
+      "path_unchanged": true,
+      "root_read_scope": "Entire body personally read in the recorded root intake or retained RM reading; see exact root history"
+    },
+    {
+      "label": "DCIR",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-deletion-capacity-increment-payment-batch41.md",
+      "blob_sha": "1debcc08a6ee41b0ce038b3ac79e7e0a8af79e66",
+      "bytes": 19557,
+      "LF": 131,
+      "sha256": "55e217699d84d750e3968c1eb21197030fc50ed6aa9ea1fa5f82c6b8b7bc2489",
+      "reviewer_full_read_scope": "Entire old DCI nonauthor review and source/deletion-law restrictions; no adoption of its source authors' primary reading as this reviewer's.",
+      "reviewer_full_read_by": "2026-10-09 13:00:38 UTC",
+      "assembly_commit": "bbb7ea189681fdb36349a6b4aed39fe477c414f6",
+      "assembly_tree": "c6f21677b04f936cb403f2445edc6451722d1f16",
+      "path_unchanged": true,
+      "root_read_scope": "Entire body personally read in the recorded root intake or retained RM reading; see exact root history"
+    },
+    {
+      "label": "SB",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-scale-binder-cubic.md",
+      "blob_sha": "b8d267416c47a9aa9f248b79839e96772333d1fd",
+      "bytes": 24761,
+      "LF": 380,
+      "sha256": "e23bb590476602c9f656b9aeaf8c5a309a06536a4839b2d01203e6120028b826",
+      "reviewer_full_read_scope": "Entire body; positive proof use limited to Section 2 SB5–12: inherited actual SQ selection, full-space 3/2 envelope, lambda calibration, homogeneous global Gaussian convolution maximum. Later cubic arguments not QOM inputs.",
+      "reviewer_full_read_by": "2026-10-09 13:01:03 UTC",
+      "assembly_commit": "bbb7ea189681fdb36349a6b4aed39fe477c414f6",
+      "assembly_tree": "c6f21677b04f936cb403f2445edc6451722d1f16",
+      "path_unchanged": true,
+      "root_read_scope": "Entire body personally read in the recorded root intake or retained RM reading; see exact root history"
+    },
+    {
+      "label": "SBR",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-square-root-scale-binder-cubic.md",
+      "blob_sha": "388c755ab5a8a3232d035e2b454e1831e78ec679",
+      "bytes": 21435,
+      "LF": 258,
+      "sha256": "d7f06a1b2636e6b1b0363dbd3b86521693f5dceb2dc5ababff955e6863507fb2",
+      "reviewer_full_read_scope": "Entire complete existing SB review; especially Section 2's SQ, rounding, onsite/far-envelope, F<=lambda scope. Its retained SQ/primary ancestor audits are not newly claimed here.",
+      "reviewer_full_read_by": "2026-10-09 13:01:32 UTC",
+      "assembly_commit": "bbb7ea189681fdb36349a6b4aed39fe477c414f6",
+      "assembly_tree": "c6f21677b04f936cb403f2445edc6451722d1f16",
+      "path_unchanged": true,
+      "root_read_scope": "This fresh QOM intake does not claim a new root full-body source read; full reading above belongs to independent TGT reviewer."
+    },
+    {
+      "label": "CQT-v2",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/peer-audits/complete-proper-q-critical-records-2026-10-09/author/v2/complete-proper-q-critical-records-and-terminal-transport.md",
+      "blob_sha": "d43842809ada02736780ca11bd7bfb99a2581187",
+      "bytes": 18706,
+      "LF": 164,
+      "sha256": "feb4cbc5ee510e551b0721f98042ba9feb66e14268ad811cc5cb97239f3ee5ec",
+      "reviewer_full_read_scope": "Entire frozen v2 main; Sections 1–3 actual current-source sectors, FE complete fixed-source record and bounded full-ell1 mixture passage. Terminal fresh-spin transport not needed.",
+      "reviewer_full_read_by": "2026-10-09 13:01:03 UTC",
+      "assembly_commit": "bbb7ea189681fdb36349a6b4aed39fe477c414f6",
+      "assembly_tree": "c6f21677b04f936cb403f2445edc6451722d1f16",
+      "path_unchanged": true,
+      "root_read_scope": "Entire body personally read in the recorded root intake or retained RM reading; see exact root history"
+    },
+    {
+      "label": "CQTR",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-complete-proper-q-critical-records-and-terminal-transport.md",
+      "blob_sha": "94cf5bc6fa001c6a6a04c1c1144aa0628c848732",
+      "bytes": 22851,
+      "LF": 112,
+      "sha256": "d716033a8d6e82f78704e978015853c56a286dbcc09334c8e1c769f9a153c02f",
+      "reviewer_full_read_scope": "Entire existing complete nonauthor review, including its actual v1-to-v2 history. Sections 3–5 identify directly applicable FE and full-source passage; later stopping/spin mechanisms not new QOM premises.",
+      "reviewer_full_read_by": "2026-10-09 13:01:03 UTC",
+      "assembly_commit": "bbb7ea189681fdb36349a6b4aed39fe477c414f6",
+      "assembly_tree": "c6f21677b04f936cb403f2445edc6451722d1f16",
+      "path_unchanged": true,
+      "root_read_scope": "This fresh QOM intake does not claim a new root full-body source read; full reading above belongs to independent TGT reviewer."
+    },
+    {
+      "label": "FE",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-source-current-exhaustion.md",
+      "blob_sha": "ad7106aa37f4f4c93936551281544bfd02c55d45",
+      "bytes": 17033,
+      "LF": 215,
+      "sha256": "58dd809a96a399b0f42c1581ae5a33bbbb29ddf428dbc32ada47bc0e35c550c3",
+      "reviewer_full_read_scope": "Entire FE1–18 and applications; Sections 1–4 exact finite-source two-current full integer record TV, including physical canceled marks, singleton roots and path-dependent constants.",
+      "reviewer_full_read_by": "2026-10-09 13:01:03 UTC",
+      "assembly_commit": "bbb7ea189681fdb36349a6b4aed39fe477c414f6",
+      "assembly_tree": "c6f21677b04f936cb403f2445edc6451722d1f16",
+      "path_unchanged": true,
+      "root_read_scope": "This fresh QOM intake does not claim a new root full-body source read; full reading above belongs to independent TGT reviewer."
+    },
+    {
+      "label": "FER",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-fixed-source-current-exhaustion.md",
+      "blob_sha": "785fc45babbcec0e1648d93e2621050436a40b68",
+      "bytes": 16874,
+      "LF": 139,
+      "sha256": "c578f6ea7ba6eb49937ee5b1c35568532aa22ca370e9cfe1dd2ca9a7d45c4cd8",
+      "reviewer_full_read_scope": "Entire complete existing FE review; directly reconstructs density, diagonal screen, local full counts and complete record limit order. Its deeper primary/source reads remain inherited at this boundary.",
+      "reviewer_full_read_by": "2026-10-09 13:00:38 UTC",
+      "assembly_commit": "bbb7ea189681fdb36349a6b4aed39fe477c414f6",
+      "assembly_tree": "c6f21677b04f936cb403f2445edc6451722d1f16",
+      "path_unchanged": true,
+      "root_read_scope": "This fresh QOM intake does not claim a new root full-body source read; full reading above belongs to independent TGT reviewer."
+    },
+    {
+      "label": "RM",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/proper-q-root-mass-second-moment.md",
+      "blob_sha": "252cbc95d8e63be2d4be6e1d1d18e6759c90f2d8",
+      "bytes": 25996,
+      "LF": 267,
+      "sha256": "152a10a98c0687b4d6c574cc85c0c031ebe3b23e2df31206dd8c6a5977007b92",
+      "reviewer_full_read_scope": "Entire RM-v2; direct positive input RM7–12 proves actual proper-Q 15/c one-root second moment. Other high-core/collapse-conditioned conclusions not QOM inputs.",
+      "reviewer_full_read_by": "2026-10-09 13:01:32 UTC",
+      "assembly_commit": "bbb7ea189681fdb36349a6b4aed39fe477c414f6",
+      "assembly_tree": "c6f21677b04f936cb403f2445edc6451722d1f16",
+      "path_unchanged": true,
+      "root_read_scope": "Entire body personally read in the recorded root intake or retained RM reading; see exact root history"
+    },
+    {
+      "label": "RMR",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-proper-q-root-mass-second-moment.md",
+      "blob_sha": "b491323a33e07a5aa1f893777f17b5e90b81b1d9",
+      "bytes": 19488,
+      "LF": 126,
+      "sha256": "ab3632aea9930ee06e36fe0acf2be6696e03246937e3e5193c5e9c5cbaed60ce",
+      "reviewer_full_read_scope": "Entire complete RM-v2 nonauthor review; accepted v2 identity, 15/60 contractions, distinct deficit conventions and no squared-mass UI.",
+      "reviewer_full_read_by": "2026-10-09 13:01:47 UTC",
+      "assembly_commit": "bbb7ea189681fdb36349a6b4aed39fe477c414f6",
+      "assembly_tree": "c6f21677b04f936cb403f2445edc6451722d1f16",
+      "path_unchanged": true,
+      "root_read_scope": "Entire body personally read in the recorded root intake or retained RM reading; see exact root history"
+    },
+    {
+      "label": "SSHM",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/source-structure-higher-moment-batch41.md",
+      "blob_sha": "8fb772fe4e03aef3a7da7f249ad24e2cd29e1eb4",
+      "bytes": 5691,
+      "LF": 29,
+      "sha256": "6756b54f140e68f2b2d057416b0c8b7d3bbe1acc236e8c688f54e3adcaa8a81b",
+      "author_scope": "Author source record for existing HM/TCM/DCI; does not imply that every linked ancestor was newly read.",
+      "assembly_commit": "bbb7ea189681fdb36349a6b4aed39fe477c414f6",
+      "assembly_tree": "c6f21677b04f936cb403f2445edc6451722d1f16",
+      "path_unchanged": true,
+      "root_read_scope": "Entire body personally read in the recorded root intake or retained RM reading; see exact root history"
+    },
+    {
+      "label": "report",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/output/batch-41.md",
+      "blob_sha": "53d695536a2ac408d3391ac839884d4e92f08747",
+      "bytes": 18422,
+      "LF": 174,
+      "sha256": "f179e8d9c4b2f96bfa345206463c9f067518e15de8dd0a7885f2a3e63a2d656e",
+      "author_scope": "Navigation and paid/open comparison only; not a substitute for the six full mathematical objects.",
+      "assembly_commit": "bbb7ea189681fdb36349a6b4aed39fe477c414f6",
+      "assembly_tree": "c6f21677b04f936cb403f2445edc6451722d1f16",
+      "path_unchanged": true,
+      "root_read_scope": "Entire body personally read in the recorded root intake or retained RM reading; see exact root history"
+    }
+  ],
+  "source_ownership": {
+    "author_new_QOM": "NI sole author; historical initial and CQT review roles are retained",
+    "reviewer": "TGT no prefreeze QOM proof exposure or derivation",
+    "root": "Question selection, source navigation and whole-packet intake only; zero new QOM mathematical derivation or independent review vote",
+    "root_CQT": "Prior CQT author; not new independent ancestor audit",
+    "TCM_format_v2": "Two exact display substitutions from v1; original mathematical review remains one vote, not another.",
+    "primary": "QOM finite proof uses standard finite cluster-character switching and Wick within explicit scopes. Root does not inherit author's or reviewer's unobserved primary reading."
+  },
+  "paid_scope": {
+    "finite_model": "Free zero-field ferromagnetic graph with original four ordered physical marks; conditional currents (A,0), full integer support",
+    "moment": "For every integer p>=1, E_Q M_a^p<=(sqrt105/c)(2p-1)!! B(w)^(p/2); two-root double-counted mass incurs factor2^p",
+    "history_weight": "Any U in[0,1] on the same Q extension and fixed real1<=k<p by Holder; does not identify another source law",
+    "source_limit": "Fixed nonnegative ell1 source after actual complete-rooted-current passage; all fixed real Gaussian widths",
+    "existing_SQ": "B_R<=C lambda_R^2 log(2+R) on exactly existing SQ sequence; original 15/c second moment gives arbitrary fixed s>2 and epsilon>0 logarithmic exponent(s-2)/2+epsilon",
+    "proof_mechanism": "Original four-mark sum yields X^4-tilted two-original-replica color law; root conditional Jensen, EX8<=105V4 and Gaussian bilinear weighted-overlap trace give finite all-integer moments."
+  },
+  "unpaid": [
+    "Uniform lambda-normalized higher moments or squared-mass UI",
+    "One-direction DCI moment upper bound cannot be inverted to bound Y",
+    "Unweighted full query clock is not controlled by Gaussian mass",
+    "No scale rate comparing the retained logarithms to an arbitrary unknown deficit",
+    "Inverse remaining-source cost, late completed chi and original selected-spin transport",
+    "Original Binder floor or fixed-power unique full-grid nonGaussian conformal field"
+  ],
+  "scope_of_attempt_card": "Records actual DCI W/lambda loss, inability to use Gaussian mass for the unweighted SSW tail clock, and P47 source-hit resummation's remaining inverse-source factor. P47 capped near-target payment retains its prior credit. This is a documented route boundary, not an impossibility theorem.",
+  "previous_receipt": {
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/publication-batch126.json",
+    "blob_sha": "f3de09fda93ef5678bb50481debd68227004fa13",
+    "bytes": 11561,
+    "LF": 218,
+    "sha256": "78317d213b8909c689ca5f86de42f00f7d1d98c00dddf36c43a995d78bc8cf2c",
+    "actual_full_readback_utc": "2026-10-09 13:34:03 UTC"
+  },
+  "execution": {
+    "root_owned_text_hash_tree_only": true,
+    "received_helpers_executed": 0,
+    "mathematical_programs": 0,
+    "enumerations": 0,
+    "simulations": 0,
+    "shell_or_filesystem_calls": 0,
+    "AGENTS2_read": false,
+    "other_unit_mutations": 0,
+    "all_undeclared_leaves_preserved": true
+  },
+  "publication_status": "Prepublication only. Fresh parent/tree CAS and immutable full-body readback recorded by manifest and later actual receipt; no future operation presumed complete."
+}

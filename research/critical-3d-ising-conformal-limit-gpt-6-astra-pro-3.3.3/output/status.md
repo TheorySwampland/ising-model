@@ -214,6 +214,14 @@ foundation_audit 作者、transport_review 完整非作者审稿，CK1–18 PASS
 
 CP/KR/CO 作者分别为 new_unit_intake / transport_review / foundation_audit，完整非作者审稿分别为 foundation_audit / new_unit_intake / transport_review，均 PASS、零必改。八冻结包194件、六规范正文保持原字节；[报告](continuation-core-occupation-2026-10-09.md)、[采用审计](../input/core-occupation-source-audit.md)、[清单](../input/core-occupation-source-manifest.json)、[来源包](../input/core-occupation/README.md)和[Gaussian 实际成功回执](../input/core-occupation/gaussian-interface-publication-receipt.json)列明全部范围。P32 guarded fixed-R KL 可积性已经付清，但其所需率与本批无权逆折扣仍未付；原全实唯一非高斯共形极限仍 OPEN。
 
+## 第127批：原 proper-Q 根簇高阶矩与重叠尺度
+
+[QOM主稿](../work/proper-q-root-moments-through-replica-overlap.md)及[完整非作者审查](../work/review-proper-q-root-moments-through-replica-overlap.md)保留原 Q(a,b,x,y)=w_aw_bw_xw_yg4/(cV²)、全部重复物理标记与完整整数正支撑。簇公平着色在原四标记求和后恰为两个原自旋副本的 X⁴ 倾斜；Wick 和 Gaussian 双线性型给每个整数 p≥1 的 E_Q M_a^p≤(√105/c)(2p−1)!!𝔅(w)^(p/2)。固定 ℓ¹ 源有真实临界完整根记录通过，任意同 Q 全历史 U∈[0,1] 可用 Hölder。
+
+旧 SQ 的全空间 3/2 包络给 𝔅_R≤Cλ_R²log(2+R)，再与旧 15/c 二阶界插值得任意固定 s>2、ε>0 的 λ 归一化矩≤C log^((s−2)/2+ε)。常数先固定有限 p；不声称 p→∞ 或全尺度高矩一致有界。
+
+NI sole author、TGT双件冻结后完整非作者PASS，必改0/未决0；作者读回接受。root全文读入四件1254LF和后续卡122LF、不增加第二票；既有 switching/簇着色/Wick/SQ/FE/CQT/RM 来源与 TCM v2 显示修订归属保持原样。[报告](continuation-proper-q-overlap-moments-2026-10-09.md)、[来源账](../input/proper-q-overlap-moments/source-identities.json)、[后续卡](../input/proper-q-overlap-moments/postfreeze-continuation-card.json)、[清单](continuation-proper-q-overlap-moments-publication-2026-10-09.json)、[第126批真实回执](../input/publication-batch126.json)。DCI 的 E_Q M_a³≤90λ³/c+Y/(cV²) 是单向界，不能由本批倒推 Y 上界；Gaussian 质量仍不控制无权晚期查询时钟，平方UI/逆剩余源/原生正捕获/Binder 正幅度及原共形目标仍 OPEN。
+
 ## 第126批：原 Gaussian 初始重叠的正密度尺度余量
 
 [SIE主稿](../work/selected-original-gaussian-scales-and-positive-initial-overlap.md)及[完整非作者审查](../work/review-selected-original-gaussian-scales-and-positive-initial-overlap.md)在真实临界自由零场模型保留原完整 Gaussian、V_R 和全部有序重复物理标记：全实 R≥2 有 c_R−1=Var(X_R²)/V_R²≥κ>0；在已有 SD E_(1/2)（对数下密度≥1/5）上，六对全分离小核心满足 E_PU[(ξ−1)1_Ω]≥d、1≤ξ≤K，从而原 B_R≥b>0、overlap=(1+B_R)/c_R。无需 H/IP-H 或 δ 塌缩。c−1 下界只给 δ 的上界；不证明非 Gaussian。
