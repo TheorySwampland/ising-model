@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "model": "free 2x2x2 3D nearest-neighbor Ising cube",
+  "boltzmann_parameter": "exp(2 beta) = 2",
+  "spin_configurations": 256,
+  "physical_nn_edges": 12,
+  "retained_records": 16,
+  "retained_action_factorizations": 16,
+  "maximum_external_leg_count": 6,
+  "label_subset_conditional_partition_identities": 1024,
+  "stress_weighted_record_identities": 64,
+  "exact_two_leg_centered_contact_identities": 15,
+  "nonzero_higher_conditional_blocks": 670,
+  "nonzero_centered_pair_blocks": 230,
+  "six_label_set_partition_count": 203,
+  "six_label_partial_pairing_count": 76,
+  "scope": [
+    "Exact deterministic Gaussian subtraction sign and all Bernoulli contact partitions.",
+    "Direct Gibbs sums versus separately computed conditional cumulants.",
+    "All labelled probes overlap at the same physical vertices.",
+    "Raw plaquette predictor and bounded retained-record weight are kept.",
+    "Finite algebra only; no critical estimate or Ward amplitude is tested."
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "unit": "Ising 3.3.10",
+  "batch": 5,
+  "date_local": "2026-10-09",
+  "timezone": "Asia/Shanghai",
+  "research_lead": "Lacia",
+  "repository": "https://github.com/ACACIA0047/ising-model",
+  "branch": "main",
+  "read_baseline": {
+    "commit": "6ac696c7e1ecafc6ddc04e4adf7816524c38bdde",
+    "actual_tree": "8841e7d051fda7d07c9b312043997ef425f68368",
+    "owned_blobs": 112,
+    "local_baseline_matches_remote": true,
+    "started_utc": "2026-10-08 23:50:46 UTC"
+  },
+  "instructions_read_in_full": [
+    {
+      "path": "AGENTS.md",
+      "blob": "a25aef365903faa0f4faed1f8b6255385620b25d"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/ENTRY.md",
+      "blob": "83db38f8db3caa1cfa3f099772851b5e3089c5c3"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/input/problem.md",
+      "blob": "30a1064c0386821a8a3653fa52eb0e8791b92a76"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/input/README.md",
+      "blob": "900acd4fa53f3bb5ce4c5524a1c43387a612e159"
+    }
+  ],
+  "constraints": {
+    "owned_write_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/",
+    "other_units": "Read-only, equal status. Adopted hypotheses and proof scope separately checked.",
+    "AGENTS2": "Not read.",
+    "python": "uv run --no-project python",
+    "full_target_unchanged": true,
+    "repository_artifacts_not_duplicated": true
+  },
+  "prior_owned_inputs": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/tensor-conditional-response.md",
+      "blob": "502b5ead649b607a4b0be52385a6d6866b448ac3",
+      "scope": "Previously fully reviewed in its owning batch; this batch adopts only the explicitly cited identities, original-state estimates and stated hypotheses. No unproved target field premise is promoted."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-tensor-conditional-response.md",
+      "blob": "ccc37138bfb21a4ba2184801f6f19a5c114a1579",
+      "scope": "Previously fully reviewed in its owning batch; this batch adopts only the explicitly cited identities, original-state estimates and stated hypotheses. No unproved target field premise is promoted."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/loop-action-response.md",
+      "blob": "8a4c55c3180b3eedf391363de7b120f565fdeb3c",
+      "scope": "Previously fully reviewed in its owning batch; this batch adopts only the explicitly cited identities, original-state estimates and stated hypotheses. No unproved target field premise is promoted."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/gaussian-loop-bridge.md",
+      "blob": "f500f69c09611e27964a42f1de1ed35d3384a1eb",
+      "scope": "Previously fully reviewed in its owning batch; this batch adopts only the explicitly cited identities, original-state estimates and stated hypotheses. No unproved target field premise is promoted."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-gaussian-loop-bridge.md",
+      "blob": "b1bc9d3f6c4673395b4a38dce3dff6f945cbd384",
+      "scope": "Previously fully reviewed in its owning batch; this batch adopts only the explicitly cited identities, original-state estimates and stated hypotheses. No unproved target field premise is promoted."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/shear-spectral-estimate.md",
+      "blob": "83cc85d04ecdae260ff672ad86c1664e783db807",
+      "scope": "Previously fully reviewed in its owning batch; this batch adopts only the explicitly cited identities, original-state estimates and stated hypotheses. No unproved target field premise is promoted."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-shear-source-foundation.md",
+      "blob": "22f609d1b76b2085b2270fe534fbc0ecbd9543a3",
+      "scope": "Previously fully reviewed in its owning batch; this batch adopts only the explicitly cited identities, original-state estimates and stated hypotheses. No unproved target field premise is promoted."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/shear-contact-spectrum.md",
+      "blob": "fabd8bf072be5479eeabdb5d68085a65bdaaa313",
+      "scope": "Previously fully reviewed in its owning batch; this batch adopts only the explicitly cited identities, original-state estimates and stated hypotheses. No unproved target field premise is promoted."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-shear-contact-spectrum.md",
+      "blob": "2922389035e00173af932277a7d0ec8a941965ef",
+      "scope": "Previously fully reviewed in its owning batch; this batch adopts only the explicitly cited identities, original-state estimates and stated hypotheses. No unproved target field premise is promoted."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/diagonal-shear-variance.md",
+      "blob": "251805bf719fb5d9de50b1a25a3329df548dafd7",
+      "scope": "Previously fully reviewed in its owning batch; this batch adopts only the explicitly cited identities, original-state estimates and stated hypotheses. No unproved target field premise is promoted."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/moment-transfer.md",
+      "blob": "7bb8d3ce97680dc8e090ef863e077c9bf85d811e",
+      "scope": "Previously fully reviewed in its owning batch; this batch adopts only the explicitly cited identities, original-state estimates and stated hypotheses. No unproved target field premise is promoted."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/special-conformal-flux.md",
+      "blob": "e6583bfe4d3aec764ac5c3130fcb0c93294122f7",
+      "scope": "Previously fully reviewed in its owning batch; this batch adopts only the explicitly cited identities, original-state estimates and stated hypotheses. No unproved target field premise is promoted."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/open-estimate.md",
+      "blob": "e551dfa0900816d0a2a57be55a3fb75e4d52aaec",
+      "scope": "Previously fully reviewed in its owning batch; this batch adopts only the explicitly cited identities, original-state estimates and stated hypotheses. No unproved target field premise is promoted."
+    }
+  ],
+  "peer_inputs": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/even-moment-response.md",
+      "blob": "15b12eeb88d2fcd67d4b3a36eda922ee6b9a7141",
+      "read": "Full manuscript read by retained_ward and root at the fixed baseline; finite allocation, repeated-label Wick and cycle proof independently reconstructed.",
+      "used": "EM10–EM21 fixed-order centered spin-even local average, signed envelope and sublattice scope; application to the actual conditional variance v_x.",
+      "not_used": "No raw stress p>2 uniform moments, no tilted-law theorem, no Gaussian-chaos refinement needed.",
+      "commit": "6ac696c7e1ecafc6ddc04e4adf7816524c38bdde"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-even-moment-response.md",
+      "blob": "dd50a195dd07ec659bdd238084871bdfb210df27",
+      "read": "Full peer review read by root.",
+      "used": "Proof audit and attribution cross-check; not counted as an additional independent theorem beyond EM.",
+      "commit": "6ac696c7e1ecafc6ddc04e4adf7816524c38bdde"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/auxiliary-field.md",
+      "blob": "e6262a97d57b0160c67e64d2c2db599939728941",
+      "read": "Full manuscript read independently by auxiliary_transport and retained_ward at the fixed baseline; root had fully verified the identical blob in batch04.",
+      "used": "Exact prescribed Ising Gaussian lift, infinite free-state construction, conditional Bernoulli law, inverse kernel and cylinder IBP.",
+      "not_used": "No continuum auxiliary symmetry, universality assumption or different scalar model.",
+      "commit": "6ac696c7e1ecafc6ddc04e4adf7816524c38bdde"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/auxiliary-ward.md",
+      "blob": "5c8a4255d7e5fb152973034cb8aaacf39489742a",
+      "read": "Full manuscript read independently by auxiliary_transport and retained_ward at the fixed baseline.",
+      "used": "Accurate prior potential-defect scope and chain-rule obstruction attribution.",
+      "not_used": "No claimed vanishing of the complete potential response or physical Ward amplitude.",
+      "commit": "6ac696c7e1ecafc6ddc04e4adf7816524c38bdde"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/contact-law-response.md",
+      "blob": "ff79a636fa5fb57c1a63c753815257caec1d3ca5",
+      "read": "Root screening of relevant sections, including the complete elementary DR14 proof; not a full-manuscript approval.",
+      "used": "Only DR14 FKG oscillation covariance, independently reconstructed in PI4.",
+      "not_used": "No dynamic-contact, all-order response, changed-law or central-limit result.",
+      "commit": "6ac696c7e1ecafc6ddc04e4adf7816524c38bdde"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/nonlinear-prediction-response.md",
+      "blob": "ee37977f9e835bf372755a938c4a5870130ca8f0",
+      "read": "Root headings and relevant source-comparison excerpts only.",
+      "used": "Scope screening only.",
+      "not_used": "No mathematical conclusion adopted.",
+      "commit": "6ac696c7e1ecafc6ddc04e4adf7816524c38bdde"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/slow-spectrum-response.md",
+      "blob": "4d52eee2ad9e8e595c8a98e7dc64acbcfe6a2854",
+      "read": "Prior batch04 source pin retained; auxiliary_transport fetched the fixed baseline and read section 6, SS47–SS49 with support explanation in this batch.",
+      "used": "Attribution of the already known separated local projection/OS mechanism; PI24–PI26 are independently proved.",
+      "not_used": "No dynamic spectral, CLT or unreviewed continuum statement.",
+      "commit": "6ac696c7e1ecafc6ddc04e4adf7816524c38bdde"
+    }
+  ],
+  "primary_sources": [
+    {
+      "url": "https://arxiv.org/html/1912.07973v4#S3.SS1",
+      "authors": "Michael Aizenman and Hugo Duminil-Copin",
+      "read": "Root explicitly opened section 3.1, Lemma 3.3 and (3.5)–(3.7).",
+      "used": "Finite arbitrary-source switching, rederived application to two even clusters.",
+      "not_used": "No four-dimensional triviality conclusion used in three dimensions."
+    },
+    {
+      "url": "https://cmsr.rutgers.edu/images/people/lebowitz_joel/publications-archived/jll.pub_101.pdf",
+      "authors": "Joel L. Lebowitz",
+      "title": "GHS and other Inequalities",
+      "read": "Root opened complete extracted sections 1 and 2; checked FKG, finite duplication/allocation and partition-function proof.",
+      "used": "Primary finite ferromagnetic setting and prior allocation method; current proof and repeated-label scope independently reconstructed.",
+      "not_used": "No numerical critical exponent or scaling-limit existence imported."
+    }
+  ],
+  "new_proofs": [
+    {
+      "path": "work/shear-transverse-response.md",
+      "claims": "ST1–ST45",
+      "author": "/root/spectral_completion",
+      "reviewer": "/root",
+      "review": "work/review-shear-transverse-response.md",
+      "review_result": "Approved; small-epsilon kernel lower-bound scope corrected and read back.",
+      "M_required": false
+    },
+    {
+      "path": "work/retained-ward-response.md",
+      "claims": "RW1–RW30; RW30 is the remaining estimate, not a proved vanishing theorem",
+      "author": "/root/retained_ward",
+      "reviewer": "/root",
+      "review": "work/review-retained-ward-response.md",
+      "review_result": "Approved. Root additionally reconstructed L2 even-cluster bound using finite switching.",
+      "M_required": "No for characteristic and projected two-leg bridge; yes for arbitrary fixed polynomial hierarchy."
+    },
+    {
+      "path": "work/tensor-projection-iteration.md",
+      "claims": "PI1–PI26",
+      "author": "/root",
+      "reviewer": "/root/auxiliary_transport",
+      "review": "work/review-tensor-projection-iteration.md",
+      "review_result": "Approved. Nearest-neighbor graph distance and prior source filename clarified; no estimate revision.",
+      "M_required": "No for characteristic or exact separated pairing; yes for polynomial mixed response."
+    },
+    {
+      "path": "work/auxiliary-chain-response.md",
+      "claims": "AC1–AC32 including AC28a–c finite original-spin kernel",
+      "author": "/root/auxiliary_transport",
+      "reviewer": "/root/retained_ward",
+      "review": "work/review-auxiliary-chain-response.md",
+      "review_result": "Approved after full independent review and separate final finite-kernel supplement.",
+      "M_required": "No for flow, score, finite-time coupling, characteristic comparison; yes for general fixed polynomial transfer."
+    }
+  ],
+  "new_checks": [
+    {
+      "script": "check/retained_ward_response.py",
+      "output": "check/retained_ward_response.json",
+      "run_by": "/root/retained_ward",
+      "reported_runs": 1,
+      "status": "PASS",
+      "scope": "Genuine free 2x2x2 NN cube at exp(2 beta)=2; 1024 conditional labelled partitions, 64 weighted record identities, 15 two-leg centered contacts; nonzero higher/pair blocks witnessed.",
+      "critical_estimate": false
+    },
+    {
+      "script": "check/shear_transverse_response.py",
+      "output": "check/shear_transverse_response.json",
+      "run_by": "/root/spectral_completion",
+      "reported_runs": 1,
+      "status": "PASS",
+      "scope": "288 cubic signs, 16 source/reflection/half-translation identities and strict supports, 15 tail factors, 6 half-center normal kernels.",
+      "critical_estimate": false
+    }
+  ],
+  "not_repeated": "No old orbit/shell/tube/plaquette check was rerun. No finite ODE trajectory or fixed-box test was represented as a uniform critical proof.",
+  "forum": {
+    "readme_blob": "876a2669527b6e998b06cde80aabf26015aba2e8",
+    "readme_read_in_full": true,
+    "existing_issue": 18,
+    "latest_existing_comment": 6070870205,
+    "new_post_rule": "At most one consolidated material update after committing proofs, refreshing relevant main immediately before posting, and preserving actual readback. Research does not wait for replies."
+  },
+  "remaining": [
+    "Common finite nonzero Z_T and actual retained Ward vanishing RW30/11.9.",
+    "Finite inverse-third axis moment beyond the proved logarithmic boundary; stronger joint transverse mass if seeking raw O(1).",
+    "Same-tensor trace/Weyl, canonical contacts and the three signed SCT shell projections.",
+    "Existence of fixed c and Delta with full-real-mesh nonzero non-Gaussian S-prime law, all Schwartz moments, scalar OS/clustering and complete finite-admissible Mobius covariance."
+  ]
+}

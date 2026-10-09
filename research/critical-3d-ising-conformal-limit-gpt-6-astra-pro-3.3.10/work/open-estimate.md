@@ -597,3 +597,173 @@ B_k^Z=(1-Z)(m_{k-1}-m_{k+1})
 
 完整综合与来源见 [第四批报告](../output/batch-04.md)、[固定来源](../input/batch04-source.json)，各主稿与独审均可从报告进入。
 
+
+## 11. 第五批：原第三法向已得三次谱界，Ward 权重桥已付
+
+本节取代第 10 节作为最新接续入口。第 10 节保留当时的准确未闭合状态，不回写成当时已经证明。四份新主稿、四份非作者独审与完整条件见 [第五批报告](../output/batch-05.md)。
+
+### 11.1 第三法向新增了实际输入
+
+对前批同一个规范正轴测度，现在已在原临界自由态证明
+\[
+\sigma_0([1-\varepsilon,1])\le C\varepsilon^3,\qquad
+\sigma_p([1-\varepsilon,1])
+\le C\varepsilon^3+C\varepsilon s(p),
+\quad s(p)=\sum_{i=1}^2(1-\cos p_i).
+\tag{11.1}
+\]
+因此实际 joint measure 满足
+\[
+\Sigma\{1-\lambda\le\varepsilon,\ |p|\le\varepsilon\}
+\le C\varepsilon^5.
+\tag{11.2}
+\]
+原 \(q_{12}\) 在第三坐标法向、固定严格正物理间隙的 smooth raw body source 有
+\[
+\|q_{12}(h_R)\|_{\theta_3}^2\le C_h R.
+\tag{11.3}
+\]
+联合先前两个法向，三个坐标法向均已具备相同阶预算，无需 (M)。
+
+新增机制是把实际 \(\bar q_{12},\bar q_{23}\) 对齐 cube centers，依次用 diagonal 与 coordinate RP，得到 L²-normalized bump 的
+\[
+N_R(n)\le C R^{-1}\sqrt{N_R(n/2)}.
+\]
+uniform transverse error 为 \(CR^{-2}\)，positive normal kernel 遂给
+\(M(r)\le Cr^{3/2}J(r)^{1/2}+Cr^3\)。
+有限 \(B_\varepsilon=\sup_{\varepsilon\le r\le1}M(r)/r^3\) 的整个谱区间 bootstrap 关闭三次质量。安全 tail start 从四到五的 measure multiplier 是 \((1+\lambda)^2/4\)，最后明确传回原 \(\sigma_0\)；没有选择 sharp \(p=0\) 状态。见 [完整证明](shear-transverse-response.md) 与 [独审](review-shear-transverse-response.md)。
+
+第 (10.10) 的有限逆三次矩**仍未得到**。当前只有所有 \(q<3\) 的逆矩及
+\[
+|\kappa(t)-\kappa(0)|
+\le C(1-\cos t)\log\frac4{1-\cos t}.
+\tag{11.4}
+\]
+要获得无对数的任意 profile 第三法向 Dirichlet 界，需要越过这个边界；要获得 raw body \(O(1)\) 平方 OS 范数，仍需更强 joint 六次预算或其他同等有效机制。五次上界不是发散下界。三次 scalar bootstrap 的饱和密度只用于说明当前不等式的限度，不是原 Ising 谱反例。
+
+### 11.2 准确保留场与应力权重的接续方程
+
+仍令 \(\Pi=E[\cdot\mid O]\)、\(\nu=\mu|_O\)、\(m_x=\tanh(\beta_c\sum_{y\sim x}\sigma_y)\)。定义
+\[
+\Psi_a(f)=\Pi\Phi_a(f),\quad
+V_a(f,g)=b_a^2\sum_{x\in E}(1-m_x^2)f(ax)g(ax),\quad
+\bar q_a(f,g)=\mu V_a(f,g).
+\tag{11.5}
+\]
+固定 even local average 的原态 moment bound，按 peer 3.3.5 EM10–EM21 的完整已核查范围给
+\[
+\|V_a-\bar q_a\|_p\le C_p b_a^2a^{-2},\qquad p<\infty.
+\tag{11.6}
+\]
+特征源只需 \(p=2\)，root 还独立从有限 switching 的两个 cross factors 重建了此阶。
+
+准确 deterministic factor 保留后，同一 raw predictor 满足
+\[
+\left|
+e^{\bar q_a(f,f)/2}
+\mu[\widehat T_a^0(k)H_a(O)e^{i\Phi_a(f)}]
+-\nu[\widehat T_a^0(k)H_a(O)e^{i\Psi_a(f)}]
+\right|
+\le C\delta_a,
+\tag{11.7}
+\]
+\[
+\delta_a=b_a^2a^{-7/2}+|b_a|^3a^{-9/2}\to0,
+\qquad |H_a|\le1.
+\]
+此式完全不需 (M)。不能在一个未知 raw response 上单独丢掉 \(\bar q\)，即使它趋零；未居中的粗预算在 \(\Delta\ge3/4\) 时不能覆盖所需极限。
+
+对同一个 fixed finite \(Z\)、\(e=e(v_h)\)，原 loop source 给
+\[
+\begin{split}
+&e^{\bar q_a(f,f)/2}
+\mu[(\mathcal A_a(h)+Z\widehat T_a^0(e))e^{i\Phi_a(f)}]\\
+&\quad=
+\nu[(i\Psi_a(v_h\cdot\nabla f)+Z\widehat T_a^0(e))e^{i\Psi_a(f)}]
++O(|b_a|a^{-1/2}+\gamma_a+|Z|\delta_a),
+\end{split}
+\tag{11.8}
+\]
+其中
+\(\gamma_a=b_a^2a^{-3}+|b_a|^3a^{-9/2}+b_a^4a^{-11/2}\)。
+全部误差在目标 \(1/2<\Delta<1\) 中消失，仍无 (M)。任意 \(H_a\) **不**加入这条 loop identity，因为它有自己的微观 finite difference。
+
+所以当前最具体的未闭合条件是
+\[
+\boxed{\quad
+\nu[(i\Psi_a(v_h\cdot\nabla f)+Z_T\widehat T_a^0(e(v_h)))
+e^{i\Psi_a(f)}]\longrightarrow0
+\quad}
+\tag{11.9}
+\]
+对所有固定 \(h,f\)，同一个有限非零 \(Z_T\)。整项 vanishing 的等价不需要 individual raw response bounded，因为 (11.8) 的 deterministic factor 上下统一有界。
+
+固定全部多项式层级在 (M) 下也已接通，但必须用
+\(\exp(\sum t_r\Phi_r-\frac12\sum t_rt_s\bar q_{rs})\)
+的 multilinear coefficients。条件 pair block 是 centered \(V-\bar q\)，所有更高 Bernoulli cumulants 仍保留并估计。普通 hierarchy 与此 normal-product hierarchy 通过有限 triangular pairings 等价，不能删去未知低阶 tensor responses。见 [retained Ward 主稿](retained-ward-response.md) 和 [独审](review-retained-ward-response.md)。
+
+### 11.3 条件预测可以增长，响应与分离信息仍保留
+
+令 \(P_n=\Pi_{c_n}\cdots\Pi_{c_1}\) 为任意确定颜色序列，\(T_a^{(n)}=P_nT_a^0(k)\)。新证明按实际支持半径 \(\rho\) 追踪了每个常数：flat first contact 的 FKG bound 为 \(K^2\rho^{13}/(1+r)\)，两次安全 ordinary RP slices 给 \(\rho^{15}\log D\)，真实中心差和 conditional Taylor 另行支付。
+
+设初始固定支持半径为 \(\rho_0\)，在 \(a(\rho_0+n)\le1\)、\(|b_a|(\rho_0+n)^3\le1\) 的有限尺度条件下，结果是
+\[
+\left|\mu[(T_a^0(k)-T_a^{(n)}(k))F_a]\right|
+\le C[(1+n)^{17/2}|b_a|a^{-3/2}\sqrt{\log(2/a)}
++(1+n)^7b_a^2a^{-3}].
+\tag{11.10}
+\]
+特征源无 (M)，固定多项式需 (M)；整个迭代不附加 arbitrary retained multiplier。对
+\[
+n_a=O(a^{-\kappa}),\qquad \kappa<(3-2\Delta)/17,
+\tag{11.11}
+\]
+误差趋零，且上述两个有限尺度条件在充分小 \(a\) 自动满足。任何固定 \(\kappa<1/17\)（例如 \(1/20\)）覆盖整个指定指数开区间。
+
+若左右完整自旋支持在原 NN graph distance 上大于两侧投影次数之和，原条件独立给
+\[
+\mu[(P_nU)(Q_mV)]=\mu[UV].
+\tag{11.12}
+\]
+反射即使换色也只改变反射侧的投影序列，所以在正物理间隙尚未被支持扩张吃掉时，平方 OS norm 准确保持。它不会随着预测次数增加而自动变小。不可先在 fixed mesh 把次数送到无穷，再交换与 \(a\to0\)；(11.10) 未批准该限序。见 [增长预测证明](tensor-projection-iteration.md) 与 [非作者独审](review-tensor-projection-iteration.md)。
+
+### 11.4 实际非线性辅助流的已证作用范围
+
+在前批准确 HS lift 中，\(B=\lambda I+\beta_cN\)、\(C=B^{-1}\)，令
+\[
+r=C\phi-\tanh\phi,\qquad \dot\phi=M_a r.
+\tag{11.13}
+\]
+固定 mesh 下 \(M_a\) 有限支撑且反对称。完整条件作用量使用 \(C_{II}\) 和准确外部线性项；全局 ODE 保作用量与体积，故保原辅助 Gibbs law。对于 \(Y_a(f)=b_a f_a^\top C\phi\)，
+\[
+\dot Y_a(f)=-b_a r(M_aCf_a),\qquad
+\left\|\sup_{|s|\le T}|Y_a(f;\phi_s)-Y_a(f;\phi_0)|\right\|_p
+\le CT|b_a|a^{-3/2}.
+\tag{11.14}
+\]
+不能把 \(M_aC\) 换序。真实条件 Bernoulli 回抽给原 Ising endpoint coupling：
+\[
+\|\Phi_a(f;\sigma_s)-\Phi_a(f;\sigma_0)\|_p
+\le C(1+T)|b_a|a^{-3/2},\qquad |s|\le T.
+\tag{11.15}
+\]
+固定时间或 \((1+T_a)a^{3/2-\Delta}\to0\) 的增长窗口内，其目标尺度作用趋于恒等。该更新只读有限 \(I\) 加 NN collar，Gaussian 的有限 covariance 包含原无限核 \(C_{II}\)，不是重新选择的有限图 inverse。\(K_s^*=K_{-s}\)，时间对称化满足详细平衡；投影核没有被宣布为 semigroup。
+
+还有精确 contact covariance
+\[
+E(r_xr_y)=C_{xy}-d\delta_{xy},\quad
+E(r_x\sigma_y)=d\delta_{xy},\quad
+d=E\,\operatorname{sech}^2\phi_0,
+\]
+及 \((\lambda+6\beta_c)^{-1}-d>0\) 的 strict auxiliary contact gap。它由独立 onsite Gaussian 的高 Hermite 分量证明，与目标非 Gaussian 性无关；它只给初速度的正归一化方差，不给有限时间位移下界，也不是临界 spin 或空间 shear 的 mass gap。
+
+因此无需再用这个已证 macrotrivial flow 反复尝试生成目标几何 Ward。真正有用的新机制必须在原 retained action 中产生 (11.9) 的 scalar transport，或直接支付原线性辅助流的完整 nonlinear potential response。见 [实际非线性流](auxiliary-chain-response.md) 与 [独审及原 spin finite-kernel 补审](review-auxiliary-chain-response.md)。
+
+### 11.5 下一批的证据门槛与完整题面
+
+优先研究 (11.9) 的原态有符号混合估计及共同非零幅度，或在 (11.1) 已证基础上排除逆三次的 logarithmic boundary、改善 joint transverse mass。若转向 Weyl/SCT，必须继续使用同一张量并支付第 4 节的三个有符号 first-spherical-harmonic 壳估计，而不是仅从无散度 transport、定性聚类或 scale covariance 推断全共形性。
+
+不重复已经支付的 finite projection algebra、Gaussian contact、local pure-divergence no-go 与固定 shell calibration；更深局部预测也不能用来宣布 remaining stress 消失。新的投入以能否给出真实原态混合率、正确幅度或更强低能质量为准。
+
+完整题面的一个固定纯幂 \(b_a=c a^{3-\Delta}\)、全部实 \(a\downarrow0\) 的 S′ law 与全部 Schwartz 混合矩、非零非 Gaussian 性、完整 OS 包括聚类、separated kernels 正则性、规范二点函数与全部有限可容许 Möbius 变换，仍未整体建立。当前没有原题确切模型的严格反例。
+

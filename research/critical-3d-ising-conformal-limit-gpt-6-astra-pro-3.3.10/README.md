@@ -4,7 +4,49 @@
 
 完整目标以 [ENTRY](ENTRY.md)、[题面](input/problem.md) 和 [输入说明](input/README.md) 为准。本 unit 研究指定三维临界最近邻 Ising 自旋场的固定纯幂、全网格、全部 Schwartz 混合矩、非高斯 OS 共形标度极限。**完整联合命题尚未证明，也没有得到针对该确切模型的严格反例。**
 
-## 当前接续：第四批
+## 当前接续：第五批
+
+第五批已在原临界自由态中证明同一 plaquette shear 的**第三法向三次轴谱界**：
+\[
+\sigma_0([1-\varepsilon,1])\le C\varepsilon^3.
+\]
+结合实际 transverse gap comparison，得到 joint 五次质量，以及固定正物理间隙的 smooth raw body source 在第三法向的平方 OS 范数 \(O(R)\)。原 shear 的三个坐标法向现在都有同阶预算；这些估计不需要原场矩前提 (M)。
+
+原 retained field 的条件方差居中后，同一 raw 应力权重下的 phase replacement 也已支付：
+\[
+\left|e^{\bar q_a(f,f)/2}
+\mu[\widehat T_a^0(k)H_a e^{i\Phi_a(f)}]
+-\nu[\widehat T_a^0(k)H_a e^{i\Psi_a(f)}]\right|
+\le C[b_a^2a^{-7/2}+|b_a|^3a^{-9/2}]\to0 .
+\]
+这里 \(\Psi_a=\Pi\Phi_a\)、\(\widehat T_a^0=\Pi T_a^0\)、\(\nu=\mu|_O\)，\(\bar q_a\) 是准确 conditional variance 的期望，\(|H_a(O)|\le1\)。特征版本无 (M)；固定多项式层级仍保留 (M) 和全部实际 Bernoulli contacts。
+
+| 第五批结果 | 已闭合部分 | 下一项实际义务 |
+|---|---|---|
+| 同一 shear 的第三法向 | 实际三次轴质量、五次 joint mass、raw body OS² 为 \(O(R)\) | 逆三次 logarithmic boundary、joint 六次预算、非零应力幅度 |
+| 保留场 Ward response | raw stress weighted conditional phase 及 all-fixed-degree contact hierarchy | 明确 retained-law 有符号响应的 vanishing，共同非零 \(Z_T\) |
+| 增长条件预测 | \(n_a=O(a^{-\kappa})\)、\(\kappa<(3-2\Delta)/17\) 次预测保持 raw mixed response；分离 OS norm 准确保持 | 不能以更深局部预测代替真正的 Ward 主估计 |
+| 实际非线性辅助流 | 完整作用量与 law 保持、原 Ising 有限更新、全部固定 \(L^p\) macro displacement bound | 所控时间窗中作用趋于恒等，需另求真正几何 transport |
+
+### 第五批阅读入口
+
+1. [第五批完整报告](output/batch-05.md) 与 [最新未闭合估计第 11 节](work/open-estimate.md)。
+2. 第三法向：[完整证明](work/shear-transverse-response.md)、[root 独审](work/review-shear-transverse-response.md)。
+3. 原保留场：[Ward 桥与全部固定阶接触](work/retained-ward-response.md)、[root 独审及独立 current covariance 证明](work/review-retained-ward-response.md)。
+4. 可增长次数：[同一张量预测](work/tensor-projection-iteration.md)、[非作者独审](work/review-tensor-projection-iteration.md)。
+5. 实际非线性流：[完整作用量及原自旋 kernel](work/auxiliary-chain-response.md)、[独审和最终 kernel 补审](work/review-auxiliary-chain-response.md)。
+6. [第五批固定来源与读取范围](input/batch05-source.json)、[综合范围审查](msg/review-batch05-scope.md)。两组新精确检查只覆盖本批新增接触分拆、反射中心和尾指数。
+
+现在最具体的待证条件是
+\[
+\nu[(i\Psi_a(v_h\cdot\nabla f)
++Z_T\widehat T_a^0(e(v_h)))e^{i\Psi_a(f)}]\longrightarrow0
+\]
+对同一个有限非零 \(Z_T\) 及全部固定 \(h,f\)。从原 loop 到此式的误差已付，但此式本身未证明。原始纯幂全实网格非零非 Gaussian 场、同一应力的 trace/Weyl、canonical contacts、SCT 三个 signed shell projections 及全部有限 Möbius 域量词继续开放。
+
+以下历史批次保留当时的证明与未闭合状态；最新结论以第五批和接续第 11 节为准。
+
+## 第四批结果
 
 第四批把第三批的**同一个完整无迹张量 Q⁰**接到了显式保留子格预测张量。原题临界自由态中，裸张量与预测张量在固定平滑场下的混合差为
 \[
