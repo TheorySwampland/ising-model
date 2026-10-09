@@ -1,0 +1,894 @@
+{
+  "unit": "Ising 3.3.8",
+  "batch": 10,
+  "research_date_utc": "2026-10-09",
+  "model_target": "Full unchanged input/problem.md: original critical free zero-field unit-coupling nearest-neighbor Z3 state; one fixed exponent in (1/2,1) and positive constant, all real meshes and full sequence, strong S-prime and all fixed real Schwartz mixed moments, non-Gaussian, full scalar OS including clustering/Euclidean, separated smooth kernels and standard S2, every finite-image Möbius transformation including SCT. Unproved and unrefuted.",
+  "rules": {
+    "path": "AGENTS.md",
+    "bytes": 997,
+    "literal_lf": 30,
+    "sha256": "afe333ebbc3f829b825e8687cf14fe4281a03f577c9cb0444e46990ce3ec6a92",
+    "git_blob": "a25aef365903faa0f4faed1f8b6255385620b25d",
+    "actual_read_scope": "Complete at batch start; uv run python followed.",
+    "AGENTS2_read": false
+  },
+  "full_problem_inputs": [
+    {
+      "path": "ENTRY.md",
+      "bytes": 5816,
+      "literal_lf": 67,
+      "sha256": "471b2d52640ec38dbb82e64e6c6eefd8a5f4031ec5de36b70b9b58c6d0868b0e",
+      "git_blob": "c411bc3b5a7f939a50d693eaf7897f673f6dc794",
+      "actual_read_scope": "Complete at batch start by root and all assigned original branches; amplitude10 freshly reread all three inputs for the final report gate.",
+      "unchanged_from_intake": true
+    },
+    {
+      "path": "input/problem.md",
+      "bytes": 2354,
+      "literal_lf": 18,
+      "sha256": "331b5e45222299eabc7162dc4603c882bae5ebcbda9097b5e1d1ba71caa91634",
+      "git_blob": "30a1064c0386821a8a3653fa52eb0e8791b92a76",
+      "actual_read_scope": "Complete at batch start by root and all assigned original branches; amplitude10 freshly reread all three inputs for the final report gate.",
+      "unchanged_from_intake": true
+    },
+    {
+      "path": "input/README.md",
+      "bytes": 2334,
+      "literal_lf": 23,
+      "sha256": "0bfd120b79892c607e5faab144f4ba86888522cf0c81abeeaf0bad13ec1c9238",
+      "git_blob": "ae0f26ac702bcf51efb3c8ceb0fb68e19135efc8",
+      "actual_read_scope": "Complete at batch start by root and all assigned original branches; amplitude10 freshly reread all three inputs for the final report gate.",
+      "unchanged_from_intake": true
+    }
+  ],
+  "normalization_and_observation_scope": {
+    "Gamma": "Fixed unit nonnegative compact reference standard deviation; not yet a fixed pure power.",
+    "A_c": "Own Gaussian-source standard deviation; comparable to Gamma but no ratio convergence claimed.",
+    "SV": "Gaussian divided by Gamma; delta=-kappa4 and source variance v_src=A_c^2/Gamma^2.",
+    "QS": "Fixed compact reference or center-zero Gaussian divided by its own standard deviation, variance exactly one. Scalar optimized count with repeated positions returning the same original spin; noise v_obs=B^2/N and exact observation variance 1+v_obs-1/N.",
+    "AR": "Same original spin configuration, parameter-independent location groups over separated bands, bounded ell2 amplitude ball for uniform true-experiment metric. Nested finite historical counts; only a separated sufficiently old subset is profiled.",
+    "CT": "True summable magnetic tilts, fixed physical center, real bounded amplitudes within a fixed-ratio band. Initial-law sum of two parity losses; multi-step comparison uses one known unchanged anchor.",
+    "composition_A": "Center-zero fixed Gaussian: delta=(v_src)^2 Delta4; fixed positive limiting count noise. Degeneration equivalence and fixed-ratio window concern one scalar marginal/statistic, not full field.",
+    "composition_B": "Same finite AR historical record and matching tilted residual D^h; conditional L2 mean only. Uniform AR information retention keeps bounded ell2 amplitudes; no full conditional-law independence."
+  },
+  "intake": {
+    "commit": "1b13e762a9e22e6ad3301324844fcd07a5fa73c1",
+    "parents": [
+      "e39819409d6c489607a17e59af7a76acc7825bf0"
+    ],
+    "tree": "ac9d076770beddffa8369801f953b3b5f97bbc75",
+    "recursive_entries": 11514,
+    "truncated": false,
+    "base_receipt": "b027db3e2fb5a3008b523cbf3376c68739997086",
+    "changed_non_tree_paths": 169,
+    "own_changes": [],
+    "AGENTS_changes": []
+  },
+  "prepublication_refresh": {
+    "commit": "c181202695ffedf02535c5b70d80a6816d5628f6",
+    "parents": [
+      "f78c4535020741b8d9647b2ab10411fc533cd250"
+    ],
+    "tree": "c5dfb08a19ecf262f0c39432b77ec2c220d73c20",
+    "recursive_entries": 11939,
+    "truncated": false,
+    "changed_non_tree_paths_since_intake": 391,
+    "own_changes": [],
+    "AGENTS_changes": [],
+    "scope": "Preparation snapshot, not future commit parent or readback. Subsequent concurrent preservation recorded by separate publication receipt."
+  },
+  "frozen_new_proofs": [
+    {
+      "label": "AR10",
+      "path": "work/amplitude-response-batch-10.md",
+      "bytes": 33090,
+      "literal_lf": 906,
+      "sha256": "5b910235a8cd0ea70b8bd33c7e6f67036c758f6d186e8676e32624d7e06c890e",
+      "git_blob": "15b983207ac571bf6d91a312ae5fc3789bf74dfa",
+      "author": "amplitude10",
+      "original_proof_before_other_batch10_proof_adoption": true,
+      "complete_nonauthor_review": {
+        "path": "msg/review-amplitude-response-batch-10.md",
+        "bytes": 23094,
+        "literal_lf": 464,
+        "sha256": "970502be07585c0c3d5ede2e91cb596a91ec5b2abd174bfb5f5b4f56862d24ef",
+        "git_blob": "3068dbf862739997c5efdd95906ca994a095e714",
+        "reviewer": "contact10",
+        "verdict": "PASS",
+        "actual_coverage": "Complete AR1–AR43, including dimension-independent separated-scale Gram/true tilts, arbitrarily small contrasts, actual group records, total native history budget, PSD past-nuisance residual, finite-strength interpretation and full endpoint amplitude equivalence.",
+        "reviewer_contributed_before_original_freeze": false
+      }
+    },
+    {
+      "label": "SV10",
+      "path": "work/source-velocity-batch-10.md",
+      "bytes": 26808,
+      "literal_lf": 716,
+      "sha256": "d929516892aa286ce51000cb27b948a186c1b8eb1c95b738f9e28c96619630c5",
+      "git_blob": "e4727465f17297a44c7da54300925ba40af78c83",
+      "author": "velocity10",
+      "original_proof_before_other_batch10_proof_adoption": true,
+      "complete_nonauthor_review": {
+        "path": "msg/review-source-velocity-batch-10.md",
+        "bytes": 16531,
+        "literal_lf": 355,
+        "sha256": "19a52e9709fd1b1a7c12d38a462aa954790b07bca75942011cc415d241977231",
+        "git_blob": "5756d72f17a82ee4e0a53948a17e64e8d31df657",
+        "reviewer": "root",
+        "verdict": "PASS",
+        "actual_coverage": "Complete SV1–SV40, including common derivative set, ordered-root allocation, optimized tail/small ball with lattice error, all-real Borel comparison, limit mutual absolute continuity, Osgood persistence and first-root/deficit boundaries.",
+        "reviewer_contributed_before_original_freeze": false
+      }
+    },
+    {
+      "label": "QS10",
+      "path": "work/query-score-batch-10.md",
+      "bytes": 25648,
+      "literal_lf": 776,
+      "sha256": "b0b7c50cd69d7bf980f16c97648479b83ac511d83953246e9c68311af096a0de",
+      "git_blob": "7b7088289a94f80ac0bc176a9a268cc113105c0c",
+      "author": "root",
+      "original_proof_before_other_batch10_proof_adoption": true,
+      "complete_nonauthor_review": {
+        "path": "msg/review-query-score-batch-10.md",
+        "bytes": 24140,
+        "literal_lf": 525,
+        "sha256": "a427b7df26b3053dd69e798cc940e864b1ccf233bc53ffdd8e42e1ed457e13c2",
+        "git_blob": "3114bc7a41ab04d8bf9d4637905b8d3c202c42e8",
+        "reviewer": "velocity10",
+        "verdict": "PASS",
+        "actual_coverage": "Complete QS1–QS47: fixed original scalar sampler and finite correction; exact weighted binomial derivatives; endpoint-safe DLR remainder; vanishing-noise same-scale scope; direct lattice posterior/Fourier limit; strong L2 and Fisher limit; current-law all-real approximation and degeneration equivalence.",
+        "reviewer_contributed_before_original_freeze": false
+      }
+    },
+    {
+      "label": "CT10",
+      "path": "work/contact-response-batch-10.md",
+      "bytes": 26267,
+      "literal_lf": 677,
+      "sha256": "b010c63375c4c74828bc2606cf96789927e050fcdfbd731b7dcffe5332fb1626",
+      "git_blob": "67a352fb725d29425c2ae2b9e0b1159e35d4d373",
+      "author": "contact10",
+      "original_proof_before_other_batch10_proof_adoption": true,
+      "complete_nonauthor_review": {
+        "path": "msg/review-contact-response-batch-10.md",
+        "bytes": 22676,
+        "literal_lf": 445,
+        "sha256": "a42d6601bfcc55353514513180e5b178461e6178a6e8fce3ef5a9ca216ab353d",
+        "git_blob": "a3aa4d952ecdc5d5d173f3d90aafae22aa4701f0",
+        "reviewer": "amplitude10",
+        "verdict": "PASS",
+        "actual_coverage": "Complete CT1–CT40 after the sole mandatory initial-law entropy-sum clarification: relative microscopic secants, true tilted self-averaging and adaptive local mean, exact conditional affinities, fixed-anchor stationary paths and distinct heat-bath spectral layer.",
+        "reviewer_contributed_before_original_freeze": false
+      }
+    }
+  ],
+  "aggregate_report": {
+    "path": "output/batch-10.md",
+    "bytes": 23967,
+    "literal_lf": 610,
+    "sha256": "b7bd949ebe9265eb33ebd41facbf715b92ec5f6279e137dacbe53ec80b0df1f5",
+    "git_blob": "defb34d4df9db1183e641788fe348e1da550bc38",
+    "new_compositions": [
+      "B10-A (B10.23–26)",
+      "B10-B (B10.27)"
+    ],
+    "integration_review": {
+      "path": "msg/review-batch-10-report.md",
+      "bytes": 35013,
+      "literal_lf": 688,
+      "sha256": "30e992bf5aeae9a9178664154dae2b216f39d14d8b1c34f6c1c67bd202f89095",
+      "git_blob": "216d593ba0dc257bf2253a614e1d52c19b8daad3",
+      "reviewer": "amplitude10",
+      "verdict": "PASS",
+      "role": "Complete report and independent reconstruction of the two new compositions. AR authorship disclosed; not a second independent AR vote."
+    }
+  },
+  "coauthor_check": {
+    "path": "msg/coauthor-check-batch-10.md",
+    "bytes": 18287,
+    "literal_lf": 320,
+    "sha256": "eff366bd347f193c620d45305ea882f5368892f762c7fd2aaba74a6308790ba2",
+    "git_blob": "078aeb3caf20c13be615dbee1eb1cbe1be7f24e6",
+    "role": "Authors accept exact reviewed objects and scope; not extra independent theorem votes."
+  },
+  "branch_attempts": [
+    {
+      "path": "msg/root-attempts-batch-10.md",
+      "bytes": 13799,
+      "literal_lf": 286,
+      "sha256": "245181657cf469b91128c743a9c759e3cc425d225d611ea35f3948101a3fa30a",
+      "git_blob": "848a4ac14c313c222ec690975485b3e3495783f9"
+    },
+    {
+      "path": "msg/amplitude-attempts-batch-10.md",
+      "bytes": 17967,
+      "literal_lf": 302,
+      "sha256": "5831d5b53f79c7ca678ddd89e40817192509e521a59650e65fd2749091713bd4",
+      "git_blob": "56ea38b738a66a857fab615c01b4036c083cef22"
+    },
+    {
+      "path": "msg/velocity-attempts-batch-10.md",
+      "bytes": 13161,
+      "literal_lf": 233,
+      "sha256": "876427c45de67648fce6c31c56b06a592fbf0f824ca2854ab13e6e3bff1561f8",
+      "git_blob": "69f5444257ec92d1208a27e4c3fa8798775894fe"
+    },
+    {
+      "path": "msg/contact-attempts-batch-10.md",
+      "bytes": 15886,
+      "literal_lf": 303,
+      "sha256": "b09cbb358f54d2462f849373e6cb5a8f6432653655eaf9e4c83b579147b102d7",
+      "git_blob": "9e88b98f9f703f2c341e086af8a1019c24b35180"
+    }
+  ],
+  "attempts_and_source_intake": {
+    "path": "msg/batch-10-attempts-and-source-intake.md",
+    "bytes": 13703,
+    "literal_lf": 204,
+    "sha256": "2df61c0deae7bea072e0a5ee1a6b6c198aa348423337718d07de81de566318c3",
+    "git_blob": "5d5e39729dad4abfc216a4824fa3c80b25b05743"
+  },
+  "primary_reading_metadata": {
+    "path": "input/batch-10-primary-reading.json",
+    "bytes": 6360,
+    "literal_lf": 113,
+    "sha256": "79a4723986ee75c5fd5197f41f4fb9bc6865491c0d097791f71ae2612730eb2b",
+    "git_blob": "0b1ba195f98935eceaa0ef87b10c901056978bb1"
+  },
+  "inherited_own_inputs": [
+    {
+      "path": "work/scale-cancellation-batch-09.md",
+      "bytes": 32063,
+      "literal_lf": 779,
+      "sha256": "b9ca1e0040951c7b0dec28106e35e8202e68146aee1b44847af4b0d2ea0e9e95",
+      "git_blob": "b7be6bd844a9a62c1a6cce0ce7c28924347e3f2a",
+      "label": "SC09",
+      "source_commit": "1b13e762a9e22e6ad3301324844fcd07a5fa73c1",
+      "unchanged_from_intake": true,
+      "actual_readers_and_scope": {
+        "amplitude10": "Complete 779 LF before AR, including the all-ratio, small-contrast, source envelope, query and oscillatory-comparison scope; reused for CT review.",
+        "contact10": "Original CT: actual lines 23–124,172–516,690–779. Later AR nonauthor gate completed all gaps, so complete 779 LF by final review.",
+        "velocity10": "For QS review: lines 24–75,174–211,560–572; not a fresh full SC reading.",
+        "root": "Retained complete batch09 source/review; complete new AR/CT and reviews read for integration, not another fresh complete SC audit."
+      }
+    },
+    {
+      "path": "msg/review-scale-cancellation-batch-09.md",
+      "bytes": 27547,
+      "literal_lf": 558,
+      "sha256": "1891d42f679c15eb66cb0a646fdef5522440d3311cfacc3a15dd85a18e7f78b5",
+      "git_blob": "e21e6e6ba0987865bb6853e2dc95f31100c72895",
+      "label": "SC09 review",
+      "source_commit": "1b13e762a9e22e6ad3301324844fcd07a5fa73c1",
+      "unchanged_from_intake": true,
+      "actual_readers_and_scope": {
+        "amplitude10": "Complete 558 LF; truncated middle restored at 260–390.",
+        "contact10": "Complete 558 LF for CT and retained for AR review.",
+        "velocity10": "No fresh complete review claimed for QS.",
+        "root": "Previous complete continuing review retained, no extra independent gate claimed."
+      }
+    },
+    {
+      "path": "work/root-dilation-batch-09.md",
+      "bytes": 30180,
+      "literal_lf": 785,
+      "sha256": "08d372eda41da958007fcdeda3cfee5ca3a421dd53085dd20d69fa6d9a7f3582",
+      "git_blob": "848916f16eb5b3327a2efb78b4341c4bca61eaa9",
+      "label": "RD09",
+      "source_commit": "1b13e762a9e22e6ad3301324844fcd07a5fa73c1",
+      "unchanged_from_intake": true,
+      "actual_readers_and_scope": {
+        "velocity10": "Complete 785 LF before SV original work.",
+        "root": "Previous complete independent RD09 review retained; fresh lines 451–658 for SV gate.",
+        "contact10": "Lines 434–625 (Section 5), comparison only, not a heat-bath proof input."
+      }
+    },
+    {
+      "path": "msg/review-root-dilation-batch-09.md",
+      "bytes": 18221,
+      "literal_lf": 389,
+      "sha256": "5053bf0bf894caa57e5e048264e131994f3558f78069cdba91af3b39932b1b75",
+      "git_blob": "bc48f5e1c15d897be3bf3247added25709b2ebab",
+      "label": "RD09 review",
+      "source_commit": "1b13e762a9e22e6ad3301324844fcd07a5fa73c1",
+      "unchanged_from_intake": true,
+      "actual_readers_and_scope": {
+        "velocity10": "Complete 389 LF.",
+        "root": "Own previously completed complete analytic review retained; not recounted as a fresh independent vote."
+      }
+    },
+    {
+      "path": "work/local-equation-batch-09.md",
+      "bytes": 26039,
+      "literal_lf": 608,
+      "sha256": "bcf6ae7ca7dbf819e8682ddc23ccb706e3a50bb6b3e8737fdd1ba812674ae60e",
+      "git_blob": "28dbdff5e5ca509883d41c27b1940f7ea1fbed7e",
+      "label": "LE09",
+      "source_commit": "1b13e762a9e22e6ad3301324844fcd07a5fa73c1",
+      "unchanged_from_intake": true,
+      "actual_readers_and_scope": {
+        "contact10": "Complete 608 LF; initial truncated tail restored.",
+        "root": "Fresh lines 1–260 and 330–608 for QS, with earlier complete continuation retained.",
+        "velocity10": "Fresh lines 1–170 and 331–556 for QS complete new-proof review.",
+        "amplitude10": "Fresh lines 1–254 for CT review; additional direct lines 331–465 for the final report combinations."
+      }
+    },
+    {
+      "path": "msg/review-local-equation-batch-09.md",
+      "bytes": 23340,
+      "literal_lf": 459,
+      "sha256": "e846017fb5192d767a2d098ff8404df54db2ede13a397dd562d94077bca08794",
+      "git_blob": "f40b0f052945449e274ac679d38e5a6d92dfcbb5",
+      "label": "LE09 review",
+      "source_commit": "1b13e762a9e22e6ad3301324844fcd07a5fa73c1",
+      "unchanged_from_intake": true,
+      "actual_readers_and_scope": {
+        "contact10": "Complete 459 LF, untruncated completion.",
+        "root": "Complete 459 LF for QS.",
+        "velocity10": "Complete 459 LF for QS.",
+        "amplitude10": "Actual lines 1–239 for CT; no fresh full review claim."
+      }
+    },
+    {
+      "path": "work/capacity-record-batch-08.md",
+      "bytes": 29349,
+      "literal_lf": 688,
+      "sha256": "489ee1886654132c28f53919cf4f62910284ad4cafa6b84e92da726540746c3b",
+      "git_blob": "eac5731fcb202449c40567d92f5c63c61cf6dfb1",
+      "label": "CR08",
+      "source_commit": "1b13e762a9e22e6ad3301324844fcd07a5fa73c1",
+      "unchanged_from_intake": true,
+      "actual_readers_and_scope": {
+        "velocity10": "Lines 251–352 and 487–536 for SV, reused in QS gate.",
+        "root": "Lines 251–357 and 487–536; complete adopted block/row and normalizer derivative portions.",
+        "contact10": "Lines 1–85 and 251–357.",
+        "amplitude10": "Adopted actual reference/row source ranges as identified in complete CT formal review; no whole CR claim."
+      }
+    },
+    {
+      "path": "msg/review-capacity-record-batch-08.md",
+      "bytes": 16298,
+      "literal_lf": 289,
+      "sha256": "f9df99dc6a8dde20e6e03d1214dbd6ec2167a231178d5db16be709157ba52a7f",
+      "git_blob": "7848229f62b5ce264f88ea64b69c49f6167654e7",
+      "label": "CR08 review",
+      "source_commit": "1b13e762a9e22e6ad3301324844fcd07a5fa73c1",
+      "unchanged_from_intake": true,
+      "actual_readers_and_scope": {
+        "velocity10": "Complete 289 LF.",
+        "root": "Previous complete continuing reading retained; fresh adopted evidence detailed in SV review.",
+        "contact10": "Complete 289 LF.",
+        "amplitude10": "Complete 289 LF for CT review."
+      }
+    },
+    {
+      "path": "work/physical-response-batch-08.md",
+      "bytes": 37356,
+      "literal_lf": 968,
+      "sha256": "445df2f3ab415f840ccaee23afbb5f28ecc896a8b895c56a4c0eec1abbc1e42d",
+      "git_blob": "b2de25f873cc30b9a17dbad17d9d94543deb0aff",
+      "label": "PR08",
+      "source_commit": "1b13e762a9e22e6ad3301324844fcd07a5fa73c1",
+      "unchanged_from_intake": true,
+      "actual_readers_and_scope": {
+        "amplitude10": "Actual lines 614–680, complete Section 7 endpoint equivalence.",
+        "contact10": "Actual lines 614–680 for AR nonauthor gate.",
+        "root": "Previous original-source continuation; AR42 and complete current formal review read for report endpoint. No fresh complete PR claim."
+      }
+    },
+    {
+      "path": "msg/review-physical-response-batch-08.md",
+      "bytes": 32636,
+      "literal_lf": 682,
+      "sha256": "d644c33544c668170ebcad3770ac62b3e39b88e416a18e9a9d33a622b5e6878f",
+      "git_blob": "1e11281f4fe2d4823b868a686889194a37dd641c",
+      "label": "PR08 review",
+      "source_commit": "1b13e762a9e22e6ad3301324844fcd07a5fa73c1",
+      "unchanged_from_intake": true,
+      "actual_readers_and_scope": {
+        "amplitude10": "Actual lines 375–444 and 530–682.",
+        "contact10": "Actual lines 375–444 and 530–682.",
+        "root": "Retained earlier review; no new full ancestor vote."
+      }
+    },
+    {
+      "path": "work/magnetic-root-measure-batch-07.md",
+      "bytes": 36456,
+      "literal_lf": 858,
+      "sha256": "b4afecbf15e2514287426080bbbbb5dced09df8aa6b3e6bd81ed701fd773f9e3",
+      "git_blob": "c7bd273ae8ea70851906ae75f338b375192505ce",
+      "label": "MR07",
+      "source_commit": "1b13e762a9e22e6ad3301324844fcd07a5fa73c1",
+      "unchanged_from_intake": true,
+      "actual_readers_and_scope": {
+        "velocity10": "Actual lines 1–197 for fixed positive-source product and finite-scale floor; reused for QS.",
+        "root": "Actual lines 1–205 for fixed product, support/variance and floor. Thermodynamic statements also visible are not new premises.",
+        "amplitude10": "Additional direct lines 1–205 for the final report normalization and original positive-source product; no thermodynamic premise."
+      }
+    },
+    {
+      "path": "msg/review-magnetic-root-measure-batch-07.md",
+      "bytes": 23923,
+      "literal_lf": 507,
+      "sha256": "b01f1166d38dbe44ce868a63d6f29fd0ff4b47b23e0935d462a54382be44aa21",
+      "git_blob": "1ee9782ea34af1174e70216b092af9766ff27f27",
+      "label": "MR07 review",
+      "source_commit": "1b13e762a9e22e6ad3301324844fcd07a5fa73c1",
+      "unchanged_from_intake": true,
+      "actual_readers_and_scope": {
+        "velocity10": "Actual lines 1–170, product and floor review; no fresh whole review.",
+        "root": "Actual lines 1–184 for the fixed-source/floor gate; no fresh thermodynamic-half audit."
+      }
+    },
+    {
+      "path": "work/random-query-reconstruction-batch-08.md",
+      "bytes": 24846,
+      "literal_lf": 559,
+      "sha256": "9e507ea15a27d93f38fe6fa8dd7bc21e68b4a0a36940c631b5014e71d7036652",
+      "git_blob": "121f51176169b4e4bd2b71b1672325723e89450c",
+      "label": "RQ08",
+      "source_commit": "1b13e762a9e22e6ad3301324844fcd07a5fa73c1",
+      "unchanged_from_intake": true,
+      "actual_readers_and_scope": {
+        "scope": "Retained previously reviewed actual original-query construction and attribution; AR uses the complete SC presentation, QS proves its binomial and conditional moments directly. No fresh whole RQ read in batch10 claimed."
+      }
+    },
+    {
+      "path": "msg/review-random-query-reconstruction-batch-08.md",
+      "bytes": 16833,
+      "literal_lf": 349,
+      "sha256": "42aaaa6404fa50e358439a1640a8bae8f5a94171478858d2863b38d56f283885",
+      "git_blob": "89774cf51d97af22068811a20d60e6d1f8289930",
+      "label": "RQ08 review",
+      "source_commit": "1b13e762a9e22e6ad3301324844fcd07a5fa73c1",
+      "unchanged_from_intake": true,
+      "actual_readers_and_scope": {
+        "scope": "Earlier complete reviewed input retained. No additional fresh full review claimed."
+      }
+    },
+    {
+      "path": "work/query-zero-batch-09.md",
+      "bytes": 18718,
+      "literal_lf": 451,
+      "sha256": "d557df5786f9c097eb7af28a15bdd5389e5d278fdbe9feece2cc812de958b909",
+      "git_blob": "044bf913d7da7efe31a1dfdc7714e93795da2da9",
+      "label": "QZ09",
+      "source_commit": "1b13e762a9e22e6ad3301324844fcd07a5fa73c1",
+      "unchanged_from_intake": true,
+      "actual_readers_and_scope": {
+        "root": "Earlier complete authored proof and nonauthor review retained. Finite-query Lee–Yang is not a needed premise of QS strong score; QS47 uses original-source MR product."
+      }
+    },
+    {
+      "path": "msg/review-query-zero-batch-09.md",
+      "bytes": 19136,
+      "literal_lf": 400,
+      "sha256": "614b8fc0d82c7353295cee2eb39c69ec027ec27ba7a09a4cb5a64f71cf771dc9",
+      "git_blob": "2e4b039e98112fdf979b0aa4e9269ee7ffe6fe24",
+      "label": "QZ09 review",
+      "source_commit": "1b13e762a9e22e6ad3301324844fcd07a5fa73c1",
+      "unchanged_from_intake": true,
+      "actual_readers_and_scope": {
+        "scope": "Retained prior complete gate; no new rerun or independent count."
+      }
+    },
+    {
+      "path": "work/magnetic-center-virial-batch-05.md",
+      "bytes": 23772,
+      "literal_lf": 637,
+      "sha256": "ec6d5d5860b4bc8d8643b0f21740daea56a17ed437b26a9ee149bdb0c9464b4c",
+      "git_blob": "d822d8716920be787d3a46b09d61b93f99930af4",
+      "label": "MC05",
+      "source_commit": "1b13e762a9e22e6ad3301324844fcd07a5fa73c1",
+      "unchanged_from_intake": true,
+      "actual_readers_and_scope": {
+        "amplitude10": "Actual lines 1–175 for overlap screening, not new theorem adoption.",
+        "velocity10": "Actual lines 547–586, specialized fourth-production overlap only."
+      }
+    },
+    {
+      "path": "work/magnetic-dissipation-batch-06.md",
+      "bytes": 20698,
+      "literal_lf": 510,
+      "sha256": "6288218b8ab8195aafd87e2b52d85ca0d0858368af94e8d0d31bb3251a54b7e2",
+      "git_blob": "edee9892bda91f632c951df483defd7dce774e36",
+      "label": "MD06",
+      "source_commit": "1b13e762a9e22e6ad3301324844fcd07a5fa73c1",
+      "unchanged_from_intake": true,
+      "actual_readers_and_scope": {
+        "amplitude10": "Actual lines 1–100 for overlap screening.",
+        "velocity10": "Actual lines 199–245 for specialized fourth-production overlap; not counted new."
+      }
+    },
+    {
+      "path": "work/pressure-mellin-flow-batch-06.md",
+      "bytes": 31326,
+      "literal_lf": 773,
+      "sha256": "7a10c681a8f81ddc6ff9353f72bc1c54b0256ca09087fb7bed10e08ab0fe5712",
+      "git_blob": "77c831bb8a33bcf4a4d6a37f3a83c39eb78daa0e",
+      "label": "PL06",
+      "source_commit": "1b13e762a9e22e6ad3301324844fcd07a5fa73c1",
+      "unchanged_from_intake": true,
+      "actual_readers_and_scope": {
+        "amplitude10": "Actual lines 1–150, candidate screening only; no additional theorem adopted."
+      }
+    },
+    {
+      "path": "work/hierarchical-local-noise-batch-03.md",
+      "bytes": 21412,
+      "literal_lf": 313,
+      "sha256": "85b6ccdf097204cee6bf4af5db11d98c70755625cd36dd72e9fdfd0c2c426ecd",
+      "git_blob": "26301f72481d703d4ac9ca2b63112874a2dcc38c",
+      "label": "HL03",
+      "source_commit": "1b13e762a9e22e6ad3301324844fcd07a5fa73c1",
+      "unchanged_from_intake": true,
+      "actual_readers_and_scope": {
+        "amplitude10": "Actual lines 1–180, candidate screening only."
+      }
+    },
+    {
+      "path": "work/contact-mass-batch-03.md",
+      "bytes": 16351,
+      "literal_lf": 283,
+      "sha256": "0c6aa74384fb7859c5e53fc02f4a771c80dc4df603cf9395a10853ac4522683e",
+      "git_blob": "579875774d753b5961f78855a62c59a88dc896ed",
+      "label": "CM03",
+      "source_commit": "1b13e762a9e22e6ad3301324844fcd07a5fa73c1",
+      "unchanged_from_intake": true,
+      "actual_readers_and_scope": {
+        "amplitude10": "Actual lines 1–100, candidate screening only."
+      }
+    }
+  ],
+  "peer_full_copy_identities_and_scopes": [
+    {
+      "remote_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/dlr-score-smoothed-projection.md",
+      "source_commit": "1b13e762a9e22e6ad3301324844fcd07a5fa73c1",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/1b13e762a9e22e6ad3301324844fcd07a5fa73c1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/dlr-score-smoothed-projection.md",
+      "bytes": 10374,
+      "literal_lf": 290,
+      "sha256": "1c7c47af0ad86ea2eb8da32bb4c8e3b0d18f6813daf631d54d0c2616f4cd18d3",
+      "git_blob": "6b1f10341aab768dc1a23f2adf4c945b11691f6e",
+      "actual_readers_and_scope": {
+        "root": "Complete exact main, with any truncated display restored.",
+        "velocity10": "Complete same exact main for QS nonauthor gate."
+      },
+      "role": "Explicitly credited external-Gaussian global weighted Cauchy/derivative method. QS reconstructs the actual finite binomial, cutoff, second derivative and original record proof.",
+      "limits": "Stronger even-local rate and its entire ancestor chain not imported as extra premises; no claim of a new complete peer nonauthor certification.",
+      "raw_content_republished": false
+    },
+    {
+      "remote_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-law-flow-entropy-and-score.md",
+      "source_commit": "1b13e762a9e22e6ad3301324844fcd07a5fa73c1",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/1b13e762a9e22e6ad3301324844fcd07a5fa73c1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-law-flow-entropy-and-score.md",
+      "bytes": 19668,
+      "literal_lf": 420,
+      "sha256": "34f23c1a8e2a190c2031664fe823b49af0acd100be3ec6b614793c651691a16a",
+      "git_blob": "543f20d59f014c964fbc96ef9c2c4fbc8fdf90af",
+      "actual_readers_and_scope": {
+        "root": "Complete exact main, with any truncated display restored.",
+        "velocity10": "Complete same exact main for QS nonauthor gate."
+      },
+      "role": "Complete overlap read for existing Gaussian Fisher-defect detection and the signed cumulative conditional-dilation-covariance obstruction.",
+      "limits": "No stronger native fourth-floor/closure theorem imported; strong contact-score identification does not delete the physical signed term.",
+      "raw_content_republished": false
+    },
+    {
+      "remote_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/sparse-trial-score-stability.md",
+      "source_commit": "1b13e762a9e22e6ad3301324844fcd07a5fa73c1",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/1b13e762a9e22e6ad3301324844fcd07a5fa73c1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/sparse-trial-score-stability.md",
+      "bytes": 14155,
+      "literal_lf": 326,
+      "sha256": "7417362c95aeffa051184fd99d3dbab05a06e6825ee842628ac17a6dc9e51f58",
+      "git_blob": "63eddbf7ec08ed1451aa5e607aafa7ba8ad37973",
+      "actual_readers_and_scope": {
+        "root": "Complete exact main, with any truncated display restored.",
+        "velocity10": "Complete same exact main for QS nonauthor gate."
+      },
+      "role": "Complete screening read: planar Bernoulli-mask cubic trial projection and its separate residual premise differ from the present one-source original count.",
+      "limits": "No theorem adopted, no full ancestor read or independent review of this peer result claimed.",
+      "raw_content_republished": false
+    }
+  ],
+  "peer_partial_adopted_scope_receipts": [
+    {
+      "remote_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/sequence-scale-germ.md",
+      "source_commit": "1b13e762a9e22e6ad3301324844fcd07a5fa73c1",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/1b13e762a9e22e6ad3301324844fcd07a5fa73c1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/sequence-scale-germ.md",
+      "full_remote_git_blob": "dd9c09ba93a021e22f8db686d06c747068ec2876",
+      "full_remote_bytes": 28760,
+      "requested_lines_inclusive": [
+        1,
+        160
+      ],
+      "returned_range": {
+        "bytes": 4738,
+        "literal_lf": 159,
+        "sha256": "be1d49530d05b75e00b2acada00472b01600199cd7fe12ff0280d7469d0ccf4b",
+        "git_blob": "f31494c34ed34292ed76fecca2b19689d9f65051"
+      },
+      "terminal_lf_added": false,
+      "actual_readers_and_scope": {
+        "amplitude10": "Entire actual returned content read.",
+        "contact10": "Entire same returned content read for AR gate.",
+        "root": "Read actual author log and complete current AR review; no fresh full peer reading claim."
+      },
+      "adopted_scope": "SG3 half-power all-ratio Gaussian overlap explicitly credited after its complete relevant proof and review check. Present proof uses independently reviewed SC input.",
+      "not_adopted": "Peer concentration, analytic germ, sensitivity/reconstruction conclusions or unreturned tail."
+    },
+    {
+      "remote_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/sequence-scale-germ.md",
+      "source_commit": "1b13e762a9e22e6ad3301324844fcd07a5fa73c1",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/1b13e762a9e22e6ad3301324844fcd07a5fa73c1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/sequence-scale-germ.md",
+      "full_remote_git_blob": "dd9c09ba93a021e22f8db686d06c747068ec2876",
+      "full_remote_bytes": 28760,
+      "requested_lines_inclusive": [
+        161,
+        385
+      ],
+      "returned_range": {
+        "bytes": 11460,
+        "literal_lf": 224,
+        "sha256": "6eb60b36268b71a1719503e1c0d68c4a2a8607357ea5354662ab91ec366f2631",
+        "git_blob": "ba86e5a562f3e378fb344982142a2f5fedd6a65b"
+      },
+      "terminal_lf_added": false,
+      "actual_readers_and_scope": {
+        "amplitude10": "Entire actual returned content read.",
+        "contact10": "Entire same returned content read for AR gate.",
+        "root": "Read actual author log and complete current AR review; no fresh full peer reading claim."
+      },
+      "adopted_scope": "SG3 half-power all-ratio Gaussian overlap explicitly credited after its complete relevant proof and review check. Present proof uses independently reviewed SC input.",
+      "not_adopted": "Peer concentration, analytic germ, sensitivity/reconstruction conclusions or unreturned tail."
+    },
+    {
+      "remote_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-sequence-scale-germ.md",
+      "source_commit": "1b13e762a9e22e6ad3301324844fcd07a5fa73c1",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/1b13e762a9e22e6ad3301324844fcd07a5fa73c1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-sequence-scale-germ.md",
+      "full_remote_git_blob": "c1899f068a0971af36bcd7fbc832fc85d313223e",
+      "full_remote_bytes": 16796,
+      "requested_lines_inclusive": [
+        1,
+        145
+      ],
+      "returned_range": {
+        "bytes": 13413,
+        "literal_lf": 144,
+        "sha256": "fbc0b27e8371e7d43faaddae17cb396bb60b43a52e1d2dbfd46cefa981de3fd8",
+        "git_blob": "b85ae4502a9d8f5542d3afe3cc346be8e8b18966"
+      },
+      "terminal_lf_added": false,
+      "actual_readers_and_scope": {
+        "amplitude10": "Entire actual returned content read.",
+        "contact10": "Entire same returned content read for AR gate.",
+        "root": "Read actual author log and complete current AR review; no fresh full peer reading claim."
+      },
+      "adopted_scope": "SG3 half-power all-ratio Gaussian overlap explicitly credited after its complete relevant proof and review check. Present proof uses independently reviewed SC input.",
+      "not_adopted": "Peer concentration, analytic germ, sensitivity/reconstruction conclusions or unreturned tail."
+    }
+  ],
+  "peer_prefixes_not_adopted": [
+    {
+      "remote_path": "research/critical-3d-ising-conformal-limit-defect/work/parity-source-information-transfer.md",
+      "source_commit": "1b13e762a9e22e6ad3301324844fcd07a5fa73c1",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/1b13e762a9e22e6ad3301324844fcd07a5fa73c1/research/critical-3d-ising-conformal-limit-defect/work/parity-source-information-transfer.md",
+      "full_remote_git_blob": "aa3203598d1bae3999cd694da1b31505a428bde9",
+      "full_remote_bytes": 21126,
+      "requested_lines_inclusive": [
+        1,
+        90
+      ],
+      "returned_prefix": {
+        "bytes": 5297,
+        "literal_lf": 89,
+        "sha256": "fdd54370e1c22af61b4a2e308eb058c8e6f0a1c1f4f877468904b3782ef73763",
+        "git_blob": "d1268898da14842056f17c47d4437ddc8fc5768c"
+      },
+      "terminal_lf_added": false,
+      "reader": "contact10",
+      "adopted_as_theorem_premise": false,
+      "actual_scope": "Returned prefix only; complete remote tail not read. Four-replica parity/thermal changes differ from one-copy bipartite heat bath."
+    },
+    {
+      "remote_path": "research/critical-3d-ising-conformal-limit-defect/work/parity-local-score.md",
+      "source_commit": "1b13e762a9e22e6ad3301324844fcd07a5fa73c1",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/1b13e762a9e22e6ad3301324844fcd07a5fa73c1/research/critical-3d-ising-conformal-limit-defect/work/parity-local-score.md",
+      "full_remote_git_blob": "a168708089fc4608bc7168e9cf3bc5ed582c43ca",
+      "full_remote_bytes": 38390,
+      "requested_lines_inclusive": [
+        1,
+        90
+      ],
+      "returned_prefix": {
+        "bytes": 4816,
+        "literal_lf": 89,
+        "sha256": "6894926688bd8e7328bbab02b8965df7eac17440c3bcbe17e1355e989dea4c4f",
+        "git_blob": "cb28057b3127ea9363c52550ca01ccf358e2de56"
+      },
+      "terminal_lf_added": false,
+      "reader": "contact10",
+      "adopted_as_theorem_premise": false,
+      "actual_scope": "Returned prefix only; complete remote tail not read. Four-replica parity/thermal changes differ from one-copy bipartite heat bath."
+    }
+  ],
+  "primary_sources": [
+    {
+      "name": "Ding, Song and Sun, A New Correlation Inequality for Ising models with external fields",
+      "url": "https://arxiv.org/html/2107.09243v3",
+      "arxiv_version": "v3, 2022-03-28",
+      "readers_and_scope": {
+        "amplitude10": "Finite model (1.1), Theorem 1.1, Corollary 1.3, boundary interpretation, Remark 1.4 and both complete Section 3 deductions. Targeted HTML 263–286 restored the complete deductions; full induction not freshly re-proved.",
+        "contact10": "Same actual scope, including targeted HTML 48–81 and 263–286. Reused this exact reading for later AR nonauthor review; not two independent primary theorem votes.",
+        "root": "No fresh complete primary read claimed in this batch. Read complete new AR/CT proofs, their complete formal reviews and author-source logs."
+      },
+      "adopted_scope": "Entrywise arbitrary-real-field truncated-correlation domination for nonnegative finite couplings. Finite boxes, actual free-state limits and summable fields are paid in cited antecedents; countable AR ell2 experiment defined by explicit exponential-moment limits.",
+      "forbidden_upgrades": [
+        "No signed-source upper Loewner domination.",
+        "No monotonicity along arbitrary signed-field rays.",
+        "No high-temperature strong-mixing conclusion at criticality.",
+        "No direct DLR application to an unproved nonsummable deterministic lattice field."
+      ],
+      "source_records": [
+        "msg/amplitude-attempts-batch-10.md",
+        "msg/contact-attempts-batch-10.md",
+        "msg/review-amplitude-response-batch-10.md",
+        "msg/review-contact-response-batch-10.md"
+      ],
+      "retrieval_receipt_refs": {
+        "amplitude10": [
+          "turn232view0",
+          "turn233view0",
+          "turn233view1"
+        ],
+        "contact10": [
+          "turn230view0",
+          "turn231view0",
+          "turn231view1"
+        ]
+      },
+      "full_primary_text_freshly_read": false
+    },
+    {
+      "name": "Charles J. Geyer, Stat 5421 Lecture Notes: Likelihood, Section 7.5 Binomial Examples",
+      "url": "https://www.stat.umn.edu/geyer/5421/notes/likelihood.html",
+      "displayed_document_date": "2026-10-03",
+      "readers_and_scope": {
+        "root": "Focused actual Section 7.5, including HTML line 383 binomial score/Fisher formulas; adopted portion contained in focused 357–424 read. Earlier broader find truncation not counted as a full source read.",
+        "velocity10": "Independent actual Section 7.5 read, checked ordinary parameter score and Fisher formulas and displayed document date.",
+        "amplitude10": "For final report review, independent primary Section 7.5 read at HTML 382–384; displayed date 2026-10-03. Only binomial parameter score and Fisher formula adopted; no likelihood asymptotics or MLE theorem."
+      },
+      "adopted_scope": "For K~Bin(N,p), parameter score (K-Np)/(p(1-p)) and Fisher N/(p(1-p)). QS change of variable x=B(2p-1) is proved explicitly.",
+      "not_from_primary": [
+        "Exact two-parameter weighted kernel identity QS11.",
+        "First and second derivative weighted bounds, endpoint cutoff and DLR remainder.",
+        "Original fixed-count lattice posterior local limit proved by Fourier inversion.",
+        "Strong L2 contact projection, all-real current-law approximation and Fisher-excess criterion."
+      ],
+      "source_records": [
+        "msg/root-attempts-batch-10.md",
+        "msg/review-query-score-batch-10.md",
+        "msg/review-batch-10-report.md"
+      ],
+      "retrieval_receipt_refs": {
+        "root": [
+          "turn235view0",
+          "turn236view0"
+        ]
+      },
+      "full_primary_text_freshly_read": false
+    }
+  ],
+  "inherited_primary_attribution": [
+    {
+      "name": "Ruelle, Characterization of Lee–Yang polynomials",
+      "url": "https://annals.math.princeton.edu/wp-content/uploads/annals-v171-n1-p16-p.pdf",
+      "doi": "10.4007/annals.2010.171.589",
+      "scope": "Previously verified finite ferromagnetic multivariate Lee–Yang input through RD09/MR07 and their reviews. Batch10 source order and product arguments use that exact antecedent; no fresh complete primary reading or source-cone convexity theorem claimed."
+    },
+    {
+      "name": "Aizenman and Duminil-Copin",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "scope": "Previously verified Section 5.3 / Appendix A.3 conversion with repaired fixed-domain Fourier volume and critical free-state passage through SC09 and its review. No unconverted bound, arbitrary unit mass, or new full primary read."
+    },
+    {
+      "name": "Galicza and Pete",
+      "url": "https://arxiv.org/pdf/2406.09232v2",
+      "scope": "Existing attribution for inverse-average-correlation sampling order retained through RQ08/SC09. Present group entropy, native binomial channel and count formulas proved in the new manuscripts; no unrelated theorem imported."
+    }
+  ],
+  "private_source_packet_metadata": [
+    {
+      "path": "peer-source/batch10-root-peer.json",
+      "bytes": 49629,
+      "literal_lf": 71,
+      "sha256": "69ff4c16519d2a48b554c94a97077baa9210608fb173d87a32df050507e47dab",
+      "git_blob": "a9d2064b356bbb0a9bc9df4fa25f67f188445d93",
+      "role": "Raw exact retrieval receipts retained privately; public ledger stores usable source pins and scope."
+    },
+    {
+      "path": "peer-source/amplitude10-peer-reading.json",
+      "bytes": 33169,
+      "literal_lf": 62,
+      "sha256": "2eed2280b77dbfe7d88c7417763593b5140a5cee183ef066042aaf1f7eb24d39",
+      "git_blob": "573dc2b5fe1a2c230f8ea792d3bcaa8de9105e18",
+      "role": "Raw exact retrieval receipts retained privately; public ledger stores usable source pins and scope."
+    },
+    {
+      "path": "peer-source/contact10-source-intake.json",
+      "bytes": 12932,
+      "literal_lf": 67,
+      "sha256": "cedb828c9312898b613c7f5def635137ac9fa608683fed1fa190ad0a2afafb7b",
+      "git_blob": "25d687766a6614352f2d3c6cd0589e934f2dfcd6",
+      "role": "Raw exact retrieval receipts retained privately; public ledger stores usable source pins and scope."
+    },
+    {
+      "path": "peer-source/batch10-root-primary-private.json",
+      "bytes": 55031,
+      "literal_lf": 35,
+      "sha256": "3adaacce32fa854a492a1f7cd89e4ac6f9a67b9fead752e9e842e821f91416e4",
+      "git_blob": "f5da6fd9e560eb939ea1638353809dc3c9805f56",
+      "role": "Raw exact retrieval receipts retained privately; public ledger stores usable source pins and scope."
+    }
+  ],
+  "searches_without_theorem_adoption": [
+    {
+      "scope": "Complete-tree filename screening for source convexity, Riesz/multiscale/profile/history/scale-germ, query score, heat-bath/Glauber titles.",
+      "limits": "Metadata navigation only; neither global novelty nor complete theorem coverage inferred."
+    },
+    {
+      "reader": "root",
+      "query_scope": "Binomial-kernel Fisher/Gaussian/Bernstein and academic binomial Fisher formula searches.",
+      "result": "Primary Geyer formula located; no searched external local limit or weighted second-derivative theorem adopted."
+    },
+    {
+      "reader": "velocity10",
+      "query_scope": "Positive-cone/first-Lee–Yang-zero convexity searches.",
+      "result": "No applicable theorem adopted; results or snippets are not a proof or a novelty claim."
+    }
+  ],
+  "failed_or_unpaid_upgrades": [
+    "A positive joint Gram/Fisher lower bound does not make a centered signed scale primitive Cauchy.",
+    "A fixed old-scale guard leaves a fixed error whose infinite log-time integral may diverge; growing guard and current accuracy are necessary in AR39–42.",
+    "No finite-strength limit is interchanged with growing dimension or an infinite scale integral.",
+    "Finite-scale reverse root comparison retains CL^-3; reverse absolute continuity is asserted only in joint critical weak limits.",
+    "Shared root/velocity measure class permits common concentration at zero; no positive non-Gaussian floor.",
+    "Positive native noise is required for fixed smooth limiting score; vanishing-noise QS25 is only a same-scale approximation.",
+    "Weak convergence or conditional barycenter identity alone does not imply strong score; actual kernel derivatives and posterior tails were separately proved.",
+    "Discrete jitter has no claimed classical Fisher shortcut; exact count kernel is used.",
+    "Actual single-count statistic is not silently the entire site-and-answer record or common-band sampling law.",
+    "Small tilted residual conditional mean is not conditional-law independence or a new white-noise/all-field theorem.",
+    "Two parity losses in one initial law are not consecutive-update entropy loss.",
+    "Heat-bath frequency deficit and Lee–Yang root-velocity deficit are distinct; beta-zero mechanism comparison is not an original critical-model counterexample.",
+    "All-real bounded-ratio propagation of scalar Gaussian degeneration is not full-sequence field-law uniqueness.",
+    "Existing SG3 overlap exponent and external-Gaussian score/Fisher arguments are credited, not claimed new.",
+    "No applicable positive-cone first-zero convexity theorem was found or adopted."
+  ],
+  "checks": {
+    "new_mathematical_programs_executed": 0,
+    "old_mathematical_checker_reruns": 0,
+    "mathematical_method": "Analytic original derivation and one full nonauthor gate per main; independent new-composition review.",
+    "metadata_not_mathematics": "UTF-8 bytes/LF/SHA256/Git blob identities, exact ranges, relative links, complete trees, explicit manifests and immutable readback.",
+    "root_read_scope": "All four new main manuscripts, four author logs and four complete formal reviews. New report combinations derived after those gates; parent integration is not another gate.",
+    "sole_postfreeze_main_revision": "CT opening and CT23 scope clarification +190 B/+3 LF; no formula change.",
+    "frozen_ancestor_or_peer_edited": false,
+    "source_display_truncations": "Affected claimed-complete ranges restored before use; unreturned peer tails not claimed read.",
+    "transport_failure": "Read-only exec-server disconnect recovered with safe read-only retry; no mutation or approval rejection.",
+    "no_self_hash_or_future_receipt_claim": true
+  },
+  "remaining_original_estimates": [
+    "Cauchy control of the centered original physical-scale primitive for one admissible fixed exponent, with its endpoint.",
+    "Positive original non-Gaussian root/response/Fisher excess or another valid witness.",
+    "Full-sequence selection of original normalized field laws/covariances over all real meshes.",
+    "Full OS/clustering, separated smooth kernels/standard S2 and finite-image Möbius covariance."
+  ],
+  "publication_policy": {
+    "scope": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/",
+    "explicit_paths_only": true,
+    "nonforce_compare_and_swap": true,
+    "preserve_concurrent_outside_paths_and_unpublished_work": true,
+    "immutable_full_utf8_readback_required": true,
+    "receipt_separate_from_frozen_research": true,
+    "forum_status": "No batch10 post asserted by this ledger. If an important post is made after actual publication, fresh README/comments and exact readback will be in the separate receipt."
+  }
+}
