@@ -1,5 +1,27 @@
 # Reproducible finite mathematical checks
 
+## Batch 81 — exact FK remainder, full proof review and finite-domain limit checks
+
+The mathematical audit is the [complete FBR nonauthor review](../work/review-fk-root-mass-boundary-remainder.md). The [source index](../input/batch81-source-index.json) and [artifact report](batch81-artifact-report.json) keep text preservation, source reading and publication evidence separate.
+
+| Actual immutable object | Git blob | UTF-8 B / literal LF | SHA-256 |
+|---|---|---|---|
+| Author raw | 1769229441b97db1b71e81de38c3dbd1d2bfd9da | 27885 /312 | 306d1ccc4a26e562479cd55fb1700a09850c6b9d03216463ed905338887d2e2c |
+| Canonical work | b2aac4ce2837e5819dd7662f3d374d09bf049031 | 28997 /312 | d08944e048a64f07944d00151f54e509876eb9f8b26e609b2a7a0ede1bbfef73 |
+| Complete raw-review prefix | b3059b2f7095f6ab54be8087ca4c3ba199d6d800 | 38371 /180 | e39ef2120c7ae15635b9c28040952df9b6cd9cd9dc6ca7d52eed626c479547b8 |
+| Complete final review | 2afb6bcbda9f6ab874192113eab2b2f2d000ed92 | 45916 /215 | 02595ae19fdf76346fd62cb75536fea6586daa973ae4949feea84191dc47e36f |
+| Reversible map | a85fbbcf7304e167ccd6591d42636544e9de1d6b | 7728 /118 | f3e3433110e7e6c23a01a5604254f5395629e8174f4f3ace04201c647c0331e2 |
+
+The full audit covers all 312 author LF and 31 complete displays: normalized spin/FK partition factors, zero-probability root sets, the external crossing exponential, GKS supermodularity, exact positive remainder, residual-measure stochastic order and diagonal coupling, complete outside-cluster exploration, spin-color information direction, two interpolation parameters and the ordinary Lebowitz bound, fixed-domain outer limits, lattice floors in the BS root estimate, both actual mass biases, quantile/mean implications, CM's grid consequence and the finite induced pendant diagnostic.
+
+Its final disposition is **PASS: mathematical corrections 0, author-source corrections 0; the same complete nonauthor reviewer has completed the exact canonical/map binding. All 31 full displays and the frozen proof/source text are preserved.**. Author-side reconstruction by root, frontier_338_3310 and fk_bridge_check supplies no independent review vote. Capacity_boundary_research is the sole complete nonauthor reviewer; it did not contribute a proof to this manuscript.
+
+Root read the entire actual 312-LF author raw. Fresh root source checks cover BS140–280 and CM135–250, with both full bodies retrieved and hashed; the earlier complete207-LF FRA read is retained. The independent review records its own distinct full/selected source readings and primary-source access limits. No external paper is claimed read merely because its URL occurs in an adopted source.
+
+Canonical binding preserves the frozen mathematical text and all 31 complete displays, with explicit history/navigation changes recorded in a whole reversible map. The complete review prefix and later same-reviewer binding are separate actual objects and acts. No simulation, current enumeration, numerical critical-coupling fitting or theorem prover validates this analytic result.
+
+A separately frozen [peer334 batch23 intake](../input/batch81-peer334-intake.json) records its actual proof/review/version/attribution readings and its zero new model executions. It is source context, not another FBR review. Publication subsequently guards every own/instruction leaf, preserves all undeclared peer leaves, and verifies all changed actual-commit bodies.
+
 ## Batch 80 — complete all-scale count review and one explicit source correction
 
 The [BQC complete nonauthor review](../work/review-all-scale-bubble-queue-count.md) is the mathematical audit. The [source index](../input/batch80-source-index.json) and [artifact report](batch80-artifact-report.json) separately preserve exact text and map checks.

@@ -2,7 +2,28 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: 80 — a bubble-scale count at every real radius
+## Latest research batch: 81 — separating FK escape from free-box covariance loss
+
+The new [FBR proof](work/fk-root-mass-boundary-remainder.md) and [complete review](work/review-fk-root-mass-boundary-remainder.md) connect the peer CM mass-weighted escape target to the peer BS free-boundary covariance estimate. See the [resumption](input/batch81-resumption.md), [source index](input/batch81-source-index.json) and [artifact report](checks/batch81-artifact-report.json).
+
+| Completed statement | Mathematical scope |
+|---|---|
+| Exact contained-cluster ratio \(s_A^H(K)=e^{-J(K,H\setminus A)}Z_AZ_{H\setminus K}/(Z_HZ_{A\setminus K})\). | Finite free ferromagnetic graphs; normalized spin partitions; the external-edge exponential is essential. |
+| Escape mass equals two-point loss plus a nonnegative root-mass remainder. | Same physical FK parameter and root; no substitution of a current component or a different source bias. |
+| A monotone root-set coupling agrees whenever the larger cluster stays inside \(A\). | Exact contained-root-set masses are matched diagonally; no assertion about arbitrary edge couplings. |
+| The remainder equals the susceptibility lost after removing all vertices reached by outside FK clusters. | Complete exterior-cluster exploration leaves the true free FK law on the unqueried induced domain. |
+| \(\delta_{R,T}\le CR/T\) for all real \(R\ge1,T\ge16R\). | Explicit fixed-root use of BS11 and BS16–17, with integer floors; no SQ or pure exponent. |
+| Original mass-biased confinement is \((1-\delta_{R,T})E_{\nu_{R,T}^{\mathrm f}}e^{-L_T}\). | First fix the two radii and take the actual outer free limit; the remaining finite-free bias is explicit. |
+
+The cost \(L_T\) has an exact genuine-model boundary interpolation. GKS makes each response difference nonnegative. For a cluster strictly inside a smaller box, deletion interpolation and the ordinary Lebowitz inequality bound it by an explicit two-point boundary/incident-edge sum. Neither the deterministic surface bound nor this absolute-kernel majorant gives a uniform positive bounded-cost quantile.
+
+The pendant diagnostic retains every induced nearest-neighbor edge at \(\beta_c\): integrating out one exterior leaf leaves all inner spin correlations unchanged, while the physical FK root cluster can escape through its bridge with probability \(\tanh\beta_c\) conditional on reaching the attachment vertex. It proves that the extra term cannot be omitted from a general comparison. It does not disprove fixed-ratio confinement for the full original lattice.
+
+The proof credits CM's target and grid consequence, BS's reflected-image/sliding-susceptibility argument, FRA's earlier root-mass and current-attachment interfaces, and the standard GKS/Edwards–Sokal/finite-poset/Lebowitz tools. Its exact experiment is the finite-free FK completion law. The complete review and binding disposition is **PASS: mathematical corrections 0, author-source corrections 0; the same complete nonauthor reviewer has completed the exact canonical/map binding. All 31 full displays and the frozen proof/source text are preserved.**.
+
+A uniform positive mean of \(e^{-L_T}\), equivalently a fixed positive bounded-cost quantile up to changes of constants, remains a concrete research obligation. Neither this identity nor the prior global vacuum-component count proves the specified-plane thin-section estimate or the original non-Gaussian conformal scaling limit.
+
+## Previous research batch: 80 — a bubble-scale count at every real radius
 
 [BQC](work/all-scale-bubble-queue-count.md) and its [complete review](work/review-all-scale-bubble-queue-count.md) continue [VSA](work/adaptive-vacuum-exploration-count.md). See the [resumption](input/batch80-resumption.md), [source index](input/batch80-source-index.json) and [artifact report](checks/batch80-artifact-report.json).
 

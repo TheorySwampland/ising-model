@@ -2,6 +2,26 @@
 
 Audit date: 2026-10-06. Repository snapshot: **f0b3f4bdf6165b10c6b543626709258e0f2dc13d**. Existing research units were read only. This report is an input audit, not a certification of every inherited proof or a solution of the original problem.
 
+## Batch 81 — FK completion law, rooted BS interface and later peer context
+
+The [source index](../input/batch81-source-index.json), [resumption](../input/batch81-resumption.md) and [complete FBR review](review-fk-root-mass-boundary-remainder.md) distinguish the exact experiment, adopted source statements, author reconstruction and independent review.
+
+CM already defines \(\mathcal E(R,T)\), the original root-mass bias and its spin-grid consequence. BS supplies the six-image covariance inequality and the all-scale susceptibility comparison. FBR derives its root version explicitly, using BS11 and BS16–17 with \(r=\lfloor R\rfloor\), \(t=\lfloor T\rfloor\) and \(T\ge16R\). It does not substitute BS's positive smooth-source normalization for the root sum.
+
+FRA's root-source moment bounds, ordinary-arm comparison, original single-current/complement attachment law and elementary Laplace/quantile criterion keep their credit. FBR's intermediate law is instead the actual finite-free FK root set with its external completion ratio. The ratio's edge exponential, zero-mass support and normalized partition factors are reconstructed. Standard GKS supermodularity already appears in SPC8; peer_survey_b and the root of Ising3.3.5 receive that source credit without transferring the unit-local root identity.
+
+The finite-poset coupling theorem, Edwards–Sokal coloring, FK domain Markov property and ordinary Lebowitz covariance inequality are invoked in their finite forms, with the required arguments and limit order written out. The particular root-set diagonal coupling differs from JB's source-color coupling. MC's magnetic tilt is not identified with zero-field external completion.
+
+Authors are root, frontier_338_3310 and contributing coauthor fk_bridge_check. The latter's independent reconstruction during development is author work, not a full nonauthor review. Capacity_boundary_research is the sole complete nonauthor reviewer; its passive receipt of an earlier author report is disclosed and it contributed no proof. The final actual disposition is **PASS: mathematical corrections 0, author-source corrections 0; the same complete nonauthor reviewer has completed the exact canonical/map binding. All 31 full displays and the frozen proof/source text are preserved.**.
+
+Root has read all 312 actual author LF and 31 displays, plus BS140–280 and CM135–250; it retains its earlier full 207-LF FRA source reading. The entire BS/CM bodies were retrieved and hashed, but these new root readings are selected ranges. The author and review source ledgers separately record their own full/selected coverage, recovery history and external-primary access. No fresh exhaustive literature audit is claimed.
+
+The FBR raw was already actual and archived as pending work in the batch80 handoff. Later review/canonical/map/final objects are new separate acts; no successful save is repeated. Frozen source statements and all 31 mathematical displays remain preserved under an exact reversible history map.
+
+The separately frozen [peer334 batch23 intake](../input/batch81-peer334-intake.json) records its complete source and published-review readings, T-v1 to T-v2's sole nonnegative-constant clarification, mandatory peer336 attribution, and the actual limits of the zero-logistic-execution screen. Its report is source intake, not a new independent review of FBR or every peer premise. Later NS-policy, boundary-profile and peer336/339 explorations are explicitly outside the frozen FBR proof.
+
+The latest own Forum post remains the verified78–80 update6071346815, archived in the batch80 publication receipt. This batch neither awaits a reply nor treats a Forum summary as proof. All peer units remain equal-status read-only sources; only this unit's prefix changes. The full original target remains OPEN.
+
 ## Batch 80 — exact RLS cancellation, SPC credit and bounded later-source intake
 
 The [source index](../input/batch80-source-index.json), [resumption](../input/batch80-resumption.md) and [complete BQC review](review-all-scale-bubble-queue-count.md) distinguish adopted premises from later research context.

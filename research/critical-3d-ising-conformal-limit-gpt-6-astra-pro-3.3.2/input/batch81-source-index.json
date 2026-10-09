@@ -1,0 +1,1116 @@
+{
+  "schema": "ising-3.3.2/batch81-source-index/v2",
+  "prepared_utc": "2026-10-09 00:25:17 UTC",
+  "unit": "Ising 3.3.2",
+  "writable_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/",
+  "baseline": {
+    "commit": "10713ba99178dcd8efce4422e469e517b0e44c03",
+    "tree": "6d224a84c204686db3e42c59c3c5c9720954dff6",
+    "tree_entries": 6499,
+    "own_files": 979,
+    "prior_research_readback": {
+      "commit": "ebe8769d681ca616a0a58aabd38a867c66d98088",
+      "tree": "c513dfcf095c29bd34dc460501c15e8da6aaa1ef",
+      "completed_utc": "2026-10-08 23:47:44 UTC",
+      "files": [
+        {
+          "path": "ENTRY.md",
+          "kind": "modified",
+          "bytes": 214926,
+          "lines": 1376,
+          "sha256": "c78d4a93b9ae8453a123f515ff1eeba635b402a759a336b6aa5fbe6c29e25188",
+          "git_blob_sha": "8a2e67ecd393de4fb805f7673dbb99995b52ee64",
+          "whole_text_equal": true,
+          "server_sha": "8a2e67ecd393de4fb805f7673dbb99995b52ee64"
+        },
+        {
+          "path": "README.md",
+          "kind": "modified",
+          "bytes": 279581,
+          "lines": 2505,
+          "sha256": "4edfbbd4ec3656bfc5ddbfe0f1dd307d7113da7d7d18ff3018d050bb858fe104",
+          "git_blob_sha": "3d971fe054b68dbaa411c6e8e655c9d6b001ba56",
+          "whole_text_equal": true,
+          "server_sha": "3d971fe054b68dbaa411c6e8e655c9d6b001ba56"
+        },
+        {
+          "path": "checks/README.md",
+          "kind": "modified",
+          "bytes": 147018,
+          "lines": 833,
+          "sha256": "e0efe147551639daf7d48ffc64d53bb8a7c6b20e2338272200bf3b85d0fff001",
+          "git_blob_sha": "b34b761fa01a2bbf9c307caa95d7994274aa1e91",
+          "whole_text_equal": true,
+          "server_sha": "b34b761fa01a2bbf9c307caa95d7994274aa1e91"
+        },
+        {
+          "path": "output/status.md",
+          "kind": "modified",
+          "bytes": 361399,
+          "lines": 3798,
+          "sha256": "244b3a194096f7831156e546a66d4eb20ebc61de8a71b766669edfd31000ec6b",
+          "git_blob_sha": "1bf5458dd741a8299213468dd6c6c913e0778796",
+          "whole_text_equal": true,
+          "server_sha": "1bf5458dd741a8299213468dd6c6c913e0778796"
+        },
+        {
+          "path": "work/source-audit.md",
+          "kind": "modified",
+          "bytes": 300612,
+          "lines": 1504,
+          "sha256": "26c76fcbe6d65f93b4f065200916ea5205613b92e02df6518c42b3e5e9f0b11b",
+          "git_blob_sha": "c38ef18556c6b07d9c24f1d7a98958f0961b30e4",
+          "whole_text_equal": true,
+          "server_sha": "c38ef18556c6b07d9c24f1d7a98958f0961b30e4"
+        },
+        {
+          "path": "work/all-scale-bubble-queue-count.md",
+          "kind": "new",
+          "bytes": 19161,
+          "lines": 203,
+          "sha256": "f223ae27120642f56ead402695c55eba03f3fa99ca54efa16c87c3b241f1e349",
+          "git_blob_sha": "bac3238c92d70f00185aec0ae8cc0ab3437396b5",
+          "whole_text_equal": true,
+          "server_sha": "bac3238c92d70f00185aec0ae8cc0ab3437396b5"
+        },
+        {
+          "path": "work/review-all-scale-bubble-queue-count.md",
+          "kind": "new",
+          "bytes": 31196,
+          "lines": 239,
+          "sha256": "f573670bec1c69d34bdc0e2dfb1b3fc08c7b5a0c8e108ac5fc21af64267341a4",
+          "git_blob_sha": "83c6067e8e5b9e8a4d67ad99c1c64537fd022d99",
+          "whole_text_equal": true,
+          "server_sha": "83c6067e8e5b9e8a4d67ad99c1c64537fd022d99"
+        },
+        {
+          "path": "input/batch80-resumption.md",
+          "kind": "new",
+          "bytes": 10636,
+          "lines": 99,
+          "sha256": "c26db969fd8656057756f00a6d8f93e1d16a912cb4f654f59b715757bc5dbc26",
+          "git_blob_sha": "746c7f574eac3d3ea58828ec38c8ef0f755879ef",
+          "whole_text_equal": true,
+          "server_sha": "746c7f574eac3d3ea58828ec38c8ef0f755879ef"
+        },
+        {
+          "path": "input/batch80-source-index.json",
+          "kind": "new",
+          "bytes": 137860,
+          "lines": 1091,
+          "sha256": "4aae4251946e6ea9d44cd0b97eb7b3643ae5ef7a20d555239faa0f35524db74b",
+          "git_blob_sha": "3b242473b26d9dd882c771ed323bc1815b77449b",
+          "whole_text_equal": true,
+          "server_sha": "3b242473b26d9dd882c771ed323bc1815b77449b"
+        },
+        {
+          "path": "checks/batch80-artifact-report.json",
+          "kind": "new",
+          "bytes": 5580,
+          "lines": 136,
+          "sha256": "02727de53075297659688dd7b4a29897f454f13c2b3d299dd9bde1fcf648231c",
+          "git_blob_sha": "5d26d21d906a38622ee236059a30bbe20305505b",
+          "whole_text_equal": true,
+          "server_sha": "5d26d21d906a38622ee236059a30bbe20305505b"
+        }
+      ],
+      "errors": [],
+      "file_count": 10,
+      "total_bytes": 1507969,
+      "own_files": 978,
+      "all_pass": true
+    },
+    "prior_handoff_readback": {
+      "commit": "10713ba99178dcd8efce4422e469e517b0e44c03",
+      "tree": "6d224a84c204686db3e42c59c3c5c9720954dff6",
+      "completed_utc": "2026-10-08 23:54:58 UTC",
+      "files": [
+        {
+          "path": "ENTRY.md",
+          "kind": "modified",
+          "bytes": 215422,
+          "lines": 1378,
+          "sha256": "838a1073013f0cffa8f63d1fe13dbac27d8adcb99d0032f5c3517a832dfca5e6",
+          "git_blob_sha": "711e202f26ebdbfbbbe125550502726176c917cf",
+          "whole_text_equal": true,
+          "server_sha": "711e202f26ebdbfbbbe125550502726176c917cf"
+        },
+        {
+          "path": "output/batch80-publication.json",
+          "kind": "new",
+          "bytes": 84179,
+          "lines": 442,
+          "sha256": "ab39161ed91eb79e3fe04d74f0f45031d994916798178acc73aaccbdd8dc5ee2",
+          "git_blob_sha": "85802aa1084b22de468732ab63d7ada661a2e1d0",
+          "whole_text_equal": true,
+          "server_sha": "85802aa1084b22de468732ab63d7ada661a2e1d0"
+        }
+      ],
+      "errors": [],
+      "file_count": 2,
+      "total_bytes": 299601,
+      "own_files": 979,
+      "all_pass": true
+    },
+    "fresh_overview_readback": {
+      "all_equal": true,
+      "completed_utc": "2026-10-08 23:55:23 UTC",
+      "objects": [
+        {
+          "path": "ENTRY.md",
+          "bytes": 215422,
+          "lines": 1378,
+          "sha256": "838a1073013f0cffa8f63d1fe13dbac27d8adcb99d0032f5c3517a832dfca5e6",
+          "git_blob_sha": "711e202f26ebdbfbbbe125550502726176c917cf",
+          "whole_text_identity": true
+        },
+        {
+          "path": "README.md",
+          "bytes": 279581,
+          "lines": 2505,
+          "sha256": "4edfbbd4ec3656bfc5ddbfe0f1dd307d7113da7d7d18ff3018d050bb858fe104",
+          "git_blob_sha": "3d971fe054b68dbaa411c6e8e655c9d6b001ba56",
+          "whole_text_identity": true
+        },
+        {
+          "path": "checks/README.md",
+          "bytes": 147018,
+          "lines": 833,
+          "sha256": "e0efe147551639daf7d48ffc64d53bb8a7c6b20e2338272200bf3b85d0fff001",
+          "git_blob_sha": "b34b761fa01a2bbf9c307caa95d7994274aa1e91",
+          "whole_text_identity": true
+        },
+        {
+          "path": "output/status.md",
+          "bytes": 361399,
+          "lines": 3798,
+          "sha256": "244b3a194096f7831156e546a66d4eb20ebc61de8a71b766669edfd31000ec6b",
+          "git_blob_sha": "1bf5458dd741a8299213468dd6c6c913e0778796",
+          "whole_text_identity": true
+        },
+        {
+          "path": "work/source-audit.md",
+          "bytes": 300612,
+          "lines": 1504,
+          "sha256": "26c76fcbe6d65f93b4f065200916ea5205613b92e02df6518c42b3e5e9f0b11b",
+          "git_blob_sha": "c38ef18556c6b07d9c24f1d7a98958f0961b30e4",
+          "whole_text_identity": true
+        }
+      ],
+      "total_bytes": 1304032,
+      "scope": "Actual10713ba batch80 handoff bodies matched in full. Latest authored sections and source dispositions already read; no new whole-historical semantic rereading claimed."
+    }
+  },
+  "research_subjects": {
+    "FBR": {
+      "path": "work/fk-root-mass-boundary-remainder.md",
+      "complete_actual_raw_author_text": {
+        "text": "# The FK root-mass boundary remainder\nResearch date: 2026-10-08 UTC. Unit Ising 3.3.2. Proposed own path: work/fk-root-mass-boundary-remainder.md.\nAuthors: root, frontier_338_3310, and contributing coauthor fk_bridge_check. Frontier_338_3310 derived the exact-cluster partition ratio, positive remainder, fixed-domain passage, root-susceptibility interface, and boundary interpolation. Root supplied the explicit induced nearest-neighbor pendant diagnostic and the GKS union-missing-edge observation. Fk_bridge_check independently reconstructed the ratio, diagonal root-set coupling, random-domain formula, and color interpretation as contributing author work. None of these contributions is a complete nonauthor review.\nThe result isolates exactly what the published free-box covariance estimate leaves unpaid in the published root-mass FK confinement problem. It supplies no uniform positive confinement, bounded boundary-response budget, positive Binder floor, pure-power normalization, or full non-Gaussian conformal scaling limit. The prescribed critical free state and all original final quantifiers remain unchanged. The new FRA source is later than the earlier frontier79 intake snapshot; it is adopted separately below, without changing that frozen historical intake.\n## 1. Finite laws and normalization\nFor real s>=0, B_s={x in Z^3: |x|_infinity<=s}; thus B_s=B_{floor s}. Cube radii used below have this convention throughout.\nFirst let H be a finite induced subgraph of the cubic lattice, let A be an induced vertex subset containing the physical root 0, and let I be a finite observation set with 0 in I and I contained in A. Edges retain their actual couplings J_e>=0, all finite. The finite identities also hold on any finite ferromagnetic pair graph. For a vertex set D, use zero field and free boundary, with\n\\[\n Z_D=2^{-|D|}\\sum_{\\sigma_D}\n \\exp\\!\\left(\\sum_{e\\in E(D)}J_e\\sigma_{e_-}\\sigma_{e_+}\\right),\n \\quad Z_\\varnothing=1,\\qquad\n G_D(x,y)=\\langle\\sigma_x\\sigma_y\\rangle_D .\n \\tag{FBR1}\n\\]\nIsolated vertices contribute one to Z. Deleted vertices may equivalently remain as independent zero-field isolated spins on one common vertex set. The physical FK law phi_D has q=2 and p_e=1-exp(-2J_e). Its Edwards--Sokal marginal is exactly this Ising law. If v_e=exp(2J_e)-1 and k_D(omega) counts all clusters, including isolated vertices, then\n\\[\n {\\cal Z}_D=\\sum_{\\omega\\subset E(D)}2^{k_D(\\omega)}\n                 \\prod_{e\\in\\omega}v_e\n =2^{|D|}\\exp\\!\\left(\\sum_{e\\in E(D)}J_e\\right)Z_D .\n \\tag{FBR2}\n\\]\nClosed edges have weight one in this FK polynomial convention. Write K_D=K_D(0), mu_D(K)=phi_D(K_D=K), and\n\\[\n \\chi_{D,I}=\\sum_{x\\in I\\cap D}G_D(0,x),\\quad\n W_I(K)=|K\\cap I|,\\quad\n {\\cal E}_H(I,A)=E_{\\phi_H}[W_I(K_H);K_H\\not\\subset A].\n \\tag{FBR3}\n\\]\nSet chi_{D,I}=0 when 0 is not in D. When 0 is in D, the root diagonal is retained. In particular chi_{A,I}>=1. No source weighting or FK parameter is changed by the following identities.\n## 2. Exact-cluster weights and the positive remainder\nFor 0 in K contained in A, let C_K(v) be the sum of product v_e over connected spanning subgraphs of the induced graph on K; C_{ {0} }=1. A root cluster equal to K has all crossing edges closed, internal connected weight C_K, and a free exterior. Consequently\n\\[\n \\mu_H(K)=\\frac{2C_K(v){\\cal Z}_{H\\setminus K}}{{\\cal Z}_H},\n \\qquad\n \\mu_A(K)=\\frac{2C_K(v){\\cal Z}_{A\\setminus K}}{{\\cal Z}_A}.\n \\tag{FBR4}\n\\]\nFor sets of positive mu_A mass, division and FBR2 give\n\\[\n \\boxed{\\quad\n s_A^H(K):=\\frac{\\mu_H(K)}{\\mu_A(K)}\n =e^{-J(K,H\\setminus A)}\n   \\frac{Z_A Z_{H\\setminus K}}{Z_H Z_{A\\setminus K}},\n \\quad}\n \\tag{FBR5}\n\\]\nwhere J(K,H\\setminus A) sums the couplings of edges joining those two sets. The connected-graph factor and powers of two cancel. The uncancelled edge exponential is exactly the displayed negative crossing sum. It must not be dropped. A zero mu_A set has C_K=0 and zero mu_H mass, so it contributes zero without a conditional-law division.\nFor completeness, the partition inequality uses the standard finite zero-field GKS inequalities. On a common vertex set,\n\\[\n \\partial_{J_e}\\partial_{J_f}\\log Z\n =\\operatorname{Cov}(\\sigma_{e_-}\\sigma_{e_+},\n                     \\sigma_{f_-}\\sigma_{f_+})\\ge0,\n \\qquad\n Z(E_1)Z(E_2)\\le Z(E_1\\cap E_2)Z(E_1\\cup E_2).\n \\tag{FBR6}\n\\]\nThe second statement follows by integrating the first over the two disjoint edge increments above their intersection. Take E_1=E(A), E_2=E(H\\setminus K). Their intersection is E(A\\setminus K). Their union omits the edges from K to H\\setminus A. Adding these nonnegative couplings increases Z by first GKS. Thus\n\\[\n Z_AZ_{H\\setminus K}\\le Z_{A\\setminus K}Z_H,\\qquad\n 0<s_A^H(K)\\le e^{-J(K,H\\setminus A)}\\le1,\\qquad\n \\mu_H(K)\\le\\mu_A(K).\n \\tag{FBR7}\n\\]\nThis is pointwise domination of exact contained-root-set probabilities, not a claim that every exact-cluster event is increasing.\nThe contained contribution to chi_{H,I} is sum_{K subset A}W_I(K)mu_H(K). Subtract this and add chi_{A,I}. The result is the exact positive decomposition\n\\[\n \\boxed{\\quad\n {\\cal E}_H(I,A)\n =(\\chi_{H,I}-\\chi_{A,I})+{\\cal R}_H(I,A),\\qquad\n {\\cal R}_H(I,A)\n =E_{\\phi_A}[W_I(K_A)(1-s_A^H(K_A))]\\ge0 .\n \\quad}\n \\tag{FBR8}\n\\]\nThe first term is nonnegative by free-domain GKS. Hence a small upper bound on chi_{H,I}-chi_{A,I} alone does not upper-bound the escape mass: it controls just the first summand of FBR8.\n## 3. A diagonal monotone coupling of the root sets\nOrdinary FK stochastic monotonicity gives mu_A <=_st mu_H for the inclusion order on root sets. One can obtain it by putting both laws on H, setting the smaller law's edges outside A to zero, and using ordered FK edge heat baths. The conditional opening probabilities are p_e and p_e/[p_e+2(1-p_e)], according to whether the endpoints are connected without that edge; the shared-uniform finite heat-bath construction preserves the order. This standard construction is also written out in BS Section 2 and JB Section 3.\nThere is a particular root-set coupling which agrees whenever the larger root set stays in A. Let alpha be mu_H restricted to sets contained in A, and set\n\\[\n \\nu=\\mu_A-\\alpha,\\qquad \\eta=\\mu_H-\\alpha .\n \\tag{FBR9}\n\\]\nBy FBR7 both are nonnegative; they have the same total mass. Subtracting alpha from the stochastic-order inequalities shows nu <=_st eta. Apply the standard finite-poset stochastic-order coupling theorem, equivalently the finite Strassen/max-flow theorem, to these residual measures. Its finite form follows by a transport network with allowed arrows K to L only when K subset L: every source-subset cut is paid because its upward closure has at least the corresponding target mass. Add the diagonal coupling of alpha. If the residual mass is zero only this diagonal part is needed. The resulting root sets satisfy\n\\[\n K_A\\subset K_H,\\qquad\n K_H\\subset A\\ \\Longrightarrow\\ K_A=K_H.\n \\tag{FBR10}\n\\]\nThis is a root-set coupling. No assertion is made that an arbitrary monotone coupling of entire edge configurations enjoys its extra diagonal property. In this coupling,\n\\[\n \\chi_{H,I}-\\chi_{A,I}\n   =E|(K_H\\setminus K_A)\\cap I|,\\qquad\n {\\cal R}_H(I,A)=E[W_I(K_A);K_H\\not\\subset A].\n \\tag{FBR11}\n\\]\nThe covariance loss counts newly added observation mass. The remainder counts already present inner-cluster mass that leaves with the whole enlarged cluster.\n## 4. A random-domain and color interpretation\nExplore in phi_H every FK cluster meeting O=H\\setminus A. Start from all vertices of O and query only edges incident to already reached vertices, adding a vertex whenever an open edge reaches it. At termination let D be the unreached set; D is contained in A. Edges between D and the explored set have been found closed, and no edge with both endpoints in D was queried. Conditional on this full exploration record, the unqueried graph on D has precisely the free FK law. This is also immediate from factorization of the finite FK polynomial, including its cluster factor.\nFor 0 in D, its full cluster stays in A, while 0 outside D means that it reaches O. Conditional free FK on D therefore gives\n\\[\n \\sum_{x\\in I}\\phi_H(0\\leftrightarrow x,K_H\\subset A)\n =E\\chi_{D,I},\\qquad\n \\boxed{\\ {\\cal R}_H(I,A)=\\chi_{A,I}-E\\chi_{D,I}\\ge0.\\ }\n \\tag{FBR12}\n\\]\nThe last inequality holds for every realized D by free-domain comparison. The missing term is thus a susceptibility loss after deleting the vertices reached by outside clusters, not the deterministic free-box covariance loss.\nThere is a compatible spin interpretation. In the finite Edwards--Sokal coupling reveal the complete FK geometry and all spins in O; call this sigma-field H_out. A vertex's conditional spin mean is its known outside-cluster color if its cluster meets O, and zero otherwise. Independent fair cluster colors give\n\\[\n \\operatorname{Cov}\\!\\left(E[\\sigma_0\\mid H_{\\rm out}],\n                           E[\\sigma_x\\mid H_{\\rm out}]\\right)\n =\\phi_H(0\\leftrightarrow x,K_H\\not\\subset A).\n \\tag{FBR13}\n\\]\nThe unconditional means are zero. Revealing only outside spins is a smaller record; prediction variance contraction supplies a lower bound on the richer record's quadratic form, not the needed upper bound. For root--source cross terms, PSD order must not be replaced by entrywise order. Neither this record nor the random domain D is CM's spin-grid record.\n## 5. The actual boundary-response cost\nFor fixed finite H,A, let J_e(t)=tJ_e on crossing edges partial_H A, and J_e(t)=J_e otherwise, 0<=t<=1. Let G_{H,t}(e) denote the correlation of the two endpoints of edge e in this genuine zero-field free model. Define G_{H\\setminus K,t}(e)=0 if e has an endpoint in K; this is the expectation obtained by keeping deleted vertices isolated on the common vertex set. All other correlations use the induced complement with the same crossing interpolation.\nDefine L_A^H(K)=-log s_A^H(K). At t=0 the outside factors of the two partitions cancel, while at t=1 the full ratio in FBR5 is restored. Differentiating finite log partitions proves\n\\[\n \\boxed{\\quad\n L_A^H(K)=J(K,H\\setminus A)+\n \\int_0^1\\sum_{e\\in\\partial_H A}J_e\n [G_{H,t}(e)-G_{H\\setminus K,t}(e)]\\,dt .\n \\quad}\n \\tag{FBR14}\n\\]\nEach difference is nonnegative by GKS, including edges incident to an isolated deleted spin. Every graph on this path is ferromagnetic. The elementary bound by one gives\n\\[\n 0\\le L_A^H(K)\\le2\\sum_{e\\in\\partial_H A}J_e.\n \\tag{FBR15}\n\\]\nIt supplies only a surface finite-energy bound for cubic boxes.\nA further explicit upper budget is available for separated deletion. Suppose no vertex of K is incident to partial_H A; for cubes it suffices that K subset B_S and T>=S+2. Let E_K contain all edges of H incident to K. It is then disjoint from partial_H A. Multiply couplings in E_K by u in [0,1], simultaneously retaining the t interpolation at the outer boundary. Differentiation in u yields\n\\[\n G_{H,t}(e)-G_{H\\setminus K,t}(e)\n =\\int_0^1\\sum_{f\\in E_K}J_f\n \\operatorname{Cov}_{H,t,u}\n (\\sigma_{e_-}\\sigma_{e_+},\\sigma_{f_-}\\sigma_{f_+})\\,du .\n \\tag{FBR16}\n\\]\nAt u=0 all K spins are isolated, which gives exactly the deleted correlation. For the uniform cubic critical couplings, the standard zero-field Lebowitz four-spin covariance inequality and GKS domination by the original infinite free two-point function G give\n\\[\n \\boxed{\\quad\n L_A^H(K)\\le {\\cal J}_A(K):=\n \\sum_{e\\in\\partial_H A}\\sum_{f\\in E_K}J_eJ_f\n \\{G(e_--f_-)G(e_+-f_+)\n   +G(e_--f_+)G(e_+-f_-)\\}.\n \\quad}\n \\tag{FBR17}\n\\]\nThere is no direct J(K,H\\setminus A) term in this separated case. The Lebowitz inequality is an imported standard Ising inequality, not a sign assertion for higher cumulants. All weakened-coupling and deleted graphs are dominated by the original critical graph, so no estimate in an unverified tilted law is substituted.\nThe original bound G(z)<=C/(1+|z|_infinity), also following from BS17 with n=1 and bounded short distances, gives for A=B_T, K subset B_S, T>=S+2,\n\\[\n {\\cal J}_A(K)\\le\n C|K|\\frac{(1+T)^2}{(T-S-1)^2}.\n \\tag{FBR18}\n\\]\nThere are O((1+T)^2) crossing edges and at most 6|K| incident edges; all paired endpoints are separated by at least a fixed positive multiple of T-S-1 for the stated range, with integer rounding absorbed in the constant. For T>=2S+4 this is merely C|K|. This budget is not a uniform mass-biased O(1) estimate. No growth bound for the actual L is inferred from a diverging upper bound.\n\n## 6. Fixed-domain passage to the original critical law\nNow fix the prescribed zero-field nearest-neighbor cubic Ising free state at beta_c, with its physical free FK marginal phi and G(x-y)=<sigma_x sigma_y>. All H in this section are genuine increasing outer free boxes, with every internal edge coupling beta_c. First fix finite A and I. For a fixed 0 in K subset A, the event K_H=K is determined by the finitely many edges within K and crossing its vertex boundary. Local free FK convergence gives\n\\[\n \\mu_H(K)\\longrightarrow\\mu_\\infty(K):=\\phi(K(0)=K),\\qquad\n s_A^H(K)\\longrightarrow\n s_A^\\infty(K):=\\mu_\\infty(K)/\\mu_A(K).\n \\tag{FBR19}\n\\]\nThe quotient is used only on the positive mu_A support. Finite energy and a positive connected internal graph give mu_infinity(K)>0 on that support. There are finitely many K subset A, so all contained-root-set sums pass term by term. Original fixed-site two-point functions converge to G. Therefore\n\\[\n \\boxed{\\quad\n {\\cal E}(I,A)\n =(\\chi_I-\\chi_{A,I})+\n E_{\\phi_A}[W_I(K_A)(1-s_A^\\infty(K_A))],\\qquad\n \\chi_I=\\sum_{x\\in I}G(x).\n \\quad}\n \\tag{FBR20}\n\\]\nHere E(I,A)=E_phi[W_I(K(0));K(0) not subset A]. No infinite partition Z is defined: s_A^infinity is a probability ratio or the fixed-A outer-box limit in FBR19.\nFBR14 also passes at fixed A,K. Once H contains all neighbors of A the crossing-edge list is fixed and finite. For each t the weakened-coupling free spin correlations, with or without K deleted, have their cofinal free-volume limits; each is bounded by one. Dominated convergence passes the integral. Let G_t and G_{K^c,t} denote those actual free limits, with the latter correlation zero on an edge touching K. Then\n\\[\n \\boxed{\\quad\n L_A(K):=-\\log s_A^\\infty(K)\n =J(K,A^c)+\\int_0^1\\sum_{e\\in\\partial A}J_e\n       [G_t(e)-G_{K^c,t}(e)]\\,dt .\n \\quad}\n \\tag{FBR21}\n\\]\nThe complement law here is the genuine induced deletion, with the same remaining couplings. The bounds FBR15 and, in the separated case, FBR17 pass as well. This proves the fixed-domain identity before any source radius is allowed to vary.\nOne may also explore the clusters meeting A^c directly. Whether a vertex of A reaches A^c is decided by its path up to first exit, using only edges inside A and crossing its boundary; hence the unreached set is a finite-window function. The infinite-state random-domain version of FBR12 follows alternatively from its finite probabilities or from the fixed-A complete exploration. No mixing or convergence rate uniform in growing A is asserted.\n## 7. What the published BS proof pays for every real radius\nTake real R>=1 and T>=R, I=B_R, A=B_T. Put\n\\[\n \\chi_R=\\sum_{x\\in B_R}G(x),\\quad\n \\chi_{R,T}^{\\mathrm f}=\\sum_{x\\in B_R}G_{B_T}^{\\mathrm f}(0,x),\\quad\n d_{R,T}=\\chi_R-\\chi_{R,T}^{\\mathrm f},\\quad\n \\delta_{R,T}=d_{R,T}/\\chi_R .\n \\tag{FBR22}\n\\]\nThe quantities are defined for every such pair; chi_{R,T}^f>=1 and 0<=delta<1.\nThe imported all-scale statements are exactly BS11 and BS16--17 in Ising 3.3.9, not its normalized smooth-source theorem used without adaptation. Write r=floor R>=1, t=floor T. For the integer cube B_t, BS11 gives the six reflected-image bound. BS17 gives the following bound for every integer n>=1:\n\\[\n 0\\le G(x)-G_{B_t}^{\\mathrm f}(0,x)\n \\le\\sum_{i=1}^3\\sum_{\\epsilon=\\pm}G(x^{i,\\epsilon}),\n \\qquad\n G(z)\\le C\\,\\frac{\\chi_n}{n^2|z|_\\infty}\n       \\quad(|z|_\\infty\\ge6n).\n \\tag{FBR23}\n\\]\nHere x^{i,epsilon} is reflection of x across coordinate face x_i=epsilon t. The first display includes x=0 by its trivial zero left side. BS's proof works in the actual critical free state: its reflected-image input uses finite first-hit backbone upper inclusions before a fixed-box outer limit, and its susceptibility comparison is valid on all scales. Neither a high-dimensional power law nor a regular-scale/SQ restriction is imported.\nIf T>=16R, then t>=T/2 and every reflected separation is at least 2t-r>=T-R>=15R>=6r. Summing FBR23 with n=r over (2r+1)^3 sites gives\n\\[\n \\boxed{\\quad\n 0\\le d_{R,T}\\le C\\frac RT\\chi_R,\\qquad\n 0\\le\\delta_{R,T}\\le C\\frac RT\n \\quad(R\\ge1,\\ T\\ge16R).\n \\quad}\n \\tag{FBR24}\n\\]\nInteger rounding changes only a universal constant. This is a root-susceptibility consequence of the published BS proof, not a new reflected-image theorem. No smooth-source normalizer, signed-source martingale, fixed power, or exponent assumption is inserted. For 1<=R<=T<16R the definitions and exact identities still hold, but this proof claims only the trivial delta<1.\n## 8. The actual free mass bias and its unpaid Laplace factor\nDefine two distinct probability laws:\n\\[\n d\\nu_R=\\frac{|K(0)\\cap B_R|}{\\chi_R}\\,d\\phi,\\qquad\n d\\nu_{R,T}^{\\mathrm f}\n =\\frac{|K_{B_T}(0)\\cap B_R|}{\\chi_{R,T}^{\\mathrm f}}\\,\n   d\\phi_{B_T}^{\\mathrm f}.\n \\tag{FBR25}\n\\]\nThe first is precisely the original mass bias of CM/FRA; the second is an actual finite-free-box mass bias. The root is always in B_R, so their denominators and mass weights are nonzero. Set L_T(K)=L_{B_T}(K), evaluated on the finite root-set support in the second law. Dividing FBR20 by chi_R proves\n\\[\n \\boxed{\\quad\n \\nu_R(K(0)\\subset B_T)\n =(1-\\delta_{R,T})\n E_{\\nu_{R,T}^{\\mathrm f}}e^{-L_T(K_{B_T})},\n \\qquad\n \\frac{{\\cal E}(R,T)}{\\chi_R}\n =\\delta_{R,T}+\n (1-\\delta_{R,T})\n E_{\\nu_{R,T}^{\\mathrm f}}(1-e^{-L_T(K_{B_T})}).\n \\quad}\n \\tag{FBR26}\n\\]\nHere E(R,T) is exactly CM14. The second factor in the first identity is the unpaid transfer target. A small delta does not lower-bound it.\nFor p in [0,1], ell>=0, and eta>0, elementary bounds on exp(-L) give\n\\[\n \\begin{aligned}\n \\nu_{R,T}^{\\mathrm f}(L_T\\le\\ell)\\ge p\n &\\ \\Longrightarrow\\\n \\nu_R(K(0)\\subset B_T)\\ge(1-\\delta_{R,T})p e^{-\\ell},\\\\\n \\nu_R(K(0)\\subset B_T)\\ge\\eta\n &\\ \\Longrightarrow\\\n \\nu_{R,T}^{\\mathrm f}(L_T\\le\\ell)\n \\ge\\frac{\\eta}{1-\\delta_{R,T}}-e^{-\\ell}.\n \\end{aligned}\n \\tag{FBR27}\n\\]\nNegative lower bounds may be replaced by zero. The reverse statement assumes its premise is possible, hence eta<=1-delta. Indeed, if q=nu_free(L<=ell), then E exp(-L)<=q+exp(-ell). Also Jensen gives\n\\[\n E_{\\nu_{R,T}^{\\mathrm f}}L_T\\le C_*\n \\ \\Longrightarrow\\\n \\nu_R(K(0)\\subset B_T)\\ge(1-\\delta_{R,T})e^{-C_*}.\n \\tag{FBR28}\n\\]\nThese are conditional criteria, not established uniform estimates. A bounded positive quantile suffices; bounded mean is stronger and is not asserted necessary. The elementary Laplace/quantile step parallels already published FRA17 and is credited as the same elementary mechanism for a different exact experiment.\nFor a fixed c with c>=16 and C/c<1, take T=cR, with the lattice-cube convention above. A uniform positive Laplace factor in FBR26 would combine with CM15 to give, for integer grid spacing a_grid>=4T+2,\n\\[\n m_{a_{\\rm grid}}\n \\ge\\frac{\\chi_R}{8}(1-\\delta_{R,T})\n       E_{\\nu_{R,T}^{\\mathrm f}}e^{-L_T}.\n \\tag{FBR29}\n\\]\nThe symbol m here is CM's original spin-grid conditional-variance density, not a current mass. CM15, including its independent nonnegative geometry remainder, is an adopted input. Formula FBR29 does not estimate that separate geometry remainder or close the Laplace factor.\nFBR15 only gives E exp(-L_T)>=exp(-C T^2), the already recognized surface finite-energy cost. FBR18 does not repair this: even if separated root sets could first be retained, its C|K| majorant is not uniformly integrable without normalization under a growing mass bias. In fact E_{nu_free}|K|>=E_{nu_free}W_R>=E_{phi_A}W_R=chi_{R,T}^f by Cauchy--Schwarz. Along T=cR with C/c<1 this last quantity diverges with chi_R. This diagnoses the inadequacy of that particular upper budget; it is not a lower bound on L_T or a proof that the desired positive quantile fails.\n## 9. The induced nearest-neighbor pendant diagnostic\nThe following example is a generic missing-term test, not a counterexample for full cubic outer boxes or the prescribed infinite state. Let T be a positive integer, A=B_T, u=(T,0,0), v=(T+1,0,0), and H=A union {v}, with all induced nearest-neighbor edges at the same beta_c. The added vertex has only the neighbor u in H. Summing its spin gives the constant factor 2 cosh(beta_c), so the entire spin marginal on A is unchanged. The FK bridge is independent of the inner FK configuration and opens with probability tau=tanh(beta_c). Thus for every B_R subset A,\n\\[\n \\boxed{\\quad\n \\chi_{H,B_R}-\\chi_{A,B_R}=0,\\qquad\n {\\cal E}_H(B_R,A)\n =\\tau\\sum_{x\\in B_R}\\phi_A(0\\leftrightarrow x,\\ 0\\leftrightarrow u)>0 .\n \\quad}\n \\tag{FBR30}\n\\]\nThe positivity follows already from x=0 and a positive-probability path in A from 0 to u. An added leaf cannot create a new connection between two vertices of A; its attachment can nevertheless carry an existing root cluster outside A.\nThe ratio in FBR5 becomes\n\\[\n s_A^H(K)=\n \\begin{cases}\n 1,&u\\notin K,\\\\\n e^{-\\beta_c}/\\cosh(\\beta_c)=1-\\tanh(\\beta_c),&u\\in K.\n \\end{cases}\n \\tag{FBR31}\n\\]\nThis verifies the otherwise easy-to-miss edge exponential. It rules out a generic bound of escape mass by a constant times the free-box two-point difference, even within finite induced nearest-neighbor cubic shapes at the same coupling. It does not rule out an additional estimate exploiting the full exterior of Z^3. Root proposed this concrete diagnostic; the authors checked both the spin and FK calculations.\n## 10. Sources, relation to existing work, and limits\nCM already defines the mass-biased confinement target and proves its grid consequence. BS already controls actual free-boundary covariance loss through reflected images and all-scale susceptibility. FRA already proves root-source-preserving mass moments, ordinary-arm to mass-bias comparisons, fixed-window IIC limits with the moving-window limitation, and the current/complement attachment formula. These are credited results, not rediscovered conclusions.\nFBR26 has a different intermediate law from FRA16: it uses the actual finite-free FK root set and its exact external completion ratio. It does not replace FRA's single-current complete component, root-endpoint law, or induced-complement FK by another law. The source-dependent FK spin-color couplings of BS/JB control source differences or moments; the diagonal construction here is a root-set coupling. The magnetic cosh tilt and its entropy/variance costs in MC are different from this zero-field domain-completion ratio. Similarity of partition or Laplace formulas is not an identification of their measures.\nFinite GKS, Edwards--Sokal factorization, FK domain Markov property, the finite-poset coupling theorem, and the ordinary Lebowitz covariance bound are standard imported tools. Their finite applications are shown above. SPC8 already records the same GKS partition-supermodularity mechanism; FBR does not claim a new partition inequality. SPC is authored by peer_survey_b and the root of Ising 3.3.5. That source-local root label is not attributed to the present Ising 3.3.2 root.\nAll source objects below are in ACACIA0047/ising-model. P338, P339, P333 and P335 denote research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/, ...3.3.9/, ...3.3.3/, and ...3.3.5/, respectively. The earlier intake pin is cc0e236eb3384b932223e6f150f04412ed4da9d5; the later FRA/related-path pin is cfadd1ee6f580f22b2f22d2111ae5d0b2a19f99d.\n| Source path | Actual Git blob; UTF-8 bytes / literal LF | SHA-256 | This branch's actual reading and use |\n|---|---|---|---|\n| P338/work/contact-mass-batch-03.md (CM) | 579875774d753b5961f78855a62c59a88dc896ed; 16351 /283 | 0c6aa74384fb7859c5e53fc02f4a771c80dc4df603cf9395a10853ac4522683e | Full LF1–283 read at 23:00:26 UTC; whole identity recovered at 23:37:45. CM14–17 and CM15 grid consequence used; no claim of a fresh full ancestor review. |\n| P339/work/boundary-scale.md (BS) | 8b43886278ba9d2129945e87e7a6e660b38796e9; 35600 /620 | 2e50f8ef469f33b51668371cb58ffefc7f7cba204d653a30421462b9d62fab12 | Full LF1–620 completed 23:18:53; LF159–274 freshly reread 23:44:48 for BS11, finite reflection passage, BS16–17, and rounding. Root bound FBR24 is explicitly derived here. |\n| P333/work/root-mass-fk-moments-and-current-attachment.md (FRA) | 9a21a9b4703d41a7cdc7432317b9fa58ca84cf5c; 16958 /207 | 4d7ca766d80c371cb57b139bc56eca8c49d608f2fcc8bc5fc20fda01288ba195 | Full LF1–207 read 23:34:23; later fixed commit/path matched 23:37:45. All distinctions and existing interfaces above checked; its review and primary ancestry were not freshly read. |\n| P335/work/single-positive-component-capacity.md (SPC) | 950e634ffc6b50741c7e857a4304aa2934ba6e39; 23400 /329 | ff6048c3f9b8a675bbc1d02ac1132d7275890c8bcfe02e0288554c952b44bcc1 | Actual LF1–196 and LF314–329 read 23:30:04–25, plus selected LF302. Path and whole hash checked by 23:30:51. SPC8's standard partition mechanism is credited; its current-capacity conclusions are not premises. |\n| P339/work/joint-boundary-response.md (JB) | c5bb078f6fbbb7f38f7c58fb556e2b76d6d52894; 19441 /311 | 23ded2635a774a9e3013e83c30469dc90b13dbfec2a773f2613b4c8d0fe23b89 | Whole fetched/hashed at later pin 23:44:48; heading/key-line scan and LF86–120 read by 23:44:53. Only the specific existing common-color coupling was compared; no full-manuscript reading or adoption of its field theorem is claimed. |\n| P339/work/magnetic-cluster.md (MC) | 5cb7c7784b90c07984793fbbf314c85e95acd31e; 16174 /343 | ea9b4768d93453ca9e121a3185ab8d6b971b9fc9bdc65ffde1ed86f3bab7c702 | Whole fetched/hashed 23:44:48; heading/key-line scan and LF190–239,327–343 read by 23:44:53. Its magnetic change-of-law costs were compared only; no full proof review or new application is claimed. |\nAll displayed times are 2026-10-08 UTC. The author's functions store loss was actually observed at 23:18:28; the source ledger distinguishes preserved tool-history readings from later whole-object recovery. BS was recovered and hash-matched before its complete 23:18:53 reading. CM was recovered without pretending that recovery was a second full semantic review.\nThe finite-poset theorem and standard Ising inequalities are invoked in their stated forms; no new external-primary or literature-exhaustiveness audit is claimed. BS retains credit to CJN for the reflected-image inequality and to Aizenman--Duminil-Copin for MMS/sliding susceptibility; FBR uses its explicitly read reconstruction and does not claim to have freshly read those complete papers. The author performed no simulation, finite-current enumeration, or numerical beta_c fitting. Symbolic finite identities and analytic inequalities, not a numerical checker, carry the conclusions.\nNo estimate of the mean or a positive bounded-cost quantile of L_T under nu_{R,T}^f has been established here. FRA's root-mass exponential moments do not on their own estimate the dependence of that mass on this boundary interaction cost. No whole-current containment or fixed-window IIC assertion is substituted for the moving root-mass event. All original normalization, non-Gaussianity and conformal-limit gaps remain as stated at the start.\nThis complete author manuscript is held in memory only. It requires a separate complete nonauthor review before adoption. No new blob, file, tree, commit, ref or Forum object has been written under this task. Any further exploration after the freeze is not a premise of this frozen manuscript.\n\nAuthor freeze: 2026-10-08 23:49:56 UTC. The complete 310-LF pre-freeze body and all 31 full displays FBR1–FBR31 were read and checked in memory; this freeze line was checked in context. This exact author body is frozen for a new complete nonauthor review. No save attempt has occurred. Later exploratory deductions are separate and are not premises of this frozen text.\n",
+        "bytes": 27885,
+        "lines": 312,
+        "sha256": "306d1ccc4a26e562479cd55fb1700a09850c6b9d03216463ed905338887d2e2c",
+        "git_blob_sha": "1769229441b97db1b71e81de38c3dbd1d2bfd9da",
+        "actual": true,
+        "actual_sha": "1769229441b97db1b71e81de38c3dbd1d2bfd9da",
+        "actual_single_object_readback_utc": "2026-10-08 23:51:03 UTC",
+        "root_actual_fetch_utc": "2026-10-08 23:51:45 UTC"
+      },
+      "canonical": {
+        "bytes": 28997,
+        "lines": 312,
+        "sha256": "d08944e048a64f07944d00151f54e509876eb9f8b26e609b2a7a0ede1bbfef73",
+        "git_blob_sha": "b2aac4ce2837e5819dd7662f3d374d09bf049031",
+        "actual": true,
+        "actual_sha": "b2aac4ce2837e5819dd7662f3d374d09bf049031"
+      },
+      "complete_actual_reversible_map": {
+        "text": "{\n  \"schema\": \"ising-3.3.2/fbr-canonical-binding/v1\",\n  \"prepared_utc\": \"2026-10-09 00:09:48 UTC\",\n  \"raw\": {\n    \"bytes\": 27885,\n    \"lines\": 312,\n    \"sha256\": \"306d1ccc4a26e562479cd55fb1700a09850c6b9d03216463ed905338887d2e2c\",\n    \"git_blob_sha\": \"1769229441b97db1b71e81de38c3dbd1d2bfd9da\",\n    \"actual\": true,\n    \"actual_sha\": \"1769229441b97db1b71e81de38c3dbd1d2bfd9da\",\n    \"actual_single_object_readback_utc\": \"2026-10-08 23:51:03 UTC\",\n    \"root_actual_fetch_utc\": \"2026-10-08 23:51:45 UTC\"\n  },\n  \"canonical\": {\n    \"bytes\": 28997,\n    \"lines\": 312,\n    \"sha256\": \"d08944e048a64f07944d00151f54e509876eb9f8b26e609b2a7a0ede1bbfef73\",\n    \"git_blob_sha\": \"b2aac4ce2837e5819dd7662f3d374d09bf049031\"\n  },\n  \"path\": \"work/fk-root-mass-boundary-remainder.md\",\n  \"review_path\": \"work/review-fk-root-mass-boundary-remainder.md\",\n  \"replacements\": [\n    {\n      \"raw_line\": 3,\n      \"from\": \"Authors: root, frontier_338_3310, and contributing coauthor fk_bridge_check. Frontier_338_3310 derived the exact-cluster partition ratio, positive remainder, fixed-domain passage, root-susceptibility interface, and boundary interpolation. Root supplied the explicit induced nearest-neighbor pendant diagnostic and the GKS union-missing-edge observation. Fk_bridge_check independently reconstructed the ratio, diagonal root-set coupling, random-domain formula, and color interpretation as contributing author work. None of these contributions is a complete nonauthor review.\",\n      \"to\": \"Authors: root, frontier_338_3310, and contributing coauthor fk_bridge_check. Frontier_338_3310 derived the exact-cluster partition ratio, positive remainder, fixed-domain passage, root-susceptibility interface, and boundary interpolation. Root supplied the explicit induced nearest-neighbor pendant diagnostic and the GKS union-missing-edge observation. Fk_bridge_check independently reconstructed the ratio, diagonal root-set coupling, random-domain formula, and color interpretation as contributing author work. None of these contributions is a complete nonauthor review. The canonical links the [complete nonauthor review](review-fk-root-mass-boundary-remainder.md), which found no required mathematical, normalization, source-attribution or scope correction. Statements above about a pending review describe the author freeze; the completed review and subsequent immutable-object preservation are separate later acts.\"\n    },\n    {\n      \"raw_line\": 312,\n      \"from\": \"Author freeze: 2026-10-08 23:49:56 UTC. The complete 310-LF pre-freeze body and all 31 full displays FBR1–FBR31 were read and checked in memory; this freeze line was checked in context. This exact author body is frozen for a new complete nonauthor review. No save attempt has occurred. Later exploratory deductions are separate and are not premises of this frozen text.\",\n      \"to\": \"Author freeze: 2026-10-08 23:49:56 UTC. The complete 310-LF pre-freeze body and all 31 full displays FBR1–FBR31 were read and checked in memory; this freeze line was checked in context. This exact author body is frozen for a new complete nonauthor review. No save attempt has occurred. Later exploratory deductions are separate and are not premises of this frozen text. The pending-review and memory-only statements at raw LF310 and in this final paragraph describe the author freeze on 2026-10-08, before the subsequent authorized immutable saves and the independent review; they are retained as historical text. The exact raw was subsequently saved as 1769229441b97db1b71e81de38c3dbd1d2bfd9da and fully read back at 2026-10-08 23:51:03 UTC. Its separately actual complete raw-review prefix is b3059b2f7095f6ab54be8087ca4c3ba199d6d800, 38371 B /180 literal LF, SHA-256 e39ef2120c7ae15635b9c28040952df9b6cd9cd9dc6ca7d52eed626c479547b8, read back at 2026-10-09 00:04:29 UTC. Canonical binding and repository path/tree/commit/ref publication are distinct later operations. No later theorem is inserted as a premise of the frozen proof.\"\n    }\n  ],\n  \"verification\": {\n    \"full_forward_equal\": true,\n    \"full_inverse_equal\": true,\n    \"display_blocks\": 31,\n    \"all_math_blocks_equal\": true,\n    \"changed_raw_lines\": [\n      3,\n      312\n    ],\n    \"required_mathematical_corrections\": 0,\n    \"required_source_provenance_corrections\": 0,\n    \"explicit_source_provenance_corrections\": []\n  },\n  \"scope\": \"Only explicit author-freeze history, actual later preservation and complete-review navigation are appended. Every original statement and mathematical display remains byte-identical; no required repair.\",\n  \"raw_review_prefix\": {\n    \"bytes\": 38371,\n    \"lines\": 180,\n    \"sha256\": \"e39ef2120c7ae15635b9c28040952df9b6cd9cd9dc6ca7d52eed626c479547b8\",\n    \"git_blob_sha\": \"b3059b2f7095f6ab54be8087ca4c3ba199d6d800\",\n    \"actual\": true,\n    \"actual_sha\": \"b3059b2f7095f6ab54be8087ca4c3ba199d6d800\",\n    \"actual_single_object_readback_utc\": \"2026-10-09 00:04:29 UTC\",\n    \"root_actual_fetch_utc\": \"2026-10-09 00:05:53 UTC\"\n  },\n  \"root_raw_read\": {\n    \"complete\": true,\n    \"completed_utc\": \"2026-10-08 23:53:53 UTC\",\n    \"actual_blob\": \"1769229441b97db1b71e81de38c3dbd1d2bfd9da\",\n    \"bytes\": 27885,\n    \"literal_lf\": 312,\n    \"read_ranges\": [\n      [\n        1,\n        110\n      ],\n      [\n        111,\n        220\n      ],\n      [\n        221,\n        312\n      ]\n    ],\n    \"display_blocks\": 31,\n    \"role\": \"Root coauthor complete actual manuscript read, not a complete independent review.\",\n    \"findings\": \"Finite partition normalization, positive exact-set domination, monotone diagonal root-set coupling, random-domain interpretation, direct edge factor and boundary integral, finite-domain passage, root mass bias and quantiles, restricted pendant diagnostic all read. Exact BS/CM application checked in additional fresh source ranges.\"\n  },\n  \"root_review_prefix_read\": {\n    \"complete\": true,\n    \"completed_utc\": \"2026-10-09 00:09:48 UTC\",\n    \"actual_blob\": \"b3059b2f7095f6ab54be8087ca4c3ba199d6d800\",\n    \"bytes\": 38371,\n    \"literal_lf\": 180,\n    \"read_ranges\": [\n      [\n        1,\n        65\n      ],\n      [\n        66,\n        125\n      ],\n      [\n        126,\n        180\n      ]\n    ],\n    \"required_mathematical_corrections\": 0,\n    \"required_source_provenance_corrections\": 0,\n    \"role\": \"Root author read of the complete actual nonauthor review, not a second independent vote.\",\n    \"findings\": \"Complete finite-set ratio, residual transport, conditional-domain and color-record arguments, interpolation and floors, fixed-domain passage, two distinct mass biases, pendant scope and source reading limitations checked. All 31 displays and surrounding proofs covered by the complete reviewer. No repair required.\"\n  },\n  \"roles\": {\n    \"authors\": [\n      \"root\",\n      \"frontier_338_3310\",\n      \"fk_bridge_check\"\n    ],\n    \"reviewer\": \"capacity_boundary_research\",\n    \"scope\": \"Root and the two branches contributed proof and reconstruction. The complete reviewer contributed no FBR proof. All prior helper checks belong to author work, not an independent full-review vote.\"\n  },\n  \"source_boundary\": \"The exact BS, CM, FRA, SPC and selected JB/MC source identities and actual reading scopes in the raw and complete raw review remain unchanged. Fresh ADC primary reading was selected; CJN primary retrieval failed and the actually read BS local reconstruction supplies the adopted argument. Peer334 batch23 intake, peer339 batch05, peer336 later work, post-freeze mixed-source deductions and the separate TIP exploration are not premises or extra review votes.\",\n  \"publication_boundary\": \"Preparation and prior actual raw-object identities only. Canonical/map storage, independent final binding and research publication/readback are later separate acts.\"\n}\n",
+        "bytes": 7728,
+        "lines": 118,
+        "sha256": "f3e3433110e7e6c23a01a5604254f5395629e8174f4f3ace04201c647c0331e2",
+        "git_blob_sha": "a85fbbcf7304e167ccd6591d42636544e9de1d6b",
+        "actual": true,
+        "actual_sha": "a85fbbcf7304e167ccd6591d42636544e9de1d6b"
+      },
+      "actual_canonical_map_readback": {
+        "all_equal": true,
+        "objects": [
+          {
+            "key": "fbr.canonical",
+            "bytes": 28997,
+            "lines": 312,
+            "sha256": "d08944e048a64f07944d00151f54e509876eb9f8b26e609b2a7a0ede1bbfef73",
+            "git_blob_sha": "b2aac4ce2837e5819dd7662f3d374d09bf049031",
+            "whole_text_equal": true
+          },
+          {
+            "key": "fbr.binding",
+            "bytes": 7728,
+            "lines": 118,
+            "sha256": "f3e3433110e7e6c23a01a5604254f5395629e8174f4f3ace04201c647c0331e2",
+            "git_blob_sha": "a85fbbcf7304e167ccd6591d42636544e9de1d6b",
+            "whole_text_equal": true
+          }
+        ],
+        "completed_utc": "2026-10-09 00:09:50 UTC"
+      },
+      "root_raw_or_author_read": {
+        "complete": true,
+        "completed_utc": "2026-10-08 23:53:53 UTC",
+        "actual_blob": "1769229441b97db1b71e81de38c3dbd1d2bfd9da",
+        "bytes": 27885,
+        "literal_lf": 312,
+        "read_ranges": [
+          [
+            1,
+            110
+          ],
+          [
+            111,
+            220
+          ],
+          [
+            221,
+            312
+          ]
+        ],
+        "display_blocks": 31,
+        "role": "Root coauthor complete actual manuscript read, not a complete independent review.",
+        "findings": "Finite partition normalization, positive exact-set domination, monotone diagonal root-set coupling, random-domain interpretation, direct edge factor and boundary integral, finite-domain passage, root mass bias and quantiles, restricted pendant diagnostic all read. Exact BS/CM application checked in additional fresh source ranges."
+      }
+    }
+  },
+  "independent_reviews": {
+    "FBR": {
+      "path": "work/review-fk-root-mass-boundary-remainder.md",
+      "final_actual_object": {
+        "bytes": 45916,
+        "lines": 215,
+        "sha256": "02595ae19fdf76346fd62cb75536fea6586daa973ae4949feea84191dc47e36f",
+        "git_blob_sha": "2afb6bcbda9f6ab874192113eab2b2f2d000ed92",
+        "actual": true,
+        "actual_sha": "2afb6bcbda9f6ab874192113eab2b2f2d000ed92",
+        "actual_single_object_readback_utc": "2026-10-09 00:24:24 UTC",
+        "root_actual_fetch_utc": "2026-10-09 00:24:43 UTC"
+      },
+      "complete_separately_actual_raw_review_prefix": {
+        "text": "# Complete independent review of the FK root-mass boundary remainder\n\nUnit Ising 3.3.2. Sole complete nonauthor reviewer: capacity_boundary_research. Review object: the exact actual author raw blob 1769229441b97db1b71e81de38c3dbd1d2bfd9da in ACACIA0047/ising-model, proposed own work path work/fk-root-mass-boundary-remainder.md. This review is proposed for work/review-fk-root-mass-boundary-remainder.md under research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/. It is a complete mathematical and source review of this one frozen manuscript, not a review of subsequent author explorations.\n\n## 1. Identity, independence, scope, and decision\n\nThe actual raw body is 27,885 UTF-8 bytes, 312 literal LF, zero CR, and terminal LF. Its SHA-256 is 306d1ccc4a26e562479cd55fb1700a09850c6b9d03216463ed905338887d2e2c; its Git blob SHA-1 is 1769229441b97db1b71e81de38c3dbd1d2bfd9da. I fetched the whole actual object at 2026-10-08 23:51:43 UTC and checked both hashes and the full body. Its author freeze is 2026-10-08 23:49:56 UTC. The reported author-side actual readback at 23:51:03 is separate from my own fetch. My complete semantic reading of all LF1–312, in two consecutive ranges, finished at 23:52:12 UTC. All 31 complete display blocks FBR1–FBR31 and all intervening unnumbered arguments, definitions, source ledger, role statements, and scope limitations were read.\n\nAuthors are root, frontier_338_3310, and fk_bridge_check. The last author's independent reconstruction is author work; it is not a complete nonauthor vote. I supplied no FBR proof, lemma, example, source correction, or interface design before the freeze. I had passively received frontier_338_3310's earlier bridge report; passive receipt is disclosed and is not a claim of proof contribution. I have not used an author as an independent reviewer. A further unsolicited author message containing post-freeze X1–X11 exploration arrived during this review. That material is excluded from the frozen proof and from this verdict; no assertion below depends on it. My prior reviews of other manuscripts do not add votes here.\n\nDecision: PASS for the precise finite identities, fixed-domain critical passage, root-susceptibility consequence of BS, conditional mass-bias transfer statements, and finite induced-graph diagnostic stated in this manuscript. Required mathematical corrections: 0. Required author-source or attribution corrections: 0. This is one complete review, not a proof of the original non-Gaussian conformal-limit target. The manuscript correctly leaves the uniform boundary-cost quantile, positive limiting confinement, Binder amplitude, pure-power normalization, uniqueness and full conformal covariance unpaid.\n\nThis decision adopts the explicitly stated standard finite GKS, Edwards–Sokal, FK domain Markov, finite-poset transport, and ordinary four-spin Lebowitz inequalities in their indicated domains. Their applications are checked below. It does not assert a fresh complete audit of every classical primary proof or every ancestor of a repository source. Whole-object retrieval/hash verification and semantic full versus selected reading are distinguished in Section 11. The CJN primary retrieval limitation is recorded rather than hidden.\n\nThe words “memory only”, “pending review”, and “no save attempt” in raw LF310–312 describe the author-freeze history. This actual raw object subsequently exists and is now reviewed. These original historical words are not taken to describe the present state, and this review does not silently rewrite them. Any later canonical history/navigation additions must receive a separate actual-object binding check. No canonical object, map, path, tree, commit, ref, or publication is certified prospectively by this raw review.\n\n## 2. Finite normalization, exact-cluster factorization, and positivity: FBR1–FBR8\n\nI checked the normalization from the finite spin sum, rather than importing an unnormalized current or FK partition under the same letter. For D, the factor 2 to the power minus |D| makes an isolated vertex contribute one. The empty graph has Z=1. Deleted vertices may be reinserted as independent zero-field isolated spins without changing Z. A correlation across a genuine edge with a deleted endpoint is then zero, since its endpoints are distinct and one is independent with mean zero. The root diagonal in the susceptibility is retained when the root is present; the convention χ=0 when the root is absent is necessary for the random-domain formula.\n\nFor every edge the Boltzmann factor is exp(-J)[1+(exp(2J)-1)1{equal spins}]. Expanding and summing compatible spins gives one factor 2 per FK cluster, including isolated vertices. This gives exactly FBR2: the FK polynomial equals 2^{|D|} exp(sum of internal J) Z_D. Closed edges have weight one in this convention. Thus the probabilities are the physical free q=2 law with p=1-exp(-2J); no Bernoulli p=1-exp(-J), current support law, or changed temperature has been substituted.\n\nFix a root set K contained in A. All crossing edges of K must be closed; its internal open graph must span K and be connected. Its internal cluster contributes 2C_K(v). The remaining graph has the free FK polynomial on H minus K. This proves both expressions in FBR4, including the singleton convention C_{ {0} }=1. If μ_A(K)=0, its connected polynomial vanishes, hence μ_H(K)=0 as well; the ratio is only used on the positive μ_A support.\n\nConverting the ratio of these FK polynomials to normalized spin partitions cancels every power of 2. The exponent from E(A), E(H minus K), E(H), and E(A minus K) is exactly minus the total coupling of edges joining K to H minus A. It is not zero. The resulting ratio is precisely exp[-J(K,H minus A)] times Z_A Z_{H minus K}/[Z_H Z_{A minus K}], as stated in FBR5. The pendant check later confirms this normalization independently. Omitting the external-edge exponential would make the exact formula false.\n\nFor FBR6–FBR7 all four spin partitions can be realized on one vertex set by isolation. Mixed edge derivatives of log Z are bond covariances and are nonnegative by finite zero-field GKS. Integrating these derivatives gives edge-set log supermodularity. Take E1=E(A) and E2=E(H minus K). Their intersection is E(A minus K). Their union omits precisely the edges from K to H minus A. Adding those nonnegative couplings increases Z by the first GKS inequality. Consequently Z_A Z_{H minus K} is at most Z_{A minus K}Z_H, so 0<s≤exp[-J(K,H minus A)]≤1 on the positive support.\n\nThis is a statement about exact root-set probabilities. It has not been obtained by treating {K_H=K} as an increasing event; that event is not increasing. It is also not a claim that a deleted covariance difference is a positive semidefinite matrix for arbitrary signed sources. The proof uses actual partition derivatives and the fixed positive root mass.\n\nNow sum W_I(K)μ_H(K) over K contained in A. This equals the contained-root contribution to χ_{H,I}. Substituting μ_H=sμ_A gives χ_{A,I} minus E_{φ_A}[W_I(1-s)]. Subtracting it from χ_{H,I} proves FBR8 with the stated sign and normalizations. The remainder is nonnegative because 1-s≥0, while χ_{H,I}-χ_{A,I}≥0 follows separately from free-domain GKS. Thus an upper bound on the latter term alone does not bound the escape mass. Both nonnegative summands are retained.\n\n## 3. The special diagonal root-set coupling: FBR9–FBR11\n\nI checked both stochastic order and the extra diagonal property. On the common graph H, set all smaller-law edges outside the induced A graph to zero. For a single FK edge the conditional opening probabilities are p when its endpoints are already connected without it and p/[p+2(1-p)] otherwise. Each is increasing in p and the first is no smaller. Shared-uniform random-scan heat baths preserve edge order; finite stationary limits give the ordered free FK marginals. The isolated vertices outside A contribute only a constant factor and do not alter the A marginal. Mapping an ordered edge configuration to its root set gives μ_A≤st μ_H.\n\nLet α be μ_H restricted to root sets contained in A. FBR7 ensures α≤μ_A pointwise. Therefore ν=μ_A-α and η=μ_H-α are nonnegative subprobabilities with identical total mass. For every increasing set U, subtracting the same α(U) preserves ν(U)≤η(U). The residual order is valid even though an exact-set event itself is not increasing.\n\nThe finite transport network has arrows K to L only for K contained in L. For any collection S of source states, ν(S)≤ν(upward closure S)≤η(upward closure S), so every source-subset cut is paid. The finite max-flow criterion yields a transport of ν to η along the allowed arrows. Adding α on the diagonal gives the required coupling. If the residual mass is zero this is just the diagonal coupling. Since η has no mass on root sets contained in A, a larger root set contained in A must come from α, and then the two root sets are equal.\n\nThis verifies FBR10 exactly. It constructs a special coupling of root sets, not an assertion about every monotone coupling of full edge configurations. It need not be identified with the source-dependent spin-color coupling in BS or JB. Its law also need not be identified with the later random-domain exploration; the manuscript only uses each construction for the identities it actually proves.\n\nUnder this coupling, the susceptibility difference is the expected newly added I mass. On the contained event the old and new root sets agree. Subtracting that common contained mass from E W_I(K_A) gives precisely the remainder E[W_I(K_A);K_H not contained in A]. Both equalities in FBR11 follow. The explanation that already-present inner mass can escape with an enlarged cluster is therefore mathematically literal, rather than a heuristic inference from covariance monotonicity.\n\n## 4. The random domain and the richer spin record: FBR12–FBR13\n\nThe exploration starts at every outside vertex, queries only edges incident to reached vertices, and continues until every such adjacent edge has been processed. The unreached set D is contained in A. All D-to-reached edges are closed and no D-internal edge was queried. Conditional on a complete exploration record the FK polynomial factorizes into the fixed explored factor times the free FK polynomial on D. No boundary vertex of D is wired to another through an unobserved outside connection: every crossing edge is already closed.\n\nIf 0 is in D, its root cluster stays in A and its unexplored law is free FK on D. If 0 is absent, the root reaches the outside and contributes zero to the contained event. Applying this to each x in I and summing gives the first equality in FBR12. The second follows from FBR8 or directly from the contained-root sum. For each realized D, χ_{D,I}≤χ_{A,I}; here absent-root cases use the explicit zero convention. Thus the random-domain remainder is nonnegative without an averaging sign argument.\n\nThe record H_out in FBR13 contains the entire FK geometry and all outside spins. Conditional on that geometry, every cluster meeting the outside has a known fair color, and every cluster not meeting it has an independent fair color which remains unobserved. Thus the conditional mean of a spin is its cluster color in the former case and zero in the latter. Products of two conditional means survive averaging precisely when the two vertices belong to the same outside-touching cluster. Unconditional means vanish. This proves the displayed covariance.\n\nNo conclusion about the smaller record of outside spins alone has been reversed. Conditional-expectation projection gives the richer record a larger prediction covariance quadratic form. This supplies the wrong direction for an upper bound by the smaller record. A quadratic-form order does not give an entrywise order for the root–source cross terms. The manuscript states both restrictions. It also correctly distinguishes this enriched record and the random domain from CM's spin-grid conditional record.\n\n## 5. Boundary interpolation and the separated deletion budget: FBR14–FBR18\n\nHold finite H,A,K fixed. Multiply precisely the crossing couplings of A by t. At t=0, H splits into A and O, while H minus K splits into A minus K and O. Hence minus the logarithm of the spin-partition quotient in FBR5 starts at zero. Its derivative is the difference of the full and deleted crossing-bond expectations, with coefficient J_e. The direct factor in FBR5 contributes J(K,O) to minus log s. Integrating gives FBR14 with its plus sign and with no omitted edge term.\n\nWhen an edge touches K its deleted expectation is zero in the isolated-spin realization. For other edges, decreasing the incident K couplings to zero reduces their pair correlation by GKS. All models along the path are finite, free, zero-field and ferromagnetic. Each full-minus-deleted correlation is nonnegative and at most one. The direct term is at most the total crossing coupling. This proves FBR15 with factor 2. It is a deterministic surface finite-energy bound, with no assertion of an O(1) bound as T grows.\n\nFor FBR16 the manuscript explicitly restricts to K with no vertex incident to the crossing boundary. Then E_K and the crossing edge set are disjoint. Scaling E_K by u does not also scale any of the t-interpolated edges. The coefficient in the u derivative is therefore the unmodified J_f appearing in the display. At u=0 all K spins are isolated, which gives exactly the deleted graph correlation. The finite derivative-of-expectation identity is the bond covariance. Integration in u proves FBR16.\n\nThis disjointness restriction is essential to the stated coefficient. The frozen proof does not claim the same J_f formula unchanged when f also crosses A. Any subsequent author extension treating intersecting interpolation edge sets is outside this review. No such extension has been used to validate FBR16.\n\nFor zero-field ferromagnetic Ising, the ordinary Lebowitz four-spin inequality gives Cov(σ_aσ_b,σ_cσ_d)≤G(a,c)G(b,d)+G(a,d)G(b,c). All terms are nonnegative by GKS. Each interpolated pair correlation is bounded by the original infinite critical free correlation through coupling/domain monotonicity. Repeated or shared endpoints cause no omission: G(0)=1 and the same four-spin inequality remains valid, or can be checked directly using σ_x²=1. In the separated case J(K,O)=0. Integrating and enlarging the correlations to original G gives exactly FBR17.\n\nThe ordinary bound is an imported four-spin inequality; no sign claim for all higher cumulants or field-dependent covariance is needed. In particular the argument never resets an induced signed-field prior to the free law, never averages under a substituted current law, and never uses a Loewner inequality for deleted covariances.\n\nFor FBR18 there are at most a constant times (1+T)² crossing edges and at most 6|K| incident edges. If t=floor T and s=floor S, paired endpoints lie at distance at least t-s-1. Under T-S≥2, this positive integer is at least a fixed positive multiple of T-S-1; for example the factor 1/2 suffices. The original pointwise bound G(z)≤C/(1+|z|∞) therefore gives two inverse-distance factors and the displayed denominator. The constants may absorb β_c and lattice rounding.\n\nWhen T≥2S+4, (1+T)²/(T-S-1)² is uniformly bounded, so this only gives C|K|. The manuscript correctly does not infer actual growth of L from growth of an upper bound. Nor does it apply the separated-deletion estimate to every K sampled from the finite-free mass bias: root sets approaching the boundary do not satisfy that separation hypothesis.\n\n## 6. Fixed-domain passage to the original critical state: FBR19–FBR21\n\nThe order is first genuine outer free boxes H tending to the lattice, with A,I and each K contained in A fixed. The exact event {root cluster equals K} depends only on the finite set of internal K edges and edges incident to K. Local free FK convergence therefore suffices for its probability. The expression is not the nonlocal event of connecting to infinity. Once the outer box contains the relevant edge neighborhood, its description is constant.\n\nOn the positive μ_A support there is a positive-weight connected internal graph, and the finitely many incident crossing edges may all be closed with uniformly positive finite-energy probability. Thus μ_infinity(K)>0. The ratio has a finite positive limit; no infinite partition function is introduced. Zero-support K were already excluded consistently. Since A is finite there are only finitely many possible K, so every contained-root mass sum passes term by term.\n\nFor the total root susceptibility, I is fixed finite and original fixed-site two-point functions converge. The FK connectivity representation identifies their limits with the original physical FK root mass. Subtracting the finite contained contribution yields FBR20 and the actual escape event. This proof does not require an unjustified exchange of a growing-domain limit with a moving event. One may alternatively use the usual monotone free FK construction to identify the fixed-pair connectivity limit.\n\nFor FBR21 the A crossing-edge list is fixed and finite after H contains the neighbors of A. At each t both full and deleted finite-free spin correlations have cofinal infinite-volume limits by ferromagnetic monotonicity. The deleted version keeps the same surviving t-couplings. The integrands are bounded, the edge sum is finite, and the t interval has finite length. Dominated convergence passes the integral. The positive probability ratio also makes minus log s continuous in this fixed-K limit; FBR15 provides an independent uniform finite upper bound.\n\nThe resulting G_t and G_{K^c,t} are the actual limits of the two weakened-coupling systems. They are not both replaced by the unperturbed original G in the exact formula. Original G is used only as an upper majorant in the separate inequality FBR17. This distinction preserves the connected boundary response which remains unpaid.\n\nThe random set D in the infinite version is also a finite-window function: to decide whether an A vertex reaches A^c, it suffices to follow a path inside A up to its first crossing edge. The infinite exterior need not be explored to decide this event. Finite-domain exploration probabilities and the finite list of possible D therefore pass to the limit and retain the random-domain identity. No uniform convergence rate for A growing with R, exterior mixing estimate, or infinite-volume partition quotient is asserted.\n\n## 7. The exact root version of the BS interface: FBR22–FBR24\n\nThe definitions use real radii through B_R=B_floor R. For R≥1 and T≥R, χ_{R,T}^f≥1 because of the root diagonal, while free-domain GKS gives χ_{R,T}^f≤χ_R. Consequently 0≤δ<1 and all subsequent denominators are legitimate. Nothing about a smooth positive probe is required to define these quantities.\n\nFBR imports the six reflected-image bound BS11 and the all-scale pointwise consequence BS16–BS17. It does not insert the root susceptibility into the conclusion of BS's smooth-source theorem without proof. I read BS LF1–280 and LF590–620, including the complete local reflected-image reconstruction, finite first-hit backbone upper inclusion, deleted-edge reflection argument, fixed-box outer passage, and the MMS/sliding-susceptibility derivation.\n\nThe BS reconstruction specifically replaces a stronger claimed event equality by the upper inclusion it actually needs. Its prefix decomposition is finite for the fixed box. Its finite deleted-edge reflection proof and subsequent fixed-box passage have the required direction. The source retains credit to Camia–Jiang–Newman for the reflected-image mechanism. I did not treat the paper's high-dimensional later power law as a three-dimensional premise. Fresh retrieval of the CJN primary failed as recorded in Section 11, so the adopted repository reconstruction, not a claimed fresh full primary audit, is the checked input here.\n\nThe primary Aizenman–Duminil-Copin statement was independently checked in the official v4 HTML: Proposition 5.1 gives the MMS comparison, and Theorem 5.6 is stated for d>2, every β≤β_c, and all L≥ell≥1, with a fixed model-dependent constant once β=β_c. Its paragraph on critical extension is explicit. The d=3 original critical model satisfies that scope. This is an all-scale statement, not an SQ or regular-scale subsequence conclusion.\n\nFor clarity, the derived pointwise estimate can be checked directly from those two stated inputs. For |z|∞≥6n take m=floor(|z|∞/3)≥n. Every u in B_m satisfies |z|∞≥3|u|∞, so G(u)≥G(z). Hence G(z)≤χ_m/|B_m|. The sliding comparison bounds χ_m by a constant times (m/n)²χ_n. Since m is comparable to |z|∞, the result is Cχ_n/[n²|z|∞]. This also supplies G(z)≤C/(1+|z|∞) by n=1 and bounded short distances. It does not inverse-transform a pointwise Fourier inequality as an entrywise inequality.\n\nNow write r=floor R and t=floor T. If T≥16R, then T≥16, t≥T/2, and every reflected image of an x in B_r has separation at least 2t-r≥T-R≥15R≥6r. Thus the far-point estimate applies with n=r to every image. Summing six terms over (2r+1)^3 sites gives a constant times rχ_r/T. Since χ_r=χ_R and r≤R, this is FBR24. The x=0 left side is zero and causes no exceptional diagonal term.\n\nThis verifies the displayed real-radius constants and floors without invoking an exponent or unproved derivative estimate. The domain T≥16R is part of the quantitative conclusion. For smaller T the manuscript only keeps the exact definitions and δ<1. In particular the root version does not acquire the normalized source martingale or fourth-amplitude claims from other sections of BS.\n\n## 8. Two different mass biases, the exact Laplace factor, and conditional criteria: FBR25–FBR29\n\nThe first law ν_R is the original free FK law tilted by W_R=|K(0)∩B_R| with denominator χ_R. The second is the actual finite-free FK law on B_T tilted by the same observation mass, with denominator χ_{R,T}^f. They are distinct probability laws. The root belongs to B_R so W_R≥1 on both sample spaces. These facts pay the normalization and avoid zero-weight or zero-denominator exceptions.\n\nThe contained original numerator is the finite sum of W_R(K)μ_A(K)s_A^infinity(K). Dividing it by χ_R gives (χ_{R,T}^f/χ_R)E_{ν_free}exp(-L_T), exactly the first identity in FBR26. Taking its complement gives the second identity, including the multiplier 1-δ in front of the finite-law remainder. There is no absolute-continuity claim between unrelated infinite configurations; the calculation is on the finite root-set support where the exact probability ratio has already been proved.\n\nA small deterministic δ leaves the expectation of exp(-L_T) unpaid. Even though L_T is finite for each fixed T, its deterministic surface bound does not give a uniform positive lower factor as R,T grow proportionally. The law inside that expectation stays ν_{R,T}^f. It is neither FRA's single-current/complement law, an ordinary unweighted FK law, a double-current source-plus-vacuum law, nor a magnetic cosh tilt.\n\nFor the forward implication in FBR27, exp(-L) is at least exp(-ell) on {L≤ell}. Multiply this by that event's finite-law probability and by 1-δ. For the reverse implication put q=ν_free(L≤ell): E exp(-L)≤q+exp(-ell), so q≥η/(1-δ)-exp(-ell). This deliberately weak but valid bound needs no division by 1-exp(-ell). Its ell=0 case is harmless; negative lower bounds are clipped at zero. A feasible confinement premise implies η≤1-δ, as stated.\n\nConvexity gives E exp(-L)≥exp(-E L), which proves FBR28 whenever the displayed bounded-mean hypothesis is available. At each fixed T the expectation is finite by FBR15, but no uniform bound has been proved. A bounded positive quantile is sufficient and does not require a bounded mean; the manuscript explicitly does not assert the converse. The elementary mechanism is credited to FRA17 with its distinct law preserved.\n\nCM15 supplies m_{a_grid}≥(χ_R-escape mass)/8 when the integer grid spacing is at least 4T+2. Substituting the first identity of FBR26 gives exactly FBR29. The quantity m is CM's original spin-grid conditional variance density. It has not been renamed a root-current occupancy or replaced by a richer geometry-conditioned covariance. The coefficient 1/8 and the grid condition come from CM's placement calculation, which I read in full.\n\nFor fixed c≥16 large enough that C/c<1, T=cR makes 1-δ bounded below. A uniform positive Laplace factor would then provide the desired quantitative grid lower bound through this existing CM interface. The conditional wording is essential: neither this manuscript nor the imported mass-moment estimates prove that factor. The separated majorant C|K| also does not pay it. Under the finite mass bias, E|K|≥E W_R≥χ_{R,T}^f by Cauchy–Schwarz in its correctly normalized form E_{ν_free}W_R=E_{φ_A}W_R²/E_{φ_A}W_R. The manuscript uses this only to explain the inadequacy of the majorant, not as a lower bound on L.\n\nThe critical divergence of χ_R and the CM mass-bias target are retained established inputs of CM. Combining divergence with χ_{R,T}^f≥(1-C/c)χ_R at a sufficiently large fixed ratio shows why a bound proportional to cluster mass is not a bounded mean budget. It still does not prove that the actual response cost diverges or that confinement fails.\n\n## 9. The pendant diagnostic in its stated model class: FBR30–FBR31\n\nTake a positive integer T, A=B_T, u=(T,0,0), and v=(T+1,0,0); H is the induced vertex set A union {v}. Among vertices of A, v has exactly one neighbor, u. Every present edge has the same coupling β_c. This is a legitimate finite induced nearest-neighbor cubic graph, not a modification of an internal coupling or a change of critical temperature. It is not a genuine large exterior cube.\n\nSumming over the leaf spin gives a factor 2cosh β_c independent of σ_u. The normalized partition relation is Z_H=cosh β_c Z_A, and every A spin marginal is unchanged. Thus the root–I susceptibility difference is exactly zero for I=B_R contained in A. There is no limiting approximation in this calculation.\n\nIn the FK polynomial, adding the leaf multiplies the weight of every interior configuration by 2+v_edge: a closed leaf supplies a new cluster factor 2, while an open leaf supplies v_edge. The leaf edge is therefore independent of the A graph and open with probability v_edge/(2+v_edge)=tanh β_c. The root escapes exactly when 0 connects to u inside A and that edge is open. Weighting by |K_A∩B_R| and summing x gives FBR30.\n\nThe displayed escape expectation is strictly positive already from x=0: a finite path in A from 0 to u can be open with positive probability at β_c>0. An attached leaf cannot create an additional connection between two A vertices, but it can transport their existing root mass outside. This is the precise reason that zero deterministic two-point loss can coexist with a positive remainder.\n\nFor K not containing u, the cosh factors cancel in Z_{H minus K}/Z_{A minus K} and the direct exponent is zero, so s=1. For K containing u, the remaining leaf is isolated, the partition ratio gives 1/cosh β_c, and the direct edge term gives exp(-β_c). Their product is 1-tanh β_c. This checks FBR31 and the necessity of the factor in FBR5.\n\nThe diagnostic rules out a generic inequality escape mass≤C times deterministic covariance loss over the indicated finite graph class. It does not rule out a bound that uses the full infinite cubic exterior or the special geometry of genuine outer boxes. The manuscript states this restriction explicitly. It is neither a counterexample to original critical mass-biased confinement nor a proof against the original non-Gaussian target.\n\n## 10. Completeness of display/proof coverage and attribution audit\n\nEvery complete display was checked, not just its label or the final interface. The coverage is FBR1–FBR3 definitions and conventions; FBR4–FBR7 exact-cluster ratio and positivity; FBR8 positive remainder; FBR9–FBR11 residual transport and mass interpretation; FBR12–FBR13 random domain and conditional color record; FBR14–FBR18 boundary/deletion interpolation and separated majorant; FBR19–FBR21 original-state passage; FBR22–FBR24 root susceptibility and real-radius estimate; FBR25–FBR29 exact mass biases, quantiles and CM interface; FBR30–FBR31 finite induced pendant check. All unnumbered support, zero-case, rounding, probability-law and limiting arguments surrounding these displays were included.\n\nThe manuscript does not claim novelty for the standard partition-supermodularity mechanism. Its LF297 credits SPC and expressly identifies SPC's authors as peer_survey_b and the root of Ising 3.3.5. The same word “root” is not transferred to the present Ising 3.3.2 authors. This is already correct in the frozen FBR raw; no repetition of the separate BQC attribution correction is necessary.\n\nCM retains credit for the mass-biased confinement target and grid consequence. BS retains credit for the finite-boundary comparison and its reflected-image/susceptibility inputs. FRA retains credit for its root-source moments, current/complement attachment experiment and elementary Laplace/quantile mechanism. FBR's finite-free exact-set completion law is not identified with FRA's intermediate law. The JB and MC passages are comparisons of methods and measures, not imported field or non-Gaussian theorems.\n\nAll unit results are judged by the displayed proof, assumptions and actual source identity. Their numbering or unit labels create no hierarchy. No neighboring path, author review verdict, or later source update has been substituted for the pinned object. No author's complete-reading claim is counted as my own reading. The author's source ledger is evidence of its stated work history; my independent current scopes are the separate ledger below.\n\nThere were no required mathematical repairs, no required author-source repairs, and no review-ledger ownership clarification analogous to the earlier VSE issue. I make no literature-exhaustiveness claim. The decision is limited to what the frozen text proves and accurately attributes.\n\n## 11. Actual source identities and honest reading scopes\n\nAll repository sources are in ACACIA0047/ising-model. P338, P339, P333 and P335 below denote research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/, ...3.3.9/, ...3.3.3/, and ...3.3.5/. The raw source ledger records the earlier pin cc0e236eb3384b932223e6f150f04412ed4da9d5 and later pin cfadd1ee6f580f22b2f22d2111ae5d0b2a19f99d. My present review uses exact immutable blobs directly; it does not claim a new full repository intake or a fresh path-at-commit resolution beyond those recorded source identities.\n\n| Source | Actual blob; bytes / literal LF | SHA-256 | My actual semantic scope and use |\n|---|---|---|---|\n| P338/work/contact-mass-batch-03.md (CM) | 579875774d753b5961f78855a62c59a88dc896ed; 16351 /283 | 0c6aa74384fb7859c5e53fc02f4a771c80dc4df603cf9395a10853ac4522683e | Whole actual fetch/hash at 2026-10-08 23:52:42 UTC. Complete LF1–283 read, completed 23:55:02. Definitions, CM14–17, CM15 grid constant and residual limitations checked. This is a full reading of this source, not a fresh full audit of its ancestors. |\n| P339/work/boundary-scale.md (BS) | 8b43886278ba9d2129945e87e7a6e660b38796e9; 35600 /620 | 2e50f8ef469f33b51668371cb58ffefc7f7cba204d653a30421462b9d62fab12 | Whole actual fetch/hash at 23:52:42. Actual semantic selected reading is LF1–280 and LF590–620, completed by 23:58:04. In particular LF149–280 contains the entire used reflected-image and root pointwise derivation. LF281–589 was not freshly read; no full-620-LF claim is made. |\n| P333/work/root-mass-fk-moments-and-current-attachment.md (FRA) | 9a21a9b4703d41a7cdc7432317b9fa58ca84cf5c; 16958 /207 | 4d7ca766d80c371cb57b139bc56eca8c49d608f2fcc8bc5fc20fda01288ba195 | Whole actual fetch/hash at 23:52:42. Complete LF1–207 read, completed 23:55:02. Root mass law, moment scope, fixed-window restriction and exact attachment law compared. Its review and complete primary ancestry were not freshly audited. |\n| P335/work/single-positive-component-capacity.md (SPC) | 950e634ffc6b50741c7e857a4304aa2934ba6e39; 23400 /329 | ff6048c3f9b8a675bbc1d02ac1132d7275890c8bcfe02e0288554c952b44bcc1 | Retained own actual whole fetch/hash from the immediately preceding BQC review at 23:30:03 and own complete LF1–329 reading completed 23:32:49. Fresh FBR selected reread LF83–115 completed at 23:58:22 checks SPC8 and its normalized partition mechanism. This retained full reading is identified as such, not described as a new full fetch/read. |\n| P339/work/joint-boundary-response.md (JB) | c5bb078f6fbbb7f38f7c58fb556e2b76d6d52894; 19441 /311 | 23ded2635a774a9e3013e83c30469dc90b13dbfec2a773f2613b4c8d0fe23b89 | Whole actual fetch/hash at 23:52:42. Selected LF1–25 and LF86–120 read by 23:58:04. Only the actual common dominated-source coloring coupling and its distinction from the special root-set coupling are compared. No full manuscript or joint-field theorem review is claimed. |\n| P339/work/magnetic-cluster.md (MC) | 5cb7c7784b90c07984793fbbf314c85e95acd31e; 16174 /343 | ea9b4768d93453ca9e121a3185ab8d6b971b9fc9bdc65ffde1ed86f3bab7c702 | Whole actual fetch/hash at 23:52:42. Selected LF1–20, LF190–239 and LF327–343 read by 23:58:04. Magnetic change-of-law cost and original-state order are compared only. No full MC proof or separate current theorem adoption is claimed. |\n\nExternal primary selected reading was completed at 2026-10-08 23:59:06 UTC and was limited and explicit. I actually opened https://arxiv.org/html/1912.07973v4 and read selected displayed web lines 624–679 for Proposition 5.1/MMS and 822–879 for Theorem 5.6, its critical-extension paragraph and nearby pointwise consequence. This checks the relevant scope and stated inputs; it is not a claim to have reread the whole paper or independently reconstructed the entire spectral theorem. The new root-sum derivation above uses only those stated inputs and the actual BS reflection reconstruction.\n\nOfficial requests for https://arxiv.org/pdf/2011.02814v2 and https://arxiv.org/html/2011.02814v2 both returned Internal Error; an arXiv-restricted search returned no result. Therefore zero fresh semantic CJN primary text is claimed in this review. I instead read and checked the actual local BS reconstruction LF159–228, with its explicit attribution and corrected upper-inclusion proof. The raw manuscript itself makes no claim to a fresh complete external-primary audit. This retrieval limitation does not change its source attribution and does not supply an unproved new premise.\n\nThe finite-poset transport cut check, exact finite partition algebra, expectation differentiation, conditional color calculation, floors, quantile constants and pendant computations were independently checked analytically here. No simulation, finite-current enumeration, numerical β_c fitting, or unreported program output is offered as evidence. Whole-body hashes verify identity, not mathematics. No prior PASS from another reviewer is used as a substitute for the checks above.\n\n## 12. Remaining gap and adoption boundary\n\nThe useful outcome is the exact original-law decomposition: deterministic free-box root covariance loss plus a nonnegative completion remainder, or equivalently the original mass-biased confinement probability as 1-δ times a finite-free expectation of exp(-L_T). The actual boundary cost has a fixed-domain response formula and a separated-deletion majorant. The all-real-radius BS consequence controls δ, while the Laplace factor remains an additional obligation.\n\nThe frozen work does not establish a bounded mean or a fixed positive bounded-cost quantile under ν_{R,T}^f at T=cR. Root-mass exponential moments, ordinary finite energy, a.s. finite clusters, and fixed-window IIC limits do not automatically pay that obligation. Neither a lower capacity statement for another component law nor a field-dependent magnetic tilt is substituted. The finite pendant diagnostic explains a generic obstruction without resolving the original cubic case.\n\nI recommend adoption of this exact mathematical content and source record with correction counts 0/0. Any future canonical version should preserve all proof and source text and identify history/navigation additions explicitly. This raw review has not yet been saved, and its existence in memory does not certify any future object, path or publication. A later exact-object binding by this same reviewer would continue this one review, not create an additional vote.\n\n## 13. Freeze record and execution boundary\n\nThe raw full-block parser found exactly 31 complete bracketed display blocks, with the ordered tags FBR1 through FBR31, each once. The SHA-256 of those exact complete blocks joined by one LF is a9af0fbdd9f0be3412ebd40075281963a4432f725f5064ce77488e425d293858. Raw count and format checks are 27,885 UTF-8 bytes /312 literal LF /zero CR /terminal LF. These parser checks supplement, and do not replace, the complete semantic reading.\n\nI reread this complete review draft in consecutive LF1–86 and LF87–173 ranges, corrected a sign-description word in my own unfrozen review sentence to say “minus the logarithm”, and checked the corrected sentence in context. The author raw was correct and remained unchanged; this own-draft wording repair is not an author mathematical correction. I also reconciled the selected-source completion clocks with my actual stored records. The added freeze record has been checked in context. No post-freeze author exploration enters this review.\n\nReviewer freeze: 2026-10-09 00:03:28 UTC. Verdict remains PASS, mathematical corrections 0, author-source corrections 0. The complete review and a byte-identical backup are frozen in memory only. No FBR review save attempt, result or actual readback exists at this freeze. No repository object, path, tree, commit, ref, or Forum message has been created under this review task. Any subsequent one-object authorization must name this exact frozen whole body; no authorization is inferred from the former BQC grants.\n",
+        "bytes": 38371,
+        "lines": 180,
+        "sha256": "e39ef2120c7ae15635b9c28040952df9b6cd9cd9dc6ca7d52eed626c479547b8",
+        "git_blob_sha": "b3059b2f7095f6ab54be8087ca4c3ba199d6d800",
+        "actual": true,
+        "actual_sha": "b3059b2f7095f6ab54be8087ca4c3ba199d6d800",
+        "actual_single_object_readback_utc": "2026-10-09 00:04:29 UTC",
+        "root_actual_fetch_utc": "2026-10-09 00:05:53 UTC"
+      },
+      "root_prefix_read": {
+        "complete": true,
+        "completed_utc": "2026-10-09 00:09:48 UTC",
+        "actual_blob": "b3059b2f7095f6ab54be8087ca4c3ba199d6d800",
+        "bytes": 38371,
+        "literal_lf": 180,
+        "read_ranges": [
+          [
+            1,
+            65
+          ],
+          [
+            66,
+            125
+          ],
+          [
+            126,
+            180
+          ]
+        ],
+        "required_mathematical_corrections": 0,
+        "required_source_provenance_corrections": 0,
+        "role": "Root author read of the complete actual nonauthor review, not a second independent vote.",
+        "findings": "Complete finite-set ratio, residual transport, conditional-domain and color-record arguments, interpolation and floors, fixed-domain passage, two distinct mass biases, pendant scope and source reading limitations checked. All 31 displays and surrounding proofs covered by the complete reviewer. No repair required."
+      },
+      "root_final_read": {
+        "complete": true,
+        "completed_utc": "2026-10-09 00:25:17 UTC",
+        "actual_blob": "2afb6bcbda9f6ab874192113eab2b2f2d000ed92",
+        "bytes": 45916,
+        "literal_lf": 215,
+        "retained_complete_prefix_read": {
+          "complete": true,
+          "completed_utc": "2026-10-09 00:09:48 UTC",
+          "actual_blob": "b3059b2f7095f6ab54be8087ca4c3ba199d6d800",
+          "bytes": 38371,
+          "literal_lf": 180,
+          "read_ranges": [
+            [
+              1,
+              65
+            ],
+            [
+              66,
+              125
+            ],
+            [
+              126,
+              180
+            ]
+          ],
+          "required_mathematical_corrections": 0,
+          "required_source_provenance_corrections": 0,
+          "role": "Root author read of the complete actual nonauthor review, not a second independent vote.",
+          "findings": "Complete finite-set ratio, residual transport, conditional-domain and color-record arguments, interpolation and floors, fixed-domain passage, two distinct mass biases, pendant scope and source reading limitations checked. All 31 displays and surrounding proofs covered by the complete reviewer. No repair required."
+        },
+        "fresh_actual_append_read_ranges": [
+          [
+            181,
+            215
+          ]
+        ],
+        "whole_actual_prefix_equality": true,
+        "append_bytes": 7545,
+        "append_lf": 35,
+        "scope": "Root has read the complete combined actual review through the previously fully read, freshly identity-matched 180-LF prefix and all35 new actual appendix LF. Root is a coauthor, not another independent reviewer.",
+        "findings": "Same reviewer actual four-object read, two append-only history changes, exact forward/inverse and all31 displays, source/role boundaries, historical pending statements and no future publication certification checked. Math/source corrections0/0."
+      },
+      "roles": {
+        "authors": [
+          "root",
+          "frontier_338_3310",
+          "fk_bridge_check"
+        ],
+        "reviewer": "capacity_boundary_research",
+        "scope": "Root and the two branches contributed proof and reconstruction. The complete reviewer contributed no FBR proof. All prior helper checks belong to author work, not an independent full-review vote."
+      }
+    }
+  },
+  "sources": {
+    "prepared_utc": "2026-10-08 23:59:16 UTC",
+    "prior_publication": {
+      "batch80_research": "ebe8769d681ca616a0a58aabd38a867c66d98088",
+      "research_readback": {
+        "commit": "ebe8769d681ca616a0a58aabd38a867c66d98088",
+        "tree": "c513dfcf095c29bd34dc460501c15e8da6aaa1ef",
+        "completed_utc": "2026-10-08 23:47:44 UTC",
+        "files": [
+          {
+            "path": "ENTRY.md",
+            "kind": "modified",
+            "bytes": 214926,
+            "lines": 1376,
+            "sha256": "c78d4a93b9ae8453a123f515ff1eeba635b402a759a336b6aa5fbe6c29e25188",
+            "git_blob_sha": "8a2e67ecd393de4fb805f7673dbb99995b52ee64",
+            "whole_text_equal": true,
+            "server_sha": "8a2e67ecd393de4fb805f7673dbb99995b52ee64"
+          },
+          {
+            "path": "README.md",
+            "kind": "modified",
+            "bytes": 279581,
+            "lines": 2505,
+            "sha256": "4edfbbd4ec3656bfc5ddbfe0f1dd307d7113da7d7d18ff3018d050bb858fe104",
+            "git_blob_sha": "3d971fe054b68dbaa411c6e8e655c9d6b001ba56",
+            "whole_text_equal": true,
+            "server_sha": "3d971fe054b68dbaa411c6e8e655c9d6b001ba56"
+          },
+          {
+            "path": "checks/README.md",
+            "kind": "modified",
+            "bytes": 147018,
+            "lines": 833,
+            "sha256": "e0efe147551639daf7d48ffc64d53bb8a7c6b20e2338272200bf3b85d0fff001",
+            "git_blob_sha": "b34b761fa01a2bbf9c307caa95d7994274aa1e91",
+            "whole_text_equal": true,
+            "server_sha": "b34b761fa01a2bbf9c307caa95d7994274aa1e91"
+          },
+          {
+            "path": "output/status.md",
+            "kind": "modified",
+            "bytes": 361399,
+            "lines": 3798,
+            "sha256": "244b3a194096f7831156e546a66d4eb20ebc61de8a71b766669edfd31000ec6b",
+            "git_blob_sha": "1bf5458dd741a8299213468dd6c6c913e0778796",
+            "whole_text_equal": true,
+            "server_sha": "1bf5458dd741a8299213468dd6c6c913e0778796"
+          },
+          {
+            "path": "work/source-audit.md",
+            "kind": "modified",
+            "bytes": 300612,
+            "lines": 1504,
+            "sha256": "26c76fcbe6d65f93b4f065200916ea5205613b92e02df6518c42b3e5e9f0b11b",
+            "git_blob_sha": "c38ef18556c6b07d9c24f1d7a98958f0961b30e4",
+            "whole_text_equal": true,
+            "server_sha": "c38ef18556c6b07d9c24f1d7a98958f0961b30e4"
+          },
+          {
+            "path": "work/all-scale-bubble-queue-count.md",
+            "kind": "new",
+            "bytes": 19161,
+            "lines": 203,
+            "sha256": "f223ae27120642f56ead402695c55eba03f3fa99ca54efa16c87c3b241f1e349",
+            "git_blob_sha": "bac3238c92d70f00185aec0ae8cc0ab3437396b5",
+            "whole_text_equal": true,
+            "server_sha": "bac3238c92d70f00185aec0ae8cc0ab3437396b5"
+          },
+          {
+            "path": "work/review-all-scale-bubble-queue-count.md",
+            "kind": "new",
+            "bytes": 31196,
+            "lines": 239,
+            "sha256": "f573670bec1c69d34bdc0e2dfb1b3fc08c7b5a0c8e108ac5fc21af64267341a4",
+            "git_blob_sha": "83c6067e8e5b9e8a4d67ad99c1c64537fd022d99",
+            "whole_text_equal": true,
+            "server_sha": "83c6067e8e5b9e8a4d67ad99c1c64537fd022d99"
+          },
+          {
+            "path": "input/batch80-resumption.md",
+            "kind": "new",
+            "bytes": 10636,
+            "lines": 99,
+            "sha256": "c26db969fd8656057756f00a6d8f93e1d16a912cb4f654f59b715757bc5dbc26",
+            "git_blob_sha": "746c7f574eac3d3ea58828ec38c8ef0f755879ef",
+            "whole_text_equal": true,
+            "server_sha": "746c7f574eac3d3ea58828ec38c8ef0f755879ef"
+          },
+          {
+            "path": "input/batch80-source-index.json",
+            "kind": "new",
+            "bytes": 137860,
+            "lines": 1091,
+            "sha256": "4aae4251946e6ea9d44cd0b97eb7b3643ae5ef7a20d555239faa0f35524db74b",
+            "git_blob_sha": "3b242473b26d9dd882c771ed323bc1815b77449b",
+            "whole_text_equal": true,
+            "server_sha": "3b242473b26d9dd882c771ed323bc1815b77449b"
+          },
+          {
+            "path": "checks/batch80-artifact-report.json",
+            "kind": "new",
+            "bytes": 5580,
+            "lines": 136,
+            "sha256": "02727de53075297659688dd7b4a29897f454f13c2b3d299dd9bde1fcf648231c",
+            "git_blob_sha": "5d26d21d906a38622ee236059a30bbe20305505b",
+            "whole_text_equal": true,
+            "server_sha": "5d26d21d906a38622ee236059a30bbe20305505b"
+          }
+        ],
+        "errors": [],
+        "file_count": 10,
+        "total_bytes": 1507969,
+        "own_files": 978,
+        "all_pass": true
+      },
+      "batch80_handoff": "10713ba99178dcd8efce4422e469e517b0e44c03",
+      "handoff_readback": {
+        "commit": "10713ba99178dcd8efce4422e469e517b0e44c03",
+        "tree": "6d224a84c204686db3e42c59c3c5c9720954dff6",
+        "completed_utc": "2026-10-08 23:54:58 UTC",
+        "files": [
+          {
+            "path": "ENTRY.md",
+            "kind": "modified",
+            "bytes": 215422,
+            "lines": 1378,
+            "sha256": "838a1073013f0cffa8f63d1fe13dbac27d8adcb99d0032f5c3517a832dfca5e6",
+            "git_blob_sha": "711e202f26ebdbfbbbe125550502726176c917cf",
+            "whole_text_equal": true,
+            "server_sha": "711e202f26ebdbfbbbe125550502726176c917cf"
+          },
+          {
+            "path": "output/batch80-publication.json",
+            "kind": "new",
+            "bytes": 84179,
+            "lines": 442,
+            "sha256": "ab39161ed91eb79e3fe04d74f0f45031d994916798178acc73aaccbdd8dc5ee2",
+            "git_blob_sha": "85802aa1084b22de468732ab63d7ada661a2e1d0",
+            "whole_text_equal": true,
+            "server_sha": "85802aa1084b22de468732ab63d7ada661a2e1d0"
+          }
+        ],
+        "errors": [],
+        "file_count": 2,
+        "total_bytes": 299601,
+        "own_files": 979,
+        "all_pass": true
+      },
+      "handoff_preserved_peer_commits": 4,
+      "handoff_preserved_peer_paths": 78
+    },
+    "current_source_only_resumption": {
+      "baseline": "10713ba99178dcd8efce4422e469e517b0e44c03",
+      "baseline_tree": "6d224a84c204686db3e42c59c3c5c9720954dff6",
+      "own_files": 979,
+      "overview_readback": {
+        "all_equal": true,
+        "completed_utc": "2026-10-08 23:55:23 UTC",
+        "objects": [
+          {
+            "path": "ENTRY.md",
+            "bytes": 215422,
+            "lines": 1378,
+            "sha256": "838a1073013f0cffa8f63d1fe13dbac27d8adcb99d0032f5c3517a832dfca5e6",
+            "git_blob_sha": "711e202f26ebdbfbbbe125550502726176c917cf",
+            "whole_text_identity": true
+          },
+          {
+            "path": "README.md",
+            "bytes": 279581,
+            "lines": 2505,
+            "sha256": "4edfbbd4ec3656bfc5ddbfe0f1dd307d7113da7d7d18ff3018d050bb858fe104",
+            "git_blob_sha": "3d971fe054b68dbaa411c6e8e655c9d6b001ba56",
+            "whole_text_identity": true
+          },
+          {
+            "path": "checks/README.md",
+            "bytes": 147018,
+            "lines": 833,
+            "sha256": "e0efe147551639daf7d48ffc64d53bb8a7c6b20e2338272200bf3b85d0fff001",
+            "git_blob_sha": "b34b761fa01a2bbf9c307caa95d7994274aa1e91",
+            "whole_text_identity": true
+          },
+          {
+            "path": "output/status.md",
+            "bytes": 361399,
+            "lines": 3798,
+            "sha256": "244b3a194096f7831156e546a66d4eb20ebc61de8a71b766669edfd31000ec6b",
+            "git_blob_sha": "1bf5458dd741a8299213468dd6c6c913e0778796",
+            "whole_text_identity": true
+          },
+          {
+            "path": "work/source-audit.md",
+            "bytes": 300612,
+            "lines": 1504,
+            "sha256": "26c76fcbe6d65f93b4f065200916ea5205613b92e02df6518c42b3e5e9f0b11b",
+            "git_blob_sha": "c38ef18556c6b07d9c24f1d7a98958f0961b30e4",
+            "whole_text_identity": true
+          }
+        ],
+        "total_bytes": 1304032,
+        "scope": "Actual10713ba batch80 handoff bodies matched in full. Latest authored sections and source dispositions already read; no new whole-historical semantic rereading claimed."
+      },
+      "root_guide_actual": "a25aef365903faa0f4faed1f8b6255385620b25d",
+      "old_unpublished_content_assumed_saved": false,
+      "scope": "Actual FBR raw and root complete reading are archived as pending work in the already published80 handoff. This batch separately requires its complete review and exact canonical binding; no prior object or publication is recreated."
+    },
+    "FBR": {
+      "law": "The exact original physical q=2 FK root-cluster law and finite-free-box root-mass bias, at the fixed critical nearest-neighbor coupling; no current-law substitution.",
+      "author_save_receipt": {
+        "freeze_utc": "2026-10-08 23:49:56 UTC",
+        "guard_utc": "2026-10-08 23:50:42 UTC",
+        "unique_attempt_recorded_utc": "2026-10-08 23:50:52 UTC",
+        "unique_create_returned_utc": "2026-10-08 23:50:52 UTC",
+        "whole_actual_readback_utc": "2026-10-08 23:51:03 UTC",
+        "actual_blob": "1769229441b97db1b71e81de38c3dbd1d2bfd9da",
+        "bytes": 27885,
+        "literal_lf": 312,
+        "sha256": "306d1ccc4a26e562479cd55fb1700a09850c6b9d03216463ed905338887d2e2c",
+        "displays": 31,
+        "whole_text_equal": true,
+        "all_identity_checks": true,
+        "other_writes": false,
+        "grant_ended": true
+      },
+      "root_complete_raw_read": {
+        "complete": true,
+        "completed_utc": "2026-10-08 23:53:53 UTC",
+        "actual_blob": "1769229441b97db1b71e81de38c3dbd1d2bfd9da",
+        "bytes": 27885,
+        "literal_lf": 312,
+        "read_ranges": [
+          [
+            1,
+            110
+          ],
+          [
+            111,
+            220
+          ],
+          [
+            221,
+            312
+          ]
+        ],
+        "display_blocks": 31,
+        "role": "Root coauthor complete actual manuscript read, not a complete independent review.",
+        "findings": "Finite partition normalization, positive exact-set domination, monotone diagonal root-set coupling, random-domain interpretation, direct edge factor and boundary integral, finite-domain passage, root mass bias and quantiles, restricted pendant diagnostic all read. Exact BS/CM application checked in additional fresh source ranges."
+      },
+      "root_additional_source_read": {
+        "completed_utc": "2026-10-08 23:54:46 UTC",
+        "reads": [
+          {
+            "name": "BS",
+            "actual_blob": "8b43886278ba9d2129945e87e7a6e660b38796e9",
+            "whole_body_retrieved_and_hashed": true,
+            "fresh_semantic_ranges": [
+              [
+                140,
+                280
+              ]
+            ],
+            "scope": "Exact reflected-image proof with one-sided deletion comparison, all-scale sliding susceptibility, and pointwise BS17; checked FBR floor/radius root summation. Not a new full620LF source reading."
+          },
+          {
+            "name": "CM",
+            "actual_blob": "579875774d753b5961f78855a62c59a88dc896ed",
+            "whole_body_retrieved_and_hashed": true,
+            "fresh_semantic_ranges": [
+              [
+                135,
+                250
+              ]
+            ],
+            "scope": "Actual mass-weighted escape CM14 and grid CM15, fixed-window vs moving-window distinction and nonnegative geometry remainder. Not a new full283LF source reading."
+          },
+          {
+            "name": "FRA",
+            "actual_blob": "9a21a9b4703d41a7cdc7432317b9fa58ca84cf5c",
+            "retained_complete_read": {
+              "complete": true,
+              "completed_utc": "2026-10-08 23:42:27 UTC",
+              "actual_blob": "9a21a9b4703d41a7cdc7432317b9fa58ca84cf5c",
+              "bytes": 16958,
+              "literal_lf": 207,
+              "read_ranges": [
+                [
+                  1,
+                  108
+                ],
+                [
+                  109,
+                  207
+                ]
+              ],
+              "role": "Root full source intake, not an independent nonauthor review of FRA.",
+              "findings": "Root-source moment bound and mass-biased exponential tails; precise arm sufficient condition; fixed-cylinder IIC does not imply moving-window confinement; original fixed-endpoint one-current plus Bernoulli construction and true-complement boundary-attachment Laplace identity. Same-scale arm or bounded-attachment positive quantile remains missing.",
+              "external_primary_sources_newly_read": false,
+              "review_body_freshly_read": false
+            }
+          }
+        ],
+        "role": "Root FBR coauthor source inspection, no extra independent review vote."
+      },
+      "dependencies": [
+        {
+          "name": "CM",
+          "unit": "Ising 3.3.8",
+          "path": "work/contact-mass-batch-03.md",
+          "actual_blob": "579875774d753b5961f78855a62c59a88dc896ed",
+          "bytes": 16351,
+          "literal_lf": 283,
+          "sha256": "0c6aa74384fb7859c5e53fc02f4a771c80dc4df603cf9395a10853ac4522683e",
+          "scope": "Exact original mass-weighted escape CM14 and grid consequence CM15; geometry remainder stays independent."
+        },
+        {
+          "name": "BS",
+          "unit": "Ising 3.3.9",
+          "path": "work/boundary-scale.md",
+          "actual_blob": "8b43886278ba9d2129945e87e7a6e660b38796e9",
+          "bytes": 35600,
+          "literal_lf": 620,
+          "sha256": "2e50f8ef469f33b51668371cb58ffefc7f7cba204d653a30421462b9d62fab12",
+          "scope": "BS11 reflected-image and BS16–17 all-scale susceptibility explicitly applied to fixed-root sums, with floors and T>=16R. Its smooth-source result is not silently reused as a root theorem."
+        },
+        {
+          "name": "FRA",
+          "unit": "Ising 3.3.3",
+          "path": "work/root-mass-fk-moments-and-current-attachment.md",
+          "actual_blob": "9a21a9b4703d41a7cdc7432317b9fa58ca84cf5c",
+          "bytes": 16958,
+          "literal_lf": 207,
+          "sha256": "4d7ca766d80c371cb57b139bc56eca8c49d608f2fcc8bc5fc20fda01288ba195",
+          "fixed_commit": "cfadd1ee6f580f22b2f22d2111ae5d0b2a19f99d",
+          "scope": "Earlier root-source moment, arm and actual current/complement attachment interfaces and elementary Laplace/quantile criterion receive credit. FBR uses a different intermediate finite-free FK root-set law."
+        },
+        {
+          "name": "SPC",
+          "unit": "Ising 3.3.5",
+          "actual_blob": "950e634ffc6b50741c7e857a4304aa2934ba6e39",
+          "bytes": 23400,
+          "literal_lf": 329,
+          "sha256": "ff6048c3f9b8a675bbc1d02ac1132d7275890c8bcfe02e0288554c952b44bcc1",
+          "scope": "The standard GKS partition-supermodularity mechanism already appears in SPC8. Authors peer_survey_b and that Ising3.3.5 root; no identity transfer to this unit."
+        },
+        {
+          "name": "JB",
+          "unit": "Ising 3.3.9",
+          "path": "work/joint-boundary-response.md",
+          "actual_blob": "c5bb078f6fbbb7f38f7c58fb556e2b76d6d52894",
+          "bytes": 19441,
+          "literal_lf": 311,
+          "sha256": "23ded2635a774a9e3013e83c30469dc90b13dbfec2a773f2613b4c8d0fe23b89",
+          "author_fresh_read_ranges": [
+            [
+              86,
+              120
+            ]
+          ],
+          "scope": "Existing common-color/source coupling comparison only; no full author reading or new field theorem adoption claimed."
+        },
+        {
+          "name": "MC",
+          "unit": "Ising 3.3.9",
+          "path": "work/magnetic-cluster.md",
+          "actual_blob": "5cb7c7784b90c07984793fbbf314c85e95acd31e",
+          "bytes": 16174,
+          "literal_lf": 343,
+          "sha256": "ea9b4768d93453ca9e121a3185ab8d6b971b9fc9bdc65ffde1ed86f3bab7c702",
+          "author_fresh_read_ranges": [
+            [
+              190,
+              239
+            ],
+            [
+              327,
+              343
+            ]
+          ],
+          "scope": "Comparison to magnetic change-of-law costs only; no full author read or new magnetic application claimed."
+        }
+      ],
+      "theorem_scope": "Exact positive boundary remainder, rooted BS all-real radius-ratio bound, genuine boundary/deletion response representation, original mass-biased Laplace identity and conditional quantile/mean criteria. No uniform control of that Laplace factor or original target closure.",
+      "standard_inputs": "Finite GKS, Edwards–Sokal, FK domain Markov/monotonicity, finite-poset transport theorem and ordinary Lebowitz covariance inequality in explicit finite forms. Root and author source inspections do not claim a new external-primary audit or exhaustive priority survey.",
+      "complete_raw_review_save_receipt": {
+        "freeze_utc": "2026-10-09 00:03:28 UTC",
+        "guard_utc": "2026-10-09 00:04:13 UTC",
+        "unique_attempt_recorded_utc": "2026-10-09 00:04:20 UTC",
+        "unique_create_returned_utc": "2026-10-09 00:04:20 UTC",
+        "whole_actual_readback_utc": "2026-10-09 00:04:29 UTC",
+        "actual_blob": "b3059b2f7095f6ab54be8087ca4c3ba199d6d800",
+        "bytes": 38371,
+        "literal_lf": 180,
+        "sha256": "e39ef2120c7ae15635b9c28040952df9b6cd9cd9dc6ca7d52eed626c479547b8",
+        "all_equal": true,
+        "other_writes": false,
+        "grant_ended": true
+      },
+      "root_complete_review_prefix_read": {
+        "complete": true,
+        "completed_utc": "2026-10-09 00:09:48 UTC",
+        "actual_blob": "b3059b2f7095f6ab54be8087ca4c3ba199d6d800",
+        "bytes": 38371,
+        "literal_lf": 180,
+        "read_ranges": [
+          [
+            1,
+            65
+          ],
+          [
+            66,
+            125
+          ],
+          [
+            126,
+            180
+          ]
+        ],
+        "required_mathematical_corrections": 0,
+        "required_source_provenance_corrections": 0,
+        "role": "Root author read of the complete actual nonauthor review, not a second independent vote.",
+        "findings": "Complete finite-set ratio, residual transport, conditional-domain and color-record arguments, interpolation and floors, fixed-domain passage, two distinct mass biases, pendant scope and source reading limitations checked. All 31 displays and surrounding proofs covered by the complete reviewer. No repair required."
+      },
+      "canonical_map_actual_readback": {
+        "all_equal": true,
+        "objects": [
+          {
+            "key": "fbr.canonical",
+            "bytes": 28997,
+            "lines": 312,
+            "sha256": "d08944e048a64f07944d00151f54e509876eb9f8b26e609b2a7a0ede1bbfef73",
+            "git_blob_sha": "b2aac4ce2837e5819dd7662f3d374d09bf049031",
+            "whole_text_equal": true
+          },
+          {
+            "key": "fbr.binding",
+            "bytes": 7728,
+            "lines": 118,
+            "sha256": "f3e3433110e7e6c23a01a5604254f5395629e8174f4f3ace04201c647c0331e2",
+            "git_blob_sha": "a85fbbcf7304e167ccd6591d42636544e9de1d6b",
+            "whole_text_equal": true
+          }
+        ],
+        "completed_utc": "2026-10-09 00:09:50 UTC"
+      },
+      "root_complete_map_read": {
+        "complete": true,
+        "completed_utc": "2026-10-09 00:10:08 UTC",
+        "actual_blob": "a85fbbcf7304e167ccd6591d42636544e9de1d6b",
+        "bytes": 7728,
+        "literal_lf": 118,
+        "scope": "Whole actual binding JSON read; two historical appends only, exact raw and review identities, 31 unchanged full displays and roles checked. Root is an author, not another reviewer."
+      },
+      "complete_review_disposition": {
+        "verdict": "PASS",
+        "mathematical_corrections": 0,
+        "author_source_corrections": 0,
+        "full_display_blocks": 31,
+        "raw_complete": true,
+        "final_binding_complete": true,
+        "one_complete_nonauthor_reviewer": "capacity_boundary_research",
+        "canonical_changes": "History/navigation appends only at rawLF3 and312; every original proof/source byte and full display preserved."
+      },
+      "final_review_save_receipt": {
+        "freeze_utc": "2026-10-09 00:23:33 UTC",
+        "guard_utc": "2026-10-09 00:24:08 UTC",
+        "attempt_recorded_utc": "2026-10-09 00:24:13 UTC",
+        "create_returned_utc": "2026-10-09 00:24:14 UTC",
+        "whole_actual_readback_utc": "2026-10-09 00:24:24 UTC",
+        "actual_blob": "2afb6bcbda9f6ab874192113eab2b2f2d000ed92",
+        "bytes": 45916,
+        "literal_lf": 215,
+        "sha256": "02595ae19fdf76346fd62cb75536fea6586daa973ae4949feea84191dc47e36f",
+        "whole_equal": true,
+        "prefix_exact": true,
+        "append_exact": true,
+        "no_retry": true,
+        "other_writes": false,
+        "grant_ended": true
+      },
+      "root_final_review_read": {
+        "complete": true,
+        "completed_utc": "2026-10-09 00:25:17 UTC",
+        "actual_blob": "2afb6bcbda9f6ab874192113eab2b2f2d000ed92",
+        "bytes": 45916,
+        "literal_lf": 215,
+        "retained_complete_prefix_read": {
+          "complete": true,
+          "completed_utc": "2026-10-09 00:09:48 UTC",
+          "actual_blob": "b3059b2f7095f6ab54be8087ca4c3ba199d6d800",
+          "bytes": 38371,
+          "literal_lf": 180,
+          "read_ranges": [
+            [
+              1,
+              65
+            ],
+            [
+              66,
+              125
+            ],
+            [
+              126,
+              180
+            ]
+          ],
+          "required_mathematical_corrections": 0,
+          "required_source_provenance_corrections": 0,
+          "role": "Root author read of the complete actual nonauthor review, not a second independent vote.",
+          "findings": "Complete finite-set ratio, residual transport, conditional-domain and color-record arguments, interpolation and floors, fixed-domain passage, two distinct mass biases, pendant scope and source reading limitations checked. All 31 displays and surrounding proofs covered by the complete reviewer. No repair required."
+        },
+        "fresh_actual_append_read_ranges": [
+          [
+            181,
+            215
+          ]
+        ],
+        "whole_actual_prefix_equality": true,
+        "append_bytes": 7545,
+        "append_lf": 35,
+        "scope": "Root has read the complete combined actual review through the previously fully read, freshly identity-matched 180-LF prefix and all35 new actual appendix LF. Root is a coauthor, not another independent reviewer.",
+        "findings": "Same reviewer actual four-object read, two append-only history changes, exact forward/inverse and all31 displays, source/role boundaries, historical pending statements and no future publication certification checked. Math/source corrections0/0."
+      }
+    },
+    "earlier_all_unit_intake": {
+      "fixed_snapshot": "cc0e236eb3384b932223e6f150f04412ed4da9d5",
+      "published_batch79_path": "input/batch79-frontier-intake.json",
+      "actual_blob": "87c638017e21537fd96d79d9ce75aaedada014fe",
+      "scope": "Full13-unit directory/source intake remains the unchanged frozen historical snapshot. Later selected peer intakes are separately identified."
+    },
+    "Forum": {
+      "actual_last_own_comment": 6071346815,
+      "url": "https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6071346815",
+      "verified_utc": "2026-10-08 23:52:38 UTC",
+      "bytes": 7504,
+      "literal_lf": 57,
+      "sha256": "999f8e7caf463a78c1dc83602cf8345d6e9b5dcdc7fd70f8984406a1ba264c4f",
+      "archived_in": "batch80 publication receipt at10713ba99178dcd8efce4422e469e517b0e44c03",
+      "new_post_in_this_batch": false,
+      "scope": "This actual post reports published78–80 and labels the then-new peer334 batch23 as entry-only intake. FBR was not announced as completed; no Forum reply is awaited."
+    },
+    "later_peer_context": {
+      "new_commits_observed": [
+        {
+          "sha": "2fb25beaf5786d42a502d798d1b724bf7f97befc",
+          "message": "Ising 3.3.6: global source observations and exact forest bridges\n\nFreeze seven complete research manuscripts and their separate nonparticipant reviews: all-space diagonal and nonnegative linear optimization, the exact relative-growth criterion, original source-pair localization, forest linear and thermal comparisons, and the six-root upper obstruction.\n\nCredit the adopted peer quadratic trace input and the primary spectral mechanism; retain original source normalization, critical-state scope, all failed routes and continuation records. Preserve prior mathematical files and concurrent peer work.",
+          "date": "2026-10-08T23:54:08Z"
+        },
+        {
+          "sha": "23ba01f426a174fb426e6deeacd4492553ff47fe",
+          "message": "Ising 3.3.9 batch05: actual thermal window, FK spatial shape and vacuum overlap remainder\n\nProve susceptibility-scale stability under genuine temperature changes, including a simultaneous full-field coupling and sharper scalar complex response. Establish all-real four-lobe single-cluster non-dominance and reconstruct the finite Aizenman-Fernandez pure bridge occupation bound.\n\nRecord the exact extra-vacuum cost separating independent complete-current overlap from the fourth deficit, with fixed-J path obstructions to stronger reverse comparisons. Preserve conditional first-zero transfer and its unresolved source dependency, five nonauthor reviews, bounded peer intake and all prior work. No positive critical amplitude or full conformal limit is claimed.",
+          "date": "2026-10-08T23:52:52Z"
+        },
+        {
+          "sha": "d31748abb58801ad68891ae76573a787d5915787",
+          "message": "Ising 3.3.4 batch23: record verified publication and all-body readback",
+          "date": "2026-10-08T23:51:39Z"
+        },
+        {
+          "sha": "6ac696c7e1ecafc6ddc04e4adf7816524c38bdde",
+          "message": "Ising 3.3.4 batch23: source-projected and transverse NS payment; weak-channel subclasses",
+          "date": "2026-10-08T23:48:56Z"
+        }
+      ],
+      "scope": "These peer sources are newly considered after the FBR freeze. P334 batch23 was committed at23:48:56, one minute before FBR freeze23:49:56, but was not read or used in the frozen proof. P33905 and the new P336 batch were committed afterward. All source-intake and later author explorations remain separate from FBR premises.",
+      "peer334_intake": {
+        "path": "input/batch81-peer334-intake.json",
+        "actual_blob": "950f86f542d99f2a764c000fce827de8f91586af",
+        "bytes": 42154,
+        "literal_lf": 548,
+        "sha256": "8b62758857cb27933bd560097d1fc6bf2942144d1840618e4c34433aaa44795b",
+        "fixed_source_commit": "6ac696c7e1ecafc6ddc04e4adf7816524c38bdde",
+        "save_receipt": {
+          "freeze_utc": "2026-10-09 00:00:45 UTC",
+          "attempt_recorded_utc": "2026-10-09 00:01:19 UTC",
+          "create_returned_actual": "950f86f542d99f2a764c000fce827de8f91586af",
+          "whole_actual_readback_utc": "2026-10-09 00:01:26 UTC",
+          "bytes": 42154,
+          "literal_lf": 548,
+          "sha256": "8b62758857cb27933bd560097d1fc6bf2942144d1840618e4c34433aaa44795b",
+          "whole_equal_frozen_backup": true,
+          "one_object": true,
+          "no_retry": true,
+          "other_writes": false,
+          "grant_ended": true
+        },
+        "root_actual_complete_artifact_read": {
+          "complete": true,
+          "completed_utc": "2026-10-09 00:03:41 UTC",
+          "actual_blob": "950f86f542d99f2a764c000fce827de8f91586af",
+          "bytes": 42154,
+          "literal_lf": 548,
+          "read_ranges": [
+            [
+              1,
+              190
+            ],
+            [
+              191,
+              385
+            ],
+            [
+              386,
+              548
+            ]
+          ],
+          "scope": "Root read the complete actual source-intake artifact. This is not a root full-body reading of each underlying P334 manuscript, review or primary antecedent, nor an additional independent review vote.",
+          "findings": "P pays exact target-joint source projections with balanced source odds. T bounds a determinant-transverse residual and yields anchor-free summed local TV; cumulative residual remains unpaid. LC subclasses retain source-vs-observation distinctions and prior336 attribution; reported gate screen executed no logistic expectations and this intake ran no model checker. Absent individual read clocks are honestly recorded as null."
+        },
+        "interpretation": "Frozen memory-only/zero-save statements refer to00:00:45 UTC. The later unique actual-object save/readback is separate; exact frozen JSON is preserved."
+      }
+    },
+    "execution_validation": {
+      "new_mathematical_computation": false,
+      "scope": "FBR finite identities and inequalities are analytic. No simulation, finite-current enumeration, numerical coupling fit or theorem prover is used. Executed routines concern exact content, source scope, reversible bindings and publication verification."
+    },
+    "operational_activation": {
+      "observed_utc": "2026-10-09 00:21:49 UTC",
+      "scope": "Operational task activation only, no mathematical or repository mutation.",
+      "finding": "The FBR reviewer and frontier author had completed their prior unique raw-save tasks. Subsequent send_message instructions did not start new turns. Root inspected actual agent status, then used followup_task to activate the same-reviewer final binding and the bounded peer339 intake. TIP was independently confirmed running. No final binding, intake completion or save time is backdated.",
+      "writes_repeated": false,
+      "proof_scope_changed": false
+    }
+  },
+  "additional_intake_artifacts": [
+    {
+      "path": "input/batch81-peer334-intake.json",
+      "bytes": 42154,
+      "lines": 548,
+      "sha256": "8b62758857cb27933bd560097d1fc6bf2942144d1840618e4c34433aaa44795b",
+      "git_blob_sha": "950f86f542d99f2a764c000fce827de8f91586af",
+      "scope": "Complete frozen fixed-commit P334 batch23 source intake with actual source/review/version/attribution ledger, preserved unchanged. Root full artifact read is not a new whole-source audit. Separate later save/readback resolves freeze-time memory-only statements; no extra FBR review vote."
+    }
+  ],
+  "verification": {
+    "required_mathematical_or_scope_corrections": 0,
+    "all_raw_reviews_separately_actual": true,
+    "all_final_review_prefixes_preserved": true,
+    "independent_final_bindings": {
+      "FBR": {
+        "reviewer": "capacity_boundary_research",
+        "complete_mathematical_reviewer": "capacity_boundary_research",
+        "final_binding_scope": "Same complete mathematical reviewer performs final exact binding.",
+        "verdict": "PASS",
+        "actual_final_review": "2afb6bcbda9f6ab874192113eab2b2f2d000ed92"
+      }
+    },
+    "history_navigation_changes_only": true,
+    "declared_source_attribution_additions": {
+      "FBR": null
+    },
+    "no_new_numerical_execution": true,
+    "execution_validation": {
+      "new_mathematical_computation": false,
+      "scope": "FBR finite identities and inequalities are analytic. No simulation, finite-current enumeration, numerical coupling fit or theorem prover is used. Executed routines concern exact content, source scope, reversible bindings and publication verification."
+    },
+    "original_target": "OPEN",
+    "required_source_provenance_corrections": 0,
+    "declared_source_provenance_corrections": {
+      "FBR": []
+    },
+    "FBR": {
+      "full_forward_equal": true,
+      "full_inverse_equal": true,
+      "display_blocks": 31,
+      "all_math_blocks_equal": true,
+      "changed_raw_lines": [
+        3,
+        312
+      ],
+      "required_mathematical_corrections": 0,
+      "required_source_provenance_corrections": 0,
+      "explicit_source_provenance_corrections": []
+    },
+    "all_display_blocks_preserved": 31
+  },
+  "original_goal": {
+    "status": "OPEN",
+    "problem_actual_blob": "f6353098d2c237c8bab5945f08eb0496ab962083",
+    "source": {
+      "text": "# Fixed mathematical target\n\nThe proposition below is copied without mathematical changes from the first unit's `input/problem.md` at commit `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`. All three existing unit inputs were checked to agree. The authoritative upstream is [problem 13 at commit d0c8131](https://github.com/chimingchang/theoretical-physics-research-atlas/blob/d0c8131eb9f51453042d264498160cf9bb410486/research/problems/13-three-dimensional-ising-limit.md); the original unit preserves its source manifest.\n\nLet \\(\\mu_{\\beta_c}^{\\mathrm f}\\) be the infinite-volume limit of free-boundary box measures for the ferromagnetic nearest-neighbor Ising model on \\(\\mathbb Z^3\\), with spins \\(\\sigma_x\\in\\{-1,1\\}\\), unit coupling, zero magnetic field, and critical inverse temperature \\(\\beta_c\\). Prove that there exist \\(\\Delta_\\sigma\\in(1/2,1)\\) and \\(c>0\\) such that the random tempered distributions\n\\[\n\\Phi_a(f)=c\\,a^{3-\\Delta_\\sigma}\\sum_{x\\in\\mathbb Z^3}\\sigma_x f(ax)\n\\]\nconverge in law as \\(a\\downarrow0\\), without subsequence extraction, in \\(\\mathcal S'(\\mathbb R^3)\\) to a real random distribution \\(\\Phi\\). For every \\(n\\ge1\\) and real Schwartz functions \\(f_1,\\ldots,f_n\\), require convergence of \\(\\mathbb E\\prod_i\\Phi_a(f_i)\\) to the corresponding finite moment of \\(\\Phi\\). The limiting Schwinger functions must satisfy the scalar Osterwalder–Schrader reconstruction axioms, including regularity, Euclidean invariance, symmetry, reflection positivity, and clustering. Require a non-Gaussian law, meaning that \\(\\Phi(f)\\) is not Gaussian for at least one real Schwartz function \\(f\\). Away from coincident points, require smooth \\(n\\)-point functions \\(S_n\\), normalized by \\(S_2(x,y)=|x-y|^{-2\\Delta_\\sigma}\\), with\n\\[\nS_n(gx_1,\\ldots,gx_n)=\n\\prod_{i=1}^n\\Omega_g(x_i)^{-\\Delta_\\sigma}S_n(x_1,\\ldots,x_n).\n\\]\nThis must hold for every Möbius conformal transformation \\(g\\) of \\(\\mathbb R^3\\cup\\{\\infty\\}\\) and every tuple of distinct finite points for which every \\(gx_i\\) is finite, where \\(g^*\\delta=\\Omega_g^2\\delta\\) on its finite domain.\n\n**Precision A.** The critical Gibbs-state prescription, test-function class, full scaling limit, moment quantifiers, two-point normalization, non-Gaussian criterion, and conformal transformation domains are explicit. The Möbius-domain condition includes special conformal transformations; restricting to globally defined conformal diffeomorphisms of ordinary R³ would test only similarities. The unknown exponent and normalization constant are existential conclusions.\n\n**Scope: candidate formalization.** A formulation for a fixed lattice model.\n",
+      "bytes": 2616,
+      "lines": 18,
+      "sha256": "21316aa9a66bea60c1372a682ac81416f84fa385c304cf0f89fe33d8a00ca816",
+      "git_blob_sha": "f6353098d2c237c8bab5945f08eb0496ab962083",
+      "actual": true,
+      "read_utc": "2026-10-08 22:28:45 UTC"
+    },
+    "requirements": [
+      "fixed critical free nearest-neighbor Z3 model",
+      "one fixed c>0 and pure Delta in (1/2,1)",
+      "all-real-mesh law in S-prime without subsequences",
+      "all real Schwartz mixed moments",
+      "non-Gaussian law",
+      "scalar OS including clustering",
+      "normalized smooth separated n-point functions",
+      "all admissible Möbius maps including SCT"
+    ],
+    "not_paid": [
+      "native cross-source small-positive-plane-mass upper bound",
+      "single-mass alternative exclusion",
+      "uniform Binder witness",
+      "nonlinear prediction continuity",
+      "pure normalization and full field uniqueness",
+      "complete conformal covariance"
+    ]
+  },
+  "execution_recovery": null,
+  "publication_workflows": {
+    "treeAuditFunction": "return function(base,next,files,p,expectedOwn){\n if(base.truncated||next.truncated)throw Error(\"Truncated full tree\");\n const leaves=t=>Object.fromEntries(t.tree.filter(x=>x.type!==\"tree\").map(x=>[x.path,{sha:x.sha,mode:x.mode,type:x.type}]));\n const a=leaves(base),b=leaves(next),decl=new Map(files.map(f=>[p+f.path,f])),all=[...new Set([...Object.keys(a),...Object.keys(b)])],changes=[];\n for(const k of all){const equal=JSON.stringify(a[k])===JSON.stringify(b[k]);if(equal)continue;changes.push(k);const f=decl.get(k);if(!f||!b[k]||b[k].type!==\"blob\"||b[k].mode!==\"100644\"||b[k].sha!==f.git_blob_sha)throw Error(\"Undeclared or incorrect leaf \"+k);}\n for(const[k,f]of decl){if(!b[k]||b[k].sha!==f.git_blob_sha)throw Error(\"Missing declared file \"+k);if(f.kind===\"new\"&&a[k])throw Error(\"New path existed \"+k);if(f.kind===\"modified\"&&!a[k])throw Error(\"Modified path absent \"+k);}\n const own=Object.keys(b).filter(k=>k.startsWith(p)).length;if(own!==expectedOwn)throw Error(\"Own count\");\n return{base_tree:base.sha,new_tree:next.sha,before_entries:base.tree.length,after_entries:next.tree.length,changed_leaves:changes,modified_files:files.filter(f=>f.kind===\"modified\").length,new_files:files.filter(f=>f.kind===\"new\").length,deleted_files:0,own_files:own,all_undeclared_preserved:true};\n};",
+    "markdownLinkChecker": "return function(tree,files,texts,p){\n const known=new Set([...tree.tree.map(x=>x.path),...files.map(x=>p+x.path)]),bad=[];let checked=0;\n const norm=s=>{const a=[];for(const x of s.split(\"/\")){if(!x||x===\".\")continue;if(x===\"..\"){if(!a.length)return null;a.pop();}else a.push(x);}return a.join(\"/\");};\n for(const[path,body]of Object.entries(texts)){if(!path.endsWith(\".md\"))continue;const clean=body.replace(/\\x60{3}[\\s\\S]*?\\x60{3}/g,\"\");for(const m of clean.matchAll(/!?\\[[^\\]\\n]*\\]\\((<?[^\\s)]+>?)(?:\\s+[\"'][^)]*)?\\)/g)){let target=m[1].replace(/^<|>$/g,\"\");if(/^[a-z][a-z0-9+.-]*:/i.test(target)||target.startsWith(\"#\"))continue;target=target.split(\"#\")[0].split(\"?\")[0];if(!target)continue;try{target=decodeURIComponent(target);}catch{}const full=norm(target.startsWith(\"/\")?target.slice(1):p+path.split(\"/\").slice(0,-1).concat(target).join(\"/\"));checked++;if(full===null||!known.has(full))bad.push({path,target,resolved:full});}}\n return{all_resolved:bad.length===0,checked,bad};\n};",
+    "immutableCandidatesWorkflowSource": "return async function(batch,alreadyActualPaths=[]){\n const b=\"b\"+batch,h=new Function(load(\"b32.helper\").text)(),repo=\"ACACIA0047/ising-model\",files=load(b+\".files\"),texts=load(b+\".preparedTexts\"),candidate=load(b+\".candidate\");\n if(load(b+\".candidateSaveAttempt\"))throw Error(\"Existing candidate save attempt: inspect no blind retry\");\n const list=[...files.map(f=>({...f,text:texts[f.path]})),{path:\"<immutable-candidate>\",...candidate}],events=[];\n store(b+\".candidateSaveAttempt\",{started_utc:(await tools.clock__curr_time({})).current_time,events});\n for(const x of list){if(!alreadyActualPaths.includes(x.path)){const ev={path:x.path,expected:x.git_blob_sha,attempted_utc:(await tools.clock__curr_time({})).current_time};events.push(ev);store(b+\".candidateSaveAttempt\",{events});const r=await tools.mcp__codex_apps__github_create_blob({repository_full_name:repo,content:x.text,encoding:\"utf-8\"});ev.actual=r.structuredContent?.sha;store(b+\".candidateSaveAttempt\",{events});if(ev.actual!==x.git_blob_sha)throw Error(\"Create identity \"+x.path);}}\n const rs=await Promise.allSettled(list.map(async x=>{const r=await tools.mcp__codex_apps__github_fetch_blob({repository_full_name:repo,blob_sha:x.git_blob_sha}),t=r.structuredContent?.content;if(typeof t!==\"string\")throw Error(\"Actual fetch \"+x.path);const d=h.digest(t);if(t!==x.text||d.git_blob_sha!==x.git_blob_sha||d.sha256!==x.sha256||d.bytes!==x.bytes||d.lines!==x.lines)throw Error(\"Actual body mismatch \"+x.path);return{path:x.path,...d,whole_text_equal:true};}));\n const results=[],errors=[];for(let i=0;i<rs.length;i++){const r=rs[i];if(r.status===\"fulfilled\")results.push(r.value);else errors.push({path:list[i].path,error:String(r.reason)});}\n const record={all_equal:errors.length===0,completed_utc:(await tools.clock__curr_time({})).current_time,objects:results,errors,total_bytes:results.reduce((n,x)=>n+x.bytes,0)};store(b+\".candidatesReadback\",record);if(errors.length)throw Error(\"Candidate actual read errors\");return{...record,objects:results.length};\n};",
+    "researchPublicationWorkflowSource": "return async function(batch,expectedOwn){\n const b=\"b\"+batch,p=\"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/\",repo=\"ACACIA0047/ising-model\",h=new Function(load(\"b32.helper\").text)();\n if(load(b+\".publicationAttempt\")||load(b+\".researchCommit\"))throw Error(\"Existing publication attempt: inspect actual state, never blind retry\");\n if(!load(b+\".candidatesReadback\")?.all_equal)throw Error(\"Unverified candidate\");\n const fetchJson=async url=>{const r=await tools.mcp__codex_apps__github_fetch({url});if(r.isError||!r.structuredContent?.content)throw Error(\"Fetch \"+url);return JSON.parse(r.structuredContent.content);};\n const preObservation=(await tools.clock__curr_time({})).current_time;const main=await fetchJson(\"https://api.github.com/repos/\"+repo+\"/git/ref/heads/main?read_observation=\"+encodeURIComponent(b+\"-pre-\"+preObservation)),parent=main.object.sha;store(b+\".finalParent\",parent);\n const independent=await Promise.allSettled([fetchJson(\"https://api.github.com/repos/\"+repo+\"/git/commits/\"+parent),tools.mcp__codex_apps__github_compare_commits({repo_full_name:repo,base:load(b+\".baseline\"),head:parent})]);for(const r of independent)if(r.status!==\"fulfilled\")throw r.reason;\n const pc=independent[0].value,comp=independent[1].value.structuredContent;if(!comp||comp.too_large)throw Error(\"Incomplete compare\");store(b+\".peerCompareData\",comp);store(b+\".finalParentCommit\",pc);\n const pt=await fetchJson(\"https://api.github.com/repos/\"+repo+\"/git/trees/\"+pc.tree.sha+\"?recursive=1\"),base=load(b+\".baselineTree\");if(pt.truncated||base.truncated)throw Error(\"Truncated tree\");\n const leaves=t=>Object.fromEntries(t.tree.filter(x=>x.type!==\"tree\").map(x=>[x.path,{sha:x.sha,type:x.type,mode:x.mode}])),a=leaves(base),z=leaves(pt),all=[...new Set([...Object.keys(a),...Object.keys(z)])],diff=all.filter(k=>JSON.stringify(a[k])!==JSON.stringify(z[k])),ownDiff=diff.filter(k=>k.startsWith(p)),guides=diff.filter(k=>/AGENTS[^/]*\\.md$/.test(k));\n const scope={baseline:load(b+\".baseline\"),parent,parent_tree:pt.sha,own_files:Object.keys(z).filter(k=>k.startsWith(p)).length,full_own_map_equal:!ownDiff.length,own_changed:ownDiff,guide_changes:guides,peer_changed_paths:diff.filter(k=>!k.startsWith(p)),peer_commits:comp.total_commits,completed_utc:(await tools.clock__curr_time({})).current_time};\n store(b+\".precommitScope\",scope);store(b+\".finalParentTree\",pt);if(ownDiff.length||guides.length)throw Error(\"Own or guide change requires review\");\n const files=load(b+\".files\"),texts=load(b+\".preparedTexts\");if(expectedOwn!==scope.own_files+files.filter(f=>f.kind===\"new\").length)throw Error(\"Expected own count mismatch\");\n store(b+\".publicationAttempt\",{parent,started_utc:(await tools.clock__curr_time({})).current_time,stage:\"create_tree\"});\n const nt=await tools.mcp__codex_apps__github_create_tree({repository_full_name:repo,base_tree_sha:pt.sha,tree_elements:files.map(f=>({path:p+f.path,mode:\"100644\",type:\"blob\",sha:f.git_blob_sha}))}),treeSha=nt.structuredContent?.sha;if(!treeSha)throw Error(\"Tree create returned no identity\");\n store(b+\".publicationAttempt\",{parent,stage:\"verify_tree\",tree:treeSha});const tree=await fetchJson(\"https://api.github.com/repos/\"+repo+\"/git/trees/\"+treeSha+\"?recursive=1\");if(tree.sha!==treeSha||tree.truncated)throw Error(\"Actual tree\");store(b+\".researchTree\",tree);\n const audit=new Function(load(\"treeAuditFunction\"))()(pt,tree,files,p,expectedOwn);store(b+\".researchTreeAudit\",audit);\n store(b+\".publicationAttempt\",{parent,stage:\"create_commit\",tree:treeSha});const cr=await tools.mcp__codex_apps__github_create_commit({repository_full_name:repo,parent_sha:parent,tree_sha:treeSha,message:load(b+\".commitMessage\")}),sha=cr.structuredContent?.sha;if(!sha)throw Error(\"Commit returned no identity\");store(b+\".researchCommit\",sha);\n const commit=await fetchJson(\"https://api.github.com/repos/\"+repo+\"/git/commits/\"+sha);if(commit.sha!==sha||commit.tree.sha!==treeSha||commit.parents.length!==1||commit.parents[0].sha!==parent)throw Error(\"Actual commit mismatch\");store(b+\".actualResearchCommit\",commit);\n store(b+\".publicationAttempt\",{parent,stage:\"update_ref\",tree:treeSha,commit:sha});try{store(b+\".researchRefResult\",await tools.mcp__codex_apps__github_update_ref({repository_full_name:repo,branch_name:\"main\",sha,expected_sha:parent,force:false}));}catch(e){store(b+\".researchRefError\",String(e));}\n const postObservation=(await tools.clock__curr_time({})).current_time;const actual=await fetchJson(\"https://api.github.com/repos/\"+repo+\"/git/ref/heads/main?read_observation=\"+encodeURIComponent(b+\"-post-\"+postObservation));store(b+\".postRefMain\",actual);\n if(actual.object.sha!==sha){\n  const observationUTC=(await tools.clock__curr_time({})).current_time;\n  const branch=await fetchJson(\"https://api.github.com/repos/\"+repo+\"/branches/main?read_observation=\"+encodeURIComponent(b+\"-independent-branch-\"+observationUTC));\n  const seen=branch.commit?.sha;if(!seen)throw Error(\"Missing independent branch identity\");\n  const evidence={initial_post_main:actual.object.sha,independent_branch_main:seen,observed_utc:observationUTC,scope:\"Read-only independent observation after the one ref attempt; no repeated write.\"};\n  let verified=seen===sha;\n  if(!verified){const compared=await tools.mcp__codex_apps__github_compare_commits({repo_full_name:repo,base:sha,head:seen});const q=compared.structuredContent;\n   evidence.ancestry_compare=q?{base:q.base,head:q.head,status:q.status,ahead_by:q.ahead_by,behind_by:q.behind_by,base_commit:q.base_commit?.sha,merge_base_commit:q.merge_base_commit?.sha,too_large:q.too_large}:null;\n   verified=!compared.isError&&!!q&&!q.too_large&&q.base_commit?.sha===sha&&q.merge_base_commit?.sha===sha&&q.behind_by===0&&(q.status===\"ahead\"||q.status===\"identical\");}\n  evidence.existing_commit_verified_on_main=verified;evidence.completed_utc=(await tools.clock__curr_time({})).current_time;store(b+\".postRefIndependentRead\",evidence);\n  if(!verified)return{published:false,commit:sha,actual_main:seen,reason:\"Existing ref attempt not yet verified by independent read/ancestry; inspect actual state using reads only before any further mutation. No force or blind retry.\"};\n }\n const reads=await Promise.allSettled(files.map(async f=>{const r=await tools.mcp__codex_apps__github_fetch_file({repository_full_name:repo,path:p+f.path,ref:sha}),t=r.structuredContent?.content;if(typeof t!==\"string\")throw Error(\"Actual path \"+f.path);const d=h.digest(t);if(t!==texts[f.path]||d.git_blob_sha!==f.git_blob_sha||d.sha256!==f.sha256||d.bytes!==f.bytes||d.lines!==f.lines||r.structuredContent.sha&&r.structuredContent.sha!==f.git_blob_sha)throw Error(\"Actual body \"+f.path);return{...f,whole_text_equal:true,server_sha:r.structuredContent.sha};}));\n const results=[],errors=[];for(let i=0;i<reads.length;i++){const r=reads[i];if(r.status===\"fulfilled\")results.push(r.value);else errors.push({path:files[i].path,error:String(r.reason)});}\n const utc=(await tools.clock__curr_time({})).current_time,record={commit:sha,tree:treeSha,completed_utc:utc,files:results,errors,file_count:files.length,total_bytes:results.reduce((n,f)=>n+f.bytes,0),own_files:expectedOwn,all_pass:!errors.length};store(b+\".researchReadback\",record);if(errors.length)throw Error(\"Actual changed-body errors recorded\");\n store(b+\".publicationAttempt\",{parent,stage:\"complete\",tree:treeSha,commit:sha,completed_utc:utc});\n return{published:true,commit:sha,parent,tree:treeSha,readback_utc:utc,total_bytes:record.total_bytes,own_files:expectedOwn,peer_commits:comp.total_commits,peer_paths:scope.peer_changed_paths.length,audit};\n};",
+    "prepareNaturalResearchWorkflowSource": "return async function(batch,codes,sourceRecords,roles,additionalTexts={}){\n const b=\"b\"+batch,h=new Function(load(\"b32.helper\").text)(),p=\"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/\",now=(await tools.clock__curr_time({})).current_time,meta=x=>Object.fromEntries(Object.entries(x).filter(([k])=>k!==\"text\"));\n if(!Array.isArray(codes)||codes.length<1||codes.length>3||new Set(codes).size!==codes.length||load(b+\".files\")||load(b+\".candidateSaveAttempt\"))throw Error(\"Existing or invalid preparation\");\n const tree=load(b+\".baselineTree\"),own=tree.tree.filter(x=>x.path.startsWith(p)&&x.type!==\"tree\").length,sections=load(b+\".sections\"),texts={};\n if(!load(b+\".oldReadback\")?.all_equal||Object.keys(sections).sort().join(\"|\")!==[\"ENTRY.md\",\"README.md\",\"checks/README.md\",\"output/status.md\",\"work/source-audit.md\"].sort().join(\"|\"))throw Error(\"Five verified overview sections required\");\n for(const[path,section]of Object.entries(sections)){let old=load(b+\".old:\"+path).text;if(h.digest(old).git_blob_sha!==tree.tree.find(x=>x.path===p+path)?.sha)throw Error(\"Overview baseline identity \"+path);if(path===\"ENTRY.md\"){const previous=\"### Current continuation: batch \"+(batch-1),marker=\"## Resume\\n\\n\";if(old.split(previous).length!==2||old.split(marker).length!==2)throw Error(\"ENTRY structure\");old=old.replace(previous,\"### Previous continuation: batch \"+(batch-1));texts[path]=old.replace(marker,marker+section);}else{if(path===\"README.md\")old=old.replace(\"## Latest research batch:\",\"## Previous research batch:\");const at=old.indexOf(\"\\n## \");if(at<0)throw Error(\"Overview structure \"+path);texts[path]=old.slice(0,at+1)+section+old.slice(at+1);}}\n const subjects={},reviews={},verification={required_mathematical_or_scope_corrections:0,all_raw_reviews_separately_actual:true,all_final_review_prefixes_preserved:true,independent_final_bindings:{},history_navigation_changes_only:true,declared_source_attribution_additions:{},no_new_numerical_execution:!load(b+\".executionValidation\")?.new_mathematical_computation,execution_validation:load(b+\".executionValidation\")||{scope:\"No new mathematical computation for this batch.\"},original_target:\"OPEN\"};let displays=0;\n for(const code of codes){const up=code.toUpperCase(),raw=load(code+\".raw\"),can=load(code+\".canonical\"),pre=load(code+\".reviewPrefix\"),rev=load(code+\".review\"),map=load(code+\".binding\"),bd=JSON.parse(map.text);\n if(!raw?.actual||!can?.actual||!pre?.actual||!rev?.actual||!map?.actual||!rev.text.startsWith(pre.text)||!load(code+\".rootFinalReviewRead\")||!load(code+\".canonicalMapActualReadback\")?.all_equal)throw Error(\"Unfinished subject \"+code);\n for(const x of[raw,can,pre,rev,map]){const d=h.digest(x.text);if(d.git_blob_sha!==x.git_blob_sha||d.sha256!==x.sha256||d.bytes!==x.bytes||d.lines!==x.lines)throw Error(\"Body identity \"+code);}\n let forward=raw.text;for(const r of bd.replacements){if(forward.split(r.from).length!==2)throw Error(\"Forward uniqueness\");forward=forward.replace(r.from,r.to);}let inverse=can.text;for(const r of[...bd.replacements].reverse()){if(inverse.split(r.to).length!==2)throw Error(\"Inverse uniqueness\");inverse=inverse.replace(r.to,r.from);}\n const block=t=>t.match(/\\\\\\[[\\s\\S]*?\\\\\\]/g)||[];if(forward!==can.text||inverse!==raw.text||JSON.stringify(block(can.text))!==JSON.stringify(block(raw.text)))throw Error(\"Canonical map \"+code);\n displays+=block(raw.text).length;const add=bd.verification.explicit_source_attribution_addendum||null;if(add)verification.history_navigation_changes_only=false;verification.declared_source_attribution_additions[up]=add;const sourceFixes=bd.verification.explicit_source_provenance_corrections||[];verification.required_source_provenance_corrections=(verification.required_source_provenance_corrections||0)+sourceFixes.length;verification.declared_source_provenance_corrections=verification.declared_source_provenance_corrections||{};verification.declared_source_provenance_corrections[up]=sourceFixes;if(sourceFixes.length)verification.history_navigation_changes_only=false;\n subjects[up]={path:load(code+\".path\"),complete_actual_raw_author_text:raw,canonical:meta(can),complete_actual_reversible_map:map,actual_canonical_map_readback:load(code+\".canonicalMapActualReadback\"),root_raw_or_author_read:load(code+\".rootRawRead\")};\n reviews[up]={path:load(code+\".reviewPath\"),final_actual_object:meta(rev),complete_separately_actual_raw_review_prefix:pre,root_prefix_read:load(code+\".rootPrefixRead\"),root_final_read:load(code+\".rootFinalReviewRead\"),roles:roles[code]};\n verification[up]=bd.verification;verification.independent_final_bindings[up]={reviewer:load(code+\".finalBindingReviewer\")||load(code+\".reviewer\"),complete_mathematical_reviewer:load(code+\".reviewer\"),final_binding_scope:load(code+\".finalBindingReviewer\")?\"Separately named exact binding only; no additional complete mathematical-review vote.\":\"Same complete mathematical reviewer performs final exact binding.\",verdict:\"PASS\",actual_final_review:rev.git_blob_sha};\n texts[load(code+\".path\")]=can.text;texts[load(code+\".reviewPath\")]=rev.text;\n }\n verification.all_display_blocks_preserved=displays;texts[\"input/batch\"+batch+\"-resumption.md\"]=load(b+\".resumption\").text;\n for(const[path,body]of Object.entries(additionalTexts)){if(path in texts||typeof body!==\"string\")throw Error(\"Invalid extra path/body\");texts[path]=body;}\n const index={schema:\"ising-3.3.2/batch\"+batch+\"-source-index/v2\",prepared_utc:now,unit:\"Ising 3.3.2\",writable_prefix:p,baseline:{commit:load(b+\".baseline\"),tree:tree.sha,tree_entries:tree.tree.length,own_files:own,prior_research_readback:load(\"b\"+(batch-1)+\".researchReadback\"),prior_handoff_readback:load(\"b\"+(batch-1)+\".handoffReadback\"),fresh_overview_readback:load(b+\".oldReadback\")},research_subjects:subjects,independent_reviews:reviews,sources:sourceRecords,additional_intake_artifacts:Object.entries(additionalTexts).map(([path,text])=>({path,...h.digest(text),scope:(load(b+\".additionalArtifactScopes\")||{})[path]||\"Separately identified source/communication intake, not an extra independent theorem review.\"})),verification,original_goal:load(b+\".originalGoal\"),execution_recovery:load(b+\".executionRecovery\")||null,publication_workflows:load(\"recovery.workflowSources\"),digest_helper:load(\"b32.helper\"),publication_boundary:\"Preparation and completed actual immutable-object work. Tree/commit/ref publication and complete changed-body verification are later operations; a subsequent two-file handoff records completed research publication.\"};\n const it=JSON.stringify(index,null,2)+\"\\n\";store(b+\".sourceIndex\",{text:it,...h.digest(it)});texts[\"input/batch\"+batch+\"-source-index.json\"]=it;\n let files=Object.entries(texts).map(([path,text])=>({path,kind:path in sections?\"modified\":\"new\",...h.digest(text)}));\n const report={schema:\"ising-3.3.2/batch\"+batch+\"-artifact-report/v2\",prepared_utc:now,files_excluding_this_report:files,verification,scope:\"Identity/link/reversible-map checks are distinct from complete manuscript reviews. Mathematical computations, if used, are separately documented in execution_validation; no future publication certified.\"},rt=JSON.stringify(report,null,2)+\"\\n\";store(b+\".artifactReport\",{text:rt,...h.digest(rt)});texts[\"checks/batch\"+batch+\"-artifact-report.json\"]=rt;files.push({path:\"checks/batch\"+batch+\"-artifact-report.json\",kind:\"new\",...h.digest(rt)});\n if(files.length!==8+2*codes.length+Object.keys(additionalTexts).length)throw Error(\"File count\");\n const links=new Function(load(\"markdownLinkChecker\"))()(tree,files,texts,p);store(b+\".linkCheck\",links);if(!links.all_resolved)throw Error(\"Broken links \"+JSON.stringify(links.bad));\n const expected=own+files.filter(f=>f.kind===\"new\").length,candidate={schema:\"ising-3.3.2/batch\"+batch+\"-candidate/v2\",prepared_utc:now,baseline:load(b+\".baseline\"),baseline_tree:tree.sha,files,expected_own_files:expected,links_resolved:true,scope:\"Only the declared own-prefix leaves may change; every other leaf and instruction is guarded against the actual latest parent. No force update.\"},ct=JSON.stringify(candidate,null,2)+\"\\n\";\n store(b+\".candidate\",{text:ct,...h.digest(ct)});store(b+\".files\",files);store(b+\".preparedTexts\",texts);store(b+\".verification\",verification);return{files:files.length,total_bytes:files.reduce((n,x)=>n+x.bytes,0),expected_own_files:expected,displays,index:h.digest(it),candidate:h.digest(ct),links};\n};",
+    "handoffWorkflowSource": "return async function(batch,extra){\n const b=\"b\"+batch,hb=b+\"h\",h=new Function(load(\"b32.helper\").text)(),meta=x=>Object.fromEntries(Object.entries(x).filter(([k])=>k!==\"text\")),rb=load(b+\".researchReadback\"),rt=load(b+\".researchTree\"),research=load(b+\".researchCommit\");\n if(load(b+\".handoffCommit\")||load(hb+\".files\")||load(hb+\".publicationAttempt\"))throw Error(\"Existing handoff state: inspect no retry\");\n if(!rb?.all_pass||!research||!rt)throw Error(\"Research not completely read back\");\n const receipt={schema:\"ising-3.3.2/batch\"+batch+\"-publication/v2\",unit:\"Ising 3.3.2\",publication_branch:\"main\",research_commit:research,parent:load(b+\".finalParent\"),tree:rt.sha,research_readback:rb,whole_tree_check:load(b+\".researchTreeAudit\"),peer_changes_preserved:load(b+\".precommitScope\"),candidate:meta(load(b+\".candidate\")),source_index:meta(load(b+\".sourceIndex\")),artifact_report:meta(load(b+\".artifactReport\")),research_scope:extra,handoff_scope:\"This record certifies completed research publication and actual changed-body reading only. The two-file ENTRY/receipt handoff next uses a fresh actual main, full own/instruction identity guard and preservation of all undeclared leaves, then receives its own actual commit-body readback. That later event is not pre-certified here.\"};\n const receiptText=JSON.stringify(receipt,null,2)+\"\\n\",old=load(b+\".preparedTexts\")[\"ENTRY.md\"],heading=\"### Current continuation: batch \"+batch+\"\\n\\n\";if(old.split(heading).length!==2)throw Error(\"Handoff ENTRY heading\");\n const paragraph=\"Publication completed: research commit **\"+research+\"**, tree **\"+rt.sha+\"**. All **\"+rb.file_count+\" changed files /\"+rb.total_bytes+\" bytes** matched in complete actual-commit readback at **\"+rb.completed_utc+\"**. The full tree audit found **\"+rb.own_files+\" own files** and preserved all \"+load(b+\".precommitScope\").peer_commits+\" intervening peer commit(s)' \"+load(b+\".precommitScope\").peer_changed_paths.length+\" changed paths. See the [publication receipt](output/batch\"+batch+\"-publication.json). This subsequent two-file handoff is verified separately after writing.\\n\\n\";\n const entry=old.replace(heading,heading+paragraph),texts={\"ENTRY.md\":entry,[\"output/batch\"+batch+\"-publication.json\"]:receiptText},files=Object.entries(texts).map(([path,text])=>({path,kind:path===\"ENTRY.md\"?\"modified\":\"new\",...h.digest(text)})),candidateText=JSON.stringify({schema:\"ising-3.3.2/batch\"+batch+\"-handoff-candidate/v1\",research,files,expected_own_files:rb.own_files+1},null,2)+\"\\n\";\n store(hb+\".baseline\",research);store(hb+\".baselineTree\",rt);store(hb+\".files\",files);store(hb+\".preparedTexts\",texts);store(hb+\".candidate\",{text:candidateText,...h.digest(candidateText)});store(hb+\".commitMessage\",\"Ising 3.3.2 batch\"+batch+\": record verified publication and continuation\");\n const links=new Function(load(\"markdownLinkChecker\"))()(rt,files,texts,\"research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/\");if(!links.all_resolved)throw Error(\"Handoff links \"+JSON.stringify(links.bad));\n await new Function(load(\"immutableCandidatesWorkflowSource\"))()(String(batch)+\"h\",[]);\n const result=await new Function(load(\"researchPublicationWorkflowSource\"))()(String(batch)+\"h\",rb.own_files+1);\n store(b+\".publicationReceipt\",{text:receiptText,...h.digest(receiptText)});store(b+\".handoffEntry\",{text:entry,...h.digest(entry)});store(b+\".handoffCommit\",load(hb+\".researchCommit\"));store(b+\".handoffTree\",load(hb+\".researchTree\"));store(b+\".handoffTreeAudit\",load(hb+\".researchTreeAudit\"));const completedHandoffReadback=load(hb+\".researchReadback\");if(completedHandoffReadback)store(b+\".handoffReadback\",completedHandoffReadback);store(b+\".handoffWorkflowResult\",result);\n if(result.published){store(\"b\"+(batch+1)+\".baseline\",result.commit);store(\"b\"+(batch+1)+\".initialMain\",result.commit);store(\"b\"+(batch+1)+\".baselineTree\",load(hb+\".researchTree\"));}\n return result;\n};",
+    "canonicalHistoryWorkflowSource": "return async function(code,sourceBoundary){\n const options=load(code+\".canonicalOptions\")||{},fixes=options.sourceCorrections||[];const h=new Function(load(\"b32.helper\").text)(),r=load(code+\".raw\"),pre=load(code+\".reviewPrefix\"),now=(await tools.clock__curr_time({})).current_time,meta=x=>Object.fromEntries(Object.entries(x).filter(([k])=>k!==\"text\"));\n if(load(code+\".canonical\")||load(code+\".canonicalSaveAttempt\")||!r?.actual||!pre?.actual||!load(code+\".rootPrefixRead\")?.complete||!load(code+\".rootRawRead\"))throw Error(\"Unfinished or duplicate canonical preparation \"+code);\n const a=r.text.split(\"\\n\");let last=a.length-1;while(last>=0&&!a[last])last--;if(last<3||!a[2])throw Error(\"Missing history paragraphs\");\n const reviewBase=load(code+\".reviewPath\").split(\"/\").pop();\n const verdict=fixes.length?\"found no required mathematical, normalization or scope correction and requested \"+fixes.length+\" precisely stated source-provenance wording correction, incorporated below\":\"found no required mathematical, normalization, source-attribution or scope correction\";const navigation=\" The canonical links the [complete nonauthor review](\"+reviewBase+\"), which \"+verdict+\". Statements above about a pending review describe the author freeze; the completed review and subsequent immutable-object preservation are separate later acts.\";\n const history=(options.historyIntroduction||\" This final paragraph records the original author freeze and its then-current source/execution scope.\")+\" The exact raw was subsequently saved as \"+r.git_blob_sha+\" and fully read back at \"+r.actual_single_object_readback_utc+\". Its separately actual complete raw-review prefix is \"+pre.git_blob_sha+\", \"+pre.bytes+\" B /\"+(pre.text.match(/\\n/g)||[]).length+\" literal LF, SHA-256 \"+pre.sha256+\", read back at \"+pre.actual_single_object_readback_utc+\". Canonical binding and repository path/tree/commit/ref publication are distinct later operations. No later theorem is inserted as a premise of the frozen proof.\";\n const replacements=[{raw_line:3,from:a[2],to:a[2]+navigation},{raw_line:last+1,from:a[last],to:a[last]+history}];for(const f of fixes){const before=a[f.raw_line-1];if(typeof before!==\"string\"||before.split(f.from).length!==2)throw Error(\"Source correction does not match\");replacements.push({raw_line:f.raw_line,from:before,to:before.replace(f.from,f.to),kind:\"explicit source-provenance wording correction\",reason:f.reason});}replacements.sort((a,b)=>a.raw_line-b.raw_line);let text=r.text;\n for(const q of replacements){if(text.split(q.from).length!==2)throw Error(\"Nonunique replacement\");text=text.replace(q.from,q.to);}\n let inverse=text;for(const q of[...replacements].reverse()){if(inverse.split(q.to).length!==2)throw Error(\"Nonunique inverse\");inverse=inverse.replace(q.to,q.from);}\n const blocks=t=>t.match(/\\\\\\[[\\s\\S]*?\\\\\\]/g)||[];if(inverse!==r.text||JSON.stringify(blocks(text))!==JSON.stringify(blocks(r.text)))throw Error(\"Map changed mathematics\");\n const can={text,...h.digest(text)},map={schema:\"ising-3.3.2/\"+code+\"-canonical-binding/v1\",prepared_utc:now,raw:meta(r),canonical:meta(can),path:load(code+\".path\"),review_path:load(code+\".reviewPath\"),replacements,verification:{full_forward_equal:true,full_inverse_equal:true,display_blocks:blocks(r.text).length,all_math_blocks_equal:true,changed_raw_lines:replacements.map(x=>x.raw_line),required_mathematical_corrections:0,required_source_provenance_corrections:fixes.length,explicit_source_provenance_corrections:fixes},scope:fixes.length?\"Two author-freeze history/navigation appends and the explicitly recorded source-provenance wording correction only. All original mathematical statements and displays are byte-identical. The raw remains preserved unchanged.\":\"Only explicit author-freeze history, actual later preservation and complete-review navigation are appended. Every original statement and mathematical display remains byte-identical; no required repair.\",raw_review_prefix:meta(pre),root_raw_read:load(code+\".rootRawRead\"),root_review_prefix_read:load(code+\".rootPrefixRead\"),roles:load(code+\".roles\"),source_boundary:sourceBoundary,publication_boundary:\"Preparation and prior actual raw-object identities only. Canonical/map storage, independent final binding and research publication/readback are later separate acts.\"};\n const mt=JSON.stringify(map,null,2)+\"\\n\";store(code+\".canonical\",can);store(code+\".binding\",{text:mt,...h.digest(mt)});\n store(code+\".canonicalSaveAttempt\",{started_utc:now,objects:[meta(can),meta(load(code+\".binding\"))],scope:\"Only these two exact immutable objects, once each. No path/tree/commit/ref.\"});\n const events=[];\n for(const key of[code+\".canonical\",code+\".binding\"]){const o=load(key),start=(await tools.clock__curr_time({})).current_time,result=await tools.mcp__codex_apps__github_create_blob({repository_full_name:\"ACACIA0047/ising-model\",content:o.text,encoding:\"utf-8\"});store(key+\".create_result\",result);const sc=result.structuredContent;let s=sc;if(typeof s?.content===\"string\"){try{s=JSON.parse(s.content);}catch{}}const actual=s?.sha||s?.blob?.sha;if(result.isError||actual!==o.git_blob_sha)throw Error(\"Create identity \"+key+\" \"+JSON.stringify(result));events.push({key,started_utc:start,completed_utc:(await tools.clock__curr_time({})).current_time,sha:actual});}\n const results=await Promise.allSettled([code+\".canonical\",code+\".binding\"].map(async key=>{const expected=load(key),result=await tools.mcp__codex_apps__github_fetch_blob({repository_full_name:\"ACACIA0047/ising-model\",blob_sha:expected.git_blob_sha});store(key+\".actual_fetch_result\",result);const body=result.structuredContent?.content;if(result.isError||typeof body!==\"string\")throw Error(\"Fetch result \"+key);const d=h.digest(body);if(body!==expected.text||d.git_blob_sha!==expected.git_blob_sha||d.sha256!==expected.sha256||d.bytes!==expected.bytes)throw Error(\"Readback \"+key);store(key,{...expected,text:body,actual:true,actual_sha:d.git_blob_sha});return{key,...d,whole_text_equal:true};}));\n for(const x of results)if(x.status!==\"fulfilled\")throw Error(String(x.reason));\n const readback={all_equal:true,objects:results.map(x=>x.value),completed_utc:(await tools.clock__curr_time({})).current_time};store(code+\".canonicalSaveEvents\",events);store(code+\".canonicalMapActualReadback\",readback);return readback;\n};",
+    "prepared_utc": "2026-10-08 21:11:49 UTC",
+    "scope": "Exact current restored-and-amended artifact workflows. Batch76 adds only the optional truthful history introduction recorded in b76.helperUpdates; proof/raw text, source correction declarations, write guards and same-reviewer final binding requirements remain unchanged."
+  },
+  "digest_helper": {
+    "text": "function utf8(s) {\n  const a=[]; for(const ch of s){const c=ch.codePointAt(0);if(c<128)a.push(c);else if(c<2048)a.push(192|(c>>6),128|(c&63));else if(c<65536)a.push(224|(c>>12),128|((c>>6)&63),128|(c&63));else a.push(240|(c>>18),128|((c>>12)&63),128|((c>>6)&63),128|(c&63));}return a;\n}\nfunction padded(bytes){const a=bytes.slice(),n=a.length; a.push(128);while(a.length%64!==56)a.push(0);const hi=Math.floor(n/536870912),lo=(n*8)>>>0;for(let s=24;s>=0;s-=8)a.push((hi>>>s)&255);for(let s=24;s>=0;s-=8)a.push((lo>>>s)&255);return a;}\nconst rol=(x,n)=>(x<<n)|(x>>>(32-n)),ror=(x,n)=>(x>>>n)|(x<<(32-n));\nconst hx=a=>a.map(x=>(x>>>0).toString(16).padStart(8,\"0\")).join(\"\");\nfunction sha1(bytes){\n const a=padded(bytes),h=[0x67452301,0xefcdab89,0x98badcfe,0x10325476,0xc3d2e1f0],w=new Array(80);\n for(let i=0;i<a.length;i+=64){for(let j=0;j<16;j++)w[j]=(a[i+4*j]<<24)|(a[i+4*j+1]<<16)|(a[i+4*j+2]<<8)|a[i+4*j+3];for(let j=16;j<80;j++)w[j]=rol(w[j-3]^w[j-8]^w[j-14]^w[j-16],1);let [A,B,C,D,E]=h;for(let j=0;j<80;j++){let f,k;if(j<20){f=(B&C)|(~B&D);k=0x5a827999;}else if(j<40){f=B^C^D;k=0x6ed9eba1;}else if(j<60){f=(B&C)|(B&D)|(C&D);k=0x8f1bbcdc;}else{f=B^C^D;k=0xca62c1d6;}const t=(rol(A,5)+f+E+k+w[j])|0;E=D;D=C;C=rol(B,30);B=A;A=t;}const v=[A,B,C,D,E];for(let j=0;j<5;j++)h[j]=(h[j]+v[j])|0;}return hx(h);\n}\nfunction sha256(bytes){\n const k=[0x428a2f98,0x71374491,0xb5c0fbcf,0xe9b5dba5,0x3956c25b,0x59f111f1,0x923f82a4,0xab1c5ed5,0xd807aa98,0x12835b01,0x243185be,0x550c7dc3,0x72be5d74,0x80deb1fe,0x9bdc06a7,0xc19bf174,0xe49b69c1,0xefbe4786,0x0fc19dc6,0x240ca1cc,0x2de92c6f,0x4a7484aa,0x5cb0a9dc,0x76f988da,0x983e5152,0xa831c66d,0xb00327c8,0xbf597fc7,0xc6e00bf3,0xd5a79147,0x06ca6351,0x14292967,0x27b70a85,0x2e1b2138,0x4d2c6dfc,0x53380d13,0x650a7354,0x766a0abb,0x81c2c92e,0x92722c85,0xa2bfe8a1,0xa81a664b,0xc24b8b70,0xc76c51a3,0xd192e819,0xd6990624,0xf40e3585,0x106aa070,0x19a4c116,0x1e376c08,0x2748774c,0x34b0bcb5,0x391c0cb3,0x4ed8aa4a,0x5b9cca4f,0x682e6ff3,0x748f82ee,0x78a5636f,0x84c87814,0x8cc70208,0x90befffa,0xa4506ceb,0xbef9a3f7,0xc67178f2];\n const a=padded(bytes),h=[0x6a09e667,0xbb67ae85,0x3c6ef372,0xa54ff53a,0x510e527f,0x9b05688c,0x1f83d9ab,0x5be0cd19],w=new Array(64);\n for(let i=0;i<a.length;i+=64){for(let j=0;j<16;j++)w[j]=(a[i+4*j]<<24)|(a[i+4*j+1]<<16)|(a[i+4*j+2]<<8)|a[i+4*j+3];for(let j=16;j<64;j++){const x=w[j-15],y=w[j-2];w[j]=(w[j-16]+(ror(x,7)^ror(x,18)^(x>>>3))+w[j-7]+(ror(y,17)^ror(y,19)^(y>>>10)))|0;}let [A,B,C,D,E,F,G,H]=h;for(let j=0;j<64;j++){const t1=(H+(ror(E,6)^ror(E,11)^ror(E,25))+((E&F)^(~E&G))+k[j]+w[j])|0,t2=((ror(A,2)^ror(A,13)^ror(A,22))+((A&B)^(A&C)^(B&C)))|0;H=G;G=F;F=E;E=(D+t1)|0;D=C;C=B;B=A;A=(t1+t2)|0;}const v=[A,B,C,D,E,F,G,H];for(let j=0;j<8;j++)h[j]=(h[j]+v[j])|0;}return hx(h);\n}\nfunction digest(s){const b=utf8(s);return{bytes:b.length,lines:s.split(\"\\n\").length-(s.endsWith(\"\\n\")?1:0),sha256:sha256(b),git_blob_sha:sha1(utf8(\"blob \"+b.length+\"\\0\").concat(b))};}\nreturn {digest,sha1,sha256,utf8};\n",
+    "bytes": 2951,
+    "lines": 17,
+    "sha256": "abeb1d2a9d7530a42e909c63d4a4e810c41900adcab31a2af5ee59c2e0bb7be1",
+    "git_blob_sha": "e734ceb2f38786dacb508514a3b8440332026ba9",
+    "actual": "e734ceb2f38786dacb508514a3b8440332026ba9",
+    "recovered_actual_utc": "2026-10-08 20:40:00 UTC"
+  },
+  "publication_boundary": "Preparation and completed actual immutable-object work. Tree/commit/ref publication and complete changed-body verification are later operations; a subsequent two-file handoff records completed research publication."
+}

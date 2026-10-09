@@ -1,0 +1,129 @@
+{
+  "schema": "ising-3.3.2/batch81-artifact-report/v2",
+  "prepared_utc": "2026-10-09 00:25:17 UTC",
+  "files_excluding_this_report": [
+    {
+      "path": "ENTRY.md",
+      "kind": "modified",
+      "bytes": 218730,
+      "lines": 1415,
+      "sha256": "92496d0e2ae92951caf662222695bbd6cb49043776222084fb02355778334ea8",
+      "git_blob_sha": "efbf208d8815ddc63bb069a6677e2f2f5dfeaf81"
+    },
+    {
+      "path": "README.md",
+      "kind": "modified",
+      "bytes": 283033,
+      "lines": 2526,
+      "sha256": "a4c6ff6e1650926d1cf24d42c6aa914b5e712497ab0136245aa054e9351790dc",
+      "git_blob_sha": "117290dcfe077a2911f478154c09adf6dd74b160"
+    },
+    {
+      "path": "checks/README.md",
+      "kind": "modified",
+      "bytes": 150436,
+      "lines": 855,
+      "sha256": "523cdb12be65b8439e5158eddcb11567628fad58d693089cf8097105ec1d2ecc",
+      "git_blob_sha": "886f88e544a3384f4d2d174286a0beb1a6ff1800"
+    },
+    {
+      "path": "output/status.md",
+      "kind": "modified",
+      "bytes": 365523,
+      "lines": 3854,
+      "sha256": "ffb51f77507937da39a8af5a345ef082fd54fea4d053e60ab9fa95ad589532df",
+      "git_blob_sha": "e132f1f0eaf5654dd9bfe978a67145e7e9602409"
+    },
+    {
+      "path": "work/source-audit.md",
+      "kind": "modified",
+      "bytes": 304433,
+      "lines": 1524,
+      "sha256": "020da7577803d2051abd6ff7dda2fe8cb1734a6a138b71c438274ffad2cdb0a8",
+      "git_blob_sha": "5aa74c2dc2421722458326ae79e3a1c5356af5be"
+    },
+    {
+      "path": "work/fk-root-mass-boundary-remainder.md",
+      "kind": "new",
+      "bytes": 28997,
+      "lines": 312,
+      "sha256": "d08944e048a64f07944d00151f54e509876eb9f8b26e609b2a7a0ede1bbfef73",
+      "git_blob_sha": "b2aac4ce2837e5819dd7662f3d374d09bf049031"
+    },
+    {
+      "path": "work/review-fk-root-mass-boundary-remainder.md",
+      "kind": "new",
+      "bytes": 45916,
+      "lines": 215,
+      "sha256": "02595ae19fdf76346fd62cb75536fea6586daa973ae4949feea84191dc47e36f",
+      "git_blob_sha": "2afb6bcbda9f6ab874192113eab2b2f2d000ed92"
+    },
+    {
+      "path": "input/batch81-resumption.md",
+      "kind": "new",
+      "bytes": 14637,
+      "lines": 100,
+      "sha256": "4327163656c5d807f0ce38d795199520b3f8b0949a9b03f0775a00dcda612d75",
+      "git_blob_sha": "6bf5586f306c99eb652671656fdc90c06130c744"
+    },
+    {
+      "path": "input/batch81-peer334-intake.json",
+      "kind": "new",
+      "bytes": 42154,
+      "lines": 548,
+      "sha256": "8b62758857cb27933bd560097d1fc6bf2942144d1840618e4c34433aaa44795b",
+      "git_blob_sha": "950f86f542d99f2a764c000fce827de8f91586af"
+    },
+    {
+      "path": "input/batch81-source-index.json",
+      "kind": "new",
+      "bytes": 162260,
+      "lines": 1116,
+      "sha256": "89fdceab97efbb86223dbc7b305f5d7afd1c1500ee62f87177a56483411cc4f2",
+      "git_blob_sha": "1899a6a77c03db49a1d2ad5b8fc458f308f1404d"
+    }
+  ],
+  "verification": {
+    "required_mathematical_or_scope_corrections": 0,
+    "all_raw_reviews_separately_actual": true,
+    "all_final_review_prefixes_preserved": true,
+    "independent_final_bindings": {
+      "FBR": {
+        "reviewer": "capacity_boundary_research",
+        "complete_mathematical_reviewer": "capacity_boundary_research",
+        "final_binding_scope": "Same complete mathematical reviewer performs final exact binding.",
+        "verdict": "PASS",
+        "actual_final_review": "2afb6bcbda9f6ab874192113eab2b2f2d000ed92"
+      }
+    },
+    "history_navigation_changes_only": true,
+    "declared_source_attribution_additions": {
+      "FBR": null
+    },
+    "no_new_numerical_execution": true,
+    "execution_validation": {
+      "new_mathematical_computation": false,
+      "scope": "FBR finite identities and inequalities are analytic. No simulation, finite-current enumeration, numerical coupling fit or theorem prover is used. Executed routines concern exact content, source scope, reversible bindings and publication verification."
+    },
+    "original_target": "OPEN",
+    "required_source_provenance_corrections": 0,
+    "declared_source_provenance_corrections": {
+      "FBR": []
+    },
+    "FBR": {
+      "full_forward_equal": true,
+      "full_inverse_equal": true,
+      "display_blocks": 31,
+      "all_math_blocks_equal": true,
+      "changed_raw_lines": [
+        3,
+        312
+      ],
+      "required_mathematical_corrections": 0,
+      "required_source_provenance_corrections": 0,
+      "explicit_source_provenance_corrections": []
+    },
+    "all_display_blocks_preserved": 31
+  },
+  "scope": "Identity/link/reversible-map checks are distinct from complete manuscript reviews. Mathematical computations, if used, are separately documented in execution_validation; no future publication certified."
+}

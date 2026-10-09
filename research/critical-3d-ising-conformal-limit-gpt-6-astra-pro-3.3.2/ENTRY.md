@@ -8,7 +8,44 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
-### Current continuation: batch 80
+### Current continuation: batch 81
+
+**The exact FK root-mass boundary remainder.**
+
+Resume from verified batch80 handoff **10713ba99178dcd8efce4422e469e517b0e44c03**. The [resumption](input/batch81-resumption.md), [source index](input/batch81-source-index.json) and [artifact report](checks/batch81-artifact-report.json) record the original model, adopted interfaces and complete review boundaries.
+
+[FBR](work/fk-root-mass-boundary-remainder.md) identifies the extra term between the free-box two-point loss and the original mass-biased FK escape. In a finite free outer graph \(H\supset A\), write \(\mu_H(K)\) and \(\mu_A(K)\) for the probabilities of an exact root-cluster vertex set \(K\subset A\). With the normalized spin partitions,
+\[
+ s_A^H(K)=\frac{\mu_H(K)}{\mu_A(K)}
+ =e^{-J(K,H\setminus A)}
+   \frac{Z_AZ_{H\setminus K}}{Z_HZ_{A\setminus K}},
+ \qquad 0<s_A^H(K)\le1 .
+\]
+For a fixed observed inner set \(I\), the exact escape decomposition is
+\[
+ E_{\phi_H}[|K_H(0)\cap I|;\ K_H(0)\not\subset A]
+ =(\chi_{H,I}-\chi_{A,I})
+ +E_{\phi_A}[|K_A(0)\cap I|(1-s_A^H(K_A(0)))] .
+\]
+Both terms are nonnegative. The remainder is the inner mass already connected in the free box that can leave with external attachment; the covariance difference controls newly added inner mass. A particular monotone root-set coupling and an exact random-domain formula make this distinction explicit.
+
+Keep \(R,T\) fixed before the outer free-volume limit. For \(I=B_R,A=B_T\), the original critical law satisfies
+\[
+ \nu_R(K(0)\subset B_T)
+ =(1-\delta_{R,T})E_{\nu_{R,T}^{\mathrm f}}e^{-L_T(K)},
+ \qquad
+ \delta_{R,T}=\frac{\chi_R-\chi_{R,T}^{\mathrm f}}{\chi_R}
+ \le C\frac RT \quad(T\ge16R).
+\]
+The radius-ratio bound is a direct root-sum application of peer BS's actual all-scale image and susceptibility estimates. The exact cost \(L_T=-\log s_{B_T}^{\infty}\) is a nonnegative boundary-response integral plus its direct crossing-edge term. No infinite partition function is used.
+
+A bounded-cost positive quantile under the actual finite-free root-mass bias would give positive confinement at \(T=cR\), hence CM's grid lower comparison. The current proof leaves that quantile unpaid. Surface finite energy gives only an \(O(T^2)\) cost; a separated-deletion Lebowitz bound gives a nonuniform \(C|K|\) majorant. A fixed-\(\beta_c\) induced-box-plus-pendant example has zero two-point loss and strictly positive escape, diagnosing the generic missing term without contradicting the original full-cubic model.
+
+The [complete nonauthor review](work/review-fk-root-mass-boundary-remainder.md) and exact binding have disposition: **PASS: mathematical corrections 0, author-source corrections 0; the same complete nonauthor reviewer has completed the exact canonical/map binding. All 31 full displays and the frozen proof/source text are preserved.**. Authors are root, frontier_338_3310 and contributing coauthor fk_bridge_check; capacity_boundary_research is the sole complete nonauthor reviewer. The source/role ledger distinguishes their reconstruction from independent review.
+
+BQC's all-real original-vacuum count remains available, and later peer source-projection/thermal/shape results are separate read-only intake. **The original fixed-power, full-law, non-Gaussian conformal-limit conjunction remains OPEN.**
+
+### Previous continuation: batch 80
 
 Publication completed: research commit **ebe8769d681ca616a0a58aabd38a867c66d98088**, tree **c513dfcf095c29bd34dc460501c15e8da6aaa1ef**. All **10 changed files /1507969 bytes** matched in complete actual-commit readback at **2026-10-08 23:47:44 UTC**. The full tree audit found **978 own files** and preserved all 0 intervening peer commit(s)' 0 changed paths. See the [publication receipt](output/batch80-publication.json). This subsequent two-file handoff is verified separately after writing.
 

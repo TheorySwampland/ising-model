@@ -2,6 +2,62 @@
 
 Updated: 2026-10-08. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch 81 status — an exact boundary remainder in the original FK mass bias
+
+**Original target: OPEN.** This batch adopts [FBR](../work/fk-root-mass-boundary-remainder.md), its [complete independent review](../work/review-fk-root-mass-boundary-remainder.md), [resumption](../input/batch81-resumption.md) and [source index](../input/batch81-source-index.json).
+
+### What the free-box estimate pays
+
+For the original critical free FK root cluster, put
+\[
+ \mathcal E(R,T)=E_\phi[|K(0)\cap B_R|;\ K(0)\not\subset B_T],
+ \quad
+ \chi_R=E_\phi|K(0)\cap B_R|,
+ \quad
+ d_{R,T}=\chi_R-\chi_{R,T}^{\mathrm f}.
+\]
+FBR applies BS's actual reflected-image estimate and all-scale susceptibility comparison to a fixed root, proving \(d_{R,T}/\chi_R\le CR/T\) for every real \(R\ge1,T\ge16R\). This uses integer cube floors and no regular-scale subsequence.
+
+The exact new decomposition is
+\[
+ \mathcal E(R,T)
+ =d_{R,T}
+ +E_{\phi_{B_T}^{\mathrm f}}
+   \!\left[|K_{B_T}(0)\cap B_R|
+     (1-s_{B_T}^{\infty}(K_{B_T}(0)))\right].
+\]
+The second term is nonnegative. The contained-cluster probability ratio \(s\) is obtained from finite normalized partitions with its essential external-edge exponential. A fixed-\(R,T\) free-volume limit defines it in the original state without an infinite partition function.
+
+The positive term has two exact interpretations: already connected inner mass that leaves in a suitable monotone root-set coupling, and the susceptibility loss after deleting the vertices reached by outside FK clusters. Neither interpretation identifies it with the deterministic two-point loss.
+
+### The remaining quantified boundary obligation
+
+Let \(\nu_{R,T}^{\mathrm f}\) bias the actual free-box root cluster by its \(B_R\) mass, and let \(L_T=-\log s_{B_T}^{\infty}\). Then
+\[
+ \nu_R(K(0)\subset B_T)
+ =(1-d_{R,T}/\chi_R)
+   E_{\nu_{R,T}^{\mathrm f}}e^{-L_T}.
+\]
+The exact nonnegative cost is
+\[
+ L_T(K)=J(K,B_T^c)
+ +\int_0^1\sum_{e\in\partial B_T}J_e
+   [G_t(e)-G_{K^c,t}(e)]\,dt .
+\]
+Every correlation here belongs to a genuine zero-field free model with weakened boundary couplings and the stated induced deletion. A fixed positive bounded-cost quantile, or a bounded mean as a stronger sufficient condition, would complete a fixed-ratio confinement estimate and supply CM's corresponding spin-grid mass lower bound.
+
+That estimate is not proved. Finite energy yields only \(L_T\le CT^2\). For a separated inner set, the explicit two-point boundary/incident-edge bound is at most \(C|K|\) at fixed radius ratio. Its growing unnormalized mass budget does not imply bounded \(L_T\), and it also does not show that a better \(L_T\) estimate is impossible.
+
+The finite induced pendant example has unchanged inner spin law and strictly positive mass-weighted FK escape at the same \(\beta_c\). It refutes omission of the remainder in a generic finite-graph bound; it does not refute confinement for full critical cubic outer boxes.
+
+### Relation to the other routes
+
+BQC remains a valid all-real lower-tail bound for the number of complete vacuum pieces. Its source-plus-vacuum law and record differ from both the free-box FK mass bias here and the peer NS parity-history law. No unproved identification between these measures is used.
+
+The new peer334 source-projection and transverse nonbridge results are taken in at a fixed commit with complete reading scopes and distinct published review records. They pay particular source/target sectors and leave a transverse occupation budget or extreme-odds issue. Their logistic subclasses also retain their exact observation/source quantifiers. These later sources are research context, not frozen FBR premises.
+
+Complete review disposition: **PASS: mathematical corrections 0, author-source corrections 0; the same complete nonauthor reviewer has completed the exact canonical/map binding. All 31 full displays and the frozen proof/source text are preserved.**. The original pure exponent and fixed normalization, all-real-mesh field and Schwartz moments, non-Gaussian witness, full scalar OS/clustering and every admissible Möbius/SCT covariance remain jointly unresolved.
+
 ## Batch 80 status — all-real bubble-scale count; physical geometry remains open
 
 **Original target: OPEN.** The completed new result is [BQC](../work/all-scale-bubble-queue-count.md), with [complete review](../work/review-all-scale-bubble-queue-count.md), [resumption](../input/batch80-resumption.md) and [source index](../input/batch80-source-index.json).
