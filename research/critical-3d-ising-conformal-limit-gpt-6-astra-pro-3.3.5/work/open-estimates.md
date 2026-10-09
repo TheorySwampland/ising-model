@@ -1,6 +1,17 @@
 # 接续所需的具体估计与原题缺口
 
-更新：2026-10-09，第三十一批；各历史段保留其当时假设。完整目标仍是 [原题](../input/problem.md)。本文件记录可以继续攻击的命题及其逻辑位置；没有把这些命题写成已经得到的 Ising 性质。
+更新：2026-10-09，第三十二批；各历史段保留其当时假设。完整目标仍是 [原题](../input/problem.md)。本文件记录可以继续攻击的命题及其逻辑位置；没有把这些命题写成已经得到的 Ising 性质。
+
+## 第三十二批：保留完整记录，推进初始能量加权接口
+
+[SB](single-observation-spectral-budget.md)／[独审](review-single-observation-spectral-budget.md)、[端点](single-observation-endpoint-corollaries.md)／[独审](review-single-observation-endpoint-corollaries.md)、[EQ](equal-pair-variance-payment.md)／[独审](review-equal-pair-variance-payment.md)已有完整原样采用。来源与量词见[报告](../output/batch-32.md)、[source](../input/batch32-source.json)、[报告独审](review-batch-32.md)和[绑定审计](../input/batch32-source-binding-audit.json)。
+
+1. **增长记录相对预算。** 单点正谱和等率平衡双点的完整预算均已付，但它们要求整个实际观测集恰为指定单点／双点。背景坐标也被观测时，不可把相同公式逐点、逐对求和。需在原完整 \(X,V,q\) 和实际输出律上控制完整 HS 张量相对于原初始平方。
+2. **RP5 的初始权重。** 继续使用零场 Gram 加权的 \(\Pi_0\)，寻找比旧逐根 \(Q_k\) 矩更直接的控制，再支付一个输出积分内的联合似然和后验 Hessian。开发40尚在探索，本批不列其未审恒等式为已证。
+3. **PM28 的实际平均抵消。** SB13 已排除逐场齐次 \(\mathcal L\mathcal T\le C\mathcal T\) 捷径；该失败并不排除平均控制。正五阶平方和无定号项须共同保留。
+4. **解析路线的参数与求和。** ET 场管仍有效，单点实际强度零端点却有零 Taylor 半径；所有有限右导数及固定阶余项不能替代收敛级数。EQ18 只否定一个原实场函数的直接 \(L^1\) 反演，不否定其他谱方法。
+
+固定正非高斯幅度、纯幂指数、全网格唯一极限、全部混合矩与完整 Möbius/SCT 协变仍须逐项证明。上述预算若获一般化，也不自动解决原题。
 
 ## 第三十一批：保留初始平方与实际联合分母
 

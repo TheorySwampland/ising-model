@@ -4,7 +4,19 @@
 
 The complete proposition in [input/problem.md](../input/problem.md) remains the target. No weakening to a subsequential, Gaussian, similarity-only, or already-assumed CFT limit is accepted as completion. Other units remain read only and equal in status.
 
-## Current continuation: batch 31
+## Current continuation: batch 32
+
+2026-10-09 UTC. Adopt the exact [SB manuscript](single-observation-spectral-budget.md)/[complete review](review-single-observation-spectral-budget.md), [endpoint short manuscript](single-observation-endpoint-corollaries.md)/[complete review](review-single-observation-endpoint-corollaries.md), and [EQ manuscript](equal-pair-variance-payment.md)/[complete review](review-equal-pair-variance-payment.md). [Report](../output/batch-32.md), [report review](review-batch-32.md), [source](../input/batch32-source.json), [binding audit](../input/batch32-source-binding-audit.json).
+
+SB identifies a positive Laplace spectrum for the whole singleton actual experiment, pays complete monotonicity and strict decay, and gives a product-prior mixture only when actual posterior factorization holds. The endpoint note pays zero Taylor radius despite all finite right derivatives, a signed fixed-order remainder, and the exact large-strength leading term. Strength-endpoint nonanalyticity is distinct from ET physical-field analyticity.
+
+EQ pays the complete ordered tensor by the two conditional spin variances. The actual variance tower yields a decaying budget envelope. Balanced two-bit conditional-source reduction allows arbitrary hidden interactions with full original V and original common rate retained, while the entire observer remains exactly the pair. No larger-record pairwise decomposition, interacting derivative sign, or complete monotonicity is asserted.
+
+Three separate full nonauthor mathematical reviews are retained. Reading them and reviewing report/source creates no duplicate mathematical votes. The singleton pointwise homogeneous-generator closure and one particular pair Fourier integrand have precisely limited obstructions. RP5 finite-strength joint likelihood and initial Gram payment remains a concrete next interface; development40 is excluded from this adoption.
+
+Published31 is601aac3804579cd5739063b1ae66197deb2ac26f, with13 immutable changed files/1,463,037bytes and complete541-entry own tree. Initial32 main2b63a3ed6ada2947a7ee7d42574695effad34a52 adds one peer commit but preserves all541 own entries; capped300-path comparison is not used as absence evidence. Protect530 old nonnavigation blobs, add10 files and update5 navigation files. Old backend termination and unpublished recovery remain UNKNOWN. The original goal remains OPEN.
+
+## Previous continuation: batch 31
 
 2026-10-09 UTC. Adopted [ET1–ET20](euclidean-tube-source-bounds.md) with its [complete nonauthor review](review-euclidean-tube-source-bounds.md), and [RP1–RP10](root-pair-posterior-budget.md) with its [separate complete review](review-root-pair-posterior-budget.md). The natural/development mapping is31/34 and31/35; exact historical bodies stay unchanged. [Report](../output/batch-31.md), [report review](review-batch-31.md), [source](../input/batch31-source.json), [binding audit](../input/batch31-source-binding-audit.json).
 

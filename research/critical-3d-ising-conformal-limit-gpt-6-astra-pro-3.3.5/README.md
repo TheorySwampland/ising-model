@@ -4,6 +4,16 @@
 
 ## Result
 
+### 第三十二批：单点谱、端点与全源平衡双点（2026-10-09）
+
+[报告](output/batch-32.md) · [报告独审](work/review-batch-32.md) · [来源](input/batch32-source.json) · [绑定审计](input/batch32-source-binding-audit.json)。完整原题仍开放。
+
+- [SB](work/single-observation-spectral-budget.md)及[独审](work/review-single-observation-spectral-budget.md)：整个单点实际预算的正 Laplace 谱、完全单调性、严格指数界；有限独立公平自旋有固定正混合。全源和原方差保留，相互作用增长记录未获相同谱。
+- [端点短稿](work/single-observation-endpoint-corollaries.md)及[独审](work/review-single-observation-endpoint-corollaries.md)：单点强度零端点的 Taylor 半径为零，所有有限右导数和固定阶有符号余项仍存在；大强度精确首项为 \(5\sqrt{2\pi}\,u^{-1/2}e^{-u/2}/32\)。
+- [EQ](work/equal-pair-variance-payment.md)及[独审](work/review-equal-pair-variance-payment.md)：完整相互作用平衡双点有 \(\mathcal Q_4/J\le b(tr)\le e^{-tr/2}\)，适用于明确假设下的隐藏全源，整个观测集恰为这两点。保留原 \(V,r\)，没有宣称预算本身完全单调。
+
+三对冻结正文原样采用，数学各一份完整非作者票；报告只汇集。SB 的点态生成元闭合失败和 EQ 的特定非 \(L^1\) 被积函数只限制所指方法。第31批实际收据完整进入本批 source；开发40另行处理。原增长观测集的尺度一致相对预算与后续固定非高斯幅度、唯一全网格共形场仍需继续证明。
+
 ### 第三十一批：欧氏解析方向控制与精确根对预算（2026-10-09）
 
 [报告](output/batch-31.md) · [报告独审](work/review-batch-31.md) · [来源](input/batch31-source.json) · [绑定审计](input/batch31-source-binding-audit.json)。原问题仍开放。

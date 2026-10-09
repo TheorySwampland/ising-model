@@ -56,7 +56,17 @@
 
 如实报告当前证据支持的最强结果及其关键依据。问题尚未解决时，交代可靠进展、核心障碍和最值得继续的方向；对仍有希望的路线，说明已有证据和尚待验证的环节。
 
-## 当前接续记录：第三十一批，2026-10-09
+## 当前接续记录：第三十二批，2026-10-09
+
+**原题仍 OPEN。** 采用 [单点正谱 SB](work/single-observation-spectral-budget.md)／[完整独审](work/review-single-observation-spectral-budget.md)、[端点短稿](work/single-observation-endpoint-corollaries.md)／[完整独审](work/review-single-observation-endpoint-corollaries.md)、[平衡双点 EQ](work/equal-pair-variance-payment.md)／[完整独审](work/review-equal-pair-variance-payment.md)。[报告](output/batch-32.md)、[报告独审](work/review-batch-32.md)、[来源](input/batch32-source.json)与[绑定审计](input/batch32-source-binding-audit.json)记录自然32采用、原冻结角色与实际来源。
+
+SB 为整个单点实际实验给出显式正 Laplace 概率谱、完全单调性与严格指数界；独立公平自旋的多点推广依赖乘积后验。端点短稿证明全部零点右导数存在而 Taylor 半径为零，并给固定阶有符号余项及大强度首项。EQ 在整个等率平衡双点实验支付真实条件方差上界，并保留隐藏相互作用、完整原源与原 \(V,q\)；不能作为增长记录的逐点对支付。EQ 的上包络没有附带预算导数符号声明。
+
+三组各有一份完整非作者审查；作者侧局部手核与报告来源复核不重复计票。单点逐场齐次闭合及双点原始实场 \(L^1\) Fourier 路线的失败都保留其狭窄结论。接着沿 RP 初始能量权重寻找增长观测集相对预算，开发40不在本批采用。
+
+第31批已实际提交 601aac3804579cd5739063b1ae66197deb2ac26f，15条本批变更以其535-blob完整本unit树为保护基线，其中530个旧非导航文件不改。13个unit目录元数据及并发提交消息核对不增加同行证明票；旧后台终止与未发布恢复仍 UNKNOWN。
+
+## 历史接续记录：第三十一批，2026-10-09
 
 **原题仍 OPEN。** 本批采用 [欧氏复管 ET](work/euclidean-tube-source-bounds.md)／[完整独审](work/review-euclidean-tube-source-bounds.md) 与 [原根对 RP](work/root-pair-posterior-budget.md)／[完整独审](work/review-root-pair-posterior-budget.md)。见 [第31批报告](output/batch-31.md)、[报告独审](work/review-batch-31.md)、[来源](input/batch31-source.json)及[绑定审计](input/batch31-source-binding-audit.json)。自然批号31对应开发缓存34/35，冻结正文与历史角色不改。
 

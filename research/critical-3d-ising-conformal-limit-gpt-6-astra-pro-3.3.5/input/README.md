@@ -1,5 +1,15 @@
 # Input
 
+## 第三十二批来源与采用边界（2026-10-09）
+
+[batch32-source.json](batch32-source.json)逐个保存 SB37、B32端点短稿、EQ39 的原作者／冻结／完整独审来源，保留第31批实际成功收据及本批完整本unit树核对。原记录只完整嵌入一次，按准确 JSON 指针索引；历史候选状态与排除批号不重写。[报告独审](../work/review-batch-32.md)与[绑定审计](batch32-source-binding-audit.json)按无环顺序绑定 source、三对原文及导航。
+
+SB 和端点两份冻结独审的 scratch source 相对链接，由该 source 的原始记录身份与指针精确解释；EQ 独审直接指向本 source。端点短稿最初是报告内候选，本批改为独立主稿／独审的原样采用，未添第二份数学票。作者侧 child 的局部检查及未启动的旧线程 followup 如实区分。
+
+root 完整读取三对主稿／独审及作者／审稿原 source 和 freeze；报告 reviewer 的实际完整与定向范围单列。所有目录获取、身份比对、既有审稿阅读及完整证明审查均分别计录。13-unit 最新目录 census 与一条并发提交消息未增加同行证明采用；外部定向检索没有引入新论文前提。
+
+仅本unit五份导航更新，530份旧非导航保护；本批10新增、15变更，预期545 blobs／6 directories。首次 main 2b63a3ed6ada2947a7ee7d42574695effad34a52 下完整541项own等于第31批，compare的300条路径上限不作缺失证据。旧后台终止与未发布恢复仍 UNKNOWN；完整原题仍 OPEN。
+
 ## 第三十一批来源与采用边界（2026-10-09）
 
 [batch31-source.json](batch31-source.json)固定 ET34、RP35 的作者／完整独审记录，NC/NQ36 与 SWQ38 的定向比较、真实 LF 范围和不可变路径身份，以及第30批实际成功收据。[绑定审计](batch31-source-binding-audit.json)与[报告独审](../work/review-batch-31.md)按无环次序绑定来源及十份正文／导航对象。源记录不含自己的 hash，不从候选树推测已发布。
