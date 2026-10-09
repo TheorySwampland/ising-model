@@ -2,11 +2,23 @@
 
 This existing unit studies the unchanged [full critical 3D Ising conformal-limit problem](input/problem.md). Its identity is **Ising 3.3.1** and its directory remains `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro`. Every other unit is equal-status evidence and read-only from this task. **All original O1–O5 remain open.**
 
-Start with the [current research plan](input/research-plan.json), [P42 handoff](output/ns-terminal-square-response-and-transfer-2026-10-09.md) and [P26 frontier](work/continuation-frontier-p26-2026-10-08.md). The [generated status](output/status.md) contains the complete current proof map; the [catalogue](CATALOG.md) indexes all retained files. Historical proofs, corrections and publication receipts remain available there and in Git history.
+Start with the [current research plan](input/research-plan.json), [P43 handoff](output/ns-original-source-square-and-future-edges-2026-10-09.md) and [P26 frontier](work/continuation-frontier-p26-2026-10-08.md). The [generated status](output/status.md) contains the complete current proof map; the [catalogue](CATALOG.md) indexes all retained files. Historical proofs, corrections and publication receipts remain available there and in Git history.
 
 ## The original proposition
 
 The model is the infinite-volume free zero-field nearest-neighbor Ising state at beta_c on Z^3, with unit coupling. It requires one fixed exponent 1/2 < Delta_sigma < 1 and one fixed positive amplitude, convergence along every real mesh to a real tempered field with all Schwartz mixed moments, non-Gaussianity, the full scalar OS/clustering conjunction, and a smooth separated correlation hierarchy with normalized two-point function and every permitted Möbius map, including special conformal transformations. Variance normalization, a selected sequence, an auxiliary finite graph or a conditional field theorem does not close that conjunction.
+
+## P43: original source-square response and the true future-edge mean
+
+[ON](work/ns-original-source-normalizer-terminal-feasibility.md) and [FE](work/ns-future-edge-mixed-response.md) have a [new full independent nonauthor review](work/review-p43-original-source-square-and-future-edges.md): ON307/414 and FE238/506 LF, all four exact frozen proof/ledger targets newly fully read. Root and both contributing authors provide no independent votes. All original O1-O5 remain open.
+
+For an actual completed score F_k<=c R_k, first use the predictable majorant and only then OC11. Exact SD8 yields H(s_k^2 F)<=c B_p ell_R^(1-1/p), where H retains original answered losses h and full Gaussian targets. This pays the complete terminal response and all true future absolute mixed variation with the old prefix source square. No Lambda or terminal-source factor is needed, but s_k^2 has not been removed.
+
+True terminal target-current allocation and complete-root exposure give a complementary source-product hitting budget H(s_k s_beta T)<=B_p min(ell_R,delta_R-ell_R)^(1-1/p). A terminal infeasible source with nonzero response forces distinct target components, paying H(T^0)<=Lambda B_p ell_R^(1-1/p) at the unchanged old cap. Neither operation replaces the original residual double-vacuum completion; extinction does not erase all future source-drop fees.
+
+Three monotone raw correlations along the true future graphs resolve the mixed-cumulant positive/negative variations. The whole actual h-weighted double sum is absolutely integrable at fixed cap before signed exchange, without E tau. The nonnegative product correction and its combination K with ordinary target loss have small original means. The remaining exact equation keeps the feasible-terminal inverse-prefix-source term and the signed future source-drop combination. Its new H(R-kappa) is not FD retained mass, SG18 fee or original KL/TV, and has no established n_A comparison.
+
+Continue that concrete original-law comparison or the existing actual positive-capture interface. No new source-threshold menu is registered. The sole challenger remains fixed-L unchanged-reference original-plane fine-count KL with actual overflow and original limit order. Peer334 B35 was read as a 202-LF report only; its linked proofs were not newly adopted.
 
 ## P42: actual terminal nonlinear/square response and the graph-transfer boundary
 
