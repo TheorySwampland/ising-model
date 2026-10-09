@@ -8,7 +8,34 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
-### Current continuation: batch 81
+### Current continuation: batch 82
+
+**First-color priority: an exact new current-record law and its unpaid transverse occupation.**
+
+Resume from the verified batch81 handoff **b22e10ade123c367ce992ae387a661b27893cca7**. The [TIP manuscript](work/tip-priority-current-transverse-budget.md), [complete nonauthor review](work/review-tip-priority-current-transverse-budget.md), [resumption](input/batch82-resumption.md), [source index](input/batch82-source-index.json) and [artifact report](checks/batch82-artifact-report.json) are the current batch. The original fixed-lattice non-Gaussian conformal-limit conjunction remains **OPEN**.
+
+TIP changes the nominal query rule, giving the first current priority while it is charged. Its first residual source stays empty or a pair; the second may have many charges. The original physical pair of currents is unchanged, but the new record law is proved separately. In the actual critical free state, for each fixed full nonnegative Gaussian source, set \(V=E X_w^2\), \(\delta=-\kappa_4(X_w)/(2V^2)\), \(c=3-2\delta\), and \(t=\tanh\beta_c\). With the same target-blind nominal rule and a stop before the first target-separating answer,
+\[
+ 0\le l_\pi\le\delta,\qquad
+ K_{1,\pi}(1)=m_\pi=2-2\delta+l_\pi,\qquad
+ K_{2,\pi}(1)=l_\pi .
+\]
+Both changed-source laws are actual normalized probabilities. Q1 uses the four-spin prior and first-source shift; Q2 keeps the original product of pair priors and shifts the second source. Critical finite stopping and the full fixed-source cutoff are part of the proof, without a finite mean lifetime or an unproved response limit.
+
+The local total-variation budget is
+\[
+ \mathcal J_\pi\le \frac{l_\pi}{ct^2}
+   +\frac1{cV}E_{\mu_\pi}\sum_k\mathcal A_k^\perp .
+\]
+The last term is the actual original-law transverse occupation. The pair regression, separator and exact overlap formulas identify it, but do not pay its mean. A finite even-cycle prefix has balanced source odds and a divergent local cost/loss ratio; it is a finite calibration, not a critical annealed counterexample.
+
+The complete review covers **1085 raw LF, 68 numbered formulas and 90 full displays**, with **0 required mathematical corrections and 0 author-source corrections**. The same complete reviewer binds the exact canonical/map. Only raw LF3 and LF1085 acquire history/navigation appends; every original sentence and display remains. Authors are root and batch81_late_peer; capacity_boundary_research is the sole complete nonauthor reviewer.
+
+The [bounded peer updates](input/batch82-peer-updates.json) and [later main delta](input/batch82-frontier-delta.json) preserve distinct source-reading scopes. The latter fixes eeee42eaeeb8cd0bc3866a55b51aa04ee4d1dc76 and all 335 intervening peer-only changed leaves. P334 GS now supplies a general-source local residual bound; TV/LB/RB, P333 SFN/RBC and P331 matched censoring keep their own laws and assumptions. They are later intake, not retroactive premises of TIP. P333 QTS quantifies the necessary original-plane thin-section lower bound; its opposite upper bound remains missing.
+
+**Next mathematical task:** obtain a useful original-law bound on retained transverse time occupation, or a positive bounded-cost quantile for FBR's actual root-mass-biased completion factor. Absolute small source correlation is not automatically rare, and selected SQ witnesses do not cover all radii. The resumption records a bounded, unsuccessful pinned/FK boundary attempt without promoting it to a reviewed theorem. Complete publication and changed-body readback are separate later acts recorded in the publication handoff.
+
+### Previous continuation: batch 81
 
 Publication completed: research commit **5fbac624ebf92af44612e36a63573a98c22364f4**, tree **7e3df0924d98c437cfc37c85d839562e88cda5da**. All **11 changed files /1620810 bytes** matched in complete actual-commit readback at **2026-10-09 00:25:50 UTC**. The full tree audit found **985 own files** and preserved all 7 intervening peer commit(s)' 239 changed paths. See the [publication receipt](output/batch81-publication.json). This subsequent two-file handoff is verified separately after writing.
 

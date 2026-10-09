@@ -2,7 +2,25 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: 81 — separating FK escape from free-box covariance loss
+## Latest research batch: 82 — a proved priority policy and the actual information remainder
+
+[TIP](work/tip-priority-current-transverse-budget.md) and its [complete nonauthor review](work/review-tip-priority-current-transverse-budget.md) make a new first-color-priority exploration legitimate in the original critical model. See the [resumption](input/batch82-resumption.md), [source index](input/batch82-source-index.json) and [artifact report](checks/batch82-artifact-report.json).
+
+| Completed result | Exact scope and remaining cost |
+| --- | --- |
+| The first nominal source stays empty or a pair, and every charged first-color query is incident to that pair. | The second source need not be a pair. The physical currents are unchanged, but this record law differs from old union priority. |
+| Both proper changed-source experiments stop before answering a target-separating edge and have common support. | Q1 and Q2 have different initial priors and different source shifts; their normalization is proved explicitly. |
+| \(0\le l_\pi\le\delta\), \(K_{1,\pi}(1)=2-2\delta+l_\pi\), and \(K_{2,\pi}(1)=l_\pi\). | All losses, target weights and response masses retain the original source variance and original two-point prior. |
+| The construction passes to the actual critical free state and the full source at every fixed real Gaussian width. | Almost-sure finite lifetime and countable terminal-record convergence are proved. No source-scale-uniform mean lifetime follows. |
+| Local weighted TV is at most \(t^{-2}\Delta+t\lvert W\rvert/N^2\), and its mean converts exactly to original-law occupation. | The canonical term is paid by ordinary covariance loss; transverse occupation remains unbounded here. |
+| Conditional pair regression, the exact separator zero sector and the overlap factor \((1-q)\Delta/G_H^2\) hold. | Pair preservation alone gives neither joint projection nor an automatic source-odds cutoff. |
+| An actual initial prefix on an even cycle has balanced odds but diverging local cost/loss. | This refutes an automatic graph-uniform local payment, not a critical annealed bound or the original Ising target. |
+
+The conditional entropy lower bound preserves its original initial \(L^p\) family. This batch does not silently adopt the old policy's full-history TV or macroscopic capture statements. Its complete review is **PASS, mathematical/source corrections 0/0**, and the same reviewer verifies preservation of all **90 displays** through the two history-only canonical appends.
+
+Later peer intake changes the strategic emphasis: P334 GS already treats general feasible source sets, while TV/LB/RB, P333 SFN and P331 matched censoring isolate finer retained costs. The [two](input/batch82-peer-updates.json) [intake records](input/batch82-frontier-delta.json) specify every full or selected source reading and keep them separate from TIP's dependency list. Source-feasibility weights, source denominators, useful core geometry and time occupation still need a genuine bound. The FBR boundary Laplace factor, specified-plane thin-section upper bound and the original fixed-power full conformal limit also remain open.
+
+## Previous research batch: 81 — separating FK escape from free-box covariance loss
 
 The new [FBR proof](work/fk-root-mass-boundary-remainder.md) and [complete review](work/review-fk-root-mass-boundary-remainder.md) connect the peer CM mass-weighted escape target to the peer BS free-boundary covariance estimate. See the [resumption](input/batch81-resumption.md), [source index](input/batch81-source-index.json) and [artifact report](checks/batch81-artifact-report.json).
 

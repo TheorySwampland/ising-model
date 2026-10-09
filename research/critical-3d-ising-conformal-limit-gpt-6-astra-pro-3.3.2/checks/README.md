@@ -1,5 +1,25 @@
 # Reproducible finite mathematical checks
 
+## Batch 82 — full TIP audit, exact history binding and source-scope verification
+
+The [complete nonauthor TIP review](../work/review-tip-priority-current-transverse-budget.md) covers the entire actual 1085-LF raw, its 68 TIP tags, all 90 complete displays and the unnumbered arguments. The [source index](../input/batch82-source-index.json) preserves the complete raw, separately actual review prefix and reversible map; the [artifact report](batch82-artifact-report.json) records the separate identity checks.
+
+| Actual immutable object | Git blob | UTF-8 B / literal LF | SHA-256 |
+| --- | --- | --- | --- |
+| Author raw | 03896a163864f691c931968755812f0c15dbca7a | 88404 / 1085 | c88c4162e5fa7b0436bac8747993ede1fd2e234e75e0a0639cfd4d74577a0f21 |
+| Canonical work | 2b36ff9fbd02f738210609b5190261f081b6037c | 89380 / 1085 | 2868c751bcf4c14d03817665a3d1e948305a9c16a049e47ac058683dc9f8fcba |
+| Complete raw-review prefix | 01f9187f4c7b4bd1349f0f85c2a84c8afdeed60d | 44670 / 210 | 951655edfc9e506702e1ac30d929806b28391232a12e84bdac6ca3cf828bfe7f |
+| Complete final review | c26ca7483bf57cedba5a73ffb13ab1770a9cebef | 53471 / 261 | 4e5d3a80eba4e2377a51b361758de5947f6cb9d7e9f2194128ec9aff2dbcc6cf |
+| Reversible map | dcfc2897a68f00aed0b52cb49638e82d6af33e8e | 8568 / 139 | 15bf5c142e9fe1a25e8b24cced382bf38eeb6b7e277eba48cab21a26236961e5 |
+
+The verdict is **PASS: mathematical corrections 0; author-source wording corrections 0**. The same complete reviewer personally retrieved all four binding objects, read the entire 139-LF map, and checked forward/inverse equality. Canonical raw-line changes are exactly LF3 and LF1085: 355 B and 621 B of history/navigation appends. All 1083 other raw lines and every original sentence remain; the total LF stays 1085. The final review preserves its separately actual 44670-B/210-LF prefix and adds one subsequent binding record. There is one complete nonauthor review, not an extra binding vote.
+
+The mathematical audit includes the nominal-source invariant, feasible three-query old-policy distinction, adaptive cylinder factorization, complete-component loss identity, proper Q1/Q2 priors, stop-before-answer support, actual terminal masses, critical finite-component transfer, fixed-source truncation, entropy and two Bernoulli secants, all-odds canonical payment, original-law occupation conversion, mixed-field FKG product covariance, exact separator, overlap weights and both finite calibrations. Adopted primary and peer interfaces have their own explicit reading scopes.
+
+The syntax inventory recognizes **90 standalone opening and closing display delimiters**. A raw substring count finds 91 opening-like strings because the LaTeX cases line-spacing token on raw LF656 contains the same substring; it is not an additional display. This correction concerns a metadata checker, not the mathematical manuscript.
+
+There was **no numerical Ising/current computation, simulation, new enumerator, or mathematical test program** in this batch. Content identities, display preservation, links, full-tree scope and actual published-file comparisons are reproducibility checks distinct from the analytic proof review. Root's author reading and the bounded peer source intakes add no independent vote. The complete original problem is still OPEN.
+
 ## Batch 81 — exact FK remainder, full proof review and finite-domain limit checks
 
 The mathematical audit is the [complete FBR nonauthor review](../work/review-fk-root-mass-boundary-remainder.md). The [source index](../input/batch81-source-index.json) and [artifact report](batch81-artifact-report.json) keep text preservation, source reading and publication evidence separate.

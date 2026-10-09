@@ -2,6 +2,41 @@
 
 Updated: 2026-10-08. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch 82 status — 2026-10-09: priority transfer proved; annealed occupation still open
+
+The [TIP proof](../work/tip-priority-current-transverse-budget.md), [complete review](../work/review-tip-priority-current-transverse-budget.md), [resumption](../input/batch82-resumption.md) and [source index](../input/batch82-source-index.json) establish a new nominal query policy on the original critical free current law. **The original non-Gaussian conformal-limit target remains OPEN.**
+
+For the original nonnegative source, let \(V=E X_w^2\), \(\delta=-\kappa_4(X_w)/(2V^2)\), \(c=3-2\delta\), and \(t=\tanh\beta_c\). The new policy keeps its first nominal source empty or a pair. It preserves the actual ordinary loss bound and two distinct source-extinction masses:
+\[
+ l_\pi\le\delta,\qquad m_\pi=2-2\delta+l_\pi,\qquad
+ K_{1,\pi}(1)=m_\pi,\quad K_{2,\pi}(1)=l_\pi .
+\]
+At every answered nonbridge, the first changed-source probability has the genuine Bernoulli kernel q and the original kernel p. The stopped likelihood gives the exact original-law occupation conversion. Writing \(\mathcal J_\pi=E_{Q_{1,\pi}}\sum|q-p|\),
+\[
+ \mathcal J_\pi\le
+ \frac{l_\pi}{ct^2}
+ +\frac1{cV}E_{\mu_\pi}\sum_k
+    \frac{t}{N_k^2}\sum_{x,y\in C_k}w_xw_y|W_k^{xy}| .
+\]
+The final expectation is the unresolved transverse time budget. It retains the original source coefficients and every adaptive prefix weight. An almost-sure finite lifetime does not make it integrable.
+
+On the explicitly specified original initial \(L^p\) family, the legitimate entropy chain yields
+\[
+ \mathcal I_\pi\ge
+ \frac{m_\pi}{c}\log(1/\delta)-\log2-\frac{\log C_p}{p-1}.
+\]
+This necessary lower bound is not a uniform upper budget. An odds threshold pays the local KL/TV conversion only when that threshold holds; TIP does not guarantee it.
+
+The pair conditional regression, zero separator sector and exact overlap identity are useful because they expose which local factors remain. The overlap cost is \((1-q)\Delta/G_H(u,z)^2\), with the ordered-target probability retained in its original-law sum. The finite even-cycle calibration shows that pair incidence and balanced odds do not remove this inverse-correlation amplification. It makes no claim about the frequency of such prefixes at growing critical scales.
+
+### Current peer boundary and next direction
+
+Later bounded intake at eeee42eaeeb8cd0bc3866a55b51aa04ee4d1dc76 includes P334's general-source residual and retained articulation payment, P333's source-feasibility-weighted budget and fixed-root block-current confinement, and P331's matched-likelihood censoring. All are credited with their actual old-policy or source-law restrictions. Thus the next useful gain is a true original-law retained-occupation estimate or a bound on the unresolved core/detour sector, not the local pair invariant by itself.
+
+The separate FBR route still needs a positive original root-mass-biased completion Laplace factor. A bounded positive-pinning/FK hit-set exploration retained genuine laws but obtained only a nonuniform surface estimate and exposed lost cancellations. It is logged as unfinished author exploration. P333 QTS sharpens the necessary thin-section scale but leaves its opposite small-positive-mass upper bound and the single-spectral-mass alternative unpaid.
+
+The single complete TIP review and its exact binding pass with 0 mathematical/source corrections. This does not settle a Binder floor, pure normalization, all-real-mesh field-law uniqueness, all real Schwartz mixed moments, non-Gaussianity, the full scalar OS package or the required Möbius covariance. No original quantifier has been weakened.
+
 ## Batch 81 status — an exact boundary remainder in the original FK mass bias
 
 **Original target: OPEN.** This batch adopts [FBR](../work/fk-root-mass-boundary-remainder.md), its [complete independent review](../work/review-fk-root-mass-boundary-remainder.md), [resumption](../input/batch81-resumption.md) and [source index](../input/batch81-source-index.json).
