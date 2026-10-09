@@ -86,6 +86,12 @@ foundation_audit 作者、transport_review 完整非作者审稿，CK1–18 PASS
 
 CP/KR/CO 作者分别为 new_unit_intake / transport_review / foundation_audit，完整非作者审稿分别为 foundation_audit / new_unit_intake / transport_review，均 PASS、零必改。八冻结包194件、六规范正文保持原字节；[报告](output/continuation-core-occupation-2026-10-09.md)、[采用审计](input/core-occupation-source-audit.md)、[清单](input/core-occupation-source-manifest.json)、[来源包](input/core-occupation/README.md)和[Gaussian 实际成功回执](input/core-occupation/gaussian-interface-publication-receipt.json)列明全部范围。P32 guarded fixed-R KL 可积性已经付清，但其所需率与本批无权逆折扣仍未付；原全实唯一非高斯共形极限仍 OPEN。
 
+## 第115批：实际预测误差的无对数四阶矩
+
+[LFR主稿](work/log-free-fourth-moments-and-near-critical-windows.md)和[完整非作者审稿](work/review-log-free-fourth-moments-and-near-critical-windows.md)逐项覆盖LFR1–20及未编号证明，PASS、零必修。新正负源拆分直接控制真实spin+independent-Gaussian混合矩，给ED⁴≤6vA_split；实际同record回归误差满足6Θr²，中心化预测器平方差≤32ℓ_*√η+2η。无条件矩估计与原同SQ后验支路严格分开。
+
+[第115批报告](output/continuation-log-free-predictor-moments-2026-10-09.md)支付Θ_Ir_I²→0的完整目标随机平方范围；Gaussian的ceil(R√(2logR+ω_R))窗口适用于任意实ω_R→∞，四阶预算O(e^{-ω_R})，不需增长上限。一般r_I→0仍缺实际a_+ᵀGa_-的控制。作者预冻向NI披露概要的时间保留，故本稿由未预读新proof的native独审；祖先不加票。[来源审计](input/log-free-predictor-source-audit.md)、[精确身份账](input/log-free-predictor-intake/source-identities.json)、[四原件](input/log-free-predictor-intake/frozen-manuscripts.json)与[第114批实际收据](input/publication-batch114.json)记录验证。NI探索checkpoint未独审归档，root近期peer intake范围单列；原始非高斯共形目标仍OPEN。
+
 ## 第114批：定量有限窗口中的完整目标预测器随机平方
 
 [FWQ 主稿](work/full-target-linear-square-in-logarithmic-windows.md)及[完整独立非作者审稿](work/review-full-target-linear-square-in-logarithmic-windows.md)覆盖 FWQ1–24 和全部未编号论证，零必修。固定原临界模型与 V/q 下，checkerboard covariance floor、绝对系数指数矩和真实方差共同给16Θ log(eΘ)r²四阶预算，再给32ℓ_*√η+2η中心化平方差。该全实估计不需 Binder 分支；与 NQ 合用的后验平方升级仍保留同一 SQ、δ_R→0 假设。
