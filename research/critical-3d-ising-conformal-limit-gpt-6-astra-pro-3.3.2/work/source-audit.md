@@ -2,6 +2,16 @@
 
 Audit date: 2026-10-06. Repository snapshot: **f0b3f4bdf6165b10c6b543626709258e0f2dc13d**. Existing research units were read only. This report is an input audit, not a certification of every inherited proof or a solution of the original problem.
 
+## Batch 96 source and actor boundary
+
+The [source index](../input/batch96-source-index.json) binds complete actual HRB raw, review prefix, canonical/map and final review, with all author/version/reviewer histories. Root, current_core and energy_bridge constructed the joint subject; global_frontier reviewed the entire actual457-LF/30-display manuscript as one nonauthor. Prior OCB/CCE/TSB roles are disclosed; upstream exposure is not hidden, but source reviews are not counted as additional HRB votes.
+
+The finite DCI7–14/17–18 contractions, CCE component identities, TSB terminal geometry and OCB finite flux have their exact stated direct-source scopes. Qualitative original critical nonpercolation is credited to ADS with actual selected proof/application ranges; no quantitative arm estimate or full primary-paper audit is invented. Deterministic deletion, fixed positive-probability holes, full-source dominated passage and both supported examples are proved in the new subject.
+
+[Own94](../input/batch96-late-own94-intake.md) and [own95](../input/batch96-late-own95-intake.md) were actually received, preserving each source-session actor and all canonical files. Own95 is newly read at complete report/resumption/current-overview depth, not as six additional whole-proof adoptions. The [13-unit navigation](../input/batch96-unit-navigation.json) records whole-body hashes separately from bounded semantic windows; unread ENTRY portions or absence of an ENTRY progress section are not claims that a unit has no results.
+
+The [frontier record](../input/batch96-frontier-intake.md) retains exact-law distinctions for DCI/MS/RM/SQ/LM/IT. Later B43 is full report-only reception and does not alter the frozen HRB formation checkpoint. The historical SQ, Forum and author-history JSON bodies retain their original preparation/schema labels; their new batch96 file paths are publication navigation, not a rewrite of historical acts. AGENTS remains read-only; AGENTS2 was not read.
+
 ## Batch 95 source and authorship boundary
 
 The [exact source index](../input/batch95-source-index.json) preserves all FSA/LCR/LFC frozen author ledgers, review ledgers, freezes and author acceptances as original UTF-8 strings. The six canonical mathematical bodies are complete unchanged frozen copies. Historical local formation94 and actual publication95 are separate, and no late source is inserted into an earlier raw proof.

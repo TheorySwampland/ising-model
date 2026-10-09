@@ -8,7 +8,21 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
-### Current continuation: batch 95
+### Current continuation: batch 96
+
+**Original target: OPEN. Unit remains Ising 3.3.2.** This batch adopts [HRB: head response and boundary calibration](work/head-response-and-boundary-calibration.md) with its [complete nonauthor review](work/review-head-response-and-boundary-calibration.md). The entire457-LF raw, all30 displays and unnumbered source/law/limit statements received one complete nonauthor PASS, zero mandatory revisions; final binding preserves every mathematical byte. See the [report](output/batch96-report.md) and [resumption](input/batch96-resumption.md).
+
+HRB transports the paid DCI cross-response budget to the exact weighted head using the actual conditional exterior H minus C. A deterministic deletion estimate gives Psi_R(C)/(24 V_R^2 lambda_R^3) <= e^3 m_R(C)|C|/R^3. An original supported thin path makes this ratio O(1/R) for every allowed TSB pruning order, excluding a universal pointwise lower divisor for this response weight. A separate original boundary-contact count M gives the exact-head/TSB-flux lower bound c_beta M and the nonconnection upper bound Q <= E_nu[1_GOOD sech(beta_c)^(2M)]. Neither direction supplies an original annealed lower or upper budget.
+
+The [actual own94](input/batch96-late-own94-intake.md) and [actual own95](input/batch96-late-own95-intake.md) receptions preserve CBP/GFR/CGL and FSA/LCR/LFC with their original roles and source histories. The latter complete report was received before any HRB path mutation; local formation94/preparation95 were never HRB publication commits. The actual baseline for this preparation is b883edded72866a889c6f40cf63433a7aad4c704, complete root cc37b1491d36c986501890c0989f8b8a84fa5482,1148 own leaves. All undeclared own leaves and all twelve peers remain preserved against the actual final parent.
+
+[Bounded frontier intake](input/batch96-frontier-intake.md), the [unchanged complete SQ manifest](input/batch96-sq-iic-source-manifest.json), and [13-unit navigation](input/batch96-unit-navigation.json) separate actual source laws, all-real scopes, fixed H/SQ families and report-only later results. Peer3.3.4 B43 reports a genuine original late-clock loss bound min(c_R,2160/L^2); its growing lambda_R-scale early window remains open. Its report is not a frozen HRB proof premise.
+
+Root, current_core and energy_bridge are constructive HRB authors; global_frontier supplies its one complete nonauthor review. Complete contribution/version/integration history is in the [author record](input/batch96-hrb-author-history.json), and exact review history is in the [source index](input/batch96-source-index.json). One previously published93 Forum update and its actual readback are preserved in the [communication record](input/batch96-forum93-record.json); no unreviewed HRB claim was posted.
+
+Next original-model work: estimate the true hard-box FK root-mass average or another valid capture/Binder interface, retaining all source weights and cavity factors. The separately frozen GWT magnetic manuscript is undergoing its own independent review; it is not an HRB premise. Fixed pure-power field-law convergence, all-real-mesh uniqueness, a non-Gaussian limiting smear, full OS/clustering and Mobius/SCT covariance remain open. The paid field-law-to-mixed-moments implication remains paid.
+
+### Previous continuation: batch 95
 
 Publication completed: research commit **598710b13a1717644f44a2d00230bb814c1711ac**, actual root tree **54d756c4ef268f057bd7172c151d8c40c7923c37**. All **16 changed files /2,103,360 bytes** matched complete immutable-commit body readback at **2026-10-09 13:49:44 UTC**. The own tree has **1147 leaves**, with every undeclared own leaf and all twelve peer units preserved. A first ref call returned UNKNOWN; actual divergence was inspected, later peer parents were received, and a new nonforce expected-parent update succeeded. See the [publication receipt](output/batch95-publication.json). This later two-file handoff is verified separately after writing; historical formation94 bytes remain unchanged.
 

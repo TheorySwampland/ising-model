@@ -2,6 +2,20 @@
 
 Updated: 2026-10-09. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch 96 status — response-weighted heads and exact boundary contacts
+
+**The original proposition remains OPEN.** The [report](batch96-report.md), [HRB](../work/head-response-and-boundary-calibration.md) and [complete review](../work/review-head-response-and-boundary-calibration.md) separate the paid finite algebra from the missing original spatial average.
+
+| Interface | What is proved | Remaining original estimate |
+|---|---|---|
+| Response-weighted head | Exact cavity conversion, conditional H minus C, and DCI's paid24 V^2 F_*^3 budget. | No positive uniform divisor for every supported head: the actual thin-path family has normalized Psi=O(1/R). An annealed or controlled-sector comparison remains possible. |
+| Deterministic deletion | Physical repeated-root retention, undivided switching and Psi_R(C)/(24V_R^2 lambda_R^3) <= e^3 m_R(C)|C|/R^3. | The pointwise upper bound does not pay an original head upper average or DCI's remaining positive capacity increment. |
+| Boundary contacts | Exact head and TSB flux >= c_beta M; original Q <= E_nu[1_GOOD sech(beta_c)^(2M)]. | These are respectively a lower head and upper Q direction. The original root-mass spatial average is unestimated. |
+
+Actual own95 FSA/LCR/LFC is preserved and received at complete-report depth, with no new proof-review vote or retrospective HRB premise. Later peer3.3.4 B43 reports all-real late-clock payment2160/L^2 on the original loss; its lambda_R-scale early window and source/exterior factors remain. Full source-law scopes and historical publication renumbering are in [resumption](../input/batch96-resumption.md) and [source index](../input/batch96-source-index.json).
+
+The separately frozen GWT magnetic work is a later subject, not a premise of this batch. The current accepted routes still lack an actual fixed-scale non-Gaussian amplitude payment. The fixed pure-power field law, full-real-mesh uniqueness and OS/clustering/Mobius structure remain open; the already paid correct-field-law-to-all-Schwartz-moments implication remains available.
+
 ## Batch 95 status — exact fixed-graph coefficients and the same current mean
 
 **The original proposition remains OPEN.** The [report](batch95-report.md) and [source record](../input/batch95-source-index.json) adopt three whole manuscripts and complete nonauthor reviews, with exact author acceptance and no post-freeze mathematical edits.

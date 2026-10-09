@@ -1,5 +1,13 @@
 # Reproducible finite mathematical checks
 
+## Batch 96 verification boundary
+
+[HRB's one complete nonauthor review](../work/review-head-response-and-boundary-calibration.md) covers the complete457-LF/30-display joint manuscript and all unnumbered arguments. Required mathematical, normalization, source-attribution and scope corrections: zero. Same-reviewer final binding verifies the actual raw, actual complete prefix, canonical and full two-replacement map; canonical changes only LF3/457 history/navigation. The entire15-display review prefix is preserved.
+
+Authors root/current_core/energy_bridge supply author-side acceptance, not independent votes. The [complete author history](../input/batch96-hrb-author-history.json) retains both response versions, BCT contribution, all integration replacements and the initial author-read wording correction. The source index retains both reviewer prefreeze versions and all three exact wording edits; none changes the author raw. Original OCB's genuine earlier radius correction is not erased.
+
+No mathematical program, simulation, numerical integration, enumeration, symbolic or formal checker was run. Full-text/hash/LF/CR/JSON, relative-link, complete-tree, declared-path and nonforce expected-parent/ref checks are publication bookkeeping. The verified empty-Contents-body fallback binds the exact actual commit/tree/path before reading the whole blob and rejects wrong SHA or nonempty wrong body. [Artifact checks](batch96-artifact-report.json) concern preparation; actual publication and subsequent handoff are verified after execution.
+
 ## Batch 95 verification boundary
 
 Three entire frozen main/review pairs are adopted: FSA by magnetic, LCR by current, LFC by root, all PASS with zero required corrections and separate complete author acceptance. Root coauthored FSA; its reception is not an independent vote. All numbered formulas and unnumbered source/normalization/limit/role claims were reviewed. [Exact source records](../input/batch95-source-index.json) preserve original bytes, complete ledgers and freeze/acceptance histories.

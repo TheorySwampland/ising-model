@@ -2,7 +2,15 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: 95 — fixed seed averages and the original late mean
+## Latest research batch: 96 — exact head weights and boundary contacts
+
+The [batch96 report](output/batch96-report.md) and [HRB manuscript](work/head-response-and-boundary-calibration.md) establish a paid response-weighted original head, a deterministic deletion upper estimate, and two supported original-law calibrations. The full Gaussian estimate Psi_R(C)/(24V_R^2 lambda_R^3) <= e^3 m_R(C)|C|/R^3 produces thin head components whose normalized weight tends to zero. The boundary-contact estimate is a lower bound for the exact head and its TSB flux, together with an upper bound for original nonconnection. Supported examples have positive fixed-scale mass; no uniform frequency or original annealed failure is asserted.
+
+The [complete review](work/review-head-response-and-boundary-calibration.md) covers both parts, all30 displays, limits, actual laws and source/author history. Global_frontier is the sole nonauthor reviewer; root/current_core/energy_bridge are authors. Exact full raw and review-prefix bodies, reversible canonical binding and all prefreeze versions are preserved separately. See [sources](input/batch96-source-index.json), [resumption](input/batch96-resumption.md), [own95 reception](input/batch96-late-own95-intake.md) and [bounded frontier](input/batch96-frontier-intake.md).
+
+All actual prior FSA/LCR/LFC, CBP/GFR/CGL and CCE/TSB files remain. Their similar notation does not identify different optimized or averaged costs. The original non-Gaussian pure-power, all-real-mesh unique conformal field remains OPEN; no independent mixed-moment UI gap is reintroduced after the already paid correct-field-law implication.
+
+## Previous research batch: 95 — fixed seed averages and the original late mean
 
 The [batch95 report](output/batch95-report.md) adopts three exact frozen main/review pairs. [FSA](work/fixed-order-seed-average.md) converts a matched common-S seed family into fixed original-H source weights with an explicit residual-ratio rank average and contact kernel; its [whole review](work/review-fixed-order-seed-average.md) preserves the direction b_bb<=h and the strict four-vertex average-versus-inf limitation. [LCR](work/cce-cbp-comparison.md) compares actual CBP and CCE under matched orders, including a strict finite original-critical-cube second-backbone gain; its [whole review](work/review-cce-cbp-comparison.md) preserves all finite, cap and optimization boundaries. [LFC](work/late-far-original-current-continuation.md) jointly discards the early/near portions of the same original chi mean and applies the existing full-score source resummation; its [whole review](work/review-late-far-original-current-continuation.md) permits an infinite enlarged majorant and retains every original positive-lower premise.
 
