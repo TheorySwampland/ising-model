@@ -1,7 +1,7 @@
 {
   "unit": "Ising 3.3.1",
   "batch": "P41",
-  "status": "reviewed_content_prepared_not_yet_published",
+  "status": "published_content_all_changed_files_verified",
   "baseline": "c453b9ea08b3dc3d18f73d3d2fb1251e45fee5ff",
   "baseline_tree": "8ffb74194b19ba8d5d46834d9f339b4b093f2926",
   "preintegration_remote_check": {
@@ -96,7 +96,174 @@
       "members": 46
     }
   },
-  "publication": null,
-  "readbacks": null,
-  "validation_note": "Structural check of declared metadata, links, pins and recovery bytes. Distinct from the complete new independent analytic review; no proof or dependency-completeness certification."
+  "publication": {
+    "unit": "Ising 3.3.1",
+    "batch": "P41",
+    "kind": "content",
+    "commit": "0509fb0011fe779dcb2dad24a3ed54d0aad4c737",
+    "parent": "96ba7624f113684ccb593facf70e3261f019304d",
+    "parent_tree": "743b01c59f3ebd6e8afaf8e2a4290a8a8230c401",
+    "tree": "b1ef1584807879d8b004e1b1c45d6200964c9636",
+    "own_tree": "d5df75fc6194cf24ff4a840220e1e1fbbc8331ae",
+    "commit_time_utc": "2026-10-09T05:58:05Z",
+    "verified_at_utc": "2026-10-09 05:58:37 UTC",
+    "changed_files": 14,
+    "new_files": 9,
+    "canonical_files": 1349,
+    "expected_head_update_success": true,
+    "force": false,
+    "preserved_peer_changes_since_previous_receipt": 431,
+    "scope": {
+      "deletions": 0,
+      "outside_own_leaves": 0,
+      "all_parent_child_entries_checked": true,
+      "sha_type_mode_checked": true,
+      "changed_ancestor_trees": 7,
+      "total_tree_entries": 9731
+    },
+    "creation_attempts": [
+      {
+        "operation": "create_commit",
+        "parent": "96ba7624f113684ccb593facf70e3261f019304d",
+        "tree": "b1ef1584807879d8b004e1b1c45d6200964c9636",
+        "response": {
+          "content": [
+            {
+              "type": "text",
+              "text": "RemoteProtocolError: Server disconnected without sending a response."
+            }
+          ],
+          "structuredContent": {
+            "error": "RemoteProtocolError: Server disconnected without sending a response.",
+            "error_code": "UNKNOWN"
+          },
+          "isError": true
+        },
+        "commit_identity_confirmed": false,
+        "branch_update_called": false,
+        "observed_main_after_error": "96ba7624f113684ccb593facf70e3261f019304d"
+      },
+      {
+        "operation": "create_commit",
+        "parent": "96ba7624f113684ccb593facf70e3261f019304d",
+        "tree": "b1ef1584807879d8b004e1b1c45d6200964c9636",
+        "response": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Action completed."
+            }
+          ],
+          "structuredContent": {
+            "sha": "0509fb0011fe779dcb2dad24a3ed54d0aad4c737"
+          },
+          "isError": false
+        },
+        "commit_identity_confirmed": true,
+        "branch_update_called": true
+      }
+    ]
+  },
+  "readbacks": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/CATALOG.md",
+      "sha": "7b0b2574e6ce0f0a3fb2c70de5b6336b61dbf0e7",
+      "bytes": 130840,
+      "sha256": "08a4d9782c3fc426b7de632099e5479dbaca0610b99a04b42b53075499375fe9",
+      "exact_content": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/ENTRY.md",
+      "sha": "292c6cae8e0f671da80ab1ca2db2d1973a4f52d4",
+      "bytes": 43115,
+      "sha256": "ae39ebb6f87c790671ace9236740edb4cd5fee685c34feece21adfd095287dcd",
+      "exact_content": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/README.md",
+      "sha": "96743aab457e3b9bf93e46e625ee81f45a229f10",
+      "bytes": 3340,
+      "sha256": "af0407b97f66bf44d5160366355aeb9d9c458a09f1a4499d46bcab0c7f8ccb55",
+      "exact_content": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/p41-proof-review.json",
+      "sha": "8abd412f8f5747a4056e6f7fe71be672244f204e",
+      "bytes": 45162,
+      "sha256": "61c15790c4f57a87f4366711b5a1284b5326121ab4ec40b999e70e7969644f74",
+      "exact_content": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/research-plan.json",
+      "sha": "7959b50f70920a2fa4a7896f8dd20b950d9d7f76",
+      "bytes": 445552,
+      "sha256": "15babd95b4b0a516a22dad226935b28a4d117ee518a22b9c112c86bff955d041",
+      "exact_content": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/ns-first-arrival-response-transport.json",
+      "sha": "ae74830c8d7a721966616eb563dea75c114d481b",
+      "bytes": 33008,
+      "sha256": "b5c63f46aaddb0ee42995c55c01830f086be250c11eeafee76d7d869602ae5b0",
+      "exact_content": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/ns-original-current-reinsertion.json",
+      "sha": "ba82cdb094951216d6c67ebbf1d96756a04f8395",
+      "bytes": 35820,
+      "sha256": "35c0140dd48c054a89ed95a62d10a855cf47ef5ca0d7af2862b9167a6300f5f9",
+      "exact_content": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/p41-first-arrival-and-source-flow.json",
+      "sha": "ce5d344f303dea4565150c0fe007917923e37b96",
+      "bytes": 60421,
+      "sha256": "22a2791791e4bca1024a92cd8a4998306fe59285fe04fc624bb4c207834b35c9",
+      "exact_content": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-first-arrival-and-source-flow-2026-10-09.json",
+      "sha": "0dd2435c339dc1b8ba7678308380fc7d56c919b0",
+      "bytes": 3628,
+      "sha256": "da7a65c6e967865e2c808c5552107fa15933121968d6fe7ddddabaa1106a5efe",
+      "exact_content": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-first-arrival-and-source-flow-2026-10-09.md",
+      "sha": "5b9c41a09a4ca3523d3be1d9d452439c23198686",
+      "bytes": 17862,
+      "sha256": "0c49c12e86578afc3a5f05fc1211e1a5637e2f125cff04dfcb5178c8b6cc2726",
+      "exact_content": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/status.md",
+      "sha": "fad0a92881fa3c8b087cf6735a76a8091e0a36a0",
+      "bytes": 129648,
+      "sha256": "df1a4f3b4c360e53a63cb0b514f8bde12de0a2e9085868d5be64445c8579b4db",
+      "exact_content": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-first-arrival-response-transport.md",
+      "sha": "47c3140f2f245d65fc52f734e40f4c79902a053f",
+      "bytes": 17573,
+      "sha256": "0f2a8d38a812dd494841edc762bf21bb332b35c6519a425da07940e3fbd5f589",
+      "exact_content": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-original-current-reinsertion.md",
+      "sha": "325ed098f4a826fdc8781f794325f5224ea56b4d",
+      "bytes": 18117,
+      "sha256": "6b9c5a01793dea85b579abd4b7a9ddb7dc2100d85c9723dbbd847d5e0035d44a",
+      "exact_content": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p41-first-arrival-and-source-flow.md",
+      "sha": "88602c7cee3c5789c418955fd7ab67594c6ed1ba",
+      "bytes": 34259,
+      "sha256": "958d8fe6e54c80d450607c94baee48c6c39850512faf5106ce16ee9365fc9495",
+      "exact_content": true
+    }
+  ],
+  "validation_note": "Structural check of declared metadata, links, pins and recovery bytes. Distinct from the complete new independent analytic review; no proof or dependency-completeness certification.",
+  "receipt_scope": "Only completed P41 content expected-head force:false publication and all immutable text/blob/full-tree scope checks are recorded. The containing receipt and its readback are identified only after they occur."
 }

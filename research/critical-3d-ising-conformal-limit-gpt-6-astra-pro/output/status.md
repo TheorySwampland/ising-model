@@ -141,13 +141,13 @@ Current obligations, source qualifications, claim dependencies and route decisio
 
 FT1-20: every actual nontrivial residual component meets the actual active pool; exact target-independent first-arrival parity expansion with deeper deleted-graph continuation, nonnegative full-source transport and its exact covariance defect; legal original-completion trial and actual mean costs; fixed-source critical passage. No uniform cost payment or positive score.
 
-[Proof](../work/ns-first-arrival-response-transport.md) | [Source record](../input/sources/ns-first-arrival-response-transport.json). written derivation prepared for publication; complete new independent nonauthor PASS on FT247/ledger238. Actual original s/r cost remains unpaid; no inverse-M or Gaussian Markov input. All O1-O5 open.
+[Proof](../work/ns-first-arrival-response-transport.md) | [Source record](../input/sources/ns-first-arrival-response-transport.json). published written derivation; complete new independent nonauthor PASS on FT247/ledger238. Actual original s/r cost remains unpaid; no inverse-M or Gaussian Markov input. All O1-O5 open. Content 0509fb0011fe779dcb2dad24a3ed54d0aad4c737 was published with expected-head force:false; all14 changed files have exact immutable text/blob readbacks and full parent-child tree SHA/type/mode scope verification. The containing receipt is separately observed.
 
 ### Original-current reinsertion, bridge event and common-matching cost
 
 RI1-14: normalized three-current extension with original P marginal, signed target-bridge identity and source-feasibility total-current law; exact SG hit remainder and first independent mismatch event with its jump-before-killing weight; UI common-matching supermartingale, exact net/gross decomposition and surviving shifted inverse-source factor. No vanishing upper bound or full KL/capture payment.
 
-[Proof](../work/ns-original-current-reinsertion.md) | [Source record](../input/sources/ns-original-current-reinsertion.json). written derivation prepared for publication; complete new independent nonauthor PASS on RI246/ledger316. Exact original marginal, source-feasibility normalizers and UI/net-gross proof checked. Weighted bridge expectation and growth term remain unpaid; all O1-O5 open.
+[Proof](../work/ns-original-current-reinsertion.md) | [Source record](../input/sources/ns-original-current-reinsertion.json). published written derivation; complete new independent nonauthor PASS on RI246/ledger316. Exact original marginal, source-feasibility normalizers and UI/net-gross proof checked. Weighted bridge expectation and growth term remain unpaid; all O1-O5 open. Content 0509fb0011fe779dcb2dad24a3ed54d0aad4c737 was published with expected-head force:false; all14 changed files have exact immutable text/blob readbacks and full parent-child tree SHA/type/mode scope verification. The containing receipt is separately observed.
 
 ### Actual completed-label odd trial and terminal covariance cost
 
