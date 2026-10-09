@@ -2,11 +2,21 @@
 
 This existing unit studies the unchanged [full critical 3D Ising conformal-limit problem](input/problem.md). Its identity is **Ising 3.3.1** and its directory remains `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro`. Every other unit is equal-status evidence and read-only from this task. **All original O1–O5 remain open.**
 
-Start with the [current research plan](input/research-plan.json), [P49 handoff](output/ns-source-free-through-and-completion-2026-10-09.md) and [P26 frontier](work/continuation-frontier-p26-2026-10-08.md). The [generated status](output/status.md) contains the complete current proof map; the [catalogue](CATALOG.md) indexes all retained files. Historical proofs, corrections and publication receipts remain available there and in Git history.
+Start with the [current research plan](input/research-plan.json), [P50 handoff](output/ns-through-allocation-and-signed-gap-2026-10-09.md) and [P26 frontier](work/continuation-frontier-p26-2026-10-08.md). The [generated status](output/status.md) contains the complete current proof map; the [catalogue](CATALOG.md) indexes all retained files. Historical proofs, corrections and publication receipts remain available there and in Git history.
 
 ## The original proposition
 
 The model is the infinite-volume free zero-field nearest-neighbor Ising state at beta_c on Z^3, with unit coupling. It requires one fixed exponent 1/2 < Delta_sigma < 1 and one fixed positive amplitude, convergence along every real mesh to a real tempered field with all Schwartz mixed moments, non-Gaussianity, the full scalar OS/clustering conjunction, and a smooth separated correlation hierarchy with normalized two-point function and every permitted Möbius map, including special conformal transformations. Variance normalization, a selected sequence, an auxiliary finite graph or a conditional field theorem does not close that conjunction.
+
+## P50: source-bearing allocation and a paid signed gap
+
+[SBA](work/ns-source-bearing-through-allocation.md) and [SAG](work/ns-signed-allocation-gap.md) have a [new complete nonauthor review](work/review-p50-through-allocation-and-signed-gap.md): exactly223/257 and429/617 LF,41 analytic groups. Root and contributors remain authors. Four frozen originals retain their historical pending text; completed P49 publication facts and this later review are recorded separately. O1-O5 remain open.
+
+SBA adds an auxiliary target-source current at a fixed prefix and exactly reallocates total source S. The connection probability c=s-prime*g/s is essential. A true-first-current source-to-port attachment, with all actual queried counts and actual second source retained, pays H_Far(c a_rec)<=Lambda b_R(L). The unweighted original score still contains p_star/c; both it and the unrecovered source-bearing through part remain unpaid.
+
+SAG works on the actual finite positive-mismatch measure H. Connected-sector allocation and the exact signed gap yield H(z)=N0_active<=t^-2 ell, preserving ties and source overlap. The original inverse-varpi attachment excess U_RN differs from a connected carrier K_conn by at most one t^-2 ell budget, with no radius error. K_conn is a product of two conditional scores, not a physical same-pair original-K event; it and nonattachment remain unpaid. Full unexpanded carriers need not be absolutely integrable.
+
+Continue exact first-colour retention and physical-current projection in a separately reviewed next batch. Do not identify SBA c with SAG c_conn, delete inverse source factors, adopt unfinished P51 candidates or infer positive J0/capture. The fixed-L unchanged-reference original-plane fine-count KL remains the sole challenger.
 
 ## P49: source-free through payment and exact original completion
 

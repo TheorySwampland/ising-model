@@ -19,7 +19,7 @@
       "id": "O3",
       "goal": "Non-Gaussianity of the specified limiting field",
       "status": "open",
-      "gap": "Same-final-field non-Gaussianity remains open. SFT pays the complete-source-free through fee, leaving R^S. PAK pays only a varpi-weighted true-first-colour attachment, leaving finite inverse-varpi and nonattachment costs. J0 has no positive lower; full I_ball and R_post are not paid. Original conditional lower hypotheses, positive odd terminal capture/information payment and same-final-field transfer remain; these new remainders are not asserted equivalent to O3."
+      "gap": "Same-final-field non-Gaussianity is open. SFT source-free through is paid; SBA pays only c-weighted true-original attachment while inverse c and unrecovered R^S remain. SAG identifies inverse-varpi attachment excess with a connected carrier up to one t^-2 ell error; that carrier and nonattachment remain unpaid. No positive J0/capture or entire I_ball/R_post payment, and no equivalence of these particular remainders to O3."
     },
     {
       "id": "O4",
@@ -5503,11 +5503,68 @@
         "work/review-p49-source-free-through-and-completion.md"
       ],
       "note": "PAK1-20: distinguishable-copy source allocation gives Mplus=g_D(A)g_D(C)varpi and a full integer-current original completion, retaining both queried-count kernels and the actual second source. The equal-prefix finite measures satisfy dC/dR=1_Bplus/varpi. Their canonical original-first-colour attachment pays by min(R_post,E sum h,Lambda b_R(L)); the unweighted carrier splits exactly into that paid term plus finite nonnegative inverse-varpi RN and nonattachment remainders. No positive attachment mass or o(1) total remainder is proved."
+    },
+    {
+      "id": "ORIGINAL_NS_SOURCE_BEARING_THROUGH_ALLOCATION_COMPLETION",
+      "title": "Exact source-bearing through allocation and paid connection-weighted original completion",
+      "status": "rechecked",
+      "targets": [
+        "O3"
+      ],
+      "requires": [
+        "ORIGINAL_NS_SOURCE_FREE_THROUGH_FEE_PAYMENT",
+        "ORIGINAL_NS_CAPPED_CURRENT_TARGET_NEIGHBOURHOOD_ERROR",
+        "ORIGINAL_NS_FIXED_PREFIX_DOUBLE_ROOT_SOURCE_IDENTITY",
+        "ORIGINAL_NS_DISAGREEMENT_ORIGINAL_TERMINAL_COMPLETION",
+        "ORIGINAL_NS_KILLED_SOURCE_CRITICAL_PASSAGE",
+        "CURRENT"
+      ],
+      "proofs": [
+        "work/ns-source-bearing-through-allocation.md",
+        "work/review-p50-through-allocation-and-signed-gap.md"
+      ],
+      "note": "SBA1-12: a fixed-prefix auxiliary X-current restores total boundary S and yields the exact (B,X) to (S,empty) allocation density1_Conn/c, c=s-prime*g/s. Retaining actual queried integer counts, true S2 and a true-first-current source-to-port attachment gives H_Far(c a_rec)=E actual sum h Far p_star j <=Lambda b_R(L)=o(1). The unweighted score retains p_star/c and the full s2/s-prime prefactor; both H_Far(a_rec) and the unrecovered source-bearing fee remain finite and unpaid. The old logarithmic radius is unchanged."
+    },
+    {
+      "id": "ORIGINAL_NS_SIGNED_ALLOCATION_GAP_PAYMENT",
+      "title": "Ordinary-loss payment of the signed allocation gap and inverse-conditioning attachment comparison",
+      "status": "rechecked",
+      "targets": [
+        "O3"
+      ],
+      "requires": [
+        "ORIGINAL_NS_POST_ANSWER_ALLOCATION_COMPLETION",
+        "ORIGINAL_NS_FINITE_POST_ANSWER_SOURCE_HIT_REMAINDER",
+        "ORIGINAL_NS_CAPPED_CURRENT_TARGET_NEIGHBOURHOOD_ERROR",
+        "ORIGINAL_NS_FIXED_PREFIX_DOUBLE_ROOT_SOURCE_IDENTITY",
+        "ORIGINAL_NS_DISAGREEMENT_ORIGINAL_TERMINAL_COMPLETION",
+        "ORIGINAL_NS_KILLED_SOURCE_CRITICAL_PASSAGE",
+        "CURRENT"
+      ],
+      "proofs": [
+        "work/ns-signed-allocation-gap.md",
+        "work/review-p50-through-allocation-and-signed-gap.md"
+      ],
+      "note": "SAG1-24: on the actual finite positive-mismatch measure H with H1=J0<=3, connected-sector allocation gives c_conn=r(1-varpi_minus). The exact z=M0/abs(minor), omega=(1-z)+ algebra yields H z=N0_active<=t^-2 ell and a signed integrable comparison, without subtracting infinite full carriers. The canonical true-first-colour attachment B_attach=H(f_L varpi) pays by Lambda b_R(L). C_attach-K_conn lies in[-t^-2 ell,Lambda b_R(L)], and H[f_L abs(omega(1-varpi)-c_conn)]<=t^-2 ell, hence abs(U_RN-K_conn)<=t^-2 ell. K_conn, nonattachment and the full post-answer remainder remain unpaid."
     }
   ],
-  "coverage": "Current P49: new complete four-subject nonauthor review adopts SFT original complete-source-free through payment and PAK full integer-current allocation/completion with paid varpi-weighted original-first-colour attachment. Source-bearing through, inverse-varpi excess, nonattachment carrier, full I_ball, positive J0/capture and original information/final-field/conformal obligations remain open. No unwritten SFT/PAK/PGN composition.",
+  "coverage": "P50: new complete four-subject review adopts exact SBA source allocation/original completion with c-weighted attachment paid and SAG signed allocation-gap comparison paid by one ordinary-loss budget. Unweighted source-bearing through, inverse-density connected carrier, nonattachment, full I_ball, positive J0/capture and the final field/conformal problem remain open.",
   "review_date": "2026-10-09",
   "records": [
+    {
+      "title": "SBA original-law continuation",
+      "proof": "work/ns-source-bearing-through-allocation.md",
+      "source": "input/sources/ns-source-bearing-through-allocation.json",
+      "scope": "SBA1-12: a fixed-prefix auxiliary X-current restores total boundary S and yields the exact (B,X) to (S,empty) allocation density1_Conn/c, c=s-prime*g/s. Retaining actual queried integer counts, true S2 and a true-first-current source-to-port attachment gives H_Far(c a_rec)=E actual sum h Far p_star j <=Lambda b_R(L)=o(1). The unweighted score retains p_star/c and the full s2/s-prime prefactor; both H_Far(a_rec) and the unrecovered source-bearing fee remain finite and unpaid. The old logarithmic radius is unchanged.",
+      "evidence_status": "written derivation prepared for publication; one new complete four-subject nonauthor PASS,41 analytic groups. Root and contributors are authors; no identity, source reading or old vote is an extra review. Frozen pending statements retained. No P51 pre-adoption or O1-O5 closure."
+    },
+    {
+      "title": "SAG original-law continuation",
+      "proof": "work/ns-signed-allocation-gap.md",
+      "source": "input/sources/ns-signed-allocation-gap.json",
+      "scope": "SAG1-24: on the actual finite positive-mismatch measure H with H1=J0<=3, connected-sector allocation gives c_conn=r(1-varpi_minus). The exact z=M0/abs(minor), omega=(1-z)+ algebra yields H z=N0_active<=t^-2 ell and a signed integrable comparison, without subtracting infinite full carriers. The canonical true-first-colour attachment B_attach=H(f_L varpi) pays by Lambda b_R(L). C_attach-K_conn lies in[-t^-2 ell,Lambda b_R(L)], and H[f_L abs(omega(1-varpi)-c_conn)]<=t^-2 ell, hence abs(U_RN-K_conn)<=t^-2 ell. K_conn, nonattachment and the full post-answer remainder remain unpaid.",
+      "evidence_status": "written derivation prepared for publication; one new complete four-subject nonauthor PASS,41 analytic groups. Root and contributors are authors; no identity, source reading or old vote is an extra review. Frozen pending statements retained. No P51 pre-adoption or O1-O5 closure."
+    },
     {
       "title": "SFT original-law continuation",
       "proof": "work/ns-original-source-free-through-budget.md",
@@ -6505,7 +6562,7 @@
   ],
   "current_route": {
     "active": "Original NS single-stop actual-active-pool positive capture in the prescribed critical Gaussian sourced-plus-vacuum experiment",
-    "next": "Continue the same original actual-h source-response route. For R^S construct a source allocation that returns a real original first-colour path with complete queried counts and actual second source; retain its exact connection and colour probabilities. For R_post compare the exact conditioned/unconditioned completed kernels and seek payment of the RN excess and nonattachment. Keep full Gaussian weights, true exterior source factors, original thresholds/stops and original future law. Later through-allocation and signed-gap drafts need their own complete nonauthor review. The sole challenger remains fixed-L unchanged-reference original-plane fine-count KL.",
+    "next": "Continue the same actual-h stopped source-response route. Resolve the inverse c and colour-retention kernels on true original first-current completions, retaining real zero-success mass and all queried counts/S2. Project the SAG conditional attachment carrier onto the same original physical current law, seek payment of its excess above that law, and keep the one-budget signed comparison. P51 FPC/projected-attachment candidates require a separate complete review. No new hypotheses or third route; fixed-L unchanged-reference original-plane fine-count KL remains the sole challenger.",
     "challenger": "Original-plane high-branch count entropy at fixed L, original unconditioned q, unrenormalized mu_dense and outer-volume-before-R-before-L order. P27 CB pays coarse entropy and reduces the rate to weighted within-bin KL, including all overflow. P28 SM local source conversion is common-hit only and its order-R worst-case allowance is insufficient; its product split is integrability-safe only with finite support cutoffs or paired limits. RP excludes direct half-record count-filtered positive Gram gluing but leaves fully endpoint-aggregated positivity unresolved. Do not start more graph catalogues or assume conditional reflection positivity. The original fine-count sublogarithmic rate and the distinct required physical/nonlinear or reflected positive gap remain open. P32 PI is a bounded author-scoped audit only: original-q one-site insertion leaves a singleton-normalizer and factorial allowance; it supplies no adopted fine-KL rate and is outside the GI/TP independent PASS. P37 PL is another bounded author-only attempt, archived with exact odd-path completion weights and the cubic plaquette normalizer obstruction. It has no independent-review adoption or new fine-count rate; no new route or conditional association premise is introduced.",
     "parked": "The ordinary-fold Gamma interface and its separated/all-pair/resampling refinements are preserved as available background, not a second active route. CR19 common-past loss and the complete critical-box transport remainder remain open; delta>=4 b_beta Gamma is one-sided. The global same-source A_w<=2delta_w and accepted-history entropy candidate also remain open. Generic coefficient-one group/root inverse conjectures and optional topology enumeration are not the active task. Native, augmented, collision, NS and allocation laws stay distinct. All O1/O2/O4/O5 retain their separate obligations."
   },
@@ -6623,7 +6680,8 @@
     "P46: exactly two frozen subjects receive a new complete independent review; authors and hash/source readers add no votes. TH owns the prior neighbourhood mechanism and the q_*<=8delta calibration is not a stronger asymptotic radius result. Future complete-K exclusion is used only under actual h; CE17 receives predictable Far. GN20 is conditional on the actual full exterior before global disconnection, with all four boundary-source partitions retained. The exterior mixture, s2/s-prime, old n_A premise, original stops and full Gaussian remain. GN24 loses the mismatch telescope and does not pay history occupation. Later peer/primary navigation and finite source-comparison explorations are not extra adopted GN conclusions. O1-O5 remain open.",
     "P47: four frozen author objects and one complete new nonauthor review,29 analytic groups; no reused vote. CD cap is lifted pathwise to full currents before a future Bad restriction. Only predictable scores use compensation; no CD14 future restriction. CGN removes IP-H only from the neighbourhood upper, not the old lower theorem. QP retains full Gaussian, two ordered c factors, G0 L r0/s-prime, s2 and g_out^2; positive prefix sums may be infinite, no J0 lower bound. IT is already existing and UI/NT unreviewed; SSW/peer334 later intake is not an additional proof premise. O1-O5 open.",
     "P48: exact PGN MD/v2 ledger and SHR MD/ledger, one new complete33-group independent review. Single-name correction preserves original v1. Classical full-space(1.7), not deleted-graph or(1.13), is the PGN input. SHR positive part follows auxiliary averaging; both ordered coefficients and source factors remain. No expanded absolute-current integrability, unproved combined radius extension, source reset, J0 lower or original O1-O5 closure.",
-    "P49: exact SFT263/392 and PAK306/408, one new complete35-group nonauthor review. The source-free component comparison is classical, reconstructed and credited within CURRENT. The exact original completed carrier retains queried integer counts, actual second source and1/varpi. Equal prefix marginals do not identify futures; only a true-first-colour canonical attachment is paid. No positive attachment retention, unpaid original mean, J0 lower, polynomial-radius composition or O1-O5 closure."
+    "P49: exact SFT263/392 and PAK306/408, one new complete35-group nonauthor review. The source-free component comparison is classical, reconstructed and credited within CURRENT. The exact original completed carrier retains queried integer counts, actual second source and1/varpi. Equal prefix marginals do not identify futures; only a true-first-colour canonical attachment is paid. No positive attachment retention, unpaid original mean, J0 lower, polynomial-radius composition or O1-O5 closure.",
+    "P50: exact SBA223/257 and SAG429/617, one new complete41-group nonauthor review. Both actual physical currents and queried integer counts remain. SBA fixed-prefix c=s-prime*g/s and SAG post-answer c_conn are distinct. Active N0 is not all N0 on ties. Signed subtraction occurs only after integrability under actual H; unexpanded carriers may diverge. Neither inverse c nor the connected carrier is paid by identity alone. SIE and B43 are readonly intake at recorded depth; no P51 theorem or O1-O5 closure."
   ],
   "recovery_manifest": "input/recovery/manifest.json",
   "schema_version": 3,
@@ -7274,8 +7332,8 @@
       "MMS"
     ]
   },
-  "continuation_report": "output/ns-source-free-through-and-completion-2026-10-09.md",
-  "continuation_sources": "input/sources/p49-source-free-through-and-completion.json",
-  "continuation_publication": "output/ns-source-free-through-and-completion-2026-10-09.md",
-  "continuation_publication_record": "output/ns-source-free-through-and-completion-2026-10-09.json"
+  "continuation_report": "output/ns-through-allocation-and-signed-gap-2026-10-09.md",
+  "continuation_sources": "input/sources/p50-through-allocation-and-signed-gap.json",
+  "continuation_publication": "output/ns-through-allocation-and-signed-gap-2026-10-09.md",
+  "continuation_publication_record": "output/ns-through-allocation-and-signed-gap-2026-10-09.json"
 }
