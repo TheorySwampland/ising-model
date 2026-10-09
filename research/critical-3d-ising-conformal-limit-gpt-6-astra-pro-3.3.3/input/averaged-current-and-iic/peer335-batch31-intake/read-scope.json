@@ -1,0 +1,457 @@
+{
+  "task": "bounded source intake, no new independent proof vote",
+  "fresh_complete_prose": [
+    {
+      "local": "sources/ET-review.md",
+      "range_lf": [
+        1,
+        234
+      ],
+      "identity": {
+        "bytes": 19625,
+        "lf": 234,
+        "cr": 0,
+        "sha256": "8c0ebc9cdcd683b9afe39a3d7d0f3cc5f2e2e5d8c050028df1e902c1ea31e315",
+        "git_blob": "eb7a9e9dfbfc52811d65ab020093233c4240f91e"
+      }
+    },
+    {
+      "local": "sources/ET.md",
+      "range_lf": [
+        1,
+        199
+      ],
+      "identity": {
+        "bytes": 12869,
+        "lf": 199,
+        "cr": 0,
+        "sha256": "04621feceb2c5276884ff7673070b58ecd3719d3a6c74dcf8769780b5a96d648",
+        "git_blob": "d4b62f5ddb37f05ceff284345ccad40131c8105c"
+      }
+    },
+    {
+      "local": "sources/RP-review.md",
+      "range_lf": [
+        1,
+        217
+      ],
+      "identity": {
+        "bytes": 18961,
+        "lf": 217,
+        "cr": 0,
+        "sha256": "a63c11701a0c4354c7388bb1624d78883837b2adc1a903385cc0aef39e83128d",
+        "git_blob": "d8ba732cb9a75395b695a3120ae7a3bfea6b6e9e"
+      }
+    },
+    {
+      "local": "sources/RP.md",
+      "range_lf": [
+        1,
+        266
+      ],
+      "identity": {
+        "bytes": 15923,
+        "lf": 266,
+        "cr": 0,
+        "sha256": "58a07c1d99e17b5ab0afa396c79b827fa08987cefa3ac94c9b82f77ca62c5bcf",
+        "git_blob": "016dbf0d0bddadbda6910aa0f24852657732f497"
+      }
+    },
+    {
+      "local": "sources/report-review.md",
+      "range_lf": [
+        1,
+        209
+      ],
+      "identity": {
+        "bytes": 28103,
+        "lf": 209,
+        "cr": 0,
+        "sha256": "3b2d75c89d03e8b571c5eb4830043ac9ec49610d97a8e454f8a4693a7a9abcb0",
+        "git_blob": "def2a61886f382ceaf5fbb41b4ebfd88700d73d4"
+      }
+    },
+    {
+      "local": "sources/report.md",
+      "range_lf": [
+        1,
+        172
+      ],
+      "identity": {
+        "bytes": 16627,
+        "lf": 172,
+        "cr": 0,
+        "sha256": "baff6105d8b6436256520a4ff7a91b843e738798002f427a3e0fb807ca281dc0",
+        "git_blob": "158d9a6a78444d13b810c1f66913cec21405f3e3"
+      }
+    }
+  ],
+  "fresh_complete_prose_lf": 1297,
+  "selected_json": {
+    "excerpt_file": "semantic-excerpts.json",
+    "excerpt_lf": 1150,
+    "full_excerpt_read_ranges": [
+      [
+        1,
+        340
+      ],
+      [
+        341,
+        730
+      ],
+      [
+        731,
+        1150
+      ]
+    ],
+    "pointers": [
+      {
+        "source": "audit.json",
+        "json_pointer": "/schema_version"
+      },
+      {
+        "source": "audit.json",
+        "json_pointer": "/unit"
+      },
+      {
+        "source": "audit.json",
+        "json_pointer": "/batch"
+      },
+      {
+        "source": "audit.json",
+        "json_pointer": "/verdict"
+      },
+      {
+        "source": "audit.json",
+        "json_pointer": "/recorded_utc"
+      },
+      {
+        "source": "audit.json",
+        "json_pointer": "/kind"
+      },
+      {
+        "source": "audit.json",
+        "json_pointer": "/bound_source"
+      },
+      {
+        "source": "audit.json",
+        "json_pointer": "/bound_source_freeze"
+      },
+      {
+        "source": "audit.json",
+        "json_pointer": "/bound_report_review"
+      },
+      {
+        "source": "audit.json",
+        "json_pointer": "/report_review_source"
+      },
+      {
+        "source": "audit.json",
+        "json_pointer": "/report_review_source/record/schema"
+      },
+      {
+        "source": "audit.json",
+        "json_pointer": "/report_review_source/record/unit"
+      },
+      {
+        "source": "audit.json",
+        "json_pointer": "/report_review_source/record/natural_batch"
+      },
+      {
+        "source": "audit.json",
+        "json_pointer": "/report_review_source/record/phase"
+      },
+      {
+        "source": "audit.json",
+        "json_pointer": "/report_review_source/record/created_utc"
+      },
+      {
+        "source": "audit.json",
+        "json_pointer": "/report_review_source/record/reviewer"
+      },
+      {
+        "source": "audit.json",
+        "json_pointer": "/report_review_source/record/report_author"
+      },
+      {
+        "source": "audit.json",
+        "json_pointer": "/report_review_source/record/verdict"
+      },
+      {
+        "source": "audit.json",
+        "json_pointer": "/report_review_source/record/mandatory_corrections"
+      },
+      {
+        "source": "audit.json",
+        "json_pointer": "/report_review_source/record/acyclic_binding"
+      },
+      {
+        "source": "audit.json",
+        "json_pointer": "/report_review_source/record/fresh_reading"
+      },
+      {
+        "source": "audit.json",
+        "json_pointer": "/report_review_source/record/source_fidelity_verdicts"
+      },
+      {
+        "source": "audit.json",
+        "json_pointer": "/report_review_source/record/publication_boundary"
+      },
+      {
+        "source": "audit.json",
+        "json_pointer": "/report_review_source/record/execution"
+      },
+      {
+        "source": "audit.json",
+        "json_pointer": "/report_review_source/record/final_verdict"
+      },
+      {
+        "source": "audit.json",
+        "json_pointer": "/root_report_review_reading"
+      },
+      {
+        "source": "audit.json",
+        "json_pointer": "/direct_source_bindings"
+      },
+      {
+        "source": "audit.json",
+        "json_pointer": "/checks"
+      },
+      {
+        "source": "audit.json",
+        "json_pointer": "/mapped_frozen_relative_links"
+      },
+      {
+        "source": "audit.json",
+        "json_pointer": "/root_guide_preservation"
+      },
+      {
+        "source": "audit.json",
+        "json_pointer": "/binding_direction"
+      },
+      {
+        "source": "audit.json",
+        "json_pointer": "/publication_boundary"
+      },
+      {
+        "source": "audit.json",
+        "json_pointer": "/mathematical_programs_by_this_script"
+      },
+      {
+        "source": "audit.json",
+        "json_pointer": "/old_backend_termination_proven"
+      },
+      {
+        "source": "audit.json",
+        "json_pointer": "/old_unpublished_content_recovered"
+      },
+      {
+        "source": "audit.json",
+        "json_pointer": "/original_goal_solved"
+      },
+      {
+        "source": "source.json",
+        "json_pointer": "/schema_version"
+      },
+      {
+        "source": "source.json",
+        "json_pointer": "/unit"
+      },
+      {
+        "source": "source.json",
+        "json_pointer": "/batch"
+      },
+      {
+        "source": "source.json",
+        "json_pointer": "/frozen_utc"
+      },
+      {
+        "source": "source.json",
+        "json_pointer": "/repository"
+      },
+      {
+        "source": "source.json",
+        "json_pointer": "/owned_prefix"
+      },
+      {
+        "source": "source.json",
+        "json_pointer": "/original_goal_solved"
+      },
+      {
+        "source": "source.json",
+        "json_pointer": "/batch_scope"
+      },
+      {
+        "source": "source.json",
+        "json_pointer": "/source_binding_graph"
+      },
+      {
+        "source": "source.json",
+        "json_pointer": "/ownership_and_publication"
+      },
+      {
+        "source": "source.json",
+        "json_pointer": "/frozen_author_cache_mapping"
+      },
+      {
+        "source": "source.json",
+        "json_pointer": "/frozen_relative_link_mappings"
+      },
+      {
+        "source": "source.json",
+        "json_pointer": "/publication_number_mapping"
+      },
+      {
+        "source": "source.json",
+        "json_pointer": "/report_section_extraction_convention"
+      },
+      {
+        "source": "source.json",
+        "json_pointer": "/role_boundary"
+      },
+      {
+        "source": "source.json",
+        "json_pointer": "/direct_prior_own_sources"
+      },
+      {
+        "source": "source.json",
+        "json_pointer": "/primary_source_scope"
+      },
+      {
+        "source": "source.json",
+        "json_pointer": "/model_and_quantifier_boundaries"
+      },
+      {
+        "source": "source.json",
+        "json_pointer": "/root_reading"
+      },
+      {
+        "source": "source.json",
+        "json_pointer": "/execution"
+      },
+      {
+        "source": "source.json",
+        "json_pointer": "/mathematical_records/record_index"
+      },
+      {
+        "source": "source.json",
+        "json_pointer": "/peer_window_comparisons/NC_NQ/actual_full_reader"
+      },
+      {
+        "source": "source.json",
+        "json_pointer": "/peer_window_comparisons/NC_NQ/root_and_report_adoption"
+      },
+      {
+        "source": "source.json",
+        "json_pointer": "/peer_window_comparisons/NC_NQ/scope_clarification"
+      },
+      {
+        "source": "source.json",
+        "json_pointer": "/peer_window_comparisons/SWQ/actual_root_read"
+      },
+      {
+        "source": "source.json",
+        "json_pointer": "/peer_window_comparisons/SWQ/report_reviewer_read"
+      },
+      {
+        "source": "source.json",
+        "json_pointer": "/peer_window_comparisons/SWQ/supported_source"
+      },
+      {
+        "source": "source.json",
+        "json_pointer": "/peer_window_comparisons/SWQ/near_complete"
+      },
+      {
+        "source": "source.json",
+        "json_pointer": "/peer_window_comparisons/SWQ/density_boundary"
+      },
+      {
+        "source": "source.json",
+        "json_pointer": "/peer_window_comparisons/SWQ/ancestry_boundary"
+      },
+      {
+        "source": "source.json",
+        "json_pointer": "/peer_window_comparisons/role"
+      },
+      {
+        "source": "source.json",
+        "json_pointer": "/peer_window_comparisons/negative_scope"
+      }
+    ],
+    "whole_source_12655_serialized_lf_read": false,
+    "whole_audit_9950_serialized_lf_read": false
+  },
+  "metadata_only": {
+    "all_8_response_content_equal": true,
+    "all_8_tree_blobs_sizes_equal": true,
+    "canonical_frozen_declared_identity_matches": 4,
+    "not_independently_fetched_historical_scratch": true,
+    "old_protected_identity_array": 522,
+    "relative_link_array": 793,
+    "arrays_read_as_mathematics": false
+  },
+  "retained_comparisons": [
+    {
+      "path": "full-target-linear-ui-followup/full-target-predictor-fourth-moment-budget.md",
+      "identity": {
+        "bytes": 13312,
+        "lf": 186,
+        "cr": 0,
+        "sha256": "2b7e6c0d4c0e049372e48d25cb3bcc82bc3a266a0c63d1d3d6f1bbc642cf323e",
+        "git_blob": "e6733be214fec7c3dc01b64d0b4135b04dd01c21"
+      },
+      "scope": "retained prior reading; metadata recheck only"
+    },
+    {
+      "path": "bounded-window-linear-ui-followup/spatial-budget-for-full-target-predictor.md",
+      "identity": {
+        "bytes": 15889,
+        "lf": 211,
+        "cr": 0,
+        "sha256": "ea8598d3d6eec7b267ee85eaac0fc962d99cd0e2b150b1a8b0ea89be7563371f",
+        "git_blob": "5bf4bd4ac531065f84bae873b93bc69bb27e77ad"
+      },
+      "scope": "retained prior reading; metadata recheck only"
+    },
+    {
+      "path": "regression-sign-and-relative-mgf-followup/regression-sign-and-relative-mgf-checkpoint.md",
+      "identity": {
+        "bytes": 12645,
+        "lf": 113,
+        "cr": 0,
+        "sha256": "47b544367eec2027d9d4d747f214834852b6f8429385c3379e08ca01a6e363ff",
+        "git_blob": "a8c0f2ec4ebd82efe02dba04a694507cf746b510"
+      },
+      "scope": "retained prior reading; metadata recheck only"
+    },
+    {
+      "path": "signed-source-extension-followup-v2/signed-source-budgets-and-countable-observers.md",
+      "identity": {
+        "bytes": 18049,
+        "lf": 228,
+        "sha256": "2100de1e9ecbca5911e95c5ea5c6700f86565a00ae501c47c3c51ec3c4b84e32",
+        "git_blob": "ab8e5273f50807f707b1f30df606e430fa7fd253"
+      },
+      "scope": "retained prior complete reading; current metadata recheck only"
+    },
+    {
+      "path": "proper-q-root-moment-followup-v2/proper-q-root-mass-second-moment.md",
+      "identity": {
+        "bytes": 25996,
+        "lf": 267,
+        "sha256": "152a10a98c0687b4d6c574cc85c0c031ebe3b23e2df31206dd8c6a5977007b92",
+        "git_blob": "252cbc95d8e63be2d4be6e1d1d18e6759c90f2d8"
+      },
+      "scope": "retained prior complete reading; current metadata recheck only"
+    }
+  ],
+  "unread": [
+    "No new NW/NL/CS full manuscript reading",
+    "No new DSS primary proof reading",
+    "No new recursive reading of embedded source ancestors",
+    "No peer navigation body GET",
+    "No Forum or excluded development37/39 or later Brownian-flow proof"
+  ],
+  "review_votes_added": 0,
+  "mathematical_programs": 0
+}

@@ -1,0 +1,1150 @@
+[
+  {
+    "source": "audit.json",
+    "json_pointer": "/schema_version",
+    "value": 1
+  },
+  {
+    "source": "audit.json",
+    "json_pointer": "/unit",
+    "value": "Ising 3.3.5"
+  },
+  {
+    "source": "audit.json",
+    "json_pointer": "/batch",
+    "value": 31
+  },
+  {
+    "source": "audit.json",
+    "json_pointer": "/verdict",
+    "value": "PASS"
+  },
+  {
+    "source": "audit.json",
+    "json_pointer": "/recorded_utc",
+    "value": "2026-10-09T07:12:23.776615+00:00"
+  },
+  {
+    "source": "audit.json",
+    "json_pointer": "/kind",
+    "value": "Exact artifact/source/navigation and old-blob integrity check; not another mathematical review"
+  },
+  {
+    "source": "audit.json",
+    "json_pointer": "/bound_source",
+    "value": {
+      "path": "input/batch31-source.json",
+      "bytes": 642198,
+      "lf": 12655,
+      "sha256": "69c9ed3f7107aa63a2fb3fc738316956cb7ef44cf34858fcb47b03f776d9fdf0",
+      "git_blob": "77658a834b30d826b7da7e78b97ce8df71a716f1"
+    }
+  },
+  {
+    "source": "audit.json",
+    "json_pointer": "/bound_source_freeze",
+    "value": {
+      "scratch_path": "/workspace/scratch/98b049140eaa/batch31-source-freeze.json",
+      "bytes": 5818,
+      "lf": 164,
+      "sha256": "224c1b99d1cd4d94409ee3ce1628f472232e4ec15b87fdf79029cd0a3110fd58",
+      "git_blob": "f93cda9eefa8c2e04df17dcea15d2bf521bb3764"
+    }
+  },
+  {
+    "source": "audit.json",
+    "json_pointer": "/bound_report_review",
+    "value": {
+      "path": "work/review-batch-31.md",
+      "bytes": 28103,
+      "lf": 209,
+      "sha256": "3b2d75c89d03e8b571c5eb4830043ac9ec49610d97a8e454f8a4693a7a9abcb0",
+      "git_blob": "def2a61886f382ceaf5fbb41b4ebfd88700d73d4",
+      "frozen_source_hash_present": true,
+      "exact_author_cache_copy": true
+    }
+  },
+  {
+    "source": "audit.json",
+    "json_pointer": "/report_review_source",
+    "value": {
+      "scratch_path": "/workspace/scratch/98b049140eaa/batch31-report-review-final-source.json",
+      "bytes": 50495,
+      "lf": 1255,
+      "sha256": "ded0384028bcf8fc9bc24abda58dcd1af2e10e2a000719275e8a5657315806ed",
+      "git_blob": "1203fa809ce50371d3c1a822c2e1b038dc858cac"
+    }
+  },
+  {
+    "source": "audit.json",
+    "json_pointer": "/report_review_source/record/schema",
+    "value": "ising335-batch31-report-review-final-source-v1"
+  },
+  {
+    "source": "audit.json",
+    "json_pointer": "/report_review_source/record/unit",
+    "value": "Ising 3.3.5"
+  },
+  {
+    "source": "audit.json",
+    "json_pointer": "/report_review_source/record/natural_batch",
+    "value": 31
+  },
+  {
+    "source": "audit.json",
+    "json_pointer": "/report_review_source/record/phase",
+    "value": "Final completion of one report review across Phase1 and Phase2"
+  },
+  {
+    "source": "audit.json",
+    "json_pointer": "/report_review_source/record/created_utc",
+    "value": "2026-10-09T07:10:35.353326+00:00"
+  },
+  {
+    "source": "audit.json",
+    "json_pointer": "/report_review_source/record/reviewer",
+    "value": "/root/batch31_report_review"
+  },
+  {
+    "source": "audit.json",
+    "json_pointer": "/report_review_source/record/report_author",
+    "value": "root"
+  },
+  {
+    "source": "audit.json",
+    "json_pointer": "/report_review_source/record/verdict",
+    "value": "PASS"
+  },
+  {
+    "source": "audit.json",
+    "json_pointer": "/report_review_source/record/mandatory_corrections",
+    "value": []
+  },
+  {
+    "source": "audit.json",
+    "json_pointer": "/report_review_source/record/acyclic_binding",
+    "value": {
+      "source_binds_direct_objects": 10,
+      "this_review_binds_source_and_direct_objects": true,
+      "final_companion_will_be_embedded_at": "input/batch31-source-binding-audit.json",
+      "future_audit_body_reviewed": false,
+      "source_self_hash_asserted": false,
+      "companion_self_hash_omitted": true,
+      "future_publish_success_claimed": false
+    }
+  },
+  {
+    "source": "audit.json",
+    "json_pointer": "/report_review_source/record/fresh_reading",
+    "value": {
+      "source_new_semantics_and_wrapper_ranges_lf": [
+        [
+          1,
+          146
+        ],
+        [
+          3873,
+          4535
+        ],
+        [
+          6022,
+          6238
+        ],
+        [
+          10726,
+          10860
+        ],
+        [
+          11117,
+          11122
+        ],
+        [
+          11124,
+          11131
+        ],
+        [
+          11975,
+          11992
+        ],
+        [
+          12155,
+          12242
+        ],
+        [
+          12465,
+          12655
+        ]
+      ],
+      "source_whole12655_serialized_lines_claimed": false,
+      "source_scope": "All new top-level semantics, direct roles and identities, complete record_index, ownership/navigation/mapping, new comparison adoption fields, quantifier boundaries, root-reading boundaries and execution records. Previously completely read embedded originals are verified by full parsed structure or exact UTF8 strings, without another mathematics vote.",
+      "fully_read_files": [
+        {
+          "identity": {
+            "path": "batch31-source-freeze.json",
+            "bytes": 5818,
+            "lf": 164,
+            "sha256": "224c1b99d1cd4d94409ee3ce1628f472232e4ec15b87fdf79029cd0a3110fd58",
+            "git_blob": "f93cda9eefa8c2e04df17dcea15d2bf521bb3764"
+          },
+          "ranges_lf": [
+            [
+              1,
+              164
+            ]
+          ],
+          "untruncated": true
+        },
+        {
+          "identity": {
+            "path": "batch31-navigation-final.diff",
+            "bytes": 12342,
+            "lf": 107,
+            "sha256": "a099b4738909d4294df44a0bcd3c5028a95b343929ee5886bdf638ac40488fac",
+            "git_blob": "8bfbe7b93833a16bd3a18c72cc42d0434af124c3"
+          },
+          "ranges_lf": [
+            [
+              1,
+              107
+            ]
+          ],
+          "untruncated": true
+        },
+        {
+          "identity": {
+            "path": "batch31-report-adoption.diff",
+            "bytes": 2045,
+            "lf": 19,
+            "sha256": "b567f3a877b495ebd98f4e8a3548c4179c285560ec7466ae350a6468000201da",
+            "git_blob": "99dc43cae8664e4a6bac73cef3448de7156c5ada"
+          },
+          "ranges_lf": [
+            [
+              1,
+              19
+            ]
+          ],
+          "untruncated": true
+        },
+        {
+          "identity": {
+            "path": "batch31-assembly-receipt.json",
+            "bytes": 29951,
+            "lf": 172,
+            "sha256": "66fa491c09d12790f9f5a41bf2815a0984e5ae1fba585058e086dbaea3bc18dc",
+            "git_blob": "926cdaafde052b7d54ef35efd7dd36fa2fdfd7e6"
+          },
+          "ranges_lf": [
+            [
+              1,
+              172
+            ]
+          ],
+          "untruncated": true
+        }
+      ],
+      "preassembly_raw_projection_read": [
+        "schema_version",
+        "batch",
+        "unit",
+        "observed_utc",
+        "ref",
+        "findings",
+        "compare_to_published_batch30 excluding files and commits; complete commit messages read from exact retained source"
+      ],
+      "inherited_complete_reads": "Background and Phase1 exact records remain the authoritative per-original complete LF reading ledger. Those records were not overwritten and their exact bindings are above.",
+      "metadata_arrays": "Complete 533-entry published baseline and both complete 533-entry original own arrays compared structurally; initial29 path metadata completely read in Phase1, preassembly300 returned paths compared structurally only.",
+      "fresh_external_or_peer_ancestor_proof_readings": 0,
+      "display_limit": {
+        "object": "Source LF11123 embeds the already completely read Phase1 review as one long JSON string",
+        "event": "A repeat display request LF11117-11140 hit that call token cap inside the old embedded body",
+        "resolution": "All wrapper LF11117-11122 and11124-11131 reread in a small untruncated call; embedded UTF8 content verified exact to the original114-LF review already fully read in Phase1",
+        "new_math_read_credit": false,
+        "unresolved_new_semantic_truncations": 0
+      }
+    }
+  },
+  {
+    "source": "audit.json",
+    "json_pointer": "/report_review_source/record/source_fidelity_verdicts",
+    "value": {
+      "original_goal": "OPEN; same fixed normalization and dimension, full real mesh, all mixed moments, nonGaussian field, OS/clustering, pure-power separated kernels and full admissible Mobius/SCT covariance.",
+      "ET": "Finite nonnegative fixed rates, arbitrary real physical base, zero channels/effective set and old spectral-component-mass-law source retained. No generic Loewner comparison or HS/J conversion, no displacement-as-outside-tube event.",
+      "RP": "Finite loopless original source-plus-vacuum root law, mean inside square, exact initial Gram probability, one actual output density and joint p_C^2 p_D^2/p^3 retained. RP8 is weighted component-average score cancellation. Star has only the specified pinned Jensen-payment obstruction.",
+      "NC_NQ": "Complete four-body713LF intake attributed to scale_review24, source comparison directly read here. Dev36 RP1-7 reading does not acquire RP8; conditional branch and supported-predictor boundary retained.",
+      "SWQ": "Canonical327/153LF, earlier frozen325/151LF and exactly two publication navigation lines retained. Phase1 direct reading plus original/source identity checks preserved. Conditional supported-source transfer and separate all-real finite-positive-strength reconstruction are not equated with RP deleted-prior joint density.",
+      "unpaid_original_budget": "No scale-uniform growing-observer positive-time original fourth relative budget, fixed positive amplitude, pure exponent, unique full-mesh field or conformal theorem established. Downstream bridges separately unpaid.",
+      "exclusions": "Development37 and39 plus late Brownian-flow are outside adopted frozen report results/premises. Peer commit messages are metadata only.",
+      "equal_peer_status": true
+    }
+  },
+  {
+    "source": "audit.json",
+    "json_pointer": "/report_review_source/record/publication_boundary",
+    "value": {
+      "reviewer_remote_mutations": 0,
+      "remote_mutation_at_source_freeze_as_recorded": "No batch31 remote tree, commit or ref mutation",
+      "final_expected_sha_publication_required": true,
+      "fresh_actual_parent_foreign_entry_preservation_required": true,
+      "final_all13_immutable_raw_readback_required": true,
+      "actual_batch31_publication_verified_by_this_review": false,
+      "old_backend_termination": "UNKNOWN",
+      "old_unpublished_recovery": "UNKNOWN; not assumed",
+      "prior_receipt_pointer": "/mathematical_records/review_background/record/embedded_json_source_bodies/8/body",
+      "prior_batch30_abandoned_tree_only_attempt_preserved": true
+    }
+  },
+  {
+    "source": "audit.json",
+    "json_pointer": "/report_review_source/record/execution",
+    "value": {
+      "new_written_files": [
+        "batch31-report-review-final.md",
+        "batch31-report-review-final-source.json"
+      ],
+      "new_helper_files": [],
+      "canonical_writes": 0,
+      "peer_writes": 0,
+      "remote_mutations": 0,
+      "mathematical_programs": 0,
+      "enumerations": 0,
+      "simulations": 0,
+      "symbolic_or_numerical_proof_checkers": 0,
+      "legacy_tests": 0,
+      "peer_helpers_executed": 0,
+      "metadata_only_runtime": "uv run python",
+      "metadata_or_write_failures": [],
+      "display_limit_recorded_separately": true,
+      "AGENTS2_content_read": false,
+      "root_AGENTS_complete31LF_read_retained": true,
+      "external_person_directed_messages": false
+    }
+  },
+  {
+    "source": "audit.json",
+    "json_pointer": "/report_review_source/record/final_verdict",
+    "value": "Complete Phase1 report body and Phase2 adoption/source/navigation/protection PASS on the exact bound bytes; zero mandatory corrections. One report process, no extra whole mathematical proof vote. Future audit installation and publication remain operation facts to be independently recorded."
+  },
+  {
+    "source": "audit.json",
+    "json_pointer": "/root_report_review_reading",
+    "value": "Complete new final-review prefix LF1-95 freshly read; the full Phase1 LF1-114 was previously completely read and is verified as the exact14785byte suffix. Complete final review-source LF1-650 and651-1255 freshly read without truncation. No extra mathematical review vote."
+  },
+  {
+    "source": "audit.json",
+    "json_pointer": "/direct_source_bindings",
+    "value": [
+      {
+        "path": "work/euclidean-tube-source-bounds.md",
+        "bytes": 12869,
+        "lf": 199,
+        "sha256": "04621feceb2c5276884ff7673070b58ecd3719d3a6c74dcf8769780b5a96d648",
+        "git_blob": "d4b62f5ddb37f05ceff284345ccad40131c8105c",
+        "role": {
+          "authors": [
+            "root",
+            "scale_review24"
+          ],
+          "independent_nonauthor_reviewer": "complex_strip_review",
+          "verdict": "Complete ET1-ET20 and all unnumbered proofs PASS; one ET vote, no required correction"
+        }
+      },
+      {
+        "path": "work/review-euclidean-tube-source-bounds.md",
+        "bytes": 19625,
+        "lf": 234,
+        "sha256": "8c0ebc9cdcd683b9afe39a3d7d0f3cc5f2e2e5d8c050028df1e902c1ea31e315",
+        "git_blob": "eb7a9e9dfbfc52811d65ab020093233c4240f91e",
+        "role": {
+          "author": "complex_strip_review",
+          "role": "Complete independent nonauthor ET review"
+        }
+      },
+      {
+        "path": "work/root-pair-posterior-budget.md",
+        "bytes": 15923,
+        "lf": 266,
+        "sha256": "58a07c1d99e17b5ab0afa396c79b827fa08987cefa3ac94c9b82f77ca62c5bcf",
+        "git_blob": "016dbf0d0bddadbda6910aa0f24852657732f497",
+        "role": {
+          "authors": [
+            "root",
+            "complex_strip_author"
+          ],
+          "independent_nonauthor_reviewer": "root_pair_review35",
+          "verdict": "Complete RP1-RP10 and all unnumbered proofs PASS; one RP vote, no required correction"
+        }
+      },
+      {
+        "path": "work/review-root-pair-posterior-budget.md",
+        "bytes": 18961,
+        "lf": 217,
+        "sha256": "a63c11701a0c4354c7388bb1624d78883837b2adc1a903385cc0aef39e83128d",
+        "git_blob": "d8ba732cb9a75395b695a3120ae7a3bfea6b6e9e",
+        "role": {
+          "author": "root_pair_review35",
+          "role": "Complete independent nonauthor RP review; frozen scratch-source link is explicitly mapped below"
+        }
+      },
+      {
+        "path": "output/batch-31.md",
+        "bytes": 16627,
+        "lf": 172,
+        "sha256": "baff6105d8b6436256520a4ff7a91b843e738798002f427a3e0fb807ca281dc0",
+        "git_blob": "158d9a6a78444d13b810c1f66913cec21405f3e3",
+        "role": {
+          "author": "root",
+          "independent_report_reviewer": "batch31_report_review",
+          "new_short_proof_groups": 0,
+          "status_at_source_freeze": "Complete Phase1 adopted-body/report/source-scope PASS; final source/navigation integrity review pending; one two-phase report process, no additional ET/RP or peer proof votes"
+        }
+      },
+      {
+        "path": "ENTRY.md",
+        "bytes": 30348,
+        "lf": 193,
+        "sha256": "745d2a62d6f7fd9465d01d09d113fbb9e040494c6f63ae1b04c47fc3ff0fd027",
+        "git_blob": "1b39ddf7c12685397be94e07e3e8785c2e59e13f",
+        "role": {
+          "author": "root",
+          "role": "navigation"
+        }
+      },
+      {
+        "path": "README.md",
+        "bytes": 55034,
+        "lf": 289,
+        "sha256": "c14974158e47f21ace47d421bb46c04cda34ecac4aa0cf1004a77e0181f72536",
+        "git_blob": "8a0b5c45082170275d2dc0ad019b1a3ac6eaf0ff",
+        "role": {
+          "author": "root",
+          "role": "navigation"
+        }
+      },
+      {
+        "path": "input/README.md",
+        "bytes": 32145,
+        "lf": 240,
+        "sha256": "7b1e3f51163abdc178c30f80181c21d26aadc626359bf5337c7c33317a55aad2",
+        "git_blob": "c0fea7b7b8e441e35299d7f1226f42a5d423f88f",
+        "role": {
+          "author": "root",
+          "role": "navigation"
+        }
+      },
+      {
+        "path": "work/ledger.md",
+        "bytes": 138380,
+        "lf": 1054,
+        "sha256": "a373933761084c9b7451e26368fd3eca12f14492746c7788e6d7dadd9722ffd1",
+        "git_blob": "bd5ac8aeb26065b100e932303249db6a5ecc71ca",
+        "role": {
+          "author": "root",
+          "role": "navigation"
+        }
+      },
+      {
+        "path": "work/open-estimates.md",
+        "bytes": 105269,
+        "lf": 1331,
+        "sha256": "eb35fb9f9fc99ce49e9f1cf1c3cd44236306f04930be05044bd0658e524d8cb9",
+        "git_blob": "11a9a67fed0bd42ef9de7c4c620d7de9d427724b",
+        "role": {
+          "author": "root",
+          "role": "navigation"
+        }
+      }
+    ]
+  },
+  {
+    "source": "audit.json",
+    "json_pointer": "/checks",
+    "value": {
+      "source_freeze_matches": true,
+      "all_ten_bindings_match": true,
+      "old_blobs": 527,
+      "old_non_navigation_blobs_preserved": 522,
+      "changed_old_paths": [
+        "ENTRY.md",
+        "README.md",
+        "input/README.md",
+        "work/ledger.md",
+        "work/open-estimates.md"
+      ],
+      "deleted_old_paths": [],
+      "expected_added_paths": [
+        "input/batch31-source-binding-audit.json",
+        "input/batch31-source.json",
+        "output/batch-31.md",
+        "work/euclidean-tube-source-bounds.md",
+        "work/review-batch-31.md",
+        "work/review-euclidean-tube-source-bounds.md",
+        "work/review-root-pair-posterior-budget.md",
+        "work/root-pair-posterior-budget.md"
+      ],
+      "expected_final_blob_count": 535,
+      "expected_final_directory_count": 6,
+      "expected_overlay_paths": 13,
+      "relative_links_checked": 793,
+      "unaccounted_broken_relative_links": [],
+      "mapped_frozen_relative_link_count": 1,
+      "all_relative_links_physically_exist": false,
+      "relative_link_scope": "One immutable RP scratch-relative link resolves to its exact embedded source by the explicit source mapping; all other checked links physically exist or point to this final audit. No claim that the mapped physical scratch path exists.",
+      "no_unexpected_own_files_before_final_audit": true
+    }
+  },
+  {
+    "source": "audit.json",
+    "json_pointer": "/mapped_frozen_relative_links",
+    "value": [
+      {
+        "from": "work/review-root-pair-posterior-budget.md",
+        "target": "batch35-independent-review-source.json",
+        "physical_file_exists": false,
+        "planned_final_audit": false,
+        "source_mapped_frozen_target": true,
+        "mapping": {
+          "from_path": "work/review-root-pair-posterior-budget.md",
+          "literal_relative_target": "batch35-independent-review-source.json",
+          "canonical_source_path": "input/batch31-source.json",
+          "json_pointer": "/mathematical_records/review_background/record/embedded_json_source_bodies/5/body",
+          "original_source_identity": {
+            "path": "batch35-independent-review-source.json",
+            "bytes": 13005,
+            "lf": 259,
+            "sha256": "936053bf8227680be904527948d6c01e04ecbb1c6262914a2d66ce0b89ea8551",
+            "git_blob": "f61445831c5c696452d11f0faf3b56143997dbf6",
+            "cr_bytes": 0,
+            "unexpected_c0": []
+          },
+          "rule": "The immutable review body retains its original scratch-relative source link. This mapping resolves its evidence to the complete exact parsed original record here; it does not claim that a physical work/batch35-independent-review-source.json file exists.",
+          "new_broken_links_unaccounted_for": false
+        },
+        "exact_original_record_resolved": true,
+        "resolved_by_physical_planned_or_explicit_mapping": true
+      }
+    ]
+  },
+  {
+    "source": "audit.json",
+    "json_pointer": "/root_guide_preservation",
+    "value": {
+      "local": {
+        "bytes": 998,
+        "lf": 31,
+        "sha256": "800d88d9bd8e3b3763e1a6ab16c66efe6aec7b87a923f0382622a5b39a8b0f43",
+        "git_blob": "7420ad91d0284bae8b03d6ade14b414c04de92a6"
+      },
+      "remote_blob": "a25aef365903faa0f4faed1f8b6255385620b25d",
+      "remote_bytes": 997,
+      "known_extra_final_LF_preserved": true,
+      "root_not_in_overlay": true,
+      "AGENTS2_content_not_read": true
+    }
+  },
+  {
+    "source": "audit.json",
+    "json_pointer": "/binding_direction",
+    "value": "Source excludes itself, report review and this audit; report review binds source; audit binds both. No self-hash or circular identity claim."
+  },
+  {
+    "source": "audit.json",
+    "json_pointer": "/publication_boundary",
+    "value": "No commit/ref success anticipated. Fresh actual parent and owned tree, exact candidate comparison, nonforced expected-parent update and immutable full changed-body readback remain required."
+  },
+  {
+    "source": "audit.json",
+    "json_pointer": "/mathematical_programs_by_this_script",
+    "value": 0
+  },
+  {
+    "source": "audit.json",
+    "json_pointer": "/old_backend_termination_proven",
+    "value": false
+  },
+  {
+    "source": "audit.json",
+    "json_pointer": "/old_unpublished_content_recovered",
+    "value": false
+  },
+  {
+    "source": "audit.json",
+    "json_pointer": "/original_goal_solved",
+    "value": false
+  },
+  {
+    "source": "source.json",
+    "json_pointer": "/schema_version",
+    "value": 1
+  },
+  {
+    "source": "source.json",
+    "json_pointer": "/unit",
+    "value": "Ising 3.3.5"
+  },
+  {
+    "source": "source.json",
+    "json_pointer": "/batch",
+    "value": 31
+  },
+  {
+    "source": "source.json",
+    "json_pointer": "/frozen_utc",
+    "value": "2026-10-09T07:02:13.223670+00:00"
+  },
+  {
+    "source": "source.json",
+    "json_pointer": "/repository",
+    "value": "ACACIA0047/ising-model"
+  },
+  {
+    "source": "source.json",
+    "json_pointer": "/owned_prefix",
+    "value": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/"
+  },
+  {
+    "source": "source.json",
+    "json_pointer": "/original_goal_solved",
+    "value": false
+  },
+  {
+    "source": "source.json",
+    "json_pointer": "/batch_scope",
+    "value": "Finite Euclidean zero-free tube and analytic direction bounds; exact original root-pair actual posterior budget, pinned mass/score payments and a scoped Jensen obstruction; source-bound NC/NQ/SWQ comparisons."
+  },
+  {
+    "source": "source.json",
+    "json_pointer": "/source_binding_graph",
+    "value": {
+      "direct_bound_object_count": 10,
+      "direct_bound_objects": [
+        {
+          "path": "work/euclidean-tube-source-bounds.md",
+          "bytes": 12869,
+          "lf": 199,
+          "sha256": "04621feceb2c5276884ff7673070b58ecd3719d3a6c74dcf8769780b5a96d648",
+          "git_blob": "d4b62f5ddb37f05ceff284345ccad40131c8105c",
+          "role": {
+            "authors": [
+              "root",
+              "scale_review24"
+            ],
+            "independent_nonauthor_reviewer": "complex_strip_review",
+            "verdict": "Complete ET1-ET20 and all unnumbered proofs PASS; one ET vote, no required correction"
+          }
+        },
+        {
+          "path": "work/review-euclidean-tube-source-bounds.md",
+          "bytes": 19625,
+          "lf": 234,
+          "sha256": "8c0ebc9cdcd683b9afe39a3d7d0f3cc5f2e2e5d8c050028df1e902c1ea31e315",
+          "git_blob": "eb7a9e9dfbfc52811d65ab020093233c4240f91e",
+          "role": {
+            "author": "complex_strip_review",
+            "role": "Complete independent nonauthor ET review"
+          }
+        },
+        {
+          "path": "work/root-pair-posterior-budget.md",
+          "bytes": 15923,
+          "lf": 266,
+          "sha256": "58a07c1d99e17b5ab0afa396c79b827fa08987cefa3ac94c9b82f77ca62c5bcf",
+          "git_blob": "016dbf0d0bddadbda6910aa0f24852657732f497",
+          "role": {
+            "authors": [
+              "root",
+              "complex_strip_author"
+            ],
+            "independent_nonauthor_reviewer": "root_pair_review35",
+            "verdict": "Complete RP1-RP10 and all unnumbered proofs PASS; one RP vote, no required correction"
+          }
+        },
+        {
+          "path": "work/review-root-pair-posterior-budget.md",
+          "bytes": 18961,
+          "lf": 217,
+          "sha256": "a63c11701a0c4354c7388bb1624d78883837b2adc1a903385cc0aef39e83128d",
+          "git_blob": "d8ba732cb9a75395b695a3120ae7a3bfea6b6e9e",
+          "role": {
+            "author": "root_pair_review35",
+            "role": "Complete independent nonauthor RP review; frozen scratch-source link is explicitly mapped below"
+          }
+        },
+        {
+          "path": "output/batch-31.md",
+          "bytes": 16627,
+          "lf": 172,
+          "sha256": "baff6105d8b6436256520a4ff7a91b843e738798002f427a3e0fb807ca281dc0",
+          "git_blob": "158d9a6a78444d13b810c1f66913cec21405f3e3",
+          "role": {
+            "author": "root",
+            "independent_report_reviewer": "batch31_report_review",
+            "new_short_proof_groups": 0,
+            "status_at_source_freeze": "Complete Phase1 adopted-body/report/source-scope PASS; final source/navigation integrity review pending; one two-phase report process, no additional ET/RP or peer proof votes"
+          }
+        },
+        {
+          "path": "ENTRY.md",
+          "bytes": 30348,
+          "lf": 193,
+          "sha256": "745d2a62d6f7fd9465d01d09d113fbb9e040494c6f63ae1b04c47fc3ff0fd027",
+          "git_blob": "1b39ddf7c12685397be94e07e3e8785c2e59e13f",
+          "role": {
+            "author": "root",
+            "role": "navigation"
+          }
+        },
+        {
+          "path": "README.md",
+          "bytes": 55034,
+          "lf": 289,
+          "sha256": "c14974158e47f21ace47d421bb46c04cda34ecac4aa0cf1004a77e0181f72536",
+          "git_blob": "8a0b5c45082170275d2dc0ad019b1a3ac6eaf0ff",
+          "role": {
+            "author": "root",
+            "role": "navigation"
+          }
+        },
+        {
+          "path": "input/README.md",
+          "bytes": 32145,
+          "lf": 240,
+          "sha256": "7b1e3f51163abdc178c30f80181c21d26aadc626359bf5337c7c33317a55aad2",
+          "git_blob": "c0fea7b7b8e441e35299d7f1226f42a5d423f88f",
+          "role": {
+            "author": "root",
+            "role": "navigation"
+          }
+        },
+        {
+          "path": "work/ledger.md",
+          "bytes": 138380,
+          "lf": 1054,
+          "sha256": "a373933761084c9b7451e26368fd3eca12f14492746c7788e6d7dadd9722ffd1",
+          "git_blob": "bd5ac8aeb26065b100e932303249db6a5ecc71ca",
+          "role": {
+            "author": "root",
+            "role": "navigation"
+          }
+        },
+        {
+          "path": "work/open-estimates.md",
+          "bytes": 105269,
+          "lf": 1331,
+          "sha256": "eb35fb9f9fc99ce49e9f1cf1c3cd44236306f04930be05044bd0658e524d8cb9",
+          "git_blob": "11a9a67fed0bd42ef9de7c4c620d7de9d427724b",
+          "role": {
+            "author": "root",
+            "role": "navigation"
+          }
+        }
+      ],
+      "excluded_to_keep_graph_acyclic": [
+        "input/batch31-source.json",
+        "work/review-batch-31.md",
+        "input/batch31-source-binding-audit.json"
+      ],
+      "next_edges": "Final report review binds this source and ten direct objects; audit binds both. No self hash, no duplicate ET/RP or peer mathematical review votes."
+    }
+  },
+  {
+    "source": "source.json",
+    "json_pointer": "/ownership_and_publication",
+    "value": {
+      "allowed_navigation_updates": [
+        "ENTRY.md",
+        "README.md",
+        "input/README.md",
+        "work/ledger.md",
+        "work/open-estimates.md"
+      ],
+      "planned_additions": [
+        "work/euclidean-tube-source-bounds.md",
+        "work/review-euclidean-tube-source-bounds.md",
+        "work/root-pair-posterior-budget.md",
+        "work/review-root-pair-posterior-budget.md",
+        "output/batch-31.md",
+        "input/batch31-source.json",
+        "work/review-batch-31.md",
+        "input/batch31-source-binding-audit.json"
+      ],
+      "protected_old_non_navigation_count": 522,
+      "protected_identity_rule": "Exactly all baseline blobs except five navigation files; all522 local hashes rechecked, without sampling.",
+      "local_old_non_navigation_mismatches": [],
+      "local_deleted_old_files": [],
+      "remote_mutation_at_source_freeze": "No batch31 remote tree, commit or ref mutation",
+      "required_final_protocol": "Fresh main/commit/root/research/complete own tree; reject own divergence; preserve all actual-parent foreign root/research entries; complete candidate check; nonforced expected_sha update; exact immutable raw readback of all13 changed files.",
+      "old_backend_termination_proven": false,
+      "old_unpublished_recovery_assumed": false,
+      "local_process_boundary": "Earlier process inventory failed and supplied no termination evidence. Tree equality does not establish hidden-session inactivity or restore unpublished work."
+    }
+  },
+  {
+    "source": "source.json",
+    "json_pointer": "/frozen_author_cache_mapping",
+    "value": [
+      {
+        "source": "batch34-euclidean-tube-audit.md",
+        "destination": "work/euclidean-tube-source-bounds.md",
+        "bytes": 12869,
+        "lf": 199,
+        "sha256": "04621feceb2c5276884ff7673070b58ecd3719d3a6c74dcf8769780b5a96d648",
+        "git_blob": "d4b62f5ddb37f05ceff284345ccad40131c8105c"
+      },
+      {
+        "source": "batch34-independent-review.md",
+        "destination": "work/review-euclidean-tube-source-bounds.md",
+        "bytes": 19625,
+        "lf": 234,
+        "sha256": "8c0ebc9cdcd683b9afe39a3d7d0f3cc5f2e2e5d8c050028df1e902c1ea31e315",
+        "git_blob": "eb7a9e9dfbfc52811d65ab020093233c4240f91e"
+      },
+      {
+        "source": "batch35-root-pair-budget-exploration.md",
+        "destination": "work/root-pair-posterior-budget.md",
+        "bytes": 15923,
+        "lf": 266,
+        "sha256": "58a07c1d99e17b5ab0afa396c79b827fa08987cefa3ac94c9b82f77ca62c5bcf",
+        "git_blob": "016dbf0d0bddadbda6910aa0f24852657732f497"
+      },
+      {
+        "source": "batch35-independent-review.md",
+        "destination": "work/review-root-pair-posterior-budget.md",
+        "bytes": 18961,
+        "lf": 217,
+        "sha256": "a63c11701a0c4354c7388bb1624d78883837b2adc1a903385cc0aef39e83128d",
+        "git_blob": "d8ba732cb9a75395b695a3120ae7a3bfea6b6e9e"
+      }
+    ]
+  },
+  {
+    "source": "source.json",
+    "json_pointer": "/frozen_relative_link_mappings",
+    "value": [
+      {
+        "from_path": "work/review-root-pair-posterior-budget.md",
+        "literal_relative_target": "batch35-independent-review-source.json",
+        "canonical_source_path": "input/batch31-source.json",
+        "json_pointer": "/mathematical_records/review_background/record/embedded_json_source_bodies/5/body",
+        "original_source_identity": {
+          "path": "batch35-independent-review-source.json",
+          "bytes": 13005,
+          "lf": 259,
+          "sha256": "936053bf8227680be904527948d6c01e04ecbb1c6262914a2d66ce0b89ea8551",
+          "git_blob": "f61445831c5c696452d11f0faf3b56143997dbf6",
+          "cr_bytes": 0,
+          "unexpected_c0": []
+        },
+        "rule": "The immutable review body retains its original scratch-relative source link. This mapping resolves its evidence to the complete exact parsed original record here; it does not claim that a physical work/batch35-independent-review-source.json file exists.",
+        "new_broken_links_unaccounted_for": false
+      }
+    ]
+  },
+  {
+    "source": "source.json",
+    "json_pointer": "/publication_number_mapping",
+    "value": {
+      "natural_publication_batch": 31,
+      "ET_development_cache": 34,
+      "RP_development_cache": 35,
+      "original_headers_and_numbers_preserved": true,
+      "unit_unchanged": true,
+      "other_development_excluded": "Development37 singleton spectral budget and development39 interacting two-spin work are separate future work, not results or premises of this frozen report."
+    }
+  },
+  {
+    "source": "source.json",
+    "json_pointer": "/report_section_extraction_convention",
+    "value": "For n=3..7: split('## '+str(n)+'. ',1)[1].split('## '+str(n+1)+'. ',1)[0]; six ASCII header-prefix bytes excluded."
+  },
+  {
+    "source": "source.json",
+    "json_pointer": "/role_boundary",
+    "value": "Root and scale_review24 author ET; complex_strip_review supplies one complete nonauthor ET vote. Root and complex_strip_author author RP; root_pair_review35 supplies one complete nonauthor RP vote. Root authors this adoption report; batch31_report_review performs one two-phase report/source/navigation review. The report contains no new short-proof group and adds no ET/RP/peer full-proof votes."
+  },
+  {
+    "source": "source.json",
+    "json_pointer": "/direct_prior_own_sources",
+    "value": [
+      {
+        "path": "input/problem.md",
+        "identity_verified_at_commit": "554c225a37d738fe91c235387fdd20f64f05e7fe",
+        "bytes": 2304,
+        "lf": 19,
+        "sha256": "31ea07693014d989d8c1ad32ee69fce36a0a9407e9978ec1e393ff2d59848a4b",
+        "git_blob": "a7f72f81c2525372171d0ae3b6470d77a32bf8c6",
+        "adopted_scope": "Unchanged complete original target, freshly read19LF. All other old mathematical interfaces and actual reading ranges are indexed in the exact ET/RP records."
+      }
+    ]
+  },
+  {
+    "source": "source.json",
+    "json_pointer": "/primary_source_scope",
+    "value": {
+      "DSS": "Official arXiv2107.09243v3 Corollary1.3: finite ferromagnetic Ising arbitrary-real-field entrywise covariance comparison. Exact ET author and independent reviewer source/display ranges are retained in the indexed records.",
+      "root_DSS": "Retained official v3 header and rendered lines48-84 including Corollary1.3. No new entire-paper proof review or use of dynamic page date as version date.",
+      "ET_old_SL": "Every old SL cited by ET means spectral-component-mass-law.md, not the later original-repeated-slice-response.md.",
+      "RP": "Complete finite source-plus-vacuum union/root law inherited from NW/NL with exact theorem/range/source bindings. No external infinite nonlocal component law is constructed.",
+      "priority": "New statements have explicit source credit within the actually read comparison. No global literature-priority or exhaustive-current-repository claim."
+    }
+  },
+  {
+    "source": "source.json",
+    "json_pointer": "/model_and_quantifier_boundaries",
+    "value": {
+      "original_target": "Unchanged critical free-state problem: fixed positive normalization and scaling dimension, all-real mesh and all mixed real Schwartz moments, non-Gaussianity, OS/clustering, separated smooth kernels, pure-power two-point law and full admissible Mobius/SCT covariance of the same field.",
+      "ET_finite": "Finite ferromagnet, finite nonnegative fixed q, nonnegative full w. A=Cov0(sqrt(q)sigma),rho=operator norm. rho||Im theta||_2^2<2 is zero free; the inner radius<=1 pays complex covariance operator and source-direction cumulant bounds. Real parts are unrestricted.",
+      "ET_comparison": "Arbitrary-real-field entrywise DSS and positivity yield a scalar variance bound; no Loewner Cov_h<=A is asserted. Euclidean geometry is not a universal inclusion of the old physical l1 tube nor a pointwise improvement of every old constant.",
+      "ET_degeneracy": "rho=0 and zero q handled directly. Effective zero-F tensor independence and original actual law follow the credited prior interface. Adaptation gives rho_effective<=1 and ||f||^2<=V, not a paid HS/initial-energy ratio.",
+      "ET_limitations": "Direction/operator Cauchy bounds do not automatically bound a growing HS sum. The coarse rho^2||f||^2/T0 scalar payment has an explicit two-spin independent example; the actual tensor in that example remains <=T0. Actual output parameters are real and always in the tube, so their displacement cost is not an outside-tube probability.",
+      "RP_model": "Finite loopless zero-field pair-ferromagnet; full nonnegative source X,w and fixed q,V retained. Q_k uses the full source-plus-vacuum connected union with its marked root, including x=k.",
+      "RP_identity": "RP1-5 keep the Q_k expectation inside the tensor square. Positive initial Gram weights normalize Pi0 exactly to T0. One actual output density is used, with joint p_C^2 p_D^2/p^3, the signed Hessian/score contraction and initial g_k inverse all retained.",
+      "RP_paid": "RP6-7 pay specified pinned first/second mass quantities under adaptation; RP8 pays the component-average actual R_C^2 weighted score cancellation. These statements are not pointwise posterior-sign claims or automatic Pi0 bounds.",
+      "RP_counterexample": "The center-root star has uniform upper bounds for each specified exponential mass moment, but the pinned Jensen loss grows at least N/9. This excludes the specified payment from those common moment bounds, not a theorem based on the entire moment sequence, the full root sum, actual Q4/J or the original3D lattice.",
+      "RP_zero": "Active q_k F_k>0 implies initial g_k>=q_k^2>0; no undefined zero-over-zero roots or budgets are used. Exact normalizers, zero channels and original full variance remain unchanged.",
+      "original_gap": "Neither ET nor RP pays the scale-uniform original growing-observer positive-time fourth budget. Fixed positive continuum fourth amplitude, pure exponent, unique full-mesh field, complete moment construction and full conformal covariance remain open; downstream bridges also require separate verification."
+    }
+  },
+  {
+    "source": "source.json",
+    "json_pointer": "/root_reading",
+    "value": {
+      "author_freeze_record": {
+        "report": "Complete original draft displayed, then all four exact prefreeze clarification hunks fully read; final exact LF is recorded in the draft identity. No truncated display counted.",
+        "ET": "Complete199LF main freshly reread for report. Complete273LF source retained from prior full read; complete175LF freeze,234LF independent review,518LF review-source completely read in the continuing task.",
+        "RP": "Complete266LF main freshly reread for report; complete242LF source/46LF freeze retained. Complete217LF independent review and259LF review-source freshly read.",
+        "NC_NQ": "Root completely read comparison108LF,source295LF,freeze55LF. Full peer main/review713LF belongs to scale_review24, not a new root primary read.",
+        "SWQ": "Root completely read canonical main1-180/181-327 and designated review1-153 without truncation; complete comparison76LF/source240LF/freeze98LF. Four embedded originals structurally/identity verified, author/reviewer metadata not newly whole-read.",
+        "previous_publication": "Root completed actual nonforced publication554c225a37d738fe91c235387fdd20f64f05e7fe and13 immutable raw reads, then fully read actual268LF receipt.",
+        "original_problem": "Fresh complete19LF input/problem.md.",
+        "background": "Independent reviewer fully read14 requested objects. Root has handoff and binding scope; source4496 serializedLF is not newly claimed fully read by root.",
+        "concurrency": "Both complete commit messages and all29 path metadata read; full533entry own tree matched published30. No peer proof adopted from current commit messages.",
+        "guide": "Complete31LF rootAGENTS reading retained; noAGENTS2 body."
+      },
+      "report_and_review": "Full172LF author draft and all prefreeze hunks, full265LF author freeze; complete114LF Phase1 report review and843LF review source read. The final adoption diff was completely read and contains exactly two authorized nonmathematical replacements; sections3-7 match their frozen bytes.",
+      "navigation": "Root authored all five new navigation blocks and completely read the final107LF navigation diff. Unchanged old navigation paragraphs are protected by exact reconstruction, not counted as fresh mathematical reading.",
+      "background_metadata": "All new top-level semantic fields, embedded-record indices and identities were read by root. The4496LF serialized background is not newly claimed as a complete root reading; the reviewers recorded their own actual complete source scopes.",
+      "concurrency": "All2 initial and all7 preassembly commit messages were read. Initial29 returned paths were fully displayed; preassembly300 path aggregate display was truncated and reached the APIcap. Both complete533-entry own trees exactly match published30. New current peer messages are metadata-only.",
+      "selected_metadata_display": "One combined display of assembly/background identity metadata and a separate dev37 review exceeded the aggregate tool budget. The missing metadata index tail and preassembly findings were subsequently read in a bounded untruncated display. No mathematical full-read credit is assigned to a truncated display.",
+      "guide": "Complete31LF rootAGENTS reading retained. NoAGENTS2 body."
+    }
+  },
+  {
+    "source": "source.json",
+    "json_pointer": "/execution",
+    "value": {
+      "mathematical_programs": 0,
+      "enumerations": 0,
+      "simulations": 0,
+      "symbolic_or_numerical_proof_checkers": 0,
+      "legacy_checkers": 0,
+      "metadata_only": "uv run python for UTF8/LF/hash/JSON, exact copies, path protection, navigation reconstruction, source links and Merkle metadata; no mathematical computation.",
+      "prefreeze_report_changes": [
+        "Explicit finite nonnegative rate and RP loopless finite scope.",
+        "Euclidean geometry does not assert universal inclusion or pointwise constant improvement over old physical l1 strip.",
+        "Corrected prefreeze typo strong-noise reconstruction to strong-observation reconstruction.",
+        "Old ET SL means spectral-component-mass-law.",
+        "RP scratch review-source link preserved with source mapping.",
+        "dev36 two-polarized-payments wording read only within actual RP1-7 scope; no RP8 read added."
+      ],
+      "assembly": "One successful one-shot assembly after fresh complete own-tree equality. No author frozen ET/RP body, old nonnavigation file or other-unit file edited.",
+      "intake_failures": "Development38 records a failed old-agent followup due to thread limit, two contents-endpoint Markdown-as-JSON parse attempts and two corrected extra-terminal-LF cache copies before freeze. Root completed the intake; no new review vote or peer edit resulted.",
+      "display_limits": "Preassembly300path output was truncated; a later metadata index display was also truncated and its omitted metadata was reread. Neither is counted as a mathematical failure, proof check or complete current-peer proof reading.",
+      "prior_failure_records": "The actual batch30 receipt and its immutable source retain the old C0 metadata-guard stop before source write, normalized raw-URL identity check, abandoned tree-only attempt and corrected finalizer draft paths before execution. The historical byte12 body remains unchanged.",
+      "old_failure_records": "Older failures and limits remain in immutable history. Tree equality does not restore unpublished old-session work.",
+      "root_guide": {
+        "local": {
+          "bytes": 998,
+          "lf": 31,
+          "sha256": "800d88d9bd8e3b3763e1a6ab16c66efe6aec7b87a923f0382622a5b39a8b0f43",
+          "git_blob": "7420ad91d0284bae8b03d6ade14b414c04de92a6"
+        },
+        "remote_blob": "a25aef365903faa0f4faed1f8b6255385620b25d",
+        "remote_bytes": 997,
+        "known_extra_local_final_LF_preserved": true,
+        "not_in_overlay": true
+      },
+      "peer_edits": false,
+      "AGENTS2_content_read": false,
+      "external_person_directed_messages": false
+    }
+  },
+  {
+    "source": "source.json",
+    "json_pointer": "/mathematical_records/record_index",
+    "value": {
+      "ET_author_source": {
+        "json_pointer": "/mathematical_records/review_background/record/embedded_json_source_bodies/0/body",
+        "original_source_identity": {
+          "path": "batch34-euclidean-tube-audit.source.json",
+          "bytes": 13248,
+          "lf": 273,
+          "sha256": "6ea6daf81b673ceb90064901c490637ae0a2a19062ef89811ce5c0eb06f40d42",
+          "git_blob": "f168bec2def8edd70ec4a9af6f8bdba6b9cacf68",
+          "cr_bytes": 0,
+          "unexpected_c0": []
+        },
+        "embedding_rule": "Complete parsed JSON body equals the named original; the original byte identity is retained separately and is not a claim that JSON reserialization has those bytes."
+      },
+      "ET_author_freeze": {
+        "json_pointer": "/mathematical_records/review_background/record/embedded_json_source_bodies/1/body",
+        "original_source_identity": {
+          "path": "batch34-euclidean-tube-freeze.json",
+          "bytes": 8157,
+          "lf": 175,
+          "sha256": "872011cae680c986f50cd462cc099f2b7a58aaccb14169bfabf91a156068a628",
+          "git_blob": "166d4fe707328bd87817f61713ee3f284f7741d0",
+          "cr_bytes": 0,
+          "unexpected_c0": []
+        },
+        "embedding_rule": "Complete parsed JSON body equals the named original; the original byte identity is retained separately and is not a claim that JSON reserialization has those bytes."
+      },
+      "ET_full_independent_review_source": {
+        "json_pointer": "/mathematical_records/review_background/record/embedded_json_source_bodies/2/body",
+        "original_source_identity": {
+          "path": "batch34-independent-review-source.json",
+          "bytes": 24922,
+          "lf": 518,
+          "sha256": "a0694f3ee31a051a723911a1f287d1311d368201612c577ab86758c0774a40a9",
+          "git_blob": "98340cabfdcc7ff2aadcddef77809e898eb6c423",
+          "cr_bytes": 0,
+          "unexpected_c0": []
+        },
+        "embedding_rule": "Complete parsed JSON body equals the named original; the original byte identity is retained separately and is not a claim that JSON reserialization has those bytes."
+      },
+      "RP_author_source": {
+        "json_pointer": "/mathematical_records/review_background/record/embedded_json_source_bodies/3/body",
+        "original_source_identity": {
+          "path": "batch35-root-pair-budget-exploration.source.json",
+          "bytes": 15593,
+          "lf": 242,
+          "sha256": "f81d63a0d39c69575230a0ad60a4642086948057a0eb02c34dde4e598d355a0a",
+          "git_blob": "652722f13c8698403f64d4c0ecd9b20c8e3114a0",
+          "cr_bytes": 0,
+          "unexpected_c0": []
+        },
+        "embedding_rule": "Complete parsed JSON body equals the named original; the original byte identity is retained separately and is not a claim that JSON reserialization has those bytes."
+      },
+      "RP_author_freeze": {
+        "json_pointer": "/mathematical_records/review_background/record/embedded_json_source_bodies/4/body",
+        "original_source_identity": {
+          "path": "batch35-root-pair-budget-exploration.freeze.json",
+          "bytes": 2567,
+          "lf": 46,
+          "sha256": "bb0bb6f486743538b3cf0726dd170857d3bf063e0d085843d8d88193654b599c",
+          "git_blob": "269586de434cdf4e02b9e87eb2ab902f3cf3f281",
+          "cr_bytes": 0,
+          "unexpected_c0": []
+        },
+        "embedding_rule": "Complete parsed JSON body equals the named original; the original byte identity is retained separately and is not a claim that JSON reserialization has those bytes."
+      },
+      "RP_full_independent_review_source": {
+        "json_pointer": "/mathematical_records/review_background/record/embedded_json_source_bodies/5/body",
+        "original_source_identity": {
+          "path": "batch35-independent-review-source.json",
+          "bytes": 13005,
+          "lf": 259,
+          "sha256": "936053bf8227680be904527948d6c01e04ecbb1c6262914a2d66ce0b89ea8551",
+          "git_blob": "f61445831c5c696452d11f0faf3b56143997dbf6",
+          "cr_bytes": 0,
+          "unexpected_c0": []
+        },
+        "embedding_rule": "Complete parsed JSON body equals the named original; the original byte identity is retained separately and is not a claim that JSON reserialization has those bytes."
+      },
+      "NC_NQ_source": {
+        "json_pointer": "/mathematical_records/review_background/record/embedded_json_source_bodies/6/body",
+        "original_source_identity": {
+          "path": "batch36-peer333-source-identity.json",
+          "bytes": 14676,
+          "lf": 295,
+          "sha256": "ca7b3c86cfdcb407071b47687686fd4160674330185ec21ddbfe37c34c374e29",
+          "git_blob": "6be2f8d778de0da47effbced0d56ce20c0eb7e59",
+          "cr_bytes": 0,
+          "unexpected_c0": []
+        },
+        "embedding_rule": "Complete parsed JSON body equals the named original; the original byte identity is retained separately and is not a claim that JSON reserialization has those bytes."
+      },
+      "NC_NQ_freeze": {
+        "json_pointer": "/mathematical_records/review_background/record/embedded_json_source_bodies/7/body",
+        "original_source_identity": {
+          "path": "batch36-peer333-intake-freeze.json",
+          "bytes": 2588,
+          "lf": 55,
+          "sha256": "822f9b267c0c9dd7a1b7061c18401c6142ac6f775fe8624df132bef6d2240a58",
+          "git_blob": "38daddc72694f19cec133ac7d46e3660c65e4d3d",
+          "cr_bytes": 0,
+          "unexpected_c0": []
+        },
+        "embedding_rule": "Complete parsed JSON body equals the named original; the original byte identity is retained separately and is not a claim that JSON reserialization has those bytes."
+      },
+      "previous_actual_publication_receipt": {
+        "json_pointer": "/mathematical_records/review_background/record/embedded_json_source_bodies/8/body",
+        "original_source_identity": {
+          "path": "batch30-final-readback.json",
+          "bytes": 12182,
+          "lf": 268,
+          "sha256": "da33fd498d9818646673d434c05f82e79f082b19c587f9b2dbe4b5f637cd0423",
+          "git_blob": "f8ecf6f38f8867de26dff7aee8c2a3603a58d503",
+          "cr_bytes": 0,
+          "unexpected_c0": []
+        },
+        "embedding_rule": "Complete parsed JSON body equals the named original; the original byte identity is retained separately and is not a claim that JSON reserialization has those bytes."
+      }
+    }
+  },
+  {
+    "source": "source.json",
+    "json_pointer": "/peer_window_comparisons/NC_NQ/actual_full_reader",
+    "value": "scale_review24 read both designated main/review pairs,713LF. Root read complete comparison108/source295/freeze55LF; no new root complete NC/NQ primary reading."
+  },
+  {
+    "source": "source.json",
+    "json_pointer": "/peer_window_comparisons/NC_NQ/root_and_report_adoption",
+    "value": "Original single-replica critical Gaussian X,V,q and deterministic near-complete observer; conditional SQ branch delta_R->0 remains unproved. NC7 bounds centered variance from Q4, not conversely. NQ random squared predictor uses the supported full source piece and fourth-moment payment; full best-linear substitution is not automatic."
+  },
+  {
+    "source": "source.json",
+    "json_pointer": "/peer_window_comparisons/NC_NQ/scope_clarification",
+    "value": "The dev36 phrase two polarized payments is interpreted only within its actually read RP1-RP7 range; it does not add a read or review of RP8."
+  },
+  {
+    "source": "source.json",
+    "json_pointer": "/peer_window_comparisons/SWQ/actual_root_read",
+    "value": "Full canonical main327LF and designated review153LF; full comparison76/source240/freeze98LF. Four embedded originals verified by identity and structure; main/review only two navigation lines differ from the earlier frozen bodies."
+  },
+  {
+    "source": "source.json",
+    "json_pointer": "/peer_window_comparisons/SWQ/report_reviewer_read",
+    "value": "Phase1 independently read complete canonical main327LF/review153LF and all three intake records; exact embedded original and navigation-delta checks are recorded there."
+  },
+  {
+    "source": "source.json",
+    "json_pointer": "/peer_window_comparisons/SWQ/supported_source",
+    "value": "SWQ7-21 retains deterministic support and signed |b|<=w, handles V_b=0, pays source contraction and fourth/sixth moments for the supported best-linear predictor under the conditional SQ branch. No original-J relative budget follows from its absolute limits."
+  },
+  {
+    "source": "source.json",
+    "json_pointer": "/peer_window_comparisons/SWQ/near_complete",
+    "value": "SWQ23-27 transfers supported square/variance to the positive full target by same-record tail moments; overlap with NC/NQ is credited. SWQ28-30 separately gives unconditional all-real-R elementary noisy reconstruction, with the shared noise dependence kept."
+  },
+  {
+    "source": "source.json",
+    "json_pointer": "/peer_window_comparisons/SWQ/density_boundary",
+    "value": "SWQ actual strong/weak reverse channel is a different density structure from RP5 joint deleted-prior p_C^2 p_D^2/p^3; it does not pay that joint term, initial Gram reciprocal or Pi0 weighting."
+  },
+  {
+    "source": "source.json",
+    "json_pointer": "/peer_window_comparisons/SWQ/ancestry_boundary",
+    "value": "UT/WTC/IFP/AE/PAT labels remain inherited interfaces, not newly complete root proof readings."
+  },
+  {
+    "source": "source.json",
+    "json_pointer": "/peer_window_comparisons/role",
+    "value": "Source-pinned scope, useful interfaces and attribution comparison; not a premise of the frozen ET/RP proofs. Other units stay read only and equal in status."
+  },
+  {
+    "source": "source.json",
+    "json_pointer": "/peer_window_comparisons/negative_scope",
+    "value": "The stated interfaces do not directly pay RP5 or the original scale-uniform relative budget. No claim is made about unread later papers, new peer commit messages or all possible methods."
+  }
+]

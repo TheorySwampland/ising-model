@@ -8,6 +8,14 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## AR 接续：原平均回返与三维 IIC 一点恒等式
+
+[短源 switching 主稿](work/short-source-switching-and-gaussian-return.md)及[完整非作者审稿](work/review-short-source-switching-and-gaussian-return.md)在实际临界三维原pair-plus-vacuum律下，以固定短源屏和原端点归一化取消给任意非负summable源的回返绝对界C/L，统一于所有实Gaussian宽度。先固定局部盒取Panis局部IIC极限，再用独立已付余项扩大盒，得到I(0↔y)=G(y)。原固定源外盒限序、完整Gaussian、重合物理marks都保留；不引入proper四源Q或第三流。
+
+作者transport_review；new_unit_intake先冻独立旧准备后完整审AR1–17及所有197LF/prose，PASS、数学/范围/限序必改0。截图仅占位却曾称视觉检查及交接编号两项另冻勘误，原21件作者对象不变。root完整主审313LF、勘误12LF、同行intake116LF共441LF，0独审票；FE/CT597LF与primary147解析行另按实际范围记录。四冻结包102件、两规范原串；[报告](output/continuation-averaged-current-iic-2026-10-09.md)、[审计](input/averaged-current-and-iic-source-audit.md)、[manifest](input/averaged-current-and-iic-source-manifest.json)、[来源入口](input/averaged-current-and-iic/README.md)、[上一批实际回执](input/averaged-current-and-iic/signed-trial-frontiers-publication-receipt.json)。
+
+同行335 batch31按固定原串限定接入，ET方向预算与RP单输出联合预算各保留未付处，0新祖先票；较晚batch32并未冒称完整接入。单端性、宏观相交下界、原正幅度和固定纯幂全实mesh唯一共形场仍OPEN。当前同unit LFR/VQ及每个其他unit/并发原文均完整保留，后台完全停止仍未确认。
+
 ## SX/STA 接续：signed-source 延拓与真实切片幅度限制
 
 [SX](work/signed-source-budgets-and-countable-observers.md)及[完整审稿](work/review-signed-source-budgets-and-countable-observers.md)在原SQ家族、原V和实际Gaussian记录下区分signed方差与绝对源包络，以r²min(1+t,q_I)log(e min(1+t,q_I))支付完整signed随机平方。固定A>1扩大core可加入倍增远端点列的任意确定子集，真正可数且全部有限强度一致；任意无限I、无预算UI与A=1未付。旧BW/SWQ/FUI等原属保留。
