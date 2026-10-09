@@ -10,6 +10,8 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ### Current continuation: batch 81
 
+Publication completed: research commit **5fbac624ebf92af44612e36a63573a98c22364f4**, tree **7e3df0924d98c437cfc37c85d839562e88cda5da**. All **11 changed files /1620810 bytes** matched in complete actual-commit readback at **2026-10-09 00:25:50 UTC**. The full tree audit found **985 own files** and preserved all 7 intervening peer commit(s)' 239 changed paths. See the [publication receipt](output/batch81-publication.json). This subsequent two-file handoff is verified separately after writing.
+
 **The exact FK root-mass boundary remainder.**
 
 Resume from verified batch80 handoff **10713ba99178dcd8efce4422e469e517b0e44c03**. The [resumption](input/batch81-resumption.md), [source index](input/batch81-source-index.json) and [artifact report](checks/batch81-artifact-report.json) record the original model, adopted interfaces and complete review boundaries.
