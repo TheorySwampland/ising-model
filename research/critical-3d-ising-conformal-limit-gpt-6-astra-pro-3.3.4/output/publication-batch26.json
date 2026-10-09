@@ -1,0 +1,556 @@
+{
+  "unit": "Ising 3.3.4",
+  "batch": 26,
+  "repository": "ACACIA0047/ising-model",
+  "write_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/",
+  "prepared_utc": "2026-10-09T01:42:54.766332+00:00",
+  "status": "Research commit published by expected-head nonforce update; every changed raw body has been read back completely and is byte-identical.",
+  "original_problem": "Open. The specified fixed 3D critical non-Gaussian conformal joint scaling-limit statement has not been proved or disproved.",
+  "research_commit": "6626acc8eab5c44f1ef2b58439a70d1eb500fbf0",
+  "research_url": "https://github.com/ACACIA0047/ising-model/commit/6626acc8eab5c44f1ef2b58439a70d1eb500fbf0",
+  "actual_research_parent": "375e19dd9031500eeb6a04f8664e849e6321e24d",
+  "actual_research_parent_tree": "c37f5f1eab8b18b4e320d541b64aacaa80411f62",
+  "research_tree": "089f37969d617a17f1e07e9f5a1a8fcc603b4629",
+  "conditional_update": {
+    "expected_sha": "375e19dd9031500eeb6a04f8664e849e6321e24d",
+    "force": false,
+    "success": true
+  },
+  "research_publication_observed_utc": "2026-10-09T01:41:29.376Z",
+  "original_intake_main": "3ead7f4c655e240d01ef94aed1f01f8525aef24a",
+  "original_intake_tree": "fa02dda9fdd16960c3e7cb38fdae1b005dc29635",
+  "semantic_resume_main": "64e28baf0c56d2c56039a506192f3edc57d2a3a2",
+  "readonly_preflight_main": "b56d6dcec99b14d8770cafb030ed00ac82ea86b3",
+  "readonly_preflight_tree": "90282985885715e7fe8e32eb39b92ec3b91772f7",
+  "preparation_and_actual_parent_boundary": "The semantic intake and manifest preflight are historical snapshots. The research commit used the actual fresh parent 375e19dd9031500eeb6a04f8664e849e6321e24d; all concurrent unselected paths were preserved.",
+  "tree_preservation": {
+    "checked_utc": "2026-10-09T01:41:26.358Z",
+    "parent": "375e19dd9031500eeb6a04f8664e849e6321e24d",
+    "parent_tree": "c37f5f1eab8b18b4e320d541b64aacaa80411f62",
+    "created_tree": "089f37969d617a17f1e07e9f5a1a8fcc603b4629",
+    "parent_leaves": 6923,
+    "child_leaves": 6943,
+    "changed": 26,
+    "added": 20,
+    "modified": 6,
+    "deleted": 0,
+    "unselected_preserved": 6917,
+    "outside_unit_preserved": 6438,
+    "own_unselected_preserved": 479,
+    "own_before": 485,
+    "own_after": 505,
+    "all_selected_blob_mode_type_exact": true,
+    "all_unselected_blob_mode_type_exact": true
+  },
+  "complete_raw_body_readback": {
+    "verified_utc": "2026-10-09T01:42:01.048174+00:00",
+    "ref": "6626acc8eab5c44f1ef2b58439a70d1eb500fbf0",
+    "files": [
+      {
+        "path": "work/uniform-coupling-occupation-obstruction-batch26.md",
+        "bytes": 22217,
+        "LF": 317,
+        "CR": 0,
+        "git_blob": "70c01db393bcd7f880eaf716b2f950ddf7821d82",
+        "sha256": "fce242ec2f66571a107238b940f779a41c32533298942483cc423143b47b13d0",
+        "full_raw_bytes_equal": true
+      },
+      {
+        "path": "work/review-uniform-coupling-occupation-obstruction-batch26.md",
+        "bytes": 24041,
+        "LF": 198,
+        "CR": 0,
+        "git_blob": "af8faa9b6e13ce531ec1bb3df8072957867dfd96",
+        "sha256": "ab7f62d402bac5e09d3e5bfe116ed774648c1ec2a7802384111a9e81ed1f4a96",
+        "full_raw_bytes_equal": true
+      },
+      {
+        "path": "input/uniform-coupling-occupation-sources-batch26.json",
+        "bytes": 6357,
+        "LF": 115,
+        "CR": 0,
+        "git_blob": "342e2ef7af31f201dddeeaa4e25eeb9daeb15e05",
+        "sha256": "b7c5de3a73f7e5a0a40bdb8d9f179aa1a67a36f9c6a08349ab02afca4502be16",
+        "full_raw_bytes_equal": true
+      },
+      {
+        "path": "work/unmatched-source-affinity-batch26-v1.md",
+        "bytes": 21697,
+        "LF": 284,
+        "CR": 0,
+        "git_blob": "77adfc5fbc86d6c21275cb6b69f57b45f510bf70",
+        "sha256": "8199f06a2d15cd5d88a5047b213bd6747ae0ef437a62af9d29fc921fa2c28971",
+        "full_raw_bytes_equal": true
+      },
+      {
+        "path": "work/unmatched-source-affinity-batch26.md",
+        "bytes": 21698,
+        "LF": 284,
+        "CR": 0,
+        "git_blob": "54e3a1d2726f47e042ea330584c9ddbb4cfefb8c",
+        "sha256": "26736f4b3fcd97dd3253a33253084f508ae6e8b2af442facef16dc61a9f81ce9",
+        "full_raw_bytes_equal": true
+      },
+      {
+        "path": "work/review-unmatched-source-affinity-batch26.md",
+        "bytes": 17119,
+        "LF": 136,
+        "CR": 0,
+        "git_blob": "5a85673333f730b5104e79347b4bbe15180b0588",
+        "sha256": "40cf8530bbd243396e725b8615d7274917ceba4ac98a4fd716ecdcef9cdd3923",
+        "full_raw_bytes_equal": true
+      },
+      {
+        "path": "input/unmatched-source-affinity-sources-batch26.json",
+        "bytes": 4481,
+        "LF": 91,
+        "CR": 0,
+        "git_blob": "c5a477313845e1d3d8f51c63e227ba3e27b8119d",
+        "sha256": "019d3275742b8210d12b110b0e02e1d21c3a346406c744d756064af60755b402",
+        "full_raw_bytes_equal": true
+      },
+      {
+        "path": "input/unmatched-source-affinity-versions-batch26.json",
+        "bytes": 1385,
+        "LF": 32,
+        "CR": 0,
+        "git_blob": "b9d08e0ed0a6695f5742e4ee099d9238b3322482",
+        "sha256": "01c3213fedd675e6f15bb6c83b03a451edb7cb4df239df2889b48fcef55cd197",
+        "full_raw_bytes_equal": true
+      },
+      {
+        "path": "work/retained-unmatched-affinity-batch26.md",
+        "bytes": 17549,
+        "LF": 272,
+        "CR": 0,
+        "git_blob": "9a6bbbd8666e76a667a86a728da1047ebe5282b5",
+        "sha256": "a81801bd60b66d22b83eceaa02b2fcb5a231a07039878574ccc01299bd215379",
+        "full_raw_bytes_equal": true
+      },
+      {
+        "path": "work/review-retained-unmatched-affinity-batch26.md",
+        "bytes": 25117,
+        "LF": 266,
+        "CR": 0,
+        "git_blob": "cd48829c9ac527d5d4dba5998e20eefca4174ec2",
+        "sha256": "55a2b0f6a4f7b40ebe20d2ab7402b47ab3fc098540b07b55a87b2a1ac6d91196",
+        "full_raw_bytes_equal": true
+      },
+      {
+        "path": "input/retained-unmatched-affinity-sources-batch26.json",
+        "bytes": 6483,
+        "LF": 135,
+        "CR": 0,
+        "git_blob": "6c5398c036564754c2a02210fa96268e544ebe61",
+        "sha256": "b29fe326ce3274e4da4baaf62c841233d1f6f7b48e12d5615683246b28cc3e12",
+        "full_raw_bytes_equal": true
+      },
+      {
+        "path": "work/endpoint-complementary-affinity-batch26.md",
+        "bytes": 19269,
+        "LF": 245,
+        "CR": 0,
+        "git_blob": "9cd3ea9c9a70269f8e9269375eb897b4bf32ae2a",
+        "sha256": "91bf474039f64d3c1b8dbc102bc4da627fea52505d293c921236c5a4242f7609",
+        "full_raw_bytes_equal": true
+      },
+      {
+        "path": "work/review-endpoint-complementary-affinity-batch26.md",
+        "bytes": 24179,
+        "LF": 215,
+        "CR": 0,
+        "git_blob": "92ac67faa788177eb7b4968f9d8cdd06fd7b0584",
+        "sha256": "4b5fcd4d7edb1851c9fd5c2b32d42bde4635976f68d104b5c100439c6970bfd1",
+        "full_raw_bytes_equal": true
+      },
+      {
+        "path": "input/endpoint-complementary-affinity-sources-batch26.json",
+        "bytes": 5622,
+        "LF": 113,
+        "CR": 0,
+        "git_blob": "f2637b64365d495bbae9776b6b3105e1b899297b",
+        "sha256": "ff05610a3380c826be934330514d7d334530b66f2605f1f720a5d0affb2cdd34",
+        "full_raw_bytes_equal": true
+      },
+      {
+        "path": "input/batch26-source.json",
+        "bytes": 39421,
+        "LF": 545,
+        "CR": 0,
+        "git_blob": "bf109f37976e6ec802d6307bac414da213387693",
+        "sha256": "d7d1a7f4d61c2b030ebd9ccb1de7f531292477fe9febb8ea51688524d753dd55",
+        "full_raw_bytes_equal": true
+      },
+      {
+        "path": "input/remote-main-intake-batch26.md",
+        "bytes": 7773,
+        "LF": 57,
+        "CR": 0,
+        "git_blob": "61d44b137a2be6a3c903861e6126355c87198c06",
+        "sha256": "06ebee87b9b2da8e7d23ce5fd0ad5db58eabfad65ccc3a8d1f41ab30959030ca",
+        "full_raw_bytes_equal": true
+      },
+      {
+        "path": "input/adoption-scope-batch26.md",
+        "bytes": 7135,
+        "LF": 57,
+        "CR": 0,
+        "git_blob": "a862b085d2f4a9468da49168b4cea8c088063f60",
+        "sha256": "c6e8ea3eaa9fb67e281f15e65fb75de71aeab5ee7b72265dc78646386a917198",
+        "full_raw_bytes_equal": true
+      },
+      {
+        "path": "output/batch-26.md",
+        "bytes": 19884,
+        "LF": 358,
+        "CR": 0,
+        "git_blob": "74b2dda6a4a5108bf04cde616739dc2893dd0837",
+        "sha256": "2f8dfbe53ff7199dbb2f4b5b30ea6912ab43c8eee28530a33cbb870418bc85f1",
+        "full_raw_bytes_equal": true
+      },
+      {
+        "path": "work/check-batch26-report-transcription.md",
+        "bytes": 20191,
+        "LF": 113,
+        "CR": 0,
+        "git_blob": "30f3f7681c592d633089841fbe095e3ae90ec3e8",
+        "sha256": "b4423c862db707ca833c66872706a013107ae5696677a4b99af6879a31bea143",
+        "full_raw_bytes_equal": true
+      },
+      {
+        "path": "ENTRY.md",
+        "bytes": 15846,
+        "LF": 97,
+        "CR": 0,
+        "git_blob": "b4a4733cd4e3cdda4f8b83548b7509b39abc19be",
+        "sha256": "999666079208096beec1eef549bd60c256b4329a23377a3ad00aee783c16400b",
+        "full_raw_bytes_equal": true
+      },
+      {
+        "path": "README.md",
+        "bytes": 66913,
+        "LF": 521,
+        "CR": 0,
+        "git_blob": "5f10adb020bb54027b9a5f8de70e6192246f4292",
+        "sha256": "5b3b3107d418c85196ab2c04aad12a15a6f82c9048273d3ddc744e6b267783ea",
+        "full_raw_bytes_equal": true
+      },
+      {
+        "path": "input/README.md",
+        "bytes": 30980,
+        "LF": 191,
+        "CR": 0,
+        "git_blob": "df0b8a31b3f93bfeec2e7d733e5fdd804aba784c",
+        "sha256": "5550ec1756223151789fa051578f9abbfed3ae8fc0dcc3adfc99a576d8fefd87",
+        "full_raw_bytes_equal": true
+      },
+      {
+        "path": "output/status.md",
+        "bytes": 200979,
+        "LF": 2195,
+        "CR": 0,
+        "git_blob": "64eed12ebc62dfbe7cebf089ccfbe0c9d05edb86",
+        "sha256": "4962bd946ac5601618ae72b642ce3bd6a6cbbd717e3562f39a21dd62b670979a",
+        "full_raw_bytes_equal": true
+      },
+      {
+        "path": "work/research-log.md",
+        "bytes": 137190,
+        "LF": 673,
+        "CR": 0,
+        "git_blob": "1a638dfbc37a18ea0e04a6e89c713318cdeeef5a",
+        "sha256": "b8a21ed484485e9bee4e59d2cf68748268bedbf2202ea9e907c456501be512fa",
+        "full_raw_bytes_equal": true
+      },
+      {
+        "path": "check/README.md",
+        "bytes": 50992,
+        "LF": 359,
+        "CR": 0,
+        "git_blob": "04e2aa5f975864b21bfbe8b1e6729b9623e119ea",
+        "sha256": "d5d975cbf1850f646cc4e19163c480dfd7cadb8fe81db3771ff50cbd137d9a83",
+        "full_raw_bytes_equal": true
+      },
+      {
+        "path": "check/batch26-manifest.json",
+        "bytes": 83476,
+        "LF": 1827,
+        "CR": 0,
+        "git_blob": "83a9cb6be1a273b202d0ebe1a9de8eecd503628c",
+        "sha256": "7f68d1904af819d8de072c2455bb6914483b7ecbde4567722a216b7f414c03fd",
+        "full_raw_bytes_equal": true
+      }
+    ],
+    "complete_bodies": 26,
+    "total_bytes": 897994,
+    "all_equal": true,
+    "scope": "All changed raw UTF-8 bodies, not metadata-only or substring checking."
+  },
+  "raw_readback_method": "For each of all26 changed paths, GitHub fetch_file returned the complete UTF-8 body at the immutable research commit. Each full byte string was compared with the frozen local file, its byte count, full Git blob identity and SHA256. This was not a metadata-only, sampled or prefix check.",
+  "research_roles": [
+    {
+      "proof": "AF1-24",
+      "author": "audit_native",
+      "independent_complete_reviewer": "root",
+      "scope": "Full v1/v2 and exact one-byte format difference, proper laws, initial square-root overlap, infinite-history UI and matched budget. Root has no AF formation contribution."
+    },
+    {
+      "proof": "RA1-22",
+      "author": "audit_native",
+      "independent_complete_reviewer": "audit_scale",
+      "scope": "Same first-exit flags, actual separation-response clock, terminal upper mass and affinity-to-original-U conversion. AF full reading as input is not another AF review vote."
+    },
+    {
+      "proof": "EA1-17",
+      "author": "audit_native",
+      "independent_complete_reviewer": "audit_response",
+      "scope": "Actual endpoint-complement projected sources, both response-ratio and Bernoulli-kernel comparisons, fixed t, one union budget and legal finite calibration."
+    },
+    {
+      "proof": "UC1-29",
+      "author": "audit_native with root formation contribution",
+      "independent_complete_reviewer": "audit_scale",
+      "scope": "Original finite NS law, all physical repetitions, fixed microscopic-t subdivision family and compact-subcritical uniform CW asymptotics. Root integration is not a nonauthor review."
+    },
+    {
+      "proof": "Report transcription and source boundaries",
+      "author": "root",
+      "checker": "audit_response",
+      "scope": "Complete 358-LF submitted report and all bound integration files; fresh UC main/review and all seven new peer reports. PASS without requested revision, no additional mathematical vote."
+    }
+  ],
+  "frozen_objects": {
+    "count": 14,
+    "total_bytes": 217214,
+    "all_original_bytes_preserved": true,
+    "AF_versions": "Both v1 and format-only v2 plus the original one-byte revision record are preserved. Mathematical author revisions zero.",
+    "report": "19884B/358LF submitted and final report unchanged after complete PASS. Original unsubmitted CR-format draft and exact correction were retained during assembly.",
+    "proof_review_material": [
+      {
+        "path": "work/uniform-coupling-occupation-obstruction-batch26.md",
+        "source_scratch": "next-batch-uniform-coupling-occupation-obstruction.md",
+        "role": "UC author native with root formation contribution; UC1-29",
+        "bytes": 22217,
+        "LF": 317,
+        "CR": 0,
+        "git_blob": "70c01db393bcd7f880eaf716b2f950ddf7821d82",
+        "sha256": "fce242ec2f66571a107238b940f779a41c32533298942483cc423143b47b13d0"
+      },
+      {
+        "path": "work/review-uniform-coupling-occupation-obstruction-batch26.md",
+        "source_scratch": "review-next-batch-uniform-coupling-occupation-obstruction.md",
+        "role": "UC complete nonauthor review scale; prior T/G author roles disclosed",
+        "bytes": 24041,
+        "LF": 198,
+        "CR": 0,
+        "git_blob": "af8faa9b6e13ce531ec1bb3df8072957867dfd96",
+        "sha256": "ab7f62d402bac5e09d3e5bfe116ed774648c1ec2a7802384111a9e81ed1f4a96"
+      },
+      {
+        "path": "input/uniform-coupling-occupation-sources-batch26.json",
+        "source_scratch": "next-batch-uniform-coupling-occupation-sources.json",
+        "role": "Original UC source ledger",
+        "bytes": 6357,
+        "LF": 115,
+        "CR": 0,
+        "git_blob": "342e2ef7af31f201dddeeaa4e25eeb9daeb15e05",
+        "sha256": "b7c5de3a73f7e5a0a40bdb8d9f179aa1a67a36f9c6a08349ab02afca4502be16"
+      },
+      {
+        "path": "work/unmatched-source-affinity-batch26-v1.md",
+        "source_scratch": "next-batch-unmatched-source-affinity.md",
+        "role": "AF original author v1, retained exact mathematical input of RA",
+        "bytes": 21697,
+        "LF": 284,
+        "CR": 0,
+        "git_blob": "77adfc5fbc86d6c21275cb6b69f57b45f510bf70",
+        "sha256": "8199f06a2d15cd5d88a5047b213bd6747ae0ef437a62af9d29fc921fa2c28971"
+      },
+      {
+        "path": "work/unmatched-source-affinity-batch26.md",
+        "source_scratch": "next-batch-unmatched-source-affinity-v2.md",
+        "role": "AF canonical v2, one TeX backslash added at LF22; AF1-24 unchanged",
+        "bytes": 21698,
+        "LF": 284,
+        "CR": 0,
+        "git_blob": "54e3a1d2726f47e042ea330584c9ddbb4cfefb8c",
+        "sha256": "26736f4b3fcd97dd3253a33253084f508ae6e8b2af442facef16dc61a9f81ce9"
+      },
+      {
+        "path": "work/review-unmatched-source-affinity-batch26.md",
+        "source_scratch": "review-next-batch-unmatched-source-affinity.md",
+        "role": "AF complete nonauthor review root; no AF formation contribution",
+        "bytes": 17119,
+        "LF": 136,
+        "CR": 0,
+        "git_blob": "5a85673333f730b5104e79347b4bbe15180b0588",
+        "sha256": "40cf8530bbd243396e725b8615d7274917ceba4ac98a4fd716ecdcef9cdd3923"
+      },
+      {
+        "path": "input/unmatched-source-affinity-sources-batch26.json",
+        "source_scratch": "next-batch-unmatched-source-affinity-sources.json",
+        "role": "Original AF source ledger remains bound to v1",
+        "bytes": 4481,
+        "LF": 91,
+        "CR": 0,
+        "git_blob": "c5a477313845e1d3d8f51c63e227ba3e27b8119d",
+        "sha256": "019d3275742b8210d12b110b0e02e1d21c3a346406c744d756064af60755b402"
+      },
+      {
+        "path": "input/unmatched-source-affinity-versions-batch26.json",
+        "source_scratch": "next-batch-unmatched-source-affinity-v2-revisions.json",
+        "role": "Exact reversible AF v1-v2 author format record",
+        "bytes": 1385,
+        "LF": 32,
+        "CR": 0,
+        "git_blob": "b9d08e0ed0a6695f5742e4ee099d9238b3322482",
+        "sha256": "01c3213fedd675e6f15bb6c83b03a451edb7cb4df239df2889b48fcef55cd197"
+      },
+      {
+        "path": "work/retained-unmatched-affinity-batch26.md",
+        "source_scratch": "next-batch-retained-unmatched-affinity.md",
+        "role": "RA author native, complete RA1-22",
+        "bytes": 17549,
+        "LF": 272,
+        "CR": 0,
+        "git_blob": "9a6bbbd8666e76a667a86a728da1047ebe5282b5",
+        "sha256": "a81801bd60b66d22b83eceaa02b2fcb5a231a07039878574ccc01299bd215379"
+      },
+      {
+        "path": "work/review-retained-unmatched-affinity-batch26.md",
+        "source_scratch": "review-next-batch-retained-unmatched-affinity.md",
+        "role": "RA complete nonauthor review scale; AF read as input not an extra standalone vote",
+        "bytes": 25117,
+        "LF": 266,
+        "CR": 0,
+        "git_blob": "cd48829c9ac527d5d4dba5998e20eefca4174ec2",
+        "sha256": "55a2b0f6a4f7b40ebe20d2ab7402b47ab3fc098540b07b55a87b2a1ac6d91196"
+      },
+      {
+        "path": "input/retained-unmatched-affinity-sources-batch26.json",
+        "source_scratch": "next-batch-retained-unmatched-affinity-sources.json",
+        "role": "Original RA source ledger; AF-v1 and then-local RB statuses retained",
+        "bytes": 6483,
+        "LF": 135,
+        "CR": 0,
+        "git_blob": "6c5398c036564754c2a02210fa96268e544ebe61",
+        "sha256": "b29fe326ce3274e4da4baaf62c841233d1f6f7b48e12d5615683246b28cc3e12"
+      },
+      {
+        "path": "work/endpoint-complementary-affinity-batch26.md",
+        "source_scratch": "next-batch-endpoint-complementary-affinity.md",
+        "role": "EA author native, complete EA1-17, fixed common microscopic t in whole history",
+        "bytes": 19269,
+        "LF": 245,
+        "CR": 0,
+        "git_blob": "9cd3ea9c9a70269f8e9269375eb897b4bf32ae2a",
+        "sha256": "91bf474039f64d3c1b8dbc102bc4da627fea52505d293c921236c5a4242f7609"
+      },
+      {
+        "path": "work/review-endpoint-complementary-affinity-batch26.md",
+        "source_scratch": "review-next-batch-endpoint-complementary-affinity.md",
+        "role": "EA complete nonauthor review response; complete AF/RA review binding",
+        "bytes": 24179,
+        "LF": 215,
+        "CR": 0,
+        "git_blob": "92ac67faa788177eb7b4968f9d8cdd06fd7b0584",
+        "sha256": "4b5fcd4d7edb1851c9fd5c2b32d42bde4635976f68d104b5c100439c6970bfd1"
+      },
+      {
+        "path": "input/endpoint-complementary-affinity-sources-batch26.json",
+        "source_scratch": "next-batch-endpoint-complementary-affinity-sources.json",
+        "role": "Original EA source ledger, author historical reads and pending state retained",
+        "bytes": 5622,
+        "LF": 113,
+        "CR": 0,
+        "git_blob": "f2637b64365d495bbae9776b6b3105e1b899297b",
+        "sha256": "ff05610a3380c826be934330514d7d334530b66f2605f1f720a5d0affb2cdd34"
+      }
+    ]
+  },
+  "source_scope": {
+    "source_count": 32,
+    "source_index": {
+      "bytes": 39421,
+      "LF": 545,
+      "CR": 0,
+      "git_blob": "bf109f37976e6ec802d6307bac414da213387693",
+      "sha256": "d7d1a7f4d61c2b030ebd9ccb1de7f531292477fe9febb8ea51688524d753dd55"
+    },
+    "source_ledger_path": "input/batch26-source.json",
+    "new_peer_report_scope": "Seven complete report-level reads. Their newer underlying main/review files are not current proof premises; later SFN/TK adoption is a separate batch.",
+    "HG": "Full534 main and complete HG review segment180-265; KS full146 and specifically recorded NS/SR/deletion reads. Earlier primary and ancestor scopes are inherited as recorded.",
+    "cross_unit_policy": "All13 existing units treated equally; conclusions judged by hypotheses, complete proofs, reviews and source depth. No other unit path modified."
+  },
+  "integrity": {
+    "mathematical_program_executions": 0,
+    "ancestor_checker_replays": 0,
+    "new_mathematical_programs": 0,
+    "new_independent_mathematical_replays": 0,
+    "report_transcription_check": "Complete PASS, no requested revision and no added independent mathematical vote.",
+    "identity_work": "Hashing, exact byte copying, JSON/source/tree checks, link destinations and full raw-body verification are material-integrity work, not mathematical tests.",
+    "failed_ref_updates": 0,
+    "forced_updates": 0,
+    "deletions": 0,
+    "other_unit_writes": 0
+  },
+  "preserved_navigation": {
+    "ENTRY.md": {
+      "bytes": 14956,
+      "LF": 93,
+      "CR": 0,
+      "git_blob": "f8049a9e8a02ca6831748bc33e27672dcdc2af86",
+      "sha256": "94def962835a5689ab531d6b3368d136d5300884e0ed3c8f3fd7ae122c91781e"
+    },
+    "README.md": {
+      "bytes": 64668,
+      "LF": 504,
+      "CR": 0,
+      "git_blob": "2cdb9c9ccec91bf2535e9930a5dc569acafb8e6c",
+      "sha256": "31d65c37a1c84d6b027cbb88af430462f766d4bf83533757134695483169fa4c"
+    },
+    "input/README.md": {
+      "bytes": 29781,
+      "LF": 183,
+      "CR": 0,
+      "git_blob": "d2da5f16e0276e2e034a42447dd17535f9bc7b13",
+      "sha256": "0c065ce522817ae9345bb9a0231e44ef3825341fd7e74908c7fa4329a65f2738"
+    },
+    "output/status.md": {
+      "bytes": 195931,
+      "LF": 2154,
+      "CR": 0,
+      "git_blob": "51c296ede615c0f010e8a20843a5622b8dd7ead9",
+      "sha256": "bcdcc4042c75bfa4675c1805b5a6892a5a90e08a9cb49d98e62e28f41c48bceb"
+    },
+    "work/research-log.md": {
+      "bytes": 134845,
+      "LF": 660,
+      "CR": 0,
+      "git_blob": "6bf7cebddfcb7f96783c0d0a44ac9ab1dfe6a8b5",
+      "sha256": "634b979b29446404cded9bb00969d5fbd5350bb688390b8d8aba653037fde311"
+    },
+    "check/README.md": {
+      "bytes": 49845,
+      "LF": 351,
+      "CR": 0,
+      "git_blob": "90dd3b064184763e126f8a77fb7631f1726c9937",
+      "sha256": "ca67689e4277856862dd2f3635e1235d51092fc0a353519b4919677ab6d92288"
+    }
+  },
+  "remaining_inputs": [
+    "Vanishing upper for the actual original same-H retained transverse occupation outside the enlarged matched/endpoint-complement union.",
+    "All-bad-scales coverage of H and original cubic non-Gaussian amplitude; finite fixed-t counterfamily is not the cubic model.",
+    "Fixed pure power, all-real-mesh unique S-prime law and every fixed Schwartz mixed moment, final-field complete OS/clustering, smooth separated kernels and full Mobius/SCT."
+  ],
+  "next_batch_boundary": "Relative two-port, target-complement clock, source-feasibility combinations and later order-specific candidates remain separately formed/reviewed work.",
+  "receipt_preparation": {
+    "observed_main": "6626acc8eab5c44f1ef2b58439a70d1eb500fbf0",
+    "observed_tree": "089f37969d617a17f1e07e9f5a1a8fcc603b4629",
+    "non_directory_leaves": 6943,
+    "own_leaves": 505,
+    "all_own_entries_match_published_research": true,
+    "scope": "This is the preparation observation only. If main advances before publishing this receipt, the publisher must rebuild on the fresh actual parent while preserving every old leaf. No future successful receipt update is asserted here."
+  },
+  "self_reference_policy": "The receipt records completed research operations and excludes its own future commit/hash. Its own eventual commit, actual parent and full raw readback are verified separately after execution."
+}
