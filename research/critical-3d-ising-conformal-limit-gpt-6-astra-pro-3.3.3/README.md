@@ -306,6 +306,14 @@ foundation_audit 作者、transport_review 完整非作者审稿，CK1–18 PASS
 
 CP/KR/CO 作者分别为 new_unit_intake / transport_review / foundation_audit，完整非作者审稿分别为 foundation_audit / new_unit_intake / transport_review，均 PASS、零必改。八冻结包194件、六规范正文保持原字节；[报告](output/continuation-core-occupation-2026-10-09.md)、[采用审计](input/core-occupation-source-audit.md)、[清单](input/core-occupation-source-manifest.json)、[来源包](input/core-occupation/README.md)和[Gaussian 实际成功回执](input/core-occupation/gaussian-interface-publication-receipt.json)列明全部范围。P32 guarded fixed-R KL 可积性已经付清，但其所需率与本批无权逆折扣仍未付；原全实唯一非高斯共形极限仍 OPEN。
 
+## 第135批：原自旋在精确可见臂掩码上的响应
+
+[VSR正文](work/original-spin-response-on-visible-domain-arms.md)与[TGT完整独审](work/review-original-spin-response-on-visible-domain-arms.md)固定原eta=mu⊗mu及两个副本分别等色的D图。正整数L的局部臂I_v,L递减到原无限簇事件，a_L↓Θ。固定第二副本后的σ_v I_v,L递增；有限pin后的任意场FKG、固定柱事件比值和全协方差给E_eta[σ_uσ_v I_v,L]≥a_LG(u−v)，不用对非单调事件直接套FKG。
+
+对任意非零非负可和源，EXY≥a_LV、EY²≥a_L²V，原X的一维投影亦保留该量。原全Gaussian和V_R在全部实R≥1逐尺度适用；L=∞保留Θ²V_R。NFK忠实原spin边缘及one-G旧恒等式给a_L≥G(Le1)≥c(1+L)^−2。未判定Θ，也未完成源偏置或selected current/history的条件律传递。
+
+六冻结原件main218、metadata v1/v2/v3为204/256/306、review150与完整账491 LF全部保留。唯一完整VSR票PASS，数学必改0，来源账M1/M2在v3解决；旧VSE/FVP recursive计数正确，不改旧数学/审件。作者16:51:12全文接受，root17:06:48完成自身采用；0额外root票/0祖先票。见[报告](output/continuation-visible-domain-original-spin-response-2026-10-09.md)、[来源账](input/visible-domain-original-spin-response/source-identities.json)、[B134真实回执](input/publication-batch134.json)。原目标OPEN。
+
 ## 第134批：原可见域奇偶的有限检查与Q侧精确核
 
 [FVP正文](work/finitary-visible-domain-parity.md)与[NI完整审稿](work/review-finitary-visible-domain-parity.md)在实际D图上同时探索同色两分量：不连通时至少一方有限，可有限检查证伪；连通时发现有限路径。至多四个源顶点、六个两点测试判完整H_C。原alpha_U和beta_U对eta绝对连续，保留两种原输入和whole proper-T输出，内部自旋检查不并入目标记录。
