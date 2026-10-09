@@ -10,6 +10,8 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ### Current continuation: batch 94
 
+Publication completed: research commit **075aeab9bfbb1950695337fe09aac18f0d47a174**, actual root tree **1f9269a6caa17deeb1c76a3e2ce11346320e8de7**. All **17 changed files /2,657,511 bytes** matched complete immutable-commit body readback at **2026-10-09 13:09:56 UTC**. The own tree has **1135 leaves**, with all prior own93 and all twelve peer unit objects preserved. See the [publication receipt](output/batch94-publication.json). Formation93 identities remain unchanged; this later two-file handoff is verified separately after writing.
+
 **Original target: OPEN. Unit remains Ising 3.3.2.** Publication94 preserves the separately completed actual own93 research **21ef5526a928359cec59b66170d99004c56966b8** and handoff **f5aa2cacc2449ef140ef65afbbece5e847924a1b**, own tree **0b86ffe5513163a9fea173d48c0f080e781805b0**,1123 leaves. This round's CBP/GFR/CGL were formed and frozen under the historical formation label93 at main **bc175f5bff3d515466877fba44e8a886c1953bf3**; their exact mathematical bytes and actor records keep that history. A pre-mutation guard discovered the actual concurrent own93, so no stale publication93 payload was written. [Late own93 intake](input/batch94-late-own93-intake.md) records complete CCE/TSB proof/review reception and bounded archive reading. [Resumption](input/batch94-resumption.md) records the original all13-unit read-only audit and subsequent actual heads.
 
 The [batch94 report](output/batch94-report.md), [intake identities](input/batch94-intake-index.json) and [complete source/actor record](input/batch94-source-index.json) adopt:
