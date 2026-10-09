@@ -274,6 +274,14 @@ foundation_audit 作者、transport_review 完整非作者审稿，CK1–18 PASS
 
 CP/KR/CO 作者分别为 new_unit_intake / transport_review / foundation_audit，完整非作者审稿分别为 foundation_audit / new_unit_intake / transport_review，均 PASS、零必改。八冻结包194件、六规范正文保持原字节；[报告](output/continuation-core-occupation-2026-10-09.md)、[采用审计](input/core-occupation-source-audit.md)、[清单](input/core-occupation-source-manifest.json)、[来源包](input/core-occupation/README.md)和[Gaussian 实际成功回执](input/core-occupation/gaussian-interface-publication-receipt.json)列明全部范围。P32 guarded fixed-R KL 可积性已经付清，但其所需率与本批无权逆折扣仍未付；原全实唯一非高斯共形极限仍 OPEN。
 
+## 第132批：同一原尺度上的分离偶环矩与完成时钟传递
+
+[CET正文](work/separated-cycle-moments-and-completed-clock-transfer.md)与[NI完整审稿](work/review-separated-cycle-moments-and-completed-clock-transfer.md)把CMT方法扩展到固定3/2<gamma<3弱包络：近点费epsilon^(3-gamma)、截断bubble费epsilon^[-(2gamma-3)]，形式偶环及逐样本对角吸收给每固定1≤p<2+2(3-gamma)/(2gamma-3)的真实proper-Q根矩。gamma=3/2的旧CMT全固定阶端点单列。
+
+SUI原E_eta全体直接满足gamma=3-eta包络，无需取尺度交集；其原p_R初始xi矩与proper-Q根矩在同集可用。NWA原full-count误差及actual answered completion保持，LC只转移第一次可观测clock命中，得每固定r<q<p*(eta)的加权变差≤(1+q/(q-r))D^(r/q)m^(1-r/q)，m≤C R^[-(2/3)(1-1/p0)]。平方时钟已付：E_half取p0=7/6、q=12/5为R^-1/63；E_(7/8)取p0=4/3、q=3为R^-1/18。每固定r<4和kappa<(4-r)/18可先固定一个E_eta得到O(R^-kappa)，不是同集全部端点。
+
+根raw375+metadata793、NI完整115+805原串保留，一票PASS必修0/未决0，作者15:42:44全文接受、0数学修补/0祖先新票。Q奇异支持上的未来函数仍须固定受控延拓；NWA21的原P完成score项、early lambda窗口及native正捕获继续未付。见[报告](output/continuation-separated-cycle-completed-clock-2026-10-09.md)、[来源与四原件](input/separated-cycle-completed-clock/source-identities.json)、[B131真实回执](input/publication-batch131.json)。原联合目标OPEN。
+
 ## 第131批：自然输入在原完成损失下的加权近似
 
 [NWA正文](work/natural-input-approximation-and-original-completed-loss.md)与[完整非作者审稿](work/review-natural-input-approximation-and-original-completed-loss.md)保留完整有序物理标记、真实两条整数current、原nominal policy/proper-T与合法最后答案。GN既有自然输入核的完整计数误差由不交支持的nuP、nuQ精确描述；xi nuQ=cfQ，而完整Q不对P绝对连续。原actual answered decreases所定义完成测度的full variation为eP+eQ，每部分质量≤epsilon_xi；若原CD cap可用，还可取与Lambda epsilon的最小值。
