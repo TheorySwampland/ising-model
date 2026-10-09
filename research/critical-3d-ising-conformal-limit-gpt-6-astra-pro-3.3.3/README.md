@@ -8,6 +8,12 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 第98批：原始记录与完整 quotient 的两源信息分离
+
+[RQS](work/raw-quotient-source-information-separation.md)及[完整非作者审查](work/review-raw-quotient-source-information-separation.md)在同一原临界双副本、完整 Gaussian 源、共同随机高度和 Gaussian 噪声上比较 \(h_\pm=(x\pm x')^2/2\) 两源。沿同 SQ，以任意有限 \(M_R\to\infty\) 和小固定 \(\gamma>0\) 取 \(\alpha_R=\gamma/\sqrt{M_R}\)，RLS 精确风险趋零；有界符号测试给 raw 总变差逼近输入 \((E|x|)^2\ge1/3\)。QAB 已支付完整分母和全次数，给同源 quotient 总变差 \(O(\gamma/R)\to0\)、正确混合信息 \(\Theta_{\mathcal Z}\to0\)，而 \(\liminf\Theta_{\mathcal Y}\ge1/9\)。一个两源共用的 quotient-to-raw 重建核最大 TV 误差下极限至少 \(1/6\)。
+
+此结果不另加原四阶缺陷趋零，也不将 raw 信息迁移成 native 或 quotient 下界。QP 更宽预算成果保持归属；本批只采用明确受审的小预算应用。作者为 current_six_degree_continuation 与 root，retained_profile_continuation 的一份完整新非作者审查为 PASS、零必修，root 不计独审票。原始非 Gaussian 共形极限的完整联合要求仍 OPEN。[报告](output/continuation-raw-quotient-separation-2026-10-09.md)、[审计](input/raw-quotient-source-audit.md)、[四份原串](input/raw-quotient-intake/frozen-manuscripts.json)、[身份与阅读范围](input/raw-quotient-intake/source-identities.json)、[第97批实际回执](input/publication-batch97.json)保留全部来源与角色。
+
 ## 第97批：真实分母负矩与小平方剂量的完整后验
 
 [QNB](work/physical-quotient-negative-moment-bridge.md)及[独审](work/review-physical-quotient-negative-moment-bridge.md)在真实共同 OU 退化下给 \(E D_-^{-2}\le(E D_+^2)^2\) 与完整后验 \(\mathcal J_-(F)\le E N_{F,+}^2\,E D_+^2\)，强端可取弱端36倍。[QAB](work/complete-physical-quotient-small-squared-dose.md)及[独审](work/review-complete-physical-quotient-small-squared-dose.md)保留全部子集阶乘，在 \(J=\sum e_ie_jG_{ij}^2<1\) 时支付全次数和；原同SQ完整Gaussian平面、小固定 \(S_2^+\) 下，完整奇/偶源后验分别为 \(O(R^{-2})\)、\(O(R^{-1})\)，允许任意有限 \(M_R\) 及 \(\alpha=a/\sqrt{M_R}\)。
