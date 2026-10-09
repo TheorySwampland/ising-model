@@ -1,6 +1,18 @@
 # 输入说明
 
-## 第三十批远端接续
+## 第三十一批远端接续
+
+[地图](remote-main-intake-batch31.md)固定B30回执后的7e6c/tree0f520，8544叶、13unit、own614完全相同；611物化旧原文加三remote-only保留。第30研究27正文1116035B和回执29130B全部完整raw一致。70993→7e6c有304变化（285新19改0删），own28、peer276。
+
+[主索引](batch31-source.json)50身份：原四账87 source行＋2 scope occurrence共89条、42不同对象，另八report。原58 remote occurrences/28 pins保留；当前49已发表身份171路径，BK角色披露是本批新稿且非PV前提。四原JSON可由[冻结来源准备](source-preparation-batch31.json)结构精确重建，全部actual_reading/roles/历史pending状态与原bytes分别绑定。
+
+两组三件报告接入保持各自时点：[70993两报告](frontier-70993-two-batch31.md)由response全文361LF，[7e6c六报告](frontier-7e6-six-batch31.md)由native全文1288LF，合111617B1649LF。Root完整读memo152/132LF及声明source/freeze，不声称新读所有报告/linked proofs。后到P39已覆盖P38第二步缺口；AE/TP/OC/fixedR TIP entropy的已付接口均准确更新，不能保持过时开放项。
+
+BK6原件107458B与PV6原件89521B，两完整非作者review分别response/scale。前沿6原件73099B、来源准备3件263810B，总21原件533888B。原作者freeze的pending按历史保留，当前PASS另据最终review。BK/PV平行switching形成和祖先署名不产生重复审票；BAC旧v1角色历史保留、更正角色采用。
+
+[采用范围](adoption-scope-batch31.md)分别保留总根vs彩色、target-blind B vs target-retaining核心、unsigned和signed、CO折扣vsPV survivor、原μ/P/Q与同H/SQ、指定order局部例vs宏观概率。临界只用完整有限根data TV，fixedR全Gaussian直接Tonelli。RM/PN未作为本批前提，数学程序和旧checker0。
+
+## 第三十批历史接续
 
 [地图](remote-main-intake-batch30.md)固定55e2fb6a/tree d9a1062e，8239叶、own592；第29研究b8abd67d的33正文1256371B及独立回执55e2的31663B全部raw一致。a298至55e2完整端点树有457变化（432新25改），own34；其他unit只读。
 

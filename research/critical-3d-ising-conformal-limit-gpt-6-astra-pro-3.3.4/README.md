@@ -7,7 +7,25 @@
 - [output/status.md](output/status.md)：当前证据、缺口与接续目标。
 - [work/research-log.md](work/research-log.md)：按自然批次记录发现、失败与决策。
 
-## 第三十批当前入口
+## 第三十一批当前入口
+
+[完整报告](output/batch-31.md)接续第30研究c99219c653ec59e334c35ac9db049fac6d330264及独立回执7e6c69c879c6cf048e31eec68dd1c499d5bdc9c4，两者全部改变正文及回执已完整raw验证。本批7e6c/tree0f520完整8544叶、own614，611物化原件匹配三远端保留，13unit平等。
+
+[BK主稿](work/switched-branch-root-occupation-batch31.md)由scale形成，[response完整非作者审查](work/review-switched-branch-root-occupation-batch31.md)PASS。BAC的f²偏置总根核正是切换源(A,A△T)总流核，不等同彩色数据；χ_C=χ_B∏β，κ≤ε时两弱筛选精确化为核心弱χ_B。实际有限路径给偏置／FK／double-vacuum连接概率1/t^L/t^(2L)，不允许未偏置换核，但不反驳原宏观平均。
+
+Unsigned b_F=A_F/r≤1可准确转移到原c E_Q∑b_F，target-retaining核心给E_Q∑s_B²b_F≤l/c。CP/CO prescribed core、历史证书、post-answer killing与原cap下支付(w(z)e^-C)^(2/3)折扣量；不删折扣，不将C的下界当逆权上界，不另加末答案covariance guard。
+
+[PV主稿](work/pivotal-amplitude-and-survivor-payment-batch31.md)由native形成，[scale完整非作者审查](work/review-pivotal-amplitude-and-survivor-payment-batch31.md)PASS，独立平行BK11重叠已披露。predeletion真实(S,S△xy)双源流给A=r(alpha+beta)、q-p=alpha-beta。非最大共同kernel保留alive L≤min(xi,R)、Gamma=xi P0与D=L/R；原μ下∑D A/V≤c，源平方矩≤C_t l。D不能去掉，c不是O(l)。
+
+PV另给指定fixed-order的实际立方格可达prefix：r和两个回答后r都为一，A≥J^6 exp(-84J)>0而signed J=0。它共享一个mark，非RA四distinct宏观例，不排除含source/geometry的势能或原平均上界。完整整数支持、critical完整根data TV、fixedR proper laws与Tonelli保持，不假设mean lifetime或whole-law TV。
+
+[来源](input/batch31-source.json)保留四账87源行／89occurrence、42旧source/scope身份，加八报告50不同身份；原28pins不回写，当前49发表身份171路径，另一个BK角色披露绑定本批稿。21原件533888B，十二数学原件196979B，两组六前沿原件73099B，三来源准备263810B，全部逐字保留。[范围](input/adoption-scope-batch31.md)、[整组转录](work/check-batch31-report-transcription.md)与[manifest](check/batch31-manifest.json)分列。
+
+八报告由response两份361LF、native六份1288LF完整读，root读memo/声明metadata而非借用报告与底稿读域。P39已付全部固定m最大共同失配且可定性m_R增长，无速率也不付PV非最大失配；P37真实终端延续已付但正active overlap未付；AE完整bulk偶平方L2/能量、TP一般适配有限树相对预算/立方误差、DPS fixedR TIP KL有限均已在原合同内付清。SOC只限制指定direct线性证书，不上界物理δ。
+
+原无权长历史、positive-pin/active宏观正均值、同H与任意坏尺度交集和全部共形场量词仍OPEN。RM/PN后继另行审稿，不倒作本批前提。数学程序与旧checker运行0，只有完整性/发布核验；其他unit零写入。
+
+## 第三十批历史入口
 
 [完整报告](output/batch-30.md)接续第29批研究b8abd67d及独立回执55e2fb6a，所有改变正文与回执已完整raw一致。固定内容55e2/tree d9a1062e共8239叶、own592；589物化旧正文匹配、三远端保留。后来只读70993完整树，own592叶全同。所有13unit平等，只在本unit写入。
 

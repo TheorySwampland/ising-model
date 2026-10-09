@@ -2,7 +2,17 @@
 
 本目录保存与证明中具体代数风险对应的精确检查。所有脚本只使用 Python 标准库；使用仓库规定的 `uv run` 执行。
 
-## 第三十批：非负支路推前与双命中预算
+## 第三十一批：切换根核、枢轴振幅与两种权重
+
+[BK](../work/switched-branch-root-occupation-batch31.md)与[response完整非作者审查](../work/review-switched-branch-root-occupation-batch31.md)、[PV](../work/pivotal-amplitude-and-survivor-payment-batch31.md)与[scale完整非作者审查](../work/review-pivotal-amplitude-and-survivor-payment-batch31.md)各为完整PASS，原主稿零改。平行switching重叠、上游作者/审稿角色明确；[报告](../output/batch-31.md)、[采用范围](../input/adoption-scope-batch31.md)、[整组转录](../work/check-batch31-report-transcription.md)和[manifest](batch31-manifest.json)分开。
+
+核对重点：BK仅总整数流切换，不改彩色law；χ_C乘积/阈值顺序及target routing；finite-path核反例非宏观概率；target-blind B与target-retaining核心分开；unsigned b_F有界和原目标G0一次相消；CO原core/certificate/末答案与折扣保留。PV preC sourced pair不同DRC postD和原NS两流，odd-total pivotal等价，非最大alpha+beta不同TV，alive/Gamma/D及实际终端限序保持；指定policy/shared-mark反射例仅局部likelihood-only障碍。
+
+八report111617B1649LF分response两/native六，root按真实memo/metadata深度接入。P39固定早期、OCterminal、AEbulk偶平方、TPtree相对预算与fixedR TIP entropy已付部分不误列开放；其law/H/SQ/stop/rate不迁给原无权occupation。21原件533888B、50身份、89原record/28pins/当前171路径精确绑定，三remote-only旧叶按base保留。
+
+数学程序/old checker/枚举/模拟0。只核原件、可逆九nav操作、真实tree和完整原raw；转录不加新数学票。RM/PN另行审稿不作当前前提，原全部共形联合命题OPEN。
+
+## 第三十批历史：非负支路推前与双命中预算
 
 [BAC](../work/branch-root-amplitude-compression-batch30.md)经[native完整非作者审查](../work/review-branch-root-amplitude-compression-batch30.md)PASS，数学正文零修改。[报告](../output/batch-30.md)、[采用范围](../input/adoption-scope-batch30.md)、[完整转录核对](../work/check-batch30-report-transcription.md)与[manifest](batch30-manifest.json)分列。Root整合与native转录不增加数学票。
 

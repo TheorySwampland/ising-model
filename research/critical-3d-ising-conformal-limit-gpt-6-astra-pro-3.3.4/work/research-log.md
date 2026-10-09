@@ -733,3 +733,24 @@ Root固定1339全文3310 B07、336 B13、338 B06、339 B07共85143B1591LF；resp
 七数学／版本／review原件117440B与六memo/ledger64459B共13对象181899B逐字组装；source27身份、37作者审者行、93远端路径，加十报告37身份。首次三文件patch编排因JS模板内Markdown反引号造成ReferenceError，在apply_patch调用前0写入；另次分开patch成功，事实保存，不改任何原件。数学程序及旧checker运行0。后继BK/PV独立审查继续，尚不作为B30前提。
 
 六导航所有操作可逆恢复55e2旧串；586非导航旧叶和全部外部路径保护。当前双弱Y=o1、宏观有用branch频率、任意坏实尺度与固定H交会，以及原固定纯幂全mesh非Gaussian共形联合目标仍缺。发布前fresh tree/expected_sha，发表正文和独立回执全raw逐字读回另记。
+
+
+## 第三十一自然研究批次（2026-10-09 UTC）
+
+第30研究c99219c653ec59e334c35ac9db049fac6d330264实际父e7df5b313cedea40b88b5ac5bb30072cbbf20b1d，27改动=21新+6导航，8516未选叶mode/type/blob不变；27原正文1116035B完整读回。独立回执7e6c69c879c6cf048e31eec68dd1c499d5bdc9c4父c992，29130B582LF完整raw相等，8543旧叶全保留。B30完整转录最终22057B127LF，root在明确freeze后全文读，49绑定对象均验。没有覆盖同unit前次结果。
+
+B31 fresh fixed intake7e6c/tree0f520，8544叶、13unit、own614完全同B30回执后内容。611本地原件同blob、三remote-only按base保留。70993→7e6c304变化285新19改，无删；peer276、own28。只读六个新增canonical报告，不将archive路径当新canonical。所有unit平等，其他unit不写。
+
+Scale形成BK322LF，response完整219LF非作者review PASS；native形成PV211LF，scale完整191LF非作者review PASS。两作者稿无数学修订，原author freeze的pending保持历史，当前PASS由独立freeze给出。BK11/PV5–9平行postdeletion switching重叠准确披露，SFN/SD/DRC和FD、CP/CO等机制归原来源，root方向/整合不增加数学审票。
+
+BK明确BAC偏置总root law=(A,A△T)切换源law，χ_C=χ_B∏β以及κ≤ε核心弱筛选，真实有限path校准1/t^L/t^(2L)阻止未偏置换核。另b_F=A_F/r≤1与正源平方E_QΣs_B²b_F≤l/c，合成原CO的(w e^-C)^(2/3)折扣occupation，不去原history/source/target correlation。
+
+PV将完整A识别为predeletion genuine双源流pivotal概率乘r，signed q-p=alpha-beta而mismatch=alpha+beta。一般非最大common kernel的alive L、Gamma=xi P0和D=L/R都保留，原ΣD A/V≤c及source-square≤C_tl并非无权O(l)。可达cubic指定query次序、共享mark的反射例有r及两个childr恒1、A≥J^6exp(-84J)>0、J=0；严格局部likelihood-only障碍，非宏观RA反例。
+
+Response原70993完整两report24604B361LF；native当前7e6c完整六report87013B1288LF，合111617B1649LF。Root全文memo152/132LF、late ledger249/freeze120及source-prep memo84/freeze56，未借报告/linked main/primary读域。P39已付全部固定m最大共同失配并可无速率定性m_R，覆盖P38旧第二步缺口；P37真实terminal已证但active正均值未付；AE完整bulk raw-even平方L2/能量、TP适配finite-tree相对预算/立方误差、DPS fixedR TIP KL有限均在各自合同内更新。SOC只约束一类direct线性证书，非物理δ上界。
+
+十二数学原件196979B、两组六frontier73099B和三source-preparation263810B，共21冻结对象533888B原样归档。原四账87source行加2scope共89record，可结构精确重建；42原身份加8report共50，原58remote occurrence/28pins保留，当前49published171路径，BK角色披露为本批新稿非PV前提。Root再次完整读BK322/PV211与原题，后到读域不回写初次packet；BK reviewer636按字段/结构身份而非新literal全读，PV375全读并补合并截断。
+
+一次root PV metadata核对误预期author freeze24LF而在写前停止，实际20LF，修正核准后独立留记录；数学原稿零改。Scope表格在提交冻结前修正一处未转义竖线的排版，不改变数学句意。数学程序/模拟/枚举/old checker0，只有完整性metadata与publication操作。
+
+六导航九操作精确可逆恢复7e6c旧串；其他608own旧叶和全部外部叶保护。新RM/PN后继各自作者/完整审稿中，不采用其未审结论。原未折扣/幸存长历史、宏观正pin/active/geometry见证、同H与任意坏尺度连接和完整共形联合目标仍OPEN。实际fresh-parent expected_sha/force false、研究正文全raw及独立回执另记。

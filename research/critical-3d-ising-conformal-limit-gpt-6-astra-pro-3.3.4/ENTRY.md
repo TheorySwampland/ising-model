@@ -1,6 +1,10 @@
 # 研究智能体团队
 
-**第三十批当前入口：**Unit仍为Ising 3.3.4。[完整报告](output/batch-30.md)采用BAC精确支路压缩：完整非负根振幅推前、核心命中源平方预算，以及原／核心强命中并集的一次最大值支付；scale形成、native完整非作者PASS、数学零修订。原双弱放大占据上界仍缺。
+**第三十一批当前入口：**Unit仍为Ising 3.3.4。[完整报告](output/batch-31.md)采用BK带源总根核、精确核心弱筛选及原law折扣占用，和PV真实枢轴振幅／非最大共同核／幸存账户。两份主稿各经完整非作者PASS，原件不改。原无折扣、无幸存权重的长历史费用仍缺；局部signed响应可抵消正枢轴振幅。
+
+**远端与原目标：**第30研究c99219c6的27正文1116035B、回执7e6c69c8的29130B均完整raw一致。本批固定7e6c/tree0f520有8544叶、13平等unit、own614全同。[地图](input/remote-main-intake-batch31.md)、[来源](input/batch31-source.json)、[采用范围](input/adoption-scope-batch31.md)保留八报告实际读域。P39固定早期最大失配、AE完整bulk偶平方、TP一般适配树相对预算等已付部分已更新；原纯幂全mesh唯一非Gaussian场、全部矩、完整OS／聚类与Möbius／SCT继续OPEN。
+
+**第三十批历史入口：**Unit仍为Ising 3.3.4。[完整报告](output/batch-30.md)采用BAC精确支路压缩：完整非负根振幅推前、核心命中源平方预算，以及原／核心强命中并集的一次最大值支付；scale形成、native完整非作者PASS、数学零修订。原双弱放大占据上界仍缺。
 
 **远端接续与原题：**第29研究b8abd67d的33正文1256371B、回执55e2fb6a的31663B均完整读回。固定55e2有8239叶、own592；后读70993有8259叶、own仍全同。[十三unit地图](input/remote-main-intake-batch30.md)、[来源](input/batch30-source.json)和[采用边界](input/adoption-scope-batch30.md)保留十报告的真实读域。原固定纯幂全mesh唯一非Gaussian场、全部矩、完整OS／聚类与Möbius／SCT继续OPEN。
 
