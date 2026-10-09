@@ -1,0 +1,227 @@
+{
+  "schema": "ising-3.3.1-independent-proof-review-v1",
+  "unit": "Ising 3.3.1",
+  "date_utc": "2026-10-09",
+  "reviewer": "/root/p26_allocation",
+  "authors": [
+    "root",
+    "native"
+  ],
+  "overall_status": "PASS",
+  "review_state": "FINAL_FROZEN_COMPLETE_P36_FD1_THROUGH_FD25",
+  "subject": {
+    "path": "/workspace/scratch/f437ce306642/p36-common-prefix-source-disagreement.md",
+    "bytes": 21911,
+    "LF": 333,
+    "sha256": "13ded3d6fbaca035766c2a851257122d5b02a95e42c60407fe79a427639ed28a",
+    "git_blob_sha1": "67162bafa166810951aa1843934fef8871031039"
+  },
+  "subject_reading": "Fresh full LF1-333, all equations including FD14a/b and FD20a/b, unnumbered proofs, limits, attribution and source record.",
+  "author_ledger": {
+    "path": "/workspace/scratch/f437ce306642/p36-common-prefix-source-disagreement.json",
+    "bytes": 6777,
+    "LF": 114,
+    "sha256": "ed433f8c9c32b73e0df6aa54dd745ac6569849fa64153a2930de2568fc382d84",
+    "git_blob_sha1": "e5937c930e83c17665d42ca94b8edf454de4eb18"
+  },
+  "author_ledger_reading": "Fresh full LF1-114.",
+  "independence": {
+    "reviewer_nonauthor": true,
+    "new_lemma_repair_extension_or_author_text_supplied": false,
+    "root_native_checks_counted_as_independent_votes": false,
+    "pc_and_trace_work": "Separate earlier author-side attempts, neither a proof input nor an independent review vote for FD.",
+    "sd_vote": "The independent SD vote is /root/p26_review final316 review; my prior PC source reading is not called an independent SD verdict."
+  },
+  "required_mathematical_corrections": [],
+  "required_provenance_corrections": [],
+  "checks": [
+    {
+      "tags": "FD1-4",
+      "status": "PASS",
+      "detail": "Original P probability and N1/Gamma finite mass c distinguished; correct conditional fixed-U R/xi; xiP shares Gamma marks with N1; actual pre-separation common support and common second-color kernel; unchanged CR priorities and pre-answer cap."
+    },
+    {
+      "tags": "FD5-8",
+      "status": "PASS",
+      "detail": "min kernel row sum1-v; exact alive density multiplier; simultaneous pathwise L<=1_A xi and L<=1_A R; integrable initial domination supplies UI; terminal K_all dominated by N1|A and xiP|A, not P; alive prefixes not terminal survivor marginals."
+    },
+    {
+      "tags": "FD9-10",
+      "status": "PASS",
+      "detail": "Bounded drift telescoping, terminal L1 convergence and Tonelli give finite total Gamma(A)-K_all(1)<=3. Countable stopped lattice prefix construction and maximal-coupling first-mismatch interpretation valid with original fixed marks; no infinite-record surviving mass or mean lifetime premise."
+    },
+    {
+      "tags": "FD11-12",
+      "status": "PASS",
+      "detail": "Initial Holder plus original crossing rarity bounds terminal common crossing mass; positive measure N1|A-K_all supplies mismatch lower bound. No reverse Pinsker, late-source moment, or normalization by c/n_A."
+    },
+    {
+      "tags": "FD13-14b",
+      "status": "PASS",
+      "detail": "Z is predictable max feasible post-original-source correlation. SD8 and g_H(S)>=(t/(1+t))Z give safe constant C_t=(1+t)^2/t^2. L<=R and actual original target-loss telescope yield integral Z^2 dD_A<=C_t l<=C_t delta without time factor."
+    },
+    {
+      "tags": "FD15-16",
+      "status": "PASS",
+      "detail": "Finite-measure Markov inequality gives mass above threshold; initial event restriction multiplies all alive densities, so high-G loss is at most Gamma(A intersect B). No KL-to-TV or per-query unweighted sum conversion."
+    },
+    {
+      "tags": "FD17-20",
+      "status": "PASS",
+      "detail": "HC target marginal bound and magnetic amplitude a<=Cdelta give same-H high-original-G Gamma mass; exponent alpha+theta/2 lies below1. Finite union subtraction valid. Power epsilon=delta^s with0<s<1/2 retains original n_A-o(1)."
+    },
+    {
+      "tags": "FD20a-b",
+      "status": "PASS",
+      "detail": "Fixed K sqrt(delta) leaves explicit C_t/K^2 loss; growing K_R removes it subject to threshold<=1. Vanishing threshold is a separately stated condition. No entropy J factor needed for finite mass."
+    },
+    {
+      "tags": "FD21-22",
+      "status": "PASS",
+      "detail": "Positive mismatch implies nonbridge and both feasible original answers. Actual pre-cap and HC GKS implication give shifted-source bound; restoration gives original pre-source bound. H versus H-e and shifted versus original sources remain distinct; improvement only s>theta/2."
+    },
+    {
+      "tags": "FD23",
+      "status": "PASS",
+      "detail": "Original pre-answer residual test measurable; first hit stopping time, strict sigma<nu excludes terminal flags, time0 allowed; no answer/future flag exposed."
+    },
+    {
+      "tags": "FD24-25",
+      "status": "PASS",
+      "detail": "Every selected first mismatch passes surviving first-hit prefix. Conditional drift telescoping or countable first-hit-prefix sum bounds future loss by L_sigma. Initial domination and Holder yield actual original-P hitting lower bound with exponent p/(p-1), without independence or expected hitting time."
+    },
+    {
+      "tags": "Sections7-8",
+      "status": "PASS",
+      "detail": "Direct critical proper-law construction, fixed-source/deletion passage, full Gaussian limit order and same H family preserved; no threshold weak-convergence shortcut. Raw R-weighted TV, active energy capture and O1-O5 remain unproved. Attribution/reading ledger accurately bounded."
+    }
+  ],
+  "source_inputs": [
+    {
+      "label": "IH",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-predictable-prefix-information.md",
+        "bytes": 26198,
+        "LF": 420,
+        "sha256": "dfc1b428c981d08ccbaad729e89b4584d65df1e51383f74f860dca982fe11a19",
+        "git_blob_sha1": "20a46f1520944cf769ff1b7f05be05c2660df841"
+      },
+      "reader": "/root/p26_allocation",
+      "actual_reading_scope": "Reuse prior complete personal 420-LF read during preceding same-law trace attempt; fresh P36 selected LF66-120 proper source construction and density/UI interface. No new whole-file independent IH verdict."
+    },
+    {
+      "label": "KS",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md",
+        "bytes": 17637,
+        "LF": 146,
+        "sha256": "02442e4616a29df4418a4bb0e3f8c465c247ae44a659abf51932d4240da0e6eb",
+        "git_blob_sha1": "4a6364627a0be2342d4c55373f211c8c0470926e"
+      },
+      "reader": "/root/p26_allocation",
+      "actual_reading_scope": "Reuse prior complete personal 146-LF read during preceding trace attempt; fresh P36 identity check only. No fresh ADS primary audit."
+    },
+    {
+      "label": "CR",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-likelihood-crossing-information.md",
+        "bytes": 24158,
+        "LF": 323,
+        "sha256": "44600a8e3c4ad24a9244f6006e6d233cbbbfd5aad317dfb9e3053f2b4d1486d8",
+        "git_blob_sha1": "1d0474096ce27079b33dad2f3cb36385c39ef168"
+      },
+      "reader": "/root/p26_allocation",
+      "actual_reading_scope": "Reuse preceding PC-task complete personal 323-LF read at identical bytes; fresh P36 identity check. This is actual input reading, not a new independent CR verdict."
+    },
+    {
+      "label": "HC",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-high-covariance-target-information.md",
+        "bytes": 24736,
+        "LF": 318,
+        "sha256": "2b9418ad9a321ed1e0336aa6ecf1652de9898a8faba852a011a17874ec537e8b",
+        "git_blob_sha1": "51892ecb052aeeb4425f578de005673434b52054"
+      },
+      "reader": "/root/p26_allocation",
+      "actual_reading_scope": "Fresh P36 full 318-LF reading, including all proofs, H scope, generic magnetic/full Gaussian passage, initial mass bounds and actual source implications. No new wholesale audit of IM/GI or primary ancestry."
+    },
+    {
+      "label": "SD",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/p35-source-determinant-retention.md",
+        "bytes": 19760,
+        "LF": 316,
+        "sha256": "9a73c6def4c45762af5547ca90b7f61d107bad0f8a096b8f73f509970270c6ff",
+        "git_blob_sha1": "4248598c0ce3b894f7a76a7e7ed284d4680b6de5"
+      },
+      "reader": "/root/p26_allocation",
+      "actual_reading_scope": "Reuse preceding PC-task complete personal final 316-LF read; fresh P36 selected LF1-130 and reconstruction of determinant/TV interface. PC derivative reading is not an independent SD review vote."
+    },
+    {
+      "label": "SD-author-ledger",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/p35-source-determinant-retention.json",
+        "bytes": 4608,
+        "LF": 84,
+        "sha256": "794be753abe5141457a8205ffff4654772d972329d74a9b7c5107c322f3181e4",
+        "git_blob_sha1": "cd604b5d93850e29acd3e62cea35ede8c94ec6d4"
+      },
+      "reader": "/root/p26_allocation",
+      "actual_reading_scope": "Reuse preceding PC-task complete personal 84-LF reading at identical bytes; fresh identity check."
+    },
+    {
+      "label": "SD-independent-review",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/p35-review-source-determinant-retention.md",
+        "bytes": 22540,
+        "LF": 97,
+        "sha256": "3e98d11564b43c7eeace07c570bb16bcfc0ef9ba3db2e07838e95517766b6358",
+        "git_blob_sha1": "b0bcc688d79a9264ee5cdac458b2a366a109018a"
+      },
+      "reader": "/root/p26_allocation",
+      "actual_reading_scope": "Fresh full 97-LF reading. Independent reviewer is /root/p26_review; final PASS binds SD final316/84, excludes P36. Its source reading is not counted as mine."
+    },
+    {
+      "label": "SD-independent-review-ledger",
+      "identity": {
+        "path": "/workspace/scratch/f437ce306642/p35-review-source-determinant-retention.json",
+        "bytes": 12988,
+        "LF": 229,
+        "sha256": "10131e78079c22d1318aeee8fd042c040051d59ded5f93cab171ebe0dbbffa42",
+        "git_blob_sha1": "2e1423e11addc3aaaab3ab78fc9c26111ea0a648"
+      },
+      "reader": "/root/p26_allocation",
+      "actual_reading_scope": "Fresh full 229-LF reading. Exact final SD review identity and scope checked; not a prospective P36 verdict."
+    }
+  ],
+  "additional_ancestry_scope": "The generic magnetic proof and source JSON were fully personally read in prior P33 source intake; no historical independent PASS is invented. Its use is reconstructed in HC9-13. IM/GI/IP and external-primary ancestry is inherited at the declared own-proof scope, not freshly audited wholesale here.",
+  "primary_reading": "No new primary paper opened for this review.",
+  "remote_scope": "Local exact input identities checked. No fresh remote/main inventory or external publication-status claim.",
+  "accepted_scope": "Finite common-prefix first-disagreement mass with source-correlation second moment O(delta), low-source finite-mass localization and original-P predictable hitting under the stated H/IP-H assumptions.",
+  "not_proved": [
+    "No upper bound on raw E_P sum R_k TV_k or remaining original cumulative KL.",
+    "No active remaining-graph/native-component energy capture or source-support geometry.",
+    "No assertion of late hitting; sigma may be0.",
+    "No new Gaussian amplitude floor, non-Gaussian scaling/conformal result, O1-O5 closure or plane fine-count entropy result."
+  ],
+  "operations": {
+    "scratch_outputs_only": [
+      "p36-review-common-prefix-source-disagreement.md",
+      "p36-review-common-prefix-source-disagreement.json"
+    ],
+    "author_manuscripts_canonical_peer_remote_modified": false,
+    "mathematical_program_enumeration_simulation_proof_checker": false,
+    "validation": "Manual analytic reconstruction; exact file identity checks only."
+  },
+  "review_markdown": {
+    "path": "/workspace/scratch/f437ce306642/p36-review-common-prefix-source-disagreement.md",
+    "bytes": 18671,
+    "LF": 94,
+    "sha256": "b476ea55170a071202eb0c437867219c7b4f14478e6e02d58d254aaedcb5b812",
+    "git_blob_sha1": "6290ab24b54e917f7ae2d058bf834e44e1b3e857"
+  },
+  "root_reported_publication_not_reviewer_readback": {
+    "root_report": "P35 content09afbf398b3634aa15335feadfd08aae871c1be5; canonical work/ns-source-determinant-retention.md preserves blob4248598c0ce3b894f7a76a7e7ed284d4680b6de5; P35 review md/json preserve the exact identities read here.",
+    "reviewer_scope": "Parent supplied this remote publication observation after the local review was completed. Reviewer did not perform or claim those immutable remote readbacks; FD author freeze unchanged."
+  }
+}
