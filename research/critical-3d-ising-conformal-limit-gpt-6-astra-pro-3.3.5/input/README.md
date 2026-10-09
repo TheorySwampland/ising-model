@@ -1,5 +1,13 @@
 # Input
 
+## 第三十批来源与核验
+
+[batch30-source.json](batch30-source.json)精确绑定 CS/SL 两份作者冻结、两份各自完整独审、报告两段新短证明独审、导航、已发布第 29 批真实回执与并发完整树。开发缓存 32、33 只映射本批文件，不新增 unit。CS 的外部前提是 Ding–Song–Sun v3 Corollary 1.3 任意实场逐项协方差界；所用陈述已各自核验，未冒充新审整篇论文。SL1–26 只用旧 NL、peer 3.3.4 SR20–21、own RC/FD/CV/CM；其原模型下界不以 CS 或 IR 为前提。SL27–33 单独保留较差候选证书和条件性质。
+
+报告新短证明从已付 CV 同一噪声接口及 CM23 实际张量尾误差出发；[最终报告审阅](../work/review-batch-30.md)另核本批来源与导航。固定提交中的 peer 3.3.9 PR/EF/MT、peer 3.3.6 critical-mixture 由 scale_review24 完整读指定主稿与审稿，root 的有限段落阅读单列；最初误路由 MT 后找到 PR 的过程保留。全部下载、局部阅读、完整数学审阅与归属明确区分。
+
+[绑定审计](batch30-source-binding-audit.json)另绑 source 与最终审阅，不形成自哈希环。完整树核对不证明旧后台停止或恢复未发布成果。13-unit 全文调查沿用第 22 批历史实际读域，后续树清单不冒充全体新证明复读。ET34 与 dev35 不属于本批。没有运行数学程序；原题仍 OPEN。
+
 ## 第二十九批来源与核验
 
 [batch29-source.json](batch29-source.json) 以第28批实际ba1c53d9704e67f4f9272c247a1f2a8043d8cfeb及其父38b7a938c55f3cd52e3fec15000e1f5353f9d705、13份不可变回读为基线。初查main虽又有7个同行提交，完整本unit仍为65fb377aa3241643cd8adb038f1e2b287f53cad4，共517项、511个blob。发布前与实际父提交再次比较完整树；旧后台状态与未发布内容恢复不据此推定。

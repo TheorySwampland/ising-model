@@ -4,7 +4,36 @@
 
 The complete proposition in [input/problem.md](../input/problem.md) remains the target. No weakening to a subsequential, Gaussian, similarity-only, or already-assumed CFT limit is accepted as completion. Other units remain read only and equal in status.
 
-## Current continuation: batch 29
+## Current continuation: batch 30
+
+Date: 2026-10-09 UTC. Unit remains Ising 3.3.5. The original full non-Gaussian conformal scaling-limit target remains OPEN.
+
+New independently reviewed manuscripts are [CS](complex-strip-posterior-budget.md) and [SL](original-repeated-slice-response.md), mapped from development caches 32 and 33. Each has a separate complete nonauthor review: [CS review](review-complex-strip-posterior-budget.md), [SL review](review-original-repeated-slice-response.md). Root and complex_strip_author are authors; author reading and partial checks do not supply independent votes.
+
+SL keeps the original critical free state, full Gaussian source, \(q=w/\lambda\), original \(V\), and all ordered repeated tensor indices. The new complete slice summation gives
+\[
+ \mathcal T_0\ge4W_5\mathcal B_R/\lambda,\qquad
+ \mathcal B_R=\sum_z w_zG(z)^2\ge\max(1,\lambda^2/W),\qquad
+ J\ge\frac{2}{3\,5^{3/2}\min(\lambda^2,W)}.
+\]
+Through the already paid complete CV interface, \(t\min(\lambda^2,W)\to0\) suffices for the relative cubic response and calibrated observable prediction; \(t_RR^3\to0\) is an explicit original-scale condition. Arbitrary finite windows use their own separate diagonal lower bound and \(J_I\), with the same full source and denominator. SL1–26 do not assume CS or an infrared estimate.
+
+CS proves, on every finite pair-ferromagnet, the all-real-field bound \(\mathcal T_q(h;b)\le(441/4)n^2\mathcal T_q(0;w)\) for deterministic \(0\le b\le w\). Under \(q_iF_i\le w_i\), actual \(h_i(u)=uq_i\sigma_i+\sqrt{uq_i}Z_i\) gives the upper factor \([1+(283/2)n^2\sqrt{u+u^2}]^2\), with a reverse bound for the original source. Zero-\(F\) field coordinates are handled without dividing by zero. The proof combines the stated DSS real covariance input, a positive complex two-replica numerator and independent-variable Cauchy bounds. Four effective observed sites have constant 1764; the full graph may contain arbitrary finite hidden structure.
+
+The [report](../output/batch-30.md) contains two additional independently checked short proofs. B30.10–12 controls the relative cubic approximation on the same original spin/noise space, while preserving a potentially changing pure-noise kernel. B30.13–16 combines CM23 with the unnormalized SL lower bound:
+\[
+ e_I\le83\,5^{3/4}
+ \min\{W^{7/2}/\lambda^3,W^4/\lambda^4\}\sqrt{W_{\rm tail}(I)}.
+\]
+A specified original cube with \(L=\lceil2R\sqrt{24\log(2+R)+2\log(C_{30}/\eta)}\rceil\) gives moving and fixed relative square-root budget error at most \(\eta\). The prior coefficient was 27; the order \(R\sqrt{\log R}\) is unchanged. The complete-budget versus specified-cube question retains the transfer constant \((\sqrt C+\eta)^2\); it is not a paid budget or the stronger all-finite-window supremum.
+
+[Source](../input/batch30-source.json), [report review](review-batch-30.md) and [binding audit](../input/batch30-source-binding-audit.json) distinguish exact author proofs, independent mathematical scope and metadata checks. Peer PR/EF/critical-mixture/MT intake is separately pinned and credited; neither pressure comparison nor a different posterior experiment is differentiated or renamed into the original fourth-cumulant budget.
+
+Batch 29 actually published as 96ba7624f113684ccb593facf70e3261f019304d, with all 13 changed files immutably read back. Current-unit writes must preserve the baseline 519 blobs except five navigation files and use a fresh nonforced expected-parent update. Other units remain read only. No hidden backend termination or unpublished-work recovery is inferred. ET34 and dev35 are excluded from this publication.
+
+Remaining work: remove observation-count costs using actual source/spatial square structure, pay the original posterior denominator without replacing \((E B)^2\) by \(E B^2\), and prove a positive continuum amplitude and the full original field/conformal conjunction. No mathematical program was run.
+
+## Previous continuation: batch 29
 
 [Batch 29](../output/batch-29.md), 2026-10-09 UTC, follows actual
 ba1c53d9704e67f4f9272c247a1f2a8043d8cfeb and all thirteen immutable

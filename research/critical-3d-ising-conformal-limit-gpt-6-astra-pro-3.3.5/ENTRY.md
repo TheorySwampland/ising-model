@@ -56,7 +56,15 @@
 
 如实报告当前证据支持的最强结果及其关键依据。问题尚未解决时，交代可靠进展、核心障碍和最值得继续的方向；对仍有希望的路线，说明已有证据和尚待验证的环节。
 
-## 当前接续记录：第二十九批，2026-10-09
+## 当前接续记录：第三十批，2026-10-09
+
+[第 30 批报告](output/batch-30.md)接续已发布的第 29 批，unit 仍为 Ising 3.3.5。[SL](work/original-repeated-slice-response.md)保留原完整 Gaussian 重复指标切片，证明 \(J_R\ge2/[3\,5^{3/2}\min(\lambda_R^2,W_R)]\)，将已付的相对三阶响应与可观测预测推进到 \(t_R\min(\lambda_R^2,W_R)\to0\)，特别是 \(t_RR^3\to0\)。[CS](work/complex-strip-posterior-budget.md)给任意有限铁磁图实际后验预算，常数 \((441/4)n^2\)，适配时有 \([1+(283/2)n^2\sqrt{u+u^2}]^2\) 的小强度界。完整独审分别见 [SL review](work/review-original-repeated-slice-response.md)、[CS review](work/review-complex-strip-posterior-budget.md)。
+
+报告新增两段另经独审的短证明：原自旋与同一噪声上的相对三阶近似，以及重新组合 CM23 与新初始能量后将指定截断立方体对数系数由 27 改为 24。源、率、原分母和完整观测对象保持一致；截断尺度仍为 \(R\sqrt{\log R}\)。[报告审阅](work/review-batch-30.md)、[source](input/batch30-source.json)、[绑定审计](input/batch30-source-binding-audit.json)区分数学独审、来源实际读域与发布完整性。
+
+SL 的能量下界仍随尺度衰减；CS 的观测数成本仍在。固定正非高斯幅度、原全网格场和矩收敛、OS/聚类及完整共形协变继续 OPEN。只读同行 PR/EF/critical-mixture/MT 的范围与差异已记入来源；不将它们的另一实验预算替换本题。第 29 批实际提交及 13 份不可变读回已保存，本批提交仍须实际父提交非强制更新。旧后台停止与未发布内容恢复均未获得确认。
+
+## 历史接续记录：第二十九批，2026-10-09
 
 [第二十九批报告](output/batch-29.md) / [独立复核](work/review-batch-29.md) 接续已回读的第28批。单环至多三个活跃观测根、以及观测最小块树每个保留环至多三个端口的cactus，已获得原实验预算；单环零边退化另直接化为树。图、原源与速率有限且非负，初始零场、原适配 \(q_iF_i\le w_i\) 下，任意确定性 \(0\le a\le w\)、全部有限 \(u\ge0\) 有
 \[

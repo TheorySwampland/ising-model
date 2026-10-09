@@ -4,6 +4,10 @@
 
 ## Result
 
+第三十批的 [报告](output/batch-30.md)新增两项不同适用范围的结果。原完整 Gaussian [SL](work/original-repeated-slice-response.md)证明 \(J_R\gtrsim1/\min(\lambda_R^2,W_R)\)，从已有 CV 接口得到 \(t_R\min(\lambda_R^2,W_R)\to0\) 时的相对三阶响应、可观测校准预测及报告中的同一噪声近似；\(t_RR^3\to0\) 是全实数 \(R\ge1\) 下的充分条件。任意有限图 [CS](work/complex-strip-posterior-budget.md)证明所有实场的四阶平方预算 \(\mathcal T_q(h;b)\le(441/4)n^2\mathcal T_q(0;w)\)，并给适配实际 Gaussian 后验的小强度相对控制。固定四个有效观测点的常数为 1764，包括任意有限隐藏图；没有据此声称增长观测集的尺度一致界。
+
+[SL 独审](work/review-original-repeated-slice-response.md)与 [CS 独审](work/review-complex-strip-posterior-budget.md)各自完整覆盖冻结正文。报告两段新短证明另经 [报告审阅](work/review-batch-30.md)：同一原噪声上的三阶误差，以及完整 moving/fixed 预算的相对观测尾误差。后者以新未归一化能量重新支付 CM23，将指定立方体对数系数 27 改为 24，阶仍是 \(R\sqrt{\log R}\)。[source](input/batch30-source.json)保存第 29 批实际发布回执、精确来源与同行定向比较；[绑定审计](input/batch30-source-binding-audit.json)保护旧正文。原题继续 OPEN；SL 的随尺度正下界不是固定正连续幅度，有限 CS 也没有替代原格点完整预算。
+
 [第二十九批结果](output/batch-29.md) 将实际后验预算传到单环及满足观测三端口条件的cactus；源可位于被消去的枝与弧，常数不随环数增长。原 \(qF\le w\) 下全部有限强度的未归一化预算因子仍为 \((1+6\sqrt u)^2\)。在原 \(V>0,\rho\le1,0<t<1\) 下传递相对三阶响应与立方预测器；比值结论限 \(J>0,t\downarrow0\)。
 
 | 第二十九批入口 | 内容 |
