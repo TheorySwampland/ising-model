@@ -1,0 +1,344 @@
+{
+  "schema": "ising-3.3.6/batch16-magnetic-source-record/v1",
+  "author": "/root/b16_magnetic",
+  "date_utc": "2026-10-09",
+  "fixed_intake_ref": "3574fcc6fcd9a6843a62c0be5bbbef6c3176560b",
+  "previous_batch_publication": "8779b9718b2354a48e36b3b999dc111178b40fb4",
+  "local_sources": [
+    {
+      "repository_path": "AGENTS.md",
+      "bytes": 997,
+      "lf_count": 30,
+      "sha256": "afe333ebbc3f829b825e8687cf14fe4281a03f577c9cb0444e46990ce3ec6a92",
+      "git_blob": "a25aef365903faa0f4faed1f8b6255385620b25d",
+      "read_scope": "Complete root guide; AGENTS2 was not opened.",
+      "use": "Instructions only."
+    },
+    {
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/ENTRY.md",
+      "bytes": 6119,
+      "lf_count": 67,
+      "sha256": "c455d4fa5a967af4a35c30647055fffba6d5b01034b787bbab0b251ed811380c",
+      "git_blob": "65f2d2b305d4a224114d4f7c773b742b21bfe6e0",
+      "read_scope": "Complete body.",
+      "use": "Original assigned unit entry and immutable scope."
+    },
+    {
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/input/problem.md",
+      "bytes": 2354,
+      "lf_count": 18,
+      "sha256": "331b5e45222299eabc7162dc4603c882bae5ebcbda9097b5e1d1ba71caa91634",
+      "git_blob": "30a1064c0386821a8a3653fa52eb0e8791b92a76",
+      "read_scope": "Complete body.",
+      "use": "Original complete joint scaling-limit problem, unchanged."
+    },
+    {
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/input/README.md",
+      "bytes": 3044,
+      "lf_count": 26,
+      "sha256": "cc1cafcaf7b260e51163289a948358914a7a27df7de0bf6ca011fcf94c50757f",
+      "git_blob": "06378325bd203d79ddb4f1a9e604e2b93bb2a2a1",
+      "read_scope": "Complete body.",
+      "use": "Frozen Defect Ultra starting point and read-only predecessor convention."
+    },
+    {
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch15-spatial-magnetic-response.md",
+      "bytes": 24531,
+      "lf_count": 398,
+      "sha256": "0325b79f5b61f358f6d1fdab30d575b72dff853bc34b4a6fc194c36474a3cb16",
+      "git_blob": "656b67288e43c8fc86d6941276f735e669c8e25b",
+      "read_scope": "Complete main in ranges [0,16000), [16000,end), covering every MR1-MR25 statement and proof.",
+      "use": "Actual source and normalization; MC3; six-face one-vacuum-current S_n law, ordinary free conditional spin experiment, S_n subset Lambda_(n-1), relative variance retention; physical source response comparator; critical continuity; positive-source finite response framework."
+    },
+    {
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch15-spatial-magnetic-response-review.md",
+      "bytes": 30409,
+      "lf_count": 261,
+      "sha256": "61d0be5da3c4b4529416a9a63565e7f6e497c54c13f2c83ce97f7d1c80bb1093",
+      "git_blob": "5cde7cfea6c519605999623dbed33be7e1d0fcf0",
+      "read_scope": "Complete designated review in ranges [0,15500), [15500,end).",
+      "use": "Immediate complete acceptance and source/normalization boundaries for MR interfaces."
+    },
+    {
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch15-relative-deficit-capture.md",
+      "bytes": 24714,
+      "lf_count": 398,
+      "sha256": "fdb09bd0a7a06ede11d68f9fa9bda056f25f0064c1fc0b350b9ad4c7521c87b1",
+      "git_blob": "6ab7dd5a4b84df8275e6c5e7d1bee2a661c3b7f6",
+      "read_scope": "Complete main in ranges [0,15500), [15500,end), covering every LC1-LC24 statement and proof.",
+      "use": "LC7 all-amplitude finite-source Jensen response and LC11 trial-field modulus only; no new posterior or SOA premise."
+    },
+    {
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch15-relative-deficit-capture-review.md",
+      "bytes": 35023,
+      "lf_count": 362,
+      "sha256": "ebee36acef21a57267b8caed2335db18fe65e7dfd3b9f5dfe56e53fdee29df89",
+      "git_blob": "7e994e300933639d36f3e24ab14146bbbbc5c3b8",
+      "read_scope": "Complete designated review in ranges [0,17000), [17000,end).",
+      "use": "Immediate complete acceptance and product/response normalization boundary."
+    }
+  ],
+  "local_scope_limit": "The complete MR/LC immediate manuscripts and reviews were read. Every underlying Defect/SD/FI/SF/SOA/WS ancestor was not freshly reread; no posterior result or SOA premise is newly imported. Original inputs and all predecessor units remain read-only.",
+  "peer_sources": [
+    {
+      "repository": "ACACIA0047/ising-model",
+      "ref": "3574fcc6fcd9a6843a62c0be5bbbef6c3176560b",
+      "read_scope": "Routing only: opening 1800 characters and headings of the magnetic-amplitude manuscript; no theorem adopted.",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/magnetic-amplitude.md",
+      "encoding": "utf-8",
+      "sha": "c65abcbe3b924c56fd3aaf15108b8d6e78120d76",
+      "display_url": "https://github.com/ACACIA0047/ising-model/blob/3574fcc6fcd9a6843a62c0be5bbbef6c3176560b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/magnetic-amplitude.md",
+      "display_title": "magnetic-amplitude.md",
+      "bytes": 20634,
+      "sha256": "8aabf077b58a7b48e2003dfb01b94d0c00a9f7779fb6f3b918afc8b192c46d25",
+      "git_blob": "c65abcbe3b924c56fd3aaf15108b8d6e78120d76"
+    },
+    {
+      "repository": "ACACIA0047/ising-model",
+      "ref": "3574fcc6fcd9a6843a62c0be5bbbef6c3176560b",
+      "read_scope": "Complete magnetic-scale manuscript; every display, proof, hypothetical-power paragraph and scope statement read.",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/magnetic-scale.md",
+      "encoding": "utf-8",
+      "sha": "2840ecb199fa9f0b4e8c5d84b4e55bf4c5f85095",
+      "display_url": "https://github.com/ACACIA0047/ising-model/blob/3574fcc6fcd9a6843a62c0be5bbbef6c3176560b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/magnetic-scale.md",
+      "display_title": "magnetic-scale.md",
+      "bytes": 9647,
+      "sha256": "9bae62b5c869115732bcb8f5a3746b87d127b05913b95d12783b03a1cf0fa818",
+      "git_blob": "2840ecb199fa9f0b4e8c5d84b4e55bf4c5f85095"
+    },
+    {
+      "repository": "ACACIA0047/ising-model",
+      "ref": "3574fcc6fcd9a6843a62c0be5bbbef6c3176560b",
+      "read_scope": "Routing only: opening 1800 characters and headings of conditional magnetic-mass manuscript; no theorem adopted.",
+      "path": "research/critical-3d-ising-conformal-limit/work/magnetic-mass-bound.md",
+      "encoding": "utf-8",
+      "sha": "90f9073d0b1fc2120bb4194af3d61e743d6074bb",
+      "display_url": "https://github.com/ACACIA0047/ising-model/blob/3574fcc6fcd9a6843a62c0be5bbbef6c3176560b/research/critical-3d-ising-conformal-limit/work/magnetic-mass-bound.md",
+      "display_title": "magnetic-mass-bound.md",
+      "bytes": 20598,
+      "sha256": "88b4616b1ccb54fedddfa9664f7bcf101a04e29f3a8f46e3af6a2d5d17b4945c",
+      "git_blob": "90f9073d0b1fc2120bb4194af3d61e743d6074bb"
+    },
+    {
+      "repository": "ACACIA0047/ising-model",
+      "ref": "3574fcc6fcd9a6843a62c0be5bbbef6c3176560b",
+      "read_scope": "Routing only: opening 1800 characters and headings of magnetic-saturation manuscript; no theorem adopted.",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/magnetic-saturation-mesoscopic-defect.md",
+      "encoding": "utf-8",
+      "sha": "b84f5e26273e79c259537f97cc5d2a623e756882",
+      "display_url": "https://github.com/ACACIA0047/ising-model/blob/3574fcc6fcd9a6843a62c0be5bbbef6c3176560b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/magnetic-saturation-mesoscopic-defect.md",
+      "display_title": "magnetic-saturation-mesoscopic-defect.md",
+      "bytes": 15838,
+      "sha256": "7f07ee3fa2f673d55131cef6403727d5c8abd08896ee7dec202ce9addb729059",
+      "git_blob": "b84f5e26273e79c259537f97cc5d2a623e756882"
+    },
+    {
+      "repository": "ACACIA0047/ising-model",
+      "ref": "3574fcc6fcd9a6843a62c0be5bbbef6c3176560b",
+      "read_scope": "Complete real-response canonical manuscript; every display, proof, finite-source law, optimizer, source-separation and scope statement read.",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/real-response.md",
+      "encoding": "utf-8",
+      "sha": "11da5317724ca6acf22f66e39651bbfabae14733",
+      "display_url": "https://github.com/ACACIA0047/ising-model/blob/3574fcc6fcd9a6843a62c0be5bbbef6c3176560b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/real-response.md",
+      "display_title": "real-response.md",
+      "bytes": 18411,
+      "sha256": "a253a6fcedd029ec83259942d397feaa53fd5584b2ce21432f3b19465586b0b8",
+      "git_blob": "11da5317724ca6acf22f66e39651bbfabae14733"
+    },
+    {
+      "repository": "ACACIA0047/ising-model",
+      "ref": "3574fcc6fcd9a6843a62c0be5bbbef6c3176560b",
+      "read_scope": "Complete real-response review. The review names an earlier main hash; its baseline constant differs from the current main. Current formula is independently recalculated and the later scale review explicitly verifies the 1/8 update.",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/review-real-response.md",
+      "encoding": "utf-8",
+      "sha": "cb2728487986a070a4d599d2ce4efb1b26c2cc58",
+      "display_url": "https://github.com/ACACIA0047/ising-model/blob/3574fcc6fcd9a6843a62c0be5bbbef6c3176560b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/review-real-response.md",
+      "display_title": "review-real-response.md",
+      "bytes": 14647,
+      "sha256": "929194204f6734c3b1e1a38a335d5d4197abdb2b3752599665f364ea5f01f91d",
+      "git_blob": "cb2728487986a070a4d599d2ce4efb1b26c2cc58"
+    },
+    {
+      "repository": "ACACIA0047/ising-model",
+      "ref": "3574fcc6fcd9a6843a62c0be5bbbef6c3176560b",
+      "read_scope": "Complete magnetic-scale review; final source-domain correction and updated 1/8 constant checked.",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/msg/review-magnetic-scale.md",
+      "encoding": "utf-8",
+      "sha": "848220ffa9023af795269bf3307e85659efa1803",
+      "display_url": "https://github.com/ACACIA0047/ising-model/blob/3574fcc6fcd9a6843a62c0be5bbbef6c3176560b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/msg/review-magnetic-scale.md",
+      "display_title": "review-magnetic-scale.md",
+      "bytes": 8321,
+      "sha256": "f662ce2433b49ed6e37147e8d4bf3934d47279a88cd619903912aff143e07084",
+      "git_blob": "848220ffa9023af795269bf3307e85659efa1803"
+    },
+    {
+      "repository": "ACACIA0047/ising-model",
+      "ref": "3574fcc6fcd9a6843a62c0be5bbbef6c3176560b",
+      "read_scope": "Complete susceptibility-bound manuscript, all sections including near-critical extension, limsup restriction and comparison family. Adoption is only the actual critical all-scale 4/3 lower bound and fixed-ratio comparison.",
+      "path": "research/critical-3d-ising-conformal-limit/work/susceptibility-bound.md",
+      "encoding": "utf-8",
+      "sha": "4e52753101323f8d104c95965d2e9829aebdff97",
+      "display_url": "https://github.com/ACACIA0047/ising-model/blob/3574fcc6fcd9a6843a62c0be5bbbef6c3176560b/research/critical-3d-ising-conformal-limit/work/susceptibility-bound.md",
+      "display_title": "susceptibility-bound.md",
+      "bytes": 9815,
+      "sha256": "8d2b8321f90f1905d38bf985f73ece95c7eceff0cd23596d1ff2683139648ecf",
+      "git_blob": "4e52753101323f8d104c95965d2e9829aebdff97"
+    },
+    {
+      "repository": "ACACIA0047/ising-model",
+      "ref": "3574fcc6fcd9a6843a62c0be5bbbef6c3176560b",
+      "read_scope": "Complete independent susceptibility adoption review. The source-bound blob matches the fetched canonical bound; the strict-refinement proof is recorded here as context, not used in the new counting.",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-susceptibility-growth-adoption.md",
+      "encoding": "utf-8",
+      "sha": "22771a99697143861cf82558d14db4f56ecc305f",
+      "display_url": "https://github.com/ACACIA0047/ising-model/blob/3574fcc6fcd9a6843a62c0be5bbbef6c3176560b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-susceptibility-growth-adoption.md",
+      "display_title": "review-susceptibility-growth-adoption.md",
+      "bytes": 8468,
+      "sha256": "1bbadb9814e272441096295fc158815b0e71328d513f84c28a67d9243356c67a",
+      "git_blob": "22771a99697143861cf82558d14db4f56ecc305f"
+    }
+  ],
+  "peer_review_version_relations": [
+    {
+      "source": "3.3.9/work/magnetic-scale.md",
+      "actual_main_sha256": "9bae62b5c869115732bcb8f5a3746b87d127b05913b95d12783b03a1cf0fa818",
+      "review_binding": "Matches final main identity in the completely read msg/review-magnetic-scale.md."
+    },
+    {
+      "source": "3.3.9/work/real-response.md",
+      "actual_main_sha256": "a253a6fcedd029ec83259942d397feaa53fd5584b2ce21432f3b19465586b0b8",
+      "earlier_main_named_in_review_sha256": "2c48eff4a4ea910d3fb3104cc5dbd14a1ba68eb82e0bf46c006138733f388174",
+      "review_binding": "Mismatch disclosed. No whole-file equivalence or one-paragraph-only change claimed. Actual canonical proof read and adopted formulas rederived. The later complete magnetic-scale review explicitly verifies the updated D/C^2 coefficient 1/8, which is delta coefficient 1/16."
+    },
+    {
+      "source": "original/work/susceptibility-bound.md",
+      "actual_git_blob": "4e52753101323f8d104c95965d2e9829aebdff97",
+      "review_binding": "Matches source-bound blob in complete 3.3.2 susceptibility adoption review. Strict refinement appears in the completely read review and is gap context only."
+    }
+  ],
+  "primary_read_scopes": [
+    {
+      "key": "initial_search",
+      "read_scope": "Search routing only; no quantitative result adopted."
+    },
+    {
+      "key": "primary_search",
+      "read_scope": "Search routing only; no quantitative result adopted."
+    },
+    {
+      "key": "bubble_search",
+      "read_scope": "Search routing only; no strict h^(1/3) improvement established."
+    },
+    {
+      "key": "formal_open",
+      "read_scope": "Opening inventory; initially displayed only first 5000 characters. Formal passages recovered by the following targeted reads."
+    },
+    {
+      "key": "locate",
+      "read_scope": "DCT Proposition 2.3 and surrounding susceptibility statement; ADC Theorem 5.6 actual d>2 and beta<=beta_c scope; ADCS Theorem 1.2 and Corollaries 1.4-1.5 plus nearest-neighbor application; GHS author PDF fallback succeeded."
+    },
+    {
+      "key": "proofs1",
+      "read_scope": "DCT modified Simon proof excerpt through line 734; GHS PDF lines 0-97 and ADC theorem and displayed proof lines 800-871. ADC intermediate 5.35 transcription/display is not used, matching existing adoption caution."
+    },
+    {
+      "key": "proofs2",
+      "read_scope": "DCT complete Section 2.6 lines 752-790, including response lower-bound derivation and thermal GHS differential inequality. Only small positive h bound imported; no global h^(1/3) inequality asserted. GHS PDF remaining lines 29-201 read; OCR has damaged formula glyphs, so only classical theorem's pair/nonnegative-field scope is newly checked, not claimed full original proof audit."
+    },
+    {
+      "key": "dcp",
+      "read_scope": "DCP Theorem 1.3 with complete proof 1.14-1.19, Theorem 1.5, bubble theorem and short proof, lines 110-248; remaining displayed current-definition lines for context. No d>=4 critical exponent imported."
+    }
+  ],
+  "primary_boundary": "The primary archive preserves actual web text-reader receipts, versions and scopes, not whole original PDF/HTML byte bodies. Lebowitz OCR formulas are damaged; the complete displayed six-page text supplies a newly checked theorem scope, not an independent complete formula proof audit. DCT is adopted only for small h>0. ADC (5.24) is the adopted theorem; its known intermediate (5.35) display issue is not used. ADCS full 33-page proof was not newly audited.",
+  "formation_independence": "No B16 posterior or cycle formation proof was read and no concrete steps were solicited. Root supplied task scope and planned reviewer, and received author conclusions; root supplied no crossover or radius proof. Complete nonparticipant review is still pending.",
+  "original_problem_boundary": "Original full Gaussian source, original C_R, actual S_n and one-current law, every sufficiently large real source scale, and original joint critical non-Gaussian conformal-limit problem are retained. No exponent, complete field limit, OS/clustering/smoothness/Mobius theorem is claimed.",
+  "new_main_identity": {
+    "bytes": 31130,
+    "lf_count": 466,
+    "sha256": "dd80873419d373b647ff45be5b98b74cb40cb87406c5a330d121484ceba32cc3",
+    "git_blob": "745d0d18dea06c02dfcb33f90e86835889c09a81"
+  },
+  "author_readback": "Complete initial main [0,15300), [15300,end); final 31,130-byte main [0,15700), [15700,end) after the author clarification pass. Complete development record read before a small added read-scope sentence.",
+  "structural_checks": {
+    "mc_tags_exactly_once_and_in_order": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38
+    ],
+    "display_math_open": 51,
+    "display_math_close": 51,
+    "inline_math_open": 232,
+    "inline_math_close": 232,
+    "local_links_resolve": [
+      "batch15-spatial-magnetic-response.md",
+      "../msg/batch15-spatial-magnetic-response-review.md",
+      "batch15-relative-deficit-capture.md",
+      "../msg/batch15-relative-deficit-capture-review.md",
+      "../input/batch16-magnetic-peer-intake.json",
+      "../input/batch16-magnetic-primary-reader.json",
+      "../msg/batch16-magnetic-development.md"
+    ],
+    "no_unexpected_ascii_control_characters": true,
+    "purpose": "File structure and identity only; not mathematical evidence."
+  },
+  "mathematical_testing": "No symbolic simplifier, mathematical code, simulation, finite graph enumeration, quadrature or legacy checker was run. Analytic proofs are written in the main. No repeat of old verification without new evidence.",
+  "companion_identities": [
+    {
+      "unit_path": "msg/batch16-magnetic-development.md",
+      "bytes": 14972,
+      "lf_count": 93,
+      "sha256": "8087ea430b48659e516d351c47f515e5c14be423ae0d62dacd293686c72c9b41",
+      "git_blob": "6a774e11dc97da20e845707ec90143a3f81694d4"
+    },
+    {
+      "unit_path": "input/batch16-magnetic-peer-intake.json",
+      "bytes": 141167,
+      "lf_count": 133,
+      "sha256": "992a453c3db93cb313ddc143a85e93a452fb588ebb62bc65aa16b4638dcc09ef",
+      "git_blob": "178809cc337d71089458535a81dc24f988477da0"
+    },
+    {
+      "unit_path": "input/batch16-magnetic-primary-reader.json",
+      "bytes": 215088,
+      "lf_count": 112,
+      "sha256": "d27a8cb9b91df016d6585c433538170df617dc575b11a21bb9fc61d19ad8713b",
+      "git_blob": "e878e80f39779e425aad22e6dbf8764cfdf72637"
+    }
+  ]
+}

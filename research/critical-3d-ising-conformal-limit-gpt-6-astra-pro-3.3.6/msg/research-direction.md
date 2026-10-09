@@ -1,10 +1,25 @@
 # Research direction
 
-Current checkpoint: [Batch 15](../output/batch-15.md). Five complete new manuscripts have complete nonparticipant PASS reviews. MR supplies a uniform original-law magnetic-response inequality on all variance-retaining free domains. FI supplies a complete original posterior upper experiment and an arbitrary-strength reliability bound. LC composes them into \(\delta/s_*\ge c/m_R^2\) for all sufficiently large real \(R\), with \(m_R=m_c(W_R/C_R)\to0\), and necessary reliability/trace costs for fractional deficit capture. CB improves finite-cycle and unicycle control and isolates the exact remaining physical cone inequality. RV computes a positive macroscopic source curvature after exact finite local variance matching, with its ordered auxiliary limit explicit. The [B15 direction/intake](batch15-direction-and-intake.md) and [interface audit](batch15-interface-audit.md) fix adoption, source, review and failure boundaries. Earlier route decisions below retain their historical evidence.
+Current checkpoint: [Batch 16](../output/batch-16.md). Three complete new manuscripts have complete nonparticipant PASS reviews. CF disproves the universal physical retained-source cycle coefficient two. MC identifies the original magnetic crossover, its all-scale susceptibility cost and the natural boundary-response radius. HO controls the complete original posterior with arbitrary-strength local records under explicit off-diagonal geometry, including a critical hard-observation window with order \(R\) sites and a relative information loss \(O(m_R^2)\). The [B16 direction/intake](batch16-direction-and-intake.md) and [interface audit](batch16-interface-audit.md) bind exact proofs, reviews, source scopes and failed alternatives. Earlier decisions below remain historical evidence.
 
 Unit: Ising 3.3.6. The [complete target](../input/problem.md) remains the governing problem. This record summarizes decisions; the linked proofs carry the actual hypotheses.
 
-## Decision after magnetic response and relative information costs
+## Decision after physical cycle failure and complete sparse prediction
+
+The first original-model estimate is a bound on
+\[
+ \mathcal A_R(\eta)=\frac{W_Rb_{L_R(\eta/2)}}{\sqrt{C_R}},
+ \qquad L_R(\gamma)=\max\{L:B_{R,L}\le\gamma C_R\}.
+\]
+[MC](../work/batch16-magnetic-crossover-boundary.md) proves \(c\sqrt{\chi(R)}\le L_R\le CR\) on all sufficiently large real scales. A uniform amplitude bound would give a fixed ordinary Binder floor on every retained domain. Bounded normalized homogeneous crossover remains a second exact route, with its necessary all-scale \(\chi(R)\ge cR^{3/2}\) cost now visible. Neither condition has been paid. A direct positive Binder event on the unchanged current domain and SD33/SD34's native boundary payment remain available.
+
+The [HO theorem](../work/batch16-posterior-off-diagonal.md) shows that arbitrary hard or countable local records under its uniform off-diagonal row/trace conditions have \(\mathcal J_R/\delta_R=O(m_R^2)\). A useful posterior certificate must involve geometry outside that sufficient vanishing regime, keep the actual density and pay the even subtraction. Query count alone is not a proxy for the missing interaction. RS's raw-spin improvement is credited; the root's prospective Markov trace route was stopped after full peer deduplication because no new trace-sufficiency estimate had been obtained.
+
+The [CF counterexample](../work/batch16-cycle-retained-margin-counterexample.md) closes universal physical CB35 at coefficient two. The finite follow-up is a sufficient compensated coefficient \(\alpha\) satisfying the new necessary \(\alpha\ge\alpha_{\rm req}>2.002\), or a source-sensitive block interface that pays the articulation constraint. The old bare-cycle and unicycle results remain usable. RV still needs its uniform positive-time remainder.
+
+### Historical decision after magnetic response and relative information costs
+
+The B15 open-status statements below describe the earlier checkpoint. General physical CB35 is now refuted by CF; no old proof file has been revised.
 
 The [MR response inequality](../work/batch15-spatial-magnetic-response.md) and [LC composition](../work/batch15-relative-deficit-capture.md) now supply an explicit original-model lower scale. For all sufficiently large real \(R\), on the full source and uniformly on \(C_{S,R}/C_R\ge\eta>0\), the fourth deficit dominates the maximal one-site source response by a factor at least \(c_\eta/m_R^2\). The same actual current domain inherits this on its good-variance event. The first unresolved physical estimate is MR23 at one fixed normalized amplitude:
 \[

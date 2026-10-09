@@ -1,6 +1,6 @@
 # Continuation checkpoint
 
-Unit: Ising 3.3.6. Checkpoint: 2026-10-09 UTC, after review of the fifteenth mathematical batch. This is a resumable research record; the original problem is still active.
+Unit: Ising 3.3.6. Checkpoint: 2026-10-09 UTC, after review of the sixteenth mathematical batch. This is a resumable research record; the original problem is still active.
 
 ## Governing target
 
@@ -9,6 +9,18 @@ Read the unchanged [ENTRY](../ENTRY.md), [complete problem](../input/problem.md)
 The frozen predecessor is the Defect unit at commit 11f4cb071a9f4fc96087f31676fd34b64c152979, in research/critical-3d-ising-conformal-limit-defect/. All predecessor and peer paths are read-only. The [intake](../input/intake.md) fixes the original source provenance. The [status](status.md) records every original completion obligation separately.
 
 ## Strongest accepted interface
+
+The [sixteenth batch](batch-16.md), [direction/intake](../msg/batch16-direction-and-intake.md) and [interface audit](../msg/batch16-interface-audit.md) are the current starting point. All three author manuscripts have complete nonparticipant PASS reviews and unchanged author freezes.
+
+* [CF](../work/batch16-cycle-retained-margin-counterexample.md) supplies an exact positive-source counterexample to \(\mathcal E+D_0\le2K\) on a homogeneous 256-cycle. Its response lies on the genuine atomic physical cone, so the old universal CB35 sign question is closed negatively. Bare-cycle \(\mathcal E<2K\), retained unicycle coefficient three and balanced two-source coefficient two survive. A sufficient compensated cactus coefficient is unproved and must satisfy \(\alpha\ge\alpha_{\rm req}>2.002\).
+* [MC](../work/batch16-magnetic-crossover-boundary.md) defines the exact normalized magnetic crossover \(u_R(\theta)\), giving \(\delta_{S,R}\ge3u_R(\theta)^{-2}(1/\theta-1/\eta)\) when \(r_{S,R}\ge\eta>\theta\). Bounded crossover is equivalent to MR23's fixed-amplitude comparison and necessarily requires all-scale \(\chi(R)\ge cR^{3/2}\). The natural radius \(L_R(\gamma)=\max\{L:B_{R,L}\le\gamma C_R\}\) satisfies \(c_\gamma\sqrt{\chi(R)}\le L_R\le C_\gamma R\). The missing bound is \(W_Rb_{L_R(\eta/2)}/\sqrt{C_R}=O(1)\).
+* [HO](../work/batch16-posterior-off-diagonal.md) controls the complete original overlap posterior for independent symmetric physical-site channels at any strength, including hard records. For \(A_{ij}=G(i,j)\) off the diagonal and \(A_{ii}=0\), fixed row bound \(0<\rho<1/\sqrt3\) and \(\operatorname{Tr}A^2\le L<2(1-\rho^2)\log2\) give \(\mathcal J\le K\sum_i\varepsilon_i s_i^2\) and full nonlinear error at most \(K'a^2\sum_i\varepsilon_i s_i^2\). No Gaussian covariance with matrix \(A\) is used. Actual countable densities are constructed at fixed scale. Uniform geometry gives \(\mathcal J_R/\delta_R=O(m_R^2)\), including an \(N_R\asymp R\) hard window with spacing \(R^{2/3}\).
+
+The next original-model estimate is the displayed boundary amplitude or a direct positive ordinary Binder event on the unchanged six-face domain. A posterior lower route must leave HO's vanishing geometry, preserve the actual density and control the even sector. Root's possible Markov trace route and the raw-spin upper-budget route were stopped after precise peer deduplication; their existing formulations are not new B16 discoveries. All source, channel and limit restrictions in the complete manuscripts remain binding.
+
+### Retained fifteenth-batch interface
+
+The following B15 checkpoint is historical. Its physical CB35 open question is now refuted; no historical proof has been altered.
 
 The [fifteenth batch](batch-15.md), [direction/intake](../msg/batch15-direction-and-intake.md) and [complete interface audit](../msg/batch15-interface-audit.md) are the current starting point. All five new manuscripts have complete nonparticipant PASS reviews.
 

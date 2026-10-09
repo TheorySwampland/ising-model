@@ -8,6 +8,18 @@ Read [ENTRY.md](ENTRY.md), [the input](input/README.md), and [the intake record]
 
 ## Current result
 
+The [sixteenth batch](output/batch-16.md) adds three complete manuscripts with complete nonparticipant PASS reviews. A positive-source physical cycle disproves the proposed universal retained coefficient two. The original critical magnetic response now has an exact crossover and a covariance-defined boundary radius. The complete original overlap posterior can be controlled in a geometric regime that permits hard observations and requires no bound on total query count.
+
+* [Physical cycle counterexample](work/batch16-cycle-retained-margin-counterexample.md): on the homogeneous 256-cycle with \(\tanh J=31/32\), unit source and all vertices observed, \(2.0007<(\mathcal E+D_0)/K<2.0008\). The response satisfies the genuine positive atomic source cone, so general CB35 at coefficient two is false. The bare-cycle bound, retained unicycle coefficient three and balanced two-source class survive. A sufficient compensated cactus coefficient remains open.
+* [Magnetic crossover and boundary radius](work/batch16-magnetic-crossover-boundary.md): \(Q(h_R(\theta))=\theta C_R/W_R\), \(u_R=\sqrt{C_R}h_R\) gives the exact retained-domain Binder lower bound. Bounded crossover requires the all-scale lower bound \(\chi(R)\ge cR^{3/2}\). The physical radius \(L_R(\gamma)=\max\{L:B_{R,L}\le\gamma C_R\}\) satisfies \(c_\gamma\sqrt{\chi(R)}\le L_R(\gamma)\le C_\gamma R\). The missing boundary amplitude is \(W_Rb_{L_R(\eta/2)}/\sqrt{C_R}\).
+* [Complete geometrically separated posterior](work/batch16-posterior-off-diagonal.md): for the original off-diagonal spin matrix \(A\), a uniform row bound \(0<\rho<1/\sqrt3\) and \(\operatorname{Tr}A^2<L_{\max}=2(1-\rho^2)\log2\) with a fixed positive margin give \(\mathcal J\le K\sum_i\varepsilon_i s_i^2\) and a complete nonlinear prediction error bounded by \(K'a^2\sum_i\varepsilon_i s_i^2\), \(a=\sup_{i\ne j}G(i,j)\). The actual critical window with \(N_R\asymp R\) hard sites at spacing \(R^{2/3}\) has \(\mathcal J_R/\delta_R=O(m_R^2)\to0\), \(m_R=m_c(W_R/C_R)\to0\). Countable records remain allowed under the same uniform geometry.
+
+The [interface audit](msg/batch16-interface-audit.md), [direction and intake](msg/batch16-direction-and-intake.md), [source archives](input/batch16-remote-intake.json) and [continuation](output/continuation.md) retain the exact source, ordinary-domain law, posterior denominator, complete review and failure boundaries. The full original non-Gaussian conformal target remains open. B15's [verified publication receipt](msg/publication-batch15.json) and [Forum receipt](msg/forum-publication-batch15.json) are now retained.
+
+### Retained fifteenth-batch interface
+
+The following checkpoint is historical. Its general physical CB35 question is resolved negatively by CF above; its other proved claims and open original-model obligations retain their stated scope.
+
 The [fifteenth batch](output/batch-15.md) adds five complete manuscripts with complete nonparticipant PASS reviews. Its strongest original-model conclusion uses \(m_R=m_c(W_R/C_R)\to0\): the full Gaussian-source deficit satisfies, for all sufficiently large real \(R\),
 \[
  \delta_R\ge\frac{3C_R}{4m_R^2W_R^2},

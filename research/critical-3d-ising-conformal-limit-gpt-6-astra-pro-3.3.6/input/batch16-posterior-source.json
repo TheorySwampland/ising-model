@@ -1,0 +1,381 @@
+{
+  "schema": "ising-3.3.6-batch16-posterior-source-v1",
+  "unit": "Ising 3.3.6",
+  "branch_author": "b16_posterior / Lacia",
+  "date_utc": "2026-10-09",
+  "fixed_remote_ref": "3574fcc6fcd9a6843a62c0be5bbbef6c3176560b",
+  "retained_b15_publication": "8779b9718b2354a48e36b3b999dc111178b40fb4",
+  "authority_boundary": "Peer units and their reviews are read-only and have equal epistemic status. File fetches and hashes are not semantic reads or review votes. Complete versus partial and unused scopes below are deliberate.",
+  "mandatory_complete_reading": [
+    {
+      "path": "../../AGENTS.md",
+      "bytes": 997,
+      "lf_count": 30,
+      "cr_count": 0,
+      "ends_in_lf": true,
+      "sha256": "afe333ebbc3f829b825e8687cf14fe4281a03f577c9cb0444e46990ce3ec6a92",
+      "computed_git_blob_sha1": "a25aef365903faa0f4faed1f8b6255385620b25d",
+      "read_scope": "Entire actual file read at assignment start. AGENTS2 was not read."
+    },
+    {
+      "path": "ENTRY.md",
+      "bytes": 6119,
+      "lf_count": 67,
+      "cr_count": 0,
+      "ends_in_lf": true,
+      "sha256": "c455d4fa5a967af4a35c30647055fffba6d5b01034b787bbab0b251ed811380c",
+      "computed_git_blob_sha1": "65f2d2b305d4a224114d4f7c773b742b21bfe6e0",
+      "read_scope": "Entire actual file read at assignment start. AGENTS2 was not read."
+    },
+    {
+      "path": "input/problem.md",
+      "bytes": 2354,
+      "lf_count": 18,
+      "cr_count": 0,
+      "ends_in_lf": true,
+      "sha256": "331b5e45222299eabc7162dc4603c882bae5ebcbda9097b5e1d1ba71caa91634",
+      "computed_git_blob_sha1": "30a1064c0386821a8a3653fa52eb0e8791b92a76",
+      "read_scope": "Entire actual file read at assignment start. AGENTS2 was not read."
+    },
+    {
+      "path": "input/README.md",
+      "bytes": 3044,
+      "lf_count": 26,
+      "cr_count": 0,
+      "ends_in_lf": true,
+      "sha256": "cc1cafcaf7b260e51163289a948358914a7a27df7de0bf6ca011fcf94c50757f",
+      "computed_git_blob_sha1": "06378325bd203d79ddb4f1a9e604e2b93bb2a2a1",
+      "read_scope": "Entire actual file read at assignment start. AGENTS2 was not read."
+    }
+  ],
+  "local_adopted_sources": [
+    {
+      "path": "work/allocation-directional-laplace.md",
+      "bytes": 15735,
+      "lf_count": 260,
+      "cr_count": 0,
+      "ends_in_lf": true,
+      "sha256": "8e8690fa3dfc5496ce5eb97654b798e385b3c59b439d2e2f49170484f985ef36",
+      "computed_git_blob_sha1": "cf9f9bd99ef60932fd6b06c664d91444eefe5314",
+      "read_scope": "Complete main read. Adopt DL7 and DL9 all-order original-law Wick/one-source bounds, including repeated source labels; no use of a Gaussian covariance for off-diagonal A.",
+      "retrieval": "Actual local canonical source snapshot supplied for this unit. Bytes and Git blob computed from the read local text; this branch did not independently refetch each local predecessor from GitHub."
+    },
+    {
+      "path": "msg/allocation-directional-laplace-review.md",
+      "bytes": 15662,
+      "lf_count": 160,
+      "cr_count": 0,
+      "ends_in_lf": true,
+      "sha256": "39792bc9b3b96169fd72a58be966c8920224d5ccfc31e8c79f005bc775f80074",
+      "computed_git_blob_sha1": "5a2f8c83c893ecc4b27e4798f6192a680409cd9a",
+      "read_scope": "Complete retained review read. Exact adopted DL source/matching scope checked. Canonical metadata correspondence read; no new ancestor review vote.",
+      "retrieval": "Actual local canonical source snapshot supplied for this unit. Bytes and Git blob computed from the read local text; this branch did not independently refetch each local predecessor from GitHub."
+    },
+    {
+      "path": "work/batch15-posterior-fk-incidence.md",
+      "bytes": 32928,
+      "lf_count": 482,
+      "cr_count": 0,
+      "ends_in_lf": true,
+      "sha256": "38d0ad8189c1c9f8c6c9b2e9f4c07e96faed467a6807ce4f9012b171231857dc",
+      "computed_git_blob_sha1": "e7cf375ba75829283b56751de12981ef8940a61a",
+      "read_scope": "Complete current amended FI main read. Retain original complete symmetric channel construction and countable same-site grouping; FK revelation bound is comparison only.",
+      "retrieval": "Actual local canonical source snapshot supplied for this unit. Bytes and Git blob computed from the read local text; this branch did not independently refetch each local predecessor from GitHub."
+    },
+    {
+      "path": "msg/batch15-posterior-fk-incidence-review.md",
+      "bytes": 33598,
+      "lf_count": 274,
+      "cr_count": 0,
+      "ends_in_lf": true,
+      "sha256": "70614cde43e7ac15f87227d32d59f98afa148b32213c4fd17c987a26d141dfd5",
+      "computed_git_blob_sha1": "e548914b358d69d2551c7d3876e5209edf773cd3",
+      "read_scope": "Complete FI review read including its documented amended-v2 SOA comparison correction. No new ancestor review vote.",
+      "retrieval": "Actual local canonical source snapshot supplied for this unit. Bytes and Git blob computed from the read local text; this branch did not independently refetch each local predecessor from GitHub."
+    },
+    {
+      "path": "work/batch15-relative-deficit-capture.md",
+      "bytes": 24714,
+      "lf_count": 398,
+      "cr_count": 0,
+      "ends_in_lf": true,
+      "sha256": "fdb09bd0a7a06ede11d68f9fa9bda056f25f0064c1fc0b350b9ad4c7521c87b1",
+      "computed_git_blob_sha1": "6ab7dd5a4b84df8275e6c5e7d1bee2a661c3b7f6",
+      "read_scope": "Complete LC main read. Adopt source-envelope/magnetic-modulus inequalities used in HO32 and variance-retaining finite-domain comparison used in HO39, with the same source, actual ordinary free state, independent copies and current-domain prescription.",
+      "retrieval": "Actual local canonical source snapshot supplied for this unit. Bytes and Git blob computed from the read local text; this branch did not independently refetch each local predecessor from GitHub."
+    },
+    {
+      "path": "msg/batch15-relative-deficit-capture-review.md",
+      "bytes": 35023,
+      "lf_count": 362,
+      "cr_count": 0,
+      "ends_in_lf": true,
+      "sha256": "ebee36acef21a57267b8caed2335db18fe65e7dfd3b9f5dfe56e53fdee29df89",
+      "computed_git_blob_sha1": "7e994e300933639d36f3e24ab14146bbbbc5c3b8",
+      "read_scope": "Complete LC review read. Adopt only its accepted local scope; full MR/WS/SOC/PS ancestry was not separately reopened in this assignment and receives no new review vote.",
+      "retrieval": "Actual local canonical source snapshot supplied for this unit. Bytes and Git blob computed from the read local text; this branch did not independently refetch each local predecessor from GitHub."
+    }
+  ],
+  "remote_intake": [
+    {
+      "repository": "ACACIA0047/ising-model",
+      "ref": "3574fcc6fcd9a6843a62c0be5bbbef6c3176560b",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/nonlocal-compression-and-odd-even-deficit.md",
+      "supplied_git_blob_sha": "7481feefb0ca3c806e62b6d1a25b22929cf0478c",
+      "read_scope": "Complete canonical main read, including every mathematical argument. The reviewed original is reconstructed by deleting only the declared publication-navigation paragraph and following blank line, and its exact declared original bytes, SHA256 and Git blob are verified. Scope/attribution boundary only; no quantitative premise of HO.",
+      "bytes": 18199,
+      "lf_count": 239,
+      "cr_count": 0,
+      "ends_in_lf": true,
+      "sha256": "3b847a2b2a0efe7254cf7f1a150084d02a00a3633d6859261fd13935cefc26d3",
+      "computed_git_blob_sha1": "7481feefb0ca3c806e62b6d1a25b22929cf0478c",
+      "canonical_relation": {
+        "change": "Only LF3 and LF4 publication navigation inserted after the title and its blank line. Original mathematical text and historical status retained.",
+        "removed_canonical_text": "Publication navigation: [NLC batch report](../output/continuation-nonlocal-compression-2026-10-09.md) · [complete nonauthor review](review-nonlocal-compression-and-odd-even-deficit.md) · [four exact frozen originals](../input/nonlocal-compression-intake/frozen-manuscripts.json). Only this navigation was added; original OC labels, author/reviewer text and historical status remain unchanged.\n\n",
+        "reviewed_original_sha256": "740ae1d0b49afaee1b8c39b4577c962ff58f1d9d79be5528fc5d97553261fb4c"
+      },
+      "archive": "input/batch16-posterior-peer-intake.json",
+      "reviewed_original_identity": {
+        "bytes": 17803,
+        "lf_count": 237,
+        "cr_count": 0,
+        "ends_in_lf": true,
+        "sha256": "740ae1d0b49afaee1b8c39b4577c962ff58f1d9d79be5528fc5d97553261fb4c",
+        "computed_git_blob_sha1": "9ad43d6e5f2f9d5dd952c7f9fa20a56300ac9f9f",
+        "derivation": "Reconstructed from the complete canonical string by deleting canonical LF3 publication-navigation paragraph and LF4 blank line only. Exact identity independently computed and matched to the complete paired review. No claim of a separate GitHub fetch of the original."
+      }
+    },
+    {
+      "repository": "ACACIA0047/ising-model",
+      "ref": "3574fcc6fcd9a6843a62c0be5bbbef6c3176560b",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-nonlocal-compression-and-odd-even-deficit.md",
+      "supplied_git_blob_sha": "e4df46cdc237277b974d276f9a4b9ddbf8622e80",
+      "read_scope": "Complete canonical review read, including exact original identity and every scope/ancestry qualification. Used to validate the finite nonlocal-compression scope; no new ancestor vote.",
+      "bytes": 20608,
+      "lf_count": 139,
+      "cr_count": 0,
+      "ends_in_lf": true,
+      "sha256": "ac5f1acd254e4033e887a800f2eea79cf3628be029b29e2382f8bef6b832c83f",
+      "computed_git_blob_sha1": "e4df46cdc237277b974d276f9a4b9ddbf8622e80",
+      "archive": "input/batch16-posterior-peer-intake.json"
+    },
+    {
+      "repository": "ACACIA0047/ising-model",
+      "ref": "3574fcc6fcd9a6843a62c0be5bbbef6c3176560b",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/raw-spin-complete-overlap-budget.md",
+      "supplied_git_blob_sha": "2e42e0748c8757cfe099e0e44734b3fbd59c19ef",
+      "read_scope": "Complete canonical main read. The complete paired canonical review binds this canonical main, including its declared publication-only changes from the original review target. General raw-spin comparison and prior authorship only; no quantitative premise of HO.",
+      "bytes": 32790,
+      "lf_count": 448,
+      "cr_count": 0,
+      "ends_in_lf": true,
+      "sha256": "0f5ece58fab0d4206de00586851c9b18beffc0c15f30db130bdfd81272c12b5c",
+      "computed_git_blob_sha1": "2e42e0748c8757cfe099e0e44734b3fbd59c19ef",
+      "archive": "input/batch16-posterior-raw-spin-intake.json"
+    },
+    {
+      "repository": "ACACIA0047/ising-model",
+      "ref": "3574fcc6fcd9a6843a62c0be5bbbef6c3176560b",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-raw-spin-complete-overlap-budget.md",
+      "supplied_git_blob_sha": "fdfcf16a71754a29978bb722790554c38844914a",
+      "read_scope": "Complete canonical review read, including section 14 exact canonical binding and the original-to-canonical publication correspondence. No new ancestor vote.",
+      "bytes": 39761,
+      "lf_count": 332,
+      "cr_count": 0,
+      "ends_in_lf": true,
+      "sha256": "3cbf743021218c653c20346a767cd6d0b757849bdb3aaa65bcc2d6ef2f4ae95a",
+      "computed_git_blob_sha1": "fdfcf16a71754a29978bb722790554c38844914a",
+      "archive": "input/batch16-posterior-raw-spin-intake.json"
+    },
+    {
+      "repository": "ACACIA0047/ising-model",
+      "ref": "3574fcc6fcd9a6843a62c0be5bbbef6c3176560b",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/relative-binder-random-spin-queries.md",
+      "supplied_git_blob_sha": "c075a6c95e3f36cea42518b1eff70d98efdc7fd5",
+      "read_scope": "Complete main read for route comparison. Paired review was fetched but not read in this branch. No theorem adopted in HO.",
+      "bytes": 20932,
+      "lf_count": 353,
+      "cr_count": 0,
+      "ends_in_lf": true,
+      "sha256": "4c50485cbc558980d824958bfa2b1a8a9856c9bd204473532213fef6cb2dac7a",
+      "computed_git_blob_sha1": "c075a6c95e3f36cea42518b1eff70d98efdc7fd5",
+      "archive": "input/batch16-posterior-raw-spin-intake.json"
+    },
+    {
+      "repository": "ACACIA0047/ising-model",
+      "ref": "3574fcc6fcd9a6843a62c0be5bbbef6c3176560b",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-relative-binder-random-spin-queries.md",
+      "supplied_git_blob_sha": "aea8fa5b56ddce7d031a7d9c028ee533f9a10a26",
+      "read_scope": "Complete actual string fetched and hashed, but not semantically read in this branch. No review or theorem adopted.",
+      "bytes": 25732,
+      "lf_count": 227,
+      "cr_count": 0,
+      "ends_in_lf": true,
+      "sha256": "ed9bda3c3afd79afc183f5dad9aae10590275cd8331c0aa922e7c31ea0df5eb4",
+      "computed_git_blob_sha1": "aea8fa5b56ddce7d031a7d9c028ee533f9a10a26",
+      "archive": "input/batch16-posterior-raw-spin-intake.json"
+    },
+    {
+      "repository": "ACACIA0047/ising-model",
+      "ref": "3574fcc6fcd9a6843a62c0be5bbbef6c3176560b",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/proper-q-ordinary-variance-loss-and-fresh-spin-transfer.md",
+      "supplied_git_blob_sha": "92af75752b294649c1f3054d5feccca2a93c0e18",
+      "read_scope": "Complete main read for route comparison. Paired review was fetched but not read in this branch. No theorem adopted in HO.",
+      "bytes": 29130,
+      "lf_count": 283,
+      "cr_count": 0,
+      "ends_in_lf": true,
+      "sha256": "2691a54a647b27c509f655b0e3c7ba09ae4fd132b442549bb5582ef9a3465089",
+      "computed_git_blob_sha1": "92af75752b294649c1f3054d5feccca2a93c0e18",
+      "archive": "input/batch16-posterior-raw-spin-intake.json"
+    },
+    {
+      "repository": "ACACIA0047/ising-model",
+      "ref": "3574fcc6fcd9a6843a62c0be5bbbef6c3176560b",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-proper-q-ordinary-variance-loss-and-fresh-spin-transfer.md",
+      "supplied_git_blob_sha": "c415b983e0ea8c2d0ed2e74e1c2ab47b619851ac",
+      "read_scope": "Complete actual string fetched and hashed, but not semantically read in this branch. No review or theorem adopted.",
+      "bytes": 21996,
+      "lf_count": 124,
+      "cr_count": 0,
+      "ends_in_lf": true,
+      "sha256": "0e2ce64c0560205005730f9dc25a63533bbab5fcd029904ff671e49e600112f1",
+      "computed_git_blob_sha1": "c415b983e0ea8c2d0ed2e74e1c2ab47b619851ac",
+      "archive": "input/batch16-posterior-raw-spin-intake.json"
+    },
+    {
+      "repository": "ACACIA0047/ising-model",
+      "ref": "3574fcc6fcd9a6843a62c0be5bbbef6c3176560b",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/complete-sparse-cubic-projection.md",
+      "supplied_git_blob_sha": "04b79d88514cb2a13f20395c275cd8e76dab9f8a",
+      "read_scope": "Only the first 5500 actual Unicode characters read for deduplication. Remainder not read; paired review not fetched or read. No theorem adopted.",
+      "bytes": 29066,
+      "lf_count": 552,
+      "cr_count": 0,
+      "ends_in_lf": true,
+      "sha256": "324b93ac22ecdd49f5b163e52ae5367c60e6a5334e4fb9c4ffe2e8987a71bf8e",
+      "computed_git_blob_sha1": "04b79d88514cb2a13f20395c275cd8e76dab9f8a",
+      "archive": "input/batch16-posterior-sparse-intake.json"
+    },
+    {
+      "repository": "ACACIA0047/ising-model",
+      "ref": "3574fcc6fcd9a6843a62c0be5bbbef6c3176560b",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/sparse-mask-complete-linear.md",
+      "supplied_git_blob_sha": "55e1aebcdd1b824d8db30dbae972cb45411ad440",
+      "read_scope": "Only the first 5500 actual Unicode characters read for deduplication. Remainder not read; paired review not fetched or read. No theorem adopted.",
+      "bytes": 24527,
+      "lf_count": 415,
+      "cr_count": 0,
+      "ends_in_lf": true,
+      "sha256": "3136ae73105e64c16e8a10f17ad9010a63d6b462e975310b58cb3bdf4dc279b1",
+      "computed_git_blob_sha1": "55e1aebcdd1b824d8db30dbae972cb45411ad440",
+      "archive": "input/batch16-posterior-sparse-intake.json"
+    },
+    {
+      "repository": "ACACIA0047/ising-model",
+      "ref": "3574fcc6fcd9a6843a62c0be5bbbef6c3176560b",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/sparse-row-norm.md",
+      "supplied_git_blob_sha": "c9e9e7eb50a441dd914eb8ece2d5d3829bce50ae",
+      "read_scope": "Only the first 5500 actual Unicode characters read for deduplication. Remainder not read; paired review not fetched or read. No theorem adopted.",
+      "bytes": 7995,
+      "lf_count": 212,
+      "cr_count": 0,
+      "ends_in_lf": true,
+      "sha256": "a9f1cf590c49dbba07489c0f8557275e0ac9954f429db622865a238b70a77e83",
+      "computed_git_blob_sha1": "c9e9e7eb50a441dd914eb8ece2d5d3829bce50ae",
+      "archive": "input/batch16-posterior-sparse-intake.json"
+    },
+    {
+      "repository": "ACACIA0047/ising-model",
+      "ref": "3574fcc6fcd9a6843a62c0be5bbbef6c3176560b",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/sparse-observation-equivalence.md",
+      "supplied_git_blob_sha": "ce911f807040958e116d17113ce1d529c4325006",
+      "read_scope": "Only the first 5500 actual Unicode characters read for deduplication. Remainder not read; paired review not fetched or read. No theorem adopted.",
+      "bytes": 21394,
+      "lf_count": 356,
+      "cr_count": 0,
+      "ends_in_lf": true,
+      "sha256": "90b602c79259ad5b985f33e1be90400c46b7d74a91bd696524541df6eb8654e9",
+      "computed_git_blob_sha1": "ce911f807040958e116d17113ce1d529c4325006",
+      "archive": "input/batch16-posterior-sparse-intake.json"
+    }
+  ],
+  "remote_archives": [
+    {
+      "path": "input/batch16-posterior-peer-intake.json",
+      "bytes": 61827,
+      "lf_count": 49,
+      "cr_count": 0,
+      "ends_in_lf": true,
+      "sha256": "8c7bc33d3f246493a98820ab5a2ab91f0c5b2a8794685755ef1d4b7599a849e5",
+      "computed_git_blob_sha1": "74a92a14a5cea680bc41ab237c01ee8251c7c19e"
+    },
+    {
+      "path": "input/batch16-posterior-raw-spin-intake.json",
+      "bytes": 180346,
+      "lf_count": 90,
+      "cr_count": 0,
+      "ends_in_lf": true,
+      "sha256": "c93e7d82918ee3cdd14f9ce2a3f834b4f9492cc20742ebdce647417fbf2137d8",
+      "computed_git_blob_sha1": "feb8f6928c8dffe8679d1e21a469b2de9e5d085c"
+    },
+    {
+      "path": "input/batch16-posterior-sparse-intake.json",
+      "bytes": 90472,
+      "lf_count": 62,
+      "cr_count": 0,
+      "ends_in_lf": true,
+      "sha256": "442c26851d80cc392f3fe101b661f1d49a99f1222239ce90f1b1fd63d1f82120",
+      "computed_git_blob_sha1": "5b9a01d65f37fe651c276d283559a231b39c1bce"
+    }
+  ],
+  "fresh_primary_scope": {
+    "authors": [
+      "Hugo Duminil-Copin",
+      "Romain Panis"
+    ],
+    "title": "New lower bounds for the (near) critical Ising and phi4 models two-point functions",
+    "url": "https://arxiv.org/html/2404.05700v2",
+    "version": "v2, 10 January 2025",
+    "retrieval_tool_ref": "turn280view0",
+    "actual_read_scope": "Retrieved lines 33 through 70, completely read: model (1.1), Ising specialization, prescribed infinite free state and critical parameter (1.3), infinite norm convention, classical infrared/MMS estimate (1.6).",
+    "adopted_claim": "For the nearest-neighbor Ising model in d at least 3, at beta at most beta_c, the nonzero-distance two-point function is at most a dimension-dependent constant times the infinity-norm distance to power 2-d. At d=3 this is the upper bound C_IR / |x|_infinity used in HO34.",
+    "not_claimed": "No full-paper or primary-ancestor proof audit, no new infrared proof, no adopted exponent existence or exact critical power law. An initially truncated combined display was followed by a complete redisplay of this exact adopted range from the stored retrieval."
+  },
+  "novel_proof_scope": "HO complete original-overlap denominator, all-order source sum, posterior approximation, countable actual-reference density and explicit critical geometry. The source Gram inequality and Boolean two-point estimate are classical and proved explicitly as used. No RS, QVL, SRT or partial sparse candidate theorem is a premise of HO.",
+  "failure_and_formation_record": {
+    "path": "msg/batch16-posterior-development.md",
+    "bytes": 12093,
+    "lf_count": 61,
+    "cr_count": 0,
+    "ends_in_lf": true,
+    "sha256": "3a64f8fddc824b322810ac6c10232f51bf9280a0dc8ad3574a9816afe289c846",
+    "computed_git_blob_sha1": "aa443e15f813f61d4f614beaed2706a9c4b66957"
+  },
+  "new_verification": {
+    "command": "uv run --no-project python check/batch16-posterior-off-diagonal.py",
+    "execution_count": 1,
+    "exit_code": 0,
+    "status": "PASS",
+    "script": {
+      "path": "check/batch16-posterior-off-diagonal.py",
+      "bytes": 10170,
+      "lf_count": 247,
+      "cr_count": 0,
+      "ends_in_lf": true,
+      "sha256": "bd9bfa85e029d57c8ca4edc2e2339939216870c1a0b300e9397e58220b1cfe2a",
+      "computed_git_blob_sha1": "17cbefeaa144dea2561c4f79813614d50230fe7b"
+    },
+    "output": {
+      "path": "check/batch16-posterior-off-diagonal.json",
+      "bytes": 7211,
+      "lf_count": 248,
+      "cr_count": 0,
+      "ends_in_lf": true,
+      "sha256": "fc0e0de5de76a447730f677df875b08e3ddecf73f683a0793a750ba9ea95f5a8",
+      "computed_git_blob_sha1": "c0711345afc03da472784704667c0192979ca61e"
+    },
+    "scope": "One fixed six-vertex induced cubic ladder, 4096 original spin pairs, full hard q record and one mixed design with 512 sign atoms including rare hard erasure and a correctly grouped repeated physical site. Exact fractions throughout; not a critical simulation or substitute for analytic proof. Complete script and output read after execution."
+  },
+  "proof_formation_independence": "The coordinator supplied task boundaries, paths for deduplication and review rotation only. No other branch supplied a HO proof step; no other branch was asked for one. Magnetic review begins only after exact author freeze."
+}

@@ -1,0 +1,69 @@
+{
+  "schema": "ising-3.3.6-batch16-cycle-execution-history-v1",
+  "author": "/root/b16_cycle",
+  "date_utc": "2026-10-09",
+  "formation_order": "The negative uniform-circle limit was derived before either program; both programs completed before the three current-peer routing reads. No parent derivation was supplied.",
+  "executions": [
+    {
+      "order": 1,
+      "purpose": "First fixed rational physical candidate, chosen from the negative dense-source limit. It did not refute the candidate at this finite resolution.",
+      "n": 64,
+      "edge_tangent": "9/10",
+      "source": "Every original site has weight 1.",
+      "program": "from fractions import Fraction as Q\nfrom math import factorial\nn=64;t=Q(9,10)\ndef add(a,b):return [x+y for x,y in zip(a,b)]\ndef mul(a,b):return [sum(a[i]*b[k-i] for i in range(k+1)) for k in range(5)]\ndef matmul(A,B):return [[add(mul(A[i][0],B[0][j]),mul(A[i][1],B[1][j])) for j in range(2)] for i in range(2)]\nzero=[Q(0)]*5\nep=[Q(1,factorial(j)) for j in range(5)]\nem=[Q((-1)**j,factorial(j)) for j in range(5)]\ncross=[1-t]+[Q(0)]*4\nT=[[[ (1+t)*v for v in ep],cross],[cross,[(1+t)*v for v in em]]]\nM=[[[Q(1)]+[Q(0)]*4,zero],[zero,[Q(1)]+[Q(0)]*4]]\nfor _ in range(n):M=matmul(M,T)\nZ=add(M[0][0],M[1][1]);C=2*Z[2]/Z[0];M4=24*Z[4]/Z[0]\nk=(1-t**n)/(1+t**n);q=1-k*k;beta=q/2\nG=[(t**j+t**(n-j))/(1+t**n) for j in range(n)]\nF=sum(G);sc=sum(x*x for x in G);D=n*F**3;E=n*F**4/sc;K=(3*C*C-M4)/2;R=2*K-E-D\nd1=(1-t)/(1+t);d2=(1-t*t)/(1+t*t)\nKcb=(n*d2/k**3*(1-4*t*t/(1+t)**4)-Q(3,2)*q/k**2*(n*d1/k)**2)*F**4\nEcb=n*d2/(k+beta*n*d2)*F**4\nassert C==n*F and K==Kcb and E==Ecb\nprint('R negative',R<0)\nfor label,x in [('C',C),('K',K),('D0',D),('E',E),('R',R),('R_over_K',R/K),('retained_ratio',(E+D)/K),('R_unit_response',R/F**4)]:\n print(label,float(x),'NUM_DIGITS',len(str(abs(x.numerator))),'DEN_DIGITS',len(str(x.denominator)))\nprint('R_over_K_exact',R/K)\nprint('physical w=1, H0F=k>0, n=',n,'t=',t)\n",
+      "program_sha256": "649da7b567563b358d77c48eba96f984f5e76e589bc09ee8a7ab9c9413890b54",
+      "exit_code": 0,
+      "exact_checks": [
+        "Second moment equals n times the geometric-sum response.",
+        "Transfer fourth cumulant equals the closed cycle formula.",
+        "Overlap constant-mode inverse energy equals the closed precision formula."
+      ],
+      "observed_result": {
+        "remainder_negative": false,
+        "R_approx": 62.88413382622917,
+        "R_over_K_approx": 9.736329935768734e-05,
+        "retained_ratio_approx": 1.9999026367006423,
+        "R_unit_response_approx": 0.0004871054750299252
+      },
+      "scope": "A positive trial, not an asserted counterexample and not evidence of the universal inequality."
+    },
+    {
+      "order": 2,
+      "purpose": "One adaptively finer fixed rational cycle. The source remains positive at every original vertex.",
+      "n": 256,
+      "edge_tangent": "31/32",
+      "source": "Every original site has weight 1.",
+      "program": "from fractions import Fraction as Q\nfrom math import factorial\nn=256;t=Q(31,32)\ndef add(a,b):return [x+y for x,y in zip(a,b)]\ndef mul(a,b):return [sum(a[i]*b[k-i] for i in range(k+1)) for k in range(5)]\ndef matmul(A,B):return [[add(mul(A[i][0],B[0][j]),mul(A[i][1],B[1][j])) for j in range(2)] for i in range(2)]\nzero=[Q(0)]*5\nT=[[[ (1+t)*Q(1,factorial(j)) for j in range(5)],[1-t]+[Q(0)]*4],[[1-t]+[Q(0)]*4,[(1+t)*Q((-1)**j,factorial(j)) for j in range(5)]]]\nM=[[[Q(1)]+[Q(0)]*4,zero],[zero,[Q(1)]+[Q(0)]*4]]\nfor _ in range(n):M=matmul(M,T)\nZ=add(M[0][0],M[1][1]);C=2*Z[2]/Z[0];M4=24*Z[4]/Z[0]\nk=(1-t**n)/(1+t**n);q=1-k*k;beta=q/2\nG=[(t**j+t**(n-j))/(1+t**n) for j in range(n)]\nF=sum(G);sc=sum(x*x for x in G);D=n*F**3;E=n*F**4/sc;K=(3*C*C-M4)/2;R=2*K-E-D\nd=(1-t)/(1+t);a=n*d;z=d*d\nKcb=(a*(3-z)/(2*k**3)-Q(3,2)*q*a*a/k**4)*F**4\nEcb=2*a/(k*(1+z)+q*a)*F**4\nN=q*(3*k*k-a*k**3-3*q*a*a)+z*(k*k*(1+q)-4*k*q*a)-k*k*z*z\nassert C==n*F and K==Kcb and E==Ecb\nassert R/F**4==a*N/(k**4*(k*(1+z)+q*a))\nassert R<0 and K>0\nprint('Certified negative original finite Ising remainder')\nfor label,x in [('K',K),('D0',D),('E',E),('R',R),('R_over_K',R/K),('retained_ratio',(E+D)/K),('R_unit_response',R/F**4),('N',N),('q',q)]:\n print(label,float(x))\nprint('n',n,'t',t,'source all 1','physical H0F=k>0','direct transfer fourth derivative verified','constant overlap mode inverse verified')\n",
+      "program_sha256": "7ac85ca471697f742b31700f78096dd7d8b54342892ef6bc4c54a36e6b3dff83",
+      "saved_program": "check/batch16-cycle-direct-transfer.py",
+      "exit_code": 0,
+      "stdout": "Certified negative original finite Ising remainder\nK 95492778.6976569\nD0 63898732.64940724\nE 127155199.35627878\nR -68374.61037222006\nR_over_K -0.0007160186487891756\nretained_ratio 2.0007160186487893\nR_unit_response -0.004350693532667468\nN -0.0010729139984545228\nq 0.001180328094634781\nn 256 t 31/32 source all 1 physical H0F=k>0 direct transfer fourth derivative verified constant overlap mode inverse verified\n",
+      "exact_checks": [
+        "Second moment equals n times the original spin response.",
+        "Original transfer fourth cumulant equals the closed formula.",
+        "Actual overlap constant-mode inverse energy equals the closed formula.",
+        "The compact sign numerator gives exactly the same original remainder after a common positive quartic factor.",
+        "The original remainder is strictly negative and K is strictly positive."
+      ],
+      "scope": "One exact finite counterexample, not a numerical universal claim."
+    },
+    {
+      "order": 3,
+      "purpose": "Certify new elementary rational bounds and the necessary compensation coefficient, without repeating either original transfer-matrix computation.",
+      "program_path": "check/batch16-cycle-rational-certificate.py",
+      "program_sha256": "c2ed01b8d966d926f1807d2e43fbd4eb5eb6f0b3d62b151968f95cdf30898c11",
+      "output_path": "check/batch16-cycle-rational-certificate.json",
+      "output_sha256": "812e0cd2c06f3061e49c72b8bf8357a388bc3e8ab889e1634c921ab4ad73d8a9",
+      "exit_code": 0,
+      "exact_comparison_count": 21,
+      "observed_result": {
+        "retained_ratio_approx": 2.0007160186487893,
+        "required_block_coefficient_approx": 2.0021641612558203,
+        "N_approx": -0.0010729139984545228
+      },
+      "scope": "Only the new closed-form rational certificate was executed. No transfer-matrix rerun and no search."
+    }
+  ],
+  "third_certificate_execution": "Completed after the two original transfer computations; the third entry binds its actual source and exact output.",
+  "negative_scan_statement": "No random scan, parameter optimizer, previous-batch mathematical checker, or legacy 800-case run was executed."
+}

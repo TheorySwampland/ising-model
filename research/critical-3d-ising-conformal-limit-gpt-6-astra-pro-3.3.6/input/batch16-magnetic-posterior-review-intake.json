@@ -1,0 +1,363 @@
+{
+  "schema": "ising-3.3.6/batch16-magnetic-posterior-review-intake/v1",
+  "reviewer": "/root/b16_magnetic",
+  "date_utc": "2026-10-09",
+  "fresh_primary": {
+    "url": "https://arxiv.org/html/2404.05700v2",
+    "tool_ref": "turn289view0",
+    "reader_header": [
+      "New lower bounds for the (near) critical Ising and 𝜑^4 models’ two-point functions (https://arxiv.org/html/2404.05700v2)",
+      "【turn289view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://arxiv.org/html/2404.05700v2\",\"lineno\":33}); Total lines: 696",
+      ""
+    ],
+    "actually_read_text": "L33: arXiv:2404.05700v2 [math.PR] 10 Jan 2025\nL34: # New lower bounds for the (near) critical Ising and $\\varphi^{4}$ models’ two-point functions\nL35: \nL36: Hugo Duminil-Copin ^{2}^{2}footnotemark: 2 Note: Institut des Hautes Études Scientifiques, duminil@ihes.fr Note: Université de Genève, hugo.duminil@unige.ch, romain.panis@unige.ch    Romain Panis^{2}^{2}footnotemark: 2 Note: Institut Camille Jordan, panis@math.univ-lyon1.fr\nL37: ###### Abstract\nL38: We study the nearest-neighbour Ising and $\\varphi^{4}$ models on $\\mathbb{Z}^{d}$ with $d\\geq 3$ and obtain new lower bounds on their two-point functions at (and near) criticality. Together with the classical infrared bound, these bounds turn into up to constant estimates when $d\\geq 5$. When $d=4$, we obtain an “almost” sharp lower bound corrected by a logarithmic factor.\nL39: As a consequence of these results, we show that $\\eta=0$ and $\\nu=1/2$ when $d\\geq 4$, where $\\eta$ is the critical exponent associated with the decay of the model’s two-point function at criticality and $\\nu$ is the critical exponent of the correlation length $\\xi(\\beta)$. When $d=3$, we improve previous results and obtain that $\\eta\\leq 1/2$. As a byproduct of our proofs, we also derive the blow-up at criticality of the so-called bubble diagram when $d=3,4$.\nL40: ## 1 Introduction\nL41: We are interested in two ferromagnetic and real-valued spin models on $\\mathbb{Z}^{d}$ that are amongst the most studied in statistical mechanics: the Ising model and the (discrete) $\\varphi^{4}$ model. These models are formally defined as follows: given $\\Lambda\\subset\\mathbb{Z}^{d}$ finite, $\\mathcal{S}\\subset\\mathbb{R}$, a probability measure $\\rho$ on $\\mathcal{S}$, and an inverse temperature $\\beta\\geq 0$, we define a probability measure on $\\mathcal{S}^{\\Lambda}$ according to the formula\nL42:  | $$\\langle F(\\tau)\\rangle_{\\Lambda,\\rho,\\beta}:=\\frac{1}{\\mathbf{Z}_{\\Lambda,\\rho,\\beta}}\\int_{\\mathcal{S}^{\\Lambda}}F(\\tau)\\exp\\Big(\\beta\\sum_{\\begin{subarray}{c}x,y\\in\\Lambda\\\\\nL43: x\\sim y\\end{subarray}}\\tau_{x}\\tau_{y}\\Big)\\prod_{x\\in\\Lambda}\\mathrm{d}\\rho(\\tau_{x}),$$  |  | (1.1)\nL44: where $F:\\mathcal{S}^{\\Lambda}\\rightarrow\\mathbb{R}$, $\\mathbf{Z}_{\\Lambda,\\rho,\\beta}$ is the partition function of the model ensuring that $\\langle 1\\rangle_{\\Lambda,\\rho,\\beta}=1$, and $x\\sim y$ means that $|x-y|_{2}=1$ (where $|\\cdot|_{2}$ is the $\\ell^{2}$ norm on $\\mathbb{R}^{d}$).\nL45: The Ising model corresponds to choosing $\\mathcal{S}=\\{-1,1\\}$ and $\\rho(\\mathrm{d}x)=\\tfrac{1}{2}(\\delta_{-1}+\\delta_{1})$ above; while the $\\varphi^{4}$ model corresponds to choosing $\\mathcal{S}=\\mathbb{R}$ and $\\rho=\\rho_{g,a}$ where $g>0$, $a\\in\\mathbb{R}$, and\nL46:  | $$\\rho(\\mathrm{d}t)=\\rho_{g,a}(\\mathrm{d}t)=\\frac{e^{-gt^{4}-at^{2}}\\mathrm{d}t}{\\int_{\\mathbb{R}}e^{-gs^{4}-as^{2}}\\mathrm{d}s}.$$  |  | (1.2)\nL47: \nL48: In the case of the Ising model (resp. the $\\varphi^{4}$ model), we write $\\sigma$ (resp. $\\varphi$) instead of $\\tau$ for the spin (resp. field) variable. We drop the subscript $\\rho$ in the above notations.\nL49: It is a well-known fact (see [【22†Gri67】]) that the measures $\\langle\\cdot\\rangle_{\\Lambda,\\beta}$ admit a weak limit when $\\Lambda\\nearrow\\mathbb{Z}^{d}$. We denote it by $\\langle\\cdot\\rangle_{\\beta}$. When $d\\geq 2$, the model undergoes a (second-order) phase transition (see [【23†AF86】, 【24†ADCS15】, 【25†GPPS22】]) at a critical parameter $\\beta_{c}=\\beta_{c}(\\rho)\\in(0,\\infty)$ that can be defined as follows (see [【26†ABF87】])\nL50:  | $$\\beta_{c}:=\\inf\\Big\\{\\beta\\geq 0:\\>\\chi(\\beta):=\\sum_{x\\in\\mathbb{Z}^{d}}\\langle\\tau_{0}\\tau_{x}\\rangle_{\\beta}=\\infty\\Big\\}.$$  |  | (1.3)\nL51: The connection between the Ising model and the $\\varphi^{4}$ model is anticipated to be highly intricate, with both models believed to fall within the same universality class. Renormalisation group arguments, as detailed in [【27†Gri70】, 【28†Kad93】] and the recent book [【29†BBS19】], suggest that many of their properties, including critical exponents, precisely coincide at their respective critical points.\nL52: Griffiths and Simon [【30†SG73】] laid the groundwork for these profound connections by demonstrating that the $\\varphi^{4}$ model emerges as a specific near-critical scaling limit of a collection of mean-field Ising models. This allows for a rigorous transfer of numerous useful properties from the Ising model, such as correlation inequalities, to the $\\varphi^{4}$ model. Conversely, the Ising model can be derived as a limit of the $\\varphi^{4}$ model using the following (weak) convergence:\nL53:  | $$\\frac{\\delta_{-1}+\\delta_{1}}{2}=\\lim_{g\\rightarrow\\infty}\\frac{e^{-g(\\varphi^{2}-1)^{2}+g}\\textup{d}\\varphi}{\\int_{\\mathbb{R}}e^{-gs^{4}+2gs^{2}}\\mathrm{d}s}.$$  |  | (1.4)\nL54: The upper critical dimension of these models should be equal to $4$ meaning that they should exhibit mean-field behaviour above dimension $d\\geq 5$, and a marginal (i.e. with potential logarithmic corrections) mean-field behaviour in dimension $d=4$. In such setups, the expected behaviour of the models undergoes a notable simplification, where lattice geometry ceases to exert a significant influence.\nL55: A prominent approach to investigating the mean-field regime involves the computation of the critical exponents of the model. Despite substantial progress, determining these exponents systematically in the mean-field regime remains a challenging task. Noteworthy methods such as the lace expansion and the renormalisation group method have emerged as powerful alternatives, showcasing significant successes.\nL56: In the realm of spin models on $\\mathbb{Z}^{d}$, their success covers the weakly-coupled [【31†GK85】, 【32†BBS14】, 【33†ST16】, 【29†BBS19】, 【34†MPS23】], high-dimensional [【35†Sak07】, 【36†Sak15】, 【37†Sak22】], or sufficiently spread-out [【35†Sak07】, 【38†CS15】, 【39†CS19】, 【37†Sak22】] setups.\nL57: Other milestones toward the study of the mean-field regime of these models include the proofs of triviality of the scaling limits at criticality in dimension $d\\geq 5$ independently obtained by Aizenman [【40†Aiz82】] and Fröhlich [【41†Frö82】], together with the recent work of Aizenman and Duminil-Copin [【42†ADC21】] which establishes the corresponding result in dimension $d=4$ (see also [【43†Pan23】] for a treatment of models of effective dimension $d_{\\text{eff}}\\geq 4$).\nL58: The situation in dimension $d=3$ is more complicated and much less well understood. Obtaining a rigorous understanding of the critical $3d$ Ising model remains one of the main challenges of statistical mechanics. In the physics literature, recent progress has been made regarding this problem using the so-called conformal bootstrap, see [【44†ESPP+12】, 【45†ESPP+14】, 【46†RSDZ17】].\nL59: In this work, we study the critical exponent related to the decay of the model’s two-point function at criticality when $d\\geq 3$. It is expected that at criticality the two-point function of the above models decays algebraically, thus justifying the introduction of the critical exponent $\\eta$ defined as follows: for all $x\\in\\mathbb{Z}^{d}\\setminus\\{0\\}$,\nL60: \nL61:  | $$\\langle\\tau_{0}\\tau_{x}\\rangle_{\\beta_{c}}=\\frac{1}{|x|^{d-2+\\eta-o(1)}},$$  |  | (1.5)\nL62: where $|\\cdot|$ denotes the infinite norm on $\\mathbb{R}^{d}$ and $o(1)$ is a quantity tending to zero as $|x|$ tends to infinity.\nL63: Since these models are reflection positive (see [【47†FSS76】, 【48†FILS78】, 【49†Bis09】]), the infrared bound and the Messager--Miracle-Solé (MMS) inequalities^{1}^{1} 1 To be more precise, it relies on the following simple consequences of the MMS inequalities which hold for all $\\beta>0$ (see [【50†MMS77】] or e.g. [【42†ADC21】, Proposition 5.1]): $(i)$ the sequence $(\\langle\\tau_{0}\\tau_{k\\mathbf{e}_{1}}\\rangle_{\\beta})_{k\\geq 0}$ is decreasing; $(ii)$ for any $x\\in\\mathbb{Z}^{d}$, one has $$\\langle\\tau_{0}\\tau_{(|x|_{1},0_{\\bot})}\\rangle_{\\beta}\\leq\\langle\\tau_{0}\\tau_{x}\\rangle_{\\beta}\\leq\\langle\\tau_{0}\\tau_{(|x|,0_{\\bot})}\\rangle_{\\beta},$$ where $|\\cdot|_{1}$ denotes the $\\ell^{1}$ norm on $\\mathbb{R}^{d}$, and where $0_{\\bot}\\in\\mathbb{Z}^{d-1}$ is null vector.\nL64: [【50†MMS77】] provide the existence of $C=C(d)>0$ such that for all $\\beta\\leq\\beta_{c}$, and all $x\\in\\mathbb{Z}^{d}\\setminus\\{0\\}$,\nL65:  | $$\\langle\\tau_{0}\\tau_{x}\\rangle_{\\beta}\\leq\\frac{C}{|x|^{d-2}}.$$  |  | (1.6)\nL66: \nL67: Note that this bound does not provide any interesting information when $d=2$. Moreover, as a consequence of the Simon–Lieb inequality [【51†Sim80】, 【52†Lie04】], Simon proved the existence of $c=c(d)>0$ such that for all $x\\in\\mathbb{Z}^{d}\\setminus\\{0\\}$,\nL68: \nL69:  | $$\\langle\\tau_{0}\\tau_{x}\\rangle_{\\beta_{c}}\\geq\\frac{c}{|x|^{d-1}}.$$  |  | (1.7)\nL70: These two results show that (if it exists) the critical exponent $\\eta$ satisfies $0\\leq\\eta\\leq 1$. We now survey existing results regarding the computation of $\\eta$.",
+    "read_scope": "Actual complete displayed lines 33-70, including model/free-state/norm conventions and equation (1.6). This is a web text-reader receipt; no whole original paper hash or fresh full primary proof audit is claimed."
+  },
+  "fixed_peer_ref": "3574fcc6fcd9a6843a62c0be5bbbef6c3176560b",
+  "review_target": {
+    "unit_path": "work/batch16-posterior-off-diagonal.md",
+    "bytes": 33792,
+    "lf_count": 535,
+    "sha256": "db6f4c965822ed6e90bb66bd57b9c189551f55b9126c29d8f3caba4e1b75ff2a",
+    "git_blob": "eb0d2b70fa716cfb796a849b7a1235518ffe45a0"
+  },
+  "author_freeze": {
+    "unit_path": "input/batch16-posterior-freeze.json",
+    "bytes": 39715,
+    "lf_count": 86,
+    "sha256": "fec301e77a675f6d3e9b484c2416fca25eae36ed4a91894937a45413c4ba4f47",
+    "git_blob": "c604c5d39567634ba2f2610999831371ac478feb"
+  },
+  "author_original_round_trip": true,
+  "author_support": [
+    {
+      "unit_path": "msg/batch16-posterior-development.md",
+      "bytes": 12093,
+      "lf_count": 61,
+      "sha256": "3a64f8fddc824b322810ac6c10232f51bf9280a0dc8ad3574a9816afe289c846",
+      "git_blob": "aa443e15f813f61d4f614beaed2706a9c4b66957"
+    },
+    {
+      "unit_path": "input/batch16-posterior-source.json",
+      "bytes": 22087,
+      "lf_count": 381,
+      "sha256": "79f01154e8926cc976f4e8b848156ec993cad3ea2012cd750088b8075877c0c8",
+      "git_blob": "85bfe55be51c3bcfa505d3008071cff3ad6d005e"
+    },
+    {
+      "unit_path": "input/batch16-posterior-peer-intake.json",
+      "bytes": 61827,
+      "lf_count": 49,
+      "sha256": "8c7bc33d3f246493a98820ab5a2ab91f0c5b2a8794685755ef1d4b7599a849e5",
+      "git_blob": "74a92a14a5cea680bc41ab237c01ee8251c7c19e"
+    },
+    {
+      "unit_path": "input/batch16-posterior-raw-spin-intake.json",
+      "bytes": 180346,
+      "lf_count": 90,
+      "sha256": "c93e7d82918ee3cdd14f9ce2a3f834b4f9492cc20742ebdce647417fbf2137d8",
+      "git_blob": "feb8f6928c8dffe8679d1e21a469b2de9e5d085c"
+    },
+    {
+      "unit_path": "input/batch16-posterior-sparse-intake.json",
+      "bytes": 90472,
+      "lf_count": 62,
+      "sha256": "442c26851d80cc392f3fe101b661f1d49a99f1222239ce90f1b1fd63d1f82120",
+      "git_blob": "5b9a01d65f37fe651c276d283559a231b39c1bce"
+    },
+    {
+      "unit_path": "check/batch16-posterior-off-diagonal.py",
+      "bytes": 10170,
+      "lf_count": 247,
+      "sha256": "bd9bfa85e029d57c8ca4edc2e2339939216870c1a0b300e9397e58220b1cfe2a",
+      "git_blob": "17cbefeaa144dea2561c4f79813614d50230fe7b"
+    },
+    {
+      "unit_path": "check/batch16-posterior-off-diagonal.json",
+      "bytes": 7211,
+      "lf_count": 248,
+      "sha256": "fc0e0de5de76a447730f677df875b08e3ddecf73f683a0793a750ba9ea95f5a8",
+      "git_blob": "c0711345afc03da472784704667c0192979ca61e"
+    }
+  ],
+  "target_semantic_read_scope": "Entire final frozen main read in [0,16900), [16900,end); all HO1-HO39 and every unnumbered argument, all constants, full source/countable limit order, actual critical geometry, relative deficit and comparison boundaries. Entire source ledger, entire development record, complete checker and saved output read. Freeze wrapper read without its repeated full main string, which was compared byte-for-byte with the actual independently fully read main.",
+  "local_sources": [
+    {
+      "unit_path": "work/allocation-directional-laplace.md",
+      "bytes": 15735,
+      "lf_count": 260,
+      "sha256": "8e8690fa3dfc5496ce5eb97654b798e385b3c59b439d2e2f49170484f985ef36",
+      "git_blob": "cf9f9bd99ef60932fd6b06c664d91444eefe5314",
+      "reviewer_actual_scope": "Fresh complete main or complete designated review, every paragraph and display; adopted only original-law first-root Wick and one-source bounds including repeated source labels."
+    },
+    {
+      "unit_path": "msg/allocation-directional-laplace-review.md",
+      "bytes": 15662,
+      "lf_count": 160,
+      "sha256": "39792bc9b3b96169fd72a58be966c8920224d5ccfc31e8c79f005bc775f80074",
+      "git_blob": "5a2f8c83c893ecc4b27e4798f6192a680409cd9a",
+      "reviewer_actual_scope": "Fresh complete main or complete designated review, every paragraph and display; adopted only original-law first-root Wick and one-source bounds including repeated source labels."
+    },
+    {
+      "unit_path": "work/batch15-posterior-fk-incidence.md",
+      "bytes": 32928,
+      "lf_count": 482,
+      "sha256": "38d0ad8189c1c9f8c6c9b2e9f4c07e96faed467a6807ce4f9012b171231857dc",
+      "git_blob": "e7cf375ba75829283b56751de12981ef8940a61a",
+      "reviewer_actual_scope": "Fresh complete canonical main or complete review, main ranges [0,16600), [16600,end), review ranges [0,16800), [16800,end). Original q-only kernel, grouped-record and limit scope checked; no fresh review vote for every FK ancestor."
+    },
+    {
+      "unit_path": "msg/batch15-posterior-fk-incidence-review.md",
+      "bytes": 33598,
+      "lf_count": 274,
+      "sha256": "70614cde43e7ac15f87227d32d59f98afa148b32213c4fd17c987a26d141dfd5",
+      "git_blob": "e548914b358d69d2551c7d3876e5209edf773cd3",
+      "reviewer_actual_scope": "Fresh complete canonical main or complete review, main ranges [0,16600), [16600,end), review ranges [0,16800), [16800,end). Original q-only kernel, grouped-record and limit scope checked; no fresh review vote for every FK ancestor."
+    },
+    {
+      "unit_path": "work/batch15-relative-deficit-capture.md",
+      "bytes": 24714,
+      "lf_count": 398,
+      "sha256": "fdb09bd0a7a06ede11d68f9fa9bda056f25f0064c1fc0b350b9ad4c7521c87b1",
+      "git_blob": "6ab7dd5a4b84df8275e6c5e7d1bee2a661c3b7f6",
+      "reviewer_actual_scope": "Retained complete reading during this reviewer magnetic formation, before its own freeze; exact identity unchanged. During this review, LC main lines 125-209 were additionally displayed alone and read completely after an overbroad routing display truncated unused later text. Adopt actual HO32/HO39 relative deficit and Gaussian source normalization only."
+    },
+    {
+      "unit_path": "msg/batch15-relative-deficit-capture-review.md",
+      "bytes": 35023,
+      "lf_count": 362,
+      "sha256": "ebee36acef21a57267b8caed2335db18fe65e7dfd3b9f5dfe56e53fdee29df89",
+      "git_blob": "7e994e300933639d36f3e24ab14146bbbbc5c3b8",
+      "reviewer_actual_scope": "Retained complete reading during this reviewer magnetic formation, before its own freeze; exact identity unchanged. During this review, LC main lines 125-209 were additionally displayed alone and read completely after an overbroad routing display truncated unused later text. Adopt actual HO32/HO39 relative deficit and Gaussian source normalization only."
+    },
+    {
+      "unit_path": "work/batch15-spatial-magnetic-response.md",
+      "bytes": 24531,
+      "lf_count": 398,
+      "sha256": "0325b79f5b61f358f6d1fdab30d575b72dff853bc34b4a6fc194c36474a3cb16",
+      "git_blob": "656b67288e43c8fc86d6941276f735e669c8e25b",
+      "reviewer_actual_scope": "Retained full main reading during magnetic formation; source-law/current-domain and physical magnetic interfaces, no replay."
+    },
+    {
+      "unit_path": "msg/batch15-spatial-magnetic-response-review.md",
+      "bytes": 30409,
+      "lf_count": 261,
+      "sha256": "61d0be5da3c4b4529416a9a63565e7f6e497c54c13f2c83ce97f7d1c80bb1093",
+      "git_blob": "5cde7cfea6c519605999623dbed33be7e1d0fcf0",
+      "reviewer_actual_scope": "Retained complete designated review reading during magnetic formation; no new ancestor vote."
+    }
+  ],
+  "remote_sources": [
+    {
+      "archive": "input/batch16-posterior-peer-intake.json",
+      "entry_index": 0,
+      "repository": "ACACIA0047/ising-model",
+      "ref": "3574fcc6fcd9a6843a62c0be5bbbef6c3176560b",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/nonlocal-compression-and-odd-even-deficit.md",
+      "bytes": 18199,
+      "lf_count": 239,
+      "sha256": "3b847a2b2a0efe7254cf7f1a150084d02a00a3633d6859261fd13935cefc26d3",
+      "git_blob": "7481feefb0ca3c806e62b6d1a25b22929cf0478c",
+      "reviewer_actual_scope": "Fresh complete canonical NLC main or complete review read. Main navigation-only reconstruction independently authenticated."
+    },
+    {
+      "archive": "input/batch16-posterior-peer-intake.json",
+      "entry_index": 1,
+      "repository": "ACACIA0047/ising-model",
+      "ref": "3574fcc6fcd9a6843a62c0be5bbbef6c3176560b",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-nonlocal-compression-and-odd-even-deficit.md",
+      "bytes": 20608,
+      "lf_count": 139,
+      "sha256": "ac5f1acd254e4033e887a800f2eea79cf3628be029b29e2382f8bef6b832c83f",
+      "git_blob": "e4df46cdc237277b974d276f9a4b9ddbf8622e80",
+      "reviewer_actual_scope": "Fresh complete canonical NLC main or complete review read. Main navigation-only reconstruction independently authenticated."
+    },
+    {
+      "archive": "input/batch16-posterior-raw-spin-intake.json",
+      "entry_index": 0,
+      "repository": "ACACIA0047/ising-model",
+      "ref": "3574fcc6fcd9a6843a62c0be5bbbef6c3176560b",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/raw-spin-complete-overlap-budget.md",
+      "bytes": 32790,
+      "lf_count": 448,
+      "sha256": "0f5ece58fab0d4206de00586851c9b18beffc0c15f30db130bdfd81272c12b5c",
+      "git_blob": "2e42e0748c8757cfe099e0e44734b3fbd59c19ef",
+      "reviewer_actual_scope": "Fresh complete RS canonical main or complete review read. Main ranges [0,16400), [16400,end); review ranges [0,20000), [20000,end), including canonical binding section 14. Prior raw-spin budget and separate adaptive cost checked for attribution, not a premise of HO."
+    },
+    {
+      "archive": "input/batch16-posterior-raw-spin-intake.json",
+      "entry_index": 1,
+      "repository": "ACACIA0047/ising-model",
+      "ref": "3574fcc6fcd9a6843a62c0be5bbbef6c3176560b",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-raw-spin-complete-overlap-budget.md",
+      "bytes": 39761,
+      "lf_count": 332,
+      "sha256": "3cbf743021218c653c20346a767cd6d0b757849bdb3aaa65bcc2d6ef2f4ae95a",
+      "git_blob": "fdfcf16a71754a29978bb722790554c38844914a",
+      "reviewer_actual_scope": "Fresh complete RS canonical main or complete review read. Main ranges [0,16400), [16400,end); review ranges [0,20000), [20000,end), including canonical binding section 14. Prior raw-spin budget and separate adaptive cost checked for attribution, not a premise of HO."
+    },
+    {
+      "archive": "input/batch16-posterior-raw-spin-intake.json",
+      "entry_index": 2,
+      "repository": "ACACIA0047/ising-model",
+      "ref": "3574fcc6fcd9a6843a62c0be5bbbef6c3176560b",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/relative-binder-random-spin-queries.md",
+      "bytes": 20932,
+      "lf_count": 353,
+      "sha256": "4c50485cbc558980d824958bfa2b1a8a9856c9bd204473532213fef6cb2dac7a",
+      "git_blob": "c075a6c95e3f36cea42518b1eff70d98efdc7fd5",
+      "reviewer_actual_scope": "Metadata/content identity authenticated only. QVL/SRT mains and reviews were not semantically read by this reviewer; author reading is not adopted as reviewer reading. No HO premise."
+    },
+    {
+      "archive": "input/batch16-posterior-raw-spin-intake.json",
+      "entry_index": 3,
+      "repository": "ACACIA0047/ising-model",
+      "ref": "3574fcc6fcd9a6843a62c0be5bbbef6c3176560b",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-relative-binder-random-spin-queries.md",
+      "bytes": 25732,
+      "lf_count": 227,
+      "sha256": "ed9bda3c3afd79afc183f5dad9aae10590275cd8331c0aa922e7c31ea0df5eb4",
+      "git_blob": "aea8fa5b56ddce7d031a7d9c028ee533f9a10a26",
+      "reviewer_actual_scope": "Metadata/content identity authenticated only. QVL/SRT mains and reviews were not semantically read by this reviewer; author reading is not adopted as reviewer reading. No HO premise."
+    },
+    {
+      "archive": "input/batch16-posterior-raw-spin-intake.json",
+      "entry_index": 4,
+      "repository": "ACACIA0047/ising-model",
+      "ref": "3574fcc6fcd9a6843a62c0be5bbbef6c3176560b",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/proper-q-ordinary-variance-loss-and-fresh-spin-transfer.md",
+      "bytes": 29130,
+      "lf_count": 283,
+      "sha256": "2691a54a647b27c509f655b0e3c7ba09ae4fd132b442549bb5582ef9a3465089",
+      "git_blob": "92af75752b294649c1f3054d5feccca2a93c0e18",
+      "reviewer_actual_scope": "Metadata/content identity authenticated only. QVL/SRT mains and reviews were not semantically read by this reviewer; author reading is not adopted as reviewer reading. No HO premise."
+    },
+    {
+      "archive": "input/batch16-posterior-raw-spin-intake.json",
+      "entry_index": 5,
+      "repository": "ACACIA0047/ising-model",
+      "ref": "3574fcc6fcd9a6843a62c0be5bbbef6c3176560b",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-proper-q-ordinary-variance-loss-and-fresh-spin-transfer.md",
+      "bytes": 21996,
+      "lf_count": 124,
+      "sha256": "0e2ce64c0560205005730f9dc25a63533bbab5fcd029904ff671e49e600112f1",
+      "git_blob": "c415b983e0ea8c2d0ed2e74e1c2ab47b619851ac",
+      "reviewer_actual_scope": "Metadata/content identity authenticated only. QVL/SRT mains and reviews were not semantically read by this reviewer; author reading is not adopted as reviewer reading. No HO premise."
+    },
+    {
+      "archive": "input/batch16-posterior-sparse-intake.json",
+      "entry_index": 0,
+      "repository": "ACACIA0047/ising-model",
+      "ref": "3574fcc6fcd9a6843a62c0be5bbbef6c3176560b",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/complete-sparse-cubic-projection.md",
+      "bytes": 29066,
+      "lf_count": 552,
+      "sha256": "324b93ac22ecdd49f5b163e52ae5367c60e6a5334e4fb9c4ffe2e8987a71bf8e",
+      "git_blob": "04b79d88514cb2a13f20395c275cd8e76dab9f8a",
+      "reviewer_actual_scope": "Fresh actual first 5500 Unicode characters read only, for experiment and deduplication boundary. Remainder and reviews not read or adopted."
+    },
+    {
+      "archive": "input/batch16-posterior-sparse-intake.json",
+      "entry_index": 1,
+      "repository": "ACACIA0047/ising-model",
+      "ref": "3574fcc6fcd9a6843a62c0be5bbbef6c3176560b",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/sparse-mask-complete-linear.md",
+      "bytes": 24527,
+      "lf_count": 415,
+      "sha256": "3136ae73105e64c16e8a10f17ad9010a63d6b462e975310b58cb3bdf4dc279b1",
+      "git_blob": "55e1aebcdd1b824d8db30dbae972cb45411ad440",
+      "reviewer_actual_scope": "Fresh actual first 5500 Unicode characters read only, for experiment and deduplication boundary. Remainder and reviews not read or adopted."
+    },
+    {
+      "archive": "input/batch16-posterior-sparse-intake.json",
+      "entry_index": 2,
+      "repository": "ACACIA0047/ising-model",
+      "ref": "3574fcc6fcd9a6843a62c0be5bbbef6c3176560b",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/sparse-row-norm.md",
+      "bytes": 7995,
+      "lf_count": 212,
+      "sha256": "a9f1cf590c49dbba07489c0f8557275e0ac9954f429db622865a238b70a77e83",
+      "git_blob": "c9e9e7eb50a441dd914eb8ece2d5d3829bce50ae",
+      "reviewer_actual_scope": "Fresh actual first 5500 Unicode characters read only, for experiment and deduplication boundary. Remainder and reviews not read or adopted."
+    },
+    {
+      "archive": "input/batch16-posterior-sparse-intake.json",
+      "entry_index": 3,
+      "repository": "ACACIA0047/ising-model",
+      "ref": "3574fcc6fcd9a6843a62c0be5bbbef6c3176560b",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/sparse-observation-equivalence.md",
+      "bytes": 21394,
+      "lf_count": 356,
+      "sha256": "90b602c79259ad5b985f33e1be90400c46b7d74a91bd696524541df6eb8654e9",
+      "git_blob": "ce911f807040958e116d17113ce1d529c4325006",
+      "reviewer_actual_scope": "Fresh actual first 5500 Unicode characters read only, for experiment and deduplication boundary. Remainder and reviews not read or adopted."
+    }
+  ],
+  "version_correspondence": {
+    "NLC": {
+      "canonical_entry": "input/batch16-posterior-peer-intake.json#0",
+      "exact_removed_text": "Publication navigation: [NLC batch report](../output/continuation-nonlocal-compression-2026-10-09.md) · [complete nonauthor review](review-nonlocal-compression-and-odd-even-deficit.md) · [four exact frozen originals](../input/nonlocal-compression-intake/frozen-manuscripts.json). Only this navigation was added; original OC labels, author/reviewer text and historical status remain unchanged.\n\n",
+      "reconstructed_original_identity": {
+        "bytes": 17803,
+        "lf_count": 237,
+        "sha256": "740ae1d0b49afaee1b8c39b4577c962ff58f1d9d79be5528fc5d97553261fb4c",
+        "git_blob": "9ad43d6e5f2f9d5dd952c7f9fa20a56300ac9f9f"
+      },
+      "embedded_original_exactly_equal": true,
+      "derivation": "Delete only canonical LF3 publication-navigation paragraph and LF4 blank line. Derived original is not represented as independently fetched. Actual complete canonical review names precisely this original."
+    },
+    "RS": {
+      "canonical_entry": "input/batch16-posterior-raw-spin-intake.json#0",
+      "canonical_main_sha256": "0f5ece58fab0d4206de00586851c9b18beffc0c15f30db130bdfd81272c12b5c",
+      "review_section": "14. Same-reviewer actual canonical binding",
+      "derived_raw_identity": {
+        "bytes": 31820,
+        "lf_count": 448,
+        "sha256": "bfd186846701c0d8542a3e5c54b8bb77140db6769b6a36371a4f1ee21530fd06",
+        "git_blob": "1da2951eeccd5978df3821f4ba189b7665de24ab"
+      },
+      "derivation": "Remove only the publication/history suffixes appended to canonical LF3 and LF448, preserving each full original line and LF. Derived raw matches accepted author-v3 identity; no separate raw fetch claimed. The separately named reversible-map object was not fetched.",
+      "exact_removed_suffix_LF3": " The canonical links the [complete nonauthor review](review-raw-spin-complete-overlap-budget.md), which found no required mathematical, normalization, source-attribution or scope correction. Statements above about a pending review describe the author freeze; the completed review and subsequent immutable-object preservation are separate later acts.",
+      "exact_removed_suffix_LF448": " This final paragraph records the original author freeze and its then-current source/execution scope. The exact raw was subsequently saved as 1da2951eeccd5978df3821f4ba189b7665de24ab and fully read back at 2026-10-09 08:11:04 UTC. Its separately actual complete raw-review prefix is ca67489dc768378451bc51ec4d384b06fcf6bb5d, 36017 B /309 literal LF, SHA-256 69119d55c4d7a1774a166510b2093c96088025d80e8f862c2d2ac1279a287401, read back at 2026-10-09 08:21:37 UTC. Canonical binding and repository path/tree/commit/ref publication are distinct later operations. No later theorem is inserted as a premise of the frozen proof.",
+      "derived_complete_review_prefix": {
+        "bytes": 36017,
+        "lf_count": 309,
+        "sha256": "69119d55c4d7a1774a166510b2093c96088025d80e8f862c2d2ac1279a287401",
+        "git_blob": "ca67489dc768378451bc51ec4d384b06fcf6bb5d"
+      },
+      "review_prefix_derivation": "First declared 36017 UTF-8 bytes of the actual canonical review; exact accepted review-prefix hash matches. Entire canonical review, including that prefix and section 14, was semantically read."
+    }
+  },
+  "formation_independence": "This reviewer independently formed and froze its MC manuscript before the HO assignment and before reading any HO proof. No HO matching, cycle, denominator, amplitude, geometry, limit or repair step was supplied during author formation. Root supplied task and frozen identities and review-risk navigation only. Shared earlier MR/LC source framework is disclosed and is not HO formation participation.",
+  "own_preexisting_freeze": {
+    "unit_path": "input/batch16-magnetic-author-freeze.json",
+    "bytes": 51822,
+    "lf_count": 67,
+    "sha256": "1240cdc47e69146a3bd12d4b73f99a9df904fb56a6a282ee39a02ba20fb9a9bb",
+    "git_blob": "309624d7389286e2a9458319e40eb37e9bb93226"
+  },
+  "mathematical_programs_executed": [],
+  "checker_read_scope": "Complete new 10170-byte code and complete 7211-byte saved output read; no run, import or helper execution. File-identity and source-correspondence scripts only.",
+  "display_limitations": "One overbroad LC rg output truncated unused text; final adopted LC125-209 was subsequently read alone, and entire LC had already been read in this same branch. One peer metadata display accidentally included a nested original body and was truncated; complete NLC/RS bodies were separately fully displayed afterward. One combined primary display truncated; saved receipt lines 33-70 were subsequently displayed alone and fully read. No full-read claim rests on the truncated outputs.",
+  "completed_review": {
+    "unit_path": "msg/batch16-review-posterior-off-diagonal.md",
+    "bytes": 36575,
+    "lf_count": 303,
+    "sha256": "01a27f3e054bba77213be317636b164fb22d8878a973a264aa0a8cbd50ea61a2",
+    "git_blob": "2f6f120fd96ad5fb925ce5c20a87267b1f557c15"
+  },
+  "verdict": "PASS for the complete original frozen HO1-HO39 manuscript, all unnumbered arguments and its stated scopes. Zero required author amendments.",
+  "review_readback": "Entire review draft read in [0,18200), [18200,end), followed only by a scope clarification that some sparse predecessors impose extra two-point hypotheses, a set-minus math-format clarification and the terminal author-preservation status sentence. All three exact edits inspected during this finalization.",
+  "final_author_preservation_check": {
+    "freeze_sha256": "fec301e77a675f6d3e9b484c2416fca25eae36ed4a91894937a45413c4ba4f47",
+    "original_frozen_main_equals_actual": true,
+    "main_and_all_seven_supports_match_author_freeze": true,
+    "author_files_modified_by_reviewer": []
+  },
+  "review_structure": {
+    "display_math_pairs": 26,
+    "inline_math_pairs": 11,
+    "local_links_resolve": 15,
+    "no_unexpected_ascii_controls": true
+  }
+}

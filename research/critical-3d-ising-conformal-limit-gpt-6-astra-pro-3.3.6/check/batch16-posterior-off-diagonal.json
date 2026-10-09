@@ -1,0 +1,248 @@
+{
+  "schema": "ising-3.3.6-batch16-posterior-off-diagonal-check-v1",
+  "status": "PASS",
+  "design": "One induced 2 by 3 cubic-lattice ladder with seven nonuniform positive finite couplings; full six-site nonuniform source; full hard observer plus one mixed-channel design with independent amplitude metadata and one grouped repeated physical site.",
+  "spin_states": 64,
+  "original_spin_pairs": 4096,
+  "hard_q_atoms": 64,
+  "mixed_amplitude_cases": 8,
+  "mixed_sign_atoms": 512,
+  "vertices": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      2,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      1,
+      1,
+      0
+    ],
+    [
+      2,
+      1,
+      0
+    ]
+  ],
+  "edges": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      2,
+      5
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      4,
+      5
+    ]
+  ],
+  "tanh_couplings": [
+    "1/256",
+    "1/128",
+    "3/256",
+    "1/256",
+    "1/128",
+    "3/256",
+    "1/256"
+  ],
+  "source_weights": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "C": "415641508469685229/4503599639953984",
+  "geometric_row": "355163832454153/18014398559815936",
+  "geometric_trace": "143620843636717180932064542801/162259277735949234543469099778048",
+  "max_off_diagonal": "824642111360/70368744374281",
+  "rho_upper": "1/4",
+  "trace_upper": "1/8",
+  "safe_rational_constants": {
+    "density_lower": "13/14",
+    "K0": "42677677/35785425",
+    "K1": "17364128/2752725"
+  },
+  "cycle_coefficient_checks": {
+    "0": {
+      "squarefree": {
+        "float": 1.0,
+        "numerator_bits": 1,
+        "denominator_bits": 1,
+        "sha256_of_exact_fraction": "253d950f11ebdbeb4c2d54c57803deb69869b832a2e03010620d462a85d15290"
+      },
+      "closed_walk_majorant": {
+        "float": 1.0,
+        "numerator_bits": 1,
+        "denominator_bits": 1,
+        "sha256_of_exact_fraction": "253d950f11ebdbeb4c2d54c57803deb69869b832a2e03010620d462a85d15290"
+      }
+    },
+    "2": {
+      "squarefree": {
+        "float": 0.00044256589096383414,
+        "numerator_bits": 97,
+        "denominator_bits": 109,
+        "sha256_of_exact_fraction": "dc9c0f7d23f1f2447fe01d667812ee4aac2df2752b4bec90332cce88fdb0328e"
+      },
+      "closed_walk_majorant": {
+        "float": 0.00044256589096383414,
+        "numerator_bits": 97,
+        "denominator_bits": 109,
+        "sha256_of_exact_fraction": "dc9c0f7d23f1f2447fe01d667812ee4aac2df2752b4bec90332cce88fdb0328e"
+      }
+    },
+    "4": {
+      "squarefree": {
+        "float": 5.31129551268874e-08,
+        "numerator_bits": 161,
+        "denominator_bits": 186,
+        "sha256_of_exact_fraction": "b00df347e3bb5753d30fdc76606a911a9ca0c63af97dfd2aa80a99042170030b"
+      },
+      "closed_walk_majorant": {
+        "float": 1.5396168455555618e-07,
+        "numerator_bits": 194,
+        "denominator_bits": 217,
+        "sha256_of_exact_fraction": "eee49b53f7062f0f403e9a5504ac8f9db2b5dc3513e096f933a11555eb7b5f2b"
+      }
+    },
+    "6": {
+      "squarefree": {
+        "float": 9.105377364859093e-13,
+        "numerator_bits": 237,
+        "denominator_bits": 277,
+        "sha256_of_exact_fraction": "aa220511fc42035a084bb605b2f198f3630d7b1d5eaa62e19abe6044f72f4271"
+      },
+      "closed_walk_majorant": {
+        "float": 4.982327245316896e-11,
+        "numerator_bits": 290,
+        "denominator_bits": 325,
+        "sha256_of_exact_fraction": "39808c4a51162dc4e1a7c3673bdd53d002101b8b6874e9fa8419c7bb1aac7b99"
+      }
+    }
+  },
+  "hard": {
+    "energy": {
+      "float": 0.27947476943386523,
+      "numerator_bits": 372,
+      "denominator_bits": 374,
+      "sha256_of_exact_fraction": "d7683e3c847eddf288a92b0c124adb7b87a47cf7629ee5323fb17df92b10dcc4"
+    },
+    "error": {
+      "float": 5.7675871910639e-09,
+      "numerator_bits": 562,
+      "denominator_bits": 590,
+      "sha256_of_exact_fraction": "57678d1e5a20b10cb1d8f85ee713199a74e8acfdec4a9ee27bd96c009bb892a3"
+    },
+    "allocation": {
+      "float": 0.27949878575897974,
+      "numerator_bits": 228,
+      "denominator_bits": 230,
+      "sha256_of_exact_fraction": "8de3c3942acdd230e0e00d588f025860b2f2f5272088d59424f947aa7931fe1b"
+    },
+    "chi_square": {
+      "float": 4.5870195748294574e-08,
+      "numerator_bits": 192,
+      "denominator_bits": 217,
+      "sha256_of_exact_fraction": "1cd1cb0d589ce0e4305e92372ca8721cbfcadaa58a749240bd0674c3e42c6484"
+    },
+    "linear_energy": {
+      "float": 0.2795228078516815,
+      "numerator_bits": 333,
+      "denominator_bits": 335,
+      "sha256_of_exact_fraction": "8da650bbafc09dbdf10993c56999b9cd3a0060e2d2184ecb981c433bc25ab920"
+    },
+    "numerator_ref": {
+      "float": 0.2794988059180862,
+      "numerator_bits": 228,
+      "denominator_bits": 230,
+      "sha256_of_exact_fraction": "0f681e924a24247a7ba3fbd41f86bc05c1fb45b4490b2ffda1033a302c4b71c9"
+    },
+    "high_ref": {
+      "float": 2.0159106416207333e-08,
+      "numerator_bits": 203,
+      "denominator_bits": 229,
+      "sha256_of_exact_fraction": "fffb0a68e9093b8d284ee670cc0a6fb4996f99fc3f0896f483305d28083aea8b"
+    }
+  },
+  "mixed": {
+    "energy": {
+      "float": 0.2495211483744032,
+      "numerator_bits": 12448,
+      "denominator_bits": 12450,
+      "sha256_of_exact_fraction": "27f4f163c63c957102ad9e4d4702d6ad054be71754d8f3afe0cef27dbd6e8840"
+    },
+    "error": {
+      "float": 1.4282451739214293e-09,
+      "numerator_bits": 12635,
+      "denominator_bits": 12664,
+      "sha256_of_exact_fraction": "34563ddb6078e1558dcdac8cec6846764344b6aaf4941d2450da70795e7199ba"
+    },
+    "allocation": {
+      "float": 0.2495310296920723,
+      "numerator_bits": 234,
+      "denominator_bits": 236,
+      "sha256_of_exact_fraction": "0931eecec59111517839fe0266bb7aab9b56ecec75ce1956413b36983289f9e7"
+    },
+    "chi_square": {
+      "float": 1.083508274463182e-08,
+      "numerator_bits": 197,
+      "denominator_bits": 223,
+      "sha256_of_exact_fraction": "d4a8de2153b406077a64f900769b6cc267436dbbd01329b12b9de4531cbb13b7"
+    },
+    "linear_energy": {
+      "float": 0.24954091243798657,
+      "numerator_bits": 339,
+      "denominator_bits": 341,
+      "sha256_of_exact_fraction": "2655e083ba022a4e1ef5918b2926cfc9ea1ec0126d560542204136584266021c"
+    },
+    "numerator_ref": {
+      "float": 0.24953103385980674,
+      "numerator_bits": 241,
+      "denominator_bits": 243,
+      "sha256_of_exact_fraction": "209e3d0e03b162b5aecca7136a91f0acb2fae77aa767cff7159dfcdb56ec9e91"
+    },
+    "high_ref": {
+      "float": 4.167734448971129e-09,
+      "numerator_bits": 211,
+      "denominator_bits": 239,
+      "sha256_of_exact_fraction": "85be02b487b8f5dceca4c1e5888ef342e32f7567b1abda593df9872f6394d7b1"
+    }
+  },
+  "grouped_reliability": "11/35",
+  "verification_boundary": "Every original density and source insertion was checked against a separate spin-pair enumeration followed by coordinate stochastic kernels. All assertions use exact fractions and conservative rational upper constants. No critical model simulation, exponent fit, old checker, or nonlocal compression test was run. The finite check does not prove the all-graph series argument or critical-scale passage."
+}
