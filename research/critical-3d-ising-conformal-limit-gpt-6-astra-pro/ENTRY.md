@@ -2,11 +2,23 @@
 
 This existing unit studies the unchanged [full critical 3D Ising conformal-limit problem](input/problem.md). Its identity is **Ising 3.3.1** and its directory remains `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro`. Every other unit is equal-status evidence and read-only from this task. **All original O1–O5 remain open.**
 
-Start with the [current research plan](input/research-plan.json), [P41 handoff](output/ns-first-arrival-and-source-flow-2026-10-09.md) and [P26 frontier](work/continuation-frontier-p26-2026-10-08.md). The [generated status](output/status.md) contains the complete current proof map; the [catalogue](CATALOG.md) indexes all retained files. Historical proofs, corrections and publication receipts remain available there and in Git history.
+Start with the [current research plan](input/research-plan.json), [P42 handoff](output/ns-terminal-square-response-and-transfer-2026-10-09.md) and [P26 frontier](work/continuation-frontier-p26-2026-10-08.md). The [generated status](output/status.md) contains the complete current proof map; the [catalogue](CATALOG.md) indexes all retained files. Historical proofs, corrections and publication receipts remain available there and in Git history.
 
 ## The original proposition
 
 The model is the infinite-volume free zero-field nearest-neighbor Ising state at beta_c on Z^3, with unit coupling. It requires one fixed exponent 1/2 < Delta_sigma < 1 and one fixed positive amplitude, convergence along every real mesh to a real tempered field with all Schwartz mixed moments, non-Gaussianity, the full scalar OS/clustering conjunction, and a smooth separated correlation hierarchy with normalized two-point function and every permitted Möbius map, including special conformal transformations. Variance normalization, a selected sequence, an auxiliary finite graph or a conditional field theorem does not close that conjunction.
+
+## P42: actual terminal nonlinear/square response and the graph-transfer boundary
+
+[NQ](work/ns-terminal-nonlinear-square-response.md) and [DG](work/observed-core-deletion-transfer-guard.md) have a [complete new independent nonauthor review](work/review-p42-terminal-square-response-and-transfer.md). All four frozen proof/ledger targets are freshly fully read: NQ233/312 and DG129/187 LF. Root is coauthor of both and supplies no independent vote. Only the stated terminal upper budgets and finite general-transfer counterexamples pass; all original O1-O5 remain open.
+
+True padding contains the entire actual core and retains one record-selected queried endpoint with probability eta=t^2. It pays the full nonlinear maximum, including repeated marks, empty trace and isolated direct terms: E_mu[ell+(1-eta)b+eta c]<=delta. Same-graph DSS conditional covariance gives E|E[M^2|B]-V_H|<=2P(B); its real-field log-mgf and explicit tail bound give complete squared response <=min(2,16x log(e/x)). Actual answered-loss completion preserves all labels and j, giving the corresponding original completed upper means. No arbitrary whole-D nonlinear thinning or positive capture is proved.
+
+All original prefix sources fit the final physical core, with a post-source needing at most one queried endpoint. That support fact does not remove g_Hk(S)^-1 or the target-dependent h. NQ24 restores the actual future edges and keeps their mixed third cumulants; ordinary variance loss pays a different two-variable covariance. A final source correlation may vanish without its unnormalized quadratic response vanishing. The actual normalized weighted mean remains unpaid.
+
+DG gives self-contained fixed-coupling finite path calculations refuting a general prediction/even-source-response transfer by final prediction plus free-deletion variance loss. Strictly positive coefficients and connected-core/two-deletion versions are included at their exact quantifiers; the old single-edge guard is credited. These graphs do not realize actual NS sampling or full Gaussian weights and are not counterexamples to the original critical model. The separate fixed-total genealogy-coloring test stopped without payment and remains an unadopted author checkpoint.
+
+This is the bounded reassessment of the proposed terminal-to-prefix conversion. Continue on its exact original weighted expression, RI signed balance or FT actual s/r/j cost, without another hypothesis menu. All-unit current navigation and later peer333 AR one-point-IIC report are archived with actual read ranges and no new peer proof adoption. The fixed-L original-plane fine-count KL remains the sole challenger.
 
 ## P41: actual full-pool response and source-flow matching costs
 

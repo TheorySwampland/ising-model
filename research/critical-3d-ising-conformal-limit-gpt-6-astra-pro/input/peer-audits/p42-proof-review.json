@@ -1,0 +1,811 @@
+{
+  "schema": "ising-p42-complete-independent-nonauthor-review-v1",
+  "unit": "Ising 3.3.1",
+  "reviewer": "/root/p42_nonauthor_review",
+  "status": "final_frozen_nonauthor_review",
+  "review_date_utc": "2026-10-09T08:41:50.708254+00:00",
+  "verdict": "PASS",
+  "scope": "Exact bounded NQ1-NQ24 and DG3-DG10, including the general finite-transfer refutations of DG1? and DG2?; original O1-O5 open.",
+  "independence": {
+    "reviewer_contributed_candidate": false,
+    "reviewer_contributed_mathematical_repair": false,
+    "root_is_coauthor_not_independent_vote": true,
+    "other_contributors": [
+      "/root/p42_active_response",
+      "/root/p42_signed_bridge"
+    ],
+    "author_files_modified": false,
+    "prior_reviews_modified": false,
+    "canonical_or_peer_files_modified": false,
+    "remote_mutation": false
+  },
+  "subjects": [
+    {
+      "label": "NQ",
+      "authors": [
+        "/root",
+        "/root/p42_active_response"
+      ],
+      "manuscript": {
+        "path": "/workspace/scratch/f437ce306642/p42-terminal-nonlinear-square-response.md",
+        "bytes": 20626,
+        "raw_LF": 233,
+        "CR_bytes": 0,
+        "sha256": "9618ddd1f313fac4f1500e4142f4d78a06cdace83973a2f1626c2989a74f65f1",
+        "git_blob_sha1": "07c53785be40b68f5c0e7ab7bebefcfcf5ce027b"
+      },
+      "ledger": {
+        "path": "/workspace/scratch/f437ce306642/p42-terminal-nonlinear-square-response-source.json",
+        "bytes": 17195,
+        "raw_LF": 312,
+        "CR_bytes": 0,
+        "sha256": "65a2d3c6884410fa7fa3b5090896cea407994c5822ef926e4fbb2c156841c4ff",
+        "git_blob_sha1": "c82ceeaed4c63bc54625f3ef43be8351d3145797"
+      },
+      "fresh_complete_manuscript_read": true,
+      "fresh_complete_ledger_read": true,
+      "reading_output_untruncated": true,
+      "author_revision_requested": false,
+      "analytic_status": "PASS at stated bounded scope"
+    },
+    {
+      "label": "DG",
+      "authors": [
+        "/root",
+        "/root/p42_signed_bridge"
+      ],
+      "manuscript": {
+        "path": "/workspace/scratch/f437ce306642/p42-observed-core-deletion-transfer.md",
+        "bytes": 9572,
+        "raw_LF": 129,
+        "CR_bytes": 0,
+        "sha256": "0ebc147a24f59d98fe0969fe29f0ac50ba5e33fed9d5978005d408012b7d2844",
+        "git_blob_sha1": "e859852d8175e0c43aee1d3bee0146b6330f86c0"
+      },
+      "ledger": {
+        "path": "/workspace/scratch/f437ce306642/p42-observed-core-deletion-transfer.json",
+        "bytes": 8779,
+        "raw_LF": 187,
+        "CR_bytes": 0,
+        "sha256": "8f3b7f4af63b39105d5482abcd9fc16e00c7599dd0f1c9b31643379def5a9684",
+        "git_blob_sha1": "7f5252ec1ddc05503f89d64d1e0eaf579b36cd8d"
+      },
+      "fresh_complete_manuscript_read": true,
+      "fresh_complete_ledger_read": true,
+      "reading_output_untruncated": true,
+      "author_revision_requested": false,
+      "analytic_status": "PASS at stated bounded scope"
+    }
+  ],
+  "analytical_check_groups": [
+    {
+      "id": "SOURCE-01",
+      "title": "Exact finite DSS input",
+      "status": "PASS",
+      "analytical_reason": "The finite setup permits nonnegative couplings and signed fields, including fixed-spin boundary limits. I checked the two-parameter induction, the nonnegative FKG coefficients, the common-parameter fractional inequalities in Lemma 2.1, and both corollary arguments. The corollary supplies the entrywise covariance comparison actually used by NQ; it supplies no Loewner order or mixed-field-ray monotonicity. These stronger claims are not used.",
+      "mathematical_repair_supplied": false
+    },
+    {
+      "id": "SOURCE-02",
+      "title": "The correction was already in the frozen author proof",
+      "status": "PASS",
+      "analytical_reason": "The official HTML after (2.2) contains cos(2h) in an intermediate maximum. That comparison fails at g=0,h>0. The frozen author proof instead uses |g-h|<=g+h and evenness/monotonicity of cosh to verify the preceding derivative sign. I independently checked this sufficient comparison. No literal error-free-primary or whole-paper PASS is issued; no new repair was supplied to the authors.",
+      "mathematical_repair_supplied": false
+    },
+    {
+      "id": "NQ-01",
+      "title": "The actual core and the selected endpoint (NQ1–NQ3)",
+      "status": "PASS",
+      "analytical_reason": "The observer is evaluated in the fresh free spin state on the actual terminal edge-deleted H_beta. The original physical core A_beta is retained even for a repeated generating mark with no queried edges. Thus C_beta=A_beta union V(F_beta) is finite and nonempty, and its endpoint maximum is well defined. P_beta is full nonlinear prediction from A_beta; Q_beta is the finite maximum of full nonlinear prediction from A_beta together with one endpoint. These are distinct from OC's positive linear cone. A maximizing endpoint is selected from the record and its deterministic spin kernel before padding or fresh spin values are sampled.",
+      "mathematical_repair_supplied": false
+    },
+    {
+      "id": "NQ-02",
+      "title": "One real padding bit pays the endpoint maximum (NQ4)",
+      "status": "PASS",
+      "analytical_reason": "SP's true padded observer contains A for every padding outcome. A queried edge to an endpoint z outside A is double-even; otherwise z would already belong to the odd exposed core. Its true padding bit has probability eta=tanh(beta)^2. On success the observer contains A union {z}, and on failure it still contains A. Conditional-expectation projection norms increase with observation sigma-fields. For a maximizing z fixed at this record, averaging these two event bounds gives (1-eta)P+eta Q. If z belongs to A, Q=P and the same formula follows. No endpoint union bound, source relabeling or artificial common observation of the whole D is used.",
+      "mathematical_repair_supplied": false
+    },
+    {
+      "id": "NQ-03",
+      "title": "Original nonlinear budget and pointwise normalization (NQ5)",
+      "status": "PASS",
+      "analytical_reason": "SP10 has the actual padding prediction term and nonnegative slack. Substituting NQ4 gives E_mu[ell+(1-eta)b+eta c]<=delta. Since P<=Q<=V_H, the expression f lies in [0,1] recordwise. Its lower bounds by b and by eta c give E_mu b<=delta and E_mu c<=min(1,delta/eta). This is an upper payment under the original one-pair terminal law. No positive nonlinear or linear capture follows from it.",
+      "mathematical_repair_supplied": false
+    },
+    {
+      "id": "NQ-04",
+      "title": "Isolated spins and the active-only variant (NQ6)",
+      "status": "PASS",
+      "analytical_reason": "An isolated observed spin is an independent fair sign and still overlaps the full target through its original coefficient. Consequently its exact contribution to prediction is w_i^2. The full core prediction decomposes into the sum of those contributions and prediction from its active part. A chosen isolated endpoint outside A similarly adds w_z^2 and still has the actual queried anchor bit. The active-only observer is a subset of the corresponding full observer, so its prediction is bounded by Q. The proof neither removes isolated target mass nor extends the one-endpoint retention factor to an arbitrary nonlinear observer on all of D.",
+      "mathematical_repair_supplied": false
+    },
+    {
+      "id": "NQ-05",
+      "title": "Conditional variance and the complete boundary-test L1 bound (NQ7–NQ9)",
+      "status": "PASS",
+      "analytical_reason": "At fixed graph and boundary pattern, the remaining source has its actual mixed-sign boundary fields. Nonnegative source contraction of the stated finite DSS comparison gives v<=W, and GKS gives W<=V_H. Thus d=V_H-v is nonnegative, bounded by V_H, and has expectation P by total variance. The centered conditional quadratic response is exactly Z=m^2-d. Hence E|Z|<=Em^2+Ed=2P. Every bounded boundary test has covariance E[ZF], and the supremum over |F|<=1 equals E|Z|. Global spin flip makes Z even, so its measurable sign is an allowed even extremizer. This is a spin-boundary statement, not an assertion that a current parity is an observed spin.",
+      "mathematical_repair_supplied": false
+    },
+    {
+      "id": "NQ-06",
+      "title": "Even sources and the sharper correction (NQ10–NQ11)",
+      "status": "PASS",
+      "analytical_reason": "For even S within the observer, GKS gives C_H(S;w)>=0 after expansion with nonnegative w_x w_y. The bounded-test estimate yields C<=2P. The ratio C/g_H(S) is asserted only for a positive source normalizer; the unnormalized estimate remains meaningful when that normalizer is zero. I also checked the sharper bound: with L=V_H-W and s=W-v, Es=P-L. The m^2 covariance is at most (1-g)P and the negative s covariance is at most (1+g)(P-L), giving 2P-(1+g)L. The prefix/source denominator is not removed by either bound.",
+      "mathematical_repair_supplied": false
+    },
+    {
+      "id": "NQ-07",
+      "title": "Same-input log-mgf, conditional Jensen and the fourth moment (NQ12)",
+      "status": "PASS",
+      "analytical_reason": "For each real u, the second derivative of log E exp(u M_w) is the variance in the actual tilted spin state. The same entrywise inequality contracted with w>=0 bounds it by the zero-field V_H. Integrating with zero initial value and derivative gives the stated subGaussian mgf for both signs of u. Conditional Jensen gives the identical bound for m. The two Chernoff bounds give the displayed tail. Because the spin law is centered and symmetric and its exact second moment is V_H, comparison of fourth-order coefficients at zero gives E M_w^4<=3V_H^2. No separate Lee–Yang or higher-Ursell assertion enters this argument.",
+      "mathematical_repair_supplied": false
+    },
+    {
+      "id": "NQ-08",
+      "title": "Tail integration and its constants (NQ13)",
+      "status": "PASS",
+      "analytical_reason": "Write x=P/V_H and Y=m^2/V_H. The pointwise inequality Y^2<=aY+Y(Y-a)_+ and the derivative of y(y-a) on y>a give the first integral in NQ13. With the tail 2 exp(-s/2), that integral is 4 exp(-a/2)(a+4). The choice a=2 log(2/x) therefore yields x[6 log(2/x)+8], and the displayed upper bound by 14x log(e/x) holds throughout 0<x<=1. This calculation uses the actual small second moment x, not only an unconditional fourth-moment constant.",
+      "mathematical_repair_supplied": false
+    },
+    {
+      "id": "NQ-09",
+      "title": "Squared conditional response, cap and zero case (NQ14)",
+      "status": "PASS",
+      "analytical_reason": "Nonnegativity of m^2 and d gives (m^2-d)^2<=m^4+d^2, and Ed^2<=V_H Ed=V_H P. Combining this with NQ13 gives the rounded 16 chi(x) bound. Conditional expectation is an L2 contraction, while E M_w^4<=3V_H^2 gives Var(M_w^2)<=2V_H^2, so the independent cap two is valid. If P=0, both m and the nonnegative d vanish almost surely and hence Z=0. The zero convention chi(0)=0 correctly closes the endpoint case.",
+      "mathematical_repair_supplied": false
+    },
+    {
+      "id": "NQ-10",
+      "title": "Finite observer maxima and original means (NQ15–NQ17)",
+      "status": "PASS",
+      "analytical_reason": "U_beta is the maximum of the individual spin expectations E|Z|, divided by 2V; X_beta is the maximum of E Z^2, divided by V^2. Neither is an expectation of a maximum over spin outcomes. Both maxima are finite recordwise. For v_0=V_H/V and q=P/V, the inequality v_0^2 chi(q/v_0)<=chi(q) has the stated direction on 0<=q<=v_0<=1. Monotonicity of chi and the maximum P<=Q give X<=min(2,16 chi(c)). Concavity and monotonicity of chi then give the exact original-mean bounds with u_R=min(1,delta/eta). No random-observer union factor appears.",
+      "mathematical_repair_supplied": false
+    },
+    {
+      "id": "NQ-11",
+      "title": "Actual answered completion and all Holder powers (NQ18–NQ19)",
+      "status": "PASS",
+      "analytical_reason": "The density j_beta is computed from the true answered increments L_k-L_{k+1}, original target prior, original nu and the original predictable selector. Its terminal pushforward is j_beta mu, without normalization to a probability. OC supplies the initial xi domination for these actual losses. Applying its stated initial Lp bound to scores f,b,c,U and X/2 gives each displayed factor and exponent in NQ19, including the factor two and min(1,8 chi(u_R)) for X. The exponent r=1-1/p and constant B_p require precisely the original IP-H family. There is no late-source moment assumption, predictable-compensator substitution inside a terminal observable, or change in the retained n_A.",
+      "mathematical_repair_supplied": false
+    },
+    {
+      "id": "NQ-12",
+      "title": "Prefix sources fit the final core plus one endpoint (NQ20)",
+      "status": "PASS",
+      "analytical_reason": "The residual sources are the original physical marks symmetric-differenced with boundaries of queried odd edges. Every such endpoint and original mark belongs to the final physical core by the original one-core exploration construction. A query root is charged in an original color, and hence also lies in that final core. Therefore both possible first post-sources fit A_beta union {v_k}. The other endpoint belongs to C_beta because its edge is genuinely queried in the complete record. This is containment in a finite observer, not an assertion that every source vertex has positive degree in the final graph or that its final source correlation is positive.",
+      "mathematical_repair_supplied": false
+    },
+    {
+      "id": "NQ-13",
+      "title": "A genuine odd probe and its exact energy (NQ21)",
+      "status": "PASS",
+      "analytical_reason": "For even S, multiplication of a nonnegative spin block by sigma_S gives an odd boundary function. Since sigma_S^2=1, its squared norm is exactly V_H(a). Expanding its overlap with M_w gives the stated source correlations with all repeated indices reduced modulo two; nonnegative coefficients and GKS give the nonnegative sign. Cauchy–Schwarz against the conditional predictor gives the score bound by P_H(B)/V. The actual spin arguments of the probe must be within an active observer to call it a D-supported observation; the full-observer calculation retains isolated contributions. This proves no positive original mean of that score and does not turn the even source ratio into a spin likelihood.",
+      "mathematical_repair_supplied": false
+    },
+    {
+      "id": "NQ-14",
+      "title": "One-edge covariance change and the minus product term (NQ22)",
+      "status": "PASS",
+      "analytical_reason": "On H_{r+1}, the edge-restoration density is 1+a_r(epsilon_r-gamma_r). Expanding its first and mixed moments gives the covariance difference a_r kappa(B,T,epsilon_r)-a_r^2 Cov(B,epsilon_r)Cov(T,epsilon_r). The bracket linear in a_r is exactly the centered mixed third cumulant, with no factor missing. Taking B=M_w^2 and T=sigma_S yields NQ22 on the graph after deleting that edge. GKS makes both factors in the negative product nonnegative. It gives no sign or ordinary-loss estimate for the mixed third cumulant.",
+      "mathematical_repair_supplied": false
+    },
+    {
+      "id": "NQ-15",
+      "title": "True future edges, frozen source and target restriction (NQ23–NQ24)",
+      "status": "PASS",
+      "analytical_reason": "The source S is frozen at prefix k while the actual future NS edges are deleted. The ordinary variance changes telescope to V_{H_k}-V_{H_beta}<=V ell_beta. Covariance changes also telescope, but with the mixed cumulants retained. Dividing that identity by the feasible prefix normalizer g_{H_k}(S) gives NQ24. The final source normalizer is not substituted and can vanish. Thus NQ19 does not pay the inverse-prefix-normalizer terminal term or the weighted mixed-cumulant sum. In an actual target-selected completion, h_beta(x,y,k), its index restriction and CR flags depend on the targets. The unrestricted bulk contraction cannot replace this weighted sum; the stated per-target version keeps those weights. No absolute integrability of the expanded signed sum is asserted.",
+      "mathematical_repair_supplied": false
+    },
+    {
+      "id": "NQ-16",
+      "title": "Fixed critical passage and full Gaussian restoration",
+      "status": "PASS",
+      "analytical_reason": "At each fixed complete critical record, the observers and all removed edge sets are finite. SP/KS provide the original finite record and fixed-deletion spin interfaces at their declared scopes. For finite source support, finite boundary-pattern probabilities and spin moments pass through genuine outer free boxes; finite energy keeps each fixed pattern positive. Thus the conditional formulas and the finite-field comparison pass without silently changing the boundary law. At fixed real R, the Gaussian is in l1, so the source sums, their squares and their fixed-parameter exponential tilts converge uniformly over spin configurations. Conditional expectation is a contraction. The finite recordwise maxima therefore pass as stated, and bounded normalized scores permit the actual original and OC means. NQ22–NQ24 are finite sums on each complete record. No mean lifetime, uniform growing-record estimate, new scale selection or discontinuous-threshold passage is assumed.",
+      "mathematical_repair_supplied": false
+    },
+    {
+      "id": "DG-01",
+      "title": "General tests, total variance and the old screening term (DG1?–DG3)",
+      "status": "PASS",
+      "analytical_reason": "H and K have the same vertices and nonnegative source coefficients, and every deleted edge touches the observer A. Therefore their induced exterior graph is identical, although their conditional fields and boundary-pattern marginals need not be. Total variance gives exactly P_H-P_K=(V_H-V_K)+Q_K-Q_H. Bounding each conditional variance by the same exterior zero-field variance does not order them. If all cross edges are removed, the positive boundary-field suppression remains explicitly. The old one-edge guard is credited, not proposed as a newly discovered obstruction. The distinct even-source quadratic transfer is evaluated directly below.",
+      "mathematical_repair_supplied": false
+    },
+    {
+      "id": "DG-02",
+      "title": "Fully normalized four-point path and moments (DG4–DG5)",
+      "status": "PASS",
+      "analytical_reason": "A uniform root sign and three independent edge signs of mean t give a bijective normalized representation of the free path law. Its partition function is 16 cosh(J)^3. After deleting the two outer edges, the partition is 16 cosh(J), and the surviving uv marginal is unchanged. Pair correlations are the products of the appropriate edge means: t,t^2,t^3. The four-spin expectation is t^2 because the middle edge occurs twice and cancels. All of DG5 follows from this one exact law, with no truncated-current approximation.",
+      "mathematical_repair_supplied": false
+    },
+    {
+      "id": "DG-03",
+      "title": "Four-point prediction and variance loss for every epsilon (DG6–DG7)",
+      "status": "PASS",
+      "analytical_reason": "Spin-flip and path-reflection symmetry make the conditional mean of sigma_u+sigma_v equal alpha(sigma_a+sigma_b), and its covariance with sigma_a fixes alpha=(t+t^2)/(1+t^3). Adding epsilon times the observed pair shifts that coefficient directly. In K the only conditional mean is epsilon(sigma_a+sigma_b), with independent a,b. These facts give both prediction formulas. Expansion of the same M_epsilon in both graph laws gives V_H-V_K=4 epsilon(t+t^2)+2 epsilon^2 t^3. Subtraction yields the exact persistent prediction excess 2(t+t^2)^2/(1+t^3). All coefficients are strictly positive when epsilon>0.",
+      "mathematical_repair_supplied": false
+    },
+    {
+      "id": "DG-04",
+      "title": "Four-point even covariance and coefficient-uniform failure (DG8)",
+      "status": "PASS",
+      "analytical_reason": "The unperturbed quadratic covariance is 2t^2(1-t^2). The two nearer mixed pairs each contribute t^2(1-t^2), the two farther pairs each contribute t(1-t^4), and the observed-pair square contributes 2 epsilon^2(1-t^6). This gives exactly the complete linear and quadratic epsilon terms in DG8. At epsilon=0 both right-side quantities vanish and both left-side obstructions are positive. Letting positive epsilon tend to zero rules out constants uniform over strictly positive coefficients on this fixed connected four-vertex graph. Constants allowed to diverge with coefficient ratios are expressly outside that conclusion.",
+      "mathematical_repair_supplied": false
+    },
+    {
+      "id": "DG-05",
+      "title": "Connected observed core and two deletions (DG9)",
+      "status": "PASS",
+      "analytical_reason": "On u-a_1-...-a_m-v, summing each free leaf leaves the core marginal unchanged. Conditional on that core, the two leaf means are t sigma_a1 and t sigma_am. With r_m=t^(m-1), this gives P_H=2t^2(1+r_m), while P_K=0 and the variance decrement is 2t^2r_m. The four-spin product cancels the full core path and has expectation t^2, giving covariance 2t^2(1-r_m^2). The displayed ratios 1+r_m^(-1) and r_m^(-1)-r_m diverge. Thus a connected A does not yield a coupling-only size-uniform constant, even with two deletions and degree at most two.",
+      "mathematical_repair_supplied": false
+    },
+    {
+      "id": "DG-06",
+      "title": "Explicit all-positive connected-core family (DG10)",
+      "status": "PASS",
+      "analytical_reason": "For epsilon_m=t^(2m)/m, K prediction is epsilon_m^2 times the core variance, bounded by t^(4m). Summing leaf-to-core correlations gives the exact cross term 4 epsilon_m t(1-t^m)/(1-t) in the variance decrement. The core law is unchanged, so expansion of the conditional predictor shows P_H-P_K equals that decrement plus 2t^2. Finally the pointwise square difference is bounded by 4 epsilon_m m+epsilon_m^2m^2; multiplying by a bounded test in a covariance costs at most twice that bound. The resulting 8t^(2m)+2t^(4m) error tends to zero. Hence the even covariance still tends to 2t^2 and the two right-side quantities vanish, with every coefficient positive at every finite m.",
+      "mathematical_repair_supplied": false
+    },
+    {
+      "id": "DG-07",
+      "title": "What these counterexamples do and do not refute",
+      "status": "PASS",
+      "analytical_reason": "The general H/K statements fail at fixed finite positive coupling in finite path models. No example realizes the actual NS-sampled core, full Gaussian source, original four-mark prior, CR/FD weights, queried-source genealogy or original completed average. Taking the same numerical value of a coupling does not identify a finite path state with the critical cubic infinite-volume state. Thus this review adopts the stated general-transfer refutations only. The old deterministic one-edge guard remains prior work and no literature-wide priority or new actual-model impossibility is claimed. DG is not a premise or a repair of NQ.",
+      "mathematical_repair_supplied": false
+    },
+    {
+      "id": "COMMON-01",
+      "title": "Exact current adoption layer and exclusions",
+      "status": "PASS",
+      "analytical_reason": "All four new subjects have been fully reviewed at their frozen identities. Authors' source-reading lists remain their own history; only the personal ranges above are claimed here. The explicit historical self-review remains self-review. Primary-source qualifications and the already disclosed local correction are retained. Byte equality and the eleven matched ledger identity occurrences establish version consistency only. The incomplete earlier explorations, old signed-bridge checkpoint, peer navigation, P41 review JSON and unreviewed dependency ancestry receive no new review verdict through this document.",
+      "mathematical_repair_supplied": false
+    },
+    {
+      "id": "COMMON-02",
+      "title": "The remaining original mathematical obligation",
+      "status": "PASS",
+      "analytical_reason": "NQ pays actual terminal nonlinear prediction and unnormalized quadratic-response means, including the complete squared conditional response for its specified finite family of observers. It supplies no positive capture lower bound. Its exact future-edge expansion retains the prefix source normalizer, target-dependent completed weights and an unpaid mixed-third-cumulant sum. DG excludes two general finite transfer principles but leaves actual-model averaged mechanisms open. Neither result pays FT's actual s/r mean, RI's weighted bridge/inverse-source mean, total original prefix information or the unchanged fixed-L fine-count challenger. O1–O5 remain OPEN with their original fixed exponent/amplitude, all-real unique field and mixed moments, final-field non-Gaussianity, OS/clustering and full conformal quantifiers.",
+      "mathematical_repair_supplied": false
+    }
+  ],
+  "group_counts": {
+    "SOURCE": 2,
+    "NQ": 16,
+    "DG": 7,
+    "COMMON": 2,
+    "total": 27
+  },
+  "required_mathematical_changes": [],
+  "open_mathematical_blockers": [],
+  "personal_reading_records": [
+    {
+      "path": "/workspace/scratch/f437ce306642/ising-model/AGENTS.md",
+      "repository_relative_path": "AGENTS.md",
+      "bytes": 997,
+      "raw_LF": 30,
+      "CR_bytes": 0,
+      "sha256": "afe333ebbc3f829b825e8687cf14fe4281a03f577c9cb0444e46990ce3ec6a92",
+      "git_blob_sha1": "a25aef365903faa0f4faed1f8b6255385620b25d",
+      "personal_reading": "full",
+      "raw_LF_ranges": [
+        [
+          1,
+          30
+        ]
+      ],
+      "purpose": "Repository research-unit and language/tool instructions; AGENTS2 not read.",
+      "source_adoption_or_new_verdict": false
+    },
+    {
+      "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/problem.md",
+      "repository_relative_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/problem.md",
+      "bytes": 2069,
+      "raw_LF": 19,
+      "CR_bytes": 0,
+      "sha256": "a9ead482a2ef0c25ef98f852dd90d1cfd8eb54ab8d0c89c5160ae47b522c8139",
+      "git_blob_sha1": "4a6a2f6738b61b798c5d465cd6825d38d4a90976",
+      "personal_reading": "full",
+      "raw_LF_ranges": [
+        [
+          1,
+          19
+        ]
+      ],
+      "purpose": "Unchanged full original mathematical target.",
+      "source_adoption_or_new_verdict": false
+    },
+    {
+      "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/ENTRY.md",
+      "repository_relative_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/ENTRY.md",
+      "bytes": 43115,
+      "raw_LF": 216,
+      "CR_bytes": 0,
+      "sha256": "ae39ebb6f87c790671ace9236740edb4cd5fee685c34feece21adfd095287dcd",
+      "git_blob_sha1": "292c6cae8e0f671da80ab1ca2db2d1973a4f52d4",
+      "personal_reading": "full",
+      "raw_LF_ranges": [
+        [
+          1,
+          216
+        ]
+      ],
+      "purpose": "Current route, original obligations and evidence/navigation constraints; read as navigation, not as a complete proof of every linked claim.",
+      "source_adoption_or_new_verdict": false
+    },
+    {
+      "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-first-arrival-and-source-flow-2026-10-09.md",
+      "repository_relative_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-first-arrival-and-source-flow-2026-10-09.md",
+      "bytes": 18827,
+      "raw_LF": 277,
+      "CR_bytes": 0,
+      "sha256": "d5f32e9649f12649579de85d43468619bc2d5eb6a99fefb7d7f8d21035ea21a1",
+      "git_blob_sha1": "61ba91c590e2d2fe7c52cf43a2b7d16e053f672b",
+      "personal_reading": "full",
+      "raw_LF_ranges": [
+        [
+          1,
+          277
+        ]
+      ],
+      "purpose": "P41 result and limit summary, published record as recorded in canonical document; not a personal fresh remote verification.",
+      "source_adoption_or_new_verdict": false
+    },
+    {
+      "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p41-first-arrival-and-source-flow.md",
+      "repository_relative_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p41-first-arrival-and-source-flow.md",
+      "bytes": 34259,
+      "raw_LF": 250,
+      "CR_bytes": 0,
+      "sha256": "958d8fe6e54c80d450607c94baee48c6c39850512faf5106ce16ee9365fc9495",
+      "git_blob_sha1": "88602c7cee3c5789c418955fd7ab67594c6ed1ba",
+      "personal_reading": "full",
+      "raw_LF_ranges": [
+        [
+          1,
+          250
+        ]
+      ],
+      "purpose": "Actual P41 review scope and exclusions; another reviewer's reading is not my reading and this is not a new P41 review verdict.",
+      "source_adoption_or_new_verdict": false
+    },
+    {
+      "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-first-arrival-response-transport.md",
+      "repository_relative_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-first-arrival-response-transport.md",
+      "bytes": 17573,
+      "raw_LF": 247,
+      "CR_bytes": 0,
+      "sha256": "0f2a8d38a812dd494841edc762bf21bb332b35c6519a425da07940e3fbd5f589",
+      "git_blob_sha1": "47c3140f2f245d65fc52f734e40f4c79902a053f",
+      "personal_reading": "full",
+      "raw_LF_ranges": [
+        [
+          1,
+          247
+        ]
+      ],
+      "purpose": "FT1-FT20 full proof and exact original completed-law trial/defect interface.",
+      "source_adoption_or_new_verdict": false
+    },
+    {
+      "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-original-current-reinsertion.md",
+      "repository_relative_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-original-current-reinsertion.md",
+      "bytes": 18117,
+      "raw_LF": 246,
+      "CR_bytes": 0,
+      "sha256": "6b9c5a01793dea85b579abd4b7a9ddb7dc2100d85c9723dbbd847d5e0035d44a",
+      "git_blob_sha1": "325ed098f4a826fdc8781f794325f5224ea56b4d",
+      "personal_reading": "full",
+      "raw_LF_ranges": [
+        [
+          1,
+          246
+        ]
+      ],
+      "purpose": "RI1-RI14 full proof and exact original augmentation, signed bridge, matching and net/gross interface.",
+      "source_adoption_or_new_verdict": false
+    },
+    {
+      "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-original-completion-energy-audit.md",
+      "repository_relative_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-original-completion-energy-audit.md",
+      "bytes": 16855,
+      "raw_LF": 245,
+      "CR_bytes": 0,
+      "sha256": "e365c67dcc2ae7a7300d78b09122a8e4a8ffd68db2948c72299356fda8bf4a2e",
+      "git_blob_sha1": "79f2f14400cfec18b23600f6f494dfbbf6b2b015",
+      "personal_reading": "full",
+      "raw_LF_ranges": [
+        [
+          1,
+          245
+        ]
+      ],
+      "purpose": "OC1-OC23 full proof; actual answered loss, original continuation, terminal density, cone score and conditional IP-H upper budget.",
+      "source_adoption_or_new_verdict": false
+    },
+    {
+      "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/single-stop-prediction-budget.md",
+      "repository_relative_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/single-stop-prediction-budget.md",
+      "bytes": 19713,
+      "raw_LF": 278,
+      "CR_bytes": 0,
+      "sha256": "b9022b9495f303ae29723f05b786a289a2e71f83c9c8601c136f0eef0bc9c0d9",
+      "git_blob_sha1": "53f06f1a5b5438ac2f6aaa1c2048e9e0642ecbb5",
+      "personal_reading": "full",
+      "raw_LF_ranges": [
+        [
+          1,
+          278
+        ]
+      ],
+      "purpose": "SP1-SP19 full proof and declared own/external interface; actual one-pair law, active pool, padding, cone budget and fixed-scale critical passage.",
+      "source_adoption_or_new_verdict": false
+    },
+    {
+      "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md",
+      "repository_relative_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md",
+      "bytes": 17637,
+      "raw_LF": 146,
+      "CR_bytes": 0,
+      "sha256": "02442e4616a29df4418a4bb0e3f8c465c247ae44a659abf51932d4240da0e6eb",
+      "git_blob_sha1": "4a6364627a0be2342d4c55373f211c8c0470926e",
+      "personal_reading": "full",
+      "raw_LF_ranges": [
+        [
+          1,
+          146
+        ]
+      ],
+      "purpose": "KS1-KS11 full proof and declared critical interface; finite even-source tilts, source-feasibility cases, killed lifetime, response tail and fixed Gaussian restoration. No new recursive ADS verification.",
+      "source_adoption_or_new_verdict": false
+    },
+    {
+      "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-common-prefix-source-disagreement.md",
+      "repository_relative_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-common-prefix-source-disagreement.md",
+      "bytes": 21911,
+      "raw_LF": 333,
+      "CR_bytes": 0,
+      "sha256": "13ded3d6fbaca035766c2a851257122d5b02a95e42c60407fe79a427639ed28a",
+      "git_blob_sha1": "67162bafa166810951aa1843934fef8871031039",
+      "personal_reading": "selected",
+      "raw_LF_ranges": [
+        [
+          1,
+          127
+        ]
+      ],
+      "purpose": "FD1-FD12: original/first-shift measures, CR observation definitions, common kernel, pathwise density domination, finite mass, and crossing lower mass. LF128-333 not yet read personally.",
+      "source_adoption_or_new_verdict": false
+    },
+    {
+      "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/boundary-prediction-and-screening.md",
+      "bytes": 11209,
+      "raw_LF": 208,
+      "CR_bytes": 0,
+      "sha256": "cef524561a66f7521e1267bcd577c51a90e9c16f1522492ad01e0d642b2955c4",
+      "git_blob_sha1": "41cf4cb844d4c5c0a7ab24ea4aad5a2ecc734a2c",
+      "raw_LF_ranges": [
+        [
+          1,
+          208
+        ]
+      ],
+      "purpose": "Complete own finite boundary prediction/deletion/suppression identities, source-current-law scope, source/bubble quotient, same-law limits and three finite guards; all existing source dependencies retain their declared scope.",
+      "personal_complete_read": true
+    },
+    {
+      "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/research-plan.json",
+      "bytes": 446050,
+      "raw_LF": 6754,
+      "CR_bytes": 0,
+      "sha256": "23a6ac1d85a0b9ae8c2b723f074d2382a0dca36dbf30136e59198d1aaf309055",
+      "git_blob_sha1": "ffc51a33b6920723179ce0b0844c65b57d8c38e9",
+      "raw_LF_ranges": [
+        [
+          170,
+          190
+        ]
+      ],
+      "purpose": "Selected DSS_ARBITRARY_FIELDS registry entry only, with the adjacent partial entry boundaries included; registry navigation is not proof.",
+      "personal_complete_read": false
+    },
+    {
+      "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/boundary-screening.json",
+      "bytes": 1534,
+      "raw_LF": 23,
+      "CR_bytes": 0,
+      "sha256": "d86da4c77d30b1cb94fd621b6fada990b895ffa05513348a7d47a84234b2631a",
+      "git_blob_sha1": "4c58fc92d1a9e9bbec6897f5f00917690321014b",
+      "personal_reading": "full",
+      "raw_LF_ranges": [
+        [
+          1,
+          23
+        ]
+      ],
+      "purpose": "Historical source ledger, full personal read; its author reading claims are not my primary reading."
+    },
+    {
+      "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-boundary-screening.md",
+      "bytes": 2374,
+      "raw_LF": 14,
+      "CR_bytes": 0,
+      "sha256": "626f606d813fb399018296950a081ca11540f1254209fd3b72b902d4f4e3c848",
+      "git_blob_sha1": "afcbe9b46a6768a67734cd6598617b4644307589",
+      "personal_reading": "full",
+      "raw_LF_ranges": [
+        [
+          1,
+          14
+        ]
+      ],
+      "purpose": "Explicit self-review, full personal read; not independent evidence."
+    }
+  ],
+  "primary_reading": {
+    "title": "A New Correlation Inequality for Ising models with external fields",
+    "authors": [
+      "Jian Ding",
+      "Jian Song",
+      "Rongfeng Sun"
+    ],
+    "versioned_url": "https://arxiv.org/html/2107.09243v3",
+    "registry_id": "DSS_ARBITRARY_FIELDS",
+    "personal_complete_relevant_sections": [
+      [
+        48,
+        81
+      ],
+      [
+        115,
+        262
+      ],
+      [
+        265,
+        286
+      ]
+    ],
+    "web_refs": [
+      "turn98view0",
+      "turn99view0",
+      "turn100view0",
+      "turn97view0"
+    ],
+    "gap_closure": {
+      "initial_combined_theorem_read_coverage": [
+        [
+          115,
+          170
+        ],
+        [
+          197,
+          262
+        ]
+      ],
+      "missing_range_read_separately": [
+        171,
+        196
+      ],
+      "complete_relevant_proof_scope_now": true
+    },
+    "correction": {
+      "already_in_frozen_author_target": true,
+      "reviewer_supplied_repair": false,
+      "location": "Official HTML L132, explanatory comparison after equation2.2",
+      "disclosed_issue": "The printed maximum contains cos(2h), and the intermediate inequality fails for g=0,h>0.",
+      "checked_author_argument": "The required derivative sign follows from |g-h|<=g+h and evenness/monotonicity of cosh.",
+      "literal_error_free_primary_PASS": false
+    },
+    "not_claimed": [
+      "Whole-paper proof review",
+      "Journal-publication verification",
+      "New audit of all FKG/GKS references",
+      "High-temperature strong-spatial-mixing application",
+      "Signed-smearing Loewner or mixed-field-ray monotonicity theorem"
+    ]
+  },
+  "historical_overlay": {
+    "frozen_author_pending_status_preserved": true,
+    "this_review_is_new_P42_layer": true,
+    "old_boundary_screening_self_review_remains_self_review": true,
+    "P41_review_not_reused_as_P42_vote": true,
+    "earlier_agent_or_author_reading_not_claimed_as_personal": true,
+    "root_reported_remote_head": "b164e266d392246fd218569641383471a3b31665",
+    "root_reported_own_receipt": "ac6059abda999e2536727279cd4e8868f0d137f6",
+    "fresh_remote_observation_by_reviewer": false
+  },
+  "identity_only_ledger_checks": {
+    "occurrences": 11,
+    "unique_paths": 10,
+    "all_match": true,
+    "entries": [
+      {
+        "ledger": "p42-observed-core-deletion-transfer.json",
+        "path": "/workspace/scratch/f437ce306642/p42-observed-core-deletion-transfer.md",
+        "observed_identity": {
+          "path": "/workspace/scratch/f437ce306642/p42-observed-core-deletion-transfer.md",
+          "bytes": 9572,
+          "raw_LF": 129,
+          "CR_bytes": 0,
+          "sha256": "0ebc147a24f59d98fe0969fe29f0ac50ba5e33fed9d5978005d408012b7d2844",
+          "git_blob_sha1": "e859852d8175e0c43aee1d3bee0146b6330f86c0"
+        },
+        "mismatches": {},
+        "role": "identity_only; reading scope is separate"
+      },
+      {
+        "ledger": "p42-observed-core-deletion-transfer.json",
+        "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/boundary-prediction-and-screening.md",
+        "observed_identity": {
+          "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/boundary-prediction-and-screening.md",
+          "bytes": 11209,
+          "raw_LF": 208,
+          "CR_bytes": 0,
+          "sha256": "cef524561a66f7521e1267bcd577c51a90e9c16f1522492ad01e0d642b2955c4",
+          "git_blob_sha1": "41cf4cb844d4c5c0a7ab24ea4aad5a2ecc734a2c"
+        },
+        "mismatches": {},
+        "role": "identity_only; reading scope is separate"
+      },
+      {
+        "ledger": "p42-terminal-nonlinear-square-response-source.json",
+        "path": "/workspace/scratch/f437ce306642/p42-terminal-nonlinear-square-response.md",
+        "observed_identity": {
+          "path": "/workspace/scratch/f437ce306642/p42-terminal-nonlinear-square-response.md",
+          "bytes": 20626,
+          "raw_LF": 233,
+          "CR_bytes": 0,
+          "sha256": "9618ddd1f313fac4f1500e4142f4d78a06cdace83973a2f1626c2989a74f65f1",
+          "git_blob_sha1": "07c53785be40b68f5c0e7ab7bebefcfcf5ce027b"
+        },
+        "mismatches": {},
+        "role": "identity_only; reading scope is separate"
+      },
+      {
+        "ledger": "p42-terminal-nonlinear-square-response-source.json",
+        "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/ENTRY.md",
+        "observed_identity": {
+          "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/ENTRY.md",
+          "bytes": 43115,
+          "raw_LF": 216,
+          "CR_bytes": 0,
+          "sha256": "ae39ebb6f87c790671ace9236740edb4cd5fee685c34feece21adfd095287dcd",
+          "git_blob_sha1": "292c6cae8e0f671da80ab1ca2db2d1973a4f52d4"
+        },
+        "mismatches": {},
+        "role": "identity_only; reading scope is separate"
+      },
+      {
+        "ledger": "p42-terminal-nonlinear-square-response-source.json",
+        "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-first-arrival-response-transport.md",
+        "observed_identity": {
+          "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-first-arrival-response-transport.md",
+          "bytes": 17573,
+          "raw_LF": 247,
+          "CR_bytes": 0,
+          "sha256": "0f2a8d38a812dd494841edc762bf21bb332b35c6519a425da07940e3fbd5f589",
+          "git_blob_sha1": "47c3140f2f245d65fc52f734e40f4c79902a053f"
+        },
+        "mismatches": {},
+        "role": "identity_only; reading scope is separate"
+      },
+      {
+        "ledger": "p42-terminal-nonlinear-square-response-source.json",
+        "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-original-completion-energy-audit.md",
+        "observed_identity": {
+          "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-original-completion-energy-audit.md",
+          "bytes": 16855,
+          "raw_LF": 245,
+          "CR_bytes": 0,
+          "sha256": "e365c67dcc2ae7a7300d78b09122a8e4a8ffd68db2948c72299356fda8bf4a2e",
+          "git_blob_sha1": "79f2f14400cfec18b23600f6f494dfbbf6b2b015"
+        },
+        "mismatches": {},
+        "role": "identity_only; reading scope is separate"
+      },
+      {
+        "ledger": "p42-terminal-nonlinear-square-response-source.json",
+        "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/single-stop-prediction-budget.md",
+        "observed_identity": {
+          "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/single-stop-prediction-budget.md",
+          "bytes": 19713,
+          "raw_LF": 278,
+          "CR_bytes": 0,
+          "sha256": "b9022b9495f303ae29723f05b786a289a2e71f83c9c8601c136f0eef0bc9c0d9",
+          "git_blob_sha1": "53f06f1a5b5438ac2f6aaa1c2048e9e0642ecbb5"
+        },
+        "mismatches": {},
+        "role": "identity_only; reading scope is separate"
+      },
+      {
+        "ledger": "p42-terminal-nonlinear-square-response-source.json",
+        "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/boundary-prediction-and-screening.md",
+        "observed_identity": {
+          "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/boundary-prediction-and-screening.md",
+          "bytes": 11209,
+          "raw_LF": 208,
+          "CR_bytes": 0,
+          "sha256": "cef524561a66f7521e1267bcd577c51a90e9c16f1522492ad01e0d642b2955c4",
+          "git_blob_sha1": "41cf4cb844d4c5c0a7ab24ea4aad5a2ecc734a2c"
+        },
+        "mismatches": {},
+        "role": "identity_only; reading scope is separate"
+      },
+      {
+        "ledger": "p42-terminal-nonlinear-square-response-source.json",
+        "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-terminal-information-obstruction.md",
+        "observed_identity": {
+          "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-terminal-information-obstruction.md",
+          "bytes": 22855,
+          "raw_LF": 348,
+          "CR_bytes": 0,
+          "sha256": "cf67b872f1bef4e0760efae238f090fb2c08b256ce5dd97d69a3e89fcc4cbca3",
+          "git_blob_sha1": "de338be1aa1d19192a825378e0b218f2b631e655"
+        },
+        "mismatches": {},
+        "role": "identity_only; reading scope is separate"
+      },
+      {
+        "ledger": "p42-terminal-nonlinear-square-response-source.json",
+        "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/boundary-screening.json",
+        "observed_identity": {
+          "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/boundary-screening.json",
+          "bytes": 1534,
+          "raw_LF": 23,
+          "CR_bytes": 0,
+          "sha256": "d86da4c77d30b1cb94fd621b6fada990b895ffa05513348a7d47a84234b2631a",
+          "git_blob_sha1": "4c58fc92d1a9e9bbec6897f5f00917690321014b"
+        },
+        "mismatches": {},
+        "role": "identity_only; reading scope is separate"
+      },
+      {
+        "ledger": "p42-terminal-nonlinear-square-response-source.json",
+        "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-boundary-screening.md",
+        "observed_identity": {
+          "path": "/workspace/scratch/f437ce306642/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-boundary-screening.md",
+          "bytes": 2374,
+          "raw_LF": 14,
+          "CR_bytes": 0,
+          "sha256": "626f606d813fb399018296950a081ca11540f1254209fd3b72b902d4f4e3c848",
+          "git_blob_sha1": "afcbe9b46a6768a67734cd6598617b4644307589"
+        },
+        "mismatches": {},
+        "role": "identity_only; reading scope is separate"
+      }
+    ],
+    "identity_is_not_proof": true
+  },
+  "exclusions": [
+    "No new peer proof adopted",
+    "No new ADS/HP/current primary proof ancestry audit",
+    "No fresh SG proof/ledger or IH/CR proof reading",
+    "FD personal scope ends at LF127",
+    "No personal terminal-information-obstruction proof reading; identity checked only",
+    "No P41 complete author/reviewer JSON ledger reading",
+    "No adoption of old signed-bridge or path/contact-tail exploration checkpoints",
+    "No normalizer-free or target-independent replacement of actual prefix/completed laws",
+    "No actual critical cubic counterexample",
+    "No positive capture or total source-information ceiling",
+    "No new claim for the unchanged fixed-L fine-count challenger"
+  ],
+  "evidence_methods": {
+    "analytic_review": true,
+    "numerical_or_symbolic_enumeration": false,
+    "simulation": false,
+    "mathematical_checker": false,
+    "formal_proof_assistant": false,
+    "metadata_calculation_only_for_identity": true
+  },
+  "original_obligations": {
+    "O1": "OPEN",
+    "O2": "OPEN",
+    "O3": "OPEN",
+    "O4": "OPEN",
+    "O5": "OPEN"
+  },
+  "reviewer_final_self_read": {
+    "complete_MD": true,
+    "complete_JSON": true,
+    "final_file_hashes_delivered_separately": true
+  }
+}
