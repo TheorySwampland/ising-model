@@ -1,6 +1,8 @@
 # 当前状态
 
-日期：2026-10-09 UTC。当前第三十七自然研究批次：[报告](batch-37.md)、[地图](../input/remote-main-intake-batch37.md)。CDT全第二源极小源占用已完整非作者PASS，QVL原properQ普通损失／有限horizon freshspin按原完整审稿接入；新增§194—200。原source inverse／同H正odd捕获与完整非Gaussian共形题OPEN。
+日期：2026-10-09 UTC。当前第三十八自然研究批次：[报告](batch-38.md)、[地图](../input/remote-main-intake-batch38.md)。LR实际全第二源线性源路由、FMV真实首次失配即时图方差支付均已有完整非作者PASS；新增§201—207。原source inverse／完整P终末继续／同law正odd捕获与完整非Gaussian共形题OPEN。
+
+第三十七批历史状态（2026-10-09 UTC）：[报告](batch-37.md)、[地图](../input/remote-main-intake-batch37.md)。CDT全第二源极小源占用已完整非作者PASS，QVL原properQ普通损失／有限horizon freshspin按原完整审稿接入；新增§194—200。原source inverse／同H正odd捕获与完整非Gaussian共形题OPEN。
 
 第三十六批历史状态（2026-10-09 UTC）：[报告](batch-36.md)、[地图](../input/remote-main-intake-batch36.md)。SC实际第二源有限证书及指定源扇区占据已完整非作者PASS；新增§187—193。保原P/Q／CP／stops、source normalizer、固定epsilon及inverse缺口；原非Gaussian共形联合题OPEN。
 
@@ -2624,3 +2626,32 @@ EQMw²≤60lambda²/c，Q(U≥Llambda)≤min(1,(2delta+C L^-1/2)/c)。占用除l
 ## 200. 原账、角色与未付缺口
 
 CDT native作者/response完整非作者PASS；root问题与路线选择，不提供其证明。QVL peer333作者native_query_intake、原独审NI；scale合同/root完整读取不加票。12原样副本522784B，28occ16blobs，126声明35路径；历史17bound11unbound／38含镜像triples／22显式行，当前16blobs45paths分开。外置QVL4原文/32ledger metadata、8SC/RSO支持/6chain叶不加来源或primary读取。原fixedepsilon低gamma、inverse权重、fullunsignedO(delta)、同law正odd捕获和固定纯幂全mesh/全Schwartz/完整OS光滑Möbius-SCT仍OPEN。LR/FMV/fullT组合单独接续；数学0，新Python只uv。
+
+
+## 201. 第37已执行记录与第38基线
+
+第37研究ba43a75c／父f3c718c0：24完整raw1552408B全核，保11335未选叶。独立回执7b025039／父87b9f2b4：38038B786LF全核，保11376既有叶。第一次回执CAS UNKNOWN后，新main为旧父的peer P44直接子且own812不变、receipt路径无，才以相同blob重整合；原错误因未确定。B38完整基线11377叶own813，989tree hash核同，807旧非导航受保护。
+
+## 202. 真实三维线性骨架
+
+Timár可见外star-boundary在最近邻图连通，含有界hole/无穷分量和指定有限盒。被删边incident有限连通S时，用未损坏边界替换excursion，N∞1(S)≤27|S|；真实CP单附件使去环路径仍在B。一棵spanning tree支付整个有限偶源join，不乘源数。原根加a-b coordinate路径有|S|≤U+3D，故全可行A2均有s≥t^{27(U+3D)}。
+
+## 203. 原源尾、标记与限序
+
+原Q及Gaussian clock给EQΣw d1{s<t^{27(n+3D)}}≤6EQ[Mw1U>n]。原c/V抵消保每target自己的source/core/stop/mask，不把隐藏K加为观察。四distinct且D≤AR、a至其他三点≥rhoR的原flag上D≤AU/rho，门槛exp[-27(1+3A/rho)log(1/t)Llambda]。预算除lambda≤6sqrt(60/c)sqrt(min(1,(2delta+C L^-1/2)/c))，R≥R0,L≥16，先实际塌缩族limsup再L∞；无事件正频率或inverse指数矩。
+
+## 204. 真实原首次失配与可预测即时图
+
+原N=cQ对P停止密度R_k，EP xi=c。P-heavy真实失配完成F_g(f)=EPΣg(Lk−Lk+1)f(k,beta,x,y)，实际完成到tau；J_g不是predictable compensator。选中物理e_k删除后H_k^+不依赖奇偶答案，h_k在回答前可测。PCC首次命中与QVL普通物理loss层积分给∫h dF_g≤min(m_g,cB(delta))≤min(m_g,6delta)，无需初始Lp来证明此上界。
+
+## 205. 失配图freshspin及实际质量
+
+仅m_g>0时归一F_g/m_g；上自由spin独立整个原完成record，下侧fresh free H_k^+。同coupling有限|f_i|≤A_iw有W2²≤ΣA_i²min(1,cB/m_g)，whole-record有界Z的Lipschitz因子化取平方根。m_g≤c而非1；进一步restriction用自己的质量。正质量若来自PCC，保原Lp/same-family及H/P39输入，FMV本身不产生正质量。
+
+## 206. 原终末继续与逆密度未付
+
+h_k≤ell_tau不能反向支付原H_tau。旧初始Lp下delta^{1−1/p}终端界保旧署名。共同停止精确∫ell_T dF_g=cEQ[(J_g/R_T)ell_T]；xi≤K,R_T≥a只给sector c(K/a)B，未证该sector频率。P继续到tau可能读取比较中省略的target-separating边。末次答案后低likelihood、inverse source、低gamma、POS多项式clock、全unsigned和正odd响应仍缺。
+
+## 207. 原账、角色和完整目标
+
+LR native作者、FMV scale作者，response分别完整非作者PASS；root本两稿只给问题/范围，旧post-TH角色照录。12数学原件323231B＋3metadata共15副本796205B16106LF；四账40occ19blobs、230声明43路径、67历史声明17triples，当前旁17/66/36不回写null/pending。Timár primary与QVL/PCC原文元数据分域，不加祖先票。QST/SFC/HM单独后继；原固定纯幂、全实mesh同一非Gaussian场、全部Schwartz混合矩、完整OS/clustering/光滑核/Möbius-SCT仍OPEN。数学0，全Python仅uv。

@@ -852,3 +852,16 @@ QVL原peer333 main283/review124由root完整新读，scale116LF合同采用。�
 Root完整读CDT236/review146、QVLcontract116、QVLmain283/review124、原freeze312LF、source memo74/freeze229和全部28source reading-role-use字段。三原账、原8作者records、全部126identity和外置4原文核同。Root先过大schema显示，后一次list对象误当dict的只读AttributeError伴输出截断，均类型明确地有界补读，未写原件；正式材料helper首次PASS。来源准备自己的TypeError及旧错误/launcher记录保持冻结。数学程序0，Python仅uv，received helpers/旧checkers/他unit写0。
 
 六导航9项可逆操作，788旧非导航受保护。整组提交完整转录核对后，fresh实际父、每未选mode/type/blob保留、CAS、所有完整raw、独立receipt均另按实际执行记录。原联合题OPEN；继续源历史费用与同law odd-field桥。
+
+
+## 第三十八自然研究批次（2026-10-09 UTC）
+
+只读基线main7b0250393fffbb2b72beafc931d046e5115a3775／tree d2878ae96c9a44a7f698dded94659e6f1dec32c7：11377叶、13平等unit、own813。19部分不可变子树组装，989个tree hash全核。第37研究ba43a75c的24完整raw1552408B与独立回执7b025039的38038B786LF已全核；回执首CAS UNKNOWN后fresh peer P44父/own812/回执缺席核同，才重整合原blob。相对B37旧399c新增380改29，外部384只作metadata，不自动采用数学。
+
+LR native作者214LF／response完整独审107LF PASS。实际3D host下，Timár可见star外边界的最近邻连通提供未损坏一层骨架；真实CP单附件、去环和单次全Tjoin给s≥t^{27(U+3D)}，不限制投影A2。原Q四marks/两整数流/NS/targetstop/Gaussian clock和c/V取消不变；真实macro flag给线性Llambda门槛，RM的60/c和2delta以及限序保留，不付inverse矩或正marks频率。
+
+FMV scale作者171LF／response完整独审111LF PASS。实际原P失配完成measure有decrement密度J_g；只有回答前可测的选中边即时physical graph损失能用predictable边际。PCC firsthit＋QVL layercake给∫h dF_g≤min(m_g,cB(delta))≤min(m_g,6delta)。Fresh free即时图与whole original completed record的因子化保实际正mass分母。H_tau继续损失和commonT的J_g/R_T未付，旧Holder输入不重称新。
+
+Root完整读四主审603LF、四原freeze650LF、sourceprep memo60/freeze212、draft301及全部40本actor reading/role/use投影。一次header显示错误包含大量identity inventory而截断，按明确白名单及18/22分组和5个旧reading字段完整补齐；证明正文和freeze完整。原账四本及嵌套作者UTF8重建、230声明43路径、67历史声明17triples均独立核。15副本796205B16106LF；当前旁17blobs66paths36occ不回写原null。Timár root/作者/独审各自实际读域保留，cache不称PDF字节。
+
+冻结draft保留全部既有起草澄清和identity记录；root只添加实际B37/B38事实、完整目标和来源链接，并可逐字逆回draft。原数学主审、来源账和其他unit不改。六导航九操作可逆；807旧非导航804local+3remote受保护。完整正式转录、fresh实际父／全部未选对象保持／CAS／每个完整raw／独立receipt在后按实际记录。QST/SFC/HM为后继；原完整联合题OPEN。

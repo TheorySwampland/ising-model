@@ -7,7 +7,17 @@
 - [output/status.md](output/status.md)：当前证据、缺口与接续目标。
 - [work/research-log.md](work/research-log.md)：按自然批次记录发现、失败与决策。
 
-## 第三十七批当前入口
+## 第三十八批当前入口
+
+[第38报告](output/batch-38.md)接续第37真实研究ba43a75c（24完整raw1552408B）与独立回执7b025039（38038B786LF）。基线7b025039／tree d2878ae9：完整11377叶、13平等unit、own813；989个Git tree hash重算，807旧非导航804local+3remote保护。回执首个UNKNOWN及fresh父重整合保实际记录。
+
+[LR主稿](work/linear-cubic-source-routing-batch38.md)和[完整非作者审稿](work/review-linear-cubic-source-routing-batch38.md)给实际3D损坏骨架、整偶源单次join和s≥t^{27(U+3D)}，允许所有投影A2。原clock、c/V、真实macro标记与RM的2delta保留；先塌缩族limsup再L∞，指数inverse费用和标记正频率未付。
+
+[FMV主稿](work/first-mismatch-variance-transfer-batch38.md)和[完整非作者审稿](work/review-first-mismatch-variance-transfer-batch38.md)给真实原完成mismatch即时图预算∫h dF_g≤min(m_g,cB(delta))≤min(m_g,6delta)。Fresh有限Gaussian probes用实际m_g>0分母；原H_tau额外继续、J_g/R_T及PCC正质量条件仍在。
+
+[来源](input/batch38-source.json)、[地图](input/remote-main-intake-batch38.md)、[采用范围](input/adoption-scope-batch38.md)、[最终转录](work/check-batch38-report-transcription.md)、[manifest](check/batch38-manifest.json)。15副本796205B／16106LF，40occ19blobs，230声明43路径，67历史声明17triples；当前旁17/66/36不回填null。QST/SFC/HM另批接续；原联合题OPEN，数学0，全Python仅uv。
+
+## 第三十七批历史入口
 
 [第37报告](output/batch-37.md)接续第36真实研究c1812026（24完整raw1407235B）与独立回执399c3ff0（27229B594LF），全部逐字／五身份核同。本批09:36:19 UTC main399c／tree283ff39e：10997叶、13平等unit、own794，788旧非导航保护。首次B36接口错误和fresh-parent重新整合保原记录，不覆盖任何unit。
 

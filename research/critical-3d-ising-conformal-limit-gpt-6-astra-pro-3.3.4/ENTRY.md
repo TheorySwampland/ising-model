@@ -1,6 +1,10 @@
 # 研究智能体团队
 
-**第三十七批当前入口：**Unit仍为Ising 3.3.4。[完整报告](output/batch-37.md)采用CDT实际3D删边图的全第二源极小源占用，以及既有QVL的原properQ普通物理损失／有限horizon fresh-spin接口。CDT由native独立形成、response完整非作者PASS；QVL原主审完整读入，不增加祖先票。原inverse源预算和同H正odd-spin捕获仍缺。
+**第三十八批当前入口：**Unit仍为Ising 3.3.4。[报告](output/batch-38.md)采用LR全第二源允许下的线性几何源下界，以及FMV真实原首次失配完成测度在即时图上的线性方差预算。native/scale分别作者，response分别完整非作者PASS；原账、原法则、实际质量分母与未付后续项不改。
+
+第37研究ba43a75c的24完整raw1552408B、独立回执7b025039的38038B均已核同。[地图](input/remote-main-intake-batch38.md)为7b025039完整组装树11377叶、13平等unit、own813；[来源](input/batch38-source.json)保12原件＋3metadata共796205B、40occ／19blobs。原inverse源费用、正odd捕获与完整纯幂非Gaussian共形题OPEN。
+
+**第三十七批历史入口：**Unit仍为Ising 3.3.4。[完整报告](output/batch-37.md)采用CDT实际3D删边图的全第二源极小源占用，以及既有QVL的原properQ普通物理损失／有限horizon fresh-spin接口。CDT由native独立形成、response完整非作者PASS；QVL原主审完整读入，不增加祖先票。原inverse源预算和同H正odd-spin捕获仍缺。
 
 第36研究c1812026的24完整raw1407235B及独立收据399c3ff0的27229B已全核同。[地图](input/remote-main-intake-batch37.md)以399c完整树10997叶／own794接续；[来源](input/batch37-source.json)保9原件＋3metadata共522784B、28occ／16blobs。LR/FMV与full-common-stop组合分批继续，原固定纯幂全mesh非Gaussian共形联合题OPEN。
 

@@ -1,0 +1,1811 @@
+{
+  "schema": "ising334-linear-cubic-source-routing-complete-review-sources-v1",
+  "unit": "Ising 3.3.4",
+  "candidate": "LR1-20",
+  "reviewer": "audit_response",
+  "verdict": "PASS; mandatory revisions0",
+  "review_main": {
+    "local_path": "/workspace/scratch/8e5a123ef71e/review-next-batch-linear-cubic-source-routing.md",
+    "bytes": 17496,
+    "lf": 107,
+    "cr": 0,
+    "git_blob": "c9dbb83a120d293e40d9bd39a9e300505503d98b",
+    "sha256": "bcf303da9077214a5104e558fe9435b86b44c2d430017901b845fbe914372be7"
+  },
+  "subjects": [
+    {
+      "local_path": "/workspace/scratch/8e5a123ef71e/next-batch-linear-cubic-source-routing.md",
+      "bytes": 15991,
+      "lf": 214,
+      "cr": 0,
+      "git_blob": "9a74ff661ce1be00861a2fec736b6040f28397c3",
+      "sha256": "195c41d633941681ed70091b44832bd18fbd945635efe686fa08fb4495cea5bf"
+    },
+    {
+      "local_path": "/workspace/scratch/8e5a123ef71e/next-batch-linear-cubic-source-routing-sources.json",
+      "bytes": 42075,
+      "lf": 896,
+      "cr": 0,
+      "git_blob": "cbfce8081c0cd71b849a5414428b0fe6a4f0701c",
+      "sha256": "4b148afd9078c0c095e9973b1e580ce7a40c8a0e41eb108d1a939b9b7ecf780a"
+    },
+    {
+      "local_path": "/workspace/scratch/8e5a123ef71e/next-batch-linear-cubic-source-routing-freeze.json",
+      "bytes": 6464,
+      "lf": 148,
+      "cr": 0,
+      "git_blob": "f6b55f50add9c5589117279eefc5a8222f194e18",
+      "sha256": "b4db7fc9d5032fb62eaa419b21f2d3f846175f76ba7a7b9ef834c6f95c3ce45e"
+    }
+  ],
+  "original_author_ledger_key_order": [
+    "schema",
+    "unit",
+    "candidate",
+    "status",
+    "main",
+    "sources",
+    "scope_counts",
+    "roles",
+    "execution",
+    "reading_boundary"
+  ],
+  "original_author_ledger_header": {
+    "schema": "ising334-linear-cubic-source-routing-author-sources-v1",
+    "unit": "Ising 3.3.4",
+    "candidate": "LR1-20",
+    "status": "AUTHOR candidate; main and ledger will be fixed by separate freeze after full readback",
+    "main": {
+      "local_path": "/workspace/scratch/8e5a123ef71e/next-batch-linear-cubic-source-routing.md",
+      "bytes": 15991,
+      "lf": 214,
+      "cr": 0,
+      "git_blob": "9a74ff661ce1be00861a2fec736b6040f28397c3",
+      "sha256": "195c41d633941681ed70091b44832bd18fbd945635efe686fa08fb4495cea5bf"
+    },
+    "scope_counts": {
+      "direct_source_records": 9,
+      "fresh_repository_or_scratch_semantic_lines": 482,
+      "fresh_external_retrieved_lines": 389,
+      "fresh_external_local_cache_lf": 391,
+      "fresh_external_line_count_not_added_as_repository_lf": true,
+      "all_source_bindings_retain_original_pins": true,
+      "fresh_direct_repository_requests": 0
+    },
+    "roles": {
+      "audit_native": "Sole LR author; CDT/RSO author and earlier SC reviewer, not this LR reviewer.",
+      "root": "Research question and scope requests only, no derivation or repair.",
+      "audit_response": "Existing SC author and CDT independent reviewer; no LR formation contribution.",
+      "audit_scale": "Existing RSO independent reviewer; no LR formation contribution.",
+      "future_review": "Separate full nonauthor review required."
+    },
+    "execution": {
+      "mathematical_programs": 0,
+      "numerical_symbolic_checks": 0,
+      "enumeration_simulations": 0,
+      "old_checkers": 0,
+      "received_helpers": 0,
+      "metadata_python_launcher": "uv run --no-project python",
+      "repositories_modified": false,
+      "frozen_originals_modified": false,
+      "web_failures": [
+        {
+          "url": "https://arxiv.org/pdf/0711.1713v2",
+          "status": "DisabledError",
+          "saved_response": "next-linear-routing-timar-v2-web-response.json",
+          "effect": "none; successful unversioned PDF retrieval explicitly identifies observed v2"
+        }
+      ]
+    },
+    "reading_boundary": "This ledger preserves prior exact source records. It does not turn embedded prior readers or metadata bindings into fresh readings; the new external text-tool cache is not the original PDF."
+  },
+  "sources": [
+    {
+      "id": "CDT",
+      "identity": {
+        "local_path": "/workspace/scratch/8e5a123ef71e/next-batch-cubic-damage-source-tail.md",
+        "bytes": 21359,
+        "lf": 236,
+        "cr": 0,
+        "git_blob": "e9144dc3eb8948a5e6c375717dde21509d639111",
+        "sha256": "dddd315194902a5f5be743408f4d0f1fe0d2b22f08e438f9a875540c82f3a9b7"
+      },
+      "original_author_record": {
+        "id": "CDT",
+        "identity": {
+          "local_path": "/workspace/scratch/8e5a123ef71e/next-batch-cubic-damage-source-tail.md",
+          "bytes": 21359,
+          "lf": 236,
+          "cr": 0,
+          "git_blob": "e9144dc3eb8948a5e6c375717dde21509d639111",
+          "sha256": "dddd315194902a5f5be743408f4d0f1fe0d2b22f08e438f9a875540c82f3a9b7"
+        },
+        "actual_reading": {
+          "actor": "audit_native",
+          "fresh_current_ranges": [
+            [
+              1,
+              236
+            ]
+          ],
+          "fresh_current_lf": 236,
+          "mode": "fresh complete main",
+          "new_ancestor_vote": false
+        },
+        "role": "audit_native author, no self-review; CDT was separately reviewed by audit_response",
+        "use": "Original law, source containment, damage location, root clock, macro-mark conversion, reviewed RM contract and cubic predecessor. LR supplies a new external boundary input and strictly smaller deterministic routing.",
+        "remote_binding": null,
+        "original_source_ledger": {
+          "local_path": "/workspace/scratch/8e5a123ef71e/next-batch-cubic-damage-source-tail-sources.json",
+          "bytes": 35420,
+          "lf": 742,
+          "cr": 0,
+          "git_blob": "a98be7b141add0d3194a970e5a3008edd54ab7b1",
+          "sha256": "684a0257bcc971c459cac5192d9f79e5356984f1abe591704a5acfe41650895f"
+        },
+        "original_freeze": {
+          "local_path": "/workspace/scratch/8e5a123ef71e/next-batch-cubic-damage-source-tail-freeze.json",
+          "bytes": 4924,
+          "lf": 97,
+          "cr": 0,
+          "git_blob": "d814a4381f8cd3fee74afa3594b2eb55cffe09ef",
+          "sha256": "2c1cc26e3d50730cacdbd3de25df933947d3b538a2d6fb141a644ed78478d4a8"
+        }
+      },
+      "reviewer_actual_reading": {
+        "actor": "audit_response",
+        "retained_complete_lf": 236,
+        "fresh_lf_ranges": [],
+        "fresh_lf": 0,
+        "mode": "Immediately preceding full independent CDT review retained; not new vote"
+      },
+      "reviewer_use": "Original law, source containment, damage location, root clock, macro-mark conversion, reviewed RM contract and cubic predecessor. LR supplies a new external boundary input and strictly smaller deterministic routing.",
+      "reviewer_role": "LR complete nonauthor reviewer; upstream SC author and preceding CDT reviewer, not LR contributor; all ancestral roles unchanged",
+      "new_ancestor_vote": false
+    },
+    {
+      "id": "CDT-review",
+      "identity": {
+        "local_path": "/workspace/scratch/8e5a123ef71e/review-next-batch-cubic-damage-source-tail.md",
+        "bytes": 20025,
+        "lf": 146,
+        "cr": 0,
+        "git_blob": "7ef355a7d3bffb30f4e8001bd1f32ef647202569",
+        "sha256": "b188364bd27d597770651d099e556b848cab8f61ed538b89d60d9d0253cd5f39"
+      },
+      "original_author_record": {
+        "id": "CDT-review",
+        "identity": {
+          "local_path": "/workspace/scratch/8e5a123ef71e/review-next-batch-cubic-damage-source-tail.md",
+          "bytes": 20025,
+          "lf": 146,
+          "cr": 0,
+          "git_blob": "7ef355a7d3bffb30f4e8001bd1f32ef647202569",
+          "sha256": "b188364bd27d597770651d099e556b848cab8f61ed538b89d60d9d0253cd5f39"
+        },
+        "actual_reading": {
+          "actor": "audit_native",
+          "fresh_current_ranges": [
+            [
+              1,
+              146
+            ]
+          ],
+          "fresh_current_lf": 146,
+          "mode": "fresh complete main",
+          "new_ancestor_vote": false
+        },
+        "role": "audit_response reviewer; audit_native source reader only",
+        "use": "Complete existing nonauthor PASS, proof and scope; full fresh reading after review freeze.",
+        "remote_binding": null,
+        "original_source_ledger": {
+          "local_path": "/workspace/scratch/8e5a123ef71e/review-next-batch-cubic-damage-source-tail-sources.json",
+          "bytes": 66452,
+          "lf": 1402,
+          "cr": 0,
+          "git_blob": "6a9b614985436e079684690fd6af0c99b7902ea1",
+          "sha256": "2563a61382474d482d814eb648120e6d1da6d618c5f84bf90d56fcab5afca192"
+        },
+        "original_freeze": {
+          "local_path": "/workspace/scratch/8e5a123ef71e/review-next-batch-cubic-damage-source-tail-freeze.json",
+          "bytes": 6149,
+          "lf": 118,
+          "cr": 0,
+          "git_blob": "8dc1c94799ea33a39e3a2f962c0d2e1de53c175a",
+          "sha256": "9b22ab3822d51452e8b30d6b470fbb7c0239ef71e60487b4081a3cc8d1ca3a49"
+        }
+      },
+      "reviewer_actual_reading": {
+        "actor": "audit_response",
+        "retained_complete_lf": 146,
+        "fresh_lf_ranges": [],
+        "fresh_lf": 0,
+        "mode": "Own completed review fully read back in preceding task; no self/ancestor vote"
+      },
+      "reviewer_use": "Own prior complete CDT PASS, proof and scope retained; no fresh CDT-review semantic reading or additional vote in this LR task.",
+      "reviewer_role": "LR complete nonauthor reviewer; upstream SC author and preceding CDT reviewer, not LR contributor; all ancestral roles unchanged",
+      "new_ancestor_vote": false
+    },
+    {
+      "id": "RSO",
+      "identity": {
+        "local_path": "/workspace/scratch/8e5a123ef71e/next-batch-retained-source-root-occupation.md",
+        "bytes": 23029,
+        "lf": 211,
+        "cr": 0,
+        "git_blob": "a162cd2f4c9b28afe3e8dc1f5377851095c7febb",
+        "sha256": "d1cb70134f0debfcd3e0938a2ec52850ded91ea90d999ddb1f7d6772324a0b36"
+      },
+      "original_author_record": {
+        "id": "RSO",
+        "identity": {
+          "local_path": "/workspace/scratch/8e5a123ef71e/next-batch-retained-source-root-occupation.md",
+          "bytes": 23029,
+          "lf": 211,
+          "cr": 0,
+          "git_blob": "a162cd2f4c9b28afe3e8dc1f5377851095c7febb",
+          "sha256": "d1cb70134f0debfcd3e0938a2ec52850ded91ea90d999ddb1f7d6772324a0b36"
+        },
+        "actual_reading": {
+          "actor": "audit_native",
+          "fresh_current_ranges": [],
+          "fresh_current_lf": 0,
+          "retained_scope": "Complete prior main/review reading retained as precisely recorded by the inherited CDT source record; none of another actor's reading is newly claimed.",
+          "new_ancestor_vote": false
+        },
+        "role": "Native is RSO and CDT author, original SC reviewer; no self-review or added ancestor vote. Other original roles remain as in inherited record.",
+        "use": "Original Q/CP conditional law, projected source containment, real root clock and adopted RM-v2 moments/tail.",
+        "remote_binding": null,
+        "inherited_CDT_source_record": {
+          "id": "RSO",
+          "identity": {
+            "local_path": "/workspace/scratch/8e5a123ef71e/next-batch-retained-source-root-occupation.md",
+            "bytes": 23029,
+            "lf": 211,
+            "cr": 0,
+            "git_blob": "a162cd2f4c9b28afe3e8dc1f5377851095c7febb",
+            "sha256": "d1cb70134f0debfcd3e0938a2ec52850ded91ea90d999ddb1f7d6772324a0b36"
+          },
+          "actual_reading": {
+            "actor": "audit_native",
+            "fresh_current_task_ranges": [
+              [
+                1,
+                211
+              ]
+            ],
+            "fresh_current_task_lf": 211,
+            "mode": "Fresh complete211LF current research task; own author source.",
+            "new_ancestor_review_vote": false
+          },
+          "role": "Original author/reviewer role in original_author_record remains unchanged; this row is not a new ancestor review vote.",
+          "use": "Original laws, projected first-source containment, original root clock, conditional current law, critical construction and adopted RM moment/tail.",
+          "remote_binding": null,
+          "inherited_scope_record": {
+            "id": "RSO",
+            "identity": {
+              "local_path": "/workspace/scratch/8e5a123ef71e/next-batch-retained-source-root-occupation.md",
+              "bytes": 23029,
+              "lf": 211,
+              "cr": 0,
+              "git_blob": "a162cd2f4c9b28afe3e8dc1f5377851095c7febb",
+              "sha256": "d1cb70134f0debfcd3e0938a2ec52850ded91ea90d999ddb1f7d6772324a0b36"
+            },
+            "original_author_record": {
+              "id": "RSO",
+              "identity": {
+                "local_path": "/workspace/scratch/8e5a123ef71e/next-batch-retained-source-root-occupation.md",
+                "bytes": 23029,
+                "lf": 211,
+                "cr": 0,
+                "git_blob": "a162cd2f4c9b28afe3e8dc1f5377851095c7febb",
+                "sha256": "d1cb70134f0debfcd3e0938a2ec52850ded91ea90d999ddb1f7d6772324a0b36"
+              },
+              "actual_reading": {
+                "actor": "audit_response",
+                "mode": "fresh complete main",
+                "line_ranges": [
+                  [
+                    1,
+                    211
+                  ]
+                ],
+                "fresh_semantic_lf": 211,
+                "untruncated_completed_ranges": true
+              },
+              "role": "Native author; response has no RSO formation role.",
+              "use": "Direct adopted actual proper-Q, two residual sources, CP core, RSO8-20 connection/occupation and reviewed RM constants. No new audit of all ancestor proofs.",
+              "direct_math_premise": true,
+              "remote_binding": null,
+              "unbound_status": "Frozen local scratch original; no canonical remote binding asserted at the fixed saved tree. No later HEAD requested."
+            },
+            "reviewer_actual_reading": {
+              "actor": "audit_native",
+              "line_ranges": [
+                [
+                  1,
+                  211
+                ]
+              ],
+              "fresh_semantic_lf": 211,
+              "mode": "fresh complete; reviewer is its author, not an independent RSO reviewer",
+              "untruncated_completed_ranges": true
+            },
+            "reviewer_use": "Direct adopted actual proper-Q, two residual sources, CP core, RSO8-20 connection/occupation and reviewed RM constants. No new audit of all ancestor proofs.",
+            "role_boundary": "Original author/reviewer role in original_author_record remains unchanged; this row is not a new ancestor review vote."
+          }
+        }
+      },
+      "reviewer_actual_reading": {
+        "actor": "audit_response",
+        "retained_complete_lf": 211,
+        "fresh_lf_ranges": [],
+        "fresh_lf": 0,
+        "mode": "Complete preceding B35/SC/CDT reading retained; no new RSO review"
+      },
+      "reviewer_use": "Original Q/CP conditional law, projected source containment, real root clock and adopted RM-v2 moments/tail.",
+      "reviewer_role": "LR complete nonauthor reviewer; upstream SC author and preceding CDT reviewer, not LR contributor; all ancestral roles unchanged",
+      "new_ancestor_vote": false
+    },
+    {
+      "id": "RSO-review",
+      "identity": {
+        "local_path": "/workspace/scratch/8e5a123ef71e/review-next-batch-retained-source-root-occupation.md",
+        "bytes": 20018,
+        "lf": 120,
+        "cr": 0,
+        "git_blob": "ea1ed660b29a528dd00e16e9f6dab0991bca717a",
+        "sha256": "4863c0ed498b667d7b775eaeeb426ae57303eb251ab84830cf365deb2372f23d"
+      },
+      "original_author_record": {
+        "id": "RSO-review",
+        "identity": {
+          "local_path": "/workspace/scratch/8e5a123ef71e/review-next-batch-retained-source-root-occupation.md",
+          "bytes": 20018,
+          "lf": 120,
+          "cr": 0,
+          "git_blob": "ea1ed660b29a528dd00e16e9f6dab0991bca717a",
+          "sha256": "4863c0ed498b667d7b775eaeeb426ae57303eb251ab84830cf365deb2372f23d"
+        },
+        "actual_reading": {
+          "actor": "audit_native",
+          "fresh_current_ranges": [],
+          "fresh_current_lf": 0,
+          "retained_scope": "Complete prior main/review reading retained as precisely recorded by the inherited CDT source record; none of another actor's reading is newly claimed.",
+          "new_ancestor_vote": false
+        },
+        "role": "Native is RSO and CDT author, original SC reviewer; no self-review or added ancestor vote. Other original roles remain as in inherited record.",
+        "use": "Existing scale complete nonauthor PASS on RSO and its exact source/limit contract.",
+        "remote_binding": null,
+        "inherited_CDT_source_record": {
+          "id": "RSO-review",
+          "identity": {
+            "local_path": "/workspace/scratch/8e5a123ef71e/review-next-batch-retained-source-root-occupation.md",
+            "bytes": 20018,
+            "lf": 120,
+            "cr": 0,
+            "git_blob": "ea1ed660b29a528dd00e16e9f6dab0991bca717a",
+            "sha256": "4863c0ed498b667d7b775eaeeb426ae57303eb251ab84830cf365deb2372f23d"
+          },
+          "actual_reading": {
+            "actor": "audit_native",
+            "fresh_current_task_ranges": [],
+            "fresh_current_task_lf": 0,
+            "mode": "Retained complete120LF from immediately preceding SC review preparation.",
+            "new_ancestor_review_vote": false
+          },
+          "role": "Original author/reviewer role in original_author_record remains unchanged; this row is not a new ancestor review vote.",
+          "use": "Existing scale independent PASS on own RSO input; no self-review.",
+          "remote_binding": null,
+          "inherited_scope_record": {
+            "id": "RSO-review",
+            "identity": {
+              "local_path": "/workspace/scratch/8e5a123ef71e/review-next-batch-retained-source-root-occupation.md",
+              "bytes": 20018,
+              "lf": 120,
+              "cr": 0,
+              "git_blob": "ea1ed660b29a528dd00e16e9f6dab0991bca717a",
+              "sha256": "4863c0ed498b667d7b775eaeeb426ae57303eb251ab84830cf365deb2372f23d"
+            },
+            "original_author_record": {
+              "id": "RSO-review",
+              "identity": {
+                "local_path": "/workspace/scratch/8e5a123ef71e/review-next-batch-retained-source-root-occupation.md",
+                "bytes": 20018,
+                "lf": 120,
+                "cr": 0,
+                "git_blob": "ea1ed660b29a528dd00e16e9f6dab0991bca717a",
+                "sha256": "4863c0ed498b667d7b775eaeeb426ae57303eb251ab84830cf365deb2372f23d"
+              },
+              "actual_reading": {
+                "actor": "audit_response",
+                "mode": "fresh complete existing review",
+                "line_ranges": [
+                  [
+                    1,
+                    120
+                  ]
+                ],
+                "fresh_semantic_lf": 120,
+                "untruncated_completed_ranges": true
+              },
+              "role": "Scale reviewer; response is source reader only.",
+              "use": "Existing scale complete nonauthor PASS and explicit source/critical passage limits; reading this review is not another RSO vote.",
+              "direct_math_premise": true,
+              "remote_binding": null,
+              "unbound_status": "Frozen local scratch original; no canonical remote binding asserted at the fixed saved tree. No later HEAD requested."
+            },
+            "reviewer_actual_reading": {
+              "actor": "audit_native",
+              "line_ranges": [
+                [
+                  1,
+                  120
+                ]
+              ],
+              "fresh_semantic_lf": 120,
+              "mode": "fresh complete existing scale review; no extra ancestor vote",
+              "untruncated_completed_ranges": true
+            },
+            "reviewer_use": "Existing scale complete nonauthor PASS and explicit source/critical passage limits; reading this review is not another RSO vote.",
+            "role_boundary": "Original author/reviewer role in original_author_record remains unchanged; this row is not a new ancestor review vote."
+          }
+        }
+      },
+      "reviewer_actual_reading": {
+        "actor": "audit_response",
+        "retained_complete_lf": 120,
+        "fresh_lf_ranges": [],
+        "fresh_lf": 0,
+        "mode": "Complete existing scale review reading retained; no new RSO vote"
+      },
+      "reviewer_use": "Existing scale complete nonauthor PASS on RSO and its exact source/limit contract.",
+      "reviewer_role": "LR complete nonauthor reviewer; upstream SC author and preceding CDT reviewer, not LR contributor; all ancestral roles unchanged",
+      "new_ancestor_vote": false
+    },
+    {
+      "id": "CP",
+      "identity": {
+        "local_path": "/workspace/scratch/8e5a123ef71e/next-bac-peer333-CP.md",
+        "bytes": 25535,
+        "lf": 271,
+        "cr": 0,
+        "git_blob": "f8ce1f7e35e1f2bf88570aaaab1e1e0982cf6d43",
+        "sha256": "43110f1252c5473acc3c7b66c7a876bdb9e036e4ce2a3666a71cd60ce3a4a972"
+      },
+      "original_author_record": {
+        "id": "CP",
+        "identity": {
+          "local_path": "/workspace/scratch/8e5a123ef71e/next-bac-peer333-CP.md",
+          "bytes": 25535,
+          "lf": 271,
+          "cr": 0,
+          "git_blob": "f8ce1f7e35e1f2bf88570aaaab1e1e0982cf6d43",
+          "sha256": "43110f1252c5473acc3c7b66c7a876bdb9e036e4ce2a3666a71cd60ce3a4a972"
+        },
+        "actual_reading": {
+          "actor": "audit_native",
+          "fresh_current_ranges": [
+            [
+              88,
+              125
+            ],
+            [
+              210,
+              271
+            ]
+          ],
+          "fresh_current_lf": 100,
+          "retained_scope": "Complete prior main/review reading retained as precisely recorded by the inherited CDT source record; none of another actor's reading is newly claimed.",
+          "new_ancestor_vote": false
+        },
+        "role": "Native is RSO and CDT author, original SC reviewer; no self-review or added ancestor vote. Other original roles remain as in inherited record.",
+        "use": "Genuine connected target-retaining core, finite one-vertex erasure, prefix measurability and actual fixed-source critical passage.",
+        "remote_binding": {
+          "repository": "ACACIA0047/ising-model",
+          "ref": "2b63a3ed6ada2947a7ee7d42574695effad34a52",
+          "tree": "84d89f9b36e9ae0ede0fcbf7d26d4c336d692e8d",
+          "canonical_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/target-core-partition-and-reciprocal-history.md",
+          "git_blob": "f8ce1f7e35e1f2bf88570aaaab1e1e0982cf6d43",
+          "matched": true
+        },
+        "inherited_CDT_source_record": {
+          "id": "CP",
+          "identity": {
+            "local_path": "/workspace/scratch/8e5a123ef71e/next-bac-peer333-CP.md",
+            "bytes": 25535,
+            "lf": 271,
+            "cr": 0,
+            "git_blob": "f8ce1f7e35e1f2bf88570aaaab1e1e0982cf6d43",
+            "sha256": "43110f1252c5473acc3c7b66c7a876bdb9e036e4ce2a3666a71cd60ce3a4a972"
+          },
+          "actual_reading": {
+            "actor": "audit_native",
+            "fresh_current_task_ranges": [
+              [
+                88,
+                125
+              ],
+              [
+                210,
+                271
+              ]
+            ],
+            "fresh_current_task_lf": 100,
+            "mode": "Fresh selected100LF current task; retained complete271LF and repaired display from preceding SC preparation.",
+            "new_ancestor_review_vote": false
+          },
+          "role": "Peer source authorship and original complete review retained; current reading is not another review of that paper.",
+          "use": "Genuine connected target core, actual one-vertex complements, parity projection and critical passage; source/time discounted theorem not newly adopted.",
+          "remote_binding": {
+            "repository": "ACACIA0047/ising-model",
+            "ref": "2b63a3ed6ada2947a7ee7d42574695effad34a52",
+            "tree": "84d89f9b36e9ae0ede0fcbf7d26d4c336d692e8d",
+            "canonical_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/target-core-partition-and-reciprocal-history.md",
+            "git_blob": "f8ce1f7e35e1f2bf88570aaaab1e1e0982cf6d43",
+            "matched": true
+          },
+          "inherited_scope_record": {
+            "id": "CP",
+            "identity": {
+              "local_path": "/workspace/scratch/8e5a123ef71e/next-bac-peer333-CP.md",
+              "bytes": 25535,
+              "lf": 271,
+              "cr": 0,
+              "git_blob": "f8ce1f7e35e1f2bf88570aaaab1e1e0982cf6d43",
+              "sha256": "43110f1252c5473acc3c7b66c7a876bdb9e036e4ce2a3666a71cd60ce3a4a972"
+            },
+            "original_preparation_record": {
+              "id": "CP",
+              "identity": {
+                "local_path": "/workspace/scratch/8e5a123ef71e/next-bac-peer333-CP.md",
+                "bytes": 25535,
+                "LF": 271,
+                "CR": 0,
+                "git_blob": "f8ce1f7e35e1f2bf88570aaaab1e1e0982cf6d43",
+                "sha256": "43110f1252c5473acc3c7b66c7a876bdb9e036e4ce2a3666a71cd60ce3a4a972"
+              },
+              "original_remote_binding": {
+                "repository": "ACACIA0047/ising-model",
+                "ref": "98a59e3897681b1ced19ed2774e80101885e71e9",
+                "tree": "28525484b589f22e9f790b5467353387160db4f0",
+                "canonical_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/target-core-partition-and-reciprocal-history.md",
+                "all_matching_canonical_paths": [
+                  "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/target-core-partition-and-reciprocal-history.md"
+                ],
+                "blob_match": true,
+                "evidence_local_path": "/workspace/scratch/8e5a123ef71e/batch33-prepublication-intake.json",
+                "retrieval": "For SO/RM main and review: fresh GitHub fetch_file raw UTF-8 at this ref, verified against full tree. Other rows: existing exact-byte cache independently matched to this saved fixed tree; no new remote fetch claim."
+              },
+              "actual_preparation_reading": "Fresh complete271LF, LF1-145/146-271; combined exec display truncation repaired by complete LF218-271 reread."
+            },
+            "reviewer_actual_reading": {
+              "actor": "audit_native",
+              "line_ranges": [
+                [
+                  1,
+                  271
+                ]
+              ],
+              "fresh_semantic_lf": 271,
+              "mode": "Fresh complete271LF, LF1-145/146-271; combined exec display truncation repaired by complete LF218-271 reread.",
+              "untruncated_completed_ranges": true
+            },
+            "reviewer_use": "Direct source for genuine target-core projection and separate source laws.",
+            "current_binding": {
+              "repository": "ACACIA0047/ising-model",
+              "ref": "2b63a3ed6ada2947a7ee7d42574695effad34a52",
+              "tree": "84d89f9b36e9ae0ede0fcbf7d26d4c336d692e8d",
+              "canonical_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/target-core-partition-and-reciprocal-history.md",
+              "git_blob": "f8ce1f7e35e1f2bf88570aaaab1e1e0982cf6d43",
+              "matched": true
+            },
+            "role_boundary": "Peer source authorship and original complete review retained; current reading is not another review of that paper."
+          }
+        }
+      },
+      "reviewer_actual_reading": {
+        "actor": "audit_response",
+        "retained_complete_lf": 271,
+        "fresh_lf_ranges": [
+          [
+            88,
+            125
+          ],
+          [
+            210,
+            271
+          ]
+        ],
+        "fresh_lf": 100,
+        "mode": "Fresh selected exact genuine-core/erasure/critical domains; retained whole prior271LF distinct"
+      },
+      "reviewer_use": "Genuine connected target-retaining core, finite one-vertex erasure, prefix measurability and actual fixed-source critical passage.",
+      "reviewer_role": "LR complete nonauthor reviewer; upstream SC author and preceding CDT reviewer, not LR contributor; all ancestral roles unchanged",
+      "new_ancestor_vote": false
+    },
+    {
+      "id": "CP-review",
+      "identity": {
+        "local_path": "/workspace/scratch/8e5a123ef71e/next-bac-peer333-CP-review.md",
+        "bytes": 27101,
+        "lf": 182,
+        "cr": 0,
+        "git_blob": "edd8538d8ddaf4d5353b609076d5d0c2ef795cbf",
+        "sha256": "b19a58d5736481acbc6039a0545536e5e3c142b50296a6808dceb6eb0a6ea685"
+      },
+      "original_author_record": {
+        "id": "CP-review",
+        "identity": {
+          "local_path": "/workspace/scratch/8e5a123ef71e/next-bac-peer333-CP-review.md",
+          "bytes": 27101,
+          "lf": 182,
+          "cr": 0,
+          "git_blob": "edd8538d8ddaf4d5353b609076d5d0c2ef795cbf",
+          "sha256": "b19a58d5736481acbc6039a0545536e5e3c142b50296a6808dceb6eb0a6ea685"
+        },
+        "actual_reading": {
+          "actor": "audit_native",
+          "fresh_current_ranges": [],
+          "fresh_current_lf": 0,
+          "retained_scope": "Complete prior main/review reading retained as precisely recorded by the inherited CDT source record; none of another actor's reading is newly claimed.",
+          "new_ancestor_vote": false
+        },
+        "role": "Native is RSO and CDT author, original SC reviewer; no self-review or added ancestor vote. Other original roles remain as in inherited record.",
+        "use": "Existing complete nonauthor review of CP; actual prior full read retained without another vote.",
+        "remote_binding": {
+          "repository": "ACACIA0047/ising-model",
+          "ref": "2b63a3ed6ada2947a7ee7d42574695effad34a52",
+          "tree": "84d89f9b36e9ae0ede0fcbf7d26d4c336d692e8d",
+          "canonical_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-target-core-partition-and-reciprocal-history.md",
+          "git_blob": "edd8538d8ddaf4d5353b609076d5d0c2ef795cbf",
+          "matched": true
+        },
+        "inherited_CDT_source_record": {
+          "id": "CP-review",
+          "identity": {
+            "local_path": "/workspace/scratch/8e5a123ef71e/next-bac-peer333-CP-review.md",
+            "bytes": 27101,
+            "lf": 182,
+            "cr": 0,
+            "git_blob": "edd8538d8ddaf4d5353b609076d5d0c2ef795cbf",
+            "sha256": "b19a58d5736481acbc6039a0545536e5e3c142b50296a6808dceb6eb0a6ea685"
+          },
+          "actual_reading": {
+            "actor": "audit_native",
+            "fresh_current_task_ranges": [],
+            "fresh_current_task_lf": 0,
+            "mode": "Retained complete182LF from preceding SC preparation.",
+            "new_ancestor_review_vote": false
+          },
+          "role": "Peer source authorship and original complete review retained; current reading is not another review of that paper.",
+          "use": "Existing complete review of genuine core and its actual-law construction.",
+          "remote_binding": {
+            "repository": "ACACIA0047/ising-model",
+            "ref": "2b63a3ed6ada2947a7ee7d42574695effad34a52",
+            "tree": "84d89f9b36e9ae0ede0fcbf7d26d4c336d692e8d",
+            "canonical_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-target-core-partition-and-reciprocal-history.md",
+            "git_blob": "edd8538d8ddaf4d5353b609076d5d0c2ef795cbf",
+            "matched": true
+          },
+          "inherited_scope_record": {
+            "id": "CP-review",
+            "identity": {
+              "local_path": "/workspace/scratch/8e5a123ef71e/next-bac-peer333-CP-review.md",
+              "bytes": 27101,
+              "lf": 182,
+              "cr": 0,
+              "git_blob": "edd8538d8ddaf4d5353b609076d5d0c2ef795cbf",
+              "sha256": "b19a58d5736481acbc6039a0545536e5e3c142b50296a6808dceb6eb0a6ea685"
+            },
+            "original_preparation_record": {
+              "id": "CP-review",
+              "identity": {
+                "local_path": "/workspace/scratch/8e5a123ef71e/next-bac-peer333-CP-review.md",
+                "bytes": 27101,
+                "LF": 182,
+                "CR": 0,
+                "git_blob": "edd8538d8ddaf4d5353b609076d5d0c2ef795cbf",
+                "sha256": "b19a58d5736481acbc6039a0545536e5e3c142b50296a6808dceb6eb0a6ea685"
+              },
+              "original_remote_binding": {
+                "repository": "ACACIA0047/ising-model",
+                "ref": "98a59e3897681b1ced19ed2774e80101885e71e9",
+                "tree": "28525484b589f22e9f790b5467353387160db4f0",
+                "canonical_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-target-core-partition-and-reciprocal-history.md",
+                "all_matching_canonical_paths": [
+                  "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-target-core-partition-and-reciprocal-history.md"
+                ],
+                "blob_match": true,
+                "evidence_local_path": "/workspace/scratch/8e5a123ef71e/batch33-prepublication-intake.json",
+                "retrieval": "For SO/RM main and review: fresh GitHub fetch_file raw UTF-8 at this ref, verified against full tree. Other rows: existing exact-byte cache independently matched to this saved fixed tree; no new remote fetch claim."
+              },
+              "actual_preparation_reading": "Fresh complete182LF, displayed1-100/101-182."
+            },
+            "reviewer_actual_reading": {
+              "actor": "audit_native",
+              "line_ranges": [
+                [
+                  1,
+                  182
+                ]
+              ],
+              "fresh_semantic_lf": 182,
+              "mode": "Fresh complete182LF, displayed1-100/101-182.",
+              "untruncated_completed_ranges": true
+            },
+            "reviewer_use": "Direct source for genuine target-core projection and separate source laws.",
+            "current_binding": {
+              "repository": "ACACIA0047/ising-model",
+              "ref": "2b63a3ed6ada2947a7ee7d42574695effad34a52",
+              "tree": "84d89f9b36e9ae0ede0fcbf7d26d4c336d692e8d",
+              "canonical_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-target-core-partition-and-reciprocal-history.md",
+              "git_blob": "edd8538d8ddaf4d5353b609076d5d0c2ef795cbf",
+              "matched": true
+            },
+            "role_boundary": "Peer source authorship and original complete review retained; current reading is not another review of that paper."
+          }
+        }
+      },
+      "reviewer_actual_reading": {
+        "actor": "audit_response",
+        "retained_complete_lf": 182,
+        "fresh_lf_ranges": [],
+        "fresh_lf": 0,
+        "mode": "Whole prior CDT source read retained; no new CP vote"
+      },
+      "reviewer_use": "Existing complete nonauthor review of CP; actual prior full read retained without another vote.",
+      "reviewer_role": "LR complete nonauthor reviewer; upstream SC author and preceding CDT reviewer, not LR contributor; all ancestral roles unchanged",
+      "new_ancestor_vote": false
+    },
+    {
+      "id": "KS",
+      "identity": {
+        "local_path": "/workspace/scratch/8e5a123ef71e/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md",
+        "bytes": 17637,
+        "lf": 146,
+        "cr": 0,
+        "git_blob": "4a6364627a0be2342d4c55373f211c8c0470926e",
+        "sha256": "02442e4616a29df4418a4bb0e3f8c465c247ae44a659abf51932d4240da0e6eb"
+      },
+      "original_author_record": {
+        "id": "KS",
+        "identity": {
+          "local_path": "/workspace/scratch/8e5a123ef71e/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md",
+          "bytes": 17637,
+          "lf": 146,
+          "cr": 0,
+          "git_blob": "4a6364627a0be2342d4c55373f211c8c0470926e",
+          "sha256": "02442e4616a29df4418a4bb0e3f8c465c247ae44a659abf51932d4240da0e6eb"
+        },
+        "actual_reading": {
+          "actor": "audit_native",
+          "fresh_current_ranges": [],
+          "fresh_current_lf": 0,
+          "retained_scope": "Complete prior main/review reading retained as precisely recorded by the inherited CDT source record; none of another actor's reading is newly claimed.",
+          "new_ancestor_vote": false
+        },
+        "role": "Native is RSO and CDT author, original SC reviewer; no self-review or added ancestor vote. Other original roles remain as in inherited record.",
+        "use": "Existing fixed finite-source actual critical NS construction and finite edge deletion passage.",
+        "remote_binding": {
+          "repository": "ACACIA0047/ising-model",
+          "ref": "2b63a3ed6ada2947a7ee7d42574695effad34a52",
+          "tree": "84d89f9b36e9ae0ede0fcbf7d26d4c336d692e8d",
+          "canonical_matches": [
+            {
+              "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md",
+              "blob": "4a6364627a0be2342d4c55373f211c8c0470926e",
+              "bytes": 17637
+            }
+          ],
+          "complete_tree_verified": true,
+          "snapshot_identity": null
+        },
+        "inherited_CDT_source_record": {
+          "id": "KS",
+          "identity": {
+            "local_path": "/workspace/scratch/8e5a123ef71e/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md",
+            "bytes": 17637,
+            "lf": 146,
+            "cr": 0,
+            "git_blob": "4a6364627a0be2342d4c55373f211c8c0470926e",
+            "sha256": "02442e4616a29df4418a4bb0e3f8c465c247ae44a659abf51932d4240da0e6eb"
+          },
+          "actual_reading": {
+            "actor": "audit_native",
+            "fresh_current_task_ranges": [
+              [
+                100,
+                146
+              ]
+            ],
+            "fresh_current_task_lf": 47,
+            "mode": "Fresh selected47LF current task; retained complete146LF from preceding SC preparation.",
+            "new_ancestor_review_vote": false
+          },
+          "role": "Original author/reviewer role in original_author_record remains unchanged; this row is not a new ancestor review vote.",
+          "use": "Connected original graph, exact source averaging and full fixed Gaussian limit order; fixed-source law retained from complete earlier read.",
+          "remote_binding": {
+            "repository": "ACACIA0047/ising-model",
+            "ref": "2b63a3ed6ada2947a7ee7d42574695effad34a52",
+            "tree": "84d89f9b36e9ae0ede0fcbf7d26d4c336d692e8d",
+            "canonical_matches": [
+              {
+                "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md",
+                "blob": "4a6364627a0be2342d4c55373f211c8c0470926e",
+                "bytes": 17637
+              }
+            ],
+            "complete_tree_verified": true,
+            "snapshot_identity": null
+          },
+          "inherited_scope_record": {
+            "id": "KS",
+            "identity": {
+              "local_path": "/workspace/scratch/8e5a123ef71e/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md",
+              "bytes": 17637,
+              "lf": 146,
+              "cr": 0,
+              "git_blob": "4a6364627a0be2342d4c55373f211c8c0470926e",
+              "sha256": "02442e4616a29df4418a4bb0e3f8c465c247ae44a659abf51932d4240da0e6eb"
+            },
+            "original_author_record": {
+              "id": "KS",
+              "identity": {
+                "local_path": "/workspace/scratch/8e5a123ef71e/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md",
+                "bytes": 17637,
+                "lf": 146,
+                "cr": 0,
+                "git_blob": "4a6364627a0be2342d4c55373f211c8c0470926e",
+                "sha256": "02442e4616a29df4418a4bb0e3f8c465c247ae44a659abf51932d4240da0e6eb"
+              },
+              "actual_reading": {
+                "actor": "audit_response",
+                "mode": "fresh complete main",
+                "line_ranges": [
+                  [
+                    1,
+                    146
+                  ]
+                ],
+                "fresh_semantic_lf": 146,
+                "untruncated_completed_ranges": true
+              },
+              "role": "Peer331 authorship retained; response source reader only.",
+              "use": "KS3 finite-coordinate parity change, fixed source/deletion law and critical scope. External ADS adoption remains through the already reviewed RSO/KS chain; no primary reread.",
+              "direct_math_premise": true,
+              "remote_binding": {
+                "repository": "ACACIA0047/ising-model",
+                "ref": "2b63a3ed6ada2947a7ee7d42574695effad34a52",
+                "tree": "84d89f9b36e9ae0ede0fcbf7d26d4c336d692e8d",
+                "canonical_matches": [
+                  {
+                    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md",
+                    "blob": "4a6364627a0be2342d4c55373f211c8c0470926e",
+                    "bytes": 17637
+                  }
+                ],
+                "complete_tree_verified": true,
+                "snapshot_identity": null
+              },
+              "unbound_status": null
+            },
+            "reviewer_actual_reading": {
+              "actor": "audit_native",
+              "line_ranges": [
+                [
+                  1,
+                  146
+                ]
+              ],
+              "fresh_semantic_lf": 146,
+              "mode": "fresh complete during immediate input preparation",
+              "untruncated_completed_ranges": true
+            },
+            "reviewer_use": "KS3 finite-coordinate parity change, fixed source/deletion law and critical scope. External ADS adoption remains through the already reviewed RSO/KS chain; no primary reread.",
+            "role_boundary": "Original author/reviewer role in original_author_record remains unchanged; this row is not a new ancestor review vote."
+          }
+        }
+      },
+      "reviewer_actual_reading": {
+        "actor": "audit_response",
+        "retained_complete_lf": 146,
+        "fresh_lf_ranges": [],
+        "fresh_lf": 0,
+        "mode": "Whole prior CDT source read retained; no ADS primary reread"
+      },
+      "reviewer_use": "Existing fixed finite-source actual critical NS construction and finite edge deletion passage.",
+      "reviewer_role": "LR complete nonauthor reviewer; upstream SC author and preceding CDT reviewer, not LR contributor; all ancestral roles unchanged",
+      "new_ancestor_vote": false
+    },
+    {
+      "id": "critical-rooted",
+      "identity": {
+        "local_path": "/workspace/scratch/8e5a123ef71e/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-rooted-exhaustion.md",
+        "bytes": 19603,
+        "lf": 188,
+        "cr": 0,
+        "git_blob": "80f1efb1dfe6736699dc7748a88baeee593bdf58",
+        "sha256": "cb155da3998c6a3e50f5e17fbcbfa2f643a273e580240ce64a0e8b829ecbb8fe"
+      },
+      "original_author_record": {
+        "id": "critical-rooted",
+        "identity": {
+          "local_path": "/workspace/scratch/8e5a123ef71e/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-rooted-exhaustion.md",
+          "bytes": 19603,
+          "lf": 188,
+          "cr": 0,
+          "git_blob": "80f1efb1dfe6736699dc7748a88baeee593bdf58",
+          "sha256": "cb155da3998c6a3e50f5e17fbcbfa2f643a273e580240ce64a0e8b829ecbb8fe"
+        },
+        "actual_reading": {
+          "actor": "audit_native",
+          "fresh_current_ranges": [],
+          "fresh_current_lf": 0,
+          "retained_scope": "Complete prior main/review reading retained as precisely recorded by the inherited CDT source record; none of another actor's reading is newly claimed.",
+          "new_ancestor_vote": false
+        },
+        "role": "Native is RSO and CDT author, original SC reviewer; no self-review or added ancestor vote. Other original roles remain as in inherited record.",
+        "use": "Existing critical double-vacuum finite roots and fixed-source absolute continuity; not a uniform source moment claim.",
+        "remote_binding": {
+          "repository": "ACACIA0047/ising-model",
+          "ref": "2b63a3ed6ada2947a7ee7d42574695effad34a52",
+          "tree": "84d89f9b36e9ae0ede0fcbf7d26d4c336d692e8d",
+          "canonical_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-rooted-exhaustion.md",
+          "git_blob": "80f1efb1dfe6736699dc7748a88baeee593bdf58",
+          "matched": true
+        },
+        "inherited_CDT_source_record": {
+          "id": "critical-rooted",
+          "identity": {
+            "local_path": "/workspace/scratch/8e5a123ef71e/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-rooted-exhaustion.md",
+            "bytes": 19603,
+            "lf": 188,
+            "cr": 0,
+            "git_blob": "80f1efb1dfe6736699dc7748a88baeee593bdf58",
+            "sha256": "cb155da3998c6a3e50f5e17fbcbfa2f643a273e580240ce64a0e8b829ecbb8fe"
+          },
+          "actual_reading": {
+            "actor": "audit_native",
+            "fresh_current_task_ranges": [
+              [
+                1,
+                115
+              ]
+            ],
+            "fresh_current_task_lf": 115,
+            "mode": "Fresh selected115LF current task; retained complete188LF from preceding SC preparation.",
+            "new_ancestor_review_vote": false
+          },
+          "role": "Peer source authorship and original complete review retained; current reading is not another review of that paper.",
+          "use": "Fixed-source finite original current components and critical construction; no new external ADS full read.",
+          "remote_binding": {
+            "repository": "ACACIA0047/ising-model",
+            "ref": "2b63a3ed6ada2947a7ee7d42574695effad34a52",
+            "tree": "84d89f9b36e9ae0ede0fcbf7d26d4c336d692e8d",
+            "canonical_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-rooted-exhaustion.md",
+            "git_blob": "80f1efb1dfe6736699dc7748a88baeee593bdf58",
+            "matched": true
+          },
+          "inherited_scope_record": {
+            "id": "critical-rooted",
+            "identity": {
+              "local_path": "/workspace/scratch/8e5a123ef71e/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-rooted-exhaustion.md",
+              "bytes": 19603,
+              "lf": 188,
+              "cr": 0,
+              "git_blob": "80f1efb1dfe6736699dc7748a88baeee593bdf58",
+              "sha256": "cb155da3998c6a3e50f5e17fbcbfa2f643a273e580240ce64a0e8b829ecbb8fe"
+            },
+            "original_preparation_record": {
+              "id": "critical-rooted",
+              "identity": {
+                "local_path": "/workspace/scratch/8e5a123ef71e/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-rooted-exhaustion.md",
+                "bytes": 19603,
+                "LF": 188,
+                "CR": 0,
+                "git_blob": "80f1efb1dfe6736699dc7748a88baeee593bdf58",
+                "sha256": "cb155da3998c6a3e50f5e17fbcbfa2f643a273e580240ce64a0e8b829ecbb8fe"
+              },
+              "original_remote_binding": {
+                "repository": "ACACIA0047/ising-model",
+                "ref": "98a59e3897681b1ced19ed2774e80101885e71e9",
+                "tree": "28525484b589f22e9f790b5467353387160db4f0",
+                "canonical_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-rooted-exhaustion.md",
+                "all_matching_canonical_paths": [
+                  "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-rooted-exhaustion.md"
+                ],
+                "blob_match": true,
+                "evidence_local_path": "/workspace/scratch/8e5a123ef71e/batch33-prepublication-intake.json",
+                "retrieval": "For SO/RM main and review: fresh GitHub fetch_file raw UTF-8 at this ref, verified against full tree. Other rows: existing exact-byte cache independently matched to this saved fixed tree; no new remote fetch claim."
+              },
+              "actual_preparation_reading": "Fresh complete188LF, displayed1-105/106-188."
+            },
+            "reviewer_actual_reading": {
+              "actor": "audit_native",
+              "line_ranges": [
+                [
+                  1,
+                  188
+                ]
+              ],
+              "fresh_semantic_lf": 188,
+              "mode": "Fresh complete188LF, displayed1-105/106-188.",
+              "untruncated_completed_ranges": true
+            },
+            "reviewer_use": "Direct source for fixed finite-source, finite-deletion root law and component finiteness; external primary papers not newly read.",
+            "current_binding": {
+              "repository": "ACACIA0047/ising-model",
+              "ref": "2b63a3ed6ada2947a7ee7d42574695effad34a52",
+              "tree": "84d89f9b36e9ae0ede0fcbf7d26d4c336d692e8d",
+              "canonical_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-rooted-exhaustion.md",
+              "git_blob": "80f1efb1dfe6736699dc7748a88baeee593bdf58",
+              "matched": true
+            },
+            "role_boundary": "Peer source authorship and original complete review retained; current reading is not another review of that paper."
+          }
+        }
+      },
+      "reviewer_actual_reading": {
+        "actor": "audit_response",
+        "retained_complete_lf": 188,
+        "fresh_lf_ranges": [],
+        "fresh_lf": 0,
+        "mode": "Whole prior CDT source read retained; no new source-uniform/root-moment premise"
+      },
+      "reviewer_use": "Existing critical double-vacuum finite roots and fixed-source absolute continuity; not a uniform source moment claim.",
+      "reviewer_role": "LR complete nonauthor reviewer; upstream SC author and preceding CDT reviewer, not LR contributor; all ancestral roles unchanged",
+      "new_ancestor_vote": false
+    },
+    {
+      "id": "Timar-2011-v2",
+      "identity": {
+        "local_path": "/workspace/scratch/8e5a123ef71e/next-linear-routing-timar-observed-v2-retrieved.txt",
+        "bytes": 22619,
+        "lf": 391,
+        "cr": 0,
+        "git_blob": "8109f4fb999cd154273ef21e7dded71ccd9c97f8",
+        "sha256": "b7215fc9fcc3fc8d0e62fc0f5578bb0c846e24cb95c18f65a2790a63f87ac7b2"
+      },
+      "original_author_record": {
+        "id": "Timar-2011-v2",
+        "kind": "external primary text retrieval, not original PDF byte identity",
+        "title": "Boundary-connectivity via graph theory",
+        "author": "Adam Timar",
+        "version": "arXiv:0711.1713v2 [math.PR], 27 Sep 2011; version observed in fetched PDF text header",
+        "url": "https://arxiv.org/pdf/0711.1713",
+        "first_full_read_web_ref": "turn51view0",
+        "saved_full_response_web_ref": "turn53view0",
+        "identity": {
+          "local_path": "/workspace/scratch/8e5a123ef71e/next-linear-routing-timar-observed-v2-retrieved.txt",
+          "bytes": 22619,
+          "lf": 391,
+          "cr": 0,
+          "git_blob": "8109f4fb999cd154273ef21e7dded71ccd9c97f8",
+          "sha256": "b7215fc9fcc3fc8d0e62fc0f5578bb0c846e24cb95c18f65a2790a63f87ac7b2"
+        },
+        "raw_tool_response_identity": {
+          "local_path": "/workspace/scratch/8e5a123ef71e/next-linear-routing-timar-observed-v2-web-response.json",
+          "bytes": 23172,
+          "lf": 9,
+          "cr": 0,
+          "git_blob": "e1f5b586a84932cbcde30c3838b989b64d28031a",
+          "sha256": "bc366a5f698a39164fc1b85a52f06f6075358c14e685d9e77ccb3f1dac6b13cf"
+        },
+        "actual_reading": {
+          "actor": "audit_native",
+          "fresh_complete_retrieved_lines": [
+            0,
+            388
+          ],
+          "retrieved_pages": [
+            0,
+            7
+          ],
+          "fresh_retrieved_lines": 389,
+          "full_main_including_lemma1_and_theorem4_proof": true,
+          "definition_lines": [
+            158,
+            168
+          ],
+          "theorem4_statement_lines": [
+            297,
+            319
+          ],
+          "theorem4_proof_lines": [
+            323,
+            353
+          ],
+          "older_cited_primary_sources_read": false,
+          "original_pdf_bytes_downloaded": false,
+          "new_independent_review_vote": false
+        },
+        "use": "Theorem 4 visible outer star-boundary is nearest-neighbor connected, arbitrary visibility vertex and finite-box clause. New deletion-safe skeleton and total join are proved separately.",
+        "failed_explicit_version_url": "https://arxiv.org/pdf/0711.1713v2",
+        "failed_attempt_response_identity": {
+          "local_path": "/workspace/scratch/8e5a123ef71e/next-linear-routing-timar-v2-web-response.json",
+          "bytes": 314,
+          "lf": 9,
+          "cr": 0,
+          "git_blob": "41eca67f16b7aaf103038a515df06606394c581b",
+          "sha256": "4a46aff197880f1239cce9601bd4e47301b04b56cceb3b7e840a1d95a530ada8"
+        },
+        "failed_attempt_status": "web DisabledError; retained failure is not a successful PDF fetch or mathematical failure"
+      },
+      "reviewer_actual_reading": {
+        "actor": "audit_response",
+        "kind": "Fresh independent whole retrieved primary text",
+        "successful_url": "https://arxiv.org/pdf/0711.1713",
+        "observed_version": "arXiv0711.1713v2 [math.PR], 27 Sep 2011",
+        "web_ref": "turn57view0",
+        "retrieved_line_ranges": [
+          [
+            0,
+            388
+          ]
+        ],
+        "retrieved_lines": 389,
+        "actual_untruncated_displays": [
+          [
+            0,
+            196
+          ],
+          [
+            195,
+            388
+          ]
+        ],
+        "definitions_and_graph_hypotheses": [
+          [
+            13,
+            27
+          ],
+          [
+            79,
+            108
+          ],
+          [
+            158,
+            184
+          ]
+        ],
+        "lemma1_and_proof": [
+          [
+            111,
+            157
+          ]
+        ],
+        "theorem4_statement_and_full_proof": [
+          [
+            297,
+            353
+          ]
+        ],
+        "printed_theorem_pages": [
+          6,
+          7
+        ],
+        "full_text_semantically_read": true,
+        "original_pdf_bytes_downloaded": false,
+        "raw_pdf_identity": null,
+        "image_inspection": false,
+        "image_request_result": "Screenshot request pageno5/6 returned text-only ImageDisplayed markers (turn58view0/turn58view1), no actual image content visible. No visual reading credited.",
+        "other_cited_primary_papers_read": false,
+        "full_primary_text_in_new_artifacts": false,
+        "author_cache_identity_scope": "Author text/tool response identities separately verified as existing cache metadata, not the independently fetched PDF byte identity."
+      },
+      "reviewer_use": "Theorem 4 visible outer star-boundary is nearest-neighbor connected, arbitrary visibility vertex and finite-box clause. New deletion-safe skeleton and total join are proved separately.",
+      "reviewer_role": "LR complete nonauthor reviewer; upstream SC author and preceding CDT reviewer, not LR contributor; all ancestral roles unchanged",
+      "new_ancestor_vote": false
+    }
+  ],
+  "roles": {
+    "author": "audit_native sole LR formation",
+    "root": "Question/scope only; root prior Timar read is not this review reading",
+    "reviewer": "audit_response independent of LR formation; SC author/CDT complete reviewer disclosed; no ancestor votes",
+    "scale": "No LR formation; prior RSO reviewer only"
+  },
+  "counts": {
+    "source_rows": 9,
+    "unique_source_identity_blobs": 9,
+    "local_predecessor_bodies": 8,
+    "retained_complete_local_predecessor_lf": 1500,
+    "fresh_selected_local_objects": 1,
+    "fresh_selected_local_lf": 100,
+    "fresh_complete_local_predecessor_objects": 0,
+    "fresh_external_primary_objects": 1,
+    "fresh_external_retrieved_lines": 389,
+    "new_primary_visual_pages_read": 0,
+    "author_local_cache_lf_not_counted_as_new_semantic_lines": 391,
+    "new_LR_nonauthor_reviews": 1,
+    "new_ancestor_votes": 0,
+    "recursive_author_ledger_and_freeze_local_identity_declarations": 45,
+    "recursive_distinct_local_identity_targets": 17
+  },
+  "identity_verification": {
+    "recursive_claims": [
+      {
+        "object": "author_ledger",
+        "pointer": "/main",
+        "local_path": "/workspace/scratch/8e5a123ef71e/next-batch-linear-cubic-source-routing.md",
+        "git_blob": "9a74ff661ce1be00861a2fec736b6040f28397c3"
+      },
+      {
+        "object": "author_ledger",
+        "pointer": "/sources/0/identity",
+        "local_path": "/workspace/scratch/8e5a123ef71e/next-batch-cubic-damage-source-tail.md",
+        "git_blob": "e9144dc3eb8948a5e6c375717dde21509d639111"
+      },
+      {
+        "object": "author_ledger",
+        "pointer": "/sources/0/original_source_ledger",
+        "local_path": "/workspace/scratch/8e5a123ef71e/next-batch-cubic-damage-source-tail-sources.json",
+        "git_blob": "a98be7b141add0d3194a970e5a3008edd54ab7b1"
+      },
+      {
+        "object": "author_ledger",
+        "pointer": "/sources/0/original_freeze",
+        "local_path": "/workspace/scratch/8e5a123ef71e/next-batch-cubic-damage-source-tail-freeze.json",
+        "git_blob": "d814a4381f8cd3fee74afa3594b2eb55cffe09ef"
+      },
+      {
+        "object": "author_ledger",
+        "pointer": "/sources/1/identity",
+        "local_path": "/workspace/scratch/8e5a123ef71e/review-next-batch-cubic-damage-source-tail.md",
+        "git_blob": "7ef355a7d3bffb30f4e8001bd1f32ef647202569"
+      },
+      {
+        "object": "author_ledger",
+        "pointer": "/sources/1/original_source_ledger",
+        "local_path": "/workspace/scratch/8e5a123ef71e/review-next-batch-cubic-damage-source-tail-sources.json",
+        "git_blob": "6a9b614985436e079684690fd6af0c99b7902ea1"
+      },
+      {
+        "object": "author_ledger",
+        "pointer": "/sources/1/original_freeze",
+        "local_path": "/workspace/scratch/8e5a123ef71e/review-next-batch-cubic-damage-source-tail-freeze.json",
+        "git_blob": "8dc1c94799ea33a39e3a2f962c0d2e1de53c175a"
+      },
+      {
+        "object": "author_ledger",
+        "pointer": "/sources/2/identity",
+        "local_path": "/workspace/scratch/8e5a123ef71e/next-batch-retained-source-root-occupation.md",
+        "git_blob": "a162cd2f4c9b28afe3e8dc1f5377851095c7febb"
+      },
+      {
+        "object": "author_ledger",
+        "pointer": "/sources/2/inherited_CDT_source_record/identity",
+        "local_path": "/workspace/scratch/8e5a123ef71e/next-batch-retained-source-root-occupation.md",
+        "git_blob": "a162cd2f4c9b28afe3e8dc1f5377851095c7febb"
+      },
+      {
+        "object": "author_ledger",
+        "pointer": "/sources/2/inherited_CDT_source_record/inherited_scope_record/identity",
+        "local_path": "/workspace/scratch/8e5a123ef71e/next-batch-retained-source-root-occupation.md",
+        "git_blob": "a162cd2f4c9b28afe3e8dc1f5377851095c7febb"
+      },
+      {
+        "object": "author_ledger",
+        "pointer": "/sources/2/inherited_CDT_source_record/inherited_scope_record/original_author_record/identity",
+        "local_path": "/workspace/scratch/8e5a123ef71e/next-batch-retained-source-root-occupation.md",
+        "git_blob": "a162cd2f4c9b28afe3e8dc1f5377851095c7febb"
+      },
+      {
+        "object": "author_ledger",
+        "pointer": "/sources/3/identity",
+        "local_path": "/workspace/scratch/8e5a123ef71e/review-next-batch-retained-source-root-occupation.md",
+        "git_blob": "ea1ed660b29a528dd00e16e9f6dab0991bca717a"
+      },
+      {
+        "object": "author_ledger",
+        "pointer": "/sources/3/inherited_CDT_source_record/identity",
+        "local_path": "/workspace/scratch/8e5a123ef71e/review-next-batch-retained-source-root-occupation.md",
+        "git_blob": "ea1ed660b29a528dd00e16e9f6dab0991bca717a"
+      },
+      {
+        "object": "author_ledger",
+        "pointer": "/sources/3/inherited_CDT_source_record/inherited_scope_record/identity",
+        "local_path": "/workspace/scratch/8e5a123ef71e/review-next-batch-retained-source-root-occupation.md",
+        "git_blob": "ea1ed660b29a528dd00e16e9f6dab0991bca717a"
+      },
+      {
+        "object": "author_ledger",
+        "pointer": "/sources/3/inherited_CDT_source_record/inherited_scope_record/original_author_record/identity",
+        "local_path": "/workspace/scratch/8e5a123ef71e/review-next-batch-retained-source-root-occupation.md",
+        "git_blob": "ea1ed660b29a528dd00e16e9f6dab0991bca717a"
+      },
+      {
+        "object": "author_ledger",
+        "pointer": "/sources/4/identity",
+        "local_path": "/workspace/scratch/8e5a123ef71e/next-bac-peer333-CP.md",
+        "git_blob": "f8ce1f7e35e1f2bf88570aaaab1e1e0982cf6d43"
+      },
+      {
+        "object": "author_ledger",
+        "pointer": "/sources/4/inherited_CDT_source_record/identity",
+        "local_path": "/workspace/scratch/8e5a123ef71e/next-bac-peer333-CP.md",
+        "git_blob": "f8ce1f7e35e1f2bf88570aaaab1e1e0982cf6d43"
+      },
+      {
+        "object": "author_ledger",
+        "pointer": "/sources/4/inherited_CDT_source_record/inherited_scope_record/identity",
+        "local_path": "/workspace/scratch/8e5a123ef71e/next-bac-peer333-CP.md",
+        "git_blob": "f8ce1f7e35e1f2bf88570aaaab1e1e0982cf6d43"
+      },
+      {
+        "object": "author_ledger",
+        "pointer": "/sources/4/inherited_CDT_source_record/inherited_scope_record/original_preparation_record/identity",
+        "local_path": "/workspace/scratch/8e5a123ef71e/next-bac-peer333-CP.md",
+        "git_blob": "f8ce1f7e35e1f2bf88570aaaab1e1e0982cf6d43"
+      },
+      {
+        "object": "author_ledger",
+        "pointer": "/sources/5/identity",
+        "local_path": "/workspace/scratch/8e5a123ef71e/next-bac-peer333-CP-review.md",
+        "git_blob": "edd8538d8ddaf4d5353b609076d5d0c2ef795cbf"
+      },
+      {
+        "object": "author_ledger",
+        "pointer": "/sources/5/inherited_CDT_source_record/identity",
+        "local_path": "/workspace/scratch/8e5a123ef71e/next-bac-peer333-CP-review.md",
+        "git_blob": "edd8538d8ddaf4d5353b609076d5d0c2ef795cbf"
+      },
+      {
+        "object": "author_ledger",
+        "pointer": "/sources/5/inherited_CDT_source_record/inherited_scope_record/identity",
+        "local_path": "/workspace/scratch/8e5a123ef71e/next-bac-peer333-CP-review.md",
+        "git_blob": "edd8538d8ddaf4d5353b609076d5d0c2ef795cbf"
+      },
+      {
+        "object": "author_ledger",
+        "pointer": "/sources/5/inherited_CDT_source_record/inherited_scope_record/original_preparation_record/identity",
+        "local_path": "/workspace/scratch/8e5a123ef71e/next-bac-peer333-CP-review.md",
+        "git_blob": "edd8538d8ddaf4d5353b609076d5d0c2ef795cbf"
+      },
+      {
+        "object": "author_ledger",
+        "pointer": "/sources/6/identity",
+        "local_path": "/workspace/scratch/8e5a123ef71e/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md",
+        "git_blob": "4a6364627a0be2342d4c55373f211c8c0470926e"
+      },
+      {
+        "object": "author_ledger",
+        "pointer": "/sources/6/inherited_CDT_source_record/identity",
+        "local_path": "/workspace/scratch/8e5a123ef71e/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md",
+        "git_blob": "4a6364627a0be2342d4c55373f211c8c0470926e"
+      },
+      {
+        "object": "author_ledger",
+        "pointer": "/sources/6/inherited_CDT_source_record/inherited_scope_record/identity",
+        "local_path": "/workspace/scratch/8e5a123ef71e/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md",
+        "git_blob": "4a6364627a0be2342d4c55373f211c8c0470926e"
+      },
+      {
+        "object": "author_ledger",
+        "pointer": "/sources/6/inherited_CDT_source_record/inherited_scope_record/original_author_record/identity",
+        "local_path": "/workspace/scratch/8e5a123ef71e/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md",
+        "git_blob": "4a6364627a0be2342d4c55373f211c8c0470926e"
+      },
+      {
+        "object": "author_ledger",
+        "pointer": "/sources/7/identity",
+        "local_path": "/workspace/scratch/8e5a123ef71e/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-rooted-exhaustion.md",
+        "git_blob": "80f1efb1dfe6736699dc7748a88baeee593bdf58"
+      },
+      {
+        "object": "author_ledger",
+        "pointer": "/sources/7/inherited_CDT_source_record/identity",
+        "local_path": "/workspace/scratch/8e5a123ef71e/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-rooted-exhaustion.md",
+        "git_blob": "80f1efb1dfe6736699dc7748a88baeee593bdf58"
+      },
+      {
+        "object": "author_ledger",
+        "pointer": "/sources/7/inherited_CDT_source_record/inherited_scope_record/identity",
+        "local_path": "/workspace/scratch/8e5a123ef71e/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-rooted-exhaustion.md",
+        "git_blob": "80f1efb1dfe6736699dc7748a88baeee593bdf58"
+      },
+      {
+        "object": "author_ledger",
+        "pointer": "/sources/7/inherited_CDT_source_record/inherited_scope_record/original_preparation_record/identity",
+        "local_path": "/workspace/scratch/8e5a123ef71e/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-rooted-exhaustion.md",
+        "git_blob": "80f1efb1dfe6736699dc7748a88baeee593bdf58"
+      },
+      {
+        "object": "author_ledger",
+        "pointer": "/sources/8/identity",
+        "local_path": "/workspace/scratch/8e5a123ef71e/next-linear-routing-timar-observed-v2-retrieved.txt",
+        "git_blob": "8109f4fb999cd154273ef21e7dded71ccd9c97f8"
+      },
+      {
+        "object": "author_ledger",
+        "pointer": "/sources/8/raw_tool_response_identity",
+        "local_path": "/workspace/scratch/8e5a123ef71e/next-linear-routing-timar-observed-v2-web-response.json",
+        "git_blob": "e1f5b586a84932cbcde30c3838b989b64d28031a"
+      },
+      {
+        "object": "author_ledger",
+        "pointer": "/sources/8/failed_attempt_response_identity",
+        "local_path": "/workspace/scratch/8e5a123ef71e/next-linear-routing-timar-v2-web-response.json",
+        "git_blob": "41eca67f16b7aaf103038a515df06606394c581b"
+      },
+      {
+        "object": "author_freeze",
+        "pointer": "/main",
+        "local_path": "/workspace/scratch/8e5a123ef71e/next-batch-linear-cubic-source-routing.md",
+        "git_blob": "9a74ff661ce1be00861a2fec736b6040f28397c3"
+      },
+      {
+        "object": "author_freeze",
+        "pointer": "/source_ledger",
+        "local_path": "/workspace/scratch/8e5a123ef71e/next-batch-linear-cubic-source-routing-sources.json",
+        "git_blob": "cbfce8081c0cd71b849a5414428b0fe6a4f0701c"
+      },
+      {
+        "object": "author_freeze",
+        "pointer": "/external_primary_material/0",
+        "local_path": "/workspace/scratch/8e5a123ef71e/next-linear-routing-timar-observed-v2-retrieved.txt",
+        "git_blob": "8109f4fb999cd154273ef21e7dded71ccd9c97f8"
+      },
+      {
+        "object": "author_freeze",
+        "pointer": "/external_primary_material/1",
+        "local_path": "/workspace/scratch/8e5a123ef71e/next-linear-routing-timar-observed-v2-web-response.json",
+        "git_blob": "e1f5b586a84932cbcde30c3838b989b64d28031a"
+      },
+      {
+        "object": "author_freeze",
+        "pointer": "/external_primary_material/2",
+        "local_path": "/workspace/scratch/8e5a123ef71e/next-linear-routing-timar-v2-web-response.json",
+        "git_blob": "41eca67f16b7aaf103038a515df06606394c581b"
+      },
+      {
+        "object": "author_freeze",
+        "pointer": "/preservation/CDT_author_trio_exact/0",
+        "local_path": "/workspace/scratch/8e5a123ef71e/next-batch-cubic-damage-source-tail.md",
+        "git_blob": "e9144dc3eb8948a5e6c375717dde21509d639111"
+      },
+      {
+        "object": "author_freeze",
+        "pointer": "/preservation/CDT_author_trio_exact/1",
+        "local_path": "/workspace/scratch/8e5a123ef71e/next-batch-cubic-damage-source-tail-sources.json",
+        "git_blob": "a98be7b141add0d3194a970e5a3008edd54ab7b1"
+      },
+      {
+        "object": "author_freeze",
+        "pointer": "/preservation/CDT_author_trio_exact/2",
+        "local_path": "/workspace/scratch/8e5a123ef71e/next-batch-cubic-damage-source-tail-freeze.json",
+        "git_blob": "d814a4381f8cd3fee74afa3594b2eb55cffe09ef"
+      },
+      {
+        "object": "author_freeze",
+        "pointer": "/preservation/CDT_review_trio_exact/0",
+        "local_path": "/workspace/scratch/8e5a123ef71e/review-next-batch-cubic-damage-source-tail.md",
+        "git_blob": "7ef355a7d3bffb30f4e8001bd1f32ef647202569"
+      },
+      {
+        "object": "author_freeze",
+        "pointer": "/preservation/CDT_review_trio_exact/1",
+        "local_path": "/workspace/scratch/8e5a123ef71e/review-next-batch-cubic-damage-source-tail-sources.json",
+        "git_blob": "6a9b614985436e079684690fd6af0c99b7902ea1"
+      },
+      {
+        "object": "author_freeze",
+        "pointer": "/preservation/CDT_review_trio_exact/2",
+        "local_path": "/workspace/scratch/8e5a123ef71e/review-next-batch-cubic-damage-source-tail-freeze.json",
+        "git_blob": "8dc1c94799ea33a39e3a2f962c0d2e1de53c175a"
+      }
+    ],
+    "distinct_local_targets": [
+      {
+        "local_path": "/workspace/scratch/8e5a123ef71e/next-batch-linear-cubic-source-routing.md",
+        "bytes": 15991,
+        "lf": 214,
+        "cr": 0,
+        "git_blob": "9a74ff661ce1be00861a2fec736b6040f28397c3",
+        "sha256": "195c41d633941681ed70091b44832bd18fbd945635efe686fa08fb4495cea5bf"
+      },
+      {
+        "local_path": "/workspace/scratch/8e5a123ef71e/next-batch-cubic-damage-source-tail.md",
+        "bytes": 21359,
+        "lf": 236,
+        "cr": 0,
+        "git_blob": "e9144dc3eb8948a5e6c375717dde21509d639111",
+        "sha256": "dddd315194902a5f5be743408f4d0f1fe0d2b22f08e438f9a875540c82f3a9b7"
+      },
+      {
+        "local_path": "/workspace/scratch/8e5a123ef71e/next-batch-cubic-damage-source-tail-sources.json",
+        "bytes": 35420,
+        "lf": 742,
+        "cr": 0,
+        "git_blob": "a98be7b141add0d3194a970e5a3008edd54ab7b1",
+        "sha256": "684a0257bcc971c459cac5192d9f79e5356984f1abe591704a5acfe41650895f"
+      },
+      {
+        "local_path": "/workspace/scratch/8e5a123ef71e/next-batch-cubic-damage-source-tail-freeze.json",
+        "bytes": 4924,
+        "lf": 97,
+        "cr": 0,
+        "git_blob": "d814a4381f8cd3fee74afa3594b2eb55cffe09ef",
+        "sha256": "2c1cc26e3d50730cacdbd3de25df933947d3b538a2d6fb141a644ed78478d4a8"
+      },
+      {
+        "local_path": "/workspace/scratch/8e5a123ef71e/review-next-batch-cubic-damage-source-tail.md",
+        "bytes": 20025,
+        "lf": 146,
+        "cr": 0,
+        "git_blob": "7ef355a7d3bffb30f4e8001bd1f32ef647202569",
+        "sha256": "b188364bd27d597770651d099e556b848cab8f61ed538b89d60d9d0253cd5f39"
+      },
+      {
+        "local_path": "/workspace/scratch/8e5a123ef71e/review-next-batch-cubic-damage-source-tail-sources.json",
+        "bytes": 66452,
+        "lf": 1402,
+        "cr": 0,
+        "git_blob": "6a9b614985436e079684690fd6af0c99b7902ea1",
+        "sha256": "2563a61382474d482d814eb648120e6d1da6d618c5f84bf90d56fcab5afca192"
+      },
+      {
+        "local_path": "/workspace/scratch/8e5a123ef71e/review-next-batch-cubic-damage-source-tail-freeze.json",
+        "bytes": 6149,
+        "lf": 118,
+        "cr": 0,
+        "git_blob": "8dc1c94799ea33a39e3a2f962c0d2e1de53c175a",
+        "sha256": "9b22ab3822d51452e8b30d6b470fbb7c0239ef71e60487b4081a3cc8d1ca3a49"
+      },
+      {
+        "local_path": "/workspace/scratch/8e5a123ef71e/next-batch-retained-source-root-occupation.md",
+        "bytes": 23029,
+        "lf": 211,
+        "cr": 0,
+        "git_blob": "a162cd2f4c9b28afe3e8dc1f5377851095c7febb",
+        "sha256": "d1cb70134f0debfcd3e0938a2ec52850ded91ea90d999ddb1f7d6772324a0b36"
+      },
+      {
+        "local_path": "/workspace/scratch/8e5a123ef71e/review-next-batch-retained-source-root-occupation.md",
+        "bytes": 20018,
+        "lf": 120,
+        "cr": 0,
+        "git_blob": "ea1ed660b29a528dd00e16e9f6dab0991bca717a",
+        "sha256": "4863c0ed498b667d7b775eaeeb426ae57303eb251ab84830cf365deb2372f23d"
+      },
+      {
+        "local_path": "/workspace/scratch/8e5a123ef71e/next-bac-peer333-CP.md",
+        "bytes": 25535,
+        "lf": 271,
+        "cr": 0,
+        "git_blob": "f8ce1f7e35e1f2bf88570aaaab1e1e0982cf6d43",
+        "sha256": "43110f1252c5473acc3c7b66c7a876bdb9e036e4ce2a3666a71cd60ce3a4a972"
+      },
+      {
+        "local_path": "/workspace/scratch/8e5a123ef71e/next-bac-peer333-CP-review.md",
+        "bytes": 27101,
+        "lf": 182,
+        "cr": 0,
+        "git_blob": "edd8538d8ddaf4d5353b609076d5d0c2ef795cbf",
+        "sha256": "b19a58d5736481acbc6039a0545536e5e3c142b50296a6808dceb6eb0a6ea685"
+      },
+      {
+        "local_path": "/workspace/scratch/8e5a123ef71e/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md",
+        "bytes": 17637,
+        "lf": 146,
+        "cr": 0,
+        "git_blob": "4a6364627a0be2342d4c55373f211c8c0470926e",
+        "sha256": "02442e4616a29df4418a4bb0e3f8c465c247ae44a659abf51932d4240da0e6eb"
+      },
+      {
+        "local_path": "/workspace/scratch/8e5a123ef71e/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-rooted-exhaustion.md",
+        "bytes": 19603,
+        "lf": 188,
+        "cr": 0,
+        "git_blob": "80f1efb1dfe6736699dc7748a88baeee593bdf58",
+        "sha256": "cb155da3998c6a3e50f5e17fbcbfa2f643a273e580240ce64a0e8b829ecbb8fe"
+      },
+      {
+        "local_path": "/workspace/scratch/8e5a123ef71e/next-linear-routing-timar-observed-v2-retrieved.txt",
+        "bytes": 22619,
+        "lf": 391,
+        "cr": 0,
+        "git_blob": "8109f4fb999cd154273ef21e7dded71ccd9c97f8",
+        "sha256": "b7215fc9fcc3fc8d0e62fc0f5578bb0c846e24cb95c18f65a2790a63f87ac7b2"
+      },
+      {
+        "local_path": "/workspace/scratch/8e5a123ef71e/next-linear-routing-timar-observed-v2-web-response.json",
+        "bytes": 23172,
+        "lf": 9,
+        "cr": 0,
+        "git_blob": "e1f5b586a84932cbcde30c3838b989b64d28031a",
+        "sha256": "bc366a5f698a39164fc1b85a52f06f6075358c14e685d9e77ccb3f1dac6b13cf"
+      },
+      {
+        "local_path": "/workspace/scratch/8e5a123ef71e/next-linear-routing-timar-v2-web-response.json",
+        "bytes": 314,
+        "lf": 9,
+        "cr": 0,
+        "git_blob": "41eca67f16b7aaf103038a515df06606394c581b",
+        "sha256": "4a46aff197880f1239cce9601bd4e47301b04b56cceb3b7e840a1d95a530ada8"
+      },
+      {
+        "local_path": "/workspace/scratch/8e5a123ef71e/next-batch-linear-cubic-source-routing-sources.json",
+        "bytes": 42075,
+        "lf": 896,
+        "cr": 0,
+        "git_blob": "cbfce8081c0cd71b849a5414428b0fe6a4f0701c",
+        "sha256": "4b148afd9078c0c095e9973b1e580ce7a40c8a0e41eb108d1a939b9b7ecf780a"
+      }
+    ],
+    "fixed_saved_trees": [
+      {
+        "identity": {
+          "local_path": "/workspace/scratch/8e5a123ef71e/batch34-live-observation-0735.json",
+          "bytes": 4365051,
+          "lf": 86661,
+          "cr": 0,
+          "git_blob": "6155dde3eef953a2d34018050ebc6558f99ddeac",
+          "sha256": "db24458d9c1acd8fd77a097c63291acda42279fd15b4cf8c477f7fea29ae9867"
+        },
+        "ref": "2b63a3ed6ada2947a7ee7d42574695effad34a52",
+        "tree": "84d89f9b36e9ae0ede0fcbf7d26d4c336d692e8d",
+        "blob_leaves": 10103,
+        "truncated": false
+      },
+      {
+        "identity": {
+          "local_path": "/workspace/scratch/8e5a123ef71e/batch33-prepublication-intake.json",
+          "bytes": 4152004,
+          "lf": 82707,
+          "cr": 0,
+          "git_blob": "fe3cb4d9a2409c72d74118d9dfcf09ff410ee297",
+          "sha256": "b441a6ff864fd6f39c1004672ec34a62a2eacb191ac655be5b656f181d1331d7"
+        },
+        "ref": "98a59e3897681b1ced19ed2774e80101885e71e9",
+        "tree": "28525484b589f22e9f790b5467353387160db4f0",
+        "blob_leaves": 9662,
+        "truncated": false
+      }
+    ],
+    "four_direct_and_three_historical_bindings": [
+      {
+        "ref": "2b63a3ed6ada2947a7ee7d42574695effad34a52",
+        "tree": "84d89f9b36e9ae0ede0fcbf7d26d4c336d692e8d",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/target-core-partition-and-reciprocal-history.md",
+        "git_blob": "f8ce1f7e35e1f2bf88570aaaab1e1e0982cf6d43",
+        "bytes": 25535
+      },
+      {
+        "ref": "2b63a3ed6ada2947a7ee7d42574695effad34a52",
+        "tree": "84d89f9b36e9ae0ede0fcbf7d26d4c336d692e8d",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-target-core-partition-and-reciprocal-history.md",
+        "git_blob": "edd8538d8ddaf4d5353b609076d5d0c2ef795cbf",
+        "bytes": 27101
+      },
+      {
+        "ref": "2b63a3ed6ada2947a7ee7d42574695effad34a52",
+        "tree": "84d89f9b36e9ae0ede0fcbf7d26d4c336d692e8d",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md",
+        "git_blob": "4a6364627a0be2342d4c55373f211c8c0470926e",
+        "bytes": 17637
+      },
+      {
+        "ref": "2b63a3ed6ada2947a7ee7d42574695effad34a52",
+        "tree": "84d89f9b36e9ae0ede0fcbf7d26d4c336d692e8d",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-rooted-exhaustion.md",
+        "git_blob": "80f1efb1dfe6736699dc7748a88baeee593bdf58",
+        "bytes": 19603
+      },
+      {
+        "ref": "98a59e3897681b1ced19ed2774e80101885e71e9",
+        "tree": "28525484b589f22e9f790b5467353387160db4f0",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/target-core-partition-and-reciprocal-history.md",
+        "git_blob": "f8ce1f7e35e1f2bf88570aaaab1e1e0982cf6d43",
+        "bytes": 25535
+      },
+      {
+        "ref": "98a59e3897681b1ced19ed2774e80101885e71e9",
+        "tree": "28525484b589f22e9f790b5467353387160db4f0",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-target-core-partition-and-reciprocal-history.md",
+        "git_blob": "edd8538d8ddaf4d5353b609076d5d0c2ef795cbf",
+        "bytes": 27101
+      },
+      {
+        "ref": "98a59e3897681b1ced19ed2774e80101885e71e9",
+        "tree": "28525484b589f22e9f790b5467353387160db4f0",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-rooted-exhaustion.md",
+        "git_blob": "80f1efb1dfe6736699dc7748a88baeee593bdf58",
+        "bytes": 19603
+      }
+    ],
+    "all_subjects_and_source_identities_match": true,
+    "original_ledger_reconstructed_UTF8": true,
+    "no_later_HEAD_requested": true
+  },
+  "proof_coverage": [
+    {
+      "labels": "LR1",
+      "verified": "Independent full primary text and source version; choose vertex within any complementary component; correct star-boundary/nearest-path direction; finite cube hypotheses including nearest edges and squares."
+    },
+    {
+      "labels": "LR2-5",
+      "verified": "Finite excursions, entry/exit survive, outside replacement edges cannot be in incident damage; loop erasure and genuine single-root CP attachment exclusion."
+    },
+    {
+      "labels": "LR6-9",
+      "verified": "One spanning tree pays total even source join, no factor source count; K plus coordinate path size<=u+3D; real-edge GKS and direction for0<t<1; repeated/empty sources and finite host."
+    },
+    {
+      "labels": "LR10-13",
+      "verified": "Original properQ four physical marks, actual target-flipped first current, nominal initialization unchanged, separate parity histories, incident damage and source projection, complete actual union roots, no hidden observer change."
+    },
+    {
+      "labels": "LR14-16",
+      "verified": "Real n and strict threshold imply hidden U>n;6root clock; exact original target prior/prefix density/b_F cancellation with actual target-dependent stops; diameter flag retained and Cauchy removal."
+    },
+    {
+      "labels": "LR17-20",
+      "verified": "Inherited60/c moment, min(1,(2delta+C L^-1/2)/c) and factor2, lambda positive, allrealR>=R0,L>=16; actual four-distinct source parity gives U>=rhoR and D<=A U/rho;27(1+3A/rho)log1/t coefficient and limit order."
+    },
+    {
+      "labels": "All unnumbered scope",
+      "verified": "Direct actual infinite-history geometry with finite roots, fixed finite path free limits, original fixed-R full summable source and Tonelli then scale; no inverse moment/positive capture/payment upgrades."
+    }
+  ],
+  "unpaid": [
+    "fixed-positive gamma bad occupation",
+    "inverse-source exponential moment and joint time cost",
+    "POS polynomial origin weight and its clock",
+    "entire unsigned O(delta), macro mark frequency or positive capture",
+    "H-family intersection/collapse existence/Binder floor/pure-power/nonGaussian conformal limit"
+  ],
+  "primary_preservation": {
+    "only_URL_identity_actual_reading_short_locators_in_new_artifacts": true,
+    "full_primary_text_embedded": false,
+    "existing_author_text_and_response_caches_unchanged": true,
+    "new_raw_pdf_hash_claimed": false,
+    "copyright_boundary": "No verbatim primary theorem or full article copied into new reviewer files."
+  },
+  "actual_subject_reading": {
+    "main_lf": 214,
+    "ledger_full_ranges": [
+      [
+        1,
+        300
+      ],
+      [
+        301,
+        610
+      ],
+      [
+        611,
+        896
+      ]
+    ],
+    "freeze_completed_ranges": [
+      [
+        1,
+        88
+      ],
+      [
+        65,
+        148
+      ]
+    ],
+    "initial_aggregate_truncation": "First parallel output had aggregate truncation in freeze/primary; entire main was visible; full freeze overlapping ranges and whole primary bounded ranges then read; none counted from missing text."
+  },
+  "execution": {
+    "Python": "uv run --no-project python metadata only",
+    "mathematical_programs": 0,
+    "enumerations": 0,
+    "simulations": 0,
+    "symbolic_numerical_checks": 0,
+    "old_checkers": 0,
+    "received_helpers_executed": 0,
+    "external_open_calls": 2,
+    "external_screenshot_calls": 1,
+    "screenshot_visual_success": false,
+    "repo_writes": 0,
+    "frozen_original_changes": 0,
+    "new_files": "Only reviewer main/source/freeze in scratch",
+    "new_repository_requests": 0,
+    "tool_or_metadata_program_errors": 0,
+    "initial_display_truncation_repaired": true
+  }
+}

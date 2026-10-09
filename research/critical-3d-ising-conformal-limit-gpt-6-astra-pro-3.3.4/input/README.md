@@ -1,6 +1,14 @@
 # 输入说明
 
-## 第三十七批远端接续
+## 第三十八批远端接续
+
+[地图](remote-main-intake-batch38.md)固定已验证回执7b025039／tree d2878ae9：完整组装树11377叶、13unit、own813，989个tree hash核同。第37研究24完整raw1552408B及回执38038B786LF已核；807旧非导航804local+3remote受保护。
+
+[来源](batch38-source.json)保LR与FMV各作者/完整非作者审稿六件，共12原件323231B。[核算](../work/source-accounting-batch38.md)、[完整可逆原账](source-accounting-batch38.json)及[freeze](source-accounting-freeze-batch38.json)另472974B；15副本796205B16106LF。四原账40occ19blobs，230声明43路径，67历史声明17triples；当前旁17/66/36分开。Timár只保实际observed-v2读域与cache身份，不复制全文。
+
+[采用范围](adoption-scope-batch38.md)保全第二源允许的线性source阈值、真实P完成即时失配图预算和实际质量分母；原H_tau、J_g/R_T、inverse源及正odd接口仍缺。QST/SFC/HM非本批前提。
+
+## 第三十七批历史接续
 
 [地图](remote-main-intake-batch37.md)固定09:36:19 UTC main399c／tree283ff39e完整树10997叶、13unit、own794。第36研究24完整raw1407235B及回执27229B594LF已核同；788旧非导航785local+3remote保护，其他unit只读。
 

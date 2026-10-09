@@ -2,7 +2,15 @@
 
 本目录保存与证明中具体代数风险对应的精确检查。所有脚本只使用 Python 标准库；使用仓库规定的 `uv run` 执行。
 
-## 第三十七批：三维源项尾与QVL采用接口
+## 第三十八批：线性源路由与真实首次失配图
+
+[LR](../work/linear-cubic-source-routing-batch38.md)及[完整独审](../work/review-linear-cubic-source-routing-batch38.md)、[FMV](../work/first-mismatch-variance-transfer-batch38.md)及[完整独审](../work/review-first-mismatch-variance-transfer-batch38.md)均PASS。native/scale分别作者，response未参与这两稿形成，旧祖先角色照录；root不加数学票。
+
+检查真实host/Timár方向/CP单附件/全偶源单次join与27(U+3D)，原clock/cV/marks/RM factor2限序；检查真实P-heavy完成、可预测即时graph、firsthit/layercake、m_g≤c与归一分母、J_g/R_T及原H_tau后续未付。QST/SFC/HM不倒填本稿。
+
+[报告](../output/batch-38.md)、[来源](../input/batch38-source.json)、[采用范围](../input/adoption-scope-batch38.md)、[最终转录](../work/check-batch38-report-transcription.md)、[manifest](batch38-manifest.json)。15副本796205B、40occ19blobs、230声明43paths、67历史声明17triples；原pending/null保留。六导航九操作、807旧非导航及所有peer保护；数学0，全uv，未来发布不预填。
+
+## 第三十七批历史：三维源项尾与QVL采用接口
 
 [CDT主稿](../work/cubic-damage-source-tail-batch37.md)及[完整非作者审稿](../work/review-cubic-damage-source-tail-batch37.md)PASS；native作者，response原SC作者身份不影响其非参与CDT审查。检验真实A2、可预测最短join、CP单附件、三维未损坏表面路由、单次全Tjoin、原c/V/clock/marks和临界全Gaussian限序，未把后继LR倒填。
 
