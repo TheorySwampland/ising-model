@@ -1740,3 +1740,181 @@ response 预算控制，而不是只改善系数的 \(R\) 次数。
 完整 scalar OS 含 clustering、分离点光滑核、规范两点幂、
 全部 finite-admissible Möbius/SCT。其他 unit 地位平等且只读；
 未证明前提不在跨稿或跨 unit 采用时升级。
+
+## 17. 第十一批接续：准确源历史、局部记录与完整物理源和
+
+本节追加于 2026-10-09，不覆盖既有失败记录。完整报告为
+[batch-11](../output/batch-11.md)，实际来源与读范围见
+[batch11-source](../input/batch11-source.json)，整批量词审查见
+[review-batch11-scope](../msg/review-batch11-scope.md)。
+完整题面的所有联合量词仍开放，没有原模型的严格反例。
+
+### 17.1 源配对后的自由律已经识别，但记录与尾部必须保留
+
+[EX1–EX28](source-exterior-response.md) 给实际有限 NN 图的确定性
+parity 查询规则。全部源配对后，已查询边集 \(K_h\) 含所有零
+parity 查询；奇边集 \(k_h\) 满足 \(\partial k_h=B\)，且
+\(|K_h|\le6|k_h|\)。完整历史是准确 cylinder，剩余 parity
+正好服从删除全部 \(K_h\) 后的 vacuum HT 律：
+\[
+ \pi_B^\Lambda(h)=
+ \frac{(\tanh\beta)^{|k_h|}
+         Z_\varnothing(E_\Lambda\setminus K_h)}
+      {Z_B(E_\Lambda)}.
+\tag{17.1}
+\]
+未完成时残余源是 \(B\triangle\partial k_h\)，不能提前置空。
+零 parity 的整数 current 可以非零。
+
+对未查边用原 bond spin，对已查边用记录对应的
+\(\tanh\beta\) 或 \(\coth\beta\)，得到准确 \(T_{a,h}\)：
+\[
+ \mu_\Lambda[\sigma_BT_a^0(E)]
+ =G_{B,\Lambda}\mathbb E_h\mu_{\Lambda\setminus K_h}T_{a,h}(E).
+\tag{17.2}
+\]
+真实中心、off-diagonal 因子二和无迹条件不变。
+原 \(T_a^0\) 与记录版之差只在触及查询边的分量邻域出现，
+每条边的加权邻域数至多十四。后加源必须使用预先固定的边多项式，
+或重新建立有源实验；不能看到历史后任意改换路径。
+
+无限体积按固定网格、固定历史取局部 RN 极限。截断于 \(N\) 次
+查询后，未完成质量 \(q_{B,N}\) 留下
+\(C_\beta\mathcal A(E)q_{B,N}\)，
+\(\mathcal A(E)=O(a^{-3})\)。有限体积严格终止不证明无穷体积
+几乎必然终止，更不证明缩放所需的完成速度或平均查询长度。
+
+下一实际估计应保留
+\[
+ G_B\mathbb E_h\mu_{K_h}(T_{a,h}-T_a^0)
+ \quad\hbox{和}\quad
+ G_B\mathbb E_h\mu_{K_h}T_a^0
+\tag{17.3}
+\]
+的符号。绝对 hitting 上界只是目前可用的基线。
+按有源二点权重再平均两源是合法线性操作；它不删除微观记录。
+
+### 17.2 微观自旋记录的两个已付接口
+
+[MI1–MI37](microscopic-insertion-response.md) 用真实 pinning 和
+有限单调热浴，证明任何有限记录 \(S\)、任意非负局部重权或硬条件，
+在任意有限向下自由态 \(0\le K\le\beta\) 中满足
+\[
+ W_1(\operatorname{Law}_{r\mu_K}\Phi_a,
+                    \operatorname{Law}_{\mu_K}\Phi_a;H^*)
+ \le2|S|\mathfrak M\mathcal W(\rho_H)q_a,\qquad q_a=a^3/|b_a|.
+\tag{17.4}
+\]
+可以保留同一个记录坐标来耦合 joint law 和实际边缘的乘积。
+最终界没有模式概率倒数；固定网格的条件态极限另用有限能量保证。
+
+固定支持大小的偶记录有更强中心化界：
+\[
+ \left|\operatorname{Cov}_{\mu_K}
+   \left(h,\prod_{j=1}^n\Phi_a(f_j)\right)\right|
+ \le C_{|S|,n}\|h\|_\infty
+       \mathfrak M^{(n+2)/2}q_a^2\prod_j\mathcal W(|f_j|),
+ \qquad n\ge2\ \hbox{偶}.
+\tag{17.5}
+\]
+有限 source-allocation 先去掉真空乘积，再由标签奇偶性强迫两次
+局部—外源附件。真实剪切和独立对角 companion 均已覆盖，全部
+固定度和特征函数有准确常数。一般局部均值不为零：
+删去 plaquette 一个顶点的六条键可使
+\(\mu_KD\ge\tanh^2\beta>0\)，原态却有 \(\mu D=0\)。
+跨改变律比较必须使用各自实际均值。
+
+固定支持的任意强偶重权给固定矩 \(O(q_a^2)\)，常数依赖支持
+大小和 \(\beta\)。这一高阶结论不对增长 Walsh degree 一致。
+current 选图历史也不自动是这里的有限自旋密度。
+
+### 17.3 向上矩阵准则和全部固定阶的线性剂量
+
+[SU1–SU37](sparse-upward-response.md) 对每 mesh 的有限 NN
+改变 \(K\ge0\)，把向上边端点的原两点矩阵记为 \(\Gamma\)，
+向上边增量矩阵记为 \(A\)。在
+\(\operatorname{spr}(\Gamma A)<1\) 下，准确源预算为
+\[
+ Q_a(f,g)=h_f^TA(I-\Gamma A)^{-1}h_g,\qquad
+ h_f(u)=|b_a|\sum_xG(u,x)|f(ax)|.
+\tag{17.6}
+\]
+逐项 Riccati 比较控制真实下背景上的耦合导数再积分。
+\(A\) 不是半正定前提，也不采用 Loewner 比较。
+若 \(\lambda=\|\Gamma A\|_\infty<1\)，则
+\(Q_a(f,g)\le2D_+\mathfrak M^2q_a^2W_fW_g/(1-\lambda)\)。
+任意向下边不计入 \(\lambda\)。
+整个场的 \(W_2(H^*)\) 成本为
+\(\sqrt{2D_-}\mathfrak M q_a\mathcal W(\rho_H)+\sqrt{Q_H}\)。
+
+[MD1–MD18](moment-dose-response.md) 进一步把全部固定偶阶矩
+及固定特征函数的误差改进为线性源剂量。固定一个键端点进行
+source-allocation，第二端点再附着另一外腿；积分的双线性
+resolvent 恰为 \(Q_a(f_i,f_j)\)。精确一般矩配对界见 MD10。
+用同一个 \(H\) 包络可写为
+\[
+ |\mu_KF_a-\mu F_a|
+ \le C_{n,\mathbf f,\mathfrak M}B_H,\qquad
+ B_H=2D_-\mathfrak M^2q_a^2\mathcal W(\rho_H)^2+Q_H,
+\tag{17.7}
+\]
+在 \(B_H\) 有界的小网格尾部上使用相应有界方差常数。
+若 \(B_H\to0\)，原场已经存在的全部固定矩极限可以传递。
+这一改进不把全场 \(W_2\) 的平方根次数改成线性。
+
+两个任意向下律可以直接用
+\(D_{KL}=\sum_e|K_e-L_e|\)，固定偶矩误差 \(CD_{KL}q_a^2\)。
+EX25 明确采样的自由剩余场混合也得到 \(C\beta d_{B,N}q_a^2\)；
+该结论不识别原 \(\sigma_B\) 插入。
+
+纯幂 M0 若覆盖所有充分小 mesh，MMS 给原点态幂上界，固定有限
+条真实坐标线段允许小的固定向上强度。若只有原 mesh M0，
+实际 IR 界改用 \(O(1/\log(2+a^{-1}))\) 的向上强度。
+两种论证均先数真实端点和边，严格保留不同前提。
+题定纯幂下，有效剂量 \(D_-+D_+/(1-\lambda)=O(a^{-1})\)
+给全场 \(O(a^{\Delta-1/2})\)、全部固定偶矩 \(O(a^{2\Delta-1})\)；
+纯向下是其特例。原始双向剂量为 \(O(a^{-1})\) 时，
+另需统一 \(\lambda\le\lambda_*<1\)，不能只用逐网格谱半径小于一。
+这不是稠密应力倾斜或有限坐标共形流的定理。
+
+### 17.4 SCT 剩余目标已经可以直接按物理源和表述
+
+[SK1–SK33](sct-kernel-response.md) 将两源坐标的平滑依赖作
+六维 Fourier 展开，保留每项中的两个完整归一化场。
+调制源的四矩常数与频率无关；四阶源导数支付 Fourier Dirichlet
+范数和，八阶源导数另支付每项 Wick 的频率代价。
+六帽乘在真实张量中心，保留完整端点和逐帽 OS 面。
+
+原 M0 与已证 DO24 下，紧支两源的完整物理壳满足
+\[
+ |\mu[T_a^0(F_R^\epsilon)\Phi_a(f)\Phi_a(g)]|
+ \le C|p|a^{-1/2}R^{1/2},\qquad\epsilon=0,a.
+\tag{17.8}
+\]
+相对旧 OS 界改善一个 \(R\)；没有微观源对绝对和的额外代价。
+第 \(2k+1\) 阶中心项有
+\(Ca^{-1/2}R^{1/2-2k}\)，完整余项将 \(k\) 换成 \(N\)。
+这些各项的物理 stencil 比较均已支付：
+\[
+ C_k|p|a^{3/2}R^{-2k-3/2},\qquad
+ C_N|p|a^{3/2}R^{-2N-3/2}.
+\tag{17.9}
+\]
+题定纯幂下，每项 Wick 也可在固定 \(R\) 下去掉，误差
+\(C(a^5/b_a^2)R^{3-2k}\)；一般归一化另需 \(a^5/b_a^2\to0\)。
+物理比较的全半径一致性没有转赋给
+独立 Wick/connected 部分。一般 Schwartz 尾部仍未支付。
+
+首中心核的 similarity 与 cutoff-shift 两项都保留；
+精确格点平移转连续源导数的误差 \(O(a^{3/2}R^{3/2})\) 已付。
+这一兼容关系仍含源导数 SCT 响应。
+新的首要估计是 SK22 完整源依赖偶环带 profile 的原网格一致
+signed bound，并有足够 \(R\) 次数支付自然外极限。
+不用先追求更强的逐源对绝对 seminorm。
+
+固定 \(R\) 的 \(a^{-1/2}\) 仍发散，增加固定 Taylor 阶数不能修复；
+同时放大 \(R(a)\) 的一个窗口也不能代替先 mesh 后半径。
+逐中心双附件原始应力绝对和仍为 \(a^{2\Delta-3}\)。
+同一个非零 \(Z_T\)、完整 source Ward 与 finite SCT 协变仍需
+原态带符号应力估计。后续不重复已付 pinning、有限配对、stencil、
+Wick 与矩剂量接口，除非出现具体新疑点。

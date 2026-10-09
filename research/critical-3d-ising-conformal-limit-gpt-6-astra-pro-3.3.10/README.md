@@ -4,7 +4,53 @@
 
 完整目标以 [ENTRY](ENTRY.md)、[题面](input/problem.md) 和 [输入说明](input/README.md) 为准。本 unit 研究指定三维临界最近邻 Ising 自旋场的固定纯幂、全网格、全部 Schwartz 混合矩、非高斯 OS 共形标度极限。**完整联合命题尚未证明，也没有得到针对该确切模型的严格反例。**
 
-## 当前接续：第十批
+## 当前接续：第十一批
+
+第十一批给出了**完整源配对后的准确自由剩余律、保留微观记录的
+场响应，以及保持全部源和的实际 SCT 核估计**。有限向上耦合进一步
+获得可检验的矩阵准则；全部固定阶矩的扰动误差改进为线性剂量。
+完整 Ward、共同非零应力幅度及原题非 Gaussian 共形极限仍未证明。
+
+| 新结果 | 已经支付 | 继续需要 |
+|---|---|---|
+| [源探索 EX](work/source-exterior-response.md)；[独审](work/source-exterior-response-review.md) | 完整查询历史、自由真空剩余律、准确张量记录与未完成余项 | 实际查询剂量、带符号记录与原始应力 |
+| [微观插入 MI](work/microscopic-insertion-response.md)；[独审](work/microscopic-insertion-response-review.md) | 任意有限 pinning 的整个场耦合；偶记录双附件及特征函数 | 改变后的局部均值，体积求和 |
+| [向上耦合 SU](work/sparse-upward-response.md)；[独审](work/sparse-upward-response-review.md) | 有限源 resolvent、双向耦合的整个场稳定性、实际线段准则 | 稠密形变与未满足的矩阵条件 |
+| [矩剂量 MD](work/moment-dose-response.md)；[独审](work/moment-dose-response-independent-review.md)；[协作校核](work/moment-dose-response-review.md) | 全部固定混合矩与特征函数的线性源剂量 | 不代替整个场距离或原始应力 |
+| [特殊共形核 SK](work/sct-kernel-response.md)；[独审](work/sct-kernel-response-review.md) | 完整二场物理响应、每个中心项及余项的 stencil/Wick 比较 | 固定 \(R\) 的负网格次数及外极限 |
+
+原网格 M0 下，任意实际有限向下态中的固定大小偶微观记录有
+居中响应 \(O(q_a^2)\)，\(q_a=a^3/|b_a|\)；任意 pinning 的整个场
+\(W_1\) 为 \(O(|S|q_a)\)。源探索后的记录另有准确公式，
+不能因为剩余场自由而丢掉。实际局部均值能因六条删键改变一个正量。
+
+令 \(\Gamma\) 为向上边端点的原两点矩阵，\(A\) 为向上增量矩阵。
+\(\operatorname{spr}(\Gamma A)<1\) 给精确源 \(Q_a\)；若
+\(\lambda=\|\Gamma A\|_\infty<1\)，全部固定偶阶矩误差为
+\[
+ O\!\left(q_a^2\left[D_-+\frac{D_+}{1-\lambda}\right]\right),
+\]
+而同一个固定 \(H^*\) 的全场 \(W_2\) 保持平方根次数。
+题定纯幂下，有效剂量 \(D_-+D_+/(1-\lambda)=O(a^{-1})\)
+对全部固定偶阶矩均给 \(O(a^{2\Delta-1})\)；
+原始双向剂量为 \(O(a^{-1})\) 时，另需统一
+\(\lambda\le\lambda_*<1\)。固定强度向上线段的全小网格 MMS 前提、
+对数小强度线段的原网格 IR 前提分别保留。
+
+紧支两源 SCT 的完整物理壳界由原 \(a^{-1/2}R^{3/2}\) 改善为
+\(a^{-1/2}R^{1/2}\)，没有逐微观源对绝对和的额外损失。
+每个固定奇阶中心项和完整余项的连续／corrected 比较已经趋零；
+固定 \(R\) 的 \(a^{-1/2}\) 仍未支付。M0 与有效纯幂本身也未证明。
+
+先读 [第十一批完整报告](output/batch-11.md)、
+[未闭合估计第 17 节](work/open-estimate.md)、
+[固定来源与实际读范围](input/batch11-source.json)、
+[综合范围审查](msg/review-batch11-scope.md)。
+五份证明有分别的完整非作者审查，联合推导单独披露；没有数值重跑。
+下一优先是准确有源历史中的带符号张量记录和自由删图原始应力，
+并行估计 SK22 的完整物理源依赖环带，保持自然先 mesh 后半径限序。
+
+## 第十批结果（历史）
 
 第十批把同一个实际无迹应力接到了**真实最近邻耦合的有限响应和
 共同有源 current 律**。在原 mesh 单 bump 二矩前提下，还证明了
