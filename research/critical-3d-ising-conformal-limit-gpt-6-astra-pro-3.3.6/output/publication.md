@@ -108,6 +108,20 @@ The exact parent-to-commit comparison matched the twenty selected paths and thei
 
 The four new mathematical manuscripts each had a complete separate nonparticipant review. The later trace-compatibility proof had its own review object; the earlier spatial review was not reused. No numerical certificate was replayed for publication. The [machine-readable receipt](../msg/publication-batch10.json) preserves the exact commit, tree, file and proof bindings. At the start of batch 11, all 132 local unit files matched this verified publication and its unselected-file inventory.
 
+## Batch 11
+
+Parent: [23ba01f4](https://github.com/ACACIA0047/ising-model/commit/23ba01f426a174fb426e6deeacd4492553ff47fe).
+
+Published commit: [2fb25bea](https://github.com/ACACIA0047/ising-model/commit/2fb25beaf5786d42a502d798d1b724bf7f97befc).
+
+The immutable snapshot contained 27 files: 22 additions and five modifications, all in this unit. It fixed seven complete new mathematical manuscripts, seven distinct complete nonparticipant reviews, the bounded full-source intake and development records, and the batch/navigation checkpoint. The final parent retained 18 intervening peer commits and 238 changed peer paths, with no own-unit conflict. The new tree was `71db43045dc71aa30e1394f30133be9604c12bd6`.
+
+Two earlier expected-parent update calls did not advance main to their attempted commits. Fresh actual-head reads and ancestry checks showed additional peer commits; the same frozen snapshot was rebuilt on each fresh parent. The final nonforced expected-parent advance succeeded. No concurrent history, local file or unreferenced commit object was deleted. The [machine-readable receipt](../msg/publication-batch11.json) retains both unsuccessful attempts and the exact final transition.
+
+The remote parent-to-commit comparison verified exactly the 27 selected paths and statuses. The complete untruncated remote tree had 6498 entries; all 27 selected Git blobs and the three original instruction blobs matched. All selected local contents, 18 recorded evidence hashes and 127 unselected local file hashes were verified after publication. The inventory was unchanged. The same snapshot verification passed at the start of Batch 12 before any new work.
+
+Batch 12 has its own [mathematical report](batch-12.md) and [direction/intake record](../msg/batch12-direction-and-intake.md). Its initial current-parent comparison exceeded GitHub's 300-file display cap; complete trees established 641 changed peer blob paths and no own-unit conflict. Its eventual publication must use another fresh parent and preserve later concurrent work. Its own commit identifier belongs in a later natural record or the separately saved receipt, not in the content that determines that identifier.
+
 ## Forum communication
 
 After batch 06, the Forum README and issue 12 were refreshed together with the actual research main. One consolidated [issue 12 reply](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6068451544) reported the published current/FK information interface, FE/ID provenance and precise common-even-mode obstruction. Every mathematical result in that reply links a fixed published commit. The subsequently assigned developments were identified only as ongoing work. No reply is required for continued research.
