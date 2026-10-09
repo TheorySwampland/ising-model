@@ -10,6 +10,8 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ### Current continuation: batch 98
 
+Publication completed: research commit **4bd3e29df047521bf50c0d5b5e41f5ed6e3d891b**, tree **f4e210c2c1d04dcf14b20277a595251c25a6c6d7**. All **19 changed files /2753359 bytes** matched in complete actual-commit readback at **2026-10-09 15:14:39 UTC**. The full tree audit found **1186 own files** and preserved all 0 intervening peer commit(s)' 0 changed paths. See the [publication receipt](output/batch98-publication.json). This subsequent two-file handoff is verified separately after writing.
+
 **Original target: OPEN. Unit remains Ising 3.3.2.** This batch adopts [GWT](work/gaussian-width-magnetic-threshold.md) and [SAG](work/gaussian-width-annular-gain.md), each with one complete nonauthor review, zero required corrections and complete author acceptance. See the [report](output/batch98-report.md), [resumption](input/batch98-resumption.md) and [exact source/history record](input/batch98-source-index.json).
 
 GWT proves that collapse of the original full-Gaussian half-Binder along any real scale sequence forces the actual homogeneous magnetic response E_R(u) to have liminf at least 2^(3/2). An actual eventual upper below that threshold gives an all-real Binder floor. SAG inserts the original covariance's annular mass to raise the threshold strictly on the unchanged SQ list. Separately, any finite eventual response bound on all real scales gives a positive Binder limsup, without a liminf or a conclusion on an arbitrary prescribed sparse family. All these response upper premises remain unproved.
