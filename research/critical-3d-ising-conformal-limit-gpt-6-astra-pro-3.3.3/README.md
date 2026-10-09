@@ -8,6 +8,14 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## 第95批：显式薄截面尺度与四阶热输入
+
+[QTS完整证明](work/quantitative-cross-plane-thin-sections.md)在同一SQ、原Gaussian缺陷趋零且实际谱非单质量的条件下，将COT未指定的慢对角选择改为 \(N_R=\lfloor\log(1/\delta_R)/(136\log7)\rfloor\)、\(\epsilon_R=(\log N_R)^2/N_R\)，保留原cross-source与Gaussian current律的薄且丰富截面正概率，并给逆占据矩的显式必要增长。证明使用已发表NDT定量引理和MPC完整微观线性投影，未取得相反的薄截面上界或单质量排除。
+
+[Clock–TD来源采用](input/fourth-clock-thermal-input/fourth-clock-thermal-source-premise-audit.md)确认旧defect/3.3.1的任意有限零场成对clock比较直接支付TD的M4；保留已审S6／CH14后可用 \(\|L\|_{\rm HS}^2\le2304A\)、\(V_m''''(0)\le2496A\)。这些常数已由3.3.1 [QL](https://github.com/ACACIA0047/ising-model/blob/a6834b85b7aa4ad7a7894b49afd5f04d8e7f4c33/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/initial-allocation-source-tensor.md)证明并受审，本批复核和接入保持其归属；它不限森林，但只处理初始预算，不是正时间后验控制。
+
+[完整非作者QTS审稿](work/review-quantitative-cross-plane-thin-sections.md)覆盖29式及全部证明，PASS零必修；旧NDT/MPC角色和COT归属保持。[报告](output/continuation-quantitative-thin-sections-2026-10-09.md)、[采用审计](input/quantitative-cross-plane-source-audit.md)、[完整原串](input/quantitative-cross-plane-intake/frozen-manuscripts.json)与[第94批真实回执](input/publication-batch94.json)随批保存。固定根current与完整quotient后继另行审查；SP及其他并发内容原样保留。原始纯幂、全实mesh和完整非高斯共形联合目标仍开放。
+
 ## MG 接续：六点配对、森林线性缺陷与增长次数观测
 
 [FT](work/tree-sixth-matching-bound.md)及[完整根审](work/review-tree-sixth-matching-bound.md)对有限自由铁磁森林的任意六个形式标签、任取八个不同配对给尖锐常数2。[F6](work/fixed-matching-sixth-ursell-and-initial-fourth-budget.md)及[完整根审](work/review-fixed-matching-sixth-ursell-and-initial-fourth-budget.md)在一般图对固定参考配对的八个避让配对给同一常数2；其独立三副本证明给9/4，尖锐2另依赖已发表 CK 四阶耦合比较。任意八个的树量词、一般固定参考配对量词和逐固定总电流系数命题互相区分。QL 已支付的初始2304A/2496A保持原归属；本批替代常数不写成首次关闭该初始缺口。
