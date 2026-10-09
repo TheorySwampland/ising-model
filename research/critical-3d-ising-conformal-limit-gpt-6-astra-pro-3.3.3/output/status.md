@@ -2,6 +2,12 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
+## 第97批：真实分母负矩与小平方剂量的完整后验
+
+[QNB](../work/physical-quotient-negative-moment-bridge.md)及[独审](../work/review-physical-quotient-negative-moment-bridge.md)在真实共同 OU 退化下给 \(E D_-^{-2}\le(E D_+^2)^2\) 与完整后验 \(\mathcal J_-(F)\le E N_{F,+}^2\,E D_+^2\)，强端可取弱端36倍。[QAB](../work/complete-physical-quotient-small-squared-dose.md)及[独审](../work/review-complete-physical-quotient-small-squared-dose.md)保留全部子集阶乘，在 \(J=\sum e_ie_jG_{ij}^2<1\) 时支付全次数和；原同SQ完整Gaussian平面、小固定 \(S_2^+\) 下，完整奇/偶源后验分别为 \(O(R^{-2})\)、\(O(R^{-1})\)，允许任意有限 \(M_R\) 及 \(\alpha=a/\sqrt{M_R}\)。
+
+同期QP已支付更宽的 \(S_2^2=o(\log R)\) 完整后验预算；本批保留其归属，采用独立负矩机制及小剂量更强速率，旧冻结稿的未付句子按历史解释。源偏置标签信息趋零不提供原响应下界，原始联合问题仍OPEN。[报告](../output/continuation-full-quotient-budget-2026-10-09.md)、[源审计](../input/full-quotient-source-audit.md)、[精确八原串](../input/full-quotient-intake/frozen-manuscripts.json)、[读取与身份](../input/full-quotient-intake/source-identities.json)、[第96批实际回执](../input/publication-batch96.json)保留两份完整非作者审查及角色；两份审查来自同一位NI，root不加独立票。
+
 ## 第96批：定根块 current 的同事件预算
 
 [RBC 主稿](../work/fixed-root-block-current-confinement-and-response.md)及[完整非作者审查](../work/review-fixed-root-block-current-confinement-and-response.md)从原 Gaussian 缺陷 \(\delta_R\) 推出真实定根块标记单 current 的 \(\mathbb E d_R(C)\le D\delta_R\)，并在所有充分大实 \(R\)、\(c\ge5\) 有 \(\mathsf P_R(C\not\subset B_{cR})\le A/c\)。同一个分量因此以至少 \(1-A/c-D\delta_R/\varepsilon\) 的概率同时拘束且块删除响应不超过 \(\varepsilon\)。证明对整个平移根族求和，支付了定根的归一化，保留完整 Gaussian 与 \(z=0\) 项。
