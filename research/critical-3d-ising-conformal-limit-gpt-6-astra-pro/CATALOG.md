@@ -1,12 +1,12 @@
 # Artifact catalogue
 
-Generated from the actual unit tree: 1367 files. Inclusion indicates availability, not proof certification.
+Generated from the actual unit tree: 1376 files. Inclusion indicates availability, not proof certification.
 
 [Research entry](ENTRY.md) | [Current status](output/status.md) | [Research registry](input/research-plan.json)
 
 Pending bundle members are described in the [recovery guide](input/recovery/README.md); they are not installed proof bodies.
 
-## Derivation and working note (297)
+## Derivation and working note (299)
 
 * [work/absolute-rung-clock-majorant.md](work/absolute-rung-clock-majorant.md)
 * [work/adaptive-overlap-defect-certificates.md](work/adaptive-overlap-defect-certificates.md)
@@ -171,6 +171,8 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/nonuniform-thermal-bootstrap.md](work/nonuniform-thermal-bootstrap.md)
 * [work/ns-active-boundary-padding-interface.md](work/ns-active-boundary-padding-interface.md)
 * [work/ns-articulation-detour-information.md](work/ns-articulation-detour-information.md)
+* [work/ns-bounded-prefix-response-comparison.md](work/ns-bounded-prefix-response-comparison.md)
+* [work/ns-common-mask-potential-budget.md](work/ns-common-mask-potential-budget.md)
 * [work/ns-common-prefix-source-disagreement.md](work/ns-common-prefix-source-disagreement.md)
 * [work/ns-completed-label-odd-trial.md](work/ns-completed-label-odd-trial.md)
 * [work/ns-conditional-prefix-information.md](work/ns-conditional-prefix-information.md)
@@ -464,7 +466,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [checks/restore_handoff_sources.py](checks/restore_handoff_sources.py)
 * [checks/single-stop-prediction-budget-exact.json](checks/single-stop-prediction-budget-exact.json)
 
-## Input and decision registry (238)
+## Input and decision registry (239)
 
 * [input/certificate/cube-star-margin-recipe.json](input/certificate/cube-star-margin-recipe.json)
 * [input/certificates/overlapping-square-separator.json](input/certificates/overlapping-square-separator.json)
@@ -671,6 +673,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/peer-audits/p41-proof-review.json](input/peer-audits/p41-proof-review.json)
 * [input/peer-audits/p42-proof-review.json](input/peer-audits/p42-proof-review.json)
 * [input/peer-audits/p43-proof-review.json](input/peer-audits/p43-proof-review.json)
+* [input/peer-audits/p44-proof-review.json](input/peer-audits/p44-proof-review.json)
 * [input/peer-audits/replica-localization-047b-source.txt](input/peer-audits/replica-localization-047b-source.txt)
 * [input/peer-audits/review-eighth-occupation-publication.json](input/peer-audits/review-eighth-occupation-publication.json)
 * [input/peer-audits/review-eighth-occupation-publication.md](input/peer-audits/review-eighth-occupation-publication.md)
@@ -728,7 +731,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/recovery/payload-17.b64](input/recovery/payload-17.b64)
 * [input/recovery/unavailable-rooted-contact.json](input/recovery/unavailable-rooted-contact.json)
 
-## Proof review (151)
+## Proof review (152)
 
 * [work/review-all-degree-schur-intake-and-budget.md](work/review-all-degree-schur-intake-and-budget.md)
 * [work/review-all-strength-original-target-cubic-budget.md](work/review-all-strength-original-target-cubic-budget.md)
@@ -841,6 +844,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/review-p41-first-arrival-and-source-flow.md](work/review-p41-first-arrival-and-source-flow.md)
 * [work/review-p42-terminal-square-response-and-transfer.md](work/review-p42-terminal-square-response-and-transfer.md)
 * [work/review-p43-original-source-square-and-future-edges.md](work/review-p43-original-source-square-and-future-edges.md)
+* [work/review-p44-bounded-response-and-common-potential.md](work/review-p44-bounded-response-and-common-potential.md)
 * [work/review-parallel-augmentation-modulus.md](work/review-parallel-augmentation-modulus.md)
 * [work/review-parity-core-min-cuts.md](work/review-parity-core-min-cuts.md)
 * [work/review-partition-dilation.md](work/review-partition-dilation.md)
@@ -922,7 +926,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [work/thermal-window-ledger.md](work/thermal-window-ledger.md)
 * [work/transitive-thermal-ledger.md](work/transitive-thermal-ledger.md)
 
-## Result and check report (226)
+## Result and check report (228)
 
 * [output/adaptive-overlap-defect-checks.json](output/adaptive-overlap-defect-checks.json)
 * [output/all-strength-gaussian-checks.json](output/all-strength-gaussian-checks.json)
@@ -1024,6 +1028,8 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [output/native-saturation-heterogeneity-checks.json](output/native-saturation-heterogeneity-checks.json)
 * [output/noise-percolation-obstruction-checks.json](output/noise-percolation-obstruction-checks.json)
 * [output/nonuniform-thermal-bootstrap-checks.json](output/nonuniform-thermal-bootstrap-checks.json)
+* [output/ns-bounded-response-and-common-potential-2026-10-09.json](output/ns-bounded-response-and-common-potential-2026-10-09.json)
+* [output/ns-bounded-response-and-common-potential-2026-10-09.md](output/ns-bounded-response-and-common-potential-2026-10-09.md)
 * [output/ns-censored-query-information-2026-10-09.json](output/ns-censored-query-information-2026-10-09.json)
 * [output/ns-censored-query-information-2026-10-09.md](output/ns-censored-query-information-2026-10-09.md)
 * [output/ns-clock-fragment-continuation-2026-10-08.json](output/ns-clock-fragment-continuation-2026-10-08.json)
@@ -1151,7 +1157,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [output/wire-transport-invariance-checks.json](output/wire-transport-invariance-checks.json)
 * [output/wired-source-bracket-checks.json](output/wired-source-bracket-checks.json)
 
-## Source record (246)
+## Source record (249)
 
 * [input/sources/absolute-rung-clock-majorant.json](input/sources/absolute-rung-clock-majorant.json)
 * [input/sources/adaptive-overlap-defect-certificates.json](input/sources/adaptive-overlap-defect-certificates.json)
@@ -1270,6 +1276,8 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/sources/nonuniform-thermal-bootstrap.json](input/sources/nonuniform-thermal-bootstrap.json)
 * [input/sources/ns-active-boundary-padding.json](input/sources/ns-active-boundary-padding.json)
 * [input/sources/ns-articulation-detour-information.json](input/sources/ns-articulation-detour-information.json)
+* [input/sources/ns-bounded-prefix-response-comparison.json](input/sources/ns-bounded-prefix-response-comparison.json)
+* [input/sources/ns-common-mask-potential-budget.json](input/sources/ns-common-mask-potential-budget.json)
 * [input/sources/ns-common-prefix-source-disagreement.json](input/sources/ns-common-prefix-source-disagreement.json)
 * [input/sources/ns-completed-label-odd-trial.json](input/sources/ns-completed-label-odd-trial.json)
 * [input/sources/ns-conditional-prefix-information.json](input/sources/ns-conditional-prefix-information.json)
@@ -1339,6 +1347,7 @@ Pending bundle members are described in the [recovery guide](input/recovery/READ
 * [input/sources/p41-first-arrival-and-source-flow.json](input/sources/p41-first-arrival-and-source-flow.json)
 * [input/sources/p42-terminal-square-response-and-transfer.json](input/sources/p42-terminal-square-response-and-transfer.json)
 * [input/sources/p43-original-source-square-and-future-edges.json](input/sources/p43-original-source-square-and-future-edges.json)
+* [input/sources/p44-bounded-response-and-common-potential.json](input/sources/p44-bounded-response-and-common-potential.json)
 * [input/sources/parallel-augmentation-modulus.json](input/sources/parallel-augmentation-modulus.json)
 * [input/sources/parity-core-min-cuts.json](input/sources/parity-core-min-cuts.json)
 * [input/sources/partition-ratio-second-moment.json](input/sources/partition-ratio-second-moment.json)

@@ -2,11 +2,23 @@
 
 This existing unit studies the unchanged [full critical 3D Ising conformal-limit problem](input/problem.md). Its identity is **Ising 3.3.1** and its directory remains `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro`. Every other unit is equal-status evidence and read-only from this task. **All original O1–O5 remain open.**
 
-Start with the [current research plan](input/research-plan.json), [P43 handoff](output/ns-original-source-square-and-future-edges-2026-10-09.md) and [P26 frontier](work/continuation-frontier-p26-2026-10-08.md). The [generated status](output/status.md) contains the complete current proof map; the [catalogue](CATALOG.md) indexes all retained files. Historical proofs, corrections and publication receipts remain available there and in Git history.
+Start with the [current research plan](input/research-plan.json), [P44 handoff](output/ns-bounded-response-and-common-potential-2026-10-09.md) and [P26 frontier](work/continuation-frontier-p26-2026-10-08.md). The [generated status](output/status.md) contains the complete current proof map; the [catalogue](CATALOG.md) indexes all retained files. Historical proofs, corrections and publication receipts remain available there and in Git history.
 
 ## The original proposition
 
 The model is the infinite-volume free zero-field nearest-neighbor Ising state at beta_c on Z^3, with unit coupling. It requires one fixed exponent 1/2 < Delta_sigma < 1 and one fixed positive amplitude, convergence along every real mesh to a real tempered field with all Schwartz mixed moments, non-Gaussianity, the full scalar OS/clustering conjunction, and a smooth separated correlation hierarchy with normalized two-point function and every permitted Möbius map, including special conformal transformations. Variance normalization, a selected sequence, an auxiliary finite graph or a conditional field theorem does not close that conjunction.
+
+## P44: retained crossing mass forces an actual bounded response
+
+[PQ](work/ns-bounded-prefix-response-comparison.md) and [FP](work/ns-common-mask-potential-budget.md) have a [new full independent nonauthor review](work/review-p44-bounded-response-and-common-potential.md): PQ344/560 and FP246/359 LF, all four exact frozen proof/ledger targets newly fully read, 30 analytic groups. The review link is a canonical navigation rendering; the exact frozen review and its destination map are archived in the current source record. Root and both mathematical contributors provide no independent votes. All original O1-O5 remain open.
+
+The fixed convex common-mask potential Phi(z)=0 below1 and z-1-logz above1 gives an actual h-weighted lower bound for f=Q/(1+Q), where Q=R-kappa. Discarded queries cost only the original FD loss mass, without Lambda. The proper nu<=T density compares initial excess to old n_A; only normally completed F outside target separation has zero terminal potential. The existing IP-H family and original FD region therefore give liminf H_E(f)>=n0-log(1+n0)>0 when the same old retained n_A is eventually at least n0. No extra theta<1-1/p is needed. PQ alone does not claim a fixed bounded-Q sector theorem.
+
+FP proves the original common-mask power potential has an exact fractional dissipation. The proper terminal variable 1_A xi^alpha R_T supplies an integrable conditional-expectation majorant and UI, including crossing overshoot. For the original fixed1<p<2 this yields H_E(Q^(p-1))<=B_p^p/(2-p) and a common-surviving crossing bound; that crossing weight is not n_A. No second initial moment, late R^p bound or mean query count is assumed.
+
+The exact linear account retains an actual downward-jump square and selected signed potential. Absolute variation is controlled in expectation at fixed cap before paired endpoint averaging; it is not a pathwise crossing cap. Only the ordinary covariance-loss correction has a small original mean. The two P44 proofs have no cross-premise.
+
+The next unpaid quantity is the exact same actual bounded mean in PQ26, with all original Gaussian marks, actual h and the source denominator C/(G0 s+C). The P43 source-square budget cannot simply lose s^2, and the finite fractional bound is not a vanishing upper. Continue payment of this precise original mean or the existing positive-capture interface, without a new conditional-prefix menu or third route. The sole challenger remains fixed-L unchanged-reference original-plane fine-count KL. Peer333 B118 was report-only navigation, not a newly adopted proof.
 
 ## P43: original source-square response and the true future-edge mean
 
