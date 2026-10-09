@@ -284,6 +284,14 @@ foundation_audit 作者、transport_review 完整非作者审稿，CK1–18 PASS
 
 CP/KR/CO 作者分别为 new_unit_intake / transport_review / foundation_audit，完整非作者审稿分别为 foundation_audit / new_unit_intake / transport_review，均 PASS、零必改。八冻结包194件、六规范正文保持原字节；[报告](output/continuation-core-occupation-2026-10-09.md)、[采用审计](input/core-occupation-source-audit.md)、[清单](input/core-occupation-source-manifest.json)、[来源包](input/core-occupation/README.md)和[Gaussian 实际成功回执](input/core-occupation/gaussian-interface-publication-receipt.json)列明全部范围。P32 guarded fixed-R KL 可积性已经付清，但其所需率与本批无权逆折扣仍未付；原全实唯一非高斯共形极限仍 OPEN。
 
+## 第133批：原可见域能量自平均及源偏置精确极限
+
+[VSE正文](work/self-averaging-visible-domain-energy-and-source-biased-certificate-limit.md)与[TGT完整审稿](work/review-self-averaging-visible-domain-energy-and-source-biased-certificate-limit.md)证明：实际临界独立双副本图D中，每色至多一个无限簇；原完整Gaussian加权连接能量d_R在所有实尺度按L²趋于b_D=Theta²/4。局部product-FKG只用于有限函数，有限arm逼近及原二阶权重的近点费支付全部四点展开，不要求定量arm尾。
+
+旧PSE的E m_R=1、E m_R²≤2于是给原源偏置Xi_R=E[m_R d_R]→b_D，无需独立性。DLR根孤立事件给Theta≤1-epsilon_c^7及b_D<1/4；Q侧精确的原PSE记录核满足limsup误差≤b_D。PSK与PSE的触发质量差趋于(1-Theta²)/4>0，实际误差仍含TV(P^U,Q^U)，不由此获得正误差下界或Theta>0。
+
+主稿282 LF、Markdown来源账161 LF及独审144+783 LF四冻结原串完整保留；唯一完整非作者票PASS、必修0/未决0，作者15:30:04全文接受，root自读11来源和所用一手段落后15:51:12采用，0额外root票/0祖先新票。无有效率、总o(delta_R)、原completed响应付款、selected-spin/native实现或共形目标闭合。见[报告](output/continuation-visible-domain-energy-self-averaging-2026-10-09.md)、[完整来源账](input/visible-domain-energy-self-averaging/source-identities.json)、[B132真实回执](input/publication-batch132.json)。原目标OPEN。
+
 ## 第132批：同一原尺度上的分离偶环矩与完成时钟传递
 
 [CET正文](work/separated-cycle-moments-and-completed-clock-transfer.md)与[NI完整审稿](work/review-separated-cycle-moments-and-completed-clock-transfer.md)把CMT方法扩展到固定3/2<gamma<3弱包络：近点费epsilon^(3-gamma)、截断bubble费epsilon^[-(2gamma-3)]，形式偶环及逐样本对角吸收给每固定1≤p<2+2(3-gamma)/(2gamma-3)的真实proper-Q根矩。gamma=3/2的旧CMT全固定阶端点单列。
