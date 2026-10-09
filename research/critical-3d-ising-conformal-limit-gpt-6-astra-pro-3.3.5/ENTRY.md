@@ -56,7 +56,19 @@
 
 如实报告当前证据支持的最强结果及其关键依据。问题尚未解决时，交代可靠进展、核心障碍和最值得继续的方向；对仍有希望的路线，说明已有证据和尚待验证的环节。
 
-## 当前接续记录：第二十八批，2026-10-09
+## 当前接续记录：第二十九批，2026-10-09
+
+[第二十九批报告](output/batch-29.md) / [独立复核](work/review-batch-29.md) 接续已回读的第28批。单环至多三个活跃观测根、以及观测最小块树每个保留环至多三个端口的cactus，已获得原实验预算；单环零边退化另直接化为树。图、原源与速率有限且非负，初始零场、原适配 \(q_iF_i\le w_i\) 下，任意确定性 \(0\le a\le w\)、全部有限 \(u\ge0\) 有
+\[
+ E\mathcal T_{H,q}(h(Y(u));a)\le(1+6\sqrt u)^2\mathcal T_{H,q}(0;w).
+\]
+整张约化图只调用一次已付TP，常数不随环数增加。归一化仅在原 \(V_w>0\) 时使用同一个 \(6V_w\)；约化源方差可以下降。
+
+另在 \(\rho\le1\)、\(V_w>0\)、\(0<t<1\)、\(J_3>0\) 下，原 \(N/(t^3V_wJ_3)\to1\) 随 \(t\downarrow0\) 对上述整类模型一致，且有可观测立方预测器的相对误差。新短迁移证明保留原 \(M,L,d,H,H_Z\) 与乘积 \(VJ_3\)，不把纯噪声多项式称为可观测估计器。[UR](work/unicycle-source-reduction.md) / [独审](work/review-unicycle-source-reduction.md) 与 [CA](work/cactus-source-reduction.md) / [独审](work/review-cactus-source-reduction.md) 均按冻结字节采用。
+
+已有finite-star、三端口forest表示归属同行3.3.4 CT，更一般正双端口源投影归属3.3.6 TP；本批区别在观测决定的源投影与原实际后验预算组合。UR零场切环比较已有一般耦合单调性覆盖；四点树表示障碍不等于实际预算反例。原三维完整目标仍OPEN。来源见 [batch29-source.json](input/batch29-source.json) / [资料审计](input/batch29-source-binding-audit.json)；保留506个旧非导航正文。旧后台停止与未发布恢复仍未知。
+
+## 历史接续记录：第二十八批，2026-10-09
 
 [第二十八批报告](output/batch-28.md) 接续第27批实际0e618aac9bc9d9567b46f627d9ea60d309b55c55及完整11文件回读。04:30:01 UTC main已前进23个同行提交，本unit完整509项树仍与503-blob基线相同。本批保护498个旧非导航正文；发布仍以新鲜实际父树和非强制expected_sha为准。旧后台终止与未发布工作恢复仍未知。
 

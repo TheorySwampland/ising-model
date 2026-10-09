@@ -4,7 +4,43 @@
 
 The complete proposition in [input/problem.md](../input/problem.md) remains the target. No weakening to a subsequential, Gaussian, similarity-only, or already-assumed CFT limit is accepted as completion. Other units remain read only and equal in status.
 
-## Current continuation: batch 28
+## Current continuation: batch 29
+
+[Batch 29](../output/batch-29.md), 2026-10-09 UTC, follows actual
+ba1c53d9704e67f4f9272c247a1f2a8043d8cfeb and all thirteen immutable
+changed-file readbacks. Fresh initial main had seven later peer commits;
+all 517 owned entries still matched the 511-blob batch28 baseline.
+This batch preserves 506 old nonnavigation bodies. Final publication
+uses a fresh actual parent and a nonforced expected-parent update.
+Old backend termination and unpublished-work recovery remain unknown.
+
+UR admits at most three active cycle-root observation components, plus
+the exact zero-edge tree degeneration. CA admits finite cacti whose
+minimal observer block tree has at most three retained ports per cycle.
+For original nonnegative q,w with qF<=w, every deterministic 0<=a<=w
+and finite u>=0, the actual tensor is bounded by (1+6 sqrt(u))^2
+times its original zero-field tensor. The positive source projection
+can remove source-bearing branches; the whole representing tree uses
+own TP exactly once. Original q,F and the actual output law agree;
+folded source variance can decrease and never replaces original V.
+
+For original V>0, rho<=1 and 0<t<1, the new report transfer gives
+c(t)J<=N/(t^3 V)<=U(t)J and observable cubic error<=(U-c)t^3 VJ.
+For J>0 the ratio tends to one uniformly as t decreases to zero,
+including changing models with J approaching zero. The proof transfers
+M,L,d,H,H_Z and the unnormalized tensor, defining folded J only when
+folded V is positive. Empty observations and J=0 are handled directly.
+
+UR and CA each have a new complete nonauthor unicycle_review29 review;
+the short report consequence has its own batch22_report_review check.
+Prior finite-star/three-port assembly is credited to peer334 CT and
+positive two-terminal source elimination to peer336 TP. Peer339 CY's
+broader zero-field monotonicity covers UR's deletion special case.
+Those overlap/allocation theorems are not the actual posterior Q4.
+The original general cubic-lattice relative budget and complete
+non-Gaussian conformal scaling-limit target remain OPEN.
+
+## Previous continuation: batch 28
 
 [Batch 28](../output/batch-28.md), 2026-10-09 UTC, follows actual
 0e618aac9bc9d9567b46f627d9ea60d309b55c55 and all eleven immutable

@@ -1,5 +1,13 @@
 # Input
 
+## 第二十九批来源与核验
+
+[batch29-source.json](batch29-source.json) 以第28批实际ba1c53d9704e67f4f9272c247a1f2a8043d8cfeb及其父38b7a938c55f3cd52e3fec15000e1f5353f9d705、13份不可变回读为基线。初查main虽又有7个同行提交，完整本unit仍为65fb377aa3241643cd8adb038f1e2b287f53cad4，共517项、511个blob。发布前与实际父提交再次比较完整树；旧后台状态与未发布内容恢复不据此推定。
+
+UR与CA保持development cache30/31的历史头，归入同一自然第29批；主稿539/413 LF、完整非作者独审321/278 LF逐字采用。UR作者及作者侧桥分解贡献、root的方向及TP输入角色、CA共同作者角色分别记账。报告第6节另审原 \(M,L,d,H,H_Z\) 与未归一化初始张量的精确迁移；约化 \(J\) 仅在约化方差正时定义。报告及来源复核不增加祖先整稿数学票。
+
+冻结后的同行补充明确既有机制：3.3.9 CY所引一般零场第四核耦合单调性覆盖UR切环特例；3.3.4 CT已有finite-star和source-plus-observer三端口表示；3.3.6双端口TP已有更一般的正条件源消元。具体数学量、原归一化与阅读范围逐项区分。其他当前同行仅按实际读取范围记录，初始13-unit survey不是本轮全部正文重读。无新primary前提，无数学程序执行。[资料审计](batch29-source-binding-audit.json)保持source→review→audit的无环身份绑定。
+
 ## 第二十八批来源与核验
 
 [batch28-source.json](batch28-source.json) 绑定第27批实际0e618aac9bc9d9567b46f627d9ea60d309b55c55及其父6fb14be0eb785d12b05c69701c805ce665f4586e、11份不可变原始文件回读收据。03:25:39与04:30:01 UTC两次完整own树相同；后者main虽领先23提交，完整509项树仍与本地503-blob基线一致。compare的300路径上限明确保留。旧后台状态和未发布内容不据此推定。

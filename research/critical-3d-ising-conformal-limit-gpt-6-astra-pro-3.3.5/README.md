@@ -4,6 +4,17 @@
 
 ## Result
 
+[第二十九批结果](output/batch-29.md) 将实际后验预算传到单环及满足观测三端口条件的cactus；源可位于被消去的枝与弧，常数不随环数增长。原 \(qF\le w\) 下全部有限强度的未归一化预算因子仍为 \((1+6\sqrt u)^2\)。在原 \(V>0,\rho\le1,0<t<1\) 下传递相对三阶响应与立方预测器；比值结论限 \(J>0,t\downarrow0\)。
+
+| 第二十九批入口 | 内容 |
+| --- | --- |
+| [单环正源约化](work/unicycle-source-reduction.md) / [完整独审](work/review-unicycle-source-reduction.md) | 至多三活跃观测根；任意初始切环比较；四点精确二值树表示的边界 |
+| [Cactus观测子树](work/cactus-source-reduction.md) / [完整独审](work/review-cactus-source-reduction.md) | 全局正投影、有限边界权替代、整张树一次TP及原实验PM |
+| [原归一化立方响应](output/batch-29.md) / [报告复核](work/review-batch-29.md) | 新短证明按原 \(VJ\) 迁移B28.10–12，含零观测与零源退化 |
+| [来源](input/batch29-source.json) / [资料审计](input/batch29-source-binding-audit.json) | 28批实际13份回读、UR/CA四份冻结正文、CY/CT/双端口已有机制归属 |
+
+原三维一般多环格点的尺度一致预算、正非高斯幅度和完整共形极限仍待证明。下列历史批次保留其当时范围。
+
 [第二十八批结果](output/batch-28.md) 证明一般适配有限树的实际后验四阶相对预算；在谱条件下得到对整个有限模型类一致的三阶响应和校准立方预测器相对误差。常数不依赖树的规模、深度或初始预算大小。原三维有环格点的同类上界仍待证明。
 
 | 第二十八批入口 | 内容 |
