@@ -1,8 +1,18 @@
 # Research direction
 
-Current checkpoint: [Batch 12](../output/batch-12.md). The general finite M4 premise is now supplied by a fully read, credited Defect clock proof. Earlier decisions below are historical and retain their original evidence; the current priorities are the native reflected-flux/bubble lower bound, the actual positive-time source-Hessian estimate on multiply attached cores, and a direct original-source budget for extensive cycles. [The B12 direction and intake](batch12-direction-and-intake.md) gives the exact new proof and source boundaries.
+Current checkpoint: [Batch 13](../output/batch-13.md). Five complete new manuscripts and distinct full nonparticipant reviews retain the actual source, denominator and model classes. The actual reflected domain keeps the bubble, leaving its own boundary response unpaid. The full posterior now has an A budget with explicit spin costs, but a new actual-source obstruction excludes bounded Xi with positive critical A and exhausts the particular PS24 certificate. Arbitrary cacti have positive source charges and a unique original obstacle, while two-terminal elimination creates an energy insertion. [The B13 direction and intake](batch13-direction-and-intake.md) and [cross-line audit](batch13-interface-audit.md) give the exact next obligations. Earlier decisions below are historical and retain their original evidence.
 
 Unit: Ising 3.3.6. The [complete target](../input/problem.md) remains the governing problem. This record summarizes decisions; the linked proofs carry the actual hypotheses.
+
+## Decision after the retained-domain and complete-posterior batch
+
+The [same-domain theorem](../work/batch13-spatial-current-domain.md) closes loss of the interior bubble under the actual six-direction reflected erasure. The next spatial task is SD33 or SD34: a positive average or positive-probability boundary-response payment relative to that same domain's retained bubble. The existing constant sharpness lower bound cannot be multiplied by this retained mass without another proof.
+
+The [complete posterior theorem](../work/batch13-posterior-marked-source-budget.md) pays the actual denominator and every coefficient degree while keeping A. Its extra spin trace contains G squared, unlike the old overlap trace containing G to the fourth power. The [cost boundary](../work/batch13-posterior-cost-boundary.md) proves that bounded spin trace forces A to vanish for the original critical Gaussian source. Priority goes to source-sensitive cancellation or a proved useful joint operator/time regime in PS23; optimizing PS24 alone is exhausted for a positive critical floor. This does not negate the desired actual posterior budget.
+
+On [arbitrary cacti](../work/batch13-cycle-positive-charge.md), positive source charge makes the original response the unique obstacle minimizer. The proposed variable upward-obstacle escape is therefore unavailable in this class. The new exact positive contrast term is the remaining budget object. [Two-terminal integration](../work/batch13-two-terminal-source.md) retains nonnegative effective source weights but mixes the quadratic source with an energy operator; its sign and positive coefficient cone do not by themselves order complete posterior variances or physical deficits. This finite route receives focused auxiliary effort until a transfer to the actual cubic geometry is supplied.
+
+No new evidence calls for repeating general initial M4, global diagonal optimization, bounded physical forest covers or prior anchored-obstacle scans. The full target still requires a non-Gaussian all-real-mesh field with fixed pure power, all moments, OS and admissible Möbius covariance; none of these joint obligations is replaced by a finite-graph theorem.
 
 ## First decision
 

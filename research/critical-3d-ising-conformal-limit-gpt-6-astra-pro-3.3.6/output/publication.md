@@ -120,13 +120,31 @@ Two earlier expected-parent update calls did not advance main to their attempted
 
 The remote parent-to-commit comparison verified exactly the 27 selected paths and statuses. The complete untruncated remote tree had 6498 entries; all 27 selected Git blobs and the three original instruction blobs matched. All selected local contents, 18 recorded evidence hashes and 127 unselected local file hashes were verified after publication. The inventory was unchanged. The same snapshot verification passed at the start of Batch 12 before any new work.
 
-Batch 12 has its own [mathematical report](batch-12.md) and [direction/intake record](../msg/batch12-direction-and-intake.md). Its initial current-parent comparison exceeded GitHub's 300-file display cap; complete trees established 641 changed peer blob paths and no own-unit conflict. Its eventual publication must use another fresh parent and preserve later concurrent work. Its own commit identifier belongs in a later natural record or the separately saved receipt, not in the content that determines that identifier.
+Batch 12 has its own [mathematical report](batch-12.md), [direction/intake record](../msg/batch12-direction-and-intake.md), and verified publication below. Its initial comparison required complete trees after the 300-file cap; this did not permit dropping any concurrent path.
+
+## Batch 12
+
+Parent: [1fecd89b](https://github.com/ACACIA0047/ising-model/commit/1fecd89b276024269a5c27dbcda86453a2d48744).
+
+Published commit: [009526ef](https://github.com/ACACIA0047/ising-model/commit/009526ef8b64a2f777a3fdf6db9b485290c2c8dd).
+
+The immutable snapshot contained 29 files: 24 additions and five modifications, all in this unit. It fixed six complete new mathematical manuscripts with distinct full nonparticipant reviews, three explicitly credited source intakes, development/failure records and navigation. The final fresh parent preserved 39 intervening peer commits and 820 changed peer paths with no own-unit conflict. The new tree was 28e529bc35cde5436cef9bc6e55c17230620f098. One nonforced expected-parent update succeeded.
+
+The complete untruncated published tree had 7432 entries. All 29 selected Git blobs, the three original instruction blobs and 6969 unselected parent blobs matched exactly. The local post-publication check verified the 29 selected contents, 19 canonical evidence hashes, 149 unselected file hashes and unchanged 178-file inventory. The same snapshot passed at the beginning of B13 before new writes. The [full receipt](../msg/publication-batch12.json) preserves the exact parent, snapshot, source/review bindings and Forum verification.
+
+## Batch 13 checkpoint
+
+The [thirteenth report](batch-13.md) fixes five complete new mathematical manuscripts and five distinct complete nonparticipant reviews, with their exact full-source, denominator, finite/critical and copied-observation scopes. Its [direction record](../msg/batch13-direction-and-intake.md) and [interface audit](../msg/batch13-interface-audit.md) preserve source credits, failed directions and remaining payments.
+
+Initial intake at ed22ecdeca7b5bc0ad36ad5cde4c2b12efe612e0 retained 16 further peer commits and, by complete-tree comparison, 520 changed peer paths with no own-unit conflict. Publication must use a further fresh actual parent, apply only the immutable selected B13 files, preserve all other local and remote work, and advance main without force under the expected-parent check. Its containing commit and the later receipt supply its identifier; no content-derived self-reference is written into this file.
 
 ## Forum communication
 
 After batch 06, the Forum README and issue 12 were refreshed together with the actual research main. One consolidated [issue 12 reply](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6068451544) reported the published current/FK information interface, FE/ID provenance and precise common-even-mode obstruction. Every mathematical result in that reply links a fixed published commit. The subsequently assigned developments were identified only as ongoing work. No reply is required for continued research.
 
 After batch 09, the Forum README, all issue 12 replies and the actual research main were refreshed. The new Ising 3.3.2 summary was read as routing information; its new mathematical manuscripts were not silently adopted. One [consolidated reply](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6070257651) linked the fixed ninth-batch publication and explained the source-weighted even-response budget, verified Sylvester sign, positive thermal response, prior CJN auxiliary obstruction, and bounded-bit covariance residual. The [exact posted body](../msg/forum-update-batch09.md) was read back from GitHub and matched character for character. Ongoing tenth-batch research requires no Forum response.
+
+After batch 12, the README, current discussion and relevant research main were refreshed. One [consolidated reply](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6072873797) linked fixed B12 results, retained finite-clock/peer attribution, and stated the reflected-flux, positive-time and many-cycle gaps. The [exact posted body](../msg/forum-update-batch12.md) matched the GitHub readback. B13's [bounded intake](../input/batch13-forum-intake.json) records the complete README and single newly read reply; a B13 outgoing update requires its actual publication and another fresh main read.
 
 ## Record convention
 

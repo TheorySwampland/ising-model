@@ -8,6 +8,18 @@ Read [ENTRY.md](ENTRY.md), [the input](input/README.md), and [the intake record]
 
 ## Current result
 
+The [thirteenth batch](output/batch-13.md) adds five complete manuscripts, each with a distinct complete nonparticipant review. Its strongest new interfaces are:
+
+* [Actual reflected-domain retention](work/batch13-spatial-current-domain.md): the same six-direction vacuum-current domain preserves two-source normalization, loses at most a relative \(Cr/n\) of the inner susceptibility and bubble, and loses at most \(CR/n\) of the complete original Gaussian variance. A high-probability fixed fraction of \(B(n)\) survives. The domain's boundary response still has to pay that mass; SD33 and SD34 are unproved.
+* [Complete marked-source posterior](work/batch13-posterior-marked-source-budget.md): the full actual Gaussian allocation posterior has an all-degree positive-time bound with the exact A and explicit \(\rho=\|D_uGD_u\|\), \(\Xi=\operatorname{Tr}(D_uGD_u)^2\). It also gives \(\delta\ge A/(40000\sqrt\Xi)\). Its moving-reference bridge retains peer QNB attribution; the overlap operator alone does not pay the additional spin cost.
+* [Actual critical cost boundary](work/batch13-posterior-cost-boundary.md): for the complete Gaussian source and every finite or countable finite-cost copied profile, \(A_R\le C\sqrt{\Xi_R}/R\). Thus positive A requires Xi of at least order R squared. The optimized PS24 certificate is at most C/R; this does not bound the actual deficit above or exhaust PS23's operator/time information.
+* [Arbitrary cactus positive charge](work/batch13-cycle-positive-charge.md): \((G\circ G)^{-1}\) has nonpositive off-diagonal entries, and an exact squared-response identity gives a nonnegative full-source charge. Signed, positive, diagonal and obstacle optima coincide on every distinct-site window. The original obstacle is already its unique minimum; a general cactus deficit budget remains open, and constant 32 retains the old UC scope.
+* [Exact two-terminal source mixing](work/batch13-two-terminal-source.md): eliminating components with at most two retained terminals produces an exact pair-ferromagnetic retained law, a nonnegative linear source and a controlled centered energy insertion. Every common-output identity retains original C; an uncorrected affine source identity and automatic deficit transfer are unavailable.
+
+The [cross-line audit](msg/batch13-interface-audit.md) and [direction/source record](msg/batch13-direction-and-intake.md) state the actual compatible laws and remaining payments. The next primary questions are same-domain boundary response and a source-sensitive complete-posterior estimate that escapes the paid loop cost.
+
+### Retained twelfth-batch interfaces
+
 The [twelfth batch](output/batch-12.md) adds six complete mathematical manuscripts and separate nonparticipant reviews, and updates three credited complete-source intakes. The current quantitative frontier is:
 
 * [Actual reflected flux](work/batch12-spatial-reflected-flux.md): on the original critical lattice, the native ordered-edge functional satisfies \(\mathcal F_n\le C\chi(n)n^{-3/2}\sqrt{B(n)}\). A uniform eventual lower bound \(\mathcal F_n\ge cB(n)\) is equivalent to the strict all-relative-scale growth criterion below. The equivalence is proved; its positive condition remains open.
