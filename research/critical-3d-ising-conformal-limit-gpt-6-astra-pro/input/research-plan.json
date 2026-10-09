@@ -19,7 +19,7 @@
       "id": "O3",
       "goal": "Non-Gaussianity of the specified limiting field",
       "status": "open",
-      "gap": "No positive non-Gaussian witness for the prescribed final fixed-power full-real field. P31 gives a new first-likelihood crossing phase on the original law, pays its entire prospective covariance-guard mass, retains source response and reproves logarithmic conditional information on exactly IP-H. Canonical plus articulation amplification costs are bounded; actual routed core information and the long-AND-extreme parity tail still need their opposite averaged upper estimate. Pre-query response/covariance control is not a source-denominator, query-count or core-geometry bound. Earlier initial/native quantities and source families retain their qualified scopes. O1/O2/O4/O5 remain separate."
+      "gap": "No positive non-Gaussian witness for the prescribed final fixed-power all-real field. P32 pays finite whole guarded information, including actual core and tail, and gives the exact-H ceiling 2m_A log(2+R^3/Theta)+m_A log(1/rho)+C_H. This is not proved smaller than CR necessary theta n_A log(1/delta)-O(1); old-success and new-crossing masses remain distinct. Tail common-answer overshoot is exponentially paid; tangent and marked rare terms need a sharper rate. Unguarded old records remain outside this result. The original plane fine-count KL challenger and O1/O2/O4/O5 are still open."
     },
     {
       "id": "O4",
@@ -4337,11 +4337,102 @@
         "work/review-p31-amplification-and-crossing.md"
       ],
       "note": "CR27-35: p and actual detour agree in full graph/core, so same alpha permits exact actual canonical/core/branch KL allocation. On phase and alpha<=K, canonical+branch<=K t^-2 Lambda l/rho, hence<=t^-2/rho at Lambda=delta^-theta,K=delta^-(1-theta). Core plus undivided long-AND-extreme parity tail require theta n_A J-O(1) on exact H. No hidden low-kappa/high-prequery-density fifth term, no post-answer likelihood bound, and no actual core or tail upper estimate."
+    },
+    {
+      "id": "ORIGINAL_NS_GUARDED_LIKELIHOOD_CEILING",
+      "title": "Actual covariance guard gives a path-uniform marked likelihood ceiling",
+      "status": "rechecked",
+      "targets": [
+        "O3"
+      ],
+      "requires": [
+        "CURRENT",
+        "ADC_BASIC_LATTICE",
+        "ORIGINAL_NS_STOPPED_PREFIX_INFORMATION_CHAIN",
+        "ORIGINAL_NS_KILLED_SOURCE_CRITICAL_PASSAGE",
+        "ORIGINAL_NS_LIKELIHOOD_CROSSING_GUARD_MASS"
+      ],
+      "proofs": [
+        "work/ns-covariance-guarded-information-bound.md",
+        "work/review-p32-guarded-information.md"
+      ],
+      "note": "GI1-11: reverse GKS applied to S triangle xy and xy gives GH<=r<=1/GH. Any original common sigma<=T with actual terminal kappa>=rho has rho<=R1<=Bxy=1/(rho G0xy^2), including crossing overshoot. Full original Gamma and path GKS prove integral Gamma logB finite at fixed R. This is mark/scale dependent, not R1<=Lambda or a uniform source denominator, and does not cover unguarded T."
+    },
+    {
+      "id": "ORIGINAL_NS_GUARDED_TOTAL_INFORMATION_UPPER",
+      "title": "Complete guarded source information has a successful-mass logarithmic scale ceiling",
+      "status": "rechecked",
+      "targets": [
+        "O3"
+      ],
+      "requires": [
+        "ORIGINAL_NS_GUARDED_LIKELIHOOD_CEILING",
+        "ORIGINAL_NS_NORMAL_COMPLETION_INFORMATION_PAYMENT",
+        "H_SCALE_FULL_GAUSSIAN_INITIAL_RESPONSE_MOMENTS",
+        "ORIGINAL_NS_CROSSING_CORE_INFORMATION_LOCALIZATION"
+      ],
+      "proofs": [
+        "work/ns-covariance-guarded-information-bound.md",
+        "work/review-p32-guarded-information.md"
+      ],
+      "note": "GI6-25,28: complete conditional-history entropy is finite before subtraction. Push old zP<=P to sigma and use f log r<=r/e to obtain C_A<=integral_A Gamma_E logB+Gamma(A)/e-initial_entropy. On exactly IM/IP-H, C_A<=2m_A log(2+R^3/Theta)+m_A log(1/rho)+C_H, with old successful m_A. All-real O(R) also follows. CR core/tail now finite, but theta n_A J lower uses a distinct new crossing mass; no oJ rate or uniform non-Gaussian amplitude follows."
+    },
+    {
+      "id": "ORIGINAL_NS_GUARDED_STOPPED_MOMENTS",
+      "title": "Guarded late stopped moments retain explicit scale growth",
+      "status": "rechecked",
+      "targets": [
+        "O3"
+      ],
+      "requires": [
+        "ORIGINAL_NS_GUARDED_LIKELIHOOD_CEILING",
+        "H_SCALE_FULL_GAUSSIAN_INITIAL_RESPONSE_MOMENTS"
+      ],
+      "proofs": [
+        "work/ns-covariance-guarded-information-bound.md",
+        "work/review-p32-guarded-information.md"
+      ],
+      "note": "GI26-27: proper terminal RN transfer gives E_P 1_A R1^p<=integral_A Gamma Bxy^(p-1), finite for every p>1 and fixed R. On exact H this is <=C_H,p rho^(1-p)(R^3/Theta)^{2(p-1)}. p=1 is exact mass c. Actual late/crossing moment comes from path-uniform guard; no all-scale uniform unscaled Lp or endpoint upgrade of IP is asserted."
+    },
+    {
+      "id": "ORIGINAL_NS_RARE_COMMON_TAIL_INFORMATION",
+      "title": "Actual coefficient tail splits into paid common and finite marked rare overshoots",
+      "status": "rechecked",
+      "targets": [
+        "O3"
+      ],
+      "requires": [
+        "CURRENT",
+        "ORIGINAL_NS_STOPPED_PREFIX_INFORMATION_CHAIN",
+        "ORIGINAL_NS_KILLED_SOURCE_CRITICAL_PASSAGE",
+        "ORIGINAL_NS_LIKELIHOOD_CROSSING_GUARD_MASS",
+        "ORIGINAL_NS_COMBINED_QUERY_COEFFICIENT_TAIL",
+        "ORIGINAL_NS_ARTICULATION_DETOUR_INFORMATION_BOUND"
+      ],
+      "proofs": [
+        "work/ns-rare-answer-tail-information.md",
+        "work/review-p32-guarded-information.md"
+      ],
+      "note": "TP1-27: unchanged CR nu and original-p rare/common classification, K>2log2. Exact actual tail=nonnegative tangent cost+unique rare/common queried overshoots. Proper UI gives tangent<=Gamma(A)(1+logLambda); common<=2Gamma(A)e^-K without expected query count. Standalone reverse-GKS/guard bounds rare by integral_A Gamma[log(1/(rho Lambda G0^2))]_+, finite at fixed R with full Gaussian weights. No terminal-detour moment needed; tangent/rare sublogarithmic rate is still unproved. TP does not use GI main theorem or IM sharper rate."
     }
   ],
-  "coverage": "Current P31 coverage: a proper N1 relative-covariance clock pays actual exterior articulation amplification on kappa>=rho without a first-density band. A separate new first-R1 crossing phase with a prospective covariance guard pays entire guard source mass and retains n>=2-o(1). Full initial xi=m g+f,0<=f<=1 preserves p<2 initial moments on precisely IP-H, and a new observable crossing response has actual conditional-history cost>=theta n_A log(1/delta)-O(1). Common-alpha exact canonical/core/branch allocation gives canonical+branch<=t^-2/rho at Lambda=delta^-theta,K=delta^-(1-theta). Remaining actual routed core and jointly long-and-extreme query tail have no upper estimate. Old MC/P30 observations and earlier qualified proofs remain unchanged; the fixed-L original fine-count entropy challenger is separate. All original O1-O5 remain open.",
+  "coverage": "Current P32 coverage: reverse GKS and the actual covariance guard bound every retained original likelihood by the initial mark function 1/(rho G0xy^2), including crossing overshoot. Full Gaussian integration proves finite whole actual information at each fixed R. The old normal-completion submeasure improves the leading mass to old success m_A; precisely on IM/IP-H, C_A<=2m_A log(2+R^3/Theta)+m_A log(1/rho)+C_H. Late p moments keep explicit scale growth. The unchanged CR core-plus-tail lower bound remains theta n_A J-O(1), with distinct new crossing mass. Exact tail allocation pays common overshoot exponentially and bounds tangent/rare terms finitely; their needed sublogarithmic rates remain unproved. Fixed-R integrability is now paid, unlike the earlier dated P31 scope; original uniform amplitude and all O1-O5 remain open. One original-plane fine-count challenger remains separate.",
   "review_date": "2026-10-09",
   "records": [
+    {
+      "title": "Original NS covariance-guarded complete information ceiling",
+      "proof": "work/ns-covariance-guarded-information-bound.md",
+      "source": "input/sources/ns-covariance-guarded-information-bound.json",
+      "scope": "Actual whole-information ceiling for any legitimate original observation sigma<=T satisfying terminal kappa>=rho. Reverse GKS marked stopped-density bound; fixed-R whole-history entropy finite before entropy subtraction; old normal-completion refinement gives old-success m_A coefficient; all-real O(R), exact IM/IP-H O(log(2+R^3/Theta)) and explicit scale-dependent late p moments. No oJ or amplitude.",
+      "evidence_status": "written derivation prepared for publication; complete independent nonauthor review of exact unchanged GI bytes. No mathematical program or O1-O5 closure."
+    },
+    {
+      "title": "Original NS rare/common-answer tail and marked overshoot integrability",
+      "proof": "work/ns-rare-answer-tail-information.md",
+      "source": "input/sources/ns-rare-answer-tail-information.json",
+      "scope": "Exact actual-tail positive tangent-potential plus unique rare/common terminal-overshoot decomposition under unchanged CR nu. Proper UI pays truncated part O(Gamma(A) log Lambda), common answer <=2 Gamma(A)e^-K, reverse-GKS marked rare integral finite at each fixed R. No terminal-detour moment assumed and no oJ rate claimed. Does not use GI main theorem or IM rate.",
+      "evidence_status": "written derivation prepared for publication; complete independent nonauthor review of final TP v2 bytes with two spacing repairs and explicit existing K range. No mathematical program or O1-O5 closure."
+    },
     {
       "title": "Original NS retained relative-covariance clock and articulation-amplification payment",
       "proof": "work/ns-retained-amplification-clock.md",
@@ -5115,8 +5206,8 @@
   ],
   "current_route": {
     "active": "Original NS single-stop actual-active-pool positive capture in the prescribed critical Gaussian sourced-plus-vacuum experiment",
-    "next": "Pay CR34, the actual source-routed core KL occupation and undivided combined-coefficient tail under the new original-law crossing observation nu. Every pre-query R1<=delta^-theta and kappa>=rho, while the crossing answer is retained. Entire prospective guard mass is paid; new crossing mass and mark/history entropy are proved anew, not imported from old E or peer Q=N1/c. Canonical plus exterior branch cost<=t^-2/rho at K=delta^-(1-theta); the residual core plus long-AND-extreme-original-parity tail still requires theta n_A log(1/delta)-O(1) on exact IP-H. Seek a genuinely averaged upper estimate retaining actual core source/graph, routed target matrix and query-time occupation. No source-partition denominator or query-count bound follows from R1/kappa control, and the trivial core may be the whole component. AC unrestricted-first-density clock and P30/MC source-class payments remain available within the same route; avoid more finite topology/initial-moment catalogues. A positive same-H witness still needs original all-real fixed power, unique field and all mixed moments, OS/clustering and conformal transfer.",
-    "challenger": "Original-plane high-branch count entropy at fixed L, original unconditioned q, unrenormalized mu_dense and outer-volume-before-R-before-L order. P27 CB pays coarse entropy and reduces the rate to weighted within-bin KL, including all overflow. P28 SM local source conversion is common-hit only and its order-R worst-case allowance is insufficient; its product split is integrability-safe only with finite support cutoffs or paired limits. RP excludes direct half-record count-filtered positive Gram gluing but leaves fully endpoint-aggregated positivity unresolved. Do not start more graph catalogues or assume conditional reflection positivity. The original fine-count sublogarithmic rate and the distinct required physical/nonlinear or reflected positive gap remain open.",
+    "next": "Sharpen GI28 for the actual original CR observation nu: core plus coefficient tail lies between theta n_A J-O(1) and 2m_A log(2+R^3/Theta)+m_A log(1/rho)+C_H on exactly IM/IP-H. The whole fixed-R cost is now finite; seek a genuinely smaller averaged rate or a rigorous relation strong enough to contradict collapse. Preserve actual source-routed core matrix and target/history dependence. TP splits the actual tail into a proper-UI tangent budget of O(logLambda), exponentially paid common-answer overshoot and an explicit marked rare overshoot; the latter two unproved smallness rates are tangent and rare, not integrability or terminal-detour moment. Pre-query R1<=Lambda and all actual post-covariances>=rho coexist with the mark-dependent ceiling Bxy; neither gives a uniform source denominator or query count. Any different exploration policy requires its own actual proper law, source-mass retention and capture argument. Keep one source-information route rather than more moment/topology catalogues. Original all-real fixed power, unique field/all mixed moments, OS/clustering and conformal transfer stay separate.",
+    "challenger": "Original-plane high-branch count entropy at fixed L, original unconditioned q, unrenormalized mu_dense and outer-volume-before-R-before-L order. P27 CB pays coarse entropy and reduces the rate to weighted within-bin KL, including all overflow. P28 SM local source conversion is common-hit only and its order-R worst-case allowance is insufficient; its product split is integrability-safe only with finite support cutoffs or paired limits. RP excludes direct half-record count-filtered positive Gram gluing but leaves fully endpoint-aggregated positivity unresolved. Do not start more graph catalogues or assume conditional reflection positivity. The original fine-count sublogarithmic rate and the distinct required physical/nonlinear or reflected positive gap remain open. P32 PI is a bounded author-scoped audit only: original-q one-site insertion leaves a singleton-normalizer and factorial allowance; it supplies no adopted fine-KL rate and is outside the GI/TP independent PASS.",
     "parked": "The ordinary-fold Gamma interface and its separated/all-pair/resampling refinements are preserved as available background, not a second active route. CR19 common-past loss and the complete critical-box transport remainder remain open; delta>=4 b_beta Gamma is one-sided. The global same-source A_w<=2delta_w and accepted-history entropy candidate also remain open. Generic coefficient-one group/root inverse conjectures and optional topology enumeration are not the active task. Native, augmented, collision, NS and allocation laws stay distinct. All O1/O2/O4/O5 retain their separate obligations."
   },
   "warnings": [
@@ -5215,7 +5306,8 @@
     "P28: The actual source-free-side and matched projected-source payments are restricted portions of first-color information. HG controls a square-root-likelihood Hellinger chain, not total KL; its late L2/source/detour restrictions remain essential. SM cannot separately integrate an unproved mixed product and a signed cyclic remainder at criticality; only finite-cutoff or paired identities are adopted. RP refutes direct half-record gluing only, not the endpoint-aggregated kernel or original entropy target. O1-O5 remain open.",
     "P29: First-high-matched observation censoring pays entire first-source discarded mass and independently reproves the retained history lower bound; it does not estimate the old uncensored KL tail. Censored failure is not UF normal completion. The actual unmatched/nonfactorizing or long-detour upper cost remains unpaid. All necessary logarithmic conclusions retain precisely IP-H and p<2, while the mass/local payment statements are fixed-real-scale original-law facts. O1-O5 remain open.",
     "P30: TK min/positive-part is an exact split of actual KL, not comparison with canonical KL. Its alpha tail is long AND extreme; neither it nor transverse occupation is paid. The zero-W certificate requires the queried endpoints as interface. MV projected root uv uses the reverse chord and retains its source weight; outside-root amplification is >=1 by GKS, not bounded above. Same MC stop throughout; TK uses old union and MV proves its separate enlarged union. No inherited all-peer/primary audit or O1-O5 closure.",
-    "P31: AC old-observation clock pays O(D[1+log1/rho]) without first-density band; CR new nu/C pays a different O(1) exterior rate using Lambda K delta=1. Do not confuse their scopes. CR retains the crossing answer and pays entire prospective guard source mass, but does not retain old E or declare old KL tails small. xi Lp is initial only; new failure uses only nonnegative entropy. Core routed matrix remains target/history dependent. Actual core and jointly long-and-extreme tail upper costs and all O1-O5 remain open."
+    "P31: AC old-observation clock pays O(D[1+log1/rho]) without first-density band; CR new nu/C pays a different O(1) exterior rate using Lambda K delta=1. Do not confuse their scopes. CR retains the crossing answer and pays entire prospective guard source mass, but does not retain old E or declare old KL tails small. xi Lp is initial only; new failure uses only nonnegative entropy. Core routed matrix remains target/history dependent. Actual core and jointly long-and-extreme tail upper costs and all O1-O5 remain open.",
+    "P32: a genuine fixed-R complete information and rare-tail integrability result, not oJ. The reverse-GKS bound is mark/scale dependent and requires the actual terminal covariance guard. Whole-H leading mass uses old Gamma_E, while CR lower uses new crossing n_A; new failure is never treated as old normal completion. Late moments retain rho and R^3/Theta growth. GI and TP share a credited author observation, not independent evidence; only the distinct nonauthor full review is independent. PI/navigation are bounded author intakes, not part of that PASS. Prior P31 proofs/claims retain their historical scope; this current overlay records the new finite upper bound."
   ],
   "recovery_manifest": "input/recovery/manifest.json",
   "schema_version": 3,
@@ -5866,8 +5958,8 @@
       "MMS"
     ]
   },
-  "continuation_report": "output/ns-crossing-core-information-2026-10-09.md",
-  "continuation_sources": "input/sources/p31-crossing-core-information.json",
-  "continuation_publication": "output/ns-crossing-core-information-2026-10-09.md",
-  "continuation_publication_record": "output/ns-crossing-core-information-2026-10-09.json"
+  "continuation_report": "output/ns-guarded-information-ceiling-2026-10-09.md",
+  "continuation_sources": "input/sources/p32-guarded-information-ceiling.json",
+  "continuation_publication": "output/ns-guarded-information-ceiling-2026-10-09.md",
+  "continuation_publication_record": "output/ns-guarded-information-ceiling-2026-10-09.json"
 }

@@ -1,0 +1,378 @@
+{
+  "unit": "Ising 3.3.1",
+  "batch": "P32",
+  "reviewer": "/root/p26_review",
+  "review_date_utc": "2026-10-09",
+  "overall_status": "PASS",
+  "GI": {
+    "status": "PASS",
+    "file": "p32-covariance-guarded-information-bound.md",
+    "canonical_destination": "work/ns-covariance-guarded-information-bound.md",
+    "current_identity": {
+      "bytes": 19680,
+      "LF": 303,
+      "sha256": "4f08f8279f0ff05c446938100d8e76bb2c983dea4b176ccaebc4435939086fb0",
+      "git_blob": "64d5907b3ae86b2619c66254aa01853b12004d9c"
+    },
+    "complete_read": "All 303 LF in complete ranges 1-165 and 166-303, GI1-29 and every untagged proof, limits and contribution paragraph.",
+    "revision_during_review": "None, exact original freeze unchanged.",
+    "mathematical_corrections_required": [],
+    "scope": "Actual whole-information ceiling for any legitimate original observation sigma<=T satisfying terminal kappa>=rho. Reverse GKS marked stopped-density bound; fixed-R whole-history entropy finite before entropy subtraction; old normal-completion refinement gives old-success m_A coefficient; all-real O(R), exact IM/IP-H O(log(2+R^3/Theta)) and explicit scale-dependent late p moments. No oJ or amplitude."
+  },
+  "TP": {
+    "status": "PASS",
+    "file": "p32-tail-rare-answer-entropy-v2.md",
+    "canonical_destination": "work/ns-rare-answer-tail-information.md",
+    "current_identity": {
+      "bytes": 22767,
+      "LF": 321,
+      "sha256": "0061a47d5524fc9a819c328459fa029405b4d47cebbc2268b06930a6b15d4da8",
+      "git_blob": "78ffedfca7b07a3f1cd54fd532e886618cd248ae"
+    },
+    "original_v2_identity": {
+      "bytes": 22692,
+      "LF": 321,
+      "sha256": "97a28399c406e4416ec812c83fe91abbdbe86c33a48737333d8238a26a6229bd",
+      "git_blob": "4d8fa3433ed09fa77f5cce4b24bf8a0c5c09e9cd"
+    },
+    "complete_read": "All 321 LF in complete ranges 1-175 and 176-321, TP1-27 and every untagged proof/source/limit paragraph; exact final three-revision diff independently verified. Final 48-LF author ledger fully read.",
+    "revision_during_review": {
+      "kind": "two_spacing_repairs_and_explicit_existing_range",
+      "changes": [
+        "TP9 Z,d -> Z\\,d",
+        "TP20 ],dN_1 -> ]\\,dN_1",
+        "CR-family application explicitly takes sufficiently small delta so K>2log2, as already required by Section 1."
+      ],
+      "reverse_three_replacements_reconstruct_exact_original_hash": true,
+      "mathematical_formulas_changed": false,
+      "performed_by": "p26_native author after root full reading",
+      "reviewer_edited_author_file": false
+    },
+    "mathematical_corrections_required": [],
+    "scope": "Exact actual-tail positive tangent-potential plus unique rare/common terminal-overshoot decomposition under unchanged CR nu. Proper UI pays truncated part O(Gamma(A) log Lambda), common answer <=2 Gamma(A)e^-K, reverse-GKS marked rare integral finite at each fixed R. No terminal-detour moment assumed and no oJ rate claimed. Does not use GI main theorem or IM rate."
+  },
+  "review_record_file": "p32-review-guarded-information.md",
+  "review_record_identity": {
+    "bytes": 26409,
+    "LF": 132,
+    "sha256": "feebb5814704a96bb9f1ad4d1930e2cd41650b37d225e18ef5c2e8f1ae7be3dc",
+    "git_blob": "571e5b068465b21cddf9c71a7f8bc3d67119457f"
+  },
+  "source_inputs": [
+    {
+      "label": "IM",
+      "file": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/initial-gaussian-source-response.md",
+      "identity": {
+        "bytes": 20775,
+        "LF": 303,
+        "sha256": "64d693ccc44777172d3e1449c64e7a8e40a3f5ad7730210f38c0495f3666316c",
+        "git_blob": "dcce50b03e3d44554820b73cd6cbe53f2b8e82dd"
+      },
+      "reading_scope": "Fresh complete P32 intake reading of all 303 LF, IM1-24 and all scope/primary-reading paragraphs. Same current proof identity rechecked."
+    },
+    {
+      "label": "CR",
+      "file": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-likelihood-crossing-information.md",
+      "identity": {
+        "bytes": 24158,
+        "LF": 323,
+        "sha256": "44600a8e3c4ad24a9244f6006e6d233cbbbfd5aad317dfb9e3053f2b4d1486d8",
+        "git_blob": "1d0474096ce27079b33dad2f3cb36385c39ef168"
+      },
+      "reading_scope": "Complete independent P31 review of all 323 LF reused at final CR24 two-symbol editorial freeze. Exact canonical identity rechecked; guard and crossing-answer priority unchanged."
+    },
+    {
+      "label": "IH",
+      "file": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-predictable-prefix-information.md",
+      "identity": {
+        "bytes": 26198,
+        "LF": 420,
+        "sha256": "dfc1b428c981d08ccbaad729e89b4584d65df1e51383f74f860dca982fe11a19",
+        "git_blob": "20a46f1520944cf769ff1b7f05be05c2660df841"
+      },
+      "reading_scope": "Complete independent P27 review of all 420 LF reused at unchanged identity; proper finite N1, conditional Z/xi and complete original KL chain."
+    },
+    {
+      "label": "UF",
+      "file": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-normal-completion-information-budget.md",
+      "identity": {
+        "bytes": 8590,
+        "LF": 170,
+        "sha256": "131f3332e704805d75756d68506d65b93d680df3a1a62e47d3fb6db22ec82ce5",
+        "git_blob": "f55dd2cb2b9f5d8e692660f39f8c609b99ac1bce"
+      },
+      "reading_scope": "Complete independent P27 review of all 170 LF reused at unchanged identity; original normal-completion domination only."
+    },
+    {
+      "label": "KS",
+      "file": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md",
+      "identity": {
+        "bytes": 17637,
+        "LF": 146,
+        "sha256": "02442e4616a29df4418a4bb0e3f8c465c247ae44a659abf51932d4240da0e6eb",
+        "git_blob": "4a6364627a0be2342d4c55373f211c8c0470926e"
+      },
+      "reading_scope": "Complete P27 review plus complete fresh P28 rereading of all 146 LF reused at unchanged identity; actual finite-deletion/source feasibility and proper stopped-law/current ancestry scope."
+    },
+    {
+      "label": "IP",
+      "file": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-conditional-prefix-information.md",
+      "identity": {
+        "bytes": 19400,
+        "LF": 490,
+        "sha256": "c95d057fcb94b351d8d6137bc276bf5fb9b77c7d856ed52b22afcb0b89d740fb",
+        "git_blob": "4bfd30235d994c7bf39717ea43abd9be8f0f9048"
+      },
+      "reading_scope": "Complete P26 review and complete fresh P29 rereading of all 490 LF reused. Displayed IP-H and surrounding LF89-106 freshly rechecked in P32 against IM-H. No new PR/SL primary ancestry reading."
+    },
+    {
+      "label": "AD",
+      "file": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-articulation-detour-information.md",
+      "identity": {
+        "bytes": 17325,
+        "LF": 405,
+        "sha256": "86f4fcf82818415fdbcf842ad71787f71c46bda064ddfcdfbf995f82caeed454",
+        "git_blob": "fa12bff38d243fd0cfede5c07e791f51caeae0c7"
+      },
+      "reading_scope": "Complete independent P27 review of all 405 LF at final editorial freeze reused for actual alternate-path odds and bridge scope; unchanged identity rechecked."
+    },
+    {
+      "label": "TK",
+      "file": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-transverse-query-information.md",
+      "identity": {
+        "bytes": 25852,
+        "LF": 331,
+        "sha256": "d9266ab99ddf29233808ad9044840f4cf7439a865a8c78661af6d39ed351f3d1",
+        "git_blob": "1cf5633c80a45ac37050e39e4e4ccd997b9894f3"
+      },
+      "reading_scope": "Complete independent P30 review of all 331 LF at final editorial freeze reused for actual min-alpha coefficient, both Bernoulli chords and long AND extreme tail; peer T credit retained."
+    },
+    {
+      "label": "AC",
+      "file": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-retained-amplification-clock.md",
+      "identity": {
+        "bytes": 18150,
+        "LF": 233,
+        "sha256": "7032b5b29198e5bd4490719ed74b034f858516956ff59d50390a945a96c5b021",
+        "git_blob": "058313b816f4772308efade12ea303b8a9f2567d"
+      },
+      "reading_scope": "Complete independent P31 review of all 233 LF reused at unchanged canonical identity for proper finite source/score transfer and normalization context."
+    },
+    {
+      "label": "MC",
+      "file": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-matched-likelihood-censoring.md",
+      "identity": {
+        "bytes": 27875,
+        "LF": 370,
+        "sha256": "015e96e78abbf92bd5353ea0dddd598ae423640c2e2e4b468c81e33332d66616",
+        "git_blob": "ec9d2945b16f0222249154932cbc2414c1e1e676"
+      },
+      "reading_scope": "Complete independent P29 review of all 370 LF reused as declared law ancestry. New application is CR nu, not MC old success/S."
+    },
+    {
+      "label": "SP",
+      "file": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/single-stop-prediction-budget.md",
+      "identity": {
+        "bytes": 19713,
+        "LF": 278,
+        "sha256": "b9022b9495f303ae29723f05b786a289a2e71f83c9c8601c136f0eef0bc9c0d9",
+        "git_blob": "53f06f1a5b5438ac2f6aaa1c2048e9e0642ecbb5"
+      },
+      "reading_scope": "Complete fresh P28 reading of all 278 LF reused at unchanged identity for original ordinary-loss context; no fresh whole P32 or primary audit."
+    }
+  ],
+  "source_reading_scope": {
+    "IM": "Fresh complete P32 intake reading of all 303 LF, IM1-24 and all scope/primary-reading paragraphs. Same current proof identity rechecked.",
+    "CR": "Complete independent P31 review of all 323 LF reused at final CR24 two-symbol editorial freeze. Exact canonical identity rechecked; guard and crossing-answer priority unchanged.",
+    "IH": "Complete independent P27 review of all 420 LF reused at unchanged identity; proper finite N1, conditional Z/xi and complete original KL chain.",
+    "UF": "Complete independent P27 review of all 170 LF reused at unchanged identity; original normal-completion domination only.",
+    "KS": "Complete P27 review plus complete fresh P28 rereading of all 146 LF reused at unchanged identity; actual finite-deletion/source feasibility and proper stopped-law/current ancestry scope.",
+    "IP": "Complete P26 review and complete fresh P29 rereading of all 490 LF reused. Displayed IP-H and surrounding LF89-106 freshly rechecked in P32 against IM-H. No new PR/SL primary ancestry reading.",
+    "AD": "Complete independent P27 review of all 405 LF at final editorial freeze reused for actual alternate-path odds and bridge scope; unchanged identity rechecked.",
+    "TK": "Complete independent P30 review of all 331 LF at final editorial freeze reused for actual min-alpha coefficient, both Bernoulli chords and long AND extreme tail; peer T credit retained.",
+    "AC": "Complete independent P31 review of all 233 LF reused at unchanged canonical identity for proper finite source/score transfer and normalization context.",
+    "MC": "Complete independent P29 review of all 370 LF reused as declared law ancestry. New application is CR nu, not MC old success/S.",
+    "SP": "Complete fresh P28 reading of all 278 LF reused at unchanged identity for original ordinary-loss context; no fresh whole P32 or primary audit."
+  },
+  "source_ledgers_and_prior_review_read": [
+    {
+      "label": "IM source ledger",
+      "file": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/initial-gaussian-source-response.json",
+      "identity": {
+        "bytes": 8913,
+        "LF": 118,
+        "sha256": "24cb3ef7ffc258bf22da5813127e41aa5e5949cbb354cee983075634228b59c5",
+        "git_blob": "6dad199a6c0049ad93490f0d60f97c899fc3dae6"
+      },
+      "reading_scope": "Fresh complete 118 LF in P32 source intake, proof/review bindings checked."
+    },
+    {
+      "label": "IM author ledger",
+      "file": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/p25-initial-source-author-ledger.json",
+      "identity": {
+        "bytes": 9148,
+        "LF": 133,
+        "sha256": "ac99065224bde920020cb3e9d97ce7e43e919958cc4180d494ad19d4d1af27ea",
+        "git_blob": "61e1475c8310bb42696e8896ddbb757e9b3b35fc"
+      },
+      "reading_scope": "Fresh complete 133 LF in P32 source intake, historical targeted own/primary reads and exclusions preserved."
+    },
+    {
+      "label": "P25 review",
+      "file": "ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p25-source-localization.md",
+      "identity": {
+        "bytes": 26222,
+        "LF": 194,
+        "sha256": "f914a6fa318a624f468c65dd024c680165f600f869587ccf3163f1c975c3097c",
+        "git_blob": "d3f1919d789ad76d3a226295dcee45b41470dcda"
+      },
+      "reading_scope": "Fresh complete 194 LF in P32 source intake, all IM reconstruction and source scope; not a new independent audit of every FL/BI proof ancestor."
+    },
+    {
+      "label": "TP v2 author ledger",
+      "file": "p32-tail-rare-answer-entropy-v2.json",
+      "identity": {
+        "bytes": 2674,
+        "LF": 48,
+        "sha256": "644aa9d34454256cb36baa216ef5fd3fa19bbb7e488b47a9931b8de1558ec523",
+        "git_blob": "66beb3e3c05c810322137c5a2f76769740872d67"
+      },
+      "reading_scope": "Fresh complete 48 LF at initial and final versions; source/contribution status and proof identity checked. Author-side, not independent review."
+    }
+  ],
+  "GI_checks": [
+    "Original P, proper finite N1 and fixed-U density Z/xi retained; general sigma class requires actual terminal covariance guard.",
+    "Forward/reverse GKS for arbitrary feasible source gives GH<=r<=1/GH, repeated labels and external components handled.",
+    "Guard gives rho<=Z<=1/(rho G0^2), including terminal/crossing and both actually observed answer branches.",
+    "Full Gamma four-spin density and original path lower bound pay log B by c log(1/rho)+4bt W^3 M1/V^2 at each R.",
+    "Conditional entropy <=log(B/xi) proved before full integration; whole original nonnegative history sum finite without lifetime or detour moments.",
+    "GI12 entropy difference uses finite positive parts and negative-part 1/e bound, not infinity minus infinity.",
+    "Old completion pushforward f=E[z|F_sigma] lies in [0,1] and below Z; old successful h=Z-f has marginal Gamma_E.",
+    "f log r<=r/e checked for r<=1 and r>1; successful part bounded by its marked log B; correct Gamma(A)/e and initial entropy subtraction.",
+    "H-scale leading logarithmic coefficient is 2m_A, old successful initial mass; not full c or new n_A.",
+    "Four-spin Wick inequality gives each Gamma single-mark marginal <=3 varrho; exponential moment uses AM-GM, not independence.",
+    "IM-H and displayed IP-H agree exactly; original IM13 never applied to adaptive remaining graph.",
+    "Late p moments keep rho^(1-p)(R^3/Theta)^(2(p-1)); no uniform unscaled all-scale Lp assertion.",
+    "CR lower bound uses new n_A while upper uses old m_A; finite O(source-covariance-log-scale) is not oJ."
+  ],
+  "TP_checks": [
+    "Rare/common classification uses original p and omega=min(p,1-p), predictable before answer; K>2log2 and sufficiently small-delta application explicit.",
+    "Positive finite source partitions produce exact two post-answer densities and unchanged second-colour kernel.",
+    "Local entropy identity reconstructed from actual binary likelihood update.",
+    "Convex tangent extension has nondecreasing derivative, linear growth and lower bound -1/e; j>=0 by proper martingale Jensen.",
+    "Proper density UI implies phi convergence; weighted-by-initial-A telescope valid, no expected duration needed.",
+    "At most one post-query psi overshoot, crossing priority at T retained; initial crossings excluded from last-answer terms.",
+    "Exact three nonnegative tail components before integration; N1 terminal conversion retains mass Gamma(A), no c/m/n normalization loss.",
+    "Common overshoot h(u)<=0.5(u-1)^2 and unique terminal submeasure give <=2 Gamma(A)e^-K without summing query counts.",
+    "Finite-energy rare comparison valid but terminal detour moment remains unproved and is not needed after new marked bound.",
+    "Variance/curvature per-query bound checked only for both postdensities in [rho,Lambda]; no cumulative smallness inferred.",
+    "Standalone reverse-GKS/guard gives rare overshoot <=integral_A [log(B/Lambda)]_+ dGamma.",
+    "Full original four-Gaussian measure and path bound make that integral finite at each fixed R; prior terminal-detour first-moment requirement removed.",
+    "TP27 remains finite explicit upper bound, not sublogarithmic tail payment; no GI-theorem dependency or source cycle."
+  ],
+  "independence": {
+    "nonauthor": true,
+    "reviewer_new_mathematical_contribution": false,
+    "reviewer_authored_theorem_extension_or_repair": false,
+    "GI_authors": "root; no author-side check counts as independent review.",
+    "TP_authors": "p26_native tail derivation and application; root reverse-GKS/path-uniform marked-bound contribution. Both are authors, not independent reviewers.",
+    "source_intake_not_treated_as_future_PASS": true
+  },
+  "primary_scope": "No new external primary paper reopened. Existing IM targeted ADC v4 MMS/scalar axial spectrum/GKS-four-point ancestry and P25 independent review retained; no 4D main theorem, off-axis positive Fourier coefficient, DSS, or new whole NB/CIC/RHC ancestor audit. Original current/ADS/H-source qualifications remain those of unchanged own sources.",
+  "v1_preservation_identity_only": [
+    {
+      "file": "p32-tail-rare-answer-entropy.md",
+      "identity": {
+        "bytes": 16178,
+        "LF": 243,
+        "sha256": "ee1b99495cdedb1fc214f0f9cf666bc24075583c436cf18332b2f29264b21ef2",
+        "git_blob": "00e51e385dbf5d5e7cb7103fc826e61d8f1e8448"
+      },
+      "scope": "Identity checked for preservation only; no new complete v1 proof/ledger reading or independent verdict claimed."
+    },
+    {
+      "file": "p32-tail-rare-answer-entropy.json",
+      "identity": {
+        "bytes": 2930,
+        "LF": 55,
+        "sha256": "bbb6ec4c89b83ed058c53d0673e4602fadd8c62f1346a5d6b100c28da065a0c1",
+        "git_blob": "bf47f4d2c68b9ea0df03ca77982d361e3c6275c5"
+      },
+      "scope": "Identity checked for preservation only; no new complete v1 proof/ledger reading or independent verdict claimed."
+    }
+  ],
+  "prior_review_records_unchanged": [
+    {
+      "file": "p31-review-amplification-and-crossing.md",
+      "identity": {
+        "bytes": 33390,
+        "LF": 138,
+        "sha256": "5d042f5a48d0e52a09d80c7661b990f2f80885d867c3196657a1f88fbfc38e51",
+        "git_blob": "1ddc8986b1af12a1115c1d17728cf272448cc348"
+      },
+      "modified": false
+    },
+    {
+      "file": "p31-review-amplification-and-crossing.json",
+      "identity": {
+        "bytes": 26687,
+        "LF": 358,
+        "sha256": "b3c03873abee8bf2322c151904f7ccf68e2383c1ec31ba9bb80fb64a89ecb0e4",
+        "git_blob": "0dd18a402e4d3458443749a6e0826bf29763fe17"
+      },
+      "modified": false
+    },
+    {
+      "file": "p32-review-source-intake.md",
+      "identity": {
+        "bytes": 8959,
+        "LF": 45,
+        "sha256": "0bec2b7f2a917499846e5d64400604e737e2237039b31235c67d540d1ac33657",
+        "git_blob": "c678f15b6e102f3bafdba37f7e1c1fd4bd55bd4a"
+      },
+      "modified": false
+    },
+    {
+      "file": "p32-review-source-intake.json",
+      "identity": {
+        "bytes": 6863,
+        "LF": 130,
+        "sha256": "b201b4c7d552ccc41b6b16c316565244eb1a4bce9f0b6471711b5811c4093f72",
+        "git_blob": "e3a6eb14bf83f1b936f03806415726d594c53a1f"
+      },
+      "modified": false
+    }
+  ],
+  "law_and_limit_boundary": {
+    "GI_observations": "Any legitimate common original sigma<=T satisfying terminal kappa>=rho; CR nu is a specified application. Unguarded T and low-kappa regions excluded.",
+    "TP_observation": "Exactly CR nu, same Lambda/rho, same original currents and target law; no new success event.",
+    "mark_masses": "Gamma finite full-source marginal; Gamma_E old successful marginal; m_A=Gamma_E(A); n_A distinct new crossing mass.",
+    "critical_order": "Fixed marks and finite deleted prefix through proper critical free limit; actual constructed guarded observation and full fixed-R Gaussian integration; H rate only afterwards on exact original family.",
+    "no_forbidden_step": "No new source prior, future-conditioned kernel, expected query count, unproved finite-volume entropy convergence, uniform source denominator, or new all-real H family."
+  },
+  "remaining_gaps": [
+    "Uniform/sharper rate for whole guarded information relative to J=log(1/delta).",
+    "TP tangent-potential cost is O(log Lambda), not oJ.",
+    "TP marked rare-overshoot bound finite but no oJ rate as R varies.",
+    "GI source-covariance logarithmic ceiling not proved smaller than CR necessary lower bound on every collapse branch.",
+    "Unguarded/low-kappa old observations outside theorem.",
+    "Fixed-L plane fine-count entropy challenger unchanged; all original O1-O5 open."
+  ],
+  "coordinator_publication_provenance": {
+    "P31_content_commit": "b30254c00b4bf9e5e6e52951ba0e11b69f0fa8d9",
+    "P31_receipt_commit": "59a19812091cadd7a1271cf4684dc5d2b54e2bd5",
+    "reported_by": "root/author source paragraphs",
+    "reviewer_independently_verified_remote": false,
+    "scope": "Contextual source-pin reports; local exact adopted identities rechecked, no reviewer remote readback receipt."
+  },
+  "mathematical_program_run": false,
+  "canonical_or_peer_edits": false,
+  "old_frozen_review_edits": false,
+  "excluded_from_verdict": [
+    "Separate PI author-scoped intake and its unexpanded ancestry",
+    "Later assembly/navigation/plan/source-ledger claims",
+    "Checker results or formal verification",
+    "Remote lease, commits, publication and exact readback receipts",
+    "Any future proof or revision beyond the exact final bound identities"
+  ]
+}

@@ -1,0 +1,142 @@
+# P32 bounded audit: count insertion in the original plane law
+
+Unit Ising 3.3.1; 2026-10-09 UTC. Scratch author work by p26_allocation. This is a calculation of one proposed microscopic count-regularity mechanism. It proves an elementary one-sided inequality for the full original reference law, and shows exactly what its resulting fine-entropy budget still fails to control. It is not claimed as progress on the required sublogarithmic fine-count estimate.
+
+## 1. Unchanged laws and the attempted mechanism
+
+Fix the original selected radius \(R\), integer \(L\ge8\), opposite bulk profiles \(u_R,v_R\), original critical free cubic state, and
+\[
+ \Pi=\{0\}\times[-LR,LR]^2,\quad K=|\Pi|,\quad
+ a_R=(R+1)/\chi_R,\quad
+ q_k=Q_p(|\mathcal C\cap\Pi|=k),\quad p=1_\Pi.
+ \tag{PI1}
+\]
+The plane law includes all ordered marks and diagonal marked roots. The numerator \(\mu_k=\mu_{\mathrm{dense},R,L}(k)\) remains the unrenormalized high-branch positive-contact bulk submeasure. Let \(\mathcal B_R\) be CB's compact bins and its entire overflow bin. Its unpaid quantity is
+\[
+ \mathcal R_R=
+ \sum_{B:\mu_B>0}\mu_B
+ D\left((\mu_k/\mu_B)_{k\in B}\,\middle\|\,
+        (q_k/q_B)_{k\in B}\right).
+ \tag{PI2}
+\]
+CB pays the coarse entropy and proves the equivalence between the desired original dense-count rate and \(\mathcal R_R=o(\log(1/\delta_R))\), at every fixed \(L\). No bin is refined or removed here.
+
+The mechanism tested is whether a local count-insertion comparison in the actual full plane law gives sufficiently good control of the individual \(q_k\) to pay PI2. Unlike SM's movement of a source to a neighboring site, the two physical source marks remain fixed. The modification adds one plane vertex to a complete support. The complementary currents are integrated with their exact original partition factor; no common-hit or killed-support law is substituted for \(q\).
+
+## 2. An actual full-law insertion inequality
+
+First work in a finite free cubic outer graph \(H\) containing \(\Pi\). For a finite connected induced support \(S\) and ordered plane marks \(a,b\in S\cap\Pi\), let \(W_S(a,b)\) have exactly LM1's meaning: the sum of two internal full-current weights, with sources \((a\triangle b,\varnothing)\), whose union connects and spans \(S\). Repeated marks are retained. Set
+\[
+ \nu_H(S;a,b)=
+ \frac{W_S(a,b)}{V_{p,H}}\,
+ \frac{Z_{H\setminus S}^2}{Z_H^2}.
+ \tag{PI3}
+\]
+Summing this over marks and supports of plane count \(k\) gives the original \(q_{H,k}\).
+
+If \(1\le |S\cap\Pi|=k<K\), the nearest-neighbor graph of the rectangular patch \(\Pi\) is connected. There is therefore an edge \(f=\{r,z\}\) with \(r\in S\cap\Pi\) and \(z\in\Pi\setminus S\). Choose the first such edge in a fixed deterministic enumeration, as a function of \(S\), and put \(T(S)=S\cup\{z\}\). Its induced graph is connected.
+
+Extend each internal current pair on \(S\) to \(T(S)\) by putting even current counts on \(f\), not both zero, and zero on every other newly available edge. Both current source boundaries remain unchanged, including when \(a=b\). The occupied union gains exactly the vertex \(z\) and remains connected. Summing the two even counts gives
+\[
+ \left(\sum_{n\ {\rm even}}\frac{\beta_c^n}{n!}\right)^2-1
+     =\cosh^2\beta_c-1=\sinh^2\beta_c.
+\]
+These records are a subset of the records in the actual induced graph on \(T(S)\); its other edges and their original positive coupling are not deleted from the model. Positivity therefore gives
+\[
+ W_{T(S)}(a,b)\ge\sinh^2\beta_c\,W_S(a,b).
+ \tag{PI4}
+\]
+
+The exterior cannot be dropped. With \(D=H\setminus S\), normalized spin/current partition functions give
+\[
+ \frac{Z_D}{Z_{D\setminus\{z\}}}
+ =\mathbb E_{D\setminus\{z\}}
+       \cosh\left(\beta_c\sum_{\substack{y\in D\\y\sim z}}\sigma_y\right)
+ \le\cosh(6\beta_c).
+ \tag{PI5}
+\]
+Thus, writing
+\[
+ c_\beta=\frac{\sinh^2\beta_c}{\cosh^2(6\beta_c)}\in(0,1),
+\]
+PI3–5 prove the original marked-support inequality
+\[
+                 \nu_H(T(S);a,b)\ge c_\beta\,\nu_H(S;a,b).
+ \tag{PI6}
+\]
+This is a partition-weight comparison after exterior integration. It is not an assertion that arbitrary exterior current records can be locally erased while preserving their parity.
+
+Count the possible preimages at fixed output \((T;a,b)\). A preimage is necessarily \(S=T\setminus\{z\}\), where \(z\in T\cap\Pi\) is different from both retained physical marks. A set \(T\) of plane count \(k+1\) has at most \(k\) such choices, because at least one distinct marked plane vertex is present. Every choice of \(z\) specifies \(S\) uniquely; the deterministic edge choice makes at most one insertion from that \(S\). For distinct marks the sharper bound is \(k-1\), but we retain the uniform \(k\) bound to include diagonals. Summing PI6 over all original supports and marks gives
+\[
+ \boxed{\qquad q_{H,k+1}\ge\frac{c_\beta}{k}\,q_{H,k},
+                         \qquad 1\le k<K.\qquad}
+ \tag{PI7}
+\]
+All supports of count \(k\) are included on the left of the summed comparison. The output is bounded by its full original plane mass. There is no assumed exhaustive representation of all output records by the insertion image, and no conditioning on that image.
+
+At fixed \(R,L\), PI6 also passes for every fixed finite support through the original free outer-volume limit, with its positive local exterior partition ratio. The inherited almost-sure finiteness of complete source components lets us sum over all those finite supports directly in the original state. Nonnegative summation preserves the same preimage bound. Therefore PI7 holds for the actual critical probabilities \(q_k\), not only for a finite outer graph. No convergence of an entropy is used.
+
+## 3. What this pays, and why it is insufficient
+
+The already proved original singleton estimate C8 is
+\[
+ q_1\ge\frac{K}{V_p\cosh^2(6\beta_c)}.
+\]
+Iterating PI7 gives a lower bound on every individual original atom:
+\[
+ \boxed{\qquad
+ q_k\ge\frac{K}{V_p\cosh^2(6\beta_c)}
+                  \frac{c_\beta^{\,k-1}}{(k-1)!},
+                     \qquad 1\le k\le K.
+ \qquad}
+ \tag{PI8}
+\]
+In particular the bound concerns the entire original reference count range. It is not transferred from a Gaussian comparison density and does not assume positivity after count-filtered reflection gluing.
+
+For \(\mu_B>0\) put \(\alpha_B(k)=\mu_k/\mu_B\), and let
+\[
+ H(\alpha_B)=-\sum_{k\in B}\alpha_B(k)\log\alpha_B(k),\quad
+ m_{\mathrm d}=\sum_k\mu_k,\quad
+ A_R=\log\frac{V_p\cosh^2(6\beta_c)}K,\quad
+ b_\beta=\log(1/c_\beta).
+\]
+The exact finite-count entropy identity, followed by PI8, yields
+\[
+ \begin{split}
+ \mathcal R_R
+ &= -\sum_{B:\mu_B>0}\mu_B H(\alpha_B)
+      +\sum_B\mu_B\log q_B-\sum_k\mu_k\log q_k\\
+ &\le-\sum_{B:\mu_B>0}\mu_B H(\alpha_B)
+      +\sum_B\mu_B\log q_B
+      +m_{\mathrm d}A_R
+      +\sum_k\mu_k\bigl[(k-1)b_\beta+\log((k-1)!)\bigr]\\
+ &\le m_{\mathrm d}A_R+
+      \sum_k\mu_k\bigl[(k-1)b_\beta+\log((k-1)!)\bigr].
+ \end{split}
+ \tag{PI9}
+\]
+Every sum includes the whole overflow bin. The numerator stays a submeasure throughout. This is a finite original-law upper bound, but its scale is inadequate.
+
+Indeed HE10 and HE13 give \(V_p/K\asymp_L a_R^{-1}\), so
+\[
+ A_R=\log(1/a_R)+O_L(1).
+ \tag{PI10}
+\]
+The same selected-radius estimates give \(a_R\le C R^{-1/2}\), while HE14 gives \(\delta_R\ge cR^{-3/2}\). If \(J_R=\log(1/\delta_R)\), then
+\[
+       \log(1/a_R)\ge\tfrac13J_R-O(1).
+ \tag{PI11}
+\]
+Thus even the displayed singleton-normalizer term in this crude upper-bound method is not known to be sublogarithmic for a nonvanishing dense mass. The factorial term is a further unpaid positive cost. PI11 is a statement about this method's bound, not a lower bound on \(\mathcal R_R\): in the first line of PI9, the actual conditional Shannon entropy and actual \(q_k\) values can cancel much of that crude cost. No estimate of that cancellation was obtained.
+
+PI7 is only a one-sided growth bound. Its reverse would require accounting for every count-\(k+1\) original record. Removing a plane vertex from an arbitrary complete support can disconnect the support; the internal configurations selected in PI4 form only one subset of the output law. Neither full-law reverse control nor a sufficiently sharp microscopic lower profile for the \(q_k\) follows from the insertion. CB's bin lower bounds do not supply these missing integer-atom estimates.
+
+There is a separate numerator limitation. The support transformation is not guaranteed to preserve \(B(S)>\epsilon_*(|S|-1)\): adding a vertex can increase the size without increasing the number of degree-at-least-three vertices. Hence an inequality for the full bulk source law could not simply be asserted for its dense restriction. More basically PI7 supplies no relative estimate for \(\ell_{\rm d}(k)/\ell_{\rm d}(B)\) in SM1–2. The explicit untreated quantity remains the actual conditional variation of that density, or equivalently the cancellation in PI9, rather than an omitted component family.
+
+## 4. Scope and read boundary
+
+Freshly read in full for this task: the current ENTRY.md; CB, work/plane-count-coarse-entropy.md (347 LF); SM, work/plane-count-source-move-audit.md (262 LF); RP, work/plane-count-reflection-gluing-audit.md (253 LF); and C, work/contact-count-entropy-reduction.md. Additional focused reading: LM's original measure/normalization section, within the first 85 LF; HE's original law and limits, first 110 LF, and its selected-radius estimates HE10–14, LF 146–242. The exact local identities, not the statuses of these files, are the inputs used above. Source byte identities and precise fresh read intervals accompany this manuscript.
+
+PI4–9 are derived here from the exact original current activity/exterior formula and elementary positive summation. No new primary theorem, peer argument, numerical experiment, graph catalogue, finite-temperature limit or conditional replacement law is used. The critical complete-component finiteness and selected-radius qualifications are inherited as stated in HE/CB; their primary ancestors were not freshly re-audited here.
+
+The order remains free outer volume at fixed \(R,L\), then the original selected \(R\) branch at fixed \(L\), then any eventual \(L\to\infty\). Neither the original \(q\), the dense numerator, nor the overflow is modified. No repository or peer file was edited. The proposed insertion mechanism does not establish a new asymptotic payment of the within-bin KL, and the original entropy rate and O1–O5 remain open.

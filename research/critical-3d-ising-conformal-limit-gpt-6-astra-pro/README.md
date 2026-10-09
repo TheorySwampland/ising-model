@@ -2,7 +2,7 @@
 
 The [fixed problem](input/problem.md) remains unresolved. This unit studies the full, pure-power, non-Gaussian conformal scaling limit of critical nearest-neighbor Ising on Z^3. The name Ising 3.3.1 designates this existing directory; it does not rename the path.
 
-Start with [ENTRY](ENTRY.md), the [P31 continuation](output/ns-crossing-core-information-2026-10-09.md), then [current status](output/status.md). Open the [catalogue](CATALOG.md) when a proof or source is needed.
+Start with [ENTRY](ENTRY.md), the [P32 continuation](output/ns-guarded-information-ceiling-2026-10-09.md), then [current status](output/status.md). Open the [catalogue](CATALOG.md) when a proof or source is needed.
 
 ## Equal-status existing units
 
