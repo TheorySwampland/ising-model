@@ -1,0 +1,14 @@
+# NPF full nonauthor review request
+
+Review the entire main manuscript, every NPF1–14 display, all unnumbered claims, role/source scope and finite-to-critical passage. This is a direct-corollary/application candidate, not a claim of original-goal closure. Do not infer PASS from existing ancestor reviews.
+
+1. Recover exactly SP's original single-pair-plus-vacuum law, ordinary two-color stop, physical repeated marks and exposed-edge incidence. Check E includes isolated vertices and zeros, rather than silently using SP's active pool.
+2. Verify the exact conditional padding probability NPF2–3. Count distinct actual double-even queried edges, prove all possible exterior meetings arise this way, and check multiple contacts, empty query and repeated source cases. No current-support stochastic domination is permitted.
+3. Rebuild NPF5 from SP9, then every inequality and constant in NPF6, retaining the loss ell rather than dropping it. Distinguish equality for the padded port from an inequality for the full possible pool.
+4. Verify complete nonlinear prediction NPF7–9 via HP with target/observer overlap, isolated spins, nonnegative envelope, and the actual boundary marginal. The proof is not a generally asserted nonlinear Bernoulli-thinning contraction.
+5. Rebuild the original pi target cancellation NPF10–12, including r=0, x=y, zero source weights, all physical coincidences and the exact original V. Check the cemetery convention creates no infeasible conditional current and no new prior.
+6. Verify completed-density application NPF13 for target- and future-dependent completed restrictions, its exact domain, and conditional independence/order of the newly sampled terminal spin/current. Do not use a proper-Q formula beyond T or replace decrements by compensators.
+7. Check LH minimum-lift projected density domination in the bounded initial sector without dropping any original s2/source/score term. Verify NPF14 and the binary-only total-variation conclusion, and ensure it is not stated as a counterexample to original physical-spin approximation.
+8. Audit scale quantifiers: fixed J/p, finite source then free volume then full Gaussian fixed R then scales, inherited localization, original H/SQ and selected-sector intersection. No independent scale selection or uniformly growing-current assertion is intended.
+9. Check historical attribution and all source versions, including SNC's stopped-index v2, LH reviewer v2, CD canonical/raw mapping, peer SP versus similarly named own manuscripts, and HP's separate full-review scope not newly claimed.
+10. Check the unresolved boundary literally: NPF's actual-H free prediction is not selected physical-spin conditional law; positive late hit has not become a legal positive native probe; terminal literal resampling failure is not a general physical impossibility. Require any needed mathematical, scope or display correction in a separate version, preserving original frozen objects.

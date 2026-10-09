@@ -1,0 +1,36 @@
+{
+  "type": "review-only typography correction after v1 freeze/readback, before handoff",
+  "verdict": "PASS",
+  "mandatory_author_corrections": 0,
+  "old_packet": "/workspace/scratch/028fc82c1e64/late-source-hit-frontier-continuation-review",
+  "old_packet_freeze": {
+    "bytes": 12382,
+    "LF": 377,
+    "CR": 0,
+    "sha256": "7bfb4860f010ed9b4dd3adee1be986763120d3d513ec29e084c6922e9a737845",
+    "git_blob": "2cf5c6d4dc54d2e7b938bad9d20fa15837475f1e"
+  },
+  "old_review": {
+    "bytes": 13132,
+    "LF": 83,
+    "CR": 0,
+    "sha256": "74823b7073dabf15802b5418922641ac05a0d4cf117e93666debb678e4fa5eeb",
+    "git_blob": "19a877736827e967b02b44be216ec0c9a042ee73"
+  },
+  "new_review": {
+    "bytes": 13131,
+    "LF": 83,
+    "CR": 0,
+    "sha256": "223bef74362fefc7bc02c81c5b911936c15eaf7d3ad009018fddff90da1434d7",
+    "git_blob": "268a4775f35d1b76b5d43fd26186b14bd72ecd79"
+  },
+  "mapping": {
+    "old_hex": "5c7a6574615f7b462b657d5e7b2c327d",
+    "new_hex": "5c7a6574615f7b462b657d5e7b327d",
+    "occurrences": 1,
+    "byte_delta": -1
+  },
+  "explanation": "Review writer JS string escape dropped a spacing backslash, leaving a stray comma in exponent. Corrected zeta square only. No author file, mathematical assertion, or old review byte changed.",
+  "execution": "One additional self-written uv metadata/byte-mapping success; first review freeze one, total two. Zero mathematical programs/helpers.",
+  "archive_rule": "Preserve full v1 packet and this separate v2 packet; v1 execution count describes its original freeze stage."
+}

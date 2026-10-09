@@ -2,6 +2,16 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
+## LN 接续：可见双自旋重采样与原完成终端预测
+
+[L完整似然checkpoint](../work/likelihood-resampling-and-unpaid-small-probability-tail.md)/[transport完整独审](../work/review-likelihood-resampling-and-unpaid-small-probability-tail.md)保留正输入h_Aη/h_Cη及whole proper-T目标，给精确双边误差、B_coin≤CR^(−2/3)和仍未付的小r_C尾。M_RZ_R≥c只限制两条自动majorant共同趋零，不证明实际或最优physical-spin误差有正下界。[NPF](../work/terminal-full-pool-contact-and-prediction.md)/[foundation完整独审](../work/review-terminal-full-pool-contact-and-prediction.md)将真实padding全池覆盖代入旧SP/HP，在原ordinary完成下支付fresh终端预测和原target测试的min(m,Bδ/p)预算；LH字面终端重采样的binary flag界不识别selected physical spin。
+
+[后到NWA131接入](../input/physical-spin-resampling-and-terminal-prediction/own131-intake/intake.md)固定c1ecca5b/true2724b9a9、7GET和488distinct来源全文LF；root完整读102LF intake，不继承其源读数。该全colored-FK统计核在原SUI同一E_(1/2)取p=7/6，付原actual completed loss的质量R^(−2/21)、一阶clock R^(−1/21)误差；全FK trigger不可当L可见spin信息，模拟后原目标Ĩ→0尚未付。后到改善不回写L/NPF冻结前提。
+
+L与NPF作者均NI，分别由transport和foundation先冻独立旧prep后全文审查，13式/14式及各十请求全部覆盖，0必改、各一票；root采用新增证明/票0。217冻结原生件、4逐字canonical与上一SR真实回执先于导航归档；root主审/intake完整接收520LF，另完整编辑122LF及13LF执行账。preparation15:45:52 UTC为1fb99908/true3f27cfa4、14757叶，SR后1其他unit变化/0本unit变化；完整旧后台停机状态UNKNOWN，按fresh实际父树保护所有未声明叶。
+
+见[报告](continuation-physical-spin-resampling-and-terminal-prediction-2026-10-09.md)、[审计](../input/physical-spin-resampling-and-terminal-prediction-source-audit.md)、[清单](../input/physical-spin-resampling-and-terminal-prediction-source-manifest.json)、[原件目录](../input/physical-spin-resampling-and-terminal-prediction/README.md)。原固定纯幂、全实唯一非Gaussian共形目标OPEN。
+
 ## SR 接续：原选尺度的 retained 前缀与 proper-Q 全固定阶根矩
 
 [SRP-v2](../work/selected-scale-high-correlation-and-retained-prefixes.md)/[root完整同票独审](../work/review-selected-scale-high-correlation-and-retained-prefixes.md)在原SD E_(1/2)上把HC mark边缘与SUI5/2 envelope结合，支付high-G mark fee Cδ^((1−ζ)/5)；SIE原bounded sector在小δ下精确避开bad mark。旧FD源平方费用保留，故SNC/LH正late response和minimal source-hit可留在同一原retained test上，含原ordinary completion/overshoot与LC14全实clock尾及空间出口限制。原P终端仍有min(m,Kδ)预算；这不是native正下界，P46附加target-ball mask/逆源/选后spin仍未付。
