@@ -1,6 +1,8 @@
 # 当前状态
 
-日期：2026-10-09 UTC。当前第二十五自然研究批次：[完整报告](batch-25.md)、[只读接续](../input/remote-main-intake-batch25.md)。GS解除局部实际源基数限制，RB把source/vacuum枝路由差由ordinary loss支付，仍缺实际核心时间平均upper。SN、CT、SQ三个有限图定理均有完整独审，原critical cubic联合目标未解。新增§114—120。
+日期：2026-10-09 UTC。当前第二十六自然研究批次：[完整报告](batch-26.md)、[只读接续](../input/remote-main-intake-batch26.md)。AF/RA确定原same-H保留查询的必要正占用；EA支付匹配与端点互补并集；UC排除任意有限图上的仅依赖固定t、小δ的完整占用趋零界。原critical cubic余区上界与原联合极限命题仍开放。新增§121—126。
+
+第二十五批历史入口（2026-10-09 UTC）：[完整报告](batch-25.md)、[只读接续](../input/remote-main-intake-batch25.md)。GS解除局部实际源基数限制，RB把source/vacuum枝路由差由ordinary loss支付，仍缺实际核心时间平均upper。SN、CT、SQ三个有限图定理均有完整独审，原critical cubic联合目标未解。新增§114—120。
 
 第二十四批历史入口（2026-10-09 UTC）：[完整报告](batch-24.md)、[只读接续](../input/remote-main-intake-batch24.md)。原NS所需横向响应已定位到同H上的四标记分离、前答案似然有界、prospective clock有界的实际区间；该区间的累计upper仍未付。两源条件协方差与有限森林独立推导分别按原模型范围采用。新增§108—113保存结果和来源边界。
 
@@ -2152,3 +2154,42 @@ Root完整读五组主审；报告仅三处量词显式化：原τ与T区别、�
 原same-H正核心occupation尚无vanishing upper，原critical cubic非负linear预算与非消失信号也未证。统一耦合occupation候选及第一/第二颜色affinity和flags后继稿另按自然批次完整审查，本批不采用。
 
 原固定纯幂、all-real mesh唯一温和分布及全部Schwartz混合矩、同最终非Gaussian场的OS/聚类、光滑非对角kernels和全部Möbius/SCT仍须联合完成。有限图和局部空间估计不证明也不否定原固定临界命题。
+
+
+## 121. 第26批：真实第一色亲和链
+
+[AF](../work/unmatched-source-affinity-batch26.md)及[root完整独审](../work/review-unmatched-source-affinity-batch26.md)分别保留P、χ₄/c倾斜的Q₁、初始π⊗π的P₂以及原nominal查询策略。终端密度为a_T/c、L₂,T；平方根UI给H₁=2(E√a₀−E√a_T)<∞，不需要期望寿命有限。A=E√a₀−1≥B/(√c+1)，同一H上A≥αH。
+
+终端正常和分离质量给H₁≥2[A+d−√(dm)]。HG真实query component或正确一顶点侧源匹配的完整预算至多2l，故未匹配affinity≥2[A−√(2δ)−δ]。原μ表达保留sqrt(G₀r₁)权重；不能把affinity上界当成无截止线性U上界。
+
+## 122. 真实先退出保留区中的正原占用
+
+[RA](../work/retained-unmatched-affinity-batch26.md)及[scale完整独审](../work/review-retained-unmatched-affinity-batch26.md)按坏标记、上似然、下似然、retention、prospective clock、原终端顺序退出；所有收费前缀满足Ω、η<Z<M、κ≥ρ、C_next≤sλ。最后overshoot答案仍计，上flag优先。
+
+响应坏标记费用eΩ是分离响应质量，clock只对最终分离事件使用l+h(s)。上flag质量推出H₁σ≥2A−2√(c/M)−ε*，ε*=cMd+cη+eΩ+h+cMl/(1−ρ)。由下似然带和J⁰≤t⁻²Δ，才将affinity下界转为原μ、原目标权重的[J−J⁰]₊累计下界。完整τ、共同T和新σ各自保留。
+
+## 123. 查询端点互补的额外支付
+
+[EA](../work/endpoint-complementary-affinity-batch26.md)及[response完整独审](../work/review-endpoint-complementary-affinity-batch26.md)允许实际query component或含query与两目标的一顶点侧满足S₂=S₁△{u,v}。四个非桥源相关严格正；两色源比满足t²≤r₁/r₂≤t⁻²，平方根Bernoulli核满足h₁²≤4t⁻²h₂²。
+
+因此完整带权费用有sqrt(r₁/b₀)h₁²≤Kt sqrt(r₂/b₀)h₂²，Kt=4t⁻³。HG匹配与EA互补的一个并集只耗2Kt l，不重复第二色预算。全历史常数要求统一固定t。有限plaquette只证明相对HG匹配的真实局部扩张，不证明宏观retained质量或横向excess。
+
+## 124. 进一步缩小的原保留余区
+
+同一RA停时上，扩大并集的补集满足U_restσ≥sqrt(cη)/2[2A−2√(c/M)−ε*−2Kt l]₊−t⁻²l。在原同H、ρ=1/2、M=48/α²、η=α/12、s≥√(4608/α)、eΩ≤α/8上，得到U_restσ≥sqrt(2η)/2[α−(9M+2Kt)δ]₊−t⁻²δ；明确小δ阈值内至少αsqrt(2η)/8。
+
+这一结论保持原完整Gaussian源、标记、law和真正历史；不证明任何无权事件发生频率。实际源差按两色回答异或更新，common-charge origin可以不在源差中，当前端点互补也不对后续query保持不变。其实际时间累计上界仍缺。
+
+## 125. 固定微观耦合仍不足的有限图障碍
+
+[UC](../work/uniform-coupling-occupation-obstruction-batch26.md)及[scale完整独审](../work/review-uniform-coupling-occupation-obstruction-batch26.md)在实际有限NS上证明W≥U≥B−(t⁻²+2)δ。取κL=atanh(tᴸ)、NL=floor(β/κL)，每条完全图核心边换为L长私人路径，所有真实边保持同一t，核心单位源、内部零源。精确核心law是βL/NL的CW模型，但NS仍在完整细分图运行。
+
+紧亚临界区Hubbard统一误差给V=N/(1−βL)+O(1)、0<δ=O(N⁻¹)。四异点π⊗π质量→β²且a₀→3；内部重复对a₀=1、其余共享点质量O(N⁻¹)，故B→2β²、liminf U≥2β²。对每个预先固定合法顺序均成立。度数增长和零内部源均不可删，原固定三维临界命题没有被反驳。
+
+## 126. 审查、来源与原题未付义务
+
+四主稿与四完整非作者审稿全部读完，四作者ledger连同AF v1和唯一格式记录共14原件217214字节精确保留。AF由root独审，RA/UC由scale、EA由response独审；UC有root形成贡献。新报告核对只验证转述与来源，不加数学票。报告送审前唯一CR以字面TeX反斜线+r恢复，原draft及差异身份保存；原证明不改。
+
+32项来源分别标明全文、选段、报告和继承。七份新peer报告不冒充新底稿采用；更后relative two-port、target-complement clock与SFN完整接入另批审核。全部unit平等只读，发表采用最新完整tree并保留所有未选择叶。数学程序/旧checker为零，字节和tree核验是材料完整性工作。
+
+即便将来排除同H的δ→0，H覆盖全部坏尺度仍须证明。原固定纯幂幅度与指数、全实mesh唯一S′ law和全部固定Schwartz混合矩、同最终场非Gaussian及完整OS/聚类、光滑规范相关层级与Möbius/SCT仍须联合完成。

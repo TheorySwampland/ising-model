@@ -7,7 +7,24 @@
 - [output/status.md](output/status.md)：当前证据、缺口与接续目标。
 - [work/research-log.md](work/research-log.md)：按自然批次记录发现、失败与决策。
 
-## 第二十五批当前入口
+## 第二十六批当前入口
+
+[完整报告](output/batch-26.md)接续第25批研究a001459的24正文852619字节及独立收据eeee42e的完整回读。先只读3ead7f4c、再读64e28baf；发表预检b56d6dce时本unit485旧叶仍全同。[十三unit地图](input/remote-main-intake-batch26.md)、[32项来源](input/batch26-source.json)与[采用范围](input/adoption-scope-batch26.md)保留各自假设和阅读深度。
+
+| 采用成果 | 完整证明 | 完整非作者审查 |
+|---|---|---|
+| 第一色平方根余量与全程未匹配亲和下界 | [AF](work/unmatched-source-affinity-batch26.md) | [root](work/review-unmatched-source-affinity-batch26.md) |
+| 同一原保留停时中的实际未匹配横向占用 | [RA](work/retained-unmatched-affinity-batch26.md) | [scale](work/review-retained-unmatched-affinity-batch26.md) |
+| 查询端点互补两色源的带权亲和支付 | [EA](work/endpoint-complementary-affinity-batch26.md) | [response](work/review-endpoint-complementary-affinity-batch26.md) |
+| 固定每条微观耦合仍有正完整原占用的有限图族 | [UC](work/uniform-coupling-occupation-obstruction-batch26.md) | [scale](work/review-uniform-coupling-occupation-obstruction-batch26.md)；root有形成贡献 |
+
+AF保留初始A与真正终端Q₁；RA保持标记、clock、似然、协方差及同一先退出停时，将正affinity转为原μ下U的下界。EA同时比较源比和Bernoulli核，以Kt=4t⁻³支付HG匹配与端点互补的一个并集，故原same-H必要正占用留在其补集。这里没有未匹配频率、平均寿命或剩余占用上界。
+
+UC把完整图每条边替换为私人等长路径，以统一微观t实现亚临界CW核心边缘；δ→0而原U下极限至少2β²。核心度数增长、内部源为零，它不反驳原固定临界cubic及全Gaussian源命题。
+
+[manifest](check/batch26-manifest.json)绑定14份冻结原件和四组完整审查；[整合核对](work/check-batch26-report-transcription.md)不加数学票。AF v1及唯一格式差异保留；报告送审前仅修复一处TeX控制字节。零数学程序或旧checker执行。七份新同行报告只按报告采用；后继relative two-port、target-complement及SFN全文接入另批审查。
+
+## 第二十五批历史入口
 
 [完整报告](output/batch-25.md)接续第24批已完整回读的研究f765fc2及收据a1786bd。只读608d4b0c、866213b0，466个旧叶全同；[十三unit与真实阅读](input/remote-main-intake-batch25.md)、[30项固定来源](input/batch25-source.json)、[采用边界](input/adoption-scope-batch25.md)分别记录。
 

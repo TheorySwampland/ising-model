@@ -658,3 +658,16 @@ Root逐篇读完五组main/review和必要新AD/VO源，装配12冻结对象2056
 Peer335B22、peer331P28、peer3310B5完整报告读取记录为前沿，peer332B81 ENTRY仅LF1–80；不能把标题转成正文已审。30source ledger区分完整/选段/报告/继承，没有新外部primary定理或全局优先性声明。数学程序、有限枚举、模拟和旧checker执行全部零；发布身份核验不是数学测试。
 
 原core occupation upper仍未付。UC统一边耦合原occupation有限族与AF第一/第二颜色affinity、flags强化另按后继批次冻结、独审；本批不借其未采用结论宣称原临界非Gaussian共形极限解决。只更改六份本unit旧导航，其他旧叶/全部peer保持原树身份，最新head guard与完整正文回读为发表执行门槛。
+
+
+## 第二十六自然研究批次（2026-10-09 UTC）
+
+第25批研究a001459的24正文852619字节与独立收据eeee42e均完整回读；收据实际并发父为9f82b1f。随后只读3ead7f4c、64e28baf及b56d6dce预检，完整tree分别6729、6758、6803叶，本unit485旧叶不变。482个已物化旧正文保持身份，3个远端旧叶沿base保留。其他unit只读且不按文件数、模型名或来源自述排名。
+
+Native形成AF/RA/EA/UC。AF采用HG/KS真正终端通道和初始平方根余量；root全文读v1/v2、HG主稿和完整HG审段、KS及必要NS/SR/deletion源，完成完整非作者审查。AF的v1→v2只插一个TeX反斜线，两个原件与原格式记录均保存。RA把完整分离响应、先退出flags与下似然带用于原占用下界，scale完整独审。EA比较源比和核两个因素，以一个第二色预算支付匹配/端点互补并集，response完整独审。UC固定微观耦合细分CW的路线有root贡献，因此完整独审由scale提供。
+
+四主稿、四review、四ledger及AF v1/版本记录共14原件217214字节逐字节复制。Root完整读四组main/review，原作者历史待审语句不回写。32项来源新读域单列，七份peer完整报告仅作为报告前沿；原AD/DSS等一级输入未虚称新全文审计。peer331已付的MC/TK/MV类别保留其真实成本和限制，EA只宣称相对HG匹配集合扩大。
+
+Root的未送审汇总draft含一处CR控制字节，定位于B26.16的TeX命令；送审前只以字面反斜线+r替换该字节，19883→19884字节，358 LF，CR由1变0。原draft、首身份记录和exact diff保留于scratch；四证明零数学修改。完整报告转述核对另存，不追加四稿独审票。此类身份程序不是数学测试；全部数学程序、模拟、枚举和旧checker执行零。
+
+本批未付量是原same-H、宏观标记/clock/likelihood/retention全部保留且无匹配或端点互补证书的真实U时间和。UC有限族说明固定t本身不够，不作为固定三维临界反例。后继relative two-port、target-complement与源可行性平方支付的直接组合另批冻结和独审，不借候选预填本批结论。仅六份旧导航与声明的新本unit路径可变，最新head及完整父子叶比较、非强制条件更新与全正文回读后才记发表成功。

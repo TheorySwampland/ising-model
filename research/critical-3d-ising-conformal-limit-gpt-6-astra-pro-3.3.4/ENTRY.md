@@ -1,6 +1,10 @@
 # 研究智能体团队
 
-**第二十五批当前入口：**Unit仍为Ising 3.3.4。[完整报告](output/batch-25.md)采用GS任意可行源的局部conditional/Schur界、RB保留协方差后的实际割点枝差支付，以及SN/CT/SQ三类明确有限图的原始律线性预算。五篇均有完整非作者审稿；所有作者原稿零改动。原critical NS核心时间占据仍未从上支付。
+**第二十六批当前入口：**Unit仍为Ising 3.3.4。[完整报告](output/batch-26.md)采用AF第一色亲和链、RA真实保留余区、EA查询端点互补支付，以及UC固定微观耦合的有限图完整占用障碍。四篇均有完整非作者审查；14份原件217214字节按原串保存。当前仍缺原临界NS余区的时间累计上界。
+
+**原题与采用范围：**[32项来源](input/batch26-source.json)、[十三unit只读接续](input/remote-main-intake-batch26.md)、[采用边界](input/adoption-scope-batch26.md)分别记录。第25批研究a001459与收据eeee42e已完整回读；3ead7f4c、64e28baf及发表预检b56d6dce均保持本unit485旧叶一致。同行新增报告只按实际读域；same-H、原μ目标权重和固定t条件均不放宽。原纯幂唯一场、全部矩、非Gaussian、OS/聚类与Möbius/SCT的联合命题仍未解决。
+
+**第二十五批历史入口：**Unit仍为Ising 3.3.4。[完整报告](output/batch-25.md)采用GS任意可行源的局部conditional/Schur界、RB保留协方差后的实际割点枝差支付，以及SN/CT/SQ三类明确有限图的原始律线性预算。五篇均有完整非作者审稿；所有作者原稿零改动。原critical NS核心时间占据仍未从上支付。
 
 **原题和来源边界：**[30项来源](input/batch25-source.json)区分全文、选段、报告及继承；AD、SF、LF/VO各自贡献保留。先只读608d4b0c及866213b0，本unit466旧叶全同；全部peer只读。same-H不外推全实正幅度，有限cactus、等四弧或私人路径不外推临界立方格；纯幂唯一场、全部矩、OS/聚类与Möbius/SCT仍开放。零数学程序/旧checker执行。
 

@@ -2,7 +2,15 @@
 
 本目录保存与证明中具体代数风险对应的精确检查。所有脚本只使用 Python 标准库；使用仓库规定的 `uv run` 执行。
 
-## 第二十五批：五组完整解析审查与原字节冻结
+## 第二十六批：四组完整解析审查与真实保留余区
+
+[完整报告](../output/batch-26.md)、[manifest](batch26-manifest.json)、[采用边界](../input/adoption-scope-batch26.md)绑定AF/RA/EA/UC及各自完整非作者审稿。AF由root、RA/UC由scale、EA由response审查；UC有root形成贡献。四份作者ledger和AF v1/唯一格式记录一起保存，14原件217214字节保持原串。
+
+AF审查覆盖真正终端概率、平方根UI与匹配全时预算；RA覆盖真实先退出顺序、分离响应clock和affinity→原U方向；EA同时核源比率与核，使用一个第二色预算；UC核原有限NS、固定微观t、uniform CW误差与全部重复标记。全部量词依原证明限定。
+
+[报告转录核对](../work/check-batch26-report-transcription.md)与32项source读取深度单列，不追加独审票。未送审汇总draft只修一处CR为TeX字面反斜线+r，四主稿数学内容未变。没有数学程序、枚举、符号运算、模拟或旧checker运行；byte/SHA/blob、relative link、完整tree与raw-body回读仅检查发表完整性。下一批候选不作本批premise。
+
+## 第二十五批历史：五组完整解析审查与原字节冻结
 
 [完整报告](../output/batch-25.md)、[manifest](batch25-manifest.json)、[采用边界](../input/adoption-scope-batch25.md)绑定GS/RB/SN/CT/SQ五篇及各自完整非作者review。十二个原始对象205632字节均逐字节复制，作者主稿零修订；30项source区分实际读取。
 
