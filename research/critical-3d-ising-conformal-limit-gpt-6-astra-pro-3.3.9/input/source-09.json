@@ -1,0 +1,421 @@
+{
+  "unit": "Ising 3.3.9",
+  "repository": "https://github.com/ACACIA0047/ising-model",
+  "branch": "main",
+  "unit_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9",
+  "batch": 9,
+  "research_date_utc": "2026-10-09",
+  "previous_own_publication": "f9c68afedf7071bc7c718cbdfdea2b9ce52cad5d",
+  "initial_readonly_head": "96ba7624f113684ccb593facf70e3261f019304d",
+  "preassembly_readonly_head": "53e6c9c0f508a950734a632bd6281966179340a0",
+  "preassembly_commit_tree": "2889a71b064fad871d8614d4ee8e162d65281a9d",
+  "original_inputs": [
+    {
+      "path": "ENTRY.md",
+      "bytes": 5905,
+      "lines": 67,
+      "sha256": "3aa0e08aa216d7a380e05b1222dd7e20c742b3cf318e83fcb1edb48d8e5f8ab5",
+      "blob_sha": "8f3e0c438be4ef4963542abbe0f5c38c6df8a8f9",
+      "read_scope": "Root and all research authors completely reread; original target unchanged."
+    },
+    {
+      "path": "input/problem.md",
+      "bytes": 2354,
+      "lines": 18,
+      "sha256": "331b5e45222299eabc7162dc4603c882bae5ebcbda9097b5e1d1ba71caa91634",
+      "blob_sha": "30a1064c0386821a8a3653fa52eb0e8791b92a76",
+      "read_scope": "Root and all research authors completely reread; original target unchanged."
+    },
+    {
+      "path": "input/README.md",
+      "bytes": 2496,
+      "lines": 23,
+      "sha256": "f894a8ef63fc2cf26f1d469f4daa3a2276bfa63571f2b41d31eb212a75e6db71",
+      "blob_sha": "69e53a77f359b2027ca5153d3973fc1c6820a008",
+      "read_scope": "Root and all research authors completely reread; original target unchanged."
+    }
+  ],
+  "repository_instruction": {
+    "path": "AGENTS.md",
+    "blob_sha": "a25aef365903faa0f4faed1f8b6255385620b25d",
+    "read_scope": "Completely read; exploration does not read AGENTS2; uv run used for Python."
+  },
+  "baseline": {
+    "own_subtree": "004547858ef3c100f8d683ab682109c61c8cefc6",
+    "file_count": 151,
+    "initial_local_matches": {
+      "expected": 151,
+      "actual": 151,
+      "missing": 0,
+      "extra": 0,
+      "changed": 0
+    },
+    "preserve_old_nonreadme_files": 150
+  },
+  "remote_comparison": {
+    "initial": {
+      "head": "96ba7624f113684ccb593facf70e3261f019304d",
+      "entries": 9722,
+      "truncated": false,
+      "changed_blobs_from_previous_publication": 462,
+      "removed": 0,
+      "own_changed": 0
+    },
+    "preassembly": {
+      "head": "53e6c9c0f508a950734a632bd6281966179340a0",
+      "entries": 10001,
+      "truncated": false,
+      "changed_blobs_from_initial": 248,
+      "removed": 0,
+      "own_changed": 0
+    },
+    "scope": "Complete metadata inventories; only individually listed manuscripts were read. Later publication parent is recorded in the actual receipt, not inferred from these reading checkpoints."
+  },
+  "inherited_inputs": [
+    {
+      "path": "work/fourth-order-transfer.md",
+      "blob_sha": "5e5d14ee6522234b961963cb57208abb2dd8a45a",
+      "status": "Previously published and reviewed in its stated finite/original-source scope; no blanket fresh ancestry claim."
+    },
+    {
+      "path": "work/cycle-scale.md",
+      "blob_sha": "c2b96eafc86eca0f32854a6834abc84174f35ee7",
+      "status": "Previously published and reviewed in its stated finite/original-source scope; no blanket fresh ancestry claim."
+    },
+    {
+      "path": "work/multi-terminal.md",
+      "blob_sha": "67c33dbc74fcf4fdf59bf28889da452f4acd08ba",
+      "status": "Previously published and reviewed in its stated finite/original-source scope; no blanket fresh ancestry claim."
+    },
+    {
+      "path": "work/deletion-geometry.md",
+      "blob_sha": "6588e76bc55a0061e3d1ac96c1085ee57b11a698",
+      "status": "Previously published and reviewed in its stated finite/original-source scope; no blanket fresh ancestry claim."
+    },
+    {
+      "path": "work/edge-field.md",
+      "blob_sha": "b4b1e0956b60646aed0f47db55acbccfb04afa96",
+      "status": "Previously published and reviewed in its stated finite/original-source scope; no blanket fresh ancestry claim."
+    },
+    {
+      "path": "work/six-source-coefficient.md",
+      "blob_sha": "a6a3432cdfa4c7575e2caf4947d56b6048ac1eef",
+      "status": "Previously published and reviewed in its stated finite/original-source scope; no blanket fresh ancestry claim."
+    },
+    {
+      "path": "work/boundary-scale.md",
+      "blob_sha": "8b43886278ba9d2129945e87e7a6e660b38796e9",
+      "status": "Previously published and reviewed in its stated finite/original-source scope; no blanket fresh ancestry claim."
+    },
+    {
+      "path": "work/patch-response.md",
+      "blob_sha": "77f182683e43546178187daae5b21caaa465d9c6",
+      "status": "Previously published and reviewed in its stated finite/original-source scope; no blanket fresh ancestry claim."
+    }
+  ],
+  "peer_sources": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/radial-matching.md",
+      "ref": "96ba7624f113684ccb593facf70e3261f019304d",
+      "blob_sha": "5ae5a64cfe2becb8ac182b0165c91289592431b2",
+      "bytes": 23986,
+      "reader": "root complete; patch_response RM1–16 proof",
+      "adoption": "Only optional finite positive-source, even-pinning M-matrix matching factorization RM13–RM16; no whole critical path or amplitude."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/radial-zero-class.md",
+      "ref": "96ba7624f113684ccb593facf70e3261f019304d",
+      "blob_sha": "3bfdd324d9c388ce6ab5cbea14c3f0cc230e78ed",
+      "bytes": 24684,
+      "reader": "root complete; patch_response RZ1–10 proof",
+      "adoption": "Scalar Lee–Yang restriction checked; no all-real-T matching/zero assertion."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/radial-endpoint.md",
+      "ref": "96ba7624f113684ccb593facf70e3261f019304d",
+      "blob_sha": "727d7cbc22b3635d3433705f96e640991fea43c5",
+      "bytes": 28091,
+      "reader": "root complete",
+      "adoption": "Finite model and actual sign law motivate RS; higher-order expansion and critical endpoint ancestry not premises of the independent RS proof."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/radial-curvature.md",
+      "ref": "96ba7624f113684ccb593facf70e3261f019304d",
+      "blob_sha": "37ff7629ee6bbc59519d5ad415e3f85471929c98",
+      "bytes": 31664,
+      "reader": "root complete",
+      "adoption": "Gaussian-start curvature and its infrared obstruction read; no positive-T critical interchange adopted."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/cactus-source-reduction.md",
+      "ref": "96ba7624f113684ccb593facf70e3261f019304d",
+      "blob_sha": "5fc30b31bf8891e5d46d31cc6d03dfef65c094da",
+      "bytes": 25641,
+      "reader": "root complete",
+      "adoption": "Finite observation-subtree budget differs from original cubic source scale; no unseen TP/UR ancestry adopted."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch14-cycle-source-compensation.md",
+      "ref": "96ba7624f113684ccb593facf70e3261f019304d",
+      "blob_sha": "95f140c4d91008e335dafa7ab60396e7eef1ce1f",
+      "bytes": 26026,
+      "reader": "multi_terminal complete",
+      "adoption": "Motivation only; unproved cycle energy inequality, numerical scans and unseen ancestry not adopted."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/completed-geometry-and-pinned-response-interface.md",
+      "ref": "53e6c9c0f508a950734a632bd6281966179340a0",
+      "blob_sha": "a5116d8553b2e352dd39ca33c15f71061facf322",
+      "bytes": 18750,
+      "reader": "root complete",
+      "adoption": "Finite physical plus-pin mixture checked; no original NS theorem or CT/OC/PCC ancestry adopted."
+    }
+  ],
+  "new_primary_reading": [
+    {
+      "authors": "Carlen, Cordero-Erausquin, Lieb",
+      "title": "Asymmetric Covariance Estimates of Brascamp–Lieb Type and Related Inequalities for Log-concave Measures",
+      "url": "https://arxiv.org/pdf/1106.0709",
+      "version": "arXiv:1106.0709v2",
+      "reader": "root and patch_response independently",
+      "scope": "Assumptions, (1.3)–(1.7), complete Section 2 proof.",
+      "adoption": "Full-space BL variance only. RS explicitly proves the orthant extension and tilted application."
+    },
+    {
+      "authors": "Charles M. Newman",
+      "title": "Gaussian correlation inequalities for ferromagnets",
+      "year": 1975,
+      "doi": "10.1007/BF00538350",
+      "url": "https://link.springer.com/content/pdf/10.1007/BF00538350.pdf",
+      "reader": "patch_response; root independently Section 3",
+      "scope": "Public original 19-page PDF. Author read Sections 1–3 and 5, Section 4 definitions/Theorems 6–8 and relevant proof/scope. Root completely read Section 3. Original formula images checked by author.",
+      "adoption": "Strong unnormalized bipartition/Gaussian inequalities qualified; no normalized EF13 or connected-factor upgrade. Prior batch metadata lead now resolved."
+    },
+    {
+      "authors": "Joel L. Lebowitz",
+      "title": "GHS and other inequalities",
+      "year": 1974,
+      "doi": "10.1007/BF01646608",
+      "url": "https://cmsr.rutgers.edu/images/people/lebowitz_joel/publications-archived/jll.pub_101.pdf",
+      "reader": "patch_response",
+      "scope": "Entire original six-page article and selected original formula images.",
+      "adoption": "Finite pair-Ising GHS, nonnegative fields; repeated indices separately checked."
+    },
+    {
+      "authors": "G. S. Sylvester",
+      "title": "Representations and inequalities for Ising model Ursell functions",
+      "year": 1975,
+      "doi": "10.1007/BF01608973",
+      "url": "https://www.researchgate.net/publication/38328356_Representations_and_inequalities_for_Ising_model_Ursell_functions",
+      "reader": "patch_response",
+      "scope": "Author-uploaded article body; introduction/model and complete Appendix pp.219–220. PDF download unavailable; one extracted formula degraded and checked against Newman.",
+      "adoption": "Same unnormalized bipartition scope only. No full reading of Sections 2–4 or PDF visual audit claimed."
+    },
+    {
+      "authors": "Brydges, Frohlich, Spencer",
+      "title": "The Random Walk Representation of Classical Spin Systems and Correlation Inequalities",
+      "version": "IHES/P/81/44",
+      "url": "https://repo-archives.ihes.fr/FONDS_IHES/I_Prepublications/FROHLICH/1981-2002/P_81_44/P_81_44_web.pdf",
+      "reader": "patch_response",
+      "scope": "Original 59-page preprint; introduction/model, Theorem 2.2 scope, complete Section 5 pp.45–48 and their images.",
+      "adoption": "Raw Gaussian polynomial domination checked, not a normalized energy derivative. No new EF13 premise."
+    }
+  ],
+  "manuscripts": [
+    {
+      "path": "work/six-source-response.md",
+      "bytes": 26023,
+      "lines": 416,
+      "sha256": "6b0882b188b04de8363a0551e0a1031d29a34d1606cc251a3e367caaee0ffdf8",
+      "blob_sha": "21eef4243721a455933591a0d37cbc00df896a25",
+      "author": "cycle_scale; common removal factor communicated by patch_response",
+      "reviewer": "multi_terminal",
+      "verdict": "PASS",
+      "scope": "SR-A/B/C; all-even unique-cycle coefficient and actual full-field consequence. The reviewer's own CCR scale result is separately reviewed by root.",
+      "handoff": {
+        "path": "msg/six-source-response.md",
+        "bytes": 6119,
+        "lines": 83,
+        "sha256": "723d8a832d3af8741f2ded56dba1ee7f9cdf71a0b1e6a2562fd3ff15a62585ae",
+        "blob_sha": "38dd4eb309c5bc3db5ae56714a5bc80ff62ff119"
+      },
+      "review": {
+        "path": "msg/review-six-source-response.md",
+        "bytes": 17890,
+        "lines": 194,
+        "sha256": "28ca4d1ae6299f49e4e61f610da66d2d6791c9787abd733dd8ef78464770d616",
+        "blob_sha": "53e7d130799d8bda7d593d0d7b70a1b9d66cbedb"
+      }
+    },
+    {
+      "path": "work/two-port-response.md",
+      "bytes": 15813,
+      "lines": 307,
+      "sha256": "cd96cd6e4b370708db39a1d43361e95d64f9c73a846732b65efe2f1af71ae876",
+      "blob_sha": "cdb5baf7bffe6382aed0c4166f8259bc7fb649fc",
+      "author": "cycle_scale",
+      "reviewer": "patch_response",
+      "verdict": "PASS",
+      "scope": "TP1–18: full EF13 across two specified parallel channels; does not prove combined endpoint-star closure or unrestricted iteration.",
+      "handoff": {
+        "path": "msg/two-port-continuation.md",
+        "bytes": 5579,
+        "lines": 107,
+        "sha256": "07ac361f67a289e4bb4acf99467dec39ce66651d1231cf2a471c25e96e2b4d42",
+        "blob_sha": "cc814f64ab21dc973bad7b4085f87dc6672ea6bd"
+      },
+      "review": {
+        "path": "msg/review-two-port-response.md",
+        "bytes": 14992,
+        "lines": 120,
+        "sha256": "7e0014e04d7867e34f2410299d58d4e42f83a5d1faa30dc00f32404e4116c9b7",
+        "blob_sha": "a1664ca5d27f57e7b698d739bd3add26546bd093"
+      }
+    },
+    {
+      "path": "work/collective-clock-response.md",
+      "bytes": 27782,
+      "lines": 369,
+      "sha256": "b2b222a36d7e61dab2ed87d708f95ca14ba74153f1b0eedb69e2818f31ec0132",
+      "blob_sha": "5eedf3a01c38ba8874eb444f7c01d0ac08c59212",
+      "author": "multi_terminal",
+      "reviewer": "root",
+      "verdict": "PASS",
+      "scope": "CCR1–15: exact articulation derivative, paid cubic certificate ceiling, pinned-curvature target, cactus and bounded-block-rank scale obstruction.",
+      "handoff": {
+        "path": "msg/collective-clock-response.md",
+        "bytes": 9150,
+        "lines": 142,
+        "sha256": "6a9383bf33d06badaba2d38bfc6ccc518cbc3d832555ab2ff33054ed1d523f84",
+        "blob_sha": "e0bd1a8d39d3240c3d1400f6a76c237045eb0f40"
+      },
+      "review": {
+        "path": "msg/review-collective-clock-response.md",
+        "bytes": 6848,
+        "lines": 77,
+        "sha256": "16d9d58d8ae6ddb4594976c71729c6853cb373a645d67d91dd59e50b340a00b5",
+        "blob_sha": "ed29173f39051eebfe36a47926c1ccd6d275ce6f"
+      }
+    },
+    {
+      "path": "work/gaussian-response-source.md",
+      "bytes": 18399,
+      "lines": 433,
+      "sha256": "fb6a56e40bda923d46f7bdd4eafb1ebfd48df392f3d46f273dc6712aa2064dce",
+      "blob_sha": "2cd0b4f79089aec7018c0809806f3afbba44d07f",
+      "author": "patch_response",
+      "reviewer": "root",
+      "verdict": "PASS",
+      "scope": "GSR1–31 fixed-law source response with sharp scale endpoint; GSR32–35 primary-source normalization audit.",
+      "handoff": {
+        "path": "msg/gaussian-response-source.md",
+        "bytes": 11394,
+        "lines": 103,
+        "sha256": "0d676a0c8beba445445b430792f58164f3cfd4820018c30b765a064be8610e81",
+        "blob_sha": "e272b1b93e6843db503159107dc0395a8908c132"
+      },
+      "review": {
+        "path": "msg/review-gaussian-response-source.md",
+        "bytes": 4917,
+        "lines": 52,
+        "sha256": "7b33439602188fce09486c9e86313203ce9cbd061aa0219d142d28c201640773",
+        "blob_sha": "7df4b6c6ae2c56db3d3392da4310d12f631be90f"
+      }
+    },
+    {
+      "path": "work/radial-source.md",
+      "bytes": 17585,
+      "lines": 350,
+      "sha256": "5cb66b1cbef2b2ab89afe8c8ae37f8bae2c371c54d4cf85cc9a4b9121a765eea",
+      "blob_sha": "c6ef89e45d61e6128df3100fa21e0e5cd4a1a0c7",
+      "author": "root",
+      "reviewer": "patch_response",
+      "verdict": "PASS",
+      "scope": "RS1–28 source/actual-sign comparison and separate finite-Ising density cost; explicit optional matching restrictions.",
+      "handoff": {
+        "path": "msg/radial-source.md",
+        "bytes": 5324,
+        "lines": 42,
+        "sha256": "7326ff292b0562735e38eb862c23e120f8db60bd354cd8fd1c36dc8abf98c7e4",
+        "blob_sha": "ba635228ef394e2c3871d97362ae2eab104abcc9"
+      },
+      "review": {
+        "path": "msg/review-radial-source.md",
+        "bytes": 15014,
+        "lines": 109,
+        "sha256": "8aa99e224f0b196bc5309cd8aa5774ff3adebbe53cc439b67a88e8f538000440",
+        "blob_sha": "b52ed8c2055d8e23355a04250511f85dfa5b0a49"
+      }
+    }
+  ],
+  "new_diagnostic": {
+    "path": "tools/six-source-response-probe.py",
+    "bytes": 3404,
+    "lines": 75,
+    "sha256": "bc7d565a70ecd301161480f6156f3924baaf6beb1ca950f45686c0543f63cedd",
+    "blob_sha": "b683b24386830b3e22fa99d63ada59f23dd4d08d",
+    "output": {
+      "path": "output/six-source-response-probe.json",
+      "bytes": 406,
+      "lines": 23,
+      "sha256": "c8eea5d63c2753b6002e022039806cefccf7d96c49ca3058abe36a0420d68dae",
+      "blob_sha": "b28d599f1790195c22caa179accbc57bb19e76b7"
+    },
+    "seed": 3399006,
+    "spin_count": 7,
+    "trial_count": 1600,
+    "source": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "prospective_edge": [
+      0,
+      6
+    ],
+    "edge_coupling": 0,
+    "arithmetic": "Exact positive integer spin enumeration, Walsh transform, common Z^3 comparison.",
+    "result": "No counterexample to full 15-term EF13 or endpoint 5-term strengthening in this sample.",
+    "proof_status": "Exploratory only; no universal claim.",
+    "review": "multi_terminal complete static code/output review; root also statically read code. No rerun.",
+    "old_checks_rerun": 0
+  },
+  "review_adjustments": {
+    "radial_source": [
+      "Explicit ferromagnetic J and positive definite M-matrix for optional matching input.",
+      "Normalized field-window parameter and raw h/sqrt(V_N) distinguished.",
+      "RS19 proof is log E_tilt exp(R) minus log E_zero exp(R), bounded by oscillation."
+    ],
+    "collective_clock_response": [
+      "Author metadata-only 3.3.5 intake distinguished from root's later complete reading; no mathematical change."
+    ],
+    "other_main_manuscripts": "No revision required by designated reviews."
+  },
+  "scope_records": [
+    "msg/intake-09.md",
+    "msg/late-intake-09.md",
+    "msg/assembly-scope-09.md",
+    "msg/review-batch-09.md"
+  ],
+  "batch_report": "output/batch-09.md",
+  "forum": {
+    "readme_blob": "876a2669527b6e998b06cde80aabf26015aba2e8",
+    "read_scope": "Complete reread; context block and fresh remote state required.",
+    "issue": 14,
+    "comments_at_intake": 7,
+    "last_prior_comment": 6074764890,
+    "posting": "Only after actual publication and fresh remote check; no wait for reply."
+  },
+  "unpaid": [
+    "General EF13 on arbitrary overlapping-cycle graphs and general connected positive-field odd-source bound.",
+    "Endpoint-source strengthening after parallel composition; arbitrary iteration is not adopted.",
+    "Uniform positive original growing-source fourth amplitude or bounded own-normalized first zero.",
+    "A positive lower bound for the explicit pinned-curvature sum CCR9.",
+    "Useful low-cost original sign-law return or direct radial critical amplitude.",
+    "Fixed Delta_sigma and pure-power normalization; no-subsequence all-real-mesh S-prime field and every signed Schwartz mixed moment; full OS/clustering; smooth separated kernels, exact two-point power and all admissible Mobius transformations."
+  ]
+}
+
