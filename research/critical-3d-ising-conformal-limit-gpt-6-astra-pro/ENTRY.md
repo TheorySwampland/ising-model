@@ -2,11 +2,23 @@
 
 This existing unit studies the unchanged [full critical 3D Ising conformal-limit problem](input/problem.md). Its identity is **Ising 3.3.1** and its directory remains `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro`. Every other unit is equal-status evidence and read-only from this task. **All original O1–O5 remain open.**
 
-Start with the [current research plan](input/research-plan.json), [P45 handoff](output/ns-bounded-current-event-2026-10-09.md) and [P26 frontier](work/continuation-frontier-p26-2026-10-08.md). The [generated status](output/status.md) contains the complete current proof map; the [catalogue](CATALOG.md) indexes all retained files. Historical proofs, corrections and publication receipts remain available there and in Git history.
+Start with the [current research plan](input/research-plan.json), [P46 handoff](output/ns-current-event-target-balls-2026-10-09.md) and [P26 frontier](work/continuation-frontier-p26-2026-10-08.md). The [generated status](output/status.md) contains the complete current proof map; the [catalogue](CATALOG.md) indexes all retained files. Historical proofs, corrections and publication receipts remain available there and in Git history.
 
 ## The original proposition
 
 The model is the infinite-volume free zero-field nearest-neighbor Ising state at beta_c on Z^3, with unit coupling. It requires one fixed exponent 1/2 < Delta_sigma < 1 and one fixed positive amplitude, convergence along every real mesh to a real tempered field with all Schwartz mixed moments, non-Gaussianity, the full scalar OS/clustering conjunction, and a smooth separated correlation hierarchy with normalized two-point function and every permitted Möbius map, including special conformal transformations. Variance normalization, a selected sequence, an auxiliary finite graph or a conditional field theorem does not close that conjunction.
+
+## P46: the original current-event mean in two intact target balls
+
+[GN](work/ns-current-event-target-balls.md) has a [new complete independent nonauthor review](work/review-p46-current-event-target-balls.md): exactly two frozen subjects,468/664 LF,27 analytic groups. Root and both contributors are authors, with no extra independent votes. All original O1-O5 remain open.
+
+The original full Gaussian satisfies q_*<=8delta at every real R>0. This calibrates the already established peer334 TH target-hole mechanism and does not improve its asymptotic radius range. For the original answered completion, actual h pays removal of a target within L+1 of the queried genealogy by at most B_p min(1,16(2L+3)^3delta)^r. The complete original K event is used only as a future-dependent pathwise majorant; the Far prefix mask is predictable.
+
+The existing FD small-target-covariance test gives L=floor(gamma log(1/delta)/(12|log t|)). On the same IP-H collapse family, the discarded mean is o(1), and both target balls are disjoint with every incident edge still unqueried at the current and post-query graph. The old PQ conditional positive lower comparison survives on its unchanged n_A/H/IP-H family; no new positivity premise is proved.
+
+Given the actual full exterior of the auxiliary (S triangle xy,empty) currents, the two interiors have four separately normalized finite current factors with sources target triangle T_odd and T_even. The critical statement follows fixed finite parity/integer-vector TV and exterior-cylinder monotone class before using global disconnection. That global event stays inside the integral and couples the factors when imposed.
+
+The concrete unpaid GN23 mean retains its true exterior marginal and exact W4 G0 t^(n+1) zeta^2 L(s2/s-prime)|det| weight. Disconnected target components each reach the source genealogy outside their ball, but its old edges remain deleted. The kernel is not an independent-IIC replacement or a second-source reset. GN24's small spin determinant still leaves uncontrolled inverse-source history occupation. Continue payment of this same original long-arm mean or the existing actual odd-spin capture interface. Fixed-L unchanged-reference original-plane fine-count KL remains the sole challenger.
 
 ## P45: the original current event and a paid logarithmic comparison error
 
