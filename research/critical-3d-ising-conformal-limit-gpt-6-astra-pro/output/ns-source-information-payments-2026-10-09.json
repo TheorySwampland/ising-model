@@ -1,0 +1,91 @@
+{
+  "unit": "Ising 3.3.1",
+  "batch": "P30",
+  "status": "reviewed_content_prepared_not_yet_published",
+  "baseline": "cf5a6bf17b80cf14e5503967a5e59f090b0073cd",
+  "baseline_tree": "6d3c3b3a3db190a98ecf2b9b088bd288d630c7ce",
+  "previous_receipt": "906812314bd65c6f0d025415d69c142402224b29",
+  "own_files_verified_before_edit": 1229,
+  "proof_review": "work/review-p30-source-information.md",
+  "proof_review_record": "input/peer-audits/p30-proof-review.json",
+  "proofs": {
+    "TK": {
+      "path": "work/ns-transverse-query-information.md",
+      "bytes": 25852,
+      "LF": 331,
+      "sha256": "d9266ab99ddf29233808ad9044840f4cf7439a865a8c78661af6d39ed351f3d1",
+      "git_blob": "1cf5633c80a45ac37050e39e4e4ccd997b9894f3"
+    },
+    "MV": {
+      "path": "work/ns-multiside-source-information.md",
+      "bytes": 24862,
+      "LF": 362,
+      "sha256": "77ef8d28326fcf31fa808e37d7e058161934672aa260e2ddd369a5c2c7d984f4",
+      "git_blob": "33ceeb1160f43ad9a4243bb1e06a29d538222f64"
+    }
+  },
+  "original_obligations": {
+    "O1": "open",
+    "O2": "open",
+    "O3": "open",
+    "O4": "open",
+    "O5": "open"
+  },
+  "mathematical_programs": "None: complete independent analytic proof review.",
+  "validation": {
+    "current_source": {
+      "blob_pins_checked": 712,
+      "dependency_paths_checked": 717,
+      "records_read": 108
+    },
+    "indexed_files": 1242,
+    "local_markdown_links_checked": 2898,
+    "materialized_markdown_files_checked": 486,
+    "mode": "full_checkout",
+    "negative_controls": [
+      "direct promotion through CJN7",
+      "transitive promotion through raw monotonicity",
+      "dependency cycle",
+      "unknown dependency",
+      "missing proof path",
+      "duplicate identifier",
+      "empty active route",
+      "empty challenger",
+      "missing current proof",
+      "unqualified current record",
+      "unknown supplemental dependency",
+      "duplicate supplemental identifier",
+      "supplemental dependency cycle"
+    ],
+    "passed": true,
+    "registry": {
+      "claims": 222,
+      "claims_requiring_flagged_source": [
+        "DENSE_COUNT_ENTROPY_CONDITIONAL_RECOVERY",
+        "ENTROPY_CONDITIONAL_REFLECTED_RECOVERY",
+        "ORDINARY_FOLD_POSITIVITY_CONDITIONAL_AMPLITUDE"
+      ],
+      "current_records": 108,
+      "declared_dependency_edges": 608,
+      "declared_path_references": 790,
+      "obligations": 5,
+      "sources": 62,
+      "supplemental_claims": 44,
+      "supplemental_sources": 3,
+      "unresolved_supplemental_dependencies": [
+        "COLORED_REPRESENTATION",
+        "CRITICAL_BUBBLE",
+        "GHS_POSITIVE_FIELD",
+        "GKS_FINITE",
+        "MMS"
+      ]
+    },
+    "scope": "Declared metadata, materialized links, source pins and exact recovery bytes only. No analytic-proof certification or completeness of declared dependencies is claimed.",
+    "verified_recovery": {
+      "groups": 10,
+      "members": 46
+    }
+  },
+  "publication": null,
+  "readbacks": null
+}

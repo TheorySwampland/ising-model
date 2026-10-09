@@ -1,0 +1,152 @@
+# P29 bounded read-only intake: peer334 transverse nonbridge payment
+
+Contributor: p26_native. Research date: 2026-10-09 UTC. This is a source intake and an author-side interface reconstruction, not an independent review or an adopted new canonical theorem. Frozen MC and all P28 files remain unchanged.
+
+## Exact remote and reading boundary
+
+The live main branch was read directly and fixed to **866213b0def489375cd4629b9ca86cc06700ee44**, timestamp 2026-10-09T00:35:33Z, tree **7903f6e53854c4b0b55a464a6aba82618bc79dfa**. Its parent is the own P28 receipt a680ce65c09730b078d39464c13cab69bb4ab7a8. The recursive tree response was complete, not truncated, with 6,802 tree entries. The main commit itself concerns unit 3.3.10; this does not confer any priority or authority on that unit.
+
+At that exact pin the following peer334 objects were read:
+
+| Repository path under research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/ | Git blob | Actual reading |
+|---|---|---|
+| ENTRY.md | fea4a3d84f8421b5089ae7aa879546e4e9136656 | Complete 89 LF; the first combined output was truncated in this object, then the complete object was output and read again. Navigation only. |
+| output/batch-24.md | 7c4bf6c37e849e7cb59646fffe648b899301115a | Complete 287 LF. Report/navigation; linked proofs are not treated as read merely from this report. |
+| work/transverse-nonbridge-payment-batch23.md | de29179386c3c5e8e4a95217817c60acc0351d65 | Complete actual proof, 277 LF /18,649 bytes. Includes T1–25, source/law qualifications and limits. |
+
+The proof's exact SHA256 is **febeabbadc229f49b2eaab2187938aa5cda7a05b83803d131682bc9bb87010e9**. Its byte-identical scratch copy is `p29-peer-proof-u4-transverse-nonbridge-payment-batch23.md`; recomputed Git blob matched the exact remote tree object. Hashing is an identity check, not a mathematical proof.
+
+The two other candidates `work/likelihood-band-localization-batch24.md` (52ccd2aee85aeecb176056c170f3a363aa086059, 241 LF) and `work/two-source-conditional-residual-batch24.md` (596220c7b7f9cabc6f5112bc63f3229833c217b6, 253 LF) were fetched and preserved but **their proof bodies have not been output/read in this intake**. Their content remains outside adoption. The batch24 report's description of them is only a navigation claim. No peer review file or primary paper was newly adopted. In particular the report's use of Ding–Song–Sun is not an input here.
+
+The selected T proof itself contains all determinant algebra and coefficient estimates needed below. Its inherited prefix-law input can be supplied by own already adopted IH/KS, and its actual-detour inequality by own AD. Its source-coefficient positivity follows from the same finite GKS inequality already used in own SE/VQ, as shown below. Thus this narrow reconstruction does not silently adopt T's unread P/N ancestors, or require a new primary theorem on mixed external fields.
+
+## Local statement and its minimal premises
+
+Use an actual original feasible first-colour source S on H, a nonbridge next edge e=uv, D=H minus e, and t=tanh beta_c. Put
+
+\[
+ \gamma=G_D(u,v),\quad a=g_D(S),\quad b=g_D(S\triangle u\triangle v),
+ \quad N=a+tb.
+\]
+
+On this actual connected query component 0<gamma<1 and a,b>0. Positive gamma comes from an actual finite alternate path. Strict gamma<1 follows from finite-energy spin conditioning at u, whose total incident coupling is finite (uniformly bounded on the cubic lattice), and passes to the free critical state. Source sets have finite even cardinality in each component. Source normalizers in untouched components multiply a,b by the same positive factor.
+
+GKS applied to source monomials S and uv gives b>=a gamma. Applying it to S triangle uv and uv gives a>=b gamma. Consequently T chooses the unique nonnegative coefficients
+
+\[
+ A=\frac{a-\gamma b}{1-\gamma^2},\qquad
+ B=\frac{b-\gamma a}{1-\gamma^2},\qquad
+ a=A+B\gamma,\quad b=A\gamma+B.
+\]
+
+No restriction to two-point sources, endpoint-source incidence, a spanning tree, or a lower source odds threshold is present in this step. A,B may vanish individually but not simultaneously.
+
+For targets x,y in the query component define
+
+\[
+ g=G_D(x,y),\quad h=g_D(u\triangle v\triangle x\triangle y),
+ \quad a_{xy}=g_D(S\triangle x\triangle y),\quad
+ b_{xy}=g_D(S\triangle u\triangle v\triangle x\triangle y).
+\]
+
+Then
+
+\[
+ p=tb/N,\quad r=(a_{xy}+tb_{xy})/N,\quad
+ q=tb_{xy}/(a_{xy}+tb_{xy}).
+\]
+
+The actual first-colour weighted parity variation and information are J_xy=r|q-p| and I_xy=r d_Ber(q||p). Define the target projection residuals exactly as in T:
+
+\[
+ E_{xy}=a_{xy}-Ag-Bh,\qquad
+ F_{xy}=b_{xy}-Ah-Bg,\qquad W_{xy}=aF_{xy}-bE_{xy}.
+\]
+
+The complete source determinant obeys
+
+\[
+ ab_{xy}-ba_{xy}=(A^2-B^2)(h-\gamma g)+W_{xy},
+ \qquad J_{xy}=\frac{t|ab_{xy}-ba_{xy}|}{N^2}.
+\]
+
+The ordinary two-point deletion loss is
+
+\[
+ \Delta_{xy}=G_H(x,y)-G_D(x,y)=\frac{t(h-\gamma g)}{1+t\gamma}\ge0.
+\]
+
+T's canonical variation is J0_xy=Lambda Delta_xy, with
+
+\[
+ \Lambda=\frac{|A^2-B^2|(1+t\gamma)}{[A(1+t\gamma)+B(\gamma+t)]^2}
+ \le t^{-2}.
+\]
+
+For A>=B, Lambda<=1/(1+t gamma)<=1. For B>A, Lambda<=(1+t gamma)/(gamma+t)^2, whose derivative is negative on [0,1], so its maximum is t^-2 at zero. This establishes the coefficient with no anchor condition. Hence
+
+\[
+ J_{xy}\le J0_{xy}+\frac{t|W_{xy}|}{N^2},\qquad
+ U_{xy}:=[J_{xy}-J0_{xy}]_+\le\frac{t|W_{xy}|}{N^2}.
+\]
+
+T additionally proves the two entropy secants C_+(p)=log(1/p)/(1-p) and C_-(p)=log(1/(1-p))/p, and I_xy<=max(C_+,C_-)J_xy. Its uniform entropy version restricts the original source odds. The anchor-free result concerns local TV. It supplies **no averaged transverse upper bound**. Its W=0 and approximate W-versus-Delta sectors are hypotheses on actual prefixes, not claims of frequent critical occurrence.
+
+## Repeated marks, sources and limits
+
+Every label in the source monomials is reduced by symmetric difference. When x=y one has g=1,h=gamma,a_xy=a,b_xy=b, so E=F=W=0 and q=p. Other coincidences, including query endpoints, use the same spin identities and GKS; distinct four-point insertions are not required.
+
+If connected targets lie in another remaining component, the queried parity kernel is unchanged and Delta_xy=0. If targets are already in distinct components then both covariances vanish and the first-separation observation has already stopped. A nonbridge creates no new component split, so the full target sum's only nonzero terms are admitted by the original pre-separation support. No artificial cross-component source is made feasible.
+
+The proof is finite-model algebra first. Actual finite-deletion critical correlations and feasible normalizers are inherited at fixed physical marks and finite prefix. Sector tests are applied directly to the actual limiting prefix; the proof does not push a discontinuous sector indicator through a weak outer-volume limit. At each fixed real Gaussian R all target sums are finite at one prefix; constants can depend on that prefix and its positive N. Nonnegative target and query sums use Tonelli; the already proved ordinary loss identity pays their Delta part. An infinite transverse occupation sum is permitted. Neither finite mean query time nor a uniform lower bound on N or g_D(S) is claimed.
+
+## Exact law and normalization when connecting to own IH/MC
+
+Peer T denotes by Q the entire unconditioned first-colour changed probability with initial measure Gamma/c. In own notation this is N1/c, not the selected successful response Q=N1 restricted to E, divided by m. Thus
+
+\[
+ c\,E_{Q_{\rm peer}}\sum_{k<T}d_{\rm Ber}(q_k\Vert p_k)
+ =E_P\sum_{k<T}\frac{r_{1,k}}{G_{xy}}d_{\rm Ber}(q_k\Vert p_k)
+ =\mathcal C_R.
+\]
+
+At every actual prefix the original target density w_x w_y G_xy/V cancels the denominator G_xy. The resulting target sum has coefficient 1/V; the peer's probability convention has 1/(cV). The ordinary mu law and its original source pair remain unchanged. This is compatible with own IH and does not condition one-step kernels on a future successful stop.
+
+The same upper estimates may restrict to an initial four-mark sector or to k<S for own frozen MC. These masks depend on targets, but they can be dropped on the nonnegative Delta upper term before the complete target sum. One must not claim a complete-target equality after inserting those masks.
+
+## Candidate combination with own AD, for root's separate reconstruction
+
+Own AD gives, on a query with actual alternate length ell<=D,
+
+\[
+ d_{\rm Ber}(q\Vert p)\le2\ell\log(1/t)|q-p|
+                         \le b_D|q-p|,
+ \qquad b_D=2D\log(1/t).
+\]
+
+Combining it with the full T proof yields an actual nonnegative cost decomposition on this short-detour sector:
+
+\[
+ I^{\rm can}_{xy}=\min\{I_{xy},b_D J0_{xy}\},\qquad
+ I^{\rm rem}_{xy}=[I_{xy}-b_D J0_{xy}]_+,
+\]
+
+\[
+ I_{xy}=I^{\rm can}_{xy}+I^{\rm rem}_{xy},\qquad
+ I^{\rm can}_{xy}\le b_Dt^{-2}\Delta_{xy},\qquad
+ I^{\rm rem}_{xy}\le b_D U_{xy}\le b_D\frac{t|W_{xy}|}{N^2}.
+\]
+
+The first is an actual portion of the original cost by definition; it is not the KL of the canonical comparator. T expressly does not infer actual KL<=canonical KL merely from equal determinants. The min/positive-part split avoids that error and is meaningful without infinite subtraction.
+
+For the complete original law, for MC's censored original observation, or after any further predictable/initial restriction, the candidate paid term is therefore at most
+
+\[
+                  b_Dt^{-2}l\le2D\log(1/t)t^{-2}\delta.
+\]
+
+For D=ceil(1/delta) this is O_t(1), while the same-source transverse remainder is left with its exact occupation weight. To combine with the already paid matched/vacuum union, apply this min split only to that union's complement. Then the previously paid costs and this additional paid portion are disjoint actual subcosts. The remaining short-detour term is the displayed transverse positive part; longer detours remain entirely visible.
+
+This conversion was identified after the full T reading and communicated to root for independent author-side reconstruction. It is not included in frozen MC or in the P28/MC independent PASS. T's determinant/canonical TV mechanism belongs to peer334; own AD supplies the existing detour entropy coefficient. Any eventual new combined manuscript must credit those inputs and receive its own complete review.
+
+The peer batch24 report also supplies navigation to a positive transverse lower bound and its likelihood/clock localization. Those are lower obligations, not upper payments; this intake does not treat them as closure. No original fixed positive amplitude, all-real transfer, pure-power normalization, unique full field or full Möbius/SCT conclusion has been imported.
