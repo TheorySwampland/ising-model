@@ -2,6 +2,20 @@
 
 Updated: 2026-10-08. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch84 — conditional all-core control and a late original-record score
+
+**Original target remains OPEN.** The exact fixed critical-free cubic model and requested pure-power, full-real-mesh, all-Schwartz-moment, non-Gaussian, scalar-OS and full admissible Mobius conclusions are unchanged. See the [resumption](../input/batch84-resumption.md) and [source index](../input/batch84-source-index.json).
+
+On the same H/IP-H deficit-collapse family and original NS/CR law, [CED](../work/scalar-core-envelope-first-disagreement-drawdown.md) bounds the supremum over all permitted finite articulation-erasure cores by the existing finite first-disagreement budget. In particular, for 0<s<1/2 its retained predictable class has every core's two frozen post-answer source correlations below delta^s. The finite T-join lower bound applies before any further answer-dependent pruning. CED's normalized actual-record score yields positive-probability downward likelihood variation under the original P whenever the retained crossing mass n_A is bounded below.
+
+[FQD](../work/fixed-query-source-disagreement-delay.md) proves fixed-query vanishing by finite signed characters, absolute M4 fourth-defect comparison and legal pair/vacuum mixing. It constructs a deterministic sequence-specific m_n tending to infinity. Applied to CED28, it leaves disagreement mass at least n_A-o(1) after that cutoff. If n_A>=n_0, the same actual-P score exceeds n_0/12 with probability at least (n_0/(4B_p))^(p/(p-1)); on that event its selected downward log variation exceeds -log(1-n_0/12). All weights, initial marks, stopping priorities and strict k<nu convention are preserved.
+
+The late P331 P39 result already has the same fixed-m and diagonal conclusions; FQD is a distinct reconstructed proof, not a first-result claim. The [late-source audit](../input/batch84-late-peer-primary-audit.md) also records the credited P38 finite-Lambda_M repair of Panis (5.23). The monotonicity step is used only for beta in [beta_c/2,beta_c], with the inner parameters fixed before the outer radius; no growing-window rate is claimed.
+
+Still missing is a bound on the late original-record loss or a positive legal residual-spin energy overlap. Finite mass, positive cutoff-hit probability, long T-joins and selected downward likelihood variation do not by themselves supply that overlap. The existing OC terminal statistic has its separate small-energy limitation on the collapse branch. Broader pure-normalization, full-limit uniqueness and conformal/Ward main-term problems remain.
+
+Late bounded peer intake updates earlier summaries: 3.3.8 reports an original plane-grid nonlinear gain O(r^2/chi_L), useful for r=o(sqrt(chi_L)); 3.3.10 reports all auxiliary Gaussian degree>=2 tested remainders paid and the full six-cap SCT shell split. Their remaining moving-root tails and actual signed Ward/SCT main terms are still distinguished from those now paid terms. Report-level reading supplies route context, not a new complete main-proof review.
+
 ## Batch 83 status — 2026-10-09: projected source weight paid; full critical occupation still open
 
 The [RCF proof](../work/retained-core-source-feasibility-budget.md), [complete review](../work/review-retained-core-source-feasibility-budget.md), [resumption](../input/batch83-resumption.md) and [source index](../input/batch83-source-index.json) are complete. **The original fixed critical non-Gaussian conformal-limit target remains OPEN.**

@@ -1,5 +1,17 @@
 # Reproducible finite mathematical checks
 
+## Batch84 — complete mathematical reviews and exact artifact checks
+
+The accepted CED raw has 530 LF / 41 display blocks; accepted FQD has 580 LF / 55 display blocks and 46 numbered formula groups. Their [complete CED review](../work/review-scalar-core-envelope-first-disagreement-drawdown.md) and [complete FQD review](../work/review-fixed-query-source-disagreement-delay.md) reconstruct every new proof and distinguish adopted source depth from source status labels. An additional CED/FQD check concerns their exact interface only and is not a second full FQD review.
+
+The [source index](../input/batch84-source-index.json) preserves both complete actual author raws, separately actual complete raw-review prefixes, final review identities, full reversible canonical maps and full earlier author versions needed to recover correction history. CED v1 required two wording clarifications and received one author clarification. FQD v1 required one sign-flipped-endpoint clarification; its author separately inserted the 41-LF diagonal section. The final FQD review qualifies an earlier review sentence by the exact primary beta interval [beta_c/2,beta_c]. No initial no-correction PASS is substituted for these histories.
+
+Only author-freeze history and review navigation were appended in the canonicals: CED LF3/LF521 and FQD LF3/LF580. All 96 accepted-raw displays remain byte-identical, and complete forward/inverse maps recover the exact saved raws. Same-reviewer final bindings independently fetch and check raw, raw-review prefix, canonical and map. Each unique immutable save has a complete separate backup, UTF-8/LF/CR/terminal-LF and hash guards, an attempt record before create, and an actual whole-object readback.
+
+No simulation, current enumeration, numerical theorem checker or formal proof certification was run. JavaScript checked identities, maps, links and publication scope only. The [artifact report](batch84-artifact-report.json) records preparation checks; actual tree/commit/ref publication and complete changed-file readback are distinct later records. Every other unit and all instruction files are guarded unchanged; peer progress is preserved against the fresh actual parent.
+
+The [late primary audit](../input/batch84-late-peer-primary-audit.md) is a source qualification, not a new complete review of P39 or of the entire Panis paper. Original-target status remains OPEN.
+
 ## Batch 83 — complete core-budget review and actual-object binding
 
 The [complete nonauthor review](../work/review-retained-core-source-feasibility-budget.md) reviews the actual author raw. The [source index](../input/batch83-source-index.json) preserves that raw, its separately actual complete raw-review prefix and the reversible map; the [artifact report](batch83-artifact-report.json) records the distinct identity and link checks.

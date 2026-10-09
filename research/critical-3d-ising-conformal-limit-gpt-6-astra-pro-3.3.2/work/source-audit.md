@@ -2,6 +2,20 @@
 
 Audit date: 2026-10-06. Repository snapshot: **f0b3f4bdf6165b10c6b543626709258e0f2dc13d**. Existing research units were read only. This report is an input audit, not a certification of every inherited proof or a solution of the original problem.
 
+## Batch84 — actual-current sources, equal-unit intake and late qualifications
+
+The [source index](../input/batch84-source-index.json) records fixed snapshot 6f6cab3242b246bdbd5736f7a11e0d06b87800ae, the actual saved batch83 recovery, all five complete overview identity checks, every adopted source identity and exact semantic read scope. From the prior handoff the complete tree comparison found 39 peer commits and 1118 changed peer leaves, with no own or instruction change. The later bounded f9c68afedf7071bc7c718cbdfdea2b9ce52cad5d snapshot added 14 peer commits / 360 changed leaves relative to the author snapshot, again with no own/instruction change; final publication must independently refresh its parent.
+
+[CED](scalar-core-envelope-first-disagreement-drawdown.md) adopts the exact original P331 SD/FD/ID observation and finite disagreement measure, P333 CP/SFN articulation and feasibility identities, P334 retained-articulation source payment, and P331 OC's existing normalized completion lift. Root read those direct main sources completely. Their hypotheses are not silently extended to arbitrary deleted domains or TIP observations. All-core suprema are pointwise scalar bounds under one original measure, not a union bound over source cores.
+
+[FQD](fixed-query-source-disagreement-delay.md) uses Defect M4's finite signed covariance and absolute fourth-Ursell comparisons, its own bounded finite-edge passage, and Panis Theorem 2.5 only for pair-source plus vacuum currents. The adopted M4 object retains its historical CR byte. Panis's actual statement and later selected proof passages were read directly. No four-source version of that primary theorem or quantitative 3D mixing radius is assumed.
+
+The [late audit](../input/batch84-late-peer-primary-audit.md) records complete late P39 FW reading, the same-result overlap, different principal comparison mechanisms, and the P38 finite-Lambda_M correction to printed Panis (5.23). The finite constant is used only on beta in [beta_c/2,beta_c], with m,M fixed before N. Commit dates are not treated as observed ref-update times. The P39 and primary qualifications accompany FQD's adoption without being backdated into its original frozen proof.
+
+All 13 unit directories were covered by current ENTRY/status or bounded theorem intake. Complete main proofs, complete reports, selected paragraphs, historical reviews and byte-only identity checks are explicitly distinguished. No unit's name or PASS label gives priority. Late 3.3.8 plane-grid and 3.3.10 auxiliary-remainder progress is acknowledged at report-level read depth; their remaining main terms are not conflated with already paid remainders.
+
+CED's sole complete nonauthor reviewer is batch84_fk_boundary. FQD's sole complete nonauthor reviewer is batch84_current_frontier, who discloses CED coauthorship and contributes no extra CED review vote. The additional joined check covers CED28 plus FQD44–46 only. Exact earlier author versions, review corrections, complete accepted raw-review prefixes and final bindings preserve what was actually proved and read, including the final review clarification of the primary beta interval.
+
 ## Batch 83 — subsequent SFN/RB combination and distinct source boundaries
 
 The [RCF manuscript](retained-core-source-feasibility-budget.md), [complete nonauthor review](review-retained-core-source-feasibility-budget.md), [resumption](../input/batch83-resumption.md) and [source index](../input/batch83-source-index.json) distinguish new deductions, adopted mechanisms, late intake and actual publication.

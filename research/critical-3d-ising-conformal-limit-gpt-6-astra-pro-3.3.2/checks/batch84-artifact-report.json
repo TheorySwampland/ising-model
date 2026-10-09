@@ -1,0 +1,204 @@
+{
+  "schema": "ising-3.3.2/batch84-artifact-report/v2",
+  "prepared_utc": "2026-10-09 05:31:57 UTC",
+  "files_excluding_this_report": [
+    {
+      "path": "ENTRY.md",
+      "kind": "modified",
+      "bytes": 231208,
+      "lines": 1486,
+      "sha256": "79f06a33d3690d2e0601f54ca9e0f4c775bf52c986545ba52280fa9274eb5014",
+      "git_blob_sha": "5c24500f0f106fc304e9d6d5c2c75305f6a36f56"
+    },
+    {
+      "path": "README.md",
+      "kind": "modified",
+      "bytes": 291557,
+      "lines": 2580,
+      "sha256": "dd99c90d264a20584bd0d7893bbe2710696c1dedf82948e3fca074c4740cf9e6",
+      "git_blob_sha": "7951d0d3ceba3e3dce90c56c84ab3e6c7c414ac1"
+    },
+    {
+      "path": "checks/README.md",
+      "kind": "modified",
+      "bytes": 159224,
+      "lines": 909,
+      "sha256": "6858d63043901ba0b0e10240075809c00ae7c71f2803f420c91e40e897b4de32",
+      "git_blob_sha": "56be1723b5d3bfc37a0f62ed5ce167c2f664f343"
+    },
+    {
+      "path": "output/status.md",
+      "kind": "modified",
+      "bytes": 374365,
+      "lines": 3921,
+      "sha256": "d4d0c724d66539f5e4422c3b7975459ebf577f46c1b16f16185e805adab12906",
+      "git_blob_sha": "c15cf37118f4c7c9ec582abc004edd5d27b45269"
+    },
+    {
+      "path": "work/source-audit.md",
+      "kind": "modified",
+      "bytes": 315894,
+      "lines": 1576,
+      "sha256": "af3825abe52e83a94706b9ebff4692043f841a80379441dd6b1e481ffbd874c1",
+      "git_blob_sha": "8ccecb54fa8070e1ceaf7766b74e510bfa22f4d8"
+    },
+    {
+      "path": "work/scalar-core-envelope-first-disagreement-drawdown.md",
+      "kind": "new",
+      "bytes": 35998,
+      "lines": 530,
+      "sha256": "fbc35b4c90cbc602f5263d208cc89c64e5187588ce796327c01761e1785a6d5a",
+      "git_blob_sha": "8605b9933ec2d4ce22461819027219749dd98a16"
+    },
+    {
+      "path": "work/review-scalar-core-envelope-first-disagreement-drawdown.md",
+      "kind": "new",
+      "bytes": 43302,
+      "lines": 360,
+      "sha256": "d7870b0ff5278f1ada1674f5f8b455aa213044c73c29239454c903044eabd9ae",
+      "git_blob_sha": "480735c6ae385b9f4c5454d39c95475e061dbb7d"
+    },
+    {
+      "path": "work/fixed-query-source-disagreement-delay.md",
+      "kind": "new",
+      "bytes": 29688,
+      "lines": 580,
+      "sha256": "2221577c030292a646cd6a07e4b02cf9b41be6a7ede3cd916e87531c837b8ec3",
+      "git_blob_sha": "f50174a532ee2c5ca5f17cac90fc2a078f6d72cc"
+    },
+    {
+      "path": "work/review-fixed-query-source-disagreement-delay.md",
+      "kind": "new",
+      "bytes": 45822,
+      "lines": 358,
+      "sha256": "f560fd7ff8187a806187dcda3b3acc953c2394556cc3ce278eb38a2bddb3361f",
+      "git_blob_sha": "f01e8999650a83c7bc6610e5cee65fa64030726b"
+    },
+    {
+      "path": "input/batch84-resumption.md",
+      "kind": "new",
+      "bytes": 16464,
+      "lines": 164,
+      "sha256": "1a40a9ebcff6bf39adade0ffcbe81ecb5de6a0ab857377707e55ae25db65a2b4",
+      "git_blob_sha": "d53c4d4b28f027d1d91ae4697cf1280c6286d488"
+    },
+    {
+      "path": "input/batch84-late-peer-primary-audit.md",
+      "kind": "new",
+      "bytes": 9978,
+      "lines": 71,
+      "sha256": "abbd4f28bf675dda9a9913a87a1cf1f6ac04a00c6cee38c84eeef8d9301f91ee",
+      "git_blob_sha": "fe6d5d548b0e18a8d05ea54adbcbbc987a207d57"
+    },
+    {
+      "path": "input/batch84-source-index.json",
+      "kind": "new",
+      "bytes": 474676,
+      "lines": 2068,
+      "sha256": "206249c53dd0b3800f8267e3cdb128a68e5a9005dfccc3394f39a070f4133ff0",
+      "git_blob_sha": "34cd7658870947db2b986373a725b5fd35664e13"
+    }
+  ],
+  "verification": {
+    "required_mathematical_or_scope_corrections": 0,
+    "all_raw_reviews_separately_actual": true,
+    "all_final_review_prefixes_preserved": true,
+    "independent_final_bindings": {
+      "CED": {
+        "reviewer": "/root/batch84_fk_boundary",
+        "complete_mathematical_reviewer": "/root/batch84_fk_boundary",
+        "final_binding_scope": "Same complete mathematical reviewer performs final exact binding.",
+        "verdict": "PASS",
+        "actual_final_review": "480735c6ae385b9f4c5454d39c95475e061dbb7d"
+      },
+      "FQD": {
+        "reviewer": "/root/batch84_current_frontier",
+        "complete_mathematical_reviewer": "/root/batch84_current_frontier",
+        "final_binding_scope": "Same complete mathematical reviewer performs final exact binding.",
+        "verdict": "PASS",
+        "actual_final_review": "f01e8999650a83c7bc6610e5cee65fa64030726b"
+      }
+    },
+    "history_navigation_changes_only": true,
+    "declared_source_attribution_additions": {
+      "CED": null,
+      "FQD": null
+    },
+    "no_new_numerical_execution": true,
+    "execution_validation": {
+      "new_mathematical_computation": false,
+      "methods": "Analytic derivations and independent complete nonauthor reviews. In-memory JavaScript used only for exact source/UTF-8/LF/CR/Git/SHA-256 identities, full forward/inverse text maps, display preservation, links and publication guards.",
+      "computations_not_run": [
+        "No numerical simulation",
+        "No finite-current enumeration or numerical theorem checker",
+        "No Lean/formal proof certification"
+      ],
+      "accepted_manuscript_scope": {
+        "CED": "Final raw v2: 530 LF and 41 displays, after two reviewer-required wording clarifications and one author clarification; complete review then exact final binding.",
+        "FQD": "Final raw v3: 580 LF and 55 displays / 46 ordered tags. One reviewer-required sign-flipped-endpoint clarification and a separately authored 41-LF diagonal insertion; all old 51 displays unchanged. Complete review includes late P39 overlap and qualified Panis use."
+      },
+      "final_accepted_versions_remaining_required_manuscript_corrections": 0,
+      "historical_required_corrections_are_not_erased": true,
+      "joined_interface_check": {
+        "reviewer": "/root/batch84_fk_boundary",
+        "recorded_utc": "2026-10-09 05:11:46 UTC",
+        "scope": "Interface-only independent check, not a second complete FQD review. CED was previously completely reviewed. FQD actual raw definitions LF1–73 and full diagonal LF523–563 were read; its own complete independent review remains separately required.",
+        "fqd_actual_raw": "cea1c4ae24c8aad222ea57a062780bafbf0a87cb",
+        "ced_actual_canonical": "8605b9933ec2d4ce22461819027219749dd98a16",
+        "result": "PASS for composition once each separate component's complete review passes.",
+        "steps": [
+          "Use CED28's exact predictable J_n with k>=1,v>0,low G_0 and scalar envelope Psi<delta_n^s. CED27 is not the retained-class citation.",
+          "Use the same m_n selected by FQD44 from D_all; D_A(J_n intersect {k>=m_n})>=n_A-e_n-1/m_n=n_A-o(1), uniformly in initial A.",
+          "Use CED30–36 for the same predictable masked K_n and n_A>=n0; original P(A intersect {A_K>n0/12}) >=(n0/(4B_p))^(p/(p-1)).",
+          "Use CED37–39 to get W_K^->-log(1-n0/12), with k>=m_n and every catalogue core's two frozen post-answer T-joins longer than s log(1/delta_n)/log(1/t)."
+        ],
+        "boundary": "No change of original NS law, Gamma, initial A, CR stop or lifetime hypothesis. No delay rate, selected-edge macroscopic position, post-answer re-pruned source identity, active-spin energy lower bound or original O1–O5 closure.",
+        "citation_number_correction": "Parent's initial message named CED27; reviewer corrected this to CED26/CED28 before any candidate path publication."
+      },
+      "math_boundary": "All new claims are conditional on the stated H/IP-H and same deficit-collapse family. No unconditional Binder floor, selected-step macroscopic geometry or original active-spin energy lower bound is certified.",
+      "final_review_scope_clarification": {
+        "subject": "FQD complete review prefix Section7.2 LF252",
+        "identified_by": "root",
+        "accepted_by": "/root/batch84_current_frontier",
+        "correction": "beta>=beta_c/2 is explicitly restricted to beta<=beta_c; exact interval [beta_c/2,beta_c].",
+        "location": "Final review Appendix A.4",
+        "actual_prefix_preserved": true,
+        "manuscript_or_map_changed": false
+      }
+    },
+    "original_target": "OPEN",
+    "required_source_provenance_corrections": 0,
+    "declared_source_provenance_corrections": {
+      "CED": [],
+      "FQD": []
+    },
+    "CED": {
+      "full_forward_equal": true,
+      "full_inverse_equal": true,
+      "display_blocks": 41,
+      "all_math_blocks_equal": true,
+      "changed_raw_lines": [
+        3,
+        521
+      ],
+      "required_mathematical_corrections": 0,
+      "required_source_provenance_corrections": 0,
+      "explicit_source_provenance_corrections": []
+    },
+    "FQD": {
+      "full_forward_equal": true,
+      "full_inverse_equal": true,
+      "display_blocks": 55,
+      "all_math_blocks_equal": true,
+      "changed_raw_lines": [
+        3,
+        580
+      ],
+      "required_mathematical_corrections": 0,
+      "required_source_provenance_corrections": 0,
+      "explicit_source_provenance_corrections": []
+    },
+    "all_display_blocks_preserved": 96
+  },
+  "scope": "Identity/link/reversible-map checks are distinct from complete manuscript reviews. Mathematical computations, if used, are separately documented in execution_validation; no future publication certified."
+}

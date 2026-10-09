@@ -2,7 +2,23 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: 83 — projected core source feasibility under actual histories
+## Latest research batch: 84 — all-core source bounds and late original-record loss
+
+Batch84 continues Ising 3.3.2 from the actual saved state. The [resumption record](input/batch84-resumption.md) gives the fixed original goal, current laws and remaining gap; the [source index](input/batch84-source-index.json) preserves full author/review objects, reversible canonical maps, correction histories and bounded all-unit intake.
+
+| Result | Proved scope | Remaining limitation |
+| --- | --- | --- |
+| [CED](work/scalar-core-envelope-first-disagreement-drawdown.md) | One scalar envelope controls every allowed frozen core under the same finite original first-disagreement measure; a normalized OC statistic gives actual original-P downward likelihood variation | No active residual-spin energy floor, source-factor inversion or macroscopic query location |
+| [FQD](work/fixed-query-source-disagreement-delay.md) | Every fixed initial query window loses o(1) mass; one deterministic same-sequence cutoff m_n diverges and preserves separately proved predictable classes | Qualitative cutoff only; no arbitrary late multisource mixing theorem |
+| CED28 plus FQD44–46 | CED's all-core weak-source class and positive original-P score survive after m_n | Long finite T-joins and delayed score do not imply positive covariance-energy capture |
+
+The [CED review](work/review-scalar-core-envelope-first-disagreement-drawdown.md) and [FQD review](work/review-fixed-query-source-disagreement-delay.md) are complete independent reviews by different nonauthors, followed by exact raw-to-canonical bindings. The disclosed cross-role is that FQD's reviewer coauthored CED; this supplies no extra CED review vote.
+
+The [late-source audit](input/batch84-late-peer-primary-audit.md) credits P331 P39 for the same fixed-horizon/diagonal result, compares the different main proof mechanisms, and records the P38 correction to Panis's printed (5.23). FQD is an independently reconstructed M4/Walsh proof. The finite-box repair preserves the required qualitative theorem only, with beta in [beta_c/2,beta_c] and the local box fixed before the outer radius.
+
+**The [original problem](input/problem.md) remains open.** This batch neither proves a positive Binder-deficit floor nor completes the pure-power, full-mesh, all-moment, OS and conformal-limit conjunction. The next target is a usable bound on the late actual original-history source-dependent loss, or a separately proved legal residual-spin overlap that converts it into energy.
+
+## Previous research batch: 83 — projected core source feasibility under actual histories
 
 [RCF](work/retained-core-source-feasibility-budget.md), its [complete nonauthor review](work/review-retained-core-source-feasibility-budget.md), the [resumption](input/batch83-resumption.md), [source index](input/batch83-source-index.json) and [artifact report](checks/batch83-artifact-report.json) establish a new paid occupation class in the prescribed original current laws.
 
