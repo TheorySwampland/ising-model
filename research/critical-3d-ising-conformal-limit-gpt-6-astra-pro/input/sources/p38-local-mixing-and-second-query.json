@@ -1,0 +1,528 @@
+{
+  "unit": "Ising 3.3.1",
+  "batch": "P38",
+  "date_utc": "2026-10-09",
+  "readonly_baseline": "9d7a97e419f894315d7f5bdb63cc441cda47dfc8",
+  "tree": "9658c00a29cbe8fb988defb3e9c86efb1c2a1e2e",
+  "own_tree": "87ab76a5b1523aa4a6d600442c762d8873256300",
+  "previous_own_receipt": "6f6cab3242b246bdbd5736f7a11e0d06b87800ae",
+  "own_canonical_files_verified_before_edit": 1311,
+  "preintegration_readonly_recheck": {
+    "head": "9d7a97e419f894315d7f5bdb63cc441cda47dfc8",
+    "tree": "9658c00a29cbe8fb988defb3e9c86efb1c2a1e2e",
+    "own_tree": "87ab76a5b1523aa4a6d600442c762d8873256300",
+    "previous_receipt": "6f6cab3242b246bdbd5736f7a11e0d06b87800ae",
+    "own_unchanged": true,
+    "own_canonical_files": 1311,
+    "peer_blob_changes_since_receipt": 15,
+    "own_blob_changes": [],
+    "observed_at": "2026-10-09 04:40:10 UTC"
+  },
+  "proof_sources": {
+    "LM": "input/sources/fixed-local-odd-source-ratios.json",
+    "SQ": "input/sources/ns-second-query-source-disagreement.json"
+  },
+  "proof_identities": {
+    "LM": {
+      "path": "work/fixed-local-odd-source-ratios.md",
+      "bytes": 15859,
+      "LF": 180,
+      "sha256": "badbeb87e80d972357b5bf9c1b235ce0c6968867b7933116583e58cae01f94ae",
+      "git_blob": "98b11a9ef4697a607c35f89daeab499b2c3cc29a"
+    },
+    "SQ": {
+      "path": "work/ns-second-query-source-disagreement.md",
+      "bytes": 17959,
+      "LF": 257,
+      "sha256": "5c924747e8d423c3f3aef96fdc068c2e7b36545a3830d7a69ae56bb214a708d7",
+      "git_blob": "4ab6a1d14264f2795101651b15ae350133ba8fc7"
+    }
+  },
+  "complete_independent_review": {
+    "path": "work/review-p38-local-mixing-and-second-query.md",
+    "bytes": 21942,
+    "LF": 161,
+    "sha256": "0941a5319766884786a3ffa1910cf039ce3a83108c35df0916456325e32bc17d",
+    "git_blob": "786c1d47d2dd4316fcfb6c1bf3f80e49fbcf61e1"
+  },
+  "review_record": {
+    "path": "input/peer-audits/p38-proof-review.json",
+    "bytes": 23746,
+    "LF": 622,
+    "sha256": "cea68109139e944a18fcdf5d0588498923a797ea910628c539c7d10adf2b1fbe",
+    "git_blob": "7a744c168e2d86138098b66f19b8cf687140f556"
+  },
+  "roles": {
+    "LM_authors": "Native derives LM1-LM10, local finite-deletion denominator and feasibility; root posed the outer-positive-toggle question and native reconstructed LM11-LM12, a joint scope calculation.",
+    "SQ_authors": "Allocation derives the finite ordinary U4 comparison, actual distant second-query payment and exact remaining determinant; root supplied finite-deletion direction and order-safe first-answer selection.",
+    "primary_correction": "Root corrected the local finite-box constant in Panis (5.23) to C_M after M is fixed. The current independent reviewer checked R1-R2; the literal Lambda_m display is not declared correct and no growing-M rate follows.",
+    "nonauthor_review": "Fresh complete LM180/ledger227 and SQ257/ledger219 by p38_nonauthor_review, final161LF/JSON622,15 analytic check groups. No candidate/repair by reviewer and no mathematical changes to frozen author targets. Old incomplete review not read or relied upon.",
+    "root_reading": "Fresh complete LM180/ledger227, SQ257/ledger219, final review161/JSON622. Root directly read official Panis metadata/introduction, Theorem2.5 full quantifiers, Theorem3.1 statement/returned proof passages and selected Section5 L817-993 including Lemma5.6/(5.23); supplied the finite C_M correction. Root did not freshly read every cached Panis/ADC section; author and reviewer scopes remain distinct. Root ADC MMS/Prop5.1/finite-test Prop5.3 reading is inherited from its exact P37 record.",
+    "frozen_status": "Author-stage pending-review language, original scratch basenames and publication wording remain literally frozen. Current adoption uses this review overlay, including Panis as posted arXiv v2 only.",
+    "source_credit": "Panis and ADC retain their external theorem attribution. Original NS laws and exact source/covariance inputs retain IH/KS/CR/FD/SD/ID/SP/IM/HC ancestry. No claim of foundational priority or literature novelty."
+  },
+  "source_reading": [
+    {
+      "label": "ID",
+      "path": "work/ns-initial-source-disagreement.md",
+      "bytes": 18033,
+      "LF": 302,
+      "sha256": "0da6c83861c89458c8f50dc79cb8db7f0f578eb612495b5d2da06a6158cd92e1",
+      "git_blob": "83f7f9ec5c4d028ee06396e45ce5e07b7f630f88",
+      "commit": "6f6cab3242b246bdbd5736f7a11e0d06b87800ae",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/6f6cab3242b246bdbd5736f7a11e0d06b87800ae/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-initial-source-disagreement.md",
+      "reviewer_scope": {
+        "reader": "/root/p38_nonauthor_review",
+        "whole_file_read": true,
+        "LF_read": [
+          [
+            1,
+            302
+          ]
+        ],
+        "use": "full containing proof read; exact SQ macro ingredients reconstructed; not a separate full ID review vote"
+      }
+    },
+    {
+      "label": "ID-ledger",
+      "archive_path": "input/sources/ns-initial-source-disagreement.json",
+      "archive_identity": {
+        "bytes": 32465,
+        "LF": 284,
+        "sha256": "ddf7a1c3a9b2c0598e83df94c79ffefaf8dbb47f52398da5ecd9ea74574f5da0",
+        "git_blob": "c971ef277414edc41c92cc550292100289547ca3"
+      },
+      "record_key": "historical_author_record",
+      "original_identity": {
+        "bytes": 12789,
+        "LF": 226,
+        "sha256": "f1e91c84a08b138a14d3f03c05750b4c8d4a39fc2858288d6389e3555dc8f4f2",
+        "git_blob": "cb0d2a863607278e81a295201ae0bac799c78e64"
+      },
+      "commit": "6f6cab3242b246bdbd5736f7a11e0d06b87800ae",
+      "reviewer_scope": {
+        "reader": "/root/p38_nonauthor_review",
+        "whole_file_read": true,
+        "LF_read": [
+          [
+            1,
+            226
+          ]
+        ],
+        "use": "complete author input ledger; no inherited reviewer vote"
+      }
+    },
+    {
+      "label": "PC",
+      "archive_path": "input/sources/ns-source-determinant-retention.json",
+      "archive_identity": {
+        "bytes": 80254,
+        "LF": 198,
+        "sha256": "963b448387ac8d2e0f5a9fe2bd491dbf27504f2748308be683856a6d976c833a",
+        "git_blob": "6eef6c2548e7de869ed079f0ef4e237764869243"
+      },
+      "record_key": "historical_author_records.records.p35-prefix-partition-cancellation-attempt.md",
+      "original_identity": {
+        "bytes": 10616,
+        "LF": 158,
+        "sha256": "97991ac354b6a197328c52149ec0b4aa9304691d13ea3456b8508c9c2587dec7",
+        "git_blob": "c23a5c21496515bed421e982212eb7b801f8a9d6"
+      },
+      "commit": "6f6cab3242b246bdbd5736f7a11e0d06b87800ae",
+      "reviewer_scope": {
+        "reader": "/root/p38_nonauthor_review",
+        "whole_file_read": true,
+        "LF_read": [
+          [
+            1,
+            158
+          ]
+        ],
+        "use": "complete read; only PC1-PC3 exact original prefix and shifted mass are proof inputs; failed payment not adopted"
+      },
+      "boundary": "Only PC1-PC3 first-prefix identities, freshly reconstructed in SQ, are used. The archived failed payment remains unadopted; no live scratch dependency."
+    },
+    {
+      "label": "SD",
+      "path": "work/ns-source-determinant-retention.md",
+      "bytes": 19760,
+      "LF": 316,
+      "sha256": "9a73c6def4c45762af5547ca90b7f61d107bad0f8a096b8f73f509970270c6ff",
+      "git_blob": "4248598c0ce3b894f7a76a7e7ed284d4680b6de5",
+      "commit": "6f6cab3242b246bdbd5736f7a11e0d06b87800ae",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/6f6cab3242b246bdbd5736f7a11e0d06b87800ae/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-source-determinant-retention.md",
+      "reviewer_scope": {
+        "reader": "/root/p38_nonauthor_review",
+        "whole_file_read": false,
+        "LF_read": [
+          [
+            1,
+            160
+          ]
+        ],
+        "use": "selected read; SD1-SD4 factorial allocation and actual source/kernel conventions"
+      }
+    },
+    {
+      "label": "FD",
+      "path": "work/ns-common-prefix-source-disagreement.md",
+      "bytes": 21911,
+      "LF": 333,
+      "sha256": "13ded3d6fbaca035766c2a851257122d5b02a95e42c60407fe79a427639ed28a",
+      "git_blob": "67162bafa166810951aa1843934fef8871031039",
+      "commit": "6f6cab3242b246bdbd5736f7a11e0d06b87800ae",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/6f6cab3242b246bdbd5736f7a11e0d06b87800ae/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-common-prefix-source-disagreement.md",
+      "reviewer_scope": {
+        "reader": "/root/p38_nonauthor_review",
+        "whole_file_read": false,
+        "LF_read": [
+          [
+            1,
+            215
+          ]
+        ],
+        "use": "selected read; original finite measures, common density, L<=R and initial mass domination"
+      }
+    },
+    {
+      "label": "SP",
+      "path": "work/single-stop-prediction-budget.md",
+      "bytes": 19713,
+      "LF": 278,
+      "sha256": "b9022b9495f303ae29723f05b786a289a2e71f83c9c8601c136f0eef0bc9c0d9",
+      "git_blob": "53f06f1a5b5438ac2f6aaa1c2048e9e0642ecbb5",
+      "commit": "6f6cab3242b246bdbd5736f7a11e0d06b87800ae",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/6f6cab3242b246bdbd5736f7a11e0d06b87800ae/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/single-stop-prediction-budget.md",
+      "reviewer_scope": {
+        "reader": "/root/p38_nonauthor_review",
+        "whole_file_read": false,
+        "LF_read": [
+          [
+            1,
+            200
+          ]
+        ],
+        "use": "selected read; original synchronous policy and actual record; no whole SP reread claim"
+      }
+    },
+    {
+      "label": "IH",
+      "path": "work/ns-predictable-prefix-information.md",
+      "bytes": 26198,
+      "LF": 420,
+      "sha256": "dfc1b428c981d08ccbaad729e89b4584d65df1e51383f74f860dca982fe11a19",
+      "git_blob": "20a46f1520944cf769ff1b7f05be05c2660df841",
+      "commit": "6f6cab3242b246bdbd5736f7a11e0d06b87800ae",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/6f6cab3242b246bdbd5736f7a11e0d06b87800ae/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-predictable-prefix-information.md",
+      "reviewer_scope": {
+        "reader": "/root/p38_nonauthor_review",
+        "whole_file_read": false,
+        "LF_read": [
+          [
+            1,
+            180
+          ]
+        ],
+        "use": "selected read; actual original and proper changed-source law, nominal charges, positivity and answer kernels"
+      }
+    },
+    {
+      "label": "KS",
+      "path": "work/killed-source-critical-passage.md",
+      "bytes": 17637,
+      "LF": 146,
+      "sha256": "02442e4616a29df4418a4bb0e3f8c465c247ae44a659abf51932d4240da0e6eb",
+      "git_blob": "4a6364627a0be2342d4c55373f211c8c0470926e",
+      "commit": "6f6cab3242b246bdbd5736f7a11e0d06b87800ae",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/6f6cab3242b246bdbd5736f7a11e0d06b87800ae/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md",
+      "reviewer_scope": {
+        "reader": "/root/p38_nonauthor_review",
+        "whole_file_read": true,
+        "LF_read": [
+          [
+            1,
+            146
+          ]
+        ],
+        "use": "complete read; fixed-source/deletion passage, finite tilt and feasibility; ADS ancestry not recursively re-audited"
+      }
+    },
+    {
+      "label": "CR",
+      "path": "work/ns-likelihood-crossing-information.md",
+      "bytes": 24158,
+      "LF": 323,
+      "sha256": "44600a8e3c4ad24a9244f6006e6d233cbbbfd5aad317dfb9e3053f2b4d1486d8",
+      "git_blob": "1d0474096ce27079b33dad2f3cb36385c39ef168",
+      "commit": "6f6cab3242b246bdbd5736f7a11e0d06b87800ae",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/6f6cab3242b246bdbd5736f7a11e0d06b87800ae/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-likelihood-crossing-information.md",
+      "reviewer_scope": {
+        "reader": "/root/p38_nonauthor_review",
+        "whole_file_read": false,
+        "LF_read": [
+          [
+            1,
+            170
+          ]
+        ],
+        "use": "selected read; exact crossing-first observation and prospective covariance guard"
+      }
+    },
+    {
+      "label": "IM",
+      "path": "work/initial-gaussian-source-response.md",
+      "bytes": 20775,
+      "LF": 303,
+      "sha256": "64d693ccc44777172d3e1449c64e7a8e40a3f5ad7730210f38c0495f3666316c",
+      "git_blob": "dcce50b03e3d44554820b73cd6cbe53f2b8e82dd",
+      "commit": "6f6cab3242b246bdbd5736f7a11e0d06b87800ae",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/6f6cab3242b246bdbd5736f7a11e0d06b87800ae/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/initial-gaussian-source-response.md",
+      "reviewer_scope": {
+        "reader": "/root/p38_nonauthor_review",
+        "whole_file_read": false,
+        "LF_read": [
+          [
+            1,
+            105
+          ],
+          [
+            144,
+            204
+          ]
+        ],
+        "use": "selected read; exact same H, all-real Gaussian normalization and original-lattice exponential lower envelope"
+      }
+    },
+    {
+      "label": "HC",
+      "path": "work/ns-high-covariance-target-information.md",
+      "bytes": 24736,
+      "LF": 318,
+      "sha256": "2b9418ad9a321ed1e0336aa6ecf1652de9898a8faba852a011a17874ec537e8b",
+      "git_blob": "51892ecb052aeeb4425f578de005673434b52054",
+      "commit": "6f6cab3242b246bdbd5736f7a11e0d06b87800ae",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/6f6cab3242b246bdbd5736f7a11e0d06b87800ae/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-high-covariance-target-information.md",
+      "reviewer_scope": {
+        "reader": "/root/p38_nonauthor_review",
+        "whole_file_read": false,
+        "LF_read": [
+          [
+            1,
+            120
+          ]
+        ],
+        "use": "selected read; original source law, same H and inherited amplitude deficit relation"
+      }
+    }
+  ],
+  "primary_reading": {
+    "id": "PANIS_CRITICAL_LOCAL_CURRENT_MIXING",
+    "author": "Romain Panis",
+    "title": "The incipient infinite cluster of the FK-Ising model in dimensions d>=3 and the susceptibility of the high-dimensional Ising model",
+    "version": "arXiv:2406.15243v2",
+    "posted_date": "2025-11-27",
+    "url": "https://arxiv.org/html/2406.15243v2",
+    "theorem_interface": "Theorem2.5 fixed-local additive inner/outer and remote-endpoint replacement, d>=3,1<=t<=s, at most one near/far pair per nonempty color; Theorem3.1 direction-independent local current limit. Critical free nearest-neighbor unit-coupling zero-field law.",
+    "qualification": {
+      "Panis": "Romain Panis, arXiv:2406.15243v2, posted 2025-11-27. Journal publication status not verified.",
+      "primary_theorems_used": [
+        "Theorem 2.5 for one local-remote pair per nonempty color, 1<=t<=s, fixed-local additive mixing and endpoint replacement",
+        "Theorem 3.1 local current limit; no nonlocal IIC property or susceptibility application"
+      ],
+      "literal_source_proof_pass": false,
+      "recursive_primary_proof_review": false,
+      "root_correction": {
+        "display": "Panis (5.23)",
+        "observed_issue": "Printed inverse-connection maximum uses Lambda_m though u_i may lie in Lambda_M.",
+        "corrected_constant": "C_M=max_{w,v in Lambda_M} phi_{beta_c/2}(w<->v)^(-1)<infinity",
+        "verified_bound": "P_beta^{x_i u_i}(H_i)<=C_M phi_beta_c(boundary Lambda_M<->boundary Lambda_N)",
+        "limit": "m and M fixed first; N then grows. Positive finite-path lower bound and critical FK nonpercolation suffice.",
+        "authorship": "supplied by root, independently checked by this reviewer",
+        "no_uniformity_in_M": true
+      },
+      "adoption_requirement": "Retain this qualification alongside the exact frozen author intake. The word published in the author narrative does not certify peer-reviewed journal publication or a literal-error-free source proof.",
+      "not_used": [
+        "Panis Proposition3.3 in d=3",
+        "high-dimensional susceptibility",
+        "near-critical source average replacing original critical Gaussian marks",
+        "unrestricted multi-source single-color theorem",
+        "ADC d>=4 quantitative mixing rate in d=3"
+      ]
+    },
+    "root_primary_refs": [
+      "turn57view0",
+      "turn60view0",
+      "turn60view1",
+      "turn64view0"
+    ],
+    "reviewer_official_observation": {
+      "url": "https://arxiv.org/html/2406.15243v2",
+      "refs": [
+        "turn66view0",
+        "turn66view1",
+        "turn69view0",
+        "turn69view1",
+        "turn69view2"
+      ],
+      "actual_scope": "Initial returned introduction including complete model section1.1; find returns with Theorem2.5, Theorem3.1, and displayed (5.23). Full mathematical section reading used the exact local LaTeX-aware extractions recorded above.",
+      "failed_or_truncated_reads": "No failed web result used. One first combined SQ-ledger output was truncated; the entire SQ ledger was then reread alone without truncation."
+    },
+    "reader_records": [
+      {
+        "label": "P-S2",
+        "historical_cache_basename": "p37-primary-panis-S2.txt",
+        "containing_cache_identity": {
+          "bytes": 8527,
+          "LF": 349,
+          "sha256": "49cb7b2ef41a48ca4ec726e842f431e00e312202872f43ea8e56cc04a2069e19",
+          "git_blob": "548ac17f33d5f5e1a279a927f6d6715058062539"
+        },
+        "reviewer_scope": {
+          "reader": "/root/p38_nonauthor_review",
+          "whole_file_read": true,
+          "LF_read": [
+            [
+              1,
+              349
+            ]
+          ],
+          "use": "complete section extraction; current laws, Theorem2.5 full quantifiers, additive errors, sourced current/FK statement"
+        },
+        "cache_boundary": "Exact downloaded/extracted historical bytes and actual semantic scope, not a complete-paper read or runtime-file prerequisite. Fixed-version URLs below are the external source locators."
+      },
+      {
+        "label": "P-S3.1",
+        "historical_cache_basename": "p37-primary-panis-S3.SS1.txt",
+        "containing_cache_identity": {
+          "bytes": 7178,
+          "LF": 220,
+          "sha256": "eec966bab717e7a747636e75658fa8c272975e8f77d6ac6ff3ffdecd63c36a74",
+          "git_blob": "6c2ee8a31c14e5f16eeadf5ce7ac18658495dbcb"
+        },
+        "reviewer_scope": {
+          "reader": "/root/p38_nonauthor_review",
+          "whole_file_read": true,
+          "LF_read": [
+            [
+              1,
+              220
+            ]
+          ],
+          "use": "complete section extraction; Theorem3.1 local limit and proof; Proposition3.3 d>=4 boundary unused"
+        },
+        "cache_boundary": "Exact downloaded/extracted historical bytes and actual semantic scope, not a complete-paper read or runtime-file prerequisite. Fixed-version URLs below are the external source locators."
+      },
+      {
+        "label": "P-S5",
+        "historical_cache_basename": "p37-primary-panis-S5.txt",
+        "containing_cache_identity": {
+          "bytes": 20382,
+          "LF": 740,
+          "sha256": "27eafaf3b0ccdb76467b3fa3d6fc5d5a2220030dd1a08c7c761408e720927593",
+          "git_blob": "4ee3c2398f108813eff68d651ee982056bf366ea"
+        },
+        "reviewer_scope": {
+          "reader": "/root/p38_nonauthor_review",
+          "whole_file_read": true,
+          "LF_read": [
+            [
+              1,
+              740
+            ]
+          ],
+          "use": "complete section extraction; mixing proof and dependency boundary; literal (5.23) requires root finite-box correction"
+        },
+        "cache_boundary": "Exact downloaded/extracted historical bytes and actual semantic scope, not a complete-paper read or runtime-file prerequisite. Fixed-version URLs below are the external source locators."
+      },
+      {
+        "label": "P-S4.2",
+        "historical_cache_basename": "p37-primary-panis-S4.SS2.txt",
+        "containing_cache_identity": {
+          "bytes": 19023,
+          "LF": 598,
+          "sha256": "f918db27add9235ce2c9ccab52cccedea7f03406bdfecc4fbb6f626a3314464d",
+          "git_blob": "be51d5d15ee6c119125d48e9c0b0d129dc7702aa"
+        },
+        "reviewer_scope": {
+          "reader": "/root/p38_nonauthor_review",
+          "whole_file_read": false,
+          "LF_read": [
+            [
+              1,
+              181
+            ]
+          ],
+          "use": "selected section extraction; backbone Definition4.5, Proposition4.6 and adjacent context; remainder unread"
+        },
+        "cache_boundary": "Exact downloaded/extracted historical bytes and actual semantic scope, not a complete-paper read or runtime-file prerequisite. Fixed-version URLs below are the external source locators."
+      },
+      {
+        "label": "A-v4-text",
+        "historical_cache_basename": "p37-primary-adc-1912.07973v4.txt",
+        "containing_cache_identity": {
+          "bytes": 204800,
+          "LF": 3082,
+          "sha256": "8a6edd9a351f0f6094344c450d1cc56f0e8559bc75cfb43a3286065f6286bde6",
+          "git_blob": "f88bcec9cc64fde55926c7dc5fcf0fdc467b7481"
+        },
+        "reviewer_scope": {
+          "reader": "/root/p38_nonauthor_review",
+          "whole_file_read": false,
+          "LF_read": [
+            [
+              1261,
+              1299
+            ],
+            [
+              1412,
+              1465
+            ],
+            [
+              1753,
+              1834
+            ],
+            [
+              1943,
+              2001
+            ],
+            [
+              2022,
+              2347
+            ]
+          ],
+          "use": "selected extraction; MMS/Prop5.1, finite-test Prop5.3 statement, regular scales Def5.11/Thm5.12 proof, Thm6.4 discussion, complete section6.2; not whole paper or complete spectral appendix"
+        },
+        "cache_boundary": "Exact downloaded/extracted historical bytes and actual semantic scope, not a complete-paper read or runtime-file prerequisite. Fixed-version URLs below are the external source locators."
+      }
+    ],
+    "ADC_scope": "ADC arXiv1912.07973v4 Theorem6.4 and section6.2 quantitative d>=4 result remain dimensionally restricted. Exact author/reviewer reading scopes in frozen records; no d3 rate imported.",
+    "ADC_url": "https://arxiv.org/pdf/1912.07973v4",
+    "original_caches_identity_only": [
+      {
+        "identity": {
+          "path": "/workspace/scratch/f437ce306642/p37-primary-panis-2406.15243v2.html",
+          "bytes": 1230347,
+          "raw_LF": 4033,
+          "sha256": "ae8076fd4b2c30990865102fe99a3b0ec7b4618efe2b038ad4f12c1e606f9b0c",
+          "git_blob_sha1": "35cfc35c11db883caebfce61a05c3bb2bab9d1a1"
+        },
+        "whole_paper_read": false,
+        "purpose": "containing cache identity; semantic scope in fresh_reading"
+      },
+      {
+        "identity": {
+          "path": "/workspace/scratch/f437ce306642/p37-primary-adc-1912.07973v4.pdf",
+          "bytes": 1205895,
+          "raw_LF": 12856,
+          "sha256": "8e50a8e584fad06ec6ea6b2e7a6fb896833620b8d4f70f9ceae0e3ce4cbc73ee",
+          "git_blob_sha1": "5158da91e425453b89c370cae83b8f69af2e58d3"
+        },
+        "whole_paper_read": false,
+        "purpose": "containing PDF identity; actual reading was listed text extraction scopes"
+      }
+    ],
+    "live_scratch_dependency": false
+  },
+  "reassessment": "P37 and P38 remain auxiliary to original active capture/source-information. Fixed odd ratios and a second-query subclass do not upper-pay the actual remaining multi-source determinant or cumulative information. Continue one direct attempt to compare actual fixed two-window colored laws and fixed original prefixes; this future attempt is not part of P38 PASS. A positive terminal probe/cost payment remains the alternative within the same original route. O1–O5 all open.",
+  "challenger": "Unchanged fixed-L original unconditioned plane q, unnormalized dense submeasure, fine-count KL including overflow, outer-volume then R then L. No new challenger theorem or route."
+}

@@ -1,0 +1,118 @@
+{
+  "unit": "Ising 3.3.1",
+  "batch": "P38",
+  "status": "reviewed_content_prepared_not_yet_published",
+  "baseline": "9d7a97e419f894315d7f5bdb63cc441cda47dfc8",
+  "baseline_tree": "9658c00a29cbe8fb988defb3e9c86efb1c2a1e2e",
+  "previous_receipt": "6f6cab3242b246bdbd5736f7a11e0d06b87800ae",
+  "own_canonical_files_verified_before_edit": 1311,
+  "proofs": {
+    "LM": {
+      "path": "work/fixed-local-odd-source-ratios.md",
+      "bytes": 15859,
+      "LF": 180,
+      "sha256": "badbeb87e80d972357b5bf9c1b235ce0c6968867b7933116583e58cae01f94ae",
+      "git_blob": "98b11a9ef4697a607c35f89daeab499b2c3cc29a"
+    },
+    "SQ": {
+      "path": "work/ns-second-query-source-disagreement.md",
+      "bytes": 17959,
+      "LF": 257,
+      "sha256": "5c924747e8d423c3f3aef96fdc068c2e7b36545a3830d7a69ae56bb214a708d7",
+      "git_blob": "4ab6a1d14264f2795101651b15ae350133ba8fc7"
+    }
+  },
+  "proof_review": "work/review-p38-local-mixing-and-second-query.md",
+  "proof_review_record": "input/peer-audits/p38-proof-review.json",
+  "primary_qualification": {
+    "Panis": "Romain Panis, arXiv:2406.15243v2, posted 2025-11-27. Journal publication status not verified.",
+    "primary_theorems_used": [
+      "Theorem 2.5 for one local-remote pair per nonempty color, 1<=t<=s, fixed-local additive mixing and endpoint replacement",
+      "Theorem 3.1 local current limit; no nonlocal IIC property or susceptibility application"
+    ],
+    "literal_source_proof_pass": false,
+    "recursive_primary_proof_review": false,
+    "root_correction": {
+      "display": "Panis (5.23)",
+      "observed_issue": "Printed inverse-connection maximum uses Lambda_m though u_i may lie in Lambda_M.",
+      "corrected_constant": "C_M=max_{w,v in Lambda_M} phi_{beta_c/2}(w<->v)^(-1)<infinity",
+      "verified_bound": "P_beta^{x_i u_i}(H_i)<=C_M phi_beta_c(boundary Lambda_M<->boundary Lambda_N)",
+      "limit": "m and M fixed first; N then grows. Positive finite-path lower bound and critical FK nonpercolation suffice.",
+      "authorship": "supplied by root, independently checked by this reviewer",
+      "no_uniformity_in_M": true
+    },
+    "adoption_requirement": "Retain this qualification alongside the exact frozen author intake. The word published in the author narrative does not certify peer-reviewed journal publication or a literal-error-free source proof.",
+    "not_used": [
+      "Panis Proposition3.3 in d=3",
+      "high-dimensional susceptibility",
+      "near-critical source average replacing original critical Gaussian marks",
+      "unrestricted multi-source single-color theorem",
+      "ADC d>=4 quantitative mixing rate in d=3"
+    ]
+  },
+  "original_obligations": {
+    "O1": "open",
+    "O2": "open",
+    "O3": "open",
+    "O4": "open",
+    "O5": "open"
+  },
+  "mathematical_programs": "None; complete independent analytic review.",
+  "validation": {
+    "current_source": {
+      "blob_pins_checked": 804,
+      "dependency_paths_checked": 809,
+      "records_read": 121
+    },
+    "indexed_files": 1320,
+    "local_markdown_links_checked": 3129,
+    "materialized_markdown_files_checked": 515,
+    "mode": "full_checkout",
+    "negative_controls": [
+      "direct promotion through CJN7",
+      "transitive promotion through raw monotonicity",
+      "dependency cycle",
+      "unknown dependency",
+      "missing proof path",
+      "duplicate identifier",
+      "empty active route",
+      "empty challenger",
+      "missing current proof",
+      "unqualified current record",
+      "unknown supplemental dependency",
+      "duplicate supplemental identifier",
+      "supplemental dependency cycle"
+    ],
+    "passed": true,
+    "registry": {
+      "claims": 251,
+      "claims_requiring_flagged_source": [
+        "DENSE_COUNT_ENTROPY_CONDITIONAL_RECOVERY",
+        "ENTROPY_CONDITIONAL_REFLECTED_RECOVERY",
+        "ORDINARY_FOLD_POSITIVITY_CONDITIONAL_AMPLITUDE"
+      ],
+      "current_records": 121,
+      "declared_dependency_edges": 714,
+      "declared_path_references": 889,
+      "obligations": 5,
+      "sources": 66,
+      "supplemental_claims": 44,
+      "supplemental_sources": 3,
+      "unresolved_supplemental_dependencies": [
+        "COLORED_REPRESENTATION",
+        "CRITICAL_BUBBLE",
+        "GHS_POSITIVE_FIELD",
+        "GKS_FINITE",
+        "MMS"
+      ]
+    },
+    "scope": "Declared metadata, materialized links, source pins and exact recovery bytes only. No analytic-proof certification or completeness of declared dependencies is claimed.",
+    "verified_recovery": {
+      "groups": 10,
+      "members": 46
+    }
+  },
+  "publication": null,
+  "readbacks": null,
+  "validation_note": "The first full structural check passed. This is distinct from the completed independent analytic review and does not certify proofs or completeness of declared dependencies."
+}
