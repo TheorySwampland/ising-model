@@ -1,0 +1,131 @@
+{
+  "schema": "ising3.3.4.local-execution-interruption.v1",
+  "unit": "Ising 3.3.4",
+  "observation": {
+    "observed_at_utc": "2026-10-09 14:52:04 UTC",
+    "root_cell_783": {
+      "operation": "prepare root metadata helper and invoke B45 formal submission verification",
+      "observed": "no returned output before stop",
+      "terminal": "functions cell terminated",
+      "underlying_write_or_process_completion": "UNKNOWN; must inspect existing filesystem read-only before retry"
+    },
+    "root_cell_787": {
+      "operation": "read-only pwd",
+      "observed": "pending without output then terminal error",
+      "terminal": "CreateProcess failure",
+      "error_code": "409 Conflict, environment_offline",
+      "error": "Environment is not connected",
+      "command_execution": false
+    },
+    "local_frozen_artifacts": "retain prior verified identities and actual reads; no reconstruction or overwrite",
+    "B45_final_submission_verification": null,
+    "B45_root_formal_readback": null,
+    "B45_final_transcription": null,
+    "B45_publication": null,
+    "recovery_method": "GitHub plugin and root-authored in-memory UTF8/tree/digest metadata; no local execution",
+    "original_problem": "OPEN",
+    "mathematical_programs": 0,
+    "received_helper_executions": 0
+  },
+  "immutable_remote_baseline": {
+    "completed_at_utc": "2026-10-09 14:48:29 UTC",
+    "main": "930260c71d867bb1cb3b36b2f5df2ac2db47922b",
+    "root_tree": "4ba4e3fc2705936dfa13dc821518d66c9fc70146",
+    "entries": 15457,
+    "leaves": 14110,
+    "directories_checked": 1348,
+    "failures": [],
+    "own_leaves": 985,
+    "own_exact_against_B45_intake": true,
+    "AGENTS_unchanged": true,
+    "storage": "functions memory only; no filesystem read/write claim",
+    "mathematical_programs": 0,
+    "received_helper_executions": 0
+  },
+  "latest_completed_numbered_batch": {
+    "batch": 44,
+    "research_commit": "adfbc2d79f6cc14525b624b97d381475429a76b0",
+    "receipt_commit": "08091e6f325d08298c23ae995aba199da318c1b2",
+    "whole_research_bodies_verified": 26,
+    "research_bytes": 3308132,
+    "receipt_bytes": 64736,
+    "status": "completed and verified before the service interruption; prior actual record retained",
+    "checkpoint_identity": {
+      "name": "batch44-final-readback.json",
+      "bytes": 43295,
+      "LF": 976,
+      "CR": 0,
+      "git_blob": "17918d44501142ff083cd4f98d32338947e2cef9",
+      "sha256": "a80657ff70bce697a7f94364afa575a614cc576be891a56f9c5cca83d19bdd22"
+    }
+  },
+  "B45": {
+    "intake_commit": "e55394c4b27958fbcb929ebb9896a42913bc5fd9",
+    "intake_own_leaves": 985,
+    "status": "formal files and navigation previously assembled; final root submission verification outcome UNKNOWN, formal root readback and final transcription not completed",
+    "formal_identities": [
+      {
+        "path": "output/batch-45.md",
+        "bytes": 19435,
+        "LF": 237,
+        "CR": 0,
+        "git_blob": "1b005483a6c3f28c62afe395f7599478cb2d8de4",
+        "sha256": "7b8cb1d9a04a84d40a779dc1468b151c99f7235fb6061306ae574020e9395e49"
+      },
+      {
+        "path": "input/batch45-source.json",
+        "bytes": 142441,
+        "LF": 2553,
+        "CR": 0,
+        "git_blob": "55260174405684914e6fbafa8a67c033ec786b9f",
+        "sha256": "2b0792ed694624d830b43946ed2d0604418e82a7e9612ea666334743a9ea171e"
+      },
+      {
+        "path": "input/remote-main-intake-batch45.md",
+        "bytes": 3521,
+        "LF": 39,
+        "CR": 0,
+        "git_blob": "74912711d18b22d0d373b099282095350cc5ed16",
+        "sha256": "3a719f754a628dc51d754ae0cdfa318728bc85f70da45cec83dfb743e89c1028"
+      },
+      {
+        "path": "input/adoption-scope-batch45.md",
+        "bytes": 3306,
+        "LF": 24,
+        "CR": 0,
+        "git_blob": "0777ee181ff519325126e9c67a95d2feba31b919",
+        "sha256": "2646354f317c8f94ce061e661fb7276fc1b0dd82999b4a7b9126f5390929597c"
+      }
+    ],
+    "identity_scope": "previous successfully generated identities; no current filesystem reread or new whole-body validation claimed",
+    "final_transcription": "audit_scale read formal237/map39/scope24, original QSW267/review123 and all new navigation strings; final metadata and root readback binding pending",
+    "published_at_remote_930": false,
+    "reconstruction_attempts": 0,
+    "followup": "Inspect existing files read-only after execution is restored, resolve cell783 actual output state, then complete root verification and independent final transcription."
+  },
+  "B46": {
+    "status": "APC original6 plus source preparation3 and report draft2 previously frozen; root proof/review and stage1 metadata completed; current intake, formal assembly and publication not completed",
+    "root_stage1_identity": {
+      "name": "batch46-apc-root-stage1-verification.json",
+      "bytes": 8272,
+      "LF": 184,
+      "CR": 0,
+      "git_blob": "b36998ec4b85d9b4d11f8554dac34d242d4ade57",
+      "sha256": "105f910802178ac0d82e21111c0d9e07921a819437012db48150f7c391e384f4"
+    },
+    "source_preparation_root_reading": null,
+    "draft_root_reading": null,
+    "current_intake": null,
+    "publication": null,
+    "reconstruction_attempts": 0,
+    "identity_scope": "retained actual earlier freezes and root stage1; no present disk recovery claim"
+  },
+  "boundary": {
+    "new_checkpoint": "separate new research files and a separate actual receipt; earlier unit files remain unchanged",
+    "later_numbered_publication": "must incorporate this separately published checkpoint in a fresh current tree, preserving its files and all other units",
+    "permission": "user already authorized continued research and natural-batch commits in this unit",
+    "original_problem": "OPEN",
+    "mathematical_programs": 0,
+    "received_helper_execution": 0
+  }
+}
