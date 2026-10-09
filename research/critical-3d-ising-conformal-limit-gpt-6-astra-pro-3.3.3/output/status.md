@@ -2,6 +2,16 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
+## LM/IT 接续：局部相遇与无限交集
+
+[LM主稿](../work/gaussian-mixed-local-iic-meeting.md)/[全审](../work/review-gaussian-mixed-local-iic-meeting.md)在原pi_R²标记律及各自独立真空下，把回返误差压到λ_R/R³相对强度，得到某固定M₀内两条内部路径相遇≥cϑ_R。ϑ_R=λ_R²/(R³b_R)与旧SCC比值可比，不是新非退化输入；ϑ正下界仍未付。
+
+[IT主稿](../work/unique-infinite-iic-component-and-almost-sure-intersections.md)/[全审](../work/review-unique-infinite-iic-component-and-almost-sure-intersections.md)用CK/DV/EH证明原IIC只有一个无限分量，用Panis三维混合、全存活无限分支的raw-tail代表及旧BI正概率证明：每对固定根的两个独立pair-plus-vacuum IIC有无限交集a.s.。原完整Gaussian标记混合的全局参考I_R=1；MI减法成为δ_R≥1−Ω_R(M)−E_R(M)−Γ_R，三项费用均未自动支付。
+
+Transport唯一作者LM/Foundation完整非作者全审；Foundation唯一作者IT/Transport完整非作者全审。两者各在候选前独立旧准备先冻，各自祖先角色完整披露；不得把交叉分工计作祖先独立票。Root只问题协调，完整接收557LF/0新root票，另自读Panis固定v2采用327renderer行含完整§5，不继承其他阅读计数。130原生文件与四canonical均原串，数学程序及received helper0。
+
+[报告](continuation-iic-local-infinite-meetings-2026-10-09.md)、[审计](../input/iic-local-infinite-meetings-source-audit.md)、[清单](../input/iic-local-infinite-meetings-source-manifest.json)、[原件](../input/iic-local-infinite-meetings/README.md)、[上一DV/EH实际回执](../input/iic-local-infinite-meetings/deleted-domain-iic-histories-publication-receipt.json)。不声称bare两IIC交集、一端性、uniform宏观相遇率或原非Gaussian共形目标已闭合；旧后台全停未知。
+
 ## DV/EH 接续：删除图分量与原 IIC 历史
 
 [DV主稿](../work/boundary-pinning-and-deleted-domain-vacuum-finiteness.md)/[全审](../work/review-boundary-pinning-and-deleted-domain-vacuum-finiteness.md)用有限boundary-to-ghost比较及强pinning给任意确定保留图的双真空逃逸≤m_L(x)²，故全部分量a.s.有限、固定物理标记完整记录TV收敛。它不假定current支持序，也不提供m_L速率或全current Gibbs唯一。

@@ -1,0 +1,91 @@
+# Complete nonauthor review: boundary pinning and deleted-domain vacuum finiteness
+
+Ising 3.3.3. Reviewer /root/new_unit_intake. Sole DV author foundation_audit. **Verdict: PASS for DV-v1, all 155 LF, DV1–15, all unnumbered claims, provenance and limits, and the ten review-request items. Mandatory mathematical, scope, limit-order and attribution corrections: zero.** This adds one complete DV review and zero ancestor votes. The original non-Gaussian conformal-limit problem remains OPEN.
+
+## 1. Exact subject and independent role
+
+The reviewed main is `boundary-pinning-and-deleted-domain-vacuum-finiteness.md`, 13161 B / 155 LF / 0 CR, SHA256 `ac89c09c283a709d967d6aad9de31c5eb2172cc5b5d31facbf3c18e6401d61fa`, Git blob `b73250b32e6afa037988ba5b60b5c078e8dd703a`. The author packet has 22 files / 21 bound, freeze SHA256 `387b01dc6e82e7de65869d13a705d53aa91b24bf090f49530f11d550364d8593`. All original identities and the full inventory were verified and archived unchanged.
+
+My independent 21-file old-source preparation froze before receipt of any DV formula, manuscript, request or contribution ledger: SHA256 `88c16ca4bd389f394244e154aaa8772c26c1babf0119cbdcfc675537875cbe85`. I supplied no ghost construction, estimate, repair or proof step. Root assigned the question and received the author's progress but is not a DV coauthor or reviewer. The author's own earlier preparation is a separate object with a separate reading record.
+
+I previously fully reviewed UC, CK, AR and GM and authored other work including CP/HC/RM/FUI/SX/RS. Those roles are retained without additional votes. CK was part of my old-source preparation, not an input the DV author claimed to have read. This review does not retroactively attribute the new boundary argument to CK or convert either author's independent derivation into a shared proof. The author ledger's upstream roles remain disclosed; same-name parallel researchers are not merged.
+
+The eight direct old UC/FE/ID/AR main/review strings total 1346 LF. Within my preceding preparation, FE's 215 LF were freshly read completely, UC/ID/AR supplied another 327 selected fresh LF, and 804 LF were disjoint retained complete reading. The additional CK main/review are context only: 312 LF, of which 218 were fresh and 94 retained. Thus the entire unchanged preparation still has its exact 760 fresh + 898 retained = 1658 LF scope. Eight author-source copies match the corresponding independently read copies. No author's reading count is inherited.
+
+## 2. DV1–4: model, normalizations and finite target
+
+H is an arbitrary deterministic retained vertex/edge subgraph of the original nearest-neighbor critical cubic lattice. Edges retain beta_c, omitted edges are absent, and holes are free. H need not be homogeneous, connected or infinite. The current law means the finite-free-exhaustion integer law, not an arbitrary current Gibbs specification. Isolated retained roots remain singleton components. Two colors are sampled independently.
+
+UC supplies the original ambient critical plus magnetization m_L(x) tending to zero at every fixed x and the unique free spin limit on every H. It supplies no rate and no current component conclusion by itself. The new proof must therefore establish a finite escape estimate before passing a growing connectivity event, which it does.
+
+The normalized spin partition in DV3 is exactly the vacuum factorial-current sum: expansion followed by the normalized spin average retains precisely even vertex degrees. Removing or adding an isolated zero-coupling vertex leaves that partition unchanged. These conventions make all vertex-complement ratios below correct without powers of two. In the finite auxiliary graph, couplings may be arbitrary nonnegative finite values; they are not required to equal beta_c until Section 3.
+
+DV4 concerns the positive union of two independent vacuum currents hitting a finite vertex set B. A retained x in B connects by the trivial path and has pinned magnetization one. Empty B gives zero hitting probability and zero finite zero-field magnetization. The substantive proof can thus assume x outside nonempty B. It is a set-hitting bound rather than a fixed-two-point limit statement.
+
+## 3. DV5–7: complete components and only ghost-edge comparison
+
+Adjoin a new vertex g joined to each b in B by an edge of coupling h. At h=0 all new counts vanish and the isolated ghost changes no partition, so the law on the old graph is exactly the original pair law.
+
+On a complete x-component S avoiding B, the ghost cannot belong to S: every path to g would first visit a vertex of B. All crossing counts of both colors are zero. Restricting to S leaves two sourceless currents whose union is connected on S, with common unnormalized coefficient W(S). The exterior consists of two unrestricted vacuum currents in G_h minus S. Thus that component atom has probability W(S) times the square of the displayed exterior/full partition ratio. Summing over the finitely many S proves DV5. W(S) is nonnegative and independent of h because S contains neither B nor g. The singleton with no internal edges has weight one; disconnected impossible sets have weight zero.
+
+For any positive partition ratio its logarithmic derivative along the common ghost coupling is the sum of the b-g correlations in the graph with S removed minus those in the full graph. Both endpoints b and g remain in the numerator graph. Embed deleted vertices as isolated zero-coupling spins and increase their omitted ferromagnetic interactions: zero-field spin GKS gives each numerator correlation at most the denominator correlation. Hence each derivative in DV6 is nonpositive, including by continuity at h=0.
+
+The coefficients W(S) do not vary in this operation. Therefore the finite sum of avoidance masses decreases with h, proving DV7 for hitting B. This proof would not remain the same if internal edges of S were changed, because their coefficient could change. It does not assert stochastic order of the current support, current FKG or arbitrary graphwise connectivity monotonicity. All ordering used here is a spin correlation inequality for two finite zero-field graphs.
+
+## 4. DV8–10: exact square, zero-edge error and strong pinning
+
+Finite-current switching equates the product of the two xg-source partition sums with the double-vacuum sum restricted to x and g being connected. The connection is automatic under either xg-source current on the finite graph. Dividing by the squared vacuum partition gives DV8 with exactly the squared spin correlation. This is used only in the finite augmented graph, so it makes no assumption about infinite source components.
+
+For a fixed ghost edge bg, requiring its count to be zero in one vacuum current leaves exactly the partition of the graph with that edge deleted. Independence of the two colors squares the ratio. The single-edge spin expansion gives Z(G_h)=Z(G_h^(b)) cosh(h)[1+tanh(h) times the deleted-edge b-g correlation]. The latter correlation is nonnegative by finite ferromagnetic GKS, so the squared zero-count probability is at most sech²(h). This is absence of integer current, not merely an even parity condition; no missing cosh factor is present.
+
+If every ghost edge is positive in the union, then visiting any b in B permits a continuation to g, and conversely any path from x to g first reaches B. Thus the two connection events can differ only if at least one ghost edge has zero count in both colors. Their probability difference is bounded by the sum of the individual zero-edge probabilities. No independence among these edge events is needed. Combining that union bound with DV7 and DV8 gives precisely the plus sign and factor |B| in DV10.
+
+The final strong-pinning passage is entirely a finite spin calculation. At fixed finite G,B, as h grows the spin mass outside sigma_b=sigma_g for every b tends to zero. Conditional on sigma_g=+1, the limiting law of the remaining old spins is exactly the original Ising law with B fixed plus. Global spin flip shows E(sigma_x sigma_g)=E(sigma_x conditional sigma_g=+1), including before the limit. It follows that the correlation tends to m_G^(B+)(x), while |B| sech²(h) tends to zero. This proves DV4. No infinite-coupling current law, joint edge independence or limiting partition at infinite h is invoked.
+
+## 5. DV11–12: retaining arbitrary inner holes
+
+Fix H and an ambient cube. D contains the retained vertices inside it, and B consists of the retained outside vertices adjacent to D by an H edge. Nearest-neighbor locality puts B in the next cube and makes it finite. A finite free G contained in H and containing the specified retained geometry through that next cube has exactly the same possible first exits from D. A positive path from x out of the cube first hits B; conversely reaching B is already an escape.
+
+When all B spins are pinned plus, every interaction from D to the remaining outside graph passes through those fixed spins. Integrating the outside spins thus produces only a multiplicative constant independent of the spins in D. The law in D has its actual retained internal couplings and the nonnegative fields beta_c times the number of retained neighbors in B, exactly DV11. Connectivity of D or G is unnecessary. If B is empty there is no exit and every finite free unpinned component has zero magnetization.
+
+Embedding the missing vertices of the ambient cube as isolated spins changes no retained-site law. Increasing the missing internal couplings and the missing plus-boundary fields to the full ambient cube uses only nonnegative ferromagnetic increments. Spin GKS bounds the pinned magnetization at x by m_L(x). Both are nonnegative. Squaring preserves this order, so DV4 proves the finite-volume escape bound DV2 uniformly over the stated outer graphs.
+
+This is precisely where arbitrary missing edges inside the observation cube are addressed. The argument does not hold them fixed at full-lattice values as the older FE reflected screen does; it handles them after finite boundary pinning on the spin side. The component coefficients in DV5 were never silently held constant during these internal spin comparisons.
+
+## 6. DV13–14: actual local integer-current law
+
+Fix finitely many retained edges F and their counts k. Removing their interactions from the remainder of the current expansion leaves boundary partial k. The corresponding normalized spin expectation is the numerator displayed in DV13, with the product beta_c^k/k! outside. The empty-source normalization is exactly one. The finite spin observable is bounded and depends only on the endpoints of F, so UC's actual free-spin convergence gives a pointwise limit of every integer-vector probability, independent of exhaustion.
+
+The derivative/count-shift identity gives the mean current on a retained edge as beta_c times its spin two-point function, at most beta_c. Summing the finite number of coordinate bounds yields tightness on N^F. Consequently the nonnegative pointwise limits have total mass one; on this countable discrete space the probability vectors converge in total variation. Marginal consistency follows by this tightness and convergence when enlarging F. The countable product extension defines the actual free current law, with zero on omitted edges.
+
+A retained vertex has finite degree. Once its star is observed, the finite-volume parity constraint is a finite-coordinate event. Local TV therefore carries zero source at that vertex into the limit; countably many vertices give the constraint simultaneously. Independence of the two colors passes by the product-marginal TV inequality. Neither this construction nor its free-exhaustion uniqueness claims uniqueness among arbitrary infinite-current Gibbs laws.
+
+These are FE's local-count and truncation mechanisms, with the required spin limit now available on every H. They agree with the already reviewed CK vacuum local-kernel interface known to this reviewer; the author did not claim to have read CK. No new current-kernel priority or extra ancestor vote is assigned. The new nonlocal estimate is proved above rather than imported from CK's explicitly unpaid boundary.
+
+## 7. First exit, all components and complete-record TV
+
+For a fixed cube, let F_L be the retained edges with at least one endpoint inside it. This is finite. Any path escaping the cube has a first-exit initial segment entirely in F_L. Conversely such a positive first-exit segment witnesses escape. Thus the actual escape event is determined by the finite two-color count vector on F_L; it is not merely approximated by an unspecified fixed-pair connection. The local TV convergence passes the already uniform finite escape bound to Q_H^(00), giving DV2.
+
+For fixed retained x, these exit events decrease as the cubes grow. Their intersection is the event that C_x is infinite: every finite vertex set is eventually inside a cube, and an infinite subset of the locally finite lattice cannot remain inside a finite cube. Continuity from above and m_L(x) tending to zero prove that the x-component is finite almost surely. There are countably many retained vertices, hence all components are finite on one probability-one event for this deterministic H. This is not a simultaneous coupling of uncountably many graph masks.
+
+Take a fixed finite list of physical marks, ignoring absent coordinates according to the manuscript's convention. At a fixed containing cube, either every component meeting a mark stays inside or the truncated record is cemetery. This decision and, on success, every internal count of both colors and the marked connectivity data are functions of F_L. Data processing of local-count TV therefore gives TV convergence of the truncated records. Repeated labels and isolated roots are included without changing the error bound.
+
+By the union bound, in each finite outer law and the infinite law the probability that truncation alters the record is at most the sum of m_L(x)² over present marks. Duplicated marks can either be removed from that union or harmlessly overcounted. The triangle inequality bounds the full-record TV distance by the truncated distance plus the two truncation probabilities. Taking the outer exhaustion first at fixed H,L,M, and then increasing L, makes every term vanish. Full records lie in a countable space of finite embedded vertex sets, finite integer vectors and labels, as claimed.
+
+This is full marked-component record TV for fixed marks and fixed H. It is not full infinite-current configuration TV, a growing-observer estimate, a moving-source result or a uniform magnetization rate. Finite graphs, disconnected components, no-exit geometry and an empty retained mark list have their stated trivial interpretations.
+
+## 8. Source provenance and independent bounded primary check
+
+UC supplies the spin approximation and critical magnetization input; FE supplies complete-component factoring, partition differentiation and local integer-record methods; ID retains its finite-hole positive-conditioning scope; AR's Gaussian-return result is context only. The new finite contribution is the ghost-edge-only avoidance comparison, explicit zero-count error and strong-pinning reduction, followed by the arbitrary-inner-geometry application. No conditioning on infinitely many zero-current edges is used.
+
+I independently retrieved the three specified official arXiv sources in two batched web calls and read the bounded ranges listed in primary-scope-and-hashes.json: Klausen v2 renderer0–110, HJK v2 166–209, and HK v1 32–61, totaling185 renderer lines. The Klausen unversioned PDF response explicitly carries the v2 footer. It states the fixed-pair square identity and distinguishes several monotonicity notions; it is not a source of general support monotonicity for this proof. HJK Proposition3 uses a conditional single current at coupling2J on an agreement graph; this is not a domination by one original FK sample. HK Theorem1.1 and Corollary1.2 retain transitivity, amenability and the ambient one-ended hypothesis. They are not applied to arbitrary H.
+
+These bounded checks support the manuscript's attribution statements only. I did not read their complete proofs or whole papers, reproduce their experiments, inspect PDF images, or use them as hidden premises of DV4. Their complete tool returns stay in an excluded external scratch cache; the review packet stores only URL/version/ranges and exact response/selected-text hashes. No original PDF binary hash or literature-absence claim is made. The earlier ADS preparation retains its own exact selected scope, without turning another agent's reading into mine.
+
+## 9. Execution, remaining limits and verdict
+
+The author-side correction of a missing addition sign in DV10 occurred before its first freeze and is disclosed. The delivered main has the correct sign; no reviewer revision is needed. Its22 original files and my21 independent preparation files remain byte-identical. A guessed author-ledger path did not exist and was resolved by listing and reading the actual contribution-and-execution.md; no missing semantic range is counted.
+
+Every new mathematical assertion was reconstructed analytically. No mathematical program, symbolic check, enumeration, simulation or received helper was executed. Review metadata used three selfwritten uv invocations: the first passed all source identities but failed while grouping a multi-page web response by source; a corrected second prepare succeeded, and final freeze is the second successful invocation. The precise failure/repair is recorded separately. No author or prior frozen file was changed by that repair. Archived helper scripts are never executed.
+
+The accepted result supplies the claimed deterministic arbitrary-deletion two-vacuum finiteness and fixed-mark full-record TV, with the qualitative uniform escape bound m_L(x)². It gives no rate for m_L, no all-current-Gibbs uniqueness, no general FK support domination, no three-or-more-current analogue, no moving sourced-current bound or original Gaussian amplitude/collision payment. It does not identify a selected spin posterior or establish the original conformal scaling limit. **Final verdict: PASS, zero mandatory corrections; one DV review only.**
