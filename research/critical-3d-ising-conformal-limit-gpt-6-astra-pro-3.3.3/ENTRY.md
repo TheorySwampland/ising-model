@@ -12,6 +12,8 @@
 
 证明完整联合命题，或给出针对确切模型与量词的严格否定。初始优先推进从实际临界格点模型推出共形协变的机制；依据证明与反例自主调整路线。条件定理、有限模型检验、算符代数约化均须标明其尚未解决的格点输入。
 
+第100批完成 [PFT](work/complete-posterior-fourth-tensor-and-small-strength-budget.md) 及[完整非作者独审](work/review-complete-posterior-fourth-tensor-and-small-strength-budget.md)：每个固定实尺度，原完整 Gaussian 观察的后验四阶张量以明确 \(75/26\) 尾界强 \(L^2(\Omega;\ell^2)\) 收敛，PF17 的下极限等于完整预算；同一既定 SQ、小固定强度范围内，有限窗口上确界与完整 \(\mathcal Q_4\) 均受 \(C_\beta e_R\) 控制，并给 \(\omega(J_3)\to0\)。PF18 线性相对界、原 native 正幅度与全部共形目标仍 OPEN。作者 root／retained，NI 完整独审零必修；[报告](output/continuation-posterior-fourth-tensor-2026-10-09.md)、[来源](input/posterior-tensor-source-audit.md)、[第99批实际回执](input/publication-batch99.json)。并发 BP 和所有旧导航逐字保留。
+
 BP 接续：更宽完整 quotient 预算与初始源法则
 
 [PB](work/plane-spin-bubble-and-weak-channel-boundary.md)与[完整独审](work/review-plane-spin-bubble-and-weak-channel-boundary.md)给完整二维Gaussian平面bubble和更宽分子预算；[BQ](work/budget-complete-physical-quotient.md)与[完整独审](work/review-budget-complete-physical-quotient.md)沿同一既定SQ，把 \(U_o=C_1q_Re^{C_0\mathfrak b_Rq_R^2}\to0\) 的整个已付上包络域接到完整物理quotient后验。固定端点的幂与loglog余量保留，原 \(m\pm d\) 源TV及指定标签信息趋零；不升级为全实尺度或raw双记录。

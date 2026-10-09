@@ -2,6 +2,12 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
+## 第100批：完整后验四阶张量与小强度预算
+
+[PFT](../work/complete-posterior-fourth-tensor-and-small-strength-budget.md)和[完整独审](../work/review-complete-posterior-fourth-tensor-and-small-strength-budget.md)以原可和 \(q=w/\lambda\)、同一真实记录证明 \(E\|T_I-T_\infty\|^2\le W^2[75^2tQ_{\rm tail}Q_I^3+26^2(Q^3-Q_I^3)]\)。每个固定实 \(R\) 的强张量限序补齐 PF17；同 SQ、\(t\le\beta/[60(1+\beta)]\) 时，完整及所有有限窗口四阶预算 \(\le C_\beta e_R\)，并有较弱消失模量 \(\omega(J_3)\)。实际输出权重所需 inverse14／\(L^{16}\)、非交换源方向与辅助精度极限均完整支付。PF18 的线性 \(C_\tau J_3\)、所有实尺度小强度预算、原 native 正幅度及原共形目标仍 OPEN。
+
+作者 root／retained；review_native_initial_cost 完整非作者独审 PFT1–21 与未编号论证，零必修；旧 DO 作者角色不计祖先新票。[报告](continuation-posterior-fourth-tensor-2026-10-09.md)、[审计](../input/posterior-tensor-source-audit.md)、[四件原串](../input/posterior-tensor-intake/frozen-manuscripts.json)、[来源及读取](../input/posterior-tensor-intake/source-identities.json)、[第99批实际回执](../input/publication-batch99.json)、[已完成 Forum 归档](../input/forum-2026-10-09-raw-quotient-update.json)。并发 BP 与所有既有内容完整保留。
+
 ## BP 接续：更宽完整 quotient 预算与初始源法则
 
 [PB](../work/plane-spin-bubble-and-weak-channel-boundary.md)与[完整独审](../work/review-plane-spin-bubble-and-weak-channel-boundary.md)给完整二维Gaussian平面bubble和更宽分子预算；[BQ](../work/budget-complete-physical-quotient.md)与[完整独审](../work/review-budget-complete-physical-quotient.md)沿同一既定SQ，把 \(U_o=C_1q_Re^{C_0\mathfrak b_Rq_R^2}\to0\) 的整个已付上包络域接到完整物理quotient后验。固定端点的幂与loglog余量保留，原 \(m\pm d\) 源TV及指定标签信息趋零；不升级为全实尺度或raw双记录。
