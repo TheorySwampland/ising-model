@@ -1,0 +1,1303 @@
+{
+  "purpose": "Final read-only concurrency cutoff for BS; metadata/path inventory, not full semantic reading of every changed source",
+  "captured_main": "6626acc8eab5c44f1ef2b58439a70d1eb500fbf0",
+  "commit_title": "Ising 3.3.4 batch26: localize retained occupation beyond matched and endpoint-complementary sources",
+  "base": "b30254c00b4bf9e5e6e52951ba0e11b69f0fa8d9",
+  "head": "6626acc8eab5c44f1ef2b58439a70d1eb500fbf0",
+  "status": "ahead",
+  "ahead_by": 4,
+  "behind_by": 0,
+  "total_commits": 4,
+  "too_large": null,
+  "files": [
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/ENTRY.md",
+      "status": "modified",
+      "additions": 10,
+      "deletions": 0,
+      "changes": 10,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/README.md",
+      "status": "modified",
+      "additions": 14,
+      "deletions": 0,
+      "changes": 14,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior-source-audit.md",
+      "status": "added",
+      "additions": 45,
+      "deletions": 0,
+      "changes": 45,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior-source-manifest.json",
+      "status": "added",
+      "additions": 1602,
+      "deletions": 0,
+      "changes": 1602,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/README.md",
+      "status": "added",
+      "additions": 17,
+      "deletions": 0,
+      "changes": 17,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/bq/author/author-check-and-execution-ledger.md",
+      "status": "added",
+      "additions": 38,
+      "deletions": 0,
+      "changes": 38,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/bq/author/budget-complete-physical-quotient.md",
+      "status": "added",
+      "additions": 246,
+      "deletions": 0,
+      "changes": 246,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/bq/author/freeze.json",
+      "status": "added",
+      "additions": 131,
+      "deletions": 0,
+      "changes": 131,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/bq/author/read-scope.json",
+      "status": "added",
+      "additions": 57,
+      "deletions": 0,
+      "changes": 57,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/bq/author/review-request.md",
+      "status": "added",
+      "additions": 17,
+      "deletions": 0,
+      "changes": 17,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/bq/author/sources-and-identities.json",
+      "status": "added",
+      "additions": 159,
+      "deletions": 0,
+      "changes": 159,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/bq/author/sources/FQP-author.freeze.json",
+      "status": "added",
+      "additions": 156,
+      "deletions": 0,
+      "changes": 156,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/bq/author/sources/FQP-review.freeze.json",
+      "status": "added",
+      "additions": 183,
+      "deletions": 0,
+      "changes": 183,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/bq/author/sources/FQP-review.md",
+      "status": "added",
+      "additions": 112,
+      "deletions": 0,
+      "changes": 112,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/bq/author/sources/FQP.md",
+      "status": "added",
+      "additions": 127,
+      "deletions": 0,
+      "changes": 127,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/bq/author/sources/PB-author.freeze.json",
+      "status": "added",
+      "additions": 131,
+      "deletions": 0,
+      "changes": 131,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/bq/author/sources/PB-review.freeze.json",
+      "status": "added",
+      "additions": 169,
+      "deletions": 0,
+      "changes": 169,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/bq/author/sources/PB-review.md",
+      "status": "added",
+      "additions": 212,
+      "deletions": 0,
+      "changes": 212,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/bq/author/sources/PB.md",
+      "status": "added",
+      "additions": 285,
+      "deletions": 0,
+      "changes": 285,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/bq/author/sources/QT-context.md",
+      "status": "added",
+      "additions": 374,
+      "deletions": 0,
+      "changes": 374,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/bq/review/freeze.json",
+      "status": "added",
+      "additions": 57,
+      "deletions": 0,
+      "changes": 57,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/bq/review/identity-evidence.json",
+      "status": "added",
+      "additions": 234,
+      "deletions": 0,
+      "changes": 234,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/bq/review/read-scope.json",
+      "status": "added",
+      "additions": 67,
+      "deletions": 0,
+      "changes": 67,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/bq/review/review-budget-complete-physical-quotient.md",
+      "status": "added",
+      "additions": 124,
+      "deletions": 0,
+      "changes": 124,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/bq/review/reviewer-role-and-execution-ledger.md",
+      "status": "added",
+      "additions": 7,
+      "deletions": 0,
+      "changes": 7,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/if/author-v1/author-check-and-execution-ledger.md",
+      "status": "added",
+      "additions": 17,
+      "deletions": 0,
+      "changes": 17,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/if/author-v1/freeze.json",
+      "status": "added",
+      "additions": 125,
+      "deletions": 0,
+      "changes": 125,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/if/author-v1/initial-source-feasibility-and-history-boundary.md",
+      "status": "added",
+      "additions": 282,
+      "deletions": 0,
+      "changes": 282,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/if/author-v1/review-request.md",
+      "status": "added",
+      "additions": 14,
+      "deletions": 0,
+      "changes": 14,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/if/author-v1/sources-and-scope.json",
+      "status": "added",
+      "additions": 116,
+      "deletions": 0,
+      "changes": 116,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/if/author-v1/sources/batch11-spatial-global-observers.md",
+      "status": "added",
+      "additions": 386,
+      "deletions": 0,
+      "changes": 386,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/if/author-v1/sources/batch11-spatial-global-review.md",
+      "status": "added",
+      "additions": 120,
+      "deletions": 0,
+      "changes": 120,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/if/author-v1/sources/batch11-spatial-growth-criterion.md",
+      "status": "added",
+      "additions": 265,
+      "deletions": 0,
+      "changes": 265,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/if/author-v1/sources/batch11-spatial-growth-review.md",
+      "status": "added",
+      "additions": 114,
+      "deletions": 0,
+      "changes": 114,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/if/author-v1/sources/initial-gaussian-source-response.md",
+      "status": "added",
+      "additions": 303,
+      "deletions": 0,
+      "changes": 303,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/if/author-v1/sources/review-p25-source-moments-and-terminal-records.md",
+      "status": "added",
+      "additions": 194,
+      "deletions": 0,
+      "changes": 194,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/if/author-v1/sources/review-source-feasibility-weighted-nonbridge-payment.md",
+      "status": "added",
+      "additions": 117,
+      "deletions": 0,
+      "changes": 117,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/if/author-v1/sources/review-stopped-nonbridge-information-batch22.md",
+      "status": "added",
+      "additions": 233,
+      "deletions": 0,
+      "changes": 233,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/if/author-v1/sources/source-feasibility-weighted-nonbridge-payment.md",
+      "status": "added",
+      "additions": 206,
+      "deletions": 0,
+      "changes": 206,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/if/author-v1/sources/stopped-nonbridge-information-batch22.md",
+      "status": "added",
+      "additions": 369,
+      "deletions": 0,
+      "changes": 369,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/if/author-v2/correction.json",
+      "status": "added",
+      "additions": 24,
+      "deletions": 0,
+      "changes": 24,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/if/author-v2/freeze.json",
+      "status": "added",
+      "additions": 32,
+      "deletions": 0,
+      "changes": 32,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/if/author-v2/initial-source-feasibility-and-history-boundary.md",
+      "status": "added",
+      "additions": 281,
+      "deletions": 0,
+      "changes": 281,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/if/author-v2/v1-to-v2.diff",
+      "status": "added",
+      "additions": 12,
+      "deletions": 0,
+      "changes": 12,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/if/review/freeze.json",
+      "status": "added",
+      "additions": 88,
+      "deletions": 0,
+      "changes": 88,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/if/review/identity-evidence.json",
+      "status": "added",
+      "additions": 181,
+      "deletions": 0,
+      "changes": 181,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/if/review/read-scope.json",
+      "status": "added",
+      "additions": 217,
+      "deletions": 0,
+      "changes": 217,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/if/review/review-initial-source-feasibility-and-history-boundary.md",
+      "status": "added",
+      "additions": 149,
+      "deletions": 0,
+      "changes": 149,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/if/review/reviewer-role-and-execution-ledger.md",
+      "status": "added",
+      "additions": 15,
+      "deletions": 0,
+      "changes": 15,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/own96-intake/continuation-rooted-block-current-2026-10-09.md",
+      "status": "added",
+      "additions": 93,
+      "deletions": 0,
+      "changes": 93,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/own96-intake/fixed-root-block-current-confinement-and-response.md",
+      "status": "added",
+      "additions": 183,
+      "deletions": 0,
+      "changes": 183,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/own96-intake/freeze.json",
+      "status": "added",
+      "additions": 78,
+      "deletions": 0,
+      "changes": 78,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/own96-intake/intake.md",
+      "status": "added",
+      "additions": 52,
+      "deletions": 0,
+      "changes": 52,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/own96-intake/navigation-insertions.json",
+      "status": "added",
+      "additions": 62,
+      "deletions": 0,
+      "changes": 62,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/own96-intake/publication-batch95.json",
+      "status": "added",
+      "additions": 365,
+      "deletions": 0,
+      "changes": 365,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/own96-intake/review-fixed-root-block-current-confinement-and-response.md",
+      "status": "added",
+      "additions": 157,
+      "deletions": 0,
+      "changes": 157,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/own96-intake/rooted-block-current-source-audit.md",
+      "status": "added",
+      "additions": 52,
+      "deletions": 0,
+      "changes": 52,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/own96-intake/source-identities.json",
+      "status": "added",
+      "additions": 66,
+      "deletions": 0,
+      "changes": 66,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/own97-intake/canonical-original-mapping.json",
+      "status": "added",
+      "additions": 49,
+      "deletions": 0,
+      "changes": 49,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/own97-intake/freeze.json",
+      "status": "added",
+      "additions": 99,
+      "deletions": 0,
+      "changes": 99,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/own97-intake/intake.md",
+      "status": "added",
+      "additions": 134,
+      "deletions": 0,
+      "changes": 134,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/own97-intake/raw-acquisition.json",
+      "status": "added",
+      "additions": 81,
+      "deletions": 0,
+      "changes": 81,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/own97-intake/read-scope.json",
+      "status": "added",
+      "additions": 98,
+      "deletions": 0,
+      "changes": 98,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/own97-intake/source-identities.json",
+      "status": "added",
+      "additions": 71,
+      "deletions": 0,
+      "changes": 71,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/own97-intake/sources/complete-physical-quotient-small-squared-dose.md",
+      "status": "added",
+      "additions": 237,
+      "deletions": 0,
+      "changes": 237,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/own97-intake/sources/continuation-full-quotient-budget-2026-10-09.md",
+      "status": "added",
+      "additions": 177,
+      "deletions": 0,
+      "changes": 177,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/own97-intake/sources/full-quotient-source-audit.md",
+      "status": "added",
+      "additions": 62,
+      "deletions": 0,
+      "changes": 62,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/own97-intake/sources/physical-quotient-negative-moment-bridge.md",
+      "status": "added",
+      "additions": 192,
+      "deletions": 0,
+      "changes": 192,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/own97-intake/sources/review-complete-physical-quotient-small-squared-dose.md",
+      "status": "added",
+      "additions": 162,
+      "deletions": 0,
+      "changes": 162,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/own97-intake/sources/review-physical-quotient-negative-moment-bridge.md",
+      "status": "added",
+      "additions": 152,
+      "deletions": 0,
+      "changes": 152,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/pb/author/author-check-and-execution-ledger.md",
+      "status": "added",
+      "additions": 17,
+      "deletions": 0,
+      "changes": 17,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/pb/author/freeze.json",
+      "status": "added",
+      "additions": 131,
+      "deletions": 0,
+      "changes": 131,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/pb/author/plane-spin-bubble-and-weak-channel-boundary.md",
+      "status": "added",
+      "additions": 285,
+      "deletions": 0,
+      "changes": 285,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/pb/author/sources-and-scope.json",
+      "status": "added",
+      "additions": 210,
+      "deletions": 0,
+      "changes": 210,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/pb/author/sources/IB.md",
+      "status": "added",
+      "additions": 239,
+      "deletions": 0,
+      "changes": 239,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/pb/author/sources/NCS-author.freeze.json",
+      "status": "added",
+      "additions": 162,
+      "deletions": 0,
+      "changes": 162,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/pb/author/sources/NCS-review.freeze.json",
+      "status": "added",
+      "additions": 73,
+      "deletions": 0,
+      "changes": 73,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/pb/author/sources/NCS-review.md",
+      "status": "added",
+      "additions": 143,
+      "deletions": 0,
+      "changes": 143,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/pb/author/sources/NCS.md",
+      "status": "added",
+      "additions": 185,
+      "deletions": 0,
+      "changes": 185,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/pb/author/sources/PAI.md",
+      "status": "added",
+      "additions": 206,
+      "deletions": 0,
+      "changes": 206,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/pb/author/sources/PC.md",
+      "status": "added",
+      "additions": 361,
+      "deletions": 0,
+      "changes": 361,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/pb/author/sources/QT.md",
+      "status": "added",
+      "additions": 374,
+      "deletions": 0,
+      "changes": 374,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/pb/author/sources/WA.md",
+      "status": "added",
+      "additions": 377,
+      "deletions": 0,
+      "changes": 377,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/pb/author/sources/WS.md",
+      "status": "added",
+      "additions": 210,
+      "deletions": 0,
+      "changes": 210,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/pb/author/sources/context-critical-bubble-hardy-growth.md",
+      "status": "added",
+      "additions": 264,
+      "deletions": 0,
+      "changes": 264,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/pb/review/author-packet/author-check-and-execution-ledger.md",
+      "status": "added",
+      "additions": 17,
+      "deletions": 0,
+      "changes": 17,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/pb/review/author-packet/freeze.json",
+      "status": "added",
+      "additions": 131,
+      "deletions": 0,
+      "changes": 131,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/pb/review/author-packet/plane-spin-bubble-and-weak-channel-boundary.md",
+      "status": "added",
+      "additions": 285,
+      "deletions": 0,
+      "changes": 285,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/pb/review/author-packet/sources-and-scope.json",
+      "status": "added",
+      "additions": 210,
+      "deletions": 0,
+      "changes": 210,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/pb/review/author-packet/sources/IB.md",
+      "status": "added",
+      "additions": 239,
+      "deletions": 0,
+      "changes": 239,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/pb/review/author-packet/sources/NCS-author.freeze.json",
+      "status": "added",
+      "additions": 162,
+      "deletions": 0,
+      "changes": 162,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/pb/review/author-packet/sources/NCS-review.freeze.json",
+      "status": "added",
+      "additions": 73,
+      "deletions": 0,
+      "changes": 73,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/pb/review/author-packet/sources/NCS-review.md",
+      "status": "added",
+      "additions": 143,
+      "deletions": 0,
+      "changes": 143,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/pb/review/author-packet/sources/NCS.md",
+      "status": "added",
+      "additions": 185,
+      "deletions": 0,
+      "changes": 185,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/pb/review/author-packet/sources/PAI.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/pb/review/author-packet/sources/PC.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/pb/review/author-packet/sources/QT.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/pb/review/author-packet/sources/WA.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/pb/review/author-packet/sources/WS.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/pb/review/author-packet/sources/context-critical-bubble-hardy-growth.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/pb/review/evidence.json",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/pb/review/freeze.json",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/pb/review/pre-read-identities.json",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/pb/review/read-scope.json",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/pb/review/review-plane-spin-bubble-and-weak-channel-boundary.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/peer334-b25-intake/batch-25.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/peer334-b25-intake/freeze.json",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/peer334-b25-intake/general-source-conditional-residual-batch25.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/peer334-b25-intake/intake.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/peer334-b25-intake/retained-articulation-payment-batch25.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/peer334-b25-intake/review-general-source-conditional-residual-batch25.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/peer334-b25-intake/review-retained-articulation-payment-batch25.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/peer334-b25-intake/source-identities.json",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/quotient-payment-publication-receipt.json",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/budget-and-initial-prior/remote-observation.json",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/publication-batch98.json",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/strong-weak-quotient-intake/frozen-manuscripts.json",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/strong-weak-quotient-intake/source-identities.json",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/strong-weak-quotient-manifest.json",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/strong-weak-quotient-source-audit.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-budget-and-initial-prior-2026-10-09.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-strong-weak-quotient-2026-10-09.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md",
+      "status": "modified",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/budget-complete-physical-quotient.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/initial-source-feasibility-and-history-boundary.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/plane-spin-bubble-and-weak-channel-boundary.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-budget-complete-physical-quotient.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-initial-source-feasibility-and-history-boundary.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-plane-spin-bubble-and-weak-channel-boundary.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-strong-to-weak-source-coefficient-summation.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/strong-to-weak-source-coefficient-summation.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/ENTRY.md",
+      "status": "modified",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/README.md",
+      "status": "modified",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/check/README.md",
+      "status": "modified",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/check/batch26-manifest.json",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/README.md",
+      "status": "modified",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/adoption-scope-batch26.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/batch26-source.json",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/endpoint-complementary-affinity-sources-batch26.json",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/remote-main-intake-batch26.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/retained-unmatched-affinity-sources-batch26.json",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/uniform-coupling-occupation-sources-batch26.json",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/unmatched-source-affinity-sources-batch26.json",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/unmatched-source-affinity-versions-batch26.json",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/output/batch-26.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/output/status.md",
+      "status": "modified",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/check-batch26-report-transcription.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/endpoint-complementary-affinity-batch26.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/research-log.md",
+      "status": "modified",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/retained-unmatched-affinity-batch26.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-endpoint-complementary-affinity-batch26.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-retained-unmatched-affinity-batch26.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-uniform-coupling-occupation-obstruction-batch26.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-unmatched-source-affinity-batch26.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/uniform-coupling-occupation-obstruction-batch26.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/unmatched-source-affinity-batch26-v1.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/unmatched-source-affinity-batch26.md",
+      "status": "added",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/research-plan.json",
+      "status": "modified",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-crossing-core-information-2026-10-09.json",
+      "status": "modified",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-crossing-core-information-2026-10-09.md",
+      "status": "modified",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    },
+    {
+      "filename": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/status.md",
+      "status": "modified",
+      "additions": 0,
+      "deletions": 0,
+      "changes": 0,
+      "previous_filename": null
+    }
+  ],
+  "full_read_exception": "QNC main and complete review fetched and fully read at immutable b56d6dcec99b14d8770cafb030ed00ac82ea86b3; original returned bodies saved separately. Other path-only additions not semantically read. Parent BP publication among paths is preserved, not altered."
+}

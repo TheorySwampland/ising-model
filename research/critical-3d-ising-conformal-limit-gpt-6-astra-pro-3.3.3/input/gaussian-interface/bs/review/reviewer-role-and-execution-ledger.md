@@ -1,0 +1,11 @@
+# BS review role and execution ledger
+
+The reviewer is foundation_audit. Candidate authors are root and transport_review. The reviewer received the frozen BS package and supplied no proof step, constant, profile choice or garbling argument to its authors. Earlier RG review and SFN/DH/IF authorship are disclosed rather than counted as new input reviews. This is one complete nonauthor BS review, with zero new ancestor or concurrent-source votes.
+
+The complete candidate and all requested proof interfaces were reconstructed analytically. QAB and WS main/review pairs were freshly read in full. PAI, WA and NCS complete reading is retained from the immediately preceding frozen RG review; exact present-copy equality was checked. PF was freshly read in full as contextual scope. SMC, peer334's floor, CV, PF review, RQS and QNC have the precise bounded scopes in read-scope.json. Copying their entire bodies does not imply a complete new read. The source count is 2047 fresh distinct LF plus 768 retained complete LF; candidate217 and metadata are separate. Repeat displays are not double-counted. A broad rg output that was truncated is not counted as complete source reading.
+
+Only metadata operations were programmed: frozen-object verification, full author-packet copying, exact prior-source comparison, navigation-only canonical restoration, cryptographic identities, JSON parsing, and final readback. No source helper or mathematical checker was run. Mathematical programs 0; symbolic computations 0; numerical integrations 0; graph enumerations 0; random scans 0; independent mathematical replays 0. These zeros are not a claim that no tool commands occurred.
+
+Remote acquisitions in this review: 0. The author's captured commit/path cutoff and acquisition objects are preserved, not reinterpreted as fresh reviewer remote reads. Source fixed commits and blobs remain those of the exact author packet. No remote mutation, repository edit, prior frozen-object change or communication to an external party was performed.
+
+The review's identity script writes only this new review directory. It verifies the original author package before and after copying. Final freezing binds every review object except freeze.json itself. The PASS verdict is based on the analytic reconstruction in the main review, not on the hashes.

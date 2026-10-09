@@ -2,6 +2,14 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
+## RG/BS/RH 接续：完整 quotient 与真实偶源 Hessian
+
+[RG](../work/raw-gaussian-to-allocation-interface.md)和[完整审稿](../work/review-raw-gaussian-to-allocation-interface.md)保留真实两副本投影及偶源精确曲率项；[BS](../work/bulk-small-dose-and-source-adapted-bsc.md)和[完整审稿](../work/review-bulk-small-dose-and-source-adapted-bsc.md)使用强端36与原 QAB 分母支付，在原 SQ 尾部对每个固定有限强度区间给完整 bulk quotient 的 \(J_o\le C_Lt^2R^{-3}\)、\(J_e\le C_Lt^4\lambda^{-2}\)，并通过额外独立翻转支付固定 profile \(u=\nu\) 每个窗口自己的 \(\tau^2\mathcal A_{\nu,I}\) 偶源预算。附带 Binder 率弱于既有 SMC。
+
+[RH](../work/raw-even-posterior-and-source-hessian.md)和[完整审稿](../work/review-raw-even-posterior-and-source-hessian.md)以任意实外场协方差比较和非负方差损失的下降估计，支付真正 raw 偶源/Hessian 的 \(42t^2,20t^2\) 绝对预算；采用已发表 [PFT](../work/complete-posterior-fourth-tensor-and-small-strength-budget.md) 后，原 SQ 小强度区间有 \(E|(H+P)/V|^2\le C_\beta t^2e_R\)。完整原源、中心化、固定尺度限序与原缺陷模量均保留；不把 quotient 当 raw，也不把中心化 H 当绝对 H。
+
+RG/BS 作者为 root 和 transport_review，RH 作者为 transport_review；三稿的完整非作者审稿均由 foundation_audit 完成，分别 PASS、零必改，没有虚增审稿人数。八冻结包209件、六规范正文和历史批实际回执保持原字节；[报告](continuation-gaussian-interface-2026-10-09.md)、[采用审计](../input/gaussian-interface-source-audit.md)、[精确清单](../input/gaussian-interface-source-manifest.json)、[来源包](../input/gaussian-interface/README.md)列明 RG 两处纯排印修复及 QNC/PFT 归属。一般 WA0、PF18 线性相对预算、原正幅度与全实唯一共形极限仍 OPEN。
+
 ## DH/THP/HC 接续：原始源倒数与实际历史时钟
 
 [DH](../work/reciprocal-source-potentials-and-history-cost.md)和[完整审稿](../work/review-reciprocal-source-potentials-and-history-cost.md)证明原四标记 P/Q 的补偿源倒数超鞅及精确初始质量，固定查询次数预算保留指数成本；[THP](../work/transverse-feasibility-and-history-obstruction.md)和[完整审稿](../work/review-transverse-feasibility-and-history-obstruction.md)以真实有限圈图否定图上一致的逐点横向/删除比较，不当作临界三维平均反例。

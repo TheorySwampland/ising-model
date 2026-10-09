@@ -1,0 +1,13 @@
+# RH reviewer role and execution ledger
+
+Reviewer foundation_audit supplied no RH proof step. Transport_review is its author; root supplied the research direction and scope checkpoints, as recorded in the author package. Prior RG/BS complete reviews and SFN/DH/IF authorship are disclosed but do not create RH authorship or additional ancestor votes. This is one complete nonauthor RH review and zero new ancestor/context reviews.
+
+Before RH freeze, the reviewer independently opened DSS v3 finite setup, Theorem1.1, Corollary1.3, Remarks1.2/1.4 and the corollary's two short derivations. PF and GLM main/review pairs were fully read and copied. The new RH main was not read in that phase. Root's batch100 announcement arrived during preparation; it was expressly recorded as unread notice-only scope.
+
+After receiving the RH-v1 identity, the reviewer read the complete 232LF main, 22LF request, metadata and author's scope/execution ledger, then the exact PFT288 and complete review219. This changed the current reading scope, without changing the earlier historical checkpoint. The two RH proof layers were independently reconstructed. Subsequent selected RG/PAI/LG reads checked the actual output/source and covariance interfaces. Fresh local source reading totals 1837 distinct LF: 1447 complete-body LF and 390 selected LF. Prior complete RG/PAI/WS scope is separately retained and byte-checked; repeat displays are not counted twice.
+
+Mathematical program executions 0; symbolic computation 0; numerical integration 0; graph enumeration 0; simulation/random scan 0; mathematical checker replay 0. Python ran only through uv run for identities/copies/JSON/freeze. No source helper was executed. A metadata-inspection command unintentionally printed an acquisition value and its output was truncated; that is not a mathematical program or an additional semantic read of the source. Earlier unsuccessful guessed local paths and broad path searches are recorded in the preparation ledger and are not proof evidence.
+
+Primary lookup used the official fixed arXiv page. The reviewer did not re-fetch GitHub sources; the author-captured exact PFT API strings and Git blobs were locally compared. All 15 original author files remain unchanged. Only this new review directory was written. No repository path, peer unit, prior frozen artifact, remote ref or external message was modified or published.
+
+No correction was requested and no author revision was made during review. The independent main review, source scope and identities are bound by the final freeze; metadata success does not substitute for the analytic proof review.
