@@ -7,7 +7,17 @@
 - [output/status.md](output/status.md)：当前证据、缺口与接续目标。
 - [work/research-log.md](work/research-log.md)：按自然批次记录发现、失败与决策。
 
-## 第三十八批当前入口
+## 第三十九批当前入口
+
+[报告](output/batch-39.md)接续第38研究1f03b043（27完整raw1860970B）与独立回执f477889e（42397B878LF）。基线f477889e／tree6b6d9def，11607叶、13平等unit、own835；1027 tree hash全核，829旧非导航826local+3remote保护。
+
+[QST](work/full-common-stop-fresh-spin-batch39.md)及[完整非作者审稿](work/review-full-common-stop-fresh-spin-batch39.md)将旧普通损失/同核费用明确接到实际T≤6U<∞的完整共同停止，不要求E_QT。[SFC](work/schwartz-fresh-spin-completion-batch39.md)及[完整非作者审稿](work/review-schwartz-fresh-spin-completion-batch39.md)以平移Gaussian边际块尾控制，在同一full-spin kernel上扩展固定有限实Schwartz profiles；不是换源或换核。
+
+原proper Q已归一；上自由spin独立完整Q记录，下侧是fresh free H_T。归一仍√V_R，有限向量W2≤omega_f(B_R)及完整有界Z/Lipschitz因子化；先固定R、M，沿实际deficit-collapse族limsup，再M∞，不证明该族存在或未删向量收敛。
+
+[来源](input/batch39-source.json)、[地图](input/remote-main-intake-batch39.md)、[采用范围](input/adoption-scope-batch39.md)、[最终转录](work/check-batch39-report-transcription.md)、[manifest](check/batch39-manifest.json)。15副本521487B10535LF；42occ18blobs、162声明45paths、54历史声明13triples，当前旁16/61/38不回填null。CCS/HM独立后继；原P完成、CP/inverse源、正odd与完整纯幂非Gaussian共形题OPEN。数学0，全Python仅uv。
+
+## 第三十八批历史入口
 
 [第38报告](output/batch-38.md)接续第37真实研究ba43a75c（24完整raw1552408B）与独立回执7b025039（38038B786LF）。基线7b025039／tree d2878ae9：完整11377叶、13平等unit、own813；989个Git tree hash重算，807旧非导航804local+3remote保护。回执首个UNKNOWN及fresh父重整合保实际记录。
 

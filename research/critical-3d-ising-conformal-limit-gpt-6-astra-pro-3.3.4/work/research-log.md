@@ -865,3 +865,16 @@ FMV scale作者171LF／response完整独审111LF PASS。实际原P失配完成me
 Root完整读四主审603LF、四原freeze650LF、sourceprep memo60/freeze212、draft301及全部40本actor reading/role/use投影。一次header显示错误包含大量identity inventory而截断，按明确白名单及18/22分组和5个旧reading字段完整补齐；证明正文和freeze完整。原账四本及嵌套作者UTF8重建、230声明43路径、67历史声明17triples均独立核。15副本796205B16106LF；当前旁17blobs66paths36occ不回写原null。Timár root/作者/独审各自实际读域保留，cache不称PDF字节。
 
 冻结draft保留全部既有起草澄清和identity记录；root只添加实际B37/B38事实、完整目标和来源链接，并可逐字逆回draft。原数学主审、来源账和其他unit不改。六导航九操作可逆；807旧非导航804local+3remote受保护。完整正式转录、fresh实际父／全部未选对象保持／CAS／每个完整raw／独立receipt在后按实际记录。QST/SFC/HM为后继；原完整联合题OPEN。
+
+
+## 第三十九自然研究批次（2026-10-09 UTC）
+
+第38研究1f03b043的27完整raw1860970B与独立回执f477889e的42397B878LF均核同，CAS各首次成功；保11579未选/11606原叶。本地最终checkpoint一次旧输入名错误另记，v2读实际receipt-body验证后成功，不改两次发布。B39只读f477889e/tree6b6d9def：11607叶、13平等unit、own835；19不可变部分组装、1027treehash全核。相对7b025新增230改21，外部223仅metadata，不自动数学采用。
+
+QST root提出fullT与可数有限删边核组合、scale发展写作、response完整独审PASS。旧OQ/KS给T≤6U a.s.有限，旧QVL普通物理方差预算在有限T精确telescope；沿原MC/QVL同一full-spin coupling给完整Q记录与fresh H_T有限Gaussian-envelope观测的因子化。无E_QT、无P完成或CP额外擦除付款。
+
+SFC root提出平移Gaussian单位块尾部、native核验成稿、response完整独审PASS。整格舍入适用所有实R≥1，e^{3/2}块边际常数、上态TI/下态GKS/Minkowski给统一Schwartz尾；同核固定M中央截断与两边际尾拼接，归一仍√V_R。有限确定实Schwartz向量W2及完整有界record因子化由omega_f(B_R)控制，先实际Rlaw、定M、亏损塌缩族limsup、再M∞。不造族、不证未删向量收敛或S′拓扑。
+
+Root完整读四主审429LF、四freeze348LF、QST来源memo69/freeze414、draft162及原题18LF，全部42实际actor/reading/role/use投影和新scope/proof/execution字段分段读回。一次metadata组合返回截断后，memo69/freeze414完整重印补齐，未依缺失中段声称已读proof。Root自己metadata程序重建原四账四freeze及3内嵌作者，重枚举162身份45paths、54历史13triples2refs；15原样副本521487B10535LF。当前旁16blobs61paths38occ分开，不倒填18原null。
+
+完整来源结构保原header/键序/role/use/pending，QVL4原件/2导航/32外账source与SFC8metadata另计。QST原来源准备三件不变，合并plan仅提供结构核算不添数学票。冻结draft原字节保留，root整合变更逐一正逆可恢复。六导航九操作、829旧非导航及全部peer受保护；实际新父/CAS/完整raw/独立receipt按后续执行记录。CCS/HM独立后继，原正odd/纯幂唯一非Gaussian共形题继续OPEN；数学0，全uv。

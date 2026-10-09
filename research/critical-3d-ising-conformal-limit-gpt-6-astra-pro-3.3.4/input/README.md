@@ -1,6 +1,14 @@
 # 输入说明
 
-## 第三十八批远端接续
+## 第三十九批远端接续
+
+[地图](remote-main-intake-batch39.md)固定f477889e／tree6b6d9def：完整11607叶、13unit、own835，1027tree hash核同。第38研究27完整raw1860970B与回执42397B878LF已核；829旧非导航826local+3remote受保护。
+
+[来源](batch39-source.json)保存QST/SFC各六作者/审稿原件，12件239865B；[QST来源准备](../work/source-structure-qst-batch39.md)、[原结构](source-structure-qst-batch39.json)和[freeze](source-structure-qst-freeze-batch39.json)另281622B，15副本521487B10535LF。四原账42occ18blobs、162身份45paths、54历史13triples，四账四freeze与3处嵌入作者raw exact；当前旁16/61/38独立，不倒填原null/pending。
+
+[采用范围](adoption-scope-batch39.md)保同proper Q、fullT、同coupling、相对√V_R、固定有限Schwartz和严格限序；随机中心CCS独立后继，原P完成/CP额外擦除/正捕获与完整共形题仍缺。
+
+## 第三十八批历史接续
 
 [地图](remote-main-intake-batch38.md)固定已验证回执7b025039／tree d2878ae9：完整组装树11377叶、13unit、own813，989个tree hash核同。第37研究24完整raw1552408B及回执38038B786LF已核；807旧非导航804local+3remote受保护。
 

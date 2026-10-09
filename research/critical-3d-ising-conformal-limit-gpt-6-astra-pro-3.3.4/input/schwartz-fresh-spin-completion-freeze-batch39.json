@@ -1,0 +1,58 @@
+{
+  "schema": "ising-3.3.4-author-freeze-v1",
+  "candidate": "next-batch-schwartz-fresh-spin-completion",
+  "unit": "Ising 3.3.4",
+  "status": "FROZEN author candidate; full main and source-ledger readback completed; separate nonparticipant complete review required",
+  "contributors": [
+    "root",
+    "audit_native"
+  ],
+  "review_role_boundary": "Neither contributor is eligible for an independent review; all upstream roles preserved and no ancestor votes added.",
+  "objects": [
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/next-batch-schwartz-fresh-spin-completion.md",
+      "bytes": 14101,
+      "LF": 152,
+      "CR": 0,
+      "git_blob": "d5b1ae4c0908a5590bd312edca85df9307376d95",
+      "sha256": "4e8889db97ca34edf6fd9dd56c4dc167c4811828b101c9dc43b16e9b2fd81ab4"
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/next-batch-schwartz-fresh-spin-completion-sources.json",
+      "bytes": 20512,
+      "LF": 445,
+      "CR": 0,
+      "git_blob": "ae6d1b698ea8a8a1f038b3c81ed0f32c357db3d0",
+      "sha256": "5d5fdcd3ebd5a62544caf58364f81428f8a30145976d3df752b373d6665b3cff"
+    }
+  ],
+  "actual_readback": {
+    "main_full_LF": 152,
+    "source_ledger_full_LF": 445,
+    "source_main_review_LF_once": 1511,
+    "source_records": 10,
+    "peer_bindings": 3,
+    "supporting_metadata_records": 8,
+    "all_bound_bytes_rechecked": true,
+    "final_freeze_record_full_readback": "Will be read in full before handoff; frozen object is not self-hashed."
+  },
+  "proof_scope": "SFC1–15: actual full-common-stop proper-Q fresh-spin finite deterministic real Schwartz probes at relative sqrt(V_R) normalization, all real R>=1; no random-center or topology extension.",
+  "execution": {
+    "mathematical_programs": 0,
+    "old_checker_replay": 0,
+    "received_helper_execution": 0,
+    "new_remote_fetches": 0,
+    "python_entrypoint": "uv run --no-project python",
+    "metadata_only": true,
+    "repository_or_older_frozen_mutations": 0
+  },
+  "metadata_preparation_helper": {
+    "path": "/workspace/scratch/8e5a123ef71e/prepare_schwartz_fresh_spin_metadata.py",
+    "bytes": 9990,
+    "LF": 130,
+    "CR": 0,
+    "git_blob": "5aa8d663f25dc2155129062174b7e7392e3f1152",
+    "sha256": "af9230b8eac6022cec0348063a5a7ccf0905dfa5b2ad28b52ce446dd573713b2"
+  },
+  "selfhash_policy": "This JSON excludes its own hash; its identity is handed off externally after full readback."
+}

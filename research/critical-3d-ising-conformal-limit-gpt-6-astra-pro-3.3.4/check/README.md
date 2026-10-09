@@ -2,7 +2,15 @@
 
 本目录保存与证明中具体代数风险对应的精确检查。所有脚本只使用 Python 标准库；使用仓库规定的 `uv run` 执行。
 
-## 第三十八批：线性源路由与真实首次失配图
+## 第三十九批：完整共同停止与固定Schwartz补全
+
+[QST主稿](../work/full-common-stop-fresh-spin-batch39.md)与[独审](../work/review-full-common-stop-fresh-spin-batch39.md)、[SFC主稿](../work/schwartz-fresh-spin-completion-batch39.md)与[独审](../work/review-schwartz-fresh-spin-completion-batch39.md)分别完整PASS。QST root+scale/SFC root+native形成，response审查；当前转录无新数学票，SELF与祖先角色不升格。
+
+核实际Q/sources/前分离T/T≤6U/ordinary loss、可数有限F与同一kernel、全记录上边际独立、fresh H_T方向；核实R取整e^{3/2}、TI仅上态/GKS条目/Minkowski尾、固定M同核拼接及omega/严格限序。归一√V_R不改纯幂；CCS/高阶根矩后继不倒填。
+
+[报告](../output/batch-39.md)、[来源](../input/batch39-source.json)、[采用](../input/adoption-scope-batch39.md)、[最终转录](../work/check-batch39-report-transcription.md)、[manifest](batch39-manifest.json)。15副本521487B、42occ18blobs、162身份45paths、54历史13triples，当前旁16/61/38独立；四账四freeze3嵌入恢复与六导航九操作保原字节。全peer只读，数学0，全uv，未来publication不预填。
+
+## 第三十八批历史：线性源路由与真实首次失配图
 
 [LR](../work/linear-cubic-source-routing-batch38.md)及[完整独审](../work/review-linear-cubic-source-routing-batch38.md)、[FMV](../work/first-mismatch-variance-transfer-batch38.md)及[完整独审](../work/review-first-mismatch-variance-transfer-batch38.md)均PASS。native/scale分别作者，response未参与这两稿形成，旧祖先角色照录；root不加数学票。
 

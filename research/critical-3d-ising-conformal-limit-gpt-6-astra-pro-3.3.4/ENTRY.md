@@ -1,6 +1,10 @@
 # 研究智能体团队
 
-**第三十八批当前入口：**Unit仍为Ising 3.3.4。[报告](output/batch-38.md)采用LR全第二源允许下的线性几何源下界，以及FMV真实原首次失配完成测度在即时图上的线性方差预算。native/scale分别作者，response分别完整非作者PASS；原账、原法则、实际质量分母与未付后续项不改。
+**第三十九批当前入口：**Unit仍为Ising 3.3.4。[报告](output/batch-39.md)采用完整实际共同停止QST与同一核的固定Schwartz补全SFC。Root分别与scale/native形成，response各自完整非作者PASS；相对√V_R归一、原proper Q和真实物理删图不变。
+
+第38研究1f03b043的27完整raw1860970B及独立回执f477889e的42397B878LF已核同。[地图](input/remote-main-intake-batch39.md)给完整11607叶、13平等unit、own835；[来源](input/batch39-source.json)保15副本521487B、42occ18blobs及全部原角色。正捕获、原P完成、CP额外擦除与完整纯幂非Gaussian共形题仍OPEN。
+
+**第三十八批历史入口：**Unit仍为Ising 3.3.4。[报告](output/batch-38.md)采用LR全第二源允许下的线性几何源下界，以及FMV真实原首次失配完成测度在即时图上的线性方差预算。native/scale分别作者，response分别完整非作者PASS；原账、原法则、实际质量分母与未付后续项不改。
 
 第37研究ba43a75c的24完整raw1552408B、独立回执7b025039的38038B均已核同。[地图](input/remote-main-intake-batch38.md)为7b025039完整组装树11377叶、13平等unit、own813；[来源](input/batch38-source.json)保12原件＋3metadata共796205B、40occ／19blobs。原inverse源费用、正odd捕获与完整纯幂非Gaussian共形题OPEN。
 

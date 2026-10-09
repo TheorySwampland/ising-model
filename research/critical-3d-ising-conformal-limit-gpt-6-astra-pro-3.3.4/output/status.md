@@ -1,6 +1,8 @@
 # 当前状态
 
-日期：2026-10-09 UTC。当前第三十八自然研究批次：[报告](batch-38.md)、[地图](../input/remote-main-intake-batch38.md)。LR实际全第二源线性源路由、FMV真实首次失配即时图方差支付均已有完整非作者PASS；新增§201—207。原source inverse／完整P终末继续／同law正odd捕获与完整非Gaussian共形题OPEN。
+日期：2026-10-09 UTC。当前第三十九自然研究批次：[报告](batch-39.md)、[地图](../input/remote-main-intake-batch39.md)。QST实际完整共同停止与SFC同核固定Schwartz补全分别完整非作者PASS；新增§208—214。相对方差fresh-spin接口不支付原协议正捕获、原P完成或完整纯幂非Gaussian共形目标，原题OPEN。
+
+第三十八批历史状态（2026-10-09 UTC）：[报告](batch-38.md)、[地图](../input/remote-main-intake-batch38.md)。LR实际全第二源线性源路由、FMV真实首次失配即时图方差支付均已有完整非作者PASS；新增§201—207。原source inverse／完整P终末继续／同law正odd捕获与完整非Gaussian共形题OPEN。
 
 第三十七批历史状态（2026-10-09 UTC）：[报告](batch-37.md)、[地图](../input/remote-main-intake-batch37.md)。CDT全第二源极小源占用已完整非作者PASS，QVL原properQ普通损失／有限horizon freshspin按原完整审稿接入；新增§194—200。原source inverse／同H正odd捕获与完整非Gaussian共形题OPEN。
 
@@ -2655,3 +2657,32 @@ h_k≤ell_tau不能反向支付原H_tau。旧初始Lp下delta^{1−1/p}终端界
 ## 207. 原账、角色和完整目标
 
 LR native作者、FMV scale作者，response分别完整非作者PASS；root本两稿只给问题/范围，旧post-TH角色照录。12数学原件323231B＋3metadata共15副本796205B16106LF；四账40occ19blobs、230声明43路径、67历史声明17triples，当前旁17/66/36不回写null/pending。Timár primary与QVL/PCC原文元数据分域，不加祖先票。QST/SFC/HM单独后继；原固定纯幂、全实mesh同一非Gaussian场、全部Schwartz混合矩、完整OS/clustering/光滑核/Möbius-SCT仍OPEN。数学0，全Python仅uv。
+
+
+## 208. 第38实际发布与第39基线
+
+研究1f03b043／父d1ee0054：27完整raw1860970B全核，保11579未选叶；回执f477889e／父研究：42397B878LF全核，保11606原叶。两次CAS各首轮成功。后续本地checkpoint旧输入文件名错误独立记录，新root v2读取实际校验文件后成功，非发布/raw失败。B39完整11607叶、own835、1027 treehash核同；829旧非导航826local+3remote保护。
+
+## 209. 实际完整共同停止
+
+原proper Q先按w_aw_bw_xw_y g(abxy)/(cV²)抽四物理marks，再真实(abxy,empty)双整数流，名义NS从(ab,empty)开始。T为消源或下一target-separating边回答之前；该边未读未删。旧OQ计数及KS有限偶source支持给T=N_T≤6U<∞ a.s.，并非E_QT有限；重复marks与孤立根保留。旧QVL级数精确望远镜得E_Q ell_T≤B_R=min(1,3(2delta−delta²)/c)。
+
+## 210. 同一full-spin核与整条记录
+
+每个有限F选择原MC/QVL的K_{R,F}，一核适用全部确定|h|≤Aw_R。可数有限F_T给可测条件核，上边际恒为原自由态，独立全部marks/整数currents/停止记录；下侧是真正fresh free H_T，不是current生成的旧replica。Gaussian-envelope有限向量W2²≤ΣA_i²B_R；完整有界Z/Lipschitz因子化取平方根，Q已归一不加c或m分母。原B37有限horizon合同原样保留。
+
+## 211. 平移Gaussian仅用于边际Schwartz尾
+
+实R≥1，半开单位cube C_j与Rj的整格舍入q给1_Cj(z/R)≤e^{3/2}w_R(z−q)。上态整数平移不变保持方差V_R，下态两点条目0≤G_H≤G_G给两边际块L2≤e^{3/2}a_j(f)√V_R；不是covariance difference的Loewner支配。Minkowski与Schwartz衰减使S_f(M)=Σ尾a_j→0，统一控制任意有限删除F；不改变源、Q或coupling。
+
+## 212. 固定Schwartz有限向量与限序
+
+中央截断|f_RM|≤A_f(M)w_R，A_f=||f||∞exp[3(M+1/2)²/2]。同核内差的归一L2≤A_f(M)√B_R+2e^{3/2}S_f(M)。固定有限实profiles给W2及L2≤omega_f(B_R)=inf_M[A_*(M)√B_R+2e^{3/2}S_*(M)]→0；完整有界Z/Lipschitz因子化同modulus，边际二阶可积允许线性增长Phi。每固定R先构造law，固定M后沿实际delta→0族limsup再M∞；不造族、不证未删场收敛、不用H/SQ。
+
+## 213. 未付原法则与后继
+
+相对√V_R不是固定纯幂。另抽fresh自由自旋不构造共同spin→marked-record反向核，不支付原P在T后的真实完成、FMV选取质量或J_g/R_T、CP额外core擦除、source inverse及正terminal odd捕获。原Q平均界不成为每个marks/history的统一小常数。随机共同中心CCS和高阶根矩HM/后继另稿，不从固定profiles免费推出；无限probe/S′拓扑和所有混合矩仍未给出。
+
+## 214. 来源、角色与完整原题
+
+QST root+scale形成、SFC root+native形成，response分别独立完整PASS；整合与转录无新增数学票。12数学原件239865B＋3metadata281622B＝15副本521487B10535LF。四账42occ18blobs、原绑定24/null18、162声明45paths、54历史13triples2refs；当前旁16/61/38不回填null/pending。四账四freeze及3内嵌作者raw exact；QVL4外置/2导航/32外账来源、SFC8metadata另计。固定纯幂、全实mesh唯一同场非Gaussian、全部Schwartz混合矩、完整OS/clustering/光滑核/Möbius-SCT仍OPEN；数学0，全uv。
