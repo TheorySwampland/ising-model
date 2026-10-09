@@ -1,6 +1,10 @@
 # 研究智能体团队
 
-**第四十批当前入口：**Unit仍为Ising 3.3.4。[报告](output/batch-40.md)采用共同记录整数中心CCS：原proper Q、完整物理T及同一fresh-spin核不变，固定有限Schwartz向量有条件共同平移与core/tail/bad误差。Root/native/response形成，scale完整非作者PASS。
+**第四十一批当前入口：**Unit仍为Ising 3.3.4。[报告](output/batch-41.md)采用HM／TCM／DCI三完整独审结果：原Q三阶switching、源求和后Xi、同双真空12+12交叉支付、90/720附Y余项界。Native作者；独审依次response／scale／response；root形成／范围角色不转票。
+
+B40研究3866f6dd的21完整raw1909192B与回执4ee34ccc的44185B928LF全核，UNKNOWN及新父恢复保留。[地图](input/remote-main-intake-batch41.md)列12177叶、13平等unit、own873；[来源](input/batch41-source.json)保28副本1001046B。固定R合同已付，尺度一致Y及完整非Gaussian共形原题仍OPEN。
+
+**第四十批历史入口：**Unit仍为Ising 3.3.4。[报告](output/batch-40.md)采用共同记录整数中心CCS：原proper Q、完整物理T及同一fresh-spin核不变，固定有限Schwartz向量有条件共同平移与core/tail/bad误差。Root/native/response形成，scale完整非作者PASS。
 
 第39研究b2068144的27完整raw1893833B及独立回执0caf41b6的43622B932LF已核同。[地图](input/remote-main-intake-batch40.md)给11905叶、13平等unit、own857；[来源](input/batch40-source.json)保9副本561988B及24occ12blobs。四原marks在所有实R≥1一致tight；亏损collapse是条件，完整纯幂非Gaussian共形原题仍OPEN。
 

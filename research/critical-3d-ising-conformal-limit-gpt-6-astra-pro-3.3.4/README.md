@@ -7,7 +7,15 @@
 - [output/status.md](output/status.md)：当前证据、缺口与接续目标。
 - [work/research-log.md](work/research-log.md)：按自然批次记录发现、失败与决策。
 
-## 第四十批当前入口
+## 第四十一批当前入口
+
+[报告](output/batch-41.md)接续B40研究3866f6dd（21完整raw1909192B）及回执4ee34ccc（44185B928LF）。研究CAS1成功；回执UNKNOWN后核fresh61419直承、own不变、receipt缺失，再新父CAS2成功，原因未推断。基线4ee34/tree5969，12177叶、13平等unit、own873、1106tree hash全核；867旧非导航864local＋3remote保护。
+
+[HM](work/higher-root-moment-closure-checkpoint-batch41.md)保原cV²三阶switching、Pi≠Q；有限路径只否定指定普遍点态两observer推广。[TCM v2](work/two-observer-source-capacity-remainder-v2-batch41.md)在原物理源求和后定义有序同双真空Xi，单源付6+60，原Q三阶66/528附Xi。[DCI](work/deletion-capacity-increment-payment-batch41.md)用条件完整C后的真实删域外部law，cross各付12，Y<=Xi<=Y+24V²F_*³，原Q三阶90/720仍附Y。
+
+[来源](input/batch41-source.json)、[地图](input/remote-main-intake-batch41.md)、[采用](input/adoption-scope-batch41.md)、[最终转录](work/check-batch41-report-transcription.md)、[manifest](check/batch41-manifest.json)。28副本1001046B19049LF；六数学账48条42local/11blob＋6primary/2URL，v2另重复8不增票，v1及DCI历史绑定不改。每固定实R精确临界全Gaussian合同成立；Y_R<=C V_R²lambda_R³的一致C、inverse-source历史／NS旗标／capture及完整纯幂唯一非Gaussian共形原题仍缺。
+
+## 第四十批历史入口
 
 [报告](output/batch-40.md)接续第39研究b2068144（27完整raw1893833B）与回执0caf41b6（43622B932LF），CAS各首次成功。只读基线0caf/tree5c2a833d，11905叶、13平等unit、own857；1070tree hash全核，848local与3remote旧非导航受保护。
 

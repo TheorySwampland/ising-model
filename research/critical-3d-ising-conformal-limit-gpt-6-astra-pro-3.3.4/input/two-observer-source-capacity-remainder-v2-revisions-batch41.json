@@ -1,0 +1,146 @@
+{
+  "schema": "ising334-tcm-v1-to-v2-format-only-revisions",
+  "status": "FROZEN exact formatting correction; no mathematical change or new review vote",
+  "reason": "Response identified two U+000C plus rac renderings in frozen TCM19 LF148 and LF150; root authorized a separate minimal version after DCI freeze. Neither original manuscript nor any original ledger/review/freeze is modified.",
+  "old_main": {
+    "path": "/workspace/scratch/8e5a123ef71e/next-batch-two-observer-source-capacity-remainder.md",
+    "bytes": 18746,
+    "lf": 185,
+    "cr": 0,
+    "git_blob": "12ba67a074063f5e850aa84617e4c9d524317a3d",
+    "sha256": "c1565f5917c3ee761f4794627d9189d0b765a18ba27905dc4ecc18bd5a63600b"
+  },
+  "new_main": {
+    "path": "/workspace/scratch/8e5a123ef71e/next-batch-two-observer-source-capacity-remainder-v2.md",
+    "bytes": 18748,
+    "lf": 185,
+    "cr": 0,
+    "git_blob": "1abca13ffd03b7cdfe59202efa018445178d7941",
+    "sha256": "b3e81bba6a0d3a69293945804105b5af052de5a371e2111f5f34b4f0d45dfae2"
+  },
+  "operations": [
+    {
+      "original_byte_offset_zero_based": 11918,
+      "original_line_one_based": 148,
+      "old_hex": "0c726163",
+      "new_hex": "5c66726163",
+      "old_codepoints": [
+        "U+000C",
+        "U+0072",
+        "U+0061",
+        "U+0063"
+      ],
+      "new_codepoints": [
+        "U+005C",
+        "U+0066",
+        "U+0072",
+        "U+0061",
+        "U+0063"
+      ],
+      "old_context": " \\boxed{E_QM_a^3\\le\\frac{66}{c}F_*^3+\frac{\\Xi_G(w)}{cV^2}.}"
+    },
+    {
+      "original_byte_offset_zero_based": 11987,
+      "original_line_one_based": 150,
+      "old_hex": "0c726163",
+      "new_hex": "5c66726163",
+      "old_codepoints": [
+        "U+000C",
+        "U+0072",
+        "U+0061",
+        "U+0063"
+      ],
+      "new_codepoints": [
+        "U+005C",
+        "U+0066",
+        "U+0072",
+        "U+0061",
+        "U+0063"
+      ],
+      "old_context": " \\boxed{E_QM_w^3\\le\\frac{528}{c}F_*^3+\frac{8\\Xi_G(w)}{cV^2}.} \\tag{TCM19}"
+    }
+  ],
+  "exact_checks": {
+    "replacement_count": 2,
+    "bytes_added": 2,
+    "original_FF": 2,
+    "new_FF": 0,
+    "forward_all_bytes_equal": true,
+    "reverse_all_bytes_equal": true,
+    "all_other_original_bytes_unchanged": true,
+    "LF_unchanged": true,
+    "no_mathematical_formula_content_change": true
+  },
+  "original_six_objects_preserved": [
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/next-batch-two-observer-source-capacity-remainder.md",
+      "bytes": 18746,
+      "lf": 185,
+      "cr": 0,
+      "git_blob": "12ba67a074063f5e850aa84617e4c9d524317a3d",
+      "sha256": "c1565f5917c3ee761f4794627d9189d0b765a18ba27905dc4ecc18bd5a63600b"
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/next-batch-two-observer-source-capacity-remainder-sources.json",
+      "bytes": 15752,
+      "lf": 278,
+      "cr": 0,
+      "git_blob": "cf6d25c866ad9b7fb0a4552e00fee3e7d5a765af",
+      "sha256": "5ec008f3012909e7c468e1e585f42d6340a350df4c04cbfd9bc19e75defa9a76"
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/next-batch-two-observer-source-capacity-remainder-freeze.json",
+      "bytes": 6333,
+      "lf": 147,
+      "cr": 0,
+      "git_blob": "d31f7d43d1ba85871b215df892b3c5dc86173a4f",
+      "sha256": "0021e5e48f1e07af35a681737bcf3da68cf30b457459a038454cd361e239ac0b"
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/review-next-batch-two-observer-source-capacity-remainder.md",
+      "bytes": 16006,
+      "lf": 131,
+      "cr": 0,
+      "git_blob": "50b09797aa3d8978958a28a101f6ecdad3764215",
+      "sha256": "9711b16df11f0e0b2d08360a9f522b06e6f8afb7b914dc93389c4363d455266f"
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/review-next-batch-two-observer-source-capacity-remainder-sources.json",
+      "bytes": 48752,
+      "lf": 989,
+      "cr": 0,
+      "git_blob": "d61498cd7366e6d1f142720ab6e5d416ba1c0ae9",
+      "sha256": "72e7a5231105c239318ded6cb69009b97fb32d128a437721acb12828120d70b3"
+    },
+    {
+      "path": "/workspace/scratch/8e5a123ef71e/review-next-batch-two-observer-source-capacity-remainder-freeze.json",
+      "bytes": 5458,
+      "lf": 114,
+      "cr": 0,
+      "git_blob": "493dafd3d01953469694a055762b78d91e49dd21",
+      "sha256": "09f5694402490e5c98b4221c659b6a651ddce487af0c4f4d7bb35ff4624533f4"
+    }
+  ],
+  "roles": {
+    "audit_native": "TCM author and format-only editor; DCI remains separately frozen against v1.",
+    "audit_scale": "Existing complete independent mathematical TCM reviewer. This record does not claim a new format review or a new math vote.",
+    "audit_response": "Detected the two rendering controls during direct upstream input reading; complete format audit not preclaimed.",
+    "root": "Authorized preserving v1 and creating this separate formatting version; no retrospective mathematics review claim."
+  },
+  "execution": {
+    "own_helper": {
+      "path": "/workspace/scratch/8e5a123ef71e/prepare_tcm_format_v2_native.py",
+      "bytes": 6849,
+      "lf": 135,
+      "cr": 0,
+      "git_blob": "59cacfaa04dec5cce0c13bb346519337c5d5fbfa",
+      "sha256": "977b4dccc808d87d6212f7dc19340f97a91f0b40d079f46137976ed8f26bbafd"
+    },
+    "launch": "uv run --no-project python",
+    "mathematical_programs": 0,
+    "received_helpers_executed": 0,
+    "old_frozen_objects_modified": 0,
+    "repository_writes": 0,
+    "failures": []
+  }
+}

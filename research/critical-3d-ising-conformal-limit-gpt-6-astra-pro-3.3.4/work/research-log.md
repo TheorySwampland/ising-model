@@ -889,3 +889,16 @@ CCS由root条件整数平移/好坏中心/四mark尾纲要，native早期共同m
 原chi4先验/重复labels Lebowitz三pairings/SFC Gaussian尾给四物理mark全实R≥1一致tight，常数12e^{3/2}/c，不用H/SQ或两点指数。沿真正delta-collapse族先n、再M、最后K；不造族、不证未删场收敛、归一仍√V_R。不同中心joint参考、spin依赖中心、P完成/CP额外/inverse源/正capture以及全部原始共形联合目标未付。
 
 Root完整读CCS199/review123、原freeze94/108、prep memo52/freeze150、draft124/companion272及24actor源字段，四原JSON和2嵌入作者独立重建。来源helper与9副本物化首轮PASS；一次大review metadata显示后全部必要字段有界重印，另旧root导航helper显示中段轻微截断后独立读操作段，未据此称祖先proof已读。9副本561988B11336LF，87身份29paths/28历史7triples2refs，当前旁12/24/24不改旧null。冻结draft保留，root六唯一替换、六导航九操作可逆；所有其他unit只读，数学0，全uv，实际publication/receipt另按执行记录。
+
+
+## 第四十一自然研究批次（2026-10-09 UTC）
+
+B40研究3866f6dd的21完整raw1909192B及回执4ee34ccc的44185B928LF全核；研究CAS1成功、回执UNKNOWN后按fresh61419直承/peer310三变化/own不变/receipt缺失恢复，CAS2成功而原因不推断。本地两schema断言与一诊断SyntaxError另保。B41只读12177叶、own873、13平等unit、1106tree hash，867旧非导航864local+3remote保护；相对B40有298路径变化、276外部仅metadata。
+
+HM由Native形成、response完整独审，保原cV²三阶switching及Pi≠Q；有限路径只否定指定点态推广。TCM由Native形成、scale完整独审，原源求和后同双真空Xi，单源6+60给66/528附余项。DCI由Native推导、response完整独审，root mixed-deletion方向保留；条件完整C后的真实删域外部及两项12+12给Y<=Xi<=Y+24V²F_*³、90/720附Y。Square正增量保零质量起点/epsilon/实际全零事件。
+
+Fixed finite roots TV、有限删域local tilt、每固定实R全Gaussian分层；W_R⁷仅固定R，F_*先用lambda_R。Y尺度一致、inverse-source历史与NS capture仍缺，signed drift等后继非本批前提，原始全部非Gaussian共形目标OPEN。
+
+Root完整读六数学主/审稿和freeze、TCMv2/格式核查、48数学来源字段，17JSON/5嵌入、358身份40paths、83历史7triples一ref与版本双向恢复独立核准；28副本1001046B19049LF首次物化PASS。44null/8含pending字符串与各actor失败记录原样。三次root metadata截断补读必要字段，ADC A.1–A.2/EGPS §6.2/PartIII Lemma4.2选段单列，0整篇新读/0新票。
+
+冻结draft166LF及companion不改，root九唯一替换/六导航九操作可逆。整合helper初次apply_patch因未加号空行被拒，创建/运行前失败；确认不存在后逐行前缀修复，单独事件保留。数学与received helper0，Python全uv，其他unit只读；实际父/CAS/raw/receipt按后续执行事实记录。

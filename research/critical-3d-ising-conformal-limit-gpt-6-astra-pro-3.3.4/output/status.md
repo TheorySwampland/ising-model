@@ -1,6 +1,8 @@
 # 当前状态
 
-日期：2026-10-09 UTC。当前第四十自然研究批次：[报告](batch-40.md)、[地图](../input/remote-main-intake-batch40.md)。CCS一个完整记录共同整数中心与原四mark全实tightness完整非作者PASS；新增§215—220。原Q/fullT/同核、相对√V_R及条件亏损族保持，原始非Gaussian共形联合目标OPEN。
+日期：2026-10-09 UTC。当前第四十一自然研究批次：[报告](batch-41.md)、[地图](../input/remote-main-intake-batch41.md)。HM／TCM／DCI三项完整非作者PASS，新增§221—227。原Q三阶90/720仍附Y_R/(c_R V_R²)余项；固定R合同与尺度一致支付分开，完整非Gaussian共形联合目标OPEN。
+
+第四十批历史状态（2026-10-09 UTC）：[报告](batch-40.md)、[地图](../input/remote-main-intake-batch40.md)。CCS一个完整记录共同整数中心与原四mark全实tightness完整非作者PASS；新增§215—220。原Q/fullT/同核、相对√V_R及条件亏损族保持，原始非Gaussian共形联合目标OPEN。
 
 第三十九批历史状态（2026-10-09 UTC）：[报告](batch-39.md)、[地图](../input/remote-main-intake-batch39.md)。QST实际完整共同停止与SFC同核固定Schwartz补全分别完整非作者PASS；新增§208—214。相对方差fresh-spin接口不支付原协议正捕获、原P完成或完整纯幂非Gaussian共形目标，原题OPEN。
 
@@ -2713,3 +2715,32 @@ QST root+scale形成、SFC root+native形成，response分别独立完整PASS；
 ## 220. 来源与完整原题缺口
 
 Root/native/response形成、scale完整CCS独审；转录/来源prep0新票。6原件145385B＋3metadata416603B＝9副本561988B11336LF。四原JSON及2内嵌作者raw exact；24occ12blobs，原14binding/10null，87身份29paths，28历史7triples2refs；当前旁12/24/24分开，8supporting与QVL4/2/32另计。不同centers的joint参考、fresh-spin依赖中心、原P完成、CP/inverse源及正odd仍未付；HM/TCM/Xi独立后继。固定纯幂、全实mesh唯一同场非Gaussian、全部Schwartz混合矩、完整OS/clustering/光滑核/Möbius-SCT仍OPEN，数学0，全uv。
+
+
+## 221. 第40实际发布与第41只读基线
+
+B40研究3866f6dd/父5d2e1726的21完整raw1909192B与回执4ee34ccc/父61419cb7的44185B928LF全核。研究CAS1成功；回执CAS1 UNKNOWN保留，fresh61419直承、3peer310变化、own872不变且receipt缺失，CAS2成功，原因未推断。两本地schema断言与一诊断SyntaxError另保。B41有12177叶、13平等unit、own873、1106tree hash全核；867旧非导航864local＋3remote保护，其他unit只读。
+
+## 222. 原proper-Q三阶接口
+
+HM保cV² E_Q M_a³=sum五物理权重 G_az g(bzxy) E^(az,bzxy) M_a²；五标记Pi≠Q，RM二阶界不能用于Pi。路径a-u-z-v-b区分物理源根与共同根的1/t²/t⁴；x=y=z具正源质量，仅否定指定点态推广，不给临界宏观频率或NS可达反例。FRA另一FK偏置law不可替用。
+
+## 223. 源求和后取正部的Xi
+
+同一P^(0,0)完整C_u,C_v保物理抵消根；原源求和消相关分母后再对有序C≠D容量组合取正部Xi。单源付6+60，E_Q M_a³<=66F_*³/c+Xi/(cV²)，M_w³<=528F_*³/c+8Xi/(cV²)。四物理根偶multiplicity保留，未偷换Pi或把两分量独立抽样。
+
+## 224. DCI同法则交叉支付
+
+条件完整C后外部严格G\C双真空；观测零电流不自动删G自旋耦合。容量split=cross+J_(G\C)(D)-J_G(D)，cross两项由one-hit及真实外部各付12V²F_*³。故Y<=Xi<=Y+24V²F_*³，原Q三阶90/720附Y/(cV²)，有序两朝向已计。Square例的零质量起点、epsilon正扰动与实际全零整数流事件给有限Y正贡献，不反证尺度退火上界。
+
+## 225. 每固定实R的精确临界合同
+
+固定有限roots/observers用KS与rooted完整有限atom TV取beta_c自由盒极限，有限删域用local tilt，不称全无限流TV。每实R>=1再恢复全Gaussian，固定W_R⁷处理signed/正部和，原c_R V_R²不换；有限F_*先由全临界lambda_R控制。得Y_R<=Xi_R<=Y_R+24V_R²lambda_R³及90/720附余项。无R一致W_R⁷、Y截断单调或max一致收敛前提，不用H/SQ/预设指数。
+
+## 226. 原审查和来源
+
+Native作者，HM/DCI完整审者response、TCM完整审者scale；root形成/范围保留，三PASS零必修，整合0新票。TCMv2仅两FF-rac修复+2B，v1/审稿/原账/DCI历史不改。25原件426475B＋3metadata574571B＝28副本1001046B19049LF；17JSON/5嵌入raw exact，六数学账48occ、v2重复8。358身份40paths，83历史7triples一ref；44null/8含pending字符串原样。当前六数学账34匹配occ/7blob/51paths，含v2为39occ/7/51；root primary另列无新前提。
+
+## 227. 后续付款与完整原题
+
+Y_R<=C V_R²lambda_R³、C独立R仍未证；另付后才给原Q三阶质量与平方UI。Signed drift等后继未采用；inverse-source历史、NS旗标、宏观capture仍缺。固定纯幂c_norm/Delta∈(1/2,1)、全实mesh无子列唯一S'极限、同一非Gaussian场、所有Schwartz混合矩、完整OS/Euclidean/反射正性/clustering、光滑异点核与全Möbius-SCT协变仍联合OPEN，数学0，全uv。

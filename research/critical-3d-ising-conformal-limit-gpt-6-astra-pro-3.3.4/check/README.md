@@ -2,7 +2,15 @@
 
 本目录保存与证明中具体代数风险对应的精确检查。所有脚本只使用 Python 标准库；使用仓库规定的 `uv run` 执行。
 
-## 第四十批：共同记录中心的Schwartz向量
+## 第四十一批：原三阶根矩与删除容量增量
+
+[HM](../work/higher-root-moment-closure-checkpoint-batch41.md)／[response审](../work/review-higher-root-moment-closure-checkpoint-batch41.md)、[TCMv2](../work/two-observer-source-capacity-remainder-v2-batch41.md)／[scale原完整审](../work/review-two-observer-source-capacity-remainder-batch41.md)、[DCI](../work/deletion-capacity-increment-payment-batch41.md)／[response审](../work/review-deletion-capacity-increment-payment-batch41.md)三完整PASS零必修；Native作者，root形成/范围不转票，格式/来源/转录0新票。
+
+核原cV²/Q/Pi差别/物理marks/偶装饰，源求和后Xi及66/528；同双真空完整C外部、12+12、有序Y夹界及90/720；square epsilon/实际正概率；固定有限root TV到各实R全Gaussian、W_R⁷仅固定R、F_*先用lambda_R。不能升级容量逐点单调、尺度一致Y、原NS capture或完整纯幂共形题。
+
+[报告](../output/batch-41.md)、[来源](../input/batch41-source.json)、[采用](../input/adoption-scope-batch41.md)、[最终转录](../work/check-batch41-report-transcription.md)、[manifest](batch41-manifest.json)。28副本1001046B；17JSON/5嵌入raw exact、48数学source/8格式重复、358身份40paths、83历史7triples一ref，当前旁与primary另列，旧44null/8pending字符串不改。六导航九操作可逆，数学0，全uv，其他unit只读。
+
+## 第四十批历史：共同记录中心的Schwartz向量
 
 [CCS主稿](../work/common-center-schwartz-fresh-spin-batch40.md)及[完整非作者审稿](../work/review-common-center-schwartz-fresh-spin-batch40.md)完整PASS；root/native/response形成，scale独审。当前转录/来源核对不新增数学票，QST/MPK形成及MC/FT SELF保持。
 

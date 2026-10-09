@@ -1,6 +1,14 @@
 # 输入说明
 
-## 第四十批远端接续
+## 第四十一批远端接续
+
+[地图](remote-main-intake-batch41.md)固定4ee34/tree5969，12177叶、13平等unit、own873、1106tree hash全核；867旧非导航864local＋3remote保护。B40研究21完整raw1909192B及回执44185B928LF全核，UNKNOWN与实际恢复保留。
+
+[来源](batch41-source.json)保25原件426475B和[sourceprep](../work/source-structure-higher-moment-batch41.md)／[原结构](source-structure-higher-moment-batch41.json)／[freeze](source-structure-higher-moment-freeze-batch41.json)三件574571B，共28副本1001046B19049LF。17JSON／5嵌入raw exact；358身份40paths，83历史7triples一ref；44null／8含pending字符串原样。六数学账48条，v2另重复8；当前六数学账34匹配occ/7blob/51paths，含v2为39occ/7/51，不倒填旧绑定。
+
+[采用](adoption-scope-batch41.md)限原Q三阶接口、Xi／Y附余项及每固定R合同；尺度一致Y、inverse-source和原题仍缺。Root primary读域另记，不新增整篇阅读或数学票。
+
+## 第四十批历史接续
 
 [地图](remote-main-intake-batch40.md)固定0caf41b6/tree5c2a833d：11905叶、13unit、own857、1070tree hash全核；851旧非导航848local+3remote保护。第39研究27完整raw1893833B与回执43622B932LF已核同。
 
