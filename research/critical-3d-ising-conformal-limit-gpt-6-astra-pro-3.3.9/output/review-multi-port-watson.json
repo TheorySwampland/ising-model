@@ -1,0 +1,129 @@
+{
+  "kind": "independent_exact_axis_addition_review",
+  "frozen_inputs": {
+    "work/multi-port-budget.md": {
+      "bytes": 33114,
+      "LF": 513,
+      "sha256": "a1e51ad40c4f5eb395ae550f9336ddf2685a62d9194877bca6431d6835461779",
+      "git_blob": "c61f2228aa7f1c81ebc3e0d18a8ad682bc50abd7"
+    },
+    "msg/multi-port-budget.md": {
+      "bytes": 11111,
+      "LF": 120,
+      "sha256": "32004cdcfe4600b10a17c390e4f42bb15f3ed5d8435361252582a2dcda7603f4",
+      "git_blob": "ebaae7a967f4d553935e16c109eecf60fa5bdb50"
+    },
+    "tools/multi-port-watson.py": {
+      "bytes": 4335,
+      "LF": 114,
+      "sha256": "090e1385971942ab2bfe35c4dba96911e1463a866b3ec0a8b1fae7b80f04f90f",
+      "git_blob": "b3e16c289d4ad3098c0505d8044be865d0fe3449"
+    },
+    "output/multi-port-watson.json": {
+      "bytes": 53312,
+      "LF": 988,
+      "sha256": "0cee51b730865a28ab08ed6e46b8f7bdd2e00a69b4c128efc959248854d0dc99",
+      "git_blob": "4396eebe34e0c2266e47a8758f6c8b05fe93b7e1"
+    }
+  },
+  "checker": {
+    "path": "tools/review-multi-port-watson.py",
+    "bytes": 8134,
+    "LF": 195,
+    "sha256": "fe4fb94ab96043231c0540698d92a9daa34064ceae877fbbce41e29c0ac7e900",
+    "git_blob": "3099091dd4d200c305a5b649e61290854486696c"
+  },
+  "recurrence": "C_d(m)=sum_{k=0}^m binom(2m,2k)binom(2k,k)C_{d-1}(m-k)",
+  "initial_condition": "C_0(0)=1; C_0(m)=0 for 1<=m<=100",
+  "dimension_passes": 3,
+  "half_times_checked": [
+    0,
+    100
+  ],
+  "integer_return_counts_checked": 101,
+  "sequence_counts_and_reduced_probabilities_checked": 101,
+  "rational_metadata_fields_checked": 15,
+  "complete_json_schema_and_text_metadata_checked": true,
+  "all_independent_counts_sha256": "bbf15d4e265404847e3ae70b33f708960931dd6cf4d2ef4366c7f0cd8cf6cbc6",
+  "first_four_counts": [
+    "1",
+    "6",
+    "90",
+    "1860"
+  ],
+  "last_count": "99201886661287380106683674163832648007679968897681552071604271733492024836722435910118088254010814369837847953988646841833979364537856877397029646707480",
+  "verified_rational_metadata": {
+    "partial_sum": {
+      "numerator": "968196441554217673882979450620642830831659889553424030945193216416970470913692917814138007506476098031650998341443738964202055220790637652456814085692891",
+      "denominator": "658680900944486729624961252343786623986093742831002206011541788480112545601265029350419968118452310643229653497956990479868001914379005003679036407283712"
+    },
+    "partial_sum_upper": {
+      "numerator": "147",
+      "denominator": "100"
+    },
+    "partial_sum_margin": {
+      "numerator": "1612070854445466642839758118087660697447810203730297294330316219874278004166883274483640691219965347414807513825926030097689833662492573784235825354141",
+      "denominator": "16467022523612168240624031308594665599652343570775055150288544712002813640031625733760499202961307766080741337448924761996700047859475125091975910182092800"
+    },
+    "gaussian_tail_upper": {
+      "numerator": "12",
+      "denominator": "209"
+    },
+    "exponential_tail_upper": {
+      "numerator": "30731416114465972857382192189351708728695189665523238923674493683328130927572621209373194032534511005370522713600681347828721497317266857451649122618228867072",
+      "denominator": "1783111408750171613358284654704555199850663267218111233169598140207960345041590964148509519382697890732694214278849484886710511523342184294865248745653825827045417432011"
+    },
+    "exponential_tail_display_upper": {
+      "numerator": "1",
+      "denominator": "1000000000"
+    },
+    "watson_rational_upper": {
+      "numerator": "34082914582870794871590014088943497367856074265224068862827997767638287698837005040194870244201309524161270035866243014924342578040026622183800790133948893639036877309441280572169596798597570968745483137971802254226045105689911442586282963292890111966737268831119877422952654677410006024438923277700166056603050547449168779",
+      "denominator": "22315527154799163552525187200560704306478866866454987157177024849539474727642495101275405210106520235838282154654181276352822552466261826214764659537763059281082925694891368340648744890789691858565233926960712727245067589251867746889337491908234527491011825018282600161342059552351357774184400839207621995548888204006391808"
+    },
+    "coarse_rational_upper": {
+      "numerator": "319230000209",
+      "denominator": "209000000000"
+    },
+    "watson_target": {
+      "numerator": "153",
+      "denominator": "100"
+    },
+    "coarse_target_margin": {
+      "numerator": "539999791",
+      "denominator": "209000000000"
+    },
+    "IR_beta_upper": {
+      "numerator": "51",
+      "denominator": "200"
+    },
+    "transmission_upper": {
+      "numerator": "2499",
+      "denominator": "10000"
+    },
+    "atanh_lower_two_terms": {
+      "numerator": "255102085833",
+      "denominator": "1000000000000"
+    },
+    "atanh_beta_margin": {
+      "numerator": "102085833",
+      "denominator": "1000000000000"
+    },
+    "max_degree_five_row_sum_upper": {
+      "numerator": "12499",
+      "denominator": "4"
+    }
+  },
+  "exact_checks": {
+    "partial_sum_lt_147_over_100": true,
+    "exponential_tail_lt_1e_minus_9": true,
+    "exact_watson_lt_coarse_lt_153_over_100": true,
+    "watson_target_over_six_eq_51_over_200": true,
+    "51_over_200_lt_two_term_atanh_lower": true,
+    "transmission_lt_one_quarter": true,
+    "row_upper_eq_12499_over_4_lt_3125": true
+  },
+  "analytic_review_separate": "This computation checks the finite integer and rational data only. The Fourier identity, analytic infinite tail, original FSS normalization, mixed-field SAW recursion and lattice arguments are proved/reviewed in prose.",
+  "execution_scope": "One new deterministic exact verification. No author program or old checker is imported or executed; no quadrature, sampling, floating-point sign test or simulation is used. Author-program bytes are read only for freeze identity.",
+  "status": "PASS"
+}

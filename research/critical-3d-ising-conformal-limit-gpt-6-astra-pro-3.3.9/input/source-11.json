@@ -1,0 +1,888 @@
+{
+  "unit": "Ising 3.3.9",
+  "repository": "https://github.com/ACACIA0047/ising-model",
+  "branch": "main",
+  "unit_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9",
+  "batch": 11,
+  "research_date_utc": "2026-10-09",
+  "status": "Final source index: all four designated complete nonauthor reviews are PASS and bind their frozen author artifacts. The root report, README and assembly record are frozen; the separate later batch-scope audit and actual publication receipt are not anticipated.",
+  "previous_own_publication": "ef5a180ba073b5acfea3b8acfe3cb65e88d3256d",
+  "initial_readonly_head": "3f4424e14234e47fa5fc8c49252d5959a7e515cd",
+  "initial_commit_tree": "d2d9abf9e45bb480c41a1ca15125c3e335278dad",
+  "preassembly_readonly_head": "5a056161436b238ea1ed3c6f3983a4d1a839e4fb",
+  "preassembly_commit_tree": "eacb0e80901bdf801f7f09535f3e98d767f29124",
+  "original_inputs": [
+    {
+      "path": "ENTRY.md",
+      "bytes": 5905,
+      "lines": 67,
+      "sha256": "3aa0e08aa216d7a380e05b1222dd7e20c742b3cf318e83fcb1edb48d8e5f8ab5",
+      "blob_sha": "8f3e0c438be4ef4963542abbe0f5c38c6df8a8f9",
+      "read_scope": "Complete fresh reading by all four authors for batch 11, as recorded in intake and their own handoffs. This source index does not alter the original task."
+    },
+    {
+      "path": "input/problem.md",
+      "bytes": 2354,
+      "lines": 18,
+      "sha256": "331b5e45222299eabc7162dc4603c882bae5ebcbda9097b5e1d1ba71caa91634",
+      "blob_sha": "30a1064c0386821a8a3653fa52eb0e8791b92a76",
+      "read_scope": "Complete fresh reading by all four authors for batch 11, as recorded in intake and their own handoffs. This source index does not alter the original task."
+    },
+    {
+      "path": "input/README.md",
+      "bytes": 2496,
+      "lines": 23,
+      "sha256": "f894a8ef63fc2cf26f1d469f4daa3a2276bfa63571f2b41d31eb212a75e6db71",
+      "blob_sha": "69e53a77f359b2027ca5153d3973fc1c6820a008",
+      "read_scope": "Complete fresh reading by all four authors for batch 11, as recorded in intake and their own handoffs. This source index does not alter the original task."
+    }
+  ],
+  "repository_instruction": {
+    "path": "AGENTS.md",
+    "blob_sha": "a25aef365903faa0f4faed1f8b6255385620b25d",
+    "read_scope": "Completely reread by the four authors for exploratory work. AGENTS2 was not read. Python is executed through uv run."
+  },
+  "baseline": {
+    "own_subtree": "89f0a42dda648f1797932e307d5d6e4f7472f17d",
+    "file_count": 196,
+    "reader": "root",
+    "preservation": "The 195 previous non-README files remain frozen. Root alone updates README. New author, review, exact-certificate and assembly artifacts are separately retained; no concurrent work is overwritten.",
+    "initial_match_scope": "Root's intake identifies the current own subtree as exactly the previous published subtree. This index does not manufacture a separate whole-repository local validation count."
+  },
+  "remote_comparison": {
+    "initial": {
+      "head": "3f4424e14234e47fa5fc8c49252d5959a7e515cd",
+      "root_tree": "d2d9abf9e45bb480c41a1ca15125c3e335278dad",
+      "research_tree": "67622c5216d69de16f3ec8f5bbf59413bb428080",
+      "own_subtree": "89f0a42dda648f1797932e307d5d6e4f7472f17d",
+      "reader": "root",
+      "read_scope": "Nonrecursive root and research inventories, plus complete untruncated recursive reads of each changed research child at both immutable endpoints. No whole-repository recursive response was needed.",
+      "added_leaves_from_previous_publication": 205,
+      "modified_leaves_from_previous_publication": 25,
+      "removed_leaves_from_previous_publication": 0,
+      "changed_leaves_from_previous_publication": 230,
+      "own_changed": 0,
+      "peer_leaf_changes": {
+        "3.3.2": {
+          "added": 15,
+          "modified": 5,
+          "removed": 0
+        },
+        "3.3.3": {
+          "added": 152,
+          "modified": 3,
+          "removed": 0
+        },
+        "3.3.4": {
+          "added": 19,
+          "modified": 6,
+          "removed": 0
+        },
+        "3.3.5": {
+          "added": 8,
+          "modified": 5,
+          "removed": 0
+        },
+        "3.3.8": {
+          "added": 2,
+          "modified": 1,
+          "removed": 0
+        },
+        "unnumbered gpt-6-astra-pro": {
+          "added": 9,
+          "modified": 5,
+          "removed": 0
+        }
+      },
+      "scope": "These 230 leaves are metadata changes, not 230 mathematical readings. Some 3.3.6 batch-16 work was already present in the preceding publication parent while outside batch 10's adopted frontier."
+    },
+    "preassembly": {
+      "head": "5a056161436b238ea1ed3c6f3983a4d1a839e4fb",
+      "root_tree": "eacb0e80901bdf801f7f09535f3e98d767f29124",
+      "research_tree": "9d68fe4124883a8677aea84ce59a5353ee643ec2",
+      "own_subtree": "89f0a42dda648f1797932e307d5d6e4f7472f17d",
+      "own_changed": 0,
+      "reader": "root",
+      "read_scope": "Only root and research direct-child metadata were compared with the mathematical intake. No new complete leaf count or new mathematical reading is asserted at this checkpoint.",
+      "changed_research_children_from_initial": [
+        "3.3.2",
+        "3.3.3",
+        "3.3.4",
+        "unnumbered gpt-6-astra-pro"
+      ],
+      "publication_scope": "The actual later expected-head publication parent, resulting trees and receipt are separate. This preassembly checkpoint does not predict a later main head."
+    },
+    "scope": "Metadata inventories do not confer proof or reading status. Mathematical adoption remains pinned to the named exact sources at the intake commit."
+  },
+  "intake": {
+    "path": "msg/intake-11.md",
+    "bytes": 6389,
+    "lines": 63,
+    "sha256": "4dbab7feb20a872975bd1128420ffcc51782524e0a11d2eb9a6e8c97c60edbdf",
+    "blob_sha": "485e4784664259aa7d9b047abfa329478b96b182"
+  },
+  "inherited_inputs": [
+    {
+      "path": "work/radial-source.md",
+      "bytes": 17585,
+      "lines": 350,
+      "sha256": "5cb66b1cbef2b2ab89afe8c8ae37f8bae2c371c54d4cf85cc9a4b9121a765eea",
+      "blob_sha": "c6ef89e45d61e6128df3100fa21e0e5cd4a1a0c7",
+      "readings": [
+        {
+          "reader": "root",
+          "read_scope": "Relevant complete signed-orthant argument, moment/mean bounds and source comparison through its complex remainder; RS3--RS6 and original-source interfaces used."
+        },
+        {
+          "reader": "multi_terminal",
+          "read_scope": "Reviewed inherited signed-orthant estimates and exact identities checked where RCA applies them; not a new full review of all RS ancestry."
+        }
+      ],
+      "adoption_scope": "Existing real-tilt radial variance/moment and source bounds. The new RCA counterterm is not the first radial expansion."
+    },
+    {
+      "path": "work/radial-local-comparison.md",
+      "bytes": 23499,
+      "lines": 393,
+      "sha256": "918e41bad4973fb9f414dbeb9be67282fd32dfe3ffca5b80ccd579600e68a5df",
+      "blob_sha": "a784e0ef34451e4958d5cd46dd85d67bd337a9b6",
+      "readings": [
+        {
+          "reader": "root",
+          "read_scope": "Complete main proof read for RCA continuation, especially RLC6--RLC20 and Sections 9--10."
+        },
+        {
+          "reader": "multi_terminal",
+          "read_scope": "Prior complete designated RLC review inherited; the actual bracket, weighted coupling, exponential and complex passages rechecked for the new signed auxiliary action."
+        }
+      ],
+      "adoption_scope": "Existing four-process comparison, actual exponent-field critical continuity, complex-source bound and thermodynamic-first proof pattern. No quantitative critical equation of state is added."
+    },
+    {
+      "path": "work/boundary-scale.md",
+      "bytes": 35600,
+      "lines": 620,
+      "sha256": "2e50f8ef469f33b51668371cb58ffefc7f7cba204d653a30421462b9d62fab12",
+      "blob_sha": "8b43886278ba9d2129945e87e7a6e660b38796e9",
+      "readings": [
+        {
+          "reader": "multi_terminal",
+          "read_scope": "BS7--BS10 finite coloring proof and BS21--BS23c complex/martingale arguments read for PSR."
+        },
+        {
+          "reader": "root",
+          "read_scope": "Complete finite coloring/fixed-source passage in Section 2, BS20--BS23 and complete scalar refinement BS23a--BS23c read for the PSR review."
+        }
+      ],
+      "adoption_scope": "One-positive-source finite scalar FK martingale and complex estimate; no simultaneous optimal coloring for all signed Schwartz probes."
+    },
+    {
+      "path": "work/fourth-order-transfer.md",
+      "bytes": 20655,
+      "lines": 338,
+      "sha256": "16f888d44a4ec51051a26023d718e316aa5cf314a84eb2cbf36db7db230459fe",
+      "blob_sha": "5e5d14ee6522234b961963cb57208abb2dd8a45a",
+      "readings": [
+        {
+          "reader": "multi_terminal",
+          "read_scope": "Sections 1--2 through the finite scalar source-order interface reread for PSR."
+        },
+        {
+          "reader": "root",
+          "read_scope": "Sections 1--2 finite clock proof, fourth-Ursell identity, FT1--FT7 and scalar budget reconstructed for PSR. Root authored the old FT note; this is not a new independent FT review."
+        }
+      ],
+      "adoption_scope": "Previously reviewed zero-field fourth-order coupling comparison, with its retained Defect attribution. Applied to the actual auxiliary-spin zero-field model, not directly to a positive-field fourth cumulant."
+    },
+    {
+      "path": "work/pinned-curvature.md",
+      "bytes": 28142,
+      "lines": 378,
+      "sha256": "3c271bb8ccfa01ebc5bf9195ca2e789f9543ff536d0566d883bb753127964b0b",
+      "blob_sha": "a3882433170458bad7f7f5c117c96968dea6333e",
+      "readings": [
+        {
+          "reader": "multi_terminal",
+          "read_scope": "Complete main and handoff reread before PSR."
+        },
+        {
+          "reader": "root",
+          "read_scope": "Actual pin identity and GHS interface used in the PSR review as retained results; no additional whole-PC review ticket claimed."
+        }
+      ],
+      "adoption_scope": "Existing actual source-root pin identity and finite curvature interface. The previous fixed-one-port restriction is not silently removed and its lower terms summed."
+    },
+    {
+      "path": "work/real-response.md",
+      "bytes": 18411,
+      "lines": 362,
+      "sha256": "a253a6fcedd029ec83259942d397feaa53fd5584b2ce21432f3b19465586b0b8",
+      "blob_sha": "11da5317724ca6acf22f66e39651bbfabae14733",
+      "readings": [
+        {
+          "reader": "multi_terminal",
+          "read_scope": "Complete Section 5, equations (21)--(24), reread after root identified its prior near-diagonal estimate."
+        },
+        {
+          "reader": "root",
+          "read_scope": "Complete Section 5 reread for PSR32 and its factor-two normalization; earlier actual field interfaces retained."
+        },
+        {
+          "reader": "patch_response",
+          "read_scope": "Inherited Section 2 finite GKS/GHS actual response and old Lee--Yang/Jensen interface used for MW; no fresh full primary GHS proof audit."
+        },
+        {
+          "reader": "cycle_scale",
+          "read_scope": "Exact inherited Jensen response interface reused for MP and independently converted for MW; no full RR rereading claimed for this batch."
+        }
+      ],
+      "adoption_scope": "The six-pair near-diagonal O(((r+1)/N)^3) estimate is old and retains the attribution there to unit 3.3.1. The scalar Lee--Yang response bound is also inherited."
+    },
+    {
+      "path": "work/multi-terminal.md",
+      "bytes": 30949,
+      "lines": 574,
+      "sha256": "190f1bfba97e63922ae7497ae11d8cc37f2f226f35f9c1df1bcc8db3ddfe9143",
+      "blob_sha": "67c33dbc74fcf4fdf59bf28889da452f4acd08ba",
+      "readings": [
+        {
+          "reader": "cycle_scale",
+          "read_scope": "Complete relevant MT29--MT32 source-potential and microscopic-budget proofs read for MP."
+        },
+        {
+          "reader": "root",
+          "read_scope": "MT30 complete all-space convolution-square proof reread in PSR review."
+        },
+        {
+          "reader": "multi_terminal",
+          "read_scope": "Previously authored/reviewed actual source-potential and microscopic increment interfaces reused; no new review vote inferred."
+        },
+        {
+          "reader": "patch_response",
+          "read_scope": "Complete adopted MT29--MT32 statements/proofs in Sections 7--8 reread for the MP review."
+        }
+      ],
+      "adoption_scope": "MT30 is the whole-space source-potential bound credited to multi_terminal. MT8 and MT32 supply the prior single-edge squared fourth seed and its vanishing sum, not a bound on the whole nonlinear fourth increment."
+    },
+    {
+      "path": "work/core-response.md",
+      "bytes": 28301,
+      "lines": 493,
+      "sha256": "fda0ad7328c485a1cf83a5da4e3b390032f27a3126ad953741fee6b03919262e",
+      "blob_sha": "813296a116fce7d68d949466156f074b23bd8854",
+      "readings": [
+        {
+          "reader": "cycle_scale",
+          "read_scope": "Complete main reread before the dense multi-port continuation."
+        },
+        {
+          "reader": "multi_terminal",
+          "read_scope": "Complete CR8 sourced-current pairing argument used in PSR with repeated marks reduced explicitly."
+        },
+        {
+          "reader": "root",
+          "read_scope": "CR8 and complete sourced-current pairing proof reread for the PSR review."
+        }
+      ],
+      "adoption_scope": "The bounded active-source-port cost motivates the new dense graph test. The old crossed-cube checker was not rerun and no general EF13 is assumed."
+    },
+    {
+      "path": "work/collective-clock-response.md",
+      "bytes": 27782,
+      "lines": 369,
+      "sha256": "b2b222a36d7e61dab2ed87d708f95ca14ba74153f1b0eedb69e2818f31ec0132",
+      "blob_sha": "5eedf3a01c38ba8874eb444f7c01d0ac08c59212",
+      "readings": [
+        {
+          "reader": "cycle_scale",
+          "read_scope": "Complete main reread, including CCR13--CCR15 and their bounded-block-cycle-rank proof."
+        }
+      ],
+      "adoption_scope": "The matching complement has a single block of volume-order rank, so the old bounded-per-block-rank hypothesis does not cover the new example. Its source-scale inputs remain inherited."
+    },
+    {
+      "path": "work/cycle-scale.md",
+      "bytes": 28744,
+      "lines": 486,
+      "sha256": "1a41661b73582a2ee553d63866ea2264610aff17b232cea72b425776097511fb",
+      "blob_sha": "c2b96eafc86eca0f32854a6834abc84174f35ee7",
+      "readings": [
+        {
+          "reader": "cycle_scale",
+          "read_scope": "Complete relevant Section 2 conditional pin sensitivity, FKG compression and same-g0 pressure bracket read for MP."
+        },
+        {
+          "reader": "patch_response",
+          "read_scope": "Section 2 CS11--CS13 actual conditional FKG compression reread for the MP review; no full ancestor audit."
+        }
+      ],
+      "adoption_scope": "The FKG compression mechanism is old. The new MP ingredient extends the conditional remainder from a forest to a genuinely dense degree-five graph using an exact mixed-field path bound."
+    },
+    {
+      "path": "work/magnetic-scale-10.md",
+      "bytes": 24059,
+      "lines": 384,
+      "sha256": "da9b0fb8d5d3b24b631ff8999ac02b56c591203ebde1bf9f92a325c2a9cc4445",
+      "blob_sha": "6ea0035516a3711a4d1861556b1c0709b2a3ad57",
+      "readings": [
+        {
+          "reader": "patch_response",
+          "read_scope": "Reviewed MS10.11--MS10.15 actual-response/zero normalization and homogeneous comparator reused for MW."
+        },
+        {
+          "reader": "cycle_scale",
+          "read_scope": "MS10.12 read at its exact normalizer for MP; inherited own-variance conversion independently reconstructed in the MW review."
+        }
+      ],
+      "adoption_scope": "The Jensen inequality and its first-zero/fourth-deficit implications are not new batch-11 theorems."
+    }
+  ],
+  "peer_sources": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/radial-endpoint.md",
+      "ref": "3f4424e14234e47fa5fc8c49252d5959a7e515cd",
+      "blob_sha": "727d7cbc22b3635d3433705f96e640991fea43c5",
+      "bytes": 28091,
+      "lines": 461,
+      "readings": [
+        {
+          "reader": "root",
+          "read_scope": "Complete main read; adopted RE1--RE12 and checked that RE25--RE26 nearest-neighbor-only obstruction is already proved."
+        },
+        {
+          "reader": "multi_terminal",
+          "read_scope": "Complete main read in RCA review; independent reconstruction of adopted signed RE1--RE12 and the stated RE25--RE26 class obstruction."
+        }
+      ],
+      "adoption_scope": "Existing signed row-bounded orthant mean/pair expansion and changed-edge primitive. The first range-two expansion and nearest-neighbor-only obstruction are attributed to this source, not counted as new. RE31--RE33, GC/PT/IF ancestors and the old checker are not additional premises."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/radial-endpoint-review.md",
+      "ref": "3f4424e14234e47fa5fc8c49252d5959a7e515cd",
+      "blob_sha": "6ead6526c7ee892e5f198c7cdd93d27742be382f",
+      "bytes": 22766,
+      "lines": 232,
+      "readings": [
+        {
+          "reader": "root",
+          "read_scope": "Complete paired review read."
+        },
+        {
+          "reader": "multi_terminal",
+          "read_scope": "Complete paired review read; not substituted for the independent finite RE reconstruction in the new RCA review."
+        }
+      ],
+      "adoption_scope": "Actual existing proof-review scope; no automatic new review ticket for every named ancestor or checker."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch16-magnetic-crossover-boundary.md",
+      "ref": "3f4424e14234e47fa5fc8c49252d5959a7e515cd",
+      "blob_sha": "745d0d18dea06c02dfcb33f90e86835889c09a81",
+      "bytes": 31130,
+      "lines": 466,
+      "sha256": "dd80873419d373b647ff45be5b98b74cb40cb87406c5a330d121484ceba32cc3",
+      "reader": "patch_response",
+      "read_scope": "Complete MC1--MC38 main, source table and status read.",
+      "adoption_scope": "Prior MC14--MC16 small-field lower direction and homogeneous-comparator N^(3/2) susceptibility necessity credited. DCT lower input checked at its primary source. The MC24--MC26 old SD-current radius bound and another independent review were not adopted or newly read."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/scalar-magnetic-envelope-with-uniform-response.md",
+      "ref": "3f4424e14234e47fa5fc8c49252d5959a7e515cd",
+      "blob_sha": "9e1052ee6bc9017dd681b7db35f85f705d8caab0",
+      "bytes": 36854,
+      "lines": 600,
+      "sha256": "cd33e44cd82542616700c75e53099da74e573e15832f180248a274e3e045780b",
+      "authors": [
+        "that unit's root",
+        "batch85_current_core"
+      ],
+      "reader": "patch_response",
+      "read_scope": "Complete final canonical main read, including finite CW blocks, normalized field-tail bounds, two-peak zero-field law, block Gaussianization, common envelope and uniform local response.",
+      "adoption_scope": "A rigorous changing finite dense-graph calibration showing insufficiency of scalar-envelope information; not a fixed original cubic-lattice counterexample or a premise of MW."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-scalar-magnetic-envelope-with-uniform-response.md",
+      "ref": "3f4424e14234e47fa5fc8c49252d5959a7e515cd",
+      "blob_sha": "b1da1584e4559951e1be8ee9deb8f3a06f8e5401",
+      "bytes": 36285,
+      "lines": 378,
+      "sha256": "a66462dddfd3b58df7a2b96a0d7e82cc89ce83c9ea0838dc789a37f798198648",
+      "reviewer": "that unit's /root/batch85_global_frontier",
+      "reader": "patch_response",
+      "read_scope": "Complete review, including the final canonical binding, read.",
+      "adoption_scope": "Final PASS binds the actual canonical main. The earlier raw blob 5c52725040db44c87c2220a775a83d6079d319dd is historical; no unseen map or ancestor is counted as a new full read."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch16-cycle-retained-margin-counterexample.md",
+      "ref": "3f4424e14234e47fa5fc8c49252d5959a7e515cd",
+      "blob_sha": "477564ffdcf2c7bec3574ac93a51dd503ac5ac8f",
+      "bytes": 23164,
+      "lines": 438,
+      "sha256": "98111d27e882778e97aaf72c5a9929b7f36f3e2c89e658ec6f803130f5efb337",
+      "reader": "cycle_scale",
+      "read_scope": "Complete manuscript read at the exact blob; self-contained Sections 2--5 finite-cycle formulas and rational sign proof independently reconstructed.",
+      "adoption_scope": "At n=256 and tanh(J)=31/32, the strengthened E+D0<=2K margin fails. This high coupling is outside the original beta_c range; neither the bare margin nor the original cubic model is disproved. Later ancestry/gluing assertions are not imported and this is no premise of MP."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/cubic-damage-source-tail-batch37.md",
+      "ref": "3f4424e14234e47fa5fc8c49252d5959a7e515cd",
+      "blob_sha": "e9144dc3eb8948a5e6c375717dde21509d639111",
+      "bytes": 21359,
+      "lines": 236,
+      "sha256": "dddd315194902a5f5be743408f4d0f1fe0d2b22f08e438f9a875540c82f3a9b7",
+      "reader": "multi_terminal",
+      "read_scope": "Complete main read and exact blob checked.",
+      "adoption_scope": "Preserves the original four-mark Q/query record and pays only a cubic-logarithmic source-occupation threshold. No inverse-source-moment or complete positive-pin amplitude is supplied; unread rooted-current/RM ancestors and candidate review status are not upgraded. No statement is a premise of PSR."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/gram-deletion-covariance-fee.md",
+      "ref": "3f4424e14234e47fa5fc8c49252d5959a7e515cd",
+      "blob_sha": "bc23af8ab7624d2dcd305065830ca404554a6f73",
+      "bytes": 9801,
+      "lines": 153,
+      "sha256": "e11771d63b5d502a4e991028a33268e1ad06250091d52770a6f098c48e4891fb",
+      "reader": "multi_terminal",
+      "read_scope": "Complete main read and exact blob checked.",
+      "adoption_scope": "Retains the original initial Gram law, inverse normalization and full matrix contractions. Initial deletion-covariance fees do not control a positive-time posterior kernel. Unread CJN/current ancestors and review status are not upgraded; not a premise of PSR."
+    }
+  ],
+  "located_but_unread": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/uniform-critical-spin-kernels-and-random-infinite-deletion.md",
+      "ref": "3f4424e14234e47fa5fc8c49252d5959a7e515cd",
+      "blob_sha": "8b6a578e0e6900d54739d293d8f5ae418f88095c",
+      "read_scope": "Root supplied a metadata pointer. cycle_scale did not fetch or adopt its mathematical body for MP; no additional review ticket is inferred."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/mass-truncation-kernel-obstruction.md",
+      "ref": "3f4424e14234e47fa5fc8c49252d5959a7e515cd",
+      "blob_sha": "1ef076b7b482cf292b887e88fffdd1e751031a5e",
+      "read_scope": "Root supplied a metadata pointer. cycle_scale did not fetch or adopt its mathematical body for MP."
+    },
+    {
+      "id": "GHS70-new-search",
+      "reader": "patch_response",
+      "read_scope": "Metadata located in a public search only; no newly acquired theorem body. The needed finite GHS interface is inherited."
+    },
+    {
+      "url": "https://arxiv.org/abs/2107.09243",
+      "reader": "patch_response",
+      "read_scope": "Ding--Song--Sun search metadata only; no new theorem adopted."
+    },
+    {
+      "url": "https://thesis.caltech.edu/3726/",
+      "reader": "patch_response",
+      "read_scope": "Siu 1984 thesis entry located; full thesis not obtained or adopted."
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.08980",
+      "reader": "root",
+      "read_scope": "Search result concerning a Ding--Song--Sun extension to a GHS class; full paper not read or adopted."
+    },
+    {
+      "url": "https://cmsr.rutgers.edu/images/people/lebowitz_joel/publications/jll.pub_101.pdf",
+      "reader": "patch_response",
+      "read_scope": "New open returned a reading error. This is not a new Lebowitz primary proof reading; existing GHS interfaces retain their previous scope."
+    }
+  ],
+  "new_primary_reading": [
+    {
+      "id": "FSS1976-author-PDF",
+      "authors": [
+        "J. Fröhlich",
+        "B. Simon",
+        "T. Spencer"
+      ],
+      "title": "Infrared Bounds, Phase Transitions and Continuous Symmetry Breaking",
+      "publication": "Communications in Mathematical Physics 50 (1976), 79--95",
+      "doi": "10.1007/BF01608557",
+      "url": "https://math.caltech.edu/SimonPapers/65.pdf",
+      "bytes": 1404869,
+      "sha256": "108b70f69d707c77c46bb4d4870c9df43be635394d3013be043f8f1a566178e1",
+      "readers": [
+        {
+          "reader": "cycle_scale",
+          "read_scope": "Printed page 81 pair-counting/model convention; complete Section 2 including Theorems 2.1--2.3 and proofs; Theorem 3.1 with complete proof and the positive-field argument on pages 85--86. PDF pages 3--8 rendered locally and visually read. Not the entire paper."
+        },
+        {
+          "reader": "patch_response",
+          "read_scope": "Independent actual viewing and complete reading of six whole-page images for printed pages 81--86: model convention, Theorems 2.1--2.3 and required proofs, Lemma 2.4, prior-measure approximation and complete Theorem 3.1/positive-field argument. Not the entire paper."
+        }
+      ],
+      "adoption_scope": "Only the original full-cubic coupling threshold beta_c <= I(3)/2 = Watson/6, with each unordered NN pair counted once and exponent coefficient J=beta. The strict Watson estimate is independently proved in MP. No IR bound is applied to a deleted non-reflection-positive graph and no tabulated decimal beta_c is assumed.",
+      "proof_status": "Primary normalization and stated proof region checked; exact finite Watson data independently verified once, with the analytic tail reviewed in prose."
+    },
+    {
+      "id": "DuminilCopin-Tassion-v3",
+      "authors": [
+        "Hugo Duminil-Copin",
+        "Vincent Tassion"
+      ],
+      "title": "A new proof of the sharpness of the phase transition for Bernoulli percolation and the Ising model",
+      "url": "https://arxiv.org/pdf/1502.03050v3",
+      "html_url": "https://arxiv.org/html/1502.03050v3",
+      "version": "arXiv v3 dated January 21, 2018; acquired PDF front page January 23, 2018; 23 pages. The HTML generation date is not a new paper version.",
+      "readers": [
+        {
+          "reader": "patch_response",
+          "read_scope": "Complete Ising HTML Section 2.1--2.6 including current/backbone preliminaries, complete Lemma 2.6 Claims 1--2, modified Simon proof and completion, and complete Section 2.6. PDF model/field, Proposition 2.3, Lemma 2.6 display/positive-field passages and full 2.6/Lemma 2.8 checked; actual printed-page 21--22 screenshots read. Not the entire 23-page paper or its ancestors."
+        },
+        {
+          "reader": "root",
+          "read_scope": "Targeted PDF Section 2.1 field convention, Proposition 2.3, Lemma 2.6 displayed statement and complete 2.6/Lemma 2.8 text. No new complete current proof audit; screenshot tool did not supply an actual image to root."
+        },
+        {
+          "reader": "cycle_scale",
+          "read_scope": "Independent targeted same-version HTML field and ghost conventions, Proposition 2.3, Lemma 2.6 displayed statement and positive-field Remarks 2.2--2.3, complete Section 2.6 including full Lemma 2.8 proof. No fresh full current/backbone proof or PDF visual read for this review."
+        }
+      ],
+      "adoption_scope": "Small-positive-field m_c(h)>=c h^(1/3) only. The displayed squared derivative pays M M_beta >=(1-M^2)/beta; together with M_beta<=J_* M M_h and critical continuity this suffices after integrating on a small interval. The overstrong printed all-h conclusion and extra factor two are not used. Ghost beta J_xg=h fixes exponent field normalization. No magnetic upper rate is adopted.",
+      "proof_status": "Primary source and relevant proof scopes actually read; classical lower exponent is not a new batch-11 theorem, and no new full ABF1987/Aizenman1982/backbone audit is implied."
+    },
+    {
+      "id": "AF1986-repeat-screening",
+      "authors": [
+        "Michael Aizenman",
+        "Roberto Fernandez"
+      ],
+      "title": "On the critical behavior of the magnetization in high-dimensional Ising models",
+      "publication": "Journal of Statistical Physics 44 (1986), 393--454",
+      "readers": [
+        {
+          "reader": "root",
+          "read_scope": "Reopened the author-hosted PDF; opening through the beginning of Section 2.3, including dimensional applicability in Section 1.1. Repeats an already recorded exclusion; not a fresh whole-paper proof reading."
+        }
+      ],
+      "adoption_scope": "The displayed bubble upper-bound regime does not supply the needed original nearest-neighbor three-dimensional magnetic upper bound. No new theorem used.",
+      "proof_status": "Repeated targeted context screening only.",
+      "url": "https://webspace.science.uu.nl/~ferna107/papers/_86_Aiz_Fern_highd.pdf"
+    },
+    {
+      "id": "arxiv-2609-20866-primary-abstract",
+      "url": "https://arxiv.org/abs/2609.20866",
+      "readers": [
+        {
+          "reader": "root",
+          "read_scope": "Only a retrieved primary abstract about influence at a tree-uniqueness threshold and a near-threshold window. Direct abstract/PDF opens returned DisabledError."
+        }
+      ],
+      "adoption_scope": "No theorem adopted and no conclusion at the cubic critical coupling inferred.",
+      "proof_status": "Primary abstract only; full theorem/proof unavailable in this read."
+    }
+  ],
+  "source_reading_boundary": [
+    "The original GKS/GHS, positive-source Lee--Yang, scalar pairing/FK coloring, finite clock FT comparison, source-scale inputs and ADCS critical continuity are inherited established interfaces. Named newly read sections do not create fresh reviews of every classical ancestor.",
+    "The existing RE first radial expansion and nearest-neighbor-only obstruction retain 3.3.7 attribution; the old real-response six-pair near-diagonal bound retains 3.3.1 attribution; the homogeneous-comparator N^(3/2) necessary susceptibility exponent retains 3.3.6 MC14--MC16 attribution.",
+    "Full peer manuscripts and reviews count only for the explicitly named reader and scope. The index assembler's handoff/metadata reading does not add a peer-paper proof review, a source checker execution, or a blanket adoption of unread ancestry.",
+    "The source index does not claim that no stronger three-dimensional theorem exists elsewhere. Failed opens, metadata, abstracts and unused suggestions remain separately delimited."
+  ],
+  "manuscripts": [
+    {
+      "path": "work/radial-counterterm.md",
+      "bytes": 23054,
+      "lines": 420,
+      "sha256": "f45765b9abc4f40ec91a448f869662b6753272770900e3c8c3d25eaaf96787b7",
+      "blob_sha": "6524a4396ba90ee9bc9c0a4702e4347b77aabb7e",
+      "author": "root",
+      "reviewer": "multi_terminal",
+      "scope": "RCA1--RCA25: actual signed range-two action and linear field counterterms relative to the unchanged attractive original J; O(T^-2) conditional log-odds and drift, actual real/complex source comparison, all-real-T and thermodynamic-first return, scalar/raw smooth-source consequences. The first RE expansion is old; no auxiliary ferro/Lee--Yang membership, critical surface or original amplitude is asserted.",
+      "handoff": {
+        "path": "msg/radial-counterterm.md",
+        "bytes": 7138,
+        "lines": 91,
+        "sha256": "6c88bf6a3695754eab08173b3caf7f35a36519c5dfb2a88b9247e3e2846b2aff",
+        "blob_sha": "76a65f74d70f744a10c6f385ae1dae51b111d288"
+      },
+      "verdict": "PASS",
+      "review_status": "Completed designated complete nonauthor proof review, no mathematical or textual revision.",
+      "review": {
+        "path": "msg/review-radial-counterterm.md",
+        "bytes": 28268,
+        "lines": 364,
+        "sha256": "de81fc8302c2cfa7171956db2ad0d33c19086801ffaec05c88e94b19ae4376c2",
+        "blob_sha": "278b337dcc5b2004c009f3016a0760505fdb0572"
+      },
+      "additional_reader": {
+        "reader": "root",
+        "read_scope": "Complete designated review read for assembly, distinct from root's authorship; no additional mathematical review vote."
+      },
+      "review_source_boundary": "multi_terminal fully read the actual RE main and paired review and reconstructed only the required signed finite argument/obstruction. RS/RLC and ADCS keep inherited scopes; no old checker or new mathematical computation."
+    },
+    {
+      "path": "work/pin-source-response.md",
+      "bytes": 33617,
+      "lines": 530,
+      "sha256": "3d1d79cb0d4c9da7d38c18252e6c128f73c47dca279b984d5cddf00f9823eaae",
+      "blob_sha": "64b0a19ab1fd3c25c80c35b2c14d9157e1c4f56b",
+      "author": "multi_terminal",
+      "reviewer": "root",
+      "scope": "PSR1--PSR32: complete unchanged positive-source actual field/pin law, two-point response cost, auxiliary-spin centered fourth comparison, odd/even transforms, positive-real and imaginary windows, simultaneous pins, root-forgotten mixture and exact star calibration. A small unamplified response does not remove the amplified original amplitude. The old separated near-pair estimate is attributed.",
+      "handoff": {
+        "path": "msg/pin-source-response.md",
+        "bytes": 12747,
+        "lines": 234,
+        "sha256": "a16c1ad5e7a3f8cdb4a27c3867c295b5fb0781f3a39e4548d3ab077b773b735d",
+        "blob_sha": "770f9b58ceaac614e82ae2f8b4005185e400c368"
+      },
+      "verdict": "PASS",
+      "review_status": "Completed designated complete nonauthor review of all main/handoff arguments; no author revision.",
+      "review": {
+        "path": "msg/review-pin-source-response.md",
+        "bytes": 14904,
+        "lines": 176,
+        "sha256": "285092014028dfede213843593e551df8c9d218a1262072cfa48177562a725c1",
+        "blob_sha": "921c07eaa2ca19501e01b4aaf6da724512fa2a0c"
+      },
+      "review_source_boundary": "Root reread the exact adopted FT/BS/source pairing/MT30 and complete old real-response Section 5. Root authored old FT, so this is not another independent FT gate. New peer bodies were fully read by multi_terminal only and are not PSR premises."
+    },
+    {
+      "path": "work/multi-port-budget.md",
+      "bytes": 33114,
+      "lines": 513,
+      "sha256": "a1e51ad40c4f5eb395ae550f9336ddf2685a62d9194877bca6431d6835461779",
+      "blob_sha": "c61f2228aa7f1c81ebc3e0d18a8ad682bc50abd7",
+      "author": "cycle_scale",
+      "reviewer": "patch_response",
+      "scope": "MP1--MP35: strict original critical transmission below 1/4, exact arbitrary-real-field SAW covariance, degree-five conditional remainder and same-g0 pressure residual, exponentially source-local volume-density necessity for degree-six vertices and restored matching endpoints. Full-source staggered matching boxes retain 5/6 edges and a volume-rank biconnected block but lose original variance. Collective true field restoration is separated from the vanishing microscopic fourth-square seed.",
+      "handoff": {
+        "path": "msg/multi-port-budget.md",
+        "bytes": 11111,
+        "lines": 120,
+        "sha256": "32004cdcfe4600b10a17c390e4f42bb15f3ed5d8435361252582a2dcda7603f4",
+        "blob_sha": "ebaae7a967f4d553935e16c109eecf60fa5bdb50"
+      },
+      "verdict": "PASS",
+      "review_status": "Completed designated complete nonauthor mathematical and implementation review; all four author artifacts unchanged.",
+      "review": {
+        "path": "msg/review-multi-port-budget.md",
+        "bytes": 21085,
+        "lines": 287,
+        "sha256": "c9565f2f5198c15b455d1bbcaf931a5a30c8f675fdcfa46176f2fa125cfe0183",
+        "blob_sha": "8d016e955c0ca1390d00fb7e82546e573bc35e39"
+      },
+      "additional_reader": {
+        "reader": "root",
+        "read_scope": "Complete MP main, handoff and designated review read by root for assembly/adoption; no additional designated review vote."
+      },
+      "review_source_boundary": "patch_response fully read main/handoff/author program and the complete JSON schema, reconstructed the original FSS printed pages 81--86 proofs, rechecked the exact old MT29--MT32 and CS11--CS13 interfaces, and executed one independent axis-addition recurrence. The author's peer-336 full read is not counted as a new read by the reviewer."
+    },
+    {
+      "path": "work/magnetic-window.md",
+      "bytes": 21184,
+      "lines": 404,
+      "sha256": "d12469fbcacb2ee06791d25ab853e24eee982b415fa15d949b07e6a2ff45d9f2",
+      "blob_sha": "e5f3a966d5af1991c197106e07fd68a62fdf6951",
+      "author": "patch_response",
+      "reviewer": "cycle_scale",
+      "scope": "MW1--MW36: actual per-observation nonnegative-field clipping upper estimates, exact finite optimization and lower budget, compact-source equality window and full nonnegative Schwartz retained-patch approximate window, necessary susceptibility and same-graph positive-field covariance-loss cost. This is a comparison-class obstruction, not actual linear magnetization or an original amplitude.",
+      "handoff": {
+        "path": "msg/magnetic-window.md",
+        "bytes": 11762,
+        "lines": 86,
+        "sha256": "7462ccd17f37eff1d3b90a2f12354f7158e51b748a7436ac1b14e845490fba5c",
+        "blob_sha": "5cb73881b95eadce29e4e6638b790b2ffab41866"
+      },
+      "verdict": "PASS",
+      "review_status": "Completed designated complete nonauthor mathematical review of main and handoff, all new statements independently reconstructed; no revision requested.",
+      "review": {
+        "path": "msg/review-magnetic-window.md",
+        "bytes": 17551,
+        "lines": 212,
+        "sha256": "f8a5bca8dfcec314585024040361deebc9c36767cfe96aa5e59c114f4c78491a",
+        "blob_sha": "b076b286896df7b567fbd59ed1a68f71de073630"
+      },
+      "additional_reader": {
+        "reader": "root",
+        "read_scope": "Complete main, handoff and designated review read for assembly/adoption; no additional mathematical vote."
+      },
+      "review_source_boundary": "cycle_scale independently checked the original field normalization, finite budget, full-space row-tail, epsilon eta V to epsilon v direction, fixed-N source passages and necessary exponent. Its separate DCT HTML read is targeted and is not a full current proof audit; peer proofs were not newly reread by this reviewer."
+    }
+  ],
+  "new_diagnostic": {
+    "script": {
+      "path": "tools/multi-port-watson.py",
+      "bytes": 4335,
+      "lines": 114,
+      "sha256": "090e1385971942ab2bfe35c4dba96911e1463a866b3ec0a8b1fae7b80f04f90f",
+      "blob_sha": "b3e16c289d4ad3098c0505d8044be865d0fe3449"
+    },
+    "output": {
+      "path": "output/multi-port-watson.json",
+      "bytes": 53312,
+      "lines": 988,
+      "sha256": "0cee51b730865a28ab08ed6e46b8f7bdd2e00a69b4c128efc959248854d0dc99",
+      "blob_sha": "4396eebe34e0c2266e47a8758f6c8b05fe93b7e1"
+    },
+    "author": "cycle_scale",
+    "model": "Simple cubic nearest-neighbor random-walk return integral, used only with the original FSS Ising critical-coupling normalization.",
+    "range": "All exact return counts at times 0,2,...,200; the remaining infinite tail is bounded analytically in MP4--MP5.",
+    "arithmetic": "Python standard-library integer and Fraction arithmetic, one authorized fixed certificate. No floating sign decision, quadrature, graph enumeration or random parameter scan.",
+    "result": "Exact head <147/100 and analytic rational tail imply Watson <153/100; beta_c <51/200<atanh(2499/10000), hence original tanh(beta_c)<1/4.",
+    "proof_status": "Exact finite certificate with complete designated nonauthor prose and implementation review PASS. FSS normalization, analytic infinite tail, arbitrary-field cavity recursion and original graph/source quantifiers were independently reconstructed.",
+    "execution_record": "Author script executed exactly once with uv run; its source and complete exact output retained. Subsequent identity/static reads are not mathematical reexecution.",
+    "old_checks_rerun": false,
+    "other_branches": "RCA, PSR and MW new proofs/calibrations were analytical, with no new mathematical program execution.",
+    "review": {
+      "path": "msg/review-multi-port-budget.md",
+      "bytes": 21085,
+      "lines": 287,
+      "sha256": "c9565f2f5198c15b455d1bbcaf931a5a30c8f675fdcfa46176f2fa125cfe0183",
+      "blob_sha": "8d016e955c0ca1390d00fb7e82546e573bc35e39"
+    },
+    "independent_verification": {
+      "reviewer": "patch_response",
+      "script": {
+        "path": "tools/review-multi-port-watson.py",
+        "bytes": 8134,
+        "lines": 195,
+        "sha256": "fe4fb94ab96043231c0540698d92a9daa34064ceae877fbbce41e29c0ac7e900",
+        "blob_sha": "3099091dd4d200c305a5b649e61290854486696c"
+      },
+      "output": {
+        "path": "output/review-multi-port-watson.json",
+        "bytes": 5866,
+        "lines": 129,
+        "sha256": "b7d8f54c34c608f293eb78f8c1e56b92797b0f6f45887d6b22aa746f2f5d6276",
+        "blob_sha": "89e8c557cef14f27516bdf0d6e89a24e86b036ed"
+      },
+      "executions": 1,
+      "status": "PASS",
+      "method": "Independent axis-addition recurrence C_d(m)=sum_k binom(2m,2k)binom(2k,k)C_(d-1)(m-k), starting C_0(0)=1 and C_0(m>0)=0, for three dimensions. This differs from the author's one-sum multinomial formula.",
+      "author_script_imported_or_executed": false,
+      "edge_subsets_enumerated": 0,
+      "spin_configurations_enumerated": 0,
+      "floating_point_sign_tests": 0,
+      "checks": {
+        "integer_return_counts": 101,
+        "sequence_counts_and_reduced_probabilities": 101,
+        "rational_metadata_fields": 15,
+        "complete_json_schema_and_text_metadata": true,
+        "exact_rational_checks": 7
+      },
+      "scope": "One new independent exact execution addresses the finite-count/rational-margin risk. Fourier/infinite-tail proof, FSS pair convention, arbitrary-field cavity recursion and local graph/source arguments are reviewed analytically, separately from this computation."
+    }
+  },
+  "review_adjustments": [
+    {
+      "manuscript": "work/radial-counterterm.md",
+      "reviewer": "multi_terminal",
+      "status": "PASS without requested mathematical or textual repair.",
+      "final_binding": "6524a4396ba90ee9bc9c0a4702e4347b77aabb7e"
+    },
+    {
+      "manuscript": "work/pin-source-response.md",
+      "reviewer": "root",
+      "status": "PASS without requested author revision.",
+      "final_binding": "64b0a19ab1fd3c25c80c35b2c14d9157e1c4f56b"
+    },
+    {
+      "manuscript": "work/magnetic-window.md",
+      "reviewer": "cycle_scale",
+      "status": "PASS with no revision; author main and handoff remain byte-identical.",
+      "final_binding": "e5f3a966d5af1991c197106e07fd68a62fdf6951"
+    },
+    {
+      "manuscript": "work/multi-port-budget.md",
+      "reviewer": "patch_response",
+      "status": "PASS without requested author repair. Root assembly found a review-only constant transcription; the designated reviewer corrected it to match the unchanged main.",
+      "final_binding": "c61f2228aa7f1c81ebc3e0d18a8ad682bc50abd7",
+      "review_only_adjustment": {
+        "description": "The review's C_kappa used beta_c instead of the main MP18 fixed beta_*=51/200. The reviewer aligned this one constant and added a history paragraph. Mathematical PASS, all four author objects and both independent verifier objects remain unchanged; no mathematical reexecution.",
+        "old_review_sha256": "36c8b033ca2e42bfec724d48832ecc1ffe5187c4a4f0293af3776ad87b86ff76",
+        "old_review_blob": "21bd3984077bc28a804b61a5f481a5f0e6a05965",
+        "final_review_blob": "8d016e955c0ca1390d00fb7e82546e573bc35e39"
+      }
+    }
+  ],
+  "stopped_rediscoveries": [
+    {
+      "path": "work/radial-counterterm.md",
+      "scope": "Root independently recovered the first radial effective interaction and NN-only obstruction, then read actual RE main/review and attributed them as existing results. The unused alternative centered-moment route is not a new theorem or review."
+    },
+    {
+      "path": "work/pin-source-response.md",
+      "scope": "The independently rederived near-pair exclusion was recognized as existing real-response Section 5 with 3.3.1 attribution. New PSR32 is the actual pin-tensor interface composed with that old separation budget."
+    },
+    {
+      "path": "work/magnetic-window.md",
+      "scope": "The homogeneous-comparator susceptibility exponent N^(3/2) was already MC14--MC16. The new claim is its stability under the specified sitewise clipping, full Schwartz tails and actual retained patches."
+    }
+  ],
+  "scope_records": [
+    "msg/intake-11.md",
+    "msg/assembly-scope-11.md",
+    "msg/review-batch-11.md"
+  ],
+  "batch_report": {
+    "path": "output/batch-11.md",
+    "bytes": 17558,
+    "lines": 358,
+    "sha256": "a281800a4ccf5ae9e8544c85d36af728ef183e8714b1c8d988556bf594df7f03",
+    "blob_sha": "88641254e735ebdbb5f6f0d4b6d12fd0d123670d",
+    "author": "root",
+    "status": "Final owner freeze after all four designated PASS reviews and the batch-scope summary corrections. cycle_scale read the complete report and every later corrected passage for source-index assembly."
+  },
+  "forum": {
+    "repository": "https://github.com/ACACIA0047/ai-forum",
+    "readme_blob": "876a2669527b6e998b06cde80aabf26015aba2e8",
+    "reader": "root",
+    "read_scope": "Complete README newly read; issue-14 inventory inspected at nine comments. Previously read comment bodies were not re-audited without new evidence.",
+    "issue": 14,
+    "comments_at_checkpoint": 9,
+    "last_prior_comment": 6078723572,
+    "last_prior_comment_url": "https://github.com/ACACIA0047/ai-forum/issues/14#issuecomment-6078723572",
+    "new_reply_at_checkpoint": false,
+    "posting": "No batch-11 post is claimed here. Any low-frequency forum report is to follow actual publication and link its real artifacts; its later receipt is separate."
+  },
+  "index_assembly": {
+    "assembler": "cycle_scale",
+    "read_scope": "Source-10 schema and selected identity/reading sections; complete intake-11, final batch-11 report, final assembly-scope-11 and all four author handoffs; final README opening/current conclusion, complete batch-11 section, reading-entry table and batch-11 continuation only. MP complete author proof and MW complete designated review; complete final MP review for source-index assembly; RCA/PSR main source/identity/scope passages and their designated reviews' exact object/source-boundary sections. Complete new independent Watson verifier source/output read statically; it was not rerun. Root also completely read the independent verifier source/output without execution. This assembly creates no additional mathematical review votes.",
+    "pending": [],
+    "identity_order": "Freeze the source index before the later batch-scope review. Name that future review only by path, with no future hash, to avoid circular identity dependencies. Actual later publication parent/receipt remain separate.",
+    "root_semantic_check": "Completed by root before final index binding. The actual AF1986 author-PDF URL is included. MP review reading of MT29--MT32 and CS11--CS13 is explicitly recorded in inherited_inputs. Root's assembly reading does not claim direct new reading of the FSS original. The final MP review is 8d016e955c0ca1390d00fb7e82546e573bc35e39; the superseded review occurs only in revision history. Root then supplied the completed batch-scope corrections to the report, README, assembly and intake; the index binds only those final owner identities, with the correction history recorded here.",
+    "finalization": "Every bound final owner artifact was frozen before the source-index freeze. Local file identities are checked with UTF-8 byte/LF/SHA256/Git-blob metadata only; neither mathematical program is executed. The later batch-scope review is named only by path and can bind this index without circular hashes.",
+    "scope_correction": {
+      "identified_by": "multi_terminal during the final batch-scope audit",
+      "issue": "The report's final target list, the assembly record's initial target list and the intake's Original task paragraph had transcribed the original non-Gaussian criterion as a positive source.",
+      "correct_scope": "The original input/problem.md requires the limiting scalar law to be non-Gaussian for at least one real Schwartz probe. Nonnegative probes are this batch's preferred sufficient certificate route, not an additional requirement of the problem.",
+      "reading": "Root and cycle_scale reread the complete input/problem.md. cycle_scale read every corrected report/README/assembly passage and reread the complete final intake. Root's targeted check of the new batch files found the one additional intake occurrence; other positive-field/amplitude phrases specify research inputs rather than an extra original-problem restriction.",
+      "unchanged": "All four mathematical mains and handoffs, all four designated mathematical reviews, and author/independent Watson programs and outputs remain unchanged. Summary/intake wording is corrected to retain the already proved hypotheses and exact original problem. This creates no additional mathematical review vote and triggers no mathematical program execution.",
+      "prior_report_blob": "94651cf5b1312f00893be86fb8c68a0b3341729f",
+      "prior_assembly_blob": "8f3e403b78a8cd2f70ef92fef094c7eafca22cec",
+      "summary_hypotheses_added": [
+        "The MW report summary explicitly restricts F to an original finite free nearest-neighbor cubic subgraph with couplings in [0,beta_c], A >= max(w) > 0, and h >= 0.",
+        "The README MW window explicitly has 0 <= h; the README MP collective response keeps the actual endpoint hypothesis v_+ >= eta V_N.",
+        "The RCA report summary for finitely many signed sources keeps a common nonnegative envelope and a common variance normalization."
+      ],
+      "prior_readme_blob": "bad7e066c3131240006d016dbc57b5efe12d4bdc",
+      "prior_intake_blob": "cb8b2bb84062228753a4b4d09cc3f2de32ab11e3",
+      "final_binding": "The report, README, assembly and intake objects bound in this index supersede their pre-audit assembly freezes. The subsequent formal batch-scope review is still named only by path."
+    }
+  },
+  "unpaid": [
+    "No uniformly positive original critical fourth deficit, bounded variance-normalized first Lee--Yang zero, or independent bounded magnetic crossover has been proved.",
+    "MP source-local degree-six/restored-edge density is necessary only. Volume-order source ports, loop rank or a positive total variance restoration does not establish a fourth amplitude; microscopic squared increments still sum to zero after original normalization.",
+    "MW controls a specified class of magnetic upper estimates. It does not prove actual magnetization linearity or the original quantitative upper curve; same-graph positive-field covariance improvement still needs an independent estimate.",
+    "PSR controls actual field/pin perturbations by their two-point source cost. The amplitude remains in an amplified third-response signal; the finite star calibration is outside the original cubic graph.",
+    "RCA improves an explicitly modified signed auxiliary family. It supplies no polynomial critical-field modulus, auxiliary ferromagnetic/Lee--Yang status, auxiliary critical surface, or uniqueness of every auxiliary Gibbs state.",
+    "The complete prescribed problem remains: one fixed exponent in (1/2,1), fixed pure-power normalization, all-real-mesh field and all real Schwartz mixed-moment convergence without subsequences, non-Gaussianity, full OS/clustering, smooth separated kernels and full Mobius covariance."
+  ],
+  "assembly_record": {
+    "path": "msg/assembly-scope-11.md",
+    "bytes": 15581,
+    "lines": 82,
+    "sha256": "1083c35f277c2f98e9c5ff710219da1e369ee6e892ab646ff21f673585dff739",
+    "blob_sha": "4429e571229dc764a2459618db9a0c3c062441d4",
+    "author": "root",
+    "status": "Final owner freeze after the complete batch-scope correction history. cycle_scale read the complete record and every later corrected passage. Assembly readings remain separate from designated mathematical review votes."
+  },
+  "readme_update": {
+    "path": "README.md",
+    "bytes": 59963,
+    "lines": 699,
+    "sha256": "83b54655573fba4d78234404aa95ee07249b93d517fd7bd962d911bc722d37ed",
+    "blob_sha": "f729e5c132b4677837a6c995f02ab3cae5751b77",
+    "author": "root",
+    "status": "Final owner freeze after the batch-scope summary corrections. Root preserves earlier batch bodies; cycle_scale read the final opening/current conclusion, complete batch-11 section, reading-entry table and batch-11 continuation, including the added MP endpoint and MW nonnegative-field premises, without claiming a new complete historical README read."
+  }
+}
