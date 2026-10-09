@@ -1,6 +1,19 @@
 # Current status
 
-Updated: 2026-10-08. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
+Updated: 2026-10-09. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
+
+## Batch85 — late quadratic information and an exact boundary-majorant obstruction
+
+**Original target remains OPEN.** The [resumption](../input/batch85-resumption.md), [report](batch85-report.md), [source index](../input/batch85-source-index.json) and [revision archive](../input/batch85-revision.json) preserve the exact fixed critical-free cubic model, all-real-mesh quantifiers and equal-status source survey.
+
+[HLE](../work/late-source-hellinger-energy.md) adds a paid normalized lower-likelihood stop to the original NS/CR observation. On the same H/IP-H collapse branch with uniform initial Lp and n_A>=n_0>0, it proves a positive original-P lower tail for late Hellinger occupation: the score exceeds n_0/48 with probability at least (n_0/(8B_p))^(p/(p-1)). The old source-square budget and FQD divergent cutoff survive; every permitted frozen core has both post-answer source correlations below delta^s. This is standardized quadratic conditional parity information, with no useful unweighted kernel bound, rate for the cutoff, macroscopic query location or residual-spin energy conclusion.
+
+[BMQ](../work/fk-boundary-majorant-quantile-obstruction.md) uses the original SQ scales without a deficit-collapse assumption. For fixed sufficiently large c, the actual finite-free FK root-mass law satisfies nu_free(J<=M)<=C_cMR^4/lambda_R^3<=C'_cMR^(-1/2), and the same after every sector of probability bounded below. The exact FBR17 deterministic Lebowitz sum J has divergent positive moments and E exp(-alpha J)<=min(1,C_c alpha^(-1)R^4/lambda_R^3). Its upper-bound substitution cannot certify a bounded positive true-cost quantile. The actual completion factor E exp(-L), and therefore the confinement question itself, remain unestimated by this result.
+
+The [HLE](../work/review-late-source-hellinger-energy.md) and [BMQ](../work/review-fk-boundary-majorant-quantile-obstruction.md) complete nonauthor reviews accept the exact revised bodies. One stopping-scope correction and one positive-root-support correction are preserved as actual history; the BMQ all-alpha estimate is a separate coauthor improvement. No numerical or formal mathematical check is claimed.
+
+The [late peer audit](../input/batch85-late-peer-audit.md) records 3.3.3 SX/STA and LFR scope without pretending to have rereviewed their full proofs. The all-unit survey retains the already proved mixed-moment implication from field-law convergence. The actual next gap is an original-history information-to-spin estimate or direct control of the exact boundary response; fixed pure-power amplitude, full-law uniqueness, non-Gaussianity and full Ward/Mobius/OS conclusions remain open.
+
 
 ## Batch84 — conditional all-core control and a late original-record score
 

@@ -2,7 +2,21 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: 84 — all-core source bounds and late original-record loss
+## Latest research batch: 85 — late quadratic information and FK boundary cost
+
+The [resumption](input/batch85-resumption.md), [report](output/batch85-report.md), [source index](input/batch85-source-index.json) and [revision archive](input/batch85-revision.json) record the continuation from the verified batch84 state. All thirteen current units were treated as equal-status, read-only sources; no unpublished work from the stopped session was presumed.
+
+| Result | Proved scope | Remaining limitation |
+| --- | --- | --- |
+| [HLE](work/late-source-hellinger-energy.md) | Under the original NS/CR H/IP-H, initial Lp and positive retained-crossing premises, a paid lower-likelihood stop gives positive-probability late standardized quadratic conditional parity information under original P; all frozen post-answer cores remain weak | No vanishing score upper bound, legal residual-spin energy transfer, positive Binder floor or macroscopic query location |
+| [BMQ](work/fk-boundary-majorant-quantile-obstruction.md) | On the original SQ list at fixed enlarged box size, the exact deterministic FBR17 majorant diverges in actual finite-free root-mass probability and has Laplace upper bound O_c(R^(-1/2)) | This rules out that majorant's positive-quantile certificate; it does not lower-bound the actual completion cost or disprove confinement |
+
+Each manuscript has a separate complete nonauthor review: [HLE review](work/review-late-source-hellinger-energy.md) and [BMQ review](work/review-fk-boundary-majorant-quantile-obstruction.md). Exact accepted bodies, source depth, one required correction in each original candidate and the separate BMQ coauthor enhancement are preserved. No author agreement or old review is counted as an additional independent vote.
+
+**The original fixed-lattice non-Gaussian conformal-limit proposition remains OPEN.** The remaining late current source cost and actual FK completion factor are precise next estimates. Pure-power normalization, a unique full-real-mesh field law and the full conformal/OS conjunction are also still unproved. The existing mixed-moment implication after law convergence is retained.
+
+
+## Previous research batch: 84 — all-core source bounds and late original-record loss
 
 Batch84 continues Ising 3.3.2 from the actual saved state. The [resumption record](input/batch84-resumption.md) gives the fixed original goal, current laws and remaining gap; the [source index](input/batch84-source-index.json) preserves full author/review objects, reversible canonical maps, correction histories and bounded all-unit intake.
 

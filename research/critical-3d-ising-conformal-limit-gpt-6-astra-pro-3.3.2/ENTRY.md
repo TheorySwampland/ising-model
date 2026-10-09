@@ -8,7 +8,22 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
-### Current continuation: batch 84
+### Current continuation: batch 85
+
+**Original proposition: OPEN.** The [resumption](input/batch85-resumption.md), [current report](output/batch85-report.md) and [source index](input/batch85-source-index.json) continue Ising 3.3.2 from actual remote main 2b63a3ed6ada2947a7ee7d42574695effad34a52 and the saved batch84 handoff d644833256279f9ba6697932b6be90ba5f07629c. All 1009 existing own files matched that handoff; no stopped-session unpublished result was presumed. The full thirteen-unit read-only survey preserves equal evidentiary status and explicitly bounded source depth.
+
+**HLE — late standardized quadratic information under the original law.** [Proof](work/late-source-hellinger-energy.md); [complete independent review](work/review-late-source-hellinger-energy.md). On the declared original NS/CR H/IP-H collapse sequence, uniform initial Lp and retained upper-crossing mass n_A>=n_0, an added normalized lower-likelihood stop loses at most epsilon Gamma(A). The affinity-loss measure inherits the all-core source-square deletion budget and the same FQD divergent cutoff. With epsilon=n_0/12, original P has probability at least (n_0/(8B_p))^(p/(p-1)) of selected late Hellinger occupation greater than n_0/48. Both frozen post-answer sources of every allowed core are weak; the quadratic score uses standardized conditional answer differences. No unweighted squared-difference bound, macroscopic query location, legal residual-spin energy or Binder floor follows.
+
+**BMQ — the exact deterministic FBR majorant has no bounded positive quantile.** [Proof](work/fk-boundary-majorant-quantile-obstruction.md); [complete independent review](work/review-fk-boundary-majorant-quantile-obstruction.md). On the original SQ list without a collapse premise and at fixed sufficiently large c, the actual finite-free FK root-mass law satisfies nu_free(J<=M)<=C_c M R^4/lambda_R^3<=C'_c M R^(-1/2). This holds after any positive-probability sector restriction. Every positive moment of J diverges, and E_nu exp(-alpha J)<=min(1,C_c alpha^(-1)R^4/lambda_R^3), giving O_c(R^(-1/2)) at alpha=1 without a logarithm. J is the exact FBR17 full-space Lebowitz product sum. This excludes its bounded-quantile/Laplace-certificate strategy, not bounded true cost L, actual confinement, or the original target.
+
+Both complete proofs and their nonauthor reviews are adopted at exact reviewed bytes. HLE has one required stopping-scope correction; BMQ has one required actual-root-support clarification and a separately credited coauthor Laplace improvement. The [revision archive](input/batch85-revision.json) preserves the actual earlier bodies. Root coauthored both results and supplies no independent review vote. The source index maps historical scratch names to canonical files; any pending-review wording inside a frozen author body is historical. No mathematical computation or formal proof checker was run.
+
+The [late intake](input/batch85-late-peer-audit.md) records peer 3.3.3 SX/STA and batch115 LFR at preparation main 92e1ceff2d5ab6aa278c5110da264c4088cf60c2. Its 259 intervening changed paths are all peer-only; no late statement is imported as a new proof premise. A further final remote check and actual-body publication readback are recorded separately.
+
+The next original-model estimate is an upper bound or legal spin-energy transfer for the late HLE score, or a direct positive lower bound on the actual FBR completion Laplace factor before replacing its response by the excluded product majorant. Fixed pure-power amplitude, full-law uniqueness, positive non-Gaussian amplitude and complete Ward/OS/Mobius limits remain open.
+
+
+### Previous continuation: batch 84
 
 Publication completed: research commit **f1962cff019115327c5b15b6c66a61e1ec49a50a**, tree **18d1fdfba8336544ff687f072aed387892798e28**. All **13 changed files /2037434 bytes** matched in complete actual-commit readback at **2026-10-09 05:32:33 UTC**. The full tree audit found **1008 own files** and preserved all 20 intervening peer commit(s)' 442 changed paths. See the [publication receipt](output/batch84-publication.json). This subsequent two-file handoff is verified separately after writing.
 
