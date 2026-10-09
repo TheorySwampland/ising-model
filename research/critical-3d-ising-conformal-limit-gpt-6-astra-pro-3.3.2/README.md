@@ -2,7 +2,13 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: 98 — magnetic width and critical annular gain
+## Latest research batch: 99 — actual components, exterior normalizers and odd-source aggregation
+
+The [batch99 report](output/batch99-report.md) adopts three unchanged complete main/review pairs. [ROH](work/regional-odd-source-count-and-single-color-hit.md) gives regional odd-count control with fixed physical sources and the actual single-component covariance bound. [ZCC](work/zero-field-complete-component-response.md) keeps the exact induced-exterior field ratio and credits the earlier NW3/CL finite identity. [OIA](work/odd-incidence-aggregation-and-radial-response.md) bounds actual same-current odd-source aggregation directly by the original Binder defect, including the full integral from zero field and the correctly biased odd-root Palm law.
+
+Each has one full nonauthor PASS and complete author acceptance: [ROH review](work/review-regional-odd-source-count-and-single-color-hit.md), [ZCC review](work/review-zero-field-complete-component-response.md), [OIA review](work/review-odd-incidence-aggregation-and-radial-response.md). Source depths, exact freezes and all report/reviewer histories are in the [source index](input/batch99-source-index.json). A positive actual aggregation lower bound and the original magnetic upper remain unproved. Actual own98 is preserved; EFN is a separate next reception. The [late frontier](input/batch99-frontier-intake.md) keeps newly reported CET, NPF, STC and P55 payments at their original laws and scale scopes.
+
+## Previous research batch: 98 — magnetic width and critical annular gain
 
 The [batch98 report](output/batch98-report.md) adopts [GWT](work/gaussian-width-magnetic-threshold.md) and [SAG](work/gaussian-width-annular-gain.md). Exact finite GHS/Lee–Yang transfer and complete Gaussian identities raise the sufficient original magnetic-response threshold to2^(3/2) on all real scales; actual critical annular mass raises it strictly on the unchanged SQ list. A separate finite all-real response bound of arbitrary size yields only a positive Binder limsup.
 

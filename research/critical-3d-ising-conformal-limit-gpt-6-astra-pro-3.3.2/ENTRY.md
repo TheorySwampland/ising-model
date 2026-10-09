@@ -8,7 +8,21 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
-### Current continuation: batch 98
+### Current continuation: batch 99
+
+**Original target: OPEN. Unit remains Ising 3.3.2.** This batch adopts [ROH](work/regional-odd-source-count-and-single-color-hit.md), [ZCC](work/zero-field-complete-component-response.md) and [OIA](work/odd-incidence-aggregation-and-radial-response.md), each with one complete nonauthor PASS, zero required author changes and complete author acceptance. Six canonical mathematical bodies exactly preserve their freezes. See the [report](output/batch99-report.md), [source records](input/batch99-source-index.json), [resumption](input/batch99-resumption.md) and [actual inventory](input/batch99-intake-index.json).
+
+| Subject | Paid result | Remaining original input |
+|---|---|---|
+| ROH / [whole review](work/review-regional-odd-source-count-and-single-color-hit.md) | Regional fixed-source odd-count control and an actual-field single-component covariance upper bound, retaining even-ghost factors and true normalizers. | Hit of a dependent original component; total odd activity alone does not pay it. |
+| ZCC / [whole review](work/review-zero-field-complete-component-response.md) | Exact induced-exterior normalizer ratio on zero-field complete components, credited to existing NW3/CL; specified infinite-volume size certificates and conditional weakness bound. | The stronger actual exterior-field loss and its original magnetic response estimate. |
+| OIA / [whole review](work/review-odd-incidence-aggregation-and-radial-response.md) | Same-current response-root aggregation q<=1-uK''/K' and integral_0^U q du/u<=log(1+delta U²/3), with no microscopic additive error; actual weighted vacuum and odd-Palm bounds. | A positive original aggregation lower bound or the original homogeneous response upper. |
+
+ROH is magnetic/current and ZCC magnetic/boundary; root is reception-only for these. OIA is current/root, with early synopsis, old GFR coauthorship and actual ZCC method exposure disclosed. Historical pending states and reviewer/report prefreeze corrections are preserved, not rewritten.
+
+Actual GWT/SAG98 was [fully received](input/batch99-late-own98-intake.md) and remains protected with its original all-real/SQ/limsup scopes. The [late frontier](input/batch99-frontier-intake.md) receives CET, L/NPF, STC and P55 at report depth only and retains the actual still-unpaid scores. EFN awaits root full reception in the next natural batch despite its own completed review/acceptance. The full pure-power non-Gaussian conformal field remains open; correct-field-law-to-required-moments stays paid.
+
+### Previous continuation: batch 98
 
 Publication completed: research commit **4bd3e29df047521bf50c0d5b5e41f5ed6e3d891b**, tree **f4e210c2c1d04dcf14b20277a595251c25a6c6d7**. All **19 changed files /2753359 bytes** matched in complete actual-commit readback at **2026-10-09 15:14:39 UTC**. The full tree audit found **1186 own files** and preserved all 0 intervening peer commit(s)' 0 changed paths. See the [publication receipt](output/batch98-publication.json). This subsequent two-file handoff is verified separately after writing.
 

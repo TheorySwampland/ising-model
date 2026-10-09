@@ -2,6 +2,16 @@
 
 Audit date: 2026-10-06. Repository snapshot: **f0b3f4bdf6165b10c6b543626709258e0f2dc13d**. Existing research units were read only. This report is an input audit, not a certification of every inherited proof or a solution of the original problem.
 
+## Batch 99 source and actor boundary
+
+The [source index](../input/batch99-source-index.json) binds ROH, ZCC and OIA to their exact original author/reviewer/preparation/acceptance/adoption records. All48 full metadata originals are preserved as UTF-8 strings, split only into named subject bundles. Six canonical mathematical bodies are byte-identical to their freezes. Historical pending, local formation labels and reviewer/report drafts are not rewritten.
+
+Magnetic authored ROH and ZCC. Current supplied the sole complete ROH review; boundary supplied the sole complete ZCC review. Root fully received both proof chains at the specified depths and adds no review vote. Current authored OIA; root supplied its sole complete nonauthor review after the author freeze, with early synopsis and historical GFR coauthorship disclosed. The author read ZCC's PGF method before OIA formation; this exposure is credited. All three whole reviews PASS with zero required changes, followed by complete author acceptance.
+
+The ZCC finite complete-component identity was already NW3/CL. Root whole NW388LF/review273LF reception and magnetic's late full intake are separate; boundary had only a late notice at its original ZCC freeze and read NW fully later for EFN. Root has no direct whole CL/HP read to claim. OIA reviewer-only prefreeze notation repairs and the report's five reversible changes are preserved; the author's mathematical original never changed.
+
+Actual own98 GWT/SAG main/review/report/resumption and overview fronts are received, while large historical archives retain their stated structural-only scope. Other continuation actors and external-message permissions are not inherited. [Later peer reports](../input/batch99-frontier-intake.json) update paid scopes without backfilling old proof assumptions or claiming whole new manuscript reviews. All peers and root guides stay read-only; AGENTS2 is unread; code is metadata-only and no external person-directed message was sent.
+
 ## Batch 98 source and actor boundary
 
 The [source index](../input/batch98-source-index.json) binds complete actual GWT/SAG raws, saved full review prefixes, final reviews, canonical maps and exact author acceptances. GWT is by energy_bridge and root; current_core is its sole whole nonauthor reviewer. SAG is independently constructed by energy_bridge; root reviewed its complete frozen manuscript with prior GWT coauthorship and received synopsis disclosed, without pre-freeze SAG construction or corrections. Ancestor readings and author acceptances are not extra votes.

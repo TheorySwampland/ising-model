@@ -2,6 +2,14 @@
 
 Updated: 2026-10-09. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch 99 status — original-current aggregation and exact exterior ratios
+
+**Original proposition: OPEN.** [ROH](../work/regional-odd-source-count-and-single-color-hit.md), [ZCC](../work/zero-field-complete-component-response.md) and [OIA](../work/odd-incidence-aggregation-and-radial-response.md) have complete independent reviews and author acceptances. See [the full report](batch99-report.md) and [source roles](../input/batch99-source-index.json).
+
+OIA bounds the original same-current response-root aggregation integral by log(1+delta_R U²/3), with the zero endpoint and exact source factors retained. An actual positive lower bound for that integral would give an original Binder floor; no such lower is proved. ROH controls deterministic regional odd counts; ZCC preserves both field normalizers and the induced exterior. Neither the count law nor a weakened size certificate pays the original magnetic upper.
+
+GWT/SAG98 keeps its all-real, SQ and limsup distinctions. Later report reception records CET square-clock payment, NPF new-terminal prediction, STC post-low-response tails and P55 first-J attachment costs without discarding their remaining original completed scores, entrance costs or low-clock middle. EFN is deferred until root receives its entire frozen chain. Full fixed-power uniqueness, non-Gaussian field, OS/clustering and conformal covariance remain open; the correct-field-law-to-required-moments implication remains paid.
+
 ## Batch 98 status — enlarged magnetic thresholds with exact scale quantifiers
 
 **The original proposition remains OPEN.** [GWT](../work/gaussian-width-magnetic-threshold.md) and [SAG](../work/gaussian-width-annular-gain.md) are completely reviewed and author-accepted; the [report](batch98-report.md) states the full hypotheses.

@@ -1,5 +1,13 @@
 # Reproducible finite mathematical checks
 
+## Batch 99 verification boundary
+
+Six canonical main/review bodies are exact frozen originals: ROH305/159LF, ZCC334/189LF, OIA366/204LF. Their three complete nonauthor reviews each PASS with zero required author changes and complete subsequent author acceptance. Root receives ROH/ZCC without an extra vote and supplies the one whole OIA review, with early synopsis, historical GFR coauthorship and the actual method-exposure chronology disclosed.
+
+[Exact source records](../input/batch99-source-index.json) preserve all48 original metadata records and the reviewer/report histories as complete UTF-8. [Preparation checks](batch99-artifact-report.json) verify frozen identities, whole backup comparisons, raw roundtrips, five navigation inverses, current own98 preservation and new relative links. These byte/JSON/tree checks do not constitute mathematical testing or pre-certify publication.
+
+No mathematical program, numerical experiment, enumeration, symbolic/formal checker or received helper ran. Complete original proofs were assessed analytically by their named full reviewers. Actual nonforce expected-parent publication and full immutable-body readback are recorded separately only after execution.
+
 ## Batch 98 verification boundary
 
 [The GWT review](../work/review-gaussian-width-magnetic-threshold.md) covers the entire346LF subject, all27 displays and every unnumbered claim. Current_core is its sole complete nonauthor reviewer; root and energy_bridge supply author acceptance. [The SAG review](../work/review-gaussian-width-annular-gain.md) covers330LF/all25 displays; root is the sole complete nonauthor reviewer with upstream GWT coauthorship disclosed, and energy_bridge supplies author acceptance. Both PASS with zero required changes.
