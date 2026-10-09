@@ -1,0 +1,248 @@
+{
+  "status": "PASS",
+  "arithmetic": "fractions.Fraction only",
+  "scope": "New finite FK dictionaries only; no beta_c numerics, no continuum inference",
+  "graphs": [
+    {
+      "graph": "edge",
+      "vertices": 2,
+      "edges": 1,
+      "spin_atoms": 4,
+      "fk_partitions": 2,
+      "colored_atoms": 6,
+      "envelope_checks": 6,
+      "rank_checks": 8,
+      "conditional_triangle_checks": 4,
+      "conditional_moment_checks": 6,
+      "raw_variance": "7/9",
+      "deficit": "86/49",
+      "expected_tail": "1/14",
+      "triangle": [
+        "0",
+        "1/6"
+      ],
+      "moments": [
+        {
+          "k": 2,
+          "spin_moment": "61/49",
+          "conditional_variance_moment": "53/49",
+          "cluster_mass_moment": "1"
+        },
+        {
+          "k": 3,
+          "spin_moment": "547/343",
+          "conditional_variance_moment": "61/49",
+          "cluster_mass_moment": "397/343"
+        },
+        {
+          "k": 4,
+          "spin_moment": "703/343",
+          "conditional_variance_moment": "3593/2401",
+          "cluster_mass_moment": "487/343"
+        }
+      ],
+      "cone_checks": [
+        {
+          "selected_clusters": 1,
+          "t": "1/20",
+          "positive_cone_probability": "1/2",
+          "uncentered_union_lower": "-5/2"
+        },
+        {
+          "selected_clusters": 1,
+          "t": "1/5",
+          "positive_cone_probability": "1/2",
+          "uncentered_union_lower": "-5/2"
+        },
+        {
+          "selected_clusters": 2,
+          "t": "1/20",
+          "positive_cone_probability": "1/2",
+          "uncentered_union_lower": "1/4"
+        },
+        {
+          "selected_clusters": 2,
+          "t": "1/5",
+          "positive_cone_probability": "1/2",
+          "uncentered_union_lower": "-11/4"
+        },
+        {
+          "selected_clusters": 3,
+          "t": "1/20",
+          "positive_cone_probability": "1/2",
+          "uncentered_union_lower": "1/8"
+        },
+        {
+          "selected_clusters": 3,
+          "t": "1/5",
+          "positive_cone_probability": "1/2",
+          "uncentered_union_lower": "-23/8"
+        }
+      ]
+    },
+    {
+      "graph": "square",
+      "vertices": 4,
+      "edges": 4,
+      "spin_atoms": 16,
+      "fk_partitions": 12,
+      "colored_atoms": 74,
+      "envelope_checks": 6,
+      "rank_checks": 48,
+      "conditional_triangle_checks": 24,
+      "conditional_moment_checks": 36,
+      "raw_variance": "2194/925",
+      "deficit": "1783241/1203409",
+      "expected_tail": "391/2194",
+      "triangle": [
+        "8/185",
+        "46/185"
+      ],
+      "moments": [
+        {
+          "k": 2,
+          "spin_moment": "1826986/1203409",
+          "conditional_variance_moment": "1413141/1203409",
+          "cluster_mass_moment": "2412437/2406818"
+        },
+        {
+          "k": 3,
+          "spin_moment": "3242323172/1320139673",
+          "conditional_variance_moment": "2073269729/1320139673",
+          "cluster_mass_moment": "7241732093/5280558692"
+        },
+        {
+          "k": 4,
+          "spin_moment": "5874795318376/1448193221281",
+          "conditional_variance_moment": "3325578191013/1448193221281",
+          "cluster_mass_moment": "24287329442213/11585545770248"
+        }
+      ],
+      "cone_checks": [
+        {
+          "selected_clusters": 1,
+          "t": "1/20",
+          "positive_cone_probability": "17/37",
+          "uncentered_union_lower": "-161/37"
+        },
+        {
+          "selected_clusters": 1,
+          "t": "1/5",
+          "positive_cone_probability": "17/37",
+          "uncentered_union_lower": "-305/74"
+        },
+        {
+          "selected_clusters": 2,
+          "t": "1/20",
+          "positive_cone_probability": "17/37",
+          "uncentered_union_lower": "-265/148"
+        },
+        {
+          "selected_clusters": 2,
+          "t": "1/5",
+          "positive_cone_probability": "17/37",
+          "uncentered_union_lower": "-11/4"
+        },
+        {
+          "selected_clusters": 3,
+          "t": "1/20",
+          "positive_cone_probability": "17/37",
+          "uncentered_union_lower": "-183/296"
+        },
+        {
+          "selected_clusters": 3,
+          "t": "1/5",
+          "positive_cone_probability": "17/37",
+          "uncentered_union_lower": "-23/8"
+        }
+      ]
+    },
+    {
+      "graph": "cube",
+      "vertices": 8,
+      "edges": 12,
+      "spin_atoms": 256,
+      "fk_partitions": 958,
+      "colored_atoms": 20398,
+      "envelope_checks": 6,
+      "rank_checks": 3832,
+      "conditional_triangle_checks": 1916,
+      "conditional_moment_checks": 2874,
+      "raw_variance": "5248/729",
+      "deficit": "1762521/1344800",
+      "expected_tail": "171241/885600",
+      "triangle": [
+        "40576/820125",
+        "20608/54675"
+      ],
+      "moments": [
+        {
+          "k": 2,
+          "spin_moment": "2271879/1344800",
+          "conditional_variance_moment": "81153523/64550400",
+          "cluster_mass_moment": "44803459/43033600"
+        },
+        {
+          "k": 3,
+          "spin_moment": "231206643/70575104",
+          "conditional_variance_moment": "21475047987/11292016640",
+          "cluster_mass_moment": "73215757827/45168066560"
+        },
+        {
+          "k": 4,
+          "spin_moment": "15583542647319/2314863411200",
+          "conditional_variance_moment": "484275892589109/148151258316800",
+          "cluster_mass_moment": "3450543085393659/1185210066534400"
+        }
+      ],
+      "cone_checks": [
+        {
+          "selected_clusters": 1,
+          "t": "1/20",
+          "positive_cone_probability": "1649/4050",
+          "uncentered_union_lower": "-171821/36450"
+        },
+        {
+          "selected_clusters": 1,
+          "t": "1/5",
+          "positive_cone_probability": "1649/4050",
+          "uncentered_union_lower": "-9419/2430"
+        },
+        {
+          "selected_clusters": 2,
+          "t": "1/20",
+          "positive_cone_probability": "1649/4050",
+          "uncentered_union_lower": "-31331/8100"
+        },
+        {
+          "selected_clusters": 2,
+          "t": "1/5",
+          "positive_cone_probability": "1649/4050",
+          "uncentered_union_lower": "-203099/72900"
+        },
+        {
+          "selected_clusters": 3,
+          "t": "1/20",
+          "positive_cone_probability": "1649/4050",
+          "uncentered_union_lower": "-381479/145800"
+        },
+        {
+          "selected_clusters": 3,
+          "t": "1/5",
+          "positive_cone_probability": "1649/4050",
+          "uncentered_union_lower": "-11557/5400"
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "spin_atoms": 276,
+    "fk_partitions": 972,
+    "colored_atoms": 20478,
+    "envelope_checks": 18,
+    "rank_checks": 3888,
+    "conditional_triangle_checks": 1944,
+    "conditional_moment_checks": 2916
+  },
+  "old_checkers_called": false
+}

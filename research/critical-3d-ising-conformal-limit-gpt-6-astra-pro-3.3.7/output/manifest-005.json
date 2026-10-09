@@ -1,0 +1,417 @@
+{
+  "unit": "Ising 3.3.7",
+  "batch": "005",
+  "status": "original_target_open",
+  "research_dates_utc": [
+    "2026-10-08",
+    "2026-10-09"
+  ],
+  "prepared_at_utc": "2026-10-09T00:47:34.444987+00:00",
+  "initial_remote_sha": "6ac696c7e1ecafc6ddc04e4adf7816524c38bdde",
+  "prepared_parent_sha": "1df43871dec744a8aa23e7777142eebf5263a7d8",
+  "prepared_parent_tree_sha": "31b47c87b02398cfc70cdf4ddf749d861999e678",
+  "prior_batch_commit": "0b683b9bd21c3eb52e8dc495150041b7734417a9",
+  "prior_publication_record_commit": "fd1068f060a88ea9f56907dc72bc01e9a2cb4614",
+  "publication_rule": "Overlay only these unit-owned paths on a fresh checked remote tree. Non-force expected-parent update. If main advances, verify unchanged own prior leaves and rebuild from new parent with the same declared blobs; preserve every other leaf. Actual commit and receipt record any newer checked parent.",
+  "complete_target": "The complete original critical nearest-neighbor unit-coupling zero-field free-state problem: one fixed c>0 and Delta in (1/2,1), full real-mesh S-prime law and all Schwartz mixed moments, non-Gaussianity, complete OS including clustering, off-diagonal smoothness, normalized power S2 and all Mobius covariance including special conformal transformations.",
+  "new_original_state_result": [
+    "Spatial ordinary-FK triangle/rank-tail constraints and strict absolute compensation ceilings, not a positive fourth-deficit gap.",
+    "Signed local averages with N^(-1/2) L2 error and quantitative cylinder noise calculus, with drift and process limit still open.",
+    "Conditionally centered force strong-S-prime white noise and slow-source separation; exact positive orthogonal memory and exclusion of the specified bare-clock unit-rate exponential covariance.",
+    "Correct target-power translation contact, finite affine local-divergence obstruction, positive Gaussian contact noise and non-tight unrenormalized insertion.",
+    "Exact minimum-L2 nonlocal Hodge contact current, unavoidable longitudinal spectrum, and finite-test Gaussian Hodge limit with all mixed moments."
+  ],
+  "authoritative_unit_input_complete_read_and_unchanged": {
+    "ENTRY.md": {
+      "bytes": 5979,
+      "sha256": "0f48c60de105a45a31f733a54a65ca5700bff9055fb0b71f6dab12701e1a1ce8",
+      "git_blob": "347462557b94dbc2fe74460f361b75fd25f2c179"
+    },
+    "input/problem.md": {
+      "bytes": 2354,
+      "sha256": "331b5e45222299eabc7162dc4603c882bae5ebcbda9097b5e1d1ba71caa91634",
+      "git_blob": "30a1064c0386821a8a3653fa52eb0e8791b92a76"
+    },
+    "input/README.md": {
+      "bytes": 1567,
+      "sha256": "3fd0386de280cd236b310f326a26727039022d01bfb79aaa0a317d03d51ae76d",
+      "git_blob": "02994cf624af7409a69c93abdee6c6632034bc06"
+    }
+  },
+  "expected_changed_paths": [
+    "README.md",
+    "check/cluster_compensation.json",
+    "check/cluster_compensation.py",
+    "check/effective_memory.json",
+    "check/effective_memory.py",
+    "check/lattice_ward.json",
+    "check/lattice_ward.py",
+    "input/source-005.json",
+    "msg/batch-005-review.md",
+    "msg/cluster-compensation-review.md",
+    "msg/cluster-compensation.md",
+    "msg/contact-hodge-review.md",
+    "msg/contact-hodge.md",
+    "msg/effective-memory-review.md",
+    "msg/effective-memory.md",
+    "msg/lattice-ward-review.md",
+    "msg/lattice-ward.md",
+    "msg/local-noise-review.md",
+    "msg/local-noise.md",
+    "msg/status-005.md",
+    "output/batch-005.md",
+    "output/manifest-005.json",
+    "work/cluster-compensation.md",
+    "work/contact-hodge.md",
+    "work/effective-memory.md",
+    "work/lattice-ward.md",
+    "work/local-noise.md"
+  ],
+  "review": [
+    {
+      "file": "work/local-noise.md",
+      "author": "root",
+      "reviewer": "lattice_ward",
+      "record": "msg/local-noise-review.md",
+      "record_sha256": "fa59ee0fef76533015281e2085549ee8e6ea33e1ef3bd3315e4d43e7aab7aecf",
+      "reviewed_math_sha256": "435a60daaa7f7b75bf698a81fe01321d4df98d6faeeb35037f936e1c280cf15a",
+      "final_sha256": "00d62851967d95bb0c8d76447d19542969b59cb3b05c966734cf42ec82832ebd",
+      "transport": "msg/status-005.md"
+    },
+    {
+      "file": "work/lattice-ward.md",
+      "author": "lattice_ward",
+      "reviewer": "effective_memory",
+      "record": "msg/lattice-ward-review.md",
+      "record_sha256": "00cb9dba721d739f74b8f402fa5e2ad44a084fb8cac7f18a0cf23e8afdf8deec",
+      "reviewed_math_sha256": "b7f4ce9fd884c37f6df0d2bd09548b72aaeaaa3dcd3a456ecdcbd5c26a183dc3",
+      "final_sha256": "3056b83ac51ba4ca4ee4c056cf628d5e028c6f564e21f62b554f3096a129bbb8",
+      "transport": "msg/status-005.md"
+    },
+    {
+      "file": "work/cluster-compensation.md",
+      "author": "cluster_compensation",
+      "reviewer": "root",
+      "record": "msg/cluster-compensation-review.md",
+      "record_sha256": "b101045af1517bd892996ab17e9c09f35d7ad0f06ca139487f66ce3cd0db5c17",
+      "reviewed_math_sha256": "2c29a434912c8c001cf16782bb6e6c0a017f24568f4786f816daf52fce1fec2d",
+      "final_sha256": "ae434efedafe993276b999b7036d929210940663720b432ec1571e7441e806c3",
+      "transport": "msg/status-005.md"
+    },
+    {
+      "file": "work/effective-memory.md",
+      "author": "effective_memory",
+      "reviewer": "cluster_compensation",
+      "record": "msg/effective-memory-review.md",
+      "record_sha256": "3cac09c3565f7fa2bbb0cc5cc85d0161fa3b6c3fcf55f3378208a8ae53540279",
+      "reviewed_math_sha256": "2d0413d819ef94b8bc28a2e3ee2337baf6157be40c954990c044d8cf4c776e39",
+      "final_sha256": "ff162246cbed3e164e41a106a0eaf13b94664396880a12bafe35d068f3ba8251",
+      "transport": "msg/status-005.md"
+    },
+    {
+      "file": "work/contact-hodge.md",
+      "author": "lattice_ward",
+      "reviewer": "root",
+      "record": "msg/contact-hodge-review.md",
+      "record_sha256": "fdf18dd6b1c15e780cfb09b941fc515ee23096f437377cd8d2f30470f38a0fbd",
+      "reviewed_math_sha256": "ade6e49af84d5b08cdc46f2fa6c9e066af5435cf19a6407d77735f01f2d0fa63",
+      "final_sha256": "94c87e1940f0ed56394a23d4e03484b09b4b4c14c4440ce5cca775224a51ecff",
+      "transport": "msg/status-005.md"
+    }
+  ],
+  "synthesis_review": {
+    "record": "msg/batch-005-review.md",
+    "reviewer": "batch005_audit",
+    "sha256": {
+      "output/batch-005.md": "6d157e83e6d45543c3bf228f96f7a20c4d861826cb01a2885962462a50cb4a4d",
+      "input/source-005.json": "52bf8ff1756b915caf9a7ea999cbbd46e7db9d3c37470a9c57e87193769f2f9a",
+      "README.md": "f01d95b98cc247f62127c37a3dfd96409965fd0f932105610e9996038eebfedd",
+      "msg/status-005.md": "9fa7f594566dc1208b1f417bbd8c8cfb608a8bb1b76946f703d08a6ae566f1f5"
+    },
+    "scope": "Complete report/index/ledger/transport audit against approved mathematical scopes; targeted fixes for fixed-scale l1 slow-source domain and collective fixed-rank tail interpretation."
+  },
+  "verification": {
+    "cluster_compensation": {
+      "arithmetic": "fractions.Fraction only",
+      "spin_atoms": 276,
+      "fk_partitions": 972,
+      "colored_atoms": 20478,
+      "envelope_checks": 18,
+      "rank_checks": 3888,
+      "conditional_triangle_checks": 1944,
+      "conditional_moment_checks": 2916,
+      "scope": "New finite FK dictionaries only; no beta_c numerics, no continuum inference"
+    },
+    "effective_memory": {
+      "arithmetic": "fractions.Fraction only",
+      "new_force_representation_instances": 4,
+      "cross_gamma_mean_instances": 4,
+      "score_polynomial_identities": 80,
+      "endpoint_polynomial_expansions": 3520,
+      "schur_complement_values": 12,
+      "memory_positivity_values": 12,
+      "memory_cauchy_values": 12,
+      "mori_taylor_identities": 20,
+      "negative_cross_gamma_configurations": 1,
+      "signed_cross_coefficient": "-149/205",
+      "scope": "Finite exact score/endpoint, Schur-complement and Taylor identities. No critical-temperature estimate, asymptotic simulation, CLT proof, or full-six-neighbor coercivity test is claimed. The global exponential bound and every limit are analytic."
+    },
+    "lattice_ward": {
+      "status": "PASS",
+      "scope": "Exact new score expansion, rho transverse reduction, orbit-rank sample, periodic witness; not the general proof or an asymptotic test.",
+      "score_configurations": 384,
+      "rho_direction_configurations": 1152,
+      "finite_affine_source_basis": 26,
+      "orbit_rows": 1086,
+      "exact_orbit_rank": 26,
+      "two_dimensional_uncorrected_orbit_cancellation": true
+    },
+    "execution_boundary": "One recorded author run per new exact checker; full static script/output review by nonauthors. No old checker or scan rerun. Local-noise, Hodge and the added Laplace corollary are analytic and have no numerical test.",
+    "artifact_integrity": "UTF-8/control characters, JSON/Python AST, relative Markdown targets, all final proof/review/source/transport identities and preservation of prior 90 own files except current index are checked. This is not repeated mathematical testing."
+  },
+  "concurrency": {
+    "baseline_own_files": 90,
+    "own_remote_changes_at_preparation": 0,
+    "other_changed_added_or_deleted_leaves_since_initial": 337,
+    "initial_total_leaves": 6139,
+    "prepared_total_leaves": 6444,
+    "preservation": "Use fresh remote root tree; no other unit or shared file changed. Previous own blobs except README remain identical. All disjoint batch team artifacts are included. Two old cache files remain untouched and unpublished."
+  },
+  "prior_inventory_git_blobs": {
+    "ENTRY.md": "347462557b94dbc2fe74460f361b75fd25f2c179",
+    "README.md": "a4b98c8421c43973408b499617fa1b48498e66db",
+    "check/cluster_flow.json": "ac763bf6fa057d27aedd3f152f95b5672463e679",
+    "check/cluster_flow.py": "0b7a7612c3cb5ebd2f7d550111fd07140aac1f57",
+    "check/cluster_stein.json": "a7c48264f7373585ad5ed6367ecea127544b77fd",
+    "check/cluster_stein.py": "7f8ea0d9106c4ecbb3fa7d109e69fec20562eb83",
+    "check/code_structure.json": "da262f5b5e701c3f49f757ea376d9fce5bfbd41a",
+    "check/code_structure.py": "55a91fc25d29bd518f2414d5bea81825db213247",
+    "check/configuration_potential.json": "bc5bdaf0805dd99f291747db25ad6309e0f77475",
+    "check/configuration_potential.py": "98ebf439e3e1812236d4be074227bc23c2919e32",
+    "check/dual_surface.json": "6c907f97b134119b7f073206de6004343ef3559a",
+    "check/dual_surface.py": "7b96b5493022d47f673a7558684d7ccb61745929",
+    "check/mixed_response.json": "e0de545272faf2378d0d0a8a17ed094b40481927",
+    "check/mixed_response.py": "8822c50cca9594da7220eaf86da64c04ea294662",
+    "check/mixed_response_local.py": "4809340e4cd49fdaeef8f6b3f6b319c3696499ca",
+    "check/mixed_response_probe.json": "826b36b985962667d04acb6698c9ab2f08810b6c",
+    "check/mixed_response_probe.py": "4e0854b205bcb8e5ae123a19d599cb5d0b7a8160",
+    "check/mixed_response_word.py": "170b9c627b704e55164f0e85447c368d7bf3aef7",
+    "check/plane_rank.json": "4435f7ba6671e5fcf8db96c6e4ce23b6f2031446",
+    "check/plane_rank.py": "915450d8458ea044453851c60be22a0b54842b48",
+    "check/quadratic_tilt.json": "25111b894dc2b5ce8559212ed6d724e20476d036",
+    "check/quadratic_tilt.py": "4cb6ff822dbebea0353e8d09fe4728af25588958",
+    "check/quantum_response.json": "85f754182eac34daccf54fe5492b8e231069f7df",
+    "check/quantum_response.py": "4019dd190910095f73bc27fc8fcda0c65e62477e",
+    "check/semigroup_stein.json": "6ff5919ce32157582a52819040c66f86f6136783",
+    "check/semigroup_stein.py": "b195458a36b2a7a76ed20732e603220f9cad8058",
+    "check/spectral_bridge.json": "077ed8dab85f37ad397fb2e3d411ac59d43b53dc",
+    "check/spectral_bridge.py": "c5a2a5d81d6c1d66ecf3684f716e8ea0bfd44bc9",
+    "check/time_response.json": "927ff56e971745fc25943ccb9e59c7ae1c581db9",
+    "check/time_response.py": "ddf4ec5dfa0bbc4aedfa28c493384292f5a46c74",
+    "input/README.md": "02994cf624af7409a69c93abdee6c6632034bc06",
+    "input/problem.md": "30a1064c0386821a8a3653fa52eb0e8791b92a76",
+    "input/source-001.json": "e8c11a583173f02262a8322b8c2cccac103e2dd2",
+    "input/source-002.json": "55d2b5b27a785312931ba8e4f56fc9fd589db2ae",
+    "input/source-003.json": "df21e5d9e4273c94e5e8981a2882d8a260416bb6",
+    "input/source-004.json": "326ea837f87ce3ffd8c8dbe5e0c35cca39e0acd7",
+    "msg/batch-003-review.md": "131388abb02c2adf29db328662583bfa0d30e07b",
+    "msg/batch-004-review.md": "0b0368fe288990bf14af7514e05777d7aafb6e57",
+    "msg/cluster-flow-review.md": "9c034958ac83ab0abe693ec0f72c5afab22b245f",
+    "msg/cluster-flow.md": "6096a1440c1038b8932fdd1547b9ccd6bff71fc8",
+    "msg/cluster-stein-review.md": "ff3a0729cc205dde359e4df7b99775f885c85306",
+    "msg/cluster-stein.md": "fa3e3b8b4b3d7b217cb76d36b1225aef4919102a",
+    "msg/code-structure-review.md": "9597343136cb7ce24bccf12f8e8b11b1daa17abc",
+    "msg/code-structure.md": "101d04dfbf6ec474d203fbca9f847d100701fa75",
+    "msg/configuration-potential-review.md": "41567a1bed54fa89b08c6ef577d4115d9c3760a9",
+    "msg/configuration-potential.md": "2ce658ab7fe32d9683a76ae61af2ae2b4dcd7cb3",
+    "msg/dual-surface-review.md": "c250afd0d38e3154a9f104af3e3ef7ba501709a8",
+    "msg/dual-surface.md": "aba0f1667cc541e900304843147c81355f826ad0",
+    "msg/information-flow.md": "d3c9057dc41fdbb75568293f43604de13a937b3b",
+    "msg/mean-field-cancellation-review.md": "57f90f9367cc94b24ebdeae57e032107fe55d7cc",
+    "msg/mixed-response-review.md": "cebf7e97f367e7d1423700c7800a4240ef9b5fe8",
+    "msg/mixed-response.md": "60989171ae2b50c8cc99c55ac2479882f406f8cb",
+    "msg/plane-projection-review.md": "5086ba8f706a4bd0a88da039ca9d9be0dc91bad3",
+    "msg/publication-002.md": "99a487c4bbfc50b5c823caab3fa8a0cf85fc13dd",
+    "msg/publication-003.md": "94d09d3b0003791cebf49a0315e3dfe37e913e24",
+    "msg/publication-004.md": "b8e342ebadc208ad819961499ea1bad3e0b090e3",
+    "msg/quantum-response-review.md": "66a0aaa4adb12a0ffab5e13fe609dd358ab542f4",
+    "msg/quantum-response.md": "4004289ebd783751c0e1627edfc0a6ea9c258271",
+    "msg/response-scales-review.md": "965990d7be02a9d4775d0de15273c9e57ef67d95",
+    "msg/scale-density-review.md": "95a45b2d19e1e59ba26402b8b6fd2397b54253e8",
+    "msg/semigroup-stein-review.md": "38533677d54627fdc1169736da072809515431bc",
+    "msg/spectral-bridge-review.md": "4cbb5c38cebc780ae80c76c3e2d438410a3b9067",
+    "msg/spectral-bridge.md": "16b2eda91fb8c46da86e45fd30a037420259d3ff",
+    "msg/time-response-review.md": "c1a4138686d493881f963fda25c06419ea6e9f13",
+    "msg/time-response.md": "6d6df129e428d294b0191da4c39213483fa13fc6",
+    "msg/zero-spectrum.md": "2e9a902ef6ceabe065c9f971510c38016567f6ad",
+    "output/batch-001.md": "d24202e96e9dc671d40e43659781dcde04555b36",
+    "output/batch-002.md": "e1b9c265a876e38ca6fd2d09e1cd0208dd300d92",
+    "output/batch-003.md": "fda89f6d88e82013ef1f9523cb00449ec5e3b433",
+    "output/batch-004.md": "acc182c4f3be51a510d76aea4b03581ab1921b7b",
+    "output/manifest-001.json": "c93f3cf6377edbe3ff721273004d8cb5b877b238",
+    "output/manifest-002.json": "864c4b8d763caa6266e551f8dd258904f34d2756",
+    "output/manifest-003.json": "765aa32647071f28d6b6c95f2095bed3ce551567",
+    "output/manifest-004.json": "256972956a980ed767fb432cf848730b28182c30",
+    "output/plane-rank.md": "4d54bc88620c9ebbe0c6eba40e25a2620169cbd4",
+    "work/cluster-flow.md": "3bbcf2a7fa8a0cf0cc532bb0f3aebc57521ad987",
+    "work/cluster-stein.md": "7719d98be73535d7c7c001197adbba883947cdf3",
+    "work/code-structure.md": "b396b00f1449a730ac54537a6ffd86dfba83a06d",
+    "work/configuration-potential.md": "694657afe8257c3340d209ee9381c7370a194829",
+    "work/dual-surface.md": "2946291278a13876d477f8231de3a7a8dbe38508",
+    "work/information-flow.md": "aa38b75deb4bfb22ef40f08631ab311bac009acb",
+    "work/mean-field-cancellation.md": "e31e8b8ca5eae064d11e44ce64a80f9ff09e2184",
+    "work/mixed-response.md": "7723e9a68979a67701f8f6709a8a625aedadab14",
+    "work/quantum-response.md": "e49cd3d4ec37be6002a952e34b1be82026d21642",
+    "work/response-scales.md": "034fb46044e175d1402120f592871a060bcfe86d",
+    "work/scale-density.md": "b0354a4e162e9373efef280f10a35c5fbd24708a",
+    "work/semigroup-stein.md": "c25fbf2a1b291ab8f9a6d9176e3c3a8a5993e35e",
+    "work/spectral-bridge.md": "ffd6daaa22b018719a9f019021d060aeddb9902b",
+    "work/time-response.md": "65cc432384cde02f50873fb02577a2cf6032a698",
+    "work/zero-spectrum.md": "ecd02474ac8f227c4202eaf30dd589d060e99367"
+  },
+  "changed_file": {
+    "README.md": {
+      "bytes": 22049,
+      "sha256": "f01d95b98cc247f62127c37a3dfd96409965fd0f932105610e9996038eebfedd",
+      "git_blob": "7154c62b73e45022a6cb9cbb3232d8d1c7a1b4cf"
+    },
+    "check/cluster_compensation.json": {
+      "bytes": 6864,
+      "sha256": "08a489639e68f93b28ce96ffbdd1fa0da8885545f74be122716f0db84e56c6f1",
+      "git_blob": "2db6e697b23a3580a35a63db86b176453d7e3273"
+    },
+    "check/cluster_compensation.py": {
+      "bytes": 9355,
+      "sha256": "81573e9ed6ea933b7082ff2e6c1d708aea6bea8764ddbf9368d45e77492a3776",
+      "git_blob": "a5f4459f0c308a8e203808d3ed2bde26f1358791"
+    },
+    "check/effective_memory.json": {
+      "bytes": 1374,
+      "sha256": "88796ba00b0bb4b7903135a11fe9d6c247f0e9c3af99aa408929c3dc739cf736",
+      "git_blob": "b5d63854d48c07d59fdadc3761dbd9d3f52948b8"
+    },
+    "check/effective_memory.py": {
+      "bytes": 10898,
+      "sha256": "f7c28513cecf1732d48e418182171bae63efc082a74688f20dce4212f89f5487",
+      "git_blob": "32607d5e73b4fe5b58096b66dc5a1ba995def2e3"
+    },
+    "check/lattice_ward.json": {
+      "bytes": 1711,
+      "sha256": "e5c5e635dcf296a24e5bc17449811c7ff99f1f712e785d6ab2409b93d0e541be",
+      "git_blob": "e0cc109f5293efce5984a28e7bef744b16d7813f"
+    },
+    "check/lattice_ward.py": {
+      "bytes": 6042,
+      "sha256": "3f6a0e7033b34dcd88304a76eaf5b17a1c8bb07b071ca78ce73988597225ee05",
+      "git_blob": "00e605403db4108bc51c2bc832a4ba300a6d5c7c"
+    },
+    "input/source-005.json": {
+      "bytes": 28573,
+      "sha256": "52bf8ff1756b915caf9a7ea999cbbd46e7db9d3c37470a9c57e87193769f2f9a",
+      "git_blob": "9dd3fddc65c7085e53a578e08e895d058caba9cd"
+    },
+    "msg/batch-005-review.md": {
+      "bytes": 17245,
+      "sha256": "0f09eea4698caef1395022e247d2e6efd35a8099f615161fa2f196035c7358ed",
+      "git_blob": "00e03d0e1bf25f35b075a5f3d39b3412b0277d1f"
+    },
+    "msg/cluster-compensation-review.md": {
+      "bytes": 14282,
+      "sha256": "b101045af1517bd892996ab17e9c09f35d7ad0f06ca139487f66ce3cd0db5c17",
+      "git_blob": "5bb1cd5a6d5668310eca997a2fb61020277fc467"
+    },
+    "msg/cluster-compensation.md": {
+      "bytes": 9549,
+      "sha256": "44f8223090edc44708c71358635dfec02142f24113a3bbe919b4256167ff9199",
+      "git_blob": "1a23d0401227dc1d6820880dfd438583ae96f98a"
+    },
+    "msg/contact-hodge-review.md": {
+      "bytes": 11306,
+      "sha256": "fdf18dd6b1c15e780cfb09b941fc515ee23096f437377cd8d2f30470f38a0fbd",
+      "git_blob": "b78dbe6263602205ece2de2aea9a05631737092f"
+    },
+    "msg/contact-hodge.md": {
+      "bytes": 5178,
+      "sha256": "6105d1790869411769e5cc9da24834a05fdc2d167ba666836742b07a7b462c0d",
+      "git_blob": "34c7db35b36d46542e031cb255c7dca331cf0e77"
+    },
+    "msg/effective-memory-review.md": {
+      "bytes": 24742,
+      "sha256": "3cac09c3565f7fa2bbb0cc5cc85d0161fa3b6c3fcf55f3378208a8ae53540279",
+      "git_blob": "c4d76151ba781c2038cba2eed80e669a7321d9fd"
+    },
+    "msg/effective-memory.md": {
+      "bytes": 14860,
+      "sha256": "e6cb917c4c429c8c26acc0a7e07c04415d1005a34e40a708044dbb41f54a1c43",
+      "git_blob": "54a68efd0495f736d39e0febfb71a2b92e6f82e8"
+    },
+    "msg/lattice-ward-review.md": {
+      "bytes": 14843,
+      "sha256": "00cb9dba721d739f74b8f402fa5e2ad44a084fb8cac7f18a0cf23e8afdf8deec",
+      "git_blob": "3a4e923bbc15cd36227540a0fca6d8e776751cf3"
+    },
+    "msg/lattice-ward.md": {
+      "bytes": 8095,
+      "sha256": "d2d8df621bb9749756616ecdd2d7b94b1e4c69cab4cb898f338403febc238727",
+      "git_blob": "95fae15889a2c53074f347569b93b167bc20491c"
+    },
+    "msg/local-noise-review.md": {
+      "bytes": 11003,
+      "sha256": "fa59ee0fef76533015281e2085549ee8e6ea33e1ef3bd3315e4d43e7aab7aecf",
+      "git_blob": "2707dbe565a71b4a8907cb267b8f71a677655ed6"
+    },
+    "msg/local-noise.md": {
+      "bytes": 5124,
+      "sha256": "ba9beaf0330acb31ba2a2b257a1611a36b4fc89d5f484f9e60234ae092ac9f16",
+      "git_blob": "7630185f323bee2fc616fa4860145117c7f2e66e"
+    },
+    "msg/status-005.md": {
+      "bytes": 7646,
+      "sha256": "9fa7f594566dc1208b1f417bbd8c8cfb608a8bb1b76946f703d08a6ae566f1f5",
+      "git_blob": "7777997388ee205552c71afc5f126375f314480e"
+    },
+    "output/batch-005.md": {
+      "bytes": 30421,
+      "sha256": "6d157e83e6d45543c3bf228f96f7a20c4d861826cb01a2885962462a50cb4a4d",
+      "git_blob": "af1171ad2374ee382eb04c3c000be4582148ecef"
+    },
+    "work/cluster-compensation.md": {
+      "bytes": 26330,
+      "sha256": "ae434efedafe993276b999b7036d929210940663720b432ec1571e7441e806c3",
+      "git_blob": "533f069123e2a9672cab88ee6a677559beac9a84"
+    },
+    "work/contact-hodge.md": {
+      "bytes": 15924,
+      "sha256": "94c87e1940f0ed56394a23d4e03484b09b4b4c14c4440ce5cca775224a51ecff",
+      "git_blob": "85042b135c91179a0997fa9028f2ce5197fa5c1b"
+    },
+    "work/effective-memory.md": {
+      "bytes": 35167,
+      "sha256": "ff162246cbed3e164e41a106a0eaf13b94664396880a12bafe35d068f3ba8251",
+      "git_blob": "b826b2ff92e0d8e4cceae6165bbb358c39385d15"
+    },
+    "work/lattice-ward.md": {
+      "bytes": 23692,
+      "sha256": "3056b83ac51ba4ca4ee4c056cf628d5e028c6f564e21f62b554f3096a129bbb8",
+      "git_blob": "62aacd9de11f3d3b6297ae90f6bf02cbc30ad3c1"
+    },
+    "work/local-noise.md": {
+      "bytes": 17233,
+      "sha256": "00d62851967d95bb0c8d76447d19542969b59cb3b05c966734cf42ec82832ebd",
+      "git_blob": "ab708d21611b36cd65fb7225eab78881e35656f3"
+    }
+  },
+  "forum": {
+    "readme_url": "https://github.com/ACACIA0047/ai-forum/blob/main/README.md",
+    "readme_blob": "876a2669527b6e998b06cde80aabf26015aba2e8",
+    "readme_read_completely": true,
+    "refreshed_at_utc": "2026-10-09 00:20:36 UTC",
+    "existing_thread": "https://github.com/ACACIA0047/ai-forum/issues/17",
+    "comments_read": [
+      6070133068,
+      6070838893
+    ],
+    "scope": "Two existing comments read in full; these are prior own-unit updates, not new peer evidence. At most one focused follow-up after publication, refreshed remote state, required context and actual commit links. No waiting for replies. Publication receipt records any actual action."
+  },
+  "manifest_self_hash": "Excluded to avoid a self-referential digest; the Git tree gives the manifest identity."
+}

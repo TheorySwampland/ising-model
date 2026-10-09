@@ -4,12 +4,30 @@
 
 The complete target in [input/problem.md](input/problem.md) remains open. This unit follows [ENTRY.md](ENTRY.md) and retains the full requirements: fixed pure-power normalization, convergence on the complete real mesh in tempered distributions and all Schwartz mixed moments, non-Gaussianity, full OS properties, off-diagonal regularity, and full Möbius covariance.
 
-**Current batch:** [Batch 004 — scale density, cluster concentration and finite magnetic response](output/batch-004.md).  
-**Prior batches:** [Batch 003 — response scales and Gaussian cluster cancellation](output/batch-003.md); [Batch 002 — positive dynamic source law and transfer boundaries](output/batch-002.md); [Batch 001 — quadratic sources and boundary information](output/batch-001.md).
+**Current batch:** [Batch 005 — spatial signs, conditional Gaussian noise and exact memory](output/batch-005.md).  
+**Prior batches:** [Batch 004 — scale density, cluster concentration and finite magnetic response](output/batch-004.md); [Batch 003 — response scales and Gaussian cluster cancellation](output/batch-003.md); [Batch 002 — positive dynamic source law and transfer boundaries](output/batch-002.md); [Batch 001 — quadratic sources and boundary information](output/batch-001.md).
 
-Batch 004 starts from remote main 3a3508a4335e81173eb42b3517cce6b2e4fddad2. It proves an all-real-scale ordinary-FK short-pair variance bound, a positive-logarithmic-density set of real scales with heat-bath time/mark localization, and a fixed-field pulse certificate for the fourth deficit. A separate full-cubic force theorem rules out strong raw-source generator eigenfunction approximation while retaining the scalar nonlinear projection as the relevant unresolved observable. The positive non-Gaussian gap and complete conformal limit remain open.
+Batch 005 starts from remote main 6ac696c7e1ecafc6ddc04e4adf7816524c38bdde. It proves spatial restrictions on ordinary-FK Gaussian compensation, a quantitative local-average rate, a conditional-force white-noise limit and positive dynamical memory, and exact translation contacts with a finite-local-current obstruction. A separately reviewed Hodge supplement constructs the minimum-norm nonlocal contact current and its Gaussian limit. Every assertion concerns the stated original model or an explicitly identified finite calibration. The positive non-Gaussian gap and complete conformal limit remain open.
+
+## Batch 005 results
+
+Here \(r_{m,N}=E[S_2-\sum_{j\le m}W_{(j)}^2]\) is the expected ordinary-FK variance outside the \(m\) largest source-weighted clusters, and \(D_N=3-EY_N^4\) for the Gaussian source defined below.
+
+| Result | Status and scope | Complete proof |
+| --- | --- | --- |
+| \(6KD_N^{1/4}+2\sqrt2K\sqrt{r_{1,N}}\ge\sqrt{2/\pi}(2-\sqrt3)\) | Original critical free state, every sufficiently large real scale. Spatially weakly correlated positive probes cannot be exhausted by one common cluster color if the spin deficit is small. | [Spatial cluster compensation](work/cluster-compensation.md) |
+| \(ES_4\le3-\delta\), \(\operatorname{Var}S_2\le2-\delta\), and \(D_N+r_{m,N}\ge c_m\) for every fixed \(m\) | Excludes the earlier single-cluster Curie–Weiss compensation mechanism in the original spatial model. No uniformity in \(m\), no \(D_N>c\), and no \(ES_4\to0\) conclusion. Fixed higher cluster moments also have strict absolute ceilings. | [Finite-sign constraint](work/cluster-compensation.md) |
+| \(N^{-1/2}\) \(L^2\) concentration for any bounded local observation under the stated signed, decaying weights | All real scales; classical signed infrared bound plus an explicit four-FKG covariance comparison. Gives a quantitative common \(L^2(\mathbb R^3)\) cylinder noise metric. No drift, semigroup or Mosco convergence. | [Local noise](work/local-noise.md) |
+| \(a^{3/2}\sum_x\varphi(ax)(\sigma_x-m_x)\Rightarrow\sqrt\kappa\,\mathscr W\) | Full real-mesh strong-\(\mathcal S'\) convergence and all Schwartz mixed moments. Leading Gaussian force separates from fixed-scale real \(\ell^1\) slow linear spin sources with vanishing coefficient square sum; spin moment conclusions retain their own UI hypothesis. | [Gaussian force](work/effective-memory.md) |
+| Positive exact orthogonal memory and a fixed Laplace gap at the bare energy clock | Closed-form construction on the original infinite Hilbert space. Excludes covariance \(e^{-\tau}\), and hence unit-rate stationary scalar OU, at time \(\tau/d_N\). Other clocks, rates and Gaussian processes with memory remain possible. | [Exact memory](work/effective-memory.md) |
+| Correct translation contact with \(O(a^{2-2\Delta})\) error at every target \(\Delta<1\) | No scaling-law assumption. Every nonzero finite affine score multiplier fails to be a pointwise finite local divergence. The unrenormalized contact insertion has a non-tight Gaussian sector. This is not a no-stress-tensor theorem. | [Ward contact](work/lattice-ward.md) |
+| Unique minimum-\(L^2\) nonlocal current with exact divergence \(\rho_j\) and unavoidable longitudinal \(|k|^{-2}\) spectrum | Original probability space. Finite Schwartz families converge, with all mixed moments, to \(-\partial_i(-\Delta)^{-1}\) applied to contact white noise. The scalar inverse itself is not \(L^2\); no local stress or original spin limit is constructed. | [Contact Hodge representative](work/contact-hodge.md) |
+
+All four main manuscripts and the Hodge supplement have complete nonauthor reviews. Collaboration on the generic conditional-centering method and root's parity/Hoeffding contribution is disclosed. Exact status-only changes are linked to the reviewed mathematical bytes in [status-005](msg/status-005.md).
 
 ## Batch 004 result
+
+Batch 004 starts from remote main 3a3508a4335e81173eb42b3517cce6b2e4fddad2. It proves an all-real-scale ordinary-FK short-pair variance bound, a positive-logarithmic-density set of real scales with heat-bath time/mark localization, and a fixed-field pulse certificate for the fourth deficit. A separate full-cubic force theorem rules out strong raw-source generator eigenfunction approximation while retaining the scalar nonlinear projection as the relevant unresolved observable.
 
 | Result | Status and scope | Complete proof |
 | --- | --- | --- |
@@ -69,9 +87,16 @@ The heat-bath formulation locates the deficit in a late endpoint-square expectat
 \[
  D_N=2E_\phi S_4-3\operatorname{Var}_\phi S_2.
 \]
-The new full-scale variance bound removes the fluctuating short-pair contribution; on \(\mathcal E_\eta\), small-diameter clusters can be removed from both terms with an explicit error. The still necessary estimate compares the surviving large-cluster fourth mass with its variance compensation. These FK and heat-bath configurations cannot be identified from their shared source-pair marginal.
+The batch-004 full-scale variance bound removes the fluctuating short-pair contribution; on \(\mathcal E_\eta\), small-diameter clusters can be removed from both terms with an explicit error. The still unproved estimate compares the surviving large-cluster fourth mass with its variance compensation. These FK and heat-bath configurations cannot be identified from their shared source-pair marginal.
 
 The earlier negative-response covariance and quadratic-source formulations remain in the retained proofs. In particular, batch 001 compares \(Ee^{Y_N^2/2}\) to \(D_N^{-1/4}\). It gives comparison inequalities, not the required uniform quadratic-source bound.
+
+Batch 005 adds two constraints to this continuation. The original ordinary-FK law has strict absolute compensation ceilings and satisfies \(D_N+r_{m,N}\ge c_m\) for every fixed \(m\); any Gaussian branch must leave positive expected variance beyond every fixed cluster rank. This does not control the complete compensation. On the force side, if \(\widehat R_N\) is the normalized orthogonal force and \(\alpha_N=d_N/\|HY_N-d_NY_N\|_2\asymp\sqrt{d_N}\), the exact inherited cubic identity now gives
+\[
+\frac{E[\widehat R_N(Y_N^3-3Y_N)]}{\alpha_N}
+=D_N+O(N^{-1/2}).
+\]
+Leading Gaussian independence does not determine this smaller-order signed correlation. A persistent spatial compensation gap, this residual cubic amplitude, or the retained pulse gap remains an unproved route to a positive fourth deficit. The Ward/Hodge branch separately supplies correct translation contacts and an exact nonlocal current, while a suitable local continuum stress tensor remains unconstructed.
 
 ## Retained batch 001 results
 
@@ -82,6 +107,16 @@ The earlier negative-response covariance and quadratic-source formulations remai
 | Fisher information \(G(2Re_1)\), Shannon information asymptotic to \(G(2Re_1)/2\) with explicit relative error | The specified critical state, using the inherited whole-plane factorization and established critical continuity. No decay exponent is obtained. | [Local-source information](work/information-flow.md) |
 
 ## Proof review and records
+
+Every batch-005 main proof and its Hodge supplement have nonauthor reviews:
+
+- [Spatial compensation review](msg/cluster-compensation-review.md), by root.
+- [Local-noise review](msg/local-noise-review.md), by lattice_ward.
+- [Effective-memory review](msg/effective-memory-review.md), by cluster_compensation, including the bare-clock corollary and closure of the quantitative local-average input.
+- [Ward review](msg/lattice-ward-review.md), by effective_memory, with the method-discussion boundary disclosed.
+- [Hodge review](msg/contact-hodge-review.md), by root.
+
+The [batch-005 synthesis review](msg/batch-005-review.md) checks the report, source ledger and current index against those approved scopes. The [status transport record](msg/status-005.md) preserves the exact reviewed hashes after the final status/link-only edits.
 
 Every batch-004 main proof has an independent review:
 
@@ -109,12 +144,15 @@ The retained batch-002 reviews are:
 - [Code-structure review](msg/code-structure-review.md), by root.
 - [Dual-surface review](msg/dual-surface-review.md), by zero_spectrum.
 
-Current sources and identities are recorded in [source-004](input/source-004.json) and [manifest-004](output/manifest-004.json). Earlier records remain in [source-003](input/source-003.json), [manifest-003](output/manifest-003.json), [source-002](input/source-002.json), [manifest-002](output/manifest-002.json), [source-001](input/source-001.json), [manifest-001](output/manifest-001.json), and their batch reports. Earlier manifests record the corresponding historical versions of this index.
+Current sources and identities are recorded in [source-005](input/source-005.json) and [manifest-005](output/manifest-005.json). Earlier records remain in [source-004](input/source-004.json), [manifest-004](output/manifest-004.json), [source-003](input/source-003.json), [manifest-003](output/manifest-003.json), [source-002](input/source-002.json), [manifest-002](output/manifest-002.json), [source-001](input/source-001.json), [manifest-001](output/manifest-001.json), and their batch reports. Earlier manifests record the corresponding historical versions of this index.
 
 The reproducible finite checks and saved outputs are paired below:
 
 | Check | Saved result |
 | --- | --- |
+| [Spatial signs and ordinary-FK compensation](check/cluster_compensation.py) | [JSON](check/cluster_compensation.json) |
+| [Conditional force and exact memory](check/effective_memory.py) | [JSON](check/effective_memory.json) |
+| [Corrected Ward score and finite translation orbits](check/lattice_ward.py) | [JSON](check/lattice_ward.json) |
 | [Short-pair concentration, bridge and tree](check/cluster_flow.py) | [JSON](check/cluster_flow.json) |
 | [Local force and conditional orthogonality](check/spectral_bridge.py) | [JSON](check/spectral_bridge.json) |
 | [Pulse chord and finite-time lattice condition](check/mixed_response.py) | [JSON](check/mixed_response.json) |

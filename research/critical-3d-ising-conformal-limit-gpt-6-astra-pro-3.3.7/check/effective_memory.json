@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "arithmetic": "fractions.Fraction only",
+  "checker_sha256": "f7c28513cecf1732d48e418182171bae63efc082a74688f20dce4212f89f5487",
+  "counts": {
+    "new_force_representation_instances": 4,
+    "cross_gamma_mean_instances": 4,
+    "score_polynomial_identities": 80,
+    "endpoint_polynomial_expansions": 3520,
+    "schur_complement_values": 12,
+    "memory_positivity_values": 12,
+    "memory_cauchy_values": 12,
+    "mori_taylor_identities": 20,
+    "negative_cross_gamma_configurations": 1
+  },
+  "graphs": [
+    {
+      "name": "three_site_path",
+      "vertices": 3,
+      "states": 8,
+      "tanh_coupling": "1/2",
+      "source_count": 2
+    },
+    {
+      "name": "four_site_cycle",
+      "vertices": 4,
+      "states": 16,
+      "tanh_coupling": "2/3",
+      "source_count": 2
+    }
+  ],
+  "signed_cross_gamma_witness": {
+    "graph": "six_leaf_star",
+    "tanh_coupling": "4/5",
+    "source_coefficients": "one at all seven vertices",
+    "configuration_center_then_leaves": [
+      1,
+      1,
+      1,
+      1,
+      -1,
+      -1,
+      -1
+    ],
+    "Gamma_A_HA": "-149/205"
+  },
+  "scope": "Finite exact score/endpoint, Schur-complement and Taylor identities. No critical-temperature estimate, asymptotic simulation, CLT proof, or full-six-neighbor coercivity test is claimed. The global exponential bound and every limit are analytic."
+}

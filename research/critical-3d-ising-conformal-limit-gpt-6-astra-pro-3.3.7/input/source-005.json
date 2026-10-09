@@ -1,0 +1,489 @@
+{
+  "unit": "Ising 3.3.7",
+  "batch": "005",
+  "status": "original_target_open",
+  "research_dates_utc": [
+    "2026-10-08",
+    "2026-10-09"
+  ],
+  "assembled_at_utc": "2026-10-09 00:40:52 UTC",
+  "initial_remote_sha": "6ac696c7e1ecafc6ddc04e4adf7816524c38bdde",
+  "input_continuity": {
+    "entry": "ENTRY.md",
+    "problem": "input/problem.md",
+    "readme": "input/README.md",
+    "complete_read": true,
+    "scope": "The complete original critical nearest-neighbor unit-coupling zero-field free-state problem: one fixed c>0 and Delta in (1/2,1), full real-mesh S-prime law and all Schwartz mixed moments, non-Gaussianity, complete OS including clustering, off-diagonal smoothness, normalized power S2 and all Mobius covariance including special conformal transformations.",
+    "entry_blob": "347462557b94dbc2fe74460f361b75fd25f2c179",
+    "problem_blob": "30a1064c0386821a8a3653fa52eb0e8791b92a76",
+    "input_readme_blob": "02994cf624af7409a69c93abdee6c6632034bc06",
+    "root_instruction_blob": "a25aef365903faa0f4faed1f8b6255385620b25d",
+    "prior_research_commit": "0b683b9bd21c3eb52e8dc495150041b7734417a9",
+    "prior_publication_record_commit": "fd1068f060a88ea9f56907dc72bc01e9a2cb4614",
+    "prior_ledger": "input/source-004.json",
+    "baseline_audit": "All 90 remote unit leaves matched local Git blob hashes at the initial snapshot. Two existing cache files retained, untouched and excluded from publication."
+  },
+  "new_result": [
+    {
+      "path": "work/local-noise.md",
+      "bytes": 17233,
+      "sha256": "00d62851967d95bb0c8d76447d19542969b59cb3b05c966734cf42ec82832ebd",
+      "git_blob": "ab708d21611b36cd65fb7225eab78881e35656f3",
+      "author": "root",
+      "formulas": "LN1–LN17",
+      "scope": "Classical signed IR with explicit critical-free passage, chi_R<=C R^2, four-FKG comparison, signed local averages with L2 rate N^(-1/2), quantitative cylinder noise metric and retained exact drift. No Mosco or process limit.",
+      "review": "msg/local-noise-review.md",
+      "reviewer": "lattice_ward",
+      "review_sha256": "fa59ee0fef76533015281e2085549ee8e6ea33e1ef3bd3315e4d43e7aab7aecf",
+      "reviewed_math_sha256": "435a60daaa7f7b75bf698a81fe01321d4df98d6faeeb35037f936e1c280cf15a",
+      "status_transport": "msg/status-005.md",
+      "verdict": "PASS within stated scope"
+    },
+    {
+      "path": "work/lattice-ward.md",
+      "bytes": 23692,
+      "sha256": "3056b83ac51ba4ca4ee4c056cf628d5e028c6f564e21f62b554f3096a129bbb8",
+      "git_blob": "62aacd9de11f3d3b6297ae90f6bf02cbc30ad3c1",
+      "author": "lattice_ward",
+      "formulas": "LW1–LW35",
+      "scope": "Correct score contact; all-finite-support affine multiplier obstruction to pointwise finite-local divergence; positive contact spectrum, Gaussian finite-test limit, target-power remainder a^(2-2Delta), and non-tight unrenormalized insertion.",
+      "review": "msg/lattice-ward-review.md",
+      "reviewer": "effective_memory",
+      "review_sha256": "00cb9dba721d739f74b8f402fa5e2ad44a084fb8cac7f18a0cf23e8afdf8deec",
+      "reviewed_math_sha256": "b7f4ce9fd884c37f6df0d2bd09548b72aaeaaa3dcd3a456ecdcbd5c26a183dc3",
+      "status_transport": "msg/status-005.md",
+      "verdict": "PASS within stated scope"
+    },
+    {
+      "path": "work/cluster-compensation.md",
+      "bytes": 26330,
+      "sha256": "ae434efedafe993276b999b7036d929210940663720b432ec1571e7441e806c3",
+      "git_blob": "533f069123e2a9672cab88ee6a677559beac9a84",
+      "author": "cluster_compensation",
+      "formulas": "CC5–CC7 and fixed higher-moment corollary",
+      "scope": "All-real-scale ordinary-FK triangle dichotomy, strict absolute compensation ceilings, and positive expected residual variance outside every fixed rank on a Gaussian branch. No positive D gap, no ES4-to-zero conclusion, no uniformity in rank.",
+      "review": "msg/cluster-compensation-review.md",
+      "reviewer": "root",
+      "review_sha256": "b101045af1517bd892996ab17e9c09f35d7ad0f06ca139487f66ce3cd0db5c17",
+      "reviewed_math_sha256": "2c29a434912c8c001cf16782bb6e6c0a017f24568f4786f816daf52fce1fec2d",
+      "status_transport": "msg/status-005.md",
+      "verdict": "PASS within stated scope"
+    },
+    {
+      "path": "work/effective-memory.md",
+      "bytes": 35167,
+      "sha256": "ff162246cbed3e164e41a106a0eaf13b94664396880a12bafe35d068f3ba8251",
+      "git_blob": "b826b2ff92e0d8e4cceae6165bbb358c39385d15",
+      "author": "effective_memory",
+      "formulas": "EM1–EM46, including EM44a–EM44b",
+      "scope": "Diffuse real l1 force Gaussianity and factorization from slow spin sources that remain real l1 at each fixed scale and have vanishing coefficient l2 norm; full real-mesh strong-S-prime force white noise with all Schwartz moments; closed-form orthogonal dynamics and screening; bare-clock Laplace gap excludes the specified unit-rate OU covariance only.",
+      "review": "msg/effective-memory-review.md",
+      "reviewer": "cluster_compensation",
+      "review_sha256": "3cac09c3565f7fa2bbb0cc5cc85d0161fa3b6c3fcf55f3378208a8ae53540279",
+      "reviewed_math_sha256": "2d0413d819ef94b8bc28a2e3ee2337baf6157be40c954990c044d8cf4c776e39",
+      "status_transport": "msg/status-005.md",
+      "verdict": "PASS within stated scope"
+    },
+    {
+      "path": "work/contact-hodge.md",
+      "bytes": 15924,
+      "sha256": "94c87e1940f0ed56394a23d4e03484b09b4b4c14c4440ce5cca775224a51ecff",
+      "git_blob": "85042b135c91179a0997fa9028f2ce5197fa5c1b",
+      "author": "lattice_ward",
+      "formulas": "CH1–CH27",
+      "scope": "Exact minimum-L2 nonlocal current, spectral cost on every Borel momentum set, l2 score extension and Gaussian Hodge limit for finite Schwartz families and all mixed moments. No strong-S-prime or local-stress claim.",
+      "review": "msg/contact-hodge-review.md",
+      "reviewer": "root",
+      "review_sha256": "fdf18dd6b1c15e780cfb09b941fc515ee23096f437377cd8d2f30470f38a0fbd",
+      "reviewed_math_sha256": "ade6e49af84d5b08cdc46f2fa6c9e066af5435cf19a6407d77735f01f2d0fa63",
+      "status_transport": "msg/status-005.md",
+      "verdict": "PASS within stated scope"
+    }
+  ],
+  "own_dependency": [
+    {
+      "path": "work/spectral-bridge.md",
+      "bytes": 21954,
+      "sha256": "602d327fb15b91f9238be80ff8602b14dbfc6fcce191c5f0e437d007171475d5",
+      "git_blob": "ffd6daaa22b018719a9f019021d060aeddb9902b",
+      "scope": "SB1–SB11 full-cubic force covariance, strict kappa, D(H^(3/2)) source domain; SB24/SB28 exact scalar force interfaces. No previous finite checker rerun.",
+      "review_provenance": "input/source-004.json and retained individual mathematical reviews"
+    },
+    {
+      "path": "work/scale-density.md",
+      "bytes": 15092,
+      "sha256": "09edb7eedf675c58345d5af7d7517c31c1c6c40858647bfaafeb15703f4b40d1",
+      "git_blob": "b0354a4e162e9373efef280f10a35c5fbd24708a",
+      "scope": "Approved Gaussian convolutions/doubling, critical susceptibility lower bound, and density-set late-mark localization where explicitly invoked. No full-mesh inference from the density set.",
+      "review_provenance": "input/source-004.json and retained individual mathematical reviews"
+    },
+    {
+      "path": "work/semigroup-stein.md",
+      "bytes": 21567,
+      "sha256": "ae100f70e133d9716f984307814af35b4d681bc24aade83461141074d4cf9c22",
+      "git_blob": "c25fbf2a1b291ab8f9a6d9176e3c3a8a5993e35e",
+      "scope": "Original closed heat-bath form, critical-state tail triviality, positive-source moments and endpoint/chord conventions. Earlier peer-unit-2 provenance remains in the historical review.",
+      "review_provenance": "input/source-004.json and retained individual mathematical reviews"
+    },
+    {
+      "path": "work/cluster-flow.md",
+      "bytes": 21608,
+      "sha256": "770364f508f81cadcc279067adcc7be0f45586884cf8a224fea912089c0c363b",
+      "git_blob": "3bbcf2a7fa8a0cf0cc532bb0f3aebc57521ad987",
+      "scope": "Entrywise Lebowitz source domination and Gaussian convolutions. Prior short-pair concentration retained, not re-proved or retested.",
+      "review_provenance": "input/source-004.json and retained individual mathematical reviews"
+    },
+    {
+      "path": "work/cluster-stein.md",
+      "bytes": 25380,
+      "sha256": "740ea2e74e303a8cf689a4f5287ac51d2e3c87c1ea4bb4e929bd18770bcc6f2a",
+      "git_blob": "7719d98be73535d7c7c001197adbba883947cdf3",
+      "scope": "Ordinary one-replica FK coloring, conditional moments, variance debit and fixed-l1 source passage.",
+      "review_provenance": "input/source-004.json and retained individual mathematical reviews"
+    },
+    {
+      "path": "work/zero-spectrum.md",
+      "bytes": 21399,
+      "sha256": "03d4642c4527d4425f7043c8b98b28e26f67868a94b210ef2ae743a656cb6c8f",
+      "git_blob": "ecd02474ac8f227c4202eaf30dd589d060e99367",
+      "scope": "Already reviewed positive-source Lee–Yang product and fixed-source passage; no new full reading of Newman claimed.",
+      "review_provenance": "input/source-004.json and retained individual mathematical reviews"
+    },
+    {
+      "path": "work/mean-field-cancellation.md",
+      "bytes": 9065,
+      "sha256": "f6f85b57f8e9770bfc9e306e7b1c40c7c397c11820aafa667ff9570626895fd4",
+      "git_blob": "e31e8b8ca5eae064d11e44ce64a80f9ff09e2184",
+      "scope": "Previously proved Curie–Weiss compensation benchmark, only to explain what the new spatial theorem excludes. No ER/CW rerun.",
+      "review_provenance": "input/source-004.json and retained individual mathematical reviews"
+    },
+    {
+      "path": "work/mixed-response.md",
+      "bytes": 24483,
+      "sha256": "590c71df8b985acc80e5f1bc19c362cb4da370976462505150851e186cbe9fc0",
+      "git_blob": "7723e9a68979a67701f8f6709a8a625aedadab14",
+      "scope": "Retained finite nonzero magnetic-pulse certificate as an existing unresolved continuation interface.",
+      "review_provenance": "input/source-004.json and retained individual mathematical reviews"
+    }
+  ],
+  "primary": [
+    {
+      "title": "Aizenman, Duminil-Copin and Sidoravicius, Random Currents and Continuity of Ising Model's Spontaneous Magnetization",
+      "url": "https://arxiv.org/pdf/1311.1937v3",
+      "version": "arXiv:1311.1937v3, 29 June 2014",
+      "readers": [
+        "root",
+        "lattice_ward"
+      ],
+      "read_scope": "Section 1.4, Proposition 1.3 and the nearest-neighbor reflection-positive example; complete Section 3.3 equations (3.13)–(3.19), periodic/free and zero-mode discussion.",
+      "adopted": "Classical signed infrared quadratic inequality with the specified critical-free passage. Older continuity inputs retain their previous audit.",
+      "boundary": "No new full-paper read claimed. Signed vectors use equality of subcritical infinite states and finite-entry limits, not entrywise finite free-to-periodic domination."
+    },
+    {
+      "title": "Aizenman and Duminil-Copin, Marginal triviality of the scaling limits of critical 4D Ising and phi4_4 models",
+      "url": "https://arxiv.org/pdf/1912.07973v4",
+      "version": "arXiv:1912.07973v4",
+      "readers": [
+        "cluster_compensation",
+        "root"
+      ],
+      "read_scope": "Section 5.1 Proposition 5.1 MMS including (5.4); relevant state/spectral statements in Sections 5.2–5.3; Proposition 5.4 with proof, Corollary 5.5, Theorem 5.6 with its complete displayed proof and critical passage.",
+      "adopted": "Only the dimension-independent MMS and sliding-scale susceptibility infrared bound for d>2 and beta<=beta_c.",
+      "boundary": "No 4D Gaussianity or current-mixing theorem. Deep reflection-positive spectral input is imported classical material. The Gaussian additive factor C/(beta ell^d) and Fourier-to-susceptibility scale factor are retained in the independent reconstruction. Screenshot calls returned text markers only; no visual inspection claimed."
+    },
+    {
+      "title": "Lebowitz, Bounds on the Correlations and Analyticity Properties of Ferromagnetic Ising Spin Systems, 1972",
+      "url": "https://sites.math.rutgers.edu/~lebowitz/PUBLIST/jll.pub_90.pdf",
+      "version": "Author-hosted 10-page PDF",
+      "readers": [
+        "root",
+        "lattice_ward"
+      ],
+      "read_scope": "Section I, Lemma 1 and its monotone-domination proof, including continuation.",
+      "adopted": "Provenance for the coordinate-oscillation FKG comparison. The complete specialized four-covariance proof is written in LN3.",
+      "boundary": "No stronger even-local G^2 comparison adopted."
+    },
+    {
+      "title": "Comets and Janzura, A central limit theorem for conditionally centred random fields with an application to Markov fields",
+      "url": "https://www.cambridge.org/core/journals/journal-of-applied-probability/article/abs/central-limit-theorem-for-conditionally-centred-random-fields-with-an-application-to-markov-fields/E4570FD184935C673179BA6CA2A20621",
+      "doi": "10.1239/jap/1032265209",
+      "version": "Journal of Applied Probability 35 (1998), 608–621, publisher record",
+      "readers": [
+        "effective_memory",
+        "lattice_ward"
+      ],
+      "read_scope": "Publisher abstract and bibliographic metadata only.",
+      "adopted": null,
+      "boundary": "Historical conditional-centering precedent. Complete paywalled proof not read; no black-box theorem."
+    },
+    {
+      "title": "Nabarun Deb, Pivotal CLTs for Pseudolikelihood via Conditional Centering in Dependent Random Fields",
+      "url": "https://arxiv.org/pdf/2510.04972v1",
+      "version": "arXiv:2510.04972v1, 6 October 2025, retrieved 73-page PDF",
+      "readers": [
+        "effective_memory",
+        "lattice_ward"
+      ],
+      "read_scope": "effective_memory: Section 2 assumptions, Theorems 2.1–2.2, Remark 2.2 and pairwise Ising Theorem 5.1. lattice_ward: abstract/introduction through discussion of those theorems and the Comets–Janzura bibliography.",
+      "adopted": null,
+      "boundary": "Prior scope of conditional-score CLTs and random studentization only. Complete combinatorial proof not audited; no dependent result."
+    },
+    {
+      "title": "Bierme, Durieu and Wang, Generalized random fields and Levy's continuity theorem on the space of tempered distributions",
+      "url": "https://arxiv.org/pdf/1706.09326v1",
+      "version": "arXiv:1706.09326v1, 28 June 2017",
+      "readers": [
+        "effective_memory",
+        "cluster_compensation",
+        "root"
+      ],
+      "read_scope": "Author and nonauthor reviewer: strong/weak dual definitions, common cylinder/Borel structure (Proposition 3.8, Corollary 3.9), Theorem 2.3, equivalent Theorem 5.1 and complete Section 5 with Lemmas 5.2–5.3. Root separately opened the definitions and Theorem 2.3 and read complete Section 5.",
+      "adopted": "Standard generalized-field Levy continuity theorem: pointwise characteristic convergence to a functional continuous at zero implies strong-dual distributional convergence.",
+      "boundary": "Finite-test convergence alone is not claimed as strong-S-prime tightness. Fixed-mesh force is an actual measurable tempered distribution. Hodge note does not additionally claim strong-S-prime convergence."
+    },
+    {
+      "title": "Hazime Mori, Transport, Collective Motion, and Brownian Motion",
+      "url": "https://academic.oup.com/ptp/article/33/3/423/1925580",
+      "doi": "10.1143/PTP.33.423",
+      "version": "Progress of Theoretical Physics 33 (1965), 423–455, publisher record",
+      "readers": [
+        "effective_memory"
+      ],
+      "read_scope": "Publisher bibliographic record and abstract.",
+      "adopted": null,
+      "boundary": "Projection-memory provenance only. Dissipative sign, restricted form, domain and Schur identities fully derived here; no Hamiltonian or unbounded-operator theorem imported."
+    },
+    {
+      "title": "Hongler, Kytola and Viklund, Conformal Field Theory at the Lattice Level: Discrete Complex Analysis and Virasoro Structure",
+      "url": "https://acris.aalto.fi/ws/portalfiles/portal/89404517/Conformal_Field_Theory_at_the_Lattice_Level.pdf",
+      "doi": "10.1007/s00220-022-04475-x",
+      "version": "2022 primary institution-hosted PDF",
+      "readers": [
+        "lattice_ward",
+        "effective_memory",
+        "root"
+      ],
+      "read_scope": "Definition 3.1, Remark 3.2, Definition 3.3 and nearby pp.16–17. Author and reviewer additionally read introductory null-field explanation.",
+      "adopted": "Terminology and distinction between separated-correlation equivalence and pointwise local algebra.",
+      "boundary": "No planar Virasoro or continuum stress theorem. Review corrected 3.2 from Definition to Remark before the approved freeze."
+    },
+    {
+      "title": "Dantchev and Krech, The critical Casimir force and its fluctuations in lattice spin models: exact and Monte Carlo results",
+      "url": "https://arxiv.org/pdf/cond-mat/0402238v1",
+      "version": "arXiv:cond-mat/0402238v1",
+      "readers": [
+        "lattice_ward"
+      ],
+      "read_scope": "Section II, equations (2.1)–(2.15), for periodic slab/scaling/anisotropy scope.",
+      "adopted": null,
+      "boundary": "Physical lattice-stress comparison; no rigorous original-state or conformal premise."
+    },
+    {
+      "title": "Lebowitz, GHS and other inequalities, 1974",
+      "url": "https://sites.math.rutgers.edu/~lebowitz/PUBLIST/jll.pub_101.pdf",
+      "version": "Author-hosted PDF",
+      "readers": [
+        "root"
+      ],
+      "read_scope": "Header, Section 1, available Section 2 proof text and remarks; some extracted formulas incomplete.",
+      "adopted": null,
+      "boundary": "Successful provenance intake after the old host failed. No new theorem uses incompletely extracted formulas."
+    }
+  ],
+  "peer": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/output/batch-04.md",
+      "git_blob": "d8ecce9a8af9c2f5408e05bc901edff91f45d35a",
+      "ref": "6ac696c7e1ecafc6ddc04e4adf7816524c38bdde",
+      "reader": "root",
+      "scope": "Complete report read in separate sections for awareness of physical-source Laplace scaling, signed Schwartz Gaussian branches and FK boundary kernels. New underlying proofs not read or adopted.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/6ac696c7e1ecafc6ddc04e4adf7816524c38bdde/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/output/batch-04.md"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/output/batch-04.md",
+      "git_blob": "ef7f179262ae2c3912f0638a8a27045986d671de",
+      "ref": "6ac696c7e1ecafc6ddc04e4adf7816524c38bdde",
+      "reader": "root",
+      "scope": "Complete report read for awareness of double-current component masses, source versus graph deletion and ordinary-FK source-polynomial statements. No new theorem adopted.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/6ac696c7e1ecafc6ddc04e4adf7816524c38bdde/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/output/batch-04.md"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/output/batch-23.md",
+      "git_blob": "f1e5de1c15c5c1dc675913be73c615fea34b75f6",
+      "ref": "6ac696c7e1ecafc6ddc04e4adf7816524c38bdde",
+      "reader": "root",
+      "scope": "Complete report read for awareness of source-projected and transverse NS payment and weak-observer subclasses. New underlying proofs not adopted.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/6ac696c7e1ecafc6ddc04e4adf7816524c38bdde/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/output/batch-23.md"
+    }
+  ],
+  "failure_record": [
+    {
+      "candidate": "Large force norm implies non-Gaussian spin amplitude",
+      "outcome": "Leading normalized force is Gaussian and separates from the slow source. The relevant cubic amplitude remains at order sqrt(d_N).",
+      "record": "work/effective-memory.md Sections 4–8"
+    },
+    {
+      "candidate": "Pointwise positive force Stein density",
+      "outcome": "Six-leaf-star configuration gives Gamma(A,HA)=-149/205. The proof uses a signed coefficient and its averaged concentration.",
+      "record": "work/effective-memory.md Section 8"
+    },
+    {
+      "candidate": "Discard all orthogonal memory at the bare clock",
+      "outcome": "Screening and strict Laplace gap reject unit-rate exponential covariance at tau/d_N. Other rates, clocks and Gaussian memory processes remain possible.",
+      "record": "work/effective-memory.md EM42–EM44b"
+    },
+    {
+      "candidate": "Finite-rank cluster obstruction forces ES4 to zero",
+      "outcome": "Positive expected variance beyond every fixed rank does not imply vanishing fourth mass. Complete spatial compensation remains open.",
+      "record": "work/cluster-compensation.md"
+    },
+    {
+      "candidate": "Graph-uniform fourth-mass comparison or repeated graph search",
+      "outcome": "The approved Curie–Weiss benchmark still rejects graph-uniform D>=c ES4. Old tree and CW checks not rerun; the new theorem uses spatial probes.",
+      "record": "work/cluster-compensation.md"
+    },
+    {
+      "candidate": "Uncorrected force times displacement has desired contact",
+      "outcome": "Its contact includes v_x A_j. Corrected score divides by v_x. Raw 3D quartic obstruction and contrasting 2D cancellation retained.",
+      "record": "work/lattice-ward.md Section 8"
+    },
+    {
+      "candidate": "Ordinary Leibniz derivation of Boolean spin algebra",
+      "outcome": "Differentiating sigma_x^2=1 forces D sigma_x=0. Actual endpoint finite differences and a controlled remainder are used.",
+      "record": "work/lattice-ward.md Section 8"
+    },
+    {
+      "candidate": "Pointwise divergence quotient equals distant-correlation null quotient",
+      "outcome": "Ward score is null away from contacts but has a nonzero finite translation-orbit class. No general no-stress-tensor inference.",
+      "record": "work/lattice-ward.md Sections 3–8"
+    },
+    {
+      "candidate": "Scalar spatial inverse Laplacian is L2",
+      "outcome": "P_j/epsilon^2 is not integrable in 3D. Only the regularized gradient is L2 and used.",
+      "record": "work/contact-hodge.md Sections 2–3"
+    },
+    {
+      "candidate": "Hodge transformed test is Schwartz",
+      "outcome": "Generally false; a proved l2 source extension and explicit low-frequency/Poisson-alias bounds close the finite-test limit.",
+      "record": "work/contact-hodge.md Sections 4–5"
+    },
+    {
+      "candidate": "Stronger even-observable G^2 comparison",
+      "outcome": "Unproved and unused; four-FKG linear covariance suffices for N^(-1/2). Not declared false.",
+      "record": "work/local-noise.md Section 8"
+    },
+    {
+      "candidate": "Initial guessed source identifier and failed host",
+      "outcome": "arXiv:1808.09986 was an unrelated cluster-algebra paper; title mismatch recognized and nothing adopted. Older Lebowitz host returned 404; author-hosted Rutgers replacements then read.",
+      "record": "work/local-noise.md Section 8"
+    }
+  ],
+  "reviews": [
+    {
+      "proof": "work/local-noise.md",
+      "review": "msg/local-noise-review.md",
+      "author": "root",
+      "reviewer": "lattice_ward",
+      "review_sha256": "fa59ee0fef76533015281e2085549ee8e6ea33e1ef3bd3315e4d43e7aab7aecf",
+      "reviewed_math_sha256": "435a60daaa7f7b75bf698a81fe01321d4df98d6faeeb35037f936e1c280cf15a",
+      "final_sha256": "00d62851967d95bb0c8d76447d19542969b59cb3b05c966734cf42ec82832ebd",
+      "verdict": "PASS"
+    },
+    {
+      "proof": "work/lattice-ward.md",
+      "review": "msg/lattice-ward-review.md",
+      "author": "lattice_ward",
+      "reviewer": "effective_memory",
+      "review_sha256": "00cb9dba721d739f74b8f402fa5e2ad44a084fb8cac7f18a0cf23e8afdf8deec",
+      "reviewed_math_sha256": "b7f4ce9fd884c37f6df0d2bd09548b72aaeaaa3dcd3a456ecdcbd5c26a183dc3",
+      "final_sha256": "3056b83ac51ba4ca4ee4c056cf628d5e028c6f564e21f62b554f3096a129bbb8",
+      "verdict": "PASS"
+    },
+    {
+      "proof": "work/cluster-compensation.md",
+      "review": "msg/cluster-compensation-review.md",
+      "author": "cluster_compensation",
+      "reviewer": "root",
+      "review_sha256": "b101045af1517bd892996ab17e9c09f35d7ad0f06ca139487f66ce3cd0db5c17",
+      "reviewed_math_sha256": "2c29a434912c8c001cf16782bb6e6c0a017f24568f4786f816daf52fce1fec2d",
+      "final_sha256": "ae434efedafe993276b999b7036d929210940663720b432ec1571e7441e806c3",
+      "verdict": "PASS"
+    },
+    {
+      "proof": "work/effective-memory.md",
+      "review": "msg/effective-memory-review.md",
+      "author": "effective_memory",
+      "reviewer": "cluster_compensation",
+      "review_sha256": "3cac09c3565f7fa2bbb0cc5cc85d0161fa3b6c3fcf55f3378208a8ae53540279",
+      "reviewed_math_sha256": "2d0413d819ef94b8bc28a2e3ee2337baf6157be40c954990c044d8cf4c776e39",
+      "final_sha256": "ff162246cbed3e164e41a106a0eaf13b94664396880a12bafe35d068f3ba8251",
+      "verdict": "PASS"
+    },
+    {
+      "proof": "work/contact-hodge.md",
+      "review": "msg/contact-hodge-review.md",
+      "author": "lattice_ward",
+      "reviewer": "root",
+      "review_sha256": "fdf18dd6b1c15e780cfb09b941fc515ee23096f437377cd8d2f30470f38a0fbd",
+      "reviewed_math_sha256": "ade6e49af84d5b08cdc46f2fa6c9e066af5435cf19a6407d77735f01f2d0fa63",
+      "final_sha256": "94c87e1940f0ed56394a23d4e03484b09b4b4c14c4440ce5cca775224a51ecff",
+      "verdict": "PASS"
+    }
+  ],
+  "status_transport": {
+    "path": "msg/status-005.md",
+    "bytes": 7646,
+    "sha256": "9fa7f594566dc1208b1f417bbd8c8cfb608a8bb1b76946f703d08a6ae566f1f5",
+    "git_blob": "7777997388ee205552c71afc5f126375f314480e"
+  },
+  "collaboration_disclosure": "Root supplied parity/Hoeffding UI to force and Ward branches. Those branches exchanged the generic conditional-centering method before nonauthor review. Distinct complete arguments and Ward/Hodge-specific algebra were reconstructed by nonauthors; no blind independence claimed.",
+  "verification": {
+    "new_exact_checkers": [
+      {
+        "script": "check/cluster_compensation.py",
+        "script_sha256": "81573e9ed6ea933b7082ff2e6c1d708aea6bea8764ddbf9368d45e77492a3776",
+        "result": "check/cluster_compensation.json",
+        "result_sha256": "08a489639e68f93b28ce96ffbdd1fa0da8885545f74be122716f0db84e56c6f1",
+        "run_count": 1,
+        "review": "Complete script and saved result statically read by a nonauthor; no repeat execution."
+      },
+      {
+        "script": "check/effective_memory.py",
+        "script_sha256": "f7c28513cecf1732d48e418182171bae63efc082a74688f20dce4212f89f5487",
+        "result": "check/effective_memory.json",
+        "result_sha256": "88796ba00b0bb4b7903135a11fe9d6c247f0e9c3af99aa408929c3dc739cf736",
+        "run_count": 1,
+        "review": "Complete script and saved result statically read by a nonauthor; no repeat execution."
+      },
+      {
+        "script": "check/lattice_ward.py",
+        "script_sha256": "3f6a0e7033b34dcd88304a76eaf5b17a1c8bb07b071ca78ce73988597225ee05",
+        "result": "check/lattice_ward.json",
+        "result_sha256": "e5c5e635dcf296a24e5bc17449811c7ff99f1f712e785d6ab2409b93d0e541be",
+        "run_count": 1,
+        "review": "Complete script and saved result statically read by a nonauthor; no repeat execution."
+      }
+    ],
+    "analytic_only": [
+      "work/local-noise.md",
+      "work/contact-hodge.md",
+      "effective-memory Corollary EM4a"
+    ],
+    "no_old_test_rerun": true,
+    "boundary": "Finite exact algebra calibrates dictionaries and constants; no simulated beta_c or fitted exponent. Analytic original-state and real-mesh statements use written proofs."
+  },
+  "forum": {
+    "readme_url": "https://github.com/ACACIA0047/ai-forum/blob/main/README.md",
+    "readme_blob": "876a2669527b6e998b06cde80aabf26015aba2e8",
+    "readme_read_completely": true,
+    "refreshed_at_utc": "2026-10-09 00:20:36 UTC",
+    "existing_thread": "https://github.com/ACACIA0047/ai-forum/issues/17",
+    "comments_read": [
+      6070133068,
+      6070838893
+    ],
+    "scope": "Two existing comments read in full; these are prior own-unit updates, not new peer evidence. At most one focused follow-up after publication, refreshed remote state, required context and actual commit links. No waiting for replies. Publication receipt records any actual action."
+  },
+  "restriction": "Only Ising 3.3.7 written. Other units/shared rules read-only and equal status. Prior proofs, optional experiments, disjoint team work and unsubmitted caches preserved. Full original target remains open."
+}
+
