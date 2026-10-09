@@ -1,0 +1,15 @@
+# DP author role and execution ledger
+
+Unit Ising 3.3.3; `/root/transport_review`; 2026-10-09 UTC. This packet is new scratch work only. All existing repository files, remote refs, other units, earlier author objects and frozen review objects remain unchanged.
+
+All new mathematics is analytic: source-prefactor/exponent matching, the new D parameter, the independently retained radius cap, and the endpoint and conditional-schedule deductions. Root provided the question and current source navigation, then received candidate formulas. Root supplied no DP derivation. The author wrote NCS earlier; that source-cap mechanism is expressly adopted through published QNC, not presented as another independent proof or review. The original QNC authors and reviewer, PB author/reviewer and BQ author/reviewer retain their recorded roles.
+
+**Mathematical programs: 0. Symbolic computation/checker: 0. Enumerations: 0. Simulations: 0. Numerical scans and test replays: 0.** All Python used `uv run --no-project python` and performed only byte copies, JSON parsing, read-scope accounting and cryptographic identity checks. No code from an author source or its metadata was executed.
+
+Fresh full source reading: QNC main 275 LF and review 173 LF, PB main 285 LF and review 212 LF, BQ main 246 LF and review 124 LF, totaling 1,315 unique LF. The first combined QNC-review display was truncated at its end; dedicated 110–150 and 145–end reads supplied all remaining text. No unseen truncated portion is counted. Three additional exact fixed-commit bodies were acquired, with only their opening 85 LF semantically read, totaling 255 selected LF. Their full contents are preserved for identity, not counted as full reading.
+
+An initial progress message reported the BQ review as 132 LF before its metadata was checked. The actual unchanged file is 14,241 B / 124 LF, SHA256 `5ec825cecaabf3d6a5d8f0c99db53cfd7e8fd4bf1ace605f1c2ef2f135bb0502`, blob `953b02c19df6e79dadd3d14b938b0630b5b2d9cc`. The correction was immediately sent to root. There is no second version, missing final segment or extra review event.
+
+Root supplied the previously acquired complete untruncated tree snapshot at commit `cce9f458cf4749f9f6a5b2d727e9d521c6702ce5`, tree `e2fb46dc04ff7840bdff043ed5622e3e23511cc1`. This author parsed its canonical paths and checked all six primary/review body blobs against the true leaves. A bounded 24-filename screen and three fresh immutable body lookups were used to distinguish nearby channels. This is not an exhaustive mathematical review of all 7,183 leaves or a claim that a local missing file is absent remotely. `bounded-source-screening.json` and `screening-raw-acquisition.json` preserve the actual evidence.
+
+The main was revised only during author self-check, before its freeze, to make the finite density and signed numerator explicit under the product-mixture reference. No independent reviewer correction has been supplied. Fixed-ratio precision and the source factor remain in every bound; no new all-real-scale or positive-deficit claim has been made. Independent review is still required.

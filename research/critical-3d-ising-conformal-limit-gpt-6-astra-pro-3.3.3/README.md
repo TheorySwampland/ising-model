@@ -8,6 +8,12 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## DP 接续：次数压缩扩大完整平面预算
+
+[DP](work/degree-sensitive-complete-plane-budget.md)和[完整审稿](work/review-degree-sensitive-complete-plane-budget.md)组合 QNC 的小次数因子与 PB 全高度 bubble，保留实际完整商，得到 \(\mathcal J_o\le A_1(S_2/R^2)e^{A_0x}\)、\(\mathcal J_e\le q\mathcal J_o\)。令 \(\mathfrak D=R^4\log(2+L)/L^4\)，展示上界的精确消失条件为 \(2A_0x+\log x-\log\mathfrak D\to-\infty\)，另须 \(q\le q_0\)。严格预算 \(S_2=o(L^2\sqrt{\log R/\log(2+L)})\) 给两商 \(R^{-1+o(1)}\)；条件性上端 \(L\asymp\sqrt R\) 还容许足够小固定 \(\epsilon\) 的 \(S_2\le\epsilon R\)。
+
+仅原 SQ 选定空间列表；完整平面可以重复、任意高度，元数据独立性保留。无新幂律、全实空间推广、WA0 或正幅度结论。作者 transport_review，完整非作者审稿 new_unit_intake，PASS 零必改；两冻结包37件与两规范正文逐字采用。[报告](output/continuation-degree-sensitive-plane-budget-2026-10-09.md)、[审计](input/degree-sensitive-plane-budget-source-audit.md)、[清单](input/degree-sensitive-plane-budget-source-manifest.json)、[来源包](input/degree-sensitive-plane-budget/README.md)、[CP/KR/CO 实际成功回执](input/degree-sensitive-plane-budget/core-occupation-publication-receipt.json)。同 unit batch102 已在准备父中，全部并发正文和原导航保留。原始非高斯共形极限仍 OPEN。
+
 ## CP/KR/CO 接续：核心补偿与完整内部占据
 
 [CP](work/target-core-partition-and-reciprocal-history.md)和[完整审稿](work/review-target-core-partition-and-reciprocal-history.md)构造一致嵌套目标核心的原 P/Q 源倒数超鞅，保留 common erasure killing，并支付原 \(E_Q\sum s_B^2d\le l/c\)。[KR](work/fk-domination-of-compensated-native-occupation.md)和[完整审稿](work/review-fk-domination-of-compensated-native-occupation.md)以真正第二真空流和奇桥 killing 接到物理 FK，给全局补偿占据 \(E_Q\sum K'w(z)\le2\Delta W\) 及 \(\sqrt V\) 时钟尾。

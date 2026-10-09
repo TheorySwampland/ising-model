@@ -1,0 +1,13 @@
+# DP reviewer execution and role ledger
+
+Reviewer `/root/new_unit_intake`, 2026-10-09 UTC. Candidate author `/root/transport_review`. New reviewer output only in `degree-sensitive-plane-budget-review/`; no author file or repository/remote mutation.
+
+The candidate main was read completely, 207 LF. The six immediate source main/review files were freshly read completely, totaling 1,315 LF: QNC 275, QNC review 173, PB 285, PB review 212, BQ 246, BQ review 124. No old retained-only reading is added to that fresh total. Ancestor roles and deeper-source scope remain as stated in `read-scope.json`; especially I authored PB/BQ, so this is not a second independent review of either. The three complete screened nonpremise bodies are preserved only for packet identity and are not counted as semantically read by me. No new remote tree or blob acquisition was performed.
+
+Root supplied the review assignment and scope, not a DP proof. I supplied no DP derivation or correction before the candidate froze. The review independently reconstructed the composition, constants, envelope algebra, radius conditions, endpoint cases and full-source/output passages. All eight requested interfaces pass without a mandatory change. This is one DP review vote only.
+
+Mathematical programs, symbolic computation, enumeration, simulation, numerical scan and mathematical test replay: all 0. Python via `uv run --no-project python` was used only for JSON, copying, LF/CR/byte accounting, SHA256 and Git-blob identity, and final freeze creation/verification. No source-embedded code was executed. The first guessed path lookup failed because `degree-sensitive-plane-budget.md` was not the candidate filename; the correct `degree-sensitive-complete-plane-budget.md` was then fully read. This is a source-navigation incident, not a test or a distinct candidate version.
+
+The author freeze's fifteen object records all match their actual local bytes. All sixteen author files, including its freeze, are retained under `author-packet/` and match the originals. The reviewer uses actual local frozen bytes, not a claimed new remote attachment. The fixed commit/tree/path attribution inside the author ledger is preserved as author provenance. This review does not infer any unreported execution from file timestamps.
+
+The final freeze binds every file in the reviewer packet except itself. It preserves the original relative layout of the complete author packet, so its internal source links remain meaningful. No checker or runtime path dependency is introduced. Only these relative copies and the reviewer text/JSON files are needed for later archival; historical absolute paths in copied provenance are kept as history, not executable dependencies.
