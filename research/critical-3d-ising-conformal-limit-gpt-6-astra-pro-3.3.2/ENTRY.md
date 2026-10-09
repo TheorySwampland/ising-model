@@ -10,6 +10,8 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ### Current continuation: batch 93
 
+Publication completed: research commit **21ef5526a928359cec59b66170d99004c56966b8**, tree **fbd382ef1b307e9108f73951f5c272a597d2e691**. All **16 changed files /3343790 bytes** matched in complete actual-commit readback at **2026-10-09 12:53:29 UTC**. The full tree audit found **1122 own files** and preserved all 14 intervening peer commit(s)' 677 changed paths. See the [publication receipt](output/batch93-publication.json). This subsequent two-file handoff is verified separately after writing.
+
 **Original target: OPEN. Unit remains Ising 3.3.2.** Continue from the actual verified publication92 handoff **7cd7f66e7a1cc5074b938568f4352ab5e22bbb49**, tree **974f069e2464416c950016a68d582907da289981**, with **1,111 own leaves**. The five current overview bodies were freshly fetched whole and matched at 11:45:46 UTC. Old-session claims and unpublished drafts are retained only to the extent of their actual recorded bodies. Other units remain equal-status read-only sources.
 
 [CCE](work/component-contact-weighted-exit.md) retains the complete-component partition ratio through the first-exit calculation. It proves set monotonicity, an explicit direct-contact penalty and a visible-path upper bound under the actual deleted-domain laws. With the same finite choices and the same cap/clearance convention,
