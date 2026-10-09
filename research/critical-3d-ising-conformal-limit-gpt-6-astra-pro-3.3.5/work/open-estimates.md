@@ -1,6 +1,14 @@
 # 接续所需的具体估计与原题缺口
 
-更新：2026-10-09，第三十六批；各历史段保留其当时假设。完整目标仍是 [原题](../input/problem.md)。本文件记录可以继续攻击的命题及其逻辑位置；没有把这些命题写成已经得到的 Ising 性质。
+更新：2026-10-09，第三十七批；各历史段保留其当时假设。完整目标仍是 [原题](../input/problem.md)。本文件记录可以继续攻击的命题及其逻辑位置；没有把这些命题写成已经得到的 Ising 性质。
+
+## 第三十七批：已付移动 Hessian 的绝对积分，仍需原初始能量相对界
+
+[NH](nonisolated-root-hessian-payment.md)／[独审](review-nonisolated-root-hessian-payment.md)与[AO](actual-source-order-obstruction.md)／[独审](review-actual-source-order-obstruction.md)按冻结原文采用；详见[报告](../output/batch-37.md)、[报告审查](review-batch-37.md)、[source](../input/batch37-source.json)及[绑定审计](../input/batch37-source-binding-audit.json)。
+
+原非孤立均值后平方的 Hessian 积分现可用 \(F_k^2p_k^2\) 支付；完整四阶积分以原 \(V\) 归一化后不超过 \(4T+4T^{3/2}+4T^2\)。对 PM 的指定移动源，端点适配加平方凸性给出维数无关的绝对预算，小时间上界趋于 \(4\)。这些固定真实尺度的结论保留原全源、速率、实际记录及根均值。
+
+下一步须把正时间完整预算控制为原 \(T_0=6VJ_3\) 的倍数，不能以 \(\sum qF^2\le V\) 代替这个缺口，也不能据绝对积分消去 CV 的加性 \(2t\)。AO 已否定原适配下无条件全时间源序，但截短源未单独适配、时间趋大；它不排除规定小时间中的另一带假设命题。后续发展50未由本批采用。原题的固定指数、全网格及全部矩极限、OS、非高斯正幅度和特殊共形协变继续按原量词要求。
 
 ## 第三十六批：已付条件漂移与得分积分，下一步需原四阶相对支付
 

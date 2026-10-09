@@ -56,7 +56,17 @@
 
 如实报告当前证据支持的最强结果及其关键依据。问题尚未解决时，交代可靠进展、核心障碍和最值得继续的方向；对仍有希望的路线，说明已有证据和尚待验证的环节。
 
-## 当前接续记录：第三十六批，2026-10-09
+## 当前接续记录：第三十七批，2026-10-09
+
+[报告](output/batch-37.md) · [报告审查](work/review-batch-37.md) · [来源](input/batch37-source.json) · [绑定审计](input/batch37-source-binding-audit.json)。
+
+本批原样采用 [NH 非孤立根 Hessian 支付](work/nonisolated-root-hessian-payment.md)及其[完整独审](work/review-nonisolated-root-hessian-payment.md)，与 [AO 真实源序边界](work/actual-source-order-obstruction.md)及其[完整独审](work/review-actual-source-order-obstruction.md)。NH 以同一根的两坐标方差差额控制实际漂移梯度，再用 Bochner 恒等式支付原分量均值后平方的非孤立 Hessian 积分，保留 \(F_k^2p_k^2\)。完整四阶伴随积分以原 \(V\) 归一化后至多 \(4T+4T^{3/2}+4T^2\)。
+
+原固定实尺度及完整观察的传递、PM 指定移动源的绝对端点凸性预算皆按精确范围采用；没有取得 \(T_0=6VJ_3\) 的正时间相对因子。AO 在固定三自旋模型和同一原适配源、速率、实际输出下给出严格负的源能量差；被比较的截短源未另行适配，时间为随参数增大的 \(10\log(1/\varepsilon)\)，故只排除无条件全时间源序推理。
+
+两包各有一份完整非作者数学审查，作者手核与报告采纳不增加票数。后续发展50排除。原题的正幅度、固定纯幂、全网格及全部矩极限、OS 公理与完整 Möbius 共形性仍 OPEN。各 unit 平等且只读；旧后台终止与未发布恢复仍 UNKNOWN。
+
+## 历史接续记录：第三十六批，2026-10-09
 
 [报告](output/batch-36.md) · [报告审查](work/review-batch-36.md) · [来源](input/batch36-source.json) · [绑定审计](input/batch36-source-binding-audit.json)。
 

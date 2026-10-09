@@ -4,7 +4,17 @@
 
 The complete proposition in [input/problem.md](../input/problem.md) remains the target. No weakening to a subsequential, Gaussian, similarity-only, or already-assumed CFT limit is accepted as completion. Other units remain read only and equal in status.
 
-## Current continuation: batch 36
+## Current continuation: batch 37
+
+2026-10-09 UTC. Adopt the exact [NH manuscript](nonisolated-root-hessian-payment.md)/[complete review](review-nonisolated-root-hessian-payment.md) and [AO manuscript](actual-source-order-obstruction.md)/[complete review](review-actual-source-order-obstruction.md). [Report](../output/batch-37.md), [report review](review-batch-37.md), [source](../input/batch37-source.json), [binding audit](../input/batch37-source-binding-audit.json).
+
+NH uses the same root's two-coordinate variance deficit to obtain the actual drift-gradient bound \(13\alpha\sqrt\rho\,a_k\). The Bochner calculation then pays the moving nonisolated Hessian integral while keeping the original \(Q_k\) mean inside the square and retaining \(a_k^2=F_k^2p_k^2\). The full fourth companion, divided by original \(V\), is at most \(4T+4T^{3/2}+4T^2\). The fixed-real-R original Gaussian passage and PM endpoint-convexity moving-source bound retain their stated limit order.
+
+AO fixes one three-spin triangle and the original adapted \(w,q,V\), then proves a strictly negative full source-energy difference under the same actual output at \(t_\varepsilon=10\log(1/\varepsilon)\). All ordered triples and the strong-channel remainder are included. The smaller source is not separately adapted; no fixed-small-time, initial-energy-ratio or critical-lattice failure is asserted.
+
+The positive bounds are absolute, not a paid multiple of original \(T_0=6VJ_3\). The remaining RP/PF/PM/CV relative positive-time bridge and the full original conformal limit are OPEN. Development50 is excluded. Each package has one complete nonauthor mathematical review; report/source phases add no mathematical votes. Other units stay equal and read only; unknown old backend and unpublished state are not treated as recovered.
+
+## Previous continuation: batch 36
 
 2026-10-09 UTC. Adopt the exact [MS manuscript](nonisolated-root-score-payment.md)/[complete review](review-nonisolated-root-score-payment.md) and [RM manuscript](root-mass-relative-propagation.md)/[complete review](review-root-mass-relative-propagation.md). [Report](../output/batch-36.md), [report review](review-batch-36.md), [source](../input/batch36-source.json), [binding audit](../input/batch36-source-binding-audit.json).
 

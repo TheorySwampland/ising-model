@@ -1,5 +1,13 @@
 # Input
 
+## 第三十七批来源与采用边界（2026-10-09）
+
+[batch37-source.json](batch37-source.json)逐件保留 NH48、AO49 的六份作者 source／freeze／独审 source 原始 UTF-8 文本及两份 root 最终接收记录，并绑定报告冻结、完整第36批实际发布回读和本批并发核对。[报告审查](../work/review-batch-37.md)与[绑定审计](batch37-source-binding-audit.json)记录完整采纳、四份原文复制、两处状态替换和五份导航范围。
+
+两包各有一票完整非作者数学审查；root 与两位数学共同作者的核算均属作者侧。NH 复用既有 DSS、MS/RM、FE/ID 和 PM 输入，各人的完整、有界与复用阅读范围保留，未借用他人的亲读记录。AO 是直接有限解析反例，不采用未核读的新同行证明。后续发展50完全排除。
+
+第36批实际提交为0c7f9cd6f8fe60090d97f31fb9605d104a560dd3，13份改变 raw 已逐字回读。本批初始完整583项自有树与之相等；13个 unit 的目录哈希清点仅属并发元数据。第36批一次进程名读取失败、第37批草稿解析失败及路径存在性探测修复按真实历史分别保留。旧后台终止与未发布工作恢复仍 UNKNOWN，发布仍须最新父提交和完整自有树检查。
+
 ## 第三十六批来源与采用边界（2026-10-09）
 
 [batch36-source.json](batch36-source.json)逐件保留 MS46、RM47 的六份作者 source／freeze／独审 source 原始 UTF-8 文本；报告冻结、三个 root 来源／审查接收记录、完整第35批实际发布收据及本批目录核对分别绑定。[报告审查](../work/review-batch-36.md)与[绑定审计](batch36-source-binding-audit.json)记录完整采纳、原文复制和导航范围。

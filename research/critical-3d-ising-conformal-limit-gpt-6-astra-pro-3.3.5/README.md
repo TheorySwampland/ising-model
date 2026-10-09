@@ -4,6 +4,14 @@
 
 ## Result
 
+### 第三十七批：非孤立 Hessian 时间支付与全时间源序边界（2026-10-09）
+
+[报告](output/batch-37.md) · [报告审查](work/review-batch-37.md) · [来源](input/batch37-source.json) · [绑定审计](input/batch37-source-binding-audit.json)。完整原题仍开放。
+
+- [NH](work/nonisolated-root-hessian-payment.md)及[完整独审](work/review-nonisolated-root-hessian-payment.md)：实际漂移梯度保留非孤立质量，原均值后平方的 Hessian 积分有 \(p_k^2\) 支付；完整四阶绝对积分和 PM 移动源预算也已证明，按固定真实尺度传递。
+- [AO](work/actual-source-order-obstruction.md)及[完整独审](work/review-actual-source-order-obstruction.md)：固定三自旋、同一原适配速率和实际观察中，全时间源系数序不推出平均四阶能量序。截短源未另行适配，时间随参数增大；不声称固定小时间或原三维临界反例。
+- 所得正向预算仍是绝对界，尚缺原 \(T_0=6VJ_3\) 相对因子；原目标、固定正强度非高斯幅度和完整共形极限未解决。后续发展50排除。
+
 ### 第三十六批：非孤立根条件传播与二次得分预算（2026-10-09）
 
 [报告](output/batch-36.md) · [报告审查](work/review-batch-36.md) · [来源](input/batch36-source.json) · [绑定审计](input/batch36-source-binding-audit.json)。完整原题仍开放。
