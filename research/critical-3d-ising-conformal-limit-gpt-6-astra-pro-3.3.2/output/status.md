@@ -2,6 +2,20 @@
 
 Updated: 2026-10-09. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch 95 status — exact fixed-graph coefficients and the same current mean
+
+**The original proposition remains OPEN.** The [report](batch95-report.md) and [source record](../input/batch95-source-index.json) adopt three whole manuscripts and complete nonauthor reviews, with exact author acceptance and no post-freeze mathematical edits.
+
+| Route | New paid interface | Original missing estimate |
+|---|---|---|
+| FSA | Exact fixed-H two-backbone domain change, seed-mark residual-ratio average, all-contact product integral and fixed-window passage. | The matched envelope has b_bb<=h. Its original FK root-mass mean below one at one fixed c is not proved; a finite example forbids claiming average<=optimized infimum. |
+| LCR | Matched CBP pair<=prefix<=CCE visible kernel and a strict finite critical-cube second-path factor. | No uniform gain after growing-scale average, arbitrary orders, caps or infima. |
+| LFC | Same original chi mean restricted jointly to late/far with explicit early plus cap-neighborhood error, and complete chi inserted in SG/QP resummation. | Positive enlarged X_hit^chi may be infinite. No quantitative late payment; no altered second-source law or lower-bound premise. |
+
+SSW's early horizon is all-real and does not require H/IP-H or a collapse assumption. The logarithmic-radius vanishing error is on the already stipulated actual collapse family. The original positive lower comparison retains H/IP-H/crossing assumptions. GFR's actual fixed-u response threshold remains unpaid. No original Binder floor, fixed pure-power field limit, uniqueness or Mobius theorem follows. The paid law-to-mixed-moments implication is not an additional missing UI theorem.
+
+New peer reports at943d419e were received with report-only scopes: P333's absolute unweighted record error is not a completed or relative-deficit estimate; P337's plane-prediction theorem assumes H2 and leaves microscopic nonlinear information escape; P339's odd-source/even-ghost and trace interfaces leave the positive non-Poisson amplitude. Their proof bodies do not become retrospective premises of these frozen subjects. [Resumption](../input/batch95-resumption.md) records unchanged own tree and all thirteen current unit identities.
+
 ## Batch 94 status — quantitative field-removal gain and retained cavity factors
 
 **Original problem: OPEN.** [CBP](../work/cavity-backbone-pair-bound.md), [GFR](../work/gaussian-field-removal.md) and [CGL](../work/capped-current-event-localization.md) each have one complete nonauthor PASS review, zero mandatory mathematical/scope corrections and full-review author acceptance. [Report](batch94-report.md) and [source record](../input/batch94-source-index.json) delimit every adopted claim.

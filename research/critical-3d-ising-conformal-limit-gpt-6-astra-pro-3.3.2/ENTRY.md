@@ -8,7 +8,21 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
-### Current continuation: batch 94
+### Current continuation: batch 95
+
+**Original target: OPEN. Unit remains Ising 3.3.2.** This batch adopts [FSA](work/fixed-order-seed-average.md), [LCR](work/cce-cbp-comparison.md), and [LFC](work/late-far-original-current-continuation.md), each with one complete nonauthor PASS review, zero required changes, and complete exact-byte author acceptance. Their formation94 raw bodies and historical pending labels are unchanged. See the [report](output/batch95-report.md), [resumption](input/batch95-resumption.md), [current remote inventory](input/batch95-intake-index.json) and [complete original source/actor records](input/batch95-source-index.json).
+
+| Subject | Exact accepted consequence | Still unpaid |
+|---|---|---|
+| FSA / [review](work/review-fixed-order-seed-average.md) | Fixed full-H orders yield the exact extra-inspection conversion and uniform seed-rank integral retaining both residual ratios. The contact kernel obeys \(\mathcal K_U(P)\le\min\{1/\lvert P\cap U\rvert,2/[\tanh^2\beta_c\lvert P^+\cap U\rvert]\}\). Fixed-window passage is paid. | Matching baseline orders gives \(b_T^{\rm bb}\le h_T\), not a pointwise improvement of the optimized cost. A four-vertex tree shows strict average loss. The original one-c FK root-mass mean is unestimated. |
+| LCR / [review](work/review-cce-cbp-comparison.md) | For matched fixed choices, \(F\le\mathcal B_{CBP}\le\mathcal P_{CBP}\le\mathcal V_{CCE}\le r_H(\{a\},W)^2\mathcal F_D\le\mathcal F_D\). A second actual backbone gives a strictly positive finite critical-cube gain. | No arbitrary unmatched-order comparison, strict optimized/capped gain, or uniform macroscopic average follows. CCE's overlapping first-prefix/contact mechanisms retain credit. |
+| LFC / [review](work/review-late-far-original-current-continuation.md) | The same original chi mean loses at most \(a_R(m)+\Lambda\min\{1,16(2L+3)^3\delta_R\}\) under late/far restriction. SSW supplies all-real slow m_R without H/IP-H; the original logarithmic radius gives conditional o(1) near error. Full chi is allowed in SG/QP's exact target resummation. | Its enlarged positive source-hit sum can still be infinite. Original H/IP-H/n_A premises stay on the positive lower comparison. No fresh post-history IIC law or source-free second color is introduced. |
+
+Root is author-side for FSA, reception-only for LCR, and the complete nonauthor reviewer for LFC; source authors and earlier reviews retain their roles, with zero new ancestor votes. The actual research94 commit075aeab9 and handoff3d1f617e are verified in the preserved prior execution record. New preparation main943d419e has the same complete own tree c3cc8bbf and ENTRY59dfb1fc; four subsequent peer commits change277 leaves only in3.3.3/3.3.7/3.3.9. Their latest reports were fully read with the bounded source scopes in the new index.
+
+Next original-model work: estimate the unchanged optimized FK cost or a sufficient fixed-H contact envelope; connect the full chi mean to the separately formed P48 post-answer remainder and then estimate that actual remainder; pay GFR's actual fixed-u homogeneous response threshold. FIR and the magnetic follow-up are separate formation95 work, not retrospective premises of these frozen subjects. No mathematical program or simulation was run. Actual publication and readback will be recorded only after execution.
+
+### Previous continuation: batch 94
 
 Publication completed: research commit **075aeab9bfbb1950695337fe09aac18f0d47a174**, actual root tree **1f9269a6caa17deeb1c76a3e2ce11346320e8de7**. All **17 changed files /2,657,511 bytes** matched complete immutable-commit body readback at **2026-10-09 13:09:56 UTC**. The own tree has **1135 leaves**, with all prior own93 and all twelve peer unit objects preserved. See the [publication receipt](output/batch94-publication.json). Formation93 identities remain unchanged; this later two-file handoff is verified separately after writing.
 

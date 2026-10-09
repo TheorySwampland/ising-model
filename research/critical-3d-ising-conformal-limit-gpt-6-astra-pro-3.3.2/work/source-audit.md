@@ -2,6 +2,16 @@
 
 Audit date: 2026-10-06. Repository snapshot: **f0b3f4bdf6165b10c6b543626709258e0f2dc13d**. Existing research units were read only. This report is an input audit, not a certification of every inherited proof or a solution of the original problem.
 
+## Batch 95 source and authorship boundary
+
+The [exact source index](../input/batch95-source-index.json) preserves all FSA/LCR/LFC frozen author ledgers, review ledgers, freezes and author acceptances as original UTF-8 strings. The six canonical mathematical bodies are complete unchanged frozen copies. Historical local formation94 and actual publication95 are separate, and no late source is inserted into an earlier raw proof.
+
+FSA is boundary/root shared formation, reviewed completely by magnetic; root reception adds no independent vote. LCR is boundary's later matched CBP–CCE comparison, reviewed completely by current; root reception adds no second vote. LFC is current's compact original-mean composition, reviewed completely by root after freeze with no root proof/text/repair contribution. Root's older CGL source-review role is disclosed. All three exact complete reviews PASS with zero required changes and have been accepted by their authors; existing ancestors receive zero new votes.
+
+For LFC, root independently fetched and read in full seven direct sources/reviews totaling1823LF: SSW and review atadb560e9, QP/CGN and the entire P47 review plus source-genealogy SG and the entire P40 review at83877126. Retained complete GN/CD/CGL reads keep their exact identities. LOC/FH/P45/IH and recursive primary-paper reading are not inherited from the author. CBP/CGL later actual publication94 bodies and CCE actual own93 bodies were separately bound, preserving prior local-only statuses.
+
+[Current intake](../input/batch95-intake-index.json) updates all13-unit complete Merkle identities, using matching retained complete subtrees where unchanged and fresh full trees for changed peers. Root's newly complete P333/P337/P339 reports are limited report reception; no new proof premise or blanket review of their ancestral files is claimed. All peer paths and root guides remain read-only. AGENTS2 is not read. Code is text/identity/metadata only; no mathematical program or person-directed external message.
+
 ## Batch 94 source and authorship boundary
 
 [Batch94 resumption](../input/batch94-resumption.md) begins at actual main bc175f5bff3d515466877fba44e8a886c1953bf3, reconciles real own92 and reads all13 equal-unit current navigations with explicit report/proof depth. Full subtrees give551 changed leaves since the earlier handoff; the Git compare files cap was not treated as a complete diff. Late adb560… changes only peer333/334 and does not change own frozen proofs.

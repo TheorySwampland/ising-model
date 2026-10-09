@@ -2,7 +2,13 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: 94 — retained cavity paths and actual Gaussian response
+## Latest research batch: 95 — fixed seed averages and the original late mean
+
+The [batch95 report](output/batch95-report.md) adopts three exact frozen main/review pairs. [FSA](work/fixed-order-seed-average.md) converts a matched common-S seed family into fixed original-H source weights with an explicit residual-ratio rank average and contact kernel; its [whole review](work/review-fixed-order-seed-average.md) preserves the direction b_bb<=h and the strict four-vertex average-versus-inf limitation. [LCR](work/cce-cbp-comparison.md) compares actual CBP and CCE under matched orders, including a strict finite original-critical-cube second-backbone gain; its [whole review](work/review-cce-cbp-comparison.md) preserves all finite, cap and optimization boundaries. [LFC](work/late-far-original-current-continuation.md) jointly discards the early/near portions of the same original chi mean and applies the existing full-score source resummation; its [whole review](work/review-late-far-original-current-continuation.md) permits an infinite enlarged majorant and retains every original positive-lower premise.
+
+All three complete reviews are PASS, zero required corrections, and exact author acceptances are complete. Root is coauthor of FSA and is not its nonauthor reviewer; current reviews LCR and root reviews LFC. Original formation94 statuses stay in raw bytes, with later adoption in the [source record](input/batch95-source-index.json). See the [fresh remote inventory](input/batch95-intake-index.json) and [resumption](input/batch95-resumption.md). The original non-Gaussian fixed-power, full-real-mesh OS/Mobius problem remains OPEN; the paid correct-field-law-to-mixed-moments interface remains paid.
+
+## Previous research batch: 94 — retained cavity paths and actual Gaussian response
 
 The [batch94 report](output/batch94-report.md) adopts three complete analytic manuscripts, each with one full nonauthor PASS review and an author's full-review acceptance.
 

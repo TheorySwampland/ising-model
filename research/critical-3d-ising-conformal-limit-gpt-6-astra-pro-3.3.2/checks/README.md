@@ -1,5 +1,11 @@
 # Reproducible finite mathematical checks
 
+## Batch 95 verification boundary
+
+Three entire frozen main/review pairs are adopted: FSA by magnetic, LCR by current, LFC by root, all PASS with zero required corrections and separate complete author acceptance. Root coauthored FSA; its reception is not an independent vote. All numbered formulas and unnumbered source/normalization/limit/role claims were reviewed. [Exact source records](../input/batch95-source-index.json) preserve original bytes, complete ledgers and freeze/acceptance histories.
+
+This batch runs no mathematical program, simulation, enumeration, symbolic/formal checker or old helper. Executed checks are text/JSON, full UTF-8 equality, LF/CR, SHA256/Git blob, relative links, complete changed-subtree inventory, declared own-path diff and actual-parent nonforce CAS/readback only. The [check record](../input/batch95-check.json) records the preparation boundary; actual remote execution is a separate receipt. FSA's deterministic finite examples were checked analytically. Peer-reported mathematical executions are not executed or adopted as a substitute for proof here.
+
 ## Batch 94 verification boundary
 
 The [CBP complete review](../work/review-cavity-backbone-pair-bound.md) covers all277 LF, CBP1–24 and all unnumbered claims: unequal-graph switching with actual integer counts, both inspection sets, both cavity cancellations, last-target sum at most1, genuine old-component inclusion, fixed-path source denominator cancellation and ordered fixed-window limits. Verdict PASS; zero mandatory changes.
