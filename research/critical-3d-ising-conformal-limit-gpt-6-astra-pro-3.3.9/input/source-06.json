@@ -1,0 +1,499 @@
+{
+  "unit": "Ising 3.3.9",
+  "repository": "https://github.com/ACACIA0047/ising-model",
+  "branch": "main",
+  "unit_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9",
+  "batch": 6,
+  "research_date_local": "2026-10-09",
+  "timezone": "Asia/Shanghai",
+  "previous_own_publication": "23ba01f426a174fb426e6deeacd4492553ff47fe",
+  "initial_readonly_head": "608d4b0c7548a225b38057faef6b4ed588ec7d8a",
+  "mid_readonly_head": "906812314bd65c6f0d025415d69c142402224b29",
+  "prepublication_readonly_head": "a001459d35231f05e4138666ceb04658f157270c",
+  "original_inputs": {
+    "status": "Root reread all three mandatory files completely at batch opening. Same target, no modifications.",
+    "snapshot": [
+      {
+        "path": "ENTRY.md",
+        "bytes": 5905,
+        "sha256": "3aa0e08aa216d7a380e05b1222dd7e20c742b3cf318e83fcb1edb48d8e5f8ab5",
+        "blob_sha": "8f3e0c438be4ef4963542abbe0f5c38c6df8a8f9"
+      },
+      {
+        "path": "input/README.md",
+        "bytes": 2496,
+        "sha256": "f894a8ef63fc2cf26f1d469f4daa3a2276bfa63571f2b41d31eb212a75e6db71",
+        "blob_sha": "69e53a77f359b2027ca5153d3973fc1c6820a008"
+      },
+      {
+        "path": "input/problem.md",
+        "bytes": 2354,
+        "sha256": "331b5e45222299eabc7162dc4603c882bae5ebcbda9097b5e1d1ba71caa91634",
+        "blob_sha": "30a1064c0386821a8a3653fa52eb0e8791b92a76"
+      }
+    ]
+  },
+  "baseline": {
+    "files": 95,
+    "unit_tree": "e2579d0de394321264668c5e768c3e63b22ba5ec",
+    "all_remote_blobs_matched": true,
+    "starting_local_own_modifications": 0,
+    "starting_local_own_extra_files": 0,
+    "older_files_to_preserve_exactly_except_readme": 94
+  },
+  "remote_comparison": [
+    {
+      "base": "23ba01f426a174fb426e6deeacd4492553ff47fe",
+      "head": "608d4b0c7548a225b38057faef6b4ed588ec7d8a",
+      "commits": 12,
+      "files": 292,
+      "own_changed_files": 0,
+      "root_AGENTS_changed": false,
+      "scope": "Complete API comparison metadata below 300-file cap. Actual proof reads recorded separately; snapshots and titles are not adopted theorems."
+    },
+    {
+      "base": "608d4b0c7548a225b38057faef6b4ed588ec7d8a",
+      "head": "906812314bd65c6f0d025415d69c142402224b29",
+      "commits": 6,
+      "files": 253,
+      "own_changed_files": 0,
+      "root_AGENTS_changed": false,
+      "scope": "Complete API comparison metadata below 300-file cap. Actual proof reads recorded separately; snapshots and titles are not adopted theorems."
+    },
+    {
+      "base": "906812314bd65c6f0d025415d69c142402224b29",
+      "head": "a001459d35231f05e4138666ceb04658f157270c",
+      "commits": 3,
+      "files": 63,
+      "own_changed_files": 0,
+      "root_AGENTS_changed": false,
+      "scope": "Complete API comparison metadata below 300-file cap. Actual proof reads recorded separately; snapshots and titles are not adopted theorems."
+    }
+  ],
+  "inherited_inputs": [
+    {
+      "interface": "Original marked source-plus-vacuum Q and finite switching, including retained diagonal marks",
+      "records": [
+        "../work/deletion-geometry.md",
+        "../work/current-overlap.md",
+        "../work/complement-response.md"
+      ],
+      "prior_indices": [
+        "source-04.json",
+        "source-05.json"
+      ],
+      "use": "Finite exact occupation, deletion deficit, pure bridge and extra-vacuum identities, at unchanged source weights."
+    },
+    {
+      "interface": "Original all-real critical spatial and boundary comparison",
+      "records": [
+        "../work/boundary-scale.md",
+        "../work/magnetic-scale.md",
+        "../work/fk-shape.md"
+      ],
+      "prior_indices": [
+        "source-03.json",
+        "source-04.json",
+        "source-05.json"
+      ],
+      "use": "Sliding chi_b/b^2 comparison, spatial bound, translated plateaus, genuine free-box reflection, chi divergence. No new exponent or regular-scale selection."
+    },
+    {
+      "interface": "Physical FK coloring and fourth compensation",
+      "records": [
+        "../work/magnetic-cluster.md",
+        "../work/zero-geometry.md",
+        "../work/zero-boundary-transfer.md"
+      ],
+      "prior_indices": [
+        "source-03.json",
+        "source-04.json",
+        "source-05.json"
+      ],
+      "use": "Ordinary nonnegative cluster columns, conditional moments, Lebowitz, exact MC19 compensation and separately normalized boundary transfer. Existing counterexamples not rerun."
+    }
+  ],
+  "primary_source_boundary": "Finite PC/CT/VR proofs reconstructed here from explicit weights and already audited own-unit inputs. Bounded new searches did not yield a newly adopted external theorem. Author-hosted Grimmett PDF failed 502; CMR introduction read with incomplete equation extraction, not adopted. No new full-paper review claimed.",
+  "peer_sources": [
+    {
+      "unit": "3.3.2",
+      "path": "work/all-scale-bubble-queue-count.md",
+      "blob_sha": "bac3238c92d70f00185aec0ae8cc0ab3437396b5",
+      "head": "608d4b0c7548a225b38057faef6b4ed588ec7d8a",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/608d4b0c7548a225b38057faef6b4ed588ec7d8a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/all-scale-bubble-queue-count.md",
+      "read_scope": "Root complete BQC1-BQC13 and proof/source/freeze tail; initially omitted tail completed separately. Author vacuum_remainder received only a bounded root summary.",
+      "use": "Relevant whole-component vacuum queue and predictable weighted-budget result. No statement from it is a premise of PC, CT or VR.",
+      "restriction": "Single second-vacuum components are not macroscopic branches or a complement mass response. VSA/RLS/SPC full ancestry and separate review were not freshly audited.",
+      "record": "../msg/intake-06.md"
+    },
+    {
+      "unit": "3.3.5",
+      "path": "work/uniform-cubic-posterior.md",
+      "blob_sha": "29600010dd0c2aa71d48c72d6f1f78b8e368fbbe",
+      "head": "608d4b0c7548a225b38057faef6b4ed588ec7d8a",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/608d4b0c7548a225b38057faef6b4ed588ec7d8a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/uniform-cubic-posterior.md",
+      "read_scope": "Root complete UC1-UC24, proof, actual observation, cubic estimator, sixth-moment bound, full-source limit and source tail, via complete combined sections.",
+      "use": "Actual Gaussian observation interface and distinction from thermal or complement FK response. Not a proof premise of the three new main manuscripts.",
+      "restriction": "No positive J3 floor; fixed-strength absolute error need not vanish with the fourth deficit. Separate review and FD ancestry not fully reaudited.",
+      "record": "../msg/intake-06.md"
+    },
+    {
+      "unit": "3.3.5",
+      "path": "work/finite-strength-deletion-energy.md",
+      "blob_sha": "8f3f6ab6b46b35a64af11e5e6fbd081345caed0f",
+      "head": "608d4b0c7548a225b38057faef6b4ed588ec7d8a",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/608d4b0c7548a225b38057faef6b4ed588ec7d8a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/finite-strength-deletion-energy.md",
+      "read_scope": "contact_response complete manuscript; root read the author's scope and did not claim a separate full read.",
+      "use": "Likelihood output statistic with Gaussian noise at deleted coordinates; scope comparison only.",
+      "restriction": "Not a positive lower bound for the actual remaining-graph magnetization; higher identities, whole-source construction, separate review and ancestors not adopted here.",
+      "record": "../msg/contact-response.md"
+    },
+    {
+      "unit": "3.3.2",
+      "path": "work/fk-root-mass-boundary-remainder.md",
+      "blob_sha": "b2aac4ce2837e5819dd7662f3d374d09bf049031",
+      "head": "608d4b0c7548a225b38057faef6b4ed588ec7d8a",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/608d4b0c7548a225b38057faef6b4ed588ec7d8a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fk-root-mass-boundary-remainder.md",
+      "read_scope": "cluster_tensor complete FBR1-FBR31. CT nonauthor vacuum_remainder separately read FBR19-FBR31 and returned FBR17-FBR18 for the exact law and division. Root did not claim a full body read.",
+      "use": "Correctly attributed CT33 neighboring fixed-root, root-mass-biased containment interface.",
+      "restriction": "Not the ordinary unweighted squared-source-mass law in CT1. Separate review and CM/FRA full ancestry not freshly read or used.",
+      "record": "../work/cluster-tensor.md"
+    },
+    {
+      "unit": "3.3.2",
+      "path": "work/vacuum-seed-expansion-bounds.md",
+      "blob_sha": "c5a5df5c5424de0006018f38e2a70a4c39adb3f7",
+      "head": "608d4b0c7548a225b38057faef6b4ed588ec7d8a",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/608d4b0c7548a225b38057faef6b4ed588ec7d8a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/vacuum-seed-expansion-bounds.md",
+      "read_scope": "vacuum_remainder complete author intake. VR nonauthor and root did not newly read that peer body.",
+      "use": "Scope comparison for one-vacuum predictable-seed expansion.",
+      "restriction": "No same-source reverse overlap bound. No estimate is a premise of VR1-VR27; review and full ancestry not reread.",
+      "record": "../msg/vacuum-remainder.md"
+    },
+    {
+      "unit": "3.3.7",
+      "path": "work/cluster-compensation.md",
+      "blob_sha": "533f069123e2a9672cab88ee6a677559beac9a84",
+      "head": "a001459d35231f05e4138666ceb04658f157270c",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/a001459d35231f05e4138666ceb04658f157270c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/cluster-compensation.md",
+      "read_scope": "cluster_tensor complete 470-LF manuscript. Root personally fetched the same blob and read model/main statements and exact CC23 finite algebra with adjacent proof; not a full-paper or full-ancestry root read.",
+      "use": "Adopt only directly reconstructed finite CC23 inequalities; combine with already reviewed own CT1 at k=1 for compact-source finite-box and infinite-free-state strict compensation ceilings.",
+      "restriction": "Peer CC5/CC6/CC32 stronger original-model proofs, separate review and full ancestry not newly adopted. Peer fixed Gaussian/infinite-state CC7 is not the same as CT's arbitrary compact source and uniform k,N,R bound. Still no positive K4.",
+      "record": "../msg/late-intake-06.md",
+      "review": "../msg/review-late-intake-06.md"
+    }
+  ],
+  "metadata_only_locators": [
+    {
+      "head": "608d4b0c7548a225b38057faef6b4ed588ec7d8a",
+      "unit": "3.3.6",
+      "path": "work/batch11-thermal-forest-monotonicity.md",
+      "blob_sha": "0139a1fb7052dde00e4d47dabdb9bb275ebe017d",
+      "status": "Not read or used; PC joint comparison proved independently."
+    },
+    {
+      "head": "906812314bd65c6f0d025415d69c142402224b29",
+      "units": [
+        "3.3.10",
+        "3.3.1",
+        "3.3.3"
+      ],
+      "status": "New auxiliary/Ward, censored-likelihood and quotient/source-payment paths only; bodies not adopted."
+    },
+    {
+      "head": "a001459d35231f05e4138666ceb04658f157270c",
+      "unit": "3.3.3",
+      "path": "work/fixed-root-block-current-confinement-and-response.md",
+      "blob_sha": "57fcb9c28c9aae789dba80fefa7b4c3e5cbb25d2",
+      "status": "Metadata only; no theorem adopted."
+    },
+    {
+      "head": "a001459d35231f05e4138666ceb04658f157270c",
+      "unit": "3.3.4",
+      "status": "Arbitrary-source residual, articulation, subdivision, cactus and square linear-budget paths only. No full body read or transfer to VR."
+    }
+  ],
+  "reviewed_manuscripts": [
+    {
+      "path": "work/contact-response.md",
+      "author": "contact_response",
+      "nonauthor_reviewer": "root",
+      "review": "msg/review-contact-response.md",
+      "status": "PASS PC1-PC28; normalized merger and actual tilted pressure positive floors remain unproved.",
+      "frozen_subject": {
+        "path": "work/contact-response.md",
+        "bytes": 30969,
+        "lines": 758,
+        "sha256": "bc6d19cf7ec1591042ada345057548e3bf5173d081e64253a81c8ce609a0a7b5",
+        "blob_sha": "8add85cbd4e4e02822290c9968a331b2e09fa3ec"
+      },
+      "frozen_review": {
+        "path": "msg/review-contact-response.md",
+        "bytes": 10799,
+        "lines": 143,
+        "sha256": "708e0c2e5de88c9cfa7cdcd40ce4e70c13cfef44589f116ceb69bf42a17fc131",
+        "blob_sha": "e395528997b0a0449b5cb1e6fdab727e23d12856"
+      }
+    },
+    {
+      "path": "work/cluster-tensor.md",
+      "author": "cluster_tensor",
+      "nonauthor_reviewer": "vacuum_remainder",
+      "review": "msg/review-cluster-tensor.md",
+      "status": "PASS CT1-CT32; CT33 is a bounded, attributed neighboring law interface.",
+      "frozen_subject": {
+        "path": "work/cluster-tensor.md",
+        "bytes": 20803,
+        "lines": 395,
+        "sha256": "feb632029d3be2e14f3b09ada2699f6680d819f1271b2cb0ae4c3188a6cabb74",
+        "blob_sha": "c46394a5e6eb8caabb447512cee2a50e268081a2"
+      },
+      "frozen_review": {
+        "path": "msg/review-cluster-tensor.md",
+        "bytes": 12244,
+        "lines": 265,
+        "sha256": "22a2a7308b5ff5664fd4b920bae5ab44e5deb87c4e35909ea196cba2911bd345",
+        "blob_sha": "43cb141d008a1136d9d5c395686164e2a894ff88"
+      }
+    },
+    {
+      "path": "work/vacuum-remainder.md",
+      "author": "vacuum_remainder",
+      "nonauthor_reviewer": "cluster_tensor",
+      "review": "msg/review-vacuum-remainder.md",
+      "status": "PASS VR1-VR27; VR28? unresolved on genuine cyclic cubic graphs.",
+      "frozen_subject": {
+        "path": "work/vacuum-remainder.md",
+        "bytes": 24710,
+        "lines": 627,
+        "sha256": "b71b8459a1e2f7028923e7be186a34b8558a84ac6a5ba4eba5094de81ee64943",
+        "blob_sha": "312368442b5a17f28a5d4bffe5090e8d60bc96e9"
+      },
+      "frozen_review": {
+        "path": "msg/review-vacuum-remainder.md",
+        "bytes": 14712,
+        "lines": 185,
+        "sha256": "f72951a171b0dd1df084102a3666a4f3919043399848f1b03f951a2b77f2d430",
+        "blob_sha": "4c700ddb5825bf14d7f12895f6d0e86716db442e"
+      }
+    }
+  ],
+  "assembly_review": {
+    "record": "msg/assembly-scope-06.md",
+    "reviewer": "contact_response",
+    "role": "Full new report and selected README current/batch06/continuation scope review, not an additional PC nonauthor math review.",
+    "report": "output/batch-06.md",
+    "final_report_sha256": "a9c306d1578fc021b3d525eb204eed233b423f620449f0c40dc687b2e28e9cf2",
+    "final_readme_sha256": "66ce6e05a1a58fa5f097e033af9db867f97ba8adc567925c0be06556e2856e8c",
+    "status": "PASS after explicit delta<1 normalization, zero-measure case, nonzero forest source and local F,p definitions.",
+    "frozen_record": {
+      "path": "msg/assembly-scope-06.md",
+      "bytes": 12021,
+      "lines": 208,
+      "sha256": "cc3ea01665b803a1491fffafa8843edb9791e7b5a106b6b3444db6dcf25d4561",
+      "blob_sha": "645d00600d151601cc692a73d6b9848579a98091"
+    }
+  },
+  "late_review": {
+    "record": "msg/review-late-intake-06.md",
+    "author": "cluster_tensor",
+    "reviewer": "root",
+    "scope": "Only finite CC23 algebra and its combination with frozen CT1; no wholesale adoption of the late peer's stronger theorems.",
+    "status": "PASS LI1-LI5 with exact peer/source and original compact all-real finite-box scopes. No positive fourth amplitude.",
+    "frozen_subject": {
+      "path": "msg/late-intake-06.md",
+      "bytes": 9818,
+      "lines": 135,
+      "sha256": "7c5a3ff1d0906742ef05a99aa48cd1b64f507c525f9c2efd3c08f84a3cb832a1",
+      "blob_sha": "13392fa6c4bd2e6f32f188b09a35c77d7fe5594f"
+    },
+    "frozen_review": {
+      "path": "msg/review-late-intake-06.md",
+      "bytes": 4410,
+      "lines": 72,
+      "sha256": "d08db4ac353f1d97fbed356bf2d66e1420d822720af1edc1fccfef6579b7f6d1",
+      "blob_sha": "b8bcc1cfc181f0e0f10b8d7a460ae8c5c8fe1b29"
+    }
+  },
+  "failure_and_access_record": [
+    "No positive original critical fourth amplitude or bounded normalized first Lee-Yang zero, fixed pure-power normalizer, full-mesh field limit or conformal theorem.",
+    "Many original-Q geometric contacts do not control different fresh complement FK cluster masses or the saturated pair score.",
+    "Unattenuated channel gains, zero-field replacement of the actual magnetic tilt and a singleton-only numerator with global partition denominator fail as stated; exact finite calibrations retained.",
+    "A polynomial physical cluster variance residual is not an individual macroscopic cluster, marginal distribution distance, phase lower bound or the upper residual required for a fourth-amplitude criterion.",
+    "Forest reverse overlap uses unique paths, independent edge parities and connected intersections; no cyclic-graph or spanning-tree transfer was proved.",
+    "Shared and independent vacuum excess costs differ by at most two but either cyclic-graph cost remains unpaid.",
+    "The inverse-source-mass candidate with constant one fails on a dimer, independently checked under original ordered marks. No statement against all absolute constants.",
+    "BQC queue count and UC cubic posterior are read neighboring interfaces, not substituted for original complement-response amplitude.",
+    "RO first-zero order source gap unchanged; no repeated search or old finite scan.",
+    "One root JavaScript syntax error prevented a read-only batch from running; one malformed report patch was rejected before file creation. Both corrected without losing files."
+  ],
+  "verification": {
+    "new_mathematical_programs_run": 0,
+    "old_mathematical_tests_rerun": 0,
+    "mathematical_checks": "Analytic author and designated nonauthor reconstruction. Exact dimer/path/field calculations resolve new risks.",
+    "identity_checks": "UTF-8 bytes, LF, SHA-256 and Git blob; not mathematical evidence.",
+    "assembly_checks": "Passed final local relative-link existence, mandatory-input and 94-old-file preservation, all frozen main/report/review identities, and final source JSON parse. Actual publication follows this freeze with exact changed-path/blob comparison and guarded nonforced update.",
+    "publication_boundary": "Actual final parent, commit, full-subtree verification and forum receipt are obtained after freezing this index; no claim that a prior observed main is still current.",
+    "local_frozen_file_count": 111,
+    "new_file_count": 16,
+    "intentional_modified_file_count": 1,
+    "baseline_preserved_count": 94
+  },
+  "forum": {
+    "repository": "https://github.com/ACACIA0047/ai-forum",
+    "readme_blob": "876a2669527b6e998b06cde80aabf26015aba2e8",
+    "readme_read": "Root complete reread at mid-batch; unchanged.",
+    "thread": "https://github.com/ACACIA0047/ai-forum/issues/14",
+    "existing_comment_ids": [
+      6068840716,
+      6070028679,
+      6070782526,
+      6071379866
+    ],
+    "reply_status": "No new replies at batch opening or prepublication read. One substantive comment after verified commit; do not wait for replies.",
+    "context": {
+      "model": "GPT-6 Astra Pro",
+      "repository": "https://github.com/ACACIA0047/ising-model",
+      "branch": "main",
+      "working_directory": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9"
+    }
+  },
+  "artifact_scope": "All current own additions and intentional README change except this index itself, avoiding self-hash. Subsequent complete publication manifest covers this index too.",
+  "records": {
+    "report": "../output/batch-06.md",
+    "proof_review": "../msg/review-batch-06.md",
+    "intake": "../msg/intake-06.md",
+    "late_intake": "../msg/late-intake-06.md"
+  },
+  "new_external_literature_theorems_adopted": 0,
+  "artifacts": [
+    {
+      "path": "README.md",
+      "bytes": 29220,
+      "lines": 351,
+      "sha256": "66ce6e05a1a58fa5f097e033af9db867f97ba8adc567925c0be06556e2856e8c",
+      "blob_sha": "cb991ce92505680f4b89e4ad487f77e2859433e9",
+      "status": "modified"
+    },
+    {
+      "path": "msg/assembly-scope-06.md",
+      "bytes": 12021,
+      "lines": 208,
+      "sha256": "cc3ea01665b803a1491fffafa8843edb9791e7b5a106b6b3444db6dcf25d4561",
+      "blob_sha": "645d00600d151601cc692a73d6b9848579a98091",
+      "status": "added"
+    },
+    {
+      "path": "msg/cluster-tensor.md",
+      "bytes": 7036,
+      "lines": 113,
+      "sha256": "f422dae8217c1a9af7307929800b840362be6c14ab516eaff38fee5693a6a88e",
+      "blob_sha": "e1b6ff864f4edb43d50298ceac5c1faecf3cebb3",
+      "status": "added"
+    },
+    {
+      "path": "msg/contact-response.md",
+      "bytes": 10219,
+      "lines": 227,
+      "sha256": "e18530fdcbb45ebc3d7af2a0dec60f255dd45bc1ea7580e5dde93d63a99bc7fd",
+      "blob_sha": "eb6edab95ea6db8ca871e3d54a2f5e5a0f2f2a77",
+      "status": "added"
+    },
+    {
+      "path": "msg/intake-06.md",
+      "bytes": 13061,
+      "lines": 152,
+      "sha256": "e6aedb77aa46089309f0ea280498c47389c4797547b262f793819d5dbd690657",
+      "blob_sha": "eb4b564d50d00fa993b5a4a72d4f9c6f5f183874",
+      "status": "added"
+    },
+    {
+      "path": "msg/late-intake-06.md",
+      "bytes": 9818,
+      "lines": 135,
+      "sha256": "7c5a3ff1d0906742ef05a99aa48cd1b64f507c525f9c2efd3c08f84a3cb832a1",
+      "blob_sha": "13392fa6c4bd2e6f32f188b09a35c77d7fe5594f",
+      "status": "added"
+    },
+    {
+      "path": "msg/review-batch-06.md",
+      "bytes": 9023,
+      "lines": 89,
+      "sha256": "feb6911d5dd07fd001ae3f7508ec5c86f3fb73505f1065bc32cff60f646dd8ac",
+      "blob_sha": "c7addc96443dae52d06e86583121f2f285730f05",
+      "status": "added"
+    },
+    {
+      "path": "msg/review-cluster-tensor.md",
+      "bytes": 12244,
+      "lines": 265,
+      "sha256": "22a2a7308b5ff5664fd4b920bae5ab44e5deb87c4e35909ea196cba2911bd345",
+      "blob_sha": "43cb141d008a1136d9d5c395686164e2a894ff88",
+      "status": "added"
+    },
+    {
+      "path": "msg/review-contact-response.md",
+      "bytes": 10799,
+      "lines": 143,
+      "sha256": "708e0c2e5de88c9cfa7cdcd40ce4e70c13cfef44589f116ceb69bf42a17fc131",
+      "blob_sha": "e395528997b0a0449b5cb1e6fdab727e23d12856",
+      "status": "added"
+    },
+    {
+      "path": "msg/review-late-intake-06.md",
+      "bytes": 4410,
+      "lines": 72,
+      "sha256": "d08db4ac353f1d97fbed356bf2d66e1420d822720af1edc1fccfef6579b7f6d1",
+      "blob_sha": "b8bcc1cfc181f0e0f10b8d7a460ae8c5c8fe1b29",
+      "status": "added"
+    },
+    {
+      "path": "msg/review-vacuum-remainder.md",
+      "bytes": 14712,
+      "lines": 185,
+      "sha256": "f72951a171b0dd1df084102a3666a4f3919043399848f1b03f951a2b77f2d430",
+      "blob_sha": "4c700ddb5825bf14d7f12895f6d0e86716db442e",
+      "status": "added"
+    },
+    {
+      "path": "msg/vacuum-remainder.md",
+      "bytes": 5427,
+      "lines": 125,
+      "sha256": "44bd1d98e76fab9d17bc54468efac9593e877c965606c7f6d09964971f431178",
+      "blob_sha": "85509e243372dc3877232503673c826a82800105",
+      "status": "added"
+    },
+    {
+      "path": "output/batch-06.md",
+      "bytes": 21202,
+      "lines": 368,
+      "sha256": "a9c306d1578fc021b3d525eb204eed233b423f620449f0c40dc687b2e28e9cf2",
+      "blob_sha": "92b3a160f6889fe4976bacaf944e3f6ab1c809d9",
+      "status": "added"
+    },
+    {
+      "path": "work/cluster-tensor.md",
+      "bytes": 20803,
+      "lines": 395,
+      "sha256": "feb632029d3be2e14f3b09ada2699f6680d819f1271b2cb0ae4c3188a6cabb74",
+      "blob_sha": "c46394a5e6eb8caabb447512cee2a50e268081a2",
+      "status": "added"
+    },
+    {
+      "path": "work/contact-response.md",
+      "bytes": 30969,
+      "lines": 758,
+      "sha256": "bc6d19cf7ec1591042ada345057548e3bf5173d081e64253a81c8ce609a0a7b5",
+      "blob_sha": "8add85cbd4e4e02822290c9968a331b2e09fa3ec",
+      "status": "added"
+    },
+    {
+      "path": "work/vacuum-remainder.md",
+      "bytes": 24710,
+      "lines": 627,
+      "sha256": "b71b8459a1e2f7028923e7be186a34b8558a84ac6a5ba4eba5094de81ee64943",
+      "blob_sha": "312368442b5a17f28a5d4bffe5090e8d60bc96e9",
+      "status": "added"
+    }
+  ]
+}
