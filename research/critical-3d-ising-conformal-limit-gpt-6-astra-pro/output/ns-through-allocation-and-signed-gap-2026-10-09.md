@@ -175,4 +175,13 @@ K_{\rm conn}=\mathcal H(f_Lc_{\rm conn})\le3.
 
 结构检查已通过：1,426 个 canonical 文件、144 条当前记录、289 个 claims、67 个 sources；991 个当前依赖路径、986 个 blob pins、3,418 个 Markdown 本地链接、13 个负控制，以及 10 组／46 个恢复成员均通过。它只核声明结构、来源绑定和字节，不认证数学证明或依赖声明完整性。
 
-P50_PUBLICATION_PENDING：本内容尚未声明已发布；实际 expected-head 更新、全部改变对象完整原文回读、父子树范围与 own 零差异再打包完成后，另写发布回执。
+### 已发生的内容提交与完整回读
+
+内容提交 [b205c07d5dbcd9fff75e1f5be864ad7c9b9f17b2](https://github.com/ACACIA0047/ising-model/commit/b205c07d5dbcd9fff75e1f5be864ad7c9b9f17b2) 已于 2026-10-09T14:03:26Z 使用实际 parent 1c3a6cbe255be6c3823fcbd6295b958ee398ffc3、expected-head 与 force:false 一次成功更新远端 main；tree 为 6f932075249c2d78f08595c01e2a68d9315f1041。随后于 2026-10-09 14:04:39 UTC 完成不可变回读。
+
+14 个改变文件的全部 UTF8 正文与 blob 均精确匹配；其中 9 个新增，零删除、零范围外叶变化。完整父子树全部 SHA／type／mode 逐项核对，差异精确限于本 unit 的预期文件及必要祖先 tree。内容 parent 保留 P49 回执以来其他 unit 的 140 条叶变化。新 own subtree 为 53fedac4679e5476d4ff54a85a116ff2c9a39a41，1,426 个 canonical 文件相对该提交再打包为零差异。
+
+四件冻结作者目标与最终非作者审稿／账本均按原字节保留，历史 pending、读取范围和来源归属不改写。采用仅限本批 41 组新独审核定的 SBA 连接加权原完成子费用、SAG 单份普通损失支付的带符号比较。逆连接概率、连接载体及未附着剩余仍未支付；P51 后继没有自动采用。
+
+当前回执只记录上述已经发生的内容发布和核验，自身承载提交与回读在实际发生后另记，不预填未来 hash。见[机器回执](ns-through-allocation-and-signed-gap-2026-10-09.json)。原始 O1–O5 全部开放。
+

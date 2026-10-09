@@ -1,7 +1,7 @@
 {
   "unit": "Ising 3.3.1",
   "batch": "P50",
-  "status": "reviewed_content_prepared_not_yet_published",
+  "status": "published_content_all_changed_files_verified",
   "baseline": "c32d247a473ce3c0b93639282cd39a6ce75cb67a",
   "baseline_tree": "41597f6773c4cdf7d1bc1ece895295b11558c2b2",
   "preintegration_remote_check": {
@@ -212,8 +212,234 @@
       "members": 46
     }
   },
-  "publication": null,
-  "readbacks": null,
+  "publication": {
+    "unit": "Ising 3.3.1",
+    "batch": "P50",
+    "commit": "b205c07d5dbcd9fff75e1f5be864ad7c9b9f17b2",
+    "commit_time_utc": "2026-10-09T14:03:26Z",
+    "parent": "1c3a6cbe255be6c3823fcbd6295b958ee398ffc3",
+    "tree": "6f932075249c2d78f08595c01e2a68d9315f1041",
+    "own_tree": "53fedac4679e5476d4ff54a85a116ff2c9a39a41",
+    "previous_own_receipt": "1a44e7cb07fd52bd2a182731f8d1e244a7c3cda9",
+    "expected_head_update_success": true,
+    "force": false,
+    "changed_files": 14,
+    "new_files": 9,
+    "canonical_files": 1426,
+    "verified_at_utc": "2026-10-09 14:04:39 UTC",
+    "preserved_peer_changes_since_previous_receipt": 140,
+    "scope": {
+      "parent_entries": 14842,
+      "child_entries": 14851,
+      "all_parent_child_entries_checked": true,
+      "sha_type_mode_checked": true,
+      "changed_leaf_paths": [
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/CATALOG.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/ENTRY.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/README.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/p50-proof-review.json",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/research-plan.json",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/ns-signed-allocation-gap.json",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/ns-source-bearing-through-allocation.json",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/p50-through-allocation-and-signed-gap.json",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-through-allocation-and-signed-gap-2026-10-09.json",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-through-allocation-and-signed-gap-2026-10-09.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/status.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-signed-allocation-gap.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-source-bearing-through-allocation.md",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p50-through-allocation-and-signed-gap.md"
+      ],
+      "changed_tree_paths": [
+        "research",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output",
+        "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work"
+      ],
+      "outside_own_leaves": 0,
+      "deletions": 0,
+      "only_expected_own_paths_and_necessary_ancestors": true
+    },
+    "own_zero_repack": {
+      "file": "p50-post-content-zero.json",
+      "files": 0,
+      "new": 0
+    },
+    "refresh_history": [],
+    "semantic_boundary": "Actual conditional GitHub update, complete immutable changed-file UTF8/blob readbacks and complete tree SHA/type/mode scope verified; these are publication/byte facts, not an analytic proof or O1-O5 closure."
+  },
+  "readbacks": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/CATALOG.md",
+      "expected_blob": "86a48145726df5653a4d2e77e95a6067f698f97b",
+      "returned_blob": "86a48145726df5653a4d2e77e95a6067f698f97b",
+      "expected_bytes": 139205,
+      "expected_sha256": "75802061b5b50c4e778790e7d362a8f2628026d57db68c0b9424204782518847",
+      "whole_body_utf8_exact": true,
+      "blob_exact": true,
+      "method": "fetch_file at immutable content commit; complete UTF8 content compared to packed local body",
+      "exact_content": true,
+      "exact_blob": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/ENTRY.md",
+      "expected_blob": "0f087d5312d3b2f65a35e5710a179bfa86841885",
+      "returned_blob": "0f087d5312d3b2f65a35e5710a179bfa86841885",
+      "expected_bytes": 62982,
+      "expected_sha256": "de7d5c0108ed304ab3000206b06727555665e47a8fab40bd201e2fa3efffa808",
+      "whole_body_utf8_exact": true,
+      "blob_exact": true,
+      "method": "fetch_file at immutable content commit; complete UTF8 content compared to packed local body",
+      "exact_content": true,
+      "exact_blob": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/README.md",
+      "expected_blob": "a7ab31d6dac26f249f7d0490b1177f1dd8b635db",
+      "returned_blob": "a7ab31d6dac26f249f7d0490b1177f1dd8b635db",
+      "expected_bytes": 3344,
+      "expected_sha256": "6883d32c3bcf933ec329de1c87da1816d53b933bca2b0be285bd9373753c1a1c",
+      "whole_body_utf8_exact": true,
+      "blob_exact": true,
+      "method": "fetch_file at immutable content commit; complete UTF8 content compared to packed local body",
+      "exact_content": true,
+      "exact_blob": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/p50-proof-review.json",
+      "expected_blob": "1d577a67eb6f0705ee21243d65b26681d733bab9",
+      "returned_blob": "1d577a67eb6f0705ee21243d65b26681d733bab9",
+      "expected_bytes": 76850,
+      "expected_sha256": "b16016416d7e15f0a5d37b5e0a2f236d4629ec636255e8118306b15ada3fed86",
+      "whole_body_utf8_exact": true,
+      "blob_exact": true,
+      "method": "fetch_file at immutable content commit; complete UTF8 content compared to packed local body",
+      "exact_content": true,
+      "exact_blob": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/research-plan.json",
+      "expected_blob": "9ecf66178b3dd346d14e7f76837391d3fb43ac00",
+      "returned_blob": "9ecf66178b3dd346d14e7f76837391d3fb43ac00",
+      "expected_bytes": 499823,
+      "expected_sha256": "fc08f12afe5d302656d5d7026ccd1ef41bc86837bd727dc49a451cea6856c33f",
+      "whole_body_utf8_exact": true,
+      "blob_exact": true,
+      "method": "fetch_file at immutable content commit; complete UTF8 content compared to packed local body",
+      "exact_content": true,
+      "exact_blob": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/ns-signed-allocation-gap.json",
+      "expected_blob": "45052f97ef130762c079e78dccd56a47e97574ed",
+      "returned_blob": "45052f97ef130762c079e78dccd56a47e97574ed",
+      "expected_bytes": 46997,
+      "expected_sha256": "004b34210a2ac1d474b468224a158a06a5822ba545b48cb54b4714446691d452",
+      "whole_body_utf8_exact": true,
+      "blob_exact": true,
+      "method": "fetch_file at immutable content commit; complete UTF8 content compared to packed local body",
+      "exact_content": true,
+      "exact_blob": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/ns-source-bearing-through-allocation.json",
+      "expected_blob": "d679be6a75f03a2214d6eaf70aa51916fe66628f",
+      "returned_blob": "d679be6a75f03a2214d6eaf70aa51916fe66628f",
+      "expected_bytes": 31496,
+      "expected_sha256": "b24fe34188d8ebf1c7d18545034be4675d642b1ce171668636e829bafc831345",
+      "whole_body_utf8_exact": true,
+      "blob_exact": true,
+      "method": "fetch_file at immutable content commit; complete UTF8 content compared to packed local body",
+      "exact_content": true,
+      "exact_blob": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/p50-through-allocation-and-signed-gap.json",
+      "expected_blob": "fe8499334a1f4a764fe005f9c4dc013c7811fff0",
+      "returned_blob": "fe8499334a1f4a764fe005f9c4dc013c7811fff0",
+      "expected_bytes": 244538,
+      "expected_sha256": "9287338185946ae6f2a863dde9d9892cda622bb111c8b0c7501956d75873fe44",
+      "whole_body_utf8_exact": true,
+      "blob_exact": true,
+      "method": "fetch_file at immutable content commit; complete UTF8 content compared to packed local body",
+      "exact_content": true,
+      "exact_blob": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-through-allocation-and-signed-gap-2026-10-09.json",
+      "expected_blob": "05c2ba7f08a71958fa2ca1360266062c6231d990",
+      "returned_blob": "05c2ba7f08a71958fa2ca1360266062c6231d990",
+      "expected_bytes": 16510,
+      "expected_sha256": "1234f0a71a173b03fbaec0c7f1ad77911f61a3b8e1c2ccff4b20a2b7eb44ed99",
+      "whole_body_utf8_exact": true,
+      "blob_exact": true,
+      "method": "fetch_file at immutable content commit; complete UTF8 content compared to packed local body",
+      "exact_content": true,
+      "exact_blob": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-through-allocation-and-signed-gap-2026-10-09.md",
+      "expected_blob": "4ad2f148fdfb5ce1923c7aff04f32207921f0a7d",
+      "returned_blob": "4ad2f148fdfb5ce1923c7aff04f32207921f0a7d",
+      "expected_bytes": 13222,
+      "expected_sha256": "dbfb21790c7c4844ec9838999687bedb495e615c06379b8c22593a78749de78b",
+      "whole_body_utf8_exact": true,
+      "blob_exact": true,
+      "method": "fetch_file at immutable content commit; complete UTF8 content compared to packed local body",
+      "exact_content": true,
+      "exact_blob": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/status.md",
+      "expected_blob": "bd46307e627e4e7441ec08e7d5f5c4a6e4b3b6d7",
+      "returned_blob": "bd46307e627e4e7441ec08e7d5f5c4a6e4b3b6d7",
+      "expected_bytes": 153690,
+      "expected_sha256": "d7980719d52632514428a6da25e296ea34b546b084a99f6ded8bc82bd5b463d4",
+      "whole_body_utf8_exact": true,
+      "blob_exact": true,
+      "method": "fetch_file at immutable content commit; complete UTF8 content compared to packed local body",
+      "exact_content": true,
+      "exact_blob": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-signed-allocation-gap.md",
+      "expected_blob": "781396767a8bb205e049081cbbf9a78954cad003",
+      "returned_blob": "781396767a8bb205e049081cbbf9a78954cad003",
+      "expected_bytes": 30233,
+      "expected_sha256": "d62c0c7f3245f20d6236c66a4830213259e4fe2698c3d625544e8b3841709665",
+      "whole_body_utf8_exact": true,
+      "blob_exact": true,
+      "method": "fetch_file at immutable content commit; complete UTF8 content compared to packed local body",
+      "exact_content": true,
+      "exact_blob": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-source-bearing-through-allocation.md",
+      "expected_blob": "38dfc8483048211fa26122000076aae68d463a25",
+      "returned_blob": "38dfc8483048211fa26122000076aae68d463a25",
+      "expected_bytes": 17158,
+      "expected_sha256": "143e4f9e7163c30d3e0f81c0ff1f1f39550301350a335f510c7d7bb748e37140",
+      "whole_body_utf8_exact": true,
+      "blob_exact": true,
+      "method": "fetch_file at immutable content commit; complete UTF8 content compared to packed local body",
+      "exact_content": true,
+      "exact_blob": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p50-through-allocation-and-signed-gap.md",
+      "expected_blob": "96d182ceef7d7fdc9c266c3e3096f4160b044377",
+      "returned_blob": "96d182ceef7d7fdc9c266c3e3096f4160b044377",
+      "expected_bytes": 41133,
+      "expected_sha256": "62eb5250cfc6ecac388fc8756d59f893f7fd9c54cc2a162034a27ea50af21a89",
+      "whole_body_utf8_exact": true,
+      "blob_exact": true,
+      "method": "fetch_file at immutable content commit; complete UTF8 content compared to packed local body",
+      "exact_content": true,
+      "exact_blob": true
+    }
+  ],
   "validation_note": "Declared metadata, links, source pins and exact recovery bytes only; not analytic-proof or dependency-completeness certification.",
   "frozen_byte_preservation": "All four exact SBA/SAG targets and final nonauthor review/ledger preserved; historical pending text not rewritten.",
   "root_report_assembly_readback": {
@@ -228,5 +454,6 @@
       ]
     ],
     "scope": "Root complete final178-LF report read. Subsequent structural/publication-only replacements are read separately."
-  }
+  },
+  "receipt_scope": "Only completed P50 content publication and its complete immutable UTF8/blob/full parent-child tree checks. This containing receipt commit and own readback are recorded only after they occur."
 }
