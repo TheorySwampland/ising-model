@@ -147,13 +147,13 @@ Current obligations, source qualifications, claim dependencies and route decisio
 
 CGN1-11: credited CD9 completed cap pulled back to the unchanged original full-current sample; any actual-h near-genealogy error is at most min(M_R,Lambda b_R(L)), with optional old Holder bound only under IP-H. At the original logarithmic radius and Lambda=delta^(-theta), its upper error is O(delta^(1-theta) log^3(1/delta)) without H/IP-H. All old PQ/GN lower assumptions and the full source-normalized long-arm mean remain.
 
-[Proof](../work/ns-capped-target-neighbourhood-error.md) | [Source record](../input/sources/ns-capped-target-neighbourhood-error.json). written derivation prepared for publication; one new complete four-subject independent nonauthor PASS,29 analytic groups. Authors/source readers/hash checks add no votes. Remaining original mean, positive capture and O1-O5 stay open.
+[Proof](../work/ns-capped-target-neighbourhood-error.md) | [Source record](../input/sources/ns-capped-target-neighbourhood-error.json). published written derivation; one new complete four-subject independent nonauthor PASS,29 analytic groups. Authors/source readers/hash checks add no votes. Remaining original mean, positive capture and O1-O5 stay open. Content f4ec1176fae1398eedd914542f88a5c7207ce22e published with expected-head force:false; all 14 changed files have exact immutable whole-text/blob readbacks and full parent-child tree SHA/type/mode scope verification. The containing receipt is separately observed.
 
 ### QP1-19 original-law continuation
 
 QP1-19: exact original no-through subcost J0<=ell+X_hit; finite integer-current cross-pair splitting and the full original Gaussian target resummation into two single-current rooted mixtures. Both ordered c evaluations, G0 L r0/s-prime, s2, g_out^2 and the actual deleted graph are retained. Per-prefix target sums are finite; the outer positive sum is extended and may be infinite. No lower bound for J0 or vanishing source-hit upper follows.
 
-[Proof](../work/ns-gaussian-query-root-source-hit-resummation.md) | [Source record](../input/sources/ns-gaussian-query-root-source-hit-resummation.json). written derivation prepared for publication; one new complete four-subject independent nonauthor PASS,29 analytic groups. Authors/source readers/hash checks add no votes. Remaining original mean, positive capture and O1-O5 stay open.
+[Proof](../work/ns-gaussian-query-root-source-hit-resummation.md) | [Source record](../input/sources/ns-gaussian-query-root-source-hit-resummation.json). published written derivation; one new complete four-subject independent nonauthor PASS,29 analytic groups. Authors/source readers/hash checks add no votes. Remaining original mean, positive capture and O1-O5 stay open. Content f4ec1176fae1398eedd914542f88a5c7207ce22e published with expected-head force:false; all 14 changed files have exact immutable whole-text/blob readbacks and full parent-child tree SHA/type/mode scope verification. The containing receipt is separately observed.
 
 ### Original current-event target-ball localization and exact conditional current kernel
 
