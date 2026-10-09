@@ -1,0 +1,722 @@
+{
+  "unit": "Ising 3.3.8",
+  "batch": "06",
+  "research_date_utc": "2026-10-09",
+  "model_target": "Original critical free zero-field unit-nearest-neighbor 3D Ising; fixed exponent and constant; all real meshes; strong S-prime law and all fixed real Schwartz mixed moments; non-Gaussianity; complete OS, smooth separated kernels and finite-image Mobius/SCT covariance.",
+  "intake": {
+    "local_receipt": "cce9f458cf4749f9f6a5b2d727e9d521c6702ce5",
+    "previous_research_commit": "01b2dc8f187444c5863e945379fa203609a500e1",
+    "remote_head": "ba331f4cfc94aa2237281fbc65d2e5bcce6d911d",
+    "remote_parent": "c7096116896b587e2d19d4882a231cc704618627",
+    "remote_tree": "dc42a73b5328966c79d36426f5990ca45e2676ad",
+    "remote_tree_entries": 7989,
+    "truncated": false,
+    "previous_tree_entries": 7642,
+    "changed_non_tree_paths_from_prior_receipt": 332,
+    "own_or_AGENTS_changes": [],
+    "scope": "Read-only source pin; actual publication parent refreshed later."
+  },
+  "rules": {
+    "path": "AGENTS.md",
+    "bytes": 997,
+    "literal_lf": 30,
+    "sha256": "afe333ebbc3f829b825e8687cf14fe4281a03f577c9cb0444e46990ce3ec6a92",
+    "git_blob": "a25aef365903faa0f4faed1f8b6255385620b25d",
+    "read_scope": "Complete root rules read; uv run python convention followed.",
+    "prohibited_AGENTS2_read": false,
+    "unchanged_from_intake": true
+  },
+  "full_problem_inputs": [
+    {
+      "path": "ENTRY.md",
+      "bytes": 5816,
+      "literal_lf": 67,
+      "sha256": "471b2d52640ec38dbb82e64e6c6eefd8a5f4031ec5de36b70b9b58c6d0868b0e",
+      "git_blob": "c411bc3b5a7f939a50d693eaf7897f673f6dc794",
+      "read_scope": "Read completely again at batch start by root and the three research branches.",
+      "unchanged_from_intake": true
+    },
+    {
+      "path": "input/problem.md",
+      "bytes": 2354,
+      "literal_lf": 18,
+      "sha256": "331b5e45222299eabc7162dc4603c882bae5ebcbda9097b5e1d1ba71caa91634",
+      "git_blob": "30a1064c0386821a8a3653fa52eb0e8791b92a76",
+      "read_scope": "Read completely again at batch start by root and the three research branches.",
+      "unchanged_from_intake": true
+    },
+    {
+      "path": "input/README.md",
+      "bytes": 2334,
+      "literal_lf": 23,
+      "sha256": "0bfd120b79892c607e5faab144f4ba86888522cf0c81abeeaf0bad13ec1c9238",
+      "git_blob": "ae0f26ac702bcf51efb3c8ceb0fb68e19135efc8",
+      "read_scope": "Read completely again at batch start by root and the three research branches.",
+      "unchanged_from_intake": true
+    }
+  ],
+  "reference_scope": {
+    "psi": "The already fixed RC1 nonnegative radial nonincreasing compact smooth plateau; no replacement normalizer.",
+    "Gamma": "Gamma_L^2=E_0 M_L(psi)^2",
+    "gaussian_probe": "g(u)=exp(-|u|^2), X_L=M_L(g)/Gamma_L",
+    "v": "v_L bounded above/below but not set to one",
+    "delta": "delta_L=-kappa_4(X_L)>0, distinct from Delta_sigma; lower bound c L^-12 is only finite-scale error absorption."
+  },
+  "frozen_new_proofs": [
+    {
+      "path": "work/radial-curvature-batch-06.md",
+      "bytes": 35428,
+      "literal_lf": 773,
+      "sha256": "89240251b343c7ebac8aef97f1cfa563b1a7d76d440d1b266818c905257d9c20",
+      "git_blob": "0e16e2182a19dde9b37e08bf0011e43137198c68",
+      "label": "RT",
+      "authors_or_mathematical_contributors": [
+        "radius06"
+      ],
+      "contribution_disclosure": "Root supplied scope and priority reminders, not the RT derivation.",
+      "status": "frozen; complete nonauthor PASS",
+      "new_claim_scope": "Original positive transfer hierarchy for signed plane sources and exact same-width Gaussian smoothing; binary reflection-positive finite-energy oscillatory-amplitude comparison explicitly excluded from the prescribed model.",
+      "complete_review": {
+        "path": "msg/review-radial-curvature-batch-06.md",
+        "bytes": 16402,
+        "literal_lf": 281,
+        "sha256": "31ab688145a3de5b27c066028b6406539bc9863ce241b647da0fd644216f398b",
+        "git_blob": "20a6bd7b1b51802833fdc8ce8c9a63c07461b4fc",
+        "reviewer": "magnetic06",
+        "status": "PASS",
+        "read_scope": "Complete exact frozen manuscript, all numbered claims, limit passages, source and failure boundaries.",
+        "role": "Complete nonauthor review of this new proof; separate authorship of any explicitly declared prior input is disclosed.",
+        "mathematical_programs_run_by_reviewer": 0,
+        "old_checker_reruns": 0
+      }
+    },
+    {
+      "path": "work/interface-gain-batch-06.md",
+      "bytes": 25108,
+      "literal_lf": 636,
+      "sha256": "fc6872993a8a3c61f32a3a49e8407623418e4f32824ea1097efe5adff9c2e14d",
+      "git_blob": "080062888f2e2e51405f446ea1060e067941ae5e",
+      "label": "IG",
+      "authors_or_mathematical_contributors": [
+        "interface06"
+      ],
+      "contribution_disclosure": "Root checked scope and discussed the reported result; interface06 developed the proof.",
+      "status": "frozen; complete nonauthor PASS",
+      "new_claim_scope": "Full-boundary projected connected four-point Gram; original FK precision correction; strict nonlinear predictor lower bound for finite signed sources and the whole spacing-two grid linear closure; l1 Gaussian sources enter by truncation.",
+      "complete_review": {
+        "path": "msg/review-interface-gain-batch-06.md",
+        "bytes": 16754,
+        "literal_lf": 320,
+        "sha256": "a7203ce5ec2baf9ebd440e84b484c812c57db16d13b9cadcb8aed4c0db64e56f",
+        "git_blob": "c50694dc20c6b0beab02bb8081b80b6d8e14ee02",
+        "reviewer": "radius06",
+        "status": "PASS",
+        "read_scope": "Complete exact frozen manuscript, all numbered claims, limit passages, source and failure boundaries.",
+        "role": "Complete nonauthor review of this new proof; separate authorship of any explicitly declared prior input is disclosed.",
+        "mathematical_programs_run_by_reviewer": 0,
+        "old_checker_reruns": 0
+      }
+    },
+    {
+      "path": "work/magnetic-dissipation-batch-06.md",
+      "bytes": 20698,
+      "literal_lf": 510,
+      "sha256": "6288218b8ab8195aafd87e2b52d85ca0d0858368af94e8d0d31bb3251a54b7e2",
+      "git_blob": "edee9892bda91f632c951df483defd7dce774e36",
+      "label": "MD",
+      "authors_or_mathematical_contributors": [
+        "magnetic06"
+      ],
+      "contribution_disclosure": "Root proposed investigating physical magnetic drift and a matrix candidate, without the MD7--MD30 derivation.",
+      "status": "frozen; complete nonauthor PASS",
+      "new_claim_scope": "Strict sixth/fourth magnetic elasticity gap; positive all-real-scale production; bounded additive comparison of finite-field and zero-field separation response.",
+      "complete_review": {
+        "path": "msg/review-magnetic-dissipation-batch-06.md",
+        "bytes": 13290,
+        "literal_lf": 302,
+        "sha256": "c9afd6bcdf47e601ae97811442d9796153078db70edfe4f1299ab7df1ef5c319",
+        "git_blob": "abbea67d379060ef14d8b103e8442603371dbcf8",
+        "reviewer": "interface06",
+        "status": "PASS",
+        "read_scope": "Complete exact frozen manuscript, all numbered claims, limit passages, source and failure boundaries.",
+        "role": "Complete nonauthor review of this new proof; separate authorship of any explicitly declared prior input is disclosed.",
+        "mathematical_programs_run_by_reviewer": 0,
+        "old_checker_reruns": 0
+      }
+    },
+    {
+      "path": "work/pressure-mellin-flow-batch-06.md",
+      "bytes": 31326,
+      "literal_lf": 773,
+      "sha256": "7a10c681a8f81ddc6ff9353f72bc1c54b0256ca09087fb7bed10e08ab0fe5712",
+      "git_blob": "77c831bb8a33bcf4a4d6a37f3a83c39eb78daa0e",
+      "label": "PL",
+      "authors_or_mathematical_contributors": [
+        "root",
+        "magnetic06"
+      ],
+      "contribution_disclosure": "Root derived the tensor identity, shape squeeze, thermodynamic approximation, local flux and endpoint normalizer comparison. Magnetic06 supplied the pressure Mellin proposal, complete factorization contribution and the pressure-derivative magnetization identity.",
+      "status": "frozen; complete nonauthor PASS",
+      "new_claim_scope": "Exact center-averaged pressure Loewner order; fractional Lee--Yang density and positive production; universal full-sequence extended-real thermodynamic Mellin identification; local strict flux and pointwise fixed-reference pressure interface.",
+      "complete_review": {
+        "path": "msg/review-pressure-mellin-flow-batch-06.md",
+        "bytes": 23374,
+        "literal_lf": 461,
+        "sha256": "07eac958ecc4804c30e84c42b692f8e0f72333b7323faee652ca2d7404773fb0",
+        "git_blob": "e2577dd129dbcb05cd4411f4b9678541e0b80685",
+        "reviewer": "interface06",
+        "status": "PASS",
+        "read_scope": "Complete exact frozen manuscript, all numbered claims, limit passages, source and failure boundaries.",
+        "role": "Complete nonauthor review of this new proof; separate authorship of any explicitly declared prior input is disclosed.",
+        "mathematical_programs_run_by_reviewer": 0,
+        "old_checker_reruns": 0
+      }
+    },
+    {
+      "path": "work/field-weighted-cut-batch-06.md",
+      "bytes": 26679,
+      "literal_lf": 657,
+      "sha256": "ea4f0546bb27894e20a0d8bab52c0ba035bdf11cecd892d09412582b497dcb02",
+      "git_blob": "78c54e22d6933fdb96debead6b51bf054227355e",
+      "label": "FW",
+      "authors_or_mathematical_contributors": [
+        "radius06",
+        "root"
+      ],
+      "contribution_disclosure": "Radius06 developed the proof and joint-window theorem. Root supplied the finite-edge candidate, application direction, existing susceptibility interface and cutoff reminders; root's read is not the sole independent review.",
+      "status": "frozen; complete nonauthor PASS",
+      "new_claim_scope": "Magnetization-weighted finite and original infinite-free edge deletion; relative joint slow-source pressure limit when chi_eff=o(L); exclusion of that sufficient window at bounded normalized strength; actual vanishing independent-block pressure ratio.",
+      "complete_review": {
+        "path": "msg/review-field-weighted-cut-batch-06.md",
+        "bytes": 18744,
+        "literal_lf": 334,
+        "sha256": "2b3d46fba12bde9847a16c4dafe01a927e5eb8ba6af79fd6659d54efc66a6e41",
+        "git_blob": "555217aa11f23328cb4233ad4a14a2695ce7fdfa",
+        "reviewer": "magnetic06",
+        "status": "PASS",
+        "read_scope": "Complete exact frozen manuscript, all numbered claims, limit passages, source and failure boundaries.",
+        "role": "Complete nonauthor review of this new proof; separate authorship of any explicitly declared prior input is disclosed.",
+        "mathematical_programs_run_by_reviewer": 0,
+        "old_checker_reruns": 0
+      }
+    }
+  ],
+  "coauthor_contribution": {
+    "path": "msg/pressure-mellin-contribution-batch-06.md",
+    "bytes": 12463,
+    "literal_lf": 285,
+    "sha256": "b86bfa07a42f562c4ffa0f90b7ef7fe8cc0397675c2afcbd42f60c9bff86a574",
+    "git_blob": "c70ede391cfafed3ac361b62efcd490c90acbfe0",
+    "contributor": "magnetic06",
+    "not_nonauthor_review": true
+  },
+  "coauthor_check": {
+    "path": "msg/coauthor-check-pressure-mellin-flow-batch-06.md",
+    "bytes": 13723,
+    "literal_lf": 276,
+    "sha256": "619f841cb5bb2ae458940956f66de193d1ffe172f049a9f39d0fb0d5faac74fa",
+    "git_blob": "8b9636520232ee846559fd98f2db60cc3c6c9dfe",
+    "reviewer": "magnetic06",
+    "status": "PASS",
+    "not_nonauthor_review": true
+  },
+  "aggregate_report": {
+    "path": "output/batch-06.md",
+    "bytes": 21424,
+    "literal_lf": 482,
+    "sha256": "9117864c86a9695bb504e643674d76509c3705537d305c2b03fa203e32821ce6",
+    "git_blob": "7ffb588cfc15513d60a1b0315b334718e3d93acc",
+    "scope_review": {
+      "path": "msg/review-batch-06-report.md",
+      "bytes": 15922,
+      "literal_lf": 246,
+      "sha256": "12491067ea546face04e98f1dbcc362859fcc7b49c42560e74f7c311dd2d8410",
+      "git_blob": "01659aa5dbe31238f6754b692e255fceb35505fe",
+      "reviewer": "interface06",
+      "type": "Complete report scope/source/quantifier review",
+      "not_an_additional_main_proof_vote": true,
+      "status": "PASS"
+    }
+  },
+  "attempts_and_failure_record": {
+    "path": "msg/batch-06-attempts-and-source-intake.md",
+    "bytes": 17060,
+    "literal_lf": 295,
+    "sha256": "cc71535c2af02311bf4ee569e5526dfffecfb606c2cf0581f56f3211c928f338",
+    "git_blob": "21f6ab37039d1f772001b8760cecc4109b17e22a"
+  },
+  "inherited_own_inputs": [
+    {
+      "path": "work/two-point-scale-response-batch-05.md",
+      "bytes": 27503,
+      "literal_lf": 741,
+      "sha256": "fc421bccf5ba23079d0e48f1f74df3e2c1d02cacd4c162ed654c4bd9795598ab",
+      "git_blob": "83d66debbf7ea1c9f3c2835690b296813972484e",
+      "unchanged_from_intake": true,
+      "scope": "RT: complete main and full review read; FW: original Gaussian variance/convolution interface. Root did not redo the already audited whole ancestor chain.",
+      "version_receipt": "cce9f458cf4749f9f6a5b2d727e9d521c6702ce5"
+    },
+    {
+      "path": "msg/review-two-point-scale-response-batch-05.md",
+      "bytes": 14150,
+      "literal_lf": 257,
+      "sha256": "0e90017178d728dd450e62df36a3dce38bc2ebb9ec47b28668027a1757f459a8",
+      "git_blob": "7076a52f66bef8f772dba9abc27379502f26e54f",
+      "unchanged_from_intake": true,
+      "scope": "Existing full nonauthor TP proof reconstruction; exact declared original-state and radial-reference scope retained.",
+      "version_receipt": "cce9f458cf4749f9f6a5b2d727e9d521c6702ce5"
+    },
+    {
+      "path": "work/physical-source-drift-batch-05.md",
+      "bytes": 27744,
+      "literal_lf": 708,
+      "sha256": "eb38d1a58b2dc4996f8c3d0f82f0867f941f4cf8413943ab06f47714ccebce59",
+      "git_blob": "414d41058693c09df750c86ae3ce0d7cf44b311d",
+      "unchanged_from_intake": true,
+      "scope": "MD: complete actual-source, Lee--Yang and deficit interface. PL contribution: complete source law and finite-to-infinite background.",
+      "version_receipt": "cce9f458cf4749f9f6a5b2d727e9d521c6702ce5"
+    },
+    {
+      "path": "msg/review-physical-source-drift-batch-05.md",
+      "bytes": 15091,
+      "literal_lf": 178,
+      "sha256": "047f61c09bdae1232bc450d12bad9f0596d3e87a9176e07e539586b4b332bbe1",
+      "git_blob": "0f533e7dccdb86ea211fb5f0e628ee7f01d1e7fd",
+      "unchanged_from_intake": true,
+      "scope": "Existing complete nonauthor PF review; not counted as a new MD/PL review.",
+      "version_receipt": "cce9f458cf4749f9f6a5b2d727e9d521c6702ce5"
+    },
+    {
+      "path": "work/magnetic-center-virial-batch-05.md",
+      "bytes": 23772,
+      "literal_lf": 637,
+      "sha256": "ec6d5d5860b4bc8d8643b0f21740daea56a17ed437b26a9ee149bdb0c9464b4c",
+      "git_blob": "d822d8716920be787d3a46b09d61b93f99930af4",
+      "unchanged_from_intake": true,
+      "scope": "MD: complete virial and exact center remainder. PL rederives a fixed-physical-center tensor identity; no need to import the old exponential center estimate.",
+      "version_receipt": "cce9f458cf4749f9f6a5b2d727e9d521c6702ce5"
+    },
+    {
+      "path": "msg/review-magnetic-center-virial-batch-05.md",
+      "bytes": 16086,
+      "literal_lf": 366,
+      "sha256": "34559187088ea9283ded3eea4c9d6d5092ef44b30649c74d3a17ee3b3fb78e28",
+      "git_blob": "c711d90e503acd52148d5f00ca8aa3f17f6b791c",
+      "unchanged_from_intake": true,
+      "scope": "Existing complete nonauthor MC review. Root is an MC contributor, explicitly disclosed.",
+      "version_receipt": "cce9f458cf4749f9f6a5b2d727e9d521c6702ce5"
+    },
+    {
+      "path": "work/pivotal-mass-response-batch-05.md",
+      "bytes": 24993,
+      "literal_lf": 517,
+      "sha256": "c0dc4794d8c35ecfec486be63de5a403d401c1aa95454fe177ca104e507a1e04",
+      "git_blob": "d706856573b35920b91fa4e5f3200029b7fc634e",
+      "unchanged_from_intake": true,
+      "scope": "IG and its reviewer read the complete original conditional/annealed FK matrix and resolvent proof.",
+      "version_receipt": "cce9f458cf4749f9f6a5b2d727e9d521c6702ce5"
+    },
+    {
+      "path": "msg/review-pivotal-mass-response-batch-05.md",
+      "bytes": 14962,
+      "literal_lf": 351,
+      "sha256": "ac40cc30df28535cc3ad8a29119cd8eaced2d7ca65971a9461ff60d38b70a79a",
+      "git_blob": "d188049b237881fe10edd85aa6d6544e861eb960",
+      "unchanged_from_intake": true,
+      "scope": "Complete independently reconstructed PM argument and inverse/annealing conventions.",
+      "version_receipt": "cce9f458cf4749f9f6a5b2d727e9d521c6702ce5"
+    },
+    {
+      "path": "work/block-mechanism.md",
+      "bytes": 31934,
+      "literal_lf": 565,
+      "sha256": "5b39e3437bcc1b97a66a16727cc4bfdf7a2506f236bb1aabee1396d01607c6fb",
+      "git_blob": "3eeeb80cd3f9976475420511e74f457bc04d7798",
+      "unchanged_from_intake": true,
+      "scope": "FW directly read Section 5 and the stated comparison interface; uses the already proved original chi_n >= c n^(4/3), not the stronger strict refinement.",
+      "version_receipt": "cce9f458cf4749f9f6a5b2d727e9d521c6702ce5"
+    },
+    {
+      "path": "msg/review-block-mechanism.md",
+      "bytes": 16272,
+      "literal_lf": 184,
+      "sha256": "22ed149509b6136f058f3086d93c189786fbca5439c46555a687fae3e7c1b736",
+      "git_blob": "660d7184612d1546fee5d4b58041d1af5658cf06",
+      "unchanged_from_intake": true,
+      "scope": "FW directly read the complete existing review which identifies the independently reconstructed susceptibility proof.",
+      "version_receipt": "cce9f458cf4749f9f6a5b2d727e9d521c6702ce5"
+    },
+    {
+      "path": "work/amplitude-mechanism.md",
+      "bytes": 28465,
+      "literal_lf": 589,
+      "sha256": "931682c864dfee878abd4d2662dac77ea8ea9c7e9cc772fe7eae9a8b6ae13951",
+      "git_blob": "0641ddbb052f865b888ba03927bf1573dc36a0a0",
+      "unchanged_from_intake": true,
+      "scope": "Fixed reference and all-real variance comparison, especially (4.1)--(4.2); FW reconstructs the elementary comparison.",
+      "version_receipt": "cce9f458cf4749f9f6a5b2d727e9d521c6702ce5"
+    },
+    {
+      "path": "msg/review-amplitude-mechanism.md",
+      "bytes": 6775,
+      "literal_lf": 37,
+      "sha256": "c1bd7e2ada1dd93b079dbb83afb2bfa10f503f9d757e77a53b931ac6bbccd1e9",
+      "git_blob": "685693f860917d0712c2389b7563e1e8262becd5",
+      "unchanged_from_intake": true,
+      "scope": "Previously completed independent proof ancestry for the retained original-state and normalizer interface; no new complete reread claimed.",
+      "version_receipt": "cce9f458cf4749f9f6a5b2d727e9d521c6702ce5"
+    },
+    {
+      "path": "work/retained-scale-curvature.md",
+      "bytes": 13849,
+      "literal_lf": 307,
+      "sha256": "21a6cb3c8fdf99a6aeeb369ba61b9cf767d2c49593a7e89a4f1b9e367ef8ac32",
+      "git_blob": "bab269c5f52f72b9d95ba7b04d0d0f6a11fff5bd",
+      "unchanged_from_intake": true,
+      "scope": "RC1 fixes the existing nonnegative radial nonincreasing compact plateau; this batch does not replace psi.",
+      "version_receipt": "cce9f458cf4749f9f6a5b2d727e9d521c6702ce5"
+    },
+    {
+      "path": "input/research-source-ledger.json",
+      "bytes": 9433,
+      "literal_lf": 140,
+      "sha256": "4987d619b90d23a8c35a25a095d9f869d92fa32dd1cda3beb151fc0a3d21866c",
+      "git_blob": "2853cbd4ce19d399a79f637ac0a75caec8adc67c",
+      "unchanged_from_intake": true,
+      "scope": "FW checked exact old source ancestry for susceptibility; no duplicate full primary-ancestor review counted.",
+      "version_receipt": "cce9f458cf4749f9f6a5b2d727e9d521c6702ce5"
+    }
+  ],
+  "peer_sources": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/raw-even-posterior-and-source-hessian.md",
+      "commit": "ba331f4cfc94aa2237281fbc65d2e5bcce6d911d",
+      "git_blob": "b1727c462076352366998f8f3faee89e91c62a55",
+      "bytes": 22076,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/ba331f4cfc94aa2237281fbc65d2e5bcce6d911d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/raw-even-posterior-and-source-hessian.md",
+      "read_by": "magnetic06",
+      "read_scope": "Complete main read; deeper unused dependencies not newly audited.",
+      "disposition": "Actual Gaussian-observation law and a declared later PFT input; not identified with true magnetic strength or physical log scale.",
+      "adopted_as_new_premise": false
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/source-normalizer-compensation-batch27.md",
+      "commit": "ba331f4cfc94aa2237281fbc65d2e5bcce6d911d",
+      "git_blob": "177835cc4115859c7f7500954febe291df8d9202",
+      "bytes": 21248,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/ba331f4cfc94aa2237281fbc65d2e5bcce6d911d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/source-normalizer-compensation-batch27.md",
+      "read_by": "root",
+      "read_scope": "First 120 lines: Sections 1--3 and start of cylinder mechanism.",
+      "disposition": "Two-color parity history and auxiliary likelihood; no true-magnetic-source theorem adopted.",
+      "adopted_as_new_premise": false
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/source-normalizer-scope-supplement-batch27.md",
+      "commit": "ba331f4cfc94aa2237281fbc65d2e5bcce6d911d",
+      "git_blob": "ca989a409697e624e2797595d16b2c8e1ccca0dc",
+      "bytes": 11269,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/ba331f4cfc94aa2237281fbc65d2e5bcce6d911d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/source-normalizer-scope-supplement-batch27.md",
+      "read_by": "root",
+      "read_scope": "First 120 lines: Sections 1--3 and beginning of Section 4.",
+      "disposition": "Scope correction noted; inherited star proof was not adopted without its ancestry.",
+      "adopted_as_new_premise": false
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/target-complement-clock-batch27.md",
+      "commit": "ba331f4cfc94aa2237281fbc65d2e5bcce6d911d",
+      "git_blob": "e5820c34fc4fc4f50eab9056f426e81c62d638fc",
+      "bytes": 23616,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/ba331f4cfc94aa2237281fbc65d2e5bcce6d911d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/target-complement-clock-batch27.md",
+      "read_by": "root",
+      "read_scope": "First 120 lines: initial current clock, retained certificate and comparison mechanism.",
+      "disposition": "Different current-history experiment; no new premise.",
+      "adopted_as_new_premise": false
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-star-budget.md",
+      "commit": "ba331f4cfc94aa2237281fbc65d2e5bcce6d911d",
+      "git_blob": "c4bac92f95b8f8b638c1c2a0da2d10adceeeca20",
+      "bytes": 14755,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/ba331f4cfc94aa2237281fbc65d2e5bcce6d911d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-star-budget.md",
+      "read_by": null,
+      "read_scope": "Tree identity only; content not read.",
+      "disposition": "Not adopted.",
+      "adopted_as_new_premise": false
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-weighted-star-budget.md",
+      "commit": "ba331f4cfc94aa2237281fbc65d2e5bcce6d911d",
+      "git_blob": "cfc40366fe32b3bf5f0853226c562f2be33778d9",
+      "bytes": 17884,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/ba331f4cfc94aa2237281fbc65d2e5bcce6d911d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-weighted-star-budget.md",
+      "read_by": null,
+      "read_scope": "Tree identity only; content not read.",
+      "disposition": "Not adopted.",
+      "adopted_as_new_premise": false
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/amplitude-contact.md",
+      "commit": "ba331f4cfc94aa2237281fbc65d2e5bcce6d911d",
+      "git_blob": "c1b9ab50931f29b7a77005dda6abb386dd967237",
+      "bytes": 21664,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/ba331f4cfc94aa2237281fbc65d2e5bcce6d911d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/amplitude-contact.md",
+      "read_by": "radius06",
+      "read_scope": "Headers, principal statements and mechanism; limited priority/scope reading.",
+      "disposition": "Local primary contact action; no premise or full ancestry adopted.",
+      "adopted_as_new_premise": false
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/cubic-amplitude.md",
+      "commit": "ba331f4cfc94aa2237281fbc65d2e5bcce6d911d",
+      "git_blob": "da57e9bb192330b04a005d5d354158bcd190455e",
+      "bytes": 39466,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/ba331f4cfc94aa2237281fbc65d2e5bcce6d911d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/cubic-amplitude.md",
+      "read_by": "radius06",
+      "read_scope": "Headers, principal statements and mechanism; limited priority/scope reading.",
+      "disposition": "Local fast-force first response; no premise or full ancestry adopted.",
+      "adopted_as_new_premise": false
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/gaussian-cluster.md",
+      "commit": "ba331f4cfc94aa2237281fbc65d2e5bcce6d911d",
+      "git_blob": "9756028b25144353a5d0fc1c2e0da6c6c36039cc",
+      "bytes": 47436,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/ba331f4cfc94aa2237281fbc65d2e5bcce6d911d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/gaussian-cluster.md",
+      "read_by": null,
+      "read_scope": "Tree identity only; content not read.",
+      "disposition": "Not adopted.",
+      "adopted_as_new_premise": false
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/pinning-tangent.md",
+      "commit": "ba331f4cfc94aa2237281fbc65d2e5bcce6d911d",
+      "git_blob": "0aebed24f4781c728dfd04c6624f2f73cac81c59",
+      "bytes": 14055,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/ba331f4cfc94aa2237281fbc65d2e5bcce6d911d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/pinning-tangent.md",
+      "read_by": "interface06",
+      "read_scope": "Complete main read to compare experiment and endpoint scope.",
+      "disposition": "Continuous radial pinning is a distinct experiment from actual boundary-spin revelation; no theorem adopted.",
+      "adopted_as_new_premise": false
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/spatial-compensation.md",
+      "commit": "ba331f4cfc94aa2237281fbc65d2e5bcce6d911d",
+      "git_blob": "ea5d3140c8e71b1b6b1d58efec5c799d04b5de90",
+      "bytes": 25253,
+      "url": "https://github.com/ACACIA0047/ising-model/blob/ba331f4cfc94aa2237281fbc65d2e5bcce6d911d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/spatial-compensation.md",
+      "read_by": "radius06",
+      "read_scope": "Headers, principal statements and mechanism; limited priority/scope reading.",
+      "disposition": "Quenched ordinary-FK spatial covariance spectrum; no premise or full ancestry adopted.",
+      "adopted_as_new_premise": false
+    }
+  ],
+  "primary_sources": [
+    {
+      "url": "https://fig.if.usp.br/~marchett/rg/inequalities-ising-models-field-theories-which-obey-lee-yang-theorem_newman.pdf",
+      "source": "Charles M. Newman, CMP 41 (1975), 1--9.",
+      "read_by": [
+        "magnetic06",
+        "root",
+        "interface06 (PL review)"
+      ],
+      "read_scope": "Model (1.1), Theorem 1, type/growth definition, Proposition 2 and proof; root reopened the primary PDF and checked pp. 1--2.",
+      "use": "Classical positive-source imaginary-zero theorem and paired factorization; original l1 source passage and exclusion of a fixed-source Gaussian factor are proved in the contribution.",
+      "not_used": "Theorem 10 is not promoted from subsequence to full-sequence critical field or full OS."
+    },
+    {
+      "url": "https://math.caltech.edu/SimonPapers/93.pdf",
+      "source": "Frohlich--Israel--Lieb--Simon, CMP 62 (1978), 1--34.",
+      "read_by": [
+        "radius06",
+        "root (Proposition 3.2 passage)"
+      ],
+      "read_scope": "Radius06 checked classical perturbation proof, site/bond construction and Proposition 3.2 moment argument. Root reopened and found the Proposition 3.2 statement/proof.",
+      "use": "Classical reflection-positive transfer ancestry; RT supplies an explicit original nearest-neighbor transfer factorization and free-state passage.",
+      "limitations": "Failed www mirror and IHES request supplied no premise; no continuum rotation theorem imported. Magnetic06's RT review acknowledged the recorded FILS ancestry without claiming a fresh direct full-text read or a new audit of its historical proof."
+    },
+    {
+      "url": "https://dlmf.nist.gov/5.12",
+      "source": "NIST DLMF 5.12.1 and 5.12.3.",
+      "read_by": [
+        "radius06",
+        "magnetic06",
+        "root",
+        "interface06 (PL review)"
+      ],
+      "read_scope": "Beta integrals and positive-real-part assumptions.",
+      "use": "RT oscillatory coefficient and pressure Mellin constant."
+    },
+    {
+      "url": "https://dlmf.nist.gov/5.2",
+      "source": "NIST DLMF 5.2(i).",
+      "read_by": [
+        "radius06",
+        "magnetic06 (RT review)"
+      ],
+      "read_scope": "Euler gamma integral and absence of gamma zeros.",
+      "use": "Nonvanishing oscillatory coefficient in the declared comparison range."
+    },
+    {
+      "url": "https://dlmf.nist.gov/5.5",
+      "source": "NIST DLMF 5.5.3.",
+      "read_by": [
+        "magnetic06",
+        "interface06 (PL review)"
+      ],
+      "read_scope": "Gamma reflection formula with the actual real parameter p/2 in (1/2,1).",
+      "use": "Pressure Mellin constant; no Ising critical exponent inferred."
+    },
+    {
+      "url": "https://link.springer.com/article/10.1007/BF01009750",
+      "source": "Garrett S. Sylvester, Magnetization concavity in ferromagnets (1983).",
+      "read_by": [
+        "magnetic06",
+        "interface06",
+        "root"
+      ],
+      "read_scope": "Accessible abstract and bibliographic page, not subscription full text.",
+      "use": "Historical identification of the stronger joint-concavity conjecture; no positive-field Loewner theorem adopted.",
+      "limitations": "Not an exhaustive 2026 theorem-status survey."
+    },
+    {
+      "url": "https://cdn.aaai.org/ojs/11333/11333-13-14861-1-2-20201228.pdf",
+      "source": "Christopher W. Lynn and Daniel D. Lee, Maximizing Activity in Ising Networks via the TAP Approximation (2018).",
+      "read_by": [
+        "magnetic06",
+        "interface06"
+      ],
+      "read_scope": "Model (1), Conjecture 2 and conditional Theorem 3.",
+      "use": "Confirms the hypothesis boundary of the explored stronger joint-concavity route; no TAP conclusion adopted."
+    },
+    {
+      "url": "https://link.springer.com/article/10.1007/BF01011371",
+      "source": "James L. Monroe, Nonconcavity of the magnetization in Ising ferromagnets (1980).",
+      "read_by": [
+        "magnetic06",
+        "interface06"
+      ],
+      "read_scope": "Accessible abstract only; full counterexample model not checked.",
+      "use": "Not adopted as a counterexample to a positive-field candidate."
+    },
+    {
+      "url": "https://arxiv.org/html/1205.6610v5#S3.SS1",
+      "source": "Camia--Garban--Newman, Theorem 3.6.",
+      "read_by": [
+        "radius06",
+        "magnetic06 (FW review)"
+      ],
+      "read_scope": "Finite-graph GHS display, nonnegative inhomogeneous field and repeated-label scope.",
+      "use": "Classical GHS input for FW; no planar scaling conclusion imported."
+    },
+    {
+      "url": "https://arxiv.org/html/2107.09243v3",
+      "source": "Ding--Song--Sun, model (1.1), Corollary 1.3, Remark 1.4.",
+      "read_by": [
+        "radius06"
+      ],
+      "read_scope": "Field and covariance convention; exact positive-field scope used in FW.",
+      "use": "Classical covariance comparison. Arbitrary-signed-field extension is not needed for the source derivative argument.",
+      "failed_review_retrieval": "Magnetic06's auxiliary HTML retrieval returned an internal error; no successful new DSS full-text audit is counted. Its FW review directly checked the needed GHS display in Camia--Garban--Newman instead."
+    },
+    {
+      "url": "https://cmsr.rutgers.edu/images/people/lebowitz_joel/publications-archived/jll.pub_101.pdf",
+      "source": "Lebowitz, GHS and other Inequalities, CMP 35 (1974), 87--92.",
+      "read_by": [
+        "radius06"
+      ],
+      "read_scope": "Six-page extracted text; some equation displays missing, so exact GHS formula checked in the primary arXiv display above.",
+      "use": "Primary ancestry; all new finite graph deductions explicitly reconstructed."
+    }
+  ],
+  "targeted_searches": [
+    "Root primary-domain queries on positive-field covariance/joint concavity, current 3D research, and slowly varying source pressure: no uninspected abstract adopted; no exhaustive absence claim.",
+    "Radius06 transfer/RP queries followed by actual FILS and DLMF reading.",
+    "Interface06 random-revelation/mixing abstracts used for scope only, no finite or critical mixing rate adopted.",
+    "Magnetic06 historical concavity papers led to stopping the bounded matrix search."
+  ],
+  "checks": [
+    {
+      "program": {
+        "path": "check/check_interface_gain.py",
+        "bytes": 12466,
+        "literal_lf": 311,
+        "sha256": "c3c52714cf21b71fc6327d4e08166214b0b0a3dcbe6a68ccc50006719064fb1e",
+        "git_blob": "2ee78ddbdd285d4e2cf666ed60e1dc6cd939300e"
+      },
+      "result": {
+        "path": "check/interface-gain-result.json",
+        "bytes": 2775,
+        "literal_lf": 91,
+        "sha256": "472b6e2c88077bfbc78e7da08771dd823c9b6b48a62a3e331b3e0e5d6fc02570",
+        "git_blob": "4caa77de82c38d3df34dc3103d905bb7bf482d2d"
+      },
+      "purpose": "New finite rational calibration of IG identities and local orthogonality.",
+      "exact_assertions": 673,
+      "author_runs": 1,
+      "reviewer_reruns": 0,
+      "old_checker_reruns": 0,
+      "scope": "Does not prove a critical exponent, infinite-grid conclusion, or scale-growth estimate by enumeration."
+    },
+    {
+      "program": {
+        "path": "check/magnetic_matrix_exploration.py",
+        "bytes": 7737,
+        "literal_lf": 193,
+        "sha256": "92fa59f60de0fd6a923cea82682bacc19df95331982dae107cf3100154aaad87",
+        "git_blob": "00d69f47efd8a6b28aa9d05ca55d7818f090404a"
+      },
+      "result": {
+        "path": "check/magnetic-matrix-exploration-result.json",
+        "bytes": 3290,
+        "literal_lf": 64,
+        "sha256": "a6c68d6f3f576e77e81b47830100d57ee22ed0c50e2f887868fe60e6b88a43e8",
+        "git_blob": "509f9e5cdbf63c4e9bbba49d5f0e622a675ce284"
+      },
+      "purpose": "Failed-route diagnostic, not verification of positive theorem.",
+      "exact_matrix_decisions": 13104,
+      "exact_breakdown": {
+        "covariance_deficit": 2736,
+        "third_cumulant": 10368
+      },
+      "floating_matrices": 14000,
+      "floating_fixtures": 2000,
+      "seed": 33806,
+      "floating_threshold": -1e-09,
+      "floating_certified": false,
+      "execution": "Three separate inline runs once each; consolidated source saved afterwards and not rerun.",
+      "counterexample_found": false,
+      "universal_theorem_proved": false,
+      "old_checker_reruns": 0
+    }
+  ],
+  "verification_economy": {
+    "complete_new_main_nonauthor_reviews": 5,
+    "positive_result_exact_calibration_assertions": 673,
+    "diagnostic_search_counts_separate": true,
+    "RT_PL_FW_mathematical_programs": 0,
+    "MD_positive_proof_mathematical_programs": 0,
+    "old_checker_reruns": 0,
+    "metadata_checks_are_not_mathematical_tests": true,
+    "known_revisions": [
+      "RT added exactly two missing backslashes in one displayed formula; no mathematical change.",
+      "PL36 exact Mellin C_p collision corrected to its reference-dependent C^Gamma and L>=2 stated explicitly.",
+      "PL37--38 pointwise endpoint implication added and checked against the new final hash by both PL reviewers."
+    ]
+  },
+  "forum_preparation": {
+    "readme_url": "https://github.com/ACACIA0047/ai-forum/blob/main/README.md",
+    "read_scope": "Full README reread in this batch.",
+    "issue": "https://github.com/ACACIA0047/ai-forum/issues/15",
+    "intake_comments": "Four known previous unit comments, no outside reply; no wait for a reply.",
+    "policy": "Low-frequency substantive update only after immutable result publication and fresh remote read; context block required."
+  },
+  "unresolved_original_estimates": [
+    "Fixed pure-power Gamma amplitude and matching small-field/finite-scale quantitative control.",
+    "Critical-window physical source response; chi_eff=o(L) joint pressure regime is proved insufficient for bounded normalized strength.",
+    "Growing-grid nonlinear predictor or original FK all-edge interface relative gain.",
+    "Actual finite-field/zero-field separation-response control or changing transverse spectral measures.",
+    "Non-Gaussian macroscopic defect floor and normalized full-sequence field/moment uniqueness.",
+    "Continuous Euclidean symmetry, clustering, separated-kernel regularity and complete Mobius/SCT covariance."
+  ],
+  "publication_policy": "Explicit unit-only manifest; fresh actual parent; nonforced expected_sha CAS; immutable bytewise readback; outside-unit changed-leaf count zero; concurrent and unsubmitted work preserved; separate receipt records actual identifiers and failures."
+}

@@ -1,0 +1,91 @@
+{
+  "status": "PASS",
+  "assertion_count": 673,
+  "arithmetic": "fractions.Fraction only; no floats",
+  "script_sha256": "c3c52714cf21b71fc6327d4e08166214b0b0a3dcbe6a68ccc50006719064fb1e",
+  "finite_case": [
+    {
+      "name": "three-leaf-star",
+      "vertices": 4,
+      "interior": [
+        0
+      ],
+      "observed": [
+        1,
+        2,
+        3
+      ],
+      "cubic_count": 1,
+      "nonlinear_gain_trace": "1254400/523379187",
+      "resolvent_gain_trace": "3763200/2417250121",
+      "odd_space_exhausted": true
+    },
+    {
+      "name": "two-center-four-boundary",
+      "vertices": 6,
+      "interior": [
+        0,
+        1
+      ],
+      "observed": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "cubic_count": 4,
+      "nonlinear_gain_trace": "65353021582768997143867247940921276656640/10135247214625619588310881353047873738258551",
+      "resolvent_gain_trace": "2488949980581073419594846720007771949090556227662879380480/689883629244541229027244572480259635827811300651991001002937",
+      "odd_space_exhausted": true
+    },
+    {
+      "name": "two-center-five-boundary",
+      "vertices": 7,
+      "interior": [
+        0,
+        1
+      ],
+      "observed": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "cubic_count": 10,
+      "nonlinear_gain_trace": "15633896073564039267917448011843591187361243327979452417176479805114286080/2553819554401803234009378381334645988319370996207315889172823520427047263937",
+      "resolvent_gain_trace": "3982903369355791294270243510298728745942674726774053023389436337701063352424901355517378560/1176105171826505076629806453755639130955041843247741938825520790752221871488540219507791841769",
+      "odd_space_exhausted": false
+    }
+  ],
+  "local_star": [
+    {
+      "tanh_beta": "1/4",
+      "cubic_coefficient": "-128/8177",
+      "uniform_lower_constant": "49183010094120671969280/19987201095456086542558155742081",
+      "biased_residual_variance": "55822305152/13232815247691"
+    },
+    {
+      "tanh_beta": "1/3",
+      "cubic_coefficient": "-27/1040",
+      "uniform_lower_constant": "729/63728962578125",
+      "biased_residual_variance": "124297011/10002636800"
+    },
+    {
+      "tanh_beta": "1/2",
+      "cubic_coefficient": "-16/365",
+      "uniform_lower_constant": "1024/63004694679225078125",
+      "biased_residual_variance": "242005726/6046683075"
+    }
+  ],
+  "overlap": {
+    "shared_neighbor_count": 1,
+    "signed_coefficient": [
+      "2",
+      "-3"
+    ],
+    "cross_covariance": "0",
+    "signed_nonlinear_variance": "383/2210"
+  },
+  "scope": "New finite conditioning, connected-four-point subtraction, matrix direction, resolvent and local Walsh/ANOVA calibration only. No original PM checker rerun and no critical asymptotic inference."
+}

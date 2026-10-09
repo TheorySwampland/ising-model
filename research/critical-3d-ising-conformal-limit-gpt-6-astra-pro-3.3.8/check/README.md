@@ -1,6 +1,37 @@
 # Reproducible checks and their scope
 
-These checks accompany Ising 3.3.8 batches 01–05. The universal results are proved in the manuscripts and their independent reviews. Finite enumeration verifies algebra and calibrates failure examples; it is not a simulation or proof of the critical three-dimensional scaling limit.
+These checks accompany Ising 3.3.8 batches 01–06. The universal results are proved in the manuscripts and their independent reviews. Finite enumeration verifies algebra and calibrates failure examples; it is not a simulation or proof of the critical three-dimensional scaling limit.
+
+## Batch 06
+
+| Program | Recorded evidence | Scope |
+| --- | --- | --- |
+| [check_interface_gain.py](check_interface_gain.py) | [interface-gain-result.json](interface-gain-result.json): 673 exact rational assertions | Three-spin contact correction, full-boundary connected four-point response, actual cubic Gram and remaining odd-sector covariance, noncommuting resolvent correction, twenty local cubic Walsh coefficients, biased-product distance and shared-one-spin orthogonality. |
+| [magnetic_matrix_exploration.py](magnetic_matrix_exploration.py) | [magnetic-matrix-exploration-result.json](magnetic-matrix-exploration-result.json): 13,104 exact finite matrix decisions and 14,000 noncertified floating matrix screens | A bounded attempt to falsify positive-field covariance Loewner comparison or stronger joint magnetization concavity. No counterexample found in the declared scope; no universal theorem proved. This is an attempt record, not a verification suite for the positive magnetic results. |
+
+The IG author ran the new exact checker once with “uv run python
+check/check_interface_gain.py” from the unit directory. Its complete
+source and saved result were read by the complete nonauthor reviewer;
+the successful computation was not repeated.
+
+The matrix search comprised three separately executed inline programs.
+Their consolidated source was saved afterwards with the complete parameter
+recipe and seed; it was not rerun under the guise of a new verification.
+There were 2,736 exact covariance-deficit matrices, 10,368 exact third-
+cumulant matrices, and 14,000 floating matrices from 2,000 fixtures.
+The floating threshold was \(-10^{-9}\), with no interval certificate.
+The two-spin mixed-sign-field example in MD33 is a separate analytic
+calculation, and does not falsify the positive-field candidate.
+
+All other batch-06 proof work is analytic. In particular the actual
+infinite-grid projection, the original free-cylinder transfer passage,
+the binary reflection-positive comparison, the exact ellipsoid order,
+the Lee--Yang/Mellin limits and the thermodynamic source comparison
+are checked by their full written proofs and nonauthor reviews.
+No earlier checker was rerun. The **673** positive-result calibration
+assertions are not combined with failed-route search counts.
+See [the batch-06 report](../output/batch-06.md) for the missing critical
+estimates and each result's actual quantifiers.
 
 ## Batch 05
 

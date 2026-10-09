@@ -1,0 +1,64 @@
+{
+  "unit": "Ising 3.3.8",
+  "batch": "06",
+  "date_utc": "2026-10-09",
+  "purpose": "Bounded attempt to find a counterexample to positive-field covariance Loewner comparison or the stronger joint-magnetization-concavity Hessian.",
+  "execution": {
+    "actual_form": "Three separate inline uv run python programs, executed once each before the corresponding source lookup identified the joint-concavity conjecture.",
+    "consolidated_source": "magnetic_matrix_exploration.py",
+    "consolidated_source_execution": "Saved afterwards to reproduce the three searches; not rerun as a new verification.",
+    "older_checker_rerun": false
+  },
+  "model": {
+    "spins": "+/-1",
+    "unnormalized_weight": "product_edges(1+t_e*sigma_i*sigma_j) product_sites(1+u_i*sigma_i)",
+    "coupling_parameter": "t_e=tanh(J_e)",
+    "field_parameter": "u_i=tanh(h_i)",
+    "all_scanned_field_parameters": "nonnegative",
+    "boundary": "finite free graph",
+    "critical_or_infinite_volume_claim": false
+  },
+  "exact_deficit": {
+    "arithmetic": "fractions.Fraction",
+    "graph_sequence": ["edge2", "path3", "triangle3", "star4", "path4", "cycle4"],
+    "uniform_coupling_values": ["1/5", "1/2", "4/5"],
+    "site_field_cartesian_values": ["0", "1/5", "1/2", "4/5"],
+    "tested_matrix": "G-C_h",
+    "matrix_count": 2736,
+    "positive_semidefinite_decisions": 2736,
+    "counterexample_found": false,
+    "method": "Exact symmetric Schur elimination; a zero pivot also requires its remaining row to vanish."
+  },
+  "exact_cubic": {
+    "arithmetic": "fractions.Fraction",
+    "graph_sequence": ["path3", "triangle3", "star4", "path4", "cycle4"],
+    "uniform_coupling_values": ["1/5", "1/2", "4/5"],
+    "site_field_cartesian_values": ["0", "1/5", "1/2", "4/5"],
+    "tested_matrix": "-kappa_h(sigma_i,sigma_j,sigma_k), for each k",
+    "matrix_count": 10368,
+    "positive_semidefinite_decisions": 10368,
+    "counterexample_found": false,
+    "method": "Exact centered third moment and exact symmetric Schur elimination."
+  },
+  "floating_screen": {
+    "arithmetic": "numpy float64; no interval certification",
+    "random_generator": "random.Random(33806), successive choices in the exact graph/edge/site order in the saved source",
+    "seed": 33806,
+    "graph_sequence": ["star5", "complete5", "cycle6_with_chord_0_3", "cube8"],
+    "configuration_per_graph": 500,
+    "configuration_count": 2000,
+    "coupling_choice": [0.02, 0.1, 0.25, 0.5, 0.75, 0.9, 0.99],
+    "field_choice": [0, 0.01, 0.1, 0.4, 0.7, 0.9, 0.99],
+    "matrix_count": 14000,
+    "negative_eigenvalue_threshold": -1e-9,
+    "counterexample_candidate_found": false,
+    "exact_positive_semidefinite_certification": false
+  },
+  "interpretation": {
+    "universal_positive_field_theorem_proved": false,
+    "positive_field_counterexample_found": false,
+    "original_critical_model_estimate_proved_by_scan": false,
+    "disposition": "Stopped this route after locating primary sources that explicitly formulate the stronger joint-concavity statement as a conjecture. Neither stronger nor weaker Loewner statement is used in the batch-06 magnetic proof.",
+    "signed_field_example": "The distinct two-spin mixed-sign example MD33 is proved analytically in the manuscript and was not part of these positive-field scans."
+  }
+}
