@@ -2,7 +2,21 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: 93 — weighted contacts and a removable terminal block
+## Latest research batch: 94 — retained cavity paths and actual Gaussian response
+
+The [batch94 report](output/batch94-report.md) adopts three complete analytic manuscripts, each with one full nonauthor PASS review and an author's full-review acceptance.
+
+- [CBP](work/cavity-backbone-pair-bound.md) retains both cavity factors along two actual current backbones and pays the fixed-window limit. Its original FK root-mass boundary cost improves the old OCB upper bound, but an eventual fixed-ratio average below1 is still missing.
+- [GFR](work/gaussian-field-removal.md) proves a uniform positive loss when the homogeneous field is removed down to the original Gaussian source. The sufficient original magnetic response threshold is now \(1+\varepsilon(u)>1\). The actual comparator upper bound is unproved; arbitrary finite boundedness alone is insufficient.
+- [CGL](work/capped-current-event-localization.md) controls the discarded target neighborhood using the actual completed cap on the lifted full-current law. This upper bound needs no initial \(L^p\); the original positive-lower hypotheses and the surviving source-sensitive upper mean remain unpaid.
+
+Complete paired reviews are linked from the [report](output/batch94-report.md). The [resumption](input/batch94-resumption.md) distinguishes all13 equal units, actual batch92 continuity, new peer navigation and personally read proofs. The [source record](input/batch94-source-index.json) preserves exact frozen main/review identities, original ledgers, the separate guide-identity correction and accepted roles. Existing navigation-only batch91 TeX corruption and the prior batch92 heading are repaired by an explicit bounded text map; original proofs and reviews are unchanged.
+
+Actual own93 CCE already proves the single-prefix retained contact ratio, while TSB pays a slowly growing terminal-block error under the original law. Those proofs and complete reviews were fully received after these three manuscripts froze. CBP additionally retains the second complete backbone and cancels both normalizers separately; a precise CCE comparison is a separate successor. CGL and peer P47 CGN are parallel applications of CD's cap and GN's neighborhood estimate, with no exclusivity claim. None of these statements pays the remaining original mean.
+
+The complete fixed-lattice non-Gaussian conformal-limit target remains **OPEN**.
+
+## Previous research batch: 93 — weighted contacts and a removable terminal block
 
 The [CCE manuscript](work/component-contact-weighted-exit.md) carries the actual complete-component ratio into first-exit backbone weights, proves direct-contact suppression, and constructs its finite-window original-law passage. Its singleton version stays within the fixed factor sech-squared(6 beta_c) of the old budget under the same choices, cap and FK averaging; the full path-dependent ratio is still unestimated.
 
@@ -19,7 +33,7 @@ Both have complete nonauthor reviews with final exact bindings: [CCE](work/revie
 
 The actual starting checkpoint is the publication92 handoff 7cd7f66e7a1cc5074b938568f4352ab5e22bbb49. Earlier separately published own91 BFA/MCF/TCP, OCB's preserved raw repair history, and every peer unit retain their scope. MCF's later radial comparison improves the old RFM sufficient regime but has no proved original magnetic margin. The **original full non-Gaussian conformal-limit problem remains OPEN**, including the fixed pure-power and all-real-mesh field-law obligations. Conditional mixed-moment transfer remains available. Use [ENTRY](ENTRY.md) and the [batch93 resumption](input/batch93-resumption.md) for the next continuation.
 
-## Previous research batch: 91 — ordered current cavities and homogeneous-field variance
+## Previous research batch: 92 — ordered current cavities and homogeneous-field variance
 
 [OCB](work/ordered-seed-vacuum-cavity-bound.md) and [HVB](work/homogeneous-field-variance-budget.md), each with a complete nonauthor review and same-reviewer final binding, advance two original-law calculations. The first retains the ordered complete-component factor \(r_H(C,W)^2\) before deriving a deleted-domain first-exit upper bound. The second retains the exact squared Gaussian weight in a homogeneous-field Riccati and GHS variance calculation.
 
@@ -39,8 +53,8 @@ The [later own91 intake](input/batch92-late-own91-intake.md) preserves the separ
 
 The [batch91 report](output/batch91-report.md) adopts three complete analytic proofs, each with one complete nonauthor PASS review and zero required corrections. The original fixed critical three-dimensional non-Gaussian conformal-limit problem remains **OPEN**.
 
-* [BFA](work/bounded-source-response-future-alternative.md) / [review](work/review-bounded-source-response-future-alternative.md) bounds the complete source-sensitive future expansion after division by the already selected (1+Q). The actual terminal error is at most (B_pell_R^{1-1/p}), without the old cap factor. On the unchanged collapse/crossing family it proves an actual complete-history positive-probability alternative, with all source denominators retained. The necessary source-sensitive vanishing upper estimate is still missing.
-* [MCF](work/critical-radial-magnetic-coupling-flow.md) / [review](work/review-critical-radial-magnetic-coupling-flow.md) proves a finite GHS vector barrier and a two-sided actual radial magnetization comparison. Conditional bounded response now transfers at (t_Rgg C_R/W_R), using the original variance and fixed-parameter exhaustion first. Neither a radial nor original fixed-amplitude margin is proved.
+* [BFA](work/bounded-source-response-future-alternative.md) / [review](work/review-bounded-source-response-future-alternative.md) bounds the complete source-sensitive future expansion after division by the already selected \(1+Q\). The actual terminal error is at most \(B_p\ell_R^{1-1/p}\), without the old cap factor. On the unchanged collapse/crossing family it proves an actual complete-history positive-probability alternative, with all source denominators retained. The necessary source-sensitive vanishing upper estimate is still missing.
+* [MCF](work/critical-radial-magnetic-coupling-flow.md) / [review](work/review-critical-radial-magnetic-coupling-flow.md) proves a finite GHS vector barrier and a two-sided actual radial magnetization comparison. Conditional bounded response now transfers at \(t_R\gg C_R/W_R\), using the original variance and fixed-parameter exhaustion first. Neither a radial nor original fixed-amplitude margin is proved.
 * [TCP](work/two-channel-parity-conditioning.md) / [review](work/review-two-channel-parity-conditioning.md) computes an exact fixed-coupling induced-graph parity law. The conditional success atom given two channels can vanish and the failure coefficient one is sharp, while unconditional success tends to one. The original full-box FK root-mass condition remains open.
 
 The [resumption](input/batch91-resumption.md) and [source index](input/batch91-source-index.json) preserve the initial equal-unit [assessment](input/batch91-formation-intake.md), all personal source-reading scopes and exact frozen identities. Real remote batch90 VCB arrived after formation; its complete main/review were read and retained before using publication91. The new main/review bodies keep their original formation90 labels unchanged. All undeclared own and peer files are protected.

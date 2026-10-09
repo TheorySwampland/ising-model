@@ -2,6 +2,20 @@
 
 Audit date: 2026-10-06. Repository snapshot: **f0b3f4bdf6165b10c6b543626709258e0f2dc13d**. Existing research units were read only. This report is an input audit, not a certification of every inherited proof or a solution of the original problem.
 
+## Batch 94 source and authorship boundary
+
+[Batch94 resumption](../input/batch94-resumption.md) begins at actual main bc175f5bff3d515466877fba44e8a886c1953bf3, reconciles real own92 and reads all13 equal-unit current navigations with explicit report/proof depth. Full subtrees give551 changed leaves since the earlier handoff; the Git compare files cap was not treated as a complete diff. Late adb560… changes only peer333/334 and does not change own frozen proofs.
+
+[CBP](cavity-backbone-pair-bound.md) directly adopts fully read OCB/DV mains and complete reviews. Author boundary and author-side root retain their roles; magnetic performs the whole nonauthor review. [GFR](gaussian-field-removal.md) adopts narrow actual-law HVB, repaired VE and finite MR/LC interfaces, with exact magnetic author/current reviewer source scopes. Root supplied overlap and radius-balance arguments and is not an independent GFR reviewer. [CGL](capped-current-event-localization.md) adopts fully read GN/CD interfaces on the original full-current lift; current authored the checkpoint and root performs its entire independent review.
+
+The [source index](../input/batch94-source-index.json) stores complete exact original ledgers, freezes and author acceptances, binding all six unchanged canonical main/review bodies. Root received all six complete mathematical bodies and explicitly recovered truncated display ranges. This is one complete nonauthor vote per new manuscript and zero new ancestor votes.
+
+GFR ledger v1 assigned the exact remote997-byte guide identity to the old998-byte local copy with an extra LF. Separate v2 corrects only schema/guide reading identity/history; v1 and v2 are both preserved. Root freshly read the exact guide and structurally verified the delta. No mathematical source body or proof changed and no review count increased.
+
+Root's primary reading of ADC1912.07973v4 is complete §5.3, with own VE-review1–180 including its complete Fourier/prefactor repair. The 2026 colored-FK, one-endedness and weak-thinning checks retain their bounded reading scopes; no abstract becomes a missing3D quantitative theorem. Late SSW/joint-certificate/B41 reports are full report reads and future navigation, not hidden premises or full new proof adoption.
+
+The final pre-mutation own guard detected actual own93, then its f5aa2cacc2449ef140ef65afbbece5e847924a1b handoff. [Exact reception](../input/batch94-late-own93-intake.md) distinguishes full CCE/TSB proof/review reads from bounded archive metadata, preserves all1123 existing own leaves, and separates formation93 from adoption94. No proposed stale93 file was written remotely. Peer333 NA report was received at report depth only. All earlier frozen mathematical bytes and actor identities remain exact.
+
 ## Batch 93 source audit — CCE / TSB and a separate native-domain diagnostic
 
 **Status: original target OPEN.** The actual starting handoff is 7cd7f66e7a1cc5074b938568f4352ab5e22bbb49. Complete own-state and guide identities are checked again against the eventual latest publication parent; this source checkpoint is not a claim that remote main stayed fixed.

@@ -2,6 +2,41 @@
 
 Updated: 2026-10-09. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch 94 status — quantitative field-removal gain and retained cavity factors
+
+**Original problem: OPEN.** [CBP](../work/cavity-backbone-pair-bound.md), [GFR](../work/gaussian-field-removal.md) and [CGL](../work/capped-current-event-localization.md) each have one complete nonauthor PASS review, zero mandatory mathematical/scope corrections and full-review author acceptance. [Report](batch94-report.md) and [source record](../input/batch94-source-index.json) delimit every adopted claim.
+
+**Boundary.** The original ordered complete-component cost retains \(r_H(C,W)^2\) until two actual backbones have been exposed. Each graph normalizer cancels its own ratio. DV and fixed-path parity change justify the fixed-window infinite-current limit. The original hard-box root-mass law obeys
+\[
+ Q_{R,T}\ge1-E_{\nu^{\rm f}_{R,T}}b_T^{\rm bb}(K),
+ \qquad b_T^{\rm bb}\le b_T^{\rm old}.
+\]
+A fixed \(c\ge16\) with an eventual all-real-R average below1 remains unproved. A strict finite untruncated example is not a uniform macroscopic margin.
+
+**Magnetic.** In the original full Gaussian normalization,
+\[
+ E_R(u)\le M\Longrightarrow
+ 0<\mathcal L_R(u)\le E_R(u)-\frac{c_*}{(uM)^4},
+ \qquad c_*=\frac{e^{-3}}{11664(C_{\rm sl}K)^3}>0.
+\]
+This uses the paid all-ratio susceptibility bound only in its correct direction. With \(\varepsilon(u)=c_*/(32u^4)\), an eventual \(E_R(u)\le1+\varepsilon(u)\) would imply
+\[
+ \delta_R\ge\frac{3\varepsilon(u)}
+ {u^2[1-\varepsilon(u)]}>0.
+\]
+The actual upper estimate is still missing. Merely bounded \(E_R(u)\) is not sufficient.
+
+**Current response.** On the actual lifted current law,
+\[
+ 0\le I-\mathcal I_{\rm far}
+ \le\min\{m,\Lambda\min(1,16(2L+3)^3\delta_R)\}.
+\]
+The original logarithmic L and cap give \(O(\delta_R^{1-\theta}\log^3(1/\delta_R))\) on the stated collapse family. This discarded-mass upper bound needs no initial \(L^p\), but the old positive-lower premises remain. GN23/SSW20's late original source-weighted response is not paid by separate early-prefix or far-target statements.
+
+Actual own93 CCE already proves the single-prefix retained contact ratio, while TSB pays a slowly growing terminal-block error under the original law. Those proofs and complete reviews were fully received after these three manuscripts froze. CBP additionally retains the second complete backbone and cancels both normalizers separately; a precise CCE comparison is a separate successor. CGL and peer P47 CGN are parallel applications of CD's cap and GN's neighborhood estimate, with no exclusivity claim. None of these statements pays the remaining original mean.
+
+Real remote own92 and all13 equal units were inspected before formation; later peer reports are recorded with their actual reading depth. Root's CBP/GFR contribution prevents independent review of those manuscripts; root reviews only CGL. Frozen history and all raw ledgers survive. Pure-power normalization, full field-law convergence, non-Gaussian limiting amplitude and full OS/Möbius remain open; the existing law-to-Schwartz-moment implication is not reopened.
+
 ## Batch 93 status — contact weights and terminal error separated
 
 **The original target remains OPEN.** [CCE](../work/component-contact-weighted-exit.md) and [TSB](../work/terminal-seed-block-reduction.md) both have complete nonauthor PASS reviews and same-reviewer exact canonical bindings, with zero required raw corrections.
@@ -74,20 +109,18 @@ The [report](batch91-report.md), [late-state intake](../input/batch91-resumption
 
 **Query progress.** [BFA](../work/bounded-source-response-future-alternative.md) proves the exact bounded actual-history balance
 
-[
-mathcal H_E(f)=mathcal H_E(ar T^+)+mathcal H_E(ar A^{
-m sh}-ar B^{
-m src})+arepsilon_R,qquad
-|arepsilon_R|le B_pell_R^{1-1/p}.
-]
+\[
+\mathcal H_E(f)=\mathcal H_E(\bar T^+)+\mathcal H_E(\bar A^{\rm sh}-\bar B^{\rm src})+\varepsilon_R,\qquad
+|\varepsilon_R|\le B_p\ell_R^{1-1/p}.
+\]
 
 The complete absolute future variation is uniformly integrable. On the unchanged original H/IP-H collapse family and positive crossing premise, an actual complete-history event has fixed positive probability and one of the two source-sensitive contributions is positive. It retains four weak prospective source kernels, original free variance and small terminal observer response. It does not prove the family hypotheses, a particular finite-graph occupation, or an individual query discrepancy floor. BFA33's bounded sufficient upper mean remains unproved.
 
-**Magnetic progress.** [MCF](../work/critical-radial-magnetic-coupling-flow.md) gives the finite GHS barrier and actual radial two-sided mean comparison. At (lambda_R=C_R/W_R), (t_R/lambda_R	oinfty) transfers an existing bounded response or fixed-amplitude margin, in either direction, with a noncircular reverse argument. No such margin is obtained. All radial thermodynamic limits precede changing (t,h,R), and the original source normalization is kept.
+**Magnetic progress.** [MCF](../work/critical-radial-magnetic-coupling-flow.md) gives the finite GHS barrier and actual radial two-sided mean comparison. At \(\lambda_R=C_R/W_R\), \(t_R/\lambda_R\to\infty\) transfers an existing bounded response or fixed-amplitude margin, in either direction, with a noncircular reverse argument. No such margin is obtained. All radial thermodynamic limits precede changing \((t,h,R)\), and the original source normalization is kept.
 
-**Boundary progress.** [TCP](../work/two-channel-parity-conditioning.md) disproves a universal conditional parity-success atom on its induced fixed-coupling family and proves the old failure coefficient one sharp there. Its unconditioned cost tends to zero, so it does not refute the growing full-box root-mass target. Existing VCB's (Q_{R,cR}ge q_0>0) condition remains the actual unpaid geometric estimate.
+**Boundary progress.** [TCP](../work/two-channel-parity-conditioning.md) disproves a universal conditional parity-success atom on its induced fixed-coupling family and proves the old failure coefficient one sharp there. Its unconditioned cost tends to zero, so it does not refute the growing full-box root-mass target. Existing VCB's \(Q_{R,cR}\ge q_0>0\) condition remains the actual unpaid geometric estimate.
 
-Late P45 CE's current-event error (ell_R[1+log(3/ell_R)]) is paid without the additional IP-H moment; it applies to the (chi-f) comparison, not automatically to BFA's different future error. Its inverse shifted-source weighted event mean is still open. The original target remains **OPEN**: fixed pure power, all-real-mesh field-law convergence, non-Gaussian limiting amplitude, full OS/clustering and Möbius/SCT. The existing mixed-moment transfer remains available after the required field law.
+Late P45 CE's current-event error \(\ell_R[1+\log(3/\ell_R)]\) is paid without the additional IP-H moment; it applies to the \(\chi-f\) comparison, not automatically to BFA's different future error. Its inverse shifted-source weighted event mean is still open. The original target remains **OPEN**: fixed pure power, all-real-mesh field-law convergence, non-Gaussian limiting amplitude, full OS/clustering and Möbius/SCT. The existing mixed-moment transfer remains available after the required field law.
 
 ## Batch 90 status — a proved event comparison, with the fixed-ratio probability still open
 

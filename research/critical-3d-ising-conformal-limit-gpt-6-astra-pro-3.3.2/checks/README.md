@@ -1,5 +1,17 @@
 # Reproducible finite mathematical checks
 
+## Batch 94 verification boundary
+
+The [CBP complete review](../work/review-cavity-backbone-pair-bound.md) covers all277 LF, CBP1–24 and all unnumbered claims: unequal-graph switching with actual integer counts, both inspection sets, both cavity cancellations, last-target sum at most1, genuine old-component inclusion, fixed-path source denominator cancellation and ordered fixed-window limits. Verdict PASS; zero mandatory changes.
+
+The [GFR complete review](../work/review-gaussian-field-removal.md) covers all335 LF, GFR1–27 and all unnumbered claims: finite nonnegative field path, actual covariance floor, full summable-source/volume limits, all-translate Gaussian overlap, corrected exponent-two susceptibility input, explicit radius and constants, and finite Lee–Yang/Jensen conversion. Verdict PASS; zero mathematical/scope changes. The separate v1-to-v2 guide identity correction is accepted with both raw versions preserved.
+
+The [CGL complete review](../work/review-capped-current-event-localization.md) covers all160 LF and CGL1–10: full-current lift, possibly non-record-measurable Bad event, CD pathwise completed cap, GN neighborhood mass, optional initial moment, unchanged logarithmic radius and surviving original hypotheses. Verdict PASS; zero mandatory changes. It does not cap a predictable compensator or replace the residual second source law.
+
+Each author read and accepted the entire actual review. Root's source record states personally read scopes and recovered display truncations; root does not add independent CBP/GFR votes. Six canonical mathematical bodies must match their exact frozen SHA/Git/byte/LF identities.
+
+All verification in this batch is analytic reconstruction or text/JSON/identity/tree/ref bookkeeping. **No mathematical program, simulation, enumeration, symbolic/formal checker or inherited mathematical helper ran.** The navigation-only batch91 TeX and stale heading repairs have exact before/after strings restricted to their old sections. Final latest-main protection and whole actual-commit file readback are recorded separately after publication.
+
 ## Batch 93 verification — CCE / TSB
 
 The new manuscripts have **two complete nonauthor mathematical reviews, one per manuscript**, followed by each same reviewer's fresh four-object exact binding. CCE author global_frontier is reviewed by current_core; TSB authors root and energy_bridge are reviewed by global_frontier. CCE's source/earlier diagnostic exposure and TSB reviewer's OCB/ABP/CCE author roles are explicitly disclosed. These roles, coordinator reads, source intakes and immutable saves are not extra votes.
