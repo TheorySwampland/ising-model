@@ -2,6 +2,14 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
+## SX/STA 接续：signed-source 延拓与真实切片幅度限制
+
+[SX](../work/signed-source-budgets-and-countable-observers.md)及[完整审稿](../work/review-signed-source-budgets-and-countable-observers.md)在原SQ家族、原V和实际Gaussian记录下区分signed方差与绝对源包络，以r²min(1+t,q_I)log(e min(1+t,q_I))支付完整signed随机平方。固定A>1扩大core可加入倍增远端点列的任意确定子集，真正可数且全部有限强度一致；任意无限I、无预算UI与A=1未付。旧BW/SWQ/FUI等原属保留。
+
+[STA](../work/actual-inverse-cost-of-the-sliced-odd-trial.md)及[完整审稿](../work/review-actual-inverse-cost-of-the-sliced-odd-trial.md)保留原completed jμ、ST切片映射与两个残余响应，以旧ST18真实费用下界及CGP/CT空间尾给逆费用上界，并导出正捕获的有效支撑必要条件。λ_R/R²→0及同族uniform初始Lp明确分开；原pure-power Gaussian第二矩仅给条件性切片衰减，不能成为原目标反证。
+
+SX作者new_unit_intake，STA作者root/transport；两稿foundation完整非作者PASS，数学/范围必改0，SX一类显示修訂另存v2且31件v1全部保留。root完整main/review624LF、own114/primary intake140LF，总764LF，0独审票；三份primary另选读91解析行。七冻包236件、四规范原串；[报告](continuation-signed-source-and-sliced-trial-2026-10-09.md)、[审计](../input/signed-source-and-sliced-trial-source-audit.md)、[manifest](../input/signed-source-and-sliced-trial-source-manifest.json)、[来源索引](../input/signed-source-and-sliced-trial/README.md)、[上一批实际回执](../input/signed-source-and-sliced-trial/log-spatial-budgets-publication-receipt.json)保留全部证据。own114与BW逐公式比较不作优先判断；primary局部IIC/条件共形不替代原全mesh唯一非Gaussian场。原题OPEN，全部并发内容保留。
+
 ## LG/FUI/BW 接续：对数目标费用与空间四阶矩预算
 
 [LG](../work/logarithmic-target-cost-and-joint-root-tails.md)及[完整审稿](../work/review-logarithmic-target-cost-and-joint-root-tails.md)在原proper Q上将FF/SO/RM目标代价二矩与目标加权根二矩改进为ℓ_R²和λ_R²ℓ_R²，付保留w/(1+C)的空间/core/clock联合有限费用尾；原临界Simon下界与GW Gaussian倾斜保留旧属。λ量级core、λℓ费用及原δ_RM=3−c条件均在。

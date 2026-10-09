@@ -1,0 +1,277 @@
+{
+  "unit": "Ising 3.3.3",
+  "kind": "Fixed-parent reception of unchanged frozen manuscripts, complete reviews and bounded intakes",
+  "initial_head": "2b63a3ed6ada2947a7ee7d42574695effad34a52",
+  "initial_true_tree": "84d89f9b36e9ae0ede0fcbf7d26d4c336d692e8d",
+  "read_at": "2026-10-09 07:23:39 UTC",
+  "commit_parents": [
+    "601aac3804579cd5739063b1ae66197deb2ac26f"
+  ],
+  "tree_entries": 10929,
+  "tree_truncated": false,
+  "leaf_count": 10103,
+  "concurrency_comparison_commit": "2b63a3ed6ada2947a7ee7d42574695effad34a52",
+  "changes": [],
+  "changed_paths": 0,
+  "same_unit_changed_paths": 0,
+  "root_reception": {
+    "complete_main_and_review_LF": 624,
+    "complete_intake_LF": 140,
+    "total_LF": 764,
+    "new_root_review_votes": 0,
+    "root_author_STA_LF": 171,
+    "scopes": [
+      {
+        "work": "SX-v2",
+        "main": 228,
+        "review": 107,
+        "role": "complete adoption; root direction only, no proof/repair contribution"
+      },
+      {
+        "work": "STA",
+        "main": 171,
+        "review": 118,
+        "role": "root and transport joint authors; root complete coauthor reading and reception of independent foundation review, zero self-review vote"
+      },
+      {
+        "work": "own114 FWQ bounded intake",
+        "LF": 76,
+        "new_review_votes": 0
+      },
+      {
+        "work": "current-primary bounded intake",
+        "LF": 64,
+        "new_review_votes": 0
+      }
+    ],
+    "root_primary_selected_parse_lines": 91,
+    "source_counts_not_added_due_distinct_readers": true,
+    "new_root_full_upstream_reading_claimed": false
+  },
+  "review_roles": [
+    {
+      "work": "SX-v2",
+      "authors": [
+        "new_unit_intake"
+      ],
+      "reviewer": "foundation_audit",
+      "verdict": "PASS",
+      "mandatory_corrections": 0,
+      "resolved_display_correction_classes": 1,
+      "upstream_roles_disclosed": true
+    },
+    {
+      "work": "STA",
+      "authors": [
+        "root",
+        "transport_review"
+      ],
+      "reviewer": "foundation_audit",
+      "verdict": "PASS",
+      "mandatory_corrections": 0,
+      "upstream_roles_disclosed": true
+    }
+  ],
+  "bounded_reading": {
+    "SX_author": {
+      "fresh_complete_source_LF": 311,
+      "fresh_selected_source_LF": 353,
+      "retained_disjoint_source_LF": 1130,
+      "v1_files": 31,
+      "v2_files": 5,
+      "display_changed_lines": 15,
+      "mathematical_scope_changes": 0
+    },
+    "SX_review": {
+      "preparation_files": 24,
+      "preparation_fresh_complete_LF": 597,
+      "preparation_fresh_selected_LF": 317,
+      "preparation_retained_disjoint_LF": 760,
+      "posthandoff_full_reading_operations_LF": 977,
+      "posthandoff_selected_reading_operations_LF": 144,
+      "distinct_old_source_union_LF": 2129,
+      "candidate_LF_separate": 228,
+      "shared_exact_source_strings": 6
+    },
+    "STA_authors": {
+      "transport_fresh_complete_source_LF": 784,
+      "transport_fresh_selected_source_LF": 210,
+      "transport_retained_disjoint_source_LF": 1264,
+      "actual_immutable_GETs": 3,
+      "root_fresh_source_LF": 966,
+      "root_original_problem_LF": 18,
+      "root_retained_WS_LF": 314,
+      "root_draft_complete_LF": 171,
+      "root_repaired_initial_truncated_draft_range": "81-137 explicitly reread before full claim",
+      "source_fixed_ref": "26cf718ba10c3d7a97f0281d861892d960b69654",
+      "scope": "OT normalization and ST map/diagonal lower bound remain old ownership; root/transport jointly authored the new completed-measure combination"
+    },
+    "STA_review": {
+      "preparation_files": 29,
+      "preparation_fresh_complete_source_LF": 1195,
+      "preparation_fresh_selected_source_LF": 341,
+      "posthandoff_new_complete_CT_LF": 243,
+      "posthandoff_new_selected_CT_review_LF": 168,
+      "posthandoff_source_reading_operations_LF": 687,
+      "posthandoff_overlaps_LF": 276,
+      "distinct_old_source_union_LF": 1947,
+      "candidate_LF_separate": 171,
+      "shared_exact_source_strings": 8,
+      "CT_review_limits": "only1-127 and256-296, not newly complete"
+    },
+    "own114": {
+      "files": 34,
+      "actual_immutable_GETs": 6,
+      "fixed_ref": "0f25cbf2d19e18b625b3823f083b3bd8122acdd8",
+      "true_tree": "e5ab91484032aaa08adae26e0c2c4dfe61db59bd",
+      "fresh_complete_four_FWQ_bodies_LF": 551,
+      "fresh_complete_BW_LF": 211,
+      "total_fresh_complete_LF": 762,
+      "retained_disjoint_LF": 413,
+      "new_review_votes": 0,
+      "version_scope": "four original FWQ objects only; canonical LF3-4 exact inverse; no invented v2",
+      "comparison": "same BW5/FWQ6 row bound; FWQ explicit square constants separate; old BW A>1 class includes cubes, no priority claim"
+    },
+    "current_primary": {
+      "files": 5,
+      "fresh_system1_queries": 18,
+      "returned_refs": 160,
+      "whole_paper_reading_claimed": false,
+      "round2_truncation_not_promoted": true,
+      "new_review_votes": 0,
+      "memo_LF": 64,
+      "scope": "version-specific abstracts or selected primary passages; d>=4/long-range/hierarchical/GFF/bootstrap not identified with nearest-neighbor3d; failed search is not absence theorem",
+      "root_selected_parse_lines": 91,
+      "root_ranges": [
+        {
+          "source": "2406.15243v2",
+          "ranges": [
+            [
+              50,
+              61
+            ],
+            [
+              106,
+              136
+            ],
+            [
+              371,
+              389
+            ]
+          ],
+          "lines": 62
+        },
+        {
+          "source": "2404.05700v2",
+          "ranges": [
+            [
+              163,
+              180
+            ],
+            [
+              220,
+              223
+            ]
+          ],
+          "lines": 22
+        },
+        {
+          "source": "1501.01776v4",
+          "ranges": [
+            [
+              171,
+              177
+            ]
+          ],
+          "lines": 7
+        }
+      ]
+    },
+    "limits": "SX original defect/family and signed centering retained; STA actual completed finite measure and independent uniform initial-Lp assumption retained. No native positive amplitude or fixed-pure-power unique conformal field payment."
+  },
+  "original_goal": "OPEN",
+  "new_complete_review_votes": 2,
+  "new_root_review_votes": 0,
+  "mathematical_programs": 0,
+  "received_helpers_executed": 0,
+  "external_messages_sent": 0,
+  "navigation_base_identities": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/ENTRY.md",
+      "index": 344,
+      "actual_parent": "2b63a3ed6ada2947a7ee7d42574695effad34a52",
+      "before": {
+        "bytes": 120443,
+        "LF": 330,
+        "CR": 0,
+        "sha256": "cc5c4c5c2b36605d52f2ff3a8ad5304b9042dfb4c017852a61306b049c5ac083",
+        "git_blob": "6e2b6867b1a1e1a6d9cd853c0ac3ee6f4051712a"
+      },
+      "after": {
+        "bytes": 121749,
+        "LF": 332,
+        "CR": 0,
+        "sha256": "b6d9f20906ef79c089e61611d6c7872b97bd42df659842a1e9cb0c2513ecee0c",
+        "git_blob": "76dde1181b99b27e3fcee150f52e809e6c9ba482"
+      },
+      "inverse_exact": true,
+      "local_matches_last_verified_published_body": true,
+      "all_current_remote_bytes_preserved": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/README.md",
+      "index": 855,
+      "actual_parent": "2b63a3ed6ada2947a7ee7d42574695effad34a52",
+      "before": {
+        "bytes": 337711,
+        "LF": 2978,
+        "CR": 0,
+        "sha256": "2f33ddf181f790302bbf81c22e5e14a427102b1abda4e0d960566dd2822aa341",
+        "git_blob": "7314fdd7b801a4000110c1e0f2b2c4176dfee356"
+      },
+      "after": {
+        "bytes": 339603,
+        "LF": 2986,
+        "CR": 0,
+        "sha256": "9d2ed80831d163e229cd70e74ec85e43cfe059104f8428567999fd7d3ce36864",
+        "git_blob": "130dfb27156a918e7d64af3fd0c9639a7c26427a"
+      },
+      "inverse_exact": true,
+      "local_matches_last_verified_published_body": true,
+      "all_current_remote_bytes_preserved": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md",
+      "index": 294,
+      "actual_parent": "2b63a3ed6ada2947a7ee7d42574695effad34a52",
+      "before": {
+        "bytes": 473970,
+        "LF": 5634,
+        "CR": 0,
+        "sha256": "c4a1f7f50e9a759ed4cd649b27919fc9ece53708c05aa7ba698204c0d930eb00",
+        "git_blob": "8bec2ac03c2d6ef6ddf46dedeba06e2b3ac0d339"
+      },
+      "after": {
+        "bytes": 475879,
+        "LF": 5642,
+        "CR": 0,
+        "sha256": "cd7b9e788a69f540b9cf5df7e3a4b59c2cfb75265e4f9c3f343aebc2f148a6fb",
+        "git_blob": "7e295794b1d5e10378b86810f196ce06d6ecd58d"
+      },
+      "inverse_exact": true,
+      "local_matches_last_verified_published_body": true,
+      "all_current_remote_bytes_preserved": true
+    }
+  ],
+  "concurrency": "The same-unit backend remains active. No stop is inferred. Every undeclared remote leaf must remain exact.",
+  "local_preparation_incidents": [],
+  "initial_read_history": [
+    {
+      "file": "signed-trial-frontiers-preparation-parent.json",
+      "head": "2b63a3ed6ada2947a7ee7d42574695effad34a52",
+      "true_tree": "84d89f9b36e9ae0ede0fcbf7d26d4c336d692e8d",
+      "scope": "actual complete true tree and3 fixed navigation GETs;0 changed paths versus fully verified preceding publication; no backend stop inference"
+    }
+  ],
+  "next_action": "Refresh actual true parent and baselines; non-force conditional CAS; verify every immutable complete body before creating an actual receipt."
+}

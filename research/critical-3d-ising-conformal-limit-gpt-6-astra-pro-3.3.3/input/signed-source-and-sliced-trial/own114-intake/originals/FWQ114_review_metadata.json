@@ -1,0 +1,392 @@
+{
+  "schema": "ising333-independent-review-source-and-freeze-v1",
+  "review": "FWQ-v1 complete nonauthor review",
+  "repository": "ACACIA0047/ising-model",
+  "logical_directory": "review-finite-window-regression-moments/",
+  "intended_main": "review-full-target-linear-square-in-logarithmic-windows.md",
+  "intended_metadata": "source-and-freeze.json",
+  "prepared_utc": "2026-10-09 06:44:34 UTC",
+  "status": "Mathematical review complete: PASS; 0 mandatory corrections. Pair is prepared; creation and full exact readback must complete before final handoff.",
+  "reviewer": "/root/retained_profile_continuation",
+  "author": "/root/review_native_initial_cost",
+  "verdict": {
+    "result": "PASS",
+    "mandatory_mathematical_corrections": 0,
+    "mandatory_scope_normalization_limit_corrections": 0,
+    "new_FWQ_independent_review_votes": 1,
+    "new_ancestor_review_votes": 0
+  },
+  "independence": {
+    "author_reported_freeze_utc": "2026-10-09 06:33:52 UTC",
+    "first_actual_new_proof_fetch_start_utc": "2026-10-09 06:36:40 UTC",
+    "first_actual_new_proof_fetch_end_utc": "2026-10-09 06:36:41 UTC",
+    "before_freeze": "Task topic only; no new FWQ proof/draft/construction/repair seen or supplied.",
+    "root_role": "Task and source/scope navigation only, no new FWQ proof contribution.",
+    "reviewer_ancestor_roles": "Author WTC and PAT; coauthor PFT/UT/CS; earlier independent-review roles including IFP. No new ancestor certification or vote.",
+    "author_history": "NI authored IFP and previously independently reviewed UT/WTC/CS/SWQ; source role history is kept separate from sole FWQ authorship.",
+    "NLC_OC": "Reviewer authored old NLC/OC in a different experiment. It is not a premise here.",
+    "prior_exploration_exposure": "Before FWQ handoff the reviewer discussed an unpreserved exploratory FKG/quotient comparison. Root corrected per-output D(z) language: the asserted comparison needs original-output averaging, not a fixed global delta bound at each output. Reviewer accepted correction; neither this exploration nor an unsupported per-output inequality enters FWQ or this review. It was not supplied as a FWQ proof step.",
+    "author_corrections_requested": [],
+    "no_received_helper_or_mathematical_program": true
+  },
+  "author_objects": [
+    {
+      "logical_name": "finite-window-regression-moments/full-target-linear-square-in-logarithmic-windows.md",
+      "identity": {
+        "UTF8Bytes": 17454,
+        "LF": 256,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "eabd64355a6ef46a5a64322d1c9fcfafaf0ed05a8e5a14af6f67eb57df38840e",
+        "gitBlobSHA1": "4ed3d4fdf67a2f17d864eb5d7be48b3ea7753f7e"
+      },
+      "first_fetch": "06:36:40–06:36:41 UTC",
+      "read_scope": "whole 1–256 LF; FWQ1–24 and all unnumbered claims, proof and boundaries",
+      "original_blob": "4ed3d4fdf67a2f17d864eb5d7be48b3ea7753f7e"
+    },
+    {
+      "logical_name": "finite-window-regression-moments/source-and-freeze.json",
+      "identity": {
+        "UTF8Bytes": 24413,
+        "LF": 537,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "18871a37fac4373810bf01a3264f5eb8be14097f18a745fb81ba7116a2fe17d9",
+        "gitBlobSHA1": "69b6eb6b45d56c8232f6682dc0a414d0dc2bb69d"
+      },
+      "first_fetch": "06:36:40–06:36:41 UTC",
+      "read_scope": "whole 1–537 LF, including source-reading distinctions and identity protocol; author reading claims remain author's history rather than this reviewer's reads",
+      "original_blob": "69b6eb6b45d56c8232f6682dc0a414d0dc2bb69d"
+    }
+  ],
+  "review_main": {
+    "identity": {
+      "UTF8Bytes": 18545,
+      "LF": 135,
+      "CR": 0,
+      "trailingLF": true,
+      "SHA256": "e728322a06bf5188920071b6df1951c809fceda51ebe9e4e735fc696cb3f67bb",
+      "gitBlobSHA1": "2bdd1ca7c990daba9b9e3ccc44a15f179204e57c"
+    },
+    "scope": "Complete FWQ1–24 plus all unnumbered proof, constants, original-law and limit claims",
+    "self_read": "Full exact stored string will be printed and read before creation; final handoff reports actual full remote readback, not this planned action."
+  },
+  "source_summary": {
+    "new_whole_source_LF": 901,
+    "new_selected_source_LF": 232,
+    "new_whole_sources": 5,
+    "new_selected_sources": 2,
+    "author_main_LF": 256,
+    "author_metadata_LF": 537,
+    "primary_scope_separate": true,
+    "no_recursive_full_ancestor_audit": true,
+    "tree_scope": "Source paths fetched at exact refs and API sha matched self-computed Git blobs. No full-tree fetch by this reviewer; tree counts in author metadata are only reported author observations.",
+    "retained": "Historical own authorship/prior review roles are retained but are not quantified here as freshly read source lines. No inaccessible or merely remembered body is counted.",
+    "binding_only": "No extra source body is counted as a proof input solely from an author ledger/hash. SWQ/CS/annular are author overlap mentions, not newly fetched or newly re-audited prerequisites here."
+  },
+  "sources": [
+    {
+      "key": "NQ",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/supported-source-quadratics-in-near-complete-records.md",
+      "ref": "d52d55600b8c7fb810ba9b6d0dac05c7bffeb707",
+      "identity": {
+        "UTF8Bytes": 16789,
+        "LF": 241,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "68d2d5aeea6661e84f9124c6d9a18e2c1406069f022e782901d33d4dbdf9251c",
+        "gitBlobSHA1": "3dc3e58b01b452380478274d0779e00ef1ea28dc"
+      },
+      "path_sha_from_fetch_file": "3dc3e58b01b452380478274d0779e00ef1ea28dc",
+      "path_sha_matches_computed": true,
+      "read_scope": {
+        "mode": "fresh whole",
+        "lines": [
+          [
+            1,
+            241
+          ]
+        ],
+        "retained_whole_history_claimed_as_fresh": false,
+        "review_vote_added": 0
+      },
+      "use": "Direct FWQ8 prerequisite: supported-target square, actual projections, precise NQ26 fourth-moment remainder. Full proof reconstructed at needed scope."
+    },
+    {
+      "key": "NQR",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-supported-source-quadratics-in-near-complete-records.md",
+      "ref": "d52d55600b8c7fb810ba9b6d0dac05c7bffeb707",
+      "identity": {
+        "UTF8Bytes": 20263,
+        "LF": 138,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "1beb2430bc32bd512cb05ba98463c180f8bfdcd45ebdbe94310f6981f9823853",
+        "gitBlobSHA1": "129b91adf5924d5589c6d8a8f93dc08aab0057ff"
+      },
+      "path_sha_from_fetch_file": "129b91adf5924d5589c6d8a8f93dc08aab0057ff",
+      "path_sha_matches_computed": true,
+      "read_scope": {
+        "mode": "fresh whole",
+        "lines": [
+          [
+            1,
+            138
+          ]
+        ],
+        "retained_whole_history_claimed_as_fresh": false,
+        "review_vote_added": 0
+      },
+      "use": "Complete existing NQ review read for exact proof/limit/role scope, not accepted merely from PASS and not a new ancestor vote."
+    },
+    {
+      "key": "NC",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/near-complete-windows-and-centered-hessian.md",
+      "ref": "d52d55600b8c7fb810ba9b6d0dac05c7bffeb707",
+      "identity": {
+        "UTF8Bytes": 16908,
+        "LF": 207,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "c5d967b5492f65a9a04d77bb568b68784a1f9fc21d8a82b4cff8952907ad14ec",
+        "gitBlobSHA1": "73d3a18d6b984cc281053e5d278edc95411a10a1"
+      },
+      "path_sha_from_fetch_file": "73d3a18d6b984cc281053e5d278edc95411a10a1",
+      "path_sha_matches_computed": true,
+      "read_scope": {
+        "mode": "fresh whole",
+        "lines": [
+          [
+            1,
+            207
+          ]
+        ],
+        "retained_whole_history_claimed_as_fresh": false,
+        "review_vote_added": 0
+      },
+      "use": "Direct ancestry of NQ: same-record centered variance interval and compact/tail near-complete theorem. Full proof read."
+    },
+    {
+      "key": "NCR",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-near-complete-windows-and-centered-hessian.md",
+      "ref": "d52d55600b8c7fb810ba9b6d0dac05c7bffeb707",
+      "identity": {
+        "UTF8Bytes": 18931,
+        "LF": 127,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "7ef77383382cafdef1783216b905329be9c9e5ccd6efc0192eae704414c69b7d",
+        "gitBlobSHA1": "ff8669c7b59b258a6beeeaacd521d7be30c7b9e0"
+      },
+      "path_sha_from_fetch_file": "ff8669c7b59b258a6beeeaacd521d7be30c7b9e0",
+      "path_sha_matches_computed": true,
+      "read_scope": {
+        "mode": "fresh whole",
+        "lines": [
+          [
+            1,
+            127
+          ]
+        ],
+        "retained_whole_history_claimed_as_fresh": false,
+        "review_vote_added": 0
+      },
+      "use": "Complete existing NC review and its source/author limitations; not a new ancestor vote."
+    },
+    {
+      "key": "UT",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-enveloped-target-prediction.md",
+      "ref": "2bd4c2b930c9c569578b71212c6008ee6e812621",
+      "identity": {
+        "UTF8Bytes": 27382,
+        "LF": 296,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "183c3a24ff5d04baad8e7856f3f1b027f83b025edce0eacc9c72ff5a95de623c",
+        "gitBlobSHA1": "faaa9030bd35e5f8d8acdb77a4f0676ef77a9512"
+      },
+      "path_sha_from_fetch_file": "faaa9030bd35e5f8d8acdb77a4f0676ef77a9512",
+      "path_sha_matches_computed": true,
+      "read_scope": {
+        "mode": "fresh selected",
+        "lines": [
+          [
+            1,
+            95
+          ]
+        ],
+        "retained_whole_history_claimed_as_fresh": false,
+        "review_vote_added": 0
+      },
+      "use": "Original SQ and IR assumptions, deterministic joint target/mask theorem UT4, full-bulk distinction, original source normalization. Reviewer is an old coauthor."
+    },
+    {
+      "key": "AE",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-strength-even-quadratic-prediction.md",
+      "ref": "2bd4c2b930c9c569578b71212c6008ee6e812621",
+      "identity": {
+        "UTF8Bytes": 18373,
+        "LF": 273,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "d4d13349a6a5b51f2ac2a12702a672446cd151fa2db4f7cd2aa6cee8341b06be",
+        "gitBlobSHA1": "a04e9632cebdb79ef0a0a40aebec0cf744fced4e"
+      },
+      "path_sha_from_fetch_file": "a04e9632cebdb79ef0a0a40aebec0cf744fced4e",
+      "path_sha_matches_computed": true,
+      "read_scope": {
+        "mode": "fresh selected",
+        "lines": [
+          [
+            19,
+            155
+          ]
+        ],
+        "retained_whole_history_claimed_as_fresh": false,
+        "review_vote_added": 0
+      },
+      "use": "Original all-real calibration, actual full predictor, signed exponential proxy, spectral moments and square interpolation. Selected read, no claim of full fresh AE or its review."
+    },
+    {
+      "key": "WTC",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-tail-posterior-tensors-in-partial-windows.md",
+      "ref": "2bd4c2b930c9c569578b71212c6008ee6e812621",
+      "identity": {
+        "UTF8Bytes": 15245,
+        "LF": 188,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "c11d36a21448c5e5eb0ac1cae7ca120daf0666bd36d631aa3b43a690bb395c6f",
+        "gitBlobSHA1": "7185f34148c9a05eb62da55e5a2cb585528b46a0"
+      },
+      "path_sha_from_fetch_file": "7185f34148c9a05eb62da55e5a2cb585528b46a0",
+      "path_sha_matches_computed": true,
+      "read_scope": {
+        "mode": "fresh whole",
+        "lines": [
+          [
+            1,
+            188
+          ]
+        ],
+        "retained_whole_history_claimed_as_fresh": false,
+        "review_vote_added": 0
+      },
+      "use": "Same-record target split, original omitted-source bound WTC15, source/observer limits, Gaussian-tail scope and attribution. Reviewer is original author, no independent ancestor vote."
+    }
+  ],
+  "primary_sources": [
+    {
+      "title": "A New Correlation Inequality for Ising models with external fields",
+      "authors": "Jian Ding, Jian Song, Rongfeng Sun",
+      "version": "arXiv:2107.09243v3, 28 March 2022",
+      "url": "https://arxiv.org/html/2107.09243v3",
+      "author_link_url": "https://arxiv.org/pdf/2107.09243v3",
+      "tools": [
+        "mcp__codex_apps__search_service_web_run"
+      ],
+      "tool_refs": [
+        "turn809view0",
+        "turn810view0"
+      ],
+      "returned_ranges": [
+        [
+          0,
+          161
+        ],
+        [
+          197,
+          337
+        ]
+      ],
+      "actual_selected_mathematical_read_ranges": [
+        [
+          24,
+          84
+        ],
+        [
+          263,
+          286
+        ]
+      ],
+      "mode": "fresh selected; finite setup, theorem/corollary statements and both short covariance-corollary derivations",
+      "use_own_paraphrase": "For finite ferromagnetic Ising models, arbitrary real external fields do not increase an entrywise spin covariance beyond its zero-field value. Combined with FKG and absolute coefficients, this is the signed exponential proxy used in FWQ.",
+      "not_claimed": [
+        "No fresh full-paper audit",
+        "No fresh complete finite induction audit",
+        "No PDF pixel reading",
+        "No hash of complete primary HTML/PDF",
+        "No external-field monotonicity in a scalar field strength"
+      ],
+      "archive_policy": "Only URL/version/refs/ranges and this short paraphrase are persisted. No long primary return/body is embedded. Renderer date is not treated as a new arXiv version."
+    }
+  ],
+  "coverage": [
+    {
+      "tags": "FWQ1–5",
+      "result": "Original q,V,lambda and one actual output law; two distinct target covariance vectors; coercive normal equations; empty set conventions."
+    },
+    {
+      "tags": "FWQ12–15",
+      "result": "Bipartite finite-energy covariance floor c_beta=sech²(6beta_c)/2; correct absolute-coefficient DSS proxy; original row sum; O(1+L²) IR shells."
+    },
+    {
+      "tags": "FWQ16–19 and FWQ6",
+      "result": "Exact variance-sensitive scalar fourth moment including 16 constant; projection difference v<=rV; deterministic signal/noise coefficients and independent proxies; all finite strengths."
+    },
+    {
+      "tags": "FWQ20–21 and FWQ7",
+      "result": "Supported proxy via k in [0,1]; fourth moment 16ell²V²; centered square constant 32ell sqrt(eta)+2eta."
+    },
+    {
+      "tags": "FWQ8–11",
+      "result": "Actual full read of NQ/NC and their complete reviews; original same-SQ defect-zero branch; deterministic finite-window subclass; constants doubled correctly."
+    },
+    {
+      "tags": "FWQ22–24",
+      "result": "Discrete Mills tail with floor L>=1; coordinate union bound; original positive source-tail bound; bounded floor exponent correction; R^(-zeta)log R fourth budget."
+    },
+    {
+      "tags": "Unnumbered limits and boundaries",
+      "result": "Genuine finite free boxes before fixed-R source restoration, actual finite observation covariance and original normalizers, then same SQ; no adaptive/window-time random sup, t=infinity record, general unbounded-observer UI, quotient substitution or native positive floor."
+    }
+  ],
+  "execution": {
+    "mathematical_programs": 0,
+    "numerical_enumerations": 0,
+    "simulations": 0,
+    "received_helper_executions": 0,
+    "shell_calls": 0,
+    "filesystem_calls": 0,
+    "path_tree_ref_or_forum_mutations": 0,
+    "permitted_new_writes": "Exactly two independent reviewer orphan blobs only.",
+    "identity_method": "Previously self-authored UTF-8/SHA256/SHA1 Git-blob JavaScript routine retained in PCC_hash_source, evaluated only on strings for administrative identities; not received author helper.",
+    "identity_routine_identity": {
+      "UTF8Bytes": 2578,
+      "LF": 0,
+      "CR": 0,
+      "trailingLF": false,
+      "SHA256": "0c3653ed48e64f7166346354ed10978563fccd68f9b9ab47b62dd57f8621fb0e",
+      "gitBlobSHA1": "d90ef2013e2ed68204e826b0a94986ac967075a6"
+    },
+    "calibration": "Author two strings and all seven actual source bodies independently reproduce announced Git blob identities; fetch_file sha also matches for all seven.",
+    "planned_terminal_protocol": [
+      "Read complete new review and metadata strings before freeze.",
+      "Create exactly the two new blobs using UTF-8 strings.",
+      "Fetch both new objects and both unchanged author objects in full.",
+      "Compare exact strings, bytes/LF/SHA256/Git blob for all four.",
+      "Record actual final UTC and new metadata identity in handoff, not recursively inside this metadata."
+    ],
+    "no_source_votes": "Exactly one FWQ independent nonauthor review; no ancestor vote."
+  },
+  "nonclaims": [
+    "General r_I->0 full-predictor fourth-moment/UI theorem",
+    "New conditional-SQ branch existence",
+    "All-real asymptotic posterior theorem",
+    "Native information floor",
+    "Hard-plane or adaptive recovery",
+    "Vanishing raw-even information",
+    "Original non-Gaussian conformal-limit solution"
+  ],
+  "self_reference_policy": "This metadata does not embed its own future hash or final fetch time. The actual two-object receipt is reported after full remote readback."
+}

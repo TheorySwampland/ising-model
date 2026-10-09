@@ -1,0 +1,185 @@
+{
+  "schema": "SX-display-only-v2",
+  "requester": "/root/foundation_audit",
+  "request": "Repair bare display separators and SX5 explicit product; preserve all v1 bytes.",
+  "author_bounded_extension": "Same missing-backslash separator defect also repaired at SX6/7/8/9/15/17, disclosed to reviewer before revision.",
+  "v1": {
+    "path": "/workspace/scratch/028fc82c1e64/signed-source-extension-followup/signed-source-budgets-and-countable-observers.md",
+    "bytes": 18032,
+    "LF": 228,
+    "CR": 0,
+    "sha256": "7bfa46b89f552a7015c582790f522f9bfc5654d44fdd45594b6ca5333d5edf6b",
+    "git_blob": "3b75d0426cc03c7f9c7c03d62dcd8e7610414b41"
+  },
+  "v2": {
+    "path": "signed-source-budgets-and-countable-observers.md",
+    "bytes": 18049,
+    "LF": 228,
+    "CR": 0,
+    "sha256": "2100de1e9ecbca5911e95c5ea5c6700f86565a00ae501c47c3c51ec3c4b84e32",
+    "git_blob": "ab8e5273f50807f707b1f30df606e430fa7fd253"
+  },
+  "version_marker_replacements": 1,
+  "bare_separator_replacements": [
+    {
+      "line": 18,
+      "token": "quad"
+    },
+    {
+      "line": 18,
+      "token": "quad"
+    },
+    {
+      "line": 18,
+      "token": "quad"
+    },
+    {
+      "line": 19,
+      "token": "quad"
+    },
+    {
+      "line": 19,
+      "token": "quad"
+    },
+    {
+      "line": 27,
+      "token": "qquad"
+    },
+    {
+      "line": 28,
+      "token": "quad"
+    },
+    {
+      "line": 53,
+      "token": "qquad"
+    },
+    {
+      "line": 54,
+      "token": "qquad"
+    },
+    {
+      "line": 61,
+      "token": "qquad"
+    },
+    {
+      "line": 73,
+      "token": "qquad"
+    },
+    {
+      "line": 81,
+      "token": "qquad"
+    },
+    {
+      "line": 113,
+      "token": "qquad"
+    },
+    {
+      "line": 114,
+      "token": "quad"
+    },
+    {
+      "line": 133,
+      "token": "qquad"
+    },
+    {
+      "line": 155,
+      "token": "qquad"
+    }
+  ],
+  "product_replacements": [
+    {
+      "line": 47,
+      "old": "EB_o^2,EA^2",
+      "new": "EB_o^2\\,EA^2"
+    }
+  ],
+  "changed_lines": [
+    {
+      "line": 3,
+      "v1": "Ising 3.3.3; SX-v1; author /root/new_unit_intake; 2026-10-09 UTC. New author manuscript requiring a complete nonauthor review. All SWQ, FUI, BW and earlier objects remain unchanged. Root gave the research direction and source navigation, not a proof step or repair.",
+      "v2": "Ising 3.3.3; SX-v2; author /root/new_unit_intake; 2026-10-09 UTC. New author manuscript requiring a complete nonauthor review. All SWQ, FUI, BW and earlier objects remain unchanged. Root gave the research direction and source navigation, not a proof step or repair."
+    },
+    {
+      "line": 18,
+      "v1": "B=X_b,quad B_i=X_{b1_I},quad B_o=B-B_i,quad",
+      "v2": "B=X_b,\\quad B_i=X_{b1_I},\\quad B_o=B-B_i,\\quad"
+    },
+    {
+      "line": 19,
+      "v1": "V_b=EB^2,quad r=EB_o^2/V,quad",
+      "v2": "V_b=EB^2,\\quad r=EB_o^2/V,\\quad"
+    },
+    {
+      "line": 27,
+      "v1": "D=L-L_i=\\operatorname{Proj}_{\\rm lin(Z_I)}B_o,qquad",
+      "v2": "D=L-L_i=\\operatorname{Proj}_{\\rm lin(Z_I)}B_o,\\qquad"
+    },
+    {
+      "line": 28,
+      "v1": "ED^2\\le rV,quad |p-p_i|/V\\le2\\sqrt r.",
+      "v2": "ED^2\\le rV,\\quad |p-p_i|/V\\le2\\sqrt r."
+    },
+    {
+      "line": 47,
+      "v1": "&=EB_o^2,EA^2+2(E B_oA)^2+\\kappa_4(B_o,B_o,A,A)\\\\",
+      "v2": "&=EB_o^2\\,EA^2+2(E B_oA)^2+\\kappa_4(B_o,B_o,A,A)\\\\"
+    },
+    {
+      "line": 53,
+      "v1": "E(B_o^2A^2)\\le12r_{\\rm abs}V^2,qquad",
+      "v2": "E(B_o^2A^2)\\le12r_{\\rm abs}V^2,\\qquad"
+    },
+    {
+      "line": 54,
+      "v1": "E B_o^4\\le3V^2\\min\\{r_{\\rm abs}^2,r^2+2\\delta/3\\},qquad EA^4\\le48V^2.",
+      "v2": "E B_o^4\\le3V^2\\min\\{r_{\\rm abs}^2,r^2+2\\delta/3\\},\\qquad EA^4\\le48V^2."
+    },
+    {
+      "line": 61,
+      "v1": "\\theta=\\min\\{r_{\\rm abs},r+2\\delta/3\\},qquad",
+      "v2": "\\theta=\\min\\{r_{\\rm abs},r+2\\delta/3\\},\\qquad"
+    },
+    {
+      "line": 73,
+      "v1": "\\|Q-Q_i\\|_2^2/V^2\\le12\\theta,qquad",
+      "v2": "\\|Q-Q_i\\|_2^2/V^2\\le12\\theta,\\qquad"
+    },
+    {
+      "line": 81,
+      "v1": "(P-p)/V\\le(\\sqrt{n_R^s}+\\sqrt r)^2,qquad",
+      "v2": "(P-p)/V\\le(\\sqrt{n_R^s}+\\sqrt r)^2,\\qquad"
+    },
+    {
+      "line": 113,
+      "v1": "D=t\\ell\\cdot S_I+\\sqrt t\\,\\ell\\cdot N_I,qquad",
+      "v2": "D=t\\ell\\cdot S_I+\\sqrt t\\,\\ell\\cdot N_I,\\qquad"
+    },
+    {
+      "line": 114,
+      "v1": "\\ell=(Id+tK_I)^{-1}d,quad d=E[S_I B_o].",
+      "v2": "\\ell=(Id+tK_I)^{-1}d,\\quad d=E[S_I B_o]."
+    },
+    {
+      "line": 133,
+      "v1": "G_I\\succeq c_\\beta Id,qquad",
+      "v2": "G_I\\succeq c_\\beta Id,\\qquad"
+    },
+    {
+      "line": 155,
+      "v1": "r\\le\\epsilon,qquad r^2 Q(t,I)\\log(eQ(t,I))\\le\\eta.",
+      "v2": "r\\le\\epsilon,\\qquad r^2 Q(t,I)\\log(eQ(t,I))\\le\\eta."
+    }
+  ],
+  "formulas_and_mathematical_claims_changed": false,
+  "all_v1_packet_files_checked_unchanged": 31,
+  "old_freeze_identity": {
+    "bytes": 8152,
+    "LF": 260,
+    "CR": 0,
+    "sha256": "558ef9dd5f853c7a30b29fc6a2b45f8e181747b652bf7e9be91ddd0adb8b08e5",
+    "git_blob": "6d736d70a245bce2869a45297aa4500b3a38f021"
+  },
+  "metadata_python_invocations": 1,
+  "mathematical_programs": 0,
+  "received_helpers_run": 0
+}

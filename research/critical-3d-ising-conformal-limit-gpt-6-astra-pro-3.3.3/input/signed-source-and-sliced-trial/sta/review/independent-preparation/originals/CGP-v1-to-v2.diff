@@ -1,0 +1,11 @@
+--- CGP111_v1_main.md
++++ CGP111_main.md
+@@ -139,7 +139,7 @@
+ 
+ ## 4. The precise local plus-pin mixture required by a parity response
+ 
+-This section is finite and local; it does not identify a prefix graph with an actual terminal graph. Let \(H\) be a finite connected zero-field ferromagnetic graph and \(e=uv\) a positive finite-coupling nonbridge. Let \(D=H-e\), \(t=\tanh J_e\), \(X=\{x\}\triangle\{y\}\), and choose a finite pin set \(B_{\rm pin}\) containing \(y\). For each even \(A\subset B_{\rm pin}\), write
++This section is finite and local; it does not identify a prefix graph with an actual terminal graph. Let \(H\) be a finite connected zero-field ferromagnetic graph whose present edges all have strictly positive finite coupling; zero-coupling edges are absent, and connectivity and bridge status refer to this positive-coupling support. Let \(e=uv\) be a nonbridge. Let \(D=H-e\), \(t=\tanh J_e\), \(X=\{x\}\triangle\{y\}\), and choose a finite pin set \(B_{\rm pin}\) containing \(y\). For each even \(A\subset B_{\rm pin}\), write
+ \[
+  a_A=g_D(A),\quad b_A=g_D(A\triangle uv),\quad
+  a'_A=g_D(A\triangle X),\quad b'_A=g_D(A\triangle uv\triangle X).

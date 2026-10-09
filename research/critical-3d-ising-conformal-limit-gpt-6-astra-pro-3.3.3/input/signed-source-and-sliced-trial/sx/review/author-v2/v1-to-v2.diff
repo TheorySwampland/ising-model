@@ -1,0 +1,105 @@
+--- SX-v1/signed-source-budgets-and-countable-observers.md
++++ SX-v2/signed-source-budgets-and-countable-observers.md
+@@ -1,6 +1,6 @@
+ # Signed full-source budgets and countable Gaussian observers
+ 
+-Ising 3.3.3; SX-v1; author /root/new_unit_intake; 2026-10-09 UTC. New author manuscript requiring a complete nonauthor review. All SWQ, FUI, BW and earlier objects remain unchanged. Root gave the research direction and source navigation, not a proof step or repair.
++Ising 3.3.3; SX-v2; author /root/new_unit_intake; 2026-10-09 UTC. New author manuscript requiring a complete nonauthor review. All SWQ, FUI, BW and earlier objects remain unchanged. Root gave the research direction and source navigation, not a proof step or repair.
+ 
+ The signed-source part is an explicit direct corollary of SWQ's supported-target theorem, the original all-label Lebowitz kernel, and the FUI/BW projection budgets. Its useful parameter is the actual variance of the omitted signed source; the absolute-value source supplies an alternative unconditional bound but need not be small on the stipulated collapse branch. The followup beyond this composition extends the spatial projection budget to countable observers with a finite original covariance row bound and pays a concrete family with infinitely many remote observation sites. The unrestricted near-complete fourth-moment problem is not solved.
+ 
+@@ -15,8 +15,8 @@
+ 
+ Let b be any deterministic real full-lattice source with |b_x|≤w_x. For a deterministic finite or countable I set
+ \[
+-B=X_b,quad B_i=X_{b1_I},quad B_o=B-B_i,quad
+-V_b=EB^2,quad r=EB_o^2/V,quad
++B=X_b,\quad B_i=X_{b1_I},\quad B_o=B-B_i,\quad
++V_b=EB^2,\quad r=EB_o^2/V,\quad
+ r_{\rm abs}=E(X_{|b|1_{I^c}})^2/V.
+ \tag{SX2}
+ \]
+@@ -24,8 +24,8 @@
+ 
+ The actual observation is Z_I=√t S_I+N_I, 0≤t<∞, with original independent standard Gaussian noises. Write μ=E[B|Z_I], μ_i=E[B_i|Z_I], P=Eμ², H=Var(B|Z_I)−V_b and Q=E[B²|Z_I]−V_b. Let L and L_i be the actual best linear projections of B and B_i onto this same closed output span, with variances p,p_i. In particular
+ \[
+-D=L-L_i=\operatorname{Proj}_{\rm lin(Z_I)}B_o,qquad
+-ED^2\le rV,quad |p-p_i|/V\le2\sqrt r.
++D=L-L_i=\operatorname{Proj}_{\rm lin(Z_I)}B_o,\qquad
++ED^2\le rV,\quad |p-p_i|/V\le2\sqrt r.
+ \tag{SX3}
+ \]
+ Support is required only for B_i, not B. The full covariance vector need not equal K_I times the restricted full-source vector.
+@@ -44,21 +44,21 @@
+ \[
+ \begin{split}
+ E(B_o^2A^2)
+-&=EB_o^2,EA^2+2(E B_oA)^2+\kappa_4(B_o,B_o,A,A)\\
++&=EB_o^2\,EA^2+2(E B_oA)^2+\kappa_4(B_o,B_o,A,A)\\
+ &\le(12r+8\delta)V^2.
+ \end{split}\tag{SX5}
+ \]
+ There is a separate absolute-source payment. Zero-field four-spin moments are nonnegative, including repeated indices. Replacing every coefficient by its absolute value therefore increases the fourth polynomial sum. For the resulting two nonnegative sources, Lebowitz and Cauchy–Schwarz bound that sum by three times their variance product. Consequently
+ \[
+-E(B_o^2A^2)\le12r_{\rm abs}V^2,qquad
+-E B_o^4\le3V^2\min\{r_{\rm abs}^2,r^2+2\delta/3\},qquad EA^4\le48V^2.
++E(B_o^2A^2)\le12r_{\rm abs}V^2,\qquad
++E B_o^4\le3V^2\min\{r_{\rm abs}^2,r^2+2\delta/3\},\qquad EA^4\le48V^2.
+ \tag{SX6}
+ \]
+ These two bounds have different hypotheses and uses: the absolute envelope payment needs no small deficit, whereas the actual signed-variance payment keeps the original δ term. Neither assumes a signed source has fourth moment at most three times its own variance squared.
+ 
+ For compact notation put
+ \[
+-\theta=\min\{r_{\rm abs},r+2\delta/3\},qquad
++\theta=\min\{r_{\rm abs},r+2\delta/3\},\qquad
+ \omega=\min\{r_{\rm abs},\sqrt{r^2+2\delta/3}\}.
+ \tag{SX7}
+ \]
+@@ -70,7 +70,7 @@
+ 
+ Since Q−Q_i is the centered conditional projection of B²−B_i²=B_oA, SX5–7 give the fixed-radius bound
+ \[
+-\|Q-Q_i\|_2^2/V^2\le12\theta,qquad
++\|Q-Q_i\|_2^2/V^2\le12\theta,\qquad
+ \|Q-(L_i^2-p_i)\|_2^2/V^2\le2a_R^s+24\theta.
+ \tag{SX8}
+ \]
+@@ -78,7 +78,7 @@
+ 
+ The usual residual-projection contraction and SX3 give
+ \[
+-(P-p)/V\le(\sqrt{n_R^s}+\sqrt r)^2,qquad
++(P-p)/V\le(\sqrt{n_R^s}+\sqrt r)^2,\qquad
+ 2|p^2-p_i^2|/V^2\le8\sqrt r.
+ \tag{SX9}
+ \]
+@@ -110,8 +110,8 @@
+ 
+ The coercive output normal equations give
+ \[
+-D=t\ell\cdot S_I+\sqrt t\,\ell\cdot N_I,qquad
+-\ell=(Id+tK_I)^{-1}d,quad d=E[S_I B_o].
++D=t\ell\cdot S_I+\sqrt t\,\ell\cdot N_I,\qquad
++\ell=(Id+tK_I)^{-1}d,\quad d=E[S_I B_o].
+ \tag{SX12}
+ \]
+ FUI7–10's covariance proof applies to this signed B_o without modification: |a·d|²≤rV aᵀK_Ia gives d=K_I^{1/2}h with ||h||²≤rV, including singular/countable K_I. The true signed-signal MGF and independent noise then give proxy rV(1+t), separately from ED²≤rV. Positivity of B_o was not used in either step. The existing FUI11–12 variance-sensitive tail integral proves
+@@ -130,7 +130,7 @@
+ \]
+ The empty set has row budget zero and q_I=1; an infinite row budget means q_I=∞. BW8–10 reconstructed old LP10: for every finite real spin sum Y=a·σ_I,
+ \[
+-G_I\succeq c_\beta Id,qquad
++G_I\succeq c_\beta Id,\qquad
+ Ee^{zY}\le e^{z^2|a|^TG_I|a|/2}
+ \le e^{z^2q_I\operatorname{Var}(Y)/2}
+ \quad(q_I<\infty).
+@@ -152,7 +152,7 @@
+ 
+ Choose deterministic ε,η≥0 and restrict to signed sources and deterministic observers/strengths satisfying
+ \[
+-r\le\epsilon,qquad r^2 Q(t,I)\log(eQ(t,I))\le\eta.
++r\le\epsilon,\qquad r^2 Q(t,I)\log(eQ(t,I))\le\eta.
+ \tag{SX17}
+ \]
+ SWQ17 supplies a uniform fourth moment for L_i/√V. SX16 and the exact centered-square difference
