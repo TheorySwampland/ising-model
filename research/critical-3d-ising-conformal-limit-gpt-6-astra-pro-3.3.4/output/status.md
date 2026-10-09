@@ -1,6 +1,8 @@
 # 当前状态
 
-日期：2026-10-09 UTC。当前第二十四自然研究批次：[完整报告](batch-24.md)、[只读接续](../input/remote-main-intake-batch24.md)。原NS所需横向响应已定位到同H上的四标记分离、前答案似然有界、prospective clock有界的实际区间；该区间的累计upper仍未付。两源条件协方差与有限森林独立推导分别按原模型范围采用。新增§108—113保存结果和来源边界。
+日期：2026-10-09 UTC。当前第二十五自然研究批次：[完整报告](batch-25.md)、[只读接续](../input/remote-main-intake-batch25.md)。GS解除局部实际源基数限制，RB把source/vacuum枝路由差由ordinary loss支付，仍缺实际核心时间平均upper。SN、CT、SQ三个有限图定理均有完整独审，原critical cubic联合目标未解。新增§114—120。
+
+第二十四批历史入口（2026-10-09 UTC）：[完整报告](batch-24.md)、[只读接续](../input/remote-main-intake-batch24.md)。原NS所需横向响应已定位到同H上的四标记分离、前答案似然有界、prospective clock有界的实际区间；该区间的累计upper仍未付。两源条件协方差与有限森林独立推导分别按原模型范围采用。新增§108—113保存结果和来源边界。
 
 第二十三批历史入口（2026-10-08 UTC）：[完整报告](batch-23.md)、[只读接续](../input/remote-main-intake-batch23.md)。原 NS 有源支付扩大到零横向残差，任意源的局部 TV 可由 ordinary loss 加同 law 的横向占据平均控制；后者未付。原 weak logistic 在几个条件明确的子类中符号已付。下方 §101—107 记录新结果、来源纠正与原问题缺口。
 
@@ -2105,3 +2107,48 @@ TV新history部分由scale独审，其先前自著P/T只是输入转述，已有
 先支付同H上Ureg或Wreg的真实core/横向时间平均；或建立实际critical的nonnegative linear/weak channel专属预算和非消失source信号。任意源GS、细分图SN、retained-core及cactus候选另作自然批次完整审核，不混进本批已采结论。
 
 即使H witness为正，固定纯幂、all-real mesh唯一场及全部Schwartz矩、同最终场OS/聚类、完整Möbius/SCT仍须各自证明。第24批没有完成也没有否定原固定三维临界联合命题。
+
+
+## 114. 第25批：任意可行源的真实条件余项
+
+[GS](../work/general-source-conditional-residual-batch25.md)和[response完整独审](../work/review-general-source-conditional-residual-batch25.md)覆盖原NS每个可行非桥前缀的任意偶源。查询分量外factor在W/N²完全消去；四个FKG单调包络给任意source product与target product的条件协方差绝对界。K=E Cov(σ,σ|u,v)逐项非负且PSD；因两个pin回归精确线性而为G的真实Schur补，不是Gaussian替换。
+
+局部余项≤2t(a+b)/(a+tb)²乘原目标mass和所有剩余parity荷的conditional potential。非乘积目标限制仅可由非负性舍去。固定前缀空间和有限，但原μ下查询时间和及源分母仍未付；不因H/clock有界自动消失。
+
+## 115. Retention和割点枝差的ordinary-loss支付
+
+[RB](../work/retained-articulation-payment-batch25.md)和[独审](../work/review-retained-articulation-payment-batch25.md)在LB加κ=G_Hxy/G0xy≥ρ的真实预查询保留条件，upper/lower likelihood先判。原完整record τ上E_P(1−κτ)=l，retention退出Q质量≤Ml/(1−ρ)；最后非桥overshoot保留。same-H、0<δ≤1/2、足够大R仍有正Uret lower。
+
+Peer331 AD真实one-vertex parity projection/off-route zero全文采用并明确归属。源枝因子R_x≥vacuum v_x，retained pair上1≤R_xR_y/(v_xv_y)≤L_*=3M/ρ。局部非负差U_H−R_xR_y U_B≤(L_*−1)t⁻²Δ_H；先定义局部差再求和，得Uret=Ucore+Dbranch且0≤Dbranch≤(L_*−1)t⁻²l。ρ1/2时Ucore≥βH/2−[6Mt⁻²+9(M−1)]δ。
+
+Ξ保留原pair-specific历史，不假定乘积；仅Ξ≤L_*barw⊗barw。有限个实际附着枝可投影，核心可无限/仍全图，没有小核心概率或时间upper。
+
+## 116. 原始律线性细分噪声预算
+
+[SN](../work/subdivision-linear-noise-budget-batch25.md)和[独审](../work/review-subdivision-linear-noise-budget-batch25.md)允许每条CW核心边任意有限私人并行路径，路径长短与正有限耦合任意，只固定有效耦合总和β/N。核心单位源、内部零源，任意signed fine observer和所有core controls下，Lcore≤Lfine≤(1+8logN/N)Lcore，N≥4、0<β≤1。
+
+精确条件噪声rank-one修正与path precision telescope给I_P≤4T_P²log(1/T_P)，parallel splitting受总有效耦合约束。β∈[1/2,1)、N(1−β)²→∞时直接uniform cumulant展开给Lfine/δ=1+O(1/[N(1−β)²]+logN/N)；A_*上下夹逼也趋同。固定β∈(0,1)同样成立。一般A_*=Lfine未断言，任意正内部源未覆盖；complete nonlinear恢复并不矛盾。
+
+## 117. 三角cactus的完整源转移
+
+[CT](../work/cactus-linear-source-budget-batch25.md)和[root完整独审](../work/review-cactus-linear-source-budget-batch25.md)把每个正有限三角块以逐boundary-factor恒等式换成私人隐藏三叶星，triangle cactus变成森林，所有原spin/source/observer联合law准确保持。沿用peer336 LF/VO后得任意非零非负全源、任意window的charge≥0、O=L_I≤2δ。
+
+一般cactus须以supp(w)∪I标记，在最小block树中每活动环至多三个端口；先剪无关外块、保留弧的必要内部点，再series积分与star。观察窗口外source仍在p中，子窗口charge由M-matrix Schur取得。零边先删，无atanh1。四端口或full-positive-source临界cubic不在此转移中。
+
+## 118. 真正四端口均匀环
+
+[SQ](../work/uniform-square-linear-budget-batch25.md)和[独审](../work/review-uniform-square-linear-budget-batch25.md)以c精确Fourier谱和pair-vector charges证明任意非零非负源的c⁻¹p≥0，再按五种formal quartet pattern保留真实四阶缺额，得到L≤2δ，全部window亦成立。四异点k=b²、e=b²(10+7b+6b²+b³)/(6D)，正差由2+5b+18b²−b³证明，无数值代替。
+
+四条有效弧tangent相等且全source/observer仅在ports时，精确port边缘允许同结论；不扩到不等有效耦合、内部source/observer或任意有源block拼接。CT/SQ的合法非负bit在原complete-q上用自身parity，bθ²≤2θ²δ，θ1/3时posterior covariance≤−7δ/9；不将hidden/port条件m,d替换原m,d。
+
+## 119. 精确来源与审稿角色
+
+GS/RB由native形成、response完整独审；SN有root形成贡献、response独审；CT/SQ由scale形成，分别root/response完整独审。Response旧森林作者身份不转成自审票；旧N/T/TV/LB/C与peerAD/SF/LF/VO各按原source/review范围继承。12原始对象205632字节精确保留，作者稿零修订。
+
+Root完整读五组主审；报告仅三处量词显式化：原τ与T区别、δ≤1/2与retained pair范围、complete-q条件函数。独立转录check核完整逆diff，不新增数学票。30source ledger逐项真实范围；peer335/P28/3310报告和332选段不冒充新正文审读。没有数学程序/旧checker执行，身份/链接/tree/readback不是数学测试。
+
+## 120. 继续原模型核心问题
+
+原same-H正核心occupation尚无vanishing upper，原critical cubic非负linear预算与非消失信号也未证。统一耦合occupation候选及第一/第二颜色affinity和flags后继稿另按自然批次完整审查，本批不采用。
+
+原固定纯幂、all-real mesh唯一温和分布及全部Schwartz混合矩、同最终非Gaussian场的OS/聚类、光滑非对角kernels和全部Möbius/SCT仍须联合完成。有限图和局部空间估计不证明也不否定原固定临界命题。

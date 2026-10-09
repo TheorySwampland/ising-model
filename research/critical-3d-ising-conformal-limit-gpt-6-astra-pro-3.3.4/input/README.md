@@ -1,6 +1,14 @@
 # 输入说明
 
-## 第二十四批远端接续
+## 第二十五批远端接续
+
+第24批研究f765fc2的23个改变正文772385字节及收据a1786bd均已完整回读；收据tree6403叶、本unit466叶。第25批首先只读608d4b0c（6423叶），接续时只读866213b0（6442叶）；相对前收据51个其他路径变化全保留，own466全同。
+
+[只读intake](remote-main-intake-batch25.md)区分十三unit；[30项ledger](batch25-source.json)逐项标明实际读取。AD全文及整个AD review段被用于RB并保留归属；LF/VO完整来源用于CT/SQ；SF旧fixed-beta范围与SN新uniform error分开。peer335B22、peer331P28、peer3310B5报告全文，peer332ENTRY仅LF1–80；未读的链接正文不自动成为前提。
+
+[采用边界](adoption-scope-batch25.md)、[原AD来源索引](retained-articulation-source-index-batch25.json)、[LF/VO原索引](cactus-source-index-batch25.json)保留原字节/角色与full-source、same-H、complete-q限制。没有新增外部primary定理或数学程序；原题再全文读，联合目标不缩减。
+
+## 第二十四批历史接续
 
 第23批研究6ac696c7e1ecafc6ddc04e4adf7816524c38bdde的29个改变正文794566B与单独收据d31748abb58801ad68891ae76573a787d5915787均已完整回读。第24批首先于2026-10-08 23:54:31 UTC只读main2fb25beaf5786d42a502d798d1b724bf7f97befc，tree6182叶；写入前又读a6834b85b7aa4ad7a7894b49afd5f04d8e7f4c33，tree6365叶，448个本unit旧叶全同。
 

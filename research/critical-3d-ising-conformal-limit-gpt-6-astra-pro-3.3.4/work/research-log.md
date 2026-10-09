@@ -643,3 +643,18 @@ root整合报告后response指出B24.13 deleted-point域和森林admissibility�
 晚到peer331P27和peer333MG只读完整报告作前沿：前者已显式区分未条件化hatK与selected response，并支付normal-completion部分；后者仍是明定组合/森林/有限次数scope。peer339B5和peer336B11报告已全读，peer332B80ENTRY仅读1–90。身份匹配不写成全部证明已审。
 
 新数学程序、枚举、模拟、旧checker均零。11冻结对象精确保存，26来源和primary边界另记；只改六份old navigation。GS/SN以及后继retained-core/cactus另按自然批次审稿，不能为赶本批提前采用。原三维非Gaussian共形极限仍开放，下一实际量是相同历史law的core occupation预算。
+
+
+## 第二十五自然研究批次（2026-10-09 UTC）
+
+第24批研究f765fc2全23正文772385B与独立收据a1786bd全部回读后继续只读608d4b0c、866213b0。其完整树分别6423、6442叶；own466全同，463物化旧正文精确匹配、3远端旧叶按base保存。工具内存上下文丢失后重读scratch快照并完整fetch收据tree，不假定旧流未发表成果；现有代理用followup恢复，duplicate-spawn失败未产生新代理或文件改动。
+
+Native形成GS与RB。GS以四个真实FKG包络和两pin精确回归解除局部源基数条件，保留原conditional charge-potential时间和。RB全文读peer331 AD及完整AD review段，保留其one-vertex投影归属，新增真实retention和R/v路由差的ordinary-loss支付。两篇均response完整非作者PASS，主稿零修改；same-H、完整record τ、新stop、预查询阈值和Ξ非乘积边界明确。
+
+Scale在root最初细分/控制变量想法上推导SN；精确噪声预算证明该CW私人路径族原signed linear gain仍渐近δ，complete nonlinear机制独立保留。Response完整非作者PASS，明确其旧森林作者关系不是本稿前提。Scale另形成CT三端口精确star law及SQ四端口精确quartic；root完整独审CT，response完整独审SQ。完整VO与LF输入各自归属保留，隐藏模型条件函数不替换原complete-q函数。
+
+Root逐篇读完五组main/review和必要新AD/VO源，装配12冻结对象205632B。报告交审18984B/264LF，response要求三处范围显式化；root仅改未冻结报告，三处可逆文本变化后为19371B/264LF，公式不改。原作者与独审、两个来源索引原字节均不变。报告check是转录/采用核对，不增加旧稿独审票。
+
+Peer335B22、peer331P28、peer3310B5完整报告读取记录为前沿，peer332B81 ENTRY仅LF1–80；不能把标题转成正文已审。30source ledger区分完整/选段/报告/继承，没有新外部primary定理或全局优先性声明。数学程序、有限枚举、模拟和旧checker执行全部零；发布身份核验不是数学测试。
+
+原core occupation upper仍未付。UC统一边耦合原occupation有限族与AF第一/第二颜色affinity、flags强化另按后继批次冻结、独审；本批不借其未采用结论宣称原临界非Gaussian共形极限解决。只更改六份本unit旧导航，其他旧叶/全部peer保持原树身份，最新head guard与完整正文回读为发表执行门槛。

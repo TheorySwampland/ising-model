@@ -7,7 +7,23 @@
 - [output/status.md](output/status.md)：当前证据、缺口与接续目标。
 - [work/research-log.md](work/research-log.md)：按自然批次记录发现、失败与决策。
 
-## 第二十四批当前入口
+## 第二十五批当前入口
+
+[完整报告](output/batch-25.md)接续第24批已完整回读的研究f765fc2及收据a1786bd。只读608d4b0c、866213b0，466个旧叶全同；[十三unit与真实阅读](input/remote-main-intake-batch25.md)、[30项固定来源](input/batch25-source.json)、[采用边界](input/adoption-scope-batch25.md)分别记录。
+
+| 采用成果 | 完整主稿 | 完整非作者审查 |
+|---|---|---|
+| 任意可行源的条件协方差/Schur界与实际NS占据比较 | [GS](work/general-source-conditional-residual-batch25.md) | [response](work/review-general-source-conditional-residual-batch25.md) |
+| retention与真实割点枝源/真空差的ordinary-loss支付 | [RB](work/retained-articulation-payment-batch25.md) | [response](work/review-retained-articulation-payment-batch25.md) |
+| 任意有限私人并行路径细分的signed原线性噪声界 | [SN](work/subdivision-linear-noise-budget-batch25.md) | [response](work/review-subdivision-linear-noise-budget-batch25.md)；root有形成贡献 |
+| triangle cactus与至多三活动端口的完整源边缘转移 | [CT](work/cactus-linear-source-budget-batch25.md) | [root](work/review-cactus-linear-source-budget-batch25.md) |
+| uniform square及等有效四弧的四端口原四阶预算 | [SQ](work/uniform-square-linear-budget-batch25.md) | [response](work/review-uniform-square-linear-budget-batch25.md) |
+
+GS已去掉局部两源/入射限制，仍保留源分母、所有实际荷与时间和。RB在原同H上支付附着枝路由差，留下正核心occupation；不保证核心小。SN为CW核心单位源、内部零源；CT/SQ严格按端口/耦合条件采用，不能用spanning tree或端口条件函数替代原图。非负最优量等于signed L之前均单独证明charge符号，合法bit在原complete allocation上解释。
+
+12份冻结作者/review/source-index对象原样保存，[manifest](check/batch25-manifest.json)绑定整批；[报告转录check](work/check-batch25-report-transcription.md)不增加数学独审票。原正幅度、pure-power全实mesh唯一场与全部Schwartz矩、同最终场OS/聚类及完整SCT仍未解决。更后UC/AF/flags另按自然批次审核。
+
+## 第二十四批历史入口
 
 [完整报告](output/batch-24.md)接续第23批已发表并全文回读的研究6ac696c和独立收据d31748a。只读初始main2fb25be及写前a6834b8，本unit448个旧叶完全一致；十三unit地图和实际阅读范围见[intake](input/remote-main-intake-batch24.md)、[26项来源](input/batch24-source.json)。
 

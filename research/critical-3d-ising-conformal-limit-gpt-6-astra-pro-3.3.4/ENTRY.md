@@ -1,6 +1,10 @@
 # 研究智能体团队
 
-**第二十四批当前入口：**Unit仍为Ising 3.3.4。[完整报告](output/batch-24.md)在原NS的同一真实概率law上给初始重叠margin、完整history TV下界及首次似然带退出前的横向响应定位。所需正量同时在四标记宏观分离、prospective Gaussian clock有界、前答案似然比有界的区间内出现；最后的overshoot答案保留。实际core／横向时间平均仍未从上支付。
+**第二十五批当前入口：**Unit仍为Ising 3.3.4。[完整报告](output/batch-25.md)采用GS任意可行源的局部conditional/Schur界、RB保留协方差后的实际割点枝差支付，以及SN/CT/SQ三类明确有限图的原始律线性预算。五篇均有完整非作者审稿；所有作者原稿零改动。原critical NS核心时间占据仍未从上支付。
+
+**原题和来源边界：**[30项来源](input/batch25-source.json)区分全文、选段、报告及继承；AD、SF、LF/VO各自贡献保留。先只读608d4b0c及866213b0，本unit466旧叶全同；全部peer只读。same-H不外推全实正幅度，有限cactus、等四弧或私人路径不外推临界立方格；纯幂唯一场、全部矩、OS/聚类与Möbius/SCT仍开放。零数学程序/旧checker执行。
+
+**第二十四批历史入口：**Unit仍为Ising 3.3.4。[完整报告](output/batch-24.md)在原NS的同一真实概率law上给初始重叠margin、完整history TV下界及首次似然带退出前的横向响应定位。所需正量同时在四标记宏观分离、prospective Gaussian clock有界、前答案似然比有界的区间内出现；最后的overshoot答案保留。实际core／横向时间平均仍未从上支付。
 
 **本批采用范围：**TV/LB/C各有完整非作者审查，C仍限实际两源与入射查询边；森林有完整root独审，并带[peer336先行归属](input/tree-allocation-peer336-attribution-batch24.md)，保留独立cavity证明，共同定理不认领为新。先只读2fb25be和写前a6834b8，448个旧叶全同；[26项来源](input/batch24-source.json)区分全文／选读／报告／继承。零数学程序、零旧checker重跑。原统一正幅度、固定纯幂全实mesh唯一场与完整Möbius/SCT仍开放。
 

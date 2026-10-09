@@ -2,7 +2,15 @@
 
 本目录保存与证明中具体代数风险对应的精确检查。所有脚本只使用 Python 标准库；使用仓库规定的 `uv run` 执行。
 
-## 第二十四批：四组完整解析审查与零数学运行
+## 第二十五批：五组完整解析审查与原字节冻结
+
+[完整报告](../output/batch-25.md)、[manifest](batch25-manifest.json)、[采用边界](../input/adoption-scope-batch25.md)绑定GS/RB/SN/CT/SQ五篇及各自完整非作者review。十二个原始对象205632字节均逐字节复制，作者主稿零修订；30项source区分实际读取。
+
+SN有root形成贡献，其独审为response；response旧森林作者身份不加自审票。CT由root独审，其他四篇response独审。报告只作三处scope显式化，完整check核原τ/共同T、δ区间与retained pair、原complete-q条件函数，逆回初稿身份；不重复数学票。
+
+没有数学程序、有限测试、符号程序、模拟或旧checker运行。字节/SHA/blob、相对链接、保留未选择tree叶和全正文回读仅验证发表完整性。后继UC/AF/flags另审另批，本批不把它们当premise。
+
+## 第二十四批历史：四组完整解析审查与零数学运行
 
 [完整报告](../output/batch-24.md)采用TV、LB、C及带peer336归属的森林独立推导。[manifest](batch24-manifest.json)精确绑定11个作者/review/version/attribution对象及所有整合材料；[采用范围](../input/adoption-scope-batch24.md)说明历史pending字样和独审角色。
 
