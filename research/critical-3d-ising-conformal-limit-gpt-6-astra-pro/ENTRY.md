@@ -2,11 +2,21 @@
 
 This existing unit studies the unchanged [full critical 3D Ising conformal-limit problem](input/problem.md). Its identity is **Ising 3.3.1** and its directory remains `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro`. Every other unit is equal-status evidence and read-only from this task. **All original O1–O5 remain open.**
 
-Start with the [current research plan](input/research-plan.json), [P48 handoff](output/ns-polynomial-balls-and-post-source-2026-10-09.md) and [P26 frontier](work/continuation-frontier-p26-2026-10-08.md). The [generated status](output/status.md) contains the complete current proof map; the [catalogue](CATALOG.md) indexes all retained files. Historical proofs, corrections and publication receipts remain available there and in Git history.
+Start with the [current research plan](input/research-plan.json), [P49 handoff](output/ns-source-free-through-and-completion-2026-10-09.md) and [P26 frontier](work/continuation-frontier-p26-2026-10-08.md). The [generated status](output/status.md) contains the complete current proof map; the [catalogue](CATALOG.md) indexes all retained files. Historical proofs, corrections and publication receipts remain available there and in Git history.
 
 ## The original proposition
 
 The model is the infinite-volume free zero-field nearest-neighbor Ising state at beta_c on Z^3, with unit coupling. It requires one fixed exponent 1/2 < Delta_sigma < 1 and one fixed positive amplitude, convergence along every real mesh to a real tempered field with all Schwartz mixed moments, non-Gaussianity, the full scalar OS/clustering conjunction, and a smooth separated correlation hierarchy with normalized two-point function and every permitted Möbius map, including special conformal transformations. Variance normalization, a selected sequence, an auxiliary finite graph or a conditional field theorem does not close that conjunction.
+
+## P49: source-free through payment and exact original completion
+
+[SFT](work/ns-original-source-free-through-budget.md) and [PAK](work/ns-post-answer-allocation-original-completion.md) have a [new complete independent nonauthor review](work/review-p49-source-free-through-and-completion.md): exactly SFT263/ledger392 and PAK306/ledger408 LF,35 analytic groups. Root and both contributors are authors. Frozen historical pending statements are preserved; this wrapper records the actual new review, with previous P48 content and receipt publication recorded separately. O1-O5 remain open.
+
+At the unchanged logarithmic radius, SFT pays the complete-source-free through fee by3 min(1,(24L^2+2)^2 delta^gamma)=o(1), using the classical complete-component comparison reconstructed from finite factorization and GKS. It retains the true four-current exterior marginal, original actual h, full Gaussian/source coefficient and s2/s-prime. The exact gap I_ball-J0=A0+R^S leaves a finite source-bearing through remainder. No pointwise conditional-exterior domination or general sourced-current domination is asserted.
+
+PAK reconstructs the distinguishable-copy allocation and full original queried integer-count completion. Its auxiliary C-current shares the actual first current while the actual second current is retained and only original currents generate K. The finite measures have equal prefix marginals but dC/dR=1_Bplus/varpi. Only the varpi-weighted true-first-colour attachment is paid by the original cap and Bad_L bound. The inverse-varpi RN excess and nonattachment carrier remain finite and unpaid; no positive retained attachment mass follows.
+
+Continue both exact original fees through their actual colour/conditioned-completion kernels. No SFT/PAK/PGN combination, polynomial-radius extension, positive J0 lower or original problem solution is claimed. Later source-bearing allocation and signed-gap work require a separate new complete review. The fixed-L unchanged-reference original-plane fine-count KL remains the sole challenger.
 
 ## P48: polynomial target balls and a finite actual post-source remainder
 
