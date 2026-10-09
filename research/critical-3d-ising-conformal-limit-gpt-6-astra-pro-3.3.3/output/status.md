@@ -56,6 +56,12 @@ foundation_audit 作者、transport_review 完整非作者审稿，CK1–18 PASS
 
 CP/KR/CO 作者分别为 new_unit_intake / transport_review / foundation_audit，完整非作者审稿分别为 foundation_audit / new_unit_intake / transport_review，均 PASS、零必改。八冻结包194件、六规范正文保持原字节；[报告](continuation-core-occupation-2026-10-09.md)、[采用审计](../input/core-occupation-source-audit.md)、[清单](../input/core-occupation-source-manifest.json)、[来源包](../input/core-occupation/README.md)和[Gaussian 实际成功回执](../input/core-occupation/gaussian-interface-publication-receipt.json)列明全部范围。P32 guarded fixed-R KL 可积性已经付清，但其所需率与本批无权逆折扣仍未付；原全实唯一非高斯共形极限仍 OPEN。
 
+## 第113批：真实有限噪声中的非局部压缩与奇偶能量差
+
+[NLC 主稿](../work/nonlocal-compression-and-odd-even-deficit.md)和[完整非作者复核](../work/review-nonlocal-compression-and-odd-even-deficit.md)完整支付冻结 OC1–25 与全部未编号论证，必修 0。固定八点九边诱导立方图、任意固定有限 β>0、同一四点源与原 C/δ：两个嵌套 q-only 统计量来自同一有限正精度 paired Gaussian 商记录，却有 D(O0)>δ+γ/2 及 D(O1)−D(O0)<−γ/2。真实 parity 分母、全历史细记录 D=δ、两种能量和有限噪声转移均已核查。
+
+[第113批报告](continuation-nonlocal-compression-2026-10-09.md)保留合法坐标证书、旧 terminal 机制和任意 Markov 边界的来源信用；本批是具体有限物理反例，不是无限临界模型的否定解，也没有新 Binder 正幅度。[来源审计](../input/nonlocal-compression-source-audit.md)、[身份账](../input/nonlocal-compression-intake/source-identities.json)、[四件原件](../input/nonlocal-compression-intake/frozen-manuscripts.json)、[第112批实际收据](../input/publication-batch112.json)分别记录作者、独审、全文/选读/绑定和已发生的发布。原始非高斯共形目标仍 OPEN。
+
 ## 第112批：有符号支撑源的全强度二次预测与明确源尾
 
 [SWQ](../work/observation-supported-quadratic-prediction-and-source-windows.md)及[完整非作者审稿](../work/review-observation-supported-quadratic-prediction-and-source-windows.md)逐式覆盖 SWQ1–30 与全部未编号证明，必修 0。任意 |b|≤w、support b⊂I 的确定源与窗口，以原完整 V 规范，在既定 SQ、δ_R→0 分支上共同控制全部有限 t 的 scalar excess、中心化条件方差、随机二次误差与预测器累积量；不要求目标方差正比例或窗口近完整。另有 12r/24r/96r 源尾转移及无需缺口假设的实际 shared-noise trial-square 界。
