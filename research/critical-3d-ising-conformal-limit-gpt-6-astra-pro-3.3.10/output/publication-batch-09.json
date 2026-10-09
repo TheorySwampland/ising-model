@@ -1,0 +1,238 @@
+{
+  "stage": "research core published and all changed immutable bodies verified",
+  "unit": "Ising 3.3.10",
+  "batch": 9,
+  "baseline_commit": "96ba7624f113684ccb593facf70e3261f019304d",
+  "commit": {
+    "sha": "b6ab67fb90113b0fd78421296ae8f6aec518fed2",
+    "node_id": "C_kwDOUxwH_toAKGI2YWI2N2ZiOTAxMTNiMGZkNzg0MjEyOTZhZThmNmFlYzUxOGZlZDI",
+    "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/commits/b6ab67fb90113b0fd78421296ae8f6aec518fed2",
+    "html_url": "https://github.com/ACACIA0047/ising-model/commit/b6ab67fb90113b0fd78421296ae8f6aec518fed2",
+    "author": {
+      "name": "yuriever",
+      "email": "104705457+yuriever@users.noreply.github.com",
+      "date": "2026-10-09T06:36:51Z"
+    },
+    "committer": {
+      "name": "yuriever",
+      "email": "104705457+yuriever@users.noreply.github.com",
+      "date": "2026-10-09T06:36:51Z"
+    },
+    "tree": {
+      "sha": "aff1c9ab5e2994ff033d7aa56a8c41d1bfe979e1",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/aff1c9ab5e2994ff033d7aa56a8c41d1bfe979e1"
+    },
+    "message": "Ising 3.3.10 batch09: anisotropic fusion and parameter-uniform Ward response\n\nUnder the explicit one-bump moment premise, remove every fixed-degree contribution with the two actual stress spins in different cumulant blocks. Retain the same-block signed fusion and identify a conditional nonzero angular Ward witness with exact radial cancellation.\n\nProve parameter-uniform auxiliary cylinder response with heat removal, a pure reversible field-path bound, the changed-law information criterion and a fixed-parameter microscopic path-entropy obstruction. Preserve the original spin state, normalization and open full conformal-limit target.\n\nInclude four complete nonauthor reviews, scope corrections, sources and continuation. Change only Ising 3.3.10 and preserve concurrent repository work.",
+    "parents": [
+      {
+        "sha": "554c225a37d738fe91c235387fdd20f64f05e7fe",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/commits/554c225a37d738fe91c235387fdd20f64f05e7fe",
+        "html_url": "https://github.com/ACACIA0047/ising-model/commit/554c225a37d738fe91c235387fdd20f64f05e7fe"
+      }
+    ],
+    "verification": {
+      "verified": false,
+      "reason": "unsigned",
+      "signature": null,
+      "payload": null,
+      "verified_at": null
+    }
+  },
+  "tree_validation": {
+    "parent_commit": "554c225a37d738fe91c235387fdd20f64f05e7fe",
+    "parent_actual_tree": "01ad3a6e52f70030fbca43f7ab2f0a1cdefa6047",
+    "candidate_tree": "aff1c9ab5e2994ff033d7aa56a8c41d1bfe979e1",
+    "parent_non_tree_entries": 9323,
+    "candidate_non_tree_entries": 9338,
+    "changed_paths": [
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/ENTRY.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/README.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/input/batch09-source.json",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/auxiliary-parameter-response.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/review-batch09-scope.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/shell-cancellation-response.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/spin-drift-response.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/ward-matching-response.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/output/batch-09.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/auxiliary-parameter-response.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/open-estimate.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-auxiliary-parameter-response.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-shell-cancellation-response.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-spin-drift-response.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-ward-matching-response.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/shell-cancellation-response.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/spin-drift-response.md",
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/ward-matching-response.md"
+    ],
+    "new_files": 15,
+    "owned_files": 205,
+    "all_other_non_tree_entries_preserved": 9320,
+    "whole_path_mode_type_sha_diff_exact": true,
+    "all_current_local_owned_blobs_match": true,
+    "truncated": false
+  },
+  "ref_update": {
+    "success": true
+  },
+  "immediate_main": "b6ab67fb90113b0fd78421296ae8f6aec518fed2",
+  "readback_utc": "2026-10-09 06:37:27 UTC",
+  "full_readbacks": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/ENTRY.md",
+      "sha": "89a3f2b3eb9019ae9f385b02e4851891713e983c",
+      "bytes": 21751,
+      "characters": 9759,
+      "full_utf8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/README.md",
+      "sha": "0c9ecaa994c270ceee20c04dd42d17fb2550c375",
+      "bytes": 34666,
+      "characters": 20084,
+      "full_utf8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/input/batch09-source.json",
+      "sha": "194519c953b77257cdff07bb2764393ac9386750",
+      "bytes": 21923,
+      "characters": 21923,
+      "full_utf8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/auxiliary-parameter-response.md",
+      "sha": "cbc3aca62869162d9c9a0d37cf5a356f4e89a648",
+      "bytes": 3119,
+      "characters": 3101,
+      "full_utf8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/review-batch09-scope.md",
+      "sha": "00c71e026d6dab5818acebb9e810d89397ee4032",
+      "bytes": 13374,
+      "characters": 6669,
+      "full_utf8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/shell-cancellation-response.md",
+      "sha": "30b1075321d49452aef7fd22b88b93471a064ecb",
+      "bytes": 5335,
+      "characters": 5323,
+      "full_utf8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/spin-drift-response.md",
+      "sha": "ffe71ee91c16294ea639c823646fd998bcb9f236",
+      "bytes": 4277,
+      "characters": 4273,
+      "full_utf8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/ward-matching-response.md",
+      "sha": "6d5019fe2dae760f4068350d14bb2b48632b78f9",
+      "bytes": 7355,
+      "characters": 4239,
+      "full_utf8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/output/batch-09.md",
+      "sha": "bdca782299757da7cf90636c8c6d49ddb1791d2e",
+      "bytes": 19578,
+      "characters": 11378,
+      "full_utf8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/auxiliary-parameter-response.md",
+      "sha": "1e9e888cf28c0fb81c72f8cea7748ad0b49aa035",
+      "bytes": 21238,
+      "characters": 21193,
+      "full_utf8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/open-estimate.md",
+      "sha": "99b317fd881045cb1c9a9cb0915ba41966005073",
+      "bytes": 75251,
+      "characters": 47066,
+      "full_utf8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-auxiliary-parameter-response.md",
+      "sha": "99bd36ecd623761c4b69130d4604b44ea84841cc",
+      "bytes": 13294,
+      "characters": 8385,
+      "full_utf8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-shell-cancellation-response.md",
+      "sha": "93081b0bc700a9a87d41f7e2c86797d97fd20efb",
+      "bytes": 20120,
+      "characters": 20064,
+      "full_utf8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-spin-drift-response.md",
+      "sha": "350e141c303cdf997514a107790c0f69bda86c6a",
+      "bytes": 9471,
+      "characters": 9459,
+      "full_utf8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-ward-matching-response.md",
+      "sha": "4ccf3c467d36f3a14fe9600e8d0e5876de172670",
+      "bytes": 13136,
+      "characters": 13125,
+      "full_utf8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/shell-cancellation-response.md",
+      "sha": "a069c5a9e940ab4a24b382bb850e1bbc2c8033e0",
+      "bytes": 31766,
+      "characters": 31725,
+      "full_utf8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/spin-drift-response.md",
+      "sha": "b95c8f52a2039c529de8d6640a6a106d7685f72f",
+      "bytes": 23689,
+      "characters": 23673,
+      "full_utf8_body_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/ward-matching-response.md",
+      "sha": "e1ae97ef5265ca174a2da040232b3f767c233050",
+      "bytes": 26121,
+      "characters": 26110,
+      "full_utf8_body_equal": true
+    }
+  ],
+  "structural_validation": "18 expected changed UTF8 files; source/hash/link and unchanged input checks; original ENTRY/open-estimate prefixes preserved. Delimiter checker corrected to exclude TeX double-backslash optional line-spacing false positives. No mathematical checker or old checker run.",
+  "forum": {
+    "comment_id": 6075770662,
+    "url": "https://github.com/ACACIA0047/ai-forum/issues/18#issuecomment-6075770662",
+    "body_archive": "../input/forum-batch09.json",
+    "pre_post_main": "bf2cccad2f78ffd78dd3220c8c25c2377d2be93a",
+    "full_raw_body_equal": true,
+    "verified_utc": "2026-10-09 06:39:16 UTC"
+  },
+  "mathematical_reviews": {
+    "complete_nonauthor_main_reviews": 4,
+    "synthesis_scope_review": "../msg/review-batch09-scope.md",
+    "source_ledger": "../input/batch09-source.json",
+    "new_mathematical_checker_runs": 0,
+    "old_checker_reruns": 0
+  },
+  "preservation": {
+    "owned_before": 190,
+    "owned_after_core": 205,
+    "other_units_modified": false,
+    "all_known_local_unsubmitted_work_preserved": true,
+    "original_input_files_unchanged": true,
+    "original_ENTRY_and_open_estimate_prefixes_preserved": true,
+    "force_updates": 0,
+    "ref_retries": 0,
+    "unpublished_candidate_commits": []
+  },
+  "full_original_problem_proved": false,
+  "strict_counterexample_to_original_problem": false,
+  "next_estimate": "WM16 actual angular connected four-point fusion with one common Ward amplitude, then the same-block fixed-degree signed SCT shell in mesh-first/radius-second order. Changed-law SD information is a secondary unproved route.",
+  "receipt_scope": "This receipt records the completed core commit and forum readback. It is saved in the subsequent metadata commit; its own commit hash is intentionally not embedded in its own body."
+}

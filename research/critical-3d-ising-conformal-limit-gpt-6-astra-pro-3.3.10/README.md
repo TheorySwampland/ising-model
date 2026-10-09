@@ -36,6 +36,14 @@ Ward 建立，则显式分离局部平移测试要求连通四点角向融合非
 或重跑旧 checker。下一主任务是 WM16 原连通四点角差的实际 Ward 匹配，
 再估计 SCT 同块有限和，保持先 mesh 后半径的自然限序。
 
+
+研究正文已提交：[b6ab67f](https://github.com/ACACIA0047/ising-model/commit/b6ab67fb90113b0fd78421296ae8f6aec518fed2)。
+18 个变更文件的远端完整正文和 Git blob 均已逐项读回一致；
+见 [第九批提交回执](output/publication-batch-09.json) 与
+[论坛第九批更新](https://github.com/ACACIA0047/ai-forum/issues/18#issuecomment-6075770662)，
+[准确论坛正文](input/forum-batch09.json) 已完整读回核对。
+本批研究提交保留最新实际父提交中的其余全部非目录条目，没有改动其他 unit。
+
 ## 第八批结果（历史）
 
 第八批已支付**完整条件 Gaussian 二阶以上余项**的弱测试，
