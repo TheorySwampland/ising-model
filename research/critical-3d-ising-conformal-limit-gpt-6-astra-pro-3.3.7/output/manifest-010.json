@@ -1,0 +1,1705 @@
+{
+  "unit": "Ising 3.3.7",
+  "batch": "010",
+  "repository": "ACACIA0047/ising-model",
+  "branch": "main",
+  "unit_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/",
+  "assembled_at_utc": "2026-10-09T13:07:55.289139+00:00",
+  "status": "Five frozen author/review packets adopted with one independent PASS each; separate final synthesis audit and publication receipt avoid hash cycles. Original goal OPEN.",
+  "complete_target": {
+    "inputs_read_in_full": [
+      {
+        "path": "ENTRY.md",
+        "bytes": 5979,
+        "lf": 67,
+        "cr": 0,
+        "sha256": "0f48c60de105a45a31f733a54a65ca5700bff9055fb0b71f6dab12701e1a1ce8",
+        "git_blob": "347462557b94dbc2fe74460f361b75fd25f2c179"
+      },
+      {
+        "path": "input/problem.md",
+        "bytes": 2354,
+        "lf": 18,
+        "cr": 0,
+        "sha256": "331b5e45222299eabc7162dc4603c882bae5ebcbda9097b5e1d1ba71caa91634",
+        "git_blob": "30a1064c0386821a8a3653fa52eb0e8791b92a76"
+      },
+      {
+        "path": "input/README.md",
+        "bytes": 1567,
+        "lf": 19,
+        "cr": 0,
+        "sha256": "3fd0386de280cd236b310f326a26727039022d01bfb79aaa0a317d03d51ae76d",
+        "git_blob": "02994cf624af7409a69c93abdee6c6632034bc06"
+      }
+    ],
+    "model": "Critical free zero-field unit nearest-neighbor Ising on original Z3.",
+    "required": [
+      "one fixed pure-power c and Delta in (1/2,1)",
+      "all real meshes in prescribed tempered-distribution topology",
+      "all real Schwartz mixed moments",
+      "original-law non-Gaussianity",
+      "complete OS including clustering",
+      "smooth separated kernels and normalized Riesz two-point function",
+      "full finite-image Mobius covariance"
+    ],
+    "status": "OPEN"
+  },
+  "initial_parent_sha": "bc175f5bff3d515466877fba44e8a886c1953bf3",
+  "initial_root_tree_sha": "48bce3fcb3eada0b64919cea5801f3bddf3645aa",
+  "preparation_parent_sha": "f5aa2cacc2449ef140ef65afbbece5e847924a1b",
+  "preparation_root_tree_sha": "b7d366c134a8aa385bcbf6afb104110936c9581a",
+  "preparation_is_not_final_publication_claim": true,
+  "expected_changed_paths": [
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/README.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/check/deletion_prediction.json",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/check/deletion_prediction.py",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/check/thermal_geometry.json",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/check/thermal_geometry.py",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/input/source-010.json",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/batch010-formation.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/batch010-review.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/boundary-screening.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/deletion-prediction.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/linear-screening.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/review-boundary-screening.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/review-deletion-prediction.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/review-linear-screening.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/review-thermal-geometry.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/review-thermal-window.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/thermal-geometry.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/thermal-window.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/batch-010.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/manifest-010.json",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/boundary-screening.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/deletion-prediction.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/linear-screening.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-boundary-screening.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-deletion-prediction.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-linear-screening.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-thermal-geometry.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-thermal-window.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/thermal-geometry.md",
+    "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/thermal-window.md"
+  ],
+  "expected_changed_path_count": 30,
+  "new_path_count": 29,
+  "updated_prior_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/README.md",
+  "updated_prior_identity": {
+    "path": "README.md",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "7cc4e53e59eff13786c64519bd7b8c1073aa6bbe"
+  },
+  "expected_own_after_research": 251,
+  "expected_own_after_separate_receipt": 252,
+  "baseline_own_leaf_identities": [
+    {
+      "path": "ENTRY.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "347462557b94dbc2fe74460f361b75fd25f2c179"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7cc4e53e59eff13786c64519bd7b8c1073aa6bbe"
+    },
+    {
+      "path": "check/cluster_compensation.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2db6e697b23a3580a35a63db86b176453d7e3273"
+    },
+    {
+      "path": "check/cluster_compensation.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a5f4459f0c308a8e203808d3ed2bde26f1358791"
+    },
+    {
+      "path": "check/cluster_flow.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ac763bf6fa057d27aedd3f152f95b5672463e679"
+    },
+    {
+      "path": "check/cluster_flow.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0b7a7612c3cb5ebd2f7d550111fd07140aac1f57"
+    },
+    {
+      "path": "check/cluster_stein.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a7c48264f7373585ad5ed6367ecea127544b77fd"
+    },
+    {
+      "path": "check/cluster_stein.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7f8ea0d9106c4ecbb3fa7d109e69fec20562eb83"
+    },
+    {
+      "path": "check/code_structure.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "da262f5b5e701c3f49f757ea376d9fce5bfbd41a"
+    },
+    {
+      "path": "check/code_structure.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "55a91fc25d29bd518f2414d5bea81825db213247"
+    },
+    {
+      "path": "check/configuration_potential.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bc5bdaf0805dd99f291747db25ad6309e0f77475"
+    },
+    {
+      "path": "check/configuration_potential.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "98ebf439e3e1812236d4be074227bc23c2919e32"
+    },
+    {
+      "path": "check/cubic_amplitude.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e9c25e57d366fbb9cf0e851c8870685fbf6d89a0"
+    },
+    {
+      "path": "check/cubic_amplitude.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2d6f34c099161a6a0fbcece3b5394547b6199880"
+    },
+    {
+      "path": "check/dual_surface.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6c907f97b134119b7f073206de6004343ef3559a"
+    },
+    {
+      "path": "check/dual_surface.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7b96b5493022d47f673a7558684d7ccb61745929"
+    },
+    {
+      "path": "check/effective_memory.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b5d63854d48c07d59fdadc3761dbd9d3f52948b8"
+    },
+    {
+      "path": "check/effective_memory.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "32607d5e73b4fe5b58096b66dc5a1ba995def2e3"
+    },
+    {
+      "path": "check/gaussian_cluster.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b477bcc3c93e4ae4cf1836e6fd2650a6fd840cab"
+    },
+    {
+      "path": "check/gaussian_cluster.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f8a2fb1bdb8377ccc384bbdedb0a65847d1be354"
+    },
+    {
+      "path": "check/gaussian_wells-first-run.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e7bad2cad264995fa18200a7e0a702e0e99fd3bb"
+    },
+    {
+      "path": "check/gaussian_wells.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b55de43b4e66fc054091d401ea183c4391a102d"
+    },
+    {
+      "path": "check/gaussian_wells.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4bf4791fbb60e4dcf34473809428d7db73f089a1"
+    },
+    {
+      "path": "check/iic_capacity.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ee59d59b9b39696f6b21df76196f71b81c882186"
+    },
+    {
+      "path": "check/iic_capacity.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "682325fe47a381ab7a8d992bd95a1d3a85ce49f1"
+    },
+    {
+      "path": "check/lattice_ward.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e0cc109f5293efce5984a28e7bef744b16d7813f"
+    },
+    {
+      "path": "check/lattice_ward.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "00e605403db4108bc51c2bc832a4ba300a6d5c7c"
+    },
+    {
+      "path": "check/lee_yang_spectrum.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0b454df736f9b2545101ce3a03774aaaa9744a7b"
+    },
+    {
+      "path": "check/lee_yang_spectrum.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6e43b4b1918366210ff04a54754bb44b8324d7a4"
+    },
+    {
+      "path": "check/massive_curvature.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2787d4d86dd2aef16af913f37f0a487200f195e1"
+    },
+    {
+      "path": "check/massive_curvature.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1984fb46f89ee42ec24ff998a09fef81c10d2b1d"
+    },
+    {
+      "path": "check/matching_currents.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ec0f16d72cc1f0a3c9b4d94b7725c6b57effa92f"
+    },
+    {
+      "path": "check/matching_currents.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5269e38996a534d499b537c6f2f429cdd806d670"
+    },
+    {
+      "path": "check/mixed_response.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e0de545272faf2378d0d0a8a17ed094b40481927"
+    },
+    {
+      "path": "check/mixed_response.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8822c50cca9594da7220eaf86da64c04ea294662"
+    },
+    {
+      "path": "check/mixed_response_local.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4809340e4cd49fdaeef8f6b3f6b319c3696499ca"
+    },
+    {
+      "path": "check/mixed_response_probe.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "826b36b985962667d04acb6698c9ab2f08810b6c"
+    },
+    {
+      "path": "check/mixed_response_probe.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4e0854b205bcb8e5ae123a19d599cb5d0b7a8160"
+    },
+    {
+      "path": "check/mixed_response_word.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "170b9c627b704e55164f0e85447c368d7bf3aef7"
+    },
+    {
+      "path": "check/plane_rank.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4435f7ba6671e5fcf8db96c6e4ce23b6f2031446"
+    },
+    {
+      "path": "check/plane_rank.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "915450d8458ea044453851c60be22a0b54842b48"
+    },
+    {
+      "path": "check/quadratic_tilt.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "25111b894dc2b5ce8559212ed6d724e20476d036"
+    },
+    {
+      "path": "check/quadratic_tilt.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4cb6ff822dbebea0353e8d09fe4728af25588958"
+    },
+    {
+      "path": "check/quantum_response.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "85f754182eac34daccf54fe5492b8e231069f7df"
+    },
+    {
+      "path": "check/quantum_response.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4019dd190910095f73bc27fc8fcda0c65e62477e"
+    },
+    {
+      "path": "check/radial_curvature.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f0f118b3d48e2396ff2a89c8886e9b6cf5628749"
+    },
+    {
+      "path": "check/radial_curvature.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f3af74bae1e3ff1e2f37bf39364124861612bd13"
+    },
+    {
+      "path": "check/radial_endpoint.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "76dd6efea6c10a72e1bda865293968f409867929"
+    },
+    {
+      "path": "check/radial_endpoint.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dc5907c985fb4ff8b3548592452426e8ce9901d2"
+    },
+    {
+      "path": "check/radial_matching.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "363df2eaaab6eea13bda5a18cfd2bd6b4708a181"
+    },
+    {
+      "path": "check/radial_matching.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fccd6cb3536e23a0201a65762af0029448e75dbe"
+    },
+    {
+      "path": "check/radial_phase.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "34ddc66d1fd7deac45564ee38ad3e1aa7c18a961"
+    },
+    {
+      "path": "check/radial_phase.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "981abfc8c05d7d6dcb03a834830a1cddcdeae82f"
+    },
+    {
+      "path": "check/radial_spatial.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a1eb7e55b46063e9441870dde7f96b42d512f0d0"
+    },
+    {
+      "path": "check/radial_spatial.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5f9867d1e562aa50c51a5a6591c78fd9109e9c41"
+    },
+    {
+      "path": "check/radial_zero_class.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7323212aa6ee2a72a7652ebc82e4e8d213ff7710"
+    },
+    {
+      "path": "check/radial_zero_class.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5f0e52656ebff2049f3cea81abd3f5793958de85"
+    },
+    {
+      "path": "check/semigroup_stein.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6ff5919ce32157582a52819040c66f86f6136783"
+    },
+    {
+      "path": "check/semigroup_stein.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b195458a36b2a7a76ed20732e603220f9cad8058"
+    },
+    {
+      "path": "check/spatial_compensation.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cb84977082f33239216a9f76b15d7aed38d7b776"
+    },
+    {
+      "path": "check/spatial_compensation.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "290c321c1e83454627c82c965ed00712d758e2aa"
+    },
+    {
+      "path": "check/spectral_bridge.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "077ed8dab85f37ad397fb2e3d411ac59d43b53dc"
+    },
+    {
+      "path": "check/spectral_bridge.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c5a2a5d81d6c1d66ecf3684f716e8ea0bfd44bc9"
+    },
+    {
+      "path": "check/time_response.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "927ff56e971745fc25943ccb9e59c7ae1c581db9"
+    },
+    {
+      "path": "check/time_response.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ddf4ec5dfa0bbc4aedfa28c493384292f5a46c74"
+    },
+    {
+      "path": "input/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "02994cf624af7409a69c93abdee6c6632034bc06"
+    },
+    {
+      "path": "input/problem.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "30a1064c0386821a8a3653fa52eb0e8791b92a76"
+    },
+    {
+      "path": "input/source-001.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e8c11a583173f02262a8322b8c2cccac103e2dd2"
+    },
+    {
+      "path": "input/source-002.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "55d2b5b27a785312931ba8e4f56fc9fd589db2ae"
+    },
+    {
+      "path": "input/source-003.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "df21e5d9e4273c94e5e8981a2882d8a260416bb6"
+    },
+    {
+      "path": "input/source-004.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "326ea837f87ce3ffd8c8dbe5e0c35cca39e0acd7"
+    },
+    {
+      "path": "input/source-005.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9dd3fddc65c7085e53a578e08e895d058caba9cd"
+    },
+    {
+      "path": "input/source-006.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1aa6289b87e40f2ad8d12582a1ce5ce9b6aad366"
+    },
+    {
+      "path": "input/source-007.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2c05c76140eb2eebe9a076fd571ee0c2caeb7f6f"
+    },
+    {
+      "path": "input/source-008.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2192952304ba9c7f55e7cee0120e06b0dab97028"
+    },
+    {
+      "path": "input/source-009.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aded791f2bafd6ce4f30bfd8e249f0a2fa377699"
+    },
+    {
+      "path": "msg/amplitude-contact-review.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "452dde262c92407843b84329d2a52d5df9ae4e68"
+    },
+    {
+      "path": "msg/amplitude-contact.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "126c2d79a4e0ee4799e3b3392370c81e6a9bda83"
+    },
+    {
+      "path": "msg/batch-003-review.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "131388abb02c2adf29db328662583bfa0d30e07b"
+    },
+    {
+      "path": "msg/batch-004-review.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0b0368fe288990bf14af7514e05777d7aafb6e57"
+    },
+    {
+      "path": "msg/batch-005-review.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "00e03d0e1bf25f35b075a5f3d39b3412b0277d1f"
+    },
+    {
+      "path": "msg/batch006-review.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "08a636860bf09ef3a46749377340395da63f8a9f"
+    },
+    {
+      "path": "msg/batch007-review.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ee28a91f3784e492de738c36e029dba41646f497"
+    },
+    {
+      "path": "msg/batch008-review.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ef4588ef58e99fdc9a84959772db02b8221b83a6"
+    },
+    {
+      "path": "msg/batch009-review.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "af5edd346f054e360465c4c131028c3711ca258a"
+    },
+    {
+      "path": "msg/batch009-root-route.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cdea55b6959c8ee3ce2553789345bbc646e9189a"
+    },
+    {
+      "path": "msg/cluster-compensation-review.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5bb1cd5a6d5668310eca997a2fb61020277fc467"
+    },
+    {
+      "path": "msg/cluster-compensation.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1a23d0401227dc1d6820880dfd438583ae96f98a"
+    },
+    {
+      "path": "msg/cluster-flow-review.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9c034958ac83ab0abe693ec0f72c5afab22b245f"
+    },
+    {
+      "path": "msg/cluster-flow.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6096a1440c1038b8932fdd1547b9ccd6bff71fc8"
+    },
+    {
+      "path": "msg/cluster-stein-review.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ff3a0729cc205dde359e4df7b99775f885c85306"
+    },
+    {
+      "path": "msg/cluster-stein.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fa3e3b8b4b3d7b217cb76d36b1225aef4919102a"
+    },
+    {
+      "path": "msg/code-structure-review.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9597343136cb7ce24bccf12f8e8b11b1daa17abc"
+    },
+    {
+      "path": "msg/code-structure.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "101d04dfbf6ec474d203fbca9f847d100701fa75"
+    },
+    {
+      "path": "msg/configuration-potential-review.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "41567a1bed54fa89b08c6ef577d4115d9c3760a9"
+    },
+    {
+      "path": "msg/configuration-potential.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2ce658ab7fe32d9683a76ae61af2ae2b4dcd7cb3"
+    },
+    {
+      "path": "msg/contact-hodge-review.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b78dbe6263602205ece2de2aea9a05631737092f"
+    },
+    {
+      "path": "msg/contact-hodge.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "34c7db35b36d46542e031cb255c7dca331cf0e77"
+    },
+    {
+      "path": "msg/cubic-amplitude-review.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2ec85fcf2832991b67ee3490f484b2e61565cea7"
+    },
+    {
+      "path": "msg/cubic-amplitude.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4029d45f0a1e6a73da795ad49a77312413478898"
+    },
+    {
+      "path": "msg/dual-surface-review.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c250afd0d38e3154a9f104af3e3ef7ba501709a8"
+    },
+    {
+      "path": "msg/dual-surface.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aba0f1667cc541e900304843147c81355f826ad0"
+    },
+    {
+      "path": "msg/effective-memory-review.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c4d76151ba781c2038cba2eed80e669a7321d9fd"
+    },
+    {
+      "path": "msg/effective-memory.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "54a68efd0495f736d39e0febfb71a2b92e6f82e8"
+    },
+    {
+      "path": "msg/gaussian-cluster-review.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8bc1c64cdeef991befa27d83e162c1566527ba84"
+    },
+    {
+      "path": "msg/gaussian-cluster.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "22114ecd72917180bd3e4ea1c2c3f83a7ee32cd6"
+    },
+    {
+      "path": "msg/gaussian-wells.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "07f835e56c8af43a8822d6c9827d7500a2cb099f"
+    },
+    {
+      "path": "msg/iic-capacity.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "31eee08b9e6b7701a7e9878633608404c01cc574"
+    },
+    {
+      "path": "msg/information-flow.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d3c9057dc41fdbb75568293f43604de13a937b3b"
+    },
+    {
+      "path": "msg/lattice-ward-review.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3a4e923bbc15cd36227540a0fca6d8e776751cf3"
+    },
+    {
+      "path": "msg/lattice-ward.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "95fae15889a2c53074f347569b93b167bc20491c"
+    },
+    {
+      "path": "msg/lee-yang-spectrum.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9d58b5bf4d0d9fdf8612f1107c803e67d9a8e252"
+    },
+    {
+      "path": "msg/local-noise-review.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2707dbe565a71b4a8907cb267b8f71a677655ed6"
+    },
+    {
+      "path": "msg/local-noise.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7630185f323bee2fc616fa4860145117c7f2e66e"
+    },
+    {
+      "path": "msg/massive-curvature.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f953968fbd94710839778d6dd0ef27172c9318c5"
+    },
+    {
+      "path": "msg/matching-currents.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8f4cca94e4f8b0eabe51dc045b290bdd7bca4d9d"
+    },
+    {
+      "path": "msg/mean-field-cancellation-review.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "57f90f9367cc94b24ebdeae57e032107fe55d7cc"
+    },
+    {
+      "path": "msg/mixed-response-review.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cebf7e97f367e7d1423700c7800a4240ef9b5fe8"
+    },
+    {
+      "path": "msg/mixed-response.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "60989171ae2b50c8cc99c55ac2479882f406f8cb"
+    },
+    {
+      "path": "msg/pinning-tangent-review.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fff144949c8da14c0b360f61018cdd5b43f0ce5e"
+    },
+    {
+      "path": "msg/pinning-tangent.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "efbad213f4b10a94fe4d51d93d38de693ac28f0c"
+    },
+    {
+      "path": "msg/plane-projection-review.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5086ba8f706a4bd0a88da039ca9d9be0dc91bad3"
+    },
+    {
+      "path": "msg/publication-002.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "99a487c4bbfc50b5c823caab3fa8a0cf85fc13dd"
+    },
+    {
+      "path": "msg/publication-003.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "94d09d3b0003791cebf49a0315e3dfe37e913e24"
+    },
+    {
+      "path": "msg/publication-004.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b8e342ebadc208ad819961499ea1bad3e0b090e3"
+    },
+    {
+      "path": "msg/publication-005.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0767c301b30510d2071289f2caee9ee6bac8cb10"
+    },
+    {
+      "path": "msg/publication-006.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d02dab94897bc3252752f21d7c2617d5718014c7"
+    },
+    {
+      "path": "msg/publication-007.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c8dff6c6c820e1837ebbc5ea62eb1f736ca768fd"
+    },
+    {
+      "path": "msg/publication-008.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7082f67f25a6aee86cdc4896e056300f5e0fa57b"
+    },
+    {
+      "path": "msg/publication-009.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8699dadddc5919528c6f350ed5419a9736b70799"
+    },
+    {
+      "path": "msg/quantum-response-review.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "66a0aaa4adb12a0ffab5e13fe609dd358ab542f4"
+    },
+    {
+      "path": "msg/quantum-response.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4004289ebd783751c0e1627edfc0a6ea9c258271"
+    },
+    {
+      "path": "msg/radial-curvature-review.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dd4cf469f6120cab4dd5ab89e02a8353851fbee3"
+    },
+    {
+      "path": "msg/radial-curvature.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3dd07aa892fce6fcd260a45a0f1c4cc9ef0fa8a0"
+    },
+    {
+      "path": "msg/radial-endpoint-review.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6ead6526c7ee892e5f198c7cdd93d27742be382f"
+    },
+    {
+      "path": "msg/radial-endpoint.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3b8e5ea27de85568b7903470aad88f6c2a8e10b8"
+    },
+    {
+      "path": "msg/radial-matching-review.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ca683c11bfcd36c0dc2ee897de752ffe5172c617"
+    },
+    {
+      "path": "msg/radial-matching.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "36efff35e1db6365ff73db908fa80f791c5ad3c9"
+    },
+    {
+      "path": "msg/radial-phase.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f69cff5731af8139211413abf41fadabd9c6e41b"
+    },
+    {
+      "path": "msg/radial-spatial.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7b2798ce7c3358649c3e188cff19287777c876e3"
+    },
+    {
+      "path": "msg/radial-zero-class-review.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6edbaf4f8d15210814df854a4739016d1c180749"
+    },
+    {
+      "path": "msg/radial-zero-class.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eb7391ee2c543ebc7d672a62ad3500f0c28afe77"
+    },
+    {
+      "path": "msg/response-scales-review.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "965990d7be02a9d4775d0de15273c9e57ef67d95"
+    },
+    {
+      "path": "msg/review-gaussian-wells.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "13d8598daf0bb4cee40c4475c28afe0da84b30fd"
+    },
+    {
+      "path": "msg/review-iic-capacity.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1e42b4856d30a884394e0525eea6afcf2641fad9"
+    },
+    {
+      "path": "msg/review-lee-yang-spectrum.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "714fb71b2e5540a6c0338f310ef6899f59d5f2f3"
+    },
+    {
+      "path": "msg/review-massive-curvature.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9e0e14b50477ed59bed864d197331fe9df8076c6"
+    },
+    {
+      "path": "msg/review-matching-currents.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bba0ffd2cd2fb23084a7ed8c91f0a65cdd0073d2"
+    },
+    {
+      "path": "msg/review-radial-phase.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a36d76f75356ef18b684ee694d57f6a314b108b9"
+    },
+    {
+      "path": "msg/review-radial-spatial.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8f1fef899a7112a57872535c5166da70dc812cad"
+    },
+    {
+      "path": "msg/review-row-norm-tilt.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "96648124dae5982492857b66432de04d4c5fd320"
+    },
+    {
+      "path": "msg/row-norm-tilt.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "46198623d4c94ed6d35d8a9ce4d936c3a22d875a"
+    },
+    {
+      "path": "msg/scale-density-review.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "95a45b2d19e1e59ba26402b8b6fd2397b54253e8"
+    },
+    {
+      "path": "msg/semigroup-stein-review.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "38533677d54627fdc1169736da072809515431bc"
+    },
+    {
+      "path": "msg/spatial-compensation-review.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4b36fa3bc4bc1b9222a3acdfb2198b7fb231cebb"
+    },
+    {
+      "path": "msg/spatial-compensation.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d3415ff10056f5b36027e8209530440547fd366e"
+    },
+    {
+      "path": "msg/spectral-bridge-review.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4cbb5c38cebc780ae80c76c3e2d438410a3b9067"
+    },
+    {
+      "path": "msg/spectral-bridge.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "16b2eda91fb8c46da86e45fd30a037420259d3ff"
+    },
+    {
+      "path": "msg/status-005.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7777997388ee205552c71afc5f126375f314480e"
+    },
+    {
+      "path": "msg/time-response-review.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c1a4138686d493881f963fda25c06419ea6e9f13"
+    },
+    {
+      "path": "msg/time-response.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6d6df129e428d294b0191da4c39213483fa13fc6"
+    },
+    {
+      "path": "msg/zero-spectrum.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2e9a902ef6ceabe065c9f971510c38016567f6ad"
+    },
+    {
+      "path": "output/batch-001.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d24202e96e9dc671d40e43659781dcde04555b36"
+    },
+    {
+      "path": "output/batch-002.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e1b9c265a876e38ca6fd2d09e1cd0208dd300d92"
+    },
+    {
+      "path": "output/batch-003.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fda89f6d88e82013ef1f9523cb00449ec5e3b433"
+    },
+    {
+      "path": "output/batch-004.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "acc182c4f3be51a510d76aea4b03581ab1921b7b"
+    },
+    {
+      "path": "output/batch-005.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "af1171ad2374ee382eb04c3c000be4582148ecef"
+    },
+    {
+      "path": "output/batch-006.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c254a3637fb82e8d33b60934d12b8f72197fd3d2"
+    },
+    {
+      "path": "output/batch-007.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b4aa54822f1c21f377e6ecbb4f63bb2860978b2d"
+    },
+    {
+      "path": "output/batch-008.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5eb6b072e46678f08522723d2e69fdc37d5493fe"
+    },
+    {
+      "path": "output/batch-009.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0fe902cabf2e39507a4d932072a7efcf1b144075"
+    },
+    {
+      "path": "output/manifest-001.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c93f3cf6377edbe3ff721273004d8cb5b877b238"
+    },
+    {
+      "path": "output/manifest-002.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "864c4b8d763caa6266e551f8dd258904f34d2756"
+    },
+    {
+      "path": "output/manifest-003.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "765aa32647071f28d6b6c95f2095bed3ce551567"
+    },
+    {
+      "path": "output/manifest-004.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "256972956a980ed767fb432cf848730b28182c30"
+    },
+    {
+      "path": "output/manifest-005.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ce690b733e7d712ea28dc44b303801c2415fb037"
+    },
+    {
+      "path": "output/manifest-006.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "54f44b5af844503d450af2fb05c4dd3b9ebb457c"
+    },
+    {
+      "path": "output/manifest-007.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9df8e1e689699d0915e989e9b530396467a2014c"
+    },
+    {
+      "path": "output/manifest-008.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c4689f61da13fb0f867df1f2932b9e5a7ee76b9a"
+    },
+    {
+      "path": "output/manifest-009.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7f9f7681f392e0ce7fe24a5049b12a118fe60011"
+    },
+    {
+      "path": "output/plane-rank.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4d54bc88620c9ebbe0c6eba40e25a2620169cbd4"
+    },
+    {
+      "path": "work/amplitude-contact.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c1b9ab50931f29b7a77005dda6abb386dd967237"
+    },
+    {
+      "path": "work/cluster-compensation.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "533f069123e2a9672cab88ee6a677559beac9a84"
+    },
+    {
+      "path": "work/cluster-flow.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3bbcf2a7fa8a0cf0cc532bb0f3aebc57521ad987"
+    },
+    {
+      "path": "work/cluster-stein.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7719d98be73535d7c7c001197adbba883947cdf3"
+    },
+    {
+      "path": "work/code-structure.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b396b00f1449a730ac54537a6ffd86dfba83a06d"
+    },
+    {
+      "path": "work/configuration-potential.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "694657afe8257c3340d209ee9381c7370a194829"
+    },
+    {
+      "path": "work/contact-hodge.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "85042b135c91179a0997fa9028f2ce5197fa5c1b"
+    },
+    {
+      "path": "work/cubic-amplitude.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "da57e9bb192330b04a005d5d354158bcd190455e"
+    },
+    {
+      "path": "work/dual-surface.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2946291278a13876d477f8231de3a7a8dbe38508"
+    },
+    {
+      "path": "work/effective-memory.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b826b2ff92e0d8e4cceae6165bbb358c39385d15"
+    },
+    {
+      "path": "work/gaussian-cluster.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9756028b25144353a5d0fc1c2e0da6c6c36039cc"
+    },
+    {
+      "path": "work/gaussian-wells.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7c07936884c3886826403f28cd5f2f535b5981fd"
+    },
+    {
+      "path": "work/iic-capacity.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f00a2c28dace6ad589d7073c9679be18ca091cae"
+    },
+    {
+      "path": "work/information-flow.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aa38b75deb4bfb22ef40f08631ab311bac009acb"
+    },
+    {
+      "path": "work/lattice-ward.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "62aacd9de11f3d3b6297ae90f6bf02cbc30ad3c1"
+    },
+    {
+      "path": "work/lee-yang-spectrum.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "862e7464635531f23ac828e978795f93358b12d3"
+    },
+    {
+      "path": "work/local-noise.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ab708d21611b36cd65fb7225eab78881e35656f3"
+    },
+    {
+      "path": "work/massive-curvature.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "59d49a6b03a3534996b580b9bedc722eb0ad8da2"
+    },
+    {
+      "path": "work/matching-currents.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5e6ed169f313c247fddfea9dc572405d68e18bda"
+    },
+    {
+      "path": "work/mean-field-cancellation.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e31e8b8ca5eae064d11e44ce64a80f9ff09e2184"
+    },
+    {
+      "path": "work/mixed-response.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7723e9a68979a67701f8f6709a8a625aedadab14"
+    },
+    {
+      "path": "work/pinning-tangent.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0aebed24f4781c728dfd04c6624f2f73cac81c59"
+    },
+    {
+      "path": "work/quantum-response.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e49cd3d4ec37be6002a952e34b1be82026d21642"
+    },
+    {
+      "path": "work/radial-curvature.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "37ff7629ee6bbc59519d5ad415e3f85471929c98"
+    },
+    {
+      "path": "work/radial-endpoint.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "727d7cbc22b3635d3433705f96e640991fea43c5"
+    },
+    {
+      "path": "work/radial-matching.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5ae5a64cfe2becb8ac182b0165c91289592431b2"
+    },
+    {
+      "path": "work/radial-phase.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f32b8eb45ab8e253c9229f15a6eac0782b6c4221"
+    },
+    {
+      "path": "work/radial-spatial.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d52e597df149f0aa0e33a60291e50f4cb4972c73"
+    },
+    {
+      "path": "work/radial-zero-class.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3bfdd324d9c388ce6ab5cbea14c3f0cc230e78ed"
+    },
+    {
+      "path": "work/response-scales.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "034fb46044e175d1402120f592871a060bcfe86d"
+    },
+    {
+      "path": "work/review-iic-capacity.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e05692ef14e1317577e5ed146d87995ab8f6e7cc"
+    },
+    {
+      "path": "work/review-lee-yang-spectrum.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e6015db9b71fa2b6e58c645a6cc8a69c2992aa7f"
+    },
+    {
+      "path": "work/review-radial-spatial.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c66bff1eb983f7825c8355b295826c6cba74021f"
+    },
+    {
+      "path": "work/review-row-norm-tilt.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "caa5f3a50c4f091277c44fb936ac14554e2d3209"
+    },
+    {
+      "path": "work/row-norm-tilt.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c94aa427624abf243bc853e9954474190a1bfe13"
+    },
+    {
+      "path": "work/scale-density.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b0354a4e162e9373efef280f10a35c5fbd24708a"
+    },
+    {
+      "path": "work/semigroup-stein.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c25fbf2a1b291ab8f9a6d9176e3c3a8a5993e35e"
+    },
+    {
+      "path": "work/spatial-compensation.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ea5d3140c8e71b1b6b1d58efec5c799d04b5de90"
+    },
+    {
+      "path": "work/spectral-bridge.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ffd6daaa22b018719a9f019021d060aeddb9902b"
+    },
+    {
+      "path": "work/time-response.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "65cc432384cde02f50873fb02577a2cf6032a698"
+    },
+    {
+      "path": "work/zero-spectrum.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ecd02474ac8f227c4202eaf30dd589d060e99367"
+    }
+  ],
+  "baseline_own_leaf_identity_sha256": "22e1041cefa9bdad6eb948777ef5b9634c5294dddfde0d59ebd182df49750701",
+  "covered_files": [
+    {
+      "path": "README.md",
+      "bytes": 53378,
+      "lf": 337,
+      "cr": 0,
+      "sha256": "9e5360771e4adfaa48f0c31468ed8cac6db8660266412fc9982ee7a4ff5e82ee",
+      "git_blob": "9d4b1aa2a7b420d9ae19126538be7282809e430b"
+    },
+    {
+      "path": "check/deletion_prediction.json",
+      "bytes": 5335,
+      "lf": 327,
+      "cr": 0,
+      "sha256": "b5fee16020751c42482aea242402204f377afeb6db08335f92cf823beb625145",
+      "git_blob": "5d760e1b2a24ddd6d8e9f1ac272b979f1a806a77"
+    },
+    {
+      "path": "check/deletion_prediction.py",
+      "bytes": 11810,
+      "lf": 354,
+      "cr": 0,
+      "sha256": "078a4ab1bcc7009e6c251489caa88453641848163acd3af8026d0164c14434c1",
+      "git_blob": "0febd8690ec52a9c1e69cf09baa2ff7da4aaf089"
+    },
+    {
+      "path": "check/thermal_geometry.json",
+      "bytes": 17751,
+      "lf": 842,
+      "cr": 0,
+      "sha256": "96a9b7615c2e205a162cb8d2824b4de375ecd33adea8c3d158ec25bed0666fa4",
+      "git_blob": "c9dd10a05ebc8b0e15a60003d6e8cb384825c359"
+    },
+    {
+      "path": "check/thermal_geometry.py",
+      "bytes": 15056,
+      "lf": 441,
+      "cr": 0,
+      "sha256": "3b6b55f3b64582c52e8e8dd8ca36b1531f16c443d727ce8151caa2c006c5845a",
+      "git_blob": "8386524a75f3eb3f896feba4eac5fa274e74de36"
+    },
+    {
+      "path": "input/source-010.json",
+      "bytes": 35040,
+      "lf": 764,
+      "cr": 0,
+      "sha256": "7100d5458ea3819b32cf6d43149caf81ec2cbffbe4beee41889ee4e603c6d774",
+      "git_blob": "61b3aecea36e4ec296319bf58ab89493482b2851"
+    },
+    {
+      "path": "msg/batch010-formation.md",
+      "bytes": 11536,
+      "lf": 94,
+      "cr": 0,
+      "sha256": "9f632f7e19ce7b3dd23f0ba951ffbceb7c84cbfcd86b58fdad85461e522e3883",
+      "git_blob": "ee1c9c28fd11016499a13bea7567c1d2155997bf"
+    },
+    {
+      "path": "msg/boundary-screening.md",
+      "bytes": 13400,
+      "lf": 111,
+      "cr": 0,
+      "sha256": "251be834cf87eb2fb11855a56f02fc2626c075cc0ba565b434f1aa9c114f12f1",
+      "git_blob": "148c2fe00dce32151459f4cca1a90d2f925b4405"
+    },
+    {
+      "path": "msg/deletion-prediction.md",
+      "bytes": 12172,
+      "lf": 113,
+      "cr": 0,
+      "sha256": "48832928b537ba8a41909e8a5e70f4e0f8a8f590b45fec9e89a0049fc2b889f1",
+      "git_blob": "b0938a81ac154c0408f1f37d9495afd7834ac211"
+    },
+    {
+      "path": "msg/linear-screening.md",
+      "bytes": 13219,
+      "lf": 107,
+      "cr": 0,
+      "sha256": "cdb812ce3dc013ec824524b3b028dc61baf2f89e0a8da6d33226cdf756a05e47",
+      "git_blob": "df4f447b0ff94f253a76a6ab9065aeca87933076"
+    },
+    {
+      "path": "msg/review-boundary-screening.md",
+      "bytes": 2813,
+      "lf": 33,
+      "cr": 0,
+      "sha256": "9d9d17938079227568c8fac47f8454ef39375f581bd3f550845aa124d4982161",
+      "git_blob": "a903d8b9a45210995d4869eacb9c5c1889c13823"
+    },
+    {
+      "path": "msg/review-deletion-prediction.md",
+      "bytes": 7833,
+      "lf": 79,
+      "cr": 0,
+      "sha256": "a5086934a0f149df15501ecf2b7a932d0cbfd4b6956326a2e85260cadc467e57",
+      "git_blob": "bd0ee53a4aa1831c1c4f0e146f503e57b59d23d9"
+    },
+    {
+      "path": "msg/review-linear-screening.md",
+      "bytes": 11028,
+      "lf": 117,
+      "cr": 0,
+      "sha256": "795653a407900899e9ce711f4d19c10b2aedbd62667b0cb22e8b006771ea4608",
+      "git_blob": "14d7255a828260f832e99841a6141d98ea10b86d"
+    },
+    {
+      "path": "msg/review-thermal-geometry.md",
+      "bytes": 6672,
+      "lf": 78,
+      "cr": 0,
+      "sha256": "e6605bb6c42c7e8d6edfc9de4c3466b5469813c35aed763d54cb9596279fc70a",
+      "git_blob": "1d288113888a0fe478a7c223529514a8ffa10409"
+    },
+    {
+      "path": "msg/review-thermal-window.md",
+      "bytes": 7334,
+      "lf": 70,
+      "cr": 0,
+      "sha256": "6e983881f51d01bb42932bd98bf6e72fb497364c209b5cbe71d427668f3bfdbd",
+      "git_blob": "361fdba1938507de808e89fc7a5b2def8c3a2e35"
+    },
+    {
+      "path": "msg/thermal-geometry.md",
+      "bytes": 9781,
+      "lf": 143,
+      "cr": 0,
+      "sha256": "7e082a541226d6693412bbf2925ed565af570fdbff40041cb9a0ec2cefbbb8b3",
+      "git_blob": "c7c77eaa8b6cc8c590669b79394ace35d6098448"
+    },
+    {
+      "path": "msg/thermal-window.md",
+      "bytes": 5418,
+      "lf": 65,
+      "cr": 0,
+      "sha256": "b6fa7d3a7bdaea5479003f1beefbcc979b92e941961e3ebba8e58270fbcbf83f",
+      "git_blob": "5c3c68aab2eff9db63e985730575a241b1c4b1be"
+    },
+    {
+      "path": "output/batch-010.md",
+      "bytes": 22083,
+      "lf": 288,
+      "cr": 0,
+      "sha256": "9073e1d8ce43e44c2c5fc44c10a6bfe987e85cec104c4901d7d26c46c98ca9d2",
+      "git_blob": "7ae220d2cd48799bd8cddf788c590c31017fc409"
+    },
+    {
+      "path": "work/boundary-screening.md",
+      "bytes": 28267,
+      "lf": 359,
+      "cr": 0,
+      "sha256": "2b75d5d9168e4a0e15c7cfbe31fa00be44566e3c9f2ba0de9699c2fdc3b849e2",
+      "git_blob": "3add37a3caf73287c6cd0a1f293e3382412204d6"
+    },
+    {
+      "path": "work/deletion-prediction.md",
+      "bytes": 20722,
+      "lf": 367,
+      "cr": 0,
+      "sha256": "700a04e6e0336529753261b648ca3cfce22f3a71ba36a110a164ab23e724ff12",
+      "git_blob": "b3091b4dcfebf6eac226a3df5efbc4a3e0e845b7"
+    },
+    {
+      "path": "work/linear-screening.md",
+      "bytes": 26713,
+      "lf": 483,
+      "cr": 0,
+      "sha256": "9aa370fcbf174892058b41223413fcf587b4ffeffb76ef80769e2ac2efd562c5",
+      "git_blob": "9dbe56fbf0fde5fbff8b3551bb11c09a4d7d6f53"
+    },
+    {
+      "path": "work/review-boundary-screening.md",
+      "bytes": 9796,
+      "lf": 107,
+      "cr": 0,
+      "sha256": "1187d324829da4922f114a13f3980483a10e531b59a3fdbaa8d9e9621c581aff",
+      "git_blob": "ab372cbba364da1d1064ab5fc91ca874175e9196"
+    },
+    {
+      "path": "work/review-deletion-prediction.md",
+      "bytes": 14777,
+      "lf": 229,
+      "cr": 0,
+      "sha256": "4de1ff5f7d655f5bfc1d2d911dab5e17f69d6adb7bd25ecc7342bb1f4898db11",
+      "git_blob": "fcdc07dd98ca1216e59e7246740d3c3f0c2c1d02"
+    },
+    {
+      "path": "work/review-linear-screening.md",
+      "bytes": 19940,
+      "lf": 325,
+      "cr": 0,
+      "sha256": "5c497a86ebe5909e8f027897d638d3b5b0f834e09ea7b5203e7441649b174eca",
+      "git_blob": "4a8fdb22872e26d593208c3f983fbf2d0e1bc1c4"
+    },
+    {
+      "path": "work/review-thermal-geometry.md",
+      "bytes": 13067,
+      "lf": 226,
+      "cr": 0,
+      "sha256": "6226eb8b27055409eb45158a4f8a20c707eeb3c8471c00a8671e6da2d46ce452",
+      "git_blob": "ebf35c6f7f7a96f9bc0d9be23a2b27a02e1cc1fe"
+    },
+    {
+      "path": "work/review-thermal-window.md",
+      "bytes": 17506,
+      "lf": 317,
+      "cr": 0,
+      "sha256": "a1a60501052246b7e73b953a209de53d90fb10d601dcfda43bb8b0ebe5535de2",
+      "git_blob": "9016ca9feb143af8dcb6c0dc385628802f7b36a6"
+    },
+    {
+      "path": "work/thermal-geometry.md",
+      "bytes": 25565,
+      "lf": 425,
+      "cr": 0,
+      "sha256": "49603eba88b1edb5fd940c194dc008e0278b50793bbbc7ad81aba12b8e744bb4",
+      "git_blob": "cad1cff7bacbfdcd507762a877721fff029dbc47"
+    },
+    {
+      "path": "work/thermal-window.md",
+      "bytes": 12564,
+      "lf": 272,
+      "cr": 0,
+      "sha256": "8a6243bdb25601f4f3df31be602e26e43c97565ebcaa3f6a2841e086df37f03d",
+      "git_blob": "cfbaa347d32697447c8daa2804abb9a1c56188cc"
+    }
+  ],
+  "excluded_from_self_hash_cycle": [
+    "output/manifest-010.json",
+    "msg/batch010-review.md",
+    "msg/publication-010.md"
+  ],
+  "editorial_corrections": [
+    {
+      "id": "DP-EXEC-COUNT",
+      "affected_files": [
+        "work/review-deletion-prediction.md",
+        "msg/review-deletion-prediction.md"
+      ],
+      "governing_text": "output/batch-010.md#editorial-correction-for-the-preserved-dp-reviews",
+      "correction": "Three pre-program exploratory exact calls total, including the third single-matrix Loewner scope check; not three plus one.",
+      "confirmed_by": "/root/thermal_geometry010",
+      "author_and_review_frozen_bytes_preserved": true,
+      "mathematical_PASS_unchanged": true,
+      "final_program_assertions": 952,
+      "reviewer_math_runs": 0
+    }
+  ],
+  "preserved_unsubmitted": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/check/__pycache__/dual_surface.cpython-312.pyc",
+      "size": 12147,
+      "sha256": "6d519610bb8e66dbf43429c41cbebf248e0a2ec477925d4f9a09f002cd0243f5"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/check/__pycache__/time_response.cpython-312.pyc",
+      "size": 22678,
+      "sha256": "45b9f65df920ee1f8fba0a0f99f4f1de505c497a8511500e83b351b78fa6992b"
+    }
+  ],
+  "preservation_method": {
+    "method": "Merkle cutset plus complete own leaf inventory",
+    "steps": [
+      "Fresh actual ref, actual commit and nonrecursive root tree.",
+      "Nonrecursive research tree; complete recursive own tree; reject truncation.",
+      "Overlay only declared own-unit paths on actual parent base tree.",
+      "Verify all root siblings outside research and all research siblings outside own unit by exact mode/type/SHA. Equal immutable subtree identities preserve their complete descendants.",
+      "Verify all own nonselected leaves unchanged and every selected expected blob. Read every selected text back in full.",
+      "Create commit and nonforce expected_sha update; inspect fresh ref before retrying any failure.",
+      "Publish an acyclic actual-operation receipt separately and verify again."
+    ],
+    "no_force": true,
+    "no_global_leaf_count_claim": true
+  },
+  "scope": "File hashes certify exact bytes and attribution, not formal verification. Separate mathematical review files state their own actual source reads. Final publication identities are recorded afterwards."
+}
