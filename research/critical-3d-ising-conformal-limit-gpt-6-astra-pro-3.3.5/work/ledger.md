@@ -4,7 +4,17 @@
 
 The complete proposition in [input/problem.md](../input/problem.md) remains the target. No weakening to a subsequential, Gaussian, similarity-only, or already-assumed CFT limit is accepted as completion. Other units remain read only and equal in status.
 
-## Current continuation: batch 33
+## Current continuation: batch 34
+
+2026-10-09 UTC. Adopt the exact [DC manuscript](gram-deletion-covariance-fee.md)/[complete review](review-gram-deletion-covariance-fee.md) and [KH manuscript](mass-truncation-kernel-obstruction.md)/[complete review](review-mass-truncation-kernel-obstruction.md). [Report](../output/batch-34.md), [report review](review-batch-34.md), [source](../input/batch34-source.json), [binding audit](../input/batch34-source-binding-audit.json).
+
+DC retains the complete pure deletion-matrix contribution in the old HM traced fourth derivative. In the original initial Gram law, the full fee containing \(M_C^2+\tau_C+3M_CK_2+4K_3\) is at most14, both deletion-covariance fees are at most28, and \((M_C+M_D)^2+\tau_C+\tau_D\) is at most36. The old mass-only36 stays attributed to HM; no PSD deletion order or matrix commutation is used.
+
+KH fixes each positive time and restores strictly positive finite source/rates/couplings. Its supported component pair has \(M_C+M_D\le2/N\) and divergent actual-output integrated single kernel, while the same original \(\Pi_0\)-weighted contribution can be at most \(1/N\). This rules out a uniform bounded-mass individual-kernel estimate over the specified finite class. It does not rule out the signed full RP5 mean, a truncated mean, or the original cubic-lattice budget.
+
+Both original component probabilities, source normalization, full root sum and mean-inside-square remain in force. The next estimate must retain rarity while paying the shared density ratio and moving posterior Hessian. Later forest work is excluded here. Each math group has one complete nonauthor review; the report/source ticket adds none. All other units remain equal/read only; the original full goal stays OPEN.
+
+## Previous continuation: batch 33
 
 2026-10-09 UTC. Adopt the exact [GM manuscript](initial-gram-component-mass.md)/[complete review](review-initial-gram-component-mass.md) and [HM manuscript](gram-component-second-moment.md)/[complete review](review-gram-component-second-moment.md). [Report](../output/batch-33.md), [report review](review-batch-33.md), [source](../input/batch33-source.json), [binding audit](../input/batch33-source-binding-audit.json).
 

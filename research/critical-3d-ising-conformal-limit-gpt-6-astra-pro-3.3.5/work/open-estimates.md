@@ -1,6 +1,14 @@
 # 接续所需的具体估计与原题缺口
 
-更新：2026-10-09，第三十三批；各历史段保留其当时假设。完整目标仍是 [原题](../input/problem.md)。本文件记录可以继续攻击的命题及其逻辑位置；没有把这些命题写成已经得到的 Ising 性质。
+更新：2026-10-09，第三十四批；各历史段保留其当时假设。完整目标仍是 [原题](../input/problem.md)。本文件记录可以继续攻击的命题及其逻辑位置；没有把这些命题写成已经得到的 Ising 性质。
+
+## 第三十四批：概率权重、删图影响与实际核必须共同处理
+
+[DC](gram-deletion-covariance-fee.md)／[独审](review-gram-deletion-covariance-fee.md)与[KH](mass-truncation-kernel-obstruction.md)／[独审](review-mass-truncation-kernel-obstruction.md)按冻结原文采用；详见[报告](../output/batch-34.md)、[报告审查](review-batch-34.md)、[source](../input/batch34-source.json)及[绑定审计](../input/batch34-source-binding-audit.json)。
+
+DC 的初始联合费用控制质量平方和删图协方差差 \(\tau_C+\tau_D\)，但尚不给正时间或指数矩控制。KH 排除在整个有限适配类中仅按 \(M_C+M_D\le L\) 取原单个核的一致有限上界：固定正时间下存在有支持、质量趋零的大核；该指定项的原概率加权贡献仍可趋零。不能由此推断原截断或完整均值发散。
+
+接下来的明确对象仍是 RP5 的同一实际输出积分，必须同时保留 \(Q_k(C)Q_k(D)\)、初始 Gram 权重、带符号的移动 Hessian 内积和完整根求和。初始 \(\tau\) 费用能否进入这一联合控制仍待证明；森林候选和其他 unit 的后续新稿未被本批采用。原三维非高斯共形全标度极限继续 OPEN。
 
 ## 第三十三批：初始 Gram 二阶矩之后的实际联合核
 

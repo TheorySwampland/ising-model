@@ -1,5 +1,13 @@
 # Input
 
+## 第三十四批来源与采用边界（2026-10-09）
+
+[batch34-source.json](batch34-source.json)逐件保存 DC43、KH42 的六份作者 source／freeze／独审 source 原始 UTF-8 文本，保留历史 checkpoint 措辞、后续冻结和实际独审身份；同时保存报告冻结、完整第33批实际发布收据及本批目录核对。[报告审查](../work/review-batch-34.md)与[绑定审计](batch34-source-binding-audit.json)随后绑定完整采用和导航。
+
+DC 与 KH 各保留一份完整非作者数学票，作者侧手核和报告采用审查不增加票数。原已支付 CJN Theorem1 \(k=2\) 的范围不扩大；后续文献检索仅是未打开正文、未采用的路标。KH 的大单核与小原概率贡献必须一起读取，不可改写为完整实际预算的反例。后续开发44与新 peer 阅读均排除。
+
+第33批实际提交为18e327c8e2125c2002e5273425b66a0bead002c2，13份 raw 已逐字读回；本批初始远端 own 的559项完整一致。目录相等不证明旧会话停止或未发布工作已恢复，发布时仍须新父提交与完整 own 检查。
+
 ## 第三十三批来源与采用边界（2026-10-09）
 
 [batch33-source.json](batch33-source.json)逐个完整保存 GM40、HM41 的作者来源、冻结记录与完整独审来源；另保留报告冻结、实际第32批收据、本批目录核对与 root 的原始论文定向阅读记录。六件数学 JSON 以原 UTF-8 文本保存并索引，恢复时不以重新序列化的对象替代原字节。[报告独审](../work/review-batch-33.md)与[绑定审计](batch33-source-binding-audit.json)按无环顺序绑定采用正文、source 和导航。

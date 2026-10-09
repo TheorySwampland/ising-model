@@ -4,6 +4,14 @@
 
 ## Result
 
+### 第三十四批：删图影响费用与质量截断的单核边界（2026-10-09）
+
+[报告](output/batch-34.md) · [报告审查](work/review-batch-34.md) · [来源](input/batch34-source.json) · [绑定审计](input/batch34-source-binding-audit.json)。完整原题仍开放。
+
+- [DC](work/gram-deletion-covariance-fee.md)及[完整独审](work/review-gram-deletion-covariance-fee.md)：在原初始 Gram 平均中保留删图协方差差的平方费用，连同原质量费用满足14／28／36界；不新增正时间或指数矩结论。
+- [KH](work/mass-truncation-kernel-obstruction.md)及[完整独审](work/review-mass-truncation-kernel-obstruction.md)：有支持的同组件对可同时具有趋零质量、发散的正时间实际单核和趋零的原概率加权贡献。由此排除仅凭有界质量取得一致单核上界；完整带符号均值仍须分析。
+- 六件数学来源／冻结／审稿来源以原 UTF-8 文本保存。DC 只复用 HM 已引入的 CJN \(k=2\) 零场比较，KH 构造由原 RP 模型内的有限推导完成。后续森林或其他 unit 新证明均未作为本批前提。
+
 ### 第三十三批：原初始 Gram 概率的组件一阶与二阶矩（2026-10-09）
 
 [报告](output/batch-33.md) · [报告独审](work/review-batch-33.md) · [来源](input/batch33-source.json) · [绑定审计](input/batch33-source-binding-audit.json)。完整原题仍开放。

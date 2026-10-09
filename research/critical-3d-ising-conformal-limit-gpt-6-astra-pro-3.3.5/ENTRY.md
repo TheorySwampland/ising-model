@@ -56,7 +56,17 @@
 
 如实报告当前证据支持的最强结果及其关键依据。问题尚未解决时，交代可靠进展、核心障碍和最值得继续的方向；对仍有希望的路线，说明已有证据和尚待验证的环节。
 
-## 当前接续记录：第三十三批，2026-10-09
+## 当前接续记录：第三十四批，2026-10-09
+
+[报告](output/batch-34.md) · [报告审查](work/review-batch-34.md) · [来源](input/batch34-source.json) · [绑定审计](input/batch34-source-binding-audit.json)。
+
+本批原样采用 [DC 删图协方差差费用](work/gram-deletion-covariance-fee.md)及其[完整独审](work/review-gram-deletion-covariance-fee.md)，与 [KH 单核质量截断障碍](work/mass-truncation-kernel-obstruction.md)及其[完整独审](work/review-mass-truncation-kernel-obstruction.md)。DC 在原初始 Gram 配对中把删图影响纳入14／28／36费用，保留两个矩阵次序，不假设删图 PSD 次序。质量平方单独的36仍归原 HM。
+
+KH 对每个固定正时间构造严格正源、正率、正耦合且有原 current 支持的同组件对：组件质量和可趋零，实际输出平均后的单核却发散；同一项按原 Gram 概率加权后的贡献仍可趋零。结论限制在所述可变有限图类的单核上界，不扩张为原三维立方格、质量截断均值或完整预算的反例。
+
+后续仍须保留原 source、方差、观察率、完整根求和及均值内平方，同时控制共同输出密度比与移动 Hessian。森林支配等后续开发未在本批采用。各 unit 平等且只读；旧后台终止和未发布内容恢复均 UNKNOWN。完整原题仍 OPEN。
+
+## 历史接续记录：第三十三批，2026-10-09
 
 **原题仍 OPEN。** 采用 [初始 Gram 组件质量 GM](work/initial-gram-component-mass.md)／[完整独审](work/review-initial-gram-component-mass.md)与[同组件二阶矩 HM](work/gram-component-second-moment.md)／[完整独审](work/review-gram-component-second-moment.md)。[报告](output/batch-33.md)、[报告独审](work/review-batch-33.md)、[来源](input/batch33-source.json)及[绑定审计](input/batch33-source-binding-audit.json)记录本批采用和来源边界。
 
