@@ -64,6 +64,12 @@ foundation_audit 作者、transport_review 完整非作者审稿，CK1–18 PASS
 
 CP/KR/CO 作者分别为 new_unit_intake / transport_review / foundation_audit，完整非作者审稿分别为 foundation_audit / new_unit_intake / transport_review，均 PASS、零必改。八冻结包194件、六规范正文保持原字节；[报告](continuation-core-occupation-2026-10-09.md)、[采用审计](../input/core-occupation-source-audit.md)、[清单](../input/core-occupation-source-manifest.json)、[来源包](../input/core-occupation/README.md)和[Gaussian 实际成功回执](../input/core-occupation/gaussian-interface-publication-receipt.json)列明全部范围。P32 guarded fixed-R KL 可积性已经付清，但其所需率与本批无权逆折扣仍未付；原全实唯一非高斯共形极限仍 OPEN。
 
+## 第114批：定量有限窗口中的完整目标预测器随机平方
+
+[FWQ 主稿](../work/full-target-linear-square-in-logarithmic-windows.md)及[完整独立非作者审稿](../work/review-full-target-linear-square-in-logarithmic-windows.md)覆盖 FWQ1–24 和全部未编号论证，零必修。固定原临界模型与 V/q 下，checkerboard covariance floor、绝对系数指数矩和真实方差共同给16Θ log(eΘ)r²四阶预算，再给32ℓ_*√η+2η中心化平方差。该全实估计不需 Binder 分支；与 NQ 合用的后验平方升级仍保留同一 SQ、δ_R→0 假设。
+
+[第114批报告](continuation-full-predictor-window-moments-2026-10-09.md)支付 I⊂Λ_L、ε²(1+L²)log(2+L)→0 的明确窗口类，包含完整 Gaussian 的 L=R√((2+ζ)log R)，四阶误差O(R^{-ζ}log R)。一般近完整窗口UI和原正幅度仍未完成；原 pin 作者checkpoint保持未独审归档，peer335/3310为冻结后有归属来源卡，既有 tangent Euclidean/解析性范围不重置。[来源审计](../input/full-predictor-window-source-audit.md)、[身份账](../input/full-predictor-window-intake/source-identities.json)、[四件原文](../input/full-predictor-window-intake/frozen-manuscripts.json)、[第113批收据](../input/publication-batch113.json)记录实际验证。原始非高斯共形目标仍 OPEN。
+
 ## 第113批：真实有限噪声中的非局部压缩与奇偶能量差
 
 [NLC 主稿](../work/nonlocal-compression-and-odd-even-deficit.md)和[完整非作者复核](../work/review-nonlocal-compression-and-odd-even-deficit.md)完整支付冻结 OC1–25 与全部未编号论证，必修 0。固定八点九边诱导立方图、任意固定有限 β>0、同一四点源与原 C/δ：两个嵌套 q-only 统计量来自同一有限正精度 paired Gaussian 商记录，却有 D(O0)>δ+γ/2 及 D(O1)−D(O0)<−γ/2。真实 parity 分母、全历史细记录 D=δ、两种能量和有限噪声转移均已核查。
