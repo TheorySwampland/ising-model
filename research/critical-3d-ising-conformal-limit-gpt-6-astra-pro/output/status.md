@@ -137,13 +137,13 @@ Current obligations, source qualifications, claim dependencies and route decisio
 
 On exactly H/IP-H collapse, first mismatch mass at0=o(1), weak-source region original hit at0=1-o(1); same n_A retained at k>=1 with legal later-index original hit. No every-fixed-m or capture theorem.
 
-[Proof](../work/ns-initial-source-disagreement.md) | [Source record](../input/sources/ns-initial-source-disagreement.json). written derivation prepared for publication; complete independent nonauthor PASS on final302LF and author226LF ledger; no mathematical correction. Author-stage pending wording preserved separately. No mathematical program or O1–O5 closure.
+[Proof](../work/ns-initial-source-disagreement.md) | [Source record](../input/sources/ns-initial-source-disagreement.json). published written derivation; complete independent nonauthor PASS on final302LF and author226LF ledger; no mathematical correction. Author-stage pending wording preserved separately. No mathematical program or O1–O5 closure. Content 3b9e1c32f0f16780ef15d6362e03fcaba241851e is observed on main and all14 changed files match exact immutable readbacks; full tree SHA/type/mode scope verified. Direct content ref-call result not retained, not asserted. The containing receipt is separately observed.
 
 ### Canonical original completion of finite source mismatch and terminal energy audit
 
 Canonical original residual-answer completion with exact FD prefix marginal and terminal density <=1_A xi; true terminal capture upper/error audit and legal conditional probe criterion, no positive capture.
 
-[Proof](../work/ns-original-completion-energy-audit.md) | [Source record](../input/sources/ns-original-completion-energy-audit.json). written derivation prepared for publication; complete independent nonauthor PASS on final245LF and author167LF ledger; no mathematical correction. Upper-energy and conditional probe scope retained. No mathematical program or O1–O5 closure.
+[Proof](../work/ns-original-completion-energy-audit.md) | [Source record](../input/sources/ns-original-completion-energy-audit.json). published written derivation; complete independent nonauthor PASS on final245LF and author167LF ledger; no mathematical correction. Upper-energy and conditional probe scope retained. No mathematical program or O1–O5 closure. Content 3b9e1c32f0f16780ef15d6362e03fcaba241851e is observed on main and all14 changed files match exact immutable readbacks; full tree SHA/type/mode scope verified. Direct content ref-call result not retained, not asserted. The containing receipt is separately observed.
 
 ### Finite common-prefix source disagreement and predictable weak-source hit
 

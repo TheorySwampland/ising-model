@@ -6,7 +6,14 @@
 
 结构检查已通过：1,311 个 canonical 文件、119 条当前记录、247 个 claims、65 个 sources；799 个当前依赖路径、794 个 blob pins、3,105 个 Markdown 本地链接、13 个负控制、10 组／46 个恢复成员均通过。此检查验证声明结构、链接、pins 和恢复字节，不认证数学证明或依赖声明的完整性。
 
-当前：完整独审与结构检查已通过，内容尚待提交；提交身份与 immutable 回读只在发生后登记。原始问题尚未解决。
+### 已发生的内容提交与完整回读
+
+只读核对确认远端 main 已包含与本批内容精确一致的提交 [3b9e1c32f0f16780ef15d6362e03fcaba241851e](https://github.com/ACACIA0047/ising-model/commit/3b9e1c32f0f16780ef15d6362e03fcaba241851e)，实际 parent 为 70993c428be48e80e86199aefd18637b9533bfe5，tree 为 1a95d13f176e68b42e29f5660b0551a36da7642e，提交时间为 2026-10-09T04:24:04Z。发现已存在的相同内容后，没有重复提交或覆盖它；随后于 2026-10-09 04:32:14 UTC 完成不可变回读。
+
+14 个变更文件的正文与 blob 全部精确匹配；新增 9 个，零删除，零范围外变化。完整父子 tree 的 SHA、type、mode 已逐项核对，差异精确限于本 unit 与必要祖先 tree。内容 parent 保留 P36 回执之后其他 unit 的 224 项文件变化。新 own subtree 为 f3043d7b4f2f543cab5a70fb6ead1fcf8de991ed，1,311 个 canonical 文件重打包差异为零。
+
+内容在 main 的存在、parent/tree 身份与全部字节回读已经直接观察。运行状态刷新后，原内容 ref 更新调用的直接回执未保留，所以此处不另行声称该调用结果。当前回执只登记已发生的事实，其自身的承载提交和后续回读待实际发生后另记，不预填未来 hash。见[机器回执](ns-noninitial-disagreement-and-terminal-energy-2026-10-09.json)。原始 O1–O5 仍全部开放。
+
 
 本批开始写入前，只读核对实际远端 main [b984ce9182c4128a0ad3512f0053fa6624981b74](https://github.com/ACACIA0047/ising-model/commit/b984ce9182c4128a0ad3512f0053fa6624981b74)；本 unit 的 1,302 个 canonical 文件与 P36 回执全部一致，复核时其间其他 unit 的 214 项文件变化均保留。未假设旧会话有任何未发布成果。发布时另取最新实际 parent，并使用非 force 的 expected-head 更新。
 

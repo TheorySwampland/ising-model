@@ -1,7 +1,7 @@
 {
   "unit": "Ising 3.3.1",
   "batch": "P37",
-  "status": "reviewed_content_prepared_not_yet_published",
+  "status": "published_content_all_changed_files_verified",
   "baseline": "b984ce9182c4128a0ad3512f0053fa6624981b74",
   "baseline_tree": "c5b8788d1c91b21ac690159afb30b8f767902edd",
   "previous_receipt": "5469798732dc81183460649d55000061da825dc6",
@@ -86,7 +86,112 @@
       "members": 46
     }
   },
-  "publication": null,
-  "readbacks": null,
-  "validation_note": "First structural run rejected the absent required written-derivation publication-status prefix on two new registry rows. The metadata prefixes were corrected; both proof manuscripts and complete independent review freezes were unchanged. The subsequent full check passed. No analytic certification is inferred."
+  "publication": {
+    "unit": "Ising 3.3.1",
+    "batch": "P37",
+    "commit": "3b9e1c32f0f16780ef15d6362e03fcaba241851e",
+    "parent": "70993c428be48e80e86199aefd18637b9533bfe5",
+    "tree": "1a95d13f176e68b42e29f5660b0551a36da7642e",
+    "own_tree": "f3043d7b4f2f543cab5a70fb6ead1fcf8de991ed",
+    "commit_time_utc": "2026-10-09T04:24:04Z",
+    "verified_utc": "2026-10-09 04:32:14 UTC",
+    "publication_observation": "Exact prepared content commit was found already on remote main during fresh read-only continuity check. No duplicate ref update was made after detecting that state.",
+    "direct_ref_update_result": "Not retained in refreshed runtime; successful expected-head update is not asserted by this record.",
+    "changed_files": 14,
+    "new_files": 9,
+    "deletions": 0,
+    "outside_unit_changes": 0,
+    "all_tree_entries_sha_type_mode_checked": true,
+    "full_tree_diff_exact": true,
+    "preserved_peer_changes_since_previous_receipt": 224,
+    "own_canonical_files": 1311
+  },
+  "readbacks": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/CATALOG.md",
+      "sha": "faa85f4f14801059f5e5e3caf8b4be1a8d44d6f8",
+      "text_equal": true,
+      "blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/ENTRY.md",
+      "sha": "e408e91e64854ae48d8da51bc1cbab1f49af67c7",
+      "text_equal": true,
+      "blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/README.md",
+      "sha": "566ee058018aaaa1b7de1fddbbe53dcd3c83aed4",
+      "text_equal": true,
+      "blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/p37-proof-review.json",
+      "sha": "1aba1c4b0a779458886a002f1d100bbb20674f4a",
+      "text_equal": true,
+      "blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/research-plan.json",
+      "sha": "610cd4dddbd2acd13810ba1d8eed9db9e74e7e8d",
+      "text_equal": true,
+      "blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/ns-initial-source-disagreement.json",
+      "sha": "c971ef277414edc41c92cc550292100289547ca3",
+      "text_equal": true,
+      "blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/ns-original-completion-energy-audit.json",
+      "sha": "832f2611acdb6db6df95cdf499bf69e4f32577e5",
+      "text_equal": true,
+      "blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/p37-initial-and-completion.json",
+      "sha": "f0c42073b36c8ed6fc27c54cba4f5d2621ce4c78",
+      "text_equal": true,
+      "blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-noninitial-disagreement-and-terminal-energy-2026-10-09.json",
+      "sha": "7be627fec74d5c1207cd494064b5852e9c37de1f",
+      "text_equal": true,
+      "blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-noninitial-disagreement-and-terminal-energy-2026-10-09.md",
+      "sha": "00bdaac692c4147aac3f8502ae616949125db679",
+      "text_equal": true,
+      "blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/status.md",
+      "sha": "b938b39f69c614af8efd6aec9aa0f2eaaa7dda24",
+      "text_equal": true,
+      "blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-initial-source-disagreement.md",
+      "sha": "83f7f9ec5c4d028ee06396e45ce5e07b7f630f88",
+      "text_equal": true,
+      "blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-original-completion-energy-audit.md",
+      "sha": "79f2f14400cfec18b23600f6f494dfbbf6b2b015",
+      "text_equal": true,
+      "blob_equal": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p37-initial-and-completion.md",
+      "sha": "26d10feb5e2aeee2b1aaa8381104ac9358a34f2e",
+      "text_equal": true,
+      "blob_equal": true
+    }
+  ],
+  "validation_note": "First structural run rejected the absent required written-derivation publication-status prefix on two new registry rows. The metadata prefixes were corrected; both proof manuscripts and complete independent review freezes were unchanged. The subsequent full check passed. No analytic certification is inferred.",
+  "receipt_scope": "Only already observed P37 content/main presence and immutable text/blob/scope checks are recorded. The direct content update result was not retained across the runtime refresh, so that specific operation result is not asserted. The containing receipt and its readback are identified only after they occur."
 }
