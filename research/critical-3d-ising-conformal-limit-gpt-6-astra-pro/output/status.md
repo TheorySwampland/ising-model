@@ -133,13 +133,13 @@ Current obligations, source qualifications, claim dependencies and route decisio
 
 Original NS/CR predictable incident-to-target full shifted source empty/uv sector has cumulative cost <=12 Gamma(A) log((1+t)/(t^2 rho)); TIP secondary automatic incidence uses its separate proper law.
 
-[Proof](../work/ns-source-annihilation-information.md) | [Source record](../input/sources/ns-source-annihilation-information.json). written derivation prepared for publication; exact frozen SA244 has complete independent nonauthor PASS, with separate original/TIP law scopes. No mathematical program or O1–O5 closure.
+[Proof](../work/ns-source-annihilation-information.md) | [Source record](../input/sources/ns-source-annihilation-information.json). published written derivation; exact frozen SA244 has complete independent nonauthor PASS, with separate original/TIP law scopes. No mathematical program or O1–O5 closure. Content 54c00422ec49feb9ffc016ab7e60c7b707b82b2d and all18 changed paths were read back exactly; the containing receipt is separately observed.
 
 ### Original high-covariance target information and shifted-source localization
 
 Same-H high-original-covariance initial mark region has a vanishing unnormalized entire guarded-history cost on a hypothetical deficit-collapse family; original CR full source-annihilation and large shifted-source correlation/current-graph short T-join sectors lie in the paid region; original n_A lower cost remains on the nonnegative complement.
 
-[Proof](../work/ns-high-covariance-target-information.md) | [Source record](../input/sources/ns-high-covariance-target-information.json). written derivation prepared for publication; exact frozen HC318 has complete independent nonauthor PASS, same H/collapse scope. No mathematical program or O1–O5 closure.
+[Proof](../work/ns-high-covariance-target-information.md) | [Source record](../input/sources/ns-high-covariance-target-information.json). published written derivation; exact frozen HC318 has complete independent nonauthor PASS, same H/collapse scope. No mathematical program or O1–O5 closure. Content 54c00422ec49feb9ffc016ab7e60c7b707b82b2d and all18 changed paths were read back exactly; the containing receipt is separately observed.
 
 ### Original NS covariance-guarded complete information ceiling
 

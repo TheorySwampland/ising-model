@@ -1,6 +1,6 @@
 # Ising 3.3.1 — P33：支付高原始目标相关区域的整段信息成本
 
-日期：2026-10-09 UTC。**SA、HC 两份完整数学稿均已通过独立非作者审阅；本文件初次写入时尚未发布。原始 O1–O5 全部开放。**
+日期：2026-10-09 UTC。**SA、HC 两份完整数学稿均已通过独立非作者审阅；内容已提交并完成全部变更文件的不可变回读。原始 O1–O5 全部开放。**
 
 本批接续 [P32](ns-guarded-information-ceiling-2026-10-09.md) 的原 NS 实际 source-information 路线。P32 已证明 covariance guard 下整段成本有限，并给出同一 H 假设族上的尺度对数上界。本批进一步支付两个明确部分：不增加 H 假设的目标邻接源抵消成本，以及同一 H 假设族上高原始目标相关区域的完整历史成本。后者在假设的 deficit collapse 情形下趋于零，并覆盖原 CR 中不要求目标邻接的全部源抵消查询及一类一般多源配置。
 
@@ -202,5 +202,12 @@ Root 本批 primary 阅读为官方 Newman–Wu v3 的 weighted-Ising 概述、D
 
 紧邻集成前的再次只读核查 main 为 c09e02d03b9eaff525c1b4a86efbad2700c62493（02:48:52 UTC），own subtree 仍与上述 P32 receipt 完全相同。首次集成在写入前发现报告名与旧报告重名，零文件变更后改用本批独立名称；旧报告未覆盖。最终新增 13 个文件，数学正文与完整审阅字节均保持冻结身份。
 
-当前：两稿已完整独审、待发布。原始 O1–O5 全部开放。
+### 已发生的内容提交与回读
+
+内容提交为 [54c00422ec49feb9ffc016ab7e60c7b707b82b2d](https://github.com/ACACIA0047/ising-model/commit/54c00422ec49feb9ffc016ab7e60c7b707b82b2d)，实际 parent 为 483e944cbb64f1b2b912c506ec8faacc7e53479d，tree 为 7c8652a9a133f3b5901995802e5406db8f7ea59a。提交时间为 2026-10-09T02:50:54Z，逐文件及全树核查完成于 02:51:45 UTC。main 通过 expected-head、非 force 更新成功。
+
+18 个变更文件逐一从该 immutable commit 回读，全部正文与 blob 精确一致；其中新增 13 个，零删除，零范围外变化。内容 parent 保留 P32 receipt 之后其他 unit 的 451 项 blob 变化。新 own subtree 为 bceefdedaa8e64b08eaed8d3534794635c3bb875，1281 个 canonical 文件全部匹配，重打包差异为零。
+
+本 receipt 只登记以上已观察事实。承载它的后续提交和其回读，必须在实际发生后由真实 git 对象及会话回执确认，不在自身正文预填未来 hash 或宣称未来成功。原始 O1–O5 全部开放。
+
 
