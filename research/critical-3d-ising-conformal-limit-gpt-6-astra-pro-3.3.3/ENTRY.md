@@ -12,6 +12,8 @@
 
 证明完整联合命题，或给出针对确切模型与量词的严格否定。初始优先推进从实际临界格点模型推出共形协变的机制；依据证明与反例自主调整路线。条件定理、有限模型检验、算符代数约化均须标明其尚未解决的格点输入。
 
+DH/THP/HC 接续采用 [DH](work/reciprocal-source-potentials-and-history-cost.md)、[THP](work/transverse-feasibility-and-history-obstruction.md)、[HC](work/core-source-and-clock-history-comparison.md) 及三份完整非作者审稿：原 P/Q 源倒数超鞅保留精确初始质量和桥 killing；有限圈图给横向/删除逐点比较障碍；真实核心与可预测时钟给完整带权 TV 上界、明确无权子扇区及剩余费用定位。有效源因子/支出比、内部核心费用、KL odds、原非高斯幅度与共形目标仍 OPEN。六冻结包121件原字节、三份独审均 PASS 零必改；[报告](output/continuation-history-clock-2026-10-09.md)、[审计](input/history-clock-source-audit.md)、[精确清单](input/history-clock-source-manifest.json)、[BP 实际回执](input/history-clock/budget-prior-publication-receipt.json)。并发第100批及所有旧内容完整保留。
+
 第100批完成 [PFT](work/complete-posterior-fourth-tensor-and-small-strength-budget.md) 及[完整非作者独审](work/review-complete-posterior-fourth-tensor-and-small-strength-budget.md)：每个固定实尺度，原完整 Gaussian 观察的后验四阶张量以明确 \(75/26\) 尾界强 \(L^2(\Omega;\ell^2)\) 收敛，PF17 的下极限等于完整预算；同一既定 SQ、小固定强度范围内，有限窗口上确界与完整 \(\mathcal Q_4\) 均受 \(C_\beta e_R\) 控制，并给 \(\omega(J_3)\to0\)。PF18 线性相对界、原 native 正幅度与全部共形目标仍 OPEN。作者 root／retained，NI 完整独审零必修；[报告](output/continuation-posterior-fourth-tensor-2026-10-09.md)、[来源](input/posterior-tensor-source-audit.md)、[第99批实际回执](input/publication-batch99.json)。并发 BP 和所有旧导航逐字保留。
 
 BP 接续：更宽完整 quotient 预算与初始源法则

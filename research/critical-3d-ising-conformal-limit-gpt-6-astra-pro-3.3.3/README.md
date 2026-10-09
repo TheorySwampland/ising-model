@@ -8,6 +8,14 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## DH/THP/HC 接续：原始源倒数与实际历史时钟
+
+[DH](work/reciprocal-source-potentials-and-history-cost.md)和[完整审稿](work/review-reciprocal-source-potentials-and-history-cost.md)证明原四标记 P/Q 的补偿源倒数超鞅及精确初始质量，固定查询次数预算保留指数成本；[THP](work/transverse-feasibility-and-history-obstruction.md)和[完整审稿](work/review-transverse-feasibility-and-history-obstruction.md)以真实有限圈图否定图上一致的逐点横向/删除比较，不当作临界三维平均反例。
+
+[HC](work/core-source-and-clock-history-comparison.md)和[完整审稿](work/review-core-source-and-clock-history-comparison.md)在原实际核心上支付源平方费用，得到 \(E_Q\sum(a/\Xi)^{2/3}d\le(L_*l/c)^{1/3}(M\alpha L)^{2/3}\)，以及明确 \(\Xi\le Aa\) 扇区的无权上界和互补核心费用下界。P31 原时钟及 RB 已付附件路由保留归属；有效因子/时钟之比、真实 core 内部补偿、KL secant、正幅度和共形目标仍 OPEN。
+
+DH/THP/HC 作者分别为 foundation_audit / transport_review / new_unit_intake，完整非作者审稿分别为 new_unit_intake / foundation_audit / root；三票均 PASS、零必改。六冻结包121件及六规范正文均原字节，[报告](output/continuation-history-clock-2026-10-09.md)、[采用审计](input/history-clock-source-audit.md)、[精确清单](input/history-clock-source-manifest.json)、[来源包](input/history-clock/README.md)和[BP 实际成功回执](input/history-clock/budget-prior-publication-receipt.json)已列明。并发 PFT 与所有旧导航逐字保留；尚待审的 CP/RH 不计入本批。
+
 ## 第100批：完整后验四阶张量与小强度预算
 
 [PFT](work/complete-posterior-fourth-tensor-and-small-strength-budget.md)和[完整独审](work/review-complete-posterior-fourth-tensor-and-small-strength-budget.md)以原可和 \(q=w/\lambda\)、同一真实记录证明 \(E\|T_I-T_\infty\|^2\le W^2[75^2tQ_{\rm tail}Q_I^3+26^2(Q^3-Q_I^3)]\)。每个固定实 \(R\) 的强张量限序补齐 PF17；同 SQ、\(t\le\beta/[60(1+\beta)]\) 时，完整及所有有限窗口四阶预算 \(\le C_\beta e_R\)，并有较弱消失模量 \(\omega(J_3)\)。实际输出权重所需 inverse14／\(L^{16}\)、非交换源方向与辅助精度极限均完整支付。PF18 的线性 \(C_\tau J_3\)、所有实尺度小强度预算、原 native 正幅度及原共形目标仍 OPEN。
