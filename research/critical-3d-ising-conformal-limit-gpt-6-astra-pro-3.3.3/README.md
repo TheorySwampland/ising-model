@@ -8,6 +8,14 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## RS/FM/P5 接续：回归符号与真实 Ising 范围
+
+[RS主稿](work/regression-sign-and-relative-mgf-checkpoint.md)/[全审](work/review-regression-sign-and-relative-mgf.md)、[FM主稿](work/five-spin-mtp2-and-ising-boundary.md)/[全审](work/review-five-spin-mtp2-and-ising-boundary.md)、[P5主稿](work/five-vertex-pairwise-ising-inverse-m.md)/[全审](work/review-five-vertex-pairwise-ising-inverse-m.md)分别支付条件inverse-M回归合同、一般翻转对称MTP2的四/五变量边界、至多五总顶点真实零场两体铁磁Ising的inverse-M。一般MTP2反例不是实际Ising边缘；五总顶点结论不是任意大图五点边缘。真实两自旋signed MGF常数一失败与正遗漏源RS3条件界严格区分。
+
+八原冻结包276件已核验、268原件归档、六规范原串，三份完整非作者审查PASS/必改0；RS作者new_unit_intake/审foundation、FM作者root/审transport、P5作者foundation/审new_unit_intake。独立旧准备先冻，祖先角色不加新票；root完整主审766LF及intake110LF，共876LF、独审0票。旧IM仅源包不追认全篇审查。并发LFR/QVL按固定GET接入0新票，实际四阶预算使用无对数6r²min{1+t,Θ}；原Q普通variance loss与fresh-field耦合不替代实测odd响应，当前原费用使用LG的λℓ_R。
+
+[接续报告](output/continuation-ising-regression-boundaries-2026-10-09.md)、[来源审计](input/regression-sign-and-ising-boundaries-source-audit.md)、[清单](input/regression-sign-and-ising-boundaries-source-manifest.json)、[原件入口](input/regression-sign-and-ising-boundaries/README.md)、[上一AR实际回执](input/regression-sign-and-ising-boundaries/averaged-current-iic-publication-receipt.json)保留范围。无限临界cubic RS3、一般增长窗口的无代价UI、原正非Gaussian幅度和固定纯幂全实网格唯一共形场仍OPEN。最新同unit和其他unit的原文完整保留；后台完全停止与没有未发布并发工作仍未确认。
+
 ## AR 接续：原平均回返与三维 IIC 一点恒等式
 
 [短源 switching 主稿](work/short-source-switching-and-gaussian-return.md)及[完整非作者审稿](work/review-short-source-switching-and-gaussian-return.md)在实际临界三维原pair-plus-vacuum律下，以固定短源屏和原端点归一化取消给任意非负summable源的回返绝对界C/L，统一于所有实Gaussian宽度。先固定局部盒取Panis局部IIC极限，再用独立已付余项扩大盒，得到I(0↔y)=G(y)。原固定源外盒限序、完整Gaussian、重合物理marks都保留；不引入proper四源Q或第三流。

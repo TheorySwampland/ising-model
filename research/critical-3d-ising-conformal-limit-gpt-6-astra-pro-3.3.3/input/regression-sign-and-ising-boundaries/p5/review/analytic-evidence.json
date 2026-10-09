@@ -1,0 +1,175 @@
+{
+  "verdict": "PASS",
+  "mandatory_corrections": 0,
+  "numbered_formulas_checked": 18,
+  "checks": [
+    {
+      "formula": "P5.1",
+      "result": "Finite zero-field pairwise law, full support, actual covariance; no hidden higher interactions assumed.",
+      "status": "analytic reconstruction PASS",
+      "program": false
+    },
+    {
+      "formula": "P5.2",
+      "result": "Positive definiteness by sign flips; pad smaller models with independent spins; every chosen pair covered.",
+      "status": "analytic reconstruction PASS",
+      "program": false
+    },
+    {
+      "formula": "P5.3",
+      "result": "Uniform ±1 Walsh normalization 1/16, globally even characters only; separate from regression basis.",
+      "status": "analytic reconstruction PASS",
+      "program": false
+    },
+    {
+      "formula": "P5.4",
+      "result": "Cross difference nonnegative at any residual field; average divided by four is pair coefficient.",
+      "status": "analytic reconstruction PASS",
+      "program": false
+    },
+    {
+      "formula": "P5.5",
+      "result": "Grouped sum gives 16Q=2 log ratio, hence factor8; numerator difference −(A−C)(B−D); all zero cases valid.",
+      "status": "analytic reconstruction PASS",
+      "program": false
+    },
+    {
+      "formula": "P5.6",
+      "result": "Retains original nonincident pairs and exact negative quartic; no pairwise replacement.",
+      "status": "analytic reconstruction PASS",
+      "program": false
+    },
+    {
+      "formula": "P5.7",
+      "result": "Conditional ratio cancels Z-only terms and yields actual tanh field.",
+      "status": "analytic reconstruction PASS",
+      "program": false
+    },
+    {
+      "formula": "P5.8",
+      "result": "Odd three-sign space has three linear characters and one cubic character.",
+      "status": "analytic reconstruction PASS",
+      "program": false
+    },
+    {
+      "formula": "P5.9",
+      "result": "Derivative finite sum equals average sech²>0 because squared cubic sign is1.",
+      "status": "analytic reconstruction PASS",
+      "program": false
+    },
+    {
+      "formula": "P5.10",
+      "result": "Four-tanh identity gives factor4 and exact negative sinh product with positive denominators.",
+      "status": "analytic reconstruction PASS",
+      "program": false
+    },
+    {
+      "formula": "P5.11",
+      "result": "Reverse elimination supplies second cubic sign under same Z law; edges and nonedges both valid.",
+      "status": "analytic reconstruction PASS",
+      "program": false
+    },
+    {
+      "formula": "P5.12",
+      "result": "Actual L² projection: conditional noises orthogonal; residual means share τ; no Z independence assumption.",
+      "status": "analytic reconstruction PASS",
+      "program": false
+    },
+    {
+      "formula": "P5.13",
+      "result": "Two-spin probability determinant yields 8sinh(2J)/Z², arbitrary fields and J=0 covered.",
+      "status": "analytic reconstruction PASS",
+      "program": false
+    },
+    {
+      "formula": "P5.14",
+      "result": "Positive definite two-by-two Schur complement and inverse offdiag −s/detS.",
+      "status": "analytic reconstruction PASS",
+      "program": false
+    },
+    {
+      "formula": "P5.15",
+      "result": "SPD Z-matrix block inverse nonnegative via Neumann series; marginal precision subtracts nonnegative product.",
+      "status": "analytic reconstruction PASS",
+      "program": false
+    },
+    {
+      "formula": "P5.16",
+      "result": "Actual six-vertex free pairwise star, finite positive couplings ε=1/4 and B=2.",
+      "status": "analytic reconstruction PASS",
+      "program": false
+    },
+    {
+      "formula": "P5.17",
+      "result": "Fifth-sign average, fourfold difference /16, interval[1,3], strictly positive fourth derivative.",
+      "status": "analytic reconstruction PASS",
+      "program": false
+    },
+    {
+      "formula": "P5.18",
+      "result": "Conditional leaf independence gives D+ttᵀ; Sherman–Morrison gives strictly negative offdiagonal precision.",
+      "status": "analytic reconstruction PASS",
+      "program": false
+    }
+  ],
+  "request_items": [
+    {
+      "item": 1,
+      "status": "PASS",
+      "coverage": "review §§2,8"
+    },
+    {
+      "item": 2,
+      "status": "PASS",
+      "coverage": "review §3"
+    },
+    {
+      "item": 3,
+      "status": "PASS",
+      "coverage": "review §3"
+    },
+    {
+      "item": 4,
+      "status": "PASS",
+      "coverage": "review §4"
+    },
+    {
+      "item": 5,
+      "status": "PASS",
+      "coverage": "review §5"
+    },
+    {
+      "item": 6,
+      "status": "PASS",
+      "coverage": "review §6"
+    },
+    {
+      "item": 7,
+      "status": "PASS",
+      "coverage": "review §7"
+    },
+    {
+      "item": 8,
+      "status": "PASS",
+      "coverage": "review §§2,8"
+    },
+    {
+      "item": 9,
+      "status": "PASS",
+      "coverage": "review §§1,8"
+    },
+    {
+      "item": 10,
+      "status": "PASS",
+      "coverage": "review §1 and frozen metadata"
+    }
+  ],
+  "prose_checked": "Every unnumbered proof, model definition, finite-limit restriction, consequence and attribution paragraph in the 201 LF candidate.",
+  "math_programs": 0,
+  "enumerations": 0,
+  "parameter_scans": 0,
+  "symbolic_program_tests": 0,
+  "received_helpers_executed": 0,
+  "limits": "No thermodynamic or critical limit in P5. Arbitrary-size finite graph, arbitrary five-site larger marginal and cubic RS3 remain unpaid."
+}
+

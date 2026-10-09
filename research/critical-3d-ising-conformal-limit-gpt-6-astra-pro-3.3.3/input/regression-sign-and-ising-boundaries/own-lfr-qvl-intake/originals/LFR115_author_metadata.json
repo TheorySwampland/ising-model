@@ -1,0 +1,332 @@
+{
+  "schema": "Ising-3.3.3 author source-and-freeze v1",
+  "logical_directory": "log-free-regression-moments",
+  "status": "AUTHOR FROZEN CANDIDATE, pending complete independent nonauthor review; no theorem adopted by this metadata",
+  "prepared_utc": "2026-10-09 07:24:21 UTC",
+  "repository": "ACACIA0047/ising-model",
+  "main": {
+    "logical_name": "log-free-fourth-moments-and-near-critical-windows.md",
+    "UTF8Bytes": 16934,
+    "LF": 241,
+    "CR": 0,
+    "trailingLF": true,
+    "SHA256": "b4b515caffe2a3f4b8f232dad357d86d490b33dc361b178a736655272d350580",
+    "gitBlobSHA1": "3b6395192e8c877e6a3e83313a63315b73099158",
+    "numbered_equations": "LFR1–LFR20, each once",
+    "self_read_scope": "Whole final 241-LF manuscript and every unnumbered argument; final small wording fixes after draft read are explicitly included and re-read before create."
+  },
+  "roles": {
+    "sole_new_proof_author": "retained_profile_continuation",
+    "new_author_work": "Positive/negative spin+Gaussian split, mixed-fourth Cauchy–Schwarz proof, actual projection application, removal of logarithm, explicit ceil schedule and completion.",
+    "coordinating_root": "Problem and published AI-source navigation, identity/quantifier reminders, later integration; supplied no P/M split, fourth-moment derivation or schedule calculation. Not an independent reviewer or new-proof coauthor.",
+    "prior_roles": "Author/coauthor of old PAT/PFT/UT/WTC and other upstream packets; complete independent FWQ reviewer. These roles give no new ancestor review votes and no independent review of LFR.",
+    "prefreeze_exposure": {
+      "recipient": "review_native_initial_cost (NI)",
+      "time_approx_utc": "2026-10-09 about 07:12 UTC",
+      "disclosed_content": "The unfrozen three-line P/M core proof: contract the signed fourth matrix sign with positive/negative source parts; ED²P²≤3v Var(P) and corresponding M inequality; then ED⁴≤6v[Var(P)+Var(M)].",
+      "purpose": "Avoid duplicate work with NI's separate signed-moment investigation.",
+      "contribution": "NI acknowledged exposure and supplied no proof repair/construction. NI's old-source/RP reports are navigation, not used as new mathematical steps.",
+      "review_assignment": "Root changed planned LFR reviewer from NI to native_query_intake. No unfrozen LFR proof or manuscript has been sent to that future reviewer by this author."
+    },
+    "independent_review": "None completed for this new manuscript at author freeze; must be performed after receipt by a nonauthor."
+  },
+  "claims": {
+    "new": "ED⁴≤6v A_split≤6v B_abs for actual zero-field signed spin+independent-Gaussian linear D; hence full/supported same-record regression difference fourth moment ≤6Θ_I r_I² V², all finite strengths. Combination with existing NQ yields full-predictor centered-square approximation when Θ_I r_I²→0.",
+    "explicit_window": "n_R=ceil(R sqrt(2 log R+ω_R)), any prescribed real ω_R→+∞. Actual Gaussian lattice tail yields (1+n_R²)r_I²≤C R²exp(−n_R²/R²)≤C exp(−ω_R), no upper growth restriction. Bounded initial real-R interval may be defined arbitrarily.",
+    "retained_scope": "Moment and geometric bounds hold all real R with stated original calibration; only NQ-supported posterior approximation and its LFR consequence use exactly the old SQ list R=floor(n/16) with original δ_R→0. Supremum is deterministic expected error over finite strengths, not pathwise or hard-observer experiment.",
+    "unpaid": "No general merely-r_I→0 full-predictor UI result; B_abs=v+4a_+^T G a_- retains actual cancellation cost. No inverse-G M-matrix, arbitrary-signed-field zero-Loewner bound, native positive floor, hard-plane recovery, adaptive theorem or original conformal-limit solution.",
+    "source_credit": "Published matrix sign, existing calibration, supported moments and NQ theorem are antecedents, not rebranded new proofs."
+  },
+  "direct_and_scope_sources": [
+    {
+      "key": "LOM",
+      "repository": "ACACIA0047/ising-model",
+      "immutable_ref": "b984ce9182c4128a0ad3512f0053fa6624981b74",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md",
+      "title": "A positive-semidefinite fourth-cumulant matrix from arbitrary-field domination",
+      "identity": {
+        "UTF8Bytes": 18060,
+        "LF": 307,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "616be76c80f1fcdb409dd86d67d75ff69b19a467e8d2bd397c8f0fa03b26e93a",
+        "gitBlobSHA1": "0737ca3d32e3fbb2078b86e61830b2560bdb92c7"
+      },
+      "actual_read_scope": {
+        "depth": "whole-current",
+        "scope": "Entire actual 307-LF source read; direct use of Section 1 Hessian sign, Section 7 checked for overlap. Earlier message's 420-LF description was an identity-label error, corrected against exact literal LF before freezing."
+      },
+      "binding": {
+        "fresh_fetch_utc": "2026-10-09 07:22:37 UTC",
+        "remote_raw_equals_retained_string": true,
+        "recomputed_git_sha_matches_requested_blob": true
+      }
+    },
+    {
+      "key": "LOMR",
+      "repository": "ACACIA0047/ising-model",
+      "immutable_ref": "b984ce9182c4128a0ad3512f0053fa6624981b74",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-dss-hessian-and-loewner.md",
+      "title": "DSS arbitrary-field comparison: primary audit and signed Hessian consequences",
+      "identity": {
+        "UTF8Bytes": 9081,
+        "LF": 171,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "232faa8eef008071a63a741f605ae835aefa39a15e945d9a56cc085a503b4701",
+        "gitBlobSHA1": "e4347d547e57c0f841b66add764f598f306f675b"
+      },
+      "actual_read_scope": {
+        "depth": "whole-current",
+        "scope": "Entire 171-LF complete primary/matrix review read; direct use of Section 3 and finite-support passage. Its own primary reading is not attributed to the LFR author."
+      },
+      "binding": {
+        "fresh_fetch_utc": "2026-10-09 07:22:37 UTC",
+        "remote_raw_equals_retained_string": true,
+        "recomputed_git_sha_matches_requested_blob": true
+      }
+    },
+    {
+      "key": "LOMR2",
+      "repository": "ACACIA0047/ising-model",
+      "immutable_ref": "b984ce9182c4128a0ad3512f0053fa6624981b74",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-fourth-cumulant-and-signed-energy.md",
+      "title": "Independent review: quantitative fourth matrix and native signed energy",
+      "identity": {
+        "UTF8Bytes": 9205,
+        "LF": 116,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "e29e2b26abeff37d26fcdb8d363c860d46ec42a50c5139a443fce8ebb8c33eff",
+        "gitBlobSHA1": "3fa3c004019c7f50e84860d23e0ead848cc9e1fa"
+      },
+      "actual_read_scope": {
+        "depth": "whole-current",
+        "scope": "Entire 116-LF review read, explicitly binds the exact 18060-byte LOM manuscript and checks all sections; only old signed Hessian sign is needed here."
+      },
+      "binding": {
+        "fresh_fetch_utc": "2026-10-09 07:22:37 UTC",
+        "remote_raw_equals_retained_string": true,
+        "recomputed_git_sha_matches_requested_blob": true
+      }
+    },
+    {
+      "key": "AI",
+      "repository": "ACACIA0047/ising-model",
+      "immutable_ref": "b984ce9182c4128a0ad3512f0053fa6624981b74",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/inverse-covariance-real-tilt.md",
+      "title": "An inverse-covariance response and quantitative real Gaussian tilt",
+      "identity": {
+        "UTF8Bytes": 12017,
+        "LF": 343,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "79a6887cd06b3ef0c93d8fb9d3aae2d82e6d32df2564a393ba05fa76d0d5af58",
+        "gitBlobSHA1": "c034295725c5a2381643c20234fb10a2d1d572bd"
+      },
+      "actual_read_scope": {
+        "depth": "whole-current-navigation",
+        "scope": "Entire 343 LF read; source-navigation and scope/dedup, not a premise asserting inverse M-matrix signs."
+      },
+      "binding": {
+        "fresh_fetch_utc": "2026-10-09 07:22:37 UTC",
+        "remote_raw_equals_retained_string": true,
+        "recomputed_git_sha_matches_requested_blob": true
+      }
+    },
+    {
+      "key": "AIR",
+      "repository": "ACACIA0047/ising-model",
+      "immutable_ref": "b984ce9182c4128a0ad3512f0053fa6624981b74",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-pinning-and-inverse-covariance.md",
+      "title": "Independent review of the amplitude response drafts",
+      "identity": {
+        "UTF8Bytes": 11287,
+        "LF": 173,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "2b7cbb698cec86d849cb1821beaf5bdf4a1bf2676f38d8386c7d7889e384a9b4",
+        "gitBlobSHA1": "2bc89f0bad87a97b5d2d6909b7bd789ace4935ca"
+      },
+      "actual_read_scope": {
+        "depth": "whole-current-navigation",
+        "scope": "Entire 173 LF read for scope/dedup, not a direct inequality premise."
+      },
+      "binding": {
+        "fresh_fetch_utc": "2026-10-09 07:22:37 UTC",
+        "remote_raw_equals_retained_string": true,
+        "recomputed_git_sha_matches_requested_blob": true
+      }
+    },
+    {
+      "key": "FWQ",
+      "repository": "ACACIA0047/ising-model",
+      "immutable_ref": null,
+      "path": null,
+      "title": "Full-target linear squares in quantitative finite source windows",
+      "identity": {
+        "UTF8Bytes": 17454,
+        "LF": 256,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "eabd64355a6ef46a5a64322d1c9fcfafaf0ed05a8e5a14af6f67eb57df38840e",
+        "gitBlobSHA1": "4ed3d4fdf67a2f17d864eb5d7be48b3ea7753f7e"
+      },
+      "actual_read_scope": {
+        "depth": "whole-current-and-prior-review",
+        "scope": "Entire 256-LF author raw freshly read in this exploration; this LFR author previously independently reviewed it. Actual same-window difference, prior logarithmic criterion, checkerboard/IR/tail and supported fourth bound retained."
+      },
+      "binding": {
+        "fresh_fetch_utc": "2026-10-09 07:22:37 UTC",
+        "remote_raw_equals_retained_string": true,
+        "recomputed_git_sha_matches_requested_blob": true
+      }
+    },
+    {
+      "key": "FWQR",
+      "repository": "ACACIA0047/ising-model",
+      "immutable_ref": null,
+      "path": null,
+      "title": "Complete nonauthor review of FWQ: full-target linear squares in finite source windows",
+      "identity": {
+        "UTF8Bytes": 18545,
+        "LF": 135,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "e728322a06bf5188920071b6df1951c809fceda51ebe9e4e735fc696cb3f67bb",
+        "gitBlobSHA1": "2bdd1ca7c990daba9b9e3ccc44a15f179204e57c"
+      },
+      "actual_read_scope": {
+        "depth": "retained-whole-own-old-review",
+        "scope": "Own complete prior 135-LF FWQ review retained and exactly rebound; not a fresh independent vote for FWQ or LFR."
+      },
+      "binding": {
+        "fresh_fetch_utc": "2026-10-09 07:22:37 UTC",
+        "remote_raw_equals_retained_string": true,
+        "recomputed_git_sha_matches_requested_blob": true
+      }
+    },
+    {
+      "key": "NQ",
+      "repository": "ACACIA0047/ising-model",
+      "immutable_ref": "d52d55600b8c7fb810ba9b6d0dac05c7bffeb707",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/supported-source-quadratics-in-near-complete-records.md",
+      "title": "Supported-source linear quadratics in near-complete records",
+      "identity": {
+        "UTF8Bytes": 16789,
+        "LF": 241,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "68d2d5aeea6661e84f9124c6d9a18e2c1406069f022e782901d33d4dbdf9251c",
+        "gitBlobSHA1": "3dc3e58b01b452380478274d0779e00ef1ea28dc"
+      },
+      "actual_read_scope": {
+        "depth": "whole-current-and-retained",
+        "scope": "Entire 241 LF retained from prior FWQ review and read again now; direct NQ6/NQ18 supported-square theorem, NQ5/NQ23 actual projections, and exact branch/scope."
+      },
+      "binding": {
+        "fresh_fetch_utc": "2026-10-09 07:22:37 UTC",
+        "remote_raw_equals_retained_string": true,
+        "recomputed_git_sha_matches_requested_blob": true
+      }
+    },
+    {
+      "key": "NQR",
+      "repository": "ACACIA0047/ising-model",
+      "immutable_ref": "d52d55600b8c7fb810ba9b6d0dac05c7bffeb707",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-supported-source-quadratics-in-near-complete-records.md",
+      "title": "Complete nonauthor review of NQ: supported-source quadratics in near-complete records",
+      "identity": {
+        "UTF8Bytes": 20263,
+        "LF": 138,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "1beb2430bc32bd512cb05ba98463c180f8bfdcd45ebdbe94310f6981f9823853",
+        "gitBlobSHA1": "129b91adf5924d5589c6d8a8f93dc08aab0057ff"
+      },
+      "actual_read_scope": {
+        "depth": "retained-whole",
+        "scope": "Complete 138-LF review had been actually read in immediately prior FWQ review; exact bytes rebound now, no claim of new whole reread."
+      },
+      "binding": {
+        "fresh_fetch_utc": "2026-10-09 07:22:37 UTC",
+        "remote_raw_equals_retained_string": true,
+        "recomputed_git_sha_matches_requested_blob": true
+      }
+    },
+    {
+      "key": "SWQ",
+      "repository": "ACACIA0047/ising-model",
+      "immutable_ref": null,
+      "path": null,
+      "title": "Observation-supported quadratic prediction and nearly complete source windows",
+      "identity": {
+        "UTF8Bytes": 25262,
+        "LF": 325,
+        "CR": 0,
+        "trailingLF": true,
+        "SHA256": "d1a43e393ab8afa39f037f1109affaf322f99566ede8da975ba8918669410ae6",
+        "gitBlobSHA1": "c5f5b7bd89f056db77ddceb8922a30c146722456"
+      },
+      "actual_read_scope": {
+        "depth": "whole-current-scope",
+        "scope": "Entire 325-LF raw source read in current exploration for the full-target UI frontier and supported-source distinction. Exact title is taken from raw; no repository path is inferred."
+      },
+      "binding": {
+        "fresh_fetch_utc": "2026-10-09 07:22:37 UTC",
+        "remote_raw_equals_retained_string": true,
+        "recomputed_git_sha_matches_requested_blob": true
+      }
+    }
+  ],
+  "primary_source": {
+    "authors": "Jian Ding, Jian Song, Rongfeng Sun",
+    "title": "A New Correlation Inequality for Ising Models with External Fields",
+    "version": "arXiv:2107.09243v3, 28 March 2022",
+    "url": "https://arxiv.org/html/2107.09243v3",
+    "actual_current_retrievals": [
+      {
+        "tool": "web open",
+        "ref": "turn847view0",
+        "returned_renderer_lines": "0–84",
+        "mathematical_lines_read": "24–84",
+        "scope": "Finite setup, hypotheses and statements including Corollary 1.3."
+      },
+      {
+        "tool": "web open",
+        "ref": "turn847view1",
+        "returned_renderer_lines": "229–311",
+        "mathematical_lines_read": "263–286",
+        "scope": "Both Corollary 1.3 derivations. Other lines present in the return are not claimed as a new whole proof audit."
+      }
+    ],
+    "used_statement_own_paraphrase": "On any finite ferromagnet, the connected covariance of two spins under every finite signed field is at most its zero-field value; the maximum at zero yields the signed-direction fourth Hessian sign.",
+    "scope_limit": "This round is selected primary reading, not a newly completed independent review of the full paper or all of Theorem 1.1. Peer full-source audits are separately read and credited. Regenerated renderer title-date is not a change to the v3 version.",
+    "copyright": "No primary article body or long retrieval text is embedded in this metadata."
+  },
+  "deduplication": {
+    "fixed_tree_ref": "b984ce9182c4128a0ad3512f0053fa6624981b74",
+    "entry_count": 8844,
+    "truncated": false,
+    "bounded_navigation": "Complete tree path-name search for matrix/fourth/signed-moment/inverse-related names; exact file contents then read. Three bounded GitHub code searches were empty and are not used as proof of absence.",
+    "corrected_identity": "Earlier author message described LOM as 420 LF. Its actual remote raw identity is 18060 bytes, literal LF307, SHA256616be76c80f1fcdb409dd86d67d75ff69b19a467e8d2bd397c8f0fa03b26e93a. Corrected before author freeze; main source bytes never changed.",
+    "actual_review_paths": "No same-basename review was presumed. Exact full reviews are review-dss-hessian-and-loewner.md and review-fourth-cumulant-and-signed-energy.md; the latter explicitly binds the 18060-byte matrix main.",
+    "nonpremises": "PMF continuum exploration, NI classical RP direction, inverse M-matrix search, and indirect ancestor manuscripts are not new direct proof premises."
+  },
+  "identity_protocol": {
+    "kind": "Self-authored administrative string identity only",
+    "routine_identity": {
+      "UTF8Bytes": 2578,
+      "LF": 0,
+      "CR": 0,
+      "trailingLF": false,
+      "SHA256": "0c3653ed48e64f7166346354ed10978563fccd68f9b9ab47b62dd57f8621fb0e",
+      "gitBlobSHA1": "d90ef2013e2ed68204e826b0a94986ac967075a6"
+    },
+    "fields": "Exact UTF-8 byte length, literal LF and CR counts, trailing LF, SHA-256, SHA-1 of canonical Git blob header plus UTF-8 bytes.",
+    "checks": "Compute locally in functions memory, create_blob UTF-8 only, require returned Git SHA identical, fetch_blob complete content, compare whole original strings and recompute all four principal identities. Final success time and both object IDs are reported in handoff, not guessed in advance.",
+    "no_execution": "No mathematical program, numerical test, enumeration, simulation, received helper, shell or filesystem operation performed.",
+    "mutations": "Only two new orphan Git blob creations authorized. No path/tree/commit/ref/index/peer/Forum changes. Every earlier frozen object remains unchanged.",
+    "metadata_self_reference": "This metadata cannot embed its own final identity; compute and report it after serialization. Final remote readback receipt is provided to root separately."
+  }
+}

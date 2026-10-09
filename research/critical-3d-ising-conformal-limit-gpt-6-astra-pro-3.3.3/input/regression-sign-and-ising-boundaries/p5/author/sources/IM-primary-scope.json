@@ -1,0 +1,60 @@
+{
+  "status": "author boundary note; no new independent review vote",
+  "primary_acquisition_format": "Exact stored web-tool parsed-response JSON, not byte-identical publisher PDF files. Object hashes identify the receipts only.",
+  "sources": [
+    {
+      "id": "AOS1478",
+      "title": "Total positivity in Markov structures",
+      "authors": "Fallat, Lauritzen, Sadeghi, Uhler, Wermuth, Zwiernik",
+      "url": "https://web.math.ku.dk/~lauritzen/papers/AOS1478.pdf",
+      "doi": "10.1214/16-AOS1478",
+      "read": "Selected parsed lines 0-375 and 1302-1355, with overlaps between tool outputs; not the full paper.",
+      "used": "Proposition 3.4 conditioning/marginalization; FKG association; separate Gaussian and binary sections 4.1-4.2.",
+      "boundary": "Gaussian MTP2 iff inverse-M is not imported as a binary theorem.",
+      "receipts": ["source-preparation/acquisition/inverse_primary_open.json", "source-preparation/acquisition/inverse_primary_read2.json"]
+    },
+    {
+      "id": "HOLLOW",
+      "title": "Generating large Ising models with Markov structure via simple linear relations",
+      "authors": "Wermuth, Marchetti",
+      "url": "https://arxiv.org/pdf/1704.01649",
+      "read": "Selected parsed lines 0-24, 480-664, 821-896, 1250-1299 and 1380-1413; not the full paper.",
+      "used": "Small-separator conditional means, conditional-to-partial covariance, cycle and hollow-tree scope.",
+      "boundary": "Any example with negative coupling is not used as a ferromagnetic counterexample. No arbitrary-graph theorem inferred.",
+      "receipts": ["source-preparation/acquisition/inverse_primary_read2.json", "source-preparation/acquisition/inverse_hollow_initial.json"]
+    },
+    {
+      "id": "LUZ-v3",
+      "title": "Total positivity in exponential families with application to binary variables",
+      "authors": "Lauritzen, Uhler, Zwiernik",
+      "url": "https://arxiv.org/pdf/1905.00516",
+      "version_seen": "v3, 26 July 2020",
+      "read": "Selected parsed lines 0-179, 254-389, 948-1004, 1357-1452 and 1578-1614; not the full paper.",
+      "used": "Zero-field scope and version-specific examination of section 5.3.",
+      "boundary": "The inspected section does not contain v1's cycle paragraph; no inference about the reason for this version change.",
+      "receipts": ["post-preparation-acquisition/inverse_structured_open.json", "post-preparation-acquisition/inverse_structured_sign.json"]
+    },
+    {
+      "id": "LUZ-v1",
+      "title": "Total positivity in structured binary distributions",
+      "authors": "Lauritzen, Uhler, Zwiernik",
+      "url": "https://arxiv.org/pdf/1905.00516v1",
+      "version_seen": "Explicit v1 URL; header arXiv 1 May 2019, while parsed document also displays Date: May 24, 2022. Both observations retained without supplying a corrected date.",
+      "read": "Selected parsed lines 0-167, 556-671 and 1144-1357, including the entire displayed section 5.2 cycle argument; not the full paper.",
+      "used": "Proposition 5.3 cycle proof is a direct ancestor for the linear conditional-mean mechanism in IM3-IM5.",
+      "boundary": "A general MTP2-Ising failure sentence is not itself the required verified zero-field positive-coupling example. No such example is claimed from this source.",
+      "receipts": ["post-preparation-acquisition/inverse_structured_v1open.json", "post-preparation-acquisition/inverse_structured_v1sign.json"]
+    }
+  ],
+  "search_only_not_adopted": [
+    "Palindromic Bernoulli distributions, arXiv:1510.09072 / DOI 10.1214/16-EJS1175: search result only, not opened.",
+    "Plemmons Matrix Positivity references: not read as a theorem source.",
+    "Approximate inverse Ising, Bethe, spectral-bound search snippets: not exact precision input.",
+    "ResearchGate snippets: source-discovery leads only.",
+    "PMC challenge and failed arXiv HTML opening: no claimed mathematical reading."
+  ],
+  "literature_completeness": "This is a bounded primary-source search. Failure to find a theorem or example is not a nonexistence claim.",
+  "independence": "The NI branch's candidate, examples and proofs have not been received or read before this packet's freeze. Root supplied only the problem direction.",
+  "mathematical_programs": 0,
+  "received_helper_executions": 0
+}

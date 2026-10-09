@@ -1,0 +1,42 @@
+{
+  "scope": "Independent selected old-primary preparation before candidate access; no mathematical review verdict.",
+  "queries": [
+    {"engine": "system2", "q": "site:arxiv.org MTP2 binary distributions marginalization conditioning palindromic Ising Wermuth Marchetti"},
+    {"engine": "system2", "q": "site:arxiv.org total positivity multivariate Markov structures MTP2 conditioning marginalization 2016"},
+    {"engine": "system2", "q": "Lebowitz 1974 GHS inequalities Ising ferromagnets four spin truncated correlation pdf"},
+    {"engine": "system1", "q": "Marchetti Wermuth palindromic Bernoulli distributions linear regressions Ising conditional means arxiv"},
+    {"engine": "system1", "q": "Lebowitz GHS other inequalities 1974 pdf Rutgers jll"},
+    {"engine": "system2", "q": "\"GHS and other inequalities\" pdf Lebowitz 1974 euclid"}
+  ],
+  "query_count": 6,
+  "query_calls": 3,
+  "returns": [
+    {"key": "mtp2_primary_search1", "scope": "first three system2 queries; search-result navigation only"},
+    {"key": "mtp2_primary_search2", "scope": "two system1 queries and MTP2 abstract; version/navigation"},
+    {"key": "mtp2_primary_open3", "refs": ["turn182view0", "turn182view1", "turn182view2", "turn182view3"], "scope": "MTP2 rendered 71-175 selected; other three abstract/version records"},
+    {"key": "mtp2_primary_open4", "refs": ["turn183view0", "turn183view1", "turn183view2", "turn183view3", "turn183view4", "turn183view5"], "scope": "Palindromic and ADC opens; abstracts version records. Hollow-tree v2 error, not an accessed source."},
+    {"key": "mtp2_primary_open5", "refs": ["turn184view0", "turn184view1", "turn184view2", "turn184view3"], "scope": "Hollow-tree v1; palindromic selected find hits; ADC3.11"},
+    {"key": "mtp2_primary_open6", "refs": ["turn185view0", "turn185view1", "turn185view2", "turn185search12", "turn185search13"], "scope": "linear/separator/Ising definition find hits; original Lebowitz PDF located in focused system2 search"},
+    {"key": "mtp2_primary_open7", "refs": ["turn187view0", "turn187view1", "turn187view2", "turn187view3"], "scope": "Lebowitz PDF open; hollow-tree178-226; palindromic178-224; ADC296-346"},
+    {"key": "mtp2_primary_open8", "refs": ["turn188view0", "turn188view1", "turn188view2"], "scope": "Lebowitz0-61 and67-91; hollow-tree234-283; palindromic483-501"},
+    {"key": "mtp2_primary_open9", "refs": ["turn189view0", "turn189view1", "turn189view2"], "scope": "Lebowitz159-170 text/OCR and two web screenshot requests. Returned content contained one text block and zero image blocks; no web visual inspection claimed."}
+  ],
+  "selected_final_ranges": {
+    "fallat-1510.01290v2": ["rendered71-175"],
+    "palindromic-1510.09072v2": ["rendered178-224", "rendered295-323", "rendered483-501"],
+    "hollow-tree-1704.01649v1": ["rendered178-226", "rendered234-283"],
+    "lebowitz-1974": ["PDFtext0-61", "PDFtext67-91", "PDFtext159-170", "actual local rendered printed page89", "actual local rendered printed page91"],
+    "adc-1912.07973v4": ["rendered296-346"]
+  },
+  "visual_delivery": {
+    "web_screenshot_image_blocks": 0,
+    "download_url": "https://sites.math.rutgers.edu/~lebowitz/PUBLIST/jll.pub_101.pdf",
+    "render": "pdftoppm -f 3 -l 5 -scale-to 1600 -png",
+    "actual_view_image_paths": ["sources/lebowitz-page-3.png", "sources/lebowitz-page-5.png"],
+    "generated_not_visually_read": ["sources/lebowitz-page-4.png"],
+    "actual_images_delivered": 2
+  },
+  "not_adopted": ["general MTP2 implies inverse-M for binary covariances", "all palindromic laws are pair Ising", "all Ising marginals remain pairwise", "hollow-tree theorem outside its graph hypotheses", "secondary search results", "any new unreceived candidate", "a complete literature novelty or absence claim"],
+  "mathematical_programs": 0,
+  "received_helpers": 0
+}
