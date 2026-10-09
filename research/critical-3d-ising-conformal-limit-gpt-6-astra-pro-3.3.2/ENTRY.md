@@ -8,7 +8,26 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
-### Current continuation: batch 89
+### Current continuation: batch 90
+
+**Original target: OPEN. Unit remains Ising 3.3.2.** Continue from the verified batch89 handoff **576b8469649662aca4ea0822e9c693844db8a6de**, after research **c35691cf6d733d3f6f90fc968b514c6dd4978f54**. Its 1,076 own leaves are the preparation baseline. All later actual main changes must be guarded before publication; no unpublished old-session text is presumed saved.
+
+[VCB](work/vacuum-set-connection-completion-bound.md) and its [complete nonauthor review](work/review-vacuum-set-connection-completion-bound.md) prove a one-sided comparison for the actual FK completion density:
+\[
+ e^{-L_T(K)}\ge q_T(K),\qquad
+ \nu_R(K_\infty(0)\subset B_T)\ge(1-\delta_{R,T})Q_{R,T}.
+\]
+Here \(q_T(K)\) is the probability that two independent full original critical vacuum currents do not connect the closed one-neighborhood \(K^+\) to the complement of \(B_{\lfloor T\rfloor-1}\), and \(Q_{R,T}=E_{\nu^{\rm f}_{R,T}}q_T(K)\) keeps the original hard-box root-mass bias. The unequal-domain current law is retained until a proved special-event comparison completes the second current domain. The full current-count law is not asserted to be monotone.
+
+The [report](output/batch90-report.md), [resumption](input/batch90-resumption.md) and [complete raw/review/history index](input/batch90-source-index.json) distinguish this paid comparison from its unpaid quantitative input. For one fixed \(c\ge\max(16,2C_B)\), a lower bound \(Q_{R,cR}\ge q_0>0\) would give confinement at least \(q_0/2\), and an explicit positive bounded-cost quantile. **That lower bound is not proved.** All-real conclusions require it for the same all-real scale family.
+
+The finite monotonicity principle is credited to Duminil-Copin, Lis and Qian, Lemma 3.2; the application uses no planar crossing estimate. The earlier BPC/ABP parity overlap is counted once as recorded in [batch89's intake](input/batch89-late-own88-intake.md). The new part is the thickened-set completion comparison and its original-law limit/averaging. Later exploratory source reads are not inserted into the frozen VCB proof.
+
+Root and batch85_current_core are coauthors. batch85_energy_bridge completed the entire raw review and the same-reviewer final canonical/map binding: zero required corrections, all 26 displays preserved. The initial complete draft, five pre-freeze prose clarifications, full clarified body, actual raw, separately actual prefix, reversible map and prefix-preserving final review remain identified separately. Actual publication and its later two-file handoff are recorded only after completion.
+
+The fixed pure power, full-real-mesh non-Gaussian field and complete OS/Möbius conjunction remain open. The existing mixed-moment transfer stays paid conditional on the correctly normalized field-law limit. The next concrete target is the original \(Q\) lower bound, not another restatement of its sufficient conditions.
+
+### Previous continuation: batch 89
 
 Publication completed: research commit **c35691cf6d733d3f6f90fc968b514c6dd4978f54**, tree **6e71abde7bec56f53edc1d803ead59518810ca53**. All **19 changed files /3496921 bytes** matched in complete actual-commit readback at **2026-10-09 10:20:27 UTC**. The full tree audit found **1075 own files** and preserved all 5 intervening peer commit(s)' 52 changed paths. See the [publication receipt](output/batch89-publication.json). This subsequent two-file handoff is verified separately after writing.
 

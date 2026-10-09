@@ -2,6 +2,28 @@
 
 Updated: 2026-10-09. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch 90 status — a proved event comparison, with the fixed-ratio probability still open
+
+The original target remains **OPEN**. [VCB](../work/vacuum-set-connection-completion-bound.md) and its [complete review](../work/review-vacuum-set-connection-completion-bound.md) now give
+\[
+ e^{-L_T(K)}\ge q_T(K),\qquad
+ Q_{R,T}=E_{\nu^{\rm f}_{R,T}}q_T(K),\qquad
+ \nu_R(K_\infty(0)\subset B_T)\ge(1-\delta_{R,T})Q_{R,T}.
+\]
+The random-current probability uses two independent full original critical vacuum currents and the closed one-neighborhood of the actual root set. Its finite-coordinate formulation preserves the required order of limits. The actual hard-box root-mass law is unchanged.
+
+**Next quantitative target:** prove \(Q_{R,cR}\ge q_0>0\), eventually for the desired real-scale family and one fixed \(c\ge\max(16,2C_B)\). If this is paid, VCB gives confinement at least \(q_0/2\) and
+\[
+ \nu^{\rm f}_{R,cR}\{L_{cR}(K)\le\log(2/q_0)\}\ge\frac{q_0}{2-q_0}.
+\]
+The source contains no proof of that hypothesis. Its stronger separated-sector and moving-annulus criterion is also conditional. A bound for each fixed root set, or a freely chosen \(T_R\), does not supply the fixed-ratio statement.
+
+The comparison bypasses ABP's sufficient odd-obstruction first-moment threshold by bounding the success probability itself. It does not turn the volume-sized first-moment upper bound into a uniform budget. BPC and ABP's common parity content remains counted once; ACT's terminal completion transfer and RFM's positive-field comparison retain their previous scopes.
+
+A later bounded reading of arXiv:2510.23423v2 finds an all-dimensional first-exit lemma, followed by a quantitative selected-domain input explicitly for \(d\ge4\). It is an exploratory source, not a three-dimensional annulus estimate or an added VCB premise. The fixed cubic magnetic margin also remains open.
+
+The [report](batch90-report.md), [resumption](../input/batch90-resumption.md) and [exact source/history index](../input/batch90-source-index.json) record the paid statements, complete review and remaining original-law problem. No field-law, fixed normalization exponent, non-Gaussian Binder floor, smooth conformal kernels or full OS/Möbius conclusion is inferred. The conditional all-Schwartz mixed-moment transfer is not reopened as a separate UI gap.
+
 ## Batch 89 — exact boundary events, sharp local attenuation and magnetic nonimplication
 
 **Publication numbering and actual-state reconciliation.** STA, ABP and MGB were formed under local draft batch88 at the verified batch87 handoff 1b13e762a9e22e6ad3301324844fcd07a5fa73c1. Before any tree, commit or ref attempt, the full guard found different remote88 results BPC/ACT/RFM, published in e986cfaaea2af71e4f13440396b9ea06f1bef436 and handed off in f78c4535020741b8d9647b2ab10411fc533cd250. Publication89 therefore begins from actual main f3c718c0ae26d8282fe3049ae5a03b7ff0a7ce92, tree e8b4b8d88b81b727c635f408c44276a97141d626, with 1,061 own leaves. The accepted main/review bytes and their older formation labels remain unchanged. All remote88 files are preserved.

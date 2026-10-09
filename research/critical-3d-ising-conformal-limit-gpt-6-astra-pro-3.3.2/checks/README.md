@@ -1,5 +1,19 @@
 # Reproducible finite mathematical checks
 
+## Batch 90 verification boundary
+
+[VCB's complete nonauthor review](../work/review-vacuum-set-connection-completion-bound.md) covers the full 378-LF author raw: the vacuum normalizations, complete touched-component expansion, GKS derivative, internal endpoint-edge completion, direct-edge and endpoint-overlap cases, finite-coordinate infinite-volume passage, original root-mass denominators and the exact conditional quantile constants.
+
+Root and batch85_current_core are coauthors; batch85_energy_bridge is the complete nonauthor reviewer and performs its final binding. Root's source/adoption reading is not another review vote. Raw-stage PASS and final exact binding both required zero mathematical, normalization, attribution or scope repairs.
+
+The actual canonical is 765ed186afbae5e615000e8762f5c478e34c4028, 33,651 B /378 LF. The final review is f4aa3b6b1389c1f0c6db12361c1ac8de52d619f6, 27,631 B /179 LF. Its entire separately actual 23,605-B /154-LF prefix remains unchanged; only the 4,026-B /25-LF binding suffix follows it. Canonical navigation/history appends change only raw LF3 and LF378. Both whole reversible directions and all 26 complete displays were checked.
+
+The [source index](../input/batch90-source-index.json) preserves complete initial and clarified drafts with five unique forward/inverse prose replacements and the exact freeze suffix. These pre-freeze historical drafts are not separately saved reviewed versions. Full backups, UTF-8, zero CR, terminal LF, byte/LF counts, SHA-256 and Git identities were checked before every unique object create; actual whole-body readback followed. Identity and display checks identify a text, not prove its mathematics.
+
+No mathematical computation, simulation, numerical fit, symbolic checker, finite-current enumeration or formal proof assistant was run. Later source/route checks remain bounded exploratory intake and are not additional VCB premises or independent proof votes. The [artifact report](batch90-artifact-report.json) records these distinctions.
+
+Publication uses complete exact subtree traversal where a single recursive root response is too large. Every own/instruction leaf is compared with the actual latest parent, every undeclared leaf is preserved, and the ref update is nonforce with the expected parent. The actual changed bodies and subsequent two-file handoff receive separate completed readbacks; future steps are not pre-certified.
+
 ## Batch 89 verification boundary
 
 **Publication numbering and actual-state reconciliation.** STA, ABP and MGB were formed under local draft batch88 at the verified batch87 handoff 1b13e762a9e22e6ad3301324844fcd07a5fa73c1. Before any tree, commit or ref attempt, the full guard found different remote88 results BPC/ACT/RFM, published in e986cfaaea2af71e4f13440396b9ea06f1bef436 and handed off in f78c4535020741b8d9647b2ab10411fc533cd250. Publication89 therefore begins from actual main f3c718c0ae26d8282fe3049ae5a03b7ff0a7ce92, tree e8b4b8d88b81b727c635f408c44276a97141d626, with 1,061 own leaves. The accepted main/review bytes and their older formation labels remain unchanged. All remote88 files are preserved.

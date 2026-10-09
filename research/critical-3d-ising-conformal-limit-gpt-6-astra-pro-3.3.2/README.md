@@ -2,7 +2,21 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: 88 — actual boundary parity and the missing spatial amplitudes
+## Latest research batch: 90 — actual completion density versus full-vacuum set separation
+
+[VCB](work/vacuum-set-connection-completion-bound.md), with a [complete independent review](work/review-vacuum-set-connection-completion-bound.md), proves \(e^{-L_T(K)}\ge q_T(K)\) for the original FK completion cost. The comparison starts from the actual full-vacuum plus punctured-domain-vacuum pair, uses the existing parity-failure inclusion, and completes only the second domain through edges internal to thickened endpoint sets. The finite event monotonicity is reconstructed with complete touched components and GKS, with explicit credit to DCLQ Lemma 3.2.
+
+The infinite-volume passage fixes \(T,K\) first. First exit turns the relevant event into finitely many current coordinates; their actual laws converge in total variation. Averaging keeps \(|K\cap B_R|/\chi_{R,T}^{\rm f}\), yielding \(\nu_R(K_\infty(0)\subset B_T)\ge(1-\delta_{R,T})Q_{R,T}\). It does not replace the infinite current marginal by free currents in \(B_T\).
+
+| Paid in this batch | Still required in the original model |
+| --- | --- |
+| A proved comparison of the actual completion density with a full double-vacuum set-separation probability, including direct edges and boundary overlap. | A uniform positive \(Q_{R,cR}\) at one fixed \(c\), under the original root-mass law. |
+| A conditional transfer to confinement and an explicit bounded-cost quantile using the already paid FBR susceptibility deficit. | The quantitative probability input; the elementary surface-exponential lower bound is insufficient. |
+| Full source, raw, review and canonical-history preservation. | The original fixed-power, full-mesh non-Gaussian conformal/OS field theorem. |
+
+See the [research report](output/batch90-report.md), [resumption](input/batch90-resumption.md), [source/history index](input/batch90-source-index.json) and [checks](checks/batch90-artifact-report.json). Formation after batch87 and publication after the actual batch89 handoff are different recorded stages. Existing BPC/ABP overlap is retained and not counted twice. No new mathematical program or simulation was run.
+
+## Previous research batch: 88 — actual boundary parity and the missing spatial amplitudes
 
 **Publication numbering and actual-state reconciliation.** STA, ABP and MGB were formed under local draft batch88 at the verified batch87 handoff 1b13e762a9e22e6ad3301324844fcd07a5fa73c1. Before any tree, commit or ref attempt, the full guard found different remote88 results BPC/ACT/RFM, published in e986cfaaea2af71e4f13440396b9ea06f1bef436 and handed off in f78c4535020741b8d9647b2ab10411fc533cd250. Publication89 therefore begins from actual main f3c718c0ae26d8282fe3049ae5a03b7ff0a7ce92, tree e8b4b8d88b81b727c635f408c44276a97141d626, with 1,061 own leaves. The accepted main/review bytes and their older formation labels remain unchanged. All remote88 files are preserved.
 

@@ -2,6 +2,20 @@
 
 Audit date: 2026-10-06. Repository snapshot: **f0b3f4bdf6165b10c6b543626709258e0f2dc13d**. Existing research units were read only. This report is an input audit, not a certification of every inherited proof or a solution of the original problem.
 
+## Batch 90 source and authorship boundary
+
+[VCB](vacuum-set-connection-completion-bound.md) adopts the complete actual [FBR](fk-root-mass-boundary-remainder.md), [NBB](fk-cut-edge-response-and-boundary-density.md), and [ABP](actual-boundary-parity-completion.md) objects at the identities in its source table. Their hypotheses and actual current/FK laws remain attached. Root and batch85_current_core are coauthors; the [complete nonauthor review](review-vacuum-set-connection-completion-bound.md) is by batch85_energy_bridge. Earlier ABP review work is disclosed as source exposure, not VCB authorship or an extra VCB review vote.
+
+The prior finite monotonicity mechanism is credited to Duminil-Copin, Lis and Qian, *Conformal invariance of double random currents II: tightness and properties in the discrete*, author PDF dated 23 November 2021, [Lemma 3.2](https://www.ihes.fr/~duminil/publi/2021XORII.pdf). The adopted text read covers its nonnegative-coupling setup, statement and complete proof. The proof used here compares one set-connection event through a complete touched-component expansion and a GKS derivative. No planar RSW or annular estimate is imported, and the manuscript does not assert monotonicity of arbitrary current events or count configurations.
+
+The actual 378-LF raw was frozen before the later remote88 BPC/ACT/RFM intake and before publication89. Its source checkpoint and then-current immutable ABP adoption remain accurate historical statements. The [batch89 intake](../input/batch89-late-own88-intake.md) separately identifies the BPC/ABP overlap; it supplies no hidden new premise of VCB. Publication90 does not repair the frozen proof through navigation prose.
+
+The [new complete source/history index](../input/batch90-source-index.json) preserves the initial 376-LF draft, clarified 376-LF body, five unique pre-freeze prose replacements, exact 2-LF freeze suffix, actual raw, complete actual raw-review prefix and reversible canonical map. Final review appends retain the entire prefix. Same-reviewer binding confirms only LF3 and LF378 history/navigation appends and all 26 displays unchanged. Historical complete drafts are not additional reviewed results.
+
+A later root text reading of van Engelenburg–Garban–Panis–Severo, [arXiv:2510.23423v2](https://arxiv.org/pdf/2510.23423v2), covers Lemma 6.1's full statement/proof and the explicitly \(d\ge4\) quantitative application. Its printed three-dimensional one-arm result is conditional on existence of \(\eta\) and is a lower bound. This is bounded route selection, not adoption of a new upper bound, full-paper reading or VCB theorem review.
+
+All twelve other units stay equal-status read-only sources. The earlier all-unit registry and actual late-report scopes remain in the [batch89 source index](../input/batch89-source-index.json) and its linked full earlier history. Root-guide and exact original-problem identities are retained. No AGENTS2 content is read. No external Forum message is claimed for this batch before an actual separate contribution.
+
 ## Batch 89 source, history and review boundary
 
 **Publication numbering and actual-state reconciliation.** STA, ABP and MGB were formed under local draft batch88 at the verified batch87 handoff 1b13e762a9e22e6ad3301324844fcd07a5fa73c1. Before any tree, commit or ref attempt, the full guard found different remote88 results BPC/ACT/RFM, published in e986cfaaea2af71e4f13440396b9ea06f1bef436 and handed off in f78c4535020741b8d9647b2ab10411fc533cd250. Publication89 therefore begins from actual main f3c718c0ae26d8282fe3049ae5a03b7ff0a7ce92, tree e8b4b8d88b81b727c635f408c44276a97141d626, with 1,061 own leaves. The accepted main/review bytes and their older formation labels remain unchanged. All remote88 files are preserved.
