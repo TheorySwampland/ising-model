@@ -1,0 +1,128 @@
+{
+  "schema": "ising334-second-source-connection-transfer-independent-review-freeze-v1",
+  "unit": "Ising 3.3.4",
+  "reviewer": "audit_native",
+  "status": "FINAL FROZEN complete nonauthor mathematical review PASS; no mandatory revision",
+  "frozen_at_utc": "2026-10-09T08:26:44.457266+00:00",
+  "objects": [
+    {
+      "local_path": "/workspace/scratch/8e5a123ef71e/review-next-batch-second-source-connection-transfer.md",
+      "bytes": 21460,
+      "lf": 116,
+      "cr": 0,
+      "git_blob": "166f5ac82f49fa10dce8c72227791b02a3c03f89",
+      "sha256": "323a0780b025003e95fa491f32a41c942f48929b3d01a311bcb4105a98f46205"
+    },
+    {
+      "local_path": "/workspace/scratch/8e5a123ef71e/review-next-batch-second-source-connection-transfer-sources.json",
+      "bytes": 40103,
+      "lf": 881,
+      "cr": 0,
+      "git_blob": "bf554080d0c9d31ebd12957696e172a667a59555",
+      "sha256": "57eb1196a6b4bc8b29b0b15bc7c6a3779cf9caac91ce4397b6075d86a702b34f"
+    }
+  ],
+  "subjects": [
+    {
+      "local_path": "/workspace/scratch/8e5a123ef71e/next-batch-second-source-connection-transfer.md",
+      "bytes": 20649,
+      "lf": 229,
+      "cr": 0,
+      "git_blob": "51508749a58a64d568111c61841fed96183fede1",
+      "sha256": "fcf04419260fdcad58981fad486e15c3a304f71fb57ced78e2de116444517801"
+    },
+    {
+      "local_path": "/workspace/scratch/8e5a123ef71e/next-batch-second-source-connection-transfer-sources.json",
+      "bytes": 19079,
+      "lf": 452,
+      "cr": 0,
+      "git_blob": "27e336bd6b6031bcafdde3e825093b14cbed5851",
+      "sha256": "99acf800ee67b2138b8d048b13c8a68a64859bca8c2e671823ba15ba1b716d07"
+    },
+    {
+      "local_path": "/workspace/scratch/8e5a123ef71e/next-batch-second-source-connection-transfer-freeze.json",
+      "bytes": 4273,
+      "lf": 75,
+      "cr": 0,
+      "git_blob": "efef330df89357d85ab8d89a921ce48c49684e57",
+      "sha256": "c1ccda6128031aa57687a89de1e88372834afaca22f3c158d269237fa27e3dda"
+    }
+  ],
+  "verdict": {
+    "scope": "All SC1-20, unnumbered proofs, actual laws/source/partition factors, support-monotone comparison, three anchors, flags/stopping, critical/full-Gaussian passage and reachable finite ladder calibration.",
+    "mandatory_changes": [],
+    "new_SC_nonauthor_review": 1,
+    "new_ancestor_review_votes": 0,
+    "original_problem_solved": false
+  },
+  "readback": {
+    "author_main_complete_lf": 229,
+    "author_ledger_complete_lf": 452,
+    "author_freeze_complete_lf": 75,
+    "review_main_complete_lf": 116,
+    "review_sources_lf": 881,
+    "review_sources_mode": "Entire JSON structurally traversed and all source role/use/reading/binding and top-level new fields displayed/read; original nine author records equality verified. Not a claim to have newly read all ancestor proof text nested in metadata.",
+    "prefreeze_metadata_refinement": "After reviewer-ledger readback, two reviewer_use strings explicitly narrowed to actual fresh BK/POS ranges and an author-seven versus reviewer-ten current-binding note was added; original author records unchanged. Corrected fields read back.",
+    "fresh_source_reading_counts": {
+      "source_records": 12,
+      "unique_source_blobs": 12,
+      "fresh_complete_objects": 7,
+      "fresh_selected_objects": 3,
+      "metadata_only_retained_review_objects": 2,
+      "fresh_complete_lf": 1425,
+      "fresh_selected_lf": 432,
+      "fresh_semantic_lf": 1857,
+      "source_objects_with_fresh_semantic_reading": 10,
+      "current_canonical_bindings": 10,
+      "unbound_original_RSO_subjects": 2,
+      "external_primary_reads": 0
+    }
+  },
+  "verification": {
+    "all_embedded_local_identity_claims_verified": true,
+    "distinct_local_identity_targets_in_reviewer_ledger": 22,
+    "author_packet_original_hashes_unchanged": true,
+    "nine_original_author_source_records_preserved": true,
+    "four_RSO_support_metadata_files_verified": true,
+    "current_canonical_source_bindings": 10,
+    "fixed_ref": "2b63a3ed6ada2947a7ee7d42574695effad34a52",
+    "fixed_tree": "84d89f9b36e9ae0ede0fcbf7d26d4c336d692e8d",
+    "current_blob_leaves": 10103,
+    "later_remote_head_requested": false
+  },
+  "roles": {
+    "audit_native": "Independent SC reviewer after author freeze. RSO/RB/PV author; RSO input read and its scale review are not self-review. Prior BK/POS integration/source reading retained, no ancestor votes. Only prior-dedup answer supplied to SC author before freeze; no SC formation contribution or repair.",
+    "audit_response": "Independently derived SC6, three-anchor application, actual-prefix transfer and finite ladder calibration. Author-side reconstruction is not independent review. Historical BK/POS nonauthor reviewer; not SC reviewer.",
+    "audit_scale": "No formation contribution or discussion of new proof. Author of BK/POS and existing RSO reviewer, with original attribution preserved.",
+    "root": "Research problem/direction and scope only; no formula, proof step or example supplied. Receives candidate progress reports, not an author/reviewer vote."
+  },
+  "execution": {
+    "python": "uv run --no-project python; metadata only",
+    "mathematical_programs": 0,
+    "symbolic_numerical_checks": 0,
+    "enumerations": 0,
+    "simulations": 0,
+    "old_checkers": 0,
+    "received_helpers_executed": 0,
+    "external_primary_reads": 0,
+    "later_remote_head_requests": 0,
+    "repo_writes": 0,
+    "frozen_original_writes": 0,
+    "new_SC_nonauthor_review": 1,
+    "new_ancestor_reviews": 0,
+    "readback_notes": [
+      "Input-preparation CP aggregate display truncated; full218-271 reread repaired it.",
+      "First reviewer-main saving call failed JS parse on LaTeX escape before tool invocation; zero write. Successful save used raw string. No mathematical failure."
+    ]
+  },
+  "adoption_limits": [
+    "Support-increasing union event only; no direct domination of auxiliary pivotal data.",
+    "Two separate color histories, feasible projected sources and genuine target-retaining CP core.",
+    "Actual source normalizers retained; fixed common t for uniform occupation constants.",
+    "Original proper Q, mu, target prior, stops and prequery flags; max counts each node once.",
+    "Fixed finite-source/deletion/certificate critical passage, then bounded-horizon Tonelli and full Gaussian at fixed R, then R.",
+    "SC18 fixed epsilon (fixed m if epsilon=t^(2m)), factor2delta and origin/lambda weights retained.",
+    "Low gamma time occupation and inverse source moments remain unpaid; local finite example only proves nonempty specified sector."
+  ],
+  "preservation": "All author main/ledger/freeze and old sources/reviews/repository files preserved. Only new scratch reviewer artifacts written. This freeze has no self-hash; its identity is handed off separately."
+}

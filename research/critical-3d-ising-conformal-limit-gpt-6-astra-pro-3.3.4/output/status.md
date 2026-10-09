@@ -1,6 +1,8 @@
 # 当前状态
 
-日期：2026-10-09 UTC。当前第三十五自然研究批次：[报告](batch-35.md)、[地图](../input/remote-main-intake-batch35.md)。MPK固定R四标记共同核障碍、RSO原两流极小源占用均经完整非作者PASS。新增§180—186，承认后到FUI/BW明确raw子类；原bulk正能量／inverse-source代价与非Gaussian共形联合目标仍OPEN。
+日期：2026-10-09 UTC。当前第三十六自然研究批次：[报告](batch-36.md)、[地图](../input/remote-main-intake-batch36.md)。SC实际第二源有限证书及指定源扇区占据已完整非作者PASS；新增§187—193。保原P/Q／CP／stops、source normalizer、固定epsilon及inverse缺口；原非Gaussian共形联合题OPEN。
+
+第三十五批历史状态（2026-10-09 UTC）：[报告](batch-35.md)、[地图](../input/remote-main-intake-batch35.md)。MPK固定R四标记共同核障碍、RSO原两流极小源占用均经完整非作者PASS。新增§180—186，承认后到FUI/BW明确raw子类；原bulk正能量／inverse-source代价与非Gaussian共形联合目标仍OPEN。
 
 第三十四批历史状态（2026-10-09 UTC）：[完整报告](batch-34.md)、[地图](../input/remote-main-intake-batch34.md)。TH原完成目标空洞／非线性端点预测上界与FPW完整预测器截断平方均获完整非作者PASS；raw有限窗口部分明确归先发表FWQ覆盖。新增§173—179。八份报告按实际读取层级更新；原bulk正捕获、逆源时间费用与原非Gaussian共形联合目标继续OPEN。
 
@@ -2562,3 +2564,32 @@ RSO保原proper Q第一色比较、四物理marks、分别两色parity历史、�
 ## 186. 后到报告、来源与原目标
 
 固定2b63两报告30684B325LF只作response报告接入：LG改善仍有权／折扣的原Q费用到λlogR；FUI/BW付确定Gaussian的明确raw四阶子类，FWQ归属维持，不转随机NS/hard。ET/RP的finite图解析／另一rootpair律不付common mark核或RSO inverse。15原件282477B＋3metadata299828B＋历史未审12595B=19件594900B；58occ／30blobs，27历史triples／3refs，6原未绑定occ保持。2b63旁表29／83，0f69为29／88；五账逐字节可逆。数学0，新Python只uv；旧执行偏离／新写前schema错误如实保留。原纯幂全mesh唯一场／全部Schwartz矩／同场非Gaussian性／OS聚类／光滑核／全部Möbius-SCT继续OPEN。
+
+
+## 187. 第35已执行接续与第36基线
+
+第35研究9e3c4db3／父a5e4a511：31完整raw1703890B核同；独立收据bff9／父3574fcc6：41425B932LF核同。研究保10630未选旧叶、收据保10661旧叶，CAS均0重试；首轮raw失败及恢复保记录。B36 bff9／treeed92f34f完整树10662叶own775，769旧非导航（766本地＋3remote-only）保留。
+
+## 188. 并支撑换源比较
+
+SC6：finite Gamma boundary=A△D、tau=Πt_e，EL,A Psi≥tau g(D)/g(A) EL,D Psi；仅非负递增two-current union support。第二奇偶翻转保真实归一化，失去强制开边付t_e²装饰后净t_e；非signed／分色／整数或辅助pivotal滤子比较，不能同样本无代价支配。
+
+## 189. 原两源核心的三证书
+
+实际剩余源(L=A1△xy,A2)，s=g(A1),r=g(L)/s。kappa0=tau0/g(A2)、kappat=taut GB/g(A2)、kappam=taum s/g(A2)；zeta≥max(kappa0 GB/r,kappat,kappam)。三个精确anchors的既有机制归功原来源，新增有限source-change损失。CP需真单顶点附件且保双目标，critical forcing需固定有限源有限分量。
+
+## 190. 原旗标、可预测选择与扇区
+
+M>0、0<rho≤1且原Z≤M,GH≥rho b0时eta=min(1,rho/(cM))，gamma=max(eta kappa0,kappat,kappam)≤zeta；非真空项本身无需此两旗标。固定m长度给真空t^m或其他t^(2m)，证书在actual前缀选而非偷看future path。最大值并集只计一次，不宣称短证书有宏观正频率。
+
+## 191. 原unsigned占据与精确限序
+
+原predictable m bF∈[0,1]，EQΣw m bF 1{gamma≥epsilon,s<t^n}≤Delta/epsilon EQ[Mw1{U>n}]。原μ表达保c/V、每target stop／core／sources／certificate／filter。Critical fullGaussian R≥R0,L≥16，lambda归一上界Delta sqrt(60/c)/epsilon sqrt(min(1,(2delta+C L^-1/2)/c))，s门槛exp(−log(1/t)Llambda)。固定epsilon（由m确定时m也固定）先实际delta_j→0的limsup，再L∞；不造collapse，不丢下界同H。
+
+## 192. 非空校准与仍缺的源费用
+
+真实有限两格梯形positiveQ前缀给A1=uz,A2=uv，下一nonbridge uv，有一边真空证书；p=q=t²/(1+t²)，unsigned b1=2t²(1−t²)/(1+t²)²>0。固定guards可保，但不是infinite-critical marginal、宏观频率或tiny-source正质量。SC未付固定低gamma占据、inverse-source layer cake、空间／target/core费用和合法positive odd-spin capture；不反驳更强普遍比较。
+
+## 193. 固定前沿与来源
+
+2b63→0f69五报告58549B747LF为scale报告层读取；18linked proofs仅metadata。HLE/BMQ、LFR/QVL/SX/STA、SB/EQ保原law/预算/同族/观测域，既有BW窗口及self-review归属不抹。后继QVL全文、CDT、线性路由、first-mismatch不倒填。9原件165890B＋3metadata203547B=12副本369437B；26occ17blobs，25原行pins/18triple，加外置2合20；原4unbound保持，旧旁15/40与新17/42分开。数学0、Python仅uv，原固定纯幂全mesh／全部Schwartz矩／同场非Gaussian／完整光滑OS-Möbius-SCT仍OPEN。

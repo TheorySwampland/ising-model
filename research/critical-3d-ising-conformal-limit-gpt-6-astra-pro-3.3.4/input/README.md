@@ -1,6 +1,14 @@
 # 输入说明
 
-## 第三十五批远端接续
+## 第三十六批远端接续
+
+[地图](remote-main-intake-batch36.md)固定2026-10-09 09:01:03 UTC的bff9／treeed92f34f完整树：10662叶／13unit／own775，六导航匹配第35真实发表版。第35研究31完整raw1703890B及收据41425B已核同；769旧非导航保护，其他unit只读。
+
+[来源主索引](batch36-source.json)保SC作者3／完整审稿3／固定0f69前沿3，9原件165890B2786LF；[来源核算](../work/source-accounting-batch36.md)、[可逆结构](source-accounting-batch36.json)、[freeze](source-accounting-freeze-batch36.json)另3件203547B。26occ／17blobs；25原行pin／18triples／3refs，外置六item另补2triples为20；71+6身份声明31路径。原4个RSO unbound不回写，旧0f69旁表15／40与新bff9的17／42分开。
+
+[采用范围](adoption-scope-batch36.md)保原两色Q／真实CP／证书epsilon／c/V与限序，低gamma和inverse预算仍缺。五前沿报告747LF只作报告接入，18linked主审未新读；后继QVL全文/CDT/线性路由/first-mismatch不作本批前提。
+
+## 第三十五批历史接续
 
 [地图](remote-main-intake-batch35.md)固定08:15:14 UTC的0f69e125/treef4f41f54完整树：10435叶，13平等unit，own749。第34研究45完整raw2543563B及收据24852B已精确核同；六导航与已发表版本一致。实际出版父另取fresh，全未选mode/type/blob保护。
 

@@ -1,6 +1,10 @@
 # 研究智能体团队
 
-**第三十五批当前入口：**Unit仍为Ising 3.3.4。[完整报告](output/batch-35.md)采用MPK四物理标记的共同核障碍和RSO原两流小源占用，两项均经完整非作者PASS。MPK只排固定R从真正M²／M⁴ spin tilt到原标记P／Q的共同概率核，含proper stop；RSO保原两色prefix、实际连接ζ、原目标／起点权与明确A₂扇区，不已付inverse-source预算。
+**第三十六批当前入口：**Unit仍为Ising 3.3.4。[完整报告](output/batch-36.md)接续SC实际第二源连接证书：两流并支撑非负递增换源比较、三实际源锚点、指定gamma≥epsilon扇区的原unsigned占据。Response作者、native完整非作者PASS；保原两色prefix／CP／stop、真实源比和c/V，低证书与inverse源费用仍未付。
+
+第35研究9e3c4db3的31完整raw原文1703890B及独立收据bff9c505的41425B已全核同。[地图](input/remote-main-intake-batch36.md)以bff9完整树10662叶／own775接续；[来源](input/batch36-source.json)保9原件＋3metadata共369437B、26occ／17blobs。固定0f69五报告承认LFR/QVL等已报子类，后继线性绕行等不作本批前提。原非Gaussian共形联合目标OPEN。
+
+**第三十五批历史入口：**Unit仍为Ising 3.3.4。[完整报告](output/batch-35.md)采用MPK四物理标记的共同核障碍和RSO原两流小源占用，两项均经完整非作者PASS。MPK只排固定R从真正M²／M⁴ spin tilt到原标记P／Q的共同概率核，含proper stop；RSO保原两色prefix、实际连接ζ、原目标／起点权与明确A₂扇区，不已付inverse-source预算。
 
 第34研究b164e266的45完整正文2543563B、独立收据0f69e125的24852B均全raw核同。本批[地图](input/remote-main-intake-batch35.md)固定0f69完整tree，10435叶／13平等unit／own749；[来源](input/batch35-source.json)保15原件加3元数据与1历史未审原文，58occ／30blobs。承认固定后到报告FUI／BW已付的raw平方子类，原随机NS／正bulk／逆源费用／纯幂全mesh非Gaussian共形联合题继续OPEN。
 

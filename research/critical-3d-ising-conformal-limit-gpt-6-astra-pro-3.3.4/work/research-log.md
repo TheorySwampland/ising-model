@@ -820,3 +820,20 @@ Response固定2b63后到报告LG/FUI/BW与ET/RP全文325LF；不采用linked主�
 15原件282477B4417LF＋3sourceprep299828B＋历史12595B=19件594900B。原五账58occ／30blobs、27历史triples／3refs、6原未绑定occ，136完整身份声明／51路径；root仅数学12件121／42。Scale可逆pack原五账逐字节恢复；2b63旁表29／83，本批0f69为29／88，旧POS status-only及checkpointnull不倒填。所有已冻结角色／read／use／pending保持。
 
 Root完整读两主审、全部freeze与角色投影；本批Python只uv、数学/枚举/模拟/旧checker/其他unit写0。初次root数学采用将status-only pin当有ref触发写前KeyError，按真实schema修正后成功，原件不变。一次memo路径漏-memo只读未找到，rg修正；大旧root helper展示截断不计全读，源新字段完整有界核准。B32/B33历史偏离和B34两项显式报告归一化修订仍保原记录。六导航九操作可逆；整组转录后fresh树/全未选保护/CAS/每份whole raw/独立receipt按真实完成顺序办理。原联合题面OPEN。
+
+
+## 第三十六自然研究批次（2026-10-09 UTC）
+
+09:01:03 UTC只读main bff9c50526343056072c624a5748893f97f8d364／treeed92f34f460362ad2f3f0f65df33856ae4ccdccc，10662非目录叶13unit，own775匹配第35真实研究9e3c4db3及独立收据bff9。31完整raw1703890B及receipt41425B932LF全字节／五身份同，actual父分别a5e4a511和3574fcc6，CAS0重试，所有未选旧叶保留。一次first raw组中断未计成功，后来完整31原文全核的事件保原记录。
+
+SC由response独立形成229LF，native完整116LF非作者PASS，无必修。Root仅题目／范围与整合。新换源comparison针对非负递增two-current union support：finite parity toggle和真normalizer、失强制占边t²装饰损失都保留。实际source(L=A1△xy,A2)的真空／目标pair／A1 anchors给三个有限Tjoin证书，固定gamma≥epsilon扇区支付原w(z) unsigned小源占据；不把BK辅助filter搬到原第二色。旧exactanchors／RSO-RM／KS装饰／BK取消及POS缺口各归原来源。
+
+原四物理marks、两色prefix、nominalNS、target-separation答案前stop、其余allowed exit answers、真实CP单附件、每target停时／源／certificate／filter和c/V保留。Critical fixed finite-source/certificate在先，finitehorizon→Tonelli、fixedR完整Gaussian→最后R；上界保RM factor2和fixed epsilon，先limsup scale再L∞。有限七边ladder只校准新增扇区非空且unsigned正，不给macrofrequency。原低gamma／inverse源／全无权BAC-KL成本及合法positive odd-spin桥仍缺。
+
+固定前沿2b63→0f69：5完整报告58549B747LF，18linked proofs只有metadata；新增HLE/BMQ、LFR/QVL/SX/STA、SB/端点/EQ按各report条件接入。较晚QVL full-input合同、CDT/线性routing/first-mismatch与parallel primary阅读都不作为B36前提或回写其阅读记录。
+
+9原件165890B2786LF＋3独立sourceprep203547B=12副本369437B；3账26occ／17blobs，25原行pins对应18triple／3refs，外置六item再补2不同triple合20。71+6嵌套身份31路径，SC6件自身56/23单列。旧0f69旁表15/40与actualbff9的17/42分开，原4RSO未绑定occ不倒填；原账／header／keys／role／reading／pending／null可逐字恢复。
+
+Root完整SC主审229/116、freeze75/128、frontier memo98/freeze145和source memo77/freeze111，全部结构与角色字段核准，不继承actor的747LF报告或祖先全文。起草阶段将易混的源差措辞明确为两投影名义源A1/A2，补原重复目标零费与lambda定义；均在首次subject提交前，数学原件未动。首次root副本helper多右括号于Python解析时失败，执行/写入前，修roothelper后metadata成功；SC reviewer JS写前失败、frontier接口/store-key失败和显示补读均按各原record保存。历史偏离仍保，新Python仅uv、数学/旧checker/其他unit写0。
+
+六导航9可逆操作，旧own非导航769精确保留。整组转录检查后按fresh实际父／全未选mode-type-blob保护／CAS／每选件whole original raw／独立receipt执行，不预填将来。原联合问题OPEN，继续真实源历史和field-trial接口。

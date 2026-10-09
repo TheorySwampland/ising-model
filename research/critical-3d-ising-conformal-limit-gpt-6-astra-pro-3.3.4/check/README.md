@@ -2,7 +2,15 @@
 
 本目录保存与证明中具体代数风险对应的精确检查。所有脚本只使用 Python 标准库；使用仓库规定的 `uv run` 执行。
 
-## 第三十五批：标记共同核与原根小源占用
+## 第三十六批：真实第二源连接证书
+
+[SC主稿](../work/second-source-connection-transfer-batch36.md)及[native完整非作者审查](../work/review-second-source-connection-transfer-batch36.md)PASS，response独立作者。检查支持递增域、two-even decoration因子、source normalizer、原两色prefix／CP、三个anchors和fixed certificate/epsilon、原unsigned c/V取消及critical限序。不是给RSO或其他祖先新增票。
+
+[报告](../output/batch-36.md)、[来源](../input/batch36-source.json)、[采用范围](../input/adoption-scope-batch36.md)、[最终转录](../work/check-batch36-report-transcription.md)、[manifest](batch36-manifest.json)。9原件＋3metadata369437B，26occ17blobs，25原行pins/18triples加外置2=20；原4unbound及actor reading保留，三账／六item准备逐字重建。固定5report层读取与18linked metadata区分，后继数学不倒填。
+
+769旧非导航及其他unit只读；六导航9操作精确可逆。数学0、新Python只uv，所有写前错误及旧记录保留；future fresh-CAS/fullraw/receipt不预填。低gamma／inverse预算与原非Gaussian共形联合题仍OPEN。
+
+## 第三十五批历史：标记共同核与原根小源占用
 
 [MPK](../work/marked-prefix-kernel-obstruction-batch35.md)／[response完整审稿](../work/review-marked-prefix-kernel-obstruction-batch35.md)PASS，root／scale共同贡献身份保留。核对真正spin tilt有界RN、原物理重复mark／proper Q／c归一化、保mark common stop，以及固定R TV界不扩大成uniform floor。
 

@@ -7,7 +7,19 @@
 - [output/status.md](output/status.md)：当前证据、缺口与接续目标。
 - [work/research-log.md](work/research-log.md)：按自然批次记录发现、失败与决策。
 
-## 第三十五批当前入口
+## 第三十六批当前入口
+
+[第36报告](output/batch-36.md)承接第35已全raw核同的研究9e3c4db3（31件1703890B）及独立收据bff9c505（41425B）。本批09:01:03 UTC完整main bff9／treeed92f34f：10662叶、13平等unit、own775，769旧own非导航保护；真正出版父另取fresh。
+
+[SC主稿](work/second-source-connection-transfer-batch36.md)及[native完整非作者审稿](work/review-second-source-connection-transfer-batch36.md)PASS，response独立作者。有限T-join换源比较只对两流并支撑的非负递增函数成立，真实source ratio与t²装饰损失保留。实际第二源到真空／目标pair／第一投影名义源的三个证书给gamma≤zeta，指定gamma≥epsilon扇区的原origin加权unsigned小源占据付1/epsilon；不是把辅助分离事件换到原第二色。
+
+原NS分别两色记录、真实CP单附件、原目标／stop／filter／c/V及临界固定源限序均保持。长度m固定可给t^m或t^(2m)的证书；原lambda归一及exp(−const Llambda)门槛不支付inverse源积分。有限七边例仅证新增扇区可达且unsigned正，不给宏观频率。
+
+[固定0f69前沿](work/frontier-fixed-0f69-batch36.md)是5报告58549B747LF的报告层接入，18linked主审仅metadata。LFR去对数、QVL原proper Q普通物理损失、SX/STA和SB/EQ均保其已报条件，self-review不升级、后继QVL全文合同不倒填。原低证书占据、同H正odd-spin捕获与固定纯幂全mesh非Gaussian共形联合题OPEN。
+
+[来源](input/batch36-source.json)、[采用范围](input/adoption-scope-batch36.md)、[地图](input/remote-main-intake-batch36.md)、[转录检查](work/check-batch36-report-transcription.md)、[manifest](check/batch36-manifest.json)。9原件165890B＋3metadata203547B=12副本369437B；26occ／17blobs，25原行pin／18triples加外置2合20，原4个未绑定occ不回写，旧旁15／40与新17／42分开。数学0，新Python只uv，全部原件与其他unit保护。
+
+## 第三十五批历史入口
 
 [第35报告](output/batch-35.md)接续已全raw核同的第34研究b164e266（45正文2543563B）及收据0f69e125（24852B）。本批0f69/treef4f41f54完整快照有10435叶／own749，六导航与此前发表版本一致，743旧own非导航保护；真正发表另取fresh父。
 
