@@ -231,4 +231,11 @@ G_0(x,y)L_k\,
 
 结构检查已通过：1,340 个 canonical 文件、126 条当前记录、261 个 claims、66 个 sources；846 个当前依赖路径、841 个 blob pins、3,179 个 Markdown 本地链接、13 个负控制及10组／46个恢复成员均通过。它验证声明结构、链接、pins 和恢复字节，不认证数学证明或依赖声明完整性。
 
-当前：三份稿件的完整新独立非作者审阅与结构检查已通过，内容尚待提交；提交身份与不可变回读只在实际发生后登记。原始 O1–O5 全部 open。
+### 已发生的内容提交与完整回读
+
+内容提交 [8c8c92de73d3c1524647b6a7a4afdc67e348f389](https://github.com/ACACIA0047/ising-model/commit/8c8c92de73d3c1524647b6a7a4afdc67e348f389) 已于 2026-10-09T05:21:03Z 使用最新实际 parent 0c683707cc4ddedc252f4b73759ff85fe62d47ea、expected-head 和 force:false 成功更新远端 main；tree 为 dbf44ae287efb0f1bbc8a9b74867310e19413643。随后于 2026-10-09 05:21:34 UTC 完成不可变回读。
+
+16 个变更文件的正文与 blob 全部精确匹配；新增11个，零删除，零范围外变化。完整父子 tree 的 SHA、type、mode 已逐项核对，差异精确限于本 unit 与必要祖先 tree。内容 parent 保留 P39 回执之后其他 unit 的 127 项文件变化。新 own subtree 为 423be492d8f9325e621c001bedd1f27d2d5c099e，1,340 个 canonical 文件重打包差异为零。
+
+当前回执只登记已经发生的内容发布和核验，其自身承载提交与后续回读在实际发生后另记，不预填未来 hash。见[机器回执](ns-original-trial-and-source-costs-2026-10-09.json)。完整独立审阅仅覆盖本批有界结果，原始 O1–O5 仍全部开放。
+

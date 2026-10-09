@@ -140,19 +140,19 @@ Current obligations, source qualifications, claim dependencies and route decisio
 
 OT1-16: actual answered-loss completed labels, finite actual active-vertex map, exact nonnegative odd trial and same-record covariance cost, sufficient arithmetic-mean payment, finite-support upper bound. Uniform mean payment is not proved.
 
-[Proof](../work/ns-completed-label-odd-trial.md) | [Source record](../input/sources/ns-completed-label-odd-trial.json). written derivation prepared for publication; complete new independent nonauthor PASS on OT154/ledger175. The exact earlier P39 unadopted archive is preserved. Uniform actual cost remains unpaid; all O1-O5 open.
+[Proof](../work/ns-completed-label-odd-trial.md) | [Source record](../input/sources/ns-completed-label-odd-trial.json). published written derivation; complete new independent nonauthor PASS on OT154/ledger175. The exact earlier P39 unadopted archive is preserved. Uniform actual cost remains unpaid; all O1-O5 open. Content 8c8c92de73d3c1524647b6a7a4afdc67e348f389 was published with expected-head force:false; all16 changed files have exact immutable text/blob readbacks and full parent-child tree SHA/type/mode scope verification. The containing receipt is separately observed.
 
 ### Actual sliced active vertices and surviving-ray cost envelope
 
 ST1-20: actual slice-extreme active vertices and surviving rays, coordinate separation, exact conditional trial and ray-response covariance upper envelope. The actual envelope mean and collision spread remain unpaid.
 
-[Proof](../work/ns-sliced-active-ray-cost.md) | [Source record](../input/sources/ns-sliced-active-ray-cost.json). written derivation prepared for publication; complete new independent nonauthor PASS on ST251/ledger192. The upper envelope is valid but loses actual response scale and its mean is unpaid; no positive capture or impossibility theorem.
+[Proof](../work/ns-sliced-active-ray-cost.md) | [Source record](../input/sources/ns-sliced-active-ray-cost.json). published written derivation; complete new independent nonauthor PASS on ST251/ledger192. The upper envelope is valid but loses actual response scale and its mean is unpaid; no positive capture or impossibility theorem. Content 8c8c92de73d3c1524647b6a7a4afdc67e348f389 was published with expected-head force:false; all16 changed files have exact immutable text/blob readbacks and full parent-child tree SHA/type/mode scope verification. The containing receipt is separately observed.
 
 ### Original source genealogy, double-root identity and annealed cost remainder
 
 SG1-25: exact original parity-prefix density and source genealogy; whole-graph double-root signed allocation with fixed-prefix critical law; actual original R-weighted TV/KL upper bound retaining inverse-source remainder and target log; conditional exact late remainder lower bound. No actual upper payment or terminal capture.
 
-[Proof](../work/ns-source-hit-genealogy-and-prefix-cost.md) | [Source record](../input/sources/ns-source-hit-genealogy-and-prefix-cost.json). written derivation prepared for publication; complete new independent nonauthor PASS on SG326/ledger340, including its own fixed-prefix critical auxiliary construction and exact remaining ratios. SG23-24 use only the exact qualified P39 FW conclusion. No actual total information payment or capture; all O1-O5 open.
+[Proof](../work/ns-source-hit-genealogy-and-prefix-cost.md) | [Source record](../input/sources/ns-source-hit-genealogy-and-prefix-cost.json). published written derivation; complete new independent nonauthor PASS on SG326/ledger340, including its own fixed-prefix critical auxiliary construction and exact remaining ratios. SG23-24 use only the exact qualified P39 FW conclusion. No actual total information payment or capture; all O1-O5 open. Content 8c8c92de73d3c1524647b6a7a4afdc67e348f389 was published with expected-head force:false; all16 changed files have exact immutable text/blob readbacks and full parent-child tree SHA/type/mode scope verification. The containing receipt is separately observed.
 
 ### A fixed-window vacuum versus remote-source parity comparison
 

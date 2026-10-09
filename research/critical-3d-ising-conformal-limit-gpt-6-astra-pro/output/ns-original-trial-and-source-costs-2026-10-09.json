@@ -1,7 +1,7 @@
 {
   "unit": "Ising 3.3.1",
   "batch": "P40",
-  "status": "reviewed_content_prepared_not_yet_published",
+  "status": "published_content_all_changed_files_verified",
   "baseline": "7e6c69c879c6cf048e31eec68dd1c499d5bdc9c4",
   "baseline_tree": "0f520b94ad48dd22af5a2748832fc0ab6e54d806",
   "preintegration_remote_check": {
@@ -117,7 +117,146 @@
       "members": 46
     }
   },
-  "publication": null,
-  "readbacks": null,
-  "validation_note": "Structural check of declared metadata, links, pins and recovery bytes. This is distinct from the complete new independent analytic review and does not certify proofs or completeness of declared dependencies."
+  "publication": {
+    "unit": "Ising 3.3.1",
+    "batch": "P40",
+    "kind": "content",
+    "commit": "8c8c92de73d3c1524647b6a7a4afdc67e348f389",
+    "parent": "0c683707cc4ddedc252f4b73759ff85fe62d47ea",
+    "parent_tree": "342757e594dde964e718c40c7554448fdde22eb5",
+    "tree": "dbf44ae287efb0f1bbc8a9b74867310e19413643",
+    "own_tree": "423be492d8f9325e621c001bedd1f27d2d5c099e",
+    "commit_time_utc": "2026-10-09T05:21:03Z",
+    "verified_at_utc": "2026-10-09 05:21:34 UTC",
+    "changed_files": 16,
+    "new_files": 11,
+    "canonical_files": 1340,
+    "expected_head_update_success": true,
+    "force": false,
+    "preserved_peer_changes_since_previous_receipt": 127,
+    "scope": {
+      "deletions": 0,
+      "outside_own_leaves": 0,
+      "all_parent_child_entries_checked": true,
+      "sha_type_mode_checked": true,
+      "changed_ancestor_trees": 7,
+      "total_tree_entries": 9286
+    }
+  },
+  "readbacks": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/CATALOG.md",
+      "sha": "3d4e33e6c7d93f52d8c6038872643b696bca661a",
+      "bytes": 129911,
+      "sha256": "0763419e2779bd51cdcdf0ae002fa68dcbf494ebb733776612cd34b6d6a05e56",
+      "exact_content": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/ENTRY.md",
+      "sha": "1b6b6c6a82641ee8683e05ef346dafd7ab76931c",
+      "bytes": 40345,
+      "sha256": "326c16db9ff392cb9b86fbfcae2c08d0e645bf957acf626a8196388898307769",
+      "exact_content": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/README.md",
+      "sha": "9c2556d4f3f56e861fea4029fb2987214b5bea5e",
+      "bytes": 3342,
+      "sha256": "8b78152e9fdef85dca4e12d0356d78168dedbb07a352c7fab1954eb14f4d55e4",
+      "exact_content": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/p40-proof-review.json",
+      "sha": "b9018f67e07c7ded017d74ffbe1a477248eae22f",
+      "bytes": 43288,
+      "sha256": "c63beab32a0182fb83db2a8c662d3ea24cf688e14263f5bfe2487db644a5bb6d",
+      "exact_content": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/research-plan.json",
+      "sha": "48e3062adbfe43082900546e45f5489ff3719d4a",
+      "bytes": 436476,
+      "sha256": "7d4f31c9a7aa1ae7c7735405b296d0e0f1fa0ccfafff2f9cf9b2f473e4169750",
+      "exact_content": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/ns-completed-label-odd-trial.json",
+      "sha": "12eef81dc1e3c74370a98531333b5ed3d7f007a1",
+      "bytes": 23865,
+      "sha256": "0c083dab00534d49e1596544101a6aae67d85e7c0a5ac1a36e3443746970a5d0",
+      "exact_content": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/ns-sliced-active-ray-cost.json",
+      "sha": "33166fd2afd2d622fed85b847d2c58d8d58dd8d4",
+      "bytes": 23361,
+      "sha256": "587447c17aa68f0c67172087131ccf18639111f8b94a8c9f31bb5fe4ed0c0e49",
+      "exact_content": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/ns-source-hit-genealogy-and-prefix-cost.json",
+      "sha": "f8cdff98f7a40b74d43a54b839fe82cc70c8a9d5",
+      "bytes": 34374,
+      "sha256": "71e9a9ed83d6f16afd9c3bf33787285bda5e669db1a13980ce51c80b4f861906",
+      "exact_content": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/p40-original-trial-and-source-costs.json",
+      "sha": "62a49fedb146be04ec6b41cc6ba08cbbe2759b72",
+      "bytes": 20472,
+      "sha256": "9a6a1ff206b62a141c6adbe169812ccce73c497ca24eb8ec07cbd0efbd870ddb",
+      "exact_content": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-original-trial-and-source-costs-2026-10-09.json",
+      "sha": "c6f8edf536bba26aa3c03fb1d49af04200e3203c",
+      "bytes": 4510,
+      "sha256": "28bf7d32be370906bafa479bf4f61c7b4670e703e03f1368855a610473945864",
+      "exact_content": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-original-trial-and-source-costs-2026-10-09.md",
+      "sha": "3de5bfd179b1f75fc2fd4e437465bf76ba5cd3ca",
+      "bytes": 15142,
+      "sha256": "654c6beaec05fe3f814eeeef74ba454b76a2a1be9276e6a0de191bfd1c53a7e6",
+      "exact_content": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/status.md",
+      "sha": "8db1ebc8cbd5e390734e0490348603a524502d37",
+      "bytes": 126256,
+      "sha256": "a2479ecc78af84a5ec1b1fdad1dd130089402e5868987b0ab3e11f3d7d24003b",
+      "exact_content": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-completed-label-odd-trial.md",
+      "sha": "837f4845787215ccf215f75197dcba62cf430355",
+      "bytes": 12147,
+      "sha256": "190e7449b508b6af70329397a0f9f8b49c41c9158db08ec9a51792bb17ae867d",
+      "exact_content": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-sliced-active-ray-cost.md",
+      "sha": "b15119d78cae0bbdbe9e83a4c6b9d266a834f306",
+      "bytes": 14376,
+      "sha256": "1aa3a611379a2e4d3c5e2a5ebd479e657da8017ab47c79b506bccdfb35b4e9b0",
+      "exact_content": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-source-hit-genealogy-and-prefix-cost.md",
+      "sha": "590a3900de59e1e2682b98e6918afaaf5648c1ff",
+      "bytes": 23624,
+      "sha256": "0ff716549343c585956bed5b0035483c454b472e42e08cda125fee1a51adf7d1",
+      "exact_content": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p40-original-trial-and-source-costs.md",
+      "sha": "b3299a9dcd0beb3d72abb0cb6234b8e9eb8892f3",
+      "bytes": 30753,
+      "sha256": "86668a463f611b7ff673547bf1823a76df0d1410fc0dd5e35bafef928f72d001",
+      "exact_content": true
+    }
+  ],
+  "validation_note": "Structural check of declared metadata, links, pins and recovery bytes. This is distinct from the complete new independent analytic review and does not certify proofs or completeness of declared dependencies.",
+  "receipt_scope": "Only completed P40 content expected-head force:false publication and all immutable text/blob/full-tree scope checks are recorded. The containing receipt and its readback are identified only after they occur."
 }
