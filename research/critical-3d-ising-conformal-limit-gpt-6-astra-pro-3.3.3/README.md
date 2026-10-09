@@ -86,6 +86,12 @@ foundation_audit 作者、transport_review 完整非作者审稿，CK1–18 PASS
 
 CP/KR/CO 作者分别为 new_unit_intake / transport_review / foundation_audit，完整非作者审稿分别为 foundation_audit / new_unit_intake / transport_review，均 PASS、零必改。八冻结包194件、六规范正文保持原字节；[报告](output/continuation-core-occupation-2026-10-09.md)、[采用审计](input/core-occupation-source-audit.md)、[清单](input/core-occupation-source-manifest.json)、[来源包](input/core-occupation/README.md)和[Gaussian 实际成功回执](input/core-occupation/gaussian-interface-publication-receipt.json)列明全部范围。P32 guarded fixed-R KL 可积性已经付清，但其所需率与本批无权逆折扣仍未付；原全实唯一非高斯共形极限仍 OPEN。
 
+## 第116批：原四源查询的普通方差损失预算
+
+[QVL主稿](work/proper-q-ordinary-variance-loss-and-fresh-spin-transfer.md)与[完整NI非作者审稿](work/review-proper-q-ordinary-variance-loss-and-fresh-spin-transfer.md)覆盖QVL1–24和全部未编号论证，PASS、零必修。完整四个物理根分量的ordinary loss具有精确身份cEℓ(K*)=4δ−3s₂+2e₁；原proper-Q、原nominal NS和target-separation前共同停止的实际删边损失，期望≤B(δ)=min{1,3(2δ−δ²)/(3−2δ)}。重复物理根、原V与cV²分母、两色实际答案均保留。
+
+[第116批报告](output/continuation-proper-q-variance-loss-2026-10-09.md)给出临界无限体积的有限源/局部majorant/自由外盒/完整ell1源/非负时域顺序；每个实际实数Gaussian半径有效，不需δ-collapse。已有MC/FT源加权FK耦合给新鲜自由场W₂与record因子化推论，不能替代原查询条件自旋。正odd响应、容量到free-deletion损失和原始非Gaussian共形目标仍OPEN。[来源审计](input/proper-q-variance-source-audit.md)、[身份账](input/proper-q-variance-intake/source-identities.json)、[四原件](input/proper-q-variance-intake/frozen-manuscripts.json)与[第115批实际收据](input/publication-batch115.json)保存准确角色和读取范围。另原样归档73LF post-LFR未独审checkpoint及223LF尺度漂移只读卡；BW既有双槽尾与任意固定A>1窗口明确保留归属，LFR展示例子不作最小窗口声称。
+
 ## 第115批：实际预测误差的无对数四阶矩
 
 [LFR主稿](work/log-free-fourth-moments-and-near-critical-windows.md)和[完整非作者审稿](work/review-log-free-fourth-moments-and-near-critical-windows.md)逐项覆盖LFR1–20及未编号证明，PASS、零必修。新正负源拆分直接控制真实spin+independent-Gaussian混合矩，给ED⁴≤6vA_split；实际同record回归误差满足6Θr²，中心化预测器平方差≤32ℓ_*√η+2η。无条件矩估计与原同SQ后验支路严格分开。
