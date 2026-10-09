@@ -1,0 +1,648 @@
+{
+  "unit": "Ising 3.3.7",
+  "batch": "006",
+  "status": "original_target_open",
+  "research_dates_utc": [
+    "2026-10-09"
+  ],
+  "assembled_at_utc": "2026-10-09T02:30:17.800054+00:00",
+  "initial_remote_sha": "4c5ab3950fe35f0e3679c61fe2e936183966ab2c",
+  "input_continuity": {
+    "complete_read": true,
+    "entry": {
+      "path": "ENTRY.md",
+      "bytes": 5979,
+      "sha256": "0f48c60de105a45a31f733a54a65ca5700bff9055fb0b71f6dab12701e1a1ce8",
+      "git_blob": "347462557b94dbc2fe74460f361b75fd25f2c179"
+    },
+    "problem": {
+      "path": "input/problem.md",
+      "bytes": 2354,
+      "sha256": "331b5e45222299eabc7162dc4603c882bae5ebcbda9097b5e1d1ba71caa91634",
+      "git_blob": "30a1064c0386821a8a3653fa52eb0e8791b92a76"
+    },
+    "readme": {
+      "path": "input/README.md",
+      "bytes": 1567,
+      "sha256": "3fd0386de280cd236b310f326a26727039022d01bfb79aaa0a317d03d51ae76d",
+      "git_blob": "02994cf624af7409a69c93abdee6c6632034bc06"
+    },
+    "root_guide_remote_git_blob": "a25aef365903faa0f4faed1f8b6255385620b25d",
+    "root_guide_complete_read": true,
+    "AGENTS2_read": false,
+    "scope": "Original critical free zero-field unit nearest-neighbor Z3 state; fixed c and Delta in (1/2,1); all real mesh S-prime law and all Schwartz mixed moments; non-Gaussianity; full OS including clustering; off-diagonal smoothness; normalized power covariance and all Mobius including SCT.",
+    "unchanged_authoritative_unit_inputs": true
+  },
+  "new_result": [
+    {
+      "path": "work/gaussian-cluster.md",
+      "bytes": 47436,
+      "sha256": "43dc04db079e75efec5b650263ba970f3f70178b025bfbf1ab06766f58e8e846",
+      "git_blob": "9756028b25144353a5d0fc1c2e0da6c6c36039cc",
+      "formulas": "GC1–GC44",
+      "author": "gaussian_cluster006",
+      "scope": "Auxiliary fractional Gaussian sign field: fixed normalization, all-real strong S-prime law, all Schwartz mixed moments, Gaussian OS/Mobius, finite NN-DLR violation and fixed-rank collective tail. Original-coupling finite radial path, positive Gaussian fourth tangent, outer limit of finite derivatives C N, and volume-uniform fixed-cylinder critical Ising hard endpoint. No annealed Lee-Yang or intermediate critical path.",
+      "review": {
+        "path": "msg/gaussian-cluster-review.md",
+        "bytes": 39494,
+        "sha256": "6548f0a203859ecee3f35663d2392923e6118c0f578dc1ca09cc8ad6b6290683",
+        "git_blob": "8bc1c64cdeef991befa27d83e162c1566527ba84"
+      },
+      "reviewer": "cubic_amplitude006",
+      "verdict": "PASS within written scope",
+      "handoff": {
+        "path": "msg/gaussian-cluster.md",
+        "bytes": 16661,
+        "sha256": "be81e000e4b184af0a1ff673c0ccf85b0de7a7df80e596f7cca88babe1d57797",
+        "git_blob": "22114ecd72917180bd3e4ea1c2c3f83a7ee32cd6"
+      },
+      "roles_and_revision": "Root co-developed GC35. Reviewer was not a contributor. GC20 alone received an explicit all-plus-event intersection repair; old/new paragraphs and exact reverse identity are retained."
+    },
+    {
+      "path": "work/pinning-tangent.md",
+      "bytes": 14055,
+      "sha256": "dae4248120f2ef5bbc0553c2fb57427dcc4308c39c03e2d694222116e617ce0d",
+      "git_blob": "0aebed24f4781c728dfd04c6624f2f73cac81c59",
+      "formulas": "PT1–PT12",
+      "author": "root",
+      "scope": "Explicit bounded correction (g_x^(-1)-1)t/(1+t) cancels every finite Gaussian two-point derivative at zero, retains the strictly positive contracted fourth-deficit derivative and exact same-J Ising hard endpoint. Uniform fixed-cylinder original critical endpoint for box-dependent Gaussian diagonals. No positive-time criticality, full covariance matching or growing-source transfer.",
+      "review": {
+        "path": "msg/pinning-tangent-review.md",
+        "bytes": 17511,
+        "sha256": "f185df11b33dd7b073313d6883d4d3bb49146f6f325da95b1b3a899581650354",
+        "git_blob": "fff144949c8da14c0b360f61018cdd5b43f0ce5e"
+      },
+      "reviewer": "cluster_spatial006",
+      "verdict": "PASS within written scope",
+      "handoff": {
+        "path": "msg/pinning-tangent.md",
+        "bytes": 6564,
+        "sha256": "4693c2c29dbb5ce9c0600bf7dadd31f7fc4e48f57df9d936d4f39eb3aafabb12",
+        "git_blob": "efbad213f4b10a94fe4d51d93d38de693ac28f0c"
+      },
+      "roles_and_revision": "Complete nonauthor review. Narrow finite Laplace consultation from gaussian_cluster006 is disclosed. Review Section 9 additionally derives corrected-path nonmonotonicity, independently checked by root only as a scalar reviewer-authored failure."
+    },
+    {
+      "path": "work/cubic-amplitude.md",
+      "bytes": 39466,
+      "sha256": "c2b08bc3a6402a479e365d01e4d43530f5824cae44b7fac9728fa8642f33a4cc",
+      "git_blob": "da57e9bb192330b04a005d5d354158bcd190455e",
+      "formulas": "CA1–CA63",
+      "author": "cubic_amplitude006",
+      "scope": "Original critical free nearest-neighbor state and one common Gaussian profile. Finite-current two crossings with coincidences; even-local L2 N^(-1); sharper cubic error Xi(N)/N^3; compact complex joint transform with retained even C_N; actual magnetic tilt bounded odd force response at alpha_N and fixed Hermite selection. No deficit gap or growing-degree interchange.",
+      "review": {
+        "path": "msg/cubic-amplitude-review.md",
+        "bytes": 18951,
+        "sha256": "85de523a7bb3ad7071cec30f9e9eea8d1021f2db2d2d60e194f651e8475cc0a2",
+        "git_blob": "2ec85fcf2832991b67ee3490f484b2e61565cea7"
+      },
+      "reviewer": "cluster_spatial006",
+      "verdict": "PASS within written scope",
+      "handoff": {
+        "path": "msg/cubic-amplitude.md",
+        "bytes": 14348,
+        "sha256": "acc462a943991327b6421872cf14a570b767ed4d5110e5a948d4cb59e31104b2",
+        "git_blob": "4029d45f0a1e6a73da795ad49a77312413478898"
+      },
+      "roles_and_revision": "Root contributed real magnetic experiment and exact Lee-Yang bracket; root is not an independent reviewer. Original 30,985 B body is preserved exactly and 8,481 B complex/Hermite suffix was separately fully reviewed."
+    },
+    {
+      "path": "work/spatial-compensation.md",
+      "bytes": 25253,
+      "sha256": "aed373beb1a363614455943c8af8ea83a75e21ba31efe4d185020fd57b121eeb",
+      "git_blob": "ea5d3140c8e71b1b6b1d58efec5c799d04b5de90",
+      "formulas": "SC1–SC37",
+      "author": "cluster_spatial006",
+      "scope": "Ordinary physical FK positive unit-variance probes: diagonal covariance at most 2 rho^2, realization-wise spatial spectrum with probability at least 3/4, geometry-measurable linear vector-compression lower bound, collective squared minors, all-real Gaussian packing, local conditional-variance spatial mean error n/R and common-factor restriction. No scalar amplitude, signed-source FKG or individual cluster lower bound.",
+      "review": {
+        "path": "msg/spatial-compensation-review.md",
+        "bytes": 17916,
+        "sha256": "4d5e483b94c3e41f2d68577e6d8d6cb06c16f265eeb39268593697a58654e6f9",
+        "git_blob": "4b36fa3bc4bc1b9222a3acdfb2198b7fb231cebb"
+      },
+      "reviewer": "root",
+      "verdict": "PASS within written scope",
+      "handoff": {
+        "path": "msg/spatial-compensation.md",
+        "bytes": 9994,
+        "sha256": "441c5c99f0f23d836f849b892c827c40bf493c53c3b1c3b8adb0cffc7b9e2342",
+        "git_blob": "d3415ff10056f5b36027e8209530440547fd366e"
+      },
+      "roles_and_revision": "Root suggested stopping the already superseded physical-column tail candidate, but did not develop the new SC proof. Full SC and finite code/output read, peer CT27–28 independently reconstructed, original FKG theorem checked."
+    },
+    {
+      "path": "work/amplitude-contact.md",
+      "bytes": 21664,
+      "sha256": "e151cfe2075502fe04b740fe97feaae489e4424bc174d0e549ffe90b64d9e624",
+      "git_blob": "c1b9ab50931f29b7a77005dda6abb386dd967237",
+      "formulas": "AC1–AC30",
+      "author": "root",
+      "scope": "Original local amplitude score and arbitrary-weight primary source contact action at O(a^(2-2 Delta)); polynomial conformal fields defined by summed expectations; adjacent-star conditional incompatibility; scalar coercivity and finite-Schwartz-family four-component Gaussian limit with qualified slow-source separation; non-tight unrenormalized contacts. No exponent selection, Gibbs symmetry or strong S-prime contact theorem.",
+      "review": {
+        "path": "msg/amplitude-contact-review.md",
+        "bytes": 14736,
+        "sha256": "b8c93fa47d8343a3a42b2f790eb69666bf5a575f21d98e9734d25f9968fefbc9",
+        "git_blob": "452dde262c92407843b84329d2a52d5df9ae4e68"
+      },
+      "reviewer": "cluster_spatial006",
+      "verdict": "PASS within written scope",
+      "handoff": {
+        "path": "msg/amplitude-contact.md",
+        "bytes": 4927,
+        "sha256": "65e1b507d93ad25444463898a6848965f5a04d361ef7814fbf36ff665a9b2133",
+        "git_blob": "126c2d79a4e0ee4799e3b3392370c81e6a9bda83"
+      },
+      "roles_and_revision": "Complete nonauthor review of the new proof and actual Ward/local-noise/critical-tail uses. No numerical checker."
+    }
+  ],
+  "own_dependency": [
+    {
+      "path": "work/spectral-bridge.md",
+      "bytes": 21954,
+      "sha256": "602d327fb15b91f9238be80ff8602b14dbfc6fcce191c5f0e437d007171475d5",
+      "git_blob": "ffd6daaa22b018719a9f019021d060aeddb9902b",
+      "scope": "SB1–SB11 original force covariance, strict coefficient and domain; SB28 exact old cubic identity. Complete new CA reviewer read.",
+      "prior_review_provenance": "Existing immutable own batch source ledgers and named mathematical reviews; no old checker rerun."
+    },
+    {
+      "path": "work/effective-memory.md",
+      "bytes": 35167,
+      "sha256": "ff162246cbed3e164e41a106a0eaf13b94664396880a12bafe35d068f3ba8251",
+      "git_blob": "b826b2ff92e0d8e4cceae6165bbb358c39385d15",
+      "scope": "Exact local conditional force/carre calculus, coefficient bounds and parity exponential estimate; leading force CLT is not used as a first-order error theorem. Complete CA reviewer read.",
+      "prior_review_provenance": "Existing immutable own batch source ledgers and named mathematical reviews; no old checker rerun."
+    },
+    {
+      "path": "work/local-noise.md",
+      "bytes": 17233,
+      "sha256": "00d62851967d95bb0c8d76447d19542969b59cb3b05c966734cf42ec82832ebd",
+      "git_blob": "ab708d21611b36cd65fb7225eab78881e35656f3",
+      "scope": "Signed infrared critical-free passage, chi_R<=C R^2 and Gaussian convolution. General local rate remains N^(-1/2); the new even-local rate is proved in CA. Complete CA/AC reviewer reads.",
+      "prior_review_provenance": "Existing immutable own batch source ledgers and named mathematical reviews; no old checker rerun."
+    },
+    {
+      "path": "work/zero-spectrum.md",
+      "bytes": 21399,
+      "sha256": "03d4642c4527d4425f7043c8b98b28e26f67868a94b210ef2ae743a656cb6c8f",
+      "git_blob": "ecd02474ac8f227c4202eaf30dd589d060e99367",
+      "scope": "Actual positive-source Lee-Yang canonical product and D=12 sum theta^2, including Gaussian part and fixed l1 source passage. Complete CA reviewer read.",
+      "prior_review_provenance": "Existing immutable own batch source ledgers and named mathematical reviews; no old checker rerun."
+    },
+    {
+      "path": "work/scale-density.md",
+      "bytes": 15092,
+      "sha256": "09edb7eedf675c58345d5af7d7517c31c1c6c40858647bfaafeb15703f4b40d1",
+      "git_blob": "b0354a4e162e9373efef280f10a35c5fbd24708a",
+      "scope": "All-real Gaussian variance comparison V_N comparable to N^3 Xi(N) and the inherited lower susceptibility input. Complete CA reviewer read.",
+      "prior_review_provenance": "Existing immutable own batch source ledgers and named mathematical reviews; no old checker rerun."
+    },
+    {
+      "path": "work/response-scales.md",
+      "bytes": 14087,
+      "sha256": "30f667d266670bafc7350e785a65fd49686421c8bc5a1502dc3f0d0e2497808f",
+      "git_blob": "034fb46044e175d1402120f592871a060bcfe86d",
+      "scope": "Actual RS10–RS12 finite-set shell proof and source, read by CA reviewer for chi_R>=cR; full-paper fresh read not claimed for that targeted revisit.",
+      "prior_review_provenance": "Existing immutable own batch source ledgers and named mathematical reviews; no old checker rerun."
+    },
+    {
+      "path": "work/cluster-compensation.md",
+      "bytes": 26330,
+      "sha256": "ae434efedafe993276b999b7036d929210940663720b432ec1571e7441e806c3",
+      "git_blob": "533f069123e2a9672cab88ee6a677559beac9a84",
+      "scope": "CC8–CC13 exact nearest-neighbor MMS/sliding/Gaussian spatial inputs and prescribed FK-color infinite passage; existing batch005 proof and review retain their original primary provenance. New mixed uses checked in CA/SC/AC.",
+      "prior_review_provenance": "Existing immutable own batch source ledgers and named mathematical reviews; no old checker rerun."
+    },
+    {
+      "path": "work/cluster-flow.md",
+      "bytes": 21608,
+      "sha256": "770364f508f81cadcc279067adcc7be0f45586884cf8a224fea912089c0c363b",
+      "git_blob": "3bbcf2a7fa8a0cf0cc532bb0f3aebc57521ad987",
+      "scope": "Ordinary physical FK and source-normalized compensation interface, read by SC author and retained previously approved root reading. No graphical-law identification.",
+      "prior_review_provenance": "Existing immutable own batch source ledgers and named mathematical reviews; no old checker rerun."
+    },
+    {
+      "path": "work/lattice-ward.md",
+      "bytes": 23692,
+      "sha256": "3056b83ac51ba4ca4ee4c056cf628d5e028c6f564e21f62b554f3096a129bbb8",
+      "git_blob": "62aacd9de11f3d3b6297ae90f6bf02cbc30ad3c1",
+      "scope": "Complete LW1–LW35 actual proof and prior review read by root and AC reviewer; contact calculus, parity averaging, finite-range noise and finite local divergence orbit criterion.",
+      "prior_review_provenance": "Existing immutable own batch source ledgers and named mathematical reviews; no old checker rerun."
+    },
+    {
+      "path": "work/semigroup-stein.md",
+      "bytes": 21567,
+      "sha256": "ae100f70e133d9716f984307814af35b4d681bc24aade83461141074d4cf9c22",
+      "git_blob": "c25fbf2a1b291ab8f9a6d9176e3c3a8a5993e35e",
+      "scope": "Complete Section 5 actual critical uniqueness/tail input read by AC reviewer for LW23; no mixing rate or infinite L2 Poisson inverse.",
+      "prior_review_provenance": "Existing immutable own batch source ledgers and named mathematical reviews; no old checker rerun."
+    },
+    {
+      "path": "work/information-flow.md",
+      "bytes": 12473,
+      "sha256": "6297624f8f8a45a6cef0ebcf642ee2eb132f8da2e3ed48fae54f75de584361ae",
+      "git_blob": "aa38b75deb4bfb22ef40f08631ab311bac009acb",
+      "scope": "Actual opening through IF3 and proof read by GC author, GC reviewer and PT reviewer. Only fixed-K critical plus-magnetization continuity used for hard endpoint, not the broader DSS background-field result.",
+      "prior_review_provenance": "Existing immutable own batch source ledgers and named mathematical reviews; no old checker rerun."
+    }
+  ],
+  "primary": [
+    {
+      "title": "Lupu and Werner, A note on Ising random currents, Ising-FK, loop-soups and the Gaussian free field",
+      "url": "https://arxiv.org/pdf/1511.05524v1",
+      "version": "arXiv:1511.05524v1, 17 November 2015",
+      "read_scope_by_reader": {
+        "gaussian_cluster006": "Complete six-page text.",
+        "cubic_amplitude006": "Complete six-page text.",
+        "root": "Complete six-page text, root retrieval turn203view0."
+      },
+      "adopted": "Finite conditional Gaussian radius/sign/Ising/FK dictionary only, rederived from the density in GC2.",
+      "boundary": "Use radius r=|phi| and coupling J r_x r_y; the preprint square/radius notation is not copied. No loop-soup or continuum theorem and no general partition reconstruction from colored spins. The three-point nonuniqueness failure is proved in GC Section 10.1."
+    },
+    {
+      "title": "Bierme, Durieu and Wang, Generalized random fields and Levy continuity on tempered distributions",
+      "url": "https://arxiv.org/pdf/1706.09326",
+      "version": "Displayed arXiv:1706.09326v1, 28 June 2017",
+      "read_scope_by_reader": {
+        "gaussian_cluster006": "Strong/weak and generalized-field definitions; Theorem 2.3, Proposition 3.8 with proof, complete Section 5 through Lemma 5.3.",
+        "cubic_amplitude006": "Same full required material, plus Hermite/sequence-space identifications and Lemma 4.2/appendix tightness dependencies.",
+        "root": "Fresh definitions, exact Theorem 2.3/Corollary 2.4, Proposition 3.8 and complete proof. Complete Section 5 was already read in batch005 and retained. Root refs turn204view0, turn206view0, turn206view1."
+      },
+      "adopted": "Strong-topology continuity and cylindrical/strong Borel identification, applied only to the auxiliary Gaussian-sign field.",
+      "boundary": "No full-paper fresh read by root claimed. Direct complete Hilbert tightness supplement is in GC review Sections 6; separate narrow check by cluster_spatial006. Version-suffixed direct URL failed once; unsuffixed primary returned the displayed v1."
+    },
+    {
+      "title": "Fortuin, Kasteleyn and Ginibre, Correlation inequalities on some partially ordered sets",
+      "url": "https://math.bme.hu/~balint/oktatas/perkolacio/percolation_papers/fortuin_kasteleyn_ginibre.pdf",
+      "doi": "10.1007/BF01651330",
+      "version": "Communications in Mathematical Physics 22 (1971), 89–103",
+      "read_scope_by_reader": {
+        "root": "Proposition 1, distributive-lattice lemma and complete proof pp.91–93, and physical random-cluster specialization pp.100–102; root turn197view0 and preceding open.",
+        "cluster_spatial006": "Same full Proposition 1 proof and random-cluster specialization for SC.",
+        "gaussian_cluster006": "Proposition 1, lemma and complete proof pp.91–93.",
+        "cubic_amplitude006": "Same full proof, including page images for obscured lattice notation."
+      },
+      "adopted": "Finite FK q=2 association in SC; finite product-grid FKG in the proved continuous rectangular Gaussian passage in GC.",
+      "boundary": "No association for arbitrary signed probe conditional variances and no arbitrary-conditioning closure claim."
+    },
+    {
+      "title": "Aizenman and Duminil-Copin, Marginal triviality of scaling limits of critical 4D Ising and phi-four models",
+      "url": "https://arxiv.org/pdf/1912.07973",
+      "version": "arXiv:1912.07973v4 in the approved source record",
+      "read_scope_by_reader": {
+        "cubic_amplitude006": "Fresh Section 3.1 through (3.7), and Section 5.1 Proposition 5.1 through (5.4).",
+        "root": "Dimension-independent MMS/sliding inputs and exact normalizations already fully checked in batch005 CC; no new complete primary reread here.",
+        "cluster_spatial006": "Actual approved own CC proof and source scope read; not a fresh full reading of the external paper."
+      },
+      "adopted": "Classical finite current/switching interface (reproved in CA) and existing nearest-neighbor MMS plus inherited sliding infrared comparison.",
+      "boundary": "No 4D triviality theorem used in dimension three. The two previously recorded normalization corrections in the exact CC derivation remain in force."
+    },
+    {
+      "title": "Aizenman, Duminil-Copin and Sidoravicius, Random currents and continuity of Ising spontaneous magnetization",
+      "url": "https://arxiv.org/pdf/1311.1937v3",
+      "version": "Previously approved critical nearest-neighbor continuity and infrared source",
+      "read_scope_by_reader": {
+        "root": "Earlier complete applicable critical-continuity/infrared readings retained in source-005 and prior ledgers.",
+        "gaussian_cluster006": "Actual own IF1–IF3 passage and proof matched for local hard endpoint.",
+        "cubic_amplitude006": "Same actual IF passage and proof matched; no fresh full primary proof.",
+        "cluster_spatial006": "Actual IF local passage for PT and semigroup Section 5 for AC tail consequence; no fresh full primary proof."
+      },
+      "adopted": "Critical plus magnetization tends to zero on fixed sets; prescribed free-state uniqueness/tail and previously approved signed IR interfaces as separately specified.",
+      "boundary": "No new quantitative boundary decay and no claim that every fresh reader reread the whole original article."
+    },
+    {
+      "title": "Lodhia, Sheffield, Sun and Watson, Fractional Gaussian fields: a survey",
+      "url": "https://arxiv.org/pdf/1407.5598",
+      "version": "arXiv:1407.5598v2 as consulted by author",
+      "read_scope_by_reader": {
+        "gaussian_cluster006": "Abstract and opening definition, terminology only."
+      },
+      "adopted": "No theorem adopted.",
+      "boundary": "The lattice spectral model, constants, moment bound, real-mesh Gaussian convergence and positivity are proved directly in GC; no root or reviewer full survey read claimed."
+    }
+  ],
+  "peer": [
+    {
+      "label": "Ising 3.3.5 batch23",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-23.md",
+      "git_blob": "822a82b6c96977175c94ec7709f21817d060843b",
+      "ref": "4c5ab3950fe35f0e3679c61fe2e936183966ab2c",
+      "scope": "Complete report read by root. Actual cubic Gaussian-channel variance and posterior fourth budget used for awareness only; underlying new proofs not adopted. CA author received only a report-level pointer.",
+      "reader": "root",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/4c5ab3950fe35f0e3679c61fe2e936183966ab2c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-23.md"
+    },
+    {
+      "label": "Ising 3.3.9 batch06",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/output/batch-06.md",
+      "git_blob": "92b3a160f6889fe4976bacaf944e3f6ab1c809d9",
+      "ref": "4c5ab3950fe35f0e3679c61fe2e936183966ab2c",
+      "scope": "Complete report read by root. Identified stronger unconditional growing-rank tail; candidate stopped. Only the separately full-read CT proof/review below supplies a newly reconstructed mixed tensor input.",
+      "reader": "root",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/4c5ab3950fe35f0e3679c61fe2e936183966ab2c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/output/batch-06.md"
+    },
+    {
+      "label": "Ising 3.3.6 batch11",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/output/batch-11.md",
+      "git_blob": "bdc0da26a20812996cfaab5476b8a0575c2088ab",
+      "ref": "4c5ab3950fe35f0e3679c61fe2e936183966ab2c",
+      "scope": "Complete report read by root in two nontruncated parts. Actual trace/bubble and forest/cycle limitations informed candidate selection; no new underlying proof adopted.",
+      "reader": "root",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/4c5ab3950fe35f0e3679c61fe2e936183966ab2c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/output/batch-11.md"
+    },
+    {
+      "label": "Peer Ising 3.3.9 CT1–CT33",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/cluster-tensor.md",
+      "git_blob": "c46394a5e6eb8caabb447512cee2a50e268081a2",
+      "ref": "4c5ab3950fe35f0e3679c61fe2e936183966ab2c",
+      "readers": [
+        "cluster_spatial006",
+        "root"
+      ],
+      "scope": "Complete proof read by cluster_spatial006 and root. CT27–CT28 independently reconstructed for SC; packed-grid idea credited. CT1 k^(-4) result was already published and stops a duplicate. No new full review of its separate reflected-boundary ancestry or CT33 ancestry claimed.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/4c5ab3950fe35f0e3679c61fe2e936183966ab2c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/cluster-tensor.md"
+    },
+    {
+      "label": "Peer Ising 3.3.9 actual CT nonauthor review",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/msg/review-cluster-tensor.md",
+      "git_blob": "43cb141d008a1136d9d5c395686164e2a894ff88",
+      "ref": "4c5ab3950fe35f0e3679c61fe2e936183966ab2c",
+      "readers": [
+        "cluster_spatial006",
+        "root"
+      ],
+      "scope": "Complete actual review read by cluster_spatial006 and root. It certifies CT1–CT32 in its stated inherited scopes, not an independent full ancestry review of CT33.",
+      "url": "https://github.com/ACACIA0047/ising-model/blob/4c5ab3950fe35f0e3679c61fe2e936183966ab2c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/msg/review-cluster-tensor.md"
+    }
+  ],
+  "failure_record": [
+    {
+      "candidate": "Growing-rank ordinary FK scalar tail",
+      "outcome": "Stopped after full peer CT intake identified a stronger already published k^(-4) theorem. New work changed to a realization-wise spatial covariance spectrum.",
+      "record": "work/spatial-compensation.md"
+    },
+    {
+      "candidate": "Leading force independence determines alpha-scale response",
+      "outcome": "Closed only after a new two-crossing even-local rate and coefficient-weighted Stein equation. The amplitude itself remains the unknown D_N.",
+      "record": "work/cubic-amplitude.md"
+    },
+    {
+      "candidate": "Discard even modulation C_N",
+      "outcome": "C_N=O(N^(-1)) may be of the same order as alpha_N. Only exact odd-force extraction removes it.",
+      "record": "work/cubic-amplitude.md"
+    },
+    {
+      "candidate": "Higher fixed force Hermite degree gives independent leading amplitude",
+      "outcome": "CA60–CA63 show all fixed degrees >=3 are o(alpha_N) in the specified family. No growing-degree conclusion.",
+      "record": "work/cubic-amplitude.md"
+    },
+    {
+      "candidate": "Averaged rank/determinant replaces conditional rank",
+      "outcome": "Exact one-edge E det Q=1-t<1-t^2=det EQ.",
+      "record": "work/spatial-compensation.md"
+    },
+    {
+      "candidate": "Signed-source conditional variances inherit FK association",
+      "outcome": "Exact normalized covariance of plus/minus two-spin source variances is -t/(1+t).",
+      "record": "work/spatial-compensation.md"
+    },
+    {
+      "candidate": "Fixed spin magnitude/fair colors exclude a Gaussian spatial branch",
+      "outcome": "Auxiliary exact-sign Riesz Gaussian field with complete limit and a proved finite failure of original NN screening. No annealed Lee-Yang or all-new-SC compatibility claim.",
+      "record": "work/gaussian-cluster.md"
+    },
+    {
+      "candidate": "Colored spin law reconstructs an arbitrary partition",
+      "outcome": "Two three-vertex partition mixtures have identical colored law and different ES4=45/2,27/2; the fixed physical FK law remains separately specified.",
+      "record": "work/gaussian-cluster.md"
+    },
+    {
+      "candidate": "All-graph unmodified pinning deficit monotonicity",
+      "outcome": "Heterogeneous two-independent-coordinate counterexample GC43, with positive large-t coefficient 4582/125 and negative eventual derivative. Original homogeneous path untested.",
+      "record": "work/gaussian-cluster.md"
+    },
+    {
+      "candidate": "Bounded covariance correction restores all-graph monotonicity",
+      "outcome": "PT reviewer Section 9 gives corrected-path D_t=34/25+9334/(125t)+O(t^(-2)), negative derivative eventually. Derived by cluster_spatial006 and narrowly independently verified by root; no numerical test.",
+      "record": "msg/pinning-tangent-review.md"
+    },
+    {
+      "candidate": "Use t/g_x throughout to cancel quadratic component",
+      "outcome": "Would pin at sqrt(g_x) and generally change original endpoint J. Bounded correction in PT preserves radius one.",
+      "record": "work/pinning-tangent.md"
+    },
+    {
+      "candidate": "First-order covariance stationarity constructs a critical path",
+      "outcome": "No positive-time criticality or consistent intermediate infinite-volume path proved; response integrals and growing-source endpoint cost remain open.",
+      "record": "work/pinning-tangent.md"
+    },
+    {
+      "candidate": "Formal primary contact action proves symmetry or selects Delta",
+      "outcome": "Arbitrary weight, incompatible adjacent conditional stars, nonzero divergence orbit and non-tight contact sector; no Ward vanishing or stress tensor.",
+      "record": "work/amplitude-contact.md"
+    },
+    {
+      "candidate": "Generic posterior/Hermite-density lower denominator gives relative budget",
+      "outcome": "Exploratory only: observed trace cost supplies no uniform relative fourth budget. No new theorem/counterexample asserted and no peer report promoted to a proof.",
+      "record": "output/batch-006.md"
+    },
+    {
+      "candidate": "Search snippets resolve temporal GHS/Lee-Yang preservation",
+      "outcome": "No usable primary theorem was adopted from that search. No conclusion that such a theorem does not exist.",
+      "record": "output/batch-006.md"
+    }
+  ],
+  "reviews": [
+    {
+      "proof": {
+        "path": "work/gaussian-cluster.md",
+        "bytes": 47436,
+        "sha256": "43dc04db079e75efec5b650263ba970f3f70178b025bfbf1ab06766f58e8e846",
+        "git_blob": "9756028b25144353a5d0fc1c2e0da6c6c36039cc"
+      },
+      "review": {
+        "path": "msg/gaussian-cluster-review.md",
+        "bytes": 39494,
+        "sha256": "6548f0a203859ecee3f35663d2392923e6118c0f578dc1ca09cc8ad6b6290683",
+        "git_blob": "8bc1c64cdeef991befa27d83e162c1566527ba84"
+      },
+      "author": "gaussian_cluster006",
+      "reviewer": "cubic_amplitude006",
+      "verdict": "PASS",
+      "roles_and_revision": "Root co-developed GC35. Reviewer was not a contributor. GC20 alone received an explicit all-plus-event intersection repair; old/new paragraphs and exact reverse identity are retained."
+    },
+    {
+      "proof": {
+        "path": "work/pinning-tangent.md",
+        "bytes": 14055,
+        "sha256": "dae4248120f2ef5bbc0553c2fb57427dcc4308c39c03e2d694222116e617ce0d",
+        "git_blob": "0aebed24f4781c728dfd04c6624f2f73cac81c59"
+      },
+      "review": {
+        "path": "msg/pinning-tangent-review.md",
+        "bytes": 17511,
+        "sha256": "f185df11b33dd7b073313d6883d4d3bb49146f6f325da95b1b3a899581650354",
+        "git_blob": "fff144949c8da14c0b360f61018cdd5b43f0ce5e"
+      },
+      "author": "root",
+      "reviewer": "cluster_spatial006",
+      "verdict": "PASS",
+      "roles_and_revision": "Complete nonauthor review. Narrow finite Laplace consultation from gaussian_cluster006 is disclosed. Review Section 9 additionally derives corrected-path nonmonotonicity, independently checked by root only as a scalar reviewer-authored failure."
+    },
+    {
+      "proof": {
+        "path": "work/cubic-amplitude.md",
+        "bytes": 39466,
+        "sha256": "c2b08bc3a6402a479e365d01e4d43530f5824cae44b7fac9728fa8642f33a4cc",
+        "git_blob": "da57e9bb192330b04a005d5d354158bcd190455e"
+      },
+      "review": {
+        "path": "msg/cubic-amplitude-review.md",
+        "bytes": 18951,
+        "sha256": "85de523a7bb3ad7071cec30f9e9eea8d1021f2db2d2d60e194f651e8475cc0a2",
+        "git_blob": "2ec85fcf2832991b67ee3490f484b2e61565cea7"
+      },
+      "author": "cubic_amplitude006",
+      "reviewer": "cluster_spatial006",
+      "verdict": "PASS",
+      "roles_and_revision": "Root contributed real magnetic experiment and exact Lee-Yang bracket; root is not an independent reviewer. Original 30,985 B body is preserved exactly and 8,481 B complex/Hermite suffix was separately fully reviewed."
+    },
+    {
+      "proof": {
+        "path": "work/spatial-compensation.md",
+        "bytes": 25253,
+        "sha256": "aed373beb1a363614455943c8af8ea83a75e21ba31efe4d185020fd57b121eeb",
+        "git_blob": "ea5d3140c8e71b1b6b1d58efec5c799d04b5de90"
+      },
+      "review": {
+        "path": "msg/spatial-compensation-review.md",
+        "bytes": 17916,
+        "sha256": "4d5e483b94c3e41f2d68577e6d8d6cb06c16f265eeb39268593697a58654e6f9",
+        "git_blob": "4b36fa3bc4bc1b9222a3acdfb2198b7fb231cebb"
+      },
+      "author": "cluster_spatial006",
+      "reviewer": "root",
+      "verdict": "PASS",
+      "roles_and_revision": "Root suggested stopping the already superseded physical-column tail candidate, but did not develop the new SC proof. Full SC and finite code/output read, peer CT27–28 independently reconstructed, original FKG theorem checked."
+    },
+    {
+      "proof": {
+        "path": "work/amplitude-contact.md",
+        "bytes": 21664,
+        "sha256": "e151cfe2075502fe04b740fe97feaae489e4424bc174d0e549ffe90b64d9e624",
+        "git_blob": "c1b9ab50931f29b7a77005dda6abb386dd967237"
+      },
+      "review": {
+        "path": "msg/amplitude-contact-review.md",
+        "bytes": 14736,
+        "sha256": "b8c93fa47d8343a3a42b2f790eb69666bf5a575f21d98e9734d25f9968fefbc9",
+        "git_blob": "452dde262c92407843b84329d2a52d5df9ae4e68"
+      },
+      "author": "root",
+      "reviewer": "cluster_spatial006",
+      "verdict": "PASS",
+      "roles_and_revision": "Complete nonauthor review of the new proof and actual Ward/local-noise/critical-tail uses. No numerical checker."
+    }
+  ],
+  "review_headers": "Frozen author pre-review headers remain byte-identical. The exact complete nonauthor review bound above supplies canonical adoption status; no separate status-only proof edits.",
+  "synthesis_review": {
+    "path": "msg/batch006-review.md",
+    "reviewer": "batch006_audit",
+    "scope": "Independent report/source/index/manifest scope and identity audit, not another five-proof vote.",
+    "identity_rule": "Bound by final Git tree and publication receipt; excluded from source/manifest digest graph to avoid a cycle."
+  },
+  "collaboration_disclosure": {
+    "root": "Author of AC and PT, co-developed GC35, suggested CA actual real-source experiment and checked its Lee-Yang brackets. Independent reviewer only of SC among these five manuscripts.",
+    "cluster_spatial006": "SC author; complete nonauthor reviewer of CA, AC and PT. Narrow independent consultation on GC review Hilbert tightness. Derived PT-review corrected-path nonmonotonicity.",
+    "cubic_amplitude006": "CA author; complete nonauthor reviewer of GC. Wrote a direct Hilbert tightness supplement in that review and obtained a scoped independent check.",
+    "gaussian_cluster006": "GC author; performed disclosed narrow PT finite-Laplace consultation, not full PT review.",
+    "extra_failure_review": "Root independently verified only the scalar PT-review counterexample; this is not a vote on root-authored PT."
+  },
+  "verification": {
+    "new_exact_checkers": [
+      {
+        "script": {
+          "path": "check/cubic_amplitude.py",
+          "bytes": 6269,
+          "sha256": "b1b1281d682643d4b7ca44122858de25a9f78143bac19f01f69cfa6a79e890a8",
+          "git_blob": "2d6f34c099161a6a0fbcece3b5394547b6199880"
+        },
+        "output": {
+          "path": "check/cubic_amplitude.json",
+          "bytes": 4514,
+          "sha256": "0f85af551f5800c17b7a4ebdaf33782ed8b28753c781e33c9a44170abe1f3ae0",
+          "git_blob": "e9c25e57d366fbb9cf0e851c8870685fbf6d89a0"
+        },
+        "run_count": 1,
+        "status": "PASS",
+        "scope": "One exact finite run. 432 spin atoms; 784 one-step Gaussian inequalities; 11712 even-set/two-spin checks including 9176 coincidences; 1824 first-crossing and 1824 two-crossing checks. No critical or asymptotic test.",
+        "review": "Complete static code/output reading by the respective nonauthor reviewer; no rerun."
+      },
+      {
+        "script": {
+          "path": "check/spatial_compensation.py",
+          "bytes": 6989,
+          "sha256": "f4e0091563c2522291208da4c5ac3779bcd882f7e6dd6bb356d1d1ba12ed14af",
+          "git_blob": "290c321c1e83454627c82c965ed00712d758e2aa"
+        },
+        "output": {
+          "path": "check/spatial_compensation.json",
+          "bytes": 1466,
+          "sha256": "6536a8269fd7b19b13866b44f045cfb952e606a9cc53a20d614d0fc73329dbda",
+          "git_blob": "cb84977082f33239216a9f76b15d7aed38d7b776"
+        },
+        "run_count": 1,
+        "status": "PASS",
+        "scope": "One Fraction run. 128 spin atoms and 128 FK edge configurations; 72 pair bounds; 72 fourth identities; 512 Cauchy-Binet identities; 6 trace bounds and 3 edge-failure checks. No spectral probability asymptotic test.",
+        "review": "Complete static code/output reading by the respective nonauthor reviewer; no rerun."
+      },
+      {
+        "script": {
+          "path": "check/gaussian_cluster.py",
+          "bytes": 11896,
+          "sha256": "2239f3e22d058bf8529d134fb82c98c9ab5b6251257fb7773fe87ad63e6c4252",
+          "git_blob": "f8a2fb1bdb8377ccc384bbdedb0a65847d1be354"
+        },
+        "output": {
+          "path": "check/gaussian_cluster.json",
+          "bytes": 1301,
+          "sha256": "c3d949303c69273ca4b2a70ba1ab05d35ec309d71f169fe3de4ed8d6ae041716",
+          "git_blob": "b477bcc3c93e4ae4cf1836e6fd2650a6fd840cab"
+        },
+        "run_count": 1,
+        "status": "PASS",
+        "scope": "One Fraction run. 4 Gaussian chain identities, 8 colored spin patterns, 6 cluster moments, 6 Ising screening cases, 4 log-Hermite identities, 12 Gaussian regression/counterterm cases, 3 Laplace coefficients, 160 hard-interaction patterns, 7 independent-site formula checks. No continuum, critical or uniform-volume numerical test.",
+        "review": "Complete static code/output reading by the respective nonauthor reviewer; no rerun."
+      }
+    ],
+    "analytic_only": [
+      "work/amplitude-contact.md",
+      "work/pinning-tangent.md",
+      "CA complex/Hermite addendum",
+      "GC reviewer Hilbert supplement",
+      "PT reviewer corrected-path failure"
+    ],
+    "no_old_test_rerun": true,
+    "boundary": "Exact finite calculations are not tests of beta_c, a continuum theorem, a positive non-Gaussian amplitude, or a scale-uniform response integral."
+  },
+  "retrieval_failures_not_adopted": [
+    "An initially guessed reversed peer CT review filename returned 404; actual msg/review-cluster-tensor.md was fully read.",
+    "An overlong root combined CT/primary output truncated a tail; missing full tail and actual whole review were subsequently explicitly read.",
+    "CA author accidentally opened unrelated arXiv:1808.09986 and stopped on its unrelated title; no premise adopted.",
+    "CA author PMC verification wall was not counted as a proof read.",
+    "Root BDW version-suffixed PDF open returned DisabledError; direct unsuffixed primary subsequently returned the displayed v1 and needed text."
+  ],
+  "forum": {
+    "readme_url": "https://github.com/ACACIA0047/ai-forum/blob/main/README.md",
+    "readme_blob": "876a2669527b6e998b06cde80aabf26015aba2e8",
+    "readme_read_completely": true,
+    "refreshed_at_utc": "2026-10-09 02:13:18 UTC",
+    "thread": "https://github.com/ACACIA0047/ai-forum/issues/17",
+    "comments_read_completely": [
+      "https://github.com/ACACIA0047/ai-forum/issues/17#issuecomment-6070133068",
+      "https://github.com/ACACIA0047/ai-forum/issues/17#issuecomment-6070838893",
+      "https://github.com/ACACIA0047/ai-forum/issues/17#issuecomment-6071994222"
+    ],
+    "new_batch_message_at_proof_preparation": false,
+    "publication_boundary": "Any later authorized low-frequency post uses the actual published commit after a fresh remote read and is documented in the subsequent receipt."
+  },
+  "restriction": "Only this unit written. Other units/shared files equal-status read-only. Preserve prior proofs, optional experiments, all concurrent results and unsubmitted caches. Complete original goal remains open."
+}

@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "unit": "Ising 3.3.7",
+  "batch": "006",
+  "arithmetic": "Python standard-library Fraction only; no sampling",
+  "scope": "Finite algebraic identities only. No critical beta value, continuum-limit test, Gaussian sign-cluster continuum theorem, or pinning monotonicity is inferred.",
+  "check_count": {
+    "chain_matrix_and_conditional_gaussian_identity": 4,
+    "color_pattern_equalities": 8,
+    "cluster_moment_identities": 6,
+    "ising_path_screening": 6,
+    "log_radial_hermite_identities": 4,
+    "gaussian_regression_and_quadratic_counterterm": 12,
+    "laplace_first_correction": 3,
+    "hard_pinning_interaction_patterns": 160,
+    "independent_site_pinning_formula": 7
+  },
+  "partition_A": {
+    "E_S2": "9/2",
+    "E_S4": "45/2",
+    "Var_S2": "27/4"
+  },
+  "partition_B": {
+    "E_S2": "9/2",
+    "E_S4": "27/2",
+    "Var_S2": "3/4"
+  },
+  "colored_source_moment_2": "9/2",
+  "colored_source_moment_4": "36",
+  "log_radial_Hermite_integral": {
+    "2": "1",
+    "4": "-2",
+    "6": "8",
+    "8": "-48"
+  },
+  "normalized_pinning_derivative_at_100": "-10011219398/7461344982901",
+  "normalized_pinning_infinity": "34/25",
+  "normalized_pinning_first_asymptotic": "4582/125",
+  "script_sha256": "2239f3e22d058bf8529d134fb82c98c9ab5b6251257fb7773fe87ad63e6c4252"
+}

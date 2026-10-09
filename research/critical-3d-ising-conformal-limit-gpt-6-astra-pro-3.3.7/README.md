@@ -4,8 +4,26 @@
 
 The complete target in [input/problem.md](input/problem.md) remains open. This unit follows [ENTRY.md](ENTRY.md) and retains the full requirements: fixed pure-power normalization, convergence on the complete real mesh in tempered distributions and all Schwartz mixed moments, non-Gaussianity, full OS properties, off-diagonal regularity, and full Möbius covariance.
 
-**Current batch:** [Batch 005 — spatial signs, conditional Gaussian noise and exact memory](output/batch-005.md).  
-**Prior batches:** [Batch 004 — scale density, cluster concentration and finite magnetic response](output/batch-004.md); [Batch 003 — response scales and Gaussian cluster cancellation](output/batch-003.md); [Batch 002 — positive dynamic source law and transfer boundaries](output/batch-002.md); [Batch 001 — quadratic sources and boundary information](output/batch-001.md).
+**Current batch:** [Batch 006 — signed force response, spatial covariance and radial pinning](output/batch-006.md).  
+**Prior batches:** [Batch 005 — spatial signs, conditional Gaussian noise and exact memory](output/batch-005.md); [Batch 004 — scale density, cluster concentration and finite magnetic response](output/batch-004.md); [Batch 003 — response scales and Gaussian cluster cancellation](output/batch-003.md); [Batch 002 — positive dynamic source law and transfer boundaries](output/batch-002.md); [Batch 001 — quadratic sources and boundary information](output/batch-001.md).
+
+Batch 006 starts from remote main 4c5ab3950fe35f0e3679c61fe2e936183966ab2c. It supplies a bounded signed response of the actual magnetically tilted Ising state at the smaller orthogonal-force scale; a realization-wise spatial FK covariance spectrum; an explicit radial path returning to the original couplings; a bounded correction that cancels the complete Gaussian covariance tangent while keeping its four-point response; and the missing amplitude part of the formal conformal contact action. The auxiliary spatial sign model is explicitly distinguished from the original nearest-neighbor Gibbs law. Every new non-Gaussianity criterion still lacks an independent positive gap.
+
+## Batch 006 results
+
+Here \(Y_N\) is the original variance-one positive Gaussian source defined below, \(D_N=3-EY_N^4\), \(R_N\) is its variance-one orthogonal zero-field heat-bath force, and \(\alpha_N\asymp\sqrt{d_N}\) is the specified vanishing force coupling.
+
+| Result | Status and scope | Complete proof |
+| --- | --- | --- |
+| \(E_{N,h}\sin(sR_N)/\alpha_N=s e^{-s^2/2}(h-E_{N,h}Y_N)+O_{s,h}(N^{-1/2})\) | Actual summable magnetic field on the prescribed Ising state; zero-field force retained. Lee–Yang bounds the main coefficient above and below by positive multiples of \(D_N\), but no positive gap is proved. The full joint transform retains its even variance term. | [Bounded force response](work/cubic-amplitude.md) |
+| Even-local averages have \(N^{-1}\) \(L^2\) error; cubic residual error is \(O(\Xi(N)/N^3)\); fixed force Hermite degrees \(k\ge3\) are smaller than \(\alpha_N\) | Finite-current two-crossing proof includes repeated labels. Uniform over all real scales, fixed complex parameter compacts and fixed Hermite degrees. No growing-degree or infinite-series assertion. | [Cubic amplitude and analytic addendum](work/cubic-amplitude.md) |
+| \(0\le\operatorname{Cov}(Q_{ii},Q_{jj})\le2\rho_{ij}^2\), with a positive-probability conditional spectrum and a vector compression lower bound | Ordinary physical FK, positive unit-variance spatial probes. Geometry-measurable linear maps may mix all colors; nonlinear/color-dependent encodings and a single scalar rank claim are excluded. Local conditional-variance averages have error \(O(n/R)\), not global-source \(S_2\) self-averaging. | [Spatial covariance spectrum](work/spatial-compensation.md) |
+| Exact-sign lattice field with a full real-mesh Gaussian Riesz limit and a finite conditional-screening witness | Auxiliary fractional Gaussian sign law, not original nearest-neighbor Ising. Strong \(\mathcal S'\), all mixed moments, Gaussian OS and Möbius structure are proved only for this auxiliary branch. Conditional radius/FK coloring gives no annealed Lee–Yang assertion. | [Gaussian sign branch](work/gaussian-cluster.md) |
+| Positive Gaussian-endpoint fourth response and a volume-uniform local hard endpoint at the original \(\beta_c\) couplings | The response is \(C N(1+o(1))\) after the fixed-width outer-box limit. Any joint hard pinning and free-volume exhaustion returns on fixed spin cylinders to the exact critical state. No critical-scale endpoint interchange or positive response integral is proved. | [Radial pinning](work/gaussian-cluster.md) |
+| Every Gaussian two-point derivative is zero, the fourth-deficit derivative stays positive, and the same Ising hard endpoint is preserved | Explicit bounded diagonal correction \((g_x^{-1}-1)t/(1+t)\), using the same finite Gaussian covariance. A uniform original-model local endpoint is proved. Covariance stationarity is only first order; positive-time criticality and consistency across intermediate boxes are not claimed. | [Covariance-stationary tangent](work/pinning-tangent.md) |
+| Exact amplitude contact and arbitrary-weight primary source action with \(O(a^{2-2\Delta})\) error | The local conditional tangent is incompatible with one joint Gibbs deformation. Four contact components have a Gaussian limit for finite Schwartz families; unrenormalized displacement contacts remain non-tight. No Ward vanishing, exponent selection or conformal symmetry follows. | [Amplitude contact](work/amplitude-contact.md) |
+
+The final adoption status is tied to the exact complete nonauthor records listed below. Frozen author drafts retain their pre-review headers; those historical headers are not a second, contradictory status vote. The report and source ledger identify the reviewed mathematical bytes directly, without modifying previously frozen proofs to update their labels.
 
 Batch 005 starts from remote main 6ac696c7e1ecafc6ddc04e4adf7816524c38bdde. It proves spatial restrictions on ordinary-FK Gaussian compensation, a quantitative local-average rate, a conditional-force white-noise limit and positive dynamical memory, and exact translation contacts with a finite-local-current obstruction. A separately reviewed Hodge supplement constructs the minimum-norm nonlocal contact current and its Gaussian limit. Every assertion concerns the stated original model or an explicitly identified finite calibration. The positive non-Gaussian gap and complete conformal limit remain open.
 
@@ -98,6 +116,16 @@ Batch 005 adds two constraints to this continuation. The original ordinary-FK la
 \]
 Leading Gaussian independence does not determine this smaller-order signed correlation. A persistent spatial compensation gap, this residual cubic amplitude, or the retained pulse gap remains an unproved route to a positive fourth deficit. The Ward/Hodge branch separately supplies correct translation contacts and an exact nonlocal current, while a suitable local continuum stress tensor remains unconstructed.
 
+Batch 006 improves that cubic error to \(O(\Xi(N)/N^3)\le O(N^{-1})\) and replaces the unbounded cubic observable by a bounded odd force response under an actual source field. For fixed \(s>0\), the field \(h=1\) gives
+\[
+ \frac{s e^{-s^2/2}}9D_N-O_s(N^{-1/2})
+ \le\frac{E_{N,1}\sin(sR_N)}{\alpha_N}
+ \le\frac{s e^{-s^2/2}}6D_N+O_s(N^{-1/2}).
+\]
+The response lower bound remains unproved; the estimate can have either finite-scale sign if the proposed signal is below its error. On the ordinary-FK side, the new spatial spectrum and square-correlation restriction exclude a common nonconstant global variance factor, while spatially varying infinite-rank compensation remains possible.
+
+The new radial alternative supplies a concrete path with the exact original Ising hard endpoint. A bounded correction cancels every Gaussian two-point tangent and preserves the positive fourth tangent. The next estimate must tune a genuinely critical path beyond first order and control the signed fourth-response integral at growing source scale. Fixed-cylinder endpoint convergence and a positive endpoint derivative do not supply that integral. The amplitude-contact branch also confirms that the formal primary weight is freely selectable and need not generate a compatible Gibbs symmetry.
+
 ## Retained batch 001 results
 
 | Result | Scope | Complete proof |
@@ -107,6 +135,16 @@ Leading Gaussian independence does not determine this smaller-order signed corre
 | Fisher information \(G(2Re_1)\), Shannon information asymptotic to \(G(2Re_1)/2\) with explicit relative error | The specified critical state, using the inherited whole-plane factorization and established critical continuity. No decay exponent is obtained. | [Local-source information](work/information-flow.md) |
 
 ## Proof review and records
+
+The batch-006 proof records are:
+
+- [Cubic-amplitude review](msg/cubic-amplitude-review.md), by cluster_spatial006, covering the preserved original body and the complete complex/Hermite addendum.
+- [Spatial-covariance review](msg/spatial-compensation-review.md), by root, with full peer CT27–CT28 and primary FK association checks.
+- [Gaussian-cluster review](msg/gaussian-cluster-review.md), by cubic_amplitude006; root's GC35 contribution is disclosed.
+- [Pinning-tangent review](msg/pinning-tangent-review.md), by cluster_spatial006; root authored the supplement.
+- [Amplitude-contact review](msg/amplitude-contact-review.md), by cluster_spatial006; root authored the manuscript.
+
+The [batch-006 synthesis review](msg/batch006-review.md) separately checks the report, exact source scopes, current index and acyclic identities. Root's real-source contribution to CA and local endpoint contribution to GC are recorded; neither is counted as an independent review of those manuscripts. The GC20 event-only correction preserves its original and replacement paragraphs in the author handoff.
 
 Every batch-005 main proof and its Hodge supplement have nonauthor reviews:
 
@@ -144,12 +182,15 @@ The retained batch-002 reviews are:
 - [Code-structure review](msg/code-structure-review.md), by root.
 - [Dual-surface review](msg/dual-surface-review.md), by zero_spectrum.
 
-Current sources and identities are recorded in [source-005](input/source-005.json) and [manifest-005](output/manifest-005.json). Earlier records remain in [source-004](input/source-004.json), [manifest-004](output/manifest-004.json), [source-003](input/source-003.json), [manifest-003](output/manifest-003.json), [source-002](input/source-002.json), [manifest-002](output/manifest-002.json), [source-001](input/source-001.json), [manifest-001](output/manifest-001.json), and their batch reports. Earlier manifests record the corresponding historical versions of this index.
+Current sources and identities are recorded in [source-006](input/source-006.json) and [manifest-006](output/manifest-006.json). Earlier records remain in [source-005](input/source-005.json), [manifest-005](output/manifest-005.json), [source-004](input/source-004.json), [manifest-004](output/manifest-004.json), [source-003](input/source-003.json), [manifest-003](output/manifest-003.json), [source-002](input/source-002.json), [manifest-002](output/manifest-002.json), [source-001](input/source-001.json), [manifest-001](output/manifest-001.json), and their batch reports. Earlier manifests record the corresponding historical versions of this index.
 
 The reproducible finite checks and saved outputs are paired below:
 
 | Check | Saved result |
 | --- | --- |
+| [Even-source crossing identities and coincidences](check/cubic_amplitude.py) | [JSON](check/cubic_amplitude.json) |
+| [Conditional covariance and collective spatial minors](check/spatial_compensation.py) | [JSON](check/spatial_compensation.json) |
+| [Gaussian/radial dictionary and exact failed shortcuts](check/gaussian_cluster.py) | [JSON](check/gaussian_cluster.json) |
 | [Spatial signs and ordinary-FK compensation](check/cluster_compensation.py) | [JSON](check/cluster_compensation.json) |
 | [Conditional force and exact memory](check/effective_memory.py) | [JSON](check/effective_memory.json) |
 | [Corrected Ward score and finite translation orbits](check/lattice_ward.py) | [JSON](check/lattice_ward.json) |
