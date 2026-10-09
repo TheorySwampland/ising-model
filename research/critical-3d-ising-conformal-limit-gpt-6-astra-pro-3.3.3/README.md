@@ -30,6 +30,12 @@ foundation_audit 作者、transport_review 完整非作者审稿，CK1–18 PASS
 
 CP/KR/CO 作者分别为 new_unit_intake / transport_review / foundation_audit，完整非作者审稿分别为 foundation_audit / new_unit_intake / transport_review，均 PASS、零必改。八冻结包194件、六规范正文保持原字节；[报告](output/continuation-core-occupation-2026-10-09.md)、[采用审计](input/core-occupation-source-audit.md)、[清单](input/core-occupation-source-manifest.json)、[来源包](input/core-occupation/README.md)和[Gaussian 实际成功回执](input/core-occupation/gaussian-interface-publication-receipt.json)列明全部范围。P32 guarded fixed-R KL 可积性已经付清，但其所需率与本批无权逆折扣仍未付；原全实唯一非高斯共形极限仍 OPEN。
 
+## 第105批：给定原 native 硬记录后的适应性平面查询
+
+[PQC](work/native-informed-plane-queries-under-intensity-ceilings.md)与[完整非作者独审](work/review-native-informed-plane-queries-under-intensity-ceilings.md)全部PASS、零必修。完整初始原native hard record、全部策略答案/位置/时间/决策保留；真实条件于full spins仍history-only的单点强度 \(\gamma_i\le a(t)q_i\)，允许独立Poisson proposals完整模拟。对该独立支配记录应用EGC，再用MNP等质量测度和NDT的具体Laplace模量，把MPC原微观hard-linear余量转为全posterior MSE正下界。
+
+同一SQ、原δ趋零时，\(N_R=\lfloor\log(1/\delta_R)/(136\log7)\rfloor\)，任意\(S_R=N_R^\alpha,0<\alpha<1\)（更一般\(S_R=o(N_R)\)）使全部误差趋零；原重合四阶核给δ≥cR^-7只是确保N_R=O(logR)，不冒称正Binder常数。策略上限不可由可见compensator均值或给强制query事后加clock代替；同时batch、实际current探索强度、完整硬平面非线性余量和正native机制仍未付。retained唯一新作者、NI完整非作者审，root不新增独审票。[报告](output/continuation-predictable-native-plane-queries-2026-10-09.md)、[分角色来源账](input/predictable-plane-query-intake/source-identities.json)、[采用审计](input/predictable-plane-query-source-audit.md)、[第104批实际回执](input/publication-batch104.json)完整保存，原共形目标OPEN。
+
 ## 第104批：原硬揭示与高斯观测的同剂量比较
 
 [EGC](work/actual-erasure-gaussian-energy-and-native-comparison.md)和[完整非作者审稿](work/review-actual-erasure-gaussian-energy-and-native-comparison.md)采用PASS、零必修。保持独立原native几何、真实hard pins及原确定速率，DSS归一化半跳控制实际两生成元，局部偏置给完整指数揭示/Gaussian比较；再用独立附加flag把原有理mask接上。精确得到 \(|J^{\rm rat}(s)-J^G(s)|\le A[s\eta+s^2(B+q_*/2)]\)，不作逆方差矩或逐pin历史的小场假设。
