@@ -8,6 +8,18 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## LH 接续：同一次晚期χ的有限原完成提升
+
+[LH主稿](work/minimal-source-hit-lift-of-the-original-late-chi.md)/[完整全审](work/review-minimal-source-hit-lift-of-the-original-late-chi.md)先保留实际前缀SG signed minor抵消，再在0≤ψ≤1且EψF=m的指定辅助支配类中达到最小hit质量(m−M₀)₊。归一化核附在原answered mismatch/原tau完成上，得到I=N+X^min、0≤N≤δ、X^min≤I≤3；原P47两query-root单current正表示保留原Gaussian、双有序系数、s₂、G₀Lχ/s′和新增bounded τ₁。原完成的边缘不换法则。
+
+这使未付量有限且精确，未证明原SSW同一m_R之后趋零。沿同一δ-collapse家族，原lateχ趋零与该finite hit趋零等价，两端均未付；第一源query的hit还可能被奇偶性强制。没有把generic mask代入、旧SG no-hit付款或P47switching重记为新定理。
+
+NI唯一作者；transport先冻22件独立旧准备后完整全审209LF/LH1–20/十项请求，作者必改0、一票PASS。原审稿47件自冻后发现自身指数多逗号，另四件v2只删1B、0LF变化，最终完整83LF采用v2，不增加审票。root完整接收292LF主/审及144LF有界接入，另读请求/账本，无新证明或额外票；数学/received helper0。
+
+[P47接入](input/minimal-source-hit-and-late-chi-lift/p47-intake/intake.md)保留原completed cap的空间近区上界及旧正source-hit和可无穷的边界。[own126接入](input/minimal-source-hit-and-late-chi-lift/own126-intake/intake.md)区分全实c_R−1正gap（给δ上界）与仅旧SD E_(1/2)上的正初始B_R margin；正log密度不付原H/SQ/δ家族交集，也不付lateχ/native capture。两接入均0新增票，own126后到非LH冻结前提。
+
+[报告](output/continuation-minimal-source-hit-and-late-chi-lift-2026-10-09.md)、[审计](input/minimal-source-hit-and-late-chi-lift-source-audit.md)、[清单](input/minimal-source-hit-and-late-chi-lift-source-manifest.json)、[原件](input/minimal-source-hit-and-late-chi-lift/README.md)、[上一TD真实回执](input/minimal-source-hit-and-late-chi-lift/bubble-clock-and-contact-defect-increments-publication-receipt.json)。134原生文件、两canonical原串，原目标OPEN；同unit仍有实际新发布，后台全停未知。
+
 ## TD 接续：累计bubble时钟和原四点接触增量
 
 [TDI-v2主稿](work/bubble-scale-clock-and-defect-increments.md)/[完整全审](work/review-bubble-scale-clock-and-defect-increments.md)证明同一实际临界G、完整Gaussian及全部实R的b_R≈S_R=1+∫₁ᴿ λ_s²/s³ dlog s，进而∫₁ᴿθ_s dlog s≥c loglog(2+R)−C。它排除最终可积的全实上包络，仍容许1/logR和稀疏小值；不更换SQ或δ家族。在固定H端点，(S_R−S_r)/S_R≤Cθ_Rlog(R/r)，同一GW塌缩窗口的份额可条件地为o(1)，S并非物理current质量。

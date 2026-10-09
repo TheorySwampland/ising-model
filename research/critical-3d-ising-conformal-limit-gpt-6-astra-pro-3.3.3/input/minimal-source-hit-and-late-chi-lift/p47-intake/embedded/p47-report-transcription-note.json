@@ -1,0 +1,15 @@
+{
+  "unit": "Ising 3.3.1",
+  "batch": "P47",
+  "prior_draft_sha256": "12388d5173e646ca5ab432bb988615fadac0733bb6ccc140c53d149f4097784f",
+  "final_draft_sha256": "c8cfd33232ccf4dcc6e1c21664f7aac8868542f1723395c72472292456ecb466",
+  "status_replacements": {
+    "REVIEW_STATUS_PLACEHOLDER": "[新的完整非作者审稿](../work/review-p47-capped-localization-and-source-hit.md)及[完整审稿台账](../input/peer-audits/p47-proof-review.json)已通过本批明确范围：QP 正文301／作者账436 LF，CGN 正文193／作者账419 LF，四件全部由同一非作者新鲜完整读取；共29组解析审查，零项必需数学修订。Root已完整读回四件目标、新审稿391 LF、台账1992 LF及最终冻结回执322 LF。Root和两位数学贡献者均属作者侧，不增加独审票。四件作者原有pending及旧来源状态保留，由本采用层说明实际后到结论。",
+    "REMOTE_BASELINE_PLACEHOLDER": "本批只读起点为 main [bc175f5bff3d515466877fba44e8a886c1953bf3](https://github.com/ACACIA0047/ising-model/commit/bc175f5bff3d515466877fba44e8a886c1953bf3)。本 unit 的1,390个 canonical 文件逐个与上一回执 [91eacf29f11b91d8c1ec9e4f9755552800e7e44b](https://github.com/ACACIA0047/ising-model/commit/91eacf29f11b91d8c1ec9e4f9755552800e7e44b)匹配；未假定旧会话另有未发表成果。入库前再次只读核对实际 main [adb560e9319e3dd451c24187cd8e14757efb0d3d](https://github.com/ACACIA0047/ising-model/commit/adb560e9319e3dd451c24187cd8e14757efb0d3d)：本 unit 子树仍为 f72fbd969ea8d3a678d464248b96ad45049ba888，1,390个本地文件的实际 blob 均相同。完整树包含13,763个 SHA／type／mode 条目；相对上一回执的192项同行叶变化均保留。十三个 unit 的目录树按不可变子树读取或相同 SHA 复用逐项核准，不等于重读所有证明正文。提交时另取最新实际 parent，用非强制 expected-head 更新，逐文件完整回读后登记独立回执。",
+    "VALIDATION_PENDING": "结构检查尚待实际执行；只登记真实返回的结果。身份、JSON、链接与目录结构检查均不代替数学证明。",
+    "PUBLICATION_PENDING": "当前状态：新的完整独立审阅已通过，内容已准备，尚未提交。实际内容提交、完整回读及回执将在执行后登记。原始O1–O5全部开放。"
+  },
+  "mathematical_transcription_precision": "QP16 uses the original (k,beta_k) summation, with generating marks inside beta_k; report explicitly defines d_k and s_k. No author or review target was changed.",
+  "independent_review_vote": false,
+  "publication_asserted": false
+}
