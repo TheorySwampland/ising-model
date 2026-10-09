@@ -2,7 +2,17 @@
 
 本目录保存与证明中具体代数风险对应的精确检查。所有脚本只使用 Python 标准库；使用仓库规定的 `uv run` 执行。
 
-## 第三十三批：多项式时钟、存活目标损失与全实种子
+## 第三十四批：实际目标空洞与完整预测器截断平方
+
+[TH](../work/target-hole-terminal-prediction-batch34.md)／[response完整审查](../work/review-target-hole-terminal-prediction-batch34.md)PASS，保原两流union C、原P独立联合π targets、实际NS完成下降量、真实H_β自由spin与活动集。终端target预测上界与PCC正完成质量不矛盾，不能变成原bulk控制；R/h/initialLp量词必须同留。
+
+[FPW](../work/full-predictor-window-square-batch34.md)连同[第一范围](../work/full-predictor-window-square-late-scope-batch34.md)、[FWQ强制归属](../work/full-predictor-window-square-FWQ-priority-supplement-batch34.md)经[scale完整审查](../work/review-full-predictor-window-square-batch34.md)PASS。采用显式T_M及true own center/εlog/尾项，固定R,t,M后完成countable观察；原raw有限类已由peer FWQ全覆盖、γ>2更好，不认领raw优先权，不转换原NS/adaptive法则。
+
+[报告](../output/batch-34.md)、[来源](../input/batch34-source.json)、[范围](../input/adoption-scope-batch34.md)、[转录检查](../work/check-batch34-report-transcription.md)、[manifest](batch34-manifest.json)逐项绑定。30原件462514B、8账64occ/31blob、32历史三元组6ref、当前31身份48路径；[额外来源复算](../work/source-accounting-batch34.md)三件不加入30或数学票。Root原30件299/72与额外含两adoption320/73不同口径。八报告新读2115LF、FWQ retained135LF单列，后继候选不作本批前提。
+
+六导航九操作可逆，703旧own非导航与全部peer/root叶mode/type/blob保护；完整raw研究与单独收据后核才称完成。数学0，本批metadata均uv，历史偏离/只读schema错误/截断依实际记录保留。原非Gaussian共形联合目标OPEN。
+
+## 第三十三批历史：多项式时钟、存活目标损失与全实种子
 
 [POS](../work/polynomial-origin-source-occupation-batch33.md)与[response完整独审](../work/review-polynomial-origin-source-occupation-batch33.md)、[PD](../work/positive-pin-deletion-loss-batch33.md)与[scale完整独审](../work/review-positive-pin-deletion-loss-batch33.md)均PASS，十二原数学／review／来源／freeze零改。[PDS](../work/pd-gaussian-scale-supplement-batch33.md)是已有LL＋PD的披露协作推论，native核其组合，非新增大定理票。[报告](../output/batch-33.md)、[范围](../input/adoption-scope-batch33.md)、[整组转录](../work/check-batch33-report-transcription.md)、[manifest](batch33-manifest.json)分别绑定。
 

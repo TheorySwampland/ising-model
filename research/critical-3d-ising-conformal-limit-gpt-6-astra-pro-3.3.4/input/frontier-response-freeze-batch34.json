@@ -1,0 +1,75 @@
+{
+  "schema": "ising334-B34-two-late-report-supplement-freeze-v1",
+  "actor": "audit_response",
+  "frozen_at_utc": "2026-10-09T07:25:22.960321+00:00",
+  "status": "Frozen report-only frontier supplement; zero new mathematical proof adoptions or independent votes.",
+  "objects": [
+    {
+      "local_path": "/workspace/scratch/8e5a123ef71e/batch34-frontier-response-supplement.md",
+      "bytes": 9844,
+      "lf": 79,
+      "cr": 0,
+      "git_blob": "7a28bf191df644c19c3ef92710b0d6d19c04961f",
+      "sha256": "dbc92b2c83ad69ee9f5e01c1f78cefd286bb1f65ac19a4dcdeb0b871b23c625e"
+    },
+    {
+      "local_path": "/workspace/scratch/8e5a123ef71e/batch34-frontier-response-supplement-sources.json",
+      "bytes": 9841,
+      "lf": 236,
+      "cr": 0,
+      "git_blob": "7c306c24eb978dd30e230e4834b699817cd8ee31",
+      "sha256": "822adf3744fccc6fa470fb750426ed18780b6d037096e368b0b63db9ef9eac74"
+    }
+  ],
+  "report_cache_identities": [
+    {
+      "local_path": "/workspace/scratch/8e5a123ef71e/batch34-response-peer336-report15.md",
+      "bytes": 22918,
+      "lf": 287,
+      "cr": 0,
+      "git_blob": "20f8f15fb1817b9174f8053f8102ba69dd05e8bc",
+      "sha256": "d80175f1e66d0b3fa0fd59adeb61dab8da4086ebe51a6df2ea65b9e361e8bf6b"
+    },
+    {
+      "local_path": "/workspace/scratch/8e5a123ef71e/response-next-peer333-FWQ-report-0f25.md",
+      "bytes": 11092,
+      "lf": 135,
+      "cr": 0,
+      "git_blob": "ba4971fc41ddb752526aaa6376916f05e8282fba",
+      "sha256": "043af7ac15657294aa9fc07509725b63735c17a5fb47032b3015bb065c87202c"
+    }
+  ],
+  "counts": {
+    "reports": 2,
+    "different_report_blobs": 2,
+    "report_bytes": 34010,
+    "report_lf": 422,
+    "fresh_report_bodies": 1,
+    "fresh_report_lf": 287,
+    "retained_report_bodies": 1,
+    "retained_report_lf": 135,
+    "new_primary_objects": 0,
+    "new_proof_adoptions": 0,
+    "new_math_review_votes": 0
+  },
+  "baseline": {
+    "ref": "bf4742c6d7a807d73aaed7d50d36f2e3db1b3a91",
+    "tree": "346e31c90afddb82d1c5c9b81aa4da55c43bdb63"
+  },
+  "reading": "Complete79LF final memo plus complete236LF source ledger read back; three prefreeze scope clarifications (positive u, 0<eta<1, nonzero source for strict cycle inequality) read back at exact changed lines. Peer336 complete287LF report freshly read; FWQ retains original0f25 complete135LF reading. No new linked-peer proof reading.",
+  "verification": {
+    "all_nested_local_identities_match": true,
+    "FWQ_original_source_record_exact": true,
+    "both_paths_absent_at98a5_and_present_current": true,
+    "no_frozen_original_mutation": true
+  },
+  "execution": {
+    "python": "uv run --no-project python metadata only",
+    "mathematical_programs": 0,
+    "enumerations": 0,
+    "old_checkers": 0,
+    "frozen_original_writes": 0,
+    "repository_writes": 0
+  },
+  "freeze_policy": "Any later correction requires separate version; old caches, all frozen source and repository files unchanged."
+}

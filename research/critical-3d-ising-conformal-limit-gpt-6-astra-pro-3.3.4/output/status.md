@@ -1,6 +1,8 @@
 # 当前状态
 
-日期：2026-10-09 UTC。当前第三十三自然研究批次：[完整报告](batch-33.md)、[远端地图](../input/remote-main-intake-batch33.md)。POS原properQ多项式clock／源幂占据与PD保原记录删除事件均获完整非作者PASS；PDS完成all-real Gaussian种子s≈λ/R³≤C/R与δ−P(Eout)∈[s,2s]。新增§166—172，六份frontier报告按真实层级更新。原逆源联合费、宏观存活目标正概率及原共形联合目标仍OPEN。
+日期：2026-10-09 UTC。当前第三十四自然研究批次：[完整报告](batch-34.md)、[地图](../input/remote-main-intake-batch34.md)。TH原完成目标空洞／非线性端点预测上界与FPW完整预测器截断平方均获完整非作者PASS；raw有限窗口部分明确归先发表FWQ覆盖。新增§173—179。八份报告按实际读取层级更新；原bulk正捕获、逆源时间费用与原非Gaussian共形联合目标继续OPEN。
+
+第三十三批历史状态（2026-10-09 UTC）：[完整报告](batch-33.md)、[远端地图](../input/remote-main-intake-batch33.md)。POS原properQ多项式clock／源幂占据与PD保原记录删除事件均获完整非作者PASS；PDS完成all-real Gaussian种子s≈λ/R³≤C/R与δ−P(Eout)∈[s,2s]。新增§166—172，六份frontier报告按真实层级更新。原逆源联合费、宏观存活目标正概率及原共形联合目标仍OPEN。
 
 第三十二批历史状态（2026-10-09 UTC）：[完整报告](batch-32.md)、[远端地图](../input/remote-main-intake-batch32.md)。RM真实路由源匹配／定向leaf Hellinger支付和PN原标记增广／真正正pin密度及临界完成均获完整非作者PASS。旧GHS给条件均值非负，不给pointwise正性或宏观下界。新增§159—165；更新OQ原Q查询质量与OT完整审查后的已付范围。原无权长历史、宏观正响应和原共形联合目标仍OPEN。
 
@@ -2500,3 +2502,32 @@ Native全文六报告91545B1302LF，root全文两包memo/ledger/freeze，报告�
 第32研究37完整raw2031553B及回执81050B全部相等。本批b235/tree d9a8有9307叶own674；保存后到03cb有9315叶own仍同。28原件1311938B，四原账40occurrences/20blob，PDS四源加六report后50records/28身份，基线25published51路径、后到26/52；13原三元组/2ref与含report19/5分列。来源v1两句派生摘要误写按保留v1的可逆v2纠正，原十二数学对象未改。
 
 六导航九操作可逆，668其他旧own叶和全部外部叶保留。数学程序0，最初native两次metadata未走uv及后续完整uv纠正保持原记录。后继TH独审与CGP正文对照不回填本批。统一非Gaussian幅度、原逆源／bulk时间支付、任意坏实尺度与固定H交会，以及固定纯幂全部实mesh唯一S'场／所有Schwartz矩／同场非Gaussian／完整OS-聚类／光滑分离核／全部允许Möbius-SCT仍OPEN。
+
+
+## 173. 原完整电流的目标空洞
+
+TH原P为生成π pair＋sourced/vacuum两流，再独立真正联合π targets；C为两流总支撑marked完整分量，重复marks不删真空根。全实R≥2有q*=λ²/V≈λ/R³≤C/R，P(dist∞({x,y},C)≤h+1)≤b_h=min(1,2(2h+3)³q*)。实际NS起点/core在C，查询端点及真实D_β在N1(C)，所以好事件保两个目标邻盒原耦合和活动集在盒外。没有另剪枝H_β或曝光C未揭示数据给spin法则。
+
+## 174. 实际完成与终端非线性目标预测
+
+采用原下降L_k−L_(k+1)的真正回答完成测度F_G，质量D(G)≤c、忘指标密度≤ξ；统一初始Lp给F_G(Bad_h)≤Bp b_h^(1−1/p)。终端mask不塞入可预测compensator。真实自由剩余态内，整个D_β的任意L²观测对单目标预测能量Θ≤ϑ_h²；非负双目标块Ψ≤min(1,2ϑ_h²)，重复点可用。完成积分≤cϑ_h²+Bp b_h^r及2cϑ_h²+Bp b_h^r，R→∞、h→∞、h³q*→0和统一Lp下趋零。上界无需δcollapse；PCC正质量相结合另保其同一分支，late cutoff仍保H/P39。
+
+## 175. 端点上界尚未支付原bulk
+
+ϑ_h→0只用继承的ADS临界连续性，无指数。TH不构造Gaussianizing族、不否定PCC原P正命中，只排parity response直接变成终端目标spin正预测的桥梁。原bulk求和即使有额外全源逐点界仍带W²/V≈q*⁻¹；实际仅有抽样目标空洞，π1=wF/V不是w/W且完成密度依赖targets，不能重新独立抽target。合法原D_β、真实协方差、原V上的bulk奇试探正均值仍未证明。
+
+## 176. 完整预测器的显式截断平方
+
+原自由spin＋独立Gaussian信道，确定I与各个有限t。沿SWQ同一UT/SQ分支，L=ΠX、tildeL=ΠB、D=ΠU、r=EU²/V，ED²≤rV。T_M=min(L²,MV)−Emin(L²,MV)只用实际完整预测器；A_M=2√(Mr)+4κ*exp(−M/(4κ*))给||Q−T_M||2/V≤√(2a_R^s+24r)+A_M及相应二阶能量校准。r≤ε→0取M=2κ*log(1/ε)，平方误差≤4a+32κ*εlog(1/ε)+(48+64κ*²)ε。true own center不可换p而漏bias；固定R,t,M先observer exhaustion，后变R/M，允许确定可数I，无需raw四阶矩或n成本。
+
+## 177. FWQ已覆盖本稿raw窗口
+
+FPW原finite-energy推导ED⁴≤max(n/cβ,3)r²V²与√(n+1)r→0成立，四阶UI来自L4接近＋supported六阶。γ>3 Gaussian cube是本稿足够类。后到完整读peer333 FWQ主审证明先发表更强16Θlog(eΘ)r²控制，IR H_I≤C(n+1)^(2/3)覆盖整个本稿raw渐近类，指定cube已有γ>2。两个强制补记与原稿共同限定当前采用；不认领新的raw前沿或全语料优先权。Clipped接口与原random NS/hard/adaptive观测法则未连通，不能据raw/clipped计算支付原bulk。
+
+## 178. 八报告真实前沿
+
+NLC给真有限等耦合两副本非局部q-only粗化单调性反例，不否定合法坐标或原无限cubic。SO/RM给原properQ Gaussian空间尾、E M_w²≤60λ²/c与Q(U≥Lλ)≤min(1,(2δ+C L^-1/2)/c)，保λ/空间权/动态tilt区别，不声称平方UI或U正矩。335有衰减四阶能量、有限n预算；338幅度 iff中心化信息积分仍缺Cauchy；339有指定拓扑/环秩必要性；3310异块stress消失仍缺同块角向融合/SCT。FWQ有上述更强raw窗口。336 B15 δ/s*≥c/m_R²→∞并有保方差自由域、正确源平方FK tilt全奇预算和谱裕量下成本必要界，不是常数Binder floor或正捕获构造。
+
+## 179. 接续、来源与未闭合目标
+
+第33研究40份完整raw2856014B、收据27037B均精确核同；收据失败候选后在并发B15真实父重新CAS，旧叶9752全保。本批bf47有9753叶own709，后到2b63有10103叶own同。30原件462514B，8原账64occ/31blob、32历史三元组6ref、当前31身份48路径，额外metadata三件单列。八报告139431B2250LF：fresh2115LF与FWQ retained135LF分开。六导航可逆、703非导航旧own及全部外部叶保持，数学0、新metadata均uv。Root299/72与独立证书含两adoption320/73分口径；原pending/null/角色不回写。原宏观存活删除、逆源/活动bulk预算、固定H交会与固定纯幂全mesh唯一非Gaussian场／全部Schwartz矩／完整OS聚类／光滑核／全部Möbius-SCT仍OPEN。

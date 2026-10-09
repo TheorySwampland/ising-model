@@ -1,6 +1,18 @@
 # 输入说明
 
-## 第三十三批远端接续
+## 第三十四批远端接续
+
+[地图](remote-main-intake-batch34.md)固定bf4742/tree346e31，9753非目录叶、13平等unit、own709；706本地旧件一致，3remote-only保持。第33研究40正文2856014B及独立收据27037B全raw相等；收据在并发B15后的真实父8779上成功发布，不把旧失败候选dbe6当已发表。
+
+[主索引](batch34-source.json)列30冻结原件462514B：TH6、TH结构准备3、FPW原稿/两补记/完整审查/历史准备15、两frontier包6。八原账17+17+4+4+3+11+6+2=64occurrences、31源blob，32历史canonical三元组/6ref，当前31身份48路径。TH旧POS两occ未绑定保持，仅另添当前canonical；八原账原始UTF8各自完整保存，reading/role/null/pending与键顺序不丢。
+
+[独立来源复算](../work/source-accounting-batch34.md)及其[完整结构](source-accounting-batch34.json)、[freeze](source-accounting-freeze-batch34.json)额外三件单列。其320递归声明/73路径包括两root adoption records；root原30件核对299/72，口径不同而非冲突。不把元数据证书当数学票，原FPW历史prep不倒填后到FWQ。
+
+Native六报告98a5全文1828LF，response的336 B15在bf47新读287LF，FWQ保原0f25完整135LF；八报告139431B2250LF。各actor读域单列，root不继承全部源正文或linked proof阅读。FPW须连同后到范围与强制FWQ归属补记，raw渐近类已有更强先行覆盖。[采用边界](adoption-scope-batch34.md)保原法则、完成测度、确定信道、正确归一化及未付bulk。
+
+后到07:33:59只读2b63/tree84d8有10103叶，own709及AGENTS同，属于元数据观察；未来父另取fresh，所有未选mode/type/blob受保护。六导航可逆，数学程序0，本批metadata均uv，截断展示与只读schema错误如实记录。原联合题面OPEN。
+
+## 第三十三批历史接续
 
 [地图](remote-main-intake-batch33.md)固定b235/tree d9a8，9307非目录叶、13平等unit、own674；671本地旧件与三remote-only均保留。第32研究37正文2031553B与回执81050B全raw一致。612508→b235有307改变＝288新19改0删；后来保存03cb观察另8新3改，own仍同，SWQ后到不倒写基线。
 

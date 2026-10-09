@@ -788,3 +788,20 @@ Native d52全文四report71354B1037LF，后在b235读CGP8859B113LF、03cb读SWQ1
 本批28冻结原件1311938B；根来源主索引含原完整结构。Root初次apply_patch malformed hunk在写前被拒、首次metadata总字节手填1311936被实际1311938断言挡住，纠正未冻helper后核准，未动原数学。Native初两次B33直接Python metadata偏离uv规则保留原账，随后全部uv重核并遵守；新增report cache初次多1LF也在读前核错修复。数学程序/枚举/模拟/symbolic/旧checker0。
 
 六导航九操作可逆，668其他旧own叶和全部其他unit叶保护。四subject整组转录、真正fresh-parent CAS/force false、40研究完整raw及独立回执另按实际记录；此日志不预先声称未来发布完成。原存活目标正均值、joint inverse-source/bulk捕获、固定H交会及原完整非Gaussian共形联合命题继续OPEN。
+
+
+## 第三十四自然研究批次（2026-10-09 UTC）
+
+接续第33研究c66e916523bddd8c21e84721883055095037d78f：40原始完整正文2856014B逐字节／五身份核同；独立收据bf4742c6d7a807d73aaed7d50d36f2e3db1b3a91的27037B595LF全raw核同。第一次收据候选dbe6 ref更新含糊错误后，fresh检查确认main为并发336 B15的8779且receipt未存在，保同一冻结正文在实际父8779重整，9752旧叶全同再CAS成功；不盲retry或force。历史launcher偏离仍保原账，不用本批新uv声明覆盖。
+
+B34内容基线07:14:39 bf47/tree346e有9753非目录叶，13平等unit、own709；706物化旧件精确同3remote-only保留。B33基线b235到bf47为470改变446新24改0删，own41=35新6导航。07:33:59后到2b63/tree84d8为10103叶，own709及AGENTS同；该后到只计元数据，不自动采用后来所有数学。真正出版父仍另取fresh完整树，每个未选mode/type/blob保护。
+
+Scale形成TH288LF，response完整109LF非作者PASS，零必修。原sourced-plus-vacuum union marked C、独立真正π目标对、原NS全部trace给增长target holes；实际下降量完成密度≤ξ，统一initialLp转移坏质量。固定actual residual free spin的全活动sigma-field最优单目标／非负双目标预测≤ϑ_h²／2ϑ_h²，完整completion积分趋零。R→∞、h→∞、h³q*→0同时保留，PCC同分支正质量不否定，late H/P39不丢。π1不同于w/W、target-dependent completion及W²/V放大使原bulk仍缺；不发明Gaussianizing族。
+
+Response形成FPW289LF、第一late31LF、FWQ归属66LF；scale完整140LF审查全部九作者原件PASS、零必修。原SWQ自由spin＋确定Gaussian窗口同分支，实际完整L的T_M=min(L²,MV)−Emin(L²,MV)给明确响应L2及能量校准，r≤ε→0取M=2κ*log1/ε，确定可数I个别有限t可用。中心、指数尾和εlog保留，未用raw四阶矩。Finite-energy raw条件√(n+1)r→0正确但已由先发表FWQ更强Θlog矩覆盖，peer cubeγ>2优于本稿3；原稿历史不改，强制两补记共同限制当前采用，无新的raw前沿／优先权。
+
+Native98a5全文6报告105421B1828LF；response bf47新读336 B15 287LF，保原0f25 FWQ135LF，共8报告139431B2250LF，frontier新读2115LF。NLC有限非局部反例、SO/RM原Q二阶根矩与尾、335衰减能量／有限预算、338尺度积分／重构／相位、339拓扑／环秩、3310异块stress／path、FWQ、336相对亏损／正确FK tilt／全奇预算，按各自law/条件/费用承认。报告接入不继承linked主审或祖先票。后继MPK/RSO数学不作B34前提。
+
+原30冻结件462514B；8账64occ/31blobs、32历史三元组6ref、当前31身份48路径。TH源码结构按原键顺序无损重建、FPW旧prep只保历史两账不回填FWQ。Root核299nested/72path；scale额外来源复算包括两root adoption records故320/73，三件metadata证书单列不加入30/数学票。完整原字节、原null/pending、actor read/role/use都保留。Root完整主审/补记/memo与有界来源字段投影，不冒称新读全部旧源数学。
+
+数学程序、模拟、符号/枚举、旧checker0，本批新Python metadata均uv run --no-project python。Root只读display因late账字段reports触发KeyError与两次截断，均重新完整分块，不当完整读取或修改冻结稿；scale另有只读结构display KeyError依原记录保留。六导航九操作可逆，703旧非导航own叶及全部其他叶保护。整组转录、fresh-parent CAS、研究所有完整raw及独立收据按真实状态另记。原联合题面继续OPEN。

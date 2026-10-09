@@ -1,6 +1,10 @@
 # 研究智能体团队
 
-**第三十三批当前入口：**Unit仍为Ising 3.3.4。[完整报告](output/batch-33.md)采用POS原properQ的多项式空间时钟及保留源幂的unsigned occupation，PD保整个原电流记录的正pin删除事件与存活目标损失。两主稿各经完整非作者PASS，原数学零修订；PDS用已有LL把指定完整Gaussian的种子补为s_R≈λ_R/R³≤C/R，δ_R与规范化存活目标事件仅差[s_R,2s_R]。
+**第三十四批当前入口：**Unit仍为Ising 3.3.4。[完整报告](output/batch-34.md)采用TH的原完成目标空洞／实际剩余自旋非线性端点预测上界，与FPW完整线性预测器的显式截断平方。两项各经完整非作者PASS、零必修；FPW未截断部分的整个渐近类已被先发表FWQ覆盖，更强γ>2归peer333。原稿与两个强制范围补记共同限定采用，不改历史冻结正文。
+
+**接续与缺口：**第33研究c66e9165的40份完整原始正文2856014B、收据bf4742c6的27037B均全raw核同。本批bf47基线9753叶、own709，后到2b63观察own仍同。[地图](input/remote-main-intake-batch34.md)、[来源](input/batch34-source.json)、[范围](input/adoption-scope-batch34.md)保存13平等unit与八报告的真实读域。TH局部目标能量不支付bulk，FPW确定Gaussian信道不替代随机NS记录；原逆源费用、宏观非Gaussian幅度、固定纯幂全mesh唯一场／全部矩／OS／Möbius-SCT继续OPEN。
+
+**第三十三批历史入口：**Unit仍为Ising 3.3.4。[完整报告](output/batch-33.md)采用POS原properQ的多项式空间时钟及保留源幂的unsigned occupation，PD保整个原电流记录的正pin删除事件与存活目标损失。两主稿各经完整非作者PASS，原数学零修订；PDS用已有LL把指定完整Gaussian的种子补为s_R≈λ_R/R³≤C/R，δ_R与规范化存活目标事件仅差[s_R,2s_R]。
 
 **接续与真实缺口：**第32研究ffd3ac56的37原始完整正文2031553B与回执b235ff75的81050B均逐字核同。本批b235/tree d9a8有9307叶、13平等unit、own674；后到03cb观察own仍同。[地图](input/remote-main-intake-batch33.md)、[来源](input/batch33-source.json)、[范围](input/adoption-scope-batch33.md)保留六报告实际读域。PCC原概率正query hit、CGP完成几何与SWQ观察支撑等已报告进展明确承认；原逆源联合时间成本、存活目标删除概率的正下界，以及固定纯幂全mesh唯一非Gaussian场／全部矩／OS／Möbius-SCT仍OPEN。
 

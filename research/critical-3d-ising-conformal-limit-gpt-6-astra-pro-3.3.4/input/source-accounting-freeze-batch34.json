@@ -1,0 +1,84 @@
+{
+  "schema": "ising334-B34-source-accounting-scale-freeze-v1",
+  "actor": "audit_scale",
+  "status": "Frozen PASS, metadata only; 0 new mathematical review votes.",
+  "frozen_at_utc": "2026-10-09T07:42:23.844449+00:00",
+  "objects": [
+    {
+      "local_path": "/workspace/scratch/8e5a123ef71e/batch34-source-accounting-scale.md",
+      "bytes": 9524,
+      "lf": 84,
+      "cr": 0,
+      "git_blob": "d75b4b038033c7227ef7209d4eb9c4ea01af0ed9",
+      "sha256": "8a09f02450022623b6ac7f116bbe982326486cec142a250bc26c094c58333796"
+    },
+    {
+      "local_path": "/workspace/scratch/8e5a123ef71e/batch34-source-accounting-scale.json",
+      "bytes": 411423,
+      "lf": 8569,
+      "cr": 0,
+      "git_blob": "c5c57f117ecdbdd535ba53ad9563188ea4a77681",
+      "sha256": "25692d5168df81dda4d5d5ec4db49ec1c66363b6b7f449dabeb5303822b04d42"
+    }
+  ],
+  "original_packet": {
+    "count": 30,
+    "bytes": 462514,
+    "object_list": "batch34-source-accounting-scale.json#/originals",
+    "new_accounting_triplet_excluded": true
+  },
+  "counts": {
+    "originals": 30,
+    "original_bytes": 462514,
+    "top_level_source_ledgers": 8,
+    "top_level_source_occurrences": 64,
+    "unique_source_blobs": 31,
+    "historical_canonical_occurrences": 62,
+    "historical_canonical_triples": 32,
+    "historical_canonical_paths": 30,
+    "historical_refs": 6,
+    "historically_unpinned_occurrences": 2,
+    "current_canonical_bindings": 31,
+    "current_all_same_blob_paths": 48,
+    "current_new_only_bindings": 1,
+    "recursive_identity_declarations_checked": 320,
+    "distinct_recursively_bound_local_paths": 73,
+    "frontier_reports": 8,
+    "frontier_report_bytes": 139431,
+    "frontier_report_lf": 2250,
+    "case_only_path_collisions": 0,
+    "mathematical_programs": 0,
+    "new_mathematical_review_votes": 0
+  },
+  "checks": {
+    "original_30_and_all_nested_bound_identities_unchanged": true,
+    "eight_source_ledgers_lossless_with_key_order": true,
+    "TH_two_original_ledgers_reconstructed_exactly": true,
+    "FPW_old_prep_two_ledgers_eight_sources_only": true,
+    "all_32_historical_triples_checked": true,
+    "all_31_current_canonical_bindings_checked": true,
+    "all_48_same_blob_paths_recorded": true,
+    "role_reading_history_nulls_and_case_preserved": true,
+    "report_only_boundaries_preserved": true
+  },
+  "reading": "All nine requested prep/frontier objects inspected as full memos/freezes and full parsed JSON structures with bounded field projections; all 30 original identities and local nested identities checked. Source body files are bytes-only in this task; no new source mathematics full reading.",
+  "roles": "Current actor is TH author and previously complete FPW reviewer, and author of some upstream inputs. This certificate is only metadata; no mathematical or ancestor review vote and no migration of other actors reading to current actor.",
+  "execution": {
+    "python": "uv run --no-project python",
+    "mathematical_programs": 0,
+    "enumerations": 0,
+    "old_checkers": 0,
+    "root_helpers_executed": 0,
+    "repository_writes": 0,
+    "frozen_original_writes": 0,
+    "inspection_issue": "One read-only display command stopped with KeyError after misclassifying the FPW author field as a TH prep object; corrected inspection followed, with no write or failed mathematical check."
+  },
+  "final_readback": {
+    "memo": "Complete final body displayed without truncation; exact LF given by final identity.",
+    "json": "Complete parsed readback; all eight original ledger structures, all actual identities and full role/reading projections checked. Not a claim of 8558LF raw textual display.",
+    "all_30_originals_rechecked_unchanged": true,
+    "all_73_nested_bound_local_paths_rechecked": true,
+    "all_historical_current_canonical_modes": "100644"
+  },
+  "freeze_policy": "All three new files frozen after full memo and complete parsed-structure/identity readback. No self hash cycle; final handoff gives this freeze identity. Future correction requires a new version."
+}

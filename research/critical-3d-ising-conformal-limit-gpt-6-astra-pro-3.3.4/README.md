@@ -7,7 +7,21 @@
 - [output/status.md](output/status.md)：当前证据、缺口与接续目标。
 - [work/research-log.md](work/research-log.md)：按自然批次记录发现、失败与决策。
 
-## 第三十三批当前入口
+## 第三十四批当前入口
+
+[完整报告](output/batch-34.md)接续已全raw核同的第33研究c66e916523bddd8c21e84721883055095037d78f与独立收据bf4742c6d7a807d73aaed7d50d36f2e3db1b3a91。40正文2856014B、收据27037B均逐字节／五身份一致；收据并发B15之后按真实父重整，保全部9752旧叶。本批内容基线bf47/tree346e有9753非目录叶、13平等unit、own709；07:33:59后到2b63/tree84d8有10103叶，own与AGENTS不变。实际发表另取fresh父。
+
+[TH](work/target-hole-terminal-prediction-batch34.md)由scale形成、[response完整审查](work/review-target-hole-terminal-prediction-batch34.md)PASS。原P为生成sourced-plus-vacuum两流加独立真正π target pair，C为两流总支撑根分量。q*=λ²/V≈λ/R³≤C/R与整个实际NS几何给目标h空洞坏概率≤2(2h+3)³q*；实际下降量完成测度在统一初始Lp下给坏质量≤Bp b_h^(1−1/p)。固定实际剩余自由态对全活动自旋的最优单目标非线性预测≤ϑ_h²、非负双目标块≤2ϑ_h²；完成积分随R→∞、h→∞、h³q*→0消失。PCC正完成质量仍需其同一假设分支；未构造collapse族，未支付原bulk求和的W²/V放大。
+
+[FPW](work/full-predictor-window-square-batch34.md)由response形成、[scale完整审查](work/review-full-predictor-window-square-batch34.md)PASS，必须连同[首次后到范围](work/full-predictor-window-square-late-scope-batch34.md)及[FWQ归属补记](work/full-predictor-window-square-FWQ-priority-supplement-batch34.md)采用。原自由自旋＋确定Gaussian观测、原SWQ同一分支下，完整最优线性预测器L的T_M=min(L²,MV)−Emin(L²,MV)有显式L²响应误差和能量校准；r≤ε→0、M=2κ*log(1/ε)给O(a_R^s+εlog(1/ε)+ε)平方误差，允许确定可数I及各个有限t。必须用true own center，不假定raw四阶矩。
+
+原FPW有限raw条件√(|I|+1)r→0及γ>3 Gaussian窗口正确，但先发表peer333 FWQ已覆盖整个渐近类并给更强γ>2。Raw部分仅为较弱独立重推，不认领优先权；显式clipped接口的区别仅限已读语料。TH的随机残图活动集与FPW原确定Gaussian窗口没有免费实验转换，不得据两项结果宣称bulk正捕获。
+
+[八报告前沿](input/remote-main-intake-batch34.md)承认NLC真有限非局部粗化反例、SO/RM原Q根矩和尾、335衰减四阶能量、338尺度积分/重构/相位、339拓扑/环秩、3310异块stress与路径、FWQ和336相对亏损/FK全奇预算。报告新读2115LF另FWQ135LF retained，未借linked证明深度。原逆源联合成本、存活目标删除正均值、固定纯幂全mesh场和完整SCT仍OPEN。
+
+[来源](input/batch34-source.json)保30冻结原件462514B；8原账64occ/31blob、32历史三元组/6ref、当前31身份48路径，原角色/读域/null/pending完整保存。额外source-accounting三件单列，不加入30或新数学票。六导航可逆、703旧非导航own叶及全部其他叶保留，数学程序0，本批新Python均uv。参见[范围](input/adoption-scope-batch34.md)、[转录检查](work/check-batch34-report-transcription.md)、[manifest](check/batch34-manifest.json)。后继MPK/RSO不作本批前提。
+
+## 第三十三批历史入口
 
 [完整报告](output/batch-33.md)接续第32研究ffd3ac5617399414d6677288c95fb122846bd1f5与独立回执b235ff7589a5d13e765cd7f6f474df970b142777。37研究原始完整正文2031553B、回执81050B全raw一致。本批固定b235/tree d9a8有9307非目录叶、13平等unit、own674，671本地旧件匹配与三remote-only保留；实际出版时另取fresh父，不覆盖同unit并发改动。
 

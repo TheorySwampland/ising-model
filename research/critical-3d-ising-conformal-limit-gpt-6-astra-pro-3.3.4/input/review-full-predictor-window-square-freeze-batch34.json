@@ -1,0 +1,84 @@
+{
+  "schema": "ising-3.3.4-independent-review-freeze-v1",
+  "status": "FROZEN; PASS",
+  "reviewer": "audit_scale",
+  "frozen_at_utc": "2026-10-09T07:16:10.259618+00:00",
+  "review": {
+    "path": "/workspace/scratch/8e5a123ef71e/review-next-batch-full-predictor-window-square.md",
+    "bytes": 26716,
+    "lf": 140,
+    "cr": 0,
+    "git_blob": "29d22b9c2e7eec35635a7fd1cf30986b304321b5",
+    "sha256": "567bb2a25f8c7bb08b0a3d12035e2cd611afef1a55a8420944068c5c7ba16791"
+  },
+  "source_ledger": {
+    "path": "/workspace/scratch/8e5a123ef71e/review-next-batch-full-predictor-window-square-sources.json",
+    "bytes": 29220,
+    "lf": 680,
+    "cr": 0,
+    "git_blob": "9004f77cbad75639f77687b0e3998167082ef099",
+    "sha256": "4163de0eed0035c20407b536671fe6140f225aa6dae0d1ac921bc02868718f42"
+  },
+  "reviewed_subject_blobs": {
+    "next-batch-full-predictor-window-square.md": "5afd1cf5aea750f5f16ea6a421b85e8f15c32cc0",
+    "next-batch-full-predictor-window-square-sources.json": "6c5501c5de8c45ac881df1023eecdc55abf0c67d",
+    "next-batch-full-predictor-window-square-freeze.json": "6f528b5d83f252b694ec8628f8794f91c23cad29",
+    "full-predictor-window-square-late-scope.md": "4a8f8b25337904cfd2833a01f927c04fcdb34eb2",
+    "full-predictor-window-square-late-scope-sources.json": "c181379c168470c7501488306c33011573f4ed84",
+    "full-predictor-window-square-late-scope-freeze.json": "4110c9f8eba62956c0e1241216673e21668a1664",
+    "full-predictor-window-square-FWQ-priority-supplement.md": "d676d931f51d300d53ee83ecb500e159a89fc693",
+    "full-predictor-window-square-FWQ-priority-supplement-sources.json": "a89ab34a5c097c9e627d775e6c73dd01a347d1e9",
+    "full-predictor-window-square-FWQ-priority-supplement-freeze.json": "95b20b0e5b40c38f0aaf116a897b49e35b162c17"
+  },
+  "source_blobs": {
+    "SWQ": "e84aedb9860394d2237231dd60ce509bdad7ff3b",
+    "SWQ-review": "a684a900b337f5e8d5beef75f9d884e64473611d",
+    "LL": "38bd2833d7c73464b29fa5d781a334158da68918",
+    "LL-review": "3c003d9d914d22edbe0939009f69a89ed93de372",
+    "NLC-report": "9934335cb075fd9a09a1d5ba6fb65667493c8c8a",
+    "NLC-main": "7481feefb0ca3c806e62b6d1a25b22929cf0478c",
+    "NLC-review": "e4df46cdc237277b974d276f9a4b9ddbf8622e80",
+    "SO-RM-report": "32b621e06143df01a86bb4c70d02f18810904ef8",
+    "FWQ-report": "ba4971fc41ddb752526aaa6376916f05e8282fba",
+    "FWQ-main": "5e3d3c2b03c16cf79902ebfcc8916b65f3567302",
+    "FWQ-review": "7d1e6feb7a5883c1093d964dc5334798f59b760b"
+  },
+  "counts": {
+    "subject_objects": 9,
+    "subject_complete_lf": 1183,
+    "source_records": 11,
+    "unique_source_blobs": 11,
+    "canonical_bindings": 11,
+    "historical_snapshots": 3,
+    "fresh_source_body_lf": 2114,
+    "adopted_input_body_lf": 845,
+    "comparison_body_lf": 1269,
+    "full_source_bodies": 10,
+    "selected_source_bodies": 1,
+    "mathematical_programs": 0,
+    "new_independent_review_votes": 1,
+    "ancestor_review_votes_added": 0
+  },
+  "full_readback": {
+    "review_main": true,
+    "reviewer_ledger": true,
+    "readback_display_note": "An initial combined display exceeded the orchestration output budget. The main final LF100--140 and entire ledger were redisplayed in full under a larger budget; complete final text was read before this freeze."
+  },
+  "final_guards": {
+    "nine_subjects_unchanged": true,
+    "eleven_sources_unchanged": true,
+    "three_saved_complete_snapshot_identities_unchanged": true,
+    "eleven_canonical_leaf_bindings_checked": true,
+    "control_bytes_valid": true
+  },
+  "verdict": "PASS for all FPW1--24 and both compulsory supplements; mandatory corrections 0. FWQ prior raw-square coverage required in any adoption; clipped interface separately accepted at its stated branch/record/window scope.",
+  "roles": "Reviewer did not participate in FPW formation; LL historical author role disclosed. No additional ancestor or peer review vote.",
+  "execution": {
+    "mathematical_programs": 0,
+    "metadata_runtime": "uv run --no-project python",
+    "repository_or_author_edits": 0,
+    "remote_mutations": 0
+  },
+  "original_problem": "OPEN",
+  "self_hash_policy": "No recursive self-hash. Final freeze identity is computed from completed bytes and separately reported."
+}
