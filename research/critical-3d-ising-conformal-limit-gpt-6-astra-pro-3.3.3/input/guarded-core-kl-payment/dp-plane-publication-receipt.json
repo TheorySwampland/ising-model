@@ -1,0 +1,1641 @@
+{
+  "unit": "Ising 3.3.3",
+  "batch": "DP: degree-sensitive complete-plane quotient budget",
+  "status": "Actually committed and all immutable complete bodies verified; not a planned receipt",
+  "original_goal": "OPEN",
+  "commit": "193c65493c751d726509ced94a1d6fed3457bd2f",
+  "parent": "0e618aac9bc9d9567b46f627d9ea60d309b55c55",
+  "parent_true_tree": "aa5f80ca50960c35fcb5d202a3166be84cee7c9a",
+  "new_true_tree": "f6ac55384465fbcc0217220be514d0d7d2a19f3d",
+  "successful_conditional_update": {
+    "parent": "0e618aac9bc9d9567b46f627d9ea60d309b55c55",
+    "commit": "193c65493c751d726509ced94a1d6fed3457bd2f",
+    "tree": "f6ac55384465fbcc0217220be514d0d7d2a19f3d",
+    "expected_sha": "0e618aac9bc9d9567b46f627d9ea60d309b55c55",
+    "force": false,
+    "tool_result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Action completed."
+        }
+      ],
+      "structuredContent": {
+        "success": true
+      },
+      "isError": false
+    }
+  },
+  "tree_verification": {
+    "parent": "0e618aac9bc9d9567b46f627d9ea60d309b55c55",
+    "parent_tree": "aa5f80ca50960c35fcb5d202a3166be84cee7c9a",
+    "new_tree": "f6ac55384465fbcc0217220be514d0d7d2a19f3d",
+    "planned_files": 48,
+    "new_paths": 45,
+    "untouched_old_leaves": 7719,
+    "old_leaves": 7722,
+    "new_leaves": 7767,
+    "removed_leaves": 0,
+    "other_unit_changes": 0,
+    "all_untouched_mode_type_sha_exact": true
+  },
+  "final_commit_identity_and_postpublication": {
+    "read_at": "2026-10-09 03:31:08 UTC",
+    "published_commit": {
+      "sha": "193c65493c751d726509ced94a1d6fed3457bd2f",
+      "node_id": "C_kwDOUxwH_toAKDE5M2M2NTQ5M2M3NTFkNzI2NTA5Y2VkOTRhMWQ2ZmVkMzQ1N2JkMmY",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/commits/193c65493c751d726509ced94a1d6fed3457bd2f",
+      "html_url": "https://github.com/ACACIA0047/ising-model/commit/193c65493c751d726509ced94a1d6fed3457bd2f",
+      "author": {
+        "name": "yuriever",
+        "email": "104705457+yuriever@users.noreply.github.com",
+        "date": "2026-10-09T03:29:02Z"
+      },
+      "committer": {
+        "name": "yuriever",
+        "email": "104705457+yuriever@users.noreply.github.com",
+        "date": "2026-10-09T03:29:02Z"
+      },
+      "tree": {
+        "sha": "f6ac55384465fbcc0217220be514d0d7d2a19f3d",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/trees/f6ac55384465fbcc0217220be514d0d7d2a19f3d"
+      },
+      "message": "research(Ising 3.3.3): degree-sensitive complete-plane quotient budgets\n\nRetain the QNC degree factor when combining the true complete-plane quotient with PB's uniform all-height bubble estimate. Prove Jo <= A1(S2/R^2) exp(A0 x), Je <= q Jo, and the enlarged strict and logarithmic endpoint budgets on the original SQ selected scales, with the separate q cap intact.\n\nAdopt the exact DP manuscript and complete nonauthor PASS review, 37 frozen package files, and the actual CP/KR/CO publication/readback receipt. Insert navigation into the current same-unit batch102 bodies and preserve every undeclared leaf. No new power-law, all-real spatial, WA0, positive-amplitude or original conformal-limit completion claim.",
+      "parents": [
+        {
+          "sha": "0e618aac9bc9d9567b46f627d9ea60d309b55c55",
+          "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/commits/0e618aac9bc9d9567b46f627d9ea60d309b55c55",
+          "html_url": "https://github.com/ACACIA0047/ising-model/commit/0e618aac9bc9d9567b46f627d9ea60d309b55c55"
+        }
+      ],
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "main_ref": {
+      "ref": "refs/heads/main",
+      "node_id": "REF_kwDOUxwH_q9yZWZzL2hlYWRzL21haW4",
+      "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/refs/heads/main",
+      "object": {
+        "sha": "0afe8224e3f75770ee7a3dade2fef47bfcbbdc0b",
+        "type": "commit",
+        "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/commits/0afe8224e3f75770ee7a3dade2fef47bfcbbdc0b"
+      }
+    },
+    "unique_expected_parent_and_true_tree_verified": true
+  },
+  "content": {
+    "files": 48,
+    "new_paths": 45,
+    "navigation_insertions": 3,
+    "canonical_proofs_and_reviews": 2,
+    "frozen_packages": 2,
+    "frozen_files": 37,
+    "unique_final_blobs": 30,
+    "final_blobs_absent_from_parent": 21,
+    "actual_blob_creations": 21,
+    "created_unique_blobs": 21,
+    "created_blobs_not_used_by_final_paths": [],
+    "total_full_readback_bytes": 1842785
+  },
+  "complete_new_proof_reviews": [
+    {
+      "work": "DP",
+      "authors": [
+        "transport_review"
+      ],
+      "reviewer": "new_unit_intake",
+      "verdict": "PASS",
+      "mandatory_corrections": 0
+    }
+  ],
+  "distinct_complete_nonauthor_reviewers": 1,
+  "root_new_review_votes": 0,
+  "root_complete_new_main_and_review_LF": 356,
+  "root_own102_primary_proof_reading_claimed_in_this_receipt": false,
+  "mathematical_programs": 0,
+  "test_replays": 0,
+  "external_messages_sent": 0,
+  "readback": {
+    "summary": {
+      "commit": "193c65493c751d726509ced94a1d6fed3457bd2f",
+      "batches": 3,
+      "files": 48,
+      "all_full_body_identities_and_local_bytes_exact": true
+    },
+    "full_immutable_body_matches": 48,
+    "verified_objects": [
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/author/author-execution-ledger.md",
+        "bytes": 3107,
+        "LF": 15,
+        "CR": 0,
+        "sha256": "261dc97fe46274137ada1ee722fda5d1ec0e28792385732bf4b7d07a7242977e",
+        "git_blob": "2f3671d33023b6d4236bf6cae6d834eef0df6d1a",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/author/bounded-source-screening.json",
+        "bytes": 10749,
+        "LF": 211,
+        "CR": 0,
+        "sha256": "e26168da751412bf9cb489e0ff144db891d6190165416dd98c96f9d9f412480c",
+        "git_blob": "65649a2142d41c1a8836f32240a677bb4d74184c",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/author/degree-sensitive-complete-plane-budget.md",
+        "bytes": 17758,
+        "LF": 207,
+        "CR": 0,
+        "sha256": "574c1aa4a37de2794c39c5f9d3e4e8d57c5514e9a41e63d248e491d27391b776",
+        "git_blob": "e03862bf098ba4f414cf387299a5711ac0de06b3",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/author/freeze.json",
+        "bytes": 4380,
+        "LF": 132,
+        "CR": 0,
+        "sha256": "e8ff865bdbf1e27bff3f96807125d9dab336614a1060b4e6f9e48a0e54f39aa9",
+        "git_blob": "d27885e020893ab7baa53e4c6b718c2a9998d8a1",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/author/review-request.md",
+        "bytes": 3223,
+        "LF": 18,
+        "CR": 0,
+        "sha256": "0f5864ca28296b8d16686006e2336402273a8894d858768db95a782ac9b2f049",
+        "git_blob": "e854faf9889ada51e3362ca80e2f741a2fdfff57",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/author/screening-raw-acquisition.json",
+        "bytes": 70073,
+        "LF": 29,
+        "CR": 0,
+        "sha256": "6170220e45cea8965e696d264d2ee1e4266382c84f9879659aafd25d76ffad90",
+        "git_blob": "d67d2cbfd5ec61075adde7d057b85f227e098050",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/author/sources-and-scope.json",
+        "bytes": 13384,
+        "LF": 263,
+        "CR": 0,
+        "sha256": "f26988589ac55ed890190b7d2863ff35b7c6525448f5e6baacc182a77f22587f",
+        "git_blob": "947d1c16ad6afa1430b0af70c001b086c4bbadd2",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/author/sources/BQ-review.md",
+        "bytes": 14241,
+        "LF": 124,
+        "CR": 0,
+        "sha256": "5ec825cecaabf3d6a5d8f0c99db53cfd7e8fd4bf1ace605f1c2ef2f135bb0502",
+        "git_blob": "953b02c19df6e79dadd3d14b938b0630b5b2d9cc",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/author/sources/BQ.md",
+        "bytes": 17285,
+        "LF": 246,
+        "CR": 0,
+        "sha256": "93d43653d4a8732057d090d55be8b85109d047bfc7351f1d44dc60b178713363",
+        "git_blob": "7aa5b80724a8433e5d1f9adab81fc583f498fb87",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/author/sources/PB-review.md",
+        "bytes": 16218,
+        "LF": 212,
+        "CR": 0,
+        "sha256": "58ca97c0da9dd937860900440e9e0b925e98cdcf40170affc19e4092ef7149d3",
+        "git_blob": "50b7ff386897bb912f391a45d5fb34b86ce708b5",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/author/sources/PB.md",
+        "bytes": 16053,
+        "LF": 285,
+        "CR": 0,
+        "sha256": "f029957557de8182400e360af37a82130b7d2dbdb7b8fb1faa4cd20f00e56ef3",
+        "git_blob": "b0a0732cdad0855f2f00da462c664fff03dbfb6b",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/author/sources/QNC-review.md",
+        "bytes": 24567,
+        "LF": 173,
+        "CR": 0,
+        "sha256": "4b6d3c004c8cb69fa4cdfc571d16533c824bf6b55b8f45b8399945c400fc7ded",
+        "git_blob": "e9cbd6c4ec0f45df432363e1755dbe56c4c8773b",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/author/sources/QNC.md",
+        "bytes": 21614,
+        "LF": 275,
+        "CR": 0,
+        "sha256": "c4c86e8562762582e4e76a31d4a8fe3ccdd13d068065d8f1bcf986239a14c3d4",
+        "git_blob": "9b207e2d90bd55c8f1f0a96c383dadfa5dcbf265",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/author/sources/screen-peer331-BR.md",
+        "bytes": 20349,
+        "LF": 337,
+        "CR": 0,
+        "sha256": "200a6003b19aadd0e289e9249bb4d76562a4dc86ca2aeb4f573fdaa9e70306af",
+        "git_blob": "fd02042a9b9a10c937295baa60cac8e0521b967d",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/author/sources/screen-peer334-LR.md",
+        "bytes": 25519,
+        "LF": 329,
+        "CR": 0,
+        "sha256": "1d1ec7d5b18261b812bd3db0a626be4cbca9e38d0628437e35c4430ed493b5e2",
+        "git_blob": "5fea82be8f215901e9b72fb593cdf442ea06b95b",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/author/sources/screen-peer336-QC.md",
+        "bytes": 19619,
+        "LF": 291,
+        "CR": 0,
+        "sha256": "a976ecb4eac120893fc81bd28578e69b46970e88672b1319c3beb1f5bf75db2a",
+        "git_blob": "3d5a3c77059cc8406b4a6f58a8a3bf39e8b3a564",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/review/author-packet/author-execution-ledger.md",
+        "bytes": 3107,
+        "LF": 15,
+        "CR": 0,
+        "sha256": "261dc97fe46274137ada1ee722fda5d1ec0e28792385732bf4b7d07a7242977e",
+        "git_blob": "2f3671d33023b6d4236bf6cae6d834eef0df6d1a",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/review/author-packet/bounded-source-screening.json",
+        "bytes": 10749,
+        "LF": 211,
+        "CR": 0,
+        "sha256": "e26168da751412bf9cb489e0ff144db891d6190165416dd98c96f9d9f412480c",
+        "git_blob": "65649a2142d41c1a8836f32240a677bb4d74184c",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/review/author-packet/degree-sensitive-complete-plane-budget.md",
+        "bytes": 17758,
+        "LF": 207,
+        "CR": 0,
+        "sha256": "574c1aa4a37de2794c39c5f9d3e4e8d57c5514e9a41e63d248e491d27391b776",
+        "git_blob": "e03862bf098ba4f414cf387299a5711ac0de06b3",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/review/author-packet/freeze.json",
+        "bytes": 4380,
+        "LF": 132,
+        "CR": 0,
+        "sha256": "e8ff865bdbf1e27bff3f96807125d9dab336614a1060b4e6f9e48a0e54f39aa9",
+        "git_blob": "d27885e020893ab7baa53e4c6b718c2a9998d8a1",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/review/author-packet/review-request.md",
+        "bytes": 3223,
+        "LF": 18,
+        "CR": 0,
+        "sha256": "0f5864ca28296b8d16686006e2336402273a8894d858768db95a782ac9b2f049",
+        "git_blob": "e854faf9889ada51e3362ca80e2f741a2fdfff57",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/review/author-packet/screening-raw-acquisition.json",
+        "bytes": 70073,
+        "LF": 29,
+        "CR": 0,
+        "sha256": "6170220e45cea8965e696d264d2ee1e4266382c84f9879659aafd25d76ffad90",
+        "git_blob": "d67d2cbfd5ec61075adde7d057b85f227e098050",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/review/author-packet/sources-and-scope.json",
+        "bytes": 13384,
+        "LF": 263,
+        "CR": 0,
+        "sha256": "f26988589ac55ed890190b7d2863ff35b7c6525448f5e6baacc182a77f22587f",
+        "git_blob": "947d1c16ad6afa1430b0af70c001b086c4bbadd2",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/review/author-packet/sources/BQ-review.md",
+        "bytes": 14241,
+        "LF": 124,
+        "CR": 0,
+        "sha256": "5ec825cecaabf3d6a5d8f0c99db53cfd7e8fd4bf1ace605f1c2ef2f135bb0502",
+        "git_blob": "953b02c19df6e79dadd3d14b938b0630b5b2d9cc",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/review/author-packet/sources/BQ.md",
+        "bytes": 17285,
+        "LF": 246,
+        "CR": 0,
+        "sha256": "93d43653d4a8732057d090d55be8b85109d047bfc7351f1d44dc60b178713363",
+        "git_blob": "7aa5b80724a8433e5d1f9adab81fc583f498fb87",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/review/author-packet/sources/PB-review.md",
+        "bytes": 16218,
+        "LF": 212,
+        "CR": 0,
+        "sha256": "58ca97c0da9dd937860900440e9e0b925e98cdcf40170affc19e4092ef7149d3",
+        "git_blob": "50b7ff386897bb912f391a45d5fb34b86ce708b5",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/review/author-packet/sources/PB.md",
+        "bytes": 16053,
+        "LF": 285,
+        "CR": 0,
+        "sha256": "f029957557de8182400e360af37a82130b7d2dbdb7b8fb1faa4cd20f00e56ef3",
+        "git_blob": "b0a0732cdad0855f2f00da462c664fff03dbfb6b",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/review/author-packet/sources/QNC-review.md",
+        "bytes": 24567,
+        "LF": 173,
+        "CR": 0,
+        "sha256": "4b6d3c004c8cb69fa4cdfc571d16533c824bf6b55b8f45b8399945c400fc7ded",
+        "git_blob": "e9cbd6c4ec0f45df432363e1755dbe56c4c8773b",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/review/author-packet/sources/QNC.md",
+        "bytes": 21614,
+        "LF": 275,
+        "CR": 0,
+        "sha256": "c4c86e8562762582e4e76a31d4a8fe3ccdd13d068065d8f1bcf986239a14c3d4",
+        "git_blob": "9b207e2d90bd55c8f1f0a96c383dadfa5dcbf265",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/review/author-packet/sources/screen-peer331-BR.md",
+        "bytes": 20349,
+        "LF": 337,
+        "CR": 0,
+        "sha256": "200a6003b19aadd0e289e9249bb4d76562a4dc86ca2aeb4f573fdaa9e70306af",
+        "git_blob": "fd02042a9b9a10c937295baa60cac8e0521b967d",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/review/author-packet/sources/screen-peer334-LR.md",
+        "bytes": 25519,
+        "LF": 329,
+        "CR": 0,
+        "sha256": "1d1ec7d5b18261b812bd3db0a626be4cbca9e38d0628437e35c4430ed493b5e2",
+        "git_blob": "5fea82be8f215901e9b72fb593cdf442ea06b95b",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/review/author-packet/sources/screen-peer336-QC.md",
+        "bytes": 19619,
+        "LF": 291,
+        "CR": 0,
+        "sha256": "a976ecb4eac120893fc81bd28578e69b46970e88672b1319c3beb1f5bf75db2a",
+        "git_blob": "3d5a3c77059cc8406b4a6f58a8a3bf39e8b3a564",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/review/freeze.json",
+        "bytes": 6121,
+        "LF": 187,
+        "CR": 0,
+        "sha256": "f4fe3fc951d76104de250cd0725a0aa78902d657c8f53a37f6c9ada589056121",
+        "git_blob": "eb36d4f973290cb35189ef63bf96aced14889aa1",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/review/identity-evidence.json",
+        "bytes": 5233,
+        "LF": 155,
+        "CR": 0,
+        "sha256": "fb700bb019b5ad94b4f8f343bf466281a0c1b35c94c961dba6b92449d086cf3c",
+        "git_blob": "af1c8983e6c85fe10550acb184a2d5ed9f9d7581",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/review/read-scope.json",
+        "bytes": 6103,
+        "LF": 165,
+        "CR": 0,
+        "sha256": "2301e74c1ddd07e1358b734f15c827ccd48234c201a74fed64e7e167df373072",
+        "git_blob": "269e7514d10ba7dc11e9169f55993730fe3be93f",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/review/review-degree-sensitive-complete-plane-budget.md",
+        "bytes": 19166,
+        "LF": 149,
+        "CR": 0,
+        "sha256": "1b4efcf603a5c239df686fe6cfd9d6df9c27808149420914861628076988428d",
+        "git_blob": "2ec24a718b0d4ea2fb1f334f20d1de4a08047e63",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/review/reviewer-execution-ledger.md",
+        "bytes": 2728,
+        "LF": 13,
+        "CR": 0,
+        "sha256": "fefded27d268857a6cbff939fd26021238e4c6272f00ad2915035497f30f00ab",
+        "git_blob": "e0f24f6a47fa80d54358173b402d69056936be7d",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/degree-sensitive-complete-plane-budget.md",
+        "bytes": 17758,
+        "LF": 207,
+        "CR": 0,
+        "sha256": "574c1aa4a37de2794c39c5f9d3e4e8d57c5514e9a41e63d248e491d27391b776",
+        "git_blob": "e03862bf098ba4f414cf387299a5711ac0de06b3",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-degree-sensitive-complete-plane-budget.md",
+        "bytes": 19166,
+        "LF": 149,
+        "CR": 0,
+        "sha256": "1b4efcf603a5c239df686fe6cfd9d6df9c27808149420914861628076988428d",
+        "git_blob": "2ec24a718b0d4ea2fb1f334f20d1de4a08047e63",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/core-occupation-publication-receipt.json",
+        "bytes": 263697,
+        "LF": 5809,
+        "CR": 0,
+        "sha256": "0fb26fb9f2470bda9bdc167d4109b46804f41aeccaad0da9587028fb477eb62b",
+        "git_blob": "7defa2fb31dd172b359e72a5805910a484894d77",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/ENTRY.md",
+        "bytes": 100802,
+        "LF": 292,
+        "CR": 0,
+        "sha256": "c62708cbb05ae1f5ed16a017b763cc243e8f1788dc0b29d853271def1ed9a6c9",
+        "git_blob": "472c0a1595fe91b3852c2b45350bfa3a333cd747",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/README.md",
+        "bytes": 307474,
+        "LF": 2848,
+        "CR": 0,
+        "sha256": "8e176baf8663187e3027e0c3804fbe65f40c99bce34da34a4406ba0996732568",
+        "git_blob": "6ea66dda11d6533bb8500ac47a00f21ab46200dc",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md",
+        "bytes": 443178,
+        "LF": 5504,
+        "CR": 0,
+        "sha256": "6b15fba4baea7c9bdbadaa87fcb487427e4321a89c0e7883773ac2cd47d3d137",
+        "git_blob": "f90e69a7d7cecbd499b2609166b59faf12e967e2",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-degree-sensitive-plane-budget-2026-10-09.md",
+        "bytes": 6872,
+        "LF": 109,
+        "CR": 0,
+        "sha256": "c8cf4ca189924526e925ed26c384f7d21b7a60ce4a89e5b488ee75cd8a050a50",
+        "git_blob": "bb9e0a7a31f3c96462923a9e6cacbb4520477ccc",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget-source-audit.md",
+        "bytes": 4023,
+        "LF": 34,
+        "CR": 0,
+        "sha256": "507e2dc39e4d1d208ea7cd05a56863e2a8dc44efffa6aa38db06a819c9e8af91",
+        "git_blob": "39ec057926977405288e9f5f4c95675e57795d74",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/README.md",
+        "bytes": 1353,
+        "LF": 11,
+        "CR": 0,
+        "sha256": "b7ceae76d9f411d2059d5d2151fdc2705ebc6ff033d216b2bc988bc5abddcc44",
+        "git_blob": "b1f15829e5085a89b3db38b35f3ad36330b35374",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/remote-observation.json",
+        "bytes": 14853,
+        "LF": 328,
+        "CR": 0,
+        "sha256": "44a8dce9004f3e7672089836e2b9000c4f503cbba99ccaebbb0612f6beff7063",
+        "git_blob": "db725ca262ede15dda12aa6ff86c0cabee4f8c7e",
+        "exact_full_body_match": true
+      },
+      {
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget-source-manifest.json",
+        "bytes": 27980,
+        "LF": 589,
+        "CR": 0,
+        "sha256": "acd36f1f60dd152acd0b8fcb5b18d14bc3ed09b57fb310cf9857831ce497f65e",
+        "git_blob": "310af28b1c3743fcce3ddb1aec7fde23b2df1b2b",
+        "exact_full_body_match": true
+      }
+    ],
+    "transport_incident": {
+      "batch": "DP",
+      "kind": "readback transport incident",
+      "commit": "193c65493c751d726509ced94a1d6fed3457bd2f",
+      "exec_cell": "192",
+      "verified_batch_0_files": 18,
+      "failed_logical_batch": 1,
+      "first_surfaced_index": 0,
+      "tool": "github_fetch_file",
+      "error": "RemoteProtocolError: Server disconnected without sending a response.",
+      "error_code": "UNKNOWN",
+      "isError": true,
+      "other_response_statuses": "Not retained by the first wrapper before it threw; no count of other successes or failures is claimed.",
+      "ref_mutation": false,
+      "next_action": "Refetch the still-unverified batch in smaller independent read groups; retain and verify exact complete bodies."
+    },
+    "recovery": "The already verified 18 bodies were retained. Both still-unverified batches were freshly read in groups of at most six, then all 30 complete bodies matched their intended identities and exact local bytes."
+  },
+  "frozen_packages": [
+    {
+      "package": "dp-author",
+      "source": "degree-sensitive-plane-budget",
+      "target": "author",
+      "files": 16,
+      "bound_objects": 15,
+      "freeze": {
+        "bytes": 4380,
+        "LF": 132,
+        "CR": 0,
+        "sha256": "e8ff865bdbf1e27bff3f96807125d9dab336614a1060b4e6f9e48a0e54f39aa9",
+        "git_blob": "d27885e020893ab7baa53e4c6b718c2a9998d8a1"
+      },
+      "all_bound_identities_matched": true
+    },
+    {
+      "package": "dp-review",
+      "source": "degree-sensitive-plane-budget-review",
+      "target": "review",
+      "files": 21,
+      "bound_objects": 20,
+      "freeze": {
+        "bytes": 6121,
+        "LF": 187,
+        "CR": 0,
+        "sha256": "f4fe3fc951d76104de250cd0725a0aa78902d657c8f53a37f6c9ada589056121",
+        "git_blob": "eb36d4f973290cb35189ef63bf96aced14889aa1"
+      },
+      "all_bound_identities_matched": true
+    }
+  ],
+  "final_file_identities": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/author/author-execution-ledger.md",
+      "source": "/workspace/scratch/028fc82c1e64/degree-sensitive-plane-budget/author-execution-ledger.md",
+      "role": "exact frozen dp-author",
+      "baseline_blob": null,
+      "bytes": 3107,
+      "LF": 15,
+      "CR": 0,
+      "sha256": "261dc97fe46274137ada1ee722fda5d1ec0e28792385732bf4b7d07a7242977e",
+      "git_blob": "2f3671d33023b6d4236bf6cae6d834eef0df6d1a"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/author/bounded-source-screening.json",
+      "source": "/workspace/scratch/028fc82c1e64/degree-sensitive-plane-budget/bounded-source-screening.json",
+      "role": "exact frozen dp-author",
+      "baseline_blob": null,
+      "bytes": 10749,
+      "LF": 211,
+      "CR": 0,
+      "sha256": "e26168da751412bf9cb489e0ff144db891d6190165416dd98c96f9d9f412480c",
+      "git_blob": "65649a2142d41c1a8836f32240a677bb4d74184c"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/author/degree-sensitive-complete-plane-budget.md",
+      "source": "/workspace/scratch/028fc82c1e64/degree-sensitive-plane-budget/degree-sensitive-complete-plane-budget.md",
+      "role": "exact frozen dp-author",
+      "baseline_blob": null,
+      "bytes": 17758,
+      "LF": 207,
+      "CR": 0,
+      "sha256": "574c1aa4a37de2794c39c5f9d3e4e8d57c5514e9a41e63d248e491d27391b776",
+      "git_blob": "e03862bf098ba4f414cf387299a5711ac0de06b3"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/author/freeze.json",
+      "source": "/workspace/scratch/028fc82c1e64/degree-sensitive-plane-budget/freeze.json",
+      "role": "exact frozen dp-author",
+      "baseline_blob": null,
+      "bytes": 4380,
+      "LF": 132,
+      "CR": 0,
+      "sha256": "e8ff865bdbf1e27bff3f96807125d9dab336614a1060b4e6f9e48a0e54f39aa9",
+      "git_blob": "d27885e020893ab7baa53e4c6b718c2a9998d8a1"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/author/review-request.md",
+      "source": "/workspace/scratch/028fc82c1e64/degree-sensitive-plane-budget/review-request.md",
+      "role": "exact frozen dp-author",
+      "baseline_blob": null,
+      "bytes": 3223,
+      "LF": 18,
+      "CR": 0,
+      "sha256": "0f5864ca28296b8d16686006e2336402273a8894d858768db95a782ac9b2f049",
+      "git_blob": "e854faf9889ada51e3362ca80e2f741a2fdfff57"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/author/screening-raw-acquisition.json",
+      "source": "/workspace/scratch/028fc82c1e64/degree-sensitive-plane-budget/screening-raw-acquisition.json",
+      "role": "exact frozen dp-author",
+      "baseline_blob": null,
+      "bytes": 70073,
+      "LF": 29,
+      "CR": 0,
+      "sha256": "6170220e45cea8965e696d264d2ee1e4266382c84f9879659aafd25d76ffad90",
+      "git_blob": "d67d2cbfd5ec61075adde7d057b85f227e098050"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/author/sources-and-scope.json",
+      "source": "/workspace/scratch/028fc82c1e64/degree-sensitive-plane-budget/sources-and-scope.json",
+      "role": "exact frozen dp-author",
+      "baseline_blob": null,
+      "bytes": 13384,
+      "LF": 263,
+      "CR": 0,
+      "sha256": "f26988589ac55ed890190b7d2863ff35b7c6525448f5e6baacc182a77f22587f",
+      "git_blob": "947d1c16ad6afa1430b0af70c001b086c4bbadd2"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/author/sources/BQ-review.md",
+      "source": "/workspace/scratch/028fc82c1e64/degree-sensitive-plane-budget/sources/BQ-review.md",
+      "role": "exact frozen dp-author",
+      "baseline_blob": null,
+      "bytes": 14241,
+      "LF": 124,
+      "CR": 0,
+      "sha256": "5ec825cecaabf3d6a5d8f0c99db53cfd7e8fd4bf1ace605f1c2ef2f135bb0502",
+      "git_blob": "953b02c19df6e79dadd3d14b938b0630b5b2d9cc"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/author/sources/BQ.md",
+      "source": "/workspace/scratch/028fc82c1e64/degree-sensitive-plane-budget/sources/BQ.md",
+      "role": "exact frozen dp-author",
+      "baseline_blob": null,
+      "bytes": 17285,
+      "LF": 246,
+      "CR": 0,
+      "sha256": "93d43653d4a8732057d090d55be8b85109d047bfc7351f1d44dc60b178713363",
+      "git_blob": "7aa5b80724a8433e5d1f9adab81fc583f498fb87"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/author/sources/PB-review.md",
+      "source": "/workspace/scratch/028fc82c1e64/degree-sensitive-plane-budget/sources/PB-review.md",
+      "role": "exact frozen dp-author",
+      "baseline_blob": null,
+      "bytes": 16218,
+      "LF": 212,
+      "CR": 0,
+      "sha256": "58ca97c0da9dd937860900440e9e0b925e98cdcf40170affc19e4092ef7149d3",
+      "git_blob": "50b7ff386897bb912f391a45d5fb34b86ce708b5"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/author/sources/PB.md",
+      "source": "/workspace/scratch/028fc82c1e64/degree-sensitive-plane-budget/sources/PB.md",
+      "role": "exact frozen dp-author",
+      "baseline_blob": null,
+      "bytes": 16053,
+      "LF": 285,
+      "CR": 0,
+      "sha256": "f029957557de8182400e360af37a82130b7d2dbdb7b8fb1faa4cd20f00e56ef3",
+      "git_blob": "b0a0732cdad0855f2f00da462c664fff03dbfb6b"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/author/sources/QNC-review.md",
+      "source": "/workspace/scratch/028fc82c1e64/degree-sensitive-plane-budget/sources/QNC-review.md",
+      "role": "exact frozen dp-author",
+      "baseline_blob": null,
+      "bytes": 24567,
+      "LF": 173,
+      "CR": 0,
+      "sha256": "4b6d3c004c8cb69fa4cdfc571d16533c824bf6b55b8f45b8399945c400fc7ded",
+      "git_blob": "e9cbd6c4ec0f45df432363e1755dbe56c4c8773b"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/author/sources/QNC.md",
+      "source": "/workspace/scratch/028fc82c1e64/degree-sensitive-plane-budget/sources/QNC.md",
+      "role": "exact frozen dp-author",
+      "baseline_blob": null,
+      "bytes": 21614,
+      "LF": 275,
+      "CR": 0,
+      "sha256": "c4c86e8562762582e4e76a31d4a8fe3ccdd13d068065d8f1bcf986239a14c3d4",
+      "git_blob": "9b207e2d90bd55c8f1f0a96c383dadfa5dcbf265"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/author/sources/screen-peer331-BR.md",
+      "source": "/workspace/scratch/028fc82c1e64/degree-sensitive-plane-budget/sources/screen-peer331-BR.md",
+      "role": "exact frozen dp-author",
+      "baseline_blob": null,
+      "bytes": 20349,
+      "LF": 337,
+      "CR": 0,
+      "sha256": "200a6003b19aadd0e289e9249bb4d76562a4dc86ca2aeb4f573fdaa9e70306af",
+      "git_blob": "fd02042a9b9a10c937295baa60cac8e0521b967d"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/author/sources/screen-peer334-LR.md",
+      "source": "/workspace/scratch/028fc82c1e64/degree-sensitive-plane-budget/sources/screen-peer334-LR.md",
+      "role": "exact frozen dp-author",
+      "baseline_blob": null,
+      "bytes": 25519,
+      "LF": 329,
+      "CR": 0,
+      "sha256": "1d1ec7d5b18261b812bd3db0a626be4cbca9e38d0628437e35c4430ed493b5e2",
+      "git_blob": "5fea82be8f215901e9b72fb593cdf442ea06b95b"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/author/sources/screen-peer336-QC.md",
+      "source": "/workspace/scratch/028fc82c1e64/degree-sensitive-plane-budget/sources/screen-peer336-QC.md",
+      "role": "exact frozen dp-author",
+      "baseline_blob": null,
+      "bytes": 19619,
+      "LF": 291,
+      "CR": 0,
+      "sha256": "a976ecb4eac120893fc81bd28578e69b46970e88672b1319c3beb1f5bf75db2a",
+      "git_blob": "3d5a3c77059cc8406b4a6f58a8a3bf39e8b3a564"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/review/author-packet/author-execution-ledger.md",
+      "source": "/workspace/scratch/028fc82c1e64/degree-sensitive-plane-budget-review/author-packet/author-execution-ledger.md",
+      "role": "exact frozen dp-review",
+      "baseline_blob": null,
+      "bytes": 3107,
+      "LF": 15,
+      "CR": 0,
+      "sha256": "261dc97fe46274137ada1ee722fda5d1ec0e28792385732bf4b7d07a7242977e",
+      "git_blob": "2f3671d33023b6d4236bf6cae6d834eef0df6d1a"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/review/author-packet/bounded-source-screening.json",
+      "source": "/workspace/scratch/028fc82c1e64/degree-sensitive-plane-budget-review/author-packet/bounded-source-screening.json",
+      "role": "exact frozen dp-review",
+      "baseline_blob": null,
+      "bytes": 10749,
+      "LF": 211,
+      "CR": 0,
+      "sha256": "e26168da751412bf9cb489e0ff144db891d6190165416dd98c96f9d9f412480c",
+      "git_blob": "65649a2142d41c1a8836f32240a677bb4d74184c"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/review/author-packet/degree-sensitive-complete-plane-budget.md",
+      "source": "/workspace/scratch/028fc82c1e64/degree-sensitive-plane-budget-review/author-packet/degree-sensitive-complete-plane-budget.md",
+      "role": "exact frozen dp-review",
+      "baseline_blob": null,
+      "bytes": 17758,
+      "LF": 207,
+      "CR": 0,
+      "sha256": "574c1aa4a37de2794c39c5f9d3e4e8d57c5514e9a41e63d248e491d27391b776",
+      "git_blob": "e03862bf098ba4f414cf387299a5711ac0de06b3"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/review/author-packet/freeze.json",
+      "source": "/workspace/scratch/028fc82c1e64/degree-sensitive-plane-budget-review/author-packet/freeze.json",
+      "role": "exact frozen dp-review",
+      "baseline_blob": null,
+      "bytes": 4380,
+      "LF": 132,
+      "CR": 0,
+      "sha256": "e8ff865bdbf1e27bff3f96807125d9dab336614a1060b4e6f9e48a0e54f39aa9",
+      "git_blob": "d27885e020893ab7baa53e4c6b718c2a9998d8a1"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/review/author-packet/review-request.md",
+      "source": "/workspace/scratch/028fc82c1e64/degree-sensitive-plane-budget-review/author-packet/review-request.md",
+      "role": "exact frozen dp-review",
+      "baseline_blob": null,
+      "bytes": 3223,
+      "LF": 18,
+      "CR": 0,
+      "sha256": "0f5864ca28296b8d16686006e2336402273a8894d858768db95a782ac9b2f049",
+      "git_blob": "e854faf9889ada51e3362ca80e2f741a2fdfff57"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/review/author-packet/screening-raw-acquisition.json",
+      "source": "/workspace/scratch/028fc82c1e64/degree-sensitive-plane-budget-review/author-packet/screening-raw-acquisition.json",
+      "role": "exact frozen dp-review",
+      "baseline_blob": null,
+      "bytes": 70073,
+      "LF": 29,
+      "CR": 0,
+      "sha256": "6170220e45cea8965e696d264d2ee1e4266382c84f9879659aafd25d76ffad90",
+      "git_blob": "d67d2cbfd5ec61075adde7d057b85f227e098050"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/review/author-packet/sources-and-scope.json",
+      "source": "/workspace/scratch/028fc82c1e64/degree-sensitive-plane-budget-review/author-packet/sources-and-scope.json",
+      "role": "exact frozen dp-review",
+      "baseline_blob": null,
+      "bytes": 13384,
+      "LF": 263,
+      "CR": 0,
+      "sha256": "f26988589ac55ed890190b7d2863ff35b7c6525448f5e6baacc182a77f22587f",
+      "git_blob": "947d1c16ad6afa1430b0af70c001b086c4bbadd2"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/review/author-packet/sources/BQ-review.md",
+      "source": "/workspace/scratch/028fc82c1e64/degree-sensitive-plane-budget-review/author-packet/sources/BQ-review.md",
+      "role": "exact frozen dp-review",
+      "baseline_blob": null,
+      "bytes": 14241,
+      "LF": 124,
+      "CR": 0,
+      "sha256": "5ec825cecaabf3d6a5d8f0c99db53cfd7e8fd4bf1ace605f1c2ef2f135bb0502",
+      "git_blob": "953b02c19df6e79dadd3d14b938b0630b5b2d9cc"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/review/author-packet/sources/BQ.md",
+      "source": "/workspace/scratch/028fc82c1e64/degree-sensitive-plane-budget-review/author-packet/sources/BQ.md",
+      "role": "exact frozen dp-review",
+      "baseline_blob": null,
+      "bytes": 17285,
+      "LF": 246,
+      "CR": 0,
+      "sha256": "93d43653d4a8732057d090d55be8b85109d047bfc7351f1d44dc60b178713363",
+      "git_blob": "7aa5b80724a8433e5d1f9adab81fc583f498fb87"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/review/author-packet/sources/PB-review.md",
+      "source": "/workspace/scratch/028fc82c1e64/degree-sensitive-plane-budget-review/author-packet/sources/PB-review.md",
+      "role": "exact frozen dp-review",
+      "baseline_blob": null,
+      "bytes": 16218,
+      "LF": 212,
+      "CR": 0,
+      "sha256": "58ca97c0da9dd937860900440e9e0b925e98cdcf40170affc19e4092ef7149d3",
+      "git_blob": "50b7ff386897bb912f391a45d5fb34b86ce708b5"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/review/author-packet/sources/PB.md",
+      "source": "/workspace/scratch/028fc82c1e64/degree-sensitive-plane-budget-review/author-packet/sources/PB.md",
+      "role": "exact frozen dp-review",
+      "baseline_blob": null,
+      "bytes": 16053,
+      "LF": 285,
+      "CR": 0,
+      "sha256": "f029957557de8182400e360af37a82130b7d2dbdb7b8fb1faa4cd20f00e56ef3",
+      "git_blob": "b0a0732cdad0855f2f00da462c664fff03dbfb6b"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/review/author-packet/sources/QNC-review.md",
+      "source": "/workspace/scratch/028fc82c1e64/degree-sensitive-plane-budget-review/author-packet/sources/QNC-review.md",
+      "role": "exact frozen dp-review",
+      "baseline_blob": null,
+      "bytes": 24567,
+      "LF": 173,
+      "CR": 0,
+      "sha256": "4b6d3c004c8cb69fa4cdfc571d16533c824bf6b55b8f45b8399945c400fc7ded",
+      "git_blob": "e9cbd6c4ec0f45df432363e1755dbe56c4c8773b"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/review/author-packet/sources/QNC.md",
+      "source": "/workspace/scratch/028fc82c1e64/degree-sensitive-plane-budget-review/author-packet/sources/QNC.md",
+      "role": "exact frozen dp-review",
+      "baseline_blob": null,
+      "bytes": 21614,
+      "LF": 275,
+      "CR": 0,
+      "sha256": "c4c86e8562762582e4e76a31d4a8fe3ccdd13d068065d8f1bcf986239a14c3d4",
+      "git_blob": "9b207e2d90bd55c8f1f0a96c383dadfa5dcbf265"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/review/author-packet/sources/screen-peer331-BR.md",
+      "source": "/workspace/scratch/028fc82c1e64/degree-sensitive-plane-budget-review/author-packet/sources/screen-peer331-BR.md",
+      "role": "exact frozen dp-review",
+      "baseline_blob": null,
+      "bytes": 20349,
+      "LF": 337,
+      "CR": 0,
+      "sha256": "200a6003b19aadd0e289e9249bb4d76562a4dc86ca2aeb4f573fdaa9e70306af",
+      "git_blob": "fd02042a9b9a10c937295baa60cac8e0521b967d"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/review/author-packet/sources/screen-peer334-LR.md",
+      "source": "/workspace/scratch/028fc82c1e64/degree-sensitive-plane-budget-review/author-packet/sources/screen-peer334-LR.md",
+      "role": "exact frozen dp-review",
+      "baseline_blob": null,
+      "bytes": 25519,
+      "LF": 329,
+      "CR": 0,
+      "sha256": "1d1ec7d5b18261b812bd3db0a626be4cbca9e38d0628437e35c4430ed493b5e2",
+      "git_blob": "5fea82be8f215901e9b72fb593cdf442ea06b95b"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/review/author-packet/sources/screen-peer336-QC.md",
+      "source": "/workspace/scratch/028fc82c1e64/degree-sensitive-plane-budget-review/author-packet/sources/screen-peer336-QC.md",
+      "role": "exact frozen dp-review",
+      "baseline_blob": null,
+      "bytes": 19619,
+      "LF": 291,
+      "CR": 0,
+      "sha256": "a976ecb4eac120893fc81bd28578e69b46970e88672b1319c3beb1f5bf75db2a",
+      "git_blob": "3d5a3c77059cc8406b4a6f58a8a3bf39e8b3a564"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/review/freeze.json",
+      "source": "/workspace/scratch/028fc82c1e64/degree-sensitive-plane-budget-review/freeze.json",
+      "role": "exact frozen dp-review",
+      "baseline_blob": null,
+      "bytes": 6121,
+      "LF": 187,
+      "CR": 0,
+      "sha256": "f4fe3fc951d76104de250cd0725a0aa78902d657c8f53a37f6c9ada589056121",
+      "git_blob": "eb36d4f973290cb35189ef63bf96aced14889aa1"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/review/identity-evidence.json",
+      "source": "/workspace/scratch/028fc82c1e64/degree-sensitive-plane-budget-review/identity-evidence.json",
+      "role": "exact frozen dp-review",
+      "baseline_blob": null,
+      "bytes": 5233,
+      "LF": 155,
+      "CR": 0,
+      "sha256": "fb700bb019b5ad94b4f8f343bf466281a0c1b35c94c961dba6b92449d086cf3c",
+      "git_blob": "af1c8983e6c85fe10550acb184a2d5ed9f9d7581"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/review/read-scope.json",
+      "source": "/workspace/scratch/028fc82c1e64/degree-sensitive-plane-budget-review/read-scope.json",
+      "role": "exact frozen dp-review",
+      "baseline_blob": null,
+      "bytes": 6103,
+      "LF": 165,
+      "CR": 0,
+      "sha256": "2301e74c1ddd07e1358b734f15c827ccd48234c201a74fed64e7e167df373072",
+      "git_blob": "269e7514d10ba7dc11e9169f55993730fe3be93f"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/review/review-degree-sensitive-complete-plane-budget.md",
+      "source": "/workspace/scratch/028fc82c1e64/degree-sensitive-plane-budget-review/review-degree-sensitive-complete-plane-budget.md",
+      "role": "exact frozen dp-review",
+      "baseline_blob": null,
+      "bytes": 19166,
+      "LF": 149,
+      "CR": 0,
+      "sha256": "1b4efcf603a5c239df686fe6cfd9d6df9c27808149420914861628076988428d",
+      "git_blob": "2ec24a718b0d4ea2fb1f334f20d1de4a08047e63"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/review/reviewer-execution-ledger.md",
+      "source": "/workspace/scratch/028fc82c1e64/degree-sensitive-plane-budget-review/reviewer-execution-ledger.md",
+      "role": "exact frozen dp-review",
+      "baseline_blob": null,
+      "bytes": 2728,
+      "LF": 13,
+      "CR": 0,
+      "sha256": "fefded27d268857a6cbff939fd26021238e4c6272f00ad2915035497f30f00ab",
+      "git_blob": "e0f24f6a47fa80d54358173b402d69056936be7d"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/degree-sensitive-complete-plane-budget.md",
+      "source": "/workspace/scratch/028fc82c1e64/degree-sensitive-plane-budget/degree-sensitive-complete-plane-budget.md",
+      "role": "exact adopted main or complete nonauthor review; no canonical rewrite",
+      "baseline_blob": null,
+      "bytes": 17758,
+      "LF": 207,
+      "CR": 0,
+      "sha256": "574c1aa4a37de2794c39c5f9d3e4e8d57c5514e9a41e63d248e491d27391b776",
+      "git_blob": "e03862bf098ba4f414cf387299a5711ac0de06b3"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-degree-sensitive-complete-plane-budget.md",
+      "source": "/workspace/scratch/028fc82c1e64/degree-sensitive-plane-budget-review/review-degree-sensitive-complete-plane-budget.md",
+      "role": "exact adopted main or complete nonauthor review; no canonical rewrite",
+      "baseline_blob": null,
+      "bytes": 19166,
+      "LF": 149,
+      "CR": 0,
+      "sha256": "1b4efcf603a5c239df686fe6cfd9d6df9c27808149420914861628076988428d",
+      "git_blob": "2ec24a718b0d4ea2fb1f334f20d1de4a08047e63"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/core-occupation-publication-receipt.json",
+      "source": "/workspace/scratch/028fc82c1e64/core-occupation-publication-receipt.json",
+      "role": "actual CP/KR/CO commit, successful conditional CAS and all 209 immutable complete-body matches",
+      "baseline_blob": null,
+      "bytes": 263697,
+      "LF": 5809,
+      "CR": 0,
+      "sha256": "0fb26fb9f2470bda9bdc167d4109b46804f41aeccaad0da9587028fb477eb62b",
+      "git_blob": "7defa2fb31dd172b359e72a5805910a484894d77"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/ENTRY.md",
+      "source": "pure insertion into current own102-preserving remote navigation",
+      "role": "navigation pure insertion",
+      "baseline_blob": "f3778405027bbdf61cfe54eb74b1c4322d8ca880",
+      "bytes": 100802,
+      "LF": 292,
+      "CR": 0,
+      "sha256": "c62708cbb05ae1f5ed16a017b763cc243e8f1788dc0b29d853271def1ed9a6c9",
+      "git_blob": "472c0a1595fe91b3852c2b45350bfa3a333cd747"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/README.md",
+      "source": "pure insertion into current own102-preserving remote navigation",
+      "role": "navigation pure insertion",
+      "baseline_blob": "1610cb76cf4264d375cc7d5769ceb5b91ae90e9d",
+      "bytes": 307474,
+      "LF": 2848,
+      "CR": 0,
+      "sha256": "8e176baf8663187e3027e0c3804fbe65f40c99bce34da34a4406ba0996732568",
+      "git_blob": "6ea66dda11d6533bb8500ac47a00f21ab46200dc"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md",
+      "source": "pure insertion into current own102-preserving remote navigation",
+      "role": "navigation pure insertion",
+      "baseline_blob": "6c83138c0359d5361ade3de2263011e6fb026079",
+      "bytes": 443178,
+      "LF": 5504,
+      "CR": 0,
+      "sha256": "6b15fba4baea7c9bdbadaa87fcb487427e4321a89c0e7883773ac2cd47d3d137",
+      "git_blob": "f90e69a7d7cecbd499b2609166b59faf12e967e2"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-degree-sensitive-plane-budget-2026-10-09.md",
+      "source": "root adoption and bounded source/publication evidence",
+      "role": "editorial adoption or exact read-only evidence",
+      "baseline_blob": null,
+      "bytes": 6872,
+      "LF": 109,
+      "CR": 0,
+      "sha256": "c8cf4ca189924526e925ed26c384f7d21b7a60ce4a89e5b488ee75cd8a050a50",
+      "git_blob": "bb9e0a7a31f3c96462923a9e6cacbb4520477ccc"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget-source-audit.md",
+      "source": "root adoption and bounded source/publication evidence",
+      "role": "editorial adoption or exact read-only evidence",
+      "baseline_blob": null,
+      "bytes": 4023,
+      "LF": 34,
+      "CR": 0,
+      "sha256": "507e2dc39e4d1d208ea7cd05a56863e2a8dc44efffa6aa38db06a819c9e8af91",
+      "git_blob": "39ec057926977405288e9f5f4c95675e57795d74"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/README.md",
+      "source": "root adoption and bounded source/publication evidence",
+      "role": "editorial adoption or exact read-only evidence",
+      "baseline_blob": null,
+      "bytes": 1353,
+      "LF": 11,
+      "CR": 0,
+      "sha256": "b7ceae76d9f411d2059d5d2151fdc2705ebc6ff033d216b2bc988bc5abddcc44",
+      "git_blob": "b1f15829e5085a89b3db38b35f3ad36330b35374"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/remote-observation.json",
+      "source": "root adoption and bounded source/publication evidence",
+      "role": "editorial adoption or exact read-only evidence",
+      "baseline_blob": null,
+      "bytes": 14853,
+      "LF": 328,
+      "CR": 0,
+      "sha256": "44a8dce9004f3e7672089836e2b9000c4f503cbba99ccaebbb0612f6beff7063",
+      "git_blob": "db725ca262ede15dda12aa6ff86c0cabee4f8c7e"
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget-source-manifest.json",
+      "source": "root complete adoption manifest",
+      "role": "source and scope manifest",
+      "baseline_blob": null,
+      "bytes": 27980,
+      "LF": 589,
+      "CR": 0,
+      "sha256": "acd36f1f60dd152acd0b8fcb5b18d14bc3ed09b57fb310cf9857831ce497f65e",
+      "git_blob": "310af28b1c3743fcce3ddb1aec7fde23b2df1b2b"
+    }
+  ],
+  "navigation_insertions": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/ENTRY.md",
+      "insertion": "DP 接续采用[完整平面商预算](work/degree-sensitive-complete-plane-budget.md)及[完整非作者审稿](work/review-degree-sensitive-complete-plane-budget.md)：保留 QNC 次数小因子，得到 Jo≤A1(S2/R²)exp(A0x)、Je≤qJo，严格预算扩大到 S2=o(L²√(log R/log(2+L)))，并给精确对数端点。仅原 SQ 选定尺度，独立 q≤q0 条件及真实商保留；原全实唯一非高斯共形目标仍 OPEN。作者 transport_review，审稿 new_unit_intake，PASS 零必改；两冻结包37件、两规范正文逐字采用。[报告](output/continuation-degree-sensitive-plane-budget-2026-10-09.md)、[审计](input/degree-sensitive-plane-budget-source-audit.md)、[清单](input/degree-sensitive-plane-budget-source-manifest.json)、[CP/KR/CO 实际回执](input/degree-sensitive-plane-budget/core-occupation-publication-receipt.json)。所有并发及旧叶完整保留。\n\n",
+      "index": 344,
+      "actual_parent": "6fb14be0eb785d12b05c69701c805ce665f4586e",
+      "before": {
+        "bytes": 99897,
+        "LF": 290,
+        "CR": 0,
+        "sha256": "9091f23c1f93eb97d71d04c6ce7691fe07a6ef0f7dbb774c6ba7074206be7f65",
+        "git_blob": "f3778405027bbdf61cfe54eb74b1c4322d8ca880"
+      },
+      "after": {
+        "bytes": 100802,
+        "LF": 292,
+        "CR": 0,
+        "sha256": "c62708cbb05ae1f5ed16a017b763cc243e8f1788dc0b29d853271def1ed9a6c9",
+        "git_blob": "472c0a1595fe91b3852c2b45350bfa3a333cd747"
+      },
+      "inverse_exact": true,
+      "local_matches_last_verified_native_body": true,
+      "all_current_remote_bytes_preserved": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/README.md",
+      "insertion": "## DP 接续：次数压缩扩大完整平面预算\n\n[DP](work/degree-sensitive-complete-plane-budget.md)和[完整审稿](work/review-degree-sensitive-complete-plane-budget.md)组合 QNC 的小次数因子与 PB 全高度 bubble，保留实际完整商，得到 \\(\\mathcal J_o\\le A_1(S_2/R^2)e^{A_0x}\\)、\\(\\mathcal J_e\\le q\\mathcal J_o\\)。令 \\(\\mathfrak D=R^4\\log(2+L)/L^4\\)，展示上界的精确消失条件为 \\(2A_0x+\\log x-\\log\\mathfrak D\\to-\\infty\\)，另须 \\(q\\le q_0\\)。严格预算 \\(S_2=o(L^2\\sqrt{\\log R/\\log(2+L)})\\) 给两商 \\(R^{-1+o(1)}\\)；条件性上端 \\(L\\asymp\\sqrt R\\) 还容许足够小固定 \\(\\epsilon\\) 的 \\(S_2\\le\\epsilon R\\)。\n\n仅原 SQ 选定空间列表；完整平面可以重复、任意高度，元数据独立性保留。无新幂律、全实空间推广、WA0 或正幅度结论。作者 transport_review，完整非作者审稿 new_unit_intake，PASS 零必改；两冻结包37件与两规范正文逐字采用。[报告](output/continuation-degree-sensitive-plane-budget-2026-10-09.md)、[审计](input/degree-sensitive-plane-budget-source-audit.md)、[清单](input/degree-sensitive-plane-budget-source-manifest.json)、[来源包](input/degree-sensitive-plane-budget/README.md)、[CP/KR/CO 实际成功回执](input/degree-sensitive-plane-budget/core-occupation-publication-receipt.json)。同 unit batch102 已在准备父中，全部并发正文和原导航保留。原始非高斯共形极限仍 OPEN。\n\n",
+      "index": 855,
+      "actual_parent": "6fb14be0eb785d12b05c69701c805ce665f4586e",
+      "before": {
+        "bytes": 306016,
+        "LF": 2842,
+        "CR": 0,
+        "sha256": "3e51ac12b8c4d1148844fc8c0c269cd2a90244d8b7a8cd8db27389d5f4cfc8e4",
+        "git_blob": "1610cb76cf4264d375cc7d5769ceb5b91ae90e9d"
+      },
+      "after": {
+        "bytes": 307474,
+        "LF": 2848,
+        "CR": 0,
+        "sha256": "8e176baf8663187e3027e0c3804fbe65f40c99bce34da34a4406ba0996732568",
+        "git_blob": "6ea66dda11d6533bb8500ac47a00f21ab46200dc"
+      },
+      "inverse_exact": true,
+      "local_matches_last_verified_native_body": true,
+      "all_current_remote_bytes_preserved": true
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md",
+      "insertion": "## DP 接续：次数压缩扩大完整平面预算\n\n[DP](../work/degree-sensitive-complete-plane-budget.md)和[完整审稿](../work/review-degree-sensitive-complete-plane-budget.md)组合 QNC 的小次数因子与 PB 全高度 bubble，保留实际完整商，得到 \\(\\mathcal J_o\\le A_1(S_2/R^2)e^{A_0x}\\)、\\(\\mathcal J_e\\le q\\mathcal J_o\\)。令 \\(\\mathfrak D=R^4\\log(2+L)/L^4\\)，展示上界的精确消失条件为 \\(2A_0x+\\log x-\\log\\mathfrak D\\to-\\infty\\)，另须 \\(q\\le q_0\\)。严格预算 \\(S_2=o(L^2\\sqrt{\\log R/\\log(2+L)})\\) 给两商 \\(R^{-1+o(1)}\\)；条件性上端 \\(L\\asymp\\sqrt R\\) 还容许足够小固定 \\(\\epsilon\\) 的 \\(S_2\\le\\epsilon R\\)。\n\n仅原 SQ 选定空间列表；完整平面可以重复、任意高度，元数据独立性保留。无新幂律、全实空间推广、WA0 或正幅度结论。作者 transport_review，完整非作者审稿 new_unit_intake，PASS 零必改；两冻结包37件与两规范正文逐字采用。[报告](continuation-degree-sensitive-plane-budget-2026-10-09.md)、[审计](../input/degree-sensitive-plane-budget-source-audit.md)、[清单](../input/degree-sensitive-plane-budget-source-manifest.json)、[来源包](../input/degree-sensitive-plane-budget/README.md)、[CP/KR/CO 实际成功回执](../input/degree-sensitive-plane-budget/core-occupation-publication-receipt.json)。同 unit batch102 已在准备父中，全部并发正文和原导航保留。原始非高斯共形极限仍 OPEN。\n\n",
+      "index": 294,
+      "actual_parent": "6fb14be0eb785d12b05c69701c805ce665f4586e",
+      "before": {
+        "bytes": 441709,
+        "LF": 5498,
+        "CR": 0,
+        "sha256": "438058bde5162ed3a247381b31d7da861d128b9395aff505d267ae4b2e4269ff",
+        "git_blob": "6c83138c0359d5361ade3de2263011e6fb026079"
+      },
+      "after": {
+        "bytes": 443178,
+        "LF": 5504,
+        "CR": 0,
+        "sha256": "6b15fba4baea7c9bdbadaa87fcb487427e4321a89c0e7883773ac2cd47d3d137",
+        "git_blob": "f90e69a7d7cecbd499b2609166b59faf12e967e2"
+      },
+      "inverse_exact": true,
+      "local_matches_last_verified_native_body": true,
+      "all_current_remote_bytes_preserved": true
+    }
+  ],
+  "actual_blob_creation_log": {
+    "path": "dp-plane-blob-upload-0.json",
+    "identity": {
+      "bytes": 11944,
+      "LF": 401,
+      "CR": 0,
+      "sha256": "930dc7cb159b4da42e10180bf4274ccece3c5e39d6fac986349af4e3b5a7bef7",
+      "git_blob": "bbc7e0bea538056473330676ac03ef57f4ce12b4"
+    },
+    "records": [
+      {
+        "index": 0,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/author/author-execution-ledger.md",
+        "expected_sha": "2f3671d33023b6d4236bf6cae6d834eef0df6d1a",
+        "returned_sha": "2f3671d33023b6d4236bf6cae6d834eef0df6d1a",
+        "exact": true,
+        "tool_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Action completed."
+            }
+          ],
+          "structuredContent": {
+            "sha": "2f3671d33023b6d4236bf6cae6d834eef0df6d1a"
+          },
+          "isError": false
+        }
+      },
+      {
+        "index": 1,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/author/bounded-source-screening.json",
+        "expected_sha": "65649a2142d41c1a8836f32240a677bb4d74184c",
+        "returned_sha": "65649a2142d41c1a8836f32240a677bb4d74184c",
+        "exact": true,
+        "tool_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Action completed."
+            }
+          ],
+          "structuredContent": {
+            "sha": "65649a2142d41c1a8836f32240a677bb4d74184c"
+          },
+          "isError": false
+        }
+      },
+      {
+        "index": 2,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/author/degree-sensitive-complete-plane-budget.md",
+        "expected_sha": "e03862bf098ba4f414cf387299a5711ac0de06b3",
+        "returned_sha": "e03862bf098ba4f414cf387299a5711ac0de06b3",
+        "exact": true,
+        "tool_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Action completed."
+            }
+          ],
+          "structuredContent": {
+            "sha": "e03862bf098ba4f414cf387299a5711ac0de06b3"
+          },
+          "isError": false
+        }
+      },
+      {
+        "index": 3,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/author/freeze.json",
+        "expected_sha": "d27885e020893ab7baa53e4c6b718c2a9998d8a1",
+        "returned_sha": "d27885e020893ab7baa53e4c6b718c2a9998d8a1",
+        "exact": true,
+        "tool_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Action completed."
+            }
+          ],
+          "structuredContent": {
+            "sha": "d27885e020893ab7baa53e4c6b718c2a9998d8a1"
+          },
+          "isError": false
+        }
+      },
+      {
+        "index": 4,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/author/review-request.md",
+        "expected_sha": "e854faf9889ada51e3362ca80e2f741a2fdfff57",
+        "returned_sha": "e854faf9889ada51e3362ca80e2f741a2fdfff57",
+        "exact": true,
+        "tool_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Action completed."
+            }
+          ],
+          "structuredContent": {
+            "sha": "e854faf9889ada51e3362ca80e2f741a2fdfff57"
+          },
+          "isError": false
+        }
+      },
+      {
+        "index": 5,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/author/screening-raw-acquisition.json",
+        "expected_sha": "d67d2cbfd5ec61075adde7d057b85f227e098050",
+        "returned_sha": "d67d2cbfd5ec61075adde7d057b85f227e098050",
+        "exact": true,
+        "tool_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Action completed."
+            }
+          ],
+          "structuredContent": {
+            "sha": "d67d2cbfd5ec61075adde7d057b85f227e098050"
+          },
+          "isError": false
+        }
+      },
+      {
+        "index": 6,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/author/sources-and-scope.json",
+        "expected_sha": "947d1c16ad6afa1430b0af70c001b086c4bbadd2",
+        "returned_sha": "947d1c16ad6afa1430b0af70c001b086c4bbadd2",
+        "exact": true,
+        "tool_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Action completed."
+            }
+          ],
+          "structuredContent": {
+            "sha": "947d1c16ad6afa1430b0af70c001b086c4bbadd2"
+          },
+          "isError": false
+        }
+      },
+      {
+        "index": 7,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/review/freeze.json",
+        "expected_sha": "eb36d4f973290cb35189ef63bf96aced14889aa1",
+        "returned_sha": "eb36d4f973290cb35189ef63bf96aced14889aa1",
+        "exact": true,
+        "tool_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Action completed."
+            }
+          ],
+          "structuredContent": {
+            "sha": "eb36d4f973290cb35189ef63bf96aced14889aa1"
+          },
+          "isError": false
+        }
+      },
+      {
+        "index": 8,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/review/identity-evidence.json",
+        "expected_sha": "af1c8983e6c85fe10550acb184a2d5ed9f9d7581",
+        "returned_sha": "af1c8983e6c85fe10550acb184a2d5ed9f9d7581",
+        "exact": true,
+        "tool_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Action completed."
+            }
+          ],
+          "structuredContent": {
+            "sha": "af1c8983e6c85fe10550acb184a2d5ed9f9d7581"
+          },
+          "isError": false
+        }
+      },
+      {
+        "index": 9,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/review/read-scope.json",
+        "expected_sha": "269e7514d10ba7dc11e9169f55993730fe3be93f",
+        "returned_sha": "269e7514d10ba7dc11e9169f55993730fe3be93f",
+        "exact": true,
+        "tool_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Action completed."
+            }
+          ],
+          "structuredContent": {
+            "sha": "269e7514d10ba7dc11e9169f55993730fe3be93f"
+          },
+          "isError": false
+        }
+      },
+      {
+        "index": 10,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/review/review-degree-sensitive-complete-plane-budget.md",
+        "expected_sha": "2ec24a718b0d4ea2fb1f334f20d1de4a08047e63",
+        "returned_sha": "2ec24a718b0d4ea2fb1f334f20d1de4a08047e63",
+        "exact": true,
+        "tool_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Action completed."
+            }
+          ],
+          "structuredContent": {
+            "sha": "2ec24a718b0d4ea2fb1f334f20d1de4a08047e63"
+          },
+          "isError": false
+        }
+      },
+      {
+        "index": 11,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/review/reviewer-execution-ledger.md",
+        "expected_sha": "e0f24f6a47fa80d54358173b402d69056936be7d",
+        "returned_sha": "e0f24f6a47fa80d54358173b402d69056936be7d",
+        "exact": true,
+        "tool_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Action completed."
+            }
+          ],
+          "structuredContent": {
+            "sha": "e0f24f6a47fa80d54358173b402d69056936be7d"
+          },
+          "isError": false
+        }
+      },
+      {
+        "index": 12,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/core-occupation-publication-receipt.json",
+        "expected_sha": "7defa2fb31dd172b359e72a5805910a484894d77",
+        "returned_sha": "7defa2fb31dd172b359e72a5805910a484894d77",
+        "exact": true,
+        "tool_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Action completed."
+            }
+          ],
+          "structuredContent": {
+            "sha": "7defa2fb31dd172b359e72a5805910a484894d77"
+          },
+          "isError": false
+        }
+      },
+      {
+        "index": 13,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/ENTRY.md",
+        "expected_sha": "472c0a1595fe91b3852c2b45350bfa3a333cd747",
+        "returned_sha": "472c0a1595fe91b3852c2b45350bfa3a333cd747",
+        "exact": true,
+        "tool_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Action completed."
+            }
+          ],
+          "structuredContent": {
+            "sha": "472c0a1595fe91b3852c2b45350bfa3a333cd747"
+          },
+          "isError": false
+        }
+      },
+      {
+        "index": 14,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/README.md",
+        "expected_sha": "6ea66dda11d6533bb8500ac47a00f21ab46200dc",
+        "returned_sha": "6ea66dda11d6533bb8500ac47a00f21ab46200dc",
+        "exact": true,
+        "tool_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Action completed."
+            }
+          ],
+          "structuredContent": {
+            "sha": "6ea66dda11d6533bb8500ac47a00f21ab46200dc"
+          },
+          "isError": false
+        }
+      },
+      {
+        "index": 15,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md",
+        "expected_sha": "f90e69a7d7cecbd499b2609166b59faf12e967e2",
+        "returned_sha": "f90e69a7d7cecbd499b2609166b59faf12e967e2",
+        "exact": true,
+        "tool_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Action completed."
+            }
+          ],
+          "structuredContent": {
+            "sha": "f90e69a7d7cecbd499b2609166b59faf12e967e2"
+          },
+          "isError": false
+        }
+      },
+      {
+        "index": 16,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-degree-sensitive-plane-budget-2026-10-09.md",
+        "expected_sha": "bb9e0a7a31f3c96462923a9e6cacbb4520477ccc",
+        "returned_sha": "bb9e0a7a31f3c96462923a9e6cacbb4520477ccc",
+        "exact": true,
+        "tool_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Action completed."
+            }
+          ],
+          "structuredContent": {
+            "sha": "bb9e0a7a31f3c96462923a9e6cacbb4520477ccc"
+          },
+          "isError": false
+        }
+      },
+      {
+        "index": 17,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget-source-audit.md",
+        "expected_sha": "39ec057926977405288e9f5f4c95675e57795d74",
+        "returned_sha": "39ec057926977405288e9f5f4c95675e57795d74",
+        "exact": true,
+        "tool_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Action completed."
+            }
+          ],
+          "structuredContent": {
+            "sha": "39ec057926977405288e9f5f4c95675e57795d74"
+          },
+          "isError": false
+        }
+      },
+      {
+        "index": 18,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/README.md",
+        "expected_sha": "b1f15829e5085a89b3db38b35f3ad36330b35374",
+        "returned_sha": "b1f15829e5085a89b3db38b35f3ad36330b35374",
+        "exact": true,
+        "tool_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Action completed."
+            }
+          ],
+          "structuredContent": {
+            "sha": "b1f15829e5085a89b3db38b35f3ad36330b35374"
+          },
+          "isError": false
+        }
+      },
+      {
+        "index": 19,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget/remote-observation.json",
+        "expected_sha": "db725ca262ede15dda12aa6ff86c0cabee4f8c7e",
+        "returned_sha": "db725ca262ede15dda12aa6ff86c0cabee4f8c7e",
+        "exact": true,
+        "tool_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Action completed."
+            }
+          ],
+          "structuredContent": {
+            "sha": "db725ca262ede15dda12aa6ff86c0cabee4f8c7e"
+          },
+          "isError": false
+        }
+      },
+      {
+        "index": 20,
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/degree-sensitive-plane-budget-source-manifest.json",
+        "expected_sha": "310af28b1c3743fcce3ddb1aec7fde23b2df1b2b",
+        "returned_sha": "310af28b1c3743fcce3ddb1aec7fde23b2df1b2b",
+        "exact": true,
+        "tool_result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Action completed."
+            }
+          ],
+          "structuredContent": {
+            "sha": "310af28b1c3743fcce3ddb1aec7fde23b2df1b2b"
+          },
+          "isError": false
+        }
+      }
+    ]
+  },
+  "preparations": {
+    "initial_parent": "6fb14be0eb785d12b05c69701c805ce665f4586e",
+    "final_actual_parent": "0e618aac9bc9d9567b46f627d9ea60d309b55c55",
+    "ref_update_calls": 1,
+    "confirmed_successful_ref_updates": 1,
+    "ref_update_error_results": 0,
+    "force_pushes": 0,
+    "target_conflicts": 0,
+    "navigation_rewrites_after_initial_insertion": 0,
+    "body_changes_after_upload": 0,
+    "all_created_blobs_used_in_final_tree": true,
+    "concurrency": "Initial fixed navigation already included same-unit batch102. A peer 3.3.5 publication was the actual CAS parent; every undeclared leaf and every existing navigation byte was preserved. A later main head is recorded after readback without a backend-stop claim."
+  },
+  "next_work": "Complete source reception and independent review for CK/UG, advance the new linear finite-deletion geometry and remaining native KL payments. Original pure-power non-Gaussian conformal-limit problem remains OPEN."
+}
