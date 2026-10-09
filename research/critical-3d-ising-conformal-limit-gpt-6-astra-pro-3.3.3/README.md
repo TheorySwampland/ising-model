@@ -8,6 +8,16 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## SR 接续：原选尺度的 retained 前缀与 proper-Q 全固定阶根矩
+
+[SRP-v2](work/selected-scale-high-correlation-and-retained-prefixes.md)/[root完整同票独审](work/review-selected-scale-high-correlation-and-retained-prefixes.md)在原SD E_(1/2)上把HC mark边缘与SUI5/2 envelope结合，支付high-G mark fee Cδ^((1−ζ)/5)；SIE原bounded sector在小δ下精确避开bad mark。旧FD源平方费用保留，故SNC/LH正late response和minimal source-hit可留在同一原retained test上，含原ordinary completion/overshoot与LC14全实clock尾及空间出口限制。原P终端仍有min(m,Kδ)预算；这不是native正下界，P46附加target-ball mask/逆源/选后spin仍未付。
+
+[QBT129/CMT130限定接入](input/retained-selected-prefixes-and-proper-q-root-moments/own129-130-intake/intake.md)绑定实际2b1af5fd/truebbfa183b、12固定GET和1042 distinct全文LF。QBT保留RUI已先支付square UI的A1修订史；CMT在同固定H_A用分离偶环与逐样本重复吸收去掉旧QOM全固定阶矩logR损失，付同proper-Q加权clock矩及Cδ^(1−alpha)有界终端费。0新review票，不据此推E∩H、P完成转换或selected-spin一致。
+
+SRP作者foundation；root32件独立旧prep在候选前先冻，完整v1/v2各214LF/19式/十请求，最终124LF审稿。一次selector归属必改经独立v2两literal/+47B/0LF解决，数学公式不变，同一票；root采用433LF主审/intake不添票或继承祖先阅读。139原生件、2canonical与上一PF真实回执先逐字归档。实际15:28:54 UTC preparation为2468e906/true58aa511a，14583叶，PF后零变化；未知旧后台停机状态保留，所有未声明叶按实际fresh父树保护。
+
+见[报告](output/continuation-retained-selected-prefixes-and-proper-q-root-moments-2026-10-09.md)、[审计](input/retained-selected-prefixes-and-proper-q-root-moments-source-audit.md)、[清单](input/retained-selected-prefixes-and-proper-q-root-moments-source-manifest.json)、[原件目录](input/retained-selected-prefixes-and-proper-q-root-moments/README.md)。原固定纯幂、全实唯一非Gaussian共形目标OPEN。
+
 ## PF 接续：根星源通量与相对 pin 余项
 
 [RF](work/pinned-root-source-flux-and-whole-defect-boundary.md)/[完整审稿](work/review-pinned-root-source-flux-and-whole-defect-boundary.md)保留原Gaussian源、方差、全部有序碰撞标记和旧pin分解，支付t=(DT)/V²的全实O(1/r)积分尾及有限终点恒等式；t不是Dη，原负归一化与完整pin共同drift仍保留。
