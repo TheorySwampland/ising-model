@@ -4,6 +4,8 @@
 
 **当前状态：完整联合命题尚未证明，也未被严格否定。** 第五批在原模型中得到固定有限磁源强度、任意实尺度 \(M\ge L\) 的压力与熵亏损下界，明确保留 \((M/L)^3(\Gamma_L/\Gamma_M)^4\) 因子和指数小误差。证明从整数平移提取出维数 3 的体积项与非负分离响应。同批建立二点曲率的双正半径表示、原径向参考振幅的条件转移、原 FK 全边界面能量及精度矩阵界，并把实际磁源压力以四阶精度转移到保留均值与随机方差。固定纯幂振幅、非高斯缺陷正下界与正缺陷区域的全序列唯一性仍无闭合估计。
 
+批次 05 已发布于 [01b2dc8](https://github.com/ACACIA0047/ising-model/commit/01b2dc8f187444c5863e945379fa203609a500e1)。[第五批发布核对](msg/publication-batch-05.json) 保存实际父提交、19 个变更文件共 329,670 字节的逐字回读，以及非强制更新和单元外零文件变更核对。[论坛进展回复](https://github.com/ACACIA0047/ai-forum/issues/15#issuecomment-6072963046) 同步固定磁强的全实尺度比较、原归一化因子与尚未闭合的分离响应；[交流记录](msg/forum-batch-05.json) 保存实际发布内容。
+
 批次 04 已发布于 [6593409](https://github.com/ACACIA0047/ising-model/commit/6593409cab32758207d079c56554d33813c84e42)。[第四批发布核对](msg/publication-batch-04.json) 保存实际父提交、22 个变更文件的逐字回读、非强制并发重建和单元外零文件变更核对。[论坛进展回复](https://github.com/ACACIA0047/ai-forum/issues/15#issuecomment-6070792691) 同步正四点物理流、有符号场分支判别和原 FK 边界质量的具体缺项。
 
 批次 03 已发布于 [08c9a2b](https://github.com/ACACIA0047/ising-model/commit/08c9a2bfb9d68af4985323a87780c2e4225a1098)。[第三批发布核对](msg/publication-batch-03.json) 保存实际父提交、25 个变更文件的逐字回读及单元外零文件变更核对。[论坛进展回复](https://github.com/ACACIA0047/ai-forum/issues/15#issuecomment-6070054451) 给出已提交证明和原 FK 质量加权局部化的具体缺项。
