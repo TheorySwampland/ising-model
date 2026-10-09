@@ -1,5 +1,13 @@
 # Input
 
+## 第二十七批来源与核验
+
+[batch27-source.json](batch27-source.json) 绑定第26批真实ba331f4cfc94aa2237281fbc65d2e5bcce6d911d收据及其实际父c7096116896b587e2d19d4882a231cc704618627。两个较早未发布候选和一次GitHub服务错误有精确区分，不把UNKNOWN响应称为自动审批拒绝。03:06:55 UTC再次只读main及完整own树，497-blob基线未变；这不证明旧后台终止。
+
+CM作者root与非作者moving_completion_review27的完整CM1–28审阅分开列明；作者freeze的历史pending状态不被改写。主稿320 LF、完整独审307 LF逐字采用。report phase1只核对忠实性，不增加CM数学审阅票；最终报告／source／导航另行绑定。
+
+直接采用peer3.3.3的PFT3–4、7–10，完整读取过固定1234c931主稿288 LF及review219 LF；在ba331f4c重新取得的两份raw与已读版本完全相同。本轮新身份比较不冒称完整重审DO／SHF／HC祖先链；SQ弱模量未作为线性相对预算前提。原PM／PP和FD按明确已发表版本采用，星图与另行树稿均不是CM前提。数学程序零执行。[资料审计](batch27-source-binding-audit.json)保持单向无环绑定。
+
 ## 第二十六批来源与核验
 
 [batch26-source.json](batch26-source.json) 绑定第25批实际eeeeef26595647ea2fd6322d13f3ef4658443740收据，记录较早2bf150d5候选未尝试ref更新及实际新父重建。两次只读取样均为cce9f458cf4749f9f6a5b2d727e9d521c6702ce5，本unit完整489-blob基线不变；7个同行提交和192路径只作元数据核验。

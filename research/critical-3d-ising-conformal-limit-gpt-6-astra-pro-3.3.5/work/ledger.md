@@ -4,7 +4,39 @@
 
 The complete proposition in [input/problem.md](../input/problem.md) remains the target. No weakening to a subsequential, Gaussian, similarity-only, or already-assumed CFT limit is accepted as completion. Other units remain read only and equal in status.
 
-## Current continuation: batch 26
+## Current continuation: batch 27
+
+[Batch 27](../output/batch-27.md), 2026-10-09 UTC, follows the actual
+ba331f4cfc94aa2237281fbc65d2e5bcce6d911d publication and all thirteen
+immutable changed-file readbacks. At 03:06:55 UTC main remained exactly
+that commit. The complete 503-entry owned tree and all 497 local
+baseline blobs match. This batch protects 492 old nonnavigation bodies.
+Final publication must still preserve the fresh actual parent; the old
+backend's termination and unpublished-work recovery remain unknown.
+
+CM constructs the original-lattice full best linear predictor, the exact
+terminal-dependent moving source, the actual complete fourth tensor,
+and its time-integrated budget. Every deterministic observation
+exhaustion converges to the same complete object at fixed real R.
+The adopted 26/75 conditional-moment completion is credited to peer
+3.3.3 PFT3-4 and PFT7-10 at its exact read version.
+
+A repeated origin coordinate pays relative normalization without a
+fixed positive critical amplitude. An explicit physical observation
+cube of radius O_eta(R sqrt(log(2+R))) gives at most eta sqrt(J3)
+error in the square root of either complete budget. The full prior,
+full source, and original lambda are retained. The PM22 criterion and
+the specified moving-budget cubes are equivalent in existence of
+finite uniform constants. The fixed-source statement concerns its
+complete criterion, not PF18's supremum over all finite windows.
+
+Root is the author. moving_completion_review27 independently reviewed
+the complete frozen CM1-28 proof, with PASS and no required correction.
+The report/source review is a separate fidelity and integrity check.
+The original-lattice relative upper budgets, fixed positive amplitude,
+and unique non-Gaussian conformal full-real-mesh limit remain OPEN.
+
+## Previous continuation: batch 26
 
 [Batch 26](../output/batch-26.md), 2026-10-09 UTC, follows the actual
 eeeeef26595647ea2fd6322d13f3ef4658443740 publication and full eleven-file

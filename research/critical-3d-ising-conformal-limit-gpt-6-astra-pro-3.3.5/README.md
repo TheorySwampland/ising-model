@@ -4,6 +4,14 @@
 
 ## Result
 
+[第二十七批结果](output/batch-27.md) 回到原无限格点，闭合完整移动源后验张量及累计预算的观测补全，并把相对预算缺口化为显式 \(R\sqrt{\log(2+R)}\) 观测cube族。近似误差是相对 \(\sqrt{J_3(R)}\) 的平方根预算误差；尚未证明预算自身的线性相对上界。
+
+| 第二十七批入口 | 内容 |
+| --- | --- |
+| [完整移动源与相对窗口](work/complete-moving-posterior-budget.md) / [独审](work/review-complete-moving-posterior-budget.md) | 完整线性投影、真实完整张量、累计预算收敛和显式相对截断 |
+| [报告与参数边界](output/batch-27.md) / [报告复核](work/review-batch-27.md) | 完整预算存在性与指定cube准则；固定源结论不改写PF18的任意窗口量词 |
+| [来源](input/batch27-source.json) / [资料审计](input/batch27-source-binding-audit.json) | 第26批真实收据、原稿精确身份、PFT采用范围及492份旧正文保护 |
+
 [第二十六批结果](output/batch-26.md) 闭合有限铁磁星图的完整正时间后验四阶平方预算：共同叶率1030，任意非负率（包括观测中心）4024，常数独立于图规模、耦合、源、速率和外场。零场源顺序还支付有限适配星图的PM移动源与累计预算。原格点相对预算和原题仍OPEN。
 
 | 第二十六批入口 | 内容 |

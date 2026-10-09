@@ -1,6 +1,40 @@
 # 接续所需的具体估计与原题缺口
 
-更新：2026-10-09，第二十六批；各历史段保留其当时假设。完整目标仍是 [原题](../input/problem.md)。本文件记录可以继续攻击的命题及其逻辑位置；没有把这些命题写成已经得到的 Ising 性质。
+更新：2026-10-09，第二十七批；各历史段保留其当时假设。完整目标仍是 [原题](../input/problem.md)。本文件记录可以继续攻击的命题及其逻辑位置；没有把这些命题写成已经得到的 Ising 性质。
+
+## 第二十七批：完整移动预算已定义，原格点大小仍待控制
+
+[CM](complete-moving-posterior-budget.md) / [完整独审](review-complete-moving-posterior-budget.md) 在原Gaussian源、原无限体积自由态和原率下，将PM的窗口下极限识别为唯一完整累计移动源预算。对所有实 \(R\ge1\)、\(0<T<1\)，
+\[
+ \frac{N_R(T)}{T^3V_R}
+ \le\frac{e^{T^2/2}}{(1-T)^2}
+       \overline{\mathcal Q}^{\rm all}_{4,R}(T).
+\]
+完整固定源的PP转换为
+\[
+ \frac{N_R(t)}{t^3V_R}\le(1-t)^{-3}
+       \mathcal Q^{\rm all}_{4,R}(t),\qquad0<t<1.
+\]
+预算的构造及近似到端点1成立，响应转换不包括该端点。
+
+CM22–28给 \(6V_RJ_3(R)\ge4/\lambda_R\) 和
+\[
+ \frac{\left|\sqrt{\overline{\mathcal Q}_4(T;I)}
+      -\sqrt{\overline{\mathcal Q}^{\rm all}_4(T)}\right|}
+      {\sqrt{J_3(R)}}
+ \le83W_R^4\sqrt{W_{\rm tail}(I)}.
+\]
+显式 \(L(R,\eta)=\lceil2R\sqrt{27\log(2+R)+2\log(C_*/\eta)}\rceil\)
+使这一误差及固定源同类误差至多eta，其中 \(0<\eta\le1\)、
+\(C_*=83(1+\sqrt{2\pi})^{12}(1+2\sqrt\pi)^{3/2}\)。
+窗口只限制观测，未更换源、先验或lambda。
+
+剩余关键仍是 \(\overline{\mathcal Q}^{\rm all}_{4,R}(T)\le C_\tau J_3(R)\)。
+对固定 \(\tau\in(0,1)\)、\(\eta\in(0,1]\)，它与上述指定cube的
+一致常数存在性等价；常数双向按 \((\sqrt C+\eta)^2\) 变换。
+固定源的完整预算与指定cube准则也等价，但不能据此声称
+控制PF18中所有有限小窗口的上确界。初始单项下界可随R趋零，
+不提供固定正的临界非高斯幅度。原题仍OPEN。
 
 ## 第二十六批：有限星图完整支付，原格点预算仍待证明
 
