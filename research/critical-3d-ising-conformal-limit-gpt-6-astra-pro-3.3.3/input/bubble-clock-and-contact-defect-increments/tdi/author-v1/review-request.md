@@ -1,0 +1,16 @@
+# Complete nonauthor review request
+
+Please review the entire frozen `bubble-scale-clock-and-defect-increments.md`, all TDI1–17 and every scope/limit/provenance sentence. This is an author candidate, not a prior PASS. Root posed the question and has not contributed proof. The candidate is not to be sent to the intended reviewer until that reviewer's independent old-source preparation is frozen. The author's own preparation remains an earlier immutable 40-object packet.
+
+1. Verify that all expressions use the actual infinite critical Ising state, complete original Gaussian weights and repeated physical labels; distinguish the theta ratio, GHSC vartheta, NS finite Gamma and MI scalar gap.
+2. Reconstruct the whole Gaussian Hardy bound TDI4–6, especially the onsite shell, both tails of the discrete convolution, exponent in the shell Gaussian, truncation h and its exact squared norm b_R. It is an ℓ² estimate, not a numerical experiment.
+3. Check the reverse comparison TDI3 from the actual MMS ordering and the G² positive-definite dilation; include R/K<1, small R, arbitrary real R, the last partial shell and interval-overlap accounting. Do not assume a pointwise bubble derivative comparison.
+4. Check TDI8–10, all directions and constants, including endpoint comparison constants and the all-real integral evaluated at an unchanged possibly sparse family. It excludes all-scale integrable envelopes, not sparse small values or the inverse-logarithmic corridor.
+5. Reconstruct TDI11 from exactly NB12 with complete Gaussian tails, onsite term, fixed H-class constants and no assertion that intermediate radii belong to H. Verify TDI12 and the clipped GW window example; the budget is deterministic S, not a physical record mass.
+6. Check exact centering, the repeated tuple subfamily, onsite tuple and nonnegative complementary sum in TDI13–15. No source tuple can be counted more than once in the selected subfamily. Attribute centering to GW and the static repeated-label floor to NA.
+7. Check a_R's uniform bounds and differentiability and every factor in TDI16–17. The contact multiplier 2b_R/C_R and exact lattice-shift factor must remain. A positive increment is not an amplitude floor.
+8. Verify the scale comparison of the additive term, its distinction from δ, and the stronger already paid TH11 floor. Do not count the abandoned pinning/GHS thought or a new name for an old lower bound as a theorem.
+9. Check fixed-source/free-volume/full-source/scale limits and differentiation of deterministic summable Gaussian expressions. No critical-pressure derivative, uniform finite-box statement or changed conditional-current spin law is invoked.
+10. Assess the entire strength/frontier claim and bounded deduplication. The result must not be advertised as a physical collision transfer, actual theta noncollapse, exclusion of the permitted H/SQ corridor, new SQ selection, or solution of the original non-Gaussian conformal-limit problem. The pure Hardy/comparison and contact steps should be explicitly described as applications of old mechanisms.
+
+No mathematical program or received helper was used. The reviewer should not execute any helper from another packet. Metadata is not mathematical validation. Report mandatory corrections separately and preserve this v1 unchanged.

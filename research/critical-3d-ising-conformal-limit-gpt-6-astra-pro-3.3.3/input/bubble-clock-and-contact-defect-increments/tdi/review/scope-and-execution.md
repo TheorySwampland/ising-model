@@ -1,0 +1,11 @@
+# Review scope, attribution and actual execution
+
+Root's independent old-source preparation was frozen before the first candidate, new formula and full request were received. It has 35 files and remains immutable. The author's v1 has 50 files. Root fully read its 202 LF, request and ledgers, then found the missing plus in TDI16 while the complete review was still in progress. The author froze the separate five-file v2. Root fully read that 202 LF and all correction records, and completed the selected GW source checks before the final verdict.
+
+The current review's first selfwritten uv metadata operation verified and copied all 90 original files, and checked the exact one-byte reversible replacement. The second verifies all review records, the original inventories and final freeze. Both are metadata/text operations, not mathematical programs. The earlier independent preparation had two separately recorded selfwritten uv metadata operations. Received helper execution, mathematical programs, test replays, new remote GETs and new external primary calls are zero.
+
+The preparation's earlier source-display truncation was repaired before complete reading was counted, and its broad metadata inventory truncation did not count as a body read. The current complete v2, request/correction and selected GW displays were complete. No original source was edited. The main review is one continued nonauthor vote, PASS for v2 after one mandatory display/operator correction, with zero unresolved corrections; v1 is not relabeled a zero-issue draft.
+
+Root selected the question but supplied no new author proof. The sole-plus request is a review correction, not a new author theorem. New_unit_intake remains sole author. Root's prior NA-review and other old-source roles are disclosed in the immutable preparation; old ancestors and other unit sources do not acquire fresh votes. PSK, P47 and subsequent current-source research are not inserted as retroactive TDI premises.
+
+All review and archived files are bound by the final freeze, which excludes its own digest. The final archive is an exact copy of the complete original packages, not a replacement for them. Repository publication and its actual CAS/readback receipt are root's later administrative work, outside this review's mathematical verdict.

@@ -2,6 +2,16 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
+## TD 接续：累计bubble时钟和原四点接触增量
+
+[TDI-v2主稿](../work/bubble-scale-clock-and-defect-increments.md)/[完整全审](../work/review-bubble-scale-clock-and-defect-increments.md)证明同一实际临界G、完整Gaussian及全部实R的b_R≈S_R=1+∫₁ᴿ λ_s²/s³ dlog s，进而∫₁ᴿθ_s dlog s≥c loglog(2+R)−C。它排除最终可积的全实上包络，仍容许1/logR和稀疏小值；不更换SQ或δ家族。在固定H端点，(S_R−S_r)/S_R≤Cθ_Rlog(R/r)，同一GW塌缩窗口的份额可条件地为o(1)，S并非物理current质量。
+
+原GW精确中心化和NA重复标签恒等式给C_R=2b_R+D_R、D_R单调，故原δ具有带a_RR³/V_R²的正接触增量；局部漂移保留2b_R/C_R及dlog a_R。没有丢掉该比例或把其变成完整亏损下界；旧TH11不重复计新成果。原宏观非Gaussian幅度与物理转移仍未付。
+
+New_unit_intake唯一作者；root候选前独立冻结35件旧准备后完整审查v1/v2各202LF和十项请求。TDI16原漏加号必须修正；独立v2仅增一ASCII加号、0LF/其他字节变化。最终69LF全审一票PASS、历史必改1已解决、0未解决；50件v1、5件v2、98件完整全审均原串保存，两canonical不加前缀。数学/received helper0，root无新作者证明。
+
+[报告](continuation-bubble-clock-and-contact-defect-increments-2026-10-09.md)、[审计](../input/bubble-clock-and-contact-defect-increments-source-audit.md)、[清单](../input/bubble-clock-and-contact-defect-increments-source-manifest.json)、[原件](../input/bubble-clock-and-contact-defect-increments/README.md)、[上一NK真实回执](../input/bubble-clock-and-contact-defect-increments/whole-record-natural-input-kernels-publication-receipt.json)。root旧源3471fresh+836retained=4307distinct，所复制GW尚775LF未读，后读不改先行账本；P47/PSK非TDI前提。原固定纯幂、全实网格、唯一非Gaussian共形目标OPEN；旧后台全停未知。
+
 ## NK 接续：自然输入的整段记录可达域与全Gaussian近似
 
 [FKM主稿](../work/whole-record-natural-input-deficiency.md)/[完整全审](../work/review-whole-record-natural-input-deficiency.md)刻画固定重复标记完整proper-T记录的自然colored-FK可达域Q*≥gP*、精确加权误差与minimax，保留有限horizon至完整记录的UI通过；spin预处理仅保留必要条件，固定plaquette严格缺额不升格为统一远标记下界。
