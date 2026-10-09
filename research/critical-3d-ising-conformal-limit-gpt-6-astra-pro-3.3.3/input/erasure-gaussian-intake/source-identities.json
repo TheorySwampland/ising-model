@@ -1,0 +1,671 @@
+{
+  "schema": "ising333-source-ledger-v1",
+  "unit": "Ising 3.3.3",
+  "batch": 104,
+  "original_goal": "OPEN",
+  "prepared_utc": "2026-10-09 03:43:23 UTC",
+  "preparation_base": {
+    "commit": "0afe8224e3f75770ee7a3dade2fef47bfcbbdc0b",
+    "tree": "9866a14118b9603b61f7b79f071a0d6811b0a19c",
+    "entries": 8347,
+    "truncated": false
+  },
+  "raw_identities": [
+    {
+      "role": "main",
+      "logical_file": "EGC104_main",
+      "blob_sha": "6b4dfcff1ace08f3f36cc6123cb2ca5912e04397",
+      "bytes": 20645,
+      "LF": 293,
+      "sha256": "1ce45fac6563b2127938ef8d36d2861b083dc14c244aaf7a097480e814f216b5"
+    },
+    {
+      "role": "author_metadata",
+      "logical_file": "EGC104_author_metadata",
+      "blob_sha": "cfc1ab0eb46b55599263c2aab51c9fe2c18f0b96",
+      "bytes": 18475,
+      "LF": 237,
+      "sha256": "7266e226500bda6215f61dbd947b3da9d74622fcc7d96c58b91443c55fadfa10"
+    },
+    {
+      "role": "review",
+      "logical_file": "EGC104_review",
+      "blob_sha": "a0f14ba0b95c1b212e02058c8ecd79a5ee830bd0",
+      "bytes": 18595,
+      "LF": 93,
+      "sha256": "d49a9fcef18b919b4b2cec8c4891c36e645cc23801a0df9f76626cf63662bd7c"
+    },
+    {
+      "role": "review_metadata",
+      "logical_file": "EGC104_review_metadata",
+      "blob_sha": "30c1377aee3e0e801305c8779066c605bda41d69",
+      "bytes": 22115,
+      "LF": 421,
+      "sha256": "f4bb4cab993e0dd84f01648701cb8773e2f2970e5b3c8ed540e60fc8ce04494f"
+    }
+  ],
+  "raw_exact_archive": "input/erasure-gaussian-intake/frozen-manuscripts.json",
+  "canonical_maps": [
+    {
+      "role": "main",
+      "raw_blob": "6b4dfcff1ace08f3f36cc6123cb2ca5912e04397",
+      "raw_identity": {
+        "bytes": 20645,
+        "LF": 293,
+        "sha256": "1ce45fac6563b2127938ef8d36d2861b083dc14c244aaf7a097480e814f216b5"
+      },
+      "canonical_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/actual-erasure-gaussian-energy-and-native-comparison.md",
+      "offset": 70,
+      "offset_units": "JavaScript UTF-16 string offset",
+      "inserted_exact": "Publication navigation: [batch report](../output/continuation-erasure-gaussian-native-comparison-2026-10-09.md) · [complete nonauthor review](review-actual-erasure-gaussian-energy-and-native-comparison.md) · [exact frozen originals](../input/erasure-gaussian-intake/frozen-manuscripts.json). Historical author-stage statements retain their original freeze scope.\n\n",
+      "inserted_identity": {
+        "bytes": 366,
+        "LF": 2,
+        "sha256": "611d5a6f03f48b04bacb87f54a6dd57cc4d4d08de128be9318fe8f7b4073af6f"
+      },
+      "whole_inverse_exact": true,
+      "display_blocks_equal": true,
+      "display_count": 30
+    },
+    {
+      "role": "review",
+      "raw_blob": "a0f14ba0b95c1b212e02058c8ecd79a5ee830bd0",
+      "raw_identity": {
+        "bytes": 18595,
+        "LF": 93,
+        "sha256": "d49a9fcef18b919b4b2cec8c4891c36e645cc23801a0df9f76626cf63662bd7c"
+      },
+      "canonical_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-actual-erasure-gaussian-energy-and-native-comparison.md",
+      "offset": 70,
+      "offset_units": "JavaScript UTF-16 string offset",
+      "inserted_exact": "Publication navigation: [reviewed main](actual-erasure-gaussian-energy-and-native-comparison.md) · [batch report](../output/continuation-erasure-gaussian-native-comparison-2026-10-09.md) · [exact frozen originals](../input/erasure-gaussian-intake/frozen-manuscripts.json). The complete verdict below concerns the unchanged author freeze named in the review.\n\n",
+      "inserted_identity": {
+        "bytes": 361,
+        "LF": 2,
+        "sha256": "b1af0146258d175fa5bb2af87c13fbac194736aaac4111b885897ee58d7775bb"
+      },
+      "whole_inverse_exact": true,
+      "display_blocks_equal": true,
+      "display_count": 0
+    }
+  ],
+  "complete_review": {
+    "author": "retained_profile_continuation",
+    "reviewer": "review_native_initial_cost",
+    "verdict": "PASS, zero mandatory changes",
+    "scope": "All EGC1–26 and unnumbered proof, fixed-dose/complete-record applications; no new ancestor vote."
+  },
+  "actual_freeze_readback_events": {
+    "author_pair": "2026-10-09 03:03:14 UTC",
+    "reviewer_four_body": "2026-10-09 03:19:23 UTC",
+    "root_four_body": "2026-10-09 03:25:05 UTC"
+  },
+  "author_exact_source_records": [
+    {
+      "label": "MNP",
+      "path": null,
+      "ref": null,
+      "logical_path": "mixed-native-natural-plane/mixed-native-natural-plane-process.md",
+      "fresh_read": "Full 421 LF; complete theorem, proof and limit passage reread. Sections 1–2 and 6–8 are the direct native-law and process inputs.",
+      "use": "Original marked odd component independent of fresh spins/noises; natural-plane q and Schur calibration; MNP12–14 Gaussian-native fixed-T disappearance and target envelope.",
+      "roles": "current_six_degree_continuation and root are authors. This EGC author was its earlier complete independent reviewer; that historical review is not a new vote.",
+      "bytes": 33439,
+      "LF": 421,
+      "sha256": "b9c54fc9f04d4753b90948fbd51ba90da5bb8edf001c571a84c59a7ce08f2ef8",
+      "git_blob": "0a6e28318bba935bfc0a0f2c7211ebf7063d2205",
+      "retrieval": "GitHub plugin exact UTF-8 content; local identity-only SHA256 and Git-blob verification. No filesystem or source helper execution.",
+      "immutable_url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/0a6e28318bba935bfc0a0f2c7211ebf7063d2205"
+    },
+    {
+      "label": "MNPR",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-mixed-native-natural-plane-process.md",
+      "ref": "1234c931550c853691e306f335d25ef4360f3d4b",
+      "fresh_read": "Selected LF1–104 and259–435; the whole review had been authored and checked in its original independent-review round. No fresh full435-LF claim.",
+      "use": "Exact source/law/limit audit of MNP; constants and signed-envelope scope.",
+      "roles": "Earlier independent review by the present EGC author. It is an ancestor audit, not an independent audit of EGC.",
+      "bytes": 41223,
+      "LF": 435,
+      "sha256": "28d50947d6ccac46bee28dd257f045f6c850d424ab29c9a4e47100190a49b2d6",
+      "git_blob": "8c9f570c381ba061435a8b26dfad8fe63934d85e",
+      "retrieval": "GitHub plugin exact UTF-8 content; local identity-only SHA256 and Git-blob verification. No filesystem or source helper execution.",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/1234c931550c853691e306f335d25ef4360f3d4b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-mixed-native-natural-plane-process.md"
+    },
+    {
+      "label": "NA",
+      "path": "research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision.md",
+      "ref": "c371505fb782c56d8dc9994101c4b30b297c3179",
+      "fresh_read": "Full368 LF. Core LF26–169 reread; LF179–368 explicitly redisplayed during final source verification.",
+      "use": "Mixed source meeting and native/independent-augmented comparison 1,3–11; fixed-source critical and complete-record passage. Strict-power capacity corollaries are not used.",
+      "roles": "Peer result, read only; no additional review vote from this intake.",
+      "bytes": 17077,
+      "LF": 368,
+      "sha256": "f85d153fc9622c73d73d17e35b404aa174f3ecf817cd85b04b685847df0818f6",
+      "git_blob": "2054dd3117b45bc616415c53e01df5fb7f92c416",
+      "retrieval": "GitHub plugin exact UTF-8 content; local identity-only SHA256 and Git-blob verification. No filesystem or source helper execution.",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision.md"
+    },
+    {
+      "label": "NAR",
+      "path": "research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision-review.md",
+      "ref": "c371505fb782c56d8dc9994101c4b30b297c3179",
+      "fresh_read": "Full109 LF.",
+      "use": "Complete peer audit of original mixed-law normalization, repeats and finite-to-critical passage.",
+      "roles": "Existing peer independent review; EGC intake does not add a vote.",
+      "bytes": 9648,
+      "LF": 109,
+      "sha256": "c255098f09939ef2947306eb502b5e6a8f359b9f3d05deb7ef3cd38314358764",
+      "git_blob": "a9eca392f58a6ee406c7b53e5e84b0dc76cb2ebf",
+      "retrieval": "GitHub plugin exact UTF-8 content; local identity-only SHA256 and Git-blob verification. No filesystem or source helper execution.",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision-review.md"
+    },
+    {
+      "label": "NP",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-prediction-hit-kernel.md",
+      "ref": "c371505fb782c56d8dc9994101c4b30b297c3179",
+      "fresh_read": "Full532 LF.",
+      "use": "Prediction/hit-kernel bound for deterministic pin sets, then the original native law; Section7 complete full-Gaussian source and free-state passage. Two-hub refinements are not needed.",
+      "roles": "Peer theorem read and reconstructed in its used scope; not a new full independent review.",
+      "bytes": 33729,
+      "LF": 532,
+      "sha256": "3992a70e7c5bd9f0bd165ef1d6d81c19a0b47c735bf3fab46c5000f36b77ca70",
+      "git_blob": "fe778f350455c9d04d3357d7e81571d00ab7e121",
+      "retrieval": "GitHub plugin exact UTF-8 content; local identity-only SHA256 and Git-blob verification. No filesystem or source helper execution.",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-prediction-hit-kernel.md"
+    },
+    {
+      "label": "NPR",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-native-prediction-hit-kernel.md",
+      "ref": "c371505fb782c56d8dc9994101c4b30b297c3179",
+      "fresh_read": "Selected LF1–155 and214–259. Exact full278-LF bytes obtained and bound; no full fresh semantic-read claim.",
+      "use": "Direct prediction, native hit and full-source/outer-limit audit.",
+      "roles": "Existing peer review; no new review vote.",
+      "bytes": 25106,
+      "LF": 278,
+      "sha256": "7a2de9fb2c47840144cc3e680d700ee3ed0341625dbfd4d196e9053d4caf00ff",
+      "git_blob": "0487dcd3619dda5047e12446958ced8483bcabc9",
+      "retrieval": "GitHub plugin exact UTF-8 content; local identity-only SHA256 and Git-blob verification. No filesystem or source helper execution.",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-native-prediction-hit-kernel.md"
+    },
+    {
+      "label": "HP",
+      "path": "research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md",
+      "ref": "140d7bffe8643d9d196b846f1ed2aa037e2b5c74",
+      "fresh_read": "Selected LF1–245, including finite signed-field factorization and prediction inequality. Exact entire474-LF object bound and its immutable path freshly fetched equal; no fresh full-paper read claim.",
+      "use": "Positive-source prediction bounded by original augmented-current hit; downstream original native averaging is supplied by NP/NA.",
+      "roles": "Earlier source used by own research, but not a newly authored or independently reviewed result in EGC.",
+      "bytes": 23256,
+      "LF": 474,
+      "sha256": "d75ee9d401c23bdbf7189a3642e9bbc9fa2bf7f4db8860dbfbf0a10be8ab94cc",
+      "git_blob": "3c3876178ed92e47961d7ee0aaa6c2ab057ca9da",
+      "retrieval": "GitHub plugin exact UTF-8 content; local identity-only SHA256 and Git-blob verification. No filesystem or source helper execution.",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/140d7bffe8643d9d196b846f1ed2aa037e2b5c74/research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md"
+    },
+    {
+      "label": "GN",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-gain-response.md",
+      "ref": "48a729d15f7fff5f7a7746963349c7dfac334e9e",
+      "fresh_read": "Selected LF1–100; only remaining heading index was inspected. Exact449-LF bytes bound, not claimed fully read in this round.",
+      "use": "GN9 explicitly uses the normalized DSS plus/minus single-spin half-difference. This mechanism is credited as prior input.",
+      "roles": "Peer prior mechanism, not novel EGC mathematics.",
+      "bytes": 26158,
+      "LF": 449,
+      "sha256": "7499a003e10961f2f18343be9ca5312b48413a0ef4d3a38bef7f91f2d52617f5",
+      "git_blob": "ac90a252703381f36e13c6a0771c3b250991ff28",
+      "retrieval": "GitHub plugin exact UTF-8 content; local identity-only SHA256 and Git-blob verification. No filesystem or source helper execution.",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/48a729d15f7fff5f7a7746963349c7dfac334e9e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-gain-response.md"
+    },
+    {
+      "label": "CS",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finite-energy-channel-sandwich.md",
+      "ref": "7375f3d992300d152cd9d1520b876c5309cb0c78",
+      "fresh_read": "Full220 LF.",
+      "use": "Scope dedup: prior finite-energy constant sandwich and large-dose hard-gap equivalence. It does not itself supply the same-dose vanishing-error comparison.",
+      "roles": "The present EGC author and root were prior CS authors. No ancestor independent-review vote is added.",
+      "bytes": 15327,
+      "LF": 220,
+      "sha256": "76baffec3570ee09a8011a456901613e5005333c71205ee38ad05d33221655c5",
+      "git_blob": "965f898d43132afa97701b776c46307d73387eb2",
+      "retrieval": "GitHub plugin exact UTF-8 content; local identity-only SHA256 and Git-blob verification. No filesystem or source helper execution.",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/7375f3d992300d152cd9d1520b876c5309cb0c78/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finite-energy-channel-sandwich.md"
+    }
+  ],
+  "author_primary_sources": [
+    {
+      "label": "DSS",
+      "title": "A New Correlation Inequality for Ising models with external fields",
+      "authors": [
+        "Jian Ding",
+        "Jian Song",
+        "Rongfeng Sun"
+      ],
+      "version": "arXiv:2107.09243v3, 2022-03-28",
+      "url": "https://arxiv.org/html/2107.09243v3",
+      "actual_tool_references": [
+        "turn768view0",
+        "turn769view0"
+      ],
+      "fresh_semantic_scope": "Theorem1.1, arbitrary signed backgrounds and infinite pin interpretation at renderer lines45–84; Corollary1.3 and its limiting/derivative explanation at263–286. Returned windows were0–161 and197–337; no claim of reading the whole finite proof or whole paper in this round.",
+      "own_paraphrase": "Changing one pin from minus to plus in a signed external-field ferromagnetic model has half-response at most the corresponding zero-field two-point function. Domain monotonicity then bounds it by the original graph.",
+      "use": "EGC6 normalized one-pin bound. Existing GN9/MNP usage is credited.",
+      "archive_policy": "Only bibliographic identity, URL, tool-reference and actual reading scope are stored here. No long primary-source quotation, raw web response, HTML or PDF is embedded. The renderer's template date is not treated as a new arXiv version."
+    }
+  ],
+  "author_prior_roles": {
+    "mathematical_author": "retained_profile_continuation",
+    "root": "Research direction and exact-law/scope checking requests only; no new proof step supplied for EGC.",
+    "review_native_initial_cost": "Answered a narrow historical-scope dedup question about already completed NI/NG/CS reviews. Did not read, modify, prove or independently review EGC.",
+    "new_independent_review": "Pending; no author self-audit is counted as independent review.",
+    "prior_roles": "The EGC author was an author of CS and related older research, and the independent reviewer of MNP. Those roles are retained and not relabeled or counted as additional ancestor votes.",
+    "PAT_PFT": "Older frozen author manuscripts are unchanged. PAT motivated the search but neither PAT nor its pending review is a premise here."
+  },
+  "reviewer_exact_source_records": [
+    {
+      "label": "MNP",
+      "bytes": 33439,
+      "LF": 421,
+      "sha256": "b9c54fc9f04d4753b90948fbd51ba90da5bb8edf001c571a84c59a7ce08f2ef8",
+      "git_blob": "0a6e28318bba935bfc0a0f2c7211ebf7063d2205",
+      "path": null,
+      "ref": null,
+      "logical_path": "mixed-native-natural-plane/mixed-native-natural-plane-process.md",
+      "immutable_url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/0a6e28318bba935bfc0a0f2c7211ebf7063d2205",
+      "actual_review_read": {
+        "depth": "fresh full",
+        "ranges": [
+          [
+            1,
+            421
+          ]
+        ],
+        "read_LF": 421,
+        "use": "Original marked odd native geometry; actual natural-plane q; all MNP process, source/envelope and completion proofs, especially MNP12–14, 24–26. Entire source read, not just statement or review.",
+        "roles": "current_six_degree_continuation and root authored MNP; EGC author retained_profile_continuation independently reviewed it."
+      },
+      "binding": "Exact author orphan fetched by immutable blob, independently hashed and read. No canonical-path fetch is claimed."
+    },
+    {
+      "label": "MNPR",
+      "bytes": 41223,
+      "LF": 435,
+      "sha256": "28d50947d6ccac46bee28dd257f045f6c850d424ab29c9a4e47100190a49b2d6",
+      "git_blob": "8c9f570c381ba061435a8b26dfad8fe63934d85e",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-mixed-native-natural-plane-process.md",
+      "ref": "1234c931550c853691e306f335d25ef4360f3d4b",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/1234c931550c853691e306f335d25ef4360f3d4b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-mixed-native-natural-plane-process.md",
+      "actual_review_read": {
+        "depth": "fresh selected",
+        "ranges": [
+          [
+            1,
+            69
+          ],
+          [
+            264,
+            435
+          ]
+        ],
+        "read_LF": 241,
+        "use": "Used-source identity/law summary and full-record/process/completion audit. A complete heading index was additionally inspected, without extending semantic scope.",
+        "roles": "retained_profile_continuation's historical independent review. No extra ancestor vote."
+      },
+      "binding": "Fresh canonical fetch_file(path,ref) equalled exact blob content; returned file SHA and independently computed Git blob matched. Completed 2026-10-09 03:12:25 UTC."
+    },
+    {
+      "label": "NA",
+      "bytes": 17077,
+      "LF": 368,
+      "sha256": "f85d153fc9622c73d73d17e35b404aa174f3ecf817cd85b04b685847df0818f6",
+      "git_blob": "2054dd3117b45bc616415c53e01df5fb7f92c416",
+      "path": "research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision.md",
+      "ref": "c371505fb782c56d8dc9994101c4b30b297c3179",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision.md",
+      "actual_review_read": {
+        "depth": "fresh full",
+        "ranges": [
+          [
+            1,
+            368
+          ]
+        ],
+        "read_LF": 368,
+        "use": "Mixed-source meeting, actual native/independent-augmented comparison with normalizers, repeated labels and critical free-state/full-source completion. Capacity corollaries are not EGC inputs.",
+        "roles": "Peer result, unchanged, one existing theorem used."
+      },
+      "binding": "Fresh canonical fetch_file(path,ref) equalled exact blob content; returned file SHA and independently computed Git blob matched. Completed 2026-10-09 03:12:25 UTC."
+    },
+    {
+      "label": "NAR",
+      "bytes": 9648,
+      "LF": 109,
+      "sha256": "c255098f09939ef2947306eb502b5e6a8f359b9f3d05deb7ef3cd38314358764",
+      "git_blob": "a9eca392f58a6ee406c7b53e5e84b0dc76cb2ebf",
+      "path": "research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision-review.md",
+      "ref": "c371505fb782c56d8dc9994101c4b30b297c3179",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision-review.md",
+      "actual_review_read": {
+        "depth": "fresh full",
+        "ranges": [
+          [
+            1,
+            109
+          ]
+        ],
+        "read_LF": 109,
+        "use": "Entire extant review of NA's original laws, normalizations, repeats and passage.",
+        "roles": "Existing independent review, not re-counted."
+      },
+      "binding": "Fresh canonical fetch_file(path,ref) equalled exact blob content; returned file SHA and independently computed Git blob matched. Completed 2026-10-09 03:12:25 UTC."
+    },
+    {
+      "label": "NP",
+      "bytes": 33729,
+      "LF": 532,
+      "sha256": "3992a70e7c5bd9f0bd165ef1d6d81c19a0b47c735bf3fab46c5000f36b77ca70",
+      "git_blob": "fe778f350455c9d04d3357d7e81571d00ab7e121",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-prediction-hit-kernel.md",
+      "ref": "c371505fb782c56d8dc9994101c4b30b297c3179",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-prediction-hit-kernel.md",
+      "actual_review_read": {
+        "depth": "fresh full",
+        "ranges": [
+          [
+            1,
+            532
+          ]
+        ],
+        "read_LF": 532,
+        "use": "Deterministic-pin prediction/hit proof, original native averaging, and Section7 fixed-source/outer/full-Gaussian source completion. Two-hub refinements are not needed by EGC.",
+        "roles": "Peer result. Full reading for this application is not a new independent-review vote for NP."
+      },
+      "binding": "Fresh canonical fetch_file(path,ref) equalled exact blob content; returned file SHA and independently computed Git blob matched. Completed 2026-10-09 03:12:25 UTC."
+    },
+    {
+      "label": "NPR",
+      "bytes": 25106,
+      "LF": 278,
+      "sha256": "7a2de9fb2c47840144cc3e680d700ee3ed0341625dbfd4d196e9053d4caf00ff",
+      "git_blob": "0487dcd3619dda5047e12446958ced8483bcabc9",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-native-prediction-hit-kernel.md",
+      "ref": "c371505fb782c56d8dc9994101c4b30b297c3179",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-native-prediction-hit-kernel.md",
+      "actual_review_read": {
+        "depth": "fresh selected",
+        "ranges": [
+          [
+            1,
+            142
+          ],
+          [
+            205,
+            278
+          ]
+        ],
+        "read_LF": 216,
+        "use": "Original prediction/native-hit audit and genuine critical/full-source completion. All headings indexed; remaining text not counted as freshly read.",
+        "roles": "Existing independent review, unchanged."
+      },
+      "binding": "Fresh canonical fetch_file(path,ref) equalled exact blob content; returned file SHA and independently computed Git blob matched. Completed 2026-10-09 03:12:25 UTC."
+    },
+    {
+      "label": "HP",
+      "bytes": 23256,
+      "LF": 474,
+      "sha256": "d75ee9d401c23bdbf7189a3642e9bbc9fa2bf7f4db8860dbfbf0a10be8ab94cc",
+      "git_blob": "3c3876178ed92e47961d7ee0aaa6c2ab057ca9da",
+      "path": "research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md",
+      "ref": "140d7bffe8643d9d196b846f1ed2aa037e2b5c74",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/140d7bffe8643d9d196b846f1ed2aa037e2b5c74/research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md",
+      "actual_review_read": {
+        "depth": "fresh selected",
+        "ranges": [
+          [
+            1,
+            245
+          ]
+        ],
+        "read_LF": 245,
+        "use": "Complete needed finite signed-field current factorization, positive-source prediction and variance-remainder proof. Downstream original native and critical passage taken from NP/NA. Whole474 LF exact object hashed, not wholly read in this round.",
+        "roles": "Earlier peer input; no new authorship or review vote."
+      },
+      "binding": "Fresh canonical fetch_file(path,ref) equalled exact blob content; returned file SHA and independently computed Git blob matched. Completed 2026-10-09 03:12:25 UTC."
+    },
+    {
+      "label": "GN",
+      "bytes": 26158,
+      "LF": 449,
+      "sha256": "7499a003e10961f2f18343be9ca5312b48413a0ef4d3a38bef7f91f2d52617f5",
+      "git_blob": "ac90a252703381f36e13c6a0771c3b250991ff28",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-gain-response.md",
+      "ref": "48a729d15f7fff5f7a7746963349c7dfac334e9e",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/48a729d15f7fff5f7a7746963349c7dfac334e9e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-gain-response.md",
+      "actual_review_read": {
+        "depth": "fresh selected",
+        "ranges": [
+          [
+            1,
+            100
+          ]
+        ],
+        "read_LF": 100,
+        "use": "GN9 normalized signed-field DSS half-jump and prior mechanism credit. Remaining heading index only; full449 LF hashed but not freshly read.",
+        "roles": "Peer prior mechanism, not novel EGC mathematics."
+      },
+      "binding": "Fresh canonical fetch_file(path,ref) equalled exact blob content; returned file SHA and independently computed Git blob matched. Completed 2026-10-09 03:12:25 UTC."
+    },
+    {
+      "label": "CS",
+      "bytes": 15327,
+      "LF": 220,
+      "sha256": "76baffec3570ee09a8011a456901613e5005333c71205ee38ad05d33221655c5",
+      "git_blob": "965f898d43132afa97701b776c46307d73387eb2",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finite-energy-channel-sandwich.md",
+      "ref": "7375f3d992300d152cd9d1520b876c5309cb0c78",
+      "immutable_url": "https://github.com/ACACIA0047/ising-model/blob/7375f3d992300d152cd9d1520b876c5309cb0c78/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finite-energy-channel-sandwich.md",
+      "actual_review_read": {
+        "depth": "fresh full",
+        "ranges": [
+          [
+            1,
+            220
+          ]
+        ],
+        "read_LF": 220,
+        "use": "Dedup of finite-energy constant sandwich and large-dose hard-gap equivalence; distinguishes new finite-dose vanishing-error comparison.",
+        "roles": "retained_profile_continuation and root prior authors; NI prior independent reviewer. Historical roles unchanged."
+      },
+      "binding": "Fresh canonical fetch_file(path,ref) equalled exact blob content; returned file SHA and independently computed Git blob matched. Completed 2026-10-09 03:12:25 UTC."
+    }
+  ],
+  "reviewer_primary_sources": [
+    {
+      "label": "DSS",
+      "title": "A New Correlation Inequality for Ising models with external fields",
+      "authors": [
+        "Jian Ding",
+        "Jian Song",
+        "Rongfeng Sun"
+      ],
+      "version": "arXiv:2107.09243v3, 2022-03-28",
+      "url": "https://arxiv.org/html/2107.09243v3",
+      "actual_fresh_read": {
+        "renderer_ranges": [
+          [
+            45,
+            84
+          ],
+          [
+            115,
+            286
+          ]
+        ],
+        "detail": "Finite hypotheses/statements45–84; complete Theorem1.1/Lemma2.1 proof115–262; both Corollary1.3 arguments263–286. Not the whole paper."
+      },
+      "retrieval_refs": [
+        {
+          "ref": "turn771view0",
+          "requested_line": 45,
+          "returned_lines": [
+            0,
+            87
+          ],
+          "semantic_used": [
+            45,
+            84
+          ]
+        },
+        {
+          "ref": "turn771view1",
+          "requested_line": 115,
+          "returned_lines": [
+            97,
+            168
+          ],
+          "semantic_used": [
+            115,
+            168
+          ]
+        },
+        {
+          "ref": "turn772view0",
+          "requested_line": 169,
+          "returned_lines": [
+            156,
+            205
+          ],
+          "semantic_used": [
+            169,
+            205
+          ]
+        },
+        {
+          "ref": "turn772view1",
+          "requested_line": 237,
+          "returned_lines": [
+            201,
+            287
+          ],
+          "semantic_used": [
+            206,
+            286
+          ]
+        }
+      ],
+      "use": "Independently check normalized pin response with arbitrary signed external fields and limiting infinite pin fields. Remaining graph zero-field comparison followed by GKS domain monotonicity.",
+      "history": "This fresh reviewer read includes the complete finite proof, exceeding the author's selected scope. It does not overwrite the author's truthful historical source scope.",
+      "archive": "Bibliographic/range/tool-reference record only; no long primary text, raw HTML/PDF or raw web return is embedded; no HTML/PDF checksum is claimed; renderer template date is not a new version."
+    }
+  ],
+  "reviewer_fresh_semantic_totals": {
+    "author_main_LF": 293,
+    "author_metadata_LF": 237,
+    "source_whole_read_LF": 1650,
+    "source_selected_read_LF": 802,
+    "source_whole_objects_identity_checked": 9,
+    "note": "Selected intervals are inclusive original LF. Heading-index inspection is not counted as full semantic reading. Whole retrieval/hashing does not enlarge reading depth."
+  },
+  "reviewer_roles": {
+    "reviewer": "review_native_initial_cost (NI)",
+    "EGC_author": "retained_profile_continuation",
+    "prefreeze_independence": "NI's earlier answer concerned historical NI/NG/CS source scope only. NI did not receive EGC proof before its author freeze, nor supply a new EGC proof step. This is one complete new nonauthor review of EGC.",
+    "root": "Task direction and scope checks only under this author record; no EGC independent-review vote.",
+    "historical_NI_roles": "NI independently reviewed the old native-initial-cost manuscript and CS, authored/coauthored NG, and independently reviewed VPR. These are retained historical roles, not new ancestor votes or EGC authorship.",
+    "EGC_author_historical_roles": "The EGC author was a CS author and MNP independent reviewer; neither self-audit nor those old roles replace this EGC review.",
+    "independent_other_work": "P33/B33427/GI source intake and NI's frozen TSD manuscript are separate work, not EGC premises. PAT/PFT are not added as EGC premises."
+  },
+  "reviewer_retained_history": {
+    "note": "Earlier independent VPR, NI and CS reading and NG authorship are disclosed as history; their unrefreshed objects are not assigned fresh hashes or read ranges here.",
+    "not_reopened": "No exhaustive primary reread of every GKS/current/nonpercolation/SQ ancestor and no repository-wide priority search. Inspected MNP/NP/NA proof chains are the actual dependency interfaces, not status labels."
+  },
+  "root_source_reading": {
+    "fresh_new_four_objects": "Complete main293, author metadata237, review93 and review metadata421 =1044 LF, recorded before publication preparation.",
+    "older_sources": "Existing inspected/source-author history is not relabeled as fresh whole-source reading. Author and reviewer actual fresh/selected scopes are recorded separately above.",
+    "DSS": {
+      "url": "https://arxiv.org/html/2107.09243v3",
+      "version": "2022-03-28",
+      "root_direct_ref": "turn770view0",
+      "actual_scope": "Reused root's batch102 direct official statement read: rendered lines24,48–52 finite ferromagnetic hypotheses/fields/pins,56–66 Theorem1.1,69–81 Corollary1.3/cautions. No root full finite-proof or whole-paper claim."
+    },
+    "new_independent_votes": 0
+  },
+  "current_tree_source_guards": [
+    {
+      "label": "MNPR",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-mixed-native-natural-plane-process.md",
+      "referenced_blob": "8c9f570c381ba061435a8b26dfad8fe63934d85e",
+      "observed_blob": "8c9f570c381ba061435a8b26dfad8fe63934d85e",
+      "exact_match": true,
+      "tree_ref": "0afe8224e3f75770ee7a3dade2fef47bfcbbdc0b"
+    },
+    {
+      "label": "NA",
+      "path": "research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision.md",
+      "referenced_blob": "2054dd3117b45bc616415c53e01df5fb7f92c416",
+      "observed_blob": "2054dd3117b45bc616415c53e01df5fb7f92c416",
+      "exact_match": true,
+      "tree_ref": "0afe8224e3f75770ee7a3dade2fef47bfcbbdc0b"
+    },
+    {
+      "label": "NAR",
+      "path": "research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision-review.md",
+      "referenced_blob": "a9eca392f58a6ee406c7b53e5e84b0dc76cb2ebf",
+      "observed_blob": "a9eca392f58a6ee406c7b53e5e84b0dc76cb2ebf",
+      "exact_match": true,
+      "tree_ref": "0afe8224e3f75770ee7a3dade2fef47bfcbbdc0b"
+    },
+    {
+      "label": "NP",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-prediction-hit-kernel.md",
+      "referenced_blob": "fe778f350455c9d04d3357d7e81571d00ab7e121",
+      "observed_blob": "fe778f350455c9d04d3357d7e81571d00ab7e121",
+      "exact_match": true,
+      "tree_ref": "0afe8224e3f75770ee7a3dade2fef47bfcbbdc0b"
+    },
+    {
+      "label": "NPR",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-native-prediction-hit-kernel.md",
+      "referenced_blob": "0487dcd3619dda5047e12446958ced8483bcabc9",
+      "observed_blob": "0487dcd3619dda5047e12446958ced8483bcabc9",
+      "exact_match": true,
+      "tree_ref": "0afe8224e3f75770ee7a3dade2fef47bfcbbdc0b"
+    },
+    {
+      "label": "HP",
+      "path": "research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md",
+      "referenced_blob": "3c3876178ed92e47961d7ee0aaa6c2ab057ca9da",
+      "observed_blob": "3c3876178ed92e47961d7ee0aaa6c2ab057ca9da",
+      "exact_match": true,
+      "tree_ref": "0afe8224e3f75770ee7a3dade2fef47bfcbbdc0b"
+    },
+    {
+      "label": "GN",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-gain-response.md",
+      "referenced_blob": "ac90a252703381f36e13c6a0771c3b250991ff28",
+      "observed_blob": "ac90a252703381f36e13c6a0771c3b250991ff28",
+      "exact_match": true,
+      "tree_ref": "0afe8224e3f75770ee7a3dade2fef47bfcbbdc0b"
+    },
+    {
+      "label": "CS",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finite-energy-channel-sandwich.md",
+      "referenced_blob": "965f898d43132afa97701b776c46307d73387eb2",
+      "observed_blob": "965f898d43132afa97701b776c46307d73387eb2",
+      "exact_match": true,
+      "tree_ref": "0afe8224e3f75770ee7a3dade2fef47bfcbbdc0b"
+    }
+  ],
+  "scope_cautions": [
+    "No adaptive or spin-dependent query policy; no retained/pruned mask theorem.",
+    "No equivalence of observation laws in TV or Blackwell order.",
+    "No hard entire-plane recovery or dose-to-infinity/scale interchange.",
+    "No positive native capture/capacity lower bound; no two-augmented-current replacement.",
+    "No PF18 relative linear-J3 tensor estimate and no solution of the original non-Gaussian conformal-limit problem."
+  ],
+  "actual_forum_receipt": "input/forum/issue12-tsd-pat-update-2026-10-09.json",
+  "prior_actual_publication_receipt": "input/publication-batch103.json",
+  "root_identity_execution": {
+    "root_helper_source": "function rootSha256(text) {\n const b=[]; for(const ch of text){const u=ch.codePointAt(0);if(u<128)b.push(u);else if(u<2048)b.push(192|(u>>6),128|(u&63));else if(u<65536)b.push(224|(u>>12),128|((u>>6)&63),128|(u&63));else b.push(240|(u>>18),128|((u>>12)&63),128|((u>>6)&63),128|(u&63));}\n const bits=b.length*8;b.push(128);while(b.length%64!==56)b.push(0);for(let i=7;i>=0;i--)b.push(Math.floor(bits/2**(i*8))&255);\n const k=[0x428a2f98,0x71374491,0xb5c0fbcf,0xe9b5dba5,0x3956c25b,0x59f111f1,0x923f82a4,0xab1c5ed5,0xd807aa98,0x12835b01,0x243185be,0x550c7dc3,0x72be5d74,0x80deb1fe,0x9bdc06a7,0xc19bf174,0xe49b69c1,0xefbe4786,0x0fc19dc6,0x240ca1cc,0x2de92c6f,0x4a7484aa,0x5cb0a9dc,0x76f988da,0x983e5152,0xa831c66d,0xb00327c8,0xbf597fc7,0xc6e00bf3,0xd5a79147,0x06ca6351,0x14292967,0x27b70a85,0x2e1b2138,0x4d2c6dfc,0x53380d13,0x650a7354,0x766a0abb,0x81c2c92e,0x92722c85,0xa2bfe8a1,0xa81a664b,0xc24b8b70,0xc76c51a3,0xd192e819,0xd6990624,0xf40e3585,0x106aa070,0x19a4c116,0x1e376c08,0x2748774c,0x34b0bcb5,0x391c0cb3,0x4ed8aa4a,0x5b9cca4f,0x682e6ff3,0x748f82ee,0x78a5636f,0x84c87814,0x8cc70208,0x90befffa,0xa4506ceb,0xbef9a3f7,0xc67178f2];\n const h=[0x6a09e667,0xbb67ae85,0x3c6ef372,0xa54ff53a,0x510e527f,0x9b05688c,0x1f83d9ab,0x5be0cd19],rot=(x,n)=>(x>>>n)|(x<<(32-n));\n for(let o=0;o<b.length;o+=64){const w=new Array(64);for(let i=0;i<16;i++)w[i]=((b[o+4*i]<<24)|(b[o+4*i+1]<<16)|(b[o+4*i+2]<<8)|b[o+4*i+3])>>>0;for(let i=16;i<64;i++){const x=w[i-15],y=w[i-2];w[i]=(w[i-16]+(rot(x,7)^rot(x,18)^(x>>>3))+w[i-7]+(rot(y,17)^rot(y,19)^(y>>>10)))>>>0;}\n let [a,c,d,e,f,g,j,l]=h;for(let i=0;i<64;i++){const p=(l+(rot(f,6)^rot(f,11)^rot(f,25))+((f&g)^(~f&j))+k[i]+w[i])>>>0,q=((rot(a,2)^rot(a,13)^rot(a,22))+((a&c)^(a&d)^(c&d)))>>>0;l=j;j=g;g=f;f=(e+p)>>>0;e=d;d=c;c=a;a=(p+q)>>>0;}const v=[a,c,d,e,f,g,j,l];for(let i=0;i<8;i++)h[i]=(h[i]+v[i])>>>0;\n }return h.map(x=>x.toString(16).padStart(8,\"0\")).join(\"\");\n}",
+    "root_helper_sha256": "729d993be0f891ca91d88906e95ef36128ec4e4b71d64c399f07ef703fe2fe34",
+    "scope": "Root's own previously calibrated UTF-8/LF/SHA256 helper only; actual Git blob IDs returned by the plugin. No root Git-SHA1 computation, no received helper or mathematical program execution."
+  },
+  "publication_plan": "Own-prefix leaves and pure insertion-only indices, actual fresh-main nonforce expected-parent CAS after full orphan readbacks; published-commit whole-body/full-tree/parent receipts only after real events."
+}

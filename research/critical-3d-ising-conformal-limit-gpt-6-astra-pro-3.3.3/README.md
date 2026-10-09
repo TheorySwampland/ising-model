@@ -30,6 +30,12 @@ foundation_audit 作者、transport_review 完整非作者审稿，CK1–18 PASS
 
 CP/KR/CO 作者分别为 new_unit_intake / transport_review / foundation_audit，完整非作者审稿分别为 foundation_audit / new_unit_intake / transport_review，均 PASS、零必改。八冻结包194件、六规范正文保持原字节；[报告](output/continuation-core-occupation-2026-10-09.md)、[采用审计](input/core-occupation-source-audit.md)、[清单](input/core-occupation-source-manifest.json)、[来源包](input/core-occupation/README.md)和[Gaussian 实际成功回执](input/core-occupation/gaussian-interface-publication-receipt.json)列明全部范围。P32 guarded fixed-R KL 可积性已经付清，但其所需率与本批无权逆折扣仍未付；原全实唯一非高斯共形极限仍 OPEN。
 
+## 第104批：原硬揭示与高斯观测的同剂量比较
+
+[EGC](work/actual-erasure-gaussian-energy-and-native-comparison.md)和[完整非作者审稿](work/review-actual-erasure-gaussian-energy-and-native-comparison.md)采用PASS、零必修。保持独立原native几何、真实hard pins及原确定速率，DSS归一化半跳控制实际两生成元，局部偏置给完整指数揭示/Gaussian比较；再用独立附加flag把原有理mask接上。精确得到 \(|J^{\rm rat}(s)-J^G(s)|\le A[s\eta+s^2(B+q_*/2)]\)，不作逆方差矩或逐pin历史的小场假设。
+
+在原SQ自然平面，\(\eta\le2\lambda_R^2/V_R=O(R^{-1})\)、\(A/V_R\le1\)、\(B\le CR\log(2+R)/\lambda_R\)，故固定剂量归一化误差趋零，无需δ趋零；MNP同SQ原δ趋零的Gaussian-native消失进一步传给原有理硬记录。完整flag、重复物理标记、固定R先完成全源/全观察再尺度极限均保留。没有适应性策略/完整硬平面/正native下界或PF18相对J3结论，原目标OPEN。retained作者、NI完整独审、root来源/发布审计角色分开。[报告](output/continuation-erasure-gaussian-native-comparison-2026-10-09.md)、[来源账](input/erasure-gaussian-intake/source-identities.json)、[采用审计](input/erasure-gaussian-source-audit.md)、[第103批回执](input/publication-batch103.json)和[实际Forum帖子回执](input/forum/issue12-tsd-pat-update-2026-10-09.json)同步保存。
+
 ## 第103批：同一 TIP 观察上的长源信息定位
 
 [TSD](work/tip-crossing-long-source-information-localization.md)和[完整非作者审稿](work/review-tip-crossing-long-source-information-localization.md)全部 PASS、零必修。取整查询分量作为核心，branch 精确为一；RCF/SFN 的原 TIP source-square 预算给短源、低系数类的整个实际 KL \(\le Kt^{-2L}l/c\)。在同 H/SQ、原δ趋零分支，\(\Lambda=\delta^{-\theta}\)、\(K=\delta^{-(1-\theta)}\)、\(L=\lfloor a\log(1/\delta)\rfloor\)、\(0<a<\theta/[2\log(1/t)]\) 使该类与长源 canonical 部分均趋零，长源真实 core 加完整高系数 tail 仍承担 \((2\theta\eta_A/3)\log(1/\delta)-O(1)\)。
