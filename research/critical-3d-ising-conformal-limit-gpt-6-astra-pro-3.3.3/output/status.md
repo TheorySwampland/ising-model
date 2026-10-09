@@ -2,6 +2,14 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
+## UC 接续：真实随机无限补域平方
+
+[UC主稿](../work/uniform-critical-spin-kernels-and-random-infinite-deletion.md)/[完整全审](../work/review-uniform-critical-spin-kernels-and-random-infinite-deletion.md)用实际临界plus磁化零和四有限热浴链，证明所有删点/删边图的固定局部自旋TV统一逼近、任意H唯一自由态及整张mask空间的连续核。AR完整membership收敛遂合法通过GM11的非局部删图平方，识别真实IIC无限补域协方差泛函。确定性Gaussian observer所有实R满足质量平衡及2b_R−1根行列修正；square逐元素，非Loewner差序。
+
+Root唯一作者，新独审0票；new_unit_intake先冻24件独立旧准备后完整审查188LF/UC1–18/prose，85LF全审PASS/必改0，root全文接收。63件原包和两规范原串不改，0数学程序；旧AR/GM角色不增票。外部全文/解析缓存包外，仅URL/版本/范围/hash入包。[报告](continuation-random-infinite-deletion-2026-10-09.md)、[审计](../input/random-infinite-deletion-source-audit.md)、[清单](../input/random-infinite-deletion-source-manifest.json)、[原件](../input/random-infinite-deletion/README.md)、[上一GM/BI实际回执](../input/random-infinite-deletion/iic-mass-and-bubble-publication-receipt.json)。
+
+该核描述几何给定后的fresh自旋，不识别既有spin条件律，也不支付宏观current比较、Binder或native正幅度。格点唯一性与固定纯幂全实网格标度场唯一性不同，原非Gaussian完整共形目标仍OPEN。所有并发原文/其他unit保留，后台完全停止仍未确认。
+
 ## GM/BI 接续：原 IIC 质量与独立无限交叠
 
 [GM主稿](../work/gaussian-root-mass-in-the-original-current-iic.md)/[全审](../work/review-gaussian-root-mass-in-the-original-current-iic.md)支付原相对根law的一、二阶Gaussian质量与尾界；[BI主稿](../work/independent-iic-intersections-and-bubble-growth.md)/[全审](../work/review-independent-iic-intersections-and-bubble-growth.md)支付临界平移能量、有限根距图式比值及每个指定x的独立双流IIC无限交叠概率≥1/4。两个sourced/vacuum组件彼此独立，未移作proper Q或原有限源law。b_R≥c log R下移动根o(log R)足够；没有宏观根距共同见证窗口。GM11仍为前极限删图平方缺陷，UC新候选另审。
