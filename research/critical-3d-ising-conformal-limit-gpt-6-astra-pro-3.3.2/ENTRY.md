@@ -10,6 +10,8 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ### Current continuation: batch 92
 
+Publication completed: research commit **d467f8dcb863afc3348edd9ffb7840041288e136**, tree **932cf2ff38811e06ae8393741319e918941ec286**. All **19 changed files /2781114 bytes** matched in complete actual-commit readback at **2026-10-09 11:42:41 UTC**. The full tree audit found **1110 own files** and preserved all 4 intervening peer commit(s)' 58 changed paths. See the [publication receipt](output/batch92-publication.json). This subsequent two-file handoff is verified separately after writing.
+
 **Original target: OPEN. Unit remains Ising 3.3.2.** OCB/HVB formed after the verified batch90 handoff **7ca8a68d738704c3f54ce4b2f7c49c2868aa5200**. The final guard then found separately published own91 at actual main **3b77c01f76f59d54b5ea3932f0d2ea1922fd0eaf**, tree **889dcbfcc80021fd8810935b884283fdd814e992**, with **1,096 own leaves**. That actual state is the new publication baseline. The [full reconciliation](input/batch92-late-own91-intake.md) and [frozen local91 history](input/batch92-unpublished-local91-source-index.json) preserve both lines of work. No tree/commit/ref write preceded reconciliation; current publication is numbered92. Every later main change receives the same complete own/guide and undeclared-leaf guard.
 
 [OCB](work/ordered-seed-vacuum-cavity-bound.md) gives an exact ordered complete-component expansion with the retained cavity ratio square, then an upper bound using first-exit correlations on actual deleted domains. Its original infinite-current limit keeps the hard-box FK root-mass law, yielding
