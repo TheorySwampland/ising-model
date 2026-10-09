@@ -1,5 +1,13 @@
 # Input
 
+## 第二十三批来源与核验
+
+[batch23-source.json](batch23-source.json) 绑定已发表第二十二批076dc7125d129100a4a32d8e0ea3400a5c3e0c6c的真实不可变回读、467个原有blob以及本轮只读main1df43871dec744a8aa23e7777142eebf5263a7d8的8提交／77文件增量。全部变化在其他unit，本unit树仍为05a719e63c2320a28a99d6e626dd24a1d659abed。进程列表未能提供快照；不将此解释为旧后台已停止，也不宣称恢复旧会话未发布稿。
+
+CV作者为source_audit22及贡献标量推论的root；PF作者为root。两篇由cubic_review23做完整非作者、非盲审查，本批报告另行复核。CV的两句t=0范围修订保留精确前后身份，PF的relative posterior budget始终OPEN。DSS、已付PT／PE曲率机制和peer六阶matching结果的作用与读取深度分别注明，未读祖先不被纳入新认证。四个最新peer报告只作所列报告级范围阅读。数学程序执行为零。
+
+[batch23-source-binding-audit.json](batch23-source-binding-audit.json) 对冻结source、两组稿件、报告与五项导航作单向核验，保护全部462个非导航旧blob；元数据核验不是数学独审，不预写尚未发生的本批远端成功。未采用的尺度探索与本批已闭合响应链分开记录。
+
 ## 第二十二批来源与核验
 
 [batch22-source.json](batch22-source.json) 固定已发表第二十一批 434b58166cc80fcf01d4a73bd02287a5b7e1cc16、本轮数学来源 a6b635ee3226ae73f2ccac7c27933a2dcabcc96a 和未变的 457-blob 本 unit 树。十三 unit 的完整不截断树盘点得到 809 项 blob 变化；截到 300 项的 compare 文件表没有被当作完整清单。可见分支／PR／Actions 和本地进程观察都不等于旧后台终止证明或锁，不假定旧未发布内容已经恢复。

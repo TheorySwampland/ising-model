@@ -4,6 +4,15 @@
 
 ## Result
 
+[第二十三批结果](output/batch-23.md) 将原三次观测统计量的方差乘法闭合在J_3中：全部实R≥1、t≥0有 VJ_3≤EH_t²≤[(1+t)³+2t³]VJ_3，且完整观察的尾也由同一四点张量尾控制。它给每个固定0<t<1的线性响应下界；任意趋零强度的归一化误差与校准预测器平方误差分别改善到(10/3)t、(16/3)t。另以实际后验四阶平方预算控制全部非线性余项；该预算的相对上界和正幅度均未证明，原完整目标仍开放。
+
+| 第二十三批入口 | 内容 |
+| --- | --- |
+| [六阶方差抵消](work/cubic-variance-cancellation.md) / [独审](work/review-cubic-variance-cancellation.md) | 九项精确抵消、原源控制、二值掩码尾、固定强度线性下界 |
+| [实际后验四阶预算](work/posterior-fourth-budget.md) / [独审](work/review-posterior-fourth-budget.md) | 三次Poincare控制整个后验；有限窗口预算与正确liminf；相对预算仍OPEN |
+| [报告复核](work/review-batch-23.md) | 定理、条件推论、未证明目标及角色／来源范围 |
+| [来源](input/batch23-source.json) / [资料审计](input/batch23-source-binding-audit.json) | 上批真实发布收据、当前远端增量、冻结身份、旧正文与同行保护 |
+
 [第二十二批结果](output/batch-22.md) 给实际完整 Gaussian 观察的全实尺度三阶响应：FD 以精确二次方差支付真正删域费用；UC 在 0<t≤1 上证明 |N/(t³V)−J_3|≤11t 和新三次预测器的归一化平方误差≤13t，不需 SQ、缺陷趋零或 t log R→0。GW 将原缺陷／三阶能量小量传到增长物理尺度窗口，并给 Binder／J_3 向小尺度指数 7／8。正记录密度仍不足以支付原 SQ 间隔，容量逐点代理的常数因子封闭记录也保留。固定正非 Gaussian 幅度及完整原题仍未证明。
 
 | 第二十二批入口 | 内容 |

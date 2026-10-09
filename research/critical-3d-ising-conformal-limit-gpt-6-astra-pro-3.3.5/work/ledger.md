@@ -4,7 +4,48 @@
 
 The complete proposition in [input/problem.md](../input/problem.md) remains the target. No weakening to a subsequential, Gaussian, similarity-only, or already-assumed CFT limit is accepted as completion. Other units remain read only and equal in status.
 
-## Current continuation: batch 22
+## Current continuation: batch 23
+
+See [batch 23](../output/batch-23.md), 2026-10-09 UTC. The published and
+fully read-back baseline is 076dc7125d129100a4a32d8e0ea3400a5c3e0c6c,
+owned tree 05a719e63c2320a28a99d6e626dd24a1d659abed: 467 blobs and six
+directories. The fresh read-only 1df43871dec744a8aa23e7777142eebf5263a7d8
+snapshot has eight later commits and 77 changed paths, all in peer units.
+The owned tree and every local baseline blob still match. Process listing
+did not provide a snapshot; no old-backend termination or unpublished
+draft recovery is inferred.
+
+CV (source_audit22, with root's scalar/predictor contributions; complete
+nonauthor review cubic_review23) retains the negative fourth-cumulant
+variance terms until nine crossing sixth-order contractions cancel.
+Six internal contractions are paid by the original source. For every
+real R>=1 and t>=0, V J3 <= E H_t^2 <= ((1+t)^3+2t^3) V J3.
+Symmetric binary masks pay the exact full-observation tensor tail.
+This gives a fixed-t response lower bound linear in J3 for 0<t<1.
+The improved absolute energy/predictor constants are 10/3 and 16/3
+on 0<t<=1; no normalized ratio is defined at t=0.
+
+PF (root; complete nonauthor review cubic_review23) uses the already paid
+DSS output-curvature mechanism, a mean-gradient linear comparison and
+three Poincare inequalities to bound the entire posterior residual by
+the actual posterior fourth-cumulant square. The full-record passage
+retains a liminf of finite-window budgets. The relative budget in the
+initial J3 is open; differentiating covariance domination does not prove it.
+
+The frozen [source](../input/batch23-source.json), separate mathematical
+reviews, [report review](review-batch-23.md) and acyclic source audit
+record exact roles and actual reading scopes. CV's sole requested
+t=0 scope correction is retained by exact version identity.
+No mathematical program, simulation or legacy checker was executed.
+Five navigation files are updated; all 462 other old blobs stay frozen.
+
+Scale constructions and the actual bounded-H branch continue separately
+and are not adopted as batch 23 theorems. The fixed-strength upper
+comparison, positive Binder/J3/native amplitude, fixed pure-power
+full-mesh law and full SCT requirements remain open. Publication still
+requires a fresh owned-tree comparison and nonforced expected-parent update.
+
+## Previous continuation: batch 22
 
 See [batch 22](../output/batch-22.md), 2026-10-08 UTC. The actual published
 baseline is 434b58166cc80fcf01d4a73bd02287a5b7e1cc16. Pinned main

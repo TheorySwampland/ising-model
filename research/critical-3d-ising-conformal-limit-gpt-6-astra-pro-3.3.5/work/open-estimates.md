@@ -1,6 +1,39 @@
 # 接续所需的具体估计与原题缺口
 
-更新：2026-10-08，第二十二批；各历史段保留其当时假设。完整目标仍是 [原题](../input/problem.md)。本文件记录可以继续攻击的命题及其逻辑位置；没有把这些命题写成已经得到的 Ising 性质。
+更新：2026-10-09，第二十三批；各历史段保留其当时假设。完整目标仍是 [原题](../input/problem.md)。本文件记录可以继续攻击的命题及其逻辑位置；没有把这些命题写成已经得到的 Ising 性质。
+
+## 第二十三批：三次方差乘法闭合，实际后验相对预算仍缺
+
+[CV](cubic-variance-cancellation.md) / [独审](review-cubic-variance-cancellation.md) 给原完整Gaussian观察、全部实R≥1和t≥0的
+\[
+ V_RJ_3(R)\le EH_{R,t}^2\le B(t)V_RJ_3(R),
+ \qquad B(t)=(1+t)^3+2t^3.
+\]
+同一二值掩码界支付完整观察尾；每个固定0<t<1有
+\[
+ \frac{(1-t)^2}{B(t)}J_3(R)
+ \le \frac{N_R(t)}{t^3V_R}\le J_3(R)+2t.
+\]
+旧FD上界仍带2t，不能由固定强度下J_3趋零推出整个后验余项趋零。已改善的(10/3)t能量误差及(16/3)t校准估计器平方误差也没有消去该固定强度成本。正J_3／Binder幅度仍未给出。
+
+[PF](posterior-fourth-budget.md) / [独审](review-posterior-fourth-budget.md) 用DSS的已知曲率机制和三次Poincare，将整个N控制到原有限窗口的实际后验预算
+\[
+ \mathcal Q_{4,R}(t;I)
+ =\frac1{6V_R}E\sum_{i,j,k\in I}
+ |\kappa_4(X_R,s_i,s_j,s_k\mid Y_I)|^2,
+ \qquad
+ \frac{N_R(t)}{t^3V_R}
+ \le\frac6{(1-t)^3}\liminf_n\mathcal Q_{4,R}(t;I_n).
+\]
+当前具体充分目标是对每个固定0<τ<1证明
+\[
+ \sup_{I\ {\rm finite}}\mathcal Q_{4,R}(t;I)
+ \ \stackrel{?}{\le}\ C_\tau J_3(R)
+ \quad(R\ge1,\ 0<t\le\tau).
+\]
+它足以给CV28所需相对上界，但尚未证明。只在全记录上逐项条件矩收敛和Fatou不能把上式liminf直接换成完整条件张量范数；零场四阶符号也不适用于随机混合场。PF的有限图上界无需正源，CV组合和此处全实应用仍保留原Gaussian正源。
+
+尺度方向在本批未采用新定理。旧GW标量非蕴涵只限其明列输入；更强谱构造还须接受已有DCP／Hardy等实际二点约束审查，实际H有界分支及其与已有历史估计的关系另待独审。原固定SQ相交、正容量／正幅度、固定幂全mesh唯一场和完整特殊共形仍是实质缺口。
 
 ## 第二十二批：三阶窗口已付，正幅度与原尺度间隔仍缺
 

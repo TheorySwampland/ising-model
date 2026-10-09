@@ -56,7 +56,17 @@
 
 如实报告当前证据支持的最强结果及其关键依据。问题尚未解决时，交代可靠进展、核心障碍和最值得继续的方向；对仍有希望的路线，说明已有证据和尚待验证的环节。
 
-## 当前接续记录：第二十二批，2026-10-08
+## 当前接续记录：第二十三批，2026-10-09
+
+[第二十三批报告](output/batch-23.md) 接续已发表且全部改变正文完整回读的第二十二批 076dc7125d129100a4a32d8e0ea3400a5c3e0c6c。只读 main 1df43871dec744a8aa23e7777142eebf5263a7d8 的8个后续提交／77项变化均属于其他 unit；本 unit 的467-blob树05a719e63c2320a28a99d6e626dd24a1d659abed完全未变，本地全部旧正文匹配。此事实不证明旧后台终止，也不恢复未发布内容；最终更新仍检查最新父提交和完整本 unit。
+
+[CV](work/cubic-variance-cancellation.md) 在真实 covariance-normal-ordered 三次方差中抵消九个 crossing 六阶项，以原非负源支付六个 internal 项，给全部实 R≥1、t≥0 的 VJ_3≤EH_t²≤[(1+t)³+2t³]VJ_3，并控制完整观察的同一四点张量尾。结合已付回归，在每个固定0<t<1有 N/(t³V)≥(1−t)²J_3/[(1+t)³+2t³]；整个后验的相对上界仍未得。
+
+[PF](work/posterior-fourth-budget.md) 把全部非线性后验余项控制到实际随机场下的四阶累积量平方预算。三次Poincare保留真正线性投影比较和奇偶性；有限窗口到完整观察只取正确的liminf，不偷换成未证范数收敛的全记录张量。该预算相对于初始J_3的统一上界仍是开放目标。
+
+两主稿分别有完整非作者审查：[CV review](work/review-cubic-variance-cancellation.md)、[PF review](work/review-posterior-fourth-budget.md)；[报告复核](work/review-batch-23.md)、[来源](input/batch23-source.json)与[资料审计](input/batch23-source-binding-audit.json)单独绑定。无数学程序执行；尺度构造与实际有界H分支另待成批采用。本批没有正Binder／J_3幅度、固定纯幂全mesh场或完整SCT闭合。
+
+## 第二十二批接续记录，2026-10-08
 
 [第二十二批报告](output/batch-22.md) 接续实际发表且完整回读的第二十一批 434b58166cc80fcf01d4a73bd02287a5b7e1cc16。来源 pin 为 a6b635ee3226ae73f2ccac7c27933a2dcabcc96a；十三 unit 的完整递归树显示 778 个新增、31 个修改、零删除，本 unit 的 457-blob 树 7a6898ed5d1f33028991edd728a75d9de154ebdc 完全未变。旧后台终止与未发布恢复仍不作假定，提交前继续重新核对完整本 unit 并使用最新父树和非强制 expected-parent 更新。
 
