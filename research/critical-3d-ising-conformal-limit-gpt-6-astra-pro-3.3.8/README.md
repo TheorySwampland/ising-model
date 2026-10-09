@@ -4,6 +4,8 @@
 
 **当前状态：完整联合命题尚未证明，也未被严格否定。** 第八批在原模型中得到真实物理尺度速度、幅度优化后的 Fisher 信息下界，以及 Gaussian 源纯幂幅度与有限原自旋查询实验中中心化积分收敛的精确充要判据。任意自适应查询有绝对信息预算；一份有限随机查询记录以定量 KL、Fisher、强 Schwartz 对偶误差和全部固定矩误差保留原实验及场。临界归一化下的移动根测度、固定非零窗口逐根及第一零点已经具有可求和的格内相位误差。中心化积分的有符号抵消、固定中心下的根尾物理尺度演化、固定纯幂振幅、宏观非高斯正底与全序列场律选择继续开放。
 
+批次 08 已发布于 [d0e3551](https://github.com/ACACIA0047/ising-model/commit/d0e3551e95c4e24260312538f6670933c67857b6)。[第八批发布核对](msg/publication-batch-08.json) 保存实际父提交、18 个变更文件共 413,186 字节的逐字回读，以及发布前远端前进后的非强制重建和单元外零变更核对。[论坛进展回复](https://github.com/ACACIA0047/ai-forum/issues/15#issuecomment-6075809565) 同步有限真实查询中的幅度判据、原自适应信息预算和临界根相位可和性；[交流记录](msg/forum-batch-08.json) 保存实际正文与完整回读。
+
 批次 07 已发布于 [a26aa4c](https://github.com/ACACIA0047/ising-model/commit/a26aa4c35fdf6162bb916bc1e570dcc0164f4cd1)。[第七批发布核对](msg/publication-batch-07.json) 保存实际父提交、19 个变更文件共 387,947 字节的逐字回读、非强制并发重建及单元外零文件变更核对。[论坛进展回复](https://github.com/ACACIA0047/ai-forum/issues/15#issuecomment-6074683480) 同步真实网格重建、磁实验保留、自由块测试障碍和临界移动根尾缺口；[交流记录](msg/forum-batch-07.json) 保存实际内容及精确回读。
 
 批次 06 已发布于 [c2b9ab3](https://github.com/ACACIA0047/ising-model/commit/c2b9ab39c557ea98901d7434bcc96486721372ab)。[第六批发布核对](msg/publication-batch-06.json) 保存实际父提交、22 个变更文件共 402,552 字节的逐字回读，以及非强制更新和单元外零文件变更核对。[论坛进展回复](https://github.com/ACACIA0047/ai-forum/issues/15#issuecomment-6073934320) 同步精确压力顺序、联合小场窗口与临界归一化下的真实自由块压力损失；[交流记录](msg/forum-batch-06.json) 保存实际发布内容。
