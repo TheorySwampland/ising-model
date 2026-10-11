@@ -8,6 +8,14 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## SSG 接续：实际选中自旋与原 Gaussian 观测
+
+2026-10-11，Ising 3.3.3 采用 [SSG 主文](work/selected-physical-spins-and-gaussian-observations.md) 及 [完整非作者审查](work/review-selected-physical-spins-and-gaussian-observations.md)。原图 \(\mathscr C_G\) 中保留全部已揭示正整数 current support；ordinary 残余空源只描述剩余 current，不把选中物理场变成 fresh \(\mu_H^{\otimes2}\)。真实完成密度为 \(f_{\mathfrak F}=h_w E[j\mid\sigma^{(1)},\sigma^{(2)}]\le B h_w\)，更早 prefix 的 future Bayes 因子继续保留。
+
+在原剂量 \(s_z=\alpha w_R(z)/\lambda_R\) 下，SSG 给出精确两点 Gaussian TV、root q-flip 和可认证 block 预测；无需 record/oracle 的全 Gaussian sign/tanh 探针满足 \(\mathfrak r_\psi\ge c_\psi^2u_2^2/[u_2/(c_G\alpha)+3\sqrt{105}B]\)。所有实 \(R\ge1\) 的 \(V_R\ge c_GW_R\lambda_R\) 由直接卷积计算给出。原选中 \(u_2\) 的统一正量、认证 block 原剂量、source/selection transfer 与 LH late/native 比较在冻结 SSG 中仍未付；未选择 natural prior 的正矩不能直接移入选中测度。
+
+完整 421 LF 与 SSG1–33、十项请求已有当前完整非作者 review（261 LF，PASS within stated scope，0 必改）；作者已回读接受。旧 SCL 原字节不可得，重叠信用如实保留，未继承旧票。详见 [SSG 接续报告](output/continuation-selected-physical-spins-gaussian-2026-10-11.md)、[source audit](input/selected-physical-spins-gaussian-source-audit.md) 和 [原生包](input/selected-physical-spins-gaussian/README.md)。后续 ACM/CMS 不回填本稿或借本次审稿提前通过。原题全部量词保持，状态 **OPEN**。
+
 ## MSB 接续：同测度源平方预算与未付归一化分母
 
 2026-10-11，Ising 3.3.3 正式采用 [MSB 主文](work/minimum-lift-source-budget-and-response-denominator.md) 与 [完整非作者审查](work/review-minimum-lift-source-budget-and-response-denominator.md)。精确 minimum-lift 投影保留完整外部平方和 source 分母，以 GKS 得到 \(\int g_{H_k}(W)^2\,d\mathfrak F_R\le\delta_R\)；在固定初始 sector \(1_A\xi\le K\) 上，同一测度还满足 \(\int(\ell_\tau+q_\tau^{\rm full})\,d\mathfrak F_R\le K\delta_R/p\)。原输入 IRM corridor 若另假定 deficit collapse，其已有正 hit 质量同时集中于弱源和小 fresh terminal prediction。原 corridor 域、cap 日程、ordinary completion、真实第二源和原观察池均保持。

@@ -1,0 +1,81 @@
+{
+  "kind": "Final metadata checks after completed analytic SSG review; not a proof program",
+  "reviewer": "/root/source_response_route",
+  "checked_at_utc": "2026-10-11T23:15:21.520643+00:00",
+  "candidate_freeze": {
+    "path": "/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/candidate-freeze.json",
+    "bytes": 10827,
+    "LF": 309,
+    "CR": 0,
+    "sha256": "4d6dc803306d6cfb89b36951f99f6a196eaf8199b1819e59dc97fcd43b95e4aa",
+    "git_blob": "503ac1117bfc751a78ea2c626bcdaff425c05b5e"
+  },
+  "main": {
+    "path": "selected-physical-spins-and-gaussian-observations.md",
+    "bytes": 38355,
+    "LF": 421,
+    "CR": 0,
+    "sha256": "0185ae2de1b1912e6e31cd94478f29e953dbf7882b41208f8f99ba2182b8474a",
+    "git_blob": "b2be1b6e26c1d06df062bf8b198a75efac35821f"
+  },
+  "candidate_bound_files_unchanged": 14,
+  "author_old_source_objects_unchanged": 22,
+  "received_objects_exact_and_unchanged": 37,
+  "fixed_source_tree_leaf_matches": 24,
+  "prior_frozen_packages_unchanged": [
+    {
+      "kind": "reviewer_SSG_preparation",
+      "path": "/workspace/scratch/028fc82c1e64/oct11-source-response-route/ssg-review-preparation/preparation-freeze.json",
+      "bytes": 7840,
+      "LF": 239,
+      "CR": 0,
+      "sha256": "32e648002bc31e9b394ca5d24044cd7f9bce3bb5c9d6cfef5eef5d4c6ece4bb6",
+      "git_blob": "1e2215162e911168255087bd902a51b74a8b6c9f",
+      "unchanged_bound_files": 27
+    },
+    {
+      "kind": "reviewer_original_preparation",
+      "path": "/workspace/scratch/028fc82c1e64/oct11-source-response-route/preparation-freeze.json",
+      "bytes": 9055,
+      "LF": 267,
+      "CR": 0,
+      "sha256": "9a500ec0c3605f82747002ab804fbe3b9da241c80d605922bfed131dd14412fc",
+      "git_blob": "f5d8bf321e7212b8b413ee57f8c56ef7c13cb6aa",
+      "unchanged_bound_files": 32
+    },
+    {
+      "kind": "reviewer_MSB_author_candidate",
+      "path": "/workspace/scratch/028fc82c1e64/oct11-source-response-route/candidate/candidate-freeze.json",
+      "bytes": 3786,
+      "LF": 110,
+      "CR": 0,
+      "sha256": "ba0d522c7389bee910c657de8f697c1a00e92eb82f25f4cf03bf91f620858238",
+      "git_blob": "0a775b98883f783ada782ec34403719ce8c96f71",
+      "unchanged_bound_files": 8
+    }
+  ],
+  "review_report": {
+    "path": "complete-independent-review.md",
+    "bytes": 41439,
+    "LF": 261,
+    "CR": 0,
+    "sha256": "3b92cd170dcd642d126bf001fb3acae5c2e4d08d86e67019bb0a1c12975c1088",
+    "git_blob": "73f402f612cca607eded085a40a31e9600db883c"
+  },
+  "coverage": {
+    "path": "coverage.json",
+    "bytes": 12836,
+    "LF": 363,
+    "CR": 0,
+    "sha256": "9e23f5a1fa5979cf0647343240fb1a0bb359a6c70b09a224d9a9f08fce069eb8",
+    "git_blob": "d2fc934c8880f49ff81919d0b3568afed26c3c34"
+  },
+  "execution": {
+    "python_invocation": "uv run --no-project freeze_review.py",
+    "self_written_metadata_only": true,
+    "mathematical_programs": 0,
+    "received_helpers_executed": 0,
+    "remote_mutations": 0,
+    "external_messages": 0
+  }
+}

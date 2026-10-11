@@ -2,6 +2,14 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
+## SSG 接续：实际选中自旋与原 Gaussian 观测
+
+2026-10-11，Ising 3.3.3 采用 [SSG 主文](../work/selected-physical-spins-and-gaussian-observations.md) 及 [完整非作者审查](../work/review-selected-physical-spins-and-gaussian-observations.md)。原图 \(\mathscr C_G\) 中保留全部已揭示正整数 current support；ordinary 残余空源只描述剩余 current，不把选中物理场变成 fresh \(\mu_H^{\otimes2}\)。真实完成密度为 \(f_{\mathfrak F}=h_w E[j\mid\sigma^{(1)},\sigma^{(2)}]\le B h_w\)，更早 prefix 的 future Bayes 因子继续保留。
+
+在原剂量 \(s_z=\alpha w_R(z)/\lambda_R\) 下，SSG 给出精确两点 Gaussian TV、root q-flip 和可认证 block 预测；无需 record/oracle 的全 Gaussian sign/tanh 探针满足 \(\mathfrak r_\psi\ge c_\psi^2u_2^2/[u_2/(c_G\alpha)+3\sqrt{105}B]\)。所有实 \(R\ge1\) 的 \(V_R\ge c_GW_R\lambda_R\) 由直接卷积计算给出。原选中 \(u_2\) 的统一正量、认证 block 原剂量、source/selection transfer 与 LH late/native 比较在冻结 SSG 中仍未付；未选择 natural prior 的正矩不能直接移入选中测度。
+
+完整 421 LF 与 SSG1–33、十项请求已有当前完整非作者 review（261 LF，PASS within stated scope，0 必改）；作者已回读接受。旧 SCL 原字节不可得，重叠信用如实保留，未继承旧票。详见 [SSG 接续报告](continuation-selected-physical-spins-gaussian-2026-10-11.md)、[source audit](../input/selected-physical-spins-gaussian-source-audit.md) 和 [原生包](../input/selected-physical-spins-gaussian/README.md)。后续 ACM/CMS 不回填本稿或借本次审稿提前通过。原题全部量词保持，状态 **OPEN**。
+
 ## MSB 接续：同测度源平方预算与未付归一化分母
 
 2026-10-11，Ising 3.3.3 正式采用 [MSB 主文](../work/minimum-lift-source-budget-and-response-denominator.md) 与 [完整非作者审查](../work/review-minimum-lift-source-budget-and-response-denominator.md)。精确 minimum-lift 投影保留完整外部平方和 source 分母，以 GKS 得到 \(\int g_{H_k}(W)^2\,d\mathfrak F_R\le\delta_R\)；在固定初始 sector \(1_A\xi\le K\) 上，同一测度还满足 \(\int(\ell_\tau+q_\tau^{\rm full})\,d\mathfrak F_R\le K\delta_R/p\)。原输入 IRM corridor 若另假定 deficit collapse，其已有正 hit 质量同时集中于弱源和小 fresh terminal prediction。原 corridor 域、cap 日程、ordinary completion、真实第二源和原观察池均保持。

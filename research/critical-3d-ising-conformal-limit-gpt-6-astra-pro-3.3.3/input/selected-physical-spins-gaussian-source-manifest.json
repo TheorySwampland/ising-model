@@ -1,0 +1,2528 @@
+{
+  "unit": "Ising 3.3.3",
+  "batch": "SSG-v1",
+  "original_problem": "OPEN",
+  "fixed_research_commit": "10ca00b79a25321da9d5e850f9a72963e11e7dde",
+  "current_preparation_note": "MSB 84a4ee0 and its actual receipt 7da9d1a already published; fresh main will be rechecked.",
+  "roles_and_adoption": {
+    "author": "/root/selected_spin_route",
+    "reviewer": "/root/source_response_route",
+    "root": "Editor/full reader; not an extra vote",
+    "review": "PASS within stated scope; zero mandatory corrections/blockers",
+    "current_complete_nonauthor_reviews": 1,
+    "new_ancestor_votes": 0
+  },
+  "native_groups": [
+    {
+      "source_directory": "oct11-selected-spin-route",
+      "freeze": "preparation-freeze.json",
+      "expected_sha256": "5d97b7bb72a6f7d739c57ed82dd6a694e37040b1abd37eb71e6e2b7668026630",
+      "destination": "input/selected-physical-spins-gaussian/author",
+      "role": "Author frozen old-source preparation",
+      "bound_files": 25,
+      "freeze_identity": {
+        "bytes": 15548,
+        "LF": 287,
+        "CR": 0,
+        "sha256": "5d97b7bb72a6f7d739c57ed82dd6a694e37040b1abd37eb71e6e2b7668026630",
+        "git_blob": "8f9915cfed38d6eec9cb3531b2fee0b346f3f2c2"
+      }
+    },
+    {
+      "source_directory": "oct11-selected-spin-route",
+      "freeze": "candidate-freeze.json",
+      "expected_sha256": "4d6dc803306d6cfb89b36951f99f6a196eaf8199b1819e59dc97fcd43b95e4aa",
+      "destination": "input/selected-physical-spins-gaussian/author",
+      "role": "Exact frozen SSG-v1 author candidate",
+      "bound_files": 14,
+      "freeze_identity": {
+        "bytes": 10827,
+        "LF": 309,
+        "CR": 0,
+        "sha256": "4d6dc803306d6cfb89b36951f99f6a196eaf8199b1819e59dc97fcd43b95e4aa",
+        "git_blob": "503ac1117bfc751a78ea2c626bcdaff425c05b5e"
+      }
+    },
+    {
+      "source_directory": "oct11-source-response-route/ssg-review-preparation",
+      "freeze": "preparation-freeze.json",
+      "expected_sha256": "32e648002bc31e9b394ca5d24044cd7f9bce3bb5c9d6cfef5eef5d4c6ece4bb6",
+      "destination": "input/selected-physical-spins-gaussian/review/preparation",
+      "role": "Current nonauthor independent old-source preparation",
+      "bound_files": 27,
+      "freeze_identity": {
+        "bytes": 7840,
+        "LF": 239,
+        "CR": 0,
+        "sha256": "32e648002bc31e9b394ca5d24044cd7f9bce3bb5c9d6cfef5eef5d4c6ece4bb6",
+        "git_blob": "1e2215162e911168255087bd902a51b74a8b6c9f"
+      }
+    },
+    {
+      "source_directory": "oct11-source-response-route/ssg-review",
+      "freeze": "review-freeze.json",
+      "expected_sha256": "e9e36b1006aa6a6c017a3aeda3151522b8505587386b7cb0169e34ad831cd76d",
+      "destination": "input/selected-physical-spins-gaussian/review/candidate",
+      "role": "Current complete independent nonauthor review",
+      "bound_files": 45,
+      "freeze_identity": {
+        "bytes": 14520,
+        "LF": 415,
+        "CR": 0,
+        "sha256": "e9e36b1006aa6a6c017a3aeda3151522b8505587386b7cb0169e34ad831cd76d",
+        "git_blob": "c35b1c14d0b7f1d01b255a6af18e7bc1d8644f25"
+      }
+    }
+  ],
+  "native_memberships_including_shared_paths": [
+    {
+      "native_base": "oct11-selected-spin-route",
+      "relative_path": "sources/AGENTS.md",
+      "destination": "input/selected-physical-spins-gaussian/author/sources/AGENTS.md",
+      "bytes": 817,
+      "LF": 30,
+      "CR": 0,
+      "sha256": "49ff520dbef71839bf31dc590e8e94e1795d5ef27eb247341e09a6d159f16e25",
+      "git_blob": "0f0b092d419aeb62b1cccce22a8c66929b38e05a"
+    },
+    {
+      "native_base": "oct11-selected-spin-route",
+      "relative_path": "sources/input/problem.md",
+      "destination": "input/selected-physical-spins-gaussian/author/sources/input/problem.md",
+      "bytes": 2519,
+      "LF": 18,
+      "CR": 0,
+      "sha256": "84a5746a2a32d5502efe3527c7be3f0fd1d17da98eb5834e2b394264ab5c5010",
+      "git_blob": "56bf8b6e961c7421f5f71ea4d8a8c44d75250b81"
+    },
+    {
+      "native_base": "oct11-selected-spin-route",
+      "relative_path": "sources/ENTRY.md",
+      "destination": "input/selected-physical-spins-gaussian/author/sources/ENTRY.md",
+      "bytes": 167759,
+      "LF": 422,
+      "CR": 0,
+      "sha256": "c2ec3532713fb223d49a2efcdc0f579676fc0de81dbe0c0e39e2ea7f5090971b",
+      "git_blob": "cc48a55ce42d6164102f10c40f203bfe58752f08"
+    },
+    {
+      "native_base": "oct11-selected-spin-route",
+      "relative_path": "sources/work/natural-fk-input-and-original-prefix-kernel.md",
+      "destination": "input/selected-physical-spins-gaussian/author/sources/work/natural-fk-input-and-original-prefix-kernel.md",
+      "bytes": 24570,
+      "LF": 246,
+      "CR": 0,
+      "sha256": "b7a36b0298973e506109f713916371de92c1c5aa0b42c89562cec3726d371adc",
+      "git_blob": "ccbcc3e6e1d5a50c96d5b7b94f4a964c02ec0c80"
+    },
+    {
+      "native_base": "oct11-selected-spin-route",
+      "relative_path": "sources/work/terminal-full-pool-contact-and-prediction.md",
+      "destination": "input/selected-physical-spins-gaussian/author/sources/work/terminal-full-pool-contact-and-prediction.md",
+      "bytes": 15201,
+      "LF": 136,
+      "CR": 0,
+      "sha256": "6bd74cfdea820388ae47e4822346a0d948c1b13e556978dd0e6e6955fa3ff23f",
+      "git_blob": "7e4f05c563318ef147954c1c366c64bcb58b18b4"
+    },
+    {
+      "native_base": "oct11-selected-spin-route",
+      "relative_path": "sources/work/minimal-source-hit-lift-of-the-original-late-chi.md",
+      "destination": "input/selected-physical-spins-gaussian/author/sources/work/minimal-source-hit-lift-of-the-original-late-chi.md",
+      "bytes": 19570,
+      "LF": 209,
+      "CR": 0,
+      "sha256": "7f5aa4cad7514247a639e9a115b52d815f6116ecf4bdfe5e6b74196db0f8e0b2",
+      "git_blob": "a82ad117c5d20a3dd7e4aaff9365257bf3a0803e"
+    },
+    {
+      "native_base": "oct11-selected-spin-route",
+      "relative_path": "sources/work/conditional-completion-and-unpaid-prediction-contrast.md",
+      "destination": "input/selected-physical-spins-gaussian/author/sources/work/conditional-completion-and-unpaid-prediction-contrast.md",
+      "bytes": 10046,
+      "LF": 91,
+      "CR": 0,
+      "sha256": "5f5b127e8b9d82972e53cb8f3fa684f20477fc88c52a360e7988698e298be653",
+      "git_blob": "0c50f52dc5a68506c991ce9db7a8ab6b8adbaaa0"
+    },
+    {
+      "native_base": "oct11-selected-spin-route",
+      "relative_path": "sources/peer336/work/current-fk-completion.md",
+      "destination": "input/selected-physical-spins-gaussian/author/sources/peer336/work/current-fk-completion.md",
+      "bytes": 26387,
+      "LF": 350,
+      "CR": 0,
+      "sha256": "7e80d21e1cb076158774b3f9e53ec958c41a4996ec57fb82668508a5b0c8eec5",
+      "git_blob": "bcbf5e6f78a4c0690b70fbdae0c89cd13d2d329a"
+    },
+    {
+      "native_base": "oct11-selected-spin-route",
+      "relative_path": "sources/peer336/work/current-color-source.md",
+      "destination": "input/selected-physical-spins-gaussian/author/sources/peer336/work/current-color-source.md",
+      "bytes": 16496,
+      "LF": 289,
+      "CR": 0,
+      "sha256": "24da9c6e407f2de5de428c34322a5eda527beb3ccbc50b7560e47d560530b5fa",
+      "git_blob": "bc3c46be0a0f7b78f70dd3666a05a0bdec0edad8"
+    },
+    {
+      "native_base": "oct11-selected-spin-route",
+      "relative_path": "sources/peer336/work/fk-fourth-geometry.md",
+      "destination": "input/selected-physical-spins-gaussian/author/sources/peer336/work/fk-fourth-geometry.md",
+      "bytes": 26734,
+      "LF": 462,
+      "CR": 0,
+      "sha256": "baa67a46550faca34a948eddfaf6a7bb62f767fd0f41de4e92cdafc579005080",
+      "git_blob": "ba88f645fb378c56c22c4420c8fd65858e53e2f3"
+    },
+    {
+      "native_base": "oct11-selected-spin-route",
+      "relative_path": "sources/peer331/work/ns-predictable-prefix-information.md",
+      "destination": "input/selected-physical-spins-gaussian/author/sources/peer331/work/ns-predictable-prefix-information.md",
+      "bytes": 26198,
+      "LF": 420,
+      "CR": 0,
+      "sha256": "dfc1b428c981d08ccbaad729e89b4584d65df1e51383f74f860dca982fe11a19",
+      "git_blob": "20a46f1520944cf769ff1b7f05be05c2660df841"
+    },
+    {
+      "native_base": "oct11-selected-spin-route",
+      "relative_path": "sources/peer336/msg/current-fk-completion-review.md",
+      "destination": "input/selected-physical-spins-gaussian/author/sources/peer336/msg/current-fk-completion-review.md",
+      "bytes": 21413,
+      "LF": 211,
+      "CR": 0,
+      "sha256": "8db585f5980d558452b09cb87a3e4a6ac4044bb3dcd4ee67d4eae4a963b87f64",
+      "git_blob": "07bd84d90ebf07038b6f313ba83ec99fc6174f55"
+    },
+    {
+      "native_base": "oct11-selected-spin-route",
+      "relative_path": "sources/peer336/msg/current-color-source-review.md",
+      "destination": "input/selected-physical-spins-gaussian/author/sources/peer336/msg/current-color-source-review.md",
+      "bytes": 12860,
+      "LF": 195,
+      "CR": 0,
+      "sha256": "7acd6c48218182ec0858988331e23551b28b2b896f832f281ca6cd527683f694",
+      "git_blob": "3c1af2c1626c00203fc3a792144a357ce8612780"
+    },
+    {
+      "native_base": "oct11-selected-spin-route",
+      "relative_path": "sources/peer336/msg/fk-fourth-geometry-review.md",
+      "destination": "input/selected-physical-spins-gaussian/author/sources/peer336/msg/fk-fourth-geometry-review.md",
+      "bytes": 11473,
+      "LF": 107,
+      "CR": 0,
+      "sha256": "57e0bff30be78838dae99f16e7ebc5c2279f71bee184c6afc340e7eec7e3f221",
+      "git_blob": "931337ce8f3c15e2b3c25891b846c45bb528c360"
+    },
+    {
+      "native_base": "oct11-selected-spin-route",
+      "relative_path": "sources/work/review-natural-fk-input-and-original-prefix-kernel.md",
+      "destination": "input/selected-physical-spins-gaussian/author/sources/work/review-natural-fk-input-and-original-prefix-kernel.md",
+      "bytes": 19627,
+      "LF": 108,
+      "CR": 0,
+      "sha256": "d04b87d2ca1a93935af4a92370b4c38223e0df22b127a81868801930357d2b3d",
+      "git_blob": "9c0b75aeef8a40b24df0fa6e51c17ef61ed28bde"
+    },
+    {
+      "native_base": "oct11-selected-spin-route",
+      "relative_path": "sources/work/review-terminal-full-pool-contact-and-prediction.md",
+      "destination": "input/selected-physical-spins-gaussian/author/sources/work/review-terminal-full-pool-contact-and-prediction.md",
+      "bytes": 16021,
+      "LF": 67,
+      "CR": 0,
+      "sha256": "756f7c5944f4c235a54f58d426ab51eaea380d30fcbf323edae4eafc2b6d23f1",
+      "git_blob": "5fc9cdcc1061b263021d7a2d7e56924454aefda3"
+    },
+    {
+      "native_base": "oct11-selected-spin-route",
+      "relative_path": "sources/work/review-minimal-source-hit-lift-of-the-original-late-chi.md",
+      "destination": "input/selected-physical-spins-gaussian/author/sources/work/review-minimal-source-hit-lift-of-the-original-late-chi.md",
+      "bytes": 13131,
+      "LF": 83,
+      "CR": 0,
+      "sha256": "223bef74362fefc7bc02c81c5b911936c15eaf7d3ad009018fddff90da1434d7",
+      "git_blob": "268a4775f35d1b76b5d43fd26186b14bd72ecd79"
+    },
+    {
+      "native_base": "oct11-selected-spin-route",
+      "relative_path": "sources/work/review-conditional-completion-and-unpaid-prediction-contrast.md",
+      "destination": "input/selected-physical-spins-gaussian/author/sources/work/review-conditional-completion-and-unpaid-prediction-contrast.md",
+      "bytes": 13881,
+      "LF": 69,
+      "CR": 0,
+      "sha256": "ce257d669f1bd3e09d1e81be405b83f5df16fc9da17c4fbb9e358124086efa85",
+      "git_blob": "3b35f8d6a918409da0d542102e84ef18ba80d9e5"
+    },
+    {
+      "native_base": "oct11-selected-spin-route",
+      "relative_path": "sources/work/complete-proper-q-critical-records-and-terminal-transport.md",
+      "destination": "input/selected-physical-spins-gaussian/author/sources/work/complete-proper-q-critical-records-and-terminal-transport.md",
+      "bytes": 19412,
+      "LF": 168,
+      "CR": 0,
+      "sha256": "59e7e271b873b7c82ad5e3609e2e7f54289e0d349375196dd517ada5c90f3dc0",
+      "git_blob": "3051a3b61ff3348cd32b7654a84ed3bd44d57794"
+    },
+    {
+      "native_base": "oct11-selected-spin-route",
+      "relative_path": "sources/work/capped-original-completion-and-terminal-variance.md",
+      "destination": "input/selected-physical-spins-gaussian/author/sources/work/capped-original-completion-and-terminal-variance.md",
+      "bytes": 20451,
+      "LF": 209,
+      "CR": 0,
+      "sha256": "d4e9ebfbd482d8fae981d06dffa63c232d0d6ea79257bd75b6c8eecc2cabeb2b",
+      "git_blob": "2571f1fd42ba0e35835edc1f96a17e1487b91c5d"
+    },
+    {
+      "native_base": "oct11-selected-spin-route",
+      "relative_path": "sources/work/completed-geometry-and-pinned-response-interface.md",
+      "destination": "input/selected-physical-spins-gaussian/author/sources/work/completed-geometry-and-pinned-response-interface.md",
+      "bytes": 18750,
+      "LF": 218,
+      "CR": 0,
+      "sha256": "f68ef3f9601bf3b321d41d63c4f302dca06d4f9b1c2a5c9816ef8ebc9611d2b0",
+      "git_blob": "a5116d8553b2e352dd39ca33c15f71061facf322"
+    },
+    {
+      "native_base": "oct11-selected-spin-route",
+      "relative_path": "sources/peer331/work/ns-original-completion-energy-audit.md",
+      "destination": "input/selected-physical-spins-gaussian/author/sources/peer331/work/ns-original-completion-energy-audit.md",
+      "bytes": 16855,
+      "LF": 245,
+      "CR": 0,
+      "sha256": "e365c67dcc2ae7a7300d78b09122a8e4a8ffd68db2948c72299356fda8bf4a2e",
+      "git_blob": "79f2f14400cfec18b23600f6f494dfbbf6b2b015"
+    },
+    {
+      "native_base": "oct11-selected-spin-route",
+      "relative_path": "preparation.md",
+      "destination": "input/selected-physical-spins-gaussian/author/preparation.md",
+      "bytes": 9388,
+      "LF": 52,
+      "CR": 0,
+      "sha256": "32a42e063201be8e03b25c4301961754f8cf97d21387339257f6ec43e4aad665",
+      "git_blob": "9983bff0a877f0c94d619ce384cddee1a04e2a60"
+    },
+    {
+      "native_base": "oct11-selected-spin-route",
+      "relative_path": "source-acquisition.json",
+      "destination": "input/selected-physical-spins-gaussian/author/source-acquisition.json",
+      "bytes": 9617,
+      "LF": 131,
+      "CR": 0,
+      "sha256": "8b4cf6a61e43fb4f8217b57918a82e2c405db97011f45de9c5a87fab45bfd1af",
+      "git_blob": "1438fa12f34373d584602f044e2956a36491baa0"
+    },
+    {
+      "native_base": "oct11-selected-spin-route",
+      "relative_path": "freeze_preparation.py",
+      "destination": "input/selected-physical-spins-gaussian/author/freeze_preparation.py",
+      "bytes": 2465,
+      "LF": 46,
+      "CR": 0,
+      "sha256": "18857a1dacdefbfe6e7193ac82f797a7e93ba00e8d3f7a01704de5294b15d4df",
+      "git_blob": "5aeaca9f81fbac3d23f2b8f51cba7ad179f37e5b"
+    },
+    {
+      "native_base": "oct11-selected-spin-route",
+      "relative_path": "preparation-freeze.json",
+      "destination": "input/selected-physical-spins-gaussian/author/preparation-freeze.json",
+      "bytes": 15548,
+      "LF": 287,
+      "CR": 0,
+      "sha256": "5d97b7bb72a6f7d739c57ed82dd6a694e37040b1abd37eb71e6e2b7668026630",
+      "git_blob": "8f9915cfed38d6eec9cb3531b2fee0b346f3f2c2"
+    },
+    {
+      "native_base": "oct11-selected-spin-route",
+      "relative_path": "selected-physical-spins-and-gaussian-observations.md",
+      "destination": "input/selected-physical-spins-gaussian/author/selected-physical-spins-and-gaussian-observations.md",
+      "bytes": 38355,
+      "LF": 421,
+      "CR": 0,
+      "sha256": "0185ae2de1b1912e6e31cd94478f29e953dbf7882b41208f8f99ba2182b8474a",
+      "git_blob": "b2be1b6e26c1d06df062bf8b198a75efac35821f"
+    },
+    {
+      "native_base": "oct11-selected-spin-route",
+      "relative_path": "complete-independent-review-request.md",
+      "destination": "input/selected-physical-spins-gaussian/author/complete-independent-review-request.md",
+      "bytes": 9624,
+      "LF": 40,
+      "CR": 0,
+      "sha256": "08d257c176e15e9273eeefed1bf36b2b1ff1ca5c80de88f12ad194effa5891ad",
+      "git_blob": "e5bff5bd298d77f503980998115848383574baea"
+    },
+    {
+      "native_base": "oct11-selected-spin-route",
+      "relative_path": "contribution-and-execution-ledger.md",
+      "destination": "input/selected-physical-spins-gaussian/author/contribution-and-execution-ledger.md",
+      "bytes": 6565,
+      "LF": 36,
+      "CR": 0,
+      "sha256": "860840f6d4bfbdf1d9c6d4a661465392cd31640702d352a4bc070f8c00791bba",
+      "git_blob": "5bdedafd0b8ff736a445905e5f53a3f7c9d925dd"
+    },
+    {
+      "native_base": "oct11-selected-spin-route",
+      "relative_path": "post-preparation-source-disclosure.md",
+      "destination": "input/selected-physical-spins-gaussian/author/post-preparation-source-disclosure.md",
+      "bytes": 7076,
+      "LF": 50,
+      "CR": 0,
+      "sha256": "7c520298dc11964d05d5818497a11ef71afbd6eb18493cab5744bd611cd1ab5a",
+      "git_blob": "c4e13d9d4becc577ecbe2c702854631150a0e16b"
+    },
+    {
+      "native_base": "oct11-selected-spin-route",
+      "relative_path": "post-preparation-source-manifest.json",
+      "destination": "input/selected-physical-spins-gaussian/author/post-preparation-source-manifest.json",
+      "bytes": 1982,
+      "LF": 43,
+      "CR": 0,
+      "sha256": "d02608d4fed50c40e5d8d9962de7c0578f0ab9ab51dc7161dda47908b9380586",
+      "git_blob": "04ab771fcf77935aa49a2d4528214d4f7b21360e"
+    },
+    {
+      "native_base": "oct11-selected-spin-route",
+      "relative_path": "post-preparation-sources/complete-posterior-energy-comparison.md",
+      "destination": "input/selected-physical-spins-gaussian/author/post-preparation-sources/complete-posterior-energy-comparison.md",
+      "bytes": 21303,
+      "LF": 321,
+      "CR": 0,
+      "sha256": "ee00c3530866211d24d21f0fe1d6e171da652ffd55a2de3757cb57a841fcedea",
+      "git_blob": "473ae7988c6debac984b1eced2f4721bf2a90513"
+    },
+    {
+      "native_base": "oct11-selected-spin-route",
+      "relative_path": "post-preparation-sources/gaussian-likelihood-moment-budget.md",
+      "destination": "input/selected-physical-spins-gaussian/author/post-preparation-sources/gaussian-likelihood-moment-budget.md",
+      "bytes": 14786,
+      "LF": 248,
+      "CR": 0,
+      "sha256": "f61b9ceac750fe78fc0fae82010efebdfc5629c2ce5460e5cc8b55be4d601c38",
+      "git_blob": "711bf6e6c0d8a34be51cda78d0d000bd2599c0d1"
+    },
+    {
+      "native_base": "oct11-selected-spin-route",
+      "relative_path": "history/ssg-initial-unfrozen-draft.md",
+      "destination": "input/selected-physical-spins-gaussian/author/history/ssg-initial-unfrozen-draft.md",
+      "bytes": 28455,
+      "LF": 319,
+      "CR": 0,
+      "sha256": "cdfa93cb11c342aecec588c62441ab3fe4e3f2ef7e3d7ecd011ac437d0d41a94",
+      "git_blob": "17fa925e44c3763320cb7cfb7c0dfb68e05e2a42"
+    },
+    {
+      "native_base": "oct11-selected-spin-route",
+      "relative_path": "history/initial-draft-preservation.json",
+      "destination": "input/selected-physical-spins-gaussian/author/history/initial-draft-preservation.json",
+      "bytes": 816,
+      "LF": 17,
+      "CR": 0,
+      "sha256": "e3d1ac2ee115c236a7a7f154a2763de3f70604f57ae36737c1ccfcf70a581d90",
+      "git_blob": "132b0c2e190ebf9976d19d9018b0e5fae47b58d8"
+    },
+    {
+      "native_base": "oct11-selected-spin-route",
+      "relative_path": "preparation-freeze.json",
+      "destination": "input/selected-physical-spins-gaussian/author/preparation-freeze.json",
+      "bytes": 15548,
+      "LF": 287,
+      "CR": 0,
+      "sha256": "5d97b7bb72a6f7d739c57ed82dd6a694e37040b1abd37eb71e6e2b7668026630",
+      "git_blob": "8f9915cfed38d6eec9cb3531b2fee0b346f3f2c2"
+    },
+    {
+      "native_base": "oct11-selected-spin-route",
+      "relative_path": "preparation.md",
+      "destination": "input/selected-physical-spins-gaussian/author/preparation.md",
+      "bytes": 9388,
+      "LF": 52,
+      "CR": 0,
+      "sha256": "32a42e063201be8e03b25c4301961754f8cf97d21387339257f6ec43e4aad665",
+      "git_blob": "9983bff0a877f0c94d619ce384cddee1a04e2a60"
+    },
+    {
+      "native_base": "oct11-selected-spin-route",
+      "relative_path": "source-acquisition.json",
+      "destination": "input/selected-physical-spins-gaussian/author/source-acquisition.json",
+      "bytes": 9617,
+      "LF": 131,
+      "CR": 0,
+      "sha256": "8b4cf6a61e43fb4f8217b57918a82e2c405db97011f45de9c5a87fab45bfd1af",
+      "git_blob": "1438fa12f34373d584602f044e2956a36491baa0"
+    },
+    {
+      "native_base": "oct11-selected-spin-route",
+      "relative_path": "freeze_preparation.py",
+      "destination": "input/selected-physical-spins-gaussian/author/freeze_preparation.py",
+      "bytes": 2465,
+      "LF": 46,
+      "CR": 0,
+      "sha256": "18857a1dacdefbfe6e7193ac82f797a7e93ba00e8d3f7a01704de5294b15d4df",
+      "git_blob": "5aeaca9f81fbac3d23f2b8f51cba7ad179f37e5b"
+    },
+    {
+      "native_base": "oct11-selected-spin-route",
+      "relative_path": "freeze_candidate.py",
+      "destination": "input/selected-physical-spins-gaussian/author/freeze_candidate.py",
+      "bytes": 5542,
+      "LF": 123,
+      "CR": 0,
+      "sha256": "65cb14be4c5af3995d75d088524a8dd3ea3340862a3cd3b0d022434f71ec50db",
+      "git_blob": "60fff81870051d5f6dae336783079f9f64f19f1f"
+    },
+    {
+      "native_base": "oct11-selected-spin-route",
+      "relative_path": "candidate-freeze.json",
+      "destination": "input/selected-physical-spins-gaussian/author/candidate-freeze.json",
+      "bytes": 10827,
+      "LF": 309,
+      "CR": 0,
+      "sha256": "4d6dc803306d6cfb89b36951f99f6a196eaf8199b1819e59dc97fcd43b95e4aa",
+      "git_blob": "503ac1117bfc751a78ea2c626bcdaff425c05b5e"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review-preparation",
+      "relative_path": "contact-history.md",
+      "destination": "input/selected-physical-spins-gaussian/review/preparation/contact-history.md",
+      "bytes": 5896,
+      "LF": 30,
+      "CR": 0,
+      "sha256": "55c9814087dd0e5556d4a3da91ba5b7181c42de8adcfe321b3ebe058e5c0eb01",
+      "git_blob": "cafcc5f7fcb24d3c998f7857825846c4fbc0d544"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review-preparation",
+      "relative_path": "fixed-source-tree-chain.json",
+      "destination": "input/selected-physical-spins-gaussian/review/preparation/fixed-source-tree-chain.json",
+      "bytes": 40028,
+      "LF": 860,
+      "CR": 0,
+      "sha256": "459922fc3f242c72a399bdefe4a6d061d39cf42fe7d05914b2dc924ad6c04977",
+      "git_blob": "6d1441125f0593848565b6830061081e3af32e9f"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review-preparation",
+      "relative_path": "freeze_preparation.py",
+      "destination": "input/selected-physical-spins-gaussian/review/preparation/freeze_preparation.py",
+      "bytes": 4635,
+      "LF": 100,
+      "CR": 0,
+      "sha256": "4044273a4ee143d7f5b16a597c639ab021abd666cbf04e7f35a68a6fcc1d901f",
+      "git_blob": "673d36c22964172c7efa76759cf759520d8569c0"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review-preparation",
+      "relative_path": "preparation.md",
+      "destination": "input/selected-physical-spins-gaussian/review/preparation/preparation.md",
+      "bytes": 31908,
+      "LF": 267,
+      "CR": 0,
+      "sha256": "4879f042a2e72f33373949dd20f1435a5cf84b24f6e562fb7565bdee4ee6712c",
+      "git_blob": "6912883b802f69ae61e025d97df56728a5ee4ec9"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review-preparation",
+      "relative_path": "prior-frozen-verification.json",
+      "destination": "input/selected-physical-spins-gaussian/review/preparation/prior-frozen-verification.json",
+      "bytes": 909,
+      "LF": 28,
+      "CR": 0,
+      "sha256": "2ec4afb8f34167f3d3ef323a986db55f8fd1f6262f478cdb54854a25d1ce2a17",
+      "git_blob": "198a4068382a7f21a6a7537f1108bc523497a2b2"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review-preparation",
+      "relative_path": "source/ancestor/IH-review.md",
+      "destination": "input/selected-physical-spins-gaussian/review/preparation/source/ancestor/IH-review.md",
+      "bytes": 39843,
+      "LF": 210,
+      "CR": 0,
+      "sha256": "6ba6ea70a4f8c3bb7bb55450dc3ce0338c6e7d2deadc826c0d28dc1964e7e038",
+      "git_blob": "0c8cd1da57bdc00aa4d9b0f4354eede16c89c045"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review-preparation",
+      "relative_path": "source/ancestor/IH.md",
+      "destination": "input/selected-physical-spins-gaussian/review/preparation/source/ancestor/IH.md",
+      "bytes": 26198,
+      "LF": 420,
+      "CR": 0,
+      "sha256": "dfc1b428c981d08ccbaad729e89b4584d65df1e51383f74f860dca982fe11a19",
+      "git_blob": "20a46f1520944cf769ff1b7f05be05c2660df841"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review-preparation",
+      "relative_path": "source/ancestor/OC-review.md",
+      "destination": "input/selected-physical-spins-gaussian/review/preparation/source/ancestor/OC-review.md",
+      "bytes": 24052,
+      "LF": 114,
+      "CR": 0,
+      "sha256": "ffece2c0bdf22be07421c36cee5202ed58a82f95be3a0a6f114a87bc9ceaeb66",
+      "git_blob": "26d10feb5e2aeee2b1aaa8381104ac9358a34f2e"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review-preparation",
+      "relative_path": "source/ancestor/OC.md",
+      "destination": "input/selected-physical-spins-gaussian/review/preparation/source/ancestor/OC.md",
+      "bytes": 16855,
+      "LF": 245,
+      "CR": 0,
+      "sha256": "e365c67dcc2ae7a7300d78b09122a8e4a8ffd68db2948c72299356fda8bf4a2e",
+      "git_blob": "79f2f14400cfec18b23600f6f494dfbbf6b2b015"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review-preparation",
+      "relative_path": "source/defect/CCNP-review.md",
+      "destination": "input/selected-physical-spins-gaussian/review/preparation/source/defect/CCNP-review.md",
+      "bytes": 25066,
+      "LF": 163,
+      "CR": 0,
+      "sha256": "081685e7c69e9cf64175e918c6c87df9edbee76d0587aff698b105d47707d02a",
+      "git_blob": "a5b5cfe2dcd8c5deba50066b1b211aa9e52355dd"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review-preparation",
+      "relative_path": "source/defect/CCNP.md",
+      "destination": "input/selected-physical-spins-gaussian/review/preparation/source/defect/CCNP.md",
+      "bytes": 21538,
+      "LF": 365,
+      "CR": 0,
+      "sha256": "37607e4829cf3427c6b5b3669fb5bc6fb4081ebdefd1dc0b509365ea787ed256",
+      "git_blob": "8dfdf81a30e2053922c3c384df079fff39ef6fc7"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review-preparation",
+      "relative_path": "source/peer36/CCS-review.md",
+      "destination": "input/selected-physical-spins-gaussian/review/preparation/source/peer36/CCS-review.md",
+      "bytes": 12860,
+      "LF": 195,
+      "CR": 0,
+      "sha256": "7acd6c48218182ec0858988331e23551b28b2b896f832f281ca6cd527683f694",
+      "git_blob": "3c1af2c1626c00203fc3a792144a357ce8612780"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review-preparation",
+      "relative_path": "source/peer36/CCS.md",
+      "destination": "input/selected-physical-spins-gaussian/review/preparation/source/peer36/CCS.md",
+      "bytes": 16496,
+      "LF": 289,
+      "CR": 0,
+      "sha256": "24da9c6e407f2de5de428c34322a5eda527beb3ccbc50b7560e47d560530b5fa",
+      "git_blob": "bc3c46be0a0f7b78f70dd3666a05a0bdec0edad8"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review-preparation",
+      "relative_path": "source/peer36/CFK-review.md",
+      "destination": "input/selected-physical-spins-gaussian/review/preparation/source/peer36/CFK-review.md",
+      "bytes": 21413,
+      "LF": 211,
+      "CR": 0,
+      "sha256": "8db585f5980d558452b09cb87a3e4a6ac4044bb3dcd4ee67d4eae4a963b87f64",
+      "git_blob": "07bd84d90ebf07038b6f313ba83ec99fc6174f55"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review-preparation",
+      "relative_path": "source/peer36/CFK.md",
+      "destination": "input/selected-physical-spins-gaussian/review/preparation/source/peer36/CFK.md",
+      "bytes": 26387,
+      "LF": 350,
+      "CR": 0,
+      "sha256": "7e80d21e1cb076158774b3f9e53ec958c41a4996ec57fb82668508a5b0c8eec5",
+      "git_blob": "bcbf5e6f78a4c0690b70fbdae0c89cd13d2d329a"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review-preparation",
+      "relative_path": "source/peer36/FG-review.md",
+      "destination": "input/selected-physical-spins-gaussian/review/preparation/source/peer36/FG-review.md",
+      "bytes": 11473,
+      "LF": 107,
+      "CR": 0,
+      "sha256": "57e0bff30be78838dae99f16e7ebc5c2279f71bee184c6afc340e7eec7e3f221",
+      "git_blob": "931337ce8f3c15e2b3c25891b846c45bb528c360"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review-preparation",
+      "relative_path": "source/peer36/FG.md",
+      "destination": "input/selected-physical-spins-gaussian/review/preparation/source/peer36/FG.md",
+      "bytes": 26734,
+      "LF": 462,
+      "CR": 0,
+      "sha256": "baa67a46550faca34a948eddfaf6a7bb62f767fd0f41de4e92cdafc579005080",
+      "git_blob": "ba88f645fb378c56c22c4420c8fd65858e53e2f3"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review-preparation",
+      "relative_path": "source/peer36/QB-review.md",
+      "destination": "input/selected-physical-spins-gaussian/review/preparation/source/peer36/QB-review.md",
+      "bytes": 12509,
+      "LF": 129,
+      "CR": 0,
+      "sha256": "ff6e740f0e55fec159e6952788b403c64527aed47cf908656fa28a9f3a9f03f2",
+      "git_blob": "4b58093aaeaaa0c65595b6faa0eab02ea66794fb"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review-preparation",
+      "relative_path": "source/peer36/QB.md",
+      "destination": "input/selected-physical-spins-gaussian/review/preparation/source/peer36/QB.md",
+      "bytes": 27755,
+      "LF": 574,
+      "CR": 0,
+      "sha256": "a9f3af045f852f2c87d4365bc8604020bc201e51a20cce74cce7cc3c7be43bca",
+      "git_blob": "a80f73033dfcb39047a21e33364d5980e2d33ef0"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review-preparation",
+      "relative_path": "source/work/complete-posterior-energy-comparison.md",
+      "destination": "input/selected-physical-spins-gaussian/review/preparation/source/work/complete-posterior-energy-comparison.md",
+      "bytes": 21303,
+      "LF": 321,
+      "CR": 0,
+      "sha256": "ee00c3530866211d24d21f0fe1d6e171da652ffd55a2de3757cb57a841fcedea",
+      "git_blob": "473ae7988c6debac984b1eced2f4721bf2a90513"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review-preparation",
+      "relative_path": "source/work/gaussian-likelihood-moment-budget.md",
+      "destination": "input/selected-physical-spins-gaussian/review/preparation/source/work/gaussian-likelihood-moment-budget.md",
+      "bytes": 14786,
+      "LF": 248,
+      "CR": 0,
+      "sha256": "f61b9ceac750fe78fc0fae82010efebdfc5629c2ce5460e5cc8b55be4d601c38",
+      "git_blob": "711bf6e6c0d8a34be51cda78d0d000bd2599c0d1"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review-preparation",
+      "relative_path": "source/work/natural-fk-input-and-original-prefix-kernel.md",
+      "destination": "input/selected-physical-spins-gaussian/review/preparation/source/work/natural-fk-input-and-original-prefix-kernel.md",
+      "bytes": 24570,
+      "LF": 246,
+      "CR": 0,
+      "sha256": "b7a36b0298973e506109f713916371de92c1c5aa0b42c89562cec3726d371adc",
+      "git_blob": "ccbcc3e6e1d5a50c96d5b7b94f4a964c02ec0c80"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review-preparation",
+      "relative_path": "source/work/review-complete-posterior-energy-comparison.md",
+      "destination": "input/selected-physical-spins-gaussian/review/preparation/source/work/review-complete-posterior-energy-comparison.md",
+      "bytes": 18680,
+      "LF": 129,
+      "CR": 0,
+      "sha256": "9d4f6d889c416083aff1f3169a7420225fbfe02271c3ac75410772a9b200249f",
+      "git_blob": "5bf56a798746171adac1d3b9ded7f132b20a055a"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review-preparation",
+      "relative_path": "source/work/review-gaussian-likelihood-moment-budget.md",
+      "destination": "input/selected-physical-spins-gaussian/review/preparation/source/work/review-gaussian-likelihood-moment-budget.md",
+      "bytes": 21300,
+      "LF": 220,
+      "CR": 0,
+      "sha256": "34ad168df8e892b31e49f29208970452e6ba2450e72052094c03e1ee0a893d8b",
+      "git_blob": "43c1e50f5f9a9dd188de31b77cf57a83a9f91812"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review-preparation",
+      "relative_path": "source/work/review-natural-fk-input-and-original-prefix-kernel.md",
+      "destination": "input/selected-physical-spins-gaussian/review/preparation/source/work/review-natural-fk-input-and-original-prefix-kernel.md",
+      "bytes": 19627,
+      "LF": 108,
+      "CR": 0,
+      "sha256": "d04b87d2ca1a93935af4a92370b4c38223e0df22b127a81868801930357d2b3d",
+      "git_blob": "9c0b75aeef8a40b24df0fa6e51c17ef61ed28bde"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review-preparation",
+      "relative_path": "source-expected.json",
+      "destination": "input/selected-physical-spins-gaussian/review/preparation/source-expected.json",
+      "bytes": 13870,
+      "LF": 187,
+      "CR": 0,
+      "sha256": "c0d28fae30c64f27d3039a32fbad64b6139334bea6bff90c755ff7c5a0912d47",
+      "git_blob": "a72bb85a3fd712f5e95775be9fa70fbbf7583a95"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review-preparation",
+      "relative_path": "source-identities.json",
+      "destination": "input/selected-physical-spins-gaussian/review/preparation/source-identities.json",
+      "bytes": 18706,
+      "LF": 307,
+      "CR": 0,
+      "sha256": "31dce37b48ac847f61e1ba842d63c0c7aa4b82983470c44e8d1d1998066a7506",
+      "git_blob": "9955ef667bd6882b656abf1fce143a554411476a"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review-preparation",
+      "relative_path": "preparation-freeze.json",
+      "destination": "input/selected-physical-spins-gaussian/review/preparation/preparation-freeze.json",
+      "bytes": 7840,
+      "LF": 239,
+      "CR": 0,
+      "sha256": "32e648002bc31e9b394ca5d24044cd7f9bce3bb5c9d6cfef5eef5d4c6ece4bb6",
+      "git_blob": "1e2215162e911168255087bd902a51b74a8b6c9f"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review",
+      "relative_path": "complete-independent-review.md",
+      "destination": "input/selected-physical-spins-gaussian/review/candidate/complete-independent-review.md",
+      "bytes": 41439,
+      "LF": 261,
+      "CR": 0,
+      "sha256": "3b92cd170dcd642d126bf001fb3acae5c2e4d08d86e67019bb0a1c12975c1088",
+      "git_blob": "73f402f612cca607eded085a40a31e9600db883c"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review",
+      "relative_path": "coverage.json",
+      "destination": "input/selected-physical-spins-gaussian/review/candidate/coverage.json",
+      "bytes": 12836,
+      "LF": 363,
+      "CR": 0,
+      "sha256": "9e23f5a1fa5979cf0647343240fb1a0bb359a6c70b09a224d9a9f08fce069eb8",
+      "git_blob": "d2fc934c8880f49ff81919d0b3568afed26c3c34"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review",
+      "relative_path": "execution-and-contact.md",
+      "destination": "input/selected-physical-spins-gaussian/review/candidate/execution-and-contact.md",
+      "bytes": 11233,
+      "LF": 63,
+      "CR": 0,
+      "sha256": "73361f8242571f431711d63c510c25f3fd5a761393628c8e02ecfe638e8429d4",
+      "git_blob": "e9909eb6426b30ea961ce3558960dd0e38304f9d"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review",
+      "relative_path": "final-integrity.json",
+      "destination": "input/selected-physical-spins-gaussian/review/candidate/final-integrity.json",
+      "bytes": 2954,
+      "LF": 81,
+      "CR": 0,
+      "sha256": "512a5faeb98e181c6ec2c6fb9dbe7819702e2ec6998bd440876da4118e4a6b0d",
+      "git_blob": "237393a4427621de5cfa61a51754963ca763b294"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review",
+      "relative_path": "freeze_review.py",
+      "destination": "input/selected-physical-spins-gaussian/review/candidate/freeze_review.py",
+      "bytes": 7739,
+      "LF": 174,
+      "CR": 0,
+      "sha256": "f7a59e7ab47879d683df3ada93aac5bbb3d618a55b72ffec4fbbee10672f62bd",
+      "git_blob": "4d646ea5c1fbd61c0257136b0a47066efd86d789"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review",
+      "relative_path": "intake-identities.json",
+      "destination": "input/selected-physical-spins-gaussian/review/candidate/intake-identities.json",
+      "bytes": 12068,
+      "LF": 359,
+      "CR": 0,
+      "sha256": "283453536ed8d9e66534038120edecaee4d8e5c5348acae242a059190dd1286b",
+      "git_blob": "5364490cd8a525dfa9161a00fa41e96d93307883"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review",
+      "relative_path": "intake_bytes.py",
+      "destination": "input/selected-physical-spins-gaussian/review/candidate/intake_bytes.py",
+      "bytes": 3211,
+      "LF": 75,
+      "CR": 0,
+      "sha256": "dcd28c956f933da4a65e5e8e996c813b25a16cb1084507e47c1bc2cf8f666236",
+      "git_blob": "e263d9c5f3e6e96aa7d4a458923b9ed20443453a"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review",
+      "relative_path": "received/candidate-freeze.json",
+      "destination": "input/selected-physical-spins-gaussian/review/candidate/received/candidate-freeze.json",
+      "bytes": 10827,
+      "LF": 309,
+      "CR": 0,
+      "sha256": "4d6dc803306d6cfb89b36951f99f6a196eaf8199b1819e59dc97fcd43b95e4aa",
+      "git_blob": "503ac1117bfc751a78ea2c626bcdaff425c05b5e"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review",
+      "relative_path": "received/complete-independent-review-request.md",
+      "destination": "input/selected-physical-spins-gaussian/review/candidate/received/complete-independent-review-request.md",
+      "bytes": 9624,
+      "LF": 40,
+      "CR": 0,
+      "sha256": "08d257c176e15e9273eeefed1bf36b2b1ff1ca5c80de88f12ad194effa5891ad",
+      "git_blob": "e5bff5bd298d77f503980998115848383574baea"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review",
+      "relative_path": "received/contribution-and-execution-ledger.md",
+      "destination": "input/selected-physical-spins-gaussian/review/candidate/received/contribution-and-execution-ledger.md",
+      "bytes": 6565,
+      "LF": 36,
+      "CR": 0,
+      "sha256": "860840f6d4bfbdf1d9c6d4a661465392cd31640702d352a4bc070f8c00791bba",
+      "git_blob": "5bdedafd0b8ff736a445905e5f53a3f7c9d925dd"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review",
+      "relative_path": "received/freeze_candidate.py",
+      "destination": "input/selected-physical-spins-gaussian/review/candidate/received/freeze_candidate.py",
+      "bytes": 5542,
+      "LF": 123,
+      "CR": 0,
+      "sha256": "65cb14be4c5af3995d75d088524a8dd3ea3340862a3cd3b0d022434f71ec50db",
+      "git_blob": "60fff81870051d5f6dae336783079f9f64f19f1f"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review",
+      "relative_path": "received/freeze_preparation.py",
+      "destination": "input/selected-physical-spins-gaussian/review/candidate/received/freeze_preparation.py",
+      "bytes": 2465,
+      "LF": 46,
+      "CR": 0,
+      "sha256": "18857a1dacdefbfe6e7193ac82f797a7e93ba00e8d3f7a01704de5294b15d4df",
+      "git_blob": "5aeaca9f81fbac3d23f2b8f51cba7ad179f37e5b"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review",
+      "relative_path": "received/history/initial-draft-preservation.json",
+      "destination": "input/selected-physical-spins-gaussian/review/candidate/received/history/initial-draft-preservation.json",
+      "bytes": 816,
+      "LF": 17,
+      "CR": 0,
+      "sha256": "e3d1ac2ee115c236a7a7f154a2763de3f70604f57ae36737c1ccfcf70a581d90",
+      "git_blob": "132b0c2e190ebf9976d19d9018b0e5fae47b58d8"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review",
+      "relative_path": "received/history/ssg-initial-unfrozen-draft.md",
+      "destination": "input/selected-physical-spins-gaussian/review/candidate/received/history/ssg-initial-unfrozen-draft.md",
+      "bytes": 28455,
+      "LF": 319,
+      "CR": 0,
+      "sha256": "cdfa93cb11c342aecec588c62441ab3fe4e3f2ef7e3d7ecd011ac437d0d41a94",
+      "git_blob": "17fa925e44c3763320cb7cfb7c0dfb68e05e2a42"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review",
+      "relative_path": "received/post-preparation-source-disclosure.md",
+      "destination": "input/selected-physical-spins-gaussian/review/candidate/received/post-preparation-source-disclosure.md",
+      "bytes": 7076,
+      "LF": 50,
+      "CR": 0,
+      "sha256": "7c520298dc11964d05d5818497a11ef71afbd6eb18493cab5744bd611cd1ab5a",
+      "git_blob": "c4e13d9d4becc577ecbe2c702854631150a0e16b"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review",
+      "relative_path": "received/post-preparation-source-manifest.json",
+      "destination": "input/selected-physical-spins-gaussian/review/candidate/received/post-preparation-source-manifest.json",
+      "bytes": 1982,
+      "LF": 43,
+      "CR": 0,
+      "sha256": "d02608d4fed50c40e5d8d9962de7c0578f0ab9ab51dc7161dda47908b9380586",
+      "git_blob": "04ab771fcf77935aa49a2d4528214d4f7b21360e"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review",
+      "relative_path": "received/post-preparation-sources/complete-posterior-energy-comparison.md",
+      "destination": "input/selected-physical-spins-gaussian/review/candidate/received/post-preparation-sources/complete-posterior-energy-comparison.md",
+      "bytes": 21303,
+      "LF": 321,
+      "CR": 0,
+      "sha256": "ee00c3530866211d24d21f0fe1d6e171da652ffd55a2de3757cb57a841fcedea",
+      "git_blob": "473ae7988c6debac984b1eced2f4721bf2a90513"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review",
+      "relative_path": "received/post-preparation-sources/gaussian-likelihood-moment-budget.md",
+      "destination": "input/selected-physical-spins-gaussian/review/candidate/received/post-preparation-sources/gaussian-likelihood-moment-budget.md",
+      "bytes": 14786,
+      "LF": 248,
+      "CR": 0,
+      "sha256": "f61b9ceac750fe78fc0fae82010efebdfc5629c2ce5460e5cc8b55be4d601c38",
+      "git_blob": "711bf6e6c0d8a34be51cda78d0d000bd2599c0d1"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review",
+      "relative_path": "received/preparation-freeze.json",
+      "destination": "input/selected-physical-spins-gaussian/review/candidate/received/preparation-freeze.json",
+      "bytes": 15548,
+      "LF": 287,
+      "CR": 0,
+      "sha256": "5d97b7bb72a6f7d739c57ed82dd6a694e37040b1abd37eb71e6e2b7668026630",
+      "git_blob": "8f9915cfed38d6eec9cb3531b2fee0b346f3f2c2"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review",
+      "relative_path": "received/preparation.md",
+      "destination": "input/selected-physical-spins-gaussian/review/candidate/received/preparation.md",
+      "bytes": 9388,
+      "LF": 52,
+      "CR": 0,
+      "sha256": "32a42e063201be8e03b25c4301961754f8cf97d21387339257f6ec43e4aad665",
+      "git_blob": "9983bff0a877f0c94d619ce384cddee1a04e2a60"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review",
+      "relative_path": "received/selected-physical-spins-and-gaussian-observations.md",
+      "destination": "input/selected-physical-spins-gaussian/review/candidate/received/selected-physical-spins-and-gaussian-observations.md",
+      "bytes": 38355,
+      "LF": 421,
+      "CR": 0,
+      "sha256": "0185ae2de1b1912e6e31cd94478f29e953dbf7882b41208f8f99ba2182b8474a",
+      "git_blob": "b2be1b6e26c1d06df062bf8b198a75efac35821f"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review",
+      "relative_path": "received/source-acquisition.json",
+      "destination": "input/selected-physical-spins-gaussian/review/candidate/received/source-acquisition.json",
+      "bytes": 9617,
+      "LF": 131,
+      "CR": 0,
+      "sha256": "8b4cf6a61e43fb4f8217b57918a82e2c405db97011f45de9c5a87fab45bfd1af",
+      "git_blob": "1438fa12f34373d584602f044e2956a36491baa0"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review",
+      "relative_path": "received/sources/AGENTS.md",
+      "destination": "input/selected-physical-spins-gaussian/review/candidate/received/sources/AGENTS.md",
+      "bytes": 817,
+      "LF": 30,
+      "CR": 0,
+      "sha256": "49ff520dbef71839bf31dc590e8e94e1795d5ef27eb247341e09a6d159f16e25",
+      "git_blob": "0f0b092d419aeb62b1cccce22a8c66929b38e05a"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review",
+      "relative_path": "received/sources/ENTRY.md",
+      "destination": "input/selected-physical-spins-gaussian/review/candidate/received/sources/ENTRY.md",
+      "bytes": 167759,
+      "LF": 422,
+      "CR": 0,
+      "sha256": "c2ec3532713fb223d49a2efcdc0f579676fc0de81dbe0c0e39e2ea7f5090971b",
+      "git_blob": "cc48a55ce42d6164102f10c40f203bfe58752f08"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review",
+      "relative_path": "received/sources/input/problem.md",
+      "destination": "input/selected-physical-spins-gaussian/review/candidate/received/sources/input/problem.md",
+      "bytes": 2519,
+      "LF": 18,
+      "CR": 0,
+      "sha256": "84a5746a2a32d5502efe3527c7be3f0fd1d17da98eb5834e2b394264ab5c5010",
+      "git_blob": "56bf8b6e961c7421f5f71ea4d8a8c44d75250b81"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review",
+      "relative_path": "received/sources/peer331/work/ns-original-completion-energy-audit.md",
+      "destination": "input/selected-physical-spins-gaussian/review/candidate/received/sources/peer331/work/ns-original-completion-energy-audit.md",
+      "bytes": 16855,
+      "LF": 245,
+      "CR": 0,
+      "sha256": "e365c67dcc2ae7a7300d78b09122a8e4a8ffd68db2948c72299356fda8bf4a2e",
+      "git_blob": "79f2f14400cfec18b23600f6f494dfbbf6b2b015"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review",
+      "relative_path": "received/sources/peer331/work/ns-predictable-prefix-information.md",
+      "destination": "input/selected-physical-spins-gaussian/review/candidate/received/sources/peer331/work/ns-predictable-prefix-information.md",
+      "bytes": 26198,
+      "LF": 420,
+      "CR": 0,
+      "sha256": "dfc1b428c981d08ccbaad729e89b4584d65df1e51383f74f860dca982fe11a19",
+      "git_blob": "20a46f1520944cf769ff1b7f05be05c2660df841"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review",
+      "relative_path": "received/sources/peer336/msg/current-color-source-review.md",
+      "destination": "input/selected-physical-spins-gaussian/review/candidate/received/sources/peer336/msg/current-color-source-review.md",
+      "bytes": 12860,
+      "LF": 195,
+      "CR": 0,
+      "sha256": "7acd6c48218182ec0858988331e23551b28b2b896f832f281ca6cd527683f694",
+      "git_blob": "3c1af2c1626c00203fc3a792144a357ce8612780"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review",
+      "relative_path": "received/sources/peer336/msg/current-fk-completion-review.md",
+      "destination": "input/selected-physical-spins-gaussian/review/candidate/received/sources/peer336/msg/current-fk-completion-review.md",
+      "bytes": 21413,
+      "LF": 211,
+      "CR": 0,
+      "sha256": "8db585f5980d558452b09cb87a3e4a6ac4044bb3dcd4ee67d4eae4a963b87f64",
+      "git_blob": "07bd84d90ebf07038b6f313ba83ec99fc6174f55"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review",
+      "relative_path": "received/sources/peer336/msg/fk-fourth-geometry-review.md",
+      "destination": "input/selected-physical-spins-gaussian/review/candidate/received/sources/peer336/msg/fk-fourth-geometry-review.md",
+      "bytes": 11473,
+      "LF": 107,
+      "CR": 0,
+      "sha256": "57e0bff30be78838dae99f16e7ebc5c2279f71bee184c6afc340e7eec7e3f221",
+      "git_blob": "931337ce8f3c15e2b3c25891b846c45bb528c360"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review",
+      "relative_path": "received/sources/peer336/work/current-color-source.md",
+      "destination": "input/selected-physical-spins-gaussian/review/candidate/received/sources/peer336/work/current-color-source.md",
+      "bytes": 16496,
+      "LF": 289,
+      "CR": 0,
+      "sha256": "24da9c6e407f2de5de428c34322a5eda527beb3ccbc50b7560e47d560530b5fa",
+      "git_blob": "bc3c46be0a0f7b78f70dd3666a05a0bdec0edad8"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review",
+      "relative_path": "received/sources/peer336/work/current-fk-completion.md",
+      "destination": "input/selected-physical-spins-gaussian/review/candidate/received/sources/peer336/work/current-fk-completion.md",
+      "bytes": 26387,
+      "LF": 350,
+      "CR": 0,
+      "sha256": "7e80d21e1cb076158774b3f9e53ec958c41a4996ec57fb82668508a5b0c8eec5",
+      "git_blob": "bcbf5e6f78a4c0690b70fbdae0c89cd13d2d329a"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review",
+      "relative_path": "received/sources/peer336/work/fk-fourth-geometry.md",
+      "destination": "input/selected-physical-spins-gaussian/review/candidate/received/sources/peer336/work/fk-fourth-geometry.md",
+      "bytes": 26734,
+      "LF": 462,
+      "CR": 0,
+      "sha256": "baa67a46550faca34a948eddfaf6a7bb62f767fd0f41de4e92cdafc579005080",
+      "git_blob": "ba88f645fb378c56c22c4420c8fd65858e53e2f3"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review",
+      "relative_path": "received/sources/work/capped-original-completion-and-terminal-variance.md",
+      "destination": "input/selected-physical-spins-gaussian/review/candidate/received/sources/work/capped-original-completion-and-terminal-variance.md",
+      "bytes": 20451,
+      "LF": 209,
+      "CR": 0,
+      "sha256": "d4e9ebfbd482d8fae981d06dffa63c232d0d6ea79257bd75b6c8eecc2cabeb2b",
+      "git_blob": "2571f1fd42ba0e35835edc1f96a17e1487b91c5d"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review",
+      "relative_path": "received/sources/work/complete-proper-q-critical-records-and-terminal-transport.md",
+      "destination": "input/selected-physical-spins-gaussian/review/candidate/received/sources/work/complete-proper-q-critical-records-and-terminal-transport.md",
+      "bytes": 19412,
+      "LF": 168,
+      "CR": 0,
+      "sha256": "59e7e271b873b7c82ad5e3609e2e7f54289e0d349375196dd517ada5c90f3dc0",
+      "git_blob": "3051a3b61ff3348cd32b7654a84ed3bd44d57794"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review",
+      "relative_path": "received/sources/work/completed-geometry-and-pinned-response-interface.md",
+      "destination": "input/selected-physical-spins-gaussian/review/candidate/received/sources/work/completed-geometry-and-pinned-response-interface.md",
+      "bytes": 18750,
+      "LF": 218,
+      "CR": 0,
+      "sha256": "f68ef3f9601bf3b321d41d63c4f302dca06d4f9b1c2a5c9816ef8ebc9611d2b0",
+      "git_blob": "a5116d8553b2e352dd39ca33c15f71061facf322"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review",
+      "relative_path": "received/sources/work/conditional-completion-and-unpaid-prediction-contrast.md",
+      "destination": "input/selected-physical-spins-gaussian/review/candidate/received/sources/work/conditional-completion-and-unpaid-prediction-contrast.md",
+      "bytes": 10046,
+      "LF": 91,
+      "CR": 0,
+      "sha256": "5f5b127e8b9d82972e53cb8f3fa684f20477fc88c52a360e7988698e298be653",
+      "git_blob": "0c50f52dc5a68506c991ce9db7a8ab6b8adbaaa0"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review",
+      "relative_path": "received/sources/work/minimal-source-hit-lift-of-the-original-late-chi.md",
+      "destination": "input/selected-physical-spins-gaussian/review/candidate/received/sources/work/minimal-source-hit-lift-of-the-original-late-chi.md",
+      "bytes": 19570,
+      "LF": 209,
+      "CR": 0,
+      "sha256": "7f5aa4cad7514247a639e9a115b52d815f6116ecf4bdfe5e6b74196db0f8e0b2",
+      "git_blob": "a82ad117c5d20a3dd7e4aaff9365257bf3a0803e"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review",
+      "relative_path": "received/sources/work/natural-fk-input-and-original-prefix-kernel.md",
+      "destination": "input/selected-physical-spins-gaussian/review/candidate/received/sources/work/natural-fk-input-and-original-prefix-kernel.md",
+      "bytes": 24570,
+      "LF": 246,
+      "CR": 0,
+      "sha256": "b7a36b0298973e506109f713916371de92c1c5aa0b42c89562cec3726d371adc",
+      "git_blob": "ccbcc3e6e1d5a50c96d5b7b94f4a964c02ec0c80"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review",
+      "relative_path": "received/sources/work/review-conditional-completion-and-unpaid-prediction-contrast.md",
+      "destination": "input/selected-physical-spins-gaussian/review/candidate/received/sources/work/review-conditional-completion-and-unpaid-prediction-contrast.md",
+      "bytes": 13881,
+      "LF": 69,
+      "CR": 0,
+      "sha256": "ce257d669f1bd3e09d1e81be405b83f5df16fc9da17c4fbb9e358124086efa85",
+      "git_blob": "3b35f8d6a918409da0d542102e84ef18ba80d9e5"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review",
+      "relative_path": "received/sources/work/review-minimal-source-hit-lift-of-the-original-late-chi.md",
+      "destination": "input/selected-physical-spins-gaussian/review/candidate/received/sources/work/review-minimal-source-hit-lift-of-the-original-late-chi.md",
+      "bytes": 13131,
+      "LF": 83,
+      "CR": 0,
+      "sha256": "223bef74362fefc7bc02c81c5b911936c15eaf7d3ad009018fddff90da1434d7",
+      "git_blob": "268a4775f35d1b76b5d43fd26186b14bd72ecd79"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review",
+      "relative_path": "received/sources/work/review-natural-fk-input-and-original-prefix-kernel.md",
+      "destination": "input/selected-physical-spins-gaussian/review/candidate/received/sources/work/review-natural-fk-input-and-original-prefix-kernel.md",
+      "bytes": 19627,
+      "LF": 108,
+      "CR": 0,
+      "sha256": "d04b87d2ca1a93935af4a92370b4c38223e0df22b127a81868801930357d2b3d",
+      "git_blob": "9c0b75aeef8a40b24df0fa6e51c17ef61ed28bde"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review",
+      "relative_path": "received/sources/work/review-terminal-full-pool-contact-and-prediction.md",
+      "destination": "input/selected-physical-spins-gaussian/review/candidate/received/sources/work/review-terminal-full-pool-contact-and-prediction.md",
+      "bytes": 16021,
+      "LF": 67,
+      "CR": 0,
+      "sha256": "756f7c5944f4c235a54f58d426ab51eaea380d30fcbf323edae4eafc2b6d23f1",
+      "git_blob": "5fc9cdcc1061b263021d7a2d7e56924454aefda3"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review",
+      "relative_path": "received/sources/work/terminal-full-pool-contact-and-prediction.md",
+      "destination": "input/selected-physical-spins-gaussian/review/candidate/received/sources/work/terminal-full-pool-contact-and-prediction.md",
+      "bytes": 15201,
+      "LF": 136,
+      "CR": 0,
+      "sha256": "6bd74cfdea820388ae47e4822346a0d948c1b13e556978dd0e6e6955fa3ff23f",
+      "git_blob": "7e4f05c563318ef147954c1c366c64bcb58b18b4"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review",
+      "relative_path": "source-object-crosscheck.json",
+      "destination": "input/selected-physical-spins-gaussian/review/candidate/source-object-crosscheck.json",
+      "bytes": 13307,
+      "LF": 233,
+      "CR": 0,
+      "sha256": "d854f95b09937ad1056886d7eca32762ce38cf3776d609f7a27c03d9c9850daf",
+      "git_blob": "0d266ff3814708943887a20f1991e85ed46f0bef"
+    },
+    {
+      "native_base": "oct11-source-response-route/ssg-review",
+      "relative_path": "review-freeze.json",
+      "destination": "input/selected-physical-spins-gaussian/review/candidate/review-freeze.json",
+      "bytes": 14520,
+      "LF": 415,
+      "CR": 0,
+      "sha256": "e9e36b1006aa6a6c017a3aeda3151522b8505587386b7cb0169e34ad831cd76d",
+      "git_blob": "c35b1c14d0b7f1d01b255a6af18e7bc1d8644f25"
+    }
+  ],
+  "native_unique_destination_count": 111,
+  "native_membership_count": 115,
+  "declared_files_before_manifest_itself": [
+    {
+      "path": "ENTRY.md",
+      "source": "oct11-root-continuation/ssg-publication-preparation/navigation/ENTRY.md",
+      "role": "Exact reversible additive navigation",
+      "bytes": 170039,
+      "LF": 426,
+      "CR": 0,
+      "sha256": "2b5305538ae7bba29c7af77ff96f77eba3ff2058cc8041309caf73bead396bb4",
+      "git_blob": "f91f310f7f0c27e91c19fd3d6e826c1f0f9dffae"
+    },
+    {
+      "path": "README.md",
+      "source": "oct11-root-continuation/ssg-publication-preparation/navigation/README.md",
+      "role": "Exact reversible additive navigation",
+      "bytes": 421596,
+      "LF": 3376,
+      "CR": 0,
+      "sha256": "c79275ff7cf241590b7d61b2044d9ae60f62f9b4d8f50fdc5cf4f275c5bf6a13",
+      "git_blob": "b3c4570ae14d38bb9f54ba634f083644ad24b873"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian-source-audit.md",
+      "source": "oct11-root-continuation/ssg-source-audit.md",
+      "role": "Current root source audit",
+      "bytes": 5786,
+      "LF": 48,
+      "CR": 0,
+      "sha256": "012e284b0ab6e3e977852ab294518bfcabe0c850478e0b73a909adfc40d760df",
+      "git_blob": "e56125ffea2fbdc97c31a4dd00b9d3890c30a515"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/README.md",
+      "source": "oct11-root-continuation/ssg-package-readme.md",
+      "role": "Native package entry",
+      "bytes": 1200,
+      "LF": 9,
+      "CR": 0,
+      "sha256": "4b224b6615297f6c3212712dbb4ccb7ee446896ff5392b6c75323e0c22f20ddc",
+      "git_blob": "053a0b88178dfdc7c409d10f9dae4ba8b493fb2d"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/author/candidate-freeze.json",
+      "source": "oct11-selected-spin-route/candidate-freeze.json",
+      "role": "Exact frozen SSG-v1 author candidate: freeze",
+      "bytes": 10827,
+      "LF": 309,
+      "CR": 0,
+      "sha256": "4d6dc803306d6cfb89b36951f99f6a196eaf8199b1819e59dc97fcd43b95e4aa",
+      "git_blob": "503ac1117bfc751a78ea2c626bcdaff425c05b5e"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/author/complete-independent-review-request.md",
+      "source": "oct11-selected-spin-route/complete-independent-review-request.md",
+      "role": "Exact frozen SSG-v1 author candidate",
+      "bytes": 9624,
+      "LF": 40,
+      "CR": 0,
+      "sha256": "08d257c176e15e9273eeefed1bf36b2b1ff1ca5c80de88f12ad194effa5891ad",
+      "git_blob": "e5bff5bd298d77f503980998115848383574baea"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/author/contribution-and-execution-ledger.md",
+      "source": "oct11-selected-spin-route/contribution-and-execution-ledger.md",
+      "role": "Exact frozen SSG-v1 author candidate",
+      "bytes": 6565,
+      "LF": 36,
+      "CR": 0,
+      "sha256": "860840f6d4bfbdf1d9c6d4a661465392cd31640702d352a4bc070f8c00791bba",
+      "git_blob": "5bdedafd0b8ff736a445905e5f53a3f7c9d925dd"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/author/freeze_candidate.py",
+      "source": "oct11-selected-spin-route/freeze_candidate.py",
+      "role": "Exact frozen SSG-v1 author candidate",
+      "bytes": 5542,
+      "LF": 123,
+      "CR": 0,
+      "sha256": "65cb14be4c5af3995d75d088524a8dd3ea3340862a3cd3b0d022434f71ec50db",
+      "git_blob": "60fff81870051d5f6dae336783079f9f64f19f1f"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/author/freeze_preparation.py",
+      "source": "oct11-selected-spin-route/freeze_preparation.py",
+      "role": "Exact frozen SSG-v1 author candidate",
+      "bytes": 2465,
+      "LF": 46,
+      "CR": 0,
+      "sha256": "18857a1dacdefbfe6e7193ac82f797a7e93ba00e8d3f7a01704de5294b15d4df",
+      "git_blob": "5aeaca9f81fbac3d23f2b8f51cba7ad179f37e5b"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/author/history/initial-draft-preservation.json",
+      "source": "oct11-selected-spin-route/history/initial-draft-preservation.json",
+      "role": "Exact frozen SSG-v1 author candidate",
+      "bytes": 816,
+      "LF": 17,
+      "CR": 0,
+      "sha256": "e3d1ac2ee115c236a7a7f154a2763de3f70604f57ae36737c1ccfcf70a581d90",
+      "git_blob": "132b0c2e190ebf9976d19d9018b0e5fae47b58d8"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/author/history/ssg-initial-unfrozen-draft.md",
+      "source": "oct11-selected-spin-route/history/ssg-initial-unfrozen-draft.md",
+      "role": "Exact frozen SSG-v1 author candidate",
+      "bytes": 28455,
+      "LF": 319,
+      "CR": 0,
+      "sha256": "cdfa93cb11c342aecec588c62441ab3fe4e3f2ef7e3d7ecd011ac437d0d41a94",
+      "git_blob": "17fa925e44c3763320cb7cfb7c0dfb68e05e2a42"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/author/post-preparation-source-disclosure.md",
+      "source": "oct11-selected-spin-route/post-preparation-source-disclosure.md",
+      "role": "Exact frozen SSG-v1 author candidate",
+      "bytes": 7076,
+      "LF": 50,
+      "CR": 0,
+      "sha256": "7c520298dc11964d05d5818497a11ef71afbd6eb18493cab5744bd611cd1ab5a",
+      "git_blob": "c4e13d9d4becc577ecbe2c702854631150a0e16b"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/author/post-preparation-source-manifest.json",
+      "source": "oct11-selected-spin-route/post-preparation-source-manifest.json",
+      "role": "Exact frozen SSG-v1 author candidate",
+      "bytes": 1982,
+      "LF": 43,
+      "CR": 0,
+      "sha256": "d02608d4fed50c40e5d8d9962de7c0578f0ab9ab51dc7161dda47908b9380586",
+      "git_blob": "04ab771fcf77935aa49a2d4528214d4f7b21360e"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/author/post-preparation-sources/complete-posterior-energy-comparison.md",
+      "source": "oct11-selected-spin-route/post-preparation-sources/complete-posterior-energy-comparison.md",
+      "role": "Exact frozen SSG-v1 author candidate",
+      "bytes": 21303,
+      "LF": 321,
+      "CR": 0,
+      "sha256": "ee00c3530866211d24d21f0fe1d6e171da652ffd55a2de3757cb57a841fcedea",
+      "git_blob": "473ae7988c6debac984b1eced2f4721bf2a90513"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/author/post-preparation-sources/gaussian-likelihood-moment-budget.md",
+      "source": "oct11-selected-spin-route/post-preparation-sources/gaussian-likelihood-moment-budget.md",
+      "role": "Exact frozen SSG-v1 author candidate",
+      "bytes": 14786,
+      "LF": 248,
+      "CR": 0,
+      "sha256": "f61b9ceac750fe78fc0fae82010efebdfc5629c2ce5460e5cc8b55be4d601c38",
+      "git_blob": "711bf6e6c0d8a34be51cda78d0d000bd2599c0d1"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/author/preparation-freeze.json",
+      "source": "oct11-selected-spin-route/preparation-freeze.json",
+      "role": "Exact frozen SSG-v1 author candidate",
+      "bytes": 15548,
+      "LF": 287,
+      "CR": 0,
+      "sha256": "5d97b7bb72a6f7d739c57ed82dd6a694e37040b1abd37eb71e6e2b7668026630",
+      "git_blob": "8f9915cfed38d6eec9cb3531b2fee0b346f3f2c2"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/author/preparation.md",
+      "source": "oct11-selected-spin-route/preparation.md",
+      "role": "Exact frozen SSG-v1 author candidate",
+      "bytes": 9388,
+      "LF": 52,
+      "CR": 0,
+      "sha256": "32a42e063201be8e03b25c4301961754f8cf97d21387339257f6ec43e4aad665",
+      "git_blob": "9983bff0a877f0c94d619ce384cddee1a04e2a60"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/author/selected-physical-spins-and-gaussian-observations.md",
+      "source": "oct11-selected-spin-route/selected-physical-spins-and-gaussian-observations.md",
+      "role": "Exact frozen SSG-v1 author candidate",
+      "bytes": 38355,
+      "LF": 421,
+      "CR": 0,
+      "sha256": "0185ae2de1b1912e6e31cd94478f29e953dbf7882b41208f8f99ba2182b8474a",
+      "git_blob": "b2be1b6e26c1d06df062bf8b198a75efac35821f"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/author/source-acquisition.json",
+      "source": "oct11-selected-spin-route/source-acquisition.json",
+      "role": "Exact frozen SSG-v1 author candidate",
+      "bytes": 9617,
+      "LF": 131,
+      "CR": 0,
+      "sha256": "8b4cf6a61e43fb4f8217b57918a82e2c405db97011f45de9c5a87fab45bfd1af",
+      "git_blob": "1438fa12f34373d584602f044e2956a36491baa0"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/author/sources/AGENTS.md",
+      "source": "oct11-selected-spin-route/sources/AGENTS.md",
+      "role": "Author frozen old-source preparation",
+      "bytes": 817,
+      "LF": 30,
+      "CR": 0,
+      "sha256": "49ff520dbef71839bf31dc590e8e94e1795d5ef27eb247341e09a6d159f16e25",
+      "git_blob": "0f0b092d419aeb62b1cccce22a8c66929b38e05a"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/author/sources/ENTRY.md",
+      "source": "oct11-selected-spin-route/sources/ENTRY.md",
+      "role": "Author frozen old-source preparation",
+      "bytes": 167759,
+      "LF": 422,
+      "CR": 0,
+      "sha256": "c2ec3532713fb223d49a2efcdc0f579676fc0de81dbe0c0e39e2ea7f5090971b",
+      "git_blob": "cc48a55ce42d6164102f10c40f203bfe58752f08"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/author/sources/input/problem.md",
+      "source": "oct11-selected-spin-route/sources/input/problem.md",
+      "role": "Author frozen old-source preparation",
+      "bytes": 2519,
+      "LF": 18,
+      "CR": 0,
+      "sha256": "84a5746a2a32d5502efe3527c7be3f0fd1d17da98eb5834e2b394264ab5c5010",
+      "git_blob": "56bf8b6e961c7421f5f71ea4d8a8c44d75250b81"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/author/sources/peer331/work/ns-original-completion-energy-audit.md",
+      "source": "oct11-selected-spin-route/sources/peer331/work/ns-original-completion-energy-audit.md",
+      "role": "Author frozen old-source preparation",
+      "bytes": 16855,
+      "LF": 245,
+      "CR": 0,
+      "sha256": "e365c67dcc2ae7a7300d78b09122a8e4a8ffd68db2948c72299356fda8bf4a2e",
+      "git_blob": "79f2f14400cfec18b23600f6f494dfbbf6b2b015"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/author/sources/peer331/work/ns-predictable-prefix-information.md",
+      "source": "oct11-selected-spin-route/sources/peer331/work/ns-predictable-prefix-information.md",
+      "role": "Author frozen old-source preparation",
+      "bytes": 26198,
+      "LF": 420,
+      "CR": 0,
+      "sha256": "dfc1b428c981d08ccbaad729e89b4584d65df1e51383f74f860dca982fe11a19",
+      "git_blob": "20a46f1520944cf769ff1b7f05be05c2660df841"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/author/sources/peer336/msg/current-color-source-review.md",
+      "source": "oct11-selected-spin-route/sources/peer336/msg/current-color-source-review.md",
+      "role": "Author frozen old-source preparation",
+      "bytes": 12860,
+      "LF": 195,
+      "CR": 0,
+      "sha256": "7acd6c48218182ec0858988331e23551b28b2b896f832f281ca6cd527683f694",
+      "git_blob": "3c1af2c1626c00203fc3a792144a357ce8612780"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/author/sources/peer336/msg/current-fk-completion-review.md",
+      "source": "oct11-selected-spin-route/sources/peer336/msg/current-fk-completion-review.md",
+      "role": "Author frozen old-source preparation",
+      "bytes": 21413,
+      "LF": 211,
+      "CR": 0,
+      "sha256": "8db585f5980d558452b09cb87a3e4a6ac4044bb3dcd4ee67d4eae4a963b87f64",
+      "git_blob": "07bd84d90ebf07038b6f313ba83ec99fc6174f55"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/author/sources/peer336/msg/fk-fourth-geometry-review.md",
+      "source": "oct11-selected-spin-route/sources/peer336/msg/fk-fourth-geometry-review.md",
+      "role": "Author frozen old-source preparation",
+      "bytes": 11473,
+      "LF": 107,
+      "CR": 0,
+      "sha256": "57e0bff30be78838dae99f16e7ebc5c2279f71bee184c6afc340e7eec7e3f221",
+      "git_blob": "931337ce8f3c15e2b3c25891b846c45bb528c360"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/author/sources/peer336/work/current-color-source.md",
+      "source": "oct11-selected-spin-route/sources/peer336/work/current-color-source.md",
+      "role": "Author frozen old-source preparation",
+      "bytes": 16496,
+      "LF": 289,
+      "CR": 0,
+      "sha256": "24da9c6e407f2de5de428c34322a5eda527beb3ccbc50b7560e47d560530b5fa",
+      "git_blob": "bc3c46be0a0f7b78f70dd3666a05a0bdec0edad8"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/author/sources/peer336/work/current-fk-completion.md",
+      "source": "oct11-selected-spin-route/sources/peer336/work/current-fk-completion.md",
+      "role": "Author frozen old-source preparation",
+      "bytes": 26387,
+      "LF": 350,
+      "CR": 0,
+      "sha256": "7e80d21e1cb076158774b3f9e53ec958c41a4996ec57fb82668508a5b0c8eec5",
+      "git_blob": "bcbf5e6f78a4c0690b70fbdae0c89cd13d2d329a"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/author/sources/peer336/work/fk-fourth-geometry.md",
+      "source": "oct11-selected-spin-route/sources/peer336/work/fk-fourth-geometry.md",
+      "role": "Author frozen old-source preparation",
+      "bytes": 26734,
+      "LF": 462,
+      "CR": 0,
+      "sha256": "baa67a46550faca34a948eddfaf6a7bb62f767fd0f41de4e92cdafc579005080",
+      "git_blob": "ba88f645fb378c56c22c4420c8fd65858e53e2f3"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/author/sources/work/capped-original-completion-and-terminal-variance.md",
+      "source": "oct11-selected-spin-route/sources/work/capped-original-completion-and-terminal-variance.md",
+      "role": "Author frozen old-source preparation",
+      "bytes": 20451,
+      "LF": 209,
+      "CR": 0,
+      "sha256": "d4e9ebfbd482d8fae981d06dffa63c232d0d6ea79257bd75b6c8eecc2cabeb2b",
+      "git_blob": "2571f1fd42ba0e35835edc1f96a17e1487b91c5d"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/author/sources/work/complete-proper-q-critical-records-and-terminal-transport.md",
+      "source": "oct11-selected-spin-route/sources/work/complete-proper-q-critical-records-and-terminal-transport.md",
+      "role": "Author frozen old-source preparation",
+      "bytes": 19412,
+      "LF": 168,
+      "CR": 0,
+      "sha256": "59e7e271b873b7c82ad5e3609e2e7f54289e0d349375196dd517ada5c90f3dc0",
+      "git_blob": "3051a3b61ff3348cd32b7654a84ed3bd44d57794"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/author/sources/work/completed-geometry-and-pinned-response-interface.md",
+      "source": "oct11-selected-spin-route/sources/work/completed-geometry-and-pinned-response-interface.md",
+      "role": "Author frozen old-source preparation",
+      "bytes": 18750,
+      "LF": 218,
+      "CR": 0,
+      "sha256": "f68ef3f9601bf3b321d41d63c4f302dca06d4f9b1c2a5c9816ef8ebc9611d2b0",
+      "git_blob": "a5116d8553b2e352dd39ca33c15f71061facf322"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/author/sources/work/conditional-completion-and-unpaid-prediction-contrast.md",
+      "source": "oct11-selected-spin-route/sources/work/conditional-completion-and-unpaid-prediction-contrast.md",
+      "role": "Author frozen old-source preparation",
+      "bytes": 10046,
+      "LF": 91,
+      "CR": 0,
+      "sha256": "5f5b127e8b9d82972e53cb8f3fa684f20477fc88c52a360e7988698e298be653",
+      "git_blob": "0c50f52dc5a68506c991ce9db7a8ab6b8adbaaa0"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/author/sources/work/minimal-source-hit-lift-of-the-original-late-chi.md",
+      "source": "oct11-selected-spin-route/sources/work/minimal-source-hit-lift-of-the-original-late-chi.md",
+      "role": "Author frozen old-source preparation",
+      "bytes": 19570,
+      "LF": 209,
+      "CR": 0,
+      "sha256": "7f5aa4cad7514247a639e9a115b52d815f6116ecf4bdfe5e6b74196db0f8e0b2",
+      "git_blob": "a82ad117c5d20a3dd7e4aaff9365257bf3a0803e"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/author/sources/work/natural-fk-input-and-original-prefix-kernel.md",
+      "source": "oct11-selected-spin-route/sources/work/natural-fk-input-and-original-prefix-kernel.md",
+      "role": "Author frozen old-source preparation",
+      "bytes": 24570,
+      "LF": 246,
+      "CR": 0,
+      "sha256": "b7a36b0298973e506109f713916371de92c1c5aa0b42c89562cec3726d371adc",
+      "git_blob": "ccbcc3e6e1d5a50c96d5b7b94f4a964c02ec0c80"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/author/sources/work/review-conditional-completion-and-unpaid-prediction-contrast.md",
+      "source": "oct11-selected-spin-route/sources/work/review-conditional-completion-and-unpaid-prediction-contrast.md",
+      "role": "Author frozen old-source preparation",
+      "bytes": 13881,
+      "LF": 69,
+      "CR": 0,
+      "sha256": "ce257d669f1bd3e09d1e81be405b83f5df16fc9da17c4fbb9e358124086efa85",
+      "git_blob": "3b35f8d6a918409da0d542102e84ef18ba80d9e5"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/author/sources/work/review-minimal-source-hit-lift-of-the-original-late-chi.md",
+      "source": "oct11-selected-spin-route/sources/work/review-minimal-source-hit-lift-of-the-original-late-chi.md",
+      "role": "Author frozen old-source preparation",
+      "bytes": 13131,
+      "LF": 83,
+      "CR": 0,
+      "sha256": "223bef74362fefc7bc02c81c5b911936c15eaf7d3ad009018fddff90da1434d7",
+      "git_blob": "268a4775f35d1b76b5d43fd26186b14bd72ecd79"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/author/sources/work/review-natural-fk-input-and-original-prefix-kernel.md",
+      "source": "oct11-selected-spin-route/sources/work/review-natural-fk-input-and-original-prefix-kernel.md",
+      "role": "Author frozen old-source preparation",
+      "bytes": 19627,
+      "LF": 108,
+      "CR": 0,
+      "sha256": "d04b87d2ca1a93935af4a92370b4c38223e0df22b127a81868801930357d2b3d",
+      "git_blob": "9c0b75aeef8a40b24df0fa6e51c17ef61ed28bde"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/author/sources/work/review-terminal-full-pool-contact-and-prediction.md",
+      "source": "oct11-selected-spin-route/sources/work/review-terminal-full-pool-contact-and-prediction.md",
+      "role": "Author frozen old-source preparation",
+      "bytes": 16021,
+      "LF": 67,
+      "CR": 0,
+      "sha256": "756f7c5944f4c235a54f58d426ab51eaea380d30fcbf323edae4eafc2b6d23f1",
+      "git_blob": "5fc9cdcc1061b263021d7a2d7e56924454aefda3"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/author/sources/work/terminal-full-pool-contact-and-prediction.md",
+      "source": "oct11-selected-spin-route/sources/work/terminal-full-pool-contact-and-prediction.md",
+      "role": "Author frozen old-source preparation",
+      "bytes": 15201,
+      "LF": 136,
+      "CR": 0,
+      "sha256": "6bd74cfdea820388ae47e4822346a0d948c1b13e556978dd0e6e6955fa3ff23f",
+      "git_blob": "7e4f05c563318ef147954c1c366c64bcb58b18b4"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/candidate/complete-independent-review.md",
+      "source": "oct11-source-response-route/ssg-review/complete-independent-review.md",
+      "role": "Current complete independent nonauthor review",
+      "bytes": 41439,
+      "LF": 261,
+      "CR": 0,
+      "sha256": "3b92cd170dcd642d126bf001fb3acae5c2e4d08d86e67019bb0a1c12975c1088",
+      "git_blob": "73f402f612cca607eded085a40a31e9600db883c"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/candidate/coverage.json",
+      "source": "oct11-source-response-route/ssg-review/coverage.json",
+      "role": "Current complete independent nonauthor review",
+      "bytes": 12836,
+      "LF": 363,
+      "CR": 0,
+      "sha256": "9e23f5a1fa5979cf0647343240fb1a0bb359a6c70b09a224d9a9f08fce069eb8",
+      "git_blob": "d2fc934c8880f49ff81919d0b3568afed26c3c34"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/candidate/execution-and-contact.md",
+      "source": "oct11-source-response-route/ssg-review/execution-and-contact.md",
+      "role": "Current complete independent nonauthor review",
+      "bytes": 11233,
+      "LF": 63,
+      "CR": 0,
+      "sha256": "73361f8242571f431711d63c510c25f3fd5a761393628c8e02ecfe638e8429d4",
+      "git_blob": "e9909eb6426b30ea961ce3558960dd0e38304f9d"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/candidate/final-integrity.json",
+      "source": "oct11-source-response-route/ssg-review/final-integrity.json",
+      "role": "Current complete independent nonauthor review",
+      "bytes": 2954,
+      "LF": 81,
+      "CR": 0,
+      "sha256": "512a5faeb98e181c6ec2c6fb9dbe7819702e2ec6998bd440876da4118e4a6b0d",
+      "git_blob": "237393a4427621de5cfa61a51754963ca763b294"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/candidate/freeze_review.py",
+      "source": "oct11-source-response-route/ssg-review/freeze_review.py",
+      "role": "Current complete independent nonauthor review",
+      "bytes": 7739,
+      "LF": 174,
+      "CR": 0,
+      "sha256": "f7a59e7ab47879d683df3ada93aac5bbb3d618a55b72ffec4fbbee10672f62bd",
+      "git_blob": "4d646ea5c1fbd61c0257136b0a47066efd86d789"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/candidate/intake-identities.json",
+      "source": "oct11-source-response-route/ssg-review/intake-identities.json",
+      "role": "Current complete independent nonauthor review",
+      "bytes": 12068,
+      "LF": 359,
+      "CR": 0,
+      "sha256": "283453536ed8d9e66534038120edecaee4d8e5c5348acae242a059190dd1286b",
+      "git_blob": "5364490cd8a525dfa9161a00fa41e96d93307883"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/candidate/intake_bytes.py",
+      "source": "oct11-source-response-route/ssg-review/intake_bytes.py",
+      "role": "Current complete independent nonauthor review",
+      "bytes": 3211,
+      "LF": 75,
+      "CR": 0,
+      "sha256": "dcd28c956f933da4a65e5e8e996c813b25a16cb1084507e47c1bc2cf8f666236",
+      "git_blob": "e263d9c5f3e6e96aa7d4a458923b9ed20443453a"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/candidate/received/candidate-freeze.json",
+      "source": "oct11-source-response-route/ssg-review/received/candidate-freeze.json",
+      "role": "Current complete independent nonauthor review",
+      "bytes": 10827,
+      "LF": 309,
+      "CR": 0,
+      "sha256": "4d6dc803306d6cfb89b36951f99f6a196eaf8199b1819e59dc97fcd43b95e4aa",
+      "git_blob": "503ac1117bfc751a78ea2c626bcdaff425c05b5e"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/candidate/received/complete-independent-review-request.md",
+      "source": "oct11-source-response-route/ssg-review/received/complete-independent-review-request.md",
+      "role": "Current complete independent nonauthor review",
+      "bytes": 9624,
+      "LF": 40,
+      "CR": 0,
+      "sha256": "08d257c176e15e9273eeefed1bf36b2b1ff1ca5c80de88f12ad194effa5891ad",
+      "git_blob": "e5bff5bd298d77f503980998115848383574baea"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/candidate/received/contribution-and-execution-ledger.md",
+      "source": "oct11-source-response-route/ssg-review/received/contribution-and-execution-ledger.md",
+      "role": "Current complete independent nonauthor review",
+      "bytes": 6565,
+      "LF": 36,
+      "CR": 0,
+      "sha256": "860840f6d4bfbdf1d9c6d4a661465392cd31640702d352a4bc070f8c00791bba",
+      "git_blob": "5bdedafd0b8ff736a445905e5f53a3f7c9d925dd"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/candidate/received/freeze_candidate.py",
+      "source": "oct11-source-response-route/ssg-review/received/freeze_candidate.py",
+      "role": "Current complete independent nonauthor review",
+      "bytes": 5542,
+      "LF": 123,
+      "CR": 0,
+      "sha256": "65cb14be4c5af3995d75d088524a8dd3ea3340862a3cd3b0d022434f71ec50db",
+      "git_blob": "60fff81870051d5f6dae336783079f9f64f19f1f"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/candidate/received/freeze_preparation.py",
+      "source": "oct11-source-response-route/ssg-review/received/freeze_preparation.py",
+      "role": "Current complete independent nonauthor review",
+      "bytes": 2465,
+      "LF": 46,
+      "CR": 0,
+      "sha256": "18857a1dacdefbfe6e7193ac82f797a7e93ba00e8d3f7a01704de5294b15d4df",
+      "git_blob": "5aeaca9f81fbac3d23f2b8f51cba7ad179f37e5b"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/candidate/received/history/initial-draft-preservation.json",
+      "source": "oct11-source-response-route/ssg-review/received/history/initial-draft-preservation.json",
+      "role": "Current complete independent nonauthor review",
+      "bytes": 816,
+      "LF": 17,
+      "CR": 0,
+      "sha256": "e3d1ac2ee115c236a7a7f154a2763de3f70604f57ae36737c1ccfcf70a581d90",
+      "git_blob": "132b0c2e190ebf9976d19d9018b0e5fae47b58d8"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/candidate/received/history/ssg-initial-unfrozen-draft.md",
+      "source": "oct11-source-response-route/ssg-review/received/history/ssg-initial-unfrozen-draft.md",
+      "role": "Current complete independent nonauthor review",
+      "bytes": 28455,
+      "LF": 319,
+      "CR": 0,
+      "sha256": "cdfa93cb11c342aecec588c62441ab3fe4e3f2ef7e3d7ecd011ac437d0d41a94",
+      "git_blob": "17fa925e44c3763320cb7cfb7c0dfb68e05e2a42"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/candidate/received/post-preparation-source-disclosure.md",
+      "source": "oct11-source-response-route/ssg-review/received/post-preparation-source-disclosure.md",
+      "role": "Current complete independent nonauthor review",
+      "bytes": 7076,
+      "LF": 50,
+      "CR": 0,
+      "sha256": "7c520298dc11964d05d5818497a11ef71afbd6eb18493cab5744bd611cd1ab5a",
+      "git_blob": "c4e13d9d4becc577ecbe2c702854631150a0e16b"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/candidate/received/post-preparation-source-manifest.json",
+      "source": "oct11-source-response-route/ssg-review/received/post-preparation-source-manifest.json",
+      "role": "Current complete independent nonauthor review",
+      "bytes": 1982,
+      "LF": 43,
+      "CR": 0,
+      "sha256": "d02608d4fed50c40e5d8d9962de7c0578f0ab9ab51dc7161dda47908b9380586",
+      "git_blob": "04ab771fcf77935aa49a2d4528214d4f7b21360e"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/candidate/received/post-preparation-sources/complete-posterior-energy-comparison.md",
+      "source": "oct11-source-response-route/ssg-review/received/post-preparation-sources/complete-posterior-energy-comparison.md",
+      "role": "Current complete independent nonauthor review",
+      "bytes": 21303,
+      "LF": 321,
+      "CR": 0,
+      "sha256": "ee00c3530866211d24d21f0fe1d6e171da652ffd55a2de3757cb57a841fcedea",
+      "git_blob": "473ae7988c6debac984b1eced2f4721bf2a90513"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/candidate/received/post-preparation-sources/gaussian-likelihood-moment-budget.md",
+      "source": "oct11-source-response-route/ssg-review/received/post-preparation-sources/gaussian-likelihood-moment-budget.md",
+      "role": "Current complete independent nonauthor review",
+      "bytes": 14786,
+      "LF": 248,
+      "CR": 0,
+      "sha256": "f61b9ceac750fe78fc0fae82010efebdfc5629c2ce5460e5cc8b55be4d601c38",
+      "git_blob": "711bf6e6c0d8a34be51cda78d0d000bd2599c0d1"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/candidate/received/preparation-freeze.json",
+      "source": "oct11-source-response-route/ssg-review/received/preparation-freeze.json",
+      "role": "Current complete independent nonauthor review",
+      "bytes": 15548,
+      "LF": 287,
+      "CR": 0,
+      "sha256": "5d97b7bb72a6f7d739c57ed82dd6a694e37040b1abd37eb71e6e2b7668026630",
+      "git_blob": "8f9915cfed38d6eec9cb3531b2fee0b346f3f2c2"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/candidate/received/preparation.md",
+      "source": "oct11-source-response-route/ssg-review/received/preparation.md",
+      "role": "Current complete independent nonauthor review",
+      "bytes": 9388,
+      "LF": 52,
+      "CR": 0,
+      "sha256": "32a42e063201be8e03b25c4301961754f8cf97d21387339257f6ec43e4aad665",
+      "git_blob": "9983bff0a877f0c94d619ce384cddee1a04e2a60"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/candidate/received/selected-physical-spins-and-gaussian-observations.md",
+      "source": "oct11-source-response-route/ssg-review/received/selected-physical-spins-and-gaussian-observations.md",
+      "role": "Current complete independent nonauthor review",
+      "bytes": 38355,
+      "LF": 421,
+      "CR": 0,
+      "sha256": "0185ae2de1b1912e6e31cd94478f29e953dbf7882b41208f8f99ba2182b8474a",
+      "git_blob": "b2be1b6e26c1d06df062bf8b198a75efac35821f"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/candidate/received/source-acquisition.json",
+      "source": "oct11-source-response-route/ssg-review/received/source-acquisition.json",
+      "role": "Current complete independent nonauthor review",
+      "bytes": 9617,
+      "LF": 131,
+      "CR": 0,
+      "sha256": "8b4cf6a61e43fb4f8217b57918a82e2c405db97011f45de9c5a87fab45bfd1af",
+      "git_blob": "1438fa12f34373d584602f044e2956a36491baa0"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/candidate/received/sources/AGENTS.md",
+      "source": "oct11-source-response-route/ssg-review/received/sources/AGENTS.md",
+      "role": "Current complete independent nonauthor review",
+      "bytes": 817,
+      "LF": 30,
+      "CR": 0,
+      "sha256": "49ff520dbef71839bf31dc590e8e94e1795d5ef27eb247341e09a6d159f16e25",
+      "git_blob": "0f0b092d419aeb62b1cccce22a8c66929b38e05a"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/candidate/received/sources/ENTRY.md",
+      "source": "oct11-source-response-route/ssg-review/received/sources/ENTRY.md",
+      "role": "Current complete independent nonauthor review",
+      "bytes": 167759,
+      "LF": 422,
+      "CR": 0,
+      "sha256": "c2ec3532713fb223d49a2efcdc0f579676fc0de81dbe0c0e39e2ea7f5090971b",
+      "git_blob": "cc48a55ce42d6164102f10c40f203bfe58752f08"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/candidate/received/sources/input/problem.md",
+      "source": "oct11-source-response-route/ssg-review/received/sources/input/problem.md",
+      "role": "Current complete independent nonauthor review",
+      "bytes": 2519,
+      "LF": 18,
+      "CR": 0,
+      "sha256": "84a5746a2a32d5502efe3527c7be3f0fd1d17da98eb5834e2b394264ab5c5010",
+      "git_blob": "56bf8b6e961c7421f5f71ea4d8a8c44d75250b81"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/candidate/received/sources/peer331/work/ns-original-completion-energy-audit.md",
+      "source": "oct11-source-response-route/ssg-review/received/sources/peer331/work/ns-original-completion-energy-audit.md",
+      "role": "Current complete independent nonauthor review",
+      "bytes": 16855,
+      "LF": 245,
+      "CR": 0,
+      "sha256": "e365c67dcc2ae7a7300d78b09122a8e4a8ffd68db2948c72299356fda8bf4a2e",
+      "git_blob": "79f2f14400cfec18b23600f6f494dfbbf6b2b015"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/candidate/received/sources/peer331/work/ns-predictable-prefix-information.md",
+      "source": "oct11-source-response-route/ssg-review/received/sources/peer331/work/ns-predictable-prefix-information.md",
+      "role": "Current complete independent nonauthor review",
+      "bytes": 26198,
+      "LF": 420,
+      "CR": 0,
+      "sha256": "dfc1b428c981d08ccbaad729e89b4584d65df1e51383f74f860dca982fe11a19",
+      "git_blob": "20a46f1520944cf769ff1b7f05be05c2660df841"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/candidate/received/sources/peer336/msg/current-color-source-review.md",
+      "source": "oct11-source-response-route/ssg-review/received/sources/peer336/msg/current-color-source-review.md",
+      "role": "Current complete independent nonauthor review",
+      "bytes": 12860,
+      "LF": 195,
+      "CR": 0,
+      "sha256": "7acd6c48218182ec0858988331e23551b28b2b896f832f281ca6cd527683f694",
+      "git_blob": "3c1af2c1626c00203fc3a792144a357ce8612780"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/candidate/received/sources/peer336/msg/current-fk-completion-review.md",
+      "source": "oct11-source-response-route/ssg-review/received/sources/peer336/msg/current-fk-completion-review.md",
+      "role": "Current complete independent nonauthor review",
+      "bytes": 21413,
+      "LF": 211,
+      "CR": 0,
+      "sha256": "8db585f5980d558452b09cb87a3e4a6ac4044bb3dcd4ee67d4eae4a963b87f64",
+      "git_blob": "07bd84d90ebf07038b6f313ba83ec99fc6174f55"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/candidate/received/sources/peer336/msg/fk-fourth-geometry-review.md",
+      "source": "oct11-source-response-route/ssg-review/received/sources/peer336/msg/fk-fourth-geometry-review.md",
+      "role": "Current complete independent nonauthor review",
+      "bytes": 11473,
+      "LF": 107,
+      "CR": 0,
+      "sha256": "57e0bff30be78838dae99f16e7ebc5c2279f71bee184c6afc340e7eec7e3f221",
+      "git_blob": "931337ce8f3c15e2b3c25891b846c45bb528c360"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/candidate/received/sources/peer336/work/current-color-source.md",
+      "source": "oct11-source-response-route/ssg-review/received/sources/peer336/work/current-color-source.md",
+      "role": "Current complete independent nonauthor review",
+      "bytes": 16496,
+      "LF": 289,
+      "CR": 0,
+      "sha256": "24da9c6e407f2de5de428c34322a5eda527beb3ccbc50b7560e47d560530b5fa",
+      "git_blob": "bc3c46be0a0f7b78f70dd3666a05a0bdec0edad8"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/candidate/received/sources/peer336/work/current-fk-completion.md",
+      "source": "oct11-source-response-route/ssg-review/received/sources/peer336/work/current-fk-completion.md",
+      "role": "Current complete independent nonauthor review",
+      "bytes": 26387,
+      "LF": 350,
+      "CR": 0,
+      "sha256": "7e80d21e1cb076158774b3f9e53ec958c41a4996ec57fb82668508a5b0c8eec5",
+      "git_blob": "bcbf5e6f78a4c0690b70fbdae0c89cd13d2d329a"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/candidate/received/sources/peer336/work/fk-fourth-geometry.md",
+      "source": "oct11-source-response-route/ssg-review/received/sources/peer336/work/fk-fourth-geometry.md",
+      "role": "Current complete independent nonauthor review",
+      "bytes": 26734,
+      "LF": 462,
+      "CR": 0,
+      "sha256": "baa67a46550faca34a948eddfaf6a7bb62f767fd0f41de4e92cdafc579005080",
+      "git_blob": "ba88f645fb378c56c22c4420c8fd65858e53e2f3"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/candidate/received/sources/work/capped-original-completion-and-terminal-variance.md",
+      "source": "oct11-source-response-route/ssg-review/received/sources/work/capped-original-completion-and-terminal-variance.md",
+      "role": "Current complete independent nonauthor review",
+      "bytes": 20451,
+      "LF": 209,
+      "CR": 0,
+      "sha256": "d4e9ebfbd482d8fae981d06dffa63c232d0d6ea79257bd75b6c8eecc2cabeb2b",
+      "git_blob": "2571f1fd42ba0e35835edc1f96a17e1487b91c5d"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/candidate/received/sources/work/complete-proper-q-critical-records-and-terminal-transport.md",
+      "source": "oct11-source-response-route/ssg-review/received/sources/work/complete-proper-q-critical-records-and-terminal-transport.md",
+      "role": "Current complete independent nonauthor review",
+      "bytes": 19412,
+      "LF": 168,
+      "CR": 0,
+      "sha256": "59e7e271b873b7c82ad5e3609e2e7f54289e0d349375196dd517ada5c90f3dc0",
+      "git_blob": "3051a3b61ff3348cd32b7654a84ed3bd44d57794"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/candidate/received/sources/work/completed-geometry-and-pinned-response-interface.md",
+      "source": "oct11-source-response-route/ssg-review/received/sources/work/completed-geometry-and-pinned-response-interface.md",
+      "role": "Current complete independent nonauthor review",
+      "bytes": 18750,
+      "LF": 218,
+      "CR": 0,
+      "sha256": "f68ef3f9601bf3b321d41d63c4f302dca06d4f9b1c2a5c9816ef8ebc9611d2b0",
+      "git_blob": "a5116d8553b2e352dd39ca33c15f71061facf322"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/candidate/received/sources/work/conditional-completion-and-unpaid-prediction-contrast.md",
+      "source": "oct11-source-response-route/ssg-review/received/sources/work/conditional-completion-and-unpaid-prediction-contrast.md",
+      "role": "Current complete independent nonauthor review",
+      "bytes": 10046,
+      "LF": 91,
+      "CR": 0,
+      "sha256": "5f5b127e8b9d82972e53cb8f3fa684f20477fc88c52a360e7988698e298be653",
+      "git_blob": "0c50f52dc5a68506c991ce9db7a8ab6b8adbaaa0"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/candidate/received/sources/work/minimal-source-hit-lift-of-the-original-late-chi.md",
+      "source": "oct11-source-response-route/ssg-review/received/sources/work/minimal-source-hit-lift-of-the-original-late-chi.md",
+      "role": "Current complete independent nonauthor review",
+      "bytes": 19570,
+      "LF": 209,
+      "CR": 0,
+      "sha256": "7f5aa4cad7514247a639e9a115b52d815f6116ecf4bdfe5e6b74196db0f8e0b2",
+      "git_blob": "a82ad117c5d20a3dd7e4aaff9365257bf3a0803e"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/candidate/received/sources/work/natural-fk-input-and-original-prefix-kernel.md",
+      "source": "oct11-source-response-route/ssg-review/received/sources/work/natural-fk-input-and-original-prefix-kernel.md",
+      "role": "Current complete independent nonauthor review",
+      "bytes": 24570,
+      "LF": 246,
+      "CR": 0,
+      "sha256": "b7a36b0298973e506109f713916371de92c1c5aa0b42c89562cec3726d371adc",
+      "git_blob": "ccbcc3e6e1d5a50c96d5b7b94f4a964c02ec0c80"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/candidate/received/sources/work/review-conditional-completion-and-unpaid-prediction-contrast.md",
+      "source": "oct11-source-response-route/ssg-review/received/sources/work/review-conditional-completion-and-unpaid-prediction-contrast.md",
+      "role": "Current complete independent nonauthor review",
+      "bytes": 13881,
+      "LF": 69,
+      "CR": 0,
+      "sha256": "ce257d669f1bd3e09d1e81be405b83f5df16fc9da17c4fbb9e358124086efa85",
+      "git_blob": "3b35f8d6a918409da0d542102e84ef18ba80d9e5"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/candidate/received/sources/work/review-minimal-source-hit-lift-of-the-original-late-chi.md",
+      "source": "oct11-source-response-route/ssg-review/received/sources/work/review-minimal-source-hit-lift-of-the-original-late-chi.md",
+      "role": "Current complete independent nonauthor review",
+      "bytes": 13131,
+      "LF": 83,
+      "CR": 0,
+      "sha256": "223bef74362fefc7bc02c81c5b911936c15eaf7d3ad009018fddff90da1434d7",
+      "git_blob": "268a4775f35d1b76b5d43fd26186b14bd72ecd79"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/candidate/received/sources/work/review-natural-fk-input-and-original-prefix-kernel.md",
+      "source": "oct11-source-response-route/ssg-review/received/sources/work/review-natural-fk-input-and-original-prefix-kernel.md",
+      "role": "Current complete independent nonauthor review",
+      "bytes": 19627,
+      "LF": 108,
+      "CR": 0,
+      "sha256": "d04b87d2ca1a93935af4a92370b4c38223e0df22b127a81868801930357d2b3d",
+      "git_blob": "9c0b75aeef8a40b24df0fa6e51c17ef61ed28bde"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/candidate/received/sources/work/review-terminal-full-pool-contact-and-prediction.md",
+      "source": "oct11-source-response-route/ssg-review/received/sources/work/review-terminal-full-pool-contact-and-prediction.md",
+      "role": "Current complete independent nonauthor review",
+      "bytes": 16021,
+      "LF": 67,
+      "CR": 0,
+      "sha256": "756f7c5944f4c235a54f58d426ab51eaea380d30fcbf323edae4eafc2b6d23f1",
+      "git_blob": "5fc9cdcc1061b263021d7a2d7e56924454aefda3"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/candidate/received/sources/work/terminal-full-pool-contact-and-prediction.md",
+      "source": "oct11-source-response-route/ssg-review/received/sources/work/terminal-full-pool-contact-and-prediction.md",
+      "role": "Current complete independent nonauthor review",
+      "bytes": 15201,
+      "LF": 136,
+      "CR": 0,
+      "sha256": "6bd74cfdea820388ae47e4822346a0d948c1b13e556978dd0e6e6955fa3ff23f",
+      "git_blob": "7e4f05c563318ef147954c1c366c64bcb58b18b4"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/candidate/review-freeze.json",
+      "source": "oct11-source-response-route/ssg-review/review-freeze.json",
+      "role": "Current complete independent nonauthor review: freeze",
+      "bytes": 14520,
+      "LF": 415,
+      "CR": 0,
+      "sha256": "e9e36b1006aa6a6c017a3aeda3151522b8505587386b7cb0169e34ad831cd76d",
+      "git_blob": "c35b1c14d0b7f1d01b255a6af18e7bc1d8644f25"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/candidate/source-object-crosscheck.json",
+      "source": "oct11-source-response-route/ssg-review/source-object-crosscheck.json",
+      "role": "Current complete independent nonauthor review",
+      "bytes": 13307,
+      "LF": 233,
+      "CR": 0,
+      "sha256": "d854f95b09937ad1056886d7eca32762ce38cf3776d609f7a27c03d9c9850daf",
+      "git_blob": "0d266ff3814708943887a20f1991e85ed46f0bef"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/preparation/contact-history.md",
+      "source": "oct11-source-response-route/ssg-review-preparation/contact-history.md",
+      "role": "Current nonauthor independent old-source preparation",
+      "bytes": 5896,
+      "LF": 30,
+      "CR": 0,
+      "sha256": "55c9814087dd0e5556d4a3da91ba5b7181c42de8adcfe321b3ebe058e5c0eb01",
+      "git_blob": "cafcc5f7fcb24d3c998f7857825846c4fbc0d544"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/preparation/fixed-source-tree-chain.json",
+      "source": "oct11-source-response-route/ssg-review-preparation/fixed-source-tree-chain.json",
+      "role": "Current nonauthor independent old-source preparation",
+      "bytes": 40028,
+      "LF": 860,
+      "CR": 0,
+      "sha256": "459922fc3f242c72a399bdefe4a6d061d39cf42fe7d05914b2dc924ad6c04977",
+      "git_blob": "6d1441125f0593848565b6830061081e3af32e9f"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/preparation/freeze_preparation.py",
+      "source": "oct11-source-response-route/ssg-review-preparation/freeze_preparation.py",
+      "role": "Current nonauthor independent old-source preparation",
+      "bytes": 4635,
+      "LF": 100,
+      "CR": 0,
+      "sha256": "4044273a4ee143d7f5b16a597c639ab021abd666cbf04e7f35a68a6fcc1d901f",
+      "git_blob": "673d36c22964172c7efa76759cf759520d8569c0"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/preparation/preparation-freeze.json",
+      "source": "oct11-source-response-route/ssg-review-preparation/preparation-freeze.json",
+      "role": "Current nonauthor independent old-source preparation: freeze",
+      "bytes": 7840,
+      "LF": 239,
+      "CR": 0,
+      "sha256": "32e648002bc31e9b394ca5d24044cd7f9bce3bb5c9d6cfef5eef5d4c6ece4bb6",
+      "git_blob": "1e2215162e911168255087bd902a51b74a8b6c9f"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/preparation/preparation.md",
+      "source": "oct11-source-response-route/ssg-review-preparation/preparation.md",
+      "role": "Current nonauthor independent old-source preparation",
+      "bytes": 31908,
+      "LF": 267,
+      "CR": 0,
+      "sha256": "4879f042a2e72f33373949dd20f1435a5cf84b24f6e562fb7565bdee4ee6712c",
+      "git_blob": "6912883b802f69ae61e025d97df56728a5ee4ec9"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/preparation/prior-frozen-verification.json",
+      "source": "oct11-source-response-route/ssg-review-preparation/prior-frozen-verification.json",
+      "role": "Current nonauthor independent old-source preparation",
+      "bytes": 909,
+      "LF": 28,
+      "CR": 0,
+      "sha256": "2ec4afb8f34167f3d3ef323a986db55f8fd1f6262f478cdb54854a25d1ce2a17",
+      "git_blob": "198a4068382a7f21a6a7537f1108bc523497a2b2"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/preparation/source-expected.json",
+      "source": "oct11-source-response-route/ssg-review-preparation/source-expected.json",
+      "role": "Current nonauthor independent old-source preparation",
+      "bytes": 13870,
+      "LF": 187,
+      "CR": 0,
+      "sha256": "c0d28fae30c64f27d3039a32fbad64b6139334bea6bff90c755ff7c5a0912d47",
+      "git_blob": "a72bb85a3fd712f5e95775be9fa70fbbf7583a95"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/preparation/source-identities.json",
+      "source": "oct11-source-response-route/ssg-review-preparation/source-identities.json",
+      "role": "Current nonauthor independent old-source preparation",
+      "bytes": 18706,
+      "LF": 307,
+      "CR": 0,
+      "sha256": "31dce37b48ac847f61e1ba842d63c0c7aa4b82983470c44e8d1d1998066a7506",
+      "git_blob": "9955ef667bd6882b656abf1fce143a554411476a"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/preparation/source/ancestor/IH-review.md",
+      "source": "oct11-source-response-route/ssg-review-preparation/source/ancestor/IH-review.md",
+      "role": "Current nonauthor independent old-source preparation",
+      "bytes": 39843,
+      "LF": 210,
+      "CR": 0,
+      "sha256": "6ba6ea70a4f8c3bb7bb55450dc3ce0338c6e7d2deadc826c0d28dc1964e7e038",
+      "git_blob": "0c8cd1da57bdc00aa4d9b0f4354eede16c89c045"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/preparation/source/ancestor/IH.md",
+      "source": "oct11-source-response-route/ssg-review-preparation/source/ancestor/IH.md",
+      "role": "Current nonauthor independent old-source preparation",
+      "bytes": 26198,
+      "LF": 420,
+      "CR": 0,
+      "sha256": "dfc1b428c981d08ccbaad729e89b4584d65df1e51383f74f860dca982fe11a19",
+      "git_blob": "20a46f1520944cf769ff1b7f05be05c2660df841"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/preparation/source/ancestor/OC-review.md",
+      "source": "oct11-source-response-route/ssg-review-preparation/source/ancestor/OC-review.md",
+      "role": "Current nonauthor independent old-source preparation",
+      "bytes": 24052,
+      "LF": 114,
+      "CR": 0,
+      "sha256": "ffece2c0bdf22be07421c36cee5202ed58a82f95be3a0a6f114a87bc9ceaeb66",
+      "git_blob": "26d10feb5e2aeee2b1aaa8381104ac9358a34f2e"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/preparation/source/ancestor/OC.md",
+      "source": "oct11-source-response-route/ssg-review-preparation/source/ancestor/OC.md",
+      "role": "Current nonauthor independent old-source preparation",
+      "bytes": 16855,
+      "LF": 245,
+      "CR": 0,
+      "sha256": "e365c67dcc2ae7a7300d78b09122a8e4a8ffd68db2948c72299356fda8bf4a2e",
+      "git_blob": "79f2f14400cfec18b23600f6f494dfbbf6b2b015"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/preparation/source/defect/CCNP-review.md",
+      "source": "oct11-source-response-route/ssg-review-preparation/source/defect/CCNP-review.md",
+      "role": "Current nonauthor independent old-source preparation",
+      "bytes": 25066,
+      "LF": 163,
+      "CR": 0,
+      "sha256": "081685e7c69e9cf64175e918c6c87df9edbee76d0587aff698b105d47707d02a",
+      "git_blob": "a5b5cfe2dcd8c5deba50066b1b211aa9e52355dd"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/preparation/source/defect/CCNP.md",
+      "source": "oct11-source-response-route/ssg-review-preparation/source/defect/CCNP.md",
+      "role": "Current nonauthor independent old-source preparation",
+      "bytes": 21538,
+      "LF": 365,
+      "CR": 0,
+      "sha256": "37607e4829cf3427c6b5b3669fb5bc6fb4081ebdefd1dc0b509365ea787ed256",
+      "git_blob": "8dfdf81a30e2053922c3c384df079fff39ef6fc7"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/preparation/source/peer36/CCS-review.md",
+      "source": "oct11-source-response-route/ssg-review-preparation/source/peer36/CCS-review.md",
+      "role": "Current nonauthor independent old-source preparation",
+      "bytes": 12860,
+      "LF": 195,
+      "CR": 0,
+      "sha256": "7acd6c48218182ec0858988331e23551b28b2b896f832f281ca6cd527683f694",
+      "git_blob": "3c1af2c1626c00203fc3a792144a357ce8612780"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/preparation/source/peer36/CCS.md",
+      "source": "oct11-source-response-route/ssg-review-preparation/source/peer36/CCS.md",
+      "role": "Current nonauthor independent old-source preparation",
+      "bytes": 16496,
+      "LF": 289,
+      "CR": 0,
+      "sha256": "24da9c6e407f2de5de428c34322a5eda527beb3ccbc50b7560e47d560530b5fa",
+      "git_blob": "bc3c46be0a0f7b78f70dd3666a05a0bdec0edad8"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/preparation/source/peer36/CFK-review.md",
+      "source": "oct11-source-response-route/ssg-review-preparation/source/peer36/CFK-review.md",
+      "role": "Current nonauthor independent old-source preparation",
+      "bytes": 21413,
+      "LF": 211,
+      "CR": 0,
+      "sha256": "8db585f5980d558452b09cb87a3e4a6ac4044bb3dcd4ee67d4eae4a963b87f64",
+      "git_blob": "07bd84d90ebf07038b6f313ba83ec99fc6174f55"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/preparation/source/peer36/CFK.md",
+      "source": "oct11-source-response-route/ssg-review-preparation/source/peer36/CFK.md",
+      "role": "Current nonauthor independent old-source preparation",
+      "bytes": 26387,
+      "LF": 350,
+      "CR": 0,
+      "sha256": "7e80d21e1cb076158774b3f9e53ec958c41a4996ec57fb82668508a5b0c8eec5",
+      "git_blob": "bcbf5e6f78a4c0690b70fbdae0c89cd13d2d329a"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/preparation/source/peer36/FG-review.md",
+      "source": "oct11-source-response-route/ssg-review-preparation/source/peer36/FG-review.md",
+      "role": "Current nonauthor independent old-source preparation",
+      "bytes": 11473,
+      "LF": 107,
+      "CR": 0,
+      "sha256": "57e0bff30be78838dae99f16e7ebc5c2279f71bee184c6afc340e7eec7e3f221",
+      "git_blob": "931337ce8f3c15e2b3c25891b846c45bb528c360"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/preparation/source/peer36/FG.md",
+      "source": "oct11-source-response-route/ssg-review-preparation/source/peer36/FG.md",
+      "role": "Current nonauthor independent old-source preparation",
+      "bytes": 26734,
+      "LF": 462,
+      "CR": 0,
+      "sha256": "baa67a46550faca34a948eddfaf6a7bb62f767fd0f41de4e92cdafc579005080",
+      "git_blob": "ba88f645fb378c56c22c4420c8fd65858e53e2f3"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/preparation/source/peer36/QB-review.md",
+      "source": "oct11-source-response-route/ssg-review-preparation/source/peer36/QB-review.md",
+      "role": "Current nonauthor independent old-source preparation",
+      "bytes": 12509,
+      "LF": 129,
+      "CR": 0,
+      "sha256": "ff6e740f0e55fec159e6952788b403c64527aed47cf908656fa28a9f3a9f03f2",
+      "git_blob": "4b58093aaeaaa0c65595b6faa0eab02ea66794fb"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/preparation/source/peer36/QB.md",
+      "source": "oct11-source-response-route/ssg-review-preparation/source/peer36/QB.md",
+      "role": "Current nonauthor independent old-source preparation",
+      "bytes": 27755,
+      "LF": 574,
+      "CR": 0,
+      "sha256": "a9f3af045f852f2c87d4365bc8604020bc201e51a20cce74cce7cc3c7be43bca",
+      "git_blob": "a80f73033dfcb39047a21e33364d5980e2d33ef0"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/preparation/source/work/complete-posterior-energy-comparison.md",
+      "source": "oct11-source-response-route/ssg-review-preparation/source/work/complete-posterior-energy-comparison.md",
+      "role": "Current nonauthor independent old-source preparation",
+      "bytes": 21303,
+      "LF": 321,
+      "CR": 0,
+      "sha256": "ee00c3530866211d24d21f0fe1d6e171da652ffd55a2de3757cb57a841fcedea",
+      "git_blob": "473ae7988c6debac984b1eced2f4721bf2a90513"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/preparation/source/work/gaussian-likelihood-moment-budget.md",
+      "source": "oct11-source-response-route/ssg-review-preparation/source/work/gaussian-likelihood-moment-budget.md",
+      "role": "Current nonauthor independent old-source preparation",
+      "bytes": 14786,
+      "LF": 248,
+      "CR": 0,
+      "sha256": "f61b9ceac750fe78fc0fae82010efebdfc5629c2ce5460e5cc8b55be4d601c38",
+      "git_blob": "711bf6e6c0d8a34be51cda78d0d000bd2599c0d1"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/preparation/source/work/natural-fk-input-and-original-prefix-kernel.md",
+      "source": "oct11-source-response-route/ssg-review-preparation/source/work/natural-fk-input-and-original-prefix-kernel.md",
+      "role": "Current nonauthor independent old-source preparation",
+      "bytes": 24570,
+      "LF": 246,
+      "CR": 0,
+      "sha256": "b7a36b0298973e506109f713916371de92c1c5aa0b42c89562cec3726d371adc",
+      "git_blob": "ccbcc3e6e1d5a50c96d5b7b94f4a964c02ec0c80"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/preparation/source/work/review-complete-posterior-energy-comparison.md",
+      "source": "oct11-source-response-route/ssg-review-preparation/source/work/review-complete-posterior-energy-comparison.md",
+      "role": "Current nonauthor independent old-source preparation",
+      "bytes": 18680,
+      "LF": 129,
+      "CR": 0,
+      "sha256": "9d4f6d889c416083aff1f3169a7420225fbfe02271c3ac75410772a9b200249f",
+      "git_blob": "5bf56a798746171adac1d3b9ded7f132b20a055a"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/preparation/source/work/review-gaussian-likelihood-moment-budget.md",
+      "source": "oct11-source-response-route/ssg-review-preparation/source/work/review-gaussian-likelihood-moment-budget.md",
+      "role": "Current nonauthor independent old-source preparation",
+      "bytes": 21300,
+      "LF": 220,
+      "CR": 0,
+      "sha256": "34ad168df8e892b31e49f29208970452e6ba2450e72052094c03e1ee0a893d8b",
+      "git_blob": "43c1e50f5f9a9dd188de31b77cf57a83a9f91812"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/review/preparation/source/work/review-natural-fk-input-and-original-prefix-kernel.md",
+      "source": "oct11-source-response-route/ssg-review-preparation/source/work/review-natural-fk-input-and-original-prefix-kernel.md",
+      "role": "Current nonauthor independent old-source preparation",
+      "bytes": 19627,
+      "LF": 108,
+      "CR": 0,
+      "sha256": "d04b87d2ca1a93935af4a92370b4c38223e0df22b127a81868801930357d2b3d",
+      "git_blob": "9c0b75aeef8a40b24df0fa6e51c17ef61ed28bde"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/root/msb-receipt-publication-observation.json",
+      "source": "oct11-root-continuation/msb-receipt-publication-observation.json",
+      "role": "Current root verification, adoption and metadata",
+      "bytes": 665,
+      "LF": 15,
+      "CR": 0,
+      "sha256": "648d5bbc2ae310d492c1b49d56c6818b255363ff19c4b04770273132ef3d7a0c",
+      "git_blob": "3b7901164366f38ce31cfd78f338c97074b8fbcd"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/root/prepare_additive_batch.py",
+      "source": "oct11-root-continuation/prepare_additive_batch.py",
+      "role": "Current root verification, adoption and metadata",
+      "bytes": 7009,
+      "LF": 150,
+      "CR": 0,
+      "sha256": "159fac2c7ec0c22acc2e7730831c19f3a2ee596d02d5265e5ac71818276f05f4",
+      "git_blob": "88f8ed11212a57b7c8fa9dfffb80b459edee731d"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/root/ssg-author-acceptance.json",
+      "source": "oct11-root-continuation/ssg-author-acceptance.json",
+      "role": "Current root verification, adoption and metadata",
+      "bytes": 846,
+      "LF": 8,
+      "CR": 0,
+      "sha256": "077ceb9d2ead52cc300514f2bf37097f00d34c2d9a1bc169222ca120249cff53",
+      "git_blob": "54f16fd52cebc755d7e0f9ee19562c0f45a78edb"
+    },
+    {
+      "path": "input/selected-physical-spins-gaussian/root/ssg-root-verification.json",
+      "source": "oct11-root-continuation/ssg-root-verification.json",
+      "role": "Current root verification, adoption and metadata",
+      "bytes": 2626,
+      "LF": 70,
+      "CR": 0,
+      "sha256": "09176023b0d1db7bc4c7ffb6943d5070a6353fcd3e9865f7d86a97025c7a5d66",
+      "git_blob": "ede805be53c12323623c54aee7b18d6f10d37e89"
+    },
+    {
+      "path": "output/continuation-selected-physical-spins-gaussian-2026-10-11.md",
+      "source": "oct11-root-continuation/ssg-output-report.md",
+      "role": "Current root adoption report",
+      "bytes": 6045,
+      "LF": 76,
+      "CR": 0,
+      "sha256": "85430a0a2c78256ac7ea8c91c2571b1fd3250cff383d0c8b3eb2c34c27c17a6b",
+      "git_blob": "38b31403d980fe902a8a398f7b439c906bc4ec20"
+    },
+    {
+      "path": "output/status.md",
+      "source": "oct11-root-continuation/ssg-publication-preparation/navigation/output/status.md",
+      "role": "Exact reversible additive navigation",
+      "bytes": 558346,
+      "LF": 6032,
+      "CR": 0,
+      "sha256": "fef9ea788b32c63a46720277e25b63cade3c9c7fd499217877b706450ab8ff65",
+      "git_blob": "2143064a092fa2df6d457634b6779c62312484b1"
+    },
+    {
+      "path": "work/review-selected-physical-spins-and-gaussian-observations.md",
+      "source": "oct11-source-response-route/ssg-review/complete-independent-review.md",
+      "role": "Exact canonical complete review",
+      "bytes": 41439,
+      "LF": 261,
+      "CR": 0,
+      "sha256": "3b92cd170dcd642d126bf001fb3acae5c2e4d08d86e67019bb0a1c12975c1088",
+      "git_blob": "73f402f612cca607eded085a40a31e9600db883c"
+    },
+    {
+      "path": "work/selected-physical-spins-and-gaussian-observations.md",
+      "source": "oct11-selected-spin-route/selected-physical-spins-and-gaussian-observations.md",
+      "role": "Exact canonical frozen author body",
+      "bytes": 38355,
+      "LF": 421,
+      "CR": 0,
+      "sha256": "0185ae2de1b1912e6e31cd94478f29e953dbf7882b41208f8f99ba2182b8474a",
+      "git_blob": "b2be1b6e26c1d06df062bf8b198a75efac35821f"
+    }
+  ],
+  "navigation": [
+    {
+      "path": "ENTRY.md",
+      "before": {
+        "bytes": 168971,
+        "LF": 424,
+        "CR": 0,
+        "sha256": "5dde9ecc717cff593291c136058ad649566929d6c1fafd2eef8cf510198c1d00",
+        "git_blob": "494d04a6857164ea57564c1efdcbe740c78d4518"
+      },
+      "after": {
+        "bytes": 170039,
+        "LF": 426,
+        "CR": 0,
+        "sha256": "2b5305538ae7bba29c7af77ff96f77eba3ff2058cc8041309caf73bead396bb4",
+        "git_blob": "f91f310f7f0c27e91c19fd3d6e826c1f0f9dffae"
+      },
+      "anchor": "MSB 接续采用",
+      "insertion_bytes": 1068,
+      "exact_single_removal_restores_original_bytes": true
+    },
+    {
+      "path": "README.md",
+      "before": {
+        "bytes": 419892,
+        "LF": 3368,
+        "CR": 0,
+        "sha256": "cc563aa8610ed4f16ca00bebec8564e012a91b5765648aed70d2e628f4f73ee5",
+        "git_blob": "22aa0d180a4c6fb292663ae78da95847f1aba390"
+      },
+      "after": {
+        "bytes": 421596,
+        "LF": 3376,
+        "CR": 0,
+        "sha256": "c79275ff7cf241590b7d61b2044d9ae60f62f9b4d8f50fdc5cf4f275c5bf6a13",
+        "git_blob": "b3c4570ae14d38bb9f54ba634f083644ad24b873"
+      },
+      "anchor": "## MSB 接续：同测度源平方预算与未付归一化分母",
+      "insertion_bytes": 1704,
+      "exact_single_removal_restores_original_bytes": true
+    },
+    {
+      "path": "output/status.md",
+      "before": {
+        "bytes": 556637,
+        "LF": 6024,
+        "CR": 0,
+        "sha256": "a47b0d7206029192f4f3bc75376aae5282dd8707cbdbbba1e2766360d648a4f1",
+        "git_blob": "0f370d7290dac1ce565c4a1df68167e9c3012705"
+      },
+      "after": {
+        "bytes": 558346,
+        "LF": 6032,
+        "CR": 0,
+        "sha256": "fef9ea788b32c63a46720277e25b63cade3c9c7fd499217877b706450ab8ff65",
+        "git_blob": "2143064a092fa2df6d457634b6779c62312484b1"
+      },
+      "anchor": "## MSB 接续：同测度源平方预算与未付归一化分母",
+      "insertion_bytes": 1709,
+      "exact_single_removal_restores_original_bytes": true
+    }
+  ],
+  "self_excluded": true,
+  "scope": "Metadata/identity mappings only; no extension of actual source reading or review votes.",
+  "publication": "Pending actual newest root-tree and nonforce expected-parent operations; no success pre-recorded."
+}
