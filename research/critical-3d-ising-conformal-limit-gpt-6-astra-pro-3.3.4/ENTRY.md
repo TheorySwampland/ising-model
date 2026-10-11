@@ -1,6 +1,10 @@
 # 研究智能体团队
 
-**2026-10-11 接续当前入口：**Unit 仍为 Ising 3.3.4。[本批报告](output/continuation-physical-attachment-low-response-tail-2026-10-11.md)采用 [PLR](work/physical-attachment-low-response-tail.md) 的一份完整非作者 [PASS](work/review-physical-attachment-low-response-tail.md)，必修项 0。QP 已有的 \(r_0\le\chi\) 与 P55 原物理条件分数对齐，使三种实际接入/连接/正部费用分别继承首次 live 低响应后的整段 \(c_R\eta+\ell_R\) 上界。产生入口的前一回答仍未付，源后来再现无需重计；剩余区间是 \(k\ge J\)、原 clock \(\le B\lambda_R\)、且 \(k<\sigma_\eta\)，并非只按当前 \(\chi_k\) 分类。
+**2026-10-11 接续当前入口：**Unit 仍为 Ising 3.3.4。[本批报告](output/continuation-nonsplit-residual-and-integer-attachment-2026-10-11.md)采用 [NPR](work/physical-pre-entrance-nonsplit-residual.md) 与 [DPL](work/next-batch-integer-current-plaquette-attachment.md) 各一份完整非作者 PASS。NPR 在同一原物理完成测度中把 PLR 残余进一步限于 \(\mathsf T_2^c\)：原第一流两个不同查询端点分量都碰目标球的事件由 P56 支付。先合并早索引与该事件，再花一次普通预算，连接误差仍为 \((1+t^{-2})\ell_R\)，仅新增 \(\epsilon_{\rm split}\)。
+
+DPL 在有限图、指定未读 cell 家族及强保护核条件下，保留实际两源和全部已查询整数计数，以完整整数 heat bath 获得 \(p_\dagger=1-\operatorname{sech}J/(1+\tanh^2J)\) 的完整支撑条件容量下界；宏观合格概率、未来得分和历史占用未付。[来源与采用](input/continuation-nonsplit-residual-and-integer-attachment-2026-10-11.json)保留两项作者/独审身份、前批真实提交、own1028防覆盖基线和3.3.8后到报告读域。原带权 nonsplit 入口前费用仍未证明趋零；固定纯幂、全实网格非高斯场与完整 Möbius 原题仍 **OPEN**。
+
+**2026-10-11 PLR 历史入口：**Unit 仍为 Ising 3.3.4。[本批报告](output/continuation-physical-attachment-low-response-tail-2026-10-11.md)采用 [PLR](work/physical-attachment-low-response-tail.md) 的一份完整非作者 [PASS](work/review-physical-attachment-low-response-tail.md)，必修项 0。QP 已有的 \(r_0\le\chi\) 与 P55 原物理条件分数对齐，使三种实际接入/连接/正部费用分别继承首次 live 低响应后的整段 \(c_R\eta+\ell_R\) 上界。产生入口的前一回答仍未付，源后来再现无需重计；剩余区间是 \(k\ge J\)、原 clock \(\le B\lambda_R\)、且 \(k<\sigma_\eta\)，并非只按当前 \(\chi_k\) 分类。
 
 [接续与来源](input/continuation-physical-attachment-low-response-tail-2026-10-11.json)记录 14 个平等 unit、首次只读完整树及 own 1019 旧叶不变、P55 原文身份与后到 P56/EFNR 边界。六个作者/审稿原件的历史 pending/null 保留，当前采用由报告另记。旧 [HC](output/continuation-weighted-first-hit-and-window-coverage-2026-10-09.md)、[STC](output/continuation-stopped-current-response-tail-2026-10-09.md) 和[上一接续](output/continuation-after-stopped-response-2026-10-09.md)继续有效；没有重构未恢复的 B45/B46 原载体。原固定纯幂、全实网格唯一非高斯场与完整 Möbius 联合命题仍 **OPEN**。
 

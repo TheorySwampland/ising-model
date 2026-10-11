@@ -1,0 +1,316 @@
+{
+  "schema": "ising334.NPR.complete-nonauthor-review.sources.v1",
+  "unit": "Ising 3.3.4",
+  "reviewer": "/root/audit_scale",
+  "status": "PASS; mandatory0; unresolved0; one NPR complete nonauthor vote; zero new ancestor votes",
+  "review_main": {
+    "logical_name": "review-physical-pre-entrance-nonsplit-residual.md",
+    "bytes": 14542,
+    "lf": 94,
+    "cr": 0,
+    "git_blob": "c0fc6f9ce3ac0b9937d4f8c9654b7714b6a5111e",
+    "sha256": "3ab40f607f5aa869f085d1aea69be6db85f98148a46d04334dfe291da12bb84a"
+  },
+  "subjects": [
+    {
+      "logical_name": "physical-pre-entrance-nonsplit-residual.md",
+      "bytes": 19347,
+      "lf": 267,
+      "cr": 0,
+      "git_blob": "aa8c353479eb324970afc8022382b43ea2414db7",
+      "sha256": "2dada5037e853a0cdb59c6cfe2f1bcc03e771062864702a1f7172d7a79119d41",
+      "actual_reading": {
+        "actor": "audit_scale",
+        "kind": "fresh_complete",
+        "range": [
+          1,
+          267
+        ]
+      }
+    },
+    {
+      "logical_name": "physical-pre-entrance-nonsplit-residual-sources.json",
+      "bytes": 10180,
+      "lf": 172,
+      "cr": 0,
+      "git_blob": "5fa0e5b517d635c71b2bc08b655b50c7edaf126a",
+      "sha256": "3ceaa6e0e99ff6b4f969f15ea7a1b5b2fe395380859f22c9c5de60e39ac3b7cc",
+      "actual_reading": {
+        "actor": "audit_scale",
+        "kind": "fresh_complete",
+        "range": [
+          1,
+          172
+        ]
+      }
+    },
+    {
+      "logical_name": "physical-pre-entrance-nonsplit-residual-freeze.json",
+      "bytes": 6835,
+      "lf": 155,
+      "cr": 0,
+      "git_blob": "850e1a532fdb4fcf8cbf8f6071771134bf0acff9",
+      "sha256": "66ee8ed5ed554828b96653565cd4941112022d979538baeaed546cc10b7c48bd",
+      "actual_reading": {
+        "actor": "audit_scale",
+        "kind": "fresh_complete",
+        "range": [
+          1,
+          155
+        ]
+      }
+    }
+  ],
+  "roles": {
+    "NPR_authors": [
+      "/root/audit_native",
+      "/root"
+    ],
+    "NPR_direction_contributor": "/root/audit_response",
+    "reviewer_not_involved_in_NPR_formation": true,
+    "reviewer_prior_roles": "Own JPA/BK and separate DPL author; older STC/HC expository transcription roles. Neither these nor another actor's DPL review is an NPR input vote.",
+    "native_PLR_review_role": "Historical complete PLR nonauthor reviewer, now NPR coauthor; prior vote not relabelled as NPR independent review.",
+    "independent_NPR_votes": 1,
+    "new_ancestor_votes": 0
+  },
+  "sources": [
+    {
+      "label": "PLR",
+      "identity": {
+        "bytes": 21236,
+        "lf": 261,
+        "cr": 0,
+        "git_blob": "867a18d6099462fb058657fa3318938945fdf689",
+        "sha256": "8f8a8ba16e64301b062923948e88c7c07dbe83e3201d30278b0f3eb4d54e0950"
+      },
+      "immutable_blob_fetched_directly": true,
+      "source_declared_location": {
+        "ref": null,
+        "path": null,
+        "pointer": null
+      },
+      "actual_reading": {
+        "actor": "audit_scale",
+        "kind": "fresh_complete",
+        "ranges": [
+          [
+            1,
+            135
+          ],
+          [
+            136,
+            261
+          ]
+        ],
+        "complete_read": true,
+        "use": "PLR1–15 complete actual-law and physical-score contract, low-response tail, early/late cuts and limits."
+      },
+      "original_author_reading_record_location": {
+        "subject": "physical-pre-entrance-nonsplit-residual-sources.json",
+        "source_label": "PLR",
+        "unchanged": true
+      },
+      "new_ancestor_vote": 0
+    },
+    {
+      "label": "PLRreview",
+      "identity": {
+        "bytes": 18617,
+        "lf": 102,
+        "cr": 0,
+        "git_blob": "fc77e04b50b4293fb8734377a285bb6b492178ab",
+        "sha256": "adbf61d37fa1f9eea1cf33bab75c72ccceb6eb9d79865cf99bbf1aa4965c2177"
+      },
+      "immutable_blob_fetched_directly": true,
+      "source_declared_location": {
+        "ref": null,
+        "path": null,
+        "pointer": null
+      },
+      "actual_reading": {
+        "actor": "audit_scale",
+        "kind": "fresh_complete",
+        "ranges": [
+          [
+            1,
+            53
+          ],
+          [
+            54,
+            102
+          ]
+        ],
+        "complete_read": true,
+        "use": "Complete prior PLR review, all source-use limits and actor ancestry; no new vote."
+      },
+      "original_author_reading_record_location": {
+        "subject": "physical-pre-entrance-nonsplit-residual-sources.json",
+        "source_label": "PLRreview",
+        "unchanged": true
+      },
+      "new_ancestor_vote": 0
+    },
+    {
+      "label": "P56",
+      "identity": {
+        "bytes": 29962,
+        "lf": 390,
+        "cr": 0,
+        "git_blob": "9c8df07389d996e318dc113b8d3bfd1679980ec1",
+        "sha256": "9eda1067f2c6247dec2c18262686ddac1a7d8e53a705f13a7fd466eb55e634d8"
+      },
+      "immutable_blob_fetched_directly": true,
+      "source_declared_location": {
+        "ref": "e4236609a078861347aefa98b074bdb254950c81",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-path-retention-and-projected-attachment-2026-10-09.json",
+        "pointer": "/p56_reviewed_research_delivery/complete_author_archives/0/raw_text"
+      },
+      "actual_reading": {
+        "actor": "audit_scale",
+        "kind": "fresh_complete",
+        "ranges": [
+          [
+            1,
+            130
+          ],
+          [
+            131,
+            260
+          ],
+          [
+            261,
+            390
+          ]
+        ],
+        "complete_read": true,
+        "use": "BSP1–21 complete physical completion, two-first-component event, magnitude integration, original pathwise count, unrestricted-future ordinary correction and residual."
+      },
+      "original_author_reading_record_location": {
+        "subject": "physical-pre-entrance-nonsplit-residual-sources.json",
+        "source_label": "P56",
+        "unchanged": true
+      },
+      "new_ancestor_vote": 0
+    },
+    {
+      "label": "P56review",
+      "identity": {
+        "bytes": 32561,
+        "lf": 389,
+        "cr": 0,
+        "git_blob": "080d1bebfa1851055f3dd45df8994b23e3e80f29",
+        "sha256": "8aea5004e46a14ec762fecfdff9fae3c717595aae6a3c90f7bf620aea82bfc21"
+      },
+      "immutable_blob_fetched_directly": true,
+      "source_declared_location": {
+        "ref": "e4236609a078861347aefa98b074bdb254950c81",
+        "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-path-retention-and-projected-attachment-2026-10-09.json",
+        "pointer": "/p56_reviewed_research_delivery/frozen_review_archives/0/raw_text"
+      },
+      "actual_reading": {
+        "actor": "audit_scale",
+        "kind": "fresh_complete",
+        "ranges": [
+          [
+            1,
+            130
+          ],
+          [
+            131,
+            260
+          ],
+          [
+            261,
+            389
+          ]
+        ],
+        "complete_read": true,
+        "use": "Complete P56 review G01–G40 and all scope/source/primary-retrieval limits; no fresh reading of its deeper sources inferred."
+      },
+      "original_author_reading_record_location": {
+        "subject": "physical-pre-entrance-nonsplit-residual-sources.json",
+        "source_label": "P56review",
+        "unchanged": true
+      },
+      "new_ancestor_vote": 0
+    }
+  ],
+  "carrier": {
+    "ref": "e4236609a078861347aefa98b074bdb254950c81",
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-path-retention-and-projected-attachment-2026-10-09.json",
+    "bytes": 700137,
+    "lf": 3474,
+    "cr": 0,
+    "git_blob": "aebcf216833f4ea21e0f95405a4ba0521e9938a4",
+    "sha256": "367f2e3590c46ef37fcdd6279a30198eeaf3c8fcabc8526ee3480ef5263051ca",
+    "retrieval": "Complete immutable blob and complete fetch_file at the exact historical ref; strings equal.",
+    "pointers_verified": [
+      {
+        "pointer": "/p56_reviewed_research_delivery/complete_author_archives/0/raw_text",
+        "equals_direct_blob": "9c8df07389d996e318dc113b8d3bfd1679980ec1"
+      },
+      {
+        "pointer": "/p56_reviewed_research_delivery/frozen_review_archives/0/raw_text",
+        "equals_direct_blob": "080d1bebfa1851055f3dd45df8994b23e3e80f29"
+      }
+    ],
+    "semantic_scope": "Only two body pointers and metadata structure inspected; not a fresh whole3474-LF semantic reading or whole P55-preservation audit."
+  },
+  "reading_account": {
+    "fresh_subject_bodies": 3,
+    "fresh_subject_LF": 594,
+    "fresh_direct_source_bodies": 4,
+    "fresh_direct_source_LF": 1142,
+    "all_actual_subject_and_direct_LF": 1736,
+    "source_count": 4,
+    "unique_source_blobs": 4,
+    "prior_readings_substituted": 0,
+    "external_primary_new_reads": 0,
+    "report_level_new_premises": 0,
+    "deeper_source_chain_fresh_reads": 0
+  },
+  "finding_groups": {
+    "NPR1_4": "Actual ordered original P, true heavy answer and second-source completion, source coefficients and finite physical masses match.",
+    "NPR5_7": "T2 is actual future remaining-first-current event; P56 constants and arbitrary-F ordinary comparison reconstructed.",
+    "NPR8_10": "Union is formed before one t^-2 ell correction; subsequent cuts bounded by dropping nonnegative future restrictions before PLR's predictable tail estimates.",
+    "NPR11_12": "Restricted alpha average is weighted, not re-normalized; positive part stays inside, s2/s' and all physical weights retained.",
+    "NPR13": "Exact exponents, floors, L=0/J=0/eta endpoints, all-real positive-deficit sequence conditional; no fixed-H intersection or residual smallness."
+  },
+  "boundaries": [
+    "Only new same-law union/intersection combination reviewed.",
+    "No new independent proof vote for PLR/P56 or the critical-current external chain.",
+    "Original scalar thresholds and coefficients preserved; future restriction is not predictable.",
+    "Only separately defined fees are reduced; no bound on their sum by the single error.",
+    "Original retained nonsplit pre-entrance residual, inverse sources and macro capture remain unpaid.",
+    "PLR historical null ref/path and all author pending/publication reports stay unchanged."
+  ],
+  "subject_preservation": {
+    "all_three_author_strings_unchanged": true,
+    "changes_required": [],
+    "later_reported_PLR_publication": "Author ledger records parent report separately. This review does not promote it to a fresh whole publication readback; PLR bodies were obtained by exact immutable blob."
+  },
+  "execution": {
+    "mathematical_programs": 0,
+    "enumerations": 0,
+    "simulations": 0,
+    "received_helper_execution": 0,
+    "local_commands": 0,
+    "python_processes": 0,
+    "repository_path_writes": 0,
+    "tree_writes": 0,
+    "commit_writes": 0,
+    "ref_updates": 0,
+    "metadata": "Reviewer's own JavaScript UTF8/SHA and JSON/pointer comparisons only; no inherited helper execution.",
+    "retrieval_errors": [],
+    "truncated_body_displays": [],
+    "mandatory_revisions": [],
+    "identity_mismatches": []
+  },
+  "storage": {
+    "kind": "Only new immutable review main/source/freeze orphan blobs authorized",
+    "publication_path": null,
+    "publication_tree": null,
+    "publication_commit": null,
+    "ref_update": null
+  }
+}
