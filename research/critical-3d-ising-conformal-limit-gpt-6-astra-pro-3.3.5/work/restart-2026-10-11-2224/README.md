@@ -1,4 +1,4 @@
-# Ising 3.3.5：2026-10-11 接续与研究批次 55
+# Ising 3.3.5：2026-10-11 接续与研究批次 55–56
 
 原始三维临界 Ising 非高斯共形全标度极限仍为 **OPEN**。本目录只属于 **Ising 3.3.5**，其他 unit 的结论按实际假设、证明和来源评估；它们的文件与人类维护的根级文件均未修改。
 
@@ -12,6 +12,34 @@
 
 本批推进的是原始 Gaussian 观测路径在零时刻的相对张量控制。固定正观测强度的原始 \(T_0\) 相对累计费用仍未支付；非高斯宏观下界、固定纯幂归一化、全尺度唯一性与共形层级也仍有缺口。
 
+## 批次 56：无需耦合单调性的完整六阶界
+
+设原始完整物理源为 \(X_w=\sum_x w_x\sigma_x\)，\(s_i=\sqrt{q_i}\sigma_i\)，\(F_i=E(X_w\sigma_i)\)，并满足 \(q_iF_i\le\alpha w_i\)。记 \(A_{ij}=\sqrt{q_iq_j}G_{ij}\)、\(\rho=\|A\|\le\alpha\) 及
+\[
+T_0=\|\kappa_4(X_w,s^{\otimes3})\|_{\rm HS}^2.
+\]
+
+[新六阶主稿](sixth-energy-without-coupling-monotonicity.md)与[来源记录](sixth-energy-without-coupling-monotonicity-source.json)给出独立于 H4Mon、H6Mon 的证明。它已获 1 次完整非作者 **PASS**，详见[独立审查](review-sixth-energy-without-coupling-monotonicity.md)及其[来源记录](review-sixth-energy-without-coupling-monotonicity-source.json)。新证明的作者与八阶稿的审查身份分别保存。
+\[
+\boxed{\ \sup_{0\le\eta\le w}
+\|\kappa_6(X_\eta,s^{\otimes5})\|_{\rm HS}^2
+\le(28\alpha^2+36\rho^2)T_0
+\le64\alpha^2T_0.\ }
+\]
+这是完整五个自由指标、含全部重复位置的张量界，使用原始完整源、固定速率及原 \(T_0\)。单自旋达到 \(64\)，故在所列有限适配类中常数最优。对每个固定实数 \(R\ge1\)，真正的有限自由盒及可和支配给出原临界态的 \(T_{6,R}\le64T_{4,R}\)，其中 \(T_{4,R}=6V_RJ_3(R)\)。
+
+关键改进是先以 Sylvester 的三副本方法自含证明物理六阶符号，再使用原始根分解中**单侧** \(D_C=P-P_C\le P\)，其中 \(P=-\kappa_4(s^4)\)。不需要证明 \(D_C\ge0\)。换根收缩给出
+\[
+\|H\|^2\le4\|P(f)\|^2
++24\langle a,P(Af)\rangle
++36\langle a,A_1^2a\rangle,
+\]
+其中 \(a=-\kappa_4(X_w,s^3)\)、\(H=\kappa_6(X_w,s^5)\)、\(f_i=\sqrt{q_i}F_i\)。原源适配支付前两项，协方差算子范数支付最后一项。三副本相位、全部局部符号、重复 pin、零耦合、未观测源及零例均写入证明。
+
+[批次 56 接纳记录](batch56-intake.json)还限定了对旧 FW54 的输入替换：新 R6-14、R6-25 恰好替换 FW13 的物理六阶符号和完整源族初值；旧时间窗口稿的其余既定输入和后续常数保留。这不是其全部祖先的新全链审查。固定正时间余项仍产生 \(T^4/J_3(R)\)，未成为对可能趋零的 \(J_3(R)\) 一致的相对控制。
+
+本批不恢复 \(D_C\ge0\) 或旧四阶删除 Gram 支付，不证明 H4Mon、H6Mon，也不取消下述八阶及联合 \(\Pi_0\) 结论的条件。
+
 ## 批次 55：完整八阶条件界与两项来源审查
 
 | 成果 | 本次核验后的地位 | 文件 |
@@ -22,10 +50,6 @@
 | CJN v2 restricted-partition 辅助命题 | 一个允许的七顶点反例；1 次完整非作者 PASS | [原审查](cjn-restricted-partition-audit.md)、[独立审查](review-cjn-restricted-partition-audit.md) |
 | CJN v2 收缩与可达 restriction 分支 | 无 restriction 的 Eq.52 星形反例、从空表可达的负分支、正确差额公式；另有 1 次完整非作者 PASS | [补充稿](cjn-contraction-reachability-audit.md)、[独立审查](review-cjn-contraction-reachability-audit.md) |
 
-设原始完整物理源为 \(X_w=\sum_x w_x\sigma_x\)，\(s_i=\sqrt{q_i}\sigma_i\)，\(F_i=E(X_w\sigma_i)\)，并满足 \(q_iF_i\le\alpha w_i\)。记 \(A_{ij}=\sqrt{q_iq_j}G_{ij}\)、\(\rho=\|A\|\le\alpha\) 及
-\[
-T_0=\|\kappa_4(X_w,s^{\otimes3})\|_{\rm HS}^2.
-\]
 在主稿列明的 **H4Mon、H6Mon** 下，本批得到
 \[
 \boxed{\ \|\kappa_8(X_w,s^{\otimes7})\|_{\rm HS}^2
@@ -58,8 +82,10 @@ E_{\Pi_0}(d_6/g)+60E_{\Pi_0}d_4+240E_{\Pi_0}g^2
 
 新的自然研究批次在已知恢复分支追加，提交前核对预期 parent，非 force 更新并保留其他所有路径。本目录提交不等于向 main 合并，也不自动完成旧第 38 批冻结报告或其尚缺原件的发布计划。实际提交和回读身份由完成后的记录给出，不在候选稿中预填成功。
 
-## 下一独立批次
+## 当前接续点
 
-已单独写出一份用 Sylvester 三副本六阶符号和单侧根上界恢复常数 \(64\) 的新证明，目标是在六阶张量结论中移除 H4Mon。它正以独立新稿接受非作者审查；本批不提前采用，也不据此升级以上八阶或删除 Gram 结论。
+批次 55 已提交为 **64a77a9596de1718ea6533a18cb99b70c4376713**，并于 2026-10-11 23:27:32 UTC 完成全部 16 件改变文件的固定 commit 完整回读。批次 56 独立处理六阶修复；较早作者稿中的 pending、旧接纳文件中的 README 身份及旧审查地位都属于各自固定版本，不倒填成后来结果。
+
+下一个实质障碍是固定正 Gaussian 观测强度的相对累计控制，尤其现有窗口中的 \(T^4/J_3(R)\) 项。继续研究时还须保留本 unit 原始源、实际后验律、原 Gram 偏置与限序。零时刻的六阶改进、条件八阶控制和其他 unit 的查询费用不能省略这些证明。
 
 所有数学推导均由手工完成；代码只用于文本、UTF-8、JSON、路径、哈希和 Git 完整性处理。每份作者稿、source 与独立审查保留各自冻结身份及实际阅读范围，历史 pending 状态不被倒写。
