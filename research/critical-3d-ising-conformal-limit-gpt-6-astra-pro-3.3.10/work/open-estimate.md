@@ -1918,3 +1918,189 @@ signed bound，并有足够 \(R\) 次数支付自然外极限。
 同一个非零 \(Z_T\)、完整 source Ward 与 finite SCT 协变仍需
 原态带符号应力估计。后续不重复已付 pinning、有限配对、stencil、
 Wick 与矩剂量接口，除非出现具体新疑点。
+
+## 18. 第十二批：概率预算、历史补偿与源可见应力
+
+本节取代第 17 节的最新优先级，不倒改其历史状态。
+完整证明在 FT、GR、HS、HC、AN 及各自非作者审稿；完整题面仍开放。
+
+### 18.1 真实记录已从固定测试推进到整个条件弱场律
+
+[FT1--FT26](frontier-transfer-response.md) 采用 DSS 单点影响，
+在任意此前混合 pinning 下控制下一颗真实自旋的两分支差。
+精确 \(p(1-p)\) Doob 平方增量给
+\[
+ \operatorname{Var}(E[F(\Phi_a)\mid\mathcal R_a])
+ \le\operatorname{Lip}_{H^*}(F)^2
+       E\sum_{i\le T}h_H(U_i)^2
+ \le C\operatorname{Lip}(F)^2q_a^2ET .
+\tag{18.1}
+\]
+这保持实际 spin-only 过滤、独立种子、位置与停止记录。
+原 M0 只在实际网格集合上使用。
+
+[GR1--GR33](growing-record-response.md) 的紧嵌入与有限网补齐了
+“固定测试”到“整个随机条件律”的缺口。写
+\(V_a=\sum_{i\le T}h_H(U_i)^2\)，在每步查询前按预算 \(\delta\)
+停止并明确标记完成／预算停止，可得
+\[
+ E d_{\rm BL}(\operatorname{Law}_E(\Phi_a\mid\mathcal R_a),
+                       \operatorname{Law}_E\Phi_a)
+ \le \sqrt{N(L,\eta)\delta}+2\eta+4C_0/L^2
+                                      +2\Pr(V_a>\delta).
+\tag{18.2}
+\]
+所以依概率 \(V_a\to0\) 即可，不要求 \(ET<\infty\)。
+这里 \(E=(H^3_{m+1})^*\) 是一个固定弱 Hilbert 场空间；
+不是在原 Hilbert 空间里把二矩当成紧性。
+
+对先选图再抽 fresh 自旋的准确实验，另保留
+\[
+ E_\Gamma\min\{2,\sqrt2 C_Hq_a\sqrt{D^\Gamma_a}\}.
+\tag{18.3}
+\]
+因此路径附件预算和 \(q_a^2D^\Gamma_a\) 均依概率趋零足够。
+每个标签的有限次数与剂量在一个固定标签概率律中无需一阶矩。
+均值预算较强但可给固定度 \(s\) 多项式的
+\(\sqrt\varepsilon\log(e/\varepsilon)^{(s-1)/2}\) 定量速率。
+
+真实重要性采样另证 \(C/(nq_a^2)\) 重建误差；目标纯幂下
+\(q_a^{-2}=c^2a^{-2\Delta}\)。该采样器重建每个固定 Schwartz
+向量的结论不含非退化。实际格点场与增长记录的总变差距离仍趋于一，
+不能更换弱律拓扑。
+
+### 18.2 无限完成已付，宏观概率预算仍缺
+
+[HS9--HS13](history-stress-response.md) 对实际 EX 查询过程给
+\[
+ G(y,z)\Pr_{y,z}(x\in V_H)\le G(y,x)G(x,z).
+\tag{18.4}
+\]
+一般偶源用两枚附件乘其余配对和；零查询的另一个端点须保留
+六邻点扩张。所有空间衰减声明要求完整源标签列表位于指定内盒，
+或明确先用奇偶化后的 canonical 源列表，不能混用。
+
+[HC1--HC22](source-completion-response.md) 由准确有限 FK 有源联合律
+和既有临界零自发磁化定理，给固定有限偶数格点源 \(B\) 的无 M0 完成性：
+\[
+ G_Bq_{B,6|Q_R|}\le
+    \sum_{y\in B}\mu^+_{Q_{R-1},\beta_c}(\sigma_y)\to0,
+ \qquad \sum_h\pi_B(h)=1 .
+\tag{18.5a}
+\]
+所有 zero-parity 查询均计入。无源奇偶图包含于真实 FK 图，有限源
+通过固定路径 toggle 和有界局部权重构造；有限路径不能把有限簇变成
+无限簇。完整终端律及准确 recorded multilinear 边多项式、fresh
+删图混合因此有真正的无限完成，重复边幂在记录前约化并固定代表。
+
+HS 的定量估计仍保留原网格 M0 与 \(a^{5/2}/|b_a|\to0\)；采样半径 MMS 给
+\[
+ G_Bq_{B,Ca^{-3}}\le C a^{10}/b_a^4\to0,\qquad
+                         \sum_h\pi_B(h)=1.
+\tag{18.5}
+\]
+HC 使定性完成不再需要这项 M0 窗口；HS 的定量尾保持原有用途。
+两者都没有给有限均值。固定有限格点源 \(B\subset\mathbb Z^3\)
+不随 \(a\) 变化时，HC 供应与网格无关的完整终端概率律；原网格
+M0 与 \(q_a\to0\) 再由 GR33 支付其 fresh 条件场律及全部有限
+查询端点记录。无需有限平均查询数或删边剂量。
+相同事实不能自动用于变化宏观源的概率律。
+
+HC22 还使固定有限耦合参数集 \(F\) 在紧正参数范围内的终端质量
+一、二阶尾导数绝对和受 \(C_{F,\mathcal K}q_{B,N}\to0\) 控制。
+这支付局部历史归一化的微分限序，常数不对增长 \(F\) 统一。
+
+对非负 Schwartz 两源 \(f,g\ge0\)，相应未付预算现在可准确写成
+（\(h_\psi\) 使用 \(|\psi|\)）
+\[
+ b_a^2\sum_{y,z}f(ay)g(az)G(y,z)
+  E_{y,z}\sum_{x\in V_H}h_\psi(x)^2
+ \le \sum_xh_f(x)h_g(x)h_\psi(x)^2.
+\tag{18.6}
+\]
+额外全小网格纯幂 M0 下，右侧为 \(O(a^{4\Delta-3})\)；
+在 \(\Delta\le3/4\) 不小。若左边要作为归一化概率预算，
+还需除准确 \(V_a(f,g)>0\)，其正下界不是 M0 的结论。
+低阶尾、几乎必然完成、有限均值和依概率小预算保持区分。
+
+### 18.3 历史应力的真实补偿与可用局部性
+
+同一 HS 稿的精确耦合 score 为
+\[
+ S_{h,e}=m_{h,e}-r_{B,e},\qquad
+ m_{h,e}-\mu\tau_e=S_{h,e}+\partial_e\log G_B,\qquad
+ C^B=EJ_h+E[S_hS_h^T].
+\tag{18.7}
+\]
+已查询奇边有 \(J_{h,ee}=-\operatorname{csch}^2\beta\)。
+原 NN 源 \(B=\partial e\) 给 \(C^B_{ee}=1-G(e)^{-2}<0\)；
+Fisher 正性不能删除负接触或源补偿。
+
+HS15 把真实向下导数与命中结合，得到下式；这里 \(\mathcal H_B\)
+以固定有限 \(B\) 的 distinct canonical 源列表定义：
+\[
+ \Xi_B(r,s;\mathcal E)
+  =\sum_{\{u,v\}\in\mathcal E}
+   [G(r,u)G(s,v)+G(r,v)G(s,u)]
+   [\mathcal H_B(u)+\mathcal H_B(v)] .
+\tag{18.8}
+\]
+在源和局部插入都处在内盒时，原三维 IR 足以给
+\(\Xi_B(r,s;E\setminus E(Q_R))\le C R^{-1}\)。
+这是无需平均探索长度的远历史局部连续性。\(R\) 是格点半径；
+整个 raw 应力仍有 \(\mathcal A(E)=O(a^{-3})\)。
+后续应在实际源导数／曲率组合中保留符号，不能从正附件界
+相减制造角向抵消。
+
+### 18.4 首要新目标：原四点 Gram 中的完整 SCT 应力
+
+[AN1--AN31](sct-annulus-response.md) 保留共同固定紧支源包络，
+以及每个合法帽的完整源／应力端点严格分处反射面两侧的条件。
+在每个真实反射帽先从偶场
+乘积减去准确真空均值，再由两次跨面附件证明
+\[
+ \|A-\mu A\|_\theta
+ \le c_n C_{a,\theta}(\rho)V_a(\rho)^{(n-2)/2},\qquad
+ A=\prod_{i=1}^n\Phi_a(h_i),\quad |h_i|\le\rho,\quad n\ge2\text{ 偶}.
+\tag{18.9}
+\]
+二场常数 \(\sqrt2\)，固定偶特征源也已在源侧求和。
+额外点态幂前提，或全小网格纯幂 M0 加 MMS，给
+\(C_{a,\theta}(\rho)\le C R^{-2\Delta}\)。
+因此完整 SK22 核（含 cutoff-shift、中心项和余项）改善为
+\(Ca^{-1/2}R^{1/2-2\Delta}\)，仍不能取固定半径内极限。
+
+令 \(E_e=\sigma_u\sigma_v-G(u,v)\) 是中央真实自旋对，
+\(\mathsf G_{ef}=(E_e,E_f)_\theta\)，
+\(r_e=\mu[T_a^0(H)E_e]\)。准确投影关系为
+\[
+ \|P^{(2)}\theta T_a^0(H)\|_\theta^2=r^*\mathsf G^+r,\qquad
+ \begin{pmatrix}\mathsf G&r\\r^*&B\end{pmatrix}\succeq0
+ \ \Longleftrightarrow\ B\ge r^*\mathsf G^+r.
+\tag{18.10}
+\]
+奇异矩阵的 range 条件已由原 OS 正性支付。目标是估计这个
+实际有符号响应相对于原四点 Gram 的大小，不能只对角化为
+独立自旋模型，也不能靠投影收缩重复原 \(a^{-1/2}\) 界。
+
+对完整源依赖核的投影四阶 Sobolev 范数，足够的自然限序条件是
+\[
+ \limsup_{a\downarrow0}
+  \sum_\gamma\mathcal N_{a,4}^{(2),\gamma}(\mathbb H_{\rm rec}^\gamma)
+ \le C_{f,g}|p|R^\kappa,\qquad \kappa<2\Delta.
+\tag{18.11}
+\]
+此处保留原网格集合的内层 limsup；该界须对所有 \(R\ge R_0\)
+成立，常数与起始半径对网格统一，且常数不随 \(R\) 变化。
+线性半径 \(\kappa=1\) 足够。所有固定偶阶有各自有限投影版本；
+完整应力 OS 范数若有同样线性半径界，则同时支付全部固定阶与
+特征源的 \(R^{1-2\Delta}\) 壳衰减。这些应力假设仍未证明。
+固定源结论推广到紧源族／SCT 时间管，须把
+\(\limsup_a\sup_{\mathcal K}\) 与统一常数、起始半径写入假设。
+
+优先保留 18.7 的源补偿与负接触，借 18.8 分离远处历史，
+争取 18.10--18.11 的实际 signed 比较。一般 Schwartz 跨壳尾、
+compact Ward、trace/source 匹配、共同有限非零 \(Z_T\)、
+固定纯幂与完整非高斯场构造均继续开放。
+不重复已付固定源完成、有限记录弱律、源端跨面、stencil 或
+Wick 接口，除非出现具体新证据。

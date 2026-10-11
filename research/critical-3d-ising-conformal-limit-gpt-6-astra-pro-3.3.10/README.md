@@ -4,7 +4,57 @@
 
 完整目标以 [ENTRY](ENTRY.md)、[题面](input/problem.md) 和 [输入说明](input/README.md) 为准。本 unit 研究指定三维临界最近邻 Ising 自旋场的固定纯幂、全网格、全部 Schwartz 混合矩、非高斯 OS 共形标度极限。**完整联合命题尚未证明，也没有得到针对该确切模型的严格反例。**
 
-## 当前接续：第十一批
+## 当前接续：第十二批
+
+本批新增**真实自旋记录的平方附件预算、整个随机条件弱场律、
+准确历史应力的局部控制、无 M0 的固定格点源完成性，以及所有固定
+偶数阶的 SCT 源端衰减**。
+原题非高斯共形极限、M0、固定有效纯幂和共同非零 Ward 幅度仍开放。
+
+| 新结果 | 已经支付 | 继续需要 |
+|---|---|---|
+| [FT 真实记录](work/frontier-transfer-response.md)；[独审](work/frontier-transfer-response-review.md) | DSS 单点影响与精确 Doob 预算，预测能量 \(Cq_a^2ET\) | 宏观源下真实预算，current 后验 |
+| [GR 条件场律](work/growing-record-response.md)；[独审](work/growing-record-response-review.md) | 整个条件弱场律、依概率预算、固定多项式速率、实际抽样重建 | M0、非退化与原场全网格极限 |
+| [HS 历史应力](work/history-stress-response.md)；[独审](work/history-stress-response-review.md) | 源 score 与负接触、双附件命中、定量查询尾、四附件局部尾 | signed raw 体积求和、源补偿 |
+| [HC 固定源完成](work/source-completion-response.md)；[独审](work/source-completion-response-review.md) | 无 M0 的完整终止与准确历史混合、固定局部参数一二阶尾导数 | 宏观源预算、平均长度、增长参数集 |
+| [AN 特殊共形环带](work/sct-annulus-response.md)；[独审](work/sct-annulus-response-review.md) | 全偶阶跨面源衰减、完整物理核、原四点 Gram 投影准则 | 实际投影应力范数、自然限序 |
+
+记 \(q_a=a^3/|b_a|\)。原网格 M0 下，实际 spin-only 查询的精确预算是
+\(V_a=\sum_{i\le T}h_H(U_i)^2\le Cq_a^2T\)。GR 的可预测停止论证
+证明，只需 \(V_a\to0\) 依概率，整个条件场律就在一个固定弱 Hilbert
+空间的有界 Lipschitz 距离中接近原场律；不要求有限 \(ET\)。
+fresh 删图另需 \(q_a^2D_a\to0\) 依概率，实际图均值保留。
+题定纯幂下，\(ET=O(a^{-1})\) 另有固定观测的显式
+\(O(a^{\Delta-1/2})\) 速率。真实重要性抽样在
+\(nq_a^2\to\infty\) 时可重建每个固定场向量；非退化须另证。
+
+HC 由准确有限 FK 有源联合律与既有临界零自发磁化定理证明
+\(G_Bq_{B,6|Q_R|}\le\sum_{y\in B}\mu^+_{Q_{R-1},\beta_c}(\sigma_y)\to0\)。
+因此固定有限偶数格点源集合 \(B\subset\mathbb Z^3\) 的完整探索
+几乎必然终止，不需要 M0。\(B\) 不随 \(a\) 变化时，原网格 M0
+与 \(q_a\to0\) 使完整 fresh 历史接上 GR，无平均长度前提。
+HS 的采样半径定量尾仍保留 M0 与 \(a^{5/2}/|b_a|\to0\)。
+另加全小网格固定纯幂 M0，
+或直接假设相应点态幂上界时，非负宏观两源的绝对预算仍仅得
+\(O(a^{4\Delta-3})\)，不能据此支付 Ward。
+
+SCT 结论要求共同固定紧支源包络，并在每个合法反射帽中使完整
+源端点与应力端点严格分居反射面两侧。额外点态幂前提下，
+或全小网格纯幂 M0 加 MMS 下，SCT 完整二场
+壳界改善为 \(Ca^{-1/2}R^{1/2-2\Delta}\)。半径次数已负，
+固定 \(R\) 的负网格次数未付。下一目标是实际原四点 Gram
+中的投影平方范数 \(r^*\mathsf G^+r\)，或所有固定偶阶对应的投影范数；
+mesh-first 的线性半径界会给壳衰减 \(R^{1-2\Delta}\)。
+紧源族的一致性在新假设中明确保留，不能从固定源常数推出。
+
+先读 [第十二批完整报告](output/batch-12.md)、
+[未闭合估计第 18 节](work/open-estimate.md)、
+[固定来源与读范围](input/batch12-source.json)、
+[完整复核及角色记录](msg/review-batch12-scope.md)。
+五份主稿均有完整非作者审查并完成作者读回。
+新增停时段落、范围修正及审查归属单独保留。没有数值模拟或旧 checker 重跑。
+
+## 第十一批结果（历史）
 
 第十一批给出了**完整源配对后的准确自由剩余律、保留微观记录的
 场响应，以及保持全部源和的实际 SCT 核估计**。有限向上耦合进一步

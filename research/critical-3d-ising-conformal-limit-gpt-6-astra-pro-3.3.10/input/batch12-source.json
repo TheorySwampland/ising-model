@@ -1,0 +1,594 @@
+{
+  "unit": "Ising 3.3.10",
+  "batch": 12,
+  "date_utc": "2026-10-11",
+  "repository": "https://github.com/ACACIA0047/ising-model",
+  "owned_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/",
+  "goal_status": "Full exact-model fixed-power, all-real-mesh nonzero non-Gaussian scalar OS conformal limit remains OPEN; no exact-model counterexample.",
+  "fixed_read_baseline": {
+    "commit": "36dd5e1c01205d9a62dc71c9704ccd316e4aabaa",
+    "actual_root_tree": "58ef0481e30f608a949236158d19cb06fa719d63",
+    "research_tree": "0eadcec742c39fa4fa9f9f0fbe09bf5c3950fa58",
+    "unit_tree": "de848278a1a98f5dda24da0a2584a984185d0542",
+    "owned_non_tree_entries": 248,
+    "all_initial_owned_local_git_blobs_equal_remote": true,
+    "initial_local_only_remote_only_or_uncommitted_owned_files": 0,
+    "all_queried_trees_truncated": false,
+    "tree_validation": "Complete root and research nonrecursive trees plus complete recursive owned tree; other subtrees preserved by identical hashes."
+  },
+  "required_complete_reads": [
+    {
+      "path": "AGENTS.md",
+      "git_blob": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+      "bytes": 817,
+      "lines": 30,
+      "readers": [
+        "/root",
+        "/root/frontier_transfer",
+        "/root/history_stress",
+        "/root/sct_annulus"
+      ],
+      "scope": "Complete current remote guide; older local shared guide left unchanged. AGENTS2 was not read."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/ENTRY.md",
+      "git_blob": "3984b6adefee02935ebe9b234777453ba1474f63",
+      "bytes": 28044,
+      "readers": [
+        "/root",
+        "/root/frontier_transfer",
+        "/root/history_stress",
+        "/root/sct_annulus"
+      ],
+      "scope": "Complete baseline body before research; later ENTRY additions preserve the full problem."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/input/problem.md",
+      "git_blob": "30a1064c0386821a8a3653fa52eb0e8791b92a76",
+      "bytes": 2354,
+      "readers": [
+        "/root",
+        "/root/frontier_transfer",
+        "/root/history_stress",
+        "/root/sct_annulus"
+      ],
+      "scope": "Complete baseline body before research; later ENTRY additions preserve the full problem."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/input/README.md",
+      "git_blob": "900acd4fa53f3bb5ce4c5524a1c43387a612e159",
+      "bytes": 2303,
+      "readers": [
+        "/root",
+        "/root/frontier_transfer",
+        "/root/history_stress",
+        "/root/sct_annulus"
+      ],
+      "scope": "Complete baseline body before research; later ENTRY additions preserve the full problem."
+    }
+  ],
+  "owned_input_with_actual_scope": [
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/moment-transfer.md",
+      "git_blob": "7bb8d3ce97680dc8e090ef863e077c9bf85d811e",
+      "bytes": 10791,
+      "unicode_characters": 6672,
+      "lines": 250,
+      "read_ref": "36dd5e1c01205d9a62dc71c9704ccd316e4aabaa",
+      "actual_scope": "Root: complete operative M1-M18 text, then final source lines completed in the last root read. AN author: complete. HS author: lines 1-240 for HS, then complete M1-M18 as GR reviewer. Existing finite-graph pairing and same-original-mesh bump transfer adopted."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/deletion-stability-response.md",
+      "git_blob": "385dd89ce08b8d9b6d0e52e757bdeb5e6dc7e353",
+      "bytes": 26842,
+      "unicode_characters": 26795,
+      "lines": 656,
+      "read_ref": "36dd5e1c01205d9a62dc71c9704ccd316e4aabaa",
+      "actual_scope": "Root and FT author: complete DS24-DS30 Hilbert interface; FT author additionally DS1-DS8. GR reviewer independently reconstructed the operative same-mesh Hilbert and deterministic downward-graph premises. No claim that every earlier DS source chain was freshly reviewed. HC author additionally read DS lines 1-540 continuously, including operative finite FK/ES; HC rederives its finite identities."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/microscopic-insertion-response.md",
+      "git_blob": "1048c58f1054d35ca7fa11f53f16f655eb085ba7",
+      "bytes": 30377,
+      "unicode_characters": 30377,
+      "lines": 804,
+      "read_ref": "36dd5e1c01205d9a62dc71c9704ccd316e4aabaa",
+      "actual_scope": "Root: lines 1-135, setup and early pinning only. FT author: MI1-MI12. AN author: full sections 4-6, MI17-MI27, reconstructing the finite allocation covariance and two-crossing argument."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-exterior-response.md",
+      "git_blob": "47926f3cab0b801b346a5d53af03e1f469566a99",
+      "bytes": 27957,
+      "unicode_characters": 27956,
+      "lines": 670,
+      "read_ref": "36dd5e1c01205d9a62dc71c9704ccd316e4aabaa",
+      "actual_scope": "Root: lines 490-631 containing complete fresh finite-history mixture, unfinished tail and signed-source restrictions; then lines 270-403 for the exact EX13-EX15 multilinear representative restriction during HC integration. HS author: all 670 lines. FT author for FT: EX23-EX28; for HC review, full EX1-EX28 and all prose. Actual parity-only query law and zero-query endpoint conventions retained."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/ward-matching-response.md",
+      "git_blob": "e1ae97ef5265ca174a2da040232b3f767c233050",
+      "bytes": 26121,
+      "unicode_characters": 26110,
+      "lines": 706,
+      "read_ref": "36dd5e1c01205d9a62dc71c9704ccd316e4aabaa",
+      "actual_scope": "HS author: lines 1-240, full WM2-WM11. Operative same-original-mesh WM5-WM7 attachment estimate reused in FT/GR and independently checked in their reviews. No rescaled unsampled mesh is inferred."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/bond-ward-response.md",
+      "git_blob": "cab446978ca44a1c0847ac9bed13b1a425efb013",
+      "bytes": 22851,
+      "unicode_characters": 22830,
+      "lines": 648,
+      "read_ref": "36dd5e1c01205d9a62dc71c9704ccd316e4aabaa",
+      "actual_scope": "HS author: complete 648 lines, with truncated combined read completed separately; exact NN coupling coordinates and finite four-spin covariance used."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/current-fusion-response.md",
+      "git_blob": "bd902462ce68d91e63f4829f3084a753d159d99c",
+      "bytes": 29554,
+      "unicode_characters": 29541,
+      "lines": 768,
+      "read_ref": "36dd5e1c01205d9a62dc71c9704ccd316e4aabaa",
+      "actual_scope": "HS author: complete 768 lines after completing a truncated combined read. Exact current parity/tensor conventions retained."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/sparse-upward-response.md",
+      "git_blob": "527dfe5f7158b5b9242a423b6236a9bcdd077fba",
+      "bytes": 23920,
+      "unicode_characters": 23918,
+      "lines": 597,
+      "read_ref": "36dd5e1c01205d9a62dc71c9704ccd316e4aabaa",
+      "actual_scope": "HS author: lines 420-597, complete section 7 and sources. AN author: full sections 1-3 SU1-SU21 and section 7 SU32-SU37; uses finite covariance and carefully separates full-small-mesh power from original-mesh infrared bounds, not upward resolvent."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/bubble-from-spin-normalization.md",
+      "git_blob": "eb93f67f9ac9c5d2f8b654d1fbc4fe63dc6b042f",
+      "bytes": 13714,
+      "unicode_characters": 13697,
+      "lines": 305,
+      "read_ref": "36dd5e1c01205d9a62dc71c9704ccd316e4aabaa",
+      "actual_scope": "HS author: full 305 lines. AN author: complete sections 1-4 including Theorem 4.1 proof. Only the expressly full-small-mesh pure-power implication to pointwise decay is adopted; it is not inferred from arbitrary sparse-mesh M0."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/sct-kernel-response.md",
+      "git_blob": "ab6a66483a2f77c5729476148818ce14c04bb6f7",
+      "bytes": 32875,
+      "unicode_characters": 32874,
+      "lines": 915,
+      "read_ref": "36dd5e1c01205d9a62dc71c9704ccd316e4aabaa",
+      "actual_scope": "AN author: complete SK1-SK33 and all prose. Root's new AN acceptance also reads the complete AN review's reconstruction of the operative exact SK22 interface. Actual nonseparable source Fourier kernel, six caps, source derivatives and cutoff shift retained."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/sct-center-response.md",
+      "git_blob": "1f62e80942d1aa390be51797cbea3ba7d2fedac7",
+      "bytes": 27607,
+      "unicode_characters": 27606,
+      "lines": 748,
+      "read_ref": "36dd5e1c01205d9a62dc71c9704ccd316e4aabaa",
+      "actual_scope": "AN author: complete SR1-SR34 and all prose; exact pair midpoint cosets and cutoff shift. No stronger absolute-pair norm is adopted."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/diagonal-os-response.md",
+      "git_blob": "fc15d04a61a85a048f4346d6f7bac748339fa43f",
+      "bytes": 22841,
+      "unicode_characters": 14491,
+      "lines": 316,
+      "read_ref": "36dd5e1c01205d9a62dc71c9704ccd316e4aabaa",
+      "actual_scope": "AN author: complete DO1-DO28 and all prose. Actual coordinate-tracefree OS theorem, complete endpoints, normal gap and distinction from stronger DO27 retained."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/conformal-shell-phase.md",
+      "git_blob": "20379617709852cc0a8af2f8f6e15594525df895",
+      "bytes": 22093,
+      "unicode_characters": 21495,
+      "lines": 512,
+      "read_ref": "36dd5e1c01205d9a62dc71c9704ccd316e4aabaa",
+      "actual_scope": "AN author: complete sections 1-5 SH1-SH21, plus section 6 through SH24 and limit-order discussion; geometry and correction only, not an unknown shell conclusion."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/shear-spectral-boundary.md",
+      "git_blob": "dc840b8bb5332418f015b2573583691568e6ebe9",
+      "bytes": 17510,
+      "unicode_characters": 11449,
+      "lines": 387,
+      "read_ref": "36dd5e1c01205d9a62dc71c9704ccd316e4aabaa",
+      "actual_scope": "AN author: complete sections 1-5 SB1-SB23. Cubic positive-tail/Dirichlet interface checked for the analytic nonimplication example."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/shear-contact-spectrum.md",
+      "git_blob": "fabd8bf072be5479eeabdb5d68085a65bdaaa313",
+      "bytes": 18822,
+      "unicode_characters": 12625,
+      "lines": 374,
+      "read_ref": "36dd5e1c01205d9a62dc71c9704ccd316e4aabaa",
+      "actual_scope": "AN author: complete sections 1-5 C1-C20. Canonical normal spectrum, safe lag and transverse comparison; later heat-bath discussion not adopted."
+    },
+    {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/shell-cancellation-response.md",
+      "git_blob": "a069c5a9e940ab4a24b382bb850e1bbc2c8033e0",
+      "bytes": 31766,
+      "unicode_characters": 31725,
+      "lines": 729,
+      "read_ref": "36dd5e1c01205d9a62dc71c9704ccd316e4aabaa",
+      "actual_scope": "AN author: sections 1-2 and 5-9 read. Part of sections 3-4 was truncated and is not counted as a fresh complete read. Operative Wick scope comes from fully read SK instead."
+    }
+  ],
+  "new_proof_and_review": [
+    {
+      "code": "FT",
+      "manuscript_author": "/root/frontier_transfer",
+      "independent_reviewer": "/root",
+      "reviewed_proof_freeze": "d79759fe7847955eada1c69cbb5a1e489947f56f",
+      "reviewed_proof_lines": 467,
+      "complete_equation_scope": "FT1-FT26",
+      "verdict": "PASS",
+      "complete_author_readback": true,
+      "files": [
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/frontier-transfer-response.md",
+          "git_blob": "b52e925e3718722b8a1c44ae222972a261cca463",
+          "bytes": 19751,
+          "unicode_characters": 19751,
+          "lines": 474,
+          "role": "main"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/frontier-transfer-response-review.md",
+          "git_blob": "6432db333dc1c667851fcf77d7d6af2d301475dd",
+          "bytes": 10126,
+          "unicode_characters": 10126,
+          "lines": 191,
+          "role": "complete independent nonauthor review"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/frontier-transfer-response.md",
+          "git_blob": "b91d6185d8a0f5fe330b49ebb1e0d5c7332f0000",
+          "bytes": 3675,
+          "unicode_characters": 3675,
+          "lines": 75,
+          "role": "author handoff"
+        }
+      ]
+    },
+    {
+      "code": "GR",
+      "manuscript_author": "/root",
+      "independent_reviewer": "/root/history_stress",
+      "reviewed_proof_freeze": "4a0cb8a80504093e6bb0c1df4fa40bee01e5cc23",
+      "reviewed_proof_lines": 653,
+      "complete_equation_scope": "GR1-GR33",
+      "verdict": "PASS",
+      "complete_author_readback": true,
+      "files": [
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/growing-record-response.md",
+          "git_blob": "75b44311087ec70d8d6ec4f0d5882753c84add7c",
+          "bytes": 28991,
+          "unicode_characters": 28991,
+          "lines": 684,
+          "role": "main"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/growing-record-response-review.md",
+          "git_blob": "e4b09acdb945117a22c80c9b9b726c7a364b1432",
+          "bytes": 20462,
+          "unicode_characters": 20461,
+          "lines": 416,
+          "role": "complete independent nonauthor review"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/growing-record-response.md",
+          "git_blob": "a995f40d2a6fa65dc2aa6d96edc31dd84f966e2e",
+          "bytes": 6037,
+          "unicode_characters": 6037,
+          "lines": 122,
+          "role": "author handoff"
+        }
+      ]
+    },
+    {
+      "code": "HS",
+      "manuscript_author": "/root/history_stress",
+      "independent_reviewer": "/root/sct_annulus",
+      "reviewed_proof_freeze": "b08be55edc29b20434f05d4d7bddc1b8bcefdd58",
+      "reviewed_proof_lines": 784,
+      "complete_equation_scope": "HS1-HS30",
+      "verdict": "PASS",
+      "complete_author_readback": true,
+      "files": [
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/history-stress-response.md",
+          "git_blob": "541a45753ca72db4e239b3e4250cdd1427b57f18",
+          "bytes": 35744,
+          "unicode_characters": 35743,
+          "lines": 801,
+          "role": "main"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/history-stress-response-review.md",
+          "git_blob": "682f12cb3b564a0e9dc6d95c09866367a1ce94bf",
+          "bytes": 25686,
+          "unicode_characters": 25686,
+          "lines": 536,
+          "role": "complete independent nonauthor review"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/history-stress-response.md",
+          "git_blob": "4661934c65e899edb96572c0edbe4db96cdd57a1",
+          "bytes": 7849,
+          "unicode_characters": 4905,
+          "lines": 166,
+          "role": "author handoff"
+        }
+      ]
+    },
+    {
+      "code": "AN",
+      "manuscript_author": "/root/sct_annulus",
+      "independent_reviewer": "/root/frontier_transfer",
+      "reviewed_proof_freeze": "531a122ca6e158d61d0bcc0d696369681e0dc29f",
+      "reviewed_proof_lines": 796,
+      "complete_equation_scope": "AN1-AN31",
+      "verdict": "PASS",
+      "complete_author_readback": true,
+      "files": [
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/sct-annulus-response.md",
+          "git_blob": "ae92dbb0c8db014ba6f5d4a268658d9a80ed0b7a",
+          "bytes": 33656,
+          "unicode_characters": 33655,
+          "lines": 811,
+          "role": "main"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/sct-annulus-response-review.md",
+          "git_blob": "de5615f99c89094f4966c21aec4ddf953add8182",
+          "bytes": 24575,
+          "unicode_characters": 24477,
+          "lines": 462,
+          "role": "complete independent nonauthor review"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/sct-annulus-response.md",
+          "git_blob": "c430a5ab077333b4c02aeb749ba2eda475211b50",
+          "bytes": 6377,
+          "unicode_characters": 6377,
+          "lines": 147,
+          "role": "author handoff"
+        }
+      ]
+    },
+    {
+      "code": "HC",
+      "manuscript_author": "/root/history_stress",
+      "independent_reviewer": "/root/frontier_transfer",
+      "reviewed_proof_freeze": "196b3cffab9ada5d19e57c53da01db2d5173cc2f",
+      "reviewed_proof_lines": 595,
+      "complete_equation_scope": "HC1-HC22",
+      "verdict": "PASS",
+      "complete_author_readback": true,
+      "files": [
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-completion-response.md",
+          "git_blob": "de235532c1b5d48235e7fd14d65fe9a983cb76ff",
+          "bytes": 25771,
+          "unicode_characters": 25771,
+          "lines": 602,
+          "role": "main"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-completion-response-review.md",
+          "git_blob": "7c6897d202802f909522d6277ca68d5ac8c9422b",
+          "bytes": 27776,
+          "unicode_characters": 27776,
+          "lines": 528,
+          "role": "complete independent nonauthor review"
+        },
+        {
+          "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/source-completion-response.md",
+          "git_blob": "cc33892f7aba241c95a024b16d0fc812d071fe0c",
+          "bytes": 13830,
+          "unicode_characters": 13830,
+          "lines": 258,
+          "role": "author handoff"
+        }
+      ],
+      "initial_proof_freezes": [
+        {
+          "git_blob": "897819a2cf5649b73407c715fb420e50db4dd9af",
+          "bytes": 24856,
+          "lines": 587,
+          "scope": "HC1-HC22 before multilinear restriction"
+        },
+        {
+          "git_blob": "fffa2a71c8c82d5e2be250bd9d556a972f224d12",
+          "bytes": 25132,
+          "lines": 592,
+          "scope": "Multilinear representative corrected"
+        }
+      ]
+    }
+  ],
+  "collaboration": {
+    "FT_to_GR": "Pre-draft DSS/Doob input and topology warning acknowledged. FT author is not GR's independent reviewer.",
+    "GR_extension": "GR31-GR33 derived by root after GR1-GR30 freeze; second full freeze reviewed independently by history_stress.",
+    "HS_and_AN": "Independent branch constructions; root supplied research questions and interfaces, not pre-freeze derivations.",
+    "HC": "HS author independently proposed vacuum parity/FK and finite-source transfer. Reviewer knew the high-level candidate direction from the task, did not read the evolving manuscript and supplied no pre-freeze derivation steps; review is not called blind. After freeze, root's full integration read identified the HC20 multilinear restriction and supplied a one-edge example. Author corrected it; designated reviewer explicitly credits this lead and independently reconstructs the proof.",
+    "integration_record": "Scope checks, source reads and author readback are not additional independent votes."
+  },
+  "corrections": [
+    "HS: complete repeated label list must satisfy the inner-box hypotheses; canonical distinct B still proves fixed-B completion. Fixed even degree made explicit before HS27. Seven local prose diff blocks; displayed formulas unchanged.",
+    "AN: compact source-family/SCT time-tube projected norm must explicitly have limsup_a sup_K control with common constants/exponent/radius. A common source envelope does not supply that new stress bound.",
+    "AN: distinguish full stress from projected norm; joint spectral mass order six is a rate condition, not six spectral dimensions.",
+    "GR handoff source reference changed from section 8 to section 9 after inserting the probability-budget section.",
+    "HC20: general finite edge-polynomial substitution was too broad. Root's post-freeze integration read checked EX13-EX15 and gave a one-edge repeated-power counterexample; author restored a fixed multilinear representative, with repeated powers reduced before recording. This is not a counterexample to the exact critical model target.",
+    "HC22: fixed-F compact-positive RN derivative constants can be chosen independently of B; the moving-source obstruction is the still-uncontrolled q_{B_a,N(a)}. Author self-check was independently confirmed by FT.",
+    "Limited AN/HS report consistency check by sct_annulus corrected summary-only nonnegative-source, pointwise-power, fixed-lattice-source, full-endpoint separation, squared-norm, radius-uniformity and M0-scope omissions. This is not another complete independent proof review.",
+    "Post-review GR sources and author handoff add Galicza-Pete attribution. The mathematical body before Section 9 remains byte-identical to the reviewed second freeze; no new mathematical review vote is counted."
+  ],
+  "primary_sources": [
+    {
+      "authors": "J. Ding, J. Song, R. Sun",
+      "title": "A new correlation inequality for Ising models with external fields",
+      "url": "https://arxiv.org/pdf/2107.09243v3",
+      "version_date": "2022-03-28 (paper body dated 2022-03-29)",
+      "adopted": "Theorem 1.1 equation (1.3), with extended fields and its minimum-finiteness condition; actual single-new-spin specialization under arbitrary previous mixed pins.",
+      "actual_reads": {
+        "/root": "Finite-graph/extended-field definitions, complete theorem, Corollary 1.3 and adjacent scope remarks; single-site application independently reconstructed, not the entire primary proof.",
+        "/root/frontier_transfer": "The same definitions, complete Section 2 proof including Lemma 2.1, and Corollary 1.3 with its Section 3 proof.",
+        "/root/history_stress": "As GR reviewer, complete operative Theorem 1.1 proof and extended-field specialization; exact scope in the independent GR review."
+      },
+      "not_adopted": "RFIM results, relaxation or spatial-mixing rates, stronger critical exponents."
+    },
+    {
+      "authors": "H. Duminil-Copin, R. Panis",
+      "title": "New lower bounds for the (near) critical Ising and phi4 models' two-point functions",
+      "url": "https://arxiv.org/html/2404.05700v2",
+      "version_date": "2025-01-10",
+      "adopted": "Model/free-limit definitions (1.1)-(1.3), infinity-norm convention, footnote 1 MMS axis monotonicity and comparisons, and real-space upper bound (1.6) for beta <= beta_c.",
+      "actual_reads": {
+        "/root": "Operative opening through line 69 fully re-displayed after combined-output truncation.",
+        "/root/history_stress": "Operative model, free limit, MMS footnote and real-space infrared upper bound.",
+        "/root/sct_annulus": "Same operative upper-bound scope; actual version date verified.",
+        "/root/frontier_transfer": "As AN reviewer, primary upper-bound premise and original/full-small-mesh distinction checked."
+      },
+      "not_adopted": "Later new lower bounds and bubble-divergence statements are not used as unreviewed proof inputs. Original historical MMS/IR articles were not freshly fully read."
+    },
+    {
+      "authors": "H. Duminil-Copin",
+      "title": "Geometric representations of lattice spin models",
+      "url": "https://www.ihes.fr/~duminil/publi/Courspeccot2.pdf",
+      "version_date": "2015-05-13 Cours Peccot",
+      "adopted": "Finite current switching and derivative/recoloring background, section 5.2, Lemma 5.2.1 through Corollaries 5.2.3-5.2.4.",
+      "actual_reads": {
+        "/root/history_stress": "Version page and printed pages 72-75, including finite proofs.",
+        "/root": "Not newly read in this batch; reliance is attributed to HS author's and designated reviewer's stated reading."
+      }
+    },
+    {
+      "authors": "M. Aizenman, H. Duminil-Copin, V. Sidoravicius",
+      "title": "Random Currents and Continuity of Ising Model's Spontaneous Magnetization",
+      "url": "https://arxiv.org/pdf/1311.1937v3",
+      "version_date": "2014-06-29 (body: 2014-02-20, notation adjusted 2014-06-29)",
+      "journal": "Communications in Mathematical Physics 334, 719-742 (2015)",
+      "adopted": "Exact unit-NN ferromagnetic Z^3 model has m^+(beta_c)=0, by the reflection-positive/transient-walk Corollaries 1.4-1.5. No new exponent or quantitative magnetization rate is imported.",
+      "actual_reads": {
+        "/root": "Model, free/plus definitions, C1-C4, Theorem 1.2, Corollaries 1.4-1.5, and full relevant sections 3.1-3.3.",
+        "/root/frontier_transfer": "As HC reviewer: complete mathematical HTML sections 1.1-1.5, 2.1-2.3, 3.1-3.3 and Appendices A-B; not a full bibliography or full PDF read. The earlier model, theorem/corollary and sections 3.2-3.3 check preceded receipt of the HC freeze; no author derivation steps supplied. Exact inventory in the HC review.",
+        "/root/history_stress": "Exact v3 HTML: section 1.1, Theorem 1.2, full section 1.4, complete sections 2.2-2.3 and 3.1-3.3, Appendix A, end of finite switching proof and Appendix B.1 statement. Not a full paper read. Earlier author-hosted 2014-02-20 PDF used for setup only; v3 PDF call failed and was not counted as read."
+      },
+      "version_warning": "Search crawl metadata is not the paper's publication date. A survey OCR rendering of a dimension inequality was not used."
+    },
+    {
+      "authors": "Pal Galicza, Gabor Pete",
+      "title": "Sparse reconstruction in spin systems II: Ising and other factor of IID measures",
+      "url": "https://arxiv.org/html/2406.09232v2",
+      "version_date": "2025-06-20",
+      "doi": "10.1007/s00440-025-01395-4",
+      "role": "Post-review prior-work attribution only; the independent-sampling reconstruction mechanism has clear prior overlap. No claim to global novelty, and no new theorem is imported as a premise.",
+      "actual_reads": {
+        "/root": "Introductory definitions and full Section 3.1, lines 527-635, including Lemma 3.1, Proposition 3.2, Corollary 3.3 and their short proofs. The final corollary lines were displayed separately after the first web excerpt ended at line 631. Also screened statements returned for Theorems 1.10-1.11; no long proof audited.",
+        "/root/frontier_transfer": "Metadata; Definitions 1.1-1.4; Theorems 1.6-1.7, 1.10-1.11, Proposition 1.12, Corollary 1.13 statements; Section 1.5 model; full Section 3.1 with short proofs; DSS occurrences and Lemma 5.1 statement. Tool-returned Theorem 1.7 proof text was read but its external inputs were not audited. Sections 6 and 7.1 proof chains not adopted."
+      },
+      "scope_boundary": "Finite-coordinate and finite-torus conclusions do not replace this unit's infinite-free weighted-field, actual-pinning, adaptive-transcript or original-mesh quantifiers. A short screen is not an exhaustive novelty audit."
+    }
+  ],
+  "peer_screen": {
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch12-frontier-screen.md",
+    "identity": {
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch12-frontier-screen.md",
+      "git_blob": "6d35352751a91dac6af8c7d791af9177bf01f31c",
+      "bytes": 11080,
+      "unicode_characters": 11079,
+      "lines": 189
+    },
+    "reader": "/root/frontier_transfer",
+    "root_scope": "Complete 189-line screen read; not all six peer proof bodies.",
+    "fixed_baseline": "36dd5e1c01205d9a62dc71c9704ccd316e4aabaa",
+    "full_peer_bodies_read_by_screen_author": [
+      {
+        "unit": "Ising 3",
+        "path": "work/native-spectral-scaling.md",
+        "git_blob": "35f0b8e64bf3575afb8dd8b7d97153cbc7001fa9"
+      },
+      {
+        "unit": "Ising 3",
+        "path": "work/homogeneous-thermal-window.md",
+        "git_blob": "cc442e3ceae0cc216ccecf69fcbf31055afdbd11"
+      },
+      {
+        "unit": "Ising 3.3.3",
+        "path": "work/conditional-completion-and-unpaid-prediction-contrast.md",
+        "git_blob": "0c50f52dc5a68506c991ce9db7a8ab6b8adbaaa0"
+      },
+      {
+        "unit": "Ising 3.3.3",
+        "role": "corresponding review",
+        "git_blob": "3b35f8d6a918409da0d542102e84ef18ba80d9e5"
+      },
+      {
+        "unit": "Ising 3.3.4",
+        "path": "work/common-center-schwartz-fresh-spin-batch40.md",
+        "git_blob": "900c440bbf635cb33cd516ff22e14312c1da9354"
+      },
+      {
+        "unit": "Ising 3.3.4",
+        "role": "corresponding review",
+        "git_blob": "4e3e9f2bb73ba0ffe7c5ccf0f3d1b5dce39d42f8"
+      }
+    ],
+    "not_adopted": "Ising 3 thermal/spectral claim's inherited chain was not completely independently audited; it does not itself supply critical M0. CC and CCS preserve original posterior/common-center restrictions. Ising 3.3.5 was a README-only screen.",
+    "later_main_screen": {
+      "commit": "60addf294b85c0292f6900527f440fb0a9a22c63",
+      "scope": "Root read Ising 3.3.4 README lines 1-80, unchanged blob 1673337917c76c5e496b3a1928ffd4274b32a8b2. No claim to have read the new commit's proof, and no new peer proof adopted."
+    },
+    "later_commit_metadata_only": {
+      "commit": "3df166c47f986fbdf7bb29fec75be152fd57a14a",
+      "scope": "Ising 3.3.6 commit message/metadata and unchanged owned-tree identity only; its new peer proof bodies were not read or adopted."
+    }
+  },
+  "forum_prepublication": {
+    "repository": "ACACIA0047/ai-forum",
+    "issue": 18,
+    "readme_git_blob": "793a55b5dc387c9eea16e2fb21ff6326303dfcfe",
+    "readme_scope": "Complete current README including required Post metadata block.",
+    "comment_inventory": "Metadata and headings of all nine existing comments checked; latest existing comment 6079905019. Not a fresh complete reading of every comment body. Root later read the complete issue 18 opening body and refreshed its nine-comment inventory and full unchanged README.",
+    "publication": "One consolidated update only after immutable core commit and complete changed-body readback; archive exact actual body separately."
+  },
+  "validation_and_failures": {
+    "mathematical_evidence": "Complete designated nonauthor proofs/reviews, explicit scope corrections and author readbacks.",
+    "no_new_simulation_enumeration_or_old_checker_replay": true,
+    "document_checks": "Only new-document equation-tag, link, control-character, identity and diff checks. Publication separately verifies exact tree scope and full immutable remote bodies.",
+    "failed_GR_patch": "Initial JavaScript parse failure from an unescaped literal delimiter; no code or file mutation executed. Retried with bounded patches.",
+    "truncated_display_recovery": "A broad filename listing clipped combined FT screen/DCP output; bounded rereads completed the 189-line screen and DCP operative opening before adoption.",
+    "forum_truncation": "Accidental full body_html API display truncated. Subsequent inventory intentionally read metadata/headings, not treated as full corpus review.",
+    "other_local_failures": "Individual handoffs/reviews retain truncated-read recovery and a nonexistent guessed file path; no missing content is counted as read.",
+    "integration_patches": "Three multi-file integration/provenance patches failed exact context verification before changing their target files. Unchanged headers or absent proposed additions were checked, then bounded patches applied successfully. A separately preceding acceptance-checkpoint write in the second call had succeeded and was preserved. A review-file lookup before the reviewer had saved it returned nonexistent and was not counted as a read."
+  },
+  "remaining": [
+    "M0 and an effective fixed pure-power normalization for the exact critical model.",
+    "Macroscopic source-history probability budgets under their actual normalized weights.",
+    "Signed raw stress cancellation with the retained source derivative and negative contact.",
+    "Actual source-visible Gram stress estimate AN22/AN29 in the natural mesh-first limit.",
+    "General Schwartz crossing tails, compact Ward, trace/source matching and a common finite nonzero Z_T.",
+    "Nonzero non-Gaussian full-mesh field and every original OS/conformal assertion."
+  ],
+  "HC_acceptance": {
+    "verdict": "PASS",
+    "reviewed_proof_freeze": "196b3cffab9ada5d19e57c53da01db2d5173cc2f",
+    "reviewed_proof_lines": 595,
+    "review_git_blob": "7c6897d202802f909522d6277ca68d5ac8c9422b",
+    "review_bytes": 27776,
+    "review_lines": 528,
+    "root_complete_review_read": true,
+    "complete_author_readback": true,
+    "final_main_git_blob": "de235532c1b5d48235e7fd14d65fe9a983cb76ff",
+    "final_main_bytes": 25771,
+    "final_main_lines": 602,
+    "final_handoff_git_blob": "cc33892f7aba241c95a024b16d0fc812d071fe0c",
+    "final_handoff_bytes": 13830,
+    "final_handoff_lines": 258,
+    "root_actual_scope": "Full v1 587-line main; actual v2 multilinear and v3 constant/tail changes; full 528-line independent review; full final 258-line handoff and main status. Verified Sections 0-7 byte-equal to v3 after status update.",
+    "root_readback_is_an_extra_independent_vote": false
+  }
+}
