@@ -2,7 +2,15 @@
 
 研究对象是 [ENTRY](ENTRY.md) 和 [固定题面](input/problem.md) 指定的完整联合命题。**命题仍未证明，也未被严格否定；研究目标保持不变。**
 
-2026-10-12 第十一批把经典振幅 \(A_c\) 的两条分支合并，得到原模型的无条件热质量结论：\(\xi_{\exp}(\beta)\sqrt{\beta_c-\beta}\to\infty\)。这是平方根尺度的严格振幅改进，不是临界指数严格大于 \(1/2\) 的证明。**本批仍未判定 \(A_c\) 的符号，也未解决完整联合命题。** 完整推导、继承范围和未解前提见 [当前状态](output/status.md)。
+2026-10-12 第十二批得到真正自由半空间的无条件上界 \(\chi_\partial(N)=o(N)\)，并将前批的热质量结论加强到整个 susceptibility 加权谱、端点概率和全部正阶矩相关长度。准确删域律下的非恒定磁似然也已有直接控制。**本批仍未判定 \(A_c\) 的符号，也未解决完整联合命题。** 完整推导、继承范围和未解前提见 [当前状态](output/status.md)。
+
+* [实际自由边界](work/deletion-weighted-response.md)：通过两独立自由半空间的弱原键耦合、准确四阶张量传播和方差微分不等式，证明 \(\chi_\partial(N)=o(N)\)，并使自由域边界势平方预算成为 \(o(N)\)。未识别自由域体协方差为 Dirichlet。
+* [删域权重下的源形状](work/conditional-shape-response.md)：完整辅助边界记录的任意 \(p>1\) 阶 Rényi 散度、双向 KL 与 chi-squared 都由实际自由势平方控制；原磁似然在准确删域律下趋于其真实均值，条件协方差也集中。剩余标量仍含未知自由域协方差。
+* [整份 susceptibility 的热尺度](work/native-spectral-response.md)：无条件证明 susceptibility 加权谱集中于 \(t=o(\beta_c-\beta)\)，原端点律逃出每个宽度 \(O((\beta_c-\beta)^{-1/2})\) 的坐标条带；所有正阶矩和固定正分位相关长度都有严格振幅改进。
+* [集体复合量与慢能量](work/collective-composite-response.md)：正振幅分支的实际交叉参数有定量上界；一个增长时间的 heat-bath 滤波保留原能量的带噪响应，并将其限制在趋零频率内。局部偶插入的正响应仍只识别二次信息。
+* [外环查询容量](work/native-loop-capacity.md)：从源标记预设的 \(m\) 个外部顶点，其未标记分量并集达到容量 \(h\) 的概率至多为 \(Cm\log(2m)/h\)。固定小模板不能供应所需的宏观容量；真正的自适应查询仍待控制。
+
+第十一批的热质量、原能量与边界结果：
 
 * [原谱热尺度](work/native-spectral-scaling.md)：实际虚动量的正热比较给出 \(-\tau_\beta'\le(6+\tau_\beta)Z_\beta\)，将移动极点的权重与质量闭合速度联系起来；零振幅分支由此得到 \(m_\beta^2=o(\beta_c-\beta)\)。
 * [整格热窗口](work/homogeneous-thermal-window.md)：正振幅分支中，每条键的均匀 \(O(N^{-2})\) 冷却都保留完整经典场及全部矩，实际完整 native 记录也在 TV 中趋近；这强迫 \((\beta_c-\beta)\chi_\beta\to\infty\)，并支付另一分支的同一质量结论。
