@@ -1,5 +1,9 @@
 # Research direction
 
+Current checkpoint: [Batch 19](../output/batch-19.md). Three frozen manuscripts have complete nonparticipant PASS reviews. NB gives a squared native-boundary variance cost and relative finite-response recovery at the original physical field. SEA supplies the exact source-inserted joint cost and a macroscopic growing-vector retention obstruction on a free tree. EA proves coefficient two for arbitrary nonnegative weights at three equal-arc source positions. The [B19 direction/intake](batch19-direction-and-intake.md) and [interface audit](batch19-interface-audit.md) record the accepted sources, review boundaries and failures. The complete original target remains open.
+
+### Historical B18 checkpoint
+
 Current checkpoint: [Batch 18](../output/batch-18.md). Three complete frozen manuscripts have complete nonparticipant PASS reviews. NR controls the paired realized-domain affine response and identifies the nonlinear fixed-scale endpoint. TS pays a three-source coefficient and a balanced coefficient-two class. VA strengthens the original double-vacuum kernel and exposes the separate FK attachment cost. The [B18 direction/intake](batch18-direction-and-intake.md) and [interface audit](batch18-interface-audit.md) bind the proofs, sources, failures and remaining quantitative bridges. The complete original target remains open.
 
 ### Historical B17 checkpoint
@@ -12,7 +16,15 @@ Current checkpoint: [Batch 16](../output/batch-16.md). Three complete new manusc
 
 Unit: Ising 3.3.6. The [complete target](../input/problem.md) remains the governing problem. This record summarizes decisions; the linked proofs carry the actual hypotheses.
 
-## Decision after realized-domain response and vacuum attachment
+## Decision after quadratic boundary response and joint source escape
+
+The original-model response line now has the quantitative NB interface \(0\le\widehat M-M\le h\Delta C e^{\widehat C h^2/2}\) with \(0\le\Delta C\le(A_D+T_D)^2\). The next useful input must control the actual variance increment or a nonvanishing finite-amplitude response signal using native cubic geometry. The exact two variance subtractions should be kept. Qualitative \(b_L\downarrow0\) supplies a finite radius but no growth rate; relative recovery of a possibly vanishing \(\delta_R\) is not a positive floor. The entire common affine family is already accounted for.
+
+SEA makes the second primary task the joint original marked-source estimate \(E_{\zeta_R}[1_{H_A}(1-\widehat\lambda_A(S))]\), together with \(H_A\), the susceptibility ratio and the direct-edge exponential. The new tree family retains a whole growing source vector while attachment vanishes, so bounded degree, fixed couplings and macroscopic separation alone are insufficient. A positive theorem must use an additional property of the prescribed cubic critical law.
+
+The cycle branch remains focused auxiliary work: EA supplies arbitrary weights at equal arc propagation, while general unequal-arc three-source placement is still open. Actual block weights and the common articulation subtraction remain necessary. Repeating old universal coefficient-two scans, old retention proofs or the single successful new certificate is not justified without a concrete new risk or hypothesis.
+
+### Historical decision after realized-domain response and vacuum attachment
 
 [NR](../work/batch18-nonlinear-domain-response.md) shows that actual retained-domain intercept and slope cannot be optimized independently. Their entire common-radius affine family retains the original susceptibility cost, and its gain is asymptotically at most one under near-full one-current variance retention. Its upper certificate bound says nothing by itself about the sign or size of the actual deficit. Exact nonlinear exhaustion returns that unknown fixed-scale deficit; the next response estimate must control native geometry or boundary excess quantitatively at the original scaled field.
 

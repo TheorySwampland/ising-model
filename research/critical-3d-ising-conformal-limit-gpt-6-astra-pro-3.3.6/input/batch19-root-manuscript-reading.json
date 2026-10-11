@@ -1,0 +1,48 @@
+{
+  "unit": "Ising 3.3.6",
+  "batch": 19,
+  "record_type": "coordinator complete frozen-manuscript semantic reading",
+  "recorded_utc": "2026-10-11 22:41:40 UTC",
+  "initial_remote_main": "10ca00b79a25321da9d5e850f9a72963e11e7dde",
+  "previous_actual_unit_commit": "be2669237d69c9b6220a591b98db448486e17d41",
+  "reads": [
+    {
+      "label": "EA",
+      "proof": "work/batch19-three-source-sharpness.md",
+      "sha256": "0ba409d7538a1c2f913ba96e77f598ca1d252c374bacbd2e084ca97acd47b9e7",
+      "complete_main": true,
+      "main_read": "one untruncated full cat, 5909 tokens, 427 LF",
+      "development_complete": true,
+      "development_read": "initial 2500-token budget truncated the 4443-token full development; recovered by one untruncated complete cat",
+      "scope": "coordinator semantic reading, no additional independent mathematical vote"
+    },
+    {
+      "label": "SEA",
+      "proof": "work/batch19-source-escape-attachment.md",
+      "sha256": "d9c3ddf7255ff4cf6a6a29824d6088cd853777acbb96d4867310ba44db79f281",
+      "complete_main": true,
+      "main_read": "adjoining untruncated LF 1–245 and LF 246–488",
+      "development_complete": true,
+      "development_read": "one untruncated complete cat",
+      "scope": "coordinator semantic reading, no additional independent mathematical vote"
+    },
+    {
+      "branch": "NB",
+      "path": "work/batch19-native-nonlinear-response.md",
+      "bytes": 39558,
+      "lf": 573,
+      "sha256": "620778d7bd94ac5cebf557eaf6247269ddc7b7ce355297332640e2af00497af8",
+      "git_blob": "79450f8a4b7a143a2d78f031926980d1441d2719",
+      "role": "Coordinator full semantic read and integration, not an additional independent mathematical vote",
+      "main_read": "Complete adjoining LF 1–300 and 301–573 after an aggregate-display truncation; all NB1–NB33 and unnumbered proofs read",
+      "development_read": "Complete msg/batch19-native-response-development.md, 19722 B /126 LF, SHA256 6e653192e3a8db05cab56cb1ae8f1a8016ba16ca21b5c5a20cbeac7004b6ad1c",
+      "truncation_recovery": "Initial combined functions.exec result had 11381 tokens and a truncated NB middle, although inner exec_command had returned complete 9890-token body. Complete bounded displays b19.root.read.nb.1_300 and .301_573 recovered all 573 LF. No complete-read claim based on truncated result.",
+      "freeze_check": "All five NB bound files matched exact frozen metadata; whole main and development matched embedded text byte for byte; identity check is not a proof review."
+    }
+  ],
+  "independent_review_votes_claimed": 0,
+  "mathematical_checker_executions": 0,
+  "scope": "All three frozen current manuscripts and their complete formation notes were read semantically. Separate authors perform the independent full proof/source reviews. The coordinator supplies integration, exact source-scope routing and bounded literature checks, not an additional mathematical review vote.",
+  "errors_and_recoveries": "The individual entries retain the two coordinator aggregate-display truncations and their complete recoveries. Neither hashes, archived whole strings nor a truncated display are treated as a complete semantic read.",
+  "preservation": "No author manuscript, author freeze, formation note, earlier proof, other unit, predecessor or guide was altered by this reading."
+}

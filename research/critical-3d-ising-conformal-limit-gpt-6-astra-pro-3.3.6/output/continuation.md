@@ -1,6 +1,6 @@
 # Continuation checkpoint
 
-Unit: Ising 3.3.6. Checkpoint: 2026-10-09 UTC, after review of the eighteenth mathematical batch. This is a resumable research record; the original problem is still active.
+Unit: Ising 3.3.6. Checkpoint: 2026-10-11 UTC, after review of the nineteenth mathematical batch. This is a resumable research record; the original problem is still active.
 
 ## Governing target
 
@@ -9,6 +9,18 @@ Read the unchanged [ENTRY](../ENTRY.md), [complete problem](../input/problem.md)
 The frozen predecessor is the Defect unit at commit 11f4cb071a9f4fc96087f31676fd34b64c152979, in research/critical-3d-ising-conformal-limit-defect/. All predecessor and peer paths are read-only. The [intake](../input/intake.md) fixes the original source provenance. The [status](status.md) records every original completion obligation separately.
 
 ## Strongest accepted interface
+
+The [nineteenth batch](batch-19.md) has three complete frozen manuscript/review pairs, all nonparticipant PASS without author-text amendment. Its [interface audit](../msg/batch19-interface-audit.md), [direction/intake](../msg/batch19-direction-and-intake.md), [complete coordinator acceptance](../input/batch19-root-review-acceptance.json) and [limited synthesis reader](../msg/batch19-integration-reader-note.md) retain separate mathematical and integration roles.
+
+* [NB](../work/batch19-native-nonlinear-response.md) turns a free-sign boundary compression into the quantitative native error \(h\Delta C e^{\widehat C h^2/2}\), with \(\Delta C\le(A_D+T_D)^2\) and two exact nonnegative subtractions. The complete Gaussian tail and physical normalization \(u/\sqrt{C_R}\) stay fixed. A finite common radius recovers every fixed proportion below \(1/(1+u^2/2)\) of the actual deficit on all variance-retaining native domains. The radius has no proved growth modulus, and the deficit has no positive floor.
+* [SEA](../work/batch19-source-escape-attachment.md) keeps the hard-source susceptibility ratio in the credited zero-cut insertion and exposes the original joint \(E_{\zeta_R}[1_{H_A}(1-\widehat\lambda_A(S))]\) cost. A genuine degree-six tree example at \(\tanh\beta=1/4\) and target \(3r\) has whole-source-vector TV error at most \((5/16)(125/256)^r\) while attachment tends to zero. Its free-tree regime and exponential growth must not be transferred to the cubic critical model.
+* [EA](../work/batch19-three-source-sharpness.md) proves coefficient two at three equal-arc source positions with arbitrary nonnegative weights and arbitrary observers. Three positive weights have the explicit \(328/15\) strict margin. Actual effective sources give compatible cactus classes before the original \(C^2\) normalization. General unequal-arc placement remains open.
+
+Next primary work is an original native variance/response estimate or the exact joint source-current attachment estimate. A mere qualitative boundary exhaustion, another retention theorem without density payment, or an old affine/cycle scan does not add a bridge. Current proper-\(Q\) moment reports were read as routing only and require actual compatible source adoption before use.
+
+### Historical strongest interface after B18
+
+The following checkpoint records the earlier frontier. Its quantitative-response question is advanced by NB above; the exact original-model gaps remain.
 
 The [eighteenth batch](batch-18.md) has three complete frozen manuscript/review pairs, all PASS with no required author-text amendment. The [interface audit](../msg/batch18-interface-audit.md) and [limited synthesis reader](../msg/batch18-integration-reader-note.md) keep mathematical review separate from coordinating integration.
 

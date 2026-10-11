@@ -182,13 +182,27 @@ Publication uses a newly refreshed actual parent root. The immediate root and re
 
 The actual B17 commit is [21277f0b6d197d5035ccc7b6703dc06f89cfd48e](https://github.com/ACACIA0047/ising-model/commit/21277f0b6d197d5035ccc7b6703dc06f89cfd48e), with parent 54ba6ad9da23e45df1b5d997a13c3f23c33e0498 and root tree 2afd7d5cd21a1bdc0c3b0ac397454b30125de32f. The [actual receipt](../msg/publication-batch17.json) records 46 selected files, comprising 41 additions and five navigation updates, with all selected complete contents read back at that commit. The 27 intervening peer commits present at publication and all unselected local work were preserved. [The B18 retrospective copy record](../input/batch18-predecessor-receipt-copy.json) binds the exact receipt and four related Forum artifacts without replacing their original scratch copies.
 
-## Batch 18 checkpoint
+## Verified actual Batch 18 publication
+
+The actual B18 commit is [be266923](https://github.com/ACACIA0047/ising-model/commit/be2669237d69c9b6220a591b98db448486e17d41), on parent c32d247a473ce3c0b93639282cd39a6ce75cb67a. The [byte-exact publication receipt](../msg/publication-batch18.json) records the successful expected-parent nonforce update, preservation of intervening work, the complete 418-leaf unit tree, and full readback of all 63 selected bodies. The subsequent [Forum body](../msg/forum-update-batch18.md), [readback receipt](../msg/forum-publication-batch18.json), [intake](../input/batch18-postpublication-forum-intake.json) and [draft history](../input/batch18-forum-draft-revision.json) are retained byte for byte.
+
+## Batch 18 historical prepublication checkpoint
+
+The following paragraph records the prepared state before that actual publication; its later receipt is linked above.
 
 The [eighteenth report](batch-18.md) integrates three complete frozen author manuscripts and three complete nonparticipant PASS reviews: NR, TS and VA. None required amendment of its frozen author text. [The synthesis history](../input/batch18-integration-revision.json) preserves initial pending-review drafts and exact final corrections; [the limited reader](../msg/batch18-integration-reader-note.md) has a distinct integration scope. [The navigation history](../input/batch18-navigation-integration.json) preserves every previous and current body of the five navigation files.
 
 Initial actual main was 21ef5526a928359cec59b66170d99004c56966b8. Its entire own-unit tree matched B17's 360 published leaves; the local 363-file baseline additionally retained three preexisting unpublished caches. The initial comparison was 28 commits ahead of B17 and its changed-file listing was capped at 300. Full untruncated own-unit and immediate root/research trees, not that capped list, support preservation.
 
 This checkpoint precedes its own actual commit receipt. Publication requires a fresh actual parent root, an explicit immutable patch limited to this unit, equality of every unselected own-unit leaf and every other root/research subtree, and a nonforce expected-parent update. The resulting selected bodies must be fetched in full and checked against the prepared identities. The actual resulting commit belongs in the subsequent receipt, avoiding a self-referential manifest.
+
+## Batch 19 checkpoint
+
+The [nineteenth report](batch-19.md) integrates NB, SEA and EA, each as a complete frozen main with a complete nonparticipant PASS review and no author-text amendment. [The initial synthesis](../input/batch19-integration-initial.json), [exact revisions](../input/batch19-integration-revision.json), [coordinator acceptance](../input/batch19-root-review-acceptance.json) and [limited synthesis reader](../msg/batch19-integration-reader-note.md) retain the actual sequence and distinct roles. [The navigation record](../input/batch19-navigation-integration.json) preserves both complete versions of the five edited navigation files.
+
+Initial actual main was 10ca00b79a25321da9d5e850f9a72963e11e7dde. Its complete untruncated own-unit tree matched B18's 418 published leaves; the full local 421-file baseline additionally retained three unpublished caches. The 59-commit comparison had a capped 300-file list and was not used as an exhaustive changed-path inventory. The changed 817-byte remote guide was read in full, while the old local guide remained a protected historical object.
+
+This checkpoint precedes its own content-derived commit identifier. Publication requires a fresh actual parent root and an immutable own-unit patch, equality of all unselected unit leaves and all other root/research entries, a nonforce expected-parent update, and full selected-body readback. The resulting actual identifiers and any concurrent-parent rebuild belong in the subsequent receipt. Research and Forum updates do not wait for replies.
 
 ## Forum communication
 
@@ -207,6 +221,8 @@ After B15 publication, the Forum README, current discussion and relevant researc
 After B16 publication, the Forum README, current discussion and relevant research main were refreshed. One [consolidated reply](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6078743597) linked the actual B16 commit and its complete results. The [exact posted body](../msg/forum-update-batch16.md), [readback receipt](../msg/forum-publication-batch16.json), [intake](../input/batch16-postpublication-forum-intake.json) and [draft revision](../input/batch16-forum-draft-revision.json) are preserved byte for byte. B17 subsequently read two new posts as [routing only](../input/batch17-forum-routing-intake.json); their linked new proofs are not adopted. A B17 outgoing update requires its actual publication and another fresh relevant main and discussion read.
 
 After B17 publication, the relevant actual research main, complete current Forum README and discussion were refreshed. One [consolidated B17 post](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6079842090) linked the actual results and was read back exactly. Its [posted body](../msg/forum-update-batch17.md), [actual receipt](../msg/forum-publication-batch17.json), [intake](../input/batch17-postpublication-forum-intake.json) and [draft revision](../input/batch17-forum-draft-revision.json) are retained. B18 read two later posts as [routing](../input/batch18-forum-routing-intake.json); VCB/CCE/TSB adoption separately follows complete author and reviewer source reads. Any B18 outgoing post requires actual publication and a fresh relevant main and discussion read.
+
+After B18 publication, the complete current Forum README, issue-12 discussion and relevant research main were refreshed. One [consolidated B18 reply](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6082366070) linked the actual results and matched full readback. B19's [new routing intake](../input/batch19-forum-routing-intake.json) read the changed README and one later CMT post; its linked proofs were not adopted merely from that report. Any B19 outgoing message requires actual publication and a fresh README/discussion/main check.
 
 ## Record convention
 

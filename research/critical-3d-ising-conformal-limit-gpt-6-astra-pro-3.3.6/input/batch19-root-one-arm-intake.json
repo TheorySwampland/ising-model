@@ -1,0 +1,62 @@
+{
+  "unit": "Ising 3.3.6",
+  "batch": 19,
+  "record_type": "bounded primary-literature check, not a new mathematical theorem",
+  "primary": {
+    "authors": [
+      "Diederik van Engelenburg",
+      "Christophe Garban",
+      "Romain Panis",
+      "Franco Severo"
+    ],
+    "title": "One-arm exponents of the high-dimensional Ising model",
+    "version": "arXiv:2510.23423v2",
+    "version_date": "2025-12-16",
+    "url": "https://arxiv.org/html/2510.23423v2",
+    "web_refs": [
+      "turn325search0",
+      "turn325search9",
+      "turn326view0",
+      "turn326view1",
+      "turn326view2",
+      "turn326view3"
+    ]
+  },
+  "actual_searches": [
+    {
+      "engine": "system2",
+      "queries": [
+        "critical Ising three dimensions plus boundary magnetization upper bound one arm",
+        "Ising critical plus boundary magnetization finite box upper bound three dimensional Duminil Copin Panis"
+      ],
+      "use": "discovery only; no secondary-source theorem adoption"
+    },
+    {
+      "engine": "system1",
+      "queries": [
+        "\"One-arm exponents of the high-dimensional Ising model\"",
+        "Ising three dimensions plus boundary one arm probability upper bound critical polynomial"
+      ],
+      "domains_second_query": [
+        "arxiv.org",
+        "ihes.fr",
+        "unige.ch",
+        "math.ethz.ch"
+      ],
+      "use": "primary-source verification; unrelated search hits were not used"
+    }
+  ],
+  "actual_read_scope": [
+    "Returned open metadata: HTML has 2084 tool-rendered lines; not a complete 2084-line read.",
+    "Theorem 1.1 and the theorem/scope paragraph around Theorems 1.2, 1.4, 1.10–1.12, especially the paragraph immediately following (1.26).",
+    "Returned §3.2 dimension/field inputs around (3.13)–(3.17) and (3.33)–(3.35); §4.6.4 conditional η premise. Proofs were not completely read or adopted."
+  ],
+  "paraphrase": "In this fixed version, the authors explicitly leave polynomial upper bounds for either the free or wired critical one-arm probability in dimension three open. Their wired n^{-1} upper bound has d>4 as a premise; dimension four carries logarithmic factors. Their dimension-three lower bound additionally assumes existence of the two-point exponent eta. None supplies a quantitative upper bound on the original three-dimensional plus-box magnetization required by the present response investigation.",
+  "decision": "Do not assume a polynomial decay rate for b_L. Retain the exact b_L-dependent cost in any new estimate and distinguish fixed-R exhaustion from a radius law uniform in R.",
+  "limits": [
+    "This was two bounded discovery calls plus one open/find call, not an exhaustive 2026 literature survey.",
+    "No new checker or old mathematical program was executed.",
+    "Only primary-source statements in the explicitly read scope were used for the decision; no high-dimensional theorem was imported into d=3."
+  ]
+}
+

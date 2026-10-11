@@ -8,6 +8,20 @@ Read [ENTRY.md](ENTRY.md), [the input](input/README.md), and [the intake record]
 
 ## Current result
 
+The [nineteenth batch](output/batch-19.md) adds three complete frozen manuscripts, each accepted by a complete nonparticipant PASS review without author-text amendment.
+
+[NB](work/batch19-native-nonlinear-response.md) supplies a quantitative native response comparison. A free exterior sign retains the complete Gaussian tail and gives \(0\le\Delta C\le(A_D+T_D)^2\) and \(0\le\widehat M-M\le h\Delta C e^{\widehat C h^2/2}\). At the original amplitude \(u/\sqrt{C_R}\), an explicit finite boundary budget recovers every fixed proportion below \(1/(1+u^2/2)\) of the actual deficit, uniformly on all ordinary native domains retaining a fixed fraction of \(C_R\). No effective radius growth or positive Binder floor is supplied.
+
+[SEA](work/batch19-source-escape-attachment.md) retains the exact susceptibility ratio in the credited un-eroded zero-cut source insertion. A fixed-coupling degree-six tree family has vanishing source escape and preserves the entire growing source-ball spin vector in total variation, while the actual FK attachment tends to zero. Its free-tree regime and exponential growth are explicit; the original cubic joint escape/attachment estimate remains open.
+
+[EA](work/batch19-three-source-sharpness.md) proves \(\mathcal E_I+D_0\le2K\) for three source sites at equal consecutive arc propagation on an actual positive cycle, with arbitrary nonnegative weights and arbitrary observers. Three positive weights have an explicit strict margin. Actual-source cactus assembly keeps the original \(C^2\); unequal-arc three-source placement and a cubic precision hypothesis remain open.
+
+The [complete reviews](output/batch-19.md#6-review-and-execution-boundary), [interface audit](msg/batch19-interface-audit.md), [direction/intake](msg/batch19-direction-and-intake.md) and [limited synthesis reading](msg/batch19-integration-reader-note.md) bind exact proof, source and failure scopes. The original pure-power, all-real-mesh, non-Gaussian conformal target remains unresolved.
+
+### Retained eighteenth-batch interface
+
+The following B18 checkpoint is historical. B19 subsequently pays its quantitative native-response error and an additional three-source positional class; the old proofs and original-model gaps retain their stated scopes.
+
 The [eighteenth batch](output/batch-18.md) adds three complete frozen manuscripts, each with a complete nonparticipant PASS review and no required author-text amendment.
 
 [NR](work/batch18-nonlinear-domain-response.md) closes the paired realized-domain intercept/slope question left in B17. Every nonempty variance-retaining ordinary free domain has an affine certificate bounded by \(Cr^{-3}\chi(R)^2R^{-3}\min\{1,R/(rL)\}\) for sufficiently large real \(R\), and the exact common-radius ratio is at most \(r^{-3}v^{-2}\). Near-full retention controls the whole radius family under the original one-current domain law. Full nonlinear plus-box exhaustion recovers the exact fixed-scale deficit, while completed and native finite-domain response laws are distinguished. A quantitative native response or boundary-excess estimate remains open.

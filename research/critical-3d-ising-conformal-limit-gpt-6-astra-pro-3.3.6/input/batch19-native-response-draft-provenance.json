@@ -1,0 +1,78 @@
+{
+  "schema": "ising-3.3.6-b19-native-response-draft-provenance-v1",
+  "author": "/root/b19_response",
+  "created_utc": "2026-10-11T22:51:37.038475+00:00",
+  "phase": "Post-author-freeze provenance supplement requested by coordinator; no change to any frozen object or mathematical statement.",
+  "author_freeze": {
+    "path": "input/batch19-native-response-author-freeze.json",
+    "bytes": 64435,
+    "lf": 66,
+    "sha256": "ed372cc3f5be3a255da0f822cafd72b5716b7de6bf38fd418ae3c5fc906b0cc4",
+    "git_blob": "dbcfdba6154c3de17df037db077195ea2d68e539"
+  },
+  "unchanged_frozen_bindings": [
+    {
+      "path": "work/batch19-native-nonlinear-response.md",
+      "bytes": 39558,
+      "lf": 573,
+      "sha256": "620778d7bd94ac5cebf557eaf6247269ddc7b7ce355297332640e2af00497af8",
+      "git_blob": "79450f8a4b7a143a2d78f031926980d1441d2719"
+    },
+    {
+      "path": "msg/batch19-native-response-development.md",
+      "bytes": 19722,
+      "lf": 126,
+      "sha256": "6e653192e3a8db05cab56cb1ae8f1a8016ba16ca21b5c5a20cbeac7004b6ad1c",
+      "git_blob": "1936234ef288a051596376cf8b3f7cecce9621e0"
+    },
+    {
+      "path": "input/batch19-native-response-source-record.json",
+      "bytes": 6393,
+      "lf": 135,
+      "sha256": "471dadba2abe6531d59902d000d6d2bf488c2c009c83dc2b615f365f06549084",
+      "git_blob": "220f6e074bd335755fcf3d503aa9b5c83c4ff669"
+    },
+    {
+      "path": "input/batch19-native-response-peer-intake.json",
+      "bytes": 144892,
+      "lf": 117,
+      "sha256": "cbe0bb8c6d615f7f59489fa9d480e232d32a063ce634751a0d133bddb8ce0974",
+      "git_blob": "6646568714646beb5d47aee18c76525eeffa83a6"
+    },
+    {
+      "path": "input/batch19-native-response-primary-record.json",
+      "bytes": 1986,
+      "lf": 44,
+      "sha256": "b693a435cdc2e02321452c967f4b1f5a9037c898d5c29d934379ce8a625bcd61",
+      "git_blob": "f3f78b126eef82794bd0fcfd8e49f664c14a8052"
+    }
+  ],
+  "existing_exact_failure_record": {
+    "source": {
+      "path": "msg/batch19-native-response-development.md",
+      "bytes": 19722,
+      "lf": 126,
+      "sha256": "6e653192e3a8db05cab56cb1ae8f1a8016ba16ca21b5c5a20cbeac7004b6ad1c",
+      "git_blob": "1936234ef288a051596376cf8b3f7cecce9621e0"
+    },
+    "complete_relevant_paragraph": "The first un-frozen main-file write used a JavaScript string with insufficient escaping for inline LaTeX. A direct read detected stripped inline delimiters and nine control characters, before any review handoff. The author repaired the 304 intended inline math spans and restored the affected leading macro backslashes; a subsequent control-character check reported none. All displayed equations had already retained their escapes. This was a serialization error in the new draft, not a mathematical result or an edit to an old source. The finite plus-law explanation was also clarified from an ambiguous “exterior of S” phrase to the actual set \\(S\\setminus D\\), matching the definition of \\(j_x\\) throughout.",
+    "read_scope": "Exact paragraph fully read; the complete development and final main were fully read before author freeze."
+  },
+  "preservation_boundary": {
+    "original_bad_serialization_complete_body_retained_as_file": false,
+    "original_bad_serialization_file_path": null,
+    "original_bad_serialization_verified_identity": null,
+    "complete_original_repair_script_retained_as_file": false,
+    "repair_counts_scope": "304 intended inline math spans and nine unintended control characters are the contemporaneous author report preserved in the already frozen development. This supplement does not independently reconstruct the missing bad draft or claim a complete before-and-after text archive.",
+    "no_reconstruction_from_final_text": "The missing erroneous body is not reverse-generated from the final body.",
+    "preserved_final_version": "The complete corrected final main and complete development are embedded in the unchanged author freeze.",
+    "complete_version_history_claimed": false
+  },
+  "supplement_verification": {
+    "all_five_bound_live_objects_equal_original_freeze": true,
+    "embedded_main_and_development_equal_live_files": true,
+    "mathematical_program_runs": 0,
+    "independent_review_vote": false,
+    "author_freeze_or_development_edited": false
+  }
+}

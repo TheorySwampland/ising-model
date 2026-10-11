@@ -1,0 +1,42 @@
+{
+  "unit": "Ising 3.3.6",
+  "batch": 19,
+  "record_type": "bounded discovery limitation, no source adoption",
+  "searches": [
+    {
+      "engine": "system1",
+      "q": "critical three-dimensional Ising non-Gaussian scaling limit rigorous 2026",
+      "domains": [
+        "arxiv.org",
+        "ihes.fr",
+        "unige.ch"
+      ],
+      "recency": 365
+    },
+    {
+      "engine": "system2",
+      "queries": [
+        "site:arxiv.org Ising \"non-Gaussian\" \"three\" scaling 2026",
+        "site:arxiv.org \"Ising\" \"non-Gaussian\" \"2025\""
+      ]
+    }
+  ],
+  "observations": [
+    "The first response included many unrelated matches despite the requested domains; these were not used.",
+    "Relevant-looking primary search abstracts included arXiv:2608.24868, explicitly d>=4, and arXiv:2608.18862, explicitly away from criticality. Neither matched the exact original target and neither full paper was adopted.",
+    "The follow-up yielded no directly matching theorem in the returned set. Unrelated feedback/quantum/noise and approximation results were not treated as results for the fixed nearest-neighbor critical Z^3 free state."
+  ],
+  "limits": [
+    "No claim that these searches exhaust the literature or establish absence of an external result.",
+    "The unit's OPEN status rests on its actual proof ledger and full original quantifiers, not on an absence-of-search-hits argument.",
+    "No mathematical programs or source proof replays were performed."
+  ],
+  "tool_refs": [
+    "turn328academia9",
+    "turn328academia11",
+    "turn329academia0",
+    "turn329academia2",
+    "turn329academia3"
+  ]
+}
+

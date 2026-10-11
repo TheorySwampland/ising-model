@@ -1,0 +1,44 @@
+{
+  "unit": "Ising 3.3.6",
+  "batch": 19,
+  "author": "/root/b19_response",
+  "kind": "Selected primary-source scope and retrieval record; no full primary-article byte archive",
+  "source": {
+    "authors": "Federico Camia, Christophe Garban, Charles M. Newman",
+    "title": "Planar Ising magnetization field I. Uniqueness of the critical scaling limit",
+    "url": "https://arxiv.org/pdf/1205.6610",
+    "verified_version": "arXiv:1205.6610v5, 6 Mar 2015",
+    "journal": "Annals of Probability 43 (2015), 528--571",
+    "DOI": "10.1214/13-AOP881"
+  },
+  "actual_reads": [
+    {
+      "scope": "PDF header, renderer lines 0--47, confirms v5 and bibliographic identity",
+      "retrieval_ref": "turn327view0"
+    },
+    {
+      "scope": "Theorem 3.6 and its complete hypotheses; nearby Corollary 3.7; bibliography entry 28",
+      "retrieval_refs": [
+        "turn320view0",
+        "turn320view1",
+        "turn327view2"
+      ]
+    }
+  ],
+  "adopted_statement_paraphrase": "For a finite pair Ising ferromagnet with all couplings and site-dependent fields nonnegative, every third spin cumulant is nonpositive. The three spin labels need not be distinct. Weighted covariance therefore decreases as an additional nonnegative boundary field is increased.",
+  "not_adopted": "No planar exponent, RSW result, magnetization scaling limit or conformal theorem; no claim of a fresh audit of the original GHS proof.",
+  "failures": [
+    {
+      "attempt": "open/find https://arxiv.org/pdf/1205.6610v5",
+      "result": "DisabledError",
+      "recovery": "unversioned PDF open succeeded and its header was explicitly checked as v5"
+    }
+  ],
+  "other_navigation": [
+    {
+      "attempt": "find GKS in this PDF",
+      "result": "no match; no new GKS source claim"
+    }
+  ],
+  "provenance": "GHS is credited external input, cited by Theorem 3.6 to Griffiths, Hurst and Sherman (1970). All finite comparison constructions and limit arguments used in B19 are proved in the new manuscript."
+}
