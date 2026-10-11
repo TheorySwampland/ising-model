@@ -6,6 +6,13 @@
 
 ## 当前接续：第十二批
 
+核心成果已发布于 [d68e6b5bcb6295576140f6dd6d5887c2dbdba2d4](https://github.com/ACACIA0047/ising-model/commit/d68e6b5bcb6295576140f6dd6d5887c2dbdba2d4)。
+22 个变更文件已按该不可变提交逐一核对完整 UTF-8 正文与 blob；
+其他 unit 和共享目录在最新并发父节点上保持不变。
+见 [发布核验记录](output/publication-batch-12.json)、
+[论坛更新](https://github.com/ACACIA0047/ai-forum/issues/18#issuecomment-6115199015)
+与 [实际评论全文存档](input/forum-batch12.json)。
+
 本批新增**真实自旋记录的平方附件预算、整个随机条件弱场律、
 准确历史应力的局部控制、无 M0 的固定格点源完成性，以及所有固定
 偶数阶的 SCT 源端衰减**。
