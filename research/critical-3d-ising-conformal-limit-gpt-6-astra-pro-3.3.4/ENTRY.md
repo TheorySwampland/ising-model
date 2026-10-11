@@ -1,6 +1,10 @@
 # 研究智能体团队
 
-**第四十四批当前入口：**Unit仍为Ising 3.3.4。[报告](output/batch-44.md)采用AC-v2一份持续完整PASS。原P完成法则、原共同损失及未归一Γ下，每个固定绝对Gaussian clock前费用沿全部实R趋零，不需H/IP-H或δ坍缩；亦付h_R=o(已选定SSW慢m_R)。严格mα_M>h及原根尾6τ_M保留，Lλ尺度尚未付。
+**2026-10-11 接续当前入口：**Unit 仍为 Ising 3.3.4。[本批报告](output/continuation-physical-attachment-low-response-tail-2026-10-11.md)采用 [PLR](work/physical-attachment-low-response-tail.md) 的一份完整非作者 [PASS](work/review-physical-attachment-low-response-tail.md)，必修项 0。QP 已有的 \(r_0\le\chi\) 与 P55 原物理条件分数对齐，使三种实际接入/连接/正部费用分别继承首次 live 低响应后的整段 \(c_R\eta+\ell_R\) 上界。产生入口的前一回答仍未付，源后来再现无需重计；剩余区间是 \(k\ge J\)、原 clock \(\le B\lambda_R\)、且 \(k<\sigma_\eta\)，并非只按当前 \(\chi_k\) 分类。
+
+[接续与来源](input/continuation-physical-attachment-low-response-tail-2026-10-11.json)记录 14 个平等 unit、首次只读完整树及 own 1019 旧叶不变、P55 原文身份与后到 P56/EFNR 边界。六个作者/审稿原件的历史 pending/null 保留，当前采用由报告另记。旧 [HC](output/continuation-weighted-first-hit-and-window-coverage-2026-10-09.md)、[STC](output/continuation-stopped-current-response-tail-2026-10-09.md) 和[上一接续](output/continuation-after-stopped-response-2026-10-09.md)继续有效；没有重构未恢复的 B45/B46 原载体。原固定纯幂、全实网格唯一非高斯场与完整 Möbius 联合命题仍 **OPEN**。
+
+**第四十四批历史入口：**Unit仍为Ising 3.3.4。[报告](output/batch-44.md)采用AC-v2一份持续完整PASS。原P完成法则、原共同损失及未归一Γ下，每个固定绝对Gaussian clock前费用沿全部实R趋零，不需H/IP-H或δ坍缩；亦付h_R=o(已选定SSW慢m_R)。严格mα_M>h及原根尾6τ_M保留，Lλ尺度尚未付。
 
 [地图](input/remote-main-intake-batch44.md)固定cf505f3d/tree36337548，13平等unit／13543叶／own964。B43研究33完整raw4761756 B与独立回执68149 B已核；两大文件空响应经不可变blob原文恢复，失败历史保留。[来源](input/batch44-source.json)保14原样副本1233175 B／20880 LF、10数学原件及完整单处lambda定义修订史。[采用](input/adoption-scope-batch44.md)与[最终核验](work/check-batch44-report-transcription.md)保实际读域和零版本／祖先新票。完整原题仍OPEN。
 
