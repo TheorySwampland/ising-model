@@ -2,7 +2,14 @@
 
 研究对象是 [ENTRY](ENTRY.md) 和 [固定题面](input/problem.md) 指定的完整联合命题。**命题仍未证明，也未被严格否定；研究目标保持不变。**
 
-2026-10-12 第九批得到原模型在经典 \(N^{-5/2}\) 归一化下的完整 Gaussian-or-zero 场极限及全部 Schwartz 矩；其振幅是否为零仍未判定，不能替代原题的非高斯归一化。另推进原生流的窄管逃逸、多源补偿响应及辅助分隔网的条件实验。完整推导、继承范围和未解前提见 [当前状态](output/status.md)。
+2026-10-12 第十批继续检验经典振幅 \(A_c\) 的两条分支，得到实际近临界平面／体 susceptibility 界、正振幅分支的热尺度限制及边界记录的双向信息压缩。原生流的大质量和长路径仍不足以保证所需容量。**本批未判定 \(A_c\) 的符号，也未排除正振幅分支。** 完整推导、继承范围和未解前提见 [当前状态](output/status.md)。
+
+* [近临界谱约束](work/native-momentum-response.md#nearcritical-plane-to-bulk-bound)：新增 \(4\limsup_{\beta\uparrow\beta_c}P_\beta^2/\chi_\beta\le4\pi A_c\)，其中 \(P_\beta\) 是实际平面 susceptibility。零振幅分支必须满足 \(P_\beta=o(\sqrt{\chi_\beta})\)，但尚无反向估计判定分支。
+* [集体形状响应](work/collective-shape-response.md)：正振幅分支的补偿满足 \(N^2\theta_N(t)\sqrt{D_0}\gtrsim1\)，其逆协方差第四矩阵余项必须发散；固定 \(N^{-2}\) 冷却不改变经典场极限。任意增长的正源分割和固定方差控制回路仍有 \(O(D_0)\) 的带噪形状长度。
+* [宏观辅助边界](work/auxiliary-boundary-scaling.md)：在正振幅分支上，任意宽度 \(o(N)\) 的自旋／辅助场条带可由有限平滑平面观测按明确极限次序压缩，双向 chi-squared 与相对熵误差趋零。实际条件边界与自由边界删键模型仍未等同。
+* [Coulomb 原生几何](work/native-coulomb-geometry.md)：任意路径管的实际容量有定量上界；合法原生路径即使具有 \(N^2\) 顶点及内在长度，容量仍可只有 \(N/\log N\)。例子的指数小概率保留，未被当作典型原流。
+
+第九批的经典端点与原律响应：
 
 * [原动量响应](work/native-momentum-response.md)：逆协方差流支付临界 Fourier 轴值，再与正谱、精确轴向夹逼和继承的 tangent 径向性组合，得到 \(|x|G(x)\to A_c\ge0\) 的全方向一致极限及完整经典协方差极限。
 * [经典场极限](work/classical-field-limit.md)：采用已有 Coulomb 刚性和修正后的 Lee–Yang 界，将唯一经典协方差提升为全部实网格的场律及任意阶矩收敛。若 \(A_c>0\)，原题每个允许指数的场都不紧；若 \(A_c=0\)，更强归一化仍未确定。

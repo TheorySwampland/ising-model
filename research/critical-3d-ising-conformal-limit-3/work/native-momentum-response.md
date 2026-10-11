@@ -385,8 +385,97 @@ The previous thermal dispersion equation still contains the difference
 
 Concavity of the reciprocal at each fixed \(\beta\) does not order its \(\beta\)-increments and does not determine the sign of (39). The present proof instead uses thermal order to reach the actual critical axis, then positive transfer to extract its Coulomb residue. It does not estimate the signed curvature required for a nonzero anomalous-power normalization.
 
+## Nearcritical plane-to-bulk bound
+
+The same actual subcritical spectral measures constrain how the plane susceptibility can grow relative to the bulk susceptibility. Put
+
+\[
+P_\beta:=\sum_{z\in\mathbb Z^2}G_\beta(0,z),
+\qquad
+\chi_\beta:=\sum_{x\in\mathbb Z^3}G_\beta(x).
+\tag{40}
+\]
+
+Both sums are finite for \(\beta<\beta_c\). Absolute summability, (15), and Tonelli's theorem give the exact identities
+
+\[
+\begin{aligned}
+P_\beta
+&=\frac1{2\pi}\int_{-\pi}^{\pi}
+S_\beta\bigl(2(1-\cos k)\bigr)\,dk
+=a_\beta+\int_{(0,\infty)}
+\frac{\nu_\beta(dt)}{\sqrt{t(t+4)}},\\
+\chi_\beta
+&=S_\beta(0)
+=a_\beta+\int_{(0,\infty)}\frac{\nu_\beta(dt)}t.
+\end{aligned}
+\tag{41}
+\]
+
+Here the one-dimensional resolvent integral is \((2\pi)^{-1}\int_{-\pi}^{\pi}[t+2(1-\cos k)]^{-1}dk=[t(t+4)]^{-1/2}\). There is no subcritical atom at zero, as established above.
+
+Fix \(0<\varepsilon\le1\), and write \(m_\beta(\varepsilon)=\nu_\beta([0,\varepsilon])\). The low-spectral part obeys Cauchy–Schwarz:
+
+\[
+\int_{(0,\varepsilon]}
+\frac{\nu_\beta(dt)}{\sqrt{t(t+4)}}
+\le
+\left(\int_{(0,\varepsilon]}\frac{\nu_\beta(dt)}t\right)^{1/2}
+\left(\int_{(0,\varepsilon]}\frac{\nu_\beta(dt)}{t+4}\right)^{1/2}
+\le\frac12\sqrt{\chi_\beta m_\beta(\varepsilon)}.
+\tag{42}
+\]
+
+Let \(M=\sup_{\beta_0\le\beta<\beta_c}S_\beta(1)<\infty\), supplied by (8). For \(t>\varepsilon\),
+
+\[
+\frac{1+t}{\sqrt{t(t+4)}}\le\frac2{\sqrt\varepsilon}.
+\tag{43}
+\]
+
+Indeed, for \(\varepsilon<t\le1\) the left side is at most \(t^{-1/2}\), and for \(t\ge1\) it is at most two. Including the constant term, the high-spectral part is therefore at most \(2M/\sqrt\varepsilon\). Combining this with (42) yields the finite-parameter estimate
+
+\[
+\boxed{
+\frac{P_\beta}{\sqrt{\chi_\beta}}
+\le\frac12\sqrt{m_\beta(\varepsilon)}
++\frac{2M}{\sqrt{\varepsilon\chi_\beta}}.
+}
+\tag{44}
+\]
+
+To pass to criticality, denote the finite reference-weighted measures already constructed above by
+
+\[
+\tau_\beta=a_\beta\delta_\infty+(1+t)^{-1}\nu_\beta(dt),
+\qquad
+\tau_c=a_c\delta_\infty+(1+t)^{-1}\nu_c(dt).
+\tag{45}
+\]
+
+The uniqueness argument for (16) proves full weak convergence \(\tau_\beta\Rightarrow\tau_c\) on \([0,\infty]\). The function \(f_\varepsilon(t)=(1+t)\mathbf1_{[0,\varepsilon]}(t)\), with value zero at infinity, is bounded and upper semicontinuous on this compact space. Portmanteau thus gives, for every fixed \(\varepsilon>0\),
+
+\[
+\limsup_{\beta\uparrow\beta_c}m_\beta(\varepsilon)
+\le\int f_\varepsilon\,d\tau_c
+=\nu_c([0,\varepsilon]).
+\tag{46}
+\]
+
+This passage needs no continuity-point assumption at \(\varepsilon\). First let \(\beta\uparrow\beta_c\) in (44), using \(\chi_\beta\to\infty\). Then let \(\varepsilon\downarrow0\); local finiteness and (17) give \(\nu_c([0,\varepsilon])\to L_c\). Consequently
+
+\[
+\boxed{
+4\limsup_{\beta\uparrow\beta_c}\frac{P_\beta^2}{\chi_\beta}
+\le L_c=4\pi A_c.
+}
+\tag{47}
+\]
+
+In particular, \(A_c=0\) forces \(P_\beta=o(\sqrt{\chi_\beta})\). A strictly positive limsup of this actual plane-to-bulk ratio would force \(A_c>0\), but no such lower bound is proved here. Equation (47) constrains the zero-amplitude branch without selecting either branch, and no converse is asserted.
+
 ## Scope
 
-The actual improvement is the full classical covariance limit, the uniform directional limit (1), and the canonical critical spectral residue identifying their common coefficient. The null-axis issue is paid by (24)–(26), rather than by asserting continuity of an almost-everywhere density on that axis. The radiality step is the already adopted nontrivial native tangent theorem; it is not re-proved or inferred from cubic symmetry alone.
+The actual improvement is the full classical covariance limit, the uniform directional limit (1), the canonical critical spectral residue identifying their common coefficient, and the nearcritical plane-to-bulk bound (47). The null-axis issue is paid by (24)–(26), rather than by asserting continuity of an almost-everywhere density on that axis. The radiality step is the already adopted nontrivial native tangent theorem; it is not re-proved or inferred from cubic symmetry alone.
 
 If \(A_c>0\), equation (2) is a nondegenerate Coulomb covariance with exponent \(\Delta=1/2\). If \(A_c=0\), the classical normalization collapses and the target's possible anomalous normalization is still open. No positivity of \(A_c\), strict anomalous exponent, nonzero anomalous amplitude, higher-law uniqueness, or special-conformal covariance is proved here. Separate inherited Gaussian rigidity may be applied to a nondegenerate Coulomb tangent, but that full-law extension is not assumed in this covariance argument.
