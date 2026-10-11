@@ -2,7 +2,15 @@
 
 研究对象是 [ENTRY](ENTRY.md) 和 [固定题面](input/problem.md) 指定的完整联合命题。**命题仍未证明，也未被严格否定；研究目标保持不变。**
 
-2026-10-12 第八批取得有限观测的逆协方差比较、辅助条件均值的第四亏损保留，以及一整族介观 current 探针的实际转移预算。完整推导、继承范围和未解前提见 [当前状态](output/status.md)。
+2026-10-12 第九批得到原模型在经典 \(N^{-5/2}\) 归一化下的完整 Gaussian-or-zero 场极限及全部 Schwartz 矩；其振幅是否为零仍未判定，不能替代原题的非高斯归一化。另推进原生流的窄管逃逸、多源补偿响应及辅助分隔网的条件实验。完整推导、继承范围和未解前提见 [当前状态](output/status.md)。
+
+* [原动量响应](work/native-momentum-response.md)：逆协方差流支付临界 Fourier 轴值，再与正谱、精确轴向夹逼和继承的 tangent 径向性组合，得到 \(|x|G(x)\to A_c\ge0\) 的全方向一致极限及完整经典协方差极限。
+* [经典场极限](work/classical-field-limit.md)：采用已有 Coulomb 刚性和修正后的 Lee–Yang 界，将唯一经典协方差提升为全部实网格的场律及任意阶矩收敛。若 \(A_c>0\)，原题每个允许指数的场都不紧；若 \(A_c=0\)，更强归一化仍未确定。
+* [原生流几何](work/native-current-geometry.md)：原标记律下，落在每对端点预设至多 \(M\) 条单调路径的半径 \(r\) 管内的概率，至多为 \(C\|w\|_2^2(r+1)^4[1+\log M]^2/V_w\)。尚缺控制全部随机低容量形状的估计。
+* [多源热响应](work/multisource-thermal-response.md)：两个反射源的原始带噪记录有固定时间 Fisher 长度下界，但将协方差输运为常数后，其长度仍至多为 \(CD_0\)。前一个下界反映协方差变化，不能单独证明非高斯性。
+* [辅助分隔网](work/auxiliary-collective-locality.md)：同一有限稀疏分隔网上的辅助场与自旋记录，通过两个固定核渐近等价，并在 \(T_N^2=o(\chi_N)\) 的增长窗口恢复完整原磁实验。额外 Gaussian 边界信息和墙上的源均已支付；尚未压缩为连续场边界观测。
+
+第八批的有限观测、辅助条件均值与整族 current 结果：
 
 * [原协方差比较](work/native-scale-comparison.md)：局部正 pair 加热满足 \(C_B^{-1}+B\succeq C_0^{-1}\)，并给出加热、冷却的准确 resolvent 和全部有符号线性观测的界；尚不比较不同物理尺度。
 * [辅助集体响应](work/auxiliary-collective-response.md)：精确辅助场源公式的所有局部修正均受 \(\sum w_x^2(Gw)_x^2\) 控制，因而条件均值 \(E[M_N\mid\phi]\) 保留原第四亏损的比例趋于一，无需 Gaussian 极限前提。
