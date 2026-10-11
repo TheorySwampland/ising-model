@@ -2,7 +2,13 @@
 
 研究对象是 [ENTRY](ENTRY.md) 和 [固定题面](input/problem.md) 指定的完整联合命题。**命题仍未证明，也未被严格否定；研究目标保持不变。**
 
-2026-10-12 第七批控制实际补偿路径的全阶矩总变差和带噪 Fisher 长度，取得集体热阻尼界，并在精确辅助场表示中支付一个裸四次项推断的失败原因。完整推导、继承范围和未解前提见 [当前状态](output/status.md)。
+2026-10-12 第八批取得有限观测的逆协方差比较、辅助条件均值的第四亏损保留，以及一整族介观 current 探针的实际转移预算。完整推导、继承范围和未解前提见 [当前状态](output/status.md)。
+
+* [原协方差比较](work/native-scale-comparison.md)：局部正 pair 加热满足 \(C_B^{-1}+B\succeq C_0^{-1}\)，并给出加热、冷却的准确 resolvent 和全部有符号线性观测的界；尚不比较不同物理尺度。
+* [辅助集体响应](work/auxiliary-collective-response.md)：精确辅助场源公式的所有局部修正均受 \(\sum w_x^2(Gw)_x^2\) 控制，因而条件均值 \(E[M_N\mid\phi]\) 保留原第四亏损的比例趋于一，无需 Gaussian 极限前提。
+* [原 current 转移](work/native-current-transfer.md)：有限磁强度匹配给出副本扰动的准确反向熵下界；有界重叠的整族介观探针只有 \(C\delta_N(N/r)^5\) 的删域转移误差，允许观察原分量后选点。仍缺迫使探针相遇的几何下界。
+
+第七批的实际热响应和辅助场结果：
 
 * [集体热响应](work/collective-thermal-response.md)：继承全阶 Wick 亏损单调性后，证明每个固定阶矩的路径总变差为 \(O_T(D_{N,0})\)，以及固定噪声 \(\varepsilon>1\) 时整条观测路径的 Fisher 长度为 \(O_{\varepsilon,T}(D_{N,0})\)。另有原模型的集体热阻尼和 susceptibility 量级的响应上界，仍不产生原非高斯下界。
 * [原辅助场四次项](work/native-instability.md)：保持原自旋律不变时，平均局部四次系数可以与零点 Taylor 系数反号；明确计算一个可见平移的实际熵代价，并列出原磁源归一化中必需的连通抵消项。
