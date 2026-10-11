@@ -2,7 +2,17 @@
 
 研究对象是 [ENTRY](ENTRY.md) 和 [固定题面](input/problem.md) 指定的完整联合命题。**命题仍未证明，也未被严格否定；研究目标保持不变。**
 
-2026-10-12 第十批继续检验经典振幅 \(A_c\) 的两条分支，得到实际近临界平面／体 susceptibility 界、正振幅分支的热尺度限制及边界记录的双向信息压缩。原生流的大质量和长路径仍不足以保证所需容量。**本批未判定 \(A_c\) 的符号，也未排除正振幅分支。** 完整推导、继承范围和未解前提见 [当前状态](output/status.md)。
+2026-10-12 第十一批把经典振幅 \(A_c\) 的两条分支合并，得到原模型的无条件热质量结论：\(\xi_{\exp}(\beta)\sqrt{\beta_c-\beta}\to\infty\)。这是平方根尺度的严格振幅改进，不是临界指数严格大于 \(1/2\) 的证明。**本批仍未判定 \(A_c\) 的符号，也未解决完整联合命题。** 完整推导、继承范围和未解前提见 [当前状态](output/status.md)。
+
+* [原谱热尺度](work/native-spectral-scaling.md)：实际虚动量的正热比较给出 \(-\tau_\beta'\le(6+\tau_\beta)Z_\beta\)，将移动极点的权重与质量闭合速度联系起来；零振幅分支由此得到 \(m_\beta^2=o(\beta_c-\beta)\)。
+* [整格热窗口](work/homogeneous-thermal-window.md)：正振幅分支中，每条键的均匀 \(O(N^{-2})\) 冷却都保留完整经典场及全部矩，实际完整 native 记录也在 TV 中趋近；这强迫 \((\beta_c-\beta)\chi_\beta\to\infty\)，并支付另一分支的同一质量结论。
+* [重整化热响应](work/renormalized-thermal-response.md)：真实方差交叉尺度上的原能量，其固定噪声后验仍由二次统计量承载；精确 heat-bath 化简支付一个局部创新项，留下有符号的二／四／六自旋复合量。另有任意带噪记录中心化之后的能量非紧性判据。
+* [局部 DLR 质量](work/native-local-mass.md)：原二点函数准确满足 \((I-\alpha A)G=\kappa\delta_0+R\)，其中 \(0<\alpha<1/6\)、\(R\ge cG^3\)。这个正局部系数不是物理质量；临界长程行为仍由融合的四／六阶通道承载。
+* [自由边界响应](work/free-boundary-response.md)：精确辅助权重将原态变成真正的自由删域律，保留全部磁源归一化；原边界律与删域边界律在 TV 中指数趋于分离，所缺的是这份删域权重下的磁响应。
+* [零外部的非对角控制](work/off-diagonal-boundary.md)：立方体 Schur 修正的领先项是自旋常数；支付剩余有符号边界作用及其 normalizer 后，得到零辅助外部到自由域律的定量比较，仍未支付典型边界到零记录的转移。
+* [原生外环接入](work/native-spreading-response.md)：局部 plaquette 可按与外环大小无关的代价接入整个已有外分量；准确 Bernoulli fibre 保留固定比例的可接入容量。可接入并集具有宏观容量的原概率下界仍未证明。
+
+第十批的近临界谱、形状与边界结果：
 
 * [近临界谱约束](work/native-momentum-response.md#nearcritical-plane-to-bulk-bound)：新增 \(4\limsup_{\beta\uparrow\beta_c}P_\beta^2/\chi_\beta\le4\pi A_c\)，其中 \(P_\beta\) 是实际平面 susceptibility。零振幅分支必须满足 \(P_\beta=o(\sqrt{\chi_\beta})\)，但尚无反向估计判定分支。
 * [集体形状响应](work/collective-shape-response.md)：正振幅分支的补偿满足 \(N^2\theta_N(t)\sqrt{D_0}\gtrsim1\)，其逆协方差第四矩阵余项必须发散；固定 \(N^{-2}\) 冷却不改变经典场极限。任意增长的正源分割和固定方差控制回路仍有 \(O(D_0)\) 的带噪形状长度。
