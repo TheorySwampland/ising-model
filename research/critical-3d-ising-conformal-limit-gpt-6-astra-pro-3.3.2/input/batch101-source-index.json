@@ -1,0 +1,854 @@
+{
+  "schema": "ising-3.3.2-batch101-source-and-adoption-index-v1",
+  "created_at_utc": "2026-10-11T23:20:40.765218+00:00",
+  "unit": "Ising 3.3.2",
+  "original_target": "OPEN",
+  "starting_actual_ref": "353856851d4c0c3c33bf3097b5a50eb81855035d",
+  "unchanged_own_tree": "c85b14a25938a3a588ff13c3bb5537de36a578e5",
+  "own_baseline_blobs": 1222,
+  "subjects": [
+    {
+      "id": "CEV",
+      "canonical": "work/completed-edge-variance-increments.md",
+      "original_local": "intake/oct11-cc-successor/completed-edge-variance-increments-v1.md",
+      "bytes": 14168,
+      "lf": 183,
+      "cr": 0,
+      "terminal_lf": true,
+      "git_blob": "10c9f5a8013280e07dbb9091f54c9b1c9b2a952f",
+      "sha256": "8766600bf0ec8e6ee8a39b4c6765ac6055b8419f92805a6df40830cf09124baf",
+      "copy_byte_exact": true
+    },
+    {
+      "id": "CEV-review",
+      "canonical": "work/review-completed-edge-variance-increments.md",
+      "original_local": "intake/oct11-cev-complete-review/review-completed-edge-variance-increments-v1.md",
+      "bytes": 22825,
+      "lf": 115,
+      "cr": 0,
+      "terminal_lf": true,
+      "git_blob": "8d93e490ecec15a2b25383cc31ff811c5133db47",
+      "sha256": "daa19c71f0027115df8f1061ba4a5398407aa334fa2bddb83786eb05c66800da",
+      "copy_byte_exact": true
+    },
+    {
+      "id": "EFNT",
+      "canonical": "work/coulomb-thermal-window-and-deletion-certificate-limit.md",
+      "original_local": "intake/oct11-coulomb-thermal-successor/efnt-candidate-v1.md",
+      "bytes": 15995,
+      "lf": 225,
+      "cr": 0,
+      "terminal_lf": true,
+      "git_blob": "0c20e2ac920d0b54fd661015c4e048fb1f1a3f5f",
+      "sha256": "6e842f7cc0d1b90002b7c7ce0c8f5def67c998dd310f76cb048a0ca5952a7875",
+      "copy_byte_exact": true
+    },
+    {
+      "id": "EFNT-review",
+      "canonical": "work/review-coulomb-thermal-window-and-deletion-certificate-limit.md",
+      "original_local": "intake/oct11-efnt-complete-review/review-efnt-v1.md",
+      "bytes": 23133,
+      "lf": 180,
+      "cr": 0,
+      "terminal_lf": true,
+      "git_blob": "07ad79270aa585c81a221719c353b9b434d31165",
+      "sha256": "bedca9afaaeeb1e12070264dae35d8eca5a27232cde04be505e269464db668f1",
+      "copy_byte_exact": true
+    }
+  ],
+  "complete_adoption": {
+    "schema": "ising-3.3.2-batch101-final-adoption-reception-v1",
+    "recorded_at_utc": "2026-10-11 23:16:09 UTC",
+    "actor": "/root",
+    "unit": "Ising 3.3.2",
+    "original_target": "OPEN",
+    "prior_root_record": "root-reception-and-efnt-author-acceptance-v1.json",
+    "historical_pending_text": "Preserved unchanged. Both later actor acceptances are now actually received; this record supplements the earlier pending record.",
+    "cev": {
+      "main_git": "10c9f5a8013280e07dbb9091f54c9b1c9b2a952f",
+      "review_git": "8d93e490ecec15a2b25383cc31ff811c5133db47",
+      "sole_new_complete_reviewer": "/root/oct11_efn_recovery",
+      "new_complete_nonauthor_PASS": 1,
+      "mandatory_changes": 0,
+      "sole_author": "/root/oct11_peer333",
+      "actual_author_acceptance": {
+        "path": "intake/oct11-cev-author-acceptance/author-acceptance-v1.md",
+        "bytes": 13490,
+        "lf": 94,
+        "git_blob": "d3431ce871220f7a5210db9e0ce392a1a9b7876b",
+        "root_read": "Entire94LF in9a8d88"
+      },
+      "acceptance_freeze_git": "b8708375f08e8832d7a2d22c943e9bf4007ea029",
+      "root_role": "Complete subject/review/acceptance reception; task and scope contribution already disclosed. Zero root additional independent votes.",
+      "status": "Adopt unchanged"
+    },
+    "efnt": {
+      "main_git": "0c20e2ac920d0b54fd661015c4e048fb1f1a3f5f",
+      "review_git": "07ad79270aa585c81a221719c353b9b434d31165",
+      "sole_new_complete_reviewer": "/root/oct11_peer333",
+      "new_complete_nonauthor_PASS": 1,
+      "mandatory_changes": 0,
+      "coauthors": [
+        "/root",
+        "/root/oct11_units3_334"
+      ],
+      "root_complete_author_acceptance": "Entire review180LF accepted in the earlier22:57:30 root record. No changes; no root independent vote.",
+      "other_author_acceptance": {
+        "path": "intake/oct11-efnt-author-acceptance-units3-334/author-acceptance-v1.json",
+        "bytes": 7038,
+        "lf": 135,
+        "git_blob": "bb33cabefd7e3ee2d1c503395d7c0bb3072283df",
+        "root_read": "Entire135LF in1e6cc9"
+      },
+      "other_acceptance_freeze_git": "08351749bfe84476fc8c0f34da0124389d463fd8",
+      "status": "Both authors adopt unchanged under explicit A_c>0 and declared covariance/thermal inputs. Certificate lower bound is not a lower bound on q."
+    },
+    "additional_complete_report_reception": [
+      {
+        "path": "intake/oct11-spectral-source-audit/readonly-spectral-applicability-audit-v1.md",
+        "lf": 106,
+        "git_blob": "c0fe3a6cd99661a2d69244f0e566724174677bee",
+        "root_read": "Entire106LF in31b3b8. Exact actor/primary/ancestry scopes remain those of the report."
+      },
+      {
+        "path": "intake/oct11-p56-successor/readonly-intake-v1.md",
+        "lf": 76,
+        "git_blob": "e80d0b2bf408288a7cfe7dd827e219494a9302ab",
+        "root_read": "Entire76LF in8dd06c; actual underlying P56 source readings belong to intake actor."
+      }
+    ],
+    "frozen_identity_guards": [
+      {
+        "path": "root-frozen-input-guard-v1.json",
+        "git_blob": "e7e354a88d0800ef69787059c210fbd2f9a28b4b",
+        "members": 142
+      },
+      {
+        "path": "additional-frozen-input-guard-v1.json",
+        "git_blob": "e129cdec41a792dba06f1aa182fa27d5fdf71f3a",
+        "members": 94,
+        "scope": "48 CEV acceptance,2 EFNT coauthor acceptance,27 spectral audit,17 unadopted LNR author members; every non-null declared identity and declared raw-byte backup matched."
+      }
+    ],
+    "metadata_reading_boundary": "Complete structured parsing and exact member identity checks are distinct from human whole semantic reading. Root read all four adopted mathematical bodies and the complete acceptance texts above; root did not re-read every long actor ledger or every primary ancestor in full.",
+    "moment_boundary": "Correct-field-law -> required real Schwartz mixed moments stays paid.",
+    "execution": {
+      "mathematical_programs": 0,
+      "received_helpers": 0,
+      "peer_writes": 0,
+      "external_person_directed_messages": 0,
+      "AGENTS2_read": false
+    },
+    "publication": "Pending actual final-parent scope check, nonforce expected-parent update, complete changed-body readback and separate execution receipt."
+  },
+  "raw_source_records": {
+    "path": "input/batch101-source-records.json",
+    "bytes": 715059,
+    "lf": 475,
+    "cr": 0,
+    "terminal_lf": true,
+    "git_blob": "1eeb1a65e332dffac500eea03e38ed3a04709fbf",
+    "sha256": "c891ebc742cff9c0da4e571b3bdbcd82a25619308e44aeae4431a71eeefebee0"
+  },
+  "raw_record_count": 39,
+  "raw_record_identities": [
+    {
+      "original_local": "intake/oct11-cc-successor/completed-edge-variance-increments-v1.md",
+      "identity": {
+        "bytes": 14168,
+        "lf": 183,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "10c9f5a8013280e07dbb9091f54c9b1c9b2a952f",
+        "sha256": "8766600bf0ec8e6ee8a39b4c6765ac6055b8419f92805a6df40830cf09124baf"
+      }
+    },
+    {
+      "original_local": "intake/oct11-cc-successor/reading-and-role-ledger-v1.json",
+      "identity": {
+        "bytes": 18859,
+        "lf": 492,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "f0161d284770d51f12f1dea8ccf7e88eca5b76f6",
+        "sha256": "72200d128ae2ce13d492986936fa79e5ecdb9318c405a824d1fd1e71a43faca3"
+      }
+    },
+    {
+      "original_local": "intake/oct11-cc-successor/review-request-v1.md",
+      "identity": {
+        "bytes": 3093,
+        "lf": 18,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "243a7ea803f25182a86a5f0cfae0c78d8542d9a3",
+        "sha256": "83800dc250ee72e36d042e578387c646fad06f996f8c377796d0e7a792cf1c1d"
+      }
+    },
+    {
+      "original_local": "intake/oct11-cc-successor/author-freeze-v1.json",
+      "identity": {
+        "bytes": 7268,
+        "lf": 195,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "54218faa150a5c6696301d01b7cb29c6648835c8",
+        "sha256": "200f441e3d632ab0243e4e00033047173320f35dd2e2b04aff9544699529ad5d"
+      }
+    },
+    {
+      "original_local": "intake/oct11-cev-complete-review/review-completed-edge-variance-increments-v1.md",
+      "identity": {
+        "bytes": 22825,
+        "lf": 115,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "8d93e490ecec15a2b25383cc31ff811c5133db47",
+        "sha256": "daa19c71f0027115df8f1061ba4a5398407aa334fa2bddb83786eb05c66800da"
+      }
+    },
+    {
+      "original_local": "intake/oct11-cev-complete-review/review-source-ledger-v1.json",
+      "identity": {
+        "bytes": 29677,
+        "lf": 630,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "826493a5f537980ba1ed4bea2d81486db42f6eaf",
+        "sha256": "4bf3993eadbe51303f20da2cf53f7675a3975b4f370b0440ce00d3dc066c9df5"
+      }
+    },
+    {
+      "original_local": "intake/oct11-cev-complete-review/review-freeze-v1.json",
+      "identity": {
+        "bytes": 19586,
+        "lf": 505,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "1aba75e2c86ad22131d0b996df29d57d6288dde3",
+        "sha256": "30fb945b0b14cdfb6f115efc1da4b2c0bbd8437849e4644e80188d67a4cf3d5b"
+      }
+    },
+    {
+      "original_local": "intake/oct11-cev-complete-review/initial-identity-guard-v1.json",
+      "identity": {
+        "bytes": 16045,
+        "lf": 482,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "9a5baacec9715672e83948f8771b0b737906017b",
+        "sha256": "a83afb18fb318a7ea35c07f46a0932b80fe7063f3697fa2365c67de6cb64035f"
+      }
+    },
+    {
+      "original_local": "intake/oct11-cev-complete-review/end-identity-guard-v1.json",
+      "identity": {
+        "bytes": 1836,
+        "lf": 39,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "5f65e85acae387d1853e4107b5f4a91379650aa5",
+        "sha256": "84f4237e6886a6479a46f6f38f6c7a5166fb5ef76b723e40850e021b241b4d4d"
+      }
+    },
+    {
+      "original_local": "intake/oct11-cc-review-source/source-preparation-ledger-v1.json",
+      "identity": {
+        "bytes": 12711,
+        "lf": 209,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "945f8ecde59b5b79ec2542eb6af44cbc42042832",
+        "sha256": "1e7e2e801607dfc4b4db8fca89dc3f34248871d12347dcd87b2b67ac310b9395"
+      }
+    },
+    {
+      "original_local": "intake/oct11-cc-review-source/source-preparation-freeze-v1.json",
+      "identity": {
+        "bytes": 6738,
+        "lf": 194,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "ed35568daba51d2d1e4b8af36359e0be84b135b8",
+        "sha256": "429360460918e51ce3d7137228a1cc10acd1c4e05db0a650e99f8677879b3795"
+      }
+    },
+    {
+      "original_local": "intake/oct11-cev-author-acceptance/author-acceptance-v1.md",
+      "identity": {
+        "bytes": 13490,
+        "lf": 94,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "d3431ce871220f7a5210db9e0ce392a1a9b7876b",
+        "sha256": "81dcaded488adc70041cd65bf3b9127c961cbd9a92ca4a936fcc60d8edfcdbc0"
+      }
+    },
+    {
+      "original_local": "intake/oct11-cev-author-acceptance/acceptance-ledger-v1.json",
+      "identity": {
+        "bytes": 12846,
+        "lf": 346,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "9ec2cd41309643ffc44a8ba86e3579824a4b2aae",
+        "sha256": "569f8854c147c4b59f0d9d8101c18ee4b6e84a77d7663c847829d7cc3dc3e785"
+      }
+    },
+    {
+      "original_local": "intake/oct11-cev-author-acceptance/acceptance-freeze-v1.json",
+      "identity": {
+        "bytes": 18807,
+        "lf": 507,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "b8708375f08e8832d7a2d22c943e9bf4007ea029",
+        "sha256": "8e91749a106d9f1401b18e8a9ccdf12fa912965903e5d2a74ebe4d01d4a9208d"
+      }
+    },
+    {
+      "original_local": "intake/oct11-cev-author-acceptance/original-identity-check-v1.json",
+      "identity": {
+        "bytes": 35245,
+        "lf": 1027,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "9f3e23b7ac3a95e301a6f0a1886e1e07d32f0047",
+        "sha256": "791ab106767159e11ec1938b83d6aac155836794a23adff9abecdaf3339c1b0e"
+      }
+    },
+    {
+      "original_local": "intake/oct11-cev-author-acceptance/end-identity-check-v1.json",
+      "identity": {
+        "bytes": 1362,
+        "lf": 34,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "47d797bd62c469c409a73d1b0fa0944cb457069e",
+        "sha256": "af1cee93ce01200f2d18441acadc0eb9e31b66f03ed0e5148f9e5c794636d0a4"
+      }
+    },
+    {
+      "original_local": "intake/oct11-coulomb-thermal-successor/efnt-candidate-v1.md",
+      "identity": {
+        "bytes": 15995,
+        "lf": 225,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "0c20e2ac920d0b54fd661015c4e048fb1f1a3f5f",
+        "sha256": "6e842f7cc0d1b90002b7c7ce0c8f5def67c998dd310f76cb048a0ca5952a7875"
+      }
+    },
+    {
+      "original_local": "intake/oct11-coulomb-thermal-successor/source-ledger.json",
+      "identity": {
+        "bytes": 14295,
+        "lf": 308,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "aea30e8d71560e6609e14f9bc26528cd938f0503",
+        "sha256": "cbe48b8c58ce84cad8187d6b50e8fdcf0a37a00da37e112a3c365a6ab47ed6f4"
+      }
+    },
+    {
+      "original_local": "intake/oct11-coulomb-thermal-successor/local-accepted-input-ledger.json",
+      "identity": {
+        "bytes": 1193,
+        "lf": 32,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "e44ced0ddb1c260f414a0f4288fddd9d306cc1d1",
+        "sha256": "32c0329e836058c1914c501899cdf43aff0c3ba34743a8d97d491f918e8dc7d4"
+      }
+    },
+    {
+      "original_local": "intake/oct11-coulomb-thermal-successor/readonly-thermal-interface-report.md",
+      "identity": {
+        "bytes": 10117,
+        "lf": 56,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "06078931d9477aeb2c5b1df8f99918f10f33fd57",
+        "sha256": "f72daa2d2435690658c3601828922f1c956155a58cf9d63533b499e27f41f264"
+      }
+    },
+    {
+      "original_local": "intake/oct11-coulomb-thermal-successor/freeze-v1.json",
+      "identity": {
+        "bytes": 11898,
+        "lf": 349,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "24e1ba70c245fce5c31a13a688a9526acf49290f",
+        "sha256": "0a62563a373055fe4a0034fab1aebdf2828cc8b5e16a39e8da0bb0bba68905da"
+      }
+    },
+    {
+      "original_local": "intake/oct11-efnt-complete-review/review-efnt-v1.md",
+      "identity": {
+        "bytes": 23133,
+        "lf": 180,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "07ad79270aa585c81a221719c353b9b434d31165",
+        "sha256": "bedca9afaaeeb1e12070264dae35d8eca5a27232cde04be505e269464db668f1"
+      }
+    },
+    {
+      "original_local": "intake/oct11-efnt-complete-review/review-source-ledger-v1.json",
+      "identity": {
+        "bytes": 23511,
+        "lf": 635,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "8a109787f8655916a555cb990b64ca751b784145",
+        "sha256": "d3b94bd164fccfd21a0cb4213b020be7a7b646a83b4e1e134334f7480021eecb"
+      }
+    },
+    {
+      "original_local": "intake/oct11-efnt-complete-review/review-freeze-v1.json",
+      "identity": {
+        "bytes": 14404,
+        "lf": 412,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "7ef891a18119df44381c645c21d93e3f404f917c",
+        "sha256": "2a311b7b28ad1d00ac4026d859b9390f7ce4fe73ae68a49ff32070a632a1c188"
+      }
+    },
+    {
+      "original_local": "intake/oct11-efnt-author-acceptance-units3-334/author-acceptance-v1.json",
+      "identity": {
+        "bytes": 7038,
+        "lf": 135,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "bb33cabefd7e3ee2d1c503395d7c0bb3072283df",
+        "sha256": "737c777080167789a0742068aaa3dbd3a57723b5537712960856bcb02197e53e"
+      }
+    },
+    {
+      "original_local": "intake/oct11-efnt-author-acceptance-units3-334/acceptance-freeze-v1.json",
+      "identity": {
+        "bytes": 1090,
+        "lf": 38,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "08351749bfe84476fc8c0f34da0124389d463fd8",
+        "sha256": "45c02ed837967a46ba0cd6b5783b1a20704f0d4a31f9222f7c854d997d49f9b5"
+      }
+    },
+    {
+      "original_local": "intake/oct11-efnt-author-acceptance-units3-334/frozen-object-identity-check-v1.json",
+      "identity": {
+        "bytes": 29137,
+        "lf": 823,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "2656b3929c13789e4e47c1060797e33cf327b8b0",
+        "sha256": "1c8702abf2eb41a6c583a199d1500387784172de2b463bf3d9ed39a56a85691a"
+      }
+    },
+    {
+      "original_local": "intake/oct11-batch101/root-reception-and-efnt-author-acceptance-v1.json",
+      "identity": {
+        "bytes": 6349,
+        "lf": 100,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "e68bf30e81a7b94c1ec5c48306d5d9c9cfd3b4b6",
+        "sha256": "471d6a15cb3db49d7bc71fb819618a1ee8b7aa63c9cdaa62696018ced0266a2d"
+      }
+    },
+    {
+      "original_local": "intake/oct11-batch101/final-adoption-reception-v1.json",
+      "identity": {
+        "bytes": 4089,
+        "lf": 85,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "c8ee5146fd82576982f88fc36f78cbd465271d42",
+        "sha256": "c1a81486c75d7c10703cc44f1be0fe18e57c7515b62b242cbe304feed0fff416"
+      }
+    },
+    {
+      "original_local": "intake/oct11-batch101/root-frozen-input-guard-v1.json",
+      "identity": {
+        "bytes": 58517,
+        "lf": 1392,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "e7e354a88d0800ef69787059c210fbd2f9a28b4b",
+        "sha256": "73a47054b0cd23aaf0cb43f06490cc830abcb473843345c661381da5dec47ef2"
+      }
+    },
+    {
+      "original_local": "intake/oct11-batch101/additional-frozen-input-guard-v1.json",
+      "identity": {
+        "bytes": 46037,
+        "lf": 1104,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "e129cdec41a792dba06f1aa182fa27d5fdf71f3a",
+        "sha256": "71f20435744e173c1335d51d3a42fb2c304ea565e635207b1883f71ad07c9207"
+      }
+    },
+    {
+      "original_local": "intake/oct11-batch101/root-direct-source-records-v1.json",
+      "identity": {
+        "bytes": 58267,
+        "lf": 74,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "751288dc9fc1cb2fb9947c53b7b42fdf37c3bae4",
+        "sha256": "9c2a960b2a5e22e58009cb6f83a69d434159dddb7655ba833d67b7238302a563"
+      }
+    },
+    {
+      "original_local": "intake/oct11-spectral-source-audit/readonly-spectral-applicability-audit-v1.md",
+      "identity": {
+        "bytes": 17093,
+        "lf": 106,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "c0fe3a6cd99661a2d69244f0e566724174677bee",
+        "sha256": "eb791db70331b00d6de36a5de6e41da9ab21c98e5af7a41388071a307132fcda"
+      }
+    },
+    {
+      "original_local": "intake/oct11-spectral-source-audit/source-reading-ledger-v1.json",
+      "identity": {
+        "bytes": 21847,
+        "lf": 490,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "a88f17578a00572f59a6c77d7f295748c881c122",
+        "sha256": "1a6f41c5a0fef9a9f9463ea530976c663c9b93b5c7f496e289669a56c492b925"
+      }
+    },
+    {
+      "original_local": "intake/oct11-spectral-source-audit/audit-freeze-v1.json",
+      "identity": {
+        "bytes": 12393,
+        "lf": 250,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "e4f21923dbc3d83aaf2d9e675b52cbb90ba3a054",
+        "sha256": "328d693f7c08c19e54395d5fafb2e651fd9fa5b7dc6aad00b9b8705ca2721b22"
+      }
+    },
+    {
+      "original_local": "intake/oct11-spectral-source-audit/freeze-verification-v1.json",
+      "identity": {
+        "bytes": 594,
+        "lf": 16,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "e25297452530a3d4b51f7241e5caf227aec27dc8",
+        "sha256": "41401ed993711533f64d7db25b571c8420af5d6e458b18301c63101861e723b0"
+      }
+    },
+    {
+      "original_local": "intake/oct11-p56-successor/readonly-intake-v1.md",
+      "identity": {
+        "bytes": 7125,
+        "lf": 76,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "e80d0b2bf408288a7cfe7dd827e219494a9302ab",
+        "sha256": "981a375bdf75bb2932247b541ea6467f988b6254289712bf17a0b147ce329a5c"
+      }
+    },
+    {
+      "original_local": "intake/oct11-batch100/research-publication-execution-v1.json",
+      "identity": {
+        "bytes": 34978,
+        "lf": 856,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "6d2e8a3eaadcc6ce627724f3660adcfd4af4fb04",
+        "sha256": "e320d2e9ff03e800c13d32f6c22a60a870cf8960ae44739fb0d7fb0bc76a7c45"
+      }
+    },
+    {
+      "original_local": "intake/oct11-batch100/handoff-execution-v1.json",
+      "identity": {
+        "bytes": 3564,
+        "lf": 89,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "8e4d9655b13e27a336bd4ffb43e0d69c6f1c33e2",
+        "sha256": "60ffeca8963a5e82109daa4c6ade79b4c3ffa30e00af30d6b88fb79700737abe"
+      }
+    }
+  ],
+  "unadopted_records": {
+    "path": "input/batch101-unadopted-records.json",
+    "bytes": 125187,
+    "lf": 419,
+    "cr": 0,
+    "terminal_lf": true,
+    "git_blob": "abc379886fcf1ee79bed0a581a9d8dd3f1db72ee",
+    "sha256": "58a060a9ba027a9ab742657abe2ab2012c8c368baadafe839fc259bc879357f8"
+  },
+  "unadopted_record_count": 10,
+  "unadopted_identities": [
+    {
+      "original_local": "intake/oct11-log-normalizer-successor/lnr-v1.md",
+      "identity": {
+        "bytes": 12659,
+        "lf": 197,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "cb700ef91476b08e23c8a2c00dae50aa509c39f6",
+        "sha256": "e2c69d9a4b54dcf585b8074c82b970531b73657bfc18b878781b12e69812a9c8"
+      }
+    },
+    {
+      "original_local": "intake/oct11-log-normalizer-successor/author-source-ledger-v1.json",
+      "identity": {
+        "bytes": 13565,
+        "lf": 227,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "f39970e4b47c7ab8cb5415e3f53153d067aefb64",
+        "sha256": "75e6669d720393486ad4becfbe65e24f841b59a8778d0ad200cbcb6bf8945aa2"
+      }
+    },
+    {
+      "original_local": "intake/oct11-log-normalizer-successor/author-freeze-v1.json",
+      "identity": {
+        "bytes": 7484,
+        "lf": 194,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "8b72257540fe203dbb068b0922768dd789cd5147",
+        "sha256": "7100b5b8a67d12e46a8ff8e33952a3db1f0f60958ec84d0fba94ab21a15a77dd"
+      }
+    },
+    {
+      "original_local": "intake/oct11-log-normalizer-successor/review-request-v1.md",
+      "identity": {
+        "bytes": 1974,
+        "lf": 9,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "7ad7d66d9e9168644d5cfcd042659aa42212ba89",
+        "sha256": "4d5569f57c55ac28c7fffd0d66bce8db572b9b1b5bb317a8d3a400eaa1f91841"
+      }
+    },
+    {
+      "original_local": "intake/oct11-log-normalizer-successor/freeze-verification-v1.json",
+      "identity": {
+        "bytes": 692,
+        "lf": 23,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "1227c7b57d530c39925714bf6cad574f079db2fa",
+        "sha256": "47232b8968033e2624a6037f4ddb7a6f329077b7355e0962dbb8f25d1ec6ae5b"
+      }
+    },
+    {
+      "original_local": "intake/oct11-p56-successor/one-sided-current-mass-payment-v1.md",
+      "identity": {
+        "bytes": 22263,
+        "lf": 263,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "e872f5b2539c484169ac7a2141d4195d68015a7e",
+        "sha256": "9e01d277fcba496f5ea553bc4301ff6b58c1eb2d474c2195d1213096d823baee"
+      }
+    },
+    {
+      "original_local": "intake/oct11-p56-successor/source-ledger-v1.json",
+      "identity": {
+        "bytes": 27281,
+        "lf": 596,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "7336df8ea044b9cbcbee5881666401e90829e10c",
+        "sha256": "baaee56d11ac5ebda07adfca1cbe2b297f539887ad013ab55cd3ae273ca2d345"
+      }
+    },
+    {
+      "original_local": "intake/oct11-p56-successor/freeze-v1.json",
+      "identity": {
+        "bytes": 8633,
+        "lf": 265,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "1e176da32fa5815dc7e0046cf297d6943dfe7831",
+        "sha256": "88bb3a5023ff206296b9cefd235e2915f80e0b5001cecb01ef2523d765d13296"
+      }
+    },
+    {
+      "original_local": "intake/oct11-cc-next/checkpoint-v1.md",
+      "identity": {
+        "bytes": 7055,
+        "lf": 91,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "84c69459f3a82d38e1ecab0b4354d0578c891f92",
+        "sha256": "ee5b387e71d6d135be0758895cb14cf28dc6961a0a7019f9fde13aef8bdfb960"
+      }
+    },
+    {
+      "original_local": "intake/oct11-cc-next/checkpoint-freeze-v1.json",
+      "identity": {
+        "bytes": 1672,
+        "lf": 50,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "41537297bd8357f23b3ab3737783e7ddbc128c7e",
+        "sha256": "21bef7f8bf448f69ea10ebe33afb082e7086c1d18b427e83465e5b51122dc008"
+      }
+    }
+  ],
+  "navigation": [
+    {
+      "path": "ENTRY.md",
+      "baseline_ref": "353856851d4c0c3c33bf3097b5a50eb81855035d",
+      "before": {
+        "bytes": 301859,
+        "lf": 1832,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "d518b3699817861781fda99ea9b0677b0fe9272e",
+        "sha256": "94481a6a2a06d64679252cab3856a7545fb623f393ea2a73097d90ce2f046886"
+      },
+      "after": {
+        "bytes": 304263,
+        "lf": 1842,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "2d709714f92ffce6eb7b2bf76b0cab678168a5a0",
+        "sha256": "dbed56d03acbea7edecf0fa88a8d2b249f98769236d842e882333d9b67ea888d"
+      },
+      "replacements": [
+        {
+          "old": "### Current continuation: batch 100",
+          "new": "### Current continuation: batch 101\n\n**Original target: OPEN. Unit remains Ising 3.3.2.** This batch adopts [CEV](work/completed-edge-variance-increments.md) / [complete review](work/review-completed-edge-variance-increments.md) and [EFNT](work/coulomb-thermal-window-and-deletion-certificate-limit.md) / [complete review](work/review-coulomb-thermal-window-and-deletion-certificate-limit.md). Each has one new complete nonauthor PASS, zero mandatory revisions and complete acceptance by every author. Four canonical mathematical files are exact frozen copies. See the [report](output/batch101-report.md), [source/role index](input/batch101-source-index.json), [original records](input/batch101-source-records.json) and [current frontier](input/batch101-frontier-intake.md).\n\nCEV proves the exact completed-edge conditional-variance increment C_j-I_j, binary observation-gain bounds and full-component bridge cancellation. Its original capped positive graph-cycle variation still needs a vanishing estimate; the physical conditioned-spin/hit bridge remains open. EFNT verifies the actual free-box-to-homogeneous thermal interface on the explicit A_c>0 branch, obtains D_R(s)->infinity uniformly for bounded positive s, and proves that both retained second-order upper certificates diverge even for finite varying u_R>=2. That statement does not lower-bound the actual magnetic response or decide the amplitude branch.\n\nThe [P56 intake](input/batch101-p56-intake.md) and [scoped spectral primary audit](input/batch101-spectral-source-audit.md) retain their real actor/read/ancestry boundaries. P334's first-low-response tail was received at report depth; the P338 batch12 complete tree is preserved while later mathematical reception is separately dated. [Unadopted successors](input/batch101-unadopted-records.json) preserve LNR, OSMP and a CEV-next checkpoint with their actual author statuses; no CEV/EFNT review vote is transferred to them.\n\nThe actual own baseline is the verified batch100 handoff c85b14a25938a3a588ff13c3bb5537de36a578e5 (1222 blobs), still unchanged at main35385685. All thirteen peers and shared entries stay read-only. Publication and whole changed-body readback are subsequent actual execution records. Original fixed normalization, unique full non-Gaussian field and full OS/Mobius hierarchy remain open; correct-field-law to required real Schwartz mixed moments stays paid.\n\n### Previous continuation: batch 100"
+        }
+      ],
+      "entire_inverse_equal": true
+    },
+    {
+      "path": "README.md",
+      "baseline_ref": "353856851d4c0c3c33bf3097b5a50eb81855035d",
+      "before": {
+        "bytes": 329309,
+        "lf": 2790,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "62d65177918d2996187069f1440de5ce173dcc62",
+        "sha256": "dcf38de55391b4dda973db3bcf8acc0729aa468bc8192cc02c617fc39c1ad58e"
+      },
+      "after": {
+        "bytes": 330572,
+        "lf": 2796,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "9b7888fa38fff4e3e77c14459578efb2e3b86d80",
+        "sha256": "25efe015497b402d12152a466812500bdcbeabb0f5b03616aa7fdc2e8346cd34"
+      },
+      "replacements": [
+        {
+          "old": "## Latest research batch: 100",
+          "new": "## Latest research batch: 101 — completed variance and a thermal certificate obstruction\n\nThe [batch101 report](output/batch101-report.md) adopts [CEV](work/completed-edge-variance-increments.md) / [whole review](work/review-completed-edge-variance-increments.md) and [EFNT](work/coulomb-thermal-window-and-deletion-certificate-limit.md) / [whole review](work/review-coulomb-thermal-window-and-deletion-certificate-limit.md), unchanged after complete nonauthor PASS and all-author acceptance. CEV localizes the unpaid original prediction variation to a capped graph-cycle term. Under explicit A_c>0 and the declared thermal/covariance input, EFNT shows that the two retained quadratic deletion certificates cannot be bounded; it makes no corresponding lower claim for q.\n\n[Exact sources and roles](input/batch101-source-index.json), [current source depth](input/batch101-frontier-intake.md), [spectral applicability audit](input/batch101-spectral-source-audit.md) and [unadopted successor originals](input/batch101-unadopted-records.json) distinguish new proof, conditional interfaces and remaining gaps. Fixed exponent/amplitude, unique full non-Gaussian law and complete conformal properties remain OPEN; the correct-law-to-moment implication is retained.\n\n## Previous research batch: 100"
+        }
+      ],
+      "entire_inverse_equal": true
+    },
+    {
+      "path": "checks/README.md",
+      "baseline_ref": "353856851d4c0c3c33bf3097b5a50eb81855035d",
+      "before": {
+        "bytes": 186776,
+        "lf": 1056,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "b7369fd342335b3bf619abef54ae224f35969e10",
+        "sha256": "c50bcfb843ed923f680746722c5b628f08760c6904f0cbd935498d9190674bc5"
+      },
+      "after": {
+        "bytes": 187842,
+        "lf": 1062,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "acf1d8c0113606eb2e1d1ea718b18d9d4ec97ca6",
+        "sha256": "f76b38b67cd163b6ef79754f8397e81d6baff6ab1f496dc7575e93cdd0946226"
+      },
+      "replacements": [
+        {
+          "old": "## Batch 100 verification boundary",
+          "new": "## Batch 101 verification boundary\n\nFour [CEV/EFNT mathematical bodies](../input/batch101-source-index.json) exactly match their author/review freezes. Each subject has one complete new nonauthor PASS with zero required changes and complete acceptance by every author. Root's entire mathematical and acceptance-text reception is distinct from the structured parsing of the long metadata. The [original records](../input/batch101-source-records.json) preserve142 original author/reviewer member checks and94 additional declared-member checks, with binary null LF fields treated as inapplicable while bytes/Git/SHA remain mandatory.\n\n[Artifact checks](batch101-artifact-report.json) validate raw UTF-8 roundtrips, unchanged four mathematical bodies, declared unadopted freeze identities, JSON, new relative links and all five navigation inverses. No mathematical program or received helper ran. Complete-tree preservation, actual nonforce expected-parent publication and whole actual changed-body readback are separate execution facts recorded only after they occur.\n\n## Batch 100 verification boundary"
+        }
+      ],
+      "entire_inverse_equal": true
+    },
+    {
+      "path": "output/status.md",
+      "baseline_ref": "353856851d4c0c3c33bf3097b5a50eb81855035d",
+      "before": {
+        "bytes": 424805,
+        "lf": 4321,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "b5402a77b8b90777b748d774d76a19d6ce646219",
+        "sha256": "4edcbd995dde551a4a7d65f8d19cb24bfb5c62650b3bbe23c81d4045d20816b2"
+      },
+      "after": {
+        "bytes": 426217,
+        "lf": 4329,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "0e1751967b7a4f42d1009a2a5a739ded63ca9d3b",
+        "sha256": "28f83095bfb0394162eb7d0b61d2bea7eeba86c7d840cd7e8144a91877f891b1"
+      },
+      "replacements": [
+        {
+          "old": "## Batch 100 status",
+          "new": "## Batch 101 status — exact variance increments and conditional certificate divergence\n\n**Original proposition: OPEN.** [CEV](../work/completed-edge-variance-increments.md) and [EFNT](../work/coulomb-thermal-window-and-deletion-certificate-limit.md), with their complete paired reviews, are adopted unchanged after one complete new nonauthor PASS per subject and full author acceptance. The [report](batch101-report.md) and [source index](../input/batch101-source-index.json) fix the scope.\n\nCEV pays the local signed increment, prediction gain, bridge cancellation and original capped envelope. The remaining original cycle-variation average is unpaid. EFNT, assuming A_c>0 and the declared complete covariance/homogeneous-window input, proves D_R divergence and a positive D_R floor for the two retained quadratic upper-certificate expressions. It does not lower-bound physical q or choose the actual amplitude branch.\n\nP56 and the new fixed-temperature spectral primary interface have explicit reception scopes. First-low-response tail and latest peer changes are preserved without promoting an output overview to a whole proof review. LNR, OSMP and CEV-next are [unadopted successor records](../input/batch101-unadopted-records.json). Original field law, non-Gaussian witness, fixed normalization and complete OS/conformal requirements remain open; correct-field-law to all required moments remains paid.\n\n## Batch 100 status"
+        }
+      ],
+      "entire_inverse_equal": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "baseline_ref": "353856851d4c0c3c33bf3097b5a50eb81855035d",
+      "before": {
+        "bytes": 360153,
+        "lf": 1771,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "d740dcd29c265df65123de6fbb5a872bdc3f4a1e",
+        "sha256": "76f916e73cdfb6cb0263c789f41cbd08ebd736c40fb2d1cd76310ed12cea19d1"
+      },
+      "after": {
+        "bytes": 361674,
+        "lf": 1779,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "5058a4953ef21e5a27e70aec10ec5bb896441dc1",
+        "sha256": "8593195685fdff2ae61a363673413327cb30d4dddd137dc0a4859fa0c13a5da7"
+      },
+      "replacements": [
+        {
+          "old": "## Batch 100 source and actor boundary",
+          "new": "## Batch 101 source and actor boundary\n\n[Exact originals](../input/batch101-source-records.json) and the [source index](../input/batch101-source-index.json) preserve CEV author /root/oct11_peer333, sole complete reviewer /root/oct11_efn_recovery, full sole-author acceptance, and EFNT coauthors root plus /root/oct11_units3_334 with sole complete reviewer /root/oct11_peer333 and both full acceptances. Root's CEV routing/scope contribution and EFNT authorship are disclosed; no additional root independent vote is counted. All historical frozen pending tenses remain unchanged.\n\nRoot fully received CEV183LF/review115LF, EFNT225LF/review180LF, the actual94LF CEV and135LF EFNT coauthor acceptances, P56 intake76LF and spectral audit106LF. The complete structural142+94 member guards are not claims of semantic whole reading of every long ledger or primary ancestor. Spectral CIV source applicability is newly audited at its stated scope; DSS/radiality/classical-field/thermal deep ancestry is not silently certified. Root's four actual P333 CC/NPF source-body reads total363LF and are archived with exact immutable identities.\n\nCurrent actual own ENTRY and all14 complete unit subtree bindings are recorded at main35385685; late P334/P338 changes and all shared entries are preserved. [Unadopted successor raw records](../input/batch101-unadopted-records.json) do not acquire CEV/EFNT votes. AGENTS2 remains unread; no mathematical programs, received helpers, peer edits or external person-directed messages were used.\n\n## Batch 100 source and actor boundary"
+        }
+      ],
+      "entire_inverse_equal": true
+    }
+  ],
+  "reading": "All four adopted main/review bodies and complete CEV/EFNT acceptance texts read by root at the exact receipts in the adoption record. Report and frontier both read in full after writing in258011. Root received all263LF of OSMP in c97fd5 and5a26e4, but that is not an independent review. LNR author/ledger/freezes fully self-read. Long metadata preservation and structural checks do not upgrade every semantic reading scope. All mathematical ancestry depths remain explicit.",
+  "source_novelty_boundary": "No old missing EFN manuscript or review restored. New CEV/EFNT complete votes apply only to those subjects. Standard current, Ginibre/GKS/GHS, localization, capacity, Lee-Yang and thermal interfaces retain exact source attribution.",
+  "publication": "Actual final parent, complete-tree scope proof, nonforce ref update and whole changed-body readback will be separately recorded after execution.",
+  "execution": {
+    "mathematical_programs": 0,
+    "received_helpers": 0,
+    "peer_files_modified": 0,
+    "external_person_messages": 0,
+    "AGENTS2_read": false
+  }
+}

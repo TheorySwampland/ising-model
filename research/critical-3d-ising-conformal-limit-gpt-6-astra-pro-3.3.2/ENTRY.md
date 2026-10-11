@@ -8,7 +8,17 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
-### Current continuation: batch 100
+### Current continuation: batch 101
+
+**Original target: OPEN. Unit remains Ising 3.3.2.** This batch adopts [CEV](work/completed-edge-variance-increments.md) / [complete review](work/review-completed-edge-variance-increments.md) and [EFNT](work/coulomb-thermal-window-and-deletion-certificate-limit.md) / [complete review](work/review-coulomb-thermal-window-and-deletion-certificate-limit.md). Each has one new complete nonauthor PASS, zero mandatory revisions and complete acceptance by every author. Four canonical mathematical files are exact frozen copies. See the [report](output/batch101-report.md), [source/role index](input/batch101-source-index.json), [original records](input/batch101-source-records.json) and [current frontier](input/batch101-frontier-intake.md).
+
+CEV proves the exact completed-edge conditional-variance increment C_j-I_j, binary observation-gain bounds and full-component bridge cancellation. Its original capped positive graph-cycle variation still needs a vanishing estimate; the physical conditioned-spin/hit bridge remains open. EFNT verifies the actual free-box-to-homogeneous thermal interface on the explicit A_c>0 branch, obtains D_R(s)->infinity uniformly for bounded positive s, and proves that both retained second-order upper certificates diverge even for finite varying u_R>=2. That statement does not lower-bound the actual magnetic response or decide the amplitude branch.
+
+The [P56 intake](input/batch101-p56-intake.md) and [scoped spectral primary audit](input/batch101-spectral-source-audit.md) retain their real actor/read/ancestry boundaries. P334's first-low-response tail was received at report depth; the P338 batch12 complete tree is preserved while later mathematical reception is separately dated. [Unadopted successors](input/batch101-unadopted-records.json) preserve LNR, OSMP and a CEV-next checkpoint with their actual author statuses; no CEV/EFNT review vote is transferred to them.
+
+The actual own baseline is the verified batch100 handoff c85b14a25938a3a588ff13c3bb5537de36a578e5 (1222 blobs), still unchanged at main35385685. All thirteen peers and shared entries stay read-only. Publication and whole changed-body readback are subsequent actual execution records. Original fixed normalization, unique full non-Gaussian field and full OS/Mobius hierarchy remain open; correct-field-law to required real Schwartz mixed moments stays paid.
+
+### Previous continuation: batch 100
 
 Publication completed: research commit **e4236609a078861347aefa98b074bdb254950c81**, root tree **4c02f13720654721534f96482804d96e4518f314**. All **17 changed files / 2432145 bytes** matched in complete actual-commit readback at **2026-10-11 22:43:46 UTC**. The complete tree audit found **1221 own files**, preserved all thirteen peers and all undeclared own files against actual parent **a9267e3553d208cf02e785578b6c74ebf267cee6**, including its two late P331 P56 changes. See the [publication receipt](output/batch100-publication.json). This subsequent two-file handoff is verified separately after writing.
 

@@ -2,7 +2,13 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: 100 — exterior normalizer loss and the actual subcritical row
+## Latest research batch: 101 — completed variance and a thermal certificate obstruction
+
+The [batch101 report](output/batch101-report.md) adopts [CEV](work/completed-edge-variance-increments.md) / [whole review](work/review-completed-edge-variance-increments.md) and [EFNT](work/coulomb-thermal-window-and-deletion-certificate-limit.md) / [whole review](work/review-coulomb-thermal-window-and-deletion-certificate-limit.md), unchanged after complete nonauthor PASS and all-author acceptance. CEV localizes the unpaid original prediction variation to a capped graph-cycle term. Under explicit A_c>0 and the declared thermal/covariance input, EFNT shows that the two retained quadratic deletion certificates cannot be bounded; it makes no corresponding lower claim for q.
+
+[Exact sources and roles](input/batch101-source-index.json), [current source depth](input/batch101-frontier-intake.md), [spectral applicability audit](input/batch101-spectral-source-audit.md) and [unadopted successor originals](input/batch101-unadopted-records.json) distinguish new proof, conditional interfaces and remaining gaps. Fixed exponent/amplitude, unique full non-Gaussian law and complete conformal properties remain OPEN; the correct-law-to-moment implication is retained.
+
+## Previous research batch: 100 — exterior normalizer loss and the actual subcritical row
 
 The [batch100 report](output/batch100-report.md) adopts [EFNR](work/exterior-field-normalizer-loss-and-subcritical-response.md) and its [complete review](work/review-exterior-field-normalizer-loss-and-subcritical-response.md), unchanged after one complete nonauthor PASS and full author acceptance. Positive moment coefficients give t²/2, the full field ratio uses the stronger total deletion variance, and the fixed-subcritical complete-component/hole/row passage is proved. The full row has an exact absolutely summable mixed fourth-cumulant expression. The original magnetic upper certificate still needs a quantitative original-model bound.
 

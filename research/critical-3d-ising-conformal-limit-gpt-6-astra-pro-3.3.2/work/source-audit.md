@@ -2,6 +2,14 @@
 
 Audit date: 2026-10-06. Repository snapshot: **f0b3f4bdf6165b10c6b543626709258e0f2dc13d**. Existing research units were read only. This report is an input audit, not a certification of every inherited proof or a solution of the original problem.
 
+## Batch 101 source and actor boundary
+
+[Exact originals](../input/batch101-source-records.json) and the [source index](../input/batch101-source-index.json) preserve CEV author /root/oct11_peer333, sole complete reviewer /root/oct11_efn_recovery, full sole-author acceptance, and EFNT coauthors root plus /root/oct11_units3_334 with sole complete reviewer /root/oct11_peer333 and both full acceptances. Root's CEV routing/scope contribution and EFNT authorship are disclosed; no additional root independent vote is counted. All historical frozen pending tenses remain unchanged.
+
+Root fully received CEV183LF/review115LF, EFNT225LF/review180LF, the actual94LF CEV and135LF EFNT coauthor acceptances, P56 intake76LF and spectral audit106LF. The complete structural142+94 member guards are not claims of semantic whole reading of every long ledger or primary ancestor. Spectral CIV source applicability is newly audited at its stated scope; DSS/radiality/classical-field/thermal deep ancestry is not silently certified. Root's four actual P333 CC/NPF source-body reads total363LF and are archived with exact immutable identities.
+
+Current actual own ENTRY and all14 complete unit subtree bindings are recorded at main35385685; late P334/P338 changes and all shared entries are preserved. [Unadopted successor raw records](../input/batch101-unadopted-records.json) do not acquire CEV/EFNT votes. AGENTS2 remains unread; no mathematical programs, received helpers, peer edits or external person-directed messages were used.
+
 ## Batch 100 source and actor boundary
 
 The [source index](../input/batch100-source-index.json) and [complete declared original records](../input/batch100-source-records.json) distinguish root's new EFNR authorship, the sole new complete reviewer /root/oct11_efn_recovery, and root's complete acceptance. The main333LF and review182LF are exact frozen bodies. The author freshly read ten direct source bodies; the reviewer independently read eighteen, including the paired complete reviews, with exact source identities. No old missing EFN review or primary-ancestor vote is transferred.

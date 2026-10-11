@@ -2,6 +2,14 @@
 
 Updated: 2026-10-11. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
 
+## Batch 101 status — exact variance increments and conditional certificate divergence
+
+**Original proposition: OPEN.** [CEV](../work/completed-edge-variance-increments.md) and [EFNT](../work/coulomb-thermal-window-and-deletion-certificate-limit.md), with their complete paired reviews, are adopted unchanged after one complete new nonauthor PASS per subject and full author acceptance. The [report](batch101-report.md) and [source index](../input/batch101-source-index.json) fix the scope.
+
+CEV pays the local signed increment, prediction gain, bridge cancellation and original capped envelope. The remaining original cycle-variation average is unpaid. EFNT, assuming A_c>0 and the declared complete covariance/homogeneous-window input, proves D_R divergence and a positive D_R floor for the two retained quadratic upper-certificate expressions. It does not lower-bound physical q or choose the actual amplitude branch.
+
+P56 and the new fixed-temperature spectral primary interface have explicit reception scopes. First-low-response tail and latest peer changes are preserved without promoting an output overview to a whole proof review. LNR, OSMP and CEV-next are [unadopted successor records](../input/batch101-unadopted-records.json). Original field law, non-Gaussian witness, fixed normalization and complete OS/conformal requirements remain open; correct-field-law to all required moments remains paid.
+
 ## Batch 100 status — stronger normalizer loss and exact cumulant row
 
 **Original proposition: OPEN.** [EFNR](../work/exterior-field-normalizer-loss-and-subcritical-response.md) and its [complete review](../work/review-exterior-field-normalizer-loss-and-subcritical-response.md) are adopted unchanged after one new complete nonauthor PASS and root's full author acceptance. [Report](batch100-report.md), [sources](../input/batch100-source-index.json) and [resumption](../input/batch100-resumption.md) fix the actual objects and history.

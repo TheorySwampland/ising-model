@@ -1,5 +1,11 @@
 # Reproducible finite mathematical checks
 
+## Batch 101 verification boundary
+
+Four [CEV/EFNT mathematical bodies](../input/batch101-source-index.json) exactly match their author/review freezes. Each subject has one complete new nonauthor PASS with zero required changes and complete acceptance by every author. Root's entire mathematical and acceptance-text reception is distinct from the structured parsing of the long metadata. The [original records](../input/batch101-source-records.json) preserve142 original author/reviewer member checks and94 additional declared-member checks, with binary null LF fields treated as inapplicable while bytes/Git/SHA remain mandatory.
+
+[Artifact checks](batch101-artifact-report.json) validate raw UTF-8 roundtrips, unchanged four mathematical bodies, declared unadopted freeze identities, JSON, new relative links and all five navigation inverses. No mathematical program or received helper ran. Complete-tree preservation, actual nonforce expected-parent publication and whole actual changed-body readback are separate execution facts recorded only after they occur.
+
 ## Batch 100 verification boundary
 
 The EFNR [333-LF main](../work/exterior-field-normalizer-loss-and-subcritical-response.md) and [182-LF complete review](../work/review-exterior-field-normalizer-loss-and-subcritical-response.md) are exact frozen copies. One complete nonauthor PASS covers EFNR1–27 and every unnumbered claim, with zero mandatory author changes. Root read and accepted the entire review, 716-LF reviewer ledger and 412-LF freeze; the full author acceptance is preserved in the [original records](../input/batch100-source-records.json).
