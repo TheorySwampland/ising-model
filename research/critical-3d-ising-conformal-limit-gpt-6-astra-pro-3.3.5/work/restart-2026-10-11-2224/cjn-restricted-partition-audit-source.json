@@ -1,0 +1,355 @@
+{
+  "schema": "ising-3.3.5/cjn-restricted-partition-audit-source/v1",
+  "prepared_at_utc": "2026-10-11 22:48:30 UTC",
+  "research_unit": "Ising 3.3.5",
+  "repository": "ACACIA0047/ising-model",
+  "author": "/root/cjn8_independent_review",
+  "author_side_handcheck": {
+    "agent": "/root",
+    "scope": "Complete seven-vertex construction, n=1 and n=2 cases, ordered zero-source tail, distinguished edge with zero current multiplicity, and unrestricted signed sum +2, as delivered in conversation.",
+    "frozen_manuscript_new_full_read_claimed": false,
+    "independent_review_votes": 0
+  },
+  "role_separation": {
+    "this_audit_author": "/root/cjn8_independent_review",
+    "this_audit_independent_review": "Pending separate nonauthor review.",
+    "conditional_sharp_eighth_energy_theorem_author": false,
+    "conditional_sharp_eighth_energy_review": "Awaiting complete frozen manuscript and sources; no vote at this stage.",
+    "any_unconditional_cjn_proof_chain_pass": false
+  },
+  "frozen_main": {
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-11-2224/cjn-restricted-partition-audit.md",
+    "bytes": 13858,
+    "lf": 169,
+    "cr": 0,
+    "sha256": "f01d8fe16bc743795a1146d80a3390d5647b70511bae264b6c98cf3e8e79e9ec",
+    "git_blob_sha1": "0de76adb44b27f7f95ddbe524981ce87eb6f0a0a"
+  },
+  "companion_identity_policy": "This source binds the main file. The source's own final UTF-8 byte identity and after-write full self-reading are supplied externally in the handoff, avoiding a self-referential hash.",
+  "main_final_author_read": {
+    "mode": "Direct display of actual final file after the formatting correction.",
+    "line_ranges": [
+      [
+        1,
+        90
+      ],
+      [
+        91,
+        169
+      ]
+    ],
+    "coverage": "All 169 LF, including all numbered and unnumbered mathematics, table, scope, and source limitations.",
+    "truncated": false
+  },
+  "mathematical_result": {
+    "primary_target": "CJN arXiv:2207.12247v2, Proposition 2, equation (43), under its stated arbitrary restricted-edge-pair quantifier.",
+    "argument_scope": "One explicit finite simple loopless graph, seven vertices, k=2, four distinct pins with u0=j1 and v0 outside the pins; all seven current edges have multiplicity one and the underlying distinguished edge has current multiplicity zero.",
+    "restricted_partition_count": "One n=1 partition of weight +1; no n=2 partitions; signed restricted R=-1.",
+    "unrestricted_partition_count": "One n=1 partition and three n=2 partitions; unrestricted R=-2 and signed unrestricted R=+2.",
+    "logical_limit": "Counterexample to the stronger restricted auxiliary proposition, not to the unrestricted current coefficient or Theorem 1.",
+    "mathematical_programs_used": false,
+    "programs_or_tools_used_for_math_enumeration": false,
+    "manual_checks": [
+      "Current parity boundary and all hypotheses of Proposition 2.",
+      "Even degree at each added nonpin forces both halves of each subdivided path into the same subgraph.",
+      "The designated Gamma_n union Gamma_(n+1) connectivity condition fixes the only allowed path color.",
+      "The full n=1 case, including the ordered pair of zero-source subgraphs.",
+      "The full n=2 contradiction with the nonempty even source blocks.",
+      "All three unrestricted n=2 source-block assignments and their admissibility.",
+      "The distinction between zero distinguished current multiplicity and zero coupling.",
+      "The restriction-transfer obstruction in equation (56)."
+    ]
+  },
+  "guide_reads": [
+    {
+      "url": "https://raw.githubusercontent.com/ACACIA0047/ising-model/36dd5e1/AGENTS.md",
+      "displayed_url": "https://github.com/ACACIA0047/ising-model/blob/36dd5e1/AGENTS.md",
+      "scope": "Entire returned UTF-8 guide body, beginning '# Repository Guide' and describing one research unit per exploration task.",
+      "local_and_remote_bytes_assumed_equal": false,
+      "agents2_body_read": false
+    },
+    {
+      "path": "/workspace/scratch/98b049140eaa/ising-model/AGENTS.md",
+      "bytes": 998,
+      "lf": 31,
+      "scope": "Entire actual local guide, separate from the current remote guide.",
+      "agents2_body_read": false
+    }
+  ],
+  "primary_reads": [
+    {
+      "url": "https://arxiv.org/html/2207.12247v2",
+      "title": "Monotonicity of Ursell functions in the Ising model",
+      "authors": [
+        "Federico Camia",
+        "Jianping Jiang",
+        "Charles M. Newman"
+      ],
+      "version": "v2, 2023-03-07",
+      "returned_line_count": 769,
+      "complete_html_text_read": true,
+      "rendered_figures_visually_read": false,
+      "individual_returns": [
+        {
+          "ref": "turn178view0",
+          "lines": [
+            [
+              0,
+              189
+            ]
+          ]
+        },
+        {
+          "ref": "turn181view0",
+          "lines": [
+            [
+              131,
+              291
+            ]
+          ]
+        },
+        {
+          "ref": "turn182view0",
+          "lines": [
+            [
+              260,
+              406
+            ]
+          ],
+          "display_history": "Initial combined outer output truncated; this cached web result was then displayed alone in full."
+        },
+        {
+          "ref": "turn183view0",
+          "lines": [
+            [
+              410,
+              411
+            ],
+            [
+              415,
+              594
+            ]
+          ],
+          "display_history": "The return omitted 412-414; the missing lines were subsequently displayed in turn187view0."
+        },
+        {
+          "ref": "turn184view0",
+          "lines": [
+            [
+              575,
+              768
+            ]
+          ]
+        },
+        {
+          "ref": "turn187view0",
+          "lines": [
+            [
+              391,
+              465
+            ]
+          ]
+        }
+      ],
+      "used_definitions_and_proof_locations": [
+        "Section 1.1, finite zero-field pair model and Theorem 1.",
+        "Section 2, current definitions and Lemmas 1-3.",
+        "Section 3.1, graph partitions, their distinction and ordered empty-source tail, equations (38)-(40).",
+        "Proposition 2, especially equation (43); Remark 3, equations (44)-(46).",
+        "Section 3.2, both reductions and the invocation at equation (56).",
+        "Lemma 4 and Proposition 3; Section 3.3, Lemmas 5-7, Claims 1-2 and equations (89)-(90).",
+        "Section 4, Lemmas 8-9 and Claim 3, including zero-coupling and repeated-pin qualifications."
+      ],
+      "referenced_works_not_newly_read": [
+        "The separate proof of the switching lemma in the cited Aizenman-Duminil-Copin-Sidoravicius paper.",
+        "The cited Sylvester article/thesis proof of the repeated-spin reduction.",
+        "Any full publisher version of the CJN proof."
+      ],
+      "proof_chain_status": "The CJN HTML proof was read; it is not certified as a complete valid proof chain because the stronger Proposition 2 statement has the explicit counterexample recorded here."
+    },
+    {
+      "url": "https://arxiv.org/pdf/2207.12247v2",
+      "ref": "turn188view0",
+      "pages": 22,
+      "initial_returned_text_lines": [
+        [
+          0,
+          243
+        ]
+      ],
+      "targeted_text_reads": [
+        {
+          "ref": "turn189view0",
+          "topic": "Equation (90), Figures 9-10 text descriptions and the beginning of Lemma 8",
+          "lines": [
+            [
+              1496,
+              1610
+            ]
+          ]
+        },
+        {
+          "ref": "turn189view1",
+          "topic": "Equation (56) and nearby reduction text",
+          "lines": [
+            [
+              897,
+              911
+            ]
+          ],
+          "other_returned_lines": "Bibliography lines 1760-1774 were also returned; not a mathematical premise."
+        },
+        {
+          "ref": "turn189view2",
+          "topic": "Figures 3-6 descriptions and nearby text",
+          "lines": [
+            [
+              983,
+              1053
+            ]
+          ]
+        }
+      ],
+      "screenshot_requests_zero_based_pages": [
+        11,
+        17,
+        9
+      ],
+      "screenshot_refs": [
+        "turn190view0",
+        "turn190view1",
+        "turn190view2"
+      ],
+      "screenshot_actual_content": "Only a text content block with image placeholders was returned; no image content block was available.",
+      "visual_credit": false,
+      "complete_pdf_text_read_claimed": false
+    },
+    {
+      "url": "https://arxiv.org/abs/2207.12247",
+      "ref": "turn192view0",
+      "lines": [
+        [
+          0,
+          161
+        ]
+      ],
+      "finding": "As displayed on 2026-10-11, the current abstract page lists v2, revised 2023-03-07, as the latest revision and links the formal DOI.",
+      "broader_version_claim": false
+    },
+    {
+      "url": "https://link.springer.com/article/10.1007/s00220-023-04693-x",
+      "ref": "turn196view0",
+      "lines": [
+        [
+          0,
+          295
+        ]
+      ],
+      "finding": "Publisher metadata identifies Communications in Mathematical Physics 401, 2459-2482 (2023), published 2023-04-01; the returned page is a subscription-content preview.",
+      "publisher_complete_proof_read": false,
+      "correction_scope": "No correction notice was observed in this returned page. This does not assert that no correction exists.",
+      "paywall_bypassed": false
+    }
+  ],
+  "local_ancestor_reads": [
+    {
+      "path": "/workspace/scratch/98b049140eaa/batch50-sixth-cumulant-relative-energy.checkpoint.md",
+      "bytes": 27784,
+      "lf": 421,
+      "sha256": "12753c27b9f22bc7df2e6e9d67b168b7e577b4d9ef99e2597b9a068e72ec13e2",
+      "expected_git_blob_sha1_from_parent": "cc88f5fc2e3c7735e21bd2e7becb4bf5c491356a",
+      "line_ranges": [
+        [
+          1,
+          210
+        ],
+        [
+          211,
+          421
+        ]
+      ],
+      "complete_actual_read": true,
+      "display_history": "The second part's initial combined output was truncated; its saved tool output was displayed separately and completely.",
+      "purpose": "Dependency scope: the earlier SE50 result adopted k=2 monotonicity, not the new k=3 premise.",
+      "newly_reviewed_full_package": false
+    },
+    {
+      "path": "/workspace/scratch/98b049140eaa/batch50-independent-review.md",
+      "bytes": 16903,
+      "lf": 189,
+      "sha256": "f0218b26fdc281ce510419ecf83c23d3782210082ec8eb932bf9aca2c8181c10",
+      "line_ranges": [
+        [
+          1,
+          189
+        ]
+      ],
+      "complete_actual_read": true,
+      "display_history": "Read in the combined response and then displayed alone in full for a final untruncated scope check.",
+      "purpose": "Historical read-scope and theorem-premise audit.",
+      "old_review_source_or_freeze_newly_read": false,
+      "new_independent_votes": 0
+    }
+  ],
+  "failed_or_limited_operations": [
+    {
+      "operation": "One combined tool-result display containing CJN lines 260-406, SE50 lines 211-421, and the old review.",
+      "result": "Outer output warning reported truncation.",
+      "recovery": "Each affected needed body was displayed separately from the saved actual tool results; no new read credit was inferred from the truncated aggregate."
+    },
+    {
+      "operation": "Click DOI 10.1007/s00220-023-04693-x from the arXiv abstract page.",
+      "ref": "turn193view0",
+      "result": "500 non-retryable redirect/safe-open error.",
+      "recovery": "A direct normal publisher article URL was subsequently opened successfully; no permission escalation."
+    },
+    {
+      "operation": "Open the observed publisher redirect URL without /article/.",
+      "ref": "turn194view0",
+      "result": "URL not accessible via the tool.",
+      "recovery": "The normal /article/ URL succeeded as turn196view0."
+    },
+    {
+      "operation": "Limited primary-domain searches for the title, correction, and DOI.",
+      "refs": [
+        "turn191academia6",
+        "turn191search0",
+        "turn194search0"
+      ],
+      "result": "The title's arXiv page was returned among mostly unrelated results; no usable correction was located.",
+      "limitation": "This is not an exhaustive correction search and is not evidence that corrections do not exist."
+    },
+    {
+      "operation": "Three PDF screenshot requests.",
+      "result": "Only text placeholders; no image block.",
+      "recovery": "No visual read claimed; the proof uses explicit graph and boundary definitions."
+    },
+    {
+      "operation": "Initial new Markdown write.",
+      "result": "JavaScript string escaping omitted some inline LaTeX delimiters; the initial draft had 13723 bytes and 169 LF.",
+      "recovery": "The newly authored file alone was corrected before freezing, using literal-string patch text. Final full read and metadata are recorded above.",
+      "mathematical_content_changed": false,
+      "original_draft_frozen_or_published": false
+    }
+  ],
+  "filesystem_scope": {
+    "authorized_new_directory": "/workspace/scratch/98b049140eaa/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-11-2224/",
+    "only_authored_files": [
+      "cjn-restricted-partition-audit.md",
+      "cjn-restricted-partition-audit-source.json"
+    ],
+    "prewrite_filename_search": "rg returned no matching audit filenames (exit 1, no output).",
+    "other_manuscripts_changed": false,
+    "guides_changed": false,
+    "other_units_changed": false,
+    "git_objects_or_refs_written": false,
+    "mathematical_computation_tools_used": false,
+    "allowed_metadata_use": "UTF-8 display, SHA256, Git blob SHA1 calculation without object creation, byte/LF/CR counts, and JSON construction."
+  },
+  "status": {
+    "audit": "Author checkpoint; separate independent review pending.",
+    "external_theorem": "Statement range fits the contemplated application; complete v2 proof-chain audit unresolved.",
+    "sharp_eighth_energy": "No review vote yet; future review must explicitly retain M4/M6 conditions unless their source issue is resolved.",
+    "original_3d_conformal_scaling_limit": "OPEN"
+  }
+}

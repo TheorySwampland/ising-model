@@ -1,0 +1,340 @@
+{
+  "schema": "ising-3.3.5/cjn-restricted-partition-independent-review-source/v1",
+  "prepared_at_utc": "2026-10-11 22:55 UTC",
+  "unit": "Ising 3.3.5",
+  "reviewer": "/root/local_recovery_oct11",
+  "audit_author": "/root/cjn8_independent_review",
+  "verdict": {
+    "decision": "PASS",
+    "completed_nonauthor_votes_for_this_audit": 1,
+    "scope": "The seven-vertex counterexample to CJN v2 Proposition 2 equation (43), the full unrestricted comparison, and the boundary that this example does not refute Theorem 1.",
+    "independent_of_audit_author": true,
+    "independent_of_sharp_eighth_energy_author": true,
+    "previous_recovery_work": "Read-only byte-identity and process-name checks, not mathematical authorship.",
+    "no_new_vote_for": [
+      "Complete CJN proof chain",
+      "CJN all-order monotonicity",
+      "Separate sharp eighth-energy theorem",
+      "SE50 or any ancestor",
+      "Original conformal scaling-limit problem"
+    ],
+    "required_input_revision": false,
+    "final_handoff_policy": "The final external handoff binds the two actual review files and records complete after-write reading; the companion contains no self-referential hash."
+  },
+  "frozen_inputs": [
+    {
+      "path": "/workspace/scratch/98b049140eaa/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-11-2224/cjn-restricted-partition-audit.md",
+      "bytes": 13858,
+      "lf": 169,
+      "cr": 0,
+      "sha256": "f01d8fe16bc743795a1146d80a3390d5647b70511bae264b6c98cf3e8e79e9ec",
+      "git_blob_sha1": "0de76adb44b27f7f95ddbe524981ce87eb6f0a0a",
+      "actual_full_read_ranges": [
+        [
+          1,
+          90
+        ],
+        [
+          91,
+          169
+        ]
+      ],
+      "truncated": false
+    },
+    {
+      "path": "/workspace/scratch/98b049140eaa/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-11-2224/cjn-restricted-partition-audit-source.json",
+      "bytes": 14207,
+      "lf": 355,
+      "cr": 0,
+      "sha256": "e2e7ee743bd9bd7b669e73100c1d08e5a49266a17fa1094dc437b922649be9ce",
+      "git_blob_sha1": "249e916a613dab3a6538f996e4dfacd5c28fb965",
+      "actual_full_read_ranges": [
+        [
+          1,
+          180
+        ],
+        [
+          181,
+          355
+        ]
+      ],
+      "truncated": false
+    }
+  ],
+  "identity_check": {
+    "observed_utc": "2026-10-11 22:52:07 UTC",
+    "strict_utf8": true,
+    "frozen_pair_sha256_git_blob_bytes_lf_cr_all_equal": true,
+    "author_source_json_valid": true,
+    "supplied_author_source_local_targets_checked": 3,
+    "supplied_fields_all_match": true,
+    "target_scope": "Frozen main plus SE50 main and old review. Only fields actually supplied by the author companion were compared.",
+    "math_read_credit": 0
+  },
+  "review_artifact": {
+    "path": "/workspace/scratch/98b049140eaa/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-11-2224/review-cjn-restricted-partition-audit.md",
+    "bytes": 11017,
+    "lf": 92,
+    "cr": 0,
+    "sha256": "159a4cbf3a36342b7fef90c07a30c6a76a2270197d020338b6e3e3d229103891",
+    "git_blob_sha1": "3f207b4dd801d223f873b5c48fd5fa7d29ded582",
+    "observed_utc": "2026-10-11 22:53:54 UTC",
+    "actual_complete_after_write_read_ranges": [
+      [
+        1,
+        92
+      ]
+    ],
+    "display_command_range": [
+      1,
+      180
+    ],
+    "truncated": false
+  },
+  "independent_hand_analysis": {
+    "primary_read_and_preliminary_count_before_author_manuscript_read": true,
+    "preliminary_result_sent_to_root": true,
+    "later_entire_frozen_pair_read": true,
+    "mathematical_programs_used": false,
+    "checks": [
+      "The underlying distinguished edge exists with zero current multiplicity; the four pins are distinct and v is not a pin.",
+      "The current boundary is {a,b,c,v}; every restricted edge is neither direct uv nor a self-loop.",
+      "Even degree at x and y in every subgraph forces each length-two path into a single subgraph.",
+      "For n=1 the unique partition has the three leaf edges in Gamma1, empty Gamma2, and the cycle in Gamma3, with weight +1.",
+      "Swapping the ordered zero-source slots violates disconnection and adds no multiplicity.",
+      "For n=2 both paths are in Gamma1 and cv is in Gamma2. The restrictions force an empty first pin block, so there is no restricted partition.",
+      "Without restrictions the three first pin blocks {a,b}, {u,a}, {u,b} each give one admissible partition of weight -1.",
+      "Four pins allow no further even-block cases. Restricted R=1; unrestricted R=-2.",
+      "At x the equal-path-half term of equation (55) already has signed value -1; the unequal term is zero.",
+      "Contraction produces a direct uv edge in a transferred restriction, outside the induction class used for equation (56)."
+    ],
+    "additional_scope_checks": [
+      "Vertex swapping in equations (89)-(90) must also relabel an arbitrary restriction list.",
+      "Lemma 8 is first used at positive coupling; continuity of finite-model derivatives gives the zero endpoint.",
+      "One unbiased spin has cumulants 1, -2, 16 through order six; repeated-pin independent baselines need not vanish.",
+      "Retained-pin deletion and zero extension of a deleted argument have distinct sign justifications.",
+      "No wrong-sign unrestricted coefficient or Ising coupling derivative is supplied."
+    ]
+  },
+  "personal_primary_reads": [
+    {
+      "url": "https://arxiv.org/html/2207.12247v2",
+      "title": "Monotonicity of Ursell functions in the Ising model",
+      "version": "v2, 2023-03-07",
+      "returned_line_count": 769,
+      "new_complete_paper_read_claimed": false,
+      "core_actual_returns": [
+        {
+          "ref": "turn200view0",
+          "range": [
+            0,
+            189
+          ],
+          "scope": "Finite model, theorem statement, Remark 1, currents and the beginning of the current expansion."
+        },
+        {
+          "ref": "turn202view0",
+          "range": [
+            233,
+            274
+          ],
+          "scope": "All graph-partition conditions, distinction rules, ordered zero-source tail and equations (39)-(40)."
+        },
+        {
+          "ref": "turn202view1",
+          "range": [
+            254,
+            298
+          ],
+          "scope": "Proposition 2, equation (43), first Remark 3 example."
+        },
+        {
+          "ref": "turn201view1",
+          "range": [
+            294,
+            347
+          ],
+          "scope": "Remark 3 remainder and first reduction."
+        },
+        {
+          "ref": "turn202view2",
+          "range": [
+            335,
+            362
+          ],
+          "scope": "Restricted-list induction setup and equation (55)."
+        },
+        {
+          "ref": "turn202view3",
+          "range": [
+            360,
+            389
+          ],
+          "scope": "Equation (56), Claim 1 and start of further reduction."
+        },
+        {
+          "ref": "turn203view0",
+          "range": [
+            355,
+            491
+          ],
+          "scope": "Further reduction, special graphs, Lemma 4 and start of Section 3.3."
+        },
+        {
+          "ref": "turn201view3",
+          "range": [
+            493,
+            548
+          ],
+          "scope": "Unrestricted H2 base list and nearby text."
+        },
+        {
+          "ref": "turn206view0",
+          "range": [
+            549,
+            620
+          ],
+          "scope": "Lemma 7 and fixed-list equations (89)-(90)."
+        },
+        {
+          "ref": "turn206view1",
+          "range": [
+            615,
+            707
+          ],
+          "scope": "Lemma 8, reparameterization, Lemma 9 and displayed repeated-pin reduction."
+        }
+      ],
+      "limits": "These are my targeted actual returns. The author's full-paper reading is not mine. I did not newly read all cited proofs or certify the complete CJN chain.",
+      "figures_visually_read": false
+    },
+    {
+      "url": "https://arxiv.org/pdf/2207.12247v2",
+      "ref": "turn203view1",
+      "pages": 22,
+      "complete_pdf_read_claimed": false,
+      "targeted_text_reads": [
+        {
+          "ref": "turn204view0",
+          "zero_based_page": 7,
+          "scope": "Proposition 2, equations (42)-(43), Remark 3 and nearby reduction."
+        },
+        {
+          "ref": "turn204view1",
+          "zero_based_page": 9,
+          "scope": "Equations (55)-(56), Claim 1 and following reduction."
+        },
+        {
+          "ref": "turn204view2",
+          "zero_based_page": 7,
+          "scope": "Second targeted check of the equation (43) restrictions."
+        }
+      ],
+      "targeted_html_pdf_wording_agrees": true,
+      "screenshot_requests_zero_based_pages": [
+        7,
+        9
+      ],
+      "screenshot_refs": [
+        "turn205view0",
+        "turn205view1"
+      ],
+      "screenshot_actual_result": "Text with <<ImageDisplayed>> placeholders; no ImageContent block or pixels.",
+      "screenshot_visual_read_credit": false
+    },
+    {
+      "url": "https://arxiv.org/abs/2207.12247",
+      "ref": "turn207view0",
+      "returned_range": [
+        0,
+        136
+      ],
+      "observed_date_utc": "2026-10-11",
+      "scope": "Displayed revision and submission history: v2 dated 2023-03-07, with publisher DOI.",
+      "broader_version_or_correction_absence_claim": false
+    },
+    {
+      "url": "https://link.springer.com/article/10.1007/s00220-023-04693-x",
+      "refs": [
+        "turn207view1",
+        "turn207view2",
+        "turn207view3"
+      ],
+      "observed_date_utc": "2026-10-11",
+      "scope": "Top metadata and preview/access notice, later publication metadata, and some references.",
+      "finding": "Communications in Mathematical Physics 401, 2459-2482 (2023), published 2023-04-01, subscription-content preview.",
+      "full_publisher_proof_read": false,
+      "paywall_bypassed": false,
+      "author_historical_correction_search_reproduced": false,
+      "no_correction_exists_claim": false
+    }
+  ],
+  "local_ancestor_scope_reads": [
+    {
+      "path": "/workspace/scratch/98b049140eaa/batch50-sixth-cumulant-relative-energy.checkpoint.md",
+      "bytes": 27784,
+      "lf": 421,
+      "cr": 0,
+      "sha256": "12753c27b9f22bc7df2e6e9d67b168b7e577b4d9ef99e2597b9a068e72ec13e2",
+      "git_blob_sha1": "cc88f5fc2e3c7735e21bd2e7becb4bf5c491356a",
+      "actual_targeted_rg_lines": [
+        15,
+        74,
+        110,
+        141,
+        233,
+        245,
+        415,
+        419
+      ],
+      "new_complete_read_or_package_review": false,
+      "purpose": "Historical dependence on the k=2 statement and limited primary-proof scope."
+    },
+    {
+      "path": "/workspace/scratch/98b049140eaa/batch50-independent-review.md",
+      "bytes": 16903,
+      "lf": 189,
+      "cr": 0,
+      "sha256": "f0218b26fdc281ce510419ecf83c23d3782210082ec8eb932bf9aca2c8181c10",
+      "git_blob_sha1": "a3e0730ce1ec578af93de04f7464f434c64448b1",
+      "actual_targeted_rg_lines": [
+        24,
+        60,
+        94,
+        181,
+        183
+      ],
+      "new_complete_read_or_package_review": false,
+      "old_source_or_freeze_newly_read": false,
+      "purpose": "Explicit use of k=2 with no fresh complete combinatorial proof read.",
+      "new_votes": 0
+    }
+  ],
+  "history_and_limitations": [
+    "The audit author's fuller primary and ancestor reads remain attributed to that author.",
+    "The author's screenshot, redirect, limited search and prefreeze formatting histories are preserved in the frozen companion.",
+    "My screenshots returned text placeholders, not images; no visual reading is claimed.",
+    "The four frozen-input displays and the complete review-main display were not truncated.",
+    "One attempt to construct this source object had a JavaScript SyntaxError before any tool call; no file was written by that failed call. The corrected construction writes only this new companion.",
+    "File hashes, LF counts and JSON parsing are identity operations, not mathematical computation or review by software."
+  ],
+  "filesystem_scope": {
+    "authorized_directory": "/workspace/scratch/98b049140eaa/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-11-2224/",
+    "only_authored_files": [
+      "review-cjn-restricted-partition-audit.md",
+      "review-cjn-restricted-partition-audit-source.json"
+    ],
+    "prewrite_search": "rg found neither review filename; exit 1, no output.",
+    "frozen_inputs_modified": false,
+    "old_helpers_executed": false,
+    "guides_modified": false,
+    "agents2_body_read": false,
+    "other_units_modified": false,
+    "git_objects_or_refs_written": false,
+    "mathematical_computation_used": false,
+    "allowed_tools": "Primary retrieval, text display/editing, strict UTF-8, SHA256, Git blob SHA1, byte/LF/CR and JSON checks.",
+    "local_guide_read": "The actual local 998-byte, 31-LF AGENTS.md was read completely earlier in this subagent session; no new remote-guide read is claimed."
+  },
+  "original_problem_status": "OPEN",
+  "companion_own_identity": "The final external handoff supplies this companion's actual byte identity and completed full after-write read range; no self-hash is embedded."
+}
