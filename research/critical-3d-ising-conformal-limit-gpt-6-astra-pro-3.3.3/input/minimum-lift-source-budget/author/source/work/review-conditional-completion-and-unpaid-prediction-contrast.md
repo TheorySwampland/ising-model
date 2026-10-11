@@ -1,0 +1,69 @@
+# Complete nonauthor review of the unpaid native prediction contrast
+
+2026-10-09 UTC. Reviewer: /root/new_unit_intake. **PASS as an explicitly unresolved bounded research checkpoint. Mandatory mathematical, scope, attribution and display corrections: 0; outstanding findings: 0.** This verdict covers C1–C8, all91 LF of the main, its unnumbered assertions and limits, and all ten requests in the separate additive handoff. It does not certify a new payment of the original late source-hit mean, a native positive amplitude, or the original non-Gaussian conformal-limit goal.
+
+The exact main is conditional-completion-and-unpaid-prediction-contrast.md,10046 B/91 LF/0 CR, SHA2565f5b127e8b9d82972e53cb8f3fa684f20477fc88c52a360e7988698e298be653, Git blob0c50f52dc5a68506c991ce9db7a8ab6b8adbaaa0. The original author packet is33 files/32 bound, freeze SHA256dd7f49dbf1ee0d972527640ecc207385273931604f66fcc7f809f5ddcf4f3b3e. It originally had no review request. The later five-file additive handoff, freeze SHA2565e09e946224175067e3b2ece5b99bb2562ddf70663b4264a7294d3b77b85e425, supplies the complete request and preserves the original status. Both packets remain unchanged.
+
+## Independence, reading and the subject being reviewed
+
+My independent old-source preparation was frozen before any candidate, new formula, request, contribution ledger or summary was received: native-interface-checkpoint-review/source-preparation/,21 files/20 bound, SHA2561c32b65139721853556577d44ec8ffc6c01a845774b0741d7c1d5fdd632c02c8. Transport supplied only old locators before that event. I contributed no C3–C8 derivation or repair. Root posed the problem and scope requirements, and had seen formulas; it is not given a new independent review vote here. The sole checkpoint author is transport_review.
+
+I am the old LH and NPF author, with other prior author/reviewer roles. Those facts are expressly disclosed rather than counted as independent ancestor reviews. In particular the inherited NPF prediction budget and LH lift are accepted old inputs; this review examines the separate diagnostic. CD's archived NI/root labels belong to its documented source stream and are not silently equated with current actors.
+
+The preparation freshly read NPF136+complete review67, SP278, CD209 and LH209, plus HP1–290/361–423(353 LF), totaling1252 fresh old-source LF. HP's remaining121 LF and complete SP/CD/LH reviews239/87/83 were personally retained from the bound earlier full reads, totaling530 disjoint retained LF. No separate complete HP review was found; its verification paragraph is not a review vote. P21's full review discusses the used inherited HP identities at its own scope.
+
+During the formal review I read the complete91-LF main, the entire additive request, research/execution ledgers, old preparation/supplement scope and handoff identity history. For the incidental deduplication context I additionally read NA1–5/168–201(39 LF) and SSW215–277(63 LF). These102 old LF are precisely selected reads, not new full NA/SSW reviews. CS and the other carried supplement bodies are not adopted as newly read proof inputs merely because their bytes are copied. No primary ancestry was newly read or recursively audited. All current displays were untruncated.
+
+## Original law, pools and the inherited terminal payment: C1–C2
+
+The generating experiment is exactly the original pair-source-plus-vacuum law with independently marked targets under the original initial pair prior. It is P=mu times pi, not normalized proper Q, the shifted auxiliary test law, or a pair-pair current law. The current history uses both actual colors. An allowed mismatch answer before nu is retained and followed by the original continuation through ordinary tau. The text's exclusion of the target-separating answer concerns its selection at the proper observation stop, not a prohibition against its occurrence later in the original continuation. No post-T proper-Q law is used.
+
+Every endpoint of a queried edge belongs to the growing possible prefix pool, and both physical generating marks are included from time zero. Thus E_k={a,b} union V(F_k) increases. At terminal time SP's exposed core contains the physical marks and only queried-edge endpoints besides them, so this set agrees with NPF's A_tau union V(F_tau). For a=b the no-query pool is the singleton labelled site. This is a possible pool rather than a claim that every such vertex is in the positive queried support.
+
+For each fixed record the spin law used in C1 is free, zero-field on the displayed graph. Because M has zero mean, conditional variance decomposition gives Q_H(B)+W_H(B)=V_H(w)/V. Both are nonnegative and bounded by V_H(w)/V<=1; the denominator is the original initial V throughout. The coefficients w are nonnegative, so ferromagnetic deletion comparison gives the variance bound on every surviving graph.
+
+NPF6–8 give E_mu(ell_tau+q_tau)<=delta/p for the full possible terminal pool, with the genuine constant p=tanh²J. The pointwise bound follows from q_tau<=V_Htau(w)/V. Adding the original independent target pair changes neither mean because these terminal scores depend only on the generating record. Isolated pool vertices retain their observed fair-spin contribution, and target/observer overlap is allowed by HP. Therefore C2 is correct in its complete-source convention. It is an inherited terminal payment, not new progress in this checkpoint.
+
+## Conditional terminal score and completed weights: C3–C4
+
+The actual prefix sigma-field contains the initial four marks and all original answers through k, padded after ordinary completion. The bounded terminal q_tau is measurable at that completion; Z_k=E_P[q_tau|Fcal_k] is consequently a nonnegative martingale in[0,1]. At every finite horizon the maximal inequality gives P(max Z>s)<=min(1,e/s), where e=E_Pq_tau. Increasing the horizon gives the same statement for the countable supremum, with no expected-lifetime assumption.
+
+Integrating that bound over s in(0,1) yields e+e log(1/e) for0<e<=1. When e=0 every Z_k is zero almost surely, and when e=1 every Z_k is one almost surely; the endpoint conventions in C3 agree. Phi'(e)=log(1/e)>=0, so substituting min(1,delta/p) is in the correct direction. This is the standard bounded-martingale consequence of the old NPF mean.
+
+On the stated bounded initial sector the actual mask decrements sum to at most K pathwise. Hence for arbitrary completed weights0<=a_k<=bar-h_k, sum a_k Z_k<=K sup Z_k pointwise. This proves C4 without requiring predictability or replacing actual decrements by their conditional means. A hit-restricted normalized LH kernel integrates to a multiplier in[0,1], so its projected weights are permitted. A different unbounded initial density does not inherit K. Most importantly Z_k is the conditional expected future terminal prediction; neither its martingale property nor C4 identifies it with prediction under the fresh spin law on the present graph H_k.
+
+## Exact earlier/terminal contrast and the unpaid positive term: C5–C7
+
+Fix one realized complete finite record and one allowed index. Both E_k and B=E_tau are now deterministic finite sets. Projection onto the larger sigma-field in the one specified H_k spin law gives A=Q_Hk(B)-Q_Hk(E_k)>=0. Since H_tau has only further deleted edges and w>=0, D=(V_Hk(w)-V_Htau(w))/V>=0. No monotonicity of the prediction functional across these two different graphs is invoked.
+
+Subtract the two total-variance equalities at the common observed set B. They give Q_Hk(B)-Q_Htau(B)=D+W_Htau(B)-W_Hk(B)=D+R. Then subtract A to obtain exactly C6 with its displayed signs. The endpoint prediction at H_tau(B) is q_tau. Also D<=1-V_Htau(w)/V=ell_tau. Each normalized W is in[0,1], so |R|<=1. Since A>=0, Rho=(R-A)_+ lies in[0,1]. These claims do not assume R has a sign.
+
+Pointwise C6 now implies Q_Hk(E_k)<=q_tau+ell_tau+Rho. Multiply by the same actual nonnegative a_k and sum. Only the first two terms use sum a_k<=K, yielding K E_P(q_tau+ell_tau)<=K delta/p. The remaining term is E_P sum a_k Rho, exactly C7. There is one K factor, not K², and no current measure change. A future terminal score remains inside the original completed-record expectation throughout.
+
+The positive term is at most K by the same pathwise bound, but this is not a defect-small estimate. C6 specifies its actual endpoint spin-law content rather than claiming the term equals or dominates the LH source-hit intensity. No lower comparison from that intensity to Q_Hk(E_k) is supplied. Thus even a correct C7 is an unresolved interface, not a new bound making the original late contribution vanish.
+
+## Finite graph interpolation: C8
+
+For the fixed record every edge in F_tau minus F_k has both endpoints in B=E_tau. Restoring those edges with coupling sJ changes only the Hamiltonian internal to the observed set B. Given a full configuration eta on B, the conditional law of the remaining spins is therefore independent of s. The part of M supported on B is constant under this conditioning, so the conditional variance v_B(eta) is a single nonnegative function independent of s as claimed.
+
+On the finite graph, differentiation of a normalized Gibbs expectation of this fixed function gives d E_H(s)v_B/ds=sum_e J Cov_H(s)(v_B,sigma_e). Dividing by the unchanged V and integrating from the terminal H(0)=H_tau to H(1)=H_k yields W_Hk(B)-W_Htau(B). Its negative is R, which proves exactly the sign and J/V normalization of C8. All interpolated edges are present in H_k and absent in H_tau; no edge is counted twice.
+
+The function v_B is a conditional variance, and need not be an increasing spin polynomial with nonnegative coefficients. Ordinary GKS inequalities therefore do not provide the omitted covariance sign. The candidate deliberately makes no such assertion. C8 is only a deterministic finite-graph identity after a record is fixed. The critical use defines R by the endpoint C5 expression, and never claims convergence of the sum/integral over an unbounded random history. That restriction is essential and correctly retained.
+
+## Critical passage, source tails and the precise archival status
+
+SP supplies the inherited fixed-finite-source, genuine free-box, complete marked-record construction with almost surely finite ordinary trace. On each realized limiting record the deleted edge sets and observed pools are finite. Fixed-deletion spin laws and their finite observed marginals have the adopted critical passage; C1/C5–C7 are then direct endpoint definitions and algebra. This does not follow from a new arbitrary current-support monotonicity or from local current convergence alone.
+
+At a fixed real Gaussian scale the full source is summable. For truncated M_n, |M-M_n| is bounded by the deterministic source l1-tail. Conditional expectation is an L2 contraction uniformly over the finite observation set, so the prediction and residual-variance endpoints converge uniformly at that fixed scale. The original V also converges and stays positive. The old source-mixture construction preserves the same conditional physical-mark kernels. Nonnegative query sums and the bounded projected weights permit their original completed-record integration. No uniform-in-R box scale, expected lifetime, new clock, changing rule continuity or critical C8 integral is asserted.
+
+The SSW selected lines confirm that its late horizon and retained test are unchanged and its late current-event upper payment remains open. The selected NA context explicitly concerns local-mark unweighted discrepancies and warns that completed densities can amplify such sectors. The checkpoint does not turn that fact into a theorem forbidding all weighted local constructions: the proposed long-stem idea remains unproved, with its rare weight and retention compatibility still requiring control. Its limited deduplication language is therefore acceptable and not an actual cubic averaged counterexample.
+
+The proper archival status is exactly the author's declared one: a reviewed unresolved checkpoint containing elementary conditional-score bounds and an exact finite graph contrast. NPF/SP/HP already own the terminal payment, LH already owns the finite minimum lift, and CD owns the relevant completed-density contract. Neither C3–C8 nor this PASS adds a native positive-amplitude estimate, pays the contrast average, identifies a selected physical-spin law, or solves the original problem. It need not be promoted to a separate payment batch.
+
+## Identity evidence and actual execution
+
+The self-written review metadata operation verifies complete inventories and exact bytes/LF/CR/SHA256/Git blobs of all33 author objects, all5 additive handoff objects and all21 independently prepared objects, then preserves exact copies in this new review packet. Mathematical programs, numerical/symbolic enumeration, received helpers, new GETs and new primary searches are zero. One successful self-written UV metadata operation performs this formal sealing; the preparation had its own separate one successful operation. All current source displays were complete, with no new navigation or execution failure.
+
+The author's original two successful UV metadata operations and its reported locator failures remain author history. The additive handoff's one failed UV attempt (files/objects schema mismatch) and successful retry are explicitly preserved; neither is a mathematical test, and this reviewer did not execute either received script. Its failed script is archived only as evidence. The author's original unreviewed wording stays intact rather than being rewritten after this verdict.
+
+All ten requests pass in the bounded scope above. No mandatory revision or new proof contribution was supplied. This is one complete new checkpoint review and zero extra ancestor votes; it preserves the absence of a new native payment and the OPEN original objective.

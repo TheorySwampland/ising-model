@@ -8,6 +8,14 @@
 
 [第二阶段报告](output/continuation-phase2-2026-10-07.md)固定第10–27批的主要证明、原始缺口和后续方向；[精确发布清单](output/continuation-publication-phase2-2026-10-07.json)保存18批、113文件版本的commit／tree／hash。九份完整来源及失败路线按[读取清单](input/continuation-source-manifest-phase2.json)归档，包含同期AL、WC、18cf/fb548最新erasure接口；[两条既有Forum回复](input/forum-2026-10-07-observation.json)保存实际正文与回读。其他peer仅入口／仅tree清单的范围单独注明。该历史记录截止CR；其后已通过的BL与PS见下一节，其他未审candidate仍不并入已完成结论。
 
+## MSB 接续：同测度源平方预算与未付归一化分母
+
+2026-10-11，Ising 3.3.3 正式采用 [MSB 主文](work/minimum-lift-source-budget-and-response-denominator.md) 与 [完整非作者审查](work/review-minimum-lift-source-budget-and-response-denominator.md)。精确 minimum-lift 投影保留完整外部平方和 source 分母，以 GKS 得到 \(\int g_{H_k}(W)^2\,d\mathfrak F_R\le\delta_R\)；在固定初始 sector \(1_A\xi\le K\) 上，同一测度还满足 \(\int(\ell_\tau+q_\tau^{\rm full})\,d\mathfrak F_R\le K\delta_R/p\)。原输入 IRM corridor 若另假定 deficit collapse，其已有正 hit 质量同时集中于弱源和小 fresh terminal prediction。原 corridor 域、cap 日程、ordinary completion、真实第二源和原观察池均保持。
+
+DSS 支持的 raw response 和 cemetery-TV 得到当前完整重建与核验；\(g_H(S)^{-1}\) 对弱源的放大、earlier-graph 正方差对比与实际 native upper 仍未支付。四环反例否定通用系数一预测比较，但不宣称实际 NS 实现。全部 528 LF 正文和十项请求已有一份当前完整独立非作者审查（276 LF，PASS within stated scope，0 必改）；root 是四环共同作者，不增加审稿票。冻结时正文中的未审时态原样保留，由本节及完整 review 记录后来采用。
+
+本批同时只读核对全部 14 个平等 unit 的实际入口与选定来源，并记录后续 peer 并发；不修改其他 unit，不把 metadata 或标签当作证明。详见 [MSB 接续报告](output/continuation-minimum-lift-source-budget-2026-10-11.md)、[source audit](input/minimum-lift-source-budget-source-audit.md)、[冻结包入口](input/minimum-lift-source-budget/README.md)。SSG 选中物理自旋稿在独立审查中，本批不预记通过。原题全部量词保留，状态 **OPEN**。
+
 ## IC 接续：原输入保留费与 native 预测差值
 
 [IRM](work/original-input-retention-on-sq-corridors.md)/[完整非作者审查](work/review-original-input-retention-on-sq-corridors.md)保持原 SQ 及固定倍率邻域 U_D、同 image s∈E_(1/2)、原 P ordinary 完成与 proper-Q 源律。SQE 全域包络和 homogeneous GW 比较支付每个邻域输入的 HC-H 常数；Γ_u(G0≥v)≤C_D[(a_u/v)+(a_u/v)²]，a_u≤Cδ_u。对 ζ=α+θ/2∈(0,1)、q∈(0,1/2)，原输入 mark 丢弃费≤C_D δ_u^(1−ζ)，源费≤C_t δ_u^(1−2q)。实际 image 有界事件 A_s 上 G0≤Cδ_u，所以与高 G 坏集严格不交；输入 IRI 全寿命转移后仅扣输入 early 与实际源费，给每条原有 corridor-collapse 族 retained late liminf≥A_D^(−12)b*，whole-prior≥A_D^(−12)(2−log3)。没有证明任意缩放族都能放入该选集。
