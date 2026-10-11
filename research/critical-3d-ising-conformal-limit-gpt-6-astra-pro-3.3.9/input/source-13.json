@@ -1,0 +1,580 @@
+{
+  "unit": "Ising 3.3.9",
+  "batch": 13,
+  "date_utc": "2026-10-11",
+  "date_owner": "2026-10-12 Asia/Shanghai",
+  "repository": "ACACIA0047/ising-model",
+  "branch": "main",
+  "unit_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9",
+  "intake_commit": "36dd5e1c01205d9a62dc71c9704ccd316e4aabaa",
+  "baseline": {
+    "commit": "d90ad0b5e398312870dc36ba1bd21c15818af628",
+    "unit_tree": "f323f1f5e1bf3b4635dc8bd3ce43bc24df74ae0b",
+    "files": 234,
+    "frozen_non_readme": 233
+  },
+  "guide": {
+    "blob_sha": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+    "bytes": 817,
+    "lines": 30,
+    "sha256": "49ff520dbef71839bf31dc590e8e94e1795d5ef27eb247341e09a6d159f16e25",
+    "read_scope": "Complete current remote AGENTS read by root and all three authors. AGENTS2 contents not read. The older local guide was superseded; no guide edited."
+  },
+  "complete_problem": {
+    "status": "OPEN",
+    "readers": [
+      "root",
+      "trace_response",
+      "odd_response",
+      "mass_amplitude"
+    ],
+    "read_scope": "Complete ENTRY.md, input/problem.md and input/README.md, before research.",
+    "requirements": [
+      "Prescribed infinite critical nearest-neighbor unit-coupling zero-field free Ising state on Z^3.",
+      "One fixed c>0 and Delta in (1/2,1), with all real a decreasing to zero, not only a subsequence.",
+      "Probability law convergence in S' and every finite list of real Schwartz mixed moments.",
+      "At least one real Schwartz non-Gaussian witness; nonnegative probes are only a route, not a changed target.",
+      "Full Osterwalder–Schrader package including clustering.",
+      "Smooth separated kernels, S2(x,y)=|x-y|^(-2Delta), full finite-image Möbius covariance including special conformal maps."
+    ]
+  },
+  "intake_boundary": {
+    "root_tree": "58ef0481e30f608a949236158d19cb06fa719d63",
+    "research_tree": "0eadcec742c39fa4fa9f9f0fbe09bf5c3950fa58",
+    "direct_root_children": 7,
+    "direct_research_children": 15,
+    "compare_ahead": 69,
+    "compare_behind": 0,
+    "compare_commits": 69,
+    "compare_file_records": 300,
+    "complete_file_diff": false,
+    "note": "The API file list reached its cap; a large discovery display was truncated. Messages and metadata were leads only. Publication must use fresh full direct-child trees and preserve all siblings."
+  },
+  "branches": [
+    {
+      "id": "TR",
+      "title": "Actual linear trace at the original magnetic scale",
+      "author": "trace_response",
+      "reviewer": "mass_amplitude",
+      "main": "work/trace-response.md",
+      "handoff": "msg/trace-response.md",
+      "review": "work/trace-response-review.md",
+      "verdict": "PASS",
+      "formulas": "TR1–TR28",
+      "new_scope": "Actual zero-field original-law subGaussian error of order N^3 for every real Schwartz probe and every real N; fixed linear retained field at the same c,Delta; S' coupled difference; actual positive linear Lee–Yang, original variance and fixed response/fourth-defect transfer.",
+      "conditions": "All-real source theorem uses the homogeneous infinite original critical free law and a fixed periodic mask. Positive probe sections separately require a fixed nonzero nonnegative Schwartz probe. Moment-limit transfer assumes one side already has the required higher moments.",
+      "windows": [
+        "Actual finite-profile pressure in the common original variance: O_f(t^2 chi_ceil(N)^(-1/2)); T_N^4=o(chi_ceil(N)) is sufficient.",
+        "Fixed compact complex fields and every fixed response order: O_f(chi_ceil(N)^(-1/2)); zero count needs an actual contour margin."
+      ],
+      "not_paid": [
+        "No positive fourth-defect amplitude.",
+        "No uniform theorem for arbitrary deleted finite outer graphs.",
+        "No existence of either candidate pure-power limit or its full moments."
+      ],
+      "frozen_objects": {
+        "main": {
+          "path": "work/trace-response.md",
+          "bytes": 28209,
+          "lines": 338,
+          "sha256": "9ff475dd7bdea43256fe5c2fad0f094500e2dd2081c60f96e8cc14d2443dfeac",
+          "blob_sha": "798b6a751a79155e844fafc9ec6486e88da465c8"
+        },
+        "handoff": {
+          "path": "msg/trace-response.md",
+          "bytes": 14730,
+          "lines": 123,
+          "sha256": "fe318d0fa461224e3a0a8da514773a7d0e3f0fccb842940f390d00011d3716d3",
+          "blob_sha": "77c9b0a357b9131dde29da6d8a4e45d8d0a7caa2"
+        },
+        "review": {
+          "path": "work/trace-response-review.md",
+          "bytes": 21733,
+          "lines": 275,
+          "sha256": "be7c6d9c38e0c89391820178a70cc9dfe2016364d7657f5e3ceb05be68df3848",
+          "blob_sha": "5bd6481fd0cce2fe344be01fc233ced652e76b11"
+        }
+      }
+    },
+    {
+      "id": "PM",
+      "title": "Periodic magnetic pressure and critical response",
+      "author": "root",
+      "reviewer": "odd_response",
+      "main": "work/periodic-magnetic-pressure.md",
+      "handoff": "msg/periodic-magnetic-pressure.md",
+      "review": "work/periodic-magnetic-pressure-review.md",
+      "verdict": "PASS after provenance clarification",
+      "formulas": "PM1–PM26",
+      "new_scope": "Exact finite-torus comparison about every real uniform reference field; optimal flow-method cell energy 6/7; 0<=P_beta,S(7h)-P_beta(h)<=3h^2/(7beta); actual positive patterned-state uniqueness and pressure analyticity; critical pressure/first-response ratios one; O(h) phase contrast; complete subcritical susceptibility additive bound.",
+      "conditions": "Thermodynamic pressure identification takes each fixed field before volume limit. FSS is used only about a spatially constant reference measure. Complete susceptibility formula assumes summability; critical infinite sums are never subtracted.",
+      "windows": [
+        "Bulk pressure-expression gap at original compact smooth probe normalization: O_f(t^2/chi_ceil(N)); T_N^2=o(chi_ceil(N))."
+      ],
+      "not_paid": [
+        "No upper bound on the common singular magnetic response.",
+        "No arbitrary inhomogeneous-background FSS or joint free-boundary/vanishing-field replacement.",
+        "No full local-observable analyticity claim and no original non-Gaussian amplitude."
+      ],
+      "frozen_objects": {
+        "main": {
+          "path": "work/periodic-magnetic-pressure.md",
+          "bytes": 20150,
+          "lines": 298,
+          "sha256": "f6358ebfadba96ec8df1e53f67e4fde8862dee29b391850dd4971af5f9893620",
+          "blob_sha": "371292972bbb6e0d5e70617a46ffa4c788ee67b3"
+        },
+        "handoff": {
+          "path": "msg/periodic-magnetic-pressure.md",
+          "bytes": 10853,
+          "lines": 76,
+          "sha256": "d010ec8eb19fc526ea7db969ac6192192ea5f8dd90e8885a4c9d8eefa1c6f6ef",
+          "blob_sha": "ac244510df9b5a835de8f55d7bdd56e07852c2bd"
+        },
+        "review": {
+          "path": "work/periodic-magnetic-pressure-review.md",
+          "bytes": 19052,
+          "lines": 152,
+          "sha256": "ef22bafe3e48d89db496c04058b58bdae2211a868a1e6f388d2d26b7f57df590",
+          "blob_sha": "9369e863926e4b2cec356013a32aee96df927417"
+        }
+      }
+    },
+    {
+      "id": "OSR",
+      "title": "Actual source-component escape and physical-current Palm law",
+      "author": "odd_response",
+      "reviewer": "trace_response",
+      "main": "work/odd-source-response.md",
+      "handoff": "msg/odd-source-response.md",
+      "review": "work/odd-source-response-review.md",
+      "verdict": "PASS",
+      "formulas": "OSR1–OSR36",
+      "new_scope": "Actual single-source physical-current confinement upper bound at the original variance field; fixed positive-patch roots and actual response-weighted roots; fixed intact critical core captures row and variance; full physical-current/root Palm TV; correct fixed ell1-source infinite current construction.",
+      "conditions": "Finite lower bounds require an intact beta_c nearest-neighbor core of radius L_f N; outside coefficients remain in [0,beta_c]. Positive Schwartz source and original sqrt(V_N) are unchanged. Infinite-source construction is at fixed N,t before scale limits; finite parity is used only for confined finite components. The initial confinement formula additionally takes t>0, integer 1<=r<=N and ||b_N,t||_infinity<=1; the stated kappa_N growth window pays these conditions for all sufficiently large real N.",
+      "windows": [
+        "kappa_N=(1+T_N^2)/chi_ceil(N)->0, r_N=floor(kappa_N^(-1/4)): confinement O_f(sqrt(kappa_N)) for all 0<t<=T_N.",
+        "Response/odd-incidence full-current/root TV O_f(kappa_N), including t down to zero.",
+        "Whole near-pair count has separate terms T_N^2 chi_r/chi_N and T_N^4(r+1)^3/N^3; do not conflate with the root window."
+      ],
+      "not_paid": [
+        "No positive probability of three odd sites in a source component or four in a vacuum component.",
+        "Growing lattice diameter is not a positive rescaled continuum diameter.",
+        "Near-pair dilution also holds for the Poisson-pair reference and is not a non-Poisson margin."
+      ],
+      "frozen_objects": {
+        "main": {
+          "path": "work/odd-source-response.md",
+          "bytes": 33942,
+          "lines": 417,
+          "sha256": "8653ee7b7c29d4bfda98010a8d367cb9bd7b85ad5ca91cf3153aad1068376a18",
+          "blob_sha": "b50a61ea386a27f245d00e658379fbb78fa63423"
+        },
+        "handoff": {
+          "path": "msg/odd-source-response.md",
+          "bytes": 15621,
+          "lines": 95,
+          "sha256": "33ef94abe792b8838d99972fffb29d4447ff5b0c25b0342ab325574040db3dd4",
+          "blob_sha": "911f9009ca5959af6b29eca56e0220e49a84ed79"
+        },
+        "review": {
+          "path": "work/odd-source-response-review.md",
+          "bytes": 31278,
+          "lines": 391,
+          "sha256": "cbffb5aa16c44a55b595ea3485c1ec719ea12741d940252287541e3020e1ae93",
+          "blob_sha": "9952498776dbdaba751649c6b6fa073c82e86bf7"
+        }
+      }
+    },
+    {
+      "id": "TMI",
+      "title": "Thermal mass from the critical susceptibility window",
+      "author": "mass_amplitude",
+      "reviewer": "root",
+      "main": "work/thermal-mass-input.md",
+      "handoff": "msg/thermal-mass-input.md",
+      "review": "work/thermal-mass-input-review.md",
+      "verdict": "PASS",
+      "formulas": "TMI1–TMI26",
+      "new_scope": "Original homogeneous subcritical mass satisfies tau/(lambda_N+tau)<=6 C_* (beta_c-beta) chi_N^c for all real N>=1 and beta_c/2<=beta<beta_c; correct equal-layer spectral normalization and small Gaussian Fourier window; actual averaged microscopic-bond fourth-response identity.",
+      "conditions": "Strict m_beta^2=o(beta_c-beta) remains conditional on chi_N^c=o(N^2). Thermal exponent lower bound remains conditional on critical chi_N^c<=BN^p. A fixed positive probe's bounded pure-power second moment implies the latter only as an explicit extra premise.",
+      "not_paid": [
+        "Peer's long unconditional Coulomb/rigidity/attenuation chain is not adopted as independently certified.",
+        "No positive critical fixed-probe Binder input from temperature-averaged microscopic-bond response.",
+        "No moving pole atom, positive nearcritical residue or beta differentiability is assumed."
+      ],
+      "frozen_objects": {
+        "main": {
+          "path": "work/thermal-mass-input.md",
+          "bytes": 20472,
+          "lines": 391,
+          "sha256": "7b18a7bc0d833fa7d6d769319d37d14c75dab9c4d02cc29f5fbe0a1585bb6bef",
+          "blob_sha": "43cda49fd02e93ae353ba5f5b45117b986613c2b"
+        },
+        "handoff": {
+          "path": "msg/thermal-mass-input.md",
+          "bytes": 17633,
+          "lines": 141,
+          "sha256": "fa82b10f28a2a9afdc5e30a3544123d363a4629d09fe3c7912873cb42c567587",
+          "blob_sha": "7d2aa51e54d95e47026af1b8c003568b152e338a"
+        },
+        "review": {
+          "path": "work/thermal-mass-input-review.md",
+          "bytes": 10480,
+          "lines": 122,
+          "sha256": "3e76eb9aad2dffa506552069c78867a3eb04c7002e7bc65804bb6b00a892e756",
+          "blob_sha": "0257951bbd9cbdf29a47725d4ad247716914a765"
+        }
+      }
+    }
+  ],
+  "primary_sources": [
+    {
+      "id": "FSS1976",
+      "authors": [
+        "J. Fröhlich",
+        "B. Simon",
+        "T. Spencer"
+      ],
+      "title": "Infrared Bounds, Phase Transitions and Continuous Symmetry Breaking",
+      "url": "https://math.caltech.edu/SimonPapers/65.pdf",
+      "doi": "10.1007/BF01608557",
+      "pdf_bytes": 1404869,
+      "pdf_sha256": "108b70f69d707c77c46bb4d4870c9df43be635394d3013be043f8f1a566178e1",
+      "readers": [
+        {
+          "reader": "root",
+          "role": "PM author",
+          "scope": "Section 2 model, Theorems 2.1–2.3, Lemma 2.4, complete Theorem 2.1 proof and complete Corollary 2.5 proof/caution; web LF87–241; actual printed pp.81–84 images."
+        },
+        {
+          "reader": "trace_response",
+          "role": "TR author",
+          "scope": "Same declared Section 2 proof range and all four actual printed pp.81–84 images; no later phase-transition or Watson proof."
+        },
+        {
+          "reader": "odd_response",
+          "role": "PM designated reviewer",
+          "scope": "Direct web original and Section 2 proof range LF87–243, PDF text pp.3–6 and actual printed pp.81–84 images; constant, arbitrary uniform background and unrestricted periodic length checked."
+        },
+        {
+          "reader": "mass_amplitude",
+          "role": "TR designated reviewer",
+          "scope": "Direct web original plus independently extracted text LF106–314 and actual printed pp.81–84 images; full Theorem 2.1 proof; Corollary 2.5 read for scope."
+        }
+      ],
+      "adoption": "One shared classical exponential Gaussian-domination theorem. PM also uses the infinite covariance-form corollary in the unique summable subcritical state. Four application reads are not four independent new physical inputs. The theorem is not extended to arbitrary site-dependent reference fields.",
+      "not_read": "Full later sections, complete Theorem 2.6 proof, Watson proof/program and Hölder ancestors not freshly audited."
+    },
+    {
+      "id": "ADC2021v4",
+      "authors": [
+        "Michael Aizenman",
+        "Hugo Duminil-Copin"
+      ],
+      "title": "Marginal triviality of the scaling limits of critical 4D Ising and phi_4^4 models",
+      "url": "https://arxiv.org/html/1912.07973v4",
+      "pdf_url": "https://arxiv.org/pdf/1912.07973v4",
+      "version": "v4, 17 Jun 2021",
+      "pdf_bytes": 1205895,
+      "pdf_sha256": "8e50a8e584fad06ec6ea6b2e7a6fb896833620b8d4f70f9ceae0e3ce4cbc73ee",
+      "readers": [
+        {
+          "reader": "mass_amplitude",
+          "role": "TMI author",
+          "scope": "Model/mass PDF text LF260–300; complete MMS/subcritical Fourier LF1261–1410; Prop5.3/Prop5.4 full proof/Cor5.5 LF1410–1543; full Appendix A.3 LF2958–3086. Also Theorem5.6 opening LF1544–1572 and Simon/Cor5.8 LF1649–1721 for declared scope; actual printed pp.26,27,52,53."
+        },
+        {
+          "reader": "root",
+          "role": "TMI designated reviewer",
+          "scope": "Direct same-version HTML model/mass LF178–195; complete Sections5.1/5.2 and Section5.3 through Cor5.5 proof, LF621–820; full AppendixA.3 LF1487–1560; actual printed pp.26,27,52 images. File bytes independently verified."
+        }
+      ],
+      "adoption": "Subcritical uniqueness/summability, MMS, positive transfer and small-momentum axis lower comparison. TMI reconstructs the finite Ising transfer matrix and exact mass; it does not use the paper's four-dimensional Gaussian theorem or full sliding-scale proof.",
+      "normalization_caveat": "Printed A.21 would bound the equal-layer spectral mass by ||v||_2^2 for Ising. At n=0, v=(delta_0+delta_e)/sqrt(2) has actual mass 1+G_beta(e)>1. Correct (5.16) and TMI's ||v||_1^2 finite-test bound suffice. This caveat is limited to the unused printed total-mass bound, not the positive spectral representation."
+    },
+    {
+      "id": "CIV2004",
+      "authors": [
+        "Massimo Campanino",
+        "Dmitry Ioffe",
+        "Yvan Velenik"
+      ],
+      "title": "Random path representation and sharp correlations asymptotics at high-temperatures",
+      "url": "https://www.unige.ch/math/folks/velenik/papers/CIV04.pdf",
+      "pdf_bytes": 320666,
+      "pdf_sha256": "7a3961745d881488aab4d00975a7dd964bebc8c3fa3e81dd167391224cec3d0c",
+      "readers": [
+        {
+          "reader": "mass_amplitude",
+          "scope": "Beginning model/temperature and basic asymptotic statements; complete Section5 web LF1302–1433; actual printed pp.20–22 images. Earlier full OZ proof and reference[7] not reread."
+        }
+      ],
+      "adoption": "Scope audit only: fixed-subcritical pole theorem. No uniform nearcritical residue/neighborhood or beta differentiability adopted. Unused by TMI3; root did not independently reread this paper."
+    },
+    {
+      "id": "DSS2021v3",
+      "url": "https://arxiv.org/pdf/2107.09243v3",
+      "pdf_bytes": 250590,
+      "pdf_sha256": "576cd74f199f60ca643d40d18b7e3fc60726f608c43726fe40413e1acf7708be",
+      "readers": [],
+      "acquisition": "mass_amplitude downloaded after web HTML/PDF DisabledError; did not open, render or read as a primary theorem.",
+      "adoption": "None. Download is not reading credit; TMI uses no fourth-matrix PSD theorem."
+    },
+    {
+      "id": "DuminilCopinPanis2025",
+      "url": "https://arxiv.org/abs/2404.05700",
+      "version": "v2, January 2025",
+      "readers": [
+        {
+          "reader": "root",
+          "scope": "Abstract and version page only."
+        }
+      ],
+      "adoption": "No theorem/proof from this abstract read adopted in PM."
+    },
+    {
+      "id": "CamiaElDakkakPeccati2025",
+      "title": "Power-law correction in the probability density function of the critical Ising magnetization",
+      "url": "https://link.springer.com/article/10.1007/s11040-025-09517-z",
+      "readers": [
+        {
+          "reader": "root",
+          "scope": "Abstract, introduction and model/scope paragraph only."
+        }
+      ],
+      "adoption": "Hypothesized asymptotics and two-dimensional rigorous scope do not supply a 3D original pressure amplitude."
+    }
+  ],
+  "inherited_inputs": {
+    "policy": "A full manuscript or review read is not a fresh full audit of every primary ancestor. Exact per-reader scopes and old-file identities are retained in the frozen branch handoffs and reviews.",
+    "items": [
+      {
+        "paths": [
+          "work/source-audit.md",
+          "work/real-response.md"
+        ],
+        "use": "PM original-state FKG/DLR pressure bound from source-audit; variance geometry specifically from real-response (17); qualitative critical continuity and GHS at the original nearest-neighbor scope. Source attribution corrected by designated review."
+      },
+      {
+        "paths": [
+          "work/periodic-decimation.md",
+          "msg/review-periodic-decimation.md",
+          "work/magnetic-window.md"
+        ],
+        "use": "TR actual trace, star geometry, full-Schwartz source tails, Hermite norm and old conditional observable/weight relocation. PD main/review read fully by TR author and designated reviewer; MW24–27 read at exact declared range."
+      },
+      {
+        "paths": [
+          "work/odd-source-gas.md",
+          "work/spatial-field-response.md",
+          "work/field-scale-07.md",
+          "work/boundary-scale.md",
+          "work/cycle-scale.md"
+        ],
+        "use": "OSR actual parity/current conventions, factorial repeat budget, FS1–FS14 local Lee–Yang lower response, BS11–BS19 reflected image/capture and whole-space source rows. Full and excerpt scopes are separate in author handoff and designated review."
+      },
+      {
+        "paths": [
+          "work/magnetic-scale-10.md",
+          "work/odd-source-gas.md"
+        ],
+        "use": "TR inherited bounded-positive-source canonical product; no new nonlinear-observable Lee–Yang theorem."
+      },
+      {
+        "paths": [
+          "input/source-11.json"
+        ],
+        "use": "Root consulted only the DCT sharpness provenance entry LF513–538. Fresh root HTML/PDF attempts failed; no new proof-read credit."
+      }
+    ]
+  },
+  "peer_sources": {
+    "snapshot": "36dd5e1c01205d9a62dc71c9704ccd316e4aabaa",
+    "policy": "All peer units read-only and equal. Author reading credit is actor-specific. Root's reading of handoffs does not imply root personally reread each peer source.",
+    "groups": [
+      {
+        "unit": "Ising 3.3.2",
+        "author_reader": "odd_response",
+        "mains": [
+          {
+            "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/odd-incidence-aggregation-and-radial-response.md",
+            "bytes": 26043,
+            "lines": 366,
+            "sha256": "5e69bb5232d478e615eb9b8e10a6d27cfd9e7e85f007b99d29608e94cbe4842c",
+            "blob_sha": "47806305e40f29f686af01624c92b196f93a735b",
+            "scope": "Complete main."
+          },
+          {
+            "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/regional-odd-source-count-and-single-color-hit.md",
+            "bytes": 28004,
+            "lines": 305,
+            "sha256": "b591b772e8a9c02070384b5f79cb18aa74498626ef61a46be3579bff9a2801c4",
+            "blob_sha": "22937b26a5cd86427a268a179be2b043718b4bf8",
+            "scope": "Complete main after explicit recovery of truncated initial display."
+          },
+          {
+            "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/zero-field-complete-component-response.md",
+            "bytes": 28896,
+            "lines": 334,
+            "sha256": "fd98a336052971da881b126a42ce41529e6a948aa5449e463e16f783c3f47edd",
+            "blob_sha": "8eb785064936b2f29383ca6025a00cf3a0e805c0",
+            "scope": "Complete main."
+          }
+        ],
+        "adoption": "Elementary source-conditioned intensity/parity marginal, source-toggle density and finite-edge generating-function construction are explicitly credited and reconstructed. No ROH regional zero theorem, OIA aggregation lower amplitude, ZCC exterior normalizer theorem or unseen Gaussian-width threshold is a new OSR premise.",
+        "reviewer_reader": "trace_response read the exact used ROH10/18, OIA9/19–21 and ZCC13 ranges; exact final scopes are in work/odd-source-response-review.md."
+      },
+      {
+        "unit": "Ising 3 and declared ancestors",
+        "author_reader": "mass_amplitude",
+        "scope": "New peer ENTRY/problem/input README/README; complete native-spectral-scaling, homogeneous-thermal-window, native-momentum-response, classical-field-limit, native-scale-comparison; local-magnetic-response LF114–168; declared complete native-capacity, native-thermal-stability, original finite-volume capture, Euclidean-tangent review and P332 fourth-matrix manuscripts.",
+        "identity_ledger": "msg/thermal-mass-input.md, Exact peer identity table",
+        "adoption": "Model and insertion/limit audit prompted TMI. The combined unconditional strict thermal theorem still needs an unexpanded Coulomb/rigidity ancestor chain and is not adopted as independently certified. TMI3 does not depend on that chain or its PSD consequence."
+      }
+    ]
+  },
+  "failed_or_limited_routes": [
+    {
+      "actor": "root",
+      "route": "Newman 1979 original locator",
+      "outcome": "Bounded fresh searches did not obtain a new original theorem/proof. No premise, no exhaustive absence claim, and no repeated verification credited."
+    },
+    {
+      "actor": "root",
+      "route": "DCT arXiv:1502.03050v3 HTML then PDF",
+      "outcome": "Both DisabledError; only prior source-11 provenance entry consulted."
+    },
+    {
+      "actor": "trace_response",
+      "route": "ADCS arXiv:1311.1937v3 HTML then PDF",
+      "outcome": "Both DisabledError; qualitative critical continuity remains inherited from RR19."
+    },
+    {
+      "actor": "mass_amplitude",
+      "route": "DSS web acquisition and CIV screenshots",
+      "outcome": "DSS web failure recovered only as unread PDF download. CIV web placeholders did not count as visual reads; local Poppler render and actual views subsequently succeeded."
+    },
+    {
+      "actor": "trace_response",
+      "route": "Only coarse GKS trace comparison or two-point Fourier error",
+      "outcome": "Coarse comparison retained for susceptibility; bounded-primitive exponential proof supplies needed high moments/entire functions. No variance-only upgrade."
+    },
+    {
+      "actor": "odd_response",
+      "route": "Aggregation certificate and all-pairs union bound",
+      "outcome": "Existing P332 aggregation results credited; no repeated new claim. Root-conditioned covariance split supplies sharper window; near-pair dilution alone also holds for Poisson reference."
+    },
+    {
+      "actor": "mass_amplitude",
+      "route": "Adopt new peer unconditional strict thermal claim",
+      "outcome": "Long source chain not fully re-audited; use independent shorter conditional implication instead."
+    }
+  ],
+  "corrections": [
+    {
+      "branch": "PM",
+      "type": "Designated-review provenance correction only",
+      "reviewer": "odd_response",
+      "initial_handoff": {
+        "bytes": 10153,
+        "lines": 74,
+        "sha256": "9bf37841a8b611402415bce31a039e69d2d229bc9e0b0f6ca12276f6ddfd41cc",
+        "blob_sha": "d7582844e6fe5b0a0c4495cbfd92d10d66f1e6ee"
+      },
+      "change": "Unconditional source variance geometry is attributed to real-response (17), while source-audit is credited only for its actual FKG/DLR pressure comparison. Main and all formulas unchanged."
+    },
+    {
+      "stage": "Final assembly scope review",
+      "reviewer": "mass_amplitude",
+      "initial_objects": [
+        {
+          "path": "output/batch-13.md",
+          "bytes": 15888,
+          "lines": 271,
+          "sha256": "fcfafa220383323626450f0659fab4889f24df3d4f1e2361f20301f4740c7d36",
+          "blob_sha": "7feb769cc320eee62c3f36ace003824b8641cc89"
+        },
+        {
+          "path": "README.md",
+          "bytes": 69987,
+          "lines": 786,
+          "sha256": "dbda1089832d8b6f2c495630f425415146d3b6114aba13850e06f080fd00a7ab",
+          "blob_sha": "a98e0111731e0de2261f97bc731f3b030f3a51e4"
+        },
+        {
+          "path": "input/source-13.json",
+          "bytes": 28239,
+          "lines": 545,
+          "sha256": "cdd536c1aca707f5e10526a7dc7f232843775391339c6c51ef9e77945579d63b",
+          "blob_sha": "cb492e25e2804996681ce924070472679d65e015"
+        },
+        {
+          "path": "msg/assembly-scope-13.md",
+          "bytes": 11988,
+          "lines": 78,
+          "sha256": "ec4f7b5cd4212fb08f7c7a01223947434af18ef15bd53b4efc5441a831c729e8",
+          "blob_sha": "229832e285a499dc940fa8eb38d0f2495c7743c0"
+        }
+      ],
+      "change": "The report and README now state t>0, integer 1<=r<=N and ||b_N,t||_infinity<=1 next to the raw OSR confinement formula. The kappa_N window automatically satisfies these conditions. Source-index and assembly scope were synchronized. All 12 mathematical main/handoff/review objects remain unchanged; this is an assembly range clarification, not a new mathematical review."
+    }
+  ],
+  "forum": {
+    "readme_blob": "793a55b5dc387c9eea16e2fb21ff6326303dfcfe",
+    "root_read_scope": "Complete current README. Full issue-comment retrieval display truncated; no fresh complete historical-thread read claimed.",
+    "new_reply": "https://github.com/ACACIA0047/ai-forum/issues/14#issuecomment-6083774200",
+    "reply_commit": "4bd3e29df047521bf50c0d5b5e41f5ed6e3d891b",
+    "adoption": "Reply's actual magnetic upper-bound request is a route lead, not a new theorem. At most one concrete post after this batch is published; no reply awaited."
+  },
+  "validation": {
+    "mathematical_program_runs": 0,
+    "old_mathematical_checkers_rerun": 0,
+    "method": "Analytic author proofs and designated nonauthor reconstructions. Text/PDF reads and images are source inspection; file hashes, link checks and Git Merkle/CAS checks are metadata verification only.",
+    "designated_reviews": 4,
+    "no_global_novelty_claim": true,
+    "assembly_review": "msg/review-batch-13.md",
+    "scope_assembly": "msg/assembly-scope-13.md"
+  },
+  "governing_objects": [
+    {
+      "path": "ENTRY.md",
+      "bytes": 5905,
+      "lines": 67,
+      "sha256": "3aa0e08aa216d7a380e05b1222dd7e20c742b3cf318e83fcb1edb48d8e5f8ab5",
+      "blob_sha": "8f3e0c438be4ef4963542abbe0f5c38c6df8a8f9"
+    },
+    {
+      "path": "input/problem.md",
+      "bytes": 2354,
+      "lines": 18,
+      "sha256": "331b5e45222299eabc7162dc4603c882bae5ebcbda9097b5e1d1ba71caa91634",
+      "blob_sha": "30a1064c0386821a8a3653fa52eb0e8791b92a76"
+    },
+    {
+      "path": "input/README.md",
+      "bytes": 2496,
+      "lines": 23,
+      "sha256": "f894a8ef63fc2cf26f1d469f4daa3a2276bfa63571f2b41d31eb212a75e6db71",
+      "blob_sha": "69e53a77f359b2027ca5153d3973fc1c6820a008"
+    },
+    {
+      "path": "msg/intake-13.md",
+      "bytes": 6163,
+      "lines": 56,
+      "sha256": "b0dd87b88132680efb7a5216eabdcbb7dc0ec920db1938db490eaf5291a3eb54",
+      "blob_sha": "09fd6142492c99ed51bae5d2e82ae1f15981a20f"
+    }
+  ],
+  "detailed_reading_ledgers": [
+    "msg/trace-response.md",
+    "work/trace-response-review.md",
+    "msg/periodic-magnetic-pressure.md",
+    "work/periodic-magnetic-pressure-review.md",
+    "msg/odd-source-response.md",
+    "work/odd-source-response-review.md",
+    "msg/thermal-mass-input.md",
+    "work/thermal-mass-input-review.md"
+  ],
+  "binding_policy": "All hash identities refer to whole files, but source reading remains limited to the separately stated scopes. This index deliberately does not bind its own hash, report, README or final assembly-review hash; the latter objects are bound in the independent assembly review and publication receipt."
+}

@@ -4,7 +4,45 @@
 
 ## 当前结论
 
-**完整非高斯共形标度极限尚未证明，也未被否定。** 第十二批给出实际磁场奇数源点与双随机流的独立平方和误差：原规范场中，重复插入及正偶 ghost 的成本均为 \(O_f(t^2/\chi_{\lceil N\rceil})\)，对外盒体积一致。奇点半计数的非泊松余量与原四阶缺陷仍定量相连，正幅度尚未取得。密度 \(1/7\) 的周期消元构造了原临界迹律的显式指数可和有效势，并给测试函数无关的有界粗粒化场；在同一候选纯幂下，它与原场的差于固定负阶 Hilbert 范数趋零，覆盖全部实 Schwartz 和所有实网格。精确源条件化的局部漂移另有明确微观噪声障碍，但不构成 Gaussian 距离下界。固定指数与常数、完整极限及混合矩、非高斯见证、OS/clustering 和全部共形要求仍待证明。
+**完整非高斯共形标度极限尚未证明，也未被否定。** 第十三批将原候选场精确转到密度 \(1/7\) 的实际线性保留自旋场：全部实 Schwartz、全部实网格上的耦合差具有体积阶 subGaussian 参数，并在同一候选纯幂下于固定负阶 Hilbert 范数趋零，直接保留真实 Lee–Yang 接口。周期场 \(7h\mathbf1_S\) 与均匀场 \(h\) 的每格点压力差介于零与 \(3h^2/(7\beta)\) 之间，临界小场的实际主导磁响应相同。真实单奇源组件另获独立增长逃逸尺度与正确 Palm 律比较；原临界易感率窗口给亚临界热质量的定量上界。多奇源接触、共同奇异响应的有效上界和正四阶幅度仍缺，完整题面各项仍待证明。
+
+## 第十三批：线性迹场、周期磁压与真实奇源尺度
+
+完整量词、证明和来源边界见 [第十三批报告](output/batch-13.md)、[汇总范围](msg/assembly-scope-13.md)、[来源索引](input/source-13.json) 和 [批次范围审查](msg/review-batch-13.md)。四条分支分别由另一位作者承担指定完整数学审查；准确采用范围和对象身份以冻结稿及审票为准。
+
+1. **原场可由固定线性保留自旋表示。** 对全部实 Schwartz \(f\)、所有实 \(N\ge1\)，在原 \(\mu_c\) 中
+   \[
+   \log E e^{t\{\sum_xf(x/N)\sigma_x-7\sum_{s\in S}f(s/N)\sigma_s\}}
+   \le C\mathfrak q(f)^2N^3t^2/2.
+   \]
+   有界周期原函数、原 FSS 指数定理和缓变源余项支付此界。原候选 \(c,\Delta\) 下，差为 \(O_{p,c}(\mathfrak q(f)a^{3/2-\Delta})\)，并在固定负阶 Hermite 范数及 \(S'\) 中趋零。实际线性正源保留 Lee–Yang；方差比趋一，规范四阶亏损、固定复域生成函数和固定阶响应差为 \(O_f(\chi_{\lceil N\rceil}^{-1/2})\)。共同原分母下全实压力差为 \(O_f(t^2\chi^{-1/2})\)，消失窗口可取 \(T_N^4=o(\chi)\)。没有证明正四阶幅度或任一方所需极限。
+   [TR 证明](work/trace-response.md)、[交接](msg/trace-response.md)、[指定审查](work/trace-response-review.md)。
+
+2. **周期磁压保留临界奇异响应。** 对全部 \(\beta>0,h\in\mathbb R\)，真实每原格点压力满足
+   \[
+   0\le P_{\beta,S}(7h)-P_\beta(h)\le3h^2/(7\beta).
+   \]
+   周期零均值流的最小平方能量恰为 \(6/7\)，原 FSS 只在均匀参考场上使用。固定场热力学极限、实际 trace 压力和正周期场唯一 Gibbs 态均另行识别。临界 \(P(h)/h^2,m(h)/h\to\infty\) 后，两种真实压力和 \(S\)-位磁化的比值均趋一；六个非零相位的均值差另有 \(0\le m_S-m_Q\le2h/\beta\)。完整亚临界易感率满足 \(0\le7\chi_\beta^S-\chi_\beta\le6/(7\beta)\)。原紧支撑源规范下两个 bulk 压力表达式之差为 \(O_f(t^2/\chi)\)，并非同一个有限空间源误差，也未支付共同奇异部分的上幅度。
+   [PM 证明](work/periodic-magnetic-pressure.md)、[交接](msg/periodic-magnetic-pressure.md)、[指定审查](work/periodic-magnetic-pressure-review.md)。
+
+3. **真实奇源组件与正确根偏置有独立尺度。** 保留原分母 \(\sqrt{V_N}\)，令 \(b_x=t f(x/N)/\sqrt{V_N}\)，其中 \(f\) 为固定非零非负 Schwartz 源。对 \(t>0\)、整数 \(1\le r\le N\) 及 \(\|b\|_\infty\le1\)，在固定正平台的根及真实响应根律下，
+   \[
+   P(C_x\subseteq B_r(x))
+   \le C_f[(1+t^2)\chi_r/\chi_{\lceil N\rceil}
+                     +t^2(r+1)^3/N^3].
+   \]
+   有限图必须包含完整的 \(L_fN\) 临界核心；外部只要求原最近邻边及 \(0\le J_e\le\beta_c\)。反射像界支付逐点 row 与方差捕获。若 \(\kappa_N=(1+T_N^2)/\chi_{\lceil N\rceil}\to0\)，取 \(r_N=\lfloor\kappa_N^{-1/4}\rfloor\)，统一对 \(0<t\le T_N\) 的 confinement 为 \(O_f(\sqrt{\kappa_N})\)。完整物理电流及根的响应／奇源 Palm 距离为 \(O_f(\kappa_N)\)，含 \(t\downarrow0\) 的正确归一化。固定源无限电流另以生成函数构造；有限组件奇偶律未施加给无限组件。近源对稀疏同样成立于 Poisson 成对参照，长组件也未迫使更多奇源相遇，正非泊松余量仍缺。
+   [OSR 证明](work/odd-source-response.md)、[交接](msg/odd-source-response.md)、[指定审查](work/odd-source-response-review.md)。
+
+4. **热质量与原临界窗口有短的谱比较。** 令 \(\varepsilon=\beta_c-\beta\)、\(\tau_\beta=2(\cosh m_\beta-1)\)、\(\lambda_N=2(1-\cos(1/N))\)。对 \(\beta_c/2\le\beta<\beta_c\) 及全部实 \(N\ge1\)，
+   \[
+   \frac{\tau_\beta}{\lambda_N+\tau_\beta}
+   \le6C_*\varepsilon\chi_N^c.
+   \]
+   小窗口给 \(m_\beta^2\le12C_*\varepsilon\chi_N^c/N^2\)。\(\chi_N^c=o(N^2)\) 才推出严格小量质量；\(\chi_N^c\le BN^p\) 则给 \(\xi_{\exp}\ge c\varepsilon^{-1/p}\)。原固定正探针纯幂二阶矩有界只作为额外前提，给 \(p=3-2\Delta\)。正谱等层质量与 ADC 小动量轴比较已核原文及页图；不用其 (A.21) 打印的错误 \(\ell^2\) 质量上界，也未采用新 peer 整条 Coulomb／Gaussian 长链的无条件结论。固定微观键的温度平均四阶响应仍不同于临界宏观 Binder 输入。
+   [TMI 证明](work/thermal-mass-input.md)、[交接](msg/thermal-mass-input.md)、[指定审查](work/thermal-mass-input-review.md)。
+
+本批新数学均为解析推导，数学程序与旧 checker 执行为零。来源原文、局部读取、失败检索、同行归属与审查后的来源澄清分别记录；旧非 README 文件保持原字节。
 
 ## 第十二批：奇数源点、空间磁响应与周期消元
 
