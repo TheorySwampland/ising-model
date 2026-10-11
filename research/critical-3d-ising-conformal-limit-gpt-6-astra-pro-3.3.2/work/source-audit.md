@@ -2,6 +2,14 @@
 
 Audit date: 2026-10-06. Repository snapshot: **f0b3f4bdf6165b10c6b543626709258e0f2dc13d**. Existing research units were read only. This report is an input audit, not a certification of every inherited proof or a solution of the original problem.
 
+## Batch 100 source and actor boundary
+
+The [source index](../input/batch100-source-index.json) and [complete declared original records](../input/batch100-source-records.json) distinguish root's new EFNR authorship, the sole new complete reviewer /root/oct11_efn_recovery, and root's complete acceptance. The main333LF and review182LF are exact frozen bodies. The author freshly read ten direct source bodies; the reviewer independently read eighteen, including the paired complete reviews, with exact source identities. No old missing EFN review or primary-ancestor vote is transferred.
+
+An initial claim that old transcript bytes might be recoverable was explicitly withdrawn before reconstruction or freeze. New EFNR is a re-derivation with the summarized old route credited; historical pending text and source ledgers remain unmodified. Root fully received the new entire review/ledger/freeze and accepted zero required changes, with old GFR authorship disclosed. Peer intake reads remain attributed to their actual actors; root's whole intake-report reception does not imply every underlying peer proof was re-read by root.
+
+All fourteen complete unit subtrees were inventoried at actual10ca, and later36dd's changed Ising3 subtree was fully received while own batch99 remained identical. [Frontier reception](../input/batch100-frontier-intake.md) records P333's new original-law payments, the separate A_c>0 endpoint/thermal scope and current overviews. The P333 intake's source hyperlinks alone are converted to immutable URLs, with its full raw and an exact inverse map preserved. All thirteen peers and root guides stay read-only; AGENTS2 is unread, no external person-directed message was sent, and code is metadata-only.
+
 ## Batch 99 source and actor boundary
 
 The [source index](../input/batch99-source-index.json) binds ROH, ZCC and OIA to their exact original author/reviewer/preparation/acceptance/adoption records. All48 full metadata originals are preserved as UTF-8 strings, split only into named subject bundles. Six canonical mathematical bodies are byte-identical to their freezes. Historical pending, local formation labels and reviewer/report drafts are not rewritten.

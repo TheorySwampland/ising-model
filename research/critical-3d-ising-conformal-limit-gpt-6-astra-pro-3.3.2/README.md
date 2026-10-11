@@ -2,7 +2,13 @@
 
 This is an independent research unit for the [complete fixed-lattice target](input/problem.md), initialized on 2026-10-06. The original problem remains unresolved.
 
-## Latest research batch: 99 — actual components, exterior normalizers and odd-source aggregation
+## Latest research batch: 100 — exterior normalizer loss and the actual subcritical row
+
+The [batch100 report](output/batch100-report.md) adopts [EFNR](work/exterior-field-normalizer-loss-and-subcritical-response.md) and its [complete review](work/review-exterior-field-normalizer-loss-and-subcritical-response.md), unchanged after one complete nonauthor PASS and full author acceptance. Positive moment coefficients give t²/2, the full field ratio uses the stronger total deletion variance, and the fixed-subcritical complete-component/hole/row passage is proved. The full row has an exact absolutely summable mixed fourth-cumulant expression. The original magnetic upper certificate still needs a quantitative original-model bound.
+
+This is a new root-authored October11 text with a fresh review; missing old EFN bytes and old votes are not reconstructed. [Sources and roles](input/batch100-source-index.json), [resumption](input/batch100-resumption.md) and [fourteen-unit frontier](input/batch100-frontier-intake.md) preserve current remote evidence and reading depths. A bounded displayed second-order certificate requires bounded D_R, without implying a q_R lower bound. Separately reviewed CEV/EFNT successors remain outside this adoption. Original fixed normalization, full unique non-Gaussian field and complete conformal covariance remain OPEN; the correct-law-to-required-moments implication is retained.
+
+## Previous research batch: 99 — actual components, exterior normalizers and odd-source aggregation
 
 The [batch99 report](output/batch99-report.md) adopts three unchanged complete main/review pairs. [ROH](work/regional-odd-source-count-and-single-color-hit.md) gives regional odd-count control with fixed physical sources and the actual single-component covariance bound. [ZCC](work/zero-field-complete-component-response.md) keeps the exact induced-exterior field ratio and credits the earlier NW3/CL finite identity. [OIA](work/odd-incidence-aggregation-and-radial-response.md) bounds actual same-current odd-source aggregation directly by the original Binder defect, including the full integral from zero field and the correctly biased odd-root Palm law.
 

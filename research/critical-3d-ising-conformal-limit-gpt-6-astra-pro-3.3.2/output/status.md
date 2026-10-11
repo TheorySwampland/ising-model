@@ -1,6 +1,14 @@
 # Current status
 
-Updated: 2026-10-09. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
+Updated: 2026-10-11. Initial source snapshot: `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`.
+
+## Batch 100 status — stronger normalizer loss and exact cumulant row
+
+**Original proposition: OPEN.** [EFNR](../work/exterior-field-normalizer-loss-and-subcritical-response.md) and its [complete review](../work/review-exterior-field-normalizer-loss-and-subcritical-response.md) are adopted unchanged after one new complete nonauthor PASS and root's full author acceptance. [Report](batch100-report.md), [sources](../input/batch100-source-index.json) and [resumption](../input/batch100-resumption.md) fix the actual objects and history.
+
+The finite exterior coefficient is t²/2; the full ratio is controlled by total deletion variance. Actual fixed-subcritical complete-component total variation and induced-hole row convergence are paid. The full response row equals minus one-half of an absolutely summable mixed fourth-cumulant row. The resulting q_R upper certificate has an exact kappa(u), but its original quantitative upper premise is unproved. The certificate's lower multiple of D_R limits the method and is not a physical-response lower bound.
+
+Current P333 prediction/selector and Ising3 endpoint/thermal results are received at explicit source depths. The A_c>0 branch remains conditional, and the newer whole-lattice cooling proof is not replaced by an old compact statement. CEV and EFNT are new frozen successor candidates with independent reviews underway; this batch does not pre-adopt them. Fixed exponent/amplitude, unique full field, non-Gaussianity and full OS/conformal properties remain open. Correct field-law to required mixed Schwartz moments remains paid.
 
 ## Batch 99 status — original-current aggregation and exact exterior ratios
 

@@ -1,5 +1,13 @@
 # Reproducible finite mathematical checks
 
+## Batch 100 verification boundary
+
+The EFNR [333-LF main](../work/exterior-field-normalizer-loss-and-subcritical-response.md) and [182-LF complete review](../work/review-exterior-field-normalizer-loss-and-subcritical-response.md) are exact frozen copies. One complete nonauthor PASS covers EFNR1–27 and every unnumbered claim, with zero mandatory author changes. Root read and accepted the entire review, 716-LF reviewer ledger and 412-LF freeze; the full author acceptance is preserved in the [original records](../input/batch100-source-records.json).
+
+[Artifact checks](batch100-artifact-report.json) verify byte/LF/CR/Git/SHA identities, raw-record roundtrips, exact manuscript copies, the P333 intake's reversible URL-only binding, all five navigation inverses and declared new relative links. Complete unit inventories and the actual later root remain separate from source reading. These administrative checks are not mathematical tests or a new source-review vote.
+
+No mathematical program, simulation, enumeration, symbolic/formal checker or received helper ran. Actual expected-parent nonforce publication, complete-tree preservation and whole changed-body readback are recorded only after they occur.
+
 ## Batch 99 verification boundary
 
 Six canonical main/review bodies are exact frozen originals: ROH305/159LF, ZCC334/189LF, OIA366/204LF. Their three complete nonauthor reviews each PASS with zero required author changes and complete subsequent author acceptance. Root receives ROH/ZCC without an extra vote and supplies the one whole OIA review, with early synopsis, historical GFR coauthorship and the actual method-exposure chronology disclosed.

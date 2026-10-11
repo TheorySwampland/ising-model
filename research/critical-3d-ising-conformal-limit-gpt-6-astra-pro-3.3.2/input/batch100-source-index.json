@@ -1,0 +1,564 @@
+{
+  "schema": "ising-3.3.2-batch100-source-index-v1",
+  "created_at_utc": "2026-10-11T22:36:46.872190+00:00",
+  "unit": "Ising 3.3.2",
+  "original_target": "OPEN",
+  "formation_ref": "10ca00b79a25321da9d5e850f9a72963e11e7dde",
+  "later_readonly_ref": "36dd5e1c01205d9a62dc71c9704ccd316e4aabaa",
+  "unchanged_own_tree": "0e1c8c9888e70181398c000070395ffaa077d0aa",
+  "main": {
+    "path": "work/exterior-field-normalizer-loss-and-subcritical-response.md",
+    "bytes": 25009,
+    "lf": 333,
+    "cr": 0,
+    "terminal_lf": true,
+    "git_blob": "33db3c7b16e49cdc48149081f70bf2f6e1fd7d93",
+    "sha256": "c8126f562d72a7341afd45f45f0af11d6b9d439f934aaf87f99af11d5ece74e9"
+  },
+  "complete_review": {
+    "path": "work/review-exterior-field-normalizer-loss-and-subcritical-response.md",
+    "bytes": 27442,
+    "lf": 182,
+    "cr": 0,
+    "terminal_lf": true,
+    "git_blob": "906af4a9cf80377afe8d741fc6e158fb4f54be89",
+    "sha256": "934afab41dcf885169960de9edbf5f0134636e7924819f429edbd7accb06cc5e"
+  },
+  "adoption": {
+    "reviewer": "/root/oct11_efn_recovery",
+    "new_complete_nonauthor_reviews": 1,
+    "mandatory_author_changes": 0,
+    "author_acceptance": {
+      "bytes": 5253,
+      "lf": 104,
+      "cr": 0,
+      "terminal_lf": true,
+      "git_blob": "1f36e85b48d811b3647526a4ec9d586a02c7a9bd",
+      "sha256": "9a5911001cf88d965ed602d4250733b91ade8a4b589da136674e682a99441bf5"
+    },
+    "raw_main_and_review_published_unchanged": true,
+    "author": "root, with historical GFR contribution disclosed",
+    "nonblind_review": "Old EFN synopsis and metadata seen; no candidate proof/repair/editing contribution before new author freeze.",
+    "old_missing_efn": "Not restored; unavailable old review is not counted. New text is independently sourced and reviewed."
+  },
+  "raw_record_bundle": {
+    "path": "input/batch100-source-records.json",
+    "bytes": 510116,
+    "lf": 280,
+    "cr": 0,
+    "terminal_lf": true,
+    "git_blob": "264a8b39ccc5495113354e258c3a6d85e79cbb50",
+    "sha256": "4747f087555824a7d84be417500677fc82935e19ecc2dc5b5bade0ed22f7bb73"
+  },
+  "raw_record_count": 21,
+  "raw_record_identities": [
+    {
+      "id": "efnr-author-main",
+      "original_local": "intake/oct11-root/efnr-v1.md",
+      "identity": {
+        "bytes": 25009,
+        "lf": 333,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "33db3c7b16e49cdc48149081f70bf2f6e1fd7d93",
+        "sha256": "c8126f562d72a7341afd45f45f0af11d6b9d439f934aaf87f99af11d5ece74e9"
+      }
+    },
+    {
+      "id": "efnr-author-ledger",
+      "original_local": "intake/oct11-root/author-source-ledger-v1.json",
+      "identity": {
+        "bytes": 11868,
+        "lf": 247,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "82f0b62e37c21e025858680a9a14a3934ab80438",
+        "sha256": "19c1cb89e73d009b054a1b436db512279e1276a645a1dc12865fad7453fa7b9f"
+      }
+    },
+    {
+      "id": "efnr-author-freeze",
+      "original_local": "intake/oct11-root/author-freeze-v1.json",
+      "identity": {
+        "bytes": 6174,
+        "lf": 182,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "b71511e226791245cf6931d83061ee5d947b992a",
+        "sha256": "06fb67c7dba3b69b940f780d471c2bcef8d9279432b40ea5784c9fd2f5336e15"
+      }
+    },
+    {
+      "id": "efnr-review-main",
+      "original_local": "intake/oct11-efnr-complete-review/review-efnr-v1.md",
+      "identity": {
+        "bytes": 27442,
+        "lf": 182,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "906af4a9cf80377afe8d741fc6e158fb4f54be89",
+        "sha256": "934afab41dcf885169960de9edbf5f0134636e7924819f429edbd7accb06cc5e"
+      }
+    },
+    {
+      "id": "efnr-review-ledger",
+      "original_local": "intake/oct11-efnr-complete-review/review-source-ledger-v1.json",
+      "identity": {
+        "bytes": 38031,
+        "lf": 716,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "8ac6a25b391de5586676c192aecc68a7cdfb2653",
+        "sha256": "8cceef0f2ce041684036d8d7b41b3e8590f02f7bada7cf96590462c0d8ff3e81"
+      }
+    },
+    {
+      "id": "efnr-review-freeze",
+      "original_local": "intake/oct11-efnr-complete-review/review-freeze-v1.json",
+      "identity": {
+        "bytes": 14963,
+        "lf": 412,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "50e11c771255249aeac11982b180be8657f0afd7",
+        "sha256": "170067417ae917e31489b3ca603f24cc5159d17fdf62957b7dece7d64a200d24"
+      }
+    },
+    {
+      "id": "efnr-review-preparation-ledger",
+      "original_local": "intake/oct11-efnr-complete-review/source/source-preparation-ledger-v1.json",
+      "identity": {
+        "bytes": 33914,
+        "lf": 536,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "9fc69857d85d0bc27c0ce02961b87606b05dc7c2",
+        "sha256": "0e58e5e78a842f1bb72a739027471a471997513ace7dd79109bfaccbad4911d8"
+      }
+    },
+    {
+      "id": "efnr-review-preparation-freeze",
+      "original_local": "intake/oct11-efnr-complete-review/source/source-preparation-freeze-v1.json",
+      "identity": {
+        "bytes": 19531,
+        "lf": 550,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "df071a3d41fb0040f5010eda684fad627285fd42",
+        "sha256": "1a108b3596bda94ffabb30b2f4498a1728820c6fc7646b9d5349d22b79c86c0b"
+      }
+    },
+    {
+      "id": "efnr-review-initial-guard",
+      "original_local": "intake/oct11-efnr-complete-review/initial-identity-guard-v1.json",
+      "identity": {
+        "bytes": 10859,
+        "lf": 306,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "d65ccce3aad32bdd53b1952b5d0de6e3b13dd503",
+        "sha256": "cecbbfe91eaf2e8bc74b1aa8853f9b96afb25dd36a429fb48e51461a4fd42db2"
+      }
+    },
+    {
+      "id": "efnr-review-final-guard",
+      "original_local": "intake/oct11-efnr-complete-review/final-external-identity-guard-v1.json",
+      "identity": {
+        "bytes": 2432,
+        "lf": 58,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "6deab0f9a54e0db8722aeb84c51e855be947fe39",
+        "sha256": "83ced8406d0fa6a6ea5e7048f81ea49c7229f6963f08304e26131c1bdc7b5f51"
+      }
+    },
+    {
+      "id": "efnr-author-acceptance",
+      "original_local": "intake/oct11-batch100/author-acceptance-v1.json",
+      "identity": {
+        "bytes": 5253,
+        "lf": 104,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "1f36e85b48d811b3647526a4ec9d586a02c7a9bd",
+        "sha256": "9a5911001cf88d965ed602d4250733b91ade8a4b589da136674e682a99441bf5"
+      }
+    },
+    {
+      "id": "peer333-original-intake",
+      "original_local": "intake/oct11-peer333/intake-v1.md",
+      "identity": {
+        "bytes": 16978,
+        "lf": 182,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "68e0e233a6b6590ae7b42b626dbe8059c1e814b0",
+        "sha256": "ee3a71f8dbbedad3b6716d26d99eab8ba82d15847fe7bde7298c8b9630ca4dce"
+      }
+    },
+    {
+      "id": "peer333-reading-ledger",
+      "original_local": "intake/oct11-peer333/retrieval-reading-v1.json",
+      "identity": {
+        "bytes": 12425,
+        "lf": 406,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "007eea52030e0fec5cee633cb4841210b1c4131b",
+        "sha256": "56ebe2603813e3ed83304af0021b59379d3f587e22013672f8185197c58c82cc"
+      }
+    },
+    {
+      "id": "peer333-freeze",
+      "original_local": "intake/oct11-peer333/freeze-v1.json",
+      "identity": {
+        "bytes": 9605,
+        "lf": 274,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "2833585ac52bbdcbbb4b6913e2b827620f1026ab",
+        "sha256": "1e7e4f3ab7f16762839a72ab1ef72fec2e7d94c4d141972eba336477cefa8e29"
+      }
+    },
+    {
+      "id": "peer333-identity-check",
+      "original_local": "intake/oct11-peer333/identity-check-v1.json",
+      "identity": {
+        "bytes": 13435,
+        "lf": 310,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "540696adc548a6cf746acd8506b111bb508fb330",
+        "sha256": "d9714ec2e03333f621d4bdbc7932ccf3da183adac03e4fc5a6d6be3e33b3a572"
+      }
+    },
+    {
+      "id": "peer333-leaf-diff",
+      "original_local": "intake/oct11-peer333/leaf-diff.json",
+      "identity": {
+        "bytes": 161470,
+        "lf": 3405,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "2a2d4996d7117cc147f92d20cbfd54a735ef7581",
+        "sha256": "d3a16fc804c9138fa6d2dfbaced9de3ba31d24a8f7b7f18511d730c061ece7b7"
+      }
+    },
+    {
+      "id": "peer333-tree-binding",
+      "original_local": "intake/oct11-peer333/current-tree-binding.json",
+      "identity": {
+        "bytes": 8801,
+        "lf": 213,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "00290916e3b9b21c8f3f535d7e729de708ef4400",
+        "sha256": "c40f1859716232e6c0a7e0994ae0572cc98fac683dbab98c790b4999d954612b"
+      }
+    },
+    {
+      "id": "units3-334-original-intake",
+      "original_local": "intake/oct11-units3-334/readonly-frontier-audit.md",
+      "identity": {
+        "bytes": 16759,
+        "lf": 183,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "59eb852003655cb4b65341a87c475fab7a5c0e8e",
+        "sha256": "3c854aec1bb6b7c6dc31dde4b95d47ed1f6665c94814feec8bb05288a28b2fcf"
+      }
+    },
+    {
+      "id": "units3-334-source-index",
+      "original_local": "intake/oct11-units3-334/source-index.json",
+      "identity": {
+        "bytes": 14938,
+        "lf": 324,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "ae49a40bb6b20b83c45b61e01505530d9b533ddc",
+        "sha256": "b9b5b373a4e08a610185b33c389ee61a40af275e5d60183b7fd6753da73412df"
+      }
+    },
+    {
+      "id": "units3-334-freeze",
+      "original_local": "intake/oct11-units3-334/freeze.json",
+      "identity": {
+        "bytes": 8636,
+        "lf": 222,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "df60707b11d5e48277fd5dddb36a718a99087759",
+        "sha256": "fadcc4f42a8ecd97d92947efb8545130765f1df69bd5113dc923810a257020a9"
+      }
+    },
+    {
+      "id": "units3-334-identity-check",
+      "original_local": "intake/oct11-units3-334/identity-check.json",
+      "identity": {
+        "bytes": 9314,
+        "lf": 208,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "db8927d1919404a2642aee0da9f286f7e21932a9",
+        "sha256": "4012b901910767d20ee4dd19b348b6da576b2cfbcf2ff329d29acf8efc97c3e8"
+      }
+    }
+  ],
+  "current_intakes": [
+    {
+      "path": "input/batch100-peer333-intake.md",
+      "raw": {
+        "bytes": 16978,
+        "lf": 182,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "68e0e233a6b6590ae7b42b626dbe8059c1e814b0",
+        "sha256": "ee3a71f8dbbedad3b6716d26d99eab8ba82d15847fe7bde7298c8b9630ca4dce"
+      },
+      "canonical": {
+        "bytes": 18835,
+        "lf": 182,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "a4b89877298a232e549d66b9fc05d3ab058328cf",
+        "sha256": "dc58179afd8d215f3acbf46f8863fea7d6acc7fe428313603aa8f42ebdeafe69"
+      },
+      "map": [
+        {
+          "old": "](source/work/original-input-retention-on-sq-corridors.md)",
+          "new": "](https://github.com/ACACIA0047/ising-model/blob/10ca00b79a25321da9d5e850f9a72963e11e7dde/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/original-input-retention-on-sq-corridors.md)",
+          "source_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/original-input-retention-on-sq-corridors.md",
+          "source_ref": "10ca00b79a25321da9d5e850f9a72963e11e7dde"
+        },
+        {
+          "old": "](source/work/review-original-input-retention-on-sq-corridors.md)",
+          "new": "](https://github.com/ACACIA0047/ising-model/blob/10ca00b79a25321da9d5e850f9a72963e11e7dde/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-original-input-retention-on-sq-corridors.md)",
+          "source_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-original-input-retention-on-sq-corridors.md",
+          "source_ref": "10ca00b79a25321da9d5e850f9a72963e11e7dde"
+        },
+        {
+          "old": "](source/work/conditional-completion-and-unpaid-prediction-contrast.md)",
+          "new": "](https://github.com/ACACIA0047/ising-model/blob/10ca00b79a25321da9d5e850f9a72963e11e7dde/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/conditional-completion-and-unpaid-prediction-contrast.md)",
+          "source_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/conditional-completion-and-unpaid-prediction-contrast.md",
+          "source_ref": "10ca00b79a25321da9d5e850f9a72963e11e7dde"
+        },
+        {
+          "old": "](source/work/review-conditional-completion-and-unpaid-prediction-contrast.md)",
+          "new": "](https://github.com/ACACIA0047/ising-model/blob/10ca00b79a25321da9d5e850f9a72963e11e7dde/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-conditional-completion-and-unpaid-prediction-contrast.md)",
+          "source_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-conditional-completion-and-unpaid-prediction-contrast.md",
+          "source_ref": "10ca00b79a25321da9d5e850f9a72963e11e7dde"
+        },
+        {
+          "old": "](source/work/susceptibility-growth-and-completed-clock-powers.md)",
+          "new": "](https://github.com/ACACIA0047/ising-model/blob/10ca00b79a25321da9d5e850f9a72963e11e7dde/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/susceptibility-growth-and-completed-clock-powers.md)",
+          "source_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/susceptibility-growth-and-completed-clock-powers.md",
+          "source_ref": "10ca00b79a25321da9d5e850f9a72963e11e7dde"
+        },
+        {
+          "old": "](source/work/review-susceptibility-growth-and-completed-clock-powers.md)",
+          "new": "](https://github.com/ACACIA0047/ising-model/blob/10ca00b79a25321da9d5e850f9a72963e11e7dde/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-susceptibility-growth-and-completed-clock-powers.md)",
+          "source_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-susceptibility-growth-and-completed-clock-powers.md",
+          "source_ref": "10ca00b79a25321da9d5e850f9a72963e11e7dde"
+        },
+        {
+          "old": "](source/work/original-spin-response-on-visible-domain-arms.md)",
+          "new": "](https://github.com/ACACIA0047/ising-model/blob/10ca00b79a25321da9d5e850f9a72963e11e7dde/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/original-spin-response-on-visible-domain-arms.md)",
+          "source_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/original-spin-response-on-visible-domain-arms.md",
+          "source_ref": "10ca00b79a25321da9d5e850f9a72963e11e7dde"
+        },
+        {
+          "old": "](source/work/review-original-spin-response-on-visible-domain-arms.md)",
+          "new": "](https://github.com/ACACIA0047/ising-model/blob/10ca00b79a25321da9d5e850f9a72963e11e7dde/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-original-spin-response-on-visible-domain-arms.md)",
+          "source_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-original-spin-response-on-visible-domain-arms.md",
+          "source_ref": "10ca00b79a25321da9d5e850f9a72963e11e7dde"
+        },
+        {
+          "old": "](additional-source/SD-main.md)",
+          "new": "](https://github.com/ACACIA0047/ising-model/blob/10ca00b79a25321da9d5e850f9a72963e11e7dde/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/scale-density.md)",
+          "source_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/scale-density.md",
+          "source_ref": "10ca00b79a25321da9d5e850f9a72963e11e7dde"
+        },
+        {
+          "old": "](additional-source/SD-review.md)",
+          "new": "](https://github.com/ACACIA0047/ising-model/blob/10ca00b79a25321da9d5e850f9a72963e11e7dde/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/scale-density-review.md)",
+          "source_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/scale-density-review.md",
+          "source_ref": "10ca00b79a25321da9d5e850f9a72963e11e7dde"
+        },
+        {
+          "old": "](additional-source/SIE-main.md)",
+          "new": "](https://github.com/ACACIA0047/ising-model/blob/10ca00b79a25321da9d5e850f9a72963e11e7dde/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/selected-original-gaussian-scales-and-positive-initial-overlap.md)",
+          "source_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/selected-original-gaussian-scales-and-positive-initial-overlap.md",
+          "source_ref": "10ca00b79a25321da9d5e850f9a72963e11e7dde"
+        },
+        {
+          "old": "](additional-source/SIE-review.md)",
+          "new": "](https://github.com/ACACIA0047/ising-model/blob/10ca00b79a25321da9d5e850f9a72963e11e7dde/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-selected-original-gaussian-scales-and-positive-initial-overlap.md)",
+          "source_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-selected-original-gaussian-scales-and-positive-initial-overlap.md",
+          "source_ref": "10ca00b79a25321da9d5e850f9a72963e11e7dde"
+        }
+      ],
+      "inverse_equals_entire_raw": true,
+      "scope": "Original frozen intake text has only12 local source hyperlink targets converted to immutable GitHub URLs; its entire raw is preserved. Whole source reads belong to its named author; root fully read the intake and checked only the elementary selector containment against bounded actual source definitions."
+    },
+    {
+      "path": "input/batch100-units3-334-intake.md",
+      "identity": {
+        "bytes": 16759,
+        "lf": 183,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "59eb852003655cb4b65341a87c475fab7a5c0e8e",
+        "sha256": "3c854aec1bb6b7c6dc31dde4b95d47ed1f6665c94814feec8bb05288a28b2fcf"
+      },
+      "scope": "Exact raw frozen183-LF intake. Root fully received the report; no new whole independent endpoint-chain review. Later36dd thermal work is a separately read successor source."
+    }
+  ],
+  "navigation": [
+    {
+      "path": "ENTRY.md",
+      "baseline_ref": "36dd5e1c01205d9a62dc71c9704ccd316e4aabaa",
+      "before": {
+        "bytes": 298762,
+        "lf": 1818,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "5c3a0718f977f7512adcd764a9787ae3f7b147e6",
+        "sha256": "bbc1706eef9cf1a8bf10be2c4742bdb4c65cf389dc943f7bf11702da6cc415de"
+      },
+      "after": {
+        "bytes": 301248,
+        "lf": 1830,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "bdbac46c80da2ac662d7e3449ac9a26c66045e01",
+        "sha256": "0b4091329d2aaf99aaf9db20933f712bf43d2b02c4079a18360dd44e01bcef5a"
+      },
+      "replacements": [
+        {
+          "old": "### Current continuation: batch 99",
+          "new": "### Current continuation: batch 100\n\n**Original target: OPEN. Unit remains Ising 3.3.2.** This batch adopts the newly authored [EFNR](work/exterior-field-normalizer-loss-and-subcritical-response.md) and its [complete nonauthor review](work/review-exterior-field-normalizer-loss-and-subcritical-response.md), PASS with zero mandatory changes and complete author acceptance. The 333-LF main and 182-LF review are exact frozen bodies. See the [report](output/batch100-report.md), [source index](input/batch100-source-index.json), [resumption](input/batch100-resumption.md) and [fourteen-unit intake](input/batch100-frontier-intake.md).\n\nEFNR uses the full positive exponential moment coefficients to improve the exterior loss coefficient to t²/2 and to control the full field ratio by the total deletion variance. It proves fixed-subcritical complete-component and induced-hole row limits, and identifies the stronger original response row with an absolutely convergent mixed fourth-cumulant sum. The actual magnetic certificate is q_R <= D_R - kappa(u) A_R^Delta, with an exact scale-independent coefficient. Its missing original upper estimate is not supplied; the certificate's positive lower multiple of D_R is not a q_R lower bound.\n\nThe unavailable old October 9 EFN and review were not restored or adopted. Root explicitly withdrew an initial mistaken recovery possibility, re-read the actual sources and authored this new text; the summarized predecessor strategy retains its credit. The new reviewer /root/oct11_efn_recovery had prior synopsis exposure but no candidate-author contribution, and supplies the sole complete new PASS. Root's acceptance is not another vote. Historical frozen statuses and the old batch99 record below stay verbatim.\n\nActual own batch99 remained unchanged at formation10ca and later36dd; the new Ising3 thermal work and all thirteen peers are preserved. [Current frontiers](input/batch100-frontier-intake.md) keep the P333 original completed prediction contrast, the A_c>0 endpoint/thermal scopes, and the elementary common-selector containment distinct. CEV and EFNT are separately frozen successors under their own new reviews, not adopted by this batch. The fixed pure-power full non-Gaussian conformal field remains open; correct-field-law to all required Schwartz moments stays paid.\n\nPublication and whole changed-body readback are recorded separately only after execution. The source and artifact records do not pre-certify a future commit.\n\n### Previous continuation: batch 99"
+        }
+      ],
+      "complete_inverse_equal": true
+    },
+    {
+      "path": "README.md",
+      "baseline_ref": "36dd5e1c01205d9a62dc71c9704ccd316e4aabaa",
+      "before": {
+        "bytes": 327888,
+        "lf": 2784,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "89c9f688cf256ff97b2c3a0e93b6bd80b55492ee",
+        "sha256": "8184539f4ae8e172720ab10c34bce7c962cfe4d987e4ce67138f4f452f30d053"
+      },
+      "after": {
+        "bytes": 329309,
+        "lf": 2790,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "62d65177918d2996187069f1440de5ce173dcc62",
+        "sha256": "dcf38de55391b4dda973db3bcf8acc0729aa468bc8192cc02c617fc39c1ad58e"
+      },
+      "replacements": [
+        {
+          "old": "## Latest research batch: 99",
+          "new": "## Latest research batch: 100 — exterior normalizer loss and the actual subcritical row\n\nThe [batch100 report](output/batch100-report.md) adopts [EFNR](work/exterior-field-normalizer-loss-and-subcritical-response.md) and its [complete review](work/review-exterior-field-normalizer-loss-and-subcritical-response.md), unchanged after one complete nonauthor PASS and full author acceptance. Positive moment coefficients give t²/2, the full field ratio uses the stronger total deletion variance, and the fixed-subcritical complete-component/hole/row passage is proved. The full row has an exact absolutely summable mixed fourth-cumulant expression. The original magnetic upper certificate still needs a quantitative original-model bound.\n\nThis is a new root-authored October11 text with a fresh review; missing old EFN bytes and old votes are not reconstructed. [Sources and roles](input/batch100-source-index.json), [resumption](input/batch100-resumption.md) and [fourteen-unit frontier](input/batch100-frontier-intake.md) preserve current remote evidence and reading depths. A bounded displayed second-order certificate requires bounded D_R, without implying a q_R lower bound. Separately reviewed CEV/EFNT successors remain outside this adoption. Original fixed normalization, full unique non-Gaussian field and complete conformal covariance remain OPEN; the correct-law-to-required-moments implication is retained.\n\n## Previous research batch: 99"
+        }
+      ],
+      "complete_inverse_equal": true
+    },
+    {
+      "path": "checks/README.md",
+      "baseline_ref": "36dd5e1c01205d9a62dc71c9704ccd316e4aabaa",
+      "before": {
+        "bytes": 185562,
+        "lf": 1048,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "39355253076b2f7ce2b3729fc1fe42f42aa5bdc6",
+        "sha256": "36ae7f9f7e0abcd2d9a2080de6facdb96362dce3e18830bf427e89753bc5cdb3"
+      },
+      "after": {
+        "bytes": 186776,
+        "lf": 1056,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "b7369fd342335b3bf619abef54ae224f35969e10",
+        "sha256": "c50bcfb843ed923f680746722c5b628f08760c6904f0cbd935498d9190674bc5"
+      },
+      "replacements": [
+        {
+          "old": "## Batch 99 verification boundary",
+          "new": "## Batch 100 verification boundary\n\nThe EFNR [333-LF main](../work/exterior-field-normalizer-loss-and-subcritical-response.md) and [182-LF complete review](../work/review-exterior-field-normalizer-loss-and-subcritical-response.md) are exact frozen copies. One complete nonauthor PASS covers EFNR1–27 and every unnumbered claim, with zero mandatory author changes. Root read and accepted the entire review, 716-LF reviewer ledger and 412-LF freeze; the full author acceptance is preserved in the [original records](../input/batch100-source-records.json).\n\n[Artifact checks](batch100-artifact-report.json) verify byte/LF/CR/Git/SHA identities, raw-record roundtrips, exact manuscript copies, the P333 intake's reversible URL-only binding, all five navigation inverses and declared new relative links. Complete unit inventories and the actual later root remain separate from source reading. These administrative checks are not mathematical tests or a new source-review vote.\n\nNo mathematical program, simulation, enumeration, symbolic/formal checker or received helper ran. Actual expected-parent nonforce publication, complete-tree preservation and whole changed-body readback are recorded only after they occur.\n\n## Batch 99 verification boundary"
+        }
+      ],
+      "complete_inverse_equal": true
+    },
+    {
+      "path": "output/status.md",
+      "baseline_ref": "36dd5e1c01205d9a62dc71c9704ccd316e4aabaa",
+      "before": {
+        "bytes": 423218,
+        "lf": 4313,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "5fb076398ea8e2acfc662efb31719f318e9bb9a6",
+        "sha256": "d347aac5eff06299f5eb7ea8fb3158c4cc41b1c2146bd8e27e932855d20f3d86"
+      },
+      "after": {
+        "bytes": 424805,
+        "lf": 4321,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "b5402a77b8b90777b748d774d76a19d6ce646219",
+        "sha256": "4edcbd995dde551a4a7d65f8d19cb24bfb5c62650b3bbe23c81d4045d20816b2"
+      },
+      "replacements": [
+        {
+          "old": "Updated: 2026-10-09. Initial source snapshot:",
+          "new": "Updated: 2026-10-11. Initial source snapshot:"
+        },
+        {
+          "old": "## Batch 99 status",
+          "new": "## Batch 100 status — stronger normalizer loss and exact cumulant row\n\n**Original proposition: OPEN.** [EFNR](../work/exterior-field-normalizer-loss-and-subcritical-response.md) and its [complete review](../work/review-exterior-field-normalizer-loss-and-subcritical-response.md) are adopted unchanged after one new complete nonauthor PASS and root's full author acceptance. [Report](batch100-report.md), [sources](../input/batch100-source-index.json) and [resumption](../input/batch100-resumption.md) fix the actual objects and history.\n\nThe finite exterior coefficient is t²/2; the full ratio is controlled by total deletion variance. Actual fixed-subcritical complete-component total variation and induced-hole row convergence are paid. The full response row equals minus one-half of an absolutely summable mixed fourth-cumulant row. The resulting q_R upper certificate has an exact kappa(u), but its original quantitative upper premise is unproved. The certificate's lower multiple of D_R limits the method and is not a physical-response lower bound.\n\nCurrent P333 prediction/selector and Ising3 endpoint/thermal results are received at explicit source depths. The A_c>0 branch remains conditional, and the newer whole-lattice cooling proof is not replaced by an old compact statement. CEV and EFNT are new frozen successor candidates with independent reviews underway; this batch does not pre-adopt them. Fixed exponent/amplitude, unique full field, non-Gaussianity and full OS/conformal properties remain open. Correct field-law to required mixed Schwartz moments remains paid.\n\n## Batch 99 status"
+        }
+      ],
+      "complete_inverse_equal": true
+    },
+    {
+      "path": "work/source-audit.md",
+      "baseline_ref": "36dd5e1c01205d9a62dc71c9704ccd316e4aabaa",
+      "before": {
+        "bytes": 358420,
+        "lf": 1763,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "5544141c707d22fdd8bc7924ac2dd7683d2783b1",
+        "sha256": "a1694157c4c2058e23965d3ada6973f09007badf9c32d501a110a79af85e4af1"
+      },
+      "after": {
+        "bytes": 360153,
+        "lf": 1771,
+        "cr": 0,
+        "terminal_lf": true,
+        "git_blob": "d740dcd29c265df65123de6fbb5a872bdc3f4a1e",
+        "sha256": "76f916e73cdfb6cb0263c789f41cbd08ebd736c40fb2d1cd76310ed12cea19d1"
+      },
+      "replacements": [
+        {
+          "old": "## Batch 99 source and actor boundary",
+          "new": "## Batch 100 source and actor boundary\n\nThe [source index](../input/batch100-source-index.json) and [complete declared original records](../input/batch100-source-records.json) distinguish root's new EFNR authorship, the sole new complete reviewer /root/oct11_efn_recovery, and root's complete acceptance. The main333LF and review182LF are exact frozen bodies. The author freshly read ten direct source bodies; the reviewer independently read eighteen, including the paired complete reviews, with exact source identities. No old missing EFN review or primary-ancestor vote is transferred.\n\nAn initial claim that old transcript bytes might be recoverable was explicitly withdrawn before reconstruction or freeze. New EFNR is a re-derivation with the summarized old route credited; historical pending text and source ledgers remain unmodified. Root fully received the new entire review/ledger/freeze and accepted zero required changes, with old GFR authorship disclosed. Peer intake reads remain attributed to their actual actors; root's whole intake-report reception does not imply every underlying peer proof was re-read by root.\n\nAll fourteen complete unit subtrees were inventoried at actual10ca, and later36dd's changed Ising3 subtree was fully received while own batch99 remained identical. [Frontier reception](../input/batch100-frontier-intake.md) records P333's new original-law payments, the separate A_c>0 endpoint/thermal scope and current overviews. The P333 intake's source hyperlinks alone are converted to immutable URLs, with its full raw and an exact inverse map preserved. All thirteen peers and root guides stay read-only; AGENTS2 is unread, no external person-directed message was sent, and code is metadata-only.\n\n## Batch 99 source and actor boundary"
+        }
+      ],
+      "complete_inverse_equal": true
+    }
+  ],
+  "reading_boundary": "Root fully read the EFNR333LF new author main, direct ten mathematical sources, complete182LF review,716LF review ledger,412LF review freeze,247LF author ledger,182LF author freeze and104LF acceptance; root fully read the two peer intake reports and new resumption/frontier/report at stated readbacks. Current overview source excerpts have explicit ranges in batch100-frontier-sources.json. Byte-level intake metadata preservation is not semantic whole ancestry review.",
+  "new_ancestor_votes": 0,
+  "external_person_messages": 0,
+  "mathematical_programs": 0,
+  "received_helpers_executed": 0,
+  "publication_scope": "Only the exact unit prefix. Actual final-parent preservation and whole changed-body readback are later execution facts, not certified here."
+}

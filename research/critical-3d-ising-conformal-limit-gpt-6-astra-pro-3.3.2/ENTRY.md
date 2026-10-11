@@ -8,7 +8,19 @@ This independent unit begins at repository commit `f0b3f4bdf6165b10c6b5436267092
 
 ## Resume
 
-### Current continuation: batch 99
+### Current continuation: batch 100
+
+**Original target: OPEN. Unit remains Ising 3.3.2.** This batch adopts the newly authored [EFNR](work/exterior-field-normalizer-loss-and-subcritical-response.md) and its [complete nonauthor review](work/review-exterior-field-normalizer-loss-and-subcritical-response.md), PASS with zero mandatory changes and complete author acceptance. The 333-LF main and 182-LF review are exact frozen bodies. See the [report](output/batch100-report.md), [source index](input/batch100-source-index.json), [resumption](input/batch100-resumption.md) and [fourteen-unit intake](input/batch100-frontier-intake.md).
+
+EFNR uses the full positive exponential moment coefficients to improve the exterior loss coefficient to t²/2 and to control the full field ratio by the total deletion variance. It proves fixed-subcritical complete-component and induced-hole row limits, and identifies the stronger original response row with an absolutely convergent mixed fourth-cumulant sum. The actual magnetic certificate is q_R <= D_R - kappa(u) A_R^Delta, with an exact scale-independent coefficient. Its missing original upper estimate is not supplied; the certificate's positive lower multiple of D_R is not a q_R lower bound.
+
+The unavailable old October 9 EFN and review were not restored or adopted. Root explicitly withdrew an initial mistaken recovery possibility, re-read the actual sources and authored this new text; the summarized predecessor strategy retains its credit. The new reviewer /root/oct11_efn_recovery had prior synopsis exposure but no candidate-author contribution, and supplies the sole complete new PASS. Root's acceptance is not another vote. Historical frozen statuses and the old batch99 record below stay verbatim.
+
+Actual own batch99 remained unchanged at formation10ca and later36dd; the new Ising3 thermal work and all thirteen peers are preserved. [Current frontiers](input/batch100-frontier-intake.md) keep the P333 original completed prediction contrast, the A_c>0 endpoint/thermal scopes, and the elementary common-selector containment distinct. CEV and EFNT are separately frozen successors under their own new reviews, not adopted by this batch. The fixed pure-power full non-Gaussian conformal field remains open; correct-field-law to all required Schwartz moments stays paid.
+
+Publication and whole changed-body readback are recorded separately only after execution. The source and artifact records do not pre-certify a future commit.
+
+### Previous continuation: batch 99
 
 Publication completed: research commit **34a52b18a51842d9b1ecde276df4c6f42626d4ab**, root tree **467b5e76797532de973917e1fe945fd80e591cfe**. All **26 changed files / 4195138 bytes** matched in complete actual-commit readback at **2026-10-09 16:20:57 UTC**. The complete audit found **1208 own files**, preserved actual GWT/SAG98 and all peers through parent **275cd8091581d33979283ec4f9c8914fe126da52**, including its 13 late peer changes. See the [publication receipt](output/batch99-publication.json). This subsequent two-file handoff is verified separately after writing.
 
