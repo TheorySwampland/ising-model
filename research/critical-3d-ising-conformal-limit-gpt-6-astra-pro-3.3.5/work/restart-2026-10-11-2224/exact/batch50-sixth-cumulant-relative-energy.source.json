@@ -1,0 +1,252 @@
+{
+  "schema": "ising-3.3.5-author-source-record-v1",
+  "development": 50,
+  "unit": "Ising 3.3.5",
+  "title": "A sharp relative sixth-cumulant energy at zero field",
+  "status": "Author checkpoint; not frozen or independently reviewed at creation.",
+  "proposed_canonical_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/sixth-cumulant-relative-energy.md",
+  "main": {
+    "path": "/workspace/scratch/98b049140eaa/batch50-sixth-cumulant-relative-energy.checkpoint.md",
+    "bytes": 27784,
+    "lf": 421,
+    "cr": 0,
+    "sha256": "12753c27b9f22bc7df2e6e9d67b168b7e577b4d9ef99e2597b9a068e72ec13e2",
+    "git_blob_sha1": "cc88f5fc2e3c7735e21bd2e7becb4bf5c491356a",
+    "labels": "SE1--SE30",
+    "author_full_read": {
+      "agent": "/root/complex_strip_author",
+      "ranges_lf": [
+        "1--140",
+        "141--280",
+        "281--421"
+      ],
+      "untruncated": true,
+      "identity_checked_before_and_after": true
+    }
+  },
+  "authors": [
+    {
+      "agent": "/root/complex_strip_author",
+      "role": "Substantive coauthor: developed the zero-field full-HS route and original D4 interface; verified the physical-source coupling cuts, all collisions and zero channels, the fixed-R ordinary-tensor passage, and both actual derivative consequences; wrote and fully read the final manuscript.",
+      "independent_review_votes": 0
+    },
+    {
+      "agent": "/root/complex_strip_author/same_component_moment_check41",
+      "role": "Substantive coauthor: derived and checked the two matching contraction choices, the actual fifth-energy tangent and second-generator fourth-energy curvature; checked sharp constants and the finite/current/countable scope.",
+      "independent_review_votes": 0
+    },
+    {
+      "agent": "/root",
+      "role": "Substantive coauthor: supplied the source-sensitive high-order direction, independently derived and handchecked the complete 64 chain, the D4 Gram identity, the fixed-R Fatou/DCT passage, the actual diffusion tangent and the full 148 curvature calculation.",
+      "independent_review_votes": 0,
+      "read_scope_note": "Mathematical handchecks were supplied in messages. No root full reading of this final 421-LF artifact or this source record is claimed at creation."
+    }
+  ],
+  "new_claims": [
+    {
+      "labels": "SE14--SE20",
+      "claim": "Complete ordered zero-field sixth tensor: ||H||^2 <= 8||b||^2 + 20<a,P(Af)> + 36<a,A_1^2 a> <= (28 alpha^2 + 36 rho^2) T0 <= 64 alpha^2 T0.",
+      "scope": "Finite zero-field pair ferromagnets; full nonnegative source; fixed q with qF <= alpha w; repeated observed and source positions included.",
+      "sharpness": "Single spin with alpha=rho=q attains every inequality, in particular 64 for original adaptation q=1."
+    },
+    {
+      "labels": "SE21--SE22",
+      "claim": "Original finite Pi0 expectation of <D4_C,D4_D>/g equals ||2 f E_Q D4||^2/T0 and is at most 28 alpha^2+36 rho^2.",
+      "scope": "The original root sum, Q_k tensor Q_k and Gram g remain unchanged. Expectation remains inside the tensor square. Active roots have g>=q_k^2>0. No countable Pi0 passage is asserted."
+    },
+    {
+      "labels": "SE23--SE25",
+      "claim": "At every fixed original real R>=1, the complete zero-field Gaussian-source tensors satisfy T6,R <= 64 T4,R and T6,R/(6V_R) <= 64 J3(R).",
+      "scope": "Original critical free state, full X_R and V_R, and original q=w_R/lambda_R retained. Ordinary cumulants only; no new current-law or SDE limit."
+    },
+    {
+      "labels": "SE26",
+      "claim": "For each fixed finite actual experiment, E5'(0)=||H||^2 and T^(-2) E integral_0^T ||kappa5_h(X,s^4)||^2 du tends to ||H||^2/2 <=32 alpha^2 T0.",
+      "scope": "Right derivative and fixed-model integral tangent. Remainder is not uniform and yields no common positive-time interval."
+    },
+    {
+      "labels": "SE27--SE30",
+      "claim": "For each fixed finite actual experiment, E4''(0)=||H||^2+2||U||^2+2<a,N>, between 0 and (34 alpha^2+24 alpha rho+90 rho^2)T0 <=148 alpha^2 T0.",
+      "scope": "Complete labelled product calculation from the old actual cumulant generator; single-spin sharpness. No eighth-order sign premise or positive-time curvature claim."
+    }
+  ],
+  "primary_input": {
+    "authors": "Camia, Jiang and Newman",
+    "title": "Monotonicity of Ursell functions in the Ising model",
+    "url": "https://arxiv.org/html/2207.12247v2",
+    "reference_id": "turn167view0",
+    "tool_store": "batch50_cjn_primary_open",
+    "reader": "/root/complex_strip_author",
+    "fresh_in_development50": true,
+    "actual_input_reading": "Rendered lines 41--70: cumulant definitions, finite zero-field pair model with nonnegative couplings, Theorem 1 including repeated physical pins, and the Remark 1 boundary.",
+    "later_replay": "Stored original tool response lines 41--70 were individually redisplayed and read again at 2026-10-09 12:45:08 UTC; no new claim of reading the entire paper.",
+    "adopted": "Only the k=2 monotonicity of negative fourth cumulants, already adopted in HM41, is reused. For a missing or zero edge, finite analytic one-sided coupling differentiation is derived in SE12. All weights stay fixed at the base model.",
+    "repeated_pin_boundary": "For u=v, SE13 uses sigma_u^2=1 instead of a self-loop derivative. For deletion D4, complement pins on C are zero extended; all equal deleted pins have D4=2q_i^2. Remark 1's unqualified zero-coupling vanishing is not used for repeated pins.",
+    "not_adopted": [
+      "A new k=3 or higher-order external sign premise",
+      "Positive-field coupling monotonicity",
+      "The broader-spin extension",
+      "A fresh independent check of the entire combinatorial proof"
+    ],
+    "prior_reading_boundary": "HM41's older Section 4 reading at rendered 629--714 is historical; it is not counted as a fresh development50 reading."
+  },
+  "direct_local_inputs": [
+    {
+      "name": "HM41",
+      "path": "/workspace/scratch/98b049140eaa/batch41-gram-component-second-moment.md",
+      "bytes": 22820,
+      "lf": 386,
+      "cr": 0,
+      "sha256": "235f38c338d7d2c5541ec207c3c319a1dca5421d1fc7835a31ff3f3a9e5db5fa",
+      "git_blob_sha1": "e49e6d0194262ef4b723a353cd68af2b90aeeeb9",
+      "reader": "/root/complex_strip_author",
+      "fresh_read_ranges_lf": [
+        "1--140",
+        "140--225",
+        "226--248"
+      ],
+      "untruncated": true,
+      "actual_use": "Source-active zero channels, Schur/source comparison, original root law and Gram definitions, HM6 D4 sign with deletion classification, HM7 positive fourth derivative, HM9 repeated sixth identity, and the fixed-matching fourth bound at 227--232.",
+      "boundary": "No claim of a fresh complete 386-LF reading or of re-reviewing its entire second-mass proof. The displayed algebra used in SE50 is independent of HM41's specialized alpha=1 moment bound."
+    },
+    {
+      "name": "RP35",
+      "path": "/workspace/scratch/98b049140eaa/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/root-pair-posterior-budget.md",
+      "bytes": 15923,
+      "lf": 266,
+      "cr": 0,
+      "sha256": "58a07c1d99e17b5ab0afa396c79b827fa08987cefa3ac94c9b82f77ca62c5bcf",
+      "git_blob_sha1": "016dbf0d0bddadbda6910aa0f24852657732f497",
+      "reader": "/root/complex_strip_author",
+      "fresh_read_ranges_lf": [
+        "1--115"
+      ],
+      "untruncated": true,
+      "actual_use": "Full source-plus-vacuum complete union root law, normalized partitions and R_C, all-real covariance identity, original mean-before-square fourth tensor and positive Pi0/g normalization.",
+      "boundary": "The later RP5 joint likelihood formula remains an unpaid target. No fresh whole-RP review is claimed."
+    },
+    {
+      "name": "FD22",
+      "path": "/workspace/scratch/98b049140eaa/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/finite-strength-deletion-energy.md",
+      "bytes": 16779,
+      "lf": 273,
+      "cr": 0,
+      "sha256": "edcbd10879e669e1113897d7c43952dd7c10571640b96983a50cfb8d168b2f6a",
+      "git_blob_sha1": "8f3f6ab6b46b35a64af11e5e6fbd081345caed0f",
+      "reader": "/root/complex_strip_author",
+      "fresh_read_ranges_lf": [
+        "1--208",
+        "209--273"
+      ],
+      "untruncated": true,
+      "complete_fresh_read": true,
+      "actual_use": "FD22--23 original all-real Gaussian calibration, F_R<=lambda_R, the unchanged infinite-state q, G_H<=G and genuine free-box convergence. FD14 supplies J3=T4/(6V).",
+      "boundary": "DE20's convolution maximum is adopted through this already proved FD statement; no new development50 reading of DE20 or its primary spectral ancestors is claimed. No finite-strength likelihood theorem is used to infer SE50's initial Gram cost."
+    },
+    {
+      "name": "PM25",
+      "path": "/workspace/scratch/98b049140eaa/ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-martingale-budget.md",
+      "bytes": 44596,
+      "lf": 857,
+      "cr": 0,
+      "sha256": "bd585083bc056f8cf1f26aab30feb04fe9c83711c05c093bf406fe323693e84e",
+      "git_blob_sha1": "ac18ce1658750fbb4e1071f61c1de743b9381451",
+      "reader": "/root/complex_strip_author",
+      "fresh_read_ranges_lf": [
+        "1--130",
+        "425--550",
+        "551--705",
+        "706--857"
+      ],
+      "untruncated": true,
+      "actual_use": "PM1--5 actual Brownian observation and innovations; PM25--28 labelled cumulant generator and complete fourth-energy balance; PM29--30 old first slope; PM34 fixed-small-time entrywise failure and its positive full T0.",
+      "boundary": "No complete fresh 857-LF reading is claimed. The read final Poincare material is overlap context rather than a new proof input. The initial 64/148 bounds do not close PM22 or establish a common time interval."
+    }
+  ],
+  "exploratory_local_input": {
+    "name": "DC43",
+    "path": "/workspace/scratch/98b049140eaa/batch43-gram-deletion-covariance-fee.md",
+    "bytes": 9801,
+    "lf": 153,
+    "cr": 0,
+    "sha256": "e11771d63b5d502a4e991028a33268e1ad06250091d52770a6f098c48e4891fb",
+    "git_blob_sha1": "bc23af8ab7624d2dcd305065830ca404554a6f73",
+    "author_fresh_full_read_lf": "1--153",
+    "child_fresh_full_read_lf": "1--153",
+    "use": "Early route bounded only the three-pair part N by 504 T0 using E_Pi g and the already paid deletion trace fee. This partial estimate was superseded by the complete sharp SE20 contraction and is not a premise or principal result of the final manuscript.",
+    "boundary": "No new independent DC review, no pointwise B_C PSD claim, and no trace-only control of an arbitrary four-tensor were asserted."
+  },
+  "directed_overlap": {
+    "method": "Read the stated old files, and a literal rg search in this unit's work directory for existing 64*T0, sixth tensor and full sixth wording.",
+    "returned_context": "The search routed to already known CS1764, PM/review references to older initial-tensor and peer fixed-matching work, and CV's sixth-moment cancellations. Search hits alone were not adopted as proof.",
+    "old_results_not_counted_as_new": [
+      "Original root/Gram identity",
+      "Schur and source comparison",
+      "HM repeated-spin sixth identity",
+      "Old fixed-matching fourth estimate",
+      "PM initial fourth-energy dissipation and generator",
+      "The already known fixed-finite entrywise failures"
+    ],
+    "scope": "No new peer file was read in this development. No repository-wide, cross-unit-wide, or literature-wide priority claim is made.",
+    "external_routes_not_adopted": "Root's ADC Eq.6.44 and Aizenman 2112.04248v3 source-routing messages did not become premises or personal author readings. No Nishimori Gaussian-spin-glass theorem is used."
+  },
+  "author_history": {
+    "previous_full_read_main": {
+      "bytes": 27553,
+      "lf": 422,
+      "cr": 0,
+      "sha256": "27041624573e86b6bf576c75f776cb97a96cbf86bfdd901399a30b4b364367ab",
+      "git_blob_sha1": "557e622d0ba6393cf932e799f54cf63f05eca067",
+      "author_read_ranges_lf": [
+        "1--145",
+        "146--285",
+        "286--422"
+      ],
+      "child_reported_full_read_lf": "1--422",
+      "child_identity_boundary": "The child initially identified this historical artifact by the supplied identity; the final reading below separately records its own metadata check.",
+      "findings": "No mathematical correction to SE1--30. Three final clarifications followed: define s on all vertices while restricting only weighted arrays; explicitly apply dominated convergence over source sites; accurately credit the child's derivation."
+    },
+    "child_fresh_source_scope_statement": "The child explicitly reported that its only fresh development50 source-text reading besides the SE manuscript was DC43 1--153. It did not newly read HM, PM, RP, DE, FD, any primary paper, or any source/review JSON in development50. Earlier readings and message formulas were used as author background and are not counted as fresh.",
+    "no_computational_math": "All contractions, derivative counts, signs, degeneracies and one-spin equalities were hand-derived. No numerical, enumerative or symbolic mathematical program was run.",
+    "final_child_read": {
+      "agent": "/root/complex_strip_author/same_component_moment_check41",
+      "actual_full_read_lf": "1--421",
+      "untruncated": true,
+      "independently_checked_file_metadata": true,
+      "bytes": 27784,
+      "lf": 421,
+      "cr": 0,
+      "sha256": "12753c27b9f22bc7df2e6e9d67b168b7e577b4d9ef99e2597b9a068e72ec13e2",
+      "git_blob_sha1": "cc88f5fc2e3c7735e21bd2e7becb4bf5c491356a",
+      "conclusions": "SE1--30 and all stated scope were rechecked. The two mathematical clarifications and author credit are accurate. No further revision was requested.",
+      "independent_review_votes": 0,
+      "source_reading": "The child has not read this source record or any review record."
+    }
+  },
+  "repository_rules": {
+    "path": "/workspace/scratch/98b049140eaa/ising-model/AGENTS.md",
+    "bytes": 998,
+    "lf": 31,
+    "cr": 0,
+    "sha256": "800d88d9bd8e3b3763e1a6ab16c66efe6aec7b87a923f0382622a5b39a8b0f43",
+    "git_blob_sha1": "7420ad91d0284bae8b03d6ade14b414c04de92a6",
+    "reading": "Previously read and freshly reread in full in development50. AGENTS2 was not read.",
+    "write_scope": "Only new batch50 scratch files. Canonical files, other units, all older frozen artifacts and remote refs remained unchanged by this author task.",
+    "metadata_tool_scope": "uv run python was used only for bytes, line endings, SHA256, Git blob identity, JSON parsing and source-file identity binding."
+  },
+  "review_status": {
+    "complete_nonauthor_reviews_of_development50": 0,
+    "root_and_child_handchecks_are_author_side": true,
+    "final_source_full_read": "The exact final source identity and completed author read will be reported separately at handoff; this creation-time record does not certify its own future read.",
+    "root_freeze": "Pending root reception. The author has not created a freeze or published this work.",
+    "excluded_claims": [
+      "Uniform positive-time relative budget",
+      "A model-uniform Taylor remainder",
+      "Convergent observation-time Taylor series",
+      "New countable current law or SDE",
+      "Countable actual time derivative exchange",
+      "Positive macroscopic amplitude, power exponent or continuum non-Gaussian conformal limit"
+    ]
+  },
+  "created_utc": "2026-10-09 12:48:26 UTC"
+}
