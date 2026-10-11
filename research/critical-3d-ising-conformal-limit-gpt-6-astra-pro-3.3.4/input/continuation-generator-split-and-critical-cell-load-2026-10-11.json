@@ -1,0 +1,540 @@
+{
+  "schema": "ising-3.3.4-generator-split-and-critical-cell-load-adoption-v1",
+  "unit": "Ising 3.3.4",
+  "date_utc": "2026-10-11",
+  "original_problem_status": "OPEN",
+  "problem": {
+    "ref": "36dd5e1c01205d9a62dc71c9704ccd316e4aabaa",
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/problem.md",
+    "blob": "05f5558eacac9fbf8c89bb1f9a1a89151d61dd6c",
+    "model": "Fixed critical zero-field free unit-nearest-neighbor Ising on Z^3",
+    "joint_target": "Fixed c>0 and Delta_sigma in (1/2,1), all positive real meshes without subsequences, one S' random field and all real Schwartz mixed moments, non-Gaussianity, scalar OS with clustering, smooth separated kernels, normalized Riesz S2 and all admissible Möbius/SCT covariance",
+    "not_inferred": "Local conditional statements, selected H families and variance normalizations do not supply the fixed-power full law."
+  },
+  "prior_actual_publications": [
+    {
+      "batch": "PLR",
+      "research_commit": "60addf294b85c0292f6900527f440fb0a9a22c63",
+      "receipt_commit": "8e916b8b1513238a9345c6706d15fd8a8243c99e",
+      "whole_research_files": 9,
+      "all_exact": true
+    },
+    {
+      "batch": "NPR/DPL",
+      "research_commit": "8284982b8cb7176ea2bd65167e7e32e64022c8e9",
+      "receipt_commit": "6b6ea3a5ebb5f7c7c79fc210aed472a1b26bbe68",
+      "whole_research_files": 13,
+      "all_exact": true,
+      "readback_recovery": "One RemoteProtocolError on NPR author freeze fetch; one same-commit complete file retry matched. Historical failure retained in actual receipt, unresolved zero."
+    }
+  ],
+  "initial_resumption_map": {
+    "ref": "60addf294b85c0292f6900527f440fb0a9a22c63",
+    "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/continuation-physical-attachment-low-response-tail-2026-10-11.json",
+    "blob": "0c6a56c6b68f3d3cd25633ada82c64d29e5deaad",
+    "scope": "Actual initial 14 equal units / 47 source map and root/agent reading; retained by reference rather than copied or represented as new reading."
+  },
+  "current_readonly_probe": {
+    "ref": "79dfcf8843d8d1345d60f5653e709226ab219dbc",
+    "root_tree": "e48dbcfa9281eb1547c48fdf4e45040567a6813a",
+    "observed_at_utc": "2026-10-11 23:29:29 UTC",
+    "entries": 17704,
+    "leaves": 16073,
+    "unit_count": 14,
+    "own_tree": "a8be246814991e47bb2029ed9297dfbeca19b148",
+    "own_leaves": 1041,
+    "own_exact_sha_equal_to_last_receipt": true,
+    "changed_external_leaves_since_last_receipt": 206,
+    "hash_verification_boundary": "GitHub complete structural snapshot and immutable tree identity comparison at probe. Full independent directory-hash computation and parent/child unselected preservation will be rerun on actual publication parent and recorded afterwards."
+  },
+  "publication_guard_baseline": {
+    "commit": "6b6ea3a5ebb5f7c7c79fc210aed472a1b26bbe68",
+    "root_tree": "dd294f1b8751b3c26837816d2261e7eb615027df",
+    "own_tree": "a8be246814991e47bb2029ed9297dfbeca19b148",
+    "own_leaves": 1041,
+    "ENTRY_blob": "64e9f8b3ee59fea9373208d07da30df7037e6394",
+    "rules_blob": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+    "write_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/",
+    "expected_existing_change": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/ENTRY.md",
+    "force": false
+  },
+  "frozen_objects": [
+    {
+      "key": "GAS_main",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/physical-generator-anchored-split-budget.md",
+      "identity": {
+        "bytes": 17029,
+        "lf": 204,
+        "cr": 0,
+        "git_blob": "c9d1c393da40b50911eb523850aae8618900f272",
+        "sha256": "03eddfc2cdd254f2378e3a1477813c280a4d508f03855db463236f984032c531"
+      },
+      "root_complete_read": true,
+      "root_local_five_identities_exact": true,
+      "whole_blob_received": true,
+      "old_body_modified": false
+    },
+    {
+      "key": "GAS_sources",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/physical-generator-anchored-split-budget-sources.json",
+      "identity": {
+        "bytes": 8946,
+        "lf": 167,
+        "cr": 0,
+        "git_blob": "12e6250d8178e858511353a9f4d24596de6cd4f6",
+        "sha256": "3510ad2788674863073ac6af592e1a3e71decfe18f9a44efa04853d80711a598"
+      },
+      "root_complete_read": true,
+      "root_local_five_identities_exact": true,
+      "whole_blob_received": true,
+      "old_body_modified": false
+    },
+    {
+      "key": "GAS_freeze",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/physical-generator-anchored-split-budget-freeze.json",
+      "identity": {
+        "bytes": 7455,
+        "lf": 167,
+        "cr": 0,
+        "git_blob": "7dd66a7d64a0259e898731f698f47d6892483c61",
+        "sha256": "7d928b4e1624509c65cf05da77ce112781948421e8b342bbfd30449105c12947"
+      },
+      "root_complete_read": true,
+      "root_local_five_identities_exact": true,
+      "whole_blob_received": true,
+      "old_body_modified": false
+    },
+    {
+      "key": "GAS_review",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-physical-generator-anchored-split-budget.md",
+      "identity": {
+        "bytes": 15105,
+        "lf": 79,
+        "cr": 0,
+        "git_blob": "6e0f42ffa920d4a10586856543b4a6a9496ca770",
+        "sha256": "fa8efcd948b5b3ad72ee8f7638843fbacf36954ea0cc5a2d2558698f3dfbfe78"
+      },
+      "root_complete_read": true,
+      "root_local_five_identities_exact": true,
+      "whole_blob_received": true,
+      "old_body_modified": false
+    },
+    {
+      "key": "GAS_review_sources",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/review-physical-generator-anchored-split-budget-sources.json",
+      "identity": {
+        "bytes": 12877,
+        "lf": 292,
+        "cr": 0,
+        "git_blob": "c8ec86b9db11d6fb462b26a1f5b8fe0722580d9a",
+        "sha256": "723ef77d8ab6b12f3cdb2d6995f51a8ab67fe7df767ef91f8b8e30465ef499ce"
+      },
+      "root_complete_read": true,
+      "root_local_five_identities_exact": true,
+      "whole_blob_received": true,
+      "old_body_modified": false
+    },
+    {
+      "key": "GAS_review_freeze",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/review-physical-generator-anchored-split-budget-freeze.json",
+      "identity": {
+        "bytes": 10561,
+        "lf": 269,
+        "cr": 0,
+        "git_blob": "d4fa2c81b514302d9f8aae3df51a7d80d3a74201",
+        "sha256": "2b75552c3a8c524d97f6426888b615c202f7598192a8fd21877ff88bb71763c5"
+      },
+      "root_complete_read": true,
+      "root_local_five_identities_exact": true,
+      "whole_blob_received": true,
+      "old_body_modified": false
+    },
+    {
+      "key": "CCL_main",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/critical-cell-kernel-and-physical-capacity-load.md",
+      "identity": {
+        "bytes": 18942,
+        "lf": 205,
+        "cr": 0,
+        "git_blob": "8d5d90569fb2a0de22d7379205dd96e6af46a606",
+        "sha256": "ebc07b183adc0fa6b4ff3347890f1ba63de80e4f92a3be4cc5db40020bb66f2c"
+      },
+      "root_complete_read": true,
+      "root_local_five_identities_exact": true,
+      "whole_blob_received": true,
+      "old_body_modified": false
+    },
+    {
+      "key": "CCL_sources",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/critical-cell-kernel-and-physical-capacity-load-sources.json",
+      "identity": {
+        "bytes": 10782,
+        "lf": 206,
+        "cr": 0,
+        "git_blob": "15b40d15784cf04a5b675a0927605d1d1124204c",
+        "sha256": "aedf50fbb65dd6411e0d6faee659bad49cecedb7408586b636251927120dbabf"
+      },
+      "root_complete_read": true,
+      "root_local_five_identities_exact": true,
+      "whole_blob_received": true,
+      "old_body_modified": false
+    },
+    {
+      "key": "CCL_freeze",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/critical-cell-kernel-and-physical-capacity-load-freeze.json",
+      "identity": {
+        "bytes": 3894,
+        "lf": 77,
+        "cr": 0,
+        "git_blob": "f4045905ecec09b2e13411024914ccc6f7a25c27",
+        "sha256": "9351f0c230e62fff597e3ee0b2e3a233550708542d6eccf58b0ec6374bca70f6"
+      },
+      "root_complete_read": true,
+      "root_local_five_identities_exact": true,
+      "whole_blob_received": true,
+      "old_body_modified": false
+    },
+    {
+      "key": "CCL_review",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-critical-cell-kernel-and-physical-capacity-load.md",
+      "identity": {
+        "bytes": 21543,
+        "lf": 120,
+        "cr": 0,
+        "git_blob": "ac78ae5a2c87fcdc7081c2a8eb1dff63fde3f26d",
+        "sha256": "d41b05d4bc40545b75a22c25961fc898a842dc9c9f805356927bfc5726d25f90"
+      },
+      "root_complete_read": true,
+      "root_local_five_identities_exact": true,
+      "whole_blob_received": true,
+      "old_body_modified": false
+    },
+    {
+      "key": "CCL_review_sources",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/review-critical-cell-kernel-and-physical-capacity-load-sources.json",
+      "identity": {
+        "bytes": 12902,
+        "lf": 317,
+        "cr": 0,
+        "git_blob": "6efdefcb9d36c560e61192122f5e1918748f6b71",
+        "sha256": "2c3e2fa1941d33c982ebd170fced9f3b5786cfae3d5e2c6bb133103c2fe4a2e2"
+      },
+      "root_complete_read": true,
+      "root_local_five_identities_exact": true,
+      "whole_blob_received": true,
+      "old_body_modified": false
+    },
+    {
+      "key": "CCL_review_freeze",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/review-critical-cell-kernel-and-physical-capacity-load-freeze.json",
+      "identity": {
+        "bytes": 5520,
+        "lf": 137,
+        "cr": 0,
+        "git_blob": "5363ea072992607360580dc6bd1115146b47ec88",
+        "sha256": "24a37d08d011e6333a5e039261b9eae9f59601d5ce15c4bf86de5bae64f08673"
+      },
+      "root_complete_read": true,
+      "root_local_five_identities_exact": true,
+      "whole_blob_received": true,
+      "old_body_modified": false
+    }
+  ],
+  "totals": {
+    "frozen_objects": 12,
+    "bytes": 145556,
+    "lf": 2240,
+    "cr": 0
+  },
+  "adoption": [
+    {
+      "subject": "GAS-v1",
+      "authors": [
+        "/root/audit_native",
+        "/root"
+      ],
+      "reviewer": "/root/audit_scale",
+      "verdict": "complete PASS in stated scope",
+      "mandatory_corrections": 0,
+      "unresolved_manuscript_blockers": 0,
+      "new_complete_independent_votes": 1,
+      "new_ancestor_votes": 0,
+      "root_acceptance": "Root as formation contributor read and accepted all six complete objects; no independent vote.",
+      "reviewer_reading": {
+        "new_author_main_sources_freeze_lf": 538,
+        "retained_direct_mathematical_source_lf": 1140,
+        "bounded_reread_lf": 693,
+        "bounded_reread_not_new_distinct_lines": true,
+        "source_set": "P56 main390 + complete review389; NPR main267 + complete review94"
+      },
+      "new_claim": "Fixed W=Z union {a,b}, generator-tagged targetless-side event, its union with T2 at factor two, narrower NPR residual with one ordinary correction",
+      "not_claimed": [
+        "Targetless components without fixed a/b paid",
+        "Third-component witness or moving nominal sources paid",
+        "All residual tends to zero",
+        "Finite six-cycle satisfies actual cubic policy/Far/cap/retained conditions",
+        "New ancestor mechanism or broad priority"
+      ]
+    },
+    {
+      "subject": "CCL-v1",
+      "author": "/root/audit_response",
+      "root_role": "Route and formation/scope contribution, including post-heavy legal choice and unpaid-load distinction; no independent vote",
+      "reviewer": "/root/review_ccl",
+      "verdict": "complete PASS on all CCL1–17 and all unnumbered statements in exact frozen version",
+      "mandatory_corrections": 0,
+      "unresolved_manuscript_blockers": 0,
+      "new_complete_independent_votes": 1,
+      "new_ancestor_votes": 0,
+      "author_acceptance": {
+        "author": "/root/audit_response",
+        "message": "已完整读取 CCL 新独审 ac78ae5… 全120 LF，并自行核21543B/0CR/SHA d41b05…全部五身份精确。作者接受该范围内PASS，具体异议0；其CCL1–17重构、每个源实际范围、post-heavy限制及capacity×load未付边界与冻结主稿一致。不会修改CCL作者三件，也不增加独审票。",
+        "source": "Actual collaboration message received by root after independent review delivery",
+        "new_independent_votes": 0
+      },
+      "root_acceptance": "Root read and accepted all six complete objects and independently checked local five identities; formation-side reception only.",
+      "reviewer_reading": {
+        "author_main_sources_freeze_lf": 488,
+        "source_whole_bodies": 6,
+        "source_whole_lf": 942,
+        "source_selected": "JPA LF1–110",
+        "distinct_source_lf": 1052
+      },
+      "new_claim": "Fixed finite-cell actual critical conditional kernel from CK4–9; original-P attachment restoration; protected capacity-times-index-load and weighted threshold bounds after removing future score",
+      "not_claimed": [
+        "CK17 or IIC disintegration used",
+        "Root finiteness needed",
+        "Uniform growing-cell or source-denominator rates",
+        "Original P and proper Q exterior records equal",
+        "Protected-fibre coverage paid",
+        "Omega_R occupation paid",
+        "A lower bound for fee-biased cell toggles",
+        "The original conformal problem solved"
+      ]
+    }
+  ],
+  "current_source_receipt": {
+    "CK_main": {
+      "ref": "8cf43680076945bcad620cf42f4b7826650024b9",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/critical-current-kernels-and-iic-exterior-disintegration.md",
+      "identity": {
+        "bytes": 19731,
+        "lf": 215,
+        "cr": 0,
+        "git_blob": "f273bec454e0d0542f28bcdbd86ccc6eacd58d4b",
+        "sha256": "e6fe739cb60abf8bd7a0d13bc60fcb090bb72ac3343be1753c504fd300139976"
+      },
+      "root_reading": "Fresh complete 215 LF; only CK4–9 contract adopted with its stated CK1 upstream premise"
+    },
+    "CK_review": {
+      "ref": "8cf43680076945bcad620cf42f4b7826650024b9",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-critical-current-kernels-and-iic-exterior-disintegration.md",
+      "identity": {
+        "bytes": 20336,
+        "lf": 97,
+        "cr": 0,
+        "git_blob": "14c7f41e5d2d023e27729fd0a5a3e5478b9f9cc4",
+        "sha256": "fa1b6b9c2465980512b52320c5e6732ecc22c65ccb0f79476b273832981729bd"
+      },
+      "root_reading": "Fresh complete 97 LF; no new ancestor vote"
+    },
+    "root_boundary": "Root retains complete current NPR and DPL main/review reads from preceding publication. No new full P56, full JPA, CK FE/UC/AR/ID ancestors or external primary reading is claimed in GAS/CCL intake. Each author's and reviewer's direct source ledger preserves their actual, differing reading.",
+    "source_body_preservation": "All 12 frozen records preserve historical pending/null/roles. CCL author historical native potential-reviewer field is not rewritten; actual reviewer is /root/review_ccl."
+  },
+  "combined_interface": {
+    "GAS_mask": "k>=J, original pre-answer clock<=B lambda_R, k<first live low-response entrance, T2^c and Tgen^c",
+    "CCL_extra_restriction": "GAS's extra completed indicator Tgen^c is included in CCL12 F<=1 and dropped together with the future hit/nonsplit factor before applying conditional capacity. No new measurability assumption and no alteration of Omega_R.",
+    "budget": "GAS14 retains one ordinary t^-2 ell correction; CCL/NPR7 can be used once on the whole selected restriction, never separately on each eligibility piece.",
+    "sufficient_but_unproved": [
+      "Actual ineligible remainder tends to zero",
+      "E_P[cap(K_a intersect U_R) Omega_R]=o(kappa_R), or the weighted capacity-threshold expectation tends to zero"
+    ],
+    "new_independent_vote_for_synthesis": 0
+  },
+  "late_report_intake": [
+    {
+      "key": "late333",
+      "ref": "9673616dbcc819fddd12a86c28dd689c26044812",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-minimum-lift-source-budget-2026-10-11.md",
+      "identity": {
+        "bytes": 8344,
+        "lf": 79,
+        "cr": 0,
+        "git_blob": "7dfe0e816f1a95719ac99f63335878022689d136",
+        "sha256": "496f447e96e426a6129c6e04bbeb5213c93bc8df6cf592ec7ba595800d7d8e0c"
+      },
+      "root_reading": "Complete report body only; no complete new main/review source adoption or new mathematical vote.",
+      "new_premises": 0
+    },
+    {
+      "key": "late337",
+      "ref": "9673616dbcc819fddd12a86c28dd689c26044812",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/batch-011.md",
+      "identity": {
+        "bytes": 16583,
+        "lf": 279,
+        "cr": 0,
+        "git_blob": "3a575311eda9934840fb81a569bf166e8c980967",
+        "sha256": "e97cb8897977efa97492a7ceb650b2d9ced33fa3714b86e97540338ef8afae5b"
+      },
+      "root_reading": "Complete report body only; no complete new main/review source adoption or new mathematical vote.",
+      "new_premises": 0
+    },
+    {
+      "key": "late338B12",
+      "ref": "8cf43680076945bcad620cf42f4b7826650024b9",
+      "same_blob_also_observed_at": "9673616dbcc819fddd12a86c28dd689c26044812",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/output/batch-12.md",
+      "identity": {
+        "bytes": 22268,
+        "lf": 427,
+        "cr": 0,
+        "git_blob": "5590102de4b86806b74ef7f569b9b742456f0c7e",
+        "sha256": "bcf564e701bbf81a3469af7bf9dbd9471b5fd87186b7fbd685e77869e3a57d7e"
+      },
+      "root_reading": "Complete 427-LF report, not new main/review proof adoption or ancestor review.",
+      "new_premises": 0
+    },
+    {
+      "key": "late339",
+      "ref": "9673616dbcc819fddd12a86c28dd689c26044812",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/output/batch-13.md",
+      "identity": {
+        "bytes": 16055,
+        "lf": 271,
+        "cr": 0,
+        "git_blob": "2a593a1bea0022b7f5617ce68c09683d08f3c79c",
+        "sha256": "0d4eab89a56765339bab9260b47669589657b4b07a3789bfb3abd65efbb6f935"
+      },
+      "root_reading": "Complete report body only; no complete new main/review source adoption or new mathematical vote.",
+      "new_premises": 0
+    },
+    {
+      "key": "late332B101",
+      "ref": "79dfcf8843d8d1345d60f5653e709226ab219dbc",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/output/batch101-report.md",
+      "identity": {
+        "bytes": 13536,
+        "lf": 118,
+        "cr": 0,
+        "git_blob": "d0fa08c2ff9e504c0fba705eff333a1b2f30d6fb",
+        "sha256": "67e60b4b916f9521c4d435d1206f453f79000314d40127a47a9329774f76c6dc"
+      },
+      "root_reading": "Complete report only; no new main/review proof adoption and no new independent vote.",
+      "whole_report_lf": 118,
+      "display_recovery": null,
+      "new_premises": 0
+    },
+    {
+      "key": "late333SPS",
+      "ref": "79dfcf8843d8d1345d60f5653e709226ab219dbc",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-selected-physical-spins-gaussian-2026-10-11.md",
+      "identity": {
+        "bytes": 6045,
+        "lf": 76,
+        "cr": 0,
+        "git_blob": "38b31403d980fe902a8a398f7b439c906bc4ec20",
+        "sha256": "85430a0a2c78256ac7ea8c91c2571b1fd3250cff383d0c8b3eb2c34c27c17a6b"
+      },
+      "root_reading": "Complete report only; no new main/review proof adoption and no new independent vote.",
+      "whole_report_lf": 76,
+      "display_recovery": null,
+      "new_premises": 0
+    },
+    {
+      "key": "late336B19",
+      "ref": "79dfcf8843d8d1345d60f5653e709226ab219dbc",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/output/batch-19.md",
+      "identity": {
+        "bytes": 21774,
+        "lf": 251,
+        "cr": 0,
+        "git_blob": "3794b2bda23f821c8d71d8e6cfb60199f3f6bda0",
+        "sha256": "0b7e4f1dc8a6ca39c906c9f0af8afaefa1d5fd3a05ac1d6225247f8f2e37cdcd"
+      },
+      "root_reading": "Complete report only; no new main/review proof adoption and no new independent vote.",
+      "whole_report_lf": 251,
+      "display_recovery": null,
+      "new_premises": 0
+    },
+    {
+      "key": "latePlain",
+      "ref": "79dfcf8843d8d1345d60f5653e709226ab219dbc",
+      "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-path-retention-and-projected-attachment-2026-10-09.md",
+      "identity": {
+        "bytes": 54313,
+        "lf": 677,
+        "cr": 0,
+        "git_blob": "d9638a24a88f440cff70c33d409cc7e7b2294b92",
+        "sha256": "4210e707a5db12a29c02584feb04d6df11b3a9b8cf5eec1a286c4ee9ed74c424"
+      },
+      "root_reading": "Complete report only; no new main/review proof adoption and no new independent vote.",
+      "whole_report_lf": 677,
+      "display_recovery": "Middle elision recovered by separate LF308–430 display; remainder was visible in first full display.",
+      "new_premises": 0
+    }
+  ],
+  "late_P57_route": {
+    "report_ref": "79dfcf8843d8d1345d60f5653e709226ab219dbc",
+    "report_only_in_current_frozen_adoption": true,
+    "root_report_full_lf": 677,
+    "action": "Separate bounded direct main/review intake assigned to response after CCL acceptance; its later source reception belongs to subsequent work, not a backdated CCL premise.",
+    "specific_frontier": "Visible actual N2 plus queried N1 contact and actual remaining-union double-sided split; the full CCL exterior sigma-field and Omega_R are different."
+  },
+  "execution_and_recovery": {
+    "mathematical_programs": 0,
+    "enumerations": 0,
+    "simulations": 0,
+    "received_helpers_executed": 0,
+    "root_tools": "GitHub connector; root-written text/JSON/UTF8/hash/Git-tree metadata via uv Python; no Git CLI",
+    "reviewer_tools": "GAS audit_scale and CCL review_ccl self-written JavaScript metadata; their local/Python processes zero per exact records",
+    "local_metadata_parser_recovery": {
+      "initial": "All five identity commands were launched and fulfilled; the formatter compared nested identity output against top-level lowercase keys and stopped on the first displayed result.",
+      "classification": "root metadata result-format mismatch; no content or SHA mismatch observed",
+      "resolution": "Rerun the five self-authored identity commands; unwrap identity and map LF/CR to lf/cr before comparison."
+    },
+    "parser_resolution": "All five rerun identities match expected bytes, LF/CR, Git blob and SHA256; no content discrepancy observed.",
+    "display_recovery": [
+      "Root CK combined display elided 17 tokens at review opening; explicit review LF1–12 completed the reading.",
+      "Root late plain report middle elision was recovered by explicit LF308–430 displays.",
+      "Each new CCL reviewer display issue and recovery is retained in its exact review/source record."
+    ],
+    "native_service_failures": "Two supplementary native turns ended in server output-stream disconnection. GAS frozen bodies and its complete later review were actually received; no missing extra proof reconstructed. New nonparticipant review_ccl completed CCL instead.",
+    "old_B45_B46": "No newly recovered original carriers. Existing exact recovery search and historical existence statements remain in PLR intake; no reconstruction.",
+    "external_person_directed_messages": 0,
+    "report_patch_recovery": "One attempted apply_patch matched only a sentence fragment instead of the complete file line, so it failed without changing the file. The complete-line patch then succeeded; the final report identity is checked after the correction."
+  },
+  "future_publication": {
+    "planned_selected_files": 15,
+    "planned_new_files": 14,
+    "planned_existing_edits": [
+      "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/ENTRY.md"
+    ],
+    "parent_commit": null,
+    "tree": null,
+    "commit": null,
+    "readback": null,
+    "receipt": "Actual resulting identities, nonforce expected-parent update, all selected canonical whole UTF8 readbacks and full parent/child preservation belong to a separate subsequent receipt. No future hash or success pre-certified."
+  },
+  "report_transcription_check": {
+    "reader": "/root/review_ccl",
+    "scope": "Complete unfrozen report 176 LF and freshly read GAS main204/review79, with exact GAS identities; CCL already retained from completed independent review. Peer-report table and external identities were not independently reread by this checker.",
+    "new_mathematical_votes": 0,
+    "original_frozen_author_or_review_changes": 0,
+    "required_report_wording_corrections": [
+      {
+        "location": "section 3",
+        "issue": "The joint C/E typesetting did not explicitly display C's upper bound",
+        "resolution": "Write three separate nonnegative difference bounds for C, E and K"
+      },
+      {
+        "location": "section 4",
+        "issue": "Capacity scope qualifications should be explicit at the displayed formula",
+        "resolution": "Add only on strong protection event A_C; threshold probability also requires positive reference capacity"
+      }
+    ],
+    "corrections_applied": true,
+    "formula_contract": "GAS constants and CCL completed Tgen^c restriction confirmed correct; no new theorem, new ancestor vote, or mathematical author correction.",
+    "final_checker_message": "Final bounded check found no other transcription errors in scope. Checker read initial report176 and GAS204+79; did not independently verify peer-report table or root publication history. Two report wording corrections are not GAS/CCL author mathematics corrections; no second review vote."
+  }
+}

@@ -1,6 +1,10 @@
 # 研究智能体团队
 
-**2026-10-11 接续当前入口：**Unit 仍为 Ising 3.3.4。[本批报告](output/continuation-nonsplit-residual-and-integer-attachment-2026-10-11.md)采用 [NPR](work/physical-pre-entrance-nonsplit-residual.md) 与 [DPL](work/next-batch-integer-current-plaquette-attachment.md) 各一份完整非作者 PASS。NPR 在同一原物理完成测度中把 PLR 残余进一步限于 \(\mathsf T_2^c\)：原第一流两个不同查询端点分量都碰目标球的事件由 P56 支付。先合并早索引与该事件，再花一次普通预算，连接误差仍为 \((1+t^{-2})\ell_R\)，仅新增 \(\epsilon_{\rm split}\)。
+**2026-10-11 接续当前入口：**Unit 仍为 Ising 3.3.4。[本批报告](output/continuation-generator-split-and-critical-cell-load-2026-10-11.md)采用 [GAS](work/physical-generator-anchored-split-budget.md) 与 [CCL](work/critical-cell-kernel-and-physical-capacity-load.md) 各一份完整非作者 PASS。固定 \(Z\cup\{a,b\}\) 支付 \(\mathsf T_2\cup\mathsf T_{\rm gen}\)，代价 \(2\epsilon_{\rm split}\)；更小残余仍在首次低响应入口前、原自然时钟与索引窗口内，普通修正保持一次。
+
+CCL 以 peer333 CK4–9 的固定源局部 TV 证明真实临界有限 cell 条件核，保留 post-heavy 双答及全部已查询边限制；精确还原四物理权、\(s_2/s'\) 与真实第二源。受保护核心容量给出 \(\mathcal C_{\rm eligible}\le E_P[\operatorname{cap}(K_a\cap U_R)\Omega_R]/(p_\dagger\kappa_R)\)，但合格覆盖与带未来得分后产生的原历史占用仍未支付。[接入与采用账](input/continuation-generator-split-and-critical-cell-load-2026-10-11.json)保十二原件、实际独审角色、CK 直接来源、晚到同行报告及 own1041 防覆盖基线。原固定纯幂、全实网格唯一非高斯场与完整 Möbius 原题仍 **OPEN**。
+
+**2026-10-11 NPR/DPL 历史入口：**Unit 仍为 Ising 3.3.4。[本批报告](output/continuation-nonsplit-residual-and-integer-attachment-2026-10-11.md)采用 [NPR](work/physical-pre-entrance-nonsplit-residual.md) 与 [DPL](work/next-batch-integer-current-plaquette-attachment.md) 各一份完整非作者 PASS。NPR 在同一原物理完成测度中把 PLR 残余进一步限于 \(\mathsf T_2^c\)：原第一流两个不同查询端点分量都碰目标球的事件由 P56 支付。先合并早索引与该事件，再花一次普通预算，连接误差仍为 \((1+t^{-2})\ell_R\)，仅新增 \(\epsilon_{\rm split}\)。
 
 DPL 在有限图、指定未读 cell 家族及强保护核条件下，保留实际两源和全部已查询整数计数，以完整整数 heat bath 获得 \(p_\dagger=1-\operatorname{sech}J/(1+\tanh^2J)\) 的完整支撑条件容量下界；宏观合格概率、未来得分和历史占用未付。[来源与采用](input/continuation-nonsplit-residual-and-integer-attachment-2026-10-11.json)保留两项作者/独审身份、前批真实提交、own1028防覆盖基线和3.3.8后到报告读域。原带权 nonsplit 入口前费用仍未证明趋零；固定纯幂、全实网格非高斯场与完整 Möbius 原题仍 **OPEN**。
 
