@@ -562,3 +562,116 @@ GN 已有的原 \(K\) 单点访问恒等式与全 Gaussian 校准给出
 下一作者批次研究 P55 密度对未知第一流的条件积分、真实完整第二流与第一流已查询计数上的可测接触，以及实际两流并支撑的分裂。这里尚未采纳 P57。主路线仍为原 NS stopped capture/source-response；唯一不同挑战路线仍为 fixed-L、原平面、参考测度不变的 fine-count KL。
 
 本批继续只更新这两件已有输出，完整作者与新审稿原文均在 JSON 内。执行环境此前离线且没有观察到恢复，因此未运行本地一致性检查，未声称零重打包或正式 plan／文件集索引集成。所有同行与根目录保持只读，历史字段及旧 MD 前缀保持不变。
+
+## 12. P57：真实第二流上的投影与并支撑分裂费用
+
+本批采纳了 PJP1–PJP26 的两个明确增量：对真实第二流及已查询第一流计数作条件投影，支付其中可见的目标接触；再支付剩余真实两流并支撑中的双侧目标分裂。与 P56 的第一流分裂及 P55 的早段／晚时钟支付合并时，普通损失只使用一次。**原始三维非高斯共形标度极限及 O1–O5 仍全部 OPEN。**
+
+### 12.1 当前远端与完整审读
+
+P56 已实际提交于 [a9267e3553d208cf02e785578b6c74ebf267cee6](https://github.com/ACACIA0047/ising-model/commit/a9267e3553d208cf02e785578b6c74ebf267cee6)。该两文件提交的完整真实回执归入本批 JSON；此前的字段与文字原样保留。
+
+本次完整 14-unit 只读摄入后，继续核对了 8284982b8cb7176ea2bd65167e7e32e64022c8e9 之前新出现的数学／完整审稿；提交准备时的最新远端边界为 3df166c47f986fbdf7bb29fec75be152fd57a14a。其他 unit 的新增提交均保留；本 unit 仍为已发布 P56 树 e84505280a79d5331ae5479c3723904266ea65d5，1435 个既有文件没有同 unit 并发改动。各项按实际阅读者、原件和读域记入 JSON；最新边界核对不冒充后来每项数学都已全文摄入，未把他人的阅读改记为 root 新独审。
+
+P57 的作者正文 423 LF、来源账 521 LF、独审报告 151 LF、逐项审稿账 725 LF、最终身份回执 186 LF，五件实际原文均已完整取回并逐段阅读。root 于 2026-10-11 23:11:18 UTC 接收，正文和来源账保持冻结时每个字节不变。新独审为 /root/p56_recovery_nonauthor_review：两个作者目标、15 个检查组覆盖 PJP1–26、零必改项、**一票**新独立审读；root、旧共同推导者和本次作者仍为作者侧。
+
+完整五件 raw、SHA256、实际 Git blob、作者／审稿角色及每次读域均嵌入本批 JSON。历史 pending 和传输前状态不被倒改；它们之后的实际审读、传递与采纳由独立记录说明。各次 unattached 传递均只涉及指定的本 unit 新对象，没有 commit 或 ref 更新；最终发布只修改现有两件输出。
+
+### 12.2 支付可见接触，保留完整真实第二源
+
+固定原 legal prefix 与实际 heavy 第一回答后，P55 的真实完成核可重排为
+\[
+ \Pi_\lambda^{\rm orig}
+ =P_D^A\otimes\Upsilon_\lambda .
+\]
+第二因子包含完整真实第二流、它的真实第二回答混合，以及第一流在全部已查边和当前边上的整数计数。三个物理密度 \(d_C,d_K,d_E\) 只依赖 \(D\) 上尚未知的第一流，故
+\[
+ E_{\Pi_\lambda^{\rm orig}}
+ [d_X\mid N_2,\ N_1|_{F_k\cup\{e_k\}}]
+ =\bar d_{X,\lambda}\le1.
+\]
+这是上述数据上的条件平均界；没有把未平均的物理密度说成点态不超过 1。
+
+令 \(\mathsf V_k\) 为原 roots 在
+\[
+ \operatorname{supp}_+(N_2)
+ \ \cup\ \operatorname{supp}_+(N_1|_{F_k\cup\{e_k\}})
+\]
+中连接到 \(Q_L(x)\cup Q_L(y)\) 的事件。此图含原已查 odd genealogy，且是原完整两流支撑的子图，所以 \(\mathsf V_k\) 蕴含原生成组件 \(K\) 命中目标邻域。先作合法的条件投影，再用既有 CGN/CGL 完整样本 cap 和 GN 邻域界，得到全查询索引的
+\[
+ \mathcal C(\mathsf V),\
+ \mathcal K(\mathsf V),\
+ \mathcal R^\omega(\mathsf V)
+ \le \Lambda b_R(L),\qquad
+ b_R(L)=\min\{1,16(2L+3)^3\delta_R\}.
+\]
+这个子费用不需要普通修正项。未来第一流查询所揭示的信息依赖未知 \(D\) 上的第一流，不能放入这个条件投影的数据中。
+
+### 12.3 真实并支撑分裂与一次普通损失
+
+\(\mathsf T_{\Sigma,k}\) 表示删掉当前边后的真实 \(n_1+n_2\) 中，两个查询端不连通且各自的组件都碰到目标球并集。它使用实际第二源 \(T_\epsilon\)，并允许两组件碰同一个目标球。
+
+固定两种实际奇偶回答后，当前两幅度之和为正的概率在 00 分支是
+\[
+ 1-\operatorname{sech}^2\beta_c=t^2,
+ \qquad t=\tanh\beta_c,
+\]
+其余分支是 1。先仅积分这两幅度，随后恢复原完整样本，最后固定目标内边界与原 \(K\) 的交集，才能按剩余并支撑中的有限连通类数收费。每个相关正计数桥边删除使该类数增一。于是
+\[
+ \mathcal C(\mathsf T_\Sigma),\
+ \mathcal R^\omega(\mathsf T_\Sigma)
+ \le t^{-2}\Lambda s_Lq_*,
+ \quad q_*=\lambda_R^2/V_R\le8\delta_R,
+ \quad
+ s_L=\begin{cases}48L^2+4,&L\ge1,\\2,&L=0.\end{cases}
+\]
+这里 \(L\) 是原整数半径。条件投影没有被误用于依赖未知第一流的分裂事件；随机 \(K\) 也没有在幅度积分时被错误地固定。
+
+与 P56 的第一流双侧分裂 \(\mathsf T_1\) 合并，设
+\[
+ \mathsf I=\mathsf V\cup\mathsf T_1\cup\mathsf T_\Sigma,\qquad
+ \varepsilon_R(L)=\Lambda b_R(L)
+ +(a_\beta^{-1}+t^{-2})\Lambda s_Lq_*,
+ \quad a_\beta=1-\operatorname{sech}\beta_c .
+\]
+则
+\[
+ \mathcal C(\mathsf I),\ \mathcal R^\omega(\mathsf I)
+ \le\varepsilon_R(L),\qquad
+ \mathcal K(\mathsf I)\le\varepsilon_R(L)+t^{-2}\ell_R .
+\]
+各项还可与原总质量 \(J_{0,R}\le3\) 取最小值。三个事件可重叠；不要求第一流分裂与并支撑分裂互相包含。
+
+进一步把早段 \(k<J\)、晚时钟 \(\mathcal A_k>B_{\rm clk}\lambda_R\)，以及中间窗口中的 \(\mathsf I\) 合成整个 Paid 区域。先支付整个区域上的 \(\mathcal C\)，再对它应用一次既有 \(\mathcal K-\mathcal C\) 比较，得到
+\[
+ \boxed{
+ \mathcal K\le\mathcal K_{\rm rem}
+ +J\Lambda b_R(L)+\min\{c_R,2160/B_{\rm clk}^2\}
+ +\varepsilon_R(L)+t^{-2}\ell_R .}
+\]
+\(\mathcal K_{\rm rem}\) 是原中间窗口与 \(\mathsf I^c\) 的交集上的同一真实费用。上述切分没有改变原停止。保持已有对数半径、\(\Lambda=\delta_R^{-\theta}\)、\(J=\lfloor\delta_R^{-a}\rfloor\)、\(0<a<1-\theta\) 及 \(B_{\rm clk}\to\infty\)，误差在给定正缺陷塌缩族上趋零；可见项为 \(O(\delta_R^{1-\theta}\log^3(1/\delta_R))\)，分裂项为相应的 \(\log^2\) 量级。没有构造这样的塌缩族。
+
+### 12.4 后继工作保留的精确缺口
+
+PJP25–26 的剩余式仍包含完整的四 Gaussian 权、原 heavy 系数、\(s_2/s'\)、真实第二回答混合、所有 queried counts，以及
+\[
+ f_{{\rm rem},\lambda}
+ =\frac{1}{\varpi_\lambda}
+ E_{\Pi_\lambda^{\rm orig}}
+ [\mathfrak t_\lambda(n_1)\mathbf1_{\mathsf I_\lambda^c}].
+\]
+不能将它换成只对第一流平均的事件概率。不可见区域内的原根到目标路径需要未知第一流正边；可能只有一侧第一流组件碰球，也可能真实并支撑通过第二流连接两端，这些情形尚未得到小量支付。
+
+冻结后，3.3.4 已发布并完整独审的 [PLR](https://github.com/ACACIA0047/ising-model/blob/8e916b8b1513238a9345c6706d15fd8a8243c99e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/physical-attachment-low-response-tail.md) 提供另一项可直接接续的支付。它使用原 \(m\le r_0\le\chi\) 与 P55 的精确平均 score，证明每一种物理费用在首次 live \(\chi\le\eta\) 后的整个尾部至多 \(c_R\eta+\ell_R\le3\eta+\delta_R\)，允许源再出现。入口产生的前一回答仍保留。该结果属于 3.3.4；不倒填为 P57 冻结稿的证明前提，也不新增其祖先审票。后继待估对象因此集中在上述中间补集、且尚未首次进入低响应的区间。
+
+随后发布的 3.3.4 NPR 已把 PLR 与 P56 第一流分裂的补集组合，并保留一次普通修正；这一组合归其原作者。其 DPL 也确实条件于完整真实第二流及 cell 外第一流整数，给出有限图受保护核心的方格附着与容量界，常数为 \(1-\operatorname{sech}J/(1+\tanh^2J)\)。两稿及两份完整独审已由 root 全文核对。DPL 没有任意未来物理得分或前缀占用的结论；P57 的具体增量是这里的物理密度投影、可见费用支付和实际并支撑分裂支付，没有对“观察真实第二流”这一宽泛做法提出独占新意。同行历史 pending 原稿头由其后来已发布的完整审稿与采纳记录说明。
+
+另一项去重已确认：SD/FD 的 one-good prospective source 支付及其固定 both-weak 补集，本来已经进入本费用的 retained mask。再次添加同一源阈值不会产生新缩减，不把旧支付改记为新成果。3.3.3 新 MSB 的命中源子集 \(W\) 与本费用的全残余源 \(S\) 也不混同。
+
+终端双真空条件分解与交换已作为作者侧探索核对；它们尚未提供命中条件下整笔物理费用的统一可积性，亦未支付稍后才变可见之前的等待费用。这些探索没有被采纳成新的支付定理。原始正捕获、全部源费用、同一极限场的非高斯性与完整共形协变仍未证明。
+
+### 12.5 来源与维护边界
+
+完整 14-unit 来源图、Ising 3 的实际经典场／热窗口证明及其已读祖先边界、DSS 有效矩阵输入、零场 raw-fourth 修复，以及新 EFNR、PLR、NPR、DPL、MSB、3.3.7 三组、3.3.8 五组和 3.3.9 四组推导的精确来源均在 JSON 中分别记账。同行的条件性全场或信息长度结论保留其条件；没有按 unit 地位给结论排序，没有修改任何同行文件。
+
+本次仅追加这两件已有输出。执行环境仍无已观察到的恢复证据，未运行本地一致性检查，也未声称正式 plan／文件集索引已集成。完整冻结原文可从 JSON 取回。主路线继续是原 NS stopped capture/source-response；唯一不同挑战路线保持 fixed-L、原平面、参考测度不变的 fine-count KL。
