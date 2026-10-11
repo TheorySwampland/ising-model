@@ -1,0 +1,3721 @@
+{
+  "schema": "ising-3.3.2-batch101-publication-receipt-v1",
+  "recorded_at_utc": "2026-10-11 23:26:07 UTC",
+  "unit": "Ising 3.3.2",
+  "original_target": "OPEN",
+  "publication": {
+    "commit": "4629abec4329d61616b606f8f42e7eaa2b36010b",
+    "commit_time": "2026-10-11T23:24:23Z",
+    "parent": "3df166c47f986fbdf7bb29fec75be152fd57a14a",
+    "root": "b979c6dc5bb3f5b9808848994663fe0e830577f8",
+    "research": "6f7d5819969916e76982b1aa6fed39e568c44f23",
+    "own_tree": "29fb374a9c18ed56aae5dc5d5ca2d1cf6d7e970e",
+    "files": 19,
+    "bytes": 2700597,
+    "added": 14,
+    "modified": 5,
+    "deleted": 0,
+    "nonforce": true,
+    "expected_parent": "3df166c47f986fbdf7bb29fec75be152fd57a14a",
+    "ref_update_confirmed": true,
+    "mutation_retries": 0
+  },
+  "mathematical_adoption": {
+    "subjects": [
+      "CEV",
+      "EFNT"
+    ],
+    "four_exact_frozen_mathematical_bodies": true,
+    "new_complete_nonauthor_PASS_per_subject": 1,
+    "mandatory_revisions": 0,
+    "every_author_accepted_entire_review": true,
+    "raw_historical_statuses_preserved": true,
+    "unadopted_successor_statuses_preserved": true,
+    "amplitude_branch": "EFNT requires explicit A_c>0 and declared covariance/homogeneous inputs; it is an upper-certificate obstruction, not a lower bound on physical response."
+  },
+  "complete_actual_readback": {
+    "readback_at_utc": "2026-10-11 23:24:53 UTC",
+    "immutable_commit": "4629abec4329d61616b606f8f42e7eaa2b36010b",
+    "count": 19,
+    "bytes": 2700597,
+    "all_full_bodies_equal": true,
+    "files": [
+      {
+        "path": "ENTRY.md",
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/ENTRY.md",
+        "ref": "4629abec4329d61616b606f8f42e7eaa2b36010b",
+        "git_blob": "2d709714f92ffce6eb7b2bf76b0cab678168a5a0",
+        "bytes": 304263,
+        "lf": 1842,
+        "cr": 0,
+        "sha256": "dbed56d03acbea7edecf0fa88a8d2b249f98769236d842e882333d9b67ea888d",
+        "whole_actual_body_equal_prepared": true
+      },
+      {
+        "path": "README.md",
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/README.md",
+        "ref": "4629abec4329d61616b606f8f42e7eaa2b36010b",
+        "git_blob": "9b7888fa38fff4e3e77c14459578efb2e3b86d80",
+        "bytes": 330572,
+        "lf": 2796,
+        "cr": 0,
+        "sha256": "25efe015497b402d12152a466812500bdcbeabb0f5b03616aa7fdc2e8346cd34",
+        "whole_actual_body_equal_prepared": true
+      },
+      {
+        "path": "checks/README.md",
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/checks/README.md",
+        "ref": "4629abec4329d61616b606f8f42e7eaa2b36010b",
+        "git_blob": "acf1d8c0113606eb2e1d1ea718b18d9d4ec97ca6",
+        "bytes": 187842,
+        "lf": 1062,
+        "cr": 0,
+        "sha256": "f76b38b67cd163b6ef79754f8397e81d6baff6ab1f496dc7575e93cdd0946226",
+        "whole_actual_body_equal_prepared": true
+      },
+      {
+        "path": "checks/batch101-artifact-report.json",
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/checks/batch101-artifact-report.json",
+        "ref": "4629abec4329d61616b606f8f42e7eaa2b36010b",
+        "git_blob": "1e870b7866922240d9eaef6518f4343f560a0c1e",
+        "bytes": 13297,
+        "lf": 401,
+        "cr": 0,
+        "sha256": "9a7de49a9d295e234e508c1c4a4463dc39012f2637b4cd5cd6bf9a78d1e7741b",
+        "whole_actual_body_equal_prepared": true
+      },
+      {
+        "path": "input/batch101-frontier-intake.md",
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch101-frontier-intake.md",
+        "ref": "4629abec4329d61616b606f8f42e7eaa2b36010b",
+        "git_blob": "ba005c09f7e3ae49d6e2b8aa03023f1accfbbf82",
+        "bytes": 7797,
+        "lf": 49,
+        "cr": 0,
+        "sha256": "d1d474dab6268a636f4c6054ddea5bb70dcd38102e90be84e28b9d06704f7039",
+        "whole_actual_body_equal_prepared": true
+      },
+      {
+        "path": "input/batch101-frontier-sources.json",
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch101-frontier-sources.json",
+        "ref": "4629abec4329d61616b606f8f42e7eaa2b36010b",
+        "git_blob": "60ba731ff702291598904ec3d5269c053881f684",
+        "bytes": 47407,
+        "lf": 19,
+        "cr": 0,
+        "sha256": "0c5bf392ad84b72813497489cb61c76f7e6c6548dee1e0a09b0af572a35bd0dc",
+        "whole_actual_body_equal_prepared": true
+      },
+      {
+        "path": "input/batch101-intake-index.json",
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch101-intake-index.json",
+        "ref": "4629abec4329d61616b606f8f42e7eaa2b36010b",
+        "git_blob": "d3e1b42cde46c0e860bf931c31c4d94f64ccf8e1",
+        "bytes": 29282,
+        "lf": 702,
+        "cr": 0,
+        "sha256": "e43e78a04b55360246cbb4b108d0ee130e580c65eadc6dbf2b5b88e952ef9dfa",
+        "whole_actual_body_equal_prepared": true
+      },
+      {
+        "path": "input/batch101-p56-intake.md",
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch101-p56-intake.md",
+        "ref": "4629abec4329d61616b606f8f42e7eaa2b36010b",
+        "git_blob": "e80d0b2bf408288a7cfe7dd827e219494a9302ab",
+        "bytes": 7125,
+        "lf": 76,
+        "cr": 0,
+        "sha256": "981a375bdf75bb2932247b541ea6467f988b6254289712bf17a0b147ce329a5c",
+        "whole_actual_body_equal_prepared": true
+      },
+      {
+        "path": "input/batch101-source-index.json",
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch101-source-index.json",
+        "ref": "4629abec4329d61616b606f8f42e7eaa2b36010b",
+        "git_blob": "45a4d5d8f35f59f353a762d2ccd267540f38efa0",
+        "bytes": 38125,
+        "lf": 854,
+        "cr": 0,
+        "sha256": "7818dacf1185617bdb5750f7c4f1eb979c7898488bd4a74733ffc08adfee97ff",
+        "whole_actual_body_equal_prepared": true
+      },
+      {
+        "path": "input/batch101-source-records.json",
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch101-source-records.json",
+        "ref": "4629abec4329d61616b606f8f42e7eaa2b36010b",
+        "git_blob": "1eeb1a65e332dffac500eea03e38ed3a04709fbf",
+        "bytes": 715059,
+        "lf": 475,
+        "cr": 0,
+        "sha256": "c891ebc742cff9c0da4e571b3bdbcd82a25619308e44aeae4431a71eeefebee0",
+        "whole_actual_body_equal_prepared": true
+      },
+      {
+        "path": "input/batch101-spectral-source-audit.md",
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch101-spectral-source-audit.md",
+        "ref": "4629abec4329d61616b606f8f42e7eaa2b36010b",
+        "git_blob": "c0fe3a6cd99661a2d69244f0e566724174677bee",
+        "bytes": 17093,
+        "lf": 106,
+        "cr": 0,
+        "sha256": "eb791db70331b00d6de36a5de6e41da9ab21c98e5af7a41388071a307132fcda",
+        "whole_actual_body_equal_prepared": true
+      },
+      {
+        "path": "input/batch101-unadopted-records.json",
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch101-unadopted-records.json",
+        "ref": "4629abec4329d61616b606f8f42e7eaa2b36010b",
+        "git_blob": "abc379886fcf1ee79bed0a581a9d8dd3f1db72ee",
+        "bytes": 125187,
+        "lf": 419,
+        "cr": 0,
+        "sha256": "58a060a9ba027a9ab742657abe2ab2012c8c368baadafe839fc259bc879357f8",
+        "whole_actual_body_equal_prepared": true
+      },
+      {
+        "path": "output/batch101-report.md",
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/output/batch101-report.md",
+        "ref": "4629abec4329d61616b606f8f42e7eaa2b36010b",
+        "git_blob": "d0fa08c2ff9e504c0fba705eff333a1b2f30d6fb",
+        "bytes": 13536,
+        "lf": 118,
+        "cr": 0,
+        "sha256": "67e60b4b916f9521c4d435d1206f453f79000314d40127a47a9329774f76c6dc",
+        "whole_actual_body_equal_prepared": true
+      },
+      {
+        "path": "output/status.md",
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/output/status.md",
+        "ref": "4629abec4329d61616b606f8f42e7eaa2b36010b",
+        "git_blob": "0e1751967b7a4f42d1009a2a5a739ded63ca9d3b",
+        "bytes": 426217,
+        "lf": 4329,
+        "cr": 0,
+        "sha256": "28f83095bfb0394162eb7d0b61d2bea7eeba86c7d840cd7e8144a91877f891b1",
+        "whole_actual_body_equal_prepared": true
+      },
+      {
+        "path": "work/completed-edge-variance-increments.md",
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/completed-edge-variance-increments.md",
+        "ref": "4629abec4329d61616b606f8f42e7eaa2b36010b",
+        "git_blob": "10c9f5a8013280e07dbb9091f54c9b1c9b2a952f",
+        "bytes": 14168,
+        "lf": 183,
+        "cr": 0,
+        "sha256": "8766600bf0ec8e6ee8a39b4c6765ac6055b8419f92805a6df40830cf09124baf",
+        "whole_actual_body_equal_prepared": true
+      },
+      {
+        "path": "work/coulomb-thermal-window-and-deletion-certificate-limit.md",
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/coulomb-thermal-window-and-deletion-certificate-limit.md",
+        "ref": "4629abec4329d61616b606f8f42e7eaa2b36010b",
+        "git_blob": "0c20e2ac920d0b54fd661015c4e048fb1f1a3f5f",
+        "bytes": 15995,
+        "lf": 225,
+        "cr": 0,
+        "sha256": "6e842f7cc0d1b90002b7c7ce0c8f5def67c998dd310f76cb048a0ca5952a7875",
+        "whole_actual_body_equal_prepared": true
+      },
+      {
+        "path": "work/review-completed-edge-variance-increments.md",
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-completed-edge-variance-increments.md",
+        "ref": "4629abec4329d61616b606f8f42e7eaa2b36010b",
+        "git_blob": "8d93e490ecec15a2b25383cc31ff811c5133db47",
+        "bytes": 22825,
+        "lf": 115,
+        "cr": 0,
+        "sha256": "daa19c71f0027115df8f1061ba4a5398407aa334fa2bddb83786eb05c66800da",
+        "whole_actual_body_equal_prepared": true
+      },
+      {
+        "path": "work/review-coulomb-thermal-window-and-deletion-certificate-limit.md",
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-coulomb-thermal-window-and-deletion-certificate-limit.md",
+        "ref": "4629abec4329d61616b606f8f42e7eaa2b36010b",
+        "git_blob": "07ad79270aa585c81a221719c353b9b434d31165",
+        "bytes": 23133,
+        "lf": 180,
+        "cr": 0,
+        "sha256": "bedca9afaaeeb1e12070264dae35d8eca5a27232cde04be505e269464db668f1",
+        "whole_actual_body_equal_prepared": true
+      },
+      {
+        "path": "work/source-audit.md",
+        "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/source-audit.md",
+        "ref": "4629abec4329d61616b606f8f42e7eaa2b36010b",
+        "git_blob": "5058a4953ef21e5a27e70aec10ec5bb896441dc1",
+        "bytes": 361674,
+        "lf": 1779,
+        "cr": 0,
+        "sha256": "8593195685fdff2ae61a363673413327cb30d4dddd137dc0a4859fa0c13a5da7",
+        "whole_actual_body_equal_prepared": true
+      }
+    ]
+  },
+  "complete_scope_verification": {
+    "parent": "3df166c47f986fbdf7bb29fec75be152fd57a14a",
+    "parent_root": "81c383c25e0318cc3e88ae1c18b95e9242189752",
+    "parent_research": "1ad0e02b85bdfc40d743d6f784ea019c3f1ac9fc",
+    "parent_own": "c85b14a25938a3a588ff13c3bb5537de36a578e5",
+    "candidate_root": "b979c6dc5bb3f5b9808848994663fe0e830577f8",
+    "candidate_research": "6f7d5819969916e76982b1aa6fed39e568c44f23",
+    "candidate_own": "29fb374a9c18ed56aae5dc5d5ca2d1cf6d7e970e",
+    "all_shared_root_entries_unchanged": true,
+    "all_thirteen_peer_subtrees_unchanged": true,
+    "all_other_research_entries_unchanged": true,
+    "all_undeclared_own_blobs_unchanged": true,
+    "own_before_count": 1222,
+    "own_after_count": 1236,
+    "changed_count": 19,
+    "expected_only_prefix": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/",
+    "truncated": false,
+    "changed": [
+      {
+        "path": "ENTRY.md",
+        "before": "d518b3699817861781fda99ea9b0677b0fe9272e",
+        "after": "2d709714f92ffce6eb7b2bf76b0cab678168a5a0"
+      },
+      {
+        "path": "README.md",
+        "before": "62d65177918d2996187069f1440de5ce173dcc62",
+        "after": "9b7888fa38fff4e3e77c14459578efb2e3b86d80"
+      },
+      {
+        "path": "checks/README.md",
+        "before": "b7369fd342335b3bf619abef54ae224f35969e10",
+        "after": "acf1d8c0113606eb2e1d1ea718b18d9d4ec97ca6"
+      },
+      {
+        "path": "output/status.md",
+        "before": "b5402a77b8b90777b748d774d76a19d6ce646219",
+        "after": "0e1751967b7a4f42d1009a2a5a739ded63ca9d3b"
+      },
+      {
+        "path": "work/source-audit.md",
+        "before": "d740dcd29c265df65123de6fbb5a872bdc3f4a1e",
+        "after": "5058a4953ef21e5a27e70aec10ec5bb896441dc1"
+      },
+      {
+        "path": "checks/batch101-artifact-report.json",
+        "before": null,
+        "after": "1e870b7866922240d9eaef6518f4343f560a0c1e"
+      },
+      {
+        "path": "input/batch101-frontier-intake.md",
+        "before": null,
+        "after": "ba005c09f7e3ae49d6e2b8aa03023f1accfbbf82"
+      },
+      {
+        "path": "input/batch101-frontier-sources.json",
+        "before": null,
+        "after": "60ba731ff702291598904ec3d5269c053881f684"
+      },
+      {
+        "path": "input/batch101-intake-index.json",
+        "before": null,
+        "after": "d3e1b42cde46c0e860bf931c31c4d94f64ccf8e1"
+      },
+      {
+        "path": "input/batch101-p56-intake.md",
+        "before": null,
+        "after": "e80d0b2bf408288a7cfe7dd827e219494a9302ab"
+      },
+      {
+        "path": "input/batch101-source-index.json",
+        "before": null,
+        "after": "45a4d5d8f35f59f353a762d2ccd267540f38efa0"
+      },
+      {
+        "path": "input/batch101-source-records.json",
+        "before": null,
+        "after": "1eeb1a65e332dffac500eea03e38ed3a04709fbf"
+      },
+      {
+        "path": "input/batch101-spectral-source-audit.md",
+        "before": null,
+        "after": "c0fe3a6cd99661a2d69244f0e566724174677bee"
+      },
+      {
+        "path": "input/batch101-unadopted-records.json",
+        "before": null,
+        "after": "abc379886fcf1ee79bed0a581a9d8dd3f1db72ee"
+      },
+      {
+        "path": "output/batch101-report.md",
+        "before": null,
+        "after": "d0fa08c2ff9e504c0fba705eff333a1b2f30d6fb"
+      },
+      {
+        "path": "work/completed-edge-variance-increments.md",
+        "before": null,
+        "after": "10c9f5a8013280e07dbb9091f54c9b1c9b2a952f"
+      },
+      {
+        "path": "work/coulomb-thermal-window-and-deletion-certificate-limit.md",
+        "before": null,
+        "after": "0c20e2ac920d0b54fd661015c4e048fb1f1a3f5f"
+      },
+      {
+        "path": "work/review-completed-edge-variance-increments.md",
+        "before": null,
+        "after": "8d93e490ecec15a2b25383cc31ff811c5133db47"
+      },
+      {
+        "path": "work/review-coulomb-thermal-window-and-deletion-certificate-limit.md",
+        "before": null,
+        "after": "07ad79270aa585c81a221719c353b9b434d31165"
+      }
+    ],
+    "late_peer_deltas": [
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3",
+        "before_tree": "0bc162c63006f0d174c227e2cc7eedb50042cc85",
+        "after_tree": "4ffebed82eddda57e689d7a8e69dc03572297327",
+        "blob_count": 8918,
+        "complete_recursive_tree": true,
+        "truncated": false,
+        "delta": [
+          {
+            "path": "ENTRY.md",
+            "before": {
+              "path": "ENTRY.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "cc48a55ce42d6164102f10c40f203bfe58752f08",
+              "size": 167759,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/cc48a55ce42d6164102f10c40f203bfe58752f08"
+            },
+            "after": {
+              "path": "ENTRY.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "494d04a6857164ea57564c1efdcbe740c78d4518",
+              "size": 168971,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/494d04a6857164ea57564c1efdcbe740c78d4518"
+            }
+          },
+          {
+            "path": "README.md",
+            "before": {
+              "path": "README.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "98258a16a2aac4d9b7ffa9cb4677282cfc05e435",
+              "size": 418055,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/98258a16a2aac4d9b7ffa9cb4677282cfc05e435"
+            },
+            "after": {
+              "path": "README.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "22aa0d180a4c6fb292663ae78da95847f1aba390",
+              "size": 419892,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/22aa0d180a4c6fb292663ae78da95847f1aba390"
+            }
+          },
+          {
+            "path": "output/status.md",
+            "before": {
+              "path": "output/status.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "fdb4b2113faa3ffc10b47f4de7081356908f6718",
+              "size": 554795,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/fdb4b2113faa3ffc10b47f4de7081356908f6718"
+            },
+            "after": {
+              "path": "output/status.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "0f370d7290dac1ce565c4a1df68167e9c3012705",
+              "size": 556637,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/0f370d7290dac1ce565c4a1df68167e9c3012705"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget-source-audit.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget-source-audit.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "6f24967a3758a18d03db7793a74d99a9ae2a8573",
+              "size": 5955,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/6f24967a3758a18d03db7793a74d99a9ae2a8573"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget-source-manifest.json",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget-source-manifest.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "d129c04bb414979d61f7999ff3067ca683d3c5ca",
+              "size": 77260,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/d129c04bb414979d61f7999ff3067ca683d3c5ca"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/README.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/README.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "e33a2dabc22c158ebaa9ab70d3b5c8f0e2636c1b",
+              "size": 2107,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/e33a2dabc22c158ebaa9ab70d3b5c8f0e2636c1b"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/author/candidate/candidate-freeze.json",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/author/candidate/candidate-freeze.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "0a775b98883f783ada782ec34403719ce8c96f71",
+              "size": 3786,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/0a775b98883f783ada782ec34403719ce8c96f71"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/author/candidate/complete-review-request.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/author/candidate/complete-review-request.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "7870c744c2f1640615e73bbb4d10248d6cd37e59",
+              "size": 8043,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/7870c744c2f1640615e73bbb4d10248d6cd37e59"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/author/candidate/contribution-and-execution.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/author/candidate/contribution-and-execution.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "dccc8bdf5467699503290b249c58360feb3a0a3a",
+              "size": 11517,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/dccc8bdf5467699503290b249c58360feb3a0a3a"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/author/candidate/draft-format-repair.json",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/author/candidate/draft-format-repair.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "607c330002186fa016f9505b1d755f9abc10e6f8",
+              "size": 605,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/607c330002186fa016f9505b1d755f9abc10e6f8"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/author/candidate/freeze_candidate.py",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/author/candidate/freeze_candidate.py",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "292084c37d90954c5a43a627c1336ddd859806cb",
+              "size": 4377,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/292084c37d90954c5a43a627c1336ddd859806cb"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/author/candidate/minimum-lift-source-budget-and-response-denominator.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/author/candidate/minimum-lift-source-budget-and-response-denominator.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "bd3f92801947669b23c872dfafa1e0064bfec587",
+              "size": 31961,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/bd3f92801947669b23c872dfafa1e0064bfec587"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/author/candidate/repair_draft_tex_bytes.py",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/author/candidate/repair_draft_tex_bytes.py",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "bcfd24449b88b2e5294f22be200eb5c0bfc310d5",
+              "size": 1456,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/bcfd24449b88b2e5294f22be200eb5c0bfc310d5"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/author/dss-retrieval-boundary.json",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/author/dss-retrieval-boundary.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "7905d6376a0dc2762a72125f6468b6e6d1d1befe",
+              "size": 965,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/7905d6376a0dc2762a72125f6468b6e6d1d1befe"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/author/freeze_preparation.py",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/author/freeze_preparation.py",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "5b26107248edf5ec67a454e60b456c5908d63417",
+              "size": 2538,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/5b26107248edf5ec67a454e60b456c5908d63417"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/author/post-preparation/received-history.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/author/post-preparation/received-history.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "f86ff021fb8626ba326054b8cb171498c44cd460",
+              "size": 5797,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/f86ff021fb8626ba326054b8cb171498c44cd460"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/author/post-preparation/root-four-cycle-prediction-contrast.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/author/post-preparation/root-four-cycle-prediction-contrast.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "337a2f5b02f5288314b7ff70580b3524fdc96f50",
+              "size": 4655,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/337a2f5b02f5288314b7ff70580b3524fdc96f50"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/author/preparation-freeze.json",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/author/preparation-freeze.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "f5d8bf321e7212b8b413ee57f8c56ef7c13cb6aa",
+              "size": 9055,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/f5d8bf321e7212b8b413ee57f8c56ef7c13cb6aa"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/author/preparation.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/author/preparation.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "9e34f18362b9360bffecd19d16dad11b4d3988b4",
+              "size": 9531,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/9e34f18362b9360bffecd19d16dad11b4d3988b4"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/author/selected-tree-leaves.json",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/author/selected-tree-leaves.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "d188276c4f5af98fe15d342aef20cac7c9fd4f01",
+              "size": 4256,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/d188276c4f5af98fe15d342aef20cac7c9fd4f01"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/author/source-expected-v2.json",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/author/source-expected-v2.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "e79cdef607c2629b0358c1014e349b522a0c6560",
+              "size": 14306,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/e79cdef607c2629b0358c1014e349b522a0c6560"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/author/source-expected.json",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/author/source-expected.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "6a9ae8ef64a011c31a16884ce039aeefda5d6f46",
+              "size": 13525,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/6a9ae8ef64a011c31a16884ce039aeefda5d6f46"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/author/source-identities.json",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/author/source-identities.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "7dd844056857c2eb41f8952250c75c571bb9a21d",
+              "size": 23533,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/7dd844056857c2eb41f8952250c75c571bb9a21d"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/author/source/AGENTS.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/author/source/AGENTS.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "0f0b092d419aeb62b1cccce22a8c66929b38e05a",
+              "size": 817,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/0f0b092d419aeb62b1cccce22a8c66929b38e05a"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/author/source/ENTRY.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/author/source/ENTRY.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "cc48a55ce42d6164102f10c40f203bfe58752f08",
+              "size": 167759,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/cc48a55ce42d6164102f10c40f203bfe58752f08"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/author/source/ancestors/CE.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/author/source/ancestors/CE.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "6a2fa624bb439879c99a224837abe566b779cc5c",
+              "size": 27373,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/6a2fa624bb439879c99a224837abe566b779cc5c"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/author/source/ancestors/HP.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/author/source/ancestors/HP.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "3c3876178ed92e47961d7ee0aaa6c2ab057ca9da",
+              "size": 23256,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/3c3876178ed92e47961d7ee0aaa6c2ab057ca9da"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/author/source/ancestors/HSA-review.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/author/source/ancestors/HSA-review.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "28fca436d0e09df9ac357b3dd1aafa695a729b69",
+              "size": 23962,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/28fca436d0e09df9ac357b3dd1aafa695a729b69"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/author/source/ancestors/HSA.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/author/source/ancestors/HSA.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "2925c3ec80ec2cdd35d5aef4a9a91c3acfcee4c2",
+              "size": 21494,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/2925c3ec80ec2cdd35d5aef4a9a91c3acfcee4c2"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/author/source/ancestors/NPF-identities.json",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/author/source/ancestors/NPF-identities.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "23a22c70638640ba5dd4ea259859b4241913f66e",
+              "size": 3952,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/23a22c70638640ba5dd4ea259859b4241913f66e"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/author/source/ancestors/SP-review.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/author/source/ancestors/SP-review.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "fed141c144440dab2c29f080e5b66b1e5bd5b086",
+              "size": 31503,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/fed141c144440dab2c29f080e5b66b1e5bd5b086"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/author/source/ancestors/SP.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/author/source/ancestors/SP.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "53f06f1a5b5438ac2f6aaa1c2048e9e0642ecbb5",
+              "size": 19713,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/53f06f1a5b5438ac2f6aaa1c2048e9e0642ecbb5"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/author/source/input/minimal-source-hit-and-late-chi-lift-source-audit.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/author/source/input/minimal-source-hit-and-late-chi-lift-source-audit.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "ed6a2ab0178fee7b84621d36de3c24075fc9628a",
+              "size": 5792,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/ed6a2ab0178fee7b84621d36de3c24075fc9628a"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/author/source/input/physical-spin-resampling-and-terminal-prediction-source-audit.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/author/source/input/physical-spin-resampling-and-terminal-prediction-source-audit.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "eed59f26131bbe34d9a06541d7f906168ecf5118",
+              "size": 10139,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/eed59f26131bbe34d9a06541d7f906168ecf5118"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/author/source/input/problem.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/author/source/input/problem.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "56bf8b6e961c7421f5f71ea4d8a8c44d75250b81",
+              "size": 2519,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/56bf8b6e961c7421f5f71ea4d8a8c44d75250b81"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/author/source/primary/dss-proof-tool-result.json",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/author/source/primary/dss-proof-tool-result.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "50601d57406f3ef73cabed3b30268a6a745d7344",
+              "size": 22275,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/50601d57406f3ef73cabed3b30268a6a745d7344"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/author/source/work/capped-original-completion-and-terminal-variance.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/author/source/work/capped-original-completion-and-terminal-variance.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "2571f1fd42ba0e35835edc1f96a17e1487b91c5d",
+              "size": 20451,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/2571f1fd42ba0e35835edc1f96a17e1487b91c5d"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/author/source/work/completed-geometry-and-pinned-response-interface.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/author/source/work/completed-geometry-and-pinned-response-interface.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "a5116d8553b2e352dd39ca33c15f71061facf322",
+              "size": 18750,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/a5116d8553b2e352dd39ca33c15f71061facf322"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/author/source/work/conditional-completion-and-unpaid-prediction-contrast.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/author/source/work/conditional-completion-and-unpaid-prediction-contrast.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "0c50f52dc5a68506c991ce9db7a8ab6b8adbaaa0",
+              "size": 10046,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/0c50f52dc5a68506c991ce9db7a8ab6b8adbaaa0"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/author/source/work/minimal-source-hit-lift-of-the-original-late-chi.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/author/source/work/minimal-source-hit-lift-of-the-original-late-chi.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "a82ad117c5d20a3dd7e4aaff9365257bf3a0803e",
+              "size": 19570,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/a82ad117c5d20a3dd7e4aaff9365257bf3a0803e"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/author/source/work/original-input-retention-on-sq-corridors.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/author/source/work/original-input-retention-on-sq-corridors.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "e86988b406fc453ad27b7d0ed054ed9d427b6dad",
+              "size": 18056,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/e86988b406fc453ad27b7d0ed054ed9d427b6dad"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/author/source/work/review-conditional-completion-and-unpaid-prediction-contrast.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/author/source/work/review-conditional-completion-and-unpaid-prediction-contrast.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "3b35f8d6a918409da0d542102e84ef18ba80d9e5",
+              "size": 13881,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/3b35f8d6a918409da0d542102e84ef18ba80d9e5"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/author/source/work/review-minimal-source-hit-lift-of-the-original-late-chi.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/author/source/work/review-minimal-source-hit-lift-of-the-original-late-chi.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "268a4775f35d1b76b5d43fd26186b14bd72ecd79",
+              "size": 13131,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/268a4775f35d1b76b5d43fd26186b14bd72ecd79"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/author/source/work/review-original-input-retention-on-sq-corridors.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/author/source/work/review-original-input-retention-on-sq-corridors.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "0eee27c546f34d20fe66818bc534dd237f3349e1",
+              "size": 18760,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/0eee27c546f34d20fe66818bc534dd237f3349e1"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/author/source/work/review-terminal-full-pool-contact-and-prediction.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/author/source/work/review-terminal-full-pool-contact-and-prediction.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "5fc9cdcc1061b263021d7a2d7e56924454aefda3",
+              "size": 16021,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/5fc9cdcc1061b263021d7a2d7e56924454aefda3"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/author/source/work/separated-source-windows-and-original-prefix-loss.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/author/source/work/separated-source-windows-and-original-prefix-loss.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "3a866099cf62024fb2ce6cdb4cae122b7dd7f97d",
+              "size": 28540,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/3a866099cf62024fb2ce6cdb4cae122b7dd7f97d"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/author/source/work/source-normalized-return-flux.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/author/source/work/source-normalized-return-flux.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "9b34dd1fa00137e1210e3dd0ef1dc438a76767c7",
+              "size": 19440,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/9b34dd1fa00137e1210e3dd0ef1dc438a76767c7"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/author/source/work/terminal-full-pool-contact-and-prediction.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/author/source/work/terminal-full-pool-contact-and-prediction.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "7e4f05c563318ef147954c1c366c64bcb58b18b4",
+              "size": 15201,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/7e4f05c563318ef147954c1c366c64bcb58b18b4"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/review/candidate/author-metadata-check.json",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/review/candidate/author-metadata-check.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "1c882ee1ced72cd119de2bac461cd6330fadb5b3",
+              "size": 10078,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/1c882ee1ced72cd119de2bac461cd6330fadb5b3"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/review/candidate/author-source-tree-crosscheck.json",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/review/candidate/author-source-tree-crosscheck.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "e6e1874845f84e461de870e9466f8a93c3a4c57c",
+              "size": 12719,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/e6e1874845f84e461de870e9466f8a93c3a4c57c"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/review/candidate/complete-independent-review.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/review/candidate/complete-independent-review.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "e05a751590a20f9bccd7258d471fd64d8ade89cc",
+              "size": 29033,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/e05a751590a20f9bccd7258d471fd64d8ade89cc"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/review/candidate/final-contact-and-execution.json",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/review/candidate/final-contact-and-execution.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "3239c5836bf18b2f136171cda5dbc8bb59b35144",
+              "size": 3348,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/3239c5836bf18b2f136171cda5dbc8bb59b35144"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/review/candidate/final-verification.json",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/review/candidate/final-verification.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "9a6251b74b77c1620db3b3a670dc981ac06ddb84",
+              "size": 29694,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/9a6251b74b77c1620db3b3a670dc981ac06ddb84"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/review/candidate/intake-byte-identities.json",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/review/candidate/intake-byte-identities.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "44803ea7c3ebda4ce6aeb64d261349d60873f965",
+              "size": 2841,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/44803ea7c3ebda4ce6aeb64d261349d60873f965"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/review/candidate/received/candidate/candidate-freeze.json",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/review/candidate/received/candidate/candidate-freeze.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "0a775b98883f783ada782ec34403719ce8c96f71",
+              "size": 3786,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/0a775b98883f783ada782ec34403719ce8c96f71"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/review/candidate/received/candidate/complete-review-request.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/review/candidate/received/candidate/complete-review-request.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "7870c744c2f1640615e73bbb4d10248d6cd37e59",
+              "size": 8043,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/7870c744c2f1640615e73bbb4d10248d6cd37e59"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/review/candidate/received/candidate/contribution-and-execution.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/review/candidate/received/candidate/contribution-and-execution.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "dccc8bdf5467699503290b249c58360feb3a0a3a",
+              "size": 11517,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/dccc8bdf5467699503290b249c58360feb3a0a3a"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/review/candidate/received/candidate/draft-format-repair.json",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/review/candidate/received/candidate/draft-format-repair.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "607c330002186fa016f9505b1d755f9abc10e6f8",
+              "size": 605,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/607c330002186fa016f9505b1d755f9abc10e6f8"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/review/candidate/received/candidate/freeze_candidate.py",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/review/candidate/received/candidate/freeze_candidate.py",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "292084c37d90954c5a43a627c1336ddd859806cb",
+              "size": 4377,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/292084c37d90954c5a43a627c1336ddd859806cb"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/review/candidate/received/candidate/minimum-lift-source-budget-and-response-denominator.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/review/candidate/received/candidate/minimum-lift-source-budget-and-response-denominator.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "bd3f92801947669b23c872dfafa1e0064bfec587",
+              "size": 31961,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/bd3f92801947669b23c872dfafa1e0064bfec587"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/review/candidate/received/candidate/repair_draft_tex_bytes.py",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/review/candidate/received/candidate/repair_draft_tex_bytes.py",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "bcfd24449b88b2e5294f22be200eb5c0bfc310d5",
+              "size": 1456,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/bcfd24449b88b2e5294f22be200eb5c0bfc310d5"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/review/candidate/received/dss-retrieval-boundary.json",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/review/candidate/received/dss-retrieval-boundary.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "7905d6376a0dc2762a72125f6468b6e6d1d1befe",
+              "size": 965,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/7905d6376a0dc2762a72125f6468b6e6d1d1befe"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/review/candidate/received/post-preparation/received-history.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/review/candidate/received/post-preparation/received-history.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "f86ff021fb8626ba326054b8cb171498c44cd460",
+              "size": 5797,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/f86ff021fb8626ba326054b8cb171498c44cd460"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/review/candidate/received/post-preparation/root-four-cycle-prediction-contrast.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/review/candidate/received/post-preparation/root-four-cycle-prediction-contrast.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "337a2f5b02f5288314b7ff70580b3524fdc96f50",
+              "size": 4655,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/337a2f5b02f5288314b7ff70580b3524fdc96f50"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/review/candidate/received/preparation-freeze.json",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/review/candidate/received/preparation-freeze.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "f5d8bf321e7212b8b413ee57f8c56ef7c13cb6aa",
+              "size": 9055,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/f5d8bf321e7212b8b413ee57f8c56ef7c13cb6aa"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/review/candidate/received/preparation.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/review/candidate/received/preparation.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "9e34f18362b9360bffecd19d16dad11b4d3988b4",
+              "size": 9531,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/9e34f18362b9360bffecd19d16dad11b4d3988b4"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/review/candidate/received/source-expected-v2.json",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/review/candidate/received/source-expected-v2.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "e79cdef607c2629b0358c1014e349b522a0c6560",
+              "size": 14306,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/e79cdef607c2629b0358c1014e349b522a0c6560"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/review/candidate/review-coverage-and-findings.json",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/review/candidate/review-coverage-and-findings.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "57184ec52eb025fcb74f3b81b74c0bb3c12ac9b6",
+              "size": 7067,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/57184ec52eb025fcb74f3b81b74c0bb3c12ac9b6"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/review/candidate/review-freeze.json",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/review/candidate/review-freeze.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "34eb5a8673ae65ce9e0e54d850924fead519615e",
+              "size": 8119,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/34eb5a8673ae65ce9e0e54d850924fead519615e"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/review/preparation/contacts-and-independence.json",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/review/preparation/contacts-and-independence.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "9756d8ca5e9496a0718e3554d0f5457841e6ae6e",
+              "size": 3487,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/9756d8ca5e9496a0718e3554d0f5457841e6ae6e"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/review/preparation/dss-retrieval-boundary.json",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/review/preparation/dss-retrieval-boundary.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "fd0d838ac68e91463fa15157415172f20512d852",
+              "size": 3914,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/fd0d838ac68e91463fa15157415172f20512d852"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/review/preparation/freeze.json",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/review/preparation/freeze.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "5e7ec1031f9c96d389e8c4bb492283f578f75260",
+              "size": 10036,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/5e7ec1031f9c96d389e8c4bb492283f578f75260"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/review/preparation/old-source-preparation.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/review/preparation/old-source-preparation.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "10ea51cb583297e80df587ea00e4acdc9bd00d51",
+              "size": 31885,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/10ea51cb583297e80df587ea00e4acdc9bd00d51"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/review/preparation/source-byte-identities.json",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/review/preparation/source-byte-identities.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "9a4c20221e3890b0fd9644b44552155bc866be37",
+              "size": 15440,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/9a4c20221e3890b0fd9644b44552155bc866be37"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-prediction-hit-kernel.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-prediction-hit-kernel.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "fe778f350455c9d04d3357d7e81571d00ab7e121",
+              "size": 33729,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/fe778f350455c9d04d3357d7e81571d00ab7e121"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/logarithmic-cost-and-spatial-ui/bw/review/source-preparation/primary/dss-proof-tool-result.json",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/logarithmic-cost-and-spatial-ui/bw/review/source-preparation/primary/dss-proof-tool-result.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "50601d57406f3ef73cabed3b30268a6a745d7344",
+              "size": 22275,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/50601d57406f3ef73cabed3b30268a6a745d7344"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/capped-original-completion-and-terminal-variance.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/capped-original-completion-and-terminal-variance.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "2571f1fd42ba0e35835edc1f96a17e1487b91c5d",
+              "size": 20451,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/2571f1fd42ba0e35835edc1f96a17e1487b91c5d"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/conditional-completion-and-unpaid-prediction-contrast.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/conditional-completion-and-unpaid-prediction-contrast.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "0c50f52dc5a68506c991ce9db7a8ab6b8adbaaa0",
+              "size": 10046,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/0c50f52dc5a68506c991ce9db7a8ab6b8adbaaa0"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/minimal-source-hit-lift-of-the-original-late-chi.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/minimal-source-hit-lift-of-the-original-late-chi.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "a82ad117c5d20a3dd7e4aaff9365257bf3a0803e",
+              "size": 19570,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/a82ad117c5d20a3dd7e4aaff9365257bf3a0803e"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/original-input-retention-on-sq-corridors.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/original-input-retention-on-sq-corridors.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "e86988b406fc453ad27b7d0ed054ed9d427b6dad",
+              "size": 18056,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/e86988b406fc453ad27b7d0ed054ed9d427b6dad"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/original-sq-neighborhoods-and-existing-record-scales.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/original-sq-neighborhoods-and-existing-record-scales.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "edeaa421fb803b90e05c16d05dbe8b7b97337ca2",
+              "size": 13468,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/edeaa421fb803b90e05c16d05dbe8b7b97337ca2"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-capped-original-completion-and-terminal-variance.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-capped-original-completion-and-terminal-variance.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "cd85b100634c7d3da64d4bbf90bf03ea2cd4c2da",
+              "size": 18496,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/cd85b100634c7d3da64d4bbf90bf03ea2cd4c2da"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-conditional-completion-and-unpaid-prediction-contrast.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-conditional-completion-and-unpaid-prediction-contrast.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "3b35f8d6a918409da0d542102e84ef18ba80d9e5",
+              "size": 13881,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/3b35f8d6a918409da0d542102e84ef18ba80d9e5"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-minimal-source-hit-lift-of-the-original-late-chi.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-minimal-source-hit-lift-of-the-original-late-chi.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "268a4775f35d1b76b5d43fd26186b14bd72ecd79",
+              "size": 13131,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/268a4775f35d1b76b5d43fd26186b14bd72ecd79"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-original-input-retention-on-sq-corridors.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-original-input-retention-on-sq-corridors.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "0eee27c546f34d20fe66818bc534dd237f3349e1",
+              "size": 18760,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/0eee27c546f34d20fe66818bc534dd237f3349e1"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-separated-source-windows-and-original-prefix-loss.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-separated-source-windows-and-original-prefix-loss.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "852163661391ed040331ae8a614edca524c2e068",
+              "size": 19351,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/852163661391ed040331ae8a614edca524c2e068"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-terminal-full-pool-contact-and-prediction.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-terminal-full-pool-contact-and-prediction.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "5fc9cdcc1061b263021d7a2d7e56924454aefda3",
+              "size": 16021,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/5fc9cdcc1061b263021d7a2d7e56924454aefda3"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/separated-source-windows-and-original-prefix-loss.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/separated-source-windows-and-original-prefix-loss.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "3a866099cf62024fb2ce6cdb4cae122b7dd7f97d",
+              "size": 28540,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/3a866099cf62024fb2ce6cdb4cae122b7dd7f97d"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/terminal-full-pool-contact-and-prediction.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/terminal-full-pool-contact-and-prediction.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "7e4f05c563318ef147954c1c366c64bcb58b18b4",
+              "size": 15201,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/7e4f05c563318ef147954c1c366c64bcb58b18b4"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/whole-record-gaussian-scale-transfer.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/whole-record-gaussian-scale-transfer.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "63547b53b56bba60a00f14d266e72e57236f340b",
+              "size": 18214,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/63547b53b56bba60a00f14d266e72e57236f340b"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/double-root-source-hit-payment-batch29.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/double-root-source-hit-payment-batch29.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "3e6d35c08f430da7f0ed970d241b08812f3c5b3d",
+              "size": 24945,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/3e6d35c08f430da7f0ed970d241b08812f3c5b3d"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/hit-source-anchor-payment-batch29.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/hit-source-anchor-payment-batch29.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "2925c3ec80ec2cdd35d5aef4a9a91c3acfcee4c2",
+              "size": 21494,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/2925c3ec80ec2cdd35d5aef4a9a91c3acfcee4c2"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-hit-source-anchor-payment-batch29.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-hit-source-anchor-payment-batch29.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "28fca436d0e09df9ac357b3dd1aafa695a729b69",
+              "size": 23962,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/28fca436d0e09df9ac357b3dd1aafa695a729b69"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/growing-scale-defect-propagation.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/growing-scale-defect-propagation.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "4e50b2a2418e11e5469f9fcc0b0396da0227aafa",
+              "size": 40715,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/4e50b2a2418e11e5469f9fcc0b0396da0227aafa"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-rooted-exhaustion.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-rooted-exhaustion.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "80f1efb1dfe6736699dc7748a88baeee593bdf58",
+              "size": 19603,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/80f1efb1dfe6736699dc7748a88baeee593bdf58"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "4a6364627a0be2342d4c55373f211c8c0470926e",
+              "size": 17637,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/4a6364627a0be2342d4c55373f211c8c0470926e"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-active-boundary-padding-interface.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-active-boundary-padding-interface.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "8bae8ab5597e92c8f744fd895df9dbc31930e053",
+              "size": 23498,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/8bae8ab5597e92c8f744fd895df9dbc31930e053"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-bounded-response-current-event.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-bounded-response-current-event.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "6a2fa624bb439879c99a224837abe566b779cc5c",
+              "size": 27373,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/6a2fa624bb439879c99a224837abe566b779cc5c"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-common-prefix-source-disagreement.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-common-prefix-source-disagreement.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "67162bafa166810951aa1843934fef8871031039",
+              "size": 21911,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/67162bafa166810951aa1843934fef8871031039"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-gaussian-query-root-source-hit-resummation.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-gaussian-query-root-source-hit-resummation.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "b7b8275f14a27592db61d4ab9756834444fbb947",
+              "size": 24253,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/b7b8275f14a27592db61d4ab9756834444fbb947"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-high-covariance-target-information.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-high-covariance-target-information.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "51892ecb052aeeb4425f578de005673434b52054",
+              "size": 24736,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/51892ecb052aeeb4425f578de005673434b52054"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-original-completion-energy-audit.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-original-completion-energy-audit.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "79f2f14400cfec18b23600f6f494dfbbf6b2b015",
+              "size": 16855,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/79f2f14400cfec18b23600f6f494dfbbf6b2b015"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-source-hit-genealogy-and-prefix-cost.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-source-hit-genealogy-and-prefix-cost.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "590a3900de59e1e2682b98e6918afaaf5648c1ff",
+              "size": 23624,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/590a3900de59e1e2682b98e6918afaaf5648c1ff"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/single-stop-prediction-budget.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/single-stop-prediction-budget.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "53f06f1a5b5438ac2f6aaa1c2048e9e0642ecbb5",
+              "size": 19713,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/53f06f1a5b5438ac2f6aaa1c2048e9e0642ecbb5"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit/input/arxiv/2107.09243v3/metadata.json",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit/input/arxiv/2107.09243v3/metadata.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "2174eca9f5e935de736317e007e61b5c5f3caee1",
+              "size": 1456,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/2174eca9f5e935de736317e007e61b5c5f3caee1"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit/input/arxiv/2107.09243v3/source/main.tex",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit/input/arxiv/2107.09243v3/source/main.tex",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "1087542af80fad1694c12d8e7c8f52e9af4cb945",
+              "size": 66433,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/1087542af80fad1694c12d8e7c8f52e9af4cb945"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "3c3876178ed92e47961d7ee0aaa6c2ab057ca9da",
+              "size": 23256,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/3c3876178ed92e47961d7ee0aaa6c2ab057ca9da"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/review/preparation/source-manifest.json",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/review/preparation/source-manifest.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "6a96e4d3157c81fdc57e89dfc186608eddabc8de",
+              "size": 54048,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/6a96e4d3157c81fdc57e89dfc186608eddabc8de"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/root/assemble_batch.py",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/root/assemble_batch.py",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "fb7490711b56169ccfa5a93f3b271e9633a49186",
+              "size": 6141,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/fb7490711b56169ccfa5a93f3b271e9633a49186"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/root/audit-sources.json",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/root/audit-sources.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "ad1d565fbe74f40fceebb72c8d703d03ecce3acb",
+              "size": 51797,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/ad1d565fbe74f40fceebb72c8d703d03ecce3acb"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/root/author-acceptance-observation.json",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/root/author-acceptance-observation.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "f57f4fbba011b915b0cdff5eb9a75459e3039ba9",
+              "size": 866,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/f57f4fbba011b915b0cdff5eb9a75459e3039ba9"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/root/concurrency-observation-1.json",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/root/concurrency-observation-1.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "6f33da32172526c430de4e68d65958b2a2893258",
+              "size": 28116,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/6f33da32172526c430de4e68d65958b2a2893258"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/root/concurrency-observation-2.json",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/root/concurrency-observation-2.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "8d3ac068af52afd8e060f72fb2b2017ed92032d1",
+              "size": 10436,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/8d3ac068af52afd8e060f72fb2b2017ed92032d1"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/root/concurrency-observation-3.json",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/root/concurrency-observation-3.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "b543137e0306d71cfd7ace51ef0bef9313f7c279",
+              "size": 9710,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/b543137e0306d71cfd7ace51ef0bef9313f7c279"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/root/four-cycle-prediction-contrast.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/root/four-cycle-prediction-contrast.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "337a2f5b02f5288314b7ff70580b3524fdc96f50",
+              "size": 4655,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/337a2f5b02f5288314b7ff70580b3524fdc96f50"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/root/initial-source-responses.json",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/root/initial-source-responses.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "7ae3287cb07473b9b4e640d1b0150c7cfc829d52",
+              "size": 4743,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/7ae3287cb07473b9b4e640d1b0150c7cfc829d52"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/root/ising3-mass-intake-sources.json",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/root/ising3-mass-intake-sources.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "0925a038cfabf048eede19d3ce520ebbbf347304",
+              "size": 177057,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/0925a038cfabf048eede19d3ce520ebbbf347304"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/root/ising3-mass-intake.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/root/ising3-mass-intake.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "69612fce98b732d616f090fe4f7f902912aad0d8",
+              "size": 6249,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/69612fce98b732d616f090fe4f7f902912aad0d8"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/root/late-peer-intake.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/root/late-peer-intake.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "7c66ccb0df13fa04e32a988f7588acd0745a345b",
+              "size": 9281,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/7c66ccb0df13fa04e32a988f7588acd0745a345b"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/root/late-peer-source-manifest.json",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/root/late-peer-source-manifest.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "a423f7055c3f7d4ef28d1785fab2018bc5633ce3",
+              "size": 1675,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/a423f7055c3f7d4ef28d1785fab2018bc5633ce3"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/root/late-peer-sources/efnr-main.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/root/late-peer-sources/efnr-main.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "33db3c7b16e49cdc48149081f70bf2f6e1fd7d93",
+              "size": 25009,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/33db3c7b16e49cdc48149081f70bf2f6e1fd7d93"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/root/late-peer-sources/efnr-review.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/root/late-peer-sources/efnr-review.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "906af4a9cf80377afe8d741fc6e158fb4f54be89",
+              "size": 27442,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/906af4a9cf80377afe8d741fc6e158fb4f54be89"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/root/late-peer-sources/p56-main.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/root/late-peer-sources/p56-main.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "9c8df07389d996e318dc113b8d3bfd1679980ec1",
+              "size": 29962,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/9c8df07389d996e318dc113b8d3bfd1679980ec1"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/root/late-peer-sources/p56-published-report.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/root/late-peer-sources/p56-published-report.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "00c04fda430c5eed96dc8a0b2a3a30ce0c491459",
+              "size": 44772,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/00c04fda430c5eed96dc8a0b2a3a30ce0c491459"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/root/late-peer-sources/p56-review.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/root/late-peer-sources/p56-review.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "080d1bebfa1851055f3dd45df8994b23e3e80f29",
+              "size": 32561,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/080d1bebfa1851055f3dd45df8994b23e3e80f29"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/root/main-frontier-audit.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/root/main-frontier-audit.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "d13b0d0f33637d99ea45e1e12c5af05bb7b423cf",
+              "size": 23807,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/d13b0d0f33637d99ea45e1e12c5af05bb7b423cf"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/root/metadata_support.py",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/root/metadata_support.py",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "ade924a52c08d4f1702eb2185256c10fff37c420",
+              "size": 3647,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/ade924a52c08d4f1702eb2185256c10fff37c420"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/root/prepare_msb_publication.py",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/root/prepare_msb_publication.py",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "6ba9021027f1f9e5aded09b4bad5bcdff17ee221",
+              "size": 12969,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/6ba9021027f1f9e5aded09b4bad5bcdff17ee221"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/root/publication-receipt.json",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/root/publication-receipt.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "f2b205a4221eb3b9fc06d01c5f56f23c3be9e64c",
+              "size": 62456,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/f2b205a4221eb3b9fc06d01c5f56f23c3be9e64c"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/root/recovery-observation.md",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/root/recovery-observation.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "5556b6a0368bff70883b02878e6ebc9001fd6a8f",
+              "size": 2832,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/5556b6a0368bff70883b02878e6ebc9001fd6a8f"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/root/resumption-checkpoint.json",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/root/resumption-checkpoint.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "3d991e48d27360858dd7a0e4d9bf2844dbdaac3c",
+              "size": 13439,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/3d991e48d27360858dd7a0e4d9bf2844dbdaac3c"
+            }
+          },
+          {
+            "path": "input/minimum-lift-source-budget/root/root-review-bytecheck.json",
+            "before": null,
+            "after": {
+              "path": "input/minimum-lift-source-budget/root/root-review-bytecheck.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "31f6baddbd5f913ec8b30b747c39d56a7491a2ce",
+              "size": 1881,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/31f6baddbd5f913ec8b30b747c39d56a7491a2ce"
+            }
+          },
+          {
+            "path": "output/continuation-minimum-lift-source-budget-2026-10-11.md",
+            "before": null,
+            "after": {
+              "path": "output/continuation-minimum-lift-source-budget-2026-10-11.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "7dfe0e816f1a95719ac99f63335878022689d136",
+              "size": 8344,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/7dfe0e816f1a95719ac99f63335878022689d136"
+            }
+          },
+          {
+            "path": "work/minimum-lift-source-budget-and-response-denominator.md",
+            "before": null,
+            "after": {
+              "path": "work/minimum-lift-source-budget-and-response-denominator.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "bd3f92801947669b23c872dfafa1e0064bfec587",
+              "size": 31961,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/bd3f92801947669b23c872dfafa1e0064bfec587"
+            }
+          },
+          {
+            "path": "work/review-minimum-lift-source-budget-and-response-denominator.md",
+            "before": null,
+            "after": {
+              "path": "work/review-minimum-lift-source-budget-and-response-denominator.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "e05a751590a20f9bccd7258d471fd64d8ade89cc",
+              "size": 29033,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/e05a751590a20f9bccd7258d471fd64d8ade89cc"
+            }
+          }
+        ]
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4",
+        "before_tree": "7414fb085d94081282d72dd10e9dcc2ff7cb64fd",
+        "after_tree": "a8be246814991e47bb2029ed9297dfbeca19b148",
+        "blob_count": 1041,
+        "complete_recursive_tree": true,
+        "truncated": false,
+        "delta": [
+          {
+            "path": "ENTRY.md",
+            "before": {
+              "path": "ENTRY.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "3bce3a242795b70676450b95b4fa06a628115baa",
+              "size": 32228,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/3bce3a242795b70676450b95b4fa06a628115baa"
+            },
+            "after": {
+              "path": "ENTRY.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "64e9f8b3ee59fea9373208d07da30df7037e6394",
+              "size": 33482,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/64e9f8b3ee59fea9373208d07da30df7037e6394"
+            }
+          },
+          {
+            "path": "input/continuation-nonsplit-residual-and-integer-attachment-2026-10-11.json",
+            "before": null,
+            "after": {
+              "path": "input/continuation-nonsplit-residual-and-integer-attachment-2026-10-11.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "f10f79ced9397c3ab95cb446f82a5902b746a573",
+              "size": 21510,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/f10f79ced9397c3ab95cb446f82a5902b746a573"
+            }
+          },
+          {
+            "path": "input/next-batch-integer-current-plaquette-attachment-sources.json",
+            "before": null,
+            "after": {
+              "path": "input/next-batch-integer-current-plaquette-attachment-sources.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "98b4615c22770bbe1e68b4db489635d115bdc4d6",
+              "size": 13806,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/98b4615c22770bbe1e68b4db489635d115bdc4d6"
+            }
+          },
+          {
+            "path": "input/physical-pre-entrance-nonsplit-residual-freeze.json",
+            "before": null,
+            "after": {
+              "path": "input/physical-pre-entrance-nonsplit-residual-freeze.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "850e1a532fdb4fcf8cbf8f6071771134bf0acff9",
+              "size": 6835,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/850e1a532fdb4fcf8cbf8f6071771134bf0acff9"
+            }
+          },
+          {
+            "path": "input/physical-pre-entrance-nonsplit-residual-sources.json",
+            "before": null,
+            "after": {
+              "path": "input/physical-pre-entrance-nonsplit-residual-sources.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "5fa0e5b517d635c71b2bc08b655b50c7edaf126a",
+              "size": 10180,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/5fa0e5b517d635c71b2bc08b655b50c7edaf126a"
+            }
+          },
+          {
+            "path": "input/review-next-batch-integer-current-plaquette-attachment-sources.json",
+            "before": null,
+            "after": {
+              "path": "input/review-next-batch-integer-current-plaquette-attachment-sources.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "e95d82a25d011bbb16d06046172d25ccf3901163",
+              "size": 11419,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/e95d82a25d011bbb16d06046172d25ccf3901163"
+            }
+          },
+          {
+            "path": "input/review-physical-pre-entrance-nonsplit-residual-freeze.json",
+            "before": null,
+            "after": {
+              "path": "input/review-physical-pre-entrance-nonsplit-residual-freeze.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "9f0ddacde67af5a00efb5e400a74786ab0c697d4",
+              "size": 5467,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/9f0ddacde67af5a00efb5e400a74786ab0c697d4"
+            }
+          },
+          {
+            "path": "input/review-physical-pre-entrance-nonsplit-residual-sources.json",
+            "before": null,
+            "after": {
+              "path": "input/review-physical-pre-entrance-nonsplit-residual-sources.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "2c98773cb2acd227c06e92020bd79759b2b430f7",
+              "size": 11222,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/2c98773cb2acd227c06e92020bd79759b2b430f7"
+            }
+          },
+          {
+            "path": "output/continuation-nonsplit-residual-and-integer-attachment-2026-10-11.md",
+            "before": null,
+            "after": {
+              "path": "output/continuation-nonsplit-residual-and-integer-attachment-2026-10-11.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "c4ce1ef0ab622bc199926fd7f79fbeb786f049cb",
+              "size": 14038,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/c4ce1ef0ab622bc199926fd7f79fbeb786f049cb"
+            }
+          },
+          {
+            "path": "output/publication-nonsplit-residual-and-integer-attachment-2026-10-11.json",
+            "before": null,
+            "after": {
+              "path": "output/publication-nonsplit-residual-and-integer-attachment-2026-10-11.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "c52b5aabe9c01ecb18e43749a4d665732f7b35be",
+              "size": 10572,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/c52b5aabe9c01ecb18e43749a4d665732f7b35be"
+            }
+          },
+          {
+            "path": "work/next-batch-integer-current-plaquette-attachment.md",
+            "before": null,
+            "after": {
+              "path": "work/next-batch-integer-current-plaquette-attachment.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "b07b4bdc24c5c0067d525fd5d2a368a26aee511a",
+              "size": 17263,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/b07b4bdc24c5c0067d525fd5d2a368a26aee511a"
+            }
+          },
+          {
+            "path": "work/physical-pre-entrance-nonsplit-residual.md",
+            "before": null,
+            "after": {
+              "path": "work/physical-pre-entrance-nonsplit-residual.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "aa8c353479eb324970afc8022382b43ea2414db7",
+              "size": 19347,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/aa8c353479eb324970afc8022382b43ea2414db7"
+            }
+          },
+          {
+            "path": "work/review-next-batch-integer-current-plaquette-attachment.md",
+            "before": null,
+            "after": {
+              "path": "work/review-next-batch-integer-current-plaquette-attachment.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "db05a96e5548a5fae482688416380ae6aa540f4a",
+              "size": 14975,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/db05a96e5548a5fae482688416380ae6aa540f4a"
+            }
+          },
+          {
+            "path": "work/review-physical-pre-entrance-nonsplit-residual.md",
+            "before": null,
+            "after": {
+              "path": "work/review-physical-pre-entrance-nonsplit-residual.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "c0fc6f9ce3ac0b9937d4f8c9654b7714b6a5111e",
+              "size": 14542,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/c0fc6f9ce3ac0b9937d4f8c9654b7714b6a5111e"
+            }
+          }
+        ]
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6",
+        "before_tree": "02d617eeb3b117c16ca12c89f67052023b92a7fc",
+        "after_tree": "dc8d4b617f82f2d5eea9dd7c705aeaa4b5ba2d9e",
+        "blob_count": 474,
+        "complete_recursive_tree": true,
+        "truncated": false,
+        "delta": [
+          {
+            "path": "README.md",
+            "before": {
+              "path": "README.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "e113da2be7f7ef0ad70d1b997ee86cf7cf1bc09c",
+              "size": 37548,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/e113da2be7f7ef0ad70d1b997ee86cf7cf1bc09c"
+            },
+            "after": {
+              "path": "README.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "57cd001cca79ccb98cb61750767d95c49f225208",
+              "size": 39809,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/57cd001cca79ccb98cb61750767d95c49f225208"
+            }
+          },
+          {
+            "path": "msg/research-direction.md",
+            "before": {
+              "path": "msg/research-direction.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "005629666f120fb07fb4cf033f628a152bd80c38",
+              "size": 50843,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/005629666f120fb07fb4cf033f628a152bd80c38"
+            },
+            "after": {
+              "path": "msg/research-direction.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "8e894b099dd0a57dd716d209380998783895ccf8",
+              "size": 53093,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/8e894b099dd0a57dd716d209380998783895ccf8"
+            }
+          },
+          {
+            "path": "output/continuation.md",
+            "before": {
+              "path": "output/continuation.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "869a012b5fb3d02bba34344e4cee4040bac8fe00",
+              "size": 58200,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/869a012b5fb3d02bba34344e4cee4040bac8fe00"
+            },
+            "after": {
+              "path": "output/continuation.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "7b441257367b12d4c48beaed5901699648423dc5",
+              "size": 60654,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/7b441257367b12d4c48beaed5901699648423dc5"
+            }
+          },
+          {
+            "path": "output/publication.md",
+            "before": {
+              "path": "output/publication.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "eb41dba352851701242162ed2322bd7c87bbbbb0",
+              "size": 32090,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/eb41dba352851701242162ed2322bd7c87bbbbb0"
+            },
+            "after": {
+              "path": "output/publication.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "0c6682a56127dbe7978abf8640162d454564b7e0",
+              "size": 35074,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/0c6682a56127dbe7978abf8640162d454564b7e0"
+            }
+          },
+          {
+            "path": "output/status.md",
+            "before": {
+              "path": "output/status.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "eb472f6f7ea5b074054036fd7a829aa99ec8dc92",
+              "size": 65909,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/eb472f6f7ea5b074054036fd7a829aa99ec8dc92"
+            },
+            "after": {
+              "path": "output/status.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "42176045b6371cfa47216f7110b293b241bf90bd",
+              "size": 67526,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/42176045b6371cfa47216f7110b293b241bf90bd"
+            }
+          },
+          {
+            "path": "check/batch19-three-source-equal-arcs-run-01.txt",
+            "before": null,
+            "after": {
+              "path": "check/batch19-three-source-equal-arcs-run-01.txt",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "239af71624a15626dc35a82e67e282b6148ab86f",
+              "size": 435,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/239af71624a15626dc35a82e67e282b6148ab86f"
+            }
+          },
+          {
+            "path": "check/batch19-three-source-equal-arcs.json",
+            "before": null,
+            "after": {
+              "path": "check/batch19-three-source-equal-arcs.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "72912d7f8c8adca00e3b973bb679d89dc13f2c4b",
+              "size": 6705,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/72912d7f8c8adca00e3b973bb679d89dc13f2c4b"
+            }
+          },
+          {
+            "path": "check/batch19-three-source-equal-arcs.py",
+            "before": null,
+            "after": {
+              "path": "check/batch19-three-source-equal-arcs.py",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "746b2d00160bb3fd9c7466ed2c84d667c519da29",
+              "size": 7629,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/746b2d00160bb3fd9c7466ed2c84d667c519da29"
+            }
+          },
+          {
+            "path": "input/batch18-forum-draft-revision.json",
+            "before": null,
+            "after": {
+              "path": "input/batch18-forum-draft-revision.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "5c50836bf9c9e763267c629de5cf3e73c8dda89c",
+              "size": 21841,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/5c50836bf9c9e763267c629de5cf3e73c8dda89c"
+            }
+          },
+          {
+            "path": "input/batch18-postpublication-forum-intake.json",
+            "before": null,
+            "after": {
+              "path": "input/batch18-postpublication-forum-intake.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "a7f62bf97470066b97640b54fbcac6b86033b19b",
+              "size": 41130,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/a7f62bf97470066b97640b54fbcac6b86033b19b"
+            }
+          },
+          {
+            "path": "input/batch19-cross-unit-routing.json",
+            "before": null,
+            "after": {
+              "path": "input/batch19-cross-unit-routing.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "534657ceb8bef5fa0fb05cb5c71eaa8d0313272f",
+              "size": 21827,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/534657ceb8bef5fa0fb05cb5c71eaa8d0313272f"
+            }
+          },
+          {
+            "path": "input/batch19-forum-routing-intake.json",
+            "before": null,
+            "after": {
+              "path": "input/batch19-forum-routing-intake.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "5a09ae763043f31ce44464bb066b42f780ae3989",
+              "size": 17097,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/5a09ae763043f31ce44464bb066b42f780ae3989"
+            }
+          },
+          {
+            "path": "input/batch19-initial-refresh.json",
+            "before": null,
+            "after": {
+              "path": "input/batch19-initial-refresh.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "5d12e9042629148c6ca37927eae621b1d5f2385a",
+              "size": 256791,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/5d12e9042629148c6ca37927eae621b1d5f2385a"
+            }
+          },
+          {
+            "path": "input/batch19-intake-verification.json",
+            "before": null,
+            "after": {
+              "path": "input/batch19-intake-verification.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "65fb98eb96d3ecbc8e23740f987818075a618131",
+              "size": 4501,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/65fb98eb96d3ecbc8e23740f987818075a618131"
+            }
+          },
+          {
+            "path": "input/batch19-integration-build-history.json",
+            "before": null,
+            "after": {
+              "path": "input/batch19-integration-build-history.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "c737e9c848eb01cbb518931a0b573ded8df1e6ef",
+              "size": 13258,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/c737e9c848eb01cbb518931a0b573ded8df1e6ef"
+            }
+          },
+          {
+            "path": "input/batch19-integration-initial.json",
+            "before": null,
+            "after": {
+              "path": "input/batch19-integration-initial.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "18167d4b901ded6d511d5bf4a85e786abceca9af",
+              "size": 51857,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/18167d4b901ded6d511d5bf4a85e786abceca9af"
+            }
+          },
+          {
+            "path": "input/batch19-integration-revision.json",
+            "before": null,
+            "after": {
+              "path": "input/batch19-integration-revision.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "01c8e5a6e24bc49237d7d14c6aa8f104bb048794",
+              "size": 66680,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/01c8e5a6e24bc49237d7d14c6aa8f104bb048794"
+            }
+          },
+          {
+            "path": "input/batch19-local-baseline.json",
+            "before": null,
+            "after": {
+              "path": "input/batch19-local-baseline.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "2f40fc7721684594c27ca36d4b0c92e46b60b5b9",
+              "size": 133624,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/2f40fc7721684594c27ca36d4b0c92e46b60b5b9"
+            }
+          },
+          {
+            "path": "input/batch19-native-response-author-freeze.json",
+            "before": null,
+            "after": {
+              "path": "input/batch19-native-response-author-freeze.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "dbcfdba6154c3de17df037db077195ea2d68e539",
+              "size": 64435,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/dbcfdba6154c3de17df037db077195ea2d68e539"
+            }
+          },
+          {
+            "path": "input/batch19-native-response-author-review-acceptance.json",
+            "before": null,
+            "after": {
+              "path": "input/batch19-native-response-author-review-acceptance.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "ab09714dc25ae6398c2da594e122aa702c45ced5",
+              "size": 31418,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/ab09714dc25ae6398c2da594e122aa702c45ced5"
+            }
+          },
+          {
+            "path": "input/batch19-native-response-draft-provenance.json",
+            "before": null,
+            "after": {
+              "path": "input/batch19-native-response-draft-provenance.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "1b29c8b973babd67fd7ad3c802c57e320df663d1",
+              "size": 4257,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/1b29c8b973babd67fd7ad3c802c57e320df663d1"
+            }
+          },
+          {
+            "path": "input/batch19-native-response-escape-review-intake.json",
+            "before": null,
+            "after": {
+              "path": "input/batch19-native-response-escape-review-intake.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "ad53bcab0e5429cd94e7e6409f75f4289938f6b5",
+              "size": 278122,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/ad53bcab0e5429cd94e7e6409f75f4289938f6b5"
+            }
+          },
+          {
+            "path": "input/batch19-native-response-peer-intake.json",
+            "before": null,
+            "after": {
+              "path": "input/batch19-native-response-peer-intake.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "6646568714646beb5d47aee18c76525eeffa83a6",
+              "size": 144892,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/6646568714646beb5d47aee18c76525eeffa83a6"
+            }
+          },
+          {
+            "path": "input/batch19-native-response-primary-record.json",
+            "before": null,
+            "after": {
+              "path": "input/batch19-native-response-primary-record.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "f3f78b126eef82794bd0fcfd8e49f664c14a8052",
+              "size": 1986,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/f3f78b126eef82794bd0fcfd8e49f664c14a8052"
+            }
+          },
+          {
+            "path": "input/batch19-native-response-source-record.json",
+            "before": null,
+            "after": {
+              "path": "input/batch19-native-response-source-record.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "220f6e074bd335755fcf3d503aa9b5c83c4ff669",
+              "size": 6393,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/220f6e074bd335755fcf3d503aa9b5c83c4ff669"
+            }
+          },
+          {
+            "path": "input/batch19-navigation-integration.json",
+            "before": null,
+            "after": {
+              "path": "input/batch19-navigation-integration.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "c69712ff6ce708a3dac4c3acec0ea68d8f070ac0",
+              "size": 528081,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/c69712ff6ce708a3dac4c3acec0ea68d8f070ac0"
+            }
+          },
+          {
+            "path": "input/batch19-prepublication-refresh.json",
+            "before": null,
+            "after": {
+              "path": "input/batch19-prepublication-refresh.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "ec13665bf417502235bf371214e202ebaf5cedc9",
+              "size": 272442,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/ec13665bf417502235bf371214e202ebaf5cedc9"
+            }
+          },
+          {
+            "path": "input/batch19-root-discovery-limit.json",
+            "before": null,
+            "after": {
+              "path": "input/batch19-root-discovery-limit.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "467c30b558161c0ddb48409357d2c09f38925649",
+              "size": 1624,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/467c30b558161c0ddb48409357d2c09f38925649"
+            }
+          },
+          {
+            "path": "input/batch19-root-integration-acceptance.json",
+            "before": null,
+            "after": {
+              "path": "input/batch19-root-integration-acceptance.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "5f76bfd09b2d16136c1fd9becb330401193e66af",
+              "size": 5345,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/5f76bfd09b2d16136c1fd9becb330401193e66af"
+            }
+          },
+          {
+            "path": "input/batch19-root-manuscript-reading.json",
+            "before": null,
+            "after": {
+              "path": "input/batch19-root-manuscript-reading.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "d0bdc4396e6298a256789b33a34eebe8f4e402d0",
+              "size": 3332,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/d0bdc4396e6298a256789b33a34eebe8f4e402d0"
+            }
+          },
+          {
+            "path": "input/batch19-root-one-arm-intake.json",
+            "before": null,
+            "after": {
+              "path": "input/batch19-root-one-arm-intake.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "8d246fa0e84af7337fb962c9562a8519715499d4",
+              "size": 2915,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/8d246fa0e84af7337fb962c9562a8519715499d4"
+            }
+          },
+          {
+            "path": "input/batch19-root-review-acceptance.json",
+            "before": null,
+            "after": {
+              "path": "input/batch19-root-review-acceptance.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "0e2b585b34f9e95ad81162aa117ba029bb61706b",
+              "size": 9618,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/0e2b585b34f9e95ad81162aa117ba029bb61706b"
+            }
+          },
+          {
+            "path": "input/batch19-source-escape-author-freeze.json",
+            "before": null,
+            "after": {
+              "path": "input/batch19-source-escape-author-freeze.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "e10a1a1497db061c7f6d74ff8409f1c7bbdee5f1",
+              "size": 42140,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/e10a1a1497db061c7f6d74ff8409f1c7bbdee5f1"
+            }
+          },
+          {
+            "path": "input/batch19-source-escape-author-review-acceptance.json",
+            "before": null,
+            "after": {
+              "path": "input/batch19-source-escape-author-review-acceptance.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "bf4f83165406c717f35ebd937b2e6561f19da47e",
+              "size": 17080,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/bf4f83165406c717f35ebd937b2e6561f19da47e"
+            }
+          },
+          {
+            "path": "input/batch19-source-escape-integration-intake.json",
+            "before": null,
+            "after": {
+              "path": "input/batch19-source-escape-integration-intake.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "7cbc52deb0f7ca4acb3bf1be30ba8b7a076f4168",
+              "size": 791841,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/7cbc52deb0f7ca4acb3bf1be30ba8b7a076f4168"
+            }
+          },
+          {
+            "path": "input/batch19-source-escape-local-intake.json",
+            "before": null,
+            "after": {
+              "path": "input/batch19-source-escape-local-intake.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "7eec1aa863e0a4a1c6ae48f11dbe2a326f7cfc9f",
+              "size": 110498,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/7eec1aa863e0a4a1c6ae48f11dbe2a326f7cfc9f"
+            }
+          },
+          {
+            "path": "input/batch19-source-escape-peer-intake.json",
+            "before": null,
+            "after": {
+              "path": "input/batch19-source-escape-peer-intake.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "188cc6c512f6a908cc8cfe9665959221c935a7e7",
+              "size": 521379,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/188cc6c512f6a908cc8cfe9665959221c935a7e7"
+            }
+          },
+          {
+            "path": "input/batch19-source-escape-prefreeze-history.json",
+            "before": null,
+            "after": {
+              "path": "input/batch19-source-escape-prefreeze-history.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "b369e3ac8be11f766c6a11567237e1cb3f228525",
+              "size": 49533,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/b369e3ac8be11f766c6a11567237e1cb3f228525"
+            }
+          },
+          {
+            "path": "input/batch19-source-escape-three-source-review-intake.json",
+            "before": null,
+            "after": {
+              "path": "input/batch19-source-escape-three-source-review-intake.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "8a84759b1fc5db10e73879805ebe1cdeefafe473",
+              "size": 696678,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/8a84759b1fc5db10e73879805ebe1cdeefafe473"
+            }
+          },
+          {
+            "path": "input/batch19-three-source-author-freeze.json",
+            "before": null,
+            "after": {
+              "path": "input/batch19-three-source-author-freeze.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "277d196c876d3d9cf1c837a8047066412e6143f3",
+              "size": 568407,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/277d196c876d3d9cf1c837a8047066412e6143f3"
+            }
+          },
+          {
+            "path": "input/batch19-three-source-author-review-acceptance.json",
+            "before": null,
+            "after": {
+              "path": "input/batch19-three-source-author-review-acceptance.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "7a62045188cf8140e1fa3add5c172c8a5699894d",
+              "size": 68225,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/7a62045188cf8140e1fa3add5c172c8a5699894d"
+            }
+          },
+          {
+            "path": "input/batch19-three-source-execution-history.json",
+            "before": null,
+            "after": {
+              "path": "input/batch19-three-source-execution-history.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "ab9001f7713a827abad03ddc0024240f97616f75",
+              "size": 18947,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/ab9001f7713a827abad03ddc0024240f97616f75"
+            }
+          },
+          {
+            "path": "input/batch19-three-source-native-response-review-intake.json",
+            "before": null,
+            "after": {
+              "path": "input/batch19-three-source-native-response-review-intake.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "262d2103d40636fa5c3ffd95771e15977e775c4f",
+              "size": 774122,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/262d2103d40636fa5c3ffd95771e15977e775c4f"
+            }
+          },
+          {
+            "path": "input/batch19-three-source-remote-intake.json",
+            "before": null,
+            "after": {
+              "path": "input/batch19-three-source-remote-intake.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "362c5f42a83cfff23a11c372545644728161c8c0",
+              "size": 107869,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/362c5f42a83cfff23a11c372545644728161c8c0"
+            }
+          },
+          {
+            "path": "input/batch19-three-source-source-index.json",
+            "before": null,
+            "after": {
+              "path": "input/batch19-three-source-source-index.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "46a37d40ccb2381aece1223beee1c9dd6bb5a1af",
+              "size": 343207,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/46a37d40ccb2381aece1223beee1c9dd6bb5a1af"
+            }
+          },
+          {
+            "path": "msg/batch19-direction-and-intake.md",
+            "before": null,
+            "after": {
+              "path": "msg/batch19-direction-and-intake.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "4e5428f74f19ca40433a8cf809641c0e7f9c5c52",
+              "size": 14280,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/4e5428f74f19ca40433a8cf809641c0e7f9c5c52"
+            }
+          },
+          {
+            "path": "msg/batch19-integration-reader-note.md",
+            "before": null,
+            "after": {
+              "path": "msg/batch19-integration-reader-note.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "48e78cf258f93efd6f32edb6d1e34b8e393e5f1e",
+              "size": 17307,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/48e78cf258f93efd6f32edb6d1e34b8e393e5f1e"
+            }
+          },
+          {
+            "path": "msg/batch19-interface-audit.md",
+            "before": null,
+            "after": {
+              "path": "msg/batch19-interface-audit.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "b19a67238aa9556379d5450ab52d02c85aa3ced4",
+              "size": 14905,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/b19a67238aa9556379d5450ab52d02c85aa3ced4"
+            }
+          },
+          {
+            "path": "msg/batch19-native-response-development.md",
+            "before": null,
+            "after": {
+              "path": "msg/batch19-native-response-development.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "1936234ef288a051596376cf8b3f7cecce9621e0",
+              "size": 19722,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/1936234ef288a051596376cf8b3f7cecce9621e0"
+            }
+          },
+          {
+            "path": "msg/batch19-review-native-response.md",
+            "before": null,
+            "after": {
+              "path": "msg/batch19-review-native-response.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "7156afd611a9bb5f0856691775fd0121f7081ad5",
+              "size": 37769,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/7156afd611a9bb5f0856691775fd0121f7081ad5"
+            }
+          },
+          {
+            "path": "msg/batch19-review-source-escape.md",
+            "before": null,
+            "after": {
+              "path": "msg/batch19-review-source-escape.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "b5c414ae5836d623195b1e0590781de31ffea805",
+              "size": 35557,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/b5c414ae5836d623195b1e0590781de31ffea805"
+            }
+          },
+          {
+            "path": "msg/batch19-review-three-source.md",
+            "before": null,
+            "after": {
+              "path": "msg/batch19-review-three-source.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "0fd243d208cb20bc5aebdcbe34bbb6f1450c354c",
+              "size": 33263,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/0fd243d208cb20bc5aebdcbe34bbb6f1450c354c"
+            }
+          },
+          {
+            "path": "msg/batch19-source-escape-development.md",
+            "before": null,
+            "after": {
+              "path": "msg/batch19-source-escape-development.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "6ca405c1cd6d24bc58b252442facb0fa1877e80c",
+              "size": 10339,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/6ca405c1cd6d24bc58b252442facb0fa1877e80c"
+            }
+          },
+          {
+            "path": "msg/batch19-three-source-development.md",
+            "before": null,
+            "after": {
+              "path": "msg/batch19-three-source-development.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "339d516b54cd2343040ca17b3cdccccbbd95068d",
+              "size": 17770,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/339d516b54cd2343040ca17b3cdccccbbd95068d"
+            }
+          },
+          {
+            "path": "msg/forum-publication-batch18.json",
+            "before": null,
+            "after": {
+              "path": "msg/forum-publication-batch18.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "8a90f4195cee951c2fe561f6b7dff6045b64fbb8",
+              "size": 23254,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/8a90f4195cee951c2fe561f6b7dff6045b64fbb8"
+            }
+          },
+          {
+            "path": "msg/forum-update-batch18.md",
+            "before": null,
+            "after": {
+              "path": "msg/forum-update-batch18.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "dceedfb30f6967216b27872a2526e00725438891",
+              "size": 9854,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/dceedfb30f6967216b27872a2526e00725438891"
+            }
+          },
+          {
+            "path": "msg/publication-batch18.json",
+            "before": null,
+            "after": {
+              "path": "msg/publication-batch18.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "04554ae507584ad45d485dd7518999a0bf51d0fb",
+              "size": 1093345,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/04554ae507584ad45d485dd7518999a0bf51d0fb"
+            }
+          },
+          {
+            "path": "output/batch-19.md",
+            "before": null,
+            "after": {
+              "path": "output/batch-19.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "3794b2bda23f821c8d71d8e6cfb60199f3f6bda0",
+              "size": 21774,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/3794b2bda23f821c8d71d8e6cfb60199f3f6bda0"
+            }
+          },
+          {
+            "path": "work/batch19-native-nonlinear-response.md",
+            "before": null,
+            "after": {
+              "path": "work/batch19-native-nonlinear-response.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "79450f8a4b7a143a2d78f031926980d1441d2719",
+              "size": 39558,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/79450f8a4b7a143a2d78f031926980d1441d2719"
+            }
+          },
+          {
+            "path": "work/batch19-source-escape-attachment.md",
+            "before": null,
+            "after": {
+              "path": "work/batch19-source-escape-attachment.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "f3408e50ce9b3176388ec3de7e0e6025cc7c27c4",
+              "size": 35159,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/f3408e50ce9b3176388ec3de7e0e6025cc7c27c4"
+            }
+          },
+          {
+            "path": "work/batch19-three-source-sharpness.md",
+            "before": null,
+            "after": {
+              "path": "work/batch19-three-source-sharpness.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "db375fdcc29a1391a141ba9fe2017d91be339f4a",
+              "size": 23633,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/db375fdcc29a1391a141ba9fe2017d91be339f4a"
+            }
+          }
+        ]
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7",
+        "before_tree": "615fffbcc9a2d24549d39ae4844109dc6999ef41",
+        "after_tree": "26c15c789d90de5f2a9f67cd9d0b7b20d00acc6f",
+        "blob_count": 273,
+        "complete_recursive_tree": true,
+        "truncated": false,
+        "delta": [
+          {
+            "path": "README.md",
+            "before": {
+              "path": "README.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "9d4b1aa2a7b420d9ae19126538be7282809e430b",
+              "size": 53378,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/9d4b1aa2a7b420d9ae19126538be7282809e430b"
+            },
+            "after": {
+              "path": "README.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "b8e8dcf0677b304fa3e34bce8adb4f92cec1ac51",
+              "size": 57104,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/b8e8dcf0677b304fa3e34bce8adb4f92cec1ac51"
+            }
+          },
+          {
+            "path": "check/thermal_localization.json",
+            "before": null,
+            "after": {
+              "path": "check/thermal_localization.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "3b318c547b83e74573dd69705e04317d024c41a0",
+              "size": 13319,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/3b318c547b83e74573dd69705e04317d024c41a0"
+            }
+          },
+          {
+            "path": "check/thermal_localization.py",
+            "before": null,
+            "after": {
+              "path": "check/thermal_localization.py",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "98fda2e0f97a69cca78cdc94048855456875cb3a",
+              "size": 12562,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/98fda2e0f97a69cca78cdc94048855456875cb3a"
+            }
+          },
+          {
+            "path": "input/source-011.json",
+            "before": null,
+            "after": {
+              "path": "input/source-011.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "b3945d1be554db1971512e0ec1f0d1a66360c49e",
+              "size": 25504,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/b3945d1be554db1971512e0ec1f0d1a66360c49e"
+            }
+          },
+          {
+            "path": "msg/batch011-audit-handoff.md",
+            "before": null,
+            "after": {
+              "path": "msg/batch011-audit-handoff.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "4bb4f171dd6081ecb249487eac9721c5ae759c15",
+              "size": 7048,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/4bb4f171dd6081ecb249487eac9721c5ae759c15"
+            }
+          },
+          {
+            "path": "msg/batch011-formation.md",
+            "before": null,
+            "after": {
+              "path": "msg/batch011-formation.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "04a20af3fafa06d4b33d26d840fcba58686add7b",
+              "size": 12205,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/04a20af3fafa06d4b33d26d840fcba58686add7b"
+            }
+          },
+          {
+            "path": "msg/batch011-review.md",
+            "before": null,
+            "after": {
+              "path": "msg/batch011-review.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "1a05b15955921c2a976d38094b4ebc1fba10626d",
+              "size": 16973,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/1a05b15955921c2a976d38094b4ebc1fba10626d"
+            }
+          },
+          {
+            "path": "msg/nonlinear-channel.md",
+            "before": null,
+            "after": {
+              "path": "msg/nonlinear-channel.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "3658b3d2dd9e9c041864ff72c42dd865508e8b83",
+              "size": 15466,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/3658b3d2dd9e9c041864ff72c42dd865508e8b83"
+            }
+          },
+          {
+            "path": "msg/publication-011.md",
+            "before": null,
+            "after": {
+              "path": "msg/publication-011.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "b2fd8f8b994eca3c4b649f86757c8ca1ec58b3c7",
+              "size": 26344,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/b2fd8f8b994eca3c4b649f86757c8ca1ec58b3c7"
+            }
+          },
+          {
+            "path": "msg/review-nonlinear-channel.md",
+            "before": null,
+            "after": {
+              "path": "msg/review-nonlinear-channel.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "8b63f6ff5521146a4635f83bee08984698a67069",
+              "size": 12624,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/8b63f6ff5521146a4635f83bee08984698a67069"
+            }
+          },
+          {
+            "path": "msg/review-surface-influence.md",
+            "before": null,
+            "after": {
+              "path": "msg/review-surface-influence.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "2a727ff8eb40a8835605a2b02ec1cbb1f9f763b6",
+              "size": 3283,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/2a727ff8eb40a8835605a2b02ec1cbb1f9f763b6"
+            }
+          },
+          {
+            "path": "msg/review-thermal-localization.md",
+            "before": null,
+            "after": {
+              "path": "msg/review-thermal-localization.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "175e37cf82ca7ffd3cbd656ed1bfba34b0f3fd0a",
+              "size": 10850,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/175e37cf82ca7ffd3cbd656ed1bfba34b0f3fd0a"
+            }
+          },
+          {
+            "path": "msg/surface-influence.md",
+            "before": null,
+            "after": {
+              "path": "msg/surface-influence.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "b45e66db9f4f9a1b6341c9cf4e4c58e15b1ac745",
+              "size": 14657,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/b45e66db9f4f9a1b6341c9cf4e4c58e15b1ac745"
+            }
+          },
+          {
+            "path": "msg/thermal-localization.md",
+            "before": null,
+            "after": {
+              "path": "msg/thermal-localization.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "86efadbf0e8df07c5d3a79704ec3b43922a120c9",
+              "size": 8729,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/86efadbf0e8df07c5d3a79704ec3b43922a120c9"
+            }
+          },
+          {
+            "path": "output/batch-011.md",
+            "before": null,
+            "after": {
+              "path": "output/batch-011.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "3a575311eda9934840fb81a569bf166e8c980967",
+              "size": 16583,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/3a575311eda9934840fb81a569bf166e8c980967"
+            }
+          },
+          {
+            "path": "output/manifest-011.json",
+            "before": null,
+            "after": {
+              "path": "output/manifest-011.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "d0c876875783296746a551313a27bda1afdc84a8",
+              "size": 47796,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/d0c876875783296746a551313a27bda1afdc84a8"
+            }
+          },
+          {
+            "path": "work/nonlinear-channel.md",
+            "before": null,
+            "after": {
+              "path": "work/nonlinear-channel.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "835dfc13605f2354484e61d7594826e51b418dac",
+              "size": 33012,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/835dfc13605f2354484e61d7594826e51b418dac"
+            }
+          },
+          {
+            "path": "work/review-nonlinear-channel.md",
+            "before": null,
+            "after": {
+              "path": "work/review-nonlinear-channel.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "edd32c7f6ef1a8af0e22f2321dc1fcbccc385696",
+              "size": 25210,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/edd32c7f6ef1a8af0e22f2321dc1fcbccc385696"
+            }
+          },
+          {
+            "path": "work/review-surface-influence.md",
+            "before": null,
+            "after": {
+              "path": "work/review-surface-influence.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "5c73c79851172bd94b9c7669234adc48bd81302b",
+              "size": 10949,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/5c73c79851172bd94b9c7669234adc48bd81302b"
+            }
+          },
+          {
+            "path": "work/review-thermal-localization.md",
+            "before": null,
+            "after": {
+              "path": "work/review-thermal-localization.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "b1662cb6c7228fe454b341e06d3b0fc796370371",
+              "size": 28168,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/b1662cb6c7228fe454b341e06d3b0fc796370371"
+            }
+          },
+          {
+            "path": "work/surface-influence.md",
+            "before": null,
+            "after": {
+              "path": "work/surface-influence.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "7be21d4a949b699b20478e2002b7da42b05fa3c2",
+              "size": 25961,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/7be21d4a949b699b20478e2002b7da42b05fa3c2"
+            }
+          },
+          {
+            "path": "work/thermal-localization.md",
+            "before": null,
+            "after": {
+              "path": "work/thermal-localization.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "91ba7bc45cf8a3001cea6b875f31a4a2975c0800",
+              "size": 26377,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/91ba7bc45cf8a3001cea6b875f31a4a2975c0800"
+            }
+          }
+        ]
+      },
+      {
+        "path": "critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9",
+        "before_tree": "f323f1f5e1bf3b4635dc8bd3ce43bc24df74ae0b",
+        "after_tree": "4df50a6d666eb7bf0b8fe6fdb25cff2f8a3d5dd4",
+        "blob_count": 251,
+        "complete_recursive_tree": true,
+        "truncated": false,
+        "delta": [
+          {
+            "path": "README.md",
+            "before": {
+              "path": "README.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "d7cd04ced8f13cd42c4ea46c1b18670f5db4776e",
+              "size": 65523,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/d7cd04ced8f13cd42c4ea46c1b18670f5db4776e"
+            },
+            "after": {
+              "path": "README.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "2bae7ac6f0c4aff6c7b6336d3265549fbcfc8df8",
+              "size": 70135,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/2bae7ac6f0c4aff6c7b6336d3265549fbcfc8df8"
+            }
+          },
+          {
+            "path": "input/source-13.json",
+            "before": null,
+            "after": {
+              "path": "input/source-13.json",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "ec1c2de3f8322d1a1ca5d9ec00799615f3cc5eee",
+              "size": 30000,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/ec1c2de3f8322d1a1ca5d9ec00799615f3cc5eee"
+            }
+          },
+          {
+            "path": "msg/assembly-scope-13.md",
+            "before": null,
+            "after": {
+              "path": "msg/assembly-scope-13.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "be3617e1b73fcb8e53a35f7f131b290612b57d9c",
+              "size": 12467,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/be3617e1b73fcb8e53a35f7f131b290612b57d9c"
+            }
+          },
+          {
+            "path": "msg/intake-13.md",
+            "before": null,
+            "after": {
+              "path": "msg/intake-13.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "09fd6142492c99ed51bae5d2e82ae1f15981a20f",
+              "size": 6163,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/09fd6142492c99ed51bae5d2e82ae1f15981a20f"
+            }
+          },
+          {
+            "path": "msg/odd-source-response.md",
+            "before": null,
+            "after": {
+              "path": "msg/odd-source-response.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "911f9009ca5959af6b29eca56e0220e49a84ed79",
+              "size": 15621,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/911f9009ca5959af6b29eca56e0220e49a84ed79"
+            }
+          },
+          {
+            "path": "msg/periodic-magnetic-pressure.md",
+            "before": null,
+            "after": {
+              "path": "msg/periodic-magnetic-pressure.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "ac244510df9b5a835de8f55d7bdd56e07852c2bd",
+              "size": 10853,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/ac244510df9b5a835de8f55d7bdd56e07852c2bd"
+            }
+          },
+          {
+            "path": "msg/review-batch-13.md",
+            "before": null,
+            "after": {
+              "path": "msg/review-batch-13.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "d386c4c77f9c96a196f57b0a2cd63b5ac6b4cc83",
+              "size": 14785,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/d386c4c77f9c96a196f57b0a2cd63b5ac6b4cc83"
+            }
+          },
+          {
+            "path": "msg/thermal-mass-input.md",
+            "before": null,
+            "after": {
+              "path": "msg/thermal-mass-input.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "7d2aa51e54d95e47026af1b8c003568b152e338a",
+              "size": 17633,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/7d2aa51e54d95e47026af1b8c003568b152e338a"
+            }
+          },
+          {
+            "path": "msg/trace-response.md",
+            "before": null,
+            "after": {
+              "path": "msg/trace-response.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "77c9b0a357b9131dde29da6d8a4e45d8d0a7caa2",
+              "size": 14730,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/77c9b0a357b9131dde29da6d8a4e45d8d0a7caa2"
+            }
+          },
+          {
+            "path": "output/batch-13.md",
+            "before": null,
+            "after": {
+              "path": "output/batch-13.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "2a593a1bea0022b7f5617ce68c09683d08f3c79c",
+              "size": 16055,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/2a593a1bea0022b7f5617ce68c09683d08f3c79c"
+            }
+          },
+          {
+            "path": "work/odd-source-response-review.md",
+            "before": null,
+            "after": {
+              "path": "work/odd-source-response-review.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "9952498776dbdaba751649c6b6fa073c82e86bf7",
+              "size": 31278,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/9952498776dbdaba751649c6b6fa073c82e86bf7"
+            }
+          },
+          {
+            "path": "work/odd-source-response.md",
+            "before": null,
+            "after": {
+              "path": "work/odd-source-response.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "b50a61ea386a27f245d00e658379fbb78fa63423",
+              "size": 33942,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/b50a61ea386a27f245d00e658379fbb78fa63423"
+            }
+          },
+          {
+            "path": "work/periodic-magnetic-pressure-review.md",
+            "before": null,
+            "after": {
+              "path": "work/periodic-magnetic-pressure-review.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "9369e863926e4b2cec356013a32aee96df927417",
+              "size": 19052,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/9369e863926e4b2cec356013a32aee96df927417"
+            }
+          },
+          {
+            "path": "work/periodic-magnetic-pressure.md",
+            "before": null,
+            "after": {
+              "path": "work/periodic-magnetic-pressure.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "371292972bbb6e0d5e70617a46ffa4c788ee67b3",
+              "size": 20150,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/371292972bbb6e0d5e70617a46ffa4c788ee67b3"
+            }
+          },
+          {
+            "path": "work/thermal-mass-input-review.md",
+            "before": null,
+            "after": {
+              "path": "work/thermal-mass-input-review.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "0257951bbd9cbdf29a47725d4ad247716914a765",
+              "size": 10480,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/0257951bbd9cbdf29a47725d4ad247716914a765"
+            }
+          },
+          {
+            "path": "work/thermal-mass-input.md",
+            "before": null,
+            "after": {
+              "path": "work/thermal-mass-input.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "43cda49fd02e93ae353ba5f5b45117b986613c2b",
+              "size": 20472,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/43cda49fd02e93ae353ba5f5b45117b986613c2b"
+            }
+          },
+          {
+            "path": "work/trace-response-review.md",
+            "before": null,
+            "after": {
+              "path": "work/trace-response-review.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "5bd6481fd0cce2fe344be01fc233ced652e76b11",
+              "size": 21733,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/5bd6481fd0cce2fe344be01fc233ced652e76b11"
+            }
+          },
+          {
+            "path": "work/trace-response.md",
+            "before": null,
+            "after": {
+              "path": "work/trace-response.md",
+              "mode": "100644",
+              "type": "blob",
+              "sha": "798b6a751a79155e844fafc9ec6486e88da465c8",
+              "size": 28209,
+              "url": "https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/798b6a751a79155e844fafc9ec6486e88da465c8"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "ENTRY.md",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/ENTRY.md",
+      "before_git": "d518b3699817861781fda99ea9b0677b0fe9272e",
+      "bytes": 304263,
+      "lf": 1842,
+      "cr": 0,
+      "terminal_lf": true,
+      "git_blob": "2d709714f92ffce6eb7b2bf76b0cab678168a5a0",
+      "sha256": "dbed56d03acbea7edecf0fa88a8d2b249f98769236d842e882333d9b67ea888d"
+    },
+    {
+      "path": "README.md",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/README.md",
+      "before_git": "62d65177918d2996187069f1440de5ce173dcc62",
+      "bytes": 330572,
+      "lf": 2796,
+      "cr": 0,
+      "terminal_lf": true,
+      "git_blob": "9b7888fa38fff4e3e77c14459578efb2e3b86d80",
+      "sha256": "25efe015497b402d12152a466812500bdcbeabb0f5b03616aa7fdc2e8346cd34"
+    },
+    {
+      "path": "checks/README.md",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/checks/README.md",
+      "before_git": "b7369fd342335b3bf619abef54ae224f35969e10",
+      "bytes": 187842,
+      "lf": 1062,
+      "cr": 0,
+      "terminal_lf": true,
+      "git_blob": "acf1d8c0113606eb2e1d1ea718b18d9d4ec97ca6",
+      "sha256": "f76b38b67cd163b6ef79754f8397e81d6baff6ab1f496dc7575e93cdd0946226"
+    },
+    {
+      "path": "checks/batch101-artifact-report.json",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/checks/batch101-artifact-report.json",
+      "before_git": null,
+      "bytes": 13297,
+      "lf": 401,
+      "cr": 0,
+      "terminal_lf": true,
+      "git_blob": "1e870b7866922240d9eaef6518f4343f560a0c1e",
+      "sha256": "9a7de49a9d295e234e508c1c4a4463dc39012f2637b4cd5cd6bf9a78d1e7741b"
+    },
+    {
+      "path": "input/batch101-frontier-intake.md",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch101-frontier-intake.md",
+      "before_git": null,
+      "bytes": 7797,
+      "lf": 49,
+      "cr": 0,
+      "terminal_lf": true,
+      "git_blob": "ba005c09f7e3ae49d6e2b8aa03023f1accfbbf82",
+      "sha256": "d1d474dab6268a636f4c6054ddea5bb70dcd38102e90be84e28b9d06704f7039"
+    },
+    {
+      "path": "input/batch101-frontier-sources.json",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch101-frontier-sources.json",
+      "before_git": null,
+      "bytes": 47407,
+      "lf": 19,
+      "cr": 0,
+      "terminal_lf": true,
+      "git_blob": "60ba731ff702291598904ec3d5269c053881f684",
+      "sha256": "0c5bf392ad84b72813497489cb61c76f7e6c6548dee1e0a09b0af572a35bd0dc"
+    },
+    {
+      "path": "input/batch101-intake-index.json",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch101-intake-index.json",
+      "before_git": null,
+      "bytes": 29282,
+      "lf": 702,
+      "cr": 0,
+      "terminal_lf": true,
+      "git_blob": "d3e1b42cde46c0e860bf931c31c4d94f64ccf8e1",
+      "sha256": "e43e78a04b55360246cbb4b108d0ee130e580c65eadc6dbf2b5b88e952ef9dfa"
+    },
+    {
+      "path": "input/batch101-p56-intake.md",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch101-p56-intake.md",
+      "before_git": null,
+      "bytes": 7125,
+      "lf": 76,
+      "cr": 0,
+      "terminal_lf": true,
+      "git_blob": "e80d0b2bf408288a7cfe7dd827e219494a9302ab",
+      "sha256": "981a375bdf75bb2932247b541ea6467f988b6254289712bf17a0b147ce329a5c"
+    },
+    {
+      "path": "input/batch101-source-index.json",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch101-source-index.json",
+      "before_git": null,
+      "bytes": 38125,
+      "lf": 854,
+      "cr": 0,
+      "terminal_lf": true,
+      "git_blob": "45a4d5d8f35f59f353a762d2ccd267540f38efa0",
+      "sha256": "7818dacf1185617bdb5750f7c4f1eb979c7898488bd4a74733ffc08adfee97ff"
+    },
+    {
+      "path": "input/batch101-source-records.json",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch101-source-records.json",
+      "before_git": null,
+      "bytes": 715059,
+      "lf": 475,
+      "cr": 0,
+      "terminal_lf": true,
+      "git_blob": "1eeb1a65e332dffac500eea03e38ed3a04709fbf",
+      "sha256": "c891ebc742cff9c0da4e571b3bdbcd82a25619308e44aeae4431a71eeefebee0"
+    },
+    {
+      "path": "input/batch101-spectral-source-audit.md",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch101-spectral-source-audit.md",
+      "before_git": null,
+      "bytes": 17093,
+      "lf": 106,
+      "cr": 0,
+      "terminal_lf": true,
+      "git_blob": "c0fe3a6cd99661a2d69244f0e566724174677bee",
+      "sha256": "eb791db70331b00d6de36a5de6e41da9ab21c98e5af7a41388071a307132fcda"
+    },
+    {
+      "path": "input/batch101-unadopted-records.json",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch101-unadopted-records.json",
+      "before_git": null,
+      "bytes": 125187,
+      "lf": 419,
+      "cr": 0,
+      "terminal_lf": true,
+      "git_blob": "abc379886fcf1ee79bed0a581a9d8dd3f1db72ee",
+      "sha256": "58a060a9ba027a9ab742657abe2ab2012c8c368baadafe839fc259bc879357f8"
+    },
+    {
+      "path": "output/batch101-report.md",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/output/batch101-report.md",
+      "before_git": null,
+      "bytes": 13536,
+      "lf": 118,
+      "cr": 0,
+      "terminal_lf": true,
+      "git_blob": "d0fa08c2ff9e504c0fba705eff333a1b2f30d6fb",
+      "sha256": "67e60b4b916f9521c4d435d1206f453f79000314d40127a47a9329774f76c6dc"
+    },
+    {
+      "path": "output/status.md",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/output/status.md",
+      "before_git": "b5402a77b8b90777b748d774d76a19d6ce646219",
+      "bytes": 426217,
+      "lf": 4329,
+      "cr": 0,
+      "terminal_lf": true,
+      "git_blob": "0e1751967b7a4f42d1009a2a5a739ded63ca9d3b",
+      "sha256": "28f83095bfb0394162eb7d0b61d2bea7eeba86c7d840cd7e8144a91877f891b1"
+    },
+    {
+      "path": "work/completed-edge-variance-increments.md",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/completed-edge-variance-increments.md",
+      "before_git": null,
+      "bytes": 14168,
+      "lf": 183,
+      "cr": 0,
+      "terminal_lf": true,
+      "git_blob": "10c9f5a8013280e07dbb9091f54c9b1c9b2a952f",
+      "sha256": "8766600bf0ec8e6ee8a39b4c6765ac6055b8419f92805a6df40830cf09124baf"
+    },
+    {
+      "path": "work/coulomb-thermal-window-and-deletion-certificate-limit.md",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/coulomb-thermal-window-and-deletion-certificate-limit.md",
+      "before_git": null,
+      "bytes": 15995,
+      "lf": 225,
+      "cr": 0,
+      "terminal_lf": true,
+      "git_blob": "0c20e2ac920d0b54fd661015c4e048fb1f1a3f5f",
+      "sha256": "6e842f7cc0d1b90002b7c7ce0c8f5def67c998dd310f76cb048a0ca5952a7875"
+    },
+    {
+      "path": "work/review-completed-edge-variance-increments.md",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-completed-edge-variance-increments.md",
+      "before_git": null,
+      "bytes": 22825,
+      "lf": 115,
+      "cr": 0,
+      "terminal_lf": true,
+      "git_blob": "8d93e490ecec15a2b25383cc31ff811c5133db47",
+      "sha256": "daa19c71f0027115df8f1061ba4a5398407aa334fa2bddb83786eb05c66800da"
+    },
+    {
+      "path": "work/review-coulomb-thermal-window-and-deletion-certificate-limit.md",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-coulomb-thermal-window-and-deletion-certificate-limit.md",
+      "before_git": null,
+      "bytes": 23133,
+      "lf": 180,
+      "cr": 0,
+      "terminal_lf": true,
+      "git_blob": "07ad79270aa585c81a221719c353b9b434d31165",
+      "sha256": "bedca9afaaeeb1e12070264dae35d8eca5a27232cde04be505e269464db668f1"
+    },
+    {
+      "path": "work/source-audit.md",
+      "repository_path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/source-audit.md",
+      "before_git": "d740dcd29c265df65123de6fbb5a872bdc3f4a1e",
+      "bytes": 361674,
+      "lf": 1779,
+      "cr": 0,
+      "terminal_lf": true,
+      "git_blob": "5058a4953ef21e5a27e70aec10ec5bb896441dc1",
+      "sha256": "8593195685fdff2ae61a363673413327cb30d4dddd137dc0a4859fa0c13a5da7"
+    }
+  ],
+  "root_reading_boundary": "Actual changed-body equality is a byte-level verification. Root mathematical/report/acceptance reading and each other source actor's exact scope are separately recorded in input/batch101-source-index.json. The five late peer complete trees and250 changed leaves are preserved; this is not whole mathematical reading of their newly added manuscripts.",
+  "subsequent_reception": {
+    "P338": "After the batch101 source snapshot was written, root received the entire85LF P338 batch12 intake report in c9ecec. Its exact freeze and source ledger are later continuation objects, not backdated into this batch's earlier intake scope."
+  },
+  "execution": {
+    "mathematical_programs": 0,
+    "received_helpers": 0,
+    "peer_files_modified": 0,
+    "external_person_messages": 0,
+    "AGENTS2_read": false
+  },
+  "handoff_scope": "This receipt and ENTRY publication line form a subsequent two-file handoff. That handoff's actual commit, preservation and body readback are verified only after its own execution."
+}
