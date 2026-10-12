@@ -2,7 +2,9 @@
 
 研究对象是 [完整题面](input/problem.md) 指定的三维临界自由态最近邻 Ising 自旋场：固定纯幂和固定常数、全实网格的全序列极限、全部实 Schwartz 混合矩、非高斯性、OS 公理，以及包括特殊共形变换的完整 Möbius 协变。研究约定见 [ENTRY.md](ENTRY.md)。
 
-**当前状态：完整联合命题尚未证明，也未被严格否定。** 第十四批把固定正噪声下的真实非 Gaussian 信息与原查询历史的删边方差损失连接，证明两向 KL 的四阶首项、真实源速度的熵响应和 posterior 误差上界。原能量平方响应得到无分支的 susceptibility 对数预算；同一个正探针在任意预定可数温度链上得到层数无关的最大控制。另证明：保留临界方差的 HC 窗口里，完整 susceptibility 端点质量逃出观察尺度，以 susceptibility-volume 规范得到的整个场反而趋零。原历史损失的正下界、物理尺度的联合相对长度、固定纯幂和全序列场律，以及完整 OS／Möbius 仍待支付。
+**当前状态：完整联合命题尚未证明，也未被严格否定。** 第十五批把 HC 窗口内的比较落实到实际 canonical 轴谱：令 `S_N=S_c(N^-2)`，相对冷却误差为 `O((h S_N)^(1/8)+1/S_N)`，并传递任意固定阶谱矩和固定温度的尺度对数导数。观察谱与 susceptibility 谱有精确换测度关系；稀有尾／对数熵下界仍保留实际谱形状条件。另一条完整证明在原临界耦合和正 Gaussian 源下，只删五条固定键，即排除完整端点源场乘积的统一逐边响应下界。原 history 的宏观质量、临界谱形状选择、有符号尺度原函数、固定纯幂及全序列场律，以及完整 OS／Möbius 仍待支付。
+
+[第十五批报告](output/batch-15.md)保存原题全部量词、十四 unit 的平等只读审计和新结果的来源范围。三份主稿各有绑定冻结正文的完整非作者复核；[来源账本](input/batch-15-source-ledger.json)保留实际形成与接收身份。初始权威快照为 `e2b23524`，旧会话未提交内容没有被当作已保存成果。
 
 批次 14 已发布于 [50995466](https://github.com/ACACIA0047/ising-model/commit/50995466855ae1aaa31b31546934121e8e78037e)。[第十四批发布核对](msg/publication-batch-14.json)保存实际父提交 `94495e6d`、24 个文件共 450,166 字节的完整逐字回读与 Git blob 核对；其他 13 个 unit 子树与实际父提交完全相同，初始审计后的 8 个并发提交均作为祖先保留。四份主稿各有匹配最终正文的完整非作者复核；[总报告](output/batch-14.md)、[形成与接受核对](msg/coauthor-check-batch-14.md)和[来源账本](input/batch-14-source-ledger.json)绑定实际角色、来源与适用条件。
 
@@ -35,6 +37,14 @@
 批次 01 已发布于 [c955e67](https://github.com/ACACIA0047/ising-model/commit/c955e67a06d956b61e07435ac655a4a39c9da9d9)，其 [发布核对记录](msg/publication-batch-01.json) 保留实际父提交、逐文件回读和并发保护结果。
 
 ## 从这里接续
+
+1. [批次 15 报告](output/batch-15.md)：实际轴谱的定量稳定、固定阶谱导数转移、两种谱偏置与明确的原题缺口。
+2. [实际轴谱冷却](work/axis-cooling-batch-15.md)：完整 Gaussian 动量分辨、三维零点奇性、保留 Fourier 温度响应符号的 `1/8` 模数，以及谱稀有尾的条件性熵界。
+3. [固定阶谱导数转移](work/spectral-jet-transfer-batch-15.md)：自含 Chebyshev 端点估计和近线性的对数损失反演；固定温度导数与沿冷却日程的全导数严格区分。
+4. [逐边响应障碍](work/edge-response-obstruction-batch-15.md)：精确两侧 cavity 公式、原临界耦合的五键删除和固定 FK 树比较；不声称 natural-history 平均下界已经失败。
+5. [相对曲率停止记录](msg/relative-curvature-attempt-batch-15.md)：已存在的三次投影下界去重，八体辅助模型揭示一源 Lee–Yang 与初始张量不足的范围；该模型不是原最近邻 Ising。
+
+## 第十四批背景
 
 1. [批次 14 报告](output/batch-14.md)：B14.1–B14.20 的原模型结论、十四 unit 的平等只读审计、并发去重与原题逐项缺口。
 2. [真实信息响应](work/information-response-batch-14.md)：固定维数与任意固定正噪声下两向 KL 的绝对缺陷平方界、精确四阶首项、posterior 非线性残差、保留协方差变化的有符号熵导数；原历史损失 `L_N` 的两向信息比较保留全部零查询和格点误差。

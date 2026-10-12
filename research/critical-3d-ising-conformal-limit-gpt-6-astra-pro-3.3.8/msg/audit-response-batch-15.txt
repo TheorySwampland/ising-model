@@ -1,0 +1,100 @@
+Read-only response-route audit for Ising 3.3.8
+Pinned authority: ACACIA0047/ising-model @ e2b23524f92a8807ac1993f75d6ca8f174e81fa8
+Auditor: /root/audit_response
+Date: 2026-10-12
+
+Scope and reading boundary
+--------------------------
+No repository, Forum, branch, or source-file mutation. This report is the sole scratch artifact.
+Root AGENTS.md was read. It confines exploration to the owning unit, forbids modification of root AGENTS, and says exploration tasks should not read AGENTS2. The initial task-requested parallel batch had already fetched AGENTS2 before this restriction became visible; none of its non-exploration workflow was used.
+The complete ENTRY instructions for 3.3.6 and 3.3.7 and the instruction/current-status portion of 3.3.5 ENTRY were read. Current README, output, and retained-result navigation was inspected. Full current proof bodies were read for CI (3.3.5), TF (3.3.6), and WC (3.3.7). Their precise acceptance/status and limitation passages were checked in the corresponding independent review files. The full B014 report was read. GW (3.3.5 B22) was read in sections 1–5 and 7; its J3 section and complete original review were not independently re-audited here. External ancestry such as CJN, DSS, CT/ADC and BS is retained as cited by the manuscripts, not newly re-proved by this subaudit. Thus this is an evidence/scope audit, not another full independent review vote for every ancestor package.
+
+Common original target
+----------------------
+Every audited unit retains the actual zero-field, unit nearest-neighbor, critical free infinite Gibbs state on Z^3. The target is one fixed c>0 and one fixed Delta in (1/2,1), Phi_a(f)=c a^(3-Delta) sum_x f(ax) sigma_x, converging along all real a down to zero, without subsequence, to one random tempered-distribution law and all real Schwartz mixed moments. Required conclusions also include a non-Gaussian field, full stated OS properties/clustering, smooth off-diagonal correlation kernels, the prescribed unit Riesz two-point function, and full finite-image Möbius covariance including SCT. All three units explicitly say the complete conjunction remains OPEN. None supplies a proof of the fixed exponent or amplitude, nor an unconditional complete-field uniqueness theorem.
+
+1. Ising 3.3.5: current B39
+---------------------------
+Navigation: ENTRY.md current B39; README.md current B39; output/batch-39.md.
+Complete proof audited: work/complete-record-initial-curvature-v3.md (CI1–CI12, 208 lines).
+Acceptance: work/review-complete-record-initial-curvature.md accepts exact v3, retaining inherited finite-Z assumptions and fixed-real-scale scope. The stale v2/candidate introduction is historical; final v3 is adopted by current report and exact review. A missing plus sign in CI5 was the recorded one-byte repair.
+
+Actual original quantities: w_i=exp(-|i|²/(2R²)), X_R=sum w_i sigma_i, lambda_R=(G*w)_0, q_i=w_i/lambda_R, W_R=sum w_i, S_R=sum q_i. The genuine complete Gaussian observation has field h_i(t)=t q_i sigma_i+sqrt(t q_i) Z_i. Source adaptation q_i F_i<=w_i and the Schur bound are inherited without recalibrating finite approximations. Let E_R(t)=E||kappa_{4,h(t)}(X_R,s,s,s)||_HS², T0=E_R(0)=6 V_R J3(R).
+
+Proved original-model result: for every fixed real R>=1, complete-record classical time derivatives exist; -8 T0<=E_R'(0)<=0, 0<=E_R''(0)<=148 T0, and ||kappa_{6,0}(X_R,s^5)||_HS²<=64 T0. Constants 64 and 148 are independent of R. These are stronger than merely formal finite-volume coefficients. The actual observation, its drift, and repeated labels are retained.
+
+Proof mechanism: moment-partition cumulant bounds and three applications of the finite physical-field generator L=sum_i q_i(1/2 partial_i² + m_i partial_i) give B0=1, B1=4, B2=30, B3=360. Free-box and observer exhaustion are paid by summable q and sqrt(q); the complete field has continuous l1 paths on compact time intervals. Limiting continuous functions g_r obey g_r(t)=g_r(0)+int_0^t g_(r+1), so the classical derivatives are actually identified.
+
+Decisive limitation: |E_R(t)-T0-t E_R'(0)-t² E_R''(0)/2| <= 60 c_*^5 W_R² S_R^6 t³. This is uniform in finite approximations only at a fixed R, not relative to T0(R) as R grows. It cannot produce a common positive-time relative upper bound, monotonicity at positive times, an analytic radius uniform in R, or fixed non-Gaussian amplitude.
+
+Other B39 interfaces, inspected through current report: AM v2 pays all integer moments/path tails of the actual source defect in the frozen initial four-tensor. Its finite weighted source operator has ||A0||op=1 and a Holder reduction of the mixed moving-source/tensor term to actual moving-operator moments. Those moments remain unpaid. The scalar inverse-defect example only limits inference from the stated moment bounds; it is not an Ising posterior counterexample.
+
+Direct relevance to 3.3.8: actual initial derivative constants do not convert shrinking-time approximations into fixed-time, all-scale statements. Any use in normalization or uniqueness must preserve that remainder cost. No exponent or cross-scale cocycle convergence is obtained by B39.
+
+2. Ising 3.3.6: current B22
+---------------------------
+Navigation: README.md current result; output/batch-22.md.
+Complete proof audited: work/batch22-tilted-current-flow.md (TF1–TF37, 565 lines).
+Acceptance: msg/batch22-review-tilted-current-flow.md explicitly PASSes the full frozen manuscript and retains all moving-scale limitations.
+
+Actual law: for component C and endpoint y, nu_(beta,h)(y,C) is proportional to W_(0y)(C) r_(beta,C)(h)^2, normalized by the actual truncated susceptibility chi_beta(h). The full deleted-to-original field normalizer is retained. At beta_c,h>0 this defines an actual probability law without dividing by the infinite zero-field susceptibility. It is not the original Gaussian-endpoint source law or an FK law.
+
+Let M=M_beta(h), v=1-M², d_C(z,h)=M-m^(outside C)_(beta,h)(z), D_C=sum_(z outside C)d_C, Q_C=sum d_C². The exact one-visit identity gives
+  v E_nu |C| = chi_beta(h) + E_nu Q_C,
+  -partial_h log[chi_beta(h)/(1-M_beta(h)²)]
+    =2 E_nu[D_C + (M_beta(h)/(1-M_beta(h)²)) Q_C] >=0.
+These are actual cubic infinite-volume results on every compact positive-field interval. The proof supplies explicit spatial and component-cardinality exponential tails, differentiability of the actual cavity ratio, and integrable source-row derivatives. It does not use an invalid monotonicity of truncated covariance under bond addition.
+
+At criticality int_epsilon^h response_budget(t) dt diverges as epsilon down to zero for fixed h>0, reflecting known susceptibility divergence. This is qualitative only. For each fixed finite C, int_0^h D_C(t)dt <= J_C M_beta(h)², J_C<=6 beta |C|. This upper cost cannot be averaged as if the moving law nu_(beta,t) were the terminal law.
+
+Normalization obstruction: with alpha=h lambda_R=u sqrt(q_R), D=chi_beta(0)/lambda_R, s=6(beta_c-beta)lambda_R and sD>=1, using only nonnegativity of the flow produces U=tanh(alpha D)/alpha. Whenever the transfer denominator is positive, U/(1-sU)>=1/alpha (TF34). Thus this sign-only upper certificate cannot give bounded critical amplitude along alpha->0. This is a lower bound on the proposed upper certificate, not a magnetization lower bound.
+
+An assumed actual bound M_beta(h)<=B alpha<1 would force each fixed budget K to accumulate at relative time O(1/D) and terminal cost at least (1/2)log D-(1/2)log B+o(1) (TF35–37). Those are consequences of the assumed response bound, not a new independent lower input. Actual moving-parameter exterior-response lower control is still missing.
+
+Separate OS packet (report-level audit only): a whole positive-half-space DLR residual is exactly null in the reflection Hilbert space; credited six-to-two finite-star algebra reduces finite signed star sources to Dirichlet differences. The explicit bound is ||V(h)||_theta² <=240 B_(2R+4) sum_i[E(p_i)+E(q_i)]. A bounded variance for one nonnegative bump with normalization b_a and a^(5/2)/|b_a|->0 pays the stated dimension-two norm estimate, subject to its effective coefficient/virial remainder conditions. Target normalization and actual virial approximation remain open. This conditional implication does not construct the target field or SCT covariance.
+
+Useful retained caution: README B21 records an exact six-cycle counterexample to positive association of current root-membership events despite FK-matching one-site marginals. This audit read only its current summary, not the complete OC proof; re-read the actual proof before adopting it.
+
+3. Ising 3.3.7: current B014
+---------------------------
+Navigation: ENTRY.md, README.md current state/results, full output/batch-014.md.
+Complete proof audited: work/weak-channel.md (WC1–WC54, 594 lines).
+Acceptance: work/review-weak-channel.md PASSes v3 after the genuine post-WC49 quantifier repair. General independent-reference chi² divergence requires k v(t)²->infinity; replacement by kt² requires t->0.
+
+Unconditional actual original-channel result: for U=sum_x u_x sigma_x with sum|u_x|<infinity and Y_z=sqrt(t)tau_z+Z_z on finite K, set b_z=sum_x |u_x|G(x,z). For all real source parameters q and all t>=0,
+  I_(K,t)(q)=Var_(P^q) E_(mu^q)[U|Y_K] <= t sum_(z in K) b_z²,
+  TV(P^q,P^q') <=min(1, |q-q'| sqrt[t sum_K b_z²]/2).
+DSS signed-field covariance domination is the stated primary theorem. The manuscript proves its required infinite-state/source-truncation passage and the actual filtering/Fisher identities. The actual posterior denominator is never dropped. Complete-plane passage is rigorous when sum_P b_z² is finite. No small-t|K| assumption occurs.
+
+Conditional scaling result: E_Delta is the unproved G(x,y)<=C(1+|x-y|)^(-2Delta) for 1/2<Delta<1. With the already fixed target pure power, it gives sum_P b_z(U_a(f))²<=C_f a^(2Delta-2), including every real Schwartz source and sources crossing the plane. Thus lambda_a=t_a/[c² a^(2-2Delta)]->0 collapses each compact finite-source parameter experiment in TV and the ordinary prediction energy. This conclusion needs E_Delta, not Gaussianity, but cannot establish E_Delta or Delta.
+
+H2 is stronger: the unproved all-real-mesh, same-fixed-c/Delta Riesz bulk covariance limit. Credited BS3 under H2 supplies bulk/plane covariance limits. For fixed nonzero nonnegative Schwartz bulk f and nonzero nonnegative compact smooth plane h, ordinary q=0 prediction obeys c_(f,h) lambda/(1+lambda) <= E[E(U_a|Y_K)²] <= C_f min(1,lambda), uniformly over all t>=0 at every sufficiently small real mesh. Positive ordinary Fisher information is Gaussian-compatible. No two-sided finite-parameter TV threshold or positive nonlinear excess is proved.
+
+Useful exact failure mechanism: observation magnitudes |Y_z| are iid and independent of the entire original spin sample and all magnetic-source parameters; conditionally they specify independent binary-channel reliabilities tanh(sqrt(t)|Y_z|). Therefore noise-reference separation from sum Y_z² is ancillary. For |K|~a^-2, choose t=a^gamma with 2-2Delta<gamma<1: full source information collapses under E_Delta, while TV from pure Gaussian noise tends to one unconditionally through |K|t²->infinity. Dividing out the one-spin noise factor still leaves the genuine interacting posterior denominator. Divergent reference chi² or Gaussian likelihood singularity is not a non-Gaussian bulk certificate.
+
+Other B014 packet, report-level audit only: conditional-cumulant.md proves for nonnegative finite upper sources U,V and even plane monomial sigma_A that Cov(Cov(U,V|B),sigma_A)<=0 in the actual infinite critical state, without H2. A finite reveal prefix yields B_W>=2 sum E[p(1-p) delta a delta b]>=0. Under H2+G, normalized covariance responses vanish; a positive scale lower bound could exclude G, but remains open. pin-frame.md supplies a uniform three-pin analysis upper bound under E_Delta and under H2 keeps the complete linear decoder term k_trace-k_bulk. It does not produce coercivity or bounded-cost reconstruction. Read these full proofs before importing beyond the stated summary.
+
+4. Most direct retained scale interface: 3.3.5 GW, B22
+----------------------------------------------------
+Path: work/growing-scale-defect-propagation.md, inspected sections 1–5 and 7.
+Original full Gaussian source, delta_R=(3 V_R²-E X_R⁴)/(2 V_R²). For all appropriate real radii, actual critical sliding input gives lambda_(br)<=C b² lambda_r and V_(br)<=C b⁵ V_r. Positive whole-four-point Gaussian measure yields
+  delta_(bR)<=64 delta_R^[1/(2b²-1)],
+  delta_r<=C(R/r)^7 delta_R.
+The first bound uses target variance in Holder interpolation; the second centers translation to save three powers and retains the actual critical susceptibility comparison.
+
+For L_n=log(1/delta_(R_n))->infinity, a pre-existing selected scale s_n can inherit vanishing defect if
+  s_n<=R_n: L_n-7 log(R_n/s_n)->infinity,
+  s_n>=R_n: L_n(R_n/s_n)²->infinity.
+This does not prove that the existing SQ/record set hits the required interval. The theorem transports scalar moments, not a random component, posterior law, or source experiment between scales.
+
+Section 7 counterexample: a single common scalar susceptibility Xi(R), V(R)=R³Xi(R), bounded all logarithmic normalization jets, exact all-ratio 1<=Xi(bR)/Xi(R)<=b², positive raw and centered Laplace transforms, positive bounded Binder analogue with RF derivative bounds, and Xi-defined strict susceptibility records with positive logarithmic lower density coexist with defects tending to zero deep in gaps while all record defects stay bounded below. The selected set misses both propagated windows. The example is explicitly not an Ising covariance/spin law, not the H(r)-based SQ construction, and does not realize J3/FD. It blocks precisely the deterministic inference from smooth probes plus record density to scale intersection.
+
+Implication for route selection
+------------------------------
+No audited current package closes 3.3.8's fixed power/cocycle or full-law uniqueness gap. The useful positive additions are actual response representations, genuine signed-source information control, and fixed-scale derivative identification; their missing information is quantified rather than concealed. A continuation should seek a new actual-Ising relation that controls logarithmic scale drift, a summable defect/response budget, or record gaps. Reusing H2 to derive its own exponent, using fixed-R Taylor expansions at uniform t, mistaking source-independent noise detection for non-Gaussian response, or treating a moving current law as a fixed law would be circular or invalid.
+
+Pinned reference root
+--------------------
+For every path above, the exact URL is
+https://github.com/ACACIA0047/ising-model/blob/e2b23524f92a8807ac1993f75d6ca8f174e81fa8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-<UNIT>/<PATH>
+The current pin, rather than the historical source pin printed inside a manuscript, controls what was actually audited.
