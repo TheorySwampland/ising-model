@@ -1,0 +1,153 @@
+{
+  "schema": "ising-unit-artifact-manifest-v1",
+  "batch": "028",
+  "unit": "Ising 3.3.7",
+  "original_problem_status": "OPEN",
+  "status": "Final pre-publication payload; this manifest records no028 commit or ref update.",
+  "baseline": {
+    "commit": "cdda740df212046617c96eff379bfea1b2a38a99",
+    "own_tree": "5126b08e7506d50d637d1896a05cfb702f57f9fc",
+    "own_blobs": 484
+  },
+  "publication_plan": {
+    "paths": [
+      "README.md",
+      "work/iid-dilution-field-collapse.md",
+      "work/review-iid-dilution-field-collapse.md",
+      "msg/iid-dilution-field-collapse.md",
+      "msg/publication-027.md",
+      "msg/remote-update-028.md",
+      "output/batch-028.md",
+      "input/source-028.json",
+      "msg/batch028-formation.md",
+      "output/manifest-028.json"
+    ],
+    "total": 10,
+    "new": 9,
+    "modified": [
+      "README.md"
+    ],
+    "preserved_old_non_readme": 483,
+    "own_after": 493,
+    "scope": "Only the existing Ising3.3.7 subtree. Exact peer/shared preservation from the fresh actual main; expected_sha and force=false."
+  },
+  "mathematical_review": {
+    "reviewer": "audit_020",
+    "new_independent_votes": 1,
+    "verdict": "PASS, no required correction; entire502LF/IDF1–42 and entire188LF prehandoff.",
+    "review_blob": "bf7c9c85d4d2960f4b3fca029453d597c86a759f",
+    "reviewer_fullread_clock": "2026-10-12 20:57:02 UTC",
+    "actual_author_acceptance": "msg/iid-dilution-field-collapse.md, appended189–204 after genuine whole241LF review reading; original188LF preserved.",
+    "author_read_clock": "2026-10-12 21:00:33 UTC",
+    "root_review_and_acceptance_reception": "Whole review21:00:52UTC; real acceptance and identities21:02:14UTC; no additional vote."
+  },
+  "root_synthesis": {
+    "report_whole_read_and_identity_clock": "2026-10-12 21:06:22 UTC",
+    "source_formation_and_readme_prefix_whole_read_clock": "2026-10-12 21:12:16 UTC",
+    "later_actual_saved_identity_clock": "2026-10-12 21:13:38 UTC",
+    "extra_administrative_review": false,
+    "readme_retained_history": {
+      "path": "README.md#history",
+      "bytes": 114771,
+      "lf": 536,
+      "git_blob": "44cdebe27693e9d23fd474151e116cd3695afd4d",
+      "sha256": "d6680ae796a13671f022247cf201d016aea182dc3adc14ab07a52a962acf7cf2"
+    },
+    "readme_new_prefix": {
+      "path": "README.md#prefix",
+      "bytes": 3453,
+      "lf": 18,
+      "git_blob": "765d62773ed6bad9e7e688dbeb424516cd64a717",
+      "sha256": "be76ef5f71636782ca07059d0b58e84699b082be5eb925f6875c77d083775e62"
+    },
+    "operational_note": "The initial local synthesis write waited through an exec-server connection recovery, then returned exit0 and complete saved identities. Saved texts were subsequently actually read and verified. No duplicate mutation, GitHub failure or approval rejection is inferred from that delay."
+  },
+  "self_excluded": true,
+  "self_path": "output/manifest-028.json",
+  "listed_file_count": 9,
+  "listed_bytes": 288360,
+  "listed_lf": 2360,
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 118224,
+      "lf": 554,
+      "git_blob": "7cfa5a8e55faa25558b826f35411b8de27c6b5a9",
+      "sha256": "8920f08ec51bea4d514bf92cd26ac7260476d1ffadabd11bfc6f06a3ebf62340",
+      "cr": 0,
+      "final_lf": true
+    },
+    {
+      "path": "work/iid-dilution-field-collapse.md",
+      "bytes": 34213,
+      "lf": 502,
+      "git_blob": "b4d5f00677c87213d2f69f1aa1530a862a5fe55a",
+      "sha256": "c08fec88a1959d4bbae22516fb15e0d31eedaa2b5f88d559a3c1197351c55720",
+      "cr": 0,
+      "final_lf": true
+    },
+    {
+      "path": "work/review-iid-dilution-field-collapse.md",
+      "bytes": 40943,
+      "lf": 241,
+      "git_blob": "bf7c9c85d4d2960f4b3fca029453d597c86a759f",
+      "sha256": "4cf19b412048abafdc4cce2ae6a0c8275a4f3a03907b88501168e577ea5f9ea5",
+      "cr": 0,
+      "final_lf": true
+    },
+    {
+      "path": "msg/iid-dilution-field-collapse.md",
+      "bytes": 27353,
+      "lf": 204,
+      "git_blob": "59f02c3fa81bd3a8f1c571f7dd3e1568e508a527",
+      "sha256": "4be1034abe100eba70a4292c0b866de7a9d761ee519fe01c0d86664887b9c5e8",
+      "cr": 0,
+      "final_lf": true
+    },
+    {
+      "path": "msg/publication-027.md",
+      "bytes": 3309,
+      "lf": 44,
+      "git_blob": "13cdf2b84f8fbaade1b603f30ab541d5dbc2afac",
+      "sha256": "2d142741c908211d89b159accb034f98937b2295abf1419ad9f5b61292818272",
+      "cr": 0,
+      "final_lf": true
+    },
+    {
+      "path": "msg/remote-update-028.md",
+      "bytes": 20206,
+      "lf": 249,
+      "git_blob": "79415daabecf911f6c1b923dde965dccd0808ace",
+      "sha256": "1b9cb83e04171c848b9e454660c79b8c1ec864b0308f07782ada5174250f1dae",
+      "cr": 0,
+      "final_lf": true
+    },
+    {
+      "path": "output/batch-028.md",
+      "bytes": 19548,
+      "lf": 255,
+      "git_blob": "dcd202ba178f38f338c65c9393d9cbf43c0828a2",
+      "sha256": "f73b7e4b46d3ad577d84ff895a88e237d085c1cb6a12e5d8ede3a25d240910fc",
+      "cr": 0,
+      "final_lf": true
+    },
+    {
+      "path": "input/source-028.json",
+      "bytes": 14444,
+      "lf": 248,
+      "git_blob": "b97cd84bed7b2a3152d82fd5badbb1599ebdeb84",
+      "sha256": "b8b0439369880c4c5f7bb2be664d8b1b73f7137843825f982b02b0f0bb5af9de",
+      "cr": 0,
+      "final_lf": true
+    },
+    {
+      "path": "msg/batch028-formation.md",
+      "bytes": 10120,
+      "lf": 63,
+      "git_blob": "1a9ce2e0f04e4b3ae1daa515b3a297c0fc020d08",
+      "sha256": "53347af657e4043db9a3e159f81f380dbc9b587d0baf80b39cf4e1fc0713a874",
+      "cr": 0,
+      "final_lf": true
+    }
+  ]
+}
