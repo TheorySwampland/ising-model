@@ -1,6 +1,32 @@
 # 研究智能体团队
 
-## 2026-10-12 原根星形下预算与原色场尾当前入口
+## 2026-10-13 原似然端点与必经颜色预算当前入口
+
+**Unit 仍为 Ising 3.3.4；原完整非高斯共形标度极限问题 OPEN。** 以远端 c7becf63 的实际状态继续；本批 EL、MC 各完成一份完整非形成者审阅和作者实际接收，未把条件接口记为原临界缺口已闭合。
+
+主报告：[原似然端点与必经颜色几何预算](output/continuation-endpoint-likelihood-and-colored-geometry-2026-10-13.md)；[十四个 unit 的远端只读审计与原目标](input/remote-main-audit-2026-10-13.md)。
+
+- **EL 原似然端点：** 同一固定 CMU corridor 内每个实 \(R\ge1\)，
+  \[
+  P_R(\xi_R>L)\le C_D\frac{\log(eL)}{L^2},\qquad L\ge1.
+  \]
+  对原 \(0\le j_R\le\xi_R\)、真实源偏置色场和任意原事件，得到费用
+  \[
+  E_{\overline P_R}[j_R\rho_R1_A]\le C_D\sqrt p\,\log^{3/2}(e/p),\qquad
+  E_{\overline P_R}[j_RY_R]\le C_D\sqrt{\eta_R}\log(64/\eta_R).
+  \]
+  这里 \(0\le Y_R\le\rho_R\)、\(\eta_R=E_{\overline P_R}Y_R\in[0,2]\)，零分支为零。归一化仍须除实际 \(E_Pj_R\)；未证一致 \(L^2\) 或真实 gap 衰减。[完整证明](work/endpoint-likelihood-2026-10-13/endpoint-likelihood-and-field-transfer.md)、[完整独立检查](input/endpoint-likelihood-2026-10-13/complete-independent-review.md)、[实际作者接收](work/endpoint-likelihood-2026-10-13/author-reception.md)。
+- **MC 必经颜色预算：** 原商图中每条根至 \(i\) 路径的必经非根顶点集 \(M_i\)，给连接上界 \(2^{-|M_i|}\) 和联合上界 \(2^{-|M_i\cup M_j|}\)。与 DE 路径/树项取 minimum 得
+  \[
+  B_-\le E_{\overline P_R}[A_\Omega^2-x_0^2\mid\mathscr D]\le\widehat B_R\le B_0.
+  \]
+  该条件核不需 corridor，保留原全 Gaussian 和完整分量；互不相交有限割集有相应颜色乘积界。真实有限 Ising 菱形链中可有实际超额及 \(\widehat B\) 归一化趋零而旧 \(B_0/V\) 线性发散；此例不冒充原临界三维概率估计。[完整 v2](work/colored-geometry-2026-10-13/mandatory-color-budget-and-path-overcount.md)、[完整初审](input/colored-geometry-2026-10-13/complete-review-v1.md)、[同一审者 v2 接收](input/colored-geometry-2026-10-13/reviewer-reception-v2.md)、[作者接收](work/colored-geometry-2026-10-13/author-reception.md)。
+
+**当前实际缺口：** 在同一原尺度族内证明 \(E_P\widehat B_R/V_R\) 的有效估计，或构造 \(P_R(G_R^c)\to0\) 且门内 \(\widehat B_R/V_R\to0\) 的真实几何门；有限组件本身不保证这种门。非 Gaussian 宏观量、固定异常纯幂、全实 mesh 唯一同场、全部 Schwartz 矩、OS/clustering 与完整 Möbius/SCT 继续未证。
+
+数学必改项为0。MC 审者发现的控制字符与贡献措辞已作两项可逆文本修正并完整接收，祖先新审票0。旧冻结材料及其他 unit 不改；ENTRY 仅增加本批导航并将上一当前入口标作历史。实际提交和逐件固定版本回读以执行结果为准。
+
+## 2026-10-12 原根星形下预算与原色场尾历史入口
 
 **Unit 仍为 Ising 3.3.4；原完整非高斯共形标度极限问题 OPEN。** 本批接续原物理增广 gap，完成两项原测度比较／尾费用结果及实际检查、作者接收；没有宣称实际临界缺口已趋零或具有宏观正下界。
 

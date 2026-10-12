@@ -1,0 +1,32 @@
+{
+  "file": "mandatory-color-budget-and-path-overcount.md",
+  "v1": {
+    "sha256": "5303927ee7037ee8fe73b6c7bb2f237ed8e62e6a0dda3bb182735625bbad74f8",
+    "bytes": 16655,
+    "LF": 178,
+    "CR": 1
+  },
+  "v2": {
+    "sha256": "a4c8fdc65fcaf38595a014febde98f0870d5ca68a75847a61e3f07d98bcecd14",
+    "bytes": 16686,
+    "LF": 178,
+    "CR": 0
+  },
+  "forward_order": [
+    {
+      "kind": "byte_replacement",
+      "offset_in_v1": 7304,
+      "delete_hex": "0d",
+      "insert_hex": "5c72",
+      "purpose": "Restore the intended LaTeX backslash-r sequence in the physical diagonal mark formula."
+    },
+    {
+      "kind": "exact_utf8_replacement",
+      "old": "The mandatory-vertex budget, finite-cut extension and diamond calculation below were formed by this author and announced to root before this draft; root approved their preparation but supplied no proof step.",
+      "new": "Root discussed the route and suggested disjoint finite separators and true-cost extensions; the author supplied the complete statements and proofs below. The conservative contribution scope is recorded in formation-source-and-failure.md.",
+      "purpose": "Calibrate opening provenance to the already recorded root contribution; no mathematical statement changes."
+    }
+  ],
+  "reverse_order": "Replace the new attribution string with the old string once; then replace hex 5c72 at byte offset 7304 with hex 0d. The reconstructed bytes were verified equal to v1.",
+  "author_validation": "Both edits unique; reverse reconstruction byte-identical to v1; zero remaining CR; no other edits."
+}
