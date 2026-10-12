@@ -1,0 +1,198 @@
+{
+  "schema": "F5-v1-actual-author-acceptance",
+  "unit": "Ising 3.3.1",
+  "author": "/root/peer_audit_c",
+  "reviewer": "/root (Lacia)",
+  "accepted_at_UTC": "2026-10-12T17:32:02.272730+00:00",
+  "clock_basis": "Actual file creation only after personal full reading of the frozen review core and independent byte verification; no backdating.",
+  "review_frozen_at_UTC": "2026-10-12T17:25:21.235533+00:00",
+  "decision": {
+    "accepted_verdict": "PASS within the complete exact stated scope",
+    "mandatory_math_revisions": 0,
+    "optional_math_revisions": 0,
+    "author_revisions": 0,
+    "reviewer_mathematical_repairs": 0,
+    "added_hypotheses": 0,
+    "unresolved_objections": 0,
+    "author_objections": 0,
+    "new_review_votes_from_this_acceptance": 0
+  },
+  "personal_reception_reading": {
+    "actor": "/root/peer_audit_c",
+    "all_three_complete": true,
+    "total_distinct_LF": 1856,
+    "report": {
+      "LF": 104,
+      "ranges": [
+        [
+          1,
+          104
+        ]
+      ]
+    },
+    "source_ledger": {
+      "LF": 1521,
+      "ranges": [
+        [
+          1,
+          300
+        ],
+        [
+          301,
+          600
+        ],
+        [
+          601,
+          900
+        ],
+        [
+          901,
+          1200
+        ],
+        [
+          1201,
+          1521
+        ]
+      ]
+    },
+    "review_freeze": {
+      "LF": 231,
+      "ranges": [
+        [
+          1,
+          231
+        ]
+      ]
+    },
+    "completed_no_later_than_UTC": "2026-10-12 17:31:22 UTC",
+    "display_gaps": 0,
+    "depth": "Actual entire report, entire ledger and entire freeze; metadata hashing is separate and not substituted for semantic reading.",
+    "auxiliary_receipts": "Opening receipt and remote-verification receipt were parsed/hashed against the bound identities for the guard check. No separate fresh full semantic reading of those auxiliary files is claimed.",
+    "source_history_boundary": "This is author reception of a complete review. I do not inherit the reviewer personal primary-source reading or create another review vote for any dependency."
+  },
+  "review_core": [
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/f5-review/independent-review.md",
+      "bytes": 17725,
+      "LF": 104,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "8295ee21426ccce875e1eb0898850023243a28de131b102fec93bda7d4cb3d8b",
+      "git_blob": "d7a9521e10094f3a424a8336d1258252b9c7e96f"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/f5-review/source-ledger.json",
+      "bytes": 67733,
+      "LF": 1521,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "5b1e8f985a29d9f72f1906b837743ad4196478f313d4fb6ff891cedadd2ecce4",
+      "git_blob": "3e6a606697c33a66437b52ea3e5ad8641165b0a8"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/f5-review/review-freeze.json",
+      "bytes": 10232,
+      "LF": 231,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "3e14b34e6eb90952b3e5cadc947bbd7380bc1d6133fbd7d75c9826c9e5dbaf6c",
+      "git_blob": "d44bc1bb95a0b6faa34ec39ceca3cef9bc401b35"
+    }
+  ],
+  "original_author_core": [
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/p70-fourth-comparison-fifth-moment/fourth-tensor-order-and-original-fifth-moment.md",
+      "bytes": 24324,
+      "LF": 292,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "3a40b5117ac8d5c0d65e7d77f6c20ebe505ff0eaa9e70e589ddad09cc5061e6a",
+      "git_blob": "61385c24e81b33aab8899fb41b573819e8d74293"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/p70-fourth-comparison-fifth-moment/author-source-ledger.json",
+      "bytes": 37777,
+      "LF": 822,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "9cd94e37e2f2d0ec63df2642105fa75c1f5bb27485609bffe1e0d96c75c254d6",
+      "git_blob": "f90565305e3c13afd7ca17ac506bdf5f7ec4821d"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/p70-fourth-comparison-fifth-moment/remote-source-verification.json",
+      "bytes": 13894,
+      "LF": 287,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "1f72ec72b4f3a63ec2b4e7bfe8d243735102c03c78ac4ea5fc980022783ff6ba",
+      "git_blob": "a7a1cf8d962ac5712c6fed099ff79ff61a1abd8c"
+    },
+    {
+      "path": "/workspace/scratch/feb981e0eb0a/p70-fourth-comparison-fifth-moment/author-freeze.json",
+      "bytes": 15437,
+      "LF": 298,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "84e88d6b69f8f67c5197d00a808d934fdac2b1cc098710b73d83fcbee59475ca",
+      "git_blob": "c8747aeb75d89413ad1d7b6324c4aba17213be78"
+    }
+  ],
+  "preservation": {
+    "protected_manifest": {
+      "path": "/workspace/scratch/feb981e0eb0a/f5-review/source-ledger.json",
+      "bytes": 67733,
+      "LF": 1521,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "5b1e8f985a29d9f72f1906b837743ad4196478f313d4fb6ff891cedadd2ecce4",
+      "git_blob": "3e6a606697c33a66437b52ea3e5ad8641165b0a8"
+    },
+    "protected_manifest_key": "protected_objects",
+    "protected_path_count": 40,
+    "unique_protected_path_count": 40,
+    "all_40_actual_paths_rehashed_and_matched": true,
+    "all_author_four_original_bytes_match": true,
+    "all_review_three_original_bytes_match": true,
+    "auxiliary_review_receipts_match": true,
+    "guard_check_at_UTC": "2026-10-12T17:32:02.272730+00:00",
+    "mutated_existing_objects": 0,
+    "new_file_only": "/workspace/scratch/feb981e0eb0a/p70-fourth-comparison-fifth-moment/author-acceptance.json"
+  },
+  "accepted_mathematical_scope": [
+    "The separately old labelled fourth-defect comparison, including repeated physical labels and deleted-label zero extension, gives the exact original FTD deficit W_k=0; scalar CP comparison is not a substitute for coefficient order.",
+    "F51-F529 and all unnumbered reasoning retain the finite explicit norm hypothesis, original root law, full positive two-current component, root q_k=0 possibility and source normalization.",
+    "The universal original fifth-moment bound with C5=(73368+259*10^12)/16 follows in the stated finite class and the separately verified critical Gaussian application.",
+    "The passage fixes real R and physical root first, uses complete component-record outer-volume convergence with the original finite normalizers and unchanged infinite lambda, then takes the original endpoint mixture; no full infinite-current total-variation convergence is asserted.",
+    "Sub-fifth occupation-mass tails, fourth uniform integrability, the stated spatial escape and degree-at-most-four moment passage are conclusions only for the positive current-component occupation measures and supplied limit hypotheses.",
+    "The stated same-law deletion-square mixed-cost region and M^2 tau tail follow using the separately old C4D square bound; the old stronger L1 bound is credited rather than recast as a new result."
+  ],
+  "scope_exclusions": [
+    "No fifth-moment uniform integrability or convergence and no arbitrary higher moment claim.",
+    "No original relative Gram T0 payment, output p^-3 comparison, inverse loss or inverse mass control, positive capture or actual non-Gaussian response.",
+    "No original spin-field identification, uniqueness or conformal scaling-limit completion.",
+    "The historical FTD-v1 proof, review and acceptance remain conditional with unpaid W; only this separate F5 application pays that W.",
+    "O1-O5 remain OPEN."
+  ],
+  "roles": {
+    "current_author": "Sole F5 author; prior FTD author and old-source reader.",
+    "reviewer": "Root is the old FEC author, the complete FTD noncontributor reviewer and an independent old Defect source reader; these disclosed dependency roles do not constitute F5 formation.",
+    "new_proof_independence": "Before formal handoff root supplied only goal/scope and source-navigation messages, not F5 formulas, parameters, coefficients, proof or repair. After mathematical checking root reported that the check passed while still preparing the frozen written review. I did not receive the unfrozen report/ledger or send proof/repair feedback.",
+    "review_accounting": "Exactly the received one F5 noncontributor review; this author reception adds zero votes and does not reopen or self-review ancestors."
+  },
+  "publication_only_mapping": {
+    "kind": "Nonmathematical path relocation only",
+    "raw_literal": "[FTD]: ../p70-rooted-fifth-trace/fifth-deletion-trace-and-fourth-tensor-deficit.md",
+    "canonical_literal": "[FTD]: fifth-deletion-trace-and-fourth-tensor-deficit.md",
+    "raw_frozen_bytes_must_remain_unchanged": true,
+    "not_a_math_revision": true,
+    "canonical_claim": "If applied, canonical main is a literal-link relocation of the frozen proof, not a byte-identical copy. Preserve the inverse mapping and original hash."
+  },
+  "execution": {
+    "mathematical_programs": false,
+    "simulations_CAS_enumeration": false,
+    "received_helpers_executed": false,
+    "administration": "Self-authored uv run --offline python only for JSON, exact bytes, hashes and actual UTC time.",
+    "writes": "Only this new author-acceptance.json; no existing frozen or canonical/peer/remote/Forum mutation."
+  },
+  "self_readback_status_at_creation": "This newly written acceptance has not yet been read at its own creation. It must be actually read in full before formal delivery; no future reading is pre-recorded."
+}

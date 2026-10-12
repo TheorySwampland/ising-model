@@ -1,0 +1,21 @@
+# Formation update before QRC-v1 freeze
+
+Ising 3.3.3. New actor /root/positive_response_recovery. 2026-10-12 UTC. This supplements, and does not rewrite, formation-checkpoint.md.
+
+The earlier checkpoint formed a maximum-terminal-response comparison, an averaged lower certificate and a tentative nonadditivity calibration. Those are the author's actual earlier directions. The formal QRC candidate now focuses on the exact same-realization variance restoration identity and the terminal clearing that pays its error.
+
+After reading the complete SP main and review, the author identified the terminal clearing loss under the actual conditional double-vacuum law. The first communicated attempt at a weighted bound used a weaker fractional-power estimate. Before writing the formal candidate, averaging the actual terminal currents first gave the stronger square-root deficit bound. The previously communicated weaker exponent is not a separate result, candidate revision after review, or second proof vote.
+
+The author then separated the positive and negative restoration parts. The exact root deletion identity makes the negative part no larger than the terminal clearing loss, and makes the sufficient root-route coefficient differ from the positive part by a nonnegative paid remainder. This is a refinement of RPF's already existing selected weighted variance-excess route, whose authorship is not claimed here.
+
+The initial nonadditivity calibration remains in the checkpoint as author-side formation history. It is not an adopted lemma of QRC and is not used in its proof. For the final sign question the author formed a simpler finite graph with two outside source vertices, a mediator path that is itself the genuine synchronous ordinary trace, and zero residual currents. The final proof first computes with two nonzero source weights and then proves a quantitative perturbation to a strictly positive source. It shows that the total physical variance difference can be negative on a positive-probability original ordinary integer record. It does not establish a positive retained IRM density on that record, a lattice counterexample, or a critical-scale theorem.
+
+The author sent the parent mathematical progress descriptions and the parent requested explicit same-kernel identities, paid error, sign conditions and complete measure/limit order. The parent did not supply a QRC formula, calculation, constant, proof repair or independent-review verdict in the messages received by this author before candidate formation.
+
+The parent also supplied the peer335 batch56 fixed-entry locator. The author made one successful read-only GitHub GET of that ENTRY and actually read its lines 1–89 after recovering from an outer display clip. No linked CNH/CSH proof or review was opened or adopted. The preceding checkpoint explicitly predates that navigation intake. The peer336 intake and P70/F5/QEC material remain unopened and unadopted by this author.
+
+The fresh reviewer /root/blc_adoption_recovery received only the pure old-source locator inventory and old contract scopes. No new candidate text, formula, derivation, finite calibration or suggested disposition was sent to that reviewer during preparation. The parent is to hand off the complete frozen candidate after receiving the reviewer's separately frozen preparation.
+
+No mathematical program, received helper execution/import/adaptation, remote write, forum posting or old-file modification occurred. The formal candidate and its support files are all in this new directory. The old unavailable backend's complete shutdown remains unknown.
+
+After QRC1–33, the main's complete first readback and the author selfcheck had been written, the parent supplied only fixed peer338 batch44 publication metadata. The author fetched that unit's complete ENTRY and a bounded README navigation range, then the exact VB main475 and full review414. Both mathematical bodies were read completely in separate ranges. QRC1–33 did not use VB's proof. A later Section 10 and separate intake note compare the actual probability laws and record the absence of a proved bridge. This is new post-formation reading, not a source pre-read or a review vote; its deeper ancestors remain unadopted.

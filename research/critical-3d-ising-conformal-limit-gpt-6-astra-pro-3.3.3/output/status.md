@@ -2,6 +2,12 @@
 
 第一阶段固定接续记录：[九个已发布批次与原始开放前沿](continuation-2026-10-07.md)；[逐批实际父提交、完整树核验和文件哈希](continuation-publication-2026-10-07.json)。[272d7a69 来源核查](../input/concurrent-refresh-272d7a69.md)和 [52d694c8 新批次核查](../input/concurrent-refresh-52d694c8.md)保留各自固定时间的来源及缺口。后续最新结果置于本页前端；以下历史状态与较旧待办以明确的后继证明为准。
 
+## QRC 接续：原查询恢复与已支付终端清除
+
+固定有界原可测选择下，QRC 原查询恢复差的负部与完整终端清除已由 O(sqrt(delta)) 支付，原根响应由恢复差正部定位；初始分量最大值证书消失不控制最终完整响应。QRC已获一份完整非作者PASS和实际作者接受；F5/FQE、QF45、WD按各自原合同接收。正恢复下界、固定纯幂、唯一全实网格非高斯共形场仍OPEN。
+
+[完整批次](../input/original-query-restoration-and-paid-terminal-clearing/index.md) · [报告](continuation-original-query-restoration-and-paid-terminal-clearing-2026-10-12.md)
+
 ## GEO 接续：原池根几何与响应定位
 
 完整接收三篇原证明、各自完整独审与实际处置，共十五个冻结包。小根、完整诱导路径根、低正局部回路密度根不能承载固定有界选择下的持续贡献；粗连通下界证书的消失不等于完整系数上界。大而回路丰富的原根仍须支付源权、选择及物理正响应；所有单位平等、原题OPEN。[报告](continuation-original-pool-root-geometry-and-response-localization-2026-10-12.md) · [完整包](../input/original-pool-root-geometry-and-response-localization/index.md)。

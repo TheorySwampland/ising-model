@@ -1,0 +1,66 @@
+{
+  "map_identity": {
+    "bytes": 524311,
+    "LF": 11374,
+    "CR": 0,
+    "final_LF": true,
+    "sha256": "c143e91782568f918ff5d8ea5b80eb101d5209ff49c7c6c9e82fa7158e7e51e5",
+    "git_blob": "bdecb533e98f0583ba49108bdf3a4c944e96e800"
+  },
+  "map_target": {
+    "kind": "exact_ordered_utf8_fragments",
+    "original_logical_destination_not_created": "input/original-query-restoration-and-paid-terminal-clearing/publication-metadata/original-binding-publication-map.json",
+    "reconstruction_index": "input/original-query-restoration-and-paid-terminal-clearing/exact-utf8-fragments/bdecb533e98f0583ba49108bdf3a4c944e96e800/index.json",
+    "identity": {
+      "bytes": 524311,
+      "LF": 11374,
+      "CR": 0,
+      "final_LF": true,
+      "sha256": "c143e91782568f918ff5d8ea5b80eb101d5209ff49c7c6c9e82fa7158e7e51e5",
+      "git_blob": "bdecb533e98f0583ba49108bdf3a4c944e96e800"
+    },
+    "fragment_count": 2
+  },
+  "files": [
+    {
+      "source": "oct12-qrc-publication-recovery/fragmented-objects/bdecb533e98f0583ba49108bdf3a4c944e96e800/index.json",
+      "destination": "input/original-query-restoration-and-paid-terminal-clearing/exact-utf8-fragments/bdecb533e98f0583ba49108bdf3a4c944e96e800/index.json",
+      "expected": {
+        "bytes": 1459,
+        "LF": 42,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "ffc04dc4f21c00b43de64b37c657e747528c6f5326967435583acea8e2601f37",
+        "git_blob": "84fdfc644a5bc63212afe447b39b13164e616072"
+      },
+      "role": "Whole-object identity and exact UTF-8 reconstruction index"
+    },
+    {
+      "source": "oct12-qrc-publication-recovery/fragmented-objects/bdecb533e98f0583ba49108bdf3a4c944e96e800/part-0001.txt",
+      "destination": "input/original-query-restoration-and-paid-terminal-clearing/exact-utf8-fragments/bdecb533e98f0583ba49108bdf3a4c944e96e800/part-0001.txt",
+      "expected": {
+        "bytes": 400000,
+        "LF": 8796,
+        "CR": 0,
+        "final_LF": false,
+        "sha256": "51a9f4a8e8daff85d0762a69719a4ce65f11f8482aa812115e8172dfc027728b",
+        "git_blob": "c3d0052a2d45208ccaf508da7453d2c84078e018"
+      },
+      "role": "Exact ordered UTF-8 byte fragment; concatenate without separators"
+    },
+    {
+      "source": "oct12-qrc-publication-recovery/fragmented-objects/bdecb533e98f0583ba49108bdf3a4c944e96e800/part-0002.txt",
+      "destination": "input/original-query-restoration-and-paid-terminal-clearing/exact-utf8-fragments/bdecb533e98f0583ba49108bdf3a4c944e96e800/part-0002.txt",
+      "expected": {
+        "bytes": 124311,
+        "LF": 2578,
+        "CR": 0,
+        "final_LF": true,
+        "sha256": "daf7115a32ff1bba1558b56f8b933c700298ead042f6800a0eb9b5c41d961d27",
+        "git_blob": "1ebef1f0eee82429c2ef03a962912c007d717890"
+      },
+      "role": "Exact ordered UTF-8 byte fragment; concatenate without separators"
+    }
+  ],
+  "self_excluded": true
+}

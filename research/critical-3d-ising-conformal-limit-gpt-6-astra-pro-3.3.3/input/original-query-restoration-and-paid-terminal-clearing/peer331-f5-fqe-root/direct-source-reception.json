@@ -1,0 +1,696 @@
+{
+  "actor": "/root",
+  "checked_utc": "2026-10-12T21:02:43.868749+00:00",
+  "freeze_identity": {
+    "bytes": 25769,
+    "LF": 756,
+    "CR": 0,
+    "final_LF": true,
+    "sha256": "548d33b72a6046566e36bd9045a0c6ad3f5313d5710aa52d4803ce15a3d25d0e",
+    "git_blob": "12aa51fd6359f9e719c0988dfd5ad4856bdcf5fc"
+  },
+  "register_identity": {
+    "bytes": 64046,
+    "LF": 1333,
+    "CR": 0,
+    "final_LF": true,
+    "sha256": "c48cf31f526dd9c856229eb29917be2d6205b13dad8b365d521d30618e62b909",
+    "git_blob": "16f22561c90d2dcd83b2598d5684b106c1d6e231"
+  },
+  "resident_members": 63,
+  "resident_files_including_freeze": 64,
+  "external_bindings": 10,
+  "source_rows": 56,
+  "checks": [
+    {
+      "label": "handed freeze SHA256",
+      "equal": true
+    },
+    {
+      "label": "handed register SHA256",
+      "equal": true
+    },
+    {
+      "label": "resident: execution-record.md",
+      "equal": true
+    },
+    {
+      "label": "resident: finalize_intake_admin.py",
+      "equal": true
+    },
+    {
+      "label": "resident: intake-report.md",
+      "equal": true
+    },
+    {
+      "label": "resident: metadata/completion-input.json",
+      "equal": true
+    },
+    {
+      "label": "resident: metadata/completion-verification.json",
+      "equal": true
+    },
+    {
+      "label": "resident: metadata/formation-selection.json",
+      "equal": true
+    },
+    {
+      "label": "resident: metadata/fqe-selected-provenance.json",
+      "equal": true
+    },
+    {
+      "label": "resident: metadata/fresh-commit.json",
+      "equal": true
+    },
+    {
+      "label": "resident: metadata/fresh-sources.json",
+      "equal": true
+    },
+    {
+      "label": "resident: metadata/literal-mapping-verification.json",
+      "equal": true
+    },
+    {
+      "label": "resident: metadata/reuse-spec.json",
+      "equal": true
+    },
+    {
+      "label": "resident: metadata/source-identity-verification.json",
+      "equal": true
+    },
+    {
+      "label": "resident: opening.md",
+      "equal": true
+    },
+    {
+      "label": "resident: provenance/f5-author-acceptance.json",
+      "equal": true
+    },
+    {
+      "label": "resident: provenance/f5-author-freeze.json",
+      "equal": true
+    },
+    {
+      "label": "resident: provenance/f5-author-source-ledger.json",
+      "equal": true
+    },
+    {
+      "label": "resident: provenance/fqe-adoption.json",
+      "equal": true
+    },
+    {
+      "label": "resident: provenance/fqe-author-acceptance.json",
+      "equal": true
+    },
+    {
+      "label": "resident: provenance/fqe-author-freeze.json",
+      "equal": true
+    },
+    {
+      "label": "resident: provenance/fqe-author-source-ledger.json",
+      "equal": true
+    },
+    {
+      "label": "resident: provenance/fqe-review-freeze.json",
+      "equal": true
+    },
+    {
+      "label": "resident: provenance/fqe-source-ledger.json",
+      "equal": true
+    },
+    {
+      "label": "resident: provenance/ftd-author-acceptance.json",
+      "equal": true
+    },
+    {
+      "label": "resident: provenance/ftd-author-freeze.json",
+      "equal": true
+    },
+    {
+      "label": "resident: provenance/ftd-author-source-ledger.json",
+      "equal": true
+    },
+    {
+      "label": "resident: provenance/plf-author-acceptance.json",
+      "equal": true
+    },
+    {
+      "label": "resident: provenance/plf-author-freeze.json",
+      "equal": true
+    },
+    {
+      "label": "resident: provenance/plf-author-source-ledger.json",
+      "equal": true
+    },
+    {
+      "label": "resident: provenance/qec-author-acceptance.json",
+      "equal": true
+    },
+    {
+      "label": "resident: provenance/qec-author-freeze.json",
+      "equal": true
+    },
+    {
+      "label": "resident: provenance/qec-author-source-ledger.json",
+      "equal": true
+    },
+    {
+      "label": "resident: source-reading-and-scope.md",
+      "equal": true
+    },
+    {
+      "label": "resident: source-register.json",
+      "equal": true
+    },
+    {
+      "label": "resident: source_admin.py",
+      "equal": true
+    },
+    {
+      "label": "resident: source_completion_admin.py",
+      "equal": true
+    },
+    {
+      "label": "resident: sources/agents.md",
+      "equal": true
+    },
+    {
+      "label": "resident: sources/c4d-acceptance.md",
+      "equal": true
+    },
+    {
+      "label": "resident: sources/c4d-main.md",
+      "equal": true
+    },
+    {
+      "label": "resident: sources/c4d-review.md",
+      "equal": true
+    },
+    {
+      "label": "resident: sources/ctp-acceptance.md",
+      "equal": true
+    },
+    {
+      "label": "resident: sources/ctp-main.md",
+      "equal": true
+    },
+    {
+      "label": "resident: sources/ctp-review.md",
+      "equal": true
+    },
+    {
+      "label": "resident: sources/defect-main.md",
+      "equal": true
+    },
+    {
+      "label": "resident: sources/defect-review-2.md",
+      "equal": true
+    },
+    {
+      "label": "resident: sources/defect-review.md",
+      "equal": true
+    },
+    {
+      "label": "resident: sources/entry.md",
+      "equal": true
+    },
+    {
+      "label": "resident: sources/f5-main.md",
+      "equal": true
+    },
+    {
+      "label": "resident: sources/f5-review.md",
+      "equal": true
+    },
+    {
+      "label": "resident: sources/fqe-main.md",
+      "equal": true
+    },
+    {
+      "label": "resident: sources/fqe-review.md",
+      "equal": true
+    },
+    {
+      "label": "resident: sources/ftd-main.md",
+      "equal": true
+    },
+    {
+      "label": "resident: sources/ftd-review.md",
+      "equal": true
+    },
+    {
+      "label": "resident: sources/lac-main.md",
+      "equal": true
+    },
+    {
+      "label": "resident: sources/lac-review.md",
+      "equal": true
+    },
+    {
+      "label": "resident: sources/later-entry.md",
+      "equal": true
+    },
+    {
+      "label": "resident: sources/lqe-main.md",
+      "equal": true
+    },
+    {
+      "label": "resident: sources/lqe-review.md",
+      "equal": true
+    },
+    {
+      "label": "resident: sources/p70-report.md",
+      "equal": true
+    },
+    {
+      "label": "resident: sources/p70-route.md",
+      "equal": true
+    },
+    {
+      "label": "resident: sources/plf-main.md",
+      "equal": true
+    },
+    {
+      "label": "resident: sources/plf-review.md",
+      "equal": true
+    },
+    {
+      "label": "resident: sources/qec-main.md",
+      "equal": true
+    },
+    {
+      "label": "resident: sources/qec-review.md",
+      "equal": true
+    },
+    {
+      "label": "external: commit",
+      "equal": true
+    },
+    {
+      "label": "external: input-tree",
+      "equal": true
+    },
+    {
+      "label": "external: output-tree",
+      "equal": true
+    },
+    {
+      "label": "external: p70-formation",
+      "equal": true
+    },
+    {
+      "label": "external: peer-unit-tree",
+      "equal": true
+    },
+    {
+      "label": "external: research-tree",
+      "equal": true
+    },
+    {
+      "label": "external: root-tree",
+      "equal": true
+    },
+    {
+      "label": "external: work-tree",
+      "equal": true
+    },
+    {
+      "label": "external: blc-main",
+      "equal": true
+    },
+    {
+      "label": "external: blc-review",
+      "equal": true
+    },
+    {
+      "label": "source register: commit",
+      "equal": true
+    },
+    {
+      "label": "source register: input-tree",
+      "equal": true
+    },
+    {
+      "label": "source register: output-tree",
+      "equal": true
+    },
+    {
+      "label": "source register: p70-formation",
+      "equal": true
+    },
+    {
+      "label": "source register: peer-unit-tree",
+      "equal": true
+    },
+    {
+      "label": "source register: research-tree",
+      "equal": true
+    },
+    {
+      "label": "source register: root-tree",
+      "equal": true
+    },
+    {
+      "label": "source register: work-tree",
+      "equal": true
+    },
+    {
+      "label": "source register: agents",
+      "equal": true
+    },
+    {
+      "label": "source register: entry",
+      "equal": true
+    },
+    {
+      "label": "source register: f5-main",
+      "equal": true
+    },
+    {
+      "label": "source register: ftd-main",
+      "equal": true
+    },
+    {
+      "label": "source register: p70-report",
+      "equal": true
+    },
+    {
+      "label": "source register: p70-route",
+      "equal": true
+    },
+    {
+      "label": "source register: plf-main",
+      "equal": true
+    },
+    {
+      "label": "source register: qec-main",
+      "equal": true
+    },
+    {
+      "label": "source register: ftd-review",
+      "equal": true
+    },
+    {
+      "label": "returned blob: ftd-review",
+      "equal": true
+    },
+    {
+      "label": "source register: f5-review",
+      "equal": true
+    },
+    {
+      "label": "returned blob: f5-review",
+      "equal": true
+    },
+    {
+      "label": "source register: qec-review",
+      "equal": true
+    },
+    {
+      "label": "returned blob: qec-review",
+      "equal": true
+    },
+    {
+      "label": "source register: plf-review",
+      "equal": true
+    },
+    {
+      "label": "returned blob: plf-review",
+      "equal": true
+    },
+    {
+      "label": "source register: lac-main",
+      "equal": true
+    },
+    {
+      "label": "returned blob: lac-main",
+      "equal": true
+    },
+    {
+      "label": "fixed leaf: lac-main",
+      "equal": true
+    },
+    {
+      "label": "source register: lac-review",
+      "equal": true
+    },
+    {
+      "label": "returned blob: lac-review",
+      "equal": true
+    },
+    {
+      "label": "fixed leaf: lac-review",
+      "equal": true
+    },
+    {
+      "label": "source register: lqe-main",
+      "equal": true
+    },
+    {
+      "label": "returned blob: lqe-main",
+      "equal": true
+    },
+    {
+      "label": "fixed leaf: lqe-main",
+      "equal": true
+    },
+    {
+      "label": "source register: lqe-review",
+      "equal": true
+    },
+    {
+      "label": "returned blob: lqe-review",
+      "equal": true
+    },
+    {
+      "label": "fixed leaf: lqe-review",
+      "equal": true
+    },
+    {
+      "label": "source register: defect-main",
+      "equal": true
+    },
+    {
+      "label": "returned blob: defect-main",
+      "equal": true
+    },
+    {
+      "label": "source register: defect-review",
+      "equal": true
+    },
+    {
+      "label": "returned blob: defect-review",
+      "equal": true
+    },
+    {
+      "label": "source register: defect-review-2",
+      "equal": true
+    },
+    {
+      "label": "returned blob: defect-review-2",
+      "equal": true
+    },
+    {
+      "label": "source register: ctp-main",
+      "equal": true
+    },
+    {
+      "label": "returned blob: ctp-main",
+      "equal": true
+    },
+    {
+      "label": "source register: ctp-review",
+      "equal": true
+    },
+    {
+      "label": "returned blob: ctp-review",
+      "equal": true
+    },
+    {
+      "label": "source register: ctp-acceptance",
+      "equal": true
+    },
+    {
+      "label": "returned blob: ctp-acceptance",
+      "equal": true
+    },
+    {
+      "label": "source register: c4d-main",
+      "equal": true
+    },
+    {
+      "label": "returned blob: c4d-main",
+      "equal": true
+    },
+    {
+      "label": "source register: c4d-review",
+      "equal": true
+    },
+    {
+      "label": "returned blob: c4d-review",
+      "equal": true
+    },
+    {
+      "label": "source register: c4d-acceptance",
+      "equal": true
+    },
+    {
+      "label": "returned blob: c4d-acceptance",
+      "equal": true
+    },
+    {
+      "label": "source register: fqe-main",
+      "equal": true
+    },
+    {
+      "label": "returned blob: fqe-main",
+      "equal": true
+    },
+    {
+      "label": "fixed leaf: fqe-main",
+      "equal": true
+    },
+    {
+      "label": "source register: fqe-review",
+      "equal": true
+    },
+    {
+      "label": "returned blob: fqe-review",
+      "equal": true
+    },
+    {
+      "label": "fixed leaf: fqe-review",
+      "equal": true
+    },
+    {
+      "label": "source register: fqe-author-source-ledger",
+      "equal": true
+    },
+    {
+      "label": "returned blob: fqe-author-source-ledger",
+      "equal": true
+    },
+    {
+      "label": "fixed leaf: fqe-author-source-ledger",
+      "equal": true
+    },
+    {
+      "label": "source register: fqe-adoption",
+      "equal": true
+    },
+    {
+      "label": "returned blob: fqe-adoption",
+      "equal": true
+    },
+    {
+      "label": "fixed leaf: fqe-adoption",
+      "equal": true
+    },
+    {
+      "label": "source register: ftd-author-source-ledger",
+      "equal": true
+    },
+    {
+      "label": "source register: ftd-author-freeze",
+      "equal": true
+    },
+    {
+      "label": "source register: ftd-author-acceptance",
+      "equal": true
+    },
+    {
+      "label": "source register: f5-author-source-ledger",
+      "equal": true
+    },
+    {
+      "label": "source register: f5-author-freeze",
+      "equal": true
+    },
+    {
+      "label": "source register: f5-author-acceptance",
+      "equal": true
+    },
+    {
+      "label": "source register: qec-author-source-ledger",
+      "equal": true
+    },
+    {
+      "label": "source register: qec-author-freeze",
+      "equal": true
+    },
+    {
+      "label": "source register: qec-author-acceptance",
+      "equal": true
+    },
+    {
+      "label": "source register: plf-author-source-ledger",
+      "equal": true
+    },
+    {
+      "label": "source register: plf-author-freeze",
+      "equal": true
+    },
+    {
+      "label": "source register: plf-author-acceptance",
+      "equal": true
+    },
+    {
+      "label": "source register: fqe-author-freeze",
+      "equal": true
+    },
+    {
+      "label": "source register: fqe-author-acceptance",
+      "equal": true
+    },
+    {
+      "label": "source register: fqe-source-ledger",
+      "equal": true
+    },
+    {
+      "label": "source register: fqe-review-freeze",
+      "equal": true
+    },
+    {
+      "label": "source register: blc-main",
+      "equal": true
+    },
+    {
+      "label": "source register: blc-review",
+      "equal": true
+    },
+    {
+      "label": "source register: later-entry",
+      "equal": true
+    },
+    {
+      "label": "exact resident set including freeze",
+      "equal": true
+    },
+    {
+      "label": "declared resident members exclude freeze",
+      "equal": true
+    },
+    {
+      "label": "56 registered source objects",
+      "equal": true
+    },
+    {
+      "label": "declared actor complete-body count",
+      "equal": true
+    },
+    {
+      "label": "declared actor complete-body LF",
+      "equal": true
+    },
+    {
+      "label": "no new peer vote",
+      "equal": true
+    }
+  ],
+  "check_count": 166,
+  "differences": [],
+  "scope": "Direct file identities, supplied fixed-blob identities and declared reading-count arithmetic only. Reading and historical proof review remain separately attributed.",
+  "mathematical_programs": 0,
+  "received_helper_operations": 0,
+  "original_problem": "OPEN"
+}
